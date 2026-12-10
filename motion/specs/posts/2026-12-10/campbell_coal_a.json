@@ -1,0 +1,115 @@
+{
+ "width": 1080,
+ "height": 1350,
+ "frames": 300,
+ "post": "campbell_coal",
+ "option": "a",
+ "type": "lollipop10",
+ "title": "Michigan’s J.H. Campbell coal plant, power by month",
+ "titleLines": 2,
+ "source": "Source: EIA Form 923 via ERW (eia923_plant_fuel_monthly, plant 1710, 2025 final). Net generation, all fuels. DOE Order No. 202-25-3 (May 23, 2025) kept the plant open past its planned May 31, 2025 retirement.",
+ "unit": "GWh",
+ "legend": [
+  {
+   "label": "Before the planned closing",
+   "kind": "dot",
+   "tone": "mark"
+  },
+  {
+   "label": "After",
+   "kind": "dot",
+   "tone": "cardinal"
+  }
+ ],
+ "months": [
+  {
+   "label": "Jan",
+   "value": 960.164005,
+   "hi": false
+  },
+  {
+   "label": "Feb",
+   "value": 847.577999,
+   "hi": false
+  },
+  {
+   "label": "Mar",
+   "value": 702.63,
+   "hi": false
+  },
+  {
+   "label": "Apr",
+   "value": 857.281998,
+   "hi": false
+  },
+  {
+   "label": "May",
+   "value": 656.694005,
+   "hi": false
+  },
+  {
+   "label": "Jun",
+   "value": 615.811997,
+   "hi": true
+  },
+  {
+   "label": "Jul",
+   "value": 552.069004,
+   "hi": true
+  },
+  {
+   "label": "Aug",
+   "value": 498.016003,
+   "hi": true
+  },
+  {
+   "label": "Sep",
+   "value": 220.638999,
+   "hi": true
+  },
+  {
+   "label": "Oct",
+   "value": 619.680997,
+   "hi": true
+  },
+  {
+   "label": "Nov",
+   "value": 535.898,
+   "hi": true
+  },
+  {
+   "label": "Dec",
+   "value": 602.581004,
+   "hi": true
+  }
+ ],
+ "yMax": 1100,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 250,
+   "label": "250"
+  },
+  {
+   "v": 500,
+   "label": "500"
+  },
+  {
+   "v": 750,
+   "label": "750"
+  },
+  {
+   "v": 1000,
+   "label": "1,000"
+  }
+ ],
+ "cutAfter": 4,
+ "cutText": "Due to retire May 31",
+ "cutSub": "DOE order to stay open, May 23",
+ "groupText": "3,645 GWh",
+ "groupSub": "June to December",
+ "id": "campbell_coal_a"
+}

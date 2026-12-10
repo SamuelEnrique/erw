@@ -1,0 +1,29 @@
+{
+ "width": 1080,
+ "height": 1350,
+ "frames": 300,
+ "post": "campbell_coal",
+ "option": "b",
+ "type": "waffle10",
+ "title": "J.H. Campbell coal plant’s 2025 power, split at May 31",
+ "titleLines": 2,
+ "source": "Source: EIA Form 923 via ERW (eia923_plant_fuel_monthly, plant 1710, 2025 final). Net generation, all fuels. DOE Order No. 202-25-3 (May 23, 2025) kept the plant open past its planned May 31, 2025 retirement. One square is 50 GWh, rounded to the nearest square.",
+ "unit": "1 square = 50 GWh",
+ "legend": [
+  {
+   "label": "Jan to May: 4,024 GWh",
+   "kind": "box",
+   "tone": "mark"
+  },
+  {
+   "label": "Jun to Dec: 3,645 GWh",
+   "kind": "box",
+   "tone": "cardinal"
+  }
+ ],
+ "nBefore": 80,
+ "nAfter": 73,
+ "bigText": "48%",
+ "bigSub": "of its 2025 power came after the date it was due to retire",
+ "id": "campbell_coal_b"
+}

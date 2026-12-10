@@ -242,6 +242,36 @@ def batteries():
     })
 
 
+def campbell():
+    ms = rows("campbell_monthly")
+    assert [r["month"] for r in ms] == [f"2025-{m:02d}" for m in range(1, 13)]
+    gwh = [Decimal(r["net_mwh"]) / 1000 for r in ms]
+    before, after = sum(gwh[:5]), sum(gwh[5:])
+    share = after / (before + after) * 100
+    commas = lambda v: f"{int(Decimal(str(v)).quantize(Decimal(1), rounding=ROUND_HALF_UP)):,}"
+    assert commas(after) == "3,645" and commas(before) == "4,024", (after, before)
+    mon = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
+    src = ("Source: EIA Form 923 via ERW (eia923_plant_fuel_monthly, plant 1710, 2025 final). Net generation, all fuels. "
+           "DOE Order No. 202-25-3 (May 23, 2025) kept the plant open past its planned May 31, 2025 retirement.")
+    save({
+        "post": "campbell_coal", "option": "a", "type": "lollipop10", "title": "Michigan’s J.H. Campbell coal plant, power by month",
+        "titleLines": 2, "source": src,
+        "unit": "GWh", "legend": [{"label": "Before the planned closing", "kind": "dot", "tone": "mark"}, {"label": "After", "kind": "dot", "tone": "cardinal"}],
+        "months": [{"label": mon[i], "value": float(v), "hi": i >= 5} for i, v in enumerate(gwh)],
+        "yMax": 1100, "yTicks": [{"v": v, "label": f"{v:,}"} for v in (0, 250, 500, 750, 1000)],
+        "cutAfter": 4, "cutText": "Due to retire May 31", "cutSub": "DOE order to stay open, May 23",
+        "groupText": f"{commas(after)} GWh", "groupSub": "June to December",
+    })
+    per = 50
+    nb, na = int((before / per).quantize(Decimal(1), rounding=ROUND_HALF_UP)), int((after / per).quantize(Decimal(1), rounding=ROUND_HALF_UP))
+    save({
+        "post": "campbell_coal", "option": "b", "type": "waffle10", "title": "J.H. Campbell coal plant’s 2025 power, split at May 31",
+        "titleLines": 2, "source": src + f" One square is {per} GWh, rounded to the nearest square.",
+        "unit": f"1 square = {per} GWh", "legend": [{"label": f"Jan to May: {commas(before)} GWh", "kind": "box", "tone": "mark"}, {"label": f"Jun to Dec: {commas(after)} GWh", "kind": "box", "tone": "cardinal"}],
+        "nBefore": nb, "nAfter": na, "bigText": f"{r1(share, 0)}%", "bigSub": "of its 2025 power came after the date it was due to retire",
+    })
+
+
 if __name__ == "__main__":
     pjm()
     coal()
@@ -249,3 +279,4 @@ if __name__ == "__main__":
     dominion()
     gasoline()
     batteries()
+    campbell()

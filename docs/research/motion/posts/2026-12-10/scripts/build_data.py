@@ -247,6 +247,35 @@ def batteries():
     ])
 
 
+def campbell():
+    """J H Campbell (EIA plant 1710, Michigan): monthly net generation of 2025, every prime mover and fuel summed, and the
+    annual net generation of 2019 to 2024 (EIA-923's plant total, ALL:ALL)."""
+    m, _ = read("eia923_plant_fuel_monthly", ["entity", "variable", "ts_utc", "value"])
+    m = m[m.entity.str.startswith("eia923m:1710:") & (m.variable == "net_generation")].copy()
+    m["month"] = pd.to_datetime(m.ts_utc).dt.tz_localize(None).dt.strftime("%Y-%m")
+    if m.duplicated(["entity", "month"]).any():
+        raise SystemExit("campbell: a plant row twice in a month")
+    g = m.groupby("month").value.agg(["sum", "size"]).reset_index()
+    g.columns = ["month", "net_mwh", "rows"]
+    if len(g) != 12:
+        raise SystemExit(f"campbell: {len(g)} months, not 12")
+    g["net_mwh"] = g.net_mwh.round(3)
+    write("campbell_monthly", g, [
+        "J H Campbell (EIA plant 1710, Consumers Energy, Michigan): net generation (MWh) by month of 2025, all prime movers and fuels",
+        "ERW table: eia923_plant_fuel_monthly (entities eia923m:1710:*, variable net_generation; EIA-923 2025 final workbooks)",
+        "Original source: U.S. Energy Information Administration, Form EIA-923, Power Plant Operations Report",
+    ])
+    a, _ = read("eia923_plant_fuel_annual", ["entity", "variable", "ts_utc", "value"])
+    a = a[(a.entity == "eia923:1710:ALL:ALL") & (a.variable == "net_generation")].copy()
+    a["year"] = pd.to_datetime(a.ts_utc).dt.tz_localize(None).dt.year
+    a = a[a.year >= 2019][["year", "value"]].rename(columns={"value": "net_mwh"}).sort_values("year")
+    write("campbell_annual", a, [
+        "J H Campbell (EIA plant 1710): annual net generation (MWh), EIA-923 plant total (ALL:ALL), 2019 to 2024",
+        "ERW table: eia923_plant_fuel_annual (entity eia923:1710:ALL:ALL)",
+        "Original source: U.S. Energy Information Administration, Form EIA-923",
+    ])
+
+
 def pump():
     """Regular gasoline and diesel, US average retail, on three Mondays: a year before the latest, 21 September 2026
     (gasoline's last rise before the run of declines) and the latest week."""

@@ -1,0 +1,11 @@
+# J H Campbell (EIA plant 1710): annual net generation (MWh), EIA-923 plant total (ALL:ALL), 2019 to 2024
+# ERW table: eia923_plant_fuel_annual (entity eia923:1710:ALL:ALL)
+# Original source: U.S. Energy Information Administration, Form EIA-923
+# computed 2026-12-10T09:30:54Z by docs/research/motion/posts/2026-12-10/scripts/build_data.py
+year,net_mwh
+2019,8401561.0
+2020,6767622.0
+2021,8271415.0
+2022,7677054.0
+2023,6614772.0
+2024,8228070.0

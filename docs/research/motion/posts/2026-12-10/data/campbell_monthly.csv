@@ -1,0 +1,17 @@
+# J H Campbell (EIA plant 1710, Consumers Energy, Michigan): net generation (MWh) by month of 2025, all prime movers and fuels
+# ERW table: eia923_plant_fuel_monthly (entities eia923m:1710:*, variable net_generation; EIA-923 2025 final workbooks)
+# Original source: U.S. Energy Information Administration, Form EIA-923, Power Plant Operations Report
+# computed 2026-12-10T09:30:53Z by docs/research/motion/posts/2026-12-10/scripts/build_data.py
+month,net_mwh,rows
+2025-01,960164.005,3
+2025-02,847577.999,3
+2025-03,702630.0,3
+2025-04,857281.998,3
+2025-05,656694.005,3
+2025-06,615811.997,3
+2025-07,552069.004,3
+2025-08,498016.003,3
+2025-09,220638.999,3
+2025-10,619680.997,3
+2025-11,535898.0,3
+2025-12,602581.004,3

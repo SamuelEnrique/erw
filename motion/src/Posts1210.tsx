@@ -604,9 +604,81 @@ export const HBars10: React.FC<{ spec: HBarsSpec }> = ({ spec }) => {
   );
 };
 
-export const POSTS1210_TYPES = ["slope", "strip", "columns10", "area10", "dayline", "calendar", "steps10", "squares10", "changes10", "drop10", "tide24", "hbars10"];
+// ---- 13. lollipop: one stem and dot a month from zero, a dashed cut between two months with its words, the months after
+// the cut in cardinal with one total over them ----------------------------------------------------------------------------
+type LollipopSpec = Base10 & { months: { label: string; value: number; hi: boolean }[]; yMax: number; yTicks: Tick[]; cutAfter: number; cutText: string; cutSub: string; groupText: string; groupSub: string };
+export const Lollipop10: React.FC<{ spec: LollipopSpec }> = ({ spec }) => {
+  const f = useCurrentFrame();
+  const g = layout(spec);
+  const x0 = L + 70, top = g.chartTop + 120;                        // room above the stems for the cut's words
+  const Y = (v: number) => g.axisY - (v / spec.yMax) * (g.axisY - top);
+  const n = spec.months.length, slot = (R - x0) / n, cx = (i: number) => x0 + slot * (i + 0.5);
+  const xc = x0 + slot * (spec.cutAfter + 1);
+  const hiIdx = spec.months.map((m, i) => (m.hi ? i : -1)).filter((i) => i >= 0);
+  const gx = (cx(hiIdx[0]) + cx(hiIdx[hiIdx.length - 1])) / 2;
+  const tc = ramp(f, 26, 40);
+  return (
+    <Shell10 spec={spec}>
+      <YAxis ticks={spec.yTicks} Y={Y} x0={x0} x1={R} o={1} />
+      <svg style={{ position: "absolute", left: 0, top: 0, overflow: "visible" }} width={1080} height={10}>
+        {spec.months.map((m, i) => {
+          const t = ramp(f, -10 + i * 1.6, 12 + i * 1.6);             // left to right, all standing by frame 30
+          return <line key={m.label} x1={cx(i)} x2={cx(i)} y1={Y(0)} y2={Y(m.value * t)} stroke={m.hi ? P.cardinal : P.mark} strokeWidth={5} />;
+        })}
+        <line x1={xc} x2={xc} y1={g.chartTop + 8} y2={Y(0)} stroke={P.ink} strokeWidth={2.5} strokeDasharray="9 8" opacity={tc} />
+      </svg>
+      {spec.months.map((m, i) => {
+        const t = ramp(f, -10 + i * 1.6, 12 + i * 1.6);
+        return <div key={m.label} style={{ position: "absolute", left: cx(i) - 14, top: Y(m.value * t) - 14, width: 28, height: 28, borderRadius: 14, background: m.hi ? P.cardinal : P.mark, opacity: t > 0.02 ? 1 : 0 }} />;
+      })}
+      <Txt x={xc - 16} y={g.chartTop + 8} anchor="right" o={tc} style={{ textAlign: "right", lineHeight: 1.2 }}>
+        <div style={{ fontSize: 27, color: P.ink }}>{spec.cutText}</div>
+        <div style={{ fontSize: 22, color: P.captions }}>{spec.cutSub}</div>
+      </Txt>
+      <Txt x={gx} y={g.chartTop + 8} anchor="center" o={ramp(f, 50, 66)} style={{ textAlign: "center", lineHeight: 1.15, color: P.cardinal }}>
+        <div style={num(40, P.cardinal)}>{spec.groupText}</div>
+        <div style={{ fontSize: 24 }}>{spec.groupSub}</div>
+      </Txt>
+      {spec.months.map((m, i) => (i % 2 === 0 || i === n - 1 ? <Txt key={m.label} x={cx(i)} y={g.axisY + 12} anchor="center" style={{ fontSize: 23, color: P.captions }}>{m.label}</Txt> : null))}
+    </Shell10>
+  );
+};
+
+// ---- 14. waffle: a grid of equal squares, one square a fixed amount, filled in reading order: the first part grey, the
+// second cardinal; one large share under the grid -------------------------------------------------------------------------
+type WaffleSpec = Base10 & { nBefore: number; nAfter: number; bigText: string; bigSub: string };
+export const Waffle10: React.FC<{ spec: WaffleSpec }> = ({ spec }) => {
+  const f = useCurrentFrame();
+  const g = layout(spec);
+  const N = spec.nBefore + spec.nAfter, gap = 5;
+  const availW = W, availH = g.axisY + 46 - g.chartTop - 130;      // room under the grid for the share
+  let best = { c: 10, s: 0 };
+  for (let c = 8; c <= 30; c++) {
+    const r = Math.ceil(N / c), s = Math.min(availW / c, availH / r);
+    if (s > best.s) best = { c, s };
+  }
+  const { c } = best, s = best.s, rowsN = Math.ceil(N / c);
+  const gridH = rowsN * s, y0 = g.chartTop;
+  return (
+    <Shell10 spec={spec}>
+      {Array.from({ length: N }, (_, i) => {
+        const t = ramp(f, -10 + (i / N) * 34, -4 + (i / N) * 34);      // the squares fill in reading order by frame 30
+        const col = i % c, row = Math.floor(i / c);
+        return <div key={i} style={{ position: "absolute", left: L + col * s, top: y0 + row * s, width: s - gap, height: s - gap, background: i < spec.nBefore ? P.mark : P.cardinal, opacity: t, transform: `scale(${0.5 + 0.5 * t})` }} />;
+      })}
+      <Txt x={L} y={y0 + gridH + 24} o={ramp(f, 44, 60)} style={{ display: "flex", alignItems: "baseline", gap: 18, color: P.cardinal }}>
+        <span style={num(72, P.cardinal)}>{spec.bigText}</span>
+        <span style={{ fontSize: 27, whiteSpace: "normal", width: W - 200, color: P.ink, lineHeight: 1.2 }}>{spec.bigSub}</span>
+      </Txt>
+    </Shell10>
+  );
+};
+
+export const POSTS1210_TYPES = ["slope", "strip", "columns10", "area10", "dayline", "calendar", "steps10", "squares10", "changes10", "drop10", "tide24", "hbars10", "lollipop10", "waffle10"];
 export const Posts1210: React.FC<{ spec: any }> = ({ spec }) => {
   switch (spec.type) {
+    case "lollipop10": return <Lollipop10 spec={spec} />;
+    case "waffle10": return <Waffle10 spec={spec} />;
     case "tide24": return <Tide24 spec={spec} />;
     case "hbars10": return <HBars10 spec={spec} />;
     case "changes10": return <Changes10 spec={spec} />;
