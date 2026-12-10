@@ -24,7 +24,7 @@ How each is measured (docs/methods/research_editor.md, "The film"):
   empty       the final frame is cut into squares a twelfth of its short side
               (144 squares for a square film). The background is the frame's most
               common colour. A pixel is drawn when it differs from the background
-              by more than 60 of 255 in some channel, so a faint grid line is not
+              by more than 40 of 255 in some channel, so a faint grid line is not
               "drawn". A square with under 0.4% of its pixels drawn is empty.
 
 It also reports, without failing on it, the share of all the change of seconds
@@ -62,7 +62,7 @@ EMPTY_MAX = 0.25        # more than this share of the final frame empty fails
 LONG_SIDE = 540         # frames are compared at this long side
 GREY_MOVE = 24          # a pixel changed when its grey value moved by more than this
 STILL_SHARE = 0.0002    # under this share of pixels changed: almost no change
-INK_MOVE = 60           # a pixel is drawn when it differs from the background by more
+INK_MOVE = 40           # a pixel is drawn when it differs from the background by more
 CELLS_SHORT = 12        # squares along the short side
 CELL_DRAWN = 0.004      # a square with under this share of drawn pixels is empty
 FRONT_S = 1.5
