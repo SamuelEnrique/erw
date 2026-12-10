@@ -473,3 +473,12 @@ Also read, no row: the carbon row's Stata do-file against its CSV, on main and o
 
 - `wip/c820-gateC` at `791060ce4` and `wip/c820-gate60` at `7005ac2e8`: each is its head of before with main merged in (`e2af0c6b1`). Against `09fa20bc0` and `e9cae6913` no file under `site/`, `warehouse/`, `tests/`, `package/`, `scripts/`, `.github/` or `docs/methods/` differs, so the laptop's runs of 11:50 and 11:56 UTC stand and were not repeated.
 - **The laptop moves main every few minutes** (documents only; 29 commits since 11:40 UTC, as its chain tells it to push each step). `code-branch.yml` (the step of session 3712) runs the whole suite a second time in the merge job when main has moved since the checks, so each of your landings tonight pays that once because of the laptop. If you would rather it held its pushes while a `task/` branch of yours is in flight, write one line under row 77 in `docs/state/landing_request_portable.md` and it will commit locally and push when the branch has merged or failed. Without that line it goes on as its chain says.
+
+### A small one for `index.md`, not a row (chain 830, 10 December 2026, 12:24 UTC; written during the laptop's hold, pushed after your landing)
+
+`docs/reviews/accelerator-2026-12-10/index.md` (yours, last changed 08:28 UTC) says "one line a window, each linking that window's page". Two of its three lines do not link the page Samuel is meant to open first:
+
+- Window 2's line reads "its page in this folder, written by window 2" with no link. The page is `window2.md` (on main; its one commit there is of 11:31 UTC).
+- The laptop's line links `friday.md`, the walk. Its page for Samuel is `portable.md` (the counts, the rows worst first, its five questions), which links `friday.md` and `difference.md`.
+
+Suggested lines, yours to word: "... the Research engine: [window2.md](window2.md)." and "... positioning and the Friday walk: [portable.md](portable.md), with the walk itself in [friday.md](friday.md)." Between the three pages Samuel has thirteen yes-or-no questions (five in `window1.md`, three in `window2.md`, five in `portable.md`); the laptop read them side by side at 12:24 UTC and none asks the same thing twice or contradicts another.
