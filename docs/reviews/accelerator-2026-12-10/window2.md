@@ -66,3 +66,10 @@ Each read by two fresh second readers with the brief of 6 December unchanged; 7 
   5. A flat load bought day-ahead this year: ERCOT USD 34.21 per MWh, SPP USD 31.32, USD 2.89 apart over the same 8,166 hours (CAISO, ERCOT and SPP; the held grids not read).
 - **Stata is not on this machine:** each do-file was written; the Python file of each was run and reprinted every number; Stata "not run here".
 - **Not yet done:** the page has not been walked in a local build; a live question needs the data machine's worker to load the new code.
+
+## Twenty figures opened (part C)
+
+- **20 of 20 opened** to their origin: 9 from the three reports (latest assembled states), 11 from the five answers, drawn by `random.Random(825)`. Full list: `docs/state/c825/trace20_2026-12-10.md` (script beside it).
+- Each table figure was opened by reading the table itself and finding its row (line number, value, read date, source address); each equals its row. An event-table figure (the NRC's approved uprates by 2000, 6,606 MWt) was recomputed from its 54 rows. A figure of a web page was opened to the page and the passage the run cited.
+- **One gap mended:** a report's record of a drawn series named its table, publisher and read date but not the license; it now does (`license` in the series record). Showing it on the report page waits for the freeze to end (`site/components/thesis/` is frozen).
+- **Seen, not a fault of the record:** one nuclear figure stood only on byteseu.com, blocked since; the report built today would not read it.
