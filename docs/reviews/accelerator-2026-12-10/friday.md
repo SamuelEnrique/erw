@@ -2,6 +2,23 @@
 
 Written by the portable laptop (chain 830, session 15402) on 10 December 2026. For Samuel. Everything here is in the internal view, from his own account.
 
+## The five minutes on one screen
+
+"A developer is deciding whether to build a 100 MW, 4-hour battery in Texas. What did that battery earn last year, and does it pay back?" Everything below is that one decision. Each row is written out in full under "The path"; nothing here is new.
+
+| Time | Where | Do | The figure | Needs |
+|---|---|---|---|---|
+| 0:00 | `/cost-of-power/battery?grid=ercot&dur=4&strat=foresight&mw=100` | scroll to "What did it earn?", then "Is it worth building?"; then "Price years": 2023 | USD 80.40 per kW; NPV USD -58.39 million. With 2023's prices: NPV USD 170.06 million, IRR 45.3 percent | production today |
+| 1:15 | the same page, "After tax, to an operator's depth" | type 2026, 0.92 and 0 | NPV USD -40.67 million with the 30 percent credit sold at 0.92; IRR to equity -6.0 percent | production today |
+| 2:30 | the same page, the row "CO2 avoided, last twelve months" | read it | "about 4,500 t a year, at average rates" (the row prints 4,502 t) | window 1's branch landed |
+| 3:15 | `/internal/decisions`, open in its own tab with the record made beforehand | switch to the tab | worked record 1: West hub NPV USD -2,675,429, Houston USD -7,196,025; West is better by USD 4.5 million; the carbon of the two is about the same | window 1's branch landed |
+| 4:00 | `/internal/research`, "Five questions, answered", the second card | scroll; type nothing | half of a 2-hour Texas battery's discharge revenue in 2025 came in 178 of its 730 discharge hours | window 2's branch landed |
+| 4:40 | `/ask` | the first example, then "Ask" (up to two minutes: ask it once that morning) | 8,927 MW of large loads approved to energize, with its table and query | production today |
+
+**Five things not to do:** do not set "Cycles a day" to 0.5; do not read out the count on the Decisions page (869 MW, 448,220 t); do not say West "avoids more carbon"; do not type into either Research box or hand over the keyboard; do not press Ask's second example. Why, for each, is under "What not to click on Friday".
+
+**If a branch has not landed:** step 3, show the method note and say "built this week, in review"; step 4, the battery tab's own "Scenario B"; step 5, a chosen card on `/research`. Each fallback is written under its step.
+
 **How this was read.** As an outside reviewer who asks one thing of every screen: what decision does this serve, for whom, and can I already get it elsewhere. Then as someone trying to break it. A local build of main at `1ba2a950a`, served on the laptop at 09:02 UTC, the internal view, 1280 px, never production. Every control of the battery tab was driven to its ends by script; the page's text at each state is kept on the laptop (`runs/c830/walk/`). The figures below are what that build printed on 10 December. A figure built from the last twelve whole months moves when a new month completes. **For ERCOT that cannot happen before Friday** (found at 10:31 UTC): the tab's months are November 2025 to October 2026 and stay there, because ERCOT's day-ahead ancillary prices end on 30 October in the warehouse and are not asked for again under the ruling of 6 November (ERCOT's robots file disallows the path they come from). So the figures of steps 1 to 4 stand on Friday as written, unless a table is corrected in between: read them once on the day all the same.
 
 **What is walked and what is not, as of 10:26 UTC.**
