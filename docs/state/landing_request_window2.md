@@ -173,3 +173,58 @@ Read and right: no model is called; a table marked "license needed" is read only
 | FV9 | `q_battery_half_revenue.py` and `q_premium_batteries.py` (`HUB = "HB_BUSAVG"`), beside `q_flat_load_spread.py` (`HB_HUBAVG`) | Two cards price at `HB_BUSAVG` and call it "ERCOT's hub average"; the third prices at `HB_HUBAVG` under the same words ("ERCOT hub average") | They are two settlement points. Main's own note keeps them apart (`docs/methods/ercot_peak_premium.md`: HB_HUBAVG is "ERCOT's average of the four", HB_BUSAVG "ERCOT's average over the hubs' buses", and "The thesis uses HB_HUBAVG"), and the battery tab prices at HB_HUBAVG. On Friday the battery card of Research follows the battery tab on the same screen: one name, two points, and a premium that is not the one the peak-premium page shows for its default hub | One point for the three cards (HB_HUBAVG, as the tab and the peak-premium page), or each card's words naming the point it uses as the note names it ("bus average") | open |
 
 Read and right in the same modules: the flat-load card prices every hub over exactly the same hours and writes the count (the care record 2 of the Decisions page lacks, row FW10 for window 1); the battery card says in its own words that its revenue is the two dearest hours' payments with no charging cost and "is not the ERW battery tool's revenue"; the curtailment card names a window that misses a month and does not compare it; the premium card says "no cause is written".
+
+### The typed path's page, read on the branch before it lands (chain 830, 10 December 2026, 10:17 UTC)
+
+`wip/c825` at `4364ff825`: `site/app/internal/research/page.tsx`, `ResearchAsk.tsx`, `ask/route.ts`, `site/data/research/answers.json` (computed 2026-12-10T10:11:08Z), the worker's new branch in `warehouse/analysis/findings/worker.py`. Read as code; not seen on a build (the laptop has had under 900 MB free since 09:59 UTC).
+
+| # | Where | What it does | Why it is a fault | What to do | State |
+|---|---|---|---|---|---|
+| FV10 | `/internal/research`, the box "Ask", on the day it lands | A typed question is queued (`analysis_request`, finding `research_question`) for the data machine's findings worker, and the page reads the row every 15 seconds. The worker's loop is the file that learns the new kind (`worker.py`), and main's own words are: "a change to worker.py itself needs the worker restarted" (`fresh_code`). The loop that is running today takes every queued row but `reader_question` and hands it to `run_finding.run`, which holds no finding of that name | Between the landing and a restart of the task "ERW findings worker" on the data machine, a question typed in the room does not come back as an answer. The page's line while it waits is "queued: it waits for the data machine's worker", with no time and no word that the five stored answers below need no waiting. With a current worker the wait is up to a minute for the loop's turn (`--loop 60`), the engine's run, and up to 15 seconds for the page | The restart written as a step of the landing (and `worker.py --status` read after it); on the page, beside the box: how long an answer takes, and "the five below are stored and need no wait". The queue's own limit, 24 requests a day (`p_per_day`), is shared with every other request and worth a word too | open |
+
+Read and right: the page is closed without the internal cookie and the costs token; the route takes 8 to 300 characters, refuses another site's page, and calls no model; a stored answer carries its rows, each table's publisher, license and read day, and its three files; the five stored answers were each "asked three times in three wordings" and each headline number hand-checked by another route, the page says. One of them agrees with a figure elsewhere on Friday's path: the stored answer on large loads gives ERCOT's 8,927 MW approved to energize in the report of 19 June 2026, which is the figure Ask's first example returned on 6 December (`site/lib/chat/starters.ts`).
+
+### Row FV9 sized, and a stored answer checked by another route (chain 830, 10 December 2026, 10:19 UTC)
+
+Read from the live set, read only, table `ercot_peak_premium_annual`, variable `peak_minus_midday_median`, USD per MWh (ERCOT's prices are public; `runs/c830/premium_two_hubs.py` on the laptop):
+
+| Year | HB_BUSAVG | HB_HUBAVG |
+|---|---|---|
+| 2019 | 0.52 | 0.49 |
+| 2022 | 13.68 | 13.65 |
+| 2023 | 5.68 | 6.50 |
+| 2024 | 8.29 | 8.93 |
+| 2025 | 13.65 | 14.52 |
+
+- **The stored answer is right for the point it uses.** The card of question 1 says USD 0.52 in 2019, USD 13.65 in 2025 and a highest year of 2022 at USD 13.68: all three are the live set's figures at `HB_BUSAVG`.
+- **FV9 is not only a word.** At `HB_HUBAVG`, the point the peak-premium page opens on and the battery tab prices at, 2025 is USD 14.52 and is the highest year; 2022 is USD 13.65. So the card's sentence "its highest year was 2022, at USD 13.68" is true at the bus average and false at the hub average, under the words "ERCOT's hub average". A reader who opens the peak-premium page beside the card sees 14.52 where the card says 13.65, and a different peak year. The card's main finding does not turn on it: at either point the premium did not fall as the fleet grew.
+- The partial year differs a little between the stored card (USD 13.97 "so far in 2026") and the live set at 10:19 UTC (13.89 at `HB_BUSAVG`): a partial year moves with each load, and the card says it is partial.
+
+### Two more stored answers checked by another route, and one row from their source lines (chain 830, 10 December 2026, 10:21 UTC)
+
+Read from the live set, read only (`runs/c830/live_two_answers.py` on the laptop; both tables are public):
+
+- **Large loads, right to the digit.** `ercot_large_load_status`: 8,927 MW approved to energize and 3,675 MW at the highest hour together in the report of 19 June 2026 (41.17 percent); 6,874 MW and 3,441 MW in the report of 28 May 2025 (50.06 percent); twelve reports with both figures. The card says the same.
+- **Curtailment, right to the digit.** `iso_curtailment_monthly`, `curtailed_wind_mwh` plus `curtailed_solar_mwh`: CAISO 5,628,407.299 MWh over 2025-12 to 2026-11 against 3,435,092.969 MWh over 2023-12 to 2024-11; SPP 13,228,524.618 against 15,623,139.756. The card says the same, and its percentages follow.
+
+| # | Where | What it does | Why it is a fault | What to do | State |
+|---|---|---|---|---|---|
+| FV11 | every card's source line, table lines and CSV header (`common.table_line`, `engine.py` line 165) | A table's publishers are every publisher the license register lists for the table, not the ones the answer read, and the license is the table's. So: (a) the fifth card (the flat load, three public grids) reads "CAISO; ISO-NE; MISO; NYISO; SPP ... license needed; read 2026-11-30" and "CAISO; ERCOT; MISO; SPP ... license needed; read 2026-12-10" under its figures; (b) the third card reads "Source: CAISO; ERCOT; SPP" one line from its own sentence "ERCOT's is not among them" (the table holds two grids; coverage says 2) | (a) A reviewer who reads the line takes it that the figure above was computed from three held grids' prices, and that MISO was read on 10 December. Neither is so: the card's own words say the held grids are not compared, and MISO has not been requested since 4 October (`paused_sources.csv`). The line contradicts the card and misstates the pause on the one page that will be shown to a funder. (b) is the same cause, harmless in itself | `may_read` already takes `reads`, the publishers a module reads: name those in the line ("CAISO and SPP rows of `iso_hub_prices_history`; the table also holds grids under a license, not read here"), and give the read day of the rows read, which each row already carries | open |
+
+The same wording on window 1's decision page is row FW12 ("public (license needed)"). Not checked here by another route: question 2 (the live set holds ERCOT's prices from October 2026 only, and the card is of 2025) and question 5 (it reads two tables that also hold licensed grids; the laptop read none of them).
+
+### The card shown on Friday, recounted from its own rows (chain 830, 10 December 2026, 10:35 UTC)
+
+Not a row. `friday.md` step 5 shows the second stored card. The laptop cannot check it against its source (the live set holds ERCOT's hourly prices from October 2026 only), so it recounted the card's sentence from the card's own CSV text with separate code (the csv module; `runs/c830/half_revenue_recount.py`): 730 rows, two for each of 365 days, four intervals in every hour; USD 57,864.64; half reached at 178 hours on 108 days; threshold USD 88.20; dearest USD 1,588.81; May 17.0 percent of the half; the hour starting 19:00 on 44. All as the card says.
+
+Three sums from the same rows that the card could carry, since a reviewer's next question is how concentrated the pay is: the dearest 10 hours hold 12.3 percent of the year's pay, the dearest 20 hold 16.7 percent, the dearest 73 (a tenth of the hours) 31.3 percent. `friday.md` gives them to Samuel as the laptop's count from the card's CSV.
+
+### The branch will not pass the gate as it stands: one test (chain 830, 10 December 2026, 10:38 UTC)
+
+**First in weight of every row here, because step 5 of Friday's path exists only if `wip/c825` lands.**
+
+| # | Where | What it does | Why it is a fault | What to do | State |
+|---|---|---|---|---|---|
+| FV12 | `tests/test_session5171.py`, `READS_THE_DISK`, against `site/app/internal/research/page.tsx` (`wip/c825` at `71ba8b1c5`) | The new page reads a file from the disk (`path.join(process.cwd(), "data", "research", "answers.json")`, then `fs.readFileSync`), and the test that lists every file of the site's server that reads the disk does not name it. Run by the laptop at 10:38 UTC on a local merge of `wip/c820f-curtail` (`aad28bea1`), `wip/c825` and main: `test_the_files_that_read_the_disk_are_the_listed_ones` fails with "Lists differ: ['app/internal/research/page.tsx'] != []". The branch's own copy of the test has no line for the page (`git grep` on `origin/wip/c825`: none), so it fails on the branch alone too | The gate runs the whole suite before a landing; this test stops it. The page's path is fixed and no visitor's words reach it, so the mend is the listing, not the page | One line in `READS_THE_DISK`: `"app/internal/research/page.tsx": 'path.join(process.cwd(), "data", "research", "answers.json")'`, with its comment, as the test's message asks ("read how it names what it reads, then list it") | open |
+
+What passed in the same run, on the same local merge (59 passed, 1 skipped, the 1 failure above): `test_session408.py`, `test_session5160.py` and the rest of `test_session5171.py` (the tests that walk the site's pages and routes), `test_session15003.py`, `test_session15004.py`, `test_session15005.py` (window 1's) and `test_session15210_research.py` (window 2's). So the two windows' branches merge cleanly with each other and with main (`git merge-tree`, exit 0), and on that merge these seven files have this one failure. Not the whole suite: the laptop does not run it (too little memory; stopped once by Claude Code at 09:39 UTC and not started again).
