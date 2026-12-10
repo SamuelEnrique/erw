@@ -85,28 +85,28 @@ One line each; the detail is in the list under this one and in the two windows' 
 **On the path, and what `friday.md` does about each until it is mended:**
 
 1. **FV7 (W2). A typed question about another place or measure gets a confident card about something else.** The path types nothing.
-2. **FW11 (W1). The count on the Decisions page (869 MW, 448,220 t) is three worked examples, every megawatt twice.** Not read out.
-3. **FW16 (W1). The CO2 row's sign at half a cycle a day is the model's day boundary;** at the default the 4,502 t is understated by about 5 percent. Cycles stay at the default.
+2. **FW11 (W1). The count on the Decisions page (869 MW, 448,220 t) is three worked examples, every megawatt twice.** Not read out. *Mended on W1's branch at 10:39 UTC, not landed.*
+3. **FW16 (W1). The CO2 row's sign at half a cycle a day is the model's day boundary;** at the default the 4,502 t is understated by about 5 percent. Cycles stay at the default. *Mended on W1's branch at 10:39 UTC, not landed.*
 4. **FW1 and FW13 (W1). Three NPV conventions in five minutes and no line joining them** (USD -58.39 million, -40.67 million, and record 1's). The sentence is in steps 2 and 4.
 5. **FV11 (W2). A Research card's source line names held grids and "MISO ... read 2026-12-10"** under figures of public grids. The path stays off the fifth card.
 6. **FV10 (W2). A typed Research question waits on the data machine's worker,** which needs a restart after the landing. The path shows stored cards.
-7. **FW15 (W1). A battery record's dollars are over the project's life and its tons over one year.** Nobody divides one by the other.
-8. **FW14 (W1). A record of a financing comparison reads "0 t CO2" and does not say why.** The record of step 4 changes the efficiency.
-9. **FW10 (W1). Record 2's carbon difference is over unequal hours.** The path shows record 1.
+7. **FW15 (W1). A battery record's dollars are over the project's life and its tons over one year.** Nobody divides one by the other. *Mended on W1's branch at 10:39 UTC, not landed.*
+8. **FW14 (W1). A record of a financing comparison reads "0 t CO2" and does not say why.** The record of step 4 changes the efficiency. *Mended on W1's branch at 10:39 UTC, not landed.*
+9. **FW10 (W1). Record 2's carbon difference is over unequal hours.** The path shows record 1. *Mended on W1's branch at 10:39 UTC, not landed.*
 10. **FV9 (W2). Two cards call ERCOT's bus average "the hub average";** the first card's highest year differs from the peak-premium page's. Not opened side by side.
 11. **FW2 (W1). "Credit sold at USD 1.0120 per dollar"** in the after-tax panel's third table at a price of 0.92.
 12. **FW5 (W1). The battery tab is wider than a 1280 px window.** Present at 1440 px or wider.
 13. **FW3 and FW4 (W1). The after-tax panel takes any input; IRR "none" for two different cases.** Nothing is typed past the ends.
-14. **FW12 (W1). "public (license needed)" in the sources of a record** whose figures are public.
+14. **FW12 (W1). "public (license needed)" in the sources of a record** whose figures are public. *Mended on W1's branch at 10:39 UTC, not landed.*
 15. **FV8 (W2). "NY", "Chicago", "Boston" and "PJM" pass the refusal for held grids** (no held figure is shown).
 16. **FW19 (W1). The battery tab does not say that ERCOT's months stopped at October 2026, or why.** Step 1 has the sentence.
 17. **FV1 (W2). Thesis Builder's "Finished reports" are not finished.** Not opened.
 
 **Off the path:**
 
-18. **FW8 (W1). The CO2 row turns to "not held" when a grid's months roll.** Cannot show on Friday for either grid; California's next roll is in January.
+18. **FW8 (W1). The CO2 row turns to "not held" when a grid's months roll.** Cannot show on Friday for either grid; California's next roll is in January. *Mended on W1's branch at 10:39 UTC, not landed.*
 19. **FW18 (W1). The two tabs name one carbon figure two ways.** Which words is yours.
-20. **FW9 (W1). For SPP the CO2 row vanishes with no word.**
+20. **FW9 (W1). For SPP the CO2 row vanishes with no word.** *Mended on W1's branch at 10:39 UTC, not landed.*
 21. **FV5 (W2). Two library cards on batteries and curtailment with opposite signs and no line joining them.**
 22. **FV3 (W2). Thesis Builder's runs list: 70 rows, six failed, one "Running" since 4 December.**
 23. **FV2 (W2). A lead sentence no person would write** ("a rise of 6,186%").
@@ -166,7 +166,7 @@ On frozen reviewer pages, for after 20 December (listed in `friday.md`, nothing 
 
 ## The walk
 
-[`friday.md`](friday.md): the five-minute path in six steps, with what not to click. Three of its steps are walked and written (the battery decision, the same after tax, Ask); the CO2 row is checked from window 1's files and waits for a browser read; the decision record and Research's typed answer wait for windows 1 and 2 to push them. It is read again at the end of the night. (09:50 UTC: the decision record is now written from window 1's branch, with record 1's figures: a 100 MW, 2-hour battery at ERCOT's West hub against Houston, NPV USD -2.68 million against USD -7.20 million after tax, 637 t against 501 t of CO2 avoided. Research's typed answer still waits.)
+[`friday.md`](friday.md): the five-minute path in six steps, with what not to click. Three of its steps are walked and written (the battery decision, the same after tax, Ask); the CO2 row is checked from window 1's files and waits for a browser read; the decision record and Research's typed answer wait for windows 1 and 2 to push them. It is read again at the end of the night. (09:50 UTC: the decision record is now written from window 1's branch, with record 1's figures: a 100 MW, 2-hour battery at ERCOT's West hub against Houston, NPV USD -2.68 million against USD -7.20 million after tax, 637 t against 501 t of CO2 avoided. Research's typed answer still waits.) (10:47 UTC: on window 1's mended branch those tons are 2,473 t against 791 t, and the CO2 row 4,721 t; `friday.md` carries both sets and says how to tell which landed.)
 
 **The one sentence for the room, from the walk:** at last year's prices the default battery (100 MW, 4 hours, ERCOT) does not pay back, with or without the credit, and the page says so. With 2023's prices it does (NPV USD 170.06 million). A tool that says no, and shows which assumption turns it to yes, is what the path shows.
 
