@@ -11,12 +11,12 @@ Written by the portable laptop (chain 830, session 15402) on 10 December 2026. F
 | 1. The battery decision, before tax | yes, every control | main |
 | 2. The same decision after tax | yes, every input to its ends | main |
 | 3. Tons of CO2 on that decision | the method, the page's code, the data file and the replication read and run; the page's row not yet seen in a browser (the laptop has had too little memory for a second build since 09:11) | window 1's branch `wip/c820d-carbon` |
-| 4. The decision record (Decisions) | no page yet; the three worked records' builder and file read as code | window 1's branch `wip/c820e-decisions` |
+| 4. The decision record (Decisions) | the page's code and method note read, and the three worked records printed by the branch's own script (09:48 UTC); not yet seen in a browser | window 1's branch `wip/c820e-decisions` |
 | 5. Research answering a typed question | no: `/internal/research` is not pushed yet; today's box read from window 2's own account | window 2 |
 | 6. Ask, one question whose answer cites its table | the page read; no question asked (the laptop's model spend is USD 0 and its build holds no model key) | main |
 | A finished Thesis Builder report | none exists yet (window 2's count at 09:28 UTC: the night's second try scored 6 and 6 against a bar of 7; a third is with its readers) | window 2 |
 
-The faults are rows for the owning windows, worst first: nine for window 1 (`docs/state/landing_request_window1.md`, FW1 to FW9; the last two from its branches' code) and six for window 2 (`docs/state/landing_request_window2.md`, FV1 to FV6). The laptop changed nothing on any page. Which are mended is kept in `portable.md`.
+The faults are rows for the owning windows, worst first: thirteen for window 1 (`docs/state/landing_request_window1.md`, FW1 to FW13; FW8 to FW13 from its branches' code) and six for window 2 (`docs/state/landing_request_window2.md`, FV1 to FV6). The laptop changed nothing on any page. Which are mended is kept in `portable.md`.
 
 ## Before the meeting
 
@@ -90,13 +90,27 @@ Built by window 1 tonight, on `wip/c820d-carbon`; on the page only after it land
 
 ### 4. The decision, written down (3:15 to 4:00)
 
-Window 1's Decisions page: no page pushed as of 09:32 UTC. Its branch `wip/c820e-decisions` holds the builder of three worked records and their file (`warehouse/derived/decision_records.py`, `site/data/decisions/worked.json`), read as code. The three questions, in the file's own words:
+Window 1's branch `wip/c820e-decisions` holds the page since its commits of 09:35 to 09:38 UTC: `/internal/decisions`, and a button "Record this comparison" on the battery tab (under it, once pressed: "Kept in this browser." with a link "Decisions"). Not landed, and not yet seen on a build by the laptop (too little memory); what follows is from the branch's method note (`docs/methods/decision_record.md`), its page file, and its own printout of the records (`site/scripts/c820-decisions-print.mjs`, run on the laptop at 09:48 UTC).
+
+- **Address, once it lands:** `https://erw-flame.vercel.app/internal/decisions` (no menu link: by its address, or from `/internal/pages`).
+- **Click:** on the battery tab of steps 1 to 3, with scenario B set, press "Record this comparison"; then open the address above **in the same browser**. A record a reader makes is kept in that browser only and is sent nowhere, so a record made on another machine will not be there.
+- **See:** the record just made, then three worked records, each with two options side by side (place, MW, dollars, tons, "B less A"), every table read with its publisher and read time, a line to copy as a citation, and under each difference the words "Modeled. A difference, not a saving."
+- **The figure on the day, worked record 1** (a 100 MW, 2-hour battery, November 2025 to October 2026, after tax): at ERCOT's West hub NPV USD -2,675,429 and 637 t of CO2 avoided; at the Houston hub USD -7,196,025 and 501 t; B less A USD -4,520,597 and -136 t. West is the better of two that do not clear the hurdle, and it avoids more carbon. That sentence is the proposal's measurement in one line: megawatts, place, dollars, and the carbon difference against the alternative.
+
+**Four things to know before he asks (rows FW10 to FW13 for window 1):**
+
+- **Do not read out the line of the count.** It says "869 MW across both options of each" and "448,220 t CO2 between the options". The megawatts are every project twice, and 98 percent of the tons is the gap between Texas's and California's grids for a 300 MW load in record 2. The page says "not savings"; the room will remember the number.
+- **Record 2's carbon difference is over unequal hours** (Texas 8,664 held, California 8,448), so California's advantage is overstated by about 9,000 t of 440,025. Stay on record 1.
+- **"public (license needed)"** stands in the License cell of three price tables in the sources. The figures shown are ERCOT's and CAISO's, which are public; other grid operators' rows of those tables are held.
+- **Record 1's NPV is a third convention** (a tax-paying owner claiming the credit), beside the tab's headline (no credit) and the tab's panel (a standalone project selling it). If he asks why -2.7 million here and -58 or -41 million before: this is a 2-hour battery at a hub's own price, with the credit claimed.
+
+The three worked questions, in the file's own words:
 
 1. "Where does a 100 MW, 2-hour battery in Texas earn more after tax, and what does each do to CO2?" (two ERCOT hubs, West and Houston).
 2. "A 300 MW flat load: Texas or California? The cost of power, the wait where it is held, and the CO2."
 3. "A 50 MW flexible load in California: run only in the hours of curtailment, or take the same energy flat?"
 
-Each is a choice between two things with megawatts, a place and a carbon difference: the proposal's measurement, as a record. The first is the one to show: it continues steps 1 to 3 on the same page's model. The address, the click and the figures come from `docs/reviews/accelerator-2026-12-10/window1.md` when the page exists; this step is filled in at the laptop's re-read at the end of the night, and no figure of the records is written here before it has been seen on a build.
+Each is a choice between two things with megawatts, a place and a carbon difference: the proposal's measurement, as a record. The first is the one to show: it continues steps 1 to 3 on the same page's model. This step is read again on a build when the laptop has the memory, and against `docs/reviews/accelerator-2026-12-10/window1.md` when window 1 writes it.
 
 **Fallback that exists today:** the battery tab's own A and B. In the "Financing" box press "Scenario B", set "Investment tax credit" to 30, and the table "Scenarios A and B" shows both columns with "What differs" under them. Read on the build with the credit set on one scenario: NPV USD -27.67 million with a 30 percent credit against USD -58.39 million without (USD -17.43 million at 40 percent, USD -7.19 million at 50). The address then carries the scenario and can be sent to someone.
 
