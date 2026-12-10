@@ -972,7 +972,9 @@ MARKET_STAGES = ("market research", "market research companies", "market structu
 # reading pass, only for one short pass on what the kept research lacks; its two structure calls read the notes of
 # several runs, so each may cost more than a plain run's. Measured on the runs of 6 December (a structure call about
 # USD 3 a million tokens read and 15 written): three runs' notes and cited sources are about 49,000 tokens read.
-POOLED_USD = {"market research gaps": 0.18, "market structure": 0.27, "market structure rest": 0.24, "series pick": 0.02,
+# Chain 825: measured on the pooled runs of 10 December, each structure call cost about USD 0.14; the two ceilings are
+# lowered so that the pass asking whether the companies still operate fits under the same USD 0.80.
+POOLED_USD = {"market research gaps": 0.18, "market research companies alive": 0.06, "market structure": 0.22, "market structure rest": 0.20, "series pick": 0.02,
               "market write": 0.06, "policy pick": 0.03}
 CONNECTOR_NOTE = "Connect PitchBook or Harmonic to fill this"
 COMPANY_COLUMNS = ["Company", "What it sells", "Founders", "Stage", "Raised", "Investors", "Founded", "Location", "Signal", "Source"]
