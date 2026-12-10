@@ -1859,7 +1859,7 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         "leave it out; never as today's. Say what kind of thing a series counts (power plants, reactors, utilities' "
         "purchases), so that no reader takes a neighbouring measure for the niche's own. "
         f"Then: timing, two sentences of evidence that the market is {tim['stage']}: the stage is printed beside them, so "
-        "never write \"the market is ...\" or name the stage; give the two facts that show it; capital, two sentences on where money goes, from the rows: the first on the largest public money (loans, awards), the second on the largest private rounds when the rows hold any, each with its amount and month; incumbents, one sentence on who the "
+        "never write \"the market is ...\" or name the stage; give the two facts that show it; capital, two sentences on where money goes, from the rows: the first on the largest public money (loans, awards, grants of a government) when the rows hold any, and nothing of public money when they hold none (a private equity firm's commitment and a bank's loan are private money), the second on the largest private rounds when the rows hold any, each with its amount and month; incumbents, one sentence on who the "
         "companies are and what kinds they fall into (write \"companies\", never the word \"incumbents\").\n\n"
         + "\n\n".join(blocks) + "\n\nTiming evidence:\n" + "\n".join(f"- {e['text']}" for e in tim["evidence"][:8])
         + f"\n\nCapital rows:\n{cap_lines or 'none'}\n\nIncumbents:\n{inc_lines or 'none'}")
@@ -2862,6 +2862,12 @@ def largest_checked(fact, rounds, changed, log):
     kept = []
     for sent in sentences(fact["text"]):
         mine = usd_amounts(sent)
+        # chain 845 (storage run a58af6: "The largest public money in the rows is the Liminal Energy capital commitments of
+        # USD 200 million in January 2026, backed by private equity"): a sentence on public money that itself names
+        # private money is not written
+        if re.search(r"\bpublic money\b", sent, re.I) and re.search(r"\b(?:private equity|venture capital|private investors?|private credit)\b", sent, re.I):
+            log(f"    capital fact: a sentence on public money names private money; cut: {sent[:120]!r}")
+            continue
         if re.search(r"\blargest\b", sent, re.I) and mine:
             public = bool(re.search(r"\b(?:public|federal|government)\b", sent, re.I))
             more = [(a, where) for a, pub, where in pool if pub == public and a > mine[0] * 1.001]
@@ -3501,6 +3507,12 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             log(f"    last twelve months: {date!r} is outside the span, or the event names no known source; left out: {clean(e.get('what', ''))[:100]!r}")
             continue
         hit = next((w for w in outside if re.search(rf"\b{w}", clean(e.get("what", "")), re.I)), "")
+        # chain 845 (storage run a58af6: the launch of the Extended Day-Ahead Market, which the stage ranked first, was
+        # left out for the word "transmission" in its sentence): a word of the scope's out lines does not leave out an
+        # event the stage ranked first
+        if hit and any(y["date"][:7] == iso_of(date)[:7] and set(y.get("ids") or []) & set(ids) for y in first_ranked(r)):
+            log(f"    last twelve months: its sentence holds a word of the scope's out lines ({hit}) and the stage ranked it first; it stays: {clean(e.get('what', ''))[:90]!r}")
+            hit = ""
         if hit:
             log(f"    last twelve months: the scope leaves {hit}s out; left out: {clean(e.get('what', ''))[:100]!r}")
             continue
@@ -3879,7 +3891,7 @@ def out_of_scope(r, niche, sc, players, rounds, changed, log):
     if rec and getattr(r, "client", None) is None:      # assembled again: the run's own answers, by company and by event
         out_c = {n: rec["companies"][p["name"]][1] for n, p in enumerate(players, 1) if (rec.get("companies") or {}).get(p["name"], [True])[0] is False}
         out_e = {n: rec["events"][e["text"]["text"][:160]][1] for n, e in enumerate(changed, 1) if (rec.get("events") or {}).get(e["text"]["text"][:160], [True])[0] is False}
-        return _scope_apply(players, rounds, changed, out_c, stage_keeps(r, changed, out_e, log), log)
+        return _scope_kept(r, sc, players, rounds, changed, out_c, out_e, log)
     lines = "\n".join(f"- in: {clean(x.get('item', ''))}" for x in sc.get("in_scope") or []) + "\n" + \
         "\n".join(f"- out: {clean(x.get('item', ''))}" for x in sc.get("out_of_scope") or [])
     comp = "\n".join(f"{n}. {p['name']}: {p.get('kind', '')}; {p.get('role', '') if isinstance(p.get('role'), str) else ''}" for n, p in enumerate(players, 1))
@@ -3898,24 +3910,60 @@ def out_of_scope(r, niche, sc, players, rounds, changed, log):
     out_e = {x["n"]: clean(x.get("why", "")) for x in got.get("events") or [] if isinstance(x.get("n"), int) and x.get("in_scope") is False}
     r.scope_record = {"companies": {p["name"]: [n not in out_c, out_c.get(n, "")] for n, p in enumerate(players, 1)},
                       "events": {e["text"]["text"][:160]: [n not in out_e, out_e.get(n, "")] for n, e in enumerate(changed, 1)}}
-    return _scope_apply(players, rounds, changed, out_c, stage_keeps(r, changed, out_e, log), log)
+    return _scope_kept(r, sc, players, rounds, changed, out_c, out_e, log)
 
 
 _RULE_KIND = re.compile(r"^(?:order or decision|law, tax guidance|market design)")
 
 
-def stage_keeps(r, changed, out_e, log):
+def stage_keeps(r, changed, out_e, log, players=None, out_c=None):
     """Chain 845 (storage run 9406ae: the scope check left Treasury's Notice 2026-15 out of the year's list, "regulatory
     in nature and does not describe an event"; the stage had read it on the IRS's page and ranked it first): an order, a
     law, a tax guidance or a market rule the stage ranked first is the niche's own, and the scope check, which reads the
     line alone, does not leave it out."""
-    events = [y for y in getattr(r, "year_events", None) or [] if int(y.get("rank") or 3) == 1 and _RULE_KIND.match(str(y.get("kind") or ""))]
+    events = first_ranked(r)
     kept = dict(out_e)
     for n, e in enumerate(changed, 1):
         if n in kept and any(y["date"][:7] == e["date"][:7] and set(y.get("ids") or []) & set(e["text"]["sources"]) for y in events):
             log(f"    last twelve months: the scope check placed a rule the stage ranked first outside ({kept[n][:80]}); it stays: {e['text']['text'][:90]!r}")
             del kept[n]
+    # storage run a58af6: the same check left out Form Energy's round ("funding driven by data center demand") and kept
+    # the company's row, so the report gave the round in the row and not in Capital or the year's list: an event that
+    # opens with the name of a company the check kept inside is that company's, and stays
+    if players is not None:
+        inside = [p["name"] for n, p in enumerate(players, 1) if n not in (out_c or {})]
+        for n, e in enumerate(changed, 1):
+            who = next((x for x in inside if n in kept and e["text"]["text"].lower().startswith(x.lower() + " ")), "")
+            if who:
+                log(f"    last twelve months: the scope check placed an event of {who} outside ({kept[n][:80]}) and kept the company; the event stays: {e['text']['text'][:90]!r}")
+                del kept[n]
     return kept
+
+
+def first_ranked(r):
+    """The orders, laws, tax guidance and market rules the stage ranked first: the niche's own."""
+    return [y for y in getattr(r, "year_events", None) or [] if int(y.get("rank") or 3) == 1 and _RULE_KIND.match(str(y.get("kind") or ""))]
+
+
+def stage_keeps_company(r, sc, players, out_c, log):
+    """Chain 845 (storage run a58af6): a company the scope check placed outside stays when the scope's own lines name it
+    (its in-scope items or its sub-segments: "Thermal batteries such as Antora Energy's")."""
+    lines = " ".join(clean(str(x.get(k, ""))) for part in ("in_scope", "sub_segments") for x in sc.get(part) or [] if isinstance(x, dict) for k in ("item", "name", "what"))
+
+    def named(name, text):
+        return any(re.search(rf"\b{re.escape(k)}\b", text.lower()) for k in tb.corp_keys(name) if len(k) >= 4)
+    kept = dict(out_c)
+    for n, p in enumerate(players, 1):
+        if n in kept and named(p["name"], lines):
+            log(f"    company {p['name']}: the scope check placed it outside ({kept[n][:80]}); the scope's own lines name it; it stays")
+            del kept[n]
+    return kept
+
+
+def _scope_kept(r, sc, players, rounds, changed, out_c, out_e, log):
+    """The scope check's answers, less what the scope's own lines and the stage overrule, applied."""
+    out_c = stage_keeps_company(r, sc, players, out_c, log)
+    return _scope_apply(players, rounds, changed, out_c, stage_keeps(r, changed, out_e, log, players, out_c), log)
 
 
 def _scope_apply(players, rounds, changed, out_c, out_e, log):

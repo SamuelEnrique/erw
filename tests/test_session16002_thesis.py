@@ -285,6 +285,42 @@ class OneRoundOneRowAndAPlaceBeforeTheTotal(unittest.TestCase):
         self.assertEqual(sorted(R.sr.one_chart_a_measure({n: {"id": i} for n, i in ids.items()}, by_id, said.append)), [1, 2])
 
 
+class WhatTheStageRankedFirstStays(unittest.TestCase):
+    """Storage run a58af6: the scope check left out Form Energy's round and kept its row, left out Antora Energy, which
+    the scope's own sub-segments named, and the Capital lead called a private equity firm's commitment public money."""
+
+    class Run:
+        year_events = [{"date": "2026-08", "what": "Form Energy raised USD 750 million in Series G funding.", "kind": "private round or project finance", "rank": 1, "ids": ["S12"]},
+                       {"date": "2026-07", "what": "Antora Energy closed a USD 550 million Series C round.", "kind": "private round or project finance", "rank": 1, "ids": ["S5"]},
+                       {"date": "2026-03-31", "what": "Georgia Power started construction of a battery.", "kind": "construction", "rank": 3, "ids": ["S2"]}]
+
+    def test_an_event_of_a_company_the_check_kept(self):
+        line = lambda d, t, s: {"date": d, "text": {"text": t, "sources": s}}      # noqa: E731
+        changed = [line("2026-08", "Form Energy raised USD 750 million in Series G funding.", ["S12", "S67"]),
+                   line("2026-08", "Base Power raised USD 1 billion in a Series D.", ["S75"])]
+        players = [{"name": "Form Energy"}, {"name": "Base Power"}]
+        said = []
+        # the check kept Form Energy and placed Base Power outside: Form Energy's round stays, Base Power's goes with it
+        got = R.stage_keeps(self.Run, changed, {1: "funding driven by data center demand", 2: "home batteries"}, said.append, players, {2: "home batteries"})
+        self.assertEqual(got, {2: "home batteries"})
+        self.assertIn("kept the company", said[0])
+
+    def test_a_company_the_scope_names(self):
+        sc = {"in_scope": [{"item": "Utility-scale battery storage"}], "sub_segments": [{"name": "Thermal storage", "what": "Thermal batteries such as Antora Energy's."}]}
+        players = [{"name": "Antora Energy"}, {"name": "Sunrun"}]
+        said = []
+        got = R.stage_keeps_company(self.Run, sc, players, {1: "thermal storage is outside", 2: "home batteries"}, said.append)
+        self.assertEqual(got, {2: "home batteries"})
+        self.assertIn("the scope's own lines name it", said[0])
+
+    def test_public_money_is_not_private_equity(self):
+        fact = {"text": "The largest public money in the rows is the Liminal Energy capital commitments of USD 200 million in January 2026, backed by private equity. "
+                        "The largest private round is the Form Energy Series G of USD 750 million in August 2026.", "sources": ["S1"]}
+        rows = [{"company": "Form Energy", "kind": "Series G", "amount": "750 million USD", "investors": "T. Rowe Price"}]
+        got = R.largest_checked(fact, rows, [], [].append)
+        self.assertEqual(got["text"], "The largest private round is the Form Energy Series G of USD 750 million in August 2026.")
+
+
 class AFigureStandsOnAPageAReaderKnows(unittest.TestCase):
     """Both readers of storage try 5 and of datacenter try 5: a town count from vendors' blogs, a revenue figure from
     one unnamed report, a queue's size from an unsigned post."""
