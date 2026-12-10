@@ -436,6 +436,35 @@ class WindSolar(unittest.TestCase):
         self.assertEqual(self.run_q("How much wind and solar did ERCOT generate in March 2026?")["id"], "research_refusal")
 
 
+class Interchange(unittest.TestCase):
+    """Chain 840 (D2, the sixty's s07): a grid's exchange with its neighbours over a local-time year, its own reports only."""
+
+    def test_a_year_across_two_tables(self):
+        import engine
+        import pandas as pd
+        hours = pd.date_range("2025-01-01 06:00", "2026-01-01 06:00", freq="h", inclusive="left", tz="UTC")
+        with tempfile.TemporaryDirectory() as d:
+            files = {}
+            for y in ("2025", "2026"):
+                files[y] = open(os.path.join(d, f"eia930_ba_interchange_hourly_{y}.csv"), "w", encoding="utf-8", newline="\n")
+                files[y].write("# Retrieved: 20261210T200640Z (UTC) by a test fixture\nentity,variable,ts_utc,value,unit,freq,source,ba\n")
+            for t in hours:
+                f = files[t.strftime("%Y")]
+                ts = t.strftime("%Y-%m-%dT%H:00:00Z")
+                f.write(f"eia930:ERCO-SWPP,interchange_mw,{ts},-100,MW,PT1H,eia,erco\n")       # received
+                f.write(f"eia930:ERCO-CEN,interchange_mw,{ts},50,MW,PT1H,eia,erco\n")          # sent
+                f.write(f"eia930:SWPP-ERCO,interchange_mw,{ts},999,MW,PT1H,eia,swpp\n")        # the neighbour's own report: not read
+            for f in files.values():
+                f.close()
+            c = engine.answer("How much electricity did ERCOT exchange with neighbouring grids in 2025?", in_dir=d, checks=False, log=lambda *a: None)
+        n = c["numbers"]
+        self.assertEqual(c["id"], "interchange_year")
+        self.assertEqual(n["neighbours"], 2)
+        self.assertAlmostEqual(n["sent_gwh"], 438.0, places=3)        # 50 MW over 8,760 hours, the last six from the 2026 table
+        self.assertAlmostEqual(n["received_gwh"], 876.0, places=3)
+        self.assertAlmostEqual(n["net_gwh"], -438.0, places=3)
+
+
 class Page(unittest.TestCase):
     def test_the_twenty_on_the_internal_page(self):
         site = os.path.join(ROOT, "site")
