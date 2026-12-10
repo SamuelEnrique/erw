@@ -1135,7 +1135,10 @@ def pick_series(r, trends, cat, log):
         "geothermal generation for a trend about geothermal deployment, or US natural gas vented and flared for a trend "
         "about methane emissions from oil and gas), in the United States or for the whole market. Answer \"none\" when no "
         "series in the catalog is about the same activity: a series about something else is never picked to fill a gap. "
-        "When an ERW series and an outside series fit equally, pick the ERW one. Use each series for one trend at most."),
+        "When an ERW series and an outside series fit equally, pick the ERW one. Use each series for one trend at most. "
+        # chain 825 (both readers of datacenter try 2: two of four charts were power plants waiting in a queue)
+        "A series of the supply side (power plants, generators waiting to connect) is not about the demand side (large "
+        "loads, datacenters, customers waiting for power), and is never picked for a trend about it, nor the other way round."),
         f"Trends:\n{trend_lines}\n\nCatalog (id | publisher | title | unit | frequency; span):\n{sr.lines(cat)}", SCHEMA_PICK, max_tokens=2000)      # session 14500: the run's model
     out, used = {}, set()
     for p in got.get("picks") or []:
@@ -1229,7 +1232,9 @@ MARKET_RESEARCH_GAPS = (
     "agreement with a buyer, an acquisition of a company in the niche, and any order of a governor, a regulator or a grid "
     "operator that paused, froze or lifted connections, approvals or permits in the niche, with its day and whether it is "
     "still in force today), each with its day; (4) for each risk or open question the notes raise about a law, a credit "
-    "or a loan authority, the law as it stands today, with its date, and for a law signed in the twelve months what its "
+    "or a loan authority, the law as it stands today, with its date; (5) the largest private rounds of the last twelve "
+    "months in each sub-segment the notes name, whether or not the notes name the company (name, amount, month, lead "
+    "investors); and for a law signed in the twelve months what its "
     "text provides, from the law's text or the established press, not from a page written before it was signed (chain 825). One search "
     "can serve several companies (name two or three in it). Cite the page that first reports each fact: the company's "
     "release, an agency's release or the established press, never a blog, a stock-tip letter or a list of companies. Write "
@@ -2319,6 +2324,25 @@ def capital_lead(fact, rounds, log):
     return {"text": text, "sources": sorted({i for x in rounds[:4] for i in x["sources"]})}
 
 
+def found_not_largest(fact, log):
+    """Chain 825 (both readers of datacenter try 2: "the largest private rounds are Emerald AI's USD 150 million" while
+    VoltaGrid raised USD 1 billion in May): the Capital rows are what the run found, not the whole market. "The largest X
+    is (are) Y" is written "Among the X found are Y"; a sentence that still claims a largest is not written."""
+    out = []
+    for sent in sentences(fact.get("text", "")):
+        if re.search(r"\blargest\b", sent, re.I):
+            again = re.sub(r"^The largest ([^,.;]{3,60}?) (?:is|was|are|were) ", lambda m: f"Among the {m.group(1)} found are ", sent)
+            again = re.sub(r"^The largest ([^,.;]{3,60}?) in the rows (?:is|was|are|were) ", lambda m: f"Among the {m.group(1)} found are ", again)
+            if re.search(r"\blargest\b", again, re.I):
+                log(f"    capital fact: a largest the search cannot back is not written: {sent[:120]!r}")
+                continue
+            if again != sent:
+                log(f"    capital fact: written as found, not largest: {again[:120]!r}")
+            sent = again
+        out.append(sent)
+    return dict(fact, text=" ".join(out))
+
+
 def largest_checked(fact, rounds, changed, log):
     """Session 14500 (the verdict on run d29458): the Capital lead said "The largest public money is a federal loan of up
     to USD 1.9 billion" above a list of the last twelve months that held a commitment of USD 17.5 billion. A sentence
@@ -2645,6 +2669,13 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
                 rids = resourced(r, name, _REMARK.sub("", asked), rids, "", log, f"company {name} latest round")
                 rids = rids + [i for i in ids if i not in rids]
             rids = rids or ids
+            if asked and re.match(r"(?:Early|Later|Late)[ -]Stage VC\b", asked, re.I):
+                # chain 825 (both readers of datacenter try 2: Prometheus Hyperscale's row said "Early Stage VC" beside its
+                # Capital row's Form D): a data vendor's deal class is not a round's name
+                cap_row = next((x for x in rounds if x.get("company") == name and isinstance(x.get("kind"), str)), None)
+                new_ = re.sub(r"^(?:Early|Later|Late)[ -]Stage VC", cap_row["kind"] if cap_row else "Funding round (its name not stated)", asked, flags=re.I)
+                log(f"    company {name}: its latest round {asked[:60]!r} names a data vendor's deal class; written {new_[:60]!r}")
+                asked = new_
             if asked and asked.lower() not in ("not disclosed", "none", "n/a", "not stated", "unknown"):
                 got, _ = only_confirmed(r, _REMARK.sub("", asked), rids, log, f"company {name} latest round")
                 row["round"] = got or {"missing": "not_confirmed", "note": NOTE["not_confirmed"]}
@@ -2930,7 +2961,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
     report = {"version": REPORT_VERSION, "niche": niche, "stage": stage, "geography": geography, "built": ip.utc_iso(dt.datetime.now(dt.timezone.utc)),
               "sources": [], "scope": scope, "trends": trends,
               "landscape": {"fact": {"text": "", "sources": []}, "rule": "", "companies": []}, "funnel": {"stages": [], "companies": []}, "pipeline": {"companies": []},
-              "capital": {"fact": capital_lead(largest_checked(F(T(w.get("capital", "") or cap["fact"], cap_ids or cap["fact_sources"], "capital fact")), rounds, changed, log), rounds, log), "rounds": rounds},
+              "capital": {"fact": capital_lead(found_not_largest(largest_checked(F(T(w.get("capital", "") or cap["fact"], cap_ids or cap["fact_sources"], "capital fact")), rounds, changed, log), log), rounds, log), "rounds": rounds},
               "incumbents": {"fact": F(T(w.get("incumbents", "") or m2["incumbents"]["fact"], inc_ids or m2["incumbents"]["fact_sources"], "incumbents fact")), "players": players},
               "risks": risks, "policy": policy, "timing": timing, "open_questions": questions,
               "connector_tabs": {"note": CONNECTOR_NOTE, "columns": CONNECTOR_TABS}}
