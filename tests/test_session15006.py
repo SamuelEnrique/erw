@@ -56,6 +56,27 @@ class FW10SameHours(unittest.TestCase):
         self.assertIn("kg += v[4] ?? 0; held += v[5] ?? 0;", read("site", "lib", "decisionworked.ts"))
 
 
+class HubAverageCarbon(unittest.TestCase):
+    """The laptop's question under FW16: record 1's builder checks its hub-average run against the tab's carbon file."""
+
+    def test_refuses_a_difference(self):
+        import sys
+        import tempfile
+        for p in ("connectors", "derived"):
+            sys.path.insert(0, os.path.join(ROOT, "warehouse", p))
+        import decision_records as dr
+        months = [f"2026-{m:02d}" for m in range(1, 13)]
+        doc = {"cases": {"ercot|foresight|2": {"months": months, "summary": {"86|1": {"t_avoided_per_mw": 21.5344, "days_carbon": 360}}}}}
+        with tempfile.TemporaryDirectory() as d:
+            p = os.path.join(d, "c.json")
+            with open(p, "w", encoding="utf-8") as f:
+                json.dump(doc, f)
+            self.assertIn("as the tab's file holds", dr.carbon_check({"t_avoided_per_mw": 21.5344, "days_carbon": 360}, months, p))
+            with self.assertRaises(RuntimeError):
+                dr.carbon_check({"t_avoided_per_mw": 18.3011, "days_carbon": 360}, months, p)
+            self.assertIn("other months", dr.carbon_check({"t_avoided_per_mw": 1.0, "days_carbon": 1}, months[1:] + ["2027-01"], p))
+
+
 class FW11TheCount(unittest.TestCase):
     def test_never_summed_across_records(self):
         s = read("site", "lib", "decisionrecord.ts")

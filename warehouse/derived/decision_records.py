@@ -113,6 +113,24 @@ def over_days(got, keep):
                 mwh_charged_per_mw=round(s[2], 4), mwh_discharged_per_mw=round(s[3], 4), mwh_left_per_mw=round(s[4], 4), days_carbon=len(rows))
 
 
+def carbon_check(got, months, path=None):
+    """Session 15005 (the laptop's question under FW16): the same run at the hub average must give the CO2 of the battery
+    tab's file (site/data/battery_carbon.json, the 2-hour perfect-foresight case at 86 percent and one cycle) when the
+    file covers the same months; the builder refused nothing before and only logged its tons. Returns the line said."""
+    path = path or bc.OUT
+    if not os.path.exists(path):
+        return f"carbon check: {os.path.basename(path)} is not on this machine; not checked"
+    with open(path, encoding="utf-8") as f:
+        case = json.load(f)["cases"].get(f"ercot|{BATTERY['strat']}|{BATTERY['dur']}")
+    if not case or case["months"] != list(months):
+        return f"carbon check: the tab's file covers other months; not checked"
+    s = case["summary"][f"{round(bs.RTE * 100)}|1"]
+    if s["days_carbon"] != got["days_carbon"] or abs(s["t_avoided_per_mw"] - got["t_avoided_per_mw"]) > 0.0005:
+        raise RuntimeError(f"the run at the hub average gives {got['t_avoided_per_mw']} t per MW over {got['days_carbon']} days; "
+                           f"the tab's file {s['t_avoided_per_mw']} over {s['days_carbon']}: the two builders differ")
+    return f"carbon check: {got['t_avoided_per_mw']} t per MW over {got['days_carbon']} days, as the tab's file holds"
+
+
 def record_battery(in_dir, ci_dir, log):
     monthly = ex.read_monthly(in_dir)
     main = pb.MAIN["ercot"]
@@ -137,6 +155,9 @@ def record_battery(in_dir, ci_dir, log):
                 f"{got['t_avoided_per_mw']} t CO2 avoided per MW over {got['days_carbon']} days")
             if hub != main:
                 out.append(got)
+            else:
+                hub_carbon = carbon_check(got, l12)
+                log(f"  {hub_carbon}")
     finally:
         pb.MAIN["ercot"] = main
     # the tons of both options over the days held at both (FW10); the dollars stay over every day solved
