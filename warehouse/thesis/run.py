@@ -1968,6 +1968,11 @@ def no_second_figure(text, s, log, where, every=False, own=None):
     latest = float(pts[-1][1])
     nouns = {w for w in re.findall(r"[a-z]{4,}", f"{s['title']} {s['unit']}".lower())} - {"united", "states", "from", "that", "year", "began", "with", "total", "count", "number"}
     unit = clean(s["unit"]).lower()
+    if unit in ("percent", "pct", "%"):
+        # chain 845 (nuclear run 655576: a capacity factor of 91.1 percent, and "94 operating commercial nuclear reactors"
+        # read as a second figure for it): this rule reads counts and sizes; a number written as a percent is skipped
+        # below by design, so a series in percent has no twin this rule can name
+        return text
     out = []
     for i, sent in enumerate(sentences(text)):
         twin = None
@@ -2450,6 +2455,23 @@ def long_span_lead(said, s, log, where):
     log(f"    {where}: a percent against a year {max(years) - min(years)} years back is not the lead; "
         + (f"the five-year change written in its place: {new!r}" if new else "the series holds no point five years back; the sentence is left out"))
     return " ".join([new] + sents[1:]).strip() if new else " ".join(sents[1:]).strip()
+
+
+def round_row(name, got, sources):
+    """A Capital row from a company's confirmed latest round ("Series A, USD 33 million, February 2026, led by
+    Playground Global"): its name, its amount, its month and its lead investors as the round's own words give them.
+    None when the words hold no amount in USD or no month."""
+    m = re.search(r"\bUSD (\d[\d,.]*) (million|billion)\b", got)
+    when = re.search(r"\b(?:January|February|March|April|May|June|July|August|September|October|November|December) 20\d\d\b", got)
+    month = iso_of(when.group(0)) if when else ""
+    if not m or len(month) < 7:
+        return None
+    kind = re.split(r",|\s+of USD\b|\s+USD\b", got)[0].strip()
+    if not kind or re.search(r"\d", kind):
+        kind = "Funding round (its name not stated)"
+    lead = re.search(r"\b(?:(?:co-)?led by|from|with investors including) ((?:\b[A-Z]\.|\b(?:Inc|Co|Corp|Ltd|Jr|St)\.|[^.;])+)", got)
+    return {"date": month, "company": name, "kind": kind, "amount": f"{m.group(1).rstrip('.,')} {m.group(2)} USD",
+            "investors": lead.group(1).strip() if lead else {"missing": "not_disclosed", "note": NOTE["not_disclosed"]}, "sources": list(sources)}
 
 
 def capital_lead(fact, rounds, log):
@@ -2965,6 +2987,19 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             p["round"] = ", ".join(x for x in (row["kind"], amount, iso_in_words(row["date"][:7]) if isinstance(row["date"], str) else "") if x)
             p["sources"] = list(dict.fromkeys(p["sources"] + row["sources"]))
             log(f"    company {p['name']}: its latest round from its own Capital row: {p['round'][:100]!r}")
+    # chain 845 (nuclear run 655576: Alva Energy's row said "Series A, USD 33 million, February 2026, led by Playground
+    # Global" under a Capital lead that said "No private round is among them"): a company's confirmed round with its
+    # amount and its month, of the last twelve months, that no Capital row holds is a Capital row, on the same sources
+    for p in players:
+        got = p.get("round")
+        if p["status"] == "Public" or not isinstance(got, str) or any(tb.corp_keys(row["company"]) & tb.corp_keys(p["name"]) for row in rounds):
+            continue
+        row = round_row(p["name"], got, p["sources"])
+        if row and row["date"] >= (dt.date.today() - dt.timedelta(days=365)).isoformat()[:7]:
+            rounds.append(row)
+            rounds.sort(key=lambda x: x["date"] if isinstance(x["date"], str) else "", reverse=True)
+            used.update(row["sources"])
+            log(f"    capital {p['name']}: no Capital row held its confirmed round; a row is written from it: {got[:100]!r}")
     # the owner's bar: each company with its true status. With six or more whose status a source or the SEC's list
     # gives, a company left without one is not shown.
     # the verdict on the final round of 6 December: Global Laser Enrichment's row said "jointly-controlled venture between

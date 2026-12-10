@@ -155,6 +155,24 @@ class ARatioIsShownAsItsPublisherPrintsIt(unittest.TestCase):
             self.assertEqual(R.sr.ratio_as_percent(pts, unit, "n"), (pts, unit, "n"))
 
 
+class APercentSeriesHasNoCountForATwin(unittest.TestCase):
+    def test_a_count_of_reactors_is_not_a_second_capacity_factor(self):
+        s = {"title": "US nuclear capacity factor", "unit": "percent", "points": [["2024-01-01", 90.8], ["2025-01-01", 91.1]]}
+        text = "As of March 2026, the United States had 94 operating commercial nuclear reactors at 54 nuclear power plants in 28 states."
+        self.assertEqual(R.no_second_figure(text, s, lambda *_: None, "trend 3", every=True), text)
+
+
+class ARoundTheCompaniesTableHoldsIsACapitalRow(unittest.TestCase):
+    def test_the_row_from_the_rounds_own_words(self):
+        row = R.round_row("Alva Energy", "Series A, USD 33 million, February 2026, led by Playground Global", ["S148", "S179"])
+        self.assertEqual((row["date"], row["company"], row["kind"], row["amount"], row["investors"], row["sources"]),
+                         ("2026-02", "Alva Energy", "Series A", "33 million USD", "Playground Global", ["S148", "S179"]))
+        self.assertIsNone(R.round_row("Holtec International", "Initial public offering postponed, September 2026", ["S1"]))
+        self.assertIsNone(R.round_row("X", "Series B, USD 50 million", ["S1"]))
+        src = open(os.path.join(ROOT, "warehouse", "thesis", "run.py"), encoding="utf-8").read()
+        self.assertIn("row = round_row(p[\"name\"], got, p[\"sources\"])", src)
+
+
 class TheListsOwnAnd(unittest.TestCase):
     def test_one_and(self):
         fact = {"text": "The companies are fleet owners planning uprates (Gone Power, Vistra and Southern Company), restart owners and operators "

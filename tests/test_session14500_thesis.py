@@ -454,7 +454,10 @@ class Report(unittest.TestCase):
     def test_the_last_twelve_months_and_the_open_questions(self):
         report = self.build()
         changed = report["timing"]["changed"]
-        self.assertEqual([c["date"] for c in changed], ["2026-06"])      # the day is not in the passage; 2019 is not the last twelve months; 9,999 is in no passage
+        # the day is not in the passage; 2019 is not the last twelve months; 9,999 is in no passage. Chain 845: the confirmed
+        # round of Testco Private (March 2026) is a Capital row now, and a Capital row is a line of the twelve months
+        self.assertEqual([c["date"] for c in changed], ["2026-06", "2026-03"])
+        self.assertEqual([(x["company"], x["kind"], x["amount"]) for x in report["capital"]["rounds"] if x["company"] == "Testco Private"], [("Testco Private", "Series B", "40 million USD")])
         self.assertEqual(changed[0]["text"]["text"], "The test rule was finalized.")
         self.assertEqual([q["question"] for q in report["open_questions"]], ["Will the test rule hold?"])
         self.assertEqual(report["open_questions"][0]["why"]["sources"], ["S1"])
