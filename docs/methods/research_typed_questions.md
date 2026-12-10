@@ -26,6 +26,18 @@ The five stored answers on the page are built by `warehouse/analysis/research/bu
 
 Each question was asked three times in three wordings; a question was kept only if the three answers agreed. Each headline number was checked by hand against the tables by another route (`runs/c825/research_handcheck.py`: the csv module and not pandas, the daily curtailment tables and not the monthly one, the 15-minute history streamed line by line): 23 checks, all matched.
 
+## Five more questions (10 December 2026, part D)
+
+Chosen across the system (gas, oil, nuclear, carbon, data center construction); none reads a table the first five read, nor one another's.
+
+6. **US gas in storage this week against a year before and the five-year average.** `eia_gas_storage_weekly`, Lower 48 working gas: the latest week against the same week 364 days before, and the plain mean of the same week in each of the five years before. EIA computes its own five-year average, which can differ slightly where report weeks shift.
+7. **The state whose crude output grew most over a year.** `eia_crude_production_state_monthly`, field production in thousand barrels a day, the latest month every state holds against the same month a year before; the federal offshore Gulf is shown, not ranked; Alaska's North Slope subtotal left out.
+8. **US nuclear capacity out of service this year.** `eia_nuclear_outages_daily`, capacity in outage and fleet capacity each day from 1 January to the latest day, against the same days of last year: the mean, the share and the worst day.
+9. **The California carbon allowance at auction over a year.** `carb_auction_allowance_prices`, the current-vintage settlement price at the latest auction against the auction four quarters before, with the range since the first auction held and the share sold.
+10. **US private spending on data center construction.** `census_c30_construction_monthly`, value put in place, not seasonally adjusted, the twelve months to the latest month against the twelve before, and each whole year.
+
+Each was asked three times in three wordings (fifteen asks, all agreeing, every Python file reprinting its numbers); twenty figures were checked by another route, the csv module on the raw tables with no code shared with the modules, and all twenty matched (`docs/state/c825/research10_handcheck.out`).
+
 ## What it does not do
 
 It answers only the questions its modules know, and refuses the rest; it never guesses a table for a question it does not know. It never reads a held publisher's rows. It writes no warehouse table and takes no data lock.

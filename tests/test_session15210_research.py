@@ -68,10 +68,17 @@ class TheStoredAnswers(unittest.TestCase):
     def setUp(self):
         self.d = json.load(open(ANSWERS, encoding="utf-8"))
 
-    def test_five_answers_and_two_refusals(self):
+    def test_ten_answers_and_two_refusals(self):
         cards = self.d["cards"]
-        self.assertEqual(len([c for c in cards if not c.get("refusal")]), 5)
+        self.assertEqual(len([c for c in cards if not c.get("refusal")]), 10)
         self.assertEqual(len([c for c in cards if c.get("refusal")]), 2)
+
+    def test_the_five_of_part_d_read_no_table_the_first_five_read(self):
+        answers = [c for c in self.d["cards"] if not c.get("refusal")]
+        first = {t for c in answers[:5] for t in c["tables"]}
+        later = [t for c in answers[5:] for t in c["tables"]]
+        self.assertFalse(first & set(later), first & set(later))
+        self.assertEqual(len(later), len(set(later)))      # nor one another's
 
     def test_each_answer_was_reprinted_by_its_python_file_and_names_its_tables(self):
         for c in self.d["cards"]:

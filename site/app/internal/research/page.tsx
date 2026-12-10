@@ -46,7 +46,7 @@ export default async function ResearchQuestionsPage() {
         <Section title="Ask">
           <ResearchAsk />
         </Section>
-        <Section title="Five questions, answered" aside={day ? `computed ${day}` : "not built"}>
+        <Section title={`${answers.length} questions, answered`} aside={day ? `computed ${day}` : "not built"}>
           {s ? (
             <>
               <p className="mb-4 max-w-3xl text-xs text-muted">

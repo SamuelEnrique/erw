@@ -24,6 +24,12 @@ QUESTIONS = [
     "Where did curtailment of wind and solar rise fastest in the last two years, among the grids held?",
     "How much of the large load ERCOT has approved to energize was drawing power at its joint peak?",
     "For the same flat load, how far apart are the cheapest and the dearest public grid, in USD per MWh, this year?",
+    # chain 825, part D: five more, across the system, none reading a table the first five read
+    "How much working gas is in US storage in the latest week, against a year before and the five-year average?",
+    "Which state's crude oil production grew most over the last year?",
+    "How much US nuclear capacity was out of service this year, on average and on the worst day?",
+    "How did the price of a California carbon allowance move at auction over the last year?",
+    "How fast is US private spending on data center construction growing?",
 ]
 REFUSALS = [
     "How long did large loads in New York wait to connect, against the time the rules state?",
