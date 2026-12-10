@@ -1950,6 +1950,10 @@ def lead_confirmed(r, raw, ids, log, where, min_words=5):
         lead = raw[:at].rstrip(" ,")
         if len(lead.split()) < min_words:
             continue
+        # chain 825 (storage run 6db7fe: "Projects starting construction in 2026 must source."): a beginning that ends on
+        # a modal and its verb, or on a word that needs what follows, says nothing of its own
+        if re.search(r"\b(?:must|should|shall|will|would|can|could|may|might|to)\s+\w+$|\b(?:the|a|an|of|to|and|or|with|from|by|for|than|as|be|is|are|was|were|that|which|least|most)$", lead, re.I):
+            continue
         out, _ = only_confirmed(r, lead + ".", ids, log, where)
         if out:
             return out
@@ -2818,7 +2822,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
         elif not p["status"] and re.search(r"\b(?:subsidiary|unit|division|affiliate) of\b|\bwholly[- ]owned by\b", line, re.I):
             p["status"] = "Subsidiary"
             log(f"    company {p['name']}: no status given; its own line names its owner: Subsidiary")
-    if sum(1 for p in players if p["status"]) >= 6:
+    if sum(1 for p in players if p["status"]) >= 4:      # chain 825: was 6
         for p in [p for p in players if not p["status"]]:
             log(f"    company {p['name']}: no source states its status; the row is left out")
         players = [p for p in players if p["status"]]
@@ -3017,7 +3021,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
               "sources": [], "scope": scope, "trends": trends,
               "landscape": {"fact": {"text": "", "sources": []}, "rule": "", "companies": []}, "funnel": {"stages": [], "companies": []}, "pipeline": {"companies": []},
               "capital": {"fact": capital_lead(found_not_largest(largest_checked(F(T(w.get("capital", "") or cap["fact"], cap_ids or cap["fact_sources"], "capital fact")), rounds, changed, log), log), rounds, log), "rounds": rounds},
-              "incumbents": {"fact": F(T(w.get("incumbents", "") or m2["incumbents"]["fact"], inc_ids or m2["incumbents"]["fact_sources"], "incumbents fact")), "players": players},
+              "incumbents": {"fact": named_have_rows(F(T(w.get("incumbents", "") or m2["incumbents"]["fact"], inc_ids or m2["incumbents"]["fact_sources"], "incumbents fact")), players, log), "players": players},
               "risks": risks, "policy": policy, "timing": timing, "open_questions": questions,
               "connector_tabs": {"note": CONNECTOR_NOTE, "columns": CONNECTOR_TABS}}
     by_id = {s["id"]: s for s in r.sources.values()}
@@ -3100,6 +3104,38 @@ def out_of_scope(r, niche, sc, players, rounds, changed, log):
     return ([p for n, p in enumerate(players, 1) if n not in out_c],
             [x for x in rounds if not any(k & tb.corp_keys(x["company"]) for k in keys)],
             [e for n, e in enumerate(changed, 1) if n not in out_e and not any(k & tb.corp_keys(e["text"]["text"]) for k in keys)])
+
+
+def named_have_rows(fact, players, log):
+    """Chain 825 (both readers of datacenter try 3: "Vistra and Applied Digital are named in the prose but have no rows";
+    storage run 6db7fe named eight companies whose rows were left out): in the companies' lead, a company named in a
+    bracketed list ("developers (Liminal Energy, Jupiter Power, Arevon)") that has no row is taken out of the list, and a
+    group left with no company goes with it."""
+    text = fact.get("text", "") if isinstance(fact, dict) else ""
+    if not text or not players:
+        return fact
+    have = [tb.corp_keys(p["name"]) for p in players]
+    gone = []
+
+    def group(m):
+        names = [n.strip() for n in re.split(r",\s*|\s+and\s+", m.group(2)) if n.strip()]
+        kept = [n for n in names if any(tb.corp_keys(n) & k for k in have)]
+        gone.extend(n for n in names if n not in kept)
+        if not kept:
+            return "\x00"
+        return f"{m.group(1)} ({', '.join(kept[:-1]) + ' and ' + kept[-1] if len(kept) > 1 else kept[0]})"
+    again = re.sub(r"([A-Za-z][A-Za-z ,'-]{2,80}?) \(([^()]{3,300})\)", group, text)
+    if not gone:
+        return fact
+    again = re.sub(r"(?:,\s*(?:and\s+)?|\s+and\s+|\s+)?\x00", "", again)
+    if ") and " not in again:      # the list's last two groups joined again
+        again = re.sub(r"\), ([^()]*\([^()]*\))(\s*\.)", r") and \1\2", again, count=1)
+    again = re.sub(r"\binclude\s*,\s*", "include ", again)
+    if "\x00" in again or len(again.split()) < 6:
+        log(f"    companies' lead: it named companies with no row ({', '.join(gone)[:120]}) and nothing of it stands; not written")
+        return dict(fact, text="")
+    log(f"    companies' lead: companies with no row taken out of it ({', '.join(gone)[:120]}): {again[:140]!r}")
+    return dict(fact, text=again)
 
 
 def amount_words(amount, currency):
