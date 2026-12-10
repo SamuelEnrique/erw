@@ -1,7 +1,7 @@
 # U.S. regular gasoline, retail price, weekly (USD per gallon, all formulations), from December 2025
 # ERW table: eia_retail_fuel_prices (entity eia:EMM_EPMR_PTE_NUS_DPG)
 # Original source: U.S. Energy Information Administration, Gasoline and Diesel Fuel Update
-# computed 2026-12-10T08:37:49Z by docs/research/motion/posts/2026-12-10/scripts/build_data.py
+# computed 2026-12-10T09:18:14Z by docs/research/motion/posts/2026-12-10/scripts/build_data.py
 week,usd_gal
 2025-12-01,2.985
 2025-12-08,2.94

@@ -31,7 +31,7 @@ if (typeof document !== "undefined") {
   Promise.all(['600 64px "Source Serif 4"', '400 24px "IBM Plex Sans"', '500 24px "IBM Plex Mono"'].map((x) => document.fonts.load(x))).then(() => continueRender(h));
 }
 
-export type LegendItem = { label: string; kind: "box" | "dot" | "line" | "dash" | "scale"; tone: "cardinal" | "mark" | "fill" | "ink" };
+export type LegendItem = { label: string; kind: "box" | "dot" | "ring" | "line" | "dash" | "scale"; tone: "cardinal" | "mark" | "fill" | "ink" };
 export type Base10 = {
   id: string; type: string; width: number; height: number; frames: number; title: string; titleLines: number; source: string;
   unit: string; legend: LegendItem[]; post?: string; option?: string;
@@ -64,6 +64,7 @@ const Key: React.FC<{ it: LegendItem }> = ({ it }) => {
   }
   const sw = it.kind === "box" ? <span style={{ width: 22, height: 22, background: c, display: "inline-block" }} />
     : it.kind === "dot" ? <span style={{ width: 20, height: 20, borderRadius: 10, background: c, display: "inline-block" }} />
+    : it.kind === "ring" ? <span style={{ width: 20, height: 20, borderRadius: 10, border: `4px solid ${c}`, boxSizing: "border-box", display: "inline-block" }} />
     : it.kind === "line" ? <span style={{ width: 34, height: 5, background: c, display: "inline-block", borderRadius: 2 }} />
     : <span style={{ width: 34, height: 0, borderTop: `3px dashed ${c}`, display: "inline-block" }} />;
   return <span style={{ display: "flex", alignItems: "center", gap: 10, whiteSpace: "nowrap" }}>{sw}{it.label}</span>;
@@ -450,9 +451,89 @@ export const Squares10: React.FC<{ spec: SquaresSpec }> = ({ spec }) => {
   );
 };
 
-export const POSTS1210_TYPES = ["slope", "strip", "columns10", "area10", "dayline", "calendar", "steps10", "squares10"];
+// ---- 9. changes: one column a week, the change from the week before, up or down from a zero line; a run in cardinal with
+// a bracket over it -----------------------------------------------------------------------------------------------------
+type ChangesSpec = Base10 & { weeks: { week: string; value: number; hi: boolean }[]; yMin: number; yMax: number; yTicks: Tick[]; xLabels: { i: number; text: string }[]; runText: string; runSub: string };
+export const Changes10: React.FC<{ spec: ChangesSpec }> = ({ spec }) => {
+  const f = useCurrentFrame();
+  const g = layout(spec);
+  const x0 = L + 66, top = g.chartTop + 10;
+  const Y = (v: number) => g.axisY - ((v - spec.yMin) / (spec.yMax - spec.yMin)) * (g.axisY - top);
+  const n = spec.weeks.length, slot = (R - x0) / n, bw = slot * 0.68;
+  const cx = (i: number) => x0 + slot * (i + 0.5);
+  const hi = spec.weeks.map((w, i) => (w.hi ? i : -1)).filter((i) => i >= 0);
+  const a = hi[0], b = hi[hi.length - 1];
+  const bx0 = cx(a) - bw / 2, bx1 = cx(b) + bw / 2;
+  const bracketY = Y(spec.yMax * 0.62);                      // above every column of the run, and clear of the earlier ones' labels
+  const tb = ramp(f, 40, 58);
+  return (
+    <Shell10 spec={spec}>
+      <YAxis ticks={spec.yTicks} Y={Y} x0={x0} x1={R} o={1} />
+      {spec.weeks.map((w, i) => {
+        const t = ramp(f, -10 + i * 0.8, 12 + i * 0.8);         // left to right, all standing by frame 34
+        const v = w.value * t, y0 = Y(0), y1 = Y(v);
+        return <div key={w.week} style={{ position: "absolute", left: cx(i) - bw / 2, top: Math.min(y0, y1), width: bw, height: Math.max(1, Math.abs(y1 - y0)), background: w.hi ? P.cardinal : P.mark }} />;
+      })}
+      {/* the bracket over the run: a line with its two ends turned down, the words above it */}
+      <svg style={{ position: "absolute", left: 0, top: 0, overflow: "visible" }} width={1080} height={10}>
+        <polyline points={`${bx0},${bracketY + 16} ${bx0},${bracketY} ${bx0 + (bx1 - bx0) * tb},${bracketY}`} fill="none" stroke={P.cardinal} strokeWidth={3} opacity={tb > 0.01 ? 1 : 0} />
+        <line x1={bx1} x2={bx1} y1={bracketY} y2={bracketY + 16} stroke={P.cardinal} strokeWidth={3} opacity={tb >= 0.99 ? 1 : 0} />
+      </svg>
+      <Txt x={bx1} y={bracketY - 14} anchor="right" v="bottom" o={ramp(f, 52, 68)} style={{ color: P.cardinal, lineHeight: 1.2, textAlign: "right" }}>
+        <div style={{ fontSize: 30 }}>{spec.runText}</div>
+        <div style={num(34, P.cardinal)}>{spec.runSub}</div>
+      </Txt>
+      {spec.xLabels.map((l) => <Txt key={l.i} x={cx(l.i) - bw / 2} y={g.axisY + 12} style={{ fontSize: 23, color: P.captions }}>{l.text}</Txt>)}
+    </Shell10>
+  );
+};
+
+// ---- 10. drop: one column a series on a price axis from zero, three marks each (a year ago as a ring, an earlier date as
+// a grey dot, the latest as a cardinal dot) and an arrow from the earlier date down to the latest --------------------------
+type DropSpec = Base10 & { cols: { label: string; ago: number; sep: number; now: number; agoText: string; sepText: string; nowText: string; dropText: string }[]; yMax: number; yTicks: Tick[] };
+export const Drop10: React.FC<{ spec: DropSpec }> = ({ spec }) => {
+  const f = useCurrentFrame();
+  const g = layout(spec);
+  const x0 = L + 60, top = g.chartTop + 14;
+  const Y = (v: number) => g.axisY - (v / spec.yMax) * (g.axisY - top);
+  const k = spec.cols.length, slot = (R - x0) / k;
+  const cx = (i: number) => x0 + slot * (i + 0.36);
+  const r = 13;
+  return (
+    <Shell10 spec={spec}>
+      <YAxis ticks={spec.yTicks} Y={Y} x0={x0} x1={R} o={1} />
+      {spec.cols.map((c, i) => {
+        const x = cx(i);
+        const ta = ramp(f, -10 + i * 5, 8 + i * 5);              // the ring and the grey dot settle into place
+        const tv = ramp(f, 2 + i * 5, 30 + i * 5, EIO);          // then the arrow runs down to the latest price
+        const yS = Y(c.sep), yN = Y(c.now), yA = Y(c.ago);
+        const yHead = yS + (yN - yS) * tv;
+        return (
+          <React.Fragment key={c.label}>
+            <div style={{ position: "absolute", left: x - r, top: yA - r, width: 2 * r, height: 2 * r, borderRadius: r, border: `5px solid ${P.mark}`, boxSizing: "border-box", background: P.fog, opacity: ta, transform: `scale(${0.4 + 0.6 * ta})` }} />
+            <svg style={{ position: "absolute", left: 0, top: 0, overflow: "visible" }} width={1080} height={10}>
+              <line x1={x} x2={x} y1={yS} y2={Math.max(yS, yHead - 14)} stroke={P.cardinal} strokeWidth={6} opacity={tv > 0.02 ? 1 : 0} />
+              <polygon points={`${x - 13},${yHead - 20} ${x + 13},${yHead - 20} ${x},${yHead - 2}`} fill={P.cardinal} opacity={tv > 0.02 && tv < 0.98 ? 1 : 0} />
+            </svg>
+            <div style={{ position: "absolute", left: x - r, top: yS - r, width: 2 * r, height: 2 * r, borderRadius: r, background: P.mark, opacity: ta, transform: `scale(${0.4 + 0.6 * ta})` }} />
+            <div style={{ position: "absolute", left: x - r - 2, top: yN - r - 2, width: 2 * r + 4, height: 2 * r + 4, borderRadius: r + 2, background: P.cardinal, opacity: tv >= 0.98 ? 1 : 0 }} />
+            <Txt x={x + 30} y={yS} v="middle" o={ramp(f, 36 + i * 8, 50 + i * 8)} style={num(28, P.captions)}>{c.sepText}</Txt>
+            <Txt x={x + 30} y={yN} v="middle" o={ramp(f, 44 + i * 8, 58 + i * 8)} style={num(36, P.cardinal)}>{c.nowText}</Txt>
+            <Txt x={x - 26} y={yA} anchor="right" v="middle" o={ramp(f, 60 + i * 8, 74 + i * 8)} style={num(24, P.captions)}>{c.agoText}</Txt>
+            <Txt x={x - 26} y={(yS + yN) / 2} anchor="right" v="middle" o={ramp(f, 72 + i * 8, 88 + i * 8)} style={{ ...num(28, P.cardinal), textShadow: HALO }}>{c.dropText}</Txt>
+            <Txt x={x} y={g.axisY + 12} anchor="center" style={{ fontSize: 24, color: P.ink }}>{c.label}</Txt>
+          </React.Fragment>
+        );
+      })}
+    </Shell10>
+  );
+};
+
+export const POSTS1210_TYPES = ["slope", "strip", "columns10", "area10", "dayline", "calendar", "steps10", "squares10", "changes10", "drop10"];
 export const Posts1210: React.FC<{ spec: any }> = ({ spec }) => {
   switch (spec.type) {
+    case "changes10": return <Changes10 spec={spec} />;
+    case "drop10": return <Drop10 spec={spec} />;
     case "steps10": return <Steps10 spec={spec} />;
     case "squares10": return <Squares10 spec={spec} />;
     case "slope": return <Slope spec={spec} />;

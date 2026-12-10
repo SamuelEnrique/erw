@@ -164,8 +164,56 @@ def dominion():
     })
 
 
+def gasoline():
+    rs = rows("gasoline")
+    wk = [(r["week"], Decimal(r["usd_gal"])) for r in rs]
+    ch = [(wk[i][0], (wk[i][1] - wk[i - 1][1]) * 100) for i in range(1, len(wk))]      # cents a gallon, on the week
+    run = 0
+    for _, c in reversed(ch):
+        if c < 0:
+            run += 1
+        else:
+            break
+    show = [(w, c) for w, c in ch if w >= "2026-06-01"]
+    n = len(show)
+    start = wk[-1 - run][1]                       # the level before the run's first decline
+    fall = start - wk[-1][1]
+    assert run == 11 and str(start) == "4.478" and str(wk[-1][1]) == "3.464", (run, start, wk[-1])
+    month = {"06": "Jun", "07": "Jul", "08": "Aug", "09": "Sep", "10": "Oct", "11": "Nov", "12": "Dec"}
+    xl, seen = [], set()
+    for i, (w, _) in enumerate(show):
+        if w[5:7] not in seen:
+            seen.add(w[5:7])
+            xl.append({"i": i, "text": month[w[5:7]]})
+    src = ("Source: EIA, Gasoline and Diesel Fuel Update, via ERW (eia_retail_fuel_prices). US average retail price, "
+           "regular gasoline, all formulations; weekly, the Monday EIA reports.")
+    save({
+        "post": "gasoline_streak", "option": "a", "type": "changes10", "title": "Weekly change in the US gasoline price",
+        "titleLines": 2, "source": src + " Weeks of 1 June to 7 December 2026.",
+        "unit": "¢/gal, on the week", "legend": [{"label": f"The {run} weeks in a row", "kind": "box", "tone": "cardinal"}, {"label": "Earlier weeks", "kind": "box", "tone": "mark"}],
+        "weeks": [{"week": w, "value": float(c), "hi": i >= n - run} for i, (w, c) in enumerate(show)],
+        "yMin": -25, "yMax": 30, "yTicks": [{"v": v, "label": (f"+{v}" if v > 0 else str(v))} for v in (-20, -10, 0, 10, 20)],
+        "xLabels": xl, "runText": f"{run} weekly declines in a row", "runSub": f"-${r1(fall, 2)} a gallon",
+    })
+    p = {r["fuel"]: r for r in rows("pump")}
+    cols = []
+    for fuel, label in (("regular_gasoline", "Regular gasoline"), ("diesel", "Diesel")):
+        r = p[fuel]
+        a, s, nw = Decimal(r["2025-12-08"]), Decimal(r["2026-09-21"]), Decimal(r["2026-12-07"])
+        cols.append({"label": label, "ago": float(a), "sep": float(s), "now": float(nw),
+                     "agoText": "$" + r1(a, 2), "sepText": "$" + r1(s, 2), "nowText": "$" + r1(nw, 2), "dropText": "-$" + r1(s - nw, 2)})
+    save({
+        "post": "gasoline_streak", "option": "b", "type": "drop10", "title": "US pump prices: a year ago, September and now",
+        "titleLines": 2, "source": src.replace("regular gasoline, all formulations", "regular gasoline (all formulations) and on-highway diesel")
+        + " 21 September 2026 was gasoline's last weekly rise before the declines.",
+        "unit": "$/gal", "legend": [{"label": "8 Dec 2025", "kind": "ring", "tone": "mark"}, {"label": "21 Sep", "kind": "dot", "tone": "mark"}, {"label": "7 Dec", "kind": "dot", "tone": "cardinal"}],
+        "cols": cols, "yMax": 7, "yTicks": [{"v": v, "label": f"${v}"} for v in range(0, 8)],
+    })
+
+
 if __name__ == "__main__":
     pjm()
     coal()
     christmas()
     dominion()
+    gasoline()

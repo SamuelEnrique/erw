@@ -214,6 +214,25 @@ def gasoline():
     ])
 
 
+def pump():
+    """Regular gasoline and diesel, US average retail, on three Mondays: a year before the latest, 21 September 2026
+    (gasoline's last rise before the run of declines) and the latest week."""
+    d, _ = read("eia_retail_fuel_prices", ["entity", "ts_utc", "value", "unit"])
+    names = {"eia:EMM_EPMR_PTE_NUS_DPG": "regular_gasoline", "eia:EMD_EPD2D_PTE_NUS_DPG": "diesel"}
+    d = d[d.entity.isin(list(names))].copy()
+    d["week"] = pd.to_datetime(d.ts_utc).dt.tz_localize(None).dt.strftime("%Y-%m-%d")
+    days = ["2025-12-08", "2026-09-21", "2026-12-07"]
+    x = d[d.week.isin(days)].drop_duplicates(["entity", "week"])
+    if len(x) != 6:
+        raise SystemExit(f"pump: expected 6 rows, found {len(x)}")
+    x = x.assign(fuel=x.entity.map(names)).pivot(index="fuel", columns="week", values="value").reset_index()
+    write("pump", x, [
+        "U.S. average retail price (USD per gallon) of regular gasoline and of on-highway diesel, on three EIA weekly dates",
+        "ERW table: eia_retail_fuel_prices (entities eia:EMM_EPMR_PTE_NUS_DPG, eia:EMD_EPD2D_PTE_NUS_DPG)",
+        "Original source: U.S. Energy Information Administration, Gasoline and Diesel Fuel Update",
+    ])
+
+
 if __name__ == "__main__":
     if "--out" in sys.argv:
         OUT = sys.argv[sys.argv.index("--out") + 1]

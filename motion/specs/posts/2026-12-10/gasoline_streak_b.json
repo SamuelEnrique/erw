@@ -1,0 +1,87 @@
+{
+ "width": 1080,
+ "height": 1350,
+ "frames": 300,
+ "post": "gasoline_streak",
+ "option": "b",
+ "type": "drop10",
+ "title": "US pump prices: a year ago, September and now",
+ "titleLines": 2,
+ "source": "Source: EIA, Gasoline and Diesel Fuel Update, via ERW (eia_retail_fuel_prices). US average retail price, regular gasoline (all formulations) and on-highway diesel; weekly, the Monday EIA reports. 21 September 2026 was gasoline's last weekly rise before the declines.",
+ "unit": "$/gal",
+ "legend": [
+  {
+   "label": "8 Dec 2025",
+   "kind": "ring",
+   "tone": "mark"
+  },
+  {
+   "label": "21 Sep",
+   "kind": "dot",
+   "tone": "mark"
+  },
+  {
+   "label": "7 Dec",
+   "kind": "dot",
+   "tone": "cardinal"
+  }
+ ],
+ "cols": [
+  {
+   "label": "Regular gasoline",
+   "ago": 2.94,
+   "sep": 4.478,
+   "now": 3.464,
+   "agoText": "$2.94",
+   "sepText": "$4.48",
+   "nowText": "$3.46",
+   "dropText": "-$1.01"
+  },
+  {
+   "label": "Diesel",
+   "ago": 3.665,
+   "sep": 6.529,
+   "now": 5.286,
+   "agoText": "$3.67",
+   "sepText": "$6.53",
+   "nowText": "$5.29",
+   "dropText": "-$1.24"
+  }
+ ],
+ "yMax": 7,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "$0"
+  },
+  {
+   "v": 1,
+   "label": "$1"
+  },
+  {
+   "v": 2,
+   "label": "$2"
+  },
+  {
+   "v": 3,
+   "label": "$3"
+  },
+  {
+   "v": 4,
+   "label": "$4"
+  },
+  {
+   "v": 5,
+   "label": "$5"
+  },
+  {
+   "v": 6,
+   "label": "$6"
+  },
+  {
+   "v": 7,
+   "label": "$7"
+  }
+ ],
+ "id": "gasoline_streak_b"
+}

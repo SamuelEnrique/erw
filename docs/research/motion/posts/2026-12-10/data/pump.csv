@@ -1,0 +1,7 @@
+# U.S. average retail price (USD per gallon) of regular gasoline and of on-highway diesel, on three EIA weekly dates
+# ERW table: eia_retail_fuel_prices (entities eia:EMM_EPMR_PTE_NUS_DPG, eia:EMD_EPD2D_PTE_NUS_DPG)
+# Original source: U.S. Energy Information Administration, Gasoline and Diesel Fuel Update
+# computed 2026-12-10T09:18:14Z by docs/research/motion/posts/2026-12-10/scripts/build_data.py
+fuel,2025-12-08,2026-09-21,2026-12-07
+diesel,3.665,6.529,5.286
+regular_gasoline,2.94,4.478,3.464
