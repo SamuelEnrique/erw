@@ -14,7 +14,7 @@ Written by the portable laptop (chain 830, session 15402) on 10 December 2026. F
 | 4. The decision record (Decisions) | the page's code and method note read, and the three worked records printed by the branch's own script (09:48 UTC); not yet seen in a browser | window 1's branch `wip/c820e-decisions` |
 | 5. Research answering a typed question | no: `/internal/research` is not pushed yet; today's box read from window 2's own account | window 2 |
 | 6. Ask, one question whose answer cites its table | the page read; no question asked (the laptop's model spend is USD 0 and its build holds no model key) | main |
-| A finished Thesis Builder report | none exists yet (window 2's count at 09:28 UTC: the night's second try scored 6 and 6 against a bar of 7; a third is with its readers) | window 2 |
+| A finished Thesis Builder report | none exists yet. From window 2's commits on `wip/c825` up to 09:44 UTC: the nuclear report was tried three times (4 and 4, 6 and 6, 5 and 4 against a bar of 7 from both readers) and stops there; the datacenter report's first try scored 5 and 4 | window 2 |
 
 The faults are rows for the owning windows, worst first: fifteen for window 1 (`docs/state/landing_request_window1.md`, FW1 to FW15; FW8 to FW15 from its branches' code) and six for window 2 (`docs/state/landing_request_window2.md`, FV1 to FV6). The laptop changed nothing on any page. Which are mended is kept in `portable.md`.
 
