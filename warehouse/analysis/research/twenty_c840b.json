@@ -1,0 +1,25 @@
+{
+ "_about": "Chain 840 (part D2, session 15808): a third set of twenty questions for Research, in two of the sixty's weakest subjects, transmission (3 of 5 answered) and prices (5 of 8), written at 23:30 UTC on 10 December 2026 before the engine was run on any of them, and committed before any mend they call for. Five each as a developer, an investor, a commission's staff and a student would ask, worded as such a reader would and not as the written answers are; two of the twenty are ones the warehouse cannot answer (a forecast; a utility's tariff charge). expect as in sixty_c840.json. The chain's model budget is spent, so they are tried with the written answers only: a question none takes is counted for the planner, unasked.",
+ "questions": [
+  {"id": "t01", "persona": "developer", "subject": "transmission", "expect": "answer", "question": "How many gigawatts of solar are waiting in ERCOT's interconnection queue right now?"},
+  {"id": "t02", "persona": "developer", "subject": "transmission", "expect": "answer", "question": "How long does it typically take a wind project in the Southwest Power Pool to go from interconnection request to commercial operation?"},
+  {"id": "t03", "persona": "developer", "subject": "transmission", "expect": "answer", "question": "How much power did CAISO import from its neighbours in 2025?"},
+  {"id": "t04", "persona": "developer", "subject": "transmission", "expect": "answer", "question": "How many MW of gas projects are active in CAISO's queue?"},
+  {"id": "t05", "persona": "developer", "subject": "transmission", "expect": "refuse", "question": "What transmission charge per kW does Oncor bill under its current tariff?"},
+  {"id": "t06", "persona": "investor", "subject": "transmission", "expect": "answer", "question": "How many projects have withdrawn from ERCOT's interconnection queue?"},
+  {"id": "t07", "persona": "investor", "subject": "transmission", "expect": "answer", "question": "What was the median time to interconnect a solar project in CAISO for projects that came online in 2024?"},
+  {"id": "t08", "persona": "staff", "subject": "transmission", "expect": "answer", "question": "How much electricity did the Southwest Power Pool send to its neighbouring grids in 2024?"},
+  {"id": "t09", "persona": "staff", "subject": "transmission", "expect": "answer", "question": "How many MW of battery storage are active in the interconnection queue of the Southeast?"},
+  {"id": "t10", "persona": "student", "subject": "transmission", "expect": "answer", "question": "Which neighbouring grid did ERCOT exchange the most electricity with in 2025?"},
+  {"id": "q01", "persona": "developer", "subject": "prices", "expect": "answer", "question": "What was the average real-time price at ERCOT's South hub in 2025?"},
+  {"id": "q02", "persona": "developer", "subject": "prices", "expect": "answer", "question": "How many hours did the SP15 day-ahead price go negative in 2024?"},
+  {"id": "q03", "persona": "investor", "subject": "prices", "expect": "answer", "question": "How did Brent crude's average price in September 2026 compare with September 2025?"},
+  {"id": "q04", "persona": "investor", "subject": "prices", "expect": "answer", "question": "What was the highest day-ahead price at SPP's North hub in 2025?"},
+  {"id": "q05", "persona": "investor", "subject": "prices", "expect": "refuse", "question": "Where will ERCOT North hub prices be next summer?"},
+  {"id": "q06", "persona": "staff", "subject": "prices", "expect": "answer", "question": "What did commercial customers in New Mexico pay for electricity in 2025, in cents per kWh?"},
+  {"id": "q07", "persona": "staff", "subject": "prices", "expect": "answer", "question": "Was ERCOT's day-ahead price at the Houston hub above or below real-time on average in July 2026?"},
+  {"id": "q08", "persona": "student", "subject": "prices", "expect": "answer", "question": "What did a gallon of diesel cost in the US in October 2026?"},
+  {"id": "q09", "persona": "student", "subject": "prices", "expect": "answer", "question": "What was the Henry Hub gas price on 2 November 2026?"},
+  {"id": "q10", "persona": "student", "subject": "prices", "expect": "answer", "question": "How much did the Texas evening price premium change between 2021 and 2022?"}
+ ]
+}
