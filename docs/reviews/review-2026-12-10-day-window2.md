@@ -47,9 +47,18 @@ Lab-desktop window 2, sessions 16000 onward. Last written 22:26 UTC, 10 December
 - **What is right:** each of the four found a tool built for them once they were on it. The battery tab answers the lender in its first sentence. Ask answered the commission's staff member in 34 seconds with each year's peak, a chart, a table and its source.
 - **Seven rows for window 1** (BW11 to BW17, none before Friday), **two for after the freeze** (AF5, AF6).
 
+## After part C (part D)
+
+- **Two more strangers,** at the foot of the value read. A datacenter developer is served fastest of the six: one click to a price on the first screen. The thread thins at "How soon?", which answers with a report of June. An energy journalist finds the Digest and the Roundup paused since November, and the page that would keep them ("Today's finding") is drawn for the internal view only. Rows BW18, BW19; AF7.
+- **Research by any question, read with this window's own questions:** [`docs/state/c845/research_twenty.md`](../state/c845/research_twenty.md). Sixteen of twenty asked before the cap.
+  - **No wrong number: nine answers, nine right by hand.** A false premise was corrected in the first words.
+  - **Worst fault (BW20):** three refusals say the warehouse does not hold a table it holds, and that Research's own stored cards read (crude by state, gas in storage, nuclear outages). Worth mending before Friday if a typed question is shown.
+  - Also: the large number on five of nine cards is not the answer (BW21); a "should I build" question was answered with a lean (BW22); "43 hours" were quarter hours added up (BW23).
+- **No fourth report niche:** none of the three cleared, so long-distance transmission was not run.
+
 ## Dollars
 
-- USD 16.18 of USD 20 at 22:22 UTC. Thesis Builder USD 15.63 (177 calls); Ask USD 0.55 (two questions on the local build). No run starts at USD 18.
+- **USD 17.85 of USD 20 at 23:12 UTC; no further model call in this chain.** Thesis Builder USD 15.63 (177 calls); Ask USD 0.55 (two questions on the local build); Research's sixteen questions USD 1.67. No run starts at USD 18.
 
 ## Yes or no, each with a default that holds after 24 hours
 
