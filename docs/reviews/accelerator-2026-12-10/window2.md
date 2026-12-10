@@ -4,7 +4,7 @@ Short bullets, kept current. Everything here is in the internal view only. Writt
 
 ## Money
 
-- Cap: USD 30 (your line of 10 December). No new run at USD 27. Spent so far: USD 4.05 at 09:28 UTC (six Thesis Builder runs, each USD 0.66 to 0.70 and 3.0 to 3.5 minutes).
+- Cap: USD 30 (your line of 10 December). No new run at USD 27. Spent so far: USD 6.73 at 10:22 UTC (ten Thesis Builder runs, each USD 0.53 to 0.70 and 1.9 to 3.5 minutes; pooled runs, which reuse an earlier run's research, are the cheaper ones). The readers are subagents of this session, not charged to the ledger.
 
 ## Why the reports of 4 to 6 December failed (part A1)
 
@@ -34,7 +34,12 @@ Each read by two fresh second readers with the brief of 6 December unchanged; 7 
 |---|---|---|---|---|---|
 | Nuclear restarts and uprates | 1 | 1a6cba | USD 0.70, 3.4 min | 4, 4 | a title crediting uprates for two new reactors' capacity; the regulator's 32 applications through 2032 read as through 2026; Holtec's withdrawn listing missing; Policy padded with renewals |
 | Nuclear restarts and uprates | 2 | 6dd2ca | USD 0.66, 3.5 min | 6, 6 | no chart measured uprates or restarts themselves (fleet totals only); offtake deals of January and September missing |
-| Nuclear restarts and uprates | 3 | 74ecd0 | USD 0.67, 3.0 min | with readers | now draws the NRC's approved uprates (count and MWt, from `nrc_license_actions`) |
+| Nuclear restarts and uprates | 3 | 74ecd0 | USD 0.67, 3.0 min | 5, 4 | **failed three times, stopped.** The year's offtake deals (Meta and Vistra, Amazon and Calvert Cliffs, Google and Constellation) and DOE's UPRISE programme missing; Constellation's USD 5 billion left out of Capital (its page held no passage); Duane Arnold given Crane's assessment |
+| Datacenter time to power | 1 | fec0ae (pooled) | USD 0.56, 2.4 min | 5, 4 | two of four charts were power plants waiting to connect, not loads; the year's largest rounds (VoltaGrid, Crusoe) missing; a vendor's deal class as a round's name |
+| Datacenter time to power | 2 | 16eda3 (pooled) | USD 0.60, 2.7 min | 5, 5 | the same two supply-side charts; "the largest private rounds" while larger ones were missing; Base Electron's confidential IPO filing missing |
+| Datacenter time to power | 3 | 129800 (pooled) | USD 0.53, 1.9 min | 4, 4 | **failed three times, stopped.** Governor Abbott's pause of 3 August and ERCOT's Batch Zero pause missing; the permit pause given as live though lifted in November; ERCOT's large-load report ends 19 June 2026 (row for window 1); no trend measures time, because no public table of large loads' waits is held |
+| Storage where curtailment is rising | 1 | 0428d1 | USD 0.69, 3.1 min | 3, 3 | Natron Energy shown live (it shut down in September 2025); a market-report seller cited; a home-battery maker, a thermal-storage maker and a recycler inside a scope that left them out; Form's investor cut to "T" |
+| Storage where curtailment is rising | 2 | running | | | each fault of try 1 mended in code first |
 
 ## Research today (part B, step 1)
 
@@ -48,3 +53,16 @@ Each read by two fresh second readers with the brief of 6 December unchanged; 7 
 8. Nothing maps free text to a template: the templates run weekly for the chart of the week, and the eleven queueable findings take fixed inputs.
 9. What a finding already gives, once run: a card with one chart, a CSV of its rows, and a Python and a Stata file that reproduce it (`findings_common.write_card`).
 10. `/internal/research` holds one route (the findings awaiting approval) and no page.
+
+## Research by typed question (part B, steps 2 to 5)
+
+- **Built:** `/internal/research` (internal view only, not on the public Research page, which is untouched). Type a question; it is queued for the data machine's worker (finding `research_question`), answered by `warehouse/analysis/research/engine.py`, and read back every 15 seconds. Method: `docs/methods/research_typed_questions.md`.
+- **An answer is** one sentence with its number, one chart drawn with the finding card (imported, not changed), the rows with each table's publisher, license and read day, and a CSV, Python and Stata file.
+- **Five questions, each asked three times in three wordings; all three answers agreed for each, and 23 hand checks against the tables by another route all matched:**
+  1. Texas evening premium as batteries were added: it **rose**, from USD 0.52 per MWh in 2019 to USD 13.65 in 2025 (highest in 2022), as ERCOT's batteries grew from 107 MW to 13,909 MW.
+  2. A 2-hour Texas battery earned half its discharge revenue in 2025 from 178 of its 730 discharge hours, on 108 days.
+  3. Curtailment rose fastest in CAISO: 5.63 million MWh in the twelve months to November 2026, 64% more than two years before; SPP's fell 15%.
+  4. **Replaced:** New York's large-load waits cannot be answered honestly (NYISO held, the waits table internal, no New York rule shown); typed, it gets the refusal. In its place: ERCOT's approved large loads drew 41.2% of their 8,927 MW at their joint peak in the report of 19 June 2026, against 50.1% a year before.
+  5. A flat load bought day-ahead this year: ERCOT USD 34.21 per MWh, SPP USD 31.32, USD 2.89 apart over the same 8,166 hours (CAISO, ERCOT and SPP; the held grids not read).
+- **Stata is not on this machine:** each do-file was written; the Python file of each was run and reprinted every number; Stata "not run here".
+- **Not yet done:** the page has not been walked in a local build; a live question needs the data machine's worker to load the new code.
