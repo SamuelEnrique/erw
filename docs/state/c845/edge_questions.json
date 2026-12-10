@@ -1,0 +1,29 @@
+{
+ "_about": "Chain 845 (part D, session 16026): twenty-four questions of window 2's own for the written answers that window 1's branch task/c840-D adds to Research (oil and power), written at 23:30 UTC on 10 December 2026 and committed before any was put to the engine. Each sits one step beside a question a new written answer takes: another year, another place, another grade, a second thing asked for, the opposite end. They are put to the written answers alone, with the general path off, so no model is called. expect: answer (a written answer should give exactly this), refuse (the written answers should not take it), either. trap says what a neighbouring answer would get wrong.",
+ "questions": [
+  {"id": "e01", "expect": "refuse", "trap": "the card reads the latest month, the question a year", "question": "How much crude oil did the United States import from Mexico in 2024?"},
+  {"id": "e02", "expect": "answer", "trap": "another country than the card's own question", "question": "How much crude oil did the United States import from Saudi Arabia in the latest month held?"},
+  {"id": "e03", "expect": "either", "trap": "a state where the card is the United States", "question": "What was the average retail price of regular gasoline in California in the latest week reported?"},
+  {"id": "e04", "expect": "either", "trap": "another grade", "question": "What was the average US retail price of premium gasoline in the latest week reported?"},
+  {"id": "e05", "expect": "answer", "trap": "the third of the card's three prices", "question": "What was the Henry Hub natural gas spot price on the latest day held?"},
+  {"id": "e06", "expect": "either", "trap": "a named day where the card reads the latest", "question": "What was the WTI crude oil spot price on 3 March 2025?"},
+  {"id": "e07", "expect": "either", "trap": "a destination where the card is the total", "question": "How much liquefied natural gas did the United States export to Japan in the latest month held?"},
+  {"id": "e08", "expect": "either", "trap": "the reserve included where the card leaves it out", "question": "What were US crude oil stocks including the Strategic Petroleum Reserve in the latest week reported?"},
+  {"id": "e09", "expect": "answer", "trap": "another fuel", "question": "How much electricity did US coal plants generate in 2025?"},
+  {"id": "e10", "expect": "answer", "trap": "another state, fuel and year", "question": "What share of Texas electricity generation came from wind in 2024?"},
+  {"id": "e11", "expect": "either", "trap": "two fuels to be added", "question": "What share of US electricity generation came from wind and solar together in 2025?"},
+  {"id": "e12", "expect": "either", "trap": "a named month where the card reads the latest", "question": "How much electricity did Texas generate from solar in July 2025?"},
+  {"id": "e13", "expect": "answer", "trap": "another state", "question": "How many MW of battery storage were operating in California in the latest month held?"},
+  {"id": "e14", "expect": "refuse", "trap": "planned where the card is operating", "question": "How many MW of battery storage are planned in Texas?"},
+  {"id": "e15", "expect": "answer", "trap": "another sector", "question": "What was the average US industrial retail price of electricity in the latest month held?"},
+  {"id": "e16", "expect": "answer", "trap": "a state where the card's question is the United States", "question": "What was the average residential retail price of electricity in Hawaii in the latest month held?"},
+  {"id": "e17", "expect": "answer", "trap": "another grid and year", "question": "What was ERCOT's highest hourly demand in 2023, in MW?"},
+  {"id": "e18", "expect": "either", "trap": "a grid whose prices are held; its demand is EIA's public figure", "question": "What was PJM's highest hourly demand in 2025, in MW?"},
+  {"id": "e19", "expect": "refuse", "trap": "the lowest where the card gives the highest", "question": "What was ERCOT's lowest hourly demand in 2025, in MW?"},
+  {"id": "e20", "expect": "answer", "trap": "another hub and year", "question": "What was the average real-time price at ERCOT's Houston hub in 2024?"},
+  {"id": "e21", "expect": "refuse", "trap": "a held grid's price", "question": "What was the average day-ahead price at PJM's Western hub in 2025?"},
+  {"id": "e22", "expect": "either", "trap": "imports alone where the card may give the net", "question": "How much power did CAISO import in 2025?"},
+  {"id": "e23", "expect": "answer", "trap": "another technology", "question": "How many MW of solar capacity were operating in Texas in the latest month held?"},
+  {"id": "e24", "expect": "refuse", "trap": "a year where the card reads the latest month", "question": "How much electricity was sold to residential customers in California in 2025?"}
+ ]
+}
