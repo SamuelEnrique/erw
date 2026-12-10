@@ -88,6 +88,87 @@ erw.variables("eia_fuel_spot_prices")            # one row a column: label, unit
   Redivis dataset `datapages.erw`, version <tag> (released <YYYY-MM-DD>)."
 - **`erw.requests()`** counts the requests the package has made to Redivis and the live set.
 
+## Your own file, checked on your machine
+
+`erw.check_file(path)` takes a csv of your own (prices, or a battery's hourly dispatch), says whether it fits the ERW
+data standard ([`docs/datastandard.md`](../docs/datastandard.md), the `series` shape) and, where it does not, what to
+change, one line a change. `erw.read_file(path)` then reads it typed as `erw.fetch` types a table, so the two join.
+
+**The file never leaves your machine.** The check opens no connection: `erw/ownfile.py` imports the standard library
+and pandas only, and `package/tests/test_ownfile.py` fails if a socket is opened while a file is checked or read.
+Nothing is written either: no cache, no log, no copy. (Chain 830, session 15401.)
+
+```bash
+python -m erw.ownfile my_dispatch.csv --kind dispatch    # exit 0: fits; 1: does not, with what to change; 2: unreadable
+```
+
+The checks are the validator's (`warehouse/validate/erw_validate.py`), under the same names, with a sentence each that
+says what to do: the four required columns first (`entity, variable, ts_utc, value`), `unit` and `source` on every
+row, times as UTC interval starts written `2026-09-01T05:00:00Z`, units from the standard's closed vocabulary, one
+row for each entity, variable and time, the file named `source_market_product.csv`. A file with a `timestamp` column
+is told to rename it; local times are told how to become UTC with daylight saving handled; a wide file is given its
+`melt` line. `kind="prices"` and `kind="dispatch"` add what a join with an ERW price table needs (a price in USD per
+something; dispatch in MW or MWh), each such check named `kind_...`.
+
+**A file saved from a spreadsheet** is the usual first try, and the check says what it found in words: a file
+separated by semicolons or tabs is told the one line that rewrites it with commas (with `decimal=','` when its numbers
+are written `10,5`); a row with more fields than the header, which a decimal comma or a thousands separator in a
+comma-separated file makes, is refused with its line number, because a reader would otherwise move every column one
+place; "Unicode Text" (UTF-16), a workbook under a `.csv` name and a byte order mark are each named with what to save
+instead. `UNIT` or `Timestamp` for a column is a rename, and the sentence says which.
+
+### A worked example: a made-up dispatch file, checked, then priced
+
+The dispatch file below is **made up**. Its numbers are invented by the rule in the code, so that the example has
+something to check: it is not a measurement of any battery, it is in no ERW table, and the revenue it gives is not a
+result about anything. Use your own file in its place.
+
+```python
+import pandas as pd
+import erw
+
+# MADE UP: 1 MW out for four hours, 1 MW in for four hours, every day. Invented here; not data.
+hours = pd.date_range("2025-07-07T00:00:00Z", periods=48, freq="h")
+made_up = pd.DataFrame({
+    "entity": "madeup:battery_1",
+    "variable": "net_dispatch",
+    "ts_utc": hours.strftime("%Y-%m-%dT%H:%M:%SZ"),
+    "value": [1.0 if h.hour < 4 else -1.0 if 9 <= h.hour < 13 else 0.0 for h in hours],
+    "unit": "MW",
+    "freq": "PT1H",
+    "source": "madeup:worked_example",
+})
+with open("madeup_battery_dispatch.csv", "w", encoding="utf-8", newline="") as f:
+    f.write("# MADE UP for the erw package's worked example: invented numbers, not data, not a result.\n")
+    f.write("# net_dispatch: positive is discharging to the grid, negative is charging.\n")
+    made_up.to_csv(f, index=False)
+
+report = erw.check_file("madeup_battery_dispatch.csv", kind="dispatch")   # read here; nothing sent
+print(report)                                          # "... fits the ERW Data Standard v0 ...", or each thing to change
+own = erw.read_file("madeup_battery_dispatch.csv")     # UTC times and float values, as erw.fetch gives them
+```
+
+Then a public ERW price table, read as any table is, and the join on your machine:
+
+```python
+prices = erw.fetch("ercot_all_hub_prices_history", market="ercot_dam", year=2025, variable="spp_dam",
+                   entity="ercot:HB_NORTH", start="2025-07-07", end="2025-07-09")
+
+both = own.merge(prices[["ts_utc", "value"]], on="ts_utc", suffixes=("_mw", "_usd_per_mwh"))
+revenue = (both["value_mw"] * both["value_usd_per_mwh"]).sum()    # MW held for an hour is MWh; times USD/MWh is USD
+print(f"{len(both)} of {len(own)} hours priced. Revenue of the MADE-UP schedule: USD {revenue:,.2f}")
+```
+
+`erw.fetch` names the table and the window to the backend it reads; your file is in no request. The prices are
+ERCOT's day-ahead settlement point prices at its North hub, cited by `erw.cite("ercot_all_hub_prices_history")`. Today
+that table is read from a clone's files or, by the dataset's editors, from the Redivis draft: the live set does not
+hold it and it is in no released Redivis version yet. With a clone's files the whole example runs with no connection
+at all (`ERW_BACKEND=local`).
+
+What the example leaves to you: the sign of dispatch (the standard sets none; the made-up file says its own in a `#`
+line), the price your battery is paid (a hub's day-ahead price is one choice; a node's real-time price is another),
+and losses, fees and taxes, which a sum of MW times price does not hold.
+
 ## Older calls, kept
 
 `erw.info()`, `erw.list_tables()`, `erw.filter(iso=, market=, variable=, node=, start=, end=, license=, sector=)`,
