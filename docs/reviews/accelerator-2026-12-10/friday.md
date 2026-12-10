@@ -16,7 +16,7 @@ Written by the portable laptop (chain 830, session 15402) on 10 December 2026. F
 | 6. Ask, one question whose answer cites its table | the page read; no question asked (the laptop's model spend is USD 0 and its build holds no model key) | main |
 | A finished Thesis Builder report | none exists yet. From window 2's commits on `wip/c825` up to 09:44 UTC: the nuclear report was tried three times (4 and 4, 6 and 6, 5 and 4 against a bar of 7 from both readers) and stops there; the datacenter report's first try scored 5 and 4 | window 2 |
 
-The faults are rows for the owning windows, worst first: fifteen for window 1 (`docs/state/landing_request_window1.md`, FW1 to FW15; FW8 to FW15 from its branches' code) and eight for window 2 (`docs/state/landing_request_window2.md`, FV1 to FV8; the last two from its branch's code). The laptop changed nothing on any page. Which are mended is kept in `portable.md`.
+The faults are rows for the owning windows, worst first: fifteen for window 1 (`docs/state/landing_request_window1.md`, FW1 to FW15; FW8 to FW15 from its branches' code) and nine for window 2 (`docs/state/landing_request_window2.md`, FV1 to FV9; the last three from its branch's code). The laptop changed nothing on any page. Which are mended is kept in `portable.md`.
 
 ## Before the meeting
 
@@ -131,6 +131,8 @@ Window 2's engine reached its branch `wip/c825` between 09:54 and 10:00 UTC (`wa
 3. "Where did curtailment of wind and solar rise fastest in the last two years, among the grids held?"
 4. "How much of the large load ERCOT has approved to energize was drawing power at its joint peak, in the latest report and a year before?"
 5. "For the same flat load, how far apart are the cheapest and the dearest public grid, in USD per MWh, this year?"
+
+**Two sentences to have ready if question 2 is the one typed.** Its card is about a 2-hour battery over the last full calendar year, paid for its two dearest hours a day with no charging cost counted, and it says so itself ("This is not the ERW battery tool's revenue"): its dollars will not match step 1's USD 80.40 per kW, and should not. And it prices at ERCOT's bus average (`HB_BUSAVG`) under the words "hub average", where the battery tab prices at the hub average (`HB_HUBAVG`): two settlement points, close and not the same (row FV9 for window 2). **And one if question 5 is typed after step 4's worked record 2:** both price a flat load in Texas and California, the card day-ahead over this year's hours at hubs, the record in real time over November 2025 to October 2026 at a load zone; they can order the two grids differently, and neither is wrong.
 
 **Do not hand him the keyboard, and do not improvise a question** (rows FV7 and FV8 for window 2). The match is by words. Tried on thirty questions a reviewer might type, by the engine's own rule: "How long do data centers wait to connect in Virginia?" gets the card of question 4, about Texas; so does the same question with "NY". "What did a 4-hour battery in ERCOT earn last year?" gets question 2's card, about a 2-hour battery. "Does storage in Texas raise or lower emissions at peak?" gets question 1's card, about prices. Each card is right and answers something that was not asked, and the card does not say which of the five it is answering. If he asks his own question, say: "It answers five today and refuses the rest; here is what a refusal looks like", and type "What is the price of power in New York?", which it refuses for the right reason (a license the ERW does not have).
 
