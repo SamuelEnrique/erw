@@ -47,7 +47,10 @@ export type PanelSpec = {
   yMin?: number; yMax?: number; yTicks?: Tick[];
 };
 export type FilmSpec = {
-  id: string; kind: "run" | "bars" | "two"; width: number; height: number; frames: number;
+  id: string; kind: "run" | "bars" | "two" | "tiles"; width: number; height: number; frames: number;
+  // tiles: a map of the states as a grid of tiles, filled in the order given (lowest value first), one at a constant pace
+  tiles?: { code: string; name: string; col: number; row: number; value: number; display: string }[];
+  cols?: number; rowsN?: number; tileMax?: number; summary?: { display: string; name: string }; legend?: { fall: string; rise: string };
   panels?: PanelSpec[]; split?: number; tickerIn?: boolean;
   title: string; titleLines: number; source: string;
   safeTop?: number; safeBottom?: number; scale?: number; tickerScale?: number;      // Reels: clear of the app's own controls; larger type
@@ -358,4 +361,64 @@ const Two: React.FC<{ spec: FilmSpec }> = ({ spec }) => {
   );
 };
 
-export const PostFilm: React.FC<{ spec: FilmSpec }> = ({ spec }) => (spec.kind === "bars" ? <Bars spec={spec} /> : spec.kind === "two" ? <Two spec={spec} /> : <Run spec={spec} />);
+// ---- tiles: every state on screen from frame 0, filled from the lowest value to the highest ------------------------------------
+const BLUE = "#3C6E9E";    // docs/brand.md, the third colour of a chart, here the states that fell
+const Tiles: React.FC<{ spec: FilmSpec }> = ({ spec }) => {
+  const f = useCurrentFrame();
+  const g = layout(spec);
+  const tiles = spec.tiles!, n = tiles.length, tk = spec.ticker!;
+  const cols = spec.cols!, rowsN = spec.rowsN!;
+  const x0 = g.L, x1 = g.R;
+  const top = g.tickerTop - 4 * g.K, bottom = g.axisY + g.labelH - 6 * g.K;
+  const w = (x1 - x0) / cols, h = (bottom - top) / rowsN;
+  const gridTop = top;
+  const tall = h > w * 1.3;                           // a tall frame has tall tiles and larger words
+  const pos = interpolate(f, [0, HEAD_END], [0.6, n], cl);
+  const cur = Math.min(n - 1, Math.floor(pos));
+  const done = interpolate(f, [END0, END1], [0, 1], { ...cl, easing: OUT });
+  const shown = f >= END0 && spec.summary ? spec.summary : { display: tiles[cur].display, name: tiles[cur].name };
+  const fill = (v: number) => (v < 0 ? { bg: BLUE, a: 1, fg: "#FFFFFF" } : (() => { const a = 0.14 + 0.86 * Math.pow(Math.min(1, v / spec.tileMax!), 0.85); return { bg: P.cardinal, a, fg: a > 0.5 ? "#FFFFFF" : P.ink }; })());
+  const numColor = f >= END0 && spec.summary ? P.cardinal : tiles[cur].value < 0 ? BLUE : P.cardinal;
+  // the figure and its words stand in the map's empty upper band (the grid's first two rows hold four states)
+  const bandLeft = x0 + w * 1 + 14 * g.K, bandTop = gridTop - (gridTop - top) + 2 * g.K;
+  return (
+    <Shell spec={spec}>
+      <div style={{ position: "absolute", left: bandLeft, top: bandTop, width: w * 8 - 28 * g.K, display: "flex", flexDirection: "column", gap: (tall ? 12 : 8) * g.K }}>
+        <div style={{ display: "flex", alignItems: "baseline", columnGap: 22 * g.K, rowGap: 8 * g.K, flexWrap: "wrap" }}>
+          <span style={{ ...num((tall ? 112 : 92) * g.K, numColor), lineHeight: 1, letterSpacing: -2 }}>{shown.display}</span>
+          <span style={{ fontSize: 34 * g.K, fontWeight: 500, color: P.ink, lineHeight: 1.1, ...(tall ? { flexBasis: "100%" } : {}) }}>{shown.name}</span>
+        </div>
+        <div style={{ fontSize: (tall ? 24 : 23) * g.K, lineHeight: 1.25, color: P.ink, whiteSpace: "pre" }}>{tk.words}</div>
+      </div>
+      {tiles.map((t, k) => {
+        const o = Math.max(0, Math.min(1, pos - k));
+        const c = fill(t.value);
+        const left = x0 + t.col * w, topY = gridTop + t.row * h;
+        return (
+          <div key={t.code} style={{ position: "absolute", left: left + 3, top: topY + 3, width: w - 6, height: h - 6, boxSizing: "border-box", border: `2px solid ${P.rule}`, background: P.fog }}>
+            <div style={{ position: "absolute", inset: -2, background: c.bg, opacity: o * c.a }} />
+            <div style={{ position: "absolute", left: 8 * g.K, top: (tall ? 10 : 6) * g.K, fontSize: (tall ? 31 : 25) * g.K, fontWeight: 500, lineHeight: 1, color: o > 0.5 ? c.fg : P.captions }}>{t.code}</div>
+            <div style={{ position: "absolute", left: (tall ? 6 : 8) * g.K, bottom: (tall ? 12 : 7) * g.K, ...num((tall ? 16.5 : 18.5) * g.K, c.fg), lineHeight: 1, opacity: o }}>{t.display}</div>
+          </div>
+        );
+      })}
+      {spec.legend ? (
+        <div style={{ position: "absolute", left: x0 + 6, top: gridTop + 5 * h + 10 * g.K, width: w - 10, fontSize: 19 * g.K, lineHeight: 1.2, color: P.ink }}>
+          <div style={{ width: 26 * g.K, height: 26 * g.K, background: BLUE, marginBottom: 6 * g.K }} />
+          {spec.legend.fall}
+        </div>
+      ) : null}
+      {spec.legend ? (
+        <div style={{ position: "absolute", left: x0 + 9 * w + 8, top: gridTop + 6 * h + 10 * g.K, width: 2 * w - 12, fontSize: 19 * g.K, lineHeight: 1.2, color: P.ink }}>
+          <div style={{ width: 2 * w - 20, height: 22 * g.K, background: `linear-gradient(90deg, rgba(140,21,21,0.14), rgba(140,21,21,1))`, marginBottom: 6 * g.K }} />
+          {spec.legend.rise}
+        </div>
+      ) : null}
+      {spec.endWords ? (
+        <Txt x={x0 + 9 * w + 8} y={gridTop + 5 * h + 12 * g.K} o={done} style={{ fontSize: 21 * g.K, fontWeight: 500, lineHeight: 1.22, color: P.ink, whiteSpace: "pre" }}>{spec.endWords.join("\n")}</Txt>
+      ) : null}
+    </Shell>
+  );
+};
+
+export const PostFilm: React.FC<{ spec: FilmSpec }> = ({ spec }) => (spec.kind === "bars" ? <Bars spec={spec} /> : spec.kind === "two" ? <Two spec={spec} /> : spec.kind === "tiles" ? <Tiles spec={spec} /> : <Run spec={spec} />);
