@@ -79,13 +79,15 @@ The engineer's part is to refuse what is misleading or already known in the trad
 The first run put 39 candidates and four unmarked controls before the three readers (`docs/reviews/research-standard-2026-12-10.md` has every answer). Two candidates passed all three. The controls say how to read that:
 
 - Two findings the owner had rejected were among the controls. Both were killed.
-- Two posts that had worked were among the controls, in their own words: the grid queue against the divorce rate, and the Thanksgiving peak. **Both were killed.** The investor and the engineer called each known or trivia; only the outsider stopped.
+- Two posts that had worked were among the controls, in their own words: the grid queue against the divorce rate, and the Thanksgiving peak. **Both were killed.** The investor and the engineer called each known already or not worth keeping; only the outsider stopped.
 
 So the step, as written, does not let a weak finding through, and it also stops findings that a real audience took up. A finding that passes is new to the trade and plain to a stranger at once, which is rarer than what a post needs. It is a strict filter for the few findings offered as "survived", not a forecast of what will be read, and a killed finding is not shown to be a bad post. Two things follow, both for the owner's ruling and neither applied here: whether a calendar finding the outsider would repeat at a table may go forward when both professionals call it trivia (the Thanksgiving post is the case for it), and whether a trade finding both professionals would repeat may go forward for a trade audience when the outsider cannot follow its unit.
 
 The readers are subagents of the session, not people. Their "no" is cheap and their "yes" proves little; the six things above are still the standard.
 
 A rewording that wins one reader can lose another. In the second round the El Paso plant without its megawatts won the outsider and lost both professionals, who wanted the megawatts and the names.
+
+**A pass is one draw, and a title is another sentence.** Two late rounds on 10 December. In a fourth round the titles of the three films went to three new readers and each stopped one reader of three: the diesel title without its comparison lost the investor, who asked whether the figure was a record or normal. Then the two survivors went again, in their own words, to three more readers, among four posts nobody had stopped for. Seventeen answers of eighteen matched the first round: the step is steady on the same words. Diesel stopped all three again; West Texas lost the outsider, who could not say what it meant, on the words the first outsider had tripped on. So: a survivor goes to a second set of three before a post is built on it; a doubt a reader names in the first draw is a fault, not a footnote; and a title, or any shortened wording, is tested as its own sentence.
 
 ## The film
 
