@@ -16,7 +16,7 @@ Written by the portable laptop (chain 830, session 15402) on 10 December 2026. F
 | 6. Ask, one question whose answer cites its table | the page read; no question asked (the laptop's model spend is USD 0 and its build holds no model key) | main |
 | A finished Thesis Builder report | none exists, and two of the three will not by Friday. From window 2's own table (`window2.md` on `wip/c825`, as it stood at 10:25 UTC), against a bar of 7 from both readers: the nuclear report was tried three times (4 and 4, 6 and 6, 5 and 4) and is stopped; the datacenter report three times (5 and 4, 5 and 5, 4 and 4) and is stopped; the storage report's first try scored 3 and 3 and its second was running | window 2 |
 
-The faults are rows for the owning windows, worst first: seventeen for window 1 (`docs/state/landing_request_window1.md`, FW1 to FW17; FW8 to FW17 from its branches' code and data, the last not on this path) and eleven for window 2 (`docs/state/landing_request_window2.md`, FV1 to FV11; the last five from its branch's code). The laptop changed nothing on any page. Which are mended is kept in `portable.md`.
+The faults are rows for the owning windows, worst first: eighteen for window 1 (`docs/state/landing_request_window1.md`, FW1 to FW18; FW8 to FW18 from its branches' code and data, the last two not on this path) and eleven for window 2 (`docs/state/landing_request_window2.md`, FV1 to FV11; the last five from its branch's code). The laptop changed nothing on any page. Which are mended is kept in `portable.md`.
 
 **What has to land before Friday for the path to run as written** (as of 10:26 UTC none of the three had; each step below has a fallback that exists on production today):
 
@@ -186,6 +186,7 @@ Window 2's engine reached its branch `wip/c825` between 09:54 and 10:00 UTC (`wa
 - **The count at the top of the Decisions page** (step 4): do not read "869 MW" or "448,220 t" aloud, and say "three worked examples" first (FW11).
 - **"Record this comparison" with a scenario B that differs only in the credit or the financing:** the record reads "0 t CO2" between them (FW14). Use the B of step 4.
 - **"Cycles a day, at most" set to 0.5:** the CO2 row then says the battery adds carbon, and that sign comes from the model's day boundary (FW16).
+- **The generator tab's new CO2 row beside the battery's** (on window 1's branch since 10:22 UTC). The battery's row says "CO2 avoided"; the generator's says "CO2 of its output ... not the CO2 it displaces" for the same kind of figure (FW18). If both are open and he asks: "both are at the grid's average rate in each hour, and neither is a marginal figure; the two rows will say so in the same words."
 
 ## On frozen reviewer pages: after 20 December
 
