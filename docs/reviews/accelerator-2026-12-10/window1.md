@@ -32,6 +32,13 @@ Built 10 December 2026 by `warehouse/derived/decision_records.py` into `site/dat
    - B, an aeroderivative gas turbine on site (EIA, AEO2026, Table 3: 9,447 Btu per kWh, USD 5.97 per MWh variable and USD 9.99 per kW a year fixed O&M, 2025 dollars), gas at Henry Hub by month (mean USD 3.58 per MMBtu): fuel USD 88,901,953, O&M USD 18,686,160, so USD 107,588,113; 1,299,186 t over the same hours at EIA's 52.91 kg per MMBtu (499.8 kg per MWh).
    - Not in B's dollars: its capital, USD 682.5 million overnight for 300 MW, shown in a row and not annualized. Not in A's: delivery and demand charges. No spare unit or outage is counted for B.
 
+## Screenshots at 1280 px (a local build of the part C branch, internal view, 10 December 2026, 11:19 UTC)
+
+- [Worked record 1](shots/c820-decisions-record1-1280.png): one screen, with the row giving the tons if the charge left at a day's end were counted (680 t and 501 t).
+- [Worked record 4](shots/c820-decisions-record4-1280.png): the grid against an on-site gas plant, every input and its table.
+- [The battery tab, ERCOT](shots/c820-battery-ercot-wait-1280.png): the line on why the months stop at October, above the scenarios.
+- [The IRR row at the defaults](shots/c820-battery-irr-row-1280.png): "none", as production shows it, with the two rates that set NPV to zero in the note (row FW22).
+
 ## The hand checks
 
 - A lender's read of the after-tax model, one project and one year by hand: equal to the cent ([aftertax_read.md](aftertax_read.md)).
@@ -51,6 +58,7 @@ Built 10 December 2026 by `warehouse/derived/decision_records.py` into `site/dat
 - California curtailment by place: CAISO's reports carry the ISO's totals only, with no place.
 - Texas curtailment for 2025 and from September 2026: not on this machine (question 1).
 - The Stata replication was not run (no Stata on this machine).
+- A worked record for each further public grid with price, wait and carbon held: none qualifies beyond ERCOT. CAISO and SPP hold no measured wait; NYISO's prices and queue need written permission. Record 2 already gives ERCOT's three.
 
 ## Questions (yes or no; each has a default that holds after 24 hours)
 
