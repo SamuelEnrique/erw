@@ -7,7 +7,8 @@ Energy Research Warehouse (ERW). Kept current through the night; newest state fi
 - **Parts A and C are done; part B is written for everything that exists; part D goes on.**
 - **Part C: the `erw` package now checks a reader's own file on the reader's machine and sends it nowhere** (`erw.check_file`, branch `wip/c830-own-file`, row 77 of the laptop's landing file for window 1). Its 45 tests pass, one of which fails if a socket opens. (At 09:59 UTC a second commit: tried on sixteen made-up files of the kind a spreadsheet writes, the check misread one with a decimal comma on every row; it now refuses that file and says what to write.) **The whole test suite did not finish on the laptop:** Claude Code stopped it for low memory with 43 of 73 processes ended, 42 of them OK; the one that was not is the laptop's own (Windows blocks a map library's file here), not the branch. It was not started again; window 1's gate runs it in full when it lands the branch.
 - **Part B: window 1's Decisions page reached its branch at 09:38 UTC** and is read: step 4 of [`friday.md`](friday.md) now has its address, its click and record 1's figures, and four more rows went to window 1 (FW10 to FW13, below). **Not yet seen in a browser by the laptop:** the CO2 row, the Decisions page, Ask's own controls, the battery tab at 1440 px. The laptop has had 1.3 to 1.7 GB free since 09:42 and a build needs 2; it does not close anything it did not start. Window 2's typed Research page is not pushed yet.
-- **Windows 1 and 2 have 19 rows from the walk** (13 and 6). Mended so far: none.
+- **Windows 1 and 2 have 23 rows from the walk** (15 and 8, as of 10:02 UTC). Mended so far: none.
+- **Since 10:00 UTC all six steps of the path are written.** Window 2's Research engine reached its branch; step 5 of [`friday.md`](friday.md) lists the five questions it answers. **The one thing to carry into the room from it: type one of the five as written and do not hand over the keyboard.** The engine matches a question by its words, so "How long do data centers wait to connect in Virginia?" gets a confident card about Texas (FV7, below).
 
 ## Where it stood (09:19 UTC)
 
@@ -78,7 +79,15 @@ Walked on a local build of main on 10 December (09:02 to 09:11 UTC), the interna
 13. **"public (license needed)" in one cell of the sources** (FW12), for three price tables whose rows read here are public. Open.
 14. **A third NPV convention** (FW13): record 1 is a tax-paying owner claiming the credit; the tab's headline has no credit; the tab's panel is a standalone project selling it. With FW1, three in five minutes. Open.
 
-What is right on that page and worth saying: every record names its period, the hours or days it leaves out by date, each table with when it was read, and under each difference "Modeled. A difference, not a saving." A record a reader makes stays in the reader's browser, so on Friday make it in the browser you present from.
+15. **A record of a financing comparison reads "0 t CO2" between its options** (FW14): a scenario's tons depend on its efficiency and cycles alone, and the record does not say the carbon could not have differed. Open.
+16. **A battery record's dollars are over the project's life and its tons over one year** (FW15), under one period line; the method note says "the same period". Open.
+
+**On window 2's Research engine, read on its branch before it lands (10:02 UTC):**
+
+17. **A typed question about another place or another measure gets a confident card** (FV7): Virginia's or New York's ("NY") data center waits are answered with Texas's large-load card, a 4-hour battery with the 2-hour card, an emissions question with the price premium card; and the card does not say which of its five questions it is answering. This is the worst of the night's finds for a live room, because the card is correct and looks like an answer. Open.
+18. **Short names pass the refusal for held grids** (FV8): "New York" is refused, rightly; "NY", "Chicago", "Boston" and "PJM" are not. No held figure is shown; the answer is to another question. Open.
+
+What is right on the Decisions page and worth saying: every record names its period, the hours or days it leaves out by date, each table with when it was read, and under each difference "Modeled. A difference, not a saving." A record a reader makes stays in the reader's browser, so on Friday make it in the browser you present from.
 
 On frozen reviewer pages, for after 20 December (listed in `friday.md`, nothing changed): Ask's second example says "By Berkeley Lab's count" and returns the ERW's own median (48.7 months against Berkeley Lab's 48.05; window 2 found the table's fault tonight); Ask's stored answer cites a table held since 21 October; the heading "Finished reports"; "Companies 0, PitchBook pending" on 55 of 70 runs.
 

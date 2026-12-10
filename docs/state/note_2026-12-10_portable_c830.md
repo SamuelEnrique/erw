@@ -2,7 +2,13 @@
 
 Energy Research Warehouse (ERW). Kept current; newest state first. Session 15400. First commit 08:29 UTC on 10 December 2026 (00:29 PST). Step by step: `docs/state/progress_c830.md`. For Samuel in plain bullets: `docs/reviews/accelerator-2026-12-10/portable.md`.
 
-## Where it stands (09:50 UTC)
+## Where it stands (10:03 UTC)
+
+- **All six steps of `friday.md` are written.** Step 5 from window 2's engine on `wip/c825` at `2f0bafe61` (read as code; its matching rule tried on thirty questions with `runs/c830/research_pick.py` and `runs/c830/research_questions.txt`). Rows FV7 and FV8 for window 2; FW14 and FW15 for window 1 from the code behind "Record this comparison". Windows 1 and 2 now hold 15 and 8 rows; none mended.
+- **Not run:** window 2's engine itself (none of its seven tables is on this laptop). When `/internal/research` has a page, step 5 needs its address and one answer's figures from `window2.md`.
+- **Memory fell to 742 to 892 MB from 09:59 to 10:02;** the browser reads listed below still wait.
+
+## Where it stood (09:50 UTC)
 
 - **Part C is done (session 15401):** `wip/c830-own-file` is pushed and is row 77 of `docs/state/landing_request_portable.md`. Since 09:59 UTC its head is `2d41cbc6f` (a second commit: a file with a decimal comma on every row was read with every column moved one place and is now refused; found with `runs/c830/probe_ownfile.py`); 45 tests pass. The suite's partial run below was on the head before it, `00790bf54`. **The whole suite did not finish:** Claude Code stopped it for low memory at 09:39 with 43 of 73 processes ended, 42 OK; the one not OK is `test_session180`, whose `pyproj` DLL Windows Application Control blocks on this laptop (a deliberate control, left alone). The harness said not to start it again unasked, so it was not; the row says so and leaves the 30 processes not run to the gate. If Samuel asks for it: `runs\c830\wt_unittest.ps1 suite --suite`, with no build, server or browser running.
 - **Part B, since 09:37:** window 1's Decisions page reached its branch (`wip/c820e-decisions` at `d5916dcc3`, commits of 09:35 to 09:38 UTC). Read as code, its three worked records printed with its own script (`runs/c830/decisions_print.out`, exit 0). Four rows for window 1, FW10 to FW13, and step 4 of `friday.md` filled. The look worktree `C:\Users\lossa\Documents\erw-look` is now at that branch merged with main (local `0d95d9817`, never pushed), ready to build.
