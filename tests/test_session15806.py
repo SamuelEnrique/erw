@@ -275,6 +275,23 @@ class NuclearDay(unittest.TestCase):
             self.assertIn("the nearest held: 2026-10-01", c["refusal"])
 
 
+class PremiumYears(unittest.TestCase):
+    """Chain 840 (D2, the sixty's i01): the evening premium in one year against another, whole years only."""
+
+    def test_two_years_and_a_year_in_progress(self):
+        import engine
+        rows = [("ercot:HB_BUSAVG", "peak_minus_midday_median", "2024-01-01", 8.285, "USD/MWh"), ("ercot:HB_BUSAVG", "n_intervals", "2024-01-01", 366 * 96, "count"),
+                ("ercot:HB_BUSAVG", "peak_minus_midday_median", "2025-01-01", 13.65, "USD/MWh"), ("ercot:HB_BUSAVG", "n_intervals", "2025-01-01", 365 * 96, "count"),
+                ("ercot:HB_BUSAVG", "peak_minus_midday_median", "2026-01-01", 20.0, "USD/MWh"), ("ercot:HB_BUSAVG", "n_intervals", "2026-01-01", 30000, "count")]
+        with tempfile.TemporaryDirectory() as d:
+            write(d, "ercot_peak_premium_annual", ["Series: ercot:HB_BUSAVG"], rows)
+            c = engine.answer("How much did the evening peak premium in ERCOT change from 2024 to 2025?", in_dir=d, checks=False, log=lambda *a: None)
+            self.assertEqual(c["id"], "premium_years")
+            self.assertEqual(c["numbers"]["change_usd"], 5.365)
+            c = engine.answer("What was the ERCOT evening premium in 2026?", in_dir=d, checks=False, log=lambda *a: None)
+            self.assertIn("a year in progress", c["refusal"])
+
+
 class Lng(unittest.TestCase):
     def test_eias_total_not_the_terminals_sum(self):
         import engine
