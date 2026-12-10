@@ -329,6 +329,12 @@ TITLE_WORDS = {
     ("ercot_large_load_status", "new_submissions_count"): "large-load requests newly submitted to ERCOT",
     # run 148211: "Time adjusted capacity, nuclear, all rose in 2025"
     ("eia_capacity_factors_annual", "eia_epa_cf:nuclear:all", "time_adjusted_capacity"): "US nuclear capacity in operation (the year's monthly average)",
+    ("iso_curtailment_monthly", "caiso:ISO", "curtailed_solar_mwh"): "CAISO solar output curtailed in the month",
+    ("iso_curtailment_monthly", "caiso:ISO", "curtailed_wind_mwh"): "CAISO wind output curtailed in the month",
+    ("iso_curtailment_monthly", "spp:SPP", "curtailed_solar_mwh"): "SPP solar output curtailed in the month",
+    ("iso_curtailment_monthly", "spp:SPP", "curtailed_wind_mwh"): "SPP wind output curtailed in the month",
+    ("iso_curtailment_monthly", "caiso:ISO", "share_curtailed_pct"): "share of CAISO's wind and solar output curtailed in the month",
+    ("iso_curtailment_monthly", "spp:SPP", "share_curtailed_pct"): "share of SPP's wind and solar output curtailed in the month",
     ("eia_capacity_factors_annual", "eia_epa_cf:nuclear:all", "capacity_factor"): "US nuclear capacity factor",
 }
 # chain 825 (both verdicts on nuclear try 2, 6 and 6 of 10: "none of the charts measures the niche ... such as the NRC's

@@ -2515,6 +2515,14 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             if lead:
                 row["investors"] = lead
                 log(f"    capital {row['company']}: its lead investors from the cited passage of {sid} that names it and its amount ({lead[:60]!r})")
+        if isinstance(row["kind"], str) and re.fullmatch(r"(?:Early|Later|Late)[ -]Stage VC|Seed Round|Angel(?: \(individual\))?|Accelerator/Incubator", row["kind"].strip(), re.I):
+            # chain 825 (run 16eda3: Prometheus Hyperscale's "Early Stage VC" from a data vendor's page beside its Form D):
+            # a data vendor's deal class is not a round's name. A row with an SEC Form D among its sources is named as the
+            # filing names it; else as a round whose name its sources do not give
+            formd = any(re.search(r"form ?d\b|formd", f"{x.get('title', '')} {x.get('url', '')}", re.I) for x in r.sources.values() if x["id"] in ids)
+            new_kind = "Exempt private placement (Form D)" if formd else "Funding round (its name not stated)"
+            log(f"    capital {row['company']}: the round's name {row['kind']!r} is a data vendor's deal class; written as {new_kind!r}")
+            row["kind"] = new_kind
         used.update(ids)
         rounds.append(row)
     # session 14500 (the verdict on run d29458): a financing the model gave as two rows (USD 368 million from backers,
@@ -2885,6 +2893,22 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
         changed.append({"date": row["date"], "text": {"text": text_, "sources": row["sources"]}})
         named_ += " " + text_.lower()
         log(f"    last twelve months: the Capital row of {row['company']} ({row['date']}) is listed: {text_[:100]!r}")
+    # chain 825 (both readers of run fec0ae: Governor Abbott's order of 3 August 2026 that paused ERCOT's large-load
+    # approvals stood in Risks with its day and not in the list): a sentence of a Risk, already checked, that names a day
+    # inside the twelve months is offered to the list with the Risk's sources, when no listed event holds that day
+    _MONTHS = "January|February|March|April|May|June|July|August|September|October|November|December"
+    for rk in risks:
+        how_ = rk["how"]["text"] if isinstance(rk.get("how"), dict) else str(rk.get("how") or "")
+        for sent in sentences(how_):
+            m = re.search(rf"\b(\d{{1,2}}) ({_MONTHS}) (\d{{4}})\b", sent)
+            if not m or re.match(r"(?:A|One|Another|The) (?:report|study|survey|analysis|estimate)\b", sent.strip()):
+                continue      # a report's day is when it was written, not an event of the niche
+            iso = dt.datetime.strptime(f"{m.group(1)} {m.group(2)} {m.group(3)}", "%d %B %Y").date().isoformat()
+            if not in_last_year(iso, today) or any(x["date"] == iso for x in changed):
+                continue
+            ids_ = rk["how"].get("sources") if isinstance(rk.get("how"), dict) else rk.get("sources")
+            changed.append({"date": iso, "text": {"text": sent.strip(), "sources": list(ids_ or rk.get("sources") or [])}})
+            log(f"    last twelve months: a Risk's sentence names {iso} and is listed: {sent[:100]!r}")
     # chain 825 (runs 898a0e and 74ecd0: "Vistra announced 20-year power purchase agreements."): an agreement whose buyer or
     # seller was cut from its sentence says nothing a reader can use, and is left out
     for e in [e for e in changed if re.search(r"\b(?:agreements?|contracts?|deals?)\.?$", e["text"]["text"].strip()) and " with " not in e["text"]["text"]]:

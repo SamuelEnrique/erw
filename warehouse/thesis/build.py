@@ -528,7 +528,7 @@ def capital_checked(r, x, log):
         names = [n for n in names if len(n) > 2 and n.lower() not in ("not disclosed", "others", "existing investors", "lead",
                                                                            "anchor", "strategic investments from")]
         # a phrase before a name ("strategic investments from JERA") is not part of it; a name starts with a capital
-        names = [re.sub(r"^[a-z0-9$ .,%-]*from\s+", "", n).strip() for n in names]
+        names = [re.sub(r"^[a-z0-9$ .,%-]*\bfrom\s+", "", n).strip() for n in names]
         kept = [n for n in names if n[:1].isupper() and _norm(n) in pool]
         investors = "; ".join(dict.fromkeys(kept))
     if (x["investors"] or "").strip().lower().startswith(("not disclosed", "not named")):
