@@ -137,6 +137,50 @@ class Sixty(unittest.TestCase):
         self.assertIn('stored ? "Asked as: " : "You asked: "', read(os.path.join(SITE, "app", "internal", "research", "ResearchAnswer.tsx")))
 
 
+class PartC(unittest.TestCase):
+    """Chain 840, part C (session 15805): chain 845's walk rows and the laptop's rows, mended."""
+
+    def test_decision_words_under_node(self):
+        import shutil
+        import subprocess
+        node = shutil.which("node")
+        if not node or not os.path.isdir(os.path.join(SITE, "node_modules")):
+            self.skipTest("node or the site's packages are not here")
+        r = subprocess.run([node, "--import", "./scripts/alias-register.mjs", "scripts/test-decisions-c840.mjs"],
+                           cwd=SITE, capture_output=True, text=True, timeout=120)
+        self.assertEqual(r.returncode, 0, r.stdout[-1500:] + r.stderr[-1500:])
+        self.assertIn("all pass", r.stdout)
+
+    def test_charts_hand_the_card_a_dozen_points(self):
+        d = json.loads(read(os.path.join(SITE, "data", "research", "answers.json")))
+        n = {c["id"]: len((c.get("chart") or {}).get("x", [])) for c in d["cards"]}
+        for k in ("battery_half_revenue_texas", "gas_storage_week", "nuclear_outage_year"):
+            self.assertLessEqual(n[k], 20, k)
+
+    def test_flex_window_read_from_the_header(self):
+        sys.path.insert(0, os.path.join(ROOT, "warehouse", "derived"))
+        import decision_records as dr
+        with tempfile.TemporaryDirectory() as d:
+            for last, want in (("2026-12-03", "2026-11"), ("2026-11-30", "2026-11"), ("2026-03-01", "2026-02")):
+                with open(os.path.join(d, dr.CURTAIL_TABLE + ".csv"), "w", encoding="utf-8") as f:
+                    f.write(f"# a header\n# Window: 2026-01-01 to {last}. more words\nentity,variable\n")
+                self.assertEqual(dr.flex_to(d), want, last)
+
+    def test_last_run_reads_the_append(self):
+        sys.path.insert(0, os.path.join(ROOT, "warehouse", "metadata"))
+        import build_coverage as bcov
+        h = ["Retrieved: 20260926T000958Z (UTC), the newest retrieval of its members",
+             "Member x: Session 271: appended from the live window: newest appended run 20261210T175458Z (UTC) by warehouse/connectors/hub_history.py append-ercot."]
+        self.assertEqual(bcov.last_run(h), "2026-12-10T17:54:58Z")
+        self.assertEqual(bcov.last_run(h[:1]), "2026-09-26T00:09:58Z")
+        self.assertEqual(bcov.last_run(["no stamp"]), "")
+
+    def test_nuclear_us_scheduled(self):
+        t = read(os.path.join(ROOT, "warehouse", "run_data_machine_tables.sh"))
+        self.assertIn('"dm_nuclear_outages_us|eia_nuclear_outages_daily|daily|warehouse/connectors/eia_nuclear_outages.py"', t)
+        self.assertIn("|eia_nuclear_outages_daily|", t.split("WEEKLY_LIVE=", 1)[1].split("\n", 1)[0])
+
+
 class Recorded(unittest.TestCase):
     def test_a_recorded_answer_is_reproduced(self):
         import general
