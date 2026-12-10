@@ -1319,6 +1319,35 @@ _STATUS_WORDS = {
 _BOUGHT = r"\b(?:buys|bought|acquires|acquired|snaps up|acquisition of|completes? (?:its )?(?:purchase|acquisition) of|also owns|owns|sells)\b[^.;]{{0,90}}\b{head}\b"
 _LISTED = (r"\((?:NYSE|Nasdaq|NASDAQ|NYSE American)\s*:\s*([A-Z]{1,5})\)|\b(?:NYSE|Nasdaq|NASDAQ)\s*:\s*([A-Z]{1,5})\b|"
            r"listed on the (?:New York Stock Exchange|Nasdaq[\w ]*)[^.]{0,60}?(?:symbol|ticker)[^A-Za-z]{0,6}([A-Z]{1,5})\b")
+def no_remark_parts(investors):
+    """Chain 845 (storage run 9406ae, a Capital row's investors: "HSBC (arranged the debt facility); equity investors not
+    named in this passage"): a part of the cell that is the writer's remark about its notes names no one and is taken out."""
+    if not isinstance(investors, str):
+        return investors
+    parts = [p.strip() for p in investors.split(";")]
+    kept = [p for p in parts if p and not re.search(r"\bnot (?:named|stated|given|disclosed|identified)\b|\bthis passage\b|\bthe (?:notes|passages?|sources?)\b", p, re.I)]
+    return "; ".join(kept) if len(kept) != len(parts) else investors
+
+
+def one_line_an_event(changed, log):
+    """Chain 845 (storage run 9406ae: the flare-up at Moss Landing stood twice in the year's list, once on its day from
+    a Risk's sentence and once on its month from the stage's): two lines of one month that open with the same eight
+    words are one event; the line with the whole day stays, with the other's sources."""
+    out = []
+    for x in changed:
+        opens = " ".join(re.findall(r"[\w'-]+", x["text"]["text"].lower())[:8])
+        twin = next((y for y in out if y["date"][:7] == x["date"][:7]
+                     and " ".join(re.findall(r"[\w'-]+", y["text"]["text"].lower())[:8]) == opens and len(opens.split()) == 8), None)
+        if twin is None:
+            out.append(x)
+            continue
+        keep_, drop = (x, twin) if len(x["date"]) > len(twin["date"]) else (twin, x)
+        keep_["text"] = dict(keep_["text"], sources=list(dict.fromkeys(keep_["text"]["sources"] + drop["text"]["sources"])))
+        out[out.index(twin)] = keep_
+        log(f"    last twelve months: one event on two lines ({drop['date']} and {keep_['date']}); the line with the day stays: {keep_['text']['text'][:80]!r}")
+    return out
+
+
 STATUS_USD = 0.15      # what the status pass may cost: one short search on the small model and one small call
 
 
@@ -2976,6 +3005,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
         x = dict(x, sources=ids)
         asked_amount, asked_payer = str(x.get("amount") or ""), str(x.get("investors") or "")
         date, investors = tb.capital_checked(r, x, log)
+        investors = no_remark_parts(investors)
         if re.search(r"\d", x.get("amount") or ""):      # session 14500: a source of the run that holds the amount joins the row's sources
             only_confirmed(r, f"{x['amount']} {x['currency']}", ids, log, f"capital {x['company']} amount")
         if tb.amount_in_currency(r, x, lambda *_: None) == "not disclosed":
@@ -3540,6 +3570,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
     changed.sort(key=lambda x: x["date"] + "-00" * (2 - x["date"].count("-")), reverse=True)
     players[:], rounds[:] = gone_companies(r, players, rounds, log)
     players[:], rounds[:], changed[:] = out_of_scope(r, niche, sc, players, rounds, changed, log)
+    changed[:] = one_line_an_event(changed, log)
     # chain 845 (datacenter run cd09e6: rows of October, February, May, August, March, September in that order): the
     # Capital rows are read newest first, a month alone after the days of that month
     rounds.sort(key=lambda x: (x["date"] + "-00" * (2 - x["date"].count("-"))) if isinstance(x.get("date"), str) else "", reverse=True)
@@ -3576,7 +3607,9 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             # The action is named as its page names it (the document's own title), as the monitor's actions are; the
             # sentence stays in the year's list
             named = page_title(clean(page.get("title") or "")[:200], page["url"])
-            policy["actions"].append({"date": e["date"], "agency": actor, "title": named if len(named.split()) >= 3 else e["text"]["text"], "why": "", "url": page["url"], "read": ""})
+            # a letter's first line is not its title ("1 Department of Energy Washington, DC 20585 July 16, 2026")
+            titled = len(named.split()) >= 3 and not re.match(r"\d", named) and not re.search(r"\b[A-Z]{2} \d{5}\b|: [\w%.-]+\.(?:pdf|htm|html)$", named)
+            policy["actions"].append({"date": e["date"], "agency": actor, "title": named if titled else e["text"]["text"], "why": "", "url": page["url"], "read": ""})
             log(f"    policy: the year's event of {e['date']} ({hit['kind']}) is listed under Policy with its page: {e['text']['text'][:90]!r}")
     if isinstance(timing["text"], dict) and timing["text"].get("text") and re.search(r"\d", timing["text"]["text"]) \
             and not any(tb.established((by_src.get(i) or {}).get("url")) for i in timing["text"].get("sources") or []):

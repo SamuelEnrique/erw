@@ -253,6 +253,25 @@ class TheEarlierValueAfterTheComparison(unittest.TestCase):
         self.assertIn("it takes the row's date", src)
 
 
+class OneLineAnEventAndNoRemarks(unittest.TestCase):
+    def test_two_lines_of_one_month_that_open_alike_are_one_event(self):
+        line = lambda d, t, s: {"date": d, "text": {"text": t, "sources": s}}      # noqa: E731
+        said = []
+        got = R.one_line_an_event([
+            line("2026-09-18", "Workers at the Moss Landing Power Plant in California spotted a flare-up on 18 September 2026.", ["S15", "S41"]),
+            line("2026-09", "Workers at the Moss Landing Power Plant in California spotted a flare-up at about 6 a.m.", ["S15", "S2"]),
+            line("2026-07", "Antora Energy closed a USD 550 million Series C round.", ["S5"]),
+            line("2026-07", "Antora Energy closed a second site.", ["S6"])], said.append)
+        self.assertEqual([x["date"] for x in got], ["2026-09-18", "2026-07", "2026-07"])
+        self.assertEqual(got[0]["text"]["sources"], ["S15", "S41", "S2"])
+        self.assertEqual(len(said), 1)
+
+    def test_a_remark_about_the_notes_is_no_investor(self):
+        self.assertEqual(R.no_remark_parts("HSBC (arranged the debt facility); equity investors not named in this passage"), "HSBC (arranged the debt facility)")
+        self.assertEqual(R.no_remark_parts("HSBC Bank USA; SMBC"), "HSBC Bank USA; SMBC")
+        self.assertEqual(R.no_remark_parts({"missing": "not_disclosed"}), {"missing": "not_disclosed"})
+
+
 class WhatACompanyWithoutAStatusIs(unittest.TestCase):
     SOURCES = {"u1": {"id": "S7", "url": "u1", "title": "Jupiter Power closes financing", "cited": ["Jupiter Power, a BlackRock portfolio company, closed a facility."]},
                "u2": {"id": "S8", "url": "u2", "title": "About us", "cited": ["Georgia Power is the largest subsidiary of Southern Company."]},
