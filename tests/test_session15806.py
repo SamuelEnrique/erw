@@ -484,6 +484,36 @@ class Interchange(unittest.TestCase):
         self.assertAlmostEqual(n["net_gwh"], -438.0, places=3)
 
 
+class InterconnectionTime(unittest.TestCase):
+    """Chain 840 (D2, the sixty's d07): request to operation, Berkeley Lab's projects, the five latest years by default."""
+
+    def run_q(self, q):
+        import engine
+        cols = "entity_id,name,capacity_mw,grid,fuel,request_date,operation_date,months_to_operation,operation_year,retrieved_at"
+        rows = [(f"lbnl:CAISO:{i}", f"P{i}", "100", "CAISO", "Solar" if i % 2 else "Wind", "2018-01-01", "2024-01-01", str(m), str(y))
+                for i, (m, y) in enumerate([(40, 2021), (50, 2022), (60, 2023), (70, 2024), (80, 2025), (90, 2025), (300, 2010)])]
+        rows.append(("lbnl:ERCOT:1", "E1", "50", "ERCOT", "Solar", "2020-01-01", "2023-01-01", "36", "2023"))
+        with tempfile.TemporaryDirectory() as d:
+            with open(os.path.join(d, "interconnection_durations.csv"), "w", encoding="utf-8", newline="\n") as f:
+                f.write("# Retrieved: 20261002T091625Z (UTC) by a test fixture\n" + cols + "\n")
+                for r in rows:
+                    f.write(",".join(r) + ",2026-10-02T09:16:25Z\n")
+            return engine.answer(q, in_dir=d, checks=False, log=lambda *a: None)
+
+    def test_the_five_latest_years(self):
+        c = self.run_q("What is the median time from interconnection request to commercial operation for projects in CAISO?")
+        n = c["numbers"]
+        self.assertEqual(c["id"], "interconnection_time")
+        self.assertEqual(n["projects"], 6)              # 2021 to 2025; the 2010 project is outside the five years
+        self.assertEqual(n["median_months"], 65)        # the middle of 40, 50, 60, 70, 80, 90
+        self.assertIn("in 2021 to 2025 in CAISO", c["subtitle"])
+
+    def test_too_few_projects_refused(self):
+        c = self.run_q("How long did solar projects in ERCOT take from interconnection request to operation?")
+        self.assertEqual(c["id"], "research_refusal")
+        self.assertIn("fewer than five", c["refusal"])
+
+
 class Page(unittest.TestCase):
     def test_the_twenty_on_the_internal_page(self):
         site = os.path.join(ROOT, "site")
