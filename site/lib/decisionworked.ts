@@ -320,8 +320,11 @@ function gasRecord(W: WorkedFile = WORKED): DecisionRecord {
 }
 
 /** The worked records, in the order of the chain's prompt (the fourth, the gas plant, from its part D). */
+function averageRecords(): DecisionRecord[] {
+  return [batteryRecord(), loadRecord(), flexRecord(), gasRecord()];
+}
 export function workedRecords(): DecisionRecord[] {
-  const avg = [batteryRecord(), loadRecord(), flexRecord(), gasRecord()];
+  const avg = averageRecords();
   // chain 840, session 15802: each record built again from worked_marginal.json (decision_records.py with EPA AVERT's
   // marginal rate for the hour of day and month in place of the average rate, over the same hours), and its tons set
   // beside the average figures as tm; the average figures, the dollars and the count are unchanged
