@@ -3174,7 +3174,8 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
         ids_ = set(e["text"].get("sources") or [])
         hit = next((y for y in getattr(r, "year_events", None) or [] if y["date"][:7] == e["date"][:7] and ids_ & set(y["ids"])
                     and y.get("kind") in ev.POLICY_KINDS), None)
-        if not hit or usd_amounts(e["text"]["text"]) and any(tb.corp_keys(x["company"]) & tb.corp_keys(e["text"]["text"]) for x in rounds):
+        shown_ = {round(a, 1) for row in rounds if isinstance(row.get("amount"), str) for a in usd_amounts(row["amount"])}
+        if not hit or shown_ & {round(a, 1) for a in usd_amounts(e["text"]["text"].lower())}:
             continue
         page = next((by_src[i] for i in hit["ids"] if i in by_src and i in ids_), None)
         if page and not any(a.get("url") == page["url"] for a in policy["actions"]):
@@ -3348,7 +3349,8 @@ def named_have_rows(fact, players, log):
 
     def group(m):
         names = [n.strip() for n in re.split(r",\s*|\s+and\s+", m.group(2)) if n.strip()]
-        kept = [n for n in names if any(tb.corp_keys(n) & k for k in have)]
+        # chain 845: "NextEra Energy at Duane Arnold" is NextEra Energy, which has a row (the name up to "at", "in", "for")
+        kept = [n for n in names if any(tb.corp_keys(re.split(r"\s+(?:at|in|for|with|of)\s+", n)[0]) & k for k in have)]
         gone.extend(n for n in names if n not in kept)
         if not kept:
             return "\x00"

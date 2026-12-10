@@ -112,6 +112,17 @@ class TheYearsPolicyUnderPolicy(unittest.TestCase):
         self.assertIn("if len(policy[\"actions\"]) >= 10:", src)
 
 
+class ACompanyAtItsPlant(unittest.TestCase):
+    def test_the_name_up_to_at_has_the_row(self):
+        fact = {"text": "The companies are restart owners (NextEra Energy at Duane Arnold, Holtec International at Palisades and Gone Power at Old Mill) "
+                        "and an uprate developer (Alva Energy).", "sources": ["S1"]}
+        players = [{"name": n} for n in ("NextEra Energy", "Holtec International", "Alva Energy")]
+        got = R.named_have_rows(fact, players, lambda *_: None)["text"]
+        self.assertIn("NextEra Energy at Duane Arnold", got)
+        self.assertIn("Holtec International at Palisades", got)
+        self.assertNotIn("Gone Power", got)
+
+
 class TheListsOwnAnd(unittest.TestCase):
     def test_one_and(self):
         fact = {"text": "The companies are fleet owners planning uprates (Gone Power, Vistra and Southern Company), restart owners and operators "
