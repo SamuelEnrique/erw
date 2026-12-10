@@ -123,6 +123,26 @@ class ACompanyAtItsPlant(unittest.TestCase):
         self.assertNotIn("Gone Power", got)
 
 
+class ASubsidiaryWithANoteOfItsOwn(unittest.TestCase):
+    def test_a_passage_that_says_who_owns_it(self):
+        r = T.FakeR(None)
+        r.source("https://www.ans.org/news/x", "Google, Georgia Power announce partnership", cited="Georgia Power, a subsidiary of Southern Company, will uprate Vogtle and Hatch.")
+        r.source("https://www.energy.gov/y", "Loan", cited="The loans go to Southern Company subsidiaries Alabama Power and Mississippi Power.")
+        self.assertTrue(R.owned_by("Georgia Power", r))
+        self.assertTrue(R.owned_by("Mississippi Power", r))
+        self.assertFalse(R.owned_by("Southern Company", r))
+        self.assertFalse(R.owned_by("Duke Energy", r))
+        src = open(os.path.join(ROOT, "warehouse", "thesis", "run.py"), encoding="utf-8").read()
+        self.assertIn("owned = owned_by(name, r)", src)
+
+    def test_an_operating_utility_named_for_its_state(self):
+        for name in ("Georgia Power", "Alabama Power", "Mississippi Power", "Duke Energy Carolinas", "Entergy Louisiana", "Florida Power & Light", "Idaho Power"):
+            self.assertTrue(R.operating_utility(name), name)
+        for name in ("Southern Company", "Duke Energy", "Public Service Enterprise Group", "Constellation Energy", "Vistra Corp", "NextEra Energy", "Texas Pacific Land Corp",
+                     "Pacific Gas and Electric Co"):
+            self.assertFalse(R.operating_utility(name), name)
+
+
 class TheListsOwnAnd(unittest.TestCase):
     def test_one_and(self):
         fact = {"text": "The companies are fleet owners planning uprates (Gone Power, Vistra and Southern Company), restart owners and operators "

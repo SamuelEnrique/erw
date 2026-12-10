@@ -2799,6 +2799,20 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
         if keys & _GOVERNMENT:      # a federal body whose bonds are on the SEC's list
             status = "Government"
         ticker = re.sub(r"^(?:NYSE|NASDAQ|Nasdaq|NYSEAMERICAN|AMEX|TSX|LSE|ASX)\s*:\s*", "", clean(p["ticker"]))      # chain 825: "NYSE: BEP"
+        if status != "Subsidiary" and (listed or ticker):
+            # chain 845 (nuclear run 922863: Georgia Power stood as "GPJA, Public"; GPJA is a note of Georgia Power, which
+            # Southern Company owns): a company a cited passage calls a subsidiary of another is a subsidiary, whatever
+            # security of its own the SEC list holds
+            owned = owned_by(name, r)
+            if owned:
+                log(f"    company {name}: a cited passage says another company owns it ({owned[:110]!r}); status Subsidiary")
+                status = "Subsidiary"
+        if not status and (listed or ticker) and operating_utility(name):
+            # the same run, where no passage said who owns Georgia Power: an operating utility named for its state or
+            # region is not made Public by a security of its own on the SEC list (its notes trade; its shares are its
+            # parent's). With no status from a source the row is left out below, and what it did stays in the year's list
+            log(f"    company {name}: an operating utility named for its state or region; the SEC list's {ticker or 'issuer'} is not taken as its listing")
+            listed, ticker = False, ""
         if listed and not ticker:
             # chain 825 (run fec0ae: Fluence, found on the SEC list as Fluence Energy, stood as Public with no ticker): the
             # ticker the SEC list gives the issuer it matched
@@ -3238,6 +3252,33 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
 _GONE = re.compile(r"\b(?:ceased (?:all )?operations|wound down|is winding down|winding down (?:its|the company)|entered (?:into )?liquidation|"
                    r"(?:is|was|began|begun|being) liquidat\w*|filed for (?:Chapter 7|Chapter 11|bankruptcy)|went out of business|closed its doors|"
                    r"shut down (?:operations|the company|its business)|has shut down|abruptly shut down|announced (?:it|that it) (?:would|will) shut down)\b", re.I)
+
+
+_UTILITY_PLACE = re.compile(r"^(?:Alabama|Appalachian|Arizona|Arkansas|Carolina|Florida|Georgia|Gulf|Idaho|Indiana|Kentucky|Louisiana|Michigan|Mississippi|Nevada|Ohio|Oklahoma|"
+                            r"Pacific|Southwestern|Tampa|Texas|Virginia|Wisconsin|Northern States|Public Service|Consumers|Commonwealth|Union)\b.*\b"
+                            r"(?:Power|Electric|Light|Gas|Edison|Service|Energy)\b|^(?:Entergy|Duke Energy|Dominion Energy) [A-Z]\w+(?: [A-Z]\w+)?$")
+
+
+def operating_utility(name):
+    """An operating utility named for its state or region (Georgia Power, Alabama Power, Duke Energy Carolinas): a
+    company whose shares are its parent's. A parent's own name (a Group, a Corporation, Holdings) is not one."""
+    return bool(_UTILITY_PLACE.search(name or "")) and not re.search(r"\b(?:Group|Corp|Corporation|Holdings|Enterprise|Inc|Co)\b\.?", name or "")
+
+
+def owned_by(name, r):
+    """The words of a cited passage that call the company a subsidiary of another ("Georgia Power, a subsidiary of
+    Southern Company", "Southern Company subsidiaries Georgia Power and Alabama Power"), else ""."""
+    n = re.escape(name)
+    pats = [rf"\b{n}\b,? (?:is |was )?(?:a |an |the )?(?:wholly[- ]owned |regulated |utility |operating |indirect )*(?:subsidiary|unit|arm|affiliate) of\b[^.;]{{0,60}}",
+            rf"\b[A-Z][\w&. ]{{2,40}}?(?:'s)? (?:wholly[- ]owned |regulated |utility |operating )*(?:subsidiar(?:y|ies)|units?),? (?:[A-Z][\w&. ]{{2,40}}(?:,| and) )*{n}\b",
+            rf"\bsubsidiar(?:y|ies) of [^.;]{{0,60}}?[:,] (?:[A-Z][\w&. ]{{2,40}}(?:,| and) )*{n}\b"]
+    for x in r.sources.values():
+        for passage in [x.get("title") or ""] + list(x.get("cited") or []):
+            for pat in pats:
+                m = re.search(pat, passage)
+                if m:
+                    return m.group(0)
+    return ""
 
 
 _A_PLANT = re.compile(r"\b(?:plant|station|center|centre|unit|reactor|facility|site|mine|refinery|mill|factory|line|project)\b", re.I)
