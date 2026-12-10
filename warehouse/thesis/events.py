@@ -519,8 +519,9 @@ EVENTS_SEARCH = (
     "at a venture fund expects to find in a market report on it. Search kind by kind, and across the whole twelve months, "
     "the first months as well as the latest weeks:\n"
     "(1) supply or offtake agreements with a named buyer: the buyer, the seller, the plant or project, the MW, the term;\n"
-    "(2) federal and state loans, guarantees and awards, and a programme an agency opened: the agency, the recipient, the "
-    "amount, and whether it is a conditional commitment or closed;\n"
+    "(2) federal and state loans, guarantees and awards: the agency, the recipient, the amount, and whether it is a "
+    "conditional commitment or closed; and, first of all, the programme, office or rule an agency made this year for "
+    "this niche itself: its name, the day it was launched, its targets and what it pays for;\n"
     "(3) the largest private funding rounds and project financings in each part of the niche: the company, the round's "
     "name, the amount, the lead investor;\n"
     "(4) a filing to list on an exchange and what became of it (listed, postponed, withdrawn); an acquisition or a merger "
@@ -530,7 +531,9 @@ EVENTS_SEARCH = (
     "(6) a law signed, a tax credit's guidance issued, a tariff that took effect: what its text provides for the niche;\n"
     "(7) a grid operator's market design or rule that went live and changes how the niche is paid or connected, and a "
     "record or a count the operator or an agency published;\n"
-    "(8) a first operation, a construction start, a step of a restart, a failure, a fire, a closure.\n"
+    "(8) a first operation, a construction start, a step of a restart, a failure, a fire, a closure;\n"
+    "(9) a new candidate of the niche that an official or an owner named this year (a call to restart a plant, a project "
+    "proposed, a site chosen), with the cost or the size the page gives.\n"
     "Of each event that was a filing, a pause, a plan or a conditional commitment, find what became of it, with that date. "
     + PRIMARY_PAGES +
     "Write one short passage for each event: its day (its month when the page gives no day), who did what, and its "
@@ -746,6 +749,18 @@ def build(r, niche, geography, store, log, today=None, searches=12, lead_searche
 # for the writer's run (run.py --events-from)
 # ---------------------------------------------------------------------------------------------
 
+# the kinds of event that are policy: listed under a report's Policy section as well as in its year (run.market_report)
+POLICY_KINDS = (KINDS[1], KINDS[5], KINDS[6], KINDS[7])
+
+
+def actor_of(what, parties):
+    """The party the sentence opens with (the agency, commission or governor that acted), else the first party named."""
+    names = [p.strip() for p in str(parties or "").split(";") if p.strip()]
+    low = what.lower()
+    first = sorted((low.find(n.lower()), n) for n in names if n.lower() in low)
+    return first[0][1] if first else (names[0] if names else "")
+
+
 def register(r, store, today=None):
     """The store's events as this run's sources: each page is a source of the run with its passages (a blocked host as
     the list stands today is not carried, and an event left with no primary page is not offered). Returns the events
@@ -774,7 +789,7 @@ def register(r, store, today=None):
                 ids.append(sid)
         if ids:
             out.append({"date": e["date"], "what": what, "kind": e["kind"], "rank": int(e.get("rank") or 3),
-                        "ids": list(dict.fromkeys(ids))})
+                        "ids": list(dict.fromkeys(ids)), "actor": actor_of(what, e.get("parties", ""))})
     return out
 
 

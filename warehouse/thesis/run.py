@@ -990,6 +990,17 @@ CONNECTOR_TABS = {
 NO_SERIES = "No real series that measures this trend was found in the warehouse or at the EIA, so it is not drawn."
 # chain 825: the warehouse tables of power plants waiting to connect (the supply side), never a chart in a niche about loads
 SUPPLY_TABLES = {"interconnection_durations_summary", "interconnection_queue_summary", "interconnection_agreements_by_grid", "interconnection_queue"}
+_HOW_COUNTED = {"count", "mw", "mwt", "mwe", "gw", "mwh", "cumulative", "total", "sum", "simultaneous", "nonsimultaneous", "share", "pct"}
+
+
+def measure_key(series_id):
+    """Chain 845: what a series measures, without how it is counted: its table, its entity and its variable less the
+    words of counting ("approved_count_cumulative" and "approved_mwt_cumulative" are both "approved")."""
+    parts = str(series_id).split("|")
+    var = "_".join(w for w in parts[-1].lower().split("_") if w not in _HOW_COUNTED)
+    return "|".join(parts[:-1] + [var])
+
+
 MIN_DRAWN = 3                   # session 14500: with this many trends drawn, the undrawn ones are left out of the report
 
 ARR = lambda items: {"type": "array", "items": items}      # noqa: E731
@@ -1016,6 +1027,14 @@ SCHEMA_M2 = obj({"capital": tb.SCHEMAS["capital"], "incumbents": obj({"fact": S,
                  "risks": tb.SCHEMAS["risks"]})
 SCHEMA_PICK = obj({"picks": ARR(obj({"trend": INT, "series_id": S, "why": S}))})
 SCHEMA_WRITE = obj({"trends": ARR(obj({"n": INT, "fact": S, "title": S})), "timing": S, "capital": S, "incumbents": S})
+# Chain 845 (both readers of nuclear try 4: a listing was "withdrawn on 25 September" in the company's row, "kept on
+# file" in a risk and "postponed, and a later source reports it withdrew" in an open question; one sentence on a plant
+# stood in six places): one event has one state, the latest the notes give, and a fact is said where it belongs.
+ONE_STATE = ("An event that more than one place of your answer tells (a row, a risk, an open question, the list of the year) has one state, "
+             "the latest the notes give: where a later passage supersedes an earlier one (a filing later withdrawn, a pause later lifted, "
+             "a plan later closed), every place gives the later state as a fact with its date, and none gives the earlier state as today's "
+             "or hedges it (\"a later source reports\"). Say a fact once, in the place it belongs; do not repeat a sentence across places. ")
+
 SCHEMA_POLICY = obj({"fact": S, "actions": ARR(obj({"event_id": S, "why_it_matters": S}))})
 
 NEUTRAL = ("The report is neutral: it describes the market and never argues which company or approach will win, never "
@@ -1430,6 +1449,7 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
            "the lines of rank 2, each as the line's own sentence with its date and its sources as the list gives them, before "
            "any other event of the notes; with that list the most is twelve events, not ten, and a line of rank 1 is never "
            "left out for a later event of lower rank. " if block else "")
+        + ONE_STATE
         + "An out-of-scope line names a neighbouring subject and why it is left "
         "out, never the geography again. In open_questions, name the three to six questions about this market that the sources leave open (what is not yet "
         "known, decided or proven), each as a question, with one sentence on why it is open and the sources that raise it. "
@@ -1479,7 +1499,7 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         "row. A company's latest round and its capital row say the same thing (the same date, amount and lead investors). "
         + ("Every loan, guarantee, award, round or project financing among the lines of \"The year's events\" that heads the "
            "notes, to one named recipient in scope, is a capital row with that line's date, amount and sources; and a company "
-           "such a line names as acting in the niche has a row among the companies. " if block else "") +
+           "such a line names as acting in the niche has a row among the companies. " if block else "") + ONE_STATE +
         "Capital: where money goes in this niche, from public sources only (programs, grants, loans, project "
         "finance, announced rounds), each row dated and cited. Incumbents: every company the notes name as active in the "
         "niche, the established ones and the newer ones, and never fewer private venture-backed companies than the notes "
@@ -2625,6 +2645,23 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             for t in supply:
                 log(f"  trend {t['n']} ({t['title']!r}): its series is of power plants, the supply side, in a niche about loads; left out of the report")
             trends = [dict(t, n=i) for i, t in enumerate([t for t in trends if t not in supply], 1)]
+    # chain 845 (both readers of nuclear try 4: "trends 1 and 2 are one flat fact drawn twice", the megawatts thermal
+    # and the count of the same approvals): of two trends drawn from one table and one entity whose variables differ
+    # only in how the same thing is counted, the first stays, when two trends still stand without the second
+    seen_, twice = {}, []
+    for t in trends:
+        if t["series"]:
+            key = measure_key(t["series"]["id"])
+            if key in seen_ and seen_[key]["series"]["id"] != t["series"]["id"]:
+                twice.append((t, seen_[key]))
+            else:
+                seen_[key] = t
+    for t, first_ in twice:
+        if len([x for x in trends if x["series"]]) - 1 >= 2:
+            log(f"  trend {t['n']} ({t['title']!r}): its series counts what trend {first_['n']}'s series counts, another way; left out of the report")
+            trends = [x for x in trends if x is not t]
+    if twice:
+        trends = [dict(t, n=i) for i, t in enumerate(trends, 1)]
     drawn = [t for t in trends if t["series"]]
     if len(drawn) >= MIN_DRAWN and len(drawn) < len(trends):
         for t in trends:
@@ -3127,6 +3164,22 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
                                 and (not re.search(r"\d", e.get("text", "")) or any(tb.established((by_src.get(i) or {}).get("url")) for i in keep(e["sources"])))]),
               # chain 845: with the stage's events the list is cut by weight, not by recency (events.keep_first_rank)
               "changed": ev.keep_first_rank(changed, r.year_events, 12) if getattr(r, "year_events", None) else changed[:10]}
+    # chain 845 (both readers of nuclear try 4: "the Policy section is two lines and misses the niche's own federal
+    # programme"): an event of the year's list that the stage found as a programme, an order, a law or a rule, on a page
+    # of the agency or of the press, is listed under Policy as well, with that page; a loan to one company stays a
+    # Capital row and is not listed again
+    for e in timing["changed"]:
+        if len(policy["actions"]) >= 10:
+            break
+        ids_ = set(e["text"].get("sources") or [])
+        hit = next((y for y in getattr(r, "year_events", None) or [] if y["date"][:7] == e["date"][:7] and ids_ & set(y["ids"])
+                    and y.get("kind") in ev.POLICY_KINDS), None)
+        if not hit or usd_amounts(e["text"]["text"]) and any(tb.corp_keys(x["company"]) & tb.corp_keys(e["text"]["text"]) for x in rounds):
+            continue
+        page = next((by_src[i] for i in hit["ids"] if i in by_src and i in ids_), None)
+        if page and not any(a.get("url") == page["url"] for a in policy["actions"]):
+            policy["actions"].append({"date": e["date"], "agency": hit.get("actor") or "", "title": e["text"]["text"], "why": "", "url": page["url"], "read": ""})
+            log(f"    policy: the year's event of {e['date']} ({hit['kind']}) is listed under Policy with its page: {e['text']['text'][:90]!r}")
     if isinstance(timing["text"], dict) and timing["text"].get("text") and re.search(r"\d", timing["text"]["text"]) \
             and not any(tb.established((by_src.get(i) or {}).get("url")) for i in timing["text"].get("sources") or []):
         log(f"    timing: its line's figures stand on no page a reader knows; not written: {timing['text']['text'][:100]!r}")

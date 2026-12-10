@@ -69,6 +69,49 @@ class AHeldGridAsThePlace(unittest.TestCase):
             self.assertTrue(R.HELD_GRID.search(grids) and R.MEASURED.search(grids))
 
 
+class OneFactIsNotDrawnTwice(unittest.TestCase):
+    def test_what_a_series_measures_without_how_it_is_counted(self):
+        a = R.measure_key("erw:nrc_license_actions|nrc_uprates:US|approved_count_cumulative")
+        b = R.measure_key("erw:nrc_license_actions|nrc_uprates:US|approved_mwt_cumulative")
+        self.assertEqual(a, b)
+        self.assertEqual(R.measure_key("erw:ercot_large_load_status|ercot:large_load|observed_simultaneous_peak_mw"),
+                         R.measure_key("erw:ercot_large_load_status|ercot:large_load|observed_nonsimultaneous_peak_mw"))
+        self.assertNotEqual(R.measure_key("erw:eia_capacity_factors_annual|eia_epa_cf:nuclear:all|capacity_factor"),
+                            R.measure_key("erw:eia_capacity_factors_annual|eia_epa_cf:nuclear:all|time_adjusted_capacity"))
+        self.assertNotEqual(a, R.measure_key("erw:nuclear_fleet_status|nuclear_fleet:US|reactors"))
+
+    def test_the_rule_is_in_the_report(self):
+        src = open(os.path.join(ROOT, "warehouse", "thesis", "run.py"), encoding="utf-8").read()
+        self.assertIn("its series counts what trend {first_['n']}'s series counts, another way; left out of the report", src)
+        self.assertIn("if len([x for x in trends if x[\"series\"]]) - 1 >= 2:", src)      # never down to one trend
+
+
+class OneEventOneState(unittest.TestCase):
+    def test_both_structure_calls_are_told(self):
+        src = open(os.path.join(ROOT, "warehouse", "thesis", "run.py"), encoding="utf-8").read()
+        self.assertEqual(src.count("+ ONE_STATE"), 2)
+        self.assertIn("has one state", R.ONE_STATE)
+        self.assertIn("do not repeat a sentence across places", R.ONE_STATE)
+
+    def test_the_pages_two_readers_refused_are_not_read(self):
+        for url in ("https://www.iposcoop.com/x", "https://plymouthcountyobserver.substack.com/p/x", "https://www.nukeworker.com/outages/"):
+            self.assertTrue(R.tb.blocked_host(url), url)
+        self.assertFalse(R.tb.blocked_host("https://acompany.substack.com/p/our-announcement"))      # a company's own letter stays
+
+
+class TheYearsPolicyUnderPolicy(unittest.TestCase):
+    def test_the_kinds_and_the_actor(self):
+        ev = R.ev
+        self.assertIn("loan, guarantee, award or programme", ev.POLICY_KINDS)
+        self.assertIn("law, tax guidance or tariff", ev.POLICY_KINDS)
+        self.assertNotIn("agreement with a buyer or a supplier", ev.POLICY_KINDS)
+        self.assertEqual(ev.actor_of("The Department of Energy launched UPRISE with Constellation Energy present.", "Constellation Energy; Department of Energy"),
+                         "Department of Energy")
+        src = open(os.path.join(ROOT, "warehouse", "thesis", "run.py"), encoding="utf-8").read()
+        self.assertIn("y.get(\"kind\") in ev.POLICY_KINDS", src)
+        self.assertIn("if len(policy[\"actions\"]) >= 10:", src)
+
+
 class TheListsOwnAnd(unittest.TestCase):
     def test_one_and(self):
         fact = {"text": "The companies are fleet owners planning uprates (Gone Power, Vistra and Southern Company), restart owners and operators "

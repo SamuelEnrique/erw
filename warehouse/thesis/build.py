@@ -93,6 +93,10 @@ REPORT_MILLS += ("marketsandmarkets.com", "grandviewresearch.com", "precedencere
                  # the verdicts on the final round of 6 December: personal sites, stock-tip letters, content farms and
                  # round aggregators stood behind a loan total, a company's decision and four funding rounds, where the
                  # company's release or the established press gives the same fact
+                 # chain 845 (both readers of nuclear try 4): an IPO tip site and a personal newsletter stood behind a
+                 # withdrawn listing where the SEC's Form RW exists; a job board's dashboard behind the fleet's capacity
+                 # factor; a round aggregator beside the company's own release
+                 "iposcoop.com", "plymouthcountyobserver.substack.com", "nukeworker.com", "pulse2.com", "nuclearintelligencebrief.com",
                  "karmactive.com", "safeguard.sh", "brownstoneresearch.com", "banthebots.org", "heygotrade.com",
                  "yournews.com", "streamlinefeed.co.ke", "bizpacreview.com", "fusionbenchmark.com", "smrintel.com",
                  "venturecapitaltracker.com", "jaredwatkins.com", "theinnovationattorney.com", "valueaddvc.com",
