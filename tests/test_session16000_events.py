@@ -236,6 +236,27 @@ class Stage(unittest.TestCase):
         self.assertEqual(len(st["events"]), 1)
         self.assertEqual(len(st["events"][0]["sources"]), 2)
 
+    def test_two_commitments_on_one_agencys_pages_are_two_events(self):
+        a = {"date": "2026-10-27", "what": "The Department of Energy announced a conditional loan commitment of up to USD 5 billion for uprates across Constellation Energy's plants.",
+             "kind": EV.KINDS[1], "rank": 1, "parties": "Department of Energy; Constellation Energy",
+             "sources": [{"url": "https://www.energy.gov/a", "title": "Energy Department Announces $5 Billion Loan", "passages": ["up to $5 billion"]},
+                         {"url": "https://www.powermag.com/roundup", "title": "DOE loans", "passages": ["Constellation up to $5 billion; Vistra $4.2 billion"]}]}
+        b = {"date": "2026-10-05", "what": "The Department of Energy announced a conditional loan commitment of up to USD 4.2 billion for uprates across Vistra's fleet.",
+             "kind": EV.KINDS[1], "rank": 1, "parties": "Department of Energy; Vistra",
+             "sources": [{"url": "https://www.energy.gov/b", "title": "Energy Department Announces $4.2 Billion Investment", "passages": ["up to $4.2 billion"]},
+                         {"url": "https://www.powermag.com/roundup", "title": "DOE loans", "passages": ["Constellation up to $5 billion; Vistra $4.2 billion"]}]}
+        self.assertFalse(EV.same_event(a, b))
+        store = {"events": [a]}
+        self.assertTrue(EV.add_event(store, b))
+        # a page that does not hold an event's amount is not offered as its source
+        merged = dict(a, sources=a["sources"] + [b["sources"][0]])
+        r = Stand([], [])
+        got = EV.register(r, {"events": [merged]}, TODAY)
+        self.assertEqual(sorted(s["url"] for s in r.sources.values()), ["https://www.energy.gov/a", "https://www.powermag.com/roundup"])
+        self.assertEqual(len(got[0]["ids"]), 2)
+        self.assertIn("4.2 billion", EV.money_forms(b["what"]))
+        self.assertIn("4.2b", EV.money_forms(b["what"]))
+
     def test_one_launch_told_by_the_agency_and_the_press(self):
         a = {"date": "2026-03-12", "what": "The Department of Energy launched the UPRISE Initiative, aiming for 2.5 GW by 2027 and 5 GW by 2029.", "kind": EV.KINDS[1],
              "rank": 1, "parties": "Department of Energy", "sources": [{"url": "https://www.energy.gov/a"}]}

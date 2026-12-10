@@ -406,6 +406,12 @@ def same_event(a, b):
         except ValueError:
             return False
     pa, pb = set(party_keys(a.get("parties", ""))), set(party_keys(b.get("parties", "")))
+    # two sentences that each give figures and share none are two events, whatever page tells both (a commitment of
+    # USD 5 billion to one owner and one of USD 4.2 billion to another, three weeks apart, on one agency's pages: the
+    # store of 10 December made one event of them and the second was lost)
+    na, nb = (_numbers(x["what"]) - {str(y) for y in range(2000, 2100)} for x in (a, b))
+    if na and nb and not na & nb:
+        return _key(a) == _key(b)
     if {s["url"] for s in a["sources"]} & {s["url"] for s in b["sources"]} and a["kind"] == b["kind"]:
         if not pa or not pb or pa & pb:
             return True
@@ -757,6 +763,16 @@ def build(r, niche, geography, store, log, today=None, searches=12, lead_searche
 POLICY_KINDS = (KINDS[1], KINDS[5], KINDS[6], KINDS[7])
 
 
+def money_forms(what):
+    """The ways a page may write the sentence's amounts of money ("USD 4.2 billion": "4.2 billion", "$4.2b", "4.2b"), lower case."""
+    out = []
+    for num, unit in re.findall(r"(?:USD|US\$|\$)\s*([\d][\d,.]*)\s*(billion|million|bn|mn|b|m)\b", what, re.I):
+        u = unit.lower()[0]
+        word = "billion" if u == "b" else "million"
+        out += [f"{num} {word}", f"{num}{u}", f"{num} {u}n", f"{num}{u}n", f"{num}-{word}"]
+    return out
+
+
 def actor_of(what, parties):
     """The party the sentence opens with (the agency, commission or governor that acted), else the first party named."""
     names = [p.strip() for p in str(parties or "").split(";") if p.strip()]
@@ -780,8 +796,12 @@ def register(r, store, today=None):
             # stand among the references with the figure in its title or address (a reader of nuclear try 4)
             continue
         ids = []
+        money = money_forms(what)
+        holds = [s for s in e["sources"] if any(f in " ".join([s.get("title") or ""] + list(s.get("passages") or [])).lower() for f in money)]
         for s in e["sources"]:
             if not primary_kind(s["url"], e.get("parties", "")):      # primary by the rule as it stands today
+                continue
+            if holds and s not in holds:      # a page that does not hold the event's amount is not its source
                 continue
             if _HELD_HOST.search(host_of(s["url"])) and re.search(r"\d{3}", s["url"].split("/", 3)[-1] + " " + (s.get("title") or "")):
                 continue      # a held grid's own page whose address or title carries a figure is not made a reference
