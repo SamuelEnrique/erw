@@ -46,7 +46,7 @@ The chain asked for calendar 2025 and 2026. ERCOT's public list no longer holds 
 
 No published figure covering February to August 2026 was found. The published figures found are full years:
 
-- 2025: 9.8 TWh of wind and solar curtailment, S&P Global Market Intelligence, 5 May 2026. The page refused the ERW's reader, so the figure is as a search engine quoted it.
+- 2025: 9.8 TWh of wind and solar curtailment, S&P Global Market Intelligence, "Renewable energy curtailment offers a surplus opportunity for Texas data centers", 5 May 2026 (https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/05/renewable-energy-curtailment-offers-a-surplus-opportunity-for-texas-data-centers). The page refused the ERW's reader, so the figures are as a search engine quoted them (read again 10 December 2026).
 - 2024: over 8 TWh, Modo Energy.
 
 A comparison of different months would not test the method, so under the chain's rule the table stays internal. The result is set out in "Results" below.
@@ -71,5 +71,5 @@ Check it: `python warehouse/derived/ercot_sced_curtailment.py --reduce --only 20
 
 - An estimate: an HSL is set by the resource's own forecast. Dispatch below it includes curtailment for congestion and for price, and also any limit set too high.
 - The hour's mean over runs does not weight each run by its length.
-- The zones are the CDR's. 42 resources are not placed (their unit and station carry no CDR row, or carry two zones).
+- The zones are the CDR's. 47 resources are not placed (their unit and station carry no CDR row, or carry two zones).
 - Seven months of 2026, no 2025.
