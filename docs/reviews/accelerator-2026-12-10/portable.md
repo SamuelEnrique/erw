@@ -75,6 +75,7 @@ Each with its count: `difference.md`, section 5.
 - **Grid Status: the node, the minute, nine grid operators, an API and since 23 November an MCP server.**
 - **CommonGrid: an editable, citable registry under an open license,** with rates, programs and substations the ERW does not hold.
 - **The Stanford platform's stated plan** includes outages with unserved energy and equity by demographics. The ERW has neither.
+- **WattTime: the marginal emission rate (added 12:12 UTC, and the one that touches Friday's new row).** Its published study of a California battery, read by the laptop tonight, finds 7,981 t avoided in a year on a combined-margin rate where the hourly average rate shows 1,387 t added, and says the average-rate framework "is not meant to measure the emissions impact of an intervention". The ERW's CO2 row is at the average rate, the only one it holds. Window 1's method note already says so; `friday.md`, step 3, has the sentence for the room; `difference.md`, section 7.3, has the pages.
 
 ## Three things to know before Friday
 
