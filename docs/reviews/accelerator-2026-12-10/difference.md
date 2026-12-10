@@ -196,3 +196,30 @@ W1 was fetched at 12:07 UTC on 10 December 2026 and W0 between 12:09 and 12:11, 
 | Its pricing, terms of service and customers | Not requested | None of them is stated, beyond the free uses its own page lists [E6] |
 | The Grid Monitor's dashboards themselves | Drawn by script from EIA's API; only the About text and the panel names were read | What any chart showed today |
 | Two requests that returned no page of use: a notes address that EIA redirected to its electricity front page, and one mistyped address | Kept in the log on the laptop, cited nowhere | Nothing rests on either |
+
+## 8. How recent the ERW's own tables are, counted (added 10 December 2026, 14:32 UTC)
+
+The ERW calls itself a live record (`CLAUDE.md`, "What the ERW is"). This section counts what that word is true of, from the ERW's own register, `warehouse/metadata/coverage.csv` as committed on main at 07:14 UTC on 10 December 2026. The rule, so that anyone can redo it: a table holds daily or finer data when the first interval the register gives for it is a day or shorter; its age is the whole days from its newest observation (`ts_max`) to 10 December 2026.
+
+### 8.1 Three counts
+
+1. **Of the ERW's 601 public tables, 158 hold daily or finer data.** The others are monthly or annual series, events and entities, where "live" is not the question.
+2. **Of those 158, 67 have a newest observation no older than 7 days** (42 no older than 2 days; 14 of them are tables of forecasts, whose newest hour is ahead). **59 end 8 to 330 days ago** (44 read from a source, 15 computed from other tables). **32 end more than 330 days ago:** closed years, past events and histories, not sorted one by one.
+3. **Of the 59, 18 end on 21 to 23 October 2026:** sources read in the days around 22 October and not since. Among them EIA's daily nuclear outages (the US total and the by-facility table), two Bureau of Reclamation reservoir tables, USGS streamflow, Bonneville's hourly balance, the Ontario and Alberta operators' hourly tables, and tables for Great Britain, Brazil and several European countries.
+
+### 8.2 Where the neighbors are ahead, plainly
+
+On being current, each neighbor with a live product is ahead of most of the ERW's tables. Electricity Maps forecasts every signal 72 hours ahead and refreshes the forecast hourly [E3, E7]. Grid Status has live pages by grid operator [G4]. EIA's Hourly Electric Grid Monitor is hourly operating data from the balancing authorities [H7]. Beside them the ERW is current to the week on 67 of its 158 tables of daily or finer data, and to two days on 42.
+
+### 8.3 What the count says
+
+- "Live" is true of 67 tables and is not true of 91. A sentence that rests on the count: of the ERW's 158 public tables of daily or finer data, 67 are current to the week; the rest are histories, closed years, or sources not read again.
+- The ERW has counted this itself before and acted on it: session 218 found 33 public tables behind their cadence, and session 247 put them on the data machine's daily run (`warehouse/run_data_machine_tables.sh`, whose header says so). The 18 tables of 21 to 23 October are the plainest case still open: breadth without upkeep. The register gives each table's newest day; it has no column that says whether a table is kept up.
+- The register's own read day is behind the rows for two price histories (`ercot_all_hub_prices_history`: stamp 26 September 2026, newest observation 6 December 2026; `iso_hub_prices_history`: 30 November and 11 December). That is row FW31 in `docs/state/landing_request_window1.md`; the nuclear tables are row FW32.
+
+### 8.4 What this section does not say
+
+- It does not say which of the 67 a tool of the platform reads: that was not counted.
+- It does not say how late any neighbor's data is on a given day: no dashboard or feed of theirs was read for lateness, only the pages of sections 6.1 and 7.5.
+- Age is counted from the newest observation, not from the register's read day, because for the two tables of 8.3 the read day is older than the rows.
+- The register is the one committed at 07:14 UTC; a table the data machine read later in the day is counted as it stood then.
