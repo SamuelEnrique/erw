@@ -2480,6 +2480,12 @@ def title_direction(title, s, log=None, where=""):
     other = re.search(r"\bthan (?:in |the |those (?:in|of) )?([A-Z][A-Za-z]{3,})", title)
     if not reach and other and other.group(1).lower() not in clean(s.get("title", "")).lower():
         reach = other
+    # datacenter run 41dc6a: "Approved large loads in ERCOT draw less than their approvals" over a series of the loads'
+    # peaks alone: a comparison with a second quantity of the same things (their approvals, its capacity, its target) is
+    # one a single series cannot show
+    second = re.search(r"\b(?:less|more|fewer|lower|higher|smaller|larger|below|above|short of|behind|ahead of) (?:than )?(?:their|its) (?:own )?([a-z]{4,})", title)
+    if not reach and second and second.group(1) not in clean(s.get("title", "")).lower() and second.group(1) not in ("peak", "high", "highest", "level", "value", "record"):
+        reach = second
     if reach and log:
         log(f"    {where}: the title claims {reach.group(0)!r}, which its series cannot show")
     # chain 845 (both readers of nuclear try 5: "remains high" stood over the two lowest values of the eleven drawn): a
@@ -2991,6 +2997,14 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
     # chain 825 (both readers of datacenter tries 2 and 3: two of four charts were power plants waiting to connect, in a
     # report on loads waiting for power): for a niche about loads, a trend drawn from a table of the supply side is left
     # out when at least two other trends stay drawn
+    gone_n = getattr(r, "left_out_trends", None) or set()
+    if gone_n:
+        # chain 845 (datacenter run 41dc6a assembled again: the trend the run had left out for its supply-side series
+        # came back with no chart, because a saved report holds no series for a trend it left out): a trend whose
+        # series the run pulled and whose report did not show it stays out when the run is assembled again
+        for t in [t for t in trends if t["n"] in gone_n]:
+            log(f"  trend {t['n']} ({t['title']!r}): the run pulled a series for it and left it out of its report; it stays out")
+        trends = [t for t in trends if t["n"] not in gone_n]
     if re.search(r"data ?cent|large[- ]loads?|hyperscal", niche, re.I):
         supply = [t for t in trends if t["series"] and str(t["series"]["id"]).split("|")[0].split(":")[-1] in SUPPLY_TABLES]
         rest = [t for t in trends if t["series"] and t not in supply]
@@ -3213,6 +3227,8 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
         row = {"name": name, "kind": clean(p["kind"]), "ticker": ticker, "metric": clean(p["metric"]) or "Role in the niche",
                "value": C(p["value"], ids, f"company {name}"), "as_of": iso_of(p["as_of"]),
                "sources": ids, "status": status}
+        if isinstance(row["value"], str):
+            row["value"] = re.sub(r"(?<=[A-Za-z])\.\.$", ".", row["value"])      # "Subsidiaries of Southern Co.."
         if not isinstance(row["value"], str):
             # the final round of 6 December lost Centrus from an enrichment report this way (one figure, "up to 20%", in
             # no cited passage): what the line says before its first figure stays, when that is a statement of its own
@@ -4274,6 +4290,8 @@ def assemble_again(path, log, repull=False):
         log(f"  {len(gone)} of the run's sources are on the blocked list today and are not read: {', '.join(sorted({tb.blocked_host(r.sources[k].get('url')) for k in gone}))}")
         r.sources = {k: x for k, x in r.sources.items() if k not in gone}
     drawn = {t["series"]["id"]: t for t in old["trends"] if t.get("series")}
+    r.left_out_trends = {int(x["trend"]) for x in st.get("pulls") or [] if isinstance(x, dict) and x.get("ok") and x.get("id") not in drawn
+                         and str(x.get("trend", "")).isdigit()} if not st.get("assembled_from") else set()
     series, series_ids = {}, {}
     for n, pick in sorted((st.get("picks") or {}).items()):      # the trends' own numbers, as the structure call gave them
         t = drawn.get((pick or {}).get("id"))

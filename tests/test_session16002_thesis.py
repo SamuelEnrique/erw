@@ -290,6 +290,14 @@ class OneLineAnEventAndNoRemarks(unittest.TestCase):
         self.assertIsNone(R.stage_twin("Five grid operators filed responses.", "2026-11-16", ["S5"], events))       # no page in common
         self.assertEqual(R.stage_twin("Texas froze new grid approvals on 3 August 2026.", "2026-08-03", ["S59"], events)["date"], "2026-08")
 
+    def test_a_title_that_compares_with_a_second_quantity_is_written_from_the_series(self):
+        s = {"title": "ERCOT's approved large loads' own monthly peaks added together", "unit": "MW", "freq": "P1M",
+             "points": [("2025-05-28", 3489.0), ("2025-11-19", 4185.0), ("2026-06-19", 3900.0)]}
+        said = []
+        got = R.title_direction("Approved large loads in ERCOT draw less than their approvals", s, said.append, "trend 1 title")
+        self.assertNotIn("approvals", got)
+        self.assertTrue(any("cannot show" in x for x in said))
+
     def test_a_held_grid_beside_another_grid_is_not_a_place(self):
         s = "Active projects in PJM and ERCOT wait 36 to 48 months in the zones where datacenters are growing."
         self.assertEqual(R.ev.place_only(s), s)      # stays whole, and the writer's check cuts it for the held grid's figure
