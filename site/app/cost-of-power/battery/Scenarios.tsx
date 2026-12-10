@@ -54,6 +54,7 @@ import { addRecord, newId, type Option as DecisionOption, type TableRead } from 
 
 // chain 820, session 15001: the default case's hours with the grid's intensity in each, for replication
 const CARBON_HOURS = "/battery/erw_2026_battery_carbon.csv", CARBON_DO = "/battery/erw_2026_battery_carbon_replication.do", CARBON_PY = "/battery/erw_2026_battery_carbon_replication.py";
+const CARBON_M_HOURS = "/battery/erw_2026_battery_carbon_marginal.csv", CARBON_M_DO = "/battery/erw_2026_battery_carbon_marginal_replication.do", CARBON_M_PY = "/battery/erw_2026_battery_carbon_marginal_replication.py";
 
 const num = (v: number, d = 2) => v.toLocaleString("en-US", { minimumFractionDigits: d, maximumFractionDigits: d });
 const plain = (v: number) => v.toLocaleString("en-US", { maximumFractionDigits: 2 });
@@ -368,7 +369,7 @@ function StressRepeats({ peak }: { peak: Peak }) {
   );
 }
 
-export function Scenarios({ x, carbon = null, carbonOn = false, record = null }: { x: Inputs; carbon?: CarbonCaseView | null; carbonOn?: boolean; record?: { place: string; tables: TableRead[] } | null }) {
+export function Scenarios({ x, carbon = null, carbonMarginal = null, carbonOn = false, record = null }: { x: Inputs; carbon?: CarbonCaseView | null; carbonMarginal?: CarbonCaseView | null; carbonOn?: boolean; record?: { place: string; tables: TableRead[] } | null }) {
   const { s, d, steps, size, scale, cols, peak } = useBlock(x);
   const [recorded, setRecorded] = useState<"" | "kept" | "failed">("");
   const { win, ws, ctx } = useBattery();
@@ -377,6 +378,11 @@ export function Scenarios({ x, carbon = null, carbonOn = false, record = null }:
   const co2 = (c: (typeof cols)["a"]): CarbonAt => (win ? { ok: false, why: "computed for the last twelve months only" }
     : carbonAt(carbon, c.y.rte, c.y.cycles, x.mw, c.rev?.first ?? null, c.rev?.last ?? null));
   const co2a = co2(cols.a), co2b = co2(cols.b);
+  // chain 840, session 15802: the same row at EPA AVERT's marginal rate (data/battery_carbon_marginal.json), the same
+  // dispatch and days; drawn beside the average row, which is unchanged. Which row leads is Samuel's ruling.
+  const co2m = (c: (typeof cols)["a"]): CarbonAt => (win ? { ok: false, why: "computed for the last twelve months only" }
+    : carbonAt(carbonMarginal, c.y.rte, c.y.cycles, x.mw, c.rev?.first ?? null, c.rev?.last ?? null));
+  const co2ma = co2m(cols.a), co2mb = co2m(cols.b);
   type Col = (typeof cols)["a"];
   const none: Cell = { v: "not held", raw: null };
   const row = (key: string, label: string, note: string, cell: (c: Col) => Cell): Row => ({ key, label, note, cell: (p) => cell(cols[p]) });
@@ -407,7 +413,15 @@ export function Scenarios({ x, carbon = null, carbonOn = false, record = null }:
         const same = cols.a.y.rte === cols.b.y.rte && cols.a.y.cycles === cols.b.y.cycles;
         const diff = c.p === "b" && co2a.ok ? (same ? "the same dispatch as A, so the same CO2; " : `B less A: ${tons(at.t - co2a.t, true)} t; `) : "";
         return { v: `${tons(at.t)} t`, raw: Math.round(at.t * 1000) / 1000, note: `${diff}${days}` };
-      })] : []),
+      }),
+      row("co2m", "CO2 avoided at the marginal rate, last twelve months", `metric tons, for ${size}, at EPA AVERT's marginal rate (2023 fleet) for the hour of day and month; negative: added`,
+        (c) => {
+          const at = c.p === "a" ? co2ma : co2mb;
+          if (!at.ok) return { v: "not held", raw: null, note: carbonMarginal ? at.why : "not built for this battery: the marginal file holds ERCOT and CAISO, at 2, 4 and 8 hours, under both strategies" };
+          const same = cols.a.y.rte === cols.b.y.rte && cols.a.y.cycles === cols.b.y.cycles;
+          const diff = c.p === "b" && co2ma.ok ? (same ? "the same dispatch as A, so the same CO2; " : `B less A: ${tons(at.t - co2ma.t, true)} t; `) : "";
+          return { v: `${tons(at.t)} t`, raw: Math.round(at.t * 1000) / 1000, note: `${diff}over the same ${at.cell.days_carbon} of ${at.cell.days_solved} days as the average row` };
+        })] : []),
   ];
 
   return (
@@ -428,6 +442,12 @@ export function Scenarios({ x, carbon = null, carbonOn = false, record = null }:
         <p className="mt-2 text-xs text-muted" data-carbon-method="1">
           CO2 method<Tip id="carbon-method" label="the CO2 method">Each hour of the modeled dispatch: energy discharged times the grid&apos;s carbon intensity in that hour, less energy charged times the intensity of the hour it charged ({carbon.intensity.table}, {carbon.intensity.entity}, kg CO2 per MWh consumed, EIA). This is the average rate of the grid in each hour, not a marginal rate: the warehouse holds no marginal rates yet. A day on which the battery moves energy in an hour with no intensity is left out whole; nothing is scaled up for it. Each day of the model starts empty, so the charge still stored at a day&apos;s end is left out of that day&apos;s charge, at the day&apos;s average charging rate: the battery did not use it. Built {carbon.built.slice(0, 10)}; intensity retrieved {carbon.retrieved.slice(0, 10)}.</Tip>
           {" "}<a href={CARBON_HOURS} download>the default case hour by hour, CSV</a>, with a <a href={CARBON_DO} download>Stata do-file</a> and its <a href={CARBON_PY} download>Python mirror</a>
+        </p>
+      ) : null}
+      {carbonMarginal ? (
+        <p className="mt-1 text-xs text-muted" data-carbon-marginal-method="1">
+          Marginal CO2 method<Tip id="carbon-marginal-method" label="the marginal CO2 method">The same dispatch and days as the row above, with each hour&apos;s rate the marginal CO2 rate of the fossil units that answer a small change in load: EPA AVERT v4.3&apos;s displacement on its 2023 regional data files ({carbonMarginal.intensity.table}, {carbonMarginal.intensity.entity}), checked against EPA&apos;s published 2023 rate to within 0.2 percent. The rate is the mean of 2023&apos;s hours with the same month and hour of day, not the rate of each hour of the battery&apos;s twelve months. AVERT models fossil units only, so an hour when curtailed solar or hydro is on the margin still gets a fossil rate. Built {carbonMarginal.built.slice(0, 10)}.</Tip>
+          {" "}<a href={CARBON_M_HOURS} download>both rates hour by hour, CSV</a>, with a <a href={CARBON_M_DO} download>Stata do-file</a> and its <a href={CARBON_M_PY} download>Python mirror</a>
         </p>
       ) : null}
       {/* chain 820, session 15003 (part B): "Record this comparison", the internal view only (page.tsx hands `record`
@@ -456,6 +476,9 @@ export function Scenarios({ x, carbon = null, carbonOn = false, record = null }:
               usdOver: cols.a.y.life === cols.b.y.life ? `over the life, ${cols.a.y.life} years` : `over each scenario's life (A ${cols.a.y.life}, B ${cols.b.y.life} years)`,
               tOver: "over the twelve months",
               tSame: cols.a.y.rte === cols.b.y.rte && cols.a.y.cycles === cols.b.y.cycles ? "The same dispatch in A and B (round trip and cycles alike), so the same CO2: the scenarios differ in money only." : undefined,
+              // chain 840, session 15802: the same tons at the marginal rate, where the marginal file holds the case
+              ...(carbonMarginal ? { tm: { a: co2ma.ok ? co2ma.t : null, b: co2mb.ok ? co2mb.t : null, aWhy: co2ma.ok ? undefined : co2ma.why, bWhy: co2mb.ok ? undefined : co2mb.why,
+                words: "t CO2 avoided over the twelve months at EPA AVERT's marginal rate (2023 fleet) for the hour of day and month" } } : {}),
             });
             setRecorded(ok ? "kept" : "failed");
           }} data-record-button="1">Record this comparison</button>

@@ -7,6 +7,7 @@ the plain mean of the daily outage over the days held; the worst day is the day 
 does not hold is not filled, and the count of days used is written.
 """
 
+import datetime
 import os
 
 from research_common import NoData, callout, do_file, fmt, read_table, table_line
@@ -18,6 +19,8 @@ MATCH = [("nuclear", "reactor"), ("outage", "out of service", "offline", "off li
 # chain 825 (the laptop's row FV7): the places and the measures this answer covers; a question naming another is refused (engine.pick)
 PLACES = set()
 COVERS = set()
+# chain 840: its span is this year; a question naming this year is still its question (a day or another year is not)
+YEARS = {str(datetime.datetime.now(datetime.timezone.utc).year)}
 TABLES = ["eia_nuclear_outages_daily"]
 ENTITY = "eia_nuclear_outages:US"
 CSV_NAME = "erw_2026_research_nuclear_outage_year.csv"
@@ -68,7 +71,9 @@ def card(rows, meta, n):
            f"{n['this_worst_day']} at {fmt(n['this_worst_mw'], 0)} MW ({fmt(n['this_worst_share_pct'], 1)}%), against {n['prior_worst_day']} at "
            f"{fmt(n['prior_worst_mw'], 0)} MW. Refuelling outages come mostly in spring and autumn.")
     days = [r["day"][5:] for r in rows if r["year"] == n["this_year"]]
-    chart = {"kind": "bars_free", "x": days, "x_label": "Day of the year (month-day)",
+    # chain 840 (row BW1): every third week and the worst day, so the frozen card labels its axis without the labels touching
+    days = sorted(set(days[::21]) | {str(n["this_worst_day"])[5:], days[-1]}) if days else days
+    chart = {"kind": "bars_free", "x": days, "x_label": "Day of the year (month-day): every third week and the worst day",
              "series": [{"name": f"Nuclear capacity in outage, {y}, MW", "type": "line", "unit": "MW",
                          "values": [next((r["outage_mw"] for r in rows if r["year"] == y and r["day"][5:] == d_), None) for d_ in days]}
                         for y in (n["prior_year"], n["this_year"])],

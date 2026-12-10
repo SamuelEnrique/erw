@@ -50,7 +50,7 @@ import {
   CREDIT_KEYS, KEYS, SPECS, TARGET, asPpa, bound, breakevenPpa, breakevenToll, contractPrice, contractUnits, contractYears, coverage as coverageOf, debtUsd, defaultsOf, ppaShare, differenceWords, differing, isOldParam, isScenarioParam, monthCoverage, parseScenarios, resultOf, scenarioQuery, sensitivity,
   type Assumptions, type Contract, type Key, type Scenarios as Both,
 } from "@/lib/seller/finance";
-import type { SellerCarbon } from "@/lib/seller/carbon";
+import type { SellerCarbon, SellerCarbonMarginal } from "@/lib/seller/carbon";
 import { CoverageLine, MonthlyRevenue } from "./SellerCharts";
 import { Hint, Missing, U, V, count, longMonth } from "./nums";
 
@@ -203,7 +203,7 @@ function useBlock(f: Facts) {
 
 const tonsOf = (v: number) => Math.round(v).toLocaleString("en-US");
 
-export function SellerScenarios({ facts: f, carbon = null }: { facts: Facts; carbon?: SellerCarbon | null }) {
+export function SellerScenarios({ facts: f, carbon = null, carbonMarginal = null }: { facts: Facts; carbon?: SellerCarbon | null; carbonMarginal?: SellerCarbonMarginal | null }) {
   const { s, d, scale, cols } = useBlock(f);
   const { update } = useScenarios<Assumptions>();
   // session 235: scenario B as a PPA (a toll for a battery and a peaker): the whole plant at B's own breakeven price
@@ -284,6 +284,15 @@ export function SellerScenarios({ facts: f, carbon = null }: { facts: Facts; car
         const rate = carbon.kgPerMwh === null ? "" : `${num(carbon.kgPerMwh, 1)} kg per MWh; `;
         return { v: `${tonsOf(t)} t`, raw: Math.round(t * 1000) / 1000, note: `${c.p === "b" ? "B less A: 0 t, the two differ in money, not in output; " : ""}${longMonth(carbon.first)} to ${longMonth(carbon.last)}; ${rate}${days}` };
       })] : []),
+    // chain 840, session 15802: the CO2 its output displaces at EPA AVERT's marginal rate, beside the row above (unchanged)
+    ...(carbonMarginal ? [row("co2m", "CO2 its output displaces at the marginal rate, last twelve months", `metric tons, for ${f.size}, at EPA AVERT's marginal rate (2023 fleet) for the hour of day and month`,
+      (c) => {
+        const m = carbonMarginal;
+        const t = m.tPerMw * f.mw;
+        const rate = m.kgPerMwh === null ? "" : `${num(m.kgPerMwh, 1)} kg per MWh; `;
+        const epa = m.epaKgPerMwh === null ? "" : `; EPA's published ${f.size.includes("wind") ? "onshore wind" : "utility solar"} rate, ${num(m.epaKgPerMwh, 1)} kg per MWh, gives ${tonsOf((m.epaTPerMw ?? 0) * f.mw)} t`;
+        return { v: `${tonsOf(t)} t`, raw: Math.round(t * 1000) / 1000, note: `${c.p === "b" ? "B less A: 0 t; " : ""}${rate}over the same ${m.days - m.daysOut.length} of ${m.days} days as the average row${epa}` };
+      })] : []),
   ];
 
   return (
@@ -308,6 +317,11 @@ export function SellerScenarios({ facts: f, carbon = null }: { facts: Facts; car
           {carbon ? (
             <span className="mt-2 block" data-carbon-method="1">
               CO2 method<Tip id="seller-carbon-method" label="the CO2 method">Each hour of the twelve months: the plant&apos;s output in the model (its grid&apos;s whole {f.size.includes("wind") ? "wind" : "solar"} fleet that hour over the fleet&apos;s nameplate that month, EIA-930 and EIA-860M) times the grid&apos;s carbon intensity in that hour ({carbon.table}, {carbon.entity}, kg CO2 per MWh consumed, EIA). This is the average rate of the grid in the hours the plant produced, not the CO2 its output displaces: the warehouse holds no marginal rates yet. A day with output in an hour with no intensity is left out whole; nothing is scaled up for it. Built {carbon.built.slice(0, 10)}; intensity retrieved {carbon.retrieved}.</Tip>
+            </span>
+          ) : null}
+          {carbonMarginal ? (
+            <span className="mt-1 block" data-carbon-marginal-method="1">
+              Marginal CO2 method<Tip id="seller-carbon-marginal-method" label="the marginal CO2 method">The same hours, output and days as the row above, with each hour&apos;s rate the marginal CO2 rate of the fossil units that answer a small change in load: EPA AVERT v4.3&apos;s displacement on its 2023 regional data files ({carbonMarginal.table}, {carbonMarginal.entity}). The rate is the mean of 2023&apos;s hours with the same month and hour of day, not the rate of each hour of the twelve months. EPA&apos;s own 2023 rate for the resource ({carbonMarginal.epaTable}, {carbonMarginal.epaVariable}) is given beside it for a check. AVERT models fossil units only, so an hour when curtailed solar is on the margin still gets a fossil rate. Built {carbonMarginal.built.slice(0, 10)}.</Tip>
             </span>
           ) : null}
         </p>

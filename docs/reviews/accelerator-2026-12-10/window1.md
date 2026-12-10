@@ -73,3 +73,19 @@ Built 10 December 2026 by `warehouse/derived/decision_records.py` into `site/dat
 3. Give the battery and generator tabs' CO2 rows one verb and one caveat ("at the grid's average rate, not marginal" on both)? Default: no, the words stay as they are until you choose.
 4. Put a date where the battery page's "Decisions on this page" shows a session number, and one rule for decimals? Default: no, unchanged until after Friday.
 5. At the battery tab's defaults, print -10.3 percent as the IRR (the greatest rate that sets NPV to zero, above which NPV stays negative), with the second rate (-54.5 percent, from the last year's outflow of USD 1.10 per kW) in the note? Default: no; the value stays "none", as production shows it, and the note gives both rates.
+
+## Carbon at the marginal rate (chain 840, 10 December 2026, for your read tonight)
+
+Every figure below is new, in the internal view only, beside the average figure it does not replace. Which row leads is your ruling. Method: `docs/methods/battery_carbon.md` section 7 and `docs/methods/avert_marginal.md`.
+
+- **The rate.** EPA AVERT v4.3 (public): the marginal CO2 rate of each hour of 2023 for Texas and California, from EPA's regional data files by AVERT's own displacement, checked against EPA's published 2023 rate (Texas -0.17 percent, California +0.01 percent). The pages use the mean of 2023's hours with the same month and hour of day; the hover says so.
+- **The default case** (ERCOT, 100 MW, 4 hours, foresight, 86 percent, one cycle; November 2025 to October 2026, 359 days): **4,721 t avoided at the average rate; 9,942 t added at the marginal rate. The sign turns.** Why in one line: the average rate is 1.30 times higher when it discharges than when it charges; the marginal rate only 1.025 times, so the 14 percent lost in the round trip decides.
+- **The four worked records**, average then marginal:
+  - 1, 100 MW 2-hour battery: West 2,473 t avoided, then 5,392 t added; Houston 791 t avoided, then 4,995 t added. **Sign turns at both hubs.**
+  - 2, 300 MW flat load, ERCOT against CAISO: B less A -415,005 t, then -324,124 t. Same sign.
+  - 3, 50 MW in CAISO's curtailment hours against flat: B less A +8,058 t, then +126 t. Same sign, 98 percent smaller: AVERT models fossil units only and cannot see that curtailment hours are clean at the margin.
+  - 4, 300 MW on the ERCOT grid against an on-site aeroderivative: gas adds 508,296 t, then emits 149,524 t less. **Sign turns.** Texas's marginal rate (557 kg/MWh) is above the turbine's 500; its average rate (304) is below.
+- **The generator tab, per MW:** ERCOT solar 620.6 t (average, what its output stands beside) and 1,430.7 t (marginal, what it displaces); EPA's own published solar rate gives 1,424.2 t. All four grid and fuel cases are within 0.8 percent of EPA's published rates.
+- **Against published studies:** the same sign as Hittinger and Azevedo (2015; storage adds about 260 kg per MWh delivered at marginal rates; the ERW 76 kg in Texas); the opposite sign to WattTime (2025, CAISO; its marginal series sees curtailment, AVERT's does not).
+- **One day by hand:** 20 August 2026, every hour's rate recomputed from the table to four decimals: -443.10 kg per MW (44,310 kg added for 100 MW), against 48.3 kg avoided at the average rate.
+- **Where to look** (internal view, local build or after landing): `/cost-of-power/battery` at its defaults, the rows "CO2 avoided, last twelve months" and "CO2 avoided at the marginal rate" under "Is it worth building?", and the hover "Marginal CO2 method"; `/cost-of-power/seller` with solar or wind; `/internal/decisions`, a second ton figure under each option, marked "at the marginal rate".

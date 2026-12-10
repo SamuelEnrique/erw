@@ -10,13 +10,18 @@ import type { TableRead } from "@/lib/decisionrecord";
 type Facts = { publishers: string; license: string; status: string; retrieved: string };
 const TABLES = (worked as unknown as { tables: Record<string, Facts> }).tables;
 
-const stamp = (s: string) => (/^\d{8}T\d{6}Z$/.test(s) ? `${s.slice(0, 4)}-${s.slice(4, 6)}-${s.slice(6, 8)} ${s.slice(9, 11)}:${s.slice(11, 13)} UTC` : s);
+// chain 840 (row BW9): a stamp followed by the file it was read from ("20261008T012402Z (site/data/...)") is written in the
+// form of the other rows, without the path
+const stamp = (s: string) => (/^\d{8}T\d{6}Z(\s|$)/.test(s) ? `${s.slice(0, 4)}-${s.slice(4, 6)}-${s.slice(6, 8)} ${s.slice(9, 11)}:${s.slice(11, 13)} UTC` : s);
+// chain 840 (row BW9): the registry's "internal" said in words: the table is held, not released as public, until Samuel
+// rules (warehouse/metadata/held_public_known.csv, large_load_statements; docs/reviews/held-public-2026-11-30.md)
+const licenseOf = (l: string) => (l === "internal" ? "internal: held, not released as public (a ruling stands open)" : l);
 
 /** Each table named, with its facts; a table the file does not hold says so. */
 export function tableReads(names: string[]): TableRead[] {
   return names.map((t) => {
     const f = TABLES[t];
-    return f ? { table: t, publishers: f.publishers, license: f.license, status: f.status, retrieved: stamp(f.retrieved) } : { table: t, publishers: "not registered", license: "not registered", retrieved: "not read" };
+    return f ? { table: t, publishers: f.publishers, license: licenseOf(f.license), status: f.status, retrieved: stamp(f.retrieved) } : { table: t, publishers: "not registered", license: "not registered", retrieved: "not read" };
   });
 }
 
