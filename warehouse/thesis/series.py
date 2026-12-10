@@ -331,6 +331,41 @@ TITLE_WORDS = {
     ("eia_capacity_factors_annual", "eia_epa_cf:nuclear:all", "time_adjusted_capacity"): "US nuclear capacity in operation, averaged over the year's months",
     ("eia_capacity_factors_annual", "eia_epa_cf:nuclear:all", "capacity_factor"): "US nuclear capacity factor",
 }
+# chain 825 (both verdicts on nuclear try 2, 6 and 6 of 10: "none of the charts measures the niche ... such as the NRC's
+# approved uprates by year"): series computed from an events table of the warehouse, each from its rows as they stand.
+# The NRC's list of approved power uprates (nrc_license_actions, read 23 October 2026) holds every approval to date; the
+# total approved through each year is drawn to the last ended year, so the years after the latest approval stand level.
+EVENT_SERIES = [
+    {"id": "erw:nrc_license_actions|nrc_uprates:US|approved_mwt_cumulative", "source": "ERW", "table": "nrc_license_actions",
+     "entity": "nrc_uprates:US", "variable": "approved_mwt_cumulative", "unit": "MWt", "freq": "P1Y",
+     "title": "power uprates the NRC has approved, megawatts thermal added in total by each year's end, United States"},
+    {"id": "erw:nrc_license_actions|nrc_uprates:US|approved_count_cumulative", "source": "ERW", "table": "nrc_license_actions",
+     "entity": "nrc_uprates:US", "variable": "approved_count_cumulative", "unit": "count", "freq": "P1Y",
+     "title": "power uprates the NRC has approved, in total by each year's end, United States"},
+]
+EVENT_TABLES = {e["table"] for e in EVENT_SERIES}
+
+
+def event_points(table, variable, df, now):
+    """[(period, value)] of an EVENT_SERIES entry, from its events table's rows."""
+    import pandas as pd
+    if table == "nrc_license_actions":
+        u = df[(df["event_type"] == "power_uprate") & (df["status"] == "approved")].copy()
+        u["y"] = pd.to_numeric(u["event_date"].astype(str).str[:4], errors="coerce")
+        u["m"] = pd.to_numeric(u["x_uprate_mwt"], errors="coerce")
+        u = u.dropna(subset=["y"])
+        if u.empty:
+            return []
+        by = u.groupby("y").agg(n=("m", "size"), mwt=("m", "sum"))
+        out, n, mwt = [], 0, 0.0
+        for y in range(int(by.index.min()), int(now[:4])):      # to the last ended year
+            if y in by.index:
+                n, mwt = n + int(by.loc[y, "n"]), mwt + float(by.loc[y, "mwt"])
+            out.append((f"{y}-01-01", round(mwt, 1) if variable == "approved_mwt_cumulative" else float(n)))
+        return out
+    raise RuntimeError(f"no event series for {table}")
+
+
 FULL_YEARS_ONLY = {"nuclear_fleet_status"}      # chain 825: yearly rows built from daily data, drawn for ended years only
 DERIVED_OK = {
     "interconnection_queue_summary": {"mw_entered": "MW of requests entering the interconnection queue in the year",
@@ -490,6 +525,9 @@ def warehouse_catalog(table_dir, log=None):
             out.append({"id": f"erw:{c['table']}|{ent}|{var}", "source": "ERW", "table": c["table"], "entity": ent, "variable": var,
                         "unit": key[2] if unit else "", "freq": c["interval"], "title": title_of(c["table"], ent, var),
                         "span": f"{part['ts_utc'].min()[:10]} to {part['ts_utc'].max()[:10]}", "n": int(len(part))})
+    for e in EVENT_SERIES:      # chain 825: series computed from an events table, when the table is on this machine
+        if os.path.exists(os.path.join(table_dir, e["table"] + ".csv")):
+            out.append(dict(e, span="from the table's first event to the last ended year", n=0))
     if log:
         log(f"    warehouse catalog: {len(out)} series in {len(keep)} tables of the coverage file")
     return out
@@ -679,6 +717,11 @@ def pull(entry, count, table_dir=None, log=None, raw_dir=None):
         if not os.path.exists(path):
             path = _restore(entry["table"], os.path.join(ROOT, "runs", "thesis_tables"), log)      # never into warehouse/output
         df, head = _read(path)
+        if entry["table"] in EVENT_TABLES:      # chain 825: a series computed from an events table's rows
+            import pandas as pd
+            ev = event_points(entry["table"], entry["variable"], df, now)
+            df = pd.DataFrame({"entity": entry["entity"], "variable": entry["variable"], "unit": entry.get("unit", ""),
+                               "ts_utc": [p for p, _ in ev], "value": [v for _, v in ev]})
         part = df[(df["entity"] == entry["entity"]) & (df["variable"] == entry["variable"])]
         # session 12410 (window 3's hostile read T2): a publisher's projection (eia411's x_projected, made in 2016) is
         # not an observation, and is not drawn as one
@@ -698,6 +741,9 @@ def pull(entry, count, table_dir=None, log=None, raw_dir=None):
             cnt = df[(df["entity"] == entry["entity"]) & (df["variable"] == cv)]
             counts = {r["ts_utc"][:10]: (_num(r["value"]) or 0) for _, r in cnt.iterrows()}
         retrieved = (re.search(r"[Rr]etrieved[^0-9]*(\d{4}-\d{2}-\d{2})", head) or [None, ""])[1]
+        if not retrieved:      # chain 825: "Retrieved: 20261023T205539Z (UTC)"
+            m = re.search(r"[Rr]etrieved[^0-9]*(\d{4})(\d{2})(\d{2})T", head)
+            retrieved = f"{m.group(1)}-{m.group(2)}-{m.group(3)}" if m else ""
         url, note = f"erw:{entry['table']}", f"ERW table {entry['table']}"
     elif src == "EIA":
         key = os.environ.get("EIA_API_KEY") or _env_key("EIA_API_KEY")

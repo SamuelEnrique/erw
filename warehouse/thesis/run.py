@@ -2592,6 +2592,15 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
     # chain 825 (run 6dd2ca: "| 2026 | Vistra Corp. | Funding | [not disclosed] | [not disclosed] |", and power purchase
     # agreements with no amount as Capital rows): a row is money raised, with its month; an agreement to buy power is an
     # event of the twelve months, not a round; a row with neither amount nor investor, or dated by its year alone, goes
+    listed_now = {p["name"] for p in players if p.get("status") == "Public"}
+
+    def _listed_round(x):
+        # chain 825 (run 898a0e: "| 2026-12 | Applied Digital | Funding | 1.49 billion USD | [not disclosed] |", a listed
+        # company): the bar's line 3, no listed company given a round; its debt or its offering is named as such, or left out
+        keys = tb.corp_keys(re.sub(r"\(.*?\)", " ", x["company"]))
+        listed = bool(keys & set(sec)) or any(tb.corp_keys(n) & keys for n in listed_now)
+        return listed and not _PUBLIC_MONEY.search(str(x.get("kind", ""))) and bool(re.fullmatch(r"(?:Funding|Financing)?", str(x.get("kind", "")).strip()) or tb.VENTURE.search(str(x.get("kind", ""))) or re.search(r"\bround\b", str(x.get("kind", "")), re.I))
+
     def _no_row(x):
         if re.fullmatch(r"\d{4}", str(x.get("date", ""))):
             return "it is dated by its year alone"
@@ -2599,6 +2608,8 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             return "it gives neither an amount nor an investor"
         if not isinstance(x.get("amount"), str) and re.search(r"\b(?:purchase|offtake|supply|tolling|service) agreement|\bagreement\b|\bcontract\b", str(x.get("kind", "")), re.I):
             return "it is an agreement to buy power or a service, with no money raised"
+        if _listed_round(x):
+            return "a listed company is given a round"
         return ""
     for x in rounds:
         why = _no_row(x)
@@ -2698,6 +2709,12 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             if p and (len(policy["actions"]) >= 10 or docket in dockets):
                 continue
             dockets.add(docket)
+            # chain 825 (both verdicts on nuclear try 2: "the DOE loans appear three times"): an agency's release of a
+            # loan or award the Capital table already shows, by its amount, is not listed again under Policy
+            shown = {round(a, 1) for row in rounds if isinstance(row.get("amount"), str) for a in usd_amounts(row["amount"])}
+            if p and shown & {round(a, 1) for a in usd_amounts(clean(p.get("title", "")).lower())}:
+                log(f"    policy: {clean(p.get('title', ''))[:90]!r} is a Capital row already; not listed again")
+                continue
             if p:
                 rd = read_by.get(x["event_id"], {})
                 policy["actions"].append({"date": p.get("event_date", "")[:10], "agency": p.get("agency", ""), "title": clean(p.get("title", "")),

@@ -137,6 +137,27 @@ class Tables(unittest.TestCase):
                 else:
                     os.environ["THESIS_TABLE_OVER"] = old
 
+    def test_the_nrc_uprates_are_drawn_in_total_by_each_years_end(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            rows = ["event_id,event_date,event_type,status,x_uprate_mwt",
+                    "nrc:uprate:1,2018-05-01,power_uprate,approved,100", "nrc:uprate:2,2018-09-01,power_uprate,approved,50",
+                    "nrc:uprate:3,2020-03-01,power_uprate,approved,25", "nrc:renewal:x,2021-01-01,license_renewal,issued,",
+                    "nrc:uprate:4,2021-06-01,power_uprate,withdrawn,999"]
+            with open(os.path.join(tmp, "nrc_license_actions.csv"), "w", encoding="utf-8") as f:
+                f.write("# a table written for the test\n# Retrieved: 20261023T205539Z (UTC)\n" + "\n".join(rows) + "\n")
+            old = os.environ.pop("THESIS_TABLE_OVER", None)
+            try:
+                mwt = SR.pull(SR.EVENT_SERIES[0], SR.Count(None), tmp, log)
+                n = SR.pull(SR.EVENT_SERIES[1], SR.Count(None), tmp, log)
+            finally:
+                if old is not None:
+                    os.environ["THESIS_TABLE_OVER"] = old
+        self.assertEqual(mwt["points"][:3], [["2018-01-01", 150.0], ["2019-01-01", 150.0], ["2020-01-01", 175.0]])
+        self.assertEqual(mwt["points"][-1][1], 175.0)      # a withdrawn application and a renewal add nothing
+        self.assertEqual(n["points"][2], ["2020-01-01", 3.0])
+        self.assertEqual(mwt["retrieved"], "2026-10-23")
+        self.assertLess(int(mwt["points"][-1][0][:4]), int(SR.dt.datetime.now(SR.dt.timezone.utc).strftime("%Y")))      # an ended year
+
     def test_batteries_are_back_and_the_battery_fleet_is_offered(self):
         self.assertTrue(R.BATTERIES_SHOWN)
         self.assertIn("battery_operating_mw", SR.DERIVED_OK["storage_buildout_monthly"])
