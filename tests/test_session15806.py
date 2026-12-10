@@ -210,5 +210,22 @@ class Spot(unittest.TestCase):
             self.assertEqual(c["id"], "research_refusal")
 
 
+class Page(unittest.TestCase):
+    def test_the_twenty_on_the_internal_page(self):
+        site = os.path.join(ROOT, "site")
+        with open(os.path.join(site, "app", "internal", "research", "page.tsx"), encoding="utf-8") as f:
+            page = f.read()
+        self.assertIn("<Twenty doc={twenty} />", page)
+        self.assertIn("notFound()", page)      # internal only, as before
+        with open(os.path.join(site, "data", "research", "twenty_c840.json"), encoding="utf-8") as f:
+            shown = json.load(f)
+        with open(os.path.join(RES, "twenty_c840_results.json"), encoding="utf-8") as f:
+            kept = json.load(f)
+        self.assertEqual(shown["summary"], kept["summary"])
+        self.assertEqual([r["id"] for r in shown["rows"]], [r["id"] for r in kept["rows"]])
+        self.assertEqual(shown["summary"]["answered"], shown["summary"]["reproduced"])
+        self.assertNotIn("numbers", shown["rows"][0])
+
+
 if __name__ == "__main__":
     unittest.main()

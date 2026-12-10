@@ -28,6 +28,8 @@ def main(argv=None):
     ap.add_argument("--questions", default=os.path.join(HERE, "twenty_c840.json"))
     ap.add_argument("--in-dir", default=None)
     ap.add_argument("--out", default=os.path.join(HERE, "twenty_c840_results.json"))
+    ap.add_argument("--site", default=os.path.join(HERE, "..", "..", "..", "site", "data", "research", "twenty_c840.json"),
+                    help="the internal page's copy; an empty value writes none")
     a = ap.parse_args(argv)
     import engine
     with open(a.questions, encoding="utf-8") as f:
@@ -53,9 +55,17 @@ def main(argv=None):
     summary = {k: sum(1 for r in out if r["outcome"] == k) for k in ("answered", "refused", "for the planner")}
     summary["right_refusals"] = sum(1 for r in out if r["expect"] == "refuse" and r["outcome"] == "refused")
     summary["usd"] = 0.0
+    summary["questions"] = len(out)
+    summary["reproduced"] = sum(1 for r in out if r.get("reproduced") is True)
+    doc = {"asked_on": time.strftime("%d %B %Y", time.gmtime()).lstrip("0"), "summary": summary, "rows": out}
     with open(a.out, "w", encoding="utf-8", newline="\n") as f:
-        json.dump({"summary": summary, "rows": out}, f, indent=1, ensure_ascii=False, default=lambda x: round(float(x), 6))
+        json.dump(doc, f, indent=1, ensure_ascii=False, default=lambda x: round(float(x), 6))
         f.write("\n")
+    if a.site:      # the internal page's copy (site/app/internal/research/Twenty.tsx): the rows without their numbers
+        rows = [{k: r.get(k) for k in ("id", "subject", "expect", "question", "outcome", "answer", "sentence", "reproduced")} for r in out]
+        with open(a.site, "w", encoding="utf-8", newline="\n") as f:
+            json.dump({**doc, "rows": rows}, f, indent=1, ensure_ascii=False)
+            f.write("\n")
     print(json.dumps(summary))
 
 

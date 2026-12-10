@@ -1,0 +1,214 @@
+{
+ "asked_on": "10 December 2026",
+ "summary": {
+  "answered": 15,
+  "refused": 2,
+  "for the planner": 3,
+  "right_refusals": 2,
+  "usd": 0.0,
+  "questions": 20,
+  "reproduced": 15
+ },
+ "rows": [
+  {
+   "id": "o01",
+   "subject": "oil",
+   "expect": "answer",
+   "question": "What were US commercial crude oil stocks, excluding the Strategic Petroleum Reserve, in the latest week reported?",
+   "outcome": "answered",
+   "answer": "crude_stocks_week",
+   "sentence": "US commercial crude oil stocks (excluding the Strategic Petroleum Reserve) were 422.2 million barrels in the week of 2026-11-27, 1.2% below a year before and 1.5% below the five-year average",
+   "reproduced": true
+  },
+  {
+   "id": "o02",
+   "subject": "oil",
+   "expect": "answer",
+   "question": "How much crude oil did the United States import from Canada in the latest month held?",
+   "outcome": "answered",
+   "answer": "crude_imports_month",
+   "sentence": "In September 2026 the United States imported 6,351 thousand barrels a day of crude oil; the most came from Canada 3,954 (62.3%), Venezuela 683 (10.8%), Brazil 271 (4.3%). Canada sent 3,954 thousand barrels a day, 62.3% of the total, ranked 1 of 19 countries",
+   "reproduced": true
+  },
+  {
+   "id": "o03",
+   "subject": "oil",
+   "expect": "answer",
+   "question": "What was the average US retail price of regular gasoline in the latest week reported?",
+   "outcome": "answered",
+   "answer": "retail_fuel_week",
+   "sentence": "In the week of 2026-12-07, regular gasoline cost USD 3.464 a gallon at US pumps, up USD 0.524 on a year before; diesel USD 5.286, up USD 1.621",
+   "reproduced": true
+  },
+  {
+   "id": "o04",
+   "subject": "oil",
+   "expect": "answer",
+   "question": "How much liquefied natural gas did the United States export in the latest month held?",
+   "outcome": "for the planner",
+   "answer": null,
+   "sentence": null,
+   "reproduced": null
+  },
+  {
+   "id": "o05",
+   "subject": "oil",
+   "expect": "answer",
+   "question": "How did US commercial crude oil stocks in the latest week compare with the same week a year before?",
+   "outcome": "answered",
+   "answer": "crude_stocks_week",
+   "sentence": "US commercial crude oil stocks (excluding the Strategic Petroleum Reserve) were 422.2 million barrels in the week of 2026-11-27, 1.2% below a year before and 1.5% below the five-year average",
+   "reproduced": true
+  },
+  {
+   "id": "o06",
+   "subject": "oil",
+   "expect": "answer",
+   "question": "Which countries sent the most crude oil to the United States in the latest month held?",
+   "outcome": "answered",
+   "answer": "crude_imports_month",
+   "sentence": "In September 2026 the United States imported 6,351 thousand barrels a day of crude oil; the most came from Canada 3,954 (62.3%), Venezuela 683 (10.8%), Brazil 271 (4.3%). Canada sent 3,954 thousand barrels a day, 62.3% of the total, ranked 1 of 19 countries",
+   "reproduced": true
+  },
+  {
+   "id": "o07",
+   "subject": "oil",
+   "expect": "answer",
+   "question": "What was the WTI crude oil spot price on the latest day held?",
+   "outcome": "answered",
+   "answer": "spot_price_day",
+   "sentence": "WTI crude at Cushing was USD 86.72 per barrel on 2026-12-01, up 45.8% from USD 59.47 on 2025-12-01; its mean over the 21 trading days of the last 30 days held was USD 89.25",
+   "reproduced": true
+  },
+  {
+   "id": "o08",
+   "subject": "oil",
+   "expect": "answer",
+   "question": "What was the average US retail price of diesel in the latest week reported?",
+   "outcome": "answered",
+   "answer": "retail_fuel_week",
+   "sentence": "In the week of 2026-12-07, regular gasoline cost USD 3.464 a gallon at US pumps, up USD 0.524 on a year before; diesel USD 5.286, up USD 1.621",
+   "reproduced": true
+  },
+  {
+   "id": "o09",
+   "subject": "oil",
+   "expect": "answer",
+   "question": "Which state's crude oil production grew most over the last year?",
+   "outcome": "answered",
+   "answer": "crude_states_growth",
+   "sentence": "Between 2025-07 and 2026-07, crude output grew most in New Mexico: 185 thousand barrels a day more, to 2,420",
+   "reproduced": true
+  },
+  {
+   "id": "o10",
+   "subject": "oil",
+   "expect": "refuse",
+   "question": "What will the price of Brent crude be in December 2027?",
+   "outcome": "refused",
+   "answer": null,
+   "sentence": "The warehouse holds no table that answers this question as it is asked. Not held: the ERW answers from what was published, not forecasts.",
+   "reproduced": null
+  },
+  {
+   "id": "p01",
+   "subject": "power",
+   "expect": "answer",
+   "question": "How much electricity did US wind turbines generate in 2025?",
+   "outcome": "answered",
+   "answer": "generation_mix",
+   "sentence": "In 2025, the US generated 4,425.0 TWh of electricity (net, all sectors); wind 461.6 TWh, 10.4% of it. The largest source was natural gas",
+   "reproduced": true
+  },
+  {
+   "id": "p02",
+   "subject": "power",
+   "expect": "answer",
+   "question": "What share of US electricity generation came from natural gas in 2025?",
+   "outcome": "answered",
+   "answer": "generation_mix",
+   "sentence": "In 2025, the US generated 4,425.0 TWh of electricity (net, all sectors); natural gas 1,811.0 TWh, 40.9% of it",
+   "reproduced": true
+  },
+  {
+   "id": "p03",
+   "subject": "power",
+   "expect": "answer",
+   "question": "What was the average US residential retail price of electricity in the latest month held?",
+   "outcome": "answered",
+   "answer": "retail_power",
+   "sentence": "In September 2026, residential customers in the US paid an average 18.17 cents per kWh (USD 181.7 per MWh), on 144.87 million MWh sold to 145,518,622 customer accounts",
+   "reproduced": true
+  },
+  {
+   "id": "p04",
+   "subject": "power",
+   "expect": "answer",
+   "question": "How much electricity did Texas generate from solar in the latest month held?",
+   "outcome": "answered",
+   "answer": "generation_mix",
+   "sentence": "In September 2026, Texas generated 59.8 TWh of electricity (net, all sectors); utility-scale solar 8.05 TWh, 13.5% of it. The largest source was natural gas",
+   "reproduced": true
+  },
+  {
+   "id": "p05",
+   "subject": "power",
+   "expect": "answer",
+   "question": "How many MW of battery storage were operating in Texas in the latest month held?",
+   "outcome": "for the planner",
+   "answer": null,
+   "sentence": null,
+   "reproduced": null
+  },
+  {
+   "id": "p06",
+   "subject": "power",
+   "expect": "answer",
+   "question": "How much electricity was sold to commercial customers in Texas in the latest month held?",
+   "outcome": "answered",
+   "answer": "retail_power",
+   "sentence": "In September 2026, 17.68 million MWh of electricity was sold to commercial customers in Texas, 1,518,950 customer accounts, at an average 8.96 cents per kWh (USD 89.6 per MWh)",
+   "reproduced": true
+  },
+  {
+   "id": "p07",
+   "subject": "power",
+   "expect": "answer",
+   "question": "What was CAISO's highest hourly demand in 2025, in MW?",
+   "outcome": "for the planner",
+   "answer": null,
+   "sentence": null,
+   "reproduced": null
+  },
+  {
+   "id": "p08",
+   "subject": "power",
+   "expect": "answer",
+   "question": "Which fuel generated the most electricity in California in 2025?",
+   "outcome": "answered",
+   "answer": "generation_mix",
+   "sentence": "In 2025, California generated 205.1 TWh of electricity (net, all sectors); the most came from natural gas, 74.3 TWh (36.2%)",
+   "reproduced": true
+  },
+  {
+   "id": "p09",
+   "subject": "power",
+   "expect": "answer",
+   "question": "How much electricity did US nuclear plants generate in 2025?",
+   "outcome": "answered",
+   "answer": "generation_mix",
+   "sentence": "In 2025, the US generated 4,425.0 TWh of electricity (net, all sectors); nuclear 785.3 TWh, 17.7% of it. The largest source was natural gas",
+   "reproduced": true
+  },
+  {
+   "id": "p10",
+   "subject": "power",
+   "expect": "refuse",
+   "question": "What was NextEra Energy's net income in 2025?",
+   "outcome": "refused",
+   "answer": null,
+   "sentence": "The warehouse holds no table that answers this question as it is asked. Not held: no company's accounts or share prices are held.",
+   "reproduced": null
+  }
+ ]
+}
