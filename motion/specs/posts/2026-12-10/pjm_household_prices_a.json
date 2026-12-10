@@ -1,0 +1,76 @@
+{
+ "width": 1080,
+ "height": 1350,
+ "frames": 300,
+ "post": "pjm_household_prices",
+ "option": "a",
+ "type": "slope",
+ "title": "Household electricity prices, PJM states vs the rest of the US",
+ "titleLines": 2,
+ "source": "Source: EIA Form 861M via ERW (eia_retail_electricity_prices, eia_retail_sales_monthly). Residential price, January to September, weighted by sales. PJM states: DC, DE, MD, NJ, OH, PA, VA, WV. Others: 41 states (CO and NM lack months).",
+ "unit": "Cents per kWh",
+ "legend": [
+  {
+   "label": "PJM states and DC",
+   "kind": "line",
+   "tone": "cardinal"
+  },
+  {
+   "label": "Other 41 states",
+   "kind": "line",
+   "tone": "mark"
+  }
+ ],
+ "periods": [
+  "Jan to Sep 2025",
+  "Jan to Sep 2026"
+ ],
+ "yMax": 21,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 5,
+   "label": "5"
+  },
+  {
+   "v": 10,
+   "label": "10"
+  },
+  {
+   "v": 15,
+   "label": "15"
+  },
+  {
+   "v": 20,
+   "label": "20"
+  }
+ ],
+ "series": [
+  {
+   "name": "PJM",
+   "tone": "cardinal",
+   "values": [
+    17.985,
+    19.952
+   ],
+   "first": "18.0¢",
+   "last": "20.0¢",
+   "change": "+10.9%"
+  },
+  {
+   "name": "Other",
+   "tone": "mark",
+   "values": [
+    17.02,
+    17.901
+   ],
+   "first": "17.0¢",
+   "last": "17.9¢",
+   "change": "+5.2%"
+  }
+ ],
+ "id": "pjm_household_prices_a"
+}

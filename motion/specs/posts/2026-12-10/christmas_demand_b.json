@@ -1,0 +1,76 @@
+{
+ "width": 1080,
+ "height": 1350,
+ "frames": 300,
+ "post": "christmas_demand",
+ "option": "b",
+ "type": "calendar",
+ "title": "US electricity demand by day, December 2025",
+ "titleLines": 2,
+ "source": "Source: EIA Form 930 (Hourly Electric Grid Monitor), daily demand of the Lower 48, via ERW (eia930_daily_demand); days in Eastern time. Christmas was December's lowest day in 2019, 2021, 2023 and 2025.",
+ "unit": "Terawatt-hours a day",
+ "legend": [
+  {
+   "label": "10.0|13.8",
+   "kind": "scale",
+   "tone": "ink"
+  },
+  {
+   "label": "Christmas Day",
+   "kind": "box",
+   "tone": "cardinal"
+  }
+ ],
+ "firstWeekday": 1,
+ "weekdays": [
+  "Sun",
+  "Mon",
+  "Tue",
+  "Wed",
+  "Thu",
+  "Fri",
+  "Sat"
+ ],
+ "days": [
+  12.065175,
+  12.37156,
+  12.375014,
+  12.599682,
+  12.526213,
+  11.705675,
+  11.541408,
+  12.250796,
+  12.493742,
+  12.114295,
+  12.160891,
+  12.169151,
+  11.81514,
+  12.522261,
+  13.788675,
+  12.935591,
+  12.024948,
+  11.698633,
+  11.836195,
+  11.657426,
+  11.223548,
+  11.690015,
+  11.263571,
+  10.531704,
+  9.992574,
+  10.577324,
+  10.574573,
+  10.729309,
+  11.851412,
+  12.628074,
+  12.293764
+ ],
+ "lo": 9.992574,
+ "hi": 13.788675,
+ "mark": {
+  "i": 24,
+  "text": "10.0"
+ },
+ "scaleLo": "10.0",
+ "scaleHi": "13.8",
+ "id": "christmas_demand_b"
+}

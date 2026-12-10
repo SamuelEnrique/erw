@@ -1,0 +1,380 @@
+// Energy Research Warehouse (ERW), chain 835 (10 December 2026): the posts of 10 December, six chart types in the frame
+// of src/Post.tsx (header "ERW Research" at 72, 64; the serif title at 126; the rule at H - 196 with the source under
+// it), with Samuel's rules of December: 10 seconds; motion from the first frame; header and title on screen from frame 0;
+// no subtitle; the legend row at the bottom, the unit in grey first, spaced evenly between the x axis and the rule;
+// the chart starts right under the title; very few labels; the source fades in at the end.
+// Every printed figure is a display string written by docs/research/motion/posts/2026-12-10/scripts/build_specs.py
+// from the data files; marks are drawn from the unrounded values, on scales that start at zero.
+// New file: nothing in Post.tsx, Root.tsx or any other existing file changes. Entry: src/posts1210-index.ts.
+import React from "react";
+import "@fontsource/source-serif-4/600.css";
+import "@fontsource/ibm-plex-sans/400.css";
+import "@fontsource/ibm-plex-mono/500.css";
+import { AbsoluteFill, continueRender, delayRender, Easing, interpolate, interpolateColors, useCurrentFrame } from "remotion";
+
+const SERIF = '"Source Serif 4"';
+const SANS = '"IBM Plex Sans"';
+const MONO = '"IBM Plex Mono"';
+const P = { fog: "#F7F3EA", rule: "#E3DED1", captions: "#6B675F", ink: "#2E2D29", cardinal: "#8C1515", mark: "#9A958B", fill: "#E3DED1", pale: "#EFE9DC" };
+const cl = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
+const E = Easing.out(Easing.cubic);
+const EIO = Easing.inOut(Easing.cubic);
+const ramp = (f: number, a: number, b: number, easing = E) => interpolate(f, [a, b], [0, 1], { ...cl, easing });
+const HALO = `0 0 3px ${P.fog}, 0 0 3px ${P.fog}, 0 0 6px ${P.fog}, 0 0 6px ${P.fog}`;
+const L = 72, R = 1008, W = 936;
+// timing at 30 fps, 300 frames: marks move from frame 0 (they start a little before it, so the first frame already shows
+// the chart taking shape); the structure is complete by frame 30; labels by frame 200; the source fades in at 228 to 242.
+const SRC0 = 228;
+
+if (typeof document !== "undefined") {
+  const h = delayRender("posts1210 fonts");
+  Promise.all(['600 64px "Source Serif 4"', '400 24px "IBM Plex Sans"', '500 24px "IBM Plex Mono"'].map((x) => document.fonts.load(x))).then(() => continueRender(h));
+}
+
+export type LegendItem = { label: string; kind: "box" | "dot" | "line" | "dash" | "scale"; tone: "cardinal" | "mark" | "fill" | "ink" };
+export type Base10 = {
+  id: string; type: string; width: number; height: number; frames: number; title: string; titleLines: number; source: string;
+  unit: string; legend: LegendItem[]; post?: string; option?: string;
+  safeTop?: number; safeBottom?: number;                    // Instagram Reels: the layout kept clear of the app's own buttons
+};
+
+// the layout every chart shares: the chart's top right under the title, the x axis, the legend and the rule
+export const layout = (s: Base10) => {
+  const off = s.safeTop ?? 0, H = s.height, ruleY = H - 196 - (s.safeBottom ?? 0);
+  const titleTop = 126 + off, chartTop = titleTop + s.titleLines * 68.2 + 34;
+  const gap = 32, legendH = 30, labelH = 46;                // x-axis labels, then gap, legend, gap, rule
+  const axisY = ruleY - gap - legendH - gap - labelH;
+  const legendY = axisY + labelH + gap;
+  return { off, H, ruleY, titleTop, chartTop, axisY, legendY, legendH };
+};
+
+const tone = (t: LegendItem["tone"]) => (t === "cardinal" ? P.cardinal : t === "mark" ? P.mark : t === "fill" ? P.fill : P.ink);
+const Key: React.FC<{ it: LegendItem }> = ({ it }) => {
+  const c = tone(it.tone);
+  if (it.kind === "scale") {
+    // a shading scale: "low|high", the bar from the palest to the darkest shade the chart uses
+    const [lo, hi] = it.label.split("|");
+    return (
+      <span style={{ display: "flex", alignItems: "center", gap: 10, whiteSpace: "nowrap" }}>
+        <span style={num(21, P.ink)}>{lo}</span>
+        <span style={{ width: 150, height: 20, background: `linear-gradient(90deg, ${P.pale}, #5E5A52)`, display: "inline-block" }} />
+        <span style={num(21, P.ink)}>{hi}</span>
+      </span>
+    );
+  }
+  const sw = it.kind === "box" ? <span style={{ width: 22, height: 22, background: c, display: "inline-block" }} />
+    : it.kind === "dot" ? <span style={{ width: 20, height: 20, borderRadius: 10, background: c, display: "inline-block" }} />
+    : it.kind === "line" ? <span style={{ width: 34, height: 5, background: c, display: "inline-block", borderRadius: 2 }} />
+    : <span style={{ width: 34, height: 0, borderTop: `3px dashed ${c}`, display: "inline-block" }} />;
+  return <span style={{ display: "flex", alignItems: "center", gap: 10, whiteSpace: "nowrap" }}>{sw}{it.label}</span>;
+};
+
+// The frame of Post.tsx with the header and title shown from frame 0, the legend row, and the source at the end.
+export const Shell10: React.FC<{ spec: Base10; children: React.ReactNode }> = ({ spec, children }) => {
+  const f = useCurrentFrame();
+  const g = layout(spec);
+  const src = interpolate(f, [SRC0, SRC0 + 14], [0, 1], { ...cl, easing: E });
+  return (
+    <AbsoluteFill style={{ backgroundColor: P.fog, fontFamily: SANS, color: P.ink }}>
+      <div style={{ position: "absolute", left: L, top: 64 + g.off, display: "flex", alignItems: "baseline", gap: 10, lineHeight: 1 }}>
+        <span style={{ fontFamily: SERIF, fontWeight: 600, fontSize: 34, color: P.cardinal }}>ERW</span>
+        {/* lifted 2.5 px: the lowercase pulls the word's visual center below the capitals of ERW (as in Post.tsx) */}
+        <span style={{ fontFamily: SANS, fontWeight: 400, fontSize: 32.5, color: P.ink, position: "relative", top: -2.5 }}>Research</span>
+      </div>
+      <div data-check="title" style={{ position: "absolute", left: L, right: L, top: g.titleTop, fontFamily: SERIF, fontWeight: 600, fontSize: 62, lineHeight: 1.1 }}>{spec.title}</div>
+      {children}
+      <div data-check="legend" style={{ position: "absolute", left: L, right: L, top: g.legendY, height: g.legendH, display: "flex", alignItems: "center", gap: 34, fontSize: 23, color: P.ink }}>
+        <span style={{ color: P.captions, whiteSpace: "nowrap" }}>{spec.unit}</span>
+        {spec.legend.map((it) => <Key key={it.label} it={it} />)}
+      </div>
+      <div style={{ position: "absolute", left: L, right: L, top: g.ruleY, height: 2, background: P.rule, opacity: src }} />
+      <div data-check="source" style={{ position: "absolute", left: L, right: L, top: g.ruleY + 30, fontSize: 21, lineHeight: 1.42, color: P.captions, opacity: src, transform: `translateY(${(1 - src) * 12}px)` }}>{spec.source}</div>
+    </AbsoluteFill>
+  );
+};
+
+const Txt: React.FC<{ x: number; y: number; anchor?: "left" | "right" | "center"; v?: "top" | "middle" | "bottom"; style?: React.CSSProperties; children: React.ReactNode; o?: number }> = ({ x, y, anchor = "left", v = "top", style, children, o = 1 }) => {
+  const tx = anchor === "left" ? "0" : anchor === "right" ? "-100%" : "-50%";
+  const ty = v === "top" ? "0" : v === "bottom" ? "-100%" : "-50%";
+  return <div style={{ position: "absolute", left: x, top: y, transform: `translate(${tx}, ${ty})`, whiteSpace: "nowrap", opacity: o, ...style }}>{children}</div>;
+};
+const num = (size: number, color: string = P.ink): React.CSSProperties => ({ fontFamily: MONO, fontWeight: 500, fontSize: size, color, fontVariantNumeric: "tabular-nums" });
+type Tick = { v: number; label: string };
+
+const YAxis: React.FC<{ ticks: Tick[]; Y: (v: number) => number; x0: number; x1: number; o: number }> = ({ ticks, Y, x0, x1, o }) => (
+  <>
+    <svg style={{ position: "absolute", left: 0, top: 0, overflow: "visible" }} width={1080} height={10}>
+      {ticks.map((t) => <line key={t.v} x1={x0} x2={x1} y1={Y(t.v)} y2={Y(t.v)} stroke={t.v === 0 ? P.ink : P.rule} strokeWidth={2} opacity={o} />)}
+    </svg>
+    {ticks.map((t) => <Txt key={t.v} x={x0 - 14} y={Y(t.v)} anchor="right" v="middle" o={o} style={num(19, P.captions)}>{t.label}</Txt>)}
+  </>
+);
+
+// ---- 1. slope: two series across a few periods, from zero; first and last values labelled ---------------------------------
+type SlopeSpec = Base10 & {
+  periods: string[]; yMax: number; yTicks: Tick[];
+  series: { name: string; tone: "cardinal" | "mark"; values: number[]; first: string; last: string; change: string }[];
+};
+export const Slope: React.FC<{ spec: SlopeSpec }> = ({ spec }) => {
+  const f = useCurrentFrame();
+  const g = layout(spec);
+  const x0 = L + 70, x1 = R - 210, n = spec.periods.length;
+  const X = (i: number) => x0 + 40 + (i / (n - 1)) * (x1 - x0 - 80);
+  const top = g.chartTop + 16;
+  const Y = (v: number) => g.axisY - (v / spec.yMax) * (g.axisY - top);
+  const prog = ramp(f, -8, 34, EIO);                         // the lines draw left to right in the first second
+  const head = X(0) + (X(n - 1) - X(0)) * prog;
+  const [a, b] = spec.series;
+  const lastGap = Math.abs(Y(a.values[n - 1]) - Y(b.values[n - 1]));
+  return (
+    <Shell10 spec={spec}>
+      <YAxis ticks={spec.yTicks} Y={Y} x0={x0} x1={x1 + 190} o={1} />
+      <svg style={{ position: "absolute", left: 0, top: 0 }} width={1080} height={spec.height}>
+        <defs><clipPath id={`c-${spec.id}`}><rect x={0} y={0} width={head + 12} height={spec.height} /></clipPath></defs>
+        {[b, a].map((s) => {
+          const c = tone(s.tone);
+          const d = s.values.map((v, i) => `${i ? "L" : "M"}${X(i)},${Y(v)}`).join(" ");
+          return (
+            <g key={s.name} clipPath={`url(#c-${spec.id})`}>
+              <path d={d} fill="none" stroke={c} strokeWidth={s.tone === "cardinal" ? 7 : 5} strokeLinejoin="round" strokeLinecap="round" />
+              {s.values.map((v, i) => <circle key={i} cx={X(i)} cy={Y(v)} r={s.tone === "cardinal" ? 10 : 8} fill={c} stroke={P.fog} strokeWidth={3} />)}
+            </g>
+          );
+        })}
+      </svg>
+      {spec.periods.map((p, i) => <Txt key={p} x={X(i)} y={g.axisY + 12} anchor="center" style={{ fontSize: 26 }}>{p}</Txt>)}
+      {/* first values: the upper series above its dot, the lower one below */}
+      <Txt x={X(0) - 18} y={Y(a.values[0]) - 16} anchor="left" v="bottom" o={ramp(f, 30, 44)} style={{ ...num(28, P.cardinal), textShadow: HALO }}>{a.first}</Txt>
+      <Txt x={X(0) - 18} y={Y(b.values[0]) + 16} anchor="left" v="top" o={ramp(f, 30, 44)} style={{ ...num(28, P.ink), textShadow: HALO }}>{b.first}</Txt>
+      {/* last values and the change, to the right of the last dots */}
+      {[a, b].map((s, k) => {
+        const yy = Y(s.values[n - 1]) + (lastGap < 70 ? (k === 0 ? -24 : 24) : 0);
+        const c = s.tone === "cardinal" ? P.cardinal : P.ink;
+        return (
+          <Txt key={s.name} x={X(n - 1) + 24} y={yy} anchor="left" v="middle" o={ramp(f, 60 + k * 24, 76 + k * 24)} style={{ display: "flex", alignItems: "baseline", gap: 12 }}>
+            <span style={num(34, c)}>{s.last}</span>
+            <span style={num(24, s.tone === "cardinal" ? P.cardinal : P.captions)}>{s.change}</span>
+          </Txt>
+        );
+      })}
+    </Shell10>
+  );
+};
+
+// ---- 2. strip: one dot a state on a change axis, two rows, the combined figure as a bar mark ---------------------------
+type StripSpec = Base10 & {
+  xMin: number; xMax: number; xTicks: Tick[];
+  rows: { name: string; tone: "cardinal" | "mark"; combined: number; combinedText: string; dots: { id: string; value: number; label?: string }[] }[];
+};
+function swarm(vals: number[], X: (v: number) => number, r: number): number[] {
+  // deterministic beeswarm: each dot at the smallest vertical offset (0, +1, -1, +2, ...) where it touches no placed dot
+  const order = vals.map((v, i) => [v, i] as [number, number]).sort((p, q) => p[0] - q[0]);
+  const placed: { x: number; y: number }[] = [];
+  const out = new Array(vals.length).fill(0);
+  for (const [v, i] of order) {
+    const x = X(v);
+    for (let k = 0; k < 40; k++) {
+      const lvl = k === 0 ? 0 : (k % 2 ? 1 : -1) * Math.ceil(k / 2);
+      const y = lvl * (2 * r + 2);
+      if (placed.every((p) => (p.x - x) ** 2 + (p.y - y) ** 2 >= (2 * r + 1.5) ** 2)) { placed.push({ x, y }); out[i] = y; break; }
+    }
+  }
+  return out;
+}
+export const Strip: React.FC<{ spec: StripSpec }> = ({ spec }) => {
+  const f = useCurrentFrame();
+  const g = layout(spec);
+  const x0 = L + 230, x1 = R - 30;
+  const X = (v: number) => x0 + ((v - spec.xMin) / (spec.xMax - spec.xMin)) * (x1 - x0);
+  const n = spec.rows.length, band = (g.axisY - g.chartTop) / n;
+  const r = 11;
+  return (
+    <Shell10 spec={spec}>
+      <svg style={{ position: "absolute", left: 0, top: 0 }} width={1080} height={spec.height}>
+        {spec.xTicks.map((t) => <line key={t.v} x1={X(t.v)} x2={X(t.v)} y1={g.chartTop} y2={g.axisY} stroke={t.v === 0 ? P.ink : P.rule} strokeWidth={2} />)}
+        <line x1={x0} x2={x1} y1={g.axisY} y2={g.axisY} stroke={P.ink} strokeWidth={2} />
+      </svg>
+      {spec.xTicks.map((t) => <Txt key={t.v} x={X(t.v)} y={g.axisY + 12} anchor="center" style={num(22, P.ink)}>{t.label}</Txt>)}
+      {spec.rows.map((row, k) => {
+        const cy = g.chartTop + band * (k + 0.5);
+        const c = tone(row.tone);
+        const offs = swarm(row.dots.map((d) => d.value), X, r);
+        const bar = ramp(f, 34 + k * 14, 70 + k * 14);
+        return (
+          <React.Fragment key={row.name}>
+            <Txt x={L} y={cy} anchor="left" v="middle" style={{ fontFamily: row.tone === "cardinal" ? SERIF : SANS, fontWeight: row.tone === "cardinal" ? 600 : 400, fontSize: 30, color: row.tone === "cardinal" ? P.cardinal : P.ink, lineHeight: 1.1, whiteSpace: "normal", width: 200 }}>{row.name}</Txt>
+            {row.dots.map((d, i) => {
+              // dots arrive from zero to their place in the first second
+              const t = ramp(f, -6 + (i % 12) * 1.5, 22 + (i % 12) * 1.5);
+              const x = X(0) + (X(d.value) - X(0)) * t;
+              return <div key={d.id} style={{ position: "absolute", left: x - r, top: cy + offs[i] * t - r, width: 2 * r, height: 2 * r, borderRadius: r, background: c, opacity: 0.55 + 0.45 * t * (row.tone === "cardinal" ? 1 : 0.6), border: `2px solid ${P.fog}` }} />;
+            })}
+            {/* the combined figure: a tall bar mark across the row, then its number */}
+            <div style={{ position: "absolute", left: X(row.combined) - 3, top: cy - (band * 0.36) * bar, width: 6, height: band * 0.72 * bar, background: row.tone === "cardinal" ? P.cardinal : P.ink, borderRadius: 2 }} />
+            <Txt x={X(row.combined)} y={cy - band * 0.36 - 8} anchor="center" v="bottom" o={ramp(f, 62 + k * 14, 78 + k * 14)} style={{ ...num(32, row.tone === "cardinal" ? P.cardinal : P.ink), textShadow: HALO }}>{row.combinedText}</Txt>
+            {row.dots.filter((d) => d.label).map((d) => {
+              const i = row.dots.indexOf(d);
+              return <Txt key={`l${d.id}`} x={X(d.value)} y={cy + offs[i] + r + 8} anchor="center" o={ramp(f, 110, 126)} style={{ fontSize: 20, color: P.captions, textShadow: HALO }}>{d.label}</Txt>;
+            })}
+          </React.Fragment>
+        );
+      })}
+    </Shell10>
+  );
+};
+
+// ---- 3. columns by year, from zero; a few values labelled; the last one cardinal --------------------------------------------
+type Col10Spec = Base10 & { rows: { label: string; value: number; display?: string; showLabel?: boolean }[]; yMax: number; highlight: number; zeroText?: string };
+export const Columns10: React.FC<{ spec: Col10Spec }> = ({ spec }) => {
+  const f = useCurrentFrame();
+  const g = layout(spec);
+  const top = g.chartTop + 50, span = g.axisY - top;
+  const n = spec.rows.length, slot = W / n, cw = slot * 0.66;
+  return (
+    <Shell10 spec={spec}>
+      <div style={{ position: "absolute", left: L, top: g.axisY, width: W, height: 2, background: P.ink }} />
+      {spec.rows.map((r, i) => {
+        const st = -10 + i * 2.2, gr = ramp(f, st, st + 26);   // all columns rise within the first second, left to right
+        const hl = i === spec.highlight;
+        const h = (r.value / spec.yMax) * span * gr, cx = L + slot * (i + 0.5);
+        const hFull = (r.value / spec.yMax) * span;
+        return (
+          <React.Fragment key={r.label}>
+            <div style={{ position: "absolute", left: cx - cw / 2, top: g.axisY - h, width: cw, height: h, background: hl ? P.cardinal : P.mark }} />
+            {r.showLabel && r.display && (
+              <Txt x={cx} y={g.axisY - hFull - 10} anchor="center" v="bottom" o={ramp(f, 40 + i * 4, 56 + i * 4)} style={{ ...num(r.value === 0 ? 40 : 27, hl ? P.cardinal : P.ink), textShadow: HALO }}>{r.display}</Txt>
+            )}
+            {(i % 2 === 0 || hl) && <Txt x={cx} y={g.axisY + 12} anchor="center" style={{ fontSize: 23, color: hl ? P.cardinal : P.ink }}>{r.label}</Txt>}
+          </React.Fragment>
+        );
+      })}
+      {spec.zeroText && (() => {
+        const cx = L + slot * (spec.highlight + 0.5);
+        return <Txt x={cx + cw / 2} y={g.axisY - 116} anchor="right" v="bottom" o={ramp(f, 120, 136)} style={{ fontSize: 24, color: P.cardinal, textAlign: "right", lineHeight: 1.2, textShadow: HALO }}>{spec.zeroText}</Txt>;
+      })()}
+    </Shell10>
+  );
+};
+
+// ---- 4. area by year, from zero: the grey area falls, the last segment and point cardinal --------------------------------
+type Area10Spec = Base10 & { points: { year: number; value: number; display?: string; showLabel?: boolean; below?: boolean }[]; yMax: number; yTicks: Tick[]; xTicks: number[]; lastText?: string };
+export const Area10: React.FC<{ spec: Area10Spec }> = ({ spec }) => {
+  const f = useCurrentFrame();
+  const g = layout(spec);
+  const x0 = L + 64, x1 = R - 36;
+  const top = g.chartTop + 40;
+  const ys = spec.points.map((p) => p.year), y0 = Math.min(...ys), y1 = Math.max(...ys);
+  const X = (yr: number) => x0 + ((yr - y0) / (y1 - y0)) * (x1 - x0);
+  const Y = (v: number) => g.axisY - (v / spec.yMax) * (g.axisY - top);
+  const prog = ramp(f, -8, 36, EIO);
+  const head = x0 + (x1 - x0) * prog;
+  const pts = spec.points;
+  const d = pts.map((p, i) => `${i ? "L" : "M"}${X(p.year)},${Y(p.value)}`).join(" ");
+  const n = pts.length;
+  const lastSeg = `M${X(pts[n - 2].year)},${Y(pts[n - 2].value)} L${X(pts[n - 1].year)},${Y(pts[n - 1].value)}`;
+  const last = pts[n - 1];
+  return (
+    <Shell10 spec={spec}>
+      <YAxis ticks={spec.yTicks} Y={Y} x0={x0} x1={x1} o={1} />
+      <svg style={{ position: "absolute", left: 0, top: 0 }} width={1080} height={spec.height}>
+        <defs><clipPath id={`a-${spec.id}`}><rect x={0} y={0} width={head + 14} height={spec.height} /></clipPath></defs>
+        <g clipPath={`url(#a-${spec.id})`}>
+          <path d={`${d} L${X(y1)},${Y(0)} L${X(y0)},${Y(0)} Z`} fill={P.fill} />
+          <path d={d} fill="none" stroke={P.mark} strokeWidth={5} strokeLinejoin="round" strokeLinecap="round" />
+          <path d={lastSeg} fill="none" stroke={P.cardinal} strokeWidth={7} strokeLinecap="round" />
+          {pts.map((p) => <circle key={p.year} cx={X(p.year)} cy={Y(p.value)} r={p === last ? 12 : 6} fill={p === last ? P.cardinal : P.mark} stroke={P.fog} strokeWidth={p === last ? 4 : 2} />)}
+        </g>
+      </svg>
+      {spec.xTicks.map((yr) => <Txt key={yr} x={X(yr)} y={g.axisY + 12} anchor="center" style={{ fontSize: 24, color: yr === last.year ? P.cardinal : P.ink }}>{String(yr)}</Txt>)}
+      {pts.filter((p) => p.showLabel && p.display && p !== last).map((p) => (
+        <Txt key={p.year} x={X(p.year)} y={Y(p.value) + (p.below ? 18 : -18)} anchor="center" v={p.below ? "top" : "bottom"} o={Math.max(interpolate(head - X(p.year), [0, 20], [0, 1], cl) * ramp(f, 30, 44), 0)} style={{ ...num(27), textShadow: HALO }}>{p.display}</Txt>
+      ))}
+      {last.display && <Txt x={X(last.year) + 16} y={Y(last.value) - 30} anchor="left" v="bottom" o={ramp(f, 46, 60)} style={{ ...num(40, P.cardinal), textShadow: HALO }}>{last.display}</Txt>}
+      {spec.lastText && <Txt x={X(last.year) + 10} y={Y(last.value) - 76} anchor="right" v="bottom" o={ramp(f, 120, 136)} style={{ fontSize: 24, color: P.cardinal, textAlign: "right", lineHeight: 1.2, textShadow: HALO }}>{spec.lastText}</Txt>}
+    </Shell10>
+  );
+};
+
+// ---- 5. one month by day: a line from zero, a dashed reference level, one day marked ---------------------------------------
+type DaySpec = Base10 & { days: number[]; yMax: number; yTicks: Tick[]; xTicks: { i: number; label: string }[]; ref: { value: number; text: string; at?: number }; mark: { i: number; text: string; sub: string } };
+export const DayLine: React.FC<{ spec: DaySpec }> = ({ spec }) => {
+  const f = useCurrentFrame();
+  const g = layout(spec);
+  const x0 = L + 64, x1 = R - 24, n = spec.days.length;
+  const top = g.chartTop + 30;
+  const X = (i: number) => x0 + (i / (n - 1)) * (x1 - x0);
+  const Y = (v: number) => g.axisY - (v / spec.yMax) * (g.axisY - top);
+  const prog = ramp(f, -8, 38, EIO);
+  const head = x0 + (x1 - x0) * prog;
+  const d = spec.days.map((v, i) => `${i ? "L" : "M"}${X(i).toFixed(2)},${Y(v).toFixed(2)}`).join(" ");
+  const m = spec.mark;
+  const refO = ramp(f, 40, 56);
+  return (
+    <Shell10 spec={spec}>
+      <YAxis ticks={spec.yTicks} Y={Y} x0={x0} x1={x1} o={1} />
+      <svg style={{ position: "absolute", left: 0, top: 0 }} width={1080} height={spec.height}>
+        <defs><clipPath id={`d-${spec.id}`}><rect x={0} y={0} width={head + 10} height={spec.height} /></clipPath></defs>
+        <line x1={x0} x2={x1} y1={Y(spec.ref.value)} y2={Y(spec.ref.value)} stroke={P.ink} strokeWidth={3} strokeDasharray="12 9" opacity={refO} />
+        <path d={d} fill="none" stroke={P.mark} strokeWidth={5} strokeLinejoin="round" clipPath={`url(#d-${spec.id})`} />
+        <circle cx={X(m.i)} cy={Y(spec.days[m.i])} r={13} fill={P.cardinal} stroke={P.fog} strokeWidth={4} opacity={head >= X(m.i) ? 1 : 0} />
+      </svg>
+      <Txt x={X(spec.ref.at ?? 0)} y={Y(spec.ref.value) - 12} anchor="center" v="bottom" o={refO} style={{ ...num(24, P.ink), textShadow: HALO }}>{spec.ref.text}</Txt>
+      <Txt x={X(m.i)} y={Y(spec.days[m.i]) + 24} anchor="center" v="top" o={ramp(f, 54, 70)} style={{ textAlign: "center", lineHeight: 1.15, textShadow: HALO }}>
+        <div style={num(36, P.cardinal)}>{m.text}</div>
+        <div style={{ fontSize: 24, color: P.cardinal, marginTop: 4 }}>{m.sub}</div>
+      </Txt>
+      {spec.xTicks.map((t) => <Txt key={t.i} x={X(t.i)} y={g.axisY + 12} anchor="center" style={{ fontSize: 24, color: t.i === m.i ? P.cardinal : P.ink }}>{t.label}</Txt>)}
+    </Shell10>
+  );
+};
+
+// ---- 6. a month as a calendar: one square a day, shaded by value, one day cardinal -----------------------------------------
+type CalSpec = Base10 & { firstWeekday: number; days: number[]; lo: number; hi: number; mark: { i: number; text: string }; weekdays: string[]; scaleLo: string; scaleHi: string };
+export const Calendar: React.FC<{ spec: CalSpec }> = ({ spec }) => {
+  const f = useCurrentFrame();
+  const g = layout(spec);
+  const rows = Math.ceil((spec.firstWeekday + spec.days.length) / 7);
+  const headH = 40, availH = g.axisY + 46 - g.chartTop - headH, gapPx = 10;
+  // cells as wide as the frame allows and as tall as the space down to the x-axis line allows (at most 1.3 times their width)
+  const cw = (W - 6 * gapPx) / 7, ch = Math.min(1.3 * cw, (availH - (rows - 1) * gapPx) / rows);
+  const gridW = 7 * cw + 6 * gapPx, gridH = rows * ch + (rows - 1) * gapPx, gx = L, gy = g.axisY + 46 - gridH;
+  const hy = gy - headH + 4;
+  const shade = (v: number) => interpolateColors(Math.max(0, Math.min(1, (v - spec.lo) / (spec.hi - spec.lo))), [0, 1], [P.pale, "#5E5A52"]);
+  const m = spec.mark;
+  const markOn = ramp(f, 36, 50);
+  return (
+    <Shell10 spec={spec}>
+      {spec.weekdays.map((w, k) => <Txt key={k} x={gx + k * (cw + gapPx) + cw / 2} y={hy} anchor="center" style={{ fontSize: 22, color: P.captions }}>{w}</Txt>)}
+      {spec.days.map((v, i) => {
+        const p = spec.firstWeekday + i, c = p % 7, r = Math.floor(p / 7);
+        const t = ramp(f, -8 + i * 1.1, 10 + i * 1.1);       // the days fill in order within the first second
+        const isM = i === m.i;
+        const bg = isM ? interpolateColors(markOn, [0, 1], [shade(v), P.cardinal]) : shade(v);
+        const light = (v - spec.lo) / (spec.hi - spec.lo) < 0.55;
+        return (
+          <div key={i} style={{ position: "absolute", left: gx + c * (cw + gapPx), top: gy + r * (ch + gapPx), width: cw, height: ch, background: bg, opacity: t, transform: `scale(${0.9 + 0.1 * t})` }}>
+            <div style={{ position: "absolute", left: 10, top: 7, fontSize: 21, color: isM && markOn > 0.5 ? P.fog : light ? P.ink : P.fog }}>{i + 1}</div>
+          </div>
+        );
+      })}
+      {(() => {
+        const p = spec.firstWeekday + m.i, c = p % 7, r = Math.floor(p / 7);
+        const cx = gx + c * (cw + gapPx) + cw / 2, cy = gy + r * (ch + gapPx) + ch / 2;
+        return <Txt x={cx} y={cy + 12} anchor="center" v="middle" o={ramp(f, 50, 64)} style={{ ...num(Math.min(32, ch * 0.3), P.fog) }}>{m.text}</Txt>;
+      })()}
+    </Shell10>
+  );
+};
+
+export const POSTS1210_TYPES = ["slope", "strip", "columns10", "area10", "dayline", "calendar"];
+export const Posts1210: React.FC<{ spec: any }> = ({ spec }) => {
+  switch (spec.type) {
+    case "slope": return <Slope spec={spec} />;
+    case "strip": return <Strip spec={spec} />;
+    case "columns10": return <Columns10 spec={spec} />;
+    case "area10": return <Area10 spec={spec} />;
+    case "dayline": return <DayLine spec={spec} />;
+    case "calendar": return <Calendar spec={spec} />;
+    default: throw new Error(`unknown type ${spec.type}`);
+  }
+};

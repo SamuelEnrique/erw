@@ -1,0 +1,266 @@
+{
+ "width": 1080,
+ "height": 1350,
+ "frames": 300,
+ "post": "pjm_household_prices",
+ "option": "b",
+ "type": "strip",
+ "title": "Household electricity prices, PJM states vs the rest of the US",
+ "titleLines": 2,
+ "source": "Source: EIA Form 861M via ERW (eia_retail_electricity_prices, eia_retail_sales_monthly). Residential price, January to September, weighted by sales. PJM states: DC, DE, MD, NJ, OH, PA, VA, WV. Others: 41 states (CO and NM lack months).",
+ "unit": "Change, 2026 vs 2025",
+ "legend": [
+  {
+   "label": "PJM state",
+   "kind": "dot",
+   "tone": "cardinal"
+  },
+  {
+   "label": "Other state",
+   "kind": "dot",
+   "tone": "mark"
+  },
+  {
+   "label": "All combined",
+   "kind": "line",
+   "tone": "ink"
+  }
+ ],
+ "xMin": -12,
+ "xMax": 20,
+ "xTicks": [
+  {
+   "v": -10,
+   "label": "-10%"
+  },
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 10,
+   "label": "+10%"
+  },
+  {
+   "v": 20,
+   "label": "+20%"
+  }
+ ],
+ "rows": [
+  {
+   "name": "PJM states",
+   "tone": "cardinal",
+   "combined": 10.9,
+   "combinedText": "+10.9%",
+   "dots": [
+    {
+     "id": "DC",
+     "value": 16.4,
+     "label": "DC"
+    },
+    {
+     "id": "DE",
+     "value": 6.8
+    },
+    {
+     "id": "MD",
+     "value": 11.5
+    },
+    {
+     "id": "NJ",
+     "value": 7.7
+    },
+    {
+     "id": "OH",
+     "value": 12.7
+    },
+    {
+     "id": "PA",
+     "value": 11.8
+    },
+    {
+     "id": "VA",
+     "value": 12.5
+    },
+    {
+     "id": "WV",
+     "value": 1.4,
+     "label": "WV"
+    }
+   ]
+  },
+  {
+   "name": "Other states",
+   "tone": "mark",
+   "combined": 5.2,
+   "combinedText": "+5.2%",
+   "dots": [
+    {
+     "id": "AK",
+     "value": 4.6
+    },
+    {
+     "id": "AL",
+     "value": 3.0
+    },
+    {
+     "id": "AR",
+     "value": 7.7
+    },
+    {
+     "id": "AZ",
+     "value": 0.7
+    },
+    {
+     "id": "CA",
+     "value": 3.6
+    },
+    {
+     "id": "CT",
+     "value": -9.2
+    },
+    {
+     "id": "FL",
+     "value": 0.8
+    },
+    {
+     "id": "GA",
+     "value": 4.5
+    },
+    {
+     "id": "HI",
+     "value": 15.6
+    },
+    {
+     "id": "IA",
+     "value": 5.7
+    },
+    {
+     "id": "ID",
+     "value": 12.0
+    },
+    {
+     "id": "IL",
+     "value": 9.2
+    },
+    {
+     "id": "IN",
+     "value": 7.8
+    },
+    {
+     "id": "KS",
+     "value": 6.8
+    },
+    {
+     "id": "KY",
+     "value": 8.0
+    },
+    {
+     "id": "LA",
+     "value": 6.1
+    },
+    {
+     "id": "MA",
+     "value": 0.2
+    },
+    {
+     "id": "ME",
+     "value": 10.3
+    },
+    {
+     "id": "MI",
+     "value": 9.1
+    },
+    {
+     "id": "MN",
+     "value": 4.0
+    },
+    {
+     "id": "MO",
+     "value": 6.9
+    },
+    {
+     "id": "MS",
+     "value": 7.9
+    },
+    {
+     "id": "MT",
+     "value": 10.4
+    },
+    {
+     "id": "NC",
+     "value": 7.7
+    },
+    {
+     "id": "ND",
+     "value": 6.6
+    },
+    {
+     "id": "NE",
+     "value": 7.8
+    },
+    {
+     "id": "NH",
+     "value": 14.1
+    },
+    {
+     "id": "NV",
+     "value": 1.7
+    },
+    {
+     "id": "NY",
+     "value": 11.3
+    },
+    {
+     "id": "OK",
+     "value": 6.4
+    },
+    {
+     "id": "OR",
+     "value": 0.4
+    },
+    {
+     "id": "RI",
+     "value": 0.4
+    },
+    {
+     "id": "SC",
+     "value": 6.3
+    },
+    {
+     "id": "SD",
+     "value": 10.6
+    },
+    {
+     "id": "TN",
+     "value": 3.7
+    },
+    {
+     "id": "TX",
+     "value": 5.0
+    },
+    {
+     "id": "UT",
+     "value": 1.9
+    },
+    {
+     "id": "VT",
+     "value": 7.1
+    },
+    {
+     "id": "WA",
+     "value": 11.4
+    },
+    {
+     "id": "WI",
+     "value": 5.6
+    },
+    {
+     "id": "WY",
+     "value": 6.5
+    }
+   ]
+  }
+ ],
+ "id": "pjm_household_prices_b"
+}

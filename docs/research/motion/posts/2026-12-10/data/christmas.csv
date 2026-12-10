@@ -1,0 +1,12 @@
+# Lower 48 electricity demand by day (MWh, EIA's day in Eastern time): Christmas Day against the mean of the weekdays of 1 to 20 December
+# ERW table: eia930_daily_demand (entity eia930:US48)
+# Original source: U.S. Energy Information Administration, Hourly Electric Grid Monitor (form EIA-930), daily region data
+# computed 2026-12-10T08:37:48Z by docs/research/motion/posts/2026-12-10/scripts/build_data.py
+year,christmas_mwh,weekday_1_20_mean_mwh,weekdays,pct_vs_weekdays,rank_in_december_low_to_high,december_min_day,december_min_mwh
+2019,9385768.0,11232347,15,-16.4,1,2019-12-25,9385768.0
+2020,10802898.0,11125266,14,-2.9,17,2020-12-12,9834897.0
+2021,9238457.0,10823803,14,-14.6,1,2021-12-25,9238457.0
+2022,12760795.0,11305332,14,12.9,29,2022-12-31,9785659.0
+2023,9609666.0,11314753,14,-15.1,1,2023-12-25,9609666.0
+2024,10406140.0,11753520,15,-11.5,3,2024-12-29,9910628.0
+2025,9992574.0,12360704,15,-19.2,1,2025-12-25,9992574.0

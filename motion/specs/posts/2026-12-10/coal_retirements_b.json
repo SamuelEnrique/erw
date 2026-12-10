@@ -1,0 +1,143 @@
+{
+ "width": 1080,
+ "height": 1350,
+ "frames": 300,
+ "post": "coal_retirements",
+ "option": "b",
+ "type": "area10",
+ "title": "Coal power capacity retired in the US, by year, 2012-2026",
+ "titleLines": 2,
+ "source": "Source: EIA-860M, retired generators, via ERW (eia860m_retired_generators_all, vintage August 2026, for 2012 to 2024; eia860m_retired_generators, vintage October 2026, for 2025 and 2026). Nameplate capacity. 2026 is January to October.",
+ "unit": "Gigawatts",
+ "legend": [
+  {
+   "label": "Retired that year",
+   "kind": "box",
+   "tone": "fill"
+  },
+  {
+   "label": "2026, January to October",
+   "kind": "dot",
+   "tone": "cardinal"
+  }
+ ],
+ "yMax": 17,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 5,
+   "label": "5"
+  },
+  {
+   "v": 10,
+   "label": "10"
+  },
+  {
+   "v": 15,
+   "label": "15"
+  }
+ ],
+ "xTicks": [
+  2012,
+  2016,
+  2020,
+  2024,
+  2026
+ ],
+ "points": [
+  {
+   "year": 2012,
+   "value": 11.444700000000001,
+   "display": "11.4",
+   "showLabel": false
+  },
+  {
+   "year": 2013,
+   "value": 6.7135,
+   "display": "6.7",
+   "showLabel": false
+  },
+  {
+   "year": 2014,
+   "value": 4.849399999999999,
+   "display": "4.8",
+   "showLabel": false
+  },
+  {
+   "year": 2015,
+   "value": 16.6764,
+   "display": "16.7",
+   "showLabel": true
+  },
+  {
+   "year": 2016,
+   "value": 8.6957,
+   "display": "8.7",
+   "showLabel": false
+  },
+  {
+   "year": 2017,
+   "value": 6.9478,
+   "display": "6.9",
+   "showLabel": false
+  },
+  {
+   "year": 2018,
+   "value": 14.611799999999999,
+   "display": "14.6",
+   "showLabel": false
+  },
+  {
+   "year": 2019,
+   "value": 14.4556,
+   "display": "14.5",
+   "showLabel": false
+  },
+  {
+   "year": 2020,
+   "value": 12.1305,
+   "display": "12.1",
+   "showLabel": false
+  },
+  {
+   "year": 2021,
+   "value": 6.398,
+   "display": "6.4",
+   "showLabel": false
+  },
+  {
+   "year": 2022,
+   "value": 15.124600000000001,
+   "display": "15.1",
+   "showLabel": true
+  },
+  {
+   "year": 2023,
+   "value": 9.5229,
+   "display": "9.5",
+   "showLabel": false
+  },
+  {
+   "year": 2024,
+   "value": 4.46,
+   "display": "4.5",
+   "showLabel": false
+  },
+  {
+   "year": 2025,
+   "value": 2.626,
+   "display": "2.6",
+   "showLabel": true
+  },
+  {
+   "year": 2026,
+   "value": 0.0,
+   "display": "0",
+   "showLabel": true
+  }
+ ],
+ "id": "coal_retirements_b"
+}

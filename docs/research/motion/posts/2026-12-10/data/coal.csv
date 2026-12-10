@@ -1,0 +1,20 @@
+# US coal generating capacity retired, by year of retirement (nameplate MW); 2026 is January to October
+# ERW tables: eia860m_retired_generators_all (EIA-860M vintage 2026-08) for 2012 to 2024; eia860m_retired_generators (vintage 2026-10) for 2025 and 2026
+# Original source: U.S. Energy Information Administration, Preliminary Monthly Electric Generator Inventory (EIA-860M), Retired sheet
+# computed 2026-12-10T08:37:48Z by docs/research/motion/posts/2026-12-10/scripts/build_data.py
+year,coal_retired_mw,generators,table,through
+2012,11444.7,90,eia860m_retired_generators_all,2012-12
+2013,6713.5,60,eia860m_retired_generators_all,2013-12
+2014,4849.4,55,eia860m_retired_generators_all,2014-12
+2015,16676.4,115,eia860m_retired_generators_all,2015-12
+2016,8695.7,63,eia860m_retired_generators_all,2016-12
+2017,6947.8,30,eia860m_retired_generators_all,2017-12
+2018,14611.8,38,eia860m_retired_generators_all,2018-12
+2019,14455.6,61,eia860m_retired_generators_all,2019-12
+2020,12130.5,40,eia860m_retired_generators_all,2020-12
+2021,6398.0,24,eia860m_retired_generators_all,2021-12
+2022,15124.6,41,eia860m_retired_generators_all,2022-12
+2023,9522.9,25,eia860m_retired_generators_all,2023-12
+2024,4460.0,12,eia860m_retired_generators_all,2024-12
+2025,2626.0,8,eia860m_retired_generators,2025-12
+2026,0.0,0,eia860m_retired_generators,2026-10

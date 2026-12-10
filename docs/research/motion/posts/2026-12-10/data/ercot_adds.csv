@@ -1,0 +1,38 @@
+# ERCOT: nameplate capacity (MW) of generators in service, by the month they entered service, December to October
+# ERW table: eia860m_operating_generators (balancing_authority ERCO), EIA-860M vintage 2026-10
+# Original source: U.S. Energy Information Administration, Preliminary Monthly Electric Generator Inventory (EIA-860M)
+# Generators retired since they entered service are not in the operating list, so earlier windows can be slightly low
+# computed 2026-12-10T08:36:58Z by docs/research/motion/posts/2026-12-10/scripts/build_data.py
+window,start,end,technology_group,nameplate_mw,generators
+Dec 2019 to Oct 2020,2019-12,2020-10,natural_gas,235.7,91
+Dec 2019 to Oct 2020,2019-12,2020-10,petroleum,5.2,4
+Dec 2019 to Oct 2020,2019-12,2020-10,solar,1821.8,14
+Dec 2019 to Oct 2020,2019-12,2020-10,storage,71.6,8
+Dec 2019 to Oct 2020,2019-12,2020-10,wind,1573.1,8
+Dec 2020 to Oct 2021,2020-12,2021-10,natural_gas,1157.9,188
+Dec 2020 to Oct 2021,2020-12,2021-10,petroleum,1.3,1
+Dec 2020 to Oct 2021,2020-12,2021-10,solar,3786.3,30
+Dec 2020 to Oct 2021,2020-12,2021-10,storage,622.3,19
+Dec 2020 to Oct 2021,2020-12,2021-10,wind,4304.7,16
+Dec 2021 to Oct 2022,2021-12,2022-10,natural_gas,704.4,63
+Dec 2021 to Oct 2022,2021-12,2022-10,solar,2515.4,19
+Dec 2021 to Oct 2022,2021-12,2022-10,storage,1159.1,20
+Dec 2021 to Oct 2022,2021-12,2022-10,wind,2918.0,10
+Dec 2022 to Oct 2023,2022-12,2023-10,natural_gas,815.6,47
+Dec 2022 to Oct 2023,2022-12,2023-10,solar,2265.3,15
+Dec 2022 to Oct 2023,2022-12,2023-10,storage,1237.2,22
+Dec 2022 to Oct 2023,2022-12,2023-10,wind,2509.2,9
+Dec 2023 to Oct 2024,2023-12,2024-10,natural_gas,691.0,27
+Dec 2023 to Oct 2024,2023-12,2024-10,solar,7759.9,32
+Dec 2023 to Oct 2024,2023-12,2024-10,storage,3592.5,55
+Dec 2023 to Oct 2024,2023-12,2024-10,wind,1958.8,9
+Dec 2024 to Oct 2025,2024-12,2025-10,natural_gas,182.4,16
+Dec 2024 to Oct 2025,2024-12,2025-10,other,65.2,1
+Dec 2024 to Oct 2025,2024-12,2025-10,solar,6432.6,40
+Dec 2024 to Oct 2025,2024-12,2025-10,storage,5302.8,53
+Dec 2024 to Oct 2025,2024-12,2025-10,wind,1517.1,7
+Dec 2025 to Oct 2026,2025-12,2026-10,natural_gas,1179.5,41
+Dec 2025 to Oct 2026,2025-12,2026-10,petroleum,9.9,1
+Dec 2025 to Oct 2026,2025-12,2026-10,solar,4716.6,31
+Dec 2025 to Oct 2026,2025-12,2026-10,storage,6704.1,74
+Dec 2025 to Oct 2026,2025-12,2026-10,wind,635.0,3
