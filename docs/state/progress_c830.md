@@ -13,6 +13,7 @@ Samuel's start line (10 December 2026): "Model spend USD 0. After part C go on t
 
 ## Steps
 
+- 11:46 UTC, for Samuel (15403): `portable.md`'s count of rows and of what has landed brought to 37 rows and the first landing.
 - 11:46 UTC, part B, the investor's read of what landed (15402): **row FW25.** Worked record 2, on main since 11:40, answers "the cost of power" with wholesale energy dollars (California USD 11.5 million a year under Texas) and does not say delivery and demand charges are in neither figure; record 4 says it, and the ERW's datacenter page holds Texas's delivery charges and none for California (`site/data/datacenter/`, read). `friday.md` has the sentence. Rows 37: 29 mended on the branches, 8 open.
 - 11:44 UTC, part B (15402): on main, the replication file that landed, run on the landed CSV, gives the row's figure (45.0214 t per MW, 4,502 t; 359 days kept, 5 left out), and main's printout of the worked records equals the laptop's run on the branch at 09:48 UTC line for line (compared, 42 lines). `friday.md` says so.
 - 11:43 UTC, part B (15402): told window 1 what its first landing prints on main and that nothing new was found in it (no frozen file among its 23; the printout equals the branch's of 09:48 UTC); `friday.md`'s "What not to click" says its three older cautions hold as of now.
