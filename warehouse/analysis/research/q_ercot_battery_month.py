@@ -76,14 +76,17 @@ def numbers(rows):
     return {"hours": len(rows), "max_discharge_mw": round(hi["fleet_net_mwh"], 3), "max_discharge_hour_utc": hi["hour_utc"],
             "max_charge_mw": round(-lo["fleet_net_mwh"], 3), "max_charge_hour_utc": lo["hour_utc"],
             "discharged_gwh": round(sum(x for x in v if x > 0) / 1000, 3), "charged_gwh": round(-sum(x for x in v if x < 0) / 1000, 3),
-            "resources_max": max(r["resources"] for r in rows)}
+            "resources_max": max(r["resources"] for r in rows),
+            # chain 840 (D2, the fourth twenty's b09): the month's charging and discharging spread over every hour held
+            "avg_charge_mw": round(-sum(x for x in v if x < 0) / len(v), 3), "avg_discharge_mw": round(sum(x for x in v if x > 0) / len(v), 3)}
 
 
 def card(rows, meta, n):
     whole = n["hours"] == meta["hours_in_month"]
     sub = (f"In {meta['label']}, ERCOT's battery fleet discharged at most {fmt(n['max_discharge_mw'], 0)} MW over an hour (net, on {day(n['max_discharge_hour_utc'])}) "
            f"and charged at most {fmt(n['max_charge_mw'], 0)} MW (on {day(n['max_charge_hour_utc'])}); over the month it discharged {fmt(n['discharged_gwh'], 0)} GWh net "
-           f"in its discharging hours and charged {fmt(n['charged_gwh'], 0)} GWh in its charging hours")
+           f"in its discharging hours and charged {fmt(n['charged_gwh'], 0)} GWh in its charging hours; spread over all {fmt(n['hours'], 0)} hours held, "
+           f"an average of {fmt(n['avg_charge_mw'], 0)} MW charging and {fmt(n['avg_discharge_mw'], 0)} MW discharging")
     gap = "" if whole else (f" The table lacks {meta['hours_in_month'] - n['hours']} hours of {meta['label']}, on {', '.join(meta['lacking'][:8])}"
                             f"{' and other days' if len(meta['lacking']) > 8 else ''}; an hour not held is not filled.")
     why = (f"ERCOT's 60-Day SCED Disclosure, Energy Storage Resources: each resource's telemetered net output over the hour, summed over the fleet "
@@ -115,6 +118,8 @@ print("max_discharge_mw=%%.3f" %% v.max())
 print("max_charge_mw=%%.3f" %% -v.min())
 print("discharged_gwh=%%.3f" %% (v[v > 0].sum() / 1000))
 print("charged_gwh=%%.3f" %% (-v[v < 0].sum() / 1000))
+print("avg_charge_mw=%%.3f" %% (-v[v < 0].sum() / len(v)))
+print("avg_discharge_mw=%%.3f" %% (v[v > 0].sum() / len(v)))
 ''' % CSV_NAME
 
 

@@ -401,6 +401,26 @@ class WindowTwoRows(unittest.TestCase):
             self.assertIn("not by destination country", c["refusal"])
 
 
+class FourthTwenty(unittest.TestCase):
+    """Chain 840 (D2, the fourth twenty): a named kind of notice counted alone; two auctions a year apart read the later;
+    batteries ranked by state, never for "United States"."""
+
+    def test_kind_auction_and_states(self):
+        import engine
+        import q_carb_allowance
+        with tempfile.TemporaryDirectory() as d:
+            with open(os.path.join(d, "caiso_grid_emergencies.csv"), "w", encoding="utf-8", newline="\n") as f:
+                f.write("# Retrieved: 20261210T195013Z (UTC) by a test fixture; the report's revision date 10/09/2026\n"
+                        "event_id,event_date,event_type,x_label,x_region\n"
+                        "a,2022-09-05,eea2,EEA 2,ISO\nb,2022-09-06,eea3,EEA 3,ISO\nc,2022-09-06,flex_alert,Flex Alert,ISO\nd,2022-07-01,rmo,RMO,ISO\n")
+            c = engine.answer("How many Energy Emergency Alerts did CAISO declare in 2022?", in_dir=d, checks=False, log=lambda *a: None)
+            self.assertEqual((c["numbers"]["notice_days"], c["numbers"]["days"]), (2, 2))
+            self.assertIn("Energy Emergency Alert notice-days", c["subtitle"])
+        self.assertEqual(q_carb_allowance.asked_month("How did the auction price change between November 2024 and November 2025?"), "2025-11")
+        self.assertEqual(engine.pick("Which states added the most battery storage in 2025?")[0].NAME, "battery_states")
+        self.assertEqual(engine.pick("How much battery storage was operating in the United States?")[0].NAME, "battery_capacity")
+
+
 class Lng(unittest.TestCase):
     def test_eias_total_not_the_terminals_sum(self):
         import engine

@@ -10,6 +10,7 @@ four quarters before it; the high and low are then those up to it, and the card 
 """
 
 import os
+import re
 
 import pandas as pd
 
@@ -29,8 +30,21 @@ ENTITY = "carb:current_auction"
 CSV_NAME = "erw_2026_research_carb_allowance_price.csv"
 
 
+MONTHS = ["january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december"]
+
+
+def asked_month(question):
+    """chain 840 (D2, the fourth twenty's y04): the same month of two years a year apart reads the later, against the
+    auction four quarters before it, which is the earlier; else the one month named, as named_month gives it."""
+    q = (question or "").lower()
+    pairs = sorted({(int(y), MONTHS.index(m) + 1) for m, y in re.findall(r"\b(" + "|".join(MONTHS) + r") ((?:19|20)\d\d)\b", q)})
+    if len(pairs) == 2 and pairs[0][1] == pairs[1][1] and pairs[1][0] - pairs[0][0] == 1:
+        return f"{pairs[1][0]}-{pairs[1][1]:02d}"
+    return named_month(question)
+
+
 def compute(in_dir=None, question=None):
-    asked = named_month(question)
+    asked = asked_month(question)
     d = read_table("carb_auction_allowance_prices", in_dir, keep=lambda c: c["entity"] == ENTITY)
     if d.empty:
         raise NoData("no current-vintage auction rows")

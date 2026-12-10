@@ -32,6 +32,23 @@ ANY_MONTH = True
 TABLES = ["caiso_grid_emergencies", "ercot_grid_notices"]
 GRIDS = {"CAISO": ((" caiso ", " california "), "caiso_grid_emergencies"), "ERCOT": ((" ercot ", " texas "), "ercot_grid_notices")}
 CSV_NAME = "erw_2026_research_grid_notices.csv"
+# chain 840 (D2, the fourth twenty's y01, y05, y08): a kind of notice named is counted alone, not answered with every kind
+KIND_WORDS = [(("eea watch",), ("eea_watch",), "EEA Watch"),
+              (("energy emergency alert", " eea", "eeas"), ("eea1", "eea2", "eea3"), "Energy Emergency Alert"),
+              (("flex alert", "power watch"), ("flex_alert",), "Flex Alert"),
+              (("restricted maintenance", " rmo"), ("rmo",), "Restricted Maintenance Operations notice"),
+              (("transmission emergenc",), ("transmission_emergency",), "transmission emergency"),
+              (("conservation appeal",), ("conservation_appeal",), "conservation appeal"),
+              (("voluntary conservation",), ("voluntary_conservation",), "voluntary conservation notice"),
+              (("weather watch",), ("weather_watch",), "weather watch"),
+              (("rotating outage",), ("rotating_outages",), "rotating outage notice")]
+
+
+def kinds_named(q):
+    for words, kinds, label in KIND_WORDS:
+        if any(w in q for w in words):
+            return kinds, label
+    return None, None
 
 
 def covered_to(table, d, in_dir):
@@ -76,6 +93,9 @@ def compute(in_dir=None, question=None):
     if per.end_time.normalize() > upto:
         raise NoData(f"the source is covered to {upto.strftime('%d %B %Y').lstrip('0')}, so {label} is not whole in it; a period not covered is not counted as quiet")
     g = d[(d["event_date"] >= per.start_time.strftime("%Y-%m-%d")) & (d["event_date"] <= per.end_time.strftime("%Y-%m-%d"))].sort_values(["event_date", "event_type"])
+    kinds, kind_label = kinds_named(q)
+    if kinds:
+        g = g[g["event_type"].isin(kinds)]
     read = d["retrieved_at"].dropna().max() if "retrieved_at" in d else upto.strftime("%Y-%m-%d")
     rows = [{"grid": grid, "day": r["event_date"], "kind": r["event_type"], "label": r.get("x_label", ""), "region": r.get("x_region", ""),
              "table": table, "read": r["retrieved_at"] if "retrieved_at" in d and isinstance(r.get("retrieved_at"), str) else read} for _, r in g.iterrows()]
@@ -83,7 +103,9 @@ def compute(in_dir=None, question=None):
         rows = [{"grid": grid, "day": "", "kind": "none", "label": "", "region": "", "table": table, "read": read}]
     kind = "the period named" if (month or years) else "no period was named: the latest whole year covered"
     return rows, {"tables": [table_line(table, in_dir)], "grid": grid, "label": label, "kind": kind, "upto": upto.strftime("%Y-%m-%d"),
-                  "asks": f"How many grid emergency notices did {grid} issue in {label}, by kind? ({kind})"}
+                  "kind_named": kind_label,
+                  "asks": (f"How many {kind_label} notice-days did {grid} have in {label}? ({kind})" if kind_label else
+                           f"How many grid emergency notices did {grid} issue in {label}, by kind? ({kind})")}
 
 
 def numbers(rows):
@@ -106,7 +128,12 @@ WORDS = {"flex_alert": "Flex Alert", "rmo": "Restricted Maintenance Operations",
 
 def card(rows, meta, n):
     src = "CAISO's Grid Emergencies History Report" if meta["grid"] == "CAISO" else "ERCOT's news releases and operations messages"
-    if not n["notice_days"]:
+    if meta.get("kind_named"):
+        k = meta["kind_named"]
+        sub = (f"{src} {'lists' if meta['grid'] == 'CAISO' else 'list'} no {k} in {meta['label']}" if not n["notice_days"] else
+               f"In {meta['label']}, {src} {'gives' if meta['grid'] == 'CAISO' else 'give'} {fmt(n['notice_days'], 0)} {k} notice-day"
+               f"{'s' if n['notice_days'] != 1 else ''}, on {fmt(n['days'], 0)} day{'s' if n['days'] != 1 else ''}")
+    elif not n["notice_days"]:
         sub = f"{src} lists no notice in {meta['label']}"
     else:
         top = ", ".join(f"{WORDS.get(n[f'kind{i}'], n[f'kind{i}'].replace('_', ' '))} {n[f'kind{i}_count']}" for i in (1, 2, 3) if f"kind{i}" in n)
