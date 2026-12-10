@@ -56,6 +56,7 @@ Lab-desktop window 2, sessions 16000 onward. Last written 23:25 UTC, 10 December
 - **Research's new written answers (window 1's next branch, thirteen cards on oil and power), read with 24 questions beside them, no model call:** [`docs/state/c845/research_edge.md`](../state/c845/research_edge.md).
   - **14 cards, every figure right by hand; 10 refusals, none a card about another thing.**
   - Three cards step sideways when a question adds a word the card has none for: "including the Strategic Petroleum Reserve", "premium", "to Japan" (BW27 to BW29; all can wait).
+  - **One to stop before it lands (BW30, on main for window 1 at 23:48 UTC):** forty minutes later its working branch had a new card for ERCOT's hub prices that takes four of this window's questions and gives each a month's or year's mean in place of what was asked (an hour of the day, the highest price, the lowest month, a count of hours). The means are right; the answers are not the questions'. The planner had these right or honestly refused.
 - **No fourth report niche:** none of the three cleared, so long-distance transmission was not run.
 
 ## Dollars

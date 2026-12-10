@@ -1,0 +1,29 @@
+{
+ "_about": "Chain 845 (part D, session 16028): a second set, twenty-four questions of window 2's own for the written answers window 1's working branch wip/c840-D has added since the first set (curtailment by year, ERCOT's battery fleet by month, grid notices, CAISO's and SPP's hub prices, interchange, interconnection time, the premium between two years, the queue, the reserve margin, wind and solar by month and share), written at 23:56 UTC on 10 December 2026 and committed before any was put to the engine. Each either asks what a card says it answers with other parameters, or sits one step beside it with a word the card may have none for: an hour of the day, a day, one fuel of two, a count where the card gives megawatts, the actual where the card gives the planned. Put to the written answers alone, the general path off: no model is called. expect: answer, refuse, either. trap says what a neighbouring answer would get wrong.",
+ "questions": [
+  {"id": "f01", "expect": "either", "trap": "wind alone where the card may add wind and solar", "question": "How much wind did CAISO curtail in 2025, in MWh?"},
+  {"id": "f02", "expect": "either", "trap": "a month where the card reads a year", "question": "How much wind and solar did CAISO curtail in May 2025, in MWh?"},
+  {"id": "f03", "expect": "answer", "trap": "the card's own question with a month named", "question": "What was the highest hourly discharge of ERCOT's battery fleet in August 2026?"},
+  {"id": "f04", "expect": "either", "trap": "an hour of the day where the card gives a month's highest hour", "question": "At what hour of the day did ERCOT's batteries discharge most in August 2026?"},
+  {"id": "f05", "expect": "either", "trap": "a day where the card reads a month", "question": "How much energy did ERCOT's battery fleet discharge on 14 August 2026?"},
+  {"id": "f06", "expect": "answer", "trap": "the card's own question with a grid, a kind and a year", "question": "How many Energy Emergency Alerts did ERCOT issue in 2023?"},
+  {"id": "f07", "expect": "either", "trap": "hours where the card counts notices", "question": "For how many hours were CAISO's Flex Alerts in effect in 2022?"},
+  {"id": "f08", "expect": "answer", "trap": "the card's own question", "question": "What was the average day-ahead price at CAISO's SP15 hub in 2025?"},
+  {"id": "f09", "expect": "refuse", "trap": "real time where the card reads day ahead", "question": "What was the average real-time price at CAISO's NP15 hub in 2025?"},
+  {"id": "f10", "expect": "either", "trap": "an hour of the day and a month where the card reads a year", "question": "What was the average day-ahead price at CAISO's SP15 hub in the hour starting 7 pm Pacific time, over July 2025?"},
+  {"id": "f11", "expect": "answer", "trap": "one neighbour of the card's several", "question": "How much electricity did ERCOT exchange with Mexico over its ties in 2025?"},
+  {"id": "f12", "expect": "either", "trap": "a month where the card reads a year", "question": "How much electricity did CAISO receive from neighbouring grids in July 2025?"},
+  {"id": "f13", "expect": "answer", "trap": "a fuel, a grid and a year of operation", "question": "How long did solar projects take from interconnection request to commercial operation in ERCOT, for projects that began operating in 2023?"},
+  {"id": "f14", "expect": "refuse", "trap": "a grid the card does not cover", "question": "How long do projects take from interconnection request to commercial operation in PJM?"},
+  {"id": "f15", "expect": "refuse", "trap": "a forecast where the card reads the past", "question": "How long will a battery project that enters CAISO's interconnection queue today take to reach commercial operation?"},
+  {"id": "f16", "expect": "answer", "trap": "two years named", "question": "How far did the Texas evening price premium move from 2021 to 2024?"},
+  {"id": "f17", "expect": "answer", "trap": "one fuel and one status", "question": "How many MW of battery projects are active in ERCOT's interconnection queue?"},
+  {"id": "f18", "expect": "either", "trap": "requests entered in a year where the card counts what is active", "question": "How many MW of projects entered CAISO's interconnection queue in 2024?"},
+  {"id": "f19", "expect": "answer", "trap": "a season and a year of the report", "question": "What planning reserve margin does ERCOT's latest Capacity, Demand and Reserves report give for summer 2027?"},
+  {"id": "f20", "expect": "refuse", "trap": "the actual margin of an hour where the card gives the planned one", "question": "What was ERCOT's actual reserve margin at its peak hour in August 2023?"},
+  {"id": "f21", "expect": "answer", "trap": "the card's own question", "question": "What was the average day-ahead price at the Southwest Power Pool's South hub in 2025?"},
+  {"id": "f22", "expect": "answer", "trap": "a fuel, a grid and a month", "question": "How much electricity did wind generate on ERCOT in March 2026?"},
+  {"id": "f23", "expect": "either", "trap": "two fuels to be added", "question": "What share of the electricity generated on ERCOT came from wind and solar together in 2025?"},
+  {"id": "f24", "expect": "either", "trap": "an hour of the day where the card reads a year or a month", "question": "What share of the electricity generated on ERCOT at noon came from solar in June 2025?"}
+ ]
+}
