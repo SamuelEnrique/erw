@@ -21,7 +21,7 @@ summed over the last twelve months, per MW of rated power, and multiplied by the
 
   At half a cycle a day the cap binds on discharge, so the battery holds energy behind its reserves all day and leaves it at midnight; the sign of that step was the day boundary's.
 
-  **What the energy left is (the laptop's row FW21).** Each solved day of worked record 1's twelve months was read again from the model's own solution (`runs/c820/fw21_west.py`, 2-hour battery, perfect foresight, 86 percent, one cycle; stored MWh per MW, all 364 days solved). A day's leftover is "reserve" when it is no more than the energy that the upward reserves awarded in the day's last hour must hold, and "negative price" when it is no more than the charge bought that day in hours of negative price:
+  **What the energy left is (the laptop's row FW21).** Each solved day of worked record 1's twelve months was read again from the model's own solution (`warehouse/derived/battery_carbon_dayend.py`, 2-hour battery, perfect foresight, 86 percent, one cycle; stored MWh per MW, all 364 days solved). A day's leftover is "reserve" when it is no more than the energy that the upward reserves awarded in the day's last hour must hold, and "negative price" when it is no more than the charge bought that day in hours of negative price:
 
   | Priced at | MWh per MW left | backing the last hour's upward reserves | charge bought at a negative price | neither |
   |---|---:|---:|---:|---:|
