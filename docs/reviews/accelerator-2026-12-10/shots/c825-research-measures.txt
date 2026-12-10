@@ -1,0 +1,2 @@
+1280x900: page 1265 px wide (viewport 1265); title "Research by question (internal) | ERW"; section headings ["Ask","10 questions, answered","Two refusals"]; answer cards 12; question box absent; second card "", 1188 px tall
+1440x900: page 1425 px wide (viewport 1425); title "Research by question (internal) | ERW"; section headings ["Ask","10 questions, answered","Two refusals"]; answer cards 12; question box absent; second card "", 1188 px tall
