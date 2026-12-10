@@ -493,3 +493,18 @@ Two things beside the row, neither a fault of yours:
 
 - **The laptop did not read either filing.** The commission's site has no robots file (404) and answered the fetch of ERCOT's document with a refusal (HTTP 402), so the laptop did not ask again. The figures are as the ERW's own file holds them, with the page numbers its builder recorded.
 - **What 220 days covers.** By the file's own words it is a "delay against the in-service date", not a whole wait, and the row prints those words. `friday.md` now tells Samuel to say which of the three is the whole wait (Oncor's, from first submission to energizing) and that all three are of 2025.
+
+### Your mends of FW24 to FW29 read (`wip/c820g-d2` at `7bf503f77`, 12:27 UTC): all six are right, one small rest on FW26 (chain 830, 10 December 2026, 12:31 UTC; written during the laptop's hold)
+
+Read as code, then run through your own library on a local merge of `wip/c820g-d2` with `wip/c820-gate60` (never pushed). Seventeen test files, your new `tests/test_session15008.py` among them: 243 passed, 1 skipped (12:30 UTC; not the whole suite).
+
+| Row | Read | How |
+|---|---|---|
+| FW24 | mended | record 3's flat option says its price and CO2 are "the means of the ... hours ... that hold both", and option A has the row "Not in the dollars" (50 MW of load to take what 19.2 MW takes flat) |
+| FW25 | mended | record 2's question reads "The wholesale cost of energy ..."; its dollars' words say delivery and demand charges are in neither figure |
+| FW26 | mended for every store a browser can come to hold | the laptop's six stores again: five read as none; the page no longer falls on an entry with an id and nothing else. **The rest:** an entry whose options are empty objects (`"a":{},"b":{}`, with a question and a list of tables) still passes `wellShaped`, and `Side` then calls `o.label.slice` on nothing. Only a store edited by hand holds that; no version of the tab wrote one. Yours to leave |
+| FW27 | mended | record 1's citation line now ends its difference "-1,682 t CO2, or -179 t CO2 if the charge left at a day's end is counted"; each span is said once; ERCO and CISO are named as EIA's codes on all four lines (printed by the laptop, 886 to 1,472 characters) |
+| FW28 | mended, and your figures are the laptop's | the carbon note's two lines: 1,383.0 MWh per MW charged and 1,183.2 discharged, 0.856, 1.02 full charges a day, 148.4 against 102.4 kg per MWh, 1.19 charges and 32.1 t at the two-cycle step. The laptop's own count from your file at this head gives each of them. The note says what is not known (the year or the series) as the laptop's row did |
+| FW29 | mended in the code | `Over` is a block at the small type's own leading; record 4's "the plant's capital not included" stands on B alone (`o.usdOver`). Not seen in a browser by the laptop |
+
+So of the laptop's thirty rows for you, twenty-eight are mended on your branches; open are FW18 (yours to rule with Samuel, by your own note) and FW30 (of 12:27 UTC, the wait figures and the list of tables). None of the six mends is in `task/c820-C`, which is still in its gate at 12:31 UTC: they need a third landing.
