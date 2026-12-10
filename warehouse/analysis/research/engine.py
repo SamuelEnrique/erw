@@ -36,7 +36,7 @@ import research_common as common  # noqa: E402
 
 MODULES = [m for m in ("q_premium_batteries", "q_battery_half_revenue", "q_curtailment_rise", "q_large_loads_texas", "q_flat_load_spread",
                                    "q_gas_storage", "q_crude_states", "q_nuclear_outages", "q_carb_allowance", "q_datacenter_construction",
-                                   "q_crude_stocks", "q_retail_fuel", "q_crude_imports", "q_generation_mix")   # chain 840, part D2: the twenty's weakest subject, oil
+                                   "q_crude_stocks", "q_retail_fuel", "q_crude_imports", "q_generation_mix", "q_retail_power", "q_spot_price")   # chain 840, part D2: the twenty's weakest subject, oil
            if os.path.exists(os.path.join(HERE, m + ".py"))]
 import engine_places as ep  # noqa: E402
 # grids whose prices or queues the ERW holds only under a license it does not have (license_status: NYISO, ISO-NE, MISO),

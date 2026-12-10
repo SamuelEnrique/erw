@@ -38,7 +38,9 @@ class Route(unittest.TestCase):
             qs = {x["id"]: x for x in json.load(f)["questions"]}
         self.assertEqual(len(qs), 20)
         want = {"o01": "crude_stocks_week", "o05": "crude_stocks_week", "o03": "retail_fuel_week", "o08": "retail_fuel_week",
-                "o02": "crude_imports_month", "o06": "crude_imports_month", "o09": "crude_states_growth"}
+                "o02": "crude_imports_month", "o06": "crude_imports_month", "o09": "crude_states_growth", "o07": "spot_price_day",
+                "p01": "generation_mix", "p02": "generation_mix", "p04": "generation_mix", "p08": "generation_mix", "p09": "generation_mix",
+                "p03": "retail_power", "p06": "retail_power"}
         for k, name in want.items():
             m, why = engine.pick(qs[k]["question"])
             self.assertIsNotNone(m, k)
@@ -163,6 +165,49 @@ class Generation(unittest.TestCase):
         m, why = engine.pick("How much electricity did Texas generate from solar in March 2026?")
         self.assertIsNone(m)      # a month named still goes to the planner
         self.assertEqual(why[0], "period")
+
+
+class Retail(unittest.TestCase):
+    def test_a_month_and_a_weighted_year(self):
+        import engine
+        price, sales, cust = [], [], []
+        for i in range(1, 13):
+            day = f"2025-{i:02d}-01"
+            price.append(("eia:retail_price:TX:COM", "retail_price", day, 80 if i <= 6 else 100, "USD/MWh"))
+            sales.append(("eia:retail_sales:TX:COM", "retail_sales", day, 1000 if i <= 6 else 3000, "MWh"))
+            cust.append(("eia:customers:TX:COM", "customers", day, 10 + i, "count"))
+        with tempfile.TemporaryDirectory() as d:
+            write(d, "eia_retail_electricity_prices", ["Series: retail_price:TX:COM = Texas, commercial"], price)
+            write(d, "eia_retail_sales_monthly", ["Series: retail_sales:TX:COM; customers:TX:COM"], sales + cust)
+            c = engine.answer("What did commercial customers in Texas pay for electricity in 2025?", in_dir=d, checks=False, log=lambda *a: None)
+            self.assertEqual(c["id"], "retail_power")
+            self.assertEqual(c["numbers"]["price_usd_mwh"], 95.0)      # (6 x 80 x 1000 + 6 x 100 x 3000) / 24000
+            self.assertEqual(c["numbers"]["sales_mwh"], 24000)
+            self.assertEqual(c["numbers"]["customers"], 16.5)
+            c = engine.answer("How much electricity was sold to commercial customers in Texas in the latest month held?", in_dir=d, checks=False, log=lambda *a: None)
+            self.assertEqual(c["numbers"]["months"], 1)
+            self.assertIn("December 2025", c["subtitle"])
+            self.assertIn("3,000 MWh", c["subtitle"])      # a small sector in MWh, not "0.00 million MWh"
+            c = engine.answer("What did commercial customers in Texas pay for electricity in 2024?", in_dir=d, checks=False, log=lambda *a: None)
+            self.assertEqual(c["id"], "research_refusal")
+
+
+class Spot(unittest.TestCase):
+    def test_the_price_named_and_a_year_before(self):
+        import engine
+        rows = [("eia:wti_cushing", "spot_price", "2025-11-28", 58.0, "USD/bbl"), ("eia:wti_cushing", "spot_price", "2025-12-02", 60.0, "USD/bbl"),
+                ("eia:wti_cushing", "spot_price", "2026-11-30", 85.0, "USD/bbl"), ("eia:wti_cushing", "spot_price", "2026-12-01", 87.0, "USD/bbl"),
+                ("eia:brent", "spot_price", "2025-12-01", 64.0, "USD/bbl"), ("eia:brent", "spot_price", "2026-12-01", 96.0, "USD/bbl")]
+        with tempfile.TemporaryDirectory() as d:
+            write(d, "eia_fuel_spot_prices", ["Series: eia:wti_cushing = RWTC, eia:brent = RBRTE"], rows)
+            c = engine.answer("What was the WTI crude oil spot price on the latest day held?", in_dir=d, checks=False, log=lambda *a: None)
+            n = c["numbers"]
+            self.assertEqual((n["latest_usd"], n["year_before_day"], n["year_before_usd"]), (87.0, "2025-11-28", 58.0))   # on or before 2025-12-01
+            self.assertEqual(n["mean_30_usd"], 86.0)
+            c = engine.answer("What is the spot price of Brent crude?", in_dir=d, checks=False, log=lambda *a: None)
+            self.assertEqual(c["numbers"]["change_pct"], 50.0)
+            c = engine.answer("What were the WTI and Brent spot prices on the latest day?", in_dir=d, checks=False, log=lambda *a: None)
+            self.assertEqual(c["id"], "research_refusal")
 
 
 if __name__ == "__main__":

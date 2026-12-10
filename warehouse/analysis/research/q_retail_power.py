@@ -1,0 +1,158 @@
+"""Research answer: what electricity cost retail customers, how much was sold and to how many, by state and sector.
+
+Chain 840 (part D2, the twenty's p03 and p06). EIA's electricity retail sales data (Form EIA-861M), as the warehouse holds
+it: the average retail price (eia_retail_electricity_prices, USD per MWh; cents per kWh is the same figure divided by ten)
+and the retail sales and customer counts (eia_retail_sales_monthly, MWh and accounts), each month, for every state, the
+census regions and the US, by sector (residential, commercial, industrial, transportation, all sectors). The question
+names the place (a state, or the US when it names none), the sector (all sectors when it names none) and the period: the
+latest month held when it names no year, or a calendar year the tables hold whole. For a year, sales are the sum of the
+twelve months, customers their monthly mean, and the price the twelve monthly prices weighted by each month's sales (a
+month's price is EIA's revenue over its sales, so the weighted mean is the year's revenue over its sales). A month or a
+year not held is not filled: it is not answered.
+"""
+
+import os
+import re
+
+import pandas as pd
+
+from engine_places import ALL_STATES
+from q_generation_mix import CODES
+from research_common import NoData, callout, do_file, fmt, read_table, table_line
+
+NAME = "retail_power"
+TITLE = "WHAT ELECTRICITY COST RETAIL CUSTOMERS"
+ASKS = "What did electricity cost retail customers, how much was sold and to how many, in a state or the US, in the latest month held or a whole year?"
+MATCH = [("electricity", "power"), ("retail", "residential", "commercial", "industrial", "customer", " sold", "sales", "household", " home", "business")]
+AVOID = ("generat", "wholesale", "spot", " hub", "lmp", "data center", "datacenter", "batter", "storage", "outage", "forecast")
+PLACES = set(ALL_STATES)
+COVERS = {"price", "cost", "pay"}
+TAKES_QUESTION = True
+ANY_YEAR = True
+TABLES = ["eia_retail_electricity_prices", "eia_retail_sales_monthly"]
+SECTORS = {"RES": "residential", "COM": "commercial", "IND": "industrial", "TRA": "transportation", "ALL": "all sectors"}
+SECTOR_WORDS = [("residential", "RES"), ("household", "RES"), (" home", "RES"), ("commercial", "COM"), ("business", "COM"),
+                ("industrial", "IND"), ("factor", "IND"), ("transportation", "TRA")]
+CSV_NAME = "erw_2026_research_retail_power.csv"
+
+
+def read_question(question):
+    q = " " + re.sub(r"\s+", " ", re.sub(r"[^a-z0-9 ]+", " ", (question or "").lower())) + " "
+    states = [s for s in CODES if f" {s} " in q]
+    if "west virginia" in states and q.count(" virginia ") == q.count(" west virginia "):
+        states.remove("virginia")
+    if len(states) > 1:
+        raise NoData("the question names more than one state; this answer reads one place")
+    sectors = sorted({c for w, c in SECTOR_WORDS if w in q})
+    if len(sectors) > 1:
+        raise NoData("the question names more than one sector; this answer reads one")
+    years = sorted(set(re.findall(r"\b((?:19|20)\d\d)\b", q)))
+    if len(years) > 1:
+        raise NoData("the question names more than one year; this answer reads one period")
+    measure = "price" if re.search(r"\b(price|cost|pay|paid|rate)", q) else "customers" if "customer" in q and re.search(r"\bhow many\b", q) else \
+        "sales" if re.search(r"\b(sold|sales|consum|use|used)\b", q) else "price"
+    return (CODES[states[0]] if states else "US"), (sectors[0] if sectors else "ALL"), (years[0] if years else None), measure
+
+
+def compute(in_dir=None, question=None):
+    place, sector, year, measure = read_question(question)
+    ents = {f"eia:retail_price:{place}:{sector}": "price_usd_mwh", f"eia:retail_sales:{place}:{sector}": "sales_mwh",
+            f"eia:customers:{place}:{sector}": "customers"}
+    parts = [read_table(t, in_dir, keep=lambda c: c["entity"].isin(list(ents))) for t in TABLES]
+    d = pd.concat(parts, ignore_index=True)
+    if d.empty:
+        raise NoData(f"no retail rows for {place}, {SECTORS[sector]}")
+    d["month"] = d["ts_utc"].str[:7]
+    d["what"] = d["entity"].map(ents)
+    d["table"] = d["entity"].map(lambda e: TABLES[0] if ":retail_price:" in e else TABLES[1])
+    full = sorted(m for m, g in d.groupby("month") if g["what"].nunique() == 3)
+    if not full:
+        raise NoData(f"no month holds the price, the sales and the customers of {place}, {SECTORS[sector]}")
+    if year is not None:
+        span = [m for m in full if m[:4] == year]
+        if len(span) != 12:
+            raise NoData(f"the tables do not hold {year} whole for {place}, {SECTORS[sector]}" + (f" ({span[0]} to {span[-1]})" if span else ""))
+        label, kind = year, "the year named"
+    else:
+        span = [full[-1]]
+        label, kind = pd.Period(full[-1], "M").strftime("%B %Y"), "no year was named: the latest month held"
+    g = d[d["month"].isin(span)].sort_values(["month", "what"])
+    rows = [{"place": place, "sector": sector, "month": r["month"], "what": r["what"], "value": float(r["value"]), "table": r["table"],
+             "read": r["retrieved_at"]} for _, r in g.iterrows()]
+    where = "the US" if place == "US" else next(s.title() for s, c in CODES.items() if c == place)
+    asks = (f"What did electricity cost {SECTORS[sector]} customers in {where}, how much was sold and to how many, in {label}? ({kind})")
+    return rows, {"tables": [table_line(t_, in_dir) for t_ in TABLES], "asks": asks, "where": where, "sector": sector, "label": label,
+                  "kind": kind, "measure": measure}
+
+
+def numbers(rows):
+    months = sorted({r["month"] for r in rows})
+    val = {(r["month"], r["what"]): r["value"] for r in rows}
+    sales = sum(val[(m, "sales_mwh")] for m in months)
+    price = sum(val[(m, "price_usd_mwh")] * val[(m, "sales_mwh")] for m in months) / sales if sales else None
+    cust = sum(val[(m, "customers")] for m in months) / len(months)
+    return {"months": len(months), "first_month": months[0], "last_month": months[-1], "price_usd_mwh": round(price, 3) if price is not None else None,
+            "price_cents_kwh": round(price / 10, 3) if price is not None else None, "sales_mwh": round(sales, 3), "customers": round(cust, 1)}
+
+
+def card(rows, meta, n):
+    who, where, label = SECTORS[meta["sector"]], meta["where"], meta["label"]
+    price = f"{fmt(n['price_cents_kwh'], 2)} cents per kWh (USD {fmt(n['price_usd_mwh'], 1)} per MWh)"
+    sold = f"{fmt(n['sales_mwh'] / 1e6, 2)} million MWh" if n["sales_mwh"] >= 1e6 else f"{fmt(n['sales_mwh'], 0)} MWh"   # a small sector is not "0.00 million"
+    cust = f"{fmt(n['customers'], 0)} customer accounts" + (" on average" if n["months"] > 1 else "")
+    if meta["measure"] == "sales":
+        sub = f"In {label}, {sold} of electricity was sold to {who} customers in {where}, {cust}, at an average {price}"
+    elif meta["measure"] == "customers":
+        sub = f"In {label}, {where} had {cust} in the {who} sector, buying {sold} at an average {price}"
+    else:
+        sub = f"In {label}, {who} customers in {where} paid an average {price}, on {sold} sold to {cust}"
+    why = (f"EIA's retail sales data (Form EIA-861M), {who}, {where}: {n['months']} month{'s' if n['months'] != 1 else ''}, {n['first_month']} to "
+           f"{n['last_month']} ({meta['kind']}). "
+           + ("The year's price is the monthly prices weighted by each month's sales, which is the year's revenue over its sales; customers are the "
+              "monthly mean. " if n["months"] > 1 else "")
+           + "The price is EIA's average revenue per unit sold, taxes as EIA reports them; it is not a tariff.")
+    pr = sorted({r["month"] for r in rows})
+    val = {(r["month"], r["what"]): r["value"] for r in rows}
+    chart = {"kind": "bars_free", "x": pr, "x_label": f"Month, {where}, {who}",
+             "series": [{"name": "Average retail price, cents per kWh", "type": "bar", "unit": "cents/kWh", "values": [round(val[(m, 'price_usd_mwh')] / 10, 2) for m in pr]}],
+             "y_left_label": "cents per kWh", "decimals": 2}
+    return {"title": TITLE, "subtitle": sub, "why": why, "chart": chart,
+            "callouts": [callout("Average retail price", who, f"{fmt(n['price_cents_kwh'], 2)} cents/kWh", label, f"USD {fmt(n['price_usd_mwh'], 1)}/MWh"),
+                         callout("Sold", label, sold, "customers", fmt(n["customers"], 0))]}
+
+
+PY = '''"""Reproduces the card's numbers from its CSV (ERW Research, retail_power). Python 3, pandas."""
+import sys
+import pandas as pd
+
+path = sys.argv[1] if len(sys.argv) > 1 else "%s"
+skip = sum(1 for line in open(path, encoding="utf-8") if line.startswith("#"))
+d = pd.read_csv(path, skiprows=skip)
+w = d.pivot_table(index="month", columns="what", values="value", aggfunc="first")
+sales = w["sales_mwh"].sum()
+price = (w["price_usd_mwh"] * w["sales_mwh"]).sum() / sales
+print("price_usd_mwh=%%.3f" %% price)
+print("price_cents_kwh=%%.3f" %% (price / 10))
+print("sales_mwh=%%.3f" %% sales)
+print("customers=%%.1f" %% w["customers"].mean())
+''' % CSV_NAME
+
+
+def stata(nhead):
+    return do_file([
+        "* ERW Research, retail_power: reproduces the card's numbers from its CSV",
+        "clear all",
+        f'import delimited "{CSV_NAME}", varnames({nhead + 1}) rowrange({nhead + 2}) stringcols(_all) clear',
+        "destring value, replace force",
+        "keep month what value",
+        "reshape wide value, i(month) j(what) string",
+        "egen sales = total(valuesales_mwh)",
+        "egen rev = total(valueprice_usd_mwh * valuesales_mwh)",
+        "egen cust = mean(valuecustomers)",
+        'display "price_usd_mwh=" %12.3f rev[1] / sales[1]',
+        'display "sales_mwh=" %16.3f sales[1]',
+        'display "customers=" %14.1f cust[1]',
+    ])
+
+
+SOURCE_PATH = os.path.abspath(__file__)
