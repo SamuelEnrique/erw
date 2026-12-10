@@ -56,7 +56,7 @@ export function ResearchAsk() {
         <label htmlFor="research-question" className="sr-only">Question</label>
         <input id="research-question" value={question} onChange={(e) => setQuestion(e.target.value)} maxLength={300} minLength={8} required
           className="min-w-0 flex-1 border border-rule bg-panel px-2 py-1 text-sm" placeholder="Ask the warehouse a question, in your own words" />
-        <button type="submit" className="border border-rule px-3 py-1 text-sm">Ask</button>
+        <button type="submit" disabled={question.trim().length < 8} className="border border-rule px-3 py-1 text-sm disabled:opacity-50">Ask</button>
       </form>
       {note ? <p className="mt-2 text-xs text-muted" data-research-note="1">{note}</p> : null}
       {row && !row.card ? <p className="mt-2 text-xs text-muted" data-research-status={row.status}>Request {row.id}: {WORDS[row.status] ?? row.status}{row.note ? `: ${row.note}` : ""}.</p> : null}

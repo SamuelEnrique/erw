@@ -36,7 +36,7 @@ export function ResearchAnswer({ card, stored = false }: { card: ResearchCard; s
     <div className="mb-8 border border-rule p-3" data-research-answer={card.id} data-research-path={card.path ?? "written"}>
       {card.question ? <p className="mb-2 text-sm" data-research-question="1"><span className="text-muted">{stored ? "Asked as: " : "You asked: "}</span>{card.question}</p> : null}
       {/* chain 825 (the laptop's row FV7): what the card answers, so a question matched to a near answer is seen as such */}
-      {card.answers ? <p className="mb-2 text-sm" data-research-answers="1"><span className="text-muted">This card answers: </span>{card.answers}</p> : null}
+      {card.answers && card.answers.trim() !== (card.question ?? "").trim() ? <p className="mb-2 text-sm" data-research-answers="1"><span className="text-muted">This card answers: </span>{card.answers}</p> : null}
       <FindingCard card={{ ...card, inputs_words: inputs }} roundup={false} files={false} />
       {card.headline ? (
         <p className="mt-3 text-sm" data-research-headline={card.headline.key}>
