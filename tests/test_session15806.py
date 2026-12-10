@@ -407,6 +407,35 @@ class Hub(unittest.TestCase):
         self.assertEqual(self.run_q("What was the day-ahead price at SP15 and NP15 in 2025?")["id"], "research_refusal")
 
 
+class WindSolar(unittest.TestCase):
+    """Chain 840 (D2, the sixty's s14): a grid's wind or solar in a month, EIA-930, local standard time, 99 percent of hours."""
+
+    def run_q(self, q, drop=0):
+        import engine
+        import pandas as pd
+        hours = pd.date_range("2026-03-01 06:00", "2026-04-01 06:00", freq="h", inclusive="left", tz="UTC")[drop:]
+        with tempfile.TemporaryDirectory() as d:
+            with open(os.path.join(d, "eia930_ba_wind_solar_hourly.csv"), "w", encoding="utf-8", newline="\n") as f:
+                f.write("# Retrieved: 20261210T200640Z (UTC) by a test fixture\nentity,variable,ts_utc,value,unit,freq,source,retrieved_at\n")
+                for i, t in enumerate(hours):
+                    f.write(f"eia930:ERCO,net_generation_wind_mw,{t.strftime('%Y-%m-%dT%H:00:00Z')},{10000 + (i % 24) * 100},MW,PT1H,eia,2026-12-10T20:06:40Z\n")
+                    f.write(f"eia930:ERCO,net_generation_solar_mw,{t.strftime('%Y-%m-%dT%H:00:00Z')},5000,MW,PT1H,eia,2026-12-10T20:06:40Z\n")
+            return engine.answer(q, in_dir=d, checks=False, log=lambda *a: None)
+
+    def test_a_month_named(self):
+        c = self.run_q("What was ERCOT's average hourly wind generation in March 2026, in MW?")
+        self.assertEqual(c["id"], "wind_solar_month")
+        n = c["numbers"]
+        self.assertEqual(n["hours"], 744)
+        self.assertAlmostEqual(n["mean_mw"], 11150, places=3)       # 10,000 plus the mean of 0 to 2,300
+        self.assertAlmostEqual(n["total_gwh"], 8295.6, places=3)
+        self.assertEqual(n["max_mw"], 12300)
+
+    def test_too_few_hours_or_both_sources_refused(self):
+        self.assertEqual(self.run_q("What was ERCOT's average hourly wind generation in March 2026?", drop=24)["id"], "research_refusal")
+        self.assertEqual(self.run_q("How much wind and solar did ERCOT generate in March 2026?")["id"], "research_refusal")
+
+
 class Page(unittest.TestCase):
     def test_the_twenty_on_the_internal_page(self):
         site = os.path.join(ROOT, "site")
