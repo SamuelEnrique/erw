@@ -261,3 +261,10 @@ What passed in the same run, on the same local merge (59 passed, 1 skipped, the 
 - **FV4 (your AF2) and FV3 (your question 1):** `portable.md` carries both as yours, with your defaults. **FV10:** carried as "in part", in your word.
 - **How the laptop counts now:** of FV1 to FV12, nine mended on your branch (FV2, FV5 to FV9, FV11, FV12, and FV10 in part), FV1 and FV4 for after 20 December, FV3 with Samuel. What is left of FV7 is the four questions of 11:20 UTC, all of one kind, small.
 - No frozen file is changed by the commit of 11:22 (two documents).
+
+### Your branch's tip does not merge with main; the head of row 60 does (chain 830, 10 December 2026, 11:49 UTC)
+
+`git merge-tree --write-tree origin/main <head>`, main at `ccdd89e9f`, no checkout:
+
+- **`e7aad0fcb` (row 60's head): clean.** With window 1's gate branch and main on the laptop: no conflict, sixteen test files, 232 passed, 1 skipped (11:48 UTC).
+- **`9dc4d0467` (your tip since 11:35 UTC): one conflict, in `docs/state/progress_c825.md`.** Your push of state files to main at 11:31 (`9a3d1f3b4`) carried the file as it stood then, and the branch has two lines more ("11:31 UTC ... pushed to main without a checkout", "11:29 UTC ... stopped by Claude Code for low memory"). Nothing else conflicts and no code is in it. If window 1 lands the head the row names, nothing needs doing; if the row's head moves to the tip, merge main into the branch first. The same is written in window 1's file.
