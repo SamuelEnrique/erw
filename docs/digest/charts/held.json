@@ -44,6 +44,15 @@
   "table": "eurostat_solid_fuels_monthly",
   "value": 49302.0
  },
+ "scan-record-2392bf9618b3": {
+  "fact": "eurostat_oil:DE:O4600 flow:INTMARB: 35,732 t in August 2026, the lowest monthly value held since January 2016. The record until now was 87,904 t, in February 2024.",
+  "held_on": "2026-12-10",
+  "jump_pct": 59.4,
+  "old_record": 87904.0,
+  "series_key": "entity=eurostat_oil:DE:O4600|variable=flow:INTMARB|market=|node=Oil products: International maritime bunkers|freq=P1M",
+  "table": "eurostat_oil_monthly",
+  "value": 35732.0
+ },
  "scan-record-295925a6435d": {
   "fact": "eia861m:11251:NE industrial_revenue: USD 6,033,000 in July 2026, the highest monthly value held since January 2017. The record until now was USD 4,719,000, in August 2022.",
   "held_on": "2026-10-22",
@@ -52,6 +61,15 @@
   "series_key": "entity=eia861m:11251:NE|variable=industrial_revenue|market=|node=Loup River Public Power Dist|freq=P1M",
   "table": "eia861m_utility_sales_monthly",
   "value": 6033000.0
+ },
+ "scan-record-2de174c47ded": {
+  "fact": "eurostat_oil:DE:O4600 flow:GD_PI: 754,867 t in August 2026, the lowest monthly value held since January 2016. The record until now was 1,123,109 t, in September 2023.",
+  "held_on": "2026-12-10",
+  "jump_pct": 32.8,
+  "old_record": 1123109.0,
+  "series_key": "entity=eurostat_oil:DE:O4600|variable=flow:GD_PI|market=|node=Oil products: Gross deliveries to petrochemical industry|freq=P1M",
+  "table": "eurostat_oil_monthly",
+  "value": 754867.0
  },
  "scan-record-35abdf80b717": {
   "fact": "eia_padd_movements:M_EPOORDO_BMV_R50-R30_MBBL tanker_barge_receipts: 2,332.0 kbbl in July 2026, the highest monthly value held since January 2016. The record until now was 1,602.0 kbbl, in April 2024.",
@@ -152,6 +170,15 @@
   "table": "eia861m_utility_sales_monthly",
   "value": 91379900.0
  },
+ "scan-record-5a07ccefe71c": {
+  "fact": "Net generation from other gases in Indiana: 50,779 MWh in August 2026, the lowest monthly value held since January 2001. The record until now was 88,633 MWh, in May 2009.",
+  "held_on": "2026-12-10",
+  "jump_pct": 42.7,
+  "old_record": 88632.91,
+  "series_key": "entity=eia:generation:IN:OOG|variable=net_generation|market=|node=|freq=P1M",
+  "table": "eia_state_generation_monthly",
+  "value": 50779.25
+ },
  "scan-record-5c2546cca358": {
   "fact": "onrr_revenue:federal:onshore:38023_divide:royalties:oil_gas:gas:pipeline_fuel_loss revenue: USD -441.2 in August 2026, the lowest monthly value held since January 2020. The record until now was USD 0.2400, in December 2020.",
   "held_on": "2026-10-23",
@@ -215,6 +242,24 @@
   "table": "onrr_revenue_monthly",
   "value": 7794.49
  },
+ "scan-record-6a4bb05ecabf": {
+  "fact": "eurostat_elec:HU net_production:N9000: 522,716 MWh in August 2026, the lowest monthly value held since January 2016. The record until now was 957,498 MWh, in August 2022.",
+  "held_on": "2026-12-10",
+  "jump_pct": 45.4,
+  "old_record": 957498.0,
+  "series_key": "entity=eurostat_elec:HU|variable=net_production:N9000|market=|node=Nuclear fuels and other fuels n.e.c.|freq=P1M",
+  "table": "eurostat_electricity_monthly",
+  "value": 522716.0
+ },
+ "scan-record-6ac0d6c9f7ad": {
+  "fact": "eurostat_oil:FI:O4661XR5230B flow:STATDIFF: -57,000 t in September 2026, the lowest monthly value held since January 2020. The record until now was -36,000 t, in July 2020.",
+  "held_on": "2026-12-10",
+  "jump_pct": 58.3,
+  "old_record": -36000.0,
+  "series_key": "entity=eurostat_oil:FI:O4661XR5230B|variable=flow:STATDIFF|market=|node=Kerosene-type jet fuel (excluding biofuel portion): Statistical differences|freq=P1M",
+  "table": "eurostat_oil_monthly",
+  "value": -57000.0
+ },
  "scan-record-6db88727a0a0": {
   "fact": "onrr_revenue:federal:onshore:22085_sabine:other_revenues:oil_gas:oil_gas_pre_production:none revenue: USD -1,974.5 in August 2026, the lowest monthly value held since February 2014. The record until now was USD -1,357.0, in May 2023.",
   "held_on": "2026-10-23",
@@ -268,6 +313,15 @@
   "series_key": "entity=eurostat_gas_imports:IT:G3000:SI|variable=imports|market=|node=IT G3000 from SI|freq=P1M",
   "table": "eurostat_gas_imports_monthly",
   "value": 703738.889
+ },
+ "scan-record-835b3c19a312": {
+  "fact": "eurostat_oil:DE:O4600 flow:BKFLOW: 169,460 t in August 2026, the lowest monthly value held since January 2016. The record until now was 229,000 t, in October 2018.",
+  "held_on": "2026-12-10",
+  "jump_pct": 26.0,
+  "old_record": 229000.0,
+  "series_key": "entity=eurostat_oil:DE:O4600|variable=flow:BKFLOW|market=|node=Oil products: Backflows|freq=P1M",
+  "table": "eurostat_oil_monthly",
+  "value": 169460.0
  },
  "scan-record-87071d13c5fa": {
   "fact": "eia_petroleum_snd:MGFSCP21 stock_change: 3,958.0 kbbl in June 2026, the highest monthly value held since January 2015. The record until now was 821.0 kbbl, in June 2015.",
@@ -323,6 +377,15 @@
   "table": "eurostat_crude_imports_monthly",
   "value": 10016.0
  },
+ "scan-record-a95a087cdfe0": {
+  "fact": "eurostat_oil:BG:O4600 flow:IMP: 62,448 t in August 2026, the lowest monthly value held since January 2016. The record until now was 91,325 t, in May 2024.",
+  "held_on": "2026-12-10",
+  "jump_pct": 31.6,
+  "old_record": 91325.0,
+  "series_key": "entity=eurostat_oil:BG:O4600|variable=flow:IMP|market=|node=Oil products: Imports|freq=P1M",
+  "table": "eurostat_oil_monthly",
+  "value": 62448.0
+ },
  "scan-record-a9bb95ae6ed0": {
   "fact": "eurostat_oil:SK:O4630 flow:TO_RPI_RO: 53,240 t in June 2026, the highest monthly value held since January 2016. The record until now was 20,000 t, in January 2018.",
   "held_on": "2026-11-06",
@@ -332,6 +395,24 @@
   "table": "eurostat_oil_monthly",
   "value": 53240.0
  },
+ "scan-record-b521162e2379": {
+  "fact": "eurostat_crude_imp:DE:NL imports: 96,056 t in August 2026, the highest monthly value held since January 2016. The record until now was 53,650 t, in August 2019.",
+  "held_on": "2026-12-10",
+  "jump_pct": 79.0,
+  "old_record": 53650.0,
+  "series_key": "entity=eurostat_crude_imp:DE:NL|variable=imports|market=|node=Crude oil imports from Netherlands|freq=P1M",
+  "table": "eurostat_crude_imports_monthly",
+  "value": 96056.0
+ },
+ "scan-record-bb3608ec2f12": {
+  "fact": "eurostat_oil:DE:O4671XR5220B flow:IT: 43,010 t in August 2026, the highest monthly value held since January 2016. The record until now was 29,796 t, in April 2020.",
+  "held_on": "2026-12-10",
+  "jump_pct": 44.3,
+  "old_record": 29796.0,
+  "series_key": "entity=eurostat_oil:DE:O4671XR5220B|variable=flow:IT|market=|node=Gas oil and diesel oil (excluding biofuel portion): Interproduct transfers|freq=P1M",
+  "table": "eurostat_oil_monthly",
+  "value": 43010.0
+ },
  "scan-record-c042c99bf3cf": {
   "fact": "eia_petroleum_exports:NUS-NDR:EPLLPA exports_per_day: 105.0 kbbl/d in July 2026, the highest monthly value held since January 2015. The record until now was 60.00 kbbl/d, in December 2020.",
   "held_on": "2026-10-23",
@@ -340,6 +421,15 @@
   "series_key": "entity=eia_petroleum_exports:NUS-NDR:EPLLPA|variable=exports_per_day|market=|node=DOM, Propane|freq=P1M",
   "table": "eia_petroleum_exports_by_destination",
   "value": 105.0
+ },
+ "scan-record-c2413398b5e6": {
+  "fact": "caiso:7820_TL 230S_OVERLOAD_NG|Base Case hours_bound (caiso_dam): 313.0 count in September 2026, the highest monthly value held since November 2015. The record until now was 231.0 count, in March 2019.",
+  "held_on": "2026-12-10",
+  "jump_pct": 35.5,
+  "old_record": 231.0,
+  "series_key": "entity=caiso:7820_TL 230S_OVERLOAD_NG|Base Case|variable=hours_bound|market=caiso_dam|node=|freq=P1M",
+  "table": "constraints_binding_monthly",
+  "value": 313.0
  },
  "scan-record-c5301cbcf246": {
   "fact": "eurostat_crude_imp:BE:OM imports: 111,500 t in August 2026, the highest monthly value held since January 2016. The record until now was 24,500 t, in June 2023.",
@@ -376,6 +466,15 @@
   "series_key": "entity=eia861m:12341:IA|variable=commercial_revenue|market=|node=MidAmerican Energy Co|freq=P1M",
   "table": "eia861m_utility_sales_monthly",
   "value": 73084612.0
+ },
+ "scan-record-d9d3fc73b005": {
+  "fact": "Retail electricity sales in New York, industrial: 725,123 MWh in August 2026, the lowest monthly value held since January 2001. The record until now was 1,028,987 MWh, in May 2009.",
+  "held_on": "2026-12-10",
+  "jump_pct": 29.5,
+  "old_record": 1028986.97,
+  "series_key": "entity=eia:retail_sales:NY:IND|variable=retail_sales|market=|node=|freq=P1M",
+  "table": "eia_retail_sales_monthly",
+  "value": 725122.54
  },
  "scan-record-da832520dda2": {
   "fact": "eia:N9102MX2 import_volume: 2,308.0 MMcf in September 2026, the highest monthly value held since January 2015. The record until now was 960.0 MMcf, in July 2018.",
@@ -439,6 +538,24 @@
   "series_key": "entity=eia:generation:WY:NG|variable=net_generation|market=|node=|freq=P1M",
   "table": "eia_state_generation_monthly",
   "value": 1060503.7
+ },
+ "scan-record-e7478ce85e5b": {
+  "fact": "onrr_revenue:federal:onshore:08123_weld:royalties:oil_gas:gas:pipeline_fuel_loss revenue: USD -50,149 in August 2026, the lowest monthly value held since April 2015. The record until now was USD -13,347, in August 2024.",
+  "held_on": "2026-12-10",
+  "jump_pct": 275.7,
+  "old_record": -13346.95,
+  "series_key": "entity=onrr_revenue:federal:onshore:08123_weld:royalties:oil_gas:gas:pipeline_fuel_loss|variable=revenue|market=|node=Weld, Colorado: Royalties, Gas, Pipeline Fuel/Loss|freq=P1M",
+  "table": "onrr_revenue_monthly",
+  "value": -50149.27
+ },
+ "scan-record-f4dd7ba1dea0": {
+  "fact": "eurostat_crude_imp:DE:AE imports: 402,680 t in August 2026, the highest monthly value held since January 2016. The record until now was 289,931 t, in October 2023.",
+  "held_on": "2026-12-10",
+  "jump_pct": 38.9,
+  "old_record": 289931.0,
+  "series_key": "entity=eurostat_crude_imp:DE:AE|variable=imports|market=|node=Crude oil imports from United Arab Emirates|freq=P1M",
+  "table": "eurostat_crude_imports_monthly",
+  "value": 402680.0
  },
  "scan-record-fb374da4cb65": {
   "fact": "eia_product_supplied:MGAUPP31 product_supplied: -338.0 kbbl in June 2026, the lowest monthly value held since January 2017. The record until now was -18.00 kbbl, in November 2023.",
