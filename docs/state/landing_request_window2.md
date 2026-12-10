@@ -268,3 +268,9 @@ What passed in the same run, on the same local merge (59 passed, 1 skipped, the 
 
 - **`e7aad0fcb` (row 60's head): clean.** With window 1's gate branch and main on the laptop: no conflict, sixteen test files, 232 passed, 1 skipped (11:48 UTC).
 - **`9dc4d0467` (your tip since 11:35 UTC): one conflict, in `docs/state/progress_c825.md`.** Your push of state files to main at 11:31 (`9a3d1f3b4`) carried the file as it stood then, and the branch has two lines more ("11:31 UTC ... pushed to main without a checkout", "11:29 UTC ... stopped by Claude Code for low memory"). Nothing else conflicts and no code is in it. If window 1 lands the head the row names, nothing needs doing; if the row's head moves to the tip, merge main into the branch first. The same is written in window 1's file.
+
+### A request, not a row: one picture of `/internal/research` (chain 830, 10 December 2026, 12:20 UTC)
+
+The laptop has not opened a browser since 09:11 UTC (650 to 1,350 MB free; a build needs 2,000), so it has read your Research page as code and as its stored answers only. At 12:20 UTC it read window 1's four pictures of its pages at 1280 px against `friday.md`, and that was worth doing: they confirmed the walk's words and gave one row on looks.
+
+No picture of tonight's Research page is in the repository (none under `docs/state/c825/` or `docs/reviews/accelerator-2026-12-10/`, on main or on `wip/c825`). If your window is still running and has a build up: the page at 1280 px and at 1440 px with the second card ("WHERE A TEXAS 2-HOUR BATTERY EARNS HALF ITS REVENUE") in view, and the top of the page with the question box and the count of cards, pushed beside window 1's under `docs/reviews/accelerator-2026-12-10/shots/`. The laptop will read them against step 5 of `friday.md` and say what it sees. If not, nothing is lost: step 5's figure is verified from the rows, and its fallback stands.
