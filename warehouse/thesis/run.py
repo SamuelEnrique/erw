@@ -3738,7 +3738,7 @@ def out_of_scope(r, niche, sc, players, rounds, changed, log):
     if rec and getattr(r, "client", None) is None:      # assembled again: the run's own answers, by company and by event
         out_c = {n: rec["companies"][p["name"]][1] for n, p in enumerate(players, 1) if (rec.get("companies") or {}).get(p["name"], [True])[0] is False}
         out_e = {n: rec["events"][e["text"]["text"][:160]][1] for n, e in enumerate(changed, 1) if (rec.get("events") or {}).get(e["text"]["text"][:160], [True])[0] is False}
-        return _scope_apply(players, rounds, changed, out_c, out_e, log)
+        return _scope_apply(players, rounds, changed, out_c, stage_keeps(r, changed, out_e, log), log)
     lines = "\n".join(f"- in: {clean(x.get('item', ''))}" for x in sc.get("in_scope") or []) + "\n" + \
         "\n".join(f"- out: {clean(x.get('item', ''))}" for x in sc.get("out_of_scope") or [])
     comp = "\n".join(f"{n}. {p['name']}: {p.get('kind', '')}; {p.get('role', '') if isinstance(p.get('role'), str) else ''}" for n, p in enumerate(players, 1))
@@ -3757,7 +3757,24 @@ def out_of_scope(r, niche, sc, players, rounds, changed, log):
     out_e = {x["n"]: clean(x.get("why", "")) for x in got.get("events") or [] if isinstance(x.get("n"), int) and x.get("in_scope") is False}
     r.scope_record = {"companies": {p["name"]: [n not in out_c, out_c.get(n, "")] for n, p in enumerate(players, 1)},
                       "events": {e["text"]["text"][:160]: [n not in out_e, out_e.get(n, "")] for n, e in enumerate(changed, 1)}}
-    return _scope_apply(players, rounds, changed, out_c, out_e, log)
+    return _scope_apply(players, rounds, changed, out_c, stage_keeps(r, changed, out_e, log), log)
+
+
+_RULE_KIND = re.compile(r"^(?:order or decision|law, tax guidance|market design)")
+
+
+def stage_keeps(r, changed, out_e, log):
+    """Chain 845 (storage run 9406ae: the scope check left Treasury's Notice 2026-15 out of the year's list, "regulatory
+    in nature and does not describe an event"; the stage had read it on the IRS's page and ranked it first): an order, a
+    law, a tax guidance or a market rule the stage ranked first is the niche's own, and the scope check, which reads the
+    line alone, does not leave it out."""
+    events = [y for y in getattr(r, "year_events", None) or [] if int(y.get("rank") or 3) == 1 and _RULE_KIND.match(str(y.get("kind") or ""))]
+    kept = dict(out_e)
+    for n, e in enumerate(changed, 1):
+        if n in kept and any(y["date"][:7] == e["date"][:7] and set(y.get("ids") or []) & set(e["text"]["sources"]) for y in events):
+            log(f"    last twelve months: the scope check placed a rule the stage ranked first outside ({kept[n][:80]}); it stays: {e['text']['text'][:90]!r}")
+            del kept[n]
+    return kept
 
 
 def _scope_apply(players, rounds, changed, out_c, out_e, log):

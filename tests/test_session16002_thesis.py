@@ -266,6 +266,17 @@ class OneLineAnEventAndNoRemarks(unittest.TestCase):
         self.assertEqual(got[0]["text"]["sources"], ["S15", "S41", "S2"])
         self.assertEqual(len(said), 1)
 
+    def test_a_rule_the_stage_ranked_first_is_not_left_out_by_the_scope_check(self):
+        class Run:
+            year_events = [{"date": "2026-02-12", "rank": 1, "kind": "law, tax guidance or tariff", "ids": ["S19"]},
+                           {"date": "2026-08", "rank": 1, "kind": "private round or project finance", "ids": ["S75"]}]
+        line = lambda d, t, s: {"date": d, "text": {"text": t, "sources": s}}      # noqa: E731
+        changed = [line("2026-02-12", "The Treasury and the Internal Revenue Service issued Notice 2026-15.", ["S19"]),
+                   line("2026-08", "Base Power: Series D, USD 1 billion.", ["S75"])]
+        said = []
+        self.assertEqual(R.stage_keeps(Run(), changed, {1: "regulatory in nature", 2: "home batteries"}, said.append), {2: "home batteries"})
+        self.assertEqual(len(said), 1)
+
     def test_a_remark_about_the_notes_is_no_investor(self):
         self.assertEqual(R.no_remark_parts("HSBC (arranged the debt facility); equity investors not named in this passage"), "HSBC (arranged the debt facility)")
         self.assertEqual(R.no_remark_parts("HSBC Bank USA; SMBC"), "HSBC Bank USA; SMBC")
