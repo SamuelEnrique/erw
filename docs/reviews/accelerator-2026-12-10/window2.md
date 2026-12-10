@@ -4,7 +4,7 @@ Short bullets, kept current. Everything here is in the internal view only. Writt
 
 ## Money
 
-- Cap: USD 30 (your line of 10 December). No new run at USD 27. Spent so far: USD 0.
+- Cap: USD 30 (your line of 10 December). No new run at USD 27. Spent so far: USD 2.68 at 09:14 UTC (four Thesis Builder runs, each USD 0.66 to 0.70 and 3.3 to 3.5 minutes).
 
 ## Why the reports of 4 to 6 December failed (part A1)
 
