@@ -2,10 +2,12 @@
 
 Energy Research Warehouse (ERW). Kept current through the night; newest state first. Session 15400, begun 08:26 UTC on 10 December 2026 (00:26 PST). Step by step: `docs/state/progress_c830.md`.
 
-## Where it stands (08:45 UTC)
+## Where it stands (09:19 UTC)
 
 - **Part A is done:** the count, the one screen, and the two new sections of `docs/positioning.md`.
-- **Part B (the Friday walk) is next,** then part C (a reader's own file), then part D.
+- **Part B (the Friday walk): walked for everything that exists,** eleven fault rows written for windows 1 and 2, and [`friday.md`](friday.md) written. Still to see in a browser: window 1's CO2 row (the laptop is short of memory for a second build just now), and the two pages not pushed yet (Decisions, Research's typed question).
+- **Part C (a reader's own file): the code and its 43 tests are on the branch `wip/c830-own-file`.** The whole suite is still to run before the row for window 1.
+- **Part D** after those.
 - The laptop began on battery at 17 percent; it has been on AC since about 08:38 UTC.
 
 ## The three counts, and the file that recounts them
@@ -22,13 +24,13 @@ Recount: `python docs/reviews/accelerator-2026-12-10/build_difference.py --check
 2. "Four of five of our public tables, 506 of 601, come from sources PUDL's pages do not list; they are the market and the rules around it, not the forms."
 3. "None of our 33 price and congestion tables, 8 ancillary service tables or 15 queue tables comes from a source PUDL lists; Grid Status covers much of that ground, faster and at the node."
 4. "On neither's pages did we find what a large load is asked to sign: 12 tables of large-load rules and tariffs, read filing by filing."
-5. "The tables are there to end in a decision: 11 tables behind what a battery or a generator earns and what a datacenter pays, with no counterpart found on either's pages. What we do not have yet is PUDL's strength: a released version anyone can cite."
+5. "The tables are there to end in a decision: 11 tables behind what a battery or a generator earns and what a datacenter pays, with no counterpart found on either's pages. What we do not have yet is PUDL's strength: a released version of the whole warehouse that anyone can cite; one starter table is released."
 
 Each with its count: `difference.md`, section 5.
 
 ## Where a neighbor is ahead (say it before they do)
 
-- **PUDL: a release a paper can cite** (a DOI for each stable release). The ERW has no released version. This is the weakest row of the comparison.
+- **PUDL: a release a paper can cite** (a DOI for each stable release, of everything it holds). The ERW's released version (v1.0) holds one starter table; the rest of the warehouse is in no released version. This is the weakest row of the comparison. (Corrected at 08:47 UTC: the first writing said "no released version", from `docs/platform-tools.md`, tool 19, which is behind `package/README.md`.)
 - **PUDL: the forms in depth.** 2001 to 2025 for EIA-860 and 861, CEMS from 1995, FERC Form 1, the Electric Quarterly Reports in the open. The ERW's EIA-860 is a snapshot and its monthly EIA-923 is 2025 alone.
 - **PUDL: users and funders it can name.** The ERW can name none.
 - **Grid Status: the node, the minute, nine grid operators, an API and since 23 November an MCP server.**
@@ -43,11 +45,26 @@ Each with its count: `difference.md`, section 5.
 
 ## The faults found on the walk, worst first
 
-Part B is not walked yet. This section is filled as it is.
+Walked on a local build of main on 10 December (09:02 to 09:11 UTC), the internal view. Each is a row for the window that owns the page; the laptop changed nothing. **Mended so far: none** (written 09:19 UTC; this line is kept current).
+
+1. **Two NPVs for one scenario on the battery tab, and no line joining them** (FW1, window 1). Scenario A reads USD -58.39 million; the after-tax panel under it reads USD -40.67 million. They are one model: with the credit off, a tax-paying owner and no bonus depreciation the panel prints USD -58.39 million to the cent. The page does not say so. Open.
+2. **"Credit sold at USD 1.0120 per dollar"** (FW2, window 1): the panel's third table when the credit's price is typed as 0.92. Open.
+3. **Thesis Builder's "Finished reports" are not finished** (FV1, window 2): three reports of 5 and 6 December, none over the bar, the first opening with a figure from the reactor table window 2 corrected tonight. Open.
+4. **The after-tax panel takes any input** (FW3, window 1): a price of -1 or 1.5, a state rate of 150, a qualified investment of 500 percent (an NPV above zero beside an IRR of -54.5 percent). Open.
+5. **IRR "none" for two different cases, and an IRR of 100.6 percent on no equity** (FW4, window 1). Open.
+6. **The battery tab is wider than a 1280 px window in the internal view** (FW5, window 1): 1,321 px. Use 1440 px or wider on Friday until it is mended. Open.
+7. **Thesis Builder's runs list** (FV3, window 2): 70 rows, six failed, one "Running" since 4 December. Open.
+8. **A lead sentence no person would write** (FV2, window 2): "up from 8,749 MW in 1997, a rise of 6,186%". Open.
+9. **Small words on the battery tab** (FW6, window 1): "1 years", "-0.00", session numbers shown to a reader. Open.
+10. **The validator passes a file whose header names `value` twice** (FW7, window 1), found while writing part C. Open.
+
+On frozen reviewer pages, for after 20 December (listed in `friday.md`, nothing changed): Ask's second example says "By Berkeley Lab's count" and returns the ERW's own median (48.7 months against Berkeley Lab's 48.05; window 2 found the table's fault tonight); Ask's stored answer cites a table held since 21 October; the heading "Finished reports"; "Companies 0, PitchBook pending" on 55 of 70 runs.
 
 ## The walk
 
-`docs/reviews/accelerator-2026-12-10/friday.md` (not written yet).
+[`friday.md`](friday.md): the five-minute path in six steps, with what not to click. Three of its steps are walked and written (the battery decision, the same after tax, Ask); the CO2 row is checked from window 1's files and waits for a browser read; the decision record and Research's typed answer wait for windows 1 and 2 to push them. It is read again at the end of the night.
+
+**The one sentence for the room, from the walk:** at last year's prices the default battery (100 MW, 4 hours, ERCOT) does not pay back, with or without the credit, and the page says so. With 2023's prices it does (NPV USD 170.06 million). A tool that says no, and shows which assumption turns it to yes, is what the path shows.
 
 ## Yes or no (each default applies after 24 hours of silence)
 
