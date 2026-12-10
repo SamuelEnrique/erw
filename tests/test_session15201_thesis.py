@@ -68,7 +68,7 @@ class Counts(unittest.TestCase):
 class Titles(unittest.TestCase):
     def test_a_rise_over_a_level_series_is_written_again(self):
         self.assertEqual(R.title_direction("Count of operating U.S. reactors ticks up from its low", REACTORS, log, "trend 2 title"),
-                         "Reactors operating at the year's end held level in 2026")
+                         "Reactors operating at the year's end did not change in 2026")      # chain 845: was "held level in 2026"
 
     def test_a_title_that_agrees_with_its_series_stays(self):
         self.assertEqual(R.title_direction("Nuclear capacity edges up", CAPACITY, log, "t"), "Nuclear capacity edges up")

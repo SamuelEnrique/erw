@@ -284,6 +284,19 @@ class Stage(unittest.TestCase):
                              "sources": [{"url": "https://www.prnewswire.com/news-releases/x.html", "title": "t", "passages": ["p"]}]}]}
         self.assertNotIn("PJM", EV.register(r, store, TODAY)[0]["what"])
 
+    def test_a_held_grids_own_figure_is_not_offered_and_its_page_is_no_reference(self):
+        r = Stand([], [])
+        auction = {"date": "2026-07-14", "what": "PJM Interconnection announced its 2028/2029 Base Residual Auction cleared 525 MW of uprates.", "kind": EV.KINDS[0],
+                   "rank": 2, "parties": "PJM Interconnection",
+                   "sources": [{"url": "https://www.pjm.com/-/media/2026-releases/20260714-pjm-capacity-auction-procures-138318-mw.pdf", "title": "t", "passages": ["p"]}]}
+        rule = {"date": "2026-04-16", "what": "PJM Interconnection filed its co-location rules with the Federal Energy Regulatory Commission.", "kind": EV.KINDS[0],
+                "rank": 1, "parties": "PJM Interconnection",
+                "sources": [{"url": "https://www.pjm.com/-/media/2026-releases/20260714-pjm-capacity-auction-procures-138318-mw.pdf", "title": "t", "passages": ["p"]},
+                            {"url": "https://www.utilitydive.com/news/pjm-files/1/", "title": "PJM files co-location rules", "passages": ["p"]}]}
+        got = EV.register(r, {"events": [auction, rule]}, TODAY)
+        self.assertEqual([e["date"] for e in got], ["2026-04-16"])
+        self.assertEqual([s["url"] for s in r.sources.values()], ["https://www.utilitydive.com/news/pjm-files/1/"])
+
     def test_what_a_cut_figure_leaves_is_mended_or_not_kept(self):
         broken = "Meta entered into agreements for more than 2,600 megawatts, including of operating output and 433 MW of uprates at Perry."
         self.assertFalse(EV.whole_sentence(broken))

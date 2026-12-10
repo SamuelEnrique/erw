@@ -2212,7 +2212,8 @@ def title_direction(title, s, log=None, where=""):
     what = clean(s.get("title", ""))
     what = re.sub(r",\s*(?:United States|US|U\.S\.)(?:,.*)?$", "", what).strip()
     what = re.sub(r"\s*\([^)]*\)$", "", what).strip()      # chain 825: the unit is the chart's, not the title's
-    verb = "held level" if flat else ("rose" if d > 0 else "fell")
+    # chain 845 (a reader of nuclear try 4: "... approved in total held level in 2025" is not an English sentence)
+    verb = "did not change" if flat else ("rose" if d > 0 else "fell")
     annual = str(s.get("freq", "")).lower() in ("p1y", "annual", "a", "yearly")
     on_day = not annual and bool(re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(last[0])[:10]))
     year = str(last[0])[:4] if annual else day_words(str(last[0])[:10]) if on_day else str(last[0])

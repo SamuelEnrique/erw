@@ -338,6 +338,7 @@ _BROKEN = re.compile(r"\d-(?!\d)[.,; ]|\s[.,;]|\(\s*\)|\b(?:on|of|to|for|at|in|b
 # and the sentence says nothing a grid measures (a price, an auction, a queue, load, a record).
 _HELD_PLACE = re.compile(r",?\s+(?:in|within|across|on|inside)\s+(?:the\s+)?(?:PJM|MISO|Midcontinent ISO|Midcontinent Independent System Operator|NYISO|New York ISO|"
                          r"ISO-NE|ISO New England|SPP|Southwest Power Pool)(?:\s+Interconnection)?(?:\s+(?:region|footprint|grid|territory|market|system|area))?\b")
+_HELD_HOST = re.compile(r"(?:^|\.)(?:pjm\.com|misoenergy\.org|nyiso\.com|iso-ne\.com|spp\.org)$")
 _HELD_ADJ = re.compile(r"\b(?:PJM|MISO|NYISO|ISO-NE|SPP)\s+(?=(?:nuclear\s+|power\s+)?(?:units?|reactors?|plants?|sites?|stations?)\b)")
 _HELD_NAME = re.compile(r"\b(?:PJM|MISO|Midcontinent|NYISO|New York ISO|ISO-NE|ISO New England|SPP|Southwest Power Pool)\b")
 _GRID_MEASURES = re.compile(r"\bper\b|%|\bpercent|\bprices?\b|\bauctions?\b|\bcleared\b|\bqueues?\b|\bload\b|\bdemand\b|\bpeak\b|\bforecasts?\b|\brecord\b|\bcapacity market\b"
@@ -754,10 +755,17 @@ def register(r, store, today=None):
     for e in store.get("events") or []:
         if not in_span(e["date"], today):
             continue
+        what = place_only(e["what"], e.get("parties", ""))
+        if _HELD_NAME.search(what) and re.search(r"\d", what):
+            # a held grid's own figure (an auction's megawatts): the writer would cut the sentence, and its page would
+            # stand among the references with the figure in its title or address (a reader of nuclear try 4)
+            continue
         ids = []
         for s in e["sources"]:
             if not primary_kind(s["url"], e.get("parties", "")):      # primary by the rule as it stands today
                 continue
+            if _HELD_HOST.search(host_of(s["url"])) and re.search(r"\d{3}", s["url"].split("/", 3)[-1] + " " + (s.get("title") or "")):
+                continue      # a held grid's own page whose address or title carries a figure is not made a reference
             sid = None
             for passage in (s.get("passages") or [None]):
                 sid = r.source(s["url"], s.get("title", ""), s.get("page_age", ""), passage)
@@ -765,7 +773,7 @@ def register(r, store, today=None):
                 r.sources[s["url"]]["retrieved"] = s.get("retrieved") or r.sources[s["url"]]["retrieved"]
                 ids.append(sid)
         if ids:
-            out.append({"date": e["date"], "what": place_only(e["what"], e.get("parties", "")), "kind": e["kind"], "rank": int(e.get("rank") or 3),
+            out.append({"date": e["date"], "what": what, "kind": e["kind"], "rank": int(e.get("rank") or 3),
                         "ids": list(dict.fromkeys(ids))})
     return out
 
