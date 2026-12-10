@@ -36,7 +36,7 @@ import research_common as common  # noqa: E402
 
 MODULES = [m for m in ("q_premium_batteries", "q_battery_half_revenue", "q_curtailment_rise", "q_large_loads_texas", "q_flat_load_spread",
                                    "q_gas_storage", "q_crude_states", "q_nuclear_outages", "q_carb_allowance", "q_datacenter_construction",
-                                   "q_crude_stocks", "q_retail_fuel", "q_crude_imports", "q_generation_mix", "q_retail_power", "q_spot_price", "q_lng_exports", "q_peak_demand", "q_battery_capacity", "q_capacity_by_technology", "q_hub_price_year", "q_wind_solar_month", "q_interchange_year", "q_interconnection_time", "q_ercot_battery_month", "q_reserve_margin", "q_wind_solar_share", "q_ercot_hub_price", "q_spp_hub_year", "q_queue_mw", "q_curtailment_year", "q_nuclear_outage_day", "q_premium_years")   # chain 840, part D2: the twenty's weakest subject, oil
+                                   "q_crude_stocks", "q_retail_fuel", "q_crude_imports", "q_generation_mix", "q_retail_power", "q_spot_price", "q_lng_exports", "q_peak_demand", "q_battery_capacity", "q_capacity_by_technology", "q_hub_price_year", "q_wind_solar_month", "q_interchange_year", "q_interconnection_time", "q_ercot_battery_month", "q_reserve_margin", "q_wind_solar_share", "q_ercot_hub_price", "q_spp_hub_year", "q_queue_mw", "q_curtailment_year", "q_nuclear_outage_day", "q_premium_years", "q_grid_notices")   # chain 840, part D2: the twenty's weakest subject, oil
            if os.path.exists(os.path.join(HERE, m + ".py"))]
 import engine_places as ep  # noqa: E402
 # grids whose prices or queues the ERW holds only under a license it does not have (license_status: NYISO, ISO-NE, MISO),

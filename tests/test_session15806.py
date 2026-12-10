@@ -292,6 +292,24 @@ class PremiumYears(unittest.TestCase):
             self.assertIn("a year in progress", c["refusal"])
 
 
+class GridNotices(unittest.TestCase):
+    """Chain 840 (D2, the sixty's c03 and c10): notice-days by kind, only within the period the source covers."""
+
+    def test_covered_or_refused(self):
+        import engine
+        with tempfile.TemporaryDirectory() as d:
+            with open(os.path.join(d, "caiso_grid_emergencies.csv"), "w", encoding="utf-8", newline="\n") as f:
+                f.write("# Retrieved: 20261210T195013Z (UTC) by a test fixture; the report's revision date 10/09/2026\n"
+                        "event_id,event_date,event_type,x_label,x_region\n"
+                        "a,2025-07-01,rmo,RMO,ISO\nb,2025-07-02,rmo,RMO,ISO\nc,2025-09-05,flex_alert,Flex Alert,ISO\nd,2026-08-01,eea_watch,EEA Watch,ISO\n")
+            c = engine.answer("How many grid emergencies did CAISO declare in 2025?", in_dir=d, checks=False, log=lambda *a: None)
+            n = c["numbers"]
+            self.assertEqual(c["id"], "grid_notices")
+            self.assertEqual((n["notice_days"], n["days"], n["kind1"], n["kind1_count"]), (3, 3, "rmo", 2))
+            c = engine.answer("How many grid emergencies did CAISO declare in 2026?", in_dir=d, checks=False, log=lambda *a: None)
+            self.assertIn("covered to 9 October 2026", c["refusal"])
+
+
 class Lng(unittest.TestCase):
     def test_eias_total_not_the_terminals_sum(self):
         import engine
