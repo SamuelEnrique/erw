@@ -39,9 +39,16 @@ if (typeof document !== "undefined") {
 
 type Tick = { v: number; label: string };
 type Tone = "cardinal" | "mark" | "ink";
-export type Note = { i: number; series: number; text: string[]; anchor?: "left" | "right" | "center"; dx?: number; dy?: number; tone?: Tone; at?: "point" | "plot"; px?: number; py?: number; panel?: "gap" };
+export type Note = { i: number; series: number; text: string[]; anchor?: "left" | "right" | "center"; dx?: number; dy?: number; tone?: Tone; at?: "point" | "plot"; px?: number; py?: number; panel?: "gap"; size?: number };
+// two: each panel is one series over its own stretch of time, drawn between its own two frames
+export type PanelSpec = {
+  words: string; x: string[]; values: number[]; xTicks: { i: number; label: string; anchor?: "left" | "right" | "center" }[];
+  from: number; to: number; start?: number; readout?: boolean; refLabel?: string; refAt?: number; notes?: Note[];
+  yMin?: number; yMax?: number; yTicks?: Tick[];
+};
 export type FilmSpec = {
-  id: string; kind: "run" | "bars"; width: number; height: number; frames: number;
+  id: string; kind: "run" | "bars" | "two"; width: number; height: number; frames: number;
+  panels?: PanelSpec[]; split?: number;
   title: string; titleLines: number; source: string;
   safeTop?: number; safeBottom?: number; scale?: number; tickerScale?: number;      // Reels: clear of the app's own controls; larger type
   // run: one or two series over time
@@ -102,6 +109,8 @@ const Shell: React.FC<{ spec: FilmSpec; children: React.ReactNode }> = ({ spec, 
 };
 
 const fmt = (v: number, d: number) => v.toLocaleString("en-US", { minimumFractionDigits: d, maximumFractionDigits: d });
+// a signed figure with its prefix: "+$" and -0.08 read "-$0.08", never "+$-0.08"
+const signed = (prefix: string, v: number, d: number) => (v < 0 && prefix.startsWith("+") ? "-" + prefix.slice(1) + fmt(-v, d) : prefix + fmt(v, d));
 
 // ---- run: time passes across the chart ------------------------------------------------------------------------------------
 const Run: React.FC<{ spec: FilmSpec }> = ({ spec }) => {
@@ -258,4 +267,81 @@ const Bars: React.FC<{ spec: FilmSpec }> = ({ spec }) => {
   );
 };
 
-export const PostFilm: React.FC<{ spec: FilmSpec }> = ({ spec }) => (spec.kind === "bars" ? <Bars spec={spec} /> : <Run spec={spec} />);
+// ---- two: the point first, then the long record under it ---------------------------------------------------------------------
+// The picture of a "now" finding reaches its point only when the line reaches today. Here the first panel holds the last
+// stretch alone and is drawn first (the point by 3.5 s); the second panel then draws the whole record at a constant speed
+// (gentle motion: the eye already has the point and watches how unusual it is). Both panels are on screen from frame 0.
+const Two: React.FC<{ spec: FilmSpec }> = ({ spec }) => {
+  const f = useCurrentFrame();
+  const g = layout(spec);
+  const panels = spec.panels!, tk = spec.ticker!;
+  const x0 = g.L, x1 = g.R;
+  const top = g.plotTop + 8;
+  const wordsH = 48 * g.K;                                            // each panel's own line of words, above it
+  const base1 = top + (g.axisY - top) * (spec.split ?? 0.5) - g.labelH;
+  const tops = [top + wordsH, base1 + g.labelH + 26 * g.K + wordsH];
+  const bases = [base1, g.axisY];
+  const TS = spec.tickerScale ?? 1;
+  const st = panels.map((p, k) => {
+    const n = p.values.length;
+    const pos = interpolate(f, [p.from, p.to], [(p.start ?? 0) * (n - 1), n - 1], cl);
+    const i0 = Math.min(n - 2, Math.floor(pos)), t = pos - i0;
+    const v = p.values[i0] + (p.values[i0 + 1] - p.values[i0]) * t;
+    const X = (i: number) => x0 + (i / (n - 1)) * (x1 - x0);
+    const lo = p.yMin ?? 0, hi = p.yMax ?? spec.yMax!;                // a panel may hold values below zero
+    const Y = (val: number) => bases[k] - ((val - lo) / (hi - lo)) * (bases[k] - tops[k]);
+    let d = "";
+    for (let i = 0; i <= i0; i++) d += `${i ? "L" : "M"}${X(i).toFixed(1)},${Y(p.values[i]).toFixed(1)} `;
+    d += `L${X(pos).toFixed(1)},${Y(v).toFixed(1)}`;
+    return { n, pos, v, X, Y, d, hx: X(pos), ticks: p.yTicks ?? spec.yTicks!, zero: Y(0), dateI: Math.min(n - 1, Math.round(pos)), started: f >= p.from };
+  });
+  const lead = st[tk.series];
+  return (
+    <Shell spec={spec}>
+      <div style={{ position: "absolute", left: g.L, top: g.tickerTop, height: g.tickerH, right: g.L, display: "flex", alignItems: "center", gap: 26 * g.K }}>
+        <span style={{ ...num(96 * g.K * TS, P.cardinal), lineHeight: 1, letterSpacing: -2 }}>{signed(tk.prefix, lead.v, tk.decimals)}{tk.suffix}</span>
+        <span style={{ display: "flex", flexDirection: "column", gap: 4 }}>
+          <span style={{ fontSize: 30 * g.K * TS, fontWeight: 500, lineHeight: 1.15, color: P.ink, whiteSpace: "pre-line" }}>{tk.words}</span>
+          <span style={{ ...num(27 * g.K * TS, P.captions), lineHeight: 1.2 }}>{panels[tk.series].x[lead.dateI]}</span>
+        </span>
+      </div>
+      <svg style={{ position: "absolute", left: 0, top: 0 }} width={1080} height={spec.height}>
+        {panels.map((p, k) => (
+          <g key={k}>
+            {st[k].ticks.map((y) => <line key={y.v} x1={x0} x2={x1} y1={st[k].Y(y.v)} y2={st[k].Y(y.v)} stroke={y.v === 0 ? P.ink : P.rule} strokeWidth={2} />)}
+            <path d={`${st[k].d} L${st[k].hx.toFixed(1)},${st[k].zero.toFixed(1)} L${x0},${st[k].zero.toFixed(1)} Z`} fill={P.cardinal} opacity={0.3} />
+            {spec.ref ? <line x1={x0} x2={x1} y1={st[k].Y(spec.ref.v)} y2={st[k].Y(spec.ref.v)} stroke={P.ink} strokeWidth={2.5} strokeDasharray="10 8" /> : null}
+            <path d={st[k].d} fill="none" stroke={P.cardinal} strokeWidth={(k === 0 ? 6 : 4) * g.K} strokeLinejoin="round" strokeLinecap="butt" />
+            <circle cx={st[k].hx} cy={st[k].Y(st[k].v)} r={(k === 0 ? 11 : 9) * g.K} fill={P.cardinal} stroke={P.fog} strokeWidth={3} />
+          </g>
+        ))}
+      </svg>
+      {panels.map((p, k) => (
+        <React.Fragment key={k}>
+          <Txt x={x0} y={tops[k] - wordsH + 4 * g.K} style={{ fontSize: 30 * g.K, fontWeight: 500, color: P.ink }}>{p.words}</Txt>
+          {p.readout ? (
+            <Txt x={x1} y={tops[k] - wordsH + 6 * g.K} anchor="right" o={st[k].started ? 1 : 0} style={num(26 * g.K, P.captions)}>
+              {p.x[st[k].dateI]}: {signed(tk.prefix, st[k].v, tk.decimals)}
+            </Txt>
+          ) : null}
+          {st[k].ticks.map((y) => <Txt key={y.v} x={x0 + 4} y={st[k].Y(y.v) - 5} anchor="left" v="bottom" style={{ ...num(22 * g.K, P.captions), textShadow: HALO }}>{y.label}</Txt>)}
+          {p.xTicks.map((x) => <Txt key={x.i} x={st[k].X(x.i)} y={bases[k] + 12 * g.K} anchor={x.anchor ?? "center"} style={{ fontSize: 23 * g.K, color: P.captions }}>{x.label}</Txt>)}
+          {spec.ref && p.refLabel ? <Txt x={x0 + (p.refAt ?? 0.1) * (x1 - x0)} y={st[k].Y(spec.ref.v) - 7} v="bottom" style={{ fontSize: 24 * g.K, color: P.ink, textShadow: HALO }}>{p.refLabel}</Txt> : null}
+          {(p.notes ?? []).map((nt, j) => {
+            const o = interpolate(st[k].pos, [nt.i - 0.5, nt.i + (st[k].n - 1) * 0.03], [0, 1], cl) * (st[k].started ? 1 : 0);
+            const px = nt.at === "plot" ? x0 + (nt.px ?? 0) * (x1 - x0) : st[k].X(nt.i) + (nt.dx ?? 0);
+            const py = nt.at === "plot" ? tops[k] + (nt.py ?? 0) * (bases[k] - tops[k]) : st[k].Y(p.values[nt.i]) + (nt.dy ?? -18);
+            return (
+              <Txt key={j} x={px} y={py} anchor={nt.anchor ?? "center"} v="bottom" o={o}
+                style={{ fontSize: 25 * g.K * (nt.size ?? 1), fontWeight: nt.size ? 500 : 400, lineHeight: 1.22, color: tone(nt.tone ?? "ink"), textAlign: nt.anchor === "right" ? "right" : nt.anchor === "left" ? "left" : "center", textShadow: HALO, whiteSpace: "pre" }}>
+                {nt.text.join("\n")}
+              </Txt>
+            );
+          })}
+        </React.Fragment>
+      ))}
+    </Shell>
+  );
+};
+
+export const PostFilm: React.FC<{ spec: FilmSpec }> = ({ spec }) => (spec.kind === "bars" ? <Bars spec={spec} /> : spec.kind === "two" ? <Two spec={spec} /> : <Run spec={spec} />);
