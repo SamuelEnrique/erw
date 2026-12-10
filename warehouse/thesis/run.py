@@ -1676,7 +1676,7 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
              "series_requests": count.n, "write": w, "policy": chosen, "company_search": COMPANY_SEARCH,
              "scope_check": getattr(r, "scope_record", None) or {}}
     if events_from:      # chain 845: the events offered, by this run's own source ids, for a later assembly with no model
-        state["year_events"], state["events_from"] = offered, str(events_from)
+        state["year_events"], state["events_from"] = r.year_events, str(events_from)      # not "offered": the series pick reuses that name
     if research_from:
         state["research_from"] = report["research_from"] = r.partial.get("research_from") or []
     return report, request, key, state
@@ -2483,7 +2483,10 @@ def largest_checked(fact, rounds, changed, log):
                 a, where = max(more)
                 # chain 825 (run 1a6cba): cutting it left "Next come ..." with nothing before it. "The largest X is Y" is
                 # written "Among the X is Y", which is true of an amount the rows hold; any other form is cut
-                again = re.sub(r"^The largest ([^,.;]{3,60}?) (?:is|was) ", lambda m: f"Among the {m.group(1)} is ", sent)
+                # chain 845: "Among the private round in the rows is ..." (one round, not rounds) reads "One private round ..."
+                again = re.sub(r"^The largest ([^,.;]{3,60}?) (?:is|was) ",
+                               lambda m: f"One {m.group(1)} is " if re.search(r"\b(?:round|loan|award|grant|deal|commitment)\b", m.group(1))
+                               else f"Among the {m.group(1)} is ", sent)
                 if again != sent and not re.search(r"\blargest\b", again, re.I):
                     log(f"    capital fact: a sentence names the largest amount ({mine[0]:g} million USD) and {where} states {a:g} million; written: {again[:120]!r}")
                     kept.append(again)
@@ -3664,7 +3667,10 @@ def assemble_again(path, log, repull=False):
     r = tb.Researcher.__new__(tb.Researcher)
     r.sources, r.erw, r.log = st["sources"], st["erw"], log
     r.scope_record = st.get("scope_check") or {}      # chain 825: the scope check's answers, used again with no model
-    r.year_events = st.get("year_events") or []       # chain 845: the events the run's list was ranked by
+    r.year_events = [e for e in st.get("year_events") or [] if "date" in e and "ids" in e]      # chain 845: the events the run's list was ranked by
+    if not r.year_events and st.get("events_from") and os.path.exists(st["events_from"]):
+        # run 5e0157 kept the offered series under this key by a slip of a name: the store itself is read again
+        r.year_events = ev.register(r, ev.load_store(st["events_from"]))
     gone = [k for k, x in r.sources.items() if tb.blocked_host(x.get("url"))]
     if gone:      # a page put on the blocked list since the run is not read: its rows are read in the run's other pages
         log(f"  {len(gone)} of the run's sources are on the blocked list today and are not read: {', '.join(sorted({tb.blocked_host(r.sources[k].get('url')) for k in gone}))}")

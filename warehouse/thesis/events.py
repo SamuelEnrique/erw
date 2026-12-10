@@ -327,7 +327,34 @@ def store_path(store_dir, niche, geography=""):
     return os.path.join(store_dir, f"events_{slug_of(niche, geography)}.json")
 
 
-_BROKEN = re.compile(r"\d-(?!\d)[.,; ]|\s[.,;]|\(\s*\)|\b(?:on|of|to|for|at|in|by|from|with|and|or|than|totalling|about|approximately|up to)\s*[.,;]?\s*$", re.I)
+_BROKEN = re.compile(r"\d-(?!\d)[.,; ]|\s[.,;]|\(\s*\)|\b(?:on|of|to|for|at|in|by|from|with|and|or|than|totalling|about|approximately|up to)\s*[.,;]?\s*$"
+                     r"|\b(?:including|comprising|totalling|with|for|from)\s+(?:of|and|or)\b", re.I)
+
+# The grids the ERW holds for a license (run.HELD_GRID, the owner's bar of 6 December: no held grid's figure). The
+# writer cuts any sentence that names one of them beside a quantity, whoever published the figure. An agreement between
+# two companies is not the grid's figure, and the first report written with the year's events lost its largest
+# agreement to that cut ("... from three Vistra nuclear plants in the PJM Interconnection"). The stage therefore offers
+# such a sentence without the grid's name where the grid is only the place: no party of the event is a grid operator
+# and the sentence says nothing a grid measures (a price, an auction, a queue, load, a record).
+_HELD_PLACE = re.compile(r",?\s+(?:in|within|across|on|inside)\s+(?:the\s+)?(?:PJM|MISO|Midcontinent ISO|Midcontinent Independent System Operator|NYISO|New York ISO|"
+                         r"ISO-NE|ISO New England|SPP|Southwest Power Pool)(?:\s+Interconnection)?(?:\s+(?:region|footprint|grid|territory|market|system|area))?\b")
+_HELD_NAME = re.compile(r"\b(?:PJM|MISO|Midcontinent|NYISO|New York ISO|ISO-NE|ISO New England|SPP|Southwest Power Pool)\b")
+_GRID_MEASURES = re.compile(r"\bper\b|%|\bpercent|\bprices?\b|\bauctions?\b|\bcleared\b|\bqueues?\b|\bload\b|\bdemand\b|\bpeak\b|\bforecasts?\b|\brecord\b|\bcapacity market\b"
+                            r"|\bcurtail|\bcongestion\b|\binterconnection requests?\b", re.I)
+
+
+def place_only(what, parties=""):
+    """The sentence without a held grid's name where the grid is only the place of a company's own event."""
+    if not _HELD_NAME.search(what) or _HELD_NAME.search(parties or "") or _GRID_MEASURES.search(_HELD_PLACE.sub("", what)):
+        return what
+    again = _HELD_PLACE.sub("", what)
+    return again if not _HELD_NAME.search(again) and whole_sentence(again) else what
+
+
+def tidy_cut(what):
+    """What a cut figure leaves behind, mended where the mend is certain: "including of operating output and 433 MW"
+    reads "including 433 MW"."""
+    return re.sub(r"\b(including|comprising|with)\s+of\s[^,;.]*?\sand\s", r"\1 ", str(what or ""))
 
 
 def whole_sentence(what):
@@ -345,6 +372,7 @@ def load_store(path, niche="", geography=""):
         # held lines pass the rule as it stands today: two lines of one event become one, a broken sentence goes
         held, st["events"] = st.get("events") or [], []
         for e in held:
+            e["what"] = tidy_cut(e.get("what"))
             if whole_sentence(e.get("what") or ""):
                 add_event(st, e)
         return st
@@ -530,8 +558,9 @@ LIST_TASK = (
     "changed how the niche is paid, permitted or connected), 2 when a principal expects it, 3 when it is minor or local; "
     "sources, the ids its passage cites; lead, the number of the lead it answers, or 0. Two announcements are two events; "
     "one event told by two pages is one event citing both. Leave out an event of a neighbouring subject, an event outside "
-    "the geography, an event the notes date by its year alone, and a line the notes mark as not found. Money is written "
-    "as USD before the figure (USD 1.9 billion). No em dashes.")
+    "the geography, an event the notes date by its year alone, and a line the notes mark as not found. Name a grid "
+    "operator (PJM, MISO, NYISO, ISO-NE, SPP, ERCOT, CAISO) only when the operator itself acted; for where a plant "
+    "stands, name its state. Money is written as USD before the figure (USD 1.9 billion). No em dashes.")
 
 READER_SYSTEM = (
     "You are a principal at a climate venture fund. You are handed a niche and the list of dated events that a market "
@@ -616,7 +645,7 @@ def without_figures(r, rows):
                    "(its unit, what it counts, a word such as \"totalling\"), and change nothing else: every other figure, name and word stays "
                    "exactly as written. Never add a figure or a fact. The sentence must still read as a sentence. No em dashes.",
                    lines, SCHEMA_AGAIN, model=SMALL, max_tokens=3000)
-    by_n = {x.get("n"): str(x.get("what") or "") for x in got.get("sentences") or []}
+    by_n = {x.get("n"): tidy_cut(x.get("what")) for x in got.get("sentences") or []}
     # a sentence the call did not give back is checked as it was, and then falls for its figure, with the reason kept
     # and so is a sentence that came back broken ("took effect on 2026-.")
     return [{k: v for k, v in dict(row, what=by_n.get(n) if whole_sentence(by_n.get(n)) else row.get("what")).items() if k != "missing"}
@@ -732,7 +761,8 @@ def register(r, store, today=None):
                 r.sources[s["url"]]["retrieved"] = s.get("retrieved") or r.sources[s["url"]]["retrieved"]
                 ids.append(sid)
         if ids:
-            out.append({"date": e["date"], "what": e["what"], "kind": e["kind"], "rank": int(e.get("rank") or 3), "ids": list(dict.fromkeys(ids))})
+            out.append({"date": e["date"], "what": place_only(e["what"], e.get("parties", "")), "kind": e["kind"], "rank": int(e.get("rank") or 3),
+                        "ids": list(dict.fromkeys(ids))})
     return out
 
 

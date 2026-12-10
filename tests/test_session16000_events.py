@@ -262,6 +262,30 @@ class Stage(unittest.TestCase):
         got2 = EV.build(r2, "n", "US", store, lambda *_: None, today=TODAY, search=False, again=True)
         self.assertEqual(got2["leads"], 0)
 
+    def test_a_held_grid_named_only_as_the_place(self):
+        meta = "Meta entered into 20-year power purchase agreements for more than 2,600 megawatts from three Vistra nuclear plants in the PJM Interconnection, including 433 MW of uprates."
+        self.assertEqual(EV.place_only(meta, "Meta; Vistra"),
+                         "Meta entered into 20-year power purchase agreements for more than 2,600 megawatts from three Vistra nuclear plants, including 433 MW of uprates.")
+        google = "Google and Constellation Energy announced a 20-year agreement supporting USD 4.3 billion of upgrades at 11 nuclear units in PJM to add 890 MW of capacity."
+        self.assertNotIn("PJM", EV.place_only(google, "Google; Constellation Energy"))
+        # the grid's own figure keeps the grid's name, and the writer's rule of 6 December then cuts it
+        auction = "PJM Interconnection announced its 2028/2029 Base Residual Auction cleared 525 MW of uprates."
+        self.assertEqual(EV.place_only(auction, "PJM Interconnection"), auction)
+        price = "Constellation said capacity prices in PJM reached USD 329 per MW-day."
+        self.assertEqual(EV.place_only(price, "Constellation"), price)
+        load = "Dominion reported 47 GW of datacenter demand in PJM."
+        self.assertEqual(EV.place_only(load, "Dominion"), load)
+        r = Stand([], [])
+        store = {"events": [{"date": "2026-01-09", "what": meta, "kind": EV.KINDS[0], "rank": 1, "parties": "Meta; Vistra",
+                             "sources": [{"url": "https://www.prnewswire.com/news-releases/x.html", "title": "t", "passages": ["p"]}]}]}
+        self.assertNotIn("PJM", EV.register(r, store, TODAY)[0]["what"])
+
+    def test_what_a_cut_figure_leaves_is_mended_or_not_kept(self):
+        broken = "Meta entered into agreements for more than 2,600 megawatts, including of operating output and 433 MW of uprates at Perry."
+        self.assertFalse(EV.whole_sentence(broken))
+        self.assertEqual(EV.tidy_cut(broken), "Meta entered into agreements for more than 2,600 megawatts, including 433 MW of uprates at Perry.")
+        self.assertTrue(EV.whole_sentence(EV.tidy_cut(broken)))
+
     def test_the_day_under_a_long_menu(self):
         page = "Menu " * 2000 + "IRVING, Texas, Jan. 7, 2026. Constellation completed the acquisition."
         self.assertEqual(EV.date_checked("2026-01-07", ["Constellation completed the acquisition"], [""], TODAY, [page]), "2026-01-07")
