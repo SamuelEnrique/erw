@@ -2220,6 +2220,13 @@ _REACH = re.compile(r"\b(?:of all|than (?:any|all|every)|among all|all (?:other 
 _HIGH = re.compile(r"\b(?:(?:remain|stay|hold|keep)(?:s|ed|ing)? (?:high|strong|elevated)|stayed high|still high|near (?:its|a|the) (?:record|peak|high)|at (?:a|its) (?:record|peak|high))\b", re.I)
 
 
+def base_after_percent(text):
+    """Chain 845 (storage run b36e21: "747% (22,747 MWh) more than in November 2025", where 22,747 MWh is November
+    2025's own value and reads as the difference): the earlier value is written after the comparison, as the value of
+    its period ("747% more than the 22,747 MWh of November 2025")."""
+    return re.sub(r"(\d[\d,.]*%) \((\d[\d,.]*(?: [A-Za-z]+)?)\) (more|less|higher|lower|above|below) than in ((?:[A-Z][a-z]+ )?\d{4})\b", r"\1 \3 than the \2 of \4", text or "")
+
+
 def window_edge(text, s, log, where):
     """Chain 845 (a reader of nuclear try 5: "The highest count was 104 in 2007" under a series that begins in 2007; the
     publisher's own peak is 112, years before): a Fact that names a highest or a lowest in the first year its series
@@ -2718,6 +2725,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             said = no_second_figure(said, s, log, f"trend {n} fact")
             said = unit_figure_off_series(said, s, log, f"trend {n} fact")
         said = re.sub(r"(?<![\d.])\d+% \((\d+(?:\.\d+)?%)\)", r"\1", said)
+        said = base_after_percent(said)
         if s:
             said = count_changes(said, s, log, f"trend {n} fact")
             said = long_span_lead(said, s, log, f"trend {n} fact")
@@ -3294,6 +3302,24 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
     # chain 825 (session 15201, the verdicts on runs d29458 and b8277f: rounds of the year stood in Capital and not in the
     # last twelve months): a Capital row dated inside the twelve months whose company no listed event names is offered to
     # the list in the row's own words (its company, round, amount and lead), with the row's sources
+    # chain 845 (storage run b36e21: "2026-12: In December 2026, Form Energy raised USD 750 million" above a Capital row
+    # of August with the same page and the same amount; the stage had the month of the page that told it): a line that
+    # shares a page and its amount with a Capital row takes the row's date, which a cited passage writes; and a line
+    # does not open with its own date in words ("In July 2026, ...") after the date it stands under
+    weighty = set()
+    for x in changed:
+        for row in rounds:
+            fig_ = re.search(r"\d[\d,]*(?:\.\d+)?", row["amount"]) if isinstance(row.get("amount"), str) else None
+            if not (fig_ and isinstance(row.get("date"), str) and len(row["date"]) >= 7 and set(row["sources"]) & set(x["text"]["sources"])
+                    and re.search(rf"(?<![\d.,]){re.escape(fig_.group(0))}(?![\d,]|\.\d)", x["text"]["text"])):
+                continue
+            if row["date"][:7] != x["date"][:7]:
+                log(f"    last twelve months: the line dated {x['date']} shares a page and its amount with the Capital row of {row['company']} ({row['date']}); it takes the row's date")
+                x["date"] = row["date"]
+            break
+        opened = re.sub(r"^(?:In|On|During) (?:(?:early|mid|late)[- ])?(?:\d{1,2} )?(?:January|February|March|April|May|June|July|August|September|October|November|December)(?: \d{1,2},)? \d{4},? (?=\w)", "", x["text"]["text"])
+        if opened != x["text"]["text"]:
+            x["text"] = dict(x["text"], text=opened[:1].upper() + opened[1:])
     named_ = " ".join(x["text"]["text"].lower() for x in changed)
     for row in rounds:
         if not (isinstance(row["date"], str) and re.fullmatch(r"\d{4}-\d{2}(?:-\d{2})?", row["date"]) and in_last_year(row["date"], today)
@@ -3318,6 +3344,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
         payer = " from the U.S. Department of Energy" if isinstance(row["investors"], str) and "Department of Energy" in row["investors"] else ""
         text_ = f"{row['company']}: {row['kind']}, {amount}{payer}{lead}."
         changed.append({"date": row["date"], "text": {"text": text_, "sources": row["sources"]}})
+        weighty.add((row["date"], text_))
         named_ += " " + text_.lower()
         log(f"    last twelve months: the Capital row of {row['company']} ({row['date']}) is listed: {text_[:100]!r}")
     # chain 825 (both readers of run fec0ae: Governor Abbott's order of 3 August 2026 that paused ERCOT's large-load
@@ -3334,8 +3361,15 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             if not in_last_year(iso, today) or any(x["date"] == iso for x in changed):
                 continue
             ids_ = rk["how"].get("sources") if isinstance(rk.get("how"), dict) else rk.get("sources")
-            changed.append({"date": iso, "text": {"text": sent.strip(), "sources": list(ids_ or rk.get("sources") or [])}})
-            log(f"    last twelve months: a Risk's sentence names {iso} and is listed: {sent[:100]!r}")
+            # chain 845 (storage run b36e21: "Fires can close sites and raise safety and siting demands; workers spotted
+            # a flare-up ... on 18 September 2026." stood in the list): of a sentence in two parts, the part with the day
+            part = next((c.strip() for c in sent.split("; ") if m.group(0) in c), sent.strip()) if "; " in sent else sent.strip()
+            part = part[:1].upper() + part[1:] + ("" if part.endswith(".") else ".")
+            changed.append({"date": iso, "text": {"text": part, "sources": list(ids_ or rk.get("sources") or [])}})
+            # both readers of datacenter try 4: the governor's audit, the commission's rule and the act of 3 December stood
+            # in Risks and were cut from the list by leases and purchases of the stage's second rank
+            weighty.add((iso, part))
+            log(f"    last twelve months: a Risk's sentence names {iso} and is listed: {part[:100]!r}")
     # chain 825 (runs 898a0e and 74ecd0: "Vistra announced 20-year power purchase agreements."): an agreement whose buyer or
     # seller was cut from its sentence says nothing a reader can use, and is left out
     for e in [e for e in changed if re.search(r"\b(?:agreements?|contracts?|deals?)\.?$", e["text"]["text"].strip()) and " with " not in e["text"]["text"]]:
@@ -3353,7 +3387,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
               "evidence": kept([T(e["text"], e["sources"], "timing evidence") for e in tim["evidence"] if keep(e["sources"])
                                 and (not re.search(r"\d", e.get("text", "")) or any(tb.established((by_src.get(i) or {}).get("url")) for i in keep(e["sources"])))]),
               # chain 845: with the stage's events the list is cut by weight, not by recency (events.keep_first_rank)
-              "changed": ev.keep_first_rank(changed, r.year_events, 14, rounds) if getattr(r, "year_events", None) else changed[:10]}
+              "changed": ev.keep_first_rank(changed, r.year_events, 14, rounds, weighty) if getattr(r, "year_events", None) else changed[:10]}
     # chain 845 (both readers of nuclear try 4: "the Policy section is two lines and misses the niche's own federal
     # programme"): an event of the year's list that the stage found as a programme, an order, a law or a rule, on a page
     # of the agency or of the press, is listed under Policy as well, with that page; a loan to one company stays a

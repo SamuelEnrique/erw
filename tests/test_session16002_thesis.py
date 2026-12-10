@@ -241,6 +241,18 @@ class ATitleSaysWhatItsSeriesShows(unittest.TestCase):
         self.assertEqual(R.window_edge(said, s, lambda *_: None, "t"), said)
 
 
+class TheEarlierValueAfterTheComparison(unittest.TestCase):
+    def test_a_value_in_brackets_after_a_percent(self):
+        self.assertEqual(R.base_after_percent("CAISO solar output curtailed in November 2026 was 192,592 MWh, 747% (22,747 MWh) more than in November 2025."),
+                         "CAISO solar output curtailed in November 2026 was 192,592 MWh, 747% more than the 22,747 MWh of November 2025.")
+        self.assertEqual(R.base_after_percent("It was 17,266 MW, 15% (15,039 MW) more than in October 2025."), "It was 17,266 MW, 15% more than the 15,039 MW of October 2025.")
+        same = "It rose 15% (to 17,266 MW) from October 2025."
+        self.assertEqual(R.base_after_percent(same), same)
+        src = open(os.path.join(ROOT, "warehouse", "thesis", "run.py"), encoding="utf-8").read()
+        self.assertIn("weighty.add((iso, part))", src)
+        self.assertIn("it takes the row's date", src)
+
+
 class TheReferencesAreWhatTheReportCites(unittest.TestCase):
     def test_every_cited_id_and_no_other(self):
         report = {"sources": [{"id": "S99"}], "trends": [{"fact": {"text": "x", "sources": ["S1", "E1"]}, "sources": ["S2"]}],

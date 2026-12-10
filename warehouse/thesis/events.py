@@ -884,7 +884,7 @@ def sibling_stores(path):
     return out
 
 
-def keep_first_rank(changed, offered, n=12, rounds=None):
+def keep_first_rank(changed, offered, n=12, rounds=None, weighty=None):
     """The list of the last twelve months, cut to n by weight and not by recency (the verdicts of 10 December: "the list
     is chosen by recency, not weight"). An event of the report is ranked by the stage's event of the same month that
     shares a source with it; one the stage did not find ranks between the second and the third. A line that is a row of
@@ -894,6 +894,8 @@ def keep_first_rank(changed, offered, n=12, rounds=None):
         ids = set(x["text"].get("sources") or [])
         hit = [e["rank"] for e in offered if e["date"][:7] == x["date"][:7] and ids & set(e["ids"])]
         if any(isinstance(row.get("date"), str) and row["date"][:7] == x["date"][:7] and ids & set(row.get("sources") or []) for row in rounds or []):
+            hit.append(1.5)
+        if (x["date"], x["text"].get("text")) in (weighty or ()):      # a dated sentence of a Risk, or a Capital row in its own words
             hit.append(1.5)
         return min(hit) if hit else 2.5
     order = sorted(changed, key=lambda x: (rank(x), [-ord(c) for c in x["date"]]))[:n]
