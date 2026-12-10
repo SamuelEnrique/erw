@@ -3420,8 +3420,9 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
         # chain 825 (run 6dd2ca: "Stage: deploying." and nothing after it): the stage's line, when every sentence of it was
         # cut, is the latest dated event of the twelve months, with its date
         e = (timing["changed"] or changed)[0]
-        timing["text"] = {"text": f"The latest event, in {iso_in_words(e['date'])}: {e['text']['text'][:1].lower() + e['text']['text'][1:]}"
-                          if not re.match(r"[A-Z][a-z]+ [A-Z]", e["text"]["text"]) else f"The latest event, in {iso_in_words(e['date'])}: {e['text']['text']}",
+        on_ = "on" if len(e["date"]) == 10 else "in"      # chain 845: "in 25 November 2026" (storage run b36e21)
+        timing["text"] = {"text": f"The latest event, {on_} {iso_in_words(e['date'])}: {e['text']['text'][:1].lower() + e['text']['text'][1:]}"
+                          if not re.match(r"[A-Z][a-z]+ [A-Z]", e["text"]["text"]) else f"The latest event, {on_} {iso_in_words(e['date'])}: {e['text']['text']}",
                           "sources": e["text"]["sources"]}
         log(f"    timing: every sentence of its line was cut; the latest event stands in its place: {timing['text']['text'][:100]!r}")
     report = {"version": REPORT_VERSION, "niche": niche, "stage": stage, "geography": geography, "built": ip.utc_iso(dt.datetime.now(dt.timezone.utc)),
