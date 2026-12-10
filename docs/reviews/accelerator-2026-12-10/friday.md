@@ -144,7 +144,7 @@ Window 1's branch `wip/c820e-decisions` holds the page since its commits of 09:3
 - The dollars and the tons each carry their span beside them: "over the life, 20 years" and "over the twelve months" (FW15).
 - At half a cycle a day the row reads +2,537 t, not -1,108 t (FW16). Cycles can be moved.
 - The count reads "3 records ... 450 MW in all (each record's option A)", with B less A in tons listed record by record and the words "never added" (FW11). It can be on the screen; say "three worked examples" all the same.
-- Record 2's tons are over the 8,352 hours held at both grids: Texas 759,364 t, California 344,358 t, B less A -415,005 t (FW10).
+- Record 2's tons are over the 8,352 hours held at both grids: Texas 759,364 t, California 344,358 t, B less A -415,005 t (FW10). The laptop counted both again from the live set's hourly intensity at 10:59 UTC and got the same to the third decimal (303 kg per MWh in Texas against 137 in California over those hours). This is the firm carbon figure of the page: a flat load times a grid's average rate, with no dispatch model in it. If the room wants a carbon difference with a size, it is this one.
 - The License cell reads "public for the rows this record reads; other publishers' rows in the table are held (license needed)" (FW12).
 - The third NPV convention (FW13) is as it was; the sentence under it still serves.
 

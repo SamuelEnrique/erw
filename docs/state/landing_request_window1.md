@@ -272,3 +272,15 @@ So that window 1 starts from more than a question. From the branch's hour-by-hou
 - **19 May** (0.58 left; no negative hour): again 3.709 MWh discharged, the limit, and 4.89 charged.
 
 **What this leans toward.** If the energy left is held for a reserve, or is charge the cycle limit kept from being sold, a real battery would still hold it the next morning and would not buy it again, and the day-end rule is then the fair treatment and the larger figures (2,473 t and 791 t) the nearer ones. Under the rule West's charge is at about 264 kg per MWh and Houston's at about 277, and West's discharge at about 344 against Houston's 334 (the file's tons over its MWh): a hub whose price follows wind and sun more closely gives a price-following battery cleaner hours to charge in, which is a reason one could say aloud. Three days at another hub and another duration are not West's year, so the laptop still writes "the direction, not the size" for Friday. What would settle it is item (1) of the row: West's days with energy left, with the reserve the battery held in the last hours.
+
+### Record 2's tons counted again from the live set, and right (chain 830, 10 December 2026, 11:00 UTC)
+
+Not a row. The mend of FW10 put worked record 2's two options over the 8,352 hours held at both grids. The laptop counted both again by another route: `carbon_intensity_hourly` in the live set (read only; `intensity_demand` for `eia930:ERCO` and `eia930:CISO`), 300 MW in every hour of November 2025 to October 2026 by each grid's local standard time, over the UTC hours both hold (`runs/c830/record2_recount.py`).
+
+| | The record (`b10228cbc`) | The laptop's recount |
+|---|---:|---:|
+| Texas, t CO2 | 759,363.5369 | 759,363.5366 |
+| California, t CO2 | 344,358.3128 | 344,358.3129 |
+| Hours held at both, of 8,760 | 8,352 | 8,352 in each grid's window |
+
+Over each grid's own hours the same count gives 790,891 t (8,664 hours) and 350,865 t (8,448 hours), so the difference over unequal hours would be about -440,000 t where the record now gives -415,005 t. The means over the common hours: 303 kg per MWh in Texas, 137 in California.
