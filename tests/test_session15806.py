@@ -257,6 +257,24 @@ class CarbAuction(unittest.TestCase):
             self.assertEqual(c["numbers"]["latest_auction"], "2026-02")
 
 
+class NuclearDay(unittest.TestCase):
+    """Chain 840 (D2, the sixty's i08): a day named, against the same date a year before; a day not held refused."""
+
+    def test_the_day_named(self):
+        import engine
+        rows = []
+        for day, cap, out in (("2025-10-01", 99000, 9900), ("2026-09-30", 100000, 11000), ("2026-10-01", 100000, 12000)):
+            rows += [("eia_nuclear_outages:US", "capacity", day, cap, "MW"), ("eia_nuclear_outages:US", "outage", day, out, "MW")]
+        with tempfile.TemporaryDirectory() as d:
+            write(d, "eia_nuclear_outages_daily", ["Series: eia_nuclear_outages:US"], rows)
+            c = engine.answer("How much nuclear capacity was on outage in the United States on 1 October 2026?", in_dir=d, checks=False, log=lambda *a: None)
+            n = c["numbers"]
+            self.assertEqual(c["id"], "nuclear_outage_day")
+            self.assertEqual((n["outage_mw"], n["share_pct"], n["year_before_outage_mw"], n["year_before_share_pct"]), (12000, 12.0, 9900, 10.0))
+            c = engine.answer("How much nuclear capacity was on outage in the United States on 2 October 2026?", in_dir=d, checks=False, log=lambda *a: None)
+            self.assertIn("the nearest held: 2026-10-01", c["refusal"])
+
+
 class Lng(unittest.TestCase):
     def test_eias_total_not_the_terminals_sum(self):
         import engine
