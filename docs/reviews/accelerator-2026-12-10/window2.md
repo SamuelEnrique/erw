@@ -77,3 +77,20 @@ Each read by two fresh second readers with the brief of 6 December unchanged; 7 
 - Each table figure was opened by reading the table itself and finding its row (line number, value, read date, source address); each equals its row. An event-table figure (the NRC's approved uprates by 2000, 6,606 MWt) was recomputed from its 54 rows. A figure of a web page was opened to the page and the passage the run cited.
 - **One gap mended:** a report's record of a drawn series named its table, publisher and read date but not the license; it now does (`license` in the series record). Showing it on the report page waits for the freeze to end (`site/components/thesis/` is frozen).
 - **Seen, not a fault of the record:** one nuclear figure stood only on byteseu.com, blocked since; the report built today would not read it.
+
+## Part D (from 11:00 UTC)
+
+- **Five more questions, across the system, none reading a table the first five read** (each asked three ways, all agree; 20 hand checks by another route match; on `/internal/research` with the first five):
+  6. US gas in storage: 3,834 Bcf in the week of 27 November 2026, 2.0% below a year before, 3.4% above the five-year average.
+  7. Crude output grew most in New Mexico: +185 thousand barrels a day, July 2025 to July 2026, to 2,420 (US +224; Texas -72).
+  8. US nuclear capacity out of service, 1 January to 21 October 2026: 8,406 MW on average (8.5%), against 8,877 MW over the same days of 2025; worst day 20 April, 22,175 MW.
+  9. California allowance at auction: USD 32.88 in November 2026, up 16.1% from USD 28.32 four auctions before; all offered sold.
+  10. Private data center construction: USD 63.0 billion in the twelve months to August 2026, 38% more than the twelve before.
+- **The laptop's twelve rows against this window (FV1 to FV12), answered on `wip/c825`:** FV2, FV5 to FV9, FV11, FV12 mended; FV10 in part; FV1 and FV4 need a frozen file (`docs/state/after_freeze.md`); FV3 is one statement for you (below). Research now refuses a question naming another place or measure instead of answering a near one (29 probes: `docs/state/c825/research_pick_probe.out`).
+- **Reports 4 and 5:** long-distance transmission running (11:24 UTC); geothermal subsurface mapping next.
+
+## Questions for you (each has a default after 24 hours of silence)
+
+1. **Close the run of 4 December that still reads "Running"?** One statement (row FV3). Default: no write; it keeps reading "Running" until you run it.
+2. **Replace the three stored curtailment and battery findings with today's figures after Friday?** Their words are mended on the branch; their figures are of 12 November. Default: they take today's figures and the new words at the findings' next scheduled run.
+3. **Keep the best try of each A4 report out of the internal list, as now?** None cleared; they are files in `docs/state/c825/reports/`. Default: yes, out of the list.
