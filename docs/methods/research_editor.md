@@ -109,6 +109,8 @@ The template is `motion/src/PostFilm.tsx`, rendered by `motion/render_film.mjs` 
 
 Three things the check cannot see, which the twelve frames are for: whether the payoff is early (in the first film the title says the finding at frame 0, and the picture reaches it only near 7 seconds, because the newest weeks are the story); whether two labels collide; whether a stranger knows what the axes are.
 
+**When the finding is about now, the point goes first.** A line that ends today keeps its point for its last half second. The template's second form (`kind: "two"`, `build_diesel_gap_b.py`) draws the newest stretch alone in the first 3.5 seconds, so the number settles early, and then draws the whole record under it at one speed. The second chart is the gentle motion the owner's rule asks for after the payoff: the eye already has the point and watches how unusual it is. Both charts and their axes are on screen from frame 0.
+
 For Reels (9:16) the app draws its caption and buttons over the bottom of the frame. `--safe-bottom` and `--safe-top` leave those bands out of the empty rule and print both figures. The first film did not need them: a second panel that shows the gap alone fills the height, and the whole frame passes.
 
 A film is not offered for review until the check passes and twelve of its frames, one a second, have been looked at and described as a stranger would see them.
