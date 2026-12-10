@@ -57,6 +57,24 @@ Each card says on its own line what it answers, so a careful reader sees the ste
 | e20, ERCOT Houston hub, real-time, 2024 | no table answers it as asked | the hub price table holds it; the new hub card is California's only; the planner's to answer |
 | e22, power CAISO imported in 2025 | no table answers it as asked | the interchange card takes it only when the question names neighbours or grids; the planner's to answer |
 
+## Window 1's working branch forty minutes later (`wip/c840-D` at `26cb112e9`, 23:45 UTC)
+
+The same two question files, the same way, no model call. The second working is `runs/c845/edge_hand3.py`.
+
+- **More is taken:** 8 of this window's twenty (3 before) and 17 of the twenty-four (14 before). Every figure the new cards print is right by hand.
+- **Three of the new takes answer what was asked:** e01 (crude from Mexico in 2024: 464 thousand barrels a day of 6,588, second of 18 countries), e06 (WTI on 3 March 2025: USD 68.63, down 15.2% from USD 80.90 on 1 March 2024), e20 (ERCOT's Houston hub in 2024: real-time USD 26.89, day-ahead USD 28.27).
+- **One is the nearest thing held:** w09 asked how many reactors were on outage on 4 July 2026; the card gives megawatts out of service (2,313 MW of 97,620, 2.4%). The table holds no count of reactors, and the card says what it answers.
+- **Four are a step backwards (row BW30).** A new card for ERCOT's hub prices takes four questions it does not compute and gives each the mean of the month or year:
+
+| Question | Asked for (by hand, 23:10 UTC) | The card's sentence |
+|---|---|---|
+| w01, hours below zero at the West hub, October 2026 | 54 clock hours with an interval below zero; 40 whose mean is | "averaged USD 38.04 per MWh over October 2026" |
+| w20, day-ahead at the North hub in the hour starting 5 pm Central, August 2026 | USD 38.76 | the month's mean, USD 33.13 |
+| w14, the highest real-time price of February 2021 | USD 9,315.45 at HB_NORTH on 17 February | the month's mean at the hub average, USD 1,521.84 |
+| w04, the month of 2025 with the lowest mean at the hub average | March, USD 26.62 | the year's mean, USD 32.49 |
+
+Forty minutes earlier the written answers refused all four, and at 23:10 UTC the planner had answered w01 and w04 rightly and refused the other two honestly. The written answers are tried before the planner, so a card that takes too much makes these four worse. w20 is the one to mind: its sentence reads as the answer and is USD 5.63 per MWh from it.
+
 ## What this adds to the read of 23:10 UTC
 
 - The written answers are the safe half: 14 cards, no wrong number, and where a card does not fit it mostly says why.
