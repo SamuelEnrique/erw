@@ -66,3 +66,24 @@ Marginal rates, which WattTime's headline uses, are the measure a decision shoul
 - Not a marginal or consequential estimate (section 1). The study above shows that the choice of rate can change the sign.
 - Not the battery's node: the intensity is the whole balancing authority's, as the dollars are the hub's.
 - Not savings, and not a forecast. It is what this dispatch, against this grid's average hours, moved over twelve past months.
+
+## 6. The generator tab (chain 820, session 15005)
+
+The same row on `/cost-of-power/seller`, in the internal view only, for solar and wind (a battery's row is the battery tab's; a peaker's would need its fuel burn, not held here). Code `warehouse/derived/generator_carbon.py`, file `site/data/seller/carbon.json`, row in `site/app/cost-of-power/seller/SellerScenarios.tsx`.
+
+- **What is computed.** The tab's model gives a MW of solar or wind its balancing authority's whole fleet output that hour over the fleet's nameplate that month (EIA-930 Adjusted SUN and WND generation, EIA-860M generators: `warehouse/derived/merchant_revenue.py`). For each hour of the page's last twelve months: output (MWh per MW) times the grid's intensity that hour (`carbon_intensity_hourly`, `intensity_demand`), summed, in metric tons per MW, times the plant's MW on the page.
+- **What it is.** The CO2 the grid's average MWh carried in the hours the plant produced. It is not the CO2 the plant displaces, which would need a marginal rate the warehouse does not hold.
+- **A and B.** The scenarios differ in money (financing, contract, credits, tax), never in output, so the tons are the same and B less A is 0 t.
+- **Days left out.** A day with output in an hour with no intensity is left out whole and named, as in section 2: 4 days for ERCOT, 20 for CAISO.
+- **The hours are the model's.** Before writing, the builder sums each month's output per MW and refuses unless it equals `merchant_snapshot.json`'s `energy_per_mw` for that month to the fourth decimal.
+
+Built 10 December 2026 for November 2025 to October 2026:
+
+| Grid, fuel | MWh per MW | t CO2 per MW | kg per MWh, output-weighted | The grid's plain mean, kg per MWh |
+|---|---|---|---|---|
+| ERCOT solar | 2,538.3 | 620.6 | 246.1 | 304.3 |
+| ERCOT wind | 3,015.6 | 867.3 | 290.5 | 304.3 |
+| CAISO solar | 2,046.3 | 164.5 | 84.0 | 138.4 |
+| CAISO wind | 2,422.4 | 291.6 | 125.4 | 138.4 |
+
+Check it. The output-weighted rate times the MWh counted (the days left out removed) over 1,000 is the tons: ERCOT solar 246.1118 times 2,521.6303 over 1,000 is 620.60 t per MW. Each fleet's rate lies below its grid's plain mean over the same months (the mean of every hour's intensity, 8,664 hours for ERCOT and 8,448 for CAISO), as hours with wind or sun carry less gas and coal in the mix.
