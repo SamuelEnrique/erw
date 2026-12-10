@@ -327,11 +327,26 @@ def store_path(store_dir, niche, geography=""):
     return os.path.join(store_dir, f"events_{slug_of(niche, geography)}.json")
 
 
+_BROKEN = re.compile(r"\d-(?!\d)[.,; ]|\s[.,;]|\(\s*\)|\b(?:on|of|to|for|at|in|by|from|with|and|or|than|totalling|about|approximately|up to)\s*[.,;]?\s*$", re.I)
+
+
+def whole_sentence(what):
+    """False for a sentence a figure was cut out of badly: a dangling "2026-.", a comma after a space, empty brackets,
+    an ending on a preposition."""
+    what = " ".join(str(what or "").split())
+    return bool(what) and not _BROKEN.search(what + " ")
+
+
 def load_store(path, niche="", geography=""):
     if path and os.path.exists(path):
         st = json.load(open(path, encoding="utf-8"))
         if st.get("version") != VERSION:
             raise RuntimeError(f"the events store {path} is of version {st.get('version')}, this code reads {VERSION}")
+        # held lines pass the rule as it stands today: two lines of one event become one, a broken sentence goes
+        held, st["events"] = st.get("events") or [], []
+        for e in held:
+            if whole_sentence(e.get("what") or ""):
+                add_event(st, e)
         return st
     return {"version": VERSION, "niche": niche, "geography": geography, "events": [], "leads": [], "left_out": [], "passes": []}
 
@@ -595,7 +610,9 @@ def without_figures(r, rows):
                    lines, SCHEMA_AGAIN, model=SMALL, max_tokens=3000)
     by_n = {x.get("n"): str(x.get("what") or "") for x in got.get("sentences") or []}
     # a sentence the call did not give back is checked as it was, and then falls for its figure, with the reason kept
-    return [{k: v for k, v in dict(row, what=by_n.get(n) or row.get("what")).items() if k != "missing"} for n, row in enumerate(rows, 1)]
+    # and so is a sentence that came back broken ("took effect on 2026-.")
+    return [{k: v for k, v in dict(row, what=by_n.get(n) if whole_sentence(by_n.get(n)) else row.get("what")).items() if k != "missing"}
+            for n, row in enumerate(rows, 1)]
 
 
 def lines_of(events):
@@ -650,8 +667,10 @@ def build(r, niche, geography, store, log, today=None, searches=12, lead_searche
         if not leads:
             break
         lead_lines = "\n".join(f"Lead {n}: {x['expect']} (a search: {x['search']})" for n, x in enumerate(leads, 1))
-        notes = r.research("events: the reader's leads, each looked up", system,
-                           LEADS_SEARCH.format(today=day_words(today), since=day_words(since), leads=lead_lines), lead_searches, erw_tools=False, model=SMALL)
+        # the leads are looked up on the same hosts as the first search: on the open web the pass of 10 December answered
+        # eleven leads from pages that are not primary (a newsletter, a law firm, a tracker), and none of them could stand
+        notes = research_on(r, "events: the reader's leads, each looked up", system,
+                            LEADS_SEARCH.format(today=day_words(today), since=day_words(since), leads=lead_lines), lead_searches, hosts, log)
         rows = list_events(r, niche, geography, notes, today, since, "events: the list from the leads", leads=leads)
         kept, out = stand(rows, "lead")
         new = sum(1 for e in kept if add_event(store, e))

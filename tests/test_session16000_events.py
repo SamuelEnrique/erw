@@ -216,6 +216,26 @@ class Stage(unittest.TestCase):
         self.assertFalse(EV.add_event(store, b))
         self.assertEqual((store["events"][0]["date"], len(store["events"][0]["sources"])), ("2026-10-27", 2))
 
+    def test_a_broken_sentence_is_not_kept(self):
+        self.assertFalse(EV.whole_sentence("The Nuclear Regulatory Commission published its Part 53 final rule, which took effect on 2026-."))
+        self.assertFalse(EV.whole_sentence("Vistra and Meta signed agreements totalling ."))
+        self.assertFalse(EV.whole_sentence("The Department closed a loan of up to"))
+        self.assertTrue(EV.whole_sentence("Vistra and Meta signed 20-year agreements for 2,176 MW of operating generation and 433 MW of uprates."))
+        self.assertTrue(EV.whole_sentence("Holtec International began loading fuel into the reactor at the Palisades nuclear power plant"))
+
+    def test_a_held_store_is_read_by_todays_rule(self):
+        import tempfile
+        a = {"date": "2026-11-30", "what": "Holtec International announced Palisades entered cold shutdown after fuel loading.", "kind": EV.KINDS[0], "rank": 2,
+             "parties": "Holtec International", "sources": [{"url": "https://world-nuclear-news.org/a"}]}
+        b = dict(a, what="Holtec International completed fuel loading at Palisades, entering Mode 5.", sources=[{"url": "https://holtecinternational.com/b"}])
+        c = dict(a, date="2026-03", what="The Commission published its final rule, which took effect on 2026-.", sources=[{"url": "https://www.nrc.gov/c"}])
+        with tempfile.TemporaryDirectory() as d:
+            path = os.path.join(d, "events_x.json")
+            EV.save_store(path, {"version": EV.VERSION, "niche": "n", "geography": "US", "events": [a, b, c], "leads": [], "left_out": [], "passes": []})
+            st = EV.load_store(path)
+        self.assertEqual(len(st["events"]), 1)
+        self.assertEqual(len(st["events"][0]["sources"]), 2)
+
     def test_the_day_under_a_long_menu(self):
         page = "Menu " * 2000 + "IRVING, Texas, Jan. 7, 2026. Constellation completed the acquisition."
         self.assertEqual(EV.date_checked("2026-01-07", ["Constellation completed the acquisition"], [""], TODAY, [page]), "2026-01-07")
