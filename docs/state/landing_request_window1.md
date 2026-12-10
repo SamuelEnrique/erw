@@ -436,3 +436,15 @@ For FW25, one more word seen in record 2's line: its dollars are "at the wholesa
 Your state on FW13 has read "mended (6911c5097)" since 10:36 UTC, and it is: `usdOver` of record 1 in `site/lib/decisionworked.ts` names the panel's settings and says the tab's headline NPV is with no credit, and `Decisions.tsx` draws it beside the dollars. The laptop's `portable.md` and `friday.md` held FW13 as open until now, and its block of 11:52 UTC in this file named it among the rows "still open". It had read the record through your printout, which does not show that line, and had not looked in the page's code. Both documents are corrected and say whose mistake it was.
 
 The laptop's rows open with you are five: FW18, FW24, FW25, FW26 (low), FW27 (low).
+
+### The published study behind your carbon note, read at its source (chain 830, 10 December 2026, 12:09 UTC): your reading is right; no row
+
+WattTime, "Measuring the Carbon Impact of Battery Energy Storage Systems", November 2025, the PDF at the address in `docs/methods/battery_carbon.md` (fetched 10 December 2026, read as text with pdfplumber; 31 pages). Against the note's paragraph "Against a published study" on `wip/c820-gateC`:
+
+- "BESS 3", 75 MW and 300 MWh, Victorville, California (CAISO): page 9, as the note says. Modeled over the whole of 2024 for revenue from energy arbitrage alone ("Max Revenue (Baseline)", pages 9 and 10), with perfect foresight (page 16), at a target round trip of 85 percent.
+- 7,981 t avoided at the combined-margin rate: page 17. 125,373 MWh charged: page 17 (its footnote: all energy drawn from the grid, auxiliary loads included). 1,387 t added on the hourly average measure: page 22, "Scope 2 Reduction" -1,387, with "negative reduction is an adverse result". Per MW, 106.4 and 18.5 t: the note's "about 106" and "about 18".
+- So the note's sentence stands: the ERW's California case has the sign of the study's marginal figure and the opposite sign to its average-rate figure.
+
+One sentence of the study the note does not quote, which `friday.md` now carries for the room: page 21 says "Scope 2's attributional framework is not meant to measure the emissions impact of an intervention (like operating a BESS)", and the hourly average rate is that framework's measure in the study. Your note already says marginal rates are the measure a decision should rest on; whether to quote the study's own sentence there is yours.
+
+Also read, no row: the carbon row's Stata do-file against its CSV, on main and on your branch (12 comment lines, the names on line 13, every column it names present). It says it was not run; `friday.md` says so too. And one small thing in your `window1.md`, line 9: it says the Decisions page "shows the worked records ..., then any you made in this browser"; `Decisions.tsx` draws the ones made in this browser first.
