@@ -113,6 +113,7 @@ PAGE_PATHS+=(site/data/queue_places.json)   # session 8014 (chain 581, part F2):
 PAGE_PATHS+=(site/data/equities)   # session 10000 (chain 701, part D4): the equities page files (dm_equity_pages)
 PAGE_PATHS+=(site/data/predict)    # session 10000 (chain 701, data request 1 of chain 730): the ERW forecast (dm_predict)
 PAGE_PATHS+=(site/data/battery_carbon.json site/public/battery/erw_2026_battery_carbon.csv)   # chain 820, session 15005: dm_battery_carbon
+PAGE_PATHS+=(site/data/battery_carbon_marginal.json site/public/battery/erw_2026_battery_carbon_marginal.csv)   # chain 840, session 15802: dm_battery_carbon_marginal
 PAGE_PATHS+=(replication/datacenter/page_figures.json replication/datacenter/page_figures.csv   # session 3779: dm_datacenter_figures
             docs/methods/automated_analysis_findings.md   # session 3779: dm_cross_check_rows
             replication/analysis/page_figures.json replication/analysis/page_figures.csv)   # session 3803: dm_analysis_figures
@@ -578,6 +579,9 @@ soft_step dm_battery_scenario_steps "$PYTHON" warehouse/scheduled.py battery_sce
 # without this step the first new month turned every cell to "not held". The builder refuses unless its default cell
 # reproduces battery_stack_monthly, and --keep-same leaves the files alone when no figure moved (about 5 minutes)
 soft_step dm_battery_carbon "$PYTHON" warehouse/derived/battery_carbon.py --keep-same --hours-csv site/public/battery/erw_2026_battery_carbon.csv
+# Chain 840, session 15802: the same row at EPA AVERT's marginal rate, beside it, over the same months and days (it reads
+# epa_avert_marginal_co2_hourly, which epa_avert.py writes once; skipped while that table is not on the machine)
+soft_step dm_battery_carbon_marginal "$PYTHON" warehouse/derived/battery_carbon_marginal.py --keep-same --hours-csv site/public/battery/erw_2026_battery_carbon_marginal.csv
 echo "== the generator page's builders and its hourly CSV"
 # SWITCHED OFF UNTIL SIX TESTS ARE CHANGED: GENERATOR=1 runs the three steps of the snapshot's group. The snapshot, the
 # table merchant_revenue_monthly, the hub files and the CSV move together or not at all (the CSV is checked against the
@@ -637,6 +641,7 @@ group() {  # group <name> <steps, spaced> <test modules, spaced> -- <path...>
 group dm_test_battery_dispatch "dm_battery_dispatch_export" "tests.test_session178" -- site/public/battery/erw_2026_battery_dispatch.csv
 group dm_test_battery_steps "dm_battery_scenario_steps" "tests.test_session179" -- site/data/battery_scenario_steps.json
 group dm_test_battery_carbon "dm_battery_carbon" "tests.test_session15001" -- site/data/battery_carbon.json site/public/battery/erw_2026_battery_carbon.csv
+group dm_test_battery_carbon_marginal "dm_battery_carbon_marginal" "tests.test_session15802" -- site/data/battery_carbon_marginal.json site/public/battery/erw_2026_battery_carbon_marginal.csv   # chain 840: its own group, so a fault here never puts the average file back
 if [ "${GENERATOR:-0}" = "1" ]; then
   GENERATOR_OK=1
   group dm_test_generator "dm_merchant_revenue dm_merchant_hubs dm_generator_hourly_export" \

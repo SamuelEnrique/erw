@@ -75,6 +75,8 @@ def read_marginal(ci_dir, ba):
     """The reader battery_carbon.build_case is given: {UTC hour: marginal kg CO2 per MWh}, for every hour the average
     series holds (and no other), the hour's month and local standard hour looked up in the AVERT profile."""
     avg = _avg_reader(ci_dir, ba)
+    if ba not in MER_ENTITY:          # a balancing authority with no AVERT region held: no marginal rate in any hour
+        return pd.Series(np.nan, index=avg.index)
     entity = MER_ENTITY[ba]
     prof, lo, hi = profile(_state["mer_dir"], entity)
     _state["profiles"][entity] = dict(cells=prof, hours_min=lo, hours_max=hi)

@@ -17,6 +17,7 @@
 // reads the last twelve complete months held in these files and says which months they are.
 import "server-only";
 import worked from "@/data/decisions/worked.json";
+import workedMarginal from "@/data/decisions/worked_marginal.json";
 import howSoon from "@/data/datacenter/how_soon.json";
 import ercot2025 from "@/data/datacenter/ercot_2025.json";
 import ercot2026 from "@/data/datacenter/ercot_2026.json";
@@ -47,6 +48,7 @@ type WorkedFile = {
   ];
 };
 export const WORKED = worked as unknown as WorkedFile;
+export const WORKED_M = workedMarginal as unknown as WorkedFile;   // chain 840: the same records at the marginal rate
 // chain 820, session 15005 (the laptop's row FW20): the worked records are a dated snapshot, so a period that names a
 // page's twelve months says when, from the file's own build time ("10 December 2026")
 const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
@@ -77,8 +79,8 @@ const TAX_WORDS = [
   "5-year MACRS with a 100 percent bonus allowance; debt as the tab's own share of capital cost",
 ];
 
-function batteryRecord(): DecisionRecord {
-  const r = WORKED.records[0];
+function batteryRecord(W: WorkedFile = WORKED): DecisionRecord {
+  const r = W.records[0];
   const costs = COSTS[2];
   const a = defaultsOf(costs);
   const opt = (o: BatteryOption, label: string): Option => {
@@ -147,8 +149,8 @@ function waitWords(grid: string): string {
   return `${g.state}${said ? `; stated as measured: ${said}` : ""}`;
 }
 
-function loadRecord(): DecisionRecord {
-  const r = WORKED.records[1];
+function loadRecord(W: WorkedFile = WORKED): DecisionRecord {
+  const r = W.records[1];
   const RUN = { run: "flat", n: 0, pct: 0, shift: 0 } as const;
   const all = (grid: string) => monthsOf(FILES[grid], INDEX.grids[grid].main, "rt", RUN);
   // the same twelve months for both: the last twelve consecutive months complete at both grids
@@ -202,8 +204,8 @@ function loadRecord(): DecisionRecord {
   };
 }
 
-function flexRecord(): DecisionRecord {
-  const r = WORKED.records[2];
+function flexRecord(W: WorkedFile = WORKED): DecisionRecord {
+  const r = W.records[2];
   const [f, g] = r.options;
   const common = [`the real-time price of ${r.hub}, CAISO's main hub on the datacenter page`, "CO2 at CISO's hourly average rate (EIA-930), not marginal"];
   const n = (v: number) => v.toLocaleString("en-US");
@@ -232,9 +234,9 @@ function flexRecord(): DecisionRecord {
  * input is published and named with its address (worked.json, record 4: EIA's AEO2026 table, EIA's CO2 coefficient,
  * Henry Hub from eia_fuel_spot_prices). Both sides over ERCOT's own last twelve complete months; the tons of both over
  * the hours ERCO's intensity is held, so they count the same hours. */
-function gasRecord(): DecisionRecord {
-  const r = WORKED.records[3];
-  const ld = WORKED.records[1];
+function gasRecord(W: WorkedFile = WORKED): DecisionRecord {
+  const r = W.records[3];
+  const ld = W.records[1];
   const p = r.plant, c = r.co2;
   const RUN = { run: "flat", n: 0, pct: 0, shift: 0 } as const;
   const main = INDEX.grids.ercot.main;
@@ -319,5 +321,20 @@ function gasRecord(): DecisionRecord {
 
 /** The worked records, in the order of the chain's prompt (the fourth, the gas plant, from its part D). */
 export function workedRecords(): DecisionRecord[] {
-  return [batteryRecord(), loadRecord(), flexRecord(), gasRecord()];
+  const avg = [batteryRecord(), loadRecord(), flexRecord(), gasRecord()];
+  // chain 840, session 15802: each record built again from worked_marginal.json (decision_records.py with EPA AVERT's
+  // marginal rate for the hour of day and month in place of the average rate, over the same hours), and its tons set
+  // beside the average figures as tm; the average figures, the dollars and the count are unchanged
+  const mar = [batteryRecord(WORKED_M), loadRecord(WORKED_M), flexRecord(WORKED_M), gasRecord(WORKED_M)];
+  return avg.map((r, i) => {
+    const m = mar[i];
+    const at = "EPA AVERT's marginal rate (2023 fleet) for the hour of day and month, over the same hours";
+    const words = ({
+      "worked-battery": `t CO2 avoided at ${at} (avert:texas), the day-end rule as above`,
+      "worked-load": `t CO2 at ${at} (avert:texas and avert:california)`,
+      "worked-flexible": `t CO2 at ${at} (avert:california); AVERT gives a fossil rate in curtailment hours too`,
+      "worked-gas": `the grid at ${at} (avert:texas); the plant at its own rate, as above`,
+    } as Record<string, string>)[r.id] ?? `t CO2 at ${at}`;
+    return { ...r, tm: { a: m.a.t, b: m.b.t, aWhy: m.a.t === null ? m.a.tWhy : undefined, bWhy: m.b.t === null ? m.b.tWhy : undefined, words } };
+  });
 }
