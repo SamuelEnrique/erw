@@ -2905,6 +2905,16 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             if p and shown & {round(a, 1) for a in usd_amounts(clean(p.get("title", "")).lower())}:
                 log(f"    policy: {clean(p.get('title', ''))[:90]!r} is a Capital row already; not listed again")
                 continue
+            # chain 825 (all four readers of storage tries 1 and 2: a complaint against ISO New England padded Policy in a report
+            # whose trends are CAISO's and ERCOT's): an action naming a grid operator that no trend, Fact or scope line names
+            # is not listed
+            grid_ = re.search(r"\b(ISO New England|ISO-NE|NYISO|New York Independent System Operator|MISO|Midcontinent|PJM)\b", clean(p.get("title", "")) if p else "")
+            if p and grid_:
+                said = " ".join([str(sc.get("definition", ""))] + [str(x_.get("item", "")) for x_ in sc.get("in_scope") or []]
+                                + [f"{t['title']} {t['fact']['text'] if isinstance(t['fact'], dict) else ''}" for t in trends])
+                if not re.search(rf"\b{re.escape(grid_.group(1).split()[0])}", said):
+                    log(f"    policy: {clean(p.get('title', ''))[:90]!r} is about {grid_.group(1)}, which no trend or scope line names; not listed")
+                    continue
             if p:
                 rd = read_by.get(x["event_id"], {})
                 policy["actions"].append({"date": p.get("event_date", "")[:10], "agency": p.get("agency", ""), "title": clean(p.get("title", "")),
@@ -3019,6 +3029,10 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
               "evidence": kept([T(e["text"], e["sources"], "timing evidence") for e in tim["evidence"] if keep(e["sources"])
                                 and (not re.search(r"\d", e.get("text", "")) or any(tb.established((by_src.get(i) or {}).get("url")) for i in keep(e["sources"])))]),
               "changed": changed[:10]}
+    if isinstance(timing["text"], dict) and timing["text"].get("text") and re.search(r"\d", timing["text"]["text"]) \
+            and not any(tb.established((by_src.get(i) or {}).get("url")) for i in timing["text"].get("sources") or []):
+        log(f"    timing: its line's figures stand on no page a reader knows; not written: {timing['text']['text'][:100]!r}")
+        timing["text"] = {"text": "", "sources": []}
     if not clean(timing["text"].get("text", "") if isinstance(timing["text"], dict) else "") and changed:
         # chain 825 (run 6dd2ca: "Stage: deploying." and nothing after it): the stage's line, when every sentence of it was
         # cut, is the latest dated event of the twelve months, with its date
@@ -3030,7 +3044,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
     report = {"version": REPORT_VERSION, "niche": niche, "stage": stage, "geography": geography, "built": ip.utc_iso(dt.datetime.now(dt.timezone.utc)),
               "sources": [], "scope": scope, "trends": trends,
               "landscape": {"fact": {"text": "", "sources": []}, "rule": "", "companies": []}, "funnel": {"stages": [], "companies": []}, "pipeline": {"companies": []},
-              "capital": {"fact": capital_lead(found_not_largest(largest_checked(F(T(w.get("capital", "") or cap["fact"], cap_ids or cap["fact_sources"], "capital fact")), rounds, changed, log), log), rounds, log), "rounds": rounds},
+              "capital": {"fact": capital_lead(gone_named(found_not_largest(largest_checked(F(T(w.get("capital", "") or cap["fact"], cap_ids or cap["fact_sources"], "capital fact")), rounds, changed, log), log), log), rounds, log), "rounds": rounds},
               "incumbents": {"fact": named_have_rows(F(T(w.get("incumbents", "") or m2["incumbents"]["fact"], inc_ids or m2["incumbents"]["fact_sources"], "incumbents fact")), players, log), "players": players},
               "risks": risks, "policy": policy, "timing": timing, "open_questions": questions,
               "connector_tabs": {"note": CONNECTOR_NOTE, "columns": CONNECTOR_TABS}}
@@ -3122,10 +3136,36 @@ def _scope_apply(players, rounds, changed, out_c, out_e, log):
     for n, e in enumerate(changed, 1):
         if n in out_e:
             log(f"    last twelve months: outside the report's scope ({out_e[n][:100]}); left out: {e['text']['text'][:100]!r}")
-    keys = [tb.corp_keys(g) for g in gone]
-    return ([p for n, p in enumerate(players, 1) if n not in out_c],
-            [x for x in rounds if not any(k & tb.corp_keys(x["company"]) for k in keys)],
-            [e for n, e in enumerate(changed, 1) if n not in out_e and not any(k & tb.corp_keys(e["text"]["text"]) for k in keys)])
+    def named(name, text):
+        return any(re.search(rf"\b{re.escape(k)}\b", text.lower()) for k in tb.corp_keys(name) if len(k) >= 4)
+    out_texts = [e["text"]["text"] for n, e in enumerate(changed, 1) if n in out_e]
+    rounds_ = []
+    for x in rounds:
+        if any(named(g, x["company"]) or named(x["company"], g) for g in gone) or any(named(x["company"], t) for t in out_texts):
+            log(f"    capital {x['company']}: its company is outside the report's scope; the row is left out")
+            gone.append(x["company"])
+            continue
+        rounds_.append(x)
+    _SCOPE_GONE[:] = list(dict.fromkeys(gone))
+    return ([p for n, p in enumerate(players, 1) if n not in out_c], rounds_,
+            [e for n, e in enumerate(changed, 1) if n not in out_e and not any(named(g, e["text"]["text"]) for g in gone)])
+
+
+_SCOPE_GONE = []      # the companies the scope check left out in this run, for the Capital lead
+
+
+def gone_named(fact, log):
+    """Chain 825 (storage run aef123: the Capital lead named Base Power's round after its row was left out): a sentence of
+    the Capital lead that names a company the scope check left out is not written."""
+    if not _SCOPE_GONE or not isinstance(fact, dict) or not fact.get("text"):
+        return fact
+    keep_, cut = [], []
+    for sent in sentences(fact["text"]):
+        hit = next((g for g in _SCOPE_GONE if any(re.search(rf"\b{re.escape(k)}\b", sent.lower()) for k in tb.corp_keys(g) if len(k) >= 4)), "")
+        (cut if hit else keep_).append(sent)
+    if cut:
+        log(f"    capital fact: {len(cut)} sentence(s) naming a company outside the scope not written: {cut[0][:100]!r}")
+    return dict(fact, text=" ".join(keep_), sources=fact.get("sources", []) if keep_ else [])      # no sentence, no source list
 
 
 def named_have_rows(fact, players, log):
