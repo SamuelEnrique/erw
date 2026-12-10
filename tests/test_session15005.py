@@ -62,7 +62,9 @@ class ThePage(unittest.TestCase):
         self.assertIn("...(carbon ? [row(\"co2\"", s)
         self.assertIn("not the CO2 it displaces", s)
         self.assertIn("B less A: 0 t", s)
-        self.assertIn('import type { SellerCarbon } from "@/lib/seller/carbon";', s)
+        # chain 840 (part A): the panel also takes the marginal row's type; it still imports types only, never the file
+        self.assertIn('import type { SellerCarbon, SellerCarbonMarginal } from "@/lib/seller/carbon";', s)
+        self.assertNotIn('import { SellerCarbon', s)
 
     def test_lib_reads_only_the_file(self):
         s = read("site", "lib", "seller", "carbon.ts")
