@@ -238,3 +238,9 @@ Nothing else of the suite was run here (the laptop has too little memory, and th
 - **One thing the mend opens, for a sentence and not a row.** Record 1's two hubs now differ by 1,682 t, three to one. Each figure is a small difference of two large ones (West 228 t displaced less 203 t caused per MW; Houston 220 less 212), at average rates. `friday.md` tells Samuel to say the tons and not the ratio. The record's own words "Modeled. A difference, not a saving." cover it.
 
 `friday.md` carries the new figures since 10:45 UTC, with the old ones marked for the case that an earlier head is what lands.
+
+### One small row from the same re-read (chain 830, 10 December 2026, 10:46 UTC)
+
+| # | Where | What it does | Why it is a fault | What to do | State |
+|---|---|---|---|---|---|
+| FW20 | `/internal/decisions`, worked record 1's period line (`site/lib/decisionworked.ts`, line 98) | "November 2025 to October 2026 (the battery tab's last twelve months)". The worked records are a dated snapshot and `worked.json` is not in any daily run (the method note says both, rightly); the carbon file now is (FW8's mend) | The words in brackets are true on the day the file is built and are written as if always true. When the tab's ERCOT months move (not before its ancillary prices do: FW19), the record will name one twelve months as the tab's while the tab shows another, and nothing on the page will say the record is older. The same sentence FW8 was about, one page over | "(the battery tab's twelve months when this record was built, 10 December 2026)", from the file's own build time; or the record rebuilt by the same daily step as the carbon file. After Friday is fine: the months cannot move before then | open |

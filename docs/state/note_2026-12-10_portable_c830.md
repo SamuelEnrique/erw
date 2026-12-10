@@ -15,6 +15,16 @@ Energy Research Warehouse (ERW). Kept current; newest state first. Session 15400
   4. The build script with `-Mode stop`. Then: the walks against rows FW5, FW8 to FW16, FV9 to FV11 and steps 3 to 5 of `friday.md`. The one figure step 4 still lacks is the record's dollars at efficiency 92.
 - **Not to be done unasked:** the whole suite (stopped by Claude Code for low memory at 09:39; its guardrail says start it again only when asked). The resume file stays in `queue/next/` while the browser reads are open.
 
+## Where it stood (10:28 UTC): the section above this heading; since then
+
+- **10:31. The battery tab's ERCOT months cannot roll before Friday** (its ancillary prices end 30 October under ruling 2 of 6 November; `runs/c830/months_roll2.py`). `friday.md`'s warning that the CO2 row could turn to "not held" overnight is corrected. Row FW19 (the page does not say its months stopped).
+- **10:34. `friday.md` opens with the five minutes on one screen.** `portable.md` lists every row in one line, worst first for Friday.
+- **10:38. Row FV12 for window 2, first in weight:** `wip/c825` fails `test_session5171.py` (its Research page reads the disk and is not in `READS_THE_DISK`), so the gate stops its landing until one line is added. Found by running the tests the two branches touch on a local merge in the look worktree: 14 files, 221 passed, 1 failed. Also checked on that merge: no long dash in an added line (`dashes_in_branches.py`), every local import of the new site files resolves (`imports_resolve.py`).
+- **10:36 to 10:39. Window 1 mended FW8 to FW12 and FW14 to FW16 on `wip/c820f-curtail` (`b10228cbc`).** Re-run here: its replication (47.2056 t per MW; the row prints 4,721 t, was 4,502), its records' printout (record 1 West 2,473 t, Houston 791 t; was 637 and 501), its tests on the local merge (66 passed, the 1 failure FV12). `friday.md` and `portable.md` carry the new figures, keep the old for the case that an earlier head lands, and withdraw "do not say West avoids more carbon" with its time. Row FW20 (a worked record's words "the battery tab's last twelve months" are true only on the day it is built).
+- **The look worktree** `C:\Users\lossa\Documents\erw-look` is at local `13d3c44f8`: `wip/c820f-curtail` (`b10228cbc`) merged with `wip/c825` (`709c3710b`) and main, never pushed. Step 1 of the commands above is done for those heads; do it again if a branch has moved, then steps 2 to 4.
+- **A watch is armed** (`bash runs/c830/watch.sh 1740` under Monitor, 30 minutes an arm): it prints when a window's branch moves, code lands on main, or 2,000 MB is available on two reads. At 10:45 UTC: 689 MB.
+- **Rows now: 20 for window 1 (eight mended on its branch, none landed), 12 for window 2 (none mended).**
+
 ## Where it stood (10:17 UTC)
 
 - **Rows now: 16 for window 1 (FW1 to FW16), 10 for window 2 (FV1 to FV10); none mended.** Since 10:03: FV9 (two settlement points under "hub average"), FW16 (the CO2 row at half a cycle a day takes its sign from the model's day boundary; `runs/c830/carbon_midnight.py`), a question for window 1 on worked record 1's carbon beside the tab's, FV10 (a typed Research question needs the data machine's worker restarted after the landing).

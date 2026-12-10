@@ -33,7 +33,7 @@ Written by the portable laptop (chain 830, session 15402) on 10 December 2026. F
 | 6. Ask, one question whose answer cites its table | the page read; no question asked (the laptop's model spend is USD 0 and its build holds no model key) | main |
 | A finished Thesis Builder report | none exists, and two of the three will not by Friday. From window 2's own table (`window2.md` on `wip/c825`, as it stood at 10:25 UTC), against a bar of 7 from both readers: the nuclear report was tried three times (4 and 4, 6 and 6, 5 and 4) and is stopped; the datacenter report three times (5 and 4, 5 and 5, 4 and 4) and is stopped; the storage report's first try scored 3 and 3 and its second was running | window 2 |
 
-The faults are rows for the owning windows, worst first: nineteen for window 1 (`docs/state/landing_request_window1.md`, FW1 to FW19; FW8 to FW18 from its branches' code and data, FW17 and FW18 not on this path; FW19 from main) and twelve for window 2 (`docs/state/landing_request_window2.md`, FV1 to FV12; the last six from its branch's code and tests). The laptop changed nothing on any page. Which are mended is kept in `portable.md`.
+The faults are rows for the owning windows, worst first: twenty for window 1 (`docs/state/landing_request_window1.md`, FW1 to FW20; FW8 to FW18 and FW20 from its branches' code and data, FW17, FW18 and FW20 not on this path; FW19 from main) and twelve for window 2 (`docs/state/landing_request_window2.md`, FV1 to FV12; the last six from its branch's code and tests). The laptop changed nothing on any page. Which are mended is kept in `portable.md`.
 
 **What has to land before Friday for the path to run as written** (as of 10:26 UTC none of the three had; each step below has a fallback that exists on production today):
 
