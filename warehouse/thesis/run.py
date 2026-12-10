@@ -3059,15 +3059,19 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
         # commitment of USD 4.2 billion and an agreement the companies' table names): the stage's lines of the first
         # rank, then the second, that the model's list does not hold are added in code, each as the stage wrote it with
         # its pages, and pass every check below as the model's own lines do
-        have_ = [(c.get("date", "")[:7], set(c.get("sources") or [])) for c in tim.get("changed") or []]
+        have_ = [(c.get("date", ""), set(c.get("sources") or [])) for c in tim.get("changed") or []]
+
+        def held_(y):      # the same day where both give one, else the same month, and a page in common
+            return any((d_ == y["date"] if len(d_) == 10 and len(y["date"]) == 10 else d_[:7] == y["date"][:7]) and ids_ & set(y["ids"]) for d_, ids_ in have_)
         extra_ = []
         for y in sorted(r.year_events, key=lambda y: (y["rank"], [-ord(c) for c in y["date"]])):
-            if y["rank"] > 2 or len(have_) >= 24:
+            if y["rank"] > 2 or len(have_) >= 22:
                 break
-            if any(m_ == y["date"][:7] and ids_ & set(y["ids"]) for m_, ids_ in have_):
+            # a line of the second rank is added only with its day: a month alone can be the month of the page that told it
+            if held_(y) or (y["rank"] == 2 and len(y["date"]) < 10):
                 continue
             extra_.append({"date": y["date"], "what": y["what"], "sources": list(y["ids"])})
-            have_.append((y["date"][:7], set(y["ids"])))
+            have_.append((y["date"], set(y["ids"])))
         if extra_:
             log(f"    last twelve months: {len(extra_)} lines of the stage's first and second rank were not in the model's list; added before the checks")
             tim = dict(tim, changed=list(tim.get("changed") or []) + extra_)
