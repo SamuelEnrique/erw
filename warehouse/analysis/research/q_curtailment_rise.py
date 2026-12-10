@@ -9,7 +9,7 @@ A month a grid does not hold is not filled: a window that misses a month is name
 
 import os
 
-from common import NoData, callout, do_file, fmt, read_table, table_line
+from research_common import NoData, callout, do_file, fmt, read_table, table_line
 
 NAME = "curtailment_rise_grids"
 TITLE = "WHERE CURTAILMENT ROSE FASTEST"

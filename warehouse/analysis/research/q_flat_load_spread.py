@@ -12,7 +12,7 @@ import os
 
 import pandas as pd
 
-from common import NoData, callout, do_file, fmt, read_table, table_line
+from research_common import NoData, callout, do_file, fmt, read_table, table_line
 
 NAME = "flat_load_spread_grids"
 TITLE = "THE SAME FLAT LOAD, CHEAPEST AND DEAREST GRID"

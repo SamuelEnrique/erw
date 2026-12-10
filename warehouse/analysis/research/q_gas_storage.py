@@ -12,7 +12,7 @@ import os
 
 import pandas as pd
 
-from common import NoData, callout, do_file, fmt, read_table, table_line
+from research_common import NoData, callout, do_file, fmt, read_table, table_line
 
 NAME = "gas_storage_week"
 TITLE = "US GAS IN STORAGE, THIS WEEK AGAINST THE PAST"

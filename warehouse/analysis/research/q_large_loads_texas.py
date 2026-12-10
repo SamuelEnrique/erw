@@ -11,7 +11,7 @@ simultaneous peak). The share is the second over the first. A report that does n
 
 import os
 
-from common import NoData, callout, do_file, fmt, read_table, table_line
+from research_common import NoData, callout, do_file, fmt, read_table, table_line
 
 NAME = "large_loads_texas_peak_share"
 TITLE = "HOW MUCH OF TEXAS'S APPROVED LARGE LOAD DRAWS AT ITS PEAK"

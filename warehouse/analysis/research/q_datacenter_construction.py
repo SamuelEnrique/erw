@@ -10,7 +10,7 @@ The Census Bureau revises recent months.
 
 import os
 
-from common import NoData, callout, do_file, fmt, read_table, table_line
+from research_common import NoData, callout, do_file, fmt, read_table, table_line
 
 NAME = "datacenter_construction_growth"
 TITLE = "US SPENDING ON DATA CENTER CONSTRUCTION"

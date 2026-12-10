@@ -10,7 +10,7 @@ filled.
 
 import os
 
-from common import NoData, callout, do_file, fmt, read_table, table_line
+from research_common import NoData, callout, do_file, fmt, read_table, table_line
 
 NAME = "carb_allowance_price"
 TITLE = "CALIFORNIA CARBON ALLOWANCE PRICE AT AUCTION"

@@ -12,7 +12,7 @@ import unittest
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "warehouse", "analysis", "research"))
-import common  # noqa: E402
+import research_common as common  # noqa: E402
 import engine  # noqa: E402
 
 ANSWERS = os.path.join(ROOT, "site", "data", "research", "answers.json")

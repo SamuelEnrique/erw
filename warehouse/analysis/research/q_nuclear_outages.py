@@ -9,7 +9,7 @@ does not hold is not filled, and the count of days used is written.
 
 import os
 
-from common import NoData, callout, do_file, fmt, read_table, table_line
+from research_common import NoData, callout, do_file, fmt, read_table, table_line
 
 NAME = "nuclear_outage_year"
 TITLE = "US NUCLEAR CAPACITY OUT OF SERVICE THIS YEAR"

@@ -31,7 +31,7 @@ def table_path(t):
 
 
 sys.path.insert(0, "C:/Users/Shared/Documents/erw-w2/warehouse/analysis/research")
-import common  # noqa: E402  the research engine's own reading of the license register, coverage and license_status
+import research_common as common  # noqa: E402  the research engine's own reading of the license register, coverage and license_status
 
 
 def publishers(t):

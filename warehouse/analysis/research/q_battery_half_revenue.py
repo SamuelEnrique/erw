@@ -13,7 +13,7 @@ import os
 
 import pandas as pd
 
-from common import NoData, callout, do_file, fmt, read_table, table_line
+from research_common import NoData, callout, do_file, fmt, read_table, table_line
 
 NAME = "battery_half_revenue_texas"
 TITLE = "WHERE A TEXAS 2-HOUR BATTERY EARNS HALF ITS REVENUE"

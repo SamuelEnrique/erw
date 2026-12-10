@@ -7,7 +7,7 @@ Energy Research Warehouse (ERW).
     python warehouse/analysis/research/engine.py "..." --in-dir C:/Users/Shared/Documents/erw/warehouse/output --out-dir runs/x
 
 The engine reads the question's words and picks the one answer module whose every group of words the question holds
-(common.py says what a module declares). The module reads its tables and computes its rows; the card's sentence, chart
+(research_common.py says what a module declares). The module reads its tables and computes its rows; the card's sentence, chart
 and figures are written from those rows; the rows go out as a CSV whose header names each table, its publisher, its
 license and its read date, beside a Python file and a Stata do-file that print the card's numbers again from the CSV.
 The engine runs the Python file and writes on the card whether every number matched; Stata is run when it is on the
@@ -32,7 +32,7 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-import common  # noqa: E402
+import research_common as common  # noqa: E402
 
 MODULES = [m for m in ("q_premium_batteries", "q_battery_half_revenue", "q_curtailment_rise", "q_large_loads_texas", "q_flat_load_spread",
                                    "q_gas_storage", "q_crude_states", "q_nuclear_outages", "q_carb_allowance", "q_datacenter_construction")

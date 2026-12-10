@@ -11,7 +11,7 @@ named and not ranked. The US total is EIA's own US series.
 import os
 import re
 
-from common import NoData, callout, do_file, fmt, read_table, table_line
+from research_common import NoData, callout, do_file, fmt, read_table, table_line
 
 NAME = "crude_states_growth"
 TITLE = "WHERE US CRUDE OUTPUT GREW MOST"

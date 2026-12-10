@@ -10,7 +10,7 @@ and no cause is written.
 
 import os
 
-from common import NoData, callout, do_file, fmt, read_table, table_line
+from research_common import NoData, callout, do_file, fmt, read_table, table_line
 
 NAME = "premium_batteries_texas"
 TITLE = "THE TEXAS EVENING PREMIUM AND THE BATTERY FLEET"
