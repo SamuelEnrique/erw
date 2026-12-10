@@ -20,7 +20,7 @@ from research_common import NoData, callout, do_file, fmt, in_dir_of, may_read, 
 NAME = "interchange_year"
 TITLE = "WHAT A GRID SENT TO AND TOOK FROM ITS NEIGHBOURS"
 ASKS = "How much electricity did ERCOT, CAISO or the Southwest Power Pool send to and receive from each neighbouring grid over a year?"
-MATCH = [("exchange", "interchange", "import", "export", "sent", "receiv", "flow"), ("ercot", "caiso", "spp", "southwest power pool"),
+MATCH = [("exchange", "interchange", "import", "export", "sent", " send", "receiv", "flow"), ("ercot", "caiso", "spp", "southwest power pool"),
          ("neighbo", "grids", "other grid", "mexico", "tie", "between")]
 AVOID = ("crude", "oil", "lng", "liquefied", "natural gas", "price", "forecast", "capacity", "carbon", "co2", "emission", "queue")
 PLACES = {"texas", "ercot", "caiso", "california", "spp", "southwest power pool", "mexico"}

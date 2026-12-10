@@ -20,7 +20,7 @@ NAME = "interconnection_time"
 TITLE = "FROM INTERCONNECTION REQUEST TO OPERATION"
 ASKS = ("How long did projects take from interconnection request to commercial operation in CAISO, ERCOT, the Southwest Power Pool, "
         "or the non-ISO West or Southeast (a fuel and a year of operation if named, else the five latest years)?")
-MATCH = [("interconnection", "queue"), ("how long", "time", "months", "years", "median", "duration", "wait", "delay")]
+MATCH = [("interconnect", "queue"), ("how long", "time", "months", "years", "median", "duration", "wait", "delay")]
 AVOID = ("price", "cost", "fee", "withdraw", "how many", "capacity in", "forecast")
 PLACES = {"caiso", "california", "ercot", "texas", "spp", "southwest power pool", "west", "southeast"}
 COVERS = {"delay", "how long", "wait"}

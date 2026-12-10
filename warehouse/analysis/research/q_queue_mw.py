@@ -24,9 +24,9 @@ ASKS = ("How many projects, and how many MW, are active (or withdrawn, or comple
         "the Southwest Power Pool, or the non-ISO West or Southeast, all fuels or one?")
 MATCH = [("queue",), ("interconnection", "active", "withdrawn", "withdraw", "pending", "projects", "requests", "completed"),
          ("mw", "megawatt", "gw", "gigawatt", "capacity", "how many", "how much")]
-AVOID = ("how long", "median", "months", "duration", "wait", "delay", "price", "cost", "fee", "forecast", "data center", "large load")
+AVOID = ("how long", "median", "months", "duration", "wait time", "waiting time", " the wait", "delay", "price", "cost", "fee", "forecast", "data center", "large load")
 PLACES = {"ercot", "texas", "caiso", "california", "spp", "southwest power pool", "west", "southeast"}
-COVERS = set()
+COVERS = {"wait"}      # chain 840 (D2, t01): "waiting in the queue" is standing in it; how long a wait is goes elsewhere (AVOID)
 TAKES_QUESTION = True
 TABLES = ["ercot_interconnection_queue", "caiso_interconnection_queue", "lbnl_interconnection_queue"]
 GRIDS = {"ERCOT": ((" ercot ", " texas "), "ercot_interconnection_queue"), "CAISO": ((" caiso ", " california "), "caiso_interconnection_queue"),
@@ -62,6 +62,12 @@ def compute(in_dir=None, question=None):
     grid, fuel, status = read_question(question)
     table = GRIDS[grid][1]
     d = read_table(table, in_dir)
+    switched = None
+    if table != "lbnl_interconnection_queue" and status not in set(d["status"]):
+        # chain 840 (D2, the third twenty's t06): ERCOT's report as held carries no withdrawn projects at all; that is not zero
+        switched = f"{grid}'s own queue report as held lists no {status} projects at all, so Berkeley Lab's file is read instead"
+        table = "lbnl_interconnection_queue"
+        d = read_table(table, in_dir)
     rows = []
     if table == "lbnl_interconnection_queue":
         d = d[d["region"] == grid]
@@ -90,7 +96,7 @@ def compute(in_dir=None, question=None):
         raise NoData(f"no {status} {fuel + ' ' if fuel else ''}projects are listed in {WORDS[grid]}'s queue")
     what = f"{fuel} " if fuel else ""
     return rows, {"tables": [table_line(table, in_dir)], "grid": grid, "words": WORDS[grid], "fuel": fuel, "status": status, "report": report,
-                  "lbnl": table == "lbnl_interconnection_queue",
+                  "lbnl": table == "lbnl_interconnection_queue", "switched": switched,
                   "asks": f"How many {what}projects, and how many MW, are {status} in {WORDS[grid]}'s interconnection queue ({report})?"}
 
 
@@ -112,7 +118,8 @@ def card(rows, meta, n):
               else f"whose MW is the whole project's, as the report gives it; the {fmt(n['projects'] - n['hybrids'], 0)} single-technology projects hold "
                    f"{fmt(n['mw_single'] / 1000, 1)} GW."))
     why = (f"{meta['report']}: the requests listed as {meta['status']}" + (f" whose technology names {meta['fuel']}" if meta["fuel"] else "")
-           + ", their capacity summed as the report gives it." + hy + " A request in the queue is not a plant: many withdraw before they are built.")
+           + ", their capacity summed as the report gives it." + hy + " A request in the queue is not a plant: many withdraw before they are built."
+           + (f" {meta['switched'][0].upper() + meta['switched'][1:]}." if meta.get("switched") else ""))
     by = {}
     for r in rows:
         y = str(r["queue_date"])[:4] if str(r["queue_date"])[:2] in ("19", "20") else "date not given"

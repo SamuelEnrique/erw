@@ -310,6 +310,38 @@ class GridNotices(unittest.TestCase):
             self.assertIn("covered to 9 October 2026", c["refusal"])
 
 
+class ThirdTwenty(unittest.TestCase):
+    """Chain 840 (D2, the third twenty): a forecast in words is refused; "Mexico" inside "New Mexico" is the state; "Southwest Power
+    Pool" is not retail power; a status the operator's report does not carry is read from Berkeley Lab's file, said so."""
+
+    def test_picks(self):
+        import engine
+        m, why = engine.pick("Where will ERCOT North hub prices be next summer?")
+        self.assertIsNone(m)
+        self.assertIn("not forecasts", " ".join(why[1]))
+        self.assertEqual(engine.pick("What did commercial customers in New Mexico pay for electricity in 2025, in cents per kWh?")[0].NAME, "retail_power")
+        self.assertEqual(engine.pick("How long does it typically take a wind project in the Southwest Power Pool to go from interconnection request to "
+                                     "commercial operation?")[0].NAME, "interconnection_time")
+        self.assertEqual(engine.pick("How much electricity did the Southwest Power Pool send to its neighbouring grids in 2024?")[0].NAME, "interchange_year")
+        self.assertEqual(engine.pick("How many gigawatts of solar are waiting in ERCOT's interconnection queue right now?")[0].NAME, "queue_mw")
+        self.assertEqual(engine.pick("How much did the evening peak premium in ERCOT change from 2024 to 2025?")[0].NAME, "premium_years")
+
+    def test_withdrawn_not_in_the_operators_report(self):
+        import engine
+        with tempfile.TemporaryDirectory() as d:
+            with open(os.path.join(d, "ercot_interconnection_queue.csv"), "w", encoding="utf-8", newline="\n") as f:
+                f.write("# Retrieved: 20261207T145333Z (UTC) by a test fixture\nentity_id,name,capacity_mw,status,queue_id,fuel_technology,queue_date,vintage,retrieved_at\n"
+                        "e:1,A,100,active,1,Solar - Photovoltaic Solar,2022-01-01,2026-12-07,2026-12-07T14:53:34Z\n")
+            with open(os.path.join(d, "lbnl_interconnection_queue.csv"), "w", encoding="utf-8", newline="\n") as f:
+                f.write("# Retrieved: 20261002T091625Z (UTC) by a test fixture\nentity_id,name,capacity_mw,status,q_id,q_date,region,type_clean,type_1,mw_1,type_2,mw_2,"
+                        "type_3,mw_3,vintage,retrieved_at\n"
+                        "l:1,W,250,withdrawn,W1,2019-01-01,ERCOT,Wind,Wind,250,,,,,2026 edition,2026-10-02T09:16:25Z\n")
+            c = engine.answer("How many projects have withdrawn from ERCOT's interconnection queue?", in_dir=d, checks=False, log=lambda *a: None)
+            self.assertEqual(c["id"], "queue_mw")
+            self.assertEqual((c["numbers"]["projects"], c["numbers"]["mw"]), (1, 250))
+            self.assertIn("lists no withdrawn projects at all, so Berkeley Lab's file is read instead", c["why"])
+
+
 class Lng(unittest.TestCase):
     def test_eias_total_not_the_terminals_sum(self):
         import engine

@@ -67,6 +67,10 @@ def pick(question):
     this_year = dt.datetime.now(dt.timezone.utc).year
     if any(int(y) > this_year for y in re.findall(r"\b((?:19|20)\d\d)\b", question)):
         nothing = sorted(set(nothing) | {"the ERW answers from what was published, not forecasts"})
+    # chain 840 (D2, the third twenty's q05): a question about what will be, or about next season or year, is a forecast too
+    if re.search(r"\b(will|going to|expected to)\b.*\b(be|cost|reach|rise|fall|average|look)\b|\bnext (week|month|summer|winter|spring|fall|autumn|year|quarter)\b",
+                 question, re.I):
+        nothing = sorted(set(nothing) | {"the ERW answers from what was published, not forecasts"})
     if nothing:
         return None, ("none", nothing)
     best, best_n = None, 0
@@ -77,7 +81,9 @@ def pick(question):
             best, best_n = m, len(m.MATCH)
     if best is None:
         return None, ("none", [])
-    named = sorted({p for p in ep.PLACES_NAMED if f" {p} " in w} - set(best.PLACES))
+    named = sorted({p for p in ep.PLACES_NAMED if f" {p} " in w
+                    and not any(p != c and f" {p} " in f" {c} " and f" {c} " in w for c in best.PLACES)}      # chain 840: "mexico" inside "new mexico"
+                   - set(best.PLACES))
     if named:
         return None, ("place", [best.ASKS, ", ".join(named)])
     asked = sorted({m for m in ep.MEASURES if f" {m}" in w} - set(best.COVERS))

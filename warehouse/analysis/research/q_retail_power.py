@@ -24,7 +24,8 @@ NAME = "retail_power"
 TITLE = "WHAT ELECTRICITY COST RETAIL CUSTOMERS"
 ASKS = "What did electricity cost retail customers, how much was sold and to how many, in a state or the US, in the latest month held or a whole year?"
 MATCH = [("electricity", "power"), ("retail", "residential", "commercial", "industrial", "customer", " sold", "sales", "household", " home", "business")]
-AVOID = ("generat", "wholesale", "spot", " hub", "lmp", "data center", "datacenter", "batter", "storage", "outage", "forecast")
+AVOID = ("generat", "wholesale", "spot", " hub", "lmp", "data center", "datacenter", "batter", "storage", "outage", "forecast",
+         "interconnect", " queue", "power pool", "commercial operation")      # chain 840 (D2, t02): "Southwest Power Pool" is not retail power
 PLACES = set(ALL_STATES)
 COVERS = {"price", "cost", "pay"}
 TAKES_QUESTION = True
