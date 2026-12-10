@@ -669,6 +669,28 @@ class SppHub(unittest.TestCase):
             self.assertAlmostEqual(n["mean_usd"], round((10 * -5 + 8750 * 30) / 8760, 4), places=4)
 
 
+class QueueMw(unittest.TestCase):
+    """Chain 840 (D2, the sixty's d02, i05, c04): a grid's queue by status and fuel; hybrids counted and said."""
+
+    def test_status_fuel_and_hybrids(self):
+        import engine
+        head = "entity_id,name,capacity_mw,status,queue_id,fuel_technology,queue_date,vintage,retrieved_at"
+        rows = ["c:1,A,100,active,1,Storage,2022-01-01,2026-12-07,2026-12-07T14:53:34Z",
+                "c:2,B,300,active,2,Photovoltaic + Storage,2023-01-01,2026-12-07,2026-12-07T14:53:34Z",
+                "c:3,C,200,withdrawn,3,Storage,2021-01-01,2026-12-07,2026-12-07T14:53:34Z",
+                "c:4,D,50,active,4,Wind Turbine,2024-01-01,2026-12-07,2026-12-07T14:53:34Z"]
+        with tempfile.TemporaryDirectory() as d:
+            with open(os.path.join(d, "caiso_interconnection_queue.csv"), "w", encoding="utf-8", newline="\n") as f:
+                f.write("# Retrieved: 20261207T145333Z (UTC) by a test fixture\n" + head + "\n" + "\n".join(rows) + "\n")
+            c = engine.answer("How many MW of battery storage projects are active in CAISO's interconnection queue?", in_dir=d, checks=False, log=lambda *a: None)
+            n = c["numbers"]
+            self.assertEqual(c["id"], "queue_mw")
+            self.assertEqual((n["projects"], n["mw"], n["hybrids"], n["mw_single"]), (2, 400, 1, 100))
+            self.assertIn("1 of them are hybrids", c["why"])
+            c = engine.answer("How many MW of projects have withdrawn from CAISO's interconnection queue?", in_dir=d, checks=False, log=lambda *a: None)
+            self.assertEqual(c["numbers"]["mw"], 200)
+
+
 class Page(unittest.TestCase):
     def test_the_twenty_on_the_internal_page(self):
         site = os.path.join(ROOT, "site")

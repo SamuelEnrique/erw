@@ -1,0 +1,153 @@
+"""Research answer: how many projects, and how many MW, stand in a grid's interconnection queue: active (or withdrawn, or
+completed), all fuels or one.
+
+Chain 840 (part D2, the sixty's d02, i05 and c04, refused until now). For ERCOT and CAISO, the operator's own current queue
+report as the warehouse holds it (ercot_interconnection_queue: ERCOT's Generation Interconnection Status report;
+caiso_interconnection_queue: CAISO's queue report; both read through gridstatus, the report's date said). For the
+Southwest Power Pool and Berkeley Lab's non-ISO West and Southeast, Berkeley Lab's Queued Up data file (lbnl_interconnection_queue,
+the 2026 edition, the queues as they stood at the end of 2025), which the card says. The status is the one asked (active
+when none is), the fuel the one named (all when none is). A project listed with two technologies (solar with storage) is
+counted under each it names, and its MW is the whole project's as the report gives it: the card says how many such
+hybrids are in the count. Berkeley Lab gives each technology's own MW, which is used for its regions.
+"""
+
+import os
+import re
+
+import pandas as pd
+
+from research_common import NoData, callout, do_file, fmt, read_table, table_line
+
+NAME = "queue_mw"
+TITLE = "WHAT STANDS IN A GRID'S INTERCONNECTION QUEUE"
+ASKS = ("How many projects, and how many MW, are active (or withdrawn, or completed) in the interconnection queue of ERCOT, CAISO, "
+        "the Southwest Power Pool, or the non-ISO West or Southeast, all fuels or one?")
+MATCH = [("queue",), ("interconnection", "active", "withdrawn", "withdraw", "pending", "projects", "requests", "completed"),
+         ("mw", "megawatt", "gw", "gigawatt", "capacity", "how many", "how much")]
+AVOID = ("how long", "median", "months", "duration", "wait", "delay", "price", "cost", "fee", "forecast", "data center", "large load")
+PLACES = {"ercot", "texas", "caiso", "california", "spp", "southwest power pool", "west", "southeast"}
+COVERS = set()
+TAKES_QUESTION = True
+TABLES = ["ercot_interconnection_queue", "caiso_interconnection_queue", "lbnl_interconnection_queue"]
+GRIDS = {"ERCOT": ((" ercot ", " texas "), "ercot_interconnection_queue"), "CAISO": ((" caiso ", " california "), "caiso_interconnection_queue"),
+         "SPP": ((" spp ", " southwest power pool "), "lbnl_interconnection_queue"), "West": ((" west ", " western "), "lbnl_interconnection_queue"),
+         "Southeast": ((" southeast ", " southeastern "), "lbnl_interconnection_queue")}
+WORDS = {"ERCOT": "ERCOT", "CAISO": "CAISO", "SPP": "the Southwest Power Pool", "West": "the West outside the ISOs", "Southeast": "the Southeast"}
+FUELS = {"battery": ("batter", "storage"), "solar": ("solar", "photovoltaic"), "wind": ("wind",), "gas": ("gas", "combined cycle", "combustion turbine",
+                                                                                                      "reciprocating", "steam turbine")}
+ASKED_FUEL = {"battery": (" batter", " storage"), "solar": (" solar",), "wind": (" wind",), "gas": (" gas ", " natural gas")}
+CSV_NAME = "erw_2026_research_queue_mw.csv"
+
+
+def read_question(question):
+    q = " " + re.sub(r"\s+", " ", re.sub(r"[^a-z0-9 ]+", " ", (question or "").lower())) + " "
+    grids = [g for g, (words, _) in GRIDS.items() if any(w in q for w in words)]
+    if len(grids) != 1:
+        raise NoData("the question names no grid this answer reads (ERCOT, CAISO, the Southwest Power Pool, the West or the Southeast), or more than one")
+    fuels = [f for f, words in ASKED_FUEL.items() if any(w in q for w in words)]
+    if len(fuels) > 1:
+        raise NoData("the question names more than one fuel; this answer reads one, or all")
+    status = "withdrawn" if " withdr" in q else "completed" if any(w in q for w in (" completed ", " operating ", " operational ", " in service ")) else "active"
+    if re.search(r"\b(19|20)\d\d\b", q):
+        raise NoData("the queue is read as its report stands, not as of a year named")
+    return grids[0], (fuels[0] if fuels else None), status
+
+
+def has(text, fuel):
+    t = (text or "").lower()
+    return any(w in t for w in FUELS[fuel])
+
+
+def compute(in_dir=None, question=None):
+    grid, fuel, status = read_question(question)
+    table = GRIDS[grid][1]
+    d = read_table(table, in_dir)
+    rows = []
+    if table == "lbnl_interconnection_queue":
+        d = d[d["region"] == grid]
+        want = {"active": ("active",), "withdrawn": ("withdrawn",), "completed": ("operating",)}[status]
+        d = d[d["status"].isin(want)]
+        for _, r in d.iterrows():
+            parts = [(str(r.get(f"type_{k}") or ""), r.get(f"mw_{k}")) for k in (1, 2, 3)]
+            parts = [(t, float(m)) for t, m in parts if t and t.lower() != "nan" and str(m).strip() not in ("", "nan")]
+            mw = sum(m for t, m in parts if has(t, fuel)) if fuel else float(r["capacity_mw"] or 0)
+            if fuel and not any(has(t, fuel) for t, _ in parts):
+                continue
+            rows.append({"grid": grid, "queue_id": r["q_id"], "name": r["name"], "status": status, "technology": r["type_clean"], "mw": round(mw, 3),
+                         "hybrid": int(len(parts) > 1), "queue_date": r["q_date"], "report": r["vintage"], "table": table, "read": r["retrieved_at"]})
+        report = "Berkeley Lab's Queued Up data file, 2026 edition (the queues at the end of 2025)"
+    else:
+        d = d[d["status"] == status]
+        for _, r in d.iterrows():
+            tech = str(r["fuel_technology"] or "")
+            if fuel and not has(tech, fuel):
+                continue
+            rows.append({"grid": grid, "queue_id": r["queue_id"], "name": r["name"], "status": status, "technology": tech,
+                         "mw": round(float(r["capacity_mw"] or 0), 3), "hybrid": int("+" in tech), "queue_date": r["queue_date"],
+                         "report": r["vintage"], "table": table, "read": r["retrieved_at"]})
+        report = f"{grid}'s own queue report as read on {d['vintage'].max() if len(d) else ''}"
+    if not rows:
+        raise NoData(f"no {status} {fuel + ' ' if fuel else ''}projects are listed in {WORDS[grid]}'s queue")
+    what = f"{fuel} " if fuel else ""
+    return rows, {"tables": [table_line(table, in_dir)], "grid": grid, "words": WORDS[grid], "fuel": fuel, "status": status, "report": report,
+                  "lbnl": table == "lbnl_interconnection_queue",
+                  "asks": f"How many {what}projects, and how many MW, are {status} in {WORDS[grid]}'s interconnection queue ({report})?"}
+
+
+def numbers(rows):
+    return {"projects": len(rows), "mw": round(sum(r["mw"] for r in rows), 3), "hybrids": sum(r["hybrid"] for r in rows),
+            "mw_single": round(sum(r["mw"] for r in rows if not r["hybrid"]), 3), "largest_mw": max(r["mw"] for r in rows)}
+
+
+def card(rows, meta, n):
+    what = f"{meta['fuel']} projects" if meta["fuel"] else "projects"
+    verb = {"active": "were active in", "withdrawn": "had withdrawn from", "completed": "had completed"}[meta["status"]]
+    sub = (f"{fmt(n['projects'], 0)} {what}, {fmt(n['mw'] / 1000, 1)} GW in all, {verb} {meta['words']}'s interconnection queue"
+           + (" by the end of 2025, as Berkeley Lab's data file gives it" if meta["lbnl"] else f", in {meta['grid']}'s queue report read on {rows[0]['report']}"))
+    if meta["status"] == "completed" and not meta["lbnl"]:
+        sub = sub.replace("had completed " + meta["words"] + "'s interconnection queue", "were listed as completed in " + meta["words"] + "'s interconnection queue")
+    hy = ""
+    if meta["fuel"] and n["hybrids"]:
+        hy = (f" {fmt(n['hybrids'], 0)} of them are hybrids, " + ("whose MW here is the {0} part only, as Berkeley Lab gives it.".format(meta["fuel"]) if meta["lbnl"]
+              else f"whose MW is the whole project's, as the report gives it; the {fmt(n['projects'] - n['hybrids'], 0)} single-technology projects hold "
+                   f"{fmt(n['mw_single'] / 1000, 1)} GW."))
+    why = (f"{meta['report']}: the requests listed as {meta['status']}" + (f" whose technology names {meta['fuel']}" if meta["fuel"] else "")
+           + ", their capacity summed as the report gives it." + hy + " A request in the queue is not a plant: many withdraw before they are built.")
+    by = {}
+    for r in rows:
+        y = str(r["queue_date"])[:4] if str(r["queue_date"])[:2] in ("19", "20") else "date not given"
+        by[y] = by.get(y, 0.0) + r["mw"]
+    ys = sorted(by)
+    chart = {"kind": "bars_free", "x": ys, "x_label": f"Year the request entered the queue, {meta['words']}",
+             "series": [{"name": "MW", "type": "bar", "unit": "MW", "values": [round(by[y], 0) for y in ys]}], "y_left_label": "MW", "decimals": 0}
+    return {"title": TITLE, "subtitle": sub, "why": why, "chart": chart,
+            "callouts": [callout(f"{meta['words'][0].upper() + meta['words'][1:]}, {meta['status']}", "projects", fmt(n["projects"], 0), "GW", fmt(n["mw"] / 1000, 1))]}
+
+
+PY = '''"""Reproduces the card's numbers from its CSV (ERW Research, queue_mw). Python 3, pandas."""
+import sys
+import pandas as pd
+
+path = sys.argv[1] if len(sys.argv) > 1 else "%s"
+skip = sum(1 for line in open(path, encoding="utf-8") if line.startswith("#"))
+d = pd.read_csv(path, skiprows=skip)
+print("projects=%%d" %% len(d))
+print("mw=%%.3f" %% d["mw"].sum())
+print("hybrids=%%d" %% d["hybrid"].sum())
+print("mw_single=%%.3f" %% d.loc[d["hybrid"] == 0, "mw"].sum())
+''' % CSV_NAME
+
+
+def stata(nhead):
+    return do_file([
+        "* ERW Research, queue_mw: reproduces the card's numbers from its CSV",
+        "clear all",
+        f'import delimited "{CSV_NAME}", varnames({nhead + 1}) rowrange({nhead + 2}) stringcols(_all) clear',
+        "destring mw hybrid, replace force",
+        'display "projects=" _N',
+        "egen t = total(mw)",
+        'display "mw=" %14.3f t[1]',
+    ])
+
+
+SOURCE_PATH = os.path.abspath(__file__)
