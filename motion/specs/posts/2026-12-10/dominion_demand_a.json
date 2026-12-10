@@ -1,0 +1,81 @@
+{
+ "width": 1080,
+ "height": 1350,
+ "frames": 300,
+ "post": "dominion_demand",
+ "option": "a",
+ "type": "steps10",
+ "title": "Average power demand in Dominion Energy’s grid zone",
+ "titleLines": 2,
+ "source": "Source: EIA Form 930, demand by subregion, via ERW (eia930_subba_demand_hourly, PJM zone DOM: most of Virginia and northeastern North Carolina). Average hourly demand, January 1 to November 26 of each year; 2 impossible hours in 2021 (over a billion MW) left out.",
+ "unit": "MW",
+ "legend": [
+  {
+   "label": "Change from the year before",
+   "kind": "box",
+   "tone": "mark"
+  },
+  {
+   "label": "Added since 2019",
+   "kind": "box",
+   "tone": "cardinal"
+  }
+ ],
+ "levels": [
+  {
+   "label": "2019",
+   "value": 11680.5
+  },
+  {
+   "label": "2020",
+   "value": 11400.5
+  },
+  {
+   "label": "2021",
+   "value": 12429.0
+  },
+  {
+   "label": "2022",
+   "value": 12990.4
+  },
+  {
+   "label": "2023",
+   "value": 13187.3
+  },
+  {
+   "label": "2024",
+   "value": 14079.9
+  },
+  {
+   "label": "2025",
+   "value": 15224.5
+  },
+  {
+   "label": "2026",
+   "value": 16596.7
+  }
+ ],
+ "yMax": 18000,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 5000,
+   "label": "5,000"
+  },
+  {
+   "v": 10000,
+   "label": "10,000"
+  },
+  {
+   "v": 15000,
+   "label": "15,000"
+  }
+ ],
+ "firstText": "11,681",
+ "lastText": "16,597",
+ "addText": "+42%",
+ "id": "dominion_demand_a"
+}

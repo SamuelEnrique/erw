@@ -136,7 +136,36 @@ def christmas():
     })
 
 
+def dominion():
+    rs = rows("dominion")
+    assert [r["year"] for r in rs] == [str(y) for y in range(2019, 2027)]
+    lv = [(r["year"], float(r["mean_mw"])) for r in rs]
+    first, last = lv[0][1], lv[-1][1]
+    pct = float(rs[-1]["pct_vs_2019"])
+    dropped = sum(int(r["hours_dropped"]) for r in rs)
+    commas = lambda v: f"{int(Decimal(str(v)).quantize(Decimal(1), rounding=ROUND_HALF_UP)):,}"
+    title = "Average power demand in Dominion Energy’s grid zone"
+    source = ("Source: EIA Form 930, demand by subregion, via ERW (eia930_subba_demand_hourly, PJM zone DOM: most of Virginia and northeastern North Carolina). Average hourly demand, "
+              f"January 1 to November 26 of each year; {dropped} impossible hours in 2021 (over a billion MW) left out.")
+    save({
+        "post": "dominion_demand", "option": "a", "type": "steps10", "title": title, "titleLines": 2, "source": source,
+        "unit": "MW", "legend": [{"label": "Change from the year before", "kind": "box", "tone": "mark"}, {"label": "Added since 2019", "kind": "box", "tone": "cardinal"}],
+        "levels": [{"label": y, "value": v} for y, v in lv], "yMax": 18000,
+        "yTicks": [{"v": v, "label": f"{v:,}"} for v in (0, 5000, 10000, 15000)],
+        "firstText": commas(first), "lastText": commas(last), "addText": signed(pct, 0) + "%",
+    })
+    save({
+        "post": "dominion_demand", "option": "b", "type": "squares10", "title": title, "titleLines": 2,
+        "source": source.replace("left out.", "left out. Areas in proportion."),
+        "unit": "MW, average hour", "legend": [{"label": lv[0][0], "kind": "box", "tone": "mark"}, {"label": lv[-1][0], "kind": "box", "tone": "cardinal"}],
+        "a": {"label": lv[0][0], "value": first, "text": commas(first)},
+        "b": {"label": lv[-1][0], "value": last, "text": commas(last)},
+        "changeText": signed(pct, 0) + "%",
+    })
+
+
 if __name__ == "__main__":
     pjm()
     coal()
     christmas()
+    dominion()

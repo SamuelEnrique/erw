@@ -175,6 +175,32 @@ def coal():
     ])
 
 
+def dominion():
+    """Average hourly demand of PJM's Dominion zone, the same span of each year (1 January to 26 November, UTC hours)."""
+    rows = []
+    for y in range(2019, 2027):
+        d, _ = read(f"eia930_subba_demand_hourly_{y}", ["entity", "ts_utc", "value"])
+        x = d[d.entity == "eia930_subba:PJM:DOM"].copy()
+        x["ts"] = pd.to_datetime(x.ts_utc).dt.tz_localize(None)
+        x = x[(x.ts >= f"{y}-01-01") & (x.ts < f"{y}-11-27")].drop_duplicates("ts")
+        expect = int((pd.Timestamp(f"{y}-11-27") - pd.Timestamp(f"{y}-01-01")) / pd.Timedelta(hours=1))
+        # EIA-930 carries a few impossible hourly values (2021 holds one of 1.5 billion MW): an hour at or below zero, or
+        # above twice the year's median, is left out and counted
+        med = x.value.median()
+        bad = x[(x.value <= 0) | (x.value > 2 * med)]
+        x = x.drop(bad.index)
+        rows.append({"year": y, "mean_mw": round(x.value.mean(), 1), "hours": len(x), "hours_expected": expect,
+                     "hours_dropped": len(bad), "dropped_values": " ".join(str(v) for v in bad.value.tolist()),
+                     "max_mw": x.value.max(), "max_hour_utc": x.loc[x.value.idxmax(), "ts"].isoformat()})
+    df = pd.DataFrame(rows)
+    df["pct_vs_2019"] = (100 * (df.mean_mw / df.mean_mw.iloc[0] - 1)).round(1)
+    write("dominion", df, [
+        "PJM's Dominion zone (DOM): average hourly demand (MW), 1 January to 26 November of each year (UTC hours)",
+        "ERW tables: eia930_subba_demand_hourly_<year> (entity eia930_subba:PJM:DOM)",
+        "Original source: U.S. Energy Information Administration, Hourly Electric Grid Monitor (form EIA-930), demand by subregion",
+    ])
+
+
 def gasoline():
     d, _ = read("eia_retail_fuel_prices", ["entity", "ts_utc", "value", "unit"])
     g = d[d.entity == "eia:EMM_EPMR_PTE_NUS_DPG"].copy()

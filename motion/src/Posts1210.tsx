@@ -366,9 +366,95 @@ export const Calendar: React.FC<{ spec: CalSpec }> = ({ spec }) => {
   );
 };
 
-export const POSTS1210_TYPES = ["slope", "strip", "columns10", "area10", "dayline", "calendar"];
+// ---- 7. steps (a waterfall): the first year's level from zero, each year's change as a floating step, the last level
+// with the part added since the first year in cardinal -------------------------------------------------------------------
+type StepsSpec = Base10 & { levels: { label: string; value: number }[]; yMax: number; yTicks: Tick[]; firstText: string; lastText: string; addText: string };
+export const Steps10: React.FC<{ spec: StepsSpec }> = ({ spec }) => {
+  const f = useCurrentFrame();
+  const g = layout(spec);
+  const x0 = L + 84, top = g.chartTop + 50;
+  const Y = (v: number) => g.axisY - (v / spec.yMax) * (g.axisY - top);
+  const lv = spec.levels, n = lv.length;
+  const cols = n + 1, slot = (R - x0) / cols, cw = slot * 0.62;             // the first level, n - 1 steps, the last level
+  const cx = (i: number) => x0 + slot * (i + 0.5);
+  const first = lv[0].value, last = lv[n - 1].value;
+  const grow = (i: number) => ramp(f, -8 + i * 3, 16 + i * 3);              // left to right within the first second
+  return (
+    <Shell10 spec={spec}>
+      <YAxis ticks={spec.yTicks} Y={Y} x0={x0} x1={R} o={1} />
+      {/* the first level, from zero */}
+      <div style={{ position: "absolute", left: cx(0) - cw / 2, top: Y(first * grow(0)), width: cw, height: g.axisY - Y(first * grow(0)), background: P.mark }} />
+      {lv.slice(1).map((l, k) => {
+        const prev = lv[k].value, d = l.value - prev, t = grow(k + 1);
+        const a = Math.min(prev, prev + d * t), b = Math.max(prev, prev + d * t);
+        return (
+          <React.Fragment key={l.label}>
+            <div style={{ position: "absolute", left: cx(k + 1) - cw / 2, top: Y(b), width: cw, height: Math.max(2, Y(a) - Y(b)), background: P.mark, opacity: t > 0 ? 1 : 0 }} />
+            <div style={{ position: "absolute", left: cx(k) + cw / 2, top: Y(prev) - 1, width: slot - cw, height: 2, background: P.mark, opacity: t }} />
+          </React.Fragment>
+        );
+      })}
+      {/* the last level: the first year's level in grey, the part added since in cardinal */}
+      {(() => {
+        const t = grow(n), i = n;
+        return (
+          <>
+            <div style={{ position: "absolute", left: cx(i) - cw / 2, top: Y(first), width: cw, height: (g.axisY - Y(first)) * t, background: P.mark, transformOrigin: "bottom" }} />
+            <div style={{ position: "absolute", left: cx(i) - cw / 2, top: Y(first + (last - first) * t), width: cw, height: Y(first) - Y(first + (last - first) * t), background: P.cardinal }} />
+            <div style={{ position: "absolute", left: cx(i - 1) + cw / 2, top: Y(last) - 1, width: slot - cw, height: 2, background: P.mark, opacity: t }} />
+          </>
+        );
+      })()}
+      <Txt x={cx(0)} y={Y(first) - 12} anchor="center" v="bottom" o={ramp(f, 34, 48)} style={{ ...num(26), textShadow: HALO }}>{spec.firstText}</Txt>
+      <Txt x={cx(n)} y={Y(last) - 12} anchor="center" v="bottom" o={ramp(f, 46, 60)} style={{ ...num(30, P.cardinal), textShadow: HALO }}>{spec.lastText}</Txt>
+      <Txt x={cx(n) - cw / 2 - 12} y={(Y(first) + Y(last)) / 2} anchor="right" v="middle" o={ramp(f, 70, 86)} style={{ ...num(30, P.cardinal), textShadow: HALO }}>{spec.addText}</Txt>
+      {/* labels: the first level's year, each step's year short and grey, the last level's year in cardinal */}
+      {[...lv.map((l) => l.label), lv[n - 1].label].map((lab, i) => (
+        <Txt key={i} x={cx(i)} y={g.axisY + 12} anchor="center"
+          style={{ fontSize: 23, color: i === n ? P.cardinal : i === 0 ? P.ink : P.captions }}>{i === 0 || i === n ? lab : `’${lab.slice(2)}`}</Txt>
+      ))}
+    </Shell10>
+  );
+};
+
+// ---- 8. squares: two squares, nested at the bottom left, their areas in exact proportion to the two values --------------
+type SquaresSpec = Base10 & { a: { label: string; value: number; text: string }; b: { label: string; value: number; text: string }; changeText: string };
+export const Squares10: React.FC<{ spec: SquaresSpec }> = ({ spec }) => {
+  const f = useCurrentFrame();
+  const g = layout(spec);
+  const availH = g.axisY + 46 - g.chartTop;
+  // a tall frame (Reels): the squares take the full width and the change sits above them, so nothing is left empty
+  const tall = availH > W * 0.72 + 140;
+  const side = tall ? Math.min(W, availH - 130) : Math.min(735, availH);   // 735: room for the change at 64 px to the right
+  const sb = side, sa = side * Math.sqrt(spec.a.value / spec.b.value);          // area in proportion: side by the square root
+  const x = L, yb = g.axisY + 46 - sb;
+  const tb = ramp(f, -8, 24, EIO), ta = ramp(f, -12, 14, EIO);
+  const curB = sa + (sb - sa) * tb;                                              // the larger square grows out of the smaller
+  return (
+    <Shell10 spec={spec}>
+      <div style={{ position: "absolute", left: x, top: g.axisY + 46 - curB, width: curB, height: curB, background: P.cardinal }} />
+      <div style={{ position: "absolute", left: x, top: g.axisY + 46 - sa * ta, width: sa * ta, height: sa * ta, background: P.mark }} />
+      <Txt x={x + 18} y={g.axisY + 46 - sa + 16} o={ramp(f, 30, 44)} style={{ color: P.fog, lineHeight: 1.15 }}>
+        <div style={{ fontSize: 26 }}>{spec.a.label}</div>
+        <div style={num(36, P.fog)}>{spec.a.text}</div>
+      </Txt>
+      {/* the larger square's label on one line in its top band, which is (sb - sa) high */}
+      <Txt x={x + 18} y={yb + (sb - sa) / 2} v="middle" o={ramp(f, 40, 54)} style={{ color: P.fog, display: "flex", alignItems: "baseline", gap: 14 }}>
+        <span style={{ fontSize: 26 }}>{spec.b.label}</span>
+        <span style={num(36, P.fog)}>{spec.b.text}</span>
+      </Txt>
+      {tall
+        ? <Txt x={x} y={yb - 22} anchor="left" v="bottom" o={ramp(f, 66, 82)} style={{ ...num(96, P.cardinal) }}>{spec.changeText}</Txt>
+        : <Txt x={x + sb + 34} y={yb + sb / 2} anchor="left" v="middle" o={ramp(f, 66, 82)} style={{ ...num(64, P.cardinal) }}>{spec.changeText}</Txt>}
+    </Shell10>
+  );
+};
+
+export const POSTS1210_TYPES = ["slope", "strip", "columns10", "area10", "dayline", "calendar", "steps10", "squares10"];
 export const Posts1210: React.FC<{ spec: any }> = ({ spec }) => {
   switch (spec.type) {
+    case "steps10": return <Steps10 spec={spec} />;
+    case "squares10": return <Squares10 spec={spec} />;
     case "slope": return <Slope spec={spec} />;
     case "strip": return <Strip spec={spec} />;
     case "columns10": return <Columns10 spec={spec} />;
