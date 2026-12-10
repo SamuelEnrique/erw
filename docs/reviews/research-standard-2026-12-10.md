@@ -10,29 +10,31 @@ For Samuel. Nothing is posted, sent or scheduled. This screen is the whole answe
 5. it is one breath: one or two numbers, in the reader's unit;
 6. there is a reason to say it today.
 
-Then three strangers get the sentence alone. One "no" kills it.
+Then three readers who saw none of the work get the sentence and one line on the film, nothing else: a fund partner, a grid engineer, a school nurse ("the outsider"). They are subagents of this session, not people. One "no" kills it.
 
-**Survived: 2 of 39** (42 questions written first; 40 answered by two routes, 2 dropped).
-- **Diesel.** "A gallon of diesel now costs $1.82 more than a gallon of regular gasoline." $5.29 against $3.46, week of 7 December. Beside it: 73 cents a year ago, about 20 cents in a usual week since 1994.
-- **West Texas.** "For 38 days' worth of hours this year, electricity in West Texas was free or cost less than nothing while Houston still paid." 922 hours to 30 November. Beside it: Houston; 474 hours last year. The outsider tripped on "wholesale"; a mended wording was tested and did worse, so the first wording stands.
+**Survived: 2 of 39. Put to new readers again, one held** (42 questions written first; 40 answered, every figure counted twice; 2 dropped).
+- **Diesel.** "A gallon of diesel now costs $1.82 more than a gallon of regular gasoline. A year ago the gap was 73 cents; for thirty years it was usually about 20 cents." $5.286 against $3.464, week of 7 December. A second set of three, same words: all stopped. A third set, on the shorter "Diesel now costs $1.82 a gallon more than gasoline. A year ago: 73 cents.": all stopped. Nine readers of nine.
+- **West Texas.** "For 38 days' worth of hours this year, electricity was free or below zero on the wholesale market in West Texas while Houston still paid." 922 hours, January to November; 474 last year; 908 in 2022. A second set, same words: both professionals stopped, the outsider could not say what it means. Three other wordings, one with Houston's price in those hours ($25 a megawatt-hour, said as 2.5 cents a kilowatt-hour), never won an outsider. A finding for the trade; by the rule as written, not ready.
 
-**Killed: 37.** Six lost only the outsider, on a trade word. Seven stopped only the outsider. Seven stopped one professional. Seventeen stopped nobody.
+**Killed: 37.** Six stopped both professionals and not the outsider, who met a trade word. Seven stopped the outsider alone. Seven stopped one professional. Seventeen stopped nobody.
 
-**The warning.** Your two posts that worked (the queue and the divorce rate; the Thanksgiving peak) went in unmarked. Both were killed, by both professionals. The step keeps weak findings out and would have stopped your two best. Ruling 1.
+**The warning.** Your two posts that worked (the queue and the divorce rate; the Thanksgiving peak) went in as controls, without a mark. Both were killed: neither professional stopped. The step keeps weak findings out and would have stopped your two best. It is steady on the same words (repeats matched 28 times in 30) and moves with the wording: the diesel title alone stopped one reader of three, and three of three with last year's figure after it. Ruling 1.
 
-**Last night's films: 14 of 14 fail the new check** (42 of 42 renderings). All stand still for 3.5 to 5.5 of the first 8 seconds; 37 of 42 end more than a quarter empty.
+**Last night's films: 14 of 14 fail the new film check** (42 of 42 renderings). All stand still for 3.5 to 5.5 of the first 8 seconds; 37 of 42 end more than a quarter empty.
 
-**The rebuilt film**, diesel against gasoline, in two cuts; all four files pass the check. My pick is cut B, the point first: the last twelve months in 3.5 seconds, then every week since 1994 under it.
-- cut B square: https://github.com/SamuelEnrique/erw/blob/wip/c850-research-standard/docs/research/motion/posts/2026-12-11/diesel_gap/diesel_gap_b_x.mp4
-- cut B Reels: https://github.com/SamuelEnrique/erw/blob/wip/c850-research-standard/docs/research/motion/posts/2026-12-11/diesel_gap/diesel_gap_b_ig.mp4
-- cut A (one line across, 2019 to now), square and Reels: https://github.com/SamuelEnrique/erw/blob/wip/c850-research-standard/docs/research/motion/posts/2026-12-11/diesel_gap/diesel_gap_x.mp4 and https://github.com/SamuelEnrique/erw/blob/wip/c850-research-standard/docs/research/motion/posts/2026-12-11/diesel_gap/diesel_gap_ig.mp4
+**The rebuilt film**, diesel against gasoline, passes the film check in both shapes. The point goes first: the last twelve months in 3.5 seconds, then every week since 1994 under it ("cut B"; a simpler cut A is below).
+- square: https://github.com/SamuelEnrique/erw/blob/wip/c850-research-standard/docs/research/motion/posts/2026-12-11/diesel_gap/diesel_gap_b_x.mp4
+- Reels: https://github.com/SamuelEnrique/erw/blob/wip/c850-research-standard/docs/research/motion/posts/2026-12-11/diesel_gap/diesel_gap_b_ig.mp4
+- twelve of its frames in one picture: https://github.com/SamuelEnrique/erw/blob/wip/c850-research-standard/docs/research/motion/posts/2026-12-11/diesel_gap/diesel_gap_b_x_twelve.png
 - desktop: `C:\Users\Shared\Documents\erw-w3\docs\research\motion\posts\2026-12-11\diesel_gap\`
 
-**A second film, for West Texas**, one bar a year since 2015: the square passes the check; the Reels shape does not (27% of the frame empty, limit 25%) and is not offered. Square: https://github.com/SamuelEnrique/erw/blob/wip/c850-research-standard/docs/research/motion/posts/2026-12-15/west_texas/west_texas_x.mp4
+**A second film, West Texas**: this year's bar and last year's first, then the ten earlier years from 2015. The square passes; the Reels shape fails (27% of the frame empty, limit 25%) and is not offered. https://github.com/SamuelEnrique/erw/blob/wip/c850-research-standard/docs/research/motion/posts/2026-12-15/west_texas/west_texas_x.mp4
 
-**Next posts, proposed.** Tomorrow: diesel. 15 Dec: West Texas. 18 Dec: the $52 tank for the drive home. 22 Dec: Christmas keeps its evening peak, the sequel to Thanksgiving. 28 Dec: the map. January: no coal unit retired in 2026; Texas on wind and sun one hour in four. Only the first two survived the readers; the rest are marked with what the readers did.
+**Next posts, proposed**, each with what the readers did. Fri 11 Dec: diesel (nine of nine). 15 Dec: West Texas (the trade stops, the outsider does not). 18 Dec: the $52 tank for the drive home (outsider only). 22 Dec: Christmas keeps its evening peak, the sequel to Thanksgiving (outsider only). 28 Dec: the map (outsider only). January: no coal unit retired in 2026 (both professionals, not the outsider); Texas on wind and sun one hour in four (none of three wordings passed).
 
-**The map, now against a year ago.** Three measures: what a household pays, by state (my pick: every reader finds their own state, and only two states fell; tested, the outsider stopped to "look for Ohio on the map"); how much electricity each area used; what was built in each state.
+**The map, now against a year ago.** Three measures: what a household pays, by state (my pick: every reader finds their own state, and only two states fell); how much electricity each area used; what was built in each state. A first cut of the pick, as tiles, passes the film check in both shapes: https://github.com/SamuelEnrique/erw/blob/wip/c850-research-standard/docs/research/motion/posts/2026-12-28/state_prices/state_prices_x.mp4
+
+**A harder measure.** Against the short-video checklist installed on this machine, no film here passes all eight points for its first three seconds: each opens on its title and not on a picture that fills the frame, and none has a voice. Ruling 7.
 
 ## The same, with the detail
 
@@ -45,18 +47,20 @@ Then three strangers get the sentence alone. One "no" kills it.
 5. It is said in one breath: one or two numbers, in the reader's unit, over a whole natural period.
 6. There is a reason to say it today.
 
-Then three strangers get the sentence and nothing else. One "no" kills it.
+Then three readers who saw none of the work get the sentence and one line on the film, nothing else (subagents of this session: a fund partner, a grid engineer, and a school nurse, "the outsider"). One "no" kills it.
 
-**What survived: 2 of 39.** 42 questions were written before any table was opened; 40 were answered from the warehouse by two routes each, 2 were dropped as having no honest answer. 39 candidates and 4 unmarked controls went to the readers.
+**What survived: 2 of 39.** 42 questions were written before any table was opened; 40 were answered from the warehouse by two routes each, 2 were dropped as having no honest answer. 39 candidates went to the readers, and with them, without a mark, 4 controls (43 posts): posts whose fate is already known (the fortieth answer, question 36, is your queue post, and went in as one of them).
 
 | | Hook | Number | Comparison | Readers |
 |---|---|---|---|---|
-| 1 | A gallon of diesel now costs $1.82 more than a gallon of regular gasoline. | $5.29 against $3.46, US average, week of 7 December (EIA) | Itself: 73 cents a year ago; about 20 cents in a usual week since 1994; the widest week before this year was $1.61 (November 2022), and each of the 14 weeks since 7 September has been wider | All three stopped and said it right. Two asked why: the warehouse cannot say, and the post should not guess |
-| 2 | For 38 days' worth of hours this year, electricity in West Texas was free or cost less than nothing while Houston still paid. | 922 hours, 1 January to 30 November (ERCOT real-time hub prices) | Houston in the same hours; 474 such hours in 2025 and 908 in 2022, so a return, not a record | All three stopped. The outsider could not say what "wholesale" is or who got it free: the sentence is not ready until those words are mended |
+| 1 | A gallon of diesel now costs $1.82 more than a gallon of regular gasoline. A year ago the gap was 73 cents; for thirty years it was usually about 20 cents. | $5.286 against $3.464, US average, week of 7 December (EIA) | Itself: 73 cents a year ago; about 20 cents in a usual week since 1994; the widest week before this year was $1.61 (November 2022), and each of the 14 weeks since 7 September has been wider | All three stopped and said it right. Two asked why: the warehouse cannot say, and the post should not guess. A second draw, three new readers, the same words: all three stopped again |
+| 2 | For 38 days' worth of hours this year, electricity was free or below zero on the wholesale market in West Texas while Houston still paid. | 922 hours, 1 January to 30 November (ERCOT real-time hub prices). The year is counted to 30 November; a post after 1 January counts all of it | Houston in the same hours; 474 such hours in 2025 and 908 in 2022, so a return to 2022's level, and by about 14 hours the highest of the twelve years counted | All three stopped. The outsider restated it ("electricity cost nothing or less for many hours while Houston still paid") and could not explain "wholesale market" or who got it free. By the letter of the rule (a reader who cannot say what it means) that is a doubt, and it is counted as a survivor with that fault said. A wording without the two words was tested and lost two readers (third round). The film's title drops "on the wholesale market" and "electricity" for "power": put to readers in the fourth round, that title stopped the investor only. **A second draw, three new readers, the same words: both professionals stopped again and the outsider could not say what it means. By the rule as written it is killed there; it stands on this page as a survivor of the first draw only** |
 
-**What killed the other 37.** Six lost only the outsider, each on a trade word (megawatts, a zone, reserve power): the El Paso plant for one data center, no coal unit retired in 2026, batteries over nuclear on the winter peak morning, Dominion's growth, Texas's line of large customers, PJM's household prices. Seven stopped only the outsider (the professionals: known, trivia, or dollars not adjusted for inflation): Christmas keeps its evening peak, the $52 tank, the dearest Christmas at the pump, prices up in every state but two, eleven weeks of falling gasoline, gas into winter, power against gasoline since 2021. Seven stopped one professional only. Seventeen stopped nobody. Five near misses were reworded in plain words and sent to three new readers: none passed.
+**What killed the other 37.** Six stopped both professionals and lost only the outsider, each on a trade word (megawatts, a zone, reserve power): the El Paso plant for one data center, no coal unit retired in 2026, batteries over nuclear on the winter peak morning, Dominion's growth, Texas's line of large customers, PJM's household prices. Seven stopped only the outsider (the professionals: known, trivia, or dollars not adjusted for inflation): Christmas keeps its evening peak, the $52 tank, the dearest Christmas at the pump, prices up in every state but two, eleven weeks of falling gasoline, gas into winter, power against gasoline since 2021. Seven stopped one professional only. Seventeen stopped nobody. Five near misses were reworded in plain words and sent to three new readers: none passed.
 
-**Read this before trusting that count.** Your two posts that worked went in unmarked, in their own words: the queue against the divorce rate, and the Thanksgiving peak. **Both were killed**, each by both professionals ("old news", "trivia"); only the outsider stopped. The step keeps weak findings out. It would also have stopped your two best. Ruling 1 below asks what you want it to be.
+**Read this before trusting that count.** Your two posts that worked went in among the candidates without a mark, as controls, in their own words: the queue against the divorce rate, and the Thanksgiving peak. **Both were killed**: neither professional stopped ("I know that figure already", "old news"; "charming, and I would forget it by the next meeting", "nothing new to anyone who has forecast holiday load"); only the outsider did. The step keeps weak findings out. It would also have stopped your two best. Ruling 1 below asks what you want it to be.
+
+**Four more rounds, late in the evening, and what they change.** A fourth round put the three films' titles to three new readers: each title stopped one reader of three (diesel the engineer only, West Texas the investor only, the map the outsider only). To tell the wording from the reader, the two survivors then went again in their own words to three more readers, among four posts nobody had stopped for. Seventeen answers of eighteen matched the first round. Diesel stopped all three again. West Texas lost the outsider: "cannot say; ... 'wholesale market' and '38 days' worth of hours' lost me". So the step is steady on the same words, a title is another sentence and is tested as one, and of the two survivors one has passed twice ("The fourth round" and "The second draw" below have every answer). A third late round tried West Texas once more, with Houston's price in the same hours and without "wholesale": both professionals stopped, the outsider did not. Over the evening's five tests of that finding the investor stopped five times, the engineer three, the outsider once: it is a finding for the trade. A fourth late round put the diesel title with "A year ago: 73 cents." after it to three more readers: all three stopped, where the bare title had stopped one.
 
 **Last night's films: 14 of 14 fail** `scripts/check_post_film.py` (42 of 42 renderings). Every one stands still for 3.5 to 5.5 seconds inside the first 8: the motion is over by 2 to 4 seconds and nothing moves until the source. 37 of 42 leave more than a quarter of the last frame empty (LinkedIn 11 of 14, square 12, Reels 14; the worst is 69% empty). None fails the last hold (2.0 seconds, the limit).
 
@@ -66,27 +70,29 @@ Then three strangers get the sentence and nothing else. One "no" kills it.
 - **Cut A, one line across.** Diesel and gasoline since 2019 with the gap shaded, drawn at one speed over 7 seconds; the picture reaches its point only at the end. Square: https://github.com/SamuelEnrique/erw/blob/wip/c850-research-standard/docs/research/motion/posts/2026-12-11/diesel_gap/diesel_gap_x.mp4 . Reels: https://github.com/SamuelEnrique/erw/blob/wip/c850-research-standard/docs/research/motion/posts/2026-12-11/diesel_gap/diesel_gap_ig.mp4
 - Desktop folder: `C:\Users\Shared\Documents\erw-w3\docs\research\motion\posts\2026-12-11\diesel_gap\` (`diesel_gap_b_x.mp4`, `diesel_gap_b_ig.mp4`, `diesel_gap_x.mp4`, `diesel_gap_ig.mp4`, each with its `_thumb.png`).
 
-**A second film, West Texas.** One bar a year, 2015 to 2026, the days' worth of hours (January to November of each year) with the West hub at or below zero and Houston above. Square, passes: https://github.com/SamuelEnrique/erw/blob/wip/c850-research-standard/docs/research/motion/posts/2026-12-15/west_texas/west_texas_x.mp4 . Reels, fails the empty rule and is not offered: https://github.com/SamuelEnrique/erw/blob/wip/c850-research-standard/docs/research/motion/posts/2026-12-15/west_texas/west_texas_ig.mp4 . Desktop folder: `C:\Users\Shared\Documents\erw-w3\docs\research\motion\posts\2026-12-15\west_texas\`. The bars show what the sentence alone does not: 2022 stood at 38 days too (37.8 against 38.4), and 2025 at 20.
+**Each square film as one picture of twelve frames**, one every 0.9 seconds, to judge a film without playing it: diesel cut B https://github.com/SamuelEnrique/erw/blob/wip/c850-research-standard/docs/research/motion/posts/2026-12-11/diesel_gap/diesel_gap_b_x_twelve.png , diesel cut A https://github.com/SamuelEnrique/erw/blob/wip/c850-research-standard/docs/research/motion/posts/2026-12-11/diesel_gap/diesel_gap_x_twelve.png , West Texas https://github.com/SamuelEnrique/erw/blob/wip/c850-research-standard/docs/research/motion/posts/2026-12-15/west_texas/west_texas_x_twelve.png , the map https://github.com/SamuelEnrique/erw/blob/wip/c850-research-standard/docs/research/motion/posts/2026-12-28/state_prices/state_prices_x_twelve.png .
+
+**A second film, West Texas.** One bar a year, 2015 to 2026, this year's and last year's first (38 days against 20, settled by 2.5 seconds), then the ten earlier years: the days' worth of hours (January to November of each year) with the West hub at or below zero and Houston above. Square, passes: https://github.com/SamuelEnrique/erw/blob/wip/c850-research-standard/docs/research/motion/posts/2026-12-15/west_texas/west_texas_x.mp4 . Reels, fails the empty rule and is not offered: https://github.com/SamuelEnrique/erw/blob/wip/c850-research-standard/docs/research/motion/posts/2026-12-15/west_texas/west_texas_ig.mp4 . Desktop folder: `C:\Users\Shared\Documents\erw-w3\docs\research\motion\posts\2026-12-15\west_texas\`. The bars show what the sentence alone does not: 2022 stood at 38 days too (37.8 against 38.4), and 2025 at 20.
 
 **Proposed next posts.** Each line says what the readers did, so you can weigh it.
 
 | When | Post | Standing |
 |---|---|---|
-| Fri 11 Dec | Diesel costs $1.82 a gallon more than gasoline | Survived. Film built, both shapes |
-| Tue 15 Dec | West Texas: free power for 38 days' worth of hours while Houston paid | Survived as first worded. A mended wording ("power plants were paid nothing, or had to pay") was tested in a third round and did worse: the engineer and the outsider scrolled past. The first sentence stands. Film built, one bar a year: the square passes the check, the Reels shape fails it |
-| Fri 18 Dec, the drive home | A tank costs $52 this Christmas, $8 more than last | Outsider only. A household post; the trade scrolls past. EIA's 14 December week will move the figure |
+| Fri 11 Dec | Diesel costs $1.82 a gallon more than gasoline | Survived twice, and a third set stopped for its shorter form: nine readers of nine with a comparison beside it. Film built, both shapes. The film's bare title lost two readers in the fourth round: the post's first line has to carry the comparison. "Diesel now costs $1.82 a gallon more than gasoline. A year ago: 73 cents." did: three new readers, all three stopped |
+| Tue 15 Dec | West Texas: free power for 38 days' worth of hours while Houston paid | Survived the first draw as first worded, and lost the outsider in the second draw: not ready by the rule. A wording with Houston's price ($25 a megawatt-hour in the same hours) held both professionals and still lost the outsider: a trade post, if you allow one (ruling 1). A mended wording, on what power plants were paid, was tested in a third round and did worse: the engineer and the outsider scrolled past. The film's title stopped the investor only (fourth round). The first sentence is the best of the four wordings and is not ready. Film built, one bar a year: the square passes the check, the Reels shape fails it |
+| Fri 18 Dec, the drive home | A tank costs $52, nearly $8 more than the same week last year | Outsider only. A household post; the trade scrolls past. The figure is the week of 7 December against 8 December 2025; for a Christmas post it is counted again on EIA's Christmas week (against Christmas week 2025, $42.62, the difference today would be $9.34) |
 | Tue 22 Dec | Thanksgiving moved the peak to late morning. Christmas does not: 7 or 8 pm in seven of eight years | Outsider only, the same pattern as your Thanksgiving post got as a control. The sequel to a post that worked |
-| Mon 28 Dec | **The map**: the US now against a year ago (three choices below) | To build; no map template exists yet |
+| Mon 28 Dec | **The map**: the US now against a year ago (three choices below) | A first cut of choice A is built as a map of tiles, one a state; both shapes pass the check. As a finding the map lost two readers of three |
 | First week of January | No coal unit retired in 2026; nine were still listed to close by 31 December | Both professionals stopped; the outsider did not. Wait for the year to end, and word it as of EIA's newest inventory |
-| First week of January | In 2026 Texas got most of its power from wind and sun in more than one hour of every four | Engineer and outsider stopped; the investor tripped on "the equivalent of 90 days". The one-in-four wording is untested, and the full year has to be counted first (2,162 of 8,016 hours to 30 November) |
+| First week of January | In 2026 Texas got most of its power from wind and sun in more than one hour of every four | Worded as "the equivalent of 90 full days" (second round) the engineer and the outsider stopped and the investor could not say what it meant. Worded as "one hour out of every four" (third round) it did worse: only the engineer stopped. No wording tried passes (three, counting the first round's). The full year has to be counted first (2,162 of 8,016 hours to 30 November) |
 
-**The map: three choices of what it measures, and my pick.**
+**The map: three choices of what it measures, and my pick.** A first cut of the pick: square https://github.com/SamuelEnrique/erw/blob/wip/c850-research-standard/docs/research/motion/posts/2026-12-28/state_prices/state_prices_x.mp4 , Reels https://github.com/SamuelEnrique/erw/blob/wip/c850-research-standard/docs/research/motion/posts/2026-12-28/state_prices/state_prices_ig.mp4 , desktop `C:\Users\Shared\Documents\erw-w3\docs\research\motion\posts\2026-12-28\state_prices\`.
 
-- A. **What a household pays for electricity, by state, against a year ago** (all 50 states and DC; only Connecticut and Nevada fell, DC rose 18%). **My pick.** As a sentence it lost the outsider for one reason, in her words: "I'd look for Ohio, not find it." A map is the form in which every reader finds their own state, and the unit is cents on a bill. Tested as a map post in a third round: the outsider stopped ("I'd look for Ohio on the map to see how much mine went up"); the investor did not ("fifty numbers on a phone map are unreadable"); the engineer did not ("with inflation nearly every state rises"), "though I might glance at the map for my own". So: colour first, few numbers, the reader's state easy to find, and the rise said against inflation if a price index can be licensed.
-- B. How much electricity each grid area or state used, against a year ago (43 areas held cleanly, or 51 states; 34 of 43 areas grew, Nevada's and Arizona's largest utilities by 8%). All three readers said no to the sentence: weather is not removed, and "grid area" lost the outsider.
-- C. The new power plants switched on in each state this year, by kind (51 states; 72% of the capacity was solar and batteries). All three readers said no to the sentence, and the table gives one route only.
+- A. **What a household pays for electricity, by state, against a year ago** (all 50 states and DC; only Connecticut and Nevada fell, DC rose 18%). **My pick.** As a sentence it stopped the outsider alone, and she named what it lacked: "I'd look for Ohio, not find it." A map is the form in which every reader finds their own state, and the unit is cents on a bill. Tested as a map post in a third round: the outsider stopped ("I'd look for Ohio on the map to see how much mine went up"); the investor did not ("fifty numbers on a phone map are unreadable"); the engineer did not ("with inflation nearly every state rises", "though I might glance at the map for my own"). So: colour first, few numbers, the reader's state easy to find, and the rise said against inflation if a price index can be licensed.
+- B. How much electricity each grid area or state used, against a year ago (43 grid areas with a full record in both years, or the 50 states and DC; 34 of the 43 areas grew, Nevada's and Arizona's largest utilities by 8%). All three readers said no to the sentence: weather is not removed, and "grid area" lost the outsider.
+- C. The new power plants switched on in each state this year, by kind (the 50 states and DC; 72% of the capacity was solar and batteries). All three readers said no to the sentence, and the table allows one way of counting only, so no second check.
 
-**For your ruling** (each in full under "For Samuel's ruling"): 1, the kill rule, since it stops your proven posts; 2, the film's title is now the finding itself, against the house rule of a plain title; 3, which cut of the film; 4, whether the diesel post may say why; 6, whether the check may leave out the band of a Reels frame that the app covers.
+**For your ruling** (each in full under "For Samuel's ruling"): 1, the kill rule, since it stops your proven posts; 2, the film's title is now the finding itself, against the house rule of a plain title; 3, which cut of the film; 4, whether the diesel post may say why; 5, the words for West Texas; 6, whether the check may leave out the band of a Reels frame that the app covers; 7, the short-video checklist (no film passes all eight of its points) against the house rule of title and axes from frame 0.
 
 ## The rebuilt film
 
@@ -130,8 +136,8 @@ One frame every 0.9 seconds, looked at by this session after the render.
 |---|---|
 | 0.0 | The title says the whole finding: "Diesel now costs $1.82 a gallon more than gasoline". Under it a large red "+$0.70" beside "more for a gallon of diesel than for a gallon of gasoline" and the date 22 Dec 2025. Two charts are on screen with their axes. The upper, "The last 12 months", runs from Dec 2025 to Dec 2026 and from $0 to $2; a dashed line near its foot is named "the usual gap, 1994 to 2025: 20 cents", and a red line has just begun well above it. "A year ago: 73 cents" is fading in. The lower chart, "Every week since 1994", is empty but for its years and the same dashed line |
 | 0.9 | 23 March 2026. The line has just stepped up and the number reads +$1.41 |
-| 1.8 | 22 June 2026. The gap has eased through the spring: +$0.94 |
-| 2.7 | 21 September 2026. The line climbs steeply past the $2 mark: +$2.02 |
+| 1.8 | 22 June 2026. The gap has eased through the spring: +$0.92 |
+| 2.7 | 21 September 2026. The line climbs steeply past the $2 mark: +$2.05 |
 | 3.6 | The upper chart is complete and the number has stopped at +$1.82, 7 Dec 2026, the title's figure. A note names the top: "2 Nov: $2.14, the widest since 1994". The lower chart has begun at its left edge, with its own small readout: "Jan 1995: +$0.02" |
 | 4.5 | The lower line has reached May 2002 and hugs zero; its readout says "-$0.08" and a note says "below $0: diesel was the cheaper fuel" |
 | 5.4 | October 2009: +$0.11. The first bumps, around 2008, are behind the line |
@@ -149,33 +155,35 @@ One frame every 0.9 seconds, looked at by this session after the render.
 
 | Second | What is on screen |
 |---|---|
-| 0.0 | The title already says the whole finding: "Diesel now costs $1.82 a gallon more than gasoline". Under it a large red "+$0.30" beside the words "what a gallon of diesel costs over a gallon of gasoline" and the date 15 Apr 2019. Below, a chart with dollars up the side ($0 to $6) and the years 2019 to 2026 along the bottom. Two lines have just started at the left, named on the chart: Diesel in red, Regular gasoline in grey. A stranger knows what the film is about. They may wonder for a moment why the red number says 30 cents when the title says $1.82 |
-| 0.9 | The lines have reached April 2020 and both dip. The red number reads +$0.64 and its date moves with the lines, so the number is plainly the gap at that date. A note has appeared at the top left of the chart: "Usual gap before 2026: 20 cents" |
+| 0.0 | The title already says the whole finding: "Diesel now costs $1.82 a gallon more than gasoline". Under it a large red "+$0.29" beside the words "what a gallon of diesel costs over a gallon of gasoline" and the date 15 Apr 2019. Below, a chart with dollars up the side ($0 to $6) and the years 2019 to 2026 along the bottom. Two lines have just started at the left, named on the chart: Diesel in red, Regular gasoline in grey. A stranger knows what the film is about. They may wonder for a moment why the red number says 29 cents when the title says $1.82 |
+| 0.9 | The lines have reached April 2020 and both dip. The red number reads +$0.65 and its date moves with the lines, so the number is plainly the gap at that date. A note has appeared at the top left of the chart: "Usual gap before 2026: 20 cents" |
 | 1.8 | April 2021. The two lines almost touch and the red band between them is thin: +$0.29 |
-| 2.7 | March 2022. Both lines climb steeply; the red line pulls ahead: +$0.96 |
-| 3.6 | March 2023, past the 2022 peak. The band was at its widest there and a note names it: "Nov 2022: +$1.61, the widest before 2026". The number has fallen back to +$0.74 |
-| 4.5 | March 2024. Both lines drift down and sideways: +$0.59. The line is still moving at the same speed but nothing new is being said |
-| 5.4 | March 2025. Still calm: +$0.52. This is the second where a viewer who did not read the title might leave |
-| 6.3 | March 2026. A note says "A year ago: +73 cents". The red line has begun to pull away: +$0.95 |
+| 2.7 | March 2022. Both lines climb steeply; the red line pulls ahead: +$0.95 |
+| 3.6 | March 2023, past the 2022 peak. The band was at its widest there and a note names it: "Nov 2022: +$1.61, the widest before 2026". The number has fallen back to +$0.76 |
+| 4.5 | March 2024. Both lines drift down and sideways: +$0.57. The line is still moving at the same speed but nothing new is being said |
+| 5.4 | March 2025. Still calm: +$0.51. This is the second where a viewer who did not read the title might leave |
+| 6.3 | March 2026. A note says "A year ago: +73 cents". The red line has begun to pull away: +$0.88 |
 | 7.2 | The lines have reached the right edge. Diesel stands far above gasoline, higher than the 2022 peak, and the red band is the widest on the chart. The number has stopped at +$1.82, 7 Dec 2026: it now matches the title. Closing words are fading in at the lower right: "7 Dec 2026: diesel $5.29, gasoline $3.46" |
 | 8.1 | Nothing moves but the source, fading in under the chart |
 | 9.0 | The finished chart holds. The source is readable: EIA, Gasoline and Diesel Fuel Update, via ERW; US average pump prices, weekly; not adjusted for inflation |
 | 9.9 | The same frame. The hold is a second and a half |
 
-The Reels film is the same ten seconds with a second chart under the first: "The gap alone: diesel minus gasoline", $0 to $2, a red area that ends at its highest stretch. The words beside the number read "more for a gallon of diesel than for a gallon of gasoline". Three of its frames were looked at (0, 4.5 and 9.9 seconds).
-
 The Reels film of cut A is the same ten seconds with a second chart under the first: "The gap alone: diesel minus gasoline", $0 to $2, a red area that ends at its highest stretch. Three of its frames were looked at (0, 4.5 and 9.9 seconds).
+
+### Every figure on screen is a row's own value
+
+Until 21:25 UTC the large number and the small readout were drawn between two weeks while the date beside them named one week: at 1.8 seconds cut B read "+$0.94, 22 Jun 2026" where that week's row is 0.918. A reader of this page found it against the film's data file. The template now prints the value of the week it names (`said` in `motion/src/PostFilm.tsx`); the line's head may still lie between two weeks, the words may not. The bar film had the same habit in another form, a figure counting up to the bar's value beside the year's name, and now shows the year's own figure while the bar rises. All three films were rendered again and checked again, and the frames above are described as they now read. The figures at each sampled frame were computed from the specs (`runs/c850/frames_said.py`, not in git) and read off the frames of cut A.
 
 ### What is still not right
 
 - **Cut B, square:** the lower chart is short, about a sixth of the frame's height, so thirty years are a thin band; the Reels shape gives it room. The "$0" on each axis sits on the dashed line. The step in March 2026 looks drawn with a ruler: it is the weekly data.
-- **Cut B, both shapes:** the large number rises and falls before it settles (70 cents, $1.41, 94 cents, $2.02, $1.82). That is the data.
-- **Cut A:** the title gives the finding at frame 0, but the chart reaches it only between 6.5 and 7 seconds, and seconds 4 to 6 are calm. The number wanders for six seconds (30, 64, 29, 96, 74, 59, 52, 95 cents) before it climbs. The "$2" on the axis sits partly under the two lines at the left edge; the grey line's head passes through the words "Regular gasoline" at about one second; "A year ago: +73 cents" stands near December 2025 without a mark on the line.
+- **Cut B, both shapes:** the large number rises and falls before it settles (70 cents, $1.41, 92 cents, $2.05, $1.82). That is the data.
+- **Cut A:** the title gives the finding at frame 0, but the chart reaches it only between 6.5 and 7 seconds, and seconds 4 to 6 are calm. The number wanders for six seconds (29, 65, 29, 95, 76, 57, 51, 88 cents) before it climbs. The "$2" on the axis sits partly under the two lines at the left edge; the grey line's head passes through the words "Regular gasoline" at about one second; "A year ago: +73 cents" stands near December 2025 without a mark on the line.
 - The 4:5 LinkedIn shape was not rendered: the prompt asked for the square and Reels.
 
 ## A second film: West Texas
 
-Not asked for; built because the second survivor had a chart idea the template's bar form could test, and because a film that fails the check is worth seeing once.
+Not asked for; built because the second survivor of the first draw had a chart idea the template's bar form could test, and because a film that fails the check is worth seeing once.
 
 - Figures and spec: `docs/research/motion/posts/2026-12-15/scripts/build_west_texas.py` reads `ercot_all_hub_prices_history` (ERCOT NP6-785-ER, real-time settlement point prices, 15 minutes), counts the quarter-hours of 1 January to 30 November of each year with the West hub at or below zero and the Houston hub above zero, and stops unless every year matches the counts this session reached first by awk on the raw rows. The yearly table is `docs/research/motion/posts/2026-12-15/data/west_texas_split_hours.csv`.
 - Films: `docs/research/motion/posts/2026-12-15/west_texas/` on the branch; desktop `C:\Users\Shared\Documents\erw-w3\docs\research\motion\posts\2026-12-15\west_texas\`.
@@ -198,14 +206,56 @@ Not asked for; built because the second survivor had a chart idea the template's
 Three routes agree on 2022, 2025 and 2026 (the answering subagent's two and this session's awk); the other years stand on this session's awk and the script's own count, which is a second reading of the same rows in another language. 2026 is the highest of the twelve years, by a hair over 2022: "a return to 2022, twice last year" is the honest reading, and the film's bars say it.
 
 ```
-PASS west_texas_x.mp4  idle 1.0 s  final hold 1.5 s  empty 22%  front load 18%
-FAIL west_texas_ig.mp4  idle 1.0 s  final hold 1.5 s  empty 27%  front load 13%
+PASS west_texas_x.mp4  idle 1.0 s  final hold 1.5 s  empty 22%  front load 12%
+FAIL west_texas_ig.mp4  idle 1.0 s  final hold 1.5 s  empty 27%  front load 12%
      empty: 27% of the final frame is empty (limit 25%)
 ```
 
-With the bottom tenth of the Reels frame left out (`--safe-bottom 0.1`, the band the app's caption covers) the same film reads 19% empty and passes. As the rule is written it fails, and it is not offered for Reels (ruling 6).
+With the bottom tenth of the Reels frame left out (`--safe-bottom 0.1`, the band the app's caption covers) the same film reads 19% empty and passes. As the rule is written it fails, and it is not offered for Reels (ruling 6). One mend was tried and dropped: taller bars (the axis ending at 41 and not 45) brought the measure to the limit and put the 2022 bar under the large number, which is worse to read than a frame with room in it.
 
-Twelve frames of the square film, one every 0.9 seconds: at 0.0 the title says the finding, a large "3 days" stands beside "of hours when West Texas power cost nothing or less, and Houston's did not" and "January to November 2015", and the axis (0 to 40, the years 2015 to 2026 with 2026 in red) holds one low bar. Then a bar rises every six tenths of a second with its figure above it and the large number follows: 6, 14 (0.9 s), 18 (1.8 s), 12 (2.7 s), 23, 22 (3.6 s), 38 for 2022 (4.5 s), 24, 31 (5.4 s), 20 (6.3 s). At 7.2 the last bar is up, in red, marked "38 days", and the large number is red too. At 8.1 the source fades in; 9.0 and 9.9 hold. What a stranger may miss: that "days" means days' worth of hours and not calendar days (the words beside the number say it, in small type), and why Houston "still paid".
+The point goes first, as the standard asks of a finding about now. The first cut raised the bars from 2015 on and reached this year at 7 seconds; it was rebuilt the same evening so that last year's bar and this year's rise first and the ten earlier years fill in after.
+
+Twelve frames of the square film, one every 0.9 seconds: at 0.0 the title says the finding, the axis (0 to 40, the years 2015 to 2026 with 2026 in red) holds one bar rising at 2025, and a large "20 days" stands beside "of hours when West Texas power cost nothing or less, and Houston's did not" and "January to November 2025". At 0.9 the 2025 bar is nearly up, marked 20. At 1.8 a red bar is rising beside it at 2026 and the figure, now red, reads "38 days", "January to November 2026" (it changed at 1.0 second). At 2.7 the red bar stands at "38 days" beside last year's 20 and the first early bar starts at the left. From there a bar rises every 0.45 seconds with its figure above it: 3, 6 (3.6 s), 14, 18 (4.5 s), 12, 23 (5.4 s), 22, 38 for 2022 (6.3 s), 24, 31. At 7.2 all twelve stand. At 8.1 the source fades in; 9.0 and 9.9 hold. What a stranger may miss: that "days" means days' worth of hours and not calendar days (the words beside the number say it, in small type), why Houston "still paid", and that 2022 was as high (the grey bar marked 38 arrives at 6.3 s and nothing points at it).
+
+## A first cut of the map
+
+Not asked for as a film; the prompt asked for three choices and a pick. Built so that the pick can be judged by eye and not by description.
+
+- What it shows: for each of the 50 states and Washington DC, the average price of electricity to households, the mean of the twelve monthly prices from October 2025 to September 2026 against the mean of the twelve before (EIA, by the ERW table `eia_retail_electricity_prices`, residential sector). 48 states rose; Connecticut fell 9.0% and Nevada 0.6%; Washington DC rose most, 18.4%; the United States 6.0%; Ohio 11.6%.
+- Two counts of every figure: the answering subagent's list of 10 December and the builder's own reading of the rows (`docs/research/motion/posts/2026-12-28/scripts/build_state_prices.py`, which stops if any state differs by more than 0.01 points). The yearly table is `docs/research/motion/posts/2026-12-28/data/state_household_prices.csv`.
+- A map of tiles, not of outlines: one equal tile a state, roughly where it lies, so Rhode Island reads as easily as Texas and each tile holds its own figure. No outline file was fetched.
+- Motion is the data: the tiles fill from the state that fell most to the one that rose most, one every 0.14 seconds for seven seconds, and the large figure names the state being filled; the map ends on the United States.
+
+```
+PASS state_prices_x.mp4  idle 0.5 s  final hold 1.5 s  empty 12%  front load 20%
+PASS state_prices_ig.mp4  idle 0.5 s  final hold 1.5 s  empty 24%  front load 20%
+```
+
+Twelve frames of the square film, one every 0.9 seconds: at 0.0 the title ("Household electricity costs more than a year ago in 48 of 50 states"), every state's empty tile with its two letters, both keys, and the first tile filling blue: "-9.0% Connecticut", over "what households pay for electricity: the 12 months to September 2026 against the 12 months before". At 0.9 the large figure is already red, "+3.2% Florida", and eight tiles are filled, pale. At 1.8 "+4.3% California"; 2.7 "+5.4% South Carolina"; 3.6 "+6.1% Kentucky", half the map filled; 4.5 "+7.8% Mississippi"; 5.4 "+10.1% Maine", the tiles now dark; 6.3 "+11.4% Virginia". At 7.2 every tile is filled, the figure reads "+6.0% United States" and "Washington DC rose most: +18.4%" stands beside its tile. At 8.1 the source fades in; 9.0 and 9.9 hold.
+
+What a stranger may miss, and what is not right: the readers' verdict stands (the investor: "fifty numbers on a phone map are unreadable"; the figures in the tiles are small on a phone, the colour carries it); the two blue tiles are filled in the first quarter second, so the two states that fell are seen only as blue squares afterwards; the prices are not adjusted for inflation, which the engineer asked for and the source line says; a plain mean of months, where the answer to Q24 led with a sales-weighted one (Connecticut -9.2% there, -9.0% here; the weighted figure cannot be made for Colorado and New Mexico, which have no 2026 sales rows).
+
+## The first three seconds, against the short-video checklist
+
+The film check measures stillness and emptiness. It does not ask whether anyone stays past three seconds. A checklist for that is installed on this machine as a skill (`virality`, by Ootto, https://github.com/Ootto-AI/claude-virality-skill , MIT licence): eight points a hook must pass, drawn by its author from one Instagram account about another subject, with a voice. It is a hypothesis for the ERW and not a measurement of the ERW's readers. The three films were held against it at 0, 0.5, 1, 2 and 3 seconds (square diesel cut B, square West Texas, Reels map).
+
+| Point of the checklist | Diesel, cut B | West Texas | The map |
+|---|---|---|---|
+| 1. Frame 0 is already moving | yes: the line and the figure move from the first frame | yes: the first bar is rising | yes: the first tile is filling |
+| 2. Frame 0 shows something known at once | in part: the words "diesel", "gasoline" and a dollar figure; no pump, no sign | no: a title and an axis with one bar | yes: the states by their letters |
+| 3. The largest element is 40% of the frame and moves | no: the moving figure is about a twentieth of the frame, the moving chart a fifth by 3 s | no: two bars at the right edge by 3 s | nearest: the grid is over half the frame and a tile changes every 0.14 s |
+| 4. Something a viewer cannot ignore before 3 s | nearly: the figure runs from $0.70 up past $2 and settles on $1.82 at 3.5 s, half a second late | in part, since the rebuild: the figure turns from "20 days" to a red "38 days" at 1 s and the red bar stands at twice last year's by 2.5 s (as first built: 23 at 3 s, the tall bars at 4.5 and 7 s) | in part: a blue "-9.0%" at frame 0; the dark tiles arrive after 5 s |
+| 5. The claim lands at 1.2 to 1.6 s, word by word, never at 0 | no: the claim is the title, whole, at frame 0 | no, the same | no, the same |
+| 6. A spoken word within half a second | no voice | no voice | no voice |
+| 7. Works without sound | yes | yes | yes |
+| 8. About the viewer's own thing | in part: a driver's or a shipper's cost, without "you" | no: a place | yes: the viewer's state |
+
+What follows from it, said plainly:
+
+- No film passes all eight, and the checklist says a hook that does not pass all eight is rewritten. Points 5 and 6 fail by decision and not by accident: the owner's film rule puts the title and the axes on screen from frame 0, and the films are silent. The two rules cannot both hold (ruling 7).
+- The checklist's list of what failed on that account includes "small red serif on a beige blur" and "small, low-contrast text". The ERW's films are a serif title on a pale ground with one red. The title here is large and dark, and the comparison is not like for like; it is still the nearest thing to a warning in the list, and the brand is the owner's (`docs/brand.md`).
+- The one change that would matter most for each, by the checklist's own method. Diesel: the figure itself as the picture for the first three seconds, a third of the frame, running from 73 cents to $1.82 and stopping by 1.5 s, the chart after. West Texas: the point first, this year's bar against last year's in the first three seconds (38 days against 20), the ten earlier years after; this one lies inside the house rule and was built (the film above). The map: the darkest tiles first, so that the frame is full of colour by 3 s and the two blue states close the film as the surprise.
+- The changes for diesel and for the map were not built. Each is a new cut to check and to read frame by frame, and the diesel one goes against "title and axes from frame 0" in part. They are candidates for an overnight run if ruling 7 allows them.
 
 ## Last night's fourteen films through the check
 
@@ -230,11 +280,11 @@ Each cell: the longest still stretch between 0 and 8 seconds, then the share of 
 | `texas_batteries_a` | 5.5 s, **45%** | 5.5 s, **36%** | 5.5 s, **59%** |
 | `texas_batteries_b` | 5.5 s, **34%** | 5.5 s, **33%** | 5.5 s, **53%** |
 
-The check does not judge whether a film is interesting, whether its words can be understood, or whether its point comes early. It makes the three faults Samuel named last night impossible to pass unseen.
+The check does not judge whether a film is interesting, whether its words can be understood, or whether its point comes early. It makes the first of the three faults Samuel named (fast, then idle) impossible to pass unseen, and with it an end frame that is mostly empty. Whether a stranger knows what they are looking at, and whether they care, is for the twelve frames and the readers.
 
 ## The kill step, every verdict
 
-Three readers, each a fresh subagent that saw nothing of this session: an infrastructure fund partner between meetings, an energy engineer with fifteen years at a utility and a grid operator, and a school nurse in Ohio who drives four hours home for Christmas. Each read one file of posts, one or two sentences and one line on the film, and answered: stop or not; what it means in their own words; so what. Twelve readers took the first round (three for each of the four batches) and three more the second. No model API was called; they are subagents of this session.
+Three readers, each a fresh subagent that saw nothing of this session: an infrastructure fund partner between meetings, an energy engineer with fifteen years at a utility and a grid operator, and a school nurse in Ohio who drives four hours home for Christmas. Each read one file of posts, one or two sentences and one line on the film, and answered: stop or not; what it means in their own words; so what. Twelve readers took the first round (three for each of the four batches) and three more in each of the six later rounds: 30 in all. No model API was called; they are subagents of this session.
 
 | Post | Question | Investor | Engineer | Outsider | Result |
 |---|---|---|---|---|---|
@@ -304,14 +354,14 @@ Third round:
 
 ### The controls
 
-Four posts went in unmarked among the candidates.
+Four posts went in among the candidates without a mark ("controls": posts whose fate with Samuel is already known, to see what the readers do with them). One of them, the queue post, is also the answer to question 36, which is why 40 answers give 39 candidates.
 
 | Control | What it was | Investor | Engineer | Outsider |
 |---|---|---|---|---|
 | B11 | The queue against the divorce rate, a post that worked | no: "I know that figure already, and the stale divorce statistic makes me trust the post less" | no: "Old news to anyone who reads the Berkeley Lab queue reports" | yes: "the divorce line stopped me, then the rest wasn't about my life" |
 | C11 | The Thanksgiving peak, a post that worked | no: "charming, and I would forget it by the next meeting" | no: "Nothing new to anyone who has forecast holiday load; it is two weeks late" | yes: "it made me smile and I'd mention it to my mom at Christmas" |
-| A11 | Texas batteries by hour, rejected last night | no | yes | no |
-| D10 | The Campbell coal plant after its retirement date, rejected last night | no | yes | no |
+| A11 | Texas batteries by hour, rejected on 10 December | no | yes | no |
+| D10 | The Campbell coal plant after its retirement date, rejected on 10 December | no | yes | no |
 
 The two rejected findings were killed, as they should be. The two that worked were killed too. Three readings of that, and this page cannot choose between them: the readers are harsher than a feed (a professional who says "trivia" may still stop for a second and share); a post works for more than its sentence (who posts it, the picture, the first comment); or the readers saw the two posts as old because by December they are old. What is sure is that "survived" is a narrow claim: new to the trade and plain to a stranger at once.
 
@@ -325,17 +375,186 @@ Three mended wordings went to three more readers (F1 to F3, in full further down
 
 - F1, West Texas with "wholesale" taken out ("power plants in West Texas were paid nothing, or had to pay, to put their electricity on the grid"): the investor stopped again; the engineer now did not ("West Texas congestion is old news, and 'had to pay' irritates me because wind with tax credits or a contract still earns in those hours"); the outsider now did not ("I don't live in Texas"). **The mend did worse than the sentence it mended.** The first wording, which all three stopped for, stands, and the engineer's objection to "had to pay" is right.
 - F2, Texas on wind and sun "in one hour out of every four": only the engineer stopped. The investor: "no price or revenue consequence I could act on".
-- F3, the map of household prices ("more expensive in 48 states, cheaper in two"): only the outsider stopped, and for the map: "I'd look for Ohio on the map to see how much mine went up".
+- F3, the map of household prices (more expensive in 48 states, cheaper in two): only the outsider stopped, and for the map: "I'd look for Ohio on the map to see how much mine went up".
+
+### The fourth round: the films' own titles (three new readers, 21:30 UTC)
+
+The titles as they stand on the films, each with one line on its video, went to three new readers with the same instructions as before. A film's title had not been put to a reader until now; the West Texas title differs from the sentence that survived.
+
+| | Title on the film | Investor | Engineer | Outsider | |
+|---|---|---|---|---|---|
+| G1 | Diesel now costs $1.82 a gallon more than gasoline. | no | yes | no | only the engineer stopped |
+| G2 | For 38 days' worth of hours this year, West Texas power was free or below zero while Houston still paid. | yes | no | no | only the investor stopped |
+| G3 | Household electricity costs more than a year ago in 48 of 50 states. | no | no | yes | only the outsider stopped |
+
+What it shows, said plainly:
+
+- **The diesel title alone is not the finding that survived.** The sentence that stopped all three carried its comparison ("A year ago the gap was 73 cents; for thirty years it was usually about 20 cents"). Without it the investor wrote: "the post does not say whether that is a record or normal", and that with "the usual gap beside it" they would stop. The comparison is on the film's chart; it is not in the film's title, and a post's first line has to carry it.
+- **A changed wording changes the answer.** In the first round the outsider stopped for diesel with its comparison; here another outsider, given the bare title, did not ("my car takes regular"). In the first round the engineer stopped for West Texas ("it puts a number on the West Texas export constraint that I had not seen"); here another engineer, given the title's shorter words, did not ("West Texas negative pricing is old news"). Whether that was the wording or the reader could not be told from this round alone, so the two survivors were sent again in their own words ("The second draw", next).
+- **The West Texas title is weaker than the sentence it shortens**: "38 days' worth of hours" is "clumsy" to the engineer and lost the outsider, and "still paid" "could mean one dollar".
+- **The map's title does what the map is for**: the outsider would "watch for Ohio on the map to see how much mine rose". Both professionals want the size of the rise and whether inflation is taken out.
+
+The answers in full, as given:
+
+G1. "Diesel now costs $1.82 a gallon more than gasoline." Video: the gap between the two pump prices week by week over the last twelve months, then every week since 1994 drawn under it; a counter shows the gap.
+
+- **The investor.** G1: stop = no / means: Diesel at the pump is $1.82 a gallon dearer than gasoline, which sounds wide, but the post does not say whether that is a record or normal. / so what: Nothing as written; with "widest since 1994" or the usual gap beside it, I would read it as a distillate-tightness signal and stop.
+- **The engineer.** G1: stop = yes / means: Diesel's pump price premium over gasoline is $1.82 a gallon, far above the usual spread, and the chart tests it against every week since 1994. / so what: I would watch to see if it is a record, but the post gives no cause, so I leave with a number and no explanation.
+- **The outsider.** G1: stop = no / means: Diesel fuel at the pump is $1.82 a gallon more expensive than regular gas right now. / so what: Nothing, my car takes regular; it tells me nothing about what my Christmas drive will cost.
+
+G2. "For 38 days' worth of hours this year, West Texas power was free or below zero while Houston still paid." Video: one bar a year since 2015, this year's bar and last year's first.
+
+- **The investor.** G2: stop = yes / means: For about 900 hours this year West Texas power cleared at zero or below while Houston prices stayed positive, so cheap power is stuck behind congestion. / so what: It sharpens my view of basis risk on West Texas wind and solar, and the case for storage, load or wires there; I would check the yearly bars.
+- **The engineer.** G2: stop = no / means: For about 910 hours this year the West Texas price was zero or negative while Houston's was above zero, so congestion kept cheap wind and solar from reaching load. / so what: Nothing; West Texas negative pricing is old news, "38 days' worth of hours" is clumsy, and "still paid" could mean one dollar.
+- **The outsider.** G2: stop = no / means: Cannot say fully: power in West Texas cost nothing for a lot of hours while Houston paid, but "38 days' worth of hours" and "below zero" lost me. / so what: Nothing, I live in Ohio and I do not know who got the free power or why.
+
+G3. "Household electricity costs more than a year ago in 48 of 50 states." Video: a map of the United States as tiles, one a state, each filling with its own change, from the state that fell most to the one that rose most.
+
+- **The investor.** G3: stop = no / means: Residential electricity prices are higher than a year ago in nearly every state. / so what: Nothing; I already assume bills are rising everywhere, and the count of states gives me no size and no cause.
+- **The engineer.** G3: stop = no / means: Residential electricity is dearer than a year ago in nearly every state, though I cannot tell whether that is rates or bills, or nominal or real. / so what: Nothing; with inflation, nominal prices rise almost everywhere every year, so 48 of 50 says little without the size of the rise.
+- **The outsider.** G3: stop = yes / means: Electric bills at home went up over the last year almost everywhere in the country, in all but two states. / so what: I would watch for Ohio on the map to see how much mine rose, and feel less crazy about my bill.
+
+### The second draw: the two survivors again, in the same words (three new readers, 21:32 UTC)
+
+The two sentences that survived went to three new readers of the same kinds, word for word as in the first round, among four posts that nobody had stopped for (so that a reader could not tell which were which).
+
+| | Post | First round | Investor | Engineer | Outsider | Second draw |
+|---|---|---|---|---|---|---|
+| H2 | Diesel (A1), the same words | all three stopped | yes | yes | yes | all three stopped again |
+| H5 | West Texas (D6), the same words | all three stopped | yes | yes | no: "cannot say" | lost the outsider |
+| H1 | California and Texas household bills (A2) | nobody | no | no | no | nobody again |
+| H3 | Texas solar over California's (B3) | nobody | no | no | no | nobody again |
+| H4 | Is coal coming back (B8) | nobody | no | no | no | nobody again |
+| H6 | Texas's cheap hours and dear hours (B9) | nobody | no | no | no | nobody again |
+
+What it shows:
+
+- **Diesel has now stopped six readers of six.** It is the one finding of the night that passed twice.
+- **West Texas fails the second draw by the rule as written.** The outsider: "cannot say; 'free' caught my eye, but 'wholesale market' and '38 days' worth of hours' lost me, and I cannot tell who got it free." It is the fault the first outsider named and worked around. Both professionals stopped again, and the engineer asked again for a price behind "still paid".
+- **On the same words the readers were steady.** Of eighteen answers here, seventeen match the first round's; the one that moved is the outsider on West Texas, on a fault already on record. What moved the readers in the fourth round was the wording: a film's title is another sentence, and has to be tested as one.
+- The engineer on diesel: "a chart from 2019 cannot carry the thirty-year claim". Cut B draws every week since 1994; cut A cannot carry it.
+
+The answers in full, as given:
+
+H1. "Electricity costs twice as much in California as in Texas, 31 cents a kilowatt-hour against 16. Yet the average Texan household's monthly bill is the higher of the two, because it uses more than twice as much." Video: two bars growing month by month, the average bill in each state.
+
+- **The investor.** H1: stop = no / means: Californians pay about double per kilowatt-hour, but Texans use so much more power that their monthly bill ends up higher. / so what: Nothing; it is a neat dinner-table fact about household bills, and I do not invest in household bills.
+- **The engineer.** H1: stop = no / means: California's price per kWh is about double Texas's, but Texans use more than twice as much, so their average monthly bill ends up slightly higher. / so what: Nothing; I know this, and it ignores California's rooftop solar cutting purchased kWh and Texas heating with electricity instead of gas.
+- **The outsider.** H1: stop = no / means: Power costs more per unit in California, but Texans end up with bigger monthly bills because they use far more of it. / so what: Nothing; I live in Ohio, and I had scrolled on before the twist in the second sentence.
+
+H2. "A gallon of diesel now costs $1.82 more than a gallon of regular gasoline. A year ago the gap was 73 cents; for thirty years it was usually about 20 cents." Video: the two US pump prices week by week since 2019, the gap between them shaded, a counter showing the gap.
+
+- **The investor.** H2: stop = yes / means: Diesel's premium over gasoline has more than doubled in a year to $1.82, roughly nine times its long-run norm. / so what: I would ask our team what this does to construction and haulage costs, though the post never says why it happened.
+- **The engineer.** H2: stop = yes / means: Diesel's premium over regular gasoline has widened to $1.82 a gallon, from 73 cents a year ago and a long-run norm near 20 cents. / so what: I would look for the cause in distillate supply, though the post gives none and a chart from 2019 cannot carry the thirty-year claim.
+- **The outsider.** H2: stop = yes / means: Diesel now costs $1.82 a gallon more than regular gas, a far bigger gap than it used to be. / so what: Huh, really; my car takes regular so my drive costs the same, but I would look at the diesel price when I fill up.
+
+H3. "Texas solar farms have made more electricity than California's in every month since January 2025: 38% more so far this year." Video: two lines month by month, Texas and California, crossing in late 2024.
+
+- **The investor.** H3: stop = no / means: Texas utility-scale solar now out-generates California's every month, by over a third this year. / so what: Nothing; I already knew Texas had passed California, and the size of the gap does not change a decision.
+- **The engineer.** H3: stop = no / means: Utility-scale solar output in Texas has beaten California's every month since January 2025 and runs 38% ahead this year. / so what: Nothing; the crossover is old news in the trade, and leaving out California's rooftop fleet without saying so makes the comparison a little unfair.
+- **The outsider.** H3: stop = no / means: Texas now makes more electricity from solar than California does, and has every month for almost two years. / so what: Nothing; mildly surprising, but neither state is mine and it does not touch my bill.
+
+H4. "Is coal coming back? Coal made 7% less of America's electricity this year than last (January to September), and its 15% share equals the lowest on record." Video: coal's monthly output, one line a year.
+
+- **The investor.** H4: stop = no / means: Cannot say exactly: coal is not coming back, but "7% less of America's electricity" could mean coal's output or its share fell. / so what: Nothing much; a question headline I have seen fifty times, though the record-low share is a usable line against the comeback talk.
+- **The engineer.** H4: stop = no / means: cannot say; "7% less of America's electricity" could be coal's output falling 7% or its share falling 7%, and the video shows output while the record is a share. / so what: Nothing; I also cannot tell whether a January-to-September share is being set against full-year records, so I do not trust the "lowest on record" line.
+- **The outsider.** H4: stop = no / means: Coal is not coming back; it made less of the country's electricity this year, though the 7% and the 15% side by side confused me. / so what: Nothing; it does not say whether my bill or anything else near me changes.
+
+H5. "For 38 days' worth of hours this year, electricity was free or below zero on the wholesale market in West Texas while Houston still paid." Video: one bar a year, the days' worth of such hours.
+
+- **The investor.** H5: stop = yes / means: For about a tenth of the year, West Texas power was worth zero or less while Houston prices stayed positive, so the power could not get there. / so what: It bears directly on West Texas wind and solar revenue, and on storage and transmission there; I would watch the yearly bars for the trend.
+- **The engineer.** H5: stop = yes / means: West Texas wholesale prices sat at or below zero for roughly 900 hours this year while Houston's stayed positive, so cheap power was stuck behind congestion. / so what: The hour count is new to me and I would watch the yearly trend, but "still paid" needs a price, and a partial year beside full years is unfair.
+- **The outsider.** H5: stop = no / means: cannot say; "free" caught my eye, but "wholesale market" and "38 days' worth of hours" lost me, and I cannot tell who got it free. / so what: Nothing; I doubt anyone's home bill was free, so I scrolled on.
+
+H6. "In Texas the cheapest eight hours of the day cost $19 a megawatt-hour on the wholesale market this year. The dearest four cost $66." Video: the cheapest eight hours and the dearest four, month by month.
+
+- **The investor.** H6: stop = no / means: Texas wholesale power averaged $19 in the cheapest eight hours of the day and $66 in the dearest four, a $47 spread. / so what: Nothing; with no prior year and no figure for what a battery needs, I cannot tell if $47 is good or bad.
+- **The engineer.** H6: stop = no / means: On an average Texas day this year the cheapest eight wholesale hours averaged $19 a megawatt-hour and the dearest four averaged $66. / so what: Nothing; a yearly average hides that the spread sits in a few days, and it names no hub, no market, and no reason for eight against four.
+- **The outsider.** H6: stop = no / means: cannot say; I do not know what a megawatt-hour or the wholesale market is, so $19 and $66 mean nothing to me. / so what: Nothing.
+
+### One more wording for West Texas, with a price beside Houston (three new readers, 21:36 UTC)
+
+The engineer asked twice for a price behind "still paid", and two outsiders were lost by "wholesale market" and "38 days' worth of hours". One wording was written to answer both and sent to three new readers between two posts nobody had stopped for. Its new figure was counted by two routes (awk on the 2026 rows, and Python on the whole table: `runs/c850/wh_price.awk` and `wh_price.py`, not in git): in the 3,687 quarter-hours of 1 January to 30 November 2026 with the West hub at or below zero and the Houston hub above it (921.75 hours, 11.5% of the 8,016 hours), Houston's price averaged $25.24 a megawatt-hour (median $23.28) and West's averaged minus $4.49. Houston was under $5 in 269 of those quarter-hours and under $10 in 470, so "still paid" is not a dollar.
+
+| | Post | Investor | Engineer | Outsider | |
+|---|---|---|---|---|---|
+| J2 | In about one hour out of every nine this year, the market price of electricity in West Texas was zero, or below zero. In those same hours the market price in Houston averaged 2.5 cents a kilowatt-hour. | yes | yes | no: "cannot say" | lost the outsider |
+| J1 | Texas solar over California's (B3), the same words as before | no | no | no | nobody, a third time |
+| J3 | California and Texas household bills (A2), the same words as before | no | no | yes | the outsider stopped, where two outsiders before had not |
+
+What it shows:
+
+- **West Texas is a finding for the trade, and no wording yet makes it one for everybody.** Across five tests of four wordings the investor stopped five times of five, the engineer three of five, the outsider once of five, and that once with a doubt. The outsider's question is the same each time: "nobody says whether anyone's bill was actually free". The table holds the price at the hub and cannot answer her; no household's bill follows that price hour by hour.
+- The price beside Houston did its work for the professionals: both stopped, and both restated "$25 a megawatt-hour" from the 2.5 cents. The engineer is "wary" of "West Texas" (hub, zone or node?) and of cents a kilowatt-hour for a hub price. For a trade post the plain form is: the West hub, 922 hours at or below zero, Houston at $25 in the same hours.
+- **How steady the readers are, counted over every repeat of the same words up to this round:** 24 answers, 22 the same as the first time. The two that moved are both outsiders (West Texas in the second draw; the California and Texas bills here).
+
+The answers in full, as given:
+
+J1. "Texas solar farms have made more electricity than California's in every month since January 2025: 38% more so far this year." Video: two lines month by month, Texas and California, crossing in late 2024.
+
+- **The investor.** J1: stop = no / means: Texas utility-scale solar now out-generates California's every month, and by over a third this year. / so what: Nothing; I already knew Texas had passed California, and the 38% does not change where I would put money.
+- **The engineer.** J1: stop = no / means: Texas utility-scale solar has out-generated California's every month since early 2025, and leads by 38% this year. / so what: Nothing much; I knew Texas had passed California, and "solar farms" quietly leaves out California's large rooftop fleet.
+- **The outsider.** J1: stop = no / means: Texas now makes more electricity from solar panels than California does, and has every month for about two years. / so what: Nothing; mildly surprising since I thought California was the solar state, but it is not about Ohio or me.
+
+J2. "In about one hour out of every nine this year, the market price of electricity in West Texas was zero, or below zero. In those same hours the market price in Houston averaged 2.5 cents a kilowatt-hour." Video: one bar a year since 2015, the hours when that happened, this year's bar and last year's first.
+
+- **The investor.** J2: stop = yes / means: About 11% of this year's hours, West Texas power was free or negative while Houston paid about $25 a megawatt-hour, so the power cannot get out. / so what: It sharpens my view of basis risk on West Texas wind and solar, and the case for storage, load or wires there; I would want the yearly trend.
+- **The engineer.** J2: stop = yes / means: About 11% of this year's hours cleared at or below zero in West Texas, while Houston still averaged about $25/MWh in those hours. / so what: It puts a number on West-to-Houston congestion I'd want to check, though "West Texas" (hub, zone or node?) and cents per kWh make me wary.
+- **The outsider.** J2: stop = no / means: Cannot say; I do not know what "market price" is or how a price goes below zero, and the Houston number tells me nothing. / so what: Nothing; "below zero" made me pause a second, but nobody says whether anyone's bill was actually free.
+
+J3. "Electricity costs twice as much in California as in Texas, 31 cents a kilowatt-hour against 16. Yet the average Texan household's monthly bill is the higher of the two, because it uses more than twice as much." Video: two bars growing month by month, the average bill in each state.
+
+- **The investor.** J3: stop = no / means: California's rate is about double Texas's, but Texans use over twice the electricity, so their monthly bill ends up higher. / so what: Nothing for my work; a neat dinner fact about households, not something that moves an investment view.
+- **The engineer.** J3: stop = no / means: California's residential rate is about double Texas's, but Texans use more than twice the energy, so their average monthly bill is slightly higher. / so what: Nothing; the rate-versus-bill point is old news in the trade, and it ignores rooftop solar netting and gas heating in California's lower usage.
+- **The outsider.** J3: stop = yes / means: Californians pay double per unit of electricity, but Texans still get the bigger monthly bill because they use far more of it. / so what: It makes me wonder what Ohio pays and how much we use, though it will not change anything I do.
+
+### The diesel title with its comparison (three new readers, 21:41 UTC)
+
+The fourth round's bare title ("Diesel now costs $1.82 a gallon more than gasoline") stopped one reader of three; the investor asked whether the figure was a record or normal. A title that carries last year's figure went to three new readers between two posts nobody had stopped for.
+
+| | Post | Investor | Engineer | Outsider | |
+|---|---|---|---|---|---|
+| K2 | Diesel now costs $1.82 a gallon more than gasoline. A year ago: 73 cents. | yes | yes | yes | all three stopped |
+| K1 | Is coal coming back (B8), the same words as before | no | no | no | nobody, a third time |
+| K3 | Texas's cheap hours and dear hours (B9), the same words as before | no | no | no | nobody, a third time |
+
+What it shows:
+
+- **Five words of comparison are the difference.** The same title without "A year ago: 73 cents." lost the investor and the outsider eleven minutes earlier. With it, the investor: "has more than doubled in a year"; the outsider: "used to cost a bit more than regular gas, and now it costs almost two dollars a gallon more".
+- **Diesel with a comparison beside it has stopped nine readers of nine** (six on the two-sentence form, three on this one). It is the post for tomorrow, and this is its first line.
+- Cut B of the film already shows both halves from its first second: the title, and "A year ago: 73 cents" written on the chart where the line begins. The film was not re-rendered.
+- All three asked why. The investor: "the post gives no cause, so it changes nothing yet". The warehouse does not hold the cause (ruling 4).
+- Repeats of the same words over the evening now stand at 30 answers, 28 the same as the first time.
+
+The answers in full, as given:
+
+K1. "Is coal coming back? Coal made 7% less of America's electricity this year than last (January to September), and its 15% share equals the lowest on record." Video: coal's monthly output, one line a year.
+
+- **The investor.** K1: stop = no / means: Coal is not coming back: its output fell again this year and its share of US power ties the record low. / so what: Nothing; it confirms what I already assume, and "7% less" leaves me unsure whether that is output or share.
+- **The engineer.** K1: stop = no / means: Coal generation fell about 7% in the first nine months of 2026, and its 15% share of US power ties the record low. / so what: Nothing; the decline is the known trend, and I cannot tell whether "7% less" means output or share.
+- **The outsider.** K1: stop = no / means: Coal is making less of the country's electricity than last year, about as little as it ever has, so no, it is not coming back. / so what: Nothing; it answers a question I was not asking and says nothing about my bill.
+
+K2. "Diesel now costs $1.82 a gallon more than gasoline. A year ago: 73 cents." Video: the gap between the two pump prices week by week over the last twelve months, then every week since 1994 drawn under it; a counter shows the gap.
+
+- **The investor.** K2: stop = yes / means: The premium of diesel over gasoline at the pump has more than doubled in a year, to $1.82 a gallon. / so what: I would ask why and whether it lasts, since it touches refining margins and construction costs, but the post gives no cause, so it changes nothing yet.
+- **The engineer.** K2: stop = yes / means: The pump premium of diesel over gasoline has more than doubled in a year, to $1.82 a gallon, which looks like record territory. / so what: I would watch to see the history back to 1994, then go looking for the cause, since the post gives none and distillate prices drive backup and oil-fired peaking costs.
+- **The outsider.** K2: stop = yes / means: Diesel used to cost a bit more than regular gas, and now it costs almost two dollars a gallon more. / so what: My car takes regular so the drive home costs the same, but I'd wonder why, and whether trucked things like groceries get pricier.
+
+K3. "In Texas the cheapest eight hours of the day cost $19 a megawatt-hour on the wholesale market this year. The dearest four cost $66." Video: the cheapest eight hours and the dearest four, month by month.
+
+- **The investor.** K3: stop = no / means: Texas wholesale power averaged $19 in its cheapest eight hours and $66 in its dearest four, roughly a $47 spread a battery could earn. / so what: Nothing as written; without last year's spread I cannot tell whether Texas storage revenue is improving or collapsing, which is the only thing I would act on.
+- **The engineer.** K3: stop = no / means: In ERCOT this year, the cheapest eight hours of a day averaged $19/MWh wholesale and the dearest four averaged $66, roughly a $47 spread. / so what: Nothing; it gives no prior year, does not say which price or hub, and leaves the eight-against-four pairing unexplained, though it reads like a battery framing.
+- **The outsider.** K3: stop = no / means: cannot say; "megawatt-hour" and "wholesale market" tripped me, so I only get that Texas power is cheaper at some hours than others. / so what: Nothing; I don't live in Texas and can't tell whether $19 or $66 is a lot.
 
 ## For Samuel's ruling
 
-1. **The kill rule.** As written (one "no" kills) two findings survive, and your two proven posts do not. Two looser rules, with what each would pass, so that you can choose with the cost in view. "Both professionals stop": eight pass, the two survivors and the El Paso plant, no coal retired, batteries over nuclear, Dominion's growth, Texas's line of large customers and PJM's household prices; these are trade posts, and the outsider followed none of the six. "The outsider stops and one professional": only the two survivors pass in the first round, and the Texas wind and sun rewording in the second. No reader rule passes your queue post or your Thanksgiving post. This session applied the rule as written and offers the calendar posts in the list above on the evidence of your own audience, marked as not having survived.
-2. **The title is the finding.** The mended template puts the finding's sentence as the title from frame 0 ("Diesel now costs $1.82 a gallon more than gasoline"), so that a fast scroller has the point at once. The house formula of 27 November kept titles plain. If the plain title stands, the title becomes "Diesel against gasoline at the pump" and the number carries the point alone.
+1. **The kill rule.** As written (one "no" kills) two findings survived the first draw and one of them, diesel, a second; your two proven posts do not. Two looser rules, with what each would pass, so that you can choose with the cost in view. "Both professionals stop": eight pass, the two survivors and the El Paso plant, no coal retired, batteries over nuclear, Dominion's growth, Texas's line of large customers and PJM's household prices; these are trade posts, and the outsider followed none of the six. "The outsider stops and one professional": only the two survivors pass in the first round, and the Texas wind and sun rewording in the second. Neither of these two rules passes your queue post or your Thanksgiving post. A third, "the outsider alone stops", passes both, and with them the seven candidates that only the outsider stopped for. This session applied the rule as written and offers the calendar posts in the list above on the evidence of your own audience, marked as not having survived. Two more facts for this ruling. A second draw of three new readers on the same words gave the same answer seventeen times in eighteen (28 of 30 over every repeat of the evening): diesel stopped all three again, West Texas lost the outsider, and four killed posts stayed killed. And a changed wording changes the answer: the films' titles each stopped one reader of three (fourth round). Whatever the rule, a survivor is worth a second set of three before a post is built on it, and a title is tested as a title.
+2. **The title is the finding.** The mended template puts the finding's sentence as the title from frame 0 ("Diesel now costs $1.82 a gallon more than gasoline"), so that a fast scroller has the point at once. The house formula of 27 November kept titles plain. If the plain title stands, the title becomes "Diesel against gasoline at the pump" and the number carries the point alone. Tested since, in a fourth round: as titles alone each of the three stopped one reader of three. The diesel title without its comparison lost the investor ("does not say whether that is a record or normal"). If the title stays the finding, it has to carry the comparison too, in the title or in the line under it from frame 0: "A year ago: 73 cents" is on the chart, small. A late test bears on this: the diesel title alone stopped one reader of three; the same title with "A year ago: 73 cents." after it stopped all three of another set. A title that is the finding needs its comparison in it or beside it on the first frame.
 3. **Which cut of the film.** Cut A runs one line at one speed from frame 0 to 7 seconds, and its point is in its last half second. Cut B answers that with two charts: the last twelve months by 3.5 seconds, then the whole record under it as the gentle motion. B is this session's pick. A is simpler to read at a glance and shows both prices; B shows only the gap, and its lower chart is thin in the square.
-4. **Why diesel.** Two of three readers asked why. The warehouse holds the prices and not the cause. A sentence on the cause needs a source of its own (EIA's weekly commentary is the place to look), read by a person or a later session, with its address and date. Until then the post says what the chart says.
-5. **The words for West Texas.** "Wholesale market" lost half the outsider, and the one mend tried did worse (third round). The sentence stands as first worded. If you want it plainer, the next wording to test keeps "free or below zero" and adds only who is paid that price, without "had to pay".
-
+4. **Why diesel.** Seven of the nine readers who stopped for it asked why. The warehouse holds the prices and not the cause. A sentence on the cause needs a source of its own (EIA's weekly commentary is the place to look), read by a person or a later session, with its address and date. Until then the post says what the chart says.
+5. **The words for West Texas.** "Wholesale market" lost half the outsider, and the mend tried in the third round did worse. The first wording is the best of the four and is not ready. If you want it plainer, the next wording to test keeps "free or below zero" and adds only who is paid that price, without "had to pay". The film's title ("West Texas power was free or below zero while Houston still paid") is a third wording: in the fourth round it stopped the investor only. The second draw makes this the open question for the 15 December post: the outsider there could not say what the sentence means, so by the rule as written the finding is killed until its words are mended and pass. One more wording was then tried, with Houston's price in the same hours ($25 a megawatt-hour on average, said as 2.5 cents a kilowatt-hour) and without "wholesale": both professionals stopped and the outsider still could not say what it means. In five tests the investor stopped five times, the engineer three, the outsider once. It is a finding for the trade. Whether 15 December is a trade post is ruling 1's first looser rule ("both professionals stop").
 6. **Reels and the app's band.** A Reels frame leaves its bottom tenth clear for the app's caption, so the quarter that may be empty is in effect a sixth of what is left. The two diesel films pass on the whole frame. The West Texas film fails at 27% and would pass at 19% with the band left out. The check has the option (`--safe-bottom`) and prints both figures; whether a film may be offered on it is yours to say. Until then the whole frame is judged.
+7. **The short-video checklist against the house film rule.** The checklist asks that the claim build word by word at 1.2 to 1.6 seconds and never stand at frame 0, that the largest moving thing fill 40% of the frame, and that a voice start within half a second. The house rule asks for the title and the axes from frame 0, and the films are silent. Three choices: the house rule stands and the checklist is advice for the picture under the title only; or one trial cut per film with the figure as the opening picture and the title arriving with it; or a spoken line. "The first three seconds" above has what each film does today.
 
 ## What was not done, and what to be careful with
 
@@ -358,12 +577,20 @@ Three mended wordings went to three more readers (F1 to F3, in full further down
 | 1 and 2: the questions; the standard (19:56 and 20:00 UTC) | none taken; window 2's `c845-a-after`, 19:34 UTC, stands in | `c850-page-before`, 20:31 UTC | 0 on 29 pages |
 | 3: this page and the standard's notes (3c4c52f21, 20:33 UTC; deployment created 20:36:46) | `c850-page-before`, 20:31 UTC | `c850-page-after2`, 20:41 UTC (a first one at 20:37 was too soon after the deployment began and was retaken) | 0 on 29 pages |
 | 4: the page with the second cut and the third round (395e2337c, 20:49 UTC; deployment created 20:53:08) | `c850-p4-before`, 20:48 UTC | `c850-p4-after2`, 20:57 UTC (a first one at 20:53 was too soon and was retaken) | 0 on 29 pages |
+| 5: the page with the West Texas film (9bef33b20, 20:59 UTC; deployment recorded, as a success, 21:03:48) | `c850-p5-before`, 20:59 UTC | `c850-p5-after`, 21:06 UTC | 0 on 29 pages |
+| 6: the page with the first cut of the map (e5397dafc, 21:10 UTC; deployment recorded 21:14:37) | `c850-p6-before`, 21:10 UTC | `c850-p6-after`, 21:14:50 UTC | 0 on 29 pages |
+| 7: the page and the standard after the cold read (e0e735a84, 21:28 UTC; deployment recorded 21:32:40) | `c850-p7-before`, 21:28 UTC | `c850-p7-after`, 21:34 UTC | 0 on 29 pages |
+| 8: the page and the standard with the fourth round and the second draw (64138cb4b, 21:35 UTC; deployment recorded 21:39:14) | `c850-p8-before`, 21:34 UTC | `c850-p8-after`, 21:40 UTC | 0 on 29 pages |
+| 9: the page and the standard with the West Texas wording that carries Houston's price (67b00bdd7, 21:40 UTC; deployment recorded 21:44:31) | `c850-p9-before`, 21:40 UTC | `c850-p9-after`, 21:44:41 UTC | 0 on 29 pages |
+| 10: the page and the standard with the diesel title round and the trimmed screen (1134f74b7, 21:45 UTC; deployment recorded 21:49:12) | `c850-p10-before`, 21:45 UTC | `c850-p10-after`, 21:49:19 UTC | 0 on 29 pages |
 
 The comparison for the newest push of this page is in the last commit message of `wip/c850-research-standard`: a page cannot hold the result of its own push.
 
+From push 5 on the deployment's record at GitHub was read before the after snapshot was taken. For pushes 5 and 6 its status was read too: it carries one status, success, stamped the same second as the record itself, so the record appears when the deployment is done and a snapshot after it is in time. The retakes for pushes 3 and 4 were caution.
+
 ## The questions, written before any table was opened
 
-Each has the person who would ask it, and the comparison hoped for. Sources of the questions: this week's news as last night's page recorded it with addresses (PJM's capacity auction opened 9 December; the D.C. Circuit on the J.H. Campbell coal plant, 8 December; ERCOT's winter report to its board, 8 December; EIA's December outlook, 8 December; EIA's weekly pump prices, 7 December), a fresh read of the week's news by a subagent (added below when it returns), the calendar, a trip home to Texas for the holidays, and four askers: an energy lead at an AI lab, a partner at a fund, a trader, a household.
+Each has the person who would ask it, and the comparison hoped for. Sources of the questions: this week's news as last night's page recorded it with addresses (PJM's capacity auction opened 9 December; the D.C. Circuit on the J.H. Campbell coal plant, 8 December; ERCOT's winter report to its board, 8 December; EIA's December outlook, 8 December; EIA's weekly pump prices, 7 December), a fresh read of the week's news by a subagent (added below), the calendar, a trip home to Texas for the holidays, and four askers: an energy lead at an AI lab, a partner at a fund, a trader, a household.
 
 ### Home for the holidays (a household, a Texan)
 

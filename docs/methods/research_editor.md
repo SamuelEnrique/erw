@@ -2,7 +2,7 @@
 
 Energy Research Warehouse (ERW), chain 850, session 16200, 10 December 2026.
 
-A figure can be right and still not be worth saying. This note writes down the judgment that decides which. It was derived from evidence, not from taste: four posts the owner wrote or approved and posted (17 to 27 November 2026), and the films he rejected (24 November, 30 November, and all seven findings of 10 December). The evidence is fourteen cases, so the standard is a working rule, to be corrected by the next posts. No view counts were read for this note: "worked" means the owner posted it and named it as the model; "failed" means he rejected it and said why.
+A figure can be right and still not be worth saying. This note writes down the judgment that decides which. It was derived from evidence, not from taste: four posts the owner wrote or approved and posted (17 to 27 November 2026), and the films he rejected (24 November, 30 November, and all seven findings of 10 December). The cases set out in this note are eleven (the four posts and the seven findings; the films rejected in November are background), so the standard is a working rule, to be corrected by the next posts. No view counts were read for this note: "worked" means the owner posted it and named it as the model; "failed" means he rejected it and said why.
 
 The seven findings of 10 December were each correct to the row (`docs/reviews/posts-2026-12-10.md`). His words on them: the film runs fast at the beginning and then sits idle for many seconds; people do not know what they are looking at; it is just not that interesting. The first fault is the film's and is handled in "The film" below and by `scripts/check_post_film.py`. The other two are the finding's, and are this note.
 
@@ -30,7 +30,7 @@ The list this note began from had six items. Four held as written. Two were wron
 | It goes against something the reader assumes | The queue post (people assume proposed plants get built) and the NVIDIA post (people assume energy is the bigger business) did. Thanksgiving had to teach the norm first ("on a normal Thursday the peak is around 6 to 7 pm") and then break it. Black Friday overturned nothing: it put a number on what the reader already felt at the pump | Wrong as written. Corrected to "a belief moved": overturned, or the norm stated and broken, or a feeling given its number |
 | Someone gains or loses by it | Queue (developers, anyone waiting for power), NVIDIA (investors), Black Friday (the reader's wallet). Thanksgiving: nobody gains or loses. What it had was the reader's own oven | Wrong as written. Corrected to "a person in it": the reader's own life counts, with no money at stake |
 | Its measure can be said in one breath | All four: three quarters withdrew; one day's gain against whole sectors; the peak moves from evening to late morning; USD 3.64, 58 cents over last year | Holds, with two additions from the evidence: one or two numbers only, and a unit the reader uses. The four used percent, dollars, clock time and dollars a gallon. Five of the seven of 10 December used MW, GW, GWh or TWh |
-| It belongs to this week or this season | Thanksgiving and Black Friday were posted on the day. NVIDIA was the day's news. The queue post had no date: it stood on the argument about AI's demand for power | Holds, widened: a standing argument is a reason. Narrowed: the reader must already know the news. "PJM opened an auction on 9 December" was the thread to three of the seven, and no reader outside the trade saw that news |
+| It belongs to this week or this season | Thanksgiving and Black Friday were posted on the day. NVIDIA was the day's news. The queue post had no date: it stood on the argument about AI's demand for power | Holds, widened: a standing argument is a reason. Narrowed: the reader must already know the news. "PJM opened an auction on 9 December" was the thread to two of the seven (nos. 1 and 4), and no reader outside the trade saw that news |
 
 One more thing the evidence shows, about the order of work. Each of the four began in the reader's world (a marriage, a company, a holiday, a sale) and went to the table for the number. The seven of 10 December began at tables with a fresh row and went looking for a headline. The hunt is now run in the first order: questions and comparisons written before a table is opened (`docs/reviews/research-standard-2026-12-10.md` holds the first such list).
 
@@ -69,17 +69,17 @@ careful:         <what would make it misleading>
 1. Three fresh readers, none of whom saw the work: a busy investor, an energy engineer, someone outside the field. A subagent that has seen the tables, the scripts or the other candidates' reasoning is not fresh.
 2. Each is given only the finding's sentence and the chart idea in one line. No source, no caveat, no argument for it.
 3. Each answers three things: would you stop scrolling (yes or no); what does it mean, in one sentence of your own; so what.
-4. One "no" kills it. One reader who cannot say what it means, or says something the finding does not say, kills it. The readers are not softened and are not asked twice.
+4. One "no" kills it. One reader who cannot say what it means, or says something the finding does not say, kills it. The readers are not softened and are not asked twice (a second draw is three new readers).
 5. At most five survive a hunt. None surviving is a result, and is reported as one.
 
 The engineer's part is to refuse what is misleading or already known in the trade; the outsider's is to refuse what cannot be understood; the investor's is to refuse what does not matter. A finding that only the engineer likes is a trade note, not a post.
 
 ### What the kill step is, and is not (measured on 10 December)
 
-The first run put 39 candidates and four unmarked controls before the three readers (`docs/reviews/research-standard-2026-12-10.md` has every answer). Two candidates passed all three. The controls say how to read that:
+The first run put 39 candidates and four unmarked controls before the three readers (`docs/reviews/research-standard-2026-12-10.md` has every answer). Two candidates passed all three, one of them with a doubt the outsider named. The controls say how to read that:
 
 - Two findings the owner had rejected were among the controls. Both were killed.
-- Two posts that had worked were among the controls, in their own words: the grid queue against the divorce rate, and the Thanksgiving peak. **Both were killed.** The investor and the engineer called each known or trivia; only the outsider stopped.
+- Two posts that had worked were among the controls, in their own words: the grid queue against the divorce rate, and the Thanksgiving peak. **Both were killed.** The investor and the engineer called each known already or not worth keeping; only the outsider stopped.
 
 So the step, as written, does not let a weak finding through, and it also stops findings that a real audience took up. A finding that passes is new to the trade and plain to a stranger at once, which is rarer than what a post needs. It is a strict filter for the few findings offered as "survived", not a forecast of what will be read, and a killed finding is not shown to be a bad post. Two things follow, both for the owner's ruling and neither applied here: whether a calendar finding the outsider would repeat at a table may go forward when both professionals call it trivia (the Thanksgiving post is the case for it), and whether a trade finding both professionals would repeat may go forward for a trade audience when the outsider cannot follow its unit.
 
@@ -87,11 +87,13 @@ The readers are subagents of the session, not people. Their "no" is cheap and th
 
 A rewording that wins one reader can lose another. In the second round the El Paso plant without its megawatts won the outsider and lost both professionals, who wanted the megawatts and the names.
 
+**A pass is one draw, and a title is another sentence.** Four late rounds on 10 December. In a fourth round the titles of the three films went to three new readers and each stopped one reader of three: the diesel title without its comparison lost the investor, who asked whether the figure was a record or normal. Then the two survivors went again, in their own words, to three more readers, among four posts nobody had stopped for. Seventeen answers of eighteen matched the first round (28 of 30 over every repeat of that evening, both changes among the outsiders): the step is steady on the same words. Diesel stopped all three again; West Texas lost the outsider, who could not say what it meant, on the words the first outsider had tripped on. So: a survivor goes to a second set of three before a post is built on it; a doubt a reader names in the first draw is a fault, not a footnote; and a title, or any shortened wording, is tested as its own sentence. West Texas was then tried in a wording with a price beside Houston and without "wholesale"; both professionals stopped and the outsider did not. Five tests of one finding gave the investor five times of five, the engineer three, the outsider once: some findings belong to the trade, and no wording moves them. And the comparison belongs in the first line: the diesel title with "A year ago: 73 cents." after it stopped all three of a further set, where the bare title had stopped one.
+
 ## The film
 
 The owner's rule (the house formula of 27 November): ten seconds; title and axes on screen from frame 0; the chart already moving; steady pacing across the film, never front-loaded with an idle tail; the payoff early enough for a fast scroller; then gentle motion or a short hold; then the source.
 
-The films of 10 December drew the whole chart in the first second and stood still for the nine that followed. `scripts/check_post_film.py` now reads a rendered film and fails it for that. It samples the film every half second and fails it when:
+The films of 10 December finished their motion within 2 to 4 seconds and then stood still for 3.5 to 5.5 seconds of the first 8 (measured by the check on all 42 renderings). `scripts/check_post_film.py` now reads a rendered film and fails it for that. It samples the film every half second and fails it when:
 
 - between 0 and 8 seconds, a stretch longer than 1.5 seconds passes with almost no change between samples;
 - the last hold, with the source on screen, is longer than 2 seconds;
@@ -113,9 +115,13 @@ Three things the check cannot see, which the twelve frames are for: whether the 
 
 For Reels (9:16) the app draws its caption and buttons over the bottom of the frame. `--safe-bottom` and `--safe-top` leave those bands out of the empty rule and print both figures. The first film did not need them: a second panel that shows the gap alone fills the height, and the whole frame passes.
 
-A film is not offered for review until the check passes and twelve of its frames, one a second, have been looked at and described as a stranger would see them.
+Two more forms were built on 10 December, each on one finding. **One bar a year** (`kind: "bars"`, `docs/research/motion/posts/2026-12-15/scripts/build_west_texas.py`): the two newest bars rise first and the large number names this year's figure from 1 second (`lead` in the spec), then the earlier years fill in from the left, a bar every 0.45 seconds with its figure above it; the square passes the check. Its first cut raised the bars in order of years and reached the point at 7 seconds, against the paragraph above; the frames at 0, 0.5, 1, 2 and 3 seconds showed it. In the 9:16 frame twelve bars leave 27% of the frame empty and the film fails; making the bars taller passed the measure and pushed a bar under the large number, which the frames showed and the check did not. That shape is not offered. **A map of tiles** (`kind: "tiles"`, `docs/research/motion/posts/2026-12-28/scripts/build_state_prices.py`): one equal tile a state, roughly where it lies, filled from the lowest value to the highest at one pace while the large figure names the state being filled; both shapes pass. Every tile is on screen with its letters from frame 0. A map of outlines was not built: small states cannot hold a figure, and no outline file is in the repository.
+
+**Every figure in words is a row's own value.** A number beside a date is the value of that date, and a number beside a year is that year's; it is never a value on the way from one row to the next, however smooth that looks. The line or the bar is what moves. The first renders of 10 December broke this (a figure between two weeks beside one week's date) and a reader caught it against the data file.
+
+A film is not offered for review until the check passes and twelve of its frames, evenly spaced (one every 0.9 seconds), have been looked at and described as a stranger would see them.
 
 ## What this note does not claim
 
-- That a finding which passes will be read. It claims only that the fourteen cases on record are sorted correctly by it: the four that worked pass all six, and each rejected finding fails at least two.
+- That a finding which passes will be read. It claims only that the eleven cases set out above are sorted correctly by it: the four that worked pass all six, and each rejected finding fails at least two.
 - That the six are complete. A rejected post that passes all six is the evidence that corrects this note, and is added to the tables above with what it failed.
