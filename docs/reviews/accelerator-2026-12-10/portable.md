@@ -7,7 +7,7 @@ Energy Research Warehouse (ERW). Kept current through the night; newest state fi
 - **Part A is done:** the count, the one screen, and the two new sections of `docs/positioning.md`.
 - **Part B (the Friday walk): walked for everything that exists,** eleven fault rows written for windows 1 and 2, and [`friday.md`](friday.md) written. Still to see in a browser: window 1's CO2 row (the laptop is short of memory for a second build just now), and the two pages not pushed yet (Decisions, Research's typed question).
 - **Part C (a reader's own file): the code and its 43 tests are on the branch `wip/c830-own-file`.** The whole suite is still to run before the row for window 1.
-- **Part D** after those.
+- **Part D, first step, done (09:26 UTC):** the same count beside Electricity Maps and EIA's Hourly Electric Grid Monitor, in `difference.md`, section 7. **35 of the ERW's 601 public tables are EIA-930 itself, 42.9 percent of its rows,** and 26 more are computed from it: for demand, generation and interchange in the Lower 48 the federal monitor already gives everything the ERW holds, sooner. Electricity Maps is ahead on world coverage, forecasts and a published carbon method. What the ERW adds beside both is prices, queues and rules joined to those hours. 424 of the 601 tables were found beside none of the four projects read.
 - The laptop began on battery at 17 percent; it has been on AC since about 08:38 UTC.
 
 ## The three counts, and the file that recounts them
