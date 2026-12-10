@@ -2,11 +2,11 @@
 // Chain 800, session 14100 (Samuel's part F): the after-tax model of the scenario in view, to an operator's and a
 // lender's depth, in the internal view only (page.tsx draws it when `internal` is true). Every figure is computed in
 // the browser by lib/battery/aftertax.ts from the scenario's own assumptions and revenue; nothing is sent, and the
-// choices here stay on the reader's device (they are not in the address). The method and its sources:
+// choices here stay on the reader's device (chain 840, row BW10: but for the three that start empty, kept in the address). The method and its sources:
 // docs/methods/battery_after_tax.md. A parameter no source fixes for every project (the state rate, the price a buyer
 // pays for a credit, a lender's coverage target, the year construction began) starts empty, and the panel computes
 // nothing until it is given.
-import { useMemo, useState, type ReactNode } from "react";
+import { useEffect, useMemo, useState, type ReactNode } from "react";
 import { useScenarios } from "@/components/decisions/ScenarioBlock";
 import { PCT_DEFAULT, irrWhy, irrWords, resultOf, type Assumptions } from "@/lib/battery/finance";
 import { ADDERS, BONUS_FULL, FEDERAL_RATE, RECOVERY, afterTax, check, creditRate, grid, type Recovery, type TaxInputs } from "@/lib/battery/aftertax";
@@ -26,6 +26,9 @@ const within = (s: string, lo: number, hi: number): Bounded => {
   if (v > hi) return { v: hi, cut: `taken as ${hi}, the most` };
   return { v, cut: null };
 };
+// chain 840 (BW10): the address names of the three inputs that start empty; no scenario parameter (lib/battery/finance.ts
+// isScenarioParam: v, or a or b and one letter) uses them, so the scenarios' own rewrite of the address keeps them
+export const ADDRESS = { cy: "tcy", pp: "tpp", sr: "tsr" } as const;
 const FIRST_48E = 2022;   // IRC 48E was enacted by Pub. L. 117-169 in 2022; an earlier year of construction is not taken
 
 function Field({ label, children, note, cut }: { label: string; children: ReactNode; note?: string; cut?: string | null }) {
@@ -65,6 +68,29 @@ export function AfterTax({ mw }: { mw: number }) {
   const [sculpt, setSculpt] = useState(true);
   const [merchantCounted, setMerchant] = useState("0");
   const [maxDebt, setMaxDebt] = useState("");
+
+  // chain 840 (part C, chain 845's row BW10): the three inputs that start empty (the year construction began, the price
+  // per dollar of credit, the state rate) are kept in the address as the scenarios are (tcy, tpp, tsr), so a reload or a
+  // link sent gives the same panel; read once after the page is drawn, and written in place, every other parameter kept
+  const [fromAddress, setFromAddress] = useState(false);
+  useEffect(() => {
+    const q = new URLSearchParams(window.location.search);
+    const cy = q.get(ADDRESS.cy), pp = q.get(ADDRESS.pp), sr = q.get(ADDRESS.sr);
+    if (cy !== null) setCY(cy);
+    if (pp !== null) setPrice(pp);
+    if (sr !== null) setState(sr);
+    setFromAddress(true);
+  }, []);
+  useEffect(() => {
+    if (!fromAddress) return;
+    const cur = new URLSearchParams(window.location.search);
+    const next = new URLSearchParams(cur);
+    for (const [k, v] of [[ADDRESS.cy, constructionYear], [ADDRESS.pp, transferPrice], [ADDRESS.sr, statePct]] as const) {
+      if (v.trim() === "") next.delete(k); else next.set(k, v.trim());
+    }
+    const qs = next.toString();
+    if (qs !== cur.toString()) window.history.replaceState(window.history.state, "", `${window.location.pathname}${qs ? `?${qs}` : ""}${window.location.hash}`);
+  }, [fromAddress, constructionYear, transferPrice, statePct]);
 
   const yearTyped = opt(constructionYear);
   const yearCut = yearTyped !== null && (yearTyped < FIRST_48E || yearTyped > 2100 || !Number.isInteger(yearTyped))

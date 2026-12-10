@@ -406,6 +406,12 @@ def append():
         rows = pd.concat(parts, ignore_index=True)
         with open(path, encoding="utf-8") as f:
             hdr = [ln[1:].strip() for ln in f if ln.startswith("#")]
+        # chain 840 (the laptop's row FW31): the header says when the daily append last merged the live tables' rows in,
+        # so the register's last_run (build_coverage.py) is not left at the backfill's retrieval while rows run past it
+        hdr = [h for h in hdr if not h.startswith(APPENDED)] + [
+            f"{APPENDED} {run_id} (UTC) by warehouse/connectors/hub_history.py append, the newest run of the daily append: the "
+            f"live tables' rows of the target hubs merged in ({', '.join(sorted(set(LIVE.values())))}), only rows the history "
+            "lacked added, each row's source, source_url and retrieved_at its own"]
         before = len(ip.read_series(path))
         ip.write_csv(rows[ip.SERIES_COLS], NAME, hdr, log)
         after = len(ip.read_series(path))
@@ -432,6 +438,7 @@ ERCOT_HISTORY = "ercot_all_hub_prices_history"
 ERCOT_LIVE = {"ercot_dam": ("iso_dam_hub_prices", "ercot_dam_hub_prices"), "ercot_rtm": ("iso_rtm_hub_prices", "ercot_rtm_hub_prices")}
 ERCOT_TZ = "America/Chicago"   # a member is an operating year, ERCOT's local year
 APPEND_MARK = "Session 271: appended from the live window"
+APPENDED = "Appended:"   # chain 840 (row FW31): the ISO history's line for its daily append
 NODE_TABLE = "ercot_rtm_node_prices"   # session 204: this machine's daily pull of NP6-905-CD, every settlement point
 NODE_MARK = "Session 7015: whole days filled from ercot_rtm_node_prices"
 

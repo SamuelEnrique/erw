@@ -85,6 +85,8 @@ READS_THE_DISK = {
     "app/play/ev/page.tsx": 'path.join(process.cwd(), "data", "ev_prices.json")',
     # chain 825 (the laptop's row FV12): the internal Research page's stored answers, one fixed file no visitor's words reach
     "app/internal/research/page.tsx": 'path.join(process.cwd(), "data", "research", "answers.json")',
+    # chain 840 (part B): the sixty test questions' record, one fixed file no visitor's words reach
+    "app/internal/research/Sixty.tsx": 'path.join(process.cwd(), "data", "research", "sixty_c840.json")',
     "app/severance/finder/download/route.ts": "const f = `${outDir()}/${FLAGS}`;",
     "app/severance/lease/real/page.tsx": r"if (!fs.existsSync(idx) || !/^[OG]-[0-9A-Z]{2}-\d{1,6}$/.test(lease)) return null;",
     "lib/chat/pagefiles.ts": 'path.join(process.cwd(), "data", "resources", "manifest.json")',   # the Ask engine's (window P3's file): its names come from the manifest and the tools' indexes

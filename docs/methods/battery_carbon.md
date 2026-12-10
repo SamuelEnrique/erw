@@ -80,11 +80,11 @@ The ERW's nearest case, CAISO at SP15, 4 hours, perfect foresight, December 2025
 1. Not the losses (the laptop's row FW28 corrected this line, which said they weighed more in the study). The two batteries move nearly the same energy with the same losses: the study's charges 125,373 MWh and discharges 107,228 (its page 17), 0.855 out for one in and 1.14 full charges a day; the ERW's, 1,383.0 MWh per MW charged and 1,183.2 discharged over the 340 days kept, 0.856 out for one in and 1.02 full charges a day (1.19 at the two-cycle step, where it still avoids 32.1 t per MW).
 2. The sign is in the rates. With 0.856 out for one in, a battery avoids carbon at the average rate only if the rate in its discharge hours is more than 1.169 times the rate in its charge hours. In the ERW's case the ratio is 1.45 (148.4 kg per MWh at discharge, 102.4 at charge: EIA's consumed intensity of the CISO balancing authority, imports included, December 2025 to November 2026). The study's net at its average rate is an addition of carbon, so its ratio is under its own break-even of 1.169; it does not print its average rates for this run. Its rate is its own CAISO series for 2024. Whether the gap is the year or the series is not known: the live set holds CISO's intensity from October 2025 only, so 2024 cannot be computed on EIA's series here.
 
-Marginal rates, which WattTime's headline uses, are the measure a decision should rest on. The ERW does not hold them.
+Marginal rates, which WattTime's headline uses, are the measure a decision should rest on. The ERW did not hold them when this section was written; since chain 840 it holds EPA AVERT's (section 7).
 
 ## 5. What the figure is not
 
-- Not a marginal or consequential estimate (section 1). The study above shows that the choice of rate can change the sign.
+- Not a marginal or consequential estimate (section 1). The study above shows that the choice of rate can change the sign; section 7 gives the marginal figure beside it.
 - Not the battery's node: the intensity is the whole balancing authority's, as the dollars are the hub's.
 - Not savings, and not a forecast. It is what this dispatch, against this grid's average hours, moved over twelve past months.
 
@@ -108,3 +108,53 @@ Built 10 December 2026 for November 2025 to October 2026:
 | CAISO wind | 2,422.4 | 291.6 | 125.4 | 138.4 |
 
 Check it. The output-weighted rate times the MWh counted (the days left out removed) over 1,000 is the tons: ERCOT solar 246.1118 times 2,521.6303 over 1,000 is 620.60 t per MW. Each fleet's rate lies below its grid's plain mean over the same months (the mean of every hour's intensity, 8,664 hours for ERCOT and 8,448 for CAISO), as hours with wind or sun carry less gas and coal in the mix.
+
+## 7. The marginal rate (chain 840, sessions 15801 and 15802)
+
+Sections 1 to 6 use the grid's average rate in each hour. Since 10 December 2026 each figure has a second one beside it at the marginal rate, in the internal view only. The average rows are unchanged; which row leads is Samuel's ruling.
+
+**Which figure a decision should rest on, and why the two can differ in sign.** A decision to build a battery, place a load or build a plant asks what changes on the grid because of it. That is the marginal figure: the CO2 of the generators that run more or less because the battery charges, discharges or the load draws. The average figure answers another question: what share of the grid's emissions the energy moved or used carries. A battery's figure is the difference of two nearly equal sums, the CO2 of what it discharges less the CO2 of what it charges, so its sign rests on how far the rate in its discharge hours exceeds the rate in its charge hours. With 0.856 MWh out for each MWh in (the default case: 1,307.79 over 1,528.62 MWh per MW), a battery avoids CO2 only if that ratio is above 1.169. The grid's average rate swings widely between hours (sun at midday, gas in the evening), so the ratio is high: 1.30 in ERCOT's default case (339.82 against 261.28 kg/MWh). The marginal rate barely swings, because a gas unit answers a change in load in nearly every hour: 1.025 (565.87 against 551.91). The losses then decide the sign.
+
+**The rate.** `epa_avert_marginal_co2_hourly` ([method](avert_marginal.md)): EPA AVERT's displacement on its 2023 regional data files, `avert:texas` for ERCOT and `avert:california` for CAISO, checked against EPA's published rate to within 0.2 percent. The pages use the mean of 2023's hours with the same month and local standard hour (288 rates a region, each the mean of 28 to 31 hours), given to every hour of the pages' months with that month and hour. This is coarser than the dispatch, and each page's hover says so. **The same days**: an hour with no average rate gets no marginal rate, so both figures run over the same days, and their difference is the rate's alone.
+
+**Code and files.** `warehouse/derived/battery_carbon_marginal.py` runs `battery_carbon.py`'s own `build_case` with the marginal reader (it changes no line of that file) and writes `site/data/battery_carbon_marginal.json` and `site/public/battery/erw_2026_battery_carbon_marginal.csv`, the default case's hours with both rates; `erw_2026_battery_carbon_marginal_replication.py` and `.do` print both figures from it. It runs on the data machine each day after the average row (`dm_battery_carbon_marginal`). `warehouse/derived/generator_carbon_marginal.py` does the same for the generator tab (`site/data/seller/carbon_marginal.json`), and the worked records are built again with the marginal reader (`site/data/decisions/worked_marginal.json`; `decision_records.py`'s check against the tab's file passes at this rate too: -52.5781 t per MW over 360 days at the hub average).
+
+**One day by hand** (`runs/c840/handday.py`, the rate recomputed from the table with the csv module): ERCOT, 20 August 2026, the default case, the hours of the table in section 4 above. Every hour's rate matches the file's to four decimals (for example 01:00 UTC: August, 19:00 standard time, 603.0496 kg/MWh). Charged 4.3133 MWh at 2,614.90 kg, discharged 3.7094 MWh at 2,171.80 kg, nothing left at the day's end: -443.10 kg per MW, 44,310 kg added for 100 MW, where the average rate gives 48.318 kg per MW avoided.
+
+**The default case and the battery's other cases**, per MW over the same days (positive: avoided; negative: added):
+
+| Case | Average rate | Marginal rate |
+|---|---:|---:|
+| ERCOT, 4 hours, foresight (the default), 359 of 364 days | 47.2056 t | -99.4235 t |
+| ERCOT, 2 hours, foresight | 21.5344 t | -52.5781 t |
+| ERCOT, 8 hours, foresight | 48.3897 t | -175.9816 t |
+| CAISO, 4 hours, foresight | 34.3723 t (340 days) | -60.6700 t (339 days) |
+
+The CAISO rows were built at different hours of 10 December from the intensity series of their day and differ by one day; the daily step builds both together.
+
+**Against the published studies.**
+
+- Hittinger and Azevedo, "Bulk energy storage increases United States electricity system emissions", *Environmental Science & Technology* 49(5), 2015, as reported by Rochester Institute of Technology on 6 March 2015 (https://www.rit.edu/news/researchers-release-findings-energy-storage, read 10 December 2026; the paper itself was not read): at marginal rates estimated from EPA's hourly emissions data, at 20 US locations over two years, storage added on average 260 kg CO2 per MWh it delivered, at about 75 percent efficiency and with coal often charging at night. The ERW's default case at AVERT's rate adds 76.0 kg per MWh delivered (99.4235 t over 1,307.79 MWh per MW); CAISO's 4-hour case 51.5 kg. The same sign, at under a third of the size: a round trip of 86 percent, not 75, and gas, not coal, at the margin in most hours of 2023.
+- WattTime, November 2025 (section 4): its CAISO battery avoids 7,981 t at its marginal rates, 74.4 kg per MWh delivered. The opposite sign to the ERW's CAISO figure at AVERT's rate. WattTime's marginal rates see the hours in which curtailed solar or wind is on the margin, with rates near zero; AVERT models fossil units only and gives those hours a gas unit's rate. A battery that charges in curtailment hours therefore looks clean on WattTime's series and not on AVERT's. California curtailed at least 50 MWh in 3,180 hours of January to November 2026. The ERW's marginal figure for CAISO is thus the figure of a series that cannot see curtailment, and is said to be so on the page.
+
+**The generator tab at the marginal rate**, per MW, November 2025 to October 2026, the same MWh and days as section 6, with EPA's own published 2023 rate for the resource's shape beside it:
+
+| Grid, fuel | Average rate | Marginal rate (hour of day and month) | EPA's published rate, the same MWh |
+|---|---:|---:|---:|
+| ERCOT solar | 620.6 t (246.1 kg/MWh) | 1,430.7 t (567.4 kg/MWh) | 1,424.2 t (564.8, utility PV) |
+| ERCOT wind | 867.3 t (290.5) | 1,659.0 t (555.7) | 1,657.6 t (555.2, onshore wind) |
+| CAISO solar | 164.5 t (84.0) | 836.7 t (427.0) | 843.8 t (430.6, utility PV) |
+| CAISO wind | 291.6 t (125.4) | 1,000.8 t (430.3) | 998.4 t (429.3, onshore wind) |
+
+The average row is the CO2 the grid's average MWh carried in the plant's hours; the marginal row is the CO2 its output displaces, which section 6 said the warehouse could not give. The two marginal columns differ only in how 2023's hours are weighed (the model's output against AVERT's own profiles): within 0.8 percent.
+
+**The worked records at the marginal rate** (`/internal/decisions`), over the same hours as their average figures:
+
+| Record | Average rate | Marginal rate |
+|---|---|---|
+| 1. 100 MW, 2-hour battery: HB_WEST, HB_HOUSTON | 2,473 t and 791 t avoided | 5,392 t and 4,995 t added |
+| 2. 300 MW flat load: ERCOT, CAISO | 759,364 t and 344,358 t; B less A -415,005 t | 1,398,897 t and 1,074,772 t; B less A -324,124 t |
+| 3. 50 MW in curtailment hours against flat, CAISO | 11,732 t against 19,790 t; B less A +8,058 t | 65,865 t against 65,991 t; B less A +126 t |
+| 4. 300 MW: ERCOT grid against an on-site aeroderivative | 790,891 t against 1,299,186 t; B less A +508,296 t | 1,448,710 t against 1,299,186 t; B less A -149,524 t |
+
+Signs that turn: record 1 (both hubs) and record 4. Record 3 keeps its sign and loses 98 percent of its size, for the reason given under WattTime above: AVERT cannot see that curtailment hours are clean at the margin. Record 4 turns because the grid's marginal rate in Texas (557.4 kg/MWh over the hours counted) is above the aeroderivative's 499.8 (9,447 Btu/kWh at 52.91 kg/MMBtu), while the grid's average rate (304.3) is below it. All four are modeled under each record's stated assumptions; none is a saving.

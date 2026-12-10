@@ -71,6 +71,7 @@ def card(rows, meta, n):
            f"the same week of the five years before ({fmt(n['vs_five_year_bcf'], 0)} Bcf). The average is the plain mean of those five weeks "
            "as the table holds them; EIA computes its own, which can differ slightly.")
     ch = sorted([r for r in rows if r["role"] in ("chart", "latest")], key=lambda r: r["week"])
+    ch = ch[::-1][::8][::-1]     # chain 840 (row BW1): every eighth week back from the latest, so the axis labels do not touch
     chart = {"kind": "bars_free", "x": [r["week"] for r in ch], "x_label": "Report week",
              "series": [{"name": "Working gas in Lower 48 storage, Bcf", "type": "line", "unit": "Bcf", "values": [r["working_gas_bcf"] for r in ch]}],
              "y_left_label": "billion cubic feet", "decimals": 0}

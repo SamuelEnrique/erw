@@ -842,14 +842,30 @@ def declared_license(header):
     return None
 
 
+# chain 840 (the laptop's row FW31): the lines by which the hub histories' daily append says it added rows after the
+# table's own retrieval (warehouse/connectors/hub_history.py: "Appended:" in iso_hub_prices_history, and the ERCOT members'
+# "newest appended run" and "newest run" lines, carried into the consolidated ercot_all_hub_prices_history)
+EXTENDED = (re.compile(r"Appended: (\d{8}T\d{6}Z) \(UTC\) by warehouse/connectors/hub_history\.py"),
+            re.compile(r"newest (?:appended )?run (\d{8}T\d{6}Z) \(UTC\) by warehouse/connectors/hub_history\.py"))
+
+
 def last_run(header):
-    """Run id of the run that last wrote the file, from its 'Retrieved:' line, as ISO UTC."""
+    """Run id of the run that last wrote the file, from its 'Retrieved:' line, as ISO UTC; or, since chain 840 (row FW31),
+    the later run of the daily append where the header says one added rows after that retrieval."""
+    run = None
     for h in header:
         m = re.search(r"Retrieved: (\d{8}T\d{6}Z)", h)
         if m:
-            t = pd.to_datetime(m.group(1), format="%Y%m%dT%H%M%SZ", utc=True)
-            return t.strftime("%Y-%m-%dT%H:%M:%SZ")
-    return ""
+            run = m.group(1)
+            break
+    if run is None:
+        return ""
+    for h in header:
+        for rx in EXTENDED:
+            for m in rx.finditer(h):
+                run = max(run, m.group(1))
+    t = pd.to_datetime(run, format="%Y%m%dT%H%M%SZ", utc=True)
+    return t.strftime("%Y-%m-%dT%H:%M:%SZ")
 
 
 def events_row(path, header, df, licenses, status):
