@@ -1307,14 +1307,18 @@ STATUS_SEARCH = (
 SCHEMA_STATUS = tb.obj({"companies": {"type": "array", "items": tb.obj({
     "name": tb.S_STR, "status": {"type": "string", "enum": ["Public", "Private", "Subsidiary", "State-owned", "no page found"]},
     "owner": tb.S_STR, "ticker": tb.S_STR, "sources": {"type": "array", "items": tb.S_STR}})}})
+_OWNED = (r"privately[- ](?:held|owned)|\bprivate(?:ly)? (?:company|developer|owner|operator|firm)|portfolio company|[- ]backed\b|\bbacked by\b|"
+          r"\bowned by\b|-owned\b|private equity|\bfunds? managed by\b|\bsubsidiar(?:y|ies)\b|\b(?:unit|arm|division|affiliate|part) of\b|wholly[- ]owned|"
+          r"\bparent company\b")
 _STATUS_WORDS = {
-    "Private": re.compile(r"privately[- ](?:held|owned)|\bprivate(?:ly)? (?:company|developer|owner|operator|firm)|portfolio company|[- ]backed\b|\bbacked by\b|"
-                          r"\bowned by\b|-owned\b|private equity|\bfunds? managed by\b|\binvestment from\b|\bacquired by\b", re.I),
-    "Subsidiary": re.compile(r"\bsubsidiar(?:y|ies)\b|\b(?:unit|arm|division|affiliate|part) of\b|\bowned by\b|-owned\b|wholly[- ]owned|\bparent (?:company)?\b", re.I),
+    "Private": re.compile(_OWNED, re.I),
+    "Subsidiary": re.compile(_OWNED, re.I),
     "State-owned": re.compile(r"state[- ]owned|\bowned by the (?:state|government|province|kingdom|republic)\b|government[- ]owned|sovereign", re.I),
 }
-
-
+# a passage that says another party bought or owns the company says so with the company after the verb
+_BOUGHT = r"\b(?:buys|bought|acquires|acquired|snaps up|acquisition of|completes? (?:its )?(?:purchase|acquisition) of|also owns|owns|sells)\b[^.;]{{0,90}}\b{head}\b"
+_LISTED = (r"\((?:NYSE|Nasdaq|NASDAQ|NYSE American)\s*:\s*([A-Z]{1,5})\)|\b(?:NYSE|Nasdaq|NASDAQ)\s*:\s*([A-Z]{1,5})\b|"
+           r"listed on the (?:New York Stock Exchange|Nasdaq[\w ]*)[^.]{0,60}?(?:symbol|ticker)[^A-Za-z]{0,6}([A-Z]{1,5})\b")
 STATUS_USD = 0.15      # what the status pass may cost: one short search on the small model and one small call
 
 
@@ -1324,67 +1328,92 @@ def no_status_names(m2):
             if clean(p.get("status") or "") in ("", "Not stated") or clean(p.get("status") or "") not in STATUSES]
 
 
-def status_read(name, x, sources):
-    """What the status pass found for one company, kept only where a passage it cites says it: the passage names the
-    company and holds the words of the status (privately held, backed by, a subsidiary of, owned by), or the company's
-    ticker beside an exchange. Returns {"status", "owner", "ticker", "sources"} or None. Public is never taken from
-    here: the ticker goes to the SEC list's check, which decides."""
-    head = next((w for w in re.findall(r"[A-Za-z][\w&-]+", name) if len(w) >= 4 and w.lower() not in _GENERAL_WORDS), "")
-    status = x.get("status")
+def _head(name):
+    return next((w for w in re.findall(r"[A-Za-z][\w&-]+", name) if len(w) >= 4 and w.lower() not in _GENERAL_WORDS), "")
+
+
+def status_read(name, x, sources, pool=()):
+    """What the status pass found for one company, kept only where a passage says it: a passage of the pages the answer
+    cites, else of the pass's other pages (pool, their ids), names the company and holds the words of the status
+    (privately held, backed by, a subsidiary of, owned by; another party that bought or owns it, the company after the
+    verb), or the company's ticker beside an exchange. Returns {"status", "owner", "ticker", "sources"} or None. Public
+    is never taken from here: the ticker goes to the SEC list's check, which decides."""
+    head, status = _head(name), x.get("status")
     if not head or status not in ("Public", "Private", "Subsidiary", "State-owned"):
         return None
     by_id = {s["id"]: s for s in sources.values()}
-    for i in x.get("sources") or []:
+    bought = re.compile(_BOUGHT.format(head=re.escape(head)), re.I)
+    for i in list(dict.fromkeys(list(x.get("sources") or []) + list(pool))):
         s = by_id.get(i)
         for passage in ([s.get("title") or ""] + list(s.get("cited") or [])) if s else []:
             if not re.search(rf"\b{re.escape(head)}\b", passage, re.I):
                 continue
             if status == "Public":
-                m = re.search(r"\((?:NYSE|Nasdaq|NASDAQ|NYSE American)\s*:\s*([A-Z]{1,5})\)", passage)
-                if m and clean(x.get("ticker") or "").upper().endswith(m.group(1)):
-                    return {"status": "", "owner": "", "ticker": m.group(1), "sources": [i]}
+                m = re.search(_LISTED, passage)
+                tick = next((g for g in m.groups() if g), "") if m else ""
+                if tick and clean(x.get("ticker") or "").upper().endswith(tick):
+                    return {"status": "", "owner": "", "ticker": tick, "sources": [i]}
                 continue
-            if _STATUS_WORDS[status].search(passage):
+            if _STATUS_WORDS[status].search(passage) or (status != "State-owned" and bought.search(passage)):
                 owner = clean(x.get("owner") or "")
-                owner = owner if owner and re.search(rf"\b{re.escape(owner.split()[0])}\b", passage) and len(owner.split()) <= 6 else ""
+                owner = owner if owner and _head(owner) and re.search(rf"\b{re.escape(_head(owner))}\b", passage) and len(owner.split()) <= 6 else ""
                 return {"status": status, "owner": owner, "ticker": "", "sources": [i]}
     return None
 
 
-def status_pass(r, names, sysm, log, today=None):
+def status_pass(r, names, sysm, log, today=None, search=True):
     """One short search for what each named company is, and one small call that reads the answers; status_read keeps
-    what a cited passage says. Returns {name: {...}}; the new pages are sources of the run."""
+    what a passage says. search False: no search, the run's own pages that name the companies are read (a pass paid for
+    once is read again for nothing). Returns {name: {...}}; the new pages are sources of the run."""
     names = list(dict.fromkeys(n for n in names if n))[:8]
     if not names:
         return {}
     today = today or dt.date.today()
-    before = set(r.sources)
-    notes = r.research("research: what the companies without a status are", sysm,
-                       STATUS_SEARCH.format(today=day_words(today.isoformat()), names="\n".join(f"- {n}" for n in names)), min(8, len(names) + 2),
-                       erw_tools=False, model=SMALL)
-    new = [s for u, s in r.sources.items() if u not in before]
-    if not new or not notes.strip():
-        log(f"    companies without a status: {len(names)} asked; the search cited no page")
+    notes = ""
+    if search:
+        notes = r.research("research: what the companies without a status are", sysm,
+                           STATUS_SEARCH.format(today=day_words(today.isoformat()), names="\n".join(f"- {n}" for n in names)), min(8, len(names) + 2),
+                           erw_tools=False, model=SMALL)
+    heads = [h for h in (_head(n) for n in names) if h]
+    naming = re.compile(r"\b(?:" + "|".join(re.escape(h) for h in heads) + r")\b", re.I) if heads else None
+    pool = [s for s in r.sources.values() if naming and any(naming.search(c or "") for c in [s.get("title") or ""] + list(s.get("cited") or []))]
+    if not pool:
+        log(f"    companies without a status: {len(names)} asked; no page of the run names one of them")
         return {}
-    pages = "\n".join(f"{s['id']} | {clean(s.get('title') or '')[:120]} | " + " / ".join(clean(c)[:400] for c in (s.get("cited") or [])[:3]) for s in new)
-    got = ev.ask_json(r, "companies without a status: the answers read",
-                      "You read research notes and the passages they cite. For each company named, give the status the cited passages state: Public "
-                      "(with its ticker), Private, Subsidiary (owner: the company that owns it), State-owned, or \"no page found\" when no passage "
-                      "says it. owner is the owner or backer the passage names, else empty. sources: the ids of the passages that say it. Use "
-                      "nothing you know beyond the notes and passages.",
-                      f"Companies: {'; '.join(names)}\n\nNotes:\n{notes[:9000]}\n\nPassages (id | title | cited text):\n{pages[:14000]}",
-                      SCHEMA_STATUS, model=SMALL, max_tokens=2000)
+
+    def lines(s):
+        told = [clean(c)[:400] for c in (s.get("cited") or []) if naming.search(c or "")][:3]
+        return f"{s['id']} | {clean(s.get('title') or '')[:140]} | " + " / ".join(told)
+    pages = "\n".join(lines(s) for s in pool)
+    try:
+        got = _status_answers(r, names, notes, pages)
+    except Exception as exc:      # the rows stay as they were: a report is never lost for this pass
+        log(f"    companies without a status: the answers could not be read ({type(exc).__name__}); nothing is taken")
+        return {}
     found = {}
     for x in got.get("companies") or []:
         name = next((n for n in names if tb.corp_keys(n) & tb.corp_keys(clean(x.get("name") or ""))), None)
-        hit = status_read(name, x, r.sources) if name else None
+        hit = status_read(name, x, r.sources, [s["id"] for s in pool]) if name else None
         if hit:
             found[name] = hit
-            log(f"    company {name}: a page of the status search says what it is: {hit['status'] or 'listed, ' + hit['ticker']}"
+            log(f"    company {name}: a page says what it is: {hit['status'] or 'listed, ' + hit['ticker']}"
                 f"{' (' + hit['owner'] + ')' if hit['owner'] else ''} [{', '.join(hit['sources'])}]")
         elif name:
-            log(f"    company {name}: the status search gave {x.get('status')!r}; no cited passage says it; nothing is taken")
+            log(f"    company {name}: the status pass gave {x.get('status')!r}; no passage says it; nothing is taken")
     return found
+
+
+def _status_answers(r, names, notes, pages):
+    return ev.ask_json(r, "companies without a status: the answers read",
+                      "You read the titles and passages of pages that name companies. For each company asked about, give the status those "
+                      "titles and passages state: Public (listed on an exchange, with its ticker), Private (privately held; also when the "
+                      "page says an investor, a fund or an asset manager bought, owns or backs it: owner is that party), Subsidiary (an "
+                      "operating company owns it: owner is that company), State-owned, or \"no page found\" when no title or passage says "
+                      "it. A title counts as the page's own words. sources: the ids of the pages that say it. Use nothing you know beyond "
+                      "the titles and passages.",
+                      f"Companies: {'; '.join(names)}\n\n" + (f"Notes of the search:\n{notes[:6000]}\n\n" if notes else "")
+                      + f"Pages (id | title | passages that name a company):\n{pages[:30000]}",
+                      SCHEMA_STATUS, model=SMALL, max_tokens=2000)
 
 
 def pooled_research(r, paths, log, max_chars=76000):
@@ -4225,6 +4254,7 @@ def main(argv=None):
                     help="session 14500: assemble a saved run's report again by this checkout's checks (no model call); with --store it is kept as a new run")
     ap.add_argument("--status-pass", metavar="STATE.json",
                     help="chain 845: look up once what the companies a saved run left without a status are; the answer is kept in a copy of the state")
+    ap.add_argument("--status-reread", action="store_true", help="chain 845: with --status-pass, no search: the saved run's own pages are read again")
     ap.add_argument("--repull", action="store_true", help="chain 825: with --assemble-from, read each drawn warehouse series again from its table (or THESIS_TABLE_OVER)")
     ap.add_argument("--series-cap", type=int, help=f"session 169: the ceiling of series requests (default {sr.MAX_REQUESTS_RUN}, one run's)")
     args = ap.parse_args(argv)
@@ -4244,7 +4274,7 @@ def main(argv=None):
             r.sources = st["sources"]
             sysm = (f"You research companies for an investor's market report, for the Energy Research Warehouse (ERW). Niche: {st['niche']}. "
                     "Cite every statement to the page that makes it. " + GOOD_SOURCES)
-            found = status_pass(r, no_status_names(st["m2"]), sysm, log)
+            found = status_pass(r, no_status_names(st["m2"]), sysm, log, search=not args.status_reread)
             path = args.status_pass[:-5] + "_status.json"
             json.dump(dict(st, sources=r.sources, status_pass=dict(st.get("status_pass") or {}, **found)), open(path, "w", encoding="utf-8"), default=str)
             line = (f"thesis status pass on run {st['run_id']}: {len(found)} of {len(no_status_names(st['m2']))} companies without a status read on a page; "

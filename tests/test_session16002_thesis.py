@@ -275,6 +275,19 @@ class WhatACompanyWithoutAStatusIs(unittest.TestCase):
         # an owner the passage does not name is not written
         self.assertEqual(read("Jupiter Power", {"status": "Private", "owner": "Macquarie", "sources": ["S7"]}, self.SOURCES)["owner"], "")
 
+    def test_a_page_of_the_pass_the_answer_did_not_cite_may_say_it(self):
+        src = {"a": {"id": "S20", "url": "a", "title": "BlackRock buys US battery storage developer Jupiter Power", "cited": []},
+               "b": {"id": "S21", "url": "b", "title": "10-K", "cited": ["NextEra Energy also owns a competitive clean energy business, NextEra Energy Resources, LLC."]},
+               "c": {"id": "S22", "url": "c", "title": "Prospectus", "cited": ["Vistra's common stock is listed on the New York Stock Exchange under the ticker symbol \"VST\"."]},
+               "d": {"id": "S23", "url": "d", "title": "Arevon acquires a 200 MW project from a developer", "cited": []}}
+        pool = ["S20", "S21", "S22", "S23"]
+        self.assertEqual(R.status_read("Jupiter Power", {"status": "Private", "owner": "BlackRock", "sources": []}, src, pool),
+                         {"status": "Private", "owner": "BlackRock", "ticker": "", "sources": ["S20"]})
+        self.assertEqual(R.status_read("NextEra Energy Resources", {"status": "Subsidiary", "owner": "NextEra Energy", "sources": []}, src, pool)["sources"], ["S21"])
+        self.assertEqual(R.status_read("Vistra Energy", {"status": "Public", "ticker": "VST", "sources": []}, src, pool)["ticker"], "VST")
+        # the company bought something: that says nothing of who owns the company
+        self.assertIsNone(R.status_read("Arevon", {"status": "Private", "sources": []}, src, pool))
+
     def test_the_companies_asked_about_are_those_with_no_status(self):
         m2 = {"incumbents": {"players": [{"name": "A Co", "status": "Not stated"}, {"name": "B Co", "status": "Public"}, {"name": "C Co", "status": ""}]}}
         self.assertEqual(R.no_status_names(m2), ["A Co", "C Co"])

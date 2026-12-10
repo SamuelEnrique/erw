@@ -366,7 +366,9 @@ class MarketRun(unittest.TestCase):
         # session 14500: the series pick is on the run's model too (the small one matched one trend of five in a run of 6 December)
         # and one small call first asks for the words of the niche's series (the stand-in has no answer for it: the run goes on)
         # chain 825: and one small call last reads the companies and the year's events against the report's own scope
-        self.assertEqual(models, [R.SMALL, "stand-in-sonnet", "stand-in-sonnet", R.SMALL])
+        # chain 845: and one small call, after the rows are written, reads what the status pass's pages say of the companies
+        # the rows left without a status (the stand-in has no answer for it: the rows stay as they were)
+        self.assertEqual(models, [R.SMALL, R.SMALL, "stand-in-sonnet", "stand-in-sonnet", R.SMALL])
         self.assertEqual(r.guarded, ["market research", "market research companies", "market structure", "market structure rest", "series pick", "market write"])
         self.assertEqual(request["companies"], [])
         self.assertIn("This run names no company", request["paste_text"])
