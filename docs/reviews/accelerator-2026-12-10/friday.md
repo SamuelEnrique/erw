@@ -132,4 +132,38 @@ Faults on pages the reviewer freeze holds (`scripts/scv_freeze.py files`). Nothi
 
 ## The second read: an investor with ten minutes who asks who pays
 
-Part D of the chain; written after the path's last three steps can be walked.
+Read at 09:27 UTC on 10 December, on the path as written above (steps 4 and 5 not yet pushed by their windows). An investor does not ask whether the number is right. They ask who has the problem, what it costs them today, and who would write the check. This read is what the path answers of that and what it does not. It is a read, not an answer: the answers are Samuel's.
+
+**What the repository itself records:** "No customers, no revenue, no service level. Nothing in this repository records any of the three" (`docs/positioning.md`, section 7). No page is open to a visitor but four demos. The path therefore cannot show a payer; it can only show a decision someone pays for elsewhere today.
+
+**Minute by minute, the question an investor asks and what the path has for it.**
+
+| Minute | What is on the screen | The investor's question | What the path has | What it does not have |
+|---|---|---|---|---|
+| 0 to 1 | The battery decision: USD 80.40 per kW, NPV USD -58.39 million | "Who makes this decision, and what do they use today?" | The decision is named in the first sentence (a developer, 100 MW, 4 hours, Texas) | Who was asked. No user, interview or request is recorded in the repository, and none is stated here |
+| 1 to 2 | The same with the credit: NPV USD -40.67 million | "A developer has a model in a spreadsheet and a consultant. Why this?" | The model is open to its last line: the hour-by-hour CSV, the Stata do-file and its Python mirror, 25 figures beside published ones | What the consultant's report or the spreadsheet costs. Not in the repository |
+| 2 to 3 | Tons of CO2 | "Does anyone pay for the carbon figure?" | The Accelerator asked for emissions in numbers; the figure is there with its method and its limit (average, not marginal) | A buyer of it. Electricity Maps sells carbon data by API and gives Scope 2 datasets free up to five a year (`difference.md`, section 7.2): carbon intensity alone is already a product with a free tier |
+| 3 to 5 | The record of a decision; Research | "Is this a tool or a report?" | A record that can be sent as an address | Whether anyone has sent one |
+| 5 to 7 | Ask | "This is a chat box on public data. So is every other one." | Every number in an answer must come from a query shown under it; the table and read date are on the screen | A comparison with the others on the same question. Grid Status's pages describe an MCP server and PUDL's an agent skill (`difference.md`, sections 2 and 6): the ERW is not alone here and the path should not suggest it is |
+| 7 to 10 | Questions | "Who pays?" | See below | |
+
+**What the public pages read tonight say about who pays in this field** (each from the project's own page; `difference.md`, sections 6 and 7, and `docs/positioning.md`, sections 2.3 and 3.3):
+
+- **Data access is what is sold.** Grid Status's pages describe paid and Enterprise subscriptions and contracts. Electricity Maps' pages describe an Enterprise API and a product for battery operators in Europe. No price of either was read, and none is stated.
+- **The open projects live on grants.** PUDL's index names sustainers and grant funders, and its release note of 8 December says: "Due to reduced funding, 2027 will return to quarterly releases only."
+- **The federal monitor is free,** and it is the source of 42.9 percent of the ERW's public rows.
+- **A project's return after tax, as a thing sold, was not found on any page read.** That is the gap the path's first two steps stand in. It is also unproven: not found on six projects' pages is not the same as nobody sells it. Consultants and commercial revenue benchmarks were not read tonight and are not described.
+
+**Three things in the path that an investor hears differently from a reviewer.**
+
+1. **"The answer is no."** To a reviewer a tool that says no is honest. To an investor it raises: then who needed the tool? Step 1's second click answers it (2023's prices turn the same battery to NPV USD 170.06 million): the decision moves by USD 228 million on one assumption, and the tool shows which. Lead with that sentence for this listener.
+2. **"The model takes 5.71 times what ERCOT's storage was awarded in ancillary services."** The page says it, which is right. An investor will take it as: about a quarter of the income may not be there (33 percent of the income is ancillary, and the awards are a 5.71th of what the model takes; 33 x (1 - 1/5.71) is 27 percent, over periods that are not quite the same). Have the sentence ready: the energy part stands on prices alone, and the ancillary part is an upper bound, labeled as one.
+3. **"Everything is in review."** Six steps in an internal view, three of them built this week. The honest frame is what exists in the open today: the four demo pages, the released table with its DOI, the public repository with its tests. Say what opens next and when only if Samuel has decided it; no date is written here.
+
+**What this read would change in the path for an investor** (nothing is changed above; the path is the reviewer's):
+
+- Start at step 1's second click, not its first: the swing between two price years, then the no.
+- Drop step 3 (tons) to one sentence unless they ask. It is the Accelerator's question, not an investor's.
+- End on step 1's page, not on Ask: the decision is the product, and the chat box is the part most like everyone else's.
+
+**The questions only Samuel can answer, and that this path will draw:** who the first ten users are; what one of them pays today for the same answer; whether the payer is the developer, the lender or the offtaker. No file in the repository records an answer to any of the three, and no machine writes one.
