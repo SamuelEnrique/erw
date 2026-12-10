@@ -410,6 +410,13 @@ def answer(question, in_dir=None, out_dir=None, step="site_ask", left=None, plan
     # planner read, the question); the card's number is the first of the sentence the Python file printed again
     catalogue = [json.dumps(t.get("out"), default=str) for t in p.get("trace") or [] if t.get("tool") in ("list_tables", "describe_table", "grid_notes")]
     local = [json.dumps(r, default=str) for r in results] + local_times(results, reads)
+    for t in p.get("trace") or []:      # a compare's difference and ratio, computed again on the warehouse's own copy
+        if t.get("tool") == "compare" and not t.get("is_error") and isinstance(t.get("input"), dict):
+            try:
+                cmp_ = tools.compare(**{h: {k: v for k, v in (t["input"].get(h) or {}).items() if k in QUERY_KEYS} for h in ("a", "b")})
+                local.append(json.dumps({k: cmp_.get(k) for k in ("difference_b_minus_a", "ratio_b_over_a")}, default=str))
+            except Exception:  # noqa: BLE001
+                pass
     sentence = p.get("answer") or ""
     untraced = askpy.unverified(sentence, [question] + local + catalogue)
     file_vals = [(k, float(v)) for k, v in printed.items() if re.match(r"^-?[\d.]+(e[-+]?\d+)?$", v or "")]
