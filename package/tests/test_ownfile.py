@@ -190,7 +190,7 @@ def test_the_module_imports_the_standard_library_and_pandas_only():
         elif isinstance(node, ast.ImportFrom):
             assert node.level == 0, "erw/ownfile.py imports nothing of the package (its backends reach the network)"
             seen.add((node.module or "").split(".")[0])
-    assert seen <= {"__future__", "csv", "difflib", "os", "re", "sys", "typing", "pandas"}, seen
+    assert seen <= {"__future__", "csv", "difflib", "os", "re", "sys", "typing", "warnings", "pandas"}, seen
     src = Path(ownfile.__file__).read_text(encoding="utf-8")
     for word in ("socket", "urllib", "http.client", "requests", "subprocess", "ftplib", "smtplib"):
         assert not re.search(rf"^\s*(import|from)\s+{re.escape(word)}", src, re.M), word
@@ -262,6 +262,13 @@ def test_where_the_check_is_stricter_than_the_validator(tmp_path):
 def test_not_comma_separated(tmp_path):
     r = erw.check_file(write(tmp_path, frame(), name="madeup_semi_colon.csv", sep=";"))
     assert checks(r) == ["comma_separated"] and "sep=';'" in r["errors"][0]["change"] and r["shape"] is None
+    assert "decimal" not in r["errors"][0]["change"]
+    # what a spreadsheet writes where the decimal sign is a comma: semicolons, and 1,0 for 1.0 on every row
+    r = erw.check_file(write(tmp_path, frame().assign(value=lambda d: d["value"].str.replace(".", ",")),
+                             name="madeup_semi_decimal.csv", sep=";"))
+    assert checks(r) == ["comma_separated"] and "sep=';', decimal=','" in r["errors"][0]["change"]
+    r = erw.check_file(write(tmp_path, frame(), name="madeup_tab_dispatch.csv", sep="\t"))
+    assert checks(r) == ["comma_separated"] and "sep='\\t'" in r["errors"][0]["change"]
 
 
 def test_the_kinds(tmp_path):
@@ -304,6 +311,49 @@ def test_a_file_that_cannot_be_read(tmp_path, capsys):
         erw.check_file(empty)
     assert ownfile.main([str(latin)]) == 2 and "cannot be read" in capsys.readouterr().err
     assert ownfile.main([]) == 2 and ownfile.main([str(latin), "--kind", "load"]) == 2
+
+
+def test_what_a_spreadsheet_leaves_under_a_csv_name(tmp_path):
+    """Each is refused with what to do, in words, in place of a decoder's or a parser's message."""
+    good = MADE_UP + frame(hours=3).to_csv(index=False, lineterminator="\n")
+    sixteen = tmp_path / "madeup_unicode_text.csv"
+    sixteen.write_bytes(good.encode("utf-16"))
+    with pytest.raises(erw.ERWFileUnreadable, match="UTF-16.*encoding='utf-16'"):
+        erw.check_file(sixteen)
+    book = tmp_path / "madeup_work_book.csv"
+    book.write_bytes(b"PK\x03\x04" + bytes(range(256)))
+    with pytest.raises(erw.ERWFileUnreadable, match="workbook.*save the one sheet as CSV"):
+        erw.check_file(book)
+    cut = tmp_path / "madeup_nul_bytes.csv"
+    cut.write_bytes(good.encode("utf-8") + b"\x00\x00")
+    with pytest.raises(erw.ERWFileUnreadable, match="NUL bytes"):
+        erw.check_file(cut)
+    # a decimal comma or a thousands separator makes one row longer than the header: the line and the cure are said
+    # on every row (the parser alone would take the first column as an index and read on, every column moved one
+    # place), on the first row only, and on a later row only
+    every = good.replace(".0,MW", ",0,MW")
+    first = good.replace(",1.0,MW", ",1,0,MW", 1)
+    later = good.rstrip("\n").rsplit("\n", 1)
+    later = later[0] + "\n" + later[1].replace(".0,MW", ",0,MW") + "\n"
+    assert every.count(",0,MW") == 3 and first.count(",0,MW") == 1 and later.count(",0,MW") == 1
+    for name, text, line in (("every", every, 3), ("first", first, 3), ("later", later, 5)):
+        comma = tmp_path / f"madeup_decimal_{name}.csv"
+        comma.write_text(text, encoding="utf-8")
+        with pytest.raises(erw.ERWFileUnreadable) as e:
+            erw.check_file(comma)
+        said = str(e.value)
+        assert f"line {line} of the file holds 8 fields where the header row names 7" in said, (name, said)
+        assert "10.5, not 10,5" in said and "Error tokenizing" not in said
+
+
+def test_a_required_column_under_another_spelling_is_a_rename(tmp_path):
+    """UNIT or ' source' is the column under another spelling: the sentence says rename it, not add one."""
+    r = erw.check_file(write(tmp_path, frame().rename(columns={"unit": "UNIT", "source": " source"}),
+                             name="madeup_other_spelling.csv"))
+    change = {e["check"]: e["change"] for e in r["errors"]}
+    assert change["unit_present"] == "Rename `UNIT` to `unit`." and change["source_present"] == "Rename ` source` to `source`."
+    r = erw.check_file(write(tmp_path, frame().drop(columns=["unit"]), name="madeup_no_unit.csv"))
+    assert {e["check"]: e["change"] for e in r["errors"]}["unit_present"].startswith("Add a column `unit`")
 
 
 def test_the_shell_form(tmp_path, capsys):

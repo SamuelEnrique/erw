@@ -30,6 +30,7 @@ import difflib
 import os
 import re
 import sys
+import warnings
 from typing import List, Optional
 
 import pandas as pd
@@ -104,8 +105,28 @@ def _read(path: str):
     """(comment lines, header row's names, frame of strings, byte order mark seen). Raises ERWFileUnreadable."""
     if not os.path.isfile(path):
         raise ERWFileUnreadable(f"no such file: {path}")
+    nul = False
     with open(path, "rb") as f:
-        bom = f.read(3) == b"\xef\xbb\xbf"
+        start = f.read(4)
+        chunk = start
+        while chunk:
+            if b"\x00" in chunk:
+                nul = True
+                break
+            chunk = f.read(1 << 20)
+    bom = start[:3] == b"\xef\xbb\xbf"
+    # what a spreadsheet leaves under a .csv name, each said with what to do in place of a decoder's message
+    if start[:2] in (b"\xff\xfe", b"\xfe\xff"):
+        raise ERWFileUnreadable("the file is UTF-16 (a spreadsheet's \"Unicode Text\"), not UTF-8. Save it as CSV in "
+                                "UTF-8, or: pd.read_csv(path, encoding='utf-16', sep=None, engine='python')"
+                                ".to_csv(path, index=False). Then check it again.")
+    if start == b"PK\x03\x04":
+        raise ERWFileUnreadable("the file is a spreadsheet workbook or a zip archive under this name, not a CSV. Open "
+                                "it in the spreadsheet and save the one sheet as CSV (comma delimited, UTF-8), then "
+                                "check it again.")
+    if nul:
+        raise ERWFileUnreadable("the file holds NUL bytes, which no CSV does: it is another format under this name, "
+                                "or a copy that was cut short. Write it again as a CSV in UTF-8, then check it again.")
     enc = "utf-8-sig" if bom else "utf-8"
     comments, first = [], None
     try:
@@ -123,13 +144,45 @@ def _read(path: str):
         raise ERWFileUnreadable("no header row after the comment lines: the first line that does not begin with # "
                                 "names the columns")
     names = next(csv.reader([first]))
+    # a header that is one field holding a semicolon, a tab or a bar: the file is read with that separator, so that
+    # check_file can say "not comma separated" whatever the rows hold (a decimal comma in each, often)
+    other = re.search(r"[;\t|]", names[0]) if len(names) == 1 else None
     try:
-        df = pd.read_csv(path, skiprows=len(comments), dtype=str, keep_default_na=False, na_values=[], encoding=enc)
+        # index_col=False and the warning as an error: when a row holds more fields than the header names (a decimal
+        # comma does it on every row), the parser would otherwise take the first column as an index, or drop the
+        # last field, and read on with every column moved one place
+        with warnings.catch_warnings():
+            warnings.simplefilter("error", pd.errors.ParserWarning)
+            df = pd.read_csv(path, skiprows=len(comments), dtype=str, keep_default_na=False, na_values=[],
+                             encoding=enc, index_col=False, sep=other.group(0) if other else ",")
     except UnicodeDecodeError as exc:
         raise ERWFileUnreadable(f"not UTF-8: {exc}. Save the file as UTF-8, then check it again.")
     except Exception as exc:  # the parser's own words say which line
+        long = None if other else _first_long_row(path, enc, len(comments), len(names))
+        if long:
+            raise ERWFileUnreadable(
+                f"cannot be read as a CSV: line {long[0]} of the file holds {long[1]} fields where the header row "
+                f"names {len(names)}. A value that holds a comma is put in double quotes, and a number is written "
+                "with a point and no thousands separator (10.5, not 10,5; 1010.5, not 1,010.5). Correct that line "
+                "and any like it, then check it again.")
         raise ERWFileUnreadable(f"cannot be read as a CSV: {exc}")
     return comments, names, df, bom
+
+
+def _first_long_row(path: str, enc: str, skipped: int, width: int):
+    """(line of the file, fields) of the first row that holds more fields than the header names, or None. Read only
+    after the parser has refused the file."""
+    try:
+        with open(path, encoding=enc, newline="") as f:
+            for _ in range(skipped):
+                f.readline()
+            reader = csv.reader(f)
+            for row in reader:
+                if len(row) > width:
+                    return skipped + reader.line_num, len(row)
+    except (csv.Error, UnicodeDecodeError):
+        return None
+    return None
 
 
 def _ts_change(bad: List[str]) -> str:
@@ -232,9 +285,13 @@ def check_file(path, kind: Optional[str] = None) -> Report:
     if len(names) == 1 and re.search(r"[;\t|]", names[0]):
         sep, code = (("a semicolon", "';'") if ";" in names[0] else ("a tab", "'\\t'") if "\t" in names[0]
                      else ("a bar", "'|'"))
+        # a semicolon file is what a spreadsheet writes where the decimal sign is a comma: say so when one is seen
+        decimal = bool(len(df)) and any(df[c].head(200).str.match(r"^-?\d+,\d+$").any() for c in cols)
         err("comma_separated", f"the header row is one field holding {sep}: the file is not comma separated",
-            f"Write it with commas (pd.read_csv(path, sep={code}).to_csv(path, index=False)), then check it again: "
-            "the other checks were not run.")
+            f"Write it with commas (pd.read_csv(path, sep={code}{', decimal=' + repr(',') if decimal else ''})"
+            ".to_csv(path, index=False)), then check it again: the other checks were not run."
+            + (" Its numbers are written with a decimal comma (10,5); decimal=',' reads them as 10.5."
+               if decimal else ""))
         return done(None)
     if cols[:2] == ["entity_id", "entity_type"] or "event_id" in cols:
         shape = "entities" if cols[:2] == ["entity_id", "entity_type"] else "events"
@@ -291,7 +348,10 @@ def check_file(path, kind: Optional[str] = None) -> Report:
                  "where the value came from, written organization:report_id; for your own file your own name for "
                  "it, such as mine:dispatch_log")
         if c not in cols:
-            err(f"{c}_present", f"column '{c}' is required in v0", f"Add a column `{c}`: {about}.")
+            # the column under another spelling (capitals, a space after the comma): a rename, not a new column
+            spelled = next((x for x in cols if x.strip().lower() == c), None)
+            err(f"{c}_present", f"column '{c}' is required in v0",
+                f"Rename `{spelled}` to `{c}`." if spelled is not None else f"Add a column `{c}`: {about}.")
         else:
             blank = int((df[c].str.strip() == "").sum())
             if blank:
