@@ -3497,6 +3497,12 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
     # first word of each out-of-scope line, when the niche's own words do not hold it, marks an event as outside
     own_words = f"{niche} {sc['definition']} {' '.join(str(x.get('item', '')) for x in sc['in_scope'])}".lower()
     outside = [m.group(0).lower().rstrip("s") for m in (re.match(r"[A-Za-z]{6,}", clean(x["item"])) for x in sc["out_of_scope"]) if m]
+    # chain 845 (storage run a58af6: "Electric vehicles" in the out lines was read as the word "electric", which the
+    # Electric Reliability Council of Texas carries in its name): a first word that only qualifies the next one marks
+    # nothing alone; the line is matched by its two words ("electric vehicle")
+    two = {m.group(1).lower(): f"{m.group(1).lower()} {m.group(2).lower().rstrip('s')}" for m in (re.match(r"([A-Za-z]{6,})[ -]([A-Za-z]{3,})", clean(x["item"])) for x in sc["out_of_scope"]) if m}
+    outside = [two.get(w + "s", two.get(w, w)) if w in _QUALIFIERS else w for w in outside]
+    outside = [w for w in outside if w not in _QUALIFIERS]
     outside = [w for w in outside if w not in own_words]
     for e in tim.get("changed") or []:
         ids = keep(e.get("sources"))
@@ -3913,6 +3919,8 @@ def out_of_scope(r, niche, sc, players, rounds, changed, log):
     return _scope_kept(r, sc, players, rounds, changed, out_c, out_e, log)
 
 
+_QUALIFIERS = {"electric", "electrical", "residential", "commercial", "industrial", "general", "federal", "private", "public", "utility",
+               "distributed", "traditional", "conventional", "existing", "offshore", "onshore", "foreign", "domestic", "retail", "wholesale"}
 _RULE_KIND = re.compile(r"^(?:order or decision|law, tax guidance|market design)")
 
 

@@ -313,6 +313,13 @@ class WhatTheStageRankedFirstStays(unittest.TestCase):
         self.assertEqual(got, {2: "home batteries"})
         self.assertIn("the scope's own lines name it", said[0])
 
+    def test_a_qualifier_marks_nothing_alone(self):
+        # "Electric vehicles" in the out lines was read as "electric" and matched the Electric Reliability Council of Texas
+        self.assertIn("electric", R._QUALIFIERS)
+        self.assertNotIn("transmission", R._QUALIFIERS)
+        code = open(os.path.join(ROOT, "warehouse", "thesis", "run.py"), encoding="utf-8").read()
+        self.assertIn("outside = [two.get(w + \"s\", two.get(w, w)) if w in _QUALIFIERS else w for w in outside]", code)
+
     def test_public_money_is_not_private_equity(self):
         fact = {"text": "The largest public money in the rows is the Liminal Energy capital commitments of USD 200 million in January 2026, backed by private equity. "
                         "The largest private round is the Form Energy Series G of USD 750 million in August 2026.", "sources": ["S1"]}
