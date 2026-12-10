@@ -3150,6 +3150,22 @@ _GONE = re.compile(r"\b(?:ceased (?:all )?operations|wound down|is winding down|
                    r"shut down (?:operations|the company|its business)|has shut down|abruptly shut down|announced (?:it|that it) (?:would|will) shut down)\b", re.I)
 
 
+_A_PLANT = re.compile(r"\b(?:plant|station|center|centre|unit|reactor|facility|site|mine|refinery|mill|factory|line|project)\b", re.I)
+
+
+def gone_says(head, sent):
+    """Chain 845 (nuclear try 4: Constellation Energy was left out of its own niche because the NRC's page for the Crane
+    Clean Energy Center names it as operator in the sentence that says the plant "permanently ceased operations" in
+    2019): the sentence says it of the company only when the company's name stands just before the words (within sixty
+    characters) with no plant, unit or project named between them. A plant that closed is not a company that closed."""
+    for g in _GONE.finditer(sent):
+        for m in re.finditer(rf"\b{re.escape(head)}\b", sent[:g.start()]):
+            between = sent[m.end():g.start()]
+            if len(between) <= 60 and not _A_PLANT.search(between):
+                return True
+    return False
+
+
 def gone_companies(r, players, rounds, log):
     """Chain 825 (both readers of storage try 1: Natron Energy stood as a private sodium-ion maker building a factory; it
     ceased operations in September 2025): a company that a passage the run cited says has shut down, entered liquidation
@@ -3163,7 +3179,7 @@ def gone_companies(r, players, rounds, log):
         for x in r.sources.values():
             for passage in [x.get("title") or ""] + list(x.get("cited") or []):
                 for sent in sentences(passage):
-                    if re.search(rf"\b{re.escape(head)}\b", sent) and _GONE.search(sent):
+                    if re.search(rf"\b{re.escape(head)}\b", sent) and _GONE.search(sent) and gone_says(head, sent):
                         gone[p["name"]] = (x["id"], sent.strip())
                         break
                 if p["name"] in gone:
@@ -3277,7 +3293,8 @@ def named_have_rows(fact, players, log):
         return fact
     again = re.sub(r"(?:,\s*(?:and\s+)?|\s+and\s+|\s+)?\x00", "", again)
     if ") and " not in again:      # the list's last two groups joined again
-        again = re.sub(r"\), ([^()]*\([^()]*\))(\s*\.)", r") and \1\2", again, count=1)
+        # chain 845: "(A and B), and a developer (C)." was written ") and and a developer"; the list's own "and" is taken
+        again = re.sub(r"\), (?:and )?([^()]*\([^()]*\))(\s*\.)", r") and \1\2", again, count=1)
     again = re.sub(r"\binclude\s*,\s*", "include ", again)
     if "\x00" in again or len(again.split()) < 6:
         log(f"    companies' lead: it named companies with no row ({', '.join(gone)[:120]}) and nothing of it stands; not written")
