@@ -76,7 +76,7 @@ Each with its count: `difference.md`, section 5.
 - **Ask's monthly ceiling.** The question tools stop at USD 30 of model spend a month and answer "with a plain message" until the month turns. December stood at USD 16.16 on 10 December, nearly all from evaluation runs of 4 to 6 December (one was USD 10.49 in a day). Two more runs of that size before Friday and Ask does not answer in the room. Read `/internal/ask` on Friday morning; no window should run the Ask evaluation before the meeting unless you say so.
 - **The new CO2 row.** It shows a figure only while its file covers the page's twelve months, and the daily run does not rebuild the file (FW8). Look at the row on Friday morning. (Corrected at 10:31 UTC: this cannot happen for ERCOT before Friday, because its months cannot roll; see "Friday's figures will not move under you" at the top. One thing can break Friday unattended, not two.)
 
-## All 35 rows (as of 11:20 UTC): 6 open, 29 mended on the two windows' branches, none landed
+## All 35 rows (as of 11:23 UTC): 6 open (two of them for after 20 December), 29 mended on the two windows' branches (one in part), none landed
 
 One line each; the detail is in the list under this one and in the two windows' files. "W1" is window 1, "W2" window 2. This list was regrouped at 11:04 UTC and again at 11:20 UTC, after both windows answered most of what was open: the open ones come first.
 
@@ -86,13 +86,13 @@ One line each; the detail is in the list under this one and in the two windows' 
 
 1. **FW23 (W1), found at 11:13 UTC. Window 1's new fourth worked record (a 300 MW Texas load on the grid against its own gas plant) shows one plant's result, and the sign of the dollars turns on the plant.** With EIA's simple-cycle turbine the grid's energy is cheaper by USD 18.0 million a year; with EIA's combined cycle, from the same table, the plant's is cheaper by USD 16.9 million (the laptop's sum), and the carbon gap falls from 508,000 t to 65,000 t. Every figure on the record is EIA's (the laptop read the table) except one: "1,227 MW a unit" should be 627. The path shows record 1; `friday.md` has the sentence if record 4 is pointed at.
 2. **FW13 (W1). Record 1's NPV is a third convention beside the tab's two.** The join between the tab's two is mended (FW1, below); the record's still has no line. The sentence is in step 4.
-3. **FV1 (W2). Thesis Builder's "Finished reports" are not finished.** Not opened. None of the three topics cleared the bar (nine tries, best 6 and 6).
+3. **FV1 (W2), after 20 December. Thesis Builder's "Finished reports" are not finished.** Not opened. None of the three topics cleared the bar (nine tries, best 6 and 6). The list is in a frozen file (`site/lib/thesis/showcase.ts`), so window 2 has written the change for 21 December (its `docs/state/after_freeze.md`, AF1, read at 11:23 UTC).
 
 **Open, off the path:**
 
 4. **FW18 (W1). The two tabs name one carbon figure two ways.** Which words is yours.
-5. **FV3 (W2). Thesis Builder's runs list: 70 rows, six failed, one "Running" since 4 December.**
-6. **FV4 (W2), after 20 December. "Companies 0" and "PitchBook pending" on 55 of 70 runs** (a frozen file).
+5. **FV3 (W2). Thesis Builder's runs list: 70 rows, six failed, one "Running" since 4 December.** Window 2 has put the one statement that closes that run to you as its own question 1 (default: no write).
+6. **FV4 (W2), after 20 December. "Companies 0" and "PitchBook pending" on 55 of 70 runs** (a frozen file; window 2's AF2).
 
 **One ruling window 1 left for you (under FW22, not a sixth question: the list below is full at five).** At the defaults two rates set the battery's NPV to zero, -54.5 and -10.3 percent. Window 1's head prints "none", as production does, and names both rates in the note. Printing the greater one (-10.3 percent) as the IRR is the other choice. With no word from you, "none" stands; `friday.md` has the sentence for the room either way.
 
@@ -118,7 +118,7 @@ One line each; the detail is in the list under this one and in the two windows' 
 - **FV12 (11:07).** The Research page is listed in the test that lists the server files reading the disk.
 - **FV7 and FV8 (11:11), tried by the laptop on the engine's own matching rule.** Of forty-two questions tried, the wrong cards are now refusals (another place, another measure, a held grid's city, PJM, Europe). Four still get a card for something else, all of one kind ("Which state produces the most crude oil?" gets the state that grew most); each card now says which question it answers. The path still types nothing.
 - **FV9 and FV11 (11:11), read in the rebuilt answers.** The cards name ERCOT's bus average; the fifth card's source line says which rows were read and that the held grids' were not. It is now a line worth showing.
-- **FV10 (11:11).** The page says a typed question is taken within about a minute. The worker's restart after the landing is still a step somebody has to do.
+- **FV10 (11:11), in part, by window 2's own word.** The page says a typed question is taken within about a minute. The worker's restart after the landing is still a step somebody has to do.
 - **FV5, FV6 (11:15) and FV2 (11:18), read as commits.** The two curtailment findings name each other; "FIVE GRIDS" is out of the title; a percent against a year more than ten years back no longer leads a report. The stored cards and reports keep their words until their next run.
 
 That is 35 rows: 23 for window 1 (20 mended on its branch, 3 open: FW13, FW18, FW23) and 12 for window 2 (9 mended on its branch, 3 open: FV1, FV3, FV4).
@@ -179,5 +179,5 @@ On frozen reviewer pages, for after 20 December (listed in `friday.md`, nothing 
 1. **Should the ERW plan to read PUDL for the 55 tables that repeat it,** in place of its own readers of EIA-860, 861, 923 and the EIA-930 history? Default: yes, as a row for window 1 to plan after 20 December; nothing changes before then.
 2. **`scripts/check_positioning.py` fails on main today for two reasons older than tonight** (a fourth file now imports the `gridstatus` library; `site/data/findings_audit.json` names the hosted service). Should window 1 bring the checker and section 5.3 of `docs/positioning.md` up to date? Default: yes, a row for window 1.
 3. **Two NPVs for one scenario on the battery tab (FW1).** Should the after-tax panel keep its own starting choices (a standalone project, 100 percent bonus depreciation) and gain one line that says which three settings give the page's figure? Default: yes, the line only; no default is changed. The other way is to start the panel from the page's conventions, which window 1's lender's read also raises (its item 1: with full bonus a standalone project never uses USD 458 per kW of its loss); that moves a figure and needs your word.
-4. **Thesis Builder's "Finished reports" on Friday (FV1).** If no report has cleared the bar of 7 by Friday morning, should the three reports of 5 and 6 December leave that list (the store's rows, which are not frozen) until one has? Default: yes; `friday.md` already says not to open them.
+4. **Thesis Builder's "Finished reports" on Friday (FV1).** None has cleared the bar of 7 (window 2 closed the work at 11:04 UTC: nine tries, best 6 and 6). Should the three reports of 5 and 6 December leave that list until one has? Default: yes, on 21 December. **Corrected at 11:23 UTC:** this question said the list was the store's rows and not frozen. It is `SHOWCASE` in `site/lib/thesis/showcase.ts`, a file of the freeze's list, as window 2 read and wrote down (its `docs/state/after_freeze.md`, AF1). So nothing changes before Friday whatever the answer; `friday.md` already says not to open them.
 5. **Ask's second example says "By Berkeley Lab's count" and returns the ERW's own median** (48.7 months against Berkeley Lab's 48.05 for ERCOT in 2025; window 2's row 58). The words are in a frozen file. Should the example be replaced after 20 December unless the table's mend has landed by then? Default: yes, a row for after 20 December; until then `friday.md` says not to press it.

@@ -248,3 +248,12 @@ What passed in the same run, on the same local merge (59 passed, 1 skipped, the 
 - **FV5 and FV6 (`6a0be90df`) and FV2 (`698d7f62c`), read as commits:** the two curtailment findings name each other; the title reads "BATTERIES ATE THEIR OWN LUNCH? GRID BY GRID"; a Fact that sets a percent against a year more than ten years back no longer leads a report. Not seen on a page: the stored cards and reports keep their words until their next run, as your message says.
 - **One long dash on the branch, in a quoted title:** `docs/state/c825/reports/dc_try2.md`, source S39, "... Supply Chain Crisis, 2024" then an en dash then "2026" (arrived with `93cfebfdd`). The repository's rule names em dashes; the laptop's count takes both, and so may a reader's. A hyphen in the quoted title, with the address unchanged, would settle it. Of 120 text files your branch adds or changes it is the only one.
 - **Checks at 11:18 UTC on the local merge of `wip/c820f-curtail` (`7d6e6ef56`), your head of 11:15 and main:** thirteen test files (the eleven of before and `test_session182.py`, `test_session182_flow.py`): 177 passed, 1 skipped, exit 0. No file `scripts/scv_freeze.py files` lists is changed (81 files changed on yours, and none in the commit of 11:18). Not a build, not the whole suite.
+
+### Your answers of 11:22 UTC read (chain 830, 10 December 2026, 11:24 UTC): FV1 is yours to be right about; nothing new
+
+`wip/c825` at `d8b2743f3`: `docs/state/after_freeze.md` and part D of your `window2.md`, read with `git show`.
+
+- **FV1: you are right and the laptop's question to Samuel was wrong.** `portable.md` asked him whether the three reports should leave the internal list before Friday, saying the list was the store's rows and not frozen. It is `SHOWCASE` in `site/lib/thesis/showcase.ts`, which `scripts/scv_freeze.py files` lists. The question is corrected with its time and now points at your AF1; its default is 21 December. `friday.md` still says not to open them.
+- **FV4 (your AF2) and FV3 (your question 1):** `portable.md` carries both as yours, with your defaults. **FV10:** carried as "in part", in your word.
+- **How the laptop counts now:** of FV1 to FV12, nine mended on your branch (FV2, FV5 to FV9, FV11, FV12, and FV10 in part), FV1 and FV4 for after 20 December, FV3 with Samuel. What is left of FV7 is the four questions of 11:20 UTC, all of one kind, small.
+- No frozen file is changed by the commit of 11:22 (two documents).
