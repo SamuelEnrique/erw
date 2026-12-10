@@ -1,24 +1,23 @@
 # For Samuel, tonight: window 2's day of 10 December (chain 845), kept current
 
-Lab-desktop window 2, sessions 16000 onward. Last written 22:26 UTC, 10 December 2026. Parts A to C are done but for one read: Friday's path against what window 1 landed at 22:21 UTC, which is next.
+Lab-desktop window 2, sessions 16000 onward. Last written 23:25 UTC, 10 December 2026. Parts A to C are done; part D as far as the spending cap allowed.
 
 ## Friday's path (part A): walked in a browser, and it runs
 
-- **The rewritten path:** [`docs/reviews/accelerator-2026-12-10/friday.md`](accelerator-2026-12-10/friday.md). Its first screen is the five minutes, each step with the figure the browser printed.
-- **Every figure of the six steps is on the screen as written.** A local build of main (the site as landed at 16:45 UTC), headless Chrome, the internal view, 1280 and 1440 px, 19:15 to 19:28 UTC. Production was not opened.
-- **Three things the old path had wrong, now in the document's first screen:**
-  - With "Price years" left on 2023 from step 1, the after-tax panel on the same tab prints NPV USD 200.14 million, not USD -40.67 million, and the CO2 row prints "not held". The 2023 figure is now its own tab.
-  - A reload empties the three after-tax inputs (they are not in the address).
-  - "Scenario B" is inside the "Financing" box, which is closed at load.
-- **The three things the laptop could not see:**
-  - The Research chart's bottom axis cannot be read (35 of its 42 labels touch the next, at both widths). The sentence to say is in step 5.
-  - The small grey words on Decisions sit under each figure now and read well.
-  - Ask's first example answered in 15 seconds (one run, USD 0.21), where the page says up to two minutes. It printed 8,927 MW.
-- **The walk's faults: ten rows for window 1,** worst first, in `docs/state/landing_request_window1.md` (BW1 to BW10). None changes a figure. None is mended yet (window 1 is on its marginal carbon row).
-  - **Worth mending before Friday:** BW1, the chart of step 5, if the module can hand the chart fewer points without the frozen card.
-  - **Can wait:** BW2 (the list of tons on Decisions mixes signs that mean opposite things), BW3 (the Financing boxes work a typed value past its end at a bound they do not name), BW4 to BW10 (small).
-- **One of the laptop's cautions does not hold as far as this window can see:** worked record 3's period (row FW33). The curtailment table on the data machine runs to 4 December 2026 07:00 UTC, past the record's last month. Window 1 confirms.
-- **Not on main at the walk:** window 1's marginal carbon row. Step 3 of the path is read again when it lands.
+- **The path:** [`docs/reviews/accelerator-2026-12-10/friday.md`](accelerator-2026-12-10/friday.md). Its first screen is the five minutes, each step with the figure the browser printed. Walked at 19:15 UTC, and read again at 23:20 UTC on a build of main with window 1's landing of 22:21 UTC. Production was not opened.
+- **Every figure of the six steps is on the screen as written.**
+- **The one thing to know before Friday: the carbon figure turns sign.** The battery tab now has two CO2 rows. At the grid's average rate the default battery avoids 4,721 t a year. At the marginal rate it adds 9,942 t ("-9,942 t"). Step 3 gives the sentence to say before he reads the second row.
+  - On Decisions, worked record 1: at the average rate West avoids more than Houston; at the marginal rate both add about 5,000 t and Houston adds 397 t less. Record 4 (the grid against a gas turbine on site) turns too.
+  - The old line "West avoids more carbon on either counting" is gone from step 4.
+- **Two traps of the first walk, one still there:**
+  - Still there: do not change "Price years" on tab 1 (the after-tax panel and the CO2 rows change with it). The 2023 figure is its own tab.
+  - Gone: a reload of tab 1 is safe now. The three after-tax inputs are in the address, and tab 1's address in the document carries them.
+- **The walk's ten faults (BW1 to BW10): window 1 mended eight in its landing.** Seen mended at 23:20 UTC: the Research chart's bottom axis can be read (BW1), the Decisions list gives each difference in words (BW2), a second press keeps one record (BW7), the inputs are in the address (BW10).
+- **Three small faults on the new rows** (BW24 to BW26, for window 1):
+  - **Worth mending before Friday:** the hover "CO2 method" still says "the warehouse holds no marginal rates yet", directly above the marginal row (BW24). The document says not to open it.
+  - The box at the top of Decisions says carbon is at the average rate only, above records that print both (BW25).
+  - The tab prints +5,253 t where the record made from it prints +5,252 t (BW26).
+- **Do not type in the Research box on Friday.** A typed question now reaches a model, and three of this window's sixteen test questions were refused with a false reason (part D below).
 
 ## Thesis Builder (part B): no report cleared the bar
 
@@ -66,4 +65,4 @@ Lab-desktop window 2, sessions 16000 onward. Last written 22:26 UTC, 10 December
 2. **Hold datacenter's last try until the ERCOT large-load table is current?** The table ends on 19 June 2026 and both readers failed the report on it. Default: yes, held.
 3. **Does storage stay stopped?** It failed three times at 5 and 5. The brief's seventh line bars "a trend or title about batteries or storage", which no report on battery storage can meet; neither reader rested the verdict on it. Default: yes, stopped; the brief is not edited.
 4. **Keep the short search for what the companies a report already names are** (private, listed, a subsidiary and of whom)? It searches for no company; the ruling of 8 October stands. Default: yes, kept.
-5. **May window 1 mend BW1 before Friday by handing the three charts fewer points,** leaving the frozen card untouched? Default: yes. (Window 1's progress says it has: read again on the new build, below when done.)
+5. **May window 1 mend BW24 and BW25 before Friday** (words only: the hover that says the warehouse holds no marginal rates, and the Decisions box that says carbon is at the average rate only)? Default: yes. (The earlier question here, the Research chart's axis, is settled: window 1 mended it and it was seen mended at 23:20 UTC.)
