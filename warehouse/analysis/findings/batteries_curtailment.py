@@ -145,7 +145,10 @@ def card(rows, params, meta):
            f"(standard error {fmt(se, 0)}, p {fmt(p, 3)}, R2 {fmt(n['charging_solar_month_r2'], 2)}). Solar output itself goes with {fmt(n['solar_coef'], 0)} MWh of "
            f"curtailment per GWh (standard error {fmt(n['solar_se'], 0)}). The raw association and the controlled one can differ in sign: sunny spring days bring both "
            "charging and curtailment, so the question is what charging adds on a day like any other, and that is the third estimate. What it cannot separate is the "
-           "batteries' dispatch from the prices that call for it.")
+           "batteries' dispatch from the prices that call for it. "
+           # chain 825 (the laptop's row FV5): the hour-by-hour finding stands beside this one with the other sign
+           "The hour-by-hour finding (BY HOW MUCH DO BATTERIES CUT CURTAILMENT, HOUR BY HOUR) holds other things fixed (net load, the hour and the "
+           "month, not solar output by the day) and finds, on average, the other sign: the two can differ without either being wrong.")
     foot = (f"Data: caiso_curtailment_daily (CAISO production and curtailment report, MWh a day; 'solar and wind' is curtailed_solar_mwh plus curtailed_wind_mwh, "
             f"'solar only' the first), caiso_battery_storage (Today's Outlook, batteries MW every 5 minutes; charging is the negative values summed times 5/60, "
             f"a day needs at least 276 of its 288 intervals), caiso_fuel_supply (Today's Outlook, solar MW by hour summed to MWh, at least 23 hours), all on "
