@@ -374,7 +374,7 @@ DERIVED_OK = {
     # published median (60.8 months, tab 38) because the public file holds about half of the projects Berkeley Lab counts:
     # row 58 for window 1. Until it lands, the queue summary's years to operation (the same computation) and the durations'
     # MW are not offered, and the median and sample size are the publisher's own (a corrected copy, THESIS_TABLE_OVER)
-    "interconnection_durations_summary": {"median_months": "median months from interconnection request to operation, projects that began operating in the year (Berkeley Lab)",
+    "interconnection_durations_summary": {"median_months": "median months from interconnection request to operation, generation projects (power plants, not loads) that began operating in the year (Berkeley Lab)",
                                           "projects": "projects that began operating in the year in Berkeley Lab's sample"},
     "interconnection_agreements_by_grid": {"mw_signed_in_year": "MW of interconnection agreements signed in the year",
                                            "projects_signed_in_year": "interconnection agreements signed in the year"},

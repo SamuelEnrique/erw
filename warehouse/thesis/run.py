@@ -1226,8 +1226,11 @@ MARKET_RESEARCH_GAPS = (
     "filed or launched was completed, postponed or withdrawn; (3) what happened in the "
     "niche in the last twelve months that the notes do not hold, the latest sixty days first (a licence or permit, a "
     "construction start, a first operation, a loan or award, a round, a listing, a supply or offtake "
-    "agreement with a buyer), each with its day; (4) for each risk or open question the notes raise about a law, a credit "
-    "or a loan authority, the law as it stands today, with its date (chain 825). One search "
+    "agreement with a buyer, an acquisition of a company in the niche, and any order of a governor, a regulator or a grid "
+    "operator that paused, froze or lifted connections, approvals or permits in the niche, with its day and whether it is "
+    "still in force today), each with its day; (4) for each risk or open question the notes raise about a law, a credit "
+    "or a loan authority, the law as it stands today, with its date, and for a law signed in the twelve months what its "
+    "text provides, from the law's text or the established press, not from a page written before it was signed (chain 825). One search "
     "can serve several companies (name two or three in it). Cite the page that first reports each fact: the company's "
     "release, an agency's release or the established press, never a blog, a stock-tip letter or a list of companies. Write "
     "one short dated passage for each fact found, with its figures exactly as the source gives them, and write nothing about "
@@ -1881,6 +1884,30 @@ def no_second_figure(text, s, log, where, every=False, own=None):
     return " ".join(out)
 
 
+def unit_figure_off_series(text, s, log, where):
+    """Chain 825 (both readers of run fec0ae: "Of the 9,456 MW approved to energize, ERCOT observed a non-simultaneous
+    monthly peak of 5,115 MW in October" under a chart whose values are 8,927 and 3,900): a later sentence of a drawn
+    Fact that writes a figure in the series' own unit which is no value of the series, and that names the series' measure
+    (two of its title's words), sets a figure from a page beside the chart's own for the same measure, and is not written."""
+    pts = [v for _, v in s.get("points") or [] if v is not None]
+    unit = clean(s.get("unit", ""))
+    if not pts or not unit or unit.lower() in _COUNT_UNITS or len(unit) < 2:
+        return text
+    stems = {w[:5] for w in words_of(clean(s.get("title", ""))) if len(w) >= 5} - {"unite", "state", "added", "total", "which", "their", "years"}
+    out = []
+    for i, sent in enumerate(sentences(text)):
+        if i:
+            low = sent.lower()
+            named = {w[:5] for w in words_of(low) if len(w) >= 5} & stems
+            figs = [m.group(1) for m in re.finditer(rf"(?<![\w.,-])(\d[\d,]*(?:\.\d+)?)\s*{re.escape(unit)}\b", sent)]
+            off = [f for f in figs if not any(abs(float(f.replace(",", "")) - float(v)) <= 0.5 for v in pts)]
+            if off and len(named) >= 2:
+                log(f"    {where}: a sentence writes {', '.join(off)} {unit} for the series' measure, no value of its series; not written: {sent[:140]!r}")
+                continue
+        out.append(sent)
+    return " ".join(out)
+
+
 _CLAUSE = re.compile(r":\s+|\s+\(|;\s+|,?\s+(?:and|at|with|after|following|including|while|which)\s+(?=[^.]*\d)")
 
 
@@ -2064,6 +2091,13 @@ def title_direction(title, s, log=None, where=""):
     ago = str(last[0])
     ago = f"{int(ago[:4]) - 1}{ago[4:]}" if ago[:4].isdigit() else ""
     prev = next((p for p in pts if str(p[0]) == ago), pts[-2])
+    annual_ = str(s.get("freq", "")).lower() in ("p1y", "annual", "a", "yearly")
+    if not annual_ and re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(last[0])[:10]) and str(last[0])[8:10] != "01":
+        # chain 825 (a reader of run fec0ae: "the title says approvals fell; the series rose 30% over the year"): a series
+        # of reports' days is read over the year to its latest report, against the report a year or more before (else
+        # its first), not against the report before it
+        cut = (dt.date.fromisoformat(str(last[0])[:10]) - dt.timedelta(days=330)).isoformat()
+        prev = next((p for p in reversed(pts) if str(p[0])[:10] <= cut), pts[0])
     d = float(last[1]) - float(prev[1])
     up, down = bool(_UP.search(title)), bool(_DOWN.search(title))
     flat = abs(d) <= 1e-9 * max(1.0, abs(float(prev[1])))
@@ -2372,6 +2406,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             said = (series_sentence(s) + " " + said).strip()
         if s:
             said = no_second_figure(said, s, log, f"trend {n} fact")
+            said = unit_figure_off_series(said, s, log, f"trend {n} fact")
         said = re.sub(r"(?<![\d.])\d+% \((\d+(?:\.\d+)?%)\)", r"\1", said)
         if s:
             said = count_changes(said, s, log, f"trend {n} fact")
