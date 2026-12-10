@@ -124,5 +124,46 @@ class Imports(unittest.TestCase):
         self.assertIn("Italy has no figure in 2026-09", c["refusal"])
 
 
+class Generation(unittest.TestCase):
+    def run_q(self, q, months=12):
+        import engine
+        rows = []
+        for i in range(1, months + 1):
+            day = f"2025-{i:02d}-01"
+            rows += [("eia:US", "net_generation_natural_gas_mwh", day, 150, "MWh"), ("eia:US", "net_generation_nuclear_mwh", day, 65, "MWh"),
+                     ("eia:US", "net_generation_wind_mwh", day, 35, "MWh"), ("eia:TX", "net_generation_solar_mwh", day, 10, "MWh"),
+                     ("eia:TX", "net_generation_natural_gas_mwh", day, 30, "MWh")]
+        with tempfile.TemporaryDirectory() as d:
+            write(d, "state_generation_mix_monthly", ["Source: erw:generation_mix"], rows)
+            return engine.answer(q, in_dir=d, checks=False, log=lambda *a: None)
+
+    def test_a_year_a_fuel_a_share(self):
+        c = self.run_q("What share of US electricity generation came from nuclear power in 2025?")
+        self.assertEqual(c["id"], "generation_mix")
+        self.assertEqual(c["numbers"]["total_mwh"], 3000)
+        self.assertEqual(c["numbers"]["nuclear_share_pct"], 26.0)
+        self.assertIn("(the year named)", c["answers"])
+
+    def test_a_state_the_latest_month_the_ranking(self):
+        c = self.run_q("Which fuel generated the most electricity in Texas in the latest month held?")
+        self.assertEqual(c["numbers"]["months"], 1)
+        self.assertEqual(c["numbers"]["top_group"], "natural_gas")
+        self.assertIn("December 2025", c["subtitle"])
+
+    def test_a_year_not_whole_oil_and_outages(self):
+        import engine
+        c = self.run_q("How much electricity did US wind turbines generate in 2025?", months=9)
+        self.assertEqual(c["id"], "research_refusal")
+        self.assertIn("does not hold 2025 whole", c["refusal"])
+        c = self.run_q("How much electricity did the US generate from oil in 2025?")
+        self.assertEqual(c["id"], "research_refusal")
+        self.assertIn("oil alone is not a group", c["refusal"])
+        m, why = engine.pick("How much nuclear generation capacity was on outage this year?")
+        self.assertTrue(m is None or m.NAME != "generation_mix")
+        m, why = engine.pick("How much electricity did Texas generate from solar in March 2026?")
+        self.assertIsNone(m)      # a month named still goes to the planner
+        self.assertEqual(why[0], "period")
+
+
 if __name__ == "__main__":
     unittest.main()

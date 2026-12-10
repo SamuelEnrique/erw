@@ -36,7 +36,7 @@ import research_common as common  # noqa: E402
 
 MODULES = [m for m in ("q_premium_batteries", "q_battery_half_revenue", "q_curtailment_rise", "q_large_loads_texas", "q_flat_load_spread",
                                    "q_gas_storage", "q_crude_states", "q_nuclear_outages", "q_carb_allowance", "q_datacenter_construction",
-                                   "q_crude_stocks", "q_retail_fuel", "q_crude_imports")   # chain 840, part D2: the twenty's weakest subject, oil
+                                   "q_crude_stocks", "q_retail_fuel", "q_crude_imports", "q_generation_mix")   # chain 840, part D2: the twenty's weakest subject, oil
            if os.path.exists(os.path.join(HERE, m + ".py"))]
 import engine_places as ep  # noqa: E402
 # grids whose prices or queues the ERW holds only under a license it does not have (license_status: NYISO, ISO-NE, MISO),
@@ -72,7 +72,8 @@ def pick(question):
     best, best_n = None, 0
     for name in MODULES:
         m = load(name)
-        if all(any(k in w for k in grp) for grp in m.MATCH) and len(m.MATCH) > best_n:
+        # chain 840 (part D2): a module's AVOID words keep it from a question it would misread ("nuclear generation outages")
+        if all(any(k in w for k in grp) for grp in m.MATCH) and len(m.MATCH) > best_n and not any(k in w for k in getattr(m, "AVOID", ())):
             best, best_n = m, len(m.MATCH)
     if best is None:
         return None, ("none", [])
@@ -86,7 +87,8 @@ def pick(question):
     # week", "the last year"); a question that names a year, a month or a day asks for another, and goes to the general
     # path. A module may also name words its figure needs (NEEDS): "what did a battery earn" is not "which hours earn half"
     years = getattr(best, "YEARS", set())      # the years a module's own span is (the nuclear year: this year)
-    period = [m.group(0) for m in PERIOD.finditer(question) if m.group(0) not in years]
+    period = [m.group(0) for m in PERIOD.finditer(question) if m.group(0) not in years
+              and not (getattr(best, "ANY_YEAR", False) and re.fullmatch(r"(19|20)\d{2}", m.group(0)))]      # chain 840 (D2): a module that reads the year
     if period:
         return None, ("period", [best.ASKS, period[0]])
     needs = getattr(best, "NEEDS", ())
