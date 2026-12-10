@@ -1,0 +1,60 @@
+q1 exit=0 :: Where did US crude production rise the most in the past year, by state?
+research: crude_states_growth picked (its words: crude, state, production)
+research: the Python file printed 6 numbers, all matched; Stata not run here (no Stata on this machine)
+   Between 2025-07 and 2026-07, crude output grew most in New Mexico: 185 thousand barrels a day more, to 2,420
+q2 exit=0 :: Which states pumped more crude oil this year than last, and which grew most?
+research: crude_states_growth picked (its words: crude, state, production)
+research: the Python file printed 6 numbers, all matched; Stata not run here (no Stata on this machine)
+   Between 2025-07 and 2026-07, crude output grew most in New Mexico: 185 thousand barrels a day more, to 2,420
+q3 exit=0 :: In which state did oil output grow the most over twelve months?
+research: crude_states_growth picked (its words: crude, state, production)
+research: the Python file printed 6 numbers, all matched; Stata not run here (no Stata on this machine)
+   Between 2025-07 and 2026-07, crude output grew most in New Mexico: 185 thousand barrels a day more, to 2,420
+q4 exit=0 :: Is there more or less natural gas in storage than usual for this week?
+research: gas_storage_week picked (its words: gas, storage)
+research: the Python file printed 5 numbers, all matched; Stata not run here (no Stata on this machine)
+   Working gas in Lower 48 storage was 3,834 billion cubic feet in the week of 2026-11-27, 2.0% below a year before and 3.4% above the five-year average
+q5 exit=0 :: What are US gas stocks in storage now compared with last year?
+research: gas_storage_week picked (its words: gas, storage)
+research: the Python file printed 5 numbers, all matched; Stata not run here (no Stata on this machine)
+   Working gas in Lower 48 storage was 3,834 billion cubic feet in the week of 2026-11-27, 2.0% below a year before and 3.4% above the five-year average
+q6 exit=0 :: How full is natural gas storage against the five year average?
+research: gas_storage_week picked (its words: gas, storage)
+research: the Python file printed 5 numbers, all matched; Stata not run here (no Stata on this machine)
+   Working gas in Lower 48 storage was 3,834 billion cubic feet in the week of 2026-11-27, 2.0% below a year before and 3.4% above the five-year average
+q7 exit=0 :: How many megawatts of nuclear reactors were in outage this year?
+research: nuclear_outage_year picked (its words: nuclear, outage)
+research: the Python file printed 8 numbers, all matched; Stata not run here (no Stata on this machine)
+   From 1 January to 2026-10-21, US nuclear capacity out of service averaged 8,406 MW (8.5% of the fleet), against 8,877 MW over the same days of 2025; the worst day was 2026-04-20, 22,175 MW
+q8 exit=0 :: What was the worst day for nuclear outages this year and how does the average compare with last year?
+research: nuclear_outage_year picked (its words: nuclear, outage)
+research: the Python file printed 8 numbers, all matched; Stata not run here (no Stata on this machine)
+   From 1 January to 2026-10-21, US nuclear capacity out of service averaged 8,406 MW (8.5% of the fleet), against 8,877 MW over the same days of 2025; the worst day was 2026-04-20, 22,175 MW
+q9 exit=0 :: How much nuclear capacity was offline on average in 2026?
+research: nuclear_outage_year picked (its words: nuclear, outage)
+research: the Python file printed 8 numbers, all matched; Stata not run here (no Stata on this machine)
+   From 1 January to 2026-10-21, US nuclear capacity out of service averaged 8,406 MW (8.5% of the fleet), against 8,877 MW over the same days of 2025; the worst day was 2026-04-20, 22,175 MW
+q10 exit=0 :: What did California cap-and-trade allowances sell for at the latest auction?
+research: carb_allowance_price picked (its words: carbon, california)
+research: the Python file printed 7 numbers, all matched; Stata not run here (no Stata on this machine)
+   A current-vintage California allowance settled at USD 32.88 per ton at the 2026-11 auction; it rose 16.1% from USD 28.32 four auctions before
+q11 exit=0 :: How has the CARB auction price changed in a year?
+research: carb_allowance_price picked (its words: carbon, california)
+research: the Python file printed 7 numbers, all matched; Stata not run here (no Stata on this machine)
+   A current-vintage California allowance settled at USD 32.88 per ton at the 2026-11 auction; it rose 16.1% from USD 28.32 four auctions before
+q12 exit=0 :: Has the California carbon price risen at auction since last year?
+research: carb_allowance_price picked (its words: carbon, california)
+research: the Python file printed 7 numbers, all matched; Stata not run here (no Stata on this machine)
+   A current-vintage California allowance settled at USD 32.88 per ton at the 2026-11 auction; it rose 16.1% from USD 28.32 four auctions before
+q13 exit=0 :: How much is being spent building data centers in the US?
+research: datacenter_construction_growth picked (its words: data center, construction)
+research: the Python file printed 5 numbers, all matched; Stata not run here (no Stata on this machine)
+   US private spending on data center construction was USD 63.0 billion in the twelve months to 2026-08, 38% more than the USD 45.5 billion of the twelve months before
+q14 exit=0 :: Is US data center construction spending rising, and by how much?
+research: datacenter_construction_growth picked (its words: data center, construction)
+research: the Python file printed 5 numbers, all matched; Stata not run here (no Stata on this machine)
+   US private spending on data center construction was USD 63.0 billion in the twelve months to 2026-08, 38% more than the USD 45.5 billion of the twelve months before
+q15 exit=0 :: What was private data centre construction spending in the last twelve months?
+research: datacenter_construction_growth picked (its words: data center, construction)
+research: the Python file printed 5 numbers, all matched; Stata not run here (no Stata on this machine)
+   US private spending on data center construction was USD 63.0 billion in the twelve months to 2026-08, 38% more than the USD 45.5 billion of the twelve months before
