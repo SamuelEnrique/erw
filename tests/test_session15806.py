@@ -208,6 +208,31 @@ class Spot(unittest.TestCase):
             self.assertEqual(c["numbers"]["change_pct"], 50.0)
             c = engine.answer("What were the WTI and Brent spot prices on the latest day?", in_dir=d, checks=False, log=lambda *a: None)
             self.assertEqual(c["id"], "research_refusal")
+            c = engine.answer("What was the WTI crude oil spot price on 30 November 2026?", in_dir=d, checks=False, log=lambda *a: None)
+            self.assertEqual(c["numbers"]["latest_usd"], 85.0)       # the day named, not the latest
+            c = engine.answer("What was the WTI crude oil spot price on 29 November 2026?", in_dir=d, checks=False, log=lambda *a: None)
+            self.assertIn("the nearest held are 2025-12-02 and 2026-11-30", c["refusal"])
+
+    def test_a_month_or_a_year(self):
+        import engine
+        rows = [("eia:henry_hub", "spot_price", f"2025-{k:02d}-{dd:02d}", 3.0 + k / 10 + dd / 100, "USD/MMBtu") for k in range(1, 13) for dd in (2, 15)]
+        rows += [("eia:henry_hub", "spot_price", f"2024-{k:02d}-10", 2.0, "USD/MMBtu") for k in range(1, 13)]
+        rows += [("eia:henry_hub", "spot_price", "2026-01-05", 4.0, "USD/MMBtu")]
+        with tempfile.TemporaryDirectory() as d:
+            write(d, "eia_fuel_spot_prices", ["Series: eia:henry_hub = RNGWHHD"], rows)
+            c = engine.answer("What was the average Henry Hub natural gas spot price in 2025?", in_dir=d, checks=False, log=lambda *a: None)
+            n = c["numbers"]
+            self.assertEqual(n["days"], 24)
+            self.assertAlmostEqual(n["mean_usd"], round(sum(3.0 + k / 10 + dd / 100 for k in range(1, 13) for dd in (2, 15)) / 24, 3), places=3)
+            self.assertEqual(n["mean_before_usd"], 2.0)
+            self.assertEqual((n["high_day"], n["low_day"]), ("2025-12-15", "2025-01-02"))
+            c = engine.answer("What was the average Henry Hub spot price in October 2025, and how does it compare with October 2024?",
+                              in_dir=d, checks=False, log=lambda *a: None)
+            self.assertEqual((c["numbers"]["days"], c["numbers"]["mean_before_usd"]), (2, 2.0))
+            c = engine.answer("What was the average Henry Hub spot price in January 2026?", in_dir=d, checks=False, log=lambda *a: None)
+            self.assertIn("January 2026 is not over", c["refusal"])
+            c = engine.answer("What was the Henry Hub spot price in May?", in_dir=d, checks=False, log=lambda *a: None)
+            self.assertIn("a month without its year", c["refusal"])
 
 
 class Lng(unittest.TestCase):

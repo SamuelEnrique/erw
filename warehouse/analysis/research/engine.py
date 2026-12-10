@@ -90,7 +90,8 @@ def pick(question):
     period = [m.group(0) for m in PERIOD.finditer(question) if m.group(0) not in years
               and not (getattr(best, "ANY_YEAR", False) and re.fullmatch(r"(19|20)\d{2}", m.group(0)))      # chain 840 (D2): a module that reads the year
               and not (getattr(best, "ANY_MONTH", False) and (re.fullmatch(r"[a-z]+", m.group(0).lower())
-                                                               or m.group(0) in MONTH_YEARS(question)))]      # or a named month and its year (a year alone is not)
+                                                               or m.group(0) in MONTH_YEARS(question)))      # or a named month and its year (a year alone is not)
+              and not (getattr(best, "ANY_DAY", False) and re.fullmatch(r"\d{1,2}(st|nd|rd|th)? (of )?[a-z]{3}", m.group(0).lower()))]      # or a named day
     if period:
         return None, ("period", [best.ASKS, period[0]])
     needs = getattr(best, "NEEDS", ())

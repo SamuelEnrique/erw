@@ -30,7 +30,7 @@
    "subject": "oil",
    "expect": "answer",
    "question": "What were US commercial crude oil stocks, excluding the Strategic Petroleum Reserve, in the latest week reported?",
-   "seconds": 0.8
+   "seconds": 0.9
   },
   {
    "outcome": "answered",
@@ -91,7 +91,7 @@
    "subject": "oil",
    "expect": "answer",
    "question": "What was the average US retail price of regular gasoline in the latest week reported?",
-   "seconds": 0.8
+   "seconds": 0.9
   },
   {
    "outcome": "answered",
@@ -121,7 +121,7 @@
    "subject": "oil",
    "expect": "answer",
    "question": "How much liquefied natural gas did the United States export in the latest month held?",
-   "seconds": 0.8
+   "seconds": 0.7
   },
   {
    "outcome": "answered",
@@ -330,7 +330,7 @@
    "subject": "power",
    "expect": "answer",
    "question": "What share of US electricity generation came from natural gas in 2025?",
-   "seconds": 0.8
+   "seconds": 0.9
   },
   {
    "outcome": "answered",
@@ -350,7 +350,7 @@
    "subject": "power",
    "expect": "answer",
    "question": "What was the average US residential retail price of electricity in the latest month held?",
-   "seconds": 1.5
+   "seconds": 1.7
   },
   {
    "outcome": "answered",
@@ -384,7 +384,7 @@
    "subject": "power",
    "expect": "answer",
    "question": "How much electricity did Texas generate from solar in the latest month held?",
-   "seconds": 0.8
+   "seconds": 0.9
   },
   {
    "outcome": "answered",
@@ -404,7 +404,7 @@
    "subject": "power",
    "expect": "answer",
    "question": "How many MW of battery storage were operating in Texas in the latest month held?",
-   "seconds": 0.8
+   "seconds": 0.9
   },
   {
    "outcome": "answered",
@@ -424,7 +424,7 @@
    "subject": "power",
    "expect": "answer",
    "question": "How much electricity was sold to commercial customers in Texas in the latest month held?",
-   "seconds": 1.5
+   "seconds": 1.6
   },
   {
    "outcome": "answered",
@@ -442,7 +442,7 @@
    "subject": "power",
    "expect": "answer",
    "question": "What was CAISO's highest hourly demand in 2025, in MW?",
-   "seconds": 9.8
+   "seconds": 10.6
   },
   {
    "outcome": "answered",
@@ -478,7 +478,7 @@
    "subject": "power",
    "expect": "answer",
    "question": "Which fuel generated the most electricity in California in 2025?",
-   "seconds": 0.8
+   "seconds": 0.9
   },
   {
    "outcome": "answered",
@@ -512,7 +512,7 @@
    "subject": "power",
    "expect": "answer",
    "question": "How much electricity did US nuclear plants generate in 2025?",
-   "seconds": 0.8
+   "seconds": 0.9
   },
   {
    "outcome": "refused",
