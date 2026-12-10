@@ -17,7 +17,9 @@ as warehouse/validate/erw_validate.py enforces them: the same checks under the s
 no validator beside it, so the rules are written here; in a clone the tests hold the two to each other (the unit
 vocabulary, the columns, and the verdict on a set of files). The check is stricter than the validator in two places,
 both said in the report: a byte order mark at the start of the file, and a column name written twice (the validator's
-reader renames the second one before its own check sees it).
+reader renames the second one before its own check sees it). And it refuses as unreadable, with the line and what to
+write, a file in which a row holds more fields than the header names (a decimal comma does it on every row): a plain
+read would take the first column as an index and go on with every column moved one place.
 
 With `kind`, a few checks beyond the standard are added, each named `kind_...`: a price file's unit is a price, a
 dispatch file's unit is MW or MWh. They say what a join with an ERW price table needs, not what the standard asks.

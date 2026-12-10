@@ -110,6 +110,13 @@ is told to rename it; local times are told how to become UTC with daylight savin
 `melt` line. `kind="prices"` and `kind="dispatch"` add what a join with an ERW price table needs (a price in USD per
 something; dispatch in MW or MWh), each such check named `kind_...`.
 
+**A file saved from a spreadsheet** is the usual first try, and the check says what it found in words: a file
+separated by semicolons or tabs is told the one line that rewrites it with commas (with `decimal=','` when its numbers
+are written `10,5`); a row with more fields than the header, which a decimal comma or a thousands separator in a
+comma-separated file makes, is refused with its line number, because a reader would otherwise move every column one
+place; "Unicode Text" (UTF-16), a workbook under a `.csv` name and a byte order mark are each named with what to save
+instead. `UNIT` or `Timestamp` for a column is a rename, and the sentence says which.
+
 ### A worked example: a made-up dispatch file, checked, then priced
 
 The dispatch file below is **made up**. Its numbers are invented by the rule in the code, so that the example has
