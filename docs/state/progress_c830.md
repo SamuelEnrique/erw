@@ -13,6 +13,7 @@ Samuel's start line (10 December 2026): "Model spend USD 0. After part C go on t
 
 ## Steps
 
+- 11:33 UTC, part B read again on what is about to land (15402): on window 1's gate branch with window 2's merged in locally, the path's figures run through the branches' own libraries: step 1 NPV USD -58.39 million, IRR "none"; step 2 NPV USD -40.67 million, IRR -6.0 percent; step 3 47.2056 t per MW; window 1's own IRR check all passed. They are `friday.md`'s figures.
 - 11:32 UTC, for Samuel (15403): `portable.md` says where the landing stands (window 1's gate branch, window 2's row 60, what the laptop ran on the two merged).
 - 11:32 UTC, part D (15403): window 2 wrote its landing row 60 (`wip/c825` at `e7aad0fcb`); the laptop merged it into window 1's gate branch locally with main: no conflict, fourteen test files 193 passed, 1 skipped, exit 0, 147 imports resolve; told to window 1. Tried and not a recount: a second route to worked record 4's grid price (USD 34.07 per MWh, ERCOT's North zone, November 2025 to October 2026). The live set's hourly profile holds December 2025 to November 2026 and gives USD 34.04 (`runs/c830/zone_profile_live.py`): eleven months shared, so the level agrees and the figure itself is not checked.
 - 11:29 UTC, last-session duty (15403): the note brought current (window 1's gate branch and what ran on it, the three sources of worked record 4 read, the correction of the fourth question); one leftover word told to window 1 (the decision note still opens "Three worked records" above a list of four).
