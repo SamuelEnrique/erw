@@ -14,7 +14,7 @@ Written by the portable laptop (chain 830, session 15402) on 10 December 2026. F
 | 4. The decision record (Decisions) | no: not pushed yet | window 1 |
 | 5. Research answering a typed question | no: `/internal/research` is not pushed yet | window 2 |
 | 6. Ask, one question whose answer cites its table | the page read; no question asked (the laptop's model spend is USD 0 and its build holds no model key) | main |
-| A finished Thesis Builder report | none exists yet (window 2's count: best score 6 against a bar of 7) | window 2 |
+| A finished Thesis Builder report | none exists yet (window 2's count at 09:28 UTC: the night's second try scored 6 and 6 against a bar of 7; a third is with its readers) | window 2 |
 
 The faults are rows for the owning windows, worst first: seven for window 1 (`docs/state/landing_request_window1.md`, FW1 to FW7) and four for window 2 (`docs/state/landing_request_window2.md`, FV1 to FV4). The laptop changed nothing on any page.
 
@@ -102,7 +102,9 @@ Each is a choice between two things with megawatts, a place and a carbon differe
 
 ### 5. Research answers a typed question (4:00 to 4:40)
 
-Window 2's typed path on `/internal/research`: not pushed as of 09:20 UTC. Filled in at the re-read.
+Window 2's typed path on `/internal/research`: not pushed as of 09:35 UTC. Filled in at the re-read.
+
+**How the box stands today, from window 2's own read** (`docs/reviews/accelerator-2026-12-10/window2.md` on its branch `wip/c825`, "Research today"): the box on `/research` sends a question, up to ten tables and an email, writes a queued request, and the page says the answer comes by email. "It stops there": the worker skips those requests and nothing answers them. A question typed on Friday into today's box would be a promise nobody keeps.
 
 **Do not type a question on Friday unless window 2's page has landed and its five questions are in `window2.md` with their hand checks.** Today's Research page (`https://erw-flame.vercel.app/research`) has a box headed "Ask for an analysis" ("Your question: what should the warehouse analyse?"): it takes a request; it does not answer on the spot.
 
