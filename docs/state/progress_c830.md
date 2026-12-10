@@ -1,0 +1,25 @@
+# Progress of chain 830 (the portable laptop, one window, sessions 15400 to 15599: the difference counted, the Friday walk, a reader's own file)
+
+Chain file: `queue/done/830-night-10-december-portable-difference-friday-walk.md`. One line a step: its state and session. Newest at the top of "Steps". States: `done` with the commit, `waiting` with what for, `not built` with the free memory read.
+
+Samuel's start line (10 December 2026): "Model spend USD 0. After part C go on to part D until I stop this window." No model API is called.
+
+**Power, read at the start (08:26 UTC): the laptop reports it is on battery, 17 percent, falling (16 percent at 08:31). On battery it sleeps after 3 minutes idle; on AC it never sleeps. No power setting was changed. If it is not plugged in, this chain stops when the battery does: every step is pushed as it is finished.**
+
+## Taken over
+
+- `queue/next/811-resume-chain-810.md` still stands in queue/next and is left there: window 1 removes it (the chain file's start, step 1).
+- Two untracked files of 4 December stand in this folder and are left as they are, not this chain's: `docs/reviews/scv-2026-12-04/first-visit.md` and the folder `first-visit/` beside it.
+
+## Steps
+
+- 09:01 UTC, part C, the code (15401), done before part B's walk because the first build was refused for memory (892 MB free at 08:45 UTC, 2 GB needed): branch `wip/c830-own-file`, head `1a7f4e7f2`, cut from main at `caa36c170`. `erw.check_file` and `erw.read_file` (`package/src/erw/ownfile.py`): the validator's series rules under the same check names, a sentence each on what to change, no connection opened. `package/tests/test_ownfile.py`: 43 passed (a socket opened while a file is checked fails the test; the module imports the standard library and pandas only; nothing written; the verdict equal to `warehouse/validate/erw_validate.py` on 28 files; the README's example run as written). The repository's package tests (`tests/test_session1000`, `1001`, `1011`, `536`): 33 ran, 2 skipped, 0 failed. The README's worked example run once end to end against the public table `ercot_all_hub_prices_history` read from the Redivis draft: 48 of 48 hours priced (the made-up schedule's revenue is written nowhere). The whole suite is not yet run: the row for window 1 waits for it. waiting (the suite, after the walk's build is stopped), 15401
+- 08:59 UTC, part B, the build (15402): 2.8 GB free, the build lock taken, `npm run build` of this folder at main `1ba2a950a` started. Windows 1 and 2 have pushed `wip/c820d-carbon` (one file, `warehouse/derived/battery_carbon.py`) and `wip/c825` (the writer, its tests, documents): neither changes a file under `site/`, so the walk is of main's build; the Decisions page and the tons row do not exist yet.
+- 08:47 UTC, a correction (15400), `1ba2a950a`: the released Redivis version (v1.0) holds one starter table (`package/README.md`, `exports/redivis-starter/README.md`); `difference.md`, `docs/positioning.md` and `portable.md` had said none was released, after `docs/platform-tools.md`, tool 19, which is behind. done, 15400
+
+- 08:46 UTC, part A step 5, the rest, and the notes (15400): `docs/positioning.md` gains sections 3a (PUDL), 3b (the Stanford grid platform), 3c (what moved since 11 October) and 8.5 (the pages read), `c5219f2ec`; `scripts/check_positioning.py` prints the same lines before and after (exit 1 both times, for two reasons older than tonight: a fourth importer of the library, and `site/data/findings_audit.json`; a question for Samuel). `docs/reviews/accelerator-2026-12-10/portable.md` and `docs/state/note_2026-12-10_portable_c830.md` written. Part A: done, 15400
+
+- 08:41 UTC, part A steps 1 to 5 except the positioning sections (15400): 47 requests to the neighbors' own pages (PUDL, the Accelerator's project pages, Grid Status, CommonGrid), each host's robots file first. The count: `docs/reviews/accelerator-2026-12-10/difference.csv`, 601 public tables, written and recounted by `build_difference.py` (`--check` exit 0), totals in `difference_totals.md` (`e4a321b82`). The one screen: `difference.md` (three counts, what a reader can do, where the neighbors are ahead, five sentences, the source list). The Stanford platform is the Accelerator's project "An integrated platform for grid reliability, affordability, and sustainability"; its page names no data source, so that it draws on PUDL is not said. done, 15400
+- 08:38 UTC: the laptop is on AC and charging (18 percent); the power line above is past.
+
+- 08:31 UTC, the start (15400): this folder was a detached HEAD at `4b45250af` (5 December), 334 commits behind and none ahead; fast-forwarded to origin/main `1c1274441`. Precheck passed (on duty for "session 15400"). File 830 moved to queue/done (`a6472f867`); resume file 831 (`65b994f92`); both on main at `4591a66e8`. No REVIEW_FREEZE; the reviewer freeze (`scripts/scv_freeze.py files`: 339 files) runs to 20 December and none of them is touched. Sessions 15400 to 15599: no commit message on any branch since 20 November names one. Free memory 1.2 GB (a build needs 2 GB: no build now). Drive C 230 GB free. done, 15400
