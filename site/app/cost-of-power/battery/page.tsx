@@ -126,7 +126,7 @@ export default async function Battery({ searchParams }: { searchParams: Promise<
   // nodes wider than the hub; the twelve months' means weighted by the days held. Shown beside the figures, added to none.
   const l12m = lastTwelve(ms)?.map((r) => r.m) ?? [];
   // chain 820, session 15005 (the laptop's row FW19): ERCOT's twelve months stop while its ancillary prices are held
-  // (ercot_as_prices, newest hour 30 October 2026, held by the ruling of 6 November 2026). Said in the internal view only,
+  // (ERCOT's hourly ancillary service prices, newest hour 30 October 2026, held by the ruling of 6 November 2026). Said in the internal view only,
   // and only while the newest month held is two or more months behind the current one (one is the usual lag)
   const lastHeld = l12m.length === 12 ? l12m[11] : null;
   const now = new Date();
