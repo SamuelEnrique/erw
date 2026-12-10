@@ -691,6 +691,30 @@ class QueueMw(unittest.TestCase):
             self.assertEqual(c["numbers"]["mw"], 200)
 
 
+class CurtailmentYear(unittest.TestCase):
+    """Chain 840 (D2, the sixty's c06): a grid's curtailment in a whole year, all twelve months held."""
+
+    def test_twelve_months_or_refused(self):
+        import engine
+        rows = []
+        for y in ("2024", "2025"):
+            for k in range(1, 13):
+                if y == "2024" and k == 7:
+                    continue      # 2024 lacks July: not a whole year
+                rows.append(f"caiso:ISO,curtailed_solar_mwh,{y}-{k:02d}-01T00:00:00Z,{1000 * k},MWh,2026-09-29T01:09:38Z")
+                rows.append(f"caiso:ISO,curtailed_wind_mwh,{y}-{k:02d}-01T00:00:00Z,100,MWh,2026-09-29T01:09:38Z")
+        with tempfile.TemporaryDirectory() as d:
+            with open(os.path.join(d, "iso_curtailment_monthly.csv"), "w", encoding="utf-8", newline="\n") as f:
+                f.write("# Retrieved: 20261202T134724Z (UTC) by a test fixture\nentity,variable,ts_utc,value,unit,retrieved_at\n" + "\n".join(rows) + "\n")
+            c = engine.answer("How much solar and wind did CAISO curtail in 2025, in MWh?", in_dir=d, checks=False, log=lambda *a: None)
+            n = c["numbers"]
+            self.assertEqual(c["id"], "curtailment_year")
+            self.assertEqual((n["mwh"], n["solar_mwh"], n["wind_mwh"], n["top_month"]), (79200, 78000, 1200, "2025-12"))
+            self.assertIsNone(n["mwh_year_before"])                 # 2024 lacks July: not compared
+            c = engine.answer("How much solar did CAISO curtail in 2024?", in_dir=d, checks=False, log=lambda *a: None)
+            self.assertIn("not held: 2024-07", c["refusal"])
+
+
 class Page(unittest.TestCase):
     def test_the_twenty_on_the_internal_page(self):
         site = os.path.join(ROOT, "site")
