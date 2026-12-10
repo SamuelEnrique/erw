@@ -463,7 +463,11 @@ class Wired(unittest.TestCase):
     def test_the_run_takes_the_store(self):
         src = open(os.path.join(ROOT, "warehouse", "thesis", "run.py"), encoding="utf-8").read()
         self.assertIn('ap.add_argument("--events-from"', src)
-        self.assertIn("ev.keep_first_rank(changed, r.year_events, 12)", src)
+        self.assertIn("ev.keep_first_rank(changed, r.year_events, 14, rounds)", src)
+        # a line that is a Capital row ranks just under the first rank, ahead of the second
+        lines = [{"date": "2026-05", "text": {"text": "second rank", "sources": ["S2"]}}, {"date": "2026-02", "text": {"text": "the round", "sources": ["S9"]}}]
+        got = EV.keep_first_rank(lines, [{"date": "2026-05", "rank": 2, "ids": ["S2"]}], 1, [{"date": "2026-02", "sources": ["S9"]}])
+        self.assertEqual([x["text"]["text"] for x in got], ["the round"])
         self.assertIn("else changed[:10]", src)                       # a run with no store is cut as before
         self.assertIn("events_from=getattr(args, \"events_from\", None)", src)
 

@@ -204,6 +204,47 @@ class AnOrderOfTheYearUnderPolicyOnce(unittest.TestCase):
         self.assertTrue(R.same_action(b, "2026-12-03", "NRC"))
 
 
+class ATitleSaysWhatItsSeriesShows(unittest.TestCase):
+    CF = {"title": "US nuclear capacity factor", "unit": "percent", "freq": "P1Y",
+          "points": [[f"{y}-01-01", v] for y, v in zip(range(2015, 2026), (92.3, 92.3, 92.3, 92.5, 93.4, 92.4, 92.8, 92.7, 93.0, 90.8, 91.1))]}
+    COUNT = {"title": "power uprates the NRC has approved in total, United States", "unit": "count", "freq": "P1Y",
+             "points": [[f"{y}-01-01", v] for y, v in zip(range(2018, 2026), (164, 166, 168, 172, 172, 172, 172, 172))]}
+
+    def test_high_over_the_second_lowest_value(self):
+        got = R.title_direction("The fleet capacity factor remains high", self.CF, lambda *_: None, "trend 3 title")
+        self.assertEqual(got, "US nuclear capacity factor rose in 2025, its second lowest value since 2015")
+        top = dict(self.CF, points=self.CF["points"][:5])
+        self.assertEqual(R.title_direction("The fleet capacity factor remains high", top, lambda *_: None, "t"), "The fleet capacity factor remains high")
+
+    def test_a_count_that_has_stood_still_for_years(self):
+        got = R.title_direction("Power uprates the NRC has approved in total did not change in 2025", self.COUNT, lambda *_: None, "trend 1 title")
+        self.assertEqual(got, "Power uprates the NRC has approved in total did not change from 2021 to 2025")
+        got = R.title_direction("Approved uprates keep rising", self.COUNT, lambda *_: None, "trend 1 title")
+        self.assertEqual(got, "Power uprates the NRC has approved in total did not change from 2021 to 2025")
+
+    def test_a_highest_in_the_series_first_year(self):
+        s = {"title": "reactors operating at the year's end", "unit": "count", "points": [["2007-01-01", 104], ["2015-01-01", 99], ["2025-01-01", 94]]}
+        got = R.window_edge("The United States had 94 operating reactors at the end of 2025. The highest count was 104 in 2007.", s, lambda *_: None, "t")
+        self.assertTrue(got.endswith("The highest count was 104 in 2007. The series begins in 2007."))
+        kept = "The count was 94 at the end of 2025, against 99 in 2015."
+        self.assertEqual(R.window_edge(kept, s, lambda *_: None, "t"), kept)
+        said = "The count was highest in 2007, where the series begins in 2007."
+        self.assertEqual(R.window_edge(said, s, lambda *_: None, "t"), said)
+
+
+class TheReferencesAreWhatTheReportCites(unittest.TestCase):
+    def test_every_cited_id_and_no_other(self):
+        report = {"sources": [{"id": "S99"}], "trends": [{"fact": {"text": "x", "sources": ["S1", "E1"]}, "sources": ["S2"]}],
+                  "timing": {"changed": [{"date": "2026-09", "text": {"text": "y", "sources": ["S85"]}}]}, "capital": {"rounds": [{"sources": ["S3"], "investors": {"missing": "x"}}]}}
+        self.assertEqual(R.cited_ids(report), {"S1", "S2", "S3", "S85", "E1"})
+
+    def test_a_page_with_no_title_of_its_own(self):
+        self.assertEqual(R.page_title("Nrc", "https://www.nrc.gov/sites/default/files/cdn/doc-collection-news/2026/26-061.pdf"), "nrc.gov: 26-061.pdf")
+        self.assertEqual(R.page_title("January 2026", "https://www.nrc.gov/docs/ML2600/ML26009A086.pdf"), "nrc.gov: ML26009A086.pdf")
+        self.assertEqual(R.page_title("This section of the FEDERAL REGISTER", "https://www.govinfo.gov/content/pkg/FR-2026-04-15/pdf/2026-07301.pdf"), "govinfo.gov: 2026-07301.pdf")
+        self.assertEqual(R.page_title("Power uprate", "https://www.nrc.gov/x"), "Power uprate")
+
+
 class TheListsOwnAnd(unittest.TestCase):
     def test_one_and(self):
         fact = {"text": "The companies are fleet owners planning uprates (Gone Power, Vistra and Southern Company), restart owners and operators "

@@ -1435,6 +1435,11 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         "with their meanings), the trends, five where the series listed below allow (a short title; the claim in one or two sentences as the sources state it; "
         "what statistic measures it), the timing (is the market still being installed or already deploying, and the "
         "evidence sentences from the notes), and one sentence on the policy that bears on it. "
+        # chain 845 (both readers of nuclear try 5: "launched under Executive Order 14300", an order one page gives and a
+        # programme another page gives, joined by the writer; the programme's own page names another order)
+        "That policy sentence states what one page of the notes states: it does not join an order, a law or a rule to a "
+        "programme unless a page itself says the one was made under the other, and it gives an order's or a law's number "
+        "only as that page gives it. "
         # session 14500: the last twelve months and the open questions
         f"In timing's field changed, write what changed in the niche from {day_words(since.isoformat())} to {day_words(today.isoformat())}, "
         "as the notes give it: at most ten events, newest first, each one sentence with its number as the source gives it, its date "
@@ -2204,6 +2209,23 @@ _REACH = re.compile(r"\b(?:of all|than (?:any|all|every)|among all|all (?:other 
                     r"as \w+ (?:approach|near|loom|arrive|come)\w*|despite|after years)\b", re.I)
 
 
+_HIGH = re.compile(r"\b(?:(?:remain|stay|hold|keep)(?:s|ed|ing)? (?:high|strong|elevated)|stayed high|still high|near (?:its|a|the) (?:record|peak|high)|at (?:a|its) (?:record|peak|high))\b", re.I)
+
+
+def window_edge(text, s, log, where):
+    """Chain 845 (a reader of nuclear try 5: "The highest count was 104 in 2007" under a series that begins in 2007; the
+    publisher's own peak is 112, years before): a Fact that names a highest or a lowest in the first year its series
+    holds says where the series begins, in a sentence of its own."""
+    pts = [p for p in s.get("points") or [] if p[1] is not None]
+    first = str(pts[0][0])[:4] if pts else ""
+    if not first.isdigit() or re.search(rf"\b(?:begins?|starts?|since|from) (?:in )?{first}\b", text):
+        return text
+    if any(re.search(r"\b(?:highest|lowest|peak(?:ed)?|record|most|fewest)\b", sent, re.I) and re.search(rf"\b{first}\b", sent) for sent in sentences(text)):
+        log(f"    {where}: a highest or lowest is named in {first}, the first year the series holds; the Fact says where the series begins")
+        return text.rstrip() + f" The series begins in {first}."
+    return text
+
+
 def title_direction(title, s, log=None, where=""):
     """Chain 825 (session 15201; the verdicts of rounds 5 and 6 flagged titles that say rising over figures that fell, and
     run b8277f's "ticks up" stood over a series read again at 94 and 94): a drawn trend's title that says its subject
@@ -2232,7 +2254,20 @@ def title_direction(title, s, log=None, where=""):
     reach = _REACH.search(title)
     if reach and log:
         log(f"    {where}: the title claims {reach.group(0)!r}, which its series cannot show")
-    if not reach and not ((up and not down and d <= 0) or (down and not up and d >= 0)):
+    # chain 845 (both readers of nuclear try 5: "remains high" stood over the two lowest values of the eleven drawn): a
+    # title that says high or strong over a latest value among the two lowest of five or more is written from the series
+    vals_ = sorted(float(p[1]) for p in pts)
+    low_rank = vals_.index(float(last[1])) if len(vals_) >= 5 else 9
+    high_claim = bool(_HIGH.search(title)) and low_rank <= 1
+    # the same readers: two titles said "did not change in 2025" and one hid that the count has stood still since 2021
+    run_from = last
+    for p in reversed(pts[:-1]):
+        if abs(float(p[1]) - float(last[1])) > 1e-9 * max(1.0, abs(float(last[1]))):
+            break
+        run_from = p
+    long_flat = flat and str(run_from[0])[:4].isdigit() and str(last[0])[:4].isdigit() and int(str(last[0])[:4]) - int(str(run_from[0])[:4]) >= 3
+    said_flat = bool(re.search(r"\bdid not change in \d{4}$", title))
+    if not reach and not high_claim and not (long_flat and said_flat) and not ((up and not down and d <= 0) or (down and not up and d >= 0)):
         return title
     what = clean(s.get("title", ""))
     what = re.sub(r",\s*(?:United States|US|U\.S\.)(?:,.*)?$", "", what).strip()
@@ -2244,10 +2279,15 @@ def title_direction(title, s, log=None, where=""):
     year = str(last[0])[:4] if annual else day_words(str(last[0])[:10]) if on_day else str(last[0])
     if on_day:      # chain 825 (run 53088e: "fell in 19 June 2026"): a report's day is "in the report of", against the one before
         new = f"{what[:1].upper() + what[1:]} {verb} in the report of {year}" if what else title
+    elif long_flat and annual:
+        new = f"{what[:1].upper() + what[1:]} did not change from {str(run_from[0])[:4]} to {year}" if what else title
     else:
         new = f"{what[:1].upper() + what[1:]} {verb} in {year}" if what else title
+        if high_claim and what and annual:
+            new += f", {'its lowest' if low_rank == 0 else 'its second lowest'} value since {str(pts[0][0])[:4]}"
     if log and new != title:
-        log(f"    {where}: the title says {'a rise' if up else 'a fall'} and the series' latest change is {plain_num(round(d, 3))}; written again: {new!r}")
+        said = "high" if high_claim else "no change in the year" if (long_flat and said_flat) else "a rise" if up else "a fall"
+        log(f"    {where}: the title says {said} and the series' latest change is {plain_num(round(d, 3))}; written again: {new!r}")
     return new
 
 
@@ -2457,6 +2497,42 @@ def long_span_lead(said, s, log, where):
     return " ".join([new] + sents[1:]).strip() if new else " ".join(sents[1:]).strip()
 
 
+def cited_ids(report):
+    """Every source id a finished report cites: each list under a key named sources, wherever it stands, and the page
+    of each Policy action when it is one of the run's sources (an action is cited by its address)."""
+    out = set()
+
+    def walk(x, key=""):
+        if isinstance(x, dict):
+            for k, v in x.items():
+                if k == "sources" and isinstance(v, list) and all(isinstance(i, str) for i in v):
+                    out.update(i for i in v if re.fullmatch(r"[SE]\d+", i))
+                elif k != "sources":
+                    walk(v, k)
+        elif isinstance(x, list):
+            for v in x:
+                walk(v, key)
+    walk({k: v for k, v in report.items() if k != "sources"})
+    return out
+
+
+_NO_TITLE = re.compile(r"^(?:\W*(?:nrc|doe|ferc|pdf|untitled|document|home|news|press release)\W*|(?:January|February|March|April|May|June|July|August|September|October|November|December) \d{4}|"
+                       r"This section of the FEDERAL REGISTER.*|\[?\d{4}-\d{2}-P\]?.*|Microsoft Word - .*)$", re.I)
+
+
+def page_title(title, url):
+    """A reference's title as a reader can use it: a page whose own title is its publisher's initials, a month or a
+    file's boilerplate ("Nrc", "January 2026", "This section of the FEDERAL REGISTER": readers of nuclear try 5) is
+    named by its host and its file."""
+    import urllib.parse
+    if title and not _NO_TITLE.match(title.strip()) and len(title.split()) >= 2:
+        return title
+    parts = urllib.parse.urlsplit(url or "")
+    host = re.sub(r"^www\.", "", parts.hostname or "")
+    leaf = urllib.parse.unquote(parts.path.rstrip("/").rsplit("/", 1)[-1])
+    return f"{host}: {leaf}" if host and leaf else (host or title)
+
+
 def same_action(action, date, actor):
     """An action the Policy section lists already, for an event of the year: the same whole day, and the same body by its
     name, by its initials (PUCT for the Public Utility Commission of Texas) or by a name its title opens with."""
@@ -2632,6 +2708,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
         if s:
             said = count_changes(said, s, log, f"trend {n} fact")
             said = long_span_lead(said, s, log, f"trend {n} fact")
+            said = window_edge(said, s, log, f"trend {n} fact")
         if s and said:
             said = f"{said} {other_figure(r, s, ids, log, f'trend {n} fact')}".strip()
         fact = {"text": said or "not confirmed", "sources": ids}
@@ -3263,7 +3340,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
               "evidence": kept([T(e["text"], e["sources"], "timing evidence") for e in tim["evidence"] if keep(e["sources"])
                                 and (not re.search(r"\d", e.get("text", "")) or any(tb.established((by_src.get(i) or {}).get("url")) for i in keep(e["sources"])))]),
               # chain 845: with the stage's events the list is cut by weight, not by recency (events.keep_first_rank)
-              "changed": ev.keep_first_rank(changed, r.year_events, 12) if getattr(r, "year_events", None) else changed[:10]}
+              "changed": ev.keep_first_rank(changed, r.year_events, 14, rounds) if getattr(r, "year_events", None) else changed[:10]}
     # chain 845 (both readers of nuclear try 4: "the Policy section is two lines and misses the niche's own federal
     # programme"): an event of the year's list that the stage found as a programme, an order, a law or a rule, on a page
     # of the agency or of the press, is listed under Policy as well, with that page; a loan to one company stays a
@@ -3309,10 +3386,17 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
               "connector_tabs": {"note": CONNECTOR_NOTE, "columns": CONNECTOR_TABS}}
     by_id = {s["id"]: s for s in r.sources.values()}
     erw = {e["id"]: e for e in r.erw}
-    for i in sorted(used, key=lambda s: (s[0], int(s[1:]) if s[1:].isdigit() else 0)):
+    # chain 845 (both readers of nuclear try 5: "64 sources cited" over eleven references no line cites, three of them
+    # about a deal the scope check had cut, and S85 cited by a line and not listed): the references are the sources the
+    # finished report cites, read off the report itself, no more and no fewer
+    cited_ = cited_ids(report)
+    if cited_ != used:
+        log(f"    references: {len(used - cited_)} sources no line of the finished report cites are not listed"
+            + (f"; {len(cited_ - used)} cited by a line and not counted before are listed ({', '.join(sorted(cited_ - used)[:6])})" if cited_ - used else ""))
+    for i in sorted(cited_, key=lambda s: (s[0], int(s[1:]) if s[1:].isdigit() else 0)):
         if i in by_id:
             s = by_id[i]
-            report["sources"].append({"id": i, "kind": "web", "title": clean(s["title"])[:200], "url": s["url"], "retrieved": s.get("retrieved", "")})
+            report["sources"].append({"id": i, "kind": "web", "title": page_title(clean(s["title"])[:200], s["url"]), "url": s["url"], "retrieved": s.get("retrieved", "")})
         elif i in erw:
             report["sources"].append({"id": i, "kind": "erw", "title": f"ERW table {erw[i]['args'].get('table') or 'query'}", "url": "", "retrieved": dt.date.today().isoformat()})
     return report

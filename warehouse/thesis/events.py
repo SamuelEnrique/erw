@@ -843,13 +843,17 @@ def notes_block(offered, store):
             "press. Rank 1 is what a principal opens the report for. Where a line and a later passage differ on one fact, the line stands:\n" + lines)
 
 
-def keep_first_rank(changed, offered, n=12):
+def keep_first_rank(changed, offered, n=12, rounds=None):
     """The list of the last twelve months, cut to n by weight and not by recency (the verdicts of 10 December: "the list
     is chosen by recency, not weight"). An event of the report is ranked by the stage's event of the same month that
-    shares a source with it; one the stage did not find ranks between the second and the third. Newest first."""
+    shares a source with it; one the stage did not find ranks between the second and the third. A line that is a row of
+    the Capital table (its month and a source of the row) ranks just under the first: both readers of nuclear try 5
+    missed the report's one private round in the list. Newest first."""
     def rank(x):
         ids = set(x["text"].get("sources") or [])
         hit = [e["rank"] for e in offered if e["date"][:7] == x["date"][:7] and ids & set(e["ids"])]
+        if any(isinstance(row.get("date"), str) and row["date"][:7] == x["date"][:7] and ids & set(row.get("sources") or []) for row in rounds or []):
+            hit.append(1.5)
         return min(hit) if hit else 2.5
     order = sorted(changed, key=lambda x: (rank(x), [-ord(c) for c in x["date"]]))[:n]
     return sorted(order, key=lambda x: x["date"] + "-00" * (2 - x["date"].count("-")), reverse=True)
