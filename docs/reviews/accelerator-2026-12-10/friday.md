@@ -1,0 +1,135 @@
+# Friday 11 December: the walk, and a five-minute path
+
+Written by the portable laptop (chain 830, session 15402) on 10 December 2026. For Samuel. Everything here is in the internal view, from his own account.
+
+**How this was read.** As an outside reviewer who asks one thing of every screen: what decision does this serve, for whom, and can I already get it elsewhere. Then as someone trying to break it. A local build of main at `1ba2a950a`, served on the laptop at 09:02 UTC, the internal view, 1280 px, never production. Every control of the battery tab was driven to its ends by script; the page's text at each state is kept on the laptop (`runs/c830/walk/`). The figures below are what that build printed on 10 December. A figure built from the last twelve whole months moves when a new month completes: read it again on the day.
+
+**What is walked and what is not, as of 09:20 UTC.**
+
+| Step of the path | Walked | On |
+|---|---|---|
+| 1. The battery decision, before tax | yes, every control | main |
+| 2. The same decision after tax | yes, every input to its ends | main |
+| 3. Tons of CO2 on that decision | the method, the data file and the replication read and run; the page's row not yet seen in a browser | window 1's branch `wip/c820d-carbon` |
+| 4. The decision record (Decisions) | no: not pushed yet | window 1 |
+| 5. Research answering a typed question | no: `/internal/research` is not pushed yet | window 2 |
+| 6. Ask, one question whose answer cites its table | the page read; no question asked (the laptop's model spend is USD 0 and its build holds no model key) | main |
+| A finished Thesis Builder report | none exists yet (window 2's count: best score 6 against a bar of 7) | window 2 |
+
+The faults are rows for the owning windows, worst first: seven for window 1 (`docs/state/landing_request_window1.md`, FW1 to FW7) and four for window 2 (`docs/state/landing_request_window2.md`, FV1 to FV4). The laptop changed nothing on any page.
+
+## Before the meeting
+
+1. Open the internal view once (`https://erw-flame.vercel.app/internal/open`) and keep the browser open. The door counts every unlock.
+2. Open each address of the path in its own tab, in order, and leave them loaded. An address carries its settings, so a reload gives the same screen.
+3. Set the window to 1440 px or wider. At 1280 px the battery tab is 1,321 px wide in the internal view and shows a sideways scroll bar (FW5).
+
+## The path
+
+It opens with a decision. The grid map is not on it.
+
+### 1. The decision (0:00 to 1:15)
+
+**Say:** "A developer is deciding whether to build a 100 MW, 4-hour battery in Texas. What did that battery earn last year, and does it pay back?"
+
+- **Address:** `https://erw-flame.vercel.app/cost-of-power/battery?grid=ercot&dur=4&strat=foresight&mw=100`
+- **Click:** nothing. Scroll to "What did it earn?", then to "Is it worth building?".
+- **See:** the sentence "Over the last twelve months a 100 MW, 4-hour battery in ERCOT earned USD 80.40 per kW, 33 percent of it from ancillary services, and covered its debt 2.58 times." Three cards: USD 80.40 per kW (USD 8.04 million, November 2025 to October 2026); a bad month USD 475,477 (December 2024); debt coverage 2.58 times. Under "Scenarios A and B": NPV at the hurdle rate USD -58.39 million; IRR none.
+- **The figure on the day:** USD 80.40 per kW; NPV USD -58.39 million. The answer at last year's prices is no. Say so: a tool that says no is the point.
+- **Then one click:** the "Price years" box, choose "2023". NPV becomes USD 170.06 million and IRR 45.3 percent. The decision turns on which years the reader believes, and the page lets the reader choose (address: add `&py=year_2023`).
+
+**The likeliest question:** "Can I get this from PUDL, from Grid Status, or from the platform the Accelerator already funds?"
+
+- The count (`difference.md`, section 1; `difference.csv`): of the ERW's 601 public tables, 33 are wholesale prices and congestion and 8 are ancillary service prices. PUDL's pages list none of the 41. Grid Status's pages describe data of the kind 17 of the 33 hold; a model of a project's revenue was not found on the pages read. The Accelerator project's page names no data source, and a tool that prices a project was not found on it (`difference.md`, section 2, row "Get a project's revenue after tax at a node", and section 6 for the pages read).
+- Say plainly where they are ahead: Grid Status holds nodal prices at 75,000 points and the ERW's battery is priced at the hub. The page says so itself ("Energy is priced at ERCOT's HB_HUBAVG hub, not the battery's own node").
+
+**The second question:** "Is the model right?" The page answers before he does: "this model takes USD 2.14 per kW a month; ERCOT's storage resources were awarded USD 0.37 ... the model is 5.71 times the awards", and "February 2021 (Winter Storm Uri) alone is 57 percent of everything this battery earned in the 106 months held". The evidence: 25 published figures compared, each with its gap (`https://erw-flame.vercel.app/data/methods/battery_earns_algorithm#cross-checks`), and the hour-by-hour CSV with a Stata do-file and its Python mirror at the foot of the page.
+
+**Fallback:** the address reloads the same screen. If the page does not load, the same figures are in `https://erw-flame.vercel.app/cost-of-power/battery/months.csv` (each month's energy, ancillary and total for 100 MW, 4-hour).
+
+### 2. The same decision after tax (1:15 to 2:30)
+
+**Say:** "A lender wants it after tax, with the investment credit."
+
+- **Address:** the same page. Scroll to "After tax, to an operator's depth (internal view)".
+- **Click:** type three things, which the panel asks for and has no default for: "Year construction began" 2026; "Price per dollar of credit" 0.92; "State income tax rate" 0.
+- **See:** Credit rate 30.00 percent; Credit USD 333.00; Credit's cash USD 306.36; Depreciable basis USD 943.50; Equity paid in USD 888.00 (all per kW); NPV at 12.00 percent "USD -406.70; USD -40.67 million"; IRR to equity -6.0 percent; a table of each year to year 20; then "NPV and IRR by capital cost, adders and the credit's price".
+- **The figure on the day:** NPV USD -40.67 million with the 30 percent credit sold at 0.92. With both adders (energy community and domestic content) the table's cell reads -202.46 per kW and -1.0 percent. Still no, at last year's prices.
+
+**Three things to know before he asks (rows FW1 to FW3):**
+
+- **Two NPVs for scenario A are now on one screen:** USD -58.39 million above and USD -40.67 million here, and no line on the page says why. They are one model. Checked on the build: with "Claim the credit" off, "The owner" set to "a tax-paying owner" and "Bonus depreciation" 0, the panel prints USD -583.94 per kW, USD -58.39 million, the figure above to the cent. The panel differs because it carries losses forward for a standalone project, takes 100 percent bonus depreciation and claims the credit. Say that sentence yourself until the page does.
+- **The third table is headed "Credit sold at USD 1.0120 per dollar"** when the price is 0.92: the page's ten percent step goes past a dollar. Typing 0.90 instead gives a top step of 0.99; the figures above are then different (the credit's cash is 0.02 x 333 = USD 6.66 per kW lower, so NPV is about USD -413.36 per kW; read it on the day).
+- **Do not type past the ends.** A price above 1, a negative price, a state rate above 100 or a qualified investment above 100 are all taken and printed as results.
+
+**The likeliest question:** "Who checked the tax?" The method note, `docs/methods/battery_after_tax.md`, with each line's section of the statute; the page's own words: "Confirm the project's eligibility, its credit rate and its tax class with counsel before use." The year table lets him check one year by hand: year 1 income 80.40, fixed O&M 22.00, interest 17.76, depreciation 943.50, so taxable income -902.86 (it does).
+
+**Fallback:** if the panel shows "To compute: ..." it is waiting for one of the three inputs. If it will not compute, stay on step 1's NPV, which is after federal tax at 21 percent already.
+
+### 3. Tons of CO2 on the same decision (2:30 to 3:15)
+
+Built by window 1 tonight, on `wip/c820d-carbon`; on the page only after it lands. The Accelerator's own feedback asked for the emissions impact in numbers.
+
+- **Address:** the same page, "Scenarios A and B", the new row "CO2 avoided, last twelve months".
+- **See:** for scenario A at the defaults, 4,502 t (metric tons, for 100 MW, "at the grid's average rate in each hour; negative: added"), over 359 of 364 days, with the days left out named.
+- **The figure on the day:** 4,502 t of CO2 avoided over the twelve months, 45.0 t per MW. The laptop ran window 1's replication file on its hour-by-hour CSV on 10 December and got the same: 45.0214 t per MW, 359 days kept, 5 left out. By month it runs from 9.3 t per MW (February 2026) to -2.1 (September 2026, when the battery added carbon).
+
+**The likeliest question:** "Average or marginal?" Average, and the page's hover tip says so. `docs/methods/battery_carbon.md`, section 4, compares it with one published study (WattTime, November 2025): the ERW's California case has the sign of that study's marginal figure at a third of its size, and the opposite sign to its average-rate figure. The note's own sentence: "Marginal rates ... are the measure a decision should rest on. The ERW does not hold them." Say it first. A figure whose sign depends on the rate chosen is a reason to fund the marginal rates, not a result to defend.
+
+**The second question:** "Is 4,502 tons large?" No. It is 45 t per MW a year against a capital cost of USD 1,110 per kW. The row's use is the difference between two choices (B less A is printed under B), not the total.
+
+**The third:** "PUDL has emissions." PUDL's pages say the EIA-930 CO2 files "have not (yet) been integrated into PUDL" (`difference.md`, section 6, the PUDL pages read on 10 December); the ERW's hourly intensity table is built from them. Of the ERW's 19 emissions tables PUDL's pages list none as held and two as planned.
+
+**Fallback:** if the row has not landed, show the method note and the replication output above, and say "built last night, in review". Do not show a branch.
+
+### 4. The decision, written down (3:15 to 4:00)
+
+Window 1's Decisions page: not pushed as of 09:20 UTC. The address, the click and the three worked records come from `docs/reviews/accelerator-2026-12-10/window1.md` when it exists; this step is filled in at the laptop's re-read at the end of the night.
+
+**Fallback that exists today:** the battery tab's own A and B. In the "Financing" box press "Scenario B", set "Investment tax credit" to 30, and the table "Scenarios A and B" shows both columns with "What differs" under them. Read on the build with the credit set on one scenario: NPV USD -27.67 million with a 30 percent credit against USD -58.39 million without (USD -17.43 million at 40 percent, USD -7.19 million at 50). The address then carries the scenario and can be sent to someone.
+
+**The likeliest question:** "Who is this record for?" A developer or an investor choosing between two places or two structures, and the proposal's measurement: megawatts, place, and the carbon difference against the alternative. No count of records exists yet; do not state one.
+
+### 5. Research answers a typed question (4:00 to 4:40)
+
+Window 2's typed path on `/internal/research`: not pushed as of 09:20 UTC. Filled in at the re-read.
+
+**Do not type a question on Friday unless window 2's page has landed and its five questions are in `window2.md` with their hand checks.** Today's Research page (`https://erw-flame.vercel.app/research`) has a box headed "Ask for an analysis" ("Your question: what should the warehouse analyse?"): it takes a request; it does not answer on the spot.
+
+**Fallback that exists today:** `https://erw-flame.vercel.app/research`: 13 charts on the build, each finding with its table, its publisher, its read date and its rows as a CSV. The claim to make is the file that reproduces the number, which a dashboard does not give (`difference.md`, section 2, row "Get a finding with a file that reproduces it"). Choose the card beforehand and keep its address: the page opens on the day's finding, whatever it is (on 10 December, the United States' share of world oil production), and a finding on oil is not the decision this path is about. The library filters by topic and grid, and "a filtered view keeps its address".
+
+### 6. Ask (4:40 to 5:00)
+
+- **Address:** `https://erw-flame.vercel.app/ask`
+- **Click:** the first example, "How many megawatts of large loads, such as datacenters, had ERCOT approved to energize as of its June 2026 status report?", then "Ask". It is a decision's question (how much large load a grid has let on), and it names a closed report, so its answer does not move with the hour.
+- **See:** an answer with its figure and, under it, the table (`ercot_large_load_status`), the query and the read date. The page's own words: "An answer can take up to two minutes."
+- **The figure on the day:** 8,927 MW, as the question answered on 6 December on a local build of main (`site/lib/chat/starters.ts`, the comment above the examples). Not asked by the laptop tonight: its model spend is USD 0. Ask it once on Friday morning, in the same browser, so that the figure is known before the room sees it.
+
+**Do not press the second example** ("By Berkeley Lab's count, how many months ..."). On 6 December it answered a median of 48.7 months over 69 projects from `interconnection_durations_summary` (`site/lib/chat/starters.ts`). Window 2 found tonight that this table differs from Berkeley Lab's own (ERCOT 2025: 48.70 against 48.05 months; for the US the table rises to 65.3 where the publisher's falls to 60.8), because the ERW recomputes the median from a public file that holds about half the projects Berkeley Lab counts (window 2's row 58 for window 1, on `wip/c825`). Until that row lands, the answer says "by Berkeley Lab's count" and is not Berkeley Lab's count.
+
+**The likeliest question:** "How do I know it did not make the number up?" Every number in an answer must appear in a result of a query made for it (`ARCHITECTURE.md`, section 1), and the page shows the query.
+
+**Fallback, for the two minutes:** the stored answer already on the page ("An answer this box gave on 19 October 2026, stored as given"), which shows a figure, its table and its query without asking anything. Know one thing about it: the table it cites, `cost_of_power_monthly`, has been held since 21 October ("license needed": three other grids' terms), so if he asks to download that table the answer is not yet.
+
+## What not to click on Friday
+
+- **Thesis Builder's three "Finished reports"** (`/thesis`). None has cleared the bar, and the first opens with a figure from the reactor table window 2 corrected tonight (FV1). Open a report only if `window2.md` lists it as finished with two scores of 7 or more.
+- **"Run" on Thesis Builder, and the question box on Research.** Each spends, and each takes minutes.
+- **SPP on the battery tab.** It opens with figures in the internal view and is in review until its license is answered.
+- **The Runs table at the foot of `/thesis`:** 70 rows, six failed, one "Running" since 4 December (FV3).
+- **Ask's second example** (above).
+
+## On frozen reviewer pages: after 20 December
+
+Faults on pages the reviewer freeze holds (`scripts/scv_freeze.py files`). Nothing was changed, and no machine changes these files before the freeze ends.
+
+| Where (the frozen file) | What the page shows | Why |
+|---|---|---|
+| `/ask`, the second example (`site/lib/chat/starters.ts`) | "By Berkeley Lab's count, how many months did the typical power project that began operating in ERCOT in 2025 take ..." | The figure it returns is the ERW's own median over 69 projects (48.7 months), not Berkeley Lab's table (48.05). The table's mend is window 2's row 58 for window 1 and is not frozen; the question's words are |
+| `/ask`, the stored answer (`site/app/ask/StoredAnswer.tsx`) | "An answer this box gave on 19 October 2026, stored as given", citing `cost_of_power_monthly` | Two days after that answer the table was held ("license needed since 2026-10-21", `erw.license("cost_of_power_monthly")`): the page's one worked answer cites a table a reader may not have. Its figure is ERCOT's, a public publisher's |
+| `/thesis`, the heading "Finished reports" (`site/app/thesis/page.tsx`) | Three reports of 5 and 6 December under that heading | None cleared the bar (FV1). The store's rows can change before the 20th; the heading cannot |
+| `/thesis`, the "Runs" table's last two columns (the same file) | "Companies 0" and "PitchBook pending" on 55 of 70 rows | FV4 |
+
+## The second read: an investor with ten minutes who asks who pays
+
+Part D of the chain; written after the path's last three steps can be walked.
