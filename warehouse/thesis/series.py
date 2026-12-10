@@ -330,6 +330,11 @@ DERIVED_OK = {
                                            "projects_signed_in_year": "interconnection agreements signed in the year"},
     "grid_peak_vs_capacity": {"peak_demand_mw": "the year's peak hourly demand", "capacity_mw": "generating capacity online at the end of the year"},
     "nuclear_fleet_status": {"capacity_mw": "nuclear capacity", "reactors": "reactors operating"},
+    # chain 825 (session 15201, batteries back for niches): the fleet of batteries operating at each month's end, from
+    # EIA-860M (docs/methods/storage_buildout.md). The planned columns are a developer's dates, not observations: not offered
+    "storage_buildout_monthly": {"battery_operating_mw": "battery storage operating at the month's end (power)",
+                                 "battery_operating_mwh": "battery storage operating at the month's end (energy)",
+                                 "battery_operating_mw_net_added_12m": "battery storage power added, net, in the twelve months to the month"},
     "carbon_intensity_monthly": None,
     "state_generation_mix_monthly": None,
     "iso_curtailment_monthly": None,
@@ -626,6 +631,13 @@ def pull(entry, count, table_dir=None, log=None, raw_dir=None):
     counts = None
     if src == "ERW":
         path = os.path.join(table_dir, entry["table"] + ".csv")
+        # chain 825 (session 15201): a corrected copy of a table, kept while its fix waits to land (THESIS_TABLE_OVER names
+        # the folder; the run's log and the state name the copy read), is read in place of the warehouse's own
+        over = os.environ.get("THESIS_TABLE_OVER", "")
+        if over and os.path.exists(os.path.join(over, entry["table"] + ".csv")):
+            path = os.path.join(over, entry["table"] + ".csv")
+            if log:
+                log(f"    {entry['table']}: read from the corrected copy {path} (THESIS_TABLE_OVER), not the warehouse's own")
         if not os.path.exists(path):
             path = _restore(entry["table"], os.path.join(ROOT, "runs", "thesis_tables"), log)      # never into warehouse/output
         df, head = _read(path)

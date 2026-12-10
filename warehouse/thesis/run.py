@@ -954,6 +954,10 @@ def execute(r, run_id, niche, stage, geography, log, searches=8, landscape_from=
 # session (execute above, kept whole), reversible by this one line.
 
 COMPANY_SEARCH = False
+# Chain 825 (session 15201, Samuel's word of 10 December 2026: "Batteries are back for niches and questions"): the rules of
+# 6 December that kept batteries and storage out of a report (no series, trend, company, round or sentence about them) stand
+# off. They stay in the code behind this switch, so that a ruling the other way is one line.
+BATTERIES_SHOWN = True
 SMALL = "claude-haiku-4-5"         # the small model the site's gate and the Ask planner already use
 REPORT_VERSION = 2
 # What each stage of the market run may cost at most, rounded up from the small call measured on 9 October 2026 (the
@@ -1016,9 +1020,13 @@ NEUTRAL = ("The report is neutral: it describes the market and never argues whic
 HOUSE = (" In the report's own sentences write \"datacenter\" as one word, and money as USD before the figure with \"per\" for a rate (USD 600 per kW, USD 1.2 billion), never a dollar sign."
          " In a sentence write a date in words (29 October 2026, October 2026), never as 2026-10-29; a field named date or as_of holds"
          " YYYY-MM-DD, YYYY-MM or YYYY and nothing else. Never write a market size, a growth rate to a future year"
-         " or any forecast of a market's value, whoever published it. The report leaves batteries and energy storage out:"
-         " no trend, company, round or sentence about them. Never write \"the notes\", \"the sources\" or \"the niche\" as"
-         " the subject of a sentence: state the fact itself.")
+         " or any forecast of a market's value, whoever published it." + ("" if BATTERIES_SHOWN else " The report leaves batteries and energy storage out:"
+         " no trend, company, round or sentence about them.") + " Never write \"the notes\", \"the sources\" or \"the niche\" as"
+         " the subject of a sentence: state the fact itself."
+         # chain 825 (session 15201), the verdict on run b8277f: "EDF's Section 1706 authority" read as the French utility
+         " Write a body's or a program's name in full the first time (the Office of Energy Dominance Financing), never a bare"
+         " abbreviation a reader could take for another body. A count of things (reactors, plants, units) changes by a number,"
+         " never by a percent: write \"one more than in 2025\", never \"up 1.1%\".")
 # Session 14500: which pages a careful investor trusts. The run of 6 December cited a seller of market reports the list
 # of blocked hosts did not know, an options-flow site's blog and a company-profile aggregator.
 GOOD_SOURCES = ("Cite the page that first reports a fact: the company's own announcement, a regulator, an agency, a national "
@@ -1581,6 +1589,11 @@ NOT_SHOWN_SUBJECT = re.compile(r"\bbatter(?:y|ies)\b|\bstorage\b|\bBESS\b", re.I
 # in a sentence or a row (a company, a round): batteries and energy storage, never a reactor's fuel or waste storage
 NOT_SHOWN_TEXT = re.compile(r"\bbatter(?:y|ies)\b|\bBESS\b|\b(?:energy|grid-scale|grid|behind-the-meter|stationary|long-duration|solar and)[ -]storage\b"
                             r"|\bstorage (?:developer|supplier|provider|project|projects|system|systems|asset|assets|capacity)\b", re.I)
+# chain 825 (session 15201): with batteries back (BATTERIES_SHOWN), the two rules match nothing: every filter that reads them
+# lets batteries and storage through, and the rules of 6 December come back by setting the switch to False
+NOT_SHOWN_RULES = (NOT_SHOWN_SUBJECT, NOT_SHOWN_TEXT)
+if BATTERIES_SHOWN:
+    NOT_SHOWN_SUBJECT = NOT_SHOWN_TEXT = re.compile(r"(?!)")
 # a Capital row is an award to a named recipient: never a program, an appropriation, an opportunity or a group
 NOT_A_RECIPIENT = re.compile(r"^(?:Applicants?|Recipients?|Awardees|Selectees|Multiple|Various|Several|Single|Unnamed|\d+)\b"
                              r"|^[^|]*\b(?:Program|Programme|Initiative|recipients|applicants|projects|consortia)\b[^|(]*(?:\([^|]*\))?\s*\|"
