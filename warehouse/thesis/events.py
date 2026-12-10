@@ -409,10 +409,14 @@ def same_event(a, b):
     if {s["url"] for s in a["sources"]} & {s["url"] for s in b["sources"]} and a["kind"] == b["kind"]:
         if not pa or not pb or pa & pb:
             return True
+    years = {str(y) for y in range(2000, 2100)}
+    # one launch told by the agency and by the press: the same day, the same kind and a figure in common (the parties'
+    # names can differ: "the Department of Energy", "the US Department of Energy")
+    if len(a["date"]) == 10 and a["date"] == b["date"] and a["kind"] == b["kind"] and (_numbers(a["what"]) & _numbers(b["what"])) - years:
+        return True
     if pa & pb:
         if len(a["date"]) == 10 and a["date"] == b["date"]:
             return True
-        years = {str(y) for y in range(2000, 2100)}
         if a["kind"] == b["kind"] and (_numbers(a["what"]) & _numbers(b["what"])) - years:
             return True
         # one step told a day apart by two pages (fuel loaded and the head back on, 30 November and 1 December)

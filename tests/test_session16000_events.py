@@ -236,6 +236,16 @@ class Stage(unittest.TestCase):
         self.assertEqual(len(st["events"]), 1)
         self.assertEqual(len(st["events"][0]["sources"]), 2)
 
+    def test_one_launch_told_by_the_agency_and_the_press(self):
+        a = {"date": "2026-03-12", "what": "The Department of Energy launched the UPRISE Initiative, aiming for 2.5 GW by 2027 and 5 GW by 2029.", "kind": EV.KINDS[1],
+             "rank": 1, "parties": "Department of Energy", "sources": [{"url": "https://www.energy.gov/a"}]}
+        b = dict(a, what="The US Department of Energy unveiled the UPRISE initiative targeting 5 GW of new nuclear capacity by 2029.", parties="US Department of Energy",
+                 sources=[{"url": "https://www.powermag.com/b"}])
+        c = dict(a, what="The Department of Energy closed a loan of USD 1.9 billion to NextEra Energy.", parties="Department of Energy; NextEra Energy",
+                 sources=[{"url": "https://www.energy.gov/c"}])
+        self.assertTrue(EV.same_event(a, b))
+        self.assertFalse(EV.same_event(a, c) and not (EV._numbers(a["what"]) & EV._numbers(c["what"])))
+
     def test_one_step_a_day_apart_is_one_event(self):
         a = {"date": "2026-12-01", "what": "Holtec International completed nuclear fuel loading and reassembled the reactor head at the Palisades nuclear plant in Michigan.",
              "kind": EV.KINDS[0], "rank": 1, "parties": "Holtec International", "sources": [{"url": "https://www.nucnet.org/a"}]}
