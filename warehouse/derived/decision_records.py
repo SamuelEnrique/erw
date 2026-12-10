@@ -217,7 +217,7 @@ def record_load(ci_dir, log):
     for g, v in by.items():
         log(f"  intensity by month, {g}: {len(v)} months, {min(v)} to {max(v)}; days with an hour missing "
             f"{sum(len(r[3]) for r in v.values())}")
-    return dict(kind="load", question="A 300 MW flat load: Texas or California? The cost of power, the wait where it is held, and the CO2.",
+    return dict(kind="load", question="A 300 MW flat load: Texas or California? The wholesale cost of energy, the wait where it is held, and the CO2.",
                 mw=300, options=[dict(grid="ercot"), dict(grid="caiso")], intensity=dict(table=bc.CI_TABLE, variable=bc.CI_VARIABLE,
                 entities=LOAD_BAS, months=by),
                 tables=sorted({bc.CI_TABLE, "large_load_waits"} | set(dc_index().get("tables", []))))

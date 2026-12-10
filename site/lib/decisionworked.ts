@@ -42,7 +42,7 @@ type WorkedFile = {
   records: [
     { kind: "battery"; question: string; mw: number; hours: number; strategy: string; rte: number; cycles: number; check: string; options: BatteryOption[]; tables: string[] },
     { kind: "load"; question: string; mw: number; intensity: { months: Record<string, Record<string, [number, number, number, string[], number?, number?]>> }; tables: string[] },
-    { kind: "flexible"; question: string; hub: string; months: [string, string]; hours_window: number; hours_curtailed: number; hours_kept: number; energy_mwh: number; rule: string; options: FlexOption[]; tables: string[] },
+    { kind: "flexible"; question: string; hub: string; months: [string, string]; hours_window: number; hours_curtailed: number; hours_kept: number; hours_both_held: number; energy_mwh: number; rule: string; options: FlexOption[]; tables: string[] },
     { kind: "gas"; question: string; mw: number; plant: GasPlant; co2: GasCo2; henry_hub: { table: string; entity: string; unit: string; months: Record<string, [number, number]> }; tables: string[] },
   ];
 };
@@ -111,11 +111,15 @@ function batteryRecord(): DecisionRecord {
   return {
     id: "worked-battery", made: WORKED.built, from: "worked", question: r.question,
     period: `${span2(x.months[0], x.months[x.months.length - 1])} (the battery tab's last twelve months when this record was built, ${builtDay(WORKED.built)})`,
-    usdWords: `USD of after-tax net present value to equity over the life, at the tab's hurdle rate of ${defaultsOf(COSTS[2]).hurdle} percent, from these twelve months' revenue (the tab's model); year 1 alone carries the bonus allowance's deduction, so no single year stands for the life`,
-    tWords: "t CO2 avoided over the twelve months (discharge less charge, each hour at ERCO's average rate; the charge still stored at a day's end left out, as the model's next day starts empty), not marginal",
+    usdWords: `USD of after-tax net present value to equity, at the tab's hurdle rate of ${defaultsOf(COSTS[2]).hurdle} percent, from these twelve months' revenue (the tab's model); year 1 alone carries the bonus allowance's deduction, so no single year stands for the life`,
+    tWords: "t CO2 avoided (discharge less charge, each hour at the average rate of ERCO, EIA's code for ERCOT's balancing authority; the charge still stored at a day's end left out, as the model's next day starts empty), not marginal",
     // session 15005 (FW13): the tab's other after-tax figures in one line, so a reader can set this record beside them
     usdOver: `over the life, ${a.life} years; on the tab's after-tax panel: claim the credit, turned into cash by the owner's own tax, a tax-paying owner, bonus 100 percent, state rate 0 (the tab's headline NPV is with no credit)`,
     tOver: "over the twelve months",
+    // the laptop's row FW27 (a): the second counting (row FW21) travels with the citation line
+    ...(x.t_avoided_counting_left_per_mw !== undefined && y.t_avoided_counting_left_per_mw !== undefined
+      ? { tAlt: { a: x.t_avoided_counting_left_per_mw * r.mw, b: y.t_avoided_counting_left_per_mw * r.mw, words: "if the charge left at a day's end is counted" } }
+      : {}),
     a: opt(x, `A, ${x.hub}`), b: opt(y, `B, ${y.hub}`), tables: tablesOf(r.tables),
   };
 }
@@ -177,8 +181,8 @@ function loadRecord(): DecisionRecord {
   return {
     id: "worked-load", made: WORKED.built, from: "worked", question: r.question,
     period: same ? `${per(a)} (the last twelve months complete at both grids when this record was built, ${builtDay(WORKED.built)})` : `A: ${per(a)}; B: ${per(b)}`,
-    usdWords: "USD paid for energy over the twelve months at the wholesale real-time price (the datacenter page's model)",
-    tWords: "t CO2 over the twelve months at the balancing authority's hourly average rate, not marginal",
+    usdWords: "USD paid for energy at the wholesale real-time price (the datacenter page's model); the dollars are wholesale energy alone: delivery and demand charges are in neither figure (the datacenter page holds Texas's; none is held for California)",
+    tWords: "t CO2 at the balancing authority's hourly average rate (ERCO and CISO, EIA's codes for ERCOT's and CAISO's), not marginal",
     usdOver: "over the twelve months", tOver: "over the twelve months, the hours held at both grids",
     a, b, tables: tablesOf(r.tables),
   };
@@ -188,18 +192,24 @@ function flexRecord(): DecisionRecord {
   const r = WORKED.records[2];
   const [f, g] = r.options;
   const common = [`the real-time price of ${r.hub}, CAISO's main hub on the datacenter page`, "CO2 at CISO's hourly average rate (EIA-930), not marginal"];
-  const opt = (o: FlexOption, label: string, how: string): Option => ({
+  const n = (v: number) => v.toLocaleString("en-US");
+  // the laptop's row FW24: (a) the flat load's price and CO2 are the means of the hours that hold both, said; (b) the
+  // dollars are energy alone, and option A's larger load is not costed
+  const opt = (o: FlexOption, label: string, how: string, more: [string, string][]): Option => ({
     label, place: `CAISO, ${r.hub}`, mw: o.mw, assumptions: [how, ...common], usd: o.cost_usd, t: o.t_co2,
-    rows: [["Price per MWh", `USD ${o.usd_per_mwh.toFixed(2)}`], ["CO2 per MWh", `${o.kg_per_mwh.toFixed(1)} kg`], ["Hours run", `${o.hours.toLocaleString("en-US")} of ${r.hours_window.toLocaleString("en-US")}`]],
+    rows: [["Price per MWh", `USD ${o.usd_per_mwh.toFixed(2)}`], ["CO2 per MWh", `${o.kg_per_mwh.toFixed(1)} kg`], ["Hours run", `${n(o.hours)} of ${n(r.hours_window)}`], ...more],
   });
+  const share = Math.round((100 * f.hours) / r.hours_window);
   return {
     id: "worked-flexible", made: WORKED.built, from: "worked", question: r.question,
     period: `${span2(r.months[0], r.months[1])} (the months CAISO's curtailment is held by the hour)`,
-    usdWords: `USD paid for the same ${r.energy_mwh.toLocaleString("en-US")} MWh over the period at the wholesale real-time price`,
-    tWords: "t CO2 over the period at CISO's hourly average rate, not marginal",
+    usdWords: `USD paid for the same ${r.energy_mwh.toLocaleString("en-US")} MWh at the wholesale real-time price`,
+    tWords: "t CO2 at the hourly average rate of CISO, EIA's code for CAISO's balancing authority, not marginal",
     usdOver: "over the period", tOver: "over the period",
-    a: opt(f, "A, in curtailment hours", `${f.mw} MW in each of the ${plural(r.hours_curtailed, "hour", "hours")} CAISO curtailed at least ${f.mw} MWh of wind and solar (${plural(r.hours_kept, "hour", "hours")} with a price and an intensity held)`),
-    b: opt(g, "B, flat", `the same energy evenly over every hour, ${g.mw.toFixed(2)} MW`),
+    a: opt(f, "A, in curtailment hours", `${f.mw} MW in each of the ${plural(r.hours_curtailed, "hour", "hours")} CAISO curtailed at least ${f.mw} MWh of wind and solar (${plural(r.hours_kept, "hour", "hours")} with a price and an intensity held)`,
+      [["Not in the dollars", `they are energy alone: option A needs ${f.mw} MW of load to take what ${g.mw.toFixed(1)} MW takes flat, running ${share} percent of the hours; the cost of that capacity is not here`]]),
+    b: opt(g, "B, flat", `the same energy evenly over every hour, ${g.mw.toFixed(2)} MW`,
+      [["Price and CO2, hours counted", `the means of the ${n(r.hours_both_held)} hours of ${n(r.hours_window)} that hold both a price and an intensity`]]),
     tables: tablesOf(r.tables),
   };
 }
@@ -269,7 +279,7 @@ function gasRecord(): DecisionRecord {
       `gas at the Henry Hub spot price of each month (${r.henry_hub.table}, EIA); a Texas plant buys at its own hub and pays for delivery, neither of which is here`,
       `CO2 at ${c.kg_per_mmbtu} kg per MMBtu of gas burned (${c.source}, ${c.url}, read ${c.retrieved.slice(0, 10)}): ${c.basis}`,
     ],
-    usd: none || hhMissing.length ? null : fuel + vom + fom,
+    usd: none || hhMissing.length ? null : fuel + vom + fom, usdOver: "over the twelve months; the plant's capital not included",
     usdWhy: none ?? (hhMissing.length ? `no Henry Hub price held for ${hhMissing.join(", ")}` : undefined),
     t: none || lacking.length ? null : tGasHeld, tWhy: none ?? (lacking.length ? `no intensity held for ${lacking.join(", ")}` : undefined),
     rows: [
@@ -285,8 +295,8 @@ function gasRecord(): DecisionRecord {
     id: "worked-gas", made: WORKED.built, from: "worked", question: r.question,
     period: `${per} (ERCOT's last twelve complete months when this record was built, ${builtDay(WORKED.built)})`,
     usdWords: "USD of a year's energy: for the grid, the wholesale real-time price; for the plant, its fuel and O&M. The plant's capital is not in its figure (a row says what it is), and the grid's delivery and demand charges are not in its figure",
-    tWords: "t CO2 over the twelve months, the hours ERCO's intensity is held: the grid at ERCO's hourly average rate (not marginal), the plant at EIA's coefficient for the gas it burns",
-    usdOver: "over the twelve months; the plant's capital not included", tOver: "over the twelve months, the hours ERCO's intensity is held",
+    tWords: "t CO2: the grid at the hourly average rate of ERCO, EIA's code for ERCOT's balancing authority (not marginal), the plant at EIA's coefficient for the gas it burns",
+    usdOver: "over the twelve months", tOver: "over the twelve months, the hours ERCO's intensity is held",
     // the tables this record reads: ERCOT's main region's real-time prices as the datacenter index names them, the
     // intensity, the waits file and Henry Hub (record 2's list also holds CAISO's and other grids' tables)
     a, b, tables: tablesOf([...new Set([...(INDEX.grids.ercot.regions.find((x) => x.id === main)?.rt?.tables ?? []), "carbon_intensity_hourly", "large_load_waits", ...r.tables])]),

@@ -101,7 +101,7 @@ class FW13And15Spans(unittest.TestCase):
         self.assertIn('tOver: "over the twelve months"', w)
         s = read("site", "app", "cost-of-power", "battery", "Scenarios.tsx")
         self.assertIn("usdOver: cols.a.y.life === cols.b.y.life ? `over the life, ${cols.a.y.life} years`", s)
-        self.assertIn("<Over w={usdOver} />", read("site", "app", "internal", "decisions", "Decisions.tsx"))
+        self.assertIn("<Over w={o.usdOver ?? usdOver} />", read("site", "app", "internal", "decisions", "Decisions.tsx"))
 
 
 class FW17To20(unittest.TestCase):
