@@ -92,6 +92,21 @@ class FW28TheStudy(unittest.TestCase):
         self.assertIn("ratio is 1.45", n)
 
 
+class FW30TheWaitsTable(unittest.TestCase):
+    def test_the_stated_figures_table_is_cited(self):
+        doc = json.loads(read("site", "data", "decisions", "worked.json"))
+        hs = json.loads(read("site", "data", "datacenter", "how_soon.json"))
+        self.assertIn("large_load_statements", doc["records"][1]["tables"])
+        self.assertIn("large_load_statements", doc["tables"])
+        # large_load_waits only where the waits file measures a stage for the record's grids
+        measured = any(hs["grids"].get(g, {}).get("stages") for g in ("ercot", "caiso"))
+        self.assertEqual("large_load_waits" in doc["records"][1]["tables"], measured)
+        w = read("site", "lib", "decisionworked.ts")
+        self.assertIn('"large_load_statements", ...(measuredStages("ercot") ? ["large_load_waits"] : [])', w)
+        # each figure's document and page beside it
+        self.assertIn("${s.document}${s.page ? `, page ${s.page}` : \"\"}", w)
+
+
 class FW29TheSpanBlock(unittest.TestCase):
     def test_block_and_own_span(self):
         t = read("site", "app", "internal", "decisions", "Decisions.tsx")

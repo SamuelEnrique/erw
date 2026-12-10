@@ -124,12 +124,19 @@ function batteryRecord(): DecisionRecord {
   };
 }
 
-type Stated = { stated_by: string; figure: string; basis: string; statistic: string; covers: string; date: string; document: string };
+type Stated = { stated_by: string; figure: string; basis: string; statistic: string; covers: string; date: string; document: string; page?: string; url?: string };
+/** Whether the waits file measures a stage for the grid (row FW30: only then is large_load_waits a table the record read). */
+function measuredStages(grid: string): boolean {
+  const g = (howSoon as unknown as { grids: Record<string, { stages?: unknown[] }> }).grids[grid];
+  return !!g && Array.isArray(g.stages) && g.stages.length > 0;
+}
+
 function waitWords(grid: string): string {
   const g = (howSoon as unknown as { grids: Record<string, { state: string; stated?: Stated[] }> }).grids[grid];
+  // the laptop's row FW30: each figure with its own document and page, as the waits file holds them
   if (!g) return "not held: the waits file measures no CAISO stage and states no CAISO figure";
   const measured = (g.stated ?? []).filter((s) => s.basis === "measured");
-  const said = measured.map((s) => `${s.stated_by}, ${s.figure} (${s.statistic}, ${s.covers}; ${s.date})`).join("; ");
+  const said = measured.map((s) => `${s.stated_by}, ${s.figure} (${s.statistic}, ${s.covers}; ${s.document}${s.page ? `, page ${s.page}` : ""}, ${s.date}${s.url ? `, ${s.url}` : ""})`).join("; ");
   return `${g.state}${said ? `; stated as measured: ${said}` : ""}`;
 }
 
@@ -299,7 +306,7 @@ function gasRecord(): DecisionRecord {
     usdOver: "over the twelve months", tOver: "over the twelve months, the hours ERCO's intensity is held",
     // the tables this record reads: ERCOT's main region's real-time prices as the datacenter index names them, the
     // intensity, the waits file and Henry Hub (record 2's list also holds CAISO's and other grids' tables)
-    a, b, tables: tablesOf([...new Set([...(INDEX.grids.ercot.regions.find((x) => x.id === main)?.rt?.tables ?? []), "carbon_intensity_hourly", "large_load_waits", ...r.tables])]),
+    a, b, tables: tablesOf([...new Set([...(INDEX.grids.ercot.regions.find((x) => x.id === main)?.rt?.tables ?? []), "carbon_intensity_hourly", "large_load_statements", ...(measuredStages("ercot") ? ["large_load_waits"] : []), ...r.tables])]),
   };
 }
 
