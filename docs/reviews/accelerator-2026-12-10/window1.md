@@ -34,7 +34,7 @@ Built 10 December 2026 by `warehouse/derived/decision_records.py` into `site/dat
    - Not in B's dollars: its capital, USD 617.4 million overnight for 300 MW at Texas's figure (Table 4, TRE, USD 2,058 per kW; nationally USD 2,275), shown in a row and not annualized. Not in A's: delivery and demand charges. No spare unit or outage is counted for B.
    - The page's count now counts the shared load once: 4 records, 450 MW.
 
-## Screenshots at 1280 px (a local build of the part C branch, internal view, 10 December 2026, 11:19 UTC)
+## Screenshots at 1280 px (a local build of the part C branch, internal view, 10 December 2026, 11:19 UTC; records 1 and 4 taken again at 12:11 UTC from the gate's build of the landed head)
 
 - [Worked record 1](shots/c820-decisions-record1-1280.png): one screen, with the row giving the tons if the charge left at a day's end were counted (680 t and 501 t).
 - [Worked record 4](shots/c820-decisions-record4-1280.png): the grid against an on-site gas plant, every input and its table.
@@ -57,6 +57,8 @@ Built 10 December 2026 by `warehouse/derived/decision_records.py` into `site/dat
 
 ## What did not get done
 
+- Parts A and B landed at 11:41 UTC and part C at 13:05 UTC, with the laptop's Friday walk rows FW1 to FW23 and worked record 4; snapshots of the 29 live pages before and after each: 0 differences.
+- The laptop's rows FW24 to FW29 (record 3's hours and what its dollars leave out, record 2 as wholesale energy, the store guard, the citation line, the carbon note's reasons against the study, the spans' layout) are mended on `wip/c820g-d2` and land after 16:15 UTC; until then the page shows records 2 and 3 without those words.
 - California curtailment by place: CAISO's reports carry the ISO's totals only, with no place.
 - Texas curtailment for 2025 and from September 2026: not on this machine (question 1).
 - The Stata replication was not run (no Stata on this machine).
