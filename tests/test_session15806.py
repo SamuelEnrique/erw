@@ -894,6 +894,19 @@ class Bw60to64(unittest.TestCase):
         self.assertIn("its counts begin in 2008", src)
 
 
+class Bw65(unittest.TestCase):
+    """Chain 840 (window 2's row BW65): the reserve card's MW kept as the table gives them, rounded once when printed."""
+
+    def test_mw_three_places(self):
+        import q_reserve_margin as r
+        rows = [{"hour": "peak_load", "season_start": "2027-12-01", "firm_peak_load_mw": 93575.2, "total_capacity_mw": 97611.465, "reserve_margin_pct": 4.3131},
+                {"hour": "peak_load", "season_start": "2028-12-01", "firm_peak_load_mw": 98590.0, "total_capacity_mw": 93718.547, "reserve_margin_pct": -4.94}]
+        n = r.numbers(rows)
+        self.assertEqual(n["first_capacity_mw"], 97611.465)
+        from research_common import fmt
+        self.assertEqual(fmt(n["first_capacity_mw"], 0), "97,611")
+
+
 class Lng(unittest.TestCase):
     def test_eias_total_not_the_terminals_sum(self):
         import engine

@@ -70,7 +70,7 @@ def numbers(rows):
     pl = [r for r in rows if r["hour"] == "peak_load"]
     nl = [r for r in rows if r["hour"] == "peak_net_load"]
     out = {"seasons": len(pl), "first_season": pl[0]["season_start"], "first_margin_pct": round(pl[0]["reserve_margin_pct"], 4),
-           "first_firm_load_mw": round(pl[0]["firm_peak_load_mw"], 1), "first_capacity_mw": round(pl[0]["total_capacity_mw"], 1),
+           "first_firm_load_mw": round(pl[0]["firm_peak_load_mw"], 3), "first_capacity_mw": round(pl[0]["total_capacity_mw"], 3),      # chain 840 (BW65): kept as the table gives them, rounded once when printed
            "last_season": pl[-1]["season_start"], "last_margin_pct": round(pl[-1]["reserve_margin_pct"], 4),
            "recomputed_first_margin_pct": round((pl[0]["total_capacity_mw"] - pl[0]["firm_peak_load_mw"]) / pl[0]["firm_peak_load_mw"] * 100, 6)}
     if nl:
