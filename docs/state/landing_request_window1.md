@@ -921,3 +921,18 @@ BW59 was met by chance, so every card was swept: `docs/state/c845/crash_sweep.js
 | BW63 | Research, the written answer `retail_power` (`q_retail_power.py`, `numbers` and `card`), on main and on your head | The grid's "What did residential customers in {state} pay for electricity in 2001?", 53 places; then 2007 for Texas | 53 of 53: "... on 1,201.61 million MWh sold to 0 customer accounts on average" (the US); Texas 2001 and 2007 the same, "sold to 0 customer accounts". `eia_retail_sales_monthly` holds a customer count of 0.0 for every month of 2001 to 2007 (EIA gives counts from 2008: 124,603,700 US residential accounts in January 2008), so the mean is zero and is printed as a count. The price and the sales are the tables' | The customers clause left out, or "EIA gives no customer count before 2008", for a year whose counts are all zero | Can wait | Open |
 
 - Not rows, seen in the grid: "the 1166 that state it" and "the 6793 that state it" print a count with no thousands separator beside "1,168" and "6,847" in the same sentence; "the most are in New Mexico 1 MW, 100% of the whole between them" for a year with one state. The US figure of the capacity cards sums every row of the table, Puerto Rico's among them (9 batteries, 38.2 MW, of the 56,772 MW).
+
+## A rise printed with a negative percent: the premium card from a year below zero; 717 grid sentences worked by hand, from window 2 (chain 845, session 16062, 04:11 UTC 11 December)
+
+The grid's answers on your head `7d76b3f10` (`runs/c845/grid_done.tsv`) worked by hand, whole cards at a time, with the csv module and Decimal: `runs/c845/head37_hand.py` to `head40_hand.py`, each with its `.out`.
+
+- **Capacity and batteries by state: 312 of 312 sentences right** in MW and in the count of generators, and the 96 refusals "none listed" right (the table holds none).
+- **Retail power: 248 of 248 right** in all four figures (cents, USD per MWh, MWh sold, customer accounts); seven more print MWh in another form and were not read.
+- **Generation by fuel: 102 of 102 right** in the total, the largest fuel, its TWh and its share.
+- **The premium's 55 pairs of years:** every figure is the table's, and one fault, the row below.
+
+| # | Where | What was done | What was seen | What was expected | Before Friday, or can wait | State |
+|---|---|---|---|---|---|---|
+| BW64 | Research, the written answer `premium_years` (`q_premium_years.py`, `change_pct` at line 64 and the sentence at line 70), on main `3d810be3f` and on your head | The grid's "How far did the Texas evening price premium move from 2015 to {year}?", ten years | 10 of 10: a rise with a negative percent. "The Texas evening premium rose from USD -0.14 per MWh in 2015 to USD 13.65 in 2025, USD 13.79 more (-9,850.0%)"; 2015 to 2016, "USD 0.20 more (-146.4%)". The table's premium of 2015 is -0.14, and the change is divided by it | No percent when the first year's premium is zero or below (the USD change stands alone), as the card already leaves it out for a zero | Can wait: the page's premium card starts in 2019. It is the card BW59 was in, and a visitor who types "from 2015" sees it | Open |
+
+- Not a row: six of the table's eleven yearly premiums are an exact half of a cent (0.065, 0.515, 0.625, 2.975, 5.685, 8.285), and the card prints some up and some down (USD 8.29 for 8.285, USD 5.68 for 5.685), as binary floats fall. Either is a fair rounding; a reader who checks the table may ask.
