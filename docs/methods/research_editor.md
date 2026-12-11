@@ -109,6 +109,17 @@ What R4 is for: it is a gate for plain posts that stop a stranger and that the t
 
 How it is proved before it is trusted: a batch with the two controls on their own days (Thanksgiving on 26 November; the queue, which had no day, on the day it is read) and the seven findings of 10 December on that day. R4 holds on a round when both controls pass at least two draws and each of the seven passes at most one. Chain 865 ran five rounds (`docs/reviews/kill-step-2026-12-11/`); chain 880's rounds are in `docs/reviews/review-2026-12-11-posts.md`.
 
+What chain 880 measured (rounds K1 and K2, 18 readers, registered before they were read):
+
+- **The two controls pass on their own days.** Thanksgiving and the queue each passed three draws of three in both rounds.
+- **By its draws alone, R4 does not kill all seven.** Six of the seven passed no draw. The Christmas post passed two draws in one round and three in the other.
+- **What stops it is rule 6, the fault rule.** Five readers of 18 said Christmas was set against weekdays. Checked against the table, that is true: Christmas 2025 was 19.2% below that December's weekdays, but only 15.0% below its Sundays. A true fault stands, so the post does not go forward. Told honestly, chain 865's Christmas post passed no draw.
+- **The fault rule bites the controls too.** All 18 readers faulted the queue's divorce line, and half named the Thanksgiving post's "ovens" given as a cause. The controls are kept as posted, unmended.
+
+So R4 holds on the seven only with its fault rule, and the fault rule rests on the editor's check, written down fault by fault.
+
+Across chain 880's six rounds the queue control passed 9 draws of 18 and Thanksgiving 18 of 18. Each time the queue failed, the outsider could not say what "capacity that asked to connect to the grid" means. The two negative controls of 10 December, read in the last round, passed none. A round's validity that hangs on the queue fails for one phrase, not for the step.
+
 ## The film
 
 The owner's rule (the house formula of 27 November): ten seconds; title and axes on screen from frame 0; the chart already moving; steady pacing across the film, never front-loaded with an idle tail; the payoff early enough for a fast scroller; then gentle motion or a short hold; then the source.
