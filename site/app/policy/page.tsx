@@ -131,7 +131,11 @@ export default async function PolicyPage({ searchParams }: { searchParams: Promi
       <div className="mb-2 max-w-3xl" data-policy-not-drawn="1">
         <p className="mb-1">The list of every action is not drawn here:</p>
         <NoData what="policy actions" reason={a.reason} />
-        <p className="mt-1 text-sm">The other views above are drawn from what may be shown.</p>
+        {/* chain 840 (window 2's row BW14): the two views that do draw, named as links where the list would have been */}
+        <p className="mt-1 text-sm" data-policy-views-drawn="1">
+          These two views are drawn from what may be shown: <a href={viewHref("week")} className="underline">What changed this week</a> and{" "}
+          <a href={viewHref("monitor")} className="underline">The monitor</a>.
+        </p>
       </div>
     </div>
     </Brand>
