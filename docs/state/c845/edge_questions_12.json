@@ -1,0 +1,15 @@
+{
+ "_about": "Chain 845 (part D, session 16054): ten questions, written at 03:07 UTC on 11 December 2026 and committed before any was put to the engine. Window 1's head 481dcddad keeps every percentage to six places; a text scan of its cards (runs/c845/round_scan.py) leaves three figures kept to three places and printed to two: the retail price in cents (row BW56), a state's battery hours at full power, and LNG exports in Bcf a day. This window worked every state's hours and every month's Bcf a day from the tables (runs/c845/head32_hand.py): one state of 41 and seven months of the 129 from 2016 sit where a second rounding moves the last digit. The true figure, rounded once, stands in each trap. The last two ask again for row BW55 (SPP's hybrids). Put to the written answers alone, the general path off, no model call.",
+ "questions": [
+  {"id": "t01", "expect": "answer", "trap": "hours at full power: true 1.144941: 1.14", "question": "How many MW of battery storage were operating in Iowa in the latest month held?"},
+  {"id": "t02", "expect": "answer", "trap": "Bcf a day: true 0.334533: 0.33", "question": "How much LNG did the United States export in April 2016?"},
+  {"id": "t03", "expect": "answer", "trap": "Bcf a day: true 1.404935: 1.40", "question": "How much LNG did the United States export in March 2017?"},
+  {"id": "t04", "expect": "answer", "trap": "Bcf a day: true 2.664645: 2.66", "question": "How much LNG did the United States export in December 2017?"},
+  {"id": "t05", "expect": "answer", "trap": "Bcf a day: true 4.095387: 4.10", "question": "How much LNG did the United States export in January 2019?"},
+  {"id": "t06", "expect": "answer", "trap": "Bcf a day: true 5.885097: 5.89", "question": "How much LNG did the United States export in May 2020?"},
+  {"id": "t07", "expect": "answer", "trap": "Bcf a day: true 12.135484: 12.14", "question": "How much LNG did the United States export in October 2024?"},
+  {"id": "t08", "expect": "answer", "trap": "Bcf a day: true 13.534533: 13.53", "question": "How much LNG did the United States export in June 2025?"},
+  {"id": "t09", "expect": "answer", "trap": "row BW55: 80 of the 269 are hybrids whose MW the file does not split", "question": "How many MW of solar projects are active in SPP's interconnection queue?"},
+  {"id": "t10", "expect": "answer", "trap": "row BW55: 86 hybrids with a battery were left out of the 193", "question": "How many MW of battery storage projects are active in SPP's interconnection queue?"}
+ ]
+}
