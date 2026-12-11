@@ -654,6 +654,47 @@ ROW = tb.obj({"date": tb.S_STR, "what": tb.S_STR, "kind": {"type": "string", "en
 SCHEMA_LIST = tb.obj({"events": {"type": "array", "items": ROW}})
 SCHEMA_LEADS = tb.obj({"leads": {"type": "array", "items": tb.obj({"expect": tb.S_STR, "why": tb.S_STR, "search": tb.S_STR})}})
 
+# chain 875 (Samuel's line of 11 December: "the check that a fresh reader's list of expected events is searched for, not
+# trusted"). Chain 845's reader was shown the gathered list first and asked only for what its neighbours suggested: the
+# readers of datacenter try 5 found TAR's round, the Texas commission's rule 25.194 and VoltaGrid's equity never asked
+# for (docs/state/c875/missing_year.md, cause D). This reader is shown the niche and the twelve months and nothing else;
+# each of its leads is matched to the store, or searched on primary hosts, or written down as not found.
+READER_BLIND_SYSTEM = (
+    "You are a principal at a climate venture fund. You are handed the name of a niche and a span of twelve months, and "
+    "nothing else: you have seen no list of its events and you will not. Say which dated events of that span you would "
+    "expect a market report on the niche to carry.")
+
+READER_BLIND_TASK = (
+    "Today is {today}. Niche: {niche}. Geography: {geography}. The span: {since} to {today}.\n\n"
+    "Name the dated events of the span that a principal would expect a market report on this niche to carry, the most "
+    "important first, at most {most}. Think through each kind: the largest supply or offtake agreements with named "
+    "buyers; the federal and state loans, guarantees, awards and programmes; the largest private rounds and project "
+    "financings in each part of the niche; filings to list and what became of them; acquisitions; orders and rules of "
+    "regulators, commissions, governors, courts and grid operators, and whether each is still in force; laws, tax "
+    "guidance and tariffs; market designs gone live; records an operator or an agency published; first operations, "
+    "construction starts, restart steps, failures, fires, closures and bankruptcies; a new candidate an owner or an "
+    "official named. You may not know what happened in the latest months: then name what must have had an outcome by "
+    "today (a filing, a pause, a plan with a date, a conditional commitment, a proceeding) and should be looked up. "
+    "Each line of yours is a lead for a search and is never printed: expect, what you expect, naming the parties, the "
+    "plant or project and the month where you can; why, one line; search, the web search that would find its primary "
+    "page (the parties' names, the kind of event, the year). Do not ask for anything that is not a dated event (a "
+    "forecast, a market size, a comparison, a standing rule).")
+
+MATCH_SYSTEM = (
+    "You compare a reader's leads with a list of events already read on primary pages. A lead is not a fact: its date, "
+    "parties or figures may be wrong. Answer only from the two lists.")
+
+MATCH_TASK = (
+    "The leads:\n{leads}\n\nThe events held (each read on a primary page):\n{lines}\n\n"
+    "For each lead, give the numbers of the held events that are the event the lead asks for: the same act by the same "
+    "parties (the same agreement, loan, round, order, filing or step), even where the lead's date or figure differs. "
+    "Another step of the same project, a like deal of another company, or an event the lead only touches is not the "
+    "same event. A lead that asks for what became of something is answered only by a held event that states that "
+    "outcome. Give an empty list when no held event is the one asked for.")
+
+SCHEMA_MATCH = tb.obj({"matches": {"type": "array", "items": tb.obj({"lead": {"type": "integer"},
+                                                                      "events": {"type": "array", "items": {"type": "integer"}}})}})
+
 
 def ask_json(r, what, system, user, schema, model=None, max_tokens=8000):
     """One call that answers JSON in the schema given, charged to the run (the cost ledger records it too)."""
@@ -889,6 +930,186 @@ def build(r, niche, geography, store, log, today=None, searches=12, lead_searche
 
 
 # ---------------------------------------------------------------------------------------------
+# chain 875: the pages the stage holds, read for their events; a blind reader's leads, each searched
+# ---------------------------------------------------------------------------------------------
+
+def anchors_of(store, niche=""):
+    """The words a passage of this niche names: the words of the stored events' parties (plants, companies, agencies:
+    five letters or more, no general word) and the niche's own words."""
+    words = set()
+    for e in store.get("events") or []:
+        words.update(party_keys(e.get("parties", "")))
+    words.update(w for w in re.findall(r"[a-z]{5,}", (niche or "").lower()) if w not in _GENERIC)
+    return sorted(w for w in words if len(w) >= 5)
+
+
+def page_passages(text, anchors, today, most_chars=2200):
+    """The sentences of a kept page that may tell an event of the niche: each names an anchor; those that also carry a
+    year of the span, and those that name more anchors, are taken first; then put back in the page's order, up to
+    most_chars. "" when no sentence names an anchor."""
+    first_year = today.year - 1
+    scored = []
+    for n, s in enumerate(_sentences(text)):
+        low = s.lower()
+        hits = sum(1 for a in anchors if a in low)
+        if not hits or len(s) < 40:
+            continue
+        dated = any(int(y) >= first_year for y in re.findall(r"\b(20\d\d)\b", s))
+        scored.append((-(hits + (3 if dated else 0)), n, s))
+    out, size = [], 0
+    for _, n, s in sorted(scored):
+        if size + len(s) + 1 > most_chars:
+            continue
+        out.append((n, s))
+        size += len(s) + 1
+    return " ".join(s for _, s in sorted(out))
+
+
+def title_of(url):
+    """A kept page's name from its address (the store keeps no title): its last path part's words."""
+    path = [p for p in urllib.parse.urlsplit(url or "").path.split("/") if p]
+    last = re.sub(r"\.(?:html?|pdf|aspx?|php)$", "", path[-1] if path else "", flags=re.I)
+    words = re.sub(r"[-_]+", " ", last).strip()
+    return f"{host_of(url)}: {words}" if words else host_of(url)
+
+
+def _stand_rows(r, rows, today, log, found_by, run_day, texts):
+    """The listed rows checked as the stage checks a searched row; a row with a figure no page holds is written once
+    more without it."""
+    again = []
+    kept, out = checked_events(r, rows, today, log, found_by, run_day, texts, retry=again)
+    if again:
+        k2, o2 = checked_events(r, without_figures(r, again), today, log, found_by, run_day, texts)
+        log(f"  events: {len(again)} sentences held a figure no page holds; written again without it, {len(k2)} stand")
+        kept, out = kept + k2, out + o2
+    return kept, out
+
+
+def from_pages(r, niche, geography, store, pages_store, log, today=None, most_pages=60, most_chars=2200, batch=20):
+    """Chain 875 (cause C of docs/state/c875/missing_year.md: the NRC's chilled work environment finding at Palisades,
+    PSEG's Salem uprate, FERC's waiver for Crane and the Licensing Board's denial on Duane Arnold were each on a page the
+    stage had fetched and kept, and no event was drawn from them): the primary pages the stage holds are read again,
+    passage by passage, for the dated events they state. Each listed event passes the checks a searched one passes,
+    against the whole page. No search and no request: the pages are the store's own. Returns a summary."""
+    today = today or dt.date.today()
+    since = today - dt.timedelta(days=365)
+    run_day = today.isoformat()
+    anchors = anchors_of(store, niche)
+    parties = "; ".join(dict.fromkeys(e.get("parties", "") for e in store.get("events") or []))
+    chosen = []
+    for url, rec in (pages_store.get("pages") or {}).items():
+        if not pg.holds_good(rec) or not primary_kind(url, parties):
+            continue
+        passage = page_passages(rec["text"], anchors, today, most_chars)
+        if passage:
+            chosen.append((url, rec, passage))
+    chosen = chosen[:most_pages]
+    summary = {"day": run_day, "new": 0, "left_out": 0, "leads": 0, "leads_found": 0, "pages": len(chosen)}
+    log(f"  events, the pages held: {len(chosen)} primary pages hold a passage that names the niche ({len(anchors)} words looked for)")
+    for at in range(0, len(chosen), batch):
+        blocks, texts = [], {}
+        for url, rec, passage in chosen[at:at + batch]:
+            day = dateline(rec["text"])
+            sid = r.source(url, title_of(url), day, passage)
+            if not sid:
+                continue
+            texts[url] = rec["text"]
+            blocks.append(f"[{sid}] {title_of(url)} ({url}; the page's dateline: {day or 'none found'}): {passage}")
+        if not blocks:
+            continue
+        rows = list_events(r, niche, geography, "\n\n".join(blocks), today, since, "events: the list from the pages held")
+        kept, out = _stand_rows(r, rows, today, log, "page held", run_day, texts)
+        new = sum(1 for e in kept if add_event(store, e))
+        store["left_out"] += out
+        summary["new"] += new
+        summary["left_out"] += len(out)
+        log(f"  events, the pages held (from page {at + 1}): {len(rows)} events listed, {len(kept)} stand ({new} new to the store), {len(out)} left out")
+    store["passes"].append(dict(summary, usd=round(r.cost, 4), searches=r.searches, calls=r.calls, search=False))
+    return summary
+
+
+def blind_check(r, niche, geography, store, log, today=None, most=20, lead_searches=12, hosts=None, read=None):
+    """Chain 875: the check that the year is whole, made before the writer's paid run. A fresh reader is handed the niche
+    and the twelve months and no list, and names what a principal would expect (READER_BLIND_TASK). Its answer is a list
+    of leads and nothing more: each lead is matched to an event the store holds from a primary page (MATCH_TASK, one
+    call), and a lead no held event answers is searched on the primary hosts (LEADS_SEARCH); an event found joins the
+    store only through checked_events, and a lead no primary page answers is written down as not found and adds
+    nothing. The check is kept in the store (checks) with each lead's state: held, found or not found."""
+    today = today or dt.date.today()
+    since = today - dt.timedelta(days=365)
+    run_day = today.isoformat()
+    read = read or (lambda rows: {})
+    system = SYSTEM.format(niche=niche, geography=geography or "any, US first")
+    got = ask_json(r, "events: a blind reader, what the twelve months should hold", READER_BLIND_SYSTEM,
+                   READER_BLIND_TASK.format(today=day_words(today), niche=niche, geography=geography or "any",
+                                            since=day_words(since), most=most), SCHEMA_LEADS, max_tokens=5000)
+    leads = [x for x in got.get("leads") or [] if str(x.get("expect") or "").strip()][:most]
+    log(f"  events, the blind reader (it saw no list): {len(leads)} leads")
+    held = [e for e in store.get("events") or [] if in_span(e["date"], today)]
+    matched = {}
+    if leads and held:
+        ans = ask_json(r, "events: the blind reader's leads against the store", MATCH_SYSTEM,
+                       MATCH_TASK.format(leads="\n".join(f"Lead {n}: {x['expect']}" for n, x in enumerate(leads, 1)),
+                                         lines="\n".join(f"{n}. {e['date']} ({e['kind']}): {e['what']}" for n, e in enumerate(held, 1))),
+                       SCHEMA_MATCH, max_tokens=3000)
+        for m in ans.get("matches") or []:
+            n = m.get("lead")
+            ids = [i for i in m.get("events") or [] if isinstance(i, int) and 1 <= i <= len(held)]
+            if isinstance(n, int) and 1 <= n <= len(leads) and ids:
+                matched[n] = [held[i - 1] for i in dict.fromkeys(ids)]
+    open_ = [(n, x) for n, x in enumerate(leads, 1) if n not in matched]
+    found = {}
+    if open_:
+        sub = [x for _, x in open_]
+        notes = research_on(r, "events: the blind reader's leads, each looked up", system,
+                            LEADS_SEARCH.format(today=day_words(today), since=day_words(since),
+                                                leads="\n".join(f"Lead {k}: {x['expect']} (a search: {x.get('search', '')})" for k, x in enumerate(sub, 1))),
+                            lead_searches, hosts, log)
+        rows = list_events(r, niche, geography, notes, today, since, "events: the list from the blind reader's leads", leads=sub)
+        kept, out = _stand_rows(r, rows, today, log, "blind lead", run_day, read(rows))
+        store["left_out"] += out
+        for e in kept:
+            add_event(store, e)
+            k = next((k for k, x in enumerate(sub, 1) if e.get("lead") and e["lead"] == x["expect"]), 0)
+            if k:
+                found.setdefault(open_[k - 1][0], []).append(e)
+    check = {"day": run_day, "kind": "blind", "leads": []}
+    for n, x in enumerate(leads, 1):
+        evs = matched.get(n) or found.get(n) or []
+        state = "held" if n in matched else "found" if n in found else "not found"
+        check["leads"].append({"expect": x["expect"], "why": x.get("why", ""), "search": x.get("search", ""), "state": state,
+                               "events": [{"date": e["date"], "what": e["what"], "url": (e.get("sources") or [{}])[0].get("url", "")} for e in evs]})
+        store.setdefault("leads", []).append({"expect": x["expect"], "why": x.get("why", ""), "search": x.get("search", ""),
+                                              "found": state != "not found", "day": run_day, "blind": True})
+    store.setdefault("checks", []).append(check)
+    n_held, n_found = len(matched), len(found)
+    log(f"  events, the blind check: {len(leads)} leads; {n_held} held by the store, {n_found} found on a primary page now, "
+        f"{len(leads) - n_held - n_found} not found (written down, nothing added)")
+    summary = {"day": run_day, "new": n_found, "left_out": 0, "leads": len(leads), "leads_found": n_held + n_found, "blind": True}
+    store["passes"].append(dict(summary, usd=round(r.cost, 4), searches=r.searches, calls=r.calls, search=bool(open_)))
+    return summary
+
+
+def check_markdown(store):
+    """The latest blind check as a page a person reads: each lead, its state and the event and page that answer it."""
+    checks = [c for c in store.get("checks") or [] if c.get("kind") == "blind"]
+    if not checks:
+        return ""
+    c = checks[-1]
+    states = [x["state"] for x in c["leads"]]
+    out = [f"# The year's check: {store.get('niche', '')} ({store.get('geography') or 'any'}), {c['day']}", "",
+           "A fresh reader was handed the niche and the twelve months and no list, and named what a principal would expect. "
+           "Each lead was matched to an event the store holds from a primary page, or searched on primary hosts. A lead is "
+           "not a fact: one that no primary page answered is written down here and adds nothing to a report.", "",
+           f"Leads: {len(states)}; held by the store {states.count('held')}; found now {states.count('found')}; not found {states.count('not found')}.", "",
+           "| # | The reader's lead | State | The event that answers it, with its page |", "|---|---|---|---|"]
+    for n, x in enumerate(c["leads"], 1):
+        ans = "; ".join(f"{e['date']}: {e['what']} ({e['url']})" for e in x["events"]) or ""
+        out.append(f"| {n} | {x['expect'].replace('|', '/')} | {x['state']} | {ans.replace('|', '/')} |")
+    return "\n".join(out) + "\n"
+
+
+# ---------------------------------------------------------------------------------------------
 # for the writer's run (run.py --events-from)
 # ---------------------------------------------------------------------------------------------
 
@@ -1051,6 +1272,10 @@ def main(argv=None):
     ap.add_argument("--names", metavar="STATE.json", help="a saved run of the niche: the companies it names are told to the search, for its queries only")
     ap.add_argument("--redate", action="store_true", help="no model and no request: every stored event's date read once more against its own pages by today's date check")
     ap.add_argument("--recheck", action="store_true", help="no search and no reader: every stored event is read once more against the passages of its own pages")
+    ap.add_argument("--from-pages", action="store_true", help="chain 875: no search and no request: the primary pages the store holds are read for the dated events they state")
+    ap.add_argument("--pages-most", type=int, default=60, help="chain 875: with --from-pages, the most pages read")
+    ap.add_argument("--blind-check", action="store_true",
+                    help="chain 875: a reader shown no list names what the twelve months should hold; each lead is matched to the store or searched on primary hosts, else written down as not found")
     args = ap.parse_args(argv)
     path = store_path(args.store_dir, args.niche, args.geography)
     log_path = path[:-5] + ".log"
@@ -1088,6 +1313,13 @@ def main(argv=None):
             out = told_by_page(r, store, log, dt.date.today().isoformat())
             summary = {"day": dt.date.today().isoformat(), "new": 0, "left_out": out, "leads": 0, "leads_found": 0, "recheck": True}
             store["passes"].append(dict(summary, usd=round(r.cost, 4), searches=r.searches, calls=r.calls))
+        elif args.from_pages:
+            summary = from_pages(r, args.niche, args.geography, store, pages_store, log, dt.date.today(), most_pages=args.pages_most)
+        elif args.blind_check:
+            summary = blind_check(r, args.niche, args.geography, store, log, dt.date.today(), most=args.leads,
+                                  lead_searches=args.lead_searches, hosts=hosts, read=read)
+            with open(path[:-5] + "_check.md", "w", encoding="utf-8") as f:
+                f.write(check_markdown(store))
         else:
             summary = build(r, args.niche, args.geography, store, log, searches=args.searches, lead_searches=args.lead_searches, most_leads=args.leads,
                             names=names, search=not args.no_search and not args.again, rounds=args.rounds, hosts=hosts, read=read, again=args.again)

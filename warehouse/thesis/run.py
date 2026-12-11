@@ -2410,6 +2410,44 @@ def count_changes(text, s, log=None, where=""):
     return out
 
 
+_SPAN_WORDS = {"a decade": 10, "ten years": 10, "five years": 5, "a year": 1}
+_NUM_WORDS = {v: k for k, v in _SMALL_WORDS.items()}
+
+
+def relative_span(text, s, log=None, where=""):
+    """Chain 875 (reader A of nuclear try 6 of chain 845: "The count was 99 at the end of 2015, 5 fewer than a decade
+    earlier", of a series that begins in 2007; the 5 was 2025's difference from 2015, set on the wrong year): a change
+    "than a decade (ten years, five years, a year) earlier" stands only where the series holds the year that many years
+    before the year the sentence names, and the series' own difference is the figure written, in its direction; else
+    the clause is cut."""
+    if not s or not text:
+        return text
+    pts = {str(p)[:4]: v for p, v in s["points"] if v is not None}
+    out, at = [], 0
+    rx = re.compile(r",?\s*(?:and\s+)?(\d[\d,]*(?:\.\d+)?|one|two|three|four|five|six|seven|eight|nine|ten)((?: [A-Za-z]+){0,2}) "
+                    r"(more|fewer|less|higher|lower) than (a decade|ten years|five years|a year) (?:earlier|before|ago)", re.I)
+    for m in rx.finditer(text):
+        start_sentence = max(text.rfind(". ", 0, m.start()) + 1, 0)
+        years = re.findall(r"\b(?:19|20)\d\d\b", text[start_sentence:m.start()])
+        word = m.group(1).lower()
+        said = float(_NUM_WORDS.get(word, word).replace(",", "")) if word in _NUM_WORDS or re.match(r"\d", word) else None
+        ok = False
+        if years and said is not None:
+            y = years[-1]
+            back = str(int(y) - _SPAN_WORDS[m.group(4).lower()])
+            if y in pts and back in pts:
+                d = pts[y] - pts[back]
+                up = m.group(3).lower() in ("more", "higher")
+                ok = abs(abs(d) - said) <= max(0.05, 0.0005 * abs(pts[y])) and (d > 0) == up and d != 0
+        if not ok:
+            out.append(text[at:m.start()])
+            at = m.end()
+            if log:
+                log(f"    {where}: a change from {m.group(4)} earlier that the series' own values do not give; cut: {m.group(0).strip()!r}")
+    out.append(text[at:])
+    return "".join(out)
+
+
 _UP = re.compile(r"\b(?:ris(?:e|es|ing)|rose|grow(?:s|ing|n)?|grew|climb(?:s|ing|ed)?|increas(?:e|es|ing|ed)|up\b|edg(?:e|es|ing) up|tick(?:s|ing)? up|gain(?:s|ing|ed)?|expand(?:s|ing|ed)?|surg(?:e|es|ing|ed)|jump(?:s|ing|ed)?|recover(?:s|ing|ed)?)", re.I)
 _DOWN = re.compile(r"\b(?:fall(?:s|ing)?|fell|declin(?:e|es|ing|ed)|drop(?:s|ping|ped)?|shrink(?:s|ing)?|shrank|down\b|slid(?:e|es|ing)?|eas(?:e|es|ing|ed)|contract(?:s|ing|ed)?|los(?:e|es|ing)|lost)", re.I)
 
@@ -2615,6 +2653,17 @@ def date_as_sourced(r, date, ids):
     if mo and 1 <= int(mo) <= 12 and (month_written(" ".join(r.texts_of(ids)), y, mo) or any(p.startswith(f"{y}-{mo}") for p in page_dates(r, ids))):
         return f"{y}-{mo}"
     return y if y in pool else ""
+
+
+def month_in_passages(r, y):
+    """Chain 875: does a passage of an offered event's own pages write its month and year (y["date"], YYYY-MM) in words?
+    The day a page carries as its own date does not count: a page can tell of an event months after it."""
+    m = re.fullmatch(r"(\d{4})-(\d{2})", str(y.get("date") or ""))
+    if not m or not 1 <= int(m.group(2)) <= 12:
+        return False
+    text = " ".join(r.texts_of(y.get("ids") or []))
+    pool = tb._norm(text)
+    return any(tb._norm(f) in pool for f in tb.date_forms(m.group(0))[:3]) or bool(month_written(text, m.group(1), m.group(2)))
 
 
 def in_last_year(date, today):
@@ -2948,6 +2997,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
         said = base_after_percent(said)
         if s:
             said = count_changes(said, s, log, f"trend {n} fact")
+            said = relative_span(said, s, log, f"trend {n} fact")
             said = long_span_lead(said, s, log, f"trend {n} fact")
             said = window_edge(said, s, log, f"trend {n} fact")
         if s and said:
@@ -3480,8 +3530,10 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
         for y in sorted(r.year_events, key=lambda y: (y["rank"], [-ord(c) for c in y["date"]])):
             if y["rank"] > 2 or len(have_) >= 22:
                 break
-            # a line of the second rank is added only with its day: a month alone can be the month of the page that told it
-            if held_(y) or (y["rank"] == 2 and len(y["date"]) < 10):
+            # a line of the second rank is added only with its day: a month alone can be the month of the page that told it;
+            # chain 875 (nuclear try 6: Walmart and Constellation at Dresden, stored as June 2026, was never added) unless
+            # a passage of its own pages writes that month and year (a page's own date alone does not count)
+            if held_(y) or (y["rank"] == 2 and len(y["date"]) < 10 and not month_in_passages(r, y)):
                 continue
             extra_.append({"date": y["date"], "what": y["what"], "sources": list(y["ids"])})
             have_.append((y["date"], set(y["ids"])))
@@ -3940,8 +3992,19 @@ def stage_keeps(r, changed, out_e, log, players=None, out_c=None):
     # opens with the name of a company the check kept inside is that company's, and stays
     if players is not None:
         inside = [p["name"] for n, p in enumerate(players, 1) if n not in (out_c or {})]
+
+        # chain 875 (nuclear try 6 of chain 845: "Holtec Nuclear Corporation postponed the initial public offering" and
+        # "Holtec withdrew its initial public offering registration" were left out of the list while the row "Holtec
+        # International" stood; every reader of tries 4 to 6 named the offering missing): an event opens with a company's
+        # name when its first words hold the name's own key word, not only its whole name
+        def opens_with_company(text, name):
+            low = text.lower()
+            if low.startswith(name.lower() + " "):
+                return True
+            first = " ".join(re.findall(r"[a-z0-9]+", low)[:4])
+            return any(re.match(rf"(?:the )?{re.escape(k.split()[0])}\b", first) for k in tb.corp_keys(name) if len(k.split()[0]) >= 4)
         for n, e in enumerate(changed, 1):
-            who = next((x for x in inside if n in kept and e["text"]["text"].lower().startswith(x.lower() + " ")), "")
+            who = next((x for x in inside if n in kept and opens_with_company(e["text"]["text"], x)), "")
             if who:
                 log(f"    last twelve months: the scope check placed an event of {who} outside ({kept[n][:80]}) and kept the company; the event stays: {e['text']['text'][:90]!r}")
                 del kept[n]
