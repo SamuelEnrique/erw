@@ -13,7 +13,7 @@
   {
    "outcome": "answered",
    "answer": "battery_capacity",
-   "sentence": "5,816 MW of battery storage in Texas began operating in 2025 and was still operating in October 2026 (56 batteries of 1 MW or more), 9,884 MWh of energy, 1.70 hours at full power",
+   "sentence": "5,816 MW of battery storage in Texas began operating in 2025 and was still operating in October 2026 (56 battery generators EIA-860M lists), 9,884 MWh of energy, 1.70 hours at full power",
    "numbers": {
     "month": "2026-10",
     "generators": 56,
@@ -80,6 +80,8 @@
     "latest_bcf": 3834.0,
     "year_before_week": "2025-11-28",
     "year_before_bcf": 3913.0,
+    "week_before_bcf": 3858.0,
+    "week_change_bcf": -24.0,
     "vs_year_before_bcf": -79.0,
     "vs_year_before_pct": -2.02,
     "five_year_avg_bcf": 3707.2,
@@ -91,12 +93,12 @@
    "subject": "storage",
    "expect": "answer",
    "question": "How much natural gas was in underground storage in the Lower 48 in the latest week reported?",
-   "seconds": 0.7
+   "seconds": 0.6
   },
   {
    "outcome": "answered",
    "answer": "battery_capacity",
-   "sentence": "1,151 MW of battery storage in Arizona began operating in 2024 and was still operating in October 2026 (11 batteries of 1 MW or more), 4,613 MWh of energy, 4.01 hours at full power",
+   "sentence": "1,151 MW of battery storage in Arizona began operating in 2024 and was still operating in October 2026 (11 battery generators EIA-860M lists), 4,613 MWh of energy, 4.01 hours at full power",
    "numbers": {
     "month": "2026-10",
     "generators": 11,
@@ -122,6 +124,8 @@
     "latest_bcf": 3834.0,
     "year_before_week": "2025-11-28",
     "year_before_bcf": 3913.0,
+    "week_before_bcf": 3858.0,
+    "week_change_bcf": -24.0,
     "vs_year_before_bcf": -79.0,
     "vs_year_before_pct": -2.02,
     "five_year_avg_bcf": 3707.2,
@@ -150,7 +154,7 @@
   {
    "outcome": "answered",
    "answer": "battery_capacity",
-   "sentence": "3,022 MW of battery storage in California began operating in 2023 and was still operating in October 2026 (35 batteries of 1 MW or more), 9,607 MWh of energy, 3.18 hours at full power",
+   "sentence": "3,022 MW of battery storage in California began operating in 2023 and was still operating in October 2026 (35 battery generators EIA-860M lists), 9,607 MWh of energy, 3.18 hours at full power",
    "numbers": {
     "month": "2026-10",
     "generators": 35,
@@ -188,7 +192,7 @@
    "subject": "storage",
    "expect": "answer",
    "question": "What was the average hourly charging of ERCOT's battery fleet in July 2026?",
-   "seconds": 3.6
+   "seconds": 3.4
   },
   {
    "outcome": "answered",
@@ -221,7 +225,14 @@
     "state2": "CA",
     "state2_mw": 3406.5,
     "state3": "AZ",
-    "state3_mw": 2829.8
+    "state3_mw": 2829.8,
+    "total_mwh": 46709.2,
+    "mwh_state1": "AZ",
+    "mwh_state1_mwh": 10974.8,
+    "mwh_state2": "CA",
+    "mwh_state2_mwh": 10798.0,
+    "mwh_state3": "TX",
+    "mwh_state3_mwh": 9884.2
    },
    "reproduced": true,
    "id": "b11",
@@ -246,7 +257,7 @@
    "subject": "storage",
    "expect": "answer",
    "question": "How much battery storage is waiting in the Southwest Power Pool's interconnection queue?",
-   "seconds": 0.9
+   "seconds": 0.7
   },
   {
    "outcome": "answered",
@@ -312,7 +323,7 @@
    "subject": "policy",
    "expect": "answer",
    "question": "What was the settlement price at California's cap-and-trade auction in August 2025?",
-   "seconds": 0.7
+   "seconds": 0.6
   },
   {
    "outcome": "answered",
@@ -394,7 +405,7 @@
    "subject": "policy",
    "expect": "answer",
    "question": "How many days did CAISO have a grid emergency notice in 2021?",
-   "seconds": 0.7
+   "seconds": 0.6
   },
   {
    "outcome": "answered",

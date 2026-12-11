@@ -84,7 +84,7 @@
    "subject": "transmission",
    "expect": "answer",
    "question": "How much power did CAISO import from its neighbours in 2025?",
-   "seconds": 7.0
+   "seconds": 6.3
   },
   {
    "outcome": "answered",
@@ -102,7 +102,7 @@
    "subject": "transmission",
    "expect": "answer",
    "question": "How many MW of gas projects are active in CAISO's queue?",
-   "seconds": 0.7
+   "seconds": 0.6
   },
   {
    "outcome": "for the planner",
@@ -132,7 +132,7 @@
    "subject": "transmission",
    "expect": "answer",
    "question": "How many projects have withdrawn from ERCOT's interconnection queue?",
-   "seconds": 0.9
+   "seconds": 0.8
   },
   {
    "outcome": "refused",
@@ -156,7 +156,7 @@
    "subject": "transmission",
    "expect": "answer",
    "question": "How much electricity did the Southwest Power Pool send to its neighbouring grids in 2024?",
-   "seconds": 3.8
+   "seconds": 3.7
   },
   {
    "outcome": "answered",
@@ -174,7 +174,7 @@
    "subject": "transmission",
    "expect": "answer",
    "question": "How many MW of battery storage are active in the interconnection queue of the Southeast?",
-   "seconds": 0.7
+   "seconds": 0.8
   },
   {
    "outcome": "answered",
@@ -220,7 +220,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "What was the average real-time price at ERCOT's South hub in 2025?",
-   "seconds": 6.4
+   "seconds": 6.0
   },
   {
    "outcome": "answered",
@@ -241,7 +241,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "How many hours did the SP15 day-ahead price go negative in 2024?",
-   "seconds": 2.7
+   "seconds": 2.5
   },
   {
    "outcome": "answered",
@@ -289,7 +289,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "What was the highest day-ahead price at SPP's North hub in 2025?",
-   "seconds": 2.6
+   "seconds": 2.5
   },
   {
    "outcome": "refused",
@@ -345,7 +345,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "Was ERCOT's day-ahead price at the Houston hub above or below real-time on average in July 2026?",
-   "seconds": 4.8
+   "seconds": 4.5
   },
   {
    "outcome": "answered",

@@ -20,7 +20,28 @@ TITLE = "US NUCLEAR CAPACITY OUT OF SERVICE ON A DAY"
 ASKS = "How much US nuclear capacity was out of service on a day named, against the same day a year before?"
 MONTHS = ["january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december"]
 MATCH = [("nuclear", "reactor"), ("outage", "out of service", "offline", "off line", "down", "refuel"), tuple(MONTHS)]
-AVOID = ("average", "this year", "worst", "forecast")
+# chain 840 (BW36): the words for each plant EIA lists, and the start of its name in the table's node column
+PLANTS = [(("arkansas nuclear one", "arkansas nuclear"), "Arkansas Nuclear One"), (("beaver valley",), "Beaver Valley"), (("braidwood",), "Braidwood"),
+          (("browns ferry",), "Browns Ferry"), (("brunswick nuclear", "brunswick plant", "brunswick reactor", "brunswick station"), "Brunswick"),
+          (("byron station", "byron generating", "byron nuclear", "byron reactor"), "Byron"), (("callaway",), "Callaway"), (("calvert cliffs",), "Calvert Cliffs"),
+          (("catawba",), "Catawba"), (("clinton power", "clinton station", "clinton nuclear", "clinton reactor"), "Clinton"),
+          (("columbia generating", "columbia nuclear", "columbia reactor"), "Columbia Generating"), (("comanche peak",), "Comanche Peak"),
+          (("cooper nuclear", "cooper station", "cooper reactor"), "Cooper"), (("davis besse", "davis-besse"), "Davis Besse"), (("diablo canyon",), "Diablo Canyon"),
+          (("d c cook", "donald c cook", "cook nuclear", "cook plant", "cook reactor"), "Donald C Cook"), (("dresden",), "Dresden"),
+          (("hatch",), "Edwin I Hatch"), (("fermi 2", "fermi nuclear", "fermi reactor", "fermi plant"), "Fermi"), (("grand gulf",), "Grand Gulf"),
+          (("robinson",), "H B Robinson"), (("shearon harris", "harris nuclear", "harris plant", "harris reactor"), "Harris"),
+          (("fitzpatrick",), "James A Fitzpatrick"), (("farley",), "Joseph M Farley"), (("lasalle", "la salle"), "LaSalle"), (("limerick",), "Limerick"),
+          (("mcguire",), "McGuire"), (("millstone",), "Millstone"), (("monticello",), "Monticello"), (("nine mile point",), "Nine Mile Point"),
+          (("north anna",), "North Anna"), (("oconee",), "Oconee"), (("susquehanna",), "PPL Susquehanna"), (("hope creek",), "PSEG Hope Creek"),
+          (("salem nuclear", "salem generating", "salem reactor", "salem plant"), "PSEG Salem"), (("palisades",), "Palisades"), (("palo verde",), "Palo Verde"),
+          (("peach bottom",), "Peach Bottom"), (("perry nuclear", "perry plant", "perry reactor", "perry station"), "Perry"), (("point beach",), "Point Beach"),
+          (("prairie island",), "Prairie Island"), (("quad cities",), "Quad Cities"), (("ginna",), "R. E. Ginna"), (("river bend",), "River Bend"),
+          (("seabrook",), "Seabrook"), (("sequoyah",), "Sequoyah"), (("st lucie", "saint lucie"), "St Lucie"),
+          (("surry nuclear", "surry plant", "surry reactor", "surry power"), "Surry"), (("turkey point",), "Turkey Point"),
+          (("v c summer", "vc summer", "summer nuclear"), "V C Summer"), (("vogtle",), "Vogtle"), (("waterford",), "Waterford"), (("watts bar",), "Watts Bar"),
+          (("wolf creek",), "Wolf Creek")]
+PLANT_WORDS = tuple(w for ws, _ in PLANTS for w in ws)
+AVOID = ("average", "this year", "worst", "forecast") + PLANT_WORDS      # chain 840 (BW36): a plant named is nuclear_reactors_day's
 PLACES = set()
 COVERS = set()
 TAKES_QUESTION = True

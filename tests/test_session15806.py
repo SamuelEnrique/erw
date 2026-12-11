@@ -553,6 +553,26 @@ class Bw35(unittest.TestCase):
         self.assertIn("a net withdrawal of 120 Bcf", c["subtitle"])
 
 
+class Bw36(unittest.TestCase):
+    """Chain 840 (D2, window 2's row BW36): the fifth largest state is named; a plant named goes to nuclear_reactors_day;
+    a count of hours above a price is not the ERCOT hub card's."""
+
+    def test_rank_asked(self):
+        import q_crude_states_year as c
+        self.assertEqual(c.rank_asked("Which state was the fifth largest producer of crude oil in 2025?"), 5)
+        self.assertEqual(c.rank_asked("the 3rd biggest oil state"), 3)
+        self.assertIsNone(c.rank_asked("Which states produced the most crude oil in 2025?"))
+
+    def test_plants_and_thresholds(self):
+        import engine
+        import q_nuclear_reactors_day as r
+        self.assertEqual(r.plants_named("Was the Palisades reactor out of service on 4 July 2026?"), ["Palisades"])
+        self.assertEqual(r.plants_named("Was it a hot summer for nuclear?"), [])
+        self.assertEqual(engine.pick("Was the Palisades reactor out of service on 4 July 2026?")[0].NAME, "nuclear_reactors_day")
+        self.assertEqual(engine.pick("How much US nuclear capacity was out of service on 4 July 2026?")[0].NAME, "nuclear_outage_day")
+        self.assertIsNone(engine.pick("In how many hours of August 2023 was the real-time price at ERCOT's North hub above USD 1,000 per MWh?")[0])
+
+
 class Lng(unittest.TestCase):
     def test_eias_total_not_the_terminals_sum(self):
         import engine

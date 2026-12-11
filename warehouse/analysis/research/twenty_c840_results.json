@@ -225,7 +225,7 @@
    "subject": "oil",
    "expect": "answer",
    "question": "What was the average US retail price of diesel in the latest week reported?",
-   "seconds": 0.7
+   "seconds": 0.6
   },
   {
    "outcome": "answered",
@@ -389,7 +389,7 @@
   {
    "outcome": "answered",
    "answer": "battery_capacity",
-   "sentence": "In October 2026, 19,805 MW of battery storage was operating in Texas (271 batteries of 1 MW or more), 33,221 MWh of energy, 1.68 hours at full power",
+   "sentence": "In October 2026, 19,805 MW of battery storage was operating in Texas (271 battery generators EIA-860M lists), 33,221 MWh of energy, 1.68 hours at full power",
    "numbers": {
     "month": "2026-10",
     "generators": 271,

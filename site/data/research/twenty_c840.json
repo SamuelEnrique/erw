@@ -157,7 +157,7 @@
    "question": "How many MW of battery storage were operating in Texas in the latest month held?",
    "outcome": "answered",
    "answer": "battery_capacity",
-   "sentence": "In October 2026, 19,805 MW of battery storage was operating in Texas (271 batteries of 1 MW or more), 33,221 MWh of energy, 1.68 hours at full power",
+   "sentence": "In October 2026, 19,805 MW of battery storage was operating in Texas (271 battery generators EIA-860M lists), 33,221 MWh of energy, 1.68 hours at full power",
    "reproduced": true
   },
   {

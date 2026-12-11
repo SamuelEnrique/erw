@@ -4,18 +4,28 @@ Chain 840 (part D2, window 2's row BW20, w09). EIA's status of US nuclear outage
 each reactor's capacity and the MW of it out, a day, EIA's estimates from the NRC's daily power reactor status reports).
 A reactor counts as out wholly when its outage equals its capacity, in part when its outage is above zero and below it.
 The day must be named with its year and held for every reactor EIA lists that day; nothing is filled.
+
+Chain 840 (D2, window 2's row BW36): a question may name a plant (PLANTS: the words for each of the plants EIA lists, as
+"Palisades" or "Diablo Canyon"); the card then leads with that plant's reactors, each out wholly, in part or running, and
+the fleet's count follows. A word that is also a common word is taken only with a word of the plant beside it.
 """
 
 import os
+import re
 
-from q_nuclear_outage_day import MONTHS, named_day
+from q_nuclear_outage_day import MONTHS, PLANT_WORDS, PLANTS, named_day
 from research_common import NoData, callout, do_file, fmt, read_table, table_line
 
 NAME = "nuclear_reactors_day"
 TITLE = "US NUCLEAR REACTORS OUT OF SERVICE ON A DAY"
 ASKS = "How many US nuclear reactors were out of service, wholly or in part, on a named day?"
-MATCH = [("reactor",), ("how many", "number of", "count", "which"), ("outage", "out of service", "offline", "off line", "down", "refuel", "shut"),
-         tuple(MONTHS)]
+MATCH = [("reactor",) + PLANT_WORDS, ("how many", "number of", "count", "which") + PLANT_WORDS,
+         ("outage", "out of service", "offline", "off line", "down", "refuel", "shut"), tuple(MONTHS)]
+
+
+def plants_named(question):
+    q = " " + re.sub(r"[^a-z0-9-]+", " ", (question or "").lower()) + " "
+    return [name for ws, name in PLANTS if any(f" {w} " in q for w in ws)]
 AVOID = ("average", "this year", "worst", "forecast", "license", "applica", "new reactor", "advanced")
 PLACES = set()
 COVERS = set()
@@ -39,15 +49,27 @@ def compute(in_dir=None, question=None):
     lacking = [e for e, v in by.items() if "capacity" not in v or "outage" not in v]
     if lacking:
         raise NoData(f"{len(lacking)} reactors lack their capacity or outage on {want}")
+    named = plants_named(question)
     rows = [{"reactor": v["node"], "entity": e, "day": want, "capacity_mw": v["capacity"][0], "outage_mw": v["outage"][0],
+             "named": any(str(v["node"]).startswith(p + " ") or str(v["node"]).startswith(p + ",") for p in named),
              "state": "whole" if v["outage"][0] >= v["capacity"][0] > 0 else ("part" if v["outage"][0] > 0 else "running"),
              "table": TABLES[0], "read": max(v["capacity"][1], v["outage"][1])} for e, v in sorted(by.items(), key=lambda x: x[1]["node"])]
-    return rows, {"tables": [table_line(TABLES[0], in_dir)], "day": want, "asks": f"How many US nuclear reactors were out of service on {want}?"}
+    for p in named:
+        if not any(str(x["reactor"]).startswith(p) for x in rows):
+            raise NoData(f"{p} is not among the reactors EIA lists on {want}")
+    return rows, {"tables": [table_line(TABLES[0], in_dir)], "day": want, "named": named,
+                  "asks": (f"Were {' and '.join(named)}'s reactors out of service on {want}, and how many US nuclear reactors were?" if named else
+                           f"How many US nuclear reactors were out of service on {want}?")}
 
 
 def numbers(rows):
-    return {"reactors": len(rows), "out_whole": sum(r["state"] == "whole" for r in rows), "out_part": sum(r["state"] == "part" for r in rows),
-            "outage_mw": round(sum(r["outage_mw"] for r in rows), 3), "capacity_mw": round(sum(r["capacity_mw"] for r in rows), 3)}
+    out = {"reactors": len(rows), "out_whole": sum(r["state"] == "whole" for r in rows), "out_part": sum(r["state"] == "part" for r in rows),
+           "outage_mw": round(sum(r["outage_mw"] for r in rows), 3), "capacity_mw": round(sum(r["capacity_mw"] for r in rows), 3)}
+    nm = [r for r in rows if r.get("named")]
+    if nm:
+        out.update({"named_reactors": len(nm), "named_out": sum(r["state"] != "running" for r in nm),
+                    "named_outage_mw": round(sum(r["outage_mw"] for r in nm), 3), "named_capacity_mw": round(sum(r["capacity_mw"] for r in nm), 3)})
+    return out
 
 
 def card(rows, meta, n):
@@ -55,6 +77,11 @@ def card(rows, meta, n):
     whole = [r["reactor"] for r in rows if r["state"] == "whole"]
     sub = (f"On {meta['day']}, {out} of the {n['reactors']} US nuclear reactors EIA lists were out of service: {n['out_whole']} wholly and "
            f"{n['out_part']} in part, {fmt(n['outage_mw'], 0)} MW of {fmt(n['capacity_mw'], 0)} in all")
+    nm = [r for r in rows if r.get("named")]
+    if nm:
+        say = {"whole": "out of service wholly", "part": "out of service in part", "running": "not out of service"}
+        each = "; ".join(f"{r['reactor']} was {say[r['state']]} ({fmt(r['outage_mw'], 1)} MW out of {fmt(r['capacity_mw'], 1)})" for r in nm)
+        sub = f"On {meta['day']}, {each}. Across the fleet, {out} of {n['reactors']} reactors were out, {fmt(n['outage_mw'], 0)} MW in all"
     why = ("EIA's daily status of nuclear outages by reactor, from the NRC's power reactor status reports: a reactor is out wholly when the MW out equal its "
            "capacity, in part when they are above zero and below it. " + (f"Out wholly: {', '.join(whole[:12])}{' and others' if len(whole) > 12 else ''}." if whole else ""))
     part = sorted((r for r in rows if r["state"] != "running"), key=lambda r: -r["outage_mw"])[:15]
@@ -79,6 +106,12 @@ print("out_whole=%%d" %% whole.sum())
 print("out_part=%%d" %% part.sum())
 print("outage_mw=%%.3f" %% d["outage_mw"].sum())
 print("capacity_mw=%%.3f" %% d["capacity_mw"].sum())
+nm = d[d["named"].astype(str) == "True"]
+if len(nm):
+    print("named_reactors=%%d" %% len(nm))
+    print("named_out=%%d" %% (nm["outage_mw"] > 0).sum())
+    print("named_outage_mw=%%.3f" %% nm["outage_mw"].sum())
+    print("named_capacity_mw=%%.3f" %% nm["capacity_mw"].sum())
 ''' % CSV_NAME
 
 
