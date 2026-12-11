@@ -128,3 +128,26 @@ The questions: [`edge_questions_3.json`](edge_questions_3.json), committed befor
 Refused, five: g03 (batteries planned for 2027, with the reason "not forecasts", though EIA's planned generators are published and held: the kind of BW32), g06 (North Dakota's output in March 2025), g07 (natural gas by state), g12 (reactors out in Illinois; the refusal names the place), g16 (Flex Alerts in September since 2020; the refusal names the span).
 
 **In all, 84 questions put to the written answers with no model, over seven heads of window 1's branches between 23:30 and 00:18 UTC: no wrong number on any card.** What recurs is the same each time: a card takes a question that carries one word it has none for (a rank, a region, a change, a named unit, a threshold) and gives its own figure without saying so. Window 1 mended five of this window's rows on its branch while these reads ran, each seen mended here (BW20, BW23, BW27 to BW29); a sixth, BW22, by its commit's word, not read here.
+
+## A fourth set of twenty, beside the ten stored cards of Friday's page (main at `2a1d7cde7`, and `wip/c840-D` at `557b95f5e`, 00:39 UTC 11 December)
+
+The questions: [`edge_questions_4.json`](edge_questions_4.json), committed before any was put to the engine: two beside each of the ten written answers that are on main and stand as the stored cards of the Research page. The general path off, no model call. **On main, 10 of 20 are taken by a written answer, and every one of the ten is given the card's own figure where another thing was asked** (row BW37 for window 1). No figure is wrong; each is the stored card's, right by the checks of the earlier reads.
+
+| Question | The card's answer on main | What was asked, by hand where the table holds it |
+|---|---|---|
+| h01, the **morning** premium in Texas | the evening premium: USD 0.52 in 2019 to USD 13.65 in 2025 | the opposite hours; not worked here |
+| h05, where curtailment **fell** | where it rose fastest: CAISO, 5.63 million MWh, 64% more than two years before | the Southwest Power Pool fell: 13.23 million MWh in the twelve months to 2026-11 against 15.62 million two years before, 15.3% less |
+| h06, **solar alone**, **five years** | the same card: wind and solar, two years | CAISO's solar: 5.16 million MWh against 1.42 million five years before; the Southwest Power Pool holds no solar curtailment for 2021 |
+| h07, large load **not yet** drawing power | the share drawing: 41.2% of the approved 8,927 MW | the complement follows from the card (58.8%), and the card does not say it |
+| h08, **how many** large load projects | the same card | a count; not worked here |
+| h11, gas in the **East region** | the Lower 48: 3,834 Bcf in the week of 2026-11-27 | East 915 Bcf, 3.0% above a year before, 5.0% above the five-year mean of 871.0. **Answered so on window 1's head** |
+| h13, the state whose crude output **fell** most | where it grew most: New Mexico, 185 thousand barrels a day more, to 2,420 | Texas, 72 thousand barrels a day less, 5,840 to 5,768 between 2025-07 and 2026-07 |
+| h14, grew most over **five years** | the same card, one year | New Mexico again, 1,118 thousand barrels a day more, 1,302 to 2,420. Not taken on window 1's head |
+| h16, the **plant** out for the most **days** | the fleet: 8,406 MW out on average, the worst day 22,175 MW | a plant and a count of days; not worked here |
+| h18, **how many** allowances were sold | the price: USD 32.88 at the 2026-11 auction, up 16.1% | a volume; not worked here |
+
+Refused, ten, each fairly and seven with the word named: California's premium, a 4-hour battery ("it asks for 4-hour"), months for hours, a flat load in 2023 ("it names 2023"), a night load, gas production, nuclear outages in 2024, Washington's allowance ("it names washington"), office construction, datacenter spending's total in 2025.
+
+**What this means for Friday:** the stored cards on the page are right as they stand. A question typed one word beside one of them is as likely to get that card back as a refusal, and three of the ten came back as the opposite of what was asked (morning for evening, fell for rose, fell for grew). The line "This card answers" above each card says what it answers; the sentence alone does not. `friday.md` already says not to type in the box.
+
+**In all, 104 questions put to the written answers with no model: no wrong number on any card.**
