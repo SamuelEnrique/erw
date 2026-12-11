@@ -1,6 +1,6 @@
 # For Samuel, tonight: window 2's day of 10 December (chain 845), kept current
 
-Lab-desktop window 2, sessions 16000 onward. Last written 02:11 UTC, 11 December 2026. Parts A to C are done; part D as far as the spending cap allowed, and since then with no model call.
+Lab-desktop window 2, sessions 16000 onward. Last written 02:12 UTC, 11 December 2026. Parts A to C are done; part D as far as the spending cap allowed, and since then with no model call.
 
 ## Friday's path (part A): walked in a browser, and it runs
 
@@ -58,7 +58,7 @@ Lab-desktop window 2, sessions 16000 onward. Last written 02:11 UTC, 11 December
   - **Worst fault (BW20):** three refusals say the warehouse does not hold a table it holds, and that Research's own stored cards read (crude by state, gas in storage, nuclear outages). Worth mending before Friday if a typed question is shown.
   - Also: the large number on five of nine cards is not the answer (BW21); a "should I build" question was answered with a lean (BW22); "43 hours" were quarter hours added up (BW23).
 - **Research's written answers (the cards behind the box), read with 167 questions and no model call:** [`docs/state/c845/research_edge.md`](../state/c845/research_edge.md). Nine files of this window's own questions, each committed before it was asked, and every figure worked a second time from the tables.
-  - **What Friday's Research page shows is right.** Nine of the ten stored cards' figures (the tenth, the battery's half-revenue hours, needs a dispatch and was not worked by hand); the eighteen answers of "Twenty more: oil and power"; and the page's line "no wrong number" about its sixty test questions (29 of its 30 answered sentences worked by hand here, all right).
+  - **What Friday's Research page shows is right.** All ten stored cards' figures, each worked by hand; the eighteen answers of "Twenty more: oil and power"; and the page's line "no wrong number" about its sixty test questions (its 30 answered sentences' figures worked by hand here, all right).
   - **No held grid's price is shown.** Twenty questions asked for ISO-NE's, MISO's and NYISO's prices in ten forms: every one refused, PJM's too.
   - **Two wrong figures, neither on Friday's page** (found at 02:05 UTC 11 December, working window 1's other test answers by hand: 50 of 52 right). Its queue card counts "steam turbine" as gas: CAISO's "9 gas projects" hold two geothermal projects and a solar tower by name, ERCOT's "141 gas projects, 90.8 GW" two nuclear ones (139 and 88.2 GW by the report's own fuel). And one percentage is rounded twice (11.2% printed for 11.3%). Rows BW43 to BW45.
   - **The one fault that recurs:** a card takes a question that carries a word it has none for, and gives its own figure without saying so (rows BW27 to BW39). The worst: the opposite of what was asked (morning for evening, fell for rose, least for most), and natural gas in storage for "gasoline in US stocks".

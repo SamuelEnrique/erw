@@ -287,3 +287,5 @@ The ten cards the page shows without any typing (`site/data/research/answers.jso
 | Where curtailment rose fastest | CAISO 5,628,407 MWh over December 2025 to November 2026 against 3,435,093, +63.85%; SPP 13,228,525 against 15,623,140, -15.33% | the same |
 
 **Nine of the ten are right in every figure worked.** Not worked by hand: "Where a Texas 2-hour battery earns half its revenue" (178 of 730 discharge hours), which needs the battery's dispatch and not a sum.
+
+**Added at 02:13 UTC: the tenth card redone too** (`runs/c845/head20_hand.py`), by the dispatch its method states: ERCOT's bus average, real-time, 2025 on the Central clock, each day's two dearest hours. By hand: 8,760 hours held, 730 discharge hours paid USD 57,864.64 per MW in all; 178 of them (24.38%) earn half, on 108 days; the last of the 178 at USD 88.2, the dearest hour USD 1,588.81 on 16 May 2025 from 19:00; May holds 17.0% of the half's revenue; 44 of the 178 start at 19:00. Every one is the card's figure. **So all ten stored cards are worked by hand and right, and with it the last of the page's thirty answered test sentences (i02): 30 of 30.**
