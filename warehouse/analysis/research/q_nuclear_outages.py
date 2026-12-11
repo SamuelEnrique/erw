@@ -114,3 +114,7 @@ def stata(nhead):
 
 
 SOURCE_PATH = os.path.abspath(__file__)
+
+
+# chain 840 (window 2's rows BW37 and BW39): one word turned; BW37 (7): the fleet's MW, not a plant
+AVOID = tuple(globals().get("AVOID", ())) + ("which us nuclear plant", "which nuclear plant", "which plant", "which reactor", "most days", "longest")

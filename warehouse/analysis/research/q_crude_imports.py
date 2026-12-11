@@ -225,3 +225,7 @@ def stata(nhead):
 
 
 SOURCE_PATH = os.path.abspath(__file__)
+
+
+# chain 840 (window 2's rows BW37 and BW39): one word turned; BW39: the most, not the least
+AVOID = tuple(globals().get("AVOID", ())) + ("least", "fewest", "smallest", "lowest")

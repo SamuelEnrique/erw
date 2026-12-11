@@ -164,3 +164,7 @@ def stata(nhead):
 
 
 SOURCE_PATH = os.path.abspath(__file__)
+
+
+# chain 840 (window 2's rows BW37 and BW39): one word turned; BW39: one place, not a ranking of states
+AVOID = tuple(globals().get("AVOID", ())) + ("cheapest", "most expensive", "lowest", "highest", "which state", "what state")

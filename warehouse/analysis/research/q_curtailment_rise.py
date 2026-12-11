@@ -142,3 +142,7 @@ def stata(nhead):
 
 
 SOURCE_PATH = os.path.abspath(__file__)
+
+
+# chain 840 (window 2's rows BW37 and BW39): one word turned; BW37 (2, 3): a fall, or one source alone, is not where it rose
+AVOID = tuple(globals().get("AVOID", ())) + (" fell", " fall", "declin", " drop", "decreas", " alone", " only")
