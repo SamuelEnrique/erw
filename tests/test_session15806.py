@@ -444,6 +444,20 @@ class Spans(unittest.TestCase):
             self.assertEqual((c["numbers"]["year_a"], c["numbers"]["year_b"]), (2020, 2025))
 
 
+class Advice(unittest.TestCase):
+    """Chain 840 (D2, window 2's row BW22): a question that asks what to do is refused before any model, with no lean."""
+
+    def test_should_refused(self):
+        import engine
+        for q in ("Should I build my battery in ERCOT or in CAISO?", "Is it worth building a battery in Texas?",
+                  "Which is the better market for a battery, ERCOT or CAISO?"):
+            m, why = engine.pick(q)
+            self.assertIsNone(m)
+            self.assertEqual(why[0], "none")
+            self.assertIn("not advice", " ".join(why[1]))
+        self.assertEqual(engine.pick("What was the evening premium in Texas in 2025?")[0].NAME, "premium_years")
+
+
 class Lng(unittest.TestCase):
     def test_eias_total_not_the_terminals_sum(self):
         import engine

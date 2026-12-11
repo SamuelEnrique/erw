@@ -72,6 +72,12 @@ def pick(question):
     if re.search(r"\b(will|going to|expected to)\b.*\b(be|cost|reach|rise|fall|average|look)\b|\bnext (week|month|summer|winter|spring|fall|autumn|year|quarter)\b",
                  question, re.I):
         nothing = sorted(set(nothing) | {"the ERW answers from what was published, not forecasts"})
+    # chain 840 (D2, window 2's row BW22): a question that asks what to do is refused before any model is asked; the ERW
+    # gives the figures with no lean, and the refusal names the questions it answers
+    if re.search(r"\b(should (i|we|you|they|a developer|an investor)|is it (better|worth|wise|smart)|would you (recommend|advise|suggest)|"
+                 r"do you (recommend|advise|suggest)|(which|what) (is|would be) (the )?(better|best|smarter|safer) (choice|option|bet|place|grid|market|investment)|"
+                 r"worth (investing|building|buying)|ought (i|we) to)\b", question, re.I):
+        nothing = sorted(set(nothing) | {"the ERW gives figures, not advice, and does not say which option is better; it can give the figures of each"})
     if nothing:
         return None, ("none", nothing)
     best, best_n = None, 0
