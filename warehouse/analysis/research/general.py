@@ -267,7 +267,18 @@ def close(a, b):
     try:
         a, b = float(a), float(b)
     except (TypeError, ValueError):
-        return str(a)[:19] == str(b)[:19]
+        if str(a)[:19] == str(b)[:19]:
+            return True
+        # chain 860 (session 16423): two times as times, in UTC; a date alone is its own midnight. The card's
+        # "2024-04-01" and the file's "2024-04-01T00:00:00Z" were told apart, and d08 refused with every figure matched.
+        import pandas as pd
+        try:
+            ta, tb = pd.Timestamp(str(a)), pd.Timestamp(str(b))
+        except (TypeError, ValueError):
+            return False
+        ta = ta.tz_localize("UTC") if ta.tzinfo is None else ta.tz_convert("UTC")
+        tb = tb.tz_localize("UTC") if tb.tzinfo is None else tb.tz_convert("UTC")
+        return ta == tb
     return abs(a - b) <= max(1e-6, 1e-6 * abs(b))
 
 

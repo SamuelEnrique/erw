@@ -75,9 +75,49 @@ class Recorded(unittest.TestCase):
         self.assertEqual(card["headline"]["key"], "r1.all.value")
 
 
+class Times(unittest.TestCase):
+    """Session 16423: the planner's d08 (nuclear capacity in EIA-860M) was refused with every figure matched: a time
+    compared as text, the card's "2024-04-01" and the file's "2024-04-01T00:00:00Z"."""
+
+    def setUp(self):
+        import general
+        self.close = general.close
+
+    def test_a_date_is_its_own_midnight(self):
+        self.assertTrue(self.close("2024-04-01T00:00:00Z", "2024-04-01"))
+        self.assertTrue(self.close("2025-08-23T02:00:00Z", "2025-08-23T02:00:00+00:00"))
+
+    def test_another_hour_is_not_the_date(self):
+        self.assertFalse(self.close("2024-04-01T05:00:00Z", "2024-04-01"))
+        self.assertFalse(self.close("2024-04-02", "2024-04-01"))
+
+    def test_words_and_numbers_as_before(self):
+        self.assertFalse(self.close("TX", "CA"))
+        self.assertTrue(self.close("TX", "TX"))
+        self.assertTrue(self.close("103698.4", 103698.4))
+        self.assertFalse(self.close("103698.4", 103700.0))
+
+    def test_the_nuclear_card_is_answered(self):
+        import general
+        out = os.environ.get("ERW_DATA_DIR") or os.path.join(ROOT, "warehouse", "output")
+        path = os.path.join(out, "eia860m_operating_generators.csv")
+        if not os.path.exists(path):
+            self.skipTest("eia860m_operating_generators is not on this machine")
+        with open(path, encoding="utf-8") as f:
+            head = "".join(next(f, "") for _ in range(40))
+        if "Retrieved: 20261210T055402Z" not in head:
+            self.skipTest("eia860m_operating_generators is not the run the answer was recorded on (20261210T055402Z)")
+        p = json.loads(read(os.path.join(ROOT, "tests", "fixtures", "c860_planner_d08.json")))
+        with mock.patch.object(general, "plan", side_effect=AssertionError("no model call in a test")), tempfile.TemporaryDirectory() as d:
+            card = general.answer(p["question"], out, d, planned=p, log=lambda *_: None)
+        self.assertNotEqual(card["id"], "research_refusal", card.get("refusal"))
+        self.assertEqual(card["headline"]["as_written"], "103,698.4")
+
+
 class Words(unittest.TestCase):
     def test_no_em_dash(self):
-        for p in ("warehouse/analysis/research/general.py", "tests/test_session16422.py", "tests/fixtures/c860_planner_c01.json"):
+        for p in ("warehouse/analysis/research/general.py", "tests/test_session16422.py", "tests/fixtures/c860_planner_c01.json",
+                  "tests/fixtures/c860_planner_d08.json"):
             self.assertNotIn(chr(0x2014), read(os.path.join(ROOT, p)), p)
 
 
