@@ -134,6 +134,31 @@ class FromPages(unittest.TestCase):
         short = EV.page_passages(text, ["palisades", "perry"], TODAY, most_chars=60)
         self.assertEqual(short, "Palisades loaded fuel on 30 August 2026.")      # the dated sentence first
 
+    def test_a_day_written_without_its_year(self):
+        texts = ["Fuel loading began at Palisades on 30 August, and the NRC has given the company the go-ahead."]
+        self.assertTrue(EV.day_without_year("2026", "08", "30", texts, ["2026-09-17"]))
+        self.assertFalse(EV.day_without_year("2026", "08", "30", texts, ["2027-09-17"]))           # the page is of another year
+        self.assertFalse(EV.day_without_year("2026", "08", "30", texts, ["2026-08-29"]))           # the page is older than the day
+        self.assertFalse(EV.day_without_year("2026", "08", "30", ["It began on 30 August 2025."], ["2026-09-17"]))
+        self.assertEqual(EV.date_checked("2026-08-30", texts, [], TODAY, ["September 17, 2026\nHoltec postpones market launch\n" + texts[0]], cited=texts), "2026-08-30")
+
+    def test_the_day_a_passage_writes_wins(self):
+        store = EV.load_store(None, "n", "US")
+        held = {"date": "2026-09-01", "what": "Holtec International began loading fuel into the reactor at the Palisades nuclear power plant.",
+                "kind": EV.KINDS[9], "rank": 2, "parties": "Holtec International; Palisades",
+                "sources": [{"url": "https://www.world-nuclear-news.org/articles/fuel-loading-under-way", "title": "t", "page_age": "100 days ago",
+                             "passages": ["Fuel loading under way for Palisades restart, Holtec announces"], "read": True, "retrieved": "2026-12-10",
+                             "primary": "trade or business press"}], "found_by": "search", "lead": "", "day": "2026-12-10"}
+        EV.add_event(store, held)
+        again = dict(held, date="2026-08-30", what="Holtec International began fuel loading at the Palisades nuclear plant.",
+                     sources=[{"url": "https://www.world-nuclear-news.org/articles/holtec-postpones-market-launch", "title": "t", "page_age": "2026-09-17",
+                               "passages": ["Fuel loading began at Palisades on 30 August."], "read": True, "retrieved": "2026-12-11",
+                               "primary": "trade or business press"}])
+        self.assertFalse(EV.add_event(store, again))
+        self.assertEqual(len(store["events"]), 1)
+        self.assertEqual(store["events"][0]["date"], "2026-08-30")
+        self.assertEqual(len(store["events"][0]["sources"]), 2)
+
     def test_a_pages_name_from_its_address(self):
         self.assertEqual(EV.title_of("https://www.nrc.gov/reading-rm/doc-collections/news/2026/26-041.html"), "nrc.gov: 26 041")
         self.assertEqual(EV.title_of("https://www.energy.gov/"), "energy.gov")
@@ -234,6 +259,14 @@ class TheWritersRun(unittest.TestCase):
         self.assertEqual(R.relative_span("The US had 94 reactors at the end of 2025, 5 more than a decade earlier.", s),
                          "The US had 94 reactors at the end of 2025.")
         self.assertEqual(R.relative_span(right, None), right)
+
+    def test_rows_named_by_size_are_not_put_in_an_order_of_time(self):
+        log = []
+        fact = {"text": "Among the public money found is a conditional loan commitment of up to USD 5 billion to Constellation Energy in October 2026, "
+                        "followed by up to USD 4.2 billion to Vistra in October 2026.", "sources": ["S1"]}
+        got = R.found_not_largest(fact, log.append)
+        self.assertNotIn("followed by", got["text"])
+        self.assertIn("Constellation Energy in October 2026, and up to USD 4.2 billion to Vistra", got["text"])
 
     def test_the_year_lists_twenty_at_most(self):
         self.assertEqual(R.YEAR_MOST, 20)

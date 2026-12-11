@@ -2892,6 +2892,12 @@ def found_not_largest(fact, log):
             if again != sent:
                 log(f"    capital fact: written as found, not largest: {again[:120]!r}")
             sent = again
+        # chain 875 (both readers of nuclear try 6: "up to USD 5 billion to Constellation Energy in October 2026, followed
+        # by up to USD 4.2 billion to Vistra in October 2026", when Vistra's came three weeks first): rows named in order
+        # of size are not put in an order of time
+        if re.search(r",? followed by ", sent):
+            sent = re.sub(r",? followed by ", ", and ", sent)
+            log(f"    capital fact: 'followed by' is an order of time the rows do not give; written with 'and': {sent[:120]!r}")
         out.append(sent)
     return dict(fact, text=" ".join(out))
 

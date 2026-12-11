@@ -232,6 +232,20 @@ def dateline(text, head=1200):
         return ""
 
 
+def day_without_year(y, mo, d, texts, own_days, most_days=180):
+    """Chain 875: does a text write the day and month of y-mo-d with no year after it ("on 30 August", "August 30"), on a
+    page whose own day (own_days, YYYY-MM-DD) is that day or up to most_days after it, in the same year?"""
+    try:
+        when = dt.date(int(y), int(mo), int(d))
+    except ValueError:
+        return False
+    if not any(x[:4] == str(y) and 0 <= (dt.date.fromisoformat(x) - when).days <= most_days for x in own_days if re.fullmatch(r"\d{4}-\d\d-\d\d", x)):
+        return False
+    mon = tb.MONTHS[int(mo) - 1][:3]
+    rx = rf"\b{int(d)}(?:st|nd|rd|th)? {mon}[a-z]*\b(?!\.?,? \d)|\b{mon}[a-z]*\.? {int(d)}(?:st|nd|rd|th)?\b(?!,? \d)"
+    return bool(re.search(rx, " ".join(t for t in texts if t), re.I))
+
+
 def date_checked(date, texts, page_ages=(), today=None, pages=(), cited=None):
     """A date (YYYY-MM-DD or YYYY-MM) at the precision a cited page writes it: the day when a passage writes that day
     or the page itself carries it, else the month when a passage writes the month and year or the page is of that
@@ -259,6 +273,12 @@ def date_checked(date, texts, page_ages=(), today=None, pages=(), cited=None):
     # the whole day written anywhere on a page the run fetched (a dateline under a long menu) is that page's word for it
     whole = tb._norm(" ".join(t for t in pages if t))
     if d and whole and any(tb._norm(f) in whole for f in tb.date_forms(f"{y}-{mo}-{d}")[:6]):
+        return f"{y}-{mo}-{d}"
+    # chain 875 (both readers of nuclear try 6: fuel loading at Palisades began "on 30 August", as pages of 17 September
+    # and 30 November 2026 write it, and the list gave September, the day of the page that told it): a day and month
+    # written without a year is that day of the year of the page's own dateline, when the dateline falls on that day or
+    # up to 180 days after it
+    if d and day_without_year(y, mo, d, list(texts) + list(pages), [x for x in (dateline(t) for t in pages if t) if x] + [x for x in days if len(x) == 10]):
         return f"{y}-{mo}-{d}"
     if any(tb._norm(f) in pool for f in tb.date_forms(f"{y}-{mo}")) or any(x.startswith(f"{y}-{mo}") for x in days):
         return f"{y}-{mo}"
@@ -486,9 +506,23 @@ def add_event(store, e):
             old["rank"] = min(int(old.get("rank") or 3), int(e.get("rank") or 3))
             if len(e["date"]) > len(old["date"]):
                 old["date"] = e["date"]
+            # chain 875 (fuel loading at Palisades, held as 1 September from the age of the page that told it, came
+            # again as 30 August from pages that write "on 30 August"): a day a passage writes wins over one none writes
+            elif len(e["date"]) == len(old["date"]) == 10 and e["date"] != old["date"] and day_written(e) and not day_written(old):
+                old["date"] = e["date"]
             return False
     store["events"].append(e)
     return True
+
+
+def day_written(e):
+    """Chain 875: does a passage of a stored line write its day and month in words ("30 August", "August 30, 2026")?"""
+    m = re.fullmatch(r"(\d{4})-(\d\d)-(\d\d)", str(e.get("date") or ""))
+    if not m or not 1 <= int(m.group(2)) <= 12:
+        return False
+    mon, d = tb.MONTHS[int(m.group(2)) - 1][:3], int(m.group(3))
+    text = " ".join(p for s in e.get("sources") or [] for p in s.get("passages") or [])
+    return bool(re.search(rf"\b{d}(?:st|nd|rd|th)? {mon}[a-z]*\b|\b{mon}[a-z]*\.? {d}(?:st|nd|rd|th)?\b|\b{m.group(0)}\b", text, re.I))
 
 
 def checked_events(r, rows, today, log, found_by, run_day, page_texts=None, retry=None):
