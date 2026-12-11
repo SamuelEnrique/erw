@@ -310,3 +310,9 @@ The questions: [`edge_questions_10.json`](edge_questions_10.json), committed bef
 - **Refused, rightly:** seven on main (a basin, one reactor unit, a spread of two prices, a county, one utility, salt caverns, the best day).
 
 With this set: 207 questions in eleven files. The form that finds most: name one member of what a card totals.
+
+## Window 1's fourth and fifth results files worked by hand (02:46 UTC 11 December, session 16051)
+
+`twenty_c840d_results.json` and `twenty_c840e_results.json` on window 1's branch (`e80eb88ab`): 30 answered sentences, each figure worked a second time (`runs/c845/head27_hand.py`, `head27_look.py`). **28 right in every figure; two with a wrong last digit** (row BW54): WTI's mean for October 2025 printed USD 60.90 for 60.8945, and Henry Hub's rise in 2025 printed 60.7% for 60.63%, both from rounding before the last step. A third pair is right by the card's rule and silent on what the rule leaves out (row BW55): in SPP's queue as Berkeley Lab's file holds it, 80 hybrids are counted whole as solar and 86 projects with a battery are not counted as batteries.
+
+With the three files worked before: 82 answered sentences of window 1's own, 78 right, four with a wrong figure (BW43, BW45, and the two of BW54).
