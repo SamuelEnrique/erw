@@ -1,6 +1,6 @@
 # For Samuel, tonight: window 2's day of 10 December (chain 845), kept current
 
-Lab-desktop window 2, sessions 16000 onward. Last written 00:49 UTC, 11 December 2026. Parts A to C are done; part D as far as the spending cap allowed, and since then with no model call.
+Lab-desktop window 2, sessions 16000 onward. Last written 01:41 UTC, 11 December 2026. Parts A to C are done; part D as far as the spending cap allowed, and since then with no model call.
 
 ## Friday's path (part A): walked in a browser, and it runs
 
@@ -15,9 +15,13 @@ Lab-desktop window 2, sessions 16000 onward. Last written 00:49 UTC, 11 December
 - **The walk's ten faults (BW1 to BW10): window 1 mended eight in its landing.** Seen mended at 23:20 UTC: the Research chart's bottom axis can be read (BW1), the Decisions list gives each difference in words (BW2), a second press keeps one record (BW7), the inputs are in the address (BW10); also BW6, BW8 and BW9. Only BW4 was not read again.
 - **Three small faults on the new rows** (BW24 to BW26, for window 1):
   - **Worth mending before Friday:** the hover "CO2 method" still says "the warehouse holds no marginal rates yet", directly above the marginal row (BW24). The document says not to open it.
-  - The box at the top of Decisions says carbon is at the average rate only, above records that print both (BW25).
-  - The tab prints +5,253 t where the record made from it prints +5,252 t (BW26).
-- **Do not type in the Research box on Friday.** A typed question now reaches a model, and three of this window's sixteen test questions were refused with a false reason (part D below).
+  - The box at the top of Decisions says carbon is at the average rate only, above records that print both (BW25). Window 1 has mended it on its branch; not landed at 01:40 UTC.
+  - The tab prints +5,253 t where the record made from it prints +5,252 t (BW26). Window 1 leaves it until after 20 December: the tab is frozen.
+- **Window 1 landed again at 01:37 UTC on 11 December** (main `8ee6938b5`). On the path it changes words only, and `friday.md` is brought to them from the landing's code, not from a browser (no local server was running):
+  - Research's first paragraph says "One of the written answers" (no "ten"), and a section "Twenty more: oil and power" stands at its foot (step 5).
+  - Worked record 3's line at the marginal rate now says itself why its figure is too high for curtailed hours (step 4).
+  - No figure of the path is in the landing's diff.
+- **Do not type in the Research box on Friday.** A typed question outside the written answers reaches a model, and a question one word beside a stored card can get that card back (part D below).
 
 ## Thesis Builder (part B): no report cleared the bar
 
@@ -53,15 +57,12 @@ Lab-desktop window 2, sessions 16000 onward. Last written 00:49 UTC, 11 December
   - **No wrong number: nine answers, nine right by hand.** A false premise was corrected in the first words.
   - **Worst fault (BW20):** three refusals say the warehouse does not hold a table it holds, and that Research's own stored cards read (crude by state, gas in storage, nuclear outages). Worth mending before Friday if a typed question is shown.
   - Also: the large number on five of nine cards is not the answer (BW21); a "should I build" question was answered with a lean (BW22); "43 hours" were quarter hours added up (BW23).
-- **Research's new written answers (window 1's next branch, thirteen cards on oil and power), read with 24 questions beside them, no model call:** [`docs/state/c845/research_edge.md`](../state/c845/research_edge.md).
-  - **14 cards, every figure right by hand; 10 refusals, none a card about another thing.**
-  - Three cards step sideways when a question adds a word the card has none for: "including the Strategic Petroleum Reserve", "premium", "to Japan" (BW27 to BW29; all can wait).
-  - **One to stop before it lands (BW30, on main for window 1 at 23:48 UTC):** forty minutes later its working branch had a new card for ERCOT's hub prices that takes four of this window's questions and gives each a month's or year's mean in place of what was asked (an hour of the day, the highest price, the lowest month, a count of hours). The means are right; the answers are not the questions'. The planner had these right or honestly refused.
-  - **A second set of 24 for its cards added since** (same file, second half): 13 cards, every figure right by hand. A real-time price question is given the day-ahead price (BW31); a published reserve margin for summer 2027 is refused as "a forecast" (BW32); three cards give a year for a month, days for hours, a month for an hour of the day (BW33).
-  - **A third set of 16 for the cards it added after midnight** (third section): 11 cards, every figure right by hand. "Which states have the most battery storage" is given the US total (BW34); a region and a week's withdrawal of gas are given the Lower 48's level (BW35); a fifth rank, a named reactor and hours above a price are given the card's own figure (BW36).
-  - **A fourth set of 20, two beside each of the ten stored cards Friday's page shows** (fourth section): on main, 10 are taken and all ten get the card back unchanged, three as the opposite of what was asked (the morning premium gets the evening premium; "where did curtailment fall" gets where it rose; "which state's output fell most" gets where it grew). The line "This card answers" says so; the sentence does not (BW37). One more reason not to type in the box on Friday.
-  - **A fifth set of 20, one word of a card's question turned** (fifth section): 10 cards, every figure right by hand. "How much gasoline was in US stocks" is answered with natural gas in storage (BW38); least gets most and lowest gets highest on six cards (BW39).
-  - **In all, 124 questions put to the written answers with no model: no wrong number on any card.** The fault that recurs is a card taking a question that carries a word it has none for. Window 1 mended the rows on its branch within minutes of each reaching main, seen mended here (BW20, BW23, BW27 to BW36); none of it has landed yet. Open at 00:49 UTC: BW37 to BW39.
+- **Research's written answers (the cards behind the box), read with 124 questions and no model call:** [`docs/state/c845/research_edge.md`](../state/c845/research_edge.md). This window's twenty and five sets more, each committed before it was asked.
+  - **No wrong number on any card.** Every figure was worked a second time from the tables.
+  - **The one fault, and it recurs:** a card takes a question that carries a word it has none for, and gives its own figure without saying so. Rows BW27 to BW39.
+  - **The worst cases:** the opposite of what was asked (the morning premium gets the evening premium; "where did curtailment fall" gets where it rose; least gets most; lowest gets highest), and "how much gasoline was in US stocks" gets natural gas in storage (BW37 to BW39).
+  - **On Friday's page:** of twenty questions each one word beside a stored card, eight get the card back unchanged on main as landed. The line "This card answers" above the card says what it answers; the sentence does not. One more reason not to type in the box.
+  - **Window 1 mended the rows within minutes of each reaching main,** on its branch, each seen mended here with the figures right (BW20, BW23, BW27 to BW36). Landed at 01:37 UTC: the mends to BW36, without BW32. Mended on its branch and seen so here, waiting for its next landing: BW32 and BW37 to BW39, which therefore still stand on main.
 - **No fourth report niche:** none of the three cleared, so long-distance transmission was not run.
 
 ## Dollars
@@ -74,4 +75,4 @@ Lab-desktop window 2, sessions 16000 onward. Last written 00:49 UTC, 11 December
 2. **Hold datacenter's last try until the ERCOT large-load table is current?** The table ends on 19 June 2026 and both readers failed the report on it. Default: yes, held.
 3. **Does storage stay stopped?** It failed three times at 5 and 5. The brief's seventh line bars "a trend or title about batteries or storage", which no report on battery storage can meet; neither reader rested the verdict on it. Default: yes, stopped; the brief is not edited.
 4. **Keep the short search for what the companies a report already names are** (private, listed, a subsidiary and of whom)? It searches for no company; the ruling of 8 October stands. Default: yes, kept.
-5. **May window 1 mend BW24 and BW25 before Friday** (words only: the hover that says the warehouse holds no marginal rates, and the Decisions box that says carbon is at the average rate only)? Default: yes. (The earlier question here, the Research chart's axis, is settled: window 1 mended it and it was seen mended at 23:20 UTC.)
+5. **May window 1 mend BW24 before Friday** (words only: the hover on the battery tab that says the warehouse holds no marginal rates, directly above the marginal row)? Default: yes. Window 1 still lists it as open at 01:40 UTC; the other half of this question, the Decisions box (BW25), it has mended on its branch. Until BW24 lands, `friday.md` says not to open that hover.
