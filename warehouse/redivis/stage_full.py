@@ -6,6 +6,8 @@ replace, the description from the codebook and the provenance header, the proof 
 driven in batches that each end well inside a ten-minute shell, so that a table is never stopped between its delete and
 its upload. The release itself is a person's click on Redivis (docs/reviews/review-2026-12-11-release.md).
 
+    python warehouse/redivis/stage_full.py validate --list FILE --dir DIR
+        the validator on each listed table, its exit code recorded (runs/c885/validate.csv); read only
     python warehouse/redivis/stage_full.py send --list FILE --dir DIR [--budget-s 420]
         send the listed tables not yet sent (state: runs/c885/sent.csv); each must have passed the validator
         (runs/c885/validate.csv, exit 0, the same folder); stops before a table that would not finish in the budget
@@ -134,6 +136,32 @@ def send(list_file, folder, budget):
         n += 1
         print(f"sent {name}: {n_rows:,} rows, {mb:,.1f} MB in {secs} s", flush=True)
     print(f"sent {n} tables in {round(time.time() - start)} s", flush=True)
+
+
+def validate(list_file, folder):
+    """The validator, the gate a table passes before upload, run once a table (its own exit code recorded in
+    runs/c885/validate.csv: table, exit code, time, folder; never piped). Read only; no lock."""
+    import subprocess
+    names = [ln.strip() for ln in open(list_file, encoding="utf-8") if ln.strip()]
+    path = os.path.join(STATE, "validate.csv")
+    done = set()
+    if os.path.exists(path):
+        with open(path, encoding="utf-8", newline="") as f:
+            done = {(r[0], norm(r[3])) for r in csv.reader(f) if len(r) >= 4}
+    bad = 0
+    for name in names:
+        if (name, norm(folder)) in done:
+            continue
+        out = os.path.join(STATE, "validate", name + ".out")
+        os.makedirs(os.path.dirname(out), exist_ok=True)
+        with open(out, "w", encoding="utf-8") as fo:
+            rc = subprocess.call([sys.executable, os.path.join(ROOT, "warehouse", "validate", "erw_validate.py"),
+                                  os.path.join(folder, name + ".csv")], stdout=fo, stderr=subprocess.STDOUT)
+        with open(path, "a", encoding="utf-8", newline="") as f:
+            csv.writer(f).writerow([name, rc, now(), folder])
+        bad += rc != 0
+        print(f"{name}: validator exit {rc}", flush=True)
+    print(f"validated {len(names)} listed tables; {bad} not passed", flush=True)
 
 
 def now():
@@ -278,7 +306,7 @@ def listing():
 
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
-    ap.add_argument("mode", choices=["send", "prove", "remove", "metadata", "describe", "listing"])
+    ap.add_argument("mode", choices=["validate", "send", "prove", "remove", "metadata", "describe", "listing"])
     ap.add_argument("table", nargs="?")
     ap.add_argument("--list")
     ap.add_argument("--dir")
@@ -287,7 +315,9 @@ def main(argv=None):
     ap.add_argument("--package", default=os.path.join(ROOT, "docs", "redivis", "release-full", "tables.csv"))
     a = ap.parse_args(argv)
     os.makedirs(STATE, exist_ok=True)
-    if a.mode == "send":
+    if a.mode == "validate":
+        validate(a.list, a.dir)
+    elif a.mode == "send":
         send(a.list, a.dir, a.budget_s)
     elif a.mode == "prove":
         prove()

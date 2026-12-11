@@ -1,4 +1,4 @@
-**To release: open https://stanford.redivis.com/datasets/b9wm-3hb080mtm signed in as an editor of Data Pages, switch to the draft (`next`), paste [`docs/redivis/release-full/README.md`](../redivis/release-full/README.md) (2,703 characters) into the dataset's description, read the draft's changes against v1.0, press Release. Left for you: the two license rulings below (section D), the authors of `CITATION.cff`, and 59 tables whose license is not settled.**
+**To release: open https://stanford.redivis.com/datasets/b9wm-3hb080mtm signed in as an editor of Data Pages, switch to the draft (`next`), paste [`docs/redivis/release-full/README.md`](../redivis/release-full/README.md) (2,703 characters) into the dataset's description, read the draft's changes against v1.0, press Release, and check that the version it names is v1.1 (section A). Left for you: the two license rulings below (section D), the authors of `CITATION.cff`, and 59 tables whose license is not settled.**
 
 # The first full release of the public record, staged (chain 885, desktop window 4, 11 December 2026)
 
@@ -14,8 +14,8 @@ Nothing was released. Nothing a visitor sees changed: documents only on main, ea
 - **Each table's description on Redivis** says what a row is, its units, its span, its rows (and that they were checked), the days it was read from its source, its source, its license and verdict, how to cite it, and links to its method note and its dictionary. Its columns carry the codebook's labels.
 - **Taken out of the draft today:**
   - `deal_counterparties`: license needed since 5 December.
-  - Seven tables that are not tables of the warehouse: no line in coverage and no license verdict. They were written to disk in October and never registered. Their files stay on this machine.
-- **Redivis will number it v1.1.** Its rule is that adding tables is a minor version, and no table of v1.0 is deleted or changed. If the tag it shows differs, the citation lines need one replace (section E).
+  - Seven tables that are not tables of the warehouse: no line in coverage and no license verdict. They were written to disk in October and never registered: `eurostat_electricity_balance_annual`, `eurostat_gas_exports_monthly`, `eurostat_gasoline_exports_monthly`, `nsc_kyrgyzstan_electricity_annual`, `siat_uzbekistan_electricity_annual`, `statcan_electricity_disposition_annual` (since moved to `warehouse/output/retired/`) and `statsaz_azerbaijan_electricity_annual`. Their files stay on this machine.
+- **Redivis will number it v1.1.** Its rule is that adding tables is a minor version, and no table of v1.0 is deleted or changed (https://docs.redivis.com/reference/datasets/versions, read 11 December). Every table's citation line names v1.1, and a released description cannot be edited. If the release dialog names another version, cancel. Set `VERSION` in `warehouse/redivis/release_full.py`, then run its `write` and `stage_full.py describe` again (about 40 minutes, under the data lock).
 
 ## B. How it was checked against the warehouse
 
@@ -37,7 +37,7 @@ Nothing was released. Nothing a visitor sees changed: documents only on main, ea
   - `held.csv`: the 176 tables not in the release, each with its reason.
 - `CITATION.cff` at the repository's root: the dataset, its DOI and the Redivis address. It has no license field (section D).
 - **A citation line per table:** `tables.csv`, column `citation`, and each table's dictionary. An example:
-  > U.S. Energy Information Administration (EIA). Gasoline and Diesel Fuel Update (retail prices). Via the Energy Research Warehouse (ERW), table `eia_retail_fuel_prices`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+  > U.S. Energy Information Administration (EIA). Gasoline and Diesel Fuel Update (retail prices). Via the Energy Research Warehouse (ERW), table `eia_retail_fuel_prices`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 - The code is on `wip/c885-release`, not landed:
   - `warehouse/redivis/stage_full.py`: the uploads in batches, the proof, the removals, the metadata, the descriptions.
   - `warehouse/redivis/release_full.py`: the scan, the package and the check.
@@ -83,8 +83,8 @@ The release can go before the ruling. Its tables then carry their sources' terms
 
 ## E. After the click
 
-- Write the date into `CITATION.cff` (`date-released: YYYY-MM-DD`). If Redivis's tag is not v1.1, change `version` there too.
-- The citation lines: in `docs/redivis/release-full/`, replace `(released <date of the click>)` with the date. Then `python warehouse/redivis/release_full.py write` rewrites the package with the new version.
+- Add the date to `CITATION.cff` (`date-released: YYYY-MM-DD`). Nothing else needs changing: the citation lines name the version and the DOI, and Redivis shows the release date.
+- `package/README.md` (line 42) says the latest released version holds one starter table; it becomes out of date at the click, and a session changes it then.
 - **The DOI:** the docs say Redivis issues a DOI for each released version and, once there are two versions, one for the dataset as a whole (https://docs.redivis.com/reference/datasets/create-and-edit-datasets/dois-and-provenance, read 11 December). Today the dataset's DOI is 10.57761/4f55-6d55, and v1.0's own DOI field is empty. After the click, read both on the dataset's page. If v1.1 gets its own DOI, the citation lines can name it.
 - **Undo:** Redivis allows an unrelease within 7 days of the release, as long as no new draft has been made.
 - **Keeping it current:** the daily run uploads to the old account's dataset, not to this one. Nothing scheduled writes this draft, and a later version is the same steps again (section F).
@@ -92,13 +92,15 @@ The release can go before the ruling. Its tables then carry their sources' terms
 ## F. What is left, and why
 
 - **59 unsettled tables** stay out until their licenses are settled:
-  - 50 whose publishers' terms ask for written permission (ISO-NE, MISO, NYISO, the news publishers);
+  - 50 whose publishers' terms ask for written permission. Most are NYISO's, ISO-NE's or MISO's (35, 30 and 28 tables). Eight are news publishers' (the deal and project tables), and seven are the Public Utility Commission of Texas's;
   - 9 whose publishers have not been read: the large-load rules and tariffs, and `usace_nid_dams`.
   - 117 internal tables never go.
 - **The later runs:** 47 tables hold rows coverage does not record yet. If you would rather the release hold exactly coverage's rows, the data machine's daily run must commit first; then send those tables again:
 
   ```
+  python warehouse/redivis/stage_full.py validate --list <the tables> --dir warehouse/output
   python warehouse/redivis/stage_full.py send --list <the tables> --dir warehouse/output
+  python warehouse/redivis/stage_full.py prove
   ```
 
 - **The dataset's description and usage text** are not set by any script. They are the dataset's own fields and show at once on the public page, so they are pasted by you at the click.
@@ -106,6 +108,7 @@ The release can go before the ruling. Its tables then carry their sources' terms
 
   ```
   python warehouse/redivis/release_full.py scan --dir <the main checkout>/warehouse/output
+  python warehouse/redivis/stage_full.py validate --list <tables changed> --dir <the main checkout>/warehouse/output
   python warehouse/redivis/stage_full.py send --list <tables changed> --dir <the main checkout>/warehouse/output
   python warehouse/redivis/stage_full.py prove
   python warehouse/redivis/stage_full.py metadata --dir <the main checkout>/warehouse/output
