@@ -26,6 +26,8 @@ ASKS = ("How many MW of solar, wind, nuclear, coal, natural gas, hydro or geothe
 TECH = {
     "solar": ("solar", ["Solar Photovoltaic", "Solar Thermal without Energy Storage", "Solar Thermal with Energy Storage"]),
     "wind": ("wind", ["Onshore Wind Turbine", "Offshore Wind Turbine"]),
+    "offshore wind": ("offshore wind", ["Offshore Wind Turbine"]),      # chain 840 (window 2's row BW50): EIA lists offshore apart
+    "onshore wind": ("onshore wind", ["Onshore Wind Turbine"]),
     "nuclear": ("nuclear", ["Nuclear"]),
     "coal": ("coal", ["Conventional Steam Coal", "Coal Integrated Gasification Combined Cycle"]),
     "gas": ("natural gas", ["Natural Gas Fired Combined Cycle", "Natural Gas Fired Combustion Turbine", "Natural Gas Steam Turbine",
@@ -55,7 +57,10 @@ def read_question(question):
         states.remove("virginia")
     if len(states) > 1:
         raise NoData("the question names more than one state; this answer reads one")
-    return techs[0], (CODES[states[0]] if states else "US")
+    tech = techs[0]
+    if tech == "wind" and (" offshore " in q) != (" onshore " in q):
+        tech = "offshore wind" if " offshore " in q else "onshore wind"
+    return tech, (CODES[states[0]] if states else "US")
 
 
 def compute(in_dir=None, question=None):
@@ -80,7 +85,7 @@ def compute(in_dir=None, question=None):
 def numbers(rows):
     mw = sum(r["nameplate_mw"] for r in rows)
     ns = [r["net_summer_mw"] for r in rows if r["net_summer_mw"] is not None]
-    return {"month": rows[0]["month"], "generators": len(rows), "nameplate_mw": round(mw, 3), "net_summer_mw": round(sum(ns), 3),
+    return {"month": rows[0]["month"], "generators": len(rows), "nameplate_mw": round(mw, 6), "net_summer_mw": round(sum(ns), 6),
             "with_net_summer": len(ns), "largest_mw": max(r["nameplate_mw"] for r in rows)}
 
 

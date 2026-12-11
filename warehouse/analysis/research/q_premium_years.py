@@ -33,6 +33,7 @@ def compute(in_dir=None, question=None):
     since = re.search(r"\bsince (?:the (?:start|beginning|end) of )?((?:19|20)\d\d)\b", (question or "").lower())
     if not since and re.search(r"\b(?:last|past) (?:\d+|two|three|four|five|six|seven|eight|nine|ten) years?\b", (question or "").lower()):
         raise NoData("the question asks for the last years without naming them; this answer reads two years named, or a year since")
+    if not since and (not years or len(years) > 2):      # chain 840 (window 2's row BW59): this line's own test had been lost
         raise NoData("the question names no year, or more than two; this answer reads one year against the year before, or two years")
     if len(years) == 1 and not since:
         years = [str(int(years[0]) - 1), years[0]]
@@ -60,7 +61,7 @@ def numbers(rows):
     a, b = rows[0], rows[1]
     return {"year_a": a["year"], "premium_a": a["premium_usd_mwh"], "year_b": b["year"], "premium_b": b["premium_usd_mwh"],
             "change_usd": round(b["premium_usd_mwh"] - a["premium_usd_mwh"], 4),
-            "change_pct": round((b["premium_usd_mwh"] - a["premium_usd_mwh"]) / a["premium_usd_mwh"] * 100, 2) if a["premium_usd_mwh"] else None}
+            "change_pct": round((b["premium_usd_mwh"] - a["premium_usd_mwh"]) / a["premium_usd_mwh"] * 100, 6) if a["premium_usd_mwh"] else None}
 
 
 def card(rows, meta, n):

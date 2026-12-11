@@ -20,7 +20,7 @@
     "nameplate_mw": 5815.5,
     "energy_mwh": 9884.2,
     "with_energy": 56,
-    "hours": 1.7,
+    "hours": 1.69963,
     "largest_mw": 304.0
    },
    "reproduced": true,
@@ -36,15 +36,15 @@
    "sentence": "In July 2026, ERCOT's battery fleet discharged at most 11,360 MW over an hour (net, on 22 July) and charged at most 10,001 MW (on 22 July); over the month it discharged 705 GWh net in its discharging hours and charged 899 GWh in its charging hours; spread over all 744 hours held, an average of 1,209 MW charging and 947 MW discharging",
    "numbers": {
     "hours": 744,
-    "max_discharge_mw": 11360.271,
+    "max_discharge_mw": 11360.270741,
     "max_discharge_hour_utc": "2026-07-23T01:00:00Z",
-    "max_charge_mw": 10000.936,
+    "max_charge_mw": 10000.935705,
     "max_charge_hour_utc": "2026-07-22T14:00:00Z",
-    "discharged_gwh": 704.795,
-    "charged_gwh": 899.321,
+    "discharged_gwh": 704.795392,
+    "charged_gwh": 899.321102,
     "resources_max": 335,
-    "avg_charge_mw": 1208.765,
-    "avg_discharge_mw": 947.306
+    "avg_charge_mw": 1208.764922,
+    "avg_discharge_mw": 947.305635
    },
    "reproduced": true,
    "id": "b02",
@@ -61,6 +61,8 @@
     "projects": 238,
     "mw": 70096.463,
     "hybrids": 153,
+    "unsplit": 0,
+    "mw_unsplit": 0,
     "mw_single": 23271.513,
     "largest_mw": 3200.0
    },
@@ -69,7 +71,7 @@
    "subject": "storage",
    "expect": "answer",
    "question": "How many MW of battery projects are active in CAISO's interconnection queue?",
-   "seconds": 0.7
+   "seconds": 0.6
   },
   {
    "outcome": "answered",
@@ -83,10 +85,10 @@
     "week_before_bcf": 3858.0,
     "week_change_bcf": -24.0,
     "vs_year_before_bcf": -79.0,
-    "vs_year_before_pct": -2.02,
+    "vs_year_before_pct": -2.018911,
     "five_year_avg_bcf": 3707.2,
     "vs_five_year_bcf": 126.8,
-    "vs_five_year_pct": 3.42
+    "vs_five_year_pct": 3.420371
    },
    "reproduced": true,
    "id": "b04",
@@ -105,7 +107,7 @@
     "nameplate_mw": 1151.0,
     "energy_mwh": 4613.3,
     "with_energy": 11,
-    "hours": 4.008,
+    "hours": 4.00808,
     "largest_mw": 300.0
    },
    "reproduced": true,
@@ -127,10 +129,10 @@
     "week_before_bcf": 3858.0,
     "week_change_bcf": -24.0,
     "vs_year_before_bcf": -79.0,
-    "vs_year_before_pct": -2.02,
+    "vs_year_before_pct": -2.018911,
     "five_year_avg_bcf": 3707.2,
     "vs_five_year_bcf": 126.8,
-    "vs_five_year_pct": 3.42
+    "vs_five_year_pct": 3.420371
    },
    "reproduced": true,
    "id": "b06",
@@ -161,7 +163,7 @@
     "nameplate_mw": 3021.7,
     "energy_mwh": 9606.8,
     "with_energy": 35,
-    "hours": 3.179,
+    "hours": 3.17927,
     "largest_mw": 350.0
    },
    "reproduced": true,
@@ -177,15 +179,15 @@
    "sentence": "In July 2026, ERCOT's battery fleet discharged at most 11,360 MW over an hour (net, on 22 July) and charged at most 10,001 MW (on 22 July); over the month it discharged 705 GWh net in its discharging hours and charged 899 GWh in its charging hours; spread over all 744 hours held, an average of 1,209 MW charging and 947 MW discharging",
    "numbers": {
     "hours": 744,
-    "max_discharge_mw": 11360.271,
+    "max_discharge_mw": 11360.270741,
     "max_discharge_hour_utc": "2026-07-23T01:00:00Z",
-    "max_charge_mw": 10000.936,
+    "max_charge_mw": 10000.935705,
     "max_charge_hour_utc": "2026-07-22T14:00:00Z",
-    "discharged_gwh": 704.795,
-    "charged_gwh": 899.321,
+    "discharged_gwh": 704.795392,
+    "charged_gwh": 899.321102,
     "resources_max": 335,
-    "avg_charge_mw": 1208.765,
-    "avg_discharge_mw": 947.306
+    "avg_charge_mw": 1208.764922,
+    "avg_discharge_mw": 947.305635
    },
    "reproduced": true,
    "id": "b09",
@@ -210,7 +212,7 @@
    "subject": "storage",
    "expect": "answer",
    "question": "How long does it take a battery project in ERCOT to go from interconnection request to operation?",
-   "seconds": 0.7
+   "seconds": 0.6
   },
   {
    "outcome": "answered",
@@ -239,25 +241,27 @@
    "subject": "storage",
    "expect": "answer",
    "question": "Which states added the most battery storage in 2025?",
-   "seconds": 0.8
+   "seconds": 0.7
   },
   {
    "outcome": "answered",
    "answer": "queue_mw",
-   "sentence": "193 battery projects, 30.8 GW in all, were active in the Southwest Power Pool's interconnection queue by the end of 2025, as Berkeley Lab's data file gives it",
+   "sentence": "279 battery projects, 50.9 GW in all, were active in the Southwest Power Pool's interconnection queue by the end of 2025, as Berkeley Lab's data file gives it",
    "numbers": {
-    "projects": 193,
-    "mw": 30842.12,
-    "hybrids": 0,
+    "projects": 279,
+    "mw": 50876.32,
+    "hybrids": 86,
+    "unsplit": 86,
+    "mw_unsplit": 20034.2,
     "mw_single": 30842.12,
-    "largest_mw": 424.5
+    "largest_mw": 650.0
    },
    "reproduced": true,
    "id": "b12",
    "subject": "storage",
    "expect": "answer",
    "question": "How much battery storage is waiting in the Southwest Power Pool's interconnection queue?",
-   "seconds": 0.8
+   "seconds": 0.9
   },
   {
    "outcome": "answered",
@@ -309,7 +313,7 @@
     "year_before_auction": "2024-08",
     "year_before_usd_t": 30.24,
     "change_usd_t": -1.48,
-    "change_pct": -4.89,
+    "change_pct": -4.89418,
     "high_auction": "2024-02",
     "high_usd_t": 41.76,
     "low_auction": "2012-11",
@@ -335,7 +339,7 @@
     "year_before_auction": "2024-11",
     "year_before_usd_t": 31.91,
     "change_usd_t": -3.59,
-    "change_pct": -11.25,
+    "change_pct": -11.250392,
     "high_auction": "2024-02",
     "high_usd_t": 41.76,
     "low_auction": "2012-11",

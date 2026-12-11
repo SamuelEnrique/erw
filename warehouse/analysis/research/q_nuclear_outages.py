@@ -54,10 +54,10 @@ def numbers(rows):
         worst = max(part, key=lambda r: r["outage_mw"])
         out[f"{tag}_year"] = y
         out[f"{tag}_days"] = len(part)
-        out[f"{tag}_avg_outage_mw"] = round(sum(r["outage_mw"] for r in part) / len(part), 3)
-        out[f"{tag}_avg_share_pct"] = round(sum(r["outage_mw"] for r in part) / sum(r["capacity_mw"] for r in part) * 100, 3)
+        out[f"{tag}_avg_outage_mw"] = round(sum(r["outage_mw"] for r in part) / len(part), 6)
+        out[f"{tag}_avg_share_pct"] = round(sum(r["outage_mw"] for r in part) / sum(r["capacity_mw"] for r in part) * 100, 6)
         out[f"{tag}_worst_day"], out[f"{tag}_worst_mw"] = worst["day"], worst["outage_mw"]
-        out[f"{tag}_worst_share_pct"] = round(worst["outage_mw"] / worst["capacity_mw"] * 100, 3)
+        out[f"{tag}_worst_share_pct"] = round(worst["outage_mw"] / worst["capacity_mw"] * 100, 6)
     out["last_day"] = max(r["day"] for r in rows)
     return out
 
@@ -96,7 +96,7 @@ for tag, y in (("prior", years[0]), ("this", years[-1])):
     w = p.loc[p["outage_mw"].idxmax()]
     print("%%s_days=%%d" %% (tag, len(p)))
     print("%%s_avg_outage_mw=%%.3f" %% (tag, p["outage_mw"].mean()))
-    print("%%s_avg_share_pct=%%.3f" %% (tag, p["outage_mw"].sum() / p["capacity_mw"].sum() * 100))
+    print("%%s_avg_share_pct=%%.6f" %% (tag, p["outage_mw"].sum() / p["capacity_mw"].sum() * 100))
     print("%%s_worst_mw=%%.3f" %% (tag, w["outage_mw"]))
 ''' % CSV_NAME
 

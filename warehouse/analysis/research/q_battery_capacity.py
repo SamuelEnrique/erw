@@ -83,8 +83,8 @@ def numbers(rows):
     years = {}
     for r in rows:
         years[r["operating_year"]] = years.get(r["operating_year"], 0.0) + r["nameplate_mw"]
-    return {"month": rows[0]["month"], "generators": len(rows), "nameplate_mw": round(mw, 3), "energy_mwh": round(sum(e), 3),
-            "with_energy": len(e), "hours": round(sum(e) / mw, 3) if mw and len(e) == len(rows) else None,
+    return {"month": rows[0]["month"], "generators": len(rows), "nameplate_mw": round(mw, 6), "energy_mwh": round(sum(e), 6),
+            "with_energy": len(e), "hours": round(sum(e) / mw, 6) if mw and len(e) == len(rows) else None,
             "largest_mw": max(r["nameplate_mw"] for r in rows)}
 
 

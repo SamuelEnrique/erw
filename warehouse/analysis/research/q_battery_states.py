@@ -72,13 +72,13 @@ def ranked(rows, field="nameplate_mw"):
 
 def numbers(rows):
     rk = ranked(rows)
-    out = {"states": len(rk), "batteries": len(rows), "total_mw": round(sum(r["nameplate_mw"] for r in rows), 3)}
+    out = {"states": len(rk), "batteries": len(rows), "total_mw": round(sum(r["nameplate_mw"] for r in rows), 6)}
     for i, (st, (mw, k)) in enumerate(rk[:3], 1):
-        out[f"state{i}"], out[f"state{i}_mw"] = st, round(mw, 3)
+        out[f"state{i}"], out[f"state{i}_mw"] = st, round(mw, 6)
     re_ = ranked(rows, "energy_mwh")
-    out["total_mwh"] = round(sum(r["energy_mwh"] or 0.0 for r in rows), 3)
+    out["total_mwh"] = round(sum(r["energy_mwh"] or 0.0 for r in rows), 6)
     for i, (st, (mwh, k)) in enumerate(re_[:3], 1):
-        out[f"mwh_state{i}"], out[f"mwh_state{i}_mwh"] = st, round(mwh, 3)
+        out[f"mwh_state{i}"], out[f"mwh_state{i}_mwh"] = st, round(mwh, 6)
     return out
 
 

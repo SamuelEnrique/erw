@@ -66,11 +66,11 @@ def compute(in_dir=None, question=None):
 def numbers(rows):
     out = {"reactors": len(rows), "out_whole": sum(r["state"] == "whole" for r in rows), "out_part": sum(r["state"] == "part" for r in rows),
            "running": sum(r["state"] == "running" for r in rows),      # chain 840 (the sixth twenty's h05)
-           "outage_mw": round(sum(r["outage_mw"] for r in rows), 3), "capacity_mw": round(sum(r["capacity_mw"] for r in rows), 3)}
+           "outage_mw": round(sum(r["outage_mw"] for r in rows), 6), "capacity_mw": round(sum(r["capacity_mw"] for r in rows), 6)}
     nm = [r for r in rows if r.get("named")]
     if nm:
         out.update({"named_reactors": len(nm), "named_out": sum(r["state"] != "running" for r in nm),
-                    "named_outage_mw": round(sum(r["outage_mw"] for r in nm), 3), "named_capacity_mw": round(sum(r["capacity_mw"] for r in nm), 3)})
+                    "named_outage_mw": round(sum(r["outage_mw"] for r in nm), 6), "named_capacity_mw": round(sum(r["capacity_mw"] for r in nm), 6)})
     return out
 
 

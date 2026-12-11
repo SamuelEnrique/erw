@@ -109,11 +109,11 @@ def numbers(rows):
         by[r["group"]] = by.get(r["group"], 0.0) + r["mwh"]
     total = sum(by.values())
     rank = sorted(((k, v) for k, v in by.items() if k != "not_itemized"), key=lambda kv: -kv[1])
-    out = {"months": len({r["month"] for r in rows}), "total_mwh": round(total, 3), "top_group": rank[0][0], "top_mwh": round(rank[0][1], 3),
-           "top_share_pct": round(rank[0][1] / total * 100, 2) if total else None}
+    out = {"months": len({r["month"] for r in rows}), "total_mwh": round(total, 6), "top_group": rank[0][0], "top_mwh": round(rank[0][1], 6),
+           "top_share_pct": round(rank[0][1] / total * 100, 6) if total else None}
     for k, v in by.items():
-        out[f"{k}_mwh"] = round(v, 3)
-        out[f"{k}_share_pct"] = round(v / total * 100, 2) if total else None
+        out[f"{k}_mwh"] = round(v, 6)
+        out[f"{k}_share_pct"] = round(v / total * 100, 6) if total else None
     return out
 
 
@@ -160,7 +160,7 @@ total = by.sum()
 print("total_mwh=%%.3f" %% total)
 for g, v in by.items():
     print("%%s_mwh=%%.3f" %% (g, v))
-    print("%%s_share_pct=%%.2f" %% (g, v / total * 100))
+    print("%%s_share_pct=%%.6f" %% (g, v / total * 100))
 ''' % CSV_NAME
 
 
@@ -180,3 +180,9 @@ def stata(nhead):
 
 
 SOURCE_PATH = os.path.abspath(__file__)
+
+
+# chain 840 (window 2's row BW53, p10): a plant named is not a state's or the country's generation
+from q_nuclear_outage_day import PLANT_WORDS as _PLANTS  # noqa: E402
+AVOID = tuple(globals().get("AVOID", ())) + tuple(_PLANTS) + ("reactor", " plant ", "station")
+

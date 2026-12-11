@@ -750,6 +750,109 @@ class Bw40to49(unittest.TestCase):
         self.assertIn('src = " and ".join(t for t in got.groups() if t)', src)
 
 
+class Bw50to55(unittest.TestCase):
+    """Chain 840 (D2, window 2's rows BW50 to BW55)."""
+
+    def test_offshore_and_advance(self):
+        import q_capacity_by_technology as c
+        self.assertEqual(c.read_question("How much offshore wind capacity is operating in the United States?")[0], "offshore wind")
+        self.assertEqual(c.read_question("How much wind capacity is operating in Texas?")[0], "wind")
+        self.assertEqual(c.TECH["offshore wind"][1], ["Offshore Wind Turbine"])
+        src = open(os.path.join(ROOT, "warehouse", "analysis", "research", "q_carb_allowance.py"), encoding="utf-8").read()
+        self.assertIn('"carb:advance_auction" if vint == "advance"', src)
+
+    def test_one_rounding_of_margins_and_means(self):
+        src = open(os.path.join(ROOT, "warehouse", "analysis", "research", "q_reserve_margin.py"), encoding="utf-8").read()
+        self.assertIn('out["first_net_margin_pct"] = round(nl[0]["reserve_margin_pct"], 4)', src)
+        self.assertIn('print("first_margin_pct=%%.4f"', src)
+        import q_spot_price as sp
+        rows = [{"role": "period", "day": f"2025-10-{k:02d}", "usd": v} for k, v in ((1, 60.8945), (2, 60.8945))]
+        rows += [{"role": "period_before", "day": "2024-10-01", "usd": 2.190478}]
+        n = sp.numbers(rows)
+        from research_common import fmt
+        self.assertEqual(fmt(n["mean_usd"], 2), "60.89")
+
+    def test_turned_parts_leave_the_card(self):
+        import engine
+        for q in ("How much crude oil was in storage at Cushing in the latest week?",
+                  "How much crude oil was imported into the Gulf Coast in 2025?",
+                  "How many MW in ERCOT's queue have a signed interconnection agreement?",
+                  "What was the longest time a solar project took to interconnect in ERCOT?",
+                  "How much electricity did the Comanche Peak nuclear plant generate in 2025?",
+                  "At what hour of the day did ERCOT's demand peak in 2025?"):
+            self.assertIsNone(engine.pick(q)[0], q)
+        self.assertNotEqual((engine.pick("How much was spent on datacenter construction in Texas?")[0] or engine).__name__, "q_large_loads_texas")
+        self.assertEqual(engine.pick("How much electricity did Texas generate from natural gas in 2025?")[0].NAME, "generation_mix")
+
+    def test_unsplit_hybrids_and_possessive(self):
+        import q_queue_mw as qm
+        self.assertEqual(qm.poss("ERCOT"), "ERCOT's")
+        self.assertEqual(qm.poss("the West outside the ISOs"), "the West outside the ISOs'")
+        src = open(qm.__file__, encoding="utf-8").read()
+        self.assertIn('unsplit = int(len(types) > 1 and len(parts) < len(types))', src)
+
+
+class Bw56(unittest.TestCase):
+    """Chain 840 (window 2's row BW56): the retail price is rounded once (8.565338 cents is 8.57)."""
+
+    def test_cents_once(self):
+        import q_retail_power as r
+        from research_common import fmt
+        rows = [{"month": "2025-01", "what": "price_usd_mwh", "value": 85.65338}, {"month": "2025-01", "what": "sales_mwh", "value": 100.0},
+                {"month": "2025-01", "what": "customers", "value": 10.0}]
+        self.assertEqual(fmt(r.numbers(rows)["price_cents_kwh"], 2), "8.57")
+        self.assertEqual(r.cust_words("all sectors"), "customers of all sectors")
+        self.assertEqual(r.cust_words("residential"), "residential customers")
+
+
+class Bw57and58(unittest.TestCase):
+    """Chain 840 (window 2's rows BW57 and BW58): figures kept to six places in numbers; a condition the card does not
+    apply sends the question on, naming it."""
+
+    CONDITIONED = ["How many MW of wind capacity were operating in the United States excluding Texas?",
+                   "What did the real-time price at ERCOT's Houston hub average on weekdays in 2025?",
+                   "What was the day-ahead price at ERCOT's North hub in on-peak hours in 2025?",
+                   "How much crude oil did the US import from countries other than Canada in 2025?",
+                   "What did residential customers in Texas pay for electricity in 2025, adjusted for inflation?",
+                   "How much electricity did the average residential customer in Texas use in 2025?",
+                   "How many MW of solar projects larger than 500 MW are active in ERCOT's queue?",
+                   "What share of CAISO's generation came from solar in the midday hours of 2025?",
+                   "How much solar did CAISO curtail in 2025 because of local congestion?",
+                   "How much nuclear capacity was out for refuelling on 20 April 2026?",
+                   "How fast did datacenter construction spending grow after inflation?",
+                   "How much LNG did the United States export in 2025 excluding Sabine Pass?"]
+
+    def test_conditions(self):
+        import engine
+        for q in self.CONDITIONED:
+            self.assertIsNone(engine.pick(q)[0], q)
+        self.assertEqual(engine.pick("What were US commercial crude oil stocks, excluding the Strategic Petroleum Reserve, in the latest week reported?")[0].NAME,
+                         "crude_stocks_week")
+
+    def test_six_places(self):
+        import q_lng_exports as l
+        rows = [{"role": "total", "month": "2016-04", "mmcf": 10036.0}, {"role": "total", "month": "2015-04", "mmcf": 24.0},
+                {"role": "terminal", "month": "2016-04", "where": "Sabine Pass, LA", "mmcf": 10000.0}]
+        from research_common import fmt
+        self.assertEqual(fmt(l.numbers(rows)["total_bcf_d"], 2), "0.33")
+
+
+class Bw59(unittest.TestCase):
+    """Chain 840 (window 2's row BW59): no year, or three, is refused with the card's reason; a fault is not shown by name."""
+
+    def test_no_year_refused(self):
+        import q_premium_years as p
+        from research_common import NoData
+        for q in ("What is the Texas evening premium?", "How did the Texas evening premium move from 2019 to 2022 to 2025?"):
+            with self.assertRaises(NoData) as e:
+                p.compute(None, q)
+            self.assertIn("names no year, or more than two", str(e.exception))
+
+    def test_engine_refuses_a_fault(self):
+        src = open(os.path.join(ROOT, "warehouse", "analysis", "research", "engine.py"), encoding="utf-8").read()
+        self.assertEqual(src.count("this written answer could not read the question as it is asked"), 2)
+
+
 class Lng(unittest.TestCase):
     def test_eias_total_not_the_terminals_sum(self):
         import engine

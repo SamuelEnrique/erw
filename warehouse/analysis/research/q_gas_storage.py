@@ -134,15 +134,15 @@ def numbers(rows):
     wb = next((r for r in rows if r["role"] == "week_before"), None)
     if wb is not None:
         out["week_before_bcf"] = wb["working_gas_bcf"]
-        out["week_change_bcf"] = round(latest["working_gas_bcf"] - wb["working_gas_bcf"], 3)
+        out["week_change_bcf"] = round(latest["working_gas_bcf"] - wb["working_gas_bcf"], 6)
     a = out["year_before_bcf"]
-    out["vs_year_before_bcf"] = round(out["latest_bcf"] - a, 3) if a is not None else None
-    out["vs_year_before_pct"] = round((out["latest_bcf"] - a) / a * 100, 2) if a else None
+    out["vs_year_before_bcf"] = round(out["latest_bcf"] - a, 6) if a is not None else None
+    out["vs_year_before_pct"] = round((out["latest_bcf"] - a) / a * 100, 6) if a else None
     vals = [r["working_gas_bcf"] for r in before]
-    out["five_year_avg_bcf"] = round(sum(vals) / 5, 3) if all(v is not None for v in vals) else None
+    out["five_year_avg_bcf"] = round(sum(vals) / 5, 6) if all(v is not None for v in vals) else None
     f = out["five_year_avg_bcf"]
-    out["vs_five_year_bcf"] = round(out["latest_bcf"] - f, 3) if f is not None else None
-    out["vs_five_year_pct"] = round((out["latest_bcf"] - f) / f * 100, 2) if f else None
+    out["vs_five_year_bcf"] = round(out["latest_bcf"] - f, 6) if f is not None else None
+    out["vs_five_year_pct"] = round((out["latest_bcf"] - f) / f * 100, 6) if f else None
     return out
 
 
@@ -189,9 +189,9 @@ year = before["working_gas_bcf"].iloc[0]
 avg = before["working_gas_bcf"].mean()
 print("latest_bcf=%%.3f" %% latest)
 print("year_before_bcf=%%.3f" %% year)
-print("vs_year_before_pct=%%.2f" %% ((latest - year) / year * 100))
+print("vs_year_before_pct=%%.6f" %% ((latest - year) / year * 100))
 print("five_year_avg_bcf=%%.3f" %% avg)
-print("vs_five_year_pct=%%.2f" %% ((latest - avg) / avg * 100))
+print("vs_five_year_pct=%%.6f" %% ((latest - avg) / avg * 100))
 wb = d.loc[d["role"] == "week_before", "working_gas_bcf"].iloc[0]
 print("week_before_bcf=%%.3f" %% wb)
 print("week_change_bcf=%%.3f" %% (latest - wb))
@@ -211,9 +211,9 @@ def stata(nhead):
         'summarize working_gas_bcf if role == "same_week_before"',
         "scalar avg5 = r(mean)",
         'display "latest_bcf=" %12.3f latest',
-        'display "vs_year_before_pct=" %9.2f (latest - year) / year * 100',
+        'display "vs_year_before_pct=" %9.6f (latest - year) / year * 100',
         'display "five_year_avg_bcf=" %12.3f avg5',
-        'display "vs_five_year_pct=" %9.2f (latest - avg5) / avg5 * 100',
+        'display "vs_five_year_pct=" %9.6f (latest - avg5) / avg5 * 100',
     ])
 
 

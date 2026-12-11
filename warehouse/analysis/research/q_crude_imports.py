@@ -128,15 +128,15 @@ def numbers(rows):
     total = a[TOTAL][2]
     nm = next(x for x in lat if x[1][1])
     nb = next((v for e, v in b.items() if v[1]), None)
-    out = {"month": ms[0] if len(ms) == 1 else ms[0][:4], "months": len(ms), "total_kbbl_d": round(total, 3),
-           "year_before_month": bs[0] if len(bs) == 1 else bs[0][:4], "total_year_before_kbbl_d": round(b[TOTAL][2], 3) if TOTAL in b else None,
-           "countries": len(lat), "named_country": nm[1][0], "named_rank": lat.index(nm) + 1, "named_kbbl_d": round(nm[1][2], 3),
-           "named_year_before_kbbl_d": round(nb[2], 3) if nb else None,
+    out = {"month": ms[0] if len(ms) == 1 else ms[0][:4], "months": len(ms), "total_kbbl_d": round(total, 6),
+           "year_before_month": bs[0] if len(bs) == 1 else bs[0][:4], "total_year_before_kbbl_d": round(b[TOTAL][2], 6) if TOTAL in b else None,
+           "countries": len(lat), "named_country": nm[1][0], "named_rank": lat.index(nm) + 1, "named_kbbl_d": round(nm[1][2], 6),
+           "named_year_before_kbbl_d": round(nb[2], 6) if nb else None,
            "countries_not_every_month": len({r["entity"] for r in rows if r["role"] == "latest"} - set(a))}
-    out["named_share_pct"] = round(nm[1][2] / total * 100, 2) if total else None
+    out["named_share_pct"] = round(nm[1][2] / total * 100, 6) if total else None
     for i, (e, v) in enumerate(lat[:3], 1):
-        out[f"top{i}_country"], out[f"top{i}_kbbl_d"] = v[0], round(v[2], 3)
-        out[f"top{i}_share_pct"] = round(v[2] / total * 100, 2)
+        out[f"top{i}_country"], out[f"top{i}_kbbl_d"] = v[0], round(v[2], 6)
+        out[f"top{i}_share_pct"] = round(v[2] / total * 100, 6)
     return out
 
 
@@ -189,10 +189,10 @@ c = g.drop(index="%s").sort_values("avg", ascending=False)
 named = g.loc[g["named"] == 1, "avg"].iloc[0]
 print("total_kbbl_d=%%.3f" %% total)
 print("named_kbbl_d=%%.3f" %% named)
-print("named_share_pct=%%.2f" %% (named / total * 100))
+print("named_share_pct=%%.6f" %% (named / total * 100))
 for i in range(3):
     print("top%%d_kbbl_d=%%.3f" %% (i + 1, c["avg"].iloc[i]))
-    print("top%%d_share_pct=%%.2f" %% (i + 1, c["avg"].iloc[i] / total * 100))
+    print("top%%d_share_pct=%%.6f" %% (i + 1, c["avg"].iloc[i] / total * 100))
 ''' % (CSV_NAME, TOTAL, TOTAL, TOTAL)
 
 
@@ -215,7 +215,7 @@ def stata(nhead):
         "scalar named_c = r(mean)",
         'display "total_kbbl_d=" %12.3f total',
         'display "named_kbbl_d=" %12.3f named_c',
-        'display "named_share_pct=" %9.2f named_c / total * 100',
+        'display "named_share_pct=" %9.6f named_c / total * 100',
         f'drop if entity == "{TOTAL}"',
         "gsort -kbbl_d",
         "forvalues i = 1/3 {",
@@ -229,3 +229,8 @@ SOURCE_PATH = os.path.abspath(__file__)
 
 # chain 840 (window 2's rows BW37 and BW39): one word turned; BW39: the most, not the least
 AVOID = tuple(globals().get("AVOID", ())) + ("least", "fewest", "smallest", "lowest")
+
+
+# chain 840 (window 2's row BW53, p03: imports into a district are not held; the card gives the US by origin)
+AVOID = tuple(globals().get("AVOID", ())) + ("padd", "gulf coast", "east coast", "west coast", "midwest", "rocky mountain", "into the", "by port", "which port", "refiner")
+

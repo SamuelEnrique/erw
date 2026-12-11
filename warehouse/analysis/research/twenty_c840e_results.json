@@ -28,7 +28,7 @@
    "subject": "power",
    "expect": "answer",
    "question": "What was ERCOT's lowest hourly demand in 2025, in MW?",
-   "seconds": 8.6
+   "seconds": 8.1
   },
   {
    "outcome": "for the planner",
@@ -50,6 +50,8 @@
     "projects": 121,
     "mw": 44442.39,
     "hybrids": 0,
+    "unsplit": 0,
+    "mw_unsplit": 0,
     "mw_single": 44442.39,
     "largest_mw": 1542.0
    },
@@ -58,7 +60,7 @@
    "subject": "transmission",
    "expect": "answer",
    "question": "How many wind projects are active in ERCOT's interconnection queue?",
-   "seconds": 0.7
+   "seconds": 0.6
   },
   {
    "outcome": "for the planner",
@@ -93,7 +95,7 @@
     "months": 1,
     "mwh_year_before": 797801.562,
     "solar_mwh": 686707.684,
-    "change_pct": -13.93,
+    "change_pct": -13.925001,
     "top_month": "2025-04",
     "top_month_mwh": 686707.684
    },
@@ -122,15 +124,15 @@
    "subject": "prices",
    "expect": "answer",
    "question": "What was the average retail price of electricity for residential customers in Arizona in the latest month held?",
-   "seconds": 1.3
+   "seconds": 1.2
   },
   {
    "outcome": "answered",
    "answer": "spot_price_day",
-   "sentence": "Henry Hub natural gas averaged USD 3.52 per MMBtu over the 247 trading days of 2025, up 60.7% from USD 2.19 in 2024; it rose from USD 3.65 on 2025-01-02 to USD 4.00 on 2025-12-31, its highest USD 9.86 on 2025-01-17 and its lowest USD 2.65 on 2025-06-13",
+   "sentence": "Henry Hub natural gas averaged USD 3.52 per MMBtu over the 247 trading days of 2025, up 60.6% from USD 2.19 in 2024; it rose from USD 3.65 on 2025-01-02 to USD 4.00 on 2025-12-31, its highest USD 9.86 on 2025-01-17 and its lowest USD 2.65 on 2025-06-13",
    "numbers": {
     "days": 247,
-    "mean_usd": 3.519,
+    "mean_usd": 3.5186234817813764,
     "first_day": "2025-01-02",
     "first_usd": 3.65,
     "last_day": "2025-12-31",
@@ -141,15 +143,15 @@
     "low_usd": 2.65,
     "low_day": "2025-06-13",
     "days_before": 251,
-    "mean_before_usd": 2.19,
-    "mean_change_pct": 60.68
+    "mean_before_usd": 2.190478087649402,
+    "mean_change_pct": 60.632672
    },
    "reproduced": true,
    "id": "g08",
    "subject": "gas",
    "expect": "answer",
    "question": "What was the lowest Henry Hub spot price in 2025?",
-   "seconds": 0.7
+   "seconds": 0.6
   },
   {
    "outcome": "for the planner",
@@ -182,9 +184,9 @@
    "numbers": {
     "dam_hours": 8760,
     "rtm_intervals": 35040,
-    "dam_mean_usd": 32.942,
-    "rtm_mean_usd": 32.016,
-    "gap_usd": 0.926,
+    "dam_mean_usd": 32.94201712328767,
+    "rtm_mean_usd": 32.015822488584476,
+    "gap_usd": 0.9261946347031937,
     "rtm_max_usd": 3740.11,
     "rtm_max_interval_utc": "2025-04-07T11:45:00Z",
     "rtm_negative_intervals": 949,
@@ -202,7 +204,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "How many hours of 2025 had a real-time price above USD 100 per MWh at ERCOT's North hub?",
-   "seconds": 6.6
+   "seconds": 6.3
   },
   {
    "outcome": "answered",
@@ -211,32 +213,32 @@
    "numbers": {
     "month": "2025",
     "months": 12,
-    "total_kbbl_d": 6168.236,
+    "total_kbbl_d": 6168.235616,
     "year_before_month": "2024",
-    "total_year_before_kbbl_d": 6587.634,
+    "total_year_before_kbbl_d": 6587.63388,
     "countries": 13,
     "named_country": "Mexico",
     "named_rank": 2,
-    "named_kbbl_d": 383.416,
-    "named_year_before_kbbl_d": 463.91,
+    "named_kbbl_d": 383.416438,
+    "named_year_before_kbbl_d": 463.909836,
     "countries_not_every_month": 16,
-    "named_share_pct": 6.22,
+    "named_share_pct": 6.215982,
     "top1_country": "Canada",
-    "top1_kbbl_d": 3910.225,
-    "top1_share_pct": 63.39,
+    "top1_kbbl_d": 3910.224658,
+    "top1_share_pct": 63.39292,
     "top2_country": "Mexico",
-    "top2_kbbl_d": 383.416,
-    "top2_share_pct": 6.22,
+    "top2_kbbl_d": 383.416438,
+    "top2_share_pct": 6.215982,
     "top3_country": "Saudi Arabia",
-    "top3_kbbl_d": 269.438,
-    "top3_share_pct": 4.37
+    "top3_kbbl_d": 269.438356,
+    "top3_share_pct": 4.368159
    },
    "reproduced": true,
    "id": "h02",
    "subject": "oil",
    "expect": "answer",
    "question": "How much crude oil did the United States import from Mexico in 2025?",
-   "seconds": 0.8
+   "seconds": 0.7
   },
   {
    "outcome": "answered",
@@ -244,7 +246,7 @@
    "sentence": "Brent crude averaged USD 123.93 per barrel over the 22 trading days of October 2026, up 92.0% from USD 64.54 in October 2025; it rose from USD 114.82 on 2026-10-01 to USD 120.15 on 2026-10-30, its highest USD 135.51 on 2026-10-02 and its lowest USD 114.82 on 2026-10-01",
    "numbers": {
     "days": 22,
-    "mean_usd": 123.927,
+    "mean_usd": 123.92727272727274,
     "first_day": "2026-10-01",
     "first_usd": 114.82,
     "last_day": "2026-10-30",
@@ -255,15 +257,15 @@
     "low_usd": 114.82,
     "low_day": "2026-10-01",
     "days_before": 23,
-    "mean_before_usd": 64.543,
-    "mean_change_pct": 92.01
+    "mean_before_usd": 64.54347826086956,
+    "mean_change_pct": 92.005879
    },
    "reproduced": true,
    "id": "h03",
    "subject": "oil",
    "expect": "answer",
    "question": "What was the average Brent crude spot price in October 2026?",
-   "seconds": 0.7
+   "seconds": 0.6
   },
   {
    "outcome": "answered",
@@ -277,17 +279,17 @@
     "week_before_bcf": 302.0,
     "week_change_bcf": -3.0,
     "vs_year_before_bcf": -16.0,
-    "vs_year_before_pct": -5.08,
+    "vs_year_before_pct": -5.079365,
     "five_year_avg_bcf": 279.4,
     "vs_five_year_bcf": 19.6,
-    "vs_five_year_pct": 7.02
+    "vs_five_year_pct": 7.015032
    },
    "reproduced": true,
    "id": "h04",
    "subject": "gas",
    "expect": "answer",
    "question": "How much working gas was in storage in the Pacific region in the latest week?",
-   "seconds": 0.7
+   "seconds": 0.6
   },
   {
    "outcome": "answered",
@@ -306,7 +308,7 @@
    "subject": "nuclear",
    "expect": "answer",
    "question": "How many US nuclear reactors were running with no outage on 1 November 2026?",
-   "seconds": 4.4
+   "seconds": 4.2
   },
   {
    "outcome": "for the planner",
@@ -327,28 +329,28 @@
    "numbers": {
     "month": "2026-09",
     "total_mmcf": 532547.0,
-    "total_bcf_d": 17.752,
+    "total_bcf_d": 17.751567,
     "year_before_month": "2025-09",
     "year_before_mmcf": 451755.0,
-    "year_before_bcf_d": 15.059,
-    "change_pct": 17.88,
+    "year_before_bcf_d": 15.0585,
+    "change_pct": 17.88403,
     "terminals": 13,
     "top1_where": "Sabine Pass, LA",
     "top1_mmcf": 123156.0,
-    "top1_share_pct": 23.13,
+    "top1_share_pct": 23.125846,
     "top2_where": "Plaquemines, Louisiana",
     "top2_mmcf": 109485.0,
-    "top2_share_pct": 20.56,
+    "top2_share_pct": 20.558749,
     "top3_where": "Corpus Christi, TX",
     "top3_mmcf": 98574.0,
-    "top3_share_pct": 18.51
+    "top3_share_pct": 18.509916
    },
    "reproduced": true,
    "id": "h07",
    "subject": "gas",
    "expect": "answer",
    "question": "Which terminal exported the most LNG from the United States in September 2026?",
-   "seconds": 0.7
+   "seconds": 0.6
   },
   {
    "outcome": "answered",
@@ -356,7 +358,7 @@
    "sentence": "In July 2026, wind on ERCOT generated 12,534 MW on average over its hours, 9,325 GWh in all; its highest hour was 23,805 MW, on 26 July",
    "numbers": {
     "hours": 744,
-    "mean_mw": 12533.579,
+    "mean_mw": 12533.579301,
     "total_gwh": 9324.983,
     "max_mw": 23805.0,
     "max_hour_utc": "2026-07-27T05:00:00Z"
@@ -366,7 +368,7 @@
    "subject": "power",
    "expect": "answer",
    "question": "How much electricity did ERCOT's wind farms generate on average in July 2026, in MW?",
-   "seconds": 6.6
+   "seconds": 6.3
   },
   {
    "outcome": "answered",
@@ -378,10 +380,10 @@
     "year_before_week": "2025-11-28",
     "year_before_kbbl": 114286.0,
     "vs_year_before_kbbl": -7477.0,
-    "vs_year_before_pct": -6.54,
+    "vs_year_before_pct": -6.542359,
     "five_year_avg_kbbl": 117969.6,
     "vs_five_year_kbbl": -11160.6,
-    "vs_five_year_pct": -9.46
+    "vs_five_year_pct": -9.460573
    },
    "reproduced": true,
    "id": "h09",

@@ -93,11 +93,11 @@ def numbers(rows):
     out, nb = {}, sorted({r["neighbour"] for r in rows})
     sent = sum(r["mw"] for r in rows if r["mw"] > 0) / 1000
     took = -sum(r["mw"] for r in rows if r["mw"] < 0) / 1000
-    out.update({"neighbours": len(nb), "sent_gwh": round(sent, 3), "received_gwh": round(took, 3), "net_gwh": round(sent - took, 3),
+    out.update({"neighbours": len(nb), "sent_gwh": round(sent, 6), "received_gwh": round(took, 6), "net_gwh": round(sent - took, 6),
                 "hours_min": min(sum(1 for r in rows if r["neighbour"] == x) for x in nb)})
     for x in nb:
-        out[f"{x}_sent_gwh"] = round(sum(r["mw"] for r in rows if r["neighbour"] == x and r["mw"] > 0) / 1000, 3)
-        out[f"{x}_received_gwh"] = round(-sum(r["mw"] for r in rows if r["neighbour"] == x and r["mw"] < 0) / 1000, 3)
+        out[f"{x}_sent_gwh"] = round(sum(r["mw"] for r in rows if r["neighbour"] == x and r["mw"] > 0) / 1000, 6)
+        out[f"{x}_received_gwh"] = round(-sum(r["mw"] for r in rows if r["neighbour"] == x and r["mw"] < 0) / 1000, 6)
     return out
 
 

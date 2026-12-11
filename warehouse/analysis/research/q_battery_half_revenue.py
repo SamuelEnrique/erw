@@ -80,9 +80,9 @@ def numbers(rows):
         by_hour[r["local_hour_start"]] = by_hour.get(r["local_hour_start"], 0) + 1
     top_hour = max(by_hour, key=by_hour.get)
     return {"year": int(rows[0]["day"][:4]), "discharge_hours": len(rows), "revenue_total_usd": round(total, 2), "half_hours": n_half,
-            "half_share_of_discharge_hours_pct": round(n_half / len(rows) * 100, 2), "half_days": days,
+            "half_share_of_discharge_hours_pct": round(n_half / len(rows) * 100, 6), "half_days": days,
             "half_threshold_price": round(min(r["price_usd_mwh"] for r in half), 2), "top_price": round(max(r["price_usd_mwh"] for r in rows), 2),
-            "half_top_month": top_month, "half_top_month_share_pct": round(by_month[top_month] / sum(by_month.values()) * 100, 2),
+            "half_top_month": top_month, "half_top_month_share_pct": round(by_month[top_month] / sum(by_month.values()) * 100, 6),
             "half_top_hour_start": top_hour, "half_top_hour_count": by_hour[top_hour]}
 
 

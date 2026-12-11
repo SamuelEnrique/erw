@@ -131,8 +131,9 @@ def numbers(rows):
     md = sum(x["usd_mwh"] for x in d) / len(d)
     mr = sum(x["usd_mwh"] for x in r_) / len(r_)
     hi = max(r_, key=lambda x: x["usd_mwh"])
-    return {"dam_hours": len(d), "rtm_intervals": len(r_), "dam_mean_usd": round(md, 3), "rtm_mean_usd": round(mr, 3),
-            "gap_usd": round(round(md, 3) - round(mr, 3), 3), "rtm_max_usd": hi["usd_mwh"], "rtm_max_interval_utc": hi["interval_start_utc"],
+    # chain 840 (window 2's row BW54, the same fault here): the means and their gap unrounded, each printed once
+    return {"dam_hours": len(d), "rtm_intervals": len(r_), "dam_mean_usd": md, "rtm_mean_usd": mr,
+            "gap_usd": md - mr, "rtm_max_usd": hi["usd_mwh"], "rtm_max_interval_utc": hi["interval_start_utc"],
             "rtm_negative_intervals": sum(1 for x in r_ if x["usd_mwh"] < 0),
             # chain 840 (D2, window 2's row BW23): hours below zero said three ways, never as intervals added as fractions of an hour
             "rtm_hours_any_negative": len({x["interval_start_utc"][:13] for x in r_ if x["usd_mwh"] < 0}),
@@ -216,7 +217,7 @@ print("dam_hours=%%d" %% len(da))
 print("rtm_intervals=%%d" %% len(rt))
 print("dam_mean_usd=%%.3f" %% da.mean())
 print("rtm_mean_usd=%%.3f" %% rt.mean())
-print("gap_usd=%%.3f" %% (round(da.mean(), 3) - round(rt.mean(), 3)))
+print("gap_usd=%%.3f" %% (da.mean() - rt.mean()))
 print("rtm_max_usd=%%.3f" %% rt.max())
 print("rtm_negative_intervals=%%d" %% (rt < 0).sum())
 r = d[d["market"] == "real-time"].assign(h=lambda x: x["interval_start_utc"].str[:13])
