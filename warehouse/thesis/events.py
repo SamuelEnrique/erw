@@ -462,15 +462,30 @@ def _key(e):
     return (e["date"][:7], re.sub(r"[^a-z0-9]+", " ", e["what"].lower()).strip())
 
 
+def _day_span(date):
+    """The first and last day a date (YYYY-MM-DD or YYYY-MM) stands for, or None."""
+    try:
+        if re.fullmatch(r"\d{4}-\d\d-\d\d", date or ""):
+            d = dt.date.fromisoformat(date)
+            return d, d
+        m = re.fullmatch(r"(\d{4})-(\d\d)", date or "")
+        if m:
+            first = dt.date(int(m.group(1)), int(m.group(2)), 1)
+            return first, (first + dt.timedelta(days=32)).replace(day=1) - dt.timedelta(days=1)
+    except ValueError:
+        pass
+    return None
+
+
 def same_event(a, b):
     """Two stored lines of one event: the same month and a page in common; or parties in common and either the same
     day, or the same month, kind and a figure in common (one commitment of USD 5 billion told by the agency and by the
     company); or the same month and the same sentence."""
     if a["date"][:7] != b["date"][:7]:
-        try:      # 30 November and 1 December are a day apart
-            if abs((dt.date.fromisoformat(a["date"]) - dt.date.fromisoformat(b["date"])).days) > 3:
-                return False
-        except ValueError:
+        # 30 November and 1 December are a day apart; chain 875: so are 30 November and a line of December alone
+        # (Palisades in cold shutdown, 30 November, and the loading completed and the head back on, "December 2026")
+        ra, rb = _day_span(a["date"]), _day_span(b["date"])
+        if not ra or not rb or max(ra[0], rb[0]) - min(ra[1], rb[1]) > dt.timedelta(days=3):
             return False
     pa, pb = set(party_keys(a.get("parties", ""))), set(party_keys(b.get("parties", "")))
     # two sentences that each give figures and share none are two events, whatever page tells both (a commitment of

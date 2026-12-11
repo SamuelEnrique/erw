@@ -174,11 +174,19 @@ class FromPages(unittest.TestCase):
         c = {"date": "2026-10-16", "what": "The Nuclear Regulatory Commission approved Holtec's request to remove a tilted fuel assembly from the Palisades reactor.",
              "kind": EV.KINDS[5], "rank": 2, "parties": "Nuclear Regulatory Commission; Holtec", "sources": src("https://c.example/3", "approved on October 16, 2026"),
              "found_by": "search", "lead": "", "day": "2026-12-10"}
-        store = {"events": [a, c, b]}
-        self.assertEqual(EV.tidy(store), 1)
-        self.assertEqual([e["date"] for e in store["events"]], ["2026-08-30", "2026-10-16"])
+        d = {"date": "2026-11-30", "what": "Holtec International announced the Palisades Nuclear Power Plant entered cold shutdown after fuel loading was completed and the reactor head reassembled.",
+             "kind": EV.KINDS[9], "rank": 1, "parties": "Holtec International; Palisades", "sources": src("https://d.example/4", "November 30, 2026"),
+             "found_by": "search", "lead": "", "day": "2026-12-10"}
+        e = {"date": "2026-12", "what": "Holtec International completed nuclear fuel loading of all 204 fuel assemblies and reassembled the reactor head at the Palisades nuclear plant in Michigan.",
+             "kind": EV.KINDS[9], "rank": 1, "parties": "Holtec International; Palisades nuclear plant", "sources": src("https://e.example/5", "December 2026"),
+             "found_by": "page held", "lead": "", "day": "2026-12-11"}
+        store = {"events": [a, c, b, e, d]}
+        self.assertEqual(EV.tidy(store), 2)
+        self.assertEqual([x["date"] for x in store["events"]], ["2026-08-30", "2026-10-16", "2026-11-30"])
         self.assertEqual(len(store["events"][0]["sources"]), 2)
         self.assertEqual(store["events"][0]["rank"], 1)
+        far = dict(e, date="2026-08")
+        self.assertFalse(EV.same_event(d, far))
 
     def test_a_pages_name_from_its_address(self):
         self.assertEqual(EV.title_of("https://www.nrc.gov/reading-rm/doc-collections/news/2026/26-041.html"), "nrc.gov: 26 041")
