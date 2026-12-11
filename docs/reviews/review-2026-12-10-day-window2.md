@@ -1,6 +1,6 @@
 # For Samuel, tonight: window 2's day of 10 December (chain 845), kept current
 
-Lab-desktop window 2, sessions 16000 onward. Last written 04:15 UTC, 11 December 2026. Parts A to C are done; part D as far as the spending cap allowed, and since then with no model call.
+Lab-desktop window 2, sessions 16000 onward. Last written 04:46 UTC, 11 December 2026. Parts A to C are done; part D as far as the spending cap allowed, and since then with no model call.
 
 ## Friday's path (part A): walked in a browser, and it runs
 
@@ -73,14 +73,17 @@ Lab-desktop window 2, sessions 16000 onward. Last written 04:15 UTC, 11 December
   - **Window 1 mends each row within minutes,** seen mended here with the figures right.
     - Landed at 01:37 and 02:18 UTC: BW20, BW23, BW25, BW27 to BW39. The turned questions (morning for evening, fell for rose) are refused on main now.
     - Landed at 03:49 UTC (main `3d810be3f`, its head `d37c629e8`): BW40 to BW46, BW48 and BW49. Main read at 03:55: it still raises IndexError on "What is the Texas evening premium?", still gives Texas's wind for "excluding Texas", and still prints 0.34 Bcf a day for April 2016.
-    - On its branch, not landed: BW50 to BW59. BW57 to BW59 were read on its head `7d76b3f10` at 03:42 UTC: the seven LNG months and Iowa's battery hours right; a question with a condition the card does not apply is refused (18 of 20, eleven naming the condition; the other two answered right); a premium question with no year is refused with its reason; none of the sweep's 370 questions raises; the page's twenty come out as printed.
-    - Open: BW47 (a day of CAISO prices, waits for the data lock), BW60 and BW61 (BW61: a year before a source begins is answered "no notice"), BW62 to BW65.
-  - **A grid of every value each card takes (3,340 questions, 04:05 UTC; 1,356 read so far, the rest sampled and running): no error.** Two rows, neither on the page:
+    - In flight since 04:33 UTC (its `task/c840-D` at `12aef4085`), not on main when this was written: BW50 to BW59. BW57 to BW59 were read on its head `7d76b3f10` at 03:42 UTC: the seven LNG months and Iowa's battery hours right; a question with a condition the card does not apply is refused (18 of 20, eleven naming the condition; the other two answered right); a premium question with no year is refused with its reason; none of the sweep's 370 questions raises; the page's twenty come out as printed.
+    - Mended on its branch at 04:33 UTC, not landed: BW60 to BW64. Read there at 04:44 UTC with 1,306 of the grid's questions, the sweep's 370 and the 37 questions a refusal offers: all five hold. The 37 offered questions are answered as typed; a year before a source begins is refused; the District of Columbia and Puerto Rico are read, every figure right by hand; no zero count; no percent from a year below zero.
+    - Open: BW47 (a day of CAISO prices, waits for the data lock), BW65, BW66 and BW67.
+  - **A grid of every value each card takes (3,340 questions; 2,194 read on its head by 04:33 UTC, the year and month blocks by sample): no error.** Six rows, none on the page:
     - **A name the card does not know is dropped (BW62).** The District of Columbia or Puerto Rico gets the United States' figure (30 of 30). "Washington DC" gets Washington state's price. Hydro, coal or geothermal projects in a queue get all projects (65 of 65). Crude from Japan gets Canada's.
     - **"Sold to 0 customer accounts" (BW63)** for any year from 2001 to 2007: EIA gives no count before 2008 and the card prints the zero.
     - **A rise with a negative percent (BW64).** From 2015, when the Texas evening premium was USD -0.14, the premium card prints "rose ... USD 13.79 more (-9,850.0%)". The page's own premium card starts in 2019 and is right.
     - **One MW off in four of twenty seasons (BW65).** The reserve margin card rounds its MW twice (winter 2027/2028, spring 2028, fall 2027, fall 2030). The page's card, summer 2026, is right.
-    - **800 of the grid's sentences worked by hand, whole cards at a time, by 04:15 UTC:** capacity and batteries by state 312 of 312 right, retail power 248 of 248, generation by fuel 102 of 102, crude imports 58 of 58, the premium's 55 pairs the table's but for the percent of BW64, the reserve margin 19 of 25 (BW65).
+    - **The first year held is refused (BW66).** LNG exports in 2015, and each month of it, are refused for want of 2014, though the table holds all of 2015 (28.4 billion cubic feet by hand). Other cards answer their first year and say the year before is not held.
+    - **A rank that changes from run to run (BW67).** A country that sent no crude in a year is "ranked 38 of 42" on one run and "42 of 42" on the next: five countries tie at zero and the card orders them by chance. The page asks for Canada, ranked first.
+    - **1,305 of the grid's sentences worked by hand, whole cards at a time, by 04:33 UTC, all right but those of BW64 and BW65:** capacity and batteries by state 312, retail power 248, generation by fuel 102, crude imports 106, spot prices 141, nuclear outages and reactors by day 95, wind and solar 67, grid notices 59, the premium's 55 pairs, LNG 27, crude by state 25, the reserve margin 25 (19 right), ERCOT's hub years 21, peak demand, batteries added, curtailment and ERCOT's battery fleet 22. And 80 refusals for a year or month not held, each right against the table.
   - **Typing in the box on Friday is still not advised:** a question no card takes goes to the model, and main still drops a condition.
   - **Its guards have not cost the cards their own questions:** asked in a person's words ("offline", "households", "today"), 16 of 20 are answered, every figure right. Small rows that can wait: BW40 to BW42.
 - **No fourth report niche:** none of the three cleared, so long-distance transmission was not run.

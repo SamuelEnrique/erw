@@ -442,3 +442,16 @@ The rest of the grid, put to the same head with no model: the whole 1978 to 2027
 - **Row BW61 again:** 53 "no notice" sentences for a year before the table's first row (CAISO before 1998, ERCOT before 2011).
 - **Seen, not rows:** January 2016's LNG prints "0.0 billion cubic feet" for 26 million cubic feet, with three terminals' shares that add to 103.9% (EIA's own rounding); the crude by state card's note calls its figure the year's barrels over its days, and 5 of 100 figures differ from that by one thousand barrels a day, EIA's monthly figures being whole.
 - The same row on main `3d810be3f`.
+
+## Window 1's working head read: BW60 to BW64 mended, BW67 found (session 16066, 04:46 UTC 11 December)
+
+Window 1 pushed its mends of BW60 to BW64 at 04:33 UTC (`wip/c840-D`, code of `9c3a79880`; its task branch then carried BW50 to BW59). Unpacked aside and read with no model, 04:34 to 04:44 UTC: the grid's 1978 to 2027 block (400), its countries, regions, fuels, premium pairs and reserve margins (455), every second question of the state block (451), the sweep's 370, and the 37 questions a refusal offers, typed back (`runs/c845/offered_run.py`).
+
+- **No error:** 1,306 grid questions, 813 answered, 493 refused; the sweep raises nothing.
+- **BW60 holds:** 37 of 37 offered questions are answered as typed, each by its own card.
+- **BW61 holds:** 52 years before a source begins are refused with the reason (CAISO 1978 to 1997, ERCOT 1978 to 2009); the 42 counted years are right by hand.
+- **BW62 holds:** the District of Columbia and Puerto Rico are read: retail 123 sentences right by hand (7 of another form not read), generation by fuel 53 of 53, capacity and batteries 155 of 155 with 57 "none listed" refusals right. A project fuel the card does not read is refused by name (82); Japan is refused (4 of 4).
+- **BW63 holds:** 26 retail sentences for years with no count print none.
+- **BW64 holds:** the ten pairs from 2015 print no percent; the other 45 are word for word as before.
+- **Not mended there:** BW65 (the same six sentences) and BW66.
+- **Row BW67, on main and on both heads:** the crude imports card's rank of a country that sent nothing changes from run to run. Libya in 1995 was "ranked 40 of 42", then 39, 39, 40 in four runs on main; Iran 39, 38, 40, 38. Five series are zero in every month of 1995, the list is sorted by the figure alone, and the order of the tied comes out differently in each process. Found by comparing two heads' answers to the same question, which differed where no code had changed.
