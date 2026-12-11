@@ -1,0 +1,44 @@
+# `noaa_region_station_hourly_2021`
+
+The temperature at one station chosen for EIA's regions' weather in one UTC hour of 2021.
+
+| | |
+|---|---|
+| Shape | series (noaa family; tier source) |
+| Keys | entity, variable, ts_utc |
+| Time | ts_utc is the hour in UTC; the reading is ISD-Lite's for the hour (from ten minutes before the hour up to it, the closest to it). |
+| Span | 2021-01-01T00:00:00Z to 2021-12-31T23:00:00Z (PT1H) |
+| Rows | 1,887,351 in the staged file; 1,887,351 in coverage.csv; 1,887,351 in the Redivis draft |
+| Checked | draft = file; file = coverage |
+| Read from the source | n/a to n/a (each row's retrieved_at); header: Retrieved: 20261118T024559Z (UTC) by warehouse/connectors/noaa_region_weather.py |
+| Revisions | A snapshot written whole by each run of the connector (one table a UTC year); not in the daily run. No vintage column. |
+| Staged from | this machine's warehouse/output |
+| Units | degF |
+| Publishers | NOAA NCEI |
+| Source | NOAA National Centers for Environmental Information, ISD-Lite (Integrated Surface Database, hourly), https://www.ncei.noaa.gov/products/land-based-station/integrated-surface-database |
+| License | public (U.S. Government data, NOAA NCEI). ERW verdict: **public** (may be public; [docs/licenses.md](https://github.com/SamuelEnrique/erw/blob/main/docs/licenses.md)) |
+| Method | https://github.com/SamuelEnrique/erw/blob/main/docs/methods/region_weather.md |
+
+## Cite
+
+NOAA National Centers for Environmental Information. ISD-Lite (Integrated Surface Database, hourly). Via the Energy Research Warehouse (ERW), table `noaa_region_station_hourly_2021`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
+
+## Columns
+
+| Column | Label | Unit | Description |
+|---|---|---|---|
+| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station) | none | Here: noaa:<USAF-WBAN>, the station (the node of noaa_region_stations). Type: text. for example noaa:720306-53879, noaa:720307-63804, noaa:720308-04992; 216 distinct values (read 2026-11-20). |
+| `variable` | What was measured (a price, a load, a count), in snake_case | none | Type: text. values: see the table's variables (read 2026-11-20). |
+| `ts_utc` | The time of the observation, in UTC | none | Type: utc time. earliest 2021-01-01T00:00:00Z, latest 2021-12-31T23:00:00Z; more than 5000 distinct values (read 2026-11-20). |
+| `value` | The number observed, in the row's unit | the row's unit column | Unit: the row's unit column. Type: number. lowest -29.02, highest 116.96; 1291 distinct values (read 2026-11-20). |
+| `unit` | The unit of the row's value | none | Type: text. values: degF (read 2026-11-20). |
+| `freq` | How long the interval of the row is | none | Type: text. values: PT1H (read 2026-11-20). |
+| `source` | The publisher and its report or product, as organization:report_id (ercot:NP4-190-CD) | none | Here: noaa:isd_lite in every row. Type: text. values: noaa:isd_lite (read 2026-11-20). |
+
+## Variables (values of `variable`)
+
+| Variable | Label | Unit | Rows |
+|---|---|---|---|
+| `temperature_f` | The station's temperature in the hour, degrees F; runs of at most three missing hours between two measured hours are interpolated on a straight line | degF | 1,887,351 |
+
+Drawn by `warehouse/redivis/release_full.py` from `warehouse/metadata/variables/noaa_region_station_hourly_2021.yaml`, the codebook (`docs/redivis/codebook/`) and one read of the staged file. Nothing in it is typed by hand.
