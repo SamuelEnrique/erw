@@ -1001,7 +1001,9 @@ def measure_key(series_id):
     return "|".join(parts[:-1] + [var])
 
 
-MIN_DRAWN = 3                   # session 14500: with this many trends drawn, the undrawn ones are left out of the report
+MIN_DRAWN = 2                   # session 14500: with this many trends drawn, the undrawn ones are left out of the report; chain 875 (datacenter
+# try 8, run ac6036: two trends drawn from ERCOT's large loads and a third written with "Chart: none"; the brief's line 2 asks
+# that every trend have a chart from a real series): 3 until then
 # chain 875: a niche about a part of a fleet (its restarts, uprates, renewals, repowering), whose fleet-wide series are
 # a neighbouring subject
 PART_OF_FLEET = r"\b(?:restarts?|uprates?|relicens\w*|licen[cs]e renewals?|life extensions?|repower\w*|retrofits?)\b"
