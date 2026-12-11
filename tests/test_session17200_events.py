@@ -305,6 +305,33 @@ class TheWritersRun(unittest.TestCase):
         self.assertFalse(R.plant_decision("The Licensing Board denied a hearing on the Duane Arnold restart.", order, players))      # no company of the table
         self.assertFalse(R.plant_decision("The Department of Energy launched the UPRISE Initiative for uprates at Holtec and others.", EV.KINDS[1], players))
 
+    def test_a_decision_naming_one_plant_is_not_policy(self):
+        order = EV.KINDS[5]
+        self.assertTrue(R.plant_decision("The Nuclear Regulatory Commission issued the final environmental assessment for the Crane Clean Energy Center.", order, []))
+        self.assertFalse(R.plant_decision("Governor Abbott paused ERCOT approvals to energize large loads.", order, []))
+        src = open(os.path.join(ROOT, "warehouse", "thesis", "run.py"), encoding="utf-8").read()
+        self.assertIn('not re.match(r"\\d|Federal Register,? Vol", named)', src)
+
+    def test_a_page_under_a_capital_row_names_what_the_money_is(self):
+        self.assertFalse(R.money_kind_held("Conditional loan commitment for nuclear uprates",
+                                           "Constellation to Sell 4.4 GW of PJM Gas Power Assets to LS Power for $5B in Regulatory Divestiture"))
+        self.assertTrue(R.money_kind_held("Conditional loan commitment for nuclear uprates", "DOE Offers Constellation Up to $5B Loan for 1.1 GW of Nuclear Uprates"))
+        self.assertTrue(R.money_kind_held("", "anything"))
+
+    def test_a_day_without_its_year_in_the_writers_check(self):
+        r = T.FakeR(None)
+        r.source("https://www.world-nuclear-news.org/articles/holtec-postpones-market-launch", "Holtec postpones", "2026-09-17",
+                 cited="Fuel loading began at Palisades on 30 August, and the NRC has given the company the go-ahead.")
+        self.assertEqual(R.date_as_sourced(r, "2026-08-30", ["S1"]), "2026-08-30")
+        self.assertEqual(R.own_days(r, ["S1"]), ["2026-09-17"])
+        r2 = T.FakeR(None)
+        r2.source("https://www.example.org/x", "x", "2027-09-17", cited="Fuel loading began at Palisades on 30 August.")
+        self.assertNotEqual(R.date_as_sourced(r2, "2026-08-30", ["S1"]), "2026-08-30")
+
+    def test_the_year_lists_what_the_risks_lean_on(self):
+        src = open(os.path.join(ROOT, "warehouse", "thesis", "run.py"), encoding="utf-8").read()
+        self.assertIn("a stage line of\n        # any rank whose page a Risks row or an open question cites is added as well", src)
+
     def test_the_year_lists_twenty_at_most(self):
         self.assertEqual(R.YEAR_MOST, 20)
 

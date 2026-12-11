@@ -2609,6 +2609,18 @@ def page_dates(r, ids):
     return out
 
 
+def own_days(r, ids):
+    """Chain 875: the days the cited pages carry themselves (page_dates), with a page's own day where the run holds it as
+    a day (the dateline the events stage read on the fetched page)."""
+    by_id = {s["id"]: s for s in r.sources.values()}
+    out = set(page_dates(r, ids))
+    for i in ids or []:
+        age = str((by_id.get(i) or {}).get("page_age") or "").strip()
+        if re.fullmatch(r"\d{4}-\d\d-\d\d", age):
+            out.add(age)
+    return sorted(out)
+
+
 def date_elsewhere(r, date, ids, log, where, figure="", text=""):
     """The month of a date its own sources do not write, from another source of the run: a passage that writes the month
     and holds the row's own figure ("In September 2026 the DOE closed a loan of up to $1.9 billion"), or, for an event
@@ -2645,6 +2657,10 @@ def date_as_sourced(r, date, ids):
     y, mo, d = m.groups()
     pool = tb._norm(" ".join(r.texts_of(ids)))
     if mo and d and any(tb._norm(f) in pool for f in tb.date_forms(f"{y}-{mo}-{d}")[:6]):
+        return f"{y}-{mo}-{d}"
+    # chain 875 (fuel loading at Palisades "on 30 August", written so on a page of 17 September 2026, was left out of
+    # try 7's list as dated by its year alone): a day and month with no year, on a page of that year up to 180 days later
+    if mo and d and ev.day_without_year(y, mo, d, r.texts_of(ids), own_days(r, ids)):
         return f"{y}-{mo}-{d}"
     if mo and 1 <= int(mo) <= 12 and any(tb._norm(f) in pool for f in tb.date_forms(f"{y}-{mo}")):
         return f"{y}-{mo}"
@@ -2693,7 +2709,20 @@ def subject_of(text):
     return next((w for w in re.findall(r"\b[A-Z][A-Za-z0-9-]{3,}\b", text or "") if w not in _NOT_SUBJECT), "")
 
 
-def resourced(r, name, t, ids, date, log, where):
+_MONEY_KINDS = ("loan", "grant", "guarantee", "award", "series", "seed", "round", "funding", "financing", "investment", "commitment",
+                "bond", "credit", "offering", "acquisition", "merger")
+
+
+def money_kind_held(kind, text):
+    """Chain 875 (both readers of nuclear try 6: the row of DOE's conditional loan commitment of up to USD 5 billion to
+    Constellation was cited to "Constellation to Sell 4.4 GW of PJM Gas Power Assets to LS Power for $5B", a sale of gas
+    plants seven months earlier): a page put under a Capital row names what the money is (a loan, a round, a grant) when
+    the row says it. True when the row names no such word."""
+    words = [w for w in _MONEY_KINDS if re.search(rf"\b{w}", kind or "", re.I)]
+    return not words or any(re.search(rf"\b{w}", text or "", re.I) for w in words)
+
+
+def resourced(r, name, t, ids, date, log, where, kind=""):
     """Session 14500 (the verdict on run d29458: unknown blogs and a stock-tip page stood under the report's largest
     figures while established pages the same run had found stated them in their titles). The sources of a row about
     `name` whose text `t` holds a figure: when its own sources are pages a reader does not know (or are no longer read),
@@ -2711,6 +2740,8 @@ def resourced(r, name, t, ids, date, log, where):
     cands = []
     for x in r.sources.values():
         if x["id"] in ids or not re.search(rf"\b{re.escape(head)}\b", x.get("title") or "", re.I):
+            continue
+        if not money_kind_held(kind, " ".join(x["cited"] + [x["title"]])):
             continue
         left = len(chat_ask.unverified(t, x["cited"] + [x["title"]]))
         if left < none:
@@ -3107,7 +3138,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
     # session 12410 (T1): no Seed or Series round for a company the report's incumbents or the SEC's list give as listed
     for x in tb.listed_rounds(cap["rounds"], m2["incumbents"]["players"], log):
         ids = resourced(r, x.get("company", ""), f"{x.get('amount') or ''} {x.get('currency') or ''}", keep(x["sources"]), x.get("date") or "", log,
-                        f"capital {x.get('company')}")
+                        f"capital {x.get('company')}", kind=str(x.get("kind") or ""))
         if not ids:
             continue
         x = dict(x, sources=ids)
@@ -3543,8 +3574,21 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
                 continue
             extra_.append({"date": y["date"], "what": y["what"], "sources": list(y["ids"])})
             have_.append((y["date"], set(y["ids"])))
+        # chain 875 (both readers of nuclear try 6: "the year's list leaves out events the report itself relies on": the
+        # NRC's chilled work environment finding at Palisades stood in Risks and in no line of the list): a stage line of
+        # any rank whose page a Risks row or an open question cites is added as well
+        leaned = {i for x in (m2.get("risks") or {}).get("risks") or [] for i in x.get("sources") or []} \
+            | {i for q in m1.get("open_questions") or [] for i in q.get("sources") or []}
+        leaned_ = 0
+        for y in sorted(r.year_events, key=lambda y: (y["rank"], [-ord(c) for c in y["date"]])):
+            if y["rank"] <= 2 or len(have_) >= 22 or held_(y) or not set(y["ids"]) & leaned or len(y["date"]) < 7:
+                continue
+            extra_.append({"date": y["date"], "what": y["what"], "sources": list(y["ids"])})
+            have_.append((y["date"], set(y["ids"])))
+            leaned_ += 1
         if extra_:
-            log(f"    last twelve months: {len(extra_)} lines of the stage's first and second rank were not in the model's list; added before the checks")
+            log(f"    last twelve months: {len(extra_)} lines of the stage's first and second rank were not in the model's list; added before the checks"
+                + (f" ({leaned_} of them of the third rank, whose page the report's Risks or open questions cite)" if leaned_ else ""))
             tim = dict(tim, changed=list(tim.get("changed") or []) + extra_)
     # session 14500: what changed in the last twelve months. An event is kept when its sources are known, its date is
     # inside the twelve months that end today and is written in a cited passage (the month and year, else the year
@@ -3758,7 +3802,8 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             # a letter's first line is not its title ("1 Department of Energy Washington, DC 20585 July 16, 2026")
             # datacenter run 41dc6a: a press page's headline is not the action's name ("AI data centers just got a
             # government-mandated fast lane to the grid" for the Commission's orders): the title of the maker's own page only
-            titled = (len(named.split()) >= 3 and not re.match(r"\d", named) and not re.search(r"\b[A-Z]{2} \d{5}\b|: [\w%.-]+\.(?:pdf|htm|html)$", named)
+            # chain 875 (try 7: "Federal Register, Volume 91 Issue 211 (Tuesday, November 3, 2026)" stood as a rule's name)
+            titled = (len(named.split()) >= 3 and not re.match(r"\d|Federal Register,? Vol", named) and not re.search(r"\b[A-Z]{2} \d{5}\b|: [\w%.-]+\.(?:pdf|htm|html)$", named)
                       and ev.primary_kind(page["url"]) in ("agency or regulator", "grid operator"))
             policy["actions"].append({"date": e["date"], "agency": actor, "title": named if titled else e["text"]["text"], "why": "", "url": page["url"], "read": ""})
             log(f"    policy: the year's event of {e['date']} ({hit['kind']}) is listed under Policy with its page: {e['text']['text'][:90]!r}")
@@ -3998,8 +4043,14 @@ def plant_decision(text, kind, players):
     company of the Companies table, with no rule, programme or law in it, is that company's event, not policy."""
     if kind != ev.KINDS[5] or _POLICY_WORDS.search(text or ""):
         return False
+    # try 7 of chain 875: the NRC's assessments for the Crane and Duane Arnold restarts name the plant, not its owner
+    if _ONE_PLANT.search(text or ""):
+        return True
     return any(re.search(rf"\b{re.escape(k.split()[0])}\b", text or "", re.I)
                for p in players or [] for k in tb.corp_keys(p.get("name", "")) if k and len(k.split()[0]) >= 4)
+
+
+_ONE_PLANT = re.compile(r"\b(?:power plant|nuclear plant|reactor(?: vessel)?|units? \d|energy center|generating station|nuclear station|clean energy center)\b", re.I)
 
 
 def opens_with_company(text, name):
