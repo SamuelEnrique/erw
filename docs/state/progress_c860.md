@@ -32,3 +32,4 @@ Samuel's start line (11 December 2026): unattended until 12:00 PST (20:00 UTC); 
 - 13:44: gate E still in its suite.
 - 13:54 to 13:56 (16423): gate E passed every step on `9ae10f193` (suite, build, check-values with the 7 floors, routes, cross-checks, csp, reviewer payload; the hand checks 0). The time fix committed on top (`general.close`; test 16422's Times, d08's recorded answer as a fixture, guarded on the table's run); the research modules' 153 tests pass, none skipped. Of every refusal held in `runs/`, d08 is the only one it turns. Gate E2 started on the new head; if it fails, `9ae10f193` lands alone at 16:15.
 - 14:17: gate E2 in its suite (started 13:55).
+- 14:37: gate E2 still running.
