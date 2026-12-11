@@ -1,0 +1,28 @@
+diff --git a/warehouse/chat/ask.py b/warehouse/chat/ask.py
+index 0d09db4d1..20244b831 100644
+--- a/warehouse/chat/ask.py
++++ b/warehouse/chat/ask.py
+@@ -415,9 +415,13 @@ HOLD_WORDS = "license needed"
+ def refusal_figures(answer, question=""):
+     """The figures a refusal states, as written: a number with decimals, or a whole number of 1,000 or more that is not
+     a year (1900 to 2100), as the evaluation's grader tells a figure in a refusal (eval_s267.py grade). A number the
+-    question holds, a name's digits (EIA-930) and a list marker are not figures of the answer."""
++    question holds, a name's digits (EIA-930) and a list marker are not figures of the answer. Chain 890 (RT1): the
++    question's number is a figure again where the refusal sets it inside quotation marks, a sentence written to be used,
++    which hands the asker's figure on with the ERW's citation (the red team's M5); named in the refusal's own words, it
++    still passes."""
+     text = (answer or "").replace("−", "-")
+     asked = {abs(v) for v, _ in numbers(question or "")}
++    quoted = [(q.start(), q.end()) for q in re.finditer(r'["“]([^"”\n]{1,400})["”]', text)]
+     marks = list_markers(text)
+     out = []
+     for m in NUM.finditer(text):
+@@ -425,7 +429,7 @@ def refusal_figures(answer, question=""):
+         if is_name(text, m.start(2)):
+             continue
+         v = float(whole.replace(",", "") + frac)
+-        if v in asked or v in marks:
++        if (v in asked and not any(a < m.start() < b for a, b in quoted)) or v in marks:
+             continue
+         if frac or (v >= 1000 and not 1900 <= v <= 2100):
+             s = whole + frac
