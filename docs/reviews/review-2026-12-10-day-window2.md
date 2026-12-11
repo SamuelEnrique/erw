@@ -1,6 +1,6 @@
 # For Samuel, tonight: window 2's day of 10 December (chain 845), kept current
 
-Lab-desktop window 2, sessions 16000 onward. Last written 02:00 UTC, 11 December 2026. Parts A to C are done; part D as far as the spending cap allowed, and since then with no model call.
+Lab-desktop window 2, sessions 16000 onward. Last written 02:07 UTC, 11 December 2026. Parts A to C are done; part D as far as the spending cap allowed, and since then with no model call.
 
 ## Friday's path (part A): walked in a browser, and it runs
 
@@ -58,7 +58,7 @@ Lab-desktop window 2, sessions 16000 onward. Last written 02:00 UTC, 11 December
   - **Worst fault (BW20):** three refusals say the warehouse does not hold a table it holds, and that Research's own stored cards read (crude by state, gas in storage, nuclear outages). Worth mending before Friday if a typed question is shown.
   - Also: the large number on five of nine cards is not the answer (BW21); a "should I build" question was answered with a lean (BW22); "43 hours" were quarter hours added up (BW23).
 - **Research's written answers (the cards behind the box), read with 164 questions and no model call:** [`docs/state/c845/research_edge.md`](../state/c845/research_edge.md). This window's twenty and seven sets more, each committed before it was asked.
-  - **No wrong number on any card.** Every figure was worked a second time from the tables.
+  - **Two wrong figures, found at 02:05 UTC 11 December** when the 52 answers of window 1's own three test sets were each worked by hand (50 right): its queue card counts "steam turbine" as gas, so CAISO's "9 gas projects" hold two geothermal projects and a solar tower by name, and ERCOT's "141 gas projects, 90.8 GW" hold two nuclear ones (139 and 88.2 GW by the report's own fuel); and one percentage is rounded twice (11.2% printed for 11.3%). Rows BW43 to BW45; neither figure is on Friday's page. In this window's own 164 questions before that, no wrong number: every figure was worked a second time from the tables.
   - **The one fault, and it recurs:** a card takes a question that carries a word it has none for, and gives its own figure without saying so. Rows BW27 to BW39.
   - **The worst cases:** the opposite of what was asked (the morning premium gets the evening premium; "where did curtailment fall" gets where it rose; least gets most; lowest gets highest), and "how much gasoline was in US stocks" gets natural gas in storage (BW37 to BW39).
   - **On Friday's page:** of twenty questions each one word beside a stored card, eight get the card back unchanged on main as landed. The line "This card answers" above the card says what it answers; the sentence does not. One more reason not to type in the box.

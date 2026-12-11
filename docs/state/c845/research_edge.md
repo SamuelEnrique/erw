@@ -239,3 +239,18 @@ The questions: [`edge_questions_7.json`](edge_questions_7.json), committed befor
 The fault is on the safe side: a state's name is read as its grid (eleven states are in the engine's list of held places), so EIA's figures for those states are refused with a reason that is true only of the grid's prices.
 
 **In all, 164 questions put to the written answers with no model, in eight files: no wrong number on any card, and no held grid's figure.**
+
+## Window 1's three twenties (sixty questions, `twenty_c840*_results.json`), worked by hand: two wrong figures (main at `be4ae516e`, 02:05 UTC 11 December)
+
+The chain's part D asks for Research to be read against window 1's test questions. These are the sixty of its three twenties, not the sixty the Research page prints at its foot (`sixty_c840.json`). The three results files on main hold 52 answered sentences, 6 refusals and 2 questions left for the planner. Each of the 52 was worked a second time from the tables (`runs/c845/head11_hand.py` to `head17_hand.py`). **Fifty are right in every figure; two are not.** These are the first wrong figures found on a card tonight, and neither came from this window's 164 questions: both are in answers the engine marks "reproduced": true.
+
+| Answer | The card | By hand, from the table |
+|---|---|---|
+| t04, gas projects active in CAISO's queue | 9 gas projects, 0.7 GW | The nine are the active projects whose technology holds "gas", "combined cycle" or "steam turbine". Three are not gas by their own names: Mayacamas Geothermal (53.0 MW), Bottle Rock Power (52.01 MW, on a Geysers line) and Alta Vista SunTower (66.0 MW). At most six, 513.2 MW. The table holds the technology, not the fuel (BW43) |
+| the same card asked of ERCOT (this window's m01) | 141 gas projects, 90.8 GW | 139 gas projects, 88.2 GW by the report's own fuel; the other two are nuclear steam turbines, 2,656.5 MW (BW43) |
+| the same card asked for nuclear (m03) | 1,639 projects, 430.2 GW: the whole queue | two projects, 2,656.5 MW (BW44, the recurring fault: a word the card has none for) |
+| y04, the allowance price from November 2024 to November 2025 | fell 11.2% from USD 31.91 to USD 28.32 | 11.2504 percent, so 11.3%: the card rounds to two places and then to one (BW45) |
+
+Right, with the figure worked: every other answer of the three files; the list is in the section for window 1 in `docs/state/landing_request_window1.md` (02:07 UTC). One figure looked wrong and is not: ERCOT's South hub and North hub both print a real-time mean of USD 32.02 over 2025 (32.018 and 32.016).
+
+**In all, 167 questions of this window's own put to the written answers with no model, in nine files, and window 1's 52 test answers worked by hand: one card with a wrong count (`queue_mw`, gas), one percentage off in its last place, and no held grid's figure.**
