@@ -56,7 +56,7 @@ Each section is committed before the readers it names are started. Nothing in a 
 
 **Valid** when both positive controls pass at least two R4 draws and both negative controls pass at most one. **Registered now, because the queue control has failed two of this chain's last three rounds on one phrase:** if the queue control alone fails and every other control holds (Thanksgiving at least two draws, both negatives at most one), the round is reported as "valid but for the queue", and a candidate that passes at least two R4 draws here, and passed at least two in round M, with no true fault left standing, is offered as a survivor with that caveat written beside it. If any other control fails, nothing is called a survivor.
 
-## Round W: the four survivors with their video lines as the films are built (session 17403, 11 December 2026, 21:25 UTC, registered before any reader of round W)
+## Round W: the four survivors with their video lines as the films are built (session 17403, 11 December 2026, 21:22 UTC (first written as 21:25, corrected), registered before any reader of round W)
 
 **Why.** Three of the four films could not be built as their posts' video line, read in rounds M and V, described (`../review-2026-12-11-posts.md`, part C): gasoline is two panels, the lights are a map, Easter is one year's line. The video lines are rewritten to say what the films show; the post words are round V's, unchanged. The map's line now says the order its tiles fill in.
 
