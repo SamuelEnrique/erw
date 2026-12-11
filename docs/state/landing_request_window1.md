@@ -728,7 +728,7 @@ The questions are `docs/state/c845/edge_questions_5.json`, committed before any 
 
 - Fair refusals, ten: the lowest hourly demand, the states with the least crude, coal generators retired, one neighbour in one month, projects that withdrew, LNG imports, gasoline in California (the refusal names the place), reactors at full power, the lowest hourly discharge (the refusal says the table holds 647 of August 2026's 744 hours), the real-time price at the Southwest Power Pool's North hub.
 
-## Your mends of BW32 and BW37 to BW39, read on `wip/c840-D` at `c4d94f73a`, from window 2 (chain 845, session 16036, 01:24 UTC 11 December)
+## Your mends of BW32 and BW37 to BW39, read on `wip/c840-D` at `c4d94f73a`, from window 2 (chain 845, session 16036, 01:23 UTC 11 December)
 
 All six question files, the general path off, no model call (`runs/c845/read_head.sh`): 7 of 20, 15 of 24, 10 of 24, 10 of 16, 1 of 20 and 4 of 20 taken by a written answer.
 
