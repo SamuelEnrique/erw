@@ -64,3 +64,11 @@ Search results that were a year old (December 2025 holiday gasoline, 2025 data c
 34. **Are household prices rising faster where the data centers are?** A bill payer in Virginia or Ohio. Comparison: the US average. Belief: "data centers raise my bill". Table: household price by state. (A cause cannot be shown; only where.)
 35. **How long does a power plant wait to connect to the grid now?** Anyone who hears "just build more". Comparison: a college degree (the filler of 10 December stopped nobody; asked here as a question to test the words again). Belief: "a plant goes up in a year or two". Table: queue.
 36. **What share of America's power was carbon-free in 2026?** Anyone in the climate argument. Comparison: last year. Belief: "we are barely moving". Table: generation mix.
+
+### The map of the grid, now against a year ago (added at 20:40 UTC, before any of these tables was opened for the hunt)
+
+The map's measure is chosen by the readers, not by the editor: each measure below goes to the same nine readers as a map post, and the one the readers understand best (most readers who say correctly what it means, and the outsider stops) is built. Chain 850 picked the first (`docs/reviews/research-standard-2026-12-10.md`); chain 865 built it as tiles.
+
+37. **The price: what each state's households pay for each unit of electricity, against a year ago.** Every bill payer, looking for their own state. Comparison: the same months a year before. Belief: "it went up everywhere". Table: household price by state (chain 865's map).
+38. **The bill: what the average home in each state pays a month, against a year ago.** Every bill payer. Comparison: the same months a year before, and their own bill. Belief: "my bill is about what everyone pays". Tables: residential sales, revenue and customers by state.
+39. **The power: how much of each state's electricity came from wind and sun, against a year ago.** Anyone in the climate or the AI argument. Comparison: the same months a year before. Belief: "only California runs on sun". Table: generation by state and fuel.
