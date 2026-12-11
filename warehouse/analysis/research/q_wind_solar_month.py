@@ -82,7 +82,7 @@ def compute(in_dir=None, question=None):
 def numbers(rows):
     v = [r["mw"] for r in rows]
     hi = max(rows, key=lambda r: r["mw"])
-    return {"hours": len(v), "mean_mw": round(sum(v) / len(v), 3), "total_gwh": round(sum(v) / 1000, 3), "max_mw": hi["mw"], "max_hour_utc": hi["hour_utc"]}
+    return {"hours": len(v), "mean_mw": round(sum(v) / len(v), 6), "total_gwh": round(sum(v) / 1000, 6), "max_mw": hi["mw"], "max_hour_utc": hi["hour_utc"]}
 
 
 def card(rows, meta, n):

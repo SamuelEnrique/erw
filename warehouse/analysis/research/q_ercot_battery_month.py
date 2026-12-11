@@ -73,12 +73,12 @@ def numbers(rows):
     hi = max(rows, key=lambda r: r["fleet_net_mwh"])
     lo = min(rows, key=lambda r: r["fleet_net_mwh"])
     v = [r["fleet_net_mwh"] for r in rows]
-    return {"hours": len(rows), "max_discharge_mw": round(hi["fleet_net_mwh"], 3), "max_discharge_hour_utc": hi["hour_utc"],
-            "max_charge_mw": round(-lo["fleet_net_mwh"], 3), "max_charge_hour_utc": lo["hour_utc"],
-            "discharged_gwh": round(sum(x for x in v if x > 0) / 1000, 3), "charged_gwh": round(-sum(x for x in v if x < 0) / 1000, 3),
+    return {"hours": len(rows), "max_discharge_mw": round(hi["fleet_net_mwh"], 6), "max_discharge_hour_utc": hi["hour_utc"],
+            "max_charge_mw": round(-lo["fleet_net_mwh"], 6), "max_charge_hour_utc": lo["hour_utc"],
+            "discharged_gwh": round(sum(x for x in v if x > 0) / 1000, 6), "charged_gwh": round(-sum(x for x in v if x < 0) / 1000, 6),
             "resources_max": max(r["resources"] for r in rows),
             # chain 840 (D2, the fourth twenty's b09): the month's charging and discharging spread over every hour held
-            "avg_charge_mw": round(-sum(x for x in v if x < 0) / len(v), 3), "avg_discharge_mw": round(sum(x for x in v if x > 0) / len(v), 3)}
+            "avg_charge_mw": round(-sum(x for x in v if x < 0) / len(v), 6), "avg_discharge_mw": round(sum(x for x in v if x > 0) / len(v), 6)}
 
 
 def card(rows, meta, n):

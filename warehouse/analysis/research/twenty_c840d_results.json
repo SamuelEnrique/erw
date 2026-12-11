@@ -36,8 +36,10 @@
    "numbers": {
     "projects": 269,
     "mw": 54945.819,
-    "hybrids": 0,
-    "mw_single": 54945.819,
+    "hybrids": 80,
+    "unsplit": 80,
+    "mw_unsplit": 17931.9,
+    "mw_single": 37013.919,
     "largest_mw": 650.0
    },
    "reproduced": true,
@@ -54,9 +56,9 @@
    "numbers": {
     "dam_hours": 720,
     "rtm_intervals": 2880,
-    "dam_mean_usd": 40.329,
-    "rtm_mean_usd": 39.756,
-    "gap_usd": 0.573,
+    "dam_mean_usd": 40.329208333333334,
+    "rtm_mean_usd": 39.75616319444445,
+    "gap_usd": 0.5730451388888866,
     "rtm_max_usd": 452.68,
     "rtm_max_interval_utc": "2026-09-03T01:00:00Z",
     "rtm_negative_intervals": 0,
@@ -69,7 +71,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "What was the average day-ahead price at ERCOT's Houston hub in September 2026?",
-   "seconds": 4.7
+   "seconds": 4.9
   },
   {
    "outcome": "answered",
@@ -78,9 +80,9 @@
    "numbers": {
     "dam_hours": 8760,
     "rtm_intervals": 35040,
-    "dam_mean_usd": 33.736,
-    "rtm_mean_usd": 32.879,
-    "gap_usd": 0.857,
+    "dam_mean_usd": 33.73599771689498,
+    "rtm_mean_usd": 32.87850428082192,
+    "gap_usd": 0.8574934360730566,
     "rtm_max_usd": 3699.4,
     "rtm_max_interval_utc": "2025-04-07T11:45:00Z",
     "rtm_negative_intervals": 2650,
@@ -93,7 +95,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "In how many hours of 2025 was the real-time price at ERCOT's West hub below zero?",
-   "seconds": 5.9
+   "seconds": 6.0
   },
   {
    "outcome": "answered",
@@ -113,7 +115,7 @@
    "subject": "power",
    "expect": "answer",
    "question": "What was CAISO's highest hourly demand in 2025, in MW?",
-   "seconds": 8.0
+   "seconds": 8.2
   },
   {
    "outcome": "answered",
@@ -125,7 +127,7 @@
     "mwh_year_before": 15652191.913,
     "solar_mwh": 107902.352,
     "wind_mwh": 13389377.705,
-    "change_pct": -13.77,
+    "change_pct": -13.767477,
     "top_month": "2025-03",
     "top_month_mwh": 2402975.043
    },
@@ -134,7 +136,7 @@
    "subject": "power",
    "expect": "answer",
    "question": "How much wind and solar did SPP curtail in 2025?",
-   "seconds": 0.7
+   "seconds": 0.6
   },
   {
    "outcome": "answered",
@@ -144,8 +146,8 @@
     "months": 12,
     "first_month": "2025-01",
     "last_month": "2025-12",
-    "price_usd_mwh": 63.54,
-    "price_cents_kwh": 6.354,
+    "price_usd_mwh": 63.539966,
+    "price_cents_kwh": 6.353997,
     "sales_mwh": 188107900.99,
     "customers": 398647.1
    },
@@ -154,7 +156,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "What was the average retail price of electricity for industrial customers in Texas in 2025?",
-   "seconds": 1.3
+   "seconds": 1.2
   },
   {
    "outcome": "answered",
@@ -166,7 +168,7 @@
     "nameplate_mw": 6887.8,
     "energy_mwh": 25019.6,
     "with_energy": 62,
-    "hours": 3.632,
+    "hours": 3.632452,
     "largest_mw": 300.0
    },
    "reproduced": true,
@@ -174,7 +176,7 @@
    "subject": "storage",
    "expect": "answer",
    "question": "How many MW of battery storage were operating in Arizona in the latest month of EIA-860M?",
-   "seconds": 0.8
+   "seconds": 0.7
   },
   {
    "outcome": "answered",
@@ -193,15 +195,15 @@
     "low_usd": 2.54,
     "low_day": "2026-11-02",
     "days_before": 17,
-    "mean_before_usd": 3.794,
-    "mean_change_pct": -20.19
+    "mean_before_usd": 3.7941176470588234,
+    "mean_change_pct": -20.192248
    },
    "reproduced": true,
    "id": "e09",
    "subject": "gas",
    "expect": "answer",
    "question": "What was the average Henry Hub spot price in November 2026?",
-   "seconds": 0.7
+   "seconds": 0.6
   },
   {
    "outcome": "refused",
@@ -235,14 +237,14 @@
     "hours": 8760,
     "source_gwh": 49650.408,
     "net_generation_gwh": 186319.372,
-    "share_pct": 26.65
+    "share_pct": 26.648012
    },
    "reproduced": true,
    "id": "f02",
    "subject": "power",
    "expect": "answer",
    "question": "What share of CAISO's electricity generation came from solar in 2025?",
-   "seconds": 13.1
+   "seconds": 12.4
   },
   {
    "outcome": "answered",
@@ -286,10 +288,10 @@
   {
    "outcome": "answered",
    "answer": "spot_price_day",
-   "sentence": "WTI crude at Cushing averaged USD 102.07 per barrel over the 22 trading days of October 2026, up 67.6% from USD 60.90 in October 2025; it rose from USD 99.77 on 2026-10-01 to USD 107.56 on 2026-10-30, its highest USD 110.01 on 2026-10-19 and its lowest USD 94.99 on 2026-10-12",
+   "sentence": "WTI crude at Cushing averaged USD 102.07 per barrel over the 22 trading days of October 2026, up 67.6% from USD 60.89 in October 2025; it rose from USD 99.77 on 2026-10-01 to USD 107.56 on 2026-10-30, its highest USD 110.01 on 2026-10-19 and its lowest USD 94.99 on 2026-10-12",
    "numbers": {
     "days": 22,
-    "mean_usd": 102.066,
+    "mean_usd": 102.06636363636363,
     "first_day": "2026-10-01",
     "first_usd": 99.77,
     "last_day": "2026-10-30",
@@ -300,8 +302,8 @@
     "low_usd": 94.99,
     "low_day": "2026-10-12",
     "days_before": 22,
-    "mean_before_usd": 60.895,
-    "mean_change_pct": 67.61
+    "mean_before_usd": 60.89454545454546,
+    "mean_change_pct": 67.611668
    },
    "reproduced": true,
    "id": "f04",
@@ -322,17 +324,17 @@
     "week_before_bcf": 3858.0,
     "week_change_bcf": -24.0,
     "vs_year_before_bcf": -79.0,
-    "vs_year_before_pct": -2.02,
+    "vs_year_before_pct": -2.018911,
     "five_year_avg_bcf": 3707.2,
     "vs_five_year_bcf": 126.8,
-    "vs_five_year_pct": 3.42
+    "vs_five_year_pct": 3.420371
    },
    "reproduced": true,
    "id": "f05",
    "subject": "gas",
    "expect": "answer",
    "question": "How much working gas was in Lower 48 storage in the latest week, compared with a year before?",
-   "seconds": 0.7
+   "seconds": 0.6
   },
   {
    "outcome": "answered",
@@ -351,7 +353,7 @@
    "subject": "nuclear",
    "expect": "answer",
    "question": "How many US nuclear reactors were out of service on 1 November 2026?",
-   "seconds": 4.4
+   "seconds": 4.2
   },
   {
    "outcome": "answered",
@@ -363,7 +365,7 @@
     "year_before_auction": "2025-08",
     "year_before_usd_t": 28.76,
     "change_usd_t": 3.72,
-    "change_pct": 12.93,
+    "change_pct": 12.934631,
     "high_auction": "2024-02",
     "high_usd_t": 41.76,
     "low_auction": "2012-11",
@@ -385,12 +387,12 @@
    "sentence": "In 2025 the United States exported 5,509 billion cubic feet of LNG, 15.09 Bcf a day, up 26.1% on 2024 (4,367 billion cubic feet, 11.93 Bcf a day)",
    "numbers": {
     "year_mmcf": 5508984.0,
-    "year_bcf_d": 15.093,
+    "year_bcf_d": 15.093107,
     "year_label": "2025",
     "prior_mmcf": 4367171.0,
-    "prior_bcf_d": 11.932,
+    "prior_bcf_d": 11.932161,
     "prior_label": "2024",
-    "change_pct": 26.15
+    "change_pct": 26.14537
    },
    "reproduced": true,
    "id": "f08",
@@ -407,11 +409,11 @@
     "latest_report": "2026-06-19",
     "approved_latest_mw": 8927.0,
     "peak_latest_mw": 3675.0,
-    "share_latest_pct": 41.17,
+    "share_latest_pct": 41.1672,
     "earlier_report": "2025-05-28",
     "approved_earlier_mw": 6874.0,
     "peak_earlier_mw": 3441.0,
-    "share_earlier_pct": 50.06,
+    "share_earlier_pct": 50.0582,
     "reports": 12,
     "nonsimultaneous_latest_mw": 3900.0
    },

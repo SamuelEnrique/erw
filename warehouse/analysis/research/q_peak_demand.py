@@ -157,3 +157,8 @@ def stata(nhead):
 
 
 SOURCE_PATH = os.path.abspath(__file__)
+
+
+# chain 840 (window 2's row BW53, p12: the card names the day, not the hour)
+AVOID = tuple(globals().get("AVOID", ())) + ("what hour", "which hour", "what time", "hour of the day", "time of day")
+

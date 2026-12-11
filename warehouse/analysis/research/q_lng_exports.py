@@ -118,22 +118,22 @@ def numbers(rows):
             g = [r for r in rows if r["role"] == role]
             mm = sum(r["mmcf"] for r in g)
             nd = sum(days(r["month"]) for r in g)
-            out[f"{key}_mmcf"], out[f"{key}_bcf_d"], out[f"{key}_label"] = round(mm, 3), round(mm / 1000 / nd, 3), g[0]["month"][:4]
-        out["change_pct"] = round((out["year_mmcf"] - out["prior_mmcf"]) / out["prior_mmcf"] * 100, 2) if out["prior_mmcf"] else None
+            out[f"{key}_mmcf"], out[f"{key}_bcf_d"], out[f"{key}_label"] = round(mm, 6), round(mm / 1000 / nd, 6), g[0]["month"][:4]
+        out["change_pct"] = round((out["year_mmcf"] - out["prior_mmcf"]) / out["prior_mmcf"] * 100, 6) if out["prior_mmcf"] else None
         return out
     a, b = [r for r in rows if r["role"] == "total"]
     term = sorted((r for r in rows if r["role"] == "terminal"), key=lambda r: -r["mmcf"])
-    out = {"month": a["month"], "total_mmcf": a["mmcf"], "total_bcf_d": round(a["mmcf"] / 1000 / days(a["month"]), 3), "year_before_month": b["month"],
-           "year_before_mmcf": b["mmcf"], "year_before_bcf_d": round(b["mmcf"] / 1000 / days(b["month"]), 3),
-           "change_pct": round((a["mmcf"] - b["mmcf"]) / b["mmcf"] * 100, 2) if b["mmcf"] else None, "terminals": len(term)}
+    out = {"month": a["month"], "total_mmcf": a["mmcf"], "total_bcf_d": round(a["mmcf"] / 1000 / days(a["month"]), 6), "year_before_month": b["month"],
+           "year_before_mmcf": b["mmcf"], "year_before_bcf_d": round(b["mmcf"] / 1000 / days(b["month"]), 6),
+           "change_pct": round((a["mmcf"] - b["mmcf"]) / b["mmcf"] * 100, 6) if b["mmcf"] else None, "terminals": len(term)}
     nm = [r for r in term if r.get("named")]
     if nm:
         out["named_where"], out["named_mmcf"] = nm[0]["where"], nm[0]["mmcf"]
-        out["named_share_pct"] = round(nm[0]["mmcf"] / a["mmcf"] * 100, 2) if a["mmcf"] else None
+        out["named_share_pct"] = round(nm[0]["mmcf"] / a["mmcf"] * 100, 6) if a["mmcf"] else None
         out["named_rank"] = term.index(nm[0]) + 1
     for i, r in enumerate(term[:3], 1):
         out[f"top{i}_where"], out[f"top{i}_mmcf"] = r["where"], r["mmcf"]
-        out[f"top{i}_share_pct"] = round(r["mmcf"] / a["mmcf"] * 100, 2) if a["mmcf"] else None
+        out[f"top{i}_share_pct"] = round(r["mmcf"] / a["mmcf"] * 100, 6) if a["mmcf"] else None
     return out
 
 
@@ -189,7 +189,7 @@ if (d["role"] == "year").any():      # a year against the year before
         print("%%s_mmcf=%%.3f" %% (key, g["mmcf"].sum()))
         print("%%s_bcf_d=%%.3f" %% (key, g["mmcf"].sum() / 1000 / sum(ndays(m) for m in g["month"])))
     a, b = d[d["role"] == "year"]["mmcf"].sum(), d[d["role"] == "year_before"]["mmcf"].sum()
-    print("change_pct=%%.2f" %% ((a - b) / b * 100))
+    print("change_pct=%%.6f" %% ((a - b) / b * 100))
     sys.exit(0)
 t = d[d["role"] == "total"].sort_values("month")
 b, a = t.iloc[0], t.iloc[1]
@@ -197,15 +197,15 @@ ndays = lambda m: calendar.monthrange(int(m[:4]), int(m[5:7]))[1]
 print("total_mmcf=%%.3f" %% a["mmcf"])
 print("total_bcf_d=%%.3f" %% (a["mmcf"] / 1000 / ndays(a["month"])))
 print("year_before_mmcf=%%.3f" %% b["mmcf"])
-print("change_pct=%%.2f" %% ((a["mmcf"] - b["mmcf"]) / b["mmcf"] * 100))
+print("change_pct=%%.6f" %% ((a["mmcf"] - b["mmcf"]) / b["mmcf"] * 100))
 c = d[d["role"] == "terminal"].sort_values("mmcf", ascending=False)
 for i in range(min(3, len(c))):
     print("top%%d_mmcf=%%.3f" %% (i + 1, c["mmcf"].iloc[i]))
-    print("top%%d_share_pct=%%.2f" %% (i + 1, c["mmcf"].iloc[i] / a["mmcf"] * 100))
+    print("top%%d_share_pct=%%.6f" %% (i + 1, c["mmcf"].iloc[i] / a["mmcf"] * 100))
 if "named" in c.columns and (c["named"] == 1).any():
     nm = c[c["named"] == 1].iloc[0]
     print("named_mmcf=%%.3f" %% nm["mmcf"])
-    print("named_share_pct=%%.2f" %% (nm["mmcf"] / a["mmcf"] * 100))
+    print("named_share_pct=%%.6f" %% (nm["mmcf"] / a["mmcf"] * 100))
 ''' % CSV_NAME
 
 
@@ -219,7 +219,7 @@ def stata(nhead):
         "sort month",
         'display "year_before_mmcf=" %14.3f mmcf[1]',
         'display "total_mmcf=" %14.3f mmcf[2]',
-        'display "change_pct=" %9.2f (mmcf[2] - mmcf[1]) / mmcf[1] * 100',
+        'display "change_pct=" %9.6f (mmcf[2] - mmcf[1]) / mmcf[1] * 100',
     ])
 
 

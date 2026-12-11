@@ -64,6 +64,12 @@ def _best(w):
     return best, best_n
 
 
+CONDITION = re.compile(r"\b(excluding|exclusive of|except|other than|apart from|not counting|leaving out|weekdays?|weekends?|business days|"
+                       r"on peak|on-peak|off peak|off-peak|peak hours|inflation|real terms|constant dollars|per customer|per household|"
+                       r"per capita|average (?:residential |commercial |industrial )?customer|(?:larger|bigger|greater|smaller) than|"
+                       r"at least \d[\d,]*|\d[\d,]* (?:mw|megawatts?) or (?:more|larger)|because of|due to|caused by|refuel\w*)\b")
+
+
 def pick(question):
     """(module or None, why): the module whose every MATCH group the question holds; the most groups wins. Chain 825
     (the laptop's rows FV7 and FV8): a held grid's place, PJM's and the subjects not held are read first, before any
@@ -140,6 +146,13 @@ def pick(question):
                      r"november|december)\b|\b(?:in|over|during) the (?:last|past) (?:\d+|two|three|four|five|six|seven|eight|nine|ten) years?\b", w)
     if span and not getattr(best, "SPANS", False):
         return None, ("period", [best.ASKS, span.group(0).strip()])
+    # chain 840 (window 2's row BW58): a condition put on a card's own question (a part left out, some days or hours, prices
+    # in real terms, a figure per customer, a size, a cause) is not applied by the card, so the question is not given the
+    # card's figure as if it were; a card that reads a condition names it in CONDITIONS_READ
+    read = [c for c in getattr(best, "CONDITIONS_READ", ()) if re.search(c, w)]      # a card's own conditions, matched on the question
+    cond = [m.group(0) for m in CONDITION.finditer(w) if not any(re.search(c, w) and m.group(0) in re.search(c, w).group(0) for c in read)]
+    if cond:
+        return None, ("measure", [best.ASKS, f"a condition the answer does not apply ({cond[0].strip()})"])
     needs = getattr(best, "NEEDS", ())
     if needs and not any(k in w for k in needs):
         return None, ("measure", [best.ASKS, "a figure other than the one it gives"])
@@ -305,6 +318,9 @@ def answer(question, in_dir=None, out_dir=None, checks=True, log=print):
             spend_line(card)
             return card
         return refusal(question, ("none", [str(exc)]), in_dir)
+    except Exception as exc:      # chain 840 (window 2's row BW59): a fault in a written answer is logged in full and refused
+        log(f"research: {mod.NAME} FAILED on the question ({type(exc).__name__}: {exc}); refused, not answered")
+        return refusal(question, ("none", ["this written answer could not read the question as it is asked"]), in_dir)
     for x in meta["tables"]:      # chain 825 (the laptop's row FV11): the publishers read, the rows' own newest read day
         reads = getattr(mod, "READS", {}).get(x["table"])
         if reads:
@@ -322,6 +338,9 @@ def answer(question, in_dir=None, out_dir=None, checks=True, log=print):
     except common.NoData as exc:
         log(f"research: {mod.NAME} not answered ({exc})")
         return refusal(question, ("none", [str(exc)]), in_dir)
+    except Exception as exc:      # chain 840 (BW59)
+        log(f"research: {mod.NAME} FAILED on its card ({type(exc).__name__}: {exc}); refused, not answered")
+        return refusal(question, ("none", ["this written answer could not read the question as it is asked"]), in_dir)
     computed = common.now_iso()
     lines = meta["tables"]
     header = [f"Energy Research Warehouse (ERW): Research, {mod.TITLE}", f"The question as typed: {question}",

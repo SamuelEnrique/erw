@@ -92,10 +92,10 @@ def compute(in_dir=None, question=None):
 def numbers(rows):
     a = next(r for r in rows if r["role"] == "day")
     b = next((r for r in rows if r["role"] == "year_before"), None)
-    out = {"day": a["day"], "outage_mw": a["outage_mw"], "capacity_mw": a["capacity_mw"], "share_pct": round(a["outage_mw"] / a["capacity_mw"] * 100, 2)}
+    out = {"day": a["day"], "outage_mw": a["outage_mw"], "capacity_mw": a["capacity_mw"], "share_pct": round(a["outage_mw"] / a["capacity_mw"] * 100, 6)}
     if b:
         out.update({"year_before_day": b["day"], "year_before_outage_mw": b["outage_mw"],
-                    "year_before_share_pct": round(b["outage_mw"] / b["capacity_mw"] * 100, 2)})
+                    "year_before_share_pct": round(b["outage_mw"] / b["capacity_mw"] * 100, 6)})
     return out
 
 
@@ -124,7 +124,7 @@ skip = sum(1 for line in open(path, encoding="utf-8") if line.startswith("#"))
 d = pd.read_csv(path, skiprows=skip)
 a = d[d["role"] == "day"].iloc[0]
 print("outage_mw=%%.3f" %% a["outage_mw"])
-print("share_pct=%%.2f" %% (a["outage_mw"] / a["capacity_mw"] * 100))
+print("share_pct=%%.6f" %% (a["outage_mw"] / a["capacity_mw"] * 100))
 b = d[d["role"] == "year_before"]
 if len(b):
     print("year_before_outage_mw=%%.3f" %% b["outage_mw"].iloc[0])

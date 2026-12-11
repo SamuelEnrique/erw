@@ -60,9 +60,9 @@ def numbers(rows):
     cut = (dt.date.fromisoformat(last["report_day"]) - dt.timedelta(days=330)).isoformat()
     before = next((r for r in reversed(rows) if r["report_day"] <= cut), rows[0])
     return {"latest_report": last["report_day"], "approved_latest_mw": last["approved_to_energize_mw"], "peak_latest_mw": last["simultaneous_peak_mw"],
-            "share_latest_pct": round(last["simultaneous_share_pct"], 2), "earlier_report": before["report_day"],
+            "share_latest_pct": round(last["simultaneous_share_pct"], 6), "earlier_report": before["report_day"],
             "approved_earlier_mw": before["approved_to_energize_mw"], "peak_earlier_mw": before["simultaneous_peak_mw"],
-            "share_earlier_pct": round(before["simultaneous_share_pct"], 2), "reports": len(rows),
+            "share_earlier_pct": round(before["simultaneous_share_pct"], 6), "reports": len(rows),
             **({"nonsimultaneous_latest_mw": last["nonsimultaneous_peak_mw"]} if last.get("nonsimultaneous_peak_mw") is not None else {})}
 
 
@@ -103,8 +103,8 @@ cut = (pd.Timestamp(last["report_day"]) - pd.Timedelta(days=330)).strftime("%%Y-
 before = d[d["report_day"] <= cut].iloc[-1] if (d["report_day"] <= cut).any() else d.iloc[0]
 print("approved_latest_mw=%%.1f" %% last["approved_to_energize_mw"])
 print("peak_latest_mw=%%.1f" %% last["simultaneous_peak_mw"])
-print("share_latest_pct=%%.2f" %% (last["simultaneous_peak_mw"] / last["approved_to_energize_mw"] * 100))
-print("share_earlier_pct=%%.2f" %% (before["simultaneous_peak_mw"] / before["approved_to_energize_mw"] * 100))
+print("share_latest_pct=%%.6f" %% (last["simultaneous_peak_mw"] / last["approved_to_energize_mw"] * 100))
+print("share_earlier_pct=%%.6f" %% (before["simultaneous_peak_mw"] / before["approved_to_energize_mw"] * 100))
 print("reports=%%d" %% len(d))
 if pd.notna(last.get("nonsimultaneous_peak_mw")):
     print("nonsimultaneous_latest_mw=%%.1f" %% last["nonsimultaneous_peak_mw"])
@@ -135,3 +135,8 @@ SOURCE_PATH = os.path.abspath(__file__)
 
 # chain 840 (window 2's rows BW37 and BW39): one word turned; BW37 (4, 5): the part not drawing, or a count of projects
 AVOID = tuple(globals().get("AVOID", ())) + ("not yet", "not drawing", "projects", "number of", "how many large load")
+
+
+# chain 840 (window 2's row BW53, p20: money spent is not the load drawn)
+AVOID = tuple(globals().get("AVOID", ())) + ("spend", "spent", "spending", "investment", "invested", "dollars", "usd", "construction")
+

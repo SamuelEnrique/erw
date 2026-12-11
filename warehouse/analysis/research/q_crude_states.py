@@ -61,7 +61,7 @@ def compute(in_dir=None):
 def numbers(rows):
     st = [r for r in rows if r["kind"] == "state" and r["kbbl_d_before"] is not None and r["kbbl_d_latest"] is not None]
     for r in st:
-        r["change"] = round(r["kbbl_d_latest"] - r["kbbl_d_before"], 3)
+        r["change"] = round(r["kbbl_d_latest"] - r["kbbl_d_before"], 6)
     top = max(st, key=lambda r: r["change"])
     low = min(st, key=lambda r: r["change"])
     us = next(r for r in rows if r["kind"] == "us")
@@ -69,7 +69,7 @@ def numbers(rows):
            "top_change_kbbl_d": top["change"], "top_before_kbbl_d": top["kbbl_d_before"], "top_latest_kbbl_d": top["kbbl_d_latest"],
            "fall_state": low["area"], "fall_change_kbbl_d": low["change"], "states_ranked": len(st),
            "us_before_kbbl_d": us["kbbl_d_before"], "us_latest_kbbl_d": us["kbbl_d_latest"],
-           "us_change_kbbl_d": round(us["kbbl_d_latest"] - us["kbbl_d_before"], 3) if us["kbbl_d_before"] is not None and us["kbbl_d_latest"] is not None else None}
+           "us_change_kbbl_d": round(us["kbbl_d_latest"] - us["kbbl_d_before"], 6) if us["kbbl_d_before"] is not None and us["kbbl_d_latest"] is not None else None}
     for r in rows:
         r.pop("change", None)
     return out

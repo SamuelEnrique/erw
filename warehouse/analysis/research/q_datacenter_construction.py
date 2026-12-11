@@ -56,15 +56,15 @@ def numbers(rows):
     for w in ("later", "earlier"):
         part = [r for r in rows if r["window"] == w]
         whole = len(part) == 12 and all(r["usd"] is not None for r in part)
-        out[f"{w}_usd"] = round(sum(r["usd"] for r in part), 3) if whole else None
+        out[f"{w}_usd"] = round(sum(r["usd"] for r in part), 6) if whole else None
         out[f"{w}_from"], out[f"{w}_to"] = part[0]["month"], part[-1]["month"]
     a, b = out["earlier_usd"], out["later_usd"]
-    out["growth_pct"] = round((b - a) / a * 100, 2) if a and b is not None else None
+    out["growth_pct"] = round((b - a) / a * 100, 6) if a and b is not None else None
     years = sorted({r["month"][:4] for r in rows})
     full = [y for y in years if sum(1 for r in rows if r["month"][:4] == y and r["usd"] is not None) == 12]
     first, lastfull = full[0], full[-1]
-    out["first_year"], out["first_year_usd"] = int(first), round(sum(r["usd"] for r in rows if r["month"][:4] == first), 3)
-    out["last_full_year"], out["last_full_year_usd"] = int(lastfull), round(sum(r["usd"] for r in rows if r["month"][:4] == lastfull), 3)
+    out["first_year"], out["first_year_usd"] = int(first), round(sum(r["usd"] for r in rows if r["month"][:4] == first), 6)
+    out["last_full_year"], out["last_full_year_usd"] = int(lastfull), round(sum(r["usd"] for r in rows if r["month"][:4] == lastfull), 6)
     return out
 
 
@@ -96,7 +96,7 @@ a = d.loc[d["window"] == "earlier", "usd"].sum()
 b = d.loc[d["window"] == "later", "usd"].sum()
 print("earlier_usd=%%.3f" %% a)
 print("later_usd=%%.3f" %% b)
-print("growth_pct=%%.2f" %% ((b - a) / a * 100))
+print("growth_pct=%%.6f" %% ((b - a) / a * 100))
 d["year"] = d["month"].str[:4]
 full = d.dropna(subset=["usd"]).groupby("year")["usd"].agg(["count", "sum"])
 full = full[full["count"] == 12]
@@ -117,7 +117,7 @@ def stata(nhead):
         "scalar b = r(sum)",
         'display "earlier_usd=" %18.3f a',
         'display "later_usd=" %18.3f b',
-        'display "growth_pct=" %9.2f (b - a) / a * 100',
+        'display "growth_pct=" %9.6f (b - a) / a * 100',
         "gen year = substr(month, 1, 4)",
         "collapse (sum) usd (count) n=usd, by(year)",
         "list year usd if n == 12, noobs",

@@ -88,9 +88,14 @@ def compute(in_dir=None, question=None):
     rows = [{"place": place, "sector": sector, "month": r["month"], "what": r["what"], "value": float(r["value"]), "table": r["table"],
              "read": r["retrieved_at"]} for _, r in g.iterrows()]
     where = "the US" if place == "US" else next(s.title() for s, c in CODES.items() if c == place)
-    asks = (f"What did electricity cost {SECTORS[sector]} customers in {where}, how much was sold and to how many, in {label}? ({kind})")
+    asks = (f"What did electricity cost {cust_words(SECTORS[sector])} in {where}, how much was sold and to how many, in {label}? ({kind})")
     return rows, {"tables": [table_line(t_, in_dir) for t_ in TABLES], "asks": asks, "where": where, "sector": sector, "label": label,
                   "kind": kind, "measure": measure}
+
+
+def cust_words(who):
+    """ "residential customers", and for every sector together "customers of all sectors" (chain 840, not "all sectors customers")."""
+    return "customers of all sectors" if who == "all sectors" else f"{who} customers"
 
 
 def numbers(rows):
@@ -99,8 +104,8 @@ def numbers(rows):
     sales = sum(val[(m, "sales_mwh")] for m in months)
     price = sum(val[(m, "price_usd_mwh")] * val[(m, "sales_mwh")] for m in months) / sales if sales else None
     cust = sum(val[(m, "customers")] for m in months) / len(months)
-    return {"months": len(months), "first_month": months[0], "last_month": months[-1], "price_usd_mwh": round(price, 3) if price is not None else None,
-            "price_cents_kwh": round(price / 10, 3) if price is not None else None, "sales_mwh": round(sales, 3), "customers": round(cust, 1)}
+    return {"months": len(months), "first_month": months[0], "last_month": months[-1], "price_usd_mwh": round(price, 6) if price is not None else None,      # chain 840 (BW56): kept to six places, printed once
+            "price_cents_kwh": round(price / 10, 6) if price is not None else None, "sales_mwh": round(sales, 6), "customers": round(cust, 1)}
 
 
 def card(rows, meta, n):
@@ -109,11 +114,11 @@ def card(rows, meta, n):
     sold = f"{fmt(n['sales_mwh'] / 1e6, 2)} million MWh" if n["sales_mwh"] >= 1e6 else f"{fmt(n['sales_mwh'], 0)} MWh"   # a small sector is not "0.00 million"
     cust = f"{fmt(n['customers'], 0)} customer accounts" + (" on average" if n["months"] > 1 else "")
     if meta["measure"] == "sales":
-        sub = f"In {label}, {sold} of electricity was sold to {who} customers in {where}, {cust}, at an average {price}"
+        sub = f"In {label}, {sold} of electricity was sold to {cust_words(who)} in {where}, {cust}, at an average {price}"
     elif meta["measure"] == "customers":
         sub = f"In {label}, {where} had {cust} in the {who} sector, buying {sold} at an average {price}"
     else:
-        sub = f"In {label}, {who} customers in {where} paid an average {price}, on {sold} sold to {cust}"
+        sub = f"In {label}, {cust_words(who)} in {where} paid an average {price}, on {sold} sold to {cust}"
     why = (f"EIA's retail sales data (Form EIA-861M), {who}, {where}: {n['months']} month{'s' if n['months'] != 1 else ''}, {n['first_month']} to "
            f"{n['last_month']} ({meta['kind']}). "
            + ("The year's price is the monthly prices weighted by each month's sales, which is the year's revenue over its sales; customers are the "
@@ -139,8 +144,8 @@ d = pd.read_csv(path, skiprows=skip)
 w = d.pivot_table(index="month", columns="what", values="value", aggfunc="first")
 sales = w["sales_mwh"].sum()
 price = (w["price_usd_mwh"] * w["sales_mwh"]).sum() / sales
-print("price_usd_mwh=%%.3f" %% price)
-print("price_cents_kwh=%%.3f" %% (price / 10))
+print("price_usd_mwh=%%.6f" %% price)
+print("price_cents_kwh=%%.6f" %% (price / 10))
 print("sales_mwh=%%.3f" %% sales)
 print("customers=%%.1f" %% w["customers"].mean())
 ''' % CSV_NAME
