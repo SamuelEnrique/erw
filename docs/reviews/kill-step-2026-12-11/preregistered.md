@@ -62,3 +62,11 @@ One rule found after reading the answers separates the posts on round 1, and is 
 On round 1: Thanksgiving 3 of 3, the queue 3 of 3, Christmas 1 of 3 (dies), the other six of the seven 0 of 3, diesel 2 of 3.
 
 **Round 2:** the same fourteen posts, reshuffled with new ids (`batch2.md`; `batch2_key.txt` maps them back), three new draws of three fresh readers, the prompts unchanged. **R4 is confirmed** only if, over round 2's three draws, both controls pass at least two draws and each of the seven passes at most one. R0 to R3 are scored again too.
+
+## Round 3: the December films' verdicts, registered before any reader of round 3 (session 16602)
+
+The five films of part B, each as the post that would carry it (title line, caption, one line on the video), on its own planned day, with four posts of known fate beside them: Thanksgiving and the queue (Samuel's two best) and two of Wednesday's seven (the gasoline and the batteries). `batch3.md`, ids F1 to F9: F1 state map, F2 gasoline (killed), F3 the drive home, F4 Thanksgiving (control), F5 the household bill, F6 batteries (killed), F7 Christmas, F8 the queue (control), F9 diesel, mended (no "usually about 20 cents"; the gap against a year ago and against the old high instead).
+
+Three draws of three fresh readers, the prompts of rounds 1 and 2 unchanged. Each film is scored under R0 (as written) and R4 (proposed), and every fault named under "wrong" is checked against the source. A film goes forward under a rule when it passes at least two of three draws and no true fault stands against it. The round is valid only if, under R4, the two controls pass at least two draws and the two killed posts at most one; if not, the films' verdicts are reported and not relied on.
+
+One bias is stated before the answers: the outsider's persona (copied from chain 850) drives four hours to her parents this Christmas, which favours the drive-home film; its verdict is read with that in mind.
