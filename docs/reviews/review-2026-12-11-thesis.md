@@ -1,4 +1,4 @@
-Not cleared (so far): nuclear restarts and uprates stopped after three failures, best 6 and 6 (try 9); datacenter time to power 4 and 4 (try 6), try 7 with two fresh readers; model spend USD 11.52 of 15.
+Not cleared (so far): nuclear restarts and uprates stopped after three failures, best 6 and 6 (try 9); datacenter time to power best 5 and 5 (try 7), try 8, the last, being written; model spend USD 11.58 of 15.
 
 # Thesis Builder, 11 December 2026: the year's events gathered before the writer (chain 875, window 2)
 
@@ -26,6 +26,7 @@ mended.
 | Nuclear restarts and uprates | 9 | `4ab6d9`, assembled `5c3762` | NOT YET 6 | NOT YET 6 | trend 2 is US nuclear generation, the whole fleet's; Timing repeats its own bullet; Holtec's cost-share for small reactors among the Capital rows while the Crane and Palisades restart loans are absent. Both readers found every company row, Capital row and dated event they checked right |
 
 | Datacenter time to power | 6 | `996829`, assembled `17e716` | NOT YET 4 | NOT YET 4 | Texas out of date (the governor's election of 3 November 2026; ERCOT's pause on energizing loads of 75 MW or more still in force); neither trend measures how long a datacenter waits for power; Giga Energy's USD 465 million is equity and debt, not an equity round. Every venture round's amount, month and lead held |
+| Datacenter time to power | 7 | `fb187d` | NOT YET 5 | NOT YET 5 | The three charts measure power plants' waits, not loads' (ERCOT's large-load series stood unused); events told twice; seven Policy lines repeated the year's list; the PUCT's rule of 18 September and Alphabet's purchase of Intersect missing. Every company row and every capital row right for both readers; the Texas events of November and December current |
 
 Nuclear stops here: three failures from today, as the chain's line set. The one cause still standing, in both readers'
 words of try 9: the report is an accurate digest of the year, not an analysis. Its trends are what the warehouse holds
