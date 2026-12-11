@@ -332,8 +332,8 @@ class TheWritersRun(unittest.TestCase):
         src = open(os.path.join(ROOT, "warehouse", "thesis", "run.py"), encoding="utf-8").read()
         self.assertIn("a stage line of\n        # any rank whose page a Risks row or an open question cites is added as well", src)
 
-    def test_the_year_lists_twenty_at_most(self):
-        self.assertEqual(R.YEAR_MOST, 20)
+    def test_the_year_lists_twenty_four_at_most(self):
+        self.assertEqual(R.YEAR_MOST, 24)
 
 
 def _event(date, what, parties, urls=("https://www.example.gov/a",), kind=None, passages=("",)):

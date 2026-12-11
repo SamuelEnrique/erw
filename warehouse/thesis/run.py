@@ -4022,7 +4022,9 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             # chain 875 (both readers of nuclear try 7, and run a8ed36 again: "The Nation's Nuclear Reactor Fleet Is on the
             # Rise", the headline of an agency's article, stood as the name of the programme it announced): an article's
             # headline is not a document's name; the line is the stage's sentence
-            titled = (len(named.split()) >= 3 and not re.match(r"\d|Federal Register,? Vol", named) and not re.search(r"\b[A-Z]{2} \d{5}\b|: [\w%.-]+\.(?:pdf|htm|html)$", named)
+            # chain 875 (reader A of datacenter try 6: "interchange.puc.texas.gov: 59142 52 1675838", a name made of a host
+            # and the numbers of a file, stood as an action's title): a host's name followed by words is no title
+            titled = (len(named.split()) >= 3 and not re.match(r"\d|Federal Register,? Vol", named) and not re.match(r"[\w-]+(?:\.[\w-]+)+: ", named) and not re.search(r"\b[A-Z]{2} \d{5}\b|: [\w%.-]+\.(?:pdf|htm|html)$", named)
                       and ev.primary_kind(page["url"]) in ("agency or regulator", "grid operator")
                       and not re.search(r"/(?:articles?|news|blog|stories|newsroom|press-releases?)/", page["url"], re.I))
             policy["actions"].append({"date": e["date"], "agency": actor, "title": named if titled else e["text"]["text"], "why": "", "url": page["url"], "read": ""})
@@ -4249,7 +4251,8 @@ def out_of_scope(r, niche, sc, players, rounds, changed, log):
     return _scope_kept(r, sc, players, rounds, changed, out_c, out_e, log)
 
 
-YEAR_MOST = 20      # chain 875: the most lines of the last twelve months a report lists (14 in chain 845)
+YEAR_MOST = 24      # chain 875: the most lines of the last twelve months a report lists (14 in chain 845; 20 until reader A of
+# datacenter try 6 named FERC's PJM co-location order of 18 December 2025 and Google's purchase of Intersect, both held first-rank)
 _OWN_CAPITAL = re.compile(r"initial public offering|\bipo\b|\bs-1\b|go(?:ing)? public|listing|\bround\b|series [a-h]\b|raised|"
                           r"financing|private placement|bankrupt|chapter (?:7|11)\b|ceased operations|wound down")
 

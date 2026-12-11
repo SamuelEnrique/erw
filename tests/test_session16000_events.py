@@ -544,7 +544,7 @@ class Wired(unittest.TestCase):
     def test_the_run_takes_the_store(self):
         src = open(os.path.join(ROOT, "warehouse", "thesis", "run.py"), encoding="utf-8").read()
         self.assertIn('ap.add_argument("--events-from"', src)
-        self.assertIn("ev.keep_first_rank(changed, r.year_events, YEAR_MOST, rounds, weighty)", src)      # chain 875: 20 at most, was 14
+        self.assertIn("ev.keep_first_rank(changed, r.year_events, YEAR_MOST, rounds, weighty)", src)      # chain 875: 24 at most, was 14
         # a dated sentence of a Risk ranks with the Capital rows, ahead of the stage's second rank
         risk = [{"date": "2026-05", "text": {"text": "second rank", "sources": ["S2"]}}, {"date": "2026-08-03", "text": {"text": "The governor ordered an audit.", "sources": ["S7"]}}]
         got = EV.keep_first_rank(risk, [{"date": "2026-05", "rank": 2, "ids": ["S2"]}], 1, [], {("2026-08-03", "The governor ordered an audit.")})

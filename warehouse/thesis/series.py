@@ -323,7 +323,9 @@ def _read(path):
 # column names read badly as a chart's title, with the words a reader needs (the place is in the words)
 TITLE_WORDS = {
     ("ercot_large_load_status", "approved_to_energize_mw"): "large loads with ERCOT's approval to energize",
-    ("ercot_large_load_status", "observed_nonsimultaneous_peak_mw"): "ERCOT's approved large loads' own monthly peaks added together",
+    # chain 875 (reader A of datacenter try 6: "5,115 MW on 17 November 2026", the day ERCOT published October's peak):
+    # each value is dated by the report that gives it, and the title says so
+    ("ercot_large_load_status", "observed_nonsimultaneous_peak_mw"): "ERCOT's approved large loads' own monthly peaks added together, as ERCOT reported them on each date",
     ("ercot_large_load_status", "observed_simultaneous_peak_mw"): "ERCOT's approved large loads at their highest hour together",
     ("ercot_large_load_status", "new_submissions_mw"): "large-load requests newly submitted to ERCOT, MW",
     ("ercot_large_load_status", "new_submissions_count"): "large-load requests newly submitted to ERCOT",
