@@ -28,3 +28,4 @@ Lands nothing. Documents under docs/ go to main; films on wip/c865-posts. Window
 | 16:47 | 16603 | Waiting for the 18:15 walk |
 | 17:11 | 16603 | Waiting for the 18:15 walk (main 4980fe86e; window 1 done with main) |
 | 17:35 | 16603 | Waiting for the 18:15 walk |
+| 18:00 | 16603 | Waiting for the 18:15 walk (main 458f51dbe, the daily run's push of 17:17; 4.4 GB of memory free; the background timer was stopped for memory by the client, not restarted) |
