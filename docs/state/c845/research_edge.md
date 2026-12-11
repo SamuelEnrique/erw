@@ -277,7 +277,7 @@ Not worked: the split of ERCOT's battery queue by ERCOT's own stage (d02) and Ca
 
 ## The ten stored cards on the Research page: nine worked by hand (main at `be4ae516e`, 02:11 UTC 11 December)
 
-The ten cards the page shows without any typing (`site/data/research/answers.json`). Five were worked at 00:40 UTC (`runs/c845/head10_hand.py`: the premium and the batteries, the nuclear year, the allowance, gas in storage) and the crude card at 01:55. The four left were worked now (`runs/c845/head19_hand.py`):
+The ten cards the page shows without any typing (`site/data/research/answers.json`). Four were worked earlier tonight (`runs/c845/head10_hand.py`: the premium beside the batteries, the nuclear year, the allowance, gas in storage) and the crude card at 01:55 UTC (`head12_hand.py`). The four left were worked now (`runs/c845/head19_hand.py`):
 
 | Card | Its figures | By hand, from the table |
 |---|---|---|
