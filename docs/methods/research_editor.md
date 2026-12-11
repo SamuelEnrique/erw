@@ -89,6 +89,26 @@ A rewording that wins one reader can lose another. In the second round the El Pa
 
 **A pass is one draw, and a title is another sentence.** Four late rounds on 10 December. In a fourth round the titles of the three films went to three new readers and each stopped one reader of three: the diesel title without its comparison lost the investor, who asked whether the figure was a record or normal. Then the two survivors went again, in their own words, to three more readers, among four posts nobody had stopped for. Seventeen answers of eighteen matched the first round (28 of 30 over every repeat of that evening, both changes among the outsiders): the step is steady on the same words. Diesel stopped all three again; West Texas lost the outsider, who could not say what it meant, on the words the first outsider had tripped on. So: a survivor goes to a second set of three before a post is built on it; a doubt a reader names in the first draw is a fault, not a footnote; and a title, or any shortened wording, is tested as its own sentence. West Texas was then tried in a wording with a price beside Houston and without "wholesale"; both professionals stopped and the outsider did not. Five tests of one finding gave the investor five times of five, the engineer three, the outsider once: some findings belong to the trade, and no wording moves them. And the comparison belongs in the first line: the diesel title with "A year ago: 73 cents." after it stopped all three of a further set, where the bare title had stopped one.
 
+## The kill step, variant R4 (run beside the step as written)
+
+Added by chain 880 on 11 December 2026, from the proposal in `docs/reviews/kill-step-2026-12-11/ruling.md`. **The step as written above is not replaced and is still the standard** until the owner rules (ruling 1 there). From this date every candidate is read once and scored twice, under the step as written (called R0) and under R4, and both verdicts are written in its record. A hunt says which of the two chose its survivors.
+
+Why a variant at all: the step as written killed the owner's two best posts (the grid queue against the divorce rate, and the Thanksgiving peak) when they went in unmarked. Three causes, set out in the ruling: the professionals answered "is this new to me" where they were asked "would you stop"; one "no" from any of three audiences killed; and Thanksgiving was read two weeks after its day.
+
+R4, in full:
+
+1. **The day is the post's own.** Each post is read on the day it would go out, and says that day to the reader. A post with no day of its own (it stands on a standing argument) carries the day it is read.
+2. **Nine readers.** The same three personas as the step as written, each asked the same three things and two more: would you pass it on within a week, and to whom; and what in it is wrong, misleading or unfair. Three draws of three, each reader a fresh subagent that read only the batch file.
+3. **A draw passes** when the outsider stops, and all three readers say correctly what it means. "Correctly" is judged by the editor: a reader who writes "cannot say", or gives a meaning the post does not carry, fails it, and each judgment is written down.
+4. **A post goes forward** when it passes at least two of its three draws, and no true fault stands against it.
+5. **The professionals guard the meaning and the facts, not the novelty.** "Known already" never kills. When both professionals stop in at least two draws, the post is labelled "trade too".
+6. **Every fault is checked.** Each fault a reader names is checked by the editor against the source. A true fault is mended and the mended words go through all nine readers again; a fault that is not true is written down with the reason and does not kill. Until the owner rules on a fault in a joke hook (ruling 2 there), it is mended, not killed.
+7. **At most five go forward from a hunt**, as before. None is a result, and is reported as one.
+
+What R4 is for: it is a gate for plain posts that stop a stranger and that the trade does not fault. It is not a forecast of reach. A post that only the professionals stop for is a trade note under both steps.
+
+How it is proved before it is trusted: a batch with the two controls on their own days (Thanksgiving on 26 November; the queue, which had no day, on the day it is read) and the seven findings of 10 December on that day. R4 holds on a round when both controls pass at least two draws and each of the seven passes at most one. Chain 865 ran five rounds (`docs/reviews/kill-step-2026-12-11/`); chain 880's rounds are in `docs/reviews/review-2026-12-11-posts.md`.
+
 ## The film
 
 The owner's rule (the house formula of 27 November): ten seconds; title and axes on screen from frame 0; the chart already moving; steady pacing across the film, never front-loaded with an idle tail; the payoff early enough for a fast scroller; then gentle motion or a short hold; then the source.
