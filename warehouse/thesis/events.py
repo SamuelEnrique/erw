@@ -1389,6 +1389,49 @@ def rounds_check(r, niche, geography, store, log, names, today=None, most=16, le
     return summary
 
 
+def leads_check(r, niche, geography, store, log, leads, today=None, lead_searches=10, hosts=None, read=None, who="a person"):
+    """Chain 875: leads written down beforehand (a file, one a line: what is expected, then " | " and a search), each
+    looked up on primary pages as the blind reader's leads are (LEADS_SEARCH). A lead is not a fact: an event joins the
+    store only through checked_events, from a page read in this pass, and a lead no page answers adds nothing and is
+    written down as not found. Used for the events earlier readers named missing, which a later reader has not seen."""
+    today = today or dt.date.today()
+    since = today - dt.timedelta(days=365)
+    run_day = today.isoformat()
+    read = read or (lambda rows: {})
+    leads = [x for x in leads if str(x.get("expect") or "").strip()]
+    log(f"  events, the leads of {who}: {len(leads)}")
+    if not leads:
+        return {"day": run_day, "new": 0, "left_out": 0, "leads": 0, "leads_found": 0}
+    system = SYSTEM.format(niche=niche, geography=geography or "any, US first")
+    notes = research_on(r, "events: the leads written down, each looked up", system,
+                        LEADS_SEARCH.format(today=day_words(today), since=day_words(since),
+                                            leads="\n".join(f"Lead {k}: {x['expect']} (a search: {x.get('search') or x['expect']})" for k, x in enumerate(leads, 1))),
+                        lead_searches, hosts, log)
+    rows = list_events(r, niche, geography, notes, today, since, "events: the list from the leads written down", leads=leads)
+    kept, out = _stand_rows(r, rows, today, log, "written lead", run_day, read(rows))
+    store["left_out"] += out
+    new = sum(1 for e in kept if add_event(store, e))
+    check = {"day": run_day, "kind": "leads", "who": who, "leads": [{"expect": x["expect"], "search": x.get("search") or "",
+                                                                     "state": "found" if any(e.get("lead") == x["expect"] for e in kept) else "not found"} for x in leads]}
+    store.setdefault("checks", []).append(check)
+    log(f"  events, the leads of {who}: {len(rows)} events listed, {len(kept)} stand ({new} new to the store), {len(out)} left out")
+    summary = {"day": run_day, "new": new, "left_out": len(out), "leads": len(leads), "leads_found": len(kept), "written_leads": who}
+    store["passes"].append(dict(summary, usd=round(r.cost, 4), searches=r.searches, calls=r.calls, search=True))
+    return summary
+
+
+def leads_of_file(path):
+    """The leads of a file: one a line, what is expected, then optionally " | " and a search; # begins a note."""
+    out = []
+    for line in open(path, encoding="utf-8"):
+        line = line.strip()
+        if not line or line.startswith("#"):
+            continue
+        expect, _, search = line.partition(" | ")
+        out.append({"expect": expect.strip(), "search": search.strip()})
+    return out
+
+
 def check_markdown(store):
     """The latest blind check as a page a person reads: each lead, its state and the event and page that answer it."""
     checks = [c for c in store.get("checks") or [] if c.get("kind") == "blind"]
@@ -1601,6 +1644,8 @@ def main(argv=None):
     ap.add_argument("--headlines", action="store_true",
                     help="chain 875: with --from-pages, only the pages whose headline gives a figure no held line gives, each read around that figure")
     ap.add_argument("--tidy", action="store_true", help="chain 875: no model call: the lines held merged by today's rule of one event")
+    ap.add_argument("--leads-file", metavar="LEADS.txt",
+                    help="chain 875: leads written down beforehand (one a line, what is expected, then \" | \" and a search), each looked up on primary pages")
     ap.add_argument("--rounds-check", metavar="STATE.json",
                     help="chain 875: each private company a saved run names (its rows, its rounds, a page title announcing a raise) is looked up for its latest round")
     ap.add_argument("--blind-check", action="store_true",
@@ -1650,6 +1695,9 @@ def main(argv=None):
             store["passes"].append(dict(summary, usd=0.0, searches=0, calls=0, search=False))
         elif args.from_pages:
             summary = from_pages(r, args.niche, args.geography, store, pages_store, log, dt.date.today(), most_pages=args.pages_most, headlines=args.headlines)
+        elif args.leads_file:
+            summary = leads_check(r, args.niche, args.geography, store, log, leads_of_file(args.leads_file), dt.date.today(),
+                                  lead_searches=args.lead_searches, hosts=hosts, read=read, who=os.path.basename(args.leads_file))
         elif args.rounds_check:
             names = round_names(json.load(open(args.rounds_check, encoding="utf-8")))
             summary = rounds_check(r, args.niche, args.geography, store, log, names, dt.date.today(), most=args.leads,

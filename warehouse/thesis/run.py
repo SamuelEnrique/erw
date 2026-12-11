@@ -1012,7 +1012,10 @@ def whole_fleet(series_id):
     ("erw:nuclear_fleet_status|nuclear_fleet:US|reactors", "erw:eia_capacity_factors_annual|eia_epa_cf:nuclear:all|capacity_factor")."""
     parts = str(series_id or "").split("|")
     entity = parts[1] if len(parts) > 1 else ""
-    return bool(re.search(r"fleet", parts[0] + " " + entity, re.I) or re.search(r":all$", entity, re.I))
+    # chain 875 (reader A of nuclear try 9: "Nuclear rose in 2025", US net generation from nuclear, all sectors, under a
+    # niche of uprates and restarts): a fuel's whole generation of the country is the whole fleet's
+    return bool(re.search(r"fleet", parts[0] + " " + entity, re.I) or re.search(r":all$", entity, re.I)
+                or re.fullmatch(r"eia:generation:[A-Z]{2,4}", str(series_id or "")))
 
 ARR = lambda items: {"type": "array", "items": items}      # noqa: E731
 SCHEMA_M1 = obj({
@@ -3970,6 +3973,14 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
               "changed": ev.keep_first_rank(changed, r.year_events, YEAR_MOST, rounds, weighty) if getattr(r, "year_events", None) else changed[:10]}
     if getattr(r, "year_events", None) and len(changed) > YEAR_MOST:
         log(f"    last twelve months: {len(changed)} lines stand, the {YEAR_MOST} of most weight are listed")
+    # chain 875 (reader A of nuclear try 9: "Stage: not clear from the sources." followed by a sentence its next bullet
+    # repeats word for word): a timing sentence an evidence bullet already says is not written twice; the bullet stays
+    said = {s_.strip() for e in timing["evidence"] for s_ in sentences((e or {}).get("text", "")) if s_.strip()}
+    if isinstance(timing["text"], dict) and said:
+        own = [s_ for s_ in sentences(timing["text"].get("text", "")) if s_.strip() not in said]
+        if len(own) < len(sentences(timing["text"].get("text", ""))):
+            log(f"    timing: {len(sentences(timing['text'].get('text', ''))) - len(own)} sentence(s) an evidence bullet already says; not written twice")
+            timing["text"] = dict(timing["text"], text=" ".join(own), sources=timing["text"].get("sources", []) if own else [])
     # chain 845 (both readers of nuclear try 4: "the Policy section is two lines and misses the niche's own federal
     # programme"): an event of the year's list that the stage found as a programme, an order, a law or a rule, on a page
     # of the agency or of the press, is listed under Policy as well, with that page; a loan to one company stays a

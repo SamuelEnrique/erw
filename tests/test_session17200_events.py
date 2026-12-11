@@ -511,6 +511,11 @@ class TryNine(unittest.TestCase):
         finally:
             R._STAGE_PAGES.clear()
 
+    def test_a_fuels_whole_generation_is_the_whole_fleet(self):
+        self.assertTrue(R.whole_fleet("eia:generation:NUC"))
+        self.assertFalse(R.whole_fleet("erw:ercot_large_load_status|ercot:large_load|observed_nonsimultaneous_peak_mw"))
+        self.assertFalse(R.whole_fleet("erw:interconnection_durations_summary|lbnl_durations:us|median_months"))
+
     def test_a_stage_two_parts_apart_is_not_clear(self):
         src = open(os.path.join(ROOT, "warehouse", "thesis", "run.py"), encoding="utf-8").read()
         self.assertIn('stage_ = "not clear from the sources"', src)

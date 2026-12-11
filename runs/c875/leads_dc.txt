@@ -1,0 +1,10 @@
+# Chain 875: leads for the datacenter store, from what the readers of datacenter tries 4 and 5 (10 December) named
+# missing. Each is a lead, not a fact: it is searched on primary pages, and only an event read on a page joins the store.
+The result of the Texas governor's election of 3 November 2026 and what the winner said about the pause on datacenter approvals | Texas governor election result November 2026 data center pause
+ERCOT's report to the Public Utility Commission of Texas on its verification and audit of datacenters in the interconnection process, due 10 December 2026, and the commission's open meeting of 17 December | ERCOT data center verification audit report PUCT December 2026
+ERCOT's replies from large-load projects to its information request on community impacts (the share of projects that answered), November 2026 | ERCOT large load information request responses November 2026
+The White House and the PJM states' governors' statement of January 2026 on new generation for datacenters and an emergency procurement | White House PJM governors statement January 2026 data centers
+Large technology companies' pledge to pay for the grid costs of their datacenters (a ratepayer protection pledge), 2026 | hyperscalers ratepayer protection pledge 2026 data center grid costs
+Bloom Energy and Brookfield's agreement on fuel cells for datacenters, June 2026 | Bloom Energy Brookfield June 2026 fuel cells
+Applied Digital and Base Electron's power agreement for the Polaris Forge campus, October 2026 | Applied Digital Base Electron power purchase agreement October 2026
+GE Vernova's or Siemens Energy's gas turbine orders or reservations for datacenters, and their backlog, in 2026 | GE Vernova gas turbine backlog data centers 2026
