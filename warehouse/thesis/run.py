@@ -1379,6 +1379,39 @@ _QUANTITY_WORDS = {"two", "three", "four", "five", "six", "seven", "eight", "nin
                    "some", "multiple", "various", "numerous"}
 _STOP_WORDS = {"the", "a", "an", "of", "to", "in", "on", "and", "for", "with", "by", "at", "its", "their", "from", "as", "or", "that",
                "is", "was", "were", "be", "has", "have", "had", "it", "this", "into", "up", "per", "than", "about"}
+_TITLE_WORDS = {"The", "Governor", "Governor-elect", "President", "Democrat", "Republican", "Senator", "Secretary", "Chairman", "Chair",
+                "Corp", "Corp.", "Inc", "Inc.", "Co", "Co.", "LLC", "Ltd", "Corporation", "Company", "of", "and", "&"}
+
+
+def _maker(text):
+    """The last two names of the run of capitalized words a line opens with, less titles and company endings ("Texas
+    Governor Greg Abbott" and "Governor Greg Abbott": ("Greg", "Abbott"); "Vistra Corp.": ("Vistra",))."""
+    run = []
+    for w in re.findall(r"[\w.'&-]+", text or ""):
+        if w[:1].isupper() or w in ("of", "and", "&"):
+            run.append(w)
+        else:
+            break
+    names = [w.rstrip(".") for w in run if w not in _TITLE_WORDS and w.rstrip(".") not in _TITLE_WORDS]
+    return tuple(names[-2:])
+
+
+_DONE = re.compile(r"\b(?:\w{3,}ed|said|told|signed|won|made|set|put|held|took|gave|chose|led|sold|bought|began|wrote|found|met|ran|paid)\b", re.I)
+
+
+def is_plan(text):
+    """A sentence whose maker only will act ("Commission Staff will present a recommended adoption order ..."): "will"
+    among its first fourteen words, and no word of an act done before it ("Google announced it will acquire" is the
+    announcement, an event)."""
+    m = re.search(r"\bwill\b", text or "")
+    if not m or len(re.findall(r"\S+", text[:m.start()])) > 14:
+        return False
+    return not _DONE.search(text[:m.start()])
+
+
+def _own_words(line):
+    """A line's words of five letters or more in lower case, not small words."""
+    return {w for w in re.findall(r"[a-z][a-z'-]{4,}", line["text"]["text"]) if w not in _STOP_WORDS}
 
 
 def one_line_an_event(changed, log):
@@ -1406,6 +1439,18 @@ def one_line_an_event(changed, log):
         # try 7 again: "Most major US grid operators filed proposals on 13 and 16 November" (the model's line, of the 16th)
         # and "Five grid operators filed proposals on November 13 and 16" (the stage's, of the month), on the same pages: two
         # lines citing a page in common and sharing four words in a row in lower case, three of them not small words
+        # both readers of datacenter try 7 (5 and 5): "Texas Governor Greg Abbott announced a moratorium ... until regulatory
+        # agencies audit" (3 August) beside "Governor Greg Abbott directed the Public Utility Commission of Texas and ERCOT to
+        # complete a verification and audit" (August), and the Commission's show cause orders (18 June) beside "the Commission
+        # found that major grid operators' rules ... appeared to be inadequate" (June): a line of the month alone by the
+        # same maker as a line of a day in that month, sharing two words of their own, is that day's event; and two lines
+        # of the month alone, each naming the other's maker ("Vistra ... with Meta Platforms", "Meta ... deals with Vistra")
+        ax, ay = _maker(x["text"]["text"]), _maker(y["text"]["text"])
+        if ax and ay and (len(x["date"]) == 7) != (len(y["date"]) == 7) and ax == ay and len(_own_words(x) & _own_words(y)) >= 2:
+            return True
+        if ax and ay and ax != ay and len(x["date"]) == 7 and len(y["date"]) == 7 \
+                and re.search(rf"\b{re.escape(ax[-1])}\b", y["text"]["text"]) and re.search(rf"\b{re.escape(ay[-1])}\b", x["text"]["text"]):
+            return True
         # (both open with the same word, or both with a word of quantity: "Meta signed a power purchase agreement" and
         # "Google signed a power purchase agreement" on one roundup's page are two events; the four words stand among the
         # first eight of each)
@@ -1626,6 +1671,41 @@ def asked_back(notes, what):
         raise RuntimeError(f"{what}: the research asked a question instead of answering ({m.group(0)!r}); no report is written from it")
 
 
+def own_subject(m1, near, named, log):
+    """Chain 845 asked it in words and chain 875 found it not followed (both readers of datacenter try 7, 5 and 5: three
+    charts of power plants' waits, "(power plants, not loads)" in the series' own titles, while ERCOT's large-load series
+    stood in the list and drew no trend). A series whose title says it does not count X, where X is a word of the scope's
+    own lines (its definition and in-scope items), is a neighbour of the niche; while a listed series names X, holds five
+    values or more and draws no trend, the neighbour's trend is drawn on that series instead. The writer then writes the
+    trend's Fact and its title beside the series it is drawn on, as for every trend. Changes named in place."""
+    sc_ = m1.get("scope") or {}
+    own_text = " ".join([clean(sc_.get("definition") or "")] + [clean(x.get("item") or "") for x in sc_.get("in_scope") or []]).lower()
+    by_id = {e["id"]: e for e in near}
+    used = {v["id"] for v in named.values()}
+    for n in sorted(named):
+        title_ = (by_id.get(named[n]["id"]) or {}).get("title", "").lower()
+        mx = re.search(r"\bnot ([a-z]{3,})\)", title_)
+        if not mx or not re.search(rf"\b{re.escape(mx.group(1))}\b", own_text):
+            continue
+        x_ = mx.group(1)
+        own_ = next((e for e in near if e["id"] not in used and int(e.get("n") or 0) >= 5
+                     and re.search(rf"\b{re.escape(x_)}\b", e["title"].lower()) and not re.search(rf"\bnot {re.escape(x_)}\b", e["title"].lower())), None)
+        if own_ is None:
+            log(f"  trend {n}: its series counts what the niche is not ({mx.group(0)}); no listed series of the niche's own {x_} is left, it stays")
+            break
+        log(f"  trend {n}: its series {named[n]['id']} says {mx.group(0)!r}, and the scope is about {x_}; drawn on {own_['id']} ({own_['title'][:70]}) instead")
+        used.discard(named[n]["id"])
+        used.add(own_["id"])
+        named[n] = {"id": own_["id"], "why": f"the niche's own subject ({x_}), in place of a neighbour's series"}
+        # the trend was written about the neighbour: it takes the series' own words, and its claim about the neighbour
+        # goes (the writer writes the Fact and the title from the series' values, and a series is drawn only beside a
+        # title that names its subject)
+        t_ = m1["trends"][n - 1]
+        t_["title"] = own_["title"][:1].upper() + own_["title"][1:]
+        t_["measure"] = own_["title"]
+        t_["claim"] = ""
+
+
 def execute_market(r, run_id, niche, stage, geography, log, series_count=None, raw_dir=None, research_from=(), events_from=None):
     """The run since session 169. Returns (report, pitchbook_request, key, state). Chain 845: events_from names the
     events store of the niche (events.py): its events, each read on a primary page, head the notes."""
@@ -1791,6 +1871,7 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         if m and 1 <= int(m.group(1)) <= len(near) and near[int(m.group(1)) - 1]["id"] not in {v["id"] for v in named.values()}:
             named[n] = {"id": near[int(m.group(1)) - 1]["id"], "why": "the series the trend was written about"}
         t["measure"] = re.sub(r"\s*\[W\d{1,3}\]\s*", " ", t.get("measure", "")).strip()
+    own_subject(m1, near, named, log)
     log(f"  series named with the trends: {', '.join(f'trend {n}: {v['id']}' for n, v in sorted(named.items())) or 'none'}")
     r.partial["m1"] = m1
     r.guard("market structure rest")
@@ -4007,6 +4088,12 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
         if str(row.get("status") or "") == "Subsidiary" and isinstance(row.get("round"), dict) and row["round"].get("missing") == "not_disclosed":
             row["round"] = "not applicable (a subsidiary)"
     changed[:] = one_line_an_event(changed, log)
+    # chain 875 (reader A of datacenter try 7: "Public Utility Commission of Texas Staff will present a recommended adoption
+    # order ... in December 2026", a status report's timeline of 22 September, stood where the rule's adoption belonged): a
+    # line whose maker only will act, with no act done before the "will", is a plan, not what changed
+    for x in [x for x in changed if is_plan(x["text"]["text"])]:
+        log(f"    last twelve months: a plan, not an event, is left out: {x['text']['text'][:100]!r}")
+    changed[:] = [x for x in changed if not is_plan(x["text"]["text"])]
     # chain 845 (datacenter run cd09e6: rows of October, February, May, August, March, September in that order): the
     # Capital rows are read newest first, a month alone after the days of that month
     rounds.sort(key=lambda x: (x["date"] + "-00" * (2 - x["date"].count("-"))) if isinstance(x.get("date"), str) else "", reverse=True)
@@ -4099,7 +4186,12 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
                       and not re.search(r"[~<>{}|^]|\bFiling Receipt\b|\b\d\d:\d\d:\d\d\b", named)
                       and ev.primary_kind(page["url"]) in ("agency or regulator", "grid operator")
                       and not re.search(r"/(?:articles?|news|blog|stories|newsroom|press-releases?)/", page["url"], re.I))
-            policy["actions"].append({"date": e["date"], "agency": actor, "title": named if titled else e["text"]["text"], "why": "", "url": page["url"], "read": ""})
+            if not titled:
+                # chain 875 (reader A of datacenter try 7: "seven of the ten Policy lines repeat that list"): an action whose
+                # page gives it no document's name is told once, in the year's list, and not again under Policy
+                log(f"    policy: the year's event of {e['date']} has no document's name on its page; it stays in the year's list only: {e['text']['text'][:90]!r}")
+                continue
+            policy["actions"].append({"date": e["date"], "agency": actor, "title": named, "why": "", "url": page["url"], "read": ""})
             log(f"    policy: the year's event of {e['date']} ({hit['kind']}) is listed under Policy with its page: {e['text']['text'][:90]!r}")
     if isinstance(timing["text"], dict) and timing["text"].get("text") and re.search(r"\d", timing["text"]["text"]) \
             and not any(tb.established((by_src.get(i) or {}).get("url")) for i in timing["text"].get("sources") or []):

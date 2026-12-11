@@ -611,6 +611,60 @@ class TrySeven(unittest.TestCase):
         src = open(os.path.join(ROOT, "warehouse", "thesis", "run.py"), encoding="utf-8").read()
         self.assertIn('row["round"] = "not applicable (a subsidiary)"', src)
 
+    def test_a_neighbours_series_gives_way_to_the_niches_own(self):
+        logged = []
+        near = [{"id": "erw:lbnl|us|median", "title": "median months from interconnection request to operation, generation projects (power plants, not loads)", "n": 22},
+                {"id": "erw:lbnl|ercot|median", "title": "median months to operation, generation projects (power plants, not loads), ercot", "n": 14},
+                {"id": "erw:ercot_large_load_status|ercot:large_load|new_submissions_mw", "title": "large-load requests newly submitted to ERCOT, MW", "n": 1},
+                {"id": "erw:ercot_large_load_status|ercot:large_load|approved_to_energize_mw", "title": "large loads with ERCOT's approval to energize", "n": 17}]
+        m1 = {"scope": {"definition": "Time to power for a new large load.", "in_scope": [{"item": "Utility load studies and queues for new large loads"}]},
+              "trends": [{"title": "Power plants wait longer", "measure": "m", "claim": "c", "series": "W1"},
+                         {"title": "ERCOT plants wait longer", "measure": "m", "claim": "c", "series": "W2"}]}
+        named = {1: {"id": near[0]["id"], "why": ""}, 2: {"id": near[1]["id"], "why": ""}}
+        R.own_subject(m1, near, named, logged.append)
+        self.assertEqual(named[1]["id"], "erw:ercot_large_load_status|ercot:large_load|approved_to_energize_mw")
+        self.assertEqual(m1["trends"][0]["title"], "Large loads with ERCOT's approval to energize")
+        self.assertEqual(m1["trends"][0]["claim"], "")
+        # no listed series of loads is left with five values or more: the second neighbour stays
+        self.assertEqual(named[2]["id"], "erw:lbnl|ercot|median")
+        # a scope about power plants keeps its series
+        named2 = {1: {"id": near[0]["id"], "why": ""}}
+        m1b = {"scope": {"definition": "Interconnection of power plants.", "in_scope": [{"item": "Generator queues"}]}, "trends": [dict(m1["trends"][1])]}
+        R.own_subject(m1b, near, named2, logged.append)
+        self.assertEqual(named2[1]["id"], near[0]["id"])
+
+    def test_a_month_line_by_the_same_maker_is_that_days_event(self):
+        logged = []
+        line = lambda d, t, s: {"date": d, "text": {"text": t, "sources": s}}      # noqa: E731
+        out = R.one_line_an_event([
+            line("2026-08-03", "Texas Governor Greg Abbott announced a moratorium on approval of data centers until regulatory agencies audit proposed data centers.", ["S84"]),
+            line("2026-08", "Governor Greg Abbott directed the Public Utility Commission of Texas and ERCOT to complete a verification and audit of all data centers.", ["S80"]),
+            line("2026-06-18", "The Federal Energy Regulatory Commission issued show cause orders directing grid operators to reform rules for connecting large loads.", ["S63"]),
+            line("2026-06", "The Federal Energy Regulatory Commission found that major grid operators' rules for large load interconnections appeared inadequate.", ["S61"]),
+            line("2026-01", "Vistra Corp. entered into 20-year power purchase agreements with Meta Platforms, Inc. to supply power.", ["S8"]),
+            line("2026-01", "Meta unveiled nuclear power deals with Vistra, TerraPower and Oklo.", ["S9"]),
+            line("2026-06", "ERCOT Board of Directors adopted NPRR1325, the Batch Zero process for large loads.", ["S55"]),
+        ], logged.append)
+        dates = [x["date"] for x in out]
+        self.assertEqual(len(out), 4, [x["text"]["text"][:40] for x in out])
+        self.assertIn("2026-08-03", dates)
+        self.assertIn("2026-06-18", dates)
+        self.assertEqual(sum(d == "2026-01" for d in dates), 1)
+        self.assertTrue(any(x["text"]["text"].startswith("ERCOT Board") for x in out))
+        self.assertEqual(R._maker("Texas Governor Greg Abbott announced"), ("Greg", "Abbott"))
+        self.assertEqual(R._maker("Vistra Corp. entered into"), ("Vistra",))
+
+    def test_a_plan_is_not_what_changed(self):
+        self.assertTrue(R.is_plan("Public Utility Commission of Texas Staff will present a recommended adoption order at an open meeting in December 2026."))
+        self.assertFalse(R.is_plan("Google announced it will acquire Intersect Power for USD 4.75 billion."))
+        self.assertFalse(R.is_plan("ERCOT's Batch Zero Verification concluded that 234 Large Loads are qualified."))
+        self.assertFalse(R.is_plan("The law requires that the Commission propose a rule within 90 days, and the rule will apply to new loads."))
+
+    def test_an_untitled_action_is_not_repeated_under_policy(self):
+        src = open(os.path.join(ROOT, "warehouse", "thesis", "run.py"), encoding="utf-8").read()
+        self.assertIn('"title": named, "why": ""', src)
+        self.assertIn("has no document's name on its page; it stays in the year's list only", src)
+
     def test_the_stage_lines_are_cut_by_weight_after_the_checks(self):
         src = open(os.path.join(ROOT, "warehouse", "thesis", "run.py"), encoding="utf-8").read()
         self.assertIn('if y["rank"] > 2 or len(have_) >= 80:', src)

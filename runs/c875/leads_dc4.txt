@@ -1,0 +1,4 @@
+# Chain 875: leads for the datacenter store, from both readers of datacenter try 7 (11 December, 5 and 5). A lead is not
+# a fact: only an event read on a page in the run counts.
+The Public Utility Commission of Texas adopting its large load interconnection rule under Senate Bill 6, September 2026 | PUCT adopts large load interconnection standards rule SB 6 September 2026
+ERCOT's large load interconnection queue in gigawatts in 2026 as ERCOT states it (about 438 GW in June 2026, more in July) | ERCOT large load interconnection queue GW July 2026
