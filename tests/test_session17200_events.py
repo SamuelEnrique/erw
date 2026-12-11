@@ -297,6 +297,14 @@ class TheWritersRun(unittest.TestCase):
         self.assertNotIn("followed by", got["text"])
         self.assertIn("Constellation Energy in October 2026, and up to USD 4.2 billion to Vistra", got["text"])
 
+    def test_a_decision_on_one_companys_plant_is_not_policy(self):
+        players = [{"name": "Holtec International"}, {"name": "Constellation Energy"}]
+        order = EV.KINDS[5]
+        self.assertTrue(R.plant_decision("Nuclear Regulatory Commission approved Holtec's emergency request to remove a tilted fuel assembly from the Palisades reactor vessel.", order, players))
+        self.assertFalse(R.plant_decision("Nuclear Regulatory Commission final rule on streamlining contested adjudications took effect.", order, players))
+        self.assertFalse(R.plant_decision("The Licensing Board denied a hearing on the Duane Arnold restart.", order, players))      # no company of the table
+        self.assertFalse(R.plant_decision("The Department of Energy launched the UPRISE Initiative for uprates at Holtec and others.", EV.KINDS[1], players))
+
     def test_the_year_lists_twenty_at_most(self):
         self.assertEqual(R.YEAR_MOST, 20)
 

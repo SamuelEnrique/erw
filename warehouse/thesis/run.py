@@ -3740,6 +3740,9 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
                               for x in rounds) if w]
         if not hit or (re.search(r"USD|\$", e["text"]["text"]) and any(re.search(rf"\b{re.escape(w)}\b", e["text"]["text"]) for w in heads_)):
             continue      # money to a company the Capital table names is a Capital row, not policy
+        if plant_decision(e["text"]["text"], hit.get("kind"), players):
+            log(f"    policy: the year's event of {e['date']} is a regulator's decision on one company's plant, not policy; it stays in the year's list: {e['text']['text'][:90]!r}")
+            continue
         page = next((by_src[i] for i in hit["ids"] if i in by_src and i in ids_), None)
         actor = hit.get("actor") or ev.opens_with(e["text"]["text"])
         if page and any(same_action(a, e["date"], actor) for a in policy["actions"]):
@@ -3984,6 +3987,19 @@ def out_of_scope(r, niche, sc, players, rounds, changed, log):
 YEAR_MOST = 20      # chain 875: the most lines of the last twelve months a report lists (14 in chain 845)
 _OWN_CAPITAL = re.compile(r"initial public offering|\bipo\b|\bs-1\b|go(?:ing)? public|listing|\bround\b|series [a-h]\b|raised|"
                           r"financing|private placement|bankrupt|chapter (?:7|11)\b|ceased operations|wound down")
+
+
+_POLICY_WORDS = re.compile(r"\b(?:rules?|rulemaking|regulations?|guidance|polic(?:y|ies)|programmes?|programs?|initiative|tariffs?|laws?|acts?|bills?|executive order)\b", re.I)
+
+
+def plant_decision(text, kind, players):
+    """Chain 875 (reader A of nuclear try 6: "approved Holtec's emergency request to remove a tilted fuel assembly" is
+    "not policy at all", and three of the five Policy lines repeated the year's list): a regulator's decision on one
+    company of the Companies table, with no rule, programme or law in it, is that company's event, not policy."""
+    if kind != ev.KINDS[5] or _POLICY_WORDS.search(text or ""):
+        return False
+    return any(re.search(rf"\b{re.escape(k.split()[0])}\b", text or "", re.I)
+               for p in players or [] for k in tb.corp_keys(p.get("name", "")) if k and len(k.split()[0]) >= 4)
 
 
 def opens_with_company(text, name):
