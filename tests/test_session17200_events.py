@@ -665,6 +665,17 @@ class TrySeven(unittest.TestCase):
                          "The queue reached 474 GW by the end of July.")
         self.assertEqual(R._CITED.sub("", "Prices rose, according to the EIA."), "Prices rose, according to the EIA.")
 
+    def test_the_companies_lead_keeps_its_opening_when_its_first_group_goes(self):
+        fact = {"text": "The companies are nuclear and other power producers (Constellation Energy, Vistra Corp.), a utility group "
+                        "(Southern Company), onsite power suppliers (Bloom Energy, VoltaGrid, TAR) and grid software startups "
+                        "(GridCARE, Emerald AI, ThinkLabs AI).", "sources": ["S1"]}
+        players = [{"name": n} for n in ("Southern Company", "Bloom Energy", "VoltaGrid", "TAR", "GridCARE", "ThinkLabs AI")]
+        got = R.named_have_rows(fact, players, lambda *_: None)["text"]
+        self.assertTrue(got.startswith("The companies are a utility group (Southern Company), onsite power suppliers"), got)
+        self.assertNotIn("Constellation", got)
+        self.assertNotIn("Emerald", got)
+        self.assertIn("(GridCARE and ThinkLabs AI)", got)
+
     def test_an_untitled_action_is_not_repeated_under_policy(self):
         src = open(os.path.join(ROOT, "warehouse", "thesis", "run.py"), encoding="utf-8").read()
         self.assertIn('"title": named, "why": ""', src)

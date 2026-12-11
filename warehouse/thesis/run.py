@@ -4653,6 +4653,12 @@ def named_have_rows(fact, players, log):
     again = re.sub(r"([A-Za-z][A-Za-z ,'-]{2,80}?) \(([^()]{3,300})\)", group, text)
     if not gone:
         return fact
+    # chain 875 (reader B of datacenter try 8: the Companies section opened ", a utility group (Southern Company), ...",
+    # its first group, "The companies are nuclear and other power producers (Constellation Energy, Vistra Corp.)", gone
+    # with the words that began the sentence): when the first group goes, the sentence's opening stays
+    opening = re.match(r"((?:The|Its|Their|Those) [\w ,'-]{0,40}?\b(?:are|include|includes)\b) ", text)
+    if again.startswith("\x00") and opening:
+        again = opening.group(1) + " " + re.sub(r"^\x00(?:,\s*(?:and\s+)?|\s+and\s+|\s+)?", "", again)
     again = re.sub(r"(?:,\s*(?:and\s+)?|\s+and\s+|\s+)?\x00", "", again)
     if ") and " not in again:      # the list's last two groups joined again
         # chain 845: "(A and B), and a developer (C)." was written ") and and a developer"; the list's own "and" is taken
