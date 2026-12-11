@@ -16,7 +16,12 @@
 
 ## C. The planner's tables and its cost
 
-- (in progress)
+- **The seven tables are in the live set** (landed 12:42 UTC as `e97c7b879`, loaded 12:47 to 12:50): EIA crude imports by country, LNG exports, retail gasoline and diesel prices, weekly petroleum stocks, retail electricity prices, EIA-860M's operating generators, and the hub price history for CAISO and SPP only. 328,658 rows; each table's live count equals its file's.
+- **Licenses:** EIA is public domain. Of the hub price history, ISO-NE, MISO and NYISO stay out (their terms are not cleared); CAISO and SPP are public.
+- **EIA-860M's generators:** session 19 held this table out of the live set. Your instruction of 11 December overrides that; the change is in `live_set.yaml`, with a note.
+- **Nothing a visitor sees moved:** 0 differences on the 29 live pages after the landing and after the load. Friday's path walked on production after both: every figure the same.
+- **Ask's first example** after the load: 8,927 MW, 9 seconds, USD 0.17.
+- **Under USD 0.05 a question: not reached.** Most of a question's cost is fixed before the planner reads anything: the planner's first call lists every public table (about 22,000 tokens), and its prompt is cached for 5 minutes only. Both sit in files frozen for the SCV review. Two changes after the freeze would cut it: a list of the live tables only, and a one-hour cache (`docs/state/after_freeze.md`, AF8). A lower-effort trial cost more, not less (USD 0.85 for three questions).
 
 ## Spend
 
