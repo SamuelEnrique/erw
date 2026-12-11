@@ -1,0 +1,83 @@
+post | what | per draw: stop I/E/O, pass on I/E/O, says I/E/O | R0 draws | R4 draws | R4 | trade too
+M1 | electric against gasoline, mended (A8) | d1 ..y ... yyy; d2 ..y ... yyy; d3 ..y ... yyy | 0 of 3 | 3 of 3 | forward | no
+M2 | control queue | d1 y.y ... yyx; d2 y.. ... yyx; d3 y.. ... yyy | 0 of 3 | 0 of 3 | dies | no
+M3 | map: the price by state, unchanged (A9) | d1 y.y y.. yyy; d2 yyy y.. yyy; d3 y.y ... yyy | 1 of 3 | 3 of 3 | forward | no
+M4 | Easter, mended (A4) | d1 .yy .yy yyy; d2 .yy .yy yyy; d3 .yy .yy yyy | 0 of 3 | 3 of 3 | forward | no
+M5 | gasoline fell 16%, mended (A2) | d1 ..y ... yyy; d2 ..y ... yyy; d3 yyy ... yyy | 1 of 3 | 3 of 3 | forward | no
+M6 | control Thanksgiving | d1 ..y ... yyy; d2 ..y ..y yyy; d3 .yy ..y yyy | 0 of 3 | 3 of 3 | forward | no
+M7 | wholesale down, household up, mended (B3) | d1 y.. y.. yyy; d2 y.. y.. yyx; d3 y.. y.. yyy | 0 of 3 | 0 of 3 | dies | no
+M8 | map: the bill by state, mended (A1) | d1 y.y ..y yyy; d2 y.y ..y yyy; d3 yyy y.. yyy | 1 of 3 | 3 of 3 | forward | no
+M9 | Christmas lights, mended (A6) | d1 ..y ..y yyy; d2 ..y ..y yyy; d3 ..y ..y yyy | 0 of 3 | 3 of 3 | forward | no
+M10 | New Year's Eve midnight, mended (B4) | d1 .y. ... yyy; d2 .y. ... yyy; d3 .y. ... yyy | 0 of 3 | 0 of 3 | dies | no
+
+means judged 'cannot say' by the mechanical reading:
+  M2 d1 outsider: Cannot say; the divorce line caught me, but "capacity that asked to connect to the grid" means nothing to me.
+  M2 d2 outsider: Cannot say; "capacity that asked to connect to the grid" lost me, something about power projects being cancelled a lot.
+  M7 d2 outsider: Cannot say exactly; "wholesale power markets" tripped me, though it seems some electricity price in California fell while home prices rose.
+
+editor's judgments applied: none
+
+faults named (every 'wrong' that is not 'none'):
+M1 (electric against gasoline, mended (A8)):
+  d1 investor: Average household price flatters home charging where time-of-use or high-price states apply, and it says nothing about purchase price.
+  d1 engineer: A 30 mpg RAV4 is the non-hybrid; against the hybrid at 40 mpg the gap narrows, which the post leaves out.
+  d1 outsider: It's pitched at a Christmas road trip, but on a long trip you'd charge on the road, which it admits costs more.
+  d2 investor: Home-charging only at average prices flatters the EV; the road-charging caveat is a throwaway line.
+  d2 engineer: It uses rated efficiency on a December drive, when cold weather and cabin heat cut EV range noticeably, so the EV figure is flattering.
+  d2 outsider: My Christmas drive is four hours on the highway, so I would be charging on the road, and they admit that costs more without saying how much.
+  d3 investor: The holiday drive is a road trip, yet the headline figure assumes home charging and only waves at fast-charging costs.
+  d3 engineer: An average household price hides that California or New England home charging narrows the gap a lot; otherwise fair.
+  d3 outsider: It never says what the gas price was, and it ignores that the Tesla costs far more to buy.
+M2 (control queue):
+  d1 investor: The divorce comparison is a gimmick, counts couples against megawatts, and the "half of marriages" figure is itself dated and overstated.
+  d1 engineer: The divorce line is a tired, outdated statistic, and queue requests are often speculative placeholders, so "worse than marriage" is an unfair framing of withdrawals.
+  d1 outsider: Comparing marriages to power projects feels like a gimmick, and the half-of-marriages figure is something I've heard is outdated.
+  d2 investor: The divorce line is a shaky stat, and many withdrawals are speculative duplicate filings, not failed projects.
+  d2 engineer: The divorce comparison is a tired, disputed statistic, and withdrawals include speculative duplicate queue positions that were never real projects.
+  d2 outsider: The "half of marriages end in divorce" line is an old figure I have heard is out of date, and comparing it to power projects feels like a gimmick.
+  d3 investor: The divorce line is a shaky statistic, and withdrawals include speculative duplicate queue positions, so "worse" overstates failure.
+  d3 engineer: The divorce comparison is glib: queue requests are often speculative placeholders, so withdrawal is partly by design, and "half of marriages" is itself overstated.
+  d3 outsider: Comparing it to divorce feels like a cheap hook, and I've heard the half-of-marriages number is outdated.
+M3 (map: the price by state, unchanged (A9)):
+  d1 investor: Nothing obviously wrong, though it gives no reason for Connecticut's fall or DC's jump, which is where the story is.
+  d3 outsider: It doesn't tell me what happened in Ohio, which is the one state I care about.
+M4 (Easter, mended (A4)):
+  d2 engineer: This is grid-served demand, so sunny spring Sundays look lower partly because rooftop solar hides load, not just because homes use less.
+  d3 engineer: This is grid-served demand, so behind-the-meter solar on a sunny spring Sunday helps Easter win; "uses the least electricity" overstates it.
+M5 (gasoline fell 16%, mended (A2)):
+  d1 investor: $4.15 to $3.51 is about 15.4%, so "nearly 16%" rounds up a little.
+  d1 engineer: $4.15 to $3.51 is a 15.4% fall, so "nearly 16%" rounds up, and much of the fall just undoes the September run-up.
+  d2 investor: $4.15 to $3.51 is a 15.4% fall, so "nearly 16%" is a stretch.
+  d2 engineer: $4.15 to $3.51 is a 15.4% fall, so "nearly 16%" rounds up generously.
+  d3 investor: It gives no cause, so the reader cannot tell whether this is crude, refining margins or demand.
+  d3 engineer: Counting "times" from overlapping four-week windows depends on how episodes are grouped; minor.
+M6 (control Thanksgiving):
+  d1 investor: Ovens are asserted as the cause without evidence; holiday office and industrial shutdowns change the shape too.
+  d1 engineer: Crediting the shift to ovens is a guess the load chart cannot carry; lost commercial load and summing across time zones matter as much.
+  d1 outsider: It assumes the ovens cause it, and plenty of people cook with gas.
+  d2 investor: It does not say which years the pattern comes from.
+  d2 engineer: Crediting ovens is a guess; the shape changes mostly because commercial and industrial load drops, and a summed national curve smears time zones.
+  d2 outsider: Lots of people cook with gas ovens, so I am not sure the ovens alone explain it.
+  d3 investor: The ovens explanation is asserted, not shown, and it does not say whether the peak is higher or lower.
+  d3 engineer: Crediting ovens is a guess the chart cannot carry; commercial load vanishing and the evening peak sagging matter too, and the time zone is unstated.
+  d3 outsider: It assumes it's the ovens; it could just be that people aren't at work.
+M7 (wholesale down, household up, mended (B3)):
+  d1 investor: "Follows the market slowly" understates it; California retail is driven mostly by wildfire, transmission and policy costs, not lagged wholesale.
+  d1 engineer: "Follows the market slowly" is misleading; California retail rates are driven by wildfire, transmission and contract costs, not a lagged wholesale price.
+  d2 investor: Calling it a lag undersells it; California retail rates are driven mainly by wires and wildfire costs, not delayed market prices.
+  d2 engineer: "Follows the market slowly" implies retail will catch down, when California rates are driven mostly by wires, wildfire and policy costs, not lagged energy prices.
+  d3 investor: Saying household prices "follow the market slowly" implies they will catch up, when in California wires and wildfire costs dominate.
+  d3 engineer: "Follows the market slowly" misleads: California rates are driven by wildfire, wires and policy costs, not by lagged energy prices.
+M8 (map: the bill by state, mended (A1)):
+  d1 engineer: Bills mix price with weather-driven usage, so a state's rise or fall says little about rates alone, though the post does say so.
+  d2 investor: Mixing price and usage makes the bill change hard to read, since weather alone moves usage.
+  d2 engineer: Year-over-year bills mix price with weather-driven use; it says so, but a mild or harsh year can swing a state either way.
+  d2 outsider: It does not show Ohio, and the note about which states are missing figures made it harder to read.
+  d3 investor: "46 of the 48 states" is confusing at a glance, and DC's place in it is unclear.
+  d3 outsider: It doesn't say Ohio, and the bit about missing states is confusing.
+M9 (Christmas lights, mended (A6)):
+M10 (New Year's Eve midnight, mended (B4)):
+  d1 investor: One ordinary night as the comparison is thin, and an East Coast midnight is only part of a four-time-zone country.
+  d1 engineer: One New Year's Eve against one ordinary night is a thin basis, and summing the Lower 48 blurs a single time zone's midnight.
+  d2 engineer: One night against one ordinary night is a thin comparison, and weather differences could account for part of the slower decline.
+  d3 engineer: Hourly data cannot show a jump at the stroke of midnight; any short spike would be averaged away.
