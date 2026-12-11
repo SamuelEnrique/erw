@@ -3123,6 +3123,18 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             for t in supply:
                 log(f"  trend {t['n']} ({t['title']!r}): its series is of power plants, the supply side, in a niche about loads; left out of the report")
             trends = [dict(t, n=i) for i, t in enumerate([t for t in trends if t not in supply], 1)]
+    # chain 875 (both readers of nuclear try 7: "two of the three trends measure the whole fleet, not the niche", the
+    # reactors operating and the fleet's capacity factor, in a report on restarts and uprates; the brief asks that each
+    # series bear on this niche rather than on a neighbouring subject): for a niche about a part of a fleet, a trend
+    # drawn from a series of the whole fleet is left out while a trend of the niche's own series stays drawn. It runs
+    # before the rule of one measure counted twice below, so the niche's own megawatts stay beside its count when the
+    # fleet's series go (try 8 first ran it after, and kept one trend: both readers of try 7 asked for the megawatts)
+    if re.search(PART_OF_FLEET, niche, re.I):
+        whole = [t for t in trends if t["series"] and whole_fleet(t["series"]["id"])]
+        if whole and any(t["series"] and t not in whole for t in trends):
+            for t in whole:
+                log(f"  trend {t['n']} ({t['title']!r}): its series is of the whole fleet, a neighbouring subject of a niche about a part of it; left out of the report")
+            trends = [dict(t, n=i) for i, t in enumerate([t for t in trends if t not in whole], 1)]
     # chain 845 (both readers of nuclear try 4: "trends 1 and 2 are one flat fact drawn twice", the megawatts thermal
     # and the count of the same approvals): of two trends drawn from one table and one entity whose variables differ
     # only in how the same thing is counted, the first stays, when two trends still stand without the second
@@ -3140,16 +3152,6 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             trends = [x for x in trends if x is not t]
     if twice:
         trends = [dict(t, n=i) for i, t in enumerate(trends, 1)]
-    # chain 875 (both readers of nuclear try 7: "two of the three trends measure the whole fleet, not the niche", the
-    # reactors operating and the fleet's capacity factor, in a report on restarts and uprates; the brief asks that each
-    # series bear on this niche rather than on a neighbouring subject): for a niche about a part of a fleet, a trend
-    # drawn from a series of the whole fleet is left out while a trend of the niche's own series stays drawn
-    if re.search(PART_OF_FLEET, niche, re.I):
-        whole = [t for t in trends if t["series"] and whole_fleet(t["series"]["id"])]
-        if whole and any(t["series"] and t not in whole for t in trends):
-            for t in whole:
-                log(f"  trend {t['n']} ({t['title']!r}): its series is of the whole fleet, a neighbouring subject of a niche about a part of it; left out of the report")
-            trends = [dict(t, n=i) for i, t in enumerate([t for t in trends if t not in whole], 1)]
     drawn = [t for t in trends if t["series"]]
     if len(drawn) >= MIN_DRAWN and len(drawn) < len(trends):
         for t in trends:
