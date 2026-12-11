@@ -67,3 +67,4 @@ Samuel's start line (10 December 2026): model spend cap USD 5, his approval of 1
 - 05:28: gate J's suite passed (13,118 tests); build and check-values next.
 - 05:57: BW66 to BW73 mended; tests, sixty (c08 now gasoline alone, as asked), seven twenties and the type-back checked.
 - 06:04 to 06:08: task/c840-D merged as f65b540cb (run 48722978821); Vercel success 06:08; c840-J-after, 0 differences on 29 pages.
+- 06:08: gate K started on 83f95b92 (BW66 to BW73).
