@@ -1,0 +1,50 @@
+coverage.csv tables 718
+  by license {'public': 601, 'internal': 117}
+  rows by license {'public': 176574211, 'internal': 24351799} total 200926010
+  public share of tables 83.7%
+  public share of rows 87.9%
+  by license and tier {('public', 'source'): 483, ('public', 'derived'): 96, ('internal', 'source'): 99, ('internal', 'derived'): 7, ('public', 'model_extracted'): 22, ('internal', 'model_extracted'): 11}
+  by license and derived {('public', 'no'): 526, ('public', 'yes'): 75, ('internal', 'no'): 113, ('internal', 'yes'): 4}
+  validator_status {'pass': 715, 'pass, 1 warnings': 3}
+  with an interval (series) or not {('public', 'series'): 593, ('public', 'entities or events'): 8, ('internal', 'series'): 116, ('internal', 'entities or events'): 1}
+  public tables naming a source_report 601
+sources.csv sources 774
+  distinct publishers 310
+  sources by license {'internal': 190, 'public': 584}
+  publishers with a public source 156
+  sources with no license 0
+paused_sources.csv rows 2 ['miso', 'vascc']
+tests/test_*.py files 1818
+  def test_ functions 13220
+platform-tools.md tool rows 31
+  status {'yes': 6, 'partial': 19, 'no': 2, 'planned': 4}
+warehouse/analysis/findings modules 24
+warehouse/analysis/research question modules (q_*.py) 37
+package/tests test files 8 def test_ functions 76
+site/lib/release.ts addresses 91 live: ['/demos', '/demos/battery', '/demos/network', '/demos/datacenter']
+warehouse/connectors .py files 482
+docs/methods notes 635
+warehouse/output csv files on this machine 8
+coverage.csv last commit 864637d5c 2026-12-11 17:17:17 +0000
+
+part 2: provenance on every row
+scope public tables 601 rows 170214558
+  source        column present 601 | filled on every row 601 (100.0% of rows) | partly   0 | empty   0 | no count 0
+  source_url    column present 571 | filled on every row 571 ( 56.9% of rows) | partly   0 | empty   0 | no count 0
+  retrieved_at  column present 557 | filled on every row 557 ( 56.9% of rows) | partly   0 | empty   0 | no count 0
+  vintage       column present 534 | filled on every row 214 ( 18.3% of rows) | partly   8 | empty 312 | no count 0
+  license       column present   3 | filled on every row   3 (  0.1% of rows) | partly   0 | empty   0 | no count 0
+  source, source_url and retrieved_at all filled on every row: 557 tables, 56.9% of rows
+  those three and vintage all filled on every row: 214 tables, 18.3% of rows
+  largest public tables with no retrieved_at column: eia930_ba_supply_hourly (9142846), eia930_ba_demand_hourly (7834892), eia930_region_fuel_hourly (7511587), eia930_forecast_error_hourly (4797750), eia930_region_hourly (3065858), eia930_ba_interchange_hourly_2019 (2649713)
+  rows of the public tables with no retrieved_at column: 73378083 (43.1%)
+  read dates of the metadata files: earliest 2026-11-20 latest 2026-11-30
+scope all tables 718 rows 194550434
+  source        column present 718 | filled on every row 718 (100.0% of rows) | partly   0 | empty   0 | no count 0
+  source_url    column present 688 | filled on every row 688 ( 62.3% of rows) | partly   0 | empty   0 | no count 0
+  retrieved_at  column present 666 | filled on every row 666 ( 61.9% of rows) | partly   0 | empty   0 | no count 0
+  vintage       column present 632 | filled on every row 277 ( 26.3% of rows) | partly   9 | empty 346 | no count 0
+  license       column present   3 | filled on every row   3 (  0.1% of rows) | partly   0 | empty   0 | no count 0
+  source, source_url and retrieved_at all filled on every row: 666 tables, 61.9% of rows
+  those three and vintage all filled on every row: 277 tables, 26.3% of rows
+  read dates of the metadata files: earliest 2026-11-20 latest 2026-11-30
