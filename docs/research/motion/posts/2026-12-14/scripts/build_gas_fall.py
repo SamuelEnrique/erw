@@ -120,7 +120,7 @@ def main():
         "from": 105, "to": 225, "start": 0.0, "readout": True,
         # each earlier spell named by its year, under the line (their falls are in ../data/gas_weekly.csv and the source line)
         "notes": [{"i": idx["2005-11-07"], "series": 0, "at": "plot", "px": 0.47, "py": 0.97, "anchor": "center", "text": ["2005, 2006, 2008"]},
-                  {"i": idx["2015-01-05"], "series": 0, "at": "plot", "px": round(px(idx["2015-01-05"], n), 3), "py": 0.97, "anchor": "center", "text": ["2015"]},
+                  {"i": idx["2015-01-05"], "series": 0, "at": "plot", "px": round(px(idx["2015-01-05"], n), 3), "py": 0.97, "anchor": "center", "text": ["2014-15"]},
                   {"i": idx["2020-04-06"], "series": 0, "at": "plot", "px": round(px(idx["2020-04-06"], n), 3), "py": 0.97, "anchor": "center", "text": ["2020"]}],
     }
     assert [d[:4] for d in spells] == ["2005", "2006", "2008", "2015", "2020"], spells
