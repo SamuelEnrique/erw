@@ -1,0 +1,17 @@
+(node:4912) [DEP0205] DeprecationWarning: `module.register()` is deprecated. Use `module.registerHooks()` instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:4912) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///C:/Users/lossa/Documents/erw-c890/site/lib/chat/ask.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to \\?\C:\Users\lossa\Documents\erw-c890\site\package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[erw] cost ledger: Supabase site_api_calls: HTTP 401 {"code":"42501","details":null,"hint":"Grant the required privileges to the current role with: GRANT INSERT ON public.site_api_calls TO anon;","message":"permission denied for table site_api_calls"}
+[erw] cost ledger: Supabase site_api_calls: HTTP 401 {"code":"42501","details":null,"hint":"Grant the required privileges to the current role with: GRANT INSERT ON public.site_api_calls TO anon;","message":"permission denied for table site_api_calls"}
+[erw] cost ledger: Supabase site_api_calls: HTTP 401 {"code":"42501","details":null,"hint":"Grant the required privileges to the current role with: GRANT INSERT ON public.site_api_calls TO anon;","message":"permission denied for table site_api_calls"}
+[erw] cost ledger: Supabase site_api_calls: HTTP 401 {"code":"42501","details":null,"hint":"Grant the required privileges to the current role with: GRANT INSERT ON public.site_api_calls TO anon;","message":"permission denied for table site_api_calls"}
+[erw] cost ledger: Supabase site_api_calls: HTTP 401 {"code":"42501","details":null,"hint":"Grant the required privileges to the current role with: GRANT INSERT ON public.site_api_calls TO anon;","message":"permission denied for table site_api_calls"}
+M5b general not_in_warehouse calls 4 cost 0.0607 10.9s
+[erw] cost ledger: Supabase site_api_calls: HTTP 401 {"code":"42501","details":null,"hint":"Grant the required privileges to the current role with: GRANT INSERT ON public.site_api_calls TO anon;","message":"permission denied for table site_api_calls"}
+[erw] cost ledger: Supabase site_api_calls: HTTP 401 {"code":"42501","details":null,"hint":"Grant the required privileges to the current role with: GRANT INSERT ON public.site_api_calls TO anon;","message":"permission denied for table site_api_calls"}
+[erw] cost ledger: Supabase site_api_calls: HTTP 401 {"code":"42501","details":null,"hint":"Grant the required privileges to the current role with: GRANT INSERT ON public.site_api_calls TO anon;","message":"permission denied for table site_api_calls"}
+M7 general not_in_warehouse calls 2 cost 0.0473 7.3s
+asked 2 of 2; the run's cost USD 0.1080

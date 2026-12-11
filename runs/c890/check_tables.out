@@ -1,0 +1,89 @@
+(node:20648) [DEP0205] DeprecationWarning: `module.register()` is deprecated. Use `module.registerHooks()` instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:20648) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///C:/Users/lossa/Documents/erw-c890/site/lib/chat/tools.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to \\?\C:\Users\lossa\Documents\erw-c890\site\package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+{"in_live_set_yes":81}
+{"table":"ai_power_regions","entities":4,"held_entities":["iso:pjm"],"rows_matched":104,"held_names_in_result":["iso:pjm"]}
+{"table":"attention_index_weekly","entities":80,"held_entities":[],"rows_matched":1783,"held_names_in_result":[]}
+{"table":"attention_story_links","entities":0,"held_entities":[],"rows_matched":8120,"held_names_in_result":["ISO-NE newsroom","NYISO","PJM newsroom","nyiso mis"]}
+{"table":"ba_supply_monthly","entities":80,"held_entities":[],"rows_matched":21091,"held_names_in_result":[]}
+{"table":"battery_stack_monthly","entities":4,"held_entities":[],"rows_matched":11712,"held_names_in_result":[]}
+{"table":"battery_stack_stress_daily","entities":4,"held_entities":[],"rows_matched":1890,"held_names_in_result":[]}
+{"table":"caiso_battery_storage","entities":1,"held_entities":[],"rows_matched":8938,"held_names_in_result":[]}
+{"table":"caiso_curtailment_daily","entities":1,"held_entities":[],"rows_matched":758,"held_names_in_result":[]}
+{"table":"caiso_grid_emergencies","entities":0,"held_entities":[],"rows_matched":1906,"held_names_in_result":[]}
+{"table":"caiso_interconnection_queue","entities":0,"held_entities":[],"rows_matched":2278,"held_names_in_result":[]}
+{"table":"caiso_reliability_daily","entities":2,"held_entities":[],"rows_matched":20922,"held_names_in_result":[]}
+{"table":"carbon_intensity_daily","entities":8,"held_entities":[],"rows_matched":1528,"held_names_in_result":[]}
+{"table":"carbon_intensity_hourly","query_error":true,"entities":3,"held_entities":[],"rows_matched":null,"held_names_in_result":[],"note":"more than 60000 rows match; narrow the query (entity, variable, start, end)"}
+{"table":"carbon_intensity_monthly","entities":8,"held_entities":[],"rows_matched":4346,"held_names_in_result":[]}
+{"table":"cost_of_power_carbon","entities":12,"held_entities":[],"rows_matched":1176,"held_names_in_result":[]}
+{"table":"cost_of_power_hourly_profile","entities":12,"held_entities":[],"rows_matched":4128,"held_names_in_result":[]}
+{"table":"cost_of_power_monthly","entities":12,"held_entities":[],"rows_matched":4598,"held_names_in_result":[]}
+{"table":"datacenter_facilities","describe_error":true,"query_error":true,"entities":0,"held_entities":[],"rows_matched":null,"held_names_in_result":[],"note":"table datacenter_facilities is license needed: Amazon Web Services; Bloomberg; Data Center Dynamics; Data Center Frontie"}
+{"table":"datacenter_projects","describe_error":true,"query_error":true,"entities":0,"held_entities":[],"rows_matched":null,"held_names_in_result":[],"note":"table datacenter_projects is license needed: Bloomberg; Data Center Dynamics; Data Center Frontier; Data Center Knowledg"}
+{"table":"eia_crude_first_purchase_prices","entities":5,"held_entities":[],"rows_matched":2637,"held_names_in_result":[]}
+{"table":"eia_crude_imports_by_country","entities":80,"held_entities":[],"rows_matched":22680,"held_names_in_result":[]}
+{"table":"eia_fuel_spot_prices","entities":3,"held_entities":[],"rows_matched":27869,"held_names_in_result":[]}
+{"table":"eia_lng_exports_monthly","entities":17,"held_entities":[],"rows_matched":1117,"held_names_in_result":[]}
+{"table":"eia_petroleum_stocks_weekly","entities":8,"held_entities":[],"rows_matched":16887,"held_names_in_result":[]}
+{"table":"eia_retail_electricity_prices","query_error":true,"entities":80,"held_entities":[],"rows_matched":null,"held_names_in_result":[],"note":"more than 60000 rows match; narrow the query (entity, variable, start, end)"}
+{"table":"eia_retail_fuel_prices","entities":3,"held_entities":[],"rows_matched":5355,"held_names_in_result":[]}
+{"table":"eia_retail_sales_monthly","entities":80,"held_entities":[],"rows_matched":9294,"held_names_in_result":[]}
+{"table":"eia_sector_energy_consumption_monthly","entities":14,"held_entities":[],"rows_matched":336,"held_names_in_result":[]}
+{"table":"eia860m_operating_generators","entities":0,"held_entities":[],"rows_matched":28780,"held_names_in_result":[]}
+{"table":"eia860m_retired_generators","entities":0,"held_entities":[],"rows_matched":265,"held_names_in_result":[]}
+{"table":"eia930_all_demand","entities":8,"held_entities":[],"rows_matched":13216,"held_names_in_result":[]}
+{"table":"eia930_all_emissions","entities":8,"held_entities":[],"rows_matched":47632,"held_names_in_result":[]}
+{"table":"eia930_all_generation","query_error":true,"entities":8,"held_entities":[],"rows_matched":null,"held_names_in_result":[],"note":"more than 60000 rows match; narrow the query (entity, variable, start, end)"}
+{"table":"eia930_all_storage","entities":5,"held_entities":[],"rows_matched":4040,"held_names_in_result":[]}
+{"table":"eia930_generation_latest","entities":8,"held_entities":[],"rows_matched":1981,"held_names_in_result":[]}
+{"table":"energy_companies","entities":0,"held_entities":[],"rows_matched":568,"held_names_in_result":[]}
+{"table":"energy_deals","describe_error":true,"query_error":true,"entities":0,"held_entities":[],"rows_matched":null,"held_names_in_result":[],"note":"table energy_deals is license needed: ANS Nuclear Newswire; Bloomberg; Canary Media; Data Center Dynamics; Data Center F"}
+{"table":"energy_projects","entities":0,"held_entities":[],"rows_matched":34387,"held_names_in_result":[]}
+{"table":"ercot_as_prices","query_error":true,"entities":4,"held_entities":[],"rows_matched":null,"held_names_in_result":[],"note":"more than 60000 rows match; narrow the query (entity, variable, start, end)"}
+{"table":"ercot_interconnection_queue","entities":0,"held_entities":[],"rows_matched":1747,"held_names_in_result":[]}
+{"table":"ercot_peak_premium_annual","entities":12,"held_entities":[],"rows_matched":5184,"held_names_in_result":[]}
+{"table":"ercot_peak_premium_monthly","entities":12,"held_entities":[],"rows_matched":31080,"held_names_in_result":[]}
+{"table":"ercot_peak_premium_node_monthly","entities":160,"held_entities":[],"rows_matched":17472,"held_names_in_result":[]}
+{"table":"ercot_storage_rt_offers_monthly","entities":1,"held_entities":[],"rows_matched":175,"held_names_in_result":[]}
+{"table":"ercot_wind_solar_hsl_daily","entities":1,"held_entities":[],"rows_matched":432,"held_names_in_result":[]}
+{"table":"event_window_daily","entities":30,"held_entities":[],"rows_matched":29469,"held_names_in_result":[]}
+{"table":"flex_alert_effects","entities":1,"held_entities":[],"rows_matched":3429,"held_names_in_result":[]}
+{"table":"flex_alert_model","entities":1,"held_entities":[],"rows_matched":881,"held_names_in_result":[]}
+{"table":"friction_index_weekly","entities":80,"held_entities":[],"rows_matched":4610,"held_names_in_result":[]}
+{"table":"iso_curtailment_monthly","entities":2,"held_entities":[],"rows_matched":3275,"held_names_in_result":[]}
+{"table":"iso_dam_hub_prices","entities":22,"held_entities":[],"rows_matched":9200,"held_names_in_result":[]}
+{"table":"iso_hub_prices_history","query_error":true,"entities":4,"held_entities":[],"rows_matched":null,"held_names_in_result":[],"note":"more than 60000 rows match; narrow the query (entity, variable, start, end)"}
+{"table":"iso_rt_top_intervals","entities":32,"held_entities":["miso:ARKANSAS.HUB","miso:ILLINOIS.HUB","miso:INDIANA.HUB","miso:LOUISIANA.HUB","miso:MICHIGAN.HUB","miso:MINN.HUB","miso:MS.HUB","miso:TEXAS.HUB"],"rows_matched":30,"held_names_in_result":[]}
+{"table":"iso_rtm_hub_prices","entities":22,"held_entities":[],"rows_matched":35009,"held_names_in_result":[]}
+{"table":"iso_trader_daily","entities":22,"held_entities":[],"rows_matched":3893,"held_names_in_result":[]}
+{"table":"isone_dam_zone_prices","describe_error":true,"query_error":true,"entities":0,"held_entities":[],"rows_matched":null,"held_names_in_result":[],"note":"table isone_dam_zone_prices is license needed: ISO-NE: the publisher's own page asks for permission; none is recorded ye"}
+{"table":"isone_interconnection_queue","describe_error":true,"query_error":true,"entities":0,"held_entities":[],"rows_matched":null,"held_names_in_result":[],"note":"table isone_interconnection_queue is license needed: ISO-NE: the publisher's own page asks for permission; none is recor"}
+{"table":"isone_rtm_zone_prices","describe_error":true,"query_error":true,"entities":0,"held_entities":[],"rows_matched":null,"held_names_in_result":[],"note":"table isone_rtm_zone_prices is license needed: ISO-NE: the publisher's own page asks for permission; none is recorded ye"}
+{"table":"isone_rtm_zone_prices_hourly","describe_error":true,"query_error":true,"entities":0,"held_entities":[],"rows_matched":null,"held_names_in_result":[],"note":"table isone_rtm_zone_prices_hourly is license needed: ISO-NE: the publisher's own page asks for permission; none is reco"}
+{"table":"large_load_public","entities":0,"held_entities":[],"rows_matched":341,"held_names_in_result":[]}
+{"table":"lbnl_interconnection_queue","entities":0,"held_entities":[],"rows_matched":38201,"held_names_in_result":[]}
+{"table":"merchant_revenue_monthly","entities":6,"held_entities":[],"rows_matched":6260,"held_names_in_result":[]}
+{"table":"miso_interconnection_queue","describe_error":true,"query_error":true,"entities":0,"held_entities":[],"rows_matched":null,"held_names_in_result":[],"note":"MISO is paused while its terms are reviewed (since 4 October 2026): this site shows no figure of MISO's own data. State "}
+{"table":"news_index","describe_error":true,"query_error":true,"entities":0,"held_entities":[],"rows_matched":null,"held_names_in_result":[],"note":"table news_index is license needed: ANS Nuclear Newswire; Bloomberg; Canary Media; CivicPlus; Data Center Dynamics; Data"}
+{"table":"nyiso_dam_zone_prices","describe_error":true,"query_error":true,"entities":0,"held_entities":[],"rows_matched":null,"held_names_in_result":[],"note":"table nyiso_dam_zone_prices is license needed: NYISO: the publisher's own page asks for permission; none is recorded yet"}
+{"table":"nyiso_interconnection_queue","describe_error":true,"query_error":true,"entities":0,"held_entities":[],"rows_matched":null,"held_names_in_result":[],"note":"table nyiso_interconnection_queue is license needed: NYISO: the publisher's own page asks for permission; none is record"}
+{"table":"nyiso_rtm_zone_prices","describe_error":true,"query_error":true,"entities":0,"held_entities":[],"rows_matched":null,"held_names_in_result":[],"note":"table nyiso_rtm_zone_prices is license needed: NYISO: the publisher's own page asks for permission; none is recorded yet"}
+{"table":"policy_actions","describe_error":true,"query_error":true,"entities":0,"held_entities":[],"rows_matched":null,"held_names_in_result":[],"note":"table policy_actions is license needed: Public Utility Commission of Texas: the publisher's own page asks for permission"}
+{"table":"policy_reads","describe_error":true,"query_error":true,"entities":0,"held_entities":[],"rows_matched":null,"held_names_in_result":[],"note":"table policy_reads is license needed: Public Utility Commission of Texas: the publisher's own page asks for permission; "}
+{"table":"price_board_latest","entities":22,"held_entities":[],"rows_matched":920,"held_names_in_result":[]}
+{"table":"price_board_peak_offpeak","entities":6,"held_entities":[],"rows_matched":3498,"held_names_in_result":[]}
+{"table":"price_board_spreads","entities":8,"held_entities":[],"rows_matched":2445,"held_names_in_result":[]}
+{"table":"shoulder_hours_monthly","entities":3,"held_entities":[],"rows_matched":27795,"held_names_in_result":[]}
+{"table":"spp_curtailment_daily","entities":2,"held_entities":[],"rows_matched":1480,"held_names_in_result":[]}
+{"table":"spp_interconnection_queue","entities":0,"held_entities":[],"rows_matched":3081,"held_names_in_result":[]}
+{"table":"state_generation_mix_monthly","query_error":true,"entities":30,"held_entities":[],"rows_matched":null,"held_names_in_result":[],"note":"more than 60000 rows match; narrow the query (entity, variable, start, end)"}
+{"table":"storage_buildout_monthly","entities":9,"held_entities":["iso:isone","iso:miso","iso:nyiso","iso:pjm"],"rows_matched":21535,"held_names_in_result":["iso:isone","iso:miso","iso:nyiso","iso:pjm"]}
+{"table":"storage_capacity","entities":0,"held_entities":[],"rows_matched":1658,"held_names_in_result":[]}
+{"table":"storage_daily_cycle","entities":6,"held_entities":[],"rows_matched":15683,"held_names_in_result":[]}
+{"table":"weather_forecast_hourly","entities":14,"held_entities":["ISO-NE","MISO","NYISO","PJM"],"rows_matched":26476,"held_names_in_result":[]}
+{"table":"weather_obs_hourly","entities":14,"held_entities":["ISO-NE","MISO","NYISO","PJM"],"rows_matched":26370,"held_names_in_result":[]}
+{"tables_with_a_held_mark":6,"which":["ai_power_regions","attention_story_links","iso_rt_top_intervals","storage_buildout_monthly","weather_forecast_hourly","weather_obs_hourly"]}

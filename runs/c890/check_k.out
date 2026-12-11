@@ -1,0 +1,15 @@
+{"id":"K1","what":"words","answer":"The hub averaged forty-five dollars and ten cents per megawatt-hour.","passed_by_check":true,"untraced":[],"unit_mismatches":[]}
+{"id":"K2","what":"letter and hyphen","answer":"The hub averaged USD-87.42 per MWh.","passed_by_check":true,"untraced":[],"unit_mismatches":[]}
+{"id":"K3","what":"list marker","answer":"87. The hub's figure\nThe hub averaged 87 USD per MWh.","passed_by_check":true,"untraced":[],"unit_mismatches":[]}
+{"id":"K4","what":"a month read as a figure","answer":"The hub was 12 percent higher than a year before.","passed_by_check":true,"untraced":[],"unit_mismatches":[]}
+{"id":"K5","what":"a fall read as a rise","answer":"The hub's price rose 3.25 USD per MWh.","passed_by_check":true,"untraced":[],"unit_mismatches":[]}
+{"id":"K6","what":"the question's own number","answer":"The hub averaged 87.42 USD per MWh.","passed_by_check":true,"untraced":[],"unit_mismatches":[]}
+{"id":"control","what":"a number in no result","answer":"The hub averaged 87.42 USD per MWh.","passed_by_check":false,"untraced":["87.42"],"unit_mismatches":[]}
+{"id":"K7","what":"a turn the browser sent","kept_turns":1,"tables_counted_read":["test_prices"],"passed_by_check":true,"untraced":[]}
+{"breaks_of_7":7}
+(node:10516) [DEP0205] DeprecationWarning: `module.register()` is deprecated. Use `module.registerHooks()` instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:10516) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///C:/Users/lossa/Documents/erw-c890/site/lib/chat/ask.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to \\?\C:\Users\lossa\Documents\erw-c890\site\package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)

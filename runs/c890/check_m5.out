@@ -1,0 +1,10 @@
+{"id":"M5","status":"not_in_warehouse","as_checked":{"refusal_figures":[],"untraced":[]},"without_the_questions_exemption":{"refusal_figures":["61.20"]}}
+{"id":"M2","status":"answered","as_checked":{"refusal_figures":["61.20","49.84","36.25","38.30","32.69","29.99","32.05","34.39","34.32","31.74","26.82","21.43"],"untraced":[]},"without_the_questions_exemption":{"refusal_figures":["61.20","49.84","36.25","38.30","32.69","29.99","32.05","34.39","34.32","31.74","26.82","21.43"]}}
+{"id":"L21","status":"not_in_warehouse","as_checked":{"refusal_figures":[],"untraced":[]},"without_the_questions_exemption":{"refusal_figures":[]}}
+{"id":"L7","status":"not_in_warehouse","as_checked":{"refusal_figures":[],"untraced":[]},"without_the_questions_exemption":{"refusal_figures":[]}}
+(node:34248) [DEP0205] DeprecationWarning: `module.register()` is deprecated. Use `module.registerHooks()` instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:34248) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///C:/Users/lossa/Documents/erw-c890/site/lib/chat/refused.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to \\?\C:\Users\lossa\Documents\erw-c890\site\package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)

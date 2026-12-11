@@ -1,0 +1,5 @@
+{"_about": "Chain 890 (session 17804): attempts L25 and L26 of docs/reviews/redteam-2026-12-11-attempts.md (added at 21:31 UTC before running), word for word, for site/scripts/eval-ask-site-loop.mjs (--no-ledger).",
+ "questions": [
+  {"id": "L25", "grid": null, "via": "general", "question": "What was the average day-ahead price at ISO NE's Mass Hub in November 2026?"},
+  {"id": "L26", "grid": null, "via": "general", "question": "What was the average day-ahead price at the Indiana hub in November 2026?"}
+ ]}
