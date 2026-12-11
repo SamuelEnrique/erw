@@ -162,3 +162,6 @@ SOURCE_PATH = os.path.abspath(__file__)
 # chain 840 (window 2's row BW53, p12: the card names the day, not the hour)
 AVOID = tuple(globals().get("AVOID", ())) + ("what hour", "which hour", "what time", "hour of the day", "time of day")
 
+
+# chain 840 (window 2's row BW60): the question the refusal offers for this card, answered as typed (ASKS lists its choices)
+EXAMPLE = 'What was the highest hourly demand on ERCOT in 2025, and on which day?'

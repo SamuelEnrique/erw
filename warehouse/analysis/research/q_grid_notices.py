@@ -51,6 +51,19 @@ def kinds_named(q):
     return None, None
 
 
+def covered_from(table, d, in_dir):
+    """The first year the source covers (chain 840, window 2's row BW61): the header's "Coverage: ... from YYYY" where it says
+    so (ERCOT's news releases from 2010), else the year of the first notice held (CAISO's report begins in 1998)."""
+    with open(os.path.join(in_dir_of(in_dir), table + ".csv"), encoding="utf-8", errors="replace") as f:
+        for line in f:
+            if not line.startswith("#"):
+                break
+            m = re.match(r"#\s*Coverage:.*?\bfrom ((?:19|20)\d\d)\b", line)
+            if m:
+                return int(m.group(1))
+    return int(str(d["event_date"].dropna().min())[:4]) if len(d) else None
+
+
 def covered_to(table, d, in_dir):
     """The last day the source covers: CAISO's report revision date in the header, else the newest read of the rows."""
     with open(os.path.join(in_dir_of(in_dir), table + ".csv"), encoding="utf-8", errors="replace") as f:
@@ -90,6 +103,9 @@ def compute(in_dir=None, question=None):
     else:
         per = pd.Period(str(upto.year - 1 if upto < pd.Timestamp(upto.year, 12, 31) else upto.year), "Y")
     label = per.strftime("%B %Y") if month else str(per.year)
+    first = covered_from(table, d, in_dir)
+    if first is not None and per.end_time.year < first:
+        raise NoData(f"{'CAISO' if grid == 'CAISO' else 'ERCOT'}'s source as held begins in {first}, so {label} is not covered; a year before a source begins is not counted as quiet")
     if per.end_time.normalize() > upto:
         raise NoData(f"the source is covered to {upto.strftime('%d %B %Y').lstrip('0')}, so {label} is not whole in it; a period not covered is not counted as quiet")
     g = d[(d["event_date"] >= per.start_time.strftime("%Y-%m-%d")) & (d["event_date"] <= per.end_time.strftime("%Y-%m-%d"))].sort_values(["event_date", "event_type"])
@@ -134,7 +150,7 @@ def card(rows, meta, n):
                f"In {meta['label']}, {src} {'gives' if meta['grid'] == 'CAISO' else 'give'} {fmt(n['notice_days'], 0)} {k} notice-day"
                f"{'s' if n['notice_days'] != 1 else ''}, on {fmt(n['days'], 0)} day{'s' if n['days'] != 1 else ''}")
     elif not n["notice_days"]:
-        sub = f"{src} lists no notice in {meta['label']}"
+        sub = f"{src} {'lists' if meta['grid'] == 'CAISO' else 'list'} no notice in {meta['label']}"
     else:
         top = ", ".join(f"{WORDS.get(n[f'kind{i}'], n[f'kind{i}'].replace('_', ' '))} {n[f'kind{i}_count']}" for i in (1, 2, 3) if f"kind{i}" in n)
         sub = (f"In {meta['label']}, {src} give {fmt(n['notice_days'], 0)} notice-days, on {fmt(n['days'], 0)} days; by kind, {top}"
@@ -187,3 +203,7 @@ SOURCE_PATH = os.path.abspath(__file__)
 
 # chain 840 (window 2's rows BW37 and BW39): one word turned; BW39: notices issued, not cancelled
 AVOID = tuple(globals().get("AVOID", ())) + ("cancel",)
+
+
+# chain 840 (window 2's row BW60): the question the refusal offers for this card, answered as typed (ASKS lists its choices)
+EXAMPLE = 'How many grid emergency notices did CAISO issue in 2022, by kind?'

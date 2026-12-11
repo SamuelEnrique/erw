@@ -140,3 +140,6 @@ AVOID = tuple(globals().get("AVOID", ())) + ("not yet", "not drawing", "projects
 # chain 840 (window 2's row BW53, p20: money spent is not the load drawn)
 AVOID = tuple(globals().get("AVOID", ())) + ("spend", "spent", "spending", "investment", "invested", "dollars", "usd", "construction")
 
+
+# chain 840 (window 2's row BW60): the question the refusal offers for this card, answered as typed (ASKS lists its choices)
+EXAMPLE = 'How much of the large load ERCOT has approved to energize was drawing power at its joint peak, in the latest report and a year before?'

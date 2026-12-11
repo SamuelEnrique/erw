@@ -61,14 +61,15 @@ def numbers(rows):
     a, b = rows[0], rows[1]
     return {"year_a": a["year"], "premium_a": a["premium_usd_mwh"], "year_b": b["year"], "premium_b": b["premium_usd_mwh"],
             "change_usd": round(b["premium_usd_mwh"] - a["premium_usd_mwh"], 4),
-            "change_pct": round((b["premium_usd_mwh"] - a["premium_usd_mwh"]) / a["premium_usd_mwh"] * 100, 6) if a["premium_usd_mwh"] else None}
+            "change_pct": round((b["premium_usd_mwh"] - a["premium_usd_mwh"]) / a["premium_usd_mwh"] * 100, 6) if a["premium_usd_mwh"] > 0 else None}      # chain 840 (BW64): no percent of a premium at or below zero
 
 
 def card(rows, meta, n):
     way = "rose" if n["change_usd"] > 0 else "fell" if n["change_usd"] < 0 else "held level"
     sub = (f"The Texas evening premium {way} from USD {fmt(n['premium_a'], 2)} per MWh in {n['year_a']} to USD {fmt(n['premium_b'], 2)} in {n['year_b']}"
            + (f", USD {fmt(abs(n['change_usd']), 2)} {'more' if n['change_usd'] > 0 else 'less'} ({'+' if n['change_pct'] > 0 else ''}{fmt(n['change_pct'], 1)}%)"
-              if n["change_pct"] is not None and n["change_usd"] else ""))
+              if n["change_pct"] is not None and n["change_usd"] else
+              f", USD {fmt(abs(n['change_usd']), 2)} {'more' if n['change_usd'] > 0 else 'less'}" if n["change_usd"] else ""))
     why = ("The ERW's ERCOT peak premium at the bus average (HB_BUSAVG): the median real-time price of the evening peak window less the median of the "
            "midday window, each year's 15-minute intervals in Central time, all of them held (docs/methods/ercot_peak_premium.md). The bus average is not "
            "the hub average.")
@@ -107,3 +108,7 @@ def stata(nhead):
 
 
 SOURCE_PATH = os.path.abspath(__file__)
+
+
+# chain 840 (window 2's row BW60): the question the refusal offers for this card, answered as typed (ASKS lists its choices)
+EXAMPLE = 'How far did the Texas evening price premium move from 2019 to 2025?'

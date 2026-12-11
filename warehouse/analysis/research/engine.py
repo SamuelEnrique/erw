@@ -187,7 +187,8 @@ def refusal(question, why, in_dir=None):
         head = "The warehouse holds no table that answers this question as it is asked."
         if what:
             head += " Not held: " + "; ".join(what) + "."
-    near = " The questions it answers today: " + " ".join(f"({i + 1}) {m.ASKS}" for i, m in enumerate(offered))
+    # chain 840 (window 2's row BW60): each offered question is one its card answers as typed (EXAMPLE where ASKS lists choices)
+    near = " The questions it answers today: " + " ".join(f"({i + 1}) {getattr(m, 'EXAMPLE', m.ASKS)}" for i, m in enumerate(offered))
     return {"id": "research_refusal", "card_id": "research_refusal__" + hashlib.sha1(question.encode()).hexdigest()[:8], "title": "NOT ANSWERED",
             "kind": "visual", "subtitle": "Not answered from the warehouse", "params": {"question": question}, "inputs_words": {"question": question},
             "chart": {"kind": "none", "x": [], "x_label": "", "series": []}, "callouts": [], "why": "", "footnote": "", "numbers": {},

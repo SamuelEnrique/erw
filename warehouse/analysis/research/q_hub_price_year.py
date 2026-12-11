@@ -158,3 +158,7 @@ AVOID = tuple(globals().get("AVOID", ())) + (" evening", " morning", "overnight"
 
 # chain 840 (the sixth twenty): a median, or a size threshold, is not the card's figure
 AVOID = tuple(globals().get("AVOID", ())) + ("median", "percentile", "quartile")
+
+
+# chain 840 (window 2's row BW60): the question the refusal offers for this card, answered as typed (ASKS lists its choices)
+EXAMPLE = "What was the day-ahead price at CAISO's SP15 hub over 2025: its highest and lowest hour, its hours below zero, and its mean?"
