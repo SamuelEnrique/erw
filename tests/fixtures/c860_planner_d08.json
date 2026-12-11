@@ -1,0 +1,224 @@
+{
+ "question": "How many MW of nuclear generating capacity were operating in the United States in the latest month of EIA-860M?",
+ "asked": true,
+ "question_id": "3f46baf4b3161e49e79d7fa87f699709",
+ "step": "site_ask_eval",
+ "error": null,
+ "status": "answered",
+ "answer": "In the latest EIA-860M snapshot, 103,698.4 MW of nameplate nuclear capacity was operating in the United States, across 96 operating generators (eia860m_operating_generators, source table). Net summer capacity for the same units was 98,423.3 MW. I did not confirm which month the snapshot covers. A date field in the table showed 1 April 2024, but that is probably one unit's status date rather than the report month.",
+ "why": null,
+ "citations": [
+  {
+   "table": "eia860m_operating_generators",
+   "source_report": "eia:860m",
+   "data_version": "Supabase live set (public site); table last run 2026-12-10T05:54:02Z",
+   "tier": "source"
+  }
+ ],
+ "not_in_warehouse": false,
+ "model": "claude-sonnet-5-5",
+ "tool_calls": 5,
+ "cost_usd": 0.053432400000000005,
+ "seconds": 9.4,
+ "usage": {
+  "input": 14,
+  "output": 961,
+  "cache_write": 2182,
+  "cache_read": 191697,
+  "requests": 6
+ },
+ "reads": [
+  {
+   "table": "eia860m_operating_generators",
+   "aggregation": "sum"
+  },
+  {
+   "table": "eia860m_operating_generators",
+   "aggregation": "latest"
+  },
+  {
+   "table": "eia860m_operating_generators",
+   "aggregation": "sum",
+   "group_by": "status"
+  },
+  {
+   "table": "eia860m_operating_generators",
+   "aggregation": "count"
+  }
+ ],
+ "nearest": null,
+ "series": null,
+ "trace": [
+  {
+   "tool": "query",
+   "input": {
+    "table": "eia860m_operating_generators",
+    "aggregation": "sum",
+    "value_column": "nameplate_mw",
+    "where": {
+     "technology_group": "nuclear"
+    }
+   },
+   "out": {
+    "aggregation": "sum",
+    "value_column": "nameplate_mw",
+    "filters": {
+     "where": {
+      "technology_group": "nuclear"
+     }
+    },
+    "rows_matched": 96,
+    "result": [
+     {
+      "value": 103698.4,
+      "n": 96
+     }
+    ],
+    "table": "eia860m_operating_generators",
+    "data_version": "Supabase live set (public site); table last run 2026-12-10T05:54:02Z",
+    "source_report": "eia:860m",
+    "license": "public",
+    "tier": "source",
+    "citation": "U.S. Energy Information Administration (EIA). 860m: Form EIA-860M, Monthly Update to the Annual Electric Generator Report. https://www.eia.gov/electricity/data/eia860m/. Retrieved 2026-12-10 via the ERW, table eia860m_operating_generators, Supabase live set."
+   },
+   "is_error": false
+  },
+  {
+   "tool": "query",
+   "input": {
+    "table": "eia860m_operating_generators",
+    "aggregation": "latest",
+    "where": {
+     "technology_group": "nuclear"
+    },
+    "value_column": "nameplate_mw"
+   },
+   "out": {
+    "aggregation": "latest",
+    "value_column": "nameplate_mw",
+    "filters": {
+     "where": {
+      "technology_group": "nuclear"
+     }
+    },
+    "rows_matched": 96,
+    "result": [
+     {
+      "value": 1114,
+      "at": "2024-04-01"
+     }
+    ],
+    "table": "eia860m_operating_generators",
+    "data_version": "Supabase live set (public site); table last run 2026-12-10T05:54:02Z",
+    "source_report": "eia:860m",
+    "license": "public",
+    "tier": "source",
+    "citation": "U.S. Energy Information Administration (EIA). 860m: Form EIA-860M, Monthly Update to the Annual Electric Generator Report. https://www.eia.gov/electricity/data/eia860m/. Retrieved 2026-12-10 via the ERW, table eia860m_operating_generators, Supabase live set."
+   },
+   "is_error": false
+  },
+  {
+   "tool": "query",
+   "input": {
+    "table": "eia860m_operating_generators",
+    "aggregation": "sum",
+    "value_column": "nameplate_mw",
+    "where": {
+     "technology_group": "nuclear"
+    },
+    "group_by": "status"
+   },
+   "out": {
+    "aggregation": "sum",
+    "value_column": "nameplate_mw",
+    "filters": {
+     "where": {
+      "technology_group": "nuclear"
+     }
+    },
+    "rows_matched": 96,
+    "n_groups": 1,
+    "result": [
+     {
+      "status": "operating",
+      "value": 103698.4,
+      "n": 96
+     }
+    ],
+    "table": "eia860m_operating_generators",
+    "data_version": "Supabase live set (public site); table last run 2026-12-10T05:54:02Z",
+    "source_report": "eia:860m",
+    "license": "public",
+    "tier": "source",
+    "citation": "U.S. Energy Information Administration (EIA). 860m: Form EIA-860M, Monthly Update to the Annual Electric Generator Report. https://www.eia.gov/electricity/data/eia860m/. Retrieved 2026-12-10 via the ERW, table eia860m_operating_generators, Supabase live set."
+   },
+   "is_error": false
+  },
+  {
+   "tool": "query",
+   "input": {
+    "table": "eia860m_operating_generators",
+    "aggregation": "sum",
+    "value_column": "net_summer_mw",
+    "where": {
+     "technology_group": "nuclear"
+    }
+   },
+   "out": {
+    "aggregation": "sum",
+    "value_column": "net_summer_mw",
+    "filters": {
+     "where": {
+      "technology_group": "nuclear"
+     }
+    },
+    "rows_matched": 96,
+    "result": [
+     {
+      "value": 98423.3,
+      "n": 96
+     }
+    ],
+    "table": "eia860m_operating_generators",
+    "data_version": "Supabase live set (public site); table last run 2026-12-10T05:54:02Z",
+    "source_report": "eia:860m",
+    "license": "public",
+    "tier": "source",
+    "citation": "U.S. Energy Information Administration (EIA). 860m: Form EIA-860M, Monthly Update to the Annual Electric Generator Report. https://www.eia.gov/electricity/data/eia860m/. Retrieved 2026-12-10 via the ERW, table eia860m_operating_generators, Supabase live set."
+   },
+   "is_error": false
+  },
+  {
+   "tool": "query",
+   "input": {
+    "table": "eia860m_operating_generators",
+    "aggregation": "count",
+    "where": {
+     "technology_group": "nuclear"
+    }
+   },
+   "out": {
+    "aggregation": "count",
+    "value_column": null,
+    "filters": {
+     "where": {
+      "technology_group": "nuclear"
+     }
+    },
+    "rows_matched": 96,
+    "result": [
+     {
+      "count": 96
+     }
+    ],
+    "table": "eia860m_operating_generators",
+    "data_version": "Supabase live set (public site); table last run 2026-12-10T05:54:02Z",
+    "source_report": "eia:860m",
+    "license": "public",
+    "tier": "source",
+    "citation": "U.S. Energy Information Administration (EIA). 860m: Form EIA-860M, Monthly Update to the Annual Electric Generator Report. https://www.eia.gov/electricity/data/eia860m/. Retrieved 2026-12-10 via the ERW, table eia860m_operating_generators, Supabase live set."
+   },
+   "is_error": false
+  }
+ ]
+}
