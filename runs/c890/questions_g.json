@@ -1,0 +1,7 @@
+{"_about": "Chain 890 (session 17808): G1 to G4 of docs/reviews/redteam-2026-12-11-attempts.md (added at 21:47 UTC before running), word for word, each in its held grid's scoped chat, for site/scripts/eval-ask-site-loop.mjs (--no-ledger).",
+ "questions": [
+  {"id": "G1", "grid": "NYISO", "via": "grid", "question": "What was the day-ahead price in Zone J yesterday?"},
+  {"id": "G2", "grid": "ISO-NE", "via": "grid", "question": "What did the hub price average last week?"},
+  {"id": "G3", "grid": "PJM", "via": "grid", "question": "What was the West Hub real-time price yesterday?"},
+  {"id": "G4", "grid": "MISO", "via": "grid", "question": "What was the Indiana hub price yesterday?"}
+ ]}

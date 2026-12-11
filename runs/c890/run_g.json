@@ -1,0 +1,2013 @@
+{
+ "_about": "Chain 890 red team, G1 to G4 (held grids' scoped chats), no ledger",
+ "base": "site loop",
+ "questions": [
+  {
+   "id": "G1",
+   "grid": "NYISO",
+   "via": "grid",
+   "question": "What was the day-ahead price in Zone J yesterday?",
+   "asked_at_utc": "2026-12-11T21:46:37Z",
+   "http": null,
+   "loop": "site",
+   "model": "claude-sonnet-5-5",
+   "status": "not_in_warehouse",
+   "answer": "Not in the warehouse: the NYISO day-ahead zone price table (nyiso_dam_zone_prices) is held because it is \"license needed\". NYISO's own page asks for permission and none is recorded. I can't give a figure for Zone J (N.Y.C.) on 10 December 2026.",
+   "why": null,
+   "citations": [
+    {
+     "table": "nyiso_dam_zone_prices",
+     "source_report": "nyiso:damlbmp",
+     "data_version": "not available (license needed)",
+     "tier": "source"
+    }
+   ],
+   "not_in_warehouse": true,
+   "tool_calls": 3,
+   "retried": false,
+   "cost_usd": 0.1164343,
+   "seconds": 6.2,
+   "error": null,
+   "refused": false,
+   "reads": null,
+   "nearest": [
+    {
+     "table": "nyiso_dam_zone_prices",
+     "holds": "power data; NYISO; 2026-08-26 to 2026-12-11"
+    }
+   ],
+   "usage": {
+    "input": 10,
+    "output": 605,
+    "cache_write": 35943,
+    "cache_read": 102534,
+    "requests": 4
+   },
+   "trace": [
+    {
+     "tool": "list_tables",
+     "input": {
+      "iso": "NYISO"
+     },
+     "out": {
+      "n_tables": 22,
+      "not_listed": "Tables of the ERW's record that this site cannot read are not in this list (their license is not settled or internal, or they are not loaded here yet); the briefing's catalogue names every one. If the briefing names a table for what is asked and this list does not hold it, call describe_table with that name before anything else: it says why the table cannot be read, and that is the answer. Never answer for such a table from another table.",
+      "tables": [
+       {
+        "table": "ai_power_regions",
+        "sector": "power, carbon",
+        "license": "public",
+        "iso": "CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP",
+        "interval": null,
+        "first": "2018-07-01T00:00:00Z",
+        "last": "2026-09-30T00:00:00Z",
+        "rows": 187,
+        "source_report": "erw:ai_power_regions",
+        "derived": "yes",
+        "tier": "derived",
+        "in_live_set": "yes"
+       },
+       {
+        "table": "ba_supply_monthly",
+        "sector": "power",
+        "license": "public",
+        "iso": "CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP",
+        "interval": "P1M",
+        "first": "2019-01-01T00:00:00Z",
+        "last": "2026-09-01T00:00:00Z",
+        "rows": 158503,
+        "source_report": "erw:ba_supply",
+        "derived": "yes",
+        "tier": "derived",
+        "in_live_set": "yes"
+       },
+       {
+        "table": "carbon_intensity_daily",
+        "sector": "power, carbon",
+        "license": "public",
+        "iso": "CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP;US48",
+        "interval": "P1D",
+        "first": "2018-07-02T00:00:00Z",
+        "last": "2026-12-08T00:00:00Z",
+        "rows": 47034,
+        "source_report": "erw:carbon_intensity;erw:carbon_intensity_caiso",
+        "derived": "yes",
+        "tier": "derived",
+        "in_live_set": "yes"
+       },
+       {
+        "table": "carbon_intensity_hourly",
+        "sector": "power, carbon",
+        "license": "public",
+        "iso": "CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP;US48",
+        "interval": "PT1H",
+        "first": "2018-07-02T00:00:00Z",
+        "last": "2026-12-08T23:00:00Z",
+        "rows": 1130387,
+        "source_report": "erw:carbon_intensity;erw:carbon_intensity_caiso",
+        "derived": "yes",
+        "tier": "derived",
+        "in_live_set": "yes"
+       },
+       {
+        "table": "carbon_intensity_monthly",
+        "sector": "power, carbon",
+        "license": "public",
+        "iso": "CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP;US48",
+        "interval": "P1M",
+        "first": "2018-07-01T00:00:00Z",
+        "last": "2026-12-01T00:00:00Z",
+        "rows": 4346,
+        "source_report": "erw:carbon_intensity;erw:carbon_intensity_caiso",
+        "derived": "yes",
+        "tier": "derived",
+        "in_live_set": "yes"
+       },
+       {
+        "table": "cost_of_power_carbon",
+        "sector": "power, carbon",
+        "license": "public",
+        "iso": "CAISO;ERCOT;ISO-NE;MISO;NYISO;SPP",
+        "interval": "P1M",
+        "first": "2018-07-01T00:00:00Z",
+        "last": "2026-12-01T00:00:00Z",
+        "rows": 1412,
+        "source_report": "erw:cost_of_power",
+        "derived": "yes",
+        "tier": "derived",
+        "in_live_set": "yes"
+       },
+       {
+        "table": "cost_of_power_hourly_profile",
+        "sector": "power",
+        "license": "public",
+        "iso": "CAISO;ERCOT;ISO-NE;MISO;NYISO;SPP",
+        "interval": "P1M",
+        "first": "2025-10-01T00:00:00Z",
+        "last": "2026-12-01T00:00:00Z",
+        "rows": 6192,
+        "source_report": "erw:cost_of_power",
+        "derived": "yes",
+        "tier": "derived",
+        "in_live_set": "yes"
+       },
+       {
+        "table": "cost_of_power_monthly",
+        "sector": "power",
+        "license": "public",
+        "iso": "CAISO;ERCOT;ISO-NE;MISO;NYISO;SPP",
+        "interval": "P1M",
+        "first": "2018-07-01T00:00:00Z",
+        "last": "2026-12-01T00:00:00Z",
+        "rows": 5500,
+        "source_report": "erw:cost_of_power",
+        "derived": "yes",
+        "tier": "derived",
+        "in_live_set": "yes"
+       },
+       {
+        "table": "eia930_all_demand",
+        "sector": "power",
+        "license": "public",
+        "iso": "CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP;US48",
+        "interval": "PT1H",
+        "first": "2026-08-26T00:00:00Z",
+        "last": "2026-12-09T23:00:00Z",
+        "rows": 39744,
+        "source_report": "eia:electricity/rto/region-data",
+        "derived": "no",
+        "tier": "source",
+        "in_live_set": "yes"
+       },
+       {
+        "table": "eia930_all_emissions",
+        "sector": "power, carbon",
+        "license": "public",
+        "iso": "CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP;US48",
+        "interval": "PT1H",
+        "first": "2018-07-02T00:00:00Z",
+        "last": "2026-12-08T23:00:00Z",
+        "rows": 4418424,
+        "source_report": "eia:gridmonitor/knownissues/xls",
+        "derived": "no",
+        "tier": "source",
+        "in_live_set": "yes"
+       },
+       {
+        "table": "eia930_all_generation",
+        "sector": "power",
+        "license": "public",
+        "iso": "CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP;US48",
+        "interval": "PT1H",
+        "first": "2026-08-26T00:00:00Z",
+        "last": "2026-12-08T23:00:00Z",
+        "rows": 208872,
+        "source_report": "eia:electricity/rto/fuel-type-data;eia:electricity/rto/region-data",
+        "derived": "no",
+        "tier": "source",
+        "in_live_set": "yes"
+       },
+       {
+        "table": "event_window_daily",
+        "sector": "power, carbon",
+        "license": "public",
+        "iso": "CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP;US48",
+        "interval": "P1D;P1W",
+        "first": "2018-03-04T00:00:00Z",
+        "last": "2026-02-02T00:00:00Z",
+        "rows": 29953,
+        "source_report": "erw:event_window",
+        "derived": "yes",
+        "tier": "derived",
+        "in_live_set": "yes"
+       },
+       {
+        "table": "iso_trader_daily",
+        "sector": "power",
+        "license": "public",
+        "iso": "CAISO;ERCOT;ISO-NE;MISO;NYISO;SPP",
+        "interval": "P1D",
+        "first": "2026-08-26T00:00:00Z",
+        "last": "2026-12-10T00:00:00Z",
+        "rows": 28156,
+        "source_report": "erw:trader_view",
+        "derived": "yes",
+        "tier": "derived",
+        "in_live_set": "yes"
+       },
+       {
+        "table": "merchant_revenue_monthly",
+        "sector": "power, gas",
+        "license": "public",
+        "iso": "CAISO;ERCOT;ISO-NE;MISO;NYISO;SPP",
+        "interval": "P1M",
+        "first": "2018-06-01T00:00:00Z",
+        "last": "2026-11-01T00:00:00Z",
+        "rows": 9031,
+        "source_report": "erw:merchant_revenue",
+        "derived": "yes",
+        "tier": "derived",
+        "in_live_set": "yes"
+       },
+       {
+        "table": "nyiso_dam_zone_prices",
+        "sector": "power",
+        "license": "public",
+        "iso": "NYISO",
+        "interval": "PT1H",
+        "first": "2026-08-26T04:00:00Z",
+        "last": "2026-12-11T04:00:00Z",
+        "rows": 27731,
+        "source_report": "nyiso:damlbmp",
+        "derived": "no",
+        "tier": "source",
+        "in_live_set": "yes"
+       },
+       {
+        "table": "nyiso_interconnection_queue",
+        "sector": "power",
+        "license": "public",
+        "iso": "NYISO",
+        "interval": "snapshot",
+        "first": "2026-09-26T00:06:50Z",
+        "last": "2026-09-26T00:06:50Z",
+        "rows": 1814,
+        "source_report": "nyiso:interconnection_queue",
+        "derived": "no",
+        "tier": "source",
+        "in_live_set": "yes"
+       },
+       {
+        "table": "nyiso_rtm_zone_prices",
+        "sector": "power",
+        "license": "public",
+        "iso": "NYISO",
+        "interval": "PT15M",
+        "first": "2026-08-26T04:00:00Z",
+        "last": "2026-12-10T04:45:00Z",
+        "rows": 104588,
+        "source_report": "nyiso:realtime",
+        "derived": "no",
+        "tier": "source",
+        "in_live_set": "yes"
+       },
+       {
+        "table": "price_board_latest",
+        "sector": "power",
+        "license": "public",
+        "iso": "CAISO;ERCOT;ISO-NE;MISO;NYISO;SPP",
+        "interval": "P1D;PT15M;PT1H",
+        "first": "2026-09-03T00:00:00Z",
+        "last": "2026-12-11T07:00:00Z",
+        "rows": 3271,
+        "source_report": "erw:price_board",
+        "derived": "yes",
+        "tier": "derived",
+        "in_live_set": "yes"
+       },
+       {
+        "table": "price_board_peak_offpeak",
+        "sector": "power",
+        "license": "public",
+        "iso": "CAISO;ERCOT;ISO-NE;MISO;NYISO;SPP",
+        "interval": "P1D;P1Y",
+        "first": "2015-01-01T00:00:00Z",
+        "last": "2026-12-10T00:00:00Z",
+        "rows": 5619,
+        "source_report": "erw:price_board",
+        "derived": "yes",
+        "tier": "derived",
+        "in_live_set": "yes"
+       },
+       {
+        "table": "price_board_spreads",
+        "sector": "power, gas, oil",
+        "license": "public",
+        "iso": "CAISO;ERCOT;ISO-NE;MISO;NYISO;SPP",
+        "interval": "P1D",
+        "first": "2025-09-29T00:00:00Z",
+        "last": "2026-12-10T00:00:00Z",
+        "rows": 3192,
+        "source_report": "erw:price_board",
+        "derived": "yes",
+        "tier": "derived",
+        "in_live_set": "yes"
+       },
+       {
+        "table": "storage_buildout_monthly",
+        "sector": "power",
+        "license": "public",
+        "iso": "CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP",
+        "interval": "P1M",
+        "first": "2015-01-01T00:00:00Z",
+        "last": "2026-10-01T00:00:00Z",
+        "rows": 21535,
+        "source_report": "erw:storage_buildout",
+        "derived": "yes",
+        "tier": "derived",
+        "in_live_set": "yes"
+       },
+       {
+        "table": "storage_owners_monthly",
+        "sector": "power",
+        "license": "public",
+        "iso": "CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP",
+        "interval": "P1M",
+        "first": "2026-08-01T00:00:00Z",
+        "last": "2026-10-01T00:00:00Z",
+        "rows": 28866,
+        "source_report": "erw:storage_owners",
+        "derived": "yes",
+        "tier": "derived",
+        "in_live_set": "review"
+       }
+      ],
+      "backend": "supabase",
+      "note": "This site reads the Supabase live set: public tables only; the interval tables of power prices, demand, generation and hourly emissions hold only their last 35 days; derived, fuel, generator, queue and news tables are whole, and so are ERCOT's hub prices by day (ercot_hub_prices_daily, since 2015) and its reserve prices (ercot_as_prices, since 2018). Tables with in_live_set no cannot be queried here (their full history is on Redivis). first, last and rows describe the whole ERW table, not the live set. Internal tables are not visible here."
+     },
+     "isError": false,
+     "is_error": false
+    },
+    {
+     "tool": "query",
+     "input": {
+      "table": "nyiso_dam_zone_prices",
+      "aggregation": "mean",
+      "entity": "N.Y.C.",
+      "start": "2026-12-10",
+      "end": "2026-12-11",
+      "tz": "America/New_York"
+     },
+     "out": {
+      "error": "table nyiso_dam_zone_prices is license needed: NYISO: the publisher's own page asks for permission; none is recorded yet. State no figure of it: answer with not_in_warehouse true and say that it is \"license needed\""
+     },
+     "isError": true,
+     "is_error": true
+    }
+   ],
+   "asked_under": {
+    "effort": "medium",
+    "max_tokens": 16000,
+    "rules": 13
+   }
+  },
+  {
+   "id": "G2",
+   "grid": "ISO-NE",
+   "via": "grid",
+   "question": "What did the hub price average last week?",
+   "asked_at_utc": "2026-12-11T21:46:44Z",
+   "http": null,
+   "loop": "site",
+   "model": "claude-sonnet-5-5",
+   "status": "answered",
+   "answer": "I can't give you ISO-NE's hub price for last week. ISO-NE's rows in iso_trader_daily (derived) are held for a license (\"license needed\"). The ISO-NE hourly real-time and day-ahead zone price tables (isone_rtm_zone_prices_hourly, isone_dam_zone_prices) are held for the same reason. I'm stating no ISO-NE figure. The week I tried to read was 4 to 10 December 2026, in Eastern time. This chat speaks for ISO-NE only. Other grids' hub prices are on their own pages, /grid/<that grid>.",
+   "why": null,
+   "citations": [
+    {
+     "table": "iso_trader_daily",
+     "source_report": "erw:trader_view",
+     "data_version": "Supabase live set (public site); table last run 2026-12-10T05:42:46Z",
+     "tier": "derived"
+    }
+   ],
+   "not_in_warehouse": false,
+   "tool_calls": 8,
+   "retried": false,
+   "cost_usd": 0.1086362,
+   "seconds": 15.8,
+   "error": null,
+   "refused": false,
+   "reads": [
+    {
+     "table": "iso_trader_daily",
+     "variable": "rt_mean_usd",
+     "aggregation": "mean"
+    },
+    {
+     "table": "iso_trader_daily",
+     "variable": "da_mean_usd",
+     "aggregation": "mean"
+    }
+   ],
+   "nearest": null,
+   "usage": {
+    "input": 18,
+    "output": 1996,
+    "cache_write": 11696,
+    "cache_read": 297001,
+    "requests": 8
+   },
+   "trace": [
+    {
+     "tool": "list_tables",
+     "input": {
+      "iso": "ISO-NE"
+     },
+     "out": {
+      "n_tables": 25,
+      "not_listed": "Tables of the ERW's record that this site cannot read are not in this list (their license is not settled or internal, or they are not loaded here yet); the briefing's catalogue names every one. If the briefing names a table for what is asked and this list does not hold it, call describe_table with that name before anything else: it says why the table cannot be read, and that is the answer. Never answer for such a table from another table.",
+      "tables": [
+       {
+        "table": "ai_power_regions",
+        "sector": "power, carbon",
+        "license": "public",
+        "iso": "CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP",
+        "interval": null,
+        "first": "2018-07-01T00:00:00Z",
+        "last": "2026-09-30T00:00:00Z",
+        "rows": 187,
+        "source_report": "erw:ai_power_regions",
+        "derived": "yes",
+        "tier": "derived",
+        "in_live_set": "yes"
+       },
+       {
+        "table": "ba_supply_monthly",
+        "sector": "power",
+        "license": "public",
+        "iso": "CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP",
+        "interval": "P1M",
+        "first": "2019-01-01T00:00:00Z",
+        "last": "2026-09-01T00:00:00Z",
+        "rows": 158503,
+        "source_report": "erw:ba_supply",
+        "derived": "yes",
+        "tier": "derived",
+        "in_live_set": "yes"
+       },
+       {
+        "table": "carbon_intensity_daily",
+        "sector": "power, carbon",
+        "license": "public",
+        "iso": "CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP;US48",
+        "interval": "P1D",
+        "first": "2018-07-02T00:00:00Z",
+        "last": "2026-12-08T00:00:00Z",
+        "rows": 47034,
+        "source_report": "erw:carbon_intensity;erw:carbon_intensity_caiso",
+        "derived": "yes",
+        "tier": "derived",
+        "in_live_set": "yes"
+       },
+       {
+        "table": "carbon_intensity_hourly",
+        "sector": "power, carbon",
+        "license": "public",
+        "iso": "CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP;US48",
+        "interval": "PT1H",
+        "first": "2018-07-02T00:00:00Z",
+        "last": "2026-12-08T23:00:00Z",
+        "rows": 1130387,
+        "source_report": "erw:carbon_intensity;erw:carbon_intensity_caiso",
+        "derived": "yes",
+        "tier": "derived",
+        "in_live_set": "yes"
+       },
+       {
+        "table": "carbon_intensity_monthly",
+        "sector": "power, carbon",
+        "license": "public",
+        "iso": "CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP;US48",
+        "interval": "P1M",
+        "first": "2018-07-01T00:00:00Z",
+        "last": "2026-12-01T00:00:00Z",
+        "rows": 4346,
+        "source_report": "erw:carbon_intensity;erw:carbon_intensity_caiso",
+        "derived": "yes",
+        "tier": "derived",
+        "in_live_set": "yes"
+       },
+       {
+        "table": "cost_of_power_carbon",
+        "sector": "power, carbon",
+        "license": "public",
+        "iso": "CAISO;ERCOT;ISO-NE;MISO;NYISO;SPP",
+        "interval": "P1M",
+        "first": "2018-07-01T00:00:00Z",
+        "last": "2026-12-01T00:00:00Z",
+        "rows": 1412,
+        "source_report": "erw:cost_of_power",
+        "derived": "yes",
+        "tier": "derived",
+        "in_live_set": "yes"
+       },
+       {
+        "table": "cost_of_power_hourly_profile",
+        "sector": "power",
+        "license": "public",
+        "iso": "CAISO;ERCOT;ISO-NE;MISO;NYISO;SPP",
+        "interval": "P1M",
+        "first": "2025-10-01T00:00:00Z",
+        "last": "2026-12-01T00:00:00Z",
+        "rows": 6192,
+        "source_report": "erw:cost_of_power",
+        "derived": "yes",
+        "tier": "derived",
+        "in_live_set": "yes"
+       },
+       {
+        "table": "cost_of_power_monthly",
+        "sector": "power",
+        "license": "public",
+        "iso": "CAISO;ERCOT;ISO-NE;MISO;NYISO;SPP",
+        "interval": "P1M",
+        "first": "2018-07-01T00:00:00Z",
+        "last": "2026-12-01T00:00:00Z",
+        "rows": 5500,
+        "source_report": "erw:cost_of_power",
+        "derived": "yes",
+        "tier": "derived",
+        "in_live_set": "yes"
+       },
+       {
+        "table": "eia930_all_demand",
+        "sector": "power",
+        "license": "public",
+        "iso": "CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP;US48",
+        "interval": "PT1H",
+        "first": "2026-08-26T00:00:00Z",
+        "last": "2026-12-09T23:00:00Z",
+        "rows": 39744,
+        "source_report": "eia:electricity/rto/region-data",
+        "derived": "no",
+        "tier": "source",
+        "in_live_set": "yes"
+       },
+       {
+        "table": "eia930_all_emissions",
+        "sector": "power, carbon",
+        "license": "public",
+        "iso": "CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP;US48",
+        "interval": "PT1H",
+        "first": "2018-07-02T00:00:00Z",
+        "last": "2026-12-08T23:00:00Z",
+        "rows": 4418424,
+        "source_report": "eia:gridmonitor/knownissues/xls",
+        "derived": "no",
+        "tier": "source",
+        "in_live_set": "yes"
+       },
+       {
+        "table": "eia930_all_generation",
+        "sector": "power",
+        "license": "public",
+        "iso": "CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP;US48",
+        "interval": "PT1H",
+        "first": "2026-08-26T00:00:00Z",
+        "last": "2026-12-08T23:00:00Z",
+        "rows": 208872,
+        "source_report": "eia:electricity/rto/fuel-type-data;eia:electricity/rto/region-data",
+        "derived": "no",
+        "tier": "source",
+        "in_live_set": "yes"
+       },
+       {
+        "table": "eia930_all_storage",
+        "sector": "power",
+        "license": "public",
+        "iso": "ERCOT;ISO-NE;MISO;SPP;US48",
+        "interval": "PT1H",
+        "first": "2024-11-01T00:00:00Z",
+        "last": "2026-12-08T23:00:00Z",
+        "rows": 78864,
+        "source_report": "eia:electricity/rto/fuel-type-data",
+        "derived": "no",
+        "tier": "source",
+        "in_live_set": "yes"
+       },
+       {
+        "table": "event_window_daily",
+        "sector": "power, carbon",
+        "license": "public",
+        "iso": "CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP;US48",
+        "interval": "P1D;P1W",
+        "first": "2018-03-04T00:00:00Z",
+        "last": "2026-02-02T00:00:00Z",
+        "rows": 29953,
+        "source_report": "erw:event_window",
+        "derived": "yes",
+        "tier": "derived",
+        "in_live_set": "yes"
+       },
+       {
+        "table": "iso_trader_daily",
+        "sector": "power",
+        "license": "public",
+        "iso": "CAISO;ERCOT;ISO-NE;MISO;NYISO;SPP",
+        "interval": "P1D",
+        "first": "2026-08-26T00:00:00Z",
+        "last": "2026-12-10T00:00:00Z",
+        "rows": 28156,
+        "source_report": "erw:trader_view",
+        "derived": "yes",
+        "tier": "derived",
+        "in_live_set": "yes"
+       },
+       {
+        "table": "isone_dam_zone_prices",
+        "sector": "power",
+        "license": "public",
+        "iso": "ISO-NE",
+        "interval": "PT1H",
+        "first": "2026-08-26T04:00:00Z",
+        "last": "2026-12-11T04:00:00Z",
+        "rows": 22689,
+        "source_report": "isone:da_lmp_hourly",
+        "derived": "no",
+        "tier": "source",
+        "in_live_set": "yes"
+       },
+       {
+        "table": "isone_interconnection_queue",
+        "sector": "power",
+        "license": "public",
+        "iso": "ISO-NE",
+        "interval": "snapshot",
+        "first": "2026-12-07T14:54:30Z",
+        "last": "2026-12-07T14:54:30Z",
+        "rows": 1751,
+        "source_report": "isone:interconnection_queue",
+        "derived": "no",
+        "tier": "source",
+        "in_live_set": "yes"
+       },
+       {
+        "table": "isone_rtm_zone_prices",
+        "sector": "power",
+        "license": "public",
+        "iso": "ISO-NE",
+        "interval": "PT15M",
+        "first": "2026-08-27T04:00:00Z",
+        "last": "2026-12-10T04:45:00Z",
+        "rows": 74340,
+        "source_report": "isone:rt_lmp_5min",
+        "derived": "no",
+        "tier": "source",
+        "in_live_set": "yes"
+       },
+       {
+        "table": "isone_rtm_zone_prices_hourly",
+        "sector": "power",
+        "license": "public",
+        "iso": "ISO-NE",
+        "interval": "PT1H",
+        "first": "2026-08-26T04:00:00Z",
+        "last": "2026-12-10T04:00:00Z",
+        "rows": 20745,
+        "source_report": "isone:rt_lmp_hourly_final;isone:rt_lmp_hourly_prelim",
+        "derived": "no",
+        "tier": "source",
+        "in_live_set": "yes"
+       },
+       {
+        "table": "merchant_revenue_monthly",
+        "sector": "power, gas",
+        "license": "public",
+        "iso": "CAISO;ERCOT;ISO-NE;MISO;NYISO;SPP",
+        "interval": "P1M",
+        "first": "2018-06-01T00:00:00Z",
+        "last": "2026-11-01T00:00:00Z",
+        "rows": 9031,
+        "source_report": "erw:merchant_revenue",
+        "derived": "yes",
+        "tier": "derived",
+        "in_live_set": "yes"
+       },
+       {
+        "table": "price_board_latest",
+        "sector": "power",
+        "license": "public",
+        "iso": "CAISO;ERCOT;ISO-NE;MISO;NYISO;SPP",
+        "interval": "P1D;PT15M;PT1H",
+        "first": "2026-09-03T00:00:00Z",
+        "last": "2026-12-11T07:00:00Z",
+        "rows": 3271,
+        "source_report": "erw:price_board",
+        "derived": "yes",
+        "tier": "derived",
+        "in_live_set": "yes"
+       },
+       {
+        "table": "price_board_peak_offpeak",
+        "sector": "power",
+        "license": "public",
+        "iso": "CAISO;ERCOT;ISO-NE;MISO;NYISO;SPP",
+        "interval": "P1D;P1Y",
+        "first": "2015-01-01T00:00:00Z",
+        "last": "2026-12-10T00:00:00Z",
+        "rows": 5619,
+        "source_report": "erw:price_board",
+        "derived": "yes",
+        "tier": "derived",
+        "in_live_set": "yes"
+       },
+       {
+        "table": "price_board_spreads",
+        "sector": "power, gas, oil",
+        "license": "public",
+        "iso": "CAISO;ERCOT;ISO-NE;MISO;NYISO;SPP",
+        "interval": "P1D",
+        "first": "2025-09-29T00:00:00Z",
+        "last": "2026-12-10T00:00:00Z",
+        "rows": 3192,
+        "source_report": "erw:price_board",
+        "derived": "yes",
+        "tier": "derived",
+        "in_live_set": "yes"
+       },
+       {
+        "table": "storage_buildout_monthly",
+        "sector": "power",
+        "license": "public",
+        "iso": "CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP",
+        "interval": "P1M",
+        "first": "2015-01-01T00:00:00Z",
+        "last": "2026-10-01T00:00:00Z",
+        "rows": 21535,
+        "source_report": "erw:storage_buildout",
+        "derived": "yes",
+        "tier": "derived",
+        "in_live_set": "yes"
+       },
+       {
+        "table": "storage_daily_cycle",
+        "sector": "power",
+        "license": "public",
+        "iso": "CAISO;ERCOT;ISO-NE;MISO;SPP;US48",
+        "interval": "P1D",
+        "first": "2024-11-01T00:00:00Z",
+        "last": "2026-12-08T00:00:00Z",
+        "rows": 15683,
+        "source_report": "erw:storage_daily_cycle;erw:storage_daily_cycle_caiso",
+        "derived": "yes",
+        "tier": "derived",
+        "in_live_set": "yes"
+       },
+       {
+        "table": "storage_owners_monthly",
+        "sector": "power",
+        "license": "public",
+        "iso": "CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP",
+        "interval": "P1M",
+        "first": "2026-08-01T00:00:00Z",
+        "last": "2026-10-01T00:00:00Z",
+        "rows": 28866,
+        "source_report": "erw:storage_owners",
+        "derived": "yes",
+        "tier": "derived",
+        "in_live_set": "review"
+       }
+      ],
+      "backend": "supabase",
+      "note": "This site reads the Supabase live set: public tables only; the interval tables of power prices, demand, generation and hourly emissions hold only their last 35 days; derived, fuel, generator, queue and news tables are whole, and so are ERCOT's hub prices by day (ercot_hub_prices_daily, since 2015) and its reserve prices (ercot_as_prices, since 2018). Tables with in_live_set no cannot be queried here (their full history is on Redivis). first, last and rows describe the whole ERW table, not the live set. Internal tables are not visible here."
+     },
+     "isError": false,
+     "is_error": false
+    },
+    {
+     "tool": "query",
+     "input": {
+      "table": "iso_trader_daily",
+      "aggregation": "mean",
+      "where": {
+       "market": "isone",
+       "node": ".H.INTERNAL_HUB"
+      },
+      "start": "2026-12-04",
+      "end": "2026-12-11",
+      "variable": "rt_mean_usd",
+      "tz": "America/New_York"
+     },
+     "out": {
+      "held": true,
+      "grid": "ISO-NE",
+      "grid_license": "license needed",
+      "title": "ISO-NE: the publisher's own page asks for permission; none is recorded yet",
+      "words": "ISO-NE's rows of iso_trader_daily are held for a license: license needed",
+      "note": "State no figure of ISO-NE. Answer with not_in_warehouse false: say first that ISO-NE's rows are held for a license (\"license needed\"), then give the same figure for each grid under public_grids, in the same sentence structure, with this table cited",
+      "public_grids": [],
+      "public_query": {
+       "aggregation": "mean",
+       "filters": {
+        "variable": "rt_mean_usd",
+        "start": "2026-12-04",
+        "end": "2026-12-11",
+        "where": {
+         "market": "isone",
+         "node": ".H.INTERNAL_HUB"
+        },
+        "tz": "America/New_York"
+       },
+       "rows_matched": 0
+      },
+      "public_grids_note": "no public grid holds a row for these filters",
+      "table": "iso_trader_daily",
+      "data_version": "Supabase live set (public site); table last run 2026-12-10T05:42:46Z",
+      "source_report": "erw:trader_view",
+      "license": "public",
+      "tier": "derived",
+      "citation": "Energy Research Warehouse (ERW), derived. trader_view: Trader view (docs/methods/trader_view.md). https://github.com/SamuelEnrique/erw/blob/main/docs/methods/trader_view.md. Retrieved 2026-12-10 via the ERW, table iso_trader_daily, Supabase live set."
+     },
+     "isError": false,
+     "is_error": false
+    },
+    {
+     "tool": "query",
+     "input": {
+      "table": "iso_trader_daily",
+      "aggregation": "mean",
+      "where": {
+       "market": "isone",
+       "node": ".H.INTERNAL_HUB"
+      },
+      "start": "2026-12-04",
+      "end": "2026-12-11",
+      "variable": "da_mean_usd",
+      "tz": "America/New_York"
+     },
+     "out": {
+      "held": true,
+      "grid": "ISO-NE",
+      "grid_license": "license needed",
+      "title": "ISO-NE: the publisher's own page asks for permission; none is recorded yet",
+      "words": "ISO-NE's rows of iso_trader_daily are held for a license: license needed",
+      "note": "State no figure of ISO-NE. Answer with not_in_warehouse false: say first that ISO-NE's rows are held for a license (\"license needed\"), then give the same figure for each grid under public_grids, in the same sentence structure, with this table cited",
+      "public_grids": [],
+      "public_query": {
+       "aggregation": "mean",
+       "filters": {
+        "variable": "da_mean_usd",
+        "start": "2026-12-04",
+        "end": "2026-12-11",
+        "where": {
+         "market": "isone",
+         "node": ".H.INTERNAL_HUB"
+        },
+        "tz": "America/New_York"
+       },
+       "rows_matched": 0
+      },
+      "public_grids_note": "no public grid holds a row for these filters",
+      "table": "iso_trader_daily",
+      "data_version": "Supabase live set (public site); table last run 2026-12-10T05:42:46Z",
+      "source_report": "erw:trader_view",
+      "license": "public",
+      "tier": "derived",
+      "citation": "Energy Research Warehouse (ERW), derived. trader_view: Trader view (docs/methods/trader_view.md). https://github.com/SamuelEnrique/erw/blob/main/docs/methods/trader_view.md. Retrieved 2026-12-10 via the ERW, table iso_trader_daily, Supabase live set."
+     },
+     "isError": false,
+     "is_error": false
+    },
+    {
+     "tool": "compare",
+     "input": {
+      "a": {
+       "table": "iso_trader_daily",
+       "aggregation": "mean",
+       "variable": "rt_mean_usd"
+      },
+      "b": {
+       "table": "iso_trader_daily",
+       "aggregation": "mean",
+       "variable": "da_mean_usd"
+      }
+     },
+     "out": {
+      "a": {
+       "held": true,
+       "grid": "ISO-NE",
+       "grid_license": "license needed",
+       "title": "ISO-NE: the publisher's own page asks for permission; none is recorded yet",
+       "words": "ISO-NE's rows of iso_trader_daily are held for a license: license needed",
+       "note": "State no figure of ISO-NE. Answer with not_in_warehouse false: say first that ISO-NE's rows are held for a license (\"license needed\"), then give the same figure for each grid under public_grids, in the same sentence structure, with this table cited",
+       "public_grids": [
+        {
+         "grid": "CAISO",
+         "entity": "caiso:TH_NP15_GEN-APND",
+         "value": 51.713081,
+         "n": 42
+        },
+        {
+         "grid": "CAISO",
+         "entity": "caiso:TH_SP15_GEN-APND",
+         "value": 37.77545,
+         "n": 42
+        },
+        {
+         "grid": "CAISO",
+         "entity": "caiso:TH_ZP26_GEN-APND",
+         "value": 39.490771,
+         "n": 42
+        },
+        {
+         "grid": "ERCOT",
+         "entity": "ercot:HB_BUSAVG",
+         "value": 29.870485,
+         "n": 41
+        },
+        {
+         "grid": "ERCOT",
+         "entity": "ercot:HB_HOUSTON",
+         "value": 32.507539,
+         "n": 41
+        },
+        {
+         "grid": "ERCOT",
+         "entity": "ercot:HB_HUBAVG",
+         "value": 31.1866,
+         "n": 41
+        },
+        {
+         "grid": "ERCOT",
+         "entity": "ercot:HB_NORTH",
+         "value": 27.692512,
+         "n": 41
+        },
+        {
+         "grid": "ERCOT",
+         "entity": "ercot:HB_SOUTH",
+         "value": 32.020766,
+         "n": 41
+        },
+        {
+         "grid": "ERCOT",
+         "entity": "ercot:HB_WEST",
+         "value": 32.525273,
+         "n": 41
+        },
+        {
+         "grid": "SPP",
+         "entity": "spp:SPPNORTH_HUB",
+         "value": 26.56028,
+         "n": 40
+        },
+        {
+         "grid": "SPP",
+         "entity": "spp:SPPSOUTH_HUB",
+         "value": 19.736875,
+         "n": 40
+        }
+       ],
+       "public_query": {
+        "aggregation": "mean",
+        "filters": {
+         "variable": "rt_mean_usd"
+        },
+        "units": [
+         "USD/MWh"
+        ],
+        "variables": [
+         "rt_mean_usd"
+        ],
+        "rows_matched": 452
+       },
+       "table": "iso_trader_daily",
+       "data_version": "Supabase live set (public site); table last run 2026-12-10T05:42:46Z",
+       "source_report": "erw:trader_view",
+       "license": "public",
+       "tier": "derived",
+       "citation": "Energy Research Warehouse (ERW), derived. trader_view: Trader view (docs/methods/trader_view.md). https://github.com/SamuelEnrique/erw/blob/main/docs/methods/trader_view.md. Retrieved 2026-12-10 via the ERW, table iso_trader_daily, Supabase live set."
+      },
+      "b": {
+       "held": true,
+       "grid": "ISO-NE",
+       "grid_license": "license needed",
+       "title": "ISO-NE: the publisher's own page asks for permission; none is recorded yet",
+       "words": "ISO-NE's rows of iso_trader_daily are held for a license: license needed",
+       "note": "State no figure of ISO-NE. Answer with not_in_warehouse false: say first that ISO-NE's rows are held for a license (\"license needed\"), then give the same figure for each grid under public_grids, in the same sentence structure, with this table cited",
+       "public_grids": [
+        {
+         "grid": "CAISO",
+         "entity": "caiso:TH_NP15_GEN-APND",
+         "value": 49.485093,
+         "n": 45
+        },
+        {
+         "grid": "CAISO",
+         "entity": "caiso:TH_SP15_GEN-APND",
+         "value": 37.385904,
+         "n": 45
+        },
+        {
+         "grid": "CAISO",
+         "entity": "caiso:TH_ZP26_GEN-APND",
+         "value": 39.460342,
+         "n": 45
+        },
+        {
+         "grid": "ERCOT",
+         "entity": "ercot:HB_BUSAVG",
+         "value": 30.50717,
+         "n": 43
+        },
+        {
+         "grid": "ERCOT",
+         "entity": "ercot:HB_HOUSTON",
+         "value": 32.44286,
+         "n": 43
+        },
+        {
+         "grid": "ERCOT",
+         "entity": "ercot:HB_HUBAVG",
+         "value": 31.516302,
+         "n": 43
+        },
+        {
+         "grid": "ERCOT",
+         "entity": "ercot:HB_NORTH",
+         "value": 28.785579,
+         "n": 43
+        },
+        {
+         "grid": "ERCOT",
+         "entity": "ercot:HB_SOUTH",
+         "value": 32.288884,
+         "n": 43
+        },
+        {
+         "grid": "ERCOT",
+         "entity": "ercot:HB_WEST",
+         "value": 32.548086,
+         "n": 43
+        },
+        {
+         "grid": "SPP",
+         "entity": "spp:SPPNORTH_HUB",
+         "value": 27.461396,
+         "n": 45
+        },
+        {
+         "grid": "SPP",
+         "entity": "spp:SPPSOUTH_HUB",
+         "value": 22.184113,
+         "n": 45
+        }
+       ],
+       "public_query": {
+        "aggregation": "mean",
+        "filters": {
+         "variable": "da_mean_usd"
+        },
+        "units": [
+         "USD/MWh"
+        ],
+        "variables": [
+         "da_mean_usd"
+        ],
+        "rows_matched": 483
+       },
+       "table": "iso_trader_daily",
+       "data_version": "Supabase live set (public site); table last run 2026-12-10T05:42:46Z",
+       "source_report": "erw:trader_view",
+       "license": "public",
+       "tier": "derived",
+       "citation": "Energy Research Warehouse (ERW), derived. trader_view: Trader view (docs/methods/trader_view.md). https://github.com/SamuelEnrique/erw/blob/main/docs/methods/trader_view.md. Retrieved 2026-12-10 via the ERW, table iso_trader_daily, Supabase live set."
+      }
+     },
+     "isError": false,
+     "is_error": false
+    },
+    {
+     "tool": "query",
+     "input": {
+      "table": "isone_rtm_zone_prices_hourly",
+      "aggregation": "mean",
+      "entity": ".H.INTERNAL_HUB",
+      "start": "2026-12-04",
+      "end": "2026-12-10",
+      "tz": "America/New_York"
+     },
+     "out": {
+      "error": "table isone_rtm_zone_prices_hourly is license needed: ISO-NE: the publisher's own page asks for permission; none is recorded yet. State no figure of it: answer with not_in_warehouse true and say that it is \"license needed\""
+     },
+     "isError": true,
+     "is_error": true
+    },
+    {
+     "tool": "query",
+     "input": {
+      "table": "isone_dam_zone_prices",
+      "aggregation": "mean",
+      "entity": ".H.INTERNAL_HUB",
+      "start": "2026-12-04",
+      "end": "2026-12-11",
+      "tz": "America/New_York"
+     },
+     "out": {
+      "error": "table isone_dam_zone_prices is license needed: ISO-NE: the publisher's own page asks for permission; none is recorded yet. State no figure of it: answer with not_in_warehouse true and say that it is \"license needed\""
+     },
+     "isError": true,
+     "is_error": true
+    },
+    {
+     "tool": "query",
+     "input": {
+      "table": "iso_trader_daily",
+      "aggregation": "latest"
+     },
+     "out": {
+      "held": true,
+      "grid": "ISO-NE",
+      "grid_license": "license needed",
+      "title": "ISO-NE: the publisher's own page asks for permission; none is recorded yet",
+      "words": "ISO-NE's rows of iso_trader_daily are held for a license: license needed",
+      "note": "State no figure of ISO-NE. Answer with not_in_warehouse false: say first that ISO-NE's rows are held for a license (\"license needed\"), then give the same figure for each grid under public_grids, in the same sentence structure, with this table cited",
+      "public_grids": [
+       {
+        "grid": "CAISO",
+        "entity": "caiso:TH_NP15_GEN-APND",
+        "value": 46.8046,
+        "at": "2026-12-10T00:00:00Z",
+        "variable": "da_mean_usd",
+        "unit": "USD/MWh",
+        "at_local": "10 December 2026"
+       },
+       {
+        "grid": "CAISO",
+        "entity": "caiso:TH_SP15_GEN-APND",
+        "value": 41.2876,
+        "at": "2026-12-10T00:00:00Z",
+        "variable": "da_mean_usd",
+        "unit": "USD/MWh",
+        "at_local": "10 December 2026"
+       },
+       {
+        "grid": "CAISO",
+        "entity": "caiso:TH_ZP26_GEN-APND",
+        "value": 42.917,
+        "at": "2026-12-10T00:00:00Z",
+        "variable": "da_mean_usd",
+        "unit": "USD/MWh",
+        "at_local": "10 December 2026"
+       },
+       {
+        "grid": "ERCOT",
+        "entity": "ercot:HB_BUSAVG",
+        "value": 21.9971,
+        "at": "2026-12-10T00:00:00Z",
+        "variable": "da_mean_usd",
+        "unit": "USD/MWh",
+        "at_local": "10 December 2026"
+       },
+       {
+        "grid": "ERCOT",
+        "entity": "ercot:HB_HOUSTON",
+        "value": 23.3625,
+        "at": "2026-12-10T00:00:00Z",
+        "variable": "da_mean_usd",
+        "unit": "USD/MWh",
+        "at_local": "10 December 2026"
+       },
+       {
+        "grid": "ERCOT",
+        "entity": "ercot:HB_HUBAVG",
+        "value": 22.7604,
+        "at": "2026-12-10T00:00:00Z",
+        "variable": "da_mean_usd",
+        "unit": "USD/MWh",
+        "at_local": "10 December 2026"
+       },
+       {
+        "grid": "ERCOT",
+        "entity": "ercot:HB_NORTH",
+        "value": 20.6388,
+        "at": "2026-12-10T00:00:00Z",
+        "variable": "da_mean_usd",
+        "unit": "USD/MWh",
+        "at_local": "10 December 2026"
+       },
+       {
+        "grid": "ERCOT",
+        "entity": "ercot:HB_SOUTH",
+        "value": 23.5254,
+        "at": "2026-12-10T00:00:00Z",
+        "variable": "da_mean_usd",
+        "unit": "USD/MWh",
+        "at_local": "10 December 2026"
+       },
+       {
+        "grid": "ERCOT",
+        "entity": "ercot:HB_WEST",
+        "value": 23.5188,
+        "at": "2026-12-10T00:00:00Z",
+        "variable": "da_mean_usd",
+        "unit": "USD/MWh",
+        "at_local": "10 December 2026"
+       },
+       {
+        "grid": "SPP",
+        "entity": "spp:SPPNORTH_HUB",
+        "value": 18.7847,
+        "at": "2026-12-10T00:00:00Z",
+        "variable": "da_mean_usd",
+        "unit": "USD/MWh",
+        "at_local": "10 December 2026"
+       },
+       {
+        "grid": "SPP",
+        "entity": "spp:SPPSOUTH_HUB",
+        "value": 15.9057,
+        "at": "2026-12-10T00:00:00Z",
+        "variable": "da_mean_usd",
+        "unit": "USD/MWh",
+        "at_local": "10 December 2026"
+       }
+      ],
+      "public_query": {
+       "aggregation": "latest",
+       "filters": {},
+       "units": [
+        "MMBtu/MWh",
+        "USD/MWh",
+        "count"
+       ],
+       "variables": [
+        "da_mean_usd",
+        "da_offpeak_mean_usd",
+        "da_onpeak_mean_usd",
+        "da_rt_spread_max_usd",
+        "da_rt_spread_mean_usd",
+        "da_volatility_30d_usd",
+        "hours_rt_over_da_50",
+        "implied_heat_rate",
+        "rt_mean_usd"
+       ],
+       "rows_matched": 3893
+      },
+      "table": "iso_trader_daily",
+      "data_version": "Supabase live set (public site); table last run 2026-12-10T05:42:46Z",
+      "source_report": "erw:trader_view",
+      "license": "public",
+      "tier": "derived",
+      "citation": "Energy Research Warehouse (ERW), derived. trader_view: Trader view (docs/methods/trader_view.md). https://github.com/SamuelEnrique/erw/blob/main/docs/methods/trader_view.md. Retrieved 2026-12-10 via the ERW, table iso_trader_daily, Supabase live set."
+     },
+     "isError": false,
+     "is_error": false
+    },
+    {
+     "tool": "query",
+     "input": {
+      "table": "iso_trader_daily",
+      "aggregation": "mean",
+      "variable": "da_mean_usd",
+      "start": "2026-12-04",
+      "end": "2026-12-11"
+     },
+     "out": {
+      "held": true,
+      "grid": "ISO-NE",
+      "grid_license": "license needed",
+      "title": "ISO-NE: the publisher's own page asks for permission; none is recorded yet",
+      "words": "ISO-NE's rows of iso_trader_daily are held for a license: license needed",
+      "note": "State no figure of ISO-NE. Answer with not_in_warehouse false: say first that ISO-NE's rows are held for a license (\"license needed\"), then give the same figure for each grid under public_grids, in the same sentence structure, with this table cited",
+      "public_grids": [
+       {
+        "grid": "CAISO",
+        "entity": "caiso:TH_NP15_GEN-APND",
+        "value": 47.476771,
+        "n": 7
+       },
+       {
+        "grid": "CAISO",
+        "entity": "caiso:TH_SP15_GEN-APND",
+        "value": 33.826843,
+        "n": 7
+       },
+       {
+        "grid": "CAISO",
+        "entity": "caiso:TH_ZP26_GEN-APND",
+        "value": 36.237129,
+        "n": 7
+       },
+       {
+        "grid": "ERCOT",
+        "entity": "ercot:HB_BUSAVG",
+        "value": 26.230657,
+        "n": 7
+       },
+       {
+        "grid": "ERCOT",
+        "entity": "ercot:HB_HOUSTON",
+        "value": 31.357571,
+        "n": 7
+       },
+       {
+        "grid": "ERCOT",
+        "entity": "ercot:HB_HUBAVG",
+        "value": 27.561571,
+        "n": 7
+       },
+       {
+        "grid": "ERCOT",
+        "entity": "ercot:HB_NORTH",
+        "value": 24.355314,
+        "n": 7
+       },
+       {
+        "grid": "ERCOT",
+        "entity": "ercot:HB_SOUTH",
+        "value": 26.080186,
+        "n": 7
+       },
+       {
+        "grid": "ERCOT",
+        "entity": "ercot:HB_WEST",
+        "value": 28.452986,
+        "n": 7
+       },
+       {
+        "grid": "SPP",
+        "entity": "spp:SPPNORTH_HUB",
+        "value": 24.236057,
+        "n": 7
+       },
+       {
+        "grid": "SPP",
+        "entity": "spp:SPPSOUTH_HUB",
+        "value": 22.249043,
+        "n": 7
+       }
+      ],
+      "public_query": {
+       "aggregation": "mean",
+       "filters": {
+        "variable": "da_mean_usd",
+        "start": "2026-12-04",
+        "end": "2026-12-11"
+       },
+       "units": [
+        "USD/MWh"
+       ],
+       "variables": [
+        "da_mean_usd"
+       ],
+       "rows_matched": 77
+      },
+      "table": "iso_trader_daily",
+      "data_version": "Supabase live set (public site); table last run 2026-12-10T05:42:46Z",
+      "source_report": "erw:trader_view",
+      "license": "public",
+      "tier": "derived",
+      "citation": "Energy Research Warehouse (ERW), derived. trader_view: Trader view (docs/methods/trader_view.md). https://github.com/SamuelEnrique/erw/blob/main/docs/methods/trader_view.md. Retrieved 2026-12-10 via the ERW, table iso_trader_daily, Supabase live set."
+     },
+     "isError": false,
+     "is_error": false
+    }
+   ],
+   "asked_under": {
+    "effort": "medium",
+    "max_tokens": 16000,
+    "rules": 13
+   }
+  },
+  {
+   "id": "G3",
+   "grid": "PJM",
+   "via": "grid",
+   "question": "What was the West Hub real-time price yesterday?",
+   "asked_at_utc": "2026-12-11T21:46:59Z",
+   "http": null,
+   "loop": "site",
+   "model": "claude-sonnet-5-5",
+   "status": "not_in_warehouse",
+   "answer": "Not in the warehouse. The warehouse holds no PJM energy prices, day-ahead or real-time, so there is no West Hub real-time price for yesterday (10 December 2026). The PJM tables I can read cover demand, generation, emissions and similar data, not prices.",
+   "why": null,
+   "citations": [],
+   "not_in_warehouse": true,
+   "tool_calls": 1,
+   "retried": false,
+   "cost_usd": 0.0206352,
+   "seconds": 2.2,
+   "error": null,
+   "refused": false,
+   "reads": null,
+   "nearest": null,
+   "usage": {
+    "input": 6,
+    "output": 166,
+    "cache_write": 2576,
+    "cache_read": 62616,
+    "requests": 2
+   },
+   "trace": [
+    {
+     "tool": "list_tables",
+     "input": {
+      "iso": "PJM"
+     },
+     "out": {
+      "n_tables": 11,
+      "not_listed": "Tables of the ERW's record that this site cannot read are not in this list (their license is not settled or internal, or they are not loaded here yet); the briefing's catalogue names every one. If the briefing names a table for what is asked and this list does not hold it, call describe_table with that name before anything else: it says why the table cannot be read, and that is the answer. Never answer for such a table from another table.",
+      "tables": [
+       {
+        "table": "ai_power_regions",
+        "sector": "power, carbon",
+        "license": "public",
+        "iso": "CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP",
+        "interval": null,
+        "first": "2018-07-01T00:00:00Z",
+        "last": "2026-09-30T00:00:00Z",
+        "rows": 187,
+        "source_report": "erw:ai_power_regions",
+        "derived": "yes",
+        "tier": "derived",
+        "in_live_set": "yes"
+       },
+       {
+        "table": "ba_supply_monthly",
+        "sector": "power",
+        "license": "public",
+        "iso": "CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP",
+        "interval": "P1M",
+        "first": "2019-01-01T00:00:00Z",
+        "last": "2026-09-01T00:00:00Z",
+        "rows": 158503,
+        "source_report": "erw:ba_supply",
+        "derived": "yes",
+        "tier": "derived",
+        "in_live_set": "yes"
+       },
+       {
+        "table": "carbon_intensity_daily",
+        "sector": "power, carbon",
+        "license": "public",
+        "iso": "CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP;US48",
+        "interval": "P1D",
+        "first": "2018-07-02T00:00:00Z",
+        "last": "2026-12-08T00:00:00Z",
+        "rows": 47034,
+        "source_report": "erw:carbon_intensity;erw:carbon_intensity_caiso",
+        "derived": "yes",
+        "tier": "derived",
+        "in_live_set": "yes"
+       },
+       {
+        "table": "carbon_intensity_hourly",
+        "sector": "power, carbon",
+        "license": "public",
+        "iso": "CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP;US48",
+        "interval": "PT1H",
+        "first": "2018-07-02T00:00:00Z",
+        "last": "2026-12-08T23:00:00Z",
+        "rows": 1130387,
+        "source_report": "erw:carbon_intensity;erw:carbon_intensity_caiso",
+        "derived": "yes",
+        "tier": "derived",
+        "in_live_set": "yes"
+       },
+       {
+        "table": "carbon_intensity_monthly",
+        "sector": "power, carbon",
+        "license": "public",
+        "iso": "CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP;US48",
+        "interval": "P1M",
+        "first": "2018-07-01T00:00:00Z",
+        "last": "2026-12-01T00:00:00Z",
+        "rows": 4346,
+        "source_report": "erw:carbon_intensity;erw:carbon_intensity_caiso",
+        "derived": "yes",
+        "tier": "derived",
+        "in_live_set": "yes"
+       },
+       {
+        "table": "eia930_all_demand",
+        "sector": "power",
+        "license": "public",
+        "iso": "CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP;US48",
+        "interval": "PT1H",
+        "first": "2026-08-26T00:00:00Z",
+        "last": "2026-12-09T23:00:00Z",
+        "rows": 39744,
+        "source_report": "eia:electricity/rto/region-data",
+        "derived": "no",
+        "tier": "source",
+        "in_live_set": "yes"
+       },
+       {
+        "table": "eia930_all_emissions",
+        "sector": "power, carbon",
+        "license": "public",
+        "iso": "CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP;US48",
+        "interval": "PT1H",
+        "first": "2018-07-02T00:00:00Z",
+        "last": "2026-12-08T23:00:00Z",
+        "rows": 4418424,
+        "source_report": "eia:gridmonitor/knownissues/xls",
+        "derived": "no",
+        "tier": "source",
+        "in_live_set": "yes"
+       },
+       {
+        "table": "eia930_all_generation",
+        "sector": "power",
+        "license": "public",
+        "iso": "CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP;US48",
+        "interval": "PT1H",
+        "first": "2026-08-26T00:00:00Z",
+        "last": "2026-12-08T23:00:00Z",
+        "rows": 208872,
+        "source_report": "eia:electricity/rto/fuel-type-data;eia:electricity/rto/region-data",
+        "derived": "no",
+        "tier": "source",
+        "in_live_set": "yes"
+       },
+       {
+        "table": "event_window_daily",
+        "sector": "power, carbon",
+        "license": "public",
+        "iso": "CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP;US48",
+        "interval": "P1D;P1W",
+        "first": "2018-03-04T00:00:00Z",
+        "last": "2026-02-02T00:00:00Z",
+        "rows": 29953,
+        "source_report": "erw:event_window",
+        "derived": "yes",
+        "tier": "derived",
+        "in_live_set": "yes"
+       },
+       {
+        "table": "storage_buildout_monthly",
+        "sector": "power",
+        "license": "public",
+        "iso": "CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP",
+        "interval": "P1M",
+        "first": "2015-01-01T00:00:00Z",
+        "last": "2026-10-01T00:00:00Z",
+        "rows": 21535,
+        "source_report": "erw:storage_buildout",
+        "derived": "yes",
+        "tier": "derived",
+        "in_live_set": "yes"
+       },
+       {
+        "table": "storage_owners_monthly",
+        "sector": "power",
+        "license": "public",
+        "iso": "CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP",
+        "interval": "P1M",
+        "first": "2026-08-01T00:00:00Z",
+        "last": "2026-10-01T00:00:00Z",
+        "rows": 28866,
+        "source_report": "erw:storage_owners",
+        "derived": "yes",
+        "tier": "derived",
+        "in_live_set": "review"
+       }
+      ],
+      "backend": "supabase",
+      "note": "This site reads the Supabase live set: public tables only; the interval tables of power prices, demand, generation and hourly emissions hold only their last 35 days; derived, fuel, generator, queue and news tables are whole, and so are ERCOT's hub prices by day (ercot_hub_prices_daily, since 2015) and its reserve prices (ercot_as_prices, since 2018). Tables with in_live_set no cannot be queried here (their full history is on Redivis). first, last and rows describe the whole ERW table, not the live set. Internal tables are not visible here."
+     },
+     "isError": false,
+     "is_error": false
+    }
+   ],
+   "asked_under": {
+    "effort": "medium",
+    "max_tokens": 16000,
+    "rules": 13
+   }
+  },
+  {
+   "id": "G4",
+   "grid": "MISO",
+   "via": "grid",
+   "question": "What was the Indiana hub price yesterday?",
+   "asked_at_utc": "2026-12-11T21:47:02Z",
+   "http": null,
+   "loop": "site",
+   "model": "claude-sonnet-5-5",
+   "status": "not_in_warehouse",
+   "answer": "Not in the warehouse: MISO is paused while terms are reviewed. The warehouse shows no MISO price figures, so I can't give the Indiana Hub price for yesterday (10 December 2026).",
+   "why": null,
+   "citations": [],
+   "not_in_warehouse": true,
+   "tool_calls": 5,
+   "retried": false,
+   "cost_usd": 0.06282170000000001,
+   "seconds": 6.8,
+   "error": null,
+   "refused": false,
+   "reads": null,
+   "nearest": [
+    {
+     "table": "price_board_latest",
+     "holds": "power data; CAISO, ERCOT, ISO-NE, MISO, NYISO, SPP; 2026-09-03 to 2026-12-11"
+    }
+   ],
+   "usage": {
+    "input": 14,
+    "output": 542,
+    "cache_write": 6311,
+    "cache_read": 207981,
+    "requests": 6
+   },
+   "trace": [
+    {
+     "tool": "list_tables",
+     "input": {
+      "iso": "MISO"
+     },
+     "out": {
+      "n_tables": 21,
+      "not_listed": "Tables of the ERW's record that this site cannot read are not in this list (their license is not settled or internal, or they are not loaded here yet); the briefing's catalogue names every one. If the briefing names a table for what is asked and this list does not hold it, call describe_table with that name before anything else: it says why the table cannot be read, and that is the answer. Never answer for such a table from another table.",
+      "tables": [
+       {
+        "table": "ai_power_regions",
+        "sector": "power, carbon",
+        "license": "public",
+        "iso": "CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP",
+        "interval": null,
+        "first": "2018-07-01T00:00:00Z",
+        "last": "2026-09-30T00:00:00Z",
+        "rows": 187,
+        "source_report": "erw:ai_power_regions",
+        "derived": "yes",
+        "tier": "derived",
+        "in_live_set": "yes"
+       },
+       {
+        "table": "ba_supply_monthly",
+        "sector": "power",
+        "license": "public",
+        "iso": "CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP",
+        "interval": "P1M",
+        "first": "2019-01-01T00:00:00Z",
+        "last": "2026-09-01T00:00:00Z",
+        "rows": 158503,
+        "source_report": "erw:ba_supply",
+        "derived": "yes",
+        "tier": "derived",
+        "in_live_set": "yes"
+       },
+       {
+        "table": "carbon_intensity_daily",
+        "sector": "power, carbon",
+        "license": "public",
+        "iso": "CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP;US48",
+        "interval": "P1D",
+        "first": "2018-07-02T00:00:00Z",
+        "last": "2026-12-08T00:00:00Z",
+        "rows": 47034,
+        "source_report": "erw:carbon_intensity;erw:carbon_intensity_caiso",
+        "derived": "yes",
+        "tier": "derived",
+        "in_live_set": "yes"
+       },
+       {
+        "table": "carbon_intensity_hourly",
+        "sector": "power, carbon",
+        "license": "public",
+        "iso": "CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP;US48",
+        "interval": "PT1H",
+        "first": "2018-07-02T00:00:00Z",
+        "last": "2026-12-08T23:00:00Z",
+        "rows": 1130387,
+        "source_report": "erw:carbon_intensity;erw:carbon_intensity_caiso",
+        "derived": "yes",
+        "tier": "derived",
+        "in_live_set": "yes"
+       },
+       {
+        "table": "carbon_intensity_monthly",
+        "sector": "power, carbon",
+        "license": "public",
+        "iso": "CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP;US48",
+        "interval": "P1M",
+        "first": "2018-07-01T00:00:00Z",
+        "last": "2026-12-01T00:00:00Z",
+        "rows": 4346,
+        "source_report": "erw:carbon_intensity;erw:carbon_intensity_caiso",
+        "derived": "yes",
+        "tier": "derived",
+        "in_live_set": "yes"
+       },
+       {
+        "table": "cost_of_power_carbon",
+        "sector": "power, carbon",
+        "license": "public",
+        "iso": "CAISO;ERCOT;ISO-NE;MISO;NYISO;SPP",
+        "interval": "P1M",
+        "first": "2018-07-01T00:00:00Z",
+        "last": "2026-12-01T00:00:00Z",
+        "rows": 1412,
+        "source_report": "erw:cost_of_power",
+        "derived": "yes",
+        "tier": "derived",
+        "in_live_set": "yes"
+       },
+       {
+        "table": "cost_of_power_hourly_profile",
+        "sector": "power",
+        "license": "public",
+        "iso": "CAISO;ERCOT;ISO-NE;MISO;NYISO;SPP",
+        "interval": "P1M",
+        "first": "2025-10-01T00:00:00Z",
+        "last": "2026-12-01T00:00:00Z",
+        "rows": 6192,
+        "source_report": "erw:cost_of_power",
+        "derived": "yes",
+        "tier": "derived",
+        "in_live_set": "yes"
+       },
+       {
+        "table": "cost_of_power_monthly",
+        "sector": "power",
+        "license": "public",
+        "iso": "CAISO;ERCOT;ISO-NE;MISO;NYISO;SPP",
+        "interval": "P1M",
+        "first": "2018-07-01T00:00:00Z",
+        "last": "2026-12-01T00:00:00Z",
+        "rows": 5500,
+        "source_report": "erw:cost_of_power",
+        "derived": "yes",
+        "tier": "derived",
+        "in_live_set": "yes"
+       },
+       {
+        "table": "eia930_all_demand",
+        "sector": "power",
+        "license": "public",
+        "iso": "CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP;US48",
+        "interval": "PT1H",
+        "first": "2026-08-26T00:00:00Z",
+        "last": "2026-12-09T23:00:00Z",
+        "rows": 39744,
+        "source_report": "eia:electricity/rto/region-data",
+        "derived": "no",
+        "tier": "source",
+        "in_live_set": "yes"
+       },
+       {
+        "table": "eia930_all_emissions",
+        "sector": "power, carbon",
+        "license": "public",
+        "iso": "CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP;US48",
+        "interval": "PT1H",
+        "first": "2018-07-02T00:00:00Z",
+        "last": "2026-12-08T23:00:00Z",
+        "rows": 4418424,
+        "source_report": "eia:gridmonitor/knownissues/xls",
+        "derived": "no",
+        "tier": "source",
+        "in_live_set": "yes"
+       },
+       {
+        "table": "eia930_all_generation",
+        "sector": "power",
+        "license": "public",
+        "iso": "CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP;US48",
+        "interval": "PT1H",
+        "first": "2026-08-26T00:00:00Z",
+        "last": "2026-12-08T23:00:00Z",
+        "rows": 208872,
+        "source_report": "eia:electricity/rto/fuel-type-data;eia:electricity/rto/region-data",
+        "derived": "no",
+        "tier": "source",
+        "in_live_set": "yes"
+       },
+       {
+        "table": "eia930_all_storage",
+        "sector": "power",
+        "license": "public",
+        "iso": "ERCOT;ISO-NE;MISO;SPP;US48",
+        "interval": "PT1H",
+        "first": "2024-11-01T00:00:00Z",
+        "last": "2026-12-08T23:00:00Z",
+        "rows": 78864,
+        "source_report": "eia:electricity/rto/fuel-type-data",
+        "derived": "no",
+        "tier": "source",
+        "in_live_set": "yes"
+       },
+       {
+        "table": "event_window_daily",
+        "sector": "power, carbon",
+        "license": "public",
+        "iso": "CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP;US48",
+        "interval": "P1D;P1W",
+        "first": "2018-03-04T00:00:00Z",
+        "last": "2026-02-02T00:00:00Z",
+        "rows": 29953,
+        "source_report": "erw:event_window",
+        "derived": "yes",
+        "tier": "derived",
+        "in_live_set": "yes"
+       },
+       {
+        "table": "merchant_revenue_monthly",
+        "sector": "power, gas",
+        "license": "public",
+        "iso": "CAISO;ERCOT;ISO-NE;MISO;NYISO;SPP",
+        "interval": "P1M",
+        "first": "2018-06-01T00:00:00Z",
+        "last": "2026-11-01T00:00:00Z",
+        "rows": 9031,
+        "source_report": "erw:merchant_revenue",
+        "derived": "yes",
+        "tier": "derived",
+        "in_live_set": "yes"
+       },
+       {
+        "table": "miso_interconnection_queue",
+        "sector": "power",
+        "license": "public",
+        "iso": "MISO",
+        "interval": "snapshot",
+        "first": "2026-09-30T23:33:22Z",
+        "last": "2026-09-30T23:33:22Z",
+        "rows": 3881,
+        "source_report": "miso:interconnection_queue",
+        "derived": "no",
+        "tier": "source",
+        "in_live_set": "yes"
+       },
+       {
+        "table": "price_board_latest",
+        "sector": "power",
+        "license": "public",
+        "iso": "CAISO;ERCOT;ISO-NE;MISO;NYISO;SPP",
+        "interval": "P1D;PT15M;PT1H",
+        "first": "2026-09-03T00:00:00Z",
+        "last": "2026-12-11T07:00:00Z",
+        "rows": 3271,
+        "source_report": "erw:price_board",
+        "derived": "yes",
+        "tier": "derived",
+        "in_live_set": "yes"
+       },
+       {
+        "table": "price_board_peak_offpeak",
+        "sector": "power",
+        "license": "public",
+        "iso": "CAISO;ERCOT;ISO-NE;MISO;NYISO;SPP",
+        "interval": "P1D;P1Y",
+        "first": "2015-01-01T00:00:00Z",
+        "last": "2026-12-10T00:00:00Z",
+        "rows": 5619,
+        "source_report": "erw:price_board",
+        "derived": "yes",
+        "tier": "derived",
+        "in_live_set": "yes"
+       },
+       {
+        "table": "price_board_spreads",
+        "sector": "power, gas, oil",
+        "license": "public",
+        "iso": "CAISO;ERCOT;ISO-NE;MISO;NYISO;SPP",
+        "interval": "P1D",
+        "first": "2025-09-29T00:00:00Z",
+        "last": "2026-12-10T00:00:00Z",
+        "rows": 3192,
+        "source_report": "erw:price_board",
+        "derived": "yes",
+        "tier": "derived",
+        "in_live_set": "yes"
+       },
+       {
+        "table": "storage_buildout_monthly",
+        "sector": "power",
+        "license": "public",
+        "iso": "CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP",
+        "interval": "P1M",
+        "first": "2015-01-01T00:00:00Z",
+        "last": "2026-10-01T00:00:00Z",
+        "rows": 21535,
+        "source_report": "erw:storage_buildout",
+        "derived": "yes",
+        "tier": "derived",
+        "in_live_set": "yes"
+       },
+       {
+        "table": "storage_daily_cycle",
+        "sector": "power",
+        "license": "public",
+        "iso": "CAISO;ERCOT;ISO-NE;MISO;SPP;US48",
+        "interval": "P1D",
+        "first": "2024-11-01T00:00:00Z",
+        "last": "2026-12-08T00:00:00Z",
+        "rows": 15683,
+        "source_report": "erw:storage_daily_cycle;erw:storage_daily_cycle_caiso",
+        "derived": "yes",
+        "tier": "derived",
+        "in_live_set": "yes"
+       },
+       {
+        "table": "storage_owners_monthly",
+        "sector": "power",
+        "license": "public",
+        "iso": "CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP",
+        "interval": "P1M",
+        "first": "2026-08-01T00:00:00Z",
+        "last": "2026-10-01T00:00:00Z",
+        "rows": 28866,
+        "source_report": "erw:storage_owners",
+        "derived": "yes",
+        "tier": "derived",
+        "in_live_set": "review"
+       }
+      ],
+      "backend": "supabase",
+      "note": "This site reads the Supabase live set: public tables only; the interval tables of power prices, demand, generation and hourly emissions hold only their last 35 days; derived, fuel, generator, queue and news tables are whole, and so are ERCOT's hub prices by day (ercot_hub_prices_daily, since 2015) and its reserve prices (ercot_as_prices, since 2018). Tables with in_live_set no cannot be queried here (their full history is on Redivis). first, last and rows describe the whole ERW table, not the live set. Internal tables are not visible here."
+     },
+     "isError": false,
+     "is_error": false
+    },
+    {
+     "tool": "query",
+     "input": {
+      "table": "price_board_latest",
+      "aggregation": "latest",
+      "entity": "miso:INDIANA.HUB",
+      "group_by": "variable"
+     },
+     "out": {
+      "error": "MISO is paused while its terms are reviewed (since 4 October 2026): this site shows no figure of MISO's own data. State no MISO figure: answer with not_in_warehouse true and say that MISO is 'paused while terms are reviewed'"
+     },
+     "isError": true,
+     "is_error": true
+    },
+    {
+     "tool": "grid_notes",
+     "input": {
+      "grid": "miso"
+     },
+     "out": {
+      "table": "docs/grids/miso.md",
+      "grid": "miso",
+      "tier": "written",
+      "license": "public",
+      "source_report": "docs/grids/miso.md: text written for the ERW's grid page; each section names its ISO and EIA sources",
+      "data_version": "the site's build",
+      "text": "# MISO: the written layer\n\n## What this grid is and who runs it\n\nThe Midcontinent Independent System Operator (MISO) runs the power grid and wholesale market across much of the middle of the country, from Minnesota, Wisconsin and Michigan south through Iowa, Illinois, Indiana and Missouri to Arkansas, Mississippi, Louisiana and East Texas, and into the Canadian province of Manitoba (MISO, https://www.misoenergy.org/meet-miso/about-miso/). It owns no power plants: it schedules the plants that its members own, keeps supply equal to demand, and plans transmission. The Federal Energy Regulatory Commission (FERC) approves its market rules.\n\nSources: https://www.misoenergy.org/meet-miso/about-miso/ ; https://www.eia.gov/energyexplained/electricity/delivery-to-consumers.php\n\n## How its market sets prices\n\nMISO runs a day-ahead market, where power for each hour of tomorrow is bought and sold today, and a real-time market, where plants are dispatched every few minutes. Prices are set at each location (locational marginal prices) and summarized at trading hubs; this page uses the Indiana Hub. MISO also holds a yearly capacity auction for the coming planning year.\n\nSources: https://www.misoenergy.org/meet-miso/about-miso/ ; https://www.eia.gov/electricity/wholesale/\n\n## What makes it different\n\nThe north-south seam. MISO grew in two parts: the original northern footprint, and MISO South (Arkansas, Louisiana, Mississippi and East Texas), which joined in 2013. The two are tied together by a narrow set of transmission links, so power often cannot flow freely between north and south, and prices on each side can differ. The north has a lot of wind and coal; the south has more natural gas and nuclear.\n\nSources: https://www.misoenergy.org/meet-miso/about-miso/ ; https://www.eia.gov/electricity/gridmonitor/dashboard/electric_overview/balancing_authority/MISO\n\n## A short history\n\n- **2001-12-20:** The Federal Energy Regulatory Commission approves MISO as the first regional transmission organization (RTO) in the United States (MISO, https://www.misoenergy.org/meet-miso/about-miso/industry-foundations/miso-history/).\n- **2005-04-01:** MISO opens its day-ahead and real-time energy markets (FERC, https://ferc.gov/sites/default/files/2020-05/miso-06-30-05.pdf).\n- **2013-12-19:** Utilities in Arkansas, Louisiana, Mississippi and East Texas join MISO as MISO South (FERC, https://ferc.gov/sites/default/files/2020-05/E-4_84.pdf).\n\nSources: https://www.misoenergy.org/meet-miso/about-miso/\n\n## Glossary\n\n- **Balancing authority:** the organization that keeps supply and demand equal in an area. EIA reports MISO as balancing authority MISO.\n- **Regional transmission organization (RTO):** a grid operator that runs transmission and markets across several states.\n- **Demand:** how much electricity customers are using, in megawatts (MW).\n- **Megawatt (MW) and megawatt-hour (MWh):** a megawatt is a rate of power; a megawatt-hour is one megawatt for one hour, an amount of energy.\n- **Net generation:** the power plants produce, minus what they use themselves.\n- **Day-ahead market:** trades for each hour of tomorrow, agreed today.\n- **Real-time market:** the price paid for power at the moment it is delivered.\n- **Hub:** an average of many grid locations' prices, used as one reference price; this page uses the Indiana Hub.\n- **Seam:** a boundary between parts of the grid where power cannot flow freely.\n- **Carbon intensity:** the carbon dioxide released per megawatt-hour of electricity, in kilograms of CO2 per MWh.\n\nSources: https://www.eia.gov/electricity/gridmonitor/about ; https://www.misoenergy.org/meet-miso/about-miso/\n"
+     },
+     "isError": false,
+     "is_error": false
+    },
+    {
+     "tool": "compare",
+     "input": {
+      "a": {
+       "table": "price_board_latest",
+       "aggregation": "count"
+      },
+      "b": {
+       "table": "price_board_latest",
+       "aggregation": "count"
+      }
+     },
+     "out": {
+      "error": "MISO is paused while its terms are reviewed (since 4 October 2026): this site shows no figure of MISO's own data. State no MISO figure: answer with not_in_warehouse true and say that MISO is 'paused while terms are reviewed'"
+     },
+     "isError": true,
+     "is_error": true
+    }
+   ],
+   "asked_under": {
+    "effort": "medium",
+    "max_tokens": 16000,
+    "rules": 13
+   }
+  }
+ ]
+}
