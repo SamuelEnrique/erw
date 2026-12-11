@@ -254,3 +254,23 @@ The chain's part D asks for Research to be read against window 1's test question
 Right, with the figure worked: every other answer of the three files; the list is in the section for window 1 in `docs/state/landing_request_window1.md` (02:07 UTC). One figure looked wrong and is not: ERCOT's South hub and North hub both print a real-time mean of USD 32.02 over 2025 (32.018 and 32.016).
 
 **In all, 167 questions of this window's own put to the written answers with no model, in nine files, and window 1's 52 test answers worked by hand: one card with a wrong count (`queue_mw`, gas), one percentage off in its last place, and no held grid's figure.**
+
+## The sixty the Research page prints at its foot, worked by hand (main at `be4ae516e`, 02:09 UTC 11 December)
+
+The Research page, on Friday's path, prints the result of sixty test questions asked on 10 December (`site/data/research/sixty_c840.json`): 30 answered, "no wrong number" among them, 3 of the 30 an answer to another question. Window 1 checked each by hand itself. This window worked the figures a second time from the tables with the csv module (`runs/c845/head18_hand.py`, and the earlier files for the ones met before). **The page's line stands: the figures of 29 of the 30 answered sentences were worked and every one is right.** The one not worked: i02's 178 of 730 discharge hours, a stored card's figure and marked by window 1 as an answer to another question.
+
+| Answers | Figures, each as the page's file gives it and as the table gives it by hand |
+|---|---|
+| d06, s02, s06, i04, d12: spot prices | Henry Hub 2025 mean USD 3.52 over 247 days (3.5186); USD 3.4 at the end of 2024 and USD 4.0 at the end of 2025; Brent 2025 mean USD 69.14 over 253 days (69.1426); Henry Hub October 2026 USD 2.99 and October 2025 USD 3.20, 22 days each (2.9877, 3.1991); WTI USD 86.72 on 1 December 2026 |
+| d05, c15: peaks | ERCOT 83,597 MW in 2025 (the hour from 17:00 Central on 18 August; 8,736 of the year's hours are held); CAISO 43,860 MW on 21 August 2025 |
+| d04, c07, s03: ERCOT hubs by month | West, October 2026, real-time USD 38.04 (38.0428 over 2,976 intervals); Houston, August 2026, real-time USD 36.45 (36.4471); North, October 2026, day-ahead USD 34.47 and real-time USD 33.70 (34.4686, 33.7036) |
+| i09: SPP's South hub, day-ahead, 2025 | USD 29.34 (29.335 on the Central year, 29.3408 on the UTC year) |
+| i01: the evening premium, 2024 to 2025 | USD 8.93 to USD 14.52 at the hub average. The stored card on the same page gives the bus average: USD 13.65 in 2025. Both are the table's figures, for two different averages |
+| d02, c04, i05: queues | ERCOT batteries 152,388.89 MW over 815 active positions; CAISO withdrawn 382,786.67 MW over 1,766; SPP 133,972.91 MW over 624 active |
+| d09, i10, s04: batteries | CAISO 11,746.3 to 15,777.3 MW over 2025, 4,031 more; the US 43,683.2 MW in December 2025; California 16,507.6 MW and 56,502.9 MWh |
+| c02, c09, s01, s05: EIA's monthly tables | California residential sales 11,160,409.14 MWh in August 2026; Illinois nuclear 97,670,262 MWh in 2025; US natural gas 1,811,003,580.11 MWh, nuclear 785,304,392 of 4,425,028,526 MWh, a share of 0.177469 |
+| c03, c10: notices | CAISO 3 events in 2025 (two Restricted Maintenance Operations, one transmission emergency); ERCOT 5 in October 2026 (three advisories, two updates), the newest dated 15 October |
+| c06: CAISO's curtailment in 2025 | solar 3,482,322.88 MWh, wind 283,304.995 MWh, twelve months |
+| i06, i08, i11, s09: written cards | 8,927 MW approved; 8,406 MW out on average, 8,877 MW in 2025, 22,175 MW on the worst day; USD 32.88 at the November 2026 auction against USD 28.32 |
+
+Not worked: the split of ERCOT's battery queue by ERCOT's own stage (d02) and California's count of 313 units (s04).
