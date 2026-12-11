@@ -1,0 +1,13 @@
+C:\Users\lossa\Documents\erw\.venv\Lib\site-packages\openpyxl\worksheet\_reader.py:329: UserWarning: Unknown extension is not supported and will be removed
+  warn(msg)
+TRE CO2 MEF by hour (kg/MWh): 1:565 2:595 3:645 4:642 5:568 6:457 7:596 8:542 9:510 10:487 11:492 12:479 13:484 14:489 15:485 16:508 17:512 18:512 19:497 20:512 21:503 22:456 23:475 24:517
+
+======== hour 1 = 00:00 to 01:00 (hour ending)
+Siler-Evans and others (2012), TRE, mef: 359 days kept; charged 1528.6246 MWh/MW at 527.40 kg/MWh; discharged 1307.7937 at 500.24; left at days' ends 7.9343 MWh/MW (4.2688 t); t avoided per MW -147.7086; for 100 MW -14,771 t
+Siler-Evans and others (2012), TRE, lo: 359 days kept; charged 1528.6246 MWh/MW at 518.77 kg/MWh; discharged 1307.7937 at 491.93; left at days' ends 7.9343 MWh/MW (4.1861 t); t avoided per MW -145.4782; for 100 MW -14,548 t
+Siler-Evans and others (2012), TRE, hi: 359 days kept; charged 1528.6246 MWh/MW at 536.03 kg/MWh; discharged 1307.7937 at 508.56; left at days' ends 7.9343 MWh/MW (4.3516 t); t avoided per MW -149.9390; for 100 MW -14,994 t
+
+======== hour 1 = 01:00 to 02:00 (hour starting)
+Siler-Evans and others (2012), TRE, mef: 359 days kept; charged 1528.6246 MWh/MW at 525.31 kg/MWh; discharged 1307.7937 at 503.20; left at days' ends 7.9343 MWh/MW (4.1628 t); t avoided per MW -140.7464; for 100 MW -14,075 t
+Siler-Evans and others (2012), TRE, lo: 359 days kept; charged 1528.6246 MWh/MW at 515.95 kg/MWh; discharged 1307.7937 at 496.04; left at days' ends 7.9343 MWh/MW (4.0764 t); t avoided per MW -135.9043; for 100 MW -13,590 t
+Siler-Evans and others (2012), TRE, hi: 359 days kept; charged 1528.6246 MWh/MW at 534.66 kg/MWh; discharged 1307.7937 at 510.37; left at days' ends 7.9343 MWh/MW (4.2493 t); t avoided per MW -145.5885; for 100 MW -14,559 t
