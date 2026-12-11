@@ -6,9 +6,15 @@ latest week held is compared with the same week one year before (364 days earlie
 mean of the same week in each of the five years before it (364, 728, 1,092, 1,456 and 1,820 days earlier). A week the
 table does not hold is not filled: the average then names the weeks it lacks and is not given. EIA's own five-year
 average is computed by EIA and can differ slightly where report weeks shift between years.
+
+Chain 840 (D2, window 2's row BW20): a question may name a week, as "the first (second, third, fourth, last) week of
+November 2025" (the report weeks dated in that month, in order) or by the report's own date ("the week of 7 November
+2025"); that week is then read the same way, against the same week of the years before it. A date that is not a report
+week held is refused, naming the nearest held.
 """
 
 import os
+import re
 
 import pandas as pd
 
@@ -21,18 +27,55 @@ MATCH = [("gas",), ("storage", "stored", "inventor", "stocks")]
 # chain 825 (the laptop's row FV7): the places and the measures this answer covers; a question naming another is refused (engine.pick)
 PLACES = {"lower 48"}
 COVERS = set()
+TAKES_QUESTION = True
+ANY_MONTH = True
+ANY_DAY = True
+ANY_YEAR = True
+MONTHS = ["january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december"]
+ORD = {"first": 0, "second": 1, "third": 2, "fourth": 3, "last": -1}
+
+
+def week_asked(question, held):
+    """The report week a question names, or None for the latest; NoData when it names one not held."""
+    q = re.sub(r"[^a-z0-9 ]+", " ", (question or "").lower())
+    mon = "|".join(MONTHS)
+    m = re.search(rf"\b(first|second|third|fourth|last) week (?:of|in) ({mon}) ((?:19|20)\d\d)\b", q)
+    if m:
+        key = f"{m.group(3)}-{MONTHS.index(m.group(2)) + 1:02d}"
+        wk = sorted(d for d in held if d[:7] == key)
+        if not wk or (ORD[m.group(1)] >= 0 and ORD[m.group(1)] >= len(wk)):
+            raise NoData(f"no {m.group(1)} report week of {m.group(2).title()} {m.group(3)} is held")
+        return wk[ORD[m.group(1)]]
+    days = [(int(a), MONTHS.index(b) + 1, int(c)) for a, b, c in re.findall(rf"\b(\d{{1,2}})(?:st|nd|rd|th)? (?:of )?({mon}) ((?:19|20)\d\d)\b", q)]
+    days += [(int(b), MONTHS.index(a) + 1, int(c)) for a, b, c in re.findall(rf"\b({mon}) (\d{{1,2}})(?:st|nd|rd|th)? ((?:19|20)\d\d)\b", q)]
+    if days:
+        if len(set(days)) > 1:
+            raise NoData("the question names more than one day; this answer reads one report week")
+        a, b, c = days[0]
+        try:
+            day = pd.Timestamp(year=c, month=b, day=a).strftime("%Y-%m-%d")
+        except ValueError:
+            raise NoData("the question names a day that does not exist")
+        if day not in held:
+            near = [x for x in (max((d for d in held if d < day), default=None), min((d for d in held if d > day), default=None)) if x]
+            raise NoData(f"{day} is not a report week held (EIA dates each week by its last day" + (f"; the nearest held are {' and '.join(near)})" if near else ")"))
+        return day
+    if re.search(rf"\b({mon})\b|\b(19|20)\d\d\b", q):
+        raise NoData("the question names a month or a year, not a week; this answer reads one report week (\"the first week of November 2025\", or the week's date)")
+    return None
 TABLES = ["eia_gas_storage_weekly"]
 ENTITY = "eia:NW2_EPG0_SWO_R48_BCF"
 CSV_NAME = "erw_2026_research_gas_storage_week.csv"
 
 
-def compute(in_dir=None):
+def compute(in_dir=None, question=None):
     d = read_table("eia_gas_storage_weekly", in_dir, keep=lambda c: (c["entity"] == ENTITY) & (c["variable"] == "working_gas"))
     if d.empty:
         raise NoData("no Lower 48 working gas rows")
     d["day"] = d["ts_utc"].str[:10]
     by = {r["day"]: (float(r["value"]), r["retrieved_at"]) for _, r in d.iterrows()}
-    last = max(by)
+    asked = week_asked(question, set(by))
+    last = asked or max(by)
     t = pd.Timestamp(last)
     rows = [{"role": "latest", "week": last, "years_before": 0, "working_gas_bcf": by[last][0], "table": TABLES[0], "read": by[last][1]}]
     for k in range(1, 6):
@@ -40,9 +83,11 @@ def compute(in_dir=None):
         v = by.get(wk)
         rows.append({"role": "same_week_before", "week": wk, "years_before": k, "working_gas_bcf": None if v is None else v[0],
                      "table": TABLES[0], "read": None if v is None else v[1]})
-    for w in sorted(x for x in by if x > (t - pd.Timedelta(days=364 * 2)).strftime("%Y-%m-%d") and x != last):      # the chart's two years
+    for w in sorted(x for x in by if x > (t - pd.Timedelta(days=364 * 2)).strftime("%Y-%m-%d") and x < last):      # the chart's two years
         rows.append({"role": "chart", "week": w, "years_before": None, "working_gas_bcf": by[w][0], "table": TABLES[0], "read": by[w][1]})
-    return rows, {"tables": [table_line(t_, in_dir) for t_ in TABLES]}
+    return rows, {"tables": [table_line(t_, in_dir) for t_ in TABLES], "asked": asked,
+                  "asks": (f"How much working gas was in Lower 48 storage in the report week of {asked}, against a year before and the five-year average?"
+                           if asked else ASKS)}
 
 
 def numbers(rows):

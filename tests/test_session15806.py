@@ -458,6 +458,30 @@ class Advice(unittest.TestCase):
         self.assertEqual(engine.pick("What was the evening premium in Texas in 2025?")[0].NAME, "premium_years")
 
 
+class Bw20(unittest.TestCase):
+    """Chain 840 (D2, window 2's row BW20): a named week of gas storage, the states ranked by a year's crude output, and a
+    count of reactors out on a day, each taken by a written answer."""
+
+    def test_picks_and_reactors(self):
+        import engine
+        self.assertEqual(engine.pick("Which state produced the most crude oil in 2025?")[0].NAME, "crude_states_year")
+        self.assertEqual(engine.pick("Which state's crude oil production grew most over the last year?")[0].NAME, "crude_states_growth")
+        self.assertEqual(engine.pick("How much working gas was in underground storage in the Lower 48 states in the first week of November 2025, "
+                                     "in Bcf?")[0].NAME, "gas_storage_week")
+        self.assertEqual(engine.pick("How many nuclear reactors were on outage in the United States on 4 July 2026?")[0].NAME, "nuclear_reactors_day")
+        self.assertEqual(engine.pick("How much US nuclear capacity was out of service on 1 October 2026?")[0].NAME, "nuclear_outage_day")
+        with tempfile.TemporaryDirectory() as d:
+            rows = []
+            for e, node, cap, out in (("eia_nuclear_outages_gen:1:1", "A, reactor 1", 1000, 1000), ("eia_nuclear_outages_gen:1:2", "A, reactor 2", 1000, 250),
+                                      ("eia_nuclear_outages_gen:2:1", "B, reactor 1", 900, 0)):
+                rows += [f"{e},capacity,2026-07-04T00:00:00Z,{cap},MW,P1D,\"{node}\",2026-12-10T17:58:26Z",
+                         f"{e},outage,2026-07-04T00:00:00Z,{out},MW,P1D,\"{node}\",2026-12-10T17:58:26Z"]
+            with open(os.path.join(d, "eia_nuclear_outages_generator_daily.csv"), "w", encoding="utf-8", newline="\n") as f:
+                f.write("# Retrieved: 20261210T175826Z (UTC) by a test fixture\nentity,variable,ts_utc,value,unit,freq,node,retrieved_at\n" + "\n".join(rows) + "\n")
+            c = engine.answer("How many nuclear reactors were on outage in the United States on 4 July 2026?", in_dir=d, checks=False, log=lambda *a: None)
+            self.assertEqual((c["numbers"]["reactors"], c["numbers"]["out_whole"], c["numbers"]["out_part"]), (3, 1, 1))
+
+
 class Lng(unittest.TestCase):
     def test_eias_total_not_the_terminals_sum(self):
         import engine
