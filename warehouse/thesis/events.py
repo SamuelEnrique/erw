@@ -1316,7 +1316,7 @@ def blind_check(r, niche, geography, store, log, today=None, most=20, lead_searc
     return summary
 
 
-_RAISE_TITLE = re.compile(r"^\s*(?:Exclusive:\s*|Scoop:\s*)?([A-Z][\w&.'-]*(?: [A-Z][\w&.'-]*){0,3}?) (?:Raises|Raised|Secures|Secured|Closes|Closed|Lands|Bags|Nabs)\b"
+_RAISE_TITLE = re.compile(r"^\s*(?:Exclusive:\s*|Scoop:\s*)?([A-Z][\w&.'-]*(?: [A-Z][\w&.'-]*){0,3}?) (?:Raises|Raised|Secures|Secured|Closes|Closed|Lands|Bags|Nabs|Launches [Ww]ith)\b"
                           r".{0,80}\b(?:Series [A-F]|[Ss]eed|[Rr]ound|[Ff]unding|[Mm]illion|[Bb]illion|\$\d)")
 
 
@@ -1448,10 +1448,34 @@ def opens_with(what):
     return name if len(name) >= 3 else ""
 
 
-def register(r, store, today=None):
+def load_pages(path):
+    """Chain 875: the texts the stage read for a store, {url: text}, from the pages store beside it; {} when none."""
+    p = (path or "")[:-5] + "_pages.json"
+    if not path or not os.path.exists(p):
+        return {}
+    return {u: x.get("text") or "" for u, x in (json.load(open(p, encoding="utf-8")).get("pages") or {}).items() if x.get("text")}
+
+
+def dateline_passage(text, date):
+    """Chain 875 (datacenter try 6: VoltaGrid's raise of USD 1 billion lost its Capital row, "no cited source dates it",
+    while its page carries "May 12, 2026" under the headline, outside the passages kept): the words of the page around its
+    dateline, when the dateline is the event's own month; "" otherwise."""
+    day = dateline(text)
+    if not day or not date or day[:7] != str(date)[:7]:
+        return ""
+    y, mo, d = day.split("-")
+    name = dt.date(int(y), int(mo), 1).strftime("%B")
+    m = re.search(rf"\b(?:{name[:3]}[a-z]*\.? {int(d)}(?:st|nd|rd|th)?,? {y}|{int(d)}(?:st|nd|rd|th)? {name[:3]}[a-z]*\.?,? {y})\b", text[:2000])
+    if not m:
+        return ""
+    return re.sub(r"\s+", " ", text[max(0, m.start() - 160):m.end() + 40]).strip()
+
+
+def register(r, store, today=None, pages=None):
     """The store's events as this run's sources: each page is a source of the run with its passages (a blocked host as
     the list stands today is not carried, and an event left with no primary page is not offered). Returns the events
-    offered: [{date, what, kind, rank, ids}]."""
+    offered: [{date, what, kind, rank, ids}]. With pages ({url: text}, load_pages), a page whose dateline is the event's
+    month carries the words around it as one more passage."""
     today = today or dt.date.today()
     out = []
     for e in store.get("events") or []:
@@ -1473,7 +1497,8 @@ def register(r, store, today=None):
             if _HELD_HOST.search(host_of(s["url"])) and re.search(r"\d{3}", s["url"].split("/", 3)[-1] + " " + (s.get("title") or "")):
                 continue      # a held grid's own page whose address or title carries a figure is not made a reference
             sid = None
-            for passage in (s.get("passages") or [None]):
+            said = dateline_passage((pages or {}).get(s["url"], ""), e["date"])
+            for passage in (s.get("passages") or [None]) + ([said] if said else []):
                 sid = r.source(s["url"], s.get("title", ""), s.get("page_age", ""), passage)
             if sid:
                 r.sources[s["url"]]["retrieved"] = s.get("retrieved") or r.sources[s["url"]]["retrieved"]
@@ -1594,6 +1619,8 @@ def main(argv=None):
         st = json.load(open(args.names, encoding="utf-8"))
         names = "; ".join(dict.fromkeys(str(p.get("name") or "") for p in ((st.get("m2") or {}).get("incumbents") or {}).get("players") or [] if p.get("name")))
         own_hosts = company_hosts(st)
+    if args.rounds_check and not args.names:      # chain 875: the companies asked are searched on their own hosts too (Alva Energy on alvaenergy.io)
+        own_hosts = company_hosts(json.load(open(args.rounds_check, encoding="utf-8")))
     hosts = search_hosts(own_hosts)
     pages_path = path[:-5] + "_pages.json"
     pages_store = json.load(open(pages_path, encoding="utf-8")) if os.path.exists(pages_path) else {}

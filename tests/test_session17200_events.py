@@ -411,5 +411,83 @@ class TryEight(unittest.TestCase):
         self.assertFalse(R.fact_tells(fact, "The Nuclear Regulatory Commission's final rule on contested adjudications took effect."))
 
 
+class TryNine(unittest.TestCase):
+    """Nuclear try 8 (5 and 5) and datacenter try 6, read before their readers: a private company's round from the stage's
+    line, a page's dateline carried as a passage, a status list read as it stands, a lead naming no row's company."""
+
+    YEAR = [{"date": "2026-02-12", "kind": EV.KINDS[2], "ids": ["S9"], "actor": "Alva Energy",
+             "what": "Alva Energy launched with USD 33 million in a Series A round led by Playground Global."},
+            {"date": "2026-09-10", "kind": EV.KINDS[2], "ids": ["S1"], "actor": "TAR",
+             "what": "TAR, which builds off-grid power systems, announced a USD 120 million Series A led by Spark Capital."}]
+
+    def test_a_private_round_from_the_stages_line(self):
+        self.assertEqual(R.stage_round("Alva Technologies", self.YEAR), ("Series A, USD 33 million, February 2026", ["S9"], "Alva Energy"))
+        self.assertEqual(R.stage_round("TAR", self.YEAR)[0], "Series A, USD 120 million, September 2026")
+        self.assertIsNone(R.stage_round("Holtec International", self.YEAR))
+        # an exit or a loan is no round
+        self.assertIsNone(R.stage_round("Alva Energy", [dict(self.YEAR[0], kind=EV.KINDS[0])]))
+
+    def test_a_dateline_is_carried_as_a_passage(self):
+        text = ("The Investment & Markets Channel\nVoltaGrid raises $1bn from Blackstone and Halliburton\nAcquires manufacturing partner Propell\n"
+                "May 12, 2026\nBy Zachary Skidmore\nBehind-the-meter power generation company VoltaGrid has raised $1 billion")
+        got = EV.dateline_passage(text, "2026-05-12")
+        self.assertIn("May 12, 2026", got)
+        self.assertIn("VoltaGrid raises $1bn", got)
+        self.assertEqual(EV.dateline_passage(text, "2026-06"), "")
+        self.assertEqual(EV.dateline_passage("", "2026-05"), "")
+
+    def test_a_status_list_is_read_as_it_stands(self):
+        page = ("Skip to main content\nExpected Applications for Power Uprates\nOn this page:\nExpected Applications for Power Uprates (by unit)\n"
+                "Calendar Year\nTotal Power Uprates Expected\n2026\n0\n2027\n19")
+        old = R.pg.fetch_run
+
+        def fetched(store, addresses, *a, **k):
+            store["pages"].update({u: {"state": "fetched", "text": page} for u in addresses if "expected" in u})
+            store["pages"].update({u: {"state": "failed", "text": ""} for u in addresses if "expected" not in u})
+            return {}
+        R.pg.fetch_run = fetched
+        try:
+            got = R.status_lists([("https://www.nrc.gov/a/expected-applications", "Expected Applications for Power Uprates"),
+                                  ("https://www.nrc.gov/a/pending", "Pending Applications for Power Uprates"),
+                                  ("https://www.nrc.gov/a/glossary", "Power uprate"),
+                                  ("https://www.example.com/expected", "Expected Applications for Power Uprates")], lambda s: None)
+        finally:
+            R.pg.fetch_run = old
+        self.assertEqual(set(got), {"https://www.nrc.gov/a/expected-applications", "https://www.nrc.gov/a/pending"})
+        self.assertTrue(got["https://www.nrc.gov/a/expected-applications"].startswith("Expected Applications for Power Uprates (by unit) | Calendar Year"))
+        self.assertIn("2026 | 0 | 2027 | 19", got["https://www.nrc.gov/a/expected-applications"])
+        self.assertEqual(got["https://www.nrc.gov/a/pending"], "")
+
+    def test_the_capital_lead_names_no_company_whose_row_went(self):
+        fact = {"text": "Among the private rounds found are VoltaGrid's USD 1 billion investment in May 2026 and Giga Energy's USD 465 million equity round. "
+                        "Public money includes a USD 5 billion loan to Constellation Energy.", "sources": ["S1"]}
+        R._ROWS_GONE[:] = ["VoltaGrid"]
+        R._SCOPE_GONE[:] = []
+        try:
+            got = R.gone_named(fact, lambda s: None, rounds=[{"company": "Giga Energy"}, {"company": "Constellation Energy"}])
+            kept = R.gone_named(fact, lambda s: None, rounds=[{"company": "VoltaGrid"}])
+        finally:
+            R._ROWS_GONE[:] = []
+        self.assertNotIn("VoltaGrid", got["text"])
+        self.assertIn("Constellation Energy", got["text"])
+        self.assertIn("VoltaGrid", kept["text"])
+
+    def test_a_month_from_another_page_needs_one_of_the_events_names(self):
+        class Run:
+            sources = {"u1": {"id": "S1", "cited": ["VoltaGrid raised $1 billion"]},
+                       "u2": {"id": "S2", "cited": ["ERCOT Monthly: May 2026 look back, 1 new record, peak 78,399 MW; Technology update"]},
+                       "u3": {"id": "S3", "cited": ["In May 2026 VoltaGrid closed 1 raise"]}}
+        got = R.date_elsewhere(Run(), "2026-05-12", ["S1"], lambda s: None, "x", figure="1",
+                               text="VoltaGrid raised USD 1 billion and signed a deal to acquire Propell Energy Technology.")
+        self.assertEqual(got, ("2026-05", "S3"))
+        del Run.sources["u3"]
+        self.assertEqual(R.date_elsewhere(Run(), "2026-05-12", ["S1"], lambda s: None, "x", figure="1", text="VoltaGrid raised USD 1 billion"), ("", ""))
+
+    def test_a_stage_two_parts_apart_is_not_clear(self):
+        src = open(os.path.join(ROOT, "warehouse", "thesis", "run.py"), encoding="utf-8").read()
+        self.assertIn('stage_ = "not clear from the sources"', src)
+        self.assertIn("the stage is not clear from the sources, and the timing sentence says where each part stands", src)
+
+
 if __name__ == "__main__":
     unittest.main()
