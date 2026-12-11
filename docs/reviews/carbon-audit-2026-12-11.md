@@ -1,10 +1,10 @@
-**Verdict: the sign holds, the size does not.** The page's arithmetic is right to the ton (+4,720.6 t and -9,942.4 t, recomputed here from EPA's and EIA's own files), and the battery adds CO2 at every short-run marginal rate published for ERCOT and in every test here but one; but "about 9,900 t" is one point in a range of about 800 to 12,000 t a year for 100 MW, almost all of it the 14 percent lost in the round trip, and NREL's long-run rate puts it near zero.
+**Verdict: the sign holds, the size does not.** The page's arithmetic is right to the ton (+4,720.6 t and -9,942.4 t, recomputed here from EPA's and EIA's own files), At every short-run marginal rate published for ERCOT the battery adds CO2; it avoids CO2 only if hours priced above zero are also given no CO2 at the margin. But "about 9,900 t" is one point in a range of about 800 to 12,000 t a year for 100 MW at rates of 2023 and later (14,000 to 15,000 t at the hourly rates measured in 2006 to 2011). Almost all of it is the 14 percent lost in the round trip, and NREL's long-run rate puts it near zero.
 
-# Audit of the battery tab's CO2 figures (chain 896, portable laptop window 3, sessions 18000 to 18006, 11 December 2026)
+# Audit of the battery tab's CO2 figures (chain 896, portable laptop window 3, sessions 18000 to 18007, 11 December 2026)
 
 The figures audited: the battery tab (`/cost-of-power/battery`, internal view) for its default case, ERCOT at HB_HUBAVG, 100 MW, 4 hours, perfect foresight, 86 percent round trip, one cycle a day, the page's last twelve months as built on 10 December, local months November 2025 to October 2026 (364 days, 359 kept). It shows **4,721 t CO2 avoided at the grid's average hourly rate** (EIA-930) and **9,942 t added at the marginal rate** (EPA AVERT, 2023 fleet). The method is [`docs/methods/battery_carbon.md`](../methods/battery_carbon.md), sections 1 and 7, and [`docs/methods/avert_marginal.md`](../methods/avert_marginal.md).
 
-Code: `runs/c896/audit.py`, `audit2.py`, `audit3.py` with their printouts `audit.out`, `audit2.out`, `audit3.out`, on the branch `wip/c896-carbon`. No model was called. The three EPA and NREL files were fetched once each from their public addresses and are not in git.
+Code: `runs/c896/audit.py`, `audit2.py`, `audit3.py`, `audit4.py` with their printouts (`audit.out` and the others), on the branch `wip/c896-carbon`. No model was called. The EPA, NREL and CMU files were fetched once each from their public addresses and are not in git.
 
 ## 1. Both figures recomputed, without the site's code
 
@@ -55,7 +55,7 @@ A battery's figure is (discharge x rate at discharge) less (charge x rate at cha
    - **How much of the charging is at such prices.** The model's price is the hub average of ERCOT's real-time price. 8.4 percent of the battery's charge falls in hours priced at or below USD 0 (188 of the 8,616 hours kept), and another 14.5 percent at USD 0 to 10.
    - **The break-even.** The figure is zero if 11.8 percent of the charging energy was met at no CO2.
    - **Rate zero at prices at or below USD 0:** -33.4 t per MW (-3,339 t) at the page's rates; **-8.3 t per MW (-832 t)** with AVERT's curve at this year's load.
-   - **Rate zero at or below USD 5:** +25.8 t per MW (+2,583 t avoided).
+   - **Rate zero at or below USD 5:** +25.8 t per MW (+2,583 t avoided); at or below USD 10, +8,277 t; at or below USD 15, +23,269 t. These treat hours of positive prices as surplus, an assumption no data here supports.
    - **How reliable the price test is.** A zero price at the hub average is evidence of surplus at the margin, not proof at every node. The other way round, some curtailment happens behind West Texas congestion at prices the hub average does not show.
    - **How much ERCOT curtails.** The market monitor's 2025 report gives 4.7 percent of wind and about 6 percent of solar curtailed in 2025 (https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf, pages 17 and 18).
    - **A fleet AVERT's 2023 data do not hold.** EIA-930 shows Texas's battery fleet itself charging at up to 11.6 GW in an hour of the page's year (10 September 2026, 14:00 UTC).
@@ -77,14 +77,14 @@ NREL's Cambium 2023 long-run marginal rate for ERCOT (Mid-case, combustion CO2, 
 
 ## 3. Published marginal estimates for ERCOT
 
-Read on 11 December 2026 by two reading agents of this chain, from the addresses given. Each figure is as they reported it from the page. The eGRID and AVERT rows and the Cambium file were also used in this audit's own code. "If flat" is this audit's arithmetic: a single rate in every hour prices only the losses, 212.8966 MWh per MW.
+Read on 11 December 2026 by two reading agents of this chain, from the addresses given. Each figure is as they reported it from the page. Checked again by this audit itself: eGRID2023's ERCT line (733.9 and 1,242.7 lb/MWh, read from the PDF), Hittinger and Azevedo's abstract (104 to 407 kg/MWh of delivered energy, read from Europe PMC), and the three files its code uses: AVERT's data file, Cambium's workbook and Siler-Evans and others' spreadsheet. "If flat" is this audit's arithmetic: a single rate in every hour prices only the losses, 212.8966 MWh per MW.
 
 | Source (data years) | ERCOT figure | What it means for this battery | Address |
 |---|---|---|---|
 | EPA eGRID2023, ERCT non-baseload (2023) | 563.7 kg/MWh (1,242.7 lb); the average 332.9 | If flat: -120.0 t per MW, -12,000 t | https://www.epa.gov/system/files/documents/2025-06/summary_tables_rev2.pdf (Table 1). No eGRID2024: https://www.epa.gov/egrid |
 | EPA eGRID2022, ERCT non-baseload (2022) | 542.0 kg/MWh; the average 349.8 | If flat: -11,539 t | https://www.epa.gov/system/files/documents/2024-01/egrid2022_summary_tables.pdf |
 | EPA AVERT, Texas, published rates (2023) | Utility PV 564.8, onshore wind 555.2, uniform EE 586.8 (at retail), PV plus 4-hour storage 564.3 kg/MWh | The page's hourly rates come from the same data; within 0.2 percent of EPA's annual rate | https://www.epa.gov/system/files/documents/2024-04/avert_emission_rates_04-11-24_0.xlsx |
-| Siler-Evans, Azevedo and Morgan, ES&T 46(9), 2012 (CEMS 2006 to 2011, regression) | TRE 527 kg/MWh, 84 percent gas at the margin. By hour: 595 to 645 at hours 2 to 4, 478 to 510 at 9 to 15, 497 to 512 at 17 to 21 | Higher at night than in the evening peak: on this dispatch, a larger addition than AVERT's | https://watttime.org/wp-content/uploads/2023/11/Marginal-Emissions-Factors-for-the-US-Electricity-System_April-2012.pdf; data from https://www.cmu.edu/cedm/tools-for-cedm/marginal-emissions-factors-repository-mefr.html. The later CEDM updates could not be opened |
+| Siler-Evans, Azevedo and Morgan, ES&T 46(9), 2012 (CEMS 2006 to 2011, regression) | TRE 527 kg/MWh, 84 percent gas at the margin. By hour: 595 to 645 at hours 2 to 4, 478 to 510 at 9 to 15, 497 to 512 at 17 to 21 | On this dispatch, by their TRE hour-of-day factors: -14,075 to -14,771 t (2-sigma bounds -13,590 to -14,994; `audit4.py`), more than AVERT's, as their nights are dirtier than their evenings | https://watttime.org/wp-content/uploads/2023/11/Marginal-Emissions-Factors-for-the-US-Electricity-System_April-2012.pdf; data from https://www.cmu.edu/cedm/tools-for-cedm/marginal-emissions-factors-repository-mefr.html. The later CEDM updates could not be opened |
 | Hittinger and Azevedo, ES&T 49(5), 2015 (abstract only) | Storage adds 104 to 407 kg CO2 per MWh delivered across 20 eGRID subregions; the ERCOT row was not read | The page's case adds 76.0 kg per MWh delivered: the same sign, below the range | https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1021/es505027p (the article returned 403) |
 | Carson and Novan, JEEM 66(3), 2013 (abstract only) | Arbitrage in Texas raises CO2 by 0.19 tons per MWh stored | The same sign. The page's case: 65.4 kg per MWh drawn | https://ideas.repec.org/a/eee/jeeman/v66y2013i3p404-423.html |
 | Craig, Jaramillo and Hodge, ERL 13, 2018 (ERCOT dispatch and expansion model, 81 percent storage) | Storage raises CO2 in the 2015 system (gas to coal) and lowers it from 2025 to 2045 as wind grows; shown in a figure only | The sign turns over time in a model of the whole system | https://par.nsf.gov/servlets/purl/10073102 |
@@ -101,22 +101,22 @@ Read on 11 December 2026 by two reading agents of this chain, from the addresses
 
 **What the published estimates say together.**
 
-- **The sign.** Every estimate from fossil plants' measured emissions (2006 to 2019) agrees with AVERT that a battery shifting energy in Texas adds CO2, and the real batteries of 2023 did so too.
-- **The size.** Those regression estimates put ERCOT's marginal rate higher at night than in the evening peak, which would make this battery's addition larger, not smaller. But their fleets burned more coal at night than today's.
+- **The sign.** Every estimate from fossil plants' measured emissions (2006 to 2019) points the same way as AVERT: applied to this battery, each makes it add CO2. The studies of storage itself (Carson and Novan; Hittinger and Azevedo) found so directly, and the real batteries of 2023 did so too, as reported.
+- **The size.** Those regression estimates put ERCOT's marginal rate higher at night than in the evening peak, which would make this battery's addition larger, not smaller. Their data end in 2011 to 2019. Texas coal still runs at night: 7.1 GW on average from midnight to 06:00 standard time in the page's year, against 5.9 GW in 2023 (EIA-930). So the pattern may hold, but no estimate here measures it for 2025 or 2026.
 - **The models that let the grid change.** The ones that let the fleet be built and retired (Craig and others; Cambium) find the effect near zero or turning to a saving as wind and solar grow.
 - **What none of them measures.** None measures the hours of 2025 and 2026 when this battery charges on surplus wind and solar.
 
 ## 4. Does "adds about 9,900 tons a year at the marginal rate" hold?
 
-**In one line: it holds as AVERT's figure and in sign, not in size.** 9,942 t is what EPA's fossil-only 2023 rates, averaged by month and hour, say of this dispatch. Read with this year's load, the same rates say 8,530 t. Credit the battery with surplus wind and solar in the hours it charges at a zero or negative price, and they say 800 to 3,300 t. eGRID's flat non-baseload rate says 12,000 t, and the long-run rate says about zero.
+**In one line: it holds as AVERT's figure and in sign, not in size.** 9,942 t is what EPA's fossil-only 2023 rates, averaged by month and hour, say of this dispatch. Read with this year's load, the same rates say 8,530 t. Credit the battery with surplus wind and solar in the hours it charges at a zero or negative price, and they say 800 to 3,300 t. eGRID's flat non-baseload rate says 12,000 t; Siler-Evans and others' hourly factors of 2006 to 2011 say 14,000 to 15,000 t; the long-run rate says about zero.
 
 **The most defensible sentence:**
 
-> At the marginal rate, a 100 MW, 4-hour battery in ERCOT run for price adds CO2 rather than avoiding it, between about 800 and 12,000 t a year (about 9,900 t at EPA AVERT's hourly rates), because a gas unit sits at the margin both when it charges and when it discharges, so its 14 percent round-trip loss decides the sign. This is Hittinger and Azevedo's (2015) finding for storage, and it would turn back if about one eighth of its charging came from wind or solar that would otherwise be curtailed.
+> At the marginal rate, a 100 MW, 4-hour battery in ERCOT run for price adds CO2 rather than avoiding it, between about 800 and 12,000 t a year at the latest published rates (about 9,900 t at EPA AVERT's hourly rates), because a gas unit sits at the margin both when it charges and when it discharges, so its 14 percent round-trip loss decides the sign. This is the sign of Hittinger and Azevedo's (2015) finding for storage, and it would turn back if about one eighth of its charging came from wind or solar that would otherwise be curtailed.
 
 Said shorter: "at the marginal rate the sign turns: it adds CO2, most likely several thousand tons a year for 100 MW, mostly its round-trip losses."
 
-**Which rate a decision should rest on** stays Samuel's ruling (method note, section 7). This audit adds that the average row is not a measure of what the battery changes, and that the marginal row's size is uncertain by a factor of ten.
+**Which rate a decision should rest on** stays Samuel's ruling (method note, section 7). This audit adds that the average row is not a measure of what the battery changes, and that the marginal row's size is uncertain by more than a factor of ten.
 
 ## 5. Rows for window 1 (words, not arithmetic; the battery tab is frozen to the end of 20 December)
 
