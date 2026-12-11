@@ -12,7 +12,7 @@ The live, citable record of the US energy system: prices, flows, projects, deals
 
 - Every table's rows in the draft equal its staged file's rows (Redivis's own count, read from the draft's listing).
 - Every file sent to the draft passed the ERW validator (`warehouse/validate/erw_validate.py`) first; a table not sent again is byte for byte the file already in the draft (the sha256 of its data, warehouse/metadata/redivis_uploads_stanford.csv).
-- Against the warehouse's record (`warehouse/metadata/coverage.csv` on main): 495 tables hold coverage's row count; 47 come from a later run on the data machine that coverage does not record yet (43 hold more rows, 4 fewer; each is named in `tables.csv`, column `check`).
+- Against the warehouse's record (`warehouse/metadata/coverage.csv` on main): 495 tables hold coverage's row count; 47 hold rows that coverage does not record yet, from the data machine's later runs (43 hold more rows, 4 fewer; each is named in `tables.csv`, column `check`).
 
 ## How to cite
 
