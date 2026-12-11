@@ -1,0 +1,145 @@
+{
+ "_about": "Chain 840 (part D2): a seventh set of twenty questions for Research, written at 04:34 UTC on 11 December 2026 before the engine was run on any of them, and committed before any mend they call for. The developer's and the investor's voices again, the two weakest of the sixty; this set leans on the places, fuels, grids and spans the last mends opened (Puerto Rico and the District of Columbia, the Southwest Power Pool, geothermal, a year before a source begins) and on refusals a careful reader expects (advice, a licensed grid, a forecast). expect: answer where the warehouse holds the figure asked and refuse where it does not (as in sixty_c840.json).",
+ "questions": [
+  {
+   "id": "j01",
+   "persona": "developer",
+   "subject": "power",
+   "expect": "answer",
+   "question": "How many MW of battery storage were operating in Puerto Rico in the latest month of EIA-860M?"
+  },
+  {
+   "id": "j02",
+   "persona": "developer",
+   "subject": "power",
+   "expect": "answer",
+   "question": "How many solar projects are active in the Southwest Power Pool's interconnection queue?"
+  },
+  {
+   "id": "j03",
+   "persona": "developer",
+   "subject": "power",
+   "expect": "answer",
+   "question": "What was the highest hourly demand on the Southwest Power Pool in 2024, and on which day?"
+  },
+  {
+   "id": "j04",
+   "persona": "developer",
+   "subject": "power",
+   "expect": "answer",
+   "question": "How much wind did the Southwest Power Pool curtail in 2025, in MWh?"
+  },
+  {
+   "id": "j05",
+   "persona": "developer",
+   "subject": "power",
+   "expect": "answer",
+   "question": "How long did battery projects take from interconnection request to commercial operation in CAISO?"
+  },
+  {
+   "id": "j06",
+   "persona": "developer",
+   "subject": "power",
+   "expect": "answer",
+   "question": "How many hours was the day-ahead price at CAISO's NP15 hub below zero in 2025?"
+  },
+  {
+   "id": "j07",
+   "persona": "developer",
+   "subject": "power",
+   "expect": "answer",
+   "question": "How many MW of geothermal generators were operating in Nevada in the latest month of EIA-860M?"
+  },
+  {
+   "id": "j08",
+   "persona": "developer",
+   "subject": "power",
+   "expect": "refuse",
+   "question": "How many grid emergency notices did ERCOT issue in 2008?"
+  },
+  {
+   "id": "j09",
+   "persona": "developer",
+   "subject": "power",
+   "expect": "answer",
+   "question": "What share of the electricity generated in New Mexico came from wind in 2025?"
+  },
+  {
+   "id": "j10",
+   "persona": "developer",
+   "subject": "power",
+   "expect": "refuse",
+   "question": "Which site in Texas should I pick for a 200 MW battery?"
+  },
+  {
+   "id": "k01",
+   "persona": "investor",
+   "subject": "power",
+   "expect": "answer",
+   "question": "What was the mean day-ahead price at the Southwest Power Pool's South hub in 2024?"
+  },
+  {
+   "id": "k02",
+   "persona": "investor",
+   "subject": "power",
+   "expect": "answer",
+   "question": "How far did the Texas evening price premium move from 2022 to 2025?"
+  },
+  {
+   "id": "k03",
+   "persona": "investor",
+   "subject": "oil",
+   "expect": "answer",
+   "question": "What was the WTI spot price on the latest trading day held, against a year before?"
+  },
+  {
+   "id": "k04",
+   "persona": "investor",
+   "subject": "gas",
+   "expect": "answer",
+   "question": "How much LNG did the United States export in August 2026, in Bcf a day?"
+  },
+  {
+   "id": "k05",
+   "persona": "investor",
+   "subject": "oil",
+   "expect": "answer",
+   "question": "What were US propane stocks in the latest week?"
+  },
+  {
+   "id": "k06",
+   "persona": "investor",
+   "subject": "power",
+   "expect": "answer",
+   "question": "What did commercial customers in the District of Columbia pay for electricity in 2025?"
+  },
+  {
+   "id": "k07",
+   "persona": "investor",
+   "subject": "nuclear",
+   "expect": "answer",
+   "question": "How much US nuclear capacity was out of service on 15 October 2026, against the same day a year before?"
+  },
+  {
+   "id": "k08",
+   "persona": "investor",
+   "subject": "policy",
+   "expect": "answer",
+   "question": "What was the settlement price for current vintage allowances at the latest California carbon allowance auction?"
+  },
+  {
+   "id": "k09",
+   "persona": "investor",
+   "subject": "power",
+   "expect": "refuse",
+   "question": "What did NYISO's Zone J day-ahead price average in 2025?"
+  },
+  {
+   "id": "k10",
+   "persona": "investor",
+   "subject": "gas",
+   "expect": "refuse",
+   "question": "Will Henry Hub natural gas be above USD 4 next winter?"
+  }
+ ]
+}
