@@ -357,3 +357,20 @@ Window 1's head `481dcddad` (03:05 UTC) keeps every card's percentages to six pl
 - Row BW57. The eleventh set again on `481dcddad`: retail cents as before (BW56 open), spot prices right.
 - The terminals' shares are percentages and are right on the head where main is one off three times in these seven months (`runs/c845/head33_hand.py`): Fort Lauderdale 0.0459% of March 2017 (main 0.1), Sabine Pass 42.5542% of May 2020 (main 42.5), Freeport 18.3495% of October 2024 (main 18.4).
 - **The count so far for the fault, looked for on purpose:** 28 figures asked that a second rounding moves (20 in the eleventh set, 8 here), and three terminal shares met on the way make 31 seen; main prints every one it answers one off; window 1's head has the spot prices and the percentages right and the retail cents, Bcf a day and battery hours still one off.
+
+## A thirteenth set of twenty: a condition put on a card's own question (session 16055, 03:14 UTC 11 December)
+
+`edge_questions_13.json`, committed before asking. Each question is one a card answers, with a condition added: a part left out ("excluding Texas", "other than Canada"), a size ("larger than 500 MW"), a kind of hour or day ("on weekdays", "on-peak", "midday"), a cause ("because of local congestion", "for refuelling"), an adjustment ("after inflation"), a figure per customer, a span that is neither a month nor a year. Read with no model on window 1's head `2a7ddcecd` and on main `d0181a9c1`; every figure with and without its condition worked by `runs/c845/head34_hand.py`.
+
+| | Main `d0181a9c1` | Window 1's head `2a7ddcecd` |
+|---|---|---|
+| Taken by a card | 13 of 20 | 13 of 20 |
+| Right with the condition | 1 (the five-year average of gas in storage) | 1 |
+| Says in the sentence what it gives instead | 1 (30 days for 90) | 1 |
+| The card's figure, the condition dropped without a word | 11 | 11 |
+
+- **The worst of the eleven:** "How many MW of wind capacity were operating in the United States excluding Texas?" is answered with Texas's own 44,706 MW. The US less Texas is 123,441.9 MW.
+- **Two the tables could answer:** solar curtailed in CAISO in 2025 for local congestion (2,912,133 of the 3,482,323 MWh; the card gives the whole), and solar projects larger than 500 MW in ERCOT's active queue (62 of 555, 37.8 of 140.9 GW).
+- **The others:** weekdays and on-peak hours get every hour's mean (USD 33.05 for 34.70 at Houston, USD 32.94 for 37.12 at the North hub); "adjusted for inflation" gets the unadjusted figure twice; "for refuelling" gets every outage; "midday hours" gets the year; use per customer gets the price; "other than Canada" gets the total with Canada first.
+- Main and the head differ in which: the head now refuses a size of battery and a year less one terminal, and answers the two hub questions that main refuses with a false reason. Row BW58.
+- **What it means for Friday:** nothing on the page; it is the reason the paragraph "Do not type in the box" stays. Thirty-three of this window's 257 questions were written to find this one fault (the tenth and thirteenth sets): a word the card does not look for changes the question and not the answer.
