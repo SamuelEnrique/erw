@@ -1,0 +1,19 @@
+{
+  "what": "Chain 845, part D (window 2), 05:10 UTC 11 December 2026: a second set of pairs for Research's written answers, asked with no model. The first of each pair asks for the latest period held; the second is built by the run from the period the first answer names. Committed before any of them was asked.",
+  "pairs": [
+    {"latest": "How many MW of battery storage were operating in Texas in the latest month EIA-860M gives?", "period": "^In (\\w+ \\d{4}),", "named": "How many MW of battery storage were operating in Texas in {p}?"},
+    {"latest": "How many MW of solar generators were operating in California in the latest month EIA-860M gives?", "period": "^In (\\w+ \\d{4}),", "named": "How many MW of solar generators were operating in California in {p}?"},
+    {"latest": "Which states have the most battery storage operating in the latest month EIA-860M gives?", "period": "\\b(\\w+ 20\\d\\d)\\b", "named": "Which states had the most battery storage operating in {p}?"},
+    {"latest": "How much working gas is in US storage in the latest week, against a year before and the five-year average?", "period": "(\\d{4}-\\d\\d-\\d\\d|\\d{1,2} \\w+ \\d{4})", "named": "How much working gas was in US storage in the week of {p}, against a year before and the five-year average?"},
+    {"latest": "How much commercial crude oil was in US stocks in the latest week, against a year before and the five-year average?", "period": "(\\d{4}-\\d\\d-\\d\\d|\\d{1,2} \\w+ \\d{4})", "named": "How much commercial crude oil was in US stocks in the week of {p}, against a year before and the five-year average?"},
+    {"latest": "What did regular gasoline and diesel cost at the pump in the US in the latest week, against a year before?", "period": "(\\d{4}-\\d\\d-\\d\\d|\\d{1,2} \\w+ \\d{4})", "named": "What did regular gasoline and diesel cost at the pump in the US in the week of {p}, against a year before?"},
+    {"latest": "What did residential customers in Texas pay for electricity in the latest year held?", "period": "^In (\\d{4}), residential", "named": "What did residential customers in Texas pay for electricity in {p}?"},
+    {"latest": "Which countries sent the most crude oil to the United States in the latest year held?", "period": "^In (\\d{4}) the United States imported", "named": "Which countries sent the most crude oil to the United States in {p}?"},
+    {"latest": "How much electricity did Texas generate from each fuel in the latest year held?", "period": "^In (\\d{4}), Texas", "named": "How much electricity did Texas generate from each fuel in {p}?"},
+    {"latest": "How much US nuclear capacity was out of service this year, on average and on the worst day?", "period": " to (\\d{4})-", "named": "How much US nuclear capacity was out of service in {p}, on average and on the worst day?"},
+    {"latest": "What was the mean day-ahead and real-time price at ERCOT's North hub in the latest year held?", "period": "^Over (\\d{4}),", "named": "What was the mean day-ahead and real-time price at ERCOT's North hub in {p}?"},
+    {"latest": "What share of the electricity generated on ERCOT came from wind in the latest month held?", "period": "^In (\\w+ \\d{4}), wind generated", "named": "What share of the electricity generated on ERCOT came from wind in {p}?"},
+    {"latest": "How much wind and solar did CAISO curtail in the latest month held?", "period": "^In (\\w+ \\d{4}), CAISO curtailed", "named": "How much wind and solar did CAISO curtail in {p}?"},
+    {"latest": "How many grid emergency notices did CAISO issue in the latest month held?", "period": "(\\w+ 20\\d\\d)", "named": "How many grid emergency notices did CAISO issue in {p}?"}
+  ]
+}
