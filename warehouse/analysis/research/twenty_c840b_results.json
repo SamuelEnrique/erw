@@ -84,18 +84,18 @@
    "subject": "transmission",
    "expect": "answer",
    "question": "How much power did CAISO import from its neighbours in 2025?",
-   "seconds": 6.5
+   "seconds": 6.4
   },
   {
    "outcome": "answered",
    "answer": "queue_mw",
-   "sentence": "9 gas projects, 0.7 GW in all, were active in CAISO's interconnection queue, in CAISO's queue report read on 2026-12-07",
+   "sentence": "4 gas projects, 0.3 GW in all, were active in CAISO's interconnection queue, in CAISO's queue report read on 2026-12-07",
    "numbers": {
-    "projects": 9,
-    "mw": 684.18,
-    "hybrids": 6,
-    "mw_single": 108.0,
-    "largest_mw": 145.0
+    "projects": 4,
+    "mw": 294.9,
+    "hybrids": 2,
+    "mw_single": 55.0,
+    "largest_mw": 120.0
    },
    "reproduced": true,
    "id": "t04",
@@ -196,7 +196,7 @@
    "subject": "transmission",
    "expect": "answer",
    "question": "Which neighbouring grid did ERCOT exchange the most electricity with in 2025?",
-   "seconds": 4.6
+   "seconds": 4.3
   },
   {
    "outcome": "answered",
@@ -220,7 +220,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "What was the average real-time price at ERCOT's South hub in 2025?",
-   "seconds": 6.9
+   "seconds": 5.8
   },
   {
    "outcome": "answered",
@@ -241,7 +241,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "How many hours did the SP15 day-ahead price go negative in 2024?",
-   "seconds": 2.7
+   "seconds": 2.6
   },
   {
    "outcome": "answered",
@@ -268,7 +268,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "How did Brent crude's average price in September 2026 compare with September 2025?",
-   "seconds": 0.7
+   "seconds": 0.6
   },
   {
    "outcome": "answered",
@@ -289,7 +289,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "What was the highest day-ahead price at SPP's North hub in 2025?",
-   "seconds": 2.8
+   "seconds": 2.5
   },
   {
    "outcome": "refused",
@@ -321,7 +321,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "What did commercial customers in New Mexico pay for electricity in 2025, in cents per kWh?",
-   "seconds": 1.4
+   "seconds": 1.2
   },
   {
    "outcome": "answered",
@@ -345,7 +345,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "Was ERCOT's day-ahead price at the Houston hub above or below real-time on average in July 2026?",
-   "seconds": 4.9
+   "seconds": 4.7
   },
   {
    "outcome": "answered",
@@ -372,7 +372,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "What did a gallon of diesel cost in the US in October 2026?",
-   "seconds": 0.7
+   "seconds": 0.6
   },
   {
    "outcome": "answered",
@@ -393,7 +393,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "What was the Henry Hub gas price on 2 November 2026?",
-   "seconds": 0.7
+   "seconds": 0.6
   },
   {
    "outcome": "answered",

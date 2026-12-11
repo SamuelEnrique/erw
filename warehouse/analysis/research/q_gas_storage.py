@@ -23,7 +23,7 @@ import re
 
 import pandas as pd
 
-from research_common import NoData, callout, do_file, fmt, read_table, table_line
+from research_common import NoData, callout, do_file, fmt, read_table, table_line, pct_of
 
 NAME = "gas_storage_week"
 TITLE = "US GAS IN STORAGE, THIS WEEK AGAINST THE PAST"
@@ -157,8 +157,8 @@ def card(rows, meta, n):
                f"In the week of {n['latest_week']}, working gas in {where} went from {fmt(n['week_before_bcf'], 0)} to {fmt(n['latest_bcf'], 0)} billion cubic feet, {moved}")
     else:
         sub = (f"Working gas in {where} was {fmt(n['latest_bcf'], 0)} billion cubic feet in the week of {n['latest_week']}, "
-               f"{fmt(abs(n['vs_year_before_pct']), 1)}% {above(n['vs_year_before_pct'])} a year before and "
-               f"{fmt(abs(n['vs_five_year_pct']), 1)}% {above(n['vs_five_year_pct'])} the five-year average")
+               f"{fmt(abs(pct_of(n['latest_bcf'], n['year_before_bcf'])), 1)}% {above(n['vs_year_before_pct'])} a year before and "
+               f"{fmt(abs(pct_of(n['latest_bcf'], n['five_year_avg_bcf'])), 1)}% {above(n['vs_five_year_pct'])} the five-year average")
     why = (f"EIA's weekly storage report: {fmt(n['latest_bcf'], 0)} Bcf on {n['latest_week']}, {fmt(n['year_before_bcf'], 0)} Bcf on "
            f"{n['year_before_week']} ({fmt(n['vs_year_before_bcf'], 0)} Bcf), and a five-year average of {fmt(n['five_year_avg_bcf'], 0)} Bcf for "
            f"the same week of the five years before ({fmt(n['vs_five_year_bcf'], 0)} Bcf). The average is the plain mean of those five weeks "

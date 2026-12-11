@@ -15,7 +15,7 @@ import os
 
 import pandas as pd
 
-from research_common import NoData, callout, do_file, fmt, read_table, table_line
+from research_common import NoData, callout, do_file, fmt, read_table, table_line, pct_of
 
 NAME = "crude_stocks_week"
 TITLE = "US CRUDE OIL STOCKS, THIS WEEK AGAINST THE PAST"
@@ -101,11 +101,11 @@ def card(rows, meta, n):
     mb = lambda v: fmt(v / 1000, 1)                         # noqa: E731  million barrels, from thousand
     if n["vs_year_before_pct"] is None:
         raise NoData(f"the same week a year before ({n['year_before_week']}) is not held")
-    five = (f" and {fmt(abs(n['vs_five_year_pct']), 1)}% {above(n['vs_five_year_pct'])} the five-year average" if n["vs_five_year_pct"] is not None
+    five = (f" and {fmt(abs(pct_of(n['latest_kbbl'], n['five_year_avg_kbbl'])), 1)}% {above(n['vs_five_year_pct'])} the five-year average" if n["vs_five_year_pct"] is not None
             else "; the five-year average is not given, a week of the five is not held")
     ent = meta.get("entity", ENTITY)
     sub = (f"{SERIES[ent][0]} {'was' if ent == 'eia:WCSSTUS1' else 'were'} {mb(n['latest_kbbl'])} million barrels in the week of "
-           f"{n['latest_week']}, {fmt(abs(n['vs_year_before_pct']), 1)}% {above(n['vs_year_before_pct'])} a year before{five}")
+           f"{n['latest_week']}, {fmt(abs(pct_of(n['latest_kbbl'], n['year_before_kbbl'])), 1)}% {above(n['vs_year_before_pct'])} a year before{five}")
     why = (f"EIA's weekly petroleum status report, series {ent[4:]}: {fmt(n['latest_kbbl'], 0)} thousand barrels on {n['latest_week']}, "
            f"{fmt(n['year_before_kbbl'], 0)} on {n['year_before_week']} ({fmt(n['vs_year_before_kbbl'], 0)} thousand barrels)"
            + (f", and a five-year average of {fmt(n['five_year_avg_kbbl'], 0)} thousand barrels for the same week of the five years before. "

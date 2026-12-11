@@ -142,3 +142,11 @@ def named_month(question):
 # figure; the question then goes to the planner. Matched against engine.words(question), which keeps digits and spaces.
 HOUR_OF_DAY = (" am ", " pm ", "pm ", " a m ", " p m ", "noon", "midnight", " o clock", "hour starting", "hour beginning", "hour ending",
                "hour of the day", "time of day", "hours of the day")
+
+
+def pct_of(new, old):
+    """The change from old to new in percent, unrounded, for a sentence to print to one place. Chain 840 (window 2's row
+    BW45): a percentage rounded to two places for the card's numbers and then printed to one can round twice and go the
+    wrong way (11.2504 became 11.25, then 11.2); the sentence prints from the figures themselves."""
+    return None if old in (None, 0) or new is None else (float(new) - float(old)) / float(old) * 100
+

@@ -144,3 +144,8 @@ SOURCE_PATH = os.path.abspath(__file__)
 
 # chain 840 (the sixth twenty): a median, or a size threshold, is not the card's figure
 AVOID = tuple(globals().get("AVOID", ())) + (" or more", " or larger", "at least ", "larger than", "bigger than", "greater than", "smaller than", "less than")
+
+
+# chain 840 (window 2's row BW41): a ranking of states is battery_states', not one total
+AVOID = tuple(globals().get("AVOID", ())) + ("rank the states", "states ranked", "ranking of states", "the states by ", "each state", "every state", "state by state")
+

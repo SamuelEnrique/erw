@@ -52,3 +52,4 @@ Samuel's start line (10 December 2026): model spend cap USD 5, his approval of 1
 - 01:42 to 01:55: gate G passed every step; reviewer walk 0 faults; freeze checks 0; window 2 read the same head and found its mends right; before snapshot c840-G-before; c4d94f73 pushed to task/c840-D at 01:54:30.
 - 02:18 to 02:23: task/c840-D merged as 2bdb45a70 (run 48693924892); Vercel success 02:22; after snapshot c840-G-after, 0 differences on 29 pages.
 - 02:24 to 02:34: the sixth twenty, written and committed before any run; first 12 answered (two misread), after the mends 13 answered with the figure asked; every earlier set and the sixty unchanged; tests pass with the planner raising.
+- 02:42 to 02:50: window 2's rows BW40 to BW49: nine mended on the branch, BW47 waits for the data lock; tests pass with the planner raising; the twenties and the sixty as before.

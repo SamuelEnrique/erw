@@ -28,7 +28,7 @@
    "subject": "power",
    "expect": "answer",
    "question": "What was ERCOT's lowest hourly demand in 2025, in MW?",
-   "seconds": 9.0
+   "seconds": 8.6
   },
   {
    "outcome": "for the planner",
@@ -202,7 +202,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "How many hours of 2025 had a real-time price above USD 100 per MWh at ERCOT's North hub?",
-   "seconds": 6.7
+   "seconds": 6.6
   },
   {
    "outcome": "answered",
@@ -348,7 +348,7 @@
    "subject": "gas",
    "expect": "answer",
    "question": "Which terminal exported the most LNG from the United States in September 2026?",
-   "seconds": 0.6
+   "seconds": 0.7
   },
   {
    "outcome": "answered",
@@ -366,7 +366,7 @@
    "subject": "power",
    "expect": "answer",
    "question": "How much electricity did ERCOT's wind farms generate on average in July 2026, in MW?",
-   "seconds": 6.1
+   "seconds": 6.6
   },
   {
    "outcome": "answered",

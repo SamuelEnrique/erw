@@ -11,7 +11,7 @@ daily estimate against the resources' limits, not in this table, and is not read
 import os
 import re
 
-from research_common import HOUR_OF_DAY, NoData, callout, do_file, fmt, read_table, table_line
+from research_common import HOUR_OF_DAY, NoData, callout, do_file, fmt, read_table, table_line, pct_of
 
 NAME = "curtailment_year"
 TITLE = "WIND AND SOLAR CURTAILED IN A YEAR"
@@ -123,7 +123,7 @@ def numbers(rows):
 def card(rows, meta, n):
     split = (f" (solar {fmt(n['solar_mwh'] / 1000, 0)} GWh, wind {fmt(n['wind_mwh'] / 1000, 0)} GWh)" if "solar_mwh" in n and "wind_mwh" in n else "")
     sub = (f"In {meta['year']}, {meta['name']} curtailed {fmt(n['mwh'], 0)} MWh of {meta['what']}{split}"
-           + (f", {'up' if n['change_pct'] > 0 else 'down'} {fmt(abs(n['change_pct']), 1)}% from {fmt(n['mwh_year_before'], 0)} MWh in {meta['before']}"
+           + (f", {'up' if n['change_pct'] > 0 else 'down'} {fmt(abs(pct_of(n['mwh'], n['mwh_year_before'])), 1)}% from {fmt(n['mwh_year_before'], 0)} MWh in {meta['before']}"
               if n["change_pct"] is not None else f" ({meta['before']} is not held whole)")
            + ("" if meta.get("month") else f"; the most in a month was {fmt(n['top_month_mwh'], 0)} MWh, in {n['top_month']}"))
     why = (f"The ERW's monthly curtailment table, built from {meta['name']}'s own daily records by the curtailment method: "

@@ -14,7 +14,7 @@ import os
 
 import pandas as pd
 
-from research_common import NoData, callout, do_file, fmt, named_month, read_table, table_line
+from research_common import NoData, callout, do_file, fmt, named_month, read_table, table_line, pct_of
 
 NAME = "lng_exports_month"
 TITLE = "US LNG EXPORTS IN A MONTH"
@@ -54,6 +54,16 @@ def compute(in_dir=None, question=None):
     if tot.empty:
         raise NoData("no rows of U.S. liquefied natural gas exports (N9133US2)")
     tot = tot.assign(month=tot["ts_utc"].str[:7])
+    # chain 840 (window 2's row BW48): a terminal named is given its own figure, not only the country's total
+    tq = " " + re.sub(r"[^a-z0-9 ]+", " ", (question or "").lower()) + " "
+    known = {}
+    for _, r in d[d["entity"].str.startswith(TERMINAL)].drop_duplicates("entity").iterrows():
+        nm = str(r.get("node") or "").replace(" Liquefied Natural Gas Exports to All Countries", "").replace(" Liquefied Natural Gas Exports", "")
+        key = re.sub(r"[^a-z0-9 ]+", " ", nm.split(",")[0].lower()).strip()
+        if key and f" {key} " in " " + " ".join(tq.split()) + " ":
+            known[r["entity"]] = nm
+    if len(known) > 1:
+        raise NoData("the question names more than one terminal; this answer reads one, beside the US total")
     asked = named_month(question)
     years = sorted(set(re.findall(r"\b((?:19|20)\d\d)\b", question or "")))
     if not asked and years:
@@ -68,6 +78,8 @@ def compute(in_dir=None, question=None):
             for _, r in g.sort_values("month").iterrows():
                 rows.append({"role": role, "month": r["month"], "entity": TOTAL, "where": "United States (EIA's total)", "mmcf": float(r["value"]),
                              "table": TABLES[0], "read": r["retrieved_at"]})
+        if known:
+            raise NoData("a terminal's exports are read for a month, not a year; the year is given for the US total only")
         return rows, {"tables": [table_line(t_, in_dir) for t_ in TABLES], "kind": "the year named", "year": y,
                       "asks": f"How much liquefied natural gas did the United States export in {y}, against {y - 1}?"}
     month = asked or tot["month"].max()
@@ -87,10 +99,16 @@ def compute(in_dir=None, question=None):
         node = r.get("node") or r["entity"].split(":", 1)[1]      # the point's name as EIA gives it, else its series code
         where = str(node).replace(" Liquefied Natural Gas Exports to All Countries", "").replace(" Liquefied Natural Gas Exports", "")
         rows.append({"role": "terminal", "month": month, "entity": r["entity"], "where": where, "mmcf": float(r["value"]), "table": TABLES[0],
-                     "read": r["retrieved_at"]})
+                     "read": r["retrieved_at"], "named": int(r["entity"] in known)})
+    if known and not any(r.get("named") for r in rows):
+        raise NoData(f"{next(iter(known.values()))} has no export figure held for {pd.Period(month, 'M').strftime('%B %Y')}")
     kind = "the month named" if asked else "no month was named: the latest month held"
     return rows, {"tables": [table_line(t_, in_dir) for t_ in TABLES], "kind": kind,
                   "asks": f"How much liquefied natural gas did the United States export in {pd.Period(month, 'M').strftime('%B %Y')}, against a year before, and from which terminals? ({kind})"}
+
+
+def ordinal(k):
+    return {1: "first", 2: "second", 3: "third", 4: "fourth", 5: "fifth", 6: "sixth", 7: "seventh", 8: "eighth", 9: "ninth", 10: "tenth"}.get(k, f"{k}th")
 
 
 def numbers(rows):
@@ -108,6 +126,11 @@ def numbers(rows):
     out = {"month": a["month"], "total_mmcf": a["mmcf"], "total_bcf_d": round(a["mmcf"] / 1000 / days(a["month"]), 3), "year_before_month": b["month"],
            "year_before_mmcf": b["mmcf"], "year_before_bcf_d": round(b["mmcf"] / 1000 / days(b["month"]), 3),
            "change_pct": round((a["mmcf"] - b["mmcf"]) / b["mmcf"] * 100, 2) if b["mmcf"] else None, "terminals": len(term)}
+    nm = [r for r in term if r.get("named")]
+    if nm:
+        out["named_where"], out["named_mmcf"] = nm[0]["where"], nm[0]["mmcf"]
+        out["named_share_pct"] = round(nm[0]["mmcf"] / a["mmcf"] * 100, 2) if a["mmcf"] else None
+        out["named_rank"] = term.index(nm[0]) + 1
     for i, r in enumerate(term[:3], 1):
         out[f"top{i}_where"], out[f"top{i}_mmcf"] = r["where"], r["mmcf"]
         out[f"top{i}_share_pct"] = round(r["mmcf"] / a["mmcf"] * 100, 2) if a["mmcf"] else None
@@ -119,7 +142,7 @@ def card(rows, meta, n):
         y, yb = n["year_label"], n["prior_label"]
         way = "up" if n["change_pct"] > 0 else "down" if n["change_pct"] < 0 else "unchanged"
         sub = (f"In {y} the United States exported {fmt(n['year_mmcf'] / 1000, 0)} billion cubic feet of LNG, {fmt(n['year_bcf_d'], 2)} Bcf a day, "
-               f"{way} {fmt(abs(n['change_pct']), 1)}% on {yb} ({fmt(n['prior_mmcf'] / 1000, 0)} billion cubic feet, {fmt(n['prior_bcf_d'], 2)} Bcf a day)")
+               f"{way} {fmt(abs(pct_of(n['year_mmcf'], n['prior_mmcf'])), 1)}% on {yb} ({fmt(n['prior_mmcf'] / 1000, 0)} billion cubic feet, {fmt(n['prior_bcf_d'], 2)} Bcf a day)")
         why = (f"EIA's U.S. liquefied natural gas exports (N9133US2), the twelve months of {y} and of {yb} summed; a day's rate is the year's volume "
                "over its days. Terminals are read for a month, not a year, so none is named here.")
         ms = [r for r in rows if r["role"] == "year"]
@@ -135,7 +158,11 @@ def card(rows, meta, n):
     way = "up" if n["change_pct"] > 0 else "down" if n["change_pct"] < 0 else "unchanged"
     top = ", ".join(f"{n[f'top{i}_where']} {fmt(n[f'top{i}_share_pct'], 1)}%" for i in (1, 2, 3) if f"top{i}_where" in n)
     sub = (f"In {mname} the United States exported {fmt(n['total_mmcf'] / 1000, 1)} billion cubic feet of LNG, {fmt(n['total_bcf_d'], 2)} Bcf a day, "
-           f"{way} {fmt(abs(n['change_pct']), 1)}% on {yb}; the largest terminals: {top}")
+           f"{way} {fmt(abs(pct_of(n['total_mmcf'], n['year_before_mmcf'])), 1)}% on {yb}; the largest terminals: {top}")
+    if "named_mmcf" in n:
+        sub = (f"In {mname}, {n['named_where']} exported {fmt(n['named_mmcf'] / 1000, 1)} billion cubic feet of LNG "
+               f"({fmt(n['named_mmcf'], 0)} million cubic feet), {fmt(n['named_share_pct'], 1)}% of the US total of {fmt(n['total_mmcf'] / 1000, 1)} "
+               f"billion cubic feet, the {'' if n['named_rank'] == 1 else ordinal(n['named_rank']) + ' '}largest of {n['terminals']} points of exit with a figure")
     why = (f"EIA's U.S. liquefied natural gas exports (N9133US2): {fmt(n['total_mmcf'], 0)} million cubic feet in {mname}, {fmt(n['year_before_mmcf'], 0)} in {yb}. "
            f"A day's rate is the month's volume over its days. The terminals are EIA's points of exit for {mname} ({n['terminals']} with a figure), each "
            "as a share of EIA's total, which also counts small-scale exports.")
@@ -175,6 +202,10 @@ c = d[d["role"] == "terminal"].sort_values("mmcf", ascending=False)
 for i in range(min(3, len(c))):
     print("top%%d_mmcf=%%.3f" %% (i + 1, c["mmcf"].iloc[i]))
     print("top%%d_share_pct=%%.2f" %% (i + 1, c["mmcf"].iloc[i] / a["mmcf"] * 100))
+if "named" in c.columns and (c["named"] == 1).any():
+    nm = c[c["named"] == 1].iloc[0]
+    print("named_mmcf=%%.3f" %% nm["mmcf"])
+    print("named_share_pct=%%.2f" %% (nm["mmcf"] / a["mmcf"] * 100))
 ''' % CSV_NAME
 
 

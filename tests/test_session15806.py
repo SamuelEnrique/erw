@@ -700,6 +700,56 @@ class SixthTwenty(unittest.TestCase):
         self.assertEqual((n["dam_hours_above"], n["rtm_intervals_above"], n["rtm_hours_any_above"], n["rtm_hours_mean_above"]), (2, 1, 1, 1))
 
 
+class Bw40to49(unittest.TestCase):
+    """Chain 840 (D2, window 2's rows BW40 to BW49)."""
+
+    def test_picks(self):
+        import engine
+        for q, want in (("What did the real-time price at ERCOT's Houston hub average in 2024?", "ercot_hub_price"),
+                        ("Rank the states by operating battery storage.", "battery_states"),
+                        ("How much battery storage is operating in the United States by chemistry?", "battery_capacity"),
+                        ("What did residential customers in Massachusetts pay for electricity in 2025, in cents per kWh?", "retail_power"),
+                        ("How many MW of battery storage were operating in New York in the latest month held?", "battery_capacity"),
+                        ("How many MW of nuclear projects are active in ERCOT's interconnection queue?", "queue_mw"),
+                        ("How much LNG did Sabine Pass ship in the latest month held?", "lng_exports_month")):
+            m, why = engine.pick(q)
+            self.assertIsNotNone(m, (q, why))
+            self.assertEqual(m.NAME, want, q)
+        # a grid's price in those states is still the held grid's
+        for q in ("What was the day-ahead price in Massachusetts in 2025?", "What was the real-time price in New York City yesterday?"):
+            self.assertEqual(engine.pick(q)[1][0], "held", q)
+
+    def test_hub_average_of_a_hub(self):
+        import q_ercot_hub_price as h
+        self.assertEqual(h.read_question("What did the real-time price at ERCOT's Houston hub average in 2024?")[0], "HB_HOUSTON")
+        self.assertEqual(h.read_question("What was the real-time price at ERCOT's hub average in 2024?")[0], "HB_HUBAVG")
+
+    def test_queue_fuels(self):
+        import q_queue_mw as qm
+        self.assertFalse(qm.has("Nuclear - Steam Turbine other than Combined-Cycle", "gas"))
+        self.assertTrue(qm.has("Nuclear - Steam Turbine other than Combined-Cycle", "nuclear"))
+        self.assertTrue(qm.has("Gas - Steam Turbine other than Combined-Cycle", "gas"))
+        self.assertFalse(qm.has("Steam Turbine + Storage", "gas"))
+        self.assertEqual(qm.read_question("How many MW of nuclear projects are active in ERCOT's interconnection queue?")[1], "nuclear")
+
+    def test_one_rounding(self):
+        from research_common import fmt, pct_of
+        self.assertEqual(fmt(abs(pct_of(28.32, 31.91)), 1), "11.3")
+        self.assertIsNone(pct_of(1.0, 0))
+
+    def test_reserve_price_refused(self):
+        import q_carb_allowance as c
+        from research_common import NoData
+        with self.assertRaises(NoData) as e:
+            c.compute(None, "What was the reserve price at California's carbon allowance auction of May 2026?")
+        self.assertIn("no reserve price is held", str(e.exception))
+
+    def test_record_flex_names_both_tables(self):
+        src = open(os.path.join(ROOT, "warehouse", "derived", "decision_records.py"), encoding="utf-8").read()
+        self.assertIn("BW46", src)
+        self.assertIn('src = " and ".join(t for t in got.groups() if t)', src)
+
+
 class Lng(unittest.TestCase):
     def test_eias_total_not_the_terminals_sum(self):
         import engine

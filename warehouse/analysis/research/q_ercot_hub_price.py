@@ -52,6 +52,7 @@ CSV_NAME = "erw_2026_research_ercot_hub_price.csv"
 
 def read_question(question):
     q = " " + re.sub(r"\s+", " ", re.sub(r"[^a-z0-9 ]+", " ", (question or "").lower())) + " "
+    q = re.sub(r" (north|houston|south|west) hub (average|avg) ", r" \1 hub ", q)      # chain 840 (BW40): "the Houston hub average in 2024" is the Houston hub's
     hubs = [h for h, (_, words) in HUBS.items() if any(w in q for w in words)]
     if len(hubs) > 1:
         raise NoData("the question names more than one hub; this answer reads one")

@@ -151,3 +151,8 @@ AVOID = tuple(globals().get("AVOID", ())) + ("least", "fewest", "smallest", "low
 
 # chain 840 (the sixth twenty): a median, or a size threshold, is not the card's figure
 AVOID = tuple(globals().get("AVOID", ())) + (" or more", " or larger", "at least ", "larger than", "bigger than", "greater than", "smaller than", "less than")
+
+
+# chain 840 (window 2's row BW41): "rank the states" or "the states ranked" asks for the ranking too
+MATCH = [MATCH[0], tuple(MATCH[1]) + ("rank the states", "states ranked", "ranking of states", "the states by ", "each state", "every state", "state by state")] + list(MATCH[2:])
+
