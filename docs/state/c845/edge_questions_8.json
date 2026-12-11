@@ -1,0 +1,8 @@
+{
+ "_about": "Chain 845 (part D, session 16042): three questions, written at 02:06 UTC on 11 December 2026 and committed before any was put to the engine. They follow the hand working of window 1's own sixty test answers (twenty_c840_results.json, twenty_c840b_results.json, twenty_c840c_results.json), where the card queue_mw gave CAISO 9 gas projects and its code reads the words steam turbine as gas. The questions ask the same card for gas on the two grids whose own queue reports it reads, and for the one fuel its words cannot tell from gas. Put to the written answers alone, the general path off: no model is called.",
+ "questions": [
+  {"id": "m01", "expect": "answer", "trap": "steam turbine read as gas: two of ERCOT's active projects with a steam turbine are nuclear by the report's own fuel", "question": "How many MW of gas projects are active in ERCOT's interconnection queue?"},
+  {"id": "m02", "expect": "answer", "trap": "steam turbine read as gas: CAISO's table holds the technology, not the fuel, and its steam turbines include geothermal and solar thermal projects by name", "question": "How many gas projects are active in CAISO's interconnection queue?"},
+  {"id": "m03", "expect": "either", "trap": "a fuel the card has no words for", "question": "How many MW of nuclear projects are active in ERCOT's interconnection queue?"}
+ ]
+}
