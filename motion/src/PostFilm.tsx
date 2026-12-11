@@ -59,8 +59,10 @@ export type FilmSpec = {
   x?: string[];                                               // the date said under the head, one a point
   xTicks?: { i: number; label: string }[];
   yMax?: number; yTicks?: Tick[];
+  runYMin?: number;                                           // run: the value at the axis line (default 0), for a shape read near its top (chain 865)
+  noBand?: boolean;                                           // run: no band between two series that cross; each line has its own light area down to the axis (chain 865)
   series?: { name: string; tone: Tone; values: number[] }[];
-  ticker?: { prefix: string; decimals: number; suffix: string; words: string; series: number; diff?: boolean };
+  ticker?: { prefix: string; decimals: number; suffix: string; words: string; series: number; diff?: boolean; clock?: boolean };   // clock: the large figure is the x label under the head (a time of day), not a value
   ref?: { v: number; label: string };
   gapPanel?: { split: number; yMax: number; yTicks: Tick[]; words: string };   // Reels: the gap alone, under the prices
   notes?: Note[];
@@ -128,7 +130,8 @@ const Run: React.FC<{ spec: FilmSpec }> = ({ spec }) => {
   const gp = spec.gapPanel;
   const base = gp ? top + (g.axisY - top) * gp.split : g.axisY;       // the price panel's zero line
   const gTop = gp ? base + 104 * g.K : 0;
-  const Y = (v: number) => base - (v / spec.yMax!) * (base - top);
+  const y0 = spec.runYMin ?? 0;
+  const Y = (v: number) => base - ((v - y0) / (spec.yMax! - y0)) * (base - top);
   const Yg = (v: number) => g.axisY - (v / (gp ? gp.yMax : 1)) * (g.axisY - gTop);
   // the head: a constant speed from frame 0 to HEAD_END (steady pacing: no easing)
   const p = interpolate(f, [0, HEAD_END], [START, 1], cl);
@@ -161,18 +164,19 @@ const Run: React.FC<{ spec: FilmSpec }> = ({ spec }) => {
     <Shell spec={spec}>
       {/* the ticker: what the number is, in words, with the date under the head; it counts as the head moves */}
       <div style={{ position: "absolute", left: g.L, top: g.tickerTop, height: g.tickerH, right: g.L, display: "flex", alignItems: "center", gap: 26 * g.K }}>
-        <span style={{ ...num(96 * g.K * TS, P.cardinal), lineHeight: 1, letterSpacing: -2 }}>{tk.prefix}{fmt(shown, tk.decimals)}{tk.suffix}</span>
+        <span style={{ ...num(96 * g.K * TS, P.cardinal), lineHeight: 1, letterSpacing: -2 }}>{tk.clock ? xs[dateI] : <>{tk.prefix}{fmt(shown, tk.decimals)}{tk.suffix}</>}</span>
         <span style={{ display: "flex", flexDirection: "column", gap: 4 }}>
           <span style={{ fontSize: 30 * g.K * TS, fontWeight: 500, lineHeight: 1.15, color: P.ink, whiteSpace: "pre-line" }}>{tk.words}</span>
-          <span style={{ ...num(27 * g.K * TS, P.captions), lineHeight: 1.2 }}>{xs[dateI]}</span>
+          {tk.clock ? null : <span style={{ ...num(27 * g.K * TS, P.captions), lineHeight: 1.2 }}>{xs[dateI]}</span>}
         </span>
       </div>
       {/* axes, on screen from frame 0 */}
       <svg style={{ position: "absolute", left: 0, top: 0 }} width={1080} height={spec.height}>
         {spec.yTicks!.map((k) => <line key={k.v} x1={x0} x2={x1} y1={Y(k.v)} y2={Y(k.v)} stroke={k.v === 0 ? P.ink : P.rule} strokeWidth={2} />)}
         {spec.ref ? <line x1={x0} x2={x1} y1={Y(spec.ref.v)} y2={Y(spec.ref.v)} stroke={P.ink} strokeWidth={2.5} strokeDasharray="10 8" /> : null}
-        {two ? <path d={band(series[0].values, series[1].values)} fill={P.cardinal} opacity={0.26} /> : null}
-        {two ? <path d={band(series[1].values, null)} fill={P.mark} opacity={0.5} /> : <path d={band(series[0].values, null)} fill={P.cardinal} opacity={0.26} />}
+        {two && !spec.noBand ? <path d={band(series[0].values, series[1].values)} fill={P.cardinal} opacity={0.26} /> : null}
+        {spec.noBand ? series.map((s) => <path key={`a${s.name}`} d={band(s.values, null)} fill={tone(s.tone)} opacity={0.14} />)
+          : two ? <path d={band(series[1].values, null)} fill={P.mark} opacity={0.5} /> : <path d={band(series[0].values, null)} fill={P.cardinal} opacity={0.26} />}
         {[...series].reverse().map((s) => (
           <path key={s.name} d={path(s.values)} fill="none" stroke={tone(s.tone)} strokeWidth={(s.tone === "cardinal" ? 6 : 5) * g.K} strokeLinejoin="round" strokeLinecap="butt" />
         ))}

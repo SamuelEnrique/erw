@@ -1,0 +1,183 @@
+{
+ "id": "christmas_peak",
+ "kind": "run",
+ "frames": 300,
+ "title": "Thanksgiving's busiest hour for electricity is before lunch. Christmas's is still at dinner time",
+ "titleLines": 3,
+ "source": "Source: EIA-930 hourly demand, via ERW (eia930_ba_demand_hourly). Lower 48, all grid operators summed, Thanksgiving (27 Nov) and Christmas Day 2025, Eastern time. Each day against its own busiest hour.",
+ "x": [
+  "midnight",
+  "1 am",
+  "2 am",
+  "3 am",
+  "4 am",
+  "5 am",
+  "6 am",
+  "7 am",
+  "8 am",
+  "9 am",
+  "10 am",
+  "11 am",
+  "noon",
+  "1 pm",
+  "2 pm",
+  "3 pm",
+  "4 pm",
+  "5 pm",
+  "6 pm",
+  "7 pm",
+  "8 pm",
+  "9 pm",
+  "10 pm",
+  "11 pm"
+ ],
+ "xTicks": [
+  {
+   "i": 0,
+   "label": "midnight"
+  },
+  {
+   "i": 6,
+   "label": "6 am"
+  },
+  {
+   "i": 12,
+   "label": "noon"
+  },
+  {
+   "i": 18,
+   "label": "6 pm"
+  },
+  {
+   "i": 23,
+   "label": "11 pm"
+  }
+ ],
+ "runYMin": 84,
+ "yMax": 101.5,
+ "yTicks": [
+  {
+   "v": 85,
+   "label": "85%"
+  },
+  {
+   "v": 100,
+   "label": "100%: the day's busiest hour"
+  }
+ ],
+ "noBand": true,
+ "series": [
+  {
+   "name": "Thanksgiving",
+   "tone": "ink",
+   "values": [
+    92.5,
+    89.8,
+    87.9,
+    86.6,
+    86.2,
+    86.8,
+    88.7,
+    91.7,
+    94.9,
+    97.5,
+    99.2,
+    100.0,
+    99.8,
+    98.1,
+    96.6,
+    95.3,
+    94.6,
+    95.4,
+    96.2,
+    96.4,
+    96.7,
+    96.3,
+    95.3,
+    93.6
+   ]
+  },
+  {
+   "name": "Christmas Day",
+   "tone": "cardinal",
+   "values": [
+    92.0,
+    89.3,
+    87.3,
+    85.8,
+    85.4,
+    85.7,
+    86.8,
+    89.0,
+    91.8,
+    94.2,
+    95.6,
+    97.0,
+    97.3,
+    97.1,
+    96.9,
+    97.6,
+    98.2,
+    99.2,
+    100.0,
+    100.0,
+    99.4,
+    97.9,
+    96.0,
+    93.4
+   ]
+  }
+ ],
+ "ticker": {
+  "prefix": "",
+  "decimals": 0,
+  "suffix": "",
+  "series": 1,
+  "clock": true,
+  "words": "the time of day, Eastern\nThanksgiving and Christmas 2025"
+ },
+ "notes": [
+  {
+   "i": 11,
+   "series": 0,
+   "text": [
+    "Thanksgiving peaked",
+    "at 11 am"
+   ],
+   "tone": "ink",
+   "at": "plot",
+   "px": 0.02,
+   "py": 0.3,
+   "anchor": "left"
+  },
+  {
+   "i": 19,
+   "series": 1,
+   "text": [
+    "Christmas peaked",
+    "at 7 pm"
+   ],
+   "tone": "cardinal",
+   "at": "plot",
+   "px": 0.98,
+   "py": 0.8,
+   "anchor": "right"
+  }
+ ],
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 4
+  }
+ },
+ "facts": {
+  "thanksgiving_peak_hour": "11 am",
+  "thanksgiving_peak_mw": 466640,
+  "christmas_peak_hour": "7 pm",
+  "christmas_peak_mw": 444355,
+  "christmas_noon_share": 97.3,
+  "thanksgiving_7pm_share": 96.4
+ }
+}

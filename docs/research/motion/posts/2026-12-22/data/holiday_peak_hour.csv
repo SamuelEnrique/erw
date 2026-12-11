@@ -1,0 +1,28 @@
+# Energy Research Warehouse (ERW), chain 865: Lower 48 electricity use by hour, Eastern time, Thanksgiving 2025 and Christmas Day 2025
+# Source: EIA-930 Hourly Electric Grid Monitor, by the ERW table eia930_ba_demand_hourly (demand_mw, every balancing authority complete for the day, summed); Retrieved: 20261210T200640Z (UTC)
+# Hour = the hour beginning, Eastern Standard Time. mw = the sum (route 1, pandas); share = the hour against the day's busiest hour, percent. Route 2 (awk on the raw rows) agrees within 0.01% at every hour.
+hour_eastern,label,thanksgiving_2025_mw,christmas_2025_mw,thanksgiving_share_pct,christmas_share_pct
+0,midnight,431410,408640,92.5,92.0
+1,1 am,419137,396942,89.8,89.3
+2,2 am,410046,387931,87.9,87.3
+3,3 am,404047,381467,86.6,85.8
+4,4 am,402273,379448,86.2,85.4
+5,5 am,405259,380940,86.8,85.7
+6,6 am,413750,385905,88.7,86.8
+7,7 am,427998,395662,91.7,89.0
+8,8 am,442727,407803,94.9,91.8
+9,9 am,454917,418559,97.5,94.2
+10,10 am,463070,424842,99.2,95.6
+11,11 am,466640,431245,100.0,97.0
+12,noon,465820,432572,99.8,97.3
+13,1 pm,457802,431394,98.1,97.1
+14,2 pm,450682,430779,96.6,96.9
+15,3 pm,444703,433662,95.3,97.6
+16,4 pm,441438,436256,94.6,98.2
+17,5 pm,445089,440948,95.4,99.2
+18,6 pm,448944,444296,96.2,100.0
+19,7 pm,449752,444355,96.4,100.0
+20,8 pm,451436,441514,96.7,99.4
+21,9 pm,449573,435189,96.3,97.9
+22,10 pm,444524,426592,95.3,96.0
+23,11 pm,436804,415124,93.6,93.4

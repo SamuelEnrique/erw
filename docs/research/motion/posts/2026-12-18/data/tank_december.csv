@@ -1,0 +1,15 @@
+# Energy Research Warehouse (ERW), chain 865: what 15 gallons of regular gasoline cost in the same week of December, 2016 to 2026 (the Monday from 4 to 10 December)
+# Source: EIA, Gasoline and Diesel Fuel Update, US regular gasoline, all formulations (series eia:EMM_EPMR_PTE_NUS_DPG), by the ERW table eia_retail_fuel_prices; the table's own line: Retrieved: 20261208T145348Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2
+# Dollars as EIA printed them, not adjusted for inflation. 15 gallons is a round tank size, an assumption, not a measured figure.
+year,week,usd_per_gallon,usd_15_gallons
+2016,2016-12-05,2.208,33.12
+2017,2017-12-04,2.500,37.50
+2018,2018-12-10,2.421,36.31
+2019,2019-12-09,2.561,38.41
+2020,2020-12-07,2.156,32.34
+2021,2021-12-06,3.341,50.12
+2022,2022-12-05,3.390,50.85
+2023,2023-12-04,3.231,48.46
+2024,2024-12-09,3.008,45.12
+2025,2025-12-08,2.940,44.10
+2026,2026-12-07,3.464,51.96
