@@ -26,7 +26,7 @@
    "subject": "transmission",
    "expect": "answer",
    "question": "How many gigawatts of solar are waiting in ERCOT's interconnection queue right now?",
-   "seconds": 0.7
+   "seconds": 0.6
   },
   {
    "outcome": "answered",
@@ -44,7 +44,7 @@
    "subject": "transmission",
    "expect": "answer",
    "question": "How long does it typically take a wind project in the Southwest Power Pool to go from interconnection request to commercial operation?",
-   "seconds": 0.7
+   "seconds": 0.6
   },
   {
    "outcome": "answered",
@@ -84,7 +84,7 @@
    "subject": "transmission",
    "expect": "answer",
    "question": "How much power did CAISO import from its neighbours in 2025?",
-   "seconds": 7.8
+   "seconds": 6.3
   },
   {
    "outcome": "answered",
@@ -102,7 +102,7 @@
    "subject": "transmission",
    "expect": "answer",
    "question": "How many MW of gas projects are active in CAISO's queue?",
-   "seconds": 0.7
+   "seconds": 0.6
   },
   {
    "outcome": "for the planner",
@@ -132,7 +132,7 @@
    "subject": "transmission",
    "expect": "answer",
    "question": "How many projects have withdrawn from ERCOT's interconnection queue?",
-   "seconds": 0.9
+   "seconds": 0.8
   },
   {
    "outcome": "refused",
@@ -156,7 +156,7 @@
    "subject": "transmission",
    "expect": "answer",
    "question": "How much electricity did the Southwest Power Pool send to its neighbouring grids in 2024?",
-   "seconds": 4.6
+   "seconds": 3.5
   },
   {
    "outcome": "answered",
@@ -174,7 +174,7 @@
    "subject": "transmission",
    "expect": "answer",
    "question": "How many MW of battery storage are active in the interconnection queue of the Southeast?",
-   "seconds": 0.9
+   "seconds": 0.7
   },
   {
    "outcome": "answered",
@@ -196,7 +196,7 @@
    "subject": "transmission",
    "expect": "answer",
    "question": "Which neighbouring grid did ERCOT exchange the most electricity with in 2025?",
-   "seconds": 5.2
+   "seconds": 4.1
   },
   {
    "outcome": "answered",
@@ -220,7 +220,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "What was the average real-time price at ERCOT's South hub in 2025?",
-   "seconds": 7.4
+   "seconds": 5.8
   },
   {
    "outcome": "answered",
@@ -241,7 +241,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "How many hours did the SP15 day-ahead price go negative in 2024?",
-   "seconds": 3.5
+   "seconds": 2.5
   },
   {
    "outcome": "answered",
@@ -268,7 +268,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "How did Brent crude's average price in September 2026 compare with September 2025?",
-   "seconds": 0.8
+   "seconds": 0.6
   },
   {
    "outcome": "answered",
@@ -289,7 +289,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "What was the highest day-ahead price at SPP's North hub in 2025?",
-   "seconds": 3.1
+   "seconds": 2.4
   },
   {
    "outcome": "refused",
@@ -321,7 +321,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "What did commercial customers in New Mexico pay for electricity in 2025, in cents per kWh?",
-   "seconds": 1.5
+   "seconds": 1.2
   },
   {
    "outcome": "answered",
@@ -345,7 +345,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "Was ERCOT's day-ahead price at the Houston hub above or below real-time on average in July 2026?",
-   "seconds": 5.6
+   "seconds": 4.5
   },
   {
    "outcome": "answered",
@@ -372,7 +372,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "What did a gallon of diesel cost in the US in October 2026?",
-   "seconds": 0.8
+   "seconds": 0.6
   },
   {
    "outcome": "answered",
@@ -393,7 +393,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "What was the Henry Hub gas price on 2 November 2026?",
-   "seconds": 0.8
+   "seconds": 0.6
   },
   {
    "outcome": "answered",
@@ -412,7 +412,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "How much did the Texas evening price premium change between 2021 and 2022?",
-   "seconds": 0.7
+   "seconds": 0.6
   }
  ]
 }

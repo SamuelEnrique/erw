@@ -27,7 +27,7 @@
    "subject": "power",
    "expect": "answer",
    "question": "How many MW of wind generators were operating in Oklahoma in the latest month of EIA-860M?",
-   "seconds": 0.8
+   "seconds": 0.7
   },
   {
    "outcome": "answered",
@@ -45,7 +45,7 @@
    "subject": "transmission",
    "expect": "answer",
    "question": "How many MW of solar projects are active in SPP's interconnection queue?",
-   "seconds": 1.0
+   "seconds": 0.7
   },
   {
    "outcome": "answered",
@@ -69,7 +69,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "What was the average day-ahead price at ERCOT's Houston hub in September 2026?",
-   "seconds": 6.0
+   "seconds": 4.6
   },
   {
    "outcome": "answered",
@@ -93,7 +93,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "In how many hours of 2025 was the real-time price at ERCOT's West hub below zero?",
-   "seconds": 7.0
+   "seconds": 5.7
   },
   {
    "outcome": "answered",
@@ -111,7 +111,7 @@
    "subject": "power",
    "expect": "answer",
    "question": "What was CAISO's highest hourly demand in 2025, in MW?",
-   "seconds": 9.2
+   "seconds": 7.6
   },
   {
    "outcome": "answered",
@@ -132,7 +132,7 @@
    "subject": "power",
    "expect": "answer",
    "question": "How much wind and solar did SPP curtail in 2025?",
-   "seconds": 0.7
+   "seconds": 0.6
   },
   {
    "outcome": "answered",
@@ -152,7 +152,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "What was the average retail price of electricity for industrial customers in Texas in 2025?",
-   "seconds": 1.6
+   "seconds": 1.2
   },
   {
    "outcome": "answered",
@@ -172,7 +172,7 @@
    "subject": "storage",
    "expect": "answer",
    "question": "How many MW of battery storage were operating in Arizona in the latest month of EIA-860M?",
-   "seconds": 0.8
+   "seconds": 0.6
   },
   {
    "outcome": "answered",
@@ -199,7 +199,7 @@
    "subject": "gas",
    "expect": "answer",
    "question": "What was the average Henry Hub spot price in November 2026?",
-   "seconds": 0.8
+   "seconds": 0.6
   },
   {
    "outcome": "refused",
@@ -240,7 +240,7 @@
    "subject": "power",
    "expect": "answer",
    "question": "What share of CAISO's electricity generation came from solar in 2025?",
-   "seconds": 16.0
+   "seconds": 12.3
   },
   {
    "outcome": "answered",
@@ -279,7 +279,7 @@
    "subject": "oil",
    "expect": "answer",
    "question": "How much crude oil did Texas produce per day in 2025?",
-   "seconds": 0.8
+   "seconds": 0.7
   },
   {
    "outcome": "answered",
@@ -306,7 +306,7 @@
    "subject": "oil",
    "expect": "answer",
    "question": "What was the average WTI crude oil spot price in October 2026?",
-   "seconds": 0.8
+   "seconds": 0.6
   },
   {
    "outcome": "answered",
@@ -330,7 +330,7 @@
    "subject": "gas",
    "expect": "answer",
    "question": "How much working gas was in Lower 48 storage in the latest week, compared with a year before?",
-   "seconds": 0.7
+   "seconds": 0.6
   },
   {
    "outcome": "answered",
@@ -348,7 +348,7 @@
    "subject": "nuclear",
    "expect": "answer",
    "question": "How many US nuclear reactors were out of service on 1 November 2026?",
-   "seconds": 4.9
+   "seconds": 4.1
   },
   {
    "outcome": "answered",
@@ -374,7 +374,7 @@
    "subject": "policy",
    "expect": "answer",
    "question": "What was the settlement price at California's carbon allowance auction in August 2026?",
-   "seconds": 0.7
+   "seconds": 0.6
   },
   {
    "outcome": "answered",
@@ -394,7 +394,7 @@
    "subject": "gas",
    "expect": "answer",
    "question": "How much LNG did the United States export in 2025?",
-   "seconds": 0.7
+   "seconds": 0.6
   },
   {
    "outcome": "answered",
@@ -417,7 +417,7 @@
    "subject": "power",
    "expect": "answer",
    "question": "How many MW of large load were observed running in ERCOT in its latest report?",
-   "seconds": 0.7
+   "seconds": 0.5
   },
   {
    "outcome": "refused",

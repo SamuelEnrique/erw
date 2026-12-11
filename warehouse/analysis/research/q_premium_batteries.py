@@ -139,3 +139,7 @@ def stata(nhead):
 
 
 SOURCE_PATH = os.path.abspath(__file__)
+
+
+# chain 840 (window 2's rows BW37 and BW39): one word turned; BW37 (1): the evening premium is not the morning's
+AVOID = tuple(globals().get("AVOID", ())) + ("morning", "midday", "overnight")

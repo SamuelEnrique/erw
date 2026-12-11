@@ -630,6 +630,39 @@ class FifthTwenty(unittest.TestCase):
         self.assertEqual(len(seen), 1)
 
 
+class Bw37to39(unittest.TestCase):
+    """Chain 840 (D2, window 2's rows BW37 to BW39): a question with one word turned (least for most, morning for evening,
+    fell for grew, gasoline for gas) is not given the card unchanged."""
+
+    TURNED = ["How far has the morning price premium in Texas moved as batteries were added, year by year?",
+              "Where did curtailment of wind and solar fall in the last two years, among the grids held?",
+              "How much of the large load ERCOT has approved to energize was not yet drawing power in the latest report?",
+              "How many large load projects has ERCOT approved to energize?",
+              "Which state's crude oil production fell most over the last year?",
+              "Which US nuclear plant was out of service for the most days this year?",
+              "How many California carbon allowances were sold at auction over the last year?",
+              "Which states have the least battery storage operating?",
+              "Which countries sent the least crude oil to the United States in 2025?",
+              "What was the lowest hour of wind generation on ERCOT in March 2026?",
+              "Which state had the cheapest residential electricity in 2025?",
+              "What was the average day-ahead price at CAISO's SP15 hub in the evening hours of 2025?",
+              "How many Flex Alerts did CAISO cancel in 2022?"]
+
+    def test_turned_words_leave_the_card(self):
+        import engine
+        for q in self.TURNED:
+            m, why = engine.pick(q)
+            self.assertIsNone(m, q)
+
+    def test_gasoline_stocks(self):
+        import engine
+        import q_crude_stocks as c
+        self.assertEqual(c.series_of("How much gasoline was in US stocks in the latest week?"), "eia:WGTSTUS1")
+        self.assertEqual(c.series_of("distillate inventories"), "eia:WDISTUS1")
+        self.assertEqual(engine.pick("How much gasoline was in US stocks in the latest week, against a year before?")[0].NAME, "crude_stocks_week")
+        self.assertEqual(engine.pick("How much natural gas is in US storage this week?")[0].NAME, "gas_storage_week")
+
+
 class Lng(unittest.TestCase):
     def test_eias_total_not_the_terminals_sum(self):
         import engine

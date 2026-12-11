@@ -150,3 +150,7 @@ def stata(nhead):
 
 
 SOURCE_PATH = os.path.abspath(__file__)
+
+
+# chain 840 (window 2's rows BW37 and BW39): one word turned; BW39: every hour of the year, not some of them
+AVOID = tuple(globals().get("AVOID", ())) + (" evening", " morning", "overnight", " night", "peak hours", "off-peak", "on-peak")

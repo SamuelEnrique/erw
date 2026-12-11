@@ -183,3 +183,7 @@ def stata(nhead):
 
 
 SOURCE_PATH = os.path.abspath(__file__)
+
+
+# chain 840 (window 2's rows BW37 and BW39): one word turned; BW39: notices issued, not cancelled
+AVOID = tuple(globals().get("AVOID", ())) + ("cancel",)
