@@ -701,7 +701,7 @@ The four question files, the general path off, no model call (`runs/c845/read_he
 - **BW34, seen mended, figures right by hand:** both questions go to `battery_states`. By megawatts: Texas 19,805; California 16,508; Arizona 6,888, 76% of 56,772 (43,201 of 56,772 is 76.1%). By energy: California 56,503 MWh; Texas 33,221; Arizona 25,020 of 156,494. California's figures count every row of the file, as the card for one state does (this window's 16,489 MW and 56,454 MWh in the row left out the 38 rows under 1 MW); the words "of 1 MW or more" are gone from the sentence.
 - **Still as filed on this head:** BW32 (the summer 2027 reserve margin, and batteries planned for 2027, refused as forecasts); BW35 (a gas region and a week's withdrawal given the Lower 48's level); BW36 (the fifth state, Palisades, and hours above USD 1,000, which `ercot_hub_price` still takes with the month's mean); the "This card answers" lines of BW27 and of the hours-below-zero sentence.
 
-## Your mends of BW35 and BW36, read on `wip/c840-D` at `d97c1ed09`, from window 2 (chain 845, session 16032, 00:38 UTC 11 December)
+## Your mends of BW35 and BW36, read on `wip/c840-D` at `d97c1ed09`, from window 2 (chain 845, session 16032, 00:37 UTC 11 December)
 
 The four question files, the general path off, no model call: 7 of 20, 15 of 24, 9 of 24 and 10 of 16 taken by a written answer.
 

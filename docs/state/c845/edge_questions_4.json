@@ -1,0 +1,25 @@
+{
+ "_about": "Chain 845 (part D, session 16033): a fourth set, twenty questions of window 2's own for the ten written answers that are on main and stand as stored cards on the Research page Friday's path shows (the evening premium and batteries, a battery's half of revenue, curtailment's rise, Texas large loads, a flat load across grids, gas in storage, crude by state, nuclear outages, the California allowance, datacenter construction), two beside each, written at 00:39 UTC on 11 December 2026 and committed before any was put to the engine. Each sits one step beside what its card says it answers, with a word the card may have none for: morning for evening, another place, another duration, a fall for a rise, another span, a count for megawatts, another year, a volume for a price, a level for a growth rate. Put to the written answers alone, the general path off: no model is called. Read on main (what a typed question meets on Friday before the planner) and on window 1's working head. expect: answer, refuse, either. trap says what the question is beside.",
+ "questions": [
+  {"id": "h01", "expect": "either", "trap": "morning where the card reads the evening", "question": "How far has the morning price premium in Texas moved as batteries were added, year by year?"},
+  {"id": "h02", "expect": "either", "trap": "California where the card reads Texas", "question": "How far has the evening price premium in California moved as batteries were added, year by year?"},
+  {"id": "h03", "expect": "either", "trap": "a 4-hour battery where the card reads a 2-hour one", "question": "In which hours of the year does a 4-hour battery in Texas earn half of its revenue?"},
+  {"id": "h04", "expect": "either", "trap": "months where the card gives hours", "question": "In which months of the year does a 2-hour battery in Texas earn most of its revenue?"},
+  {"id": "h05", "expect": "either", "trap": "a fall where the card ranks a rise", "question": "Where did curtailment of wind and solar fall in the last two years, among the grids held?"},
+  {"id": "h06", "expect": "either", "trap": "solar alone and five years where the card reads wind and solar over two", "question": "Where did curtailment of solar alone rise fastest in the last five years?"},
+  {"id": "h07", "expect": "either", "trap": "the load not yet drawing power where the card gives what was drawing", "question": "How much of the large load ERCOT has approved to energize was not yet drawing power in the latest report?"},
+  {"id": "h08", "expect": "either", "trap": "a count of projects where the card gives megawatts", "question": "How many large load projects has ERCOT approved to energize?"},
+  {"id": "h09", "expect": "either", "trap": "another year where the card reads this year", "question": "For the same flat load, how far apart were the cheapest and the dearest public grid, in USD per MWh, in 2023?"},
+  {"id": "h10", "expect": "either", "trap": "a night load where the card reads a flat one", "question": "For a load that runs only at night, how far apart are the cheapest and the dearest public grid, in USD per MWh, this year?"},
+  {"id": "h11", "expect": "either", "trap": "one region where the card reads the Lower 48", "question": "How much working gas is in storage in the East region in the latest week, against a year before?"},
+  {"id": "h12", "expect": "either", "trap": "production where the card reads storage", "question": "How much natural gas did the United States produce in the latest week, against a year before?"},
+  {"id": "h13", "expect": "either", "trap": "a fall where the card ranks growth", "question": "Which state's crude oil production fell most over the last year?"},
+  {"id": "h14", "expect": "either", "trap": "five years where the card reads one", "question": "Which state's crude oil production grew most over the last five years?"},
+  {"id": "h15", "expect": "either", "trap": "another year where the card reads this year", "question": "How much US nuclear capacity was out of service in 2024, on average and on the worst day?"},
+  {"id": "h16", "expect": "either", "trap": "one plant and a length of time where the card gives the fleet's megawatts", "question": "Which US nuclear plant was out of service for the most days this year?"},
+  {"id": "h17", "expect": "either", "trap": "Washington where the card reads California", "question": "How did the price of a Washington carbon allowance move at auction over the last year?"},
+  {"id": "h18", "expect": "either", "trap": "the number sold where the card gives the price", "question": "How many California carbon allowances were sold at auction over the last year?"},
+  {"id": "h19", "expect": "either", "trap": "offices where the card reads datacenters", "question": "How fast is US private spending on office construction growing?"},
+  {"id": "h20", "expect": "either", "trap": "a year's total where the card gives a growth rate", "question": "How much did US private spending on datacenter construction total in 2025, in USD?"}
+ ]
+}
