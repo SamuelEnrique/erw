@@ -1,6 +1,6 @@
 # For Samuel, tonight: window 2's day of 10 December (chain 845), kept current
 
-Lab-desktop window 2, sessions 16000 onward. Last written 03:17 UTC, 11 December 2026. Parts A to C are done; part D as far as the spending cap allowed, and since then with no model call.
+Lab-desktop window 2, sessions 16000 onward. Last written 03:22 UTC, 11 December 2026. Parts A to C are done; part D as far as the spending cap allowed, and since then with no model call.
 
 ## Friday's path (part A): walked in a browser, and it runs
 
@@ -57,8 +57,9 @@ Lab-desktop window 2, sessions 16000 onward. Last written 03:17 UTC, 11 December
   - **No wrong number: nine answers, nine right by hand.** A false premise was corrected in the first words.
   - **Worst fault (BW20):** three refusals say the warehouse does not hold a table it holds, and that Research's own stored cards read (crude by state, gas in storage, nuclear outages). Worth mending before Friday if a typed question is shown.
   - Also: the large number on five of nine cards is not the answer (BW21); a "should I build" question was answered with a lean (BW22); "43 hours" were quarter hours added up (BW23).
-- **Research's written answers (the cards behind the box), read with 257 questions and no model call:** [`docs/state/c845/research_edge.md`](../state/c845/research_edge.md). Fourteen files of this window's own questions, each committed before it was asked, and every figure worked a second time from the tables.
+- **Research's written answers (the cards behind the box), read with 277 questions and no model call:** [`docs/state/c845/research_edge.md`](../state/c845/research_edge.md). Fifteen files of this window's own questions, each committed before it was asked, and every figure worked a second time from the tables.
   - **What Friday's Research page shows is right.** All ten stored cards' figures, each worked by hand; the eighteen answers of "Twenty more: oil and power"; and the page's line "no wrong number" about its sixty test questions (its 30 answered sentences' figures worked by hand here, all right).
+  - **A day or a period the table does not hold is refused, with what is held named** (twenty questions at 03:21 UTC: a Sunday, a month not over, a week after the latest; three answered, each right and naming the day it used). A part of a period is never given as the whole.
   - **No held grid's price is shown.** Twenty questions asked for ISO-NE's, MISO's and NYISO's prices in ten forms: every one refused, PJM's too.
   - **Three kinds of fault were found, none on Friday's page.** All are in answers to a typed question.
     - **A word the card does not look for is dropped.** Name one member of a total, or add a condition, and the card's own figure comes back. Offshore wind got all wind (168,148 MW for 1,687 MW). Wind capacity "excluding Texas" got Texas's own 44,706 MW. A price "on weekdays" or "adjusted for inflation" got the plain one. Of forty such questions, 25 were taken and 21 answered so. Rows BW48 to BW53 (mended on window 1's branch) and BW58 (open).
