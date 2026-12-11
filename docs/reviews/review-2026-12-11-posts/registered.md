@@ -66,7 +66,7 @@ Each section is committed before the readers it names are started. Nothing in a 
 
 **Reading.** A survivor of round V stays a survivor with its new video line when it passes at least two R4 draws here and no new true fault is named against the line. One that passes fewer is reported with both rounds, and its video line goes back to the editor; the film is not changed to fit an old line.
 
-## Round X: gasoline mended (session 17403, 11 December 2026, 21:27 UTC, registered after round W was scored and before any reader of round X)
+## Round X: gasoline mended (session 17403, 11 December 2026, 21:26 UTC, registered after round W was scored and before any reader of round X)
 
 **Round W, read before this was written** (`roundW/score.txt`): valid but for the queue (Thanksgiving 3, the two negative controls 0 each, the queue 0: in all three draws the outsider could not say what "capacity that asked to connect to the grid" means). With their video lines as built: Easter 2 draws, the price map 3, the lights 3, gasoline 3. All four keep their place.
 
