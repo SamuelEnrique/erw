@@ -1,0 +1,90 @@
+"""Score reader answers against the registered rules (chain 865, part A).
+
+usage: python score.py <answers_dir> <key: batch1|batch2>
+Answers files: d<N>_<investor|engineer|outsider>.md, blocks of
+  <id>: stop = yes|no ... / means: ... / pass on = yes|no ... / wrong: ... / so what: ...
+"Says what it means" fails when the means line starts with "cannot say", or holds
+"can't tell" or "cannot tell" (the mechanical reading; every case is printed).
+"""
+import re
+import sys
+from pathlib import Path
+
+KEYS = {
+    "batch1": {
+        "P3": "control Thanksgiving", "P11": "control queue",
+        "P2": "seven batteries", "P4": "seven Campbell", "P6": "seven PJM prices",
+        "P8": "seven Christmas", "P10": "seven Dominion", "P12": "seven coal",
+        "P14": "seven gasoline", "P7": "diesel",
+        "P1": "filler CA-TX bills", "P5": "filler prices 7 yrs", "P9": "filler wait 5.4 yrs",
+        "P13": "filler peak hour",
+    },
+}
+ROLES = ("investor", "engineer", "outsider")
+
+
+def parse(path):
+    t = Path(path).read_text(encoding="utf-8")
+    out = {}
+    for blk in re.split(r"\n\s*\n", t.strip()):
+        m = re.match(r"^(\w+): stop = (\w+)", blk)
+        if not m:
+            continue
+        pid = m.group(1)
+        stop = m.group(2).lower() == "yes"
+        mm = re.search(r"^means: (.*)$", blk, re.M)
+        means = mm.group(1) if mm else ""
+        pm = re.search(r"^pass on = (\w+)", blk, re.M)
+        pas = bool(pm) and pm.group(1).lower() == "yes"
+        wm = re.search(r"^wrong: (.*)$", blk, re.M)
+        low = means.lower()
+        says = not (low.startswith("cannot say") or "can't tell" in low or "cannot tell" in low)
+        out[pid] = dict(stop=stop, says=says, pas=pas, means=means, wrong=wm.group(1) if wm else "")
+    return out
+
+
+def rules(a):
+    i, e, o = (a[r] for r in ROLES)
+    says = i["says"] and e["says"] and o["says"]
+    nstop = sum(x["stop"] for x in (i, e, o))
+    npass = sum(x["pas"] for x in (i, e, o))
+    return {
+        "R0": says and nstop == 3,
+        "R1": says and o["stop"] and npass >= 2,
+        "R2": says and nstop >= 2 and npass >= 2,
+        "R3": says and o["stop"] and (i["pas"] or e["pas"]),
+        "R4": says and o["stop"],
+    }
+
+
+def main():
+    d, key = Path(sys.argv[1]), KEYS[sys.argv[2]]
+    draws = sorted({p.name.split("_")[0] for p in d.glob("d*_*.md")})
+    res = {}
+    for dr in draws:
+        ans = {r: parse(d / f"{dr}_{r}.md") for r in ROLES}
+        for pid in key:
+            a = {r: ans[r][pid] for r in ROLES}
+            res.setdefault(pid, []).append((dr, a, rules(a)))
+    names = ["R0", "R1", "R2", "R3", "R4"]
+    print("post | what | draws: stop I/E/O, pass I/E/O, says I/E/O | " + " ".join(f"{n}" for n in names) + " (draws passed)")
+    for pid, what in key.items():
+        cells = []
+        for dr, a, rr in res[pid]:
+            s = "".join("y" if a[r]["stop"] else "." for r in ROLES)
+            p = "".join("y" if a[r]["pas"] else "." for r in ROLES)
+            u = "".join("y" if a[r]["says"] else "x" for r in ROLES)
+            cells.append(f"{dr} {s} {p} {u}")
+        counts = [sum(rr[n] for _, _, rr in res[pid]) for n in names]
+        print(f"{pid} | {what} | " + "; ".join(cells) + " | " + " ".join(f"{n}={c}" for n, c in zip(names, counts)))
+    print()
+    print("means judged 'cannot say' (mechanical):")
+    for pid in key:
+        for dr, a, _ in res[pid]:
+            for r in ROLES:
+                if not a[r]["says"]:
+                    print(f"  {pid} {dr} {r}: {a[r]['means'][:110]}")
+
+
+if __name__ == "__main__":
+    main()

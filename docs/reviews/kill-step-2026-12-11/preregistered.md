@@ -48,3 +48,17 @@ Under every rule a fault a reader names under "wrong" is checked by the editor a
 ## The batch, as the readers see it
 
 See `runs/c865/kill/batch1.md`; the fourteen texts are copied into `ruling.md` with the answers.
+
+## Round 2, registered after round 1 and before any reader of round 2 (session 16601)
+
+Round 1 (`round1/`, scored by `score.py` into `round1/score.txt`): no registered rule succeeded. The queue control died under all four (R0 to R3): in all three draws only the outsider stopped, and nobody would pass it on. All nine readers named "half of marriages end in divorce" as stale or shaky.
+
+One rule found after reading the answers separates the posts on round 1, and is therefore registered here and tested on fresh readers before it is offered:
+
+| Rule | A post passes a draw when | A post goes forward when |
+|---|---|---|
+| R4 | the outsider stops, and all three say what it means | it passes at least two of three draws |
+
+On round 1: Thanksgiving 3 of 3, the queue 3 of 3, Christmas 1 of 3 (dies), the other six of the seven 0 of 3, diesel 2 of 3.
+
+**Round 2:** the same fourteen posts, reshuffled with new ids (`batch2.md`; `batch2_key.txt` maps them back), three new draws of three fresh readers, the prompts unchanged. **R4 is confirmed** only if, over round 2's three draws, both controls pass at least two draws and each of the seven passes at most one. R0 to R3 are scored again too.
