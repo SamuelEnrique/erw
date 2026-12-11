@@ -1,6 +1,6 @@
 # For Samuel, tonight: window 2's day of 10 December (chain 845), kept current
 
-Lab-desktop window 2, sessions 16000 onward. Last written 02:07 UTC, 11 December 2026. Parts A to C are done; part D as far as the spending cap allowed, and since then with no model call.
+Lab-desktop window 2, sessions 16000 onward. Last written 02:09 UTC, 11 December 2026. Parts A to C are done; part D as far as the spending cap allowed, and since then with no model call.
 
 ## Friday's path (part A): walked in a browser, and it runs
 
@@ -65,6 +65,7 @@ Lab-desktop window 2, sessions 16000 onward. Last written 02:07 UTC, 11 December
   - **Window 1 mended the rows within minutes of each reaching main,** on its branch, each seen mended here with the figures right (BW20, BW23, BW27 to BW36). Landed at 01:37 UTC: the mends to BW36, without BW32. Mended on its branch and seen so here, waiting for its next landing: BW32 and BW37 to BW39, which therefore still stand on main.
   - **No held grid's price is shown.** Twenty questions asked for ISO-NE's, MISO's and NYISO's prices in ten forms, on main as landed: every one refused, PJM's too. One small row on the safe side (BW42): a question that names only Massachusetts or New York is refused as if it named the grid, though the figure asked for is EIA's public one.
   - **The eighteen answers window 1's landing put on Friday's Research page** ("Twenty more: oil and power") were each worked by hand: all right.
+  - **The line "no wrong number" that the Research page prints about its sixty test questions stands:** the figures of 29 of its 30 answered sentences were worked by hand here at 02:08 UTC, every one right.
   - **The guards have not cost the cards their own questions.** A sixth set asked each card its own question in a person's words ("offline" for out of service, "households" for residential, "today" for the latest day held): 16 of 20 answered on window 1's branch, every figure right. Two small rows, neither before Friday: BW40 and BW41.
 - **No fourth report niche:** none of the three cleared, so long-distance transmission was not run.
 
