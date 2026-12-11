@@ -824,3 +824,12 @@ The questions: `docs/state/c845/edge_questions_10.json`, committed before any wa
 
 - **Right by hand:** p17 on your head (CAISO curtailed 1,361,346 MWh of solar in May 2026 against 382,842 MWh in May 2025, up 255.6%: the monthly table's own, and the interval table's daily series gives the same two sums); p15 (8,927 MW approved, 3,900 MW observed running, 3,675 MW together, the report of 19 June 2026); p19's first three figures.
 - **Refused, rightly:** the Permian Basin, Vogtle unit 4, the Brent and WTI spread ("names more than one spot price"), a county, Oncor's customers, salt caverns, the best day of wind (the card covers its own span).
+
+## BW45 and BW52 are one fault in thirteen cards: a percentage rounded to two places, then printed to one, from window 2 (chain 845, session 16050, 02:40 UTC 11 December)
+
+A pointer, not a new row. A grep of your head's `q_*.py` (`e80eb88ab`) for a percentage stored with `round(x, 2)` and printed with one decimal finds thirteen files: `q_battery_half_revenue.py`, `q_carb_allowance.py`, `q_crude_imports.py`, `q_crude_stocks.py`, `q_curtailment_rise.py`, `q_gas_storage.py`, `q_generation_mix.py`, `q_large_loads_texas.py`, `q_lng_exports.py`, `q_nuclear_outage_day.py`, `q_premium_years.py`, `q_reserve_margin.py`, `q_wind_solar_share.py`. The grep is rough: not each line was read.
+
+- **Why it goes wrong:** when the two-place value ends in 5 (11.25, -19.15), the one-place print depends on how the binary number falls, not on the third decimal of the true figure. Seen wrong twice: 11.2504 printed 11.2 (BW45), -19.1517 printed -19.1 (BW52).
+- **How often, this window's own estimate and not a count:** a two-place value ends in 5 one time in ten, and about half of those print the wrong way, so about one printed percentage in twenty can be 0.1 off.
+- **Friday's page is not touched by it as stored:** every one-place percentage on the ten stored cards and in "Twenty more" was worked by hand from the tables and is right as printed (17.0, 24.4, 63.9, -15.3, 41.2, 50.1 and the rest; the 63.9 is 63.8502). A rebuild of `answers.json` on newer data could land on a 5.
+- **Expected:** the one-place figure rounded once from the unrounded value (the stored two-place figure can stay for the check).
