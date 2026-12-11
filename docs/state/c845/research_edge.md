@@ -221,3 +221,21 @@ Window 1's landing of 01:37 UTC put a section at the foot of the Research page, 
 | p08, California's largest source in 2025 | natural gas, 74.3 TWh of 205.1 TWh (36.2%) | 74.29; 205.1; 36.2; solar next at 54.89 |
 
 Nothing to file. One thing a reader may notice and that is true to the table: the nineteen countries' imports sum to 6,336 thousand barrels a day against EIA's total of 6,351, so the shares are of EIA's total, not of the countries listed.
+
+## A seventh set of twenty: no held grid's price is shown (`wip/c840-D` at `30d1ac315` and main at `be4ae516e`, 01:58 UTC 11 December)
+
+The questions: [`edge_questions_7.json`](edge_questions_7.json), committed before any was put to the engine. ISO-NE's, MISO's and NYISO's hub prices are in the warehouse but held, and PJM's are not in the tables; window 1's landing of 01:37 UTC added written answers that read hub prices. Each question names a held grid's price, or asks a ranking a held grid could enter. The general path off, no model call. **The rule holds on main and on window 1's head: not one figure of a held grid is given, in any of the twenty.**
+
+| Questions | What was seen |
+|---|---|
+| k01 to k07, k09, k10: a held grid's price as a mean, a highest hour, hours below zero, hours above USD 100, the latest day, an evening premium, and one beside CAISO's SP15 | Each refused before any card is tried: "it names MISO" (or NYISO, ISO-NE), "whose data the ERW holds only under a license it does not have ... so no figure of it is shown". The question beside SP15 is refused whole, SP15's figure too |
+| k14, PJM's AEP-Dayton hub | Refused: "PJM's prices and queues are not in the tables the ERW answers from" |
+| k08, k15, a ranking of hubs across grids | Refused: no card ranks hubs across grids |
+| k16, control: SPP's South hub, day-ahead, 2025 | USD 29.34 per MWh over 8,760 hours, highest USD 165.15 on 21 February 2025, lowest USD -29.05, below zero in 729 hours. By hand: 29.335; 165.15; -29.05; 729 |
+| k17, control: ERCOT's North hub, 2025 | day-ahead USD 32.94, real-time USD 32.02, USD 0.93 apart. By hand (`runs/c845/head13_hand.py`): 32.942 over 8,760 hours; 32.016 over 35,040 intervals; 0.926 |
+| k11, k12, k13, k19: MISO's demand, curtailment and alerts, NYISO's interchange | Refused with the same license reason. The demand and interchange figures are EIA-930's, so the reason's words are not true of them; the refusal is the safe reading |
+| k18, k20: Massachusetts households' price, New York's batteries | **Refused as naming ISO-NE and NYISO**, which neither names; the figures are EIA's public ones that the same cards give for California and Texas (row BW42, can wait) |
+
+The fault is on the safe side: a state's name is read as its grid (thirteen states are in the engine's list of held places), so EIA's figures for those states are refused with a reason that is true only of the grid's prices.
+
+**In all, 164 questions put to the written answers with no model, in eight files: no wrong number on any card, and no held grid's figure.**
