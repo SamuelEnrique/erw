@@ -3766,6 +3766,10 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
                 # stood in the list; readers of try 4 called the same line a stale status): the state of things on a day,
                 # a deadline or a target is not an event of that day
                 continue
+            if re.search(r"\b(?:had|has|was|were|is|are|listed|showed|remain(?:s|ed)?) (?:no|not|none|still)\b", sent):
+                # chain 875 (nuclear run a8ed36: "Uprate megawatts depend on ... approvals, but the agency had no power
+                # uprate applications under review on 15 September 2026" stood in the list): a state on a day is not an event
+                continue
             iso = dt.datetime.strptime(f"{m.group(1)} {m.group(2)} {m.group(3)}", "%d %B %Y").date().isoformat()
             if not in_last_year(iso, today) or any(x["date"] == iso for x in changed):
                 continue
@@ -3773,6 +3777,9 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             # chain 845 (storage run b36e21: "Fires can close sites and raise safety and siting demands; workers spotted
             # a flare-up ... on 18 September 2026." stood in the list): of a sentence in two parts, the part with the day
             part = next((c.strip() for c in sent.split("; ") if m.group(0) in c), sent.strip()) if "; " in sent else sent.strip()
+            # chain 875 (nuclear run a8ed36: "Holtec Nuclear Corporation withdrew its initial public offering on 25 September
+            # 2026, so the Palisades restart owner has no public equity funding."): the event without the Risk's reading of it
+            part = re.split(r",\s+(?:so|which|meaning|leaving|making)\s", part, maxsplit=1)[0].rstrip(".")
             part = part[:1].upper() + part[1:] + ("" if part.endswith(".") else ".")
             ids_ = list(ids_ or rk.get("sources") or [])
             # chain 845 (datacenter run 41dc6a: "Five grid operators filed responses to its show cause orders on 13 and 16
@@ -3866,8 +3873,12 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             # datacenter run 41dc6a: a press page's headline is not the action's name ("AI data centers just got a
             # government-mandated fast lane to the grid" for the Commission's orders): the title of the maker's own page only
             # chain 875 (try 7: "Federal Register, Volume 91 Issue 211 (Tuesday, November 3, 2026)" stood as a rule's name)
+            # chain 875 (both readers of nuclear try 7, and run a8ed36 again: "The Nation's Nuclear Reactor Fleet Is on the
+            # Rise", the headline of an agency's article, stood as the name of the programme it announced): an article's
+            # headline is not a document's name; the line is the stage's sentence
             titled = (len(named.split()) >= 3 and not re.match(r"\d|Federal Register,? Vol", named) and not re.search(r"\b[A-Z]{2} \d{5}\b|: [\w%.-]+\.(?:pdf|htm|html)$", named)
-                      and ev.primary_kind(page["url"]) in ("agency or regulator", "grid operator"))
+                      and ev.primary_kind(page["url"]) in ("agency or regulator", "grid operator")
+                      and not re.search(r"/(?:articles?|news|blog|stories|newsroom|press-releases?)/", page["url"], re.I))
             policy["actions"].append({"date": e["date"], "agency": actor, "title": named if titled else e["text"]["text"], "why": "", "url": page["url"], "read": ""})
             log(f"    policy: the year's event of {e['date']} ({hit['kind']}) is listed under Policy with its page: {e['text']['text'][:90]!r}")
     if isinstance(timing["text"], dict) and timing["text"].get("text") and re.search(r"\d", timing["text"]["text"]) \
@@ -4422,7 +4433,9 @@ def series_line(s):
         mine = [w for w in who if ent and w.lower() == ent.lower()]
         who = mine or who
         by = (who[0] if len(who) == 1 else ", ".join(who[:-1]) + " and " + who[-1]) + ", via " if who else ""
-        return f"Source: {by}ERW table {s['url'][4:]}" + (f", retrieved {day_words(s['retrieved'])}" if s.get("retrieved") else "") + "."
+        # chain 875: a series computed from an events table says how (the NRC's megawatts, its list's rows summed)
+        how = next((e.get("how") for e in sr.EVENT_SERIES if e["id"] == s.get("id") and e.get("how")), "")
+        return f"Source: {by}ERW table {s['url'][4:]}" + (f" ({how})" if how else "") + (f", retrieved {day_words(s['retrieved'])}" if s.get("retrieved") else "") + "."
     if s["source"] == "EIA":
         return f"Source: U.S. Energy Information Administration ({day_words(s['retrieved'])}), {s['title']}."
     if s["source"] == "FRED":        # session 175: the form FRED's "Cite" tab gives

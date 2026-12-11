@@ -344,7 +344,10 @@ TITLE_WORDS = {
 EVENT_SERIES = [
     {"id": "erw:nrc_license_actions|nrc_uprates:US|approved_mwt_cumulative", "source": "ERW", "table": "nrc_license_actions",
      "entity": "nrc_uprates:US", "variable": "approved_mwt_cumulative", "unit": "MWt", "freq": "P1Y",
-     "title": "megawatts thermal of power uprates the NRC has approved in total, United States"},
+     "title": "megawatts thermal of power uprates the NRC has approved in total, United States",
+     # chain 875: the NRC's page prints a total beside its rows that differs from their sum (the table's header gives both);
+     # the chart is the rows summed, and its source line says so
+     "how": "the uprates of the NRC's list of approvals, summed row by row"},
     {"id": "erw:nrc_license_actions|nrc_uprates:US|approved_count_cumulative", "source": "ERW", "table": "nrc_license_actions",
      "entity": "nrc_uprates:US", "variable": "approved_count_cumulative", "unit": "count", "freq": "P1Y",
      "title": "power uprates the NRC has approved in total, United States"},
