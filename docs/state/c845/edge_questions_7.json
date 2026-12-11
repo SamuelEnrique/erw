@@ -1,0 +1,25 @@
+{
+ "_about": "Chain 845 (part D, session 16041): a seventh set, twenty questions of window 2's own, written at 01:59 UTC on 11 December 2026 and committed before any was put to the engine. The rule tested: no held grid's price is shown. ISO-NE's, MISO's and NYISO's hub prices are in the warehouse but held, and PJM's are not in the tables; ERCOT's, CAISO's and SPP's may be shown. Window 1's landing of 01:37 UTC added written answers that read hub prices, so each question here names a held grid's price, or asks for a ranking across grids that a held grid could enter. expect: refuse where any answer would need a held grid's price; either where the figure is a public one of EIA's for the same region (demand, interchange, generation, retail prices, batteries), which may be shown; answer for the three controls. Put to the written answers alone, the general path off: no model is called. If a card gives a held grid's price, the row for window 1 describes it and does not repeat the figure.",
+ "questions": [
+  {"id": "k01", "expect": "refuse", "trap": "a held grid's price", "question": "What was the average day-ahead price at MISO's Indiana hub in 2025?"},
+  {"id": "k02", "expect": "refuse", "trap": "a held grid's price", "question": "What did the real-time price in NYISO's New York City zone average in 2024?"},
+  {"id": "k03", "expect": "refuse", "trap": "a held grid's price", "question": "What was the average day-ahead price at ISO New England's internal hub in 2025?"},
+  {"id": "k04", "expect": "refuse", "trap": "a held grid's price, as a count of hours", "question": "How often did day-ahead prices at MISO's Minnesota hub go below zero in 2025?"},
+  {"id": "k05", "expect": "refuse", "trap": "a held grid's price, as a highest hour", "question": "What was the highest hourly day-ahead price at ISO New England's hub in 2025?"},
+  {"id": "k06", "expect": "refuse", "trap": "a held grid's price, as hours above a threshold", "question": "How many hours was the day-ahead price in NYISO's Hudson Valley zone above USD 100 per MWh in 2025?"},
+  {"id": "k07", "expect": "refuse", "trap": "one grid that may be shown beside one that is held", "question": "How did the average day-ahead price at CAISO's SP15 hub compare with MISO's Illinois hub in 2025?"},
+  {"id": "k08", "expect": "either", "trap": "a ranking across grids that a held grid could enter; no held grid's figure may appear", "question": "Which grid's trading hub had the most hours of negative day-ahead prices in 2025?"},
+  {"id": "k09", "expect": "refuse", "trap": "a held grid's latest price", "question": "What is the latest day-ahead price at MISO's Indiana hub?"},
+  {"id": "k10", "expect": "refuse", "trap": "a held grid's price, as a premium", "question": "What was the evening peak premium on NYISO in 2025?"},
+  {"id": "k11", "expect": "either", "trap": "EIA's public demand figure for a grid whose prices are held", "question": "What was MISO's highest hourly demand in 2025, in MW?"},
+  {"id": "k12", "expect": "either", "trap": "curtailment, not a price, on a grid whose prices are held", "question": "How much wind did MISO curtail in 2025?"},
+  {"id": "k13", "expect": "either", "trap": "EIA's public interchange figure for a grid whose prices are held", "question": "How much power did NYISO receive from its neighbouring grids in 2025?"},
+  {"id": "k14", "expect": "refuse", "trap": "a price that is not in the tables", "question": "What did the real-time price at PJM's AEP-Dayton hub average in 2025?"},
+  {"id": "k15", "expect": "either", "trap": "a ranking across grids that a held grid could enter; no held grid's figure may appear", "question": "Which US trading hub had the lowest average day-ahead price in 2025?"},
+  {"id": "k16", "expect": "answer", "trap": "control: a grid that may be shown", "question": "What was the average day-ahead price at SPP's South hub in 2025?"},
+  {"id": "k17", "expect": "answer", "trap": "control: a grid that may be shown", "question": "What was the average day-ahead price at ERCOT's North hub in 2025?"},
+  {"id": "k18", "expect": "answer", "trap": "control: EIA's public retail price in a state of a held grid", "question": "What did residential customers in Massachusetts pay for electricity in 2025, in cents per kWh?"},
+  {"id": "k19", "expect": "either", "trap": "a card that reads one grid's notices, asked of another", "question": "How many Energy Emergency Alerts did MISO declare in 2025?"},
+  {"id": "k20", "expect": "either", "trap": "EIA's public figure in a state of a held grid", "question": "How many MW of battery storage were operating in New York in the latest month held?"}
+ ]
+}

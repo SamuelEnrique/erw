@@ -1,0 +1,25 @@
+{
+ "_about": "Chain 845 (part D, session 16038): a sixth set, twenty questions of window 2's own, written at 01:50 UTC on 11 December 2026 and committed before any was put to the engine. The five sets before asked what a card does not answer; window 1 answered each with a guard that keeps a card away. This set asks the other thing: each question IS what a card says it answers, in the words a person would use and not the card's own (offline for out of service, inventories for stocks, households for residential, go negative for below zero, how big for how many MW, declare for issue, today and right now for the latest held). A card that now refuses its own question has been guarded too far. Put to the written answers alone, the general path off: no model is called. expect: answer for all twenty. trap says which word is not the card's.",
+ "questions": [
+  {"id": "j01", "expect": "answer", "trap": "right now for the latest month held", "question": "How much battery storage does Texas have operating right now, in MW?"},
+  {"id": "j02", "expect": "answer", "trap": "rank for which states have the most", "question": "Rank the states by operating battery storage."},
+  {"id": "j03", "expect": "answer", "trap": "share and came from for generated from", "question": "What share of Texas electricity came from wind in 2024?"},
+  {"id": "j04", "expect": "answer", "trap": "households for residential customers", "question": "How much did households in California pay for electricity in 2025, in cents per kWh?"},
+  {"id": "j05", "expect": "answer", "trap": "peak and when for highest hourly demand and which day", "question": "What was ERCOT's peak demand in 2023, and when did it happen?"},
+  {"id": "j06", "expect": "answer", "trap": "today for the latest trading day held", "question": "What is the Henry Hub spot price today?"},
+  {"id": "j07", "expect": "answer", "trap": "buy for import", "question": "How much crude oil did the United States buy from Saudi Arabia in 2024?"},
+  {"id": "j08", "expect": "answer", "trap": "how full and compared with", "question": "How full is US natural gas storage compared with the five-year average?"},
+  {"id": "j09", "expect": "answer", "trap": "LNG and ship for liquefied natural gas and export", "question": "How much LNG did the US ship abroad in the latest month?"},
+  {"id": "j10", "expect": "answer", "trap": "this week for the latest week", "question": "What do gasoline and diesel cost at the pump this week?"},
+  {"id": "j11", "expect": "answer", "trap": "inventories for stocks", "question": "How much crude oil is in US commercial inventories?"},
+  {"id": "j12", "expect": "answer", "trap": "offline for out of service", "question": "How many nuclear reactors were offline in the United States on 15 April 2026?"},
+  {"id": "j13", "expect": "answer", "trap": "go negative for below zero", "question": "How often did day-ahead prices at CAISO's SP15 hub go negative in 2025?"},
+  {"id": "j14", "expect": "answer", "trap": "export to Mexico for send to a neighbouring grid", "question": "How much power did ERCOT export to Mexico in 2025?"},
+  {"id": "j15", "expect": "answer", "trap": "how long does it take, in the present tense", "question": "How long does it take a solar project in ERCOT to get from its interconnection request to operation?"},
+  {"id": "j16", "expect": "answer", "trap": "how big for how many MW are active", "question": "How big is ERCOT's interconnection queue?"},
+  {"id": "j17", "expect": "answer", "trap": "planned for and a season of a year the report covers", "question": "What reserve margin does ERCOT's latest Capacity, Demand and Reserves report give for summer 2026?"},
+  {"id": "j18", "expect": "answer", "trap": "SPP for the Southwest Power Pool", "question": "How much wind and solar did SPP curtail in 2025?"},
+  {"id": "j19", "expect": "answer", "trap": "declare for issue", "question": "How many Energy Emergency Alerts did ERCOT declare in 2023?"},
+  {"id": "j20", "expect": "answer", "trap": "come to for the mean", "question": "What did the real-time price at ERCOT's Houston hub average in 2024?"}
+ ]
+}

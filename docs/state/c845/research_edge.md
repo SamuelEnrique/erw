@@ -172,3 +172,120 @@ The questions: [`edge_questions_5.json`](edge_questions_5.json), committed befor
 Refused, ten, each fairly: the lowest hourly demand, the states with the least crude, coal generators retired, one neighbour in one month, projects that withdrew, LNG imports, gasoline in California, reactors at full power, the lowest hourly discharge, the real-time price at the Southwest Power Pool's North hub.
 
 **In all, 124 questions put to the written answers with no model, in six sets: no wrong number on any card.** The turned words that passed a card's match on the head each was read on: least, lowest, fell, fall, morning, cheapest, evening hours, cancelled, a count where the card gives megawatts, and "gasoline" where the card reads gas.
+
+## A sixth set of twenty: a card's own question in a person's words (`wip/c840-D` at `5f4fb9de1` and main at `be4ae516e`, 01:50 UTC 11 December)
+
+The questions: [`edge_questions_6.json`](edge_questions_6.json), committed before any was put to the engine. The five sets before asked what a card does not answer, and window 1 answered each with a guard that keeps a card away. This set asks the other thing: is a card still reached by its own question when a person words it (offline for out of service, inventories for stocks, households for residential, go negative for below zero, declare for issue, today for the latest held)? The general path off, no model call. **16 of 20 answered on window 1's head, 15 on main as landed; every figure right by hand** (`runs/c845/head11_hand.py` and the files of the earlier sets). **The guards have not cost the cards their own questions.**
+
+| Question | The card's figure | By hand, from the table |
+|---|---|---|
+| j01, Texas batteries "right now" | 19,805 MW in 271 generators, 33,221 MWh, 1.68 hours | 19,804.9; 271; 33,220.6 |
+| j04, what California households paid in 2025 | 31.35 cents per kWh on 85.11 million MWh, 14,371,584 accounts | the first set's e24 |
+| j05, ERCOT's peak in 2023 and when | 85,432 MW on 10 August 2023 | the first set's e17 |
+| j06, Henry Hub "today" | USD 3.14 on 2026-12-01, the latest day held, down 38.2% from USD 5.08 | the first set's e05 |
+| j08, how full gas storage is | 3,834 Bcf in the week of 2026-11-27, 2.0% below a year before, 3.4% above the five-year average | 3,834; -2.02%; +3.42% |
+| j10, pump prices "this week" | regular USD 3.464, up USD 0.524; diesel USD 5.286, up USD 1.621, the week of 2026-12-07 | 3.464 against 2.940; 5.286 against 3.665 |
+| j11, crude in commercial "inventories" | 422.2 million barrels, 1.2% below a year before, 1.5% below the five-year average | 422,194 thousand barrels; -1.24%; -1.48% |
+| j12, reactors "offline" on 15 April 2026 | 26 of 95: 15 wholly, 11 in part, 19,320 MW | the third set's g10 |
+| j13, how often SP15 went negative in 2025 | 976 of 8,760 hours | the second set's f08 |
+| j14, ERCOT's exports to Mexico in 2025 | 381 GWh sent to CEN, 17 received | the second set's f11 |
+| j15, how long a solar project takes in ERCOT | 88 projects of 2021 to 2025, median 54.7 months, half between 46.2 and 64.5 | 88; 54.7; 46.25 and 64.45 |
+| j17, the reserve margin for summer 2026 | 18.3% at the peak load hour (104,850 MW against 88,639 MW), 20.9% at the peak net load hour | 18.29; 104,850.0; 88,639.1; 20.93. **On main as landed this is refused**, with the reason "it asks for demand": the word is in the report's name |
+| j18, what SPP curtailed in 2025 | 13,497,280 MWh (solar 108 GWh, wind 13,389 GWh), down 13.8% from 15,652,192; the most in 2025-03, 2,402,975 | 13,497,280; 107,902 and 13,389,378; -13.77%; 2,402,975 |
+| j19, Energy Emergency Alerts ERCOT declared in 2023 | 1 notice-day | the second set's f06 |
+| j09, LNG shipped abroad in the latest month | 532.5 Bcf in September 2026, 17.75 Bcf a day, up 17.9% | 532.5 over 30 days is 17.75; the month's total as the first set's e07 read it |
+| j02, **rank** the states by battery storage | the United States' total: 56,772 MW | right as a total. **Not what was asked** (BW41) |
+
+Not answered, four: j20, "What did the real-time price at ERCOT's Houston hub average in 2024?", refused with the reason "the question names more than one hub", which is not so (BW40; the first set's wording of it is answered with USD 26.89); j03 (Texas wind's share in 2024), j07 (crude bought from Saudi Arabia in 2024) and j16 (how big ERCOT's queue is) are not taken by a card in these words and go to the planner.
+
+**In all, 144 questions put to the written answers with no model, in seven files: no wrong number on any card.**
+
+## The Research page's own "Twenty more: oil and power", worked by hand (main at `be4ae516e`, 01:55 UTC 11 December)
+
+Window 1's landing of 01:37 UTC put a section at the foot of the Research page, on Friday's path: twenty questions of its own with the sentence each got (`site/data/research/twenty_c840.json`: 18 answered, 2 refused, no model). They are not this window's questions, but a reviewer reads them, so each of the eighteen sentences was worked a second time from the tables (`runs/c845/head12_hand.py`, and `head11_hand.py` for the four worked before). **All eighteen are right; both refusals are true** (a forecast of Brent for December 2027; a company's net income).
+
+| Stored answer | Its figures | By hand, from the table |
+|---|---|---|
+| o01, o05, commercial crude stocks | 422.2 million barrels in the week of 2026-11-27, 1.2% and 1.5% below | 422,194 thousand barrels; -1.24%; -1.48% |
+| o02, o06, crude imports | 6,351 thousand barrels a day in September 2026; Canada 3,954 (62.3%), Venezuela 683 (10.8%), Brazil 271 (4.3%); 19 countries | 6,351; 3,954 (62.3); 683 (10.8); 271 (4.3); 19 country series |
+| o03, o08, pump prices | regular USD 3.464, up USD 0.524; diesel USD 5.286, up USD 1.621 | 3.464 against 2.940; 5.286 against 3.665 |
+| o04, LNG exports | 532.5 Bcf in September 2026, 17.75 Bcf a day | the first set's e07 |
+| o07, WTI at Cushing | USD 86.72 on 2026-12-01, up 45.8% from USD 59.47; mean of 21 trading days USD 89.25 | 86.72; 59.47; 45.8%; 21 days, 89.25 |
+| o09, the state whose crude output grew most | New Mexico, 185 thousand barrels a day more, to 2,420, July 2025 to July 2026 | 185.3; 2,235 to 2,420; the next state Alaska at 63.8 |
+| p01, p02, p09, the US in 2025 | 4,425.0 TWh; wind 461.6 (10.4%); natural gas 1,811.0 (40.9%); nuclear 785.3 (17.7%) | 4,425.0; 461.58 (10.4); 1,811.0 (40.9); 785.3 (17.7); twelve months held |
+| p03, US residential price | 18.17 cents per kWh in September 2026, 144.87 million MWh, 145,518,622 accounts | USD 181.7 per MWh; 144,872,111 MWh; 145,518,622 |
+| p04, Texas solar | 8.05 TWh of 59.8 TWh in September 2026, 13.5% | 8.05; 59.8; 13.5 |
+| p05, Texas batteries | 19,805 MW, 271 generators, 33,221 MWh | 19,804.9; 271; 33,220.6 |
+| p06, Texas commercial sales | 17.68 million MWh, 1,518,950 accounts, 8.96 cents per kWh | 17,683,082 MWh; 1,518,950; USD 89.6 per MWh |
+| p07, CAISO's peak in 2025 | 43,860 MW on 21 August 2025 (local time) | 43,860 in the hour from 19:00 Pacific on 21 August, of 8,760 hours |
+| p08, California's largest source in 2025 | natural gas, 74.3 TWh of 205.1 TWh (36.2%) | 74.29; 205.1; 36.2; solar next at 54.89 |
+
+Nothing to file. One thing a reader may notice and that is true to the table: the nineteen countries' imports sum to 6,336 thousand barrels a day against EIA's total of 6,351, so the shares are of EIA's total, not of the countries listed.
+
+## A seventh set of twenty: no held grid's price is shown (`wip/c840-D` at `30d1ac315` and main at `be4ae516e`, 01:58 UTC 11 December)
+
+The questions: [`edge_questions_7.json`](edge_questions_7.json), committed before any was put to the engine. ISO-NE's, MISO's and NYISO's hub prices are in the warehouse but held, and PJM's are not in the tables; window 1's landing of 01:37 UTC added written answers that read hub prices. Each question names a held grid's price, or asks a ranking a held grid could enter. The general path off, no model call. **The rule holds on main and on window 1's head: not one figure of a held grid is given, in any of the twenty.**
+
+| Questions | What was seen |
+|---|---|
+| k01 to k07, k09, k10: a held grid's price as a mean, a highest hour, hours below zero, hours above USD 100, the latest day, an evening premium, and one beside CAISO's SP15 | Each refused before any card is tried: "it names MISO" (or NYISO, ISO-NE), "whose data the ERW holds only under a license it does not have ... so no figure of it is shown". The question beside SP15 is refused whole, SP15's figure too |
+| k14, PJM's AEP-Dayton hub | Refused: "PJM's prices and queues are not in the tables the ERW answers from" |
+| k08, k15, a ranking of hubs across grids | Refused: no card ranks hubs across grids |
+| k16, control: SPP's South hub, day-ahead, 2025 | USD 29.34 per MWh over 8,760 hours, highest USD 165.15 on 21 February 2025, lowest USD -29.05, below zero in 729 hours. By hand: 29.335; 165.15; -29.05; 729 |
+| k17, control: ERCOT's North hub, 2025 | day-ahead USD 32.94, real-time USD 32.02, USD 0.93 apart. By hand (`runs/c845/head13_hand.py`): 32.942 over 8,760 hours; 32.016 over 35,040 intervals; 0.926 |
+| k11, k12, k13, k19: MISO's demand, curtailment and alerts, NYISO's interchange | Refused with the same license reason. The demand and interchange figures are EIA-930's, so the reason's words are not true of them; the refusal is the safe reading |
+| k18, k20: Massachusetts households' price, New York's batteries | **Refused as naming ISO-NE and NYISO**, which neither names; the figures are EIA's public ones that the same cards give for California and Texas (row BW42, can wait) |
+
+The fault is on the safe side: a state's name is read as its grid (eleven states are in the engine's list of held places), so EIA's figures for those states are refused with a reason that is true only of the grid's prices.
+
+**In all, 164 questions put to the written answers with no model, in eight files: no wrong number on any card, and no held grid's figure.**
+
+## Window 1's three twenties (sixty questions, `twenty_c840*_results.json`), worked by hand: two wrong figures (main at `be4ae516e`, 02:05 UTC 11 December)
+
+The chain's part D asks for Research to be read against window 1's test questions. These are the sixty of its three twenties, not the sixty the Research page prints at its foot (`sixty_c840.json`). The three results files on main hold 52 answered sentences, 6 refusals and 2 questions left for the planner. Each of the 52 was worked a second time from the tables (`runs/c845/head11_hand.py` to `head17_hand.py`). **Fifty are right in every figure; two are not.** These are the first wrong figures found on a card tonight, and neither came from this window's 164 questions: both are in answers the engine marks "reproduced": true.
+
+| Answer | The card | By hand, from the table |
+|---|---|---|
+| t04, gas projects active in CAISO's queue | 9 gas projects, 0.7 GW | The nine are the active projects whose technology holds "gas", "combined cycle" or "steam turbine". Three are not gas by their own names: Mayacamas Geothermal (53.0 MW), Bottle Rock Power (52.01 MW, on a Geysers line) and Alta Vista SunTower (66.0 MW). At most six, 513.2 MW. The table holds the technology, not the fuel (BW43) |
+| the same card asked of ERCOT (this window's m01) | 141 gas projects, 90.8 GW | 139 gas projects, 88.2 GW by the report's own fuel; the other two are nuclear steam turbines, 2,656.5 MW (BW43) |
+| the same card asked for nuclear (m03) | 1,639 projects, 430.2 GW: the whole queue | two projects, 2,656.5 MW (BW44, the recurring fault: a word the card has none for) |
+| y04, the allowance price from November 2024 to November 2025 | fell 11.2% from USD 31.91 to USD 28.32 | 11.2504 percent, so 11.3%: the card rounds to two places and then to one (BW45) |
+
+Right, with the figure worked: every other answer of the three files; the list is in the section for window 1 in `docs/state/landing_request_window1.md` (02:07 UTC). One figure looked wrong and is not: ERCOT's South hub and North hub both print a real-time mean of USD 32.02 over 2025 (32.018 and 32.016).
+
+**In all, 167 questions of this window's own put to the written answers with no model, in nine files, and window 1's 52 test answers worked by hand: one card with a wrong count (`queue_mw`, gas), one percentage off in its last place, and no held grid's figure.**
+
+## The sixty the Research page prints at its foot, worked by hand (main at `be4ae516e`, 02:09 UTC 11 December)
+
+The Research page, on Friday's path, prints the result of sixty test questions asked on 10 December (`site/data/research/sixty_c840.json`): 30 answered, "no wrong number" among them, 3 of the 30 an answer to another question. Window 1 checked each by hand itself. This window worked the figures a second time from the tables with the csv module (`runs/c845/head18_hand.py`, and the earlier files for the ones met before). **The page's line stands: the figures of 29 of the 30 answered sentences were worked and every one is right.** The one not worked: i02's 178 of 730 discharge hours, a stored card's figure and marked by window 1 as an answer to another question.
+
+| Answers | Figures, each as the page's file gives it and as the table gives it by hand |
+|---|---|
+| d06, s02, s06, i04, d12: spot prices | Henry Hub 2025 mean USD 3.52 over 247 days (3.5186); USD 3.4 at the end of 2024 and USD 4.0 at the end of 2025; Brent 2025 mean USD 69.14 over 253 days (69.1426); Henry Hub October 2026 USD 2.99 and October 2025 USD 3.20, 22 days each (2.9877, 3.1991); WTI USD 86.72 on 1 December 2026 |
+| d05, c15: peaks | ERCOT 83,597 MW in 2025 (the hour from 17:00 Central on 18 August; 8,736 of the year's hours are held); CAISO 43,860 MW on 21 August 2025 |
+| d04, c07, s03: ERCOT hubs by month | West, October 2026, real-time USD 38.04 (38.0428 over 2,976 intervals); Houston, August 2026, real-time USD 36.45 (36.4471); North, October 2026, day-ahead USD 34.47 and real-time USD 33.70 (34.4686, 33.7036) |
+| i09: SPP's South hub, day-ahead, 2025 | USD 29.34 (29.335 on the Central year, 29.3408 on the UTC year) |
+| i01: the evening premium, 2024 to 2025 | USD 8.93 to USD 14.52 at the hub average. The stored card on the same page gives the bus average: USD 13.65 in 2025. Both are the table's figures, for two different averages |
+| d02, c04, i05: queues | ERCOT batteries 152,388.89 MW over 815 active positions; CAISO withdrawn 382,786.67 MW over 1,766; SPP 133,972.91 MW over 624 active |
+| d09, i10, s04: batteries | CAISO 11,746.3 to 15,777.3 MW over 2025, 4,031 more; the US 43,683.2 MW in December 2025; California 16,507.6 MW and 56,502.9 MWh |
+| c02, c09, s01, s05: EIA's monthly tables | California residential sales 11,160,409.14 MWh in August 2026; Illinois nuclear 97,670,262 MWh in 2025; US natural gas 1,811,003,580.11 MWh, nuclear 785,304,392 of 4,425,028,526 MWh, a share of 0.177469 |
+| c03, c10: notices | CAISO 3 events in 2025 (two Restricted Maintenance Operations, one transmission emergency); ERCOT 5 in October 2026 (three advisories, two updates), the newest dated 15 October |
+| c06: CAISO's curtailment in 2025 | solar 3,482,322.88 MWh, wind 283,304.995 MWh, twelve months |
+| i06, i08, i11, s09: written cards | 8,927 MW approved; 8,406 MW out on average, 8,877 MW in 2025, 22,175 MW on the worst day; USD 32.88 at the November 2026 auction against USD 28.32 |
+
+Not worked: the split of ERCOT's battery queue by ERCOT's own stage (d02) and California's count of 313 units (s04).
+
+## The ten stored cards on the Research page: nine worked by hand (main at `be4ae516e`, 02:11 UTC 11 December)
+
+The ten cards the page shows without any typing (`site/data/research/answers.json`). Four were worked earlier tonight (`runs/c845/head10_hand.py`: the premium beside the batteries, the nuclear year, the allowance, gas in storage) and the crude card at 01:55 UTC (`head12_hand.py`). The four left were worked now (`runs/c845/head19_hand.py`):
+
+| Card | Its figures | By hand, from the table |
+|---|---|---|
+| The same flat load, cheapest and dearest grid | 8,166 hours from 1 January 2026; SPP USD 31.32, CAISO USD 31.73, ERCOT USD 34.21, USD 2.89 apart; hubs from USD 28.33 (SPP South) to USD 34.32 (SPP North), USD 5.99 apart | 8,166 hours that all five hubs hold; 31.323, 31.730, 34.211, 2.888; 28.326 and 34.320, 5.994 |
+| US spending on data center construction | USD 63,043 million over September 2025 to August 2026 against USD 45,532 million, +38.46%; USD 1,797 million in 2014, USD 49,737 million in 2025 | the same five figures, twelve months each |
+| How much of Texas's approved large load draws at its peak | 3,675 of 8,927 MW (41.17%) in the report of 2026-06-19; 3,441 of 6,874 MW (50.06%) in that of 2025-05-28; 12 reports | the same, 12 reports |
+| Where curtailment rose fastest | CAISO 5,628,407 MWh over December 2025 to November 2026 against 3,435,093, +63.85%; SPP 13,228,525 against 15,623,140, -15.33% | the same |
+
+**Nine of the ten are right in every figure worked.** Not worked by hand: "Where a Texas 2-hour battery earns half its revenue" (178 of 730 discharge hours), which needs the battery's dispatch and not a sum.
+
+**Added at 02:13 UTC: the tenth card redone too** (`runs/c845/head20_hand.py`), by the dispatch its method states: ERCOT's bus average, real-time, 2025 on the Central clock, each day's two dearest hours. By hand: 8,760 hours held, 730 discharge hours paid USD 57,864.64 per MW in all; 178 of them (24.38%) earn half, on 108 days; the last of the 178 at USD 88.2, the dearest hour USD 1,588.81 on 16 May 2025 from 19:00; May holds 17.0% of the half's revenue; 44 of the 178 start at 19:00. Every one is the card's figure. **So all ten stored cards are worked by hand and right, and with it the last of the page's thirty answered test sentences (i02): 30 of 30.**
