@@ -34,7 +34,7 @@ export default async function DigestIndex() {
           <p data-digest-none={kind ?? "none"}>
             {kind === "weekend" && !NEWSLETTERS_PAUSED
               ? <>No Digest on {dayWords(today)}: it is written Monday to Friday, and the weekend&apos;s stories open Sunday&apos;s <Link href="/roundup">ERW&apos;s Roundup</Link>.</>
-              : NEWSLETTERS_PAUSED ? <span data-newsletters-paused="digest">Paused: no Digest is written for now.</span>
+              : NEWSLETTERS_PAUSED ? <span data-newsletters-paused="digest">Paused: no Digest is written for now. Today&apos;s prices are on <Link href="/board">the price board</Link>.</span>
               : <>No Digest yet for {dayWords(today)}: the weekday brief is written by the daily run, which starts at 14:00 UTC.</>}
             {newest ? <> The newest is <Link href={`/digest/${newest}`}>the Digest of {dayWords(newest)}</Link>.</> : null}
           </p>
@@ -43,7 +43,8 @@ export default async function DigestIndex() {
       <aside className="text-sm lg:border-l lg:border-rule lg:pl-4">
         <h2 className="mb-2 text-lg">Archive</h2>
         <ul>
-          {archiveDays(today).map(({ date, kind: k }) => (
+          {/* chain 840 (window 2's row BW19): while paused, the archive starts at the newest Digest written, not at a run of days with none */}
+          {archiveDays(today).filter(({ date }) => !NEWSLETTERS_PAUSED || !newest || date <= newest).map(({ date, kind: k }) => (
             <li key={date} data-archive-day={k}>
               {k === "digest" ? <Link href={`/digest/${date}`}>{date}</Link> : <Link href={`/digest/${date}`} className="text-muted">{date}: {KIND_WORDS[k]}</Link>}
             </li>

@@ -22,7 +22,7 @@ export default function RoundupIndex() {
   const newest = weeks[0];
   return (
     <Brand>
-    {NEWSLETTERS_PAUSED ? <p className="mb-4 text-sm" data-newsletters-paused="roundup">Paused: no Roundup is written for now. The newest, {newest}, is below.</p> : null}
+    {NEWSLETTERS_PAUSED ? <p className="mb-4 text-sm" data-newsletters-paused="roundup">Paused: no Roundup is written for now. The newest, {newest}, is below; today&apos;s prices are on <Link href="/board">the price board</Link>.</p> : null}
     <div className="grid gap-8 lg:grid-cols-[1fr_14rem]">
       {/* session 10235 (docs/reviews/digest-model-audit-2026-11-26.md, finding 1): drawn as /roundup/<week> draws it,
           with renderRoundup (the hold of a held grid's cells, rows 94 and 108; the source trail; the fold). With render,
