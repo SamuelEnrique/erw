@@ -1,6 +1,6 @@
 # For Samuel, tonight: window 2's day of 10 December (chain 845), kept current
 
-Lab-desktop window 2, sessions 16000 onward. Last written 03:43 UTC, 11 December 2026. Parts A to C are done; part D as far as the spending cap allowed, and since then with no model call.
+Lab-desktop window 2, sessions 16000 onward. Last written 03:56 UTC, 11 December 2026. Parts A to C are done; part D as far as the spending cap allowed, and since then with no model call.
 
 ## Friday's path (part A): walked in a browser, and it runs
 
@@ -72,7 +72,8 @@ Lab-desktop window 2, sessions 16000 onward. Last written 03:43 UTC, 11 December
   - **A rebuild of a stored card on newer data could land on a wrong last digit** until window 1's branch is landed. As printed today, every stored figure is right.
   - **Window 1 mends each row within minutes,** seen mended here with the figures right.
     - Landed at 01:37 and 02:18 UTC: BW20, BW23, BW25, BW27 to BW39. The turned questions (morning for evening, fell for rose) are refused on main now.
-    - On its branch, not landed: BW40 to BW46 and BW48 to BW59. BW57 to BW59 were read on its head `7d76b3f10` at 03:42 UTC: the seven LNG months and Iowa's battery hours right; a question with a condition the card does not apply is refused (18 of 20, eleven naming the condition; the other two answered right); a premium question with no year is refused with its reason; none of the sweep's 370 questions raises; the page's twenty come out as printed.
+    - Landed at 03:49 UTC (main `3d810be3f`, its head `d37c629e8`): BW40 to BW46, BW48 and BW49. Main read at 03:55: it still raises IndexError on "What is the Texas evening premium?", still gives Texas's wind for "excluding Texas", and still prints 0.34 Bcf a day for April 2016.
+    - On its branch, not landed: BW50 to BW59. BW57 to BW59 were read on its head `7d76b3f10` at 03:42 UTC: the seven LNG months and Iowa's battery hours right; a question with a condition the card does not apply is refused (18 of 20, eleven naming the condition; the other two answered right); a premium question with no year is refused with its reason; none of the sweep's 370 questions raises; the page's twenty come out as printed.
     - Open: BW47 (a day of CAISO prices, waits for the data lock), BW60 and BW61 (BW61: a year before a source begins is answered "no notice").
   - **Typing in the box on Friday is still not advised:** a question no card takes goes to the model, and main still drops a condition.
   - **Its guards have not cost the cards their own questions:** asked in a person's words ("offline", "households", "today"), 16 of 20 are answered, every figure right. Small rows that can wait: BW40 to BW42.
