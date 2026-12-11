@@ -35,7 +35,8 @@ sys.path.insert(0, HERE)
 import research_common as common  # noqa: E402
 
 MODULES = [m for m in ("q_premium_batteries", "q_battery_half_revenue", "q_curtailment_rise", "q_large_loads_texas", "q_flat_load_spread",
-                                   "q_gas_storage", "q_crude_states", "q_nuclear_outages", "q_carb_allowance", "q_datacenter_construction")
+                                   "q_gas_storage", "q_crude_states", "q_nuclear_outages", "q_carb_allowance", "q_datacenter_construction",
+                                   "q_crude_stocks", "q_retail_fuel", "q_crude_imports", "q_generation_mix", "q_retail_power", "q_spot_price", "q_lng_exports", "q_peak_demand", "q_battery_capacity", "q_capacity_by_technology", "q_hub_price_year", "q_wind_solar_month", "q_interchange_year", "q_interconnection_time", "q_ercot_battery_month", "q_reserve_margin", "q_wind_solar_share", "q_ercot_hub_price", "q_spp_hub_year", "q_queue_mw", "q_curtailment_year", "q_nuclear_outage_day", "q_premium_years", "q_grid_notices", "q_battery_states", "q_crude_states_year", "q_nuclear_reactors_day")   # chain 840, part D2: the twenty's weakest subject, oil
            if os.path.exists(os.path.join(HERE, m + ".py"))]
 import engine_places as ep  # noqa: E402
 # grids whose prices or queues the ERW holds only under a license it does not have (license_status: NYISO, ISO-NE, MISO),
@@ -58,20 +59,38 @@ def pick(question):
     (the laptop's rows FV7 and FV8): a held grid's place, PJM's and the subjects not held are read first, before any
     module, and a module is refused when the question names a place or a measure it does not cover."""
     w = words(question)
-    held = sorted({g for k, g in HELD.items() if f" {k} " in w})
+    wh = w.replace(" new york harbor ", " harbor ")      # chain 840 (D2): New York Harbor is EIA's product spot market, not NYISO
+    held = sorted({g for k, g in HELD.items() if f" {k} " in wh})
     if held:
         return None, ("held", held)
     nothing = sorted({v for k, v in NOT_HELD.items() if f" {k} " in w or (k.endswith("*") and f" {k[:-1]}" in w)})
+    # chain 840 (part D2, the twenty's o10): a year after this one is a forecast, refused before any model is asked
+    this_year = dt.datetime.now(dt.timezone.utc).year
+    if any(int(y) > this_year for y in re.findall(r"\b((?:19|20)\d\d)\b", question)):
+        nothing = sorted(set(nothing) | {"the ERW answers from what was published, not forecasts"})
+    # chain 840 (D2, the third twenty's q05): a question about what will be, or about next season or year, is a forecast too
+    if re.search(r"\b(will|going to|expected to)\b.*\b(be|cost|reach|rise|fall|average|look)\b|\bnext (week|month|summer|winter|spring|fall|autumn|year|quarter)\b",
+                 question, re.I):
+        nothing = sorted(set(nothing) | {"the ERW answers from what was published, not forecasts"})
+    # chain 840 (D2, window 2's row BW22): a question that asks what to do is refused before any model is asked; the ERW
+    # gives the figures with no lean, and the refusal names the questions it answers
+    if re.search(r"\b(should (i|we|you|they|a developer|an investor)|is it (better|worth|wise|smart)|would you (recommend|advise|suggest)|"
+                 r"do you (recommend|advise|suggest)|(which|what) (is|would be) (the )?(better|best|smarter|safer) (choice|option|bet|place|grid|market|investment)|"
+                 r"worth (investing|building|buying)|ought (i|we) to)\b", question, re.I):
+        nothing = sorted(set(nothing) | {"the ERW gives figures, not advice, and does not say which option is better; it can give the figures of each"})
     if nothing:
         return None, ("none", nothing)
     best, best_n = None, 0
     for name in MODULES:
         m = load(name)
-        if all(any(k in w for k in grp) for grp in m.MATCH) and len(m.MATCH) > best_n:
+        # chain 840 (part D2): a module's AVOID words keep it from a question it would misread ("nuclear generation outages")
+        if all(any(k in w for k in grp) for grp in m.MATCH) and len(m.MATCH) > best_n and not any(k in w for k in getattr(m, "AVOID", ())):
             best, best_n = m, len(m.MATCH)
     if best is None:
         return None, ("none", [])
-    named = sorted({p for p in ep.PLACES_NAMED if f" {p} " in w} - set(best.PLACES))
+    named = sorted({p for p in ep.PLACES_NAMED if f" {p} " in w
+                    and not any(p != c and f" {p} " in f" {c} " and f" {c} " in w for c in best.PLACES)}      # chain 840: "mexico" inside "new mexico"
+                   - set(best.PLACES))
     if named:
         return None, ("place", [best.ASKS, ", ".join(named)])
     asked = sorted({m for m in ep.MEASURES if f" {m}" in w} - set(best.COVERS))
@@ -81,17 +100,33 @@ def pick(question):
     # week", "the last year"); a question that names a year, a month or a day asks for another, and goes to the general
     # path. A module may also name words its figure needs (NEEDS): "what did a battery earn" is not "which hours earn half"
     years = getattr(best, "YEARS", set())      # the years a module's own span is (the nuclear year: this year)
-    period = [m.group(0) for m in PERIOD.finditer(question) if m.group(0) not in years]
+    period = [m.group(0) for m in PERIOD.finditer(question) if m.group(0) not in years
+              and not (getattr(best, "ANY_YEAR", False) and re.fullmatch(r"(19|20)\d{2}", m.group(0)))      # chain 840 (D2): a module that reads the year
+              and not (getattr(best, "ANY_MONTH", False) and (re.fullmatch(r"[a-z]+", m.group(0).lower())
+                                                               or re.fullmatch(r"may (19|20)\d\d", m.group(0).lower())      # chain 840 (BW33): May with its year
+                                                               or m.group(0) in MONTH_YEARS(question)))      # or a named month and its year (a year alone is not)
+              and not (getattr(best, "ANY_DAY", False) and re.fullmatch(r"\d{1,2}(st|nd|rd|th)? (of )?[a-z]{3}", m.group(0).lower()))]      # or a named day
     if period:
         return None, ("period", [best.ASKS, period[0]])
+    # chain 840 (D2): "since 2020" or "over the last five years" asks for a span to now; an answer that reads one year,
+    # one month or one day would answer it with the first year alone ("Flex Alerts since 2020" was given 2020's)
+    span = re.search(r"\bsince (?:the (?:start|beginning|end) of )?(?:(?:19|20)\d\d|january|february|march|april|may|june|july|august|september|october|"
+                     r"november|december)\b|\b(?:in|over|during) the (?:last|past) (?:\d+|two|three|four|five|six|seven|eight|nine|ten) years?\b", w)
+    if span and not getattr(best, "SPANS", False):
+        return None, ("period", [best.ASKS, span.group(0).strip()])
     needs = getattr(best, "NEEDS", ())
     if needs and not any(k in w for k in needs):
         return None, ("measure", [best.ASKS, "a figure other than the one it gives"])
     return best, ("matched", [g[0] for g in best.MATCH])
 
 
-PERIOD = re.compile(r"\b(19|20)\d{2}\b|\b(january|february|march|april|june|july|august|september|october|november|december)\b|"
+PERIOD = re.compile(r"\b(19|20)\d{2}\b|\b(january|february|march|april|june|july|august|september|october|november|december)\b|\bmay (?:19|20)\d\d\b|"
                     r"\b\d{1,2}(st|nd|rd|th)? (of )?(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)", re.I)
+
+
+def MONTH_YEARS(question):      # noqa: N802  chain 840 (D2): the years that follow a month's name ("September 2026")
+    return set(re.findall(r"\b(?:january|february|march|april|may|june|july|august|september|october|november|december)\s+((?:19|20)\d{2})\b",
+                          question or "", re.I))
 
 
 def refusal(question, why, in_dir=None):
@@ -227,7 +262,15 @@ def answer(question, in_dir=None, out_dir=None, checks=True, log=print):
             return refusal(question, ("none", [why_]), in_dir)
         if why_:
             notes.append(why_)
-    rows, meta = mod.compute(in_dir)
+    # chain 840 (part D2): a written answer that reads its place, period and measure from the question (TAKES_QUESTION) is
+    # handed the question, and says what it answered in meta["asks"]; every other answer is as before
+    # chain 840 (part D2): a module that finds a row it needs not held (NoData: a week a year before, a country) refuses,
+    # naming what is not held, instead of failing; no figure is filled
+    try:
+        rows, meta = mod.compute(in_dir, question=question) if getattr(mod, "TAKES_QUESTION", False) else mod.compute(in_dir)
+    except common.NoData as exc:
+        log(f"research: {mod.NAME} not answered ({exc})")
+        return refusal(question, ("none", [str(exc)]), in_dir)
     for x in meta["tables"]:      # chain 825 (the laptop's row FV11): the publishers read, the rows' own newest read day
         reads = getattr(mod, "READS", {}).get(x["table"])
         if reads:
@@ -239,8 +282,12 @@ def answer(question, in_dir=None, out_dir=None, checks=True, log=print):
         rr = sorted(str(r.get("read"))[:10] for r in rows if r.get("table") == x["table"] and r.get("read"))
         if rr:
             x["read"] = rr[-1]
-    n = mod.numbers(rows)
-    words_ = mod.card(rows, meta, n)
+    try:
+        n = mod.numbers(rows)
+        words_ = mod.card(rows, meta, n)
+    except common.NoData as exc:
+        log(f"research: {mod.NAME} not answered ({exc})")
+        return refusal(question, ("none", [str(exc)]), in_dir)
     computed = common.now_iso()
     lines = meta["tables"]
     header = [f"Energy Research Warehouse (ERW): Research, {mod.TITLE}", f"The question as typed: {question}",
@@ -255,7 +302,7 @@ def answer(question, in_dir=None, out_dir=None, checks=True, log=print):
             "footnote": ("Rows behind it: " + "; ".join(f"{x['table']} ({x['publisher']}; license {x['license']}; read {x['read']})" for x in lines)
                          + f". {len(rows)} rows in the CSV. " + "".join(f"Rows read: {x}. " for x in notes) + method_words(mod)).strip(),
             "csv_header": header, "csv_sha256": hashlib.sha256(text.encode("utf-8")).hexdigest(), **words_,
-            "answers": mod.ASKS,      # chain 825 (row FV7): "This card answers", under "You asked"
+            "answers": meta.get("asks", mod.ASKS),      # chain 825 (row FV7): "This card answers", under "You asked"
             # the rows behind the number, each table with its publisher, license and read day, and the CSV itself, so
             # that the internal view shows the rows and offers the three files without a file on the deployed site
             "table_lines": lines, "rows": rows[:ROWS_SHOWN], "rows_count": len(rows), "csv_name": mod.CSV_NAME, "csv_text": text}

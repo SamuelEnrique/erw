@@ -182,10 +182,11 @@ function Digest() {
   const items = topItems(DOCS.latest, 5);
   // session 10236: the issues since 12 November are titled "ERW Daily Digest, <date>"; the link names the date alone, as before
   const title = digestTitle(DOCS.latest).replace(/^(?:(?:ERW's )?Energy|ERW Daily) Digest,\s*/, "");
-  const opening = DOCS.latest.split("\n").map((s) => s.trim()).find((s) => s && !s.startsWith("#")) ?? "";
+  // chain 840 (window 2's row BW16): the opening line without its markdown marks; no file path on the home page
+  const opening = (DOCS.latest.split("\n").map((s) => s.trim()).find((s) => s && !s.startsWith("#")) ?? "").replace(/\*\*|__/g, "");
   return (
     <ToolSection title="ERW's Energy Digest" id="digest" note={<>The weekday brief of energy news, scored and ranked. <Link href="/digest">The full Digest of {title} and the archive</Link>; <Link href="/roundup">ERW&apos;s Roundup</Link> on Sundays.</>}>
-      <p className="mb-3 text-sm text-muted" data-home-digest={title}>{opening}</p>
+      {items && items.length ? <p className="mb-3 text-sm text-muted" data-home-digest={title}>{opening}</p> : null}
       {items && items.length ? (
         <ol className="prose-erw list-decimal pl-5" data-home-stories={items.length}>
           {items.map((md, i) => (
@@ -193,7 +194,7 @@ function Digest() {
           ))}
         </ol>
       ) : (
-        <NoData what="the digest" reason="docs/digest/latest.md has no 'Top of the industry' section" />
+        <p className="text-sm text-muted" data-home-digest={title} data-home-stories="0">The newest Digest is of {title}: <Link href="/digest">read it and the archive</Link>.</p>
       )}
     </ToolSection>
   );

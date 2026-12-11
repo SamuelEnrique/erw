@@ -1,0 +1,147 @@
+"""Research answer: how much liquefied natural gas the United States exported in a month (the one named, else the latest held), and from where.
+
+Chain 840 (part D2, the twenty's o04). EIA's natural gas imports and exports, as the warehouse holds them
+(eia_gas_trade_monthly): U.S. liquefied natural gas exports (series N9133US2, million cubic feet, each month; EIA's own
+total, which includes small-scale exports beside the large terminals) and the LNG exports at each point of exit
+(NGM_EPG0_ENG_Y<terminal>-Z00_MMCF, the point named in the row's node). The latest month of the total is set against the
+same month a year before, and the terminals of that month are ranked. A day's rate is the month's volume over its days.
+A month not held is not filled; the terminals' sum is not used for the total, which EIA gives.
+"""
+
+import calendar
+import os
+
+import pandas as pd
+
+from research_common import NoData, callout, do_file, fmt, named_month, read_table, table_line
+
+NAME = "lng_exports_month"
+TITLE = "US LNG EXPORTS IN A MONTH"
+ASKS = "How much liquefied natural gas did the United States export in a month (the one named, else the latest held), against a year before, and from which terminals?"
+MATCH = [("lng", "liquefied natural gas", "liquefied gas"), ("export", "ship", "sent abroad")]
+AVOID = ("application", "approv", "permit", "forecast", "capacity")
+PLACES = set()
+COVERS = set()
+TAKES_QUESTION = True
+ANY_MONTH = True      # chain 840 (D2, the sixty's i12): a month named with its year
+TABLES = ["eia_gas_trade_monthly"]
+TOTAL = "eia:N9133US2"
+TERMINAL = "eia:NGM_EPG0_ENG_Y"
+CSV_NAME = "erw_2026_research_lng_exports_month.csv"
+
+
+def days(month):
+    y, m = int(month[:4]), int(month[5:7])
+    return calendar.monthrange(y, m)[1]
+
+
+DESTINATIONS = ("japan", "china", "korea", "taiwan", "india", "europe", "european", "united kingdom", " uk ", "britain", "france", "germany",
+                "netherlands", "spain", "italy", "poland", "turkey", "egypt", "brazil", "chile", "mexico", "argentina", "asia",
+                "which countr", "what countr", "destination", "where did", "where do", "where does", "where was", "where were")
+
+
+def compute(in_dir=None, question=None):
+    q = " " + " ".join((question or "").lower().split()) + " "
+    hit = next((w.strip() for w in DESTINATIONS if w in q), None)
+    if hit:
+        # chain 840 (D2, window 2's row BW29): exports are held by terminal, not by destination
+        raise NoData("US LNG exports are held in total and by terminal, not by destination country")
+    d = read_table("eia_gas_trade_monthly", in_dir,
+                   keep=lambda c: (c["variable"] == "export_volume") & ((c["entity"] == TOTAL) | c["entity"].str.startswith(TERMINAL)))
+    tot = d[d["entity"] == TOTAL]
+    if tot.empty:
+        raise NoData("no rows of U.S. liquefied natural gas exports (N9133US2)")
+    tot = tot.assign(month=tot["ts_utc"].str[:7])
+    asked = named_month(question)
+    month = asked or tot["month"].max()
+    if asked and asked not in set(tot["month"]):
+        raise NoData(f"EIA's LNG exports for {pd.Period(asked, 'M').strftime('%B %Y')} are not held (the latest held is {pd.Period(tot['month'].max(), 'M').strftime('%B %Y')})")
+    before = str(pd.Period(month, "M") - 12)
+    yb = tot[tot["month"] == before]
+    if yb.empty:
+        raise NoData(f"the same month a year before ({before}) is not held")
+    rows = []
+    for m, g in ((month, tot[tot["month"] == month]), (before, yb)):
+        r = g.iloc[0]
+        rows.append({"role": "total", "month": m, "entity": TOTAL, "where": "United States (EIA's total)", "mmcf": float(r["value"]), "table": TABLES[0],
+                     "read": r["retrieved_at"]})
+    t = d[d["entity"].str.startswith(TERMINAL) & (d["ts_utc"].str[:7] == month)]
+    for _, r in t.iterrows():
+        node = r.get("node") or r["entity"].split(":", 1)[1]      # the point's name as EIA gives it, else its series code
+        where = str(node).replace(" Liquefied Natural Gas Exports to All Countries", "").replace(" Liquefied Natural Gas Exports", "")
+        rows.append({"role": "terminal", "month": month, "entity": r["entity"], "where": where, "mmcf": float(r["value"]), "table": TABLES[0],
+                     "read": r["retrieved_at"]})
+    kind = "the month named" if asked else "no month was named: the latest month held"
+    return rows, {"tables": [table_line(t_, in_dir) for t_ in TABLES], "kind": kind,
+                  "asks": f"How much liquefied natural gas did the United States export in {pd.Period(month, 'M').strftime('%B %Y')}, against a year before, and from which terminals? ({kind})"}
+
+
+def numbers(rows):
+    a, b = [r for r in rows if r["role"] == "total"]
+    term = sorted((r for r in rows if r["role"] == "terminal"), key=lambda r: -r["mmcf"])
+    out = {"month": a["month"], "total_mmcf": a["mmcf"], "total_bcf_d": round(a["mmcf"] / 1000 / days(a["month"]), 3), "year_before_month": b["month"],
+           "year_before_mmcf": b["mmcf"], "year_before_bcf_d": round(b["mmcf"] / 1000 / days(b["month"]), 3),
+           "change_pct": round((a["mmcf"] - b["mmcf"]) / b["mmcf"] * 100, 2) if b["mmcf"] else None, "terminals": len(term)}
+    for i, r in enumerate(term[:3], 1):
+        out[f"top{i}_where"], out[f"top{i}_mmcf"] = r["where"], r["mmcf"]
+        out[f"top{i}_share_pct"] = round(r["mmcf"] / a["mmcf"] * 100, 2) if a["mmcf"] else None
+    return out
+
+
+def card(rows, meta, n):
+    if "top1_where" not in n:
+        raise NoData(f"no terminal's exports are held for {n['month']}")
+    mname = pd.Period(n["month"], "M").strftime("%B %Y")
+    yb = pd.Period(n["year_before_month"], "M").strftime("%B %Y")
+    way = "up" if n["change_pct"] > 0 else "down" if n["change_pct"] < 0 else "unchanged"
+    top = ", ".join(f"{n[f'top{i}_where']} {fmt(n[f'top{i}_share_pct'], 1)}%" for i in (1, 2, 3) if f"top{i}_where" in n)
+    sub = (f"In {mname} the United States exported {fmt(n['total_mmcf'] / 1000, 1)} billion cubic feet of LNG, {fmt(n['total_bcf_d'], 2)} Bcf a day, "
+           f"{way} {fmt(abs(n['change_pct']), 1)}% on {yb}; the largest terminals: {top}")
+    why = (f"EIA's U.S. liquefied natural gas exports (N9133US2): {fmt(n['total_mmcf'], 0)} million cubic feet in {mname}, {fmt(n['year_before_mmcf'], 0)} in {yb}. "
+           f"A day's rate is the month's volume over its days. The terminals are EIA's points of exit for {mname} ({n['terminals']} with a figure), each "
+           "as a share of EIA's total, which also counts small-scale exports.")
+    term = sorted((r for r in rows if r["role"] == "terminal"), key=lambda r: -r["mmcf"])
+    chart = {"kind": "bars_free", "x": [r["where"] for r in term], "x_label": f"Point of exit, {mname}",
+             "series": [{"name": "LNG exports, billion cubic feet", "type": "bar", "unit": "Bcf", "values": [round(r["mmcf"] / 1000, 2) for r in term]}],
+             "y_left_label": "billion cubic feet", "decimals": 1}
+    return {"title": TITLE, "subtitle": sub, "why": why, "chart": chart,
+            "callouts": [callout("US LNG exports, a day", yb, f"{fmt(n['year_before_bcf_d'], 2)} Bcf/d", mname, f"{fmt(n['total_bcf_d'], 2)} Bcf/d")]}
+
+
+PY = '''"""Reproduces the card's numbers from its CSV (ERW Research, lng_exports_month). Python 3, pandas."""
+import calendar
+import sys
+import pandas as pd
+
+path = sys.argv[1] if len(sys.argv) > 1 else "%s"
+skip = sum(1 for line in open(path, encoding="utf-8") if line.startswith("#"))
+d = pd.read_csv(path, skiprows=skip)
+t = d[d["role"] == "total"].sort_values("month")
+b, a = t.iloc[0], t.iloc[1]
+ndays = lambda m: calendar.monthrange(int(m[:4]), int(m[5:7]))[1]
+print("total_mmcf=%%.3f" %% a["mmcf"])
+print("total_bcf_d=%%.3f" %% (a["mmcf"] / 1000 / ndays(a["month"])))
+print("year_before_mmcf=%%.3f" %% b["mmcf"])
+print("change_pct=%%.2f" %% ((a["mmcf"] - b["mmcf"]) / b["mmcf"] * 100))
+c = d[d["role"] == "terminal"].sort_values("mmcf", ascending=False)
+for i in range(min(3, len(c))):
+    print("top%%d_mmcf=%%.3f" %% (i + 1, c["mmcf"].iloc[i]))
+    print("top%%d_share_pct=%%.2f" %% (i + 1, c["mmcf"].iloc[i] / a["mmcf"] * 100))
+''' % CSV_NAME
+
+
+def stata(nhead):
+    return do_file([
+        "* ERW Research, lng_exports_month: reproduces the card's numbers from its CSV",
+        "clear all",
+        f'import delimited "{CSV_NAME}", varnames({nhead + 1}) rowrange({nhead + 2}) stringcols(_all) clear',
+        "destring mmcf, replace force",
+        'keep if role == "total"',
+        "sort month",
+        'display "year_before_mmcf=" %14.3f mmcf[1]',
+        'display "total_mmcf=" %14.3f mmcf[2]',
+        'display "change_pct=" %9.2f (mmcf[2] - mmcf[1]) / mmcf[1] * 100',
+    ])
+
+
+SOURCE_PATH = os.path.abspath(__file__)

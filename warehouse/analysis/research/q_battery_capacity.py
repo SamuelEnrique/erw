@@ -1,0 +1,142 @@
+"""Research answer: how many MW of battery storage were operating in a state or the US, in the latest month EIA-860M gives.
+
+Chain 840 (part D2, the twenty's p05). EIA's Preliminary Monthly Electric Generator Inventory (Form EIA-860M), as the warehouse
+holds it (eia860m_operating_generators): one row per operating generator EIA-860M lists, with its state, technology,
+nameplate capacity (MW) and, for storage, its energy capacity (MWh), as of the month of the file (the rows' vintage). The
+question names the state (the US when it names none). Batteries are the generators EIA lists with the technology
+"Batteries"; flywheels and other storage are not counted. EIA-860M is meant for generators of 1 MW or more, but the file lists
+some smaller (chain 840, window 2's row BW34: 73 battery rows under 1 MW), so the count is of the rows it lists. The month is the file's
+own; an earlier month is not held in this table, so a question naming one is not answered here.
+
+Chain 840 (part D2, the sixty's d09): a question asking what was added (or came online, or began operating) in a year
+reads the batteries of the latest month whose operating year is that year: those still operating, said so (a battery
+that began that year and has retired since is not in the table). A year-end total ("operating at the end of 2025") is
+not read: it needs that month's own file, which this table does not hold.
+"""
+
+import os
+import re
+
+import pandas as pd
+
+from engine_places import ALL_STATES
+from q_generation_mix import CODES
+from research_common import NoData, callout, do_file, fmt, read_table, table_line
+
+NAME = "battery_capacity"
+TITLE = "BATTERY STORAGE OPERATING"
+ASKS = "How many MW of battery storage were operating in a state or the US in the latest month EIA-860M gives, and how many MWh?"
+MATCH = [("batter", "battery storage", "energy storage"), ("mw", "megawatt", "capacity", "operating", "installed", "how much", "how many")]
+AVOID = ("earn", "revenue", "premium", "spread", "price", "charge", "carbon", "co2", "hour", "planned", "retire", "queue", " gas", "how many states", "number of states",
+         "which state", "what state", "top state", "by state", "leading state", "states with", "states have", "states had", "states added", "states hold",
+         "state has the most", "state had the most")      # chain 840 (BW34): a ranking of states is battery_states'      # chain 840: a count of states is neither answer's
+PLACES = set(ALL_STATES)
+COVERS = set()
+TAKES_QUESTION = True
+ANY_YEAR = True
+ADDED = (" added", " new ", " came online", " come online", " began operating", " begun operating", " commissioned", " brought online", " built")
+TABLES = ["eia860m_operating_generators"]
+CSV_NAME = "erw_2026_research_battery_capacity.csv"
+
+
+def read_question(question):
+    q = " " + re.sub(r"\s+", " ", re.sub(r"[^a-z0-9 ]+", " ", (question or "").lower())) + " "
+    states = [s for s in CODES if f" {s} " in q]
+    if "west virginia" in states and q.count(" virginia ") == q.count(" west virginia "):
+        states.remove("virginia")
+    if len(states) > 1:
+        raise NoData("the question names more than one state; this answer reads one")
+    return CODES[states[0]] if states else "US"
+
+
+def compute(in_dir=None, question=None):
+    place = read_question(question)
+    q = " " + re.sub(r"[^a-z0-9 ]+", " ", (question or "").lower()) + " "
+    years = sorted(set(re.findall(r"\b((?:19|20)\d\d)\b", q)))
+    if len(years) > 1:
+        raise NoData("the question names more than one year; this answer reads the batteries added in one")
+    if years and not any(w in q for w in ADDED):
+        raise NoData(f"the MW operating at a time in {years[0]} is not held (this table is EIA-860M's latest month only); "
+                     "the batteries that began operating in a year are")
+    d = read_table("eia860m_operating_generators", in_dir, keep=lambda c: (c["technology"] == "Batteries") & ((c["state"] == place) | (place == "US")))
+    if years:
+        d = d[d["operating_year"].astype(str).str[:4] == years[0]]
+    if d.empty:
+        raise NoData(f"no operating batteries are listed for {place}" + (f" that began operating in {years[0]}" if years else ""))
+    vint = sorted(d["vintage"].unique())
+    if len(vint) != 1:
+        raise NoData(f"the table holds more than one month ({', '.join(vint)})")
+    rows = [{"entity": r["entity_id"], "name": r["name"], "state": r["state"], "balancing_authority": r["balancing_authority"],
+             "nameplate_mw": float(r["nameplate_mw"]), "energy_mwh": float(r["energy_capacity_mwh"]) if str(r["energy_capacity_mwh"]).strip() else None,
+             "operating_year": r["operating_year"], "month": vint[0], "table": TABLES[0], "read": r["retrieved_at"]} for _, r in d.iterrows()]
+    where = "the US" if place == "US" else next(s.title() for s, c in CODES.items() if c == place)
+    label = pd.Period(vint[0], "M").strftime("%B %Y")
+    added = years[0] if years else None
+    return rows, {"tables": [table_line(t_, in_dir) for t_ in TABLES], "where": where, "label": label, "added": added,
+                  "asks": (f"How many MW of battery storage that began operating in {added} were operating in {where} in {label} (EIA-860M's latest month held)?"
+                           if added else f"How many MW of battery storage were operating in {where} in {label} (EIA-860M's latest month held), and how many MWh?")}
+
+
+def numbers(rows):
+    mw = sum(r["nameplate_mw"] for r in rows)
+    e = [r["energy_mwh"] for r in rows if r["energy_mwh"] is not None]
+    years = {}
+    for r in rows:
+        years[r["operating_year"]] = years.get(r["operating_year"], 0.0) + r["nameplate_mw"]
+    return {"month": rows[0]["month"], "generators": len(rows), "nameplate_mw": round(mw, 3), "energy_mwh": round(sum(e), 3),
+            "with_energy": len(e), "hours": round(sum(e) / mw, 3) if mw and len(e) == len(rows) else None,
+            "largest_mw": max(r["nameplate_mw"] for r in rows)}
+
+
+def card(rows, meta, n):
+    hours = f", {fmt(n['hours'], 2)} hours at full power" if n["hours"] is not None else ""
+    energy = (f"{fmt(n['energy_mwh'], 0)} MWh of energy" if n["with_energy"] == n["generators"]
+              else f"{fmt(n['energy_mwh'], 0)} MWh for the {n['with_energy']} that state it")
+    sub = (f"In {meta['label']}, {fmt(n['nameplate_mw'], 0)} MW of battery storage was operating in {meta['where']} "
+           f"({fmt(n['generators'], 0)} battery generators EIA-860M lists), {energy}{hours}")
+    if meta.get("added"):
+        sub = (f"{fmt(n['nameplate_mw'], 0)} MW of battery storage in {meta['where']} began operating in {meta['added']} and was still operating in "
+               f"{meta['label']} ({fmt(n['generators'], 0)} battery generators EIA-860M lists), {energy}{hours}")
+    why = ("EIA's Preliminary Monthly Electric Generator Inventory (EIA-860M), the operating generators of its latest month held, technology "
+           "\"Batteries\": nameplate MW summed, and the energy capacity EIA lists for each. Flywheels and other storage are not in it."
+           + (f" Only those whose operating year is {meta['added']}: a battery that began operating that year and has retired since is not in this "
+              "month's list, so the figure is what was added and still runs." if meta.get("added") else ""))
+    by = {}
+    for r in rows:
+        by[r["operating_year"]] = by.get(r["operating_year"], 0.0) + r["nameplate_mw"]
+    ys = sorted(by)
+    chart = {"kind": "bars_free", "x": ys, "x_label": f"Year each battery began operating, {meta['where']}",
+             "series": [{"name": "Nameplate MW still operating", "type": "bar", "unit": "MW", "values": [round(by[y], 1) for y in ys]}],
+             "y_left_label": "MW", "decimals": 0}
+    return {"title": TITLE, "subtitle": sub, "why": why, "chart": chart,
+            "callouts": [callout("Battery storage operating", meta["label"], f"{fmt(n['nameplate_mw'], 0)} MW", "energy", f"{fmt(n['energy_mwh'], 0)} MWh")]}
+
+
+PY = '''"""Reproduces the card's numbers from its CSV (ERW Research, battery_capacity). Python 3, pandas."""
+import sys
+import pandas as pd
+
+path = sys.argv[1] if len(sys.argv) > 1 else "%s"
+skip = sum(1 for line in open(path, encoding="utf-8") if line.startswith("#"))
+d = pd.read_csv(path, skiprows=skip)
+print("generators=%%d" %% len(d))
+print("nameplate_mw=%%.3f" %% d["nameplate_mw"].sum())
+print("energy_mwh=%%.3f" %% d["energy_mwh"].sum())
+''' % CSV_NAME
+
+
+def stata(nhead):
+    return do_file([
+        "* ERW Research, battery_capacity: reproduces the card's numbers from its CSV",
+        "clear all",
+        f'import delimited "{CSV_NAME}", varnames({nhead + 1}) rowrange({nhead + 2}) stringcols(_all) clear',
+        "destring nameplate_mw energy_mwh, replace force",
+        'display "generators=" _N',
+        "egen mw = total(nameplate_mw)",
+        "egen mwh = total(energy_mwh)",
+        'display "nameplate_mw=" %14.3f mw[1]',
+        'display "energy_mwh=" %14.3f mwh[1]',
+    ])
+
+
+SOURCE_PATH = os.path.abspath(__file__)
