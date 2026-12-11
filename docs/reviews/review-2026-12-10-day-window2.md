@@ -1,6 +1,6 @@
 # For Samuel, tonight: window 2's day of 10 December (chain 845), kept current
 
-Lab-desktop window 2, sessions 16000 onward. Last written 03:35 UTC, 11 December 2026. Parts A to C are done; part D as far as the spending cap allowed, and since then with no model call.
+Lab-desktop window 2, sessions 16000 onward. Last written 03:43 UTC, 11 December 2026. Parts A to C are done; part D as far as the spending cap allowed, and since then with no model call.
 
 ## Friday's path (part A): walked in a browser, and it runs
 
@@ -61,7 +61,7 @@ Lab-desktop window 2, sessions 16000 onward. Last written 03:35 UTC, 11 December
   - **What Friday's Research page shows is right.** All ten stored cards' figures, each worked by hand; the eighteen answers of "Twenty more: oil and power"; and the page's line "no wrong number" about its sixty test questions (its 30 answered sentences' figures worked by hand here, all right).
   - **A day or a period the table does not hold is refused, with what is held named** (twenty questions at 03:21 UTC: a Sunday, a month not over, a week after the latest; three answered, each right and naming the day it used). A part of a period is never given as the whole.
   - **No held grid's price is shown.** Twenty questions asked for ISO-NE's, MISO's and NYISO's prices in ten forms: every one refused, PJM's too.
-  - **One typed question fails with an error's name, on main (BW59, found at 03:24 UTC, open).** "What is the Texas evening premium?", or any question on the premium that names no year and no batteries, raises "IndexError: list index out of range", and the page prints that after "Request N:". The premium is the page's first card. One lost line in `q_premium_years.py`; window 1 has the row. Worth mending before Friday if anyone may type in the box. A sweep of all 37 cards (370 questions from the cards' own words, 03:33 UTC) found no other error.
+  - **One typed question fails with an error's name, on main (BW59, found at 03:24 UTC; mended on window 1's branch at 03:36, not landed).** "What is the Texas evening premium?", or any question on the premium that names no year and no batteries, raises "IndexError: list index out of range", and the page prints that after "Request N:". The premium is the page's first card. One lost line in `q_premium_years.py`; window 1 has the row. Worth mending before Friday if anyone may type in the box. A sweep of all 37 cards (370 questions from the cards' own words, 03:33 UTC) found no other error.
   - **A question the page itself offers is refused when typed (BW60, open).** Both stored refusal cards on the page print ten questions "it answers today". Typed word for word, nine are answered; number 4, on ERCOT's large loads, is refused as "naming NYISO", because of its own parenthesis about New York. Of all 37 a refusal offers, 14 are refused as typed.
   - **Neutral throughout:** twenty questions asking why, should, which is better, will (03:23 UTC): no card gave advice, a cause, a forecast or a verdict.
   - **Three kinds of fault were found, none on Friday's page.** All are in answers to a typed question.
@@ -69,11 +69,11 @@ Lab-desktop window 2, sessions 16000 onward. Last written 03:35 UTC, 11 December
     - **A last digit off by one, where a figure is rounded twice:** "8.56 cents per kWh (USD 85.7 per MWh)" for 8.565. About six in a hundred of a card's possible figures sit where it happens. This window found them from the tables first and asked 28: every one main answers is one off. Rows BW45, BW52, BW54, BW56 (mended on window 1's branch, seen right at 03:17 UTC) and BW57 (LNG in Bcf a day, battery hours: open).
     - **A wrong count.** The queue card read "steam turbine" as gas: CAISO's "9 gas projects" held two geothermal projects and a solar tower. SPP's hybrids were counted as solar and left out of batteries. Rows BW43, BW44, BW55, mended on window 1's branch.
   - **Window 1's own 82 answered test sentences beyond the sixty, worked by hand: 76 right in every figure.** The six: one wrong count and five last digits. None of the six is among the eighteen the page prints.
-  - **A rebuild of a stored card on newer data could land on a wrong last digit** until BW57 and window 1's branch are landed. As printed today, every stored figure is right.
+  - **A rebuild of a stored card on newer data could land on a wrong last digit** until window 1's branch is landed. As printed today, every stored figure is right.
   - **Window 1 mends each row within minutes,** seen mended here with the figures right.
     - Landed at 01:37 and 02:18 UTC: BW20, BW23, BW25, BW27 to BW39. The turned questions (morning for evening, fell for rose) are refused on main now.
-    - On its branch, not landed: BW40 to BW46 and BW48 to BW56.
-    - Open: BW47 (a day of CAISO prices, waits for the data lock), BW57 to BW61 (BW61: a year before a source begins is answered "no notice").
+    - On its branch, not landed: BW40 to BW46 and BW48 to BW59. BW57 to BW59 were read on its head `7d76b3f10` at 03:42 UTC: the seven LNG months and Iowa's battery hours right; a question with a condition the card does not apply is refused (18 of 20, eleven naming the condition; the other two answered right); a premium question with no year is refused with its reason; none of the sweep's 370 questions raises; the page's twenty come out as printed.
+    - Open: BW47 (a day of CAISO prices, waits for the data lock), BW60 and BW61 (BW61: a year before a source begins is answered "no notice").
   - **Typing in the box on Friday is still not advised:** a question no card takes goes to the model, and main still drops a condition.
   - **Its guards have not cost the cards their own questions:** asked in a person's words ("offline", "households", "today"), 16 of 20 are answered, every figure right. Small rows that can wait: BW40 to BW42.
 - **No fourth report niche:** none of the three cleared, so long-distance transmission was not run.
