@@ -1,6 +1,6 @@
 """Score reader answers against the registered rules (chain 865, part A).
 
-usage: python score.py <answers_dir> <key: batch1|batch2_key.txt|batch3>
+usage: python score.py <answers_dir> <key: batch1|batch2_key.txt|batch3|batch4>
 Answers files: d<N>_<investor|engineer|outsider>.md, blocks of
   <id>: stop = yes|no ... / means: ... / pass on = yes|no ... / wrong: ... / so what: ...
 "Says what it means" fails when the means line starts with "cannot say", or holds
@@ -24,6 +24,12 @@ KEYS = {
         "F2": "seven gasoline", "F6": "seven batteries",
         "F1": "film state map", "F3": "film drive home", "F5": "film household bill",
         "F7": "film Christmas", "F9": "film diesel (mended)",
+    },
+    "batch4": {
+        "G6": "control Thanksgiving", "G1": "control queue",
+        "G8": "seven gasoline", "G3": "seven batteries",
+        "G7": "film state map (mended)", "G9": "film drive home (mended)", "G2": "film household bill (mended)",
+        "G4": "film Christmas", "G5": "film diesel (mended again)",
     },
 }
 ROLES = ("investor", "engineer", "outsider")
