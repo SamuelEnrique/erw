@@ -57,8 +57,19 @@ def rules(a):
     }
 
 
+def load_key(name):
+    if name in KEYS:
+        return KEYS[name]
+    # a key file of lines Qn=Pm, mapped through batch1's names
+    out = {}
+    for line in Path(name).read_text(encoding="utf-8").split():
+        q, p = line.split("=")
+        out[q] = KEYS["batch1"][p] + f" ({p})"
+    return dict(sorted(out.items(), key=lambda kv: list(KEYS["batch1"]).index(kv[1].split("(")[-1].rstrip(")"))))
+
+
 def main():
-    d, key = Path(sys.argv[1]), KEYS[sys.argv[2]]
+    d, key = Path(sys.argv[1]), load_key(sys.argv[2])
     draws = sorted({p.name.split("_")[0] for p in d.glob("d*_*.md")})
     res = {}
     for dr in draws:

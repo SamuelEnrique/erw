@@ -1,0 +1,36 @@
+post | what | draws: stop I/E/O, pass I/E/O, says I/E/O | R0 R1 R2 R3 R4 (draws passed)
+Q10 | control Thanksgiving (P3) | d1 .yy .yy yyy; d2 .yy .yy yyy; d3 .yy .yy yyy | R0=0 R1=3 R2=3 R3=3 R4=3
+Q8 | control queue (P11) | d1 ..y ... yyy; d2 ..y ... yyy; d3 ..y ... yyy | R0=0 R1=0 R2=0 R3=0 R4=3
+Q4 | seven batteries (P2) | d1 ... ... yyx; d2 ... ... yyy; d3 ... ... yyy | R0=0 R1=0 R2=0 R3=0 R4=0
+Q12 | seven Campbell (P4) | d1 y.. ... yyy; d2 y.. ... yyx; d3 .y. ... yyy | R0=0 R1=0 R2=0 R3=0 R4=0
+Q11 | seven PJM prices (P6) | d1 y.. y.. yyx; d2 yyy yy. yyx; d3 y.y y.. yyx | R0=0 R1=0 R2=0 R3=0 R4=0
+Q5 | seven Christmas (P8) | d1 ... ... yyy; d2 ... ... yyy; d3 ..y ... yyy | R0=0 R1=0 R2=0 R3=0 R4=1
+Q7 | seven Dominion (P10) | d1 yy. y.. yyx; d2 yy. yy. yyx; d3 yy. y.. yyx | R0=0 R1=0 R2=0 R3=0 R4=0
+Q3 | seven coal (P12) | d1 yy. yy. yyx; d2 yy. yy. yyy; d3 yy. yy. yyx | R0=0 R1=0 R2=1 R3=0 R4=0
+Q1 | seven gasoline (P14) | d1 yyy ... xxx; d2 yyy ... xxx; d3 .yy ... xxx | R0=0 R1=0 R2=0 R3=0 R4=0
+Q14 | diesel (P7) | d1 yyy yy. yyy; d2 yyy yy. yyy; d3 yy. yy. yyy | R0=2 R1=2 R2=3 R3=2 R4=2
+Q9 | filler CA-TX bills (P1) | d1 y.y y.. yyy; d2 y.y y.y yyy; d3 yyy yyy yyy | R0=1 R1=2 R2=2 R3=3 R4=3
+Q13 | filler prices 7 yrs (P5) | d1 ..y ... yyy; d2 ..y ... yyy; d3 ..y ... yyy | R0=0 R1=0 R2=0 R3=0 R4=3
+Q6 | filler wait 5.4 yrs (P9) | d1 ... ... yyy; d2 y.. ... yyy; d3 y.y ... yyy | R0=0 R1=0 R2=0 R3=0 R4=1
+Q2 | filler peak hour (P13) | d1 ... ... yyy; d2 ... ... yyy; d3 ... ... yyy | R0=0 R1=0 R2=0 R3=0 R4=0
+
+means judged 'cannot say' (mechanical):
+  Q4 d1 outsider: cannot say; "MW" means nothing to me, though maybe Texas stores midday sun in batteries for evening.
+  Q12 d2 outsider: cannot say much; some coal plant called Campbell was supposed to close but kept running, and "GWh" lost me.
+  Q11 d1 outsider: cannot say; I don't know what PJM is or whether Ohio counts, but some states' electric bills rose faster.
+  Q11 d2 outsider: cannot say what PJM is; electricity prices went up about 11% in "PJM states" and 5% elsewhere.
+  Q11 d3 outsider: cannot say fully; some group of states called "PJM" saw power prices rise twice as fast, and I don't know if O
+  Q7 d1 outsider: cannot say; I don't know what "Dominion's grid zone" is, maybe some area using a lot more power.
+  Q7 d2 outsider: cannot say; I don't know what Dominion is, where its "grid zone" is, or why demand there grew.
+  Q7 d3 outsider: cannot say; I don't know who or where Dominion is, or what a "grid zone" is.
+  Q3 d1 outsider: cannot say exactly; "GW" tripped me, but I think no coal plants have closed this year.
+  Q3 d3 outsider: cannot say for sure; I guess no coal plants closed this year, but "GW" and "farewell tour" lost me.
+  Q1 d1 investor: cannot say: "$1.01 a gallon" reads as the pump price, which is absurd, so I can't tell whether it means price 
+  Q1 d1 engineer: cannot say: "$1.01 a gallon" reads as today's price, which is impossible, unless it means gasoline fell a tota
+  Q1 d1 outsider: Gas prices have dropped every week for eleven weeks, but I can't tell whether gas costs $1.01 or has dropped b
+  Q1 d2 investor: cannot say: "down 11 weeks straight, $1.01 a gallon" reads as a $1.01 pump price, which can't be right, or a $
+  Q1 d2 engineer: cannot say: "$1.01 a gallon" reads as the pump price, which is not believable, so it is probably the total dro
+  Q1 d2 outsider: Gas prices have dropped eleven weeks in a row, but I can't tell whether gas is $1.01 a gallon or $1.01 cheaper
+  Q1 d3 investor: cannot say: "$1.01 a gallon" could be the pump price or the total fall over eleven weeks, and gas at $1.01 is 
+  Q1 d3 engineer: cannot say: "$1.01 a gallon" reads as the pump price, which can't be right, so I guess it means the total fall
+  Q1 d3 outsider: Gas prices have dropped eleven weeks in a row, but I can't tell if gas costs $1.01 or has dropped $1.01.
