@@ -144,6 +144,17 @@ def clean(s):
     return " ".join(str(s or "").replace(chr(0x2014), ", ").split())
 
 
+def file_run(s):
+    """When the staged file was written: its header's Retrieved stamp (the run), else the file's modified time (UTC)."""
+    m = re.search(r"(\d{8}T\d{6}Z)", s.get("header_retrieved") or "")
+    if m:
+        return dt.datetime.strptime(m.group(1), "%Y%m%dT%H%M%SZ").strftime("%Y-%m-%dT%H:%M:%SZ")
+    p = os.path.join(s.get("dir") or "", s["table"] + ".csv")
+    if os.path.exists(p):
+        return dt.datetime.fromtimestamp(os.path.getmtime(p), dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    return ""
+
+
 def cite_line(y, t):
     base = clean(y.get("cite") or f"Energy Research Warehouse (ERW). Via the Energy Research Warehouse (ERW), table `{t}`.")
     base = base.rstrip(".")
@@ -206,11 +217,13 @@ def build(scan_path, listing_path):
         if rows_file == rows_cov:
             checks.append("file = coverage")
         else:
+            run = file_run(s)
             checks.append(f"file {int(rows_file):,} rows against coverage {int(rows_cov):,} (coverage's run "
-                          f"{c['last_run'] or 'unrecorded'}; the file's {day(s['retrieved_max']) or s['header_retrieved']}): "
-                          + ("this machine's file is newer than coverage on main" if (s["retrieved_max"] or "") > (c["last_run"] or "")
+                          f"{c['last_run'] or 'unrecorded'}, to {c['ts_max'] or 'n/a'}; the file's run {run or 'unrecorded'}, to {last or 'n/a'}): "
+                          + ("the file is from a later run on this machine, not yet recorded in coverage on main"
+                             if (run and run > (c["last_run"] or "")) or (last or "") > (c["ts_max"] or "")
                              else "the file and coverage differ"))
-        staged = ("rebuilt from the archive as of the run coverage describes: " + s["rebuilt"].split(", as of run ")[-1].split(";")[0]
+        staged = ("a copy rebuilt from the ERW archive, as of run " + s["rebuilt"].split(", as of run ")[-1].split(";")[0]
                   if s.get("rebuilt") else "this machine's warehouse/output")
         method = y.get("method") or ""
         lic_line = s["header_license"] or f"License: public ({clean(pubs)}: {clean(today)}; docs/licenses.md)."
@@ -284,7 +297,7 @@ def dictionary_md(r, vars_):
            f"| Units | {r['units']} |",
            f"| Publishers | {r['publishers'] or 'Energy Research Warehouse (ERW)'} |",
            f"| Source | {r['source']} |",
-           f"| License | {r['license_line']} ERW verdict: **{r['erw_verdict']}** ({r['verdict_today']}; [docs/licenses.md]({GITHUB}docs/licenses.md)) |",
+           f"| License | {r['license_line'].replace('License: ', '', 1)} ERW verdict: **{r['erw_verdict']}** ({r['verdict_today']}; [docs/licenses.md]({GITHUB}docs/licenses.md)) |",
            f"| Method | {r['method'] or 'n/a'} |", "",
            "## Cite", "", r["citation"], "",
            "## Columns", "", "| Column | Label | Unit | Description |", "|---|---|---|---|"]
@@ -335,7 +348,7 @@ def readme(tables, held, variables):
     n_rows = sum(int(r["rows_file"]) for r in tables)
     internal = sum(1 for h in held if h["erw_verdict"] == "internal")
     unsettled = len(held) - internal
-    newer = sum(1 for r in tables if "newer than coverage" in r["check"])
+    newer = sum(1 for r in tables if "later run on this machine" in r["check"])
     return "\n".join([
         f"# Energy Research Warehouse (ERW), {VERSION}: the first full release of the public record",
         "",
