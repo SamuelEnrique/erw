@@ -66,6 +66,12 @@ def compute(in_dir=None, question=None):
         raise NoData("the question names more than one terminal; this answer reads one, beside the US total")
     asked = named_month(question)
     years = sorted(set(re.findall(r"\b((?:19|20)\d\d)\b", question or "")))
+    if not asked and not years and re.search(r"\b(?:latest|most recent|newest) (?:whole |full |calendar )?year\b|\blast (?:whole |full |calendar )?year held\b|\blast (?:whole|full) year\b", (question or "").lower()):
+        # chain 840 (window 2's row BW70): "the latest year held" is the latest whole year, not the latest month
+        whole_ = sorted(y for y in set(tot["month"].str[:4]) if (tot["month"].str[:4] == y).sum() == 12)
+        if not whole_:
+            raise NoData("no whole year of US LNG exports is held")
+        years = [whole_[-1]]
     if not asked and years:
         if len(years) > 1:
             raise NoData("the question names more than one year; this answer reads one, against the year before")

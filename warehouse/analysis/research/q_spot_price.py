@@ -107,6 +107,8 @@ def period_of(question):
     if bare:
         raise NoData("the question names a month without its year; this answer reads a month it can date")
     years = sorted({int(y) for y in re.findall(r"\b((?:19|20)\d\d)\b", q)})
+    if not years and re.search(r"\b(?:latest|most recent|newest) (?:whole |full |calendar )?year\b|\blast (?:whole |full |calendar )?year held\b|\blast (?:whole|full) year\b", q):      # chain 840 (window 2's row BW70): the latest whole year held
+        return "year", "latest"
     if len(years) == 2 and years[1] - years[0] == 1:
         years = years[1:]
     if len(years) > 1:
@@ -123,6 +125,12 @@ def compute(in_dir=None, question=None):
     d["day"] = d["ts_utc"].str[:10]
     d = d.sort_values("day")
     per = period_of(question)
+    if per == ("year", "latest"):      # chain 840 (BW70): the latest calendar year the table holds to its end
+        ys = sorted({x[:4] for x in d["day"]})
+        over = [y for y in ys if (d["day"] > f"{y}-12-31").any()]
+        if not over:
+            raise NoData(f"no calendar year of {WHICH[ent][0]} is over in the table")
+        per = ("year", over[-1])
     if per and per[0] in ("month", "year"):
         return compute_period(d, ent, per, in_dir, tbl)
     last = d["day"].iloc[-1]

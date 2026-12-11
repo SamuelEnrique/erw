@@ -154,3 +154,22 @@ def pct_of(new, old):
 # chain 840 (window 2's row BW58, u16): the midday hours are hours of the day too
 HOUR_OF_DAY = tuple(HOUR_OF_DAY) + ("midday", "mid-day", "middle of the day")
 
+
+
+def month_taken_out(question):
+    """Chain 840 (window 2's row BW71): a written answer that reads one file's latest month (EIA-860M) takes that month when it
+    is named ("in October 2026", as its own line words it). Returns the question with the month and its year taken out (so the
+    year is not read as a year of operation) and the month named, "YYYY-MM" or None; latest_month_check refuses any other."""
+    m = named_month(question)
+    if not m:
+        return question, None
+    import pandas as pd_
+    name = pd_.Period(m, "M").strftime("%B %Y")
+    return re.sub(re.escape(name), " ", question or "", flags=re.I), m
+
+
+def latest_month_check(m, held):
+    if m and m != held:
+        import pandas as pd_
+        raise NoData(f"EIA-860M is held for its latest month only, {pd_.Period(held, 'M').strftime('%B %Y')}; "
+                     f"{pd_.Period(m, 'M').strftime('%B %Y')} is not held")
