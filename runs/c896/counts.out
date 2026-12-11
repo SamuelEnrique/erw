@@ -3,4 +3,7 @@ charge 00:00 to 05:59 standard time 422.7 MWh/MW (27.6% of 1528.6); 07:00 to 15:
 discharge 16:00 to 22:59 1073.3 of 1307.8 MWh/MW
 2023: hours 8760; mean MW coal 7,111, gas 22,998, wind 12,327, solar 3,638; 00:00 to 05:59 standard time: coal 5,934, wind 14,011
 page's year (Nov 2025 to Oct 2026, local): hours 8687; mean MW coal 7,074, gas 23,270, wind 13,922, solar 9,273; 00:00 to 05:59 standard time: coal 7,051, wind 15,880
+page's year, 00:00 to 05:59 standard time: mean MW wind 15,880, solar 7, coal 7,051, gas 22,985
+page's year, 07:00 to 15:59 standard time: mean MW wind 11,107, solar 21,055, coal 6,373, gas 20,010
+page's year, 16:00 to 22:59 standard time: mean MW wind 15,329, solar 4,537, coal 7,898, gas 27,515
 page's year, Texas storage (EIA-930, negative = charging): lowest -11,553 MW at 2026-09-10 14:00:00+00:00, highest 11,928 MW at 2026-09-03 00:00:00+00:00

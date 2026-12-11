@@ -36,6 +36,11 @@ def main():
         print(f"{lab}: hours {len(x)}; mean MW coal {x.net_generation_coal_mw.mean():,.0f}, gas {x.net_generation_natural_gas_mw.mean():,.0f}, "
               f"wind {x.net_generation_wind_mw.mean():,.0f}, solar {x.net_generation_solar_mw.mean():,.0f}; "
               f"00:00 to 05:59 standard time: coal {n.net_generation_coal_mw.mean():,.0f}, wind {n.net_generation_wind_mw.mean():,.0f}")
+    hr = (yp.index - pd.Timedelta(hours=6)).hour
+    for lab, sel in (("00:00 to 05:59", hr <= 5), ("07:00 to 15:59", (hr >= 7) & (hr <= 15)), ("16:00 to 22:59", (hr >= 16) & (hr <= 22))):
+        x = yp[sel]
+        print(f"page's year, {lab} standard time: mean MW wind {x.net_generation_wind_mw.mean():,.0f}, solar {x.net_generation_solar_mw.mean():,.0f}, "
+              f"coal {x.net_generation_coal_mw.mean():,.0f}, gas {x.net_generation_natural_gas_mw.mean():,.0f}")
     s = yp.net_generation_storage_mw.dropna()
     print(f"page's year, Texas storage (EIA-930, negative = charging): lowest {s.min():,.0f} MW at {s.idxmin()}, highest {s.max():,.0f} MW at {s.idxmax()}")
 
