@@ -1,0 +1,57 @@
+# Energy Research Warehouse (ERW), chain 850: the average price of electricity to households (residential sector) by state, the mean of the twelve monthly prices from October 2025 to September 2026 against the mean of the twelve before
+# Source: EIA, retail sales of electricity, average retail price by state and sector, monthly (API v2 electricity/retail-sales), by the ERW table eia_retail_electricity_prices (entities eia:retail_price:<state>:RES)
+# The table's own retrieval line: Retrieved: 20261210T054300Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2
+# Cents per kWh as EIA printed them (2026 months are preliminary), not adjusted for inflation. A plain mean of months, not weighted by sales. Nothing is filled in.
+state,name,mean_oct2024_sep2025_cents_kwh,mean_oct2025_sep2026_cents_kwh,change_pct
+CT,Connecticut,30.141,27.423,-9.02
+NV,Nevada,13.751,13.666,-0.62
+MA,Massachusetts,30.218,30.406,0.62
+WV,West Virginia,15.574,15.714,0.90
+RI,Rhode Island,29.328,29.673,1.18
+OR,Oregon,15.342,15.588,1.61
+AZ,Arizona,15.164,15.430,1.75
+FL,Florida,14.876,15.357,3.23
+TN,Tennessee,13.263,13.697,3.27
+UT,Utah,12.763,13.202,3.44
+AL,Alabama,15.938,16.508,3.58
+GA,Georgia,14.629,15.180,3.77
+MN,Minnesota,15.696,16.319,3.97
+CA,California,31.147,32.491,4.31
+IA,Iowa,13.582,14.182,4.42
+NM,New Mexico,14.595,15.253,4.51
+TX,Texas,15.324,16.028,4.60
+AK,Alaska,25.915,27.203,4.97
+OK,Oklahoma,13.062,13.729,5.11
+NC,North Carolina,14.188,14.916,5.13
+SC,South Carolina,15.095,15.915,5.43
+DE,Delaware,17.246,18.188,5.47
+ND,North Dakota,11.953,12.611,5.50
+MO,Missouri,13.166,13.912,5.66
+VT,Vermont,22.764,24.067,5.73
+KS,Kansas,14.341,15.187,5.90
+US,United States,17.045,18.068,6.00
+KY,Kentucky,13.212,14.013,6.06
+WY,Wyoming,13.334,14.143,6.07
+WI,Wisconsin,17.782,18.867,6.10
+LA,Louisiana,12.398,13.175,6.27
+NE,Nebraska,12.025,12.794,6.40
+AR,Arkansas,12.797,13.624,6.47
+IN,Indiana,15.812,17.021,7.64
+MS,Mississippi,13.948,15.032,7.77
+CO,Colorado,15.428,16.674,8.07
+MI,Michigan,19.753,21.355,8.11
+SD,South Dakota,13.383,14.475,8.16
+MT,Montana,13.003,14.123,8.61
+IL,Illinois,17.383,19.080,9.77
+ME,Maine,27.113,29.863,10.14
+ID,Idaho,11.714,12.932,10.40
+NY,New York,25.847,28.630,10.77
+HI,Hawaii,40.634,45.117,11.03
+WA,Washington,12.908,14.344,11.12
+NJ,New Jersey,21.294,23.668,11.15
+VA,Virginia,15.083,16.798,11.37
+OH,Ohio,16.625,18.561,11.64
+PA,Pennsylvania,18.820,21.045,11.82
+MD,Maryland,19.062,21.355,12.03
+NH,New Hampshire,24.011,27.128,12.98
+DC,Washington DC,20.784,24.618,18.45
