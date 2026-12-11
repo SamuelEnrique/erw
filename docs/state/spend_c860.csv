@@ -6,4 +6,15 @@ at_utc,what,usd,question_id,step,note
 2026-12-11T12:53:02Z,research test d10,0.086496,4f875ef13ca1ed576c949865a6cac92b,site_ask_eval,planner not_in_warehouse
 2026-12-11T12:53:27Z,research test i02,0.100946,236ceff2c1c829c8e4d90e5e62ebfde4,site_ask_eval,answered
 2026-12-11T12:53:24Z,trial: Ask's first example with grid=ercot (scopeOf; runs/c860/ask_grid.mjs; 8927 MW),0.091342,,site_ask_eval,answered in 11.2 s; 7 requests; cache read 269075 write 11586
-2026-12-11T12:55:00Z,trial: the same with grid=ercot again (cache warm),0.045972,55a67d7da54fcbd201e18b73324070e8,site_ask_eval,answered in 7.2 s; requests 5
+2026-12-11T12:53:56Z,trial: the same with grid=ercot again (cache warm),0.045972,55a67d7da54fcbd201e18b73324070e8,site_ask_eval,answered in 7.2 s; requests 5
+2026-12-11T12:54:10Z,research test i14,0.050453,779311a9e7286cb13ee07d2dfb958dc0,site_ask_eval,planner not_in_warehouse
+2026-12-11T12:54:35Z,research test c05,0.122521,940f388493c788cbe8dd63f1359e97e1,site_ask_eval,not reproduced
+2026-12-11T12:54:58Z,research test c13,0.145589,d904c1f7e588fca763c1e40ae4ee9857,site_ask_eval,planner not_in_warehouse
+2026-12-11T12:55:51Z,research test s08,0.197930,f63efc6ef03e8a20c70e90d474d79425,site_ask_eval,planner not_in_warehouse
+2026-12-11T12:57:06Z,"seven tables, planner only, i07",0.031532,42f90593a0fcea35eb9008fd83810b76,site_ask_eval,answered
+2026-12-11T12:57:16Z,"seven tables, planner only, i12",0.050587,7c0a9fb11a743f3c12c3a9a42ecf1692,site_ask_eval,answered
+2026-12-11T12:57:28Z,"seven tables, planner only, c01",0.032351,dd8d551245d7bf8a2bd3aba0ba35dcec,site_ask_eval,answered
+2026-12-11T12:57:49Z,"seven tables, planner only, c08",0.081615,60f18a5b6c9aa440ee48dba9782ef05c,site_ask_eval,answered
+2026-12-11T12:57:57Z,"seven tables, planner only, c12",0.037854,3f25beb2a9f987936e2dc2f05f9d80e4,site_ask_eval,answered
+2026-12-11T12:58:09Z,"seven tables, planner only, d08",0.053432,3f46baf4b3161e49e79d7fa87f699709,site_ask_eval,not reproduced
+2026-12-11T12:59:02Z,"seven tables, planner only, d11",0.222650,2ccec28c7d1d5b595a394b0df8ac5750,site_ask_eval,not reproduced
