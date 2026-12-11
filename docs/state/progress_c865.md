@@ -16,3 +16,4 @@ Lands nothing. Documents under docs/ go to main; films on wip/c865-posts. Window
 | 11:54 | 16603 | Part C prepared: runs/c865/walk_friday.mjs (every step of friday.md at 1280 px, pictures to scv-private only, no model call). Waiting for window 1's gate C (~12:40) before a trial build; no push to main 12:15 to 12:45 |
 | 12:18 | 16603 | Waiting: window 1's gate C not landed yet (main 87f459477) |
 | 12:45 | 16603 | Window 1's gate C landed (main e97c7b879, 12:42). Trial: main built locally under the build lock (56 s, exit 0) and walked with runs/c865/walk_friday.mjs at 1280 px to the scratchpad (19 pictures, every step reached; the local server's Ask is closed: no visitor salt set locally). The walk proper at 18:15 |
+| 13:33 | 16603 | Waiting for the 18:15 walk (main e97c7b879; window 1's E lands ~16:40, its review page before 17:45) |
