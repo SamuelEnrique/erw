@@ -173,3 +173,67 @@ def latest_month_check(m, held):
         import pandas as pd_
         raise NoData(f"EIA-860M is held for its latest month only, {pd_.Period(held, 'M').strftime('%B %Y')}; "
                      f"{pd_.Period(m, 'M').strftime('%B %Y')} is not held")
+
+
+_MON = ["january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december"]
+_SHORT = {"jan": 1, "feb": 2, "mar": 3, "apr": 4, "jun": 6, "jul": 7, "aug": 8, "sep": 9, "sept": 9, "oct": 10, "nov": 11, "dec": 12}
+
+
+def dates_written_whole(question):
+    """Chain 840 (window 2's row BW72): a day or a month however a US reader writes it, rewritten as the written answers read
+    it: "October 1, 2026", "Oct 1 2026", "1 Oct 2026", "2026-10-01" and "10/1/2026" become "1 October 2026"; "Sept 2026",
+    "Sep. 2026", "2026-09" and "09/2026" become "September 2026". A date that does not exist is left as typed (the answer
+    refuses it), and nothing else in the question is changed."""
+    q = question or ""
+    Y = r"((?:19|20)\d\d)"
+
+    def day(y, m, d):
+        try:
+            dt.date(int(y), int(m), int(d))
+        except ValueError:
+            return None
+        return f"{int(d)} {_MON[int(m) - 1].title()} {int(y)}"
+
+    def sub(rx, f):
+        nonlocal q
+        q = re.sub(rx, lambda m: f(m) or m.group(0), q, flags=re.I)
+    short = "|".join(sorted(_SHORT, key=len, reverse=True))
+    full = "|".join(_MON)
+    sub(rf"\b{Y}-(\d\d)-(\d\d)\b", lambda m: day(m.group(1), m.group(2), m.group(3)))
+    sub(rf"\b(\d{{1,2}})/(\d{{1,2}})/{Y}\b", lambda m: day(m.group(3), m.group(1), m.group(2)))
+    sub(rf"\b({full})\.? (\d{{1,2}})(?:st|nd|rd|th)?,? {Y}\b", lambda m: day(m.group(3), _MON.index(m.group(1).lower()) + 1, m.group(2)))
+    sub(rf"\b({short})\.? (\d{{1,2}})(?:st|nd|rd|th)?,? {Y}\b", lambda m: day(m.group(3), _SHORT[m.group(1).lower()], m.group(2)))
+    sub(rf"\b(\d{{1,2}})(?:st|nd|rd|th)? ({short})\.?,? {Y}\b", lambda m: day(m.group(3), _SHORT[m.group(2).lower()], m.group(1)))
+    sub(rf"\b({short})\.?,? {Y}\b", lambda m: f"{_MON[_SHORT[m.group(1).lower()] - 1].title()} {m.group(2)}")
+    sub(rf"\b{Y}-(0[1-9]|1[0-2])\b(?!-)", lambda m: f"{_MON[int(m.group(2)) - 1].title()} {m.group(1)}")
+    sub(rf"\b(0?[1-9]|1[0-2])/{Y}\b", lambda m: f"{_MON[int(m.group(1)) - 1].title()} {m.group(2)}")
+    return q
+
+
+_SHORT_STATES = {"calif": "California", "tex": "Texas", "fla": "Florida", "ariz": "Arizona", "colo": "Colorado", "conn": "Connecticut",
+                 "okla": "Oklahoma", "minn": "Minnesota", "mich": "Michigan", "nev": "Nevada", "penn": "Pennsylvania", "mass": "Massachusetts"}
+_WORD_CODES = {"IN", "OR", "ME", "OK", "HI"}      # postal codes that are also English words: read only after "in", "of", "for" and the like
+
+
+def places_written_whole(question):
+    """Chain 840 (window 2's row BW73): a state written short, as a US reader writes it ("TX", "CA", "Calif."), rewritten as its
+    name, so the written answers read the state and not the country. A postal code is read only in capitals and only when the
+    question is not typed in capitals; a code that is also a word (IN, OR, ME, OK, HI) only after a preposition."""
+    q = question or ""
+    letters = [c for c in q if c.isalpha()]
+    if not letters or sum(c.isupper() for c in letters) > len(letters) / 2:
+        return q
+    from q_generation_mix import CODES, SHOWN
+    names = {c: n.title() for n, c in CODES.items() if " " not in n or n.split()[0] not in ("washington",)}
+    names.update({"DC": "the District of Columbia", "PR": "Puerto Rico"})
+
+    def code(m):
+        c = m.group(2)
+        if c not in names or c == "LA" or (c in _WORD_CODES and not m.group(1)):      # LA is also Los Angeles
+            return m.group(0)
+        return (m.group(1) or "") + names[c]
+    q = re.sub(r"(\b(?:in|of|for|from|across|than|and|or|to) )?\b([A-Z]{2})\b(?!\.\w)", code, q)
+    q = re.sub(r"\b(" + "|".join(_SHORT_STATES) + r")\b\.?", lambda m: _SHORT_STATES[m.group(1).lower()], q, flags=re.I) if re.search(
+        r"\b(" + "|".join(k for k in _SHORT_STATES if k != "mass") + r")\.?\b", q, flags=re.I) or re.search(r"\bMass\.", q) else q
+    return q
+
