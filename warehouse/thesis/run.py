@@ -2424,13 +2424,13 @@ def relative_span(text, s, log=None, where=""):
         return text
     pts = {str(p)[:4]: v for p, v in s["points"] if v is not None}
     out, at = [], 0
-    rx = re.compile(r",?\s*(?:and\s+)?(\d[\d,]*(?:\.\d+)?|one|two|three|four|five|six|seven|eight|nine|ten)((?: [A-Za-z]+){0,2}) "
+    rx = re.compile(r",?\s*(?:and\s+)?\b(\d{1,3}(?:,\d{3})+(?:\.\d+)?|\d+(?:\.\d+)?|one|two|three|four|five|six|seven|eight|nine|ten)((?: [A-Za-z]+){0,2}) "
                     r"(more|fewer|less|higher|lower) than (a decade|ten years|five years|a year) (?:earlier|before|ago)", re.I)
     for m in rx.finditer(text):
         start_sentence = max(text.rfind(". ", 0, m.start()) + 1, 0)
         years = re.findall(r"\b(?:19|20)\d\d\b", text[start_sentence:m.start()])
         word = m.group(1).lower()
-        said = float(_NUM_WORDS.get(word, word).replace(",", "")) if word in _NUM_WORDS or re.match(r"\d", word) else None
+        said = float(_NUM_WORDS[word]) if word in _NUM_WORDS else float(word.replace(",", "")) if re.match(r"\d", word) else None
         ok = False
         if years and said is not None:
             y = years[-1]
@@ -3714,8 +3714,12 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
     timing = {"stage": tim["stage"], "text": F(T(w.get("timing", ""), sorted({i for e in tim["evidence"] for i in e["sources"]}), "timing")),
               "evidence": kept([T(e["text"], e["sources"], "timing evidence") for e in tim["evidence"] if keep(e["sources"])
                                 and (not re.search(r"\d", e.get("text", "")) or any(tb.established((by_src.get(i) or {}).get("url")) for i in keep(e["sources"])))]),
-              # chain 845: with the stage's events the list is cut by weight, not by recency (events.keep_first_rank)
-              "changed": ev.keep_first_rank(changed, r.year_events, 14, rounds, weighty) if getattr(r, "year_events", None) else changed[:10]}
+              # chain 845: with the stage's events the list is cut by weight, not by recency (events.keep_first_rank);
+              # chain 875 (cause B of docs/state/c875/missing_year.md: with 25 events of the niche's first and second rank
+              # standing, the cut at 14 left out events the report's own Policy and Risks name): at most 20
+              "changed": ev.keep_first_rank(changed, r.year_events, YEAR_MOST, rounds, weighty) if getattr(r, "year_events", None) else changed[:10]}
+    if getattr(r, "year_events", None) and len(changed) > YEAR_MOST:
+        log(f"    last twelve months: {len(changed)} lines stand, the {YEAR_MOST} of most weight are listed")
     # chain 845 (both readers of nuclear try 4: "the Policy section is two lines and misses the niche's own federal
     # programme"): an event of the year's list that the stage found as a programme, an order, a law or a rule, on a page
     # of the agency or of the press, is listed under Policy as well, with that page; a loan to one company stays a
@@ -3971,6 +3975,24 @@ def out_of_scope(r, niche, sc, players, rounds, changed, log):
     return _scope_kept(r, sc, players, rounds, changed, out_c, out_e, log)
 
 
+YEAR_MOST = 20      # chain 875: the most lines of the last twelve months a report lists (14 in chain 845)
+_OWN_CAPITAL = re.compile(r"initial public offering|\bipo\b|\bs-1\b|go(?:ing)? public|listing|\bround\b|series [a-h]\b|raised|"
+                          r"financing|private placement|bankrupt|chapter (?:7|11)\b|ceased operations|wound down")
+
+
+def opens_with_company(text, name):
+    """Chain 875 (nuclear try 6 of chain 845: "Holtec Nuclear Corporation postponed the initial public offering" and
+    "Holtec withdrew its initial public offering registration" were left out of the list while the row "Holtec
+    International" stood; every reader of tries 4 to 6 named the offering missing): an event is a kept company's own when
+    it opens with the company's whole name, or with the key word of its name and is about that company's own capital or
+    survival (a listing, a round, a financing, a bankruptcy); its purchase of another business is not (the same assembly
+    kept Constellation's purchase of Calpine, a gas company, which a reader of try 5 called off the niche)."""
+    low = (text or "").lower()
+    if low.startswith(name.lower() + " "):
+        return True
+    first = " ".join(re.findall(r"[a-z0-9]+", low)[:4])
+    return bool(_OWN_CAPITAL.search(low)) and any(re.match(rf"(?:the )?{re.escape(k.split()[0])}\b", first)
+                                                 for k in tb.corp_keys(name) if k and len(k.split()[0]) >= 4)
 _QUALIFIERS = {"electric", "electrical", "residential", "commercial", "industrial", "general", "federal", "private", "public", "utility",
                "distributed", "traditional", "conventional", "existing", "offshore", "onshore", "foreign", "domestic", "retail", "wholesale"}
 _RULE_KIND = re.compile(r"^(?:order or decision|law, tax guidance|market design)")
@@ -3992,17 +4014,6 @@ def stage_keeps(r, changed, out_e, log, players=None, out_c=None):
     # opens with the name of a company the check kept inside is that company's, and stays
     if players is not None:
         inside = [p["name"] for n, p in enumerate(players, 1) if n not in (out_c or {})]
-
-        # chain 875 (nuclear try 6 of chain 845: "Holtec Nuclear Corporation postponed the initial public offering" and
-        # "Holtec withdrew its initial public offering registration" were left out of the list while the row "Holtec
-        # International" stood; every reader of tries 4 to 6 named the offering missing): an event opens with a company's
-        # name when its first words hold the name's own key word, not only its whole name
-        def opens_with_company(text, name):
-            low = text.lower()
-            if low.startswith(name.lower() + " "):
-                return True
-            first = " ".join(re.findall(r"[a-z0-9]+", low)[:4])
-            return any(re.match(rf"(?:the )?{re.escape(k.split()[0])}\b", first) for k in tb.corp_keys(name) if len(k.split()[0]) >= 4)
         for n, e in enumerate(changed, 1):
             who = next((x for x in inside if n in kept and opens_with_company(e["text"]["text"], x)), "")
             if who:

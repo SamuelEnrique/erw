@@ -1,0 +1,243 @@
+"""Session 17200 (chain 875, lab-desktop window 2): the year a report on a niche was missing, and why.
+
+Energy Research Warehouse (ERW). No model call, no network: the researcher is a stand-in whose answers are written here.
+docs/state/c875/missing_year.md read every verdict of the 18 failed tries and found the year's events lost in five ways.
+These tests hold the mends:
+  - the pages the stage holds are read again for the events they state (--from-pages): no search, no request, and only
+    a primary page fetched whole;
+  - a fresh reader is shown the niche and the twelve months and no list (--blind-check); each of its leads is matched
+    to the store, or searched on primary hosts, or written down as not found, and a lead is never a fact;
+  - in the writer's run, an event that opens with the key word of a kept company and is about that company's own
+    capital stays, a purchase of another business does not; a second-rank line dated by its month is listed when a
+    passage writes that month; a change "than a decade earlier" stands only on the series' own values.
+"""
+
+import datetime as dt
+import importlib.util
+import os
+import sys
+import unittest
+
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
+
+
+def _load(name, *parts):
+    if name in sys.modules:
+        return sys.modules[name]
+    spec = importlib.util.spec_from_file_location(name, os.path.join(ROOT, *parts))
+    mod = importlib.util.module_from_spec(spec)
+    sys.modules[name] = mod
+    spec.loader.exec_module(mod)
+    return mod
+
+
+EV = _load("erw_thesis_events", "warehouse", "thesis", "events.py")
+TODAY = dt.date(2026, 12, 11)
+
+
+class Stand(EV.tb.Researcher):
+    """A researcher with no client: its searches are the test's own."""
+
+    def __init__(self, passes):
+        self.sources, self.erw, self.cost, self.calls, self.searches, self.model = {}, [], 0.0, 0, 0, "writer"
+        self.passes, self.asked, self.researched = list(passes), [], []
+        self.log = lambda *_: None
+
+    def research(self, what, system, prompt, max_searches, erw_tools=True, max_turns=24, model=None, domains=None):
+        self.researched.append((what, prompt, domains))
+        notes, pages = self.passes.pop(0)
+        for url, title, age, passage in pages:
+            self.source(url, title, age, passage)
+        return notes
+
+
+def stand_json(answers):
+    def ask(r, what, system, user, schema, model=None, max_tokens=8000):
+        r.asked.append((what, system, user))
+        return answers.pop(0)
+    return ask
+
+
+VISTRA = {"date": "2026-01-09", "what": "Vistra and Meta signed 20-year power purchase agreements for 2,176 MW and 433 MW of uprates at Perry, Davis-Besse and Beaver Valley",
+          "kind": EV.KINDS[0], "rank": 1, "parties": "Vistra; Meta; Palisades",
+          "sources": [{"url": "https://investor.vistracorp.com/2026-01-09-agreements", "title": "Vistra and Meta Announce Agreements", "page_age": "2026-01-09",
+                       "passages": ["20-year power purchase agreements for 2,176 MW and 433 MW of uprates at Perry, Davis-Besse and Beaver Valley"],
+                       "read": True, "retrieved": "2026-12-10", "primary": "company release"}],
+          "found_by": "search", "lead": "", "day": "2026-12-10"}
+
+NRC_PAGE = ("NRC News, August 21, 2026. No. 26-041. NRC Finds Chilled Work Environment at Palisades. "
+            "The Nuclear Regulatory Commission found on August 21, 2026 that a chilled work environment existed at the Palisades plant in Michigan, "
+            "where staff were reluctant to raise safety concerns during the work to restart the reactor. "
+            "The agency asked the licensee to respond within 30 days. "
+            "The NRC's mission is to protect public health and safety. Contact the Office of Public Affairs for more.")
+
+
+class FromPages(unittest.TestCase):
+    def setUp(self):
+        self._ask = EV.ask_json
+
+    def tearDown(self):
+        EV.ask_json = self._ask
+
+    def store(self):
+        store = EV.load_store(None, "nuclear restarts and uprates", "US")
+        EV.add_event(store, dict(VISTRA))
+        return store
+
+    def test_a_kept_primary_page_is_read_for_the_event_it_states(self):
+        pages = {"pages": {
+            "https://www.nrc.gov/reading-rm/doc-collections/news/2026/26-041.html": {"text": NRC_PAGE, "state": "fetched", "truncated": False},
+            "https://www.foley.com/insights/palisades-restart": {"text": "Our note on Palisades: on August 21, 2026 the NRC acted at Palisades. " * 3,
+                                                                 "state": "fetched", "truncated": False},
+            "https://www.nrc.gov/cut-short.html": {"text": "Palisades restart: the page was cut short in 2026 and holds only part of it. " * 3,
+                                                   "state": "fetched", "truncated": True},
+        }}
+        row = {"date": "2026-08-21", "what": "The Nuclear Regulatory Commission found a chilled work environment at the Palisades plant",
+               "kind": EV.KINDS[5], "parties": "Nuclear Regulatory Commission; Palisades", "rank": 1, "sources": ["S1"], "lead": 0}
+        EV.ask_json = stand_json([{"events": [row]}])
+        r = Stand([])
+        store = self.store()
+        log = []
+        got = EV.from_pages(r, "nuclear restarts and uprates", "US", store, pages, log.append, today=TODAY)
+        self.assertEqual(got["pages"], 1)                                     # the law firm's note and the page cut short are not read
+        self.assertEqual(got["new"], 1)
+        self.assertEqual(r.researched, [])                                    # no search
+        listed = r.asked[0][2]
+        self.assertIn("chilled work environment", listed)
+        self.assertNotIn("foley.com", listed)
+        self.assertNotIn("cut-short", listed)
+        e = next(e for e in store["events"] if e["date"] == "2026-08-21")
+        self.assertEqual(e["found_by"], "page held")
+        self.assertEqual(e["sources"][0]["url"], "https://www.nrc.gov/reading-rm/doc-collections/news/2026/26-041.html")
+        self.assertEqual(store["passes"][-1]["search"], False)
+
+    def test_an_event_the_page_does_not_date_is_not_stored(self):
+        pages = {"pages": {"https://www.nrc.gov/reading-rm/doc-collections/news/2026/26-041.html": {"text": NRC_PAGE, "state": "fetched", "truncated": False}}}
+        row = {"date": "2026-09-30", "what": "The licensee answered the Nuclear Regulatory Commission about the Palisades work environment",
+               "kind": EV.KINDS[5], "parties": "Palisades", "rank": 2, "sources": ["S1"], "lead": 0}
+        EV.ask_json = stand_json([{"events": [row]}])
+        store = self.store()
+        got = EV.from_pages(Stand([]), "nuclear restarts and uprates", "US", store, pages, lambda *_: None, today=TODAY)
+        self.assertEqual(got["new"], 0)
+        self.assertFalse(any(e["date"] == "2026-09-30" for e in store["events"]))
+        self.assertTrue(any(x["date"] == "2026-09-30" for x in store["left_out"]))
+
+    def test_the_passages_name_the_niche(self):
+        text = ("The weather was fine all year. " * 5 + "Palisades loaded fuel on 30 August 2026. "
+                + "Perry and Palisades were both named in 2019. " + "An unrelated sentence about lunch menus at the cafeteria. ")
+        got = EV.page_passages(text, ["palisades", "perry"], TODAY)
+        self.assertIn("Palisades loaded fuel on 30 August 2026.", got)
+        self.assertIn("Perry and Palisades", got)
+        self.assertNotIn("weather", got)
+        self.assertNotIn("lunch", got)
+        self.assertEqual(EV.page_passages(text, ["vogtle"], TODAY), "")
+        short = EV.page_passages(text, ["palisades", "perry"], TODAY, most_chars=60)
+        self.assertEqual(short, "Palisades loaded fuel on 30 August 2026.")      # the dated sentence first
+
+    def test_a_pages_name_from_its_address(self):
+        self.assertEqual(EV.title_of("https://www.nrc.gov/reading-rm/doc-collections/news/2026/26-041.html"), "nrc.gov: 26 041")
+        self.assertEqual(EV.title_of("https://www.energy.gov/"), "energy.gov")
+
+
+class BlindCheck(unittest.TestCase):
+    def setUp(self):
+        self._ask = EV.ask_json
+
+    def tearDown(self):
+        EV.ask_json = self._ask
+
+    def test_each_lead_is_held_found_or_not_found(self):
+        lead_page = ("https://www.ans.org/news/2026-03-13/article-7841/", "DOE launches UPRISE", "March 13, 2026",
+                     "On March 12, 2026 the Department of Energy launched UPRISE, with a goal of 5 GW from uprates and restarts by 2029")
+        leads = {"leads": [{"expect": "Vistra's agreements with Meta for its nuclear plants", "why": "the year's largest offtake", "search": "Vistra Meta nuclear"},
+                           {"expect": "The Department of Energy's programme for uprates", "why": "it sets the target", "search": "DOE uprate program 2026"},
+                           {"expect": "Holtec listed on Nasdaq in September 2026 at USD 17 a share", "why": "the only listing", "search": "Holtec IPO priced"}]}
+        match = {"matches": [{"lead": 1, "events": [1]}, {"lead": 2, "events": []}, {"lead": 3, "events": [7]}]}
+        found = {"events": [{"date": "2026-03-12", "what": "The Department of Energy launched UPRISE, with a goal of 5 GW from uprates and restarts by 2029",
+                             "kind": EV.KINDS[1], "parties": "Department of Energy", "rank": 1, "sources": ["S1"], "lead": 1}]}
+        EV.ask_json = stand_json([leads, match, found])
+        r = Stand([("Lead 1: found [S1]. Lead 2: not found.", [lead_page])])
+        store = EV.load_store(None, "nuclear restarts and uprates", "US")
+        EV.add_event(store, dict(VISTRA))
+        log = []
+        got = EV.blind_check(r, "nuclear restarts and uprates", "US", store, log.append, today=TODAY, hosts=["energy.gov"])
+        # the reader saw the niche and the span, and no event of the store
+        reader = r.asked[0]
+        self.assertIn("blind reader", reader[0])
+        self.assertNotIn("Vistra", reader[2])
+        self.assertNotIn("2026-01-09", reader[2])
+        self.assertIn("nuclear restarts and uprates", reader[2])
+        # only the leads the store does not hold are searched, on the hosts given
+        self.assertEqual(len(r.researched), 1)
+        self.assertNotIn("Vistra", r.researched[0][1])
+        self.assertIn("Holtec", r.researched[0][1])
+        self.assertEqual(r.researched[0][2], ["energy.gov"])
+        check = store["checks"][-1]
+        self.assertEqual([x["state"] for x in check["leads"]], ["held", "found", "not found"])
+        self.assertEqual(check["leads"][0]["events"][0]["url"], VISTRA["sources"][0]["url"])
+        self.assertEqual((got["leads"], got["leads_found"], got["new"]), (3, 2, 1))
+        # a lead is not a fact: the reader's listing is nowhere in the store
+        self.assertFalse(any("Holtec" in e["what"] for e in store["events"]))
+        self.assertTrue(any(e["date"] == "2026-03-12" for e in store["events"]))
+        self.assertEqual([x["found"] for x in store["leads"] if x.get("blind")], [True, True, False])
+        page = EV.check_markdown(store)
+        self.assertIn("Leads: 3; held by the store 1; found now 1; not found 1.", page)
+        self.assertIn("| 3 | Holtec listed on Nasdaq in September 2026 at USD 17 a share | not found |  |", page)
+        self.assertNotIn("—", page)
+
+    def test_a_store_that_holds_every_lead_searches_nothing(self):
+        leads = {"leads": [{"expect": "Vistra's agreements with Meta", "why": "", "search": ""}]}
+        EV.ask_json = stand_json([leads, {"matches": [{"lead": 1, "events": [1]}]}])
+        r = Stand([])
+        store = EV.load_store(None, "n", "US")
+        EV.add_event(store, dict(VISTRA))
+        EV.blind_check(r, "n", "US", store, lambda *_: None, today=TODAY)
+        self.assertEqual(r.researched, [])
+        self.assertEqual(store["checks"][-1]["leads"][0]["state"], "held")
+
+    def test_no_check_no_page(self):
+        self.assertEqual(EV.check_markdown(EV.load_store(None, "n", "US")), "")
+
+
+T = _load("erw_test_session169_for_17200", "tests", "test_session169.py")
+R = T.R
+
+
+class TheWritersRun(unittest.TestCase):
+    def test_a_kept_companys_own_capital_stays(self):
+        self.assertTrue(R.opens_with_company("Holtec Nuclear Corporation postponed the initial public offering it had announced in July", "Holtec International"))
+        self.assertTrue(R.opens_with_company("Holtec withdrew its initial public offering registration", "Holtec International"))
+        self.assertTrue(R.opens_with_company("Holtec International began loading fuel into the reactor at Palisades", "Holtec International"))
+        self.assertFalse(R.opens_with_company("Constellation closed the Calpine acquisition, creating the largest generator", "Constellation Energy"))
+        self.assertFalse(R.opens_with_company("Holtec began loading fuel into the reactor at Palisades", "Holtec International"))
+        self.assertFalse(R.opens_with_company("The Department of Energy closed a loan to Holtec", "Holtec International"))
+
+    def test_a_month_written_in_its_passage(self):
+        r = T.FakeR(None)
+        r.source("https://www.example.org/dresden", "Walmart and Constellation", cited="In June 2026 Walmart agreed to buy power from Dresden.")
+        r.source("https://www.example.org/later", "A later page", "December 1, 2026", cited="Walmart agreed to buy power from Dresden.")
+        self.assertTrue(R.month_in_passages(r, {"date": "2026-06", "ids": ["S1"]}))
+        self.assertFalse(R.month_in_passages(r, {"date": "2026-12", "ids": ["S2"]}))      # the page's own day does not count
+        self.assertFalse(R.month_in_passages(r, {"date": "2026", "ids": ["S1"]}))
+
+    def test_a_change_from_a_decade_earlier_holds_on_the_series(self):
+        s = {"points": [("2007", 104.0), ("2012", 104.0), ("2015", 99.0), ("2020", 94.0), ("2024", 94.0), ("2025", 94.0)], "unit": "count"}
+        log = []
+        wrong = "The count was 99 at the end of 2015, 5 fewer than a decade earlier, and its highest value was 104 in 2007."
+        self.assertEqual(R.relative_span(wrong, s, log.append, "trend 2 fact"),
+                         "The count was 99 at the end of 2015, and its highest value was 104 in 2007.")
+        self.assertTrue(any("cut" in x for x in log))
+        right = "The US had 94 reactors at the end of 2025, 5 fewer than a decade earlier."
+        self.assertEqual(R.relative_span(right, s), right)
+        self.assertEqual(R.relative_span("The US had 94 reactors at the end of 2025, five fewer than a decade earlier.", s),
+                         "The US had 94 reactors at the end of 2025, five fewer than a decade earlier.")
+        self.assertEqual(R.relative_span("The US had 94 reactors at the end of 2025, 5 more than a decade earlier.", s),
+                         "The US had 94 reactors at the end of 2025.")
+        self.assertEqual(R.relative_span(right, None), right)
+
+    def test_the_year_lists_twenty_at_most(self):
+        self.assertEqual(R.YEAR_MOST, 20)
+
+
+if __name__ == "__main__":
+    unittest.main()

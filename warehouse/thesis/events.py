@@ -970,7 +970,8 @@ def title_of(url):
     path = [p for p in urllib.parse.urlsplit(url or "").path.split("/") if p]
     last = re.sub(r"\.(?:html?|pdf|aspx?|php)$", "", path[-1] if path else "", flags=re.I)
     words = re.sub(r"[-_]+", " ", last).strip()
-    return f"{host_of(url)}: {words}" if words else host_of(url)
+    host = re.sub(r"^www\.", "", host_of(url))
+    return f"{host}: {words}" if words else host
 
 
 def _stand_rows(r, rows, today, log, found_by, run_day, texts):
