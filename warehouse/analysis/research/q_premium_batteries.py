@@ -19,6 +19,7 @@ MATCH = [("premium", "spread", "evening", "peak"), ("texas", "ercot"), ("batter"
 # chain 825 (the laptop's row FV7): the places and the measures this answer covers; a question naming another is refused (engine.pick)
 PLACES = {"texas", "ercot"}
 COVERS = {"price", "premium", "spread"}
+SPANS = True      # chain 840: it reads every year held, so a span to now is its own question
 TABLES = ["ercot_peak_premium_annual", "storage_buildout_monthly"]
 HUB = "HB_BUSAVG"
 CSV_NAME = "erw_2026_research_premium_batteries_texas.csv"
