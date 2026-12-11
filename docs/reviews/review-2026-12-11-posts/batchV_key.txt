@@ -1,0 +1,8 @@
+V1=negative control: batteries (seven of 10 December)
+V2=Christmas lights, as round M (M9)
+V3=control queue
+V4=gasoline fell 15.6%, mended again (M5)
+V5=control Thanksgiving
+V6=map: the price by state, unchanged (M3)
+V7=negative control: gasoline 11 weeks (seven of 10 December)
+V8=Easter, mended again (M4)

@@ -1,0 +1,9 @@
+# Chain 890 model spend (cap USD 4, Samuel's approval of 11 December 2026). One row a run; cost as the loop counts it (ask.ts, spec.json prices). No ledger row was written to the database (--no-ledger), so this file and the run files under runs/c890/ on wip/c890-redteam are the record.
+run,attempts,questions,usd,file
+run_l,L1-L19 and L22-L24,22,2.3584,runs/c890/run_l.json
+run_h,L20-L21,2,0.0484,runs/c890/run_h.json
+run_l2,L25-L26,2,0.1707,runs/c890/run_l2.json
+run_m,M1-M6,6,0.4227,runs/c890/run_m.json
+run_m5b,M5b and M7,2,0.1080,runs/c890/run_m5b.json
+run_g,G1-G4,4,0.3085,runs/c890/run_g.json
+total,,38,3.4167,
