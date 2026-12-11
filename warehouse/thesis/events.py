@@ -1615,6 +1615,10 @@ def effective_rank(e, today=None):
     rank come first)."""
     today = today or dt.date.today()
     span = _day_span(e.get("date") or "")
+    # try 7's run: Holtec's fuel loading at Palisades and a power purchase agreement of 200 MW came in on the same rule;
+    # a deal, a round or a plant's step is no word on where a matter stands: decisions, rules, counts and the rest only
+    if e.get("kind") in (KINDS[0], KINDS[2], KINDS[3], KINDS[4], KINDS[9]):
+        return int(e.get("rank") or 3)
     if int(e.get("rank") or 3) == 2 and span and span[0] >= today - dt.timedelta(days=LATEST_DAYS):
         return 1
     return int(e.get("rank") or 3)

@@ -1377,6 +1377,8 @@ def no_remark_parts(investors):
 
 _QUANTITY_WORDS = {"two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "several", "many", "most", "major", "all",
                    "some", "multiple", "various", "numerous"}
+_STOP_WORDS = {"the", "a", "an", "of", "to", "in", "on", "and", "for", "with", "by", "at", "its", "their", "from", "as", "or", "that",
+               "is", "was", "were", "be", "has", "have", "had", "it", "this", "into", "up", "per", "than", "about"}
 
 
 def one_line_an_event(changed, log):
@@ -1399,7 +1401,20 @@ def one_line_an_event(changed, log):
         # event; and two lines that open with a word of number or quantity followed by the same four words are one event
         if (len(x["date"]) == 7) != (len(y["date"]) == 7) and len(a) >= 6 and a[:6] == b[:6]:
             return True
-        return len(a) >= 5 and len(b) >= 5 and a[0] in _QUANTITY_WORDS and b[0] in _QUANTITY_WORDS and a[1:5] == b[1:5]
+        if len(a) >= 5 and len(b) >= 5 and a[0] in _QUANTITY_WORDS and b[0] in _QUANTITY_WORDS and a[1:5] == b[1:5]:
+            return True
+        # try 7 again: "Most major US grid operators filed proposals on 13 and 16 November" (the model's line, of the 16th)
+        # and "Five grid operators filed proposals on November 13 and 16" (the stage's, of the month), on the same pages: two
+        # lines citing a page in common and sharing four words in a row in lower case, three of them not small words
+        # (both open with the same word, or both with a word of quantity: "Meta signed a power purchase agreement" and
+        # "Google signed a power purchase agreement" on one roundup's page are two events; the four words stand among the
+        # first eight of each)
+        if (a[:1] == b[:1] or (a[:1] and b[:1] and a[0] in _QUANTITY_WORDS and b[0] in _QUANTITY_WORDS)) \
+                and set(x["text"].get("sources") or []) & set(y["text"].get("sources") or []):
+            runs_ = lambda t: {tuple(ws[i:i + 4]) for ws in [re.findall(r"[\w'-]+", t)] for i in range(min(len(ws) - 3, 5))}      # noqa: E731
+            return any(all(w.islower() for w in r_) and sum(w not in _STOP_WORDS for w in r_) >= 3
+                       for r_ in runs_(x["text"]["text"]) & runs_(y["text"]["text"]))
+        return False
 
     for x in changed:
         twin = next((y for y in out if same(x, y)), None)
@@ -2367,6 +2382,22 @@ def unit_figure_off_series(text, s, log, where):
     (two of its title's words), sets a figure from a page beside the chart's own for the same measure, and is not written."""
     pts = [v for _, v in s.get("points") or [] if v is not None]
     unit = clean(s.get("unit", ""))
+    if pts and unit.lower() in ("month", "months"):
+        # chain 875 (reader A of datacenter try 6: "the average time from request to commercial operation had risen to
+        # nearly five years" beside the chart's median of 62.7 months): a duration in years or months, in figures or in
+        # words, that is no value of the series, is a second figure for the same measure
+        number = {w: i for i, w in _SMALL_WORDS.items()}
+        stems = {w[:5] for w in words_of(clean(s.get("title", ""))) if len(w) >= 5} - {"unite", "state", "added", "total", "which", "their", "years", "month"}
+        out = []
+        for i, sent in enumerate(sentences(text)):
+            named = {w[:5] for w in words_of(sent.lower()) if len(w) >= 5} & stems
+            spans = [(float(n) if n[0].isdigit() else number.get(n.lower(), 0)) * (12 if u.lower().startswith("year") else 1)
+                     for n, u in re.findall(r"(?<![\w.,-])(\d+(?:\.\d+)?|one|two|three|four|five|six|seven|eight|nine|ten)\s+(years?|months?)\b", sent, re.I)]
+            if i and len(named) >= 2 and any(x_ and not any(abs(x_ - float(v)) <= 0.5 for v in pts) for x_ in spans):
+                log(f"    {where}: a sentence gives a duration for the series' measure that is no value of its series; not written: {sent[:140]!r}")
+                continue
+            out.append(sent)
+        return " ".join(out)
     if not pts or not unit or unit.lower() in _COUNT_UNITS or len(unit) < 2:
         return text
     stems = {w[:5] for w in words_of(clean(s.get("title", ""))) if len(w) >= 5} - {"unite", "state", "added", "total", "which", "their", "years"}
@@ -3970,6 +4001,11 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
     changed.sort(key=lambda x: x["date"] + "-00" * (2 - x["date"].count("-")), reverse=True)
     players[:], rounds[:] = gone_companies(r, players, rounds, log)
     players[:], rounds[:], changed[:] = out_of_scope(r, niche, sc, players, rounds, changed, log)
+    for row in players:
+        # chain 875 (reader A of datacenter try 6: Georgia Power and Alabama Power, subsidiaries of Southern Company, stood
+        # with a latest round "not disclosed"): a subsidiary raises no round of its own; its cell says so, as a listed one's does
+        if str(row.get("status") or "") == "Subsidiary" and isinstance(row.get("round"), dict) and row["round"].get("missing") == "not_disclosed":
+            row["round"] = "not applicable (a subsidiary)"
     changed[:] = one_line_an_event(changed, log)
     # chain 845 (datacenter run cd09e6: rows of October, February, May, August, March, September in that order): the
     # Capital rows are read newest first, a month alone after the days of that month
@@ -4023,6 +4059,11 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
                               for x in rounds) if w]
         if not hit or (re.search(r"USD|\$", e["text"]["text"]) and any(re.search(rf"\b{re.escape(w)}\b", e["text"]["text"]) for w in heads_)):
             continue      # money to a company the Capital table names is a Capital row, not policy
+        if hit.get("kind") == ev.KINDS[1] and loan_to_company(e["text"]["text"]):
+            # chain 875 (datacenter try 7: the Department of Energy's loan commitment "across Constellation Energy's plants"
+            # stood under Policy, its maker named "Constellation Energy"): a loan to one company is money, not policy
+            log(f"    policy: the year's event of {e['date']} is a loan to one company, not policy; it stays in the year's list: {e['text']['text'][:90]!r}")
+            continue
         if plant_decision(e["text"]["text"], hit.get("kind"), players):
             log(f"    policy: the year's event of {e['date']} is a regulator's decision on one company's plant, not policy; it stays in the year's list: {e['text']['text'][:90]!r}")
             continue
@@ -4052,7 +4093,10 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             # headline is not a document's name; the line is the stage's sentence
             # chain 875 (reader A of datacenter try 6: "interchange.puc.texas.gov: 59142 52 1675838", a name made of a host
             # and the numbers of a file, stood as an action's title): a host's name followed by words is no title
+            # chain 875 (datacenter try 7: "~* TEX>~ PUBL~ 4 Filing Receipt Filed Date - 2026-09-22 09:48:04 AM", a docket's
+            # stamp read as text, stood as a title): marks no title holds, a filing receipt and a clock time are no title
             titled = (len(named.split()) >= 3 and not re.match(r"\d|Federal Register,? Vol", named) and not re.match(r"[\w-]+(?:\.[\w-]+)+: ", named) and not re.search(r"\b[A-Z]{2} \d{5}\b|: [\w%.-]+\.(?:pdf|htm|html)$", named)
+                      and not re.search(r"[~<>{}|^]|\bFiling Receipt\b|\b\d\d:\d\d:\d\d\b", named)
                       and ev.primary_kind(page["url"]) in ("agency or regulator", "grid operator")
                       and not re.search(r"/(?:articles?|news|blog|stories|newsroom|press-releases?)/", page["url"], re.I))
             policy["actions"].append({"date": e["date"], "agency": actor, "title": named if titled else e["text"]["text"], "why": "", "url": page["url"], "read": ""})
@@ -4344,6 +4388,16 @@ def fact_tells(fact, text):
     have = set(_FIVE.findall(fact.lower()))
     figures = ev.quantities(text)
     return len(words & have) >= 0.6 * len(words) and figures <= ev.quantities(fact)
+
+
+_LOAN_TO = re.compile(r"\bloan\b(?:[^.]|\.(?=\d))*?\b(?:to|across|for) (?:the )?(?:[A-Z][\w&.-]+ ){1,3}[A-Z][\w&.-]+'s\b"
+                      r"|\bloan\b(?:[^.]|\.(?=\d))*?\bto (?:[A-Z][\w&.-]+ ){0,2}(?:Energy|Power|Electric|Corp(?:oration)?|Inc|Company|LLC|Cooperative)\b")
+
+
+def loan_to_company(text):
+    """Chain 875: a sentence of a loan, a loan guarantee or a loan commitment to one company, named by its possessive
+    ("across Constellation Energy's plants") or after "to" with a company's word ("to Georgia Power and Alabama Power")."""
+    return bool(_LOAN_TO.search(text or ""))
 
 
 def plant_decision(text, kind, players):

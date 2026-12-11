@@ -561,6 +561,56 @@ class TrySeven(unittest.TestCase):
         self.assertTrue(R.re.match(r"[\w-]+(?:\.[\w-]+)+: ", "interchange.puc.texas.gov: 59142 52 1675838"))
         self.assertFalse(R.re.match(r"[\w-]+(?:\.[\w-]+)+: ", "Order Directing Large Load Interconnection Reforms"))
 
+    def test_a_recent_deal_or_plant_step_is_not_promoted(self):
+        today = dt.date(2026, 12, 11)
+        self.assertEqual(EV.effective_rank({"date": "2026-12-01", "rank": 2, "kind": EV.KINDS[9]}, today), 2)
+        self.assertEqual(EV.effective_rank({"date": "2026-11-12", "rank": 2, "kind": EV.KINDS[0]}, today), 2)
+        self.assertEqual(EV.effective_rank({"date": "2026-11-04", "rank": 2, "kind": EV.KINDS[12]}, today), 1)
+        self.assertEqual(EV.effective_rank({"date": "2026-12-10", "rank": 2, "kind": EV.KINDS[11]}, today), 1)
+
+    def test_a_loan_to_one_company_is_not_policy(self):
+        self.assertTrue(R.loan_to_company("The Department of Energy's Office of Energy Dominance Financing announced a conditional loan "
+                                          "commitment of up to USD 5 billion for nuclear uprates and modernization across Constellation Energy's plants."))
+        self.assertTrue(R.loan_to_company("DOE closed loan guarantees totaling USD 26.5 billion to Georgia Power and Alabama Power."))
+        self.assertFalse(R.loan_to_company("Energy Department Announces Speed to Power Investments Across 26 States."))
+        self.assertFalse(R.loan_to_company("Congress created a loan programme for transmission lines in every state."))
+
+    def test_two_lines_on_one_page_sharing_four_words_are_one(self):
+        logged = []
+        line = lambda d, t, s: {"date": d, "text": {"text": t, "sources": s}}      # noqa: E731
+        out = R.one_line_an_event([
+            line("2026-11-16", "Most major US grid operators filed proposals on 13 and 16 November 2026.", ["S122", "S123"]),
+            line("2026-11", "Five grid operators filed proposals on November 13 and 16 responding to the orders.", ["S122", "S151"]),
+            line("2026-11-04", "Gina Hinojosa won the governor's race and called for a moratorium.", ["S145"]),
+            line("2026-11-17", "The commission resumed reviewing permits after the grid operators filed proposals.", ["S86"]),
+        ], logged.append)
+        self.assertEqual(len(out), 3, [x["text"]["text"] for x in out])
+        self.assertEqual(out[0]["date"], "2026-11-16")
+        self.assertEqual(out[0]["text"]["sources"], ["S122", "S123", "S151"])
+
+    def test_a_filing_stamp_is_no_title(self):
+        pattern = r"[~<>{}|^]|\bFiling Receipt\b|\b\d\d:\d\d:\d\d\b"
+        self.assertTrue(R.re.search(pattern, "~* TEX>~ PUBL~ 4 Filing Receipt Filed Date - 2026-09-22 09:48:04 AM"))
+        self.assertFalse(R.re.search(pattern, "PUCT Approves New ERCOT Process to Manage Electricity Requests from Data Centers"))
+        src = open(os.path.join(ROOT, "warehouse", "thesis", "run.py"), encoding="utf-8").read()
+        self.assertIn(pattern, src)
+
+    def test_a_duration_beside_a_series_of_months_is_a_second_figure(self):
+        logged = []
+        s = {"title": "median months from interconnection request to operation, generation projects", "unit": "month",
+             "points": [("2008-01-01", 21.76), ("2024-01-01", 62.71), ("2025-01-01", 60.8)]}
+        text = ("The median time from interconnection request to operation was 60.8 months in 2025. "
+                "In 2024 the average time from request to commercial operation had risen to nearly five years, against under two years in 2008. "
+                "Projects took 62.7 months from request to operation in 2024.")
+        out = R.unit_figure_off_series(text, s, logged.append, "trend 2 fact")
+        self.assertNotIn("nearly five years", out)
+        self.assertIn("60.8 months in 2025", out)
+        self.assertIn("62.7 months", out)
+
+    def test_a_subsidiary_raises_no_round(self):
+        src = open(os.path.join(ROOT, "warehouse", "thesis", "run.py"), encoding="utf-8").read()
+        self.assertIn('row["round"] = "not applicable (a subsidiary)"', src)
+
     def test_the_stage_lines_are_cut_by_weight_after_the_checks(self):
         src = open(os.path.join(ROOT, "warehouse", "thesis", "run.py"), encoding="utf-8").read()
         self.assertIn('if y["rank"] > 2 or len(have_) >= 80:', src)
