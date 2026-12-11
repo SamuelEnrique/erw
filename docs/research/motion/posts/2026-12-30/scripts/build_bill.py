@@ -1,4 +1,4 @@
-"""Chain 865 (11 December 2026): the year in review. What the average US household paid a month for electricity, the
+"""Chain 865 (11 December 2026): the year in review. What the average US home (a residential customer of a utility) paid a month for electricity, the
 twelve months to September of each year, 2016 to 2026.
 
 A month's average bill is the residential price times residential sales over residential customers, all three from EIA
@@ -61,7 +61,7 @@ def main():
 
     os.makedirs(os.path.dirname(DATA), exist_ok=True)
     with io.open(DATA, "w", encoding="utf-8", newline="\n") as fh:
-        fh.write("# Energy Research Warehouse (ERW), chain 865: the average US household's monthly electricity bill, October to September of each year, 2016 to 2026\n")
+        fh.write("# Energy Research Warehouse (ERW), chain 865: the average US residential customer's monthly electricity bill, October to September of each year, 2016 to 2026\n")
         fh.write("# Source: EIA Form 861M by the ERW tables eia_retail_electricity_prices (%s) and eia_retail_sales_monthly (%s); a month's bill = residential price x residential sales / residential customers, United States\n" % (r_p, r_s))
         fh.write("# Dollars as EIA printed them (2026 months preliminary), not adjusted for inflation. A year = October of the year before to September. Route 2 (awk) agrees to the cent.\n")
         fh.write("year_to_september,usd_a_month,usd_a_year\n")
@@ -72,16 +72,16 @@ def main():
              "tone": "cardinal" if y == 2026 else "mark", "tick": True} for y in YEARS]
     spec = {
         "id": "bill", "kind": "bars", "frames": 300,
-        "title": "The average American household now pays $%.0f a month for electricity, a third more than in 2021" % year[2026],
+        "title": "The average US home now pays $%.0f a month for electricity, %.0f%% more than five years ago" % (year[2026], 100 * (ratio - 1)),
         "titleLines": 3,
         "source": "Source: EIA Form 861M, via ERW (eia_retail_electricity_prices, eia_retail_sales_monthly). Residential revenue a customer, US, the 12 months to September of each year. Not adjusted for inflation.",
         "lead": 2, "yMax": 180,
         "yTicks": [{"v": 0, "label": "$0"}, {"v": 50, "label": "$50"}, {"v": 100, "label": "$100"}, {"v": 150, "label": "$150"}],
-        "ticker": {"prefix": "$", "decimals": 0, "suffix": "", "series": 0, "words": "a month: the average household's\nelectricity bill, 12 months to September"},
+        "ticker": {"prefix": "$", "decimals": 0, "suffix": "", "series": 0, "words": "a month: the average home's\nelectricity bill, 12 months to September"},
         "rows": rows,
         "shapes": {"ig": {"yMax": 165, "yTicks": [{"v": 0, "label": "$0"}, {"v": 50, "label": "$50"}, {"v": 100, "label": "$100"}, {"v": 150, "label": "$150"}],
                           "safeTop": 0, "safeBottom": 140, "scale": 1.15, "titleLines": 4, "tickerScale": 1.1,
-                          "ticker": {"prefix": "$", "decimals": 0, "suffix": "", "series": 0, "words": "a month: the average\nhousehold's electricity bill,\n12 months to September"}}},
+                          "ticker": {"prefix": "$", "decimals": 0, "suffix": "", "series": 0, "words": "a month: the average\nhome's electricity bill,\n12 months to September"}}},
         "facts": {"bill_2026": round(year[2026], 2), "bill_2025": round(year[2025], 2), "bill_2021": round(year[2021], 2), "up_one_year": round(up_1y, 2),
                   "ratio_2021": round(ratio, 4), "a_year_2026": round(12 * year[2026], 2)},
     }

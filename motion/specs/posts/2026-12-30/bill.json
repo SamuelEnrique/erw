@@ -2,7 +2,7 @@
  "id": "bill",
  "kind": "bars",
  "frames": 300,
- "title": "The average American household now pays $160 a month for electricity, a third more than in 2021",
+ "title": "The average US home now pays $160 a month for electricity, 32% more than five years ago",
  "titleLines": 3,
  "source": "Source: EIA Form 861M, via ERW (eia_retail_electricity_prices, eia_retail_sales_monthly). Residential revenue a customer, US, the 12 months to September of each year. Not adjusted for inflation.",
  "lead": 2,
@@ -30,7 +30,7 @@
   "decimals": 0,
   "suffix": "",
   "series": 0,
-  "words": "a month: the average household's\nelectricity bill, 12 months to September"
+  "words": "a month: the average home's\nelectricity bill, 12 months to September"
  },
  "rows": [
   {
@@ -153,7 +153,7 @@
     "decimals": 0,
     "suffix": "",
     "series": 0,
-    "words": "a month: the average\nhousehold's electricity bill,\n12 months to September"
+    "words": "a month: the average\nhome's electricity bill,\n12 months to September"
    }
   }
  },
