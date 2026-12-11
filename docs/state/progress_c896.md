@@ -26,3 +26,4 @@ Started 21:20 UTC; stops by 22:50 UTC. Session numbers 18000 to 18099 found free
 - Rows for window 1: CA1 (the tip's "solar or hydro"; after 20 December) and CA2 (the method note's Hittinger and Azevedo line). There is no arithmetic row.
 - The code is on `wip/c896-carbon` and lands nothing.
 - Rule 8 was missed once: the first push (the progress note, docs only) went out with no before snapshot. Every later push has its before and after, with 0 differences.
+- 22:01 (18011): pushes 4 (272e7ef9f, deploy success 21:58:14) and 5 (44f16ad88, the verdict's "short-run" and this note's summary, deploy success by 22:00:37). Before them, `c896-before4` (21:53:37); after them, `c896-after5` (22:00:42). `compare`: 0 differences on all 29 pages (expected: docs only). This line's own push has `c896-after5` as its before. Its after is in the chain's last message, not here. The chain ends here, inside its 90 minutes.
