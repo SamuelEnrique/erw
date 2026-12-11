@@ -3554,6 +3554,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
                 policy["actions"].append({"date": p.get("event_date", "")[:10], "agency": p.get("agency", ""), "title": clean(p.get("title", "")),
                                           "why": clean(x.get("why_it_matters", "")), "url": p.get("source_url", ""), "read": clean(rd.get("read", "") or rd.get("plain_read", ""))})
     tim = m1["timing"]
+    leaned_lines = []      # chain 875: the stage's lines the report's Risks or open questions lean on (date, pages)
     if getattr(r, "year_events", None):
         # chain 845 (nuclear try 5's own list: asked for every first-rank line of the stage, the model left out a loan
         # commitment of USD 4.2 billion and an agreement the companies' table names): the stage's lines of the first
@@ -3577,14 +3578,25 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
         # chain 875 (both readers of nuclear try 6: "the year's list leaves out events the report itself relies on": the
         # NRC's chilled work environment finding at Palisades stood in Risks and in no line of the list): a stage line of
         # any rank whose page a Risks row or an open question cites is added as well
-        leaned = {i for x in (m2.get("risks") or {}).get("risks") or [] for i in x.get("sources") or []} \
-            | {i for q in m1.get("open_questions") or [] for i in q.get("sources") or []}
+        # (the row shares at least three of the line's own common words, not names: the same page also told of an
+        # inspection that found no violation, which no row leaned on)
+        leaned = {}
+        for x in (m2.get("risks") or {}).get("risks") or []:
+            for i in x.get("sources") or []:
+                leaned[i] = leaned.get(i, "") + " " + " ".join(str(x.get(k_) or "") for k_ in ("risk", "how_it_breaks_the_thesis", "not_known"))
+        for q in m1.get("open_questions") or []:
+            for i in q.get("sources") or []:
+                leaned[i] = leaned.get(i, "") + " " + str(q.get("question") or "") + " " + str(q.get("why_open") or "")
+        common = lambda t: set(re.findall(r"\b[a-z]{5,}\b", t or ""))      # noqa: E731  lower-case words: no names
         leaned_ = 0
         for y in sorted(r.year_events, key=lambda y: (y["rank"], [-ord(c) for c in y["date"]])):
-            if y["rank"] <= 2 or len(have_) >= 22 or held_(y) or not set(y["ids"]) & leaned or len(y["date"]) < 7:
+            if y["rank"] <= 2 or len(have_) >= 26 or held_(y) or len(y["date"]) < 7:
+                continue
+            if not any(len(common(y["what"]) & common(leaned[i])) >= 3 for i in y["ids"] if i in leaned):
                 continue
             extra_.append({"date": y["date"], "what": y["what"], "sources": list(y["ids"])})
             have_.append((y["date"], set(y["ids"])))
+            leaned_lines.append((y["date"], set(y["ids"])))
             leaned_ += 1
         if extra_:
             log(f"    last twelve months: {len(extra_)} lines of the stage's first and second rank were not in the model's list; added before the checks"
@@ -3761,6 +3773,10 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
     rounds[:] = one_row_a_round(rounds, log)
     F = lambda x: x if x["text"] != "not confirmed" else {"text": "", "sources": x["sources"]}      # noqa: E731  a head sentence of which nothing is confirmed is not shown
     by_src = {x["id"]: x for x in r.sources.values()}
+    # chain 875: a line the Risks or open questions lean on weighs as a dated sentence of a Risk does
+    for x in changed:
+        if any(x["date"][:7] == d_[:7] and ids_ & set(x["text"].get("sources") or []) for d_, ids_ in leaned_lines):
+            weighty.add((x["date"], x["text"]["text"]))
     timing = {"stage": tim["stage"], "text": F(T(w.get("timing", ""), sorted({i for e in tim["evidence"] for i in e["sources"]}), "timing")),
               "evidence": kept([T(e["text"], e["sources"], "timing evidence") for e in tim["evidence"] if keep(e["sources"])
                                 and (not re.search(r"\d", e.get("text", "")) or any(tb.established((by_src.get(i) or {}).get("url")) for i in keep(e["sources"])))]),
