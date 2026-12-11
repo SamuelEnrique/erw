@@ -274,3 +274,16 @@ The Research page, on Friday's path, prints the result of sixty test questions a
 | i06, i08, i11, s09: written cards | 8,927 MW approved; 8,406 MW out on average, 8,877 MW in 2025, 22,175 MW on the worst day; USD 32.88 at the November 2026 auction against USD 28.32 |
 
 Not worked: the split of ERCOT's battery queue by ERCOT's own stage (d02) and California's count of 313 units (s04).
+
+## The ten stored cards on the Research page: nine worked by hand (main at `be4ae516e`, 02:11 UTC 11 December)
+
+The ten cards the page shows without any typing (`site/data/research/answers.json`). Five were worked at 00:40 UTC (`runs/c845/head10_hand.py`: the premium and the batteries, the nuclear year, the allowance, gas in storage) and the crude card at 01:55. The four left were worked now (`runs/c845/head19_hand.py`):
+
+| Card | Its figures | By hand, from the table |
+|---|---|---|
+| The same flat load, cheapest and dearest grid | 8,166 hours from 1 January 2026; SPP USD 31.32, CAISO USD 31.73, ERCOT USD 34.21, USD 2.89 apart; hubs from USD 28.33 (SPP South) to USD 34.32 (SPP North), USD 5.99 apart | 8,166 hours that all five hubs hold; 31.323, 31.730, 34.211, 2.888; 28.326 and 34.320, 5.994 |
+| US spending on data center construction | USD 63,043 million over September 2025 to August 2026 against USD 45,532 million, +38.46%; USD 1,797 million in 2014, USD 49,737 million in 2025 | the same five figures, twelve months each |
+| How much of Texas's approved large load draws at its peak | 3,675 of 8,927 MW (41.17%) in the report of 2026-06-19; 3,441 of 6,874 MW (50.06%) in that of 2025-05-28; 12 reports | the same, 12 reports |
+| Where curtailment rose fastest | CAISO 5,628,407 MWh over December 2025 to November 2026 against 3,435,093, +63.85%; SPP 13,228,525 against 15,623,140, -15.33% | the same |
+
+**Nine of the ten are right in every figure worked.** Not worked by hand: "Where a Texas 2-hour battery earns half its revenue" (178 of 730 discharge hours), which needs the battery's dispatch and not a sum.
