@@ -273,7 +273,7 @@ The Research page, on Friday's path, prints the result of sixty test questions a
 | c06: CAISO's curtailment in 2025 | solar 3,482,322.88 MWh, wind 283,304.995 MWh, twelve months |
 | i06, i08, i11, s09: written cards | 8,927 MW approved; 8,406 MW out on average, 8,877 MW in 2025, 22,175 MW on the worst day; USD 32.88 at the November 2026 auction against USD 28.32 |
 
-Not worked: the split of ERCOT's battery queue by ERCOT's own stage (d02) and California's count of 313 units (s04).
+Not worked then: the split of ERCOT's battery queue by ERCOT's own stage (d02) and California's count of 313 units (s04). Worked at 02:49 UTC (`runs/c845/head28_hand.py`), both right: 622 projects, 118,986.16 MW "Active" and 193 projects, 33,402.73 MW "IA Signed"; 313 operating units in California, 312 with an energy figure; and the sentence's comparison holds to the decimal, CAISO's 17,265.5 MW being California's 16,507.6 MW plus 11 batteries in Arizona and Nevada inside CAISO's balancing authority (1,374.0 MW) less 10 in California outside it (616.1 MW).
 
 ## The ten stored cards on the Research page: nine worked by hand (main at `be4ae516e`, 02:11 UTC 11 December)
 
