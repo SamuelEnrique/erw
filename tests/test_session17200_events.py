@@ -497,6 +497,20 @@ class TryNine(unittest.TestCase):
         self.assertEqual(R.expectation_end(R._EXPECT.search("expected in Q1 2027")), dt.date(2027, 3, 31))
         self.assertEqual(R.expectation_end(R._EXPECT.search("due by December 2026")), dt.date(2026, 12, 31))
 
+    def test_a_page_the_stage_read_dates_its_row(self):
+        class Run:
+            sources = {"https://www.datacenterdynamics.com/en/news/voltagrid-raises-1bn/": {
+                "id": "S102", "url": "https://www.datacenterdynamics.com/en/news/voltagrid-raises-1bn/", "page_age": "", "retrieved": "2026-12-11",
+                "cited": ["VoltaGrid has raised $1 billion in investment from Blackstone Tactical Opportunities and Halliburton"]}}
+        R._STAGE_PAGES.clear()
+        self.assertEqual(R.page_dates(Run(), ["S102"]), set())
+        R._STAGE_PAGES["https://www.datacenterdynamics.com/en/news/voltagrid-raises-1bn/"] = (
+            "VoltaGrid raises $1bn from Blackstone and Halliburton\nAcquires manufacturing partner Propell\nMay 12, 2026\nBy Zachary Skidmore\n")
+        try:
+            self.assertEqual(R.page_dates(Run(), ["S102"]), {"2026-05-12"})
+        finally:
+            R._STAGE_PAGES.clear()
+
     def test_a_stage_two_parts_apart_is_not_clear(self):
         src = open(os.path.join(ROOT, "warehouse", "thesis", "run.py"), encoding="utf-8").read()
         self.assertIn('stage_ = "not clear from the sources"', src)

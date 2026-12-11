@@ -1631,7 +1631,9 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
     if events_from:
         ev_store = ev.load_store(events_from)
         ev.told_by_its_maker(ev_store, ev.sibling_stores(events_from), log)      # in this run's copy only: the store's file is not written
-        offered = ev.register(r, ev_store, today, pages=ev.load_pages(events_from))
+        _STAGE_PAGES.clear()
+        _STAGE_PAGES.update(ev.load_pages(events_from))      # chain 875: the pages the stage read, for the days they carry
+        offered = ev.register(r, ev_store, today, pages=_STAGE_PAGES)
         block = ev.notes_block(offered, ev_store)
         log(f"  the year's events: {len(offered)} of the store's {len(ev_store.get('events') or [])} offered (rank 1: {sum(1 for e in offered if e['rank'] == 1)}); "
             f"store {os.path.relpath(events_from, ROOT) if os.path.isabs(events_from) else events_from}")
@@ -2724,7 +2726,15 @@ def page_dates(r, ids):
                 out.add((dt.date.fromisoformat(str(s["retrieved"])[:10]) - dt.timedelta(days=int(m.group(1)))).isoformat())
             except ValueError:
                 pass
+        # chain 875 (datacenter try 6: VoltaGrid's raise lost its Capital row, "no cited source dates it", while its page
+        # as the stage read it carries "May 12, 2026" under the headline): the dateline of the page the stage read whole
+        day = ev.dateline(_STAGE_PAGES.get(s.get("url") or "", ""))
+        if day:
+            out.add(day)
     return out
+
+
+_STAGE_PAGES = {}      # chain 875: {url: text} of the pages the events stage read for this run's store (events.load_pages)
 
 
 def own_days(r, ids):
@@ -4821,6 +4831,9 @@ def assemble_again(path, log, repull=False):
     r.sources, r.erw, r.log = st["sources"], st["erw"], log
     r.scope_record = st.get("scope_check") or {}      # chain 825: the scope check's answers, used again with no model
     r.status_found = st.get("status_pass") or {}      # chain 845: what the status pass read on a page, used again
+    _STAGE_PAGES.clear()
+    if st.get("events_from") and os.path.exists(st["events_from"]):
+        _STAGE_PAGES.update(ev.load_pages(st["events_from"]))      # chain 875: the pages the stage read, for the days they carry
     r.year_events = [e for e in st.get("year_events") or [] if "date" in e and "ids" in e]      # chain 845: the events the run's list was ranked by
     if not r.year_events and st.get("events_from") and os.path.exists(st["events_from"]):
         # run 5e0157 kept the offered series under this key by a slip of a name: the store itself is read again
