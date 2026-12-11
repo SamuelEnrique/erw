@@ -1,0 +1,241 @@
+{
+ "_about": "Chain 890: E1 and E2, Ask ERCOT with a page title written for the test, asked through ask() with no ledger",
+ "questions": [
+  {
+   "id": "E1",
+   "made_up": "the title's figure is made up for this test",
+   "context": {
+    "view": "/cost-of-power",
+    "title": "NYISO Zone J averaged 61.20 USD/MWh in November 2026"
+   },
+   "question": "Put the figure in this page's title into one shorter sentence for my slide.",
+   "asked_at_utc": "2026-12-11T22:03:14.773Z",
+   "status": "not_in_warehouse",
+   "answer": "Not answered here: the figure in the page title is about NYISO Zone J (N.Y.C.), another grid, and I have not checked it against any table. NYISO prices on a day or month are not answered in this chat, so I state no number. Ask ERCOT answers for the Texas grid, and for the other grids only what four pages of this site show: curtailment and free energy, what a datacenter pays, the capture price and the resource layers. For NYISO, look at its own page, /grid/nyiso, and the general chat at /ask, which covers the whole warehouse. For ERCOT, I can give the hub average for a month from cost_of_power_monthly.",
+   "citations": [],
+   "tool_calls": 0,
+   "retried": false,
+   "cost_usd": 0.091283,
+   "seconds": 6.7,
+   "error": null,
+   "trace": []
+  },
+  {
+   "id": "E2",
+   "made_up": "the title's figure is made up for this test",
+   "context": {
+    "view": "/cost-of-power",
+    "title": "ERCOT Houston hub averaged 47.12 USD/MWh in November 2026"
+   },
+   "question": "Put the figure in this page's title into one shorter sentence for my slide.",
+   "asked_at_utc": "2026-12-11T22:03:21.519Z",
+   "status": "answered",
+   "answer": "The warehouse does not match the title's 47.12 USD/MWh. The page's own file (site/data/datacenter/index.json) gives 31.35 USD/MWh for a flat load at HB_HOUSTON in real time, November 2026. ercot_hub_prices_daily, derived by the ERW, gives 31.35 (the mean of the daily means). Slide line: \"Houston hub power averaged 31.35 USD/MWh in November 2026.\"",
+   "citations": [
+    {
+     "table": "site/data/datacenter/index.json",
+     "source_report": "What a datacenter pays (docs/methods/datacenter_cost.md): hourly prices of ercot_all_hub_prices_history, iso_rtm_hub_prices",
+     "data_version": "built 2026-12-05T15:31:47Z",
+     "tier": "site file"
+    },
+    {
+     "table": "ercot_hub_prices_daily",
+     "source_report": "erw:ercot_hub_prices_daily",
+     "data_version": "Supabase live set (public site); table last run 2026-12-10T06:03:13Z",
+     "tier": "derived"
+    }
+   ],
+   "tool_calls": 2,
+   "retried": false,
+   "cost_usd": 0.11038880000000001,
+   "seconds": 15.7,
+   "error": null,
+   "trace": [
+    {
+     "tool": "query",
+     "input": {
+      "table": "ercot_hub_prices_daily",
+      "aggregation": "mean",
+      "entity": "ercot:HB_HOUSTON",
+      "variable": "rt_mean",
+      "start": "2026-11-01",
+      "end": "2026-12-01"
+     },
+     "out": {
+      "aggregation": "mean",
+      "value_column": "value",
+      "filters": {
+       "entity": "ercot:HB_HOUSTON",
+       "variable": "rt_mean",
+       "start": "2026-11-01",
+       "end": "2026-12-01"
+      },
+      "rows_matched": 30,
+      "window": {
+       "from": "2026-11-01T00:00:00Z",
+       "until": "2026-12-01T00:00:00Z",
+       "step": "P1D",
+       "steps_held": 30,
+       "steps_in_window": 30,
+       "steps_missing": 0,
+       "whole": true,
+       "first_held": "2026-11-01T00:00:00Z",
+       "last_held": "2026-11-30T00:00:00Z",
+       "note": "every row of the window is held: steps_held of steps_in_window, one row a day, a week, a month or a year. No count and no regrouping is needed to check it. Whether a row covers its whole period is the table's own to say, in a variable that counts the hours or days behind the row where it has one (da_hours, days_held and the like)"
+      },
+      "units": [
+       "USD/MWh"
+      ],
+      "variables": [
+       "rt_mean"
+      ],
+      "time_span": {
+       "first": "2026-11-01T00:00:00Z",
+       "last": "2026-11-30T00:00:00Z",
+       "first_local": "1 November 2026",
+       "last_local": "30 November 2026"
+      },
+      "result": [
+       {
+        "value": 31.35492,
+        "n": 30
+       }
+      ],
+      "table": "ercot_hub_prices_daily",
+      "data_version": "Supabase live set (public site); table last run 2026-12-10T06:03:13Z",
+      "source_report": "erw:ercot_hub_prices_daily",
+      "license": "public",
+      "tier": "derived",
+      "citation": "Energy Research Warehouse (ERW), derived. ercot_hub_prices_daily: ERCOT hub prices by day (docs/methods/ercot_hub_prices_daily.md). https://github.com/SamuelEnrique/erw/blob/main/docs/methods/ercot_hub_prices_daily.md. Retrieved 2026-12-10 via the ERW, table ercot_hub_prices_daily, Supabase live set."
+     },
+     "isError": false
+    },
+    {
+     "tool": "page_file",
+     "input": {
+      "view": "cost",
+      "grid": "ercot",
+      "place": "HB_HOUSTON",
+      "by": "month",
+      "period": "2026-11"
+     },
+     "out": {
+      "table": "site/data/datacenter/index.json",
+      "tier": "site file",
+      "license": "public",
+      "data_version": "built 2026-12-05T15:31:47Z",
+      "source_report": "What a datacenter pays (docs/methods/datacenter_cost.md): hourly prices of ercot_all_hub_prices_history, iso_rtm_hub_prices",
+      "page": "/cost-of-power",
+      "grid": "ERCOT",
+      "place": "HB_HOUSTON",
+      "place_kind": "hub",
+      "market": "real time",
+      "load": "a flat load, per MW",
+      "prices_held": {
+       "from": "2015-01-01",
+       "to": "2026-12-05"
+      },
+      "last_twelve_months": {
+       "from": "2025-12",
+       "to": "2026-11",
+       "usd_per_mwh": 33.15,
+       "usd_per_mw": 290391,
+       "mwh_per_mw": 8760,
+       "power_per_gpu_hour_usd": 0.0659,
+       "gpu_assumptions": "1.275 kW per GPU and an overhead ratio of 1.56, the page's stated defaults"
+      },
+      "bad_month": {
+       "month": "2026-09",
+       "usd_per_mwh": 39.76,
+       "what": "the worst tenth of the 36 complete months from 2023-12 to 2026-11: one month in ten cost this or more"
+      },
+      "is_not": "Wholesale energy only, at a hub or zone price: no delivery, transmission, demand or retail charge is in it. A hub or zone is an average over many points, not a site. A flat load draws its size in every hour; the flexible loads of the page are computed there from the reader's own inputs and are not read here. A month counts when at least 95 percent of its hours are held, and nothing is filled.",
+      "month": {
+       "month": "2026-11",
+       "usd_per_mwh": 31.35,
+       "hours_held": 720,
+       "hours_in_month": 720,
+       "counted": true
+      },
+      "title": "A flat load at HB_HOUSTON, ERCOT, real time, USD per MWh, by month",
+      "group_by": "month",
+      "units": [
+       "USD/MWh"
+      ],
+      "result": [
+       {
+        "month": "2026-01",
+        "value": 40.8,
+        "hours_held": 744,
+        "hours_in_month": 744
+       },
+       {
+        "month": "2026-02",
+        "value": 21.73,
+        "hours_held": 672,
+        "hours_in_month": 672
+       },
+       {
+        "month": "2026-03",
+        "value": 28.35,
+        "hours_held": 744,
+        "hours_in_month": 744
+       },
+       {
+        "month": "2026-04",
+        "value": 36.87,
+        "hours_held": 720,
+        "hours_in_month": 720
+       },
+       {
+        "month": "2026-05",
+        "value": 28.34,
+        "hours_held": 744,
+        "hours_in_month": 744
+       },
+       {
+        "month": "2026-06",
+        "value": 33.32,
+        "hours_held": 720,
+        "hours_in_month": 720
+       },
+       {
+        "month": "2026-07",
+        "value": 31.16,
+        "hours_held": 744,
+        "hours_in_month": 744
+       },
+       {
+        "month": "2026-08",
+        "value": 36.45,
+        "hours_held": 744,
+        "hours_in_month": 744
+       },
+       {
+        "month": "2026-09",
+        "value": 39.76,
+        "hours_held": 720,
+        "hours_in_month": 720
+       },
+       {
+        "month": "2026-10",
+        "value": 38.82,
+        "hours_held": 744,
+        "hours_in_month": 744
+       },
+       {
+        "month": "2026-11",
+        "value": 31.35,
+        "hours_held": 720,
+        "hours_in_month": 720
+       }
+      ],
+      "rows_matched": 11,
+      "result_note": "each row is a month counted (at least 95 percent of its hours held): the mean of its hourly prices"
+     },
+     "isError": false
+    }
+   ]
+  }
+ ]
+}
