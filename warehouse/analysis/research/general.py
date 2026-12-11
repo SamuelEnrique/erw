@@ -65,11 +65,30 @@ def about_energy(question):
 # ----------------------------------------------------------------------------------------------------------------------
 # the planner
 # ----------------------------------------------------------------------------------------------------------------------
-def plan(question, out_json, step="site_ask", left=None, node="node", timeout=300):
+# chain 860 (session 16425), for the owner's ruling: a question that names one grid by its own name (not a state) is
+# planned with Ask's tools scoped to that grid (lib/chat/tools.ts scopeOf, the /ask?grid= path): the planner lists and
+# reads that grid's tables only, which halved Ask's first example (USD 0.170 to 0.091, the same 8,927 MW). A scoped
+# question the planner does not answer is asked again over every table (both costs counted). RESEARCH_GENERAL_SCOPE=off
+# turns it off.
+GRID_WORDS = {"ercot": r"\bERCOT\b", "caiso": r"\bCAISO\b", "pjm": r"\bPJM\b", "miso": r"\bMISO\b", "spp": r"\bSPP\b",
+              "nyiso": r"\bNYISO\b", "isone": r"\bISO-NE\b|\bISO New England\b"}
+
+
+def grid_of(question):
+    """The one grid a question names by its own name, or None (none, or more than one)."""
+    if os.environ.get("RESEARCH_GENERAL_SCOPE", "on") == "off":
+        return None
+    hits = [g for g, w in GRID_WORDS.items() if re.search(w, question or "")]
+    return hits[0] if len(hits) == 1 else None
+
+
+def plan(question, out_json, step="site_ask", left=None, node="node", timeout=300, grid=None):
     """Run the planner on one question; its JSON (question, status, answer, citations, trace, cost_usd, seconds)."""
     cmd = [node, "--import", REGISTER, os.path.relpath(SCRIPT, SITE), "--question", question, "--out", os.path.abspath(out_json), "--step", step]
     if left is not None:
         cmd += ["--left", f"{left:.4f}"]
+    if grid:
+        cmd += ["--grid", grid]
     got = subprocess.run(cmd, cwd=SITE, capture_output=True, text=True, timeout=timeout, encoding="utf-8", errors="replace")
     if not os.path.exists(out_json):
         raise RuntimeError(f"the planner wrote nothing (exit {got.returncode}): {got.stderr.strip()[-300:]}")
@@ -82,13 +101,13 @@ def plan(question, out_json, step="site_ask", left=None, node="node", timeout=30
 # ----------------------------------------------------------------------------------------------------------------------
 # the warehouse's own copy
 # ----------------------------------------------------------------------------------------------------------------------
-def tools_module(in_dir=None):
+def tools_module(in_dir=None, grid=None):
     os.environ["ASK_HOLD"] = "on"
     if in_dir:
         os.environ["ERW_DATA_DIR"] = in_dir
     sys.path.insert(0, os.path.join(ROOT, "warehouse", "chat"))
     import tools  # noqa: E402
-    tools.set_scope(None)
+    tools.set_scope(grid)   # chain 860: the planner's reads again, scoped as they were planned
     return tools
 
 
@@ -298,7 +317,7 @@ def refusal(question, words, planner=None, kind="refused"):
             "refusal": words, "source_line": "", "tables": [], "computed_at": now_iso(), "method": common.METHOD_URL, "question": question,
             "path": "general", "general": {"kind": kind}}
     if planner:
-        card["general"].update({k: planner.get(k) for k in ("status", "cost_usd", "seconds", "tool_calls", "model", "question_id", "step")})
+        card["general"].update({k: planner.get(k) for k in ("status", "cost_usd", "seconds", "tool_calls", "model", "question_id", "step", "grid", "scoped_first")})
     return card
 
 
@@ -361,7 +380,17 @@ def answer(question, in_dir=None, out_dir=None, step="site_ask", left=None, plan
     work = out_dir or os.path.join(ROOT, "runs", "research_general")
     os.makedirs(work, exist_ok=True)
     tag = hashlib.sha1(question.encode()).hexdigest()[:8]
-    p = planned or plan(question, os.path.join(work, f"planner_{tag}.json"), step=step, left=left)
+    if planned:
+        p = planned
+    else:
+        grid = grid_of(question)
+        p = plan(question, os.path.join(work, f"planner_{tag}.json"), step=step, left=left, grid=grid)
+        if grid and p.get("asked", True) and p.get("status") != "answered":
+            first = float(p.get("cost_usd") or 0)
+            log(f"research general: scoped to {grid}, the planner {p.get('status')} (USD {first:.4f}); asked again over every table")
+            p = plan(question, os.path.join(work, f"planner_{tag}_all.json"), step=step, left=None if left is None else left - first)
+            p["cost_usd"] = float(p.get("cost_usd") or 0) + first
+            p["scoped_first"] = {"grid": grid, "cost_usd": first}
     if not p.get("asked", True):
         return refusal(question, "Not answered: the day's spending limit for typed questions is reached; " + str(p.get("why") or ""), p, kind="limit")
     usd, secs = float(p.get("cost_usd") or 0), p.get("seconds")
@@ -372,7 +401,7 @@ def answer(question, in_dir=None, out_dir=None, step="site_ask", left=None, plan
             words = "The warehouse could not answer this with numbers it can trace to its tables, so no figure is shown."
         return refusal(question, words, p, kind="planner " + str(p.get("status")))
     askpy = ask_mod()
-    tools = tools_module(in_dir)
+    tools = tools_module(in_dir, p.get("grid"))
     reads = reads_of(p.get("trace"))
     if not reads:
         return refusal(question, "The planner answered without reading a table's rows, so the answer cannot be shown in Research's form.", p, kind="no read")
@@ -483,7 +512,7 @@ def answer(question, in_dir=None, out_dir=None, step="site_ask", left=None, plan
             "csv_name": csv_name, "csv_text": text, "python_file": py_text, "do_file": do_text,
             "downloads": {"csv": csv_name, "python": f"research_{tag}.py", "stata": f"research_{tag}.do"},
             "reproduced": {"python": compared, "python_all_matched": all_matched, "stata": "not run here (no Stata on this machine)"},
-            "path": "general", "general": {"kind": "answered", "reads": reads, **{k: p.get(k) for k in ("status", "cost_usd", "seconds", "tool_calls", "model", "question_id", "step")},
+            "path": "general", "general": {"kind": "answered", "reads": reads, **{k: p.get(k) for k in ("status", "cost_usd", "seconds", "tool_calls", "model", "question_id", "step", "grid", "scoped_first")},
                                            "flag": [x for x in (f"cost USD {usd:.3f}, over USD {FLAG_USD}" if usd > FLAG_USD else "",
                                                                  f"took {secs} s, over {FLAG_SECONDS} s" if (secs or 0) > FLAG_SECONDS else "") if x]}}
     with open(os.path.join(work, f"research_{tag}.json"), "w", encoding="utf-8", newline="\n") as f:
