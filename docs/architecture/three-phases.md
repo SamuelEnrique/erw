@@ -4,7 +4,7 @@ Energy Research Warehouse (ERW), chain 895, session 17900. Written on 11 Decembe
 
 The framework is Samuel's. Phase 1 is harmonization: every source cleaned into one standard, with source, read time, vintage and license on every row. Phase 2 is the context layer: one record that the tools, the Python package and the AI all read, and no number without its query. Phase 3 is the research agent: a decision answered in dollars and tons, with the file that reproduces it.
 
-**How the counts were read.** Every count of the ERW below was read from this repository on 11 December 2026, at the commit this file was pushed on. `docs/architecture/three_phases_count.py` prints every one of them again, and `docs/architecture/three_phases_count.txt` is its output on the day. The registers are `warehouse/metadata/coverage.csv` (last written at 17:17 UTC that day), `warehouse/metadata/sources.csv` and `warehouse/metadata/paused_sources.csv`. The census of provenance on every row reads `warehouse/metadata/variables/` (one file a table, each column with its count of empty cells, read from the tables between 20 and 30 November 2026). Its row shares are of the rows those files counted (170,214,558 public rows), not of today's register (176,574,211).
+**How the counts were read.** Every count of the ERW below was read from this repository on 11 December 2026, with `warehouse/metadata/coverage.csv` at its commit 864637d5c. `docs/architecture/three_phases_count.py` prints every one of them again, and `docs/architecture/three_phases_count.txt` is its output on the day. The registers are `warehouse/metadata/coverage.csv` (last written at 17:17 UTC that day), `warehouse/metadata/sources.csv` and `warehouse/metadata/paused_sources.csv`. The census of provenance on every row reads `warehouse/metadata/variables/` (one file a table, each column with its count of empty cells, read from the tables between 20 and 30 November 2026). Its row shares are of the rows those files counted (170,214,558 public rows), not of today's register (176,574,211).
 
 **How the neighbors were read.** PUDL, Grid Status and the Stanford grid platform are described only from their own public pages, read between 21:21 and 21:29 UTC on 11 December 2026. Every statement carries a marker such as [P2], which is a row of section 6. Words in quotation marks are the page's own. "Not found" means not found on the pages read; section 6 lists them. They are neighbors, and where one is ahead, this says so.
 
@@ -61,12 +61,12 @@ The context layer is one record of the warehouse that every reader takes from: t
 
 ### 2.2 What exists today
 
-- **The package.** `erw` reads every table through three backends: local files, the Supabase live set and Redivis (`package/README.md`). It writes the citation (`erw.cite()`), warns when a table is held under a license, and checks a reader's own file against the standard without sending it anywhere. Its tests are 8 files with 76 test functions (`package/tests/`).
+- **The package.** `erw` reads the warehouse's tables through three backends: local files, the Supabase live set and Redivis (`package/README.md`). It writes the citation (`erw.cite()`), warns when a table is held under a license, and checks a reader's own file against the standard without sending it anywhere. Its tests are 8 files with 76 test functions (`package/tests/`).
 - **A briefing for AI assistants.** `package/llms.txt` lists the tables with their units, periods, licenses and method notes. `package/src/erw/data/codebook.json` carries the codebook inside the package.
 - **The live set.** Supabase holds a small live set, read through row-level security (`warehouse/supabase/live_set.yaml`).
 - **No number without its query, where it is held today.**
   - **The site.** Every number a page draws through `site/components/Num.tsx` carries the table and key it was read from. `site/scripts/check-values.mjs` queries each one again and fails on any difference.
-  - **`/ask`.** It answers from four read-only tools (`list_tables`, `describe_table`, `query`, `compare`), with no free-form SQL. Every number in an answer must appear in a tool result, and every query result carries an id that the answer names (`warehouse/chat/README.md`).
+  - **`/ask`.** It answers from four read-only tools (`list_tables`, `describe_table`, `query`, `compare`), with no free-form SQL. Every number in an answer must appear in a tool result. In its ERCOT profile every query result carries an id, and an answer that rests on a series names the results it rests on (`warehouse/chat/README.md`).
   - **The decision record.** It lists every table it read, with that table's publisher, license and read time (`docs/methods/decision_record.md`).
 - **The release.** Redivis is the warehouse of record. Its released version, `v1.0`, holds one starter table; every other table is in the draft, which cannot be cited (`package/README.md`).
 - **The tests.** `tests/` holds 1,818 test files with 13,220 test functions.
@@ -77,12 +77,12 @@ The context layer is one record of the warehouse that every reader takes from: t
 - **One citable record.** The three backends can hold the same table at different dates, and the one version a figure could cite (`v1.0`) holds one table.
 - **A door for an AI client other than the ERW's own.** The ERW has no public API (`docs/platform-tools.md`, tool 19) and no MCP server: none was found in the repository's code on the day. Its AI readers are its own: `/ask`, Research's planner and Thesis Builder, each in review or internal.
 - **Readers.** Four pages are open to visitors, `/demos`, `/demos/battery`, `/demos/network` and `/demos/datacenter`; the other 87 addresses of `site/lib/release.ts` are in review.
-- **The query beside the number, everywhere.** The check of `Num.tsx` tells the builder that a figure came from its query; it does not show the query to the reader. Only `/ask` and the decision record put the tables in front of the reader.
+- **The query beside the number, everywhere.** The check of `Num.tsx` tells the builder that a figure came from its query; it does not show the query to the reader. Only `/ask`, Research and the decision record put the tables in front of the reader.
 
 ### 2.4 The next three steps
 
 1. Release a Redivis version that holds every public table, so that one version id stands behind every figure. Releasing is a human click after reading the difference (`CLAUDE.md`, non-negotiable 6).
-2. Serve `/ask`'s four read-only tools to outside AI clients as a read-only MCP server, with the same check on every number and each result's id, table, source report and license returned with it.
+2. Serve `/ask`'s four read-only tools to outside AI clients as a read-only MCP server. Each result would carry its id, table, source report, read time and license, so that a client's answer can be checked against it the way `/ask`'s answers are.
 3. Show each figure's query to the reader on the tool pages: the table, the key and the read time that `Num.tsx` already holds, a click away.
 
 ## 3. Phase 3: the research agent
@@ -113,9 +113,9 @@ A person asks a decision in their own words, such as which site, which battery o
 
 ### 3.3 What is missing
 
-- **Dollars and tons together, for any decision.** Only the decision record gives both, and only for battery comparisons and its three worked records.
+- **Dollars and tons together, for any decision.** Only the decision record gives both, and only for the comparisons the battery tab records and its three worked records.
 - **Reach.** The general path's planner reads only the live set. 17 of the 47 answerable test questions were refused, most of them because their tables are on Redivis and not in the live set. A figure the planner works out that no read returns, such as a sum or a share, cannot be shown. The Stata files are written and not run on the data machine.
-- **Readers.** `/internal/research` and `/internal/decisions` open only in the internal view, and no outside reader has used either.
+- **Readers.** `/internal/research` and `/internal/decisions` open only in the internal view, behind its cookie.
 - **The two halves joined.** The decision record gives dollars and tons, and Research gives the files that reproduce an answer. No answer has both yet.
 
 ### 3.4 The next three steps
@@ -181,7 +181,7 @@ The Accelerator's page names it "An integrated platform for grid reliability, af
 - **Phase 1.** "The platform will serve as a near-real-time visualization and decision-support tool, integrating data on electricity generation, transmission, outages, emissions, prices, weather, and demographic characteristics across the United States." [S5] A standard, its sources by name, its provenance and its license were not found on the pages read.
 - **Phase 2.** "By bringing these datasets together in a single interface, users will be able to explore how reliability, affordability, sustainability, and equity vary across regions and over time." [S5] An address, an API, a package or a reader for AI was not found.
 - **Phase 3.** "Beyond visualization, the platform will generate new metrics and insights, including estimates of electricity not served during outages and assessments of investments that can improve reliability, reduce costs, lower emissions, and strengthen resilience." [S5]
-  - Its stated aim reaches phase 3 for the public interest: investments judged on cost and on emissions, which is the ERW's dollars and tons seen from the regulator's side.
+  - Its stated aim reaches phase 3 for the public interest: investments judged on cost and on emissions, which is the ERW's dollars and tons seen from the public interest.
   - It names outages and equity, which the ERW does not measure (`docs/positioning.md`, section 3b.3).
   - "Over time, the project aims to expand globally and become a trusted resource for data-driven energy planning." [S5]
 - **A second project of the same cohort.** It built the Stanford Data Commons, "an open-source platform that combines university data with Google’s Data Commons", which "allows users to query, visualize, and download datasets in real time" [S1].

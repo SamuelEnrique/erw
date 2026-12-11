@@ -1043,3 +1043,12 @@ The ninety questions stored under `site/data/research/` on main (`4ebf80f74`), e
 - Refused, the same class as BW69 (the generation card takes the question and refuses its month): wind "on the Texas grid", "on the Electric Reliability Council of Texas" and "in Texas" in October 2026; solar "on the California ISO", "on the California Independent System Operator" and "on the California grid" in October 2026. "On ERCOT", "in ERCOT", "on CAISO", "on SPP" and "on the Southwest Power Pool" are answered, the same sentence each way.
 - Refused with no reason after "The warehouse holds no table that answers this question as it is asked.": "BESS", "West Texas Intermediate", "gas generators" and "gas plants" ("natural gas generators" and "gas-fired generators" are answered, 84,135 MW in Texas; "batteries" and "energy storage" are answered as battery storage; "WTI", "Brent" and "Henry Hub gas" are answered).
 - Read the same however written: the United States as "the US", "the U.S.", "the USA", "America" and "nationwide"; "the state of Texas"; "solar PV".
+
+## The positioning check's own list of importers, from the portable laptop (chain 895, session 17902, 21:45 UTC 11 December)
+
+`scripts/check_positioning.py` run on main (`3472e2c79`) with no change to the script: 2 failures, both from the script itself, not the document. `docs/positioning.md`, section 5.3, now names both files (pushed in chain 895). A change to code, so a row for window 1, not mended here. It can wait: no page reads it.
+
+| # | Where | What was done | What was seen | What was expected | Before Friday, or can wait | State |
+|---|---|---|---|---|---|---|
+| C895-1 | `scripts/check_positioning.py`, `IMPORTERS` | `python scripts/check_positioning.py` | "FAIL: the files importing gridstatus are [... 'warehouse/analysis/caiso_southern_nodes.py' ...], and the document names" the three connectors only | `IMPORTERS` holds `warehouse/analysis/caiso_southern_nodes.py` too (session 273 added it; it reads CAISO's OASIS prices through the library), as section 5.3 now says | Can wait | requested |
+| C895-2 | `scripts/check_positioning.py`, the search for the hosted service | the same run | "FAIL: code names the hosted Grid Status service or Electricity Maps: site/data/findings_audit.json" | That file is data, not code: it cites Electricity Maps' public "grid in review" pages as earlier reports of a finding's figure, and reads none of its data. Leave `site/data/*.json` out of the search for code, or allow that one file by name | Can wait | requested |
