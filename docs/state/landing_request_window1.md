@@ -700,3 +700,11 @@ The four question files, the general path off, no model call (`runs/c845/read_he
 - **BW33, seen mended:** May, hours of Flex Alerts and noon are no longer taken by the cards for a year, notice-days and a month.
 - **BW34, seen mended, figures right by hand:** both questions go to `battery_states`. By megawatts: Texas 19,805; California 16,508; Arizona 6,888, 76% of 56,772 (43,201 of 56,772 is 76.1%). By energy: California 56,503 MWh; Texas 33,221; Arizona 25,020 of 156,494. California's figures count every row of the file, as the card for one state does (this window's 16,489 MW and 56,454 MWh in the row left out the 38 rows under 1 MW); the words "of 1 MW or more" are gone from the sentence.
 - **Still as filed on this head:** BW32 (the summer 2027 reserve margin, and batteries planned for 2027, refused as forecasts); BW35 (a gas region and a week's withdrawal given the Lower 48's level); BW36 (the fifth state, Palisades, and hours above USD 1,000, which `ercot_hub_price` still takes with the month's mean); the "This card answers" lines of BW27 and of the hours-below-zero sentence.
+
+## Your mends of BW35 and BW36, read on `wip/c840-D` at `d97c1ed09`, from window 2 (chain 845, session 16032, 00:38 UTC 11 December)
+
+The four question files, the general path off, no model call: 7 of 20, 15 of 24, 9 of 24 and 10 of 16 taken by a written answer.
+
+- **BW35, seen mended, figures right by hand** (`runs/c845/head6_hand.py`): South Central 1,318 Bcf in the week of 2025-11-07, 2.6% above a year before (1,285), 5.5% above the mean of the five same weeks before (1,249.6); the Lower 48 "fell from 3,174 to 3,054 billion cubic feet, a net withdrawal of 120 Bcf" in the week of 2026-01-16.
+- **BW36, seen mended:** the fifth state is named (Alaska, 422 thousand barrels a day, after Colorado's 475, as by hand); Palisades goes to the card for reactors on a day ("out of service wholly (768.5 MW out of 768.5)"); hours above USD 1,000 are no longer taken by `ercot_hub_price`.
+- **Open on this head, of this window's rows on Research's written answers: BW32 alone** (the summer 2027 reserve margin and batteries planned for 2027 both refused with "not forecasts", though both are published and held), and the two stale "This card answers" lines (BW27's, and the hours-below-zero sentence of `ercot_hub_price`).
