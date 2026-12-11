@@ -179,13 +179,13 @@ def numbers(rows):
         out = {"days": len(g), "mean_usd": m, "first_day": g[0]["day"], "first_usd": g[0]["usd"], "last_day": g[-1]["day"],
                "last_usd": g[-1]["usd"], "move_usd": round(g[-1]["usd"] - g[0]["usd"], 3), "high_usd": hi["usd"], "high_day": hi["day"],
                "low_usd": lo["usd"], "low_day": lo["day"], "days_before": len(b), "mean_before_usd": sum(b) / len(b) if b else None}
-        out["mean_change_pct"] = round((out["mean_usd"] - out["mean_before_usd"]) / out["mean_before_usd"] * 100, 2) if b else None
+        out["mean_change_pct"] = round((out["mean_usd"] - out["mean_before_usd"]) / out["mean_before_usd"] * 100, 6) if b else None
         return out
     a = next(r for r in rows if r["role"] == "latest")
     b = next(r for r in rows if r["role"] == "year_before")
     m = [r["usd"] for r in rows if r["role"] == "last_30_days"]
     return {"latest_day": a["day"], "latest_usd": a["usd"], "year_before_day": b["day"], "year_before_usd": b["usd"],
-            "change_usd": round(a["usd"] - b["usd"], 3), "change_pct": round((a["usd"] - b["usd"]) / b["usd"] * 100, 2) if b["usd"] else None,
+            "change_usd": round(a["usd"] - b["usd"], 3), "change_pct": round((a["usd"] - b["usd"]) / b["usd"] * 100, 6) if b["usd"] else None,
             "days_30": len(m), "mean_30_usd": sum(m) / len(m)}
 
 
@@ -244,13 +244,13 @@ if (d["role"] == "period").any():      # a month or a year: the mean of its trad
     print("low_usd=%%.3f" %% g["usd"].min())
     if len(b):
         print("mean_before_usd=%%.3f" %% b.mean())
-        print("mean_change_pct=%%.2f" %% ((g["usd"].mean() - b.mean()) / b.mean() * 100))
+        print("mean_change_pct=%%.6f" %% ((g["usd"].mean() - b.mean()) / b.mean() * 100))
     sys.exit(0)
 a = d.loc[d["role"] == "latest", "usd"].iloc[0]
 b = d.loc[d["role"] == "year_before", "usd"].iloc[0]
 print("latest_usd=%%.3f" %% a)
 print("year_before_usd=%%.3f" %% b)
-print("change_pct=%%.2f" %% ((a - b) / b * 100))
+print("change_pct=%%.6f" %% ((a - b) / b * 100))
 print("mean_30_usd=%%.3f" %% d.loc[d["role"] == "last_30_days", "usd"].mean())
 ''' % CSV_NAME
 
@@ -278,7 +278,7 @@ def stata(nhead):
         "scalar b = r(mean)",
         'summarize usd if role == "last_30_days"',
         'display "latest_usd=" %12.3f a',
-        'display "change_pct=" %9.2f (a - b) / b * 100',
+        'display "change_pct=" %9.6f (a - b) / b * 100',
         'display "mean_30_usd=" %12.3f r(mean)',
     ])
 

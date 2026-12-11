@@ -72,7 +72,7 @@ def numbers(rows):
     out = {"seasons": len(pl), "first_season": pl[0]["season_start"], "first_margin_pct": round(pl[0]["reserve_margin_pct"], 4),
            "first_firm_load_mw": round(pl[0]["firm_peak_load_mw"], 1), "first_capacity_mw": round(pl[0]["total_capacity_mw"], 1),
            "last_season": pl[-1]["season_start"], "last_margin_pct": round(pl[-1]["reserve_margin_pct"], 4),
-           "recomputed_first_margin_pct": round((pl[0]["total_capacity_mw"] - pl[0]["firm_peak_load_mw"]) / pl[0]["firm_peak_load_mw"] * 100, 2)}
+           "recomputed_first_margin_pct": round((pl[0]["total_capacity_mw"] - pl[0]["firm_peak_load_mw"]) / pl[0]["firm_peak_load_mw"] * 100, 6)}
     if nl:
         out["first_net_margin_pct"] = round(nl[0]["reserve_margin_pct"], 4)      # chain 840 (BW52): four places, so one rounding when printed
         out["last_net_margin_pct"] = round(nl[-1]["reserve_margin_pct"], 4)
@@ -116,7 +116,7 @@ pl = d[d["hour"] == "peak_load"].sort_values("season_start")
 f = pl.iloc[0]
 print("first_margin_pct=%%.4f" %% f["reserve_margin_pct"])
 print("last_margin_pct=%%.4f" %% pl.iloc[-1]["reserve_margin_pct"])
-print("recomputed_first_margin_pct=%%.2f" %% ((f["total_capacity_mw"] - f["firm_peak_load_mw"]) / f["firm_peak_load_mw"] * 100))
+print("recomputed_first_margin_pct=%%.6f" %% ((f["total_capacity_mw"] - f["firm_peak_load_mw"]) / f["firm_peak_load_mw"] * 100))
 ''' % CSV_NAME
 
 
@@ -130,7 +130,7 @@ def stata(nhead):
         "sort season_start",
         'display "first_margin_pct=" %9.4f reserve_margin_pct[1]',
         'display "last_margin_pct=" %9.4f reserve_margin_pct[_N]',
-        'display "recomputed_first_margin_pct=" %9.2f (total_capacity_mw[1] - firm_peak_load_mw[1]) / firm_peak_load_mw[1] * 100',
+        'display "recomputed_first_margin_pct=" %9.6f (total_capacity_mw[1] - firm_peak_load_mw[1]) / firm_peak_load_mw[1] * 100',
     ])
 
 

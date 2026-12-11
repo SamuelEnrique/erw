@@ -28,7 +28,7 @@
    "subject": "transmission",
    "expect": "answer",
    "question": "How many gigawatts of solar are waiting in ERCOT's interconnection queue right now?",
-   "seconds": 0.7
+   "seconds": 0.6
   },
   {
    "outcome": "answered",
@@ -86,7 +86,7 @@
    "subject": "transmission",
    "expect": "answer",
    "question": "How much power did CAISO import from its neighbours in 2025?",
-   "seconds": 8.1
+   "seconds": 6.7
   },
   {
    "outcome": "answered",
@@ -106,7 +106,7 @@
    "subject": "transmission",
    "expect": "answer",
    "question": "How many MW of gas projects are active in CAISO's queue?",
-   "seconds": 0.7
+   "seconds": 0.6
   },
   {
    "outcome": "for the planner",
@@ -138,7 +138,7 @@
    "subject": "transmission",
    "expect": "answer",
    "question": "How many projects have withdrawn from ERCOT's interconnection queue?",
-   "seconds": 0.9
+   "seconds": 0.8
   },
   {
    "outcome": "refused",
@@ -162,7 +162,7 @@
    "subject": "transmission",
    "expect": "answer",
    "question": "How much electricity did the Southwest Power Pool send to its neighbouring grids in 2024?",
-   "seconds": 4.5
+   "seconds": 4.2
   },
   {
    "outcome": "answered",
@@ -182,7 +182,7 @@
    "subject": "transmission",
    "expect": "answer",
    "question": "How many MW of battery storage are active in the interconnection queue of the Southeast?",
-   "seconds": 1.0
+   "seconds": 0.8
   },
   {
    "outcome": "answered",
@@ -204,7 +204,7 @@
    "subject": "transmission",
    "expect": "answer",
    "question": "Which neighbouring grid did ERCOT exchange the most electricity with in 2025?",
-   "seconds": 5.7
+   "seconds": 4.8
   },
   {
    "outcome": "answered",
@@ -213,9 +213,9 @@
    "numbers": {
     "dam_hours": 8760,
     "rtm_intervals": 35040,
-    "dam_mean_usd": 32.844,
-    "rtm_mean_usd": 32.018,
-    "gap_usd": 0.826,
+    "dam_mean_usd": 32.84373173515982,
+    "rtm_mean_usd": 32.017862157534246,
+    "gap_usd": 0.8258695776255749,
     "rtm_max_usd": 2995.76,
     "rtm_max_interval_utc": "2025-04-07T11:45:00Z",
     "rtm_negative_intervals": 992,
@@ -228,7 +228,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "What was the average real-time price at ERCOT's South hub in 2025?",
-   "seconds": 8.0
+   "seconds": 7.2
   },
   {
    "outcome": "answered",
@@ -269,14 +269,14 @@
     "low_day": "2026-09-01",
     "days_before": 22,
     "mean_before_usd": 67.98545454545454,
-    "mean_change_pct": 67.92
+    "mean_change_pct": 67.916934
    },
    "reproduced": true,
    "id": "q03",
    "subject": "prices",
    "expect": "answer",
    "question": "How did Brent crude's average price in September 2026 compare with September 2025?",
-   "seconds": 0.7
+   "seconds": 0.8
   },
   {
    "outcome": "answered",
@@ -297,7 +297,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "What was the highest day-ahead price at SPP's North hub in 2025?",
-   "seconds": 3.8
+   "seconds": 3.2
   },
   {
    "outcome": "refused",
@@ -329,7 +329,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "What did commercial customers in New Mexico pay for electricity in 2025, in cents per kWh?",
-   "seconds": 1.3
+   "seconds": 1.4
   },
   {
    "outcome": "answered",
@@ -338,9 +338,9 @@
    "numbers": {
     "dam_hours": 744,
     "rtm_intervals": 2976,
-    "dam_mean_usd": 33.313,
-    "rtm_mean_usd": 31.151,
-    "gap_usd": 2.162,
+    "dam_mean_usd": 33.31297043010753,
+    "rtm_mean_usd": 31.150608198924733,
+    "gap_usd": 2.1623622311827937,
     "rtm_max_usd": 344.74,
     "rtm_max_interval_utc": "2026-07-23T03:00:00Z",
     "rtm_negative_intervals": 0,
@@ -353,7 +353,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "Was ERCOT's day-ahead price at the Houston hub above or below real-time on average in July 2026?",
-   "seconds": 4.7
+   "seconds": 5.6
   },
   {
    "outcome": "answered",
@@ -392,7 +392,7 @@
     "year_before_day": "2025-10-31",
     "year_before_usd": 3.57,
     "change_usd": -1.03,
-    "change_pct": -28.85,
+    "change_pct": -28.851541,
     "days_30": 21,
     "mean_30_usd": 2.9699999999999998
    },
@@ -401,7 +401,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "What was the Henry Hub gas price on 2 November 2026?",
-   "seconds": 0.6
+   "seconds": 0.7
   },
   {
    "outcome": "answered",
@@ -413,14 +413,14 @@
     "year_b": 2022,
     "premium_b": 13.68,
     "change_usd": 10.705,
-    "change_pct": 359.83
+    "change_pct": 359.831933
    },
    "reproduced": true,
    "id": "q10",
    "subject": "prices",
    "expect": "answer",
    "question": "How much did the Texas evening price premium change between 2021 and 2022?",
-   "seconds": 0.6
+   "seconds": 0.7
   }
  ]
 }

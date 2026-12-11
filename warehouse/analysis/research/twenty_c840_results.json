@@ -20,10 +20,10 @@
     "year_before_week": "2025-11-28",
     "year_before_kbbl": 427503.0,
     "vs_year_before_kbbl": -5309.0,
-    "vs_year_before_pct": -1.24,
+    "vs_year_before_pct": -1.241863,
     "five_year_avg_kbbl": 428535.4,
     "vs_five_year_kbbl": -6341.4,
-    "vs_five_year_pct": -1.48
+    "vs_five_year_pct": -1.479784
    },
    "reproduced": true,
    "id": "o01",
@@ -48,23 +48,23 @@
     "named_kbbl_d": 3954.0,
     "named_year_before_kbbl_d": 4071.0,
     "countries_not_every_month": 0,
-    "named_share_pct": 62.26,
+    "named_share_pct": 62.257912,
     "top1_country": "Canada",
     "top1_kbbl_d": 3954.0,
-    "top1_share_pct": 62.26,
+    "top1_share_pct": 62.257912,
     "top2_country": "Venezuela",
     "top2_kbbl_d": 683.0,
-    "top2_share_pct": 10.75,
+    "top2_share_pct": 10.754212,
     "top3_country": "Brazil",
     "top3_kbbl_d": 271.0,
-    "top3_share_pct": 4.27
+    "top3_share_pct": 4.267045
    },
    "reproduced": true,
    "id": "o02",
    "subject": "oil",
    "expect": "answer",
    "question": "How much crude oil did the United States import from Canada in the latest month held?",
-   "seconds": 0.7
+   "seconds": 0.8
   },
   {
    "outcome": "answered",
@@ -91,7 +91,7 @@
    "subject": "oil",
    "expect": "answer",
    "question": "What was the average US retail price of regular gasoline in the latest week reported?",
-   "seconds": 0.8
+   "seconds": 0.7
   },
   {
    "outcome": "answered",
@@ -104,24 +104,24 @@
     "year_before_month": "2025-09",
     "year_before_mmcf": 451755.0,
     "year_before_bcf_d": 15.059,
-    "change_pct": 17.88,
+    "change_pct": 17.88403,
     "terminals": 13,
     "top1_where": "Sabine Pass, LA",
     "top1_mmcf": 123156.0,
-    "top1_share_pct": 23.13,
+    "top1_share_pct": 23.125846,
     "top2_where": "Plaquemines, Louisiana",
     "top2_mmcf": 109485.0,
-    "top2_share_pct": 20.56,
+    "top2_share_pct": 20.558749,
     "top3_where": "Corpus Christi, TX",
     "top3_mmcf": 98574.0,
-    "top3_share_pct": 18.51
+    "top3_share_pct": 18.509916
    },
    "reproduced": true,
    "id": "o04",
    "subject": "oil",
    "expect": "answer",
    "question": "How much liquefied natural gas did the United States export in the latest month held?",
-   "seconds": 0.7
+   "seconds": 0.6
   },
   {
    "outcome": "answered",
@@ -133,17 +133,17 @@
     "year_before_week": "2025-11-28",
     "year_before_kbbl": 427503.0,
     "vs_year_before_kbbl": -5309.0,
-    "vs_year_before_pct": -1.24,
+    "vs_year_before_pct": -1.241863,
     "five_year_avg_kbbl": 428535.4,
     "vs_five_year_kbbl": -6341.4,
-    "vs_five_year_pct": -1.48
+    "vs_five_year_pct": -1.479784
    },
    "reproduced": true,
    "id": "o05",
    "subject": "oil",
    "expect": "answer",
    "question": "How did US commercial crude oil stocks in the latest week compare with the same week a year before?",
-   "seconds": 0.8
+   "seconds": 0.7
   },
   {
    "outcome": "answered",
@@ -161,23 +161,23 @@
     "named_kbbl_d": 3954.0,
     "named_year_before_kbbl_d": 4071.0,
     "countries_not_every_month": 0,
-    "named_share_pct": 62.26,
+    "named_share_pct": 62.257912,
     "top1_country": "Canada",
     "top1_kbbl_d": 3954.0,
-    "top1_share_pct": 62.26,
+    "top1_share_pct": 62.257912,
     "top2_country": "Venezuela",
     "top2_kbbl_d": 683.0,
-    "top2_share_pct": 10.75,
+    "top2_share_pct": 10.754212,
     "top3_country": "Brazil",
     "top3_kbbl_d": 271.0,
-    "top3_share_pct": 4.27
+    "top3_share_pct": 4.267045
    },
    "reproduced": true,
    "id": "o06",
    "subject": "oil",
    "expect": "answer",
    "question": "Which countries sent the most crude oil to the United States in the latest month held?",
-   "seconds": 0.7
+   "seconds": 0.6
   },
   {
    "outcome": "answered",
@@ -189,7 +189,7 @@
     "year_before_day": "2025-12-01",
     "year_before_usd": 59.47,
     "change_usd": 27.25,
-    "change_pct": 45.82,
+    "change_pct": 45.821423,
     "days_30": 21,
     "mean_30_usd": 89.25285714285714
    },
@@ -198,7 +198,7 @@
    "subject": "oil",
    "expect": "answer",
    "question": "What was the WTI crude oil spot price on the latest day held?",
-   "seconds": 0.7
+   "seconds": 0.6
   },
   {
    "outcome": "answered",
@@ -273,30 +273,30 @@
     "total_mwh": 4425028526.0,
     "top_group": "natural_gas",
     "top_mwh": 1811003580.11,
-    "top_share_pct": 40.93,
+    "top_share_pct": 40.926371,
     "coal_mwh": 734928491.78,
-    "coal_share_pct": 16.61,
+    "coal_share_pct": 16.608446,
     "hydro_mwh": 241302575.78,
-    "hydro_share_pct": 5.45,
+    "hydro_share_pct": 5.45313,
     "natural_gas_mwh": 1811003580.11,
-    "natural_gas_share_pct": 40.93,
+    "natural_gas_share_pct": 40.926371,
     "nuclear_mwh": 785304392.0,
-    "nuclear_share_pct": 17.75,
+    "nuclear_share_pct": 17.746878,
     "oil_and_other_mwh": 29689740.85,
-    "oil_and_other_share_pct": 0.67,
+    "oil_and_other_share_pct": 0.67095,
     "other_renewables_mwh": 60920254.49,
-    "other_renewables_share_pct": 1.38,
+    "other_renewables_share_pct": 1.37672,
     "solar_mwh": 300302858.97,
-    "solar_share_pct": 6.79,
+    "solar_share_pct": 6.786462,
     "wind_mwh": 461576632.02,
-    "wind_share_pct": 10.43
+    "wind_share_pct": 10.431043
    },
    "reproduced": true,
    "id": "p01",
    "subject": "power",
    "expect": "answer",
    "question": "How much electricity did US wind turbines generate in 2025?",
-   "seconds": 0.9
+   "seconds": 0.8
   },
   {
    "outcome": "answered",
@@ -307,30 +307,30 @@
     "total_mwh": 4425028526.0,
     "top_group": "natural_gas",
     "top_mwh": 1811003580.11,
-    "top_share_pct": 40.93,
+    "top_share_pct": 40.926371,
     "coal_mwh": 734928491.78,
-    "coal_share_pct": 16.61,
+    "coal_share_pct": 16.608446,
     "hydro_mwh": 241302575.78,
-    "hydro_share_pct": 5.45,
+    "hydro_share_pct": 5.45313,
     "natural_gas_mwh": 1811003580.11,
-    "natural_gas_share_pct": 40.93,
+    "natural_gas_share_pct": 40.926371,
     "nuclear_mwh": 785304392.0,
-    "nuclear_share_pct": 17.75,
+    "nuclear_share_pct": 17.746878,
     "oil_and_other_mwh": 29689740.85,
-    "oil_and_other_share_pct": 0.67,
+    "oil_and_other_share_pct": 0.67095,
     "other_renewables_mwh": 60920254.49,
-    "other_renewables_share_pct": 1.38,
+    "other_renewables_share_pct": 1.37672,
     "solar_mwh": 300302858.97,
-    "solar_share_pct": 6.79,
+    "solar_share_pct": 6.786462,
     "wind_mwh": 461576632.02,
-    "wind_share_pct": 10.43
+    "wind_share_pct": 10.431043
    },
    "reproduced": true,
    "id": "p02",
    "subject": "power",
    "expect": "answer",
    "question": "What share of US electricity generation came from natural gas in 2025?",
-   "seconds": 0.8
+   "seconds": 0.7
   },
   {
    "outcome": "answered",
@@ -350,7 +350,7 @@
    "subject": "power",
    "expect": "answer",
    "question": "What was the average US residential retail price of electricity in the latest month held?",
-   "seconds": 1.5
+   "seconds": 1.3
   },
   {
    "outcome": "answered",
@@ -361,30 +361,30 @@
     "total_mwh": 59756928.78,
     "top_group": "natural_gas",
     "top_mwh": 31191303.03,
-    "top_share_pct": 52.2,
+    "top_share_pct": 52.196965,
     "coal_mwh": 6713027.87,
-    "coal_share_pct": 11.23,
+    "coal_share_pct": 11.23389,
     "hydro_mwh": 80004.44,
-    "hydro_share_pct": 0.13,
+    "hydro_share_pct": 0.133883,
     "natural_gas_mwh": 31191303.03,
-    "natural_gas_share_pct": 52.2,
+    "natural_gas_share_pct": 52.196965,
     "nuclear_mwh": 3560753.0,
-    "nuclear_share_pct": 5.96,
+    "nuclear_share_pct": 5.958728,
     "oil_and_other_mwh": 69973.2,
-    "oil_and_other_share_pct": 0.12,
+    "oil_and_other_share_pct": 0.117096,
     "other_renewables_mwh": 100562.16,
-    "other_renewables_share_pct": 0.17,
+    "other_renewables_share_pct": 0.168285,
     "solar_mwh": 8052470.21,
-    "solar_share_pct": 13.48,
+    "solar_share_pct": 13.475375,
     "wind_mwh": 9988834.87,
-    "wind_share_pct": 16.72
+    "wind_share_pct": 16.715777
    },
    "reproduced": true,
    "id": "p04",
    "subject": "power",
    "expect": "answer",
    "question": "How much electricity did Texas generate from solar in the latest month held?",
-   "seconds": 0.8
+   "seconds": 0.7
   },
   {
    "outcome": "answered",
@@ -404,7 +404,7 @@
    "subject": "power",
    "expect": "answer",
    "question": "How many MW of battery storage were operating in Texas in the latest month held?",
-   "seconds": 0.8
+   "seconds": 0.7
   },
   {
    "outcome": "answered",
@@ -424,7 +424,7 @@
    "subject": "power",
    "expect": "answer",
    "question": "How much electricity was sold to commercial customers in Texas in the latest month held?",
-   "seconds": 1.6
+   "seconds": 1.3
   },
   {
    "outcome": "answered",
@@ -444,7 +444,7 @@
    "subject": "power",
    "expect": "answer",
    "question": "What was CAISO's highest hourly demand in 2025, in MW?",
-   "seconds": 9.6
+   "seconds": 9.0
   },
   {
    "outcome": "answered",
@@ -455,25 +455,25 @@
     "total_mwh": 205111782.69,
     "top_group": "natural_gas",
     "top_mwh": 74287239.46,
-    "top_share_pct": 36.22,
+    "top_share_pct": 36.217929,
     "coal_mwh": 234247.08,
-    "coal_share_pct": 0.11,
+    "coal_share_pct": 0.114205,
     "hydro_mwh": 28146479.74,
-    "hydro_share_pct": 13.72,
+    "hydro_share_pct": 13.722507,
     "natural_gas_mwh": 74287239.46,
-    "natural_gas_share_pct": 36.22,
+    "natural_gas_share_pct": 36.217929,
     "nuclear_mwh": 17558394.0,
-    "nuclear_share_pct": 8.56,
+    "nuclear_share_pct": 8.560402,
     "oil_and_other_mwh": -307447.26,
-    "oil_and_other_share_pct": -0.15,
+    "oil_and_other_share_pct": -0.149893,
     "other_renewables_mwh": 15204206.6,
-    "other_renewables_share_pct": 7.41,
+    "other_renewables_share_pct": 7.412644,
     "solar_mwh": 54887978.4,
-    "solar_share_pct": 26.76,
+    "solar_share_pct": 26.760032,
     "wind_mwh": 15094716.29,
-    "wind_share_pct": 7.36,
+    "wind_share_pct": 7.359263,
     "not_itemized_mwh": 5968.38,
-    "not_itemized_share_pct": 0.0
+    "not_itemized_share_pct": 0.00291
    },
    "reproduced": true,
    "id": "p08",
@@ -491,30 +491,30 @@
     "total_mwh": 4425028526.0,
     "top_group": "natural_gas",
     "top_mwh": 1811003580.11,
-    "top_share_pct": 40.93,
+    "top_share_pct": 40.926371,
     "coal_mwh": 734928491.78,
-    "coal_share_pct": 16.61,
+    "coal_share_pct": 16.608446,
     "hydro_mwh": 241302575.78,
-    "hydro_share_pct": 5.45,
+    "hydro_share_pct": 5.45313,
     "natural_gas_mwh": 1811003580.11,
-    "natural_gas_share_pct": 40.93,
+    "natural_gas_share_pct": 40.926371,
     "nuclear_mwh": 785304392.0,
-    "nuclear_share_pct": 17.75,
+    "nuclear_share_pct": 17.746878,
     "oil_and_other_mwh": 29689740.85,
-    "oil_and_other_share_pct": 0.67,
+    "oil_and_other_share_pct": 0.67095,
     "other_renewables_mwh": 60920254.49,
-    "other_renewables_share_pct": 1.38,
+    "other_renewables_share_pct": 1.37672,
     "solar_mwh": 300302858.97,
-    "solar_share_pct": 6.79,
+    "solar_share_pct": 6.786462,
     "wind_mwh": 461576632.02,
-    "wind_share_pct": 10.43
+    "wind_share_pct": 10.431043
    },
    "reproduced": true,
    "id": "p09",
    "subject": "power",
    "expect": "answer",
    "question": "How much electricity did US nuclear plants generate in 2025?",
-   "seconds": 0.8
+   "seconds": 0.7
   },
   {
    "outcome": "refused",

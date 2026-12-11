@@ -83,10 +83,10 @@ def numbers(rows):
     lo = min(rows, key=lambda r: r["settlement_usd_t"])
     return {"latest_auction": last["auction"], "latest_usd_t": last["settlement_usd_t"], "year_before_auction": prior["auction"],
             "year_before_usd_t": prior["settlement_usd_t"], "change_usd_t": round(last["settlement_usd_t"] - prior["settlement_usd_t"], 3),
-            "change_pct": round((last["settlement_usd_t"] - prior["settlement_usd_t"]) / prior["settlement_usd_t"] * 100, 2),
+            "change_pct": round((last["settlement_usd_t"] - prior["settlement_usd_t"]) / prior["settlement_usd_t"] * 100, 6),
             "high_auction": hi["auction"], "high_usd_t": hi["settlement_usd_t"], "low_auction": lo["auction"], "low_usd_t": lo["settlement_usd_t"],
             "first_auction": rows[0]["auction"], "auctions": len(rows),
-            "latest_sold_pct": round(last["sold"] / last["offered"] * 100, 2) if last["offered"] and last["sold"] is not None else None}
+            "latest_sold_pct": round(last["sold"] / last["offered"] * 100, 6) if last["offered"] and last["sold"] is not None else None}
 
 
 def card(rows, meta, n):
@@ -118,11 +118,11 @@ d = pd.read_csv(path, skiprows=skip).sort_values("auction")
 last, prior = d.iloc[-1], d.iloc[-5]
 print("latest_usd_t=%%.3f" %% last["settlement_usd_t"])
 print("year_before_usd_t=%%.3f" %% prior["settlement_usd_t"])
-print("change_pct=%%.2f" %% ((last["settlement_usd_t"] - prior["settlement_usd_t"]) / prior["settlement_usd_t"] * 100))
+print("change_pct=%%.6f" %% ((last["settlement_usd_t"] - prior["settlement_usd_t"]) / prior["settlement_usd_t"] * 100))
 print("high_usd_t=%%.3f" %% d["settlement_usd_t"].max())
 print("low_usd_t=%%.3f" %% d["settlement_usd_t"].min())
 print("auctions=%%d" %% len(d))
-print("latest_sold_pct=%%.2f" %% (last["sold"] / last["offered"] * 100))
+print("latest_sold_pct=%%.6f" %% (last["sold"] / last["offered"] * 100))
 ''' % CSV_NAME
 
 
@@ -136,8 +136,8 @@ def stata(nhead):
         'display "auctions=" _N',
         'display "latest_usd_t=" %9.3f settlement_usd_t[_N]',
         'display "year_before_usd_t=" %9.3f settlement_usd_t[_N-4]',
-        'display "change_pct=" %9.2f (settlement_usd_t[_N] - settlement_usd_t[_N-4]) / settlement_usd_t[_N-4] * 100',
-        'display "latest_sold_pct=" %9.2f sold[_N] / offered[_N] * 100',
+        'display "change_pct=" %9.6f (settlement_usd_t[_N] - settlement_usd_t[_N-4]) / settlement_usd_t[_N-4] * 100',
+        'display "latest_sold_pct=" %9.6f sold[_N] / offered[_N] * 100',
         "summarize settlement_usd_t",
     ])
 

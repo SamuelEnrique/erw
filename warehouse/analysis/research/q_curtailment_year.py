@@ -111,7 +111,7 @@ def numbers(rows):
         v = [r["mwh"] for r in a if r["fuel"] == f]
         if v:
             out[f"{f}_mwh"] = round(sum(v), 3)
-    out["change_pct"] = round((out["mwh"] - out["mwh_year_before"]) / out["mwh_year_before"] * 100, 2) if b and out["mwh_year_before"] else None
+    out["change_pct"] = round((out["mwh"] - out["mwh_year_before"]) / out["mwh_year_before"] * 100, 6) if b and out["mwh_year_before"] else None
     by = {}
     for r in a:
         by[r["month"]] = by.get(r["month"], 0.0) + r["mwh"]

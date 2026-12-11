@@ -28,7 +28,7 @@
    "subject": "storage",
    "expect": "answer",
    "question": "How much battery storage capacity came online in Texas in 2025?",
-   "seconds": 0.7
+   "seconds": 0.8
   },
   {
    "outcome": "answered",
@@ -51,7 +51,7 @@
    "subject": "storage",
    "expect": "answer",
    "question": "What was the most ERCOT's batteries discharged in a single hour in July 2026?",
-   "seconds": 3.5
+   "seconds": 3.9
   },
   {
    "outcome": "answered",
@@ -71,7 +71,7 @@
    "subject": "storage",
    "expect": "answer",
    "question": "How many MW of battery projects are active in CAISO's interconnection queue?",
-   "seconds": 0.6
+   "seconds": 0.7
   },
   {
    "outcome": "answered",
@@ -85,17 +85,17 @@
     "week_before_bcf": 3858.0,
     "week_change_bcf": -24.0,
     "vs_year_before_bcf": -79.0,
-    "vs_year_before_pct": -2.02,
+    "vs_year_before_pct": -2.018911,
     "five_year_avg_bcf": 3707.2,
     "vs_five_year_bcf": 126.8,
-    "vs_five_year_pct": 3.42
+    "vs_five_year_pct": 3.420371
    },
    "reproduced": true,
    "id": "b04",
    "subject": "storage",
    "expect": "answer",
    "question": "How much natural gas was in underground storage in the Lower 48 in the latest week reported?",
-   "seconds": 0.6
+   "seconds": 0.7
   },
   {
    "outcome": "answered",
@@ -115,7 +115,7 @@
    "subject": "storage",
    "expect": "answer",
    "question": "How many megawatts of batteries were added in Arizona in 2024?",
-   "seconds": 0.7
+   "seconds": 0.8
   },
   {
    "outcome": "answered",
@@ -129,17 +129,17 @@
     "week_before_bcf": 3858.0,
     "week_change_bcf": -24.0,
     "vs_year_before_bcf": -79.0,
-    "vs_year_before_pct": -2.02,
+    "vs_year_before_pct": -2.018911,
     "five_year_avg_bcf": 3707.2,
     "vs_five_year_bcf": 126.8,
-    "vs_five_year_pct": 3.42
+    "vs_five_year_pct": 3.420371
    },
    "reproduced": true,
    "id": "b06",
    "subject": "storage",
    "expect": "answer",
    "question": "How did US working gas in storage compare with the five-year average in the latest week?",
-   "seconds": 0.6
+   "seconds": 0.7
   },
   {
    "outcome": "refused",
@@ -171,7 +171,7 @@
    "subject": "storage",
    "expect": "answer",
    "question": "How much battery capacity was added in California in 2023?",
-   "seconds": 0.8
+   "seconds": 0.7
   },
   {
    "outcome": "answered",
@@ -194,7 +194,7 @@
    "subject": "storage",
    "expect": "answer",
    "question": "What was the average hourly charging of ERCOT's battery fleet in July 2026?",
-   "seconds": 3.7
+   "seconds": 3.5
   },
   {
    "outcome": "answered",
@@ -313,7 +313,7 @@
     "year_before_auction": "2024-08",
     "year_before_usd_t": 30.24,
     "change_usd_t": -1.48,
-    "change_pct": -4.89,
+    "change_pct": -4.89418,
     "high_auction": "2024-02",
     "high_usd_t": 41.76,
     "low_auction": "2012-11",
@@ -339,7 +339,7 @@
     "year_before_auction": "2024-11",
     "year_before_usd_t": 31.91,
     "change_usd_t": -3.59,
-    "change_pct": -11.25,
+    "change_pct": -11.250392,
     "high_auction": "2024-02",
     "high_usd_t": 41.76,
     "low_auction": "2012-11",
@@ -353,7 +353,7 @@
    "subject": "policy",
    "expect": "answer",
    "question": "How did California's carbon allowance auction price change between November 2024 and November 2025?",
-   "seconds": 0.6
+   "seconds": 0.7
   },
   {
    "outcome": "answered",

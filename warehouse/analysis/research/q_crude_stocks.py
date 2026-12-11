@@ -87,12 +87,12 @@ def numbers(rows):
            "year_before_kbbl": before[0]["stocks_kbbl"]}
     a = out["year_before_kbbl"]
     out["vs_year_before_kbbl"] = round(out["latest_kbbl"] - a, 3) if a is not None else None
-    out["vs_year_before_pct"] = round((out["latest_kbbl"] - a) / a * 100, 2) if a else None
+    out["vs_year_before_pct"] = round((out["latest_kbbl"] - a) / a * 100, 6) if a else None
     vals = [r["stocks_kbbl"] for r in before]
     out["five_year_avg_kbbl"] = round(sum(vals) / 5, 3) if all(v is not None for v in vals) else None
     f = out["five_year_avg_kbbl"]
     out["vs_five_year_kbbl"] = round(out["latest_kbbl"] - f, 3) if f is not None else None
-    out["vs_five_year_pct"] = round((out["latest_kbbl"] - f) / f * 100, 2) if f else None
+    out["vs_five_year_pct"] = round((out["latest_kbbl"] - f) / f * 100, 6) if f else None
     return out
 
 
@@ -135,11 +135,11 @@ before = d[d["role"] == "same_week_before"].sort_values("years_before")
 year = before["stocks_kbbl"].iloc[0]
 print("latest_kbbl=%%.3f" %% latest)
 print("year_before_kbbl=%%.3f" %% year)
-print("vs_year_before_pct=%%.2f" %% ((latest - year) / year * 100))
+print("vs_year_before_pct=%%.6f" %% ((latest - year) / year * 100))
 if before["stocks_kbbl"].notna().all():
     avg = before["stocks_kbbl"].mean()
     print("five_year_avg_kbbl=%%.3f" %% avg)
-    print("vs_five_year_pct=%%.2f" %% ((latest - avg) / avg * 100))
+    print("vs_five_year_pct=%%.6f" %% ((latest - avg) / avg * 100))
 ''' % CSV_NAME
 
 
@@ -156,9 +156,9 @@ def stata(nhead):
         'summarize stocks_kbbl if role == "same_week_before"',
         "scalar avg5 = r(mean)",
         'display "latest_kbbl=" %12.3f latest',
-        'display "vs_year_before_pct=" %9.2f (latest - year) / year * 100',
+        'display "vs_year_before_pct=" %9.6f (latest - year) / year * 100',
         'display "five_year_avg_kbbl=" %12.3f avg5',
-        'display "vs_five_year_pct=" %9.2f (latest - avg5) / avg5 * 100',
+        'display "vs_five_year_pct=" %9.6f (latest - avg5) / avg5 * 100',
     ])
 
 

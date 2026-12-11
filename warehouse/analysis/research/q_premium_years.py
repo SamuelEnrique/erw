@@ -60,7 +60,7 @@ def numbers(rows):
     a, b = rows[0], rows[1]
     return {"year_a": a["year"], "premium_a": a["premium_usd_mwh"], "year_b": b["year"], "premium_b": b["premium_usd_mwh"],
             "change_usd": round(b["premium_usd_mwh"] - a["premium_usd_mwh"], 4),
-            "change_pct": round((b["premium_usd_mwh"] - a["premium_usd_mwh"]) / a["premium_usd_mwh"] * 100, 2) if a["premium_usd_mwh"] else None}
+            "change_pct": round((b["premium_usd_mwh"] - a["premium_usd_mwh"]) / a["premium_usd_mwh"] * 100, 6) if a["premium_usd_mwh"] else None}
 
 
 def card(rows, meta, n):
