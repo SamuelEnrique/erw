@@ -219,7 +219,9 @@ def dateline(text, head=1200):
     # 2026 directive" on a slide) is not one: the first form of this rule read both as datelines and moved two true dates
     m = None
     for line in (text or "")[:head].split("\n"):
-        m = re.fullmatch(rf"(?:(?:Published|Posted|Updated|Date)(?: on)?:? )?(?:({_MON3})[a-z]*\.? (\d{{1,2}})(?:st|nd|rd|th)?,? (20\d\d)|(\d{{1,2}})(?:st|nd|rd|th)? ({_MON3})[a-z]*\.?,? (20\d\d))"
+        # chain 875: World Nuclear News writes its dateline after the weekday ("Thursday, 17 September 2026")
+        m = re.fullmatch(rf"(?:(?:Published|Posted|Updated|Date)(?: on)?:? )?(?:(?:Mon|Tues|Wednes|Thurs|Fri|Satur|Sun)day,? )?"
+                         rf"(?:({_MON3})[a-z]*\.? (\d{{1,2}})(?:st|nd|rd|th)?,? (20\d\d)|(\d{{1,2}})(?:st|nd|rd|th)? ({_MON3})[a-z]*\.?,? (20\d\d))"
                          r"(?: \d+ min read)?", line.strip())
         if m:
             break
@@ -973,7 +975,8 @@ def anchors_of(store, niche=""):
     words = set()
     for e in store.get("events") or []:
         words.update(party_keys(e.get("parties", "")))
-    words.update(w for w in re.findall(r"[a-z]{5,}", (niche or "").lower()) if w not in _GENERIC)
+    # the niche's own words by their stem ("uprate" finds a passage on one uprate and on several)
+    words.update(re.sub(r"(?<=[a-z]{4})s$", "", w) for w in re.findall(r"[a-z]{5,}", (niche or "").lower()) if w not in _GENERIC)
     return sorted(w for w in words if len(w) >= 5)
 
 

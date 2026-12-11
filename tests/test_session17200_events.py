@@ -142,6 +142,10 @@ class FromPages(unittest.TestCase):
         self.assertFalse(EV.day_without_year("2026", "08", "30", ["It began on 30 August 2025."], ["2026-09-17"]))
         self.assertEqual(EV.date_checked("2026-08-30", texts, [], TODAY, ["September 17, 2026\nHoltec postpones market launch\n" + texts[0]], cited=texts), "2026-08-30")
 
+    def test_a_dateline_after_its_weekday(self):
+        self.assertEqual(EV.dateline("About WNN\nHOME / CORPORATE\nHoltec postpones planned stock market launch\nThursday, 17 September 2026\nHoltec Nuclear"), "2026-09-17")
+        self.assertEqual(EV.dateline("Headline\nThe governor's Thursday, 17 September 2026 directive paused approvals"), "")
+
     def test_the_day_a_passage_writes_wins(self):
         store = EV.load_store(None, "n", "US")
         held = {"date": "2026-09-01", "what": "Holtec International began loading fuel into the reactor at the Palisades nuclear power plant.",
