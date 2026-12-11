@@ -15,14 +15,14 @@ import re
 
 import pandas as pd
 
-from research_common import NoData, callout, do_file, fmt, read_table, table_line
+from research_common import HOUR_OF_DAY, NoData, callout, do_file, fmt, read_table, table_line
 
 NAME = "hub_price_year"
 TITLE = "A CAISO HUB'S DAY-AHEAD PRICE OVER A YEAR"
 ASKS = "What was the day-ahead price at CAISO's SP15, NP15 or ZP26 hub over a year: its highest and lowest hour, its hours below zero, and its mean?"
 MATCH = [("sp15", "np15", "zp26", "caiso"), ("price", "lmp"), ("day ahead", "hour", "negative", "below zero", "highest", "lowest", "average", "mean")]
 AVOID = ("real time", "realtime", "premium", "spread", "batter", "earn", "revenue", "forecast", "carbon", "co2", "emission", "gas price", "retail",
-         "bill", "residential", "commercial", "industrial", "peak demand", "load")
+         "bill", "residential", "commercial", "industrial", "peak demand", "load") + HOUR_OF_DAY + ("real-time",)      # chain 840 (BW31, BW33): real-time with its hyphen, and an hour of the day, are not its day-ahead year
 PLACES = {"caiso", "california"}
 COVERS = {"price"}
 TAKES_QUESTION = True

@@ -1,6 +1,6 @@
 # For Samuel, tonight: window 2's day of 10 December (chain 845), kept current
 
-Lab-desktop window 2, sessions 16000 onward. Last written 23:25 UTC, 10 December 2026. Parts A to C are done; part D as far as the spending cap allowed.
+Lab-desktop window 2, sessions 16000 onward. Last written 00:22 UTC, 11 December 2026. Parts A to C are done; part D as far as the spending cap allowed, and since then with no model call.
 
 ## Friday's path (part A): walked in a browser, and it runs
 
@@ -12,7 +12,7 @@ Lab-desktop window 2, sessions 16000 onward. Last written 23:25 UTC, 10 December
 - **Two traps of the first walk, one still there:**
   - Still there: do not change "Price years" on tab 1 (the after-tax panel and the CO2 rows change with it). The 2023 figure is its own tab.
   - Gone: a reload of tab 1 is safe now. The three after-tax inputs are in the address, and tab 1's address in the document carries them.
-- **The walk's ten faults (BW1 to BW10): window 1 mended eight in its landing.** Seen mended at 23:20 UTC: the Research chart's bottom axis can be read (BW1), the Decisions list gives each difference in words (BW2), a second press keeps one record (BW7), the inputs are in the address (BW10).
+- **The walk's ten faults (BW1 to BW10): window 1 mended eight in its landing.** Seen mended at 23:20 UTC: the Research chart's bottom axis can be read (BW1), the Decisions list gives each difference in words (BW2), a second press keeps one record (BW7), the inputs are in the address (BW10); also BW6, BW8 and BW9. Only BW4 was not read again.
 - **Three small faults on the new rows** (BW24 to BW26, for window 1):
   - **Worth mending before Friday:** the hover "CO2 method" still says "the warehouse holds no marginal rates yet", directly above the marginal row (BW24). The document says not to open it.
   - The box at the top of Decisions says carbon is at the average rate only, above records that print both (BW25).
@@ -56,6 +56,10 @@ Lab-desktop window 2, sessions 16000 onward. Last written 23:25 UTC, 10 December
 - **Research's new written answers (window 1's next branch, thirteen cards on oil and power), read with 24 questions beside them, no model call:** [`docs/state/c845/research_edge.md`](../state/c845/research_edge.md).
   - **14 cards, every figure right by hand; 10 refusals, none a card about another thing.**
   - Three cards step sideways when a question adds a word the card has none for: "including the Strategic Petroleum Reserve", "premium", "to Japan" (BW27 to BW29; all can wait).
+  - **One to stop before it lands (BW30, on main for window 1 at 23:48 UTC):** forty minutes later its working branch had a new card for ERCOT's hub prices that takes four of this window's questions and gives each a month's or year's mean in place of what was asked (an hour of the day, the highest price, the lowest month, a count of hours). The means are right; the answers are not the questions'. The planner had these right or honestly refused.
+  - **A second set of 24 for its cards added since** (same file, second half): 13 cards, every figure right by hand. A real-time price question is given the day-ahead price (BW31); a published reserve margin for summer 2027 is refused as "a forecast" (BW32); three cards give a year for a month, days for hours, a month for an hour of the day (BW33).
+  - **A third set of 16 for the cards it added after midnight** (third section): 11 cards, every figure right by hand. "Which states have the most battery storage" is given the US total (BW34); a region and a week's withdrawal of gas are given the Lower 48's level (BW35); a fifth rank, a named reactor and hours above a price are given the card's own figure (BW36).
+  - **In all, 84 questions put to the written answers with no model: no wrong number on any card.** The fault that recurs is a card taking a question that carries a word it has none for. Window 1 mended five of the rows on its branch within minutes of reading them, seen mended here (BW20, BW23, BW27 to BW29); BW30 for three of its four questions and BW31 to BW36 were open at 00:21 UTC.
 - **No fourth report niche:** none of the three cleared, so long-distance transmission was not run.
 
 ## Dollars

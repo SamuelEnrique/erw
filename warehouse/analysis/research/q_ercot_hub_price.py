@@ -16,14 +16,14 @@ import re
 
 import pandas as pd
 
-from research_common import NoData, callout, do_file, fmt, named_month, read_table, table_line
+from research_common import HOUR_OF_DAY, NoData, callout, do_file, fmt, named_month, read_table, table_line
 
 NAME = "ercot_hub_price"
 TITLE = "AN ERCOT HUB'S DAY-AHEAD AND REAL-TIME PRICES"
 ASKS = ("What was the mean day-ahead and real-time price at an ERCOT trading hub (North, Houston, South, West or the hub average) "
         "over a month or a year, and the gap between them?")
 MATCH = [("ercot", "texas"), ("hub", "real-time", "real time", "day-ahead", "day ahead"), ("price", "usd", "$", "mwh", "gap", "spread")]
-AVOID = ("forecast", "future", "henry hub", "gas", "premium", "batter", "earn", "carbon", "node", "basis", "retail", "pump", "crude")
+AVOID = ("forecast", "future", "henry hub", "gas", "premium", "batter", "earn", "carbon", "node", "basis", "retail", "pump", "crude") + HOUR_OF_DAY + ("highest", "lowest", "maximum", "minimum", " peak", "spike", "which month", "what month", "which day", "what day", "storm", " uri ")      # chain 840 (BW30): it gives a period's means, not an hour of the day, an extreme or which month
 PLACES = {"ercot", "texas", "houston", "north", "south", "west"}
 COVERS = {"price", "cost"}
 TAKES_QUESTION = True

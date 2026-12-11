@@ -103,6 +103,7 @@ def pick(question):
     period = [m.group(0) for m in PERIOD.finditer(question) if m.group(0) not in years
               and not (getattr(best, "ANY_YEAR", False) and re.fullmatch(r"(19|20)\d{2}", m.group(0)))      # chain 840 (D2): a module that reads the year
               and not (getattr(best, "ANY_MONTH", False) and (re.fullmatch(r"[a-z]+", m.group(0).lower())
+                                                               or re.fullmatch(r"may (19|20)\d\d", m.group(0).lower())      # chain 840 (BW33): May with its year
                                                                or m.group(0) in MONTH_YEARS(question)))      # or a named month and its year (a year alone is not)
               and not (getattr(best, "ANY_DAY", False) and re.fullmatch(r"\d{1,2}(st|nd|rd|th)? (of )?[a-z]{3}", m.group(0).lower()))]      # or a named day
     if period:
@@ -119,7 +120,7 @@ def pick(question):
     return best, ("matched", [g[0] for g in best.MATCH])
 
 
-PERIOD = re.compile(r"\b(19|20)\d{2}\b|\b(january|february|march|april|june|july|august|september|october|november|december)\b|"
+PERIOD = re.compile(r"\b(19|20)\d{2}\b|\b(january|february|march|april|june|july|august|september|october|november|december)\b|\bmay (?:19|20)\d\d\b|"
                     r"\b\d{1,2}(st|nd|rd|th)? (of )?(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)", re.I)
 
 

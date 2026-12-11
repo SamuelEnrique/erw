@@ -23,7 +23,7 @@ TITLE = "GRID EMERGENCY NOTICES IN A PERIOD"
 ASKS = "How many grid emergency notices (Flex Alerts, Energy Emergency Alerts, watches and the like) did CAISO or ERCOT issue in a year or a month, by kind?"
 MATCH = [("caiso", "california", "ercot", "texas"), ("emergenc", "notice", "alert", "eea", "watch", "conservation appeal", "flex alert"),
          ("how many", "number of", "count")]
-AVOID = ("price", "forecast", "outage", "carbon", "batter", "demand response", "how long")
+AVOID = ("price", "forecast", "outage", "carbon", "batter", "demand response", "how long") + ("hour",)      # chain 840 (BW33): it counts notice-days, not hours in effect
 PLACES = {"caiso", "california", "ercot", "texas"}
 COVERS = set()
 TAKES_QUESTION = True

@@ -57,8 +57,74 @@ Each card says on its own line what it answers, so a careful reader sees the ste
 | e20, ERCOT Houston hub, real-time, 2024 | no table answers it as asked | the hub price table holds it; the new hub card is California's only; the planner's to answer |
 | e22, power CAISO imported in 2025 | no table answers it as asked | the interchange card takes it only when the question names neighbours or grids; the planner's to answer |
 
+## Window 1's working branch forty minutes later (`wip/c840-D` at `26cb112e9`, 23:45 UTC)
+
+The same two question files, the same way, no model call. The second working is `runs/c845/edge_hand3.py`.
+
+- **More is taken:** 8 of this window's twenty (3 before) and 17 of the twenty-four (14 before). Every figure the new cards print is right by hand.
+- **Three of the new takes answer what was asked:** e01 (crude from Mexico in 2024: 464 thousand barrels a day of 6,588, second of 18 countries), e06 (WTI on 3 March 2025: USD 68.63, down 15.2% from USD 80.90 on 1 March 2024), e20 (ERCOT's Houston hub in 2024: real-time USD 26.89, day-ahead USD 28.27).
+- **One is the nearest thing held:** w09 asked how many reactors were on outage on 4 July 2026; the card gives megawatts out of service (2,313 MW of 97,620, 2.4%). The table holds no count of reactors, and the card says what it answers.
+- **Four are a step backwards (row BW30).** A new card for ERCOT's hub prices takes four questions it does not compute and gives each the mean of the month or year:
+
+| Question | Asked for (by hand, 23:10 UTC) | The card's sentence |
+|---|---|---|
+| w01, hours below zero at the West hub, October 2026 | 54 clock hours with an interval below zero; 40 whose mean is | "averaged USD 38.04 per MWh over October 2026" |
+| w20, day-ahead at the North hub in the hour starting 5 pm Central, August 2026 | USD 38.76 | the month's mean, USD 33.13 |
+| w14, the highest real-time price of February 2021 | USD 9,315.45 at HB_NORTH on 17 February | the month's mean at the hub average, USD 1,521.84 |
+| w04, the month of 2025 with the lowest mean at the hub average | March, USD 26.62 | the year's mean, USD 32.49 |
+
+Forty minutes earlier the written answers refused all four, and at 23:10 UTC the planner had answered w01 and w04 rightly and refused the other two honestly. The written answers are tried before the planner, so a card that takes too much makes these four worse. w20 is the one to mind: its sentence reads as the answer and is USD 5.63 per MWh from it.
+
 ## What this adds to the read of 23:10 UTC
 
 - The written answers are the safe half: 14 cards, no wrong number, and where a card does not fit it mostly says why.
 - Their one habit to watch is the step sideways when a question adds a qualifier the card has no word for (a grade, a destination, "including").
 - The false "not in the warehouse" reasons of row BW20 came from the planner. The written answers' own short refusal ("holds no table") is the same sentence said of a narrower thing; on the page a reader cannot tell which of the two spoke.
+
+## A second set of twenty-four, for the cards added since (`wip/c840-D` at `df809e86f`, 23:55 UTC)
+
+- **The questions:** `docs/state/c845/edge_questions_2.json`, committed at 23:54 UTC before any was asked: curtailment by year, ERCOT's battery fleet by month, grid notices, CAISO's and SPP's hub prices, interchange, interconnection time, the premium between two years, the queue, the reserve margin, wind and solar by month and by share.
+- **The second working:** `runs/c845/edge2_hand.py` and `edge2_hand2.py` on lab-desktop (the csv module; from the hub price history only CAISO's and SPP's rows are read).
+- **24 asked. 13 taken by a written answer, 11 refused. Every figure of the 13 cards is right by hand.**
+- **9 of the 13 answer what was asked. Four do not** (rows BW31 and BW33).
+- **10 of the 11 refusals are fair,** several of them exact ("the table holds 647 of the 744 hours of August 2026 (ERCOT's reports are held to 27 August 2026), under 99 percent"). **One gives a reason that is not so** (row BW32).
+
+| Question | What the card said | By hand |
+|---|---|---|
+| f01, wind CAISO curtailed, 2025 | 283,305 MWh, up 22.8% from 230,777; most in a month 68,841, in 2025-05 | 283,305.0; 230,776.6; 68,840.9 in May |
+| f06, ERCOT's Energy Emergency Alerts, 2023 | 1 notice-day, on 1 day | one row, 2023-09-06 |
+| f08, SP15 day ahead, 2025 | below zero in 976 of 8,760 hours; highest USD 112.59 on 22 August; lowest USD -40.35; mean USD 32.22 | 976; 112.587 on 22 August; -40.353; 32.218 |
+| f11, ERCOT with Mexico, 2025 | 821 GWh sent, 1,119 received over two neighbours; "CEN: 381 sent, 17 received" | CEN 381.0 and 16.6 GWh; SWPP 439.7 and 1,102.6 (8,712 of the year's 8,760 hours are held) |
+| f13, ERCOT solar operating from 2023 | 20 projects, median 53.9 months, half between 46.3 and 71.2 | 20 rows with fuel "Solar" (4 more are "Solar+Battery"); 53.85; 46.33 and 71.20 |
+| f16, the Texas evening premium, 2021 to 2024 | USD 2.98 to USD 8.29, USD 5.31 more (+178.5%) | 2.975; 8.285 |
+| f17, batteries active in ERCOT's queue | 815 projects, 152.4 GW, the queue report read on 2026-12-07 | 815; 152,388.9 MW |
+| f21, SPP's South hub day ahead, 2025 | mean USD 29.34 over 8,760 hours; highest USD 165.15 on 21 February; lowest USD -29.05; below zero in 729 hours | 29.335; 165.147 on 21 February; -29.051; 729 |
+| f22, wind on ERCOT, March 2026 | 17,948 MW on average, 13,354 GWh; highest hour 28,408 MW on 14 March | 17,948.3; 13,353.5; 28,408 on 14 March |
+| f09, NP15 **real-time**, 2025 | the day-ahead price: mean USD 38.23, 288 hours below zero | the day-ahead figures are right. **Not what was asked:** the table holds NP15's real-time series, mean USD 37.26 over 2025 |
+| f02, wind and solar CAISO curtailed in **May** 2025 | the year: 3,765,628 MWh, up 10.0% from 3,423,377; most in a month 919,020, in 2025-03 | right for the year. **Not what was asked:** May 2025 is held, 451,683 MWh |
+| f07, **hours** of Flex Alerts, 2022 | 11 Flex Alert notice-days, on 11 days | 11 rows on 11 days. **Not what was asked** (the table holds days, and a start and end for some) |
+| f24, solar's share on ERCOT **at noon**, June 2025 | the month: 6,948 GWh, 15.4% of 45,171 GWh | 6,948.3; 45,171.0; 15.38%. **Not what was asked** |
+
+The refusal with a reason that is not so: f19, "What planning reserve margin does ERCOT's latest Capacity, Demand and Reserves report give for summer 2027?" is refused with "the ERW answers from what was published, not forecasts". The figure is published and held: 11.43 percent at the peak load hour and 10.51 percent at the peak net load hour, summer 2027, in ERCOT's report of December 2025; it is what the reserve margin card says it answers. The guard that stops a year after this one stops the card's own subject.
+
+## A third set of sixteen, for the cards added after midnight (`wip/c840-D` at `1570349a7`, 00:16 UTC 11 December)
+
+The questions: [`edge_questions_3.json`](edge_questions_3.json), committed before any was put to the engine. The general path off, no model call. **11 of 16 taken by a written answer; every figure on a card right by hand** (`runs/c845/head4_hand.py`, the csv module, none of the engine's code); five cards give something other than what was asked (rows BW34 to BW36 for window 1).
+
+| Question | The card's figure | By hand, from the table |
+|---|---|---|
+| g04, states by crude output, 2019 | Texas 5,109; North Dakota 1,437; New Mexico 923 thousand barrels a day of 12,335; Texas 41%; the federal offshore Gulf 1,898 | 5,108.9; 1,436.8; 923.3; 12,335.3; 41.4%; 1,898.2 (a year's barrels over 365 days) |
+| g10, reactors out on 15 April 2026 | 26 of 95: 15 wholly, 11 in part, 19,320 MW of 97,621 | 95; 15; 11; 19,320.4 of 97,621.1 |
+| g14, hours below zero at ERCOT's West hub, 2025 | day-ahead 341 of 8,760 hours; real-time 2,650 of 35,040 intervals, 782 clock hours with one, 638 by the hour's mean | 341 of 8,760; 2,650 of 35,040; 782; 638 |
+| g15, batteries active in ERCOT's queue | 815 projects, 152.4 GW | 815; 152,388.9 MW (the second set's f17) |
+| g01, **which states** have the most battery storage | the United States: 56,772 MW, 1,168 batteries, 156,494 MWh for 1,166 | the totals are right as the sum of every row. **Not what was asked:** Texas 19,805 MW, California 16,489, Arizona 6,888. And 73 of the 1,168 have a nameplate under 1 MW, where the card says "of 1 MW or more" |
+| g02, the state with the most **MWh** | the same card | **Not what was asked:** California 56,454 MWh, Texas 33,221, Arizona 25,020 |
+| g05, the **fifth** largest state, crude, 2025 | Texas 5,761; New Mexico 2,205; North Dakota 1,171 | right for the first three. **Not what was asked:** Alaska, 422 (Colorado is fourth, 475) |
+| g08, working gas in the **South Central region**, first week of November 2025 | the Lower 48: 3,950 Bcf | 3,950. **Not what was asked:** South Central 1,318 Bcf, held |
+| g09, gas **withdrawn** in the week ending 16 January 2026 | the level: 3,054 Bcf, 5.6% above a year before, 9.4% above the five-year average | 3,054; 5.60%; 9.43%. **Not what was asked:** 3,174 the week before, so 120 Bcf withdrawn |
+| g11, was **Palisades** out on 4 July 2026 | the fleet: 2,313 MW out of 97,620; a year before 1,406 MW | right. **Not what was asked:** Palisades 1 out wholly, 768.5 MW (the newer card for reactors on a day names it) |
+| g13, hours **above USD 1,000** at ERCOT's North hub, August 2023 | the month's means: real-time USD 196.11, day-ahead USD 263.44 | 196.11. **Not what was asked:** 152 of 2,976 real-time intervals, 68 clock hours with one, 43 by the hour's mean; day-ahead 54 of 744 hours |
+
+Refused, five: g03 (batteries planned for 2027, with the reason "not forecasts", though EIA's planned generators are published and held: the kind of BW32), g06 (North Dakota's output in March 2025), g07 (natural gas by state), g12 (reactors out in Illinois; the refusal names the place), g16 (Flex Alerts in September since 2020; the refusal names the span).
+
+**In all, 84 questions put to the written answers with no model, over seven heads of window 1's branches between 23:30 and 00:18 UTC: no wrong number on any card.** What recurs is the same each time: a card takes a question that carries one word it has none for (a rank, a region, a change, a named unit, a threshold) and gives its own figure without saying so. Window 1 mended five of this window's rows on its branch while these reads ran, each seen mended here (BW20, BW23, BW27 to BW29); a sixth, BW22, by its commit's word, not read here.

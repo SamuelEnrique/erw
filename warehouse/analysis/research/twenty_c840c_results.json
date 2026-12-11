@@ -51,7 +51,7 @@
    "subject": "storage",
    "expect": "answer",
    "question": "What was the most ERCOT's batteries discharged in a single hour in July 2026?",
-   "seconds": 3.4
+   "seconds": 3.3
   },
   {
    "outcome": "answered",
@@ -91,7 +91,7 @@
    "subject": "storage",
    "expect": "answer",
    "question": "How much natural gas was in underground storage in the Lower 48 in the latest week reported?",
-   "seconds": 0.6
+   "seconds": 0.7
   },
   {
    "outcome": "answered",
@@ -188,7 +188,7 @@
    "subject": "storage",
    "expect": "answer",
    "question": "What was the average hourly charging of ERCOT's battery fleet in July 2026?",
-   "seconds": 3.4
+   "seconds": 3.6
   },
   {
    "outcome": "answered",
@@ -246,7 +246,7 @@
    "subject": "storage",
    "expect": "answer",
    "question": "How much battery storage is waiting in the Southwest Power Pool's interconnection queue?",
-   "seconds": 0.8
+   "seconds": 0.9
   },
   {
    "outcome": "answered",
@@ -312,7 +312,7 @@
    "subject": "policy",
    "expect": "answer",
    "question": "What was the settlement price at California's cap-and-trade auction in August 2025?",
-   "seconds": 0.6
+   "seconds": 0.7
   },
   {
    "outcome": "answered",
@@ -394,7 +394,7 @@
    "subject": "policy",
    "expect": "answer",
    "question": "How many days did CAISO have a grid emergency notice in 2021?",
-   "seconds": 0.6
+   "seconds": 0.7
   },
   {
    "outcome": "answered",

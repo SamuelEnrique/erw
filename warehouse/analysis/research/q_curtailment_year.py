@@ -11,13 +11,13 @@ daily estimate against the resources' limits, not in this table, and is not read
 import os
 import re
 
-from research_common import NoData, callout, do_file, fmt, read_table, table_line
+from research_common import HOUR_OF_DAY, NoData, callout, do_file, fmt, read_table, table_line
 
 NAME = "curtailment_year"
 TITLE = "WIND AND SOLAR CURTAILED IN A YEAR"
 ASKS = "How much wind and solar did CAISO or the Southwest Power Pool curtail in a year, in MWh, against the year before?"
 MATCH = [("curtail",), ("caiso", "california", "spp", "southwest power pool"), ("how much", "mwh", "gwh", "twh", "total", "in 20")]
-AVOID = ("rise fastest", "fastest", "price", "forecast", "hour of", "which hour", "share", "percent")
+AVOID = ("rise fastest", "fastest", "price", "forecast", "hour of", "which hour", "share", "percent") + HOUR_OF_DAY      # chain 840 (BW33): an hour of the day is not the period's figure
 PLACES = {"caiso", "california", "spp", "southwest power pool"}
 COVERS = set()
 TAKES_QUESTION = True

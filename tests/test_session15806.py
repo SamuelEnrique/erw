@@ -494,6 +494,30 @@ class Bw23(unittest.TestCase):
         self.assertEqual((n["rtm_negative_intervals"], n["rtm_hours_any_negative"], n["rtm_hours_mean_negative"], n["dam_hours_negative"]), (5, 2, 1, 1))
 
 
+class Bw30to33(unittest.TestCase):
+    """Chain 840 (D2, window 2's rows BW30, BW31, BW33): a card that reads a period's means does not take an hour of the
+    day, an extreme, which month, real-time with its hyphen, hours in effect or May with its year; the planner takes them."""
+
+    def test_left_to_the_planner(self):
+        import engine
+        for q in ("What was the average day-ahead price at ERCOT's North hub in the hour starting 5 pm Central time, over August 2026?",
+                  "What was the highest real-time price in ERCOT during Winter Storm Uri in February 2021?",
+                  "In which month of 2025 was the average real-time price at ERCOT's hub average lowest, and what was it?",
+                  "What was the average real-time price at CAISO's NP15 hub in 2025?",
+                  "How much wind and solar did CAISO curtail in May 2025, in MWh?",
+                  "For how many hours were CAISO's Flex Alerts in effect in 2022?",
+                  "What share of the electricity generated on ERCOT at noon came from solar in June 2025?"):
+            m, why = engine.pick(q)
+            self.assertIsNone(m, q)
+            self.assertTrue(why[0] in ("period",) or (why[0] == "none" and not why[1]), (q, why))
+        for q, name in (("What was the average real-time price at ERCOT's South hub in 2025?", "ercot_hub_price"),
+                        ("How many hours did the SP15 day-ahead price go negative in 2024?", "hub_price_year"),
+                        ("How much wind and solar did CAISO curtail in 2025?", "curtailment_year"),
+                        ("What was the Henry Hub spot price in May 2026?", "spot_price_day"),
+                        ("How many grid notices did CAISO issue in May 2022?", "grid_notices")):
+            self.assertEqual(engine.pick(q)[0].NAME, name, q)
+
+
 class Lng(unittest.TestCase):
     def test_eias_total_not_the_terminals_sum(self):
         import engine

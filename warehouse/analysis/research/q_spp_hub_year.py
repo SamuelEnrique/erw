@@ -16,14 +16,14 @@ import re
 import pandas as pd
 
 from q_hub_price_year import numbers  # noqa: F401  the same figures as CAISO's hubs: mean, highest, lowest, hours below zero
-from research_common import NoData, callout, do_file, fmt, read_table, table_line
+from research_common import HOUR_OF_DAY, NoData, callout, do_file, fmt, read_table, table_line
 
 NAME = "spp_hub_year"
 TITLE = "AN SPP HUB'S DAY-AHEAD PRICE OVER A YEAR"
 ASKS = "What was the day-ahead price at the Southwest Power Pool's North or South hub over a year: its mean, its highest and lowest hour, its hours below zero?"
 MATCH = [("spp", "southwest power pool"), ("price", "lmp"), ("day ahead", "hub", "hour", "negative", "below zero", "highest", "lowest", "average", "mean")]
 AVOID = ("real time", "realtime", "premium", "spread", "batter", "earn", "revenue", "forecast", "carbon", "co2", "emission", "gas price", "retail",
-         "bill", "residential", "commercial", "industrial", "peak demand", "load", "wind", "solar")
+         "bill", "residential", "commercial", "industrial", "peak demand", "load", "wind", "solar") + HOUR_OF_DAY + ("real-time",)      # chain 840 (BW31, BW33): real-time with its hyphen, and an hour of the day, are not its day-ahead year
 PLACES = {"spp", "southwest power pool", "north", "south"}
 COVERS = {"price"}
 TAKES_QUESTION = True

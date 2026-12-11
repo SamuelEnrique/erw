@@ -135,3 +135,10 @@ def named_month(question):
     if not y:
         raise NoData("the question names a month without its year; this answer reads a month it can date")
     return f"{y.group(1)}-{k:02d}"
+
+
+# chain 840 (D2, window 2's rows BW30 and BW33): words that name an hour of the day. An answer that reads every hour of a
+# month or a year carries them in its AVOID, so that "the hour starting 5 pm" or "at noon" is not given the whole period's
+# figure; the question then goes to the planner. Matched against engine.words(question), which keeps digits and spaces.
+HOUR_OF_DAY = (" am ", " pm ", "pm ", " a m ", " p m ", "noon", "midnight", " o clock", "hour starting", "hour beginning", "hour ending",
+               "hour of the day", "time of day", "hours of the day")

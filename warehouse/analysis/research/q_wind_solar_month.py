@@ -16,13 +16,13 @@ import re
 
 import pandas as pd
 
-from research_common import NoData, callout, do_file, fmt, named_month, read_table, table_line
+from research_common import HOUR_OF_DAY, NoData, callout, do_file, fmt, named_month, read_table, table_line
 
 NAME = "wind_solar_month"
 TITLE = "A GRID'S WIND OR SOLAR IN A MONTH"
 ASKS = "How much electricity did wind or solar generate on ERCOT, CAISO or the Southwest Power Pool in a month: the mean over its hours, the total, the highest hour?"
 MATCH = [("wind", "solar"), ("ercot", "caiso", "spp", "southwest power pool"), ("hourly", "average", "mean", "generat", "output", "produc")]
-AVOID = ("capacity", "curtail", "forecast", "price", "share", "percent", "carbon", "co2", "emission", "turbine", "installed", "batter", "year")
+AVOID = ("capacity", "curtail", "forecast", "price", "share", "percent", "carbon", "co2", "emission", "turbine", "installed", "batter", "year") + HOUR_OF_DAY      # chain 840 (BW33): an hour of the day is not the period's figure
 PLACES = {"texas", "ercot", "caiso", "california", "spp", "southwest power pool"}
 COVERS = set()
 TAKES_QUESTION = True
