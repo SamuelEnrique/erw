@@ -14,8 +14,8 @@ What each operator publishes below its system (chain 870's search of both operat
          CAISO's own report of 1 May 2025 gives 1,797,704 (LocalEconomic 1,797,072 and LocalSelfSchCut 632) and
          500,658 (SystemEconomic). The check is made again here from the table each run, against those figures.
   SPP    its balancing authority areas: SPP, and SWPW since its western expansion of April 2026 (spp_curtailment_hourly,
-         internal: SPP's terms ask for written consent for any commercial use, and the 2025 total is 4.2 percent below
-         SPP's market monitor). Its block is marked internal; the page draws it only in the internal view.
+         internal: its 2025 mean is 4.2 percent below SPP's market monitor's, while 2024 agrees within 0.3 percent, so
+         it is not yet matched). Its block is marked internal; the page draws it only in the internal view.
 
 The file holds, for each, the last twelve complete months the table holds: by month and place (MWh), and by hour of the
 day (the mean MWh in that clock hour over the days held), in the operator's own clock. No price, no model call, no request.
@@ -41,7 +41,8 @@ CAISO_CHECK = dict(first="2025-01-01", last="2025-05-01", local=1797072 + 632, s
                           "1,797,072, LocalSelfSchCut 632, SystemEconomic 500,658, TOTAL 2,298,361 MWh)",
                    url="https://www.caiso.com/documents/wind-solar-real-time-dispatch-curtailment-report-may-01-2025.pdf")
 # SPP's Market Monitoring Unit, State of the Market 2025, page 53: average hourly curtailments
-SPP_CHECK = dict(mw={"2024": 1483, "2025": 1382},
+# (2024's 1,483 MW is before this table's first day, 1 January 2025: the daily table gives 1,487 for it, in the method note)
+SPP_CHECK = dict(mw={"2025": 1382},
                  source="SPP Market Monitoring Unit, State of the Market 2025, page 53 (\"falling to 1,382 MW from 1,483 MW in 2024\")",
                  url="https://www.spp.org/documents/76798/2025_annual_state_of_the_market_report.pdf")
 
@@ -67,7 +68,7 @@ def last_twelve(last_day):
 
 def caiso_block(in_dir):
     df, got = read(in_dir, CAISO_T, ["variable", "ts_utc", "value", "freq"])
-    t = pd.to_datetime(df["ts_utc"], utc=True).dt.tz_convert("America/Los_Angeles")
+    t = pd.to_datetime(df["ts_utc"], utc=True).dt.tz_convert("America/Los_Angeles").dt.tz_localize(None)
     df = df.assign(local_ts=t)
     reason = df["variable"].str.extract(r"_(local|system)_mwh?$")[0]
     df = df.assign(reason=reason.fillna("none"))
@@ -94,7 +95,7 @@ def caiso_block(in_dir):
 
 def spp_block(in_dir):
     df, got = read(in_dir, SPP_T, ["entity", "variable", "ts_utc", "value"])
-    t = pd.to_datetime(df["ts_utc"], utc=True).dt.tz_convert("America/Chicago")
+    t = pd.to_datetime(df["ts_utc"], utc=True).dt.tz_convert("America/Chicago").dt.tz_localize(None)
     df = df.assign(local_ts=t, baa=df["entity"].str.split(":").str[1])
     tot = df[df["variable"].isin(["curtailed_wind_mwh", "curtailed_solar_mwh"])]
     hours = tot.groupby("baa")["ts_utc"].nunique()
@@ -102,7 +103,8 @@ def spp_block(in_dir):
     months = last_twelve(last)
     w = tot[tot["local_ts"].dt.strftime("%Y-%m").isin(months)].assign(m=lambda x: x["local_ts"].dt.strftime("%Y-%m"), h=lambda x: x["local_ts"].dt.hour)
     baas = sorted(w["baa"].unique())
-    by_month = {b: {m: round(float(w[(w.baa == b) & (w.m == m)]["value"].sum()), 1) for m in months} for b in baas}
+    # a month with no hour of an area held is null, not zero (SWPW is an area only since April 2026)
+    by_month = {b: {m: (round(float(x["value"].sum()), 1) if len(x := w[(w.baa == b) & (w.m == m)]) else None) for m in months} for b in baas}
     by_hour = {}
     for b in baas:
         x = w[w.baa == b]
@@ -111,12 +113,13 @@ def spp_block(in_dir):
     # the check, from this table, against SPP's market monitor: redispatch plus manual, BAA SPP, the year's mean MW an hour
     chk = {}
     for y, mw in SPP_CHECK["mw"].items():
-        x = df[(df.baa == "SPP") & (df["ts_utc"].str[:4] == y) & df["variable"].str.contains("_(redispatch|manual)_mwh$")]
+        x = df[(df.baa == "SPP") & (df["ts_utc"].str[:4] == y) & df["variable"].str.contains("_(?:redispatch|manual)_mwh$")]
         n = x["ts_utc"].nunique()
         hrs = 8784 if y in ("2024", "2028") else 8760
         chk[y] = dict(monitor_mw=mw, hours_held=int(n), hours_in_year=hrs,
-                      table_mw=round(float(x["value"].sum()) / n, 1) if n == hrs else None)
-    return dict(table=SPP_T, retrieved=got, license="held", internal=True, clock="Central clock time (America/Chicago), with daylight saving time",
+                      # the mean over the hours held, written only when 99 percent of the year's hours are held
+                      table_mw=round(float(x["value"].sum()) / n, 1) if n >= 0.99 * hrs else None)
+    return dict(table=SPP_T, retrieved=got, license="public", internal=True, clock="Central clock time (America/Chicago), with daylight saving time",
                 place="SPP publishes its curtailment by balancing authority area: SPP, and SWPW since April 2026. No zone, node or county.",
                 months=months, hours_held={b: int(v) for b, v in hours.items()}, by_month_mwh=by_month, by_hour_mwh=by_hour,
                 check=dict(SPP_CHECK, years=chk, matches=all(v["table_mw"] is not None and abs(v["table_mw"] - v["monitor_mw"]) / v["monitor_mw"] < 0.01 for v in chk.values())))

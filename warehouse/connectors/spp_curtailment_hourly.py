@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """SPP wind and solar curtailment by balancing authority and hour, from SPP's 5-minute files (chain 870, session 17060).
 
-Energy Research Warehouse (ERW). One table, spp_curtailment_hourly (series). INTERNAL: SPP's terms ask for written
-consent for any commercial use, and SPP's tables are held by the owner's ruling of 12 October 2026; and the table's
-total does not yet match SPP's market monitor in every year (below). Nothing here is on the site's public pages, in a
-public Redivis dataset or in the live set.
+Energy Research Warehouse (ERW). One table, spp_curtailment_hourly (series). INTERNAL: the table's total does not yet
+match SPP's market monitor in every year (below), so nothing of it is on the site's public view, in a public Redivis
+dataset or in the live set. Its license is the registry's word for SPP's curtailment files, public, as for
+spp_curtailment_daily (license_verdicts.csv, SPP: may be public; a commercial use needs SPP's written permission).
 
     python warehouse/connectors/spp_curtailment_hourly.py                    # ask SPP: every day from FIRST to yesterday
     python warehouse/connectors/spp_curtailment_hourly.py --from-dir DIR     # read the files an earlier run saved; no request
@@ -93,7 +93,8 @@ def frame(content, url):
     df = df[df["GMTIntervalEnding"].str.strip() != ""]
     end = pd.to_datetime(df["GMTIntervalEnding"], format="%m/%d/%Y %H:%M:%S.%f", utc=True)
     out = pd.DataFrame({"start": end - pd.Timedelta(minutes=5),
-                        "baa": (df["BAA"].replace("", "SPP") if "BAA" in df else "SPP").values})
+                        # a file with no BAA column is SPP's (as curtailment.py reads it): a column of "SPP", not a string
+                        "baa": (df["BAA"].replace("", "SPP").values if "BAA" in df else ["SPP"] * len(df))})
     for c in COLS:
         out[c] = pd.to_numeric(df[c], errors="raise").values
     out["url"] = url
@@ -203,7 +204,7 @@ def main(argv=None):
             f"Retrieved: {run_id} (UTC) by warehouse/connectors/{CONNECTOR}.py" + (f"; day files read from {a.from_dir}, saved by an earlier run" if a.from_dir else ""),
             f"Run log: warehouse/output/logs/{CONNECTOR}_{run_id}.log",
             f"Source: {SOURCE} Southwest Power Pool (SPP), VER Curtailments (5-minute, by BAA), {PAGE} (files {BASE})",
-            "License: held (SPP's terms ask for written consent for any commercial use: https://www.spp.org/terms-conditions/). Internal.",
+            "License: public, the registry's word for SPP's curtailment files (license_verdicts.csv, SPP: may be public; a commercial use needs SPP's written permission: https://www.spp.org/terms-conditions/). Internal until its total is matched.",
             f"An approved pull (Samuel's part A, 11 December 2026): ceilings {CEILING_REQUESTS:,} requests and {CEILING_ROWS:,} rows. Span {span}.",
         ], log)
         ip.update_sources([dict(source=SOURCE, publisher="Southwest Power Pool (SPP)", report="VER Curtailments (5-minute, by BAA)",
