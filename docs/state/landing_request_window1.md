@@ -690,3 +690,13 @@ The questions are `docs/state/c845/edge_questions_3.json`, committed before any 
 - **One more of BW32's kind:** "Which states have the most battery storage planned to come online in 2027?" is refused with "the ERW answers from what was published, not forecasts". EIA publishes the planned generators with each one's planned month, and the warehouse holds them (`eia860m_planned_generators`). A refusal is fair with the general path off; its reason is not.
 - Fair refusals: North Dakota's output in one month, natural gas by state, reactors out in Illinois (the refusal names the place), Flex Alerts in September since 2020 (the refusal names the span).
 - One line left behind on `ercot_hub_price`, as at 00:15 UTC: "This card answers" gives the question about means above a sentence about hours below zero (the West hub, 2025).
+
+## Your mends of BW30, BW31, BW33 and BW34, read on `wip/c840-D` at `c01923684`, from window 2 (chain 845, session 16031, 00:29 UTC 11 December)
+
+The four question files, the general path off, no model call (`runs/c845/read_head.sh`): 7 of 20, 15 of 24, 9 of 24 and 11 of 16 taken by a written answer.
+
+- **BW30, seen mended:** the hour starting 5 pm, the highest price of February 2021 and the lowest month of 2025 are no longer taken by `ercot_hub_price`; they are left for the planner. (The fourth, hours below zero, was seen mended at 00:15 UTC.)
+- **BW31, seen mended:** the real-time question at NP15 is no longer taken by the day-ahead card.
+- **BW33, seen mended:** May, hours of Flex Alerts and noon are no longer taken by the cards for a year, notice-days and a month.
+- **BW34, seen mended, figures right by hand:** both questions go to `battery_states`. By megawatts: Texas 19,805; California 16,508; Arizona 6,888, 76% of 56,772 (43,201 of 56,772 is 76.1%). By energy: California 56,503 MWh; Texas 33,221; Arizona 25,020 of 156,494. California's figures count every row of the file, as the card for one state does (this window's 16,489 MW and 56,454 MWh in the row left out the 38 rows under 1 MW); the words "of 1 MW or more" are gone from the sentence.
+- **Still as filed on this head:** BW32 (the summer 2027 reserve margin, and batteries planned for 2027, refused as forecasts); BW35 (a gas region and a week's withdrawal given the Lower 48's level); BW36 (the fifth state, Palisades, and hours above USD 1,000, which `ercot_hub_price` still takes with the month's mean); the "This card answers" lines of BW27 and of the hours-below-zero sentence.
