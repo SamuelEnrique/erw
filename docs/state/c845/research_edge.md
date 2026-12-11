@@ -299,3 +299,14 @@ The questions: [`edge_questions_9.json`](edge_questions_9.json), committed befor
 - **Refused, each with a true reason:** n01 to n04 (ERCOT's battery reports are held to 27 August 2026), n05 (another grid), n08 (a destination country), n09 (imports), n12 (premium gasoline), n16 (wind and solar together), n18 (a past year of nuclear outages).
 
 With this set: 187 questions in ten files.
+
+## The tenth set: one member named, or a measure next to the card's (02:38 UTC 11 December, session 16049)
+
+The questions: [`edge_questions_10.json`](edge_questions_10.json), committed before any was put to the engine. They repeat across twenty cards the two forms the ninth set found: one member named where the card gives a total, and a measure next to the one the card gives. The general path off, no model call. **On main (`a1ae7e07b`) and on window 1's head (`42f3855f8`), 12 of 20 are taken; ten of the twelve on main are a card's own figure given to a question it does not answer.** No figure is wrong for the card's own question but one last digit (`runs/c845/head26_hand.py`).
+
+- **A member or a measure the card does not give** (rows BW50, BW51, BW53): offshore wind gets all wind (168,148 MW; the table holds offshore apart, 1,687 MW); an advance-vintage allowance gets the current vintage (USD 28.81; the table holds USD 28.76); Cushing gets US stocks; the Gulf Coast gets countries of origin; a signed interconnection agreement gets the whole queue; the longest time gets the median; one nuclear plant gets all US nuclear; the hour of the peak gets its size and day; datacenter construction in Texas gets the large loads card. On main the median price also gets the mean (window 1's head refuses it now).
+- **A wrong last digit** (row BW52): ERCOT's reserve margin for summer 2030 at the peak net load hour prints as -19.1% where the table's -19.1517 is -19.2%: rounded twice, as BW45.
+- **Right:** the reserve margin at the peak load hour (-12.7%, 115,501 MW against 132,240 MW); large loads approved and observed running (8,927, 3,900 and 3,675 MW); on window 1's head, CAISO's solar curtailment in May 2026 (1,361,346 MWh against 382,842 MWh, the daily series agrees).
+- **Refused, rightly:** seven on main (a basin, one reactor unit, a spread of two prices, a county, one utility, salt caverns, the best day).
+
+With this set: 207 questions in eleven files. The form that finds most: name one member of what a card totals.
