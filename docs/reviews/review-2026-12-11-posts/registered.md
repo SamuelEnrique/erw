@@ -15,3 +15,19 @@ Each section is committed before the readers it names are started. Nothing in a 
 **R4 holds on a round** when both controls pass at least two of its three draws and each of the seven passes at most one. **R4 is proved here** when it holds on both K1 and K2. If it fails on either, that is the result and is reported, and the hunt of part B still records both verdicts for every candidate, so nothing chosen depends on R4 alone.
 
 **Faults.** Every "wrong" a reader names against a control is checked against the source and listed. The queue's divorce line is a known fault (ruling 2); its words are not mended here, because the test is of the posts as the owner posted them.
+
+## Round H: the hunt's candidates under both steps (session 17402, 11 December 2026, registered before any reader of round H)
+
+**Round K's result, read before this was written** (`roundK1/score.txt`, `roundK2/score.txt`): both controls passed R4 in 6 draws of 6; six of the seven passed none; Christmas passed 2 draws in K1 and 3 in K2, so R4 by its draws alone did not hold on either round. Every reader of both rounds named the divorce line, 9 of 18 named the Thanksgiving post's "ovens" as a cause the chart cannot show, and 5 of 18 named Christmas's comparison with weekdays. The answering subagent's Q2 checked that last fault against the table: Christmas 2025 was 19.2% below the weekdays of 1 to 20 December and 15.0% below that month's Sundays; in 2022 to 2024 it was 5.4% to 7.2% below the Sundays. The fault is judged true (the comparison makes the gap look larger, and 2025 is the widest year held), so Christmas does not go forward under R4's fault rule, and would go back for mending.
+
+**The candidates.** 35 of the 39 questions were answered by two routes each and 1 was dropped (`answers.md` has every answer; Q30, the Texas large-load queue, holds no total requested). The editor chose 15 for the readers by the six points of the standard, and wrote the rest down with the point each fails (`answers.md`). Each candidate is set as a post on the day it would go out: `batchHA.md` (ten posts) and `batchHB.md` (nine), each holding both controls in the words of round K, keys in `batchHA_key.txt` and `batchHB_key.txt`.
+
+**The readers.** `prompts.md`, unchanged. Three draws of three fresh subagents on each batch: eighteen readers.
+
+**Scoring.** `kill_score.py`, R0 and R4, every editor judgment in `judged_H.txt` before totals are read; every fault named is checked against the source and listed with its verdict.
+
+**The round is valid** when, on each batch, both controls pass at least two R4 draws (as in every round since chain 865's round 4). If a batch is not valid, its candidates' verdicts are reported and not relied on.
+
+**What goes forward.** Under R4: at least two draws of three, and no true fault left standing (a true fault is mended and the mended words go to nine new readers, as R4 says). At most five films. Both verdicts, R0 and R4, are written for every candidate.
+
+**The map's measure** is chosen among A1 (the bill), A5 (wind and sun) and A9 (the price) by, in order: the most of the nine readers who say correctly what it means; then the most draws in which the outsider stops; then the most R4 draws passed. The two professionals' faults on each are checked too; a map with a true fault left standing is mended before it is built.
