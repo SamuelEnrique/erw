@@ -482,6 +482,18 @@ class Bw20(unittest.TestCase):
             self.assertEqual((c["numbers"]["reactors"], c["numbers"]["out_whole"], c["numbers"]["out_part"]), (3, 1, 1))
 
 
+class Bw23(unittest.TestCase):
+    """Chain 840 (D2, window 2's row BW23): hours below zero said three ways, never intervals added as fractions of an hour."""
+
+    def test_negative_hours(self):
+        import q_ercot_hub_price as m
+        rows = [{"market": "real-time", "interval_start_utc": f"2026-10-01T0{h}:{q:02d}:00Z", "usd_mwh": v}
+                for h, vals in ((5, (-1, -1, -1, -1)), (6, (-2, 1, 1, 1)), (7, (2, 2, 2, 2))) for q, v in zip((0, 15, 30, 45), vals)]
+        rows += [{"market": "day-ahead", "interval_start_utc": f"2026-10-01T0{h}:00:00Z", "usd_mwh": v} for h, v in ((5, -2), (6, 3), (7, 4))]
+        n = m.numbers(rows)
+        self.assertEqual((n["rtm_negative_intervals"], n["rtm_hours_any_negative"], n["rtm_hours_mean_negative"], n["dam_hours_negative"]), (5, 2, 1, 1))
+
+
 class Lng(unittest.TestCase):
     def test_eias_total_not_the_terminals_sum(self):
         import engine

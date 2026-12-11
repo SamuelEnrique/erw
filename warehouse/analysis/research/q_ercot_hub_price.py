@@ -100,7 +100,9 @@ def compute(in_dir=None, question=None):
         rows += [{"hub": hub, "market": "day-ahead" if var == "dam" else "real-time", "interval_start_utc": r["ts_utc"], "usd_mwh": float(r["value"]),
                   "table": TABLES[0], "read": r["retrieved_at"]} for _, r in g.iterrows()]
     words = HUBS[hub][0] + ("" if named else " (no hub was named)")
+    negative = bool(re.search(r"below zero|negative|under zero|less than zero", (question or "").lower()))
     return rows, {"tables": [table_line(t_, in_dir) for t_ in TABLES], "hub": hub, "words": words, "label": label, "kind": kind, "lead": lead, "is_month": is_month,
+                  "negative": negative,
                   "asks": f"What were the mean day-ahead and real-time prices at {words} over {label}, and the gap between them? ({kind})"}
 
 
@@ -112,12 +114,30 @@ def numbers(rows):
     hi = max(r_, key=lambda x: x["usd_mwh"])
     return {"dam_hours": len(d), "rtm_intervals": len(r_), "dam_mean_usd": round(md, 3), "rtm_mean_usd": round(mr, 3),
             "gap_usd": round(round(md, 3) - round(mr, 3), 3), "rtm_max_usd": hi["usd_mwh"], "rtm_max_interval_utc": hi["interval_start_utc"],
-            "rtm_negative_intervals": sum(1 for x in r_ if x["usd_mwh"] < 0)}
+            "rtm_negative_intervals": sum(1 for x in r_ if x["usd_mwh"] < 0),
+            # chain 840 (D2, window 2's row BW23): hours below zero said three ways, never as intervals added as fractions of an hour
+            "rtm_hours_any_negative": len({x["interval_start_utc"][:13] for x in r_ if x["usd_mwh"] < 0}),
+            "rtm_hours_mean_negative": sum(1 for v in hour_means(r_).values() if v < 0),
+            "dam_hours_negative": sum(1 for x in d if x["usd_mwh"] < 0)}
+
+
+def hour_means(r_):
+    """The mean of each clock hour's 15-minute real-time prices (Central offsets are whole hours, so a UTC hour is a Central hour)."""
+    by = {}
+    for x in r_:
+        s_, c = by.get(x["interval_start_utc"][:13], (0.0, 0))
+        by[x["interval_start_utc"][:13]] = (s_ + x["usd_mwh"], c + 1)
+    return {k: v[0] / v[1] for k, v in by.items()}
 
 
 def card(rows, meta, n):
     w, lab = meta["words"], meta["label"]
-    if meta["lead"] == "rtm":
+    if meta.get("negative"):
+        sub = (f"In {lab}, the real-time price at {w} was below zero in {fmt(n['rtm_negative_intervals'], 0)} of its {fmt(n['rtm_intervals'], 0)} "
+               f"15-minute intervals: {fmt(n['rtm_hours_any_negative'], 0)} clock hours held at least one such interval, and in "
+               f"{fmt(n['rtm_hours_mean_negative'], 0)} the hour's mean was below zero; the day-ahead price was below zero in "
+               f"{fmt(n['dam_hours_negative'], 0)} of {fmt(n['dam_hours'], 0)} hours")
+    elif meta["lead"] == "rtm":
         sub = f"The real-time price at {w} averaged USD {fmt(n['rtm_mean_usd'], 2)} per MWh over {lab}; the day-ahead price averaged USD {fmt(n['dam_mean_usd'], 2)}"
     elif meta["lead"] == "dam":
         sub = f"The day-ahead price at {w} averaged USD {fmt(n['dam_mean_usd'], 2)} per MWh over {lab}; the real-time price averaged USD {fmt(n['rtm_mean_usd'], 2)}"
@@ -125,7 +145,8 @@ def card(rows, meta, n):
         sub = (f"Over {lab}, the day-ahead price at {w} averaged USD {fmt(n['dam_mean_usd'], 2)} per MWh and the real-time price USD "
                f"{fmt(n['rtm_mean_usd'], 2)}")
     way = "above" if n["gap_usd"] > 0 else "below" if n["gap_usd"] < 0 else "level with"
-    sub += (f", so day-ahead ran USD {fmt(abs(n['gap_usd']), 2)} {way} real-time" if n["gap_usd"] else ", level with each other")
+    if not meta.get("negative"):
+        sub += (f", so day-ahead ran USD {fmt(abs(n['gap_usd']), 2)} {way} real-time" if n["gap_usd"] else ", level with each other")
     max_local = pd.Timestamp(n["rtm_max_interval_utc"]).tz_convert(TZ).strftime("%d %B %Y, %H:%M").lstrip("0")
     why = (f"ERCOT's settlement point prices at the hub ({meta['hub']}), as the warehouse holds them: the plain mean of the {fmt(n['dam_hours'], 0)} day-ahead "
            f"hours and of the {fmt(n['rtm_intervals'], 0)} real-time 15-minute intervals of {lab} in Central prevailing time ({meta['kind']}); not weighted "
@@ -161,6 +182,10 @@ print("rtm_mean_usd=%%.3f" %% rt.mean())
 print("gap_usd=%%.3f" %% (round(da.mean(), 3) - round(rt.mean(), 3)))
 print("rtm_max_usd=%%.3f" %% rt.max())
 print("rtm_negative_intervals=%%d" %% (rt < 0).sum())
+r = d[d["market"] == "real-time"].assign(h=lambda x: x["interval_start_utc"].str[:13])
+print("rtm_hours_any_negative=%%d" %% r.loc[r["usd_mwh"] < 0, "h"].nunique())
+print("rtm_hours_mean_negative=%%d" %% (r.groupby("h")["usd_mwh"].mean() < 0).sum())
+print("dam_hours_negative=%%d" %% (da < 0).sum())
 ''' % CSV_NAME
 
 
