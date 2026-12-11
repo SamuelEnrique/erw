@@ -1,10 +1,11 @@
 """Research answer: how many MW of battery storage were operating in a state or the US, in the latest month EIA-860M gives.
 
 Chain 840 (part D2, the twenty's p05). EIA's Preliminary Monthly Electric Generator Inventory (Form EIA-860M), as the warehouse
-holds it (eia860m_operating_generators): one row per operating generator of 1 MW or more, with its state, technology,
+holds it (eia860m_operating_generators): one row per operating generator EIA-860M lists, with its state, technology,
 nameplate capacity (MW) and, for storage, its energy capacity (MWh), as of the month of the file (the rows' vintage). The
 question names the state (the US when it names none). Batteries are the generators EIA lists with the technology
-"Batteries"; flywheels and other storage are not counted. Generators under 1 MW are not in EIA-860M. The month is the file's
+"Batteries"; flywheels and other storage are not counted. EIA-860M is meant for generators of 1 MW or more, but the file lists
+some smaller (chain 840, window 2's row BW34: 73 battery rows under 1 MW), so the count is of the rows it lists. The month is the file's
 own; an earlier month is not held in this table, so a question naming one is not answered here.
 
 Chain 840 (part D2, the sixty's d09): a question asking what was added (or came online, or began operating) in a year
@@ -26,7 +27,9 @@ NAME = "battery_capacity"
 TITLE = "BATTERY STORAGE OPERATING"
 ASKS = "How many MW of battery storage were operating in a state or the US in the latest month EIA-860M gives, and how many MWh?"
 MATCH = [("batter", "battery storage", "energy storage"), ("mw", "megawatt", "capacity", "operating", "installed", "how much", "how many")]
-AVOID = ("earn", "revenue", "premium", "spread", "price", "charge", "carbon", "co2", "hour", "planned", "retire", "queue", " gas", "how many states", "number of states")      # chain 840: a count of states is neither answer's
+AVOID = ("earn", "revenue", "premium", "spread", "price", "charge", "carbon", "co2", "hour", "planned", "retire", "queue", " gas", "how many states", "number of states",
+         "which state", "what state", "top state", "by state", "leading state", "states with", "states have", "states had", "states added", "states hold",
+         "state has the most", "state had the most")      # chain 840 (BW34): a ranking of states is battery_states'      # chain 840: a count of states is neither answer's
 PLACES = set(ALL_STATES)
 COVERS = set()
 TAKES_QUESTION = True
@@ -90,12 +93,12 @@ def card(rows, meta, n):
     energy = (f"{fmt(n['energy_mwh'], 0)} MWh of energy" if n["with_energy"] == n["generators"]
               else f"{fmt(n['energy_mwh'], 0)} MWh for the {n['with_energy']} that state it")
     sub = (f"In {meta['label']}, {fmt(n['nameplate_mw'], 0)} MW of battery storage was operating in {meta['where']} "
-           f"({fmt(n['generators'], 0)} batteries of 1 MW or more), {energy}{hours}")
+           f"({fmt(n['generators'], 0)} battery generators EIA-860M lists), {energy}{hours}")
     if meta.get("added"):
         sub = (f"{fmt(n['nameplate_mw'], 0)} MW of battery storage in {meta['where']} began operating in {meta['added']} and was still operating in "
-               f"{meta['label']} ({fmt(n['generators'], 0)} batteries of 1 MW or more), {energy}{hours}")
+               f"{meta['label']} ({fmt(n['generators'], 0)} battery generators EIA-860M lists), {energy}{hours}")
     why = ("EIA's Preliminary Monthly Electric Generator Inventory (EIA-860M), the operating generators of its latest month held, technology "
-           "\"Batteries\": nameplate MW summed, and the energy capacity EIA lists for each. Generators under 1 MW, flywheels and other storage are not in it."
+           "\"Batteries\": nameplate MW summed, and the energy capacity EIA lists for each. Flywheels and other storage are not in it."
            + (f" Only those whose operating year is {meta['added']}: a battery that began operating that year and has retired since is not in this "
               "month's list, so the figure is what was added and still runs." if meta.get("added") else ""))
     by = {}

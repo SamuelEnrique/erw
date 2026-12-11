@@ -518,6 +518,23 @@ class Bw30to33(unittest.TestCase):
             self.assertEqual(engine.pick(q)[0].NAME, name, q)
 
 
+class Bw34(unittest.TestCase):
+    """Chain 840 (D2, window 2's row BW34): a ranking of states goes to battery_states, by MWh when asked; the count's
+    words say what the file lists, not "1 MW or more"."""
+
+    def test_rankings_go_to_battery_states(self):
+        import engine
+        for q in ("Which states have the most battery storage operating?",
+                  "Which state has the most battery storage by MWh of energy capacity?"):
+            self.assertEqual(engine.pick(q)[0].NAME, "battery_states", q)
+        self.assertEqual(engine.pick("How much battery storage is operating in the US?")[0].NAME, "battery_capacity")
+
+    def test_no_one_megawatt_claim(self):
+        here = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "warehouse", "analysis", "research")
+        for f in ("q_battery_capacity.py", "q_battery_states.py"):
+            self.assertNotIn("of 1 MW or more)", open(os.path.join(here, f), encoding="utf-8").read(), f)
+
+
 class Lng(unittest.TestCase):
     def test_eias_total_not_the_terminals_sum(self):
         import engine

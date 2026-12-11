@@ -1,7 +1,8 @@
 """Research answer: which states hold, or added in a year, the most battery storage, in the latest month EIA-860M gives.
 
 Chain 840 (part D2, the fourth twenty's b11). The same rows as battery_capacity (eia860m_operating_generators, technology
-"Batteries", generators of 1 MW or more, the file's own month), summed by state and ranked by nameplate MW. A question
+"Batteries", every row the file lists, the file's own month), summed by state and ranked by nameplate MW, or by energy capacity
+(MWh) when the question asks for it (chain 840, window 2's row BW34). A question
 naming a year with "added" (or came online, began operating) ranks the batteries whose operating year is that year and
 that still operate in the file's month, said so; a battery that began that year and has retired since is not in the table.
 A year without "added" is not read: the MW operating at a past time is not held here.
@@ -20,7 +21,7 @@ NAME = "battery_states"
 TITLE = "BATTERY STORAGE BY STATE"
 ASKS = "Which states have the most battery storage operating, or added the most in a year, in EIA-860M's latest month?"
 MATCH = [("batter", "battery storage", "energy storage"), ("which state", "what state", "top state", "by state", "leading state", "states with",
-                                                              "states have", "states had", "states added", "states hold")]      # never "united states"
+                                                              "states have", "states had", "states added", "states hold", "state has the most", "state had the most")]      # never "united states"
 AVOID = ("earn", "revenue", "premium", "spread", "price", "charge", "carbon", "co2", "hour", "planned", "retire", "queue", " gas", "how many states", "number of states")      # chain 840: a count of states is neither answer's
 PLACES = set()
 COVERS = set()
@@ -48,20 +49,23 @@ def compute(in_dir=None, question=None):
     vint = sorted(d["vintage"].unique())
     if len(vint) != 1:
         raise NoData(f"the table holds more than one month ({', '.join(vint)})")
-    rows = [{"entity": r["entity_id"], "state": r["state"], "nameplate_mw": float(r["nameplate_mw"]), "operating_year": r["operating_year"],
+    by_mwh = bool(re.search(r"\bmwh\b|energy capacity|megawatt.hours", q))
+    rows = [{"entity": r["entity_id"], "state": r["state"], "nameplate_mw": float(r["nameplate_mw"]),
+             "energy_mwh": float(r["energy_capacity_mwh"]) if str(r["energy_capacity_mwh"]).strip() not in ("", "nan") else None,
+             "operating_year": r["operating_year"],
              "month": vint[0], "table": TABLES[0], "read": r["retrieved_at"]} for _, r in d.iterrows()]
     label = pd.Period(vint[0], "M").strftime("%B %Y")
     added = years[0] if years else None
-    return rows, {"tables": [table_line(TABLES[0], in_dir)], "label": label, "added": added,
+    return rows, {"tables": [table_line(TABLES[0], in_dir)], "label": label, "added": added, "by_mwh": by_mwh,
                   "asks": (f"Which states added the most battery storage in {added} (batteries still operating in {label}, EIA-860M)?" if added else
                            f"Which states had the most battery storage operating in {label} (EIA-860M's latest month held)?")}
 
 
-def ranked(rows):
+def ranked(rows, field="nameplate_mw"):
     by = {}
     for r in rows:
         s = by.setdefault(r["state"], [0.0, 0])
-        s[0] += r["nameplate_mw"]
+        s[0] += r[field] or 0.0
         s[1] += 1
     return sorted(((st, (round(v[0], 3), v[1])) for st, v in by.items()), key=lambda x: (-x[1][0], x[0]))      # rounded: float sums agree with battery_capacity
 
@@ -71,6 +75,10 @@ def numbers(rows):
     out = {"states": len(rk), "batteries": len(rows), "total_mw": round(sum(r["nameplate_mw"] for r in rows), 3)}
     for i, (st, (mw, k)) in enumerate(rk[:3], 1):
         out[f"state{i}"], out[f"state{i}_mw"] = st, round(mw, 3)
+    re_ = ranked(rows, "energy_mwh")
+    out["total_mwh"] = round(sum(r["energy_mwh"] or 0.0 for r in rows), 3)
+    for i, (st, (mwh, k)) in enumerate(re_[:3], 1):
+        out[f"mwh_state{i}"], out[f"mwh_state{i}_mwh"] = st, round(mwh, 3)
     return out
 
 
@@ -78,12 +86,18 @@ def card(rows, meta, n):
     rk = ranked(rows)
     top = "; ".join(f"{NAMES.get(st, st)} {fmt(mw, 0)} MW" for st, (mw, k) in rk[:3])
     share = sum(mw for _, (mw, k) in rk[:3]) / n["total_mw"] * 100 if n["total_mw"] else 0
-    if meta["added"]:
+    if meta.get("by_mwh"):
+        top_e = "; ".join(f"{NAMES.get(n[f'mwh_state{i}'], n[f'mwh_state{i}'])} {fmt(n[f'mwh_state{i}_mwh'], 0)} MWh" for i in (1, 2, 3) if f"mwh_state{i}" in n)
+        sub = (f"Of the {fmt(n['total_mwh'], 0)} MWh of battery energy capacity "
+               + (f"that began operating in {meta['added']} and still operates in {meta['label']}" if meta["added"] else f"operating in {meta['label']}")
+               + f", the most is in {top_e}")
+    elif meta["added"]:
         sub = (f"Of the {fmt(n['total_mw'], 0)} MW of batteries that began operating in {meta['added']} and still operate in {meta['label']}, "
                f"the most are in {top}, {fmt(share, 0)}% of the whole between them")
     else:
         sub = (f"Of the {fmt(n['total_mw'], 0)} MW of batteries operating in {meta['label']}, the most are in {top}, {fmt(share, 0)}% of the whole between them")
-    why = ("EIA-860M, the file's own month: every battery of 1 MW or more, summed by its state, nameplate MW. "
+    why = ("EIA-860M, the file's own month: every battery generator it lists, summed by its state, nameplate MW"
+           + (" and the energy capacity EIA lists for each (a row without one counts none)" if meta.get("by_mwh") else "") + ". "
            + ("A battery that began operating in the year and has retired since is not in the file, so the year's additions can read low. " if meta["added"] else "")
            + f"{n['states']} states and {fmt(n['batteries'], 0)} batteries in all.")
     head = rk[:TOP]
@@ -108,6 +122,10 @@ print("batteries=%%d" %% len(d))
 print("total_mw=%%.3f" %% d["nameplate_mw"].sum())
 for i in range(min(3, len(g))):
     print("state%%d_mw=%%.3f" %% (i + 1, g["nameplate_mw"].iloc[i]))
+e = d.groupby("state")["energy_mwh"].sum().reset_index().sort_values(["energy_mwh", "state"], ascending=[False, True])
+print("total_mwh=%%.3f" %% d["energy_mwh"].fillna(0).sum())
+for i in range(min(3, len(e))):
+    print("mwh_state%%d_mwh=%%.3f" %% (i + 1, e["energy_mwh"].iloc[i]))
 ''' % CSV_NAME
 
 
