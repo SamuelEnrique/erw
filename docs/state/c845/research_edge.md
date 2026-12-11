@@ -199,3 +199,25 @@ The questions: [`edge_questions_6.json`](edge_questions_6.json), committed befor
 Not answered, four: j20, "What did the real-time price at ERCOT's Houston hub average in 2024?", refused with the reason "the question names more than one hub", which is not so (BW40; the first set's wording of it is answered with USD 26.89); j03 (Texas wind's share in 2024), j07 (crude bought from Saudi Arabia in 2024) and j16 (how big ERCOT's queue is) are not taken by a card in these words and go to the planner.
 
 **In all, 144 questions put to the written answers with no model, in seven files: no wrong number on any card.**
+
+## The Research page's own "Twenty more: oil and power", worked by hand (main at `be4ae516e`, 01:55 UTC 11 December)
+
+Window 1's landing of 01:37 UTC put a section at the foot of the Research page, on Friday's path: twenty questions of its own with the sentence each got (`site/data/research/twenty_c840.json`: 18 answered, 2 refused, no model). They are not this window's questions, but a reviewer reads them, so each of the eighteen sentences was worked a second time from the tables (`runs/c845/head12_hand.py`, and `head11_hand.py` for the four worked before). **All eighteen are right; both refusals are true** (a forecast of Brent for December 2027; a company's net income).
+
+| Stored answer | Its figures | By hand, from the table |
+|---|---|---|
+| o01, o05, commercial crude stocks | 422.2 million barrels in the week of 2026-11-27, 1.2% and 1.5% below | 422,194 thousand barrels; -1.24%; -1.48% |
+| o02, o06, crude imports | 6,351 thousand barrels a day in September 2026; Canada 3,954 (62.3%), Venezuela 683 (10.8%), Brazil 271 (4.3%); 19 countries | 6,351; 3,954 (62.3); 683 (10.8); 271 (4.3); 19 country series |
+| o03, o08, pump prices | regular USD 3.464, up USD 0.524; diesel USD 5.286, up USD 1.621 | 3.464 against 2.940; 5.286 against 3.665 |
+| o04, LNG exports | 532.5 Bcf in September 2026, 17.75 Bcf a day | the first set's e07 |
+| o07, WTI at Cushing | USD 86.72 on 2026-12-01, up 45.8% from USD 59.47; mean of 21 trading days USD 89.25 | 86.72; 59.47; 45.8%; 21 days, 89.25 |
+| o09, the state whose crude output grew most | New Mexico, 185 thousand barrels a day more, to 2,420, July 2025 to July 2026 | 185.3; 2,235 to 2,420; the next state Alaska at 63.8 |
+| p01, p02, p09, the US in 2025 | 4,425.0 TWh; wind 461.6 (10.4%); natural gas 1,811.0 (40.9%); nuclear 785.3 (17.7%) | 4,425.0; 461.58 (10.4); 1,811.0 (40.9); 785.3 (17.7); twelve months held |
+| p03, US residential price | 18.17 cents per kWh in September 2026, 144.87 million MWh, 145,518,622 accounts | USD 181.7 per MWh; 144,872,111 MWh; 145,518,622 |
+| p04, Texas solar | 8.05 TWh of 59.8 TWh in September 2026, 13.5% | 8.05; 59.8; 13.5 |
+| p05, Texas batteries | 19,805 MW, 271 generators, 33,221 MWh | 19,804.9; 271; 33,220.6 |
+| p06, Texas commercial sales | 17.68 million MWh, 1,518,950 accounts, 8.96 cents per kWh | 17,683,082 MWh; 1,518,950; USD 89.6 per MWh |
+| p07, CAISO's peak in 2025 | 43,860 MW on 21 August 2025 (local time) | 43,860 in the hour from 19:00 Pacific on 21 August, of 8,760 hours |
+| p08, California's largest source in 2025 | natural gas, 74.3 TWh of 205.1 TWh (36.2%) | 74.29; 205.1; 36.2; solar next at 54.89 |
+
+Nothing to file. One thing a reader may notice and that is true to the table: the nineteen countries' imports sum to 6,336 thousand barrels a day against EIA's total of 6,351, so the shares are of EIA's total, not of the countries listed.
