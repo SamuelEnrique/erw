@@ -1316,6 +1316,79 @@ def blind_check(r, niche, geography, store, log, today=None, most=20, lead_searc
     return summary
 
 
+_RAISE_TITLE = re.compile(r"^\s*(?:Exclusive:\s*|Scoop:\s*)?([A-Z][\w&.'-]*(?: [A-Z][\w&.'-]*){0,3}?) (?:Raises|Raised|Secures|Secured|Closes|Closed|Lands|Bags|Nabs)\b"
+                          r".{0,80}\b(?:Series [A-F]|[Ss]eed|[Rr]ound|[Ff]unding|[Mm]illion|[Bb]illion|\$\d)")
+
+
+def round_names(state):
+    """Chain 875 (both readers of datacenter try 5 of chain 845: Emerald AI's Series A of USD 150 million was in the
+    report's references and in no table, and TAR's Series A was not found): the private companies a saved run names: its
+    Companies rows not listed on an exchange, its Capital rows, and the companies whose raise a page it read announces in
+    its title ("Emerald AI Raises $150 Million Series A ...")."""
+    names, public = [], set()
+    m2 = state.get("m2") or {}
+    for p in (m2.get("incumbents") or {}).get("players") or []:
+        status = str(p.get("status") or "").strip().lower()
+        if status == "public" or str(p.get("ticker") or "").strip() or re.search(r"subsidiar|cooperative|government|federal|owned by", status):
+            public.update(k for k in party_keys(str(p.get("name") or "")))
+            continue
+        names.append(str(p.get("name") or ""))
+    for x in (m2.get("capital") or {}).get("rounds") or []:
+        names.append(str(x.get("company") or ""))
+    srcs = state.get("sources") or {}
+    for s in srcs.values() if isinstance(srcs, dict) else srcs:
+        m = _RAISE_TITLE.search(str(s.get("title") or ""))
+        if m:
+            names.append(m.group(1))
+    out = []
+    for n in names:
+        n = " ".join(n.split()).strip(" .,")
+        if (len(n) >= 2 and n.lower() not in {x.lower() for x in out} and not re.search(r"(?i)department|commission|agency|office|^DOE$", n)
+                and not set(party_keys(n)) & public and " and " not in n):
+            out.append(n)
+    # a name that is the first word of a longer name of the list is that company ("Prometheus" of "Prometheus
+    # Hyperscale": asked alone, it found another Prometheus's Series B of USD 12 billion)
+    return [n for n in out if not any(o != n and o.lower().startswith(n.lower() + " ") for o in out)]
+
+
+def rounds_check(r, niche, geography, store, log, names, today=None, most=16, lead_searches=10, hosts=None, read=None):
+    """Chain 875: each private company a saved run names is a lead, "its latest funding round": looked up on primary
+    pages as the blind reader's leads are (LEADS_SEARCH), and a round found joins the store only through checked_events.
+    A company whose latest round the store already holds in the span is not asked again. Returns a summary."""
+    today = today or dt.date.today()
+    since = today - dt.timedelta(days=365)
+    run_day = today.isoformat()
+    read = read or (lambda rows: {})
+    # a round held from the last four months is taken as the latest; an older one may have been followed (TAR's seed of
+    # June 2026 was held, its Series A of September was not)
+    recent = today - dt.timedelta(days=120)
+    held = " ".join(e["what"] for e in store.get("events") or [] if e.get("kind") == KINDS[2] and in_span(e["date"], today)
+                    and (_day_span(e["date"]) or (today, today))[1] >= recent).lower()
+    asked = [n for n in names if not re.search(rf"\b{re.escape(n.lower())}\b", held)][:most]      # a word, not a part of one ("TAR" in "start-up")
+    log(f"  events, the rounds check: {len(names)} private companies named, {len(asked)} without a round held: {', '.join(asked)[:300]}")
+    if not asked:
+        return {"day": run_day, "new": 0, "left_out": 0, "leads": 0, "leads_found": 0}
+    leads = [{"expect": f"{n}: its latest funding round, if any, from {day_words(since)} to {day_words(today)} (the round's name, the amount, "
+                        f"the month, the lead investor), as the company or the press announced it",
+              "search": f"{n} raises Series funding round 2026"} for n in asked]
+    system = SYSTEM.format(niche=niche, geography=geography or "any, US first")
+    notes = research_on(r, "events: the companies' latest rounds, each looked up", system,
+                        LEADS_SEARCH.format(today=day_words(today), since=day_words(since),
+                                            leads="\n".join(f"Lead {k}: {x['expect']} (a search: {x['search']})" for k, x in enumerate(leads, 1))),
+                        lead_searches, hosts, log)
+    rows = list_events(r, niche, geography, notes, today, since, "events: the list from the companies' rounds", leads=leads)
+    kept, out = _stand_rows(r, rows, today, log, "round lead", run_day, read(rows))
+    store["left_out"] += out
+    new = sum(1 for e in kept if add_event(store, e))
+    check = {"day": run_day, "kind": "rounds", "leads": [{"expect": x["expect"], "search": x["search"],
+                                                          "state": "found" if any(e.get("lead") == x["expect"] for e in kept) else "not found"} for x in leads]}
+    store.setdefault("checks", []).append(check)
+    log(f"  events, the rounds check: {len(rows)} events listed, {len(kept)} stand ({new} new to the store), {len(out)} left out")
+    summary = {"day": run_day, "new": new, "left_out": len(out), "leads": len(leads), "leads_found": len(kept), "rounds": True}
+    store["passes"].append(dict(summary, usd=round(r.cost, 4), searches=r.searches, calls=r.calls, search=True))
+    return summary
+
+
 def check_markdown(store):
     """The latest blind check as a page a person reads: each lead, its state and the event and page that answer it."""
     checks = [c for c in store.get("checks") or [] if c.get("kind") == "blind"]
@@ -1503,6 +1576,8 @@ def main(argv=None):
     ap.add_argument("--headlines", action="store_true",
                     help="chain 875: with --from-pages, only the pages whose headline gives a figure no held line gives, each read around that figure")
     ap.add_argument("--tidy", action="store_true", help="chain 875: no model call: the lines held merged by today's rule of one event")
+    ap.add_argument("--rounds-check", metavar="STATE.json",
+                    help="chain 875: each private company a saved run names (its rows, its rounds, a page title announcing a raise) is looked up for its latest round")
     ap.add_argument("--blind-check", action="store_true",
                     help="chain 875: a reader shown no list names what the twelve months should hold; each lead is matched to the store or searched on primary hosts, else written down as not found")
     args = ap.parse_args(argv)
@@ -1548,6 +1623,10 @@ def main(argv=None):
             store["passes"].append(dict(summary, usd=0.0, searches=0, calls=0, search=False))
         elif args.from_pages:
             summary = from_pages(r, args.niche, args.geography, store, pages_store, log, dt.date.today(), most_pages=args.pages_most, headlines=args.headlines)
+        elif args.rounds_check:
+            names = round_names(json.load(open(args.rounds_check, encoding="utf-8")))
+            summary = rounds_check(r, args.niche, args.geography, store, log, names, dt.date.today(), most=args.leads,
+                                   lead_searches=args.lead_searches, hosts=hosts, read=read)
         elif args.blind_check:
             summary = blind_check(r, args.niche, args.geography, store, log, dt.date.today(), most=args.leads,
                                   lead_searches=args.lead_searches, hosts=hosts, read=read)
