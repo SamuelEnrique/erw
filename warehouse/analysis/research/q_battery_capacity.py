@@ -21,7 +21,7 @@ import pandas as pd
 
 from engine_places import ALL_STATES
 from q_generation_mix import CODES, place_name, states_in
-from research_common import NoData, callout, do_file, fmt, read_table, table_line
+from research_common import NoData, callout, do_file, fmt, latest_month_check, month_taken_out, read_table, table_line
 
 NAME = "battery_capacity"
 TITLE = "BATTERY STORAGE OPERATING"
@@ -35,6 +35,7 @@ COVERS = set()
 TAKES_QUESTION = True
 ANY_YEAR = True
 ADDED = (" added", " new ", " came online", " come online", " began operating", " begun operating", " commissioned", " brought online", " built")
+ANY_MONTH = True      # chain 840 (BW71): EIA-860M's own latest month, named, is read; any other month is refused
 TABLES = ["eia860m_operating_generators"]
 CSV_NAME = "erw_2026_research_battery_capacity.csv"
 
@@ -50,6 +51,7 @@ def read_question(question):
 
 
 def compute(in_dir=None, question=None):
+    question, month_named = month_taken_out(question)      # chain 840 (BW71)
     place = read_question(question)
     q = " " + re.sub(r"[^a-z0-9 ]+", " ", (question or "").lower()) + " "
     years = sorted(set(re.findall(r"\b((?:19|20)\d\d)\b", q)))
@@ -66,6 +68,7 @@ def compute(in_dir=None, question=None):
     vint = sorted(d["vintage"].unique())
     if len(vint) != 1:
         raise NoData(f"the table holds more than one month ({', '.join(vint)})")
+    latest_month_check(month_named, str(vint[0])[:7])
     rows = [{"entity": r["entity_id"], "name": r["name"], "state": r["state"], "balancing_authority": r["balancing_authority"],
              "nameplate_mw": float(r["nameplate_mw"]), "energy_mwh": float(r["energy_capacity_mwh"]) if str(r["energy_capacity_mwh"]).strip() else None,
              "operating_year": r["operating_year"], "month": vint[0], "table": TABLES[0], "read": r["retrieved_at"]} for _, r in d.iterrows()]

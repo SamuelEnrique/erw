@@ -131,13 +131,16 @@ def numbers(rows):
     a, b = period(rows, "latest"), period(rows, "year_before")
     ms = sorted({r["month"] for r in rows if r["role"] == "latest"})
     bs = sorted({r["month"] for r in rows if r["role"] == "year_before"})
-    lat = sorted(((e, v) for e, v in a.items() if e != TOTAL), key=lambda x: -x[1][2])
+    # chain 840 (window 2's row BW67): the order is the figure, then the country's name, so a run gives one order; a country level with
+    # others takes the place of the first of them, and the others level with it are counted
+    lat = sorted(((e, v) for e, v in a.items() if e != TOTAL), key=lambda x: (-x[1][2], x[1][0]))
     total = a[TOTAL][2]
     nm = next(x for x in lat if x[1][1])
     nb = next((v for e, v in b.items() if v[1]), None)
     out = {"month": ms[0] if len(ms) == 1 else ms[0][:4], "months": len(ms), "total_kbbl_d": round(total, 6),
            "year_before_month": bs[0] if len(bs) == 1 else bs[0][:4], "total_year_before_kbbl_d": round(b[TOTAL][2], 6) if TOTAL in b else None,
-           "countries": len(lat), "named_country": nm[1][0], "named_rank": lat.index(nm) + 1, "named_kbbl_d": round(nm[1][2], 6),
+           "countries": len(lat), "named_country": nm[1][0], "named_rank": 1 + sum(1 for x in lat if x[1][2] > nm[1][2]),
+           "named_level_with": sum(1 for x in lat if x[1][2] == nm[1][2] and x is not nm), "named_kbbl_d": round(nm[1][2], 6),
            "named_year_before_kbbl_d": round(nb[2], 6) if nb else None,
            "countries_not_every_month": len({r["entity"] for r in rows if r["role"] == "latest"} - set(a))}
     out["named_share_pct"] = round(nm[1][2] / total * 100, 6) if total else None
@@ -156,7 +159,8 @@ def card(rows, meta, n):
     c = n["named_country"]
     sub = (f"In {mname} the United States imported {fmt(n['total_kbbl_d'], 0)} thousand barrels a day of crude oil; the most came from {top}. "
            f"{c} sent {fmt(n['named_kbbl_d'], 0)} thousand barrels a day, {fmt(n['named_share_pct'], 1)}% of the total, "
-           f"ranked {n['named_rank']} of {n['countries']} countries")
+           f"ranked {n['named_rank']} of {n['countries']} countries"
+           + (f", level with {n['named_level_with']} other{'s' if n['named_level_with'] != 1 else ''}" if n.get("named_level_with") else ""))
     yb = n["year_before_month"] if whole_year else pd.Period(n["year_before_month"], "M").strftime("%B %Y")
     span = (f"as the year's average (each month's barrels a day weighted by its days), and the {n['countries']} countries held in every month of "
             f"{mname}, ranked" + (f" ({n['countries_not_every_month']} with a figure in only some months are left out, not filled)"

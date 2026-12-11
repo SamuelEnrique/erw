@@ -66,6 +66,12 @@ def compute(in_dir=None, question=None):
         raise NoData("the question names more than one terminal; this answer reads one, beside the US total")
     asked = named_month(question)
     years = sorted(set(re.findall(r"\b((?:19|20)\d\d)\b", question or "")))
+    if not asked and not years and re.search(r"\b(?:latest|most recent|newest) (?:whole |full |calendar )?year\b|\blast (?:whole |full |calendar )?year held\b|\blast (?:whole|full) year\b", (question or "").lower()):
+        # chain 840 (window 2's row BW70): "the latest year held" is the latest whole year, not the latest month
+        whole_ = sorted(y for y in set(tot["month"].str[:4]) if (tot["month"].str[:4] == y).sum() == 12)
+        if not whole_:
+            raise NoData("no whole year of US LNG exports is held")
+        years = [whole_[-1]]
     if not asked and years:
         if len(years) > 1:
             raise NoData("the question names more than one year; this answer reads one, against the year before")
@@ -73,6 +79,8 @@ def compute(in_dir=None, question=None):
         rows = []
         for yy, role in ((y, "year"), (y - 1, "year_before")):
             g = tot[tot["month"].str[:4] == str(yy)]
+            if len(g) != 12 and role == "year_before":      # chain 840 (window 2's row BW66): the year given, the change left out
+                break
             if len(g) != 12:
                 raise NoData(f"EIA's LNG exports for {yy} are not held for all twelve months ({len(g)} held)")
             for _, r in g.sort_values("month").iterrows():
@@ -87,10 +95,8 @@ def compute(in_dir=None, question=None):
         raise NoData(f"EIA's LNG exports for {pd.Period(asked, 'M').strftime('%B %Y')} are not held (the latest held is {pd.Period(tot['month'].max(), 'M').strftime('%B %Y')})")
     before = str(pd.Period(month, "M") - 12)
     yb = tot[tot["month"] == before]
-    if yb.empty:
-        raise NoData(f"the same month a year before ({before}) is not held")
-    rows = []
-    for m, g in ((month, tot[tot["month"] == month]), (before, yb)):
+    rows = []      # chain 840 (window 2's row BW66): a month whose year before is not held is given without the change
+    for m, g in ((month, tot[tot["month"] == month]), (before, yb)) if not yb.empty else ((month, tot[tot["month"] == month]),):
         r = g.iloc[0]
         rows.append({"role": "total", "month": m, "entity": TOTAL, "where": "United States (EIA's total)", "mmcf": float(r["value"]), "table": TABLES[0],
                      "read": r["retrieved_at"]})
@@ -116,16 +122,23 @@ def numbers(rows):
         out = {}
         for role, key in (("year", "year"), ("year_before", "prior")):
             g = [r for r in rows if r["role"] == role]
+            if not g:      # chain 840 (BW66): the year before not held whole
+                out["prior_label"] = str(int(out["year_label"]) - 1)
+                out["change_pct"] = None
+                return out
             mm = sum(r["mmcf"] for r in g)
             nd = sum(days(r["month"]) for r in g)
             out[f"{key}_mmcf"], out[f"{key}_bcf_d"], out[f"{key}_label"] = round(mm, 6), round(mm / 1000 / nd, 6), g[0]["month"][:4]
         out["change_pct"] = round((out["year_mmcf"] - out["prior_mmcf"]) / out["prior_mmcf"] * 100, 6) if out["prior_mmcf"] else None
         return out
-    a, b = [r for r in rows if r["role"] == "total"]
+    tt = sorted((r for r in rows if r["role"] == "total"), key=lambda r: r["month"], reverse=True)
+    a, b = tt[0], (tt[1] if len(tt) > 1 else None)
     term = sorted((r for r in rows if r["role"] == "terminal"), key=lambda r: -r["mmcf"])
-    out = {"month": a["month"], "total_mmcf": a["mmcf"], "total_bcf_d": round(a["mmcf"] / 1000 / days(a["month"]), 6), "year_before_month": b["month"],
-           "year_before_mmcf": b["mmcf"], "year_before_bcf_d": round(b["mmcf"] / 1000 / days(b["month"]), 6),
-           "change_pct": round((a["mmcf"] - b["mmcf"]) / b["mmcf"] * 100, 6) if b["mmcf"] else None, "terminals": len(term)}
+    out = {"month": a["month"], "total_mmcf": a["mmcf"], "total_bcf_d": round(a["mmcf"] / 1000 / days(a["month"]), 6), "terminals": len(term),
+           "year_before_month": str(pd.Period(a["month"], "M") - 12), "change_pct": None}
+    if b is not None:
+        out.update({"year_before_mmcf": b["mmcf"], "year_before_bcf_d": round(b["mmcf"] / 1000 / days(b["month"]), 6),
+                    "change_pct": round((a["mmcf"] - b["mmcf"]) / b["mmcf"] * 100, 6) if b["mmcf"] else None})
     nm = [r for r in term if r.get("named")]
     if nm:
         out["named_where"], out["named_mmcf"] = nm[0]["where"], nm[0]["mmcf"]
@@ -140,38 +153,49 @@ def numbers(rows):
 def card(rows, meta, n):
     if "year_mmcf" in n:      # chain 840 (f08)
         y, yb = n["year_label"], n["prior_label"]
-        way = "up" if n["change_pct"] > 0 else "down" if n["change_pct"] < 0 else "unchanged"
-        sub = (f"In {y} the United States exported {fmt(n['year_mmcf'] / 1000, 0)} billion cubic feet of LNG, {fmt(n['year_bcf_d'], 2)} Bcf a day, "
-               f"{way} {fmt(abs(pct_of(n['year_mmcf'], n['prior_mmcf'])), 1)}% on {yb} ({fmt(n['prior_mmcf'] / 1000, 0)} billion cubic feet, {fmt(n['prior_bcf_d'], 2)} Bcf a day)")
-        why = (f"EIA's U.S. liquefied natural gas exports (N9133US2), the twelve months of {y} and of {yb} summed; a day's rate is the year's volume "
+        if "prior_mmcf" not in n:      # chain 840 (BW66)
+            sub = (f"In {y} the United States exported {fmt(n['year_mmcf'] / 1000, 1)} billion cubic feet of LNG, {fmt(n['year_bcf_d'], 2)} Bcf a day "
+                   f"({yb} is not held whole, so no change is given)")
+        else:
+            way = "up" if n["change_pct"] > 0 else "down" if n["change_pct"] < 0 else "unchanged"
+            sub = (f"In {y} the United States exported {fmt(n['year_mmcf'] / 1000, 0)} billion cubic feet of LNG, {fmt(n['year_bcf_d'], 2)} Bcf a day, "
+                   f"{way} {fmt(abs(pct_of(n['year_mmcf'], n['prior_mmcf'])), 1)}% on {yb} ({fmt(n['prior_mmcf'] / 1000, 0)} billion cubic feet, {fmt(n['prior_bcf_d'], 2)} Bcf a day)")
+        why = (f"EIA's U.S. liquefied natural gas exports (N9133US2), the twelve months of {y}" + (f" and of {yb}" if "prior_mmcf" in n else "") + " summed; a day's rate is the year's volume "
                "over its days. Terminals are read for a month, not a year, so none is named here.")
         ms = [r for r in rows if r["role"] == "year"]
         chart = {"kind": "bars_free", "x": [r["month"] for r in ms], "x_label": f"Month of {y}",
                  "series": [{"name": "LNG exports, billion cubic feet", "type": "bar", "unit": "Bcf", "values": [round(r["mmcf"] / 1000, 1) for r in ms]}],
                  "y_left_label": "billion cubic feet", "decimals": 0}
         return {"title": "US LNG EXPORTS IN A YEAR", "subtitle": sub, "why": why, "chart": chart,
-                "callouts": [callout("US LNG exports, a day", yb, f"{fmt(n['prior_bcf_d'], 2)} Bcf/d", y, f"{fmt(n['year_bcf_d'], 2)} Bcf/d")]}
+                "callouts": [callout("US LNG exports, a day", yb, f"{fmt(n['prior_bcf_d'], 2)} Bcf/d" if "prior_bcf_d" in n else "not held", y, f"{fmt(n['year_bcf_d'], 2)} Bcf/d")]}
     if "top1_where" not in n:
         raise NoData(f"no terminal's exports are held for {n['month']}")
     mname = pd.Period(n["month"], "M").strftime("%B %Y")
     yb = pd.Period(n["year_before_month"], "M").strftime("%B %Y")
-    way = "up" if n["change_pct"] > 0 else "down" if n["change_pct"] < 0 else "unchanged"
     top = ", ".join(f"{n[f'top{i}_where']} {fmt(n[f'top{i}_share_pct'], 1)}%" for i in (1, 2, 3) if f"top{i}_where" in n)
-    sub = (f"In {mname} the United States exported {fmt(n['total_mmcf'] / 1000, 1)} billion cubic feet of LNG, {fmt(n['total_bcf_d'], 2)} Bcf a day, "
-           f"{way} {fmt(abs(pct_of(n['total_mmcf'], n['year_before_mmcf'])), 1)}% on {yb}; the largest terminals: {top}")
+    # chain 840 (BW66): a month under one billion cubic feet is given in million cubic feet, not "0.0 billion"
+    vol = (f"{fmt(n['total_mmcf'] / 1000, 1)} billion cubic feet of LNG, {fmt(n['total_bcf_d'], 2)} Bcf a day" if n["total_mmcf"] >= 1000 else
+           f"{fmt(n['total_mmcf'], 0)} million cubic feet of LNG, {fmt(n['total_bcf_d'] * 1000, 1)} million cubic feet a day")
+    if "year_before_mmcf" in n:
+        way = "up" if n["total_mmcf"] > n["year_before_mmcf"] else "down" if n["total_mmcf"] < n["year_before_mmcf"] else "unchanged"
+        chg = f"{way} {fmt(abs(pct_of(n['total_mmcf'], n['year_before_mmcf'])), 1)}% on {yb}" if n["year_before_mmcf"] else f"against none in {yb}"
+        sub = f"In {mname} the United States exported {vol}, {chg}; the largest terminals: {top}"
+    else:      # chain 840 (BW66)
+        sub = f"In {mname} the United States exported {vol} ({yb} is not held, so no change is given); the largest terminals: {top}"
     if "named_mmcf" in n:
         sub = (f"In {mname}, {n['named_where']} exported {fmt(n['named_mmcf'] / 1000, 1)} billion cubic feet of LNG "
                f"({fmt(n['named_mmcf'], 0)} million cubic feet), {fmt(n['named_share_pct'], 1)}% of the US total of {fmt(n['total_mmcf'] / 1000, 1)} "
                f"billion cubic feet, the {'' if n['named_rank'] == 1 else ordinal(n['named_rank']) + ' '}largest of {n['terminals']} points of exit with a figure")
-    why = (f"EIA's U.S. liquefied natural gas exports (N9133US2): {fmt(n['total_mmcf'], 0)} million cubic feet in {mname}, {fmt(n['year_before_mmcf'], 0)} in {yb}. "
-           f"A day's rate is the month's volume over its days. The terminals are EIA's points of exit for {mname} ({n['terminals']} with a figure), each "
+    why = (f"EIA's U.S. liquefied natural gas exports (N9133US2): {fmt(n['total_mmcf'], 0)} million cubic feet in {mname}"
+           + (f", {fmt(n['year_before_mmcf'], 0)} in {yb}. " if "year_before_mmcf" in n else f"; {yb} is not held. ")
+           + f"A day's rate is the month's volume over its days. The terminals are EIA's points of exit for {mname} ({n['terminals']} with a figure), each "
            "as a share of EIA's total, which also counts small-scale exports.")
     term = sorted((r for r in rows if r["role"] == "terminal"), key=lambda r: -r["mmcf"])
     chart = {"kind": "bars_free", "x": [r["where"] for r in term], "x_label": f"Point of exit, {mname}",
              "series": [{"name": "LNG exports, billion cubic feet", "type": "bar", "unit": "Bcf", "values": [round(r["mmcf"] / 1000, 2) for r in term]}],
              "y_left_label": "billion cubic feet", "decimals": 1}
     return {"title": TITLE, "subtitle": sub, "why": why, "chart": chart,
-            "callouts": [callout("US LNG exports, a day", yb, f"{fmt(n['year_before_bcf_d'], 2)} Bcf/d", mname, f"{fmt(n['total_bcf_d'], 2)} Bcf/d")]}
+            "callouts": [callout("US LNG exports, a day", yb, f"{fmt(n['year_before_bcf_d'], 2)} Bcf/d" if "year_before_bcf_d" in n else "not held", mname, f"{fmt(n['total_bcf_d'], 2)} Bcf/d")]}
 
 
 PY = '''"""Reproduces the card's numbers from its CSV (ERW Research, lng_exports_month). Python 3, pandas."""
@@ -186,18 +210,21 @@ ndays = lambda m: calendar.monthrange(int(m[:4]), int(m[5:7]))[1]
 if (d["role"] == "year").any():      # a year against the year before
     for role, key in (("year", "year"), ("year_before", "prior")):
         g = d[d["role"] == role]
+        if g.empty:      # the year before not held whole: no change
+            sys.exit(0)
         print("%%s_mmcf=%%.3f" %% (key, g["mmcf"].sum()))
         print("%%s_bcf_d=%%.3f" %% (key, g["mmcf"].sum() / 1000 / sum(ndays(m) for m in g["month"])))
     a, b = d[d["role"] == "year"]["mmcf"].sum(), d[d["role"] == "year_before"]["mmcf"].sum()
     print("change_pct=%%.6f" %% ((a - b) / b * 100))
     sys.exit(0)
 t = d[d["role"] == "total"].sort_values("month")
-b, a = t.iloc[0], t.iloc[1]
-ndays = lambda m: calendar.monthrange(int(m[:4]), int(m[5:7]))[1]
+a = t.iloc[-1]
 print("total_mmcf=%%.3f" %% a["mmcf"])
 print("total_bcf_d=%%.3f" %% (a["mmcf"] / 1000 / ndays(a["month"])))
-print("year_before_mmcf=%%.3f" %% b["mmcf"])
-print("change_pct=%%.6f" %% ((a["mmcf"] - b["mmcf"]) / b["mmcf"] * 100))
+if len(t) > 1:      # the same month a year before, when held
+    b = t.iloc[0]
+    print("year_before_mmcf=%%.3f" %% b["mmcf"])
+    print("change_pct=%%.6f" %% ((a["mmcf"] - b["mmcf"]) / b["mmcf"] * 100))
 c = d[d["role"] == "terminal"].sort_values("mmcf", ascending=False)
 for i in range(min(3, len(c))):
     print("top%%d_mmcf=%%.3f" %% (i + 1, c["mmcf"].iloc[i]))
@@ -217,9 +244,9 @@ def stata(nhead):
         "destring mmcf, replace force",
         'keep if role == "total"',
         "sort month",
-        'display "year_before_mmcf=" %14.3f mmcf[1]',
-        'display "total_mmcf=" %14.3f mmcf[2]',
-        'display "change_pct=" %9.6f (mmcf[2] - mmcf[1]) / mmcf[1] * 100',
+        'display "total_mmcf=" %14.3f mmcf[_N]',
+        'if _N == 2 display "year_before_mmcf=" %14.3f mmcf[1]',
+        'if _N == 2 display "change_pct=" %9.6f (mmcf[2] - mmcf[1]) / mmcf[1] * 100',
     ])
 
 

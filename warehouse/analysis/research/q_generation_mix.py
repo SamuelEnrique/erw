@@ -17,7 +17,7 @@ import re
 import pandas as pd
 
 from engine_places import ALL_STATES
-from research_common import NoData, callout, do_file, fmt, read_table, table_line
+from research_common import NoData, callout, do_file, fmt, named_month, read_table, table_line
 
 NAME = "generation_mix"
 TITLE = "WHAT GENERATED THE ELECTRICITY"
@@ -29,7 +29,8 @@ AVOID = ("outage", "out of service", "offline", "capacity", "curtail", "forecast
 PLACES = set(ALL_STATES) | {"district of columbia", "washington dc", "washington d c", "puerto rico"}      # chain 840 (BW62)
 COVERS = set()
 TAKES_QUESTION = True
-ANY_YEAR = True       # a named year is read by the module (engine.pick lets it through; a month still goes to the planner)
+ANY_YEAR = True       # a named year is read by the module (engine.pick lets it through)
+ANY_MONTH = True      # chain 840 (window 2's row BW69): a month named with its year is read too, the latest held among them
 TABLES = ["state_generation_mix_monthly"]
 CSV_NAME = "erw_2026_research_generation_mix.csv"
 CODES = {"alabama": "AL", "alaska": "AK", "arizona": "AZ", "arkansas": "AR", "california": "CA", "colorado": "CO", "connecticut": "CT",
@@ -88,10 +89,11 @@ def read_question(question):
             for g in gs:
                 if g not in fuels:
                     fuels.append(g)
-    years = re.findall(r"\b((?:19|20)\d\d)\b", q)
+    month = named_month(question)      # chain 840 (BW69): "September 2026"
+    years = [] if month else re.findall(r"\b((?:19|20)\d\d)\b", q)
     if len(set(years)) > 1:
         raise NoData("the question names more than one year; this answer reads one period")
-    latest_month = bool(re.search(r"\b(latest|last|most recent|this) month\b", q))
+    latest_month = month or bool(re.search(r"\b(latest|last|most recent|this) month\b", q))
     return place, fuels, (years[0] if years else None), latest_month
 
 
@@ -110,6 +112,11 @@ def compute(in_dir=None, question=None):
             held = [m for m in months if m[:4] == year]
             raise NoData(f"the table does not hold {year} whole for {place}" + (f" (it holds {held[0]} to {held[-1]})" if held else ""))
         span, label, kind = [m for m in months if m[:4] == year], year, "the year named"
+    elif isinstance(latest_month, str):      # chain 840 (BW69): a month named
+        if latest_month not in months:
+            raise NoData(f"the table holds no {pd.Period(latest_month, 'M').strftime('%B %Y')} for {place} (it holds {months[0]} to {months[-1]})")
+        span = [latest_month]
+        label, kind = pd.Period(latest_month, "M").strftime("%B %Y"), "the month named"
     elif latest_month:
         span = [months[-1]]
         label, kind = pd.Period(months[-1], "M").strftime("%B %Y"), "the latest month held"

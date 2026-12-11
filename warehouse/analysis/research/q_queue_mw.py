@@ -115,7 +115,7 @@ def compute(in_dir=None, question=None):
             rows.append({"grid": grid, "queue_id": r["queue_id"], "name": r["name"], "status": status, "technology": tech,
                          "mw": round(float(r["capacity_mw"] or 0), 3), "hybrid": int("+" in tech), "queue_date": r["queue_date"],
                          "report": r["vintage"], "table": table, "read": r["retrieved_at"]})
-        report = f"{grid}'s own queue report as read on {d['vintage'].max() if len(d) else ''}"
+        report = f"{grid}'s own queue report, the latest read"      # chain 840 (BW71): the day read is in the sentence, not in the line typed back
     if not rows:
         raise NoData(f"no {status} {fuel + ' ' if fuel else ''}projects are listed in {poss(WORDS[grid])} queue")
     what = f"{fuel} " if fuel else ""

@@ -17,7 +17,7 @@ import pandas as pd
 
 from engine_places import ALL_STATES
 from q_generation_mix import CODES, place_name, states_in
-from research_common import NoData, callout, do_file, fmt, read_table, table_line
+from research_common import NoData, callout, do_file, fmt, latest_month_check, month_taken_out, read_table, table_line
 
 NAME = "capacity_by_technology"
 TITLE = "GENERATING CAPACITY OPERATING"
@@ -43,6 +43,7 @@ AVOID = ("generation", "generated", "twh", "gwh", "mwh", "share", "batter", "sto
 PLACES = set(ALL_STATES) | {"district of columbia", "washington dc", "washington d c", "puerto rico"}      # chain 840 (BW62)
 COVERS = {"capacity"}
 TAKES_QUESTION = True
+ANY_MONTH = True      # chain 840 (BW71): EIA-860M's own latest month, named, is read; any other month is refused
 TABLES = ["eia860m_operating_generators"]
 CSV_NAME = "erw_2026_research_capacity_by_technology.csv"
 
@@ -64,6 +65,7 @@ def read_question(question):
 
 
 def compute(in_dir=None, question=None):
+    question, month_named = month_taken_out(question)      # chain 840 (BW71)
     tech, place = read_question(question)
     word, eia = TECH[tech]
     d = read_table("eia860m_operating_generators", in_dir, keep=lambda c: c["technology"].isin(eia) & ((c["state"] == place) | (place == "US")))
@@ -73,6 +75,7 @@ def compute(in_dir=None, question=None):
     vint = sorted(d["vintage"].unique())
     if len(vint) != 1:
         raise NoData(f"the table holds more than one month ({', '.join(vint)})")
+    latest_month_check(month_named, str(vint[0])[:7])
     num = lambda v: float(v) if str(v).strip() not in ("", "nan") else None      # noqa: E731
     rows = [{"entity": r["entity_id"], "name": r["name"], "state": r["state"], "technology": r["technology"],
              "nameplate_mw": float(r["nameplate_mw"]), "net_summer_mw": num(r["net_summer_mw"]), "operating_year": r["operating_year"],
