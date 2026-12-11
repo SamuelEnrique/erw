@@ -37,7 +37,9 @@ import time
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, "..", ".."))
-STATE = os.path.join(ROOT, "runs", "c885")
+# The run's state (what was validated, sent, proved and described): one folder a staging, so a later version starts
+# with an empty one (--state, or ERW_STAGE_STATE); chain 885's is runs/c885. Every mode skips what its folder records.
+STATE = os.environ.get("ERW_STAGE_STATE") or os.path.join(ROOT, "runs", "c885")
 LOCK_ROOT = os.environ.get("ERW_LOCK_ROOT", r"C:\Users\Shared\Documents\erw")
 STARTER = "eia930_iso_hourly_demand_2019_2025"  # released in v1.0 (session 663); not a table of coverage.csv
 SEND_MB_PER_S = float(os.environ.get("ERW_SEND_MB_PER_S") or 5)
@@ -312,8 +314,13 @@ def main(argv=None):
     ap.add_argument("--dir")
     ap.add_argument("--override-dir", help="metadata: a table found here is read from here (the tables rebuilt from the archive)")
     ap.add_argument("--budget-s", type=int, default=420)
+    ap.add_argument("--state", help="the folder of this staging's records (default runs/c885, or ERW_STAGE_STATE)")
     ap.add_argument("--package", default=os.path.join(ROOT, "docs", "redivis", "release-full", "tables.csv"))
     a = ap.parse_args(argv)
+    if a.state:
+        global STATE, SENT, PROVEN, DESCRIBED
+        STATE = os.path.abspath(a.state)
+        SENT, PROVEN, DESCRIBED = (os.path.join(STATE, n) for n in ("sent.csv", "proven.csv", "described.csv"))
     os.makedirs(STATE, exist_ok=True)
     if a.mode == "validate":
         validate(a.list, a.dir)

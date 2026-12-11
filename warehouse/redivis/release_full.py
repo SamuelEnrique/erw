@@ -5,7 +5,7 @@ Energy Research Warehouse (ERW). Builds docs/redivis/release-full/ from the repo
 staged table, and checks it against the warehouse (coverage.csv) and the Stanford draft (its own listing). It makes no
 request to Redivis and releases nothing: the release is a person's click (docs/reviews/review-2026-12-11-release.md).
 
-    python warehouse/redivis/release_full.py scan --dir DIR [--override-dir D2] [--out FILE]
+    python warehouse/redivis/release_full.py scan --dir DIR [--override-dir D2] [--scan FILE]
         one read of each public table: rows, columns, time span, read dates, every (variable, unit) with its rows
         (default FILE runs/c885/scan.jsonl; a table found in D2 is read from there: the tables rebuilt from the archive)
     python warehouse/redivis/release_full.py write --scan FILE [--listing runs/c885/draft_listing.csv]
@@ -382,7 +382,7 @@ def readme(tables, held, variables):
         "sent again is byte for byte the file already in the draft (the sha256 of its data, warehouse/metadata/"
         "redivis_uploads_stanford.csv).",
         f"- Against the warehouse's record (`warehouse/metadata/coverage.csv` on main): {len(tables) - newer} tables hold "
-        f"coverage's row count; {newer} come from a later run on the data machine that coverage does not record yet "
+        f"coverage's row count; {newer} hold rows that coverage does not record yet, from the data machine's later runs "
         f"({newer - fewer} hold more rows, {fewer} fewer; each is named in `tables.csv`, column `check`).",
         "",
         "## How to cite",
