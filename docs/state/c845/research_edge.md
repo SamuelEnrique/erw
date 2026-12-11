@@ -395,3 +395,13 @@ Window 1's head `481dcddad` (03:05 UTC) keeps every card's percentages to six pl
 - **A false premise is met with the figure:** "Is it true that US LNG exports fell in 2025?": "up 26.1% on 2024".
 - **The fault of BW58 again, small:** seven questions asking why or for a verdict get the card's figure with no word that it gives no cause or verdict, and two get a card on another subject (the best state for a datacenter: US construction spending; grid or gas turbine on site: the large loads' share).
 - The stored card's own offered question, typed word for word ("How far has the evening price premium in Texas moved as batteries were added, year by year?"), is answered by the stored card: right.
+
+## An error sweep of all 37 cards: 370 questions made from the cards' own words (session 16058, 03:35 UTC 11 December)
+
+`crash_sweep.json` (built by `runs/c845/sweep_make.py` from main's cards, committed before asking): for each card its own stated question, its barest question, and that with a year far ahead, a year long past, three years, a month alone, a day that does not exist, "the last five years", two places and two years. Read with no model on main `36e14a39e` and on window 1's head `2a7ddcecd` (`runs/c845/sweep_run.py`, 156 seconds); the two give the same.
+
+- **One card raises, no other:** `premium_years`, on its barest question and on its own stated question (row BW59).
+- **Every odd input is refused with its reason:** a year far ahead, a day that does not exist, a month alone, two years: 37 of 37 each.
+- **The refusal's own list, typed as offered (row BW60):** every refusal prints "The questions it answers today: (1) ... (37)". Typed word for word, 20 are answered by their own card, 2 by another card, 14 are refused and 1 raises. Thirteen of the refused list their own choices ("ERCOT, CAISO or the Southwest Power Pool") and are refused for naming more than one. The fourteenth is number 4, printed on Friday's page in both stored refusal cards: its parenthesis "(It stands in for New York's large-load waits ...)" makes the engine refuse it as naming NYISO. Without the parenthesis it is answered.
+- **A zero for a year before the source begins (row BW61):** "CAISO's Grid Emergencies History Report lists no notice in 1996" (the report begins in 1998); "ERCOT's news releases and operations messages lists no notice in 2005" (held from 2010).
+- A year long past that a table holds is answered right: crude imports of 1990, WTI's mean of 1990.
