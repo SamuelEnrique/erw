@@ -1044,6 +1044,15 @@ The ninety questions stored under `site/data/research/` on main (`4ebf80f74`), e
 - Refused with no reason after "The warehouse holds no table that answers this question as it is asked.": "BESS", "West Texas Intermediate", "gas generators" and "gas plants" ("natural gas generators" and "gas-fired generators" are answered, 84,135 MW in Texas; "batteries" and "energy storage" are answered as battery storage; "WTI", "Brent" and "Henry Hub gas" are answered).
 - Read the same however written: the United States as "the US", "the U.S.", "the USA", "America" and "nationwide"; "the state of Texas"; "solar PV".
 
+## The battery tab's CO2 figures audited: the arithmetic holds; two rows on words, from the portable laptop's window 3 (chain 896, session 18005, 11 December)
+
+`docs/reviews/carbon-audit-2026-12-11.md`: both figures of the default case recomputed without the site's code (+4,720.6 t and -9,942.4 t for 100 MW, the page's to the ton). No fault in the arithmetic. The two rows below are words, on files frozen to the end of 20 December or in the method note.
+
+| # | Where | What was done | What was seen | What was expected | Before Friday, or can wait | State |
+|---|---|---|---|---|---|---|
+| CA1 | `/cost-of-power/battery`, the marginal CO2 method's tip (`site/app/cost-of-power/battery/Scenarios.tsx:449` on main at `3fa05994d`) | Read beside the default case's hours (`runs/c896/audit.py` on `wip/c896-carbon`) | "AVERT models fossil units only, so an hour when curtailed solar or hydro is on the margin still gets a fossil rate." | For ERCOT, wind and solar: the battery draws 27.6 percent of its charge between 00:00 and 06:00 standard time, when wind is high, and Texas has little hydro. For example: "so an hour when wind or solar that would otherwise be curtailed is on the margin still gets a fossil rate" | Can wait: after 20 December (the file is frozen) | open |
+| CA2 | `docs/methods/battery_carbon.md`, section 7, the Hittinger and Azevedo line | Read against the paper's abstract (Europe PMC, https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1021/es505027p, read 11 December 2026) | "storage added on average 260 kg CO2 per MWh it delivered, at about 75 percent efficiency", from a news report | The abstract's range beside it: 104 to 407 kg CO2 per MWh delivered across 20 eGRID subregions; the efficiency not read in the paper (Craig and others, 2018, describe it as 90 percent) | Can wait | open |
+
 ## The positioning check's own list of importers, from the portable laptop (chain 895, session 17902, 21:45 UTC 11 December)
 
 `scripts/check_positioning.py` run on main (`3472e2c79`) with no change to the script: 2 failures, both from the script itself, not the document. `docs/positioning.md`, section 5.3, now names both files (pushed in chain 895). A change to code, so a row for window 1, not mended here. It can wait: no page reads it.
