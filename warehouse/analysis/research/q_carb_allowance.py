@@ -48,9 +48,12 @@ def compute(in_dir=None, question=None):
         # chain 840 (window 2's row BW49): the table holds no reserve price; the settlement price is not given in its place
         raise NoData("CARB's auction table as held gives the settlement price and the allowances offered and sold; no reserve price is held")
     asked = asked_month(question)
-    d = read_table("carb_auction_allowance_prices", in_dir, keep=lambda c: c["entity"] == ENTITY)
+    # chain 840 (window 2's row BW51): the advance auction, when asked, from its own rows of the same table
+    vint = "advance" if re.search(r"\badvance\b", (question or "").lower()) else "current"
+    ent = "carb:advance_auction" if vint == "advance" else ENTITY
+    d = read_table("carb_auction_allowance_prices", in_dir, keep=lambda c: c["entity"] == ent)
     if d.empty:
-        raise NoData("no current-vintage auction rows")
+        raise NoData(f"no {vint}-vintage auction rows")
     held = {}
     for _, r in d.iterrows():
         held.setdefault(r["ts_utc"][:7], {})[r["variable"]] = (float(r["value"]), r["retrieved_at"])
@@ -70,7 +73,7 @@ def compute(in_dir=None, question=None):
         rows = rows[:held_m.index(asked) + 1]
     if len(rows) < 5:
         raise NoData("fewer than five auctions are held up to the one asked, so none four quarters before it")
-    return rows, {"tables": [table_line(t, in_dir) for t in TABLES], "asked": bool(asked),
+    return rows, {"vintage": vint, "tables": [table_line(t, in_dir) for t in TABLES], "asked": bool(asked),
                   "asks": (f"What did a California carbon allowance settle at in the {asked} auction, against four auctions before?" if asked else ASKS)}
 
 
@@ -88,9 +91,9 @@ def numbers(rows):
 
 def card(rows, meta, n):
     way = "rose" if n["change_usd_t"] > 0 else "fell"
-    sub = (f"A current-vintage California allowance settled at USD {fmt(n['latest_usd_t'], 2)} per ton at the {n['latest_auction']} auction; it {way} "
+    sub = (f"A{'n' if meta.get('vintage') == 'advance' else ''} {meta.get('vintage', 'current')}-vintage California allowance settled at USD {fmt(n['latest_usd_t'], 2)} per ton at the {n['latest_auction']} auction; it {way} "
            f"{fmt(abs(pct_of(n['latest_usd_t'], n['year_before_usd_t'])), 1)}% from USD {fmt(n['year_before_usd_t'], 2)} four auctions before")
-    why = (f"CARB's joint auction results, current-vintage settlement price, {n['auctions']} auctions from {n['first_auction']} to {n['latest_auction']}: "
+    why = (f"CARB's joint auction results, {meta.get('vintage', 'current')}-vintage settlement price, {n['auctions']} auctions from {n['first_auction']} to {n['latest_auction']}: "
            f"USD {fmt(n['year_before_usd_t'], 2)} in {n['year_before_auction']}, USD {fmt(n['latest_usd_t'], 2)} in {n['latest_auction']}. The highest was "
            f"USD {fmt(n['high_usd_t'], 2)} ({n['high_auction']}), the lowest USD {fmt(n['low_usd_t'], 2)} ({n['low_auction']}). "
            + (f"{fmt(n['latest_sold_pct'], 1)}% of the allowances offered sold at the {'auction asked' if meta.get('asked') else 'latest auction'}. "
@@ -98,7 +101,7 @@ def card(rows, meta, n):
            + ("The highest and lowest are of the auctions up to the one asked. " if meta.get("asked") else "")
            + "An auction's price is not the secondary market's.")
     chart = {"kind": "bars_free", "x": [r["auction"] for r in rows], "x_label": "Auction",
-             "series": [{"name": "Settlement price, current vintage, USD per ton CO2", "type": "line", "unit": "USD/t", "values": [r["settlement_usd_t"] for r in rows]}],
+             "series": [{"name": f"Settlement price, {meta.get('vintage', 'current')} vintage, USD per ton CO2", "type": "line", "unit": "USD/t", "values": [r["settlement_usd_t"] for r in rows]}],
              "y_left_label": "USD per ton", "decimals": 2}
     return {"title": TITLE, "subtitle": sub, "why": why, "chart": chart,
             "callouts": [callout("Settlement price, per ton", n["year_before_auction"], f"USD {fmt(n['year_before_usd_t'], 2)}", n["latest_auction"], f"USD {fmt(n['latest_usd_t'], 2)}"),

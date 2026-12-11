@@ -229,3 +229,8 @@ SOURCE_PATH = os.path.abspath(__file__)
 
 # chain 840 (window 2's rows BW37 and BW39): one word turned; BW39: the most, not the least
 AVOID = tuple(globals().get("AVOID", ())) + ("least", "fewest", "smallest", "lowest")
+
+
+# chain 840 (window 2's row BW53, p03: imports into a district are not held; the card gives the US by origin)
+AVOID = tuple(globals().get("AVOID", ())) + ("padd", "gulf coast", "east coast", "west coast", "midwest", "rocky mountain", "into the", "by port", "which port", "refiner")
+

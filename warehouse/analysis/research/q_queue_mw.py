@@ -58,6 +58,11 @@ def read_question(question):
     return grids[0], (fuels[0] if fuels else None), status
 
 
+def poss(words):
+    """The possessive: "ERCOT's", "the West outside the ISOs'" (chain 840)."""
+    return words + ("'" if words.endswith("s") else "'s")
+
+
 def has(text, fuel):
     t = (text or "").lower()
     if fuel == "gas" and "nuclear" in t:
@@ -82,12 +87,18 @@ def compute(in_dir=None, question=None):
         d = d[d["status"].isin(want)]
         for _, r in d.iterrows():
             parts = [(str(r.get(f"type_{k}") or ""), r.get(f"mw_{k}")) for k in (1, 2, 3)]
+            # chain 840 (window 2's row BW55): a hybrid's types are read whether or not the file gives each its MW. Where it
+            # does not (SPP's file gives the whole MW under the first type), the project is counted with its whole MW, as the
+            # card does for ERCOT's own report, and marked, so the card can say how many such hybrids its count holds
+            types = [t for t, _ in parts if t and t.lower() != "nan"]
             parts = [(t, float(m)) for t, m in parts if t and t.lower() != "nan" and str(m).strip() not in ("", "nan")]
-            mw = sum(m for t, m in parts if has(t, fuel)) if fuel else float(r["capacity_mw"] or 0)
-            if fuel and not any(has(t, fuel) for t, _ in parts):
+            unsplit = int(len(types) > 1 and len(parts) < len(types))
+            if fuel and not any(has(t, fuel) for t in types):
                 continue
+            mw = (float(r["capacity_mw"] or 0) if (unsplit or not fuel) else sum(m for t, m in parts if has(t, fuel)))
             rows.append({"grid": grid, "queue_id": r["q_id"], "name": r["name"], "status": status, "technology": r["type_clean"], "mw": round(mw, 3),
-                         "hybrid": int(len(parts) > 1), "queue_date": r["q_date"], "report": r["vintage"], "table": table, "read": r["retrieved_at"]})
+                         "hybrid": int(len(types) > 1), "unsplit": unsplit, "queue_date": r["q_date"], "report": r["vintage"], "table": table,
+                         "read": r["retrieved_at"]})
         report = "Berkeley Lab's Queued Up data file, 2026 edition (the queues at the end of 2025)"
     else:
         d = d[d["status"] == status]
@@ -103,29 +114,32 @@ def compute(in_dir=None, question=None):
                          "report": r["vintage"], "table": table, "read": r["retrieved_at"]})
         report = f"{grid}'s own queue report as read on {d['vintage'].max() if len(d) else ''}"
     if not rows:
-        raise NoData(f"no {status} {fuel + ' ' if fuel else ''}projects are listed in {WORDS[grid]}'s queue")
+        raise NoData(f"no {status} {fuel + ' ' if fuel else ''}projects are listed in {poss(WORDS[grid])} queue")
     what = f"{fuel} " if fuel else ""
     return rows, {"tables": [table_line(table, in_dir)], "grid": grid, "words": WORDS[grid], "fuel": fuel, "status": status, "report": report,
                   "lbnl": table == "lbnl_interconnection_queue", "switched": switched,
                   "steam_left": steam_left if table != "lbnl_interconnection_queue" else None,
-                  "asks": f"How many {what}projects, and how many MW, are {status} in {WORDS[grid]}'s interconnection queue ({report})?"}
+                  "asks": f"How many {what}projects, and how many MW, are {status} in {poss(WORDS[grid])} interconnection queue ({report})?"}
 
 
 def numbers(rows):
     return {"projects": len(rows), "mw": round(sum(r["mw"] for r in rows), 3), "hybrids": sum(r["hybrid"] for r in rows),
+            "unsplit": sum(r.get("unsplit") or 0 for r in rows), "mw_unsplit": round(sum(r["mw"] for r in rows if r.get("unsplit")), 3),
             "mw_single": round(sum(r["mw"] for r in rows if not r["hybrid"]), 3), "largest_mw": max(r["mw"] for r in rows)}
 
 
 def card(rows, meta, n):
     what = f"{meta['fuel']} projects" if meta["fuel"] else "projects"
     verb = {"active": "were active in", "withdrawn": "had withdrawn from", "completed": "had completed"}[meta["status"]]
-    sub = (f"{fmt(n['projects'], 0)} {what}, {fmt(n['mw'] / 1000, 1)} GW in all, {verb} {meta['words']}'s interconnection queue"
+    sub = (f"{fmt(n['projects'], 0)} {what}, {fmt(n['mw'] / 1000, 1)} GW in all, {verb} {poss(meta['words'])} interconnection queue"
            + (" by the end of 2025, as Berkeley Lab's data file gives it" if meta["lbnl"] else f", in {meta['grid']}'s queue report read on {rows[0]['report']}"))
     if meta["status"] == "completed" and not meta["lbnl"]:
-        sub = sub.replace("had completed " + meta["words"] + "'s interconnection queue", "were listed as completed in " + meta["words"] + "'s interconnection queue")
+        sub = sub.replace("had completed " + poss(meta["words"]) + " interconnection queue", "were listed as completed in " + poss(meta["words"]) + " interconnection queue")
     hy = ""
     if meta["fuel"] and n["hybrids"]:
-        hy = (f" {fmt(n['hybrids'], 0)} of them are hybrids, " + ("whose MW here is the {0} part only, as Berkeley Lab gives it.".format(meta["fuel"]) if meta["lbnl"]
+        hy = (f" {fmt(n['hybrids'], 0)} of them are hybrids, " + (("whose MW here is the {0} part only, as Berkeley Lab gives it.".format(meta["fuel"])
+              if not n.get("unsplit") else f"of which {fmt(n['unsplit'], 0)} are counted with their whole MW ({fmt(n['mw_unsplit'] / 1000, 1)} GW): "
+              f"Berkeley Lab's file gives their MW under one type, not split between {meta['fuel']} and the rest.") if meta["lbnl"]
               else f"whose MW is the whole project's, as the report gives it; the {fmt(n['projects'] - n['hybrids'], 0)} single-technology projects hold "
                    f"{fmt(n['mw_single'] / 1000, 1)} GW."))
     why = (f"{meta['report']}: the requests listed as {meta['status']}" + (f" whose technology names {meta['fuel']}" if meta["fuel"] else "")
@@ -171,3 +185,8 @@ def stata(nhead):
 
 
 SOURCE_PATH = os.path.abspath(__file__)
+
+
+# chain 840 (window 2's row BW53, p08: the queue stage is not in the card's count)
+AVOID = tuple(globals().get("AVOID", ())) + ("signed", "agreement", " ia ", "sgia", "lgia", "facilities study", "feasibility")
+

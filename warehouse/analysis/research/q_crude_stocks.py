@@ -163,3 +163,8 @@ def stata(nhead):
 
 
 SOURCE_PATH = os.path.abspath(__file__)
+
+
+# chain 840 (window 2's row BW53, p01: Cushing or a district is not held; the card gives the US)
+AVOID = tuple(globals().get("AVOID", ())) + ("cushing", "padd", "gulf coast", "east coast", "west coast", "midwest", "rocky mountain", "refiner")
+

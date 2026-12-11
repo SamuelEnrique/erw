@@ -69,13 +69,13 @@ def compute(in_dir=None, question=None):
 def numbers(rows):
     pl = [r for r in rows if r["hour"] == "peak_load"]
     nl = [r for r in rows if r["hour"] == "peak_net_load"]
-    out = {"seasons": len(pl), "first_season": pl[0]["season_start"], "first_margin_pct": round(pl[0]["reserve_margin_pct"], 2),
+    out = {"seasons": len(pl), "first_season": pl[0]["season_start"], "first_margin_pct": round(pl[0]["reserve_margin_pct"], 4),
            "first_firm_load_mw": round(pl[0]["firm_peak_load_mw"], 1), "first_capacity_mw": round(pl[0]["total_capacity_mw"], 1),
-           "last_season": pl[-1]["season_start"], "last_margin_pct": round(pl[-1]["reserve_margin_pct"], 2),
+           "last_season": pl[-1]["season_start"], "last_margin_pct": round(pl[-1]["reserve_margin_pct"], 4),
            "recomputed_first_margin_pct": round((pl[0]["total_capacity_mw"] - pl[0]["firm_peak_load_mw"]) / pl[0]["firm_peak_load_mw"] * 100, 2)}
     if nl:
-        out["first_net_margin_pct"] = round(nl[0]["reserve_margin_pct"], 2)
-        out["last_net_margin_pct"] = round(nl[-1]["reserve_margin_pct"], 2)
+        out["first_net_margin_pct"] = round(nl[0]["reserve_margin_pct"], 4)      # chain 840 (BW52): four places, so one rounding when printed
+        out["last_net_margin_pct"] = round(nl[-1]["reserve_margin_pct"], 4)
     return out
 
 
@@ -114,8 +114,8 @@ skip = sum(1 for line in open(path, encoding="utf-8") if line.startswith("#"))
 d = pd.read_csv(path, skiprows=skip)
 pl = d[d["hour"] == "peak_load"].sort_values("season_start")
 f = pl.iloc[0]
-print("first_margin_pct=%%.2f" %% f["reserve_margin_pct"])
-print("last_margin_pct=%%.2f" %% pl.iloc[-1]["reserve_margin_pct"])
+print("first_margin_pct=%%.4f" %% f["reserve_margin_pct"])
+print("last_margin_pct=%%.4f" %% pl.iloc[-1]["reserve_margin_pct"])
 print("recomputed_first_margin_pct=%%.2f" %% ((f["total_capacity_mw"] - f["firm_peak_load_mw"]) / f["firm_peak_load_mw"] * 100))
 ''' % CSV_NAME
 
@@ -128,8 +128,8 @@ def stata(nhead):
         "destring firm_peak_load_mw total_capacity_mw reserve_margin_pct, replace force",
         'keep if hour == "peak_load"',
         "sort season_start",
-        'display "first_margin_pct=" %9.2f reserve_margin_pct[1]',
-        'display "last_margin_pct=" %9.2f reserve_margin_pct[_N]',
+        'display "first_margin_pct=" %9.4f reserve_margin_pct[1]',
+        'display "last_margin_pct=" %9.4f reserve_margin_pct[_N]',
         'display "recomputed_first_margin_pct=" %9.2f (total_capacity_mw[1] - firm_peak_load_mw[1]) / firm_peak_load_mw[1] * 100',
     ])
 

@@ -750,6 +750,48 @@ class Bw40to49(unittest.TestCase):
         self.assertIn('src = " and ".join(t for t in got.groups() if t)', src)
 
 
+class Bw50to55(unittest.TestCase):
+    """Chain 840 (D2, window 2's rows BW50 to BW55)."""
+
+    def test_offshore_and_advance(self):
+        import q_capacity_by_technology as c
+        self.assertEqual(c.read_question("How much offshore wind capacity is operating in the United States?")[0], "offshore wind")
+        self.assertEqual(c.read_question("How much wind capacity is operating in Texas?")[0], "wind")
+        self.assertEqual(c.TECH["offshore wind"][1], ["Offshore Wind Turbine"])
+        src = open(os.path.join(ROOT, "warehouse", "analysis", "research", "q_carb_allowance.py"), encoding="utf-8").read()
+        self.assertIn('"carb:advance_auction" if vint == "advance"', src)
+
+    def test_one_rounding_of_margins_and_means(self):
+        src = open(os.path.join(ROOT, "warehouse", "analysis", "research", "q_reserve_margin.py"), encoding="utf-8").read()
+        self.assertIn('out["first_net_margin_pct"] = round(nl[0]["reserve_margin_pct"], 4)', src)
+        self.assertIn('print("first_margin_pct=%%.4f"', src)
+        import q_spot_price as sp
+        rows = [{"role": "period", "day": f"2025-10-{k:02d}", "usd": v} for k, v in ((1, 60.8945), (2, 60.8945))]
+        rows += [{"role": "period_before", "day": "2024-10-01", "usd": 2.190478}]
+        n = sp.numbers(rows)
+        from research_common import fmt
+        self.assertEqual(fmt(n["mean_usd"], 2), "60.89")
+
+    def test_turned_parts_leave_the_card(self):
+        import engine
+        for q in ("How much crude oil was in storage at Cushing in the latest week?",
+                  "How much crude oil was imported into the Gulf Coast in 2025?",
+                  "How many MW in ERCOT's queue have a signed interconnection agreement?",
+                  "What was the longest time a solar project took to interconnect in ERCOT?",
+                  "How much electricity did the Comanche Peak nuclear plant generate in 2025?",
+                  "At what hour of the day did ERCOT's demand peak in 2025?"):
+            self.assertIsNone(engine.pick(q)[0], q)
+        self.assertNotEqual((engine.pick("How much was spent on datacenter construction in Texas?")[0] or engine).__name__, "q_large_loads_texas")
+        self.assertEqual(engine.pick("How much electricity did Texas generate from natural gas in 2025?")[0].NAME, "generation_mix")
+
+    def test_unsplit_hybrids_and_possessive(self):
+        import q_queue_mw as qm
+        self.assertEqual(qm.poss("ERCOT"), "ERCOT's")
+        self.assertEqual(qm.poss("the West outside the ISOs"), "the West outside the ISOs'")
+        src = open(qm.__file__, encoding="utf-8").read()
+        self.assertIn('unsplit = int(len(types) > 1 and len(parts) < len(types))', src)
+
+
 class Lng(unittest.TestCase):
     def test_eias_total_not_the_terminals_sum(self):
         import engine

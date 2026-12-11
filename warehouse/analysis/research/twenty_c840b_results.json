@@ -18,6 +18,8 @@
     "projects": 555,
     "mw": 140923.05,
     "hybrids": 0,
+    "unsplit": 0,
+    "mw_unsplit": 0,
     "mw_single": 140923.05,
     "largest_mw": 1200.0
    },
@@ -84,7 +86,7 @@
    "subject": "transmission",
    "expect": "answer",
    "question": "How much power did CAISO import from its neighbours in 2025?",
-   "seconds": 6.4
+   "seconds": 8.1
   },
   {
    "outcome": "answered",
@@ -94,6 +96,8 @@
     "projects": 4,
     "mw": 294.9,
     "hybrids": 2,
+    "unsplit": 0,
+    "mw_unsplit": 0,
     "mw_single": 55.0,
     "largest_mw": 120.0
    },
@@ -102,7 +106,7 @@
    "subject": "transmission",
    "expect": "answer",
    "question": "How many MW of gas projects are active in CAISO's queue?",
-   "seconds": 0.6
+   "seconds": 0.7
   },
   {
    "outcome": "for the planner",
@@ -124,6 +128,8 @@
     "projects": 1158,
     "mw": 261974.88,
     "hybrids": 0,
+    "unsplit": 0,
+    "mw_unsplit": 0,
     "mw_single": 261974.88,
     "largest_mw": 3200.0
    },
@@ -132,7 +138,7 @@
    "subject": "transmission",
    "expect": "answer",
    "question": "How many projects have withdrawn from ERCOT's interconnection queue?",
-   "seconds": 0.8
+   "seconds": 0.9
   },
   {
    "outcome": "refused",
@@ -156,16 +162,18 @@
    "subject": "transmission",
    "expect": "answer",
    "question": "How much electricity did the Southwest Power Pool send to its neighbouring grids in 2024?",
-   "seconds": 3.8
+   "seconds": 4.5
   },
   {
    "outcome": "answered",
    "answer": "queue_mw",
-   "sentence": "104 battery projects, 17.4 GW in all, were active in the Southeast's interconnection queue by the end of 2025, as Berkeley Lab's data file gives it",
+   "sentence": "169 battery projects, 26.4 GW in all, were active in the Southeast's interconnection queue by the end of 2025, as Berkeley Lab's data file gives it",
    "numbers": {
-    "projects": 104,
-    "mw": 17366.362,
-    "hybrids": 0,
+    "projects": 169,
+    "mw": 26449.462,
+    "hybrids": 65,
+    "unsplit": 65,
+    "mw_unsplit": 9083.1,
     "mw_single": 17366.362,
     "largest_mw": 600.0
    },
@@ -174,7 +182,7 @@
    "subject": "transmission",
    "expect": "answer",
    "question": "How many MW of battery storage are active in the interconnection queue of the Southeast?",
-   "seconds": 0.8
+   "seconds": 1.0
   },
   {
    "outcome": "answered",
@@ -196,7 +204,7 @@
    "subject": "transmission",
    "expect": "answer",
    "question": "Which neighbouring grid did ERCOT exchange the most electricity with in 2025?",
-   "seconds": 4.3
+   "seconds": 5.7
   },
   {
    "outcome": "answered",
@@ -220,7 +228,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "What was the average real-time price at ERCOT's South hub in 2025?",
-   "seconds": 5.8
+   "seconds": 8.0
   },
   {
    "outcome": "answered",
@@ -241,15 +249,15 @@
    "subject": "prices",
    "expect": "answer",
    "question": "How many hours did the SP15 day-ahead price go negative in 2024?",
-   "seconds": 2.6
+   "seconds": 3.0
   },
   {
    "outcome": "answered",
    "answer": "spot_price_day",
-   "sentence": "Brent crude averaged USD 114.16 per barrel over the 22 trading days of September 2026, up 67.9% from USD 67.98 in September 2025; it rose from USD 96.02 on 2026-09-01 to USD 115.91 on 2026-09-30, its highest USD 130.80 on 2026-09-15 and its lowest USD 96.02 on 2026-09-01",
+   "sentence": "Brent crude averaged USD 114.16 per barrel over the 22 trading days of September 2026, up 67.9% from USD 67.99 in September 2025; it rose from USD 96.02 on 2026-09-01 to USD 115.91 on 2026-09-30, its highest USD 130.80 on 2026-09-15 and its lowest USD 96.02 on 2026-09-01",
    "numbers": {
     "days": 22,
-    "mean_usd": 114.159,
+    "mean_usd": 114.1590909090909,
     "first_day": "2026-09-01",
     "first_usd": 96.02,
     "last_day": "2026-09-30",
@@ -260,7 +268,7 @@
     "low_usd": 96.02,
     "low_day": "2026-09-01",
     "days_before": 22,
-    "mean_before_usd": 67.985,
+    "mean_before_usd": 67.98545454545454,
     "mean_change_pct": 67.92
    },
    "reproduced": true,
@@ -268,7 +276,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "How did Brent crude's average price in September 2026 compare with September 2025?",
-   "seconds": 0.6
+   "seconds": 0.7
   },
   {
    "outcome": "answered",
@@ -289,7 +297,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "What was the highest day-ahead price at SPP's North hub in 2025?",
-   "seconds": 2.5
+   "seconds": 3.8
   },
   {
    "outcome": "refused",
@@ -321,7 +329,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "What did commercial customers in New Mexico pay for electricity in 2025, in cents per kWh?",
-   "seconds": 1.2
+   "seconds": 1.3
   },
   {
    "outcome": "answered",
@@ -372,7 +380,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "What did a gallon of diesel cost in the US in October 2026?",
-   "seconds": 0.6
+   "seconds": 0.7
   },
   {
    "outcome": "answered",
@@ -386,7 +394,7 @@
     "change_usd": -1.03,
     "change_pct": -28.85,
     "days_30": 21,
-    "mean_30_usd": 2.97
+    "mean_30_usd": 2.9699999999999998
    },
    "reproduced": true,
    "id": "q09",

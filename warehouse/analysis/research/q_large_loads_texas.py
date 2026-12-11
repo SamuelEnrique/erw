@@ -135,3 +135,8 @@ SOURCE_PATH = os.path.abspath(__file__)
 
 # chain 840 (window 2's rows BW37 and BW39): one word turned; BW37 (4, 5): the part not drawing, or a count of projects
 AVOID = tuple(globals().get("AVOID", ())) + ("not yet", "not drawing", "projects", "number of", "how many large load")
+
+
+# chain 840 (window 2's row BW53, p20: money spent is not the load drawn)
+AVOID = tuple(globals().get("AVOID", ())) + ("spend", "spent", "spending", "investment", "invested", "dollars", "usd", "construction")
+

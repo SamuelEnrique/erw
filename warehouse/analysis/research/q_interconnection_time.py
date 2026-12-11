@@ -128,3 +128,8 @@ def stata(nhead):
 
 
 SOURCE_PATH = os.path.abspath(__file__)
+
+
+# chain 840 (window 2's row BW53, p09: the card gives the median, not an extreme)
+AVOID = tuple(globals().get("AVOID", ())) + ("longest", "shortest", "fastest", "slowest", "maximum", "minimum", "quickest")
+

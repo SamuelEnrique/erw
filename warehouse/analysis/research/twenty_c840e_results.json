@@ -28,7 +28,7 @@
    "subject": "power",
    "expect": "answer",
    "question": "What was ERCOT's lowest hourly demand in 2025, in MW?",
-   "seconds": 8.6
+   "seconds": 9.8
   },
   {
    "outcome": "for the planner",
@@ -50,6 +50,8 @@
     "projects": 121,
     "mw": 44442.39,
     "hybrids": 0,
+    "unsplit": 0,
+    "mw_unsplit": 0,
     "mw_single": 44442.39,
     "largest_mw": 1542.0
    },
@@ -127,10 +129,10 @@
   {
    "outcome": "answered",
    "answer": "spot_price_day",
-   "sentence": "Henry Hub natural gas averaged USD 3.52 per MMBtu over the 247 trading days of 2025, up 60.7% from USD 2.19 in 2024; it rose from USD 3.65 on 2025-01-02 to USD 4.00 on 2025-12-31, its highest USD 9.86 on 2025-01-17 and its lowest USD 2.65 on 2025-06-13",
+   "sentence": "Henry Hub natural gas averaged USD 3.52 per MMBtu over the 247 trading days of 2025, up 60.6% from USD 2.19 in 2024; it rose from USD 3.65 on 2025-01-02 to USD 4.00 on 2025-12-31, its highest USD 9.86 on 2025-01-17 and its lowest USD 2.65 on 2025-06-13",
    "numbers": {
     "days": 247,
-    "mean_usd": 3.519,
+    "mean_usd": 3.5186234817813764,
     "first_day": "2025-01-02",
     "first_usd": 3.65,
     "last_day": "2025-12-31",
@@ -141,8 +143,8 @@
     "low_usd": 2.65,
     "low_day": "2025-06-13",
     "days_before": 251,
-    "mean_before_usd": 2.19,
-    "mean_change_pct": 60.68
+    "mean_before_usd": 2.190478087649402,
+    "mean_change_pct": 60.63
    },
    "reproduced": true,
    "id": "g08",
@@ -202,7 +204,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "How many hours of 2025 had a real-time price above USD 100 per MWh at ERCOT's North hub?",
-   "seconds": 6.6
+   "seconds": 6.5
   },
   {
    "outcome": "answered",
@@ -244,7 +246,7 @@
    "sentence": "Brent crude averaged USD 123.93 per barrel over the 22 trading days of October 2026, up 92.0% from USD 64.54 in October 2025; it rose from USD 114.82 on 2026-10-01 to USD 120.15 on 2026-10-30, its highest USD 135.51 on 2026-10-02 and its lowest USD 114.82 on 2026-10-01",
    "numbers": {
     "days": 22,
-    "mean_usd": 123.927,
+    "mean_usd": 123.92727272727274,
     "first_day": "2026-10-01",
     "first_usd": 114.82,
     "last_day": "2026-10-30",
@@ -255,7 +257,7 @@
     "low_usd": 114.82,
     "low_day": "2026-10-01",
     "days_before": 23,
-    "mean_before_usd": 64.543,
+    "mean_before_usd": 64.54347826086956,
     "mean_change_pct": 92.01
    },
    "reproduced": true,
@@ -306,7 +308,7 @@
    "subject": "nuclear",
    "expect": "answer",
    "question": "How many US nuclear reactors were running with no outage on 1 November 2026?",
-   "seconds": 4.4
+   "seconds": 4.7
   },
   {
    "outcome": "for the planner",

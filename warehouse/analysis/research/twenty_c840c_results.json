@@ -61,6 +61,8 @@
     "projects": 238,
     "mw": 70096.463,
     "hybrids": 153,
+    "unsplit": 0,
+    "mw_unsplit": 0,
     "mw_single": 23271.513,
     "largest_mw": 3200.0
    },
@@ -69,7 +71,7 @@
    "subject": "storage",
    "expect": "answer",
    "question": "How many MW of battery projects are active in CAISO's interconnection queue?",
-   "seconds": 0.7
+   "seconds": 0.6
   },
   {
    "outcome": "answered",
@@ -169,7 +171,7 @@
    "subject": "storage",
    "expect": "answer",
    "question": "How much battery capacity was added in California in 2023?",
-   "seconds": 0.7
+   "seconds": 0.8
   },
   {
    "outcome": "answered",
@@ -192,7 +194,7 @@
    "subject": "storage",
    "expect": "answer",
    "question": "What was the average hourly charging of ERCOT's battery fleet in July 2026?",
-   "seconds": 3.3
+   "seconds": 3.7
   },
   {
    "outcome": "answered",
@@ -210,7 +212,7 @@
    "subject": "storage",
    "expect": "answer",
    "question": "How long does it take a battery project in ERCOT to go from interconnection request to operation?",
-   "seconds": 0.7
+   "seconds": 0.6
   },
   {
    "outcome": "answered",
@@ -239,18 +241,20 @@
    "subject": "storage",
    "expect": "answer",
    "question": "Which states added the most battery storage in 2025?",
-   "seconds": 0.8
+   "seconds": 0.7
   },
   {
    "outcome": "answered",
    "answer": "queue_mw",
-   "sentence": "193 battery projects, 30.8 GW in all, were active in the Southwest Power Pool's interconnection queue by the end of 2025, as Berkeley Lab's data file gives it",
+   "sentence": "279 battery projects, 50.9 GW in all, were active in the Southwest Power Pool's interconnection queue by the end of 2025, as Berkeley Lab's data file gives it",
    "numbers": {
-    "projects": 193,
-    "mw": 30842.12,
-    "hybrids": 0,
+    "projects": 279,
+    "mw": 50876.32,
+    "hybrids": 86,
+    "unsplit": 86,
+    "mw_unsplit": 20034.2,
     "mw_single": 30842.12,
-    "largest_mw": 424.5
+    "largest_mw": 650.0
    },
    "reproduced": true,
    "id": "b12",

@@ -27,7 +27,7 @@
    "subject": "power",
    "expect": "answer",
    "question": "How many MW of wind generators were operating in Oklahoma in the latest month of EIA-860M?",
-   "seconds": 0.7
+   "seconds": 0.8
   },
   {
    "outcome": "answered",
@@ -36,8 +36,10 @@
    "numbers": {
     "projects": 269,
     "mw": 54945.819,
-    "hybrids": 0,
-    "mw_single": 54945.819,
+    "hybrids": 80,
+    "unsplit": 80,
+    "mw_unsplit": 17931.9,
+    "mw_single": 37013.919,
     "largest_mw": 650.0
    },
    "reproduced": true,
@@ -69,7 +71,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "What was the average day-ahead price at ERCOT's Houston hub in September 2026?",
-   "seconds": 4.7
+   "seconds": 5.8
   },
   {
    "outcome": "answered",
@@ -93,7 +95,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "In how many hours of 2025 was the real-time price at ERCOT's West hub below zero?",
-   "seconds": 5.9
+   "seconds": 6.5
   },
   {
    "outcome": "answered",
@@ -113,7 +115,7 @@
    "subject": "power",
    "expect": "answer",
    "question": "What was CAISO's highest hourly demand in 2025, in MW?",
-   "seconds": 8.0
+   "seconds": 8.8
   },
   {
    "outcome": "answered",
@@ -134,7 +136,7 @@
    "subject": "power",
    "expect": "answer",
    "question": "How much wind and solar did SPP curtail in 2025?",
-   "seconds": 0.7
+   "seconds": 0.6
   },
   {
    "outcome": "answered",
@@ -174,7 +176,7 @@
    "subject": "storage",
    "expect": "answer",
    "question": "How many MW of battery storage were operating in Arizona in the latest month of EIA-860M?",
-   "seconds": 0.8
+   "seconds": 0.7
   },
   {
    "outcome": "answered",
@@ -193,7 +195,7 @@
     "low_usd": 2.54,
     "low_day": "2026-11-02",
     "days_before": 17,
-    "mean_before_usd": 3.794,
+    "mean_before_usd": 3.7941176470588234,
     "mean_change_pct": -20.19
    },
    "reproduced": true,
@@ -201,7 +203,7 @@
    "subject": "gas",
    "expect": "answer",
    "question": "What was the average Henry Hub spot price in November 2026?",
-   "seconds": 0.7
+   "seconds": 0.6
   },
   {
    "outcome": "refused",
@@ -242,7 +244,7 @@
    "subject": "power",
    "expect": "answer",
    "question": "What share of CAISO's electricity generation came from solar in 2025?",
-   "seconds": 13.1
+   "seconds": 13.2
   },
   {
    "outcome": "answered",
@@ -281,15 +283,15 @@
    "subject": "oil",
    "expect": "answer",
    "question": "How much crude oil did Texas produce per day in 2025?",
-   "seconds": 0.8
+   "seconds": 0.7
   },
   {
    "outcome": "answered",
    "answer": "spot_price_day",
-   "sentence": "WTI crude at Cushing averaged USD 102.07 per barrel over the 22 trading days of October 2026, up 67.6% from USD 60.90 in October 2025; it rose from USD 99.77 on 2026-10-01 to USD 107.56 on 2026-10-30, its highest USD 110.01 on 2026-10-19 and its lowest USD 94.99 on 2026-10-12",
+   "sentence": "WTI crude at Cushing averaged USD 102.07 per barrel over the 22 trading days of October 2026, up 67.6% from USD 60.89 in October 2025; it rose from USD 99.77 on 2026-10-01 to USD 107.56 on 2026-10-30, its highest USD 110.01 on 2026-10-19 and its lowest USD 94.99 on 2026-10-12",
    "numbers": {
     "days": 22,
-    "mean_usd": 102.066,
+    "mean_usd": 102.06636363636363,
     "first_day": "2026-10-01",
     "first_usd": 99.77,
     "last_day": "2026-10-30",
@@ -300,7 +302,7 @@
     "low_usd": 94.99,
     "low_day": "2026-10-12",
     "days_before": 22,
-    "mean_before_usd": 60.895,
+    "mean_before_usd": 60.89454545454546,
     "mean_change_pct": 67.61
    },
    "reproduced": true,
@@ -308,7 +310,7 @@
    "subject": "oil",
    "expect": "answer",
    "question": "What was the average WTI crude oil spot price in October 2026?",
-   "seconds": 0.7
+   "seconds": 0.6
   },
   {
    "outcome": "answered",
@@ -351,7 +353,7 @@
    "subject": "nuclear",
    "expect": "answer",
    "question": "How many US nuclear reactors were out of service on 1 November 2026?",
-   "seconds": 4.4
+   "seconds": 4.2
   },
   {
    "outcome": "answered",

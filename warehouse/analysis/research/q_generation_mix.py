@@ -180,3 +180,9 @@ def stata(nhead):
 
 
 SOURCE_PATH = os.path.abspath(__file__)
+
+
+# chain 840 (window 2's row BW53, p10): a plant named is not a state's or the country's generation
+from q_nuclear_outage_day import PLANT_WORDS as _PLANTS  # noqa: E402
+AVOID = tuple(globals().get("AVOID", ())) + tuple(_PLANTS) + ("reactor", " plant ", "station")
+
