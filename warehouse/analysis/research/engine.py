@@ -318,6 +318,9 @@ def answer(question, in_dir=None, out_dir=None, checks=True, log=print):
             spend_line(card)
             return card
         return refusal(question, ("none", [str(exc)]), in_dir)
+    except Exception as exc:      # chain 840 (window 2's row BW59): a fault in a written answer is logged in full and refused
+        log(f"research: {mod.NAME} FAILED on the question ({type(exc).__name__}: {exc}); refused, not answered")
+        return refusal(question, ("none", ["this written answer could not read the question as it is asked"]), in_dir)
     for x in meta["tables"]:      # chain 825 (the laptop's row FV11): the publishers read, the rows' own newest read day
         reads = getattr(mod, "READS", {}).get(x["table"])
         if reads:
@@ -335,6 +338,9 @@ def answer(question, in_dir=None, out_dir=None, checks=True, log=print):
     except common.NoData as exc:
         log(f"research: {mod.NAME} not answered ({exc})")
         return refusal(question, ("none", [str(exc)]), in_dir)
+    except Exception as exc:      # chain 840 (BW59)
+        log(f"research: {mod.NAME} FAILED on its card ({type(exc).__name__}: {exc}); refused, not answered")
+        return refusal(question, ("none", ["this written answer could not read the question as it is asked"]), in_dir)
     computed = common.now_iso()
     lines = meta["tables"]
     header = [f"Energy Research Warehouse (ERW): Research, {mod.TITLE}", f"The question as typed: {question}",

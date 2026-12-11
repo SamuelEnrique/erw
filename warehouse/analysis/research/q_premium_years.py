@@ -33,6 +33,7 @@ def compute(in_dir=None, question=None):
     since = re.search(r"\bsince (?:the (?:start|beginning|end) of )?((?:19|20)\d\d)\b", (question or "").lower())
     if not since and re.search(r"\b(?:last|past) (?:\d+|two|three|four|five|six|seven|eight|nine|ten) years?\b", (question or "").lower()):
         raise NoData("the question asks for the last years without naming them; this answer reads two years named, or a year since")
+    if not since and (not years or len(years) > 2):      # chain 840 (window 2's row BW59): this line's own test had been lost
         raise NoData("the question names no year, or more than two; this answer reads one year against the year before, or two years")
     if len(years) == 1 and not since:
         years = [str(int(years[0]) - 1), years[0]]

@@ -837,6 +837,22 @@ class Bw57and58(unittest.TestCase):
         self.assertEqual(fmt(l.numbers(rows)["total_bcf_d"], 2), "0.33")
 
 
+class Bw59(unittest.TestCase):
+    """Chain 840 (window 2's row BW59): no year, or three, is refused with the card's reason; a fault is not shown by name."""
+
+    def test_no_year_refused(self):
+        import q_premium_years as p
+        from research_common import NoData
+        for q in ("What is the Texas evening premium?", "How did the Texas evening premium move from 2019 to 2022 to 2025?"):
+            with self.assertRaises(NoData) as e:
+                p.compute(None, q)
+            self.assertIn("names no year, or more than two", str(e.exception))
+
+    def test_engine_refuses_a_fault(self):
+        src = open(os.path.join(ROOT, "warehouse", "analysis", "research", "engine.py"), encoding="utf-8").read()
+        self.assertEqual(src.count("this written answer could not read the question as it is asked"), 2)
+
+
 class Lng(unittest.TestCase):
     def test_eias_total_not_the_terminals_sum(self):
         import engine
