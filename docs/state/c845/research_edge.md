@@ -289,3 +289,13 @@ The ten cards the page shows without any typing (`site/data/research/answers.jso
 **Nine of the ten are right in every figure worked.** Not worked by hand: "Where a Texas 2-hour battery earns half its revenue" (178 of 730 discharge hours), which needs the battery's dispatch and not a sum.
 
 **Added at 02:13 UTC: the tenth card redone too** (`runs/c845/head20_hand.py`), by the dispatch its method states: ERCOT's bus average, real-time, 2025 on the Central clock, each day's two dearest hours. By hand: 8,760 hours held, 730 discharge hours paid USD 57,864.64 per MW in all; 178 of them (24.38%) earn half, on 108 days; the last of the 178 at USD 88.2, the dearest hour USD 1,588.81 on 16 May 2025 from 19:00; May holds 17.0% of the half's revenue; 44 of the 178 start at 19:00. Every one is the card's figure. **So all ten stored cards are worked by hand and right, and with it the last of the page's thirty answered test sentences (i02): 30 of 30.**
+
+## The ninth set: the written answers asked least (02:33 UTC 11 December, session 16048)
+
+The questions: [`edge_questions_9.json`](edge_questions_9.json), committed before any was put to the engine: twenty for the eight written answers the first eight files reached least or never. The general path off, no model call. **On main (`1f6275b3f`) and on window 1's head (`a7adc46f7`) alike, 10 of 20 are taken, and all ten figures are right by hand** (`runs/c845/head25_hand.py`).
+
+- **Right:** n06, n07 and n10 (LNG exports: 457.7 Bcf in March 2025, 4,367 Bcf in 2024, 532.5 Bcf in September 2026, each with its change and its Bcf a day); n11 (pump prices in June 2026, the mean of five weeks); n13 and n17 (two stored cards asked in a person's words); n14 (wind 23.6% of ERCOT's net generation in 2025); n15 (solar 42.4% of CAISO's in June 2026); n19 (the allowance auction of May 2026).
+- **A card takes a neighbour's question, two times** (rows BW48 and BW49 for window 1): n10 asks what Sabine Pass shipped and gets the US total with Sabine Pass's share in a list; n20 asks the auction's reserve price and gets the settlement price, and the table holds no reserve price.
+- **Refused, each with a true reason:** n01 to n04 (ERCOT's battery reports are held to 27 August 2026), n05 (another grid), n08 (a destination country), n09 (imports), n12 (premium gasoline), n16 (wind and solar together), n18 (a past year of nuclear outages).
+
+With this set: 187 questions in ten files.

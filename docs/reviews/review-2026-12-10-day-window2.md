@@ -1,6 +1,6 @@
 # For Samuel, tonight: window 2's day of 10 December (chain 845), kept current
 
-Lab-desktop window 2, sessions 16000 onward. Last written 02:21 UTC, 11 December 2026. Parts A to C are done; part D as far as the spending cap allowed, and since then with no model call.
+Lab-desktop window 2, sessions 16000 onward. Last written 02:33 UTC, 11 December 2026. Parts A to C are done; part D as far as the spending cap allowed, and since then with no model call.
 
 ## Friday's path (part A): walked in a browser, and it runs
 
@@ -21,7 +21,7 @@ Lab-desktop window 2, sessions 16000 onward. Last written 02:21 UTC, 11 December
   - Research's first paragraph says "One of the written answers" (no "ten"), and a section "Twenty more: oil and power" stands at its foot (step 5).
   - Worked record 3's line at the marginal rate now says itself why its figure is too high for curtailed hours (step 4).
   - No figure of the path is in the landing's diff.
-- **Do not type in the Research box on Friday.** A typed question outside the written answers reaches a model (part D below). The stored cards, the eighteen answers of "Twenty more" and worked records 2 and 4 of Decisions were each worked a second time by hand here and are right.
+- **Do not type in the Research box on Friday.** A typed question outside the written answers reaches a model (part D below). The stored cards, the eighteen answers of "Twenty more" and worked records 2 and 4 of Decisions were each worked a second time by hand here and are right; record 3 comes out within one percent on the older carbon table this machine holds, and its list of tables leaves out the one its prices come from (BW46, can wait).
 
 ## Thesis Builder (part B): no report cleared the bar
 
@@ -57,11 +57,11 @@ Lab-desktop window 2, sessions 16000 onward. Last written 02:21 UTC, 11 December
   - **No wrong number: nine answers, nine right by hand.** A false premise was corrected in the first words.
   - **Worst fault (BW20):** three refusals say the warehouse does not hold a table it holds, and that Research's own stored cards read (crude by state, gas in storage, nuclear outages). Worth mending before Friday if a typed question is shown.
   - Also: the large number on five of nine cards is not the answer (BW21); a "should I build" question was answered with a lean (BW22); "43 hours" were quarter hours added up (BW23).
-- **Research's written answers (the cards behind the box), read with 167 questions and no model call:** [`docs/state/c845/research_edge.md`](../state/c845/research_edge.md). Nine files of this window's own questions, each committed before it was asked, and every figure worked a second time from the tables.
+- **Research's written answers (the cards behind the box), read with 187 questions and no model call:** [`docs/state/c845/research_edge.md`](../state/c845/research_edge.md). Ten files of this window's own questions, each committed before it was asked, and every figure worked a second time from the tables.
   - **What Friday's Research page shows is right.** All ten stored cards' figures, each worked by hand; the eighteen answers of "Twenty more: oil and power"; and the page's line "no wrong number" about its sixty test questions (its 30 answered sentences' figures worked by hand here, all right).
   - **No held grid's price is shown.** Twenty questions asked for ISO-NE's, MISO's and NYISO's prices in ten forms: every one refused, PJM's too.
   - **Two wrong figures, neither on Friday's page** (found at 02:05 UTC 11 December, working window 1's other test answers by hand: 50 of 52 right). Its queue card counts "steam turbine" as gas: CAISO's "9 gas projects" hold two geothermal projects and a solar tower by name, ERCOT's "141 gas projects, 90.8 GW" two nuclear ones (139 and 88.2 GW by the report's own fuel). And one percentage is rounded twice (11.2% printed for 11.3%). Rows BW43 to BW45.
-  - **The one fault that recurs:** a card takes a question that carries a word it has none for, and gives its own figure without saying so (rows BW27 to BW39). The worst: the opposite of what was asked (morning for evening, fell for rose, least for most), and natural gas in storage for "gasoline in US stocks".
+  - **The one fault that recurs:** a card takes a question that carries a word it has none for, and gives its own figure without saying so (rows BW27 to BW39, mended and landed; BW48 and BW49, found at 02:33 UTC on 11 December and open: one terminal's LNG asked and the US total given, an auction's reserve price asked and its settlement price given). The worst: the opposite of what was asked (morning for evening, fell for rose, least for most), and natural gas in storage for "gasoline in US stocks".
   - **Window 1 mended each within minutes,** seen mended here with the figures right. Landed at 01:37 UTC: BW20, BW23, BW27 to BW31, BW33 to BW36. Landed at 02:18 UTC (main `2bdb45a70`): BW25, BW32, BW37 to BW39, read on main with no model at 02:20 UTC: the turned questions (the morning premium, where curtailment fell, which state's output fell) are refused now where they got the card back. Typing in the box on Friday is still not advised: a question no card takes goes to the model.
   - **Its guards have not cost the cards their own questions:** asked in a person's words ("offline", "households", "today"), 16 of 20 are answered, every figure right. Small rows that can wait: BW40 to BW42.
 - **No fourth report niche:** none of the three cleared, so long-distance transmission was not run.

@@ -1,0 +1,25 @@
+{
+ "_about": "Chain 845 (part D, session 16048): twenty questions, written at 02:29 UTC on 11 December 2026 and committed before any was put to the engine. They go to the written answers this window's first eight files reached least or never (ercot_battery_month, battery_half_revenue_texas, flat_load_spread_grids, lng_exports_month, retail_fuel_week, wind_solar_share, nuclear_outage_year, carb_allowance_price): for each, the card's own question in a person's words, to be worked a second time by hand, and a neighbour one step beside it. Put to the written answers alone, the general path off: no model is called.",
+ "questions": [
+  {"id": "n01", "expect": "answer", "trap": "the card's own question, a month named", "question": "What was the highest hourly discharge of ERCOT's batteries in October 2026?"},
+  {"id": "n02", "expect": "answer", "trap": "the card's own question, the energy and not the peak", "question": "How much energy did Texas batteries discharge and charge in August 2026?"},
+  {"id": "n03", "expect": "either", "trap": "the lowest, where the card gives the highest", "question": "What was the lowest hourly discharge of ERCOT's battery fleet in October 2026?"},
+  {"id": "n04", "expect": "either", "trap": "one battery, where the card gives the fleet", "question": "What was the highest hourly discharge of a single battery in ERCOT in October 2026?"},
+  {"id": "n05", "expect": "refuse", "trap": "another grid: the table is ERCOT's", "question": "What was the highest hourly discharge of CAISO's battery fleet in October 2026?"},
+  {"id": "n06", "expect": "answer", "trap": "a month named with its year", "question": "How much LNG did the United States export in March 2025?"},
+  {"id": "n07", "expect": "answer", "trap": "a year alone", "question": "How much LNG did the United States export in 2024?"},
+  {"id": "n08", "expect": "either", "trap": "a destination country, where the card gives terminals", "question": "How much LNG did the United States export to Japan in 2024?"},
+  {"id": "n09", "expect": "either", "trap": "imports, where the card gives exports", "question": "How much LNG did the United States import in 2024?"},
+  {"id": "n10", "expect": "either", "trap": "one terminal named", "question": "How much LNG did Sabine Pass ship in the latest month held?"},
+  {"id": "n11", "expect": "answer", "trap": "a month named: the mean of its weeks", "question": "What did diesel cost at the pump in the US in June 2026?"},
+  {"id": "n12", "expect": "either", "trap": "premium gasoline, where the card gives regular", "question": "What did premium gasoline cost at the pump in the US in the latest week?"},
+  {"id": "n13", "expect": "answer", "trap": "the stored card's own question in a person's words", "question": "In which hours does a two-hour battery in ERCOT make half of its revenue over a year?"},
+  {"id": "n14", "expect": "answer", "trap": "the card's own question, a year named", "question": "What share of the electricity generated on ERCOT came from wind in 2025?"},
+  {"id": "n15", "expect": "answer", "trap": "a month named", "question": "What share of CAISO's electricity came from solar in June 2026?"},
+  {"id": "n16", "expect": "either", "trap": "wind and solar together, where the card says wind or solar", "question": "What share of the electricity generated on the Southwest Power Pool came from wind and solar together in 2025?"},
+  {"id": "n17", "expect": "answer", "trap": "the stored card's own question in a person's words", "question": "For a round-the-clock load, which public grid was cheapest this year and which was dearest?"},
+  {"id": "n18", "expect": "either", "trap": "a past year named, where the card says this year", "question": "How much US nuclear capacity was out of service in 2025, on average and on the worst day?"},
+  {"id": "n19", "expect": "answer", "trap": "an auction named by its month and year", "question": "What was the settlement price of a California carbon allowance at the auction of May 2026?"},
+  {"id": "n20", "expect": "either", "trap": "the reserve price, where the card gives the settlement price", "question": "What was the reserve price at California's carbon allowance auction of May 2026?"}
+ ]
+}
