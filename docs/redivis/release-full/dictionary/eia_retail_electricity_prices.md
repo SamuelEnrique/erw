@@ -21,7 +21,7 @@ One state's (or census division's, or the nation's) monthly average retail price
 
 ## Cite
 
-U.S. Energy Information Administration (EIA). Electric Power Monthly: retail sales of electricity and number of customers by state and sector (Form EIA-861M). Via the Energy Research Warehouse (ERW), table `eia_retail_electricity_prices`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+U.S. Energy Information Administration (EIA). Electric Power Monthly: retail sales of electricity and number of customers by state and sector (Form EIA-861M). Via the Energy Research Warehouse (ERW), table `eia_retail_electricity_prices`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

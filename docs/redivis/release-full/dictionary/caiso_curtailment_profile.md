@@ -21,7 +21,7 @@ One figure of CAISO's wind and solar curtailment for one Pacific month (in all, 
 
 ## Cite
 
-Energy Research Warehouse (ERW), derived. CAISO curtailment by hour, month and reason, against battery charging (docs/methods/caiso_curtailment_intervals.md). Via the Energy Research Warehouse (ERW), table `caiso_curtailment_profile`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Energy Research Warehouse (ERW), derived. CAISO curtailment by hour, month and reason, against battery charging (docs/methods/caiso_curtailment_intervals.md). Via the Energy Research Warehouse (ERW), table `caiso_curtailment_profile`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

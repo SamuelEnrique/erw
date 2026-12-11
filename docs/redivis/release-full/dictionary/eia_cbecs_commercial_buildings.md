@@ -21,7 +21,7 @@ One category of commercial buildings (by a building characteristic, or all build
 
 ## Cite
 
-U.S. Energy Information Administration (EIA). 2018 Commercial Buildings Energy Consumption Survey (CBECS): consumption and expenditures, Tables C1, C2, E1. Via the Energy Research Warehouse (ERW), table `eia_cbecs_commercial_buildings`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+U.S. Energy Information Administration (EIA). 2018 Commercial Buildings Energy Consumption Survey (CBECS): consumption and expenditures, Tables C1, C2, E1. Via the Energy Research Warehouse (ERW), table `eia_cbecs_commercial_buildings`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

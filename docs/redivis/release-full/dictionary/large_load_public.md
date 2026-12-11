@@ -21,7 +21,7 @@ One figure (megawatts or a duration) that a public document (a regulatory filing
 
 ## Cite
 
-Energy Research Warehouse (ERW), derived. The large-load statements whose source document is public, as facts with a link (warehouse/derived/large_load_public.py). Via the Energy Research Warehouse (ERW), table `large_load_public`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Energy Research Warehouse (ERW), derived. The large-load statements whose source document is public, as facts with a link (warehouse/derived/large_load_public.py). Via the Energy Research Warehouse (ERW), table `large_load_public`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

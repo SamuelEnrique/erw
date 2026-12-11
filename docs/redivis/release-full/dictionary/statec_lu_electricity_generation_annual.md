@@ -21,7 +21,7 @@ Luxembourg's gross or net electricity generation of one STATEC category (total, 
 
 ## Cite
 
-STATEC (Luxembourg). LUSTAT DF_A4203 Electricity generation. Via the Energy Research Warehouse (ERW), table `statec_lu_electricity_generation_annual`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+STATEC (Luxembourg). LUSTAT DF_A4203 Electricity generation. Via the Energy Research Warehouse (ERW), table `statec_lu_electricity_generation_annual`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

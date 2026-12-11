@@ -21,7 +21,7 @@ One state's (or the United States') count of alternative fueling stations of one
 
 ## Cite
 
-U.S. Department of Energy (DOE). Alternative Fuels Data Center: Historical Alternative Fueling Station Counts. Via the Energy Research Warehouse (ERW), table `afdc_station_counts_annual`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+U.S. Department of Energy (DOE). Alternative Fuels Data Center: Historical Alternative Fueling Station Counts. Via the Energy Research Warehouse (ERW), table `afdc_station_counts_annual`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

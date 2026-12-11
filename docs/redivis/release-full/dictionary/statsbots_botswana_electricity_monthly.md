@@ -21,7 +21,7 @@ One month's Botswana local generation, imports or distribution, or one quarter's
 
 ## Cite
 
-Statistics Botswana. Electricity Generation and Distribution Stats Brief (tables 2, 3, 7, 10 and 11). Via the Energy Research Warehouse (ERW), table `statsbots_botswana_electricity_monthly`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Statistics Botswana. Electricity Generation and Distribution Stats Brief (tables 2, 3, 7, 10 and 11). Via the Energy Research Warehouse (ERW), table `statsbots_botswana_electricity_monthly`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

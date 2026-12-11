@@ -21,7 +21,7 @@ One month's value of Austria's net electricity production by source or of its mo
 
 ## Cite
 
-Statistics Austria (Statistik Austria). Monthly electricity statistics (MEle2023 to MEle2026). Via the Energy Research Warehouse (ERW), table `statat_austria_electricity_monthly`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Statistics Austria (Statistik Austria). Monthly electricity statistics (MEle2023 to MEle2026). Via the Energy Research Warehouse (ERW), table `statat_austria_electricity_monthly`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

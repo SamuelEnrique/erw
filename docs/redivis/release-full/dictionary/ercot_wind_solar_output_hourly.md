@@ -21,7 +21,7 @@ ERCOT's system-wide wind or solar output for one hour, from ERCOT's yearly Hourl
 
 ## Cite
 
-Electric Reliability Council of Texas (ERCOT). Hourly Aggregated Wind and Solar Output (yearly workbook: system-wide hourly wind and solar output) [terms: "raw data provided in public portions of this website may be used, reproduced, and redistributed in compilations, charts, and analyses without maintaining such notices." (https://www.ercot.com/help/terms, read 6 October 2026)]. Via the Energy Research Warehouse (ERW), table `ercot_wind_solar_output_hourly`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Electric Reliability Council of Texas (ERCOT). Hourly Aggregated Wind and Solar Output (yearly workbook: system-wide hourly wind and solar output) [terms: "raw data provided in public portions of this website may be used, reproduced, and redistributed in compilations, charts, and analyses without maintaining such notices." (https://www.ercot.com/help/terms, read 6 October 2026)]. Via the Energy Research Warehouse (ERW), table `ercot_wind_solar_output_hourly`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

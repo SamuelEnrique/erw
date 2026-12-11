@@ -21,7 +21,7 @@ One Spanish area's (nation, autonomous community, province or municipality) coun
 
 ## Cite
 
-Instituto Nacional de Estadistica (INE), Spain. Censo de Poblacion y Viviendas 2021: Viviendas segun su intensidad de uso. Via the Energy Research Warehouse (ERW), table `ine_es_dwellings_electricity_2021`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Instituto Nacional de Estadistica (INE), Spain. Censo de Poblacion y Viviendas 2021: Viviendas segun su intensidad de uso. Via the Energy Research Warehouse (ERW), table `ine_es_dwellings_electricity_2021`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

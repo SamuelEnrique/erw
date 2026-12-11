@@ -21,7 +21,7 @@ One renewable energy right-of-way on public lands in California (verified or pre
 
 ## Cite
 
-U.S. Department of the Interior, Bureau of Land Management (BLM). BLM CA Renewable Energy Projects (verified and preliminary renewable energy rights-of-way). Via the Energy Research Warehouse (ERW), table `blm_ca_renewable_rows`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+U.S. Department of the Interior, Bureau of Land Management (BLM). BLM CA Renewable Energy Projects (verified and preliminary renewable energy rights-of-way). Via the Energy Research Warehouse (ERW), table `blm_ca_renewable_rows`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

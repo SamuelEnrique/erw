@@ -21,7 +21,7 @@ One month's value of one measure of the Netherlands' electricity balance (produc
 
 ## Cite
 
-Statistics Netherlands (CBS). Table 84575NED: Elektriciteitsbalans; aanbod en verbruik. Via the Energy Research Warehouse (ERW), table `cbs_netherlands_electricity_monthly`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Statistics Netherlands (CBS). Table 84575NED: Elektriciteitsbalans; aanbod en verbruik. Via the Energy Research Warehouse (ERW), table `cbs_netherlands_electricity_monthly`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

@@ -21,7 +21,7 @@ Energy Fiji Limited's units produced or sold (in total or to one consumer class)
 
 ## Cite
 
-Fiji Bureau of Statistics (FBoS). Key Statistics table 3.7[A] and Electricity 2024 Appendix III (Energy Fiji Ltd's production and sales). Via the Energy Research Warehouse (ERW), table `fbos_fiji_electricity_annual`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Fiji Bureau of Statistics (FBoS). Key Statistics table 3.7[A] and Electricity 2024 Appendix III (Energy Fiji Ltd's production and sales). Via the Energy Research Warehouse (ERW), table `fbos_fiji_electricity_annual`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

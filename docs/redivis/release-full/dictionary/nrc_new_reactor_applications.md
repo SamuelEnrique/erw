@@ -21,7 +21,7 @@ One advanced reactor application under the NRC's review, with its applicant, kin
 
 ## Cite
 
-U.S. Nuclear Regulatory Commission (NRC). Advanced Reactors: application projects and pre-application activities. Via the Energy Research Warehouse (ERW), table `nrc_new_reactor_applications`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+U.S. Nuclear Regulatory Commission (NRC). Advanced Reactors: application projects and pre-application activities. Via the Energy Research Warehouse (ERW), table `nrc_new_reactor_applications`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

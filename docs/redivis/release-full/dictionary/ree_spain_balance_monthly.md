@@ -21,7 +21,7 @@ One month's value of one series of Spain's electrical energy balance (generation
 
 ## Cite
 
-Red Electrica (REE). REData API, electrical energy balance (balance-electrico), a month. Via the Energy Research Warehouse (ERW), table `ree_spain_balance_monthly`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Red Electrica (REE). REData API, electrical energy balance (balance-electrico), a month. Via the Energy Research Warehouse (ERW), table `ree_spain_balance_monthly`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

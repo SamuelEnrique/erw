@@ -21,7 +21,7 @@ One ERCOT resource node (a settlement point where a generating or storage resour
 
 ## Cite
 
-Energy Research Warehouse (ERW), derived. ERCOT's resource nodes with the county and zone of their CDR units (docs/methods/ercot_node_places.md). Via the Energy Research Warehouse (ERW), table `ercot_node_places`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Energy Research Warehouse (ERW), derived. ERCOT's resource nodes with the county and zone of their CDR units (docs/methods/ercot_node_places.md). Via the Energy Research Warehouse (ERW), table `ercot_node_places`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

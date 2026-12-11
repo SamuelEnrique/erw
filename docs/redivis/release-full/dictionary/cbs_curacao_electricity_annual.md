@@ -21,7 +21,7 @@ Curacao's electricity production by Aqualectra in one year, from the Central Bur
 
 ## Cite
 
-Central Bureau of Statistics Curacao (CBS). Manufacturing: electricity production (source Aqualectra). Via the Energy Research Warehouse (ERW), table `cbs_curacao_electricity_annual`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Central Bureau of Statistics Curacao (CBS). Manufacturing: electricity production (source Aqualectra). Via the Energy Research Warehouse (ERW), table `cbs_curacao_electricity_annual`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

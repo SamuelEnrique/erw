@@ -21,7 +21,7 @@ France's consumption, production from one source or net physical exchanges in on
 
 ## Cite
 
-RTE (Reseau de Transport d'Electricite). eco2mix, national definitive and consolidated files (France, every half hour). Via the Energy Research Warehouse (ERW), table `rte_eco2mix_france_halfhourly`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+RTE (Reseau de Transport d'Electricite). eco2mix, national definitive and consolidated files (France, every half hour). Via the Energy Research Warehouse (ERW), table `rte_eco2mix_france_halfhourly`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

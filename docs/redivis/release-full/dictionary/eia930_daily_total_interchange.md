@@ -21,7 +21,7 @@ One EIA-930 respondent's total interchange (its own reported net flow with all i
 
 ## Cite
 
-U.S. Energy Information Administration; U.S. Energy Information Administration (EIA). EIA-930 six-month files (Hourly Electric Grid Monitor); Form EIA-930, daily total interchange by balancing authority (electricity/rto/daily-region-data, type TI). Via the Energy Research Warehouse (ERW), table `eia930_daily_total_interchange`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+U.S. Energy Information Administration; U.S. Energy Information Administration (EIA). EIA-930 six-month files (Hourly Electric Grid Monitor); Form EIA-930, daily total interchange by balancing authority (electricity/rto/daily-region-data, type TI). Via the Energy Research Warehouse (ERW), table `eia930_daily_total_interchange`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

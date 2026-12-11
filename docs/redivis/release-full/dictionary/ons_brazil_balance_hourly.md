@@ -21,7 +21,7 @@ One Brazilian subsystem's (or the national interconnected system's) generation b
 
 ## Cite
 
-Operador Nacional do Sistema Eletrico (ONS). Dados Abertos ONS, Balanco de Energia nos Subsistemas (hourly). Via the Energy Research Warehouse (ERW), table `ons_brazil_balance_hourly`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Operador Nacional do Sistema Eletrico (ONS). Dados Abertos ONS, Balanco de Energia nos Subsistemas (hourly). Via the Energy Research Warehouse (ERW), table `ons_brazil_balance_hourly`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

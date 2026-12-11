@@ -21,7 +21,7 @@ One application to export natural gas (as LNG, CNG or CGL) in DOE's Summary of L
 
 ## Cite
 
-U.S. Department of Energy (DOE). Summary of LNG Export Applications of the Lower 48 States (Hydrocarbons and Geothermal Energy Office). Via the Energy Research Warehouse (ERW), table `doe_lng_export_applications`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+U.S. Department of Energy (DOE). Summary of LNG Export Applications of the Lower 48 States (Hydrocarbons and Geothermal Energy Office). Via the Energy Research Warehouse (ERW), table `doe_lng_export_applications`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

@@ -21,7 +21,7 @@ One power plant's (a GHGRP facility reporting under subpart D, electricity gener
 
 ## Cite
 
-U.S. Environmental Protection Agency (EPA). Greenhouse Gas Reporting Program, data summary spreadsheets. Via the Energy Research Warehouse (ERW), table `epa_ghgrp_power_co2`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+U.S. Environmental Protection Agency (EPA). Greenhouse Gas Reporting Program, data summary spreadsheets. Via the Energy Research Warehouse (ERW), table `epa_ghgrp_power_co2`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

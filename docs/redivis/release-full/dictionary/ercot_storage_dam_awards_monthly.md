@@ -21,7 +21,7 @@ What ERCOT's Energy Storage Resources (batteries) were awarded in the day-ahead 
 
 ## Cite
 
-Energy Research Warehouse (ERW), derived. ERCOT storage resources' day-ahead awards by month (docs/methods/ercot_storage_dam_awards.md). Via the Energy Research Warehouse (ERW), table `ercot_storage_dam_awards_monthly`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Energy Research Warehouse (ERW), derived. ERCOT storage resources' day-ahead awards by month (docs/methods/ercot_storage_dam_awards.md). Via the Energy Research Warehouse (ERW), table `ercot_storage_dam_awards_monthly`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

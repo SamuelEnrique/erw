@@ -21,7 +21,7 @@ The value of construction put in place in one month for one owner (private, publ
 
 ## Cite
 
-U.S. Census Bureau. Construction Spending (C30), monthly time series by type. Via the Energy Research Warehouse (ERW), table `census_c30_construction_monthly`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+U.S. Census Bureau. Construction Spending (C30), monthly time series by type. Via the Energy Research Warehouse (ERW), table `census_c30_construction_monthly`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

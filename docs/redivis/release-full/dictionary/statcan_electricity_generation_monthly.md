@@ -21,7 +21,7 @@ One area's (Canada, a province or a territory) electricity generation by one cla
 
 ## Cite
 
-Statistics Canada. Table 25-10-0015-01, Electric power generation, monthly generation by type of electricity. Via the Energy Research Warehouse (ERW), table `statcan_electricity_generation_monthly`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Statistics Canada. Table 25-10-0015-01, Electric power generation, monthly generation by type of electricity. Via the Energy Research Warehouse (ERW), table `statcan_electricity_generation_monthly`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

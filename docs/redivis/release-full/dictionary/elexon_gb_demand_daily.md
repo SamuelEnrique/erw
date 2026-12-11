@@ -21,7 +21,7 @@ Great Britain's Initial National Demand Outturn summed over one settlement day, 
 
 ## Cite
 
-Elexon Limited (BMRS). Balancing Mechanism Reporting Service, Initial National Demand Outturn per day (INDOD). Via the Energy Research Warehouse (ERW), table `elexon_gb_demand_daily`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Elexon Limited (BMRS). Balancing Mechanism Reporting Service, Initial National Demand Outturn per day (INDOD). Via the Energy Research Warehouse (ERW), table `elexon_gb_demand_daily`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

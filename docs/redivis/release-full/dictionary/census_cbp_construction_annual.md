@@ -21,7 +21,7 @@ One state's establishments, employment or annual payroll in NAICS 2362 (nonresid
 
 ## Cite
 
-Census Bureau. County Business Patterns: state files, NAICS 2362 and 238 (the construction trades). Via the Energy Research Warehouse (ERW), table `census_cbp_construction_annual`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Census Bureau. County Business Patterns: state files, NAICS 2362 and 238 (the construction trades). Via the Energy Research Warehouse (ERW), table `census_cbp_construction_annual`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

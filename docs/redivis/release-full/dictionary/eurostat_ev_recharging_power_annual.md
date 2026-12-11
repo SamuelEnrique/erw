@@ -21,7 +21,7 @@ One European country's recharging points for electric vehicles in one power cate
 
 ## Cite
 
-Eurostat (Statistical Office of the European Union). Recharging points for electric vehicles by power category (road_if_rchevpow). Via the Energy Research Warehouse (ERW), table `eurostat_ev_recharging_power_annual`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Eurostat (Statistical Office of the European Union). Recharging points for electric vehicles by power category (road_if_rchevpow). Via the Energy Research Warehouse (ERW), table `eurostat_ev_recharging_power_annual`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

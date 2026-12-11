@@ -21,7 +21,7 @@ CAISO's demand, or one of its two demand forecasts, for one 5-minute interval of
 
 ## Cite
 
-California ISO (CAISO). Today's Outlook: demand trend (demand.csv history). Via the Energy Research Warehouse (ERW), table `caiso_outlook_demand`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+California ISO (CAISO). Today's Outlook: demand trend (demand.csv history). Via the Energy Research Warehouse (ERW), table `caiso_outlook_demand`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

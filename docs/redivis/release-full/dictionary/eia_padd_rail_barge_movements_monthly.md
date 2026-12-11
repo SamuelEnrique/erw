@@ -21,7 +21,7 @@ One month's movement of crude oil or a petroleum product into one PADD from anot
 
 ## Cite
 
-U.S. Energy Information Administration (EIA). Petroleum Supply Monthly, movements by tanker and barge between PADDs (API v2); Petroleum Supply Monthly, receipts by rail between PADDs (API v2). Via the Energy Research Warehouse (ERW), table `eia_padd_rail_barge_movements_monthly`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+U.S. Energy Information Administration (EIA). Petroleum Supply Monthly, movements by tanker and barge between PADDs (API v2); Petroleum Supply Monthly, receipts by rail between PADDs (API v2). Via the Energy Research Warehouse (ERW), table `eia_padd_rail_barge_movements_monthly`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

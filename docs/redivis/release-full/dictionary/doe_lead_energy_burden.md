@@ -21,7 +21,7 @@ One county's or state's value of one measure of households, income or energy cos
 
 ## Cite
 
-U.S. Department of Energy (DOE). Low-Income Energy Affordability Data (LEAD Tool), 2022 Update. Via the Energy Research Warehouse (ERW), table `doe_lead_energy_burden`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+U.S. Department of Energy (DOE). Low-Income Energy Affordability Data (LEAD Tool), 2022 Update. Via the Energy Research Warehouse (ERW), table `doe_lead_energy_burden`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

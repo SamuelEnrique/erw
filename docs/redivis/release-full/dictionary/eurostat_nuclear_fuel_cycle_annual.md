@@ -21,7 +21,7 @@ One European country's (or the EU's) value of one nuclear fuel cycle measure (en
 
 ## Cite
 
-Eurostat (Statistical Office of the European Union). Nuclear energy facilities (nrg_inf_nuc). Via the Energy Research Warehouse (ERW), table `eurostat_nuclear_fuel_cycle_annual`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Eurostat (Statistical Office of the European Union). Nuclear energy facilities (nrg_inf_nuc). Via the Energy Research Warehouse (ERW), table `eurostat_nuclear_fuel_cycle_annual`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

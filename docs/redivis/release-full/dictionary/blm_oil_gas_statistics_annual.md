@@ -21,7 +21,7 @@ One state's value of one federal onshore oil and gas measure (leases, acreage, d
 
 ## Cite
 
-U.S. Department of the Interior, Bureau of Land Management (BLM). Oil and Gas Statistics: All Federal Oil and Gas Statistics by Year by State (Tables 1 to 10). Via the Energy Research Warehouse (ERW), table `blm_oil_gas_statistics_annual`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+U.S. Department of the Interior, Bureau of Land Management (BLM). Oil and Gas Statistics: All Federal Oil and Gas Statistics by Year by State (Tables 1 to 10). Via the Energy Research Warehouse (ERW), table `blm_oil_gas_statistics_annual`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

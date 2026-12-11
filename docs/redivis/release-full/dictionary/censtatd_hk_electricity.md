@@ -21,7 +21,7 @@ One month's value of Hong Kong's electricity consumption by type of user (or exp
 
 ## Cite
 
-Census and Statistics Department, Hong Kong (C&SD). Hong Kong Energy Statistics, tables 915-91201 (monthly consumption of electricity by type of user) and 915-91203 (electricity production, imports, exports and consumption). Via the Energy Research Warehouse (ERW), table `censtatd_hk_electricity`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Census and Statistics Department, Hong Kong (C&SD). Hong Kong Energy Statistics, tables 915-91201 (monthly consumption of electricity by type of user) and 915-91203 (electricity production, imports, exports and consumption). Via the Energy Research Warehouse (ERW), table `censtatd_hk_electricity`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

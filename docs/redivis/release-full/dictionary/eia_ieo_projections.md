@@ -21,7 +21,7 @@ One series of EIA's International Energy Outlook 2023, reference case (a world r
 
 ## Cite
 
-U.S. Energy Information Administration (EIA). International Energy Outlook 2023 (tables 1, 2, 10, 20, 21, reference case). Via the Energy Research Warehouse (ERW), table `eia_ieo_projections`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+U.S. Energy Information Administration (EIA). International Energy Outlook 2023 (tables 1, 2, 10, 20, 21, reference case). Via the Energy Research Warehouse (ERW), table `eia_ieo_projections`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

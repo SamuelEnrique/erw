@@ -21,7 +21,7 @@ CAISO's wind or solar output at one trading hub for one hour, the day-ahead fore
 
 ## Cite
 
-California ISO (CAISO). OASIS: Wind and Solar Forecast (SLD_REN_FCST), day-ahead forecast and actual generation. Via the Energy Research Warehouse (ERW), table `caiso_wind_solar_forecast`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+California ISO (CAISO). OASIS: Wind and Solar Forecast (SLD_REN_FCST), day-ahead forecast and actual generation. Via the Energy Research Warehouse (ERW), table `caiso_wind_solar_forecast`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

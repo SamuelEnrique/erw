@@ -21,7 +21,7 @@ One ERCOT settlement point's value of one price measure (mean, four-hour spread,
 
 ## Cite
 
-Energy Research Warehouse (ERW), derived. ERCOT's settlement points against the hub, by day and by month (warehouse/derived/node_basis.py). Via the Energy Research Warehouse (ERW), table `node_basis_daily`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Energy Research Warehouse (ERW), derived. ERCOT's settlement points against the hub, by day and by month (warehouse/derived/node_basis.py). Via the Energy Research Warehouse (ERW), table `node_basis_daily`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

@@ -21,7 +21,7 @@ One French island grid's net electricity production from one source, its net imp
 
 ## Cite
 
-EDF SA (EDF Systemes Energetiques Insulaires). Production annuelle d'electricite par filiere d'EDF SA en Corse & Outremer (annual net electricity production by source, the island grids). Via the Energy Research Warehouse (ERW), table `edf_sei_islands_electricity_annual`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+EDF SA (EDF Systemes Energetiques Insulaires). Production annuelle d'electricite par filiere d'EDF SA en Corse & Outremer (annual net electricity production by source, the island grids). Via the Energy Research Warehouse (ERW), table `edf_sei_islands_electricity_annual`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

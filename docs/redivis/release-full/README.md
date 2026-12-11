@@ -11,11 +11,11 @@ The live, citable record of the US energy system: prices, flows, projects, deals
 ## How it was checked
 
 - Every table's rows in the draft equal its staged file's rows (Redivis's own count, read from the draft's listing).
-- Every staged file passed the ERW validator (`warehouse/validate/erw_validate.py`) before it was sent.
-- Against the warehouse's record (`warehouse/metadata/coverage.csv` on main): 495 tables hold coverage's row count; 47 hold more, because the data machine's newer runs are not yet recorded in coverage (each is named in `tables.csv`, column `check`).
+- Every file sent to the draft passed the ERW validator (`warehouse/validate/erw_validate.py`) first; a table not sent again is byte for byte the file already in the draft (the sha256 of its data, warehouse/metadata/redivis_uploads_stanford.csv).
+- Against the warehouse's record (`warehouse/metadata/coverage.csv` on main): 495 tables hold coverage's row count; 47 come from a later run on the data machine that coverage does not record yet (43 hold more rows, 4 fewer; each is named in `tables.csv`, column `check`).
 
 ## How to cite
 
-Cite the publisher, then the ERW table and the version: each table's line is in `tables.csv` (column `citation`) and in its dictionary. The dataset: Energy Research Warehouse (ERW). v1.1. Redivis, Stanford University Libraries' Data Pages. https://doi.org/10.57761/4f55-6d55. The repository's `CITATION.cff` gives the same.
+Cite the publisher, then the ERW table and the version: each table's line is in `tables.csv` (column `citation`) and in its dictionary. The dataset: Energy Research Warehouse (ERW). v1.1. Redivis (Data Pages, stanford.redivis.com). https://doi.org/10.57761/4f55-6d55. The repository's `CITATION.cff` gives the same.
 
 Drawn by `warehouse/redivis/release_full.py`; nothing in this folder is typed by hand.

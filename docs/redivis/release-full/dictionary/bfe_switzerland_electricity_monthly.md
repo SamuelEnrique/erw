@@ -21,7 +21,7 @@ One month's value of one item of Switzerland's electricity balance, from the Swi
 
 ## Cite
 
-Swiss Federal Office of Energy (SFOE). ENSTAT: Electricity balance of Switzerland, monthly values (CSV). Via the Energy Research Warehouse (ERW), table `bfe_switzerland_electricity_monthly`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Swiss Federal Office of Energy (SFOE). ENSTAT: Electricity balance of Switzerland, monthly values (CSV). Via the Energy Research Warehouse (ERW), table `bfe_switzerland_electricity_monthly`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

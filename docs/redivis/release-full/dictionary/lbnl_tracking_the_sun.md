@@ -21,7 +21,7 @@ One state's customer segment's installed distributed solar systems in one year o
 
 ## Cite
 
-Lawrence Berkeley National Laboratory (Berkeley Lab). Tracking the Sun: installed distributed solar systems, public data file. Via the Energy Research Warehouse (ERW), table `lbnl_tracking_the_sun`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Lawrence Berkeley National Laboratory (Berkeley Lab). Tracking the Sun: installed distributed solar systems, public data file. Via the Energy Research Warehouse (ERW), table `lbnl_tracking_the_sun`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

@@ -21,7 +21,7 @@ Singapore's monthly electricity generation (table M890831), or one row of its an
 
 ## Cite
 
-Singapore Department of Statistics (SingStat). Table Builder M890831 and M890841: electricity generation, monthly; generation and consumption, annual. Via the Energy Research Warehouse (ERW), table `singstat_singapore_electricity`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Singapore Department of Statistics (SingStat). Table Builder M890831 and M890841: electricity generation, monthly; generation and consumption, annual. Via the Energy Research Warehouse (ERW), table `singstat_singapore_electricity`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

@@ -21,7 +21,7 @@ Iceland's installed capacity or generation in public power plants in one year, f
 
 ## Cite
 
-Statistics Iceland (Hagstofa Islands). Table IDN02101: installed capacity and generation in public power plants. Via the Energy Research Warehouse (ERW), table `hagstofa_iceland_power_annual`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Statistics Iceland (Hagstofa Islands). Table IDN02101: installed capacity and generation in public power plants. Via the Energy Research Warehouse (ERW), table `hagstofa_iceland_power_annual`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

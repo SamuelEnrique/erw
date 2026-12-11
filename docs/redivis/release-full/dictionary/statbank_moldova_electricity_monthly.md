@@ -21,7 +21,7 @@ One month's value of one electricity indicator of Moldova's stocks, inputs and c
 
 ## Cite
 
-National Bureau of Statistics of the Republic of Moldova (StatBank). StatBank table ENE010100: Stocks, inputs and electricity consumption, monthly. Via the Energy Research Warehouse (ERW), table `statbank_moldova_electricity_monthly`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+National Bureau of Statistics of the Republic of Moldova (StatBank). StatBank table ENE010100: Stocks, inputs and electricity consumption, monthly. Via the Energy Research Warehouse (ERW), table `statbank_moldova_electricity_monthly`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

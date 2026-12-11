@@ -21,7 +21,7 @@ One JEDI figure per MW for one technology, location, phase and effect: jobs, ear
 
 ## Cite
 
-National Laboratory of the Rockies (NLR, formerly NREL). Jobs and Economic Development Impact (JEDI) models: land-based wind W9.14.18, photovoltaics PV05.20.21, natural gas NG4.17.17, geothermal GT12.23.16. Via the Energy Research Warehouse (ERW), table `nlr_jedi_multipliers`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+National Laboratory of the Rockies (NLR, formerly NREL). Jobs and Economic Development Impact (JEDI) models: land-based wind W9.14.18, photovoltaics PV05.20.21, natural gas NG4.17.17, geothermal GT12.23.16. Via the Energy Research Warehouse (ERW), table `nlr_jedi_multipliers`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

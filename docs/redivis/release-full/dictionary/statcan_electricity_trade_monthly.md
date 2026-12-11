@@ -21,7 +21,7 @@ One area's (Canada, a province or a territory) value of one component of electri
 
 ## Cite
 
-Statistics Canada. Table 25-10-0016-01, Electric power generation, monthly receipts, deliveries and availability. Via the Energy Research Warehouse (ERW), table `statcan_electricity_trade_monthly`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Statistics Canada. Table 25-10-0016-01, Electric power generation, monthly receipts, deliveries and availability. Via the Energy Research Warehouse (ERW), table `statcan_electricity_trade_monthly`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

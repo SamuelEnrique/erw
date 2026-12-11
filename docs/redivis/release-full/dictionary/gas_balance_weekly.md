@@ -21,7 +21,7 @@ One EIA storage region's weekly working gas measure, or one monthly measure of t
 
 ## Cite
 
-Energy Research Warehouse (ERW), derived. The weekly gas storage balance and the monthly U.S. gas balance (docs/methods/gas_balance_weekly.md). Via the Energy Research Warehouse (ERW), table `gas_balance_weekly`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Energy Research Warehouse (ERW), derived. The weekly gas storage balance and the monthly U.S. gas balance (docs/methods/gas_balance_weekly.md). Via the Energy Research Warehouse (ERW), table `gas_balance_weekly`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

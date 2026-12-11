@@ -21,7 +21,7 @@ One contiguous state's percent of area in one U.S. Drought Monitor category (cum
 
 ## Cite
 
-U.S. Drought Monitor (National Drought Mitigation Center, USDA, NOAA). U.S. Drought Monitor, state statistics: percent of area by drought category, weekly. Via the Energy Research Warehouse (ERW), table `usdm_drought_state_weekly`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+U.S. Drought Monitor (National Drought Mitigation Center, USDA, NOAA). U.S. Drought Monitor, state statistics: percent of area by drought category, weekly. Via the Energy Research Warehouse (ERW), table `usdm_drought_state_weekly`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

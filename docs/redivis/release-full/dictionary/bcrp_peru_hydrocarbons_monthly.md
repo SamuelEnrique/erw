@@ -21,7 +21,7 @@ Peru's production of crude oil, natural gas liquids or natural gas in one month,
 
 ## Cite
 
-Banco Central de Reserva del Peru (BCRP). BCRPData monthly series: Produccion minera e hidrocarburos, Hidrocarburos (PN01882AM, PN01883AM, PN01884AM; sources INEI and MINEM). Via the Energy Research Warehouse (ERW), table `bcrp_peru_hydrocarbons_monthly`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Banco Central de Reserva del Peru (BCRP). BCRPData monthly series: Produccion minera e hidrocarburos, Hidrocarburos (PN01882AM, PN01883AM, PN01884AM; sources INEI and MINEM). Via the Energy Research Warehouse (ERW), table `bcrp_peru_hydrocarbons_monthly`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

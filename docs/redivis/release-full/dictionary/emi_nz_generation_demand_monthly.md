@@ -21,7 +21,7 @@ New Zealand's, the North Island's or the South Island's grid generation or deman
 
 ## Cite
 
-Electricity Authority (New Zealand). EMI reports: Generation trends (W_GG_C) and Demand trends (W_GD_C), monthly. Via the Energy Research Warehouse (ERW), table `emi_nz_generation_demand_monthly`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Electricity Authority (New Zealand). EMI reports: Generation trends (W_GG_C) and Demand trends (W_GD_C), monthly. Via the Energy Research Warehouse (ERW), table `emi_nz_generation_demand_monthly`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

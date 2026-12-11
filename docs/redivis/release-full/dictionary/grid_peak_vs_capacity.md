@@ -21,7 +21,7 @@ One ISO grid's value of one measure setting its peak demand of the last whole ye
 
 ## Cite
 
-Energy Research Warehouse (ERW), derived. Each grid's peak demand against its balancing authority's generators' net summer capacity (docs/methods/grid_peak_vs_capacity.md). Via the Energy Research Warehouse (ERW), table `grid_peak_vs_capacity`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Energy Research Warehouse (ERW), derived. Each grid's peak demand against its balancing authority's generators' net summer capacity (docs/methods/grid_peak_vs_capacity.md). Via the Energy Research Warehouse (ERW), table `grid_peak_vs_capacity`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

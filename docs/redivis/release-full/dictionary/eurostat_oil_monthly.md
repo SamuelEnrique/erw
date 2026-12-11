@@ -21,7 +21,7 @@ One European country's (or the EU's) flow of one oil product (crude oil, oil pro
 
 ## Cite
 
-Eurostat (Statistical Office of the European Union). Supply and transformation of oil and petroleum products - monthly data (nrg_cb_oilm). Via the Energy Research Warehouse (ERW), table `eurostat_oil_monthly`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Eurostat (Statistical Office of the European Union). Supply and transformation of oil and petroleum products - monthly data (nrg_cb_oilm). Via the Energy Research Warehouse (ERW), table `eurostat_oil_monthly`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

@@ -21,7 +21,7 @@ The month's average daily total global solar radiation at one of eight U.S. Clim
 
 ## Cite
 
-NOAA NCEI. U.S. Climate Reference Network (USCRN), monthly01 product: SOLRAD_MONTHLY_AVG. Via the Energy Research Warehouse (ERW), table `noaa_uscrn_solar_monthly`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+NOAA NCEI. U.S. Climate Reference Network (USCRN), monthly01 product: SOLRAD_MONTHLY_AVG. Via the Energy Research Warehouse (ERW), table `noaa_uscrn_solar_monthly`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

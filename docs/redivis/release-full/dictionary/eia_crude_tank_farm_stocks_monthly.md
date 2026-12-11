@@ -21,7 +21,7 @@ One month's end crude oil stocks at tank farms and pipelines in the U.S. or one 
 
 ## Cite
 
-U.S. Energy Information Administration (EIA). Petroleum Supply Monthly, crude oil stocks at tank farms and pipelines (API v2). Via the Energy Research Warehouse (ERW), table `eia_crude_tank_farm_stocks_monthly`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+U.S. Energy Information Administration (EIA). Petroleum Supply Monthly, crude oil stocks at tank farms and pipelines (API v2). Via the Energy Research Warehouse (ERW), table `eia_crude_tank_farm_stocks_monthly`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

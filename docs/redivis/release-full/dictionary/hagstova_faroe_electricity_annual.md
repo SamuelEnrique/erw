@@ -21,7 +21,7 @@ SEV's electricity production from one source, or its sales to one consumer group
 
 ## Cite
 
-Statistics Faroe Islands (Hagstova Foroya). Tables UO03020 (SEV's electricity production by source) and UO03030 (SEV's electricity sales by consumer group). Via the Energy Research Warehouse (ERW), table `hagstova_faroe_electricity_annual`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Statistics Faroe Islands (Hagstova Foroya). Tables UO03020 (SEV's electricity production by source) and UO03030 (SEV's electricity sales by consumer group). Via the Energy Research Warehouse (ERW), table `hagstova_faroe_electricity_annual`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

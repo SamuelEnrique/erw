@@ -21,7 +21,7 @@ One European country's count or power output of electric vehicle recharging infr
 
 ## Cite
 
-Eurostat (Statistical Office of the European Union). Electric vehicle recharging pools, stations and points and their power output (road_if_rchev). Via the Energy Research Warehouse (ERW), table `eurostat_ev_recharging_annual`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Eurostat (Statistical Office of the European Union). Electric vehicle recharging pools, stations and points and their power output (road_if_rchev). Via the Energy Research Warehouse (ERW), table `eurostat_ev_recharging_annual`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

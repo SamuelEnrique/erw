@@ -21,7 +21,7 @@ One cap-and-trade auction's (California, joint with Quebec) value of one result 
 
 ## Cite
 
-California Air Resources Board (CARB). Summary of California and Joint Auction Settlement Prices and Results. Via the Energy Research Warehouse (ERW), table `carb_auction_allowance_prices`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+California Air Resources Board (CARB). Summary of California and Joint Auction Settlement Prices and Results. Via the Energy Research Warehouse (ERW), table `carb_auction_allowance_prices`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

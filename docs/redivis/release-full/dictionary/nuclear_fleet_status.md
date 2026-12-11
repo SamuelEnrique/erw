@@ -21,7 +21,7 @@ One US reactor's, one grid's reactor fleet's or the whole US fleet's value of on
 
 ## Cite
 
-Energy Research Warehouse (ERW), derived. The U.S. reactor fleet by reactor and year, and by grid (docs/methods/nuclear_fleet_status.md). Via the Energy Research Warehouse (ERW), table `nuclear_fleet_status`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Energy Research Warehouse (ERW), derived. The U.S. reactor fleet by reactor and year, and by grid (docs/methods/nuclear_fleet_status.md). Via the Energy Research Warehouse (ERW), table `nuclear_fleet_status`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

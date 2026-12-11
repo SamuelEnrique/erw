@@ -21,7 +21,7 @@ The UK's cumulative installed renewable capacity or renewable electricity genera
 
 ## Cite
 
-UK Department for Energy Security and Net Zero (DESNZ). Energy Trends section 6: renewables, table ET 6.1 (renewable electricity capacity and generation). Via the Energy Research Warehouse (ERW), table `desnz_uk_renewables_quarterly`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+UK Department for Energy Security and Net Zero (DESNZ). Energy Trends section 6: renewables, table ET 6.1 (renewable electricity capacity and generation). Via the Energy Research Warehouse (ERW), table `desnz_uk_renewables_quarterly`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

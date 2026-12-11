@@ -21,7 +21,7 @@ One FEMA disaster declaration for one designated area (a county, a tribal area o
 
 ## Cite
 
-Federal Emergency Management Agency (FEMA). OpenFEMA Dataset: Disaster Declarations Summaries - v2. Via the Energy Research Warehouse (ERW), table `fema_disaster_declarations`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Federal Emergency Management Agency (FEMA). OpenFEMA Dataset: Disaster Declarations Summaries - v2. Via the Energy Research Warehouse (ERW), table `fema_disaster_declarations`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

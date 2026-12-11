@@ -21,7 +21,7 @@ One position in CAISO's Public Queue Report, a project asking to connect generat
 
 ## Cite
 
-California Independent System Operator (CAISO). Public Queue Report. Via the Energy Research Warehouse (ERW), table `caiso_interconnection_queue`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+California Independent System Operator (CAISO). Public Queue Report. Via the Energy Research Warehouse (ERW), table `caiso_interconnection_queue`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

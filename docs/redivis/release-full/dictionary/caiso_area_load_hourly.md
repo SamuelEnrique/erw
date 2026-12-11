@@ -21,7 +21,7 @@ CAISO's actual load in one of its TAC areas (transmission access charge areas), 
 
 ## Cite
 
-California ISO (CAISO). OASIS SLD_FCST, CAISO Demand Forecast, the actual run (Total Actual Hourly Integrated Load), by TAC area [terms: materials "may be used by you provided that you keep intact all copyright, trademark and other proprietary notices and that you credit the California ISO when using such materials and/or information." (https://www.caiso.com/privacy-terms-of-use, read 6 October 2026)]. Via the Energy Research Warehouse (ERW), table `caiso_area_load_hourly`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+California ISO (CAISO). OASIS SLD_FCST, CAISO Demand Forecast, the actual run (Total Actual Hourly Integrated Load), by TAC area [terms: materials "may be used by you provided that you keep intact all copyright, trademark and other proprietary notices and that you credit the California ISO when using such materials and/or information." (https://www.caiso.com/privacy-terms-of-use, read 6 October 2026)]. Via the Energy Research Warehouse (ERW), table `caiso_area_load_hourly`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

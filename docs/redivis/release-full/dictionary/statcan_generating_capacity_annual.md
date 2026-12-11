@@ -21,7 +21,7 @@ One area's installed generating capacity of one type for one class of producer i
 
 ## Cite
 
-Statistics Canada. Table 25-10-0022-01, Installed plants, annual generating capacity by type of electricity generation. Via the Energy Research Warehouse (ERW), table `statcan_generating_capacity_annual`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Statistics Canada. Table 25-10-0022-01, Installed plants, annual generating capacity by type of electricity generation. Via the Energy Research Warehouse (ERW), table `statcan_generating_capacity_annual`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

@@ -21,7 +21,7 @@ One state's (or the nation's) yearly figure of one SEDS series (consumption by s
 
 ## Cite
 
-U.S. Energy Information Administration (EIA). State Energy Data System (API v2). Via the Energy Research Warehouse (ERW), table `eia_seds_state_energy`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+U.S. Energy Information Administration (EIA). State Energy Data System (API v2). Via the Energy Research Warehouse (ERW), table `eia_seds_state_energy`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

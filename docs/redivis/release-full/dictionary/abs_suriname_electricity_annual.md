@@ -21,7 +21,7 @@ One year's value of one Suriname electricity measure (EBS's demand by category, 
 
 ## Cite
 
-Algemeen Bureau voor de Statistiek in Suriname (ABS). Milieustatistieken Publicatie / Environment Statistics Publication, December 2024, tables 7.1, 7.4, 7.8 and 7.9. Via the Energy Research Warehouse (ERW), table `abs_suriname_electricity_annual`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Algemeen Bureau voor de Statistiek in Suriname (ABS). Milieustatistieken Publicatie / Environment Statistics Publication, December 2024, tables 7.1, 7.4, 7.8 and 7.9. Via the Energy Research Warehouse (ERW), table `abs_suriname_electricity_annual`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

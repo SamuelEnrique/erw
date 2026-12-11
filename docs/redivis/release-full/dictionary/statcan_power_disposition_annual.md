@@ -21,7 +21,7 @@ One area's value of one component of electricity supply and disposition (generat
 
 ## Cite
 
-Statistics Canada. Table 25-10-0021-01, Electric power, electric utilities and industry, annual supply and disposition. Via the Energy Research Warehouse (ERW), table `statcan_power_disposition_annual`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Statistics Canada. Table 25-10-0021-01, Electric power, electric utilities and industry, annual supply and disposition. Via the Energy Research Warehouse (ERW), table `statcan_power_disposition_annual`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

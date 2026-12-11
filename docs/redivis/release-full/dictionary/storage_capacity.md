@@ -21,7 +21,7 @@ One battery generator (EIA prime mover BA) of the US, operating, planned or reti
 
 ## Cite
 
-Energy Research Warehouse (ERW), derived. Battery storage units from EIA-860M (docs/methods/storage.md). Via the Energy Research Warehouse (ERW), table `storage_capacity`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Energy Research Warehouse (ERW), derived. Battery storage units from EIA-860M (docs/methods/storage.md). Via the Energy Research Warehouse (ERW), table `storage_capacity`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

@@ -21,7 +21,7 @@ One pair of EIA's regions with a tie and one hour, the interchange between them 
 
 ## Cite
 
-Energy Research Warehouse (from U.S. Energy Information Administration data). EIA-930 interchange summed by region pair. Via the Energy Research Warehouse (ERW), table `eia930_region_pair_hourly`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Energy Research Warehouse (from U.S. Energy Information Administration data). EIA-930 interchange summed by region pair. Via the Energy Research Warehouse (ERW), table `eia930_region_pair_hourly`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

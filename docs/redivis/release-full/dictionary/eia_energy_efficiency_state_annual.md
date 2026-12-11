@@ -21,7 +21,7 @@ One state's (or the nation's) yearly savings or costs of utilities' energy effic
 
 ## Cite
 
-U.S. Energy Information Administration (EIA). State Electricity Profiles, energy efficiency (API v2). Via the Energy Research Warehouse (ERW), table `eia_energy_efficiency_state_annual`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+U.S. Energy Information Administration (EIA). State Electricity Profiles, energy efficiency (API v2). Via the Energy Research Warehouse (ERW), table `eia_energy_efficiency_state_annual`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

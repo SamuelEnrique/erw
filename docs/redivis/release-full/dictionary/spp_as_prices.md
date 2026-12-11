@@ -21,7 +21,7 @@ The day-ahead market clearing price of one operating reserve product, for one of
 
 ## Cite
 
-Southwest Power Pool (SPP). Day-Ahead Market Clearing Prices (MCP) for operating reserve. Via the Energy Research Warehouse (ERW), table `spp_as_prices`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Southwest Power Pool (SPP). Day-Ahead Market Clearing Prices (MCP) for operating reserve. Via the Energy Research Warehouse (ERW), table `spp_as_prices`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

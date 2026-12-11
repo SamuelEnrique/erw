@@ -21,7 +21,7 @@ One summary figure of CAISO's, ERCOT's or SPP's interconnection queue, either at
 
 ## Cite
 
-Energy Research Warehouse (ERW), derived. The ISO interconnection queues summarized from their own snapshots (docs/methods/iso_queue_snapshot_summary.md). Via the Energy Research Warehouse (ERW), table `iso_queue_snapshot_summary`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Energy Research Warehouse (ERW), derived. The ISO interconnection queues summarized from their own snapshots (docs/methods/iso_queue_snapshot_summary.md). Via the Energy Research Warehouse (ERW), table `iso_queue_snapshot_summary`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

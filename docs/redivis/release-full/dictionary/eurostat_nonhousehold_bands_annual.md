@@ -21,7 +21,7 @@ One European country's (or EU aggregate's) share of non-household electricity co
 
 ## Cite
 
-Eurostat (Statistical Office of the European Union). Non-household consumption volumes of electricity by consumption bands (nrg_pc_205_v). Via the Energy Research Warehouse (ERW), table `eurostat_nonhousehold_bands_annual`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Eurostat (Statistical Office of the European Union). Non-household consumption volumes of electricity by consumption bands (nrg_pc_205_v). Via the Energy Research Warehouse (ERW), table `eurostat_nonhousehold_bands_annual`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

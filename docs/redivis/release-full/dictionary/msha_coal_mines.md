@@ -21,7 +21,7 @@ One US coal mine in MSHA's Mines data set, with its current status, operator, pl
 
 ## Cite
 
-U.S. Department of Labor, Mine Safety and Health Administration (MSHA). Open Government Data: Mines; Quarterly Mine Employment and Production. Via the Energy Research Warehouse (ERW), table `msha_coal_mines`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+U.S. Department of Labor, Mine Safety and Health Administration (MSHA). Open Government Data: Mines; Quarterly Mine Employment and Production. Via the Energy Research Warehouse (ERW), table `msha_coal_mines`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

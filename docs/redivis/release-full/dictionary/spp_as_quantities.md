@@ -21,7 +21,7 @@ The MW of one operating reserve product cleared in SPP's day-ahead market for on
 
 ## Cite
 
-Southwest Power Pool (SPP). Day-Ahead Market Clearing (operating reserve cleared, by hour). Via the Energy Research Warehouse (ERW), table `spp_as_quantities`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Southwest Power Pool (SPP). Day-Ahead Market Clearing (operating reserve cleared, by hour). Via the Energy Research Warehouse (ERW), table `spp_as_quantities`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

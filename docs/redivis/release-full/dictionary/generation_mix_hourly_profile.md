@@ -21,7 +21,7 @@ One ISO grid's value of one energy-mix measure for one local month: an hour of t
 
 ## Cite
 
-Energy Research Warehouse (ERW), derived. The energy mix by hour: the average day of each month and the records, from EIA-930 (docs/methods/generation_mix_hourly.md); The same for California from 2025-12-16, from CAISO's own supply by fuel (docs/methods/eia930_caiso_break.md). Via the Energy Research Warehouse (ERW), table `generation_mix_hourly_profile`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Energy Research Warehouse (ERW), derived. The energy mix by hour: the average day of each month and the records, from EIA-930 (docs/methods/generation_mix_hourly.md); The same for California from 2025-12-16, from CAISO's own supply by fuel (docs/methods/eia930_caiso_break.md). Via the Energy Research Warehouse (ERW), table `generation_mix_hourly_profile`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

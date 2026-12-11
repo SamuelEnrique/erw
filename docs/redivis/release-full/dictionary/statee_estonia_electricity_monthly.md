@@ -21,7 +21,7 @@ One month's value of Estonia's electricity production (total, hydro, wind, solar
 
 ## Cite
 
-Statistics Estonia. Table KE21: Electricity production, imports, exports and sale (monthly). Via the Energy Research Warehouse (ERW), table `statee_estonia_electricity_monthly`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Statistics Estonia. Table KE21: Electricity production, imports, exports and sale (monthly). Via the Energy Research Warehouse (ERW), table `statee_estonia_electricity_monthly`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

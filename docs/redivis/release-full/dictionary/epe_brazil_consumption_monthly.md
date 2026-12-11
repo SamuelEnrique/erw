@@ -21,7 +21,7 @@ One Brazilian state's electricity consumption or consumers in one market class (
 
 ## Cite
 
-Empresa de Pesquisa Energetica (EPE). Statistical Yearbook of Electricity, raw data (Dados Brutos). Via the Energy Research Warehouse (ERW), table `epe_brazil_consumption_monthly`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Empresa de Pesquisa Energetica (EPE). Statistical Yearbook of Electricity, raw data (Dados Brutos). Via the Energy Research Warehouse (ERW), table `epe_brazil_consumption_monthly`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

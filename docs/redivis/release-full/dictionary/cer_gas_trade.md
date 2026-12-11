@@ -21,7 +21,7 @@ One measure of Canada's natural gas trade with the United States in one month (p
 
 ## Cite
 
-Canada Energy Regulator (CER). Natural Gas Trade Summary. Via the Energy Research Warehouse (ERW), table `cer_gas_trade`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Canada Energy Regulator (CER). Natural Gas Trade Summary. Via the Energy Research Warehouse (ERW), table `cer_gas_trade`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

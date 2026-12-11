@@ -21,7 +21,7 @@ The major power producers' de-rated capacity of one fuel or thermal plant type i
 
 ## Cite
 
-UK Department for Energy Security and Net Zero (DESNZ). Digest of UK Energy Statistics (DUKES) 2026, table 5.8, Major power producers plant capacity by country. Via the Energy Research Warehouse (ERW), table `desnz_uk_mpp_capacity_countries_annual`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+UK Department for Energy Security and Net Zero (DESNZ). Digest of UK Energy Statistics (DUKES) 2026, table 5.8, Major power producers plant capacity by country. Via the Energy Research Warehouse (ERW), table `desnz_uk_mpp_capacity_countries_annual`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

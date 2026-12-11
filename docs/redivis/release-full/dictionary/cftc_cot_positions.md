@@ -21,7 +21,7 @@ One NYMEX futures contract's value of one Commitments of Traders measure for one
 
 ## Cite
 
-Commodity Futures Trading Commission (CFTC). Commitments of Traders, Disaggregated report, futures only. Via the Energy Research Warehouse (ERW), table `cftc_cot_positions`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Commodity Futures Trading Commission (CFTC). Commitments of Traders, Disaggregated report, futures only. Via the Energy Research Warehouse (ERW), table `cftc_cot_positions`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

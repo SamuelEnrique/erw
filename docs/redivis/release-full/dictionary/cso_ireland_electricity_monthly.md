@@ -21,7 +21,7 @@ Ireland's gross or net electricity output in one month, from the Central Statist
 
 ## Cite
 
-Central Statistics Office, Ireland (CSO). PxStat table MSM01: Electricity Output (monthly). Via the Energy Research Warehouse (ERW), table `cso_ireland_electricity_monthly`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Central Statistics Office, Ireland (CSO). PxStat table MSM01: Electricity Output (monthly). Via the Energy Research Warehouse (ERW), table `cso_ireland_electricity_monthly`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

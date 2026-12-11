@@ -21,7 +21,7 @@ One state's establishments, employment or annual payroll in NAICS 518210 (data p
 
 ## Cite
 
-Census Bureau. County Business Patterns: state files, NAICS 518210. Via the Energy Research Warehouse (ERW), table `census_cbp_hosting_annual`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Census Bureau. County Business Patterns: state files, NAICS 518210. Via the Energy Research Warehouse (ERW), table `census_cbp_hosting_annual`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

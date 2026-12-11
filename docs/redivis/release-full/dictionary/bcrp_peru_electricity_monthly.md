@@ -21,7 +21,7 @@ One Peruvian department's (or Peru's total) electricity production in one month,
 
 ## Cite
 
-Banco Central de Reserva del Peru (BCRP). BCRPData monthly series: Produccion de electricidad por departamento (RD13043DM to RD13067DM; source MINEM). Via the Energy Research Warehouse (ERW), table `bcrp_peru_electricity_monthly`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Banco Central de Reserva del Peru (BCRP). BCRPData monthly series: Produccion de electricidad por departamento (RD13043DM to RD13067DM; source MINEM). Via the Energy Research Warehouse (ERW), table `bcrp_peru_electricity_monthly`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

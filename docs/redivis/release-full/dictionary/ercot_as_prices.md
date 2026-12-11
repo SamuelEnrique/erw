@@ -21,7 +21,7 @@ ERCOT's day-ahead market clearing price for capacity (MCPC) of one ancillary ser
 
 ## Cite
 
-Electric Reliability Council of Texas (ERCOT). DAM Clearing Prices for Capacity; Historical DAM Clearing Prices for Capacity. Via the Energy Research Warehouse (ERW), table `ercot_as_prices`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Electric Reliability Council of Texas (ERCOT). DAM Clearing Prices for Capacity; Historical DAM Clearing Prices for Capacity. Via the Energy Research Warehouse (ERW), table `ercot_as_prices`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

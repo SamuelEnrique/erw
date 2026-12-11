@@ -21,7 +21,7 @@ One grid's (ERCOT's or CAISO's) value of one shoulder-hours measure: for a local
 
 ## Cite
 
-Energy Research Warehouse (ERW), derived. The shoulder hours by grid and month (docs/methods/shoulder_hours.md). Via the Energy Research Warehouse (ERW), table `shoulder_hours_monthly`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Energy Research Warehouse (ERW), derived. The shoulder hours by grid and month (docs/methods/shoulder_hours.md). Via the Energy Research Warehouse (ERW), table `shoulder_hours_monthly`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

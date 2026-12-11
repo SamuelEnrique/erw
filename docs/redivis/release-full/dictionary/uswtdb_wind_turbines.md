@@ -21,7 +21,7 @@ One utility-scale land-based or offshore wind turbine in the USGS U.S. Wind Turb
 
 ## Cite
 
-U.S. Geological Survey (USGS), with LBNL and ACP. U.S. Wind Turbine Database (API v1). Via the Energy Research Warehouse (ERW), table `uswtdb_wind_turbines`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+U.S. Geological Survey (USGS), with LBNL and ACP. U.S. Wind Turbine Database (API v1). Via the Energy Research Warehouse (ERW), table `uswtdb_wind_turbines`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

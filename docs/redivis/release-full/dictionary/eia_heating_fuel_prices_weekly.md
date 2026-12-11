@@ -21,7 +21,7 @@ One week's residential or wholesale price of heating oil or propane in one state
 
 ## Cite
 
-U.S. Energy Information Administration (EIA). Heating Oil and Propane Update, weekly prices (API v2). Via the Energy Research Warehouse (ERW), table `eia_heating_fuel_prices_weekly`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+U.S. Energy Information Administration (EIA). Heating Oil and Propane Update, weekly prices (API v2). Via the Energy Research Warehouse (ERW), table `eia_heating_fuel_prices_weekly`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

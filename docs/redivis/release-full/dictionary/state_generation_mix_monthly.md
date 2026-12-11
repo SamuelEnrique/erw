@@ -21,7 +21,7 @@ One state's (or the nation's) net generation from one group of energy sources in
 
 ## Cite
 
-Energy Research Warehouse (ERW), derived. Generation mix by state (docs/methods/generation_mix.md). Via the Energy Research Warehouse (ERW), table `state_generation_mix_monthly`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Energy Research Warehouse (ERW), derived. Generation mix by state (docs/methods/generation_mix.md). Via the Energy Research Warehouse (ERW), table `state_generation_mix_monthly`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

@@ -21,7 +21,7 @@ One energy company of the Thesis Builder (tool 27, researched by a model from pu
 
 ## Cite
 
-Energy Research Warehouse (ERW). Deal tracker counterparties (energy_deals, warehouse/deals/extract.py); Thesis Builder company finds (warehouse/thesis/build.py), from public web sources. Via the Energy Research Warehouse (ERW), table `energy_companies`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Energy Research Warehouse (ERW). Deal tracker counterparties (energy_deals, warehouse/deals/extract.py); Thesis Builder company finds (warehouse/thesis/build.py), from public web sources. Via the Energy Research Warehouse (ERW), table `energy_companies`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

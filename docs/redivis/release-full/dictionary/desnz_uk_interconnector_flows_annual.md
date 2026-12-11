@@ -21,7 +21,7 @@ The UK's electricity imports, exports, net imports or utilisation over one inter
 
 ## Cite
 
-UK Department for Energy Security and Net Zero (DESNZ). Digest of UK Energy Statistics (DUKES) 2026, table 5.13, Net imports and utilisation of interconnectors. Via the Energy Research Warehouse (ERW), table `desnz_uk_interconnector_flows_annual`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+UK Department for Energy Security and Net Zero (DESNZ). Digest of UK Energy Statistics (DUKES) 2026, table 5.13, Net imports and utilisation of interconnectors. Via the Energy Research Warehouse (ERW), table `desnz_uk_interconnector_flows_annual`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

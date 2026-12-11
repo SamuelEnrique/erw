@@ -21,7 +21,7 @@ One directed pair's hourly interchange as the reporting party filed it, for ever
 
 ## Cite
 
-U.S. Energy Information Administration (EIA). Form EIA-930, Hourly Electric Grid Monitor: hourly interchange between balancing authorities. Via the Energy Research Warehouse (ERW), table `eia930_all_interchange`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+U.S. Energy Information Administration (EIA). Form EIA-930, Hourly Electric Grid Monitor: hourly interchange between balancing authorities. Via the Energy Research Warehouse (ERW), table `eia930_all_interchange`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

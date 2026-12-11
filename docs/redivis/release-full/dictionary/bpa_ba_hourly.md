@@ -21,7 +21,7 @@ One hour's value of the BPA balancing authority's load, generation by type or ne
 
 ## Cite
 
-Bonneville Power Administration (BPA). VER and Balancing Authority Monitoring: Total Load, Wind, Solar, Hydro, Thermal and Net Interchange (five-minute, yearly workbooks). Via the Energy Research Warehouse (ERW), table `bpa_ba_hourly`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Bonneville Power Administration (BPA). VER and Balancing Authority Monitoring: Total Load, Wind, Solar, Hydro, Thermal and Net Interchange (five-minute, yearly workbooks). Via the Energy Research Warehouse (ERW), table `bpa_ba_hourly`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

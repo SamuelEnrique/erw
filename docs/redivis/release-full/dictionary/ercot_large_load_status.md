@@ -21,7 +21,7 @@ One figure stated in words in one of ERCOT's monthly Large Load Interconnection 
 
 ## Cite
 
-Electric Reliability Council of Texas (ERCOT). Large Load Interconnection Status Update (the Large Load Integration team's monthly report to TAC and the LLWG). Via the Energy Research Warehouse (ERW), table `ercot_large_load_status`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Electric Reliability Council of Texas (ERCOT). Large Load Interconnection Status Update (the Large Load Integration team's monthly report to TAC and the LLWG). Via the Energy Research Warehouse (ERW), table `ercot_large_load_status`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

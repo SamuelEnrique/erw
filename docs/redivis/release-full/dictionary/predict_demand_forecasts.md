@@ -21,7 +21,7 @@ One place's ERW forecast of demand for one UTC hour of a target day, as the fore
 
 ## Cite
 
-ERW. Via the Energy Research Warehouse (ERW), table `predict_demand_forecasts`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+ERW. Via the Energy Research Warehouse (ERW), table `predict_demand_forecasts`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

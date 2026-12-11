@@ -21,7 +21,7 @@ One cooling system at a power plant in Form EIA-860's environmental schedules fo
 
 ## Cite
 
-U.S. Energy Information Administration (EIA). Form EIA-860 Annual Electric Generator Report, cooling systems. Via the Energy Research Warehouse (ERW), table `eia860_cooling_systems`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+U.S. Energy Information Administration (EIA). Form EIA-860 Annual Electric Generator Report, cooling systems. Via the Energy Research Warehouse (ERW), table `eia860_cooling_systems`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

@@ -21,7 +21,7 @@ One balancing authority's value of one measure of its batteries' charging and di
 
 ## Cite
 
-Energy Research Warehouse (ERW), derived; Energy Research Warehouse (ERW), derived from California ISO. Battery storage daily cycle (docs/methods/storage.md); Battery storage daily cycle, CAISO rows, from CAISO Today's Outlook (caiso_battery_storage; docs/methods/storage.md). Via the Energy Research Warehouse (ERW), table `storage_daily_cycle`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Energy Research Warehouse (ERW), derived; Energy Research Warehouse (ERW), derived from California ISO. Battery storage daily cycle (docs/methods/storage.md); Battery storage daily cycle, CAISO rows, from CAISO Today's Outlook (caiso_battery_storage; docs/methods/storage.md). Via the Energy Research Warehouse (ERW), table `storage_daily_cycle`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

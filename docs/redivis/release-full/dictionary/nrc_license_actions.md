@@ -21,7 +21,7 @@ One reactor license renewal the NRC completed (or one withdrawn application), or
 
 ## Cite
 
-U.S. Nuclear Regulatory Commission (NRC). Status of License Renewal Applications; Approved Applications for Power Uprates. Via the Energy Research Warehouse (ERW), table `nrc_license_actions`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+U.S. Nuclear Regulatory Commission (NRC). Status of License Renewal Applications; Approved Applications for Power Uprates. Via the Energy Research Warehouse (ERW), table `nrc_license_actions`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

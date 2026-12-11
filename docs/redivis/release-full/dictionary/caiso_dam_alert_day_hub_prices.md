@@ -21,7 +21,7 @@ CAISO's day-ahead locational marginal price at the NP15 or SP15 trading hub for 
 
 ## Cite
 
-California Independent System Operator (CAISO). OASIS Locational Marginal Prices, day-ahead market (DAM). Via the Energy Research Warehouse (ERW), table `caiso_dam_alert_day_hub_prices`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+California Independent System Operator (CAISO). OASIS Locational Marginal Prices, day-ahead market (DAM). Via the Energy Research Warehouse (ERW), table `caiso_dam_alert_day_hub_prices`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

@@ -21,7 +21,7 @@ One hub's ERW forecast of the hourly day-ahead price for one UTC hour, as the wa
 
 ## Cite
 
-Energy Research Warehouse (ERW), derived. The ERW forecast of hourly demand and of day-ahead hub prices (warehouse/predict/). Via the Energy Research Warehouse (ERW), table `predict_price_backtest`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Energy Research Warehouse (ERW), derived. The ERW forecast of hourly demand and of day-ahead hub prices (warehouse/predict/). Via the Energy Research Warehouse (ERW), table `predict_price_backtest`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

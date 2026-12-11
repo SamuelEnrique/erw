@@ -21,7 +21,7 @@ One U.S. hydropower or pumped storage generating unit, from ORNL's Existing Hydr
 
 ## Cite
 
-Oak Ridge National Laboratory (ORNL), HydroSource. Existing Hydropower Assets (EHA) Unit Database. Via the Energy Research Warehouse (ERW), table `ornl_eha_hydropower_units`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Oak Ridge National Laboratory (ORNL), HydroSource. Existing Hydropower Assets (EHA) Unit Database. Via the Energy Research Warehouse (ERW), table `ornl_eha_hydropower_units`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

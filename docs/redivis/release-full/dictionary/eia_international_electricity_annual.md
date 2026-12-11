@@ -21,7 +21,7 @@ One year's electricity figure (generation by product, consumption, trade, losses
 
 ## Cite
 
-U.S. Energy Information Administration (EIA). International Energy Statistics (API v2). Via the Energy Research Warehouse (ERW), table `eia_international_electricity_annual`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+U.S. Energy Information Administration (EIA). International Energy Statistics (API v2). Via the Energy Research Warehouse (ERW), table `eia_international_electricity_annual`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

@@ -21,7 +21,7 @@ One interconnection request (a project's request to connect to the grid) in Berk
 
 ## Cite
 
-Lawrence Berkeley National Laboratory and GridTracker. Queued Up: 2026 Edition, data file (requests through 2025). Via the Energy Research Warehouse (ERW), table `lbnl_interconnection_queue`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Lawrence Berkeley National Laboratory and GridTracker. Queued Up: 2026 Edition, data file (requests through 2025). Via the Energy Research Warehouse (ERW), table `lbnl_interconnection_queue`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

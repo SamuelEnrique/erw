@@ -21,7 +21,7 @@ One month's value of Malaysia's electricity supply or consumption by sector, fro
 
 ## Cite
 
-Department of Statistics Malaysia (DOSM). Monthly Electricity Supply and Monthly Electricity Consumption, by sector (data.gov.my catalogue). Via the Energy Research Warehouse (ERW), table `dosm_malaysia_electricity_monthly`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Department of Statistics Malaysia (DOSM). Monthly Electricity Supply and Monthly Electricity Consumption, by sector (data.gov.my catalogue). Via the Energy Research Warehouse (ERW), table `dosm_malaysia_electricity_monthly`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

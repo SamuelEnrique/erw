@@ -21,7 +21,7 @@ One item of Serbia's balance of electricity in 2024 (production, trade, transfor
 
 ## Cite
 
-Statistical Office of the Republic of Serbia (SORS). Energy Balances, 2024 (final data), table 1: Balance of Electricity in 2024. Via the Energy Research Warehouse (ERW), table `sors_serbia_electricity_annual`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Statistical Office of the Republic of Serbia (SORS). Energy Balances, 2024 (final data), table 1: Balance of Electricity in 2024. Via the Energy Research Warehouse (ERW), table `sors_serbia_electricity_annual`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

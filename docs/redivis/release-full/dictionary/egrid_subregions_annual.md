@@ -21,7 +21,7 @@ One eGRID2023 subregion's value of one measure (capacity, net generation, CO2 em
 
 ## Cite
 
-U.S. Environmental Protection Agency (EPA). eGRID2023 (subregion sheet). Via the Energy Research Warehouse (ERW), table `egrid_subregions_annual`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+U.S. Environmental Protection Agency (EPA). eGRID2023 (subregion sheet). Via the Energy Research Warehouse (ERW), table `egrid_subregions_annual`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

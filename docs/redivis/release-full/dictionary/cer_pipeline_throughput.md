@@ -21,7 +21,7 @@ One measure (throughput, contracted volumes or capacity) at one key point of one
 
 ## Cite
 
-Canada Energy Regulator (CER), Open Government Licence - Canada. Pipeline Throughput and Capacity Data (nine cross-border pipelines). Via the Energy Research Warehouse (ERW), table `cer_pipeline_throughput`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Canada Energy Regulator (CER), Open Government Licence - Canada. Pipeline Throughput and Capacity Data (nine cross-border pipelines). Via the Energy Research Warehouse (ERW), table `cer_pipeline_throughput`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

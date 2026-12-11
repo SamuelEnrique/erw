@@ -21,7 +21,7 @@ One year's value of Denmark's electricity supply, production or imports, or its 
 
 ## Cite
 
-Statistics Denmark (Danmarks Statistik). StatBank ENE1HT, Energy Account in specific units (detailed table), supply. Via the Energy Research Warehouse (ERW), table `dst_dk_electricity_supply_annual`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Statistics Denmark (Danmarks Statistik). StatBank ENE1HT, Energy Account in specific units (detailed table), supply. Via the Energy Research Warehouse (ERW), table `dst_dk_electricity_supply_annual`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

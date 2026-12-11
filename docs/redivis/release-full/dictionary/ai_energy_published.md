@@ -21,7 +21,7 @@ One energy figure for AI (per query, per token, of a training run or of a fleet)
 
 ## Cite
 
-Energy Research Warehouse (ERW), from published figures. Energy per AI query, as published (docs/methods/ai_energy_published.md). Via the Energy Research Warehouse (ERW), table `ai_energy_published`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Energy Research Warehouse (ERW), from published figures. Energy per AI query, as published (docs/methods/ai_energy_published.md). Via the Energy Research Warehouse (ERW), table `ai_energy_published`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

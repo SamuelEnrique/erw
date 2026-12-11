@@ -21,7 +21,7 @@ One balancing authority's or region's day-ahead demand forecast beside the deman
 
 ## Cite
 
-Energy Research Warehouse (ERW), derived. The day-ahead demand forecast beside the demand that came, every balancing authority and region (docs/methods/forecast_error.md). Via the Energy Research Warehouse (ERW), table `eia930_forecast_error_hourly`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Energy Research Warehouse (ERW), derived. The day-ahead demand forecast beside the demand that came, every balancing authority and region (docs/methods/forecast_error.md). Via the Energy Research Warehouse (ERW), table `eia930_forecast_error_hourly`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

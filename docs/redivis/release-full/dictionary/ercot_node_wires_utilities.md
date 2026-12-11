@@ -21,7 +21,7 @@ One placed ERCOT resource node with the wires utilities EIA-861 lists as serving
 
 ## Cite
 
-Energy Research Warehouse (ERW), derived. The wires utilities in a placed ERCOT node's county (docs/methods/ercot_node_wires_utilities.md). Via the Energy Research Warehouse (ERW), table `ercot_node_wires_utilities`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Energy Research Warehouse (ERW), derived. The wires utilities in a placed ERCOT node's county (docs/methods/ercot_node_wires_utilities.md). Via the Energy Research Warehouse (ERW), table `ercot_node_wires_utilities`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

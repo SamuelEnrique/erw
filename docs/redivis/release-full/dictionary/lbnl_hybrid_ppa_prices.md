@@ -21,7 +21,7 @@ One PV plus battery hybrid power purchase agreement in Berkeley Lab's Utility-Sc
 
 ## Cite
 
-Lawrence Berkeley National Laboratory (Berkeley Lab). Utility-Scale Solar Data Update (PV+Battery Hybrid PPA Price). Via the Energy Research Warehouse (ERW), table `lbnl_hybrid_ppa_prices`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Lawrence Berkeley National Laboratory (Berkeley Lab). Utility-Scale Solar Data Update (PV+Battery Hybrid PPA Price). Via the Energy Research Warehouse (ERW), table `lbnl_hybrid_ppa_prices`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

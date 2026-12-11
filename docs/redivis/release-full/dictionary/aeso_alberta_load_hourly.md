@@ -21,7 +21,7 @@ Alberta's internal load in one hour, from the Alberta Electric System Operator's
 
 ## Cite
 
-Alberta Electric System Operator (AESO), Canada. Historical Pool Price report, Alberta internal load. Via the Energy Research Warehouse (ERW), table `aeso_alberta_load_hourly`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Alberta Electric System Operator (AESO), Canada. Historical Pool Price report, Alberta internal load. Via the Energy Research Warehouse (ERW), table `aeso_alberta_load_hourly`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

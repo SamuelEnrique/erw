@@ -21,7 +21,7 @@ One renewable energy lease or grant on the Outer Continental Shelf, as BOEM's Le
 
 ## Cite
 
-Bureau of Ocean Energy Management (BOEM). Renewable energy Lease and Grant Information. Via the Energy Research Warehouse (ERW), table `boem_renewable_leases`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Bureau of Ocean Energy Management (BOEM). Renewable energy Lease and Grant Information. Via the Energy Research Warehouse (ERW), table `boem_renewable_leases`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

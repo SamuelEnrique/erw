@@ -21,7 +21,7 @@ One daily reading (pool elevation, storage, total release or inflow) of Lake Pow
 
 ## Cite
 
-U.S. Bureau of Reclamation (USBR). Upper Colorado region's reservoir data (hydrodata): Lake Powell and Lake Mead. Via the Energy Research Warehouse (ERW), table `usbr_mead_powell_daily`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+U.S. Bureau of Reclamation (USBR). Upper Colorado region's reservoir data (hydrodata): Lake Powell and Lake Mead. Via the Energy Research Warehouse (ERW), table `usbr_mead_powell_daily`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

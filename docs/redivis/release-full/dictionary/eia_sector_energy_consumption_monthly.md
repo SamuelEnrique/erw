@@ -21,7 +21,7 @@ One month's U.S. energy consumption of one source by the industrial or commercia
 
 ## Cite
 
-U.S. Energy Information Administration (EIA). Monthly Energy Review, tables 1.1 to 1.3 (primary energy: eia_primary_energy_monthly) and 2.3 and 2.4 (commercial and industrial energy consumption: eia_sector_energy_consumption_monthly). Via the Energy Research Warehouse (ERW), table `eia_sector_energy_consumption_monthly`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+U.S. Energy Information Administration (EIA). Monthly Energy Review, tables 1.1 to 1.3 (primary energy: eia_primary_energy_monthly) and 2.3 and 2.4 (commercial and industrial energy consumption: eia_sector_energy_consumption_monthly). Via the Energy Research Warehouse (ERW), table `eia_sector_energy_consumption_monthly`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

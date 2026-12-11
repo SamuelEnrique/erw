@@ -21,7 +21,7 @@ One series of EIA's Annual Energy Outlook 2026 Table 54 (electric power projecti
 
 ## Cite
 
-U.S. Energy Information Administration (EIA). Annual Energy Outlook (API v2, Table 54 by EMM region). Via the Energy Research Warehouse (ERW), table `eia_aeo_emm_regions`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+U.S. Energy Information Administration (EIA). Annual Energy Outlook (API v2, Table 54 by EMM region). Via the Energy Research Warehouse (ERW), table `eia_aeo_emm_regions`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

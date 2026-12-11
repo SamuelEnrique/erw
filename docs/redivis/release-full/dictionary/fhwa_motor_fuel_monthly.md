@@ -21,7 +21,7 @@ The gallons of gasoline or of special fuels one state reports taxed in one month
 
 ## Cite
 
-U.S. Department of Transportation, Federal Highway Administration (FHWA). Monthly Motor Fuel: Gasoline Volumes Distributed; Special Fuel Volumes Distributed (DOT DataHub). Via the Energy Research Warehouse (ERW), table `fhwa_motor_fuel_monthly`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+U.S. Department of Transportation, Federal Highway Administration (FHWA). Monthly Motor Fuel: Gasoline Volumes Distributed; Special Fuel Volumes Distributed (DOT DataHub). Via the Energy Research Warehouse (ERW), table `fhwa_motor_fuel_monthly`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

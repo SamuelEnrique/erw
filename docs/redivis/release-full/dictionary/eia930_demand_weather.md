@@ -21,7 +21,7 @@ One ISO balancing authority's value of one figure of demand growth with the weat
 
 ## Cite
 
-Energy Research Warehouse (ERW), derived. ERW derived table, demand growth with the weather taken out (docs/methods/demand_weather.md). Via the Energy Research Warehouse (ERW), table `eia930_demand_weather`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Energy Research Warehouse (ERW), derived. ERW derived table, demand growth with the weather taken out (docs/methods/demand_weather.md). Via the Energy Research Warehouse (ERW), table `eia930_demand_weather`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

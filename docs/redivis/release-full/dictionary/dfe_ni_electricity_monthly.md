@@ -21,7 +21,7 @@ One month's value of Northern Ireland's renewable or non-renewable generation (b
 
 ## Cite
 
-Department for the Economy (Northern Ireland). Electricity Consumption and Renewable Generation in Northern Ireland, April 2025 to March 2026, figures 6 to 9. Via the Energy Research Warehouse (ERW), table `dfe_ni_electricity_monthly`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Department for the Economy (Northern Ireland). Electricity Consumption and Renewable Generation in Northern Ireland, April 2025 to March 2026, figures 6 to 9. Via the Energy Research Warehouse (ERW), table `dfe_ni_electricity_monthly`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

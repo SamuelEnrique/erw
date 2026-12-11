@@ -21,7 +21,7 @@ One place's ERW forecast of its grid hub's day-ahead price for one UTC hour of a
 
 ## Cite
 
-ERW. Via the Energy Research Warehouse (ERW), table `predict_price_forecasts`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+ERW. Via the Energy Research Warehouse (ERW), table `predict_price_forecasts`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

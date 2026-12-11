@@ -21,7 +21,7 @@ One unit named in one power reactor event report the NRC's Operations Center pub
 
 ## Cite
 
-U.S. Nuclear Regulatory Commission (NRC). Event Notification Reports (power reactors). Via the Energy Research Warehouse (ERW), table `nrc_event_notifications`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+U.S. Nuclear Regulatory Commission (NRC). Event Notification Reports (power reactors). Via the Energy Research Warehouse (ERW), table `nrc_event_notifications`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

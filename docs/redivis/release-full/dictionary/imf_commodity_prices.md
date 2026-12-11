@@ -21,7 +21,7 @@ One commodity's average price for one month, from the IMF's Primary Commodity Pr
 
 ## Cite
 
-International Monetary Fund (IMF). Primary Commodity Price System (PCPS), monthly prices. Via the Energy Research Warehouse (ERW), table `imf_commodity_prices`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+International Monetary Fund (IMF). Primary Commodity Price System (PCPS), monthly prices. Via the Energy Research Warehouse (ERW), table `imf_commodity_prices`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

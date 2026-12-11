@@ -21,7 +21,7 @@ One existing U.S. dam without power whose estimated hydropower potential is abov
 
 ## Cite
 
-Oak Ridge National Laboratory (ORNL), HydroSource. U.S. Hydropower Potential from Existing Non-powered Dams (greater than 1MW). Via the Energy Research Warehouse (ERW), table `ornl_npd_potential`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Oak Ridge National Laboratory (ORNL), HydroSource. U.S. Hydropower Potential from Existing Non-powered Dams (greater than 1MW). Via the Energy Research Warehouse (ERW), table `ornl_npd_potential`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

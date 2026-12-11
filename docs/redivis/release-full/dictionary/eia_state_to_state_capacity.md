@@ -21,7 +21,7 @@ One natural gas pipeline's capacity at one state (or national) border crossing f
 
 ## Cite
 
-EIA. U.S. State-to-State Capacity (natural gas pipelines). Via the Energy Research Warehouse (ERW), table `eia_state_to_state_capacity`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+EIA. U.S. State-to-State Capacity (natural gas pipelines). Via the Energy Research Warehouse (ERW), table `eia_state_to_state_capacity`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

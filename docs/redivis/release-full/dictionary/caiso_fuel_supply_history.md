@@ -21,7 +21,7 @@ CAISO's supply from one fuel source (or imports) over one hour, from Today's Out
 
 ## Cite
 
-California ISO (CAISO). Today's Outlook: supply by fuel source (fuelsource.csv history), June 2018 to May 2025. Via the Energy Research Warehouse (ERW), table `caiso_fuel_supply_history`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+California ISO (CAISO). Today's Outlook: supply by fuel source (fuelsource.csv history), June 2018 to May 2025. Via the Energy Research Warehouse (ERW), table `caiso_fuel_supply_history`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

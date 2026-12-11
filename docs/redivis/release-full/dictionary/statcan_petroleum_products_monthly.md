@@ -21,7 +21,7 @@ One area's value of one supply or disposition item for one petroleum product in 
 
 ## Cite
 
-Statistics Canada. Table 25-10-0081-01, Petroleum products by supply and disposition, monthly. Via the Energy Research Warehouse (ERW), table `statcan_petroleum_products_monthly`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Statistics Canada. Table 25-10-0081-01, Petroleum products by supply and disposition, monthly. Via the Energy Research Warehouse (ERW), table `statcan_petroleum_products_monthly`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

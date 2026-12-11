@@ -21,7 +21,7 @@ One proposed U.S. hydropower or pumped storage project in permitting, licensing 
 
 ## Cite
 
-Oak Ridge National Laboratory (ORNL), HydroSource. U.S. Hydropower Development Pipeline Data. Via the Energy Research Warehouse (ERW), table `ornl_hydropower_pipeline`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Oak Ridge National Laboratory (ORNL), HydroSource. U.S. Hydropower Development Pipeline Data. Via the Energy Research Warehouse (ERW), table `ornl_hydropower_pipeline`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

@@ -21,7 +21,7 @@ One airport's mean observed temperature or wind speed in one hour, from the Nati
 
 ## Cite
 
-National Weather Service (NWS, NOAA). Station observations (api.weather.gov). Via the Energy Research Warehouse (ERW), table `weather_obs_hourly`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+National Weather Service (NWS, NOAA). Station observations (api.weather.gov). Via the Energy Research Warehouse (ERW), table `weather_obs_hourly`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

@@ -21,7 +21,7 @@ One utility serving one county of one state or territory, as EIA's Form EIA-861 
 
 ## Cite
 
-U.S. Energy Information Administration (EIA). Form EIA-861 Annual Electric Power Industry Report, service territories. Via the Energy Research Warehouse (ERW), table `utility_service_territories`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+U.S. Energy Information Administration (EIA). Form EIA-861 Annual Electric Power Industry Report, service territories. Via the Energy Research Warehouse (ERW), table `utility_service_territories`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

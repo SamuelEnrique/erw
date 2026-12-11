@@ -21,7 +21,7 @@ One renewable fuel category's (under one D code) RINs generated or batch volume 
 
 ## Cite
 
-U.S. Environmental Protection Agency (EPA). Public Data for the Renewable Fuel Standard: RIN generation and renewable fuel volume production (EMTS). Via the Energy Research Warehouse (ERW), table `epa_rfs_fuel_annual`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+U.S. Environmental Protection Agency (EPA). Public Data for the Renewable Fuel Standard: RIN generation and renewable fuel volume production (EMTS). Via the Energy Research Warehouse (ERW), table `epa_rfs_fuel_annual`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

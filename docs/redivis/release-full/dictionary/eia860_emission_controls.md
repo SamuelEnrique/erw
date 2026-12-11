@@ -21,7 +21,7 @@ One piece of emissions control equipment at a power plant (a scrubber, baghouse,
 
 ## Cite
 
-U.S. Energy Information Administration (EIA). Form EIA-860 Annual Electric Generator Report, emissions control equipment. Via the Energy Research Warehouse (ERW), table `eia860_emission_controls`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+U.S. Energy Information Administration (EIA). Form EIA-860 Annual Electric Generator Report, emissions control equipment. Via the Energy Research Warehouse (ERW), table `eia860_emission_controls`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

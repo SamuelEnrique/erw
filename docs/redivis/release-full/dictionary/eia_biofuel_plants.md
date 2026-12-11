@@ -21,7 +21,7 @@ One fuel ethanol, biodiesel or renewable diesel plant's production capacity as o
 
 ## Cite
 
-U.S. Energy Information Administration (EIA). U.S. Biofuels Plant Production Capacity; U.S. Fuel Ethanol, Biodiesel, and Renewable Diesel Fuel and Other Biofuels Plant Production Capacity. Via the Energy Research Warehouse (ERW), table `eia_biofuel_plants`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+U.S. Energy Information Administration (EIA). U.S. Biofuels Plant Production Capacity; U.S. Fuel Ethanol, Biodiesel, and Renewable Diesel Fuel and Other Biofuels Plant Production Capacity. Via the Energy Research Warehouse (ERW), table `eia_biofuel_plants`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

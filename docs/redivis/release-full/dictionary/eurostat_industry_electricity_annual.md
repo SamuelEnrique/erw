@@ -21,7 +21,7 @@ One European country's (or the EU's) electricity consumption of one industrial a
 
 ## Cite
 
-Eurostat (Statistical Office of the European Union). Energy consumption in industry by NACE Rev. 2 activity, quantities (nrg_d_indq_n). Via the Energy Research Warehouse (ERW), table `eurostat_industry_electricity_annual`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Eurostat (Statistical Office of the European Union). Energy consumption in industry by NACE Rev. 2 activity, quantities (nrg_d_indq_n). Via the Energy Research Warehouse (ERW), table `eurostat_industry_electricity_annual`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

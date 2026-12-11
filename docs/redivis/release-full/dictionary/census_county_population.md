@@ -21,7 +21,7 @@ One county's population, the 2020 census count or the Census Bureau's estimate o
 
 ## Cite
 
-U.S. Census Bureau. 2010-2020 Intercensal County Population Estimates (by age group and sex); County Population Totals, Vintage 2025. Via the Energy Research Warehouse (ERW), table `census_county_population`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+U.S. Census Bureau. 2010-2020 Intercensal County Population Estimates (by age group and sex); County Population Totals, Vintage 2025. Via the Energy Research Warehouse (ERW), table `census_county_population`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

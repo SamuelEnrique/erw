@@ -21,7 +21,7 @@ One World Bank Pink Sheet commodity's average price in one month, nominal US dol
 
 ## Cite
 
-World Bank. World Bank Commodity Price Data (The Pink Sheet). Via the Energy Research Warehouse (ERW), table `wb_commodity_prices_monthly`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+World Bank. World Bank Commodity Price Data (The Pink Sheet). Via the Energy Research Warehouse (ERW), table `wb_commodity_prices_monthly`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

@@ -21,7 +21,7 @@ One balancing authority's value of one measure of the grid network, over the las
 
 ## Cite
 
-Energy Research Warehouse (ERW), derived. The grid network (warehouse/derived/grid_network.py). Via the Energy Research Warehouse (ERW), table `grid_network_nodes`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Energy Research Warehouse (ERW), derived. The grid network (warehouse/derived/grid_network.py). Via the Energy Research Warehouse (ERW), table `grid_network_nodes`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

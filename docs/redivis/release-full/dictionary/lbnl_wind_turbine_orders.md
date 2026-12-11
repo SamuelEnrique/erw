@@ -21,7 +21,7 @@ One reported US wind turbine order and its price, from the 'Wind Turbine Prices'
 
 ## Cite
 
-Lawrence Berkeley National Laboratory (Berkeley Lab). Land-Based Wind Energy Technology Data Update (turbine prices, CapEx, LCOE). Via the Energy Research Warehouse (ERW), table `lbnl_wind_turbine_orders`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Lawrence Berkeley National Laboratory (Berkeley Lab). Land-Based Wind Energy Technology Data Update (turbine prices, CapEx, LCOE). Via the Energy Research Warehouse (ERW), table `lbnl_wind_turbine_orders`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

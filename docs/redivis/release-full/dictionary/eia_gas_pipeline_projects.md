@@ -21,7 +21,7 @@ One natural gas pipeline project on EIA's tracker (current or historical sheet),
 
 ## Cite
 
-U.S. Energy Information Administration (EIA). Natural gas pipeline projects. Via the Energy Research Warehouse (ERW), table `eia_gas_pipeline_projects`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+U.S. Energy Information Administration (EIA). Natural gas pipeline projects. Via the Energy Research Warehouse (ERW), table `eia_gas_pipeline_projects`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

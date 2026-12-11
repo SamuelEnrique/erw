@@ -21,7 +21,7 @@ One ISO grid's value of one measure of how hard the grid works in one local year
 
 ## Cite
 
-Energy Research Warehouse (ERW), derived. How hard each grid works by year: evening ramp, lowest net load, fuels in the tightest hours, dark and calm stretches (docs/methods/grid_stress.md). Via the Energy Research Warehouse (ERW), table `grid_stress_yearly`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Energy Research Warehouse (ERW), derived. How hard each grid works by year: evening ramp, lowest net load, fuels in the tightest hours, dark and calm stretches (docs/methods/grid_stress.md). Via the Energy Research Warehouse (ERW), table `grid_stress_yearly`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

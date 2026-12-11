@@ -21,7 +21,7 @@ One year's figure of EIA's Uranium Marketing Annual Report summary tables for th
 
 ## Cite
 
-U.S. Energy Information Administration (EIA). Uranium Marketing Annual Report (Form EIA-858), summary tables. Via the Energy Research Warehouse (ERW), table `eia_uranium_marketing_annual`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+U.S. Energy Information Administration (EIA). Uranium Marketing Annual Report (Form EIA-858), summary tables. Via the Energy Research Warehouse (ERW), table `eia_uranium_marketing_annual`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

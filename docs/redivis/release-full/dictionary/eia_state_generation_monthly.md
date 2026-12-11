@@ -21,7 +21,7 @@ One state's (or census region's, or the nation's) monthly net electricity genera
 
 ## Cite
 
-U.S. Energy Information Administration (EIA). Electric Power Operational Data: net generation by state, sector and energy source (Form EIA-923, Electric Power Monthly). Via the Energy Research Warehouse (ERW), table `eia_state_generation_monthly`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+U.S. Energy Information Administration (EIA). Electric Power Operational Data: net generation by state, sector and energy source (Form EIA-923, Electric Power Monthly). Via the Energy Research Warehouse (ERW), table `eia_state_generation_monthly`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

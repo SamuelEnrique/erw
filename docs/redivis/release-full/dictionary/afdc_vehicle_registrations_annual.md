@@ -21,7 +21,7 @@ One state's (or the United States') count of light-duty vehicles registered of o
 
 ## Cite
 
-U.S. Department of Energy (DOE). Alternative Fuels Data Center (AFDC): Vehicle Registration Counts by State. Via the Energy Research Warehouse (ERW), table `afdc_vehicle_registrations_annual`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+U.S. Department of Energy (DOE). Alternative Fuels Data Center (AFDC): Vehicle Registration Counts by State. Via the Energy Research Warehouse (ERW), table `afdc_vehicle_registrations_annual`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

@@ -21,7 +21,7 @@ One earthquake of magnitude 2.5 or above from 2010 in the bounding box of Oklaho
 
 ## Cite
 
-U.S. Geological Survey (USGS), Earthquake Hazards Program. ANSS Comprehensive Earthquake Catalog (ComCat), FDSN event web service. Via the Energy Research Warehouse (ERW), table `usgs_comcat_earthquakes_south_central`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+U.S. Geological Survey (USGS), Earthquake Hazards Program. ANSS Comprehensive Earthquake Catalog (ComCat), FDSN event web service. Via the Energy Research Warehouse (ERW), table `usgs_comcat_earthquakes_south_central`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

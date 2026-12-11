@@ -21,7 +21,7 @@ One year's value of Liechtenstein's electricity production, imports, exports or 
 
 ## Cite
 
-Amt fuer Statistik Liechtenstein. Energie 2025, Tabelle 5: Stromproduktion und -verbrauch seit 1985. Via the Energy Research Warehouse (ERW), table `asli_liechtenstein_electricity_annual`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Amt fuer Statistik Liechtenstein. Energie 2025, Tabelle 5: Stromproduktion und -verbrauch seit 1985. Via the Energy Research Warehouse (ERW), table `asli_liechtenstein_electricity_annual`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

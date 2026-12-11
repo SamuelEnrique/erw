@@ -21,7 +21,7 @@ One nuclear plant's day of capacity, capacity on outage, or share on outage, EIA
 
 ## Cite
 
-U.S. Energy Information Administration (EIA). Status of U.S. Nuclear Outages, by plant (API v2, daily). Via the Energy Research Warehouse (ERW), table `eia_nuclear_outages_facility_daily`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+U.S. Energy Information Administration (EIA). Status of U.S. Nuclear Outages, by plant (API v2, daily). Via the Energy Research Warehouse (ERW), table `eia_nuclear_outages_facility_daily`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

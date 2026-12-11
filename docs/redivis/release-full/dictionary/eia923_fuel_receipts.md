@@ -21,7 +21,7 @@ One delivery of fuel to one power plant in one month, with its supplier, quantit
 
 ## Cite
 
-U.S. Energy Information Administration (EIA). Form EIA-923, Schedule 2, fuel receipts and costs. Via the Energy Research Warehouse (ERW), table `eia923_fuel_receipts`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+U.S. Energy Information Administration (EIA). Form EIA-923, Schedule 2, fuel receipts and costs. Via the Energy Research Warehouse (ERW), table `eia923_fuel_receipts`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

@@ -21,7 +21,7 @@ The population-weighted heating or cooling degree days of one day for one of the
 
 ## Cite
 
-NOAA National Weather Service, Climate Prediction Center. Degree Days Statistics: population-weighted daily heating and cooling degree days. Via the Energy Research Warehouse (ERW), table `noaa_cpc_degree_days_daily`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+NOAA National Weather Service, Climate Prediction Center. Degree Days Statistics: population-weighted daily heating and cooling degree days. Via the Energy Research Warehouse (ERW), table `noaa_cpc_degree_days_daily`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

@@ -21,7 +21,7 @@ One temperature or dew point observation at one airport station from NOAA's Inte
 
 ## Cite
 
-NOAA National Centers for Environmental Information (NCEI). Integrated Surface Database (global-hourly). Via the Energy Research Warehouse (ERW), table `noaa_isd_hourly`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+NOAA National Centers for Environmental Information (NCEI). Integrated Surface Database (global-hourly). Via the Energy Research Warehouse (ERW), table `noaa_isd_hourly`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

@@ -21,7 +21,7 @@ One best-track fix (six-hourly, or a landfall or peak between) of one tropical o
 
 ## Cite
 
-NOAA National Weather Service, National Hurricane Center. HURDAT2: best track data, Atlantic and Northeast and North Central Pacific. Via the Energy Research Warehouse (ERW), table `nhc_hurdat2_track_points`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+NOAA National Weather Service, National Hurricane Center. HURDAT2: best track data, Atlantic and Northeast and North Central Pacific. Via the Energy Research Warehouse (ERW), table `nhc_hurdat2_track_points`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

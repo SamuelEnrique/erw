@@ -21,7 +21,7 @@ One balancing authority's net generation from wind, or from solar, for one UTC h
 
 ## Cite
 
-EIA. Via the Energy Research Warehouse (ERW), table `eia930_ba_wind_solar_hourly`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+EIA. Via the Energy Research Warehouse (ERW), table `eia930_ba_wind_solar_hourly`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

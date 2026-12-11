@@ -21,7 +21,7 @@ One pipeline segment of EIA's Hydrocarbon Gas Liquids (HGL) Pipelines map layer 
 
 ## Cite
 
-U.S. Energy Information Administration, served by Penn State PASDA. HGL Pipelines (updated January 2020), PASDA map service HIFLD_FEMA layer 47. Via the Energy Research Warehouse (ERW), table `eia_hgl_pipelines`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+U.S. Energy Information Administration, served by Penn State PASDA. HGL Pipelines (updated January 2020), PASDA map service HIFLD_FEMA layer 47. Via the Energy Research Warehouse (ERW), table `eia_hgl_pipelines`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

@@ -21,7 +21,7 @@ One metropolitan statistical area's population, whole or its part in one state, 
 
 ## Cite
 
-U.S. Census Bureau. Population Estimates Program, Metropolitan and Micropolitan Statistical Areas Totals (vintage 2025). Via the Energy Research Warehouse (ERW), table `census_metro_population`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+U.S. Census Bureau. Population Estimates Program, Metropolitan and Micropolitan Statistical Areas Totals (vintage 2025). Via the Energy Research Warehouse (ERW), table `census_metro_population`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

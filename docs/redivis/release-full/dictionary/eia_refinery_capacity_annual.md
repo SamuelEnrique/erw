@@ -21,7 +21,7 @@ One refinery capacity figure as of 1 January of a year (operable distillation or
 
 ## Cite
 
-U.S. Energy Information Administration (EIA). Refinery Capacity Report, Form EIA-820 (API v2). Via the Energy Research Warehouse (ERW), table `eia_refinery_capacity_annual`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+U.S. Energy Information Administration (EIA). Refinery Capacity Report, Form EIA-820 (API v2). Via the Energy Research Warehouse (ERW), table `eia_refinery_capacity_annual`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

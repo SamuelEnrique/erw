@@ -21,7 +21,7 @@ One utility's customers enrolled in dynamic pricing programs in one state, balan
 
 ## Cite
 
-U.S. Energy Information Administration (EIA). Form EIA-861 Annual Electric Power Industry Report, dynamic pricing. Via the Energy Research Warehouse (ERW), table `eia861_dynamic_pricing`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+U.S. Energy Information Administration (EIA). Form EIA-861 Annual Electric Power Industry Report, dynamic pricing. Via the Energy Research Warehouse (ERW), table `eia861_dynamic_pricing`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

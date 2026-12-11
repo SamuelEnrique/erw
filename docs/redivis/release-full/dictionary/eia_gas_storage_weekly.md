@@ -21,7 +21,7 @@ One region's (or the Lower 48's) working gas in underground storage at the end o
 
 ## Cite
 
-U.S. Energy Information Administration (EIA). Weekly Natural Gas Storage Report. Via the Energy Research Warehouse (ERW), table `eia_gas_storage_weekly`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+U.S. Energy Information Administration (EIA). Weekly Natural Gas Storage Report. Via the Energy Research Warehouse (ERW), table `eia_gas_storage_weekly`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

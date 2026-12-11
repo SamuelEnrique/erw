@@ -21,7 +21,7 @@ One producing region's monthly crude oil production or marketed natural gas prod
 
 ## Cite
 
-U.S. Energy Information Administration (EIA). Short-Term Energy Outlook: crude oil and natural gas production by region. Via the Energy Research Warehouse (ERW), table `eia_basin_production_monthly`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+U.S. Energy Information Administration (EIA). Short-Term Energy Outlook: crude oil and natural gas production by region. Via the Energy Research Warehouse (ERW), table `eia_basin_production_monthly`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

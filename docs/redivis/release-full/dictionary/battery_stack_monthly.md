@@ -21,7 +21,7 @@ One modelled battery's value of one revenue or day-count measure for one hub, st
 
 ## Cite
 
-Energy Research Warehouse (ERW), derived. The battery revenue stack: energy and ancillary services co-optimized, per MW (docs/methods/battery_stack.md). Via the Energy Research Warehouse (ERW), table `battery_stack_monthly`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Energy Research Warehouse (ERW), derived. The battery revenue stack: energy and ancillary services co-optimized, per MW (docs/methods/battery_stack.md). Via the Energy Research Warehouse (ERW), table `battery_stack_monthly`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

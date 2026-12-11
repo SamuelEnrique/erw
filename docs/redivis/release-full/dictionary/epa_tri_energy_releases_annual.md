@@ -21,7 +21,7 @@ One Toxics Release Inventory form (one facility's report of one chemical, a docu
 
 ## Cite
 
-U.S. Environmental Protection Agency (EPA). Toxics Release Inventory (TRI) basic data files, US, by reporting year. Via the Energy Research Warehouse (ERW), table `epa_tri_energy_releases_annual`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+U.S. Environmental Protection Agency (EPA). Toxics Release Inventory (TRI) basic data files, US, by reporting year. Via the Energy Research Warehouse (ERW), table `epa_tri_energy_releases_annual`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

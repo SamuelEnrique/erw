@@ -21,7 +21,7 @@ One Great Britain country's or region's electricity consumption or number of met
 
 ## Cite
 
-UK Department for Energy Security and Net Zero (DESNZ). Subnational electricity consumption statistics, 2005 to 2024 (countries and regions). Via the Energy Research Warehouse (ERW), table `desnz_gb_regional_consumption_annual`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+UK Department for Energy Security and Net Zero (DESNZ). Subnational electricity consumption statistics, 2005 to 2024 (countries and regions). Via the Energy Research Warehouse (ERW), table `desnz_gb_regional_consumption_annual`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

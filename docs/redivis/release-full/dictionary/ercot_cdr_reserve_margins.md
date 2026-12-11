@@ -21,7 +21,7 @@ One line of the Seasonal Summary of ERCOT's Capacity, Demand and Reserves report
 
 ## Cite
 
-Electric Reliability Council of Texas (ERCOT). Capacity, Demand and Reserves Report. Via the Energy Research Warehouse (ERW), table `ercot_cdr_reserve_margins`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Electric Reliability Council of Texas (ERCOT). Capacity, Demand and Reserves Report. Via the Energy Research Warehouse (ERW), table `ercot_cdr_reserve_margins`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

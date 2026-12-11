@@ -21,7 +21,7 @@ One week's value of one Low Carbon Fuel Standard credit measure, as the Californ
 
 ## Cite
 
-California Air Resources Board (CARB). Weekly LCFS Credit Transfer Activity Report, weekly average credit price. Via the Energy Research Warehouse (ERW), table `carb_lcfs_credit_prices`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+California Air Resources Board (CARB). Weekly LCFS Credit Transfer Activity Report, weekly average credit price. Via the Energy Research Warehouse (ERW), table `carb_lcfs_credit_prices`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

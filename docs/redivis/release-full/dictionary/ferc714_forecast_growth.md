@@ -21,7 +21,7 @@ One planning area's revision of one forecast figure (summer peak, winter peak or
 
 ## Cite
 
-Energy Research Warehouse (ERW), derived. FERC-714 forecast revisions by planning area, filing and forecast year (docs/methods/ferc714_forecast_growth.md). Via the Energy Research Warehouse (ERW), table `ferc714_forecast_growth`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Energy Research Warehouse (ERW), derived. FERC-714 forecast revisions by planning area, filing and forecast year (docs/methods/ferc714_forecast_growth.md). Via the Energy Research Warehouse (ERW), table `ferc714_forecast_growth`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

@@ -21,7 +21,7 @@ One project selected in the first two rounds of DOE's Grid Resilience and Innova
 
 ## Cite
 
-U.S. Department of Energy (DOE). Grid Resilience and Innovation Partnerships (GRIP) Program Projects (Office of Electricity). Via the Energy Research Warehouse (ERW), table `doe_grip_selections`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+U.S. Department of Energy (DOE). Grid Resilience and Innovation Partnerships (GRIP) Program Projects (Office of Electricity). Via the Energy Research Warehouse (ERW), table `doe_grip_selections`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

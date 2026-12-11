@@ -21,7 +21,7 @@ The EU's crude oil imports of one stream (field of production), or of all stream
 
 ## Cite
 
-Eurostat (Statistical Office of the European Union). Crude oil imports by field of production - monthly data (nrg_ti_coifpm), the EU. Via the Energy Research Warehouse (ERW), table `eurostat_crude_imports_by_field_monthly`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Eurostat (Statistical Office of the European Union). Crude oil imports by field of production - monthly data (nrg_ti_coifpm), the EU. Via the Energy Research Warehouse (ERW), table `eurostat_crude_imports_by_field_monthly`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

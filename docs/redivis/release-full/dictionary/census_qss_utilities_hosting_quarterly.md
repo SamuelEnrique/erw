@@ -21,7 +21,7 @@ One industry's (the utilities, NAICS 22, 2211, 2212, 2213, or data processing an
 
 ## Cite
 
-U.S. Census Bureau. Quarterly Services Survey, Historical Annual Benchmark Dataset (2024). Via the Energy Research Warehouse (ERW), table `census_qss_utilities_hosting_quarterly`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+U.S. Census Bureau. Quarterly Services Survey, Historical Annual Benchmark Dataset (2024). Via the Energy Research Warehouse (ERW), table `census_qss_utilities_hosting_quarterly`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

@@ -21,7 +21,7 @@ One month's value of one line of Finland's electricity supply and consumption (g
 
 ## Cite
 
-Statistics Finland. StatFin table 12su: Supplies and total consumption of electricity, monthly. Via the Energy Research Warehouse (ERW), table `statfi_finland_electricity_monthly`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Statistics Finland. StatFin table 12su: Supplies and total consumption of electricity, monthly. Via the Energy Research Warehouse (ERW), table `statfi_finland_electricity_monthly`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

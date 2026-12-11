@@ -21,7 +21,7 @@ One company's (EIA-860M Entity) or one grid's value of one measure of the batter
 
 ## Cite
 
-Energy Research Warehouse (ERW), derived. Battery storage by reporting company and grid (docs/methods/storage_owners.md). Via the Energy Research Warehouse (ERW), table `storage_owners_monthly`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Energy Research Warehouse (ERW), derived. Battery storage by reporting company and grid (docs/methods/storage_owners.md). Via the Energy Research Warehouse (ERW), table `storage_owners_monthly`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

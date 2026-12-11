@@ -21,7 +21,7 @@ ERCOT's system-wide wind or solar output, High Sustained Limit (HSL), or output 
 
 ## Cite
 
-Electric Reliability Council of Texas (ERCOT). Wind and Solar Power Production, Hourly Averaged Actual and Forecasted Values (NP4-732-CD, NP4-745-CD). Via the Energy Research Warehouse (ERW), table `ercot_wind_solar_hsl_daily`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Electric Reliability Council of Texas (ERCOT). Wind and Solar Power Production, Hourly Averaged Actual and Forecasted Values (NP4-732-CD, NP4-745-CD). Via the Energy Research Warehouse (ERW), table `ercot_wind_solar_hsl_daily`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

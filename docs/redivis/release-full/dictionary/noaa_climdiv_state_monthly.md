@@ -21,7 +21,7 @@ The statewide (or contiguous U.S.) average temperature or precipitation of one m
 
 ## Cite
 
-NOAA National Centers for Environmental Information (NCEI). nClimDiv statewide monthly temperature and precipitation, with the 1901-2000 means. Via the Energy Research Warehouse (ERW), table `noaa_climdiv_state_monthly`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+NOAA National Centers for Environmental Information (NCEI). nClimDiv statewide monthly temperature and precipitation, with the 1901-2000 means. Via the Energy Research Warehouse (ERW), table `noaa_climdiv_state_monthly`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

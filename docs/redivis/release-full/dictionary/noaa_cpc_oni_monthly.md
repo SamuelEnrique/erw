@@ -21,7 +21,7 @@ The Oceanic Nino Index (ONI) of one three-month season, or the season's mean Nin
 
 ## Cite
 
-NOAA National Weather Service, Climate Prediction Center. Oceanic Nino Index (ONI): Cold and Warm Episodes by Season. Via the Energy Research Warehouse (ERW), table `noaa_cpc_oni_monthly`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+NOAA National Weather Service, Climate Prediction Center. Oceanic Nino Index (ONI): Cold and Warm Episodes by Season. Via the Energy Research Warehouse (ERW), table `noaa_cpc_oni_monthly`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

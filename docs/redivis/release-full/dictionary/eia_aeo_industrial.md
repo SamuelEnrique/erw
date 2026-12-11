@@ -21,7 +21,7 @@ One series of EIA's Annual Energy Outlook 2026 industrial sub-sector tables (an 
 
 ## Cite
 
-U.S. Energy Information Administration (EIA). Annual Energy Outlook (API v2): the industrial sub-sector tables, energy use by fuel. Via the Energy Research Warehouse (ERW), table `eia_aeo_industrial`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+U.S. Energy Information Administration (EIA). Annual Energy Outlook (API v2): the industrial sub-sector tables, energy use by fuel. Via the Energy Research Warehouse (ERW), table `eia_aeo_industrial`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

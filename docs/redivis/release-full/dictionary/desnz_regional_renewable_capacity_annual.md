@@ -21,7 +21,7 @@ One UK region's installed renewable electricity capacity of one technology at th
 
 ## Cite
 
-UK Department for Energy Security and Net Zero (DESNZ). Regional Renewable Statistics: Regional installed capacity MW 2003-2025. Via the Energy Research Warehouse (ERW), table `desnz_regional_renewable_capacity_annual`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+UK Department for Energy Security and Net Zero (DESNZ). Regional Renewable Statistics: Regional installed capacity MW 2003-2025. Via the Energy Research Warehouse (ERW), table `desnz_regional_renewable_capacity_annual`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

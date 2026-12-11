@@ -21,7 +21,7 @@ One month's seasonally adjusted industrial production index or capacity utilizat
 
 ## Cite
 
-Board of Governors of the Federal Reserve System. G.17 Industrial Production and Capacity Utilization. Via the Energy Research Warehouse (ERW), table `frb_utility_output_monthly`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Board of Governors of the Federal Reserve System. G.17 Industrial Production and Capacity Utilization. Via the Energy Research Warehouse (ERW), table `frb_utility_output_monthly`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

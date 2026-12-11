@@ -21,7 +21,7 @@ One category of homes (by a household or housing characteristic, or all homes) a
 
 ## Cite
 
-U.S. Energy Information Administration (EIA). 2020 Residential Energy Consumption Survey (RECS): consumption and expenditures, Tables CE4.1, CE4.11. Via the Energy Research Warehouse (ERW), table `eia_recs_households`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+U.S. Energy Information Administration (EIA). 2020 Residential Energy Consumption Survey (RECS): consumption and expenditures, Tables CE4.1, CE4.11. Via the Energy Research Warehouse (ERW), table `eia_recs_households`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

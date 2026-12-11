@@ -21,7 +21,7 @@ The net Western Energy Imbalance Market transfer between one pair of balancing a
 
 ## Cite
 
-CAISO. Via the Energy Research Warehouse (ERW), table `caiso_tie_flows_5min`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+CAISO. Via the Energy Research Warehouse (ERW), table `caiso_tie_flows_5min`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

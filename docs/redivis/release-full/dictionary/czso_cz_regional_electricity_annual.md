@@ -21,7 +21,7 @@ One Czech region's (or Czechia's) installed capacity or gross production by type
 
 ## Cite
 
-Czech Statistical Office (CZSO). Comparison of Regions in the Czech Republic 2025, 14. Energy (tables 14.101 and 14.103). Via the Energy Research Warehouse (ERW), table `czso_cz_regional_electricity_annual`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Czech Statistical Office (CZSO). Comparison of Regions in the Czech Republic 2025, 14. Energy (tables 14.101 and 14.103). Via the Energy Research Warehouse (ERW), table `czso_cz_regional_electricity_annual`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

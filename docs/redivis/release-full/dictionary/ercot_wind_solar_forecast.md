@@ -21,7 +21,7 @@ ERCOT's system-wide wind or solar output for one hour, actual or as forecast a d
 
 ## Cite
 
-Electric Reliability Council of Texas (ERCOT). NP4-732-CD: hourly averaged actual and forecasted values; NP4-745-CD: hourly averaged actual and forecasted values. Via the Energy Research Warehouse (ERW), table `ercot_wind_solar_forecast`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Electric Reliability Council of Texas (ERCOT). NP4-732-CD: hourly averaged actual and forecasted values; NP4-745-CD: hourly averaged actual and forecasted values. Via the Energy Research Warehouse (ERW), table `ercot_wind_solar_forecast`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

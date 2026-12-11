@@ -21,7 +21,7 @@ One state's (or the US's, or SOI's other areas') returns claiming, or amount of,
 
 ## Cite
 
-Internal Revenue Service (IRS), Statistics of Income. SOI Tax Stats: Historic Table 2, individual income and tax data by state. Via the Energy Research Warehouse (ERW), table `irs_soi_energy_credits_annual`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Internal Revenue Service (IRS), Statistics of Income. SOI Tax Stats: Historic Table 2, individual income and tax data by state. Via the Energy Research Warehouse (ERW), table `irs_soi_energy_credits_annual`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

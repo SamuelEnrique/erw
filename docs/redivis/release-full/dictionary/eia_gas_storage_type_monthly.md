@@ -21,7 +21,7 @@ One month's U.S. underground natural gas storage figure for all fields, salt cav
 
 ## Cite
 
-U.S. Energy Information Administration (EIA). Natural Gas Monthly, underground natural gas storage by storage type (API v2). Via the Energy Research Warehouse (ERW), table `eia_gas_storage_type_monthly`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+U.S. Energy Information Administration (EIA). Natural Gas Monthly, underground natural gas storage by storage type (API v2). Via the Energy Research Warehouse (ERW), table `eia_gas_storage_type_monthly`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

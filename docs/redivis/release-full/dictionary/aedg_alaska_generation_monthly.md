@@ -21,7 +21,7 @@ One Alaska service area's electricity generation from one fuel in one month, fro
 
 ## Cite
 
-Alaska Energy Data Gateway (ACEP, University of Alaska Fairbanks). Monthly Electrical Generation By Community, v3.0. Via the Energy Research Warehouse (ERW), table `aedg_alaska_generation_monthly`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Alaska Energy Data Gateway (ACEP, University of Alaska Fairbanks). Monthly Electrical Generation By Community, v3.0. Via the Energy Research Warehouse (ERW), table `aedg_alaska_generation_monthly`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

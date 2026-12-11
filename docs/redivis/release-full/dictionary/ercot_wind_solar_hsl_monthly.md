@@ -21,7 +21,7 @@ ERCOT's wind or solar output, High Sustained Limit (HSL), or output below the HS
 
 ## Cite
 
-Energy Research Warehouse (ERW), derived. ERW derived table: ERCOT output below HSL by month, the ERW's estimate (docs/methods/curtailment.md). Via the Energy Research Warehouse (ERW), table `ercot_wind_solar_hsl_monthly`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Energy Research Warehouse (ERW), derived. ERW derived table: ERCOT output below HSL by month, the ERW's estimate (docs/methods/curtailment.md). Via the Energy Research Warehouse (ERW), table `ercot_wind_solar_hsl_monthly`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

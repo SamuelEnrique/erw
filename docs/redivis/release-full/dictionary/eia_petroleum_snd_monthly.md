@@ -21,7 +21,7 @@ One month's supply or disposition figure (production, inputs, trade, stocks, pro
 
 ## Cite
 
-U.S. Energy Information Administration (EIA). Petroleum Supply Monthly, supply and disposition (API v2). Via the Energy Research Warehouse (ERW), table `eia_petroleum_snd_monthly`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+U.S. Energy Information Administration (EIA). Petroleum Supply Monthly, supply and disposition (API v2). Via the Energy Research Warehouse (ERW), table `eia_petroleum_snd_monthly`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

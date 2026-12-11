@@ -21,7 +21,7 @@ One area's electricity generation of one type by one class of producer in one ye
 
 ## Cite
 
-Statistics Canada. Table 25-10-0020-01, Electric power, annual generation by class of producer. Via the Energy Research Warehouse (ERW), table `statcan_generation_class_annual`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Statistics Canada. Table 25-10-0020-01, Electric power, annual generation by class of producer. Via the Energy Research Warehouse (ERW), table `statcan_generation_class_annual`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

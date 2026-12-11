@@ -21,7 +21,7 @@ One balancing authority area of the United States (and its Canadian neighbours) 
 
 ## Cite
 
-Homeland Infrastructure Foundation-Level Data (HIFLD), served by Penn State PASDA. Control Areas (balancing authority areas), HIFLD open data layer, PASDA map service HIFLD_FEMA layer 26. Via the Energy Research Warehouse (ERW), table `ba_boundaries`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Homeland Infrastructure Foundation-Level Data (HIFLD), served by Penn State PASDA. Control Areas (balancing authority areas), HIFLD open data layer, PASDA map service HIFLD_FEMA layer 26. Via the Energy Research Warehouse (ERW), table `ba_boundaries`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

@@ -21,7 +21,7 @@ One year's coal received at one power plant from one mine, by supplier, coal ran
 
 ## Cite
 
-U.S. Energy Information Administration (EIA). Coal receipts at power plants (Form EIA-923, API v2). Via the Energy Research Warehouse (ERW), table `eia_coal_receipts_annual`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+U.S. Energy Information Administration (EIA). Coal receipts at power plants (Form EIA-923, API v2). Via the Energy Research Warehouse (ERW), table `eia_coal_receipts_annual`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

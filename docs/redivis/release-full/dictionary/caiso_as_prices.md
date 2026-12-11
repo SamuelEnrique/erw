@@ -21,7 +21,7 @@ CAISO's day-ahead clearing price of one ancillary service (regulation or a reser
 
 ## Cite
 
-California Independent System Operator (CAISO). OASIS AS Clearing Prices (PRC_AS), day-ahead market (DAM). Via the Energy Research Warehouse (ERW), table `caiso_as_prices`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+California Independent System Operator (CAISO). OASIS AS Clearing Prices (PRC_AS), day-ahead market (DAM). Via the Energy Research Warehouse (ERW), table `caiso_as_prices`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

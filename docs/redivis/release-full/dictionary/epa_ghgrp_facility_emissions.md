@@ -21,7 +21,7 @@ One reporting facility's (or, for transmission pipelines and gas distribution co
 
 ## Cite
 
-U.S. Environmental Protection Agency (EPA). Greenhouse Gas Reporting Program, data summary spreadsheets (ghgp_data_by_year_2023.xlsx). Via the Energy Research Warehouse (ERW), table `epa_ghgrp_facility_emissions`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+U.S. Environmental Protection Agency (EPA). Greenhouse Gas Reporting Program, data summary spreadsheets (ghgp_data_by_year_2023.xlsx). Via the Energy Research Warehouse (ERW), table `epa_ghgrp_facility_emissions`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

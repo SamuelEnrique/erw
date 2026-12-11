@@ -21,7 +21,7 @@ One incident on the US outer continental shelf reported to the Bureau of Safety 
 
 ## Cite
 
-U.S. Department of the Interior, Bureau of Safety and Environmental Enforcement (BSEE). Offshore Incident Statistics: incidents for public use, by calendar year. Via the Energy Research Warehouse (ERW), table `bsee_offshore_incidents`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+U.S. Department of the Interior, Bureau of Safety and Environmental Enforcement (BSEE). Offshore Incident Statistics: incidents for public use, by calendar year. Via the Energy Research Warehouse (ERW), table `bsee_offshore_incidents`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

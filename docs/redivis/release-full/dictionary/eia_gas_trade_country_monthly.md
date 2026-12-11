@@ -21,7 +21,7 @@ One month's U.S. natural gas exports or imports with one country by one mode (pi
 
 ## Cite
 
-U.S. Energy Information Administration (EIA). Natural Gas Monthly, exports by country (API v2); Natural Gas Monthly, imports by country (API v2). Via the Energy Research Warehouse (ERW), table `eia_gas_trade_country_monthly`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+U.S. Energy Information Administration (EIA). Natural Gas Monthly, exports by country (API v2); Natural Gas Monthly, imports by country (API v2). Via the Energy Research Warehouse (ERW), table `eia_gas_trade_country_monthly`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

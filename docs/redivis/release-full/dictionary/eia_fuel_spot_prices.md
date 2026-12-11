@@ -21,7 +21,7 @@ One trading day's spot price of Henry Hub natural gas, WTI Cushing crude or Bren
 
 ## Cite
 
-U.S. Energy Information Administration (EIA). Natural Gas Spot and Futures Prices (NYMEX), daily; Spot Prices for Crude Oil and Petroleum Products, daily. Via the Energy Research Warehouse (ERW), table `eia_fuel_spot_prices`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+U.S. Energy Information Administration (EIA). Natural Gas Spot and Futures Prices (NYMEX), daily; Spot Prices for Crude Oil and Petroleum Products, daily. Via the Energy Research Warehouse (ERW), table `eia_fuel_spot_prices`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

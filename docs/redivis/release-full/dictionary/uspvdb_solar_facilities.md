@@ -21,7 +21,7 @@ One large-scale solar photovoltaic facility in the USGS U.S. Large-Scale Solar P
 
 ## Cite
 
-U.S. Geological Survey (USGS), with LBNL. U.S. Large-Scale Solar Photovoltaic Database (API v1). Via the Energy Research Warehouse (ERW), table `uspvdb_solar_facilities`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+U.S. Geological Survey (USGS), with LBNL. U.S. Large-Scale Solar Photovoltaic Database (API v1). Via the Energy Research Warehouse (ERW), table `uspvdb_solar_facilities`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

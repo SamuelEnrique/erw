@@ -21,7 +21,7 @@ One hour's mean power of one of Belgium's public net production types, its load,
 
 ## Cite
 
-Energy-Charts.info (Fraunhofer ISE). Public net electricity production, Belgium (API public_power). Via the Energy Research Warehouse (ERW), table `energy_charts_belgium_hourly`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Energy-Charts.info (Fraunhofer ISE). Public net electricity production, Belgium (API public_power). Via the Energy Research Warehouse (ERW), table `energy_charts_belgium_hourly`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

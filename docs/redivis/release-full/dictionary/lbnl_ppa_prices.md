@@ -21,7 +21,7 @@ One wind or PV-only solar power purchase agreement in Berkeley Lab's wind (2026 
 
 ## Cite
 
-Lawrence Berkeley National Laboratory (Berkeley Lab). Land-Based Wind Energy Technology Data Update; Utility-Scale Solar Data Update (PPA prices). Via the Energy Research Warehouse (ERW), table `lbnl_ppa_prices`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Lawrence Berkeley National Laboratory (Berkeley Lab). Land-Based Wind Energy Technology Data Update; Utility-Scale Solar Data Update (PPA prices). Via the Energy Research Warehouse (ERW), table `lbnl_ppa_prices`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

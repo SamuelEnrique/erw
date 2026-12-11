@@ -21,7 +21,7 @@ One cell of EIA-860M's planned generators (balancing authority, state, energy so
 
 ## Cite
 
-Energy Research Warehouse (ERW), derived. EIA-860M's generator pipeline by grid and its monthly moves (docs/methods/generator_pipeline_by_grid.md). Via the Energy Research Warehouse (ERW), table `generator_pipeline_by_grid`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Energy Research Warehouse (ERW), derived. EIA-860M's generator pipeline by grid and its monthly moves (docs/methods/generator_pipeline_by_grid.md). Via the Energy Research Warehouse (ERW), table `generator_pipeline_by_grid`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

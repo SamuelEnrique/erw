@@ -21,7 +21,7 @@ One Wednesday's value of one Swiss electricity balance item (generation by type,
 
 ## Cite
 
-Swiss Federal Office of Energy (SFOE). ENSTAT: Wochenstatistik Elektrizitaetsbilanz (weekly electricity balance, Wednesdays). Via the Energy Research Warehouse (ERW), table `bfe_ch_electricity_wednesdays`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Swiss Federal Office of Energy (SFOE). ENSTAT: Wochenstatistik Elektrizitaetsbilanz (weekly electricity balance, Wednesdays). Via the Energy Research Warehouse (ERW), table `bfe_ch_electricity_wednesdays`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

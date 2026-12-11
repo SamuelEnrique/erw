@@ -21,7 +21,7 @@ One owner's share of one jointly owned generator, from Form EIA-860's owner sche
 
 ## Cite
 
-U.S. Energy Information Administration (EIA). Form EIA-860 Annual Electric Generator Report, the owners of jointly owned generators. Via the Energy Research Warehouse (ERW), table `eia860_generator_owners`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+U.S. Energy Information Administration (EIA). Form EIA-860 Annual Electric Generator Report, the owners of jointly owned generators. Via the Energy Research Warehouse (ERW), table `eia860_generator_owners`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

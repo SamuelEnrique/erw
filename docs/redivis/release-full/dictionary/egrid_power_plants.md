@@ -21,7 +21,7 @@ One US power plant of eGRID2023 (data year 2023): its capacity, generation, emis
 
 ## Cite
 
-U.S. Environmental Protection Agency (EPA). Emissions & Generation Resource Integrated Database (eGRID). Via the Energy Research Warehouse (ERW), table `egrid_power_plants`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+U.S. Environmental Protection Agency (EPA). Emissions & Generation Resource Integrated Database (eGRID). Via the Energy Research Warehouse (ERW), table `egrid_power_plants`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

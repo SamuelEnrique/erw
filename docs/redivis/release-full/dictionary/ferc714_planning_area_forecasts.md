@@ -21,7 +21,7 @@ One planning area's forecast of one figure (summer peak, winter peak or net ener
 
 ## Cite
 
-Catalyst Cooperative (PUDL), from FERC Form 714. FERC Form 714, Part 3, Schedule 2: planning area demand forecasts (PUDL core table, stable release). Via the Energy Research Warehouse (ERW), table `ferc714_planning_area_forecasts`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Catalyst Cooperative (PUDL), from FERC Form 714. FERC Form 714, Part 3, Schedule 2: planning area demand forecasts (PUDL core table, stable release). Via the Energy Research Warehouse (ERW), table `ferc714_planning_area_forecasts`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

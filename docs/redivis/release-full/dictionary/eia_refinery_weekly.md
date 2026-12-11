@@ -21,7 +21,7 @@ One week's refinery input of one product, operable capacity or utilization in th
 
 ## Cite
 
-U.S. Energy Information Administration (EIA). Weekly Petroleum Status Report, refinery inputs and utilization (API v2). Via the Energy Research Warehouse (ERW), table `eia_refinery_weekly`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+U.S. Energy Information Administration (EIA). Weekly Petroleum Status Report, refinery inputs and utilization (API v2). Via the Energy Research Warehouse (ERW), table `eia_refinery_weekly`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

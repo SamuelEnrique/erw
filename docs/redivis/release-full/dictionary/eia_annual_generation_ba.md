@@ -21,7 +21,7 @@ One balancing authority's year of net generation, storage net generation or plan
 
 ## Cite
 
-U.S. Energy Information Administration (EIA). Form EIA-923 Power Plant Operations Report, annual files (net generation by plant, summed by balancing authority). Via the Energy Research Warehouse (ERW), table `eia_annual_generation_ba`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+U.S. Energy Information Administration (EIA). Form EIA-923 Power Plant Operations Report, annual files (net generation by plant, summed by balancing authority). Via the Energy Research Warehouse (ERW), table `eia_annual_generation_ba`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

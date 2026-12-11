@@ -21,7 +21,7 @@ One state's count of public and private (non-residential) electric vehicle charg
 
 ## Cite
 
-U.S. Department of Energy (DOE). Historical Alternative Fueling Station Counts (EV charging stations and ports by state). Via the Energy Research Warehouse (ERW), table `afdc_ev_charging_state_annual`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+U.S. Department of Energy (DOE). Historical Alternative Fueling Station Counts (EV charging stations and ports by state). Via the Energy Research Warehouse (ERW), table `afdc_ev_charging_state_annual`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

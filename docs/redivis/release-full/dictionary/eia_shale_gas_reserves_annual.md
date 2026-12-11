@@ -21,7 +21,7 @@ One year's shale gas proved reserves, reserves-based production, or a change in 
 
 ## Cite
 
-U.S. Energy Information Administration (EIA). U.S. Crude Oil and Natural Gas Proved Reserves, shale gas (API v2). Via the Energy Research Warehouse (ERW), table `eia_shale_gas_reserves_annual`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+U.S. Energy Information Administration (EIA). U.S. Crude Oil and Natural Gas Proved Reserves, shale gas (API v2). Via the Energy Research Warehouse (ERW), table `eia_shale_gas_reserves_annual`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

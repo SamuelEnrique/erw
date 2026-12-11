@@ -21,7 +21,7 @@ One area's value of one supply or demand line for one fuel in one year, from Sta
 
 ## Cite
 
-Statistics Canada. Table 25-10-0029-01, Supply and demand of primary and secondary energy in terajoules, annual. Via the Energy Research Warehouse (ERW), table `statcan_energy_balance_annual`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Statistics Canada. Table 25-10-0029-01, Supply and demand of primary and secondary energy in terajoules, annual. Via the Energy Research Warehouse (ERW), table `statcan_energy_balance_annual`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

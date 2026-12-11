@@ -21,7 +21,7 @@ One balancing authority's or one EIA region's estimated CO2 emissions, generated
 
 ## Cite
 
-EIA. Via the Energy Research Warehouse (ERW), table `eia930_more_emissions`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+EIA. Via the Energy Research Warehouse (ERW), table `eia930_more_emissions`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

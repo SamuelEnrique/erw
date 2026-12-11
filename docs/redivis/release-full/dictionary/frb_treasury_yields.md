@@ -21,7 +21,7 @@ One US Treasury maturity's market yield at constant maturity for one business da
 
 ## Cite
 
-Board of Governors of the Federal Reserve System. H.15 Selected Interest Rates: market yield on U.S. Treasury securities at constant maturity, the Data Download Program's package Treasury Constant Maturities (daily). Via the Energy Research Warehouse (ERW), table `frb_treasury_yields`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Board of Governors of the Federal Reserve System. H.15 Selected Interest Rates: market yield on U.S. Treasury securities at constant maturity, the Data Download Program's package Treasury Constant Maturities (daily). Via the Energy Research Warehouse (ERW), table `frb_treasury_yields`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

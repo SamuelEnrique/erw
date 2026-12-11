@@ -21,7 +21,7 @@ One month's crude oil imports from one country of origin to one destination (ref
 
 ## Cite
 
-U.S. Energy Information Administration (EIA). Company Level Imports, crude oil imports by country to destination (API v2, Form EIA-814). Via the Energy Research Warehouse (ERW), table `eia_crude_imports_detail_monthly`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+U.S. Energy Information Administration (EIA). Company Level Imports, crude oil imports by country to destination (API v2, Form EIA-814). Via the Energy Research Warehouse (ERW), table `eia_crude_imports_detail_monthly`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

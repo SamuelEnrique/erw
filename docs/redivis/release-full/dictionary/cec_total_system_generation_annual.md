@@ -21,7 +21,7 @@ One year's California in-state generation, or imports from the Northwest or Sout
 
 ## Cite
 
-California Energy Commission (CEC). Total System Electric Generation (Energy Almanac), the workbook of all years with totals. Via the Energy Research Warehouse (ERW), table `cec_total_system_generation_annual`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+California Energy Commission (CEC). Total System Electric Generation (Energy Almanac), the workbook of all years with totals. Via the Energy Research Warehouse (ERW), table `cec_total_system_generation_annual`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

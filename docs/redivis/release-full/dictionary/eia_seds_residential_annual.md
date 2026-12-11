@@ -21,7 +21,7 @@ One state's (or the nation's) yearly figure for the residential sector from EIA'
 
 ## Cite
 
-U.S. Energy Information Administration (EIA). State Energy Data System (API v2): the residential sector's expenditures, consumption and price, and population. Via the Energy Research Warehouse (ERW), table `eia_seds_residential_annual`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+U.S. Energy Information Administration (EIA). State Energy Data System (API v2): the residential sector's expenditures, consumption and price, and population. Via the Energy Research Warehouse (ERW), table `eia_seds_residential_annual`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

@@ -21,7 +21,7 @@ One location's monthly average cost of coal or natural gas delivered to the elec
 
 ## Cite
 
-U.S. Energy Information Administration (EIA). Electric power operational data: receipts and cost of fossil fuels (Form EIA-923). Via the Energy Research Warehouse (ERW), table `eia_power_plant_fuel_costs`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+U.S. Energy Information Administration (EIA). Electric power operational data: receipts and cost of fossil fuels (Form EIA-923). Via the Energy Research Warehouse (ERW), table `eia_power_plant_fuel_costs`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

@@ -21,7 +21,7 @@ The output of the batteries on CAISO's grid (all, standalone or hybrid) over one
 
 ## Cite
 
-California ISO (CAISO). Today's Outlook: batteries trend (storage.csv history). Via the Energy Research Warehouse (ERW), table `caiso_battery_storage`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+California ISO (CAISO). Today's Outlook: batteries trend (storage.csv history). Via the Energy Research Warehouse (ERW), table `caiso_battery_storage`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

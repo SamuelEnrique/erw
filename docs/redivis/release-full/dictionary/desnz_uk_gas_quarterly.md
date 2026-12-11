@@ -21,7 +21,7 @@ One line of the UK's natural gas balance (supply, demand and the consuming secto
 
 ## Cite
 
-UK Department for Energy Security and Net Zero (DESNZ). Energy Trends section 4: gas (table ET 4.1, natural gas supply and consumption). Via the Energy Research Warehouse (ERW), table `desnz_uk_gas_quarterly`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+UK Department for Energy Security and Net Zero (DESNZ). Energy Trends section 4: gas (table ET 4.1, natural gas supply and consumption). Via the Energy Research Warehouse (ERW), table `desnz_uk_gas_quarterly`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

@@ -21,7 +21,7 @@ One generating unit (a generator, or a boiler carrying the unit's capacity) of E
 
 ## Cite
 
-U.S. Environmental Protection Agency (EPA). National Electric Energy Data System (NEEDS) for the 2025 Reference Case. Via the Energy Research Warehouse (ERW), table `epa_needs_units`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+U.S. Environmental Protection Agency (EPA). National Electric Energy Data System (NEEDS) for the 2025 Reference Case. Via the Energy Research Warehouse (ERW), table `epa_needs_units`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

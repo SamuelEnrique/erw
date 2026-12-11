@@ -21,7 +21,7 @@ One European country's (or EU aggregate's) hard coal imports from one partner in
 
 ## Cite
 
-Eurostat (Statistical Office of the European Union). Solid fossil fuels imports (nrg_ti_sff), hard coal by partner. Via the Energy Research Warehouse (ERW), table `eurostat_hard_coal_imports_annual`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Eurostat (Statistical Office of the European Union). Solid fossil fuels imports (nrg_ti_sff), hard coal by partner. Via the Energy Research Warehouse (ERW), table `eurostat_hard_coal_imports_annual`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

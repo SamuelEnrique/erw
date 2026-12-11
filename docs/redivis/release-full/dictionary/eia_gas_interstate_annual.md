@@ -21,7 +21,7 @@ One year's natural gas movement between a pair of areas (states, the federal Gul
 
 ## Cite
 
-U.S. Energy Information Administration (EIA). Natural Gas Annual, interstate movements (API v2). Via the Energy Research Warehouse (ERW), table `eia_gas_interstate_annual`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+U.S. Energy Information Administration (EIA). Natural Gas Annual, interstate movements (API v2). Via the Energy Research Warehouse (ERW), table `eia_gas_interstate_annual`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

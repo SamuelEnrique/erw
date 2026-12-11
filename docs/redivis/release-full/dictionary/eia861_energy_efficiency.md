@@ -21,7 +21,7 @@ One utility's figure for its energy efficiency programs (savings, costs or avera
 
 ## Cite
 
-U.S. Energy Information Administration (EIA). Form EIA-861 Annual Electric Power Industry Report, energy efficiency. Via the Energy Research Warehouse (ERW), table `eia861_energy_efficiency`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+U.S. Energy Information Administration (EIA). Form EIA-861 Annual Electric Power Industry Report, energy efficiency. Via the Energy Research Warehouse (ERW), table `eia861_energy_efficiency`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

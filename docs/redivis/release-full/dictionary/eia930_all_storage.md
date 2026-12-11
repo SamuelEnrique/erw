@@ -21,7 +21,7 @@ One balancing authority's (or the Lower 48's) battery storage net generation (EI
 
 ## Cite
 
-U.S. Energy Information Administration (EIA). Form EIA-930, Hourly Electric Grid Monitor: hourly net generation by energy source. Via the Energy Research Warehouse (ERW), table `eia930_all_storage`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+U.S. Energy Information Administration (EIA). Form EIA-930, Hourly Electric Grid Monitor: hourly net generation by energy source. Via the Energy Research Warehouse (ERW), table `eia930_all_storage`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

@@ -21,7 +21,7 @@ One series of EIA's Annual Energy Outlook 2026 electricity Tables 8 and 9 (capac
 
 ## Cite
 
-U.S. Energy Information Administration (EIA). Annual Energy Outlook (API v2, Tables 8 and 9). Via the Energy Research Warehouse (ERW), table `eia_aeo_electricity`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+U.S. Energy Information Administration (EIA). Annual Energy Outlook (API v2, Tables 8 and 9). Via the Energy Research Warehouse (ERW), table `eia_aeo_electricity`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

@@ -21,7 +21,7 @@ One known fault in a source's data, as the ERW's register of faults records it.
 
 ## Cite
 
-Energy Research Warehouse (ERW), derived. Known faults in source data: the register of what each publisher's data holds that is wrong, missing, shifted or impossible (docs/methods/known_data_faults.md). Via the Energy Research Warehouse (ERW), table `known_data_faults`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Energy Research Warehouse (ERW), derived. Known faults in source data: the register of what each publisher's data holds that is wrong, missing, shifted or impossible (docs/methods/known_data_faults.md). Via the Energy Research Warehouse (ERW), table `known_data_faults`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

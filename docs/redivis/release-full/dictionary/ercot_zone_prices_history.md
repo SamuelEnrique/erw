@@ -21,7 +21,7 @@ ERCOT's settlement point price at one load zone for one interval of one operatin
 
 ## Cite
 
-Electric Reliability Council of Texas (ERCOT). Historical DAM Load Zone and Hub Prices; Historical RTM Load Zone and Hub Prices. Via the Energy Research Warehouse (ERW), table `ercot_zone_prices_history`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Electric Reliability Council of Texas (ERCOT). Historical DAM Load Zone and Hub Prices; Historical RTM Load Zone and Hub Prices. Via the Energy Research Warehouse (ERW), table `ercot_zone_prices_history`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

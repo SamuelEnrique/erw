@@ -21,7 +21,7 @@ One county chosen for one EIA region's weather, with its weight in the region an
 
 ## Cite
 
-Energy Research Warehouse. Counties and stations of EIA's regions. Via the Energy Research Warehouse (ERW), table `noaa_region_stations`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Energy Research Warehouse. Counties and stations of EIA's regions. Via the Energy Research Warehouse (ERW), table `noaa_region_stations`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

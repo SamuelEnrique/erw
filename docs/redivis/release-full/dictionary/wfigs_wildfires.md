@@ -21,7 +21,7 @@ One wildfire of 1,000 acres or more discovered from 2015, from NIFC's WFIGS Inci
 
 ## Cite
 
-National Interagency Fire Center (NIFC). Wildland Fire Interagency Geospatial Services (WFIGS): Incident Locations. Via the Energy Research Warehouse (ERW), table `wfigs_wildfires`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+National Interagency Fire Center (NIFC). Wildland Fire Interagency Geospatial Services (WFIGS): Incident Locations. Via the Energy Research Warehouse (ERW), table `wfigs_wildfires`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

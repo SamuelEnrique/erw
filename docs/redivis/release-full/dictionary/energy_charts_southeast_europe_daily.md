@@ -21,7 +21,7 @@ One UTC day's energy of one of Hungary's, Romania's, Greece's or Bulgaria's publ
 
 ## Cite
 
-Energy-Charts.info (Fraunhofer ISE). Public net electricity production, Hungary, Romania, Greece and Bulgaria (API public_power). Via the Energy Research Warehouse (ERW), table `energy_charts_southeast_europe_daily`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Energy-Charts.info (Fraunhofer ISE). Public net electricity production, Hungary, Romania, Greece and Bulgaria (API public_power). Via the Energy Research Warehouse (ERW), table `energy_charts_southeast_europe_daily`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

@@ -21,7 +21,7 @@ One daily summary of ERCOT's hourly day-ahead clearing prices for capacity of on
 
 ## Cite
 
-Energy Research Warehouse (ERW), derived. ERCOT reserve prices by day and by month (docs/methods/ercot_as_prices_rollup.md). Via the Energy Research Warehouse (ERW), table `ercot_as_prices_daily`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Energy Research Warehouse (ERW), derived. ERCOT reserve prices by day and by month (docs/methods/ercot_as_prices_rollup.md). Via the Energy Research Warehouse (ERW), table `ercot_as_prices_daily`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

@@ -21,7 +21,7 @@ One EIA-930 sub-region's value of one demand measure (peak, average, energy, hou
 
 ## Cite
 
-Energy Research Warehouse (ERW), derived. Every EIA-930 sub-region's peak and average demand by year (docs/methods/subregion_demand_growth.md). Via the Energy Research Warehouse (ERW), table `subregion_demand_growth`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Energy Research Warehouse (ERW), derived. Every EIA-930 sub-region's peak and average demand by year (docs/methods/subregion_demand_growth.md). Via the Energy Research Warehouse (ERW), table `subregion_demand_growth`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

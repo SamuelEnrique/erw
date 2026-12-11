@@ -21,7 +21,7 @@ One month's natural gas imports or exports through one route (pipeline with Cana
 
 ## Cite
 
-U.S. Energy Information Administration (EIA). U.S. Natural Gas Exports and Re-Exports by Point of Exit; U.S. Natural Gas Imports by Point of Entry. Via the Energy Research Warehouse (ERW), table `eia_gas_trade_monthly`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+U.S. Energy Information Administration (EIA). U.S. Natural Gas Exports and Re-Exports by Point of Exit; U.S. Natural Gas Imports by Point of Entry. Via the Energy Research Warehouse (ERW), table `eia_gas_trade_monthly`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

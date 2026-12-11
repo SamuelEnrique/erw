@@ -21,7 +21,7 @@ One year's figure from EIA's Electric Power Annual chapter 8 (tables 8.1 to 8.4)
 
 ## Cite
 
-U.S. Energy Information Administration (EIA). Electric Power Annual, chapter 8 (heat rates, revenue and expenses). Via the Energy Research Warehouse (ERW), table `eia_power_costs_annual`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+U.S. Energy Information Administration (EIA). Electric Power Annual, chapter 8 (heat rates, revenue and expenses). Via the Energy Research Warehouse (ERW), table `eia_power_costs_annual`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

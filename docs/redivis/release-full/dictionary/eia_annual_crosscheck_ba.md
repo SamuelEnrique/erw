@@ -21,7 +21,7 @@ One balancing authority's (or the Lower 48's) year of EIA-930's hourly net gener
 
 ## Cite
 
-Energy Research Warehouse (ERW), derived. Cross-check of EIA-930's hourly sums against EIA-923's annual net generation by balancing authority (session 323). Via the Energy Research Warehouse (ERW), table `eia_annual_crosscheck_ba`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Energy Research Warehouse (ERW), derived. Cross-check of EIA-930's hourly sums against EIA-923's annual net generation by balancing authority (session 323). Via the Energy Research Warehouse (ERW), table `eia_annual_crosscheck_ba`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

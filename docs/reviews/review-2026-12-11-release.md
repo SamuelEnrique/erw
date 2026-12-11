@@ -1,4 +1,4 @@
-**To release: open https://stanford.redivis.com/datasets/b9wm-3hb080mtm signed in as an editor of Data Pages, switch to the draft (`next`), paste [`docs/redivis/release-full/README.md`](../redivis/release-full/README.md) into the dataset's description, read the draft's changes against v1.0, press Release. Left for you: the two license rulings below (section D), the authors of `CITATION.cff`, and {UNSETTLED} tables whose license is not settled.**
+**To release: open https://stanford.redivis.com/datasets/b9wm-3hb080mtm signed in as an editor of Data Pages, switch to the draft (`next`), paste [`docs/redivis/release-full/README.md`](../redivis/release-full/README.md) (2,703 characters) into the dataset's description, read the draft's changes against v1.0, press Release. Left for you: the two license rulings below (section D), the authors of `CITATION.cff`, and 59 tables whose license is not settled.**
 
 # The first full release of the public record, staged (chain 885, desktop window 4, 11 December 2026)
 
@@ -7,8 +7,8 @@ Nothing was released. Nothing a visitor sees changed: documents only on main, ea
 ## A. What is in the draft
 
 - **The dataset:** Stanford's Data Pages, `datapages.erw:b9wm`, DOI [10.57761/4f55-6d55](https://doi.org/10.57761/4f55-6d55). Today's released version, v1.0, holds one table (the EIA-930 starter). Its description on Redivis is empty.
-- **The draft now holds {DRAFT_TABLES} tables, {DRAFT_GB} GB:**
-  - **{N_PUBLIC} tables of the warehouse:** every table whose license verdict in `docs/licenses.md` is public, {N_ROWS} rows.
+- **The draft now holds 546 tables, 35.49 GB:**
+  - **542 tables of the warehouse:** every table whose license verdict in `docs/licenses.md` is public, 171,770,566 rows.
   - The v1.0 starter table, unchanged.
   - Three metadata tables: `erw_coverage`, `erw_sources`, `erw_headers`.
 - **Each table's description on Redivis** says what a row is, its units, its span, its rows (and that they were checked), the days it was read from its source, its source, its license and verdict, how to cite it, and links to its method note and its dictionary. Its columns carry the codebook's labels.
@@ -19,11 +19,11 @@ Nothing was released. Nothing a visitor sees changed: documents only on main, ea
 
 ## B. How it was checked against the warehouse
 
-- **Rows on Redivis:** for all {N_PUBLIC} tables, the rows in the draft equal the staged file's rows. That is Redivis's own count, from the draft's listing after every upload had finished.
-- **Validator:** every file sent today passed it first ({N_SENT} of {N_SENT}, exit 0). The {N_SAME} tables not sent are byte for byte the files already in the draft (sha256 of the data against the Stanford record).
+- **Rows on Redivis:** for all 542 tables, the rows in the draft equal the staged file's rows. That is Redivis's own count, from the draft's listing after every upload had finished.
+- **Validator:** every file sent today passed it first (199 of 199, exit 0). The 343 tables not sent are byte for byte the files already in the draft (sha256 of the data against the Stanford record).
 - **Against `coverage.csv` on main:**
-  - {N_EQ} tables hold coverage's row count.
-  - **{N_NEWER} hold more rows.** They are the data machine's newer runs, not yet recorded in coverage: its daily run of 10 to 11 December stopped at `dm_predict` (19:19 UTC) with its files uncommitted. Each is named in `tables.csv` (column `check`).
+  - 495 tables hold coverage's row count.
+  - **47 come from a later run on the data machine** that coverage does not record yet (43 hold more rows, 4 fewer: `caiso_tie_flows_5min`, `equity_fundamentals_quarterly`, `equity_universe`, `predict_demand_backtest`): its daily run of 10 to 11 December stopped at `dm_predict` (19:19 UTC) with its files uncommitted. Each is named in `tables.csv` (column `check`).
   - Five tables were older on this machine than GitHub's daily run of today. They were rebuilt from the archive as of the run coverage describes (`20261211T161326Z-github`), so their rows equal coverage's: `carbon_intensity_daily`, `_hourly` and `_monthly`, `eia930_all_emissions` and `grid_network_links`.
 - **Read dates:** each table's first and last `retrieved_at`, and its header's Retrieved line, are in `tables.csv` and in its dictionary.
 
@@ -32,12 +32,12 @@ Nothing was released. Nothing a visitor sees changed: documents only on main, ea
 - [`docs/redivis/release-full/`](../redivis/release-full/):
   - `README.md`: the dataset description to paste.
   - `tables.csv`: one row a table: description, units, span, three row counts and the check, read dates, source, license line and verdict, method, citation, and the text set on Redivis.
-  - `variables.csv`: the data dictionary, {N_VARLINES} lines: every column with its label, unit and description, and every value of `variable` with its unit and rows.
-  - `dictionary/<table>.md`: the same, one page a table ({N_PUBLIC} pages).
-  - `held.csv`: the {N_HELD} tables not in the release, each with its reason.
+  - `variables.csv`: the data dictionary, 15,976 lines: every column with its label, unit and description, and every value of `variable` with its unit and rows.
+  - `dictionary/<table>.md`: the same, one page a table (542 pages).
+  - `held.csv`: the 176 tables not in the release, each with its reason.
 - `CITATION.cff` at the repository's root: the dataset, its DOI and the Redivis address. It has no license field (section D).
 - **A citation line per table:** `tables.csv`, column `citation`, and each table's dictionary. An example:
-  > {EXAMPLE_CITE}
+  > U.S. Energy Information Administration (EIA). Gasoline and Diesel Fuel Update (retail prices). Via the Energy Research Warehouse (ERW), table `eia_retail_fuel_prices`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
 - The code is on `wip/c885-release`, not landed:
   - `warehouse/redivis/stage_full.py`: the uploads in batches, the proof, the removals, the metadata, the descriptions.
   - `warehouse/redivis/release_full.py`: the scan, the package and the check.
@@ -49,7 +49,7 @@ Today the repository has no license. Its code is under copyright with no grant: 
 The ruling covers only what the ERW makes itself:
 
 - **The code.**
-- **The ERW's own work in the data:** {N_DERIVED} of the {N_PUBLIC} tables are derived (computed by the ERW from its own tables), and five are extracted by a model. Add the codebook, the method notes and the metadata tables.
+- **The ERW's own work in the data:** 75 of the 542 tables are derived (computed by the ERW from its own tables), and five are extracted by a model. Add the codebook, the method notes and the metadata tables.
 
 A license on the ERW's part cannot change a source's terms: a reader follows both.
 
@@ -91,11 +91,11 @@ The release can go before the ruling. Its tables then carry their sources' terms
 
 ## F. What is left, and why
 
-- **{UNSETTLED} unsettled tables** stay out until their licenses are settled:
+- **59 unsettled tables** stay out until their licenses are settled:
   - 50 whose publishers' terms ask for written permission (ISO-NE, MISO, NYISO, the news publishers);
   - 9 whose publishers have not been read: the large-load rules and tariffs, and `usace_nid_dams`.
   - 117 internal tables never go.
-- **The newer rows:** {N_NEWER} tables hold rows coverage does not record yet. If you would rather the release hold exactly coverage's rows, the data machine's daily run must commit first; then send those tables again:
+- **The later runs:** 47 tables hold rows coverage does not record yet. If you would rather the release hold exactly coverage's rows, the data machine's daily run must commit first; then send those tables again:
 
   ```
   python warehouse/redivis/stage_full.py send --list <the tables> --dir warehouse/output

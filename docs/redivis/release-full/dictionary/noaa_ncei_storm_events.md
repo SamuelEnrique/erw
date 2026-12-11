@@ -21,7 +21,7 @@ One storm event of a type that takes power lines down or strains the grid (wind,
 
 ## Cite
 
-National Oceanic and Atmospheric Administration (NOAA), National Centers for Environmental Information (NCEI). Storm Events Database, bulk details files. Via the Energy Research Warehouse (ERW), table `noaa_ncei_storm_events`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+National Oceanic and Atmospheric Administration (NOAA), National Centers for Environmental Information (NCEI). Storm Events Database, bulk details files. Via the Energy Research Warehouse (ERW), table `noaa_ncei_storm_events`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

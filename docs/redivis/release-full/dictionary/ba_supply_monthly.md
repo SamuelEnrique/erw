@@ -21,7 +21,7 @@ One balancing authority's (or one of its ties to a neighbour's) value of one sup
 
 ## Cite
 
-Energy Research Warehouse (ERW), derived. Who supplies a grid: net imports by neighbour and month (docs/methods/grid_network.md). Via the Energy Research Warehouse (ERW), table `ba_supply_monthly`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Energy Research Warehouse (ERW), derived. Who supplies a grid: net imports by neighbour and month (docs/methods/grid_network.md). Via the Energy Research Warehouse (ERW), table `ba_supply_monthly`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

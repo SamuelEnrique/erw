@@ -21,7 +21,7 @@ One wind generator from Form EIA-860's wind schedule (3_2) for data year 2025, s
 
 ## Cite
 
-U.S. Energy Information Administration (EIA). Form EIA-860 Annual Electric Generator Report, wind generators' details. Via the Energy Research Warehouse (ERW), table `eia860_wind_generators`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+U.S. Energy Information Administration (EIA). Form EIA-860 Annual Electric Generator Report, wind generators' details. Via the Energy Research Warehouse (ERW), table `eia860_wind_generators`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

@@ -21,7 +21,7 @@ One month's value of one line of Norway's electricity balance (generation by sou
 
 ## Cite
 
-Statistics Norway (SSB). Table 14091: Electricity balance (MWh). Via the Energy Research Warehouse (ERW), table `ssb_norway_electricity_monthly`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Statistics Norway (SSB). Table 14091: Electricity balance (MWh). Via the Energy Research Warehouse (ERW), table `ssb_norway_electricity_monthly`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

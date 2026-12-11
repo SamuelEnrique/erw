@@ -21,7 +21,7 @@ One European country's (or EU aggregate's) net electricity capacity of one renew
 
 ## Cite
 
-Eurostat (Statistical Office of the European Union). Electricity production capacities for renewables and wastes (nrg_inf_epcrw). Via the Energy Research Warehouse (ERW), table `eurostat_renewable_capacity_annual`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Eurostat (Statistical Office of the European Union). Electricity production capacities for renewables and wastes (nrg_inf_epcrw). Via the Energy Research Warehouse (ERW), table `eurostat_renewable_capacity_annual`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

@@ -21,7 +21,7 @@ One placed ERCOT resource node with the transmission project phases of ERCOT's T
 
 ## Cite
 
-Energy Research Warehouse (ERW), derived. ERCOT's TPIT projects by a resource node's county (docs/methods/ercot_node_transmission.md). Via the Energy Research Warehouse (ERW), table `ercot_node_transmission`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Energy Research Warehouse (ERW), derived. ERCOT's TPIT projects by a resource node's county (docs/methods/ercot_node_transmission.md). Via the Energy Research Warehouse (ERW), table `ercot_node_transmission`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

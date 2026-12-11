@@ -21,7 +21,7 @@ One Texas Railroad Commission lease's reported production of oil, casinghead gas
 
 ## Cite
 
-Railroad Commission of Texas (RRC). Production Data Query dump (PDQ_DSV.zip). Via the Energy Research Warehouse (ERW), table `rrc_lease_production_monthly`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Railroad Commission of Texas (RRC). Production Data Query dump (PDQ_DSV.zip). Via the Energy Research Warehouse (ERW), table `rrc_lease_production_monthly`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

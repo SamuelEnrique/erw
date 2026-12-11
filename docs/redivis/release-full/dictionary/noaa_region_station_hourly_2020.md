@@ -21,7 +21,7 @@ The temperature at one station chosen for EIA's regions' weather in one UTC hour
 
 ## Cite
 
-NOAA National Centers for Environmental Information. ISD-Lite (Integrated Surface Database, hourly). Via the Energy Research Warehouse (ERW), table `noaa_region_station_hourly_2020`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+NOAA National Centers for Environmental Information. ISD-Lite (Integrated Surface Database, hourly). Via the Energy Research Warehouse (ERW), table `noaa_region_station_hourly_2020`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

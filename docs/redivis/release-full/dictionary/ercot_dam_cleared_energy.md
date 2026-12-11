@@ -21,7 +21,7 @@ The energy bought in ERCOT's day-ahead market in one delivery hour, summed over 
 
 ## Cite
 
-Electric Reliability Council of Texas (ERCOT). NP4-192-CD, DAM Total Energy Purchased. Via the Energy Research Warehouse (ERW), table `ercot_dam_cleared_energy`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Electric Reliability Council of Texas (ERCOT). NP4-192-CD, DAM Total Energy Purchased. Via the Energy Research Warehouse (ERW), table `ercot_dam_cleared_energy`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

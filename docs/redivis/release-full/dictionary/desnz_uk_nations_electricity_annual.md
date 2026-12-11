@@ -21,7 +21,7 @@ One item of the electricity generation by fuel or the supply balance of the UK o
 
 ## Cite
 
-UK Department for Energy Security and Net Zero (DESNZ). Electricity generation and supply in Scotland, Wales, Northern Ireland and England, 2004 to 2025: data tables (Energy Trends, September 2026). Via the Energy Research Warehouse (ERW), table `desnz_uk_nations_electricity_annual`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+UK Department for Energy Security and Net Zero (DESNZ). Electricity generation and supply in Scotland, Wales, Northern Ireland and England, 2004 to 2025: data tables (Energy Trends, September 2026). Via the Energy Research Warehouse (ERW), table `desnz_uk_nations_electricity_annual`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

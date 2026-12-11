@@ -21,7 +21,7 @@ One month's wind or solar curtailment figure (in all, or by reason) or wind and 
 
 ## Cite
 
-Energy Research Warehouse (ERW), derived. Curtailment by ISO, monthly (docs/methods/curtailment.md). Via the Energy Research Warehouse (ERW), table `iso_curtailment_monthly`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Energy Research Warehouse (ERW), derived. Curtailment by ISO, monthly (docs/methods/curtailment.md). Via the Energy Research Warehouse (ERW), table `iso_curtailment_monthly`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

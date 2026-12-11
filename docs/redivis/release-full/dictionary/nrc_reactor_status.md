@@ -21,7 +21,7 @@ One US power reactor's power level on one day, as the NRC's Power Reactor Status
 
 ## Cite
 
-U.S. Nuclear Regulatory Commission (NRC). Power Reactor Status Reports (daily). Via the Energy Research Warehouse (ERW), table `nrc_reactor_status`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+U.S. Nuclear Regulatory Commission (NRC). Power Reactor Status Reports (daily). Via the Energy Research Warehouse (ERW), table `nrc_reactor_status`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

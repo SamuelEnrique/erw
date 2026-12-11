@@ -21,7 +21,7 @@ One Brazilian central generation plant in ANEEL's SIGA register (operating, unde
 
 ## Cite
 
-Agencia Nacional de Energia Eletrica (ANEEL). SIGA - Sistema de Informacoes de Geracao da ANEEL (generation plants, open data portal, monthly CSV). Via the Energy Research Warehouse (ERW), table `aneel_siga_plants`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Agencia Nacional de Energia Eletrica (ANEEL). SIGA - Sistema de Informacoes de Geracao da ANEEL (generation plants, open data portal, monthly CSV). Via the Energy Research Warehouse (ERW), table `aneel_siga_plants`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

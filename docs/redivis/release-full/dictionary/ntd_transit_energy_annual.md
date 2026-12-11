@@ -21,7 +21,7 @@ One transit agency's fuel or energy used by one mode and type of service in one 
 
 ## Cite
 
-U.S. Department of Transportation, Federal Transit Administration (FTA). 2022 - 2025 NTD Annual Data - Fuel and Energy. Via the Energy Research Warehouse (ERW), table `ntd_transit_energy_annual`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+U.S. Department of Transportation, Federal Transit Administration (FTA). 2022 - 2025 NTD Annual Data - Fuel and Energy. Via the Energy Research Warehouse (ERW), table `ntd_transit_energy_annual`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

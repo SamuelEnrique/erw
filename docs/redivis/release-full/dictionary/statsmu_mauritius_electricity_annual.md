@@ -21,7 +21,7 @@ One year's value of one Mauritius electricity measure (generation by source, ren
 
 ## Cite
 
-Statistics Mauritius. Economic and Social Indicators, Energy and Water Statistics (2023 and 2025 editions), Tables 1, 7 and 8. Via the Energy Research Warehouse (ERW), table `statsmu_mauritius_electricity_annual`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Statistics Mauritius. Economic and Social Indicators, Energy and Water Statistics (2023 and 2025 editions), Tables 1, 7 and 8. Via the Energy Research Warehouse (ERW), table `statsmu_mauritius_electricity_annual`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

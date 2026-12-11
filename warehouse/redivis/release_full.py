@@ -158,7 +158,7 @@ def file_run(s):
 def cite_line(y, t):
     base = clean(y.get("cite") or f"Energy Research Warehouse (ERW). Via the Energy Research Warehouse (ERW), table `{t}`.")
     base = base.rstrip(".")
-    return f"{base}, Redivis dataset `{DATASET}`, {VERSION} (released <date of the click>), https://doi.org/{DOI}."
+    return f"{base}, Redivis dataset `{DATASET}`, version {VERSION}, https://doi.org/{DOI}."
 
 
 def build(scan_path, listing_path):
@@ -348,7 +348,9 @@ def readme(tables, held, variables):
     n_rows = sum(int(r["rows_file"]) for r in tables)
     internal = sum(1 for h in held if h["erw_verdict"] == "internal")
     unsettled = len(held) - internal
-    newer = sum(1 for r in tables if "later run on this machine" in r["check"])
+    later = [r for r in tables if "later run on this machine" in r["check"]]
+    newer = len(later)
+    fewer = sum(1 for r in later if int(r["rows_file"]) < int(r["rows_coverage"]))
     return "\n".join([
         f"# Energy Research Warehouse (ERW), {VERSION}: the first full release of the public record",
         "",
@@ -376,16 +378,18 @@ def readme(tables, held, variables):
         "## How it was checked",
         "",
         f"- Every table's rows in the draft equal its staged file's rows (Redivis's own count, read from the draft's listing).",
-        f"- Every staged file passed the ERW validator (`warehouse/validate/erw_validate.py`) before it was sent.",
+        "- Every file sent to the draft passed the ERW validator (`warehouse/validate/erw_validate.py`) first; a table not "
+        "sent again is byte for byte the file already in the draft (the sha256 of its data, warehouse/metadata/"
+        "redivis_uploads_stanford.csv).",
         f"- Against the warehouse's record (`warehouse/metadata/coverage.csv` on main): {len(tables) - newer} tables hold "
-        f"coverage's row count; {newer} hold more, because the data machine's newer runs are not yet recorded in coverage "
-        "(each is named in `tables.csv`, column `check`).",
+        f"coverage's row count; {newer} come from a later run on the data machine that coverage does not record yet "
+        f"({newer - fewer} hold more rows, {fewer} fewer; each is named in `tables.csv`, column `check`).",
         "",
         "## How to cite",
         "",
         f"Cite the publisher, then the ERW table and the version: each table's line is in `tables.csv` (column `citation`) "
-        f"and in its dictionary. The dataset: Energy Research Warehouse (ERW). {VERSION}. Redivis, Stanford University "
-        f"Libraries' Data Pages. https://doi.org/{DOI}. The repository's `CITATION.cff` gives the same.",
+        f"and in its dictionary. The dataset: Energy Research Warehouse (ERW). {VERSION}. Redivis (Data Pages, "
+        f"stanford.redivis.com). https://doi.org/{DOI}. The repository's `CITATION.cff` gives the same.",
         "",
         "Drawn by `warehouse/redivis/release_full.py`; nothing in this folder is typed by hand.",
         ""])

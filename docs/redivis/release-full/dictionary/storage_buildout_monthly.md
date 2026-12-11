@@ -21,7 +21,7 @@ One grid's (or the US's) value of one measure of the battery fleet, or of solar,
 
 ## Cite
 
-Energy Research Warehouse (ERW), derived. Storage build-out by grid and month (docs/methods/storage_buildout.md). Via the Energy Research Warehouse (ERW), table `storage_buildout_monthly`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Energy Research Warehouse (ERW), derived. Storage build-out by grid and month (docs/methods/storage_buildout.md). Via the Energy Research Warehouse (ERW), table `storage_buildout_monthly`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

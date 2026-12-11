@@ -21,7 +21,7 @@ One economy's share of population with access to electricity in one year, the Wo
 
 ## Cite
 
-World Bank. World Development Indicators (Indicators API v2): EG.ELC.ACCS.ZS. Via the Energy Research Warehouse (ERW), table `wb_electricity_access_annual`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+World Bank. World Development Indicators (Indicators API v2): EG.ELC.ACCS.ZS. Via the Energy Research Warehouse (ERW), table `wb_electricity_access_annual`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

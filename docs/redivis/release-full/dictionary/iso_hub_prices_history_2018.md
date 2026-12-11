@@ -21,7 +21,7 @@ The day-ahead or real-time price at SPP's main hub (SPPNORTH_HUB) for one interv
 
 ## Cite
 
-Southwest Power Pool (SPP). Day-Ahead LMP by Settlement Location; RTBM LMP by Settlement Location, 5-minute. Via the Energy Research Warehouse (ERW), table `iso_hub_prices_history_2018`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Southwest Power Pool (SPP). Day-Ahead LMP by Settlement Location; RTBM LMP by Settlement Location, 5-minute. Via the Energy Research Warehouse (ERW), table `iso_hub_prices_history_2018`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

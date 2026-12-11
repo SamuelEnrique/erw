@@ -21,7 +21,7 @@ One sampled utility's retail sales, revenue or customers in one state and sector
 
 ## Cite
 
-U.S. Energy Information Administration (EIA). Form EIA-861M, monthly sales to ultimate customers. Via the Energy Research Warehouse (ERW), table `eia861m_utility_sales_monthly`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+U.S. Energy Information Administration (EIA). Form EIA-861M, monthly sales to ultimate customers. Via the Energy Research Warehouse (ERW), table `eia861m_utility_sales_monthly`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

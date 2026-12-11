@@ -21,7 +21,7 @@ One year's electricity supply to Aland from one origin (imports from Sweden or F
 
 ## Cite
 
-Statistics and Research Aland (ASUB). Table MI009: Anskaffning och produktion av el (electricity supply and production by origin). Via the Energy Research Warehouse (ERW), table `asub_aland_electricity_annual`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Statistics and Research Aland (ASUB). Table MI009: Anskaffning och produktion av el (electricity supply and production by origin). Via the Energy Research Warehouse (ERW), table `asub_aland_electricity_annual`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

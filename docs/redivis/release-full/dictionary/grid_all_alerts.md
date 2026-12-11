@@ -21,7 +21,7 @@ One grid alert, watch, emergency or disturbance report, from CAISO's emergencies
 
 ## Cite
 
-CAISO; ERCOT; U.S. Department of Energy (DOE). Via the Energy Research Warehouse (ERW), table `grid_all_alerts`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+CAISO; ERCOT; U.S. Department of Energy (DOE). Via the Energy Research Warehouse (ERW), table `grid_all_alerts`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

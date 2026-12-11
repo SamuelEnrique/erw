@@ -21,7 +21,7 @@ One transmission constraint that bound in one hour of an operator's day-ahead ma
 
 ## Cite
 
-CAISO; SPP. Via the Energy Research Warehouse (ERW), table `constraints_binding_hourly`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+CAISO; SPP. Via the Energy Research Warehouse (ERW), table `constraints_binding_hourly`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

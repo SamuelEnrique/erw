@@ -21,7 +21,7 @@ One European country's (or EU aggregate's) imports of natural gas or of LNG from
 
 ## Cite
 
-Eurostat (Statistical Office of the European Union). Imports of natural gas by partner country, monthly data (nrg_ti_gasm). Via the Energy Research Warehouse (ERW), table `eurostat_gas_imports_monthly`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Eurostat (Statistical Office of the European Union). Imports of natural gas by partner country, monthly data (nrg_ti_gasm). Via the Energy Research Warehouse (ERW), table `eurostat_gas_imports_monthly`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

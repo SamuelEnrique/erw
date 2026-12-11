@@ -21,7 +21,7 @@ One U.S. hydropower or pumped storage plant in operation, from ORNL's Existing H
 
 ## Cite
 
-Oak Ridge National Laboratory (ORNL), HydroSource. Existing Hydropower Assets (EHA) Plant Database. Via the Energy Research Warehouse (ERW), table `ornl_eha_hydropower_plants`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+Oak Ridge National Laboratory (ORNL), HydroSource. Existing Hydropower Assets (EHA) Plant Database. Via the Energy Research Warehouse (ERW), table `ornl_eha_hydropower_plants`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

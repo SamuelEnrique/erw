@@ -21,7 +21,7 @@ One month's product supplied (EIA's measure of consumption) of one petroleum pro
 
 ## Cite
 
-U.S. Energy Information Administration (EIA). Petroleum Supply Monthly, product supplied (API v2). Via the Energy Research Warehouse (ERW), table `eia_product_supplied_monthly`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+U.S. Energy Information Administration (EIA). Petroleum Supply Monthly, product supplied (API v2). Via the Energy Research Warehouse (ERW), table `eia_product_supplied_monthly`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

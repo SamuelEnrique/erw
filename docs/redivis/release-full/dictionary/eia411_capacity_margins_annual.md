@@ -21,7 +21,7 @@ One NERC assessment area's value of one supply and demand measure (peak load, ne
 
 ## Cite
 
-U.S. Energy Information Administration (EIA). Form EIA-411, Coordinated Bulk Power Supply and Demand Program Report. Via the Energy Research Warehouse (ERW), table `eia411_capacity_margins_annual`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+U.S. Energy Information Administration (EIA). Form EIA-411, Coordinated Bulk Power Supply and Demand Program Report. Via the Energy Research Warehouse (ERW), table `eia411_capacity_margins_annual`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 

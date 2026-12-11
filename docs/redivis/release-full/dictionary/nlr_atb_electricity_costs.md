@@ -21,7 +21,7 @@ One technology case's value of one cost or performance measure (capital cost, O&
 
 ## Cite
 
-National Laboratory of the Rockies (NLR, formerly NREL). Electricity Annual Technology Baseline (ATB), flat file. Via the Energy Research Warehouse (ERW), table `nlr_atb_electricity_costs`, Redivis dataset `datapages.erw`, v1.1 (released <date of the click>), https://doi.org/10.57761/4f55-6d55.
+National Laboratory of the Rockies (NLR, formerly NREL). Electricity Annual Technology Baseline (ATB), flat file. Via the Energy Research Warehouse (ERW), table `nlr_atb_electricity_costs`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
 
 ## Columns
 
