@@ -343,3 +343,17 @@ Rows BW45, BW52 and BW54 were one fault met by chance: a figure rounded, then ro
 - **Two sentences of window 1's stored results carry the fault and were passed as right here before:** q03 (Brent, "USD 67.98 in September 2025" for 67.985455) and q06 (New Mexico's commercial price, 11.01 cents for 11.004983). The count of window 1's own answered test sentences is corrected: **82 worked, 76 right in every figure, six with a wrong figure** (BW43, BW45, two of BW54, q03, q06). None of the six is on Friday's page.
 - **Friday's page:** the kept numbers of the ten stored cards, of the page's sixty and of "Twenty more" were scanned for a figure on such an edge. The only ones are ties, not faults: the first card's change of USD 13.13 (the table's 13.65 less 0.515) agrees with the figures it prints.
 - **The tenth set again, on `51229bad0`:** 5 of 20 answered where main answers 12. Offshore wind 1,687 MW over 5 generators; the advance-vintage allowance USD 28.76, up 10.0% from USD 26.15; the reserve margin at the peak net load hour -19.2%; the seven neighbour questions refused. BW50 to BW53 seen mended, each figure the table's.
+
+## A twelfth set of ten: what window 1's head `481dcddad` still rounds twice (session 16054, 03:08 UTC 11 December)
+
+Window 1's head `481dcddad` (03:05 UTC) keeps every card's percentages to six places and prints them once. `runs/c845/round_scan.py` reads the 37 cards' text for a number kept to more places than it is printed to: on that head three are kept to three places and printed to two, the retail price in cents (BW56), LNG exports in Bcf a day and a state's battery hours at full power. `runs/c845/head32_hand.py` works every month of LNG exports (141 held, 129 from 2016) and every state's batteries (41 where every battery states its energy): **seven months and one state** sit where the second rounding moves the last digit. All eight were asked (`edge_questions_12.json`, committed before asking), with two questions on row BW55.
+
+| Asked | Main `2bcfb6dcb` | Window 1's head `481dcddad` |
+|---|---|---|
+| Seven months of LNG exports (Bcf a day) | 7 answered, all 7 one off | 7 answered, all 7 one off |
+| Iowa's batteries (hours at full power) | refused for the state's name (BW42) | answered, 1.15 hours for 1.144941 |
+| SPP's solar and batteries in the queue (BW55) | 269 and 54.9 GW; 193 and 30.8 GW | 269 and 54.9 GW; 279 and 50.9 GW (mended) |
+
+- Row BW57. The eleventh set again on `481dcddad`: retail cents as before (BW56 open), spot prices right.
+- The terminals' shares are percentages and are right on the head where main is one off three times in these seven months (`runs/c845/head33_hand.py`): Fort Lauderdale 0.0459% of March 2017 (main 0.1), Sabine Pass 42.5542% of May 2020 (main 42.5), Freeport 18.3495% of October 2024 (main 18.4).
+- **The count so far for the fault, looked for on purpose:** 28 figures asked that a second rounding moves (20 in the eleventh set, 8 here), and three terminal shares met on the way make 31 seen; main prints every one it answers one off; window 1's head has the spot prices and the percentages right and the retail cents, Bcf a day and battery hours still one off.
