@@ -10,6 +10,7 @@ simultaneous peak). The share is the second over the first. A report that does n
 """
 
 import os
+import re
 
 from research_common import NoData, callout, do_file, fmt, read_table, table_line
 
@@ -22,10 +23,12 @@ MATCH = [("large load", "large-load", "data center", "datacenter", "large loads"
 PLACES = {"texas", "ercot"}
 COVERS = {"load"}
 TABLES = ["ercot_large_load_status"]
+TAKES_QUESTION = True      # chain 840 (the fifth twenty's f09): "observed running" or "approved" in MW leads with the MW
+RUNNING = ("observed running", "running", "observed", "operating", "drawing power", "in service")
 CSV_NAME = "erw_2026_research_large_loads_texas_peak_share.csv"
 
 
-def compute(in_dir=None):
+def compute(in_dir=None, question=None):
     d = read_table("ercot_large_load_status", in_dir, keep=lambda c: c["variable"].isin(["approved_to_energize_mw", "observed_simultaneous_peak_mw", "observed_nonsimultaneous_peak_mw"]))
     if d.empty:
         raise NoData("no large-load status rows")
@@ -42,7 +45,12 @@ def compute(in_dir=None):
         rows.append({"report_day": day, "approved_to_energize_mw": a, "simultaneous_peak_mw": s, "nonsimultaneous_peak_mw": ns,
                      "simultaneous_share_pct": round(s / a * 100, 4), "table": "ercot_large_load_status",
                      "document": v["approved_to_energize_mw"][2], "read": v["approved_to_energize_mw"][1]})
-    meta = {"tables": [table_line(t, in_dir) for t in TABLES]}
+    q = (question or "").lower()
+    mw_asked = ((any(w in q for w in RUNNING) or re.search(r"how (many|much) (mw|megawatts?)\b", q) is not None)
+                and not any(w in q for w in ("share", "percent", "%", "proportion", "fraction")))
+    meta = {"tables": [table_line(t, in_dir) for t in TABLES], "mw_asked": mw_asked}
+    if mw_asked:
+        meta["asks"] = "How many MW of large load had ERCOT approved to energize, and how many were observed running, in its latest report held?"
     return rows, meta
 
 
@@ -54,12 +62,19 @@ def numbers(rows):
     return {"latest_report": last["report_day"], "approved_latest_mw": last["approved_to_energize_mw"], "peak_latest_mw": last["simultaneous_peak_mw"],
             "share_latest_pct": round(last["simultaneous_share_pct"], 2), "earlier_report": before["report_day"],
             "approved_earlier_mw": before["approved_to_energize_mw"], "peak_earlier_mw": before["simultaneous_peak_mw"],
-            "share_earlier_pct": round(before["simultaneous_share_pct"], 2), "reports": len(rows)}
+            "share_earlier_pct": round(before["simultaneous_share_pct"], 2), "reports": len(rows),
+            **({"nonsimultaneous_latest_mw": last["nonsimultaneous_peak_mw"]} if last.get("nonsimultaneous_peak_mw") is not None else {})}
 
 
 def card(rows, meta, n):
     sub = (f"In ERCOT's report of {n['latest_report']}, large loads approved to energize drew {fmt(n['share_latest_pct'], 1)}% of their approved "
            f"{fmt(n['approved_latest_mw'], 0)} MW at their highest hour together, against {fmt(n['share_earlier_pct'], 1)}% in the report of {n['earlier_report']}")
+    if meta.get("mw_asked"):
+        if n.get("nonsimultaneous_latest_mw") is None:
+            raise NoData(f"ERCOT's report of {n['latest_report']} as the table holds it states no figure for the load observed running, each load's own peak summed")
+        sub = (f"In ERCOT's report of {n['latest_report']}, the newest the ERW holds, {fmt(n['approved_latest_mw'], 0)} MW of large load was approved to energize "
+               f"and {fmt(n['nonsimultaneous_latest_mw'], 0)} MW was observed running (each load's own highest hour, summed); together, at their highest hour, "
+               f"{fmt(n['peak_latest_mw'], 0)} MW")
     why = (f"ERCOT counted {fmt(n['approved_latest_mw'], 0)} MW of large loads with its approval to energize in the report of {n['latest_report']}; "
            f"their highest hour drawing together was {fmt(n['peak_latest_mw'], 0)} MW. In the report of {n['earlier_report']} the figures were "
            f"{fmt(n['approved_earlier_mw'], 0)} MW and {fmt(n['peak_earlier_mw'], 0)} MW. The warehouse holds {n['reports']} reports with both figures; "
@@ -91,6 +106,8 @@ print("peak_latest_mw=%%.1f" %% last["simultaneous_peak_mw"])
 print("share_latest_pct=%%.2f" %% (last["simultaneous_peak_mw"] / last["approved_to_energize_mw"] * 100))
 print("share_earlier_pct=%%.2f" %% (before["simultaneous_peak_mw"] / before["approved_to_energize_mw"] * 100))
 print("reports=%%d" %% len(d))
+if pd.notna(last.get("nonsimultaneous_peak_mw")):
+    print("nonsimultaneous_latest_mw=%%.1f" %% last["nonsimultaneous_peak_mw"])
 ''' % CSV_NAME
 
 

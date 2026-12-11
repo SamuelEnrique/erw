@@ -589,6 +589,47 @@ class Bw32(unittest.TestCase):
             self.assertIn("the ERW answers from what was published, not forecasts", why[1], q)
 
 
+class FifthTwenty(unittest.TestCase):
+    """Chain 840 (D2, the fifth twenty): a state named in the crude ranking, LNG for a year, the MW observed running, and a
+    question naming more than one period sent to the planner (only when the planner is on)."""
+
+    def test_state_named(self):
+        import q_crude_states_year as c
+        self.assertEqual(c.state_named("How much crude oil did Texas produce per day in 2025?"), "Texas")
+        self.assertEqual(c.state_named("West Virginia's crude output"), "West Virginia")
+        self.assertIsNone(c.state_named("Which states produced the most crude oil in 2025?"))
+        import engine
+        self.assertEqual(engine.pick("How much crude oil did Texas produce per day in 2025?")[0].NAME, "crude_states_year")
+
+    def test_lng_year_numbers(self):
+        import q_lng_exports as g
+        rows = [{"role": "year", "month": f"2025-{k:02d}", "mmcf": 31.0 * 1000 if k in (1, 3, 5, 7, 8, 10, 12) else 30.0 * 1000} for k in range(1, 13)]
+        rows = [dict(r, mmcf=(28.0 * 1000 if r["month"] == "2025-02" else r["mmcf"])) for r in rows]
+        rows += [dict(r, role="year_before", month="2024" + r["month"][4:], mmcf=r["mmcf"] / 2) for r in rows]
+        n = g.numbers(rows)
+        self.assertEqual(n["year_bcf_d"], 1.0)
+        self.assertEqual(n["change_pct"], 100.0)
+
+    def test_running_mw_asked(self):
+        import engine
+        self.assertEqual(engine.pick("How many MW of large load were observed running in ERCOT in its latest report?")[0].NAME, "large_loads_texas_peak_share")
+
+    def test_more_than_one_period_goes_to_the_planner_when_on(self):
+        import engine
+        import general
+        seen = []
+        old_on, old_answer = engine.general_on, general.answer
+        engine.general_on = lambda: True
+        general.answer = lambda question, *a, **k: seen.append(question) or {"id": "research_general", "question": question}
+        try:
+            with tempfile.TemporaryDirectory() as d:      # the card refuses two years before it reads a row
+                c = engine.answer("How did the average real-time price at ERCOT's North hub in 2025 compare with 2024?", in_dir=d, checks=False, log=lambda *a: None)
+        finally:
+            engine.general_on, general.answer = old_on, old_answer
+        self.assertEqual(c["id"], "research_general")
+        self.assertEqual(len(seen), 1)
+
+
 class Lng(unittest.TestCase):
     def test_eias_total_not_the_terminals_sum(self):
         import engine
