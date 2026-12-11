@@ -4312,7 +4312,9 @@ def out_of_scope(r, niche, sc, players, rounds, changed, log):
             "each event listed, say whether it falls inside the scope. A company is outside when its main business is a "
             "technology or activity the scope puts out (use what you know of the company when its line says little); an "
             "event is outside when it is about such a company or activity. When in doubt, it is inside."),
-            f"Niche: {niche}\n\nScope:\n{lines}\n\nCompanies:\n{comp or '(none)'}\n\nEvents:\n{ev or '(none)'}", SCHEMA_SCOPE, model=SMALL, max_tokens=2500)
+        # chain 875 (datacenter tries 7, runs 285a2c and 532f8f: with the stage's lines added up to 80 the answer ran past 2,500
+        # tokens, the call failed and nothing was left out; SB Energy's listing and a datacenter's purchase stood in the list)
+            f"Niche: {niche}\n\nScope:\n{lines}\n\nCompanies:\n{comp or '(none)'}\n\nEvents:\n{ev or '(none)'}", SCHEMA_SCOPE, model=SMALL, max_tokens=8000)
     except Exception as exc:      # noqa: BLE001  the check is a filter: without it the lists stand as they were
         log(f"    scope check: the call failed ({type(exc).__name__}); nothing left out")
         return players, rounds, changed
