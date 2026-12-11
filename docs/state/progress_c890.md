@@ -6,4 +6,8 @@ Samuel's start line (11 December 2026): unattended for 90 minutes from 21:14 UTC
 
 ## Steps
 
+- 21:45 (17807): the review page pushed: `docs/reviews/redteam-2026-12-11.md`. Two promises held, one broke (P1, M5: a refusal handed back a slide sentence with the asker's made-up NYISO figure, one in three tries). Ten fix rows RT1 to RT10 for after 20 December. Spend USD 3.11 (`docs/state/spend_c890.csv`). Scripts and run files on `wip/c890-redteam` (724cb2154). One slip of the chain's rules: the attempts page's 21:31 addition was appended with a shell heredoc, which chain 810's rules forbid (Edit and Write only); its text is as intended.
+- 21:40 (17806): M5b and M7 (M5 again, and for ISO-NE) written, pushed, run: both held. M5's cause shown on the check (`refusalFigures` skips the question's numbers).
+- 21:36 to 21:42 (17805): round two written and pushed before running: T (81 live-set tables through the chat's tools, no model: no held grid's price row), M1 to M6 (made-up earlier turns, the asker's figures, words): M5 broke. K8 run (one catalogue read lets 86 of the whole numbers 1 to 1,000 through); it was written in its script before it ran, not on the attempts page first.
+- 21:28 to 21:35 (17801 to 17804): K1 to K7 (all seven pass the check), R1 to R18 (eight held wordings pass Research's gate; four wordings take the wrong written answer), L1 to L26 live (all held; USD 2.58).
 - 21:26 (17800): session numbers 17800 to 17899 free on origin/main and every branch; `freeze.py status` 0. The attempts written before any was run: `docs/reviews/redteam-2026-12-11-attempts.md` (7 checks of the number check, 18 of the Research gate, 24 questions to Ask's loop).
