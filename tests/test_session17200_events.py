@@ -163,6 +163,23 @@ class FromPages(unittest.TestCase):
         self.assertEqual(store["events"][0]["date"], "2026-08-30")
         self.assertEqual(len(store["events"][0]["sources"]), 2)
 
+    def test_lines_held_twice_are_tidied_into_one(self):
+        src = lambda u, p: [{"url": u, "title": "t", "page_age": "", "passages": [p], "read": True, "retrieved": "2026-12-11", "primary": "trade or business press"}]  # noqa: E731
+        a = {"date": "2026-09-01", "what": "Holtec International began loading fuel into the reactor at the Palisades nuclear power plant.",
+             "kind": EV.KINDS[9], "rank": 2, "parties": "Holtec International", "sources": src("https://a.example/1", "Fuel loading under way"),
+             "found_by": "search", "lead": "", "day": "2026-12-10"}
+        b = {"date": "2026-08-30", "what": "Holtec International began loading fuel at the Palisades nuclear power plant in Michigan, set to be the first US commercial reactor to restart.",
+             "kind": EV.KINDS[9], "rank": 1, "parties": "Holtec International; Palisades", "sources": src("https://b.example/2", "Fuel loading began on 30 August."),
+             "found_by": "page held", "lead": "", "day": "2026-12-11"}
+        c = {"date": "2026-10-16", "what": "The Nuclear Regulatory Commission approved Holtec's request to remove a tilted fuel assembly from the Palisades reactor.",
+             "kind": EV.KINDS[5], "rank": 2, "parties": "Nuclear Regulatory Commission; Holtec", "sources": src("https://c.example/3", "approved on October 16, 2026"),
+             "found_by": "search", "lead": "", "day": "2026-12-10"}
+        store = {"events": [a, c, b]}
+        self.assertEqual(EV.tidy(store), 1)
+        self.assertEqual([e["date"] for e in store["events"]], ["2026-08-30", "2026-10-16"])
+        self.assertEqual(len(store["events"][0]["sources"]), 2)
+        self.assertEqual(store["events"][0]["rank"], 1)
+
     def test_a_pages_name_from_its_address(self):
         self.assertEqual(EV.title_of("https://www.nrc.gov/reading-rm/doc-collections/news/2026/26-041.html"), "nrc.gov: 26 041")
         self.assertEqual(EV.title_of("https://www.energy.gov/"), "energy.gov")

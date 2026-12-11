@@ -496,6 +496,10 @@ def same_event(a, b):
         wa, wb = (set(re.findall(r"[a-z]{4,}", x["what"].lower())) for x in (a, b))
         if len(wa & wb) >= 0.55 * len(wa | wb):
             return True
+        # chain 875 (fuel loading at Palisades held twice, 30 August and 1 September, the second line longer by a clause
+        # on what the plant is set to be): one kind, a few days apart, and the shorter sentence's words nearly all in the longer
+        if a["kind"] == b["kind"] and min(len(wa), len(wb)) >= 5 and len(wa & wb) >= 0.8 * min(len(wa), len(wb)):
+            return True
     return _key(a) == _key(b)
 
 
@@ -515,6 +519,19 @@ def add_event(store, e):
             return False
     store["events"].append(e)
     return True
+
+
+def tidy(store, log=lambda *_: None):
+    """Chain 875: the lines already held merged by today's rule of one event (same_event), the line of first rank and
+    with a day kept first; their pages joined, the day a passage writes kept. No model call. Returns how many merged."""
+    held = sorted(store.get("events") or [], key=lambda e: (int(e.get("rank") or 3), -len(e["date"]), e["date"]))
+    out = {"events": []}
+    for e in held:
+        if not add_event(out, e):
+            log(f"  events, tidied: {e['date']} {e['what'][:100]!r} is a line already held; its pages joined to it")
+    gone = len(held) - len(out["events"])
+    store["events"] = sorted(out["events"], key=lambda e: e["date"])
+    return gone
 
 
 def day_written(e):
@@ -1312,6 +1329,7 @@ def main(argv=None):
     ap.add_argument("--recheck", action="store_true", help="no search and no reader: every stored event is read once more against the passages of its own pages")
     ap.add_argument("--from-pages", action="store_true", help="chain 875: no search and no request: the primary pages the store holds are read for the dated events they state")
     ap.add_argument("--pages-most", type=int, default=60, help="chain 875: with --from-pages, the most pages read")
+    ap.add_argument("--tidy", action="store_true", help="chain 875: no model call: the lines held merged by today's rule of one event")
     ap.add_argument("--blind-check", action="store_true",
                     help="chain 875: a reader shown no list names what the twelve months should hold; each lead is matched to the store or searched on primary hosts, else written down as not found")
     args = ap.parse_args(argv)
@@ -1351,6 +1369,10 @@ def main(argv=None):
             out = told_by_page(r, store, log, dt.date.today().isoformat())
             summary = {"day": dt.date.today().isoformat(), "new": 0, "left_out": out, "leads": 0, "leads_found": 0, "recheck": True}
             store["passes"].append(dict(summary, usd=round(r.cost, 4), searches=r.searches, calls=r.calls))
+        elif args.tidy:
+            gone = tidy(store, log)
+            summary = {"day": dt.date.today().isoformat(), "new": 0, "left_out": 0, "leads": 0, "leads_found": 0, "tidied": gone}
+            store["passes"].append(dict(summary, usd=0.0, searches=0, calls=0, search=False))
         elif args.from_pages:
             summary = from_pages(r, args.niche, args.geography, store, pages_store, log, dt.date.today(), most_pages=args.pages_most)
         elif args.blind_check:
