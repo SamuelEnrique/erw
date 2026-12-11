@@ -1605,6 +1605,21 @@ def sibling_stores(path):
     return out
 
 
+LATEST_DAYS = 45
+
+
+def effective_rank(e, today=None):
+    """Chain 875 (both readers of datacenter try 6, and try 7's list again: Texas left in the state of September, while the
+    store held the governor's election of 3 November and ERCOT's verification of 10 December as second-rank lines): a
+    second-rank event of the last 45 days tells where a matter stands now, and is ranked with the first (the newest of a
+    rank come first)."""
+    today = today or dt.date.today()
+    span = _day_span(e.get("date") or "")
+    if int(e.get("rank") or 3) == 2 and span and span[0] >= today - dt.timedelta(days=LATEST_DAYS):
+        return 1
+    return int(e.get("rank") or 3)
+
+
 def keep_first_rank(changed, offered, n=12, rounds=None, weighty=None):
     """The list of the last twelve months, cut to n by weight and not by recency (the verdicts of 10 December: "the list
     is chosen by recency, not weight"). An event of the report is ranked by the stage's event of the same month that
@@ -1613,7 +1628,7 @@ def keep_first_rank(changed, offered, n=12, rounds=None, weighty=None):
     missed the report's one private round in the list. Newest first."""
     def rank(x):
         ids = set(x["text"].get("sources") or [])
-        hit = [e["rank"] for e in offered if e["date"][:7] == x["date"][:7] and ids & set(e["ids"])]
+        hit = [effective_rank(e) for e in offered if e["date"][:7] == x["date"][:7] and ids & set(e["ids"])]
         if any(isinstance(row.get("date"), str) and row["date"][:7] == x["date"][:7] and ids & set(row.get("sources") or []) for row in rounds or []):
             hit.append(1.5)
         if (x["date"], x["text"].get("text")) in (weighty or ()):      # a dated sentence of a Risk, or a Capital row in its own words

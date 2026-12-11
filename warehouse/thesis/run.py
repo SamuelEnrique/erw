@@ -1375,22 +1375,42 @@ def no_remark_parts(investors):
     return "; ".join(kept) if len(kept) != len(parts) else investors
 
 
+_QUANTITY_WORDS = {"two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "several", "many", "most", "major", "all",
+                   "some", "multiple", "various", "numerous"}
+
+
 def one_line_an_event(changed, log):
     """Chain 845 (storage run 9406ae: the flare-up at Moss Landing stood twice in the year's list, once on its day from
     a Risk's sentence and once on its month from the stage's): two lines of one month that open with the same eight
     words are one event; the line with the whole day stays, with the other's sources."""
     out = []
+    words = lambda t: re.findall(r"[\w'-]+", t.lower())      # noqa: E731
+
+    def same(x, y):
+        a, b = words(x["text"]["text"]), words(y["text"]["text"])
+        if y["date"][:7] != x["date"][:7]:
+            return False
+        if len(a) >= 8 and a[:8] == b[:8]:
+            return True
+        # chain 875 (reader B of datacenter try 6, "two events are listed twice", and try 7's list: "Texas Governor Greg
+        # Abbott ordered the state's environmental regulator to halt..." in September beside the same order of 21
+        # September; "Five grid operators filed proposals..." beside "Major grid operators filed proposals..." in November):
+        # a line of the month alone that opens with the same six words as a line of a day in that month is that day's
+        # event; and two lines that open with a word of number or quantity followed by the same four words are one event
+        if (len(x["date"]) == 7) != (len(y["date"]) == 7) and len(a) >= 6 and a[:6] == b[:6]:
+            return True
+        return len(a) >= 5 and len(b) >= 5 and a[0] in _QUANTITY_WORDS and b[0] in _QUANTITY_WORDS and a[1:5] == b[1:5]
+
     for x in changed:
-        opens = " ".join(re.findall(r"[\w'-]+", x["text"]["text"].lower())[:8])
-        twin = next((y for y in out if y["date"][:7] == x["date"][:7]
-                     and " ".join(re.findall(r"[\w'-]+", y["text"]["text"].lower())[:8]) == opens and len(opens.split()) == 8), None)
+        twin = next((y for y in out if same(x, y)), None)
         if twin is None:
             out.append(x)
             continue
-        keep_, drop = (x, twin) if len(x["date"]) > len(twin["date"]) else (twin, x)
+        figures = lambda z: len(re.findall(r"\d+", z["text"]["text"]))      # noqa: E731
+        keep_, drop = ((x, twin) if (len(x["date"]), figures(x)) > (len(twin["date"]), figures(twin)) else (twin, x))
         keep_["text"] = dict(keep_["text"], sources=list(dict.fromkeys(keep_["text"]["sources"] + drop["text"]["sources"])))
         out[out.index(twin)] = keep_
-        log(f"    last twelve months: one event on two lines ({drop['date']} and {keep_['date']}); the line with the day stays: {keep_['text']['text'][:80]!r}")
+        log(f"    last twelve months: one event on two lines ({drop['date']} and {keep_['date']}); the line with the day, else with more figures, stays: {keep_['text']['text'][:80]!r}")
     return out
 
 
@@ -3738,8 +3758,12 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
         def held_(y):      # the same day where both give one, else the same month, and a page in common
             return any((d_ == y["date"] if len(d_) == 10 and len(y["date"]) == 10 else d_[:7] == y["date"][:7]) and ids_ & set(y["ids"]) for d_, ids_ in have_)
         extra_ = []
-        for y in sorted(r.year_events, key=lambda y: (y["rank"], [-ord(c) for c in y["date"]])):
-            if y["rank"] > 2 or len(have_) >= 22:
+        # chain 875: a second-rank line of the last 45 days ranks with the first (events.effective_rank). Datacenter
+        # try 7 (a first run): 26 lines at most before the checks, which then cut 4, left out the governor's election of
+        # 3 November, ERCOT's verification of 10 December and FERC's co-location order; 80 at most here, and the list is cut
+        # by weight after the checks (keep_first_rank, YEAR_MOST at most)
+        for y in sorted(r.year_events, key=lambda y: (ev.effective_rank(y), [-ord(c) for c in y["date"]])):
+            if y["rank"] > 2 or len(have_) >= 80:
                 break
             # a line of the second rank is added only with its day: a month alone can be the month of the page that told it;
             # chain 875 (nuclear try 6: Walmart and Constellation at Dresden, stored as June 2026, was never added) unless
@@ -3763,7 +3787,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
         common = lambda t: set(re.findall(r"\b[a-z]{5,}\b", t or ""))      # noqa: E731  lower-case words: no names
         leaned_ = 0
         for y in sorted(r.year_events, key=lambda y: (y["rank"], [-ord(c) for c in y["date"]])):
-            if y["rank"] <= 2 or len(have_) >= 26 or held_(y) or len(y["date"]) < 7:
+            if y["rank"] <= 2 or len(have_) >= 84 or held_(y) or len(y["date"]) < 7:
                 continue
             if not any(len(common(y["what"]) & common(leaned[i])) >= 3 for i in y["ids"] if i in leaned):
                 continue
@@ -3973,6 +3997,10 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
               "changed": ev.keep_first_rank(changed, r.year_events, YEAR_MOST, rounds, weighty) if getattr(r, "year_events", None) else changed[:10]}
     if getattr(r, "year_events", None) and len(changed) > YEAR_MOST:
         log(f"    last twelve months: {len(changed)} lines stand, the {YEAR_MOST} of most weight are listed")
+        listed_ = {(x["date"], x["text"]["text"]) for x in timing["changed"]}
+        for x in changed:
+            if (x["date"], x["text"]["text"]) not in listed_:
+                log(f"    last twelve months: left out by weight: {x['date']} {x['text']['text'][:90]!r}")
     # chain 875 (reader A of nuclear try 9: "Stage: not clear from the sources." followed by a sentence its next bullet
     # repeats word for word): a timing sentence an evidence bullet already says is not written twice; the bullet stays
     said = {s_.strip() for e in timing["evidence"] for s_ in sentences((e or {}).get("text", "")) if s_.strip()}
@@ -4251,8 +4279,9 @@ def out_of_scope(r, niche, sc, players, rounds, changed, log):
     return _scope_kept(r, sc, players, rounds, changed, out_c, out_e, log)
 
 
-YEAR_MOST = 24      # chain 875: the most lines of the last twelve months a report lists (14 in chain 845; 20 until reader A of
-# datacenter try 6 named FERC's PJM co-location order of 18 December 2025 and Google's purchase of Intersect, both held first-rank)
+YEAR_MOST = 28      # chain 875: the most lines of the last twelve months a report lists (14 in chain 845; 20 until reader A of
+# datacenter try 6 named FERC's PJM co-location order of 18 December 2025 and Google's purchase of Intersect, both held first-rank; 24 until datacenter try 7, where 27 lines of the first rank stood
+# after the checks and the newest of the second rank, both readers' first fault, were cut)
 _OWN_CAPITAL = re.compile(r"initial public offering|\bipo\b|\bs-1\b|go(?:ing)? public|listing|\bround\b|series [a-h]\b|raised|"
                           r"financing|private placement|bankrupt|chapter (?:7|11)\b|ceased operations|wound down")
 

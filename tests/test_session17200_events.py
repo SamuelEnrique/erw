@@ -332,8 +332,8 @@ class TheWritersRun(unittest.TestCase):
         src = open(os.path.join(ROOT, "warehouse", "thesis", "run.py"), encoding="utf-8").read()
         self.assertIn("a stage line of\n        # any rank whose page a Risks row or an open question cites is added as well", src)
 
-    def test_the_year_lists_twenty_four_at_most(self):
-        self.assertEqual(R.YEAR_MOST, 24)
+    def test_the_year_lists_twenty_eight_at_most(self):
+        self.assertEqual(R.YEAR_MOST, 28)
 
 
 def _event(date, what, parties, urls=("https://www.example.gov/a",), kind=None, passages=("",)):
@@ -520,6 +520,51 @@ class TryNine(unittest.TestCase):
         src = open(os.path.join(ROOT, "warehouse", "thesis", "run.py"), encoding="utf-8").read()
         self.assertIn('stage_ = "not clear from the sources"', src)
         self.assertIn("the stage is not clear from the sources, and the timing sentence says where each part stands", src)
+
+
+class TrySeven(unittest.TestCase):
+    """Chain 875, datacenter try 7: the mends of try 6's two verdicts (4 and 4)."""
+
+    def test_a_recent_second_rank_event_weighs_as_the_first(self):
+        today = dt.date(2026, 12, 11)
+        self.assertEqual(EV.effective_rank({"date": "2026-11-04", "rank": 2}, today), 1)
+        self.assertEqual(EV.effective_rank({"date": "2026-12", "rank": 2}, today), 1)
+        self.assertEqual(EV.effective_rank({"date": "2026-08-03", "rank": 2}, today), 2)
+        self.assertEqual(EV.effective_rank({"date": "2026-12-10", "rank": 3}, today), 3)
+        self.assertEqual(EV.effective_rank({"date": "2026-03", "rank": 1}, today), 1)
+
+    def test_twin_lines_of_one_event_are_one_line(self):
+        logged = []
+        line = lambda d, t: {"date": d, "text": {"text": t, "sources": [d]}}      # noqa: E731
+        out = R.one_line_an_event([
+            line("2026-11", "Major grid operators filed proposals for interconnecting large loads to the grid at the Commission."),
+            line("2026-11", "Five grid operators filed proposals on November 13 and 16 responding to the show cause orders."),
+            line("2026-09", "Texas Governor Greg Abbott ordered the state's environmental regulator to halt all permits."),
+            line("2026-09-21", "Texas Governor Greg Abbott ordered the Texas Commission on Environmental Quality to stop permits."),
+            line("2026-09-30", "Texas Governor Greg Abbott ordered the Public Utility Commission to report on load."),
+            line("2026-06", "Meta signed a power purchase agreement with Entergy for new gas plants."),
+            line("2026-06", "Google signed a power purchase agreement with NextEra for new wind."),
+        ], logged.append)
+        texts = [x["text"]["text"] for x in out]
+        self.assertEqual(len(out), 5, texts)
+        self.assertTrue(any(t.startswith("Five grid operators") for t in texts))
+        self.assertFalse(any(t.startswith("Major grid operators") for t in texts))
+        self.assertFalse(any(t.startswith("Texas Governor Greg Abbott ordered the state's") for t in texts))
+        kept = next(x for x in out if x["date"] == "2026-09-21")
+        self.assertEqual(kept["text"]["sources"], ["2026-09-21", "2026-09"])
+        # two days of one month, each with its day, are two events even with the same six opening words
+        self.assertTrue(any(x["date"] == "2026-09-30" for x in out))
+
+    def test_a_policy_title_made_of_a_host_is_no_title(self):
+        src = open(os.path.join(ROOT, "warehouse", "thesis", "run.py"), encoding="utf-8").read()
+        self.assertIn('not re.match(r"[\\w-]+(?:\\.[\\w-]+)+: ", named)', src)
+        self.assertTrue(R.re.match(r"[\w-]+(?:\.[\w-]+)+: ", "interchange.puc.texas.gov: 59142 52 1675838"))
+        self.assertFalse(R.re.match(r"[\w-]+(?:\.[\w-]+)+: ", "Order Directing Large Load Interconnection Reforms"))
+
+    def test_the_stage_lines_are_cut_by_weight_after_the_checks(self):
+        src = open(os.path.join(ROOT, "warehouse", "thesis", "run.py"), encoding="utf-8").read()
+        self.assertIn('if y["rank"] > 2 or len(have_) >= 80:', src)
+        self.assertIn("left out by weight:", src)
 
 
 if __name__ == "__main__":
