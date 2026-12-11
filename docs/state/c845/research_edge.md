@@ -415,3 +415,13 @@ Window 1 mended the three rows between 03:35 and 03:37 UTC. Read with no model (
 - **BW59, mended:** "What is the Texas evening premium?", "Is the Texas evening premium rising?" and three years named are refused: "the question names no year, or more than two". Two years are answered (2024 to 2025: USD 8.29 to USD 13.65). The engine now refuses on any fault in a written answer and logs it, so the page would not print an error's name.
 - **The sweep's 370 on this head:** none raises. The cards' own questions: 22 answered, 15 refused (the 14 of BW60 and the premium card's own, which names no year).
 - **The guards cost nothing seen:** sets 6, 9, 10, 14 and 15 take the same count as before (17, 9, 5, 3, 11 of 20); the page's twenty ("Twenty more: oil and power") come out word for word as printed.
+
+## A grid of every value each card takes: 3,340 questions (session 16061, 04:06 UTC 11 December)
+
+`grid_sweep.json` (built by `runs/c845/grid_make.py`, committed before asking): each card's worked question for every state with DC, the United States and Puerto Rico, each of ERCOT, CAISO and the Southwest Power Pool, each hub, twenty countries, nine fuels in five regions, every pair of years of the premium, and each year or month across and beyond what is held. Put to window 1's head `7d76b3f10` with no model (`runs/c845/grid_run.py`, answers in `runs/c845/grid_done.tsv`). Read in full so far: 1,356 questions (states, countries, regions and fuels, premium pairs, reserve margins); the year and month blocks are sampled by every third and fourth question and still running.
+
+- **No error, and no fault turned into a refusal,** in the 1,356: 1,027 answered, 329 refused.
+- **Refusals inside the grid give a true reason:** no nuclear generator in 22 states, no geothermal in 43, no battery in 8; a year with under 99 percent of its hours; a country with no figure in a year; fewer than five projects; a premium year not held whole (2015 to 2025 are, so 55 of 120 pairs are answered).
+- **A name the card does not know is dropped (row BW62):** DC and Puerto Rico get the US figure (30 of 30) though the tables hold both (by hand, `runs/c845/head36_hand.out`: DC 18 solar generators and 35.2 MW, Puerto Rico 20 and 167.0 MW; DC's retail sales in 1,854 monthly rows); "Washington DC" gets Washington state; hydro, geothermal and coal projects get all projects in the queue card (45 of 45) and, with nuclear, in the time card (20 of 20); offshore wind gets all wind; Japan gets Canada.
+- **"Sold to 0 customer accounts" (row BW63):** 53 of 53 for 2001. The table's customer counts are 0.0 for every month of 2001 to 2007 and begin in January 2008 (124,603,700 US residential accounts).
+- Both rows are the same on main `3d810be3f`.
