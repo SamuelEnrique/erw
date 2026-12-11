@@ -1,6 +1,6 @@
 # For Samuel, tonight: window 2's day of 10 December (chain 845), kept current
 
-Lab-desktop window 2, sessions 16000 onward. Last written 23:25 UTC, 10 December 2026. Parts A to C are done; part D as far as the spending cap allowed.
+Lab-desktop window 2, sessions 16000 onward. Last written 00:06 UTC, 11 December 2026. Parts A to C are done; part D as far as the spending cap allowed, and since then with no model call.
 
 ## Friday's path (part A): walked in a browser, and it runs
 
@@ -12,7 +12,7 @@ Lab-desktop window 2, sessions 16000 onward. Last written 23:25 UTC, 10 December
 - **Two traps of the first walk, one still there:**
   - Still there: do not change "Price years" on tab 1 (the after-tax panel and the CO2 rows change with it). The 2023 figure is its own tab.
   - Gone: a reload of tab 1 is safe now. The three after-tax inputs are in the address, and tab 1's address in the document carries them.
-- **The walk's ten faults (BW1 to BW10): window 1 mended eight in its landing.** Seen mended at 23:20 UTC: the Research chart's bottom axis can be read (BW1), the Decisions list gives each difference in words (BW2), a second press keeps one record (BW7), the inputs are in the address (BW10).
+- **The walk's ten faults (BW1 to BW10): window 1 mended eight in its landing.** Seen mended at 23:20 UTC: the Research chart's bottom axis can be read (BW1), the Decisions list gives each difference in words (BW2), a second press keeps one record (BW7), the inputs are in the address (BW10); also BW6, BW8 and BW9. Only BW4 was not read again.
 - **Three small faults on the new rows** (BW24 to BW26, for window 1):
   - **Worth mending before Friday:** the hover "CO2 method" still says "the warehouse holds no marginal rates yet", directly above the marginal row (BW24). The document says not to open it.
   - The box at the top of Decisions says carbon is at the average rate only, above records that print both (BW25).
