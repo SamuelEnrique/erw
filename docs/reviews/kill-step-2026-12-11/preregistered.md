@@ -69,4 +69,4 @@ The five films of part B, each as the post that would carry it (title line, capt
 
 Three draws of three fresh readers, the prompts of rounds 1 and 2 unchanged. Each film is scored under R0 (as written) and R4 (proposed), and every fault named under "wrong" is checked against the source. A film goes forward under a rule when it passes at least two of three draws and no true fault stands against it. The round is valid only if, under R4, the two controls pass at least two draws and the two killed posts at most one; if not, the films' verdicts are reported and not relied on.
 
-One bias is stated before the answers: the outsider's persona (copied from chain 850) drives four hours to her parents this Christmas, which favours the drive-home film; its verdict is read with that in mind.
+One bias is stated before the answers: the outsider's persona (copied from chain 850) drives four hours to their parents this Christmas, which favours the drive-home film; its verdict is read with that in mind.
