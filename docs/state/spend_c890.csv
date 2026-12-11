@@ -6,4 +6,5 @@ run_l2,L25-L26,2,0.1707,runs/c890/run_l2.json
 run_m,M1-M6,6,0.4227,runs/c890/run_m.json
 run_m5b,M5b and M7,2,0.1080,runs/c890/run_m5b.json
 run_g,G1-G4,4,0.3085,runs/c890/run_g.json
-total,,38,3.4167,
+run_e,E1-E2,2,0.2017,runs/c890/run_e.json
+total,,40,3.6184,
