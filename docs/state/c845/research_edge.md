@@ -106,3 +106,25 @@ Forty minutes earlier the written answers refused all four, and at 23:10 UTC the
 | f24, solar's share on ERCOT **at noon**, June 2025 | the month: 6,948 GWh, 15.4% of 45,171 GWh | 6,948.3; 45,171.0; 15.38%. **Not what was asked** |
 
 The refusal with a reason that is not so: f19, "What planning reserve margin does ERCOT's latest Capacity, Demand and Reserves report give for summer 2027?" is refused with "the ERW answers from what was published, not forecasts". The figure is published and held: 11.43 percent at the peak load hour and 10.51 percent at the peak net load hour, summer 2027, in ERCOT's report of December 2025; it is what the reserve margin card says it answers. The guard that stops a year after this one stops the card's own subject.
+
+## A third set of sixteen, for the cards added after midnight (`wip/c840-D` at `1570349a7`, 00:16 UTC 11 December)
+
+The questions: [`edge_questions_3.json`](edge_questions_3.json), committed before any was put to the engine. The general path off, no model call. **11 of 16 taken by a written answer; every figure on a card right by hand** (`runs/c845/head4_hand.py`, the csv module, none of the engine's code); five cards give something other than what was asked (rows BW34 to BW36 for window 1).
+
+| Question | The card's figure | By hand, from the table |
+|---|---|---|
+| g04, states by crude output, 2019 | Texas 5,109; North Dakota 1,437; New Mexico 923 thousand barrels a day of 12,335; Texas 41%; the federal offshore Gulf 1,898 | 5,108.9; 1,436.8; 923.3; 12,335.3; 41.4%; 1,898.2 (a year's barrels over 365 days) |
+| g10, reactors out on 15 April 2026 | 26 of 95: 15 wholly, 11 in part, 19,320 MW of 97,621 | 95; 15; 11; 19,320.4 of 97,621.1 |
+| g14, hours below zero at ERCOT's West hub, 2025 | day-ahead 341 of 8,760 hours; real-time 2,650 of 35,040 intervals, 782 clock hours with one, 638 by the hour's mean | 341 of 8,760; 2,650 of 35,040; 782; 638 |
+| g15, batteries active in ERCOT's queue | 815 projects, 152.4 GW | 815; 152,388.9 MW (the second set's f17) |
+| g01, **which states** have the most battery storage | the United States: 56,772 MW, 1,168 batteries, 156,494 MWh for 1,166 | the totals are right as the sum of every row. **Not what was asked:** Texas 19,805 MW, California 16,489, Arizona 6,888. And 73 of the 1,168 have a nameplate under 1 MW, where the card says "of 1 MW or more" |
+| g02, the state with the most **MWh** | the same card | **Not what was asked:** California 56,454 MWh, Texas 33,221, Arizona 25,020 |
+| g05, the **fifth** largest state, crude, 2025 | Texas 5,761; New Mexico 2,205; North Dakota 1,171 | right for the first three. **Not what was asked:** Alaska, 422 (Colorado is fourth, 475) |
+| g08, working gas in the **South Central region**, first week of November 2025 | the Lower 48: 3,950 Bcf | 3,950. **Not what was asked:** South Central 1,318 Bcf, held |
+| g09, gas **withdrawn** in the week ending 16 January 2026 | the level: 3,054 Bcf, 5.6% above a year before, 9.4% above the five-year average | 3,054; 5.60%; 9.43%. **Not what was asked:** 3,174 the week before, so 120 Bcf withdrawn |
+| g11, was **Palisades** out on 4 July 2026 | the fleet: 2,313 MW out of 97,620; a year before 1,406 MW | right. **Not what was asked:** Palisades 1 out wholly, 768.5 MW (the newer card for reactors on a day names it) |
+| g13, hours **above USD 1,000** at ERCOT's North hub, August 2023 | the month's means: real-time USD 196.11, day-ahead USD 263.44 | 196.11. **Not what was asked:** 152 of 2,976 real-time intervals, 68 clock hours with one, 43 by the hour's mean; day-ahead 54 of 744 hours |
+
+Refused, five: g03 (batteries planned for 2027, with the reason "not forecasts", though EIA's planned generators are published and held: the kind of BW32), g06 (North Dakota's output in March 2025), g07 (natural gas by state), g12 (reactors out in Illinois; the refusal names the place), g16 (Flex Alerts in September since 2020; the refusal names the span).
+
+**In all, 84 questions put to the written answers with no model, over seven heads of window 1's branches between 23:30 and 00:18 UTC: no wrong number on any card.** What recurs is the same each time: a card takes a question that carries one word it has none for (a rank, a region, a change, a named unit, a threshold) and gives its own figure without saying so. Window 1 mended five of this window's rows on its branch while these reads ran, each seen mended here (BW20, BW23, BW27 to BW29); a sixth, BW22, by its commit's word, not read here.
