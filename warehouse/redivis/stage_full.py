@@ -18,6 +18,8 @@ its upload. The release itself is a person's click on Redivis (docs/reviews/revi
     python warehouse/redivis/stage_full.py metadata --dir DIR
         erw_headers rebuilt in full from the public tables in DIR (and the lines of the draft's starter table, which is
         not an ERW table on disk), then erw_coverage and erw_sources
+    python warehouse/redivis/stage_full.py describe [--package docs/redivis/release-full/tables.csv] [--budget-s 420]
+        each table's description from the release package and its columns' labels from the codebook
     python warehouse/redivis/stage_full.py listing
         the draft's tables, rows and bytes, to runs/c885/draft_listing.csv (read only; no lock)
 
@@ -189,7 +191,7 @@ def remove(name):
         print(f"removed {name}'s line from the Stanford manifest", flush=True)
 
 
-def metadata(folder):
+def metadata(folder, override=None):
     require()
     import pandas as pd
     ds = up.Drafts()(up.PUBLIC)
@@ -199,7 +201,9 @@ def metadata(folder):
         name = r["table"]
         if verdicts.get(name) != "public":
             continue
-        for i, line in enumerate(up.split_header(os.path.join(folder, name + ".csv"))[0], 1):
+        path = os.path.join(override, name + ".csv") if override and os.path.exists(os.path.join(override, name + ".csv")) \
+            else os.path.join(folder, name + ".csv")
+        for i, line in enumerate(up.split_header(path)[0], 1):
             hrows.append((name, i, line))
     kept = pd.DataFrame(columns=["table", "line_no", "line"])
     if up.table_meta(ds, up.HEADERS_TABLE) is not None:
@@ -220,6 +224,43 @@ def metadata(folder):
         print(f"{'ok  ' if exp == act else 'FAIL'} {rname}: {exp:,} rows, Redivis count(*) {act:,}", flush=True)
 
 
+DESCRIBED = os.path.join(STATE, "described.csv")
+DESCRIBED_COLS = ["table", "description", "labels", "at"]
+
+
+def describe(package, budget):
+    """Each release table's description from the package (docs/redivis/release-full/tables.csv, redivis_description:
+    what a row is, units, span, rows, read dates, source, license, citation) and its columns' labels from the codebook
+    (warehouse/redivis/codebook.py set_labels). Resumes from runs/c885/described.csv; stops at the budget."""
+    require()
+    start = time.time()
+    cb = load("codebook", os.path.join(HERE, "codebook.py"))
+    done = {r["table"] for r in rows(DESCRIBED)}
+    ds = up.Drafts()(up.PUBLIC)
+    present = {t.name for t in ds.list_tables()}
+    n = 0
+    for r in rows(package):
+        t = r["table"]
+        if t in done or t not in present:
+            continue
+        if time.time() - start > budget:
+            print(f"stop at the budget before {t}", flush=True)
+            break
+        rt = ds.table(t)
+        set_d = 0
+        if (rt.get().properties.get("description") or "") != r["redivis_description"]:
+            try:
+                rt.update(description=r["redivis_description"])
+                set_d = 1
+            except Exception as exc:  # noqa: BLE001 - a refused description is named; the next table goes on
+                print(f"{t}: description refused ({type(exc).__name__}: {str(exc)[:160]})", flush=True)
+                set_d = -1
+        labels = cb.set_labels(rt, t)
+        append(DESCRIBED, DESCRIBED_COLS, dict(table=t, description=set_d, labels=labels, at=now()))
+        n += 1
+    print(f"described {n} tables in {round(time.time() - start)} s", flush=True)
+
+
 def listing():
     ds = up.Drafts()(up.PUBLIC)
     out = []
@@ -237,11 +278,13 @@ def listing():
 
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
-    ap.add_argument("mode", choices=["send", "prove", "remove", "metadata", "listing"])
+    ap.add_argument("mode", choices=["send", "prove", "remove", "metadata", "describe", "listing"])
     ap.add_argument("table", nargs="?")
     ap.add_argument("--list")
     ap.add_argument("--dir")
+    ap.add_argument("--override-dir", help="metadata: a table found here is read from here (the tables rebuilt from the archive)")
     ap.add_argument("--budget-s", type=int, default=420)
+    ap.add_argument("--package", default=os.path.join(ROOT, "docs", "redivis", "release-full", "tables.csv"))
     a = ap.parse_args(argv)
     os.makedirs(STATE, exist_ok=True)
     if a.mode == "send":
@@ -251,7 +294,9 @@ def main(argv=None):
     elif a.mode == "remove":
         remove(a.table)
     elif a.mode == "metadata":
-        metadata(a.dir)
+        metadata(a.dir, a.override_dir)
+    elif a.mode == "describe":
+        describe(a.package, a.budget_s)
     else:
         listing()
     return 0
