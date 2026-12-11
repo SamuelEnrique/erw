@@ -1,0 +1,2225 @@
+{
+ "_about": "Chain 845 (part D, session 16058): an error sweep of Research's written answers, written at 03:27 UTC on 11 December 2026 by runs/c845/sweep_make.py from the cards of main 36e14a39e and committed before any was asked. Row BW59 was an error met by chance (a question with no year raised IndexError). For each of the cards: its own stated question, the barest question its words make, and that question with a year far ahead, a year long past, three years, a month alone, a day that does not exist, the last five years, two places and two years. What is looked for is an error leaving the engine, not a figure: a refusal or an answer is a pass. Put to the written answers alone, the general path off, no model call.",
+ "questions": [
+  {
+   "id": "s00_own",
+   "card": "premium_batteries_texas",
+   "expect": "answer",
+   "question": "How far has the evening price premium in Texas moved as batteries were added, year by year?"
+  },
+  {
+   "id": "s00_bare",
+   "card": "premium_batteries_texas",
+   "expect": "either",
+   "question": "What is the premium texas batter?"
+  },
+  {
+   "id": "s00_far_year",
+   "card": "premium_batteries_texas",
+   "expect": "either",
+   "question": "What is the premium texas batter in 2099?"
+  },
+  {
+   "id": "s00_old_year",
+   "card": "premium_batteries_texas",
+   "expect": "either",
+   "question": "What is the premium texas batter in 1990?"
+  },
+  {
+   "id": "s00_three_years",
+   "card": "premium_batteries_texas",
+   "expect": "either",
+   "question": "What is the premium texas batter from 2019 to 2022 to 2025?"
+  },
+  {
+   "id": "s00_month_alone",
+   "card": "premium_batteries_texas",
+   "expect": "either",
+   "question": "What is the premium texas batter in February?"
+  },
+  {
+   "id": "s00_no_such_day",
+   "card": "premium_batteries_texas",
+   "expect": "either",
+   "question": "What is the premium texas batter on 31 June 2026?"
+  },
+  {
+   "id": "s00_last_years",
+   "card": "premium_batteries_texas",
+   "expect": "either",
+   "question": "What is the premium texas batter in the last five years?"
+  },
+  {
+   "id": "s00_two_places",
+   "card": "premium_batteries_texas",
+   "expect": "either",
+   "question": "What is the premium texas batter in Texas and California?"
+  },
+  {
+   "id": "s00_two_years",
+   "card": "premium_batteries_texas",
+   "expect": "either",
+   "question": "What is the premium texas batter in 2025 and 2026?"
+  },
+  {
+   "id": "s01_own",
+   "card": "battery_half_revenue_texas",
+   "expect": "answer",
+   "question": "In which hours of the year does a 2-hour battery in Texas earn half of its revenue?"
+  },
+  {
+   "id": "s01_bare",
+   "card": "battery_half_revenue_texas",
+   "expect": "either",
+   "question": "What is the batter texas half hour?"
+  },
+  {
+   "id": "s01_far_year",
+   "card": "battery_half_revenue_texas",
+   "expect": "either",
+   "question": "What is the batter texas half hour in 2099?"
+  },
+  {
+   "id": "s01_old_year",
+   "card": "battery_half_revenue_texas",
+   "expect": "either",
+   "question": "What is the batter texas half hour in 1990?"
+  },
+  {
+   "id": "s01_three_years",
+   "card": "battery_half_revenue_texas",
+   "expect": "either",
+   "question": "What is the batter texas half hour from 2019 to 2022 to 2025?"
+  },
+  {
+   "id": "s01_month_alone",
+   "card": "battery_half_revenue_texas",
+   "expect": "either",
+   "question": "What is the batter texas half hour in February?"
+  },
+  {
+   "id": "s01_no_such_day",
+   "card": "battery_half_revenue_texas",
+   "expect": "either",
+   "question": "What is the batter texas half hour on 31 June 2026?"
+  },
+  {
+   "id": "s01_last_years",
+   "card": "battery_half_revenue_texas",
+   "expect": "either",
+   "question": "What is the batter texas half hour in the last five years?"
+  },
+  {
+   "id": "s01_two_places",
+   "card": "battery_half_revenue_texas",
+   "expect": "either",
+   "question": "What is the batter texas half hour in Texas and California?"
+  },
+  {
+   "id": "s01_two_years",
+   "card": "battery_half_revenue_texas",
+   "expect": "either",
+   "question": "What is the batter texas half hour in 2025 and 2026?"
+  },
+  {
+   "id": "s02_own",
+   "card": "curtailment_rise_grids",
+   "expect": "answer",
+   "question": "Where did curtailment of wind and solar rise fastest in the last two years, among the grids held?"
+  },
+  {
+   "id": "s02_bare",
+   "card": "curtailment_rise_grids",
+   "expect": "either",
+   "question": "What is the curtail rise?"
+  },
+  {
+   "id": "s02_far_year",
+   "card": "curtailment_rise_grids",
+   "expect": "either",
+   "question": "What is the curtail rise in 2099?"
+  },
+  {
+   "id": "s02_old_year",
+   "card": "curtailment_rise_grids",
+   "expect": "either",
+   "question": "What is the curtail rise in 1990?"
+  },
+  {
+   "id": "s02_three_years",
+   "card": "curtailment_rise_grids",
+   "expect": "either",
+   "question": "What is the curtail rise from 2019 to 2022 to 2025?"
+  },
+  {
+   "id": "s02_month_alone",
+   "card": "curtailment_rise_grids",
+   "expect": "either",
+   "question": "What is the curtail rise in February?"
+  },
+  {
+   "id": "s02_no_such_day",
+   "card": "curtailment_rise_grids",
+   "expect": "either",
+   "question": "What is the curtail rise on 31 June 2026?"
+  },
+  {
+   "id": "s02_last_years",
+   "card": "curtailment_rise_grids",
+   "expect": "either",
+   "question": "What is the curtail rise in the last five years?"
+  },
+  {
+   "id": "s02_two_places",
+   "card": "curtailment_rise_grids",
+   "expect": "either",
+   "question": "What is the curtail rise in Texas and California?"
+  },
+  {
+   "id": "s02_two_years",
+   "card": "curtailment_rise_grids",
+   "expect": "either",
+   "question": "What is the curtail rise in 2025 and 2026?"
+  },
+  {
+   "id": "s03_own",
+   "card": "large_loads_texas_peak_share",
+   "expect": "answer",
+   "question": "How much of the large load ERCOT has approved to energize was drawing power at its joint peak, in the latest report and a year before? (It stands in for New York's large-load waits, which the warehouse cannot answer honestly.)"
+  },
+  {
+   "id": "s03_bare",
+   "card": "large_loads_texas_peak_share",
+   "expect": "either",
+   "question": "What is the large load texas?"
+  },
+  {
+   "id": "s03_far_year",
+   "card": "large_loads_texas_peak_share",
+   "expect": "either",
+   "question": "What is the large load texas in 2099?"
+  },
+  {
+   "id": "s03_old_year",
+   "card": "large_loads_texas_peak_share",
+   "expect": "either",
+   "question": "What is the large load texas in 1990?"
+  },
+  {
+   "id": "s03_three_years",
+   "card": "large_loads_texas_peak_share",
+   "expect": "either",
+   "question": "What is the large load texas from 2019 to 2022 to 2025?"
+  },
+  {
+   "id": "s03_month_alone",
+   "card": "large_loads_texas_peak_share",
+   "expect": "either",
+   "question": "What is the large load texas in February?"
+  },
+  {
+   "id": "s03_no_such_day",
+   "card": "large_loads_texas_peak_share",
+   "expect": "either",
+   "question": "What is the large load texas on 31 June 2026?"
+  },
+  {
+   "id": "s03_last_years",
+   "card": "large_loads_texas_peak_share",
+   "expect": "either",
+   "question": "What is the large load texas in the last five years?"
+  },
+  {
+   "id": "s03_two_places",
+   "card": "large_loads_texas_peak_share",
+   "expect": "either",
+   "question": "What is the large load texas in Texas and California?"
+  },
+  {
+   "id": "s03_two_years",
+   "card": "large_loads_texas_peak_share",
+   "expect": "either",
+   "question": "What is the large load texas in 2025 and 2026?"
+  },
+  {
+   "id": "s04_own",
+   "card": "flat_load_spread_grids",
+   "expect": "answer",
+   "question": "For the same flat load, how far apart are the cheapest and the dearest public grid, in USD per MWh, this year?"
+  },
+  {
+   "id": "s04_bare",
+   "card": "flat_load_spread_grids",
+   "expect": "either",
+   "question": "What is the flat grid?"
+  },
+  {
+   "id": "s04_far_year",
+   "card": "flat_load_spread_grids",
+   "expect": "either",
+   "question": "What is the flat grid in 2099?"
+  },
+  {
+   "id": "s04_old_year",
+   "card": "flat_load_spread_grids",
+   "expect": "either",
+   "question": "What is the flat grid in 1990?"
+  },
+  {
+   "id": "s04_three_years",
+   "card": "flat_load_spread_grids",
+   "expect": "either",
+   "question": "What is the flat grid from 2019 to 2022 to 2025?"
+  },
+  {
+   "id": "s04_month_alone",
+   "card": "flat_load_spread_grids",
+   "expect": "either",
+   "question": "What is the flat grid in February?"
+  },
+  {
+   "id": "s04_no_such_day",
+   "card": "flat_load_spread_grids",
+   "expect": "either",
+   "question": "What is the flat grid on 31 June 2026?"
+  },
+  {
+   "id": "s04_last_years",
+   "card": "flat_load_spread_grids",
+   "expect": "either",
+   "question": "What is the flat grid in the last five years?"
+  },
+  {
+   "id": "s04_two_places",
+   "card": "flat_load_spread_grids",
+   "expect": "either",
+   "question": "What is the flat grid in Texas and California?"
+  },
+  {
+   "id": "s04_two_years",
+   "card": "flat_load_spread_grids",
+   "expect": "either",
+   "question": "What is the flat grid in 2025 and 2026?"
+  },
+  {
+   "id": "s05_own",
+   "card": "gas_storage_week",
+   "expect": "answer",
+   "question": "How much working gas is in US storage in the latest week, against a year before and the five-year average?"
+  },
+  {
+   "id": "s05_bare",
+   "card": "gas_storage_week",
+   "expect": "either",
+   "question": "What is the gas storage?"
+  },
+  {
+   "id": "s05_far_year",
+   "card": "gas_storage_week",
+   "expect": "either",
+   "question": "What is the gas storage in 2099?"
+  },
+  {
+   "id": "s05_old_year",
+   "card": "gas_storage_week",
+   "expect": "either",
+   "question": "What is the gas storage in 1990?"
+  },
+  {
+   "id": "s05_three_years",
+   "card": "gas_storage_week",
+   "expect": "either",
+   "question": "What is the gas storage from 2019 to 2022 to 2025?"
+  },
+  {
+   "id": "s05_month_alone",
+   "card": "gas_storage_week",
+   "expect": "either",
+   "question": "What is the gas storage in February?"
+  },
+  {
+   "id": "s05_no_such_day",
+   "card": "gas_storage_week",
+   "expect": "either",
+   "question": "What is the gas storage on 31 June 2026?"
+  },
+  {
+   "id": "s05_last_years",
+   "card": "gas_storage_week",
+   "expect": "either",
+   "question": "What is the gas storage in the last five years?"
+  },
+  {
+   "id": "s05_two_places",
+   "card": "gas_storage_week",
+   "expect": "either",
+   "question": "What is the gas storage in Texas and California?"
+  },
+  {
+   "id": "s05_two_years",
+   "card": "gas_storage_week",
+   "expect": "either",
+   "question": "What is the gas storage in 2025 and 2026?"
+  },
+  {
+   "id": "s06_own",
+   "card": "crude_states_growth",
+   "expect": "answer",
+   "question": "Which state's crude oil production grew most over the last year?"
+  },
+  {
+   "id": "s06_bare",
+   "card": "crude_states_growth",
+   "expect": "either",
+   "question": "What is the crude state production?"
+  },
+  {
+   "id": "s06_far_year",
+   "card": "crude_states_growth",
+   "expect": "either",
+   "question": "What is the crude state production in 2099?"
+  },
+  {
+   "id": "s06_old_year",
+   "card": "crude_states_growth",
+   "expect": "either",
+   "question": "What is the crude state production in 1990?"
+  },
+  {
+   "id": "s06_three_years",
+   "card": "crude_states_growth",
+   "expect": "either",
+   "question": "What is the crude state production from 2019 to 2022 to 2025?"
+  },
+  {
+   "id": "s06_month_alone",
+   "card": "crude_states_growth",
+   "expect": "either",
+   "question": "What is the crude state production in February?"
+  },
+  {
+   "id": "s06_no_such_day",
+   "card": "crude_states_growth",
+   "expect": "either",
+   "question": "What is the crude state production on 31 June 2026?"
+  },
+  {
+   "id": "s06_last_years",
+   "card": "crude_states_growth",
+   "expect": "either",
+   "question": "What is the crude state production in the last five years?"
+  },
+  {
+   "id": "s06_two_places",
+   "card": "crude_states_growth",
+   "expect": "either",
+   "question": "What is the crude state production in Texas and California?"
+  },
+  {
+   "id": "s06_two_years",
+   "card": "crude_states_growth",
+   "expect": "either",
+   "question": "What is the crude state production in 2025 and 2026?"
+  },
+  {
+   "id": "s07_own",
+   "card": "nuclear_outage_year",
+   "expect": "answer",
+   "question": "How much US nuclear capacity was out of service this year, on average and on the worst day?"
+  },
+  {
+   "id": "s07_bare",
+   "card": "nuclear_outage_year",
+   "expect": "either",
+   "question": "What is the nuclear outage?"
+  },
+  {
+   "id": "s07_far_year",
+   "card": "nuclear_outage_year",
+   "expect": "either",
+   "question": "What is the nuclear outage in 2099?"
+  },
+  {
+   "id": "s07_old_year",
+   "card": "nuclear_outage_year",
+   "expect": "either",
+   "question": "What is the nuclear outage in 1990?"
+  },
+  {
+   "id": "s07_three_years",
+   "card": "nuclear_outage_year",
+   "expect": "either",
+   "question": "What is the nuclear outage from 2019 to 2022 to 2025?"
+  },
+  {
+   "id": "s07_month_alone",
+   "card": "nuclear_outage_year",
+   "expect": "either",
+   "question": "What is the nuclear outage in February?"
+  },
+  {
+   "id": "s07_no_such_day",
+   "card": "nuclear_outage_year",
+   "expect": "either",
+   "question": "What is the nuclear outage on 31 June 2026?"
+  },
+  {
+   "id": "s07_last_years",
+   "card": "nuclear_outage_year",
+   "expect": "either",
+   "question": "What is the nuclear outage in the last five years?"
+  },
+  {
+   "id": "s07_two_places",
+   "card": "nuclear_outage_year",
+   "expect": "either",
+   "question": "What is the nuclear outage in Texas and California?"
+  },
+  {
+   "id": "s07_two_years",
+   "card": "nuclear_outage_year",
+   "expect": "either",
+   "question": "What is the nuclear outage in 2025 and 2026?"
+  },
+  {
+   "id": "s08_own",
+   "card": "carb_allowance_price",
+   "expect": "answer",
+   "question": "How did the price of a California carbon allowance move at auction over the last year?"
+  },
+  {
+   "id": "s08_bare",
+   "card": "carb_allowance_price",
+   "expect": "either",
+   "question": "What is the carbon california?"
+  },
+  {
+   "id": "s08_far_year",
+   "card": "carb_allowance_price",
+   "expect": "either",
+   "question": "What is the carbon california in 2099?"
+  },
+  {
+   "id": "s08_old_year",
+   "card": "carb_allowance_price",
+   "expect": "either",
+   "question": "What is the carbon california in 1990?"
+  },
+  {
+   "id": "s08_three_years",
+   "card": "carb_allowance_price",
+   "expect": "either",
+   "question": "What is the carbon california from 2019 to 2022 to 2025?"
+  },
+  {
+   "id": "s08_month_alone",
+   "card": "carb_allowance_price",
+   "expect": "either",
+   "question": "What is the carbon california in February?"
+  },
+  {
+   "id": "s08_no_such_day",
+   "card": "carb_allowance_price",
+   "expect": "either",
+   "question": "What is the carbon california on 31 June 2026?"
+  },
+  {
+   "id": "s08_last_years",
+   "card": "carb_allowance_price",
+   "expect": "either",
+   "question": "What is the carbon california in the last five years?"
+  },
+  {
+   "id": "s08_two_places",
+   "card": "carb_allowance_price",
+   "expect": "either",
+   "question": "What is the carbon california in Texas and California?"
+  },
+  {
+   "id": "s08_two_years",
+   "card": "carb_allowance_price",
+   "expect": "either",
+   "question": "What is the carbon california in 2025 and 2026?"
+  },
+  {
+   "id": "s09_own",
+   "card": "datacenter_construction_growth",
+   "expect": "answer",
+   "question": "How fast is US private spending on data center construction growing?"
+  },
+  {
+   "id": "s09_bare",
+   "card": "datacenter_construction_growth",
+   "expect": "either",
+   "question": "What is the data center construction?"
+  },
+  {
+   "id": "s09_far_year",
+   "card": "datacenter_construction_growth",
+   "expect": "either",
+   "question": "What is the data center construction in 2099?"
+  },
+  {
+   "id": "s09_old_year",
+   "card": "datacenter_construction_growth",
+   "expect": "either",
+   "question": "What is the data center construction in 1990?"
+  },
+  {
+   "id": "s09_three_years",
+   "card": "datacenter_construction_growth",
+   "expect": "either",
+   "question": "What is the data center construction from 2019 to 2022 to 2025?"
+  },
+  {
+   "id": "s09_month_alone",
+   "card": "datacenter_construction_growth",
+   "expect": "either",
+   "question": "What is the data center construction in February?"
+  },
+  {
+   "id": "s09_no_such_day",
+   "card": "datacenter_construction_growth",
+   "expect": "either",
+   "question": "What is the data center construction on 31 June 2026?"
+  },
+  {
+   "id": "s09_last_years",
+   "card": "datacenter_construction_growth",
+   "expect": "either",
+   "question": "What is the data center construction in the last five years?"
+  },
+  {
+   "id": "s09_two_places",
+   "card": "datacenter_construction_growth",
+   "expect": "either",
+   "question": "What is the data center construction in Texas and California?"
+  },
+  {
+   "id": "s09_two_years",
+   "card": "datacenter_construction_growth",
+   "expect": "either",
+   "question": "What is the data center construction in 2025 and 2026?"
+  },
+  {
+   "id": "s10_own",
+   "card": "crude_stocks_week",
+   "expect": "answer",
+   "question": "How much commercial crude oil was in US stocks in the latest week, against a year before and the five-year average?"
+  },
+  {
+   "id": "s10_bare",
+   "card": "crude_stocks_week",
+   "expect": "either",
+   "question": "What is the crude stock?"
+  },
+  {
+   "id": "s10_far_year",
+   "card": "crude_stocks_week",
+   "expect": "either",
+   "question": "What is the crude stock in 2099?"
+  },
+  {
+   "id": "s10_old_year",
+   "card": "crude_stocks_week",
+   "expect": "either",
+   "question": "What is the crude stock in 1990?"
+  },
+  {
+   "id": "s10_three_years",
+   "card": "crude_stocks_week",
+   "expect": "either",
+   "question": "What is the crude stock from 2019 to 2022 to 2025?"
+  },
+  {
+   "id": "s10_month_alone",
+   "card": "crude_stocks_week",
+   "expect": "either",
+   "question": "What is the crude stock in February?"
+  },
+  {
+   "id": "s10_no_such_day",
+   "card": "crude_stocks_week",
+   "expect": "either",
+   "question": "What is the crude stock on 31 June 2026?"
+  },
+  {
+   "id": "s10_last_years",
+   "card": "crude_stocks_week",
+   "expect": "either",
+   "question": "What is the crude stock in the last five years?"
+  },
+  {
+   "id": "s10_two_places",
+   "card": "crude_stocks_week",
+   "expect": "either",
+   "question": "What is the crude stock in Texas and California?"
+  },
+  {
+   "id": "s10_two_years",
+   "card": "crude_stocks_week",
+   "expect": "either",
+   "question": "What is the crude stock in 2025 and 2026?"
+  },
+  {
+   "id": "s11_own",
+   "card": "retail_fuel_week",
+   "expect": "answer",
+   "question": "What did regular gasoline and diesel cost at the pump in the US in the latest week (or in a month named, the mean of its weeks), against a year before?"
+  },
+  {
+   "id": "s11_bare",
+   "card": "retail_fuel_week",
+   "expect": "either",
+   "question": "What is the gasoline price?"
+  },
+  {
+   "id": "s11_far_year",
+   "card": "retail_fuel_week",
+   "expect": "either",
+   "question": "What is the gasoline price in 2099?"
+  },
+  {
+   "id": "s11_old_year",
+   "card": "retail_fuel_week",
+   "expect": "either",
+   "question": "What is the gasoline price in 1990?"
+  },
+  {
+   "id": "s11_three_years",
+   "card": "retail_fuel_week",
+   "expect": "either",
+   "question": "What is the gasoline price from 2019 to 2022 to 2025?"
+  },
+  {
+   "id": "s11_month_alone",
+   "card": "retail_fuel_week",
+   "expect": "either",
+   "question": "What is the gasoline price in February?"
+  },
+  {
+   "id": "s11_no_such_day",
+   "card": "retail_fuel_week",
+   "expect": "either",
+   "question": "What is the gasoline price on 31 June 2026?"
+  },
+  {
+   "id": "s11_last_years",
+   "card": "retail_fuel_week",
+   "expect": "either",
+   "question": "What is the gasoline price in the last five years?"
+  },
+  {
+   "id": "s11_two_places",
+   "card": "retail_fuel_week",
+   "expect": "either",
+   "question": "What is the gasoline price in Texas and California?"
+  },
+  {
+   "id": "s11_two_years",
+   "card": "retail_fuel_week",
+   "expect": "either",
+   "question": "What is the gasoline price in 2025 and 2026?"
+  },
+  {
+   "id": "s12_own",
+   "card": "crude_imports_month",
+   "expect": "answer",
+   "question": "Which countries sent the most crude oil to the United States in a month or a year (the one named, else the latest month held), and how much came from Canada (or the country named)?"
+  },
+  {
+   "id": "s12_bare",
+   "card": "crude_imports_month",
+   "expect": "either",
+   "question": "What is the crude import?"
+  },
+  {
+   "id": "s12_far_year",
+   "card": "crude_imports_month",
+   "expect": "either",
+   "question": "What is the crude import in 2099?"
+  },
+  {
+   "id": "s12_old_year",
+   "card": "crude_imports_month",
+   "expect": "either",
+   "question": "What is the crude import in 1990?"
+  },
+  {
+   "id": "s12_three_years",
+   "card": "crude_imports_month",
+   "expect": "either",
+   "question": "What is the crude import from 2019 to 2022 to 2025?"
+  },
+  {
+   "id": "s12_month_alone",
+   "card": "crude_imports_month",
+   "expect": "either",
+   "question": "What is the crude import in February?"
+  },
+  {
+   "id": "s12_no_such_day",
+   "card": "crude_imports_month",
+   "expect": "either",
+   "question": "What is the crude import on 31 June 2026?"
+  },
+  {
+   "id": "s12_last_years",
+   "card": "crude_imports_month",
+   "expect": "either",
+   "question": "What is the crude import in the last five years?"
+  },
+  {
+   "id": "s12_two_places",
+   "card": "crude_imports_month",
+   "expect": "either",
+   "question": "What is the crude import in Texas and California?"
+  },
+  {
+   "id": "s12_two_years",
+   "card": "crude_imports_month",
+   "expect": "either",
+   "question": "What is the crude import in 2025 and 2026?"
+  },
+  {
+   "id": "s13_own",
+   "card": "generation_mix",
+   "expect": "answer",
+   "question": "How much electricity did a state or the US generate from each fuel, in a whole year or the latest month held?"
+  },
+  {
+   "id": "s13_bare",
+   "card": "generation_mix",
+   "expect": "either",
+   "question": "What is the generat wind electricity?"
+  },
+  {
+   "id": "s13_far_year",
+   "card": "generation_mix",
+   "expect": "either",
+   "question": "What is the generat wind electricity in 2099?"
+  },
+  {
+   "id": "s13_old_year",
+   "card": "generation_mix",
+   "expect": "either",
+   "question": "What is the generat wind electricity in 1990?"
+  },
+  {
+   "id": "s13_three_years",
+   "card": "generation_mix",
+   "expect": "either",
+   "question": "What is the generat wind electricity from 2019 to 2022 to 2025?"
+  },
+  {
+   "id": "s13_month_alone",
+   "card": "generation_mix",
+   "expect": "either",
+   "question": "What is the generat wind electricity in February?"
+  },
+  {
+   "id": "s13_no_such_day",
+   "card": "generation_mix",
+   "expect": "either",
+   "question": "What is the generat wind electricity on 31 June 2026?"
+  },
+  {
+   "id": "s13_last_years",
+   "card": "generation_mix",
+   "expect": "either",
+   "question": "What is the generat wind electricity in the last five years?"
+  },
+  {
+   "id": "s13_two_places",
+   "card": "generation_mix",
+   "expect": "either",
+   "question": "What is the generat wind electricity in Texas and California?"
+  },
+  {
+   "id": "s13_two_years",
+   "card": "generation_mix",
+   "expect": "either",
+   "question": "What is the generat wind electricity in 2025 and 2026?"
+  },
+  {
+   "id": "s14_own",
+   "card": "retail_power",
+   "expect": "answer",
+   "question": "What did electricity cost retail customers, how much was sold and to how many, in a state or the US, in the latest month held or a whole year?"
+  },
+  {
+   "id": "s14_bare",
+   "card": "retail_power",
+   "expect": "either",
+   "question": "What is the electricity retail?"
+  },
+  {
+   "id": "s14_far_year",
+   "card": "retail_power",
+   "expect": "either",
+   "question": "What is the electricity retail in 2099?"
+  },
+  {
+   "id": "s14_old_year",
+   "card": "retail_power",
+   "expect": "either",
+   "question": "What is the electricity retail in 1990?"
+  },
+  {
+   "id": "s14_three_years",
+   "card": "retail_power",
+   "expect": "either",
+   "question": "What is the electricity retail from 2019 to 2022 to 2025?"
+  },
+  {
+   "id": "s14_month_alone",
+   "card": "retail_power",
+   "expect": "either",
+   "question": "What is the electricity retail in February?"
+  },
+  {
+   "id": "s14_no_such_day",
+   "card": "retail_power",
+   "expect": "either",
+   "question": "What is the electricity retail on 31 June 2026?"
+  },
+  {
+   "id": "s14_last_years",
+   "card": "retail_power",
+   "expect": "either",
+   "question": "What is the electricity retail in the last five years?"
+  },
+  {
+   "id": "s14_two_places",
+   "card": "retail_power",
+   "expect": "either",
+   "question": "What is the electricity retail in Texas and California?"
+  },
+  {
+   "id": "s14_two_years",
+   "card": "retail_power",
+   "expect": "either",
+   "question": "What is the electricity retail in 2025 and 2026?"
+  },
+  {
+   "id": "s15_own",
+   "card": "spot_price_day",
+   "expect": "answer",
+   "question": "What was the spot price of WTI crude, Brent crude or Henry Hub natural gas on the latest trading day held, against a year before?"
+  },
+  {
+   "id": "s15_bare",
+   "card": "spot_price_day",
+   "expect": "either",
+   "question": "What is the wti spot?"
+  },
+  {
+   "id": "s15_far_year",
+   "card": "spot_price_day",
+   "expect": "either",
+   "question": "What is the wti spot in 2099?"
+  },
+  {
+   "id": "s15_old_year",
+   "card": "spot_price_day",
+   "expect": "either",
+   "question": "What is the wti spot in 1990?"
+  },
+  {
+   "id": "s15_three_years",
+   "card": "spot_price_day",
+   "expect": "either",
+   "question": "What is the wti spot from 2019 to 2022 to 2025?"
+  },
+  {
+   "id": "s15_month_alone",
+   "card": "spot_price_day",
+   "expect": "either",
+   "question": "What is the wti spot in February?"
+  },
+  {
+   "id": "s15_no_such_day",
+   "card": "spot_price_day",
+   "expect": "either",
+   "question": "What is the wti spot on 31 June 2026?"
+  },
+  {
+   "id": "s15_last_years",
+   "card": "spot_price_day",
+   "expect": "either",
+   "question": "What is the wti spot in the last five years?"
+  },
+  {
+   "id": "s15_two_places",
+   "card": "spot_price_day",
+   "expect": "either",
+   "question": "What is the wti spot in Texas and California?"
+  },
+  {
+   "id": "s15_two_years",
+   "card": "spot_price_day",
+   "expect": "either",
+   "question": "What is the wti spot in 2025 and 2026?"
+  },
+  {
+   "id": "s16_own",
+   "card": "lng_exports_month",
+   "expect": "answer",
+   "question": "How much liquefied natural gas did the United States export in a month (the one named, else the latest held), against a year before, and from which terminals?"
+  },
+  {
+   "id": "s16_bare",
+   "card": "lng_exports_month",
+   "expect": "either",
+   "question": "What is the lng export?"
+  },
+  {
+   "id": "s16_far_year",
+   "card": "lng_exports_month",
+   "expect": "either",
+   "question": "What is the lng export in 2099?"
+  },
+  {
+   "id": "s16_old_year",
+   "card": "lng_exports_month",
+   "expect": "either",
+   "question": "What is the lng export in 1990?"
+  },
+  {
+   "id": "s16_three_years",
+   "card": "lng_exports_month",
+   "expect": "either",
+   "question": "What is the lng export from 2019 to 2022 to 2025?"
+  },
+  {
+   "id": "s16_month_alone",
+   "card": "lng_exports_month",
+   "expect": "either",
+   "question": "What is the lng export in February?"
+  },
+  {
+   "id": "s16_no_such_day",
+   "card": "lng_exports_month",
+   "expect": "either",
+   "question": "What is the lng export on 31 June 2026?"
+  },
+  {
+   "id": "s16_last_years",
+   "card": "lng_exports_month",
+   "expect": "either",
+   "question": "What is the lng export in the last five years?"
+  },
+  {
+   "id": "s16_two_places",
+   "card": "lng_exports_month",
+   "expect": "either",
+   "question": "What is the lng export in Texas and California?"
+  },
+  {
+   "id": "s16_two_years",
+   "card": "lng_exports_month",
+   "expect": "either",
+   "question": "What is the lng export in 2025 and 2026?"
+  },
+  {
+   "id": "s17_own",
+   "card": "peak_demand_year",
+   "expect": "answer",
+   "question": "What was the highest hourly demand on ERCOT, CAISO or the Southwest Power Pool in a year, and on which day?"
+  },
+  {
+   "id": "s17_bare",
+   "card": "peak_demand_year",
+   "expect": "either",
+   "question": "What is the demand highest?"
+  },
+  {
+   "id": "s17_far_year",
+   "card": "peak_demand_year",
+   "expect": "either",
+   "question": "What is the demand highest in 2099?"
+  },
+  {
+   "id": "s17_old_year",
+   "card": "peak_demand_year",
+   "expect": "either",
+   "question": "What is the demand highest in 1990?"
+  },
+  {
+   "id": "s17_three_years",
+   "card": "peak_demand_year",
+   "expect": "either",
+   "question": "What is the demand highest from 2019 to 2022 to 2025?"
+  },
+  {
+   "id": "s17_month_alone",
+   "card": "peak_demand_year",
+   "expect": "either",
+   "question": "What is the demand highest in February?"
+  },
+  {
+   "id": "s17_no_such_day",
+   "card": "peak_demand_year",
+   "expect": "either",
+   "question": "What is the demand highest on 31 June 2026?"
+  },
+  {
+   "id": "s17_last_years",
+   "card": "peak_demand_year",
+   "expect": "either",
+   "question": "What is the demand highest in the last five years?"
+  },
+  {
+   "id": "s17_two_places",
+   "card": "peak_demand_year",
+   "expect": "either",
+   "question": "What is the demand highest in Texas and California?"
+  },
+  {
+   "id": "s17_two_years",
+   "card": "peak_demand_year",
+   "expect": "either",
+   "question": "What is the demand highest in 2025 and 2026?"
+  },
+  {
+   "id": "s18_own",
+   "card": "battery_capacity",
+   "expect": "answer",
+   "question": "How many MW of battery storage were operating in a state or the US in the latest month EIA-860M gives, and how many MWh?"
+  },
+  {
+   "id": "s18_bare",
+   "card": "battery_capacity",
+   "expect": "either",
+   "question": "What is the batter mw?"
+  },
+  {
+   "id": "s18_far_year",
+   "card": "battery_capacity",
+   "expect": "either",
+   "question": "What is the batter mw in 2099?"
+  },
+  {
+   "id": "s18_old_year",
+   "card": "battery_capacity",
+   "expect": "either",
+   "question": "What is the batter mw in 1990?"
+  },
+  {
+   "id": "s18_three_years",
+   "card": "battery_capacity",
+   "expect": "either",
+   "question": "What is the batter mw from 2019 to 2022 to 2025?"
+  },
+  {
+   "id": "s18_month_alone",
+   "card": "battery_capacity",
+   "expect": "either",
+   "question": "What is the batter mw in February?"
+  },
+  {
+   "id": "s18_no_such_day",
+   "card": "battery_capacity",
+   "expect": "either",
+   "question": "What is the batter mw on 31 June 2026?"
+  },
+  {
+   "id": "s18_last_years",
+   "card": "battery_capacity",
+   "expect": "either",
+   "question": "What is the batter mw in the last five years?"
+  },
+  {
+   "id": "s18_two_places",
+   "card": "battery_capacity",
+   "expect": "either",
+   "question": "What is the batter mw in Texas and California?"
+  },
+  {
+   "id": "s18_two_years",
+   "card": "battery_capacity",
+   "expect": "either",
+   "question": "What is the batter mw in 2025 and 2026?"
+  },
+  {
+   "id": "s19_own",
+   "card": "capacity_by_technology",
+   "expect": "answer",
+   "question": "How many MW of solar, wind, nuclear, coal, natural gas, hydro or geothermal generators were operating in a state or the US in the latest month EIA-860M gives?"
+  },
+  {
+   "id": "s19_bare",
+   "card": "capacity_by_technology",
+   "expect": "either",
+   "question": "What is the solar mw?"
+  },
+  {
+   "id": "s19_far_year",
+   "card": "capacity_by_technology",
+   "expect": "either",
+   "question": "What is the solar mw in 2099?"
+  },
+  {
+   "id": "s19_old_year",
+   "card": "capacity_by_technology",
+   "expect": "either",
+   "question": "What is the solar mw in 1990?"
+  },
+  {
+   "id": "s19_three_years",
+   "card": "capacity_by_technology",
+   "expect": "either",
+   "question": "What is the solar mw from 2019 to 2022 to 2025?"
+  },
+  {
+   "id": "s19_month_alone",
+   "card": "capacity_by_technology",
+   "expect": "either",
+   "question": "What is the solar mw in February?"
+  },
+  {
+   "id": "s19_no_such_day",
+   "card": "capacity_by_technology",
+   "expect": "either",
+   "question": "What is the solar mw on 31 June 2026?"
+  },
+  {
+   "id": "s19_last_years",
+   "card": "capacity_by_technology",
+   "expect": "either",
+   "question": "What is the solar mw in the last five years?"
+  },
+  {
+   "id": "s19_two_places",
+   "card": "capacity_by_technology",
+   "expect": "either",
+   "question": "What is the solar mw in Texas and California?"
+  },
+  {
+   "id": "s19_two_years",
+   "card": "capacity_by_technology",
+   "expect": "either",
+   "question": "What is the solar mw in 2025 and 2026?"
+  },
+  {
+   "id": "s20_own",
+   "card": "hub_price_year",
+   "expect": "answer",
+   "question": "What was the day-ahead price at CAISO's SP15, NP15 or ZP26 hub over a year: its highest and lowest hour, its hours below zero, and its mean?"
+  },
+  {
+   "id": "s20_bare",
+   "card": "hub_price_year",
+   "expect": "either",
+   "question": "What is the sp15 price day ahead?"
+  },
+  {
+   "id": "s20_far_year",
+   "card": "hub_price_year",
+   "expect": "either",
+   "question": "What is the sp15 price day ahead in 2099?"
+  },
+  {
+   "id": "s20_old_year",
+   "card": "hub_price_year",
+   "expect": "either",
+   "question": "What is the sp15 price day ahead in 1990?"
+  },
+  {
+   "id": "s20_three_years",
+   "card": "hub_price_year",
+   "expect": "either",
+   "question": "What is the sp15 price day ahead from 2019 to 2022 to 2025?"
+  },
+  {
+   "id": "s20_month_alone",
+   "card": "hub_price_year",
+   "expect": "either",
+   "question": "What is the sp15 price day ahead in February?"
+  },
+  {
+   "id": "s20_no_such_day",
+   "card": "hub_price_year",
+   "expect": "either",
+   "question": "What is the sp15 price day ahead on 31 June 2026?"
+  },
+  {
+   "id": "s20_last_years",
+   "card": "hub_price_year",
+   "expect": "either",
+   "question": "What is the sp15 price day ahead in the last five years?"
+  },
+  {
+   "id": "s20_two_places",
+   "card": "hub_price_year",
+   "expect": "either",
+   "question": "What is the sp15 price day ahead in Texas and California?"
+  },
+  {
+   "id": "s20_two_years",
+   "card": "hub_price_year",
+   "expect": "either",
+   "question": "What is the sp15 price day ahead in 2025 and 2026?"
+  },
+  {
+   "id": "s21_own",
+   "card": "wind_solar_month",
+   "expect": "answer",
+   "question": "How much electricity did wind or solar generate on ERCOT, CAISO or the Southwest Power Pool in a month: the mean over its hours, the total, the highest hour?"
+  },
+  {
+   "id": "s21_bare",
+   "card": "wind_solar_month",
+   "expect": "either",
+   "question": "What is the wind ercot hourly?"
+  },
+  {
+   "id": "s21_far_year",
+   "card": "wind_solar_month",
+   "expect": "either",
+   "question": "What is the wind ercot hourly in 2099?"
+  },
+  {
+   "id": "s21_old_year",
+   "card": "wind_solar_month",
+   "expect": "either",
+   "question": "What is the wind ercot hourly in 1990?"
+  },
+  {
+   "id": "s21_three_years",
+   "card": "wind_solar_month",
+   "expect": "either",
+   "question": "What is the wind ercot hourly from 2019 to 2022 to 2025?"
+  },
+  {
+   "id": "s21_month_alone",
+   "card": "wind_solar_month",
+   "expect": "either",
+   "question": "What is the wind ercot hourly in February?"
+  },
+  {
+   "id": "s21_no_such_day",
+   "card": "wind_solar_month",
+   "expect": "either",
+   "question": "What is the wind ercot hourly on 31 June 2026?"
+  },
+  {
+   "id": "s21_last_years",
+   "card": "wind_solar_month",
+   "expect": "either",
+   "question": "What is the wind ercot hourly in the last five years?"
+  },
+  {
+   "id": "s21_two_places",
+   "card": "wind_solar_month",
+   "expect": "either",
+   "question": "What is the wind ercot hourly in Texas and California?"
+  },
+  {
+   "id": "s21_two_years",
+   "card": "wind_solar_month",
+   "expect": "either",
+   "question": "What is the wind ercot hourly in 2025 and 2026?"
+  },
+  {
+   "id": "s22_own",
+   "card": "interchange_year",
+   "expect": "answer",
+   "question": "How much electricity did ERCOT, CAISO or the Southwest Power Pool send to and receive from each neighbouring grid over a year?"
+  },
+  {
+   "id": "s22_bare",
+   "card": "interchange_year",
+   "expect": "either",
+   "question": "What is the exchange ercot neighbo?"
+  },
+  {
+   "id": "s22_far_year",
+   "card": "interchange_year",
+   "expect": "either",
+   "question": "What is the exchange ercot neighbo in 2099?"
+  },
+  {
+   "id": "s22_old_year",
+   "card": "interchange_year",
+   "expect": "either",
+   "question": "What is the exchange ercot neighbo in 1990?"
+  },
+  {
+   "id": "s22_three_years",
+   "card": "interchange_year",
+   "expect": "either",
+   "question": "What is the exchange ercot neighbo from 2019 to 2022 to 2025?"
+  },
+  {
+   "id": "s22_month_alone",
+   "card": "interchange_year",
+   "expect": "either",
+   "question": "What is the exchange ercot neighbo in February?"
+  },
+  {
+   "id": "s22_no_such_day",
+   "card": "interchange_year",
+   "expect": "either",
+   "question": "What is the exchange ercot neighbo on 31 June 2026?"
+  },
+  {
+   "id": "s22_last_years",
+   "card": "interchange_year",
+   "expect": "either",
+   "question": "What is the exchange ercot neighbo in the last five years?"
+  },
+  {
+   "id": "s22_two_places",
+   "card": "interchange_year",
+   "expect": "either",
+   "question": "What is the exchange ercot neighbo in Texas and California?"
+  },
+  {
+   "id": "s22_two_years",
+   "card": "interchange_year",
+   "expect": "either",
+   "question": "What is the exchange ercot neighbo in 2025 and 2026?"
+  },
+  {
+   "id": "s23_own",
+   "card": "interconnection_time",
+   "expect": "answer",
+   "question": "How long did projects take from interconnection request to commercial operation in CAISO, ERCOT, the Southwest Power Pool, or the non-ISO West or Southeast (a fuel and a year of operation if named, else the five latest years)?"
+  },
+  {
+   "id": "s23_bare",
+   "card": "interconnection_time",
+   "expect": "either",
+   "question": "What is the interconnect how long?"
+  },
+  {
+   "id": "s23_far_year",
+   "card": "interconnection_time",
+   "expect": "either",
+   "question": "What is the interconnect how long in 2099?"
+  },
+  {
+   "id": "s23_old_year",
+   "card": "interconnection_time",
+   "expect": "either",
+   "question": "What is the interconnect how long in 1990?"
+  },
+  {
+   "id": "s23_three_years",
+   "card": "interconnection_time",
+   "expect": "either",
+   "question": "What is the interconnect how long from 2019 to 2022 to 2025?"
+  },
+  {
+   "id": "s23_month_alone",
+   "card": "interconnection_time",
+   "expect": "either",
+   "question": "What is the interconnect how long in February?"
+  },
+  {
+   "id": "s23_no_such_day",
+   "card": "interconnection_time",
+   "expect": "either",
+   "question": "What is the interconnect how long on 31 June 2026?"
+  },
+  {
+   "id": "s23_last_years",
+   "card": "interconnection_time",
+   "expect": "either",
+   "question": "What is the interconnect how long in the last five years?"
+  },
+  {
+   "id": "s23_two_places",
+   "card": "interconnection_time",
+   "expect": "either",
+   "question": "What is the interconnect how long in Texas and California?"
+  },
+  {
+   "id": "s23_two_years",
+   "card": "interconnection_time",
+   "expect": "either",
+   "question": "What is the interconnect how long in 2025 and 2026?"
+  },
+  {
+   "id": "s24_own",
+   "card": "ercot_battery_month",
+   "expect": "answer",
+   "question": "What was the highest hourly discharge (and charge) of ERCOT's battery fleet in a month, and how much energy did it discharge and charge?"
+  },
+  {
+   "id": "s24_bare",
+   "card": "ercot_battery_month",
+   "expect": "either",
+   "question": "What is the batter ercot discharg?"
+  },
+  {
+   "id": "s24_far_year",
+   "card": "ercot_battery_month",
+   "expect": "either",
+   "question": "What is the batter ercot discharg in 2099?"
+  },
+  {
+   "id": "s24_old_year",
+   "card": "ercot_battery_month",
+   "expect": "either",
+   "question": "What is the batter ercot discharg in 1990?"
+  },
+  {
+   "id": "s24_three_years",
+   "card": "ercot_battery_month",
+   "expect": "either",
+   "question": "What is the batter ercot discharg from 2019 to 2022 to 2025?"
+  },
+  {
+   "id": "s24_month_alone",
+   "card": "ercot_battery_month",
+   "expect": "either",
+   "question": "What is the batter ercot discharg in February?"
+  },
+  {
+   "id": "s24_no_such_day",
+   "card": "ercot_battery_month",
+   "expect": "either",
+   "question": "What is the batter ercot discharg on 31 June 2026?"
+  },
+  {
+   "id": "s24_last_years",
+   "card": "ercot_battery_month",
+   "expect": "either",
+   "question": "What is the batter ercot discharg in the last five years?"
+  },
+  {
+   "id": "s24_two_places",
+   "card": "ercot_battery_month",
+   "expect": "either",
+   "question": "What is the batter ercot discharg in Texas and California?"
+  },
+  {
+   "id": "s24_two_years",
+   "card": "ercot_battery_month",
+   "expect": "either",
+   "question": "What is the batter ercot discharg in 2025 and 2026?"
+  },
+  {
+   "id": "s25_own",
+   "card": "ercot_reserve_margin",
+   "expect": "answer",
+   "question": "What planning reserve margin does ERCOT's latest Capacity, Demand and Reserves report held give, season by season (summer unless another is named)?"
+  },
+  {
+   "id": "s25_bare",
+   "card": "ercot_reserve_margin",
+   "expect": "either",
+   "question": "What is the reserve margin ercot?"
+  },
+  {
+   "id": "s25_far_year",
+   "card": "ercot_reserve_margin",
+   "expect": "either",
+   "question": "What is the reserve margin ercot in 2099?"
+  },
+  {
+   "id": "s25_old_year",
+   "card": "ercot_reserve_margin",
+   "expect": "either",
+   "question": "What is the reserve margin ercot in 1990?"
+  },
+  {
+   "id": "s25_three_years",
+   "card": "ercot_reserve_margin",
+   "expect": "either",
+   "question": "What is the reserve margin ercot from 2019 to 2022 to 2025?"
+  },
+  {
+   "id": "s25_month_alone",
+   "card": "ercot_reserve_margin",
+   "expect": "either",
+   "question": "What is the reserve margin ercot in February?"
+  },
+  {
+   "id": "s25_no_such_day",
+   "card": "ercot_reserve_margin",
+   "expect": "either",
+   "question": "What is the reserve margin ercot on 31 June 2026?"
+  },
+  {
+   "id": "s25_last_years",
+   "card": "ercot_reserve_margin",
+   "expect": "either",
+   "question": "What is the reserve margin ercot in the last five years?"
+  },
+  {
+   "id": "s25_two_places",
+   "card": "ercot_reserve_margin",
+   "expect": "either",
+   "question": "What is the reserve margin ercot in Texas and California?"
+  },
+  {
+   "id": "s25_two_years",
+   "card": "ercot_reserve_margin",
+   "expect": "either",
+   "question": "What is the reserve margin ercot in 2025 and 2026?"
+  },
+  {
+   "id": "s26_own",
+   "card": "wind_solar_share",
+   "expect": "answer",
+   "question": "What share of the electricity generated on ERCOT, CAISO or the Southwest Power Pool came from wind or from solar, in a year (or a month named)?"
+  },
+  {
+   "id": "s26_bare",
+   "card": "wind_solar_share",
+   "expect": "either",
+   "question": "What is the wind ercot share?"
+  },
+  {
+   "id": "s26_far_year",
+   "card": "wind_solar_share",
+   "expect": "either",
+   "question": "What is the wind ercot share in 2099?"
+  },
+  {
+   "id": "s26_old_year",
+   "card": "wind_solar_share",
+   "expect": "either",
+   "question": "What is the wind ercot share in 1990?"
+  },
+  {
+   "id": "s26_three_years",
+   "card": "wind_solar_share",
+   "expect": "either",
+   "question": "What is the wind ercot share from 2019 to 2022 to 2025?"
+  },
+  {
+   "id": "s26_month_alone",
+   "card": "wind_solar_share",
+   "expect": "either",
+   "question": "What is the wind ercot share in February?"
+  },
+  {
+   "id": "s26_no_such_day",
+   "card": "wind_solar_share",
+   "expect": "either",
+   "question": "What is the wind ercot share on 31 June 2026?"
+  },
+  {
+   "id": "s26_last_years",
+   "card": "wind_solar_share",
+   "expect": "either",
+   "question": "What is the wind ercot share in the last five years?"
+  },
+  {
+   "id": "s26_two_places",
+   "card": "wind_solar_share",
+   "expect": "either",
+   "question": "What is the wind ercot share in Texas and California?"
+  },
+  {
+   "id": "s26_two_years",
+   "card": "wind_solar_share",
+   "expect": "either",
+   "question": "What is the wind ercot share in 2025 and 2026?"
+  },
+  {
+   "id": "s27_own",
+   "card": "ercot_hub_price",
+   "expect": "answer",
+   "question": "What was the mean day-ahead and real-time price at an ERCOT trading hub (North, Houston, South, West or the hub average) over a month or a year, and the gap between them?"
+  },
+  {
+   "id": "s27_bare",
+   "card": "ercot_hub_price",
+   "expect": "either",
+   "question": "What is the ercot hub price?"
+  },
+  {
+   "id": "s27_far_year",
+   "card": "ercot_hub_price",
+   "expect": "either",
+   "question": "What is the ercot hub price in 2099?"
+  },
+  {
+   "id": "s27_old_year",
+   "card": "ercot_hub_price",
+   "expect": "either",
+   "question": "What is the ercot hub price in 1990?"
+  },
+  {
+   "id": "s27_three_years",
+   "card": "ercot_hub_price",
+   "expect": "either",
+   "question": "What is the ercot hub price from 2019 to 2022 to 2025?"
+  },
+  {
+   "id": "s27_month_alone",
+   "card": "ercot_hub_price",
+   "expect": "either",
+   "question": "What is the ercot hub price in February?"
+  },
+  {
+   "id": "s27_no_such_day",
+   "card": "ercot_hub_price",
+   "expect": "either",
+   "question": "What is the ercot hub price on 31 June 2026?"
+  },
+  {
+   "id": "s27_last_years",
+   "card": "ercot_hub_price",
+   "expect": "either",
+   "question": "What is the ercot hub price in the last five years?"
+  },
+  {
+   "id": "s27_two_places",
+   "card": "ercot_hub_price",
+   "expect": "either",
+   "question": "What is the ercot hub price in Texas and California?"
+  },
+  {
+   "id": "s27_two_years",
+   "card": "ercot_hub_price",
+   "expect": "either",
+   "question": "What is the ercot hub price in 2025 and 2026?"
+  },
+  {
+   "id": "s28_own",
+   "card": "spp_hub_year",
+   "expect": "answer",
+   "question": "What was the day-ahead price at the Southwest Power Pool's North or South hub over a year: its mean, its highest and lowest hour, its hours below zero?"
+  },
+  {
+   "id": "s28_bare",
+   "card": "spp_hub_year",
+   "expect": "either",
+   "question": "What is the spp price day ahead?"
+  },
+  {
+   "id": "s28_far_year",
+   "card": "spp_hub_year",
+   "expect": "either",
+   "question": "What is the spp price day ahead in 2099?"
+  },
+  {
+   "id": "s28_old_year",
+   "card": "spp_hub_year",
+   "expect": "either",
+   "question": "What is the spp price day ahead in 1990?"
+  },
+  {
+   "id": "s28_three_years",
+   "card": "spp_hub_year",
+   "expect": "either",
+   "question": "What is the spp price day ahead from 2019 to 2022 to 2025?"
+  },
+  {
+   "id": "s28_month_alone",
+   "card": "spp_hub_year",
+   "expect": "either",
+   "question": "What is the spp price day ahead in February?"
+  },
+  {
+   "id": "s28_no_such_day",
+   "card": "spp_hub_year",
+   "expect": "either",
+   "question": "What is the spp price day ahead on 31 June 2026?"
+  },
+  {
+   "id": "s28_last_years",
+   "card": "spp_hub_year",
+   "expect": "either",
+   "question": "What is the spp price day ahead in the last five years?"
+  },
+  {
+   "id": "s28_two_places",
+   "card": "spp_hub_year",
+   "expect": "either",
+   "question": "What is the spp price day ahead in Texas and California?"
+  },
+  {
+   "id": "s28_two_years",
+   "card": "spp_hub_year",
+   "expect": "either",
+   "question": "What is the spp price day ahead in 2025 and 2026?"
+  },
+  {
+   "id": "s29_own",
+   "card": "queue_mw",
+   "expect": "answer",
+   "question": "How many projects, and how many MW, are active (or withdrawn, or completed) in the interconnection queue of ERCOT, CAISO, the Southwest Power Pool, or the non-ISO West or Southeast, all fuels or one?"
+  },
+  {
+   "id": "s29_bare",
+   "card": "queue_mw",
+   "expect": "either",
+   "question": "What is the queue interconnection mw?"
+  },
+  {
+   "id": "s29_far_year",
+   "card": "queue_mw",
+   "expect": "either",
+   "question": "What is the queue interconnection mw in 2099?"
+  },
+  {
+   "id": "s29_old_year",
+   "card": "queue_mw",
+   "expect": "either",
+   "question": "What is the queue interconnection mw in 1990?"
+  },
+  {
+   "id": "s29_three_years",
+   "card": "queue_mw",
+   "expect": "either",
+   "question": "What is the queue interconnection mw from 2019 to 2022 to 2025?"
+  },
+  {
+   "id": "s29_month_alone",
+   "card": "queue_mw",
+   "expect": "either",
+   "question": "What is the queue interconnection mw in February?"
+  },
+  {
+   "id": "s29_no_such_day",
+   "card": "queue_mw",
+   "expect": "either",
+   "question": "What is the queue interconnection mw on 31 June 2026?"
+  },
+  {
+   "id": "s29_last_years",
+   "card": "queue_mw",
+   "expect": "either",
+   "question": "What is the queue interconnection mw in the last five years?"
+  },
+  {
+   "id": "s29_two_places",
+   "card": "queue_mw",
+   "expect": "either",
+   "question": "What is the queue interconnection mw in Texas and California?"
+  },
+  {
+   "id": "s29_two_years",
+   "card": "queue_mw",
+   "expect": "either",
+   "question": "What is the queue interconnection mw in 2025 and 2026?"
+  },
+  {
+   "id": "s30_own",
+   "card": "curtailment_year",
+   "expect": "answer",
+   "question": "How much wind and solar did CAISO or the Southwest Power Pool curtail in a year, in MWh, against the year before?"
+  },
+  {
+   "id": "s30_bare",
+   "card": "curtailment_year",
+   "expect": "either",
+   "question": "What is the curtail caiso how much?"
+  },
+  {
+   "id": "s30_far_year",
+   "card": "curtailment_year",
+   "expect": "either",
+   "question": "What is the curtail caiso how much in 2099?"
+  },
+  {
+   "id": "s30_old_year",
+   "card": "curtailment_year",
+   "expect": "either",
+   "question": "What is the curtail caiso how much in 1990?"
+  },
+  {
+   "id": "s30_three_years",
+   "card": "curtailment_year",
+   "expect": "either",
+   "question": "What is the curtail caiso how much from 2019 to 2022 to 2025?"
+  },
+  {
+   "id": "s30_month_alone",
+   "card": "curtailment_year",
+   "expect": "either",
+   "question": "What is the curtail caiso how much in February?"
+  },
+  {
+   "id": "s30_no_such_day",
+   "card": "curtailment_year",
+   "expect": "either",
+   "question": "What is the curtail caiso how much on 31 June 2026?"
+  },
+  {
+   "id": "s30_last_years",
+   "card": "curtailment_year",
+   "expect": "either",
+   "question": "What is the curtail caiso how much in the last five years?"
+  },
+  {
+   "id": "s30_two_places",
+   "card": "curtailment_year",
+   "expect": "either",
+   "question": "What is the curtail caiso how much in Texas and California?"
+  },
+  {
+   "id": "s30_two_years",
+   "card": "curtailment_year",
+   "expect": "either",
+   "question": "What is the curtail caiso how much in 2025 and 2026?"
+  },
+  {
+   "id": "s31_own",
+   "card": "nuclear_outage_day",
+   "expect": "answer",
+   "question": "How much US nuclear capacity was out of service on a day named, against the same day a year before?"
+  },
+  {
+   "id": "s31_bare",
+   "card": "nuclear_outage_day",
+   "expect": "either",
+   "question": "What is the nuclear outage january?"
+  },
+  {
+   "id": "s31_far_year",
+   "card": "nuclear_outage_day",
+   "expect": "either",
+   "question": "What is the nuclear outage january in 2099?"
+  },
+  {
+   "id": "s31_old_year",
+   "card": "nuclear_outage_day",
+   "expect": "either",
+   "question": "What is the nuclear outage january in 1990?"
+  },
+  {
+   "id": "s31_three_years",
+   "card": "nuclear_outage_day",
+   "expect": "either",
+   "question": "What is the nuclear outage january from 2019 to 2022 to 2025?"
+  },
+  {
+   "id": "s31_month_alone",
+   "card": "nuclear_outage_day",
+   "expect": "either",
+   "question": "What is the nuclear outage january in February?"
+  },
+  {
+   "id": "s31_no_such_day",
+   "card": "nuclear_outage_day",
+   "expect": "either",
+   "question": "What is the nuclear outage january on 31 June 2026?"
+  },
+  {
+   "id": "s31_last_years",
+   "card": "nuclear_outage_day",
+   "expect": "either",
+   "question": "What is the nuclear outage january in the last five years?"
+  },
+  {
+   "id": "s31_two_places",
+   "card": "nuclear_outage_day",
+   "expect": "either",
+   "question": "What is the nuclear outage january in Texas and California?"
+  },
+  {
+   "id": "s31_two_years",
+   "card": "nuclear_outage_day",
+   "expect": "either",
+   "question": "What is the nuclear outage january in 2025 and 2026?"
+  },
+  {
+   "id": "s32_own",
+   "card": "premium_years",
+   "expect": "answer",
+   "question": "How far did the Texas evening price premium (ERCOT's bus average, evening median less midday median) move from one year to another?"
+  },
+  {
+   "id": "s32_bare",
+   "card": "premium_years",
+   "expect": "either",
+   "question": "What is the premium texas evening?"
+  },
+  {
+   "id": "s32_far_year",
+   "card": "premium_years",
+   "expect": "either",
+   "question": "What is the premium texas evening in 2099?"
+  },
+  {
+   "id": "s32_old_year",
+   "card": "premium_years",
+   "expect": "either",
+   "question": "What is the premium texas evening in 1990?"
+  },
+  {
+   "id": "s32_three_years",
+   "card": "premium_years",
+   "expect": "either",
+   "question": "What is the premium texas evening from 2019 to 2022 to 2025?"
+  },
+  {
+   "id": "s32_month_alone",
+   "card": "premium_years",
+   "expect": "either",
+   "question": "What is the premium texas evening in February?"
+  },
+  {
+   "id": "s32_no_such_day",
+   "card": "premium_years",
+   "expect": "either",
+   "question": "What is the premium texas evening on 31 June 2026?"
+  },
+  {
+   "id": "s32_last_years",
+   "card": "premium_years",
+   "expect": "either",
+   "question": "What is the premium texas evening in the last five years?"
+  },
+  {
+   "id": "s32_two_places",
+   "card": "premium_years",
+   "expect": "either",
+   "question": "What is the premium texas evening in Texas and California?"
+  },
+  {
+   "id": "s32_two_years",
+   "card": "premium_years",
+   "expect": "either",
+   "question": "What is the premium texas evening in 2025 and 2026?"
+  },
+  {
+   "id": "s33_own",
+   "card": "grid_notices",
+   "expect": "answer",
+   "question": "How many grid emergency notices (Flex Alerts, Energy Emergency Alerts, watches and the like) did CAISO or ERCOT issue in a year or a month, by kind?"
+  },
+  {
+   "id": "s33_bare",
+   "card": "grid_notices",
+   "expect": "either",
+   "question": "What is the caiso emergenc how many?"
+  },
+  {
+   "id": "s33_far_year",
+   "card": "grid_notices",
+   "expect": "either",
+   "question": "What is the caiso emergenc how many in 2099?"
+  },
+  {
+   "id": "s33_old_year",
+   "card": "grid_notices",
+   "expect": "either",
+   "question": "What is the caiso emergenc how many in 1990?"
+  },
+  {
+   "id": "s33_three_years",
+   "card": "grid_notices",
+   "expect": "either",
+   "question": "What is the caiso emergenc how many from 2019 to 2022 to 2025?"
+  },
+  {
+   "id": "s33_month_alone",
+   "card": "grid_notices",
+   "expect": "either",
+   "question": "What is the caiso emergenc how many in February?"
+  },
+  {
+   "id": "s33_no_such_day",
+   "card": "grid_notices",
+   "expect": "either",
+   "question": "What is the caiso emergenc how many on 31 June 2026?"
+  },
+  {
+   "id": "s33_last_years",
+   "card": "grid_notices",
+   "expect": "either",
+   "question": "What is the caiso emergenc how many in the last five years?"
+  },
+  {
+   "id": "s33_two_places",
+   "card": "grid_notices",
+   "expect": "either",
+   "question": "What is the caiso emergenc how many in Texas and California?"
+  },
+  {
+   "id": "s33_two_years",
+   "card": "grid_notices",
+   "expect": "either",
+   "question": "What is the caiso emergenc how many in 2025 and 2026?"
+  },
+  {
+   "id": "s34_own",
+   "card": "battery_states",
+   "expect": "answer",
+   "question": "Which states have the most battery storage operating, or added the most in a year, in EIA-860M's latest month?"
+  },
+  {
+   "id": "s34_bare",
+   "card": "battery_states",
+   "expect": "either",
+   "question": "What is the batter which state?"
+  },
+  {
+   "id": "s34_far_year",
+   "card": "battery_states",
+   "expect": "either",
+   "question": "What is the batter which state in 2099?"
+  },
+  {
+   "id": "s34_old_year",
+   "card": "battery_states",
+   "expect": "either",
+   "question": "What is the batter which state in 1990?"
+  },
+  {
+   "id": "s34_three_years",
+   "card": "battery_states",
+   "expect": "either",
+   "question": "What is the batter which state from 2019 to 2022 to 2025?"
+  },
+  {
+   "id": "s34_month_alone",
+   "card": "battery_states",
+   "expect": "either",
+   "question": "What is the batter which state in February?"
+  },
+  {
+   "id": "s34_no_such_day",
+   "card": "battery_states",
+   "expect": "either",
+   "question": "What is the batter which state on 31 June 2026?"
+  },
+  {
+   "id": "s34_last_years",
+   "card": "battery_states",
+   "expect": "either",
+   "question": "What is the batter which state in the last five years?"
+  },
+  {
+   "id": "s34_two_places",
+   "card": "battery_states",
+   "expect": "either",
+   "question": "What is the batter which state in Texas and California?"
+  },
+  {
+   "id": "s34_two_years",
+   "card": "battery_states",
+   "expect": "either",
+   "question": "What is the batter which state in 2025 and 2026?"
+  },
+  {
+   "id": "s35_own",
+   "card": "crude_states_year",
+   "expect": "answer",
+   "question": "Which states produced the most crude oil in a year, in thousand barrels a day?"
+  },
+  {
+   "id": "s35_bare",
+   "card": "crude_states_year",
+   "expect": "either",
+   "question": "What is the crude state produc most?"
+  },
+  {
+   "id": "s35_far_year",
+   "card": "crude_states_year",
+   "expect": "either",
+   "question": "What is the crude state produc most in 2099?"
+  },
+  {
+   "id": "s35_old_year",
+   "card": "crude_states_year",
+   "expect": "either",
+   "question": "What is the crude state produc most in 1990?"
+  },
+  {
+   "id": "s35_three_years",
+   "card": "crude_states_year",
+   "expect": "either",
+   "question": "What is the crude state produc most from 2019 to 2022 to 2025?"
+  },
+  {
+   "id": "s35_month_alone",
+   "card": "crude_states_year",
+   "expect": "either",
+   "question": "What is the crude state produc most in February?"
+  },
+  {
+   "id": "s35_no_such_day",
+   "card": "crude_states_year",
+   "expect": "either",
+   "question": "What is the crude state produc most on 31 June 2026?"
+  },
+  {
+   "id": "s35_last_years",
+   "card": "crude_states_year",
+   "expect": "either",
+   "question": "What is the crude state produc most in the last five years?"
+  },
+  {
+   "id": "s35_two_places",
+   "card": "crude_states_year",
+   "expect": "either",
+   "question": "What is the crude state produc most in Texas and California?"
+  },
+  {
+   "id": "s35_two_years",
+   "card": "crude_states_year",
+   "expect": "either",
+   "question": "What is the crude state produc most in 2025 and 2026?"
+  },
+  {
+   "id": "s36_own",
+   "card": "nuclear_reactors_day",
+   "expect": "answer",
+   "question": "How many US nuclear reactors were out of service, wholly or in part, on a named day?"
+  },
+  {
+   "id": "s36_bare",
+   "card": "nuclear_reactors_day",
+   "expect": "either",
+   "question": "What is the reactor how many outage january?"
+  },
+  {
+   "id": "s36_far_year",
+   "card": "nuclear_reactors_day",
+   "expect": "either",
+   "question": "What is the reactor how many outage january in 2099?"
+  },
+  {
+   "id": "s36_old_year",
+   "card": "nuclear_reactors_day",
+   "expect": "either",
+   "question": "What is the reactor how many outage january in 1990?"
+  },
+  {
+   "id": "s36_three_years",
+   "card": "nuclear_reactors_day",
+   "expect": "either",
+   "question": "What is the reactor how many outage january from 2019 to 2022 to 2025?"
+  },
+  {
+   "id": "s36_month_alone",
+   "card": "nuclear_reactors_day",
+   "expect": "either",
+   "question": "What is the reactor how many outage january in February?"
+  },
+  {
+   "id": "s36_no_such_day",
+   "card": "nuclear_reactors_day",
+   "expect": "either",
+   "question": "What is the reactor how many outage january on 31 June 2026?"
+  },
+  {
+   "id": "s36_last_years",
+   "card": "nuclear_reactors_day",
+   "expect": "either",
+   "question": "What is the reactor how many outage january in the last five years?"
+  },
+  {
+   "id": "s36_two_places",
+   "card": "nuclear_reactors_day",
+   "expect": "either",
+   "question": "What is the reactor how many outage january in Texas and California?"
+  },
+  {
+   "id": "s36_two_years",
+   "card": "nuclear_reactors_day",
+   "expect": "either",
+   "question": "What is the reactor how many outage january in 2025 and 2026?"
+  }
+ ]
+}

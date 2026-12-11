@@ -395,3 +395,23 @@ Window 1's head `481dcddad` (03:05 UTC) keeps every card's percentages to six pl
 - **A false premise is met with the figure:** "Is it true that US LNG exports fell in 2025?": "up 26.1% on 2024".
 - **The fault of BW58 again, small:** seven questions asking why or for a verdict get the card's figure with no word that it gives no cause or verdict, and two get a card on another subject (the best state for a datacenter: US construction spending; grid or gas turbine on site: the large loads' share).
 - The stored card's own offered question, typed word for word ("How far has the evening price premium in Texas moved as batteries were added, year by year?"), is answered by the stored card: right.
+
+## An error sweep of all 37 cards: 370 questions made from the cards' own words (session 16058, 03:35 UTC 11 December)
+
+`crash_sweep.json` (built by `runs/c845/sweep_make.py` from main's cards, committed before asking): for each card its own stated question, its barest question, and that with a year far ahead, a year long past, three years, a month alone, a day that does not exist, "the last five years", two places and two years. Read with no model on main `36e14a39e` and on window 1's head `2a7ddcecd` (`runs/c845/sweep_run.py`, 156 seconds); the two give the same.
+
+- **One card raises, no other:** `premium_years`, on its barest question and on its own stated question (row BW59).
+- **Every odd input is refused with its reason:** a year far ahead, a day that does not exist, a month alone, two years: 37 of 37 each.
+- **The refusal's own list, typed as offered (row BW60):** every refusal prints "The questions it answers today: (1) ... (37)". Typed word for word, 20 are answered by their own card, 2 by another card, 14 are refused and 1 raises. Thirteen of the refused list their own choices ("ERCOT, CAISO or the Southwest Power Pool") and are refused for naming more than one. The fourteenth is number 4, printed on Friday's page in both stored refusal cards: its parenthesis "(It stands in for New York's large-load waits ...)" makes the engine refuse it as naming NYISO. Without the parenthesis it is answered.
+- **A zero for a year before the source begins (row BW61):** "CAISO's Grid Emergencies History Report lists no notice in 1996" (the report begins in 1998); "ERCOT's news releases and operations messages lists no notice in 2005" (held from 2010).
+- A year long past that a table holds is answered right: crude imports of 1990, WTI's mean of 1990.
+
+## Window 1's head `7d76b3f10` read: BW57, BW58 and BW59 mended (session 16059, 03:43 UTC 11 December)
+
+Window 1 mended the three rows between 03:35 and 03:37 UTC. Read with no model (`runs/c845/one_7d76b3f10/`, `runs/c845/sweep_head_7d76b3f10.out`, `runs/c845/page_again_head.out`).
+
+- **BW57, mended:** the twelfth set, 10 of 10 taken. LNG a day: 0.33, 1.40, 2.66, 4.10, 5.89, 12.14, 13.53 Bcf, each the hand figure of `runs/c845/head32_hand.out`. Iowa's batteries: 1.14 hours (126 MWh over 110 MW). The eleventh set's thirteen retail prices stay right.
+- **BW58, mended:** the thirteenth set, 2 of 20 taken, both right (gas storage against the five-year average; Henry Hub's mean, where the card says it gives 30 days). The other 18 are refused. Eleven refusals name the condition the answer does not apply ("excluding", "weekdays", "on-peak", "other than", "larger than", "inflation", "because of", "refuelling"); two name the word or the year the card does not give ("bill", entered "2025"); three give their own reason (more than one state, both wind and solar, a year not over); two are the plain refusal (batteries over 100 MW, midday hours).
+- **BW59, mended:** "What is the Texas evening premium?", "Is the Texas evening premium rising?" and three years named are refused: "the question names no year, or more than two". Two years are answered (2024 to 2025: USD 8.29 to USD 13.65). The engine now refuses on any fault in a written answer and logs it, so the page would not print an error's name.
+- **The sweep's 370 on this head:** none raises. The cards' own questions: 22 answered, 15 refused (the 14 of BW60 and the premium card's own, which names no year).
+- **The guards cost nothing seen:** sets 6, 9, 10, 14 and 15 take the same count as before (17, 9, 5, 3, 11 of 20); the page's twenty ("Twenty more: oil and power") come out word for word as printed.
