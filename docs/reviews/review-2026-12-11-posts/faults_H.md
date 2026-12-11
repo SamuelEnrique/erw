@@ -32,3 +32,17 @@ Round M (`roundM/score.txt`) was not valid (the queue control passed no draw). R
 | Gasoline fell 15.6% in four weeks | 3 | 3 | Episodes counted how? (2); set beside 2008 and 2020 it hints at a crash (2); data ends 30 November (1) | Not true: the answer to Q29 counts runs of consecutive weeks, and the same five earlier spells stand at any line from -15% to -16%; the run-up to $4.478 is in the post. On the day, the newest week is added. Survives, with the caveat |
 | The price map | 3 | 3 | No Ohio (3, the outsider persona lives there); a price averaged from revenue (1) | Not true: the post says "the average price for each unit of electricity used", and Ohio is on the map (+11.6%). Survives, with the caveat |
 | Easter, not Christmas | 3 | 2 | Easter stands for any mild spring Sunday (2) | Already said ("a spring Sunday, when few homes need heat or air conditioning"). Survives, with the caveat |
+
+## Rounds W and X (chain 880)
+
+Round W (`roundW/score.txt`) read the four survivors with their video lines rewritten to say what the films show. Round X (`roundX/score.txt`) read the gasoline post as mended after W. Both are valid but for the queue:
+- Thanksgiving passed 3 draws in each.
+- The negative controls passed 0 and 0 in W, and 0 and 1 in X.
+- The queue passed 0 in each, again because the outsider could not say what "capacity" means.
+
+| Candidate | R4 draws, W | R4 draws, X | Faults named, checked | Verdict |
+|---|---|---|---|---|
+| Christmas lights (video line as built) | 3 | 3 | none | Survives |
+| Easter (video line as built) | 2 | 3 | Any mild spring Sunday would do (2); rooftop panels given without a figure (1) | Already worded as a spring Sunday; the panels are offered as a part, not a figure. Survives |
+| The price map (video line as built) | 3 | 3 | Nominal (3), no Ohio (2), Connecticut's cause (2) | The post says nominal; Ohio is on the map; no cause is claimed. Survives |
+| Gasoline's fall | 3 | 3 (mended) | In W: the post said 2014, the film 2015 (1, true: the spell's weeks end 29 Dec 2014, 5 and 12 Jan 2015, now "the winter of 2014 to 2015" and "2014-15"); no price after 30 Nov (1, true, $3.464 on 7 Dec added). In X: the window was picked to be steepest (2) | 30 November is the steepest four weeks of the autumn (-15.6%; 23 Nov -14.7%, 7 Dec -13.3%), and each earlier spell is likewise measured at its steepest week, so the comparison is like for like. Not a fault. Survives |
