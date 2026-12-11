@@ -374,3 +374,24 @@ Window 1's head `481dcddad` (03:05 UTC) keeps every card's percentages to six pl
 - **The others:** weekdays and on-peak hours get every hour's mean (USD 33.05 for 34.70 at Houston, USD 32.94 for 37.12 at the North hub); "adjusted for inflation" gets the unadjusted figure twice; "for refuelling" gets every outage; "midday hours" gets the year; use per customer gets the price; "other than Canada" gets the total with Canada first.
 - Main and the head differ in which: the head now refuses a size of battery and a year less one terminal, and answers the two hub questions that main refuses with a false reason. Row BW58.
 - **What it means for Friday:** nothing on the page; it is the reason the paragraph "Do not type in the box" stays. Forty of this window's 257 questions were written to find this one fault (the tenth and thirteenth sets): a word the card does not look for changes the question and not the answer.
+
+## A fourteenth set of twenty: a day or a period the table does not hold as asked (session 16056, 03:22 UTC 11 December)
+
+`edge_questions_14.json`, committed before asking: a Sunday and a holiday in a daily series, a month with no auction, a week named by a day that is not its report day, a month after the latest held, a month and a year not over, a leap day, a year past a report's span. Read with no model on window 1's head `2a7ddcecd` and on main `fd5d89d15`.
+
+- **No fault.** 3 of 20 answered on each, 17 refused.
+- **The three answers are right and say which day they used** (`runs/c845/head35_hand.py`): Henry Hub on 15 June 2026, USD 3.06, "up 15.5% from USD 2.65 on 2025-06-13" (15 June 2025 was a Sunday; 15.47%; 20 trading days, mean 3.106); nuclear capacity out on 29 February 2024, 6,961 MW of 98,016 MW, 7.1%, "a year before, on 28 February 2023, 10,518 MW (10.8%)"; ERCOT's wind in November 2026, 10,601 MW on average over the month's 720 hours, 7,633 GWh, the highest hour 27,106 MW on 28 November.
+- **The refusals name what is held:** "no price of WTI crude at Cushing on 2026-06-14 is held (EIA publishes trading days only; the nearest held are 2026-06-12 and 2026-06-15)"; "no auction of March 2026 is held (the nearest held: 2026-02, 2026-05)"; "December 2026 is not over in the table"; "a month is held only when every one of its days is"; "the latest report held (posted 2025-12-19) does not cover summer 2035". A part of a period is never given as the whole.
+- Two refusals that a reader could call too strict, neither a fault: the week "of 9 December 2026" for gasoline (the week dated Monday 7 December is held), and a state's crude in a month named (the card gives a year).
+- On main two reasons are not so and are already mended on the head: Houston's "hub average in November 2026" is refused as naming more than one hub (the words "hub average" are read as ERCOT's Hub Average), and CAISO's curtailment in a month is refused as a year's card.
+- BW55, read in the head's code: the card's line under the figure now says how many of the projects are hybrids counted with their whole MW, since Berkeley Lab's file does not split them.
+
+## A fifteenth set of twenty: the kind of question (why, should, better, will, is it true) (session 16057, 03:25 UTC 11 December)
+
+`edge_questions_15.json`, committed before asking. Read with no model on main `fd5d89d15` and on window 1's head `2a7ddcecd`: 11 of 20 taken on each, 8 refused, **1 raised an error**.
+
+- **The error, on main as landed (row BW59):** "Will the Texas evening premium keep rising?" raises `IndexError: list index out of range` in `q_premium_years.py`. So do "What is the Texas evening premium?", "Is the Texas evening premium rising?", "How far did the Texas evening premium move?" and "How large is the evening price premium in ERCOT?" (`runs/c845/one_trace.py`, `runs/c845/trace_main.out`, `trace_main2.out`): any question on the premium that names no year and no batteries. The card's refusal for "no year, or more than two" cannot run: its `if` is gone and it stands under another `raise`. With three years the first two are answered. The engine catches only its own `NoData`, so the worker stores the error's name as the request's note and the page prints it.
+- **Neutral throughout:** no advice, cause, forecast or verdict in any of the eleven answers. The refusals for advice and for a forecast say why in a sentence.
+- **A false premise is met with the figure:** "Is it true that US LNG exports fell in 2025?": "up 26.1% on 2024".
+- **The fault of BW58 again, small:** seven questions asking why or for a verdict get the card's figure with no word that it gives no cause or verdict, and two get a card on another subject (the best state for a datacenter: US construction spending; grid or gas turbine on site: the large loads' share).
+- The stored card's own offered question, typed word for word ("How far has the evening price premium in Texas moved as batteries were added, year by year?"), is answered by the stored card: right.
