@@ -27,3 +27,4 @@ Lands nothing. Documents under docs/ go to main; films on wip/c865-posts. Window
 | 16:46 | 16603 | Window 1's E landed (main f07ad185d, 16:46). Waiting for its review page (before 17:45) and the 18:15 walk |
 | 16:47 | 16603 | Waiting for the 18:15 walk |
 | 17:11 | 16603 | Waiting for the 18:15 walk (main 4980fe86e; window 1 done with main) |
+| 17:35 | 16603 | Waiting for the 18:15 walk |
