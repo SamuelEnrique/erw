@@ -196,7 +196,7 @@ The Accelerator's page names it "An integrated platform for grid reliability, af
 
 ## 6. Sources
 
-Every page was read between 21:21 and 21:29 UTC on 11 December 2026, with each host's robots file first. "Copy" is the first twelve characters of the SHA-256 of the copy kept on the machine (in the folder runs/c895/pages, which git ignores: the copies are the publishers' text and are not republished here). Rows that share an ID with `docs/positioning.md`, section 8, are the same addresses read again.
+Every page was read between 21:21 and 21:29 UTC on 11 December 2026, with each host's robots file first (raw.githubusercontent.com has none: section 8.2 of `docs/positioning.md`). "Copy" is the first twelve characters of the SHA-256 of the copy kept on the machine (in the folder runs/c895/pages, which git ignores: the copies are the publishers' text and are not republished here). Rows that share an ID with `docs/positioning.md`, section 8, are the same addresses read again.
 
 | ID | Address | Read for | Copy |
 |---|---|---|---|
