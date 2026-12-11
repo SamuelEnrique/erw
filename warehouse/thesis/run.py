@@ -2049,6 +2049,55 @@ _SIZING = re.compile(r",?\s+(?:(?:that|which) (?:would |will |also |aims? (?:for
                      r"adding\b|totall?ing\b|to add\b|supporting (?:about|some|nearly|up to)\b|aiming (?:for|at)\b)(?:[^.;]|\.(?=\d))*\d(?:[^.;]|\.(?=\d))*")
 
 
+_EXPECT = re.compile(r"\b(?:expected|planned|anticipated|scheduled|due|slated|targeted|set)\b[^.;]{0,60}?\b(?:(?:in|by|for) (?:the )?"
+                     r"(?P<q>first|second|third|fourth) quarter of (?P<qy>20\d\d)|(?:in|by|for) Q(?P<qn>[1-4]) (?P<qny>20\d\d)|(?:in|by) (?P<m>January|"
+                     r"February|March|April|May|June|July|August|September|October|November|December) (?P<my>20\d\d)|by the end of (?P<ey>20\d\d))\b")
+_QUARTER = {"first": 1, "second": 2, "third": 3, "fourth": 4}
+
+
+def expectation_end(m):
+    """The last day of the period an expectation names (_EXPECT's match)."""
+    if m.group("q") or m.group("qn"):
+        q, y = (_QUARTER[m.group("q")], int(m.group("qy"))) if m.group("q") else (int(m.group("qn")), int(m.group("qny")))
+        return dt.date(y + (q == 4), 1 if q == 4 else 3 * q + 1, 1) - dt.timedelta(days=1)
+    if m.group("m"):
+        mo, y = MONTHS.index(m.group("m")) + 1, int(m.group("my"))
+        return dt.date(y + (mo == 12), 1 if mo == 12 else mo + 1, 1) - dt.timedelta(days=1)
+    return dt.date(int(m.group("ey")), 12, 31)
+
+
+def past_expectations(t, ids, r, log, where, today=None):
+    """Chain 875 (both readers of nuclear try 8, and try 9's Risks: "Constellation's first extended uprate application is
+    expected in the fourth quarter of 2026", from a page of late October, written on 11 December, while the NRC's list read
+    that day expects it in the first quarter of 2027): an expectation for a period that has ended, or ends within thirty
+    days, is news only from a page read in those last weeks; from an older page the clause is not written (the thing has
+    happened or slipped, and the page cannot say which)."""
+    today = today or dt.date.today()
+    if not t or not _EXPECT.search(t):
+        return t
+    fresh = any(days_old(x) is not None and days_old(x) <= 30 for x in r.sources.values() if x["id"] in (ids or []) and _EXPECT.search(" ".join(x["cited"])))
+    if fresh:
+        return t
+    out = []
+    for sent in sentences(t):
+        parts = re.split(r"(?<=;)\s+", sent)
+        keep_ = [c for c in parts if not any(expectation_end(m) <= today + dt.timedelta(days=30) for m in _EXPECT.finditer(c))]
+        if len(keep_) < len(parts):
+            log(f"    {where}: an expectation for a period ended or ending within thirty days, from a page older than that; not written: {sent[:140]!r}")
+        if keep_ and keep_[0] is parts[0]:
+            out.append(" ".join(keep_).rstrip(";") + ("" if " ".join(keep_).rstrip().endswith((".", "?", "!")) else "."))
+    return " ".join(out)
+
+
+def days_old(source, today=None):
+    """Chain 875: how old a source's page was when the run read it, in days, from its page age ("43 days ago"); None
+    when the search gave none."""
+    m = re.match(r"(\d+) days? ago", str(source.get("page_age") or ""))
+    if m:
+        return int(m.group(1))
+    return None
+
+
 def only_confirmed(r, t, ids, log, where):
     """(the text without the sentences that hold a number no cited source holds, how many were cut). `ids` is the row's
     own list of sources: a source added because it holds a sentence's figures is appended to it."""
@@ -2064,6 +2113,7 @@ def only_confirmed(r, t, ids, log, where):
         t = " ".join(s1 for s1 in sentences(t) if not NOT_SHOWN_TEXT.search(s1))
     if where.startswith("timing") and re.search(r"(?:^|(?<=[.!?] ))(?:The|This) niche\b", t):
         t = " ".join(s1 for s1 in sentences(t) if not re.match(r"(?:The|This) niche\b", s1))      # a line about the niche itself is no evidence
+    t = past_expectations(t, ids, r, log, where)
     if _TOOL_SPEAK.search(t) or " The passages " in t or " The sources " in t or "series" in t:
         # "The passages report that X" is written as X; a sentence about "the series" itself (what it is, that its latest
         # value is its highest) is the writer talking about its material and is not written

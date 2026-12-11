@@ -350,7 +350,10 @@ EVENT_SERIES = [
      "how": "the uprates of the NRC's list of approvals, summed row by row"},
     {"id": "erw:nrc_license_actions|nrc_uprates:US|approved_count_cumulative", "source": "ERW", "table": "nrc_license_actions",
      "entity": "nrc_uprates:US", "variable": "approved_count_cumulative", "unit": "count", "freq": "P1Y",
-     "title": "power uprates the NRC has approved in total, United States"},
+     "title": "power uprates the NRC has approved in total, United States",
+     # chain 875: the NRC's list numbers its rows (1 to 172 as read on 23 October 2026); a reader of try 8 compared another
+     # NRC page's count
+     "how": "the numbered rows of the NRC's list of approved power uprates, counted"},
 ]
 EVENT_TABLES = {e["table"] for e in EVENT_SERIES}
 

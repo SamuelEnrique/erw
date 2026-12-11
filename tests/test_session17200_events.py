@@ -483,6 +483,20 @@ class TryNine(unittest.TestCase):
         del Run.sources["u3"]
         self.assertEqual(R.date_elsewhere(Run(), "2026-05-12", ["S1"], lambda s: None, "x", figure="1", text="VoltaGrid raised USD 1 billion"), ("", ""))
 
+    def test_an_expectation_for_a_period_now_past_is_not_written_from_an_old_page(self):
+        class Run:
+            sources = {"u": {"id": "S71", "page_age": "43 days ago", "cited": ["Its first extended uprate application is expected in the fourth quarter of 2026."]}}
+        day = dt.date(2026, 12, 11)
+        t = "When the first application is filed; Constellation's first extended uprate application is expected in the fourth quarter of 2026."
+        self.assertEqual(R.past_expectations(t, ["S71"], Run(), lambda s: None, "x", today=day), "When the first application is filed.")
+        for kept in ("Google's agreement is slated to add 890 MW by the end of 2032.", "A final decision is expected in 2027.",
+                     "The restart is targeted for the second half of 2027."):
+            self.assertEqual(R.past_expectations(kept, ["S71"], Run(), lambda s: None, "x", today=day), kept)
+        Run.sources["u"]["page_age"] = "9 days ago"      # a page of the last weeks may still say it
+        self.assertEqual(R.past_expectations(t, ["S71"], Run(), lambda s: None, "x", today=day), t)
+        self.assertEqual(R.expectation_end(R._EXPECT.search("expected in Q1 2027")), dt.date(2027, 3, 31))
+        self.assertEqual(R.expectation_end(R._EXPECT.search("due by December 2026")), dt.date(2026, 12, 31))
+
     def test_a_stage_two_parts_apart_is_not_clear(self):
         src = open(os.path.join(ROOT, "warehouse", "thesis", "run.py"), encoding="utf-8").read()
         self.assertIn('stage_ = "not clear from the sources"', src)
