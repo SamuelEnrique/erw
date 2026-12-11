@@ -1,6 +1,6 @@
 # For Samuel, tonight: window 2's day of 10 December (chain 845), kept current
 
-Lab-desktop window 2, sessions 16000 onward. Last written 00:06 UTC, 11 December 2026. Parts A to C are done; part D as far as the spending cap allowed, and since then with no model call.
+Lab-desktop window 2, sessions 16000 onward. Last written 00:22 UTC, 11 December 2026. Parts A to C are done; part D as far as the spending cap allowed, and since then with no model call.
 
 ## Friday's path (part A): walked in a browser, and it runs
 
@@ -58,7 +58,8 @@ Lab-desktop window 2, sessions 16000 onward. Last written 00:06 UTC, 11 December
   - Three cards step sideways when a question adds a word the card has none for: "including the Strategic Petroleum Reserve", "premium", "to Japan" (BW27 to BW29; all can wait).
   - **One to stop before it lands (BW30, on main for window 1 at 23:48 UTC):** forty minutes later its working branch had a new card for ERCOT's hub prices that takes four of this window's questions and gives each a month's or year's mean in place of what was asked (an hour of the day, the highest price, the lowest month, a count of hours). The means are right; the answers are not the questions'. The planner had these right or honestly refused.
   - **A second set of 24 for its cards added since** (same file, second half): 13 cards, every figure right by hand. A real-time price question is given the day-ahead price (BW31); a published reserve margin for summer 2027 is refused as "a forecast" (BW32); three cards give a year for a month, days for hours, a month for an hour of the day (BW33).
-  - **In all, 68 questions put to the written answers with no model: no wrong number on any card.** The fault that recurs is a card taking a question that carries a word it has none for. Window 1 mended the first three rows within ten minutes of reading them.
+  - **A third set of 16 for the cards it added after midnight** (third section): 11 cards, every figure right by hand. "Which states have the most battery storage" is given the US total (BW34); a region and a week's withdrawal of gas are given the Lower 48's level (BW35); a fifth rank, a named reactor and hours above a price are given the card's own figure (BW36).
+  - **In all, 84 questions put to the written answers with no model: no wrong number on any card.** The fault that recurs is a card taking a question that carries a word it has none for. Window 1 mended five of the rows on its branch within minutes of reading them, seen mended here (BW20, BW23, BW27 to BW29); BW30 for three of its four questions and BW31 to BW36 were open at 00:21 UTC.
 - **No fourth report niche:** none of the three cleared, so long-distance transmission was not run.
 
 ## Dollars
