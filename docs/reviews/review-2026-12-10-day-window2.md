@@ -1,6 +1,6 @@
 # For Samuel, tonight: window 2's day of 10 December (chain 845), kept current
 
-Lab-desktop window 2, sessions 16000 onward. Last written 01:56 UTC, 11 December 2026. Parts A to C are done; part D as far as the spending cap allowed, and since then with no model call.
+Lab-desktop window 2, sessions 16000 onward. Last written 02:00 UTC, 11 December 2026. Parts A to C are done; part D as far as the spending cap allowed, and since then with no model call.
 
 ## Friday's path (part A): walked in a browser, and it runs
 
@@ -57,13 +57,15 @@ Lab-desktop window 2, sessions 16000 onward. Last written 01:56 UTC, 11 December
   - **No wrong number: nine answers, nine right by hand.** A false premise was corrected in the first words.
   - **Worst fault (BW20):** three refusals say the warehouse does not hold a table it holds, and that Research's own stored cards read (crude by state, gas in storage, nuclear outages). Worth mending before Friday if a typed question is shown.
   - Also: the large number on five of nine cards is not the answer (BW21); a "should I build" question was answered with a lean (BW22); "43 hours" were quarter hours added up (BW23).
-- **Research's written answers (the cards behind the box), read with 144 questions and no model call:** [`docs/state/c845/research_edge.md`](../state/c845/research_edge.md). This window's twenty and six sets more, each committed before it was asked.
+- **Research's written answers (the cards behind the box), read with 164 questions and no model call:** [`docs/state/c845/research_edge.md`](../state/c845/research_edge.md). This window's twenty and seven sets more, each committed before it was asked.
   - **No wrong number on any card.** Every figure was worked a second time from the tables.
   - **The one fault, and it recurs:** a card takes a question that carries a word it has none for, and gives its own figure without saying so. Rows BW27 to BW39.
   - **The worst cases:** the opposite of what was asked (the morning premium gets the evening premium; "where did curtailment fall" gets where it rose; least gets most; lowest gets highest), and "how much gasoline was in US stocks" gets natural gas in storage (BW37 to BW39).
   - **On Friday's page:** of twenty questions each one word beside a stored card, eight get the card back unchanged on main as landed. The line "This card answers" above the card says what it answers; the sentence does not. One more reason not to type in the box.
   - **Window 1 mended the rows within minutes of each reaching main,** on its branch, each seen mended here with the figures right (BW20, BW23, BW27 to BW36). Landed at 01:37 UTC: the mends to BW36, without BW32. Mended on its branch and seen so here, waiting for its next landing: BW32 and BW37 to BW39, which therefore still stand on main.
-  - **The guards have not cost the cards their own questions.** A last set asked each card its own question in a person's words ("offline" for out of service, "households" for residential, "today" for the latest day held): 16 of 20 answered on window 1's branch, every figure right. Two small rows, neither before Friday: BW40 and BW41.
+  - **No held grid's price is shown.** Twenty questions asked for ISO-NE's, MISO's and NYISO's prices in ten forms, on main as landed: every one refused, PJM's too. One small row on the safe side (BW42): a question that names only Massachusetts or New York is refused as if it named the grid, though the figure asked for is EIA's public one.
+  - **The eighteen answers window 1's landing put on Friday's Research page** ("Twenty more: oil and power") were each worked by hand: all right.
+  - **The guards have not cost the cards their own questions.** A sixth set asked each card its own question in a person's words ("offline" for out of service, "households" for residential, "today" for the latest day held): 16 of 20 answered on window 1's branch, every figure right. Two small rows, neither before Friday: BW40 and BW41.
 - **No fourth report niche:** none of the three cleared, so long-distance transmission was not run.
 
 ## Dollars

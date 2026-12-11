@@ -236,6 +236,6 @@ The questions: [`edge_questions_7.json`](edge_questions_7.json), committed befor
 | k11, k12, k13, k19: MISO's demand, curtailment and alerts, NYISO's interchange | Refused with the same license reason. The demand and interchange figures are EIA-930's, so the reason's words are not true of them; the refusal is the safe reading |
 | k18, k20: Massachusetts households' price, New York's batteries | **Refused as naming ISO-NE and NYISO**, which neither names; the figures are EIA's public ones that the same cards give for California and Texas (row BW42, can wait) |
 
-The fault is on the safe side: a state's name is read as its grid (thirteen states are in the engine's list of held places), so EIA's figures for those states are refused with a reason that is true only of the grid's prices.
+The fault is on the safe side: a state's name is read as its grid (eleven states are in the engine's list of held places), so EIA's figures for those states are refused with a reason that is true only of the grid's prices.
 
 **In all, 164 questions put to the written answers with no model, in eight files: no wrong number on any card, and no held grid's figure.**
