@@ -1,6 +1,6 @@
 # For Samuel, tonight: window 2's day of 10 December (chain 845), kept current
 
-Lab-desktop window 2, sessions 16000 onward. Last written 01:52 UTC, 11 December 2026. Parts A to C are done; part D as far as the spending cap allowed, and since then with no model call.
+Lab-desktop window 2, sessions 16000 onward. Last written 01:56 UTC, 11 December 2026. Parts A to C are done; part D as far as the spending cap allowed, and since then with no model call.
 
 ## Friday's path (part A): walked in a browser, and it runs
 
@@ -14,7 +14,7 @@ Lab-desktop window 2, sessions 16000 onward. Last written 01:52 UTC, 11 December
   - Gone: a reload of tab 1 is safe now. The three after-tax inputs are in the address, and tab 1's address in the document carries them.
 - **The walk's ten faults (BW1 to BW10): window 1 mended eight in its landing.** Seen mended at 23:20 UTC: the Research chart's bottom axis can be read (BW1), the Decisions list gives each difference in words (BW2), a second press keeps one record (BW7), the inputs are in the address (BW10); also BW6, BW8 and BW9. Only BW4 was not read again.
 - **Three small faults on the new rows** (BW24 to BW26, for window 1):
-  - **Worth mending before Friday:** the hover "CO2 method" still says "the warehouse holds no marginal rates yet", directly above the marginal row (BW24). The document says not to open it.
+  - **Worth mending before Friday:** the hover "CO2 method" still says "the warehouse holds no marginal rates yet", directly above the marginal row (BW24). The document says not to open it. Window 1 marked it at 01:54 UTC as waiting for the freeze's end; the two files that hold those words are not in the freeze's list (`scripts/scv_freeze.py files`, 339 files), and this window has told it so. Question 5.
   - The box at the top of Decisions says carbon is at the average rate only, above records that print both (BW25). Window 1 has mended it on its branch; not landed at 01:40 UTC.
   - The tab prints +5,253 t where the record made from it prints +5,252 t (BW26). Window 1 leaves it until after 20 December: the tab is frozen.
 - **Window 1 landed again at 01:37 UTC on 11 December** (main `8ee6938b5`). On the path it changes words only, and `friday.md` is brought to them from the landing's code, not from a browser (no local server was running):
@@ -76,4 +76,4 @@ Lab-desktop window 2, sessions 16000 onward. Last written 01:52 UTC, 11 December
 2. **Hold datacenter's last try until the ERCOT large-load table is current?** The table ends on 19 June 2026 and both readers failed the report on it. Default: yes, held.
 3. **Does storage stay stopped?** It failed three times at 5 and 5. The brief's seventh line bars "a trend or title about batteries or storage", which no report on battery storage can meet; neither reader rested the verdict on it. Default: yes, stopped; the brief is not edited.
 4. **Keep the short search for what the companies a report already names are** (private, listed, a subsidiary and of whom)? It searches for no company; the ruling of 8 October stands. Default: yes, kept.
-5. **May window 1 mend BW24 before Friday** (words only: the hover on the battery tab that says the warehouse holds no marginal rates, directly above the marginal row)? Default: yes. Window 1 still lists it as open at 01:40 UTC; the other half of this question, the Decisions box (BW25), it has mended on its branch. Until BW24 lands, `friday.md` says not to open that hover.
+5. **May window 1 mend BW24 before Friday** (words only: the hover on the battery tab that says the warehouse holds no marginal rates, directly above the marginal row)? Default: yes. Window 1 holds it for after 20 December, taking the battery tab as frozen; the freeze's own list does not cover the two files the words are in (`battery/Scenarios.tsx`, `seller/SellerScenarios.tsx`), so no waiver is needed for it. The other half of this question, the Decisions box (BW25), is in window 1's landing now in flight. Until BW24 lands, `friday.md` says not to open that hover.
