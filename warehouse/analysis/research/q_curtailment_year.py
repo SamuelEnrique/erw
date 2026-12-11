@@ -35,6 +35,8 @@ def read_question(question):
         raise NoData("the question names no grid this answer reads (CAISO or the Southwest Power Pool), or more than one")
     fuels = [f for f in ("solar", "wind") if f" {f} " in q]
     years = sorted(set(re.findall(r"\b((?:19|20)\d\d)\b", q)))
+    if len(years) == 2 and int(years[1]) - int(years[0]) == 1 and re.search(rf"\b(?:against|compared with|versus|vs) {years[0]}\b", q):
+        years = years[1:]      # chain 840 (window 2's row BW71): "in 2025 ... against 2024", its own line, is the later year
     if len(years) > 1:
         raise NoData("the question names more than one year; this answer reads one, against the year before")
     if " this year " in q:
@@ -174,3 +176,7 @@ def stata(nhead):
 
 
 SOURCE_PATH = os.path.abspath(__file__)
+
+
+# chain 840 (window 2's row BW60): the question the refusal offers for this card, answered as typed (ASKS lists its choices)
+EXAMPLE = 'How much wind and solar did CAISO curtail in 2025, in MWh, against the year before?'

@@ -142,3 +142,7 @@ SOURCE_PATH = os.path.abspath(__file__)
 
 # chain 840 (window 2's rows BW37 and BW39): one word turned; BW39: the highest hour, not the lowest
 AVOID = tuple(globals().get("AVOID", ())) + ("lowest", "least", "minimum", "weakest")
+
+
+# chain 840 (window 2's row BW60): the question the refusal offers for this card, answered as typed (ASKS lists its choices)
+EXAMPLE = 'How much electricity did wind generate on ERCOT in March 2026: the mean over its hours, the total and the highest hour?'

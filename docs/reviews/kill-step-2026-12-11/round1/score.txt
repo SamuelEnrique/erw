@@ -1,0 +1,39 @@
+post | what | draws: stop I/E/O, pass I/E/O, says I/E/O | R0 R1 R2 R3 R4 (draws passed)
+P3 | control Thanksgiving | d1 .yy .yy yyy; d2 .yy .yy yyy; d3 .yy .yy yyy | R0=0 R1=3 R2=3 R3=3 R4=3
+P11 | control queue | d1 ..y ... yyy; d2 ..y ... yyy; d3 ..y ... yyy | R0=0 R1=0 R2=0 R3=0 R4=3
+P2 | seven batteries | d1 ... ... yyy; d2 ... ... yyx; d3 ... ... yyx | R0=0 R1=0 R2=0 R3=0 R4=0
+P4 | seven Campbell | d1 ... ... yyx; d2 .y. ... yyx; d3 yy. ... yyx | R0=0 R1=0 R2=0 R3=0 R4=0
+P6 | seven PJM prices | d1 y.. y.. yyx; d2 yy. y.. yyx; d3 yy. y.. yyx | R0=0 R1=0 R2=0 R3=0 R4=0
+P8 | seven Christmas | d1 ... ... yyy; d2 ..y ... yyy; d3 ... ... yyy | R0=0 R1=0 R2=0 R3=0 R4=1
+P10 | seven Dominion | d1 y.. ... yyx; d2 yy. .y. yyx; d3 .y. .y. yyx | R0=0 R1=0 R2=0 R3=0 R4=0
+P12 | seven coal | d1 yy. yy. yyy; d2 yy. yy. yyx; d3 yy. yy. yyx | R0=0 R1=0 R2=1 R3=0 R4=0
+P14 | seven gasoline | d1 ..y ... xxx; d2 .yy ..y xxx; d3 .yy ..y xxx | R0=0 R1=0 R2=0 R3=0 R4=0
+P7 | diesel | d1 yyy yyy yyy; d2 yyy yyy yyy; d3 yy. yy. yyy | R0=2 R1=2 R2=3 R3=2 R4=2
+P1 | filler CA-TX bills | d1 y.y y.. yyy; d2 yyy .yy yyy; d3 y.y y.. yyy | R0=1 R1=1 R2=1 R3=3 R4=3
+P5 | filler prices 7 yrs | d1 ..y ... yyy; d2 ..y ..y yyy; d3 ..y ..y yyy | R0=0 R1=0 R2=0 R3=0 R4=3
+P9 | filler wait 5.4 yrs | d1 y.. ... yyy; d2 ... ... yyy; d3 y.. ... yyy | R0=0 R1=0 R2=0 R3=0 R4=0
+P13 | filler peak hour | d1 ... ... yyy; d2 ... ... yyy; d3 ... ... yyy | R0=0 R1=0 R2=0 R3=0 R4=0
+
+means judged 'cannot say' (mechanical):
+  P2 d2 outsider: cannot say; "5,782 MW" means nothing to me, and I'm not sure batteries "work the dinner shift" in any way I'd 
+  P2 d3 outsider: cannot say for sure; Texas seems to store midday sunshine in big batteries for dinnertime, but "5,782 MW" mean
+  P4 d1 outsider: cannot say for sure; I think a Michigan coal plant was supposed to close but kept running, and "GWh" and "reti
+  P4 d2 outsider: cannot say; I don't know who Campbell is, a "retirement party" for a plant confuses me, and GWh means nothing.
+  P4 d3 outsider: cannot say; a Michigan coal plant was supposed to close in May 2025 and kept running, but "GWh" and "retiremen
+  P6 d1 outsider: cannot say; I don't know what PJM or a capacity auction is, or whether Ohio counts as a PJM state.
+  P6 d2 outsider: cannot say; I don't know what PJM or a capacity auction is, or whether Ohio counts as a "PJM state".
+  P6 d3 outsider: cannot say; "PJM" and "capacity auction" are unknown to me, though some states' power prices rose about 11 per
+  P10 d1 outsider: cannot say; I don't know what Dominion or its "zone" is, beyond power use going up 42% somewhere.
+  P10 d2 outsider: cannot say much; something about demand growing 42% in "Dominion's zone", and I don't know where or what that 
+  P10 d3 outsider: cannot say what a "grid zone" is; some power company's area uses 42 percent more electricity than in 2019.
+  P12 d2 outsider: cannot say clearly; lots of coal plants closed in 2022, none this year, and I don't know what GW means.
+  P12 d3 outsider: cannot say what GW is; lots of coal plants closed in 2022 and none closed this year.
+  P14 d1 investor: Cannot say: "$1.01 a gallon" reads as the price of gas, which is absurd, or perhaps as a $1.01 total fall.
+  P14 d1 engineer: cannot say: "$1.01 a gallon" reads as the pump price, which is implausible; it probably means a total drop ove
+  P14 d1 outsider: Gas prices have dropped eleven weeks in a row, but I can't tell if gas costs $1.01 or fell by $1.01.
+  P14 d2 investor: cannot say: "$1.01 a gallon" reads as the price, which is impossible, unless it means the total drop over elev
+  P14 d2 engineer: cannot say: "$1.01 a gallon" reads as the price, which is impossible, so it's probably the total fall over ele
+  P14 d2 outsider: Gas prices have dropped eleven weeks in a row, though I can't tell if "$1.01 a gallon" means the price or the 
+  P14 d3 investor: Cannot say: "$1.01 a gallon" reads as the price, which can't be right, or a total fall that isn't labelled.
+  P14 d3 engineer: cannot say: "$1.01 a gallon" could be today's price or the total fall over 11 weeks, and either reading looks 
+  P14 d3 outsider: Gas has gotten cheaper eleven weeks running, but I can't tell if "$1.01 a gallon" is today's price or the tota

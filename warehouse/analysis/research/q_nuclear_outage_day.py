@@ -19,7 +19,8 @@ NAME = "nuclear_outage_day"
 TITLE = "US NUCLEAR CAPACITY OUT OF SERVICE ON A DAY"
 ASKS = "How much US nuclear capacity was out of service on a day named, against the same day a year before?"
 MONTHS = ["january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december"]
-MATCH = [("nuclear", "reactor"), ("outage", "out of service", "offline", "off line", "down", "refuel"), tuple(MONTHS)]
+MATCH = [("nuclear", "reactor"), ("outage", "out of service", "offline", "off line", "down", "refuel"), tuple(MONTHS) + (
+    "latest day", "most recent day", "last day held", "newest day", "yesterday", "today") + tuple(f"-{m:02d}-" for m in range(1, 13))]
 # chain 840 (BW36): the words for each plant EIA lists, and the start of its name in the table's node column
 PLANTS = [(("arkansas nuclear one", "arkansas nuclear"), "Arkansas Nuclear One"), (("beaver valley",), "Beaver Valley"), (("braidwood",), "Braidwood"),
           (("browns ferry",), "Browns Ferry"), (("brunswick nuclear", "brunswick plant", "brunswick reactor", "brunswick station"), "Brunswick"),
@@ -52,7 +53,33 @@ ENTITY = "eia_nuclear_outages:US"
 CSV_NAME = "erw_2026_research_nuclear_outage_day.csv"
 
 
-def named_day(question):
+LATEST = ("latest day", "most recent day", "last day held", "newest day")
+DAY_WORDS = LATEST + ("yesterday", "today") + tuple(f"-{m:02d}-" for m in range(1, 13))      # chain 840 (BW70, BW71): MATCH's day group
+
+
+def latest_whole_day(in_dir=None, table="eia_nuclear_outages_daily"):
+    """The latest day a table holds both the outage and the capacity for (chain 840, window 2's row BW70): the US table's, or
+    the reactors' table's (whose days run later)."""
+    d = read_table(table, in_dir, keep=lambda c: ((c["entity"] == ENTITY) if table == "eia_nuclear_outages_daily" else c["entity"].notna())
+                   & c["variable"].isin(["capacity", "outage"]))
+    held = d.groupby(d["ts_utc"].str[:10])["variable"].nunique()
+    return pd.Timestamp(held[held == 2].index.max())
+
+
+def named_day(question, in_dir=None, table="eia_nuclear_outages_daily"):
+    """The day a question names: "4 July 2026", "July 4, 2026", "2026-07-04" (chain 840, BW71), or "the latest day held" (BW70)."""
+    low = (question or "").lower()
+    iso = {tuple(map(int, x)) for x in re.findall(r"\b((?:19|20)\d\d)-(\d\d)-(\d\d)\b", low)}
+    if re.search(r"\b(yesterday|today)\b", low):
+        raise NoData(f"the table's latest day held is {latest_whole_day(in_dir, table).strftime('%Y-%m-%d')}; a day is read when it is named, or as the latest day held")
+    if any(w in low for w in LATEST) and not iso:
+        return latest_whole_day(in_dir, table)
+    if len(iso) == 1 and not re.search(r"\b(january|february|march|april|june|july|august|september|october|november|december)\b", low):
+        c, b, a = next(iter(iso))
+        try:
+            return pd.Timestamp(year=c, month=b, day=a)
+        except ValueError:
+            raise NoData("the question names a day that does not exist")
     q = re.sub(r"[^a-z0-9 ]+", " ", (question or "").lower())
     mon = "|".join(MONTHS)
     found = [(int(a), MONTHS.index(b) + 1, int(c)) for a, b, c in re.findall(rf"\b(\d{{1,2}})(?:st|nd|rd|th)? (?:of )?({mon}) ((?:19|20)\d\d)\b", q)]
@@ -67,7 +94,7 @@ def named_day(question):
 
 
 def compute(in_dir=None, question=None):
-    day = named_day(question)
+    day = named_day(question, in_dir)
     d = read_table("eia_nuclear_outages_daily", in_dir, keep=lambda c: (c["entity"] == ENTITY) & c["variable"].isin(["capacity", "outage"]))
     if d.empty:
         raise NoData("no US nuclear outage rows")
@@ -143,3 +170,7 @@ def stata(nhead):
 
 
 SOURCE_PATH = os.path.abspath(__file__)
+
+
+# chain 840 (window 2's row BW60): the question the refusal offers for this card, answered as typed (ASKS lists its choices)
+EXAMPLE = "How much US nuclear capacity was out of service on 4 July 2026, against the same day a year before?"

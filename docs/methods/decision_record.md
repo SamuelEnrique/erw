@@ -16,7 +16,7 @@ The publisher comes from `warehouse/metadata/license_tables.csv`, the license fr
 
 One record fits one screen at 1280 px. A line under each record can be copied: it holds the question, both options' figures, the difference, the period, the tables and the time the record was made.
 
-Every figure is modeled under the record's assumptions. The carbon is at the balancing authority's average rate in each hour (EIA-930, `carbon_intensity_hourly`, `intensity_demand`), not its marginal rate. A difference is a difference: no record calls it a saving, and none says which option to take.
+Every figure is modeled under the record's assumptions. The carbon is at the balancing authority's average rate in each hour (EIA-930, `carbon_intensity_hourly`, `intensity_demand`); where a record holds it, a second figure gives the tons at EPA AVERT's marginal rate, and the two can run in opposite directions. A difference is a difference: no record calls it a saving, and none says which option to take.
 
 ## Where records come from
 
@@ -63,7 +63,7 @@ The count is labeled as modeled, at average rates, and never as savings. Each fi
 
 ## Limits
 
-- Average rates, not marginal: the warehouse holds no marginal rates yet.
+- The list of differences is at average rates. Where a record holds it, a second figure gives its tons at EPA AVERT's marginal rate (2023 fleet), and the two can run in opposite directions (the method note on AVERT's marginal rates). AVERT models fossil units only.
 - The worked records are a dated snapshot. `worked.json` is not in the daily run. Record 2 reads the 2025 and 2026 year files, which are imported by name so they travel with the route (`next.config.ts` is frozen until 20 December 2026). After a year turns, it still reads the last twelve complete months in those files and says which months they are.
 - Record 1's after-tax inputs are one case. The tab's after-tax panel computes any other case.
 - A record kept in a browser stays in that browser. Clearing the browser's storage removes it.

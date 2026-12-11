@@ -1,0 +1,26 @@
+post | what | draws: stop I/E/O, pass I/E/O, says I/E/O | R0 R1 R2 R3 R4 (draws passed)
+F4 | control Thanksgiving | d1 .yy .y. yyy; d2 ..y ..y yyy; d3 ..y ..y yyy | R0=0 R1=0 R2=0 R3=1 R4=3
+F8 | control queue | d1 ..y ... yyx; d2 ... ... yyx; d3 ..y ... yyx | R0=0 R1=0 R2=0 R3=0 R4=0
+F2 | seven gasoline | d1 ..y ... xxx; d2 ..y ... xxx; d3 ..y ... xxx | R0=0 R1=0 R2=0 R3=0 R4=0
+F6 | seven batteries | d1 ... ... yyx; d2 ... ... yyx; d3 ... ... yyy | R0=0 R1=0 R2=0 R3=0 R4=0
+F1 | film state map | d1 yyy y.. yyy; d2 yyy ... yyy; d3 yyy y.. yyy | R0=3 R1=0 R2=0 R3=2 R4=3
+F3 | film drive home | d1 ..y ..y yyy; d2 .yy ..y yyy; d3 ..y ..y yyy | R0=0 R1=0 R2=0 R3=0 R4=3
+F5 | film household bill | d1 y.y y.y yyy; d2 yyy yy. yyy; d3 yyy y.. yyy | R0=2 R1=2 R2=2 R3=3 R4=3
+F7 | film Christmas | d1 ..y ... yyy; d2 ..y ... yyy; d3 .y. ... yyy | R0=0 R1=0 R2=0 R3=0 R4=2
+F9 | film diesel (mended) | d1 yy. yy. yyy; d2 yy. yy. yyy; d3 yy. yy. yyy | R0=0 R1=0 R2=3 R3=0 R4=0
+
+means judged 'cannot say' (mechanical):
+  F8 d1 outsider: Cannot say fully. I gather most power projects get cancelled, but "capacity" and "connect to the grid" lost me
+  F8 d2 outsider: cannot say for sure; I think most planned power projects get cancelled, but "capacity" and "connect to the gri
+  F8 d3 outsider: Cannot say. The divorce line hooked me, but "capacity that asked to connect to the grid" lost me. Maybe most p
+  F2 d1 investor: cannot say; "$1.01 a gallon" reads as the pump price, which is impossible, so I can't tell whether it means th
+  F2 d1 engineer: cannot say; "$1.01 a gallon" reads as today's pump price, which is impossible, so I can't tell if it means a t
+  F2 d1 outsider: Cannot say. Gas has dropped eleven weeks in a row, but "$1.01 a gallon" doesn't match anything I pay.
+  F2 d2 investor: cannot say; "$1.01 a gallon" reads like the pump price, which is impossible, so I cannot tell if it means a to
+  F2 d2 engineer: cannot say; "$1.01 a gallon" reads like the pump price, which is absurd, so I guess it is the total drop over 
+  F2 d2 outsider: cannot say; gas has dropped for eleven weeks, but "$1.01 a gallon" tripped me, because I've never paid anythin
+  F2 d3 investor: cannot say; "$1.01 a gallon" reads as the pump price, which can't be right, so I can't tell if it means a cumu
+  F2 d3 engineer: cannot say; "$1.01 a gallon" reads as the pump price, which is impossible, so it is probably the total fall ov
+  F2 d3 outsider: Cannot say for sure: gas has dropped eleven weeks in a row, but "$1.01 a gallon" tripped me. Is that the price
+  F6 d1 outsider: Cannot say exactly. Texas seems to store midday sun in batteries for evening, but "5,782 MW" means nothing to 
+  F6 d2 outsider: cannot say; something about Texas batteries at dinnertime, but "5,782 MW" means nothing to me.

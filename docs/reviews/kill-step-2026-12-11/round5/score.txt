@@ -1,0 +1,20 @@
+post | what | draws: stop I/E/O, pass I/E/O, says I/E/O | R0 R1 R2 R3 R4 (draws passed)
+H6 | control Thanksgiving | d1 y.y y.y yyy; d2 ..y ..y yyy; d3 ..y ..y yyy | R0=0 R1=1 R2=1 R3=1 R4=3
+H3 | control queue | d1 y.y ... yyx; d2 y.y ... yyy; d3 y.y ... yyy | R0=0 R1=0 R2=0 R3=0 R4=2
+H5 | seven gasoline | d1 y.y ..y xxx; d2 ..y ... xxx; d3 ..y ..y xxx | R0=0 R1=0 R2=0 R3=0 R4=0
+H2 | seven batteries | d1 y.. ... yyx; d2 y.. ... yyy; d3 y.. ... yyy | R0=0 R1=0 R2=0 R3=0 R4=0
+H4 | film state map (mended again) | d1 yyy yyy yyy; d2 yyy yyy yyy; d3 yyy yyy yyy | R0=3 R1=3 R2=3 R3=3 R4=3
+H1 | film Christmas (mended) | d1 ... ... yyy; d2 ... ... yyy; d3 ... ... yyy | R0=0 R1=0 R2=0 R3=0 R4=0
+
+means judged 'cannot say' (mechanical):
+  H3 d1 outsider: cannot say for sure; most power projects that asked to hook up seem to have backed out, but "capacity" lost me
+  H5 d1 investor: cannot say: "$1.01 a gallon" reads as the pump price, which cannot be right; maybe it means the total fall ove
+  H5 d1 engineer: Cannot say. "$1.01 a gallon" could be the price, which is absurd, or the total drop over eleven weeks, and the
+  H5 d1 outsider: Gas prices have dropped eleven weeks in a row, but I can't tell whether $1.01 is the price or how much it drop
+  H5 d2 investor: cannot say; "$1.01 a gallon" reads like the pump price, which can't be right, or maybe it means a total drop o
+  H5 d2 engineer: cannot say: "$1.01 a gallon" reads either as the price, which is impossible, or as the total fall over eleven 
+  H5 d2 outsider: Gas prices have dropped eleven weeks in a row, but I can't tell if gas costs $1.01 or fell by $1.01.
+  H5 d3 investor: cannot say: "$1.01 a gallon" reads like the pump price, which is impossible, so I can't tell whether it's the 
+  H5 d3 engineer: cannot say; "$1.01 a gallon" reads as the pump price, which can't be right, and could instead be the total dro
+  H5 d3 outsider: Gas prices have dropped eleven weeks in a row, but I can't tell if "$1.01 a gallon" is the price or how much i
+  H2 d1 outsider: cannot say beyond "Texas batteries store sunshine for the evening"; "5,782 MW" means nothing to me.

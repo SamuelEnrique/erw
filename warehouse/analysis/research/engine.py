@@ -74,6 +74,7 @@ def pick(question):
     """(module or None, why): the module whose every MATCH group the question holds; the most groups wins. Chain 825
     (the laptop's rows FV7 and FV8): a held grid's place, PJM's and the subjects not held are read first, before any
     module, and a module is refused when the question names a place or a measure it does not cover."""
+    question = common.places_written_whole(common.dates_written_whole(question))      # chain 840 (BW72, BW73)
     w = words(question)
     wh = w.replace(" new york harbor ", " harbor ")      # chain 840 (D2): New York Harbor is EIA's product spot market, not NYISO
     keys = {k for k in HELD if f" {k} " in wh}
@@ -137,7 +138,8 @@ def pick(question):
               and not (getattr(best, "ANY_MONTH", False) and (re.fullmatch(r"[a-z]+", m.group(0).lower())
                                                                or re.fullmatch(r"may (19|20)\d\d", m.group(0).lower())      # chain 840 (BW33): May with its year
                                                                or m.group(0) in MONTH_YEARS(question)))      # or a named month and its year (a year alone is not)
-              and not (getattr(best, "ANY_DAY", False) and re.fullmatch(r"\d{1,2}(st|nd|rd|th)? (of )?[a-z]{3}", m.group(0).lower()))]      # or a named day
+              and not (getattr(best, "ANY_DAY", False) and re.fullmatch(r"\d{1,2}(st|nd|rd|th)? (of )?[a-z]{3}", m.group(0).lower()))      # or a named day
+              and not (getattr(best, "ANY_DAY", False) and m.group(0) in ISO_YEARS(question))]      # chain 840 (BW71): or a day written 2026-07-04
     if period:
         return None, ("period", [best.ASKS, period[0]])
     # chain 840 (D2): "since 2020" or "over the last five years" asks for a span to now; an answer that reads one year,
@@ -161,6 +163,10 @@ def pick(question):
 
 PERIOD = re.compile(r"\b(19|20)\d{2}\b|\b(january|february|march|april|june|july|august|september|october|november|december)\b|\bmay (?:19|20)\d\d\b|"
                     r"\b\d{1,2}(st|nd|rd|th)? (of )?(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)", re.I)
+
+
+def ISO_YEARS(question):      # noqa: N802  chain 840 (window 2's row BW71): the years of days written as the cards write them (2026-07-04)
+    return set(re.findall(r"\b((?:19|20)\d{2})-\d{2}-\d{2}\b", question or ""))
 
 
 def MONTH_YEARS(question):      # noqa: N802  chain 840 (D2): the years that follow a month's name ("September 2026")
@@ -187,7 +193,8 @@ def refusal(question, why, in_dir=None):
         head = "The warehouse holds no table that answers this question as it is asked."
         if what:
             head += " Not held: " + "; ".join(what) + "."
-    near = " The questions it answers today: " + " ".join(f"({i + 1}) {m.ASKS}" for i, m in enumerate(offered))
+    # chain 840 (window 2's row BW60): each offered question is one its card answers as typed (EXAMPLE where ASKS lists choices)
+    near = " The questions it answers today: " + " ".join(f"({i + 1}) {getattr(m, 'EXAMPLE', m.ASKS)}" for i, m in enumerate(offered))
     return {"id": "research_refusal", "card_id": "research_refusal__" + hashlib.sha1(question.encode()).hexdigest()[:8], "title": "NOT ANSWERED",
             "kind": "visual", "subtitle": "Not answered from the warehouse", "params": {"question": question}, "inputs_words": {"question": question},
             "chart": {"kind": "none", "x": [], "x_label": "", "series": []}, "callouts": [], "why": "", "footnote": "", "numbers": {},
@@ -281,24 +288,26 @@ def answer(question, in_dir=None, out_dir=None, checks=True, log=print):
     """The card for a typed question: {card fields}, with its files written into out_dir. A refusal card when the
     warehouse cannot answer it."""
     question = re.sub(r"\s+", " ", (question or "")).strip()
+    typed = question
+    question = common.places_written_whole(common.dates_written_whole(question))      # chain 840 (BW72, BW73): dates and states written whole
     mod, why = pick(question)
     if mod is None and general_on() and (why[0] in ("place", "measure", "period") or (why[0] == "none" and not why[1])):
         # chain 840 (part B): no written answer takes it, and it names no held grid and no subject not held: the one
         # planner plans it, and the card is shown only if the warehouse's own copy reproduces every number
         log(f"research: no written answer takes it ({why[0]}); the general path")
         import general
-        card = general.answer(question, in_dir, out_dir, step=os.environ.get("RESEARCH_GENERAL_STEP", "site_ask"), left=general_left(), log=log)
+        card = general.answer(typed, in_dir, out_dir, step=os.environ.get("RESEARCH_GENERAL_STEP", "site_ask"), left=general_left(), log=log)
         spend_line(card)
         return card
     if mod is None:
         log(f"research: not answered ({why[0]}: {why[1]})")
-        return refusal(question, why, in_dir)
+        return refusal(typed, why, in_dir)
     log(f"research: {mod.NAME} picked (its words: {', '.join(why[1])})")
     notes = []
     for t in mod.TABLES:      # a held publisher's rows are never read for an answer
         ok, why_ = common.may_read(t, getattr(mod, "READS", {}).get(t, []))
         if not ok:
-            return refusal(question, ("none", [why_]), in_dir)
+            return refusal(typed, ("none", [why_]), in_dir)
         if why_:
             notes.append(why_)
     # chain 840 (part D2): a written answer that reads its place, period and measure from the question (TAKES_QUESTION) is
@@ -314,13 +323,13 @@ def answer(question, in_dir=None, out_dir=None, checks=True, log=print):
         if general_on() and str(exc).startswith("the question names more than one"):
             log("research: more than one period named; the general path")
             import general
-            card = general.answer(question, in_dir, out_dir, step=os.environ.get("RESEARCH_GENERAL_STEP", "site_ask"), left=general_left(), log=log)
+            card = general.answer(typed, in_dir, out_dir, step=os.environ.get("RESEARCH_GENERAL_STEP", "site_ask"), left=general_left(), log=log)
             spend_line(card)
             return card
-        return refusal(question, ("none", [str(exc)]), in_dir)
+        return refusal(typed, ("none", [str(exc)]), in_dir)
     except Exception as exc:      # chain 840 (window 2's row BW59): a fault in a written answer is logged in full and refused
         log(f"research: {mod.NAME} FAILED on the question ({type(exc).__name__}: {exc}); refused, not answered")
-        return refusal(question, ("none", ["this written answer could not read the question as it is asked"]), in_dir)
+        return refusal(typed, ("none", ["this written answer could not read the question as it is asked"]), in_dir)
     for x in meta["tables"]:      # chain 825 (the laptop's row FV11): the publishers read, the rows' own newest read day
         reads = getattr(mod, "READS", {}).get(x["table"])
         if reads:
@@ -337,20 +346,20 @@ def answer(question, in_dir=None, out_dir=None, checks=True, log=print):
         words_ = mod.card(rows, meta, n)
     except common.NoData as exc:
         log(f"research: {mod.NAME} not answered ({exc})")
-        return refusal(question, ("none", [str(exc)]), in_dir)
+        return refusal(typed, ("none", [str(exc)]), in_dir)
     except Exception as exc:      # chain 840 (BW59)
         log(f"research: {mod.NAME} FAILED on its card ({type(exc).__name__}: {exc}); refused, not answered")
-        return refusal(question, ("none", ["this written answer could not read the question as it is asked"]), in_dir)
+        return refusal(typed, ("none", ["this written answer could not read the question as it is asked"]), in_dir)
     computed = common.now_iso()
     lines = meta["tables"]
-    header = [f"Energy Research Warehouse (ERW): Research, {mod.TITLE}", f"The question as typed: {question}",
+    header = [f"Energy Research Warehouse (ERW): Research, {mod.TITLE}", f"The question as typed: {typed}",
               f"Computed {computed} by warehouse/analysis/research/{os.path.basename(mod.SOURCE_PATH)}; method {common.METHOD_PAGE}"]
     header += [f"Table {x['table']}: publisher {x['publisher']}; license {x['license']}; read {x['read'] or 'not stated in its header'}" for x in lines]
     header += [f"Rows read: {x}" for x in notes]
     header.append("Each row names its table and the day its figures were read (the retrieved_at of the rows behind it).")
     text = csv_text(rows, header)
-    card = {"id": mod.NAME, "card_id": mod.NAME, "kind": "visual", "params": {"question": question}, "inputs_words": {"question": question},
-            "numbers": n, "tables": mod.TABLES, "computed_at": computed, "method": common.METHOD_URL, "question": question,
+    card = {"id": mod.NAME, "card_id": mod.NAME, "kind": "visual", "params": {"question": typed}, "inputs_words": {"question": typed},
+            "numbers": n, "tables": mod.TABLES, "computed_at": computed, "method": common.METHOD_URL, "question": typed,
             "source_line": "Source: " + "; ".join(f"{x['publisher']}, ERW table {x['table']}, read {x['read']}" for x in lines) + ".",
             "footnote": ("Rows behind it: " + "; ".join(f"{x['table']} ({x['publisher']}; license {x['license']}; read {x['read']})" for x in lines)
                          + f". {len(rows)} rows in the CSV. " + "".join(f"Rows read: {x}. " for x in notes) + method_words(mod)).strip(),

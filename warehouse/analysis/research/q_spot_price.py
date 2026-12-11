@@ -107,6 +107,8 @@ def period_of(question):
     if bare:
         raise NoData("the question names a month without its year; this answer reads a month it can date")
     years = sorted({int(y) for y in re.findall(r"\b((?:19|20)\d\d)\b", q)})
+    if not years and re.search(r"\b(?:latest|most recent|newest) (?:whole |full |calendar )?year\b|\blast (?:whole |full |calendar )?year held\b|\blast (?:whole|full) year\b", q):      # chain 840 (window 2's row BW70): the latest whole year held
+        return "year", "latest"
     if len(years) == 2 and years[1] - years[0] == 1:
         years = years[1:]
     if len(years) > 1:
@@ -123,6 +125,12 @@ def compute(in_dir=None, question=None):
     d["day"] = d["ts_utc"].str[:10]
     d = d.sort_values("day")
     per = period_of(question)
+    if per == ("year", "latest"):      # chain 840 (BW70): the latest calendar year the table holds to its end
+        ys = sorted({x[:4] for x in d["day"]})
+        over = [y for y in ys if (d["day"] > f"{y}-12-31").any()]
+        if not over:
+            raise NoData(f"no calendar year of {WHICH[ent][0]} is over in the table")
+        per = ("year", over[-1])
     if per and per[0] in ("month", "year"):
         return compute_period(d, ent, per, in_dir, tbl)
     last = d["day"].iloc[-1]
@@ -135,12 +143,13 @@ def compute(in_dir=None, question=None):
         d = d[d["day"] <= last]
     t = pd.Timestamp(last)
     before = d[d["day"] <= (t - pd.DateOffset(years=1)).strftime("%Y-%m-%d")]
-    if before.empty:
+    if before.empty and not per:
         raise NoData(f"no trading day of {WHICH[ent][0]} a year before {last} is held")
     month = d[d["day"] > (t - pd.Timedelta(days=30)).strftime("%Y-%m-%d")]
-    rows = [{"role": "latest", "day": last, "usd": float(d["value"].iloc[-1]), "table": tbl, "read": d["retrieved_at"].iloc[-1]},
-            {"role": "year_before", "day": before["day"].iloc[-1], "usd": float(before["value"].iloc[-1]), "table": tbl,
-             "read": before["retrieved_at"].iloc[-1]}]
+    rows = [{"role": "latest", "day": last, "usd": float(d["value"].iloc[-1]), "table": tbl, "read": d["retrieved_at"].iloc[-1]}]
+    if not before.empty:      # chain 840 (window 2's row BW68): a day named in the table's first year is given without the change
+        rows.append({"role": "year_before", "day": before["day"].iloc[-1], "usd": float(before["value"].iloc[-1]), "table": tbl,
+                     "read": before["retrieved_at"].iloc[-1]})
     rows += [{"role": "last_30_days", "day": r["day"], "usd": float(r["value"]), "table": tbl, "read": r["retrieved_at"]} for _, r in month.iterrows()]
     return rows, {"tables": [table_line(tbl, in_dir)], "entity": ent, "day_named": bool(per),
                   "asks": (f"What was the spot price of {WHICH[ent][0]} on {last}, against a year before?" if per else
@@ -182,21 +191,27 @@ def numbers(rows):
         out["mean_change_pct"] = round((out["mean_usd"] - out["mean_before_usd"]) / out["mean_before_usd"] * 100, 6) if b else None
         return out
     a = next(r for r in rows if r["role"] == "latest")
-    b = next(r for r in rows if r["role"] == "year_before")
+    b = next((r for r in rows if r["role"] == "year_before"), None)
     m = [r["usd"] for r in rows if r["role"] == "last_30_days"]
-    return {"latest_day": a["day"], "latest_usd": a["usd"], "year_before_day": b["day"], "year_before_usd": b["usd"],
-            "change_usd": round(a["usd"] - b["usd"], 6), "change_pct": round((a["usd"] - b["usd"]) / b["usd"] * 100, 6) if b["usd"] else None,
-            "days_30": len(m), "mean_30_usd": sum(m) / len(m)}
+    out = {"latest_day": a["day"], "latest_usd": a["usd"], "days_30": len(m), "mean_30_usd": sum(m) / len(m)}
+    if b is not None:
+        out.update({"year_before_day": b["day"], "year_before_usd": b["usd"], "change_usd": round(a["usd"] - b["usd"], 6),
+                    "change_pct": round((a["usd"] - b["usd"]) / b["usd"] * 100, 6) if b["usd"] else None})
+    return out
 
 
 def card(rows, meta, n):
     if "label" in meta:
         return card_period(rows, meta, n)
     name, unit, sid = WHICH[meta["entity"]]
-    way = "up" if n["change_usd"] > 0 else "down" if n["change_usd"] < 0 else "unchanged"
-    sub = (f"{name} was USD {fmt(n['latest_usd'], 2)} {unit[4:]} on {n['latest_day']}, {way} {fmt(abs(pct_of(n['latest_usd'], n['year_before_usd'])), 1)}% from USD "
-           f"{fmt(n['year_before_usd'], 2)} on {n['year_before_day']}; its mean over the {n['days_30']} trading days of the "
-           f"{'30 days to then' if meta.get('day_named') else 'last 30 days held'} was USD {fmt(n['mean_30_usd'], 2)}")
+    if "year_before_usd" in n:
+        way = "up" if n["change_usd"] > 0 else "down" if n["change_usd"] < 0 else "unchanged"
+        vs = f", {way} {fmt(abs(pct_of(n['latest_usd'], n['year_before_usd'])), 1)}% from USD {fmt(n['year_before_usd'], 2)} on {n['year_before_day']}"
+    else:      # chain 840 (BW68)
+        vs = " (no trading day a year before is held, so no change is given)"
+    sub = (f"{name} was USD {fmt(n['latest_usd'], 2)} {unit[4:]} on {n['latest_day']}{vs}"
+           + (f"; its mean over the {n['days_30']} trading days of the {'30 days to then' if meta.get('day_named') else 'last 30 days held'} was "
+              f"USD {fmt(n['mean_30_usd'], 2)}" if n["days_30"] > 1 else ", the only trading day held in the 30 days to then"))
     why = (f"EIA's daily spot price, series {sid}, {unit}, as the warehouse holds it. The day a year before is the latest trading day held on or "
            "before the same date a year earlier. Days without a published value are not in the table and are not filled.")
     ch = sorted([r for r in rows if r["role"] == "last_30_days"], key=lambda r: r["day"])
@@ -204,7 +219,8 @@ def card(rows, meta, n):
              "series": [{"name": f"{name}, {unit}", "type": "line", "unit": unit, "values": [r["usd"] for r in ch][::-1][::2][::-1]}],
              "y_left_label": unit, "decimals": 2}
     return {"title": "THE SPOT PRICE ON A DAY" if meta.get("day_named") else TITLE, "subtitle": sub, "why": why, "chart": chart,
-            "callouts": [callout(name, n["year_before_day"], f"USD {fmt(n['year_before_usd'], 2)}", n["latest_day"], f"USD {fmt(n['latest_usd'], 2)}", unit[4:])]}
+            "callouts": [callout(name, n.get("year_before_day", "a year before"), f"USD {fmt(n['year_before_usd'], 2)}" if "year_before_usd" in n else "not held",
+                                 n["latest_day"], f"USD {fmt(n['latest_usd'], 2)}", unit[4:])]}
 
 
 def card_period(rows, meta, n):
@@ -247,10 +263,11 @@ if (d["role"] == "period").any():      # a month or a year: the mean of its trad
         print("mean_change_pct=%%.6f" %% ((g["usd"].mean() - b.mean()) / b.mean() * 100))
     sys.exit(0)
 a = d.loc[d["role"] == "latest", "usd"].iloc[0]
-b = d.loc[d["role"] == "year_before", "usd"].iloc[0]
 print("latest_usd=%%.3f" %% a)
-print("year_before_usd=%%.3f" %% b)
-print("change_pct=%%.6f" %% ((a - b) / b * 100))
+if (d["role"] == "year_before").any():      # a day a year before, when one is held
+    b = d.loc[d["role"] == "year_before", "usd"].iloc[0]
+    print("year_before_usd=%%.3f" %% b)
+    print("change_pct=%%.6f" %% ((a - b) / b * 100))
 print("mean_30_usd=%%.3f" %% d.loc[d["role"] == "last_30_days", "usd"].mean())
 ''' % CSV_NAME
 
@@ -278,8 +295,8 @@ def stata(nhead):
         "scalar b = r(mean)",
         'summarize usd if role == "last_30_days"',
         'display "latest_usd=" %12.3f a',
-        'display "change_pct=" %9.6f (a - b) / b * 100',
         'display "mean_30_usd=" %12.3f r(mean)',
+        'if !missing(b) display "change_pct=" %9.6f (a - b) / b * 100',
     ])
 
 
@@ -288,3 +305,7 @@ SOURCE_PATH = os.path.abspath(__file__)
 
 # chain 840 (the sixth twenty): a median, or a size threshold, is not the card's figure
 AVOID = tuple(globals().get("AVOID", ())) + ("median", "percentile", "quartile")
+
+
+# chain 840 (window 2's row BW60): the question the refusal offers for this card, answered as typed (ASKS lists its choices)
+EXAMPLE = 'What was the spot price of Henry Hub natural gas on the latest trading day held, against a year before?'

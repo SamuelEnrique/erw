@@ -15,7 +15,7 @@ import pandas as pd
 
 from q_battery_capacity import ADDED
 from q_generation_mix import CODES
-from research_common import NoData, callout, do_file, fmt, read_table, table_line
+from research_common import NoData, callout, do_file, fmt, latest_month_check, month_taken_out, read_table, table_line
 
 NAME = "battery_states"
 TITLE = "BATTERY STORAGE BY STATE"
@@ -27,6 +27,7 @@ PLACES = set()
 COVERS = set()
 TAKES_QUESTION = True
 ANY_YEAR = True
+ANY_MONTH = True      # chain 840 (BW71): EIA-860M's own latest month, named, is read; any other month is refused
 TABLES = ["eia860m_operating_generators"]
 TOP = 10
 CSV_NAME = "erw_2026_research_battery_states.csv"
@@ -34,6 +35,7 @@ NAMES = {c: s.title() for s, c in CODES.items()}
 
 
 def compute(in_dir=None, question=None):
+    question, month_named = month_taken_out(question)      # chain 840 (BW71)
     q = " " + re.sub(r"[^a-z0-9 ]+", " ", (question or "").lower()) + " "
     years = sorted(set(re.findall(r"\b((?:19|20)\d\d)\b", q)))
     if len(years) > 1:
@@ -49,6 +51,7 @@ def compute(in_dir=None, question=None):
     vint = sorted(d["vintage"].unique())
     if len(vint) != 1:
         raise NoData(f"the table holds more than one month ({', '.join(vint)})")
+    latest_month_check(month_named, str(vint[0])[:7])
     by_mwh = bool(re.search(r"\bmwh\b|energy capacity|megawatt.hours", q))
     rows = [{"entity": r["entity_id"], "state": r["state"], "nameplate_mw": float(r["nameplate_mw"]),
              "energy_mwh": float(r["energy_capacity_mwh"]) if str(r["energy_capacity_mwh"]).strip() not in ("", "nan") else None,

@@ -39,9 +39,15 @@ def read_question(question):
     if len(grids) != 1:
         raise NoData("the question names no grid this answer reads (CAISO, ERCOT, the Southwest Power Pool, the West or the Southeast), or more than one")
     fuels = sorted({v for k, v in FUELS.items() if f" {k} " in q or f" {k}s " in q})
+    other = [w for w in ("hydro", "geothermal", "coal", "nuclear", "biomass", "hydrogen", " oil ", "offshore") if w in q]
+    if other:      # chain 840 (window 2's row BW62)
+        raise NoData(f"the question names {other[0].strip()}; this answer reads solar, wind, gas and battery projects, or all")
     if len(fuels) > 1:
         raise NoData("the question names more than one fuel; this answer reads one, or all")
     years = sorted(set(re.findall(r"\b((?:19|20)\d\d)\b", q)))
+    rng = re.search(r"\b((?:19|20)\d\d) to ((?:19|20)\d\d)\b", q)
+    if len(years) == 2 and rng:      # chain 840 (window 2's row BW71): its own line's span, "2021 to 2025", read in compute
+        return grids[0], (fuels[0] if fuels else None), (int(rng.group(1)), int(rng.group(2)))
     if len(years) > 1:
         raise NoData("the question names more than one year; this answer reads one year of operation, or the five latest")
     return grids[0], (fuels[0] if fuels else None), (int(years[0]) if years else None)
@@ -53,6 +59,10 @@ def compute(in_dir=None, question=None):
     if d.empty:
         raise NoData("no project rows")
     last = int(d["operation_year"].astype(int).max())
+    if isinstance(year, tuple):      # chain 840 (BW71): a span is read when it is the five latest years, the card's own
+        if year != (last - 4, last):
+            raise NoData(f"this answer reads one year of operation, or the five latest years in the file ({last - 4} to {last}), not {year[0]} to {year[1]}")
+        year = None
     span = (year, year) if year else (last - 4, last)
     if year and not (int(d["operation_year"].astype(int).min()) <= year <= last):
         raise NoData(f"the file holds years of operation from {d['operation_year'].astype(int).min()} to {last}, not {year}")
@@ -133,3 +143,6 @@ SOURCE_PATH = os.path.abspath(__file__)
 # chain 840 (window 2's row BW53, p09: the card gives the median, not an extreme)
 AVOID = tuple(globals().get("AVOID", ())) + ("longest", "shortest", "fastest", "slowest", "maximum", "minimum", "quickest")
 
+
+# chain 840 (window 2's row BW60): the question the refusal offers for this card, answered as typed (ASKS lists its choices)
+EXAMPLE = 'How long did projects take from interconnection request to commercial operation in ERCOT?'
