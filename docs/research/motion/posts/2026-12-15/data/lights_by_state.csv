@@ -1,0 +1,56 @@
+# Energy Research Warehouse (ERW), chain 880: one string of 100 LED lights (7 W) on day and night for 31 days, 5.208 kWh, at each state's household price of September 2026
+# Source: EIA retail sales of electricity, residential price by state (entities eia:retail_price:<state>:RES), by the ERW table eia_retail_electricity_prices; the table's own line: Retrieved: 20261210T054300Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2
+# 7 W: US Department of Energy, Office of Nuclear Energy, 23 December 2025 (a set of 100 LED mini lights). Not adjusted for inflation.
+state,name,price_usd_mwh,cost_usd_month
+NV,Nevada,132.50,0.690
+TN,Tennessee,132.90,0.692
+LA,Louisiana,133.30,0.694
+UT,Utah,134.10,0.698
+KY,Kentucky,135.40,0.705
+NE,Nebraska,138.70,0.722
+ND,North Dakota,142.90,0.744
+ID,Idaho,143.90,0.749
+MS,Mississippi,144.70,0.754
+AR,Arkansas,145.40,0.757
+FL,Florida,147.40,0.768
+AZ,Arizona,149.20,0.777
+WY,Wyoming,149.60,0.779
+IA,Iowa,149.90,0.781
+WA,Washington,150.00,0.781
+OK,Oklahoma,152.20,0.793
+NC,North Carolina,154.10,0.803
+MT,Montana,156.90,0.817
+OR,Oregon,157.30,0.819
+KS,Kansas,158.30,0.824
+TX,Texas,159.10,0.829
+MO,Missouri,160.10,0.834
+WV,West Virginia,162.30,0.845
+GA,Georgia,162.70,0.847
+SD,South Dakota,163.10,0.849
+SC,South Carolina,165.00,0.859
+AL,Alabama,166.40,0.867
+NM,New Mexico,169.60,0.883
+IN,Indiana,170.50,0.888
+MN,Minnesota,173.70,0.905
+VA,Virginia,177.40,0.924
+CO,Colorado,178.80,0.931
+DE,Delaware,188.90,0.984
+OH,Ohio,190.90,0.994
+IL,Illinois,191.40,0.997
+WI,Wisconsin,194.20,1.011
+MD,Maryland,215.40,1.122
+PA,Pennsylvania,222.00,1.156
+MI,Michigan,231.70,1.207
+NJ,New Jersey,246.40,1.283
+VT,Vermont,248.30,1.293
+DC,Washington DC,258.20,1.345
+CT,Connecticut,270.90,1.411
+AK,Alaska,280.00,1.458
+NY,New York,284.20,1.480
+NH,New Hampshire,291.70,1.519
+RI,Rhode Island,299.30,1.559
+CA,California,308.60,1.607
+MA,Massachusetts,309.70,1.613
+ME,Maine,312.90,1.630
+HI,Hawaii,483.10,2.516
+US,United States,181.70,0.946
