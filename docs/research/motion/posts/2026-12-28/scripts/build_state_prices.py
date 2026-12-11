@@ -100,7 +100,8 @@ def main():
     tiles = [{"code": s, "name": NAMES[s], "col": GRID[s][0], "row": GRID[s][1], "value": round(rows[s][2], 2), "display": signed(rows[s][2])} for s in order]
     spec = {
         "id": "state_prices", "kind": "tiles", "frames": 300,
-        "title": "Household electricity costs more than a year ago in %d of 50 states" % (50 - len(fell)), "titleLines": 2,
+        # chain 865: the title says "the price ... rose" (readers took "costs more" for the bill) and names DC, which is no state
+        "title": "The price households pay for electricity rose in %d of the 50 states%s" % (50 - len(fell), ", and in Washington DC" if rows["DC"][2] > 0 else ""), "titleLines": 3,
         "source": "Source: EIA retail sales of electricity, via ERW (eia_retail_electricity_prices). Average residential price by state: the twelve monthly prices to September 2026 against the twelve before. Not adjusted for inflation.",
         "ticker": {"prefix": "", "decimals": 1, "suffix": "", "series": 0,
                    "words": "what households pay for electricity: the 12 months\nto September 2026 against the 12 months before"},

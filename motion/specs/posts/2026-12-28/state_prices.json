@@ -2,8 +2,8 @@
  "id": "state_prices",
  "kind": "tiles",
  "frames": 300,
- "title": "Household electricity costs more than a year ago in 48 of 50 states",
- "titleLines": 2,
+ "title": "The price households pay for electricity rose in 48 of the 50 states, and in Washington DC",
+ "titleLines": 3,
  "source": "Source: EIA retail sales of electricity, via ERW (eia_retail_electricity_prices). Average residential price by state: the twelve monthly prices to September 2026 against the twelve before. Not adjusted for inflation.",
  "ticker": {
   "prefix": "",
