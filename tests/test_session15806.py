@@ -421,6 +421,29 @@ class FourthTwenty(unittest.TestCase):
         self.assertEqual(engine.pick("How much battery storage was operating in the United States?")[0].NAME, "battery_capacity")
 
 
+class Spans(unittest.TestCase):
+    """Chain 840 (D2): a span to now ("since 2020") is not answered with its first year by an answer that reads one period;
+    the premium reads the year since against the latest whole year; a count of states is no battery answer's."""
+
+    def test_since(self):
+        import engine
+        m, why = engine.pick("How many Flex Alerts has CAISO issued since 2020?")
+        self.assertIsNone(m)
+        self.assertEqual(why, ("period", [why[1][0], "since 2020"]))
+        self.assertEqual(engine.pick("How has the Texas evening premium changed since 2020?")[0].NAME, "premium_years")
+        self.assertEqual(engine.pick("Where did curtailment of wind and solar rise fastest in the last two years, among the grids held?")[0].NAME,
+                         "curtailment_rise_grids")
+        self.assertIsNone(engine.pick("How many states have more than 1,000 MW of batteries?")[0])
+        rows = []
+        for y, v in ((2020, 0.62), (2024, 8.285), (2025, 13.65), (2026, 20.0)):
+            rows += [("ercot:HB_BUSAVG", "peak_minus_midday_median", f"{y}-01-01", v, "USD/MWh"),
+                     ("ercot:HB_BUSAVG", "n_intervals", f"{y}-01-01", (366 if y % 4 == 0 else 365) * 96 if y < 2026 else 30000, "count")]
+        with tempfile.TemporaryDirectory() as d:
+            write(d, "ercot_peak_premium_annual", ["Series: ercot:HB_BUSAVG"], rows)
+            c = engine.answer("How has the Texas evening premium changed since 2020?", in_dir=d, checks=False, log=lambda *a: None)
+            self.assertEqual((c["numbers"]["year_a"], c["numbers"]["year_b"]), (2020, 2025))
+
+
 class Lng(unittest.TestCase):
     def test_eias_total_not_the_terminals_sum(self):
         import engine

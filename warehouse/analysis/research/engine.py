@@ -101,6 +101,12 @@ def pick(question):
               and not (getattr(best, "ANY_DAY", False) and re.fullmatch(r"\d{1,2}(st|nd|rd|th)? (of )?[a-z]{3}", m.group(0).lower()))]      # or a named day
     if period:
         return None, ("period", [best.ASKS, period[0]])
+    # chain 840 (D2): "since 2020" or "over the last five years" asks for a span to now; an answer that reads one year,
+    # one month or one day would answer it with the first year alone ("Flex Alerts since 2020" was given 2020's)
+    span = re.search(r"\bsince (?:the (?:start|beginning|end) of )?(?:(?:19|20)\d\d|january|february|march|april|may|june|july|august|september|october|"
+                     r"november|december)\b|\b(?:in|over|during) the (?:last|past) (?:\d+|two|three|four|five|six|seven|eight|nine|ten) years?\b", w)
+    if span and not getattr(best, "SPANS", False):
+        return None, ("period", [best.ASKS, span.group(0).strip()])
     needs = getattr(best, "NEEDS", ())
     if needs and not any(k in w for k in needs):
         return None, ("measure", [best.ASKS, "a figure other than the one it gives"])

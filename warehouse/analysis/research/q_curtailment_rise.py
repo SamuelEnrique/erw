@@ -18,6 +18,7 @@ MATCH = [("curtail",), ("rise", "rose", "fastest", "grow", "grew", "increase", "
 # chain 825 (the laptop's row FV7): the places and the measures this answer covers; a question naming another is refused (engine.pick)
 PLACES = {"caiso", "california", "spp", "southwest power pool"}
 COVERS = set()
+SPANS = True      # chain 840: "the last two years" is its own question
 TABLES = ["iso_curtailment_monthly"]
 GRIDS = [("caiso:ISO", "CAISO"), ("spp:SPP", "SPP")]
 READS = {"iso_curtailment_monthly": ["CAISO", "SPP"]}      # row FV11: the table holds these two grids

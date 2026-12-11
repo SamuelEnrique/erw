@@ -21,7 +21,7 @@ TITLE = "BATTERY STORAGE BY STATE"
 ASKS = "Which states have the most battery storage operating, or added the most in a year, in EIA-860M's latest month?"
 MATCH = [("batter", "battery storage", "energy storage"), ("which state", "what state", "top state", "by state", "leading state", "states with",
                                                               "states have", "states had", "states added", "states hold")]      # never "united states"
-AVOID = ("earn", "revenue", "premium", "spread", "price", "charge", "carbon", "co2", "hour", "planned", "retire", "queue", " gas")
+AVOID = ("earn", "revenue", "premium", "spread", "price", "charge", "carbon", "co2", "hour", "planned", "retire", "queue", " gas", "how many states", "number of states")      # chain 840: a count of states is neither answer's
 PLACES = set()
 COVERS = set()
 TAKES_QUESTION = True

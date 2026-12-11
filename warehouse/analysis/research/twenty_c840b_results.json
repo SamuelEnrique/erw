@@ -84,7 +84,7 @@
    "subject": "transmission",
    "expect": "answer",
    "question": "How much power did CAISO import from its neighbours in 2025?",
-   "seconds": 6.5
+   "seconds": 7.2
   },
   {
    "outcome": "answered",
@@ -132,7 +132,7 @@
    "subject": "transmission",
    "expect": "answer",
    "question": "How many projects have withdrawn from ERCOT's interconnection queue?",
-   "seconds": 0.8
+   "seconds": 0.9
   },
   {
    "outcome": "refused",
@@ -156,7 +156,7 @@
    "subject": "transmission",
    "expect": "answer",
    "question": "How much electricity did the Southwest Power Pool send to its neighbouring grids in 2024?",
-   "seconds": 4.2
+   "seconds": 4.3
   },
   {
    "outcome": "answered",
@@ -196,7 +196,7 @@
    "subject": "transmission",
    "expect": "answer",
    "question": "Which neighbouring grid did ERCOT exchange the most electricity with in 2025?",
-   "seconds": 4.8
+   "seconds": 5.1
   },
   {
    "outcome": "answered",
@@ -238,7 +238,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "How many hours did the SP15 day-ahead price go negative in 2024?",
-   "seconds": 2.8
+   "seconds": 2.9
   },
   {
    "outcome": "answered",
@@ -265,7 +265,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "How did Brent crude's average price in September 2026 compare with September 2025?",
-   "seconds": 0.6
+   "seconds": 0.7
   },
   {
    "outcome": "answered",
@@ -286,7 +286,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "What was the highest day-ahead price at SPP's North hub in 2025?",
-   "seconds": 2.7
+   "seconds": 3.0
   },
   {
    "outcome": "refused",
@@ -318,7 +318,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "What did commercial customers in New Mexico pay for electricity in 2025, in cents per kWh?",
-   "seconds": 1.3
+   "seconds": 1.4
   },
   {
    "outcome": "answered",
@@ -339,7 +339,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "Was ERCOT's day-ahead price at the Houston hub above or below real-time on average in July 2026?",
-   "seconds": 5.6
+   "seconds": 5.4
   },
   {
    "outcome": "answered",
@@ -406,7 +406,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "How much did the Texas evening price premium change between 2021 and 2022?",
-   "seconds": 0.7
+   "seconds": 0.6
   }
  ]
 }

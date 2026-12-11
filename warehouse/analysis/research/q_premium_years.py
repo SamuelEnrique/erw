@@ -22,6 +22,7 @@ PLACES = {"texas", "ercot"}
 COVERS = {"price"}
 TAKES_QUESTION = True
 ANY_YEAR = True
+SPANS = True      # chain 840: "since 2020" reads 2020 against the latest whole year held
 TABLES = ["ercot_peak_premium_annual"]
 HUB = "HB_BUSAVG"
 CSV_NAME = "erw_2026_research_premium_years.csv"
@@ -29,13 +30,22 @@ CSV_NAME = "erw_2026_research_premium_years.csv"
 
 def compute(in_dir=None, question=None):
     years = sorted(set(re.findall(r"\b((?:19|20)\d\d)\b", question or "")))
-    if not years or len(years) > 2:
+    since = re.search(r"\bsince (?:the (?:start|beginning|end) of )?((?:19|20)\d\d)\b", (question or "").lower())
+    if not since and re.search(r"\b(?:last|past) (?:\d+|two|three|four|five|six|seven|eight|nine|ten) years?\b", (question or "").lower()):
+        raise NoData("the question asks for the last years without naming them; this answer reads two years named, or a year since")
         raise NoData("the question names no year, or more than two; this answer reads one year against the year before, or two years")
-    if len(years) == 1:
+    if len(years) == 1 and not since:
         years = [str(int(years[0]) - 1), years[0]]
     p = read_table("ercot_peak_premium_annual", in_dir, keep=lambda c: (c["entity"] == f"ercot:{HUB}") & c["variable"].isin(["peak_minus_midday_median", "n_intervals"]))
     prem = {r["ts_utc"][:4]: (float(r["value"]), r["retrieved_at"]) for _, r in p[p["variable"] == "peak_minus_midday_median"].iterrows() if r["ts_utc"][5:7] == "01"}
     n = {r["ts_utc"][:4]: int(float(r["value"])) for _, r in p[p["variable"] == "n_intervals"].iterrows() if r["ts_utc"][5:7] == "01"}
+    if since:      # the year named against the latest whole year the table holds
+        if len(years) != 1:
+            raise NoData("the question names a year since and another; this answer reads one span")
+        whole = sorted(y for y in prem if n.get(y, 0) >= (366 if int(y) % 4 == 0 else 365) * 96)
+        if not whole or whole[-1] <= years[0]:
+            raise NoData(f"no whole year after {years[0]} is held")
+        years = [years[0], whole[-1]]
     rows = []
     for y in years:
         days = 366 if int(y) % 4 == 0 else 365
