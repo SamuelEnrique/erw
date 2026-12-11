@@ -16,7 +16,7 @@ import re
 import pandas as pd
 
 from engine_places import ALL_STATES
-from q_generation_mix import CODES
+from q_generation_mix import CODES, place_name, states_in
 from research_common import NoData, callout, do_file, fmt, read_table, table_line
 
 NAME = "capacity_by_technology"
@@ -40,7 +40,7 @@ WORDS = {"solar": "solar", "wind": "wind", "nuclear": "nuclear", "coal": "coal",
 MATCH = [tuple(WORDS), ("mw", "megawatt", "gigawatt", "capacity", "installed")]
 AVOID = ("generation", "generated", "twh", "gwh", "mwh", "share", "batter", "storage", "price", "cost", "earn", "revenue", "curtail", "planned",
          "retire", "queue", "proposed", "under construction", "forecast", "spot", "lng", "pipeline", "carbon", "co2", "emission", "factor")
-PLACES = set(ALL_STATES)
+PLACES = set(ALL_STATES) | {"district of columbia", "washington dc", "washington d c", "puerto rico"}      # chain 840 (BW62)
 COVERS = {"capacity"}
 TAKES_QUESTION = True
 TABLES = ["eia860m_operating_generators"]
@@ -52,8 +52,8 @@ def read_question(question):
     techs = sorted({key for w, key in WORDS.items() if f" {w.replace('-', ' ')} " in q})
     if len(techs) != 1:
         raise NoData("the question names no technology this answer reads (solar, wind, nuclear, coal, natural gas, hydro, geothermal), or more than one")
-    states = [s for s in CODES if f" {s} " in q]
-    if "west virginia" in states and q.count(" virginia ") == q.count(" west virginia "):
+    states = states_in(q)      # chain 840 (BW62)
+    if "west virginia" in states and "virginia" in states and q.count(" virginia ") == q.count(" west virginia "):
         states.remove("virginia")
     if len(states) > 1:
         raise NoData("the question names more than one state; this answer reads one")
@@ -67,7 +67,7 @@ def compute(in_dir=None, question=None):
     tech, place = read_question(question)
     word, eia = TECH[tech]
     d = read_table("eia860m_operating_generators", in_dir, keep=lambda c: c["technology"].isin(eia) & ((c["state"] == place) | (place == "US")))
-    where = "the US" if place == "US" else next(s.title() for s, c in CODES.items() if c == place)
+    where = place_name(place)
     if d.empty:
         raise NoData(f"no operating {word} generators are listed for {where}")
     vint = sorted(d["vintage"].unique())
@@ -141,3 +141,7 @@ SOURCE_PATH = os.path.abspath(__file__)
 
 # chain 840 (the sixth twenty): a median, or a size threshold, is not the card's figure
 AVOID = tuple(globals().get("AVOID", ())) + (" or more", " or larger", "at least ", "larger than", "bigger than", "greater than", "smaller than", "less than")
+
+
+# chain 840 (window 2's row BW60): the question the refusal offers for this card, answered as typed (ASKS lists its choices)
+EXAMPLE = 'How many MW of solar generators were operating in Texas in the latest month EIA-860M lists?'

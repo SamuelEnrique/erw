@@ -288,3 +288,7 @@ SOURCE_PATH = os.path.abspath(__file__)
 
 # chain 840 (the sixth twenty): a median, or a size threshold, is not the card's figure
 AVOID = tuple(globals().get("AVOID", ())) + ("median", "percentile", "quartile")
+
+
+# chain 840 (window 2's row BW60): the question the refusal offers for this card, answered as typed (ASKS lists its choices)
+EXAMPLE = 'What was the spot price of Henry Hub natural gas on the latest trading day held, against a year before?'

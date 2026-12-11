@@ -156,3 +156,7 @@ def stata(nhead):
 
 
 SOURCE_PATH = os.path.abspath(__file__)
+
+
+# chain 840 (window 2's row BW60): the question the refusal offers for this card, answered as typed (ASKS lists its choices)
+EXAMPLE = 'What share of the electricity generated on ERCOT came from wind in 2025?'

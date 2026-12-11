@@ -39,6 +39,9 @@ def read_question(question):
     if len(grids) != 1:
         raise NoData("the question names no grid this answer reads (CAISO, ERCOT, the Southwest Power Pool, the West or the Southeast), or more than one")
     fuels = sorted({v for k, v in FUELS.items() if f" {k} " in q or f" {k}s " in q})
+    other = [w for w in ("hydro", "geothermal", "coal", "nuclear", "biomass", "hydrogen", " oil ", "offshore") if w in q]
+    if other:      # chain 840 (window 2's row BW62)
+        raise NoData(f"the question names {other[0].strip()}; this answer reads solar, wind, gas and battery projects, or all")
     if len(fuels) > 1:
         raise NoData("the question names more than one fuel; this answer reads one, or all")
     years = sorted(set(re.findall(r"\b((?:19|20)\d\d)\b", q)))
@@ -133,3 +136,6 @@ SOURCE_PATH = os.path.abspath(__file__)
 # chain 840 (window 2's row BW53, p09: the card gives the median, not an extreme)
 AVOID = tuple(globals().get("AVOID", ())) + ("longest", "shortest", "fastest", "slowest", "maximum", "minimum", "quickest")
 
+
+# chain 840 (window 2's row BW60): the question the refusal offers for this card, answered as typed (ASKS lists its choices)
+EXAMPLE = 'How long did projects take from interconnection request to commercial operation in ERCOT?'

@@ -853,6 +853,47 @@ class Bw59(unittest.TestCase):
         self.assertEqual(src.count("this written answer could not read the question as it is asked"), 2)
 
 
+class Bw60to64(unittest.TestCase):
+    """Chain 840 (window 2's rows BW60 to BW64)."""
+
+    def test_offered_questions_name_one_choice(self):
+        import engine
+        for n in engine.MODULES:
+            m = engine.load(n)
+            q = getattr(m, "EXAMPLE", m.ASKS)
+            self.assertNotIn(" or the Southwest Power Pool", q, n)
+            self.assertNotIn("stands in for", q, n)
+            got = engine.pick(q)[0]
+            self.assertIsNotNone(got, (n, q))
+            self.assertEqual(got.NAME, m.NAME, q)
+
+    def test_dc_and_puerto_rico(self):
+        from q_generation_mix import place_name, states_in
+        self.assertEqual(states_in(" in washington dc in 2025 "), ["washington dc"])
+        self.assertEqual(states_in(" in washington in 2025 "), ["washington"])
+        self.assertEqual(states_in(" in west virginia "), ["west virginia"])
+        self.assertEqual(place_name("PR"), "Puerto Rico")
+        self.assertEqual(place_name("DC"), "the District of Columbia")
+
+    def test_fuels_and_countries_not_dropped(self):
+        import q_queue_mw, q_interconnection_time
+        from research_common import NoData
+        with self.assertRaises(NoData):
+            q_interconnection_time.read_question("How long did coal projects take from interconnection request to commercial operation in ERCOT?")
+
+    def test_notices_before_the_source(self):
+        src = open(os.path.join(ROOT, "warehouse", "analysis", "research", "q_grid_notices.py"), encoding="utf-8").read()
+        self.assertIn("def covered_from", src)
+        self.assertIn("a year before a source begins is not counted as quiet", src)
+
+    def test_no_customer_count_no_percent_of_a_negative(self):
+        import q_premium_years as p
+        n = p.numbers([{"year": "2015", "premium_usd_mwh": -0.14}, {"year": "2025", "premium_usd_mwh": 13.65}])
+        self.assertIsNone(n["change_pct"])
+        src = open(os.path.join(ROOT, "warehouse", "analysis", "research", "q_retail_power.py"), encoding="utf-8").read()
+        self.assertIn("its counts begin in 2008", src)
+
+
 class Lng(unittest.TestCase):
     def test_eias_total_not_the_terminals_sum(self):
         import engine

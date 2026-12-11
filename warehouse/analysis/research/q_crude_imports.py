@@ -65,6 +65,13 @@ def compute(in_dir=None, question=None):
     if CANADA not in who:
         raise NoData("the table's header does not name Canada's series")
     focus = named_in(question, who)
+    if focus == CANADA and " canada" not in (question or "").lower():
+        # chain 840 (window 2's row BW62): a country named that the table does not list is not answered as Canada
+        for m_ in re.finditer(r"\bfrom ((?:the )?[A-Z][a-z]+(?: [A-Z][a-z]+)*)", question or ""):
+            name = m_.group(1)
+            if name.lower() not in ("the united states", "united states", "the us", "eia") and not re.fullmatch(
+                    r"(January|February|March|April|May|June|July|August|September|October|November|December)", name):
+                raise NoData(f"{name} is not among the countries EIA's table lists as sending crude oil to the United States")
     d = read_table("eia_crude_imports_by_country", in_dir, keep=lambda c: c["variable"] == "imports")
     tot = d[d["entity"] == TOTAL]
     if tot.empty:

@@ -50,6 +50,9 @@ def read_question(question):
     if len(grids) != 1:
         raise NoData("the question names no grid this answer reads (ERCOT, CAISO, the Southwest Power Pool, the West or the Southeast), or more than one")
     fuels = [f for f, words in ASKED_FUEL.items() if any(w in q for w in words)]
+    other = [w for w in ("hydro", "geothermal", "coal", "biomass", "hydrogen", " oil ", "offshore", "pumped") if w in q]
+    if other:      # chain 840 (window 2's row BW62): a fuel the card does not read is not answered with every fuel's projects
+        raise NoData(f"the question names {other[0].strip()}; this answer reads battery, solar, wind, gas and nuclear projects, or all")
     if len(fuels) > 1:
         raise NoData("the question names more than one fuel; this answer reads one, or all")
     status = "withdrawn" if " withdr" in q else "completed" if any(w in q for w in (" completed ", " operating ", " operational ", " in service ")) else "active"
@@ -190,3 +193,6 @@ SOURCE_PATH = os.path.abspath(__file__)
 # chain 840 (window 2's row BW53, p08: the queue stage is not in the card's count)
 AVOID = tuple(globals().get("AVOID", ())) + ("signed", "agreement", " ia ", "sgia", "lgia", "facilities study", "feasibility")
 
+
+# chain 840 (window 2's row BW60): the question the refusal offers for this card, answered as typed (ASKS lists its choices)
+EXAMPLE = "How many projects, and how many MW, are active in ERCOT's interconnection queue?"

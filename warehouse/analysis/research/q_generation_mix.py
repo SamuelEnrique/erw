@@ -26,7 +26,7 @@ MATCH = [("generat",), ("wind", "solar", "gas", "coal", "nuclear", "hydro", "fue
          ("electricity", "power", "mwh", "twh", "gwh")]
 AVOID = ("outage", "out of service", "offline", "capacity", "curtail", "forecast", "emission", "carbon",
          " ercot", " caiso", " spp ", "southwest power pool")      # chain 840 (D2, i03): a grid is not a state; the grid share answer reads it
-PLACES = set(ALL_STATES)
+PLACES = set(ALL_STATES) | {"district of columbia", "washington dc", "washington d c", "puerto rico"}      # chain 840 (BW62)
 COVERS = set()
 TAKES_QUESTION = True
 ANY_YEAR = True       # a named year is read by the module (engine.pick lets it through; a month still goes to the planner)
@@ -40,6 +40,30 @@ CODES = {"alabama": "AL", "alaska": "AK", "arizona": "AZ", "arkansas": "AR", "ca
          "oregon": "OR", "pennsylvania": "PA", "rhode island": "RI", "south carolina": "SC", "south dakota": "SD", "tennessee": "TN",
          "texas": "TX", "utah": "UT", "vermont": "VT", "virginia": "VA", "washington": "WA", "west virginia": "WV", "wisconsin": "WI",
          "wyoming": "WY"}
+# chain 840 (window 2's row BW62): EIA's state tables hold the District of Columbia and Puerto Rico too; a name the list did
+# not hold was dropped and the US answered. "Washington DC" is read before Washington state
+CODES.update({"district of columbia": "DC", "washington dc": "DC", "washington d c": "DC", "puerto rico": "PR"})
+SHOWN = {"DC": "the District of Columbia", "PR": "Puerto Rico"}
+
+
+def states_in(q):
+    """The state names in a question padded and lower-cased, Washington DC and West Virginia read whole."""
+    states = [s for s in CODES if f" {s} " in q]
+    if any(CODES[s] == "DC" for s in states) and "washington" in states and q.count(" washington ") == sum(q.count(f" {s} ") for s in ("washington dc", "washington d c")):
+        states.remove("washington")
+    if "west virginia" in states and "virginia" in states and q.count(" virginia ") == q.count(" west virginia "):
+        states.remove("virginia")
+    codes = []
+    for s in states:      # two names of one place are one place
+        if CODES[s] not in [CODES[x] for x in codes]:
+            codes.append(s)
+    return codes
+
+
+def place_name(code):
+    return "the US" if code == "US" else SHOWN.get(code) or next(s.title() for s, c in CODES.items() if c == code)
+
+
 GROUPS = {"coal": "coal", "natural_gas": "natural gas", "nuclear": "nuclear", "hydro": "conventional hydroelectric", "wind": "wind",
           "solar": "utility-scale solar", "other_renewables": "other renewables (geothermal, biomass)", "oil_and_other": "oil and other",
           "not_itemized": "not itemized by EIA"}
@@ -50,8 +74,8 @@ FUEL_WORDS = [("natural gas", ["natural_gas"]), (" gas", ["natural_gas"]), ("coa
 
 def read_question(question):
     q = " " + re.sub(r"\s+", " ", re.sub(r"[^a-z0-9 ]+", " ", (question or "").lower())) + " "
-    states = [s for s in CODES if f" {s} " in q]
-    if "west virginia" in states and q.count(" virginia ") == q.count(" west virginia "):
+    states = states_in(q)      # chain 840 (BW62)
+    if "west virginia" in states and "virginia" in states and q.count(" virginia ") == q.count(" west virginia "):
         states.remove("virginia")      # "virginia" read inside "west virginia" only
     if len(states) > 1:
         raise NoData("the question names more than one state; this answer reads one place")
@@ -96,7 +120,7 @@ def compute(in_dir=None, question=None):
     g = d[d["month"].isin(span)]
     rows = [{"place": place, "month": r["month"], "group": r["group"], "mwh": float(r["value"]), "table": TABLES[0], "read": r["retrieved_at"]}
             for _, r in g.sort_values(["month", "group"]).iterrows()]
-    where = "the US" if place == "US" else next(s.title() for s, c in CODES.items() if c == place)
+    where = place_name(place)
     asks = f"How much electricity did {where} generate" + (f" from {' and '.join(GROUPS[f] for f in fuels)}" if fuels else ", and from which fuels,") + \
         f" in {label}? ({kind})"
     return rows, {"tables": [table_line(t_, in_dir) for t_ in TABLES], "asks": asks, "place": place, "where": where, "fuels": fuels,

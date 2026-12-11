@@ -20,7 +20,7 @@ import re
 import pandas as pd
 
 from engine_places import ALL_STATES
-from q_generation_mix import CODES
+from q_generation_mix import CODES, place_name, states_in
 from research_common import NoData, callout, do_file, fmt, read_table, table_line
 
 NAME = "battery_capacity"
@@ -30,7 +30,7 @@ MATCH = [("batter", "battery storage", "energy storage"), ("mw", "megawatt", "ca
 AVOID = ("earn", "revenue", "premium", "spread", "price", "charge", "carbon", "co2", "hour", "planned", "retire", "queue", " gas", "how many states", "number of states",
          "which state", "what state", "top state", "by state", "leading state", "states with", "states have", "states had", "states added", "states hold",
          "state has the most", "state had the most")      # chain 840 (BW34): a ranking of states is battery_states'      # chain 840: a count of states is neither answer's
-PLACES = set(ALL_STATES)
+PLACES = set(ALL_STATES) | {"district of columbia", "washington dc", "washington d c", "puerto rico"}      # chain 840 (BW62)
 COVERS = set()
 TAKES_QUESTION = True
 ANY_YEAR = True
@@ -41,8 +41,8 @@ CSV_NAME = "erw_2026_research_battery_capacity.csv"
 
 def read_question(question):
     q = " " + re.sub(r"\s+", " ", re.sub(r"[^a-z0-9 ]+", " ", (question or "").lower())) + " "
-    states = [s for s in CODES if f" {s} " in q]
-    if "west virginia" in states and q.count(" virginia ") == q.count(" west virginia "):
+    states = states_in(q)      # chain 840 (BW62)
+    if "west virginia" in states and "virginia" in states and q.count(" virginia ") == q.count(" west virginia "):
         states.remove("virginia")
     if len(states) > 1:
         raise NoData("the question names more than one state; this answer reads one")
@@ -69,7 +69,7 @@ def compute(in_dir=None, question=None):
     rows = [{"entity": r["entity_id"], "name": r["name"], "state": r["state"], "balancing_authority": r["balancing_authority"],
              "nameplate_mw": float(r["nameplate_mw"]), "energy_mwh": float(r["energy_capacity_mwh"]) if str(r["energy_capacity_mwh"]).strip() else None,
              "operating_year": r["operating_year"], "month": vint[0], "table": TABLES[0], "read": r["retrieved_at"]} for _, r in d.iterrows()]
-    where = "the US" if place == "US" else next(s.title() for s, c in CODES.items() if c == place)
+    where = place_name(place)
     label = pd.Period(vint[0], "M").strftime("%B %Y")
     added = years[0] if years else None
     return rows, {"tables": [table_line(t_, in_dir) for t_ in TABLES], "where": where, "label": label, "added": added,

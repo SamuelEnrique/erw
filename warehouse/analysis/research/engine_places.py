@@ -41,3 +41,8 @@ PLACES_NAMED = ALL_STATES | {"houston", "dallas", "austin", "san antonio", "los 
 # a measure a module may not give, matched at a word's start ("emission" covers "emissions")
 MEASURES = ["emission", "carbon intensit", "pay", "cost", "bill", "wait", "how long", "delay", "4-hour", "4 hour", "four-hour", "four hour",
             "8-hour", "8 hour", "price", "revenue", "earn", "profit", "spend", "jobs", "employ", "load", "demand"]
+
+
+# chain 840 (window 2's row BW62): the District of Columbia and the territories are places a module may not cover
+PLACES_NAMED = PLACES_NAMED | {"district of columbia", "washington dc", "washington d c", "puerto rico", "guam", "virgin islands", "american samoa"}
+

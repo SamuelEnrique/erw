@@ -17,7 +17,7 @@ import re
 import pandas as pd
 
 from engine_places import ALL_STATES
-from q_generation_mix import CODES
+from q_generation_mix import CODES, place_name, states_in
 from research_common import NoData, callout, do_file, fmt, read_table, table_line, named_month
 
 NAME = "retail_power"
@@ -26,7 +26,7 @@ ASKS = "What did electricity cost retail customers, how much was sold and to how
 MATCH = [("electricity", "power"), ("retail", "residential", "commercial", "industrial", "customer", " sold", "sales", "household", " home", "business")]
 AVOID = ("generat", "wholesale", "spot", " hub", "lmp", "data center", "datacenter", "batter", "storage", "outage", "forecast",
          "interconnect", " queue", "power pool", "commercial operation")      # chain 840 (D2, t02): "Southwest Power Pool" is not retail power
-PLACES = set(ALL_STATES)
+PLACES = set(ALL_STATES) | {"district of columbia", "washington dc", "washington d c", "puerto rico"}      # chain 840 (BW62)
 COVERS = {"price", "cost", "pay"}
 TAKES_QUESTION = True
 ANY_YEAR = True
@@ -40,8 +40,8 @@ CSV_NAME = "erw_2026_research_retail_power.csv"
 
 def read_question(question):
     q = " " + re.sub(r"\s+", " ", re.sub(r"[^a-z0-9 ]+", " ", (question or "").lower())) + " "
-    states = [s for s in CODES if f" {s} " in q]
-    if "west virginia" in states and q.count(" virginia ") == q.count(" west virginia "):
+    states = states_in(q)      # chain 840 (BW62)
+    if "west virginia" in states and "virginia" in states and q.count(" virginia ") == q.count(" west virginia "):
         states.remove("virginia")
     if len(states) > 1:
         raise NoData("the question names more than one state; this answer reads one place")
@@ -87,7 +87,7 @@ def compute(in_dir=None, question=None):
     g = d[d["month"].isin(span)].sort_values(["month", "what"])
     rows = [{"place": place, "sector": sector, "month": r["month"], "what": r["what"], "value": float(r["value"]), "table": r["table"],
              "read": r["retrieved_at"]} for _, r in g.iterrows()]
-    where = "the US" if place == "US" else next(s.title() for s, c in CODES.items() if c == place)
+    where = place_name(place)
     asks = (f"What did electricity cost {cust_words(SECTORS[sector])} in {where}, how much was sold and to how many, in {label}? ({kind})")
     return rows, {"tables": [table_line(t_, in_dir) for t_ in TABLES], "asks": asks, "where": where, "sector": sector, "label": label,
                   "kind": kind, "measure": measure}
@@ -113,7 +113,14 @@ def card(rows, meta, n):
     price = f"{fmt(n['price_cents_kwh'], 2)} cents per kWh (USD {fmt(n['price_usd_mwh'], 1)} per MWh)"
     sold = f"{fmt(n['sales_mwh'] / 1e6, 2)} million MWh" if n["sales_mwh"] >= 1e6 else f"{fmt(n['sales_mwh'], 0)} MWh"   # a small sector is not "0.00 million"
     cust = f"{fmt(n['customers'], 0)} customer accounts" + (" on average" if n["months"] > 1 else "")
-    if meta["measure"] == "sales":
+    none_ = not n["customers"]      # chain 840 (window 2's row BW63): EIA gives no customer count before 2008; the table holds 0 there
+    if none_ and meta["measure"] == "customers":
+        raise NoData(f"EIA's retail sales data give no customer count for {label} (its counts begin in 2008); a zero there is not a count")
+    if none_ and meta["measure"] == "sales":
+        sub = f"In {label}, {sold} of electricity was sold to {cust_words(who)} in {where}, at an average {price}"
+    elif none_:
+        sub = f"In {label}, {cust_words(who)} in {where} paid an average {price}, on {sold} sold"
+    elif meta["measure"] == "sales":
         sub = f"In {label}, {sold} of electricity was sold to {cust_words(who)} in {where}, {cust}, at an average {price}"
     elif meta["measure"] == "customers":
         sub = f"In {label}, {where} had {cust} in the {who} sector, buying {sold} at an average {price}"
@@ -123,7 +130,8 @@ def card(rows, meta, n):
            f"{n['last_month']} ({meta['kind']}). "
            + ("The year's price is the monthly prices weighted by each month's sales, which is the year's revenue over its sales; customers are the "
               "monthly mean. " if n["months"] > 1 else "")
-           + "The price is EIA's average revenue per unit sold, taxes as EIA reports them; it is not a tariff.")
+           + "The price is EIA's average revenue per unit sold, taxes as EIA reports them; it is not a tariff."
+           + (" EIA gives no customer count before 2008 (the table holds a zero), so no count is shown." if none_ else ""))
     pr = sorted({r["month"] for r in rows})
     val = {(r["month"], r["what"]): r["value"] for r in rows}
     chart = {"kind": "bars_free", "x": pr, "x_label": f"Month, {where}, {who}",
@@ -131,7 +139,7 @@ def card(rows, meta, n):
              "y_left_label": "cents per kWh", "decimals": 2}
     return {"title": TITLE, "subtitle": sub, "why": why, "chart": chart,
             "callouts": [callout("Average retail price", who, f"{fmt(n['price_cents_kwh'], 2)} cents/kWh", label, f"USD {fmt(n['price_usd_mwh'], 1)}/MWh"),
-                         callout("Sold", label, sold, "customers", fmt(n["customers"], 0))]}
+                         callout("Sold", label, sold, "customers", "not given" if none_ else fmt(n["customers"], 0))]}
 
 
 PY = '''"""Reproduces the card's numbers from its CSV (ERW Research, retail_power). Python 3, pandas."""
