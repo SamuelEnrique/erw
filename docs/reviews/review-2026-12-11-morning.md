@@ -32,9 +32,9 @@
 
 ## For your ruling
 
-- **Scope a typed question that names one grid to that grid** (the /ask?grid= path Ask already has): Ask's first example cost USD 0.170 unscoped, 0.091 scoped (cold), the same answer. Not built: a question that names a state, not a grid, would lose its national tables.
+- **Scoping a typed question to the one grid it names: tried, not recommended.** Ask's first example cost USD 0.170 unscoped and 0.091 scoped. But on ten questions naming one grid the answers were the same and the scoped cost higher, USD 1.26 against 0.91: some grid tables (ERCOT's demand history) are outside the grid's scope, so those questions are asked twice. The prototype is kept on `wip/c860-F`, not landed.
 - **After the SCV freeze:** the planner's table list cut to the live tables, and a one-hour prompt cache (`docs/state/after_freeze.md`, AF8).
 
 ## Spend
 
-- USD 2.37 of USD 8 (`docs/state/spend_c860.csv`): the effort trial 0.85, Ask's first example 0.17, the ERCOT scope trials 0.14, the sixty 0.70, the seven 0.51.
+- USD 3.63 of USD 8 (`docs/state/spend_c860.csv`): the effort trial 0.85, Ask's first example 0.17, the ERCOT scope trials 0.14, the sixty 0.70, the seven 0.51, the grid scope trial on ten questions 1.26.

@@ -18,3 +18,13 @@ at_utc,what,usd,question_id,step,note
 2026-12-11T12:57:57Z,"seven tables, planner only, c12",0.037854,3f25beb2a9f987936e2dc2f05f9d80e4,site_ask_eval,answered
 2026-12-11T12:58:09Z,"seven tables, planner only, d08",0.053432,3f46baf4b3161e49e79d7fa87f699709,site_ask_eval,not reproduced
 2026-12-11T12:59:02Z,"seven tables, planner only, d11",0.222650,2ccec28c7d1d5b595a394b0df8ac5750,site_ask_eval,not reproduced
+2026-12-11T16:57:56Z,"grid scope trial (wip/c860-F), d02",0.131085,2b2096c5945c5c8f32dcea80fd6c696e,site_ask_eval,answered
+2026-12-11T16:58:15Z,"grid scope trial (wip/c860-F), d04",0.088961,45980944c68158ee9824a33a4f692c74,site_ask_eval,answered
+2026-12-11T16:58:54Z,"grid scope trial (wip/c860-F), d05",0.220001,55bf94551e50e2b13a915ed0c69f5f01,site_ask_eval,answered
+2026-12-11T16:59:01Z,"grid scope trial (wip/c860-F), i05",0.045100,41173b71d02b28a1f4b16fdacfbe7546,site_ask_eval,answered
+2026-12-11T16:59:23Z,"grid scope trial (wip/c860-F), i09",0.122527,ff699305d04e8df537c15c6e502d4d96,site_ask_eval,answered
+2026-12-11T16:59:35Z,"grid scope trial (wip/c860-F), c03",0.076201,50585b2ed9b811256673a59f1d566ae4,site_ask_eval,answered
+2026-12-11T16:59:51Z,"grid scope trial (wip/c860-F), c15",0.080604,66a4e37013e1e8a2b447407e10cdc118,site_ask_eval,answered
+2026-12-11T17:00:25Z,"grid scope trial (wip/c860-F), d14",0.237551,c56f5c8d5187ade2983d113d4e531718,site_ask_eval,planner not_in_warehouse
+2026-12-11T17:00:53Z,"grid scope trial (wip/c860-F), i02",0.167522,d4fdcaeab9006263d488575ac7dc9009,site_ask_eval,answered
+2026-12-11T17:01:09Z,"grid scope trial (wip/c860-F), c05",0.090825,fe8efa13d356b3ea0be6af80d7ac28ed,site_ask_eval,not reproduced
