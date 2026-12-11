@@ -6,7 +6,8 @@ Samuel's start line (11 December 2026): docs only, pushed to main; this window l
 
 ## Steps
 
-- 21:46 UTC (17902): two rows for window 1 in `docs/state/landing_request_window1.md` (C895-1, C895-2). The positioning check's own list of importers lacks `warehouse/analysis/caiso_southern_nodes.py`, and its search for code reads `site/data/findings_audit.json`, which is data. A cold read of `docs/architecture/three-phases.md` mended five phrases that said more than the repository shows.
+- 21:44 UTC (17903): a table of the counts at the top of `docs/architecture/three-phases.md`; two time stamps of this chain corrected to the clock (21:41, not 21:45 and 21:46).
+- 21:41 UTC (17902): two rows for window 1 in `docs/state/landing_request_window1.md` (C895-1, C895-2). The positioning check's own list of importers lacks `warehouse/analysis/caiso_southern_nodes.py`, and its search for code reads `site/data/findings_audit.json`, which is data. A cold read of `docs/architecture/three-phases.md` mended five phrases that said more than the repository shows.
 - 21:39 UTC (17901): `docs/positioning.md` set on the three phases. It gained section 1a (where each neighbor and the ERW sit), section 3e (PUDL, Grid Status and the Stanford platform read again) and section 8.7 (the pages), plus one dated line each in 4.5, 5.3, 6.1 and 7. Nothing was removed (101 lines added, 0 removed). `scripts/check_positioning.py` went from 3 failures to 2, and both are its own list (rows C895-1 and C895-2).
 - 21:35 UTC (17900): `docs/architecture/three-phases.md`, with `three_phases_count.py`, which recounts every figure, and its output `three_phases_count.txt`. Part 2 of the script is a new census of provenance on every row, read from `warehouse/metadata/variables/`.
 

@@ -6,6 +6,20 @@ The framework is Samuel's. Phase 1 is harmonization: every source cleaned into o
 
 **How the counts were read.** Every count of the ERW below was read from this repository on 11 December 2026, with `warehouse/metadata/coverage.csv` at its commit 864637d5c. `docs/architecture/three_phases_count.py` prints every one of them again, and `docs/architecture/three_phases_count.txt` is its output on the day. The registers are `warehouse/metadata/coverage.csv` (last written at 17:17 UTC that day), `warehouse/metadata/sources.csv` and `warehouse/metadata/paused_sources.csv`. The census of provenance on every row reads `warehouse/metadata/variables/` (one file a table, each column with its count of empty cells, read from the tables between 20 and 30 November 2026). Its row shares are of the rows those files counted (170,214,558 public rows), not of today's register (176,574,211).
 
+**The counts at a glance.**
+
+| Count | On 11 December 2026 | Read from |
+|---|---|---|
+| Tables | 718: 601 public, 117 internal | `warehouse/metadata/coverage.csv` |
+| Rows | 200,926,010: 176,574,211 public, 24,351,799 internal | `warehouse/metadata/coverage.csv` |
+| Public share | 83.7 percent of tables, 87.9 percent of rows | `warehouse/metadata/coverage.csv` |
+| Sources and publishers | 774 sources (584 public) from 310 publishers (156 with a public source); 2 publishers paused | `warehouse/metadata/sources.csv`, `warehouse/metadata/paused_sources.csv` |
+| Provenance on every row of a public table | source 601 tables; address and read time 557 (56.9 percent of rows); vintage too 214 (18.3 percent); a license column 3 | `warehouse/metadata/variables/` |
+| Tools | 31: 6 built, 19 partial, 2 not begun, 4 planned | `docs/platform-tools.md` |
+| Tests | 1,818 files with 13,220 test functions in `tests/`; 8 files with 76 in `package/tests/` | the folders |
+| Pages open to visitors | 4 of 91 addresses | `site/lib/release.ts` |
+| Research's written answers | 37 question modules | `warehouse/analysis/research/` |
+
 **How the neighbors were read.** PUDL, Grid Status and the Stanford grid platform are described only from their own public pages, read between 21:21 and 21:29 UTC on 11 December 2026. Every statement carries a marker such as [P2], which is a row of section 6. Words in quotation marks are the page's own. "Not found" means not found on the pages read; section 6 lists them. They are neighbors, and where one is ahead, this says so.
 
 ## 1. Phase 1: harmonization
