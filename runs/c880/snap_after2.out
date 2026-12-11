@@ -1,0 +1,31 @@
+in review in lib/release.ts, read as a visitor sees them: /, /about, /storage, /cost-of-power/seller, /network, /cost-of-power/battery, /terms, /data/methods/battery_stack, /data/methods/cost_of_power, /data/methods/grid_network, /data/methods/storage
+200 /: 0 checked numbers, 6 lines of text
+200 /about: 0 checked numbers, 6 lines of text
+200 /storage: 0 checked numbers, 6 lines of text
+200 /cost-of-power/seller: 0 checked numbers, 6 lines of text
+200 /network (308 /grid?view=network): 0 checked numbers, 7 lines of text
+200 /cost-of-power/battery: 0 checked numbers, 6 lines of text
+200 /cost-of-power/battery?grid=ercot&dur=2&strat=foresight: 0 checked numbers, 6 lines of text
+200 /cost-of-power/battery?grid=ercot&dur=2&strat=dayahead: 0 checked numbers, 6 lines of text
+200 /cost-of-power/battery?grid=ercot&dur=4&strat=foresight: 0 checked numbers, 6 lines of text
+200 /cost-of-power/battery?grid=ercot&dur=4&strat=dayahead: 0 checked numbers, 6 lines of text
+200 /cost-of-power/battery?grid=ercot&dur=8&strat=foresight: 0 checked numbers, 6 lines of text
+200 /cost-of-power/battery?grid=ercot&dur=8&strat=dayahead: 0 checked numbers, 6 lines of text
+200 /cost-of-power/battery?grid=caiso&dur=2&strat=foresight: 0 checked numbers, 6 lines of text
+200 /cost-of-power/battery?grid=caiso&dur=2&strat=dayahead: 0 checked numbers, 6 lines of text
+200 /cost-of-power/battery?grid=caiso&dur=4&strat=foresight: 0 checked numbers, 6 lines of text
+200 /cost-of-power/battery?grid=caiso&dur=4&strat=dayahead: 0 checked numbers, 6 lines of text
+200 /cost-of-power/battery?grid=caiso&dur=8&strat=foresight: 0 checked numbers, 6 lines of text
+200 /cost-of-power/battery?grid=caiso&dur=8&strat=dayahead: 0 checked numbers, 6 lines of text
+200 /cost-of-power/seller?iso=caiso&asset=solar: 0 checked numbers, 6 lines of text
+200 /cost-of-power/seller?iso=caiso&asset=wind: 0 checked numbers, 6 lines of text
+200 /terms: 0 checked numbers, 6 lines of text
+200 /data/methods/battery_stack: 0 checked numbers, 6 lines of text
+200 /data/methods/cost_of_power: 0 checked numbers, 6 lines of text
+200 /data/methods/grid_network: 0 checked numbers, 6 lines of text
+200 /data/methods/storage: 0 checked numbers, 6 lines of text
+200 /demos: 0 checked numbers, 16 lines of text
+200 /demos/battery: 0 checked numbers, 6 lines of text
+200 /demos/network: 0 checked numbers, 6 lines of text
+200 /demos/datacenter: 0 checked numbers, 6 lines of text
+c880_after2: 29 pages, 0 checked numbers, 0 failed, at 2026-12-11T21:33:30.363Z from https://erw-flame.vercel.app -> runs\snapshots\c880_after2
