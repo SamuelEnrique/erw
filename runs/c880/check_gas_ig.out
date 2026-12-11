@@ -1,0 +1,3 @@
+PASS gas_fall_ig.mp4  idle 0.5 s  final hold 1.5 s  empty 14%  front load 25%
+     empty is counted without the top 6% and the bottom 13% (the app's own controls); the whole frame is 28% empty
+1 films read, 1 pass, 0 fail

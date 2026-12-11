@@ -320,7 +320,7 @@ const Two: React.FC<{ spec: FilmSpec }> = ({ spec }) => {
     for (let i = 0; i <= i0; i++) d += `${i ? "L" : "M"}${X(i).toFixed(1)},${Y(p.values[i]).toFixed(1)} `;
     d += `L${X(pos).toFixed(1)},${Y(v).toFixed(1)}`;
     const dateI = Math.min(n - 1, Math.round(pos));
-    return { n, pos, v, said: p.values[dateI], X, Y, d, hx: X(pos), ticks: p.yTicks ?? spec.yTicks!, zero: Y(0), dateI, started: f >= p.from };   // said: the value of the week named, for every figure in words
+    return { n, pos, v, said: p.values[dateI], X, Y, d, hx: X(pos), ticks: p.yTicks ?? spec.yTicks!, zero: Y(Math.max(0, lo)), dateI, started: f >= p.from };   // said: the value of the week named, for every figure in words
   });
   const lead = st[tk.series];
   return (
