@@ -531,8 +531,10 @@ class Bw34(unittest.TestCase):
 
     def test_no_one_megawatt_claim(self):
         here = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "warehouse", "analysis", "research")
-        for f in ("q_battery_capacity.py", "q_battery_states.py"):
-            self.assertNotIn("of 1 MW or more)", open(os.path.join(here, f), encoding="utf-8").read(), f)
+        for f in ("q_battery_capacity.py", "q_battery_states.py", "q_capacity_by_technology.py"):      # the last: the fifth twenty's e01
+            text = open(os.path.join(here, f), encoding="utf-8").read()
+            for claim in ("batteries of 1 MW or more)", "generators of 1 MW or more{summer}", "operating generator of 1 MW or more, with"):
+                self.assertNotIn(claim, text, f)
 
 
 class Bw35(unittest.TestCase):

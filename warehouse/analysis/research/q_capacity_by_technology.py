@@ -2,7 +2,8 @@
 state or the US, in the latest month EIA-860M gives.
 
 Chain 840 (part D2, the sixty's d01 and d08, refused until now). EIA's Preliminary Monthly Electric Generator Inventory (Form
-EIA-860M), as the warehouse holds it (eia860m_operating_generators): one row per operating generator of 1 MW or more, with
+EIA-860M), as the warehouse holds it (eia860m_operating_generators): one row per operating generator EIA-860M lists (meant
+for 1 MW or more, though 3,817 of the October 2026 file's rows are smaller: chain 840, the fifth twenty's e01), with
 its state, EIA's technology, nameplate capacity and net summer capacity (MW), as of the month of the file (the rows'
 vintage). The question names the technology and the state (the US when it names none). Each word stands for EIA's own
 technologies, listed in TECH and named on the card; batteries have their own answer (q_battery_capacity). Generators under
@@ -87,7 +88,7 @@ def card(rows, meta, n):
     summer = (f"; {fmt(n['net_summer_mw'], 0)} MW net in summer" if n["with_net_summer"] == n["generators"]
               else f"; {fmt(n['net_summer_mw'], 0)} MW net in summer for the {n['with_net_summer']} that state it")
     sub = (f"In {meta['label']}, {fmt(n['nameplate_mw'], 0)} MW of {meta['word']} generating capacity (nameplate) was operating in {meta['where']}, "
-           f"{fmt(n['generators'], 0)} generators of 1 MW or more{summer}")
+           f"{fmt(n['generators'], 0)} generators EIA-860M lists{summer}")
     why = (f"EIA's Preliminary Monthly Electric Generator Inventory (EIA-860M), the operating generators of its latest month held, EIA's technologies "
            f"{', '.join(meta['eia'])}: nameplate MW summed, and the net summer capacity EIA lists for each. Generators under 1 MW (most rooftop "
            "solar among them) are not in EIA-860M.")

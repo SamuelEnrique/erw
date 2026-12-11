@@ -288,6 +288,14 @@ def answer(question, in_dir=None, out_dir=None, checks=True, log=print):
         rows, meta = mod.compute(in_dir, question=question) if getattr(mod, "TAKES_QUESTION", False) else mod.compute(in_dir)
     except common.NoData as exc:
         log(f"research: {mod.NAME} not answered ({exc})")
+        # chain 840 (the fifth twenty's f01): a written answer that reads one year, month or day refuses a question naming
+        # more than one; that is not a figure the warehouse lacks, so the one planner takes it, as it takes a period
+        if general_on() and str(exc).startswith("the question names more than one"):
+            log("research: more than one period named; the general path")
+            import general
+            card = general.answer(question, in_dir, out_dir, step=os.environ.get("RESEARCH_GENERAL_STEP", "site_ask"), left=general_left(), log=log)
+            spend_line(card)
+            return card
         return refusal(question, ("none", [str(exc)]), in_dir)
     for x in meta["tables"]:      # chain 825 (the laptop's row FV11): the publishers read, the rows' own newest read day
         reads = getattr(mod, "READS", {}).get(x["table"])
