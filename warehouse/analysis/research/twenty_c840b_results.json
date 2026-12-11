@@ -28,7 +28,7 @@
    "subject": "transmission",
    "expect": "answer",
    "question": "How many gigawatts of solar are waiting in ERCOT's interconnection queue right now?",
-   "seconds": 0.6
+   "seconds": 0.8
   },
   {
    "outcome": "answered",
@@ -46,7 +46,7 @@
    "subject": "transmission",
    "expect": "answer",
    "question": "How long does it typically take a wind project in the Southwest Power Pool to go from interconnection request to commercial operation?",
-   "seconds": 0.6
+   "seconds": 0.7
   },
   {
    "outcome": "answered",
@@ -86,7 +86,7 @@
    "subject": "transmission",
    "expect": "answer",
    "question": "How much power did CAISO import from its neighbours in 2025?",
-   "seconds": 6.7
+   "seconds": 7.7
   },
   {
    "outcome": "answered",
@@ -138,7 +138,7 @@
    "subject": "transmission",
    "expect": "answer",
    "question": "How many projects have withdrawn from ERCOT's interconnection queue?",
-   "seconds": 0.8
+   "seconds": 0.9
   },
   {
    "outcome": "refused",
@@ -162,7 +162,7 @@
    "subject": "transmission",
    "expect": "answer",
    "question": "How much electricity did the Southwest Power Pool send to its neighbouring grids in 2024?",
-   "seconds": 4.2
+   "seconds": 3.9
   },
   {
    "outcome": "answered",
@@ -182,7 +182,7 @@
    "subject": "transmission",
    "expect": "answer",
    "question": "How many MW of battery storage are active in the interconnection queue of the Southeast?",
-   "seconds": 0.8
+   "seconds": 0.9
   },
   {
    "outcome": "answered",
@@ -204,7 +204,7 @@
    "subject": "transmission",
    "expect": "answer",
    "question": "Which neighbouring grid did ERCOT exchange the most electricity with in 2025?",
-   "seconds": 4.8
+   "seconds": 5.2
   },
   {
    "outcome": "answered",
@@ -228,7 +228,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "What was the average real-time price at ERCOT's South hub in 2025?",
-   "seconds": 7.2
+   "seconds": 7.3
   },
   {
    "outcome": "answered",
@@ -249,7 +249,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "How many hours did the SP15 day-ahead price go negative in 2024?",
-   "seconds": 3.0
+   "seconds": 2.8
   },
   {
    "outcome": "answered",
@@ -276,7 +276,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "How did Brent crude's average price in September 2026 compare with September 2025?",
-   "seconds": 0.8
+   "seconds": 0.7
   },
   {
    "outcome": "answered",
@@ -297,7 +297,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "What was the highest day-ahead price at SPP's North hub in 2025?",
-   "seconds": 3.2
+   "seconds": 2.8
   },
   {
    "outcome": "refused",
@@ -314,13 +314,13 @@
   {
    "outcome": "answered",
    "answer": "retail_power",
-   "sentence": "In 2025, commercial customers in New Mexico paid an average 11.01 cents per kWh (USD 110.0 per MWh), on 9.38 million MWh sold to 148,461 customer accounts on average",
+   "sentence": "In 2025, commercial customers in New Mexico paid an average 11.00 cents per kWh (USD 110.0 per MWh), on 9.38 million MWh sold to 148,461 customer accounts on average",
    "numbers": {
     "months": 12,
     "first_month": "2025-01",
     "last_month": "2025-12",
-    "price_usd_mwh": 110.05,
-    "price_cents_kwh": 11.005,
+    "price_usd_mwh": 110.049828,
+    "price_cents_kwh": 11.004983,
     "sales_mwh": 9381241.0,
     "customers": 148461.0
    },
@@ -329,7 +329,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "What did commercial customers in New Mexico pay for electricity in 2025, in cents per kWh?",
-   "seconds": 1.4
+   "seconds": 1.3
   },
   {
    "outcome": "answered",
@@ -353,7 +353,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "Was ERCOT's day-ahead price at the Houston hub above or below real-time on average in July 2026?",
-   "seconds": 5.6
+   "seconds": 4.7
   },
   {
    "outcome": "answered",
@@ -420,7 +420,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "How much did the Texas evening price premium change between 2021 and 2022?",
-   "seconds": 0.7
+   "seconds": 0.6
   }
  ]
 }

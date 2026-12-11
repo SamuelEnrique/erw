@@ -47,7 +47,7 @@
    "subject": "transmission",
    "expect": "answer",
    "question": "How many MW of solar projects are active in SPP's interconnection queue?",
-   "seconds": 0.7
+   "seconds": 0.8
   },
   {
    "outcome": "answered",
@@ -71,7 +71,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "What was the average day-ahead price at ERCOT's Houston hub in September 2026?",
-   "seconds": 4.7
+   "seconds": 4.8
   },
   {
    "outcome": "answered",
@@ -95,7 +95,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "In how many hours of 2025 was the real-time price at ERCOT's West hub below zero?",
-   "seconds": 6.0
+   "seconds": 6.4
   },
   {
    "outcome": "answered",
@@ -115,7 +115,7 @@
    "subject": "power",
    "expect": "answer",
    "question": "What was CAISO's highest hourly demand in 2025, in MW?",
-   "seconds": 8.0
+   "seconds": 9.4
   },
   {
    "outcome": "answered",
@@ -146,8 +146,8 @@
     "months": 12,
     "first_month": "2025-01",
     "last_month": "2025-12",
-    "price_usd_mwh": 63.54,
-    "price_cents_kwh": 6.354,
+    "price_usd_mwh": 63.539966,
+    "price_cents_kwh": 6.353997,
     "sales_mwh": 188107900.99,
     "customers": 398647.1
    },
@@ -244,7 +244,7 @@
    "subject": "power",
    "expect": "answer",
    "question": "What share of CAISO's electricity generation came from solar in 2025?",
-   "seconds": 12.8
+   "seconds": 13.2
   },
   {
    "outcome": "answered",
@@ -353,7 +353,7 @@
    "subject": "nuclear",
    "expect": "answer",
    "question": "How many US nuclear reactors were out of service on 1 November 2026?",
-   "seconds": 4.1
+   "seconds": 4.5
   },
   {
    "outcome": "answered",

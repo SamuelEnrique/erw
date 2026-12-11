@@ -28,7 +28,7 @@
    "subject": "power",
    "expect": "answer",
    "question": "What was ERCOT's lowest hourly demand in 2025, in MW?",
-   "seconds": 8.2
+   "seconds": 8.4
   },
   {
    "outcome": "for the planner",
@@ -124,7 +124,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "What was the average retail price of electricity for residential customers in Arizona in the latest month held?",
-   "seconds": 1.2
+   "seconds": 1.3
   },
   {
    "outcome": "answered",
@@ -204,7 +204,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "How many hours of 2025 had a real-time price above USD 100 per MWh at ERCOT's North hub?",
-   "seconds": 6.4
+   "seconds": 6.6
   },
   {
    "outcome": "answered",
@@ -238,7 +238,7 @@
    "subject": "oil",
    "expect": "answer",
    "question": "How much crude oil did the United States import from Mexico in 2025?",
-   "seconds": 0.8
+   "seconds": 0.7
   },
   {
    "outcome": "answered",
@@ -289,7 +289,7 @@
    "subject": "gas",
    "expect": "answer",
    "question": "How much working gas was in storage in the Pacific region in the latest week?",
-   "seconds": 0.6
+   "seconds": 0.7
   },
   {
    "outcome": "answered",
@@ -308,7 +308,7 @@
    "subject": "nuclear",
    "expect": "answer",
    "question": "How many US nuclear reactors were running with no outage on 1 November 2026?",
-   "seconds": 4.3
+   "seconds": 4.4
   },
   {
    "outcome": "for the planner",
@@ -368,7 +368,7 @@
    "subject": "power",
    "expect": "answer",
    "question": "How much electricity did ERCOT's wind farms generate on average in July 2026, in MW?",
-   "seconds": 6.2
+   "seconds": 7.5
   },
   {
    "outcome": "answered",
@@ -390,7 +390,7 @@
    "subject": "oil",
    "expect": "answer",
    "question": "How much diesel was in US stocks in the latest week?",
-   "seconds": 0.6
+   "seconds": 0.8
   },
   {
    "outcome": "refused",

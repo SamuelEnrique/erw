@@ -792,6 +792,19 @@ class Bw50to55(unittest.TestCase):
         self.assertIn('unsplit = int(len(types) > 1 and len(parts) < len(types))', src)
 
 
+class Bw56(unittest.TestCase):
+    """Chain 840 (window 2's row BW56): the retail price is rounded once (8.565338 cents is 8.57)."""
+
+    def test_cents_once(self):
+        import q_retail_power as r
+        from research_common import fmt
+        rows = [{"month": "2025-01", "what": "price_usd_mwh", "value": 85.65338}, {"month": "2025-01", "what": "sales_mwh", "value": 100.0},
+                {"month": "2025-01", "what": "customers", "value": 10.0}]
+        self.assertEqual(fmt(r.numbers(rows)["price_cents_kwh"], 2), "8.57")
+        self.assertEqual(r.cust_words("all sectors"), "customers of all sectors")
+        self.assertEqual(r.cust_words("residential"), "residential customers")
+
+
 class Lng(unittest.TestCase):
     def test_eias_total_not_the_terminals_sum(self):
         import engine
