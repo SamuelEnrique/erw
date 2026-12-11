@@ -51,7 +51,7 @@
    "subject": "storage",
    "expect": "answer",
    "question": "What was the most ERCOT's batteries discharged in a single hour in July 2026?",
-   "seconds": 3.3
+   "seconds": 3.5
   },
   {
    "outcome": "answered",
@@ -69,7 +69,7 @@
    "subject": "storage",
    "expect": "answer",
    "question": "How many MW of battery projects are active in CAISO's interconnection queue?",
-   "seconds": 0.6
+   "seconds": 0.7
   },
   {
    "outcome": "answered",
@@ -113,7 +113,7 @@
    "subject": "storage",
    "expect": "answer",
    "question": "How many megawatts of batteries were added in Arizona in 2024?",
-   "seconds": 0.6
+   "seconds": 0.7
   },
   {
    "outcome": "answered",
@@ -192,7 +192,7 @@
    "subject": "storage",
    "expect": "answer",
    "question": "What was the average hourly charging of ERCOT's battery fleet in July 2026?",
-   "seconds": 3.2
+   "seconds": 3.3
   },
   {
    "outcome": "answered",
@@ -210,7 +210,7 @@
    "subject": "storage",
    "expect": "answer",
    "question": "How long does it take a battery project in ERCOT to go from interconnection request to operation?",
-   "seconds": 0.6
+   "seconds": 0.7
   },
   {
    "outcome": "answered",
@@ -239,7 +239,7 @@
    "subject": "storage",
    "expect": "answer",
    "question": "Which states added the most battery storage in 2025?",
-   "seconds": 0.7
+   "seconds": 0.8
   },
   {
    "outcome": "answered",
@@ -257,7 +257,7 @@
    "subject": "storage",
    "expect": "answer",
    "question": "How much battery storage is waiting in the Southwest Power Pool's interconnection queue?",
-   "seconds": 0.7
+   "seconds": 0.8
   },
   {
    "outcome": "answered",
@@ -328,7 +328,7 @@
   {
    "outcome": "answered",
    "answer": "carb_allowance_price",
-   "sentence": "A current-vintage California allowance settled at USD 28.32 per ton at the 2025-11 auction; it fell 11.2% from USD 31.91 four auctions before",
+   "sentence": "A current-vintage California allowance settled at USD 28.32 per ton at the 2025-11 auction; it fell 11.3% from USD 31.91 four auctions before",
    "numbers": {
     "latest_auction": "2025-11",
     "latest_usd_t": 28.32,

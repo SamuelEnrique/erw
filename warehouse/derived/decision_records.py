@@ -29,6 +29,7 @@ import argparse
 import datetime as dt
 import json
 import os
+import re
 import sys
 
 import numpy as np
@@ -289,7 +290,15 @@ def curtailment_hours(in_dir):
 def record_flex(in_dir, ci_dir, log):
     to = flex_to(in_dir)        # chain 840 (FW33): read from the table, not typed
     hours = pd.date_range(pd.Timestamp(FLEX_FROM + "-01", tz="UTC"), flex_end(to), freq="h", inclusive="left")
-    df, src = cp.prices_of("caiso", "rtm", log)
+    said = []
+    df, src = cp.prices_of("caiso", "rtm", lambda m: (said.append(m), log(m)))
+    # chain 840 (window 2's row BW46): prices_of hands back the rolling table's name alone, while its log line names every
+    # table it read (the year of history, then the rolling table); each of them goes in the record's tables, so that each
+    # dollar traces to the table it came from
+    for m in said:
+        got = re.search(r"\((\S+?)(?: and (\S+?))?\), ", m)
+        if got:
+            src = " and ".join(t for t in got.groups() if t)
     price = cp.hourly(df).reindex(hours)
     inten = bc.read_intensity(ci_dir, bc.BA["caiso"]).reindex(hours)
     cur = curtailment_hours(in_dir)

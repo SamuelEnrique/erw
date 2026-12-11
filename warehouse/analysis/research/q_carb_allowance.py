@@ -14,7 +14,7 @@ import re
 
 import pandas as pd
 
-from research_common import NoData, callout, do_file, fmt, named_month, read_table, table_line
+from research_common import NoData, callout, do_file, fmt, named_month, read_table, table_line, pct_of
 
 NAME = "carb_allowance_price"
 TITLE = "CALIFORNIA CARBON ALLOWANCE PRICE AT AUCTION"
@@ -44,6 +44,9 @@ def asked_month(question):
 
 
 def compute(in_dir=None, question=None):
+    if re.search(r"\b(reserve price|auction reserve|floor price|price floor|ceiling price|price ceiling|price containment)\b", (question or "").lower()):
+        # chain 840 (window 2's row BW49): the table holds no reserve price; the settlement price is not given in its place
+        raise NoData("CARB's auction table as held gives the settlement price and the allowances offered and sold; no reserve price is held")
     asked = asked_month(question)
     d = read_table("carb_auction_allowance_prices", in_dir, keep=lambda c: c["entity"] == ENTITY)
     if d.empty:
@@ -86,7 +89,7 @@ def numbers(rows):
 def card(rows, meta, n):
     way = "rose" if n["change_usd_t"] > 0 else "fell"
     sub = (f"A current-vintage California allowance settled at USD {fmt(n['latest_usd_t'], 2)} per ton at the {n['latest_auction']} auction; it {way} "
-           f"{fmt(abs(n['change_pct']), 1)}% from USD {fmt(n['year_before_usd_t'], 2)} four auctions before")
+           f"{fmt(abs(pct_of(n['latest_usd_t'], n['year_before_usd_t'])), 1)}% from USD {fmt(n['year_before_usd_t'], 2)} four auctions before")
     why = (f"CARB's joint auction results, current-vintage settlement price, {n['auctions']} auctions from {n['first_auction']} to {n['latest_auction']}: "
            f"USD {fmt(n['year_before_usd_t'], 2)} in {n['year_before_auction']}, USD {fmt(n['latest_usd_t'], 2)} in {n['latest_auction']}. The highest was "
            f"USD {fmt(n['high_usd_t'], 2)} ({n['high_auction']}), the lowest USD {fmt(n['low_usd_t'], 2)} ({n['low_auction']}). "

@@ -101,3 +101,5 @@ A typed question no written answer takes goes to the one planner, the site's Ask
 **Cost and time.** USD 0.104 a question on average for the 44 that reached the planner (median USD 0.093, dearest USD 0.265); 32 of 44 cost more than USD 0.05. A median of 13.9 s and at most 36.6 s, none over 60 s.
 
 **What it does not do.** The planner reads the live set; a table not loaded there is not read, and the answer says so. A number the planner computed that no read returns (a sum of two figures, a share it worked out) cannot be shown. The Stata files are written and not run on the data machine (no Stata there).
+
+A sixth set of twenty near neighbours (11 December 2026) taught four written answers a figure they held but did not give: the year's lowest hour of demand, a single month of curtailment against the same month a year before, the count of hours above a price at an ERCOT hub (said, like hours below zero, three ways: 15-minute intervals above it, clock hours with at least one, and hours whose mean is above it), and the number of reactors running on a day. A question asking for a median, a percentile or a size threshold is not given a mean or a total in its place.

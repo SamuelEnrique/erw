@@ -19,7 +19,7 @@ from research_common import NoData, callout, do_file, fmt, header_retrieved, rea
 NAME = "peak_demand_year"
 TITLE = "THE YEAR'S HIGHEST HOURLY DEMAND"
 ASKS = "What was the highest hourly demand on ERCOT, CAISO or the Southwest Power Pool in a year, and on which day?"
-MATCH = [("demand", "load"), ("highest", "peak", "maximum", "record", "most")]
+MATCH = [("demand", "load"), ("highest", "peak", "maximum", "record", "most", "lowest", "minimum")]      # chain 840 (the sixth twenty's g01): the year's lowest hour too
 AVOID = ("large load", "large-load", "data center", "datacenter", "flat", "forecast", "growth", "grew", "weather", "batter", "curtail", "price")
 PLACES = {"texas", "ercot", "caiso", "california", "spp", "southwest power pool"}
 COVERS = {"demand", "load"}
@@ -74,22 +74,29 @@ def compute(in_dir=None, question=None):
     lacking = sorted({h.strftime("%d %B").lstrip("0") for h in need[year].difference(pd.DatetimeIndex(g["local"].unique()))})
     g["mw"] = g["value"].astype(float)
     top = g.loc[g["mw"].idxmax()]
+    low = g.loc[g["mw"].idxmin()]
+    low_asked = bool(re.search(r"\b(lowest|minimum)\b", (question or "").lower()))
     month = g.assign(m=g["local"].dt.strftime("%Y-%m")).groupby("m")["mw"].max()
     rows = [{"role": "peak", "hour_utc": top["ts_utc"], "mw": float(top["mw"]), "hours_held": len(g), "table": TABLES[0],
              "read": top.get("retrieved_at") or header_retrieved(TABLES[0], in_dir)}]      # the table has no retrieved_at column: its header's day
+    rows.append({"role": "low", "hour_utc": low["ts_utc"], "mw": float(low["mw"]), "hours_held": len(g), "table": TABLES[0],
+                 "read": low.get("retrieved_at") or header_retrieved(TABLES[0], in_dir)})
     rows += [{"role": "month_max", "hour_utc": None, "month": m, "mw": float(v), "hours_held": None, "table": TABLES[0], "read": None} for m, v in month.items()]
     # chain 840 (D2): the day only, in local clock time. Around CAISO's 2025 peak EIA-930's hours and CAISO's own load table's
     # (caiso_area_load_hourly) differ by about one hour, not yet reconciled, so the card does not name a local hour
     clock = top["utc"].tz_convert(tz).strftime("%d %B %Y").lstrip("0")
+    low_clock = low["utc"].tz_convert(tz).strftime("%d %B %Y").lstrip("0")
     return rows, {"tables": [table_line(t_, in_dir) for t_ in TABLES], "ba": ba, "name": name, "year": year, "kind": kind, "clock": clock,
+                  "low_asked": low_asked, "low_clock": low_clock,
                   "hours_in_year": len(need[year]), "lacking": lacking,
                   "asks": f"What was the highest hourly demand on {name} in {year}, and on which day? ({kind})"}
 
 
 def numbers(rows):
     p = next(r for r in rows if r["role"] == "peak")
+    lo = next((r for r in rows if r["role"] == "low"), None)
     months = [r for r in rows if r["role"] == "month_max"]
-    return {"peak_mw": p["mw"], "peak_hour_utc": p["hour_utc"], "hours_held": p["hours_held"], "months": len(months),
+    return {"low_mw": lo["mw"] if lo else None, "low_hour_utc": lo["hour_utc"] if lo else None, "peak_mw": p["mw"], "peak_hour_utc": p["hour_utc"], "hours_held": p["hours_held"], "months": len(months),
             "second_month_mw": sorted((r["mw"] for r in months), reverse=True)[1] if len(months) > 1 else None}
 
 
@@ -98,6 +105,10 @@ def card(rows, meta, n):
     sub = (f"In {meta['year']}, demand on {meta['name']} peaked at {fmt(n['peak_mw'], 0)} MW over an hour, on {meta['clock']} (local time)" if whole else
            f"In {meta['year']}, the highest hourly demand on {meta['name']} among the {fmt(n['hours_held'], 0)} of {fmt(meta['hours_in_year'], 0)} hours "
            f"held was {fmt(n['peak_mw'], 0)} MW, on {meta['clock']} (local time)")
+    if meta.get("low_asked"):
+        sub = (f"In {meta['year']}, the lowest hourly demand on {meta['name']}" + ("" if whole else f" among the {fmt(n['hours_held'], 0)} of "
+               f"{fmt(meta['hours_in_year'], 0)} hours held") + f" was {fmt(n['low_mw'], 0)} MW, on {meta['low_clock']} (local time); "
+               f"the highest was {fmt(n['peak_mw'], 0)} MW, on {meta['clock']}")
     gap = "" if whole else (f" The table lacks {meta['hours_in_year'] - n['hours_held']} hours of {meta['year']}, on "
                             f"{', '.join(meta['lacking'][:8])}{' and other days' if len(meta['lacking']) > 8 else ''}; an hour not held is not filled.")
     why = (f"EIA-930's hourly demand for {meta['ba']}, EIA's code for {meta['name']}'s balancing authority (EIA's adjusted value), over the "
@@ -123,6 +134,9 @@ d = pd.read_csv(path, skiprows=skip)
 p = d[d["role"] == "peak"].iloc[0]
 m = d[d["role"] == "month_max"]
 print("peak_mw=%%.3f" %% p["mw"])
+lo = d[d["role"] == "low"]
+if len(lo):
+    print("low_mw=%%.3f" %% lo.iloc[0]["mw"])
 print("hours_held=%%d" %% p["hours_held"])
 print("months=%%d" %% len(m))
 assert abs(m["mw"].max() - p["mw"]) < 1e-9, "the peak is the highest month's highest hour"
