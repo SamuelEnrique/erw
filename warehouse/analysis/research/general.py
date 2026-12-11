@@ -321,6 +321,25 @@ def chart_of(frames, shapes, results, reads):
     return {"kind": "none", "x": [], "x_label": "", "series": []}
 
 
+def pick_head(numbers, printed):
+    """The card's number: the first number of the sentence the Python file printed again, a year left out. Chain 860
+    (session 16422): first a number that is not a count of the rows read (a key ending ".n") and, written whole, is a
+    whole value printed (not 0.76 read as the "1" of "1-31 October"); only when none is, the first as before. "The
+    mean of the 12 monthly prices is 154.13" gave the card 12, not 154.13; "31 local days, 1-31 October" gave 31."""
+    file_vals = [(k, float(v)) for k, v in printed.items() if re.match(r"^-?[\d.]+(e[-+]?\d+)?$", v or "")]
+
+    def strict(k, fv, d):
+        return not k.endswith(".n") and (d > 0 or abs(abs(fv) - round(abs(fv))) < 1e-6)
+
+    for first in (True, False):
+        for v, d in numbers:
+            tol = 0.5 * 10 ** (-d) + 1e-9
+            hit = next((k for k, fv in file_vals if abs(abs(fv) - abs(v)) <= tol and (strict(k, fv, d) or not first)), None)
+            if hit and not (d == 0 and 1900 <= v <= 2100):
+                return {"key": hit, "value": float(printed[hit]), "as_written": f"{v:,.{d}f}"}
+    return None
+
+
 def answer(question, in_dir=None, out_dir=None, step="site_ask", left=None, planned=None, log=print):
     """The card for a question no written answer takes: the planner's sentence, reproduced from the warehouse's own copy,
     with its rows, chart and files; or a refusal by name."""
@@ -419,14 +438,7 @@ def answer(question, in_dir=None, out_dir=None, step="site_ask", left=None, plan
                 pass
     sentence = p.get("answer") or ""
     untraced = askpy.unverified(sentence, [question] + local + catalogue)
-    file_vals = [(k, float(v)) for k, v in printed.items() if re.match(r"^-?[\d.]+(e[-+]?\d+)?$", v or "")]
-    head = None
-    for v, d in askpy.numbers(sentence):
-        tol = 0.5 * 10 ** (-d) + 1e-9
-        hit = next((k for k, fv in file_vals if abs(abs(fv) - abs(v)) <= tol), None)
-        if hit and not (d == 0 and 1900 <= v <= 2100):
-            head = {"key": hit, "value": float(printed[hit]), "as_written": f"{v:,.{d}f}"}
-            break
+    head = pick_head(askpy.numbers(sentence), printed)
     all_matched = bool(compared) and all(c["matched"] for c in compared)
     if untraced or not all_matched or head is None:
         why = []
