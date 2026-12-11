@@ -1,4 +1,4 @@
-Not cleared (so far): nuclear restarts and uprates stopped after three failures, best 6 and 6 (try 9); datacenter time to power, try 6 being read; model spend USD 7.77 of 15.
+Not cleared (so far): nuclear restarts and uprates stopped after three failures, best 6 and 6 (try 9); datacenter time to power 4 and 4 (try 6), try 7 being written; model spend USD 8.0 of 15.
 
 # Thesis Builder, 11 December 2026: the year's events gathered before the writer (chain 875, window 2)
 
@@ -24,6 +24,8 @@ mended.
 | Nuclear restarts and uprates | 7 | `c240bf`, assembled `76823f` | NOT YET 5 | NOT YET 5 | an NRC letter on rod position rules read as an uprate (Comanche Peak); Google and Constellation's 890 MW agreement of 6 October 2026 absent |
 | Nuclear restarts and uprates | 8 | `a8ed36`, assembled `d76432` | NOT YET 5 | NOT YET 5 | Alva Energy's Series A (USD 33 million, February 2026) absent; the stage "deploying at scale" beside a count flat since 2021; the NRC's expected list from an undated copy |
 | Nuclear restarts and uprates | 9 | `4ab6d9`, assembled `5c3762` | NOT YET 6 | NOT YET 6 | trend 2 is US nuclear generation, the whole fleet's; Timing repeats its own bullet; Holtec's cost-share for small reactors among the Capital rows while the Crane and Palisades restart loans are absent. Both readers found every company row, Capital row and dated event they checked right |
+
+| Datacenter time to power | 6 | `996829`, assembled `17e716` | NOT YET 4 | NOT YET 4 | Texas out of date (the governor's election of 3 November 2026; ERCOT's pause on energizing loads of 75 MW or more still in force); neither trend measures how long a datacenter waits for power; Giga Energy's USD 465 million is equity and debt, not an equity round. Every venture round's amount, month and lead held |
 
 Nuclear stops here: three failures from today, as the chain's line set. The one cause still standing, in both readers'
 words of try 9: the report is an accurate digest of the year, not an analysis. Its trends are what the warehouse holds
