@@ -70,7 +70,15 @@ def pick(question):
     module, and a module is refused when the question names a place or a measure it does not cover."""
     w = words(question)
     wh = w.replace(" new york harbor ", " harbor ")      # chain 840 (D2): New York Harbor is EIA's product spot market, not NYISO
-    held = sorted({g for k, g in HELD.items() if f" {k} " in wh})
+    keys = {k for k in HELD if f" {k} " in wh}
+    held = sorted({HELD[k] for k in keys})
+    # chain 840 (window 2's row BW42): a state's name is not a grid's. When every held word the question names is a state,
+    # and the written answer it would take reads EIA's own figures for states (its PLACES hold those states: retail prices,
+    # EIA-860M capacity, generation by state, crude by state), the question is not refused as the held grid's
+    if held and keys <= ep.ALL_STATES:
+        m_, _ = _best(w)
+        if m_ is not None and keys <= set(getattr(m_, "PLACES", ())):
+            held = []
     if held:
         return None, ("held", held)
     nothing = sorted({v for k, v in NOT_HELD.items() if f" {k} " in w or (k.endswith("*") and f" {k[:-1]}" in w)})

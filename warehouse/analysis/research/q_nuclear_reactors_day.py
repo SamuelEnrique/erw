@@ -57,13 +57,15 @@ def compute(in_dir=None, question=None):
     for p in named:
         if not any(str(x["reactor"]).startswith(p) for x in rows):
             raise NoData(f"{p} is not among the reactors EIA lists on {want}")
-    return rows, {"tables": [table_line(TABLES[0], in_dir)], "day": want, "named": named,
+    running_asked = bool(re.search(r"\b(running|no outage|in service|operating|online|on line|at full)\b", (question or "").lower())) and "out of service" not in (question or "").lower()
+    return rows, {"tables": [table_line(TABLES[0], in_dir)], "day": want, "named": named, "running_asked": running_asked,
                   "asks": (f"Were {' and '.join(named)}'s reactors out of service on {want}, and how many US nuclear reactors were?" if named else
                            f"How many US nuclear reactors were out of service on {want}?")}
 
 
 def numbers(rows):
     out = {"reactors": len(rows), "out_whole": sum(r["state"] == "whole" for r in rows), "out_part": sum(r["state"] == "part" for r in rows),
+           "running": sum(r["state"] == "running" for r in rows),      # chain 840 (the sixth twenty's h05)
            "outage_mw": round(sum(r["outage_mw"] for r in rows), 3), "capacity_mw": round(sum(r["capacity_mw"] for r in rows), 3)}
     nm = [r for r in rows if r.get("named")]
     if nm:
@@ -77,6 +79,9 @@ def card(rows, meta, n):
     whole = [r["reactor"] for r in rows if r["state"] == "whole"]
     sub = (f"On {meta['day']}, {out} of the {n['reactors']} US nuclear reactors EIA lists were out of service: {n['out_whole']} wholly and "
            f"{n['out_part']} in part, {fmt(n['outage_mw'], 0)} MW of {fmt(n['capacity_mw'], 0)} in all")
+    if meta.get("running_asked"):
+        sub = (f"On {meta['day']}, {n['running']} of the {n['reactors']} US nuclear reactors EIA lists ran with no outage; {out} were out of service, "
+               f"{n['out_whole']} wholly and {n['out_part']} in part, {fmt(n['outage_mw'], 0)} MW of {fmt(n['capacity_mw'], 0)} in all")
     nm = [r for r in rows if r.get("named")]
     if nm:
         say = {"whole": "out of service wholly", "part": "out of service in part", "running": "not out of service"}
@@ -104,6 +109,7 @@ part = (d["outage_mw"] > 0) & ~whole
 print("reactors=%%d" %% len(d))
 print("out_whole=%%d" %% whole.sum())
 print("out_part=%%d" %% part.sum())
+print("running=%%d" %% (~whole & ~part).sum())
 print("outage_mw=%%.3f" %% d["outage_mw"].sum())
 print("capacity_mw=%%.3f" %% d["capacity_mw"].sum())
 nm = d[d["named"].astype(str) == "True"]

@@ -26,7 +26,7 @@
    "subject": "transmission",
    "expect": "answer",
    "question": "How many gigawatts of solar are waiting in ERCOT's interconnection queue right now?",
-   "seconds": 0.6
+   "seconds": 0.7
   },
   {
    "outcome": "answered",
@@ -84,18 +84,18 @@
    "subject": "transmission",
    "expect": "answer",
    "question": "How much power did CAISO import from its neighbours in 2025?",
-   "seconds": 6.3
+   "seconds": 6.4
   },
   {
    "outcome": "answered",
    "answer": "queue_mw",
-   "sentence": "9 gas projects, 0.7 GW in all, were active in CAISO's interconnection queue, in CAISO's queue report read on 2026-12-07",
+   "sentence": "4 gas projects, 0.3 GW in all, were active in CAISO's interconnection queue, in CAISO's queue report read on 2026-12-07",
    "numbers": {
-    "projects": 9,
-    "mw": 684.18,
-    "hybrids": 6,
-    "mw_single": 108.0,
-    "largest_mw": 145.0
+    "projects": 4,
+    "mw": 294.9,
+    "hybrids": 2,
+    "mw_single": 55.0,
+    "largest_mw": 120.0
    },
    "reproduced": true,
    "id": "t04",
@@ -156,7 +156,7 @@
    "subject": "transmission",
    "expect": "answer",
    "question": "How much electricity did the Southwest Power Pool send to its neighbouring grids in 2024?",
-   "seconds": 3.5
+   "seconds": 3.8
   },
   {
    "outcome": "answered",
@@ -174,7 +174,7 @@
    "subject": "transmission",
    "expect": "answer",
    "question": "How many MW of battery storage are active in the interconnection queue of the Southeast?",
-   "seconds": 0.7
+   "seconds": 0.8
   },
   {
    "outcome": "answered",
@@ -196,7 +196,7 @@
    "subject": "transmission",
    "expect": "answer",
    "question": "Which neighbouring grid did ERCOT exchange the most electricity with in 2025?",
-   "seconds": 4.1
+   "seconds": 4.3
   },
   {
    "outcome": "answered",
@@ -241,7 +241,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "How many hours did the SP15 day-ahead price go negative in 2024?",
-   "seconds": 2.5
+   "seconds": 2.6
   },
   {
    "outcome": "answered",
@@ -289,7 +289,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "What was the highest day-ahead price at SPP's North hub in 2025?",
-   "seconds": 2.4
+   "seconds": 2.5
   },
   {
    "outcome": "refused",
@@ -345,7 +345,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "Was ERCOT's day-ahead price at the Houston hub above or below real-time on average in July 2026?",
-   "seconds": 4.5
+   "seconds": 4.7
   },
   {
    "outcome": "answered",

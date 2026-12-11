@@ -24,7 +24,7 @@ import re
 
 import pandas as pd
 
-from research_common import NoData, callout, do_file, fmt, read_table, table_line
+from research_common import NoData, callout, do_file, fmt, read_table, table_line, pct_of
 
 NAME = "spot_price_day"
 TITLE = "THE SPOT PRICE, THE LATEST DAY HELD"
@@ -192,7 +192,7 @@ def card(rows, meta, n):
         return card_period(rows, meta, n)
     name, unit, sid = WHICH[meta["entity"]]
     way = "up" if n["change_usd"] > 0 else "down" if n["change_usd"] < 0 else "unchanged"
-    sub = (f"{name} was USD {fmt(n['latest_usd'], 2)} {unit[4:]} on {n['latest_day']}, {way} {fmt(abs(n['change_pct']), 1)}% from USD "
+    sub = (f"{name} was USD {fmt(n['latest_usd'], 2)} {unit[4:]} on {n['latest_day']}, {way} {fmt(abs(pct_of(n['latest_usd'], n['year_before_usd'])), 1)}% from USD "
            f"{fmt(n['year_before_usd'], 2)} on {n['year_before_day']}; its mean over the {n['days_30']} trading days of the "
            f"{'30 days to then' if meta.get('day_named') else 'last 30 days held'} was USD {fmt(n['mean_30_usd'], 2)}")
     why = (f"EIA's daily spot price, series {sid}, {unit}, as the warehouse holds it. The day a year before is the latest trading day held on or "
@@ -210,7 +210,7 @@ def card_period(rows, meta, n):
     u = unit[4:]
     way = "rose" if n["move_usd"] > 0 else "fell" if n["move_usd"] < 0 else "ended where it began"
     sub = (f"{name} averaged USD {fmt(n['mean_usd'], 2)} {u} over the {n['days']} trading days of {meta['label']}"
-           + (f", {'up' if n['mean_change_pct'] > 0 else 'down'} {fmt(abs(n['mean_change_pct']), 1)}% from USD {fmt(n['mean_before_usd'], 2)} in {meta['before']}"
+           + (f", {'up' if n['mean_change_pct'] > 0 else 'down'} {fmt(abs(pct_of(n['mean_usd'], n['mean_before_usd'])), 1)}% from USD {fmt(n['mean_before_usd'], 2)} in {meta['before']}"
               if n["mean_before_usd"] is not None else f" ({meta['before']} is not held)")
            + f"; it {way}" + (f" from USD {fmt(n['first_usd'], 2)} on {n['first_day']} to USD {fmt(n['last_usd'], 2)} on {n['last_day']}" if n["move_usd"] else "")
            + f", its highest USD {fmt(n['high_usd'], 2)} on {n['high_day']} and its lowest USD {fmt(n['low_usd'], 2)} on {n['low_day']}")
@@ -282,3 +282,7 @@ def stata(nhead):
 
 
 SOURCE_PATH = os.path.abspath(__file__)
+
+
+# chain 840 (the sixth twenty): a median, or a size threshold, is not the card's figure
+AVOID = tuple(globals().get("AVOID", ())) + ("median", "percentile", "quartile")

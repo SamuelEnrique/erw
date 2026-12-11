@@ -33,9 +33,14 @@ GRIDS = {"ERCOT": ((" ercot ", " texas "), "ercot_interconnection_queue"), "CAIS
          "SPP": ((" spp ", " southwest power pool "), "lbnl_interconnection_queue"), "West": ((" west ", " western "), "lbnl_interconnection_queue"),
          "Southeast": ((" southeast ", " southeastern "), "lbnl_interconnection_queue")}
 WORDS = {"ERCOT": "ERCOT", "CAISO": "CAISO", "SPP": "the Southwest Power Pool", "West": "the West outside the ISOs", "Southeast": "the Southeast"}
+# chain 840 (window 2's rows BW43 and BW44): "steam turbine" is not a fuel. ERCOT's report names the fuel before the
+# technology ("Gas - Steam Turbine ...", "Nuclear - Steam Turbine ..."), so its gas is the word gas; CAISO's table names
+# the technology only, and a steam turbine there may be geothermal, solar thermal or gas: it is not counted as gas, and
+# the card says how many such projects were left out. Nuclear is read by its own word
 FUELS = {"battery": ("batter", "storage"), "solar": ("solar", "photovoltaic"), "wind": ("wind",), "gas": ("gas", "combined cycle", "combustion turbine",
-                                                                                                      "reciprocating", "steam turbine")}
-ASKED_FUEL = {"battery": (" batter", " storage"), "solar": (" solar",), "wind": (" wind",), "gas": (" gas ", " natural gas")}
+                                                                                                      "reciprocating"),
+         "nuclear": ("nuclear",)}
+ASKED_FUEL = {"battery": (" batter", " storage"), "solar": (" solar",), "wind": (" wind",), "gas": (" gas ", " natural gas"), "nuclear": (" nuclear",)}
 CSV_NAME = "erw_2026_research_queue_mw.csv"
 
 
@@ -55,6 +60,8 @@ def read_question(question):
 
 def has(text, fuel):
     t = (text or "").lower()
+    if fuel == "gas" and "nuclear" in t:
+        return False
     return any(w in t for w in FUELS[fuel])
 
 
@@ -84,6 +91,9 @@ def compute(in_dir=None, question=None):
         report = "Berkeley Lab's Queued Up data file, 2026 edition (the queues at the end of 2025)"
     else:
         d = d[d["status"] == status]
+        steam = d[d["fuel_technology"].fillna("").str.lower().str.contains("steam turbine")
+                  & ~d["fuel_technology"].fillna("").str.lower().str.contains("gas|nuclear|coal|fuel oil|water|hydrogen")]
+        steam_left = (len(steam), round(float(pd.to_numeric(steam["capacity_mw"], errors="coerce").fillna(0).sum()), 3)) if fuel == "gas" and len(steam) else None
         for _, r in d.iterrows():
             tech = str(r["fuel_technology"] or "")
             if fuel and not has(tech, fuel):
@@ -97,6 +107,7 @@ def compute(in_dir=None, question=None):
     what = f"{fuel} " if fuel else ""
     return rows, {"tables": [table_line(table, in_dir)], "grid": grid, "words": WORDS[grid], "fuel": fuel, "status": status, "report": report,
                   "lbnl": table == "lbnl_interconnection_queue", "switched": switched,
+                  "steam_left": steam_left if table != "lbnl_interconnection_queue" else None,
                   "asks": f"How many {what}projects, and how many MW, are {status} in {WORDS[grid]}'s interconnection queue ({report})?"}
 
 
@@ -119,7 +130,9 @@ def card(rows, meta, n):
                    f"{fmt(n['mw_single'] / 1000, 1)} GW."))
     why = (f"{meta['report']}: the requests listed as {meta['status']}" + (f" whose technology names {meta['fuel']}" if meta["fuel"] else "")
            + ", their capacity summed as the report gives it." + hy + " A request in the queue is not a plant: many withdraw before they are built."
-           + (f" {meta['switched'][0].upper() + meta['switched'][1:]}." if meta.get("switched") else ""))
+           + (f" {meta['switched'][0].upper() + meta['switched'][1:]}." if meta.get("switched") else "")
+           + (f" {meta['grid']}'s table gives each project's technology, not its fuel: {fmt(meta['steam_left'][0], 0)} steam-turbine projects "
+              f"({fmt(meta['steam_left'][1], 1)} MW) are not counted here, since geothermal, solar thermal and gas plants all use one." if meta.get("steam_left") else ""))
     by = {}
     for r in rows:
         y = str(r["queue_date"])[:4] if str(r["queue_date"])[:2] in ("19", "20") else "date not given"
