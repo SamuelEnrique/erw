@@ -1,6 +1,6 @@
 # For Samuel, tonight: window 2's day of 10 December (chain 845), kept current
 
-Lab-desktop window 2, sessions 16000 onward. Last written 05:15 UTC, 11 December 2026. Parts A to C are done; part D as far as the spending cap allowed, and since then with no model call.
+Lab-desktop window 2, sessions 16000 onward. Last written 05:20 UTC, 11 December 2026. Parts A to C are done; part D as far as the spending cap allowed, and since then with no model call.
 
 ## Friday's path (part A): walked in a browser, and it runs
 
@@ -84,7 +84,7 @@ Lab-desktop window 2, sessions 16000 onward. Last written 05:15 UTC, 11 December
     - **The first year held is refused (BW66).** LNG exports in 2015, and each month of it, are refused for want of 2014, though the table holds all of 2015 (28.4 billion cubic feet by hand). Other cards answer their first year and say the year before is not held. The same in two more cards (BW68): a spot price on a day of a series' first year, and regular gasoline in a month before diesel is held.
     - **A rank that changes from run to run (BW67).** A country that sent no crude in a year is "ranked 38 of 42" on one run and "42 of 42" on the next: five countries tie at zero and the card orders them by chance. The page asks for Canada, ranked first.
     - **1,305 of the grid's sentences worked by hand, whole cards at a time, by 04:33 UTC, all right but those of BW64 and BW65:** capacity and batteries by state 312, retail power 248, generation by fuel 102, crude imports 106, spot prices 141, nuclear outages and reactors by day 95, wind and solar 67, grid notices 59, the premium's 55 pairs, LNG 27, crude by state 25, the reserve margin 25 (19 right), ERCOT's hub years 21, peak demand, batteries added, curtailment and ERCOT's battery fleet 22. And 80 refusals for a year or month not held, each right against the table.
-  - **Typing in the box on Friday is still not advised:** a question no card takes goes to the model, and on main a question copied from a refusal's list can still be refused (BW60, mended on window 1's branch, not landed).
+  - **Typing in the box on Friday is still not advised:** a question no card takes goes to the model, and on main a question copied from a refusal's list can still be refused (BW60, mended on window 1's branch, not landed). The line a card prints under "You asked" is no safer to copy: of the page's 69 stored questions that are answered, 14 lines typed back are refused or get another card (BW71, 05:20 UTC).
   - **Its guards have not cost the cards their own questions:** asked in a person's words ("offline", "households", "today"), 16 of 20 are answered, every figure right. Small rows that can wait: BW40 to BW42.
 - **No fourth report niche:** none of the three cleared, so long-distance transmission was not run.
 
