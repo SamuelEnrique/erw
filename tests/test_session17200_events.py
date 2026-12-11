@@ -237,7 +237,7 @@ class BlindCheck(unittest.TestCase):
         page = EV.check_markdown(store)
         self.assertIn("Leads: 3; held by the store 1; found now 1; not found 1.", page)
         self.assertIn("| 3 | Holtec listed on Nasdaq in September 2026 at USD 17 a share | not found |  |", page)
-        self.assertNotIn("—", page)
+        self.assertNotIn(chr(0x2014), page)
 
     def test_a_store_that_holds_every_lead_searches_nothing(self):
         leads = {"leads": [{"expect": "Vistra's agreements with Meta", "why": "", "search": ""}]}
