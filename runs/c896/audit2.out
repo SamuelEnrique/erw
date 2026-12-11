@@ -1,0 +1,25 @@
+
+======== A. The RDF's hours and load against EIA-930 Texas, 2023
+RDF hour as UTC-7: 8760 hours matched; correlation with EIA coal+gas 0.9799; RDF load / EIA coal+gas 1.0281; / coal+gas+other 1.0236
+RDF hour as UTC-6: 8760 hours matched; correlation with EIA coal+gas 0.9988; RDF load / EIA coal+gas 1.0281; / coal+gas+other 1.0237
+RDF hour as UTC-5: 8760 hours matched; correlation with EIA coal+gas 0.9838; RDF load / EIA coal+gas 1.0282; / coal+gas+other 1.0237
+scale used below: AVERT load = 1.0281 x EIA coal+gas (UTC-6)
+
+======== B. AVERT's 2023 curve at the page's year's own fossil load
+hours with no EIA fossil value: 73; load beyond the RDF's edges: below 0, above 0
+fossil load (AVERT units): 2023 mean 30,956 MW; page's year mean 31,169 MW
+mean fossil load by local standard hour, 2023 / page's year (GW): 0:26.1/31.4 1:25.3/30.6 2:25.0/30.3 3:25.4/30.3 4:26.4/30.8 5:28.0/31.7 6:29.3/31.7 7:29.2/29.6 8:28.6/26.8 9:29.0/25.2 10:30.1/24.9 11:31.4/25.5 12:32.5/26.5 13:33.2/27.5 14:33.8/28.5 15:34.3/29.6 16:35.3/31.8 17:37.0/35.8 18:38.1/38.5 19:37.7/38.7 20:35.9/38.2 21:33.2/36.9 22:30.4/34.8 23:27.8/32.7
+rate at this year's load: mean 563.0 kg/MWh; 1/10/50/90/99 percentiles 249, 425, 565, 691, 829
+  charge hours: energy-weighted fossil load 25,691 MW
+  discharge hours: energy-weighted fossil load 37,510 MW
+B. AVERT's curve at this year's hourly fossil load (2023 fleet): 351 days kept; charged 1494.1872 MWh/MW at 554.25 kg/MWh; discharged 1278.5481 at 577.72; left at days' ends 7.5034 MWh/MW (4.2196 t); t avoided per MW -85.2951; for 100 MW -8,530 t
+   the page's month-hour means, the same days: 351 days kept; charged 1494.1872 MWh/MW at 552.79 kg/MWh; discharged 1278.5481 at 566.44; left at days' ends 7.5034 MWh/MW (3.9868 t); t avoided per MW -97.7559; for 100 MW -9,776 t
+   the average rate, the same days: 351 days kept; charged 1494.1872 MWh/MW at 261.71 kg/MWh; discharged 1278.5481 at 339.79; left at days' ends 7.5034 MWh/MW (2.0573 t); t avoided per MW 45.4629; for 100 MW 4,546 t
+B'. the same, rate 0 where the hub price <= 0: 351 days kept; charged 1494.1872 MWh/MW at 502.03 kg/MWh; discharged 1278.5481 at 577.53; left at days' ends 7.5034 MWh/MW (3.4117 t); t avoided per MW -8.3182; for 100 MW -832 t
+
+======== C. The same year: November and December 2023, the model's own dispatch
+days 61, left out 0 (an hour past 2023's end in standard time)
+C. AVERT 2023, the very hour: 61 days kept; charged 245.2431 MWh/MW at 520.14 kg/MWh; discharged 210.3279 at 549.07; left at days' ends 0.6757 MWh/MW (0.3805 t); t avoided per MW -11.6950; for 100 MW -1,169 t
+C. AVERT 2023, month-hour means (the page's way): 61 days kept; charged 245.2431 MWh/MW at 524.63 kg/MWh; discharged 210.3279 at 539.32; left at days' ends 0.6757 MWh/MW (0.3485 t); t avoided per MW -14.8803; for 100 MW -1,488 t
+C. the very hour, rate 0 where the price <= 0: 61 days kept; charged 245.2431 MWh/MW at 477.52 kg/MWh; discharged 210.3279 at 549.07; left at days' ends 0.6757 MWh/MW (0.3014 t); t avoided per MW -1.3228; for 100 MW -132 t
+correlation of the hour's price with AVERT's rate of the same hour, Nov-Dec 2023: 0.128

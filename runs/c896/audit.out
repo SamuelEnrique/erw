@@ -1,0 +1,69 @@
+
+======== 1. AVERT's 2023 Texas RDF, read by this script
+file: https://www.epa.gov/system/files/documents/2024-04/avert-rdf-2023-epa_netgen_pmvocnh3-texas-20240223-2023.xlsx (fetched 2026-12-11)
+  block 'Data: Generation (MW)': 52 edges 1165 to 66840 MW, 347 units
+  block 'Data: SO2 Ozone Season (lbs)': 52 edges 1165 to 66840 MW, 347 units
+  block 'Data: SO2 Not Ozone Season (lbs)': 52 edges 1165 to 66840 MW, 347 units
+  block 'Data: NOx Ozone Season (lbs)': 52 edges 1165 to 66840 MW, 347 units
+  block 'Data: NOx Not Ozone Season (lbs)': 52 edges 1165 to 66840 MW, 347 units
+  block 'Data: CO2 Ozone Season (Tons)': 52 edges 1165 to 66840 MW, 347 units
+  block 'Data: CO2 Not Ozone Season (Tons)': 52 edges 1165 to 66840 MW, 347 units
+  block 'Data: Heat Input Ozone Season (MMBtu)': 52 edges 1165 to 66840 MW, 347 units
+  block 'Data: Heat Input Not Ozone Season (MMBtu)': 52 edges 1165 to 66840 MW, 347 units
+fossil load 2023: mean 30,956 MW, min 9,865, max 61,440; displacement d = 154.8 MW
+generation at the hour's load against the load: mean ratio 0.9989
+uniform displacement, the year: 559.98 kg/MWh = 1234.55 lb/MWh (method doc: 1,234.55 lb/MWh this way; EPA's uniform EE 1,293.73 at retail, 1,236.65 at generation)
+hourly rate: mean 557.0 kg/MWh; percentiles 1/10/50/90/99: 249, 425, 561, 692, 829; hours below zero 7
+hour-of-day mean (all months), local standard time, kg/MWh:
+  0:538 1:544 2:550 3:540 4:548 5:561 6:554 7:545 8:551 9:555 10:557 11:547 12:554 13:566 14:564 15:567 16:561 17:583 18:557 19:576 20:569 21:563 22:561 23:557
+within a month-hour cell: mean std 106.0 kg/MWh; widest cell 1583
+month means: 1:534 2:528 3:525 4:526 5:560 6:587 7:600 8:615 9:599 10:544 11:539 12:524
+AVERT's curve, non-ozone season, rate at a fossil load (MW: kg/MWh):
+  10,000: 644  15,000: 528  20,000: 325  25,000: 507  30,000: 525  35,000: 705  40,000: 626  45,000: 586  50,000: 563  55,000: 518  60,000: 508
+
+======== 2. The dispatch and the intensity
+model hours in the carbon file: 8736; local days 364; months 2025-11 to 2026-10
+against the dollars' file of 26 November (same hours): largest gap charge 0.000000, discharge 0.000000; hours not in it 0
+live set intensity rows read: 8712; retrieved_at 2026-11-05 23:08:37+00:00 to 2026-11-05 23:08:37+00:00
+live intensity against the file's column, 8640 hours: largest gap 0.0005 kg/MWh; hours the file holds and the live set does not 0; the reverse 0
+this script's month-hour rate against the file's marginal column: largest gap 0.0001 kg/MWh
+days left out (an active hour with no intensity): 5: ['2025-12-02', '2025-12-03', '2025-12-04', '2025-12-05', '2025-12-06']; the file flags 5
+
+======== 3. The two figures, recomputed
+average rate (EIA-930 consumed, live set): 359 days kept; charged 1528.6246 MWh/MW at 261.28 kg/MWh; discharged 1307.7937 at 339.82; left at days' ends 7.9343 MWh/MW (2.1842 t); t avoided per MW 47.2056; for 100 MW 4,721 t
+marginal rate (AVERT 2023, month x local standard hour, this script's parse): 359 days kept; charged 1528.6246 MWh/MW at 551.91 kg/MWh; discharged 1307.7937 at 565.87; left at days' ends 7.9343 MWh/MW (4.2092 t); t avoided per MW -99.4235; for 100 MW -9,942 t
+page: +4,721 t (47.2056 t/MW) and -9,942 t (-99.4235 t/MW)
+this script: +4,720.6 t and -9,942.4 t
+
+======== 4. Where the marginal figure comes from: losses against shifting
+average: ratio discharge/charge rate 1.3006 (break-even 1.1628); losses -55.63 t/MW, shifting +102.72 t/MW, approx sum +47.09 (exact +47.21)
+marginal: ratio discharge/charge rate 1.0253 (break-even 1.1628); losses -117.50 t/MW, shifting +18.25 t/MW, approx sum -99.25 (exact -99.42)
+
+======== 5. The hours the dispatch uses
+MWh per MW by local standard hour (charge / discharge):
+  0:124/0 1:111/2 2:100/2 3:61/3 4:20/12 5:7/32 6:7/33 7:94/22 8:151/10 9:175/8 10:152/3 11:113/4 12:89/9 13:85/13 14:69/15 15:66/25 16:30/55 17:6/165 18:0/235 19:0/193 20:1/150 21:0/127 22:0/147 23:66/42
+  charge in hours with price <= 0 (RTM hub average, the model's price): 128.5 MWh/MW, 8.4%
+  charge in hours with 0 < price <= 10 (RTM hub average, the model's price): 221.7 MWh/MW, 14.5%
+  charge in hours with 10 < price <= 20 (RTM hub average, the model's price): 613.0 MWh/MW, 40.1%
+  charge in hours with price > 20 (RTM hub average, the model's price): 565.5 MWh/MW, 37.0%
+reserve awards (MW-hours per MW, all products) on kept days: 12,216; hours idle in energy: 5039 of 8616
+
+======== 6. Tests of the marginal figure
+6a. AVERT 2023 by the same calendar hour (not a mean): 359 days kept; charged 1528.6246 MWh/MW at 549.44 kg/MWh; discharged 1307.7937 at 568.08; left at days' ends 7.9343 MWh/MW (4.3300 t); t avoided per MW -92.6213; for 100 MW -9,262 t
+6b. rate 0 where the hub price <= 0 USD/MWh: 359 days kept; charged 1528.6246 MWh/MW at 508.13 kg/MWh; discharged 1307.7937 at 565.70; left at days' ends 7.9343 MWh/MW (3.5384 t); t avoided per MW -33.3899; for 100 MW -3,339 t
+6b. rate 0 where the hub price <= 5 USD/MWh: 359 days kept; charged 1528.6246 MWh/MW at 469.22 kg/MWh; discharged 1307.7937 at 565.70; left at days' ends 7.9343 MWh/MW (3.2695 t); t avoided per MW 25.8295; for 100 MW 2,583 t
+6b. rate 0 where the hub price <= 10 USD/MWh: 359 days kept; charged 1528.6246 MWh/MW at 431.92 kg/MWh; discharged 1307.7937 at 565.70; left at days' ends 7.9343 MWh/MW (3.1944 t); t avoided per MW 82.7714; for 100 MW 8,277 t
+6b. rate 0 where the hub price <= 15 USD/MWh: 359 days kept; charged 1528.6246 MWh/MW at 328.63 kg/MWh; discharged 1307.7937 at 559.86; left at days' ends 7.9343 MWh/MW (2.8644 t); t avoided per MW 232.6899; for 100 MW 23,269 t
+6c. break-even: the figure is zero if 11.8% of the charging energy (net of the day-end energy) was met at zero CO2 at the margin, the rest at AVERT's rate
+6d. a round trip of 86%: break-even ratio 1.1628; AVERT's ratio here 1.0253; the average's 1.3006
+6d. a round trip of 89%: break-even ratio 1.1236; AVERT's ratio here 1.0253; the average's 1.3006
+6d. a round trip of 92%: break-even ratio 1.0870; AVERT's ratio here 1.0253; the average's 1.3006
+6e. one flat rate (557.5 kg/MWh): the losses alone: 359 days kept; charged 1528.6246 MWh/MW at 557.50 kg/MWh; discharged 1307.7937 at 557.50; left at days' ends 7.9343 MWh/MW (4.4233 t); t avoided per MW -118.6891; for 100 MW -11,869 t
+
+======== 7. This script's own energy-only dispatch (perfect foresight, 4 h, 86 percent, one cycle a day)
+7. own dispatch, average: 359 days kept; charged 1648.7340 MWh/MW at 251.80 kg/MWh; discharged 1417.2018 at 337.95; left at days' ends 0.8249 MWh/MW (0.1382 t); t avoided per MW 63.9308; for 100 MW 6,393 t
+7. own dispatch, marginal: 359 days kept; charged 1648.7340 MWh/MW at 553.08 kg/MWh; discharged 1417.2018 at 567.21; left at days' ends 0.8249 MWh/MW (0.4298 t); t avoided per MW -107.6008; for 100 MW -10,760 t
+   its energy revenue on kept days: 58,894 USD/MW; days kept 359
+7. own dispatch, marginal, rate 0 where the price <= 0: 359 days kept; charged 1648.7340 MWh/MW at 507.26 kg/MWh; discharged 1417.2018 at 566.98; left at days' ends 0.8249 MWh/MW (0.0947 t); t avoided per MW -32.7206; for 100 MW -3,272 t
+
+hours written to runs\c896\audit_hours.csv

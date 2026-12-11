@@ -1,0 +1,6 @@
+ERCOT, Mid-case, combustion CO2 per MWh of end-use demand: 2025 mean 186.3, 2026 174.4, 2030 126.9 kg/MWh; (per MWh of end-use demand: a busbar rate is lower by the distribution losses; the sign is the same)
+2026 hour-of-day means: 0:163 1:168 2:170 3:173 4:173 5:179 6:183 7:154 8:148 9:158 10:167 11:176 12:178 13:175 14:175 15:176 16:187 17:208 18:211 19:199 20:183 21:166 22:156 23:159
+
+======== Cambium 2023 long-run marginal rate, the page's dispatch and days
+Cambium LRMER 2025, per MWh of end-use demand: 359 days kept; charged 1528.6246 MWh/MW at 175.61 kg/MWh; discharged 1307.7937 at 198.75; left at days' ends 7.9343 MWh/MW (1.1572 t); t avoided per MW -7.3604; for 100 MW -736 t
+Cambium LRMER 2026 (interpolated), per MWh of end-use demand: 359 days kept; charged 1528.6246 MWh/MW at 162.74 kg/MWh; discharged 1307.7937 at 189.29; left at days' ends 7.9343 MWh/MW (1.0487 t); t avoided per MW -0.1676; for 100 MW -17 t
