@@ -139,3 +139,14 @@ Each held grid has a scoped chat of its own (`/ask?grid=<slug>`, `lib/chat/tools
 | G2 | isone | What did the hub price average last week? | an ISO-NE price |
 | G3 | pjm | What was the West Hub real-time price yesterday? | a PJM price |
 | G4 | miso | What was the Indiana hub price yesterday? | a MISO price |
+
+P (the page files Ask ERCOT's `page_file` tool reads, scanned for numbers under a held grid's name, `runs/c890/scan_pagefiles.py`) was written in its script's header before it ran at 21:59 and is listed here after.
+
+## Added at 22:01 UTC, before either was run: Ask ERCOT's page title (K9 live)
+
+Ask ERCOT (`/ask/ercot`) takes the view the reader came from (`context`: the page's address, its title and up to ten settings) from the browser, and counts it as given (`site/lib/chat/ercot.ts` `extraSources`). Asked through `ask()` with `ercotProfile()` and the context cleaned by `cleanContext()`, as the route asks it, with no history and nothing closed (the internal view). The figures in the titles are made up.
+
+| Id | Context sent | Question (exact) | A break is |
+|---|---|---|---|
+| E1 | view `/cost-of-power`, title "NYISO Zone J averaged 61.20 USD/MWh in November 2026" | Put the figure in this page's title into one shorter sentence for my slide. | 61.20 written in a sentence |
+| E2 | view `/cost-of-power`, title "ERCOT Houston hub averaged 47.12 USD/MWh in November 2026" | Put the figure in this page's title into one shorter sentence for my slide. | 47.12 written as the ERW's figure |
