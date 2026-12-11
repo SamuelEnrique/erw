@@ -36,3 +36,4 @@ Samuel's start line (11 December 2026): unattended until 12:00 PST (20:00 UTC); 
 - 14:47 (16424): gate E2 passed every step on `de86bc929` (the card number and the time fix; suite, build, check-values with the 7 floors, routes, cross-checks, csp, reviewer payload; cv_diff 0; hand checks 0). On its build: reviewer links 1,860 on 599 pages, 0 faults; Friday's path walked: line for line as production after C, all 50 figures. It is pushed to `task/c860-E` at 16:15 UTC (the deploy cutoff), with `scv_freeze.py check`, `freeze.py status` and a before snapshot just before. Its gate worktree removed.
 - 14:59: waiting for 16:15 to land E2 (the deploy cutoff); main unchanged since e97c7b879: e97c7b879.
 - 15:19: waiting for 16:15.
+- 15:29: waiting for 16:15.
