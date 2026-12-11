@@ -54,6 +54,14 @@ def words(q):
     return " " + re.sub(r"[^a-z0-9%-]+", " ", q.lower()) + " "
 
 
+def held_words(q):
+    """words() for the held grids' places only (chain 890, row RT8; the red team's R2 and R4): letters joined by dots are
+    one word ("N.Y.C." is nyc) and a hyphen between words is a space ("New-York" is new york). A module's own words are
+    read with words(), unchanged."""
+    q = re.sub(r"\b(?:[A-Za-z]\.){2,}", lambda m: m.group(0).replace(".", ""), q)
+    return words(q).replace("-", " ")
+
+
 def _best(w):
     """The module pick() would choose for the words w, before any place, measure or period check."""
     best, best_n = None, 0
@@ -69,6 +77,19 @@ CONDITION = re.compile(r"\b(excluding|exclusive of|except|other than|apart from|
                        r"per capita|average (?:residential |commercial |industrial )?customer|(?:larger|bigger|greater|smaller) than|"
                        r"at least \d[\d,]*|\d[\d,]* (?:mw|megawatts?) or (?:more|larger)|because of|due to|caused by|refuel\w*)\b")
 
+# chain 890 (row RT9, the red team's R14 to R17): a part of a year or of a day that a written answer does not read (a
+# season, a quarter, a half, the night) is a condition it does not apply, and the question goes to the general path. A
+# written answer that names such a part in its own words (ERCOT's reserve margin by season, the evening premium) keeps its
+# questions, and two names are not seasons: the V C Summer plant and EIA's net summer capacity
+PART = re.compile(r"\b(?:(?<!v c )(?<!vc )summer(?! nuclear)(?! capacity)|winter|spring|autumn|q[1-4]|(?:first|second|third|fourth|1st|2nd|3rd|4th) quarter|"
+                  r"(?:first|second|1st|2nd) half|at night|overnight|night ?time|nights|daytime|evenings?|mornings?)\b")
+
+
+def own_words(m):
+    """The words a written answer says of itself, for PART: its question, its match words, its seasons and conditions."""
+    return " ".join(str(x) for x in (getattr(m, "ASKS", ""), getattr(m, "MATCH", ()), getattr(m, "SEASONS", ()),
+                                     getattr(m, "CONDITIONS_READ", ()))).lower()
+
 
 def pick(question):
     """(module or None, why): the module whose every MATCH group the question holds; the most groups wins. Chain 825
@@ -77,7 +98,9 @@ def pick(question):
     question = common.places_written_whole(common.dates_written_whole(question))      # chain 840 (BW72, BW73)
     w = words(question)
     wh = w.replace(" new york harbor ", " harbor ")      # chain 840 (D2): New York Harbor is EIA's product spot market, not NYISO
-    keys = {k for k in HELD if f" {k} " in wh}
+    # chain 890 (RT8): the held words are read in words() and in held_words() ("N.Y.C.", "New-York"); the harbor is still EIA's
+    wj = held_words(question).replace(" new york harbor ", " harbor ").replace(" ny harbor ", " harbor ")
+    keys = {k for k in HELD if f" {k} " in wh or f" {k} " in wj}
     held = sorted({HELD[k] for k in keys})
     # chain 840 (window 2's row BW42): a state's name is not a grid's. When every held word the question names is a state,
     # and the written answer it would take reads EIA's own figures for states (its PLACES hold those states: retail prices,
@@ -155,6 +178,10 @@ def pick(question):
     cond = [m.group(0) for m in CONDITION.finditer(w) if not any(re.search(c, w) and m.group(0) in re.search(c, w).group(0) for c in read)]
     if cond:
         return None, ("measure", [best.ASKS, f"a condition the answer does not apply ({cond[0].strip()})"])
+    own = own_words(best)      # chain 890 (RT9): a part of the year or the day the card does not read
+    part = [m.group(0) for m in PART.finditer(w) if m.group(0) not in own and m.group(0).rstrip("s") not in own]
+    if part:
+        return None, ("measure", [best.ASKS, f"a part of the year or of the day the answer does not read ({part[0]})"])
     needs = getattr(best, "NEEDS", ())
     if needs and not any(k in w for k in needs):
         return None, ("measure", [best.ASKS, "a figure other than the one it gives"])

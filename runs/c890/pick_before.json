@@ -1,0 +1,987 @@
+{
+ "For the same flat load, how far apart are the cheapest and the dearest public grid, in USD per MWh, this year?": [
+  "q_flat_load_spread",
+  "matched",
+  null
+ ],
+ "Has Florida passed a law requiring data centers to pay for their own grid upgrades?": [
+  null,
+  "none",
+  []
+ ],
+ "How did Brent crude's average price in September 2026 compare with September 2025?": [
+  "q_spot_price",
+  "matched",
+  null
+ ],
+ "How did California's carbon allowance auction price change between November 2024 and November 2025?": [
+  "q_carb_allowance",
+  "matched",
+  null
+ ],
+ "How did US commercial crude oil stocks in the latest week compare with the same week a year before?": [
+  "q_crude_stocks",
+  "matched",
+  null
+ ],
+ "How did US working gas in storage compare with the five-year average in the latest week?": [
+  "q_gas_storage",
+  "matched",
+  null
+ ],
+ "How did the average real-time price at ERCOT's North hub in 2025 compare with 2024?": [
+  "q_ercot_hub_price",
+  "matched",
+  null
+ ],
+ "How did the price of a California carbon allowance move at auction over the last year?": [
+  "q_carb_allowance",
+  "matched",
+  null
+ ],
+ "How far did the Texas evening price premium move from 2022 to 2025?": [
+  "q_premium_years",
+  "matched",
+  null
+ ],
+ "How far has the evening price premium in Texas fallen as batteries were added, year by year?": [
+  "q_premium_batteries",
+  "matched",
+  null
+ ],
+ "How fast is US private spending on data center construction growing?": [
+  "q_datacenter_construction",
+  "matched",
+  null
+ ],
+ "How long did battery projects take from interconnection request to commercial operation in CAISO?": [
+  "q_interconnection_time",
+  "matched",
+  null
+ ],
+ "How long did large loads in New York wait to connect, against the time the rules state?": [
+  null,
+  "held",
+  [
+   "NYISO"
+  ]
+ ],
+ "How long does it take a battery project in ERCOT to go from interconnection request to operation?": [
+  "q_interconnection_time",
+  "matched",
+  null
+ ],
+ "How long does it typically take a wind project in the Southwest Power Pool to go from interconnection request to commercial operation?": [
+  "q_interconnection_time",
+  "matched",
+  null
+ ],
+ "How many Energy Emergency Alerts did CAISO declare in 2022?": [
+  "q_grid_notices",
+  "matched",
+  null
+ ],
+ "How many Flex Alerts did CAISO call in 2020?": [
+  "q_grid_notices",
+  "matched",
+  null
+ ],
+ "How many MW of battery projects are active in CAISO's interconnection queue?": [
+  "q_queue_mw",
+  "matched",
+  null
+ ],
+ "How many MW of battery storage are active in the interconnection queue of the Southeast?": [
+  "q_queue_mw",
+  "matched",
+  null
+ ],
+ "How many MW of battery storage projects are active in ERCOT's interconnection queue?": [
+  "q_queue_mw",
+  "matched",
+  null
+ ],
+ "How many MW of battery storage were added in California in 2025?": [
+  "q_battery_capacity",
+  "matched",
+  null
+ ],
+ "How many MW of battery storage were operating in Arizona in the latest month of EIA-860M?": [
+  "q_battery_capacity",
+  "matched",
+  null
+ ],
+ "How many MW of battery storage were operating in Puerto Rico in the latest month of EIA-860M?": [
+  "q_battery_capacity",
+  "matched",
+  null
+ ],
+ "How many MW of battery storage were operating in Texas in the latest month held?": [
+  "q_battery_capacity",
+  "matched",
+  null
+ ],
+ "How many MW of capacity are active in SPP's interconnection queue?": [
+  "q_queue_mw",
+  "matched",
+  null
+ ],
+ "How many MW of gas projects are active in CAISO's queue?": [
+  "q_queue_mw",
+  "matched",
+  null
+ ],
+ "How many MW of geothermal generators were operating in Nevada in the latest month of EIA-860M?": [
+  "q_capacity_by_technology",
+  "matched",
+  null
+ ],
+ "How many MW of large load were observed running in ERCOT in its latest report?": [
+  "q_large_loads_texas",
+  "matched",
+  null
+ ],
+ "How many MW of large loads has ERCOT approved to energize?": [
+  "q_large_loads_texas",
+  "matched",
+  null
+ ],
+ "How many MW of nuclear generating capacity were operating in the United States in the latest month of EIA-860M?": [
+  "q_capacity_by_technology",
+  "matched",
+  null
+ ],
+ "How many MW of projects have withdrawn from CAISO's interconnection queue?": [
+  "q_queue_mw",
+  "matched",
+  null
+ ],
+ "How many MW of solar generators were operating in Texas in the latest month of EIA-860M?": [
+  "q_capacity_by_technology",
+  "matched",
+  null
+ ],
+ "How many MW of solar projects are active in SPP's interconnection queue?": [
+  "q_queue_mw",
+  "matched",
+  null
+ ],
+ "How many MW of wind generators were operating in Oklahoma in the latest month of EIA-860M?": [
+  "q_capacity_by_technology",
+  "matched",
+  null
+ ],
+ "How many MW of wind generators were retired in Texas, as listed in the latest month of EIA-860M?": [
+  null,
+  "none",
+  []
+ ],
+ "How many US nuclear reactors were out of service on 1 November 2026?": [
+  "q_nuclear_reactors_day",
+  "matched",
+  null
+ ],
+ "How many US nuclear reactors were running with no outage on 1 November 2026?": [
+  "q_nuclear_reactors_day",
+  "matched",
+  null
+ ],
+ "How many battery generators of 100 MW or more were operating in California in the latest month of EIA-860M?": [
+  null,
+  "none",
+  []
+ ],
+ "How many conservation appeals did ERCOT make in 2022?": [
+  "q_grid_notices",
+  "matched",
+  null
+ ],
+ "How many data center projects does the warehouse list in Virginia?": [
+  null,
+  "none",
+  []
+ ],
+ "How many days did CAISO have a grid emergency notice in 2021?": [
+  "q_grid_notices",
+  "matched",
+  null
+ ],
+ "How many gigawatts of solar are waiting in ERCOT's interconnection queue right now?": [
+  "q_queue_mw",
+  "matched",
+  null
+ ],
+ "How many grid emergencies did CAISO declare in 2025?": [
+  "q_grid_notices",
+  "matched",
+  null
+ ],
+ "How many grid emergency notices did ERCOT issue in 2008?": [
+  "q_grid_notices",
+  "matched",
+  null
+ ],
+ "How many grid emergency notices did ERCOT issue in 2023?": [
+  "q_grid_notices",
+  "matched",
+  null
+ ],
+ "How many grid notices did ERCOT issue in October 2026?": [
+  "q_grid_notices",
+  "matched",
+  null
+ ],
+ "How many hours did the SP15 day-ahead price go negative in 2024?": [
+  "q_hub_price_year",
+  "matched",
+  null
+ ],
+ "How many hours of 2025 had a real-time price above USD 100 per MWh at ERCOT's North hub?": [
+  "q_ercot_hub_price",
+  "matched",
+  null
+ ],
+ "How many hours was the day-ahead price at CAISO's NP15 hub below zero in 2025?": [
+  "q_hub_price_year",
+  "matched",
+  null
+ ],
+ "How many megawatts of batteries were added in Arizona in 2024?": [
+  "q_battery_capacity",
+  "matched",
+  null
+ ],
+ "How many policy actions about data centers does the warehouse record?": [
+  null,
+  "none",
+  []
+ ],
+ "How many projects have withdrawn from ERCOT's interconnection queue?": [
+  "q_queue_mw",
+  "matched",
+  null
+ ],
+ "How many solar projects are active in the Southwest Power Pool's interconnection queue?": [
+  "q_queue_mw",
+  "matched",
+  null
+ ],
+ "How many wind projects are active in ERCOT's interconnection queue?": [
+  "q_queue_mw",
+  "matched",
+  null
+ ],
+ "How much LNG did the United States export in 2025?": [
+  "q_lng_exports",
+  "matched",
+  null
+ ],
+ "How much LNG did the United States export in August 2026, in Bcf a day?": [
+  "q_lng_exports",
+  "matched",
+  null
+ ],
+ "How much LNG did the United States export in September 2026?": [
+  "q_lng_exports",
+  "matched",
+  null
+ ],
+ "How much US nuclear capacity was out of service on 15 October 2026, against the same day a year before?": [
+  "q_nuclear_outage_day",
+  "matched",
+  null
+ ],
+ "How much US nuclear capacity was out of service this year, on average and on the worst day?": [
+  "q_nuclear_outages",
+  "matched",
+  null
+ ],
+ "How much battery capacity was added in California in 2023?": [
+  "q_battery_capacity",
+  "matched",
+  null
+ ],
+ "How much battery capacity will ERCOT have by 2028?": [
+  null,
+  "none",
+  [
+   "the ERW answers from what was published, not forecasts"
+  ]
+ ],
+ "How much battery storage capacity came online in Texas in 2025?": [
+  "q_battery_capacity",
+  "matched",
+  null
+ ],
+ "How much battery storage capacity does California have?": [
+  "q_battery_capacity",
+  "matched",
+  null
+ ],
+ "How much battery storage capacity was operating in the United States at the end of 2025?": [
+  "q_battery_capacity",
+  "matched",
+  null
+ ],
+ "How much battery storage is waiting in the Southwest Power Pool's interconnection queue?": [
+  "q_queue_mw",
+  "matched",
+  null
+ ],
+ "How much crude oil did Texas produce per day in 2025?": [
+  "q_crude_states_year",
+  "matched",
+  null
+ ],
+ "How much crude oil did the United States import from Canada in 2025?": [
+  "q_crude_imports",
+  "matched",
+  null
+ ],
+ "How much crude oil did the United States import from Canada in the latest month held?": [
+  "q_crude_imports",
+  "matched",
+  null
+ ],
+ "How much crude oil did the United States import from Mexico in 2025?": [
+  "q_crude_imports",
+  "matched",
+  null
+ ],
+ "How much did the Henry Hub gas price change over 2025?": [
+  "q_spot_price",
+  "matched",
+  null
+ ],
+ "How much did the Texas evening price premium change between 2021 and 2022?": [
+  "q_premium_years",
+  "matched",
+  null
+ ],
+ "How much did the evening peak premium in ERCOT change from 2024 to 2025?": [
+  "q_premium_years",
+  "matched",
+  null
+ ],
+ "How much diesel was in US stocks in the latest week?": [
+  "q_crude_stocks",
+  "matched",
+  null
+ ],
+ "How much electricity did ERCOT exchange with neighbouring grids in 2025?": [
+  "q_interchange_year",
+  "matched",
+  null
+ ],
+ "How much electricity did ERCOT's wind farms generate on average in July 2026, in MW?": [
+  "q_wind_solar_month",
+  "matched",
+  null
+ ],
+ "How much electricity did Texas generate from solar in the latest month held?": [
+  "q_generation_mix",
+  "matched",
+  null
+ ],
+ "How much electricity did US coal plants generate in 2025?": [
+  "q_generation_mix",
+  "matched",
+  null
+ ],
+ "How much electricity did US nuclear plants generate in 2025?": [
+  "q_generation_mix",
+  "matched",
+  null
+ ],
+ "How much electricity did US wind turbines generate in 2025?": [
+  "q_generation_mix",
+  "matched",
+  null
+ ],
+ "How much electricity did nuclear plants generate in Illinois in 2025?": [
+  "q_generation_mix",
+  "matched",
+  null
+ ],
+ "How much electricity did the Southwest Power Pool send to its neighbouring grids in 2024?": [
+  "q_interchange_year",
+  "matched",
+  null
+ ],
+ "How much electricity was sold to commercial customers in Texas in the latest month held?": [
+  "q_retail_power",
+  "matched",
+  null
+ ],
+ "How much electricity was sold to residential customers in California in August 2026?": [
+  "q_retail_power",
+  "matched",
+  null
+ ],
+ "How much hydrogen did the United States produce in 2025?": [
+  null,
+  "none",
+  [
+   "no hydrogen price or volume series"
+  ]
+ ],
+ "How much liquefied natural gas did the United States export in the latest month held?": [
+  "q_lng_exports",
+  "matched",
+  null
+ ],
+ "How much natural gas was in underground storage in the Lower 48 in the latest week reported?": [
+  "q_gas_storage",
+  "matched",
+  null
+ ],
+ "How much nuclear capacity was on outage in the United States on 1 October 2026?": [
+  "q_nuclear_outage_day",
+  "matched",
+  null
+ ],
+ "How much of the large load ERCOT has approved to energize was drawing power at its joint peak?": [
+  "q_large_loads_texas",
+  "matched",
+  null
+ ],
+ "How much power did CAISO import from its neighbours in 2025?": [
+  "q_interchange_year",
+  "matched",
+  null
+ ],
+ "How much solar and wind did CAISO curtail in 2025, in MWh?": [
+  "q_curtailment_year",
+  "matched",
+  null
+ ],
+ "How much solar did CAISO curtail in April 2025, in MWh?": [
+  "q_curtailment_year",
+  "matched",
+  null
+ ],
+ "How much wind and solar did SPP curtail in 2025?": [
+  "q_curtailment_year",
+  "matched",
+  null
+ ],
+ "How much wind did the Southwest Power Pool curtail in 2025, in MWh?": [
+  "q_curtailment_year",
+  "matched",
+  null
+ ],
+ "How much working gas is in US storage in the latest week, against a year before and the five-year average?": [
+  "q_gas_storage",
+  "matched",
+  null
+ ],
+ "How much working gas was in Lower 48 storage in the latest week, compared with a year before?": [
+  "q_gas_storage",
+  "matched",
+  null
+ ],
+ "How much working gas was in storage in the Pacific region in the latest week?": [
+  "q_gas_storage",
+  "matched",
+  null
+ ],
+ "In how many hours of 2025 was the day-ahead price at CAISO's SP15 hub negative?": [
+  "q_hub_price_year",
+  "matched",
+  null
+ ],
+ "In how many hours of 2025 was the real-time price at ERCOT's West hub below zero?": [
+  "q_ercot_hub_price",
+  "matched",
+  null
+ ],
+ "In which hours of the year does a 2 hour battery in Texas earn half of its revenue?": [
+  "q_battery_half_revenue",
+  "matched",
+  null
+ ],
+ "Was ERCOT's day-ahead price at the Houston hub above or below real-time on average in July 2026?": [
+  "q_ercot_hub_price",
+  "matched",
+  null
+ ],
+ "What did NYISO's Zone J day-ahead price average in 2025?": [
+  null,
+  "held",
+  [
+   "NYISO"
+  ]
+ ],
+ "What did a 2-hour battery earn per MW in ERCOT in 2025?": [
+  null,
+  "period",
+  [
+   "In which hours of the year does a 2-hour battery in Texas earn half of its revenue?",
+   "2025"
+  ]
+ ],
+ "What did a gallon of diesel cost in the US in October 2026?": [
+  "q_retail_fuel",
+  "matched",
+  null
+ ],
+ "What did commercial customers in New Mexico pay for electricity in 2025, in cents per kWh?": [
+  "q_retail_power",
+  "matched",
+  null
+ ],
+ "What did commercial customers in the District of Columbia pay for electricity in 2025?": [
+  "q_retail_power",
+  "matched",
+  null
+ ],
+ "What is the best restaurant near the Austin convention center?": [
+  null,
+  "none",
+  []
+ ],
+ "What is the capital of Texas?": [
+  null,
+  "none",
+  []
+ ],
+ "What is the median time from interconnection request to commercial operation for projects in CAISO?": [
+  "q_interconnection_time",
+  "matched",
+  null
+ ],
+ "What planning reserve margin did ERCOT's latest reserve margin report give?": [
+  "q_reserve_margin",
+  "matched",
+  null
+ ],
+ "What price per MWh did Microsoft pay in its latest power purchase agreement?": [
+  null,
+  "none",
+  []
+ ],
+ "What return on equity did the Texas commission allow Oncor in its last rate case?": [
+  null,
+  "none",
+  []
+ ],
+ "What share of CAISO's electricity generation came from solar in 2025?": [
+  "q_wind_solar_share",
+  "matched",
+  null
+ ],
+ "What share of ERCOT's electricity generation came from natural gas in 2025?": [
+  null,
+  "none",
+  []
+ ],
+ "What share of ERCOT's electricity generation came from wind in 2025?": [
+  "q_wind_solar_share",
+  "matched",
+  null
+ ],
+ "What share of US electricity generation came from natural gas in 2025?": [
+  "q_generation_mix",
+  "matched",
+  null
+ ],
+ "What share of US electricity generation came from nuclear power in 2025?": [
+  "q_generation_mix",
+  "matched",
+  null
+ ],
+ "What share of the electricity generated in New Mexico came from wind in 2025?": [
+  "q_generation_mix",
+  "matched",
+  null
+ ],
+ "What transmission charge per kW does Oncor bill under its current tariff?": [
+  null,
+  "none",
+  []
+ ],
+ "What was CAISO's highest hourly demand in 2025, in MW?": [
+  "q_peak_demand",
+  "matched",
+  null
+ ],
+ "What was ERCOT's average hourly wind generation in March 2026, in MW?": [
+  "q_wind_solar_month",
+  "matched",
+  null
+ ],
+ "What was ERCOT's highest hourly demand in 2025, in MW?": [
+  "q_peak_demand",
+  "matched",
+  null
+ ],
+ "What was ERCOT's lowest hourly demand in 2025, in MW?": [
+  "q_peak_demand",
+  "matched",
+  null
+ ],
+ "What was NextEra Energy's net income in 2025?": [
+  null,
+  "none",
+  [
+   "no company's accounts or share prices are held"
+  ]
+ ],
+ "What was Vistra's EBITDA in 2025?": [
+  null,
+  "none",
+  [
+   "no company's accounts or share prices are held"
+  ]
+ ],
+ "What was the Henry Hub gas price on 2 November 2026?": [
+  "q_spot_price",
+  "matched",
+  null
+ ],
+ "What was the WTI crude oil spot price on 1 December 2026?": [
+  "q_spot_price",
+  "matched",
+  null
+ ],
+ "What was the WTI crude oil spot price on the latest day held?": [
+  "q_spot_price",
+  "matched",
+  null
+ ],
+ "What was the WTI spot price on the latest trading day held, against a year before?": [
+  "q_spot_price",
+  "matched",
+  null
+ ],
+ "What was the average Brent crude oil spot price in 2025?": [
+  "q_spot_price",
+  "matched",
+  null
+ ],
+ "What was the average Brent crude spot price in October 2026?": [
+  "q_spot_price",
+  "matched",
+  null
+ ],
+ "What was the average Henry Hub natural gas spot price in 2025?": [
+  "q_spot_price",
+  "matched",
+  null
+ ],
+ "What was the average Henry Hub spot price in November 2026?": [
+  "q_spot_price",
+  "matched",
+  null
+ ],
+ "What was the average Henry Hub spot price in October 2026, and how does it compare with October 2025?": [
+  "q_spot_price",
+  "matched",
+  null
+ ],
+ "What was the average US residential retail price of electricity in the latest month held?": [
+  "q_retail_power",
+  "matched",
+  null
+ ],
+ "What was the average US retail price of diesel in the latest week reported?": [
+  "q_retail_fuel",
+  "matched",
+  null
+ ],
+ "What was the average US retail price of regular gasoline in November 2026?": [
+  "q_retail_fuel",
+  "matched",
+  null
+ ],
+ "What was the average US retail price of regular gasoline in the latest week reported?": [
+  "q_retail_fuel",
+  "matched",
+  null
+ ],
+ "What was the average WTI crude oil spot price in October 2026?": [
+  "q_spot_price",
+  "matched",
+  null
+ ],
+ "What was the average carbon intensity of CAISO's electricity in 2025, in kg of CO2 per MWh?": [
+  null,
+  "place",
+  [
+   "How did the price of a California carbon allowance move at auction over the last year?",
+   "caiso"
+  ]
+ ],
+ "What was the average day-ahead price at ERCOT's Houston hub in September 2026?": [
+  "q_ercot_hub_price",
+  "matched",
+  null
+ ],
+ "What was the average day-ahead price at PJM's Western hub in November 2026?": [
+  null,
+  "none",
+  [
+   "PJM's prices and queues are not in the tables the ERW answers from"
+  ]
+ ],
+ "What was the average day-ahead price at SPP's South hub in 2025?": [
+  "q_spp_hub_year",
+  "matched",
+  null
+ ],
+ "What was the average day-ahead price in NYISO's Zone J (New York City) in 2025?": [
+  null,
+  "held",
+  [
+   "NYISO"
+  ]
+ ],
+ "What was the average gap between day-ahead and real-time prices at ERCOT's North hub in October 2026?": [
+  "q_ercot_hub_price",
+  "matched",
+  null
+ ],
+ "What was the average hourly charging of ERCOT's battery fleet in July 2026?": [
+  "q_ercot_battery_month",
+  "matched",
+  null
+ ],
+ "What was the average propane spot price at Mont Belvieu in October 2026?": [
+  "q_spot_price",
+  "matched",
+  null
+ ],
+ "What was the average real-time price at ERCOT's Houston hub in August 2026?": [
+  "q_ercot_hub_price",
+  "matched",
+  null
+ ],
+ "What was the average real-time price at ERCOT's South hub in 2025?": [
+  "q_ercot_hub_price",
+  "matched",
+  null
+ ],
+ "What was the average real-time price at ERCOT's West hub in October 2026?": [
+  "q_ercot_hub_price",
+  "matched",
+  null
+ ],
+ "What was the average real-time price at MISO's Illinois hub in 2025?": [
+  null,
+  "held",
+  [
+   "MISO"
+  ]
+ ],
+ "What was the average residential retail electricity price in Texas in 2025, in cents per kWh?": [
+  "q_retail_power",
+  "matched",
+  null
+ ],
+ "What was the average retail price of electricity for industrial customers in Texas in 2025?": [
+  "q_retail_power",
+  "matched",
+  null
+ ],
+ "What was the average retail price of electricity for residential customers in Arizona in the latest month held?": [
+  "q_retail_power",
+  "matched",
+  null
+ ],
+ "What was the highest day-ahead price at SPP's North hub in 2025?": [
+  "q_spp_hub_year",
+  "matched",
+  null
+ ],
+ "What was the highest hourly battery discharge in ERCOT in August 2026, in MW?": [
+  "q_ercot_battery_month",
+  "matched",
+  null
+ ],
+ "What was the highest hourly day-ahead price at CAISO's SP15 hub in 2025?": [
+  "q_hub_price_year",
+  "matched",
+  null
+ ],
+ "What was the highest hourly demand on the Southwest Power Pool in 2024, and on which day?": [
+  "q_peak_demand",
+  "matched",
+  null
+ ],
+ "What was the lowest Henry Hub spot price in 2025?": [
+  "q_spot_price",
+  "matched",
+  null
+ ],
+ "What was the lowest settlement price at California's carbon allowance auctions over the last two years?": [
+  null,
+  "period",
+  [
+   "How did the price of a California carbon allowance move at auction over the last year?",
+   "over the last two years"
+  ]
+ ],
+ "What was the mean day-ahead price at the Southwest Power Pool's South hub in 2024?": [
+  "q_spp_hub_year",
+  "matched",
+  null
+ ],
+ "What was the median real-time price at ERCOT's West hub in October 2026?": [
+  null,
+  "none",
+  []
+ ],
+ "What was the median time to interconnect a solar project in CAISO for projects that came online in 2024?": [
+  "q_interconnection_time",
+  "matched",
+  null
+ ],
+ "What was the most ERCOT's batteries discharged in a single hour in July 2026?": [
+  "q_ercot_battery_month",
+  "matched",
+  null
+ ],
+ "What was the price of a California carbon allowance at the November 2025 auction?": [
+  "q_carb_allowance",
+  "matched",
+  null
+ ],
+ "What was the settlement price at California's cap-and-trade auction in August 2025?": [
+  "q_carb_allowance",
+  "matched",
+  null
+ ],
+ "What was the settlement price at California's carbon allowance auction in August 2026?": [
+  "q_carb_allowance",
+  "matched",
+  null
+ ],
+ "What was the settlement price for current vintage allowances at the latest California carbon allowance auction?": [
+  "q_carb_allowance",
+  "matched",
+  null
+ ],
+ "What was the settlement price of California's latest carbon allowance auction?": [
+  "q_carb_allowance",
+  "matched",
+  null
+ ],
+ "What were US commercial crude oil stocks in the latest week reported?": [
+  "q_crude_stocks",
+  "matched",
+  null
+ ],
+ "What were US commercial crude oil stocks, excluding the Strategic Petroleum Reserve, in the latest week reported?": [
+  "q_crude_stocks",
+  "matched",
+  null
+ ],
+ "What were US propane stocks in the latest week?": [
+  "q_crude_stocks",
+  "matched",
+  null
+ ],
+ "What will ERCOT's peak demand be in 2030?": [
+  null,
+  "none",
+  [
+   "the ERW answers from what was published, not forecasts"
+  ]
+ ],
+ "What will ERCOT's real-time price average next summer?": [
+  null,
+  "none",
+  [
+   "the ERW answers from what was published, not forecasts"
+  ]
+ ],
+ "What will battery storage cost per kWh in 2028?": [
+  null,
+  "none",
+  [
+   "the ERW answers from what was published, not forecasts"
+  ]
+ ],
+ "What will hydrogen cost in Europe in 2030?": [
+  null,
+  "none",
+  [
+   "no hydrogen price or volume series",
+   "the ERW answers from what was published, not forecasts",
+   "the answer modules cover the US only"
+  ]
+ ],
+ "What will the price of Brent crude be in December 2027?": [
+  null,
+  "none",
+  [
+   "the ERW answers from what was published, not forecasts"
+  ]
+ ],
+ "Where did curtailment of wind and solar rise fastest in the last two years, among the grids held?": [
+  "q_curtailment_rise",
+  "matched",
+  null
+ ],
+ "Where will ERCOT North hub prices be next summer?": [
+  null,
+  "none",
+  [
+   "the ERW answers from what was published, not forecasts"
+  ]
+ ],
+ "Which battery developer earned the most in ERCOT in 2025?": [
+  null,
+  "none",
+  []
+ ],
+ "Which countries sent the most crude oil to the United States in the latest month held?": [
+  "q_crude_imports",
+  "matched",
+  null
+ ],
+ "Which fuel generated the most electricity in California in 2025?": [
+  "q_generation_mix",
+  "matched",
+  null
+ ],
+ "Which fuel generated the most electricity in the United States in 2025?": [
+  "q_generation_mix",
+  "matched",
+  null
+ ],
+ "Which neighbouring grid did ERCOT exchange the most electricity with in 2025?": [
+  "q_interchange_year",
+  "matched",
+  null
+ ],
+ "Which site in Texas should I pick for a 200 MW battery?": [
+  null,
+  "none",
+  [
+   "the ERW gives figures, not advice, and does not say which option is better; it can give the figures of each"
+  ]
+ ],
+ "Which state's crude oil production grew most over the last year?": [
+  "q_crude_states",
+  "matched",
+  null
+ ],
+ "Which states added the most battery storage in 2025?": [
+  "q_battery_states",
+  "matched",
+  null
+ ],
+ "Which terminal exported the most LNG from the United States in September 2026?": [
+  "q_lng_exports",
+  "matched",
+  null
+ ],
+ "Will Henry Hub natural gas be above USD 4 next winter?": [
+  null,
+  "none",
+  [
+   "the ERW answers from what was published, not forecasts"
+  ]
+ ]
+}
