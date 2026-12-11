@@ -7,6 +7,7 @@ dataset or in the live set. Its license is the registry's word for SPP's curtail
 spp_curtailment_daily (license_verdicts.csv, SPP: may be public; a commercial use needs SPP's written permission).
 
     python warehouse/connectors/spp_curtailment_hourly.py                    # ask SPP: every day from FIRST to yesterday
+                                                                             # (written to warehouse/output/analysis_internal)
     python warehouse/connectors/spp_curtailment_hourly.py --from-dir DIR     # read the files an earlier run saved; no request
     python warehouse/connectors/spp_curtailment_hourly.py --out-dir DIR      # a trial: the table, its log and the raw files under DIR
     --first YYYY-MM-DD, --last YYYY-MM-DD  the Central days asked (default FIRST to yesterday)
@@ -57,6 +58,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import iso_prices as ip  # noqa: E402
 
 NAME = CONNECTOR = "spp_curtailment_hourly"
+INTERNAL_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "output", "analysis_internal")
 SOURCE = "spp:ver_curtailments"
 BASE = "https://portal.spp.org/file-browser-api/download/ver-curtailments"
 PAGE = "https://portal.spp.org/pages/ver-curtailments"
@@ -163,8 +165,9 @@ def main(argv=None):
     ap.add_argument("--first", default=FIRST)
     ap.add_argument("--last", default="")
     a = ap.parse_args(argv)
-    if a.out_dir:
-        ip.set_out_dir(a.out_dir)
+    # internal: the table, its log, its raw files and its registry row go under warehouse/output/analysis_internal, as
+    # ercot_sced_curtailment_hourly's do (chain 820), outside coverage, the live set and every release, until it is matched
+    ip.set_out_dir(a.out_dir or INTERNAL_DIR)
     os.makedirs(ip.LOG_DIR, exist_ok=True)
     now = dt.datetime.now(dt.timezone.utc)
     run_id = now.strftime("%Y%m%dT%H%M%SZ")

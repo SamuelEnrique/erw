@@ -94,7 +94,7 @@ def caiso_block(in_dir):
 
 
 def spp_block(in_dir):
-    df, got = read(in_dir, SPP_T, ["entity", "variable", "ts_utc", "value"])
+    df, got = read(in_dir, SPP_T, ["entity", "variable", "ts_utc", "value"])  # in_dir: analysis_internal (--spp-dir)
     t = pd.to_datetime(df["ts_utc"], utc=True).dt.tz_convert("America/Chicago").dt.tz_localize(None)
     df = df.assign(local_ts=t, baa=df["entity"].str.split(":").str[1])
     tot = df[df["variable"].isin(["curtailed_wind_mwh", "curtailed_solar_mwh"])]
@@ -128,10 +128,12 @@ def spp_block(in_dir):
 def main(argv=None):
     ap = argparse.ArgumentParser(description="ERW: curtailment below the system level, the page file")
     ap.add_argument("--in-dir", default=ip.OUT_DIR)
+    ap.add_argument("--spp-dir", default=os.path.join(ip.OUT_DIR, "analysis_internal"),
+                    help="where spp_curtailment_hourly is (internal: warehouse/output/analysis_internal)")
     ap.add_argument("--out", default=OUT)
     a = ap.parse_args(argv)
     doc = dict(built=dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), built_by="warehouse/derived/curtailment_below_system.py",
-               method="docs/methods/curtailment.md", caiso=caiso_block(a.in_dir), spp=spp_block(a.in_dir))
+               method="docs/methods/curtailment.md", caiso=caiso_block(a.in_dir), spp=spp_block(a.spp_dir))
     os.makedirs(os.path.dirname(os.path.abspath(a.out)), exist_ok=True)
     with open(a.out + ".tmp", "w", encoding="utf-8", newline="\n") as f:
         json.dump(doc, f, separators=(",", ":"))

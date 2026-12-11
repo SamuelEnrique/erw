@@ -38,6 +38,13 @@ class BelowSystemPage(unittest.TestCase):
         self.assertIn("local=1797072 + 632, system=500658, total=2298361", s)
         self.assertIn('SPP_CHECK = dict(mw={"2025": 1382},', s)
 
+    def test_spp_table_stays_internal(self):
+        c = read("warehouse", "connectors", "spp_curtailment_hourly.py")
+        self.assertIn("ip.set_out_dir(a.out_dir or INTERNAL_DIR)", c)
+        self.assertIn('"output", "analysis_internal")', c)
+        cov = read("warehouse", "metadata", "coverage.csv")
+        self.assertNotIn("\nspp_curtailment_hourly,", cov)
+
     def test_no_dash(self):
         for p in (("site", "app", "curtailment", "BelowSystem.tsx"), ("warehouse", "derived", "curtailment_below_system.py"),
                   ("warehouse", "connectors", "spp_curtailment_hourly.py"), ("docs", "methods", "curtailment.md"),
