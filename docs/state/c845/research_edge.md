@@ -425,3 +425,20 @@ Window 1 mended the three rows between 03:35 and 03:37 UTC. Read with no model (
 - **A name the card does not know is dropped (row BW62):** DC and Puerto Rico get the US figure (30 of 30) though the tables hold both (by hand, `runs/c845/head36_hand.out`: DC 18 solar generators and 35.2 MW, Puerto Rico 20 and 167.0 MW; DC's retail sales in 1,854 monthly rows); "Washington DC" gets Washington state; hydro, geothermal and coal projects get all projects in the queue card (45 of 45) and, with nuclear, in the time card (20 of 20); offshore wind gets all wind; Japan gets Canada.
 - **"Sold to 0 customer accounts" (row BW63):** 53 of 53 for 2001. The table's customer counts are 0.0 for every month of 2001 to 2007 and begin in January 2008 (124,603,700 US residential accounts).
 - Both rows are the same on main `3d810be3f`.
+
+## The grid's close on head `7d76b3f10`: 2,194 of 3,340 read, 1,305 sentences worked by hand (session 16065, 04:35 UTC 11 December)
+
+The rest of the grid, put to the same head with no model: the whole 1978 to 2027 block (400 questions, `runs/c845/grid_head_k.tsv`), the year loop by every third question (279, `grid_head_y.tsv`) and the months and days by every fourth (270, `grid_head_m.tsv`). With the 1,356 read before and a probe of 23: **2,194 distinct questions, 1,592 answered, 602 refused, no error, no answer from a card other than the one asked.** The 1,146 not read are the other two in three of the year loop and three in four of the months and days.
+
+- **Worked by hand from the tables, whole cards at a time (`runs/c845/head43_hand.py` to `head57_hand.py`, each with its `.out`; csv module or the file's lines, Decimal, header lines skipped by position; only ERCOT's, CAISO's and the Southwest Power Pool's rows read from a grid table):**
+  - Nuclear outage on a day, 50 of 50 right (the MW, the share, the fleet, the day a year before). Nuclear reactors on a day, 45 of 45 (the counts wholly and in part, the MW).
+  - Brent on a day, 34 of 34 (the price, the day a year before, the change, the trading days of the 30 days and their mean). Spot price over a year, 107 of 107 (WTI, Brent, Henry Hub: the mean, the count of trading days, the first and last day, the highest and lowest and their days, the year before).
+  - Wind and solar in a month, 53 of 53 (the mean MW, the GWh, the highest hour and its day, local standard time). Wind and solar share of a year, 14 of 14.
+  - ERCOT hub over a year, 21 of 21 (day-ahead and real-time means and the gap, Central prevailing time). Peak demand of a year, 7 of 7 (the MW and the day). Batteries added in a year, 10 of 10. Curtailment over a year, 2 of 2.
+  - LNG in a month, 17 of 17; LNG over a year, 10 of 10. Crude imports over a year, 48 of 48. Crude by state over a year, 25 of 25. ERCOT's battery fleet in a month, 3 of 3.
+  - Grid notices, 45 counted sentences right (notice-days, days, the three largest kinds) and 14 "no notice" right inside the tables' years.
+- **Refusals worked by hand, 80 right:** 39 LNG years with a month not held; 25 crude years before the table's first (2001); 15 ERCOT battery months before February 2026, the table's first; one curtailment year. A day that does not exist (30 February, 31 September) is refused as such.
+- **One refusal wrong (row BW66):** LNG exports in 2015, the first year held, and each month of it, refused for want of 2014. The table holds all twelve months: 28.4 billion cubic feet by hand. The spot price and curtailment cards answer their first year and say the year before is not held.
+- **Row BW61 again:** 53 "no notice" sentences for a year before the table's first row (CAISO before 1998, ERCOT before 2011).
+- **Seen, not rows:** January 2016's LNG prints "0.0 billion cubic feet" for 26 million cubic feet, with three terminals' shares that add to 103.9% (EIA's own rounding); the crude by state card's note calls its figure the year's barrels over its days, and 5 of 100 figures differ from that by one thousand barrels a day, EIA's monthly figures being whole.
+- The same row on main `3d810be3f`.
