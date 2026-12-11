@@ -316,3 +316,16 @@ With this set: 207 questions in eleven files. The form that finds most: name one
 `twenty_c840d_results.json` and `twenty_c840e_results.json` on window 1's branch (`e80eb88ab`): 30 answered sentences, each figure worked a second time (`runs/c845/head27_hand.py`, `head27_look.py`). **28 right in every figure; two with a wrong last digit** (row BW54): WTI's mean for October 2025 printed USD 60.90 for 60.8945, and Henry Hub's rise in 2025 printed 60.7% for 60.63%, both from rounding before the last step. A third pair is right by the card's rule and silent on what the rule leaves out (row BW55): in SPP's queue as Berkeley Lab's file holds it, 80 hybrids are counted whole as solar and 86 projects with a battery are not counted as batteries.
 
 With the three files worked before: 82 answered sentences of window 1's own, 78 right, four with a wrong figure (BW43, BW45, and the two of BW54).
+
+## Window 1's head `d37c629e8` read at 02:55 UTC 11 December: rows BW40 to BW49 seen mended (session 16052)
+
+The sixth to tenth sets put to window 1's head with no model call (`runs/c845/read_one.sh`): 17 of 20, 4 of 20, 3 of 3, 9 of 20 and 12 of 20. Every new figure worked by hand (`runs/c845/head29_hand.py`), all right:
+
+- **BW40:** Houston's 2024 average is answered: USD 26.89 real-time, USD 28.27 day-ahead, USD 1.38 apart.
+- **BW41:** "Rank the states" gets the states: Texas 19,805 MW, California 16,508 MW, Arizona 6,888 MW of 56,772 MW, 76% between them.
+- **BW42:** a state's name alone is no longer read as a held grid: Massachusetts' residential price in 2025 (EIA's, 30.41 cents per kWh on 20.86 million MWh) and New York's batteries (59 generators, 271 MW, 768 MWh) are answered; the held grids' prices are refused as before (the other sixteen of the seventh set).
+- **BW43, BW44:** ERCOT's gas is 139 projects, 88.2 GW; nuclear is 2 projects, 2.7 GW; CAISO's gas is the 4 projects with a gas technology named, 0.3 GW, and the card says under it that 5 steam-turbine projects (389.3 MW) are not counted because the table gives no fuel. Two of the five are gas by their names (218.3 MW), so the count is a floor, said as one.
+- **BW48:** Sabine Pass gets its own figure: 123.2 billion cubic feet in September 2026, 23.1% of the US total, the largest of 13 points of exit.
+- **BW49:** the reserve price is refused: "no reserve price is held".
+- **BW46:** the builder now names the history table too; `worked.json` on the branch is still the build of 10 December, so the record's list changes at its next build. **BW47** waits for the data lock, window 1 says.
+- **Still open, pushed at 02:40 and 02:48 UTC:** BW50 to BW55 (the tenth set is answered as on main).
