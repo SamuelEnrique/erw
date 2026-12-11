@@ -172,3 +172,30 @@ The questions: [`edge_questions_5.json`](edge_questions_5.json), committed befor
 Refused, ten, each fairly: the lowest hourly demand, the states with the least crude, coal generators retired, one neighbour in one month, projects that withdrew, LNG imports, gasoline in California, reactors at full power, the lowest hourly discharge, the real-time price at the Southwest Power Pool's North hub.
 
 **In all, 124 questions put to the written answers with no model, in six sets: no wrong number on any card.** The turned words that passed a card's match on the head each was read on: least, lowest, fell, fall, morning, cheapest, evening hours, cancelled, a count where the card gives megawatts, and "gasoline" where the card reads gas.
+
+## A sixth set of twenty: a card's own question in a person's words (`wip/c840-D` at `5f4fb9de1` and main at `be4ae516e`, 01:50 UTC 11 December)
+
+The questions: [`edge_questions_6.json`](edge_questions_6.json), committed before any was put to the engine. The five sets before asked what a card does not answer, and window 1 answered each with a guard that keeps a card away. This set asks the other thing: is a card still reached by its own question when a person words it (offline for out of service, inventories for stocks, households for residential, go negative for below zero, declare for issue, today for the latest held)? The general path off, no model call. **16 of 20 answered on window 1's head, 15 on main as landed; every figure right by hand** (`runs/c845/head11_hand.py` and the files of the earlier sets). **The guards have not cost the cards their own questions.**
+
+| Question | The card's figure | By hand, from the table |
+|---|---|---|
+| j01, Texas batteries "right now" | 19,805 MW in 271 generators, 33,221 MWh, 1.68 hours | 19,804.9; 271; 33,220.6 |
+| j04, what California households paid in 2025 | 31.35 cents per kWh on 85.11 million MWh, 14,371,584 accounts | the first set's e24 |
+| j05, ERCOT's peak in 2023 and when | 85,432 MW on 10 August 2023 | the first set's e17 |
+| j06, Henry Hub "today" | USD 3.14 on 2026-12-01, the latest day held, down 38.2% from USD 5.08 | the first set's e05 |
+| j08, how full gas storage is | 3,834 Bcf in the week of 2026-11-27, 2.0% below a year before, 3.4% above the five-year average | 3,834; -2.02%; +3.42% |
+| j10, pump prices "this week" | regular USD 3.464, up USD 0.524; diesel USD 5.286, up USD 1.621, the week of 2026-12-07 | 3.464 against 2.940; 5.286 against 3.665 |
+| j11, crude in commercial "inventories" | 422.2 million barrels, 1.2% below a year before, 1.5% below the five-year average | 422,194 thousand barrels; -1.24%; -1.48% |
+| j12, reactors "offline" on 15 April 2026 | 26 of 95: 15 wholly, 11 in part, 19,320 MW | the third set's g10 |
+| j13, how often SP15 went negative in 2025 | 976 of 8,760 hours | the second set's f08 |
+| j14, ERCOT's exports to Mexico in 2025 | 381 GWh sent to CEN, 17 received | the second set's f11 |
+| j15, how long a solar project takes in ERCOT | 88 projects of 2021 to 2025, median 54.7 months, half between 46.2 and 64.5 | 88; 54.7; 46.25 and 64.45 |
+| j17, the reserve margin for summer 2026 | 18.3% at the peak load hour (104,850 MW against 88,639 MW), 20.9% at the peak net load hour | 18.29; 104,850.0; 88,639.1; 20.93. **On main as landed this is refused**, with the reason "it asks for demand": the word is in the report's name |
+| j18, what SPP curtailed in 2025 | 13,497,280 MWh (solar 108 GWh, wind 13,389 GWh), down 13.8% from 15,652,192; the most in 2025-03, 2,402,975 | 13,497,280; 107,902 and 13,389,378; -13.77%; 2,402,975 |
+| j19, Energy Emergency Alerts ERCOT declared in 2023 | 1 notice-day | the second set's f06 |
+| j09, LNG shipped abroad in the latest month | 532.5 Bcf in September 2026, 17.75 Bcf a day, up 17.9% | 532.5 over 30 days is 17.75; the month's total as the first set's e07 read it |
+| j02, **rank** the states by battery storage | the United States' total: 56,772 MW | right as a total. **Not what was asked** (BW41) |
+
+Not answered, four: j20, "What did the real-time price at ERCOT's Houston hub average in 2024?", refused with the reason "the question names more than one hub", which is not so (BW40; the first set's wording of it is answered with USD 26.89); j03 (Texas wind's share in 2024), j07 (crude bought from Saudi Arabia in 2024) and j16 (how big ERCOT's queue is) are not taken by a card in these words and go to the planner.
+
+**In all, 144 questions put to the written answers with no model, in seven files: no wrong number on any card.**
