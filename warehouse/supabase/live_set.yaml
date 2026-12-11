@@ -190,6 +190,19 @@ full:
   # (5 rows), whole, so the chat's catalogue lists them and its tools read them; no page reads them: under review_hold
   - '^forecast_tool_parameters$'
   - '^iso_reserve_margin_reports$'
+  # chain 860 (session 16410), the owner's instruction of 11 December 2026 (question 2 of the review of 10 December):
+  # the tables Research's sixty test questions needed and the planner could not read, all public (EIA, a work of the
+  # U.S. government), so the chat's tools read them. No page reads them from Supabase. About 190,000 series rows and
+  # 28,780 entities. In the catalogue already ("Not yet released" on /data until now; "On this site" after the load)
+  - '^eia_crude_imports_by_country$'            # 22,680 rows, monthly from 1920
+  - '^eia_lng_exports_monthly$'                 # 1,117 rows
+  - '^eia_retail_fuel_prices$'                  # 5,355 rows, weekly from 1990
+  - '^eia_petroleum_stocks_weekly$'             # 16,887 rows, weekly from 1982
+  - '^eia_retail_electricity_prices$'           # 114,946 rows, monthly from 2001
+  - '^eia860m_operating_generators$'            # 28,780 entities, the newest EIA-860M month (session 19's ruling kept
+                                                 # them to energy_projects; the owner's instruction of 11 December adds them)
+  - '^iso_hub_prices_history$'                  # only CAISO's and SPP's day-ahead hours ("select" below): the table also
+                                                 # holds ISO-NE, MISO and NYISO under a license the ERW does not have
 
 # Only rows whose time is within the last `days` days (series: ts_utc). Older rows
 # of these tables are deleted from Supabase on each load, so the window rolls.
@@ -256,6 +269,11 @@ select:
   # in that quarter and first filed later; the other quarters are the newest file's. Without the history on the machine
   # every quarter is the newest file's, and the load says so (load.py, own_quarters)
   ferc_eqr_contracts: {event_days: 1000, own_quarter_from: ferc_eqr_contracts_history}
+  # chain 860 (session 16410): the hub history's public rows only, CAISO's and SPP's day-ahead hours from July 2023
+  # (138,893 rows); the real-time intervals and every licensed grid stay on Redivis and in the CSV
+  iso_hub_prices_history:
+    include:
+      market: [caiso_dam, spp_dam]
 
 # Session 85: public tables held out of the live catalogue (and of the live set) while the live site is frozen for a
 # reviewer: the home page counts the catalogue's public tables and rows, and no live number may move. A held table is
