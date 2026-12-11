@@ -160,9 +160,12 @@ class HubHistory(unittest.TestCase):
         walk(live)
         regs = [re.compile(p) for p in pats if p.startswith("^")]
         self.assertTrue(any(r.search("cost_of_power_monthly") for r in regs), "the walk finds the live set's rules")
-        for t in ("iso_hub_prices_history", "eia930_all_history", "noaa_isd_hourly", "eia930_all_interchange",
+        for t in ("eia930_all_history", "noaa_isd_hourly", "eia930_all_interchange",
                   "grid_network_links", "rrc_lease_production_monthly"):
             self.assertFalse(any(r.search(t) for r in regs), f"{t} matches a live-set rule")
+        # chain 860 (session 16410), the owner's instruction of 11 December 2026: the hub history's public rows reach the
+        # live set for the chat's tools, CAISO's and SPP's day-ahead hours only; no licensed grid's row and no interval
+        self.assertEqual(live["select"]["iso_hub_prices_history"], {"include": {"market": ["caiso_dam", "spp_dam"]}})
 
     def test_the_history_where_held(self):
         t = read("iso_hub_prices_history")
