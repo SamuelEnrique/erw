@@ -1,0 +1,21 @@
+post | what | draws: stop I/E/O, pass I/E/O, says I/E/O | R0 R1 R2 R3 R4 (draws passed)
+G6 | control Thanksgiving | d1 ..y ..y yyy; d2 ..y ... yyy; d3 .yy .yy yyy | R0=0 R1=1 R2=1 R3=1 R4=3
+G1 | control queue | d1 y.y ... yyy; d2 y.y ... yyx; d3 y.y ... yyy | R0=0 R1=0 R2=0 R3=0 R4=2
+G8 | seven gasoline | d1 ..y ... xxx; d2 ..y ... xxy; d3 .yy ... xxx | R0=0 R1=0 R2=0 R3=0 R4=0
+G3 | seven batteries | d1 ... ... yyy; d2 ... ... yyy; d3 ... ... yyy | R0=0 R1=0 R2=0 R3=0 R4=0
+G7 | film state map (mended) | d1 yyy ... yyy; d2 yy. yy. yyy; d3 yyy yy. yyy | R0=2 R1=1 R2=2 R3=1 R4=2
+G9 | film drive home (mended) | d1 ..y ... yyy; d2 ..y ..y yyy; d3 ..y ... yyy | R0=0 R1=0 R2=0 R3=0 R4=3
+G2 | film household bill (mended) | d1 ..y ..y yyy; d2 yyy ..y yyy; d3 .yy ..y yyy | R0=1 R1=0 R2=0 R3=0 R4=3
+G4 | film Christmas | d1 .yy .y. yyy; d2 ..y ... yyy; d3 ..y ... yyy | R0=0 R1=0 R2=0 R3=1 R4=3
+G5 | film diesel (mended again) | d1 yy. yy. yyy; d2 yy. yy. yyy; d3 yy. yy. yyy | R0=0 R1=0 R2=3 R3=0 R4=0
+
+means judged 'cannot say' (mechanical):
+  G1 d2 outsider: cannot say for sure; I think most planned power plants were cancelled, but "capacity that asked to connect to 
+  G8 d1 investor: cannot say for sure: I read it as US regular gasoline falling for 11 straight weeks, by $1.01 in total, but "$
+  G8 d1 engineer: cannot say; "$1.01 a gallon" reads like the pump price, not the total fall over 11 weeks.
+  G8 d1 outsider: cannot say. Gas has dropped eleven weeks in a row, but "$1.01 a gallon" reads as the price, and that isn't wha
+  G8 d2 investor: Cannot say exactly: "$1.01 a gallon" reads as the price itself, but it probably means a total fall of $1.01 ov
+  G8 d2 engineer: cannot say: "$1.01 a gallon" reads as the pump price, which is absurd; it might mean the total fall over eleve
+  G8 d3 investor: Cannot say for sure: "$1.01 a gallon" reads as today's price, which can't be right; I'm guessing it's an 11-we
+  G8 d3 engineer: Cannot say for sure: "$1.01 a gallon" reads as the price, but it probably means the total fall over eleven wee
+  G8 d3 outsider: cannot say for sure: gas has dropped eleven weeks in a row, but "$1.01 a gallon" tripped me, since gas obvious
