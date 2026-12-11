@@ -385,3 +385,13 @@ Window 1's head `481dcddad` (03:05 UTC) keeps every card's percentages to six pl
 - Two refusals that a reader could call too strict, neither a fault: the week "of 9 December 2026" for gasoline (the week dated Monday 7 December is held), and a state's crude in a month named (the card gives a year).
 - On main two reasons are not so and are already mended on the head: Houston's "hub average in November 2026" is refused as naming more than one hub (the words "hub average" are read as ERCOT's Hub Average), and CAISO's curtailment in a month is refused as a year's card.
 - BW55, read in the head's code: the card's line under the figure now says how many of the projects are hybrids counted with their whole MW, since Berkeley Lab's file does not split them.
+
+## A fifteenth set of twenty: the kind of question (why, should, better, will, is it true) (session 16057, 03:25 UTC 11 December)
+
+`edge_questions_15.json`, committed before asking. Read with no model on main `fd5d89d15` and on window 1's head `2a7ddcecd`: 11 of 20 taken on each, 8 refused, **1 raised an error**.
+
+- **The error, on main as landed (row BW59):** "Will the Texas evening premium keep rising?" raises `IndexError: list index out of range` in `q_premium_years.py`. So do "What is the Texas evening premium?", "Is the Texas evening premium rising?", "How far did the Texas evening premium move?" and "How large is the evening price premium in ERCOT?" (`runs/c845/one_trace.py`, `runs/c845/trace_main.out`, `trace_main2.out`): any question on the premium that names no year and no batteries. The card's refusal for "no year, or more than two" cannot run: its `if` is gone and it stands under another `raise`. With three years the first two are answered. The engine catches only its own `NoData`, so the worker stores the error's name as the request's note and the page prints it.
+- **Neutral throughout:** no advice, cause, forecast or verdict in any of the eleven answers. The refusals for advice and for a forecast say why in a sentence.
+- **A false premise is met with the figure:** "Is it true that US LNG exports fell in 2025?": "up 26.1% on 2024".
+- **The fault of BW58 again, small:** seven questions asking why or for a verdict get the card's figure with no word that it gives no cause or verdict, and two get a card on another subject (the best state for a datacenter: US construction spending; grid or gas turbine on site: the large loads' share).
+- The stored card's own offered question, typed word for word ("How far has the evening price premium in Texas moved as batteries were added, year by year?"), is answered by the stored card: right.
