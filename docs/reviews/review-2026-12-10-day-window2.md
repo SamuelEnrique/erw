@@ -1,6 +1,6 @@
 # For Samuel, tonight: window 2's day of 10 December (chain 845), kept current
 
-Lab-desktop window 2, sessions 16000 onward. Last written 00:41 UTC, 11 December 2026. Parts A to C are done; part D as far as the spending cap allowed, and since then with no model call.
+Lab-desktop window 2, sessions 16000 onward. Last written 00:49 UTC, 11 December 2026. Parts A to C are done; part D as far as the spending cap allowed, and since then with no model call.
 
 ## Friday's path (part A): walked in a browser, and it runs
 
@@ -60,7 +60,8 @@ Lab-desktop window 2, sessions 16000 onward. Last written 00:41 UTC, 11 December
   - **A second set of 24 for its cards added since** (same file, second half): 13 cards, every figure right by hand. A real-time price question is given the day-ahead price (BW31); a published reserve margin for summer 2027 is refused as "a forecast" (BW32); three cards give a year for a month, days for hours, a month for an hour of the day (BW33).
   - **A third set of 16 for the cards it added after midnight** (third section): 11 cards, every figure right by hand. "Which states have the most battery storage" is given the US total (BW34); a region and a week's withdrawal of gas are given the Lower 48's level (BW35); a fifth rank, a named reactor and hours above a price are given the card's own figure (BW36).
   - **A fourth set of 20, two beside each of the ten stored cards Friday's page shows** (fourth section): on main, 10 are taken and all ten get the card back unchanged, three as the opposite of what was asked (the morning premium gets the evening premium; "where did curtailment fall" gets where it rose; "which state's output fell most" gets where it grew). The line "This card answers" says so; the sentence does not (BW37). One more reason not to type in the box on Friday.
-  - **In all, 104 questions put to the written answers with no model: no wrong number on any card.** The fault that recurs is a card taking a question that carries a word it has none for. Window 1 mended the rows on its branch within minutes of each reaching main, seen mended here (BW20, BW23, BW27 to BW31, BW33 to BW36); none of it has landed yet. Open at 00:41 UTC: BW32 (two published figures refused as "forecasts") and BW37.
+  - **A fifth set of 20, one word of a card's question turned** (fifth section): 10 cards, every figure right by hand. "How much gasoline was in US stocks" is answered with natural gas in storage (BW38); least gets most and lowest gets highest on six cards (BW39).
+  - **In all, 124 questions put to the written answers with no model: no wrong number on any card.** The fault that recurs is a card taking a question that carries a word it has none for. Window 1 mended the rows on its branch within minutes of each reaching main, seen mended here (BW20, BW23, BW27 to BW36); none of it has landed yet. Open at 00:49 UTC: BW37 to BW39.
 - **No fourth report niche:** none of the three cleared, so long-distance transmission was not run.
 
 ## Dollars

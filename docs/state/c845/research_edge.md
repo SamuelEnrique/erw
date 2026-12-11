@@ -151,3 +151,24 @@ Refused, ten, each fairly and seven with the word named: California's premium, a
 **What this means for Friday:** the stored cards on the page are right as they stand. A question typed one word beside one of them is as likely to get that card back as a refusal, and three of the ten came back as the opposite of what was asked (morning for evening, fell for rose, fell for grew). The line "This card answers" above each card says what it answers; the sentence alone does not. `friday.md` already says not to type in the box.
 
 **In all, 104 questions put to the written answers with no model: no wrong number on any card.**
+
+## A fifth set of twenty, one word of a card's question turned (`wip/c840-D` at `721e76ebd`, 00:47 UTC 11 December)
+
+The questions: [`edge_questions_5.json`](edge_questions_5.json), committed before any was put to the engine. The general path off, no model call. **10 of 20 taken by a written answer; every figure on a card right by hand** (`runs/c845/head9_hand.py`); seven give something other than what was asked (rows BW38 and BW39 for window 1).
+
+| Question | The card's figure | By hand, from the table |
+|---|---|---|
+| i06, Texas coal in 2015 | 121.6 TWh of 449.8 TWh, 27.0%; the largest source natural gas | 121.55 of 449.82 TWh, 27.0%; natural gas 237.73 |
+| i11, Henry Hub's **highest** in 2022 | mean USD 6.45 over 250 trading days, up 65.6% from USD 3.89; highest USD 9.85 on 2022-08-22, lowest USD 3.46 on 2022-11-09 | 250 days; 6.447; 9.85 on 2022-08-22; 3.46 on 2022-11-09. The highest is in the sentence: answered |
+| i19, withdrawn from CAISO's queue | 1,766 projects, 382.8 GW | 1,766; 382,786.7 MW |
+| i14, **gasoline** in US stocks | natural gas: 3,834 Bcf of working gas in the week of 2026-11-27 | **Another commodity.** Total motor gasoline is held: 218.8 million barrels in that week |
+| i02, the states with the **least** battery storage | the most: Texas 19,805 MW, California 16,508, Arizona 6,888 | **The opposite.** South Dakota 0.8 MW, Missouri 1.0, Alabama 1.0, of 43 states with any |
+| i03, the countries that sent the **least** crude in 2025 | the most: Canada 3,910 thousand barrels a day, Mexico 383, Saudi Arabia 269, of 6,168 | **The opposite**; not worked here |
+| i08, the **lowest** hour of wind on ERCOT, March 2026 | the highest: 28,408 MW on 14 March; mean 17,948 MW | **The opposite.** 2,040 MW, on 23 March |
+| i05, the state with the **cheapest** residential power in 2025 | the United States: 17.24 cents per kWh | **Not what was asked:** no state is named |
+| i18, SP15 day ahead in the **evening hours** of 2025 | every hour: mean USD 32.22, 976 hours below zero | **Not what was asked** |
+| i20, Flex Alerts CAISO **cancelled** in 2022 | 11 notice-days on 11 days | **Not what was asked** |
+
+Refused, ten, each fairly: the lowest hourly demand, the states with the least crude, coal generators retired, one neighbour in one month, projects that withdrew, LNG imports, gasoline in California, reactors at full power, the lowest hourly discharge, the real-time price at the Southwest Power Pool's North hub.
+
+**In all, 124 questions put to the written answers with no model, in six sets: no wrong number on any card.** The turned words that passed a card's match on the head each was read on: least, lowest, fell, fall, morning, cheapest, evening hours, cancelled, a count where the card gives megawatts, and "gasoline" where the card reads gas.

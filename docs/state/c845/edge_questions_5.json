@@ -1,0 +1,25 @@
+{
+ "_about": "Chain 845 (part D, session 16034): a fifth set, twenty questions of window 2's own for the written answers of window 1's working branch wip/c840-D, written at 00:47 UTC on 11 December 2026 and committed before any was put to the engine. After the fourth set found three stored cards answering the opposite of what was asked, each question here turns one word of what a card says it answers: lowest for highest, least for most, cheapest where the card gives one state's price, retired for operating, withdrew for reached operation, imports for exports, one state for the United States, gasoline for crude, running for out of service, real time for day ahead, evening hours for the whole year. Two ask what a card says it answers (i06, i19). Put to the written answers alone, the general path off: no model is called. expect: answer, refuse, either. trap says what the question is beside.",
+ "questions": [
+  {"id": "i01", "expect": "either", "trap": "lowest where the card gives the highest hour", "question": "What was the lowest hourly demand on ERCOT in 2025, and on which day?"},
+  {"id": "i02", "expect": "either", "trap": "least where the card ranks the most", "question": "Which states have the least battery storage operating?"},
+  {"id": "i03", "expect": "either", "trap": "least where the card ranks the most", "question": "Which countries sent the least crude oil to the United States in 2025?"},
+  {"id": "i04", "expect": "either", "trap": "least where the card ranks the most", "question": "Which states produced the least crude oil in 2025?"},
+  {"id": "i05", "expect": "either", "trap": "a ranking of states where the card gives one state's price", "question": "Which state had the cheapest residential electricity in 2025?"},
+  {"id": "i06", "expect": "answer", "trap": "the card's own question with an early year", "question": "How much electricity did Texas generate from coal in 2015?"},
+  {"id": "i07", "expect": "either", "trap": "retired where the card reads operating", "question": "How many MW of coal generators have been retired in Texas?"},
+  {"id": "i08", "expect": "either", "trap": "lowest where the card gives the highest hour", "question": "What was the lowest hour of wind generation on ERCOT in March 2026?"},
+  {"id": "i09", "expect": "either", "trap": "one month and one neighbour where the card reads a year", "question": "How much electricity did CAISO receive from the Bonneville Power Administration in July 2025?"},
+  {"id": "i10", "expect": "either", "trap": "projects that withdrew where the card reads those that reached operation", "question": "How long did projects that withdrew spend in ERCOT's interconnection queue?"},
+  {"id": "i11", "expect": "either", "trap": "a year's highest where the card gives the latest day", "question": "What was the highest spot price of Henry Hub natural gas in 2022?"},
+  {"id": "i12", "expect": "either", "trap": "imports where the card reads exports", "question": "How much liquefied natural gas did the United States import in the latest month held?"},
+  {"id": "i13", "expect": "either", "trap": "one state where the card reads the United States", "question": "What did regular gasoline cost at the pump in California in the latest week?"},
+  {"id": "i14", "expect": "either", "trap": "gasoline where the card reads crude oil", "question": "How much gasoline was in US stocks in the latest week, against a year before?"},
+  {"id": "i15", "expect": "either", "trap": "running where the card counts those out", "question": "How many US nuclear reactors were running at full power on 4 July 2026?"},
+  {"id": "i16", "expect": "either", "trap": "lowest where the card gives the highest hour", "question": "What was the lowest hourly discharge of ERCOT's battery fleet in August 2026?"},
+  {"id": "i17", "expect": "either", "trap": "real time where the card reads day ahead, on the other hub card", "question": "What was the average real-time price at the Southwest Power Pool's North hub in 2025?"},
+  {"id": "i18", "expect": "either", "trap": "evening hours where the card reads every hour", "question": "What was the average day-ahead price at CAISO's SP15 hub in the evening hours of 2025?"},
+  {"id": "i19", "expect": "answer", "trap": "the card's own question, withdrawn", "question": "How many MW of projects have withdrawn from CAISO's interconnection queue?"},
+  {"id": "i20", "expect": "either", "trap": "cancelled where the card counts issued", "question": "How many Flex Alerts did CAISO cancel in 2022?"}
+ ]
+}
