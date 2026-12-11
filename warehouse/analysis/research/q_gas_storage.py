@@ -11,6 +11,11 @@ Chain 840 (D2, window 2's row BW20): a question may name a week, as "the first (
 November 2025" (the report weeks dated in that month, in order) or by the report's own date ("the week of 7 November
 2025"); that week is then read the same way, against the same week of the years before it. A date that is not a report
 week held is refused, naming the nearest held.
+
+Chain 840 (D2, window 2's row BW35): the table also holds EIA's regions (East, Midwest, South Central, Mountain, Pacific,
+and South Central's salt and nonsalt fields); a question naming one reads that region's series. The week's net change is
+the week's level less the report week before it (7 days earlier), as EIA reports it: a fall is a net withdrawal, a rise a
+net injection. It is always computed, and leads the card when the question asks for it.
 """
 
 import os
@@ -25,7 +30,7 @@ TITLE = "US GAS IN STORAGE, THIS WEEK AGAINST THE PAST"
 ASKS = "How much working gas is in US storage in the latest week, against a year before and the five-year average?"
 MATCH = [("gas",), ("storage", "stored", "inventor", "stocks")]
 # chain 825 (the laptop's row FV7): the places and the measures this answer covers; a question naming another is refused (engine.pick)
-PLACES = {"lower 48"}
+PLACES = {"lower 48", "south central", "midwest", "east", "mountain", "pacific", "salt", "nonsalt"}
 COVERS = set()
 TAKES_QUESTION = True
 ANY_MONTH = True
@@ -65,19 +70,44 @@ def week_asked(question, held):
     return None
 TABLES = ["eia_gas_storage_weekly"]
 ENTITY = "eia:NW2_EPG0_SWO_R48_BCF"
+# chain 840 (BW35): the regions the table holds, longest name first so that "south central nonsalt" is not read as South Central
+REGIONS = [("south central nonsalt", "eia:NW2_EPG0_SNO_R33_BCF", "South Central nonsalt"),
+           ("south central non salt", "eia:NW2_EPG0_SNO_R33_BCF", "South Central nonsalt"),
+           ("south central salt", "eia:NW2_EPG0_SSO_R33_BCF", "South Central salt"),
+           ("south central", "eia:NW2_EPG0_SWO_R33_BCF", "South Central"), ("midwest", "eia:NW2_EPG0_SWO_R32_BCF", "Midwest"),
+           ("mountain", "eia:NW2_EPG0_SWO_R34_BCF", "Mountain"), ("pacific", "eia:NW2_EPG0_SWO_R35_BCF", "Pacific"),
+           ("east", "eia:NW2_EPG0_SWO_R31_BCF", "East")]
+CHANGE = re.compile(r"\b(withdr[a-z]*|inject[a-z]*|net change|change[ds]?|added|drawn|draw|build|pulled|put into)\b")
+
+
+def region_of(question):
+    q = " " + re.sub(r"[^a-z0-9 ]+", " ", (question or "").lower()) + " "
+    if re.search(r" non ?salt ", q):      # salt and nonsalt fields are South Central's alone, wherever the words stand
+        return "eia:NW2_EPG0_SNO_R33_BCF", "South Central nonsalt"
+    if " salt " in q:
+        return "eia:NW2_EPG0_SSO_R33_BCF", "South Central salt"
+    for words, ent, label in REGIONS:
+        if f" {words} " in q:
+            return ent, label
+    return ENTITY, "Lower 48"
 CSV_NAME = "erw_2026_research_gas_storage_week.csv"
 
 
 def compute(in_dir=None, question=None):
-    d = read_table("eia_gas_storage_weekly", in_dir, keep=lambda c: (c["entity"] == ENTITY) & (c["variable"] == "working_gas"))
+    ent, region = region_of(question)
+    d = read_table("eia_gas_storage_weekly", in_dir, keep=lambda c: (c["entity"] == ent) & (c["variable"] == "working_gas"))
     if d.empty:
-        raise NoData("no Lower 48 working gas rows")
+        raise NoData(f"no {region} working gas rows")
     d["day"] = d["ts_utc"].str[:10]
     by = {r["day"]: (float(r["value"]), r["retrieved_at"]) for _, r in d.iterrows()}
     asked = week_asked(question, set(by))
     last = asked or max(by)
     t = pd.Timestamp(last)
     rows = [{"role": "latest", "week": last, "years_before": 0, "working_gas_bcf": by[last][0], "table": TABLES[0], "read": by[last][1]}]
+    prev = (t - pd.Timedelta(days=7)).strftime("%Y-%m-%d")
+    if prev not in by:
+        raise NoData(f"the report week before {last} ({prev}) is not held, so the week's change is not given")
+    rows.append({"role": "week_before", "week": prev, "years_before": None, "working_gas_bcf": by[prev][0], "table": TABLES[0], "read": by[prev][1]})
     for k in range(1, 6):
         wk = (t - pd.Timedelta(days=364 * k)).strftime("%Y-%m-%d")
         v = by.get(wk)
@@ -85,9 +115,14 @@ def compute(in_dir=None, question=None):
                      "table": TABLES[0], "read": None if v is None else v[1]})
     for w in sorted(x for x in by if x > (t - pd.Timedelta(days=364 * 2)).strftime("%Y-%m-%d") and x < last):      # the chart's two years
         rows.append({"role": "chart", "week": w, "years_before": None, "working_gas_bcf": by[w][0], "table": TABLES[0], "read": by[w][1]})
-    return rows, {"tables": [table_line(t_, in_dir) for t_ in TABLES], "asked": asked,
-                  "asks": (f"How much working gas was in Lower 48 storage in the report week of {asked}, against a year before and the five-year average?"
-                           if asked else ASKS)}
+    for r in rows:
+        r["region"] = region
+    change = bool(CHANGE.search((question or "").lower()))
+    where = "Lower 48 storage" if region == "Lower 48" else f"storage in EIA's {region} region"
+    return rows, {"tables": [table_line(t_, in_dir) for t_ in TABLES], "asked": asked, "region": region, "where": where, "change": change,
+                  "asks": (f"How much working gas was in {where} in the report week of {asked}, and how much did it change that week, against a year before and the five-year average?"
+                           if asked else (ASKS if region == "Lower 48" and not change else
+                                          f"How much working gas is in {where} in the latest week, and how much did it change that week, against a year before and the five-year average?"))}
 
 
 def numbers(rows):
@@ -95,6 +130,10 @@ def numbers(rows):
     before = sorted((r for r in rows if r["role"] == "same_week_before"), key=lambda r: r["years_before"])
     out = {"latest_week": latest["week"], "latest_bcf": latest["working_gas_bcf"], "year_before_week": before[0]["week"],
            "year_before_bcf": before[0]["working_gas_bcf"]}
+    wb = next((r for r in rows if r["role"] == "week_before"), None)
+    if wb is not None:
+        out["week_before_bcf"] = wb["working_gas_bcf"]
+        out["week_change_bcf"] = round(latest["working_gas_bcf"] - wb["working_gas_bcf"], 3)
     a = out["year_before_bcf"]
     out["vs_year_before_bcf"] = round(out["latest_bcf"] - a, 3) if a is not None else None
     out["vs_year_before_pct"] = round((out["latest_bcf"] - a) / a * 100, 2) if a else None
@@ -108,17 +147,27 @@ def numbers(rows):
 
 def card(rows, meta, n):
     above = lambda x: "above" if x >= 0 else "below"      # noqa: E731
-    sub = (f"Working gas in Lower 48 storage was {fmt(n['latest_bcf'], 0)} billion cubic feet in the week of {n['latest_week']}, "
-           f"{fmt(abs(n['vs_year_before_pct']), 1)}% {above(n['vs_year_before_pct'])} a year before and "
-           f"{fmt(abs(n['vs_five_year_pct']), 1)}% {above(n['vs_five_year_pct'])} the five-year average")
+    where = meta.get("where", "Lower 48 storage")
+    wc = n.get("week_change_bcf")
+    moved = (f"a net withdrawal of {fmt(abs(wc), 0)} Bcf" if wc < 0 else f"a net injection of {fmt(wc, 0)} Bcf" if wc > 0 else "no net change") if wc is not None else None
+    if meta.get("change") and moved:
+        sub = (f"In the week of {n['latest_week']}, working gas in {where} fell from {fmt(n['week_before_bcf'], 0)} to {fmt(n['latest_bcf'], 0)} billion cubic feet, "
+               f"{moved}" if wc < 0 else
+               f"In the week of {n['latest_week']}, working gas in {where} went from {fmt(n['week_before_bcf'], 0)} to {fmt(n['latest_bcf'], 0)} billion cubic feet, {moved}")
+    else:
+        sub = (f"Working gas in {where} was {fmt(n['latest_bcf'], 0)} billion cubic feet in the week of {n['latest_week']}, "
+               f"{fmt(abs(n['vs_year_before_pct']), 1)}% {above(n['vs_year_before_pct'])} a year before and "
+               f"{fmt(abs(n['vs_five_year_pct']), 1)}% {above(n['vs_five_year_pct'])} the five-year average")
     why = (f"EIA's weekly storage report: {fmt(n['latest_bcf'], 0)} Bcf on {n['latest_week']}, {fmt(n['year_before_bcf'], 0)} Bcf on "
            f"{n['year_before_week']} ({fmt(n['vs_year_before_bcf'], 0)} Bcf), and a five-year average of {fmt(n['five_year_avg_bcf'], 0)} Bcf for "
            f"the same week of the five years before ({fmt(n['vs_five_year_bcf'], 0)} Bcf). The average is the plain mean of those five weeks "
-           "as the table holds them; EIA computes its own, which can differ slightly.")
+           "as the table holds them; EIA computes its own, which can differ slightly."
+           + (f" The week's change is the level less the report week before ({fmt(n['week_before_bcf'], 0)} Bcf): {moved}." if moved else "")
+           + ("" if where == "Lower 48 storage" else f" The region is EIA's {meta['region']} region, one series of the same report."))
     ch = sorted([r for r in rows if r["role"] in ("chart", "latest")], key=lambda r: r["week"])
     ch = ch[::-1][::8][::-1]     # chain 840 (row BW1): every eighth week back from the latest, so the axis labels do not touch
     chart = {"kind": "bars_free", "x": [r["week"] for r in ch], "x_label": "Report week",
-             "series": [{"name": "Working gas in Lower 48 storage, Bcf", "type": "line", "unit": "Bcf", "values": [r["working_gas_bcf"] for r in ch]}],
+             "series": [{"name": f"Working gas in {where}, Bcf", "type": "line", "unit": "Bcf", "values": [r["working_gas_bcf"] for r in ch]}],
              "y_left_label": "billion cubic feet", "decimals": 0}
     return {"title": TITLE, "subtitle": sub, "why": why, "chart": chart,
             "callouts": [callout("Working gas, the same week", n["year_before_week"], f"{fmt(n['year_before_bcf'], 0)} Bcf", n["latest_week"], f"{fmt(n['latest_bcf'], 0)} Bcf"),
@@ -142,6 +191,9 @@ print("year_before_bcf=%%.3f" %% year)
 print("vs_year_before_pct=%%.2f" %% ((latest - year) / year * 100))
 print("five_year_avg_bcf=%%.3f" %% avg)
 print("vs_five_year_pct=%%.2f" %% ((latest - avg) / avg * 100))
+wb = d.loc[d["role"] == "week_before", "working_gas_bcf"].iloc[0]
+print("week_before_bcf=%%.3f" %% wb)
+print("week_change_bcf=%%.3f" %% (latest - wb))
 ''' % CSV_NAME
 
 

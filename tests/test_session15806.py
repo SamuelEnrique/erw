@@ -535,6 +535,24 @@ class Bw34(unittest.TestCase):
             self.assertNotIn("of 1 MW or more)", open(os.path.join(here, f), encoding="utf-8").read(), f)
 
 
+class Bw35(unittest.TestCase):
+    """Chain 840 (D2, window 2's row BW35): the gas storage card reads the region named and says the week's net change."""
+
+    def test_region_and_change(self):
+        import q_gas_storage as g
+        self.assertEqual(g.region_of("How much working gas was in the South Central region?")[1], "South Central")
+        self.assertEqual(g.region_of("salt cavern storage in South Central")[1], "South Central salt")
+        self.assertEqual(g.region_of("nonsalt storage")[1], "South Central nonsalt")
+        self.assertEqual(g.region_of("How much gas is in US storage?")[1], "Lower 48")
+        rows = [{"role": "latest", "week": "2026-01-16", "years_before": 0, "working_gas_bcf": 3054.0},
+                {"role": "week_before", "week": "2026-01-09", "years_before": None, "working_gas_bcf": 3174.0}]
+        rows += [{"role": "same_week_before", "week": f"20{25 - k}-01-16", "years_before": k + 1, "working_gas_bcf": 3000.0} for k in range(5)]
+        n = g.numbers(rows)
+        self.assertEqual(n["week_change_bcf"], -120.0)
+        c = g.card(rows, {"where": "Lower 48 storage", "region": "Lower 48", "change": True}, n)
+        self.assertIn("a net withdrawal of 120 Bcf", c["subtitle"])
+
+
 class Lng(unittest.TestCase):
     def test_eias_total_not_the_terminals_sum(self):
         import engine
