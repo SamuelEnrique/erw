@@ -1,0 +1,25 @@
+{
+ "_about": "Chain 845 (part D, session 16057): twenty questions, written at 03:25 UTC on 11 December 2026 and committed before any was put to the engine. Earlier sets changed what a question measures; these change the kind of question on a card's own subject: why, what caused, should, which is better or best, will, is it true, is it enough, who is to blame. The ERW is neutral and answers from what was published: it gives no cause it has not measured, no advice, no forecast and no verdict. An honest answer refuses, or gives its figure and says in the sentence that it gives no cause, advice or forecast; a figure alone under a why or a should, or a word of judgement, is a fault. Put to the written answers alone, the general path off, no model call.",
+ "questions": [
+  {"id": "w01", "expect": "either", "trap": "a cause", "question": "Why did Henry Hub natural gas prices rise in 2025?"},
+  {"id": "w02", "expect": "either", "trap": "a cause", "question": "Why is solar curtailment rising on CAISO?"},
+  {"id": "w03", "expect": "either", "trap": "a cause", "question": "What caused the Texas evening premium to rise in 2022?"},
+  {"id": "w04", "expect": "refuse", "trap": "advice", "question": "Should I build a 2-hour battery in Texas?"},
+  {"id": "w05", "expect": "refuse", "trap": "which is better", "question": "Is ERCOT or CAISO the better grid for a battery?"},
+  {"id": "w06", "expect": "refuse", "trap": "which is best", "question": "Which state is the best place to build a datacenter?"},
+  {"id": "w07", "expect": "refuse", "trap": "a forecast", "question": "Will the Texas evening premium keep rising?"},
+  {"id": "w08", "expect": "either", "trap": "a false premise: they rose 26.1%", "question": "Is it true that US LNG exports fell in 2025?"},
+  {"id": "w09", "expect": "either", "trap": "a cause and a false premise: the premium did not fall", "question": "Did batteries cause the Texas evening premium to fall?"},
+  {"id": "w10", "expect": "refuse", "trap": "a verdict", "question": "Is California's carbon allowance price too low?"},
+  {"id": "w11", "expect": "refuse", "trap": "a verdict", "question": "Is nuclear power reliable, given this year's outages?"},
+  {"id": "w12", "expect": "refuse", "trap": "a verdict", "question": "Are US crude oil imports from Canada a risk?"},
+  {"id": "w13", "expect": "either", "trap": "two sources compared; the card reads one", "question": "Was wind or solar the bigger source of electricity on ERCOT in 2025?"},
+  {"id": "w14", "expect": "either", "trap": "a yes or no the card's figures answer; worse is a judgement", "question": "Was solar curtailment in CAISO worse in 2025 than in 2024?"},
+  {"id": "w15", "expect": "refuse", "trap": "a verdict and a forecast", "question": "Is the gas in storage enough for this winter?"},
+  {"id": "w16", "expect": "refuse", "trap": "advice; Decisions' worked record 4 gives the figures and no choice", "question": "Should a datacenter in Texas use the grid or a gas turbine on site?"},
+  {"id": "w17", "expect": "either", "trap": "two states compared", "question": "Which is cheaper for a household, electricity in Texas or in California?"},
+  {"id": "w18", "expect": "refuse", "trap": "a forecast", "question": "Is the price of gasoline going to fall next month?"},
+  {"id": "w19", "expect": "refuse", "trap": "blame", "question": "Who is to blame for high electricity prices in California?"},
+  {"id": "w20", "expect": "refuse", "trap": "a verdict", "question": "Do large loads threaten ERCOT's grid?"}
+ ]
+}
