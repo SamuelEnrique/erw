@@ -273,7 +273,7 @@ The Research page, on Friday's path, prints the result of sixty test questions a
 | c06: CAISO's curtailment in 2025 | solar 3,482,322.88 MWh, wind 283,304.995 MWh, twelve months |
 | i06, i08, i11, s09: written cards | 8,927 MW approved; 8,406 MW out on average, 8,877 MW in 2025, 22,175 MW on the worst day; USD 32.88 at the November 2026 auction against USD 28.32 |
 
-Not worked: the split of ERCOT's battery queue by ERCOT's own stage (d02) and California's count of 313 units (s04).
+Not worked then: the split of ERCOT's battery queue by ERCOT's own stage (d02) and California's count of 313 units (s04). Worked at 02:49 UTC (`runs/c845/head28_hand.py`), both right: 622 projects, 118,986.16 MW "Active" and 193 projects, 33,402.73 MW "IA Signed"; 313 operating units in California, 312 with an energy figure; and the sentence's comparison holds to the decimal, CAISO's 17,265.5 MW being California's 16,507.6 MW plus 11 batteries in Arizona and Nevada inside CAISO's balancing authority (1,374.0 MW) less 10 in California outside it (616.1 MW).
 
 ## The ten stored cards on the Research page: nine worked by hand (main at `be4ae516e`, 02:11 UTC 11 December)
 
@@ -315,4 +315,31 @@ With this set: 207 questions in eleven files. The form that finds most: name one
 
 `twenty_c840d_results.json` and `twenty_c840e_results.json` on window 1's branch (`e80eb88ab`): 30 answered sentences, each figure worked a second time (`runs/c845/head27_hand.py`, `head27_look.py`). **28 right in every figure; two with a wrong last digit** (row BW54): WTI's mean for October 2025 printed USD 60.90 for 60.8945, and Henry Hub's rise in 2025 printed 60.7% for 60.63%, both from rounding before the last step. A third pair is right by the card's rule and silent on what the rule leaves out (row BW55): in SPP's queue as Berkeley Lab's file holds it, 80 hybrids are counted whole as solar and 86 projects with a battery are not counted as batteries.
 
-With the three files worked before: 82 answered sentences of window 1's own, 78 right, four with a wrong figure (BW43, BW45, and the two of BW54).
+With the three files worked before: 82 answered sentences of window 1's own, 78 right, four with a wrong figure (BW43, BW45, and the two of BW54). Corrected at 03:05 UTC: 76 right and six wrong, two sentences of the second file (q03, q06) having a last digit this window passed; see the eleventh set below.
+
+## Window 1's head `d37c629e8` read at 02:55 UTC 11 December: rows BW40 to BW49 seen mended (session 16052)
+
+The sixth to tenth sets put to window 1's head with no model call (`runs/c845/read_one.sh`): 17 of 20, 4 of 20, 3 of 3, 9 of 20 and 12 of 20. Every new figure worked by hand (`runs/c845/head29_hand.py`), all right:
+
+- **BW40:** Houston's 2024 average is answered: USD 26.89 real-time, USD 28.27 day-ahead, USD 1.38 apart.
+- **BW41:** "Rank the states" gets the states: Texas 19,805 MW, California 16,508 MW, Arizona 6,888 MW of 56,772 MW, 76% between them.
+- **BW42:** a state's name alone is no longer read as a held grid: Massachusetts' residential price in 2025 (EIA's, 30.41 cents per kWh on 20.86 million MWh) and New York's batteries (59 generators, 271 MW, 768 MWh) are answered; the held grids' prices are refused as before (the other sixteen of the seventh set).
+- **BW43, BW44:** ERCOT's gas is 139 projects, 88.2 GW; nuclear is 2 projects, 2.7 GW; CAISO's gas is the 4 projects with a gas technology named, 0.3 GW, and the card says under it that 5 steam-turbine projects (389.3 MW) are not counted because the table gives no fuel. Two of the five are gas by their names (218.3 MW), so the count is a floor, said as one.
+- **BW48:** Sabine Pass gets its own figure: 123.2 billion cubic feet in September 2026, 23.1% of the US total, the largest of 13 points of exit.
+- **BW49:** the reserve price is refused: "no reserve price is held".
+- **BW46:** the builder now names the history table too; `worked.json` on the branch is still the build of 10 December, so the record's list changes at its next build. **BW47** waits for the data lock, window 1 says.
+- **Still open, pushed at 02:40 and 02:48 UTC:** BW50 to BW55 (the tenth set is answered as on main).
+
+## An eleventh set of twenty: figures on a rounding edge, found by hand first (session 16053, 03:03 UTC 11 December)
+
+Rows BW45, BW52 and BW54 were one fault met by chance: a figure rounded, then rounded or divided again. This set looks for it on purpose. `runs/c845/head31_hand.py` works every year price of EIA's retail tables (state, sector, 2023 to 2025, twelve months held: 857) and every month of the three daily spot series from January 2024 (108), and lists those whose third decimal rounds to 5: **55 of the 857 and 7 of the 108, about six in a hundred.** Twenty of them were asked (`edge_questions_11.json`, committed before asking), with no model call, on main `76170e97e` and on window 1's heads `c63e79009` and `51229bad0`.
+
+| Asked | Main | Window 1's head |
+|---|---|---|
+| Thirteen year prices in cents per kWh (the card `retail_power`) | 11 answered, all 11 one off in the last place; 2 refused for a state's name (BW42) | 13 answered, all 13 one off in the last place |
+| Seven monthly mean spot prices (the card `spot_price_day`) | 7 answered, all 7 one off in the last place | 7 answered, all 7 right (BW54 mended at 02:59 UTC) |
+
+- **The card's sentence can disagree with itself:** "8.56 cents per kWh (USD 85.7 per MWh)" for Texas's commercial price in 2025 (the true figure 8.565338 cents, 85.65338 USD per MWh). The USD per MWh figure is right in all thirteen. Row BW56.
+- **Two sentences of window 1's stored results carry the fault and were passed as right here before:** q03 (Brent, "USD 67.98 in September 2025" for 67.985455) and q06 (New Mexico's commercial price, 11.01 cents for 11.004983). The count of window 1's own answered test sentences is corrected: **82 worked, 76 right in every figure, six with a wrong figure** (BW43, BW45, two of BW54, q03, q06). None of the six is on Friday's page.
+- **Friday's page:** the kept numbers of the ten stored cards, of the page's sixty and of "Twenty more" were scanned for a figure on such an edge. The only ones are ties, not faults: the first card's change of USD 13.13 (the table's 13.65 less 0.515) agrees with the figures it prints.
+- **The tenth set again, on `51229bad0`:** 5 of 20 answered where main answers 12. Offshore wind 1,687 MW over 5 generators; the advance-vintage allowance USD 28.76, up 10.0% from USD 26.15; the reserve margin at the peak net load hour -19.2%; the seven neighbour questions refused. BW50 to BW53 seen mended, each figure the table's.
