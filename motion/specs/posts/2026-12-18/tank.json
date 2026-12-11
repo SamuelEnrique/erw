@@ -1,0 +1,164 @@
+{
+ "id": "tank",
+ "kind": "bars",
+ "frames": 300,
+ "title": "Filling up for the drive home costs about $52, nearly $8 more than a year ago",
+ "titleLines": 3,
+ "source": "Source: EIA, Gasoline and Diesel Fuel Update, via ERW (eia_retail_fuel_prices). US average price of regular gasoline, the week of 4 to 10 December each year, times 15 gallons. Not adjusted for inflation.",
+ "lead": 2,
+ "yMax": 60,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "$0"
+  },
+  {
+   "v": 20,
+   "label": "$20"
+  },
+  {
+   "v": 40,
+   "label": "$40"
+  },
+  {
+   "v": 60,
+   "label": "$60"
+  }
+ ],
+ "ticker": {
+  "prefix": "$",
+  "decimals": 0,
+  "suffix": "",
+  "series": 0,
+  "words": "for 15 gallons of regular gasoline\nin the same week of December"
+ },
+ "rows": [
+  {
+   "label": "2016",
+   "name": "the week of 5 Dec 2016",
+   "value": 33.12,
+   "display": "$33",
+   "tone": "mark",
+   "tick": true
+  },
+  {
+   "label": "2017",
+   "name": "the week of 4 Dec 2017",
+   "value": 37.5,
+   "display": "$38",
+   "tone": "mark",
+   "tick": true
+  },
+  {
+   "label": "2018",
+   "name": "the week of 10 Dec 2018",
+   "value": 36.31,
+   "display": "$36",
+   "tone": "mark",
+   "tick": true
+  },
+  {
+   "label": "2019",
+   "name": "the week of 9 Dec 2019",
+   "value": 38.41,
+   "display": "$38",
+   "tone": "mark",
+   "tick": true
+  },
+  {
+   "label": "2020",
+   "name": "the week of 7 Dec 2020",
+   "value": 32.34,
+   "display": "$32",
+   "tone": "mark",
+   "tick": true
+  },
+  {
+   "label": "2021",
+   "name": "the week of 6 Dec 2021",
+   "value": 50.12,
+   "display": "$50",
+   "tone": "mark",
+   "tick": true
+  },
+  {
+   "label": "2022",
+   "name": "the week of 5 Dec 2022",
+   "value": 50.85,
+   "display": "$51",
+   "tone": "mark",
+   "tick": true
+  },
+  {
+   "label": "2023",
+   "name": "the week of 4 Dec 2023",
+   "value": 48.46,
+   "display": "$48",
+   "tone": "mark",
+   "tick": true
+  },
+  {
+   "label": "2024",
+   "name": "the week of 9 Dec 2024",
+   "value": 45.12,
+   "display": "$45",
+   "tone": "mark",
+   "tick": true
+  },
+  {
+   "label": "2025",
+   "name": "the week of 8 Dec 2025",
+   "value": 44.1,
+   "display": "$44",
+   "tone": "mark",
+   "tick": true
+  },
+  {
+   "label": "2026",
+   "name": "the week of 7 Dec 2026",
+   "value": 51.96,
+   "display": "$52",
+   "tone": "cardinal",
+   "tick": true
+  }
+ ],
+ "shapes": {
+  "ig": {
+   "yMax": 52.5,
+   "yTicks": [
+    {
+     "v": 0,
+     "label": "$0"
+    },
+    {
+     "v": 25,
+     "label": "$25"
+    },
+    {
+     "v": 50,
+     "label": "$50"
+    }
+   ],
+   "safeTop": 0,
+   "safeBottom": 140,
+   "scale": 1.15,
+   "titleLines": 3,
+   "tickerScale": 1.1,
+   "ticker": {
+    "prefix": "$",
+    "decimals": 0,
+    "suffix": "",
+    "series": 0,
+    "words": "for 15 gallons of regular\ngasoline, the same week\nof December"
+   }
+  }
+ },
+ "facts": {
+  "fill_2026": 51.96,
+  "fill_2025": 44.1,
+  "more": 7.86,
+  "price_2026": 3.464,
+  "price_2025": 2.94,
+  "highest_year": 2026
+ }
+}

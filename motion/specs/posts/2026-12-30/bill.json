@@ -1,0 +1,168 @@
+{
+ "id": "bill",
+ "kind": "bars",
+ "frames": 300,
+ "title": "The average US home now pays $160 a month for electricity, 32% more than five years ago",
+ "titleLines": 3,
+ "source": "Source: EIA Form 861M, via ERW (eia_retail_electricity_prices, eia_retail_sales_monthly). Residential revenue a customer, US, the 12 months to September of each year. Not adjusted for inflation.",
+ "lead": 2,
+ "yMax": 180,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "$0"
+  },
+  {
+   "v": 50,
+   "label": "$50"
+  },
+  {
+   "v": 100,
+   "label": "$100"
+  },
+  {
+   "v": 150,
+   "label": "$150"
+  }
+ ],
+ "ticker": {
+  "prefix": "$",
+  "decimals": 0,
+  "suffix": "",
+  "series": 0,
+  "words": "a month: the average home's\nelectricity bill, 12 months to September"
+ },
+ "rows": [
+  {
+   "label": "2016",
+   "name": "October 2015 to September 2016",
+   "value": 112.04,
+   "display": "$112",
+   "tone": "mark",
+   "tick": true
+  },
+  {
+   "label": "2017",
+   "name": "October 2016 to September 2017",
+   "value": 110.91,
+   "display": "$111",
+   "tone": "mark",
+   "tick": true
+  },
+  {
+   "label": "2018",
+   "name": "October 2017 to September 2018",
+   "value": 117.03,
+   "display": "$117",
+   "tone": "mark",
+   "tick": true
+  },
+  {
+   "label": "2019",
+   "name": "October 2018 to September 2019",
+   "value": 115.75,
+   "display": "$116",
+   "tone": "mark",
+   "tick": true
+  },
+  {
+   "label": "2020",
+   "name": "October 2019 to September 2020",
+   "value": 116.65,
+   "display": "$117",
+   "tone": "mark",
+   "tick": true
+  },
+  {
+   "label": "2021",
+   "name": "October 2020 to September 2021",
+   "value": 120.87,
+   "display": "$121",
+   "tone": "mark",
+   "tick": true
+  },
+  {
+   "label": "2022",
+   "name": "October 2021 to September 2022",
+   "value": 131.55,
+   "display": "$132",
+   "tone": "mark",
+   "tick": true
+  },
+  {
+   "label": "2023",
+   "name": "October 2022 to September 2023",
+   "value": 136.78,
+   "display": "$137",
+   "tone": "mark",
+   "tick": true
+  },
+  {
+   "label": "2024",
+   "name": "October 2023 to September 2024",
+   "value": 140.93,
+   "display": "$141",
+   "tone": "mark",
+   "tick": true
+  },
+  {
+   "label": "2025",
+   "name": "October 2024 to September 2025",
+   "value": 148.53,
+   "display": "$149",
+   "tone": "mark",
+   "tick": true
+  },
+  {
+   "label": "2026",
+   "name": "October 2025 to September 2026",
+   "value": 159.76,
+   "display": "$160",
+   "tone": "cardinal",
+   "tick": true
+  }
+ ],
+ "shapes": {
+  "ig": {
+   "yMax": 165,
+   "yTicks": [
+    {
+     "v": 0,
+     "label": "$0"
+    },
+    {
+     "v": 50,
+     "label": "$50"
+    },
+    {
+     "v": 100,
+     "label": "$100"
+    },
+    {
+     "v": 150,
+     "label": "$150"
+    }
+   ],
+   "safeTop": 0,
+   "safeBottom": 140,
+   "scale": 1.15,
+   "titleLines": 4,
+   "tickerScale": 1.1,
+   "ticker": {
+    "prefix": "$",
+    "decimals": 0,
+    "suffix": "",
+    "series": 0,
+    "words": "a month: the average\nhome's electricity bill,\n12 months to September"
+   }
+  }
+ },
+ "facts": {
+  "bill_2026": 159.76,
+  "bill_2025": 148.53,
+  "bill_2021": 120.87,
+  "up_one_year": 11.23,
+  "ratio_2021": 1.3218,
+  "a_year_2026": 1917.13
+ }
+}

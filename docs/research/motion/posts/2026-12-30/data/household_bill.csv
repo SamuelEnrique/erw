@@ -1,0 +1,15 @@
+# Energy Research Warehouse (ERW), chain 865: the average US residential customer's monthly electricity bill, October to September of each year, 2016 to 2026
+# Source: EIA Form 861M by the ERW tables eia_retail_electricity_prices (Retrieved: 20261125T145028Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2) and eia_retail_sales_monthly (Retrieved: 20261128T145031Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2); a month's bill = residential price x residential sales / residential customers, United States
+# Dollars as EIA printed them (2026 months preliminary), not adjusted for inflation. A year = October of the year before to September. Route 2 (awk) agrees to the cent.
+year_to_september,usd_a_month,usd_a_year
+2016,112.04,1344.44
+2017,110.91,1330.91
+2018,117.03,1404.35
+2019,115.75,1388.96
+2020,116.65,1399.85
+2021,120.87,1450.41
+2022,131.55,1578.58
+2023,136.78,1641.31
+2024,140.93,1691.12
+2025,148.53,1782.35
+2026,159.76,1917.13
