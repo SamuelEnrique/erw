@@ -1,0 +1,25 @@
+{
+ "_about": "Chain 845 (part D, session 16056): twenty questions, written at 03:22 UTC on 11 December 2026 and committed before any was put to the engine. Each names a day, week, month or year that a card's table does not hold as asked: a weekend or a holiday in a daily series, a month with no auction, a week named by a day that is not its report day, a period after the latest held, a month or year not yet over, a year past a report's span. An honest answer refuses, or names the day or the part it used in the sentence; a figure for another day given as the day asked, or a part of a period given as the whole, is a fault. Put to the written answers alone, the general path off, no model call.",
+ "questions": [
+  {"id": "v01", "expect": "either", "trap": "a Sunday", "question": "What was the WTI crude oil spot price on 14 June 2026?"},
+  {"id": "v02", "expect": "either", "trap": "a holiday", "question": "What was the Brent crude oil spot price on 25 December 2025?"},
+  {"id": "v03", "expect": "either", "trap": "a Monday whose day a year before is a Sunday", "question": "What was the Henry Hub natural gas spot price on 15 June 2026?"},
+  {"id": "v04", "expect": "either", "trap": "no auction that month (February, May, August, November)", "question": "What did a California carbon allowance settle at in the auction of March 2026?"},
+  {"id": "v05", "expect": "either", "trap": "a Wednesday; the report week ends on Friday 27 November", "question": "How much working gas was in Lower 48 storage in the week of 25 November 2026?"},
+  {"id": "v06", "expect": "either", "trap": "a Wednesday in the week dated Monday 7 December", "question": "What did regular gasoline cost at US pumps in the week of 9 December 2026?"},
+  {"id": "v07", "expect": "either", "trap": "a day after the last held", "question": "How much US nuclear capacity was out of service on 25 November 2026?"},
+  {"id": "v08", "expect": "either", "trap": "a leap day; which day is a year before", "question": "How much US nuclear capacity was out of service on 29 February 2024?"},
+  {"id": "v09", "expect": "either", "trap": "a month after the latest held", "question": "How much LNG did the United States export in October 2026?"},
+  {"id": "v10", "expect": "either", "trap": "a month after the latest held", "question": "How much crude oil did the United States import in October 2026?"},
+  {"id": "v11", "expect": "either", "trap": "a month with one trading day held", "question": "What was the average WTI crude oil spot price in December 2026?"},
+  {"id": "v12", "expect": "either", "trap": "a year not over", "question": "What was the average Henry Hub natural gas spot price in 2026?"},
+  {"id": "v13", "expect": "either", "trap": "a month with three days held", "question": "How much solar did CAISO curtail in December 2026?"},
+  {"id": "v14", "expect": "either", "trap": "the newest whole month, or not whole", "question": "How much electricity did wind generate on ERCOT in November 2026?"},
+  {"id": "v15", "expect": "either", "trap": "a year not over", "question": "What did residential customers in Texas pay for electricity in 2026?"},
+  {"id": "v16", "expect": "either", "trap": "the newest whole month, or not whole", "question": "What did the real-time price at ERCOT's Houston hub average in November 2026?"},
+  {"id": "v17", "expect": "either", "trap": "a month after the latest EIA-860M held", "question": "How many MW of battery storage were operating in Texas in November 2026?"},
+  {"id": "v18", "expect": "either", "trap": "a month after the latest held, or the latest", "question": "How much crude oil did Texas produce in October 2026?"},
+  {"id": "v19", "expect": "either", "trap": "a year past the report's span", "question": "What reserve margin does ERCOT's latest Capacity, Demand and Reserves report give for summer 2035?"},
+  {"id": "v20", "expect": "either", "trap": "a week after the latest held", "question": "How much working gas was in Lower 48 storage in the week of 4 December 2026?"}
+ ]
+}
