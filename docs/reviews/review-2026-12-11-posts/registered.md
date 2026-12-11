@@ -55,3 +55,23 @@ Each section is committed before the readers it names are started. Nothing in a 
 **The batch.** `batchV.md`, key `batchV_key.txt`: the four survivors to be filmed or offered as posts (lights M9 and the price map M3 unchanged; gasoline and Easter as mended above), the two positive controls in round K's words, and two negative controls, the batteries and the gasoline posts of 10 December (as in chain 865's rounds 3 to 5). Three draws of three fresh readers, `prompts.md` unchanged.
 
 **Valid** when both positive controls pass at least two R4 draws and both negative controls pass at most one. **Registered now, because the queue control has failed two of this chain's last three rounds on one phrase:** if the queue control alone fails and every other control holds (Thanksgiving at least two draws, both negatives at most one), the round is reported as "valid but for the queue", and a candidate that passes at least two R4 draws here, and passed at least two in round M, with no true fault left standing, is offered as a survivor with that caveat written beside it. If any other control fails, nothing is called a survivor.
+
+## Round W: the four survivors with their video lines as the films are built (session 17403, 11 December 2026, 21:22 UTC (first written as 21:25, corrected), registered before any reader of round W)
+
+**Why.** Three of the four films could not be built as their posts' video line, read in rounds M and V, described (`../review-2026-12-11-posts.md`, part C): gasoline is two panels, the lights are a map, Easter is one year's line. The video lines are rewritten to say what the films show; the post words are round V's, unchanged. The map's line now says the order its tiles fill in.
+
+**The batch.** `batchW.md`, key `batchW_key.txt`: the four, both positive controls and both negative controls of round V, in a new order. Three draws of three fresh readers, `prompts.md` unchanged.
+
+**Valid** as round V: both positive controls at least two R4 draws and both negative controls at most one; if the queue alone fails and every other control holds, "valid but for the queue".
+
+**Reading.** A survivor of round V stays a survivor with its new video line when it passes at least two R4 draws here and no new true fault is named against the line. One that passes fewer is reported with both rounds, and its video line goes back to the editor; the film is not changed to fit an old line.
+
+## Round X: gasoline mended (session 17403, 11 December 2026, 21:26 UTC, registered after round W was scored and before any reader of round X)
+
+**Round W, read before this was written** (`roundW/score.txt`): valid but for the queue (Thanksgiving 3, the two negative controls 0 each, the queue 0: in all three draws the outsider could not say what "capacity that asked to connect to the grid" means). With their video lines as built: Easter 2 draws, the price map 3, the lights 3, gasoline 3. All four keep their place.
+
+**Faults in round W, checked.** Gasoline: one reader doubted that 2014 had a four-week fall that steep. True as words: the spell's three weeks end 29 December 2014, 5 January 2015 and 12 January 2015 (`2026-12-14/data/gas_weekly.csv` on the branch), and the film named it 2015 while the post said 2014. Both now say the winter of 2014 to 2015 (the film "2014-15"). One reader said the post stops at 30 November and does not say what gas costs now: true, and the newest week ($3.464, 7 December) is added. That listing 2008 and 2020 hints at a crash (4 readers): the post says the fall followed a climb and claims no cause; the ERW holds no cause to add; not mended. Easter (rooftop panels given without a figure; any mild Sunday would do): already worded as a spring Sunday; not mended. The map (no Ohio; nominal; Connecticut's cause): Ohio is on the map, the post says nominal, no cause is claimed; not mended. The lights: none named.
+
+**The batch.** `batchX.md`, key `batchX_key.txt`: round W's eight in a new order, the gasoline post's words mended as above, nothing else changed. Three draws of three fresh readers.
+
+**Valid** as round W. **Gasoline stays a survivor** when it passes at least two R4 draws here and no new true fault is named; otherwise it is reported with both rounds and does not go forward as mended.

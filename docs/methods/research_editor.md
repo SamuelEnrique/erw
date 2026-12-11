@@ -118,7 +118,7 @@ What chain 880 measured (rounds K1 and K2, 18 readers, registered before they we
 
 So R4 holds on the seven only with its fault rule, and the fault rule rests on the editor's check, written down fault by fault.
 
-Across chain 880's six rounds the queue control passed 9 draws of 18 and Thanksgiving 18 of 18. Each time the queue failed, the outsider could not say what "capacity that asked to connect to the grid" means. The two negative controls of 10 December, read in the last round, passed none. A round's validity that hangs on the queue fails for one phrase, not for the step.
+Across chain 880's eight rounds the queue control passed 9 draws of 24 and Thanksgiving 24 of 24. Each time the queue failed, the outsider could not say what "capacity that asked to connect to the grid" means. The two negative controls of 10 December, read in the last three rounds, passed 1 draw of 18. A round's validity that hangs on the queue fails for one phrase, not for the step.
 
 ## The film
 
