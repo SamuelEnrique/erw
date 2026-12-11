@@ -118,13 +118,13 @@ def numbers(rows):
             g = [r for r in rows if r["role"] == role]
             mm = sum(r["mmcf"] for r in g)
             nd = sum(days(r["month"]) for r in g)
-            out[f"{key}_mmcf"], out[f"{key}_bcf_d"], out[f"{key}_label"] = round(mm, 3), round(mm / 1000 / nd, 3), g[0]["month"][:4]
+            out[f"{key}_mmcf"], out[f"{key}_bcf_d"], out[f"{key}_label"] = round(mm, 6), round(mm / 1000 / nd, 6), g[0]["month"][:4]
         out["change_pct"] = round((out["year_mmcf"] - out["prior_mmcf"]) / out["prior_mmcf"] * 100, 6) if out["prior_mmcf"] else None
         return out
     a, b = [r for r in rows if r["role"] == "total"]
     term = sorted((r for r in rows if r["role"] == "terminal"), key=lambda r: -r["mmcf"])
-    out = {"month": a["month"], "total_mmcf": a["mmcf"], "total_bcf_d": round(a["mmcf"] / 1000 / days(a["month"]), 3), "year_before_month": b["month"],
-           "year_before_mmcf": b["mmcf"], "year_before_bcf_d": round(b["mmcf"] / 1000 / days(b["month"]), 3),
+    out = {"month": a["month"], "total_mmcf": a["mmcf"], "total_bcf_d": round(a["mmcf"] / 1000 / days(a["month"]), 6), "year_before_month": b["month"],
+           "year_before_mmcf": b["mmcf"], "year_before_bcf_d": round(b["mmcf"] / 1000 / days(b["month"]), 6),
            "change_pct": round((a["mmcf"] - b["mmcf"]) / b["mmcf"] * 100, 6) if b["mmcf"] else None, "terminals": len(term)}
     nm = [r for r in term if r.get("named")]
     if nm:

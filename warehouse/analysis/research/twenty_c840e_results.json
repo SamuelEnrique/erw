@@ -28,7 +28,7 @@
    "subject": "power",
    "expect": "answer",
    "question": "What was ERCOT's lowest hourly demand in 2025, in MW?",
-   "seconds": 8.4
+   "seconds": 8.1
   },
   {
    "outcome": "for the planner",
@@ -124,7 +124,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "What was the average retail price of electricity for residential customers in Arizona in the latest month held?",
-   "seconds": 1.3
+   "seconds": 1.2
   },
   {
    "outcome": "answered",
@@ -204,7 +204,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "How many hours of 2025 had a real-time price above USD 100 per MWh at ERCOT's North hub?",
-   "seconds": 6.6
+   "seconds": 6.3
   },
   {
    "outcome": "answered",
@@ -213,24 +213,24 @@
    "numbers": {
     "month": "2025",
     "months": 12,
-    "total_kbbl_d": 6168.236,
+    "total_kbbl_d": 6168.235616,
     "year_before_month": "2024",
-    "total_year_before_kbbl_d": 6587.634,
+    "total_year_before_kbbl_d": 6587.63388,
     "countries": 13,
     "named_country": "Mexico",
     "named_rank": 2,
-    "named_kbbl_d": 383.416,
-    "named_year_before_kbbl_d": 463.91,
+    "named_kbbl_d": 383.416438,
+    "named_year_before_kbbl_d": 463.909836,
     "countries_not_every_month": 16,
     "named_share_pct": 6.215982,
     "top1_country": "Canada",
-    "top1_kbbl_d": 3910.225,
+    "top1_kbbl_d": 3910.224658,
     "top1_share_pct": 63.39292,
     "top2_country": "Mexico",
-    "top2_kbbl_d": 383.416,
+    "top2_kbbl_d": 383.416438,
     "top2_share_pct": 6.215982,
     "top3_country": "Saudi Arabia",
-    "top3_kbbl_d": 269.438,
+    "top3_kbbl_d": 269.438356,
     "top3_share_pct": 4.368159
    },
    "reproduced": true,
@@ -265,7 +265,7 @@
    "subject": "oil",
    "expect": "answer",
    "question": "What was the average Brent crude spot price in October 2026?",
-   "seconds": 0.7
+   "seconds": 0.6
   },
   {
    "outcome": "answered",
@@ -289,7 +289,7 @@
    "subject": "gas",
    "expect": "answer",
    "question": "How much working gas was in storage in the Pacific region in the latest week?",
-   "seconds": 0.7
+   "seconds": 0.6
   },
   {
    "outcome": "answered",
@@ -308,7 +308,7 @@
    "subject": "nuclear",
    "expect": "answer",
    "question": "How many US nuclear reactors were running with no outage on 1 November 2026?",
-   "seconds": 4.4
+   "seconds": 4.2
   },
   {
    "outcome": "for the planner",
@@ -329,10 +329,10 @@
    "numbers": {
     "month": "2026-09",
     "total_mmcf": 532547.0,
-    "total_bcf_d": 17.752,
+    "total_bcf_d": 17.751567,
     "year_before_month": "2025-09",
     "year_before_mmcf": 451755.0,
-    "year_before_bcf_d": 15.059,
+    "year_before_bcf_d": 15.0585,
     "change_pct": 17.88403,
     "terminals": 13,
     "top1_where": "Sabine Pass, LA",
@@ -358,7 +358,7 @@
    "sentence": "In July 2026, wind on ERCOT generated 12,534 MW on average over its hours, 9,325 GWh in all; its highest hour was 23,805 MW, on 26 July",
    "numbers": {
     "hours": 744,
-    "mean_mw": 12533.579,
+    "mean_mw": 12533.579301,
     "total_gwh": 9324.983,
     "max_mw": 23805.0,
     "max_hour_utc": "2026-07-27T05:00:00Z"
@@ -368,7 +368,7 @@
    "subject": "power",
    "expect": "answer",
    "question": "How much electricity did ERCOT's wind farms generate on average in July 2026, in MW?",
-   "seconds": 7.5
+   "seconds": 6.3
   },
   {
    "outcome": "answered",
@@ -390,7 +390,7 @@
    "subject": "oil",
    "expect": "answer",
    "question": "How much diesel was in US stocks in the latest week?",
-   "seconds": 0.8
+   "seconds": 0.7
   },
   {
    "outcome": "refused",

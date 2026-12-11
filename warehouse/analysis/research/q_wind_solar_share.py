@@ -94,7 +94,7 @@ def compute(in_dir=None, question=None):
 def numbers(rows):
     a = sum(r["source_mw"] for r in rows)
     b = sum(r["net_generation_mw"] for r in rows)
-    return {"hours": len(rows), "source_gwh": round(a / 1000, 3), "net_generation_gwh": round(b / 1000, 3), "share_pct": round(a / b * 100, 6)}
+    return {"hours": len(rows), "source_gwh": round(a / 1000, 6), "net_generation_gwh": round(b / 1000, 6), "share_pct": round(a / b * 100, 6)}
 
 
 def card(rows, meta, n):

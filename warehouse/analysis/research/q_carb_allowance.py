@@ -82,7 +82,7 @@ def numbers(rows):
     hi = max(rows, key=lambda r: r["settlement_usd_t"])
     lo = min(rows, key=lambda r: r["settlement_usd_t"])
     return {"latest_auction": last["auction"], "latest_usd_t": last["settlement_usd_t"], "year_before_auction": prior["auction"],
-            "year_before_usd_t": prior["settlement_usd_t"], "change_usd_t": round(last["settlement_usd_t"] - prior["settlement_usd_t"], 3),
+            "year_before_usd_t": prior["settlement_usd_t"], "change_usd_t": round(last["settlement_usd_t"] - prior["settlement_usd_t"], 6),
             "change_pct": round((last["settlement_usd_t"] - prior["settlement_usd_t"]) / prior["settlement_usd_t"] * 100, 6),
             "high_auction": hi["auction"], "high_usd_t": hi["settlement_usd_t"], "low_auction": lo["auction"], "low_usd_t": lo["settlement_usd_t"],
             "first_auction": rows[0]["auction"], "auctions": len(rows),

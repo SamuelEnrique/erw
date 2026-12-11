@@ -86,12 +86,12 @@ def numbers(rows):
     out = {"latest_week": latest["week"], "latest_kbbl": latest["stocks_kbbl"], "year_before_week": before[0]["week"],
            "year_before_kbbl": before[0]["stocks_kbbl"]}
     a = out["year_before_kbbl"]
-    out["vs_year_before_kbbl"] = round(out["latest_kbbl"] - a, 3) if a is not None else None
+    out["vs_year_before_kbbl"] = round(out["latest_kbbl"] - a, 6) if a is not None else None
     out["vs_year_before_pct"] = round((out["latest_kbbl"] - a) / a * 100, 6) if a else None
     vals = [r["stocks_kbbl"] for r in before]
-    out["five_year_avg_kbbl"] = round(sum(vals) / 5, 3) if all(v is not None for v in vals) else None
+    out["five_year_avg_kbbl"] = round(sum(vals) / 5, 6) if all(v is not None for v in vals) else None
     f = out["five_year_avg_kbbl"]
-    out["vs_five_year_kbbl"] = round(out["latest_kbbl"] - f, 3) if f is not None else None
+    out["vs_five_year_kbbl"] = round(out["latest_kbbl"] - f, 6) if f is not None else None
     out["vs_five_year_pct"] = round((out["latest_kbbl"] - f) / f * 100, 6) if f else None
     return out
 
@@ -167,4 +167,8 @@ SOURCE_PATH = os.path.abspath(__file__)
 
 # chain 840 (window 2's row BW53, p01: Cushing or a district is not held; the card gives the US)
 AVOID = tuple(globals().get("AVOID", ())) + ("cushing", "padd", "gulf coast", "east coast", "west coast", "midwest", "rocky mountain", "refiner")
+
+
+# chain 840 (window 2's row BW58): the card reads the reserve left out or put in, by its series
+CONDITIONS_READ = (r"(?:excluding|except|other than|not counting|apart from) (?:the )?(?:us )?(?:strategic petroleum reserve|spr)",)
 

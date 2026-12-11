@@ -177,7 +177,7 @@ def numbers(rows):
         # chain 840 (window 2's row BW54): the means are kept unrounded, so a sentence rounds each figure once (60.8945 is
         # USD 60.89, not 60.895 then 60.90) and the change is taken from the means themselves
         out = {"days": len(g), "mean_usd": m, "first_day": g[0]["day"], "first_usd": g[0]["usd"], "last_day": g[-1]["day"],
-               "last_usd": g[-1]["usd"], "move_usd": round(g[-1]["usd"] - g[0]["usd"], 3), "high_usd": hi["usd"], "high_day": hi["day"],
+               "last_usd": g[-1]["usd"], "move_usd": round(g[-1]["usd"] - g[0]["usd"], 6), "high_usd": hi["usd"], "high_day": hi["day"],
                "low_usd": lo["usd"], "low_day": lo["day"], "days_before": len(b), "mean_before_usd": sum(b) / len(b) if b else None}
         out["mean_change_pct"] = round((out["mean_usd"] - out["mean_before_usd"]) / out["mean_before_usd"] * 100, 6) if b else None
         return out
@@ -185,7 +185,7 @@ def numbers(rows):
     b = next(r for r in rows if r["role"] == "year_before")
     m = [r["usd"] for r in rows if r["role"] == "last_30_days"]
     return {"latest_day": a["day"], "latest_usd": a["usd"], "year_before_day": b["day"], "year_before_usd": b["usd"],
-            "change_usd": round(a["usd"] - b["usd"], 3), "change_pct": round((a["usd"] - b["usd"]) / b["usd"] * 100, 6) if b["usd"] else None,
+            "change_usd": round(a["usd"] - b["usd"], 6), "change_pct": round((a["usd"] - b["usd"]) / b["usd"] * 100, 6) if b["usd"] else None,
             "days_30": len(m), "mean_30_usd": sum(m) / len(m)}
 
 

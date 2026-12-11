@@ -805,6 +805,38 @@ class Bw56(unittest.TestCase):
         self.assertEqual(r.cust_words("residential"), "residential customers")
 
 
+class Bw57and58(unittest.TestCase):
+    """Chain 840 (window 2's rows BW57 and BW58): figures kept to six places in numbers; a condition the card does not
+    apply sends the question on, naming it."""
+
+    CONDITIONED = ["How many MW of wind capacity were operating in the United States excluding Texas?",
+                   "What did the real-time price at ERCOT's Houston hub average on weekdays in 2025?",
+                   "What was the day-ahead price at ERCOT's North hub in on-peak hours in 2025?",
+                   "How much crude oil did the US import from countries other than Canada in 2025?",
+                   "What did residential customers in Texas pay for electricity in 2025, adjusted for inflation?",
+                   "How much electricity did the average residential customer in Texas use in 2025?",
+                   "How many MW of solar projects larger than 500 MW are active in ERCOT's queue?",
+                   "What share of CAISO's generation came from solar in the midday hours of 2025?",
+                   "How much solar did CAISO curtail in 2025 because of local congestion?",
+                   "How much nuclear capacity was out for refuelling on 20 April 2026?",
+                   "How fast did datacenter construction spending grow after inflation?",
+                   "How much LNG did the United States export in 2025 excluding Sabine Pass?"]
+
+    def test_conditions(self):
+        import engine
+        for q in self.CONDITIONED:
+            self.assertIsNone(engine.pick(q)[0], q)
+        self.assertEqual(engine.pick("What were US commercial crude oil stocks, excluding the Strategic Petroleum Reserve, in the latest week reported?")[0].NAME,
+                         "crude_stocks_week")
+
+    def test_six_places(self):
+        import q_lng_exports as l
+        rows = [{"role": "total", "month": "2016-04", "mmcf": 10036.0}, {"role": "total", "month": "2015-04", "mmcf": 24.0},
+                {"role": "terminal", "month": "2016-04", "where": "Sabine Pass, LA", "mmcf": 10000.0}]
+        from research_common import fmt
+        self.assertEqual(fmt(l.numbers(rows)["total_bcf_d"], 2), "0.33")
+
+
 class Lng(unittest.TestCase):
     def test_eias_total_not_the_terminals_sum(self):
         import engine

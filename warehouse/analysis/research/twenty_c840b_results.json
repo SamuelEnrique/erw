@@ -28,7 +28,7 @@
    "subject": "transmission",
    "expect": "answer",
    "question": "How many gigawatts of solar are waiting in ERCOT's interconnection queue right now?",
-   "seconds": 0.8
+   "seconds": 0.6
   },
   {
    "outcome": "answered",
@@ -46,7 +46,7 @@
    "subject": "transmission",
    "expect": "answer",
    "question": "How long does it typically take a wind project in the Southwest Power Pool to go from interconnection request to commercial operation?",
-   "seconds": 0.7
+   "seconds": 0.6
   },
   {
    "outcome": "answered",
@@ -86,7 +86,7 @@
    "subject": "transmission",
    "expect": "answer",
    "question": "How much power did CAISO import from its neighbours in 2025?",
-   "seconds": 7.7
+   "seconds": 6.2
   },
   {
    "outcome": "answered",
@@ -138,7 +138,7 @@
    "subject": "transmission",
    "expect": "answer",
    "question": "How many projects have withdrawn from ERCOT's interconnection queue?",
-   "seconds": 0.9
+   "seconds": 0.8
   },
   {
    "outcome": "refused",
@@ -162,7 +162,7 @@
    "subject": "transmission",
    "expect": "answer",
    "question": "How much electricity did the Southwest Power Pool send to its neighbouring grids in 2024?",
-   "seconds": 3.9
+   "seconds": 3.6
   },
   {
    "outcome": "answered",
@@ -182,7 +182,7 @@
    "subject": "transmission",
    "expect": "answer",
    "question": "How many MW of battery storage are active in the interconnection queue of the Southeast?",
-   "seconds": 0.9
+   "seconds": 0.8
   },
   {
    "outcome": "answered",
@@ -204,7 +204,7 @@
    "subject": "transmission",
    "expect": "answer",
    "question": "Which neighbouring grid did ERCOT exchange the most electricity with in 2025?",
-   "seconds": 5.2
+   "seconds": 4.7
   },
   {
    "outcome": "answered",
@@ -228,7 +228,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "What was the average real-time price at ERCOT's South hub in 2025?",
-   "seconds": 7.3
+   "seconds": 6.4
   },
   {
    "outcome": "answered",
@@ -249,7 +249,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "How many hours did the SP15 day-ahead price go negative in 2024?",
-   "seconds": 2.8
+   "seconds": 2.7
   },
   {
    "outcome": "answered",
@@ -276,7 +276,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "How did Brent crude's average price in September 2026 compare with September 2025?",
-   "seconds": 0.7
+   "seconds": 0.6
   },
   {
    "outcome": "answered",
@@ -297,7 +297,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "What was the highest day-ahead price at SPP's North hub in 2025?",
-   "seconds": 2.8
+   "seconds": 2.7
   },
   {
    "outcome": "refused",
@@ -353,7 +353,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "Was ERCOT's day-ahead price at the Houston hub above or below real-time on average in July 2026?",
-   "seconds": 4.7
+   "seconds": 4.8
   },
   {
    "outcome": "answered",
@@ -401,7 +401,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "What was the Henry Hub gas price on 2 November 2026?",
-   "seconds": 0.7
+   "seconds": 0.6
   },
   {
    "outcome": "answered",

@@ -123,9 +123,9 @@ def compute(in_dir=None, question=None):
 
 
 def numbers(rows):
-    return {"projects": len(rows), "mw": round(sum(r["mw"] for r in rows), 3), "hybrids": sum(r["hybrid"] for r in rows),
-            "unsplit": sum(r.get("unsplit") or 0 for r in rows), "mw_unsplit": round(sum(r["mw"] for r in rows if r.get("unsplit")), 3),
-            "mw_single": round(sum(r["mw"] for r in rows if not r["hybrid"]), 3), "largest_mw": max(r["mw"] for r in rows)}
+    return {"projects": len(rows), "mw": round(sum(r["mw"] for r in rows), 6), "hybrids": sum(r["hybrid"] for r in rows),
+            "unsplit": sum(r.get("unsplit") or 0 for r in rows), "mw_unsplit": round(sum(r["mw"] for r in rows if r.get("unsplit")), 6),
+            "mw_single": round(sum(r["mw"] for r in rows if not r["hybrid"]), 6), "largest_mw": max(r["mw"] for r in rows)}
 
 
 def card(rows, meta, n):

@@ -105,18 +105,18 @@ def compute(in_dir=None, question=None):
 def numbers(rows):
     a = [r for r in rows if r["role"] == "year"]
     b = [r for r in rows if r["role"] == "year_before"]
-    out = {"mwh": round(sum(r["mwh"] for r in a), 3), "months": len({r["month"] for r in a}),
-           "mwh_year_before": round(sum(r["mwh"] for r in b), 3) if b else None}
+    out = {"mwh": round(sum(r["mwh"] for r in a), 6), "months": len({r["month"] for r in a}),
+           "mwh_year_before": round(sum(r["mwh"] for r in b), 6) if b else None}
     for f in ("solar", "wind"):
         v = [r["mwh"] for r in a if r["fuel"] == f]
         if v:
-            out[f"{f}_mwh"] = round(sum(v), 3)
+            out[f"{f}_mwh"] = round(sum(v), 6)
     out["change_pct"] = round((out["mwh"] - out["mwh_year_before"]) / out["mwh_year_before"] * 100, 6) if b and out["mwh_year_before"] else None
     by = {}
     for r in a:
         by[r["month"]] = by.get(r["month"], 0.0) + r["mwh"]
     top = max(by, key=by.get)
-    out["top_month"], out["top_month_mwh"] = top, round(by[top], 3)
+    out["top_month"], out["top_month_mwh"] = top, round(by[top], 6)
     return out
 
 

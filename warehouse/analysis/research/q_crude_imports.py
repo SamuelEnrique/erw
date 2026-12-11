@@ -128,14 +128,14 @@ def numbers(rows):
     total = a[TOTAL][2]
     nm = next(x for x in lat if x[1][1])
     nb = next((v for e, v in b.items() if v[1]), None)
-    out = {"month": ms[0] if len(ms) == 1 else ms[0][:4], "months": len(ms), "total_kbbl_d": round(total, 3),
-           "year_before_month": bs[0] if len(bs) == 1 else bs[0][:4], "total_year_before_kbbl_d": round(b[TOTAL][2], 3) if TOTAL in b else None,
-           "countries": len(lat), "named_country": nm[1][0], "named_rank": lat.index(nm) + 1, "named_kbbl_d": round(nm[1][2], 3),
-           "named_year_before_kbbl_d": round(nb[2], 3) if nb else None,
+    out = {"month": ms[0] if len(ms) == 1 else ms[0][:4], "months": len(ms), "total_kbbl_d": round(total, 6),
+           "year_before_month": bs[0] if len(bs) == 1 else bs[0][:4], "total_year_before_kbbl_d": round(b[TOTAL][2], 6) if TOTAL in b else None,
+           "countries": len(lat), "named_country": nm[1][0], "named_rank": lat.index(nm) + 1, "named_kbbl_d": round(nm[1][2], 6),
+           "named_year_before_kbbl_d": round(nb[2], 6) if nb else None,
            "countries_not_every_month": len({r["entity"] for r in rows if r["role"] == "latest"} - set(a))}
     out["named_share_pct"] = round(nm[1][2] / total * 100, 6) if total else None
     for i, (e, v) in enumerate(lat[:3], 1):
-        out[f"top{i}_country"], out[f"top{i}_kbbl_d"] = v[0], round(v[2], 3)
+        out[f"top{i}_country"], out[f"top{i}_kbbl_d"] = v[0], round(v[2], 6)
         out[f"top{i}_share_pct"] = round(v[2] / total * 100, 6)
     return out
 

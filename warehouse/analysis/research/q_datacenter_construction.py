@@ -56,15 +56,15 @@ def numbers(rows):
     for w in ("later", "earlier"):
         part = [r for r in rows if r["window"] == w]
         whole = len(part) == 12 and all(r["usd"] is not None for r in part)
-        out[f"{w}_usd"] = round(sum(r["usd"] for r in part), 3) if whole else None
+        out[f"{w}_usd"] = round(sum(r["usd"] for r in part), 6) if whole else None
         out[f"{w}_from"], out[f"{w}_to"] = part[0]["month"], part[-1]["month"]
     a, b = out["earlier_usd"], out["later_usd"]
     out["growth_pct"] = round((b - a) / a * 100, 6) if a and b is not None else None
     years = sorted({r["month"][:4] for r in rows})
     full = [y for y in years if sum(1 for r in rows if r["month"][:4] == y and r["usd"] is not None) == 12]
     first, lastfull = full[0], full[-1]
-    out["first_year"], out["first_year_usd"] = int(first), round(sum(r["usd"] for r in rows if r["month"][:4] == first), 3)
-    out["last_full_year"], out["last_full_year_usd"] = int(lastfull), round(sum(r["usd"] for r in rows if r["month"][:4] == lastfull), 3)
+    out["first_year"], out["first_year_usd"] = int(first), round(sum(r["usd"] for r in rows if r["month"][:4] == first), 6)
+    out["last_full_year"], out["last_full_year_usd"] = int(lastfull), round(sum(r["usd"] for r in rows if r["month"][:4] == lastfull), 6)
     return out
 
 

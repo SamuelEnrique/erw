@@ -134,14 +134,14 @@ def numbers(rows):
     wb = next((r for r in rows if r["role"] == "week_before"), None)
     if wb is not None:
         out["week_before_bcf"] = wb["working_gas_bcf"]
-        out["week_change_bcf"] = round(latest["working_gas_bcf"] - wb["working_gas_bcf"], 3)
+        out["week_change_bcf"] = round(latest["working_gas_bcf"] - wb["working_gas_bcf"], 6)
     a = out["year_before_bcf"]
-    out["vs_year_before_bcf"] = round(out["latest_bcf"] - a, 3) if a is not None else None
+    out["vs_year_before_bcf"] = round(out["latest_bcf"] - a, 6) if a is not None else None
     out["vs_year_before_pct"] = round((out["latest_bcf"] - a) / a * 100, 6) if a else None
     vals = [r["working_gas_bcf"] for r in before]
-    out["five_year_avg_bcf"] = round(sum(vals) / 5, 3) if all(v is not None for v in vals) else None
+    out["five_year_avg_bcf"] = round(sum(vals) / 5, 6) if all(v is not None for v in vals) else None
     f = out["five_year_avg_bcf"]
-    out["vs_five_year_bcf"] = round(out["latest_bcf"] - f, 3) if f is not None else None
+    out["vs_five_year_bcf"] = round(out["latest_bcf"] - f, 6) if f is not None else None
     out["vs_five_year_pct"] = round((out["latest_bcf"] - f) / f * 100, 6) if f else None
     return out
 

@@ -105,7 +105,7 @@ def numbers(rows):
     price = sum(val[(m, "price_usd_mwh")] * val[(m, "sales_mwh")] for m in months) / sales if sales else None
     cust = sum(val[(m, "customers")] for m in months) / len(months)
     return {"months": len(months), "first_month": months[0], "last_month": months[-1], "price_usd_mwh": round(price, 6) if price is not None else None,      # chain 840 (BW56): kept to six places, printed once
-            "price_cents_kwh": round(price / 10, 6) if price is not None else None, "sales_mwh": round(sales, 3), "customers": round(cust, 1)}
+            "price_cents_kwh": round(price / 10, 6) if price is not None else None, "sales_mwh": round(sales, 6), "customers": round(cust, 1)}
 
 
 def card(rows, meta, n):

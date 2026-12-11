@@ -85,7 +85,7 @@ def compute(in_dir=None, question=None):
 def numbers(rows):
     mw = sum(r["nameplate_mw"] for r in rows)
     ns = [r["net_summer_mw"] for r in rows if r["net_summer_mw"] is not None]
-    return {"month": rows[0]["month"], "generators": len(rows), "nameplate_mw": round(mw, 3), "net_summer_mw": round(sum(ns), 3),
+    return {"month": rows[0]["month"], "generators": len(rows), "nameplate_mw": round(mw, 6), "net_summer_mw": round(sum(ns), 6),
             "with_net_summer": len(ns), "largest_mw": max(r["nameplate_mw"] for r in rows)}
 
 

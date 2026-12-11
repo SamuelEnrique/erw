@@ -20,7 +20,7 @@
     "nameplate_mw": 5815.5,
     "energy_mwh": 9884.2,
     "with_energy": 56,
-    "hours": 1.7,
+    "hours": 1.69963,
     "largest_mw": 304.0
    },
    "reproduced": true,
@@ -36,22 +36,22 @@
    "sentence": "In July 2026, ERCOT's battery fleet discharged at most 11,360 MW over an hour (net, on 22 July) and charged at most 10,001 MW (on 22 July); over the month it discharged 705 GWh net in its discharging hours and charged 899 GWh in its charging hours; spread over all 744 hours held, an average of 1,209 MW charging and 947 MW discharging",
    "numbers": {
     "hours": 744,
-    "max_discharge_mw": 11360.271,
+    "max_discharge_mw": 11360.270741,
     "max_discharge_hour_utc": "2026-07-23T01:00:00Z",
-    "max_charge_mw": 10000.936,
+    "max_charge_mw": 10000.935705,
     "max_charge_hour_utc": "2026-07-22T14:00:00Z",
-    "discharged_gwh": 704.795,
-    "charged_gwh": 899.321,
+    "discharged_gwh": 704.795392,
+    "charged_gwh": 899.321102,
     "resources_max": 335,
-    "avg_charge_mw": 1208.765,
-    "avg_discharge_mw": 947.306
+    "avg_charge_mw": 1208.764922,
+    "avg_discharge_mw": 947.305635
    },
    "reproduced": true,
    "id": "b02",
    "subject": "storage",
    "expect": "answer",
    "question": "What was the most ERCOT's batteries discharged in a single hour in July 2026?",
-   "seconds": 3.6
+   "seconds": 3.5
   },
   {
    "outcome": "answered",
@@ -95,7 +95,7 @@
    "subject": "storage",
    "expect": "answer",
    "question": "How much natural gas was in underground storage in the Lower 48 in the latest week reported?",
-   "seconds": 0.7
+   "seconds": 0.6
   },
   {
    "outcome": "answered",
@@ -107,7 +107,7 @@
     "nameplate_mw": 1151.0,
     "energy_mwh": 4613.3,
     "with_energy": 11,
-    "hours": 4.008,
+    "hours": 4.00808,
     "largest_mw": 300.0
    },
    "reproduced": true,
@@ -163,7 +163,7 @@
     "nameplate_mw": 3021.7,
     "energy_mwh": 9606.8,
     "with_energy": 35,
-    "hours": 3.179,
+    "hours": 3.17927,
     "largest_mw": 350.0
    },
    "reproduced": true,
@@ -179,22 +179,22 @@
    "sentence": "In July 2026, ERCOT's battery fleet discharged at most 11,360 MW over an hour (net, on 22 July) and charged at most 10,001 MW (on 22 July); over the month it discharged 705 GWh net in its discharging hours and charged 899 GWh in its charging hours; spread over all 744 hours held, an average of 1,209 MW charging and 947 MW discharging",
    "numbers": {
     "hours": 744,
-    "max_discharge_mw": 11360.271,
+    "max_discharge_mw": 11360.270741,
     "max_discharge_hour_utc": "2026-07-23T01:00:00Z",
-    "max_charge_mw": 10000.936,
+    "max_charge_mw": 10000.935705,
     "max_charge_hour_utc": "2026-07-22T14:00:00Z",
-    "discharged_gwh": 704.795,
-    "charged_gwh": 899.321,
+    "discharged_gwh": 704.795392,
+    "charged_gwh": 899.321102,
     "resources_max": 335,
-    "avg_charge_mw": 1208.765,
-    "avg_discharge_mw": 947.306
+    "avg_charge_mw": 1208.764922,
+    "avg_discharge_mw": 947.305635
    },
    "reproduced": true,
    "id": "b09",
    "subject": "storage",
    "expect": "answer",
    "question": "What was the average hourly charging of ERCOT's battery fleet in July 2026?",
-   "seconds": 3.6
+   "seconds": 3.3
   },
   {
    "outcome": "answered",
@@ -261,7 +261,7 @@
    "subject": "storage",
    "expect": "answer",
    "question": "How much battery storage is waiting in the Southwest Power Pool's interconnection queue?",
-   "seconds": 0.8
+   "seconds": 0.9
   },
   {
    "outcome": "answered",

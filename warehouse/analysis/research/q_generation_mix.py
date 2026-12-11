@@ -109,10 +109,10 @@ def numbers(rows):
         by[r["group"]] = by.get(r["group"], 0.0) + r["mwh"]
     total = sum(by.values())
     rank = sorted(((k, v) for k, v in by.items() if k != "not_itemized"), key=lambda kv: -kv[1])
-    out = {"months": len({r["month"] for r in rows}), "total_mwh": round(total, 3), "top_group": rank[0][0], "top_mwh": round(rank[0][1], 3),
+    out = {"months": len({r["month"] for r in rows}), "total_mwh": round(total, 6), "top_group": rank[0][0], "top_mwh": round(rank[0][1], 6),
            "top_share_pct": round(rank[0][1] / total * 100, 6) if total else None}
     for k, v in by.items():
-        out[f"{k}_mwh"] = round(v, 3)
+        out[f"{k}_mwh"] = round(v, 6)
         out[f"{k}_share_pct"] = round(v / total * 100, 6) if total else None
     return out
 

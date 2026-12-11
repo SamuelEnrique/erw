@@ -74,8 +74,8 @@ def compute(in_dir=None, question=None):
 def numbers(rows):
     m = pd.Series([r["months"] for r in rows])
     mw = [r["mw"] for r in rows if r["mw"] is not None]
-    return {"projects": len(rows), "median_months": round(float(m.median()), 3), "p25_months": round(float(m.quantile(0.25)), 3),
-            "p75_months": round(float(m.quantile(0.75)), 3), "mw": round(sum(mw), 3)}
+    return {"projects": len(rows), "median_months": round(float(m.median()), 6), "p25_months": round(float(m.quantile(0.25)), 6),
+            "p75_months": round(float(m.quantile(0.75)), 6), "mw": round(sum(mw), 6)}
 
 
 def card(rows, meta, n):

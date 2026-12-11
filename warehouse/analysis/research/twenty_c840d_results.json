@@ -71,7 +71,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "What was the average day-ahead price at ERCOT's Houston hub in September 2026?",
-   "seconds": 4.8
+   "seconds": 4.9
   },
   {
    "outcome": "answered",
@@ -95,7 +95,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "In how many hours of 2025 was the real-time price at ERCOT's West hub below zero?",
-   "seconds": 6.4
+   "seconds": 6.0
   },
   {
    "outcome": "answered",
@@ -115,7 +115,7 @@
    "subject": "power",
    "expect": "answer",
    "question": "What was CAISO's highest hourly demand in 2025, in MW?",
-   "seconds": 9.4
+   "seconds": 8.2
   },
   {
    "outcome": "answered",
@@ -168,7 +168,7 @@
     "nameplate_mw": 6887.8,
     "energy_mwh": 25019.6,
     "with_energy": 62,
-    "hours": 3.632,
+    "hours": 3.632452,
     "largest_mw": 300.0
    },
    "reproduced": true,
@@ -244,7 +244,7 @@
    "subject": "power",
    "expect": "answer",
    "question": "What share of CAISO's electricity generation came from solar in 2025?",
-   "seconds": 13.2
+   "seconds": 12.4
   },
   {
    "outcome": "answered",
@@ -283,7 +283,7 @@
    "subject": "oil",
    "expect": "answer",
    "question": "How much crude oil did Texas produce per day in 2025?",
-   "seconds": 0.7
+   "seconds": 0.8
   },
   {
    "outcome": "answered",
@@ -310,7 +310,7 @@
    "subject": "oil",
    "expect": "answer",
    "question": "What was the average WTI crude oil spot price in October 2026?",
-   "seconds": 0.6
+   "seconds": 0.7
   },
   {
    "outcome": "answered",
@@ -353,7 +353,7 @@
    "subject": "nuclear",
    "expect": "answer",
    "question": "How many US nuclear reactors were out of service on 1 November 2026?",
-   "seconds": 4.5
+   "seconds": 4.2
   },
   {
    "outcome": "answered",
@@ -387,10 +387,10 @@
    "sentence": "In 2025 the United States exported 5,509 billion cubic feet of LNG, 15.09 Bcf a day, up 26.1% on 2024 (4,367 billion cubic feet, 11.93 Bcf a day)",
    "numbers": {
     "year_mmcf": 5508984.0,
-    "year_bcf_d": 15.093,
+    "year_bcf_d": 15.093107,
     "year_label": "2025",
     "prior_mmcf": 4367171.0,
-    "prior_bcf_d": 11.932,
+    "prior_bcf_d": 11.932161,
     "prior_label": "2024",
     "change_pct": 26.14537
    },

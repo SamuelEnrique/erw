@@ -150,3 +150,7 @@ def pct_of(new, old):
     wrong way (11.2504 became 11.25, then 11.2); the sentence prints from the figures themselves."""
     return None if old in (None, 0) or new is None else (float(new) - float(old)) / float(old) * 100
 
+
+# chain 840 (window 2's row BW58, u16): the midday hours are hours of the day too
+HOUR_OF_DAY = tuple(HOUR_OF_DAY) + ("midday", "mid-day", "middle of the day")
+
