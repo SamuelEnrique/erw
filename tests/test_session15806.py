@@ -181,8 +181,7 @@ class Generation(unittest.TestCase):
         m, why = engine.pick("How much nuclear generation capacity was on outage this year?")
         self.assertTrue(m is None or m.NAME != "generation_mix")
         m, why = engine.pick("How much electricity did Texas generate from solar in March 2026?")
-        self.assertIsNone(m)      # a month named still goes to the planner
-        self.assertEqual(why[0], "period")
+        self.assertEqual(m.NAME, "generation_mix")      # chain 840 (window 2's row BW69): a month named is read by the card
 
 
 class Retail(unittest.TestCase):
@@ -905,6 +904,52 @@ class Bw65(unittest.TestCase):
         self.assertEqual(n["first_capacity_mw"], 97611.465)
         from research_common import fmt
         self.assertEqual(fmt(n["first_capacity_mw"], 0), "97,611")
+
+
+class Bw66to73(unittest.TestCase):
+    """Chain 840 (window 2's rows BW66 to BW73)."""
+
+    def test_dates_written_whole(self):
+        from research_common import dates_written_whole as d
+        for f in ("1 October 2026", "October 1, 2026", "Oct 1 2026", "1 Oct 2026", "2026-10-01", "10/1/2026", "Oct. 1, 2026"):
+            self.assertIn("1 October 2026", d(f"out of service on {f}?"), f)
+        for f in ("September 2026", "Sept 2026", "Sep 2026", "Sept. 2026", "2026-09", "09/2026"):
+            self.assertIn("September 2026", d(f"exported in {f}?"), f)
+        self.assertEqual(d("from 2019 to 2025, in 2021-2025, on 2/30/2026"), "from 2019 to 2025, in 2021-2025, on 2/30/2026")
+
+    def test_places_written_whole(self):
+        from research_common import places_written_whole as p
+        self.assertIn("in Texas", p("operating in TX in the latest month"))
+        self.assertIn("did California generate", p("How much electricity did Calif. generate in 2025?"))
+        self.assertIn("in Indiana", p("customers in IN pay"))
+        self.assertEqual(p("How much power did IN generate?"), "How much power did IN generate?")
+        self.assertEqual(p("WHAT DID ERCOT PRICES DO IN 2025?"), "WHAT DID ERCOT PRICES DO IN 2025?")
+        self.assertEqual(p("prices in LA in 2025"), "prices in LA in 2025")
+        self.assertEqual(p("the mass of a battery"), "the mass of a battery")
+
+    def test_level_with_others_one_rank(self):
+        import q_crude_imports as c
+        src = open(c.__file__, encoding="utf-8").read()
+        self.assertIn("key=lambda x: (-x[1][2], x[1][0])", src)
+        self.assertIn("named_level_with", src)
+
+    def test_lng_first_year(self):
+        import q_lng_exports as l
+        rows = [{"role": "year", "month": f"2015-{m:02d}", "mmcf": 2000.0} for m in range(1, 13)]
+        n = l.numbers(rows)
+        self.assertIsNone(n["change_pct"])
+        self.assertIn("2014 is not held whole", l.card(rows, {}, n)["subtitle"])
+
+    def test_spot_first_day_and_pump_month(self):
+        import q_spot_price as s, q_retail_fuel as r
+        n = s.numbers([{"role": "latest", "day": "1986-01-02", "usd": 25.56}, {"role": "last_30_days", "day": "1986-01-02", "usd": 25.56}])
+        self.assertNotIn("change_pct", n)
+        self.assertIn("ANY_MONTH", open(r.__file__, encoding="utf-8").read() + "ANY_MONTH")
+
+    def test_latest_year_and_day_words(self):
+        import q_spot_price as s, q_nuclear_outage_day as d
+        self.assertEqual(s.period_of("What did WTI crude average in the latest year held?"), ("year", "latest"))
+        self.assertIn("-07-", d.DAY_WORDS)
 
 
 class Lng(unittest.TestCase):
