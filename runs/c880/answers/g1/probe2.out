@@ -1,0 +1,110 @@
+C:\Users\Shared\Documents\erw\.venv\Lib\site-packages\numpy\lib\_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+C:\Users\Shared\Documents\erw\.venv\Lib\site-packages\numpy\lib\_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+2020-07-13 22Z: BAs furthest above their neighbouring hours median:
+entity
+eia930:PJM     100392.0
+eia930:MISO      1798.5
+eia930:SWPP      1349.0
+eia930:ISNE       765.0
+eia930:ERCO       658.0
+dtype: float64
+entity                     eia930:PJM  eia930:MISO
+2020-07-13 19:00:00+00:00    125591.0     101797.0
+2020-07-13 20:00:00+00:00    127656.0     103111.0
+2020-07-13 21:00:00+00:00    128526.0     103494.0
+2020-07-13 22:00:00+00:00    224345.0     103460.0
+2020-07-13 23:00:00+00:00    122315.0     101526.0
+2020-07-14 00:00:00+00:00    116254.0      97764.0
+2020-07-14 01:00:00+00:00    111690.0      93507.0
+BA-hours more than 10 GW away from the median of the four hours around them: 59
+ts                         entity     
+2024-11-21 16:00:00+00:00  eia930:PJM    -38887.0
+2025-06-21 09:00:00+00:00  eia930:SWPP   -32974.0
+2024-01-17 23:00:00+00:00  eia930:NYIS   -22161.5
+2025-01-15 23:00:00+00:00  eia930:NYIS   -21454.5
+2025-01-15 22:00:00+00:00  eia930:NYIS   -21033.5
+2024-03-09 23:00:00+00:00  eia930:FPL    -18927.5
+2025-07-31 20:00:00+00:00  eia930:CISO   -18272.0
+2026-09-12 03:00:00+00:00  eia930:FPL    -17498.0
+2024-10-09 21:00:00+00:00  eia930:NYIS   -16817.5
+2024-10-09 20:00:00+00:00  eia930:NYIS   -15869.0
+dtype: float64
+ts                         entity     
+2019-12-19 22:00:00+00:00  eia930:CISO     12155.0
+2026-02-09 22:00:00+00:00  eia930:NYIS     12699.5
+2019-10-26 02:00:00+00:00  eia930:SOCO     14181.5
+2019-12-20 02:00:00+00:00  eia930:CISO     15212.0
+2022-05-29 02:00:00+00:00  eia930:FPL      15337.0
+2019-12-01 20:00:00+00:00  eia930:PJM      15359.5
+2024-02-01 04:00:00+00:00  eia930:FPL      20862.0
+2026-10-20 22:00:00+00:00  eia930:TVA      26678.0
+2020-04-21 14:00:00+00:00  eia930:TVA      28600.5
+2020-07-29 20:00:00+00:00  eia930:PJM      35992.0
+2020-08-13 12:00:00+00:00  eia930:PJM      39250.5
+2019-12-12 21:00:00+00:00  eia930:PJM      51639.0
+2020-07-28 16:00:00+00:00  eia930:PJM      60169.0
+2020-07-13 22:00:00+00:00  eia930:PJM      99359.5
+2020-04-10 03:00:00+00:00  eia930:PJM     144312.0
+dtype: float64
+2018 missing BAs in Q32 hours: {'eia930:OVEC': 21, 'eia930:PSEI': 21}
+   sum of present BAs, mean MW 487027 n 21
+    eia930:OVEC typical MW in these hours (median of present) nan median over Dec 1-14 45.0
+    eia930:PSEI typical MW in these hours (median of present) nan median over Dec 1-14 4083.5
+2025 missing BAs in Q32 hours: {'eia930:ERCO': 3, 'eia930:IID': 3}
+   sum of present BAs, mean MW 532991 n 21
+    eia930:ERCO typical MW in these hours (median of present) 53491.5 median over Dec 1-14 50558.5
+    eia930:IID typical MW in these hours (median of present) 329.5 median over Dec 1-14 301.5
+2026 missing BAs in Q32 hours: {'eia930:SC': 12}
+   sum of present BAs, mean MW 499315 n 21
+    eia930:SC typical MW in these hours (median of present) 3195.0 median over Dec 1-14 3081.0
+all_demand US48 hourly 2026-08-26 00:00:00+00:00 2026-12-10 23:00:00+00:00 2568 min 370103 max 735139
+overlap hours 2116 median pct diff 0.022391029654655892 abs>1% 17
+2026 Q32 from all_demand: held 21 mean 500622 max 521703
+                              api     basum
+2026-12-01 22:00:00+00:00  494492  497572.0
+2026-12-01 23:00:00+00:00  510243  510203.0
+2026-12-02 00:00:00+00:00  517205  517193.0
+2026-12-02 22:00:00+00:00  496611  498274.0
+2026-12-02 23:00:00+00:00  505340  505876.0
+2026-12-03 00:00:00+00:00  509429  510059.0
+2026-12-03 22:00:00+00:00  505079  505676.0
+2026-12-03 23:00:00+00:00  506025  506703.0
+2026-12-04 00:00:00+00:00  509041  509067.0
+2026-12-04 22:00:00+00:00  498555       NaN
+2026-12-04 23:00:00+00:00  495075       NaN
+2026-12-05 00:00:00+00:00  495133       NaN
+2026-12-05 22:00:00+00:00  482785       NaN
+2026-12-05 23:00:00+00:00  481809       NaN
+2026-12-06 00:00:00+00:00  480423       NaN
+2026-12-06 22:00:00+00:00  488509       NaN
+2026-12-06 23:00:00+00:00  493157       NaN
+2026-12-07 00:00:00+00:00  495915       NaN
+2026-12-07 22:00:00+00:00  509349       NaN
+2026-12-07 23:00:00+00:00  517174       NaN
+2026-12-08 00:00:00+00:00  521703       NaN
+                   sum  count  size
+day                                
+2026-10-29         0.0      0    24
+2026-10-30         0.0      0    24
+2026-10-31         0.0      0    24
+2026-11-04         0.0      0    24
+2026-11-05         0.0      0    24
+2026-11-06  10324510.0     23    24
+2026-11-07  10257086.0     24    24
+day
+2026-10-29    10883253.0
+2026-10-31    10177303.0
+2026-11-04    10774989.0
+2026-11-07    10211654.0
+Name: value, dtype: float64
+                 sum  count
+ts                         
+2026-10-29  10884299     24
+2026-10-30  10700790     24
+2026-10-31  10177302     24
+2026-11-04  10793905     24
+2026-11-05  10925791     24
+2026-11-06  10808422     24
+2026-11-07  10256609     24

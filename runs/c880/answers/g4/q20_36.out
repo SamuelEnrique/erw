@@ -1,0 +1,38 @@
+newest US month 2026-09-01T00:00:00Z
+2025 months held [np.int64(1), np.int64(2), np.int64(3), np.int64(4), np.int64(5), np.int64(6), np.int64(7), np.int64(8), np.int64(9), np.int64(10), np.int64(11), np.int64(12)]
+2026 months held [np.int64(1), np.int64(2), np.int64(3), np.int64(4), np.int64(5), np.int64(6), np.int64(7), np.int64(8), np.int64(9)]
+y                                            2025          2026
+variable                                                       
+net_generation_coal_mwh              5.603304e+08  5.228937e+08
+net_generation_hydro_mwh             1.886152e+08  1.964148e+08
+net_generation_natural_gas_mwh       1.387447e+09  1.428131e+09
+net_generation_nuclear_mwh           5.894372e+08  5.957505e+08
+net_generation_oil_and_other_mwh     2.270139e+07  2.370553e+07
+net_generation_other_renewables_mwh  4.560961e+07  4.573593e+07
+net_generation_solar_mwh             2.413158e+08  2.883772e+08
+net_generation_wind_mwh              3.354236e+08  3.670144e+08
+total MWh y
+2025    3.370880e+09
+2026    3.468023e+09
+dtype: float64
+shares pct
+ y                                     2025   2026
+variable                                         
+net_generation_coal_mwh              16.62  15.08
+net_generation_hydro_mwh              5.60   5.66
+net_generation_natural_gas_mwh       41.16  41.18
+net_generation_nuclear_mwh           17.49  17.18
+net_generation_oil_and_other_mwh      0.67   0.68
+net_generation_other_renewables_mwh   1.35   1.32
+net_generation_solar_mwh              7.16   8.32
+net_generation_wind_mwh               9.95  10.58
+carbon-free share pct y
+2025    40.19
+2026    41.74
+dtype: float64
+carbon-free MWh y
+2025    1.354792e+09
+2026    1.447557e+09
+dtype: float64
+Jan-Sep coal share by year {2015: 34.35, 2016: 29.92, 2017: 30.04, 2018: 27.23, 2019: 23.77, 2020: 18.81, 2021: 22.88, 2022: 20.02, 2023: 16.2, 2024: 15.12, 2025: 16.62, 2026: 15.08}
+Jan-Sep carbon-free share by year {2015: 30.27, 2016: 32.32, 2017: 34.88, 2018: 34.39, 2019: 35.25, 2020: 37.32, 2021: 36.38, 2022: 37.77, 2023: 38.21, 2024: 39.12, 2025: 40.19, 2026: 41.74}

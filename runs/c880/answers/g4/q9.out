@@ -1,0 +1,39 @@
+hours per month {'2025-07': 31, '2025-12': 23}
+hours with any missing fuel 0
+mean MW at 6-7 pm Central
+ mon                            2025-07  2025-12
+variable                                       
+net_generation_coal_mw          8631.0   7449.0
+net_generation_hydro_mw          178.0     57.0
+net_generation_natural_gas_mw  33320.0  23786.0
+net_generation_nuclear_mw       4986.0   5110.0
+net_generation_other_mw           41.0    171.0
+net_generation_solar_mw        14877.0      0.0
+net_generation_storage_mw         40.0   2469.0
+net_generation_wind_mw         12670.0  14907.0
+total                          74743.0  53949.0
+share of net generation, percent
+ mon                            2025-07  2025-12
+variable                                       
+net_generation_coal_mw            11.5     13.8
+net_generation_hydro_mw            0.2      0.1
+net_generation_natural_gas_mw     44.6     44.1
+net_generation_nuclear_mw          6.7      9.5
+net_generation_other_mw            0.1      0.3
+net_generation_solar_mw           19.9      0.0
+net_generation_storage_mw          0.1      4.6
+net_generation_wind_mw            17.0     27.6
+total                            100.0    100.0
+storage min/max MW at 18h by month            min     max
+mon                   
+2025-07 -467.0   652.0
+2025-12  447.0  6135.0
+route2 hours {'2025-07': 31, '2025-12': 30}
+route2 mean MW
+ mon                      2025-07  2025-12
+variable                                 
+net_generation_mw        74744.0  53481.0
+net_generation_solar_mw  14877.0      0.0
+net_generation_wind_mw   12670.0  14412.0
+route2 wind share {'2025-07': 17.0, '2025-12': 26.9}
+route2 solar share {'2025-07': 19.9, '2025-12': 0.0}

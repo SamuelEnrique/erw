@@ -1,0 +1,12 @@
+projects: 3098 operation years 1999 to 2025
+                count  median
+operation_year               
+2005               64   17.65
+2006               77   22.50
+2015              158   37.85
+2024              257   61.40
+2025              163   65.30
+2001-2005: projects 227, median months 21.7, years 1.81
+2021-2025: projects 964, median months 56.8, years 4.73
+2005 by fuel: {'Wind': 25, 'Gas': 19, 'Other': 6, 'Nuclear': 5, 'Diesel': 4, 'Coal': 3}
+2025 by fuel: {'Solar': 75, 'Battery': 47, 'Solar+Battery': 12, 'Gas': 9, 'Wind': 8, 'Other': 8}

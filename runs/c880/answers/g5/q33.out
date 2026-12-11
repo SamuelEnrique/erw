@@ -1,0 +1,38 @@
+rows read: 62356
+overlap hours: 1779 hours where the two files differ: 0
+Empty DataFrame
+Columns: [eia930_subba_demand_hourly.csv, eia930_subba_demand_hourly_2026.csv]
+Index: []
+rows removed by cleaning rule: 2
+                     entity   variable                ts_utc         value                                 file                        ts
+15722  eia930_subba:PJM:DOM  demand_mw  2021-10-19T02:00:00Z  1.526640e+09  eia930_subba_demand_hourly_2021.csv 2021-10-19 02:00:00+00:00
+15723  eia930_subba:PJM:DOM  demand_mw  2021-10-19T03:00:00Z  1.038460e+09  eia930_subba_demand_hourly_2021.csv 2021-10-19 03:00:00+00:00
+
+Jan-Nov each year (UTC hours): hours held, MWh sum, mean MW
+2020 7992 90998586 11386.2
+2021 8014 99654975 12435.1
+2022 7969 103462355 12983.1
+2023 7967 105248189 13210.5
+2024 7991 112503571 14078.8
+2025 7990 121699795 15231.5
+2026 7967 132118127 16583.2
+
+Jan-Oct each year (UTC hours): hours held, MWh sum, mean MW
+2020 7272 83368458 11464.3
+2021 7294 91079549 12486.9
+2022 7273 94831218 13038.8
+2023 7273 96175757 13223.7
+2024 7297 103334791 14161.3
+2025 7296 111654149 15303.5
+2026 7272 121209133 16667.9
+
+Whole years: hours, MWh, mean MW
+2020 8736 100544396 11509.2
+2021 8758 108768939 12419.4
+2022 8713 114294240 13117.7
+2023 8711 115630837 13274.1
+2024 8735 124031675 14199.4
+2025 8734 134519878 15401.9
+2021 Jan-Nov hours expected 8016 missing 2 [Timestamp('2021-10-19 02:00:00+0000', tz='UTC'), Timestamp('2021-10-19 03:00:00+0000', tz='UTC')]
+2026 Jan-Nov hours expected 8016 missing 49 [Timestamp('2026-03-08 05:00:00+0000', tz='UTC'), Timestamp('2026-03-08 06:00:00+0000', tz='UTC'), Timestamp('2026-03-08 07:00:00+0000', tz='UTC'), Timestamp('2026-03-08 08:00:00+0000', tz='UTC'), Timestamp('2026-03-08 09:00:00+0000', tz='UTC')]
+newest hour held: 2026-12-10 04:00:00+00:00

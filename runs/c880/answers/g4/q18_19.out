@@ -1,0 +1,117 @@
+rows 28780 vintage ['2026-10']
+technology
+Solar Photovoltaic                             8424
+Conventional Hydroelectric                     4001
+Petroleum Liquids                              3959
+Natural Gas Fired Combustion Turbine           2262
+Natural Gas Fired Combined Cycle               1951
+Natural Gas Internal Combustion Engine         1905
+Onshore Wind Turbine                           1582
+Landfill Gas                                   1200
+Batteries                                      1168
+Natural Gas Steam Turbine                       549
+Conventional Steam Coal                         447
+Wood/Wood Waste Biomass                         270
+Other Waste Biomass                             207
+Other Natural Gas                               180
+Geothermal                                      164
+Hydroelectric Pumped Storage                    150
+Nuclear                                          96
+All Other                                        82
+Municipal Solid Waste                            73
+Other Gases                                      66
+Petroleum Coke                                   19
+Solar Thermal without Energy Storage              9
+Flywheels                                         5
+Offshore Wind Turbine                             5
+Solar Thermal with Energy Storage                 3
+Coal Integrated Gasification Combined Cycle       1
+Natural Gas with Compressed Air Storage           1
+Name: count, dtype: int64
+energy_source
+SUN    8436
+NG     6848
+WAT    4151
+DFO    3814
+WND    1587
+LFG    1200
+MWH    1173
+SUB     233
+BIT     183
+OBG     177
+GEO     164
+WDS     137
+BLQ     128
+NUC      96
+MSW      73
+WH       55
+RFO      53
+OG       52
+KER      44
+PG       28
+PC       19
+PUR      17
+AB       16
+LIG      15
+BFG      14
+WC       14
+OBL      13
+WO       11
+OTH       9
+JF        9
+Name: count, dtype: int64
+battery Jan-Oct by year (nameplate MW)
+                      mw  units
+operating_year                
+2025            12179.0    159
+2026            13099.0    156
+battery by month
+ operating_year     2025    2026
+operating_month                
+1                 346.1   950.4
+2                 533.9  1081.9
+3                1025.3  1670.1
+4                1323.5  1723.9
+5                1812.7   580.1
+6                1714.7  2983.2
+7                1675.3  1107.7
+8                1054.9   843.4
+9                 998.3  1511.7
+10               1694.3   646.6
+solar Jan-Oct by year (nameplate MW)
+                      mw  units
+operating_year                
+2025            21311.6    497
+2026            20538.7    388
+solar by month
+ operating_year     2025    2026
+operating_month                
+1                3284.6  2584.0
+2                1165.5   490.1
+3                2612.4  1340.2
+4                2126.3  3053.4
+5                1391.1  1677.3
+6                2547.4  2393.4
+7                1529.2  1873.4
+8                2500.5  1430.4
+9                2486.5  3147.9
+10               1668.1  2548.6
+battery MWh operating_year
+2025    35515.8
+2026    35520.7
+Name: energy_capacity_mwh, dtype: float64
+states battery 2026 state
+GA     775.0
+UT     870.0
+CA    1565.8
+AZ    1937.0
+TX    5695.6
+Name: capacity_mw, dtype: float64
+states solar 2026 state
+FL    1193.6
+MI    1513.2
+IL    1633.9
+AZ    2826.5
+TX    4312.4
+Name: capacity_mw, dtype: float64
+max op date 2026 10

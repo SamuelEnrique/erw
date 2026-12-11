@@ -1,0 +1,94 @@
+states+DC: 51 ['AK', 'AL', 'AR', 'AZ', 'CA', 'CO', 'CT', 'DC', 'DE', 'FL', 'GA', 'HI', 'IA', 'ID', 'IL', 'IN', 'KS', 'KY', 'LA', 'MA', 'MD', 'ME', 'MI', 'MN', 'MO', 'MS', 'MT', 'NC', 'ND', 'NE', 'NH', 'NJ', 'NM', 'NV', 'NY', 'OH', 'OK', 'OR', 'PA', 'RI', 'SC', 'SD', 'TN', 'TX', 'UT', 'VA', 'VT', 'WA', 'WI', 'WV', 'WY']
+non-state entities: ['ENC', 'ESC', 'MAT', 'MTN', 'NEW', 'PACC', 'PACN', 'SAT', 'WNC', 'WSC']
+newest month price 2026-09 sales 2026-09 cust 2026-09
+
+Q1 month 2026-09 US RES 181.7 USD/MWh
+dearest HI 483.1 cheapest NV 132.5
+top5 {'HI': 483.1, 'ME': 312.9, 'MA': 309.7, 'CA': 308.6, 'RI': 299.3}
+bottom5 {'NV': 132.5, 'TN': 132.9, 'LA': 133.3, 'UT': 134.1, 'KY': 135.4}
+
+Q13 Jan-Sep US RES sales-weighted price, and simple mean of months
+2001 86.0 86.01
+2002 84.97 84.78
+2003 87.56 87.53
+2004 89.77 89.7
+2005 94.09 93.73
+2006 104.68 104.27
+2007 106.65 106.46
+2008 112.47 112.14
+2009 115.88 115.87
+2010 115.56 115.6
+2011 117.14 117.08
+2012 119.04 118.89
+2013 121.56 121.4
+2014 125.53 125.63
+2015 126.74 126.74
+2016 125.75 125.63
+2017 129.41 129.32
+2018 129.16 129.17
+2019 130.69 130.7
+2020 131.38 131.27
+2021 135.79 135.76
+2022 149.24 148.77
+2023 159.7 159.84
+2024 164.12 164.29
+2025 171.39 171.48
+2026 181.86 182.21
+consecutive rises ending 2026: 8 (years 2019 to 2026 each above the year before)
+falls: [2002, 2010, 2016, 2018]
+full-year US RES weighted: {2019: np.float64(130.14), 2020: np.float64(131.56), 2021: np.float64(136.58), 2022: np.float64(150.39), 2023: np.float64(159.99), 2024: np.float64(164.78), 2025: np.float64(172.36)}
+
+Q14 windows 2025-10 2026-09 vs 2024-10 2025-09
+new revenue USD 278770884635 mean customers 145372342 bill/mo (mean of monthly rev/cust) 159.76 bill/mo (rev/mean cust/12) 159.8 kWh/mo 885.1 price c/kWh 18.051
+before revenue USD 257374390164 mean customers 144340913 bill/mo (mean of monthly rev/cust) 148.53 bill/mo (rev/mean cust/12) 148.59 kWh/mo 871.5 price c/kWh 17.044
+  MISSING month(s) for CO ['2026-05']
+  MISSING month(s) for NM ['2026-03', '2026-04', '2026-05', '2026-06']
+
+Q15 top 8
+        before_c   new_c     pct
+state                          
+DC       20.862  24.651  18.165
+NH       23.884  27.060  13.300
+PA       18.765  20.997  11.896
+MD       18.989  21.213  11.714
+WA       12.783  14.273  11.659
+OH       16.622  18.535  11.509
+VA       15.016  16.731  11.427
+HI       40.554  45.045  11.074
+bottom 8
+        before_c   new_c    pct
+state                         
+RI       29.083  29.560  1.640
+AZ       15.167  15.348  1.199
+WV       15.403  15.549  0.948
+MA       30.230  30.445  0.712
+NV       13.468  13.443 -0.185
+CT       29.936  27.193 -9.164
+CO       15.470     NaN    NaN
+NM       14.689     NaN    NaN
+fell: ['NV', 'CT']
+US {'before_c': 17.044, 'new_c': 18.051, 'pct': 5.907}
+Q34 VA {'before_c': 15.016, 'new_c': 16.731, 'pct': 11.427}
+Q34 OH {'before_c': 16.622, 'new_c': 18.535, 'pct': 11.509}
+Q34 US {'before_c': 17.044, 'new_c': 18.051, 'pct': 5.907}
+Q31 WA {'before_c': 12.783, 'new_c': 14.273, 'pct': 11.659}
+Q31 TN {'before_c': 13.204, 'new_c': 13.601, 'pct': 3.006}
+Q31 SC {'before_c': 14.996, 'new_c': 15.855, 'pct': 5.732}
+Q31 NC {'before_c': 14.031, 'new_c': 14.828, 'pct': 5.678}
+Q31 FL {'before_c': 14.924, 'new_c': 15.308, 'pct': 2.571}
+Q31 AL {'before_c': 15.901, 'new_c': 16.464, 'pct': 3.54}
+Q31 MS {'before_c': 13.859, 'new_c': 14.894, 'pct': 7.468}
+Q31 LA {'before_c': 12.388, 'new_c': 13.117, 'pct': 5.884}
+Q31 AR {'before_c': 12.747, 'new_c': 13.657, 'pct': 7.138}
+Q31 OK {'before_c': 13.08, 'new_c': 13.877, 'pct': 6.093}
+Q31 TX {'before_c': 15.318, 'new_c': 15.997, 'pct': 4.433}
+Q31 GA {'before_c': 14.673, 'new_c': 15.271, 'pct': 4.075}
+Q31 KY {'before_c': 13.131, 'new_c': 13.948, 'pct': 6.226}
+Q31 ID {'before_c': 11.64, 'new_c': 12.899, 'pct': 10.818}
+Q31 OR {'before_c': 15.246, 'new_c': 15.508, 'pct': 1.722}
+
+Q27 Jan-Sep 2021 13.579 Jan-Sep 2026 18.186 full 2021 13.658 full 2025 17.236
+Q28 household US 17.139 18.186
+Q28 household TX 15.251 16.015
+Q28 household MA 30.217 30.276
+Q28 household CA 31.214 32.351

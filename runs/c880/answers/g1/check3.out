@@ -1,0 +1,65 @@
+== Q2 2025 on days both routes hold
+weekdays held by BA route ['01', '02', '03', '04', '08', '09', '10', '11', '16', '17', '18', '19'] sundays ['14', '21']
+  EIA daily: xmas 9992574 weekdays-held mean 12243877 (-18.4%) sundays-held mean 11872904 (-15.8%)
+  BA sum: xmas 10012065 weekdays-held mean 12317895 (-18.7%) sundays-held mean 11938298 (-16.1%)
+  EIA daily, each December 2025 Sunday: {'2025-12-07': 11541408.0, '2025-12-14': 12522261.0, '2025-12-21': 11223548.0}
+  EIA daily, Saturdays of December 2025 before Christmas: {'2025-12-06': 11705675.0, '2025-12-13': 11815140.0, '2025-12-20': 11657426.0}
+== Q16 incomplete hours: sum of the BAs present (a floor), largest per year, Jun-Sep
+  2018: incomplete hours 1451; largest present-sum 705706 at 2018-08-06 21:00:00+00:00 missing 1 BA(s)
+  2019: incomplete hours 1412; largest present-sum 677966 at 2019-08-12 21:00:00+00:00 missing 1 BA(s)
+  2020: incomplete hours 1586; largest present-sum 776575 at 2020-07-13 22:00:00+00:00 missing 1 BA(s)
+  2021: incomplete hours 561; largest present-sum 641519 at 2021-07-14 18:00:00+00:00 missing 1 BA(s)
+  2022: incomplete hours 150; largest present-sum 677456 at 2022-06-21 22:00:00+00:00 missing 1 BA(s)
+  2023: incomplete hours 77; largest present-sum 470402 at 2023-11-06 23:00:00+00:00 missing 1 BA(s)
+  2024: incomplete hours 39; largest present-sum 571974 at 2024-01-17 23:00:00+00:00 missing 1 BA(s)
+  2025: incomplete hours 116; largest present-sum 662694 at 2025-07-31 20:00:00+00:00 missing 1 BA(s)
+  2026: incomplete hours 1428; largest present-sum 703475 at 2026-08-27 21:00:00+00:00 missing 1 BA(s)
+    2026-08-27 21:00:00+00:00 703475 missing vs same hour a day before: ['eia930:GVL'] [np.float64(312.0)]
+    2026-08-27 22:00:00+00:00 701001 missing vs same hour a day before: ['eia930:GVL'] [np.float64(312.0)]
+    2026-08-27 20:00:00+00:00 698668 missing vs same hour a day before: ['eia930:GVL'] [np.float64(304.0)]
+    2026-08-27 19:00:00+00:00 690479 missing vs same hour a day before: ['eia930:GVL'] [np.float64(307.0)]
+    2026-08-27 23:00:00+00:00 689755 missing vs same hour a day before: ['eia930:GVL'] [np.float64(308.0)]
+   2025 2025-07-31 20:00:00+00:00 662694 missing: [] []
+   2025 2025-08-01 21:00:00+00:00 628326 missing: ['eia930:SCEG'] [np.float64(4559.0)]
+   2025 2025-08-01 20:00:00+00:00 626449 missing: ['eia930:SCEG'] [np.float64(4621.0)]
+== Q17
+  fill 2026-10-30 10700790 hours 24
+  fill 2026-11-05 10925791 hours 24
+  fill 2026-11-06 10808422 hours 24
+  all_demand Eastern-day sums vs daily table: days 102 median 0.002 max abs 0.44
+  2019: 1 Jan-10 Dec 3792981259 MWh (344 days)   Jan-Sep (daily table only) 3066710020 held 273/273
+  2020: 1 Jan-10 Dec 3668679336 MWh (345 days)   Jan-Sep (daily table only) 2964636286 held 274/274
+  2021: 1 Jan-10 Dec 3790043080 MWh (344 days)   Jan-Sep (daily table only) 3067244767 held 273/273
+  2022: 1 Jan-10 Dec 3894972044 MWh (344 days)   Jan-Sep (daily table only) 3167474451 held 273/273
+  2023: 1 Jan-10 Dec 3849049602 MWh (344 days)   Jan-Sep (daily table only) 3114371648 held 273/273
+  2024: 1 Jan-10 Dec 3960766505 MWh (345 days)   Jan-Sep (daily table only) 3204812998 held 274/274
+  2025: 1 Jan-10 Dec 4052343228 MWh (344 days)   Jan-Sep (daily table only) 3277028798 held 273/273
+  2026: 1 Jan-10 Dec 4159951315 MWh (344 days)   Jan-Sep (daily table only) 3379101262 held 273/273
+  2026 vs 2025, 1 Jan-10 Dec: 107608087 MWh +2.66%
+  2026 vs 2025, Jan-Sep: 102072464 MWh +3.11%
+  retail sales US all sectors Jan-Sep: 2025 3114844003 2026 3189191159 MWh, +2.39%, diff 74347156
+  2026 months held: ['2026-01', '2026-09', '2026-07', '2026-02', '2026-03', '2026-05', '2026-04', '2026-08', '2026-06']
+== Q32 2025 missing hours
+                                        ts_et        mw  n_missing  present_sum
+ts_utc                                                                         
+2025-12-01 22:00:00+00:00 2025-12-01 17:00:00  541672.0          0       541672
+2025-12-01 23:00:00+00:00 2025-12-01 18:00:00  551281.0          0       551281
+2025-12-02 00:00:00+00:00 2025-12-01 19:00:00  551099.0          0       551099
+2025-12-02 22:00:00+00:00 2025-12-02 17:00:00  544783.0          0       544783
+2025-12-02 23:00:00+00:00 2025-12-02 18:00:00  554143.0          0       554143
+2025-12-03 00:00:00+00:00 2025-12-02 19:00:00  557862.0          0       557862
+2025-12-03 22:00:00+00:00 2025-12-03 17:00:00  535632.0          0       535632
+2025-12-03 23:00:00+00:00 2025-12-03 18:00:00  547333.0          0       547333
+2025-12-04 00:00:00+00:00 2025-12-03 19:00:00  553961.0          0       553961
+2025-12-04 22:00:00+00:00 2025-12-04 17:00:00  551407.0          0       551407
+2025-12-04 23:00:00+00:00 2025-12-04 18:00:00  557843.0          0       557843
+2025-12-05 00:00:00+00:00 2025-12-04 19:00:00  563589.0          0       563589
+2025-12-05 22:00:00+00:00 2025-12-05 17:00:00       NaN          1       494786
+2025-12-05 23:00:00+00:00 2025-12-05 18:00:00       NaN          1       495587
+2025-12-06 00:00:00+00:00 2025-12-05 19:00:00       NaN          1       493961
+2025-12-06 22:00:00+00:00 2025-12-06 17:00:00       NaN          1       507530
+2025-12-06 23:00:00+00:00 2025-12-06 18:00:00       NaN          1       513258
+2025-12-07 00:00:00+00:00 2025-12-06 19:00:00       NaN          1       515009
+2025-12-07 22:00:00+00:00 2025-12-07 17:00:00  512868.0          0       512868
+2025-12-07 23:00:00+00:00 2025-12-07 18:00:00  522259.0          0       522259
+2025-12-08 00:00:00+00:00 2025-12-07 19:00:00  526940.0          0       526940

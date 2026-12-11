@@ -1,0 +1,12 @@
+newest month in the table: 2026-09-01T00:00:00Z
+blank AK ['WND 20 of 24 (withheld months)', 'SUN 15 of 24 (withheld months)'] | table ever has WND: True SUN: True
+blank AR ['WND 16 of 24 (withheld months)'] | table ever has WND: True SUN: True
+blank NH ['SUN 15 of 24 (withheld months)'] | table ever has WND: True SUN: True
+blank TN ['WND 21 of 24 (withheld months)'] | table ever has WND: True SUN: True
+states with a figure 46 rose 39 fell 7
+biggest rise ('WY', np.float64(33.14514696223407), np.float64(26.439251540802672), np.float64(6.7058954214314))
+biggest fall ('NE', np.float64(28.916901842027016), np.float64(30.842362595188323), np.float64(-1.9254607531613068))
+fell: [('GA', np.float64(-0.11)), ('HI', np.float64(-1.03)), ('IA', np.float64(-1.18)), ('NE', np.float64(-1.93)), ('NV', np.float64(-0.79)), ('WA', np.float64(-0.5)), ('WV', np.float64(-0.88))]
+top now: [(np.float64(60.2), 'SD'), (np.float64(59.5), 'IA'), (np.float64(55.0), 'NM'), (np.float64(51.1), 'KS'), (np.float64(47.3), 'OK')]
+DC ('DC', np.float64(24.674580505385787), np.float64(18.27974352136733), np.float64(6.394836984018458)) US ('US', np.float64(18.586904994665677), np.float64(16.913772469593596), np.float64(1.6731325250720808))
+notes: [('AK', 'WND 20 of 24 (withheld months); SUN 15 of 24 (withheld months)'), ('AL', 'no WND rows in the 24 months'), ('AR', 'WND 16 of 24 (withheld months)'), ('DC', 'no WND rows in the 24 months'), ('FL', 'no WND rows in the 24 months'), ('GA', 'no WND rows in the 24 months'), ('KY', 'no WND rows in the 24 months'), ('LA', 'no WND rows in the 24 months'), ('ND', 'no SUN rows in the 24 months'), ('NH', 'SUN 15 of 24 (withheld months)'), ('SC', 'no WND rows in the 24 months'), ('TN', 'WND 21 of 24 (withheld months)')]

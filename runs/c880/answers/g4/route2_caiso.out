@@ -1,0 +1,10 @@
+Q8 21 Dec 2025 (UTC 2025-12-21T08 to 2025-12-22T07)
+solar 97602 total 523643 share 18.64 rows 312
+Q8 21 Jun 2025 (UTC 2025-06-21T07 to 2025-06-22T06)
+solar 200121 total 528758 share 37.85 rows 312
+Q23: UTC hours where solar+wind+geothermal+biomass+biogas+small_hydro >= sum of all 13 columns; distinct UTC dates, Jan to Nov
+2025 days 182 hours 920
+2026 days 215 hours 1150
+Q23 days held Jan to Nov (UTC dates with 24 solar rows)
+2025 full 330 partial 4
+2026 full 326 partial 8

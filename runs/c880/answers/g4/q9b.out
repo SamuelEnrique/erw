@@ -1,0 +1,6 @@
+December evenings missing from region table: ['2025-12-05', '2025-12-06', '2025-12-07', '2025-12-09', '2025-12-10', '2025-12-11', '2025-12-13', '2025-12-14']
+December evenings missing from BA tables: ['2025-12-05']
+common hours 23
+region total vs BA net generation, mean MW 53949.0 53810.0
+wind share region 27.63 BA 27.7
+wind share BA all 30 26.95

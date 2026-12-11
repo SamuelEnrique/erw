@@ -1,0 +1,55 @@
+duplicate variable-hours across the two tables 0
+hours 73487 first 2018-06-01 07:00:00+00:00 last 2026-12-11 07:00:00+00:00
+Q8 2025-12-21: hours 24 solar MWh 97602 total(net) MWh 523643 share 18.64% ; share of gross supply (charging and exports left out) 17.14% ; peak solar hour MW 13479
+Q8 2025-06-21: hours 24 solar MWh 200121 total(net) MWh 528758 share 37.85% ; share of gross supply (charging and exports left out) 32.92% ; peak solar hour MW 17632
+Q8 2024-12-21: hours 24 solar MWh 89671 total(net) MWh 541363 share 16.56% ; share of gross supply (charging and exports left out) 15.62% ; peak solar hour MW 12539
+Q8 2024-06-21: hours 24 solar MWh 205845 total(net) MWh 625639 share 32.90% ; share of gross supply (charging and exports left out) 30.61% ; peak solar hour MW 18829
+days with fewer than 23 hours 0
+Q23 2025 01-01 to 2025-11-30: days held 332, days with >=1 hour renewables>=load 182, hours 920
+Q23 2025 01-01 to 2025-12-10: days held 342, days with >=1 hour renewables>=load 182, hours 920
+Q23 2025 01-01 to 2025-12-31: days held 363, days with >=1 hour renewables>=load 184, hours 925
+Q23 2026 01-01 to 2026-11-30: days held 330, days with >=1 hour renewables>=load 215, hours 1150
+Q23 2026 01-01 to 2026-12-10: days held 340, days with >=1 hour renewables>=load 218, hours 1167
+Q23 2026 01-01 to 2026-12-31: days held 340, days with >=1 hour renewables>=load 218, hours 1167
+Q23 qualifying days by month
+ day
+2019-10     2
+2024-01     1
+2024-02     3
+2024-03    10
+2024-04    22
+2024-05    27
+2024-06    12
+2024-07     1
+2024-08     2
+2024-09     6
+2024-10     3
+2025-01     5
+2025-02    16
+2025-03    20
+2025-04    30
+2025-05    29
+2025-06    25
+2025-07    18
+2025-08     6
+2025-09     7
+2025-10    20
+2025-11     6
+2025-12     2
+2026-01    10
+2026-02    20
+2026-03    28
+2026-04    30
+2026-05    31
+2026-06    28
+2026-07    13
+2026-08     7
+2026-09    19
+2026-10    11
+2026-11    18
+2026-12     3
+Q23 first qualifying day ever 2019-10-01  table starts 2018-06-01
+by year (whole table) {'2019': 2, '2024': 87, '2025': 184, '2026': 218}
+hours by local hour of day, qualifying
+ {8: 42, 9: 214, 10: 362, 11: 445, 12: 466, 13: 417, 14: 309, 15: 181, 16: 76, 17: 9}
+max ren/total 2.6552994487201746 2019-10-01

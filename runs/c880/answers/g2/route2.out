@@ -1,0 +1,64 @@
+== regular, every row nearest 7 Dec 2019-2026 and 8 Dec 2025 (grep)
+eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2019-12-09T00:00:00Z,2.561,USD/gal
+eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2020-12-07T00:00:00Z,2.156,USD/gal
+eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2021-12-06T00:00:00Z,3.341,USD/gal
+eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2022-12-05T00:00:00Z,3.39,USD/gal
+eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2023-12-04T00:00:00Z,3.231,USD/gal
+eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2024-12-09T00:00:00Z,3.008,USD/gal
+eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2025-12-08T00:00:00Z,2.94,USD/gal
+eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2026-12-07T00:00:00Z,3.464,USD/gal
+== max of early-December readings (1 to 13 Dec) per year before 2026, from awk
+2026 2026-12-07 3.464
+2012 2012-12-03 3.394
+2022 2022-12-05 3.39
+2012 2012-12-10 3.349
+2021 2021-12-06 3.341
+2021 2021-12-13 3.315
+2011 2011-12-05 3.29
+2011 2011-12-12 3.286
+== regular row count, first and last date, gaps not 7 days
+1889
+1990-08-20
+2026-12-07
+[('1990-12-03', '1991-01-21', 49)]
+== Q21 sums: first 49 weekly rows of 2026 and of 2025 (awk)
+2026: n=49 2026-01-05..2026-12-07 sum=188.867 mean=3.8544
+2025: n=49 2025-01-06..2025-12-08 sum=152.522 mean=3.1127
+== Q29: the rows of each episode's deepest week and four weeks before
+2005-10-10T00:00:00Z,2.848
+2005-11-07T00:00:00Z,2.376
+2006-08-28T00:00:00Z,2.845
+2006-09-25T00:00:00Z,2.378
+2008-10-06T00:00:00Z,3.484
+2008-11-03T00:00:00Z,2.4
+2014-12-08T00:00:00Z,2.679
+2015-01-05T00:00:00Z,2.214
+2020-03-09T00:00:00Z,2.375
+2020-04-06T00:00:00Z,1.924
+2026-11-02T00:00:00Z,4.153
+2026-11-30T00:00:00Z,3.505
+== Henry Hub 1-8 Dec rows 2026 and 2025
+2026-12-02T00:00:00Z,3.1
+2025-12-01T00:00:00Z,5.08
+2025-12-05T00:00:00Z,5.19
+2026-12-03T00:00:00Z,2.84
+2025-12-08T00:00:00Z,5.19
+2026-12-04T00:00:00Z,2.54
+2026-12-08T00:00:00Z,3.09
+2025-12-04T00:00:00Z,4.89
+2026-12-07T00:00:00Z,2.54
+2025-12-02T00:00:00Z,4.83
+2025-12-03T00:00:00Z,4.86
+2026-12-01T00:00:00Z,3.14
+Dec 1-8 2026: n=6 sum=17.250 mean=2.8750
+Jan 1-Dec 8 2026: n=236 sum=799.110 mean=3.3861
+Dec 1-8 2025: n=6 sum=30.040 mean=5.0067
+Jan 1-Dec 8 2025: n=232 sum=809.600 mean=3.4897
+== US residential electricity rows Sep 2025 and Sep 2026, and newest month held
+eia:retail_price:US:RES,retail_price,2025-09-01T00:00:00Z,180.5,USD/MWh
+eia:retail_price:US:RES,retail_price,2026-09-01T00:00:00Z,181.7,USD/MWh
+2026-09-01
+== New England heating oil, 2025-10-20 and 2026-10-19, and newest row of the table
+eia_heating_price:W_EPD2F_PRS_R1X_DPG,residential_price,2025-10-20T00:00:00Z,3.446,USD/gal
+eia_heating_price:W_EPD2F_PRS_R1X_DPG,residential_price,2026-10-19T00:00:00Z,6.112,USD/gal
+2026-10-19

@@ -1,0 +1,40 @@
+RT newest local day held: 2026-12-10
+RT intervals per hub in 2026: {'ercot:HB_BUSAVG': 33024, 'ercot:HB_HOUSTON': 33024, 'ercot:HB_HUBAVG': 33024, 'ercot:HB_NORTH': 33024, 'ercot:HB_SOUTH': 33024, 'ercot:HB_WEST': 33024}
+
+2025 1 Jan to 10 Dec, intervals per hub: {'ercot:HB_BUSAVG': 33024, 'ercot:HB_HOUSTON': 33024, 'ercot:HB_HUBAVG': 33024, 'ercot:HB_NORTH': 33024, 'ercot:HB_SOUTH': 33024, 'ercot:HB_WEST': 33024}
+2025 hours at or below zero (intervals/4): {'ercot:HB_BUSAVG': 223.5, 'ercot:HB_HOUSTON': 160.0, 'ercot:HB_HUBAVG': 223.5, 'ercot:HB_NORTH': 242.25, 'ercot:HB_SOUTH': 257.5, 'ercot:HB_WEST': 635.5}
+2025 hours strictly below zero (intervals/4): {'ercot:HB_BUSAVG': 211.0, 'ercot:HB_HOUSTON': 143.25, 'ercot:HB_HUBAVG': 209.75, 'ercot:HB_NORTH': 230.25, 'ercot:HB_SOUTH': 238.75, 'ercot:HB_WEST': 617.0}
+
+2026 1 Jan to 10 Dec, intervals per hub: {'ercot:HB_BUSAVG': 33024, 'ercot:HB_HOUSTON': 33024, 'ercot:HB_HUBAVG': 33024, 'ercot:HB_NORTH': 33024, 'ercot:HB_SOUTH': 33024, 'ercot:HB_WEST': 33024}
+2026 hours at or below zero (intervals/4): {'ercot:HB_BUSAVG': 180.5, 'ercot:HB_HOUSTON': 134.0, 'ercot:HB_HUBAVG': 181.0, 'ercot:HB_NORTH': 317.25, 'ercot:HB_SOUTH': 184.25, 'ercot:HB_WEST': 1054.25}
+2026 hours strictly below zero (intervals/4): {'ercot:HB_BUSAVG': 174.25, 'ercot:HB_HOUSTON': 127.5, 'ercot:HB_HUBAVG': 173.5, 'ercot:HB_NORTH': 309.0, 'ercot:HB_SOUTH': 177.0, 'ercot:HB_WEST': 1044.75}
+
+Whole-year hours at or below zero, HB_NORTH and HB_WEST, every year held:
+ercot:HB_NORTH (1 Jan to 10 Dec each year): {2015: 73.5, 2016: 158.25, 2017: 80.75, 2018: 34.5, 2019: 51.75, 2020: 85.75, 2021: 181.5, 2022: 107.0, 2023: 151.5, 2024: 222.0, 2025: 242.25, 2026: 317.25}
+ercot:HB_WEST (1 Jan to 10 Dec each year): {2015: 131.25, 2016: 306.75, 2017: 394.0, 2018: 478.0, 2019: 328.5, 2020: 634.25, 2021: 716.0, 2022: 983.25, 2023: 741.0, 2024: 889.75, 2025: 635.5, 2026: 1054.25}
+
+Q26 ercot_rtm 2026 max: ercot:HB_NORTH 1596.92 at 2026-01-28T13:15:00Z UTC = 2026-01-28 07:15:00-06:00 Central
+                  entity                ts_utc    value
+3044045   ercot:HB_NORTH  2026-01-28T13:15:00Z  1596.92
+3044046   ercot:HB_NORTH  2026-01-28T13:30:00Z  1559.54
+3110093    ercot:HB_WEST  2026-01-28T13:15:00Z  1522.50
+3110094    ercot:HB_WEST  2026-01-28T13:30:00Z  1506.02
+3110092    ercot:HB_WEST  2026-01-28T13:00:00Z  1333.94
+3044044   ercot:HB_NORTH  2026-01-28T13:00:00Z  1324.32
+2944973  ercot:HB_BUSAVG  2026-01-28T13:15:00Z  1308.54
+2944972  ercot:HB_BUSAVG  2026-01-28T13:00:00Z  1297.68
+ercot_rtm max by local year: {2015: 3118.0, 2016: 2050.57, 2017: 3159.68, 2018: 5803.19, 2019: 9035.44, 2020: 2220.28, 2021: 9315.45, 2022: 5500.35, 2023: 5333.97, 2024: 4981.41, 2025: 3777.15, 2026: 1596.92}
+ercot_rtm max in whole table: ercot:HB_NORTH 9315.45 at 2021-02-17T10:30:00Z; table from 2015-01-01 06:00:00+00:00
+
+Q26 ercot_dam 2026 max: ercot:HB_WEST 2000.17 at 2026-01-26T11:00:00Z UTC = 2026-01-26 05:00:00-06:00 Central
+                  entity                ts_utc    value
+620357     ercot:HB_WEST  2026-01-26T11:00:00Z  2000.17
+620359     ercot:HB_WEST  2026-01-26T13:00:00Z  1911.52
+603893    ercot:HB_NORTH  2026-01-26T11:00:00Z  1899.19
+579197   ercot:HB_BUSAVG  2026-01-26T11:00:00Z  1831.71
+595661   ercot:HB_HUBAVG  2026-01-26T11:00:00Z  1817.08
+620358     ercot:HB_WEST  2026-01-26T12:00:00Z  1806.23
+603895    ercot:HB_NORTH  2026-01-26T13:00:00Z  1773.12
+587429  ercot:HB_HOUSTON  2026-01-26T11:00:00Z  1704.92
+ercot_dam max by local year: {2015: 2242.02, 2016: 284.79, 2017: 306.24, 2018: 2066.82, 2019: 5011.16, 2020: 2026.17, 2021: 9000.01, 2022: 2559.84, 2023: 4207.43, 2024: 2236.49, 2025: 913.72, 2026: 2000.17}
+ercot_dam max in whole table: ercot:HB_WEST 9000.01 at 2021-02-17T06:00:00Z; table from 2015-01-01 06:00:00+00:00

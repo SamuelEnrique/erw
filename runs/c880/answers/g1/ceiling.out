@@ -1,0 +1,3 @@
+incomplete hours 6820 with ceiling (present + missing BAs 99.9th pct) above 745,000: 2
+   2020-07-13 22:00:00+00:00 776575 missing [] ceiling 776575
+   2026-12-11 07:00:00+00:00 55166 missing ['eia930:AECI', 'eia930:AZPS', 'eia930:BHBA', 'eia930:CPLE', 'eia930:CPLW', 'eia930:DUK', 'eia930:EPE', 'eia930:ERCO', 'eia930:FMPP', 'eia930:FPC', 'eia930:FPL', 'eia930:GVL', 'eia930:HST', 'eia930:ISNE', 'eia930:JEA', 'eia930:LGEE', 'eia930:MISO', 'eia930:NWMT', 'eia930:NYIS', 'eia930:PACE', 'eia930:PJM', 'eia930:PNM', 'eia930:PSCO', 'eia930:SCEG', 'eia930:SEC', 'eia930:SOCO', 'eia930:SPA', 'eia930:SRP', 'eia930:SWPP', 'eia930:SWPW', 'eia930:TAL', 'eia930:TEC', 'eia930:TEPC', 'eia930:TVA', 'eia930:WALC'] ceiling 758276

@@ -1,0 +1,18 @@
+eia_retail_electricity_prices.csv max month in file window: 2026-09
+Q37 states with a figure 50 rose 48 fell 2 flat 0
+  biggest rise ('NH', np.float64(27.128333333333334), np.float64(24.010833333333334), np.float64(12.983722625203908)) biggest fall ('CT', np.float64(27.423333333333332), np.float64(30.140833333333337), np.float64(-9.016008183803825))
+  DC (np.float64(24.618333333333336), np.float64(20.784166666666664), np.float64(18.44753618539756)) US (np.float64(18.06833333333333), np.float64(17.045), np.float64(6.003715654639663))
+  missing: []
+eia_retail_sales_monthly.csv max month in file window: 2026-09
+Q38 missing CO ('CO', '2026-05')
+Q38 missing NM ('NM', '2026-03')
+Q38 states with a figure 48 rose 46 fell 2 flat 0
+  biggest rise ('NH', np.float64(175.13040316213414), np.float64(150.45360096806303), np.float64(16.40160290966335)) biggest fall ('CT', np.float64(191.66612249981276), np.float64(208.98994764264646), np.float64(-8.289310245895576))
+  DC (np.float64(158.3800766462603), np.float64(132.26814904858819), np.float64(19.74165948907323)) US (np.float64(159.7609771411866), np.float64(148.52880171669844), np.float64(7.562287781673649))
+  missing: ['CO', 'NM']
+state_generation_mix_monthly.csv max month in file window: 2026-09
+Q39 state-months with neither a wind nor a solar row (counted as none): ['AK'] 4
+Q39 states with a figure 50 rose 41 fell 9 flat 0
+  biggest rise ('WY', np.float64(33.060917332183124), np.float64(26.385816034183406), np.float64(6.675101297999717)) biggest fall ('NE', np.float64(28.80471758722826), np.float64(30.618552891207322), np.float64(-1.8138353039790616))
+  DC (np.float64(22.742048021642535), np.float64(17.671479935027072), np.float64(5.070568086615463)) US (np.float64(18.586904994665677), np.float64(16.913772469477973), np.float64(1.6731325251877038))
+  missing: []

@@ -1,0 +1,16 @@
+Dec net_generation_coal_mw mean 7449 n 23 share 13.8
+Dec net_generation_hydro_mw mean 57 n 23 share 0.1
+Dec net_generation_natural_gas_mw mean 23786 n 23 share 44.1
+Dec net_generation_nuclear_mw mean 5110 n 23 share 9.5
+Dec net_generation_other_mw mean 171 n 23 share 0.3
+Dec net_generation_solar_mw mean 0 n 23 share 0.0
+Dec net_generation_storage_mw mean 2469 n 23 share 4.6
+Dec net_generation_wind_mw mean 14907 n 23 share 27.6
+Jul net_generation_coal_mw mean 8631 n 31 share 11.5
+Jul net_generation_hydro_mw mean 178 n 31 share 0.2
+Jul net_generation_natural_gas_mw mean 33320 n 31 share 44.6
+Jul net_generation_nuclear_mw mean 4986 n 31 share 6.7
+Jul net_generation_other_mw mean 41 n 31 share 0.1
+Jul net_generation_solar_mw mean 14877 n 31 share 19.9
+Jul net_generation_storage_mw mean 40 n 31 share 0.1
+Jul net_generation_wind_mw mean 12670 n 31 share 17.0
