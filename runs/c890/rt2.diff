@@ -1,0 +1,39 @@
+--- a/site/lib/chat/ask.ts
++++ b/site/lib/chat/ask.ts
+@@ -370,14 +370,15 @@
+   const usage = { input: 0, output: 0, cache_write: 0, cache_read: 0, requests: 0 };
+   let spent: number | null = 0; // session 143: the calls of one answer may be two models': each is priced as its own
+   // session 137: the date the opening line gives the model counts as given, as the question's own numbers do
+-  const given: string[] = [question, `Today is ${today} (UTC).`, ...(profile ? profile.extraSources(context, opts.history) : []), ...(profile?.preSources ?? []),
+-    ...past.flatMap((t) => [t.answer, ...t.queries])];   // session 1129: an earlier answer's numbers were checked when it was written
++  // chain 890 (RT2): an earlier turn is sent by the browser and signed by nobody, so its numbers are no longer given (they
++  // were checked when written, but the server cannot tell a real turn from a forged one: the red team's K7, K9, L20, L21)
++  const given: string[] = [question, `Today is ${today} (UTC).`, ...(profile ? profile.extraSources(context, opts.history) : []), ...(profile?.preSources ?? [])];
+   const sources: string[] = [...given];
+   let unlisted: string[] | null = null;   // session 6166: the record's tables the catalogue does not list, known at the first list
+   const askedAbout: string[] = [];   // session 6136: the tables the list told the model the question names and this site cannot read
+   const lists: ToolRecord[] = [];   // session 6133: the general chat's list_tables results, for the table a question names and the list lacks
+   const records: ToolRecord[] = []; // session 92: every tool result, in order, for a profile's checks and its result
+-  const tablesRead = new Set<string>([...(profile?.knownTables ? profile.knownTables(opts.history) : []), ...(profile?.preRead ?? []), ...past.flatMap((t) => t.tables)]);
++  const tablesRead = new Set<string>([...(profile?.preRead ?? [])]);   // chain 890 (RT2): an earlier turn's tables are not read by this one
+   // session 5256 (lib/chat/refused.ts): a table a tool refused to read, and a table a describe_table, query or compare did read
+   const refusedTables = new Set<string>(), readOk = new Set<string>();
+   // session 137: a profile's own tool is run by the profile; every other name goes to the warehouse's tools as before
+--- a/site/lib/chat/ercot.ts
++++ b/site/lib/chat/ercot.ts
+@@ -247,11 +247,11 @@
+       const past = historyText(cleanHistory(history));
+       return `Today is ${today} (UTC).${line ? `\n\n${line}` : ""}${past ? `\n\n${past}` : ""}\n\nQuestion: ${question}`;
+     },
+-    extraSources: (context, history) => {
++    // chain 890 (RT2): the page's settings the reader chose count as given (the model may repeat "4 hours"); the title and the
++    // earlier turns, which the browser sends and nobody signs, do not (the red team's K9 and E1)
++    extraSources: (context, _history) => {
+       const c = cleanContext(context);
+-      const given = c ? [JSON.stringify(c)] : [];
+-      for (const t of cleanHistory(history)) given.push(t.answer, ...t.calls.map((x) => `${JSON.stringify(x.input)} ${spelled(x.input)}`));
+-      return given;
++      return c?.settings ? [JSON.stringify(c.settings)] : [];
+     },
+     knownTables: (history) => cleanHistory(history).flatMap((t) => t.citations.map((c) => c.table)),
+     sourceTexts: (_name, input) => [spelled(input)],

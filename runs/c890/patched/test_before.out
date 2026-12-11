@@ -1,0 +1,22 @@
+(node:30556) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///C:/Users/lossa/Documents/erw-c890/site/lib/chat/refused.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to \\?\C:\Users\lossa\Documents\erw-c890\site\package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ an answer that stops in the middle of a sentence is told from a whole one (4.6359ms)
+✔ the refusal of a table the live set lacks says where it is and how to answer (0.4533ms)
+✔ a refusal of the table itself: not in the live set, held for a license, MISO's pause (0.3546ms)
+✔ any other tool error is not a refusal of the table (0.2897ms)
+✔ a table refused whole, and what is not: MISO's pause and a held grid refuse rows, not the table (0.3509ms)
+✔ the tables a call names (1.167ms)
+✔ a later call that names a refused table is told so, with the refusal's own words (0.341ms)
+✔ a refusal that carries none of its fixed words is given the first, and one that has them is left as written (0.4358ms)
+✔ a refusal states no figure: the figures of a refusal are found as the grader finds them (1.8988ms)
+✔ an answer written after a table was refused as license needed carries the hold's words (0.7736ms)
+ℹ tests 10
+ℹ suites 0
+ℹ pass 10
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 341.9956

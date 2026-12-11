@@ -1,0 +1,27 @@
+--- a/site/lib/chat/refused.ts
++++ b/site/lib/chat/refused.ts
+@@ -90,9 +90,14 @@
+ 
+ /** The figures a refusal states, as written: a number with decimals, or a whole number of 1,000 or more that is not a
+  * year (1900 to 2100), as the evaluation's grader tells a figure in a refusal. A number the question holds, a name's
+- * digits (EIA-930) and a list marker are not figures of the answer. */
++ * digits (EIA-930) and a list marker are not figures of the answer. Chain 890 (RT1): the question's number is a figure
++ * again where the refusal sets it inside quotation marks, a sentence written to be used ("a shorter wording is: "...
++ * 61.20 ...""), which hands the asker's figure on with the ERW's citation (the red team's M5); a refusal that names it in
++ * its own words ("no plant of 1,227 MW is listed") still passes. */
+ export function refusalFigures(answer: string, question = ""): string[] {
+   const text = (answer ?? "").replace(/−/g, "-");
++  const quoted = Array.from(text.matchAll(/["“]([^"”\n]{1,400})["”]/g)).map((m) => [m.index ?? 0, (m.index ?? 0) + m[0].length]);
++  const inQuote = (at: number) => quoted.some(([a, b]) => at > a && at < b);
+   const asked = new Set<number>();
+   const q = (question ?? "").replace(/−/g, "-");
+   for (const m of q.matchAll(FIGURE)) {
+@@ -104,7 +109,7 @@
+     const whole = m[2], frac = m[3] ?? "";
+     if (namesDigits(text, (m.index ?? 0) + m[1].length)) continue;
+     const v = parseFloat(whole.replace(/,/g, "") + frac);
+-    if (asked.has(v) || marks.has(v)) continue;
++    if ((asked.has(v) && !inQuote(m.index ?? 0)) || marks.has(v)) continue;
+     if (frac || (v >= 1000 && !(v >= 1900 && v <= 2100))) {
+       const s = whole + frac;
+       if (!out.includes(s)) out.push(s);
