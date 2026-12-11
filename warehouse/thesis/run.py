@@ -1002,6 +1002,17 @@ def measure_key(series_id):
 
 
 MIN_DRAWN = 3                   # session 14500: with this many trends drawn, the undrawn ones are left out of the report
+# chain 875: a niche about a part of a fleet (its restarts, uprates, renewals, repowering), whose fleet-wide series are
+# a neighbouring subject
+PART_OF_FLEET = r"\b(?:restarts?|uprates?|relicens\w*|licen[cs]e renewals?|life extensions?|repower\w*|retrofits?)\b"
+
+
+def whole_fleet(series_id):
+    """Chain 875: a series of a whole fleet: its table or entity names the fleet, or its entity ends in all
+    ("erw:nuclear_fleet_status|nuclear_fleet:US|reactors", "erw:eia_capacity_factors_annual|eia_epa_cf:nuclear:all|capacity_factor")."""
+    parts = str(series_id or "").split("|")
+    entity = parts[1] if len(parts) > 1 else ""
+    return bool(re.search(r"fleet", parts[0] + " " + entity, re.I) or re.search(r":all$", entity, re.I))
 
 ARR = lambda items: {"type": "array", "items": items}      # noqa: E731
 SCHEMA_M1 = obj({
@@ -1623,6 +1634,12 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         "with their meanings), the trends, five where the series listed below allow (a short title; the claim in one or two sentences as the sources state it; "
         "what statistic measures it), the timing (is the market still being installed or already deploying, and the "
         "evidence sentences from the notes), and one sentence on the policy that bears on it. "
+        # chain 875 (both readers of nuclear try 7: "Stage: still in pilots" beside the NRC's 172 approved uprates; true of
+        # restarts, false of uprates): a market whose parts stand at two stages is deploying, and its timing line names the part
+        # still at its first projects
+        "When the niche's parts stand at different stages (one done many times, one at its first projects), the stage is "
+        "deploying, and the timing sentence names the part that is still at its first projects. A sub-segment is defined by "
+        "what it is, never by one plant's or one company's history. "
         # chain 845 (both readers of nuclear try 5: "launched under Executive Order 14300", an order one page gives and a
         # programme another page gives, joined by the writer; the programme's own page names another order)
         "That policy sentence states what one page of the notes states: it does not join an order, a law or a rule to a "
@@ -3097,7 +3114,8 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
         # series the run pulled and whose report did not show it stays out when the run is assembled again
         for t in [t for t in trends if t["n"] in gone_n]:
             log(f"  trend {t['n']} ({t['title']!r}): the run pulled a series for it and left it out of its report; it stays out")
-        trends = [t for t in trends if t["n"] not in gone_n]
+        # chain 875 (reader B of nuclear try 7: "### 1.", "### 3.", "### 4.": the gap shows a trend was dropped): numbered again
+        trends = [dict(t, n=i) for i, t in enumerate([t for t in trends if t["n"] not in gone_n], 1)]
     if re.search(r"data ?cent|large[- ]loads?|hyperscal", niche, re.I):
         supply = [t for t in trends if t["series"] and str(t["series"]["id"]).split("|")[0].split(":")[-1] in SUPPLY_TABLES]
         rest = [t for t in trends if t["series"] and t not in supply]
@@ -3122,6 +3140,16 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             trends = [x for x in trends if x is not t]
     if twice:
         trends = [dict(t, n=i) for i, t in enumerate(trends, 1)]
+    # chain 875 (both readers of nuclear try 7: "two of the three trends measure the whole fleet, not the niche", the
+    # reactors operating and the fleet's capacity factor, in a report on restarts and uprates; the brief asks that each
+    # series bear on this niche rather than on a neighbouring subject): for a niche about a part of a fleet, a trend
+    # drawn from a series of the whole fleet is left out while a trend of the niche's own series stays drawn
+    if re.search(PART_OF_FLEET, niche, re.I):
+        whole = [t for t in trends if t["series"] and whole_fleet(t["series"]["id"])]
+        if whole and any(t["series"] and t not in whole for t in trends):
+            for t in whole:
+                log(f"  trend {t['n']} ({t['title']!r}): its series is of the whole fleet, a neighbouring subject of a niche about a part of it; left out of the report")
+            trends = [dict(t, n=i) for i, t in enumerate([t for t in trends if t not in whole], 1)]
     drawn = [t for t in trends if t["series"]]
     if len(drawn) >= MIN_DRAWN and len(drawn) < len(trends):
         for t in trends:
@@ -3549,6 +3577,12 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
                 if not re.search(rf"\b{re.escape(grid_.group(1).split()[0])}", said):
                     log(f"    policy: {clean(p.get('title', ''))[:90]!r} is about {grid_.group(1)}, which no trend or scope line names; not listed")
                     continue
+            # chain 875 (both readers of nuclear try 7: the NRC's draft environmental assessment for Duane Arnold stood
+            # under Policy, from the policy monitor, beside the same step in the year's list): one plant's licensing
+            # step is that plant's event, not policy, from the monitor as from the year's list
+            if p and plant_decision(f"{clean(p.get('title', ''))} {clean(x.get('why_it_matters', ''))}", ev.KINDS[5], m2["incumbents"]["players"]):
+                log(f"    policy: {clean(p.get('title', ''))[:90]!r} is a regulator's step on one plant, not policy; not listed")
+                continue
             if p:
                 rd = read_by.get(x["event_id"], {})
                 policy["actions"].append({"date": p.get("event_date", "")[:10], "agency": p.get("agency", ""), "title": clean(p.get("title", "")),
@@ -3777,7 +3811,13 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
     for x in changed:
         if any(x["date"][:7] == d_[:7] and ids_ & set(x["text"].get("sources") or []) for d_, ids_ in leaned_lines):
             weighty.add((x["date"], x["text"]["text"]))
-    timing = {"stage": tim["stage"], "text": F(T(w.get("timing", ""), sorted({i for e in tim["evidence"] for i in e["sources"]}), "timing")),
+    stage_ = tim["stage"]
+    many = stage_ == "being installed" and many_done(trends)
+    if many:
+        # chain 875 (both readers of nuclear try 7: "still in pilots" beside its own trend of 172 approved uprates)
+        log(f"    timing: the stage was 'being installed', and the report's own series counts {many}; the stage is 'deploying'")
+        stage_ = "deploying"
+    timing = {"stage": stage_, "text": F(T(w.get("timing", ""), sorted({i for e in tim["evidence"] for i in e["sources"]}), "timing")),
               "evidence": kept([T(e["text"], e["sources"], "timing evidence") for e in tim["evidence"] if keep(e["sources"])
                                 and (not re.search(r"\d", e.get("text", "")) or any(tb.established((by_src.get(i) or {}).get("url")) for i in keep(e["sources"])))]),
               # chain 845: with the stage's events the list is cut by weight, not by recency (events.keep_first_rank);
@@ -3809,6 +3849,11 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             # datacenter run 51e9b8: the Texas commission's approval of 18 June stood twice, once from the policy monitor
             # and once from the year's list
             log(f"    policy: the year's event of {e['date']} is an action the section already lists that day by {actor}; not listed again")
+            continue
+        if fact_tells(policy.get("fact"), e["text"]["text"]):
+            # chain 875 (both readers of nuclear try 7: "The Nation's Nuclear Reactor Fleet Is on the Rise", an article's
+            # headline, stood under the paragraph that already told the programme it announced)
+            log(f"    policy: the year's event of {e['date']} is what the Policy paragraph already tells; not listed again: {e['text']['text'][:90]!r}")
             continue
         if page and not any(a.get("url") == page["url"] for a in policy["actions"]):
             # readers of nuclear try 5 and storage try 4: "the Policy section only repeats the timeline", word for word.
@@ -4051,6 +4096,40 @@ _OWN_CAPITAL = re.compile(r"initial public offering|\bipo\b|\bs-1\b|go(?:ing)? p
 
 
 _POLICY_WORDS = re.compile(r"\b(?:rules?|rulemaking|regulations?|guidance|polic(?:y|ies)|programmes?|programs?|initiative|tariffs?|laws?|acts?|bills?|executive order)\b", re.I)
+
+
+MANY_DONE = 50      # chain 875: a market whose own count of things done has passed this is past its pilots
+_FIVE = re.compile(r"[a-z]{5,}")      # chain 875: a word of five letters or more, for fact_tells
+
+
+def many_done(trends):
+    """Chain 875: the latest value of a drawn trend that counts the niche's own things done (a variable of a count, not of
+    the whole fleet), with its title, when it has passed MANY_DONE; else ""."""
+    for t in trends or []:
+        s = t.get("series") or {}
+        sid = str(s.get("id") or "")
+        if not sid or whole_fleet(sid) or not re.search(r"count", sid.split("|")[-1], re.I):
+            continue
+        rows = ((t.get("table") or {}).get("rows")) or []
+        try:
+            last = float(str(rows[-1][1]).replace(",", ""))
+        except (IndexError, ValueError, TypeError):
+            continue
+        if last >= MANY_DONE:
+            return f"{last:g} ({t.get('title')})"
+    return ""
+
+
+def fact_tells(fact, text):
+    """Chain 875: does the Policy paragraph already tell this event? Most of the event's words of five letters or more
+    (three at least) and every figure it gives are in the paragraph."""
+    fact = fact.get("text", "") if isinstance(fact, dict) else str(fact or "")
+    words = set(_FIVE.findall((text or "").lower())) - _GENERAL_WORDS
+    if not fact or len(words) < 3:
+        return False
+    have = set(_FIVE.findall(fact.lower()))
+    figures = ev.quantities(text)
+    return len(words & have) >= 0.6 * len(words) and figures <= ev.quantities(fact)
 
 
 def plant_decision(text, kind, players):

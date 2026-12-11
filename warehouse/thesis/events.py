@@ -226,6 +226,13 @@ def dateline(text, head=1200):
         if m:
             break
     if not m:
+        # chain 875 (POWER's page on Google and Constellation, 890 MW: "Sonal C. Patel Wednesday, October 7, 2026 SHARE:",
+        # a byline, the weekday and the day on one line of a page kept without its line breaks): a day written after its
+        # weekday is a dateline wherever it stands in the head, unless a sentence runs through it ("the governor's
+        # Thursday, 17 September 2026 directive": a possessive before it, a word in small letters after it)
+        m = re.search(rf"(?<!'s )(?<!’s )\b(?:Mon|Tues|Wednes|Thurs|Fri|Satur|Sun)day,? (?:({_MON3})[a-z]*\.? (\d{{1,2}})(?:st|nd|rd|th)?,? (20\d\d)|"
+                      rf"(\d{{1,2}})(?:st|nd|rd|th)? ({_MON3})[a-z]*\.?,? (20\d\d))\b(?! [a-z])", (text or "")[:2000])
+    if not m:
         return ""
     mon, d, y = (m.group(1), m.group(2), m.group(3)) if m.group(1) else (m.group(5), m.group(4), m.group(6))
     try:
@@ -293,6 +300,15 @@ def date_checked(date, texts, page_ages=(), today=None, pages=(), cited=None):
 _NUM = re.compile(r"(?<![A-Za-z\d.,])\d[\d,]*(?:\.\d+)?")
 _WORD_NUM = {"one": "1", "two": "2", "three": "3", "four": "4", "five": "5", "six": "6", "seven": "7", "eight": "8", "nine": "9", "ten": "10",
              "eleven": "11", "twelve": "12", "fifteen": "15", "twenty": "20"}
+
+
+_TERM = re.compile(r"\b\d+[- ](?:years?|months?|weeks?|days?)\b|\b(?:one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|fifteen|twenty)[- ](?:years?|months?|weeks?|days?)\b", re.I)
+
+
+def quantities(text):
+    """Chain 875: the figures of a sentence that tell its event apart: no year, and no term ("20-year", "a 15-year
+    supply agreement"), which two agreements of one seller share."""
+    return _numbers(_TERM.sub(" ", text or "")) - {str(y) for y in range(2000, 2100)}
 
 
 def _numbers(text):
@@ -490,22 +506,23 @@ def same_event(a, b):
     pa, pb = set(party_keys(a.get("parties", ""))), set(party_keys(b.get("parties", "")))
     # two sentences that each give figures and share none are two events, whatever page tells both (a commitment of
     # USD 5 billion to one owner and one of USD 4.2 billion to another, three weeks apart, on one agency's pages: the
-    # store of 10 December made one event of them and the second was lost)
-    na, nb = (_numbers(x["what"]) - {str(y) for y in range(2000, 2100)} for x in (a, b))
+    # store of 10 December made one event of them and the second was lost). Chain 875: a term is not a figure of the
+    # event (Google's agreement for 890 MW of Constellation's uprates and Amazon's for 690 MW at Calvert Cliffs, a week
+    # apart, were one event by their "20-year" alone, and the larger was lost from every report of 11 December)
+    na, nb = (quantities(x["what"]) for x in (a, b))
     if na and nb and not na & nb:
         return _key(a) == _key(b)
     if {s["url"] for s in a["sources"]} & {s["url"] for s in b["sources"]} and a["kind"] == b["kind"]:
         if not pa or not pb or pa & pb:
             return True
-    years = {str(y) for y in range(2000, 2100)}
     # one launch told by the agency and by the press: the same day, the same kind and a figure in common (the parties'
     # names can differ: "the Department of Energy", "the US Department of Energy")
-    if len(a["date"]) == 10 and a["date"] == b["date"] and a["kind"] == b["kind"] and (_numbers(a["what"]) & _numbers(b["what"])) - years:
+    if len(a["date"]) == 10 and a["date"] == b["date"] and a["kind"] == b["kind"] and na & nb:
         return True
     if pa & pb:
         if len(a["date"]) == 10 and a["date"] == b["date"]:
             return True
-        if a["kind"] == b["kind"] and (_numbers(a["what"]) & _numbers(b["what"])) - years:
+        if a["kind"] == b["kind"] and na & nb:
             return True
         # one step told a day apart by two pages (fuel loaded and the head back on, 30 November and 1 December)
         wa, wb = (set(re.findall(r"[a-z]{4,}", x["what"].lower())) for x in (a, b))
@@ -536,17 +553,79 @@ def add_event(store, e):
     return True
 
 
-def tidy(store, log=lambda *_: None):
-    """Chain 875: the lines already held merged by today's rule of one event (same_event), the line of first rank and
-    with a day kept first; their pages joined, the day a passage writes kept. No model call. Returns how many merged."""
-    held = sorted(store.get("events") or [], key=lambda e: (int(e.get("rank") or 3), -len(e["date"]), e["date"]))
+def tidy(store, log=lambda *_: None, pages=None, today=None):
+    """Chain 875: the lines already held pass today's rules: a line drawn from a regulator's letter on another subject
+    goes (other_subject, with the pages' texts); a page that holds none of a line's figures while another of its pages
+    does is no longer cited for it (fitting_sources); a clause that tells another held line's event is cut (one_event);
+    then the lines are merged by today's rule of one event (same_event), the line of first rank and with a day kept
+    first; their pages joined, the day a passage writes kept. No model call. Returns how many lines went."""
+    texts = {u: (p or {}).get("text") or "" for u, p in ((pages or {}).get("pages") or {}).items()}
+    held = []
+    for e in store.get("events") or []:
+        other = other_subject(e["what"], [texts.get(s["url"], "") for s in e.get("sources") or []])
+        if other:
+            log(f"  events, tidied: {e['date']} {e['what'][:100]!r} left out: its letter is on another subject ({other[:80]})")
+            store.setdefault("left_out", []).append({"date": e["date"], "what": e["what"], "reason": f"the regulator's letter it cites is on another subject ({other[:100]})",
+                                                     "pages": [s["url"] for s in e["sources"]][:4], "found_by": "tidy", "day": (today or dt.date.today()).isoformat()})
+            continue
+        fitting_sources(e, log, texts)
+        held.append(e)
+    for e in held:
+        one_event(e, [x for x in held if x is not e], log)
+    held = sorted(held, key=lambda e: (int(e.get("rank") or 3), -len(e["date"]), e["date"]))
     out = {"events": []}
     for e in held:
         if not add_event(out, e):
             log(f"  events, tidied: {e['date']} {e['what'][:100]!r} is a line already held; its pages joined to it")
-    gone = len(held) - len(out["events"])
+    gone = len(store.get("events") or []) - len(out["events"])
     store["events"] = sorted(out["events"], key=lambda e: e["date"])
     return gone
+
+
+def fitting_sources(e, log=lambda *_: None, texts=None):
+    """Chain 875 (both readers of nuclear try 7: POWER's page on Google's agreement for 890 MW of Constellation's uprates
+    was cited for Amazon's 690 MW at Calvert Cliffs and for Vistra's USD 4.2 billion loan, and the event it tells was in
+    no line): a page whose passages hold none of a line's figures is not cited for that line when another of its pages
+    holds one. A page is judged on its whole text where the stage kept it (texts), since a stored passage is cut short;
+    a page with no text kept is left as it is. Returns the pages taken off."""
+    want = quantities(e.get("what"))
+    if not want or len(e.get("sources") or []) < 2:
+        return []
+    texts = texts or {}
+    holds = [not texts.get(s["url"]) or bool(want & quantities(texts[s["url"]] + " " + " ".join(s.get("passages") or []))) for s in e["sources"]]
+    if all(holds) or not any(h and texts.get(s["url"]) for s, h in zip(e["sources"], holds)):
+        return []
+    gone = [s["url"] for s, h in zip(e["sources"], holds) if not h]
+    if gone:
+        e["sources"] = [s for s, h in zip(e["sources"], holds) if h]
+        log(f"  events, tidied: {e['date']} {e['what'][:80]!r}: {len(gone)} page(s) holding none of its figures no longer cited for it: {', '.join(gone)[:200]}")
+    return gone
+
+
+def one_event(e, others, log=lambda *_: None):
+    """Chain 875 (both readers of nuclear try 7: "A Nuclear Regulatory Commission inspection report revealed two low-level
+    violations at Palisades ...; a fuel-loading incident involving a partially used fuel assembly delayed the restart
+    indefinitely", dated August, while the incident and the delay of 28 September stood as their own line): a clause
+    after a semicolon whose words are nearly all another held line's, on a party in common, is that line's event and is
+    cut. Returns True when the line changed."""
+    parts = [p.strip() for p in re.split(r";\s+", e.get("what") or "")]
+    if len(parts) < 2:
+        return False
+    keep = [parts[0]]
+    pe = set(party_keys(e.get("parties", "")))
+    for p in parts[1:]:
+        wp = set(re.findall(r"[a-z]{4,}", p.lower()))
+        dup = len(wp) >= 5 and any(pe & set(party_keys(o.get("parties", ""))) and
+                                   len(wp & set(re.findall(r"[a-z]{4,}", o["what"].lower()))) >= 0.6 * len(wp) for o in others)
+        if dup:
+            log(f"  events, tidied: {e['date']} the clause {p[:90]!r} tells another held line's event; cut")
+        else:
+            keep.append(p)
+    if len(keep) == len(parts):
+        return False
+    what = "; ".join(keep).rstrip(".") + "."
+    e["what"] = what[0].upper() + what[1:]
+    return True
 
 
 def day_written(e):
@@ -557,6 +636,37 @@ def day_written(e):
     mon, d = tb.MONTHS[int(m.group(2)) - 1][:3], int(m.group(3))
     text = " ".join(p for s in e.get("sources") or [] for p in s.get("passages") or [])
     return bool(re.search(rf"\b{d}(?:st|nd|rd|th)? {mon}[a-z]*\b|\b{mon}[a-z]*\.? {d}(?:st|nd|rd|th)?\b|\b{m.group(0)}\b", text, re.I))
+
+
+_POWER_CLAIM = re.compile(r"\b(?:megawatts? thermal|MWt|power levels?|uprates?|thermal power)\b", re.I)
+_POWER_SUBJECT = re.compile(r"(?i)uprate|power level|power increase|thermal power|measurement uncertainty|\bMUR\b|\bEPU\b|\bpower\b")
+
+
+def letter_subject(text):
+    """Chain 875: the subject a regulator's letter names on its SUBJECT line ("COMANCHE PEAK NUCLEAR POWER PLANT, UNIT
+    NOS. 1 AND 2 - ISSUANCE OF AMENDMENT NOS. 197 AND 197, RESPECTIVELY, RE: APPLICATION TO REVISE TECHNICAL
+    SPECIFICATIONS TO ADOPT TSTF-547 ..."): its action part, after the plant's name, or ""."""
+    m = re.search(r"\bSUBJECT:\s*(.{20,500}?)(?=\s*\(EPID|\s+Dear\b|$)", (text or "")[:4000], re.S)
+    if not m:
+        return ""
+    subject = " ".join(m.group(1).split())
+    action = re.split(r"\s+[-" + chr(0x2013) + r"]\s+", subject, maxsplit=1)
+    return action[-1]
+
+
+def other_subject(what, texts):
+    """Chain 875 (both readers of nuclear try 7: "The NRC authorized Vistra Operations Company to operate Comanche Peak at
+    reactor core power levels up to 3,458 megawatts thermal ..." stood as an uprate; the letter, ML26181A038, issues an
+    amendment on rod position rules, and the power sentence is the licence's standing condition, reprinted on its
+    amended page): a sentence that tells of a power level or an uprate, drawn from a regulator's letter whose SUBJECT line
+    names neither, is not that letter's event. Returns the letter's subject when that is so, else ""."""
+    if not _POWER_CLAIM.search(what or ""):
+        return ""
+    subjects = [letter_subject(t) for t in texts if t]
+    subjects = [s for s in subjects if s]
+    if subjects and not any(_POWER_SUBJECT.search(re.sub(r"(?i)nuclear power (?:plant|station)|power (?:plant|station)", " ", s)) for s in subjects):
+        return subjects[0]
+    return ""
 
 
 def checked_events(r, rows, today, log, found_by, run_day, page_texts=None, retry=None):
@@ -596,6 +706,10 @@ def checked_events(r, rows, today, log, found_by, run_day, page_texts=None, retr
             continue
         if not in_span(got, today):
             no(f"its date {got} is outside the twelve months")
+            continue
+        other = other_subject(what, [page_texts.get(s["url"], "") for s, _ in prim])
+        if other:
+            no(f"the regulator's letter it cites is on another subject ({other[:100]}); the power level it names is the licence's standing condition")
             continue
         miss = figures_missing(what, texts)
         if miss and retry is not None:      # asked once more without the figures no page holds (without_figures)
@@ -1055,7 +1169,37 @@ def _stand_rows(r, rows, today, log, found_by, run_day, texts):
     return kept, out
 
 
-def from_pages(r, niche, geography, store, pages_store, log, today=None, most_pages=60, most_chars=2200, batch=20):
+_HEAD_FIGURE = re.compile(r"(?i)(?:\$|usd ?)?\b(\d[\d,.]*)\s*(?:-|\s)?(?:mw|gw|mwe|mwt|megawatts?|gigawatts?|billion|million|bn|b|m)\b")
+
+
+def headline_figures(url, text):
+    """Chain 875: the figures a page's headline gives (its address's words, "google-deal-backs-890-mw-of-constellation-
+    nuclear-uprates-at-11-pjm-reactors"; else the first sentence of its text), as quantities."""
+    found = set()
+    for words in (title_of(url), (text or "")[:300]):
+        for m in _HEAD_FIGURE.finditer(words.replace("-", " ")):
+            found |= quantities(m.group(1))
+        if found:
+            break
+    return found
+
+
+def headline_passage(text, figures, anchors, today, most_chars=2200):
+    """Chain 875: a page's sentences that hold its headline's figures first (the lead of the article), then those that
+    name the niche, in the page's order, up to most_chars."""
+    out, size = [], 0
+    sents = list(enumerate(_sentences(text)))
+    first = [(n, s) for n, s in sents if quantities(s) & figures and len(s) >= 40]
+    for n, s in first[:4]:
+        if size + len(s) + 1 <= most_chars and s not in [x for _, x in out]:
+            out.append((n, s))
+            size += len(s) + 1
+    rest = page_passages(text, anchors, today, max(0, most_chars - size))
+    passage = " ".join(s for _, s in sorted(out))
+    return (passage + " " + rest).strip() if rest and rest not in passage else passage
+
+
+def from_pages(r, niche, geography, store, pages_store, log, today=None, most_pages=60, most_chars=2200, batch=20, headlines=False):
     """Chain 875 (cause C of docs/state/c875/missing_year.md: the NRC's chilled work environment finding at Palisades,
     PSEG's Salem uprate, FERC's waiver for Crane and the Licensing Board's denial on Duane Arnold were each on a page the
     stage had fetched and kept, and no event was drawn from them): the primary pages the stage holds are read again,
@@ -1067,15 +1211,27 @@ def from_pages(r, niche, geography, store, pages_store, log, today=None, most_pa
     anchors = anchors_of(store, niche)
     parties = "; ".join(dict.fromkeys(e.get("parties", "") for e in store.get("events") or []))
     chosen = []
+    # chain 875 (POWER's page on Google's agreement for 890 MW of Constellation's uprates was read, and its event was
+    # joined to another line by a term in common; both readers of nuclear try 7 named the agreement missing): with
+    # headlines, the pages whose headline gives a figure that no held line gives, read around that figure
+    held_figures = set()
+    for e in store.get("events") or []:
+        held_figures |= quantities(e.get("what"))
     for url, rec in (pages_store.get("pages") or {}).items():
         if not pg.holds_good(rec) or not primary_kind(url, parties):
             continue
-        passage = page_passages(rec["text"], anchors, today, most_chars)
+        if headlines:
+            figs = headline_figures(url, rec["text"])
+            if not figs or figs & held_figures:
+                continue
+            passage = headline_passage(rec["text"], figs, anchors, today, most_chars)
+        else:
+            passage = page_passages(rec["text"], anchors, today, most_chars)
         if passage:
             chosen.append((url, rec, passage))
     chosen = chosen[:most_pages]
-    summary = {"day": run_day, "new": 0, "left_out": 0, "leads": 0, "leads_found": 0, "pages": len(chosen)}
-    log(f"  events, the pages held: {len(chosen)} primary pages hold a passage that names the niche ({len(anchors)} words looked for)")
+    summary = {"day": run_day, "new": 0, "left_out": 0, "leads": 0, "leads_found": 0, "pages": len(chosen), "headlines": headlines}
+    log(f"  events, the pages held{' (headlines)' if headlines else ''}: {len(chosen)} primary pages hold a passage that names the niche ({len(anchors)} words looked for)")
     for at in range(0, len(chosen), batch):
         blocks, texts = [], {}
         for url, rec, passage in chosen[at:at + batch]:
@@ -1344,6 +1500,8 @@ def main(argv=None):
     ap.add_argument("--recheck", action="store_true", help="no search and no reader: every stored event is read once more against the passages of its own pages")
     ap.add_argument("--from-pages", action="store_true", help="chain 875: no search and no request: the primary pages the store holds are read for the dated events they state")
     ap.add_argument("--pages-most", type=int, default=60, help="chain 875: with --from-pages, the most pages read")
+    ap.add_argument("--headlines", action="store_true",
+                    help="chain 875: with --from-pages, only the pages whose headline gives a figure no held line gives, each read around that figure")
     ap.add_argument("--tidy", action="store_true", help="chain 875: no model call: the lines held merged by today's rule of one event")
     ap.add_argument("--blind-check", action="store_true",
                     help="chain 875: a reader shown no list names what the twelve months should hold; each lead is matched to the store or searched on primary hosts, else written down as not found")
@@ -1385,11 +1543,11 @@ def main(argv=None):
             summary = {"day": dt.date.today().isoformat(), "new": 0, "left_out": out, "leads": 0, "leads_found": 0, "recheck": True}
             store["passes"].append(dict(summary, usd=round(r.cost, 4), searches=r.searches, calls=r.calls))
         elif args.tidy:
-            gone = tidy(store, log)
+            gone = tidy(store, log, pages_store, dt.date.today())
             summary = {"day": dt.date.today().isoformat(), "new": 0, "left_out": 0, "leads": 0, "leads_found": 0, "tidied": gone}
             store["passes"].append(dict(summary, usd=0.0, searches=0, calls=0, search=False))
         elif args.from_pages:
-            summary = from_pages(r, args.niche, args.geography, store, pages_store, log, dt.date.today(), most_pages=args.pages_most)
+            summary = from_pages(r, args.niche, args.geography, store, pages_store, log, dt.date.today(), most_pages=args.pages_most, headlines=args.headlines)
         elif args.blind_check:
             summary = blind_check(r, args.niche, args.geography, store, log, dt.date.today(), most=args.leads,
                                   lead_searches=args.lead_searches, hosts=hosts, read=read)

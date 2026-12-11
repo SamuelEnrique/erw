@@ -336,5 +336,80 @@ class TheWritersRun(unittest.TestCase):
         self.assertEqual(R.YEAR_MOST, 20)
 
 
+def _event(date, what, parties, urls=("https://www.example.gov/a",), kind=None, passages=("",)):
+    return {"date": date, "what": what, "kind": kind or EV.KINDS[0], "rank": 1, "parties": parties,
+            "sources": [{"url": u, "passages": list(passages)} for u in urls]}
+
+
+class TryEight(unittest.TestCase):
+    """Chain 875, the mends from both readers of nuclear try 7."""
+
+    def test_a_term_is_not_a_figure_of_the_event(self):
+        self.assertEqual(EV.quantities("a 20-year agreement for 890 MW and a 15-year supply of 2,700 MW in 2026"), {"890", "2700"})
+        google = _event("2026-10-06", "Google and Constellation Energy signed a 20-year power purchase agreement to support USD 4.3 billion of upgrades, adding 890 MW.",
+                        "Google; Constellation Energy", urls=("https://www.powermag.com/google-deal",))
+        amazon = _event("2026-09-30", "Constellation Energy and Amazon announced a 20-year power purchase agreement for Calvert Cliffs, with Amazon receiving 690 megawatts.",
+                        "Constellation Energy; Amazon", urls=("https://www.constellationenergy.com/news/calvert",))
+        self.assertFalse(EV.same_event(amazon, google))
+
+    def test_a_letter_on_another_subject_is_not_an_uprate(self):
+        letter = ("August 11, 2026 Mr. Ken J. Peters SUBJECT: COMANCHE PEAK NUCLEAR POWER PLANT, UNIT NOS. 1 AND 2 - ISSUANCE OF AMENDMENT "
+                  "NOS.197 AND 197, RESPECTIVELY, RE: APPLICATION TO REVISE TECHNICAL SPECIFICATIONS TO ADOPT TSTF-547, CLARIFICATION OF ROD "
+                  "POSITION REQUIREMENTS (EPID L-2025-LLA-0187) Dear Mr. Peters: ...")
+        self.assertIn("TSTF-547", EV.letter_subject(letter))
+        what = "The NRC authorized Vistra Operations Company to operate Comanche Peak at reactor core power levels up to 3,612 megawatts thermal."
+        self.assertTrue(EV.other_subject(what, [letter]))
+        uprate = letter.replace("APPLICATION TO REVISE TECHNICAL SPECIFICATIONS TO ADOPT TSTF-547, CLARIFICATION OF ROD POSITION REQUIREMENTS",
+                                "MEASUREMENT UNCERTAINTY RECAPTURE POWER UPRATE")
+        self.assertEqual(EV.other_subject(what, [uprate]), "")
+        self.assertEqual(EV.other_subject("The NRC issued Amendment No. 307 to Crane Clean Energy Center.", [letter]), "")
+
+    def test_a_page_holding_none_of_the_figures_is_not_cited(self):
+        e = _event("2026-09-30", "Amazon receives 690 megawatts at Calvert Cliffs.", "Amazon",
+                   urls=("https://a.example/calvert", "https://b.example/loan", "https://c.example/notext"))
+        gone = EV.fitting_sources(e, texts={"https://a.example/calvert": "Amazon gets 690 megawatts.", "https://b.example/loan": "A loan of $5 billion."})
+        self.assertEqual(gone, ["https://b.example/loan"])
+        self.assertEqual([s["url"] for s in e["sources"]], ["https://a.example/calvert", "https://c.example/notext"])
+
+    def test_a_clause_telling_another_lines_event_is_cut(self):
+        e = _event("2026-08", "An NRC inspection report revealed two low-level violations at Palisades; a fuel-loading incident involving a partially "
+                   "used fuel assembly delayed the restart indefinitely.", "Nuclear Regulatory Commission; Palisades")
+        other = _event("2026-09-28", "Holtec International delayed the Palisades restart indefinitely after a fuel-loading incident left a used fuel "
+                       "assembly stuck in the reactor vessel.", "Holtec International; Palisades")
+        self.assertTrue(EV.one_event(e, [other]))
+        self.assertEqual(e["what"], "An NRC inspection report revealed two low-level violations at Palisades.")
+
+    def test_a_dateline_after_a_byline_on_one_line(self):
+        text = "Google Deal Backs 890 MW Sonal C. Patel Wednesday, October 7, 2026 SHARE: Hyperscaler Google and Constellation"
+        self.assertEqual(EV.dateline(text), "2026-10-07")
+        self.assertEqual(EV.dateline("the governor's August 3, 2026 directive"), "")
+
+    def test_a_headline_figure_no_line_holds(self):
+        url = "https://www.powermag.com/google-deal-backs-890-mw-of-constellation-nuclear-uprates-at-11-pjm-reactors/"
+        self.assertEqual(EV.headline_figures(url, ""), {"890"})
+        text = "Menu. Google and Constellation signed a PPA that is slated to add 890 MW of capacity by 2032. Other news of the day."
+        self.assertIn("890 MW", EV.headline_passage(text, {"890"}, ["constellation"], TODAY))
+
+    def test_a_series_of_the_whole_fleet(self):
+        self.assertTrue(R.whole_fleet("erw:nuclear_fleet_status|nuclear_fleet:US|reactors"))
+        self.assertTrue(R.whole_fleet("erw:eia_capacity_factors_annual|eia_epa_cf:nuclear:all|capacity_factor"))
+        self.assertFalse(R.whole_fleet("erw:nrc_license_actions|nrc_uprates:US|approved_count_cumulative"))
+        self.assertRegex("nuclear restarts and uprates", R.PART_OF_FLEET)
+        self.assertNotRegex("datacenter time to power", R.PART_OF_FLEET)
+
+    def test_a_market_done_many_times_is_deploying(self):
+        count = {"title": "NRC approvals of uprates", "series": {"id": "erw:nrc_license_actions|nrc_uprates:US|approved_count_cumulative"},
+                 "table": {"rows": [["2024-01-01", "172"], ["2025-01-01", "172"]]}}
+        fleet = {"title": "reactors", "series": {"id": "erw:nuclear_fleet_status|nuclear_fleet:US|reactors_count"}, "table": {"rows": [["2025-01-01", "94"]]}}
+        self.assertTrue(R.many_done([count]))
+        self.assertEqual(R.many_done([fleet]), "")
+
+    def test_the_policy_paragraph_already_tells_it(self):
+        fact = ("In March 2026 the Department of Energy launched the UPRISE Initiative, which aims for 5 GW of additional nuclear "
+                "capacity by 2029 through uprates, restarts and license renewals.")
+        self.assertTrue(R.fact_tells(fact, "The Department of Energy launched the UPRISE Initiative for 5 GW of additional nuclear capacity through uprates and restarts."))
+        self.assertFalse(R.fact_tells(fact, "The Nuclear Regulatory Commission's final rule on contested adjudications took effect."))
+
+
 if __name__ == "__main__":
     unittest.main()
