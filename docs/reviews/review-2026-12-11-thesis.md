@@ -1,4 +1,4 @@
-Not cleared (so far): nuclear restarts and uprates stopped after three failures, best 6 and 6 (try 9); datacenter time to power 4 and 4 (try 6), try 7 being written; model spend USD 8.0 of 15.
+Not cleared (so far): nuclear restarts and uprates stopped after three failures, best 6 and 6 (try 9); datacenter time to power 4 and 4 (try 6), try 7 with two fresh readers; model spend USD 11.52 of 15.
 
 # Thesis Builder, 11 December 2026: the year's events gathered before the writer (chain 875, window 2)
 
