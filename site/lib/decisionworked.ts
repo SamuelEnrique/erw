@@ -35,7 +35,11 @@ type Facts = { publishers: string; license: string; status: string; retrieved: s
 type BatteryOption = { hub: string; months: string[]; days: number[]; revenue_usd_per_mw_year: number; days_carbon: number; days_out_list: string[]; t_avoided_per_mw: number; t_avoided_counting_left_per_mw?: number; mwh_left_per_mw?: number };
 type FlexOption = { label: string; mw: number; hours: number; cost_usd: number; t_co2: number; usd_per_mwh: number; kg_per_mwh: number };
 type PlantFigures = { technology: string; size_mw: number; heat_rate_btu_per_kwh: number; vom_usd_per_mwh: number; fom_usd_per_kw_year: number; overnight_usd_per_kw: number; overnight_tx_usd_per_kw: number };
-type GasPlant = PlantFigures & { dollars: string; source: string; url: string; retrieved: string; why: string; tx_source: string; beside: PlantFigures };
+type FleetRate = { heat_rate_btu_per_kwh: number; what: string; source: string; url: string; retrieved: string };
+type GasPlant = PlantFigures & { dollars: string; source: string; url: string; retrieved: string; why: string; tx_source: string; beside: PlantFigures; fleet?: FleetRate };
+/** chain 870, session 17030 (Samuel's part D of 11 December 2026): record 4's turbine burns at the heat rate the reader
+ * chooses, EIA's tested fleet rate (the default) or the AEO2026 new unit; only the heat rate changes with it. */
+export type HeatRate = "fleet" | "new";
 type GasCo2 = { kg_per_mmbtu: number; lb_per_mmbtu: number; source: string; url: string; retrieved: string; basis: string };
 type WorkedFile = {
   built: string;
@@ -234,10 +238,17 @@ function flexRecord(W: WorkedFile = WORKED): DecisionRecord {
  * input is published and named with its address (worked.json, record 4: EIA's AEO2026 table, EIA's CO2 coefficient,
  * Henry Hub from eia_fuel_spot_prices). Both sides over ERCOT's own last twelve complete months; the tons of both over
  * the hours ERCO's intensity is held, so they count the same hours. */
-function gasRecord(W: WorkedFile = WORKED): DecisionRecord {
+function gasRecord(W: WorkedFile = WORKED, rate: HeatRate = "fleet"): DecisionRecord {
   const r = W.records[3];
   const ld = W.records[1];
   const p = r.plant, c = r.co2;
+  // chain 870 (part D): the fleet's tested rate where the file holds it (the default), else the new unit's, said so
+  const fl = rate === "fleet" ? p.fleet : undefined;
+  const heat = fl ? fl.heat_rate_btu_per_kwh : p.heat_rate_btu_per_kwh;
+  const kgMwh = (heat / 1000) * c.kg_per_mmbtu;
+  const heatWords = fl
+    ? `${heat.toLocaleString("en-US")} Btu per kWh, ${fl.what} (${fl.source}, ${fl.url}, read ${fl.retrieved.slice(0, 10)}); the new unit's rate, ${p.heat_rate_btu_per_kwh.toLocaleString("en-US")}, is the other choice`
+    : `${heat.toLocaleString("en-US")} Btu per kWh, EIA's new unit at full load (${p.source}); ${rate === "fleet" ? "the fleet's tested rate is not in this file" : `the fleet's tested rate, ${p.fleet ? p.fleet.heat_rate_btu_per_kwh.toLocaleString("en-US") : "not in this file"}, is the other choice`}`;
   const RUN = { run: "flat", n: 0, pct: 0, shift: 0 } as const;
   const main = INDEX.grids.ercot.main;
   const ms = lastTwelve(monthsOf(FILES.ercot, main, "rt", RUN)) ?? [];
@@ -252,7 +263,7 @@ function gasRecord(W: WorkedFile = WORKED): DecisionRecord {
   }
   const hh = months.map((m) => r.henry_hub.months[m]);
   const hhMissing = months.filter((_, i) => !hh[i]);
-  const mmbtuPerMwh = p.heat_rate_btu_per_kwh / 1000;
+  const mmbtuPerMwh = heat / 1000;
   const mwh = ms.reduce((s, m) => s + m.due * r.mw, 0);
   const fuel = ms.reduce((s, m, i) => s + (hh[i] ? hh[i][0] * mmbtuPerMwh * m.due * r.mw : 0), 0);
   const vom = p.vom_usd_per_mwh * mwh, fom = p.fom_usd_per_kw_year * r.mw * 1000;
@@ -290,7 +301,7 @@ function gasRecord(W: WorkedFile = WORKED): DecisionRecord {
   const b: Option = {
     label: "B, a gas turbine on site", place: "on site, in Texas", mw: r.mw,
     assumptions: [
-      `${p.technology}, EIA's figures: heat rate ${p.heat_rate_btu_per_kwh.toLocaleString("en-US")} Btu per kWh, variable O&M USD ${p.vom_usd_per_mwh.toFixed(2)} per MWh, fixed O&M USD ${p.fom_usd_per_kw_year.toFixed(2)} per kW a year, overnight capital USD ${p.overnight_usd_per_kw.toLocaleString("en-US")} per kW (${p.dollars}; ${p.source}, ${p.url}, read ${p.retrieved.slice(0, 10)})`,
+      `${p.technology}: heat rate ${heatWords}. EIA's figures for the new unit: variable O&M USD ${p.vom_usd_per_mwh.toFixed(2)} per MWh, fixed O&M USD ${p.fom_usd_per_kw_year.toFixed(2)} per kW a year, overnight capital USD ${p.overnight_usd_per_kw.toLocaleString("en-US")} per kW (${p.dollars}; ${p.source}, ${p.url}, read ${p.retrieved.slice(0, 10)})`,
       `run at ${r.mw} MW in every hour; no spare unit and no outage are counted, though a site would need both`,
       `gas at the Henry Hub spot price of each month (${r.henry_hub.table}, EIA); a Texas plant buys at its own hub and pays for delivery, neither of which is here`,
       `CO2 at ${c.kg_per_mmbtu} kg per MMBtu of gas burned (${c.source}, ${c.url}, read ${c.retrieved.slice(0, 10)}): ${c.basis}`,
@@ -299,6 +310,7 @@ function gasRecord(W: WorkedFile = WORKED): DecisionRecord {
     usdWhy: none ?? (hhMissing.length ? `no Henry Hub price held for ${hhMissing.join(", ")}` : undefined),
     t: none || lacking.length ? null : tGasHeld, tWhy: none ?? (lacking.length ? `no intensity held for ${lacking.join(", ")}` : undefined),
     rows: [
+      ["Heat rate", `${heat.toLocaleString("en-US")} Btu per kWh (${fl ? "EIA's tested fleet rate, 2025" : "EIA AEO2026, a new unit"}): ${kgMwh.toFixed(1)} kg CO2 per MWh at ${c.kg_per_mmbtu} kg per MMBtu`],
       ["Fuel, the twelve months", hhMean === null ? "not held" : `${money(fuel)}: ${Math.round(mwh).toLocaleString("en-US")} MWh at ${mmbtuPerMwh.toFixed(3)} MMBtu per MWh and Henry Hub USD ${hhMean.toFixed(2)} per MMBtu on average`],
       ["O&M, the twelve months", `variable ${money(vom)}, fixed ${money(fom)} (${p.dollars})`],
       ["Capital, not in the dollars above", `overnight USD ${p.overnight_tx_usd_per_kw.toLocaleString("en-US")} per kW in Texas, ${money(p.overnight_tx_usd_per_kw * r.mw * 1000)} for ${r.mw} MW (${p.dollars}; ${p.tx_source}; the national figure of Table 3 is USD ${p.overnight_usd_per_kw.toLocaleString("en-US")} per kW), before interest during construction and before any spare unit`],
@@ -320,15 +332,16 @@ function gasRecord(W: WorkedFile = WORKED): DecisionRecord {
 }
 
 /** The worked records, in the order of the chain's prompt (the fourth, the gas plant, from its part D). */
-function averageRecords(): DecisionRecord[] {
+function averageRecords(rate: HeatRate = "fleet"): DecisionRecord[] {
+  if (rate === "new") return [batteryRecord(), loadRecord(), flexRecord(), gasRecord(WORKED, "new")];
   return [batteryRecord(), loadRecord(), flexRecord(), gasRecord()];
 }
-export function workedRecords(): DecisionRecord[] {
-  const avg = averageRecords();
+export function workedRecords(rate: HeatRate = "fleet"): DecisionRecord[] {
+  const avg = averageRecords(rate);
   // chain 840, session 15802: each record built again from worked_marginal.json (decision_records.py with EPA AVERT's
   // marginal rate for the hour of day and month in place of the average rate, over the same hours), and its tons set
   // beside the average figures as tm; the average figures, the dollars and the count are unchanged
-  const mar = [batteryRecord(WORKED_M), loadRecord(WORKED_M), flexRecord(WORKED_M), gasRecord(WORKED_M)];
+  const mar = [batteryRecord(WORKED_M), loadRecord(WORKED_M), flexRecord(WORKED_M), gasRecord(WORKED_M, rate)];
   return avg.map((r, i) => {
     const m = mar[i];
     const at = "EPA AVERT's marginal rate (2023 fleet) for the hour of day and month, over the same hours";
@@ -341,4 +354,14 @@ export function workedRecords(): DecisionRecord[] {
     } as Record<string, string>)[r.id] ?? `t CO2 at ${at}`;
     return { ...r, tm: { a: m.a.t, b: m.b.t, aWhy: m.a.t === null ? m.a.tWhy : undefined, bWhy: m.b.t === null ? m.b.tWhy : undefined, words } };
   });
+}
+
+/** chain 870 (part D): the two heat rates record 4 offers, each with its source, read from the built file; the fleet's
+ * first, the default. A choice the file does not hold is left out. */
+export function heatRateChoices(): { key: HeatRate; label: string; source: string }[] {
+  const p = WORKED.records[3].plant;
+  const out: { key: HeatRate; label: string; source: string }[] = [];
+  if (p.fleet) out.push({ key: "fleet", label: `EIA's tested fleet rate, ${p.fleet.heat_rate_btu_per_kwh.toLocaleString("en-US")} Btu per kWh`, source: `${p.fleet.what}; ${p.fleet.source}, ${p.fleet.url}` });
+  out.push({ key: "new", label: `EIA AEO2026 new unit, ${p.heat_rate_btu_per_kwh.toLocaleString("en-US")} Btu per kWh`, source: `${p.technology} at full load; ${p.source}, ${p.url}` });
+  return out;
 }
