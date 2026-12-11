@@ -131,7 +131,7 @@ Refused, five: g03 (batteries planned for 2027, with the reason "not forecasts",
 
 ## A fourth set of twenty, beside the ten stored cards of Friday's page (main at `2a1d7cde7`, and `wip/c840-D` at `557b95f5e`, 00:39 UTC 11 December)
 
-The questions: [`edge_questions_4.json`](edge_questions_4.json), committed before any was put to the engine: two beside each of the ten written answers that are on main and stand as the stored cards of the Research page. The general path off, no model call. **On main, 10 of 20 are taken by a written answer, and every one of the ten is given the card's own figure where another thing was asked** (row BW37 for window 1). No figure is wrong; each is the stored card's, right by the checks of the earlier reads.
+The questions: [`edge_questions_4.json`](edge_questions_4.json), committed before any was put to the engine: two beside each of the ten written answers that are on main and stand as the stored cards of the Research page. The general path off, no model call. **On main, 10 of 20 are taken by a written answer, and every one of the ten is given the card's own figure where another thing was asked** (row BW37 for window 1). No figure is wrong: each card's figures were worked again by hand (`runs/c845/head8_hand.py`, `runs/c845/head10_hand.py`: the premium USD 0.52 in 2019, 13.65 in 2025, 13.68 in 2022; batteries 107 to 13,909 MW; nuclear 8,406 MW over 294 days against 8,877, the worst day 22,175 MW on 2026-04-20; the allowance USD 32.88 against 28.32; gas 3,834 Bcf, 2.0% below and 3.4% above; the large loads' 3,675 of 8,927 MW).
 
 | Question | The card's answer on main | What was asked, by hand where the table holds it |
 |---|---|---|
@@ -144,7 +144,7 @@ The questions: [`edge_questions_4.json`](edge_questions_4.json), committed befor
 | h13, the state whose crude output **fell** most | where it grew most: New Mexico, 185 thousand barrels a day more, to 2,420 | Texas, 72 thousand barrels a day less, 5,840 to 5,768 between 2025-07 and 2026-07 |
 | h14, grew most over **five years** | the same card, one year | New Mexico again, 1,118 thousand barrels a day more, 1,302 to 2,420. Not taken on window 1's head |
 | h16, the **plant** out for the most **days** | the fleet: 8,406 MW out on average, the worst day 22,175 MW | a plant and a count of days; not worked here |
-| h18, **how many** allowances were sold | the price: USD 32.88 at the 2026-11 auction, up 16.1% | a volume; not worked here |
+| h18, **how many** allowances were sold | the price: USD 32.88 at the 2026-11 auction, up 16.1% | the table holds the number sold: 202,998,557 allowances in the four current auctions from 2026-02 to 2026-11 |
 
 Refused, ten, each fairly and seven with the word named: California's premium, a 4-hour battery ("it asks for 4-hour"), months for hours, a flat load in 2023 ("it names 2023"), a night load, gas production, nuclear outages in 2024, Washington's allowance ("it names washington"), office construction, datacenter spending's total in 2025.
 
