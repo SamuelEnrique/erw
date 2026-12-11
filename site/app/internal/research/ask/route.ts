@@ -2,7 +2,8 @@
 //   POST /internal/research/ask  { question }   queues the question for the data machine's worker; answers { ok, id }
 // Internal view only, and never from another site's page. The worker (warehouse/analysis/findings/worker.py, finding
 // research_question) answers it with the research engine (warehouse/analysis/research/engine.py) and writes the card
-// into the queue row, which GET /api/analysis?id=<id> reads back. Nothing here calls a model.
+// into the queue row, which GET /api/analysis?id=<id> reads back. Nothing here calls a model; since chain 840 the worker may
+// (the general path, warehouse/analysis/research/general.py, within its own daily limit).
 import { NextResponse } from "next/server";
 import type { NextRequest } from "next/server";
 import { COOKIE } from "@/lib/release";

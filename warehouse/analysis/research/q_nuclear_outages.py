@@ -7,6 +7,7 @@ the plain mean of the daily outage over the days held; the worst day is the day 
 does not hold is not filled, and the count of days used is written.
 """
 
+import datetime
 import os
 
 from research_common import NoData, callout, do_file, fmt, read_table, table_line
@@ -18,6 +19,8 @@ MATCH = [("nuclear", "reactor"), ("outage", "out of service", "offline", "off li
 # chain 825 (the laptop's row FV7): the places and the measures this answer covers; a question naming another is refused (engine.pick)
 PLACES = set()
 COVERS = set()
+# chain 840: its span is this year; a question naming this year is still its question (a day or another year is not)
+YEARS = {str(datetime.datetime.now(datetime.timezone.utc).year)}
 TABLES = ["eia_nuclear_outages_daily"]
 ENTITY = "eia_nuclear_outages:US"
 CSV_NAME = "erw_2026_research_nuclear_outage_year.csv"
@@ -51,10 +54,10 @@ def numbers(rows):
         worst = max(part, key=lambda r: r["outage_mw"])
         out[f"{tag}_year"] = y
         out[f"{tag}_days"] = len(part)
-        out[f"{tag}_avg_outage_mw"] = round(sum(r["outage_mw"] for r in part) / len(part), 3)
-        out[f"{tag}_avg_share_pct"] = round(sum(r["outage_mw"] for r in part) / sum(r["capacity_mw"] for r in part) * 100, 3)
+        out[f"{tag}_avg_outage_mw"] = round(sum(r["outage_mw"] for r in part) / len(part), 6)
+        out[f"{tag}_avg_share_pct"] = round(sum(r["outage_mw"] for r in part) / sum(r["capacity_mw"] for r in part) * 100, 6)
         out[f"{tag}_worst_day"], out[f"{tag}_worst_mw"] = worst["day"], worst["outage_mw"]
-        out[f"{tag}_worst_share_pct"] = round(worst["outage_mw"] / worst["capacity_mw"] * 100, 3)
+        out[f"{tag}_worst_share_pct"] = round(worst["outage_mw"] / worst["capacity_mw"] * 100, 6)
     out["last_day"] = max(r["day"] for r in rows)
     return out
 
@@ -68,7 +71,9 @@ def card(rows, meta, n):
            f"{n['this_worst_day']} at {fmt(n['this_worst_mw'], 0)} MW ({fmt(n['this_worst_share_pct'], 1)}%), against {n['prior_worst_day']} at "
            f"{fmt(n['prior_worst_mw'], 0)} MW. Refuelling outages come mostly in spring and autumn.")
     days = [r["day"][5:] for r in rows if r["year"] == n["this_year"]]
-    chart = {"kind": "bars_free", "x": days, "x_label": "Day of the year (month-day)",
+    # chain 840 (row BW1): every third week and the worst day, so the frozen card labels its axis without the labels touching
+    days = sorted(set(days[::21]) | {str(n["this_worst_day"])[5:], days[-1]}) if days else days
+    chart = {"kind": "bars_free", "x": days, "x_label": "Day of the year (month-day): every third week and the worst day",
              "series": [{"name": f"Nuclear capacity in outage, {y}, MW", "type": "line", "unit": "MW",
                          "values": [next((r["outage_mw"] for r in rows if r["year"] == y and r["day"][5:] == d_), None) for d_ in days]}
                         for y in (n["prior_year"], n["this_year"])],
@@ -91,7 +96,7 @@ for tag, y in (("prior", years[0]), ("this", years[-1])):
     w = p.loc[p["outage_mw"].idxmax()]
     print("%%s_days=%%d" %% (tag, len(p)))
     print("%%s_avg_outage_mw=%%.3f" %% (tag, p["outage_mw"].mean()))
-    print("%%s_avg_share_pct=%%.3f" %% (tag, p["outage_mw"].sum() / p["capacity_mw"].sum() * 100))
+    print("%%s_avg_share_pct=%%.6f" %% (tag, p["outage_mw"].sum() / p["capacity_mw"].sum() * 100))
     print("%%s_worst_mw=%%.3f" %% (tag, w["outage_mw"]))
 ''' % CSV_NAME
 
@@ -109,3 +114,7 @@ def stata(nhead):
 
 
 SOURCE_PATH = os.path.abspath(__file__)
+
+
+# chain 840 (window 2's rows BW37 and BW39): one word turned; BW37 (7): the fleet's MW, not a plant
+AVOID = tuple(globals().get("AVOID", ())) + ("which us nuclear plant", "which nuclear plant", "which plant", "which reactor", "most days", "longest")

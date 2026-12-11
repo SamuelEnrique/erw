@@ -1,0 +1,25 @@
+{
+ "_about": "Chain 840 (part D2, session 15810): a fifth set of twenty questions for Research, in the two weakest of the sixty's subjects as they stand after the night's mends, the developer's and the investor's (10 of 12 answerable answered with no model, each), written at 00:46 UTC on 11 December 2026 before the engine was run on any of them, and committed before any mend they call for. Ten each, worded as such a reader would, across power, gas, oil, nuclear, storage and policy; two of the twenty are ones the warehouse cannot answer (a forecast of costs; a company's net income). expect as in sixty_c840.json. The chain's model budget is spent: a question no written answer takes is counted for the planner, unasked.",
+ "questions": [
+  {"id": "e01", "persona": "developer", "subject": "power", "expect": "answer", "question": "How many MW of wind generators were operating in Oklahoma in the latest month of EIA-860M?"},
+  {"id": "e02", "persona": "developer", "subject": "transmission", "expect": "answer", "question": "How many MW of solar projects are active in SPP's interconnection queue?"},
+  {"id": "e03", "persona": "developer", "subject": "prices", "expect": "answer", "question": "What was the average day-ahead price at ERCOT's Houston hub in September 2026?"},
+  {"id": "e04", "persona": "developer", "subject": "prices", "expect": "answer", "question": "In how many hours of 2025 was the real-time price at ERCOT's West hub below zero?"},
+  {"id": "e05", "persona": "developer", "subject": "power", "expect": "answer", "question": "What was CAISO's highest hourly demand in 2025, in MW?"},
+  {"id": "e06", "persona": "developer", "subject": "power", "expect": "answer", "question": "How much wind and solar did SPP curtail in 2025?"},
+  {"id": "e07", "persona": "developer", "subject": "prices", "expect": "answer", "question": "What was the average retail price of electricity for industrial customers in Texas in 2025?"},
+  {"id": "e08", "persona": "developer", "subject": "storage", "expect": "answer", "question": "How many MW of battery storage were operating in Arizona in the latest month of EIA-860M?"},
+  {"id": "e09", "persona": "developer", "subject": "gas", "expect": "answer", "question": "What was the average Henry Hub spot price in November 2026?"},
+  {"id": "e10", "persona": "developer", "subject": "storage", "expect": "refuse", "question": "What will battery storage cost per kWh in 2028?"},
+  {"id": "f01", "persona": "investor", "subject": "prices", "expect": "answer", "question": "How did the average real-time price at ERCOT's North hub in 2025 compare with 2024?"},
+  {"id": "f02", "persona": "investor", "subject": "power", "expect": "answer", "question": "What share of CAISO's electricity generation came from solar in 2025?"},
+  {"id": "f03", "persona": "investor", "subject": "oil", "expect": "answer", "question": "How much crude oil did Texas produce per day in 2025?"},
+  {"id": "f04", "persona": "investor", "subject": "oil", "expect": "answer", "question": "What was the average WTI crude oil spot price in October 2026?"},
+  {"id": "f05", "persona": "investor", "subject": "gas", "expect": "answer", "question": "How much working gas was in Lower 48 storage in the latest week, compared with a year before?"},
+  {"id": "f06", "persona": "investor", "subject": "nuclear", "expect": "answer", "question": "How many US nuclear reactors were out of service on 1 November 2026?"},
+  {"id": "f07", "persona": "investor", "subject": "policy", "expect": "answer", "question": "What was the settlement price at California's carbon allowance auction in August 2026?"},
+  {"id": "f08", "persona": "investor", "subject": "gas", "expect": "answer", "question": "How much LNG did the United States export in 2025?"},
+  {"id": "f09", "persona": "investor", "subject": "power", "expect": "answer", "question": "How many MW of large load were observed running in ERCOT in its latest report?"},
+  {"id": "f10", "persona": "investor", "subject": "power", "expect": "refuse", "question": "What was NextEra Energy's net income in 2025?"}
+ ]
+}

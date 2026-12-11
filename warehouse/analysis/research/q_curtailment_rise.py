@@ -18,6 +18,7 @@ MATCH = [("curtail",), ("rise", "rose", "fastest", "grow", "grew", "increase", "
 # chain 825 (the laptop's row FV7): the places and the measures this answer covers; a question naming another is refused (engine.pick)
 PLACES = {"caiso", "california", "spp", "southwest power pool"}
 COVERS = set()
+SPANS = True      # chain 840: "the last two years" is its own question
 TABLES = ["iso_curtailment_monthly"]
 GRIDS = [("caiso:ISO", "CAISO"), ("spp:SPP", "SPP")]
 READS = {"iso_curtailment_monthly": ["CAISO", "SPP"]}      # row FV11: the table holds these two grids
@@ -67,11 +68,11 @@ def numbers(rows):
         for window in ("later", "earlier"):
             part = [r for r in rows if r["grid"] == words and r["window"] == window]
             whole = all(r["total_mwh"] is not None for r in part) and len(part) == 12
-            out[f"{k}_{window}_mwh"] = round(sum(r["total_mwh"] for r in part), 3) if whole else None
+            out[f"{k}_{window}_mwh"] = round(sum(r["total_mwh"] for r in part), 6) if whole else None
             out[f"{k}_{window}_from"], out[f"{k}_{window}_to"] = part[0]["month"], part[-1]["month"]
         a, b = out[f"{k}_earlier_mwh"], out[f"{k}_later_mwh"]
-        out[f"{k}_rise_mwh"] = round(b - a, 3) if a is not None and b is not None else None
-        out[f"{k}_rise_pct"] = round((b - a) / a * 100, 2) if a and b is not None else None
+        out[f"{k}_rise_mwh"] = round(b - a, 6) if a is not None and b is not None else None
+        out[f"{k}_rise_pct"] = round((b - a) / a * 100, 6) if a and b is not None else None
     rises = [(w, out[f"{w.lower()}_rise_pct"]) for _, w in GRIDS if out[f"{w.lower()}_rise_pct"] is not None]
     fastest = max(rises, key=lambda x: x[1]) if rises else (None, None)
     out["fastest_grid"], out["fastest_rise_pct"] = fastest
@@ -116,11 +117,11 @@ for grid, part in d.groupby("grid"):
     pct = (b - a) / a * 100
     print("%%s_earlier_mwh=%%.3f" %% (grid.lower(), a))
     print("%%s_later_mwh=%%.3f" %% (grid.lower(), b))
-    print("%%s_rise_pct=%%.2f" %% (grid.lower(), pct))
+    print("%%s_rise_pct=%%.6f" %% (grid.lower(), pct))
     if best is None or pct > best[1]:
         best = (grid, pct)
 print("fastest_grid=%%s" %% best[0])
-print("fastest_rise_pct=%%.2f" %% best[1])
+print("fastest_rise_pct=%%.6f" %% best[1])
 ''' % CSV_NAME
 
 
@@ -141,3 +142,7 @@ def stata(nhead):
 
 
 SOURCE_PATH = os.path.abspath(__file__)
+
+
+# chain 840 (window 2's rows BW37 and BW39): one word turned; BW37 (2, 3): a fall, or one source alone, is not where it rose
+AVOID = tuple(globals().get("AVOID", ())) + (" fell", " fall", "declin", " drop", "decreas", " alone", " only")

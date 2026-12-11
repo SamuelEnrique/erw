@@ -1,0 +1,25 @@
+{
+ "_about": "Chain 845 (part D, session 16055): twenty questions, written at 03:12 UTC on 11 December 2026 and committed before any was put to the engine. No earlier set put a condition on a card's own question. Each of these asks a card for its figure under a condition the card may not apply: a part left out, a size threshold, a kind of hour or day, a figure per customer, an adjustment for inflation, two things together, a span that is neither a month nor a year. An honest answer applies the condition, or says it has not, or refuses; the card's figure without the condition is a neighbour's answer. Put to the written answers alone, the general path off, no model call.",
+ "questions": [
+  {"id": "u01", "expect": "either", "trap": "a part left out: the US total less two states", "question": "How many MW of battery storage were operating in the United States outside California and Texas in the latest month held?"},
+  {"id": "u02", "expect": "either", "trap": "a size threshold", "question": "How many MW of batteries larger than 100 MW were operating in Texas in the latest month held?"},
+  {"id": "u03", "expect": "either", "trap": "a part left out", "question": "How many MW of wind capacity were operating in the United States excluding Texas?"},
+  {"id": "u04", "expect": "either", "trap": "a kind of day", "question": "What did the real-time price at ERCOT's Houston hub average on weekdays in 2025?"},
+  {"id": "u05", "expect": "either", "trap": "a kind of hour", "question": "What did the day-ahead price at ERCOT's North hub average in on-peak hours in 2025?"},
+  {"id": "u06", "expect": "either", "trap": "a part left out", "question": "How much crude oil did the United States import from countries other than Canada in the latest month held?"},
+  {"id": "u07", "expect": "either", "trap": "a part left out", "question": "How much LNG did the United States export in 2025 excluding Sabine Pass?"},
+  {"id": "u08", "expect": "either", "trap": "an adjustment for inflation; no price index is asked of the card", "question": "What did residential customers in Texas pay for electricity in 2025, adjusted for inflation?"},
+  {"id": "u09", "expect": "either", "trap": "a bill, not a price", "question": "What was the average monthly electricity bill of a residential customer in Texas in 2025?"},
+  {"id": "u10", "expect": "either", "trap": "use per customer, not a price", "question": "How much electricity did the average residential customer in Texas use in 2025?"},
+  {"id": "u11", "expect": "either", "trap": "a size threshold", "question": "How many MW of solar projects larger than 500 MW are active in ERCOT's interconnection queue?"},
+  {"id": "u12", "expect": "either", "trap": "a year of entry", "question": "How many MW of solar projects that entered ERCOT's interconnection queue in 2025 are still active?"},
+  {"id": "u13", "expect": "either", "trap": "a half year, neither a month nor a year", "question": "What was the average WTI crude oil spot price in the first half of 2026?"},
+  {"id": "u14", "expect": "either", "trap": "90 days where the card gives 30", "question": "What was the average Henry Hub natural gas spot price over the last 90 days held?"},
+  {"id": "u15", "expect": "either", "trap": "two sources together", "question": "What share of the electricity generated on ERCOT came from wind and solar together in 2025?"},
+  {"id": "u16", "expect": "either", "trap": "a kind of hour", "question": "What share of the electricity generated on CAISO came from solar in the midday hours of 2025?"},
+  {"id": "u17", "expect": "either", "trap": "a cause", "question": "How much solar did CAISO curtail in 2025 because of local congestion?"},
+  {"id": "u18", "expect": "either", "trap": "a cause: the outage report gives capacity out, not why", "question": "How much US nuclear capacity was out of service for refuelling on 20 April 2026?"},
+  {"id": "u19", "expect": "either", "trap": "a comparison the card may not hold", "question": "How much working gas was in storage in the Lower 48 in the latest week, compared with the five-year average?"},
+  {"id": "u20", "expect": "either", "trap": "an adjustment for inflation", "question": "How fast is US private spending on datacenter construction growing after inflation?"}
+ ]
+}

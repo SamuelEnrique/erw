@@ -115,3 +115,42 @@ def table_line(table, in_dir=None):
 
 def day(ts):
     return str(ts)[:10]
+
+
+MONTH_NAMES = ["january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december"]
+
+
+def named_month(question):
+    """Chain 840 (D2): the month a question names with its year ("September 2026") as "YYYY-MM", or None when it names no
+    month. A month named without a year, or more than one month, is NoData: the answer reads one month it can date."""
+    q = re.sub(r"[^a-z0-9 ]+", " ", (question or "").lower())
+    found = [(i + 1, m) for i, name in enumerate(MONTH_NAMES) for m in re.finditer(rf"\b{name}\b", q) if name != "may"]
+    found += [(5, m) for m in re.finditer(r"\bmay ((?:19|20)\d\d)\b", q)]      # "may" only before a year: it is also a verb
+    if not found:
+        return None
+    if len({k for k, _ in found}) > 1:
+        raise NoData("the question names more than one month; this answer reads one")
+    k, m = found[0]
+    y = re.match(r"\s*((?:19|20)\d\d)\b", q[m.end():]) if k != 5 else re.match(r"may ((?:19|20)\d\d)", m.group(0))
+    if not y:
+        raise NoData("the question names a month without its year; this answer reads a month it can date")
+    return f"{y.group(1)}-{k:02d}"
+
+
+# chain 840 (D2, window 2's rows BW30 and BW33): words that name an hour of the day. An answer that reads every hour of a
+# month or a year carries them in its AVOID, so that "the hour starting 5 pm" or "at noon" is not given the whole period's
+# figure; the question then goes to the planner. Matched against engine.words(question), which keeps digits and spaces.
+HOUR_OF_DAY = (" am ", " pm ", "pm ", " a m ", " p m ", "noon", "midnight", " o clock", "hour starting", "hour beginning", "hour ending",
+               "hour of the day", "time of day", "hours of the day")
+
+
+def pct_of(new, old):
+    """The change from old to new in percent, unrounded, for a sentence to print to one place. Chain 840 (window 2's row
+    BW45): a percentage rounded to two places for the card's numbers and then printed to one can round twice and go the
+    wrong way (11.2504 became 11.25, then 11.2); the sentence prints from the figures themselves."""
+    return None if old in (None, 0) or new is None else (float(new) - float(old)) / float(old) * 100
+
+
+# chain 840 (window 2's row BW58, u16): the midday hours are hours of the day too
+HOUR_OF_DAY = tuple(HOUR_OF_DAY) + ("midday", "mid-day", "middle of the day")
+

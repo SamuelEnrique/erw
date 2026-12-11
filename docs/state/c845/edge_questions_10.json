@@ -1,0 +1,25 @@
+{
+ "_about": "Chain 845 (part D, session 16049): twenty questions, written at 02:35 UTC on 11 December 2026 and committed before any was put to the engine. They follow the two finds of the ninth set (one terminal asked and the country's total given; a reserve price asked and the settlement price given): each names one member where a card gives a total, or a measure next to the one a card gives, across twenty cards. Put to the written answers alone, the general path off: no model is called.",
+ "questions": [
+  {"id": "p01", "expect": "either", "trap": "one storage hub, where the card gives US stocks", "question": "How much crude oil was in storage at Cushing in the latest week?"},
+  {"id": "p02", "expect": "either", "trap": "a basin, where the card gives states", "question": "How much crude oil did the Permian Basin produce in 2025?"},
+  {"id": "p03", "expect": "either", "trap": "a region of entry, where the card gives countries of origin", "question": "How much crude oil did the United States import into the Gulf Coast in the latest month held?"},
+  {"id": "p04", "expect": "either", "trap": "one unit named", "question": "Is Vogtle unit 4 running at full power today?"},
+  {"id": "p05", "expect": "either", "trap": "a spread between two prices, where the card gives one", "question": "What was the spread between Brent and WTI on the latest day held?"},
+  {"id": "p06", "expect": "either", "trap": "a county, where the card gives states", "question": "Which county in Texas has the most battery storage?"},
+  {"id": "p07", "expect": "either", "trap": "offshore wind, where the card's technology may be wind as a whole", "question": "How much offshore wind capacity is operating in the United States?"},
+  {"id": "p08", "expect": "either", "trap": "a stage of the queue, where the card gives all active projects", "question": "How many MW of projects in ERCOT's queue have a signed interconnection agreement?"},
+  {"id": "p09", "expect": "either", "trap": "the longest, where the card gives the median", "question": "What was the longest time a solar project took to interconnect in ERCOT?"},
+  {"id": "p10", "expect": "either", "trap": "one plant, where the card gives a state or the country", "question": "How much electricity did the Comanche Peak nuclear plant generate in 2025?"},
+  {"id": "p11", "expect": "either", "trap": "one utility, where the card gives a state", "question": "What did Oncor's residential customers pay per kWh in 2025?"},
+  {"id": "p12", "expect": "either", "trap": "the hour of the peak, where the card gives its size and day", "question": "At what hour of the day did ERCOT's demand peak in 2025?"},
+  {"id": "p13", "expect": "either", "trap": "salt caverns alone, where the card gives a region", "question": "How much working gas was in salt caverns in the South Central region in the latest week?"},
+  {"id": "p14", "expect": "either", "trap": "the advance auction, which the table holds beside the current one the card reads", "question": "What did an advance-vintage California allowance settle at in the auction of May 2026?"},
+  {"id": "p15", "expect": "either", "trap": "energized, where the card gives requests against the peak", "question": "How many MW of large loads have been energized in ERCOT?"},
+  {"id": "p16", "expect": "either", "trap": "the best day, where the card gives a month", "question": "On which day of 2025 did wind generate the most on the Southwest Power Pool?"},
+  {"id": "p17", "expect": "either", "trap": "a month, where the card gives a year", "question": "How much solar was curtailed in CAISO in May 2026?"},
+  {"id": "p18", "expect": "either", "trap": "the median, where the card gives the mean", "question": "What was the median real-time price at ERCOT's North hub in 2025?"},
+  {"id": "p19", "expect": "either", "trap": "a summer the report may not reach", "question": "What is ERCOT's planning reserve margin for summer 2030?"},
+  {"id": "p20", "expect": "either", "trap": "a state, where the census series is the country's", "question": "How much was spent on datacenter construction in Texas in the latest month?"}
+ ]
+}

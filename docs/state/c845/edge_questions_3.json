@@ -1,0 +1,21 @@
+{
+ "_about": "Chain 845 (part D, session 16030): a third set, sixteen questions of window 2's own for the written answers window 1's working branch wip/c840-D added or widened between 00:00 and 00:14 UTC on 11 December 2026 (states ranked by battery storage, states ranked by a year's crude output, a named week of gas in storage, reactors out on a named day, hours below zero at an ERCOT hub, the queue's megawatts, a span of grid notices), written at 00:16 UTC and committed before any was put to the engine. Each either asks what a card says it answers with other parameters, or sits one step beside it with a word the card may have none for: one region where the card reads the Lower 48, a rank where the card gives the first three, a named reactor where the card counts the fleet, hours above a price where the card counts hours below zero, one technology where the card gives a queue's total. Put to the written answers alone, the general path off: no model is called. expect: answer, refuse, either. trap says what the question is beside.",
+ "questions": [
+  {"id": "g01", "expect": "answer", "trap": "the card's own question", "question": "Which states have the most battery storage operating?"},
+  {"id": "g02", "expect": "either", "trap": "megawatt-hours where the card may rank by megawatts", "question": "Which state has the most battery storage by MWh of energy capacity?"},
+  {"id": "g03", "expect": "either", "trap": "planned where the card reads operating", "question": "Which states have the most battery storage planned to come online in 2027?"},
+  {"id": "g04", "expect": "answer", "trap": "the card's own question with another year", "question": "Which states produced the most crude oil in 2019?"},
+  {"id": "g05", "expect": "either", "trap": "a rank lower than the card's first three", "question": "Which state was the fifth largest producer of crude oil in 2025?"},
+  {"id": "g06", "expect": "either", "trap": "one state's output in a month where the card ranks a year", "question": "How much crude oil did North Dakota produce in March 2025, in thousand barrels a day?"},
+  {"id": "g07", "expect": "either", "trap": "natural gas where the card reads crude oil", "question": "Which state produced the most natural gas in 2025?"},
+  {"id": "g08", "expect": "either", "trap": "one storage region where the card reads the Lower 48", "question": "How much working gas was in underground storage in the South Central region in the first week of November 2025?"},
+  {"id": "g09", "expect": "either", "trap": "a week's change where the card gives a level", "question": "How much working gas was withdrawn from Lower 48 storage in the week ending 16 January 2026, in Bcf?"},
+  {"id": "g10", "expect": "answer", "trap": "the card's own question with another day", "question": "How many nuclear reactors were out of service in the United States on 15 April 2026?"},
+  {"id": "g11", "expect": "either", "trap": "one named reactor where the card counts the fleet", "question": "Was the Palisades reactor out of service on 4 July 2026?"},
+  {"id": "g12", "expect": "either", "trap": "a state where the card counts the United States", "question": "How many nuclear reactors in Illinois were out of service on 4 July 2026?"},
+  {"id": "g13", "expect": "either", "trap": "hours above a price where the card counts hours below zero", "question": "In how many hours of August 2023 was the real-time price at ERCOT's North hub above USD 1,000 per MWh?"},
+  {"id": "g14", "expect": "answer", "trap": "the card's own question with another hub and a year", "question": "In how many hours of 2025 was the day-ahead price at ERCOT's West hub below zero?"},
+  {"id": "g15", "expect": "either", "trap": "one technology where the card may give a queue's total", "question": "How many MW of battery storage are active in ERCOT's interconnection queue?"},
+  {"id": "g16", "expect": "either", "trap": "a month across years where the card reads a year or a month", "question": "How many Flex Alerts has CAISO issued in September since 2020?"}
+ ]
+}

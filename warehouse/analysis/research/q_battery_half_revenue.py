@@ -22,6 +22,8 @@ MATCH = [("batter", "storage"), ("texas", "ercot"), ("half", "50%", "revenue", "
 # chain 825 (the laptop's row FV7): the places and the measures this answer covers; a question naming another is refused (engine.pick)
 PLACES = {"texas", "ercot"}
 COVERS = {"revenue", "earn", "price", "2-hour", "2 hour", "two-hour", "two hour"}
+# chain 840 (the sixty questions, i02): the figure is the hours that earn half; "what did it earn per MW" is another
+NEEDS = (" half ", "50%", " which hour", " what hour", " share ", "concentrat")
 TABLES = ["ercot_all_hub_prices_history"]
 HUB = "HB_BUSAVG"
 TZ = "America/Chicago"
@@ -78,9 +80,9 @@ def numbers(rows):
         by_hour[r["local_hour_start"]] = by_hour.get(r["local_hour_start"], 0) + 1
     top_hour = max(by_hour, key=by_hour.get)
     return {"year": int(rows[0]["day"][:4]), "discharge_hours": len(rows), "revenue_total_usd": round(total, 2), "half_hours": n_half,
-            "half_share_of_discharge_hours_pct": round(n_half / len(rows) * 100, 2), "half_days": days,
+            "half_share_of_discharge_hours_pct": round(n_half / len(rows) * 100, 6), "half_days": days,
             "half_threshold_price": round(min(r["price_usd_mwh"] for r in half), 2), "top_price": round(max(r["price_usd_mwh"] for r in rows), 2),
-            "half_top_month": top_month, "half_top_month_share_pct": round(by_month[top_month] / sum(by_month.values()) * 100, 2),
+            "half_top_month": top_month, "half_top_month_share_pct": round(by_month[top_month] / sum(by_month.values()) * 100, 6),
             "half_top_hour_start": top_hour, "half_top_hour_count": by_hour[top_hour]}
 
 
@@ -97,7 +99,8 @@ def card(rows, meta, n):
            f"of that half, and the hour starting {n['half_top_hour_start']:02d}:00 local was the most common ({fmt(n['half_top_hour_count'], 0)} of the hours). "
            "Charging cost, losses and ancillary services are not counted; the dispatch is the plain one the note states.")
     # the chart: the running share of the year's discharge revenue against the hours counted, dearest first
-    step = max(1, len(rows) // 120)
+    # chain 840 (row BW1): a dozen ranks, so the frozen card labels its bottom axis without the labels touching
+    step = max(1, len(rows) // 12)
     pts = [r for r in rows if r["rank"] % step == 0 or r["rank"] in (1, n["half_hours"], len(rows))]
     chart = {"kind": "lines", "x": [str(r["rank"]) for r in pts], "x_label": "Discharge hours counted, dearest first",
              "series": [{"name": "Share of the year's discharge revenue, %", "type": "line", "unit": "%", "values": [round(r["running_share_pct"], 2) for r in pts]}],

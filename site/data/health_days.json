@@ -1,8 +1,8 @@
 {
  "about": "Written by warehouse/health.py from the table erw_health: per UTC day, each scheduled job's steps by outcome, and the failures that count. green_days is the number of days in a row, back from counted_to, without a failed step.",
- "written": "2026-12-10T07:35Z",
+ "written": "2026-12-11T08:12Z",
  "green_days": 0,
- "counted_to": "2026-12-09",
+ "counted_to": "2026-12-10",
  "days": {
   "2026-10-02": {
    "rows": 91,
@@ -6308,6 +6308,91 @@
      "workflow": "daily prices",
      "step": "carb_lcfs",
      "reason": "carb_lcfs SKIPPED: stale at source: RuntimeError: the newest week CARB holds is 2026-09-21, 79 days old (limit 28)"
+    }
+   ]
+  },
+  "2026-12-10": {
+   "rows": 777,
+   "failed": 1,
+   "missing": [],
+   "short": [],
+   "jobs": {
+    "chain watch": {
+     "ok": 480,
+     "skipped": 2,
+     "retried": 0,
+     "failed": 0,
+     "runs": 98
+    },
+    "daily prices": {
+     "ok": 18,
+     "skipped": 11,
+     "retried": 2,
+     "failed": 1,
+     "runs": 2
+    },
+    "hourly network": {
+     "ok": 20,
+     "skipped": 4,
+     "retried": 0,
+     "failed": 0,
+     "runs": 24
+    },
+    "latest prices": {
+     "ok": 96,
+     "skipped": 1,
+     "retried": 0,
+     "failed": 0,
+     "runs": 97
+    },
+    "local:SU-4QC3QR3": {
+     "ok": 135,
+     "skipped": 7,
+     "retried": 0,
+     "failed": 0,
+     "runs": 142
+    },
+    "local:lab-desktop": {
+     "ok": 6,
+     "skipped": 0,
+     "retried": 0,
+     "failed": 0,
+     "runs": 6
+    },
+    "local:portable-laptop": {
+     "ok": 8,
+     "skipped": 0,
+     "retried": 0,
+     "failed": 0,
+     "runs": 8
+    }
+   },
+   "failures": [
+    {
+     "at": "2026-12-10T07:04",
+     "workflow": "daily prices",
+     "step": "archive",
+     "reason": "FAIL archive eia930_all_storage: RemoteProtocolError: Server disconnected"
+    }
+   ],
+   "stale": [
+    {
+     "at": "2026-12-10T06:08",
+     "workflow": "daily prices",
+     "step": "ercot_as_prices",
+     "reason": "ercot_as_prices SKIPPED: stale at source (no request: ruling 2 of 6 November 2026 (docs/state/rulings_2026-11-06.md): ERCOT's /misapp and /misdownload paths, which its robots file disallows, are not a"
+    },
+    {
+     "at": "2026-12-10T17:43",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_carb_lcfs",
+     "reason": "carb_lcfs SKIPPED: stale at source: RuntimeError: the newest week CARB holds is 2026-09-14, 87 days old (limit 28)"
+    },
+    {
+     "at": "2026-12-10T19:44",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_carb_lcfs",
+     "reason": "carb_lcfs SKIPPED: stale at source: RuntimeError: the newest week CARB holds is 2026-09-14, 87 days old (limit 28)"
     }
    ]
   }

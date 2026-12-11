@@ -26,7 +26,7 @@ import { DecisionsBlock } from "@/components/tool/DecisionsBlock";
 import { GENERATOR_DECISIONS } from "@/lib/decisions";
 import { internalRequest } from "@/lib/internalview";  // chain 800, session 14100: the internal view alone (GeneratorElection.tsx)
 import { GeneratorElection } from "./GeneratorElection";
-import { sellerCarbon } from "@/lib/seller/carbon";  // chain 820, session 15005: the CO2 row, the internal view alone
+import { sellerCarbon, sellerCarbonMarginal } from "@/lib/seller/carbon";  // chain 820, session 15005: the CO2 row, the internal view alone (chain 840: and its marginal row)
 
 // Session 145: "What a generator earns", one page at one address. It holds what the seller's tab (session 51) and its
 // version 2 (session 107, /cost-of-power/seller/v2, which redirects here) each showed, in the battery page's layout,
@@ -415,7 +415,7 @@ export default async function Seller({ searchParams }: { searchParams: Promise<R
                   </details>
                 </div>
               ) : M.nbAsked && (M.nodeReadWhy || M.nodeWhy) ? <p className="mb-3 max-w-3xl text-sm" role="status" data-node-priced="0">{M.nodeReadWhy || M.nodeWhy}</p> : null}
-              <SellerScenarios facts={facts} carbon={internal && (x.asset === "solar" || x.asset === "wind") ? sellerCarbon(iso, x.asset) : null} />
+              <SellerScenarios facts={facts} carbon={internal && (x.asset === "solar" || x.asset === "wind") ? sellerCarbon(iso, x.asset) : null} carbonMarginal={internal && (x.asset === "solar" || x.asset === "wind") ? sellerCarbonMarginal(iso, x.asset) : null} />
               {internal ? <GeneratorElection grid={HYBRID.grids[iso]} fuel={fuel} a={M.A} mw={x.mw} transferPrice={gq} /> : null}
               {(() => {
                 const bw = highLow(M.pyWs);

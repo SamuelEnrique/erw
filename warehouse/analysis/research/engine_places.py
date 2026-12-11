@@ -26,7 +26,12 @@ NOT_HELD = {"pjm": "PJM's prices and queues are not in the tables the ERW answer
             "philadelphia": "Philadelphia is in PJM, whose prices are not held", "pittsburgh": "Pittsburgh is in PJM, whose prices are not held",
             "hydrogen": "no hydrogen price or volume series", "europe": "the answer modules cover the US only",
             "forecast*": "the ERW answers from what was published, not forecasts", "predict*": "the ERW answers from what was published, not forecasts",
-            "2030": "the ERW answers from what was published, not forecasts", "2035": "the ERW answers from what was published, not forecasts"}
+            "2030": "the ERW answers from what was published, not forecasts", "2035": "the ERW answers from what was published, not forecasts",
+            # chain 840 (part D2, the twenty's p10): a company's accounts and share prices, refused before any model is asked
+            "net income": "no company's accounts or share prices are held", "ebitda": "no company's accounts or share prices are held",
+            "earnings per share": "no company's accounts or share prices are held", "share price": "no company's accounts or share prices are held",
+            "stock price": "no company's accounts or share prices are held", "market cap*": "no company's accounts or share prices are held",
+            "dividend*": "no company's accounts or share prices are held"}
 
 # a place a module may not cover: the states, some cities and the grids
 PLACES_NAMED = ALL_STATES | {"houston", "dallas", "austin", "san antonio", "los angeles", "san francisco", "san diego", "phoenix", "atlanta",
@@ -36,3 +41,8 @@ PLACES_NAMED = ALL_STATES | {"houston", "dallas", "austin", "san antonio", "los 
 # a measure a module may not give, matched at a word's start ("emission" covers "emissions")
 MEASURES = ["emission", "carbon intensit", "pay", "cost", "bill", "wait", "how long", "delay", "4-hour", "4 hour", "four-hour", "four hour",
             "8-hour", "8 hour", "price", "revenue", "earn", "profit", "spend", "jobs", "employ", "load", "demand"]
+
+
+# chain 840 (window 2's row BW62): the District of Columbia and the territories are places a module may not cover
+PLACES_NAMED = PLACES_NAMED | {"district of columbia", "washington dc", "washington d c", "puerto rico", "guam", "virgin islands", "american samoa"}
+

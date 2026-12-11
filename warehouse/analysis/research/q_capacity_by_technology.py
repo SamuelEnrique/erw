@@ -1,0 +1,147 @@
+"""Research answer: how many MW of a technology (solar, wind, nuclear, coal, gas, hydro, geothermal) were operating in a
+state or the US, in the latest month EIA-860M gives.
+
+Chain 840 (part D2, the sixty's d01 and d08, refused until now). EIA's Preliminary Monthly Electric Generator Inventory (Form
+EIA-860M), as the warehouse holds it (eia860m_operating_generators): one row per operating generator EIA-860M lists (meant
+for 1 MW or more, though 3,817 of the October 2026 file's rows are smaller: chain 840, the fifth twenty's e01), with
+its state, EIA's technology, nameplate capacity and net summer capacity (MW), as of the month of the file (the rows'
+vintage). The question names the technology and the state (the US when it names none). Each word stands for EIA's own
+technologies, listed in TECH and named on the card; batteries have their own answer (q_battery_capacity). Generators under
+1 MW are not in EIA-860M (rooftop solar is not). The month is the file's own; an earlier month is not held in this table.
+"""
+
+import os
+import re
+
+import pandas as pd
+
+from engine_places import ALL_STATES
+from q_generation_mix import CODES, place_name, states_in
+from research_common import NoData, callout, do_file, fmt, read_table, table_line
+
+NAME = "capacity_by_technology"
+TITLE = "GENERATING CAPACITY OPERATING"
+ASKS = ("How many MW of solar, wind, nuclear, coal, natural gas, hydro or geothermal generators were operating in a state or the US "
+        "in the latest month EIA-860M gives?")
+TECH = {
+    "solar": ("solar", ["Solar Photovoltaic", "Solar Thermal without Energy Storage", "Solar Thermal with Energy Storage"]),
+    "wind": ("wind", ["Onshore Wind Turbine", "Offshore Wind Turbine"]),
+    "offshore wind": ("offshore wind", ["Offshore Wind Turbine"]),      # chain 840 (window 2's row BW50): EIA lists offshore apart
+    "onshore wind": ("onshore wind", ["Onshore Wind Turbine"]),
+    "nuclear": ("nuclear", ["Nuclear"]),
+    "coal": ("coal", ["Conventional Steam Coal", "Coal Integrated Gasification Combined Cycle"]),
+    "gas": ("natural gas", ["Natural Gas Fired Combined Cycle", "Natural Gas Fired Combustion Turbine", "Natural Gas Steam Turbine",
+                            "Natural Gas Internal Combustion Engine", "Other Natural Gas"]),
+    "hydro": ("hydroelectric", ["Conventional Hydroelectric"]),
+    "geothermal": ("geothermal", ["Geothermal"]),
+}
+WORDS = {"solar": "solar", "wind": "wind", "nuclear": "nuclear", "coal": "coal", "natural gas": "gas", "gas fired": "gas", "gas-fired": "gas",
+         "hydro": "hydro", "hydroelectric": "hydro", "geothermal": "geothermal"}
+MATCH = [tuple(WORDS), ("mw", "megawatt", "gigawatt", "capacity", "installed")]
+AVOID = ("generation", "generated", "twh", "gwh", "mwh", "share", "batter", "storage", "price", "cost", "earn", "revenue", "curtail", "planned",
+         "retire", "queue", "proposed", "under construction", "forecast", "spot", "lng", "pipeline", "carbon", "co2", "emission", "factor")
+PLACES = set(ALL_STATES) | {"district of columbia", "washington dc", "washington d c", "puerto rico"}      # chain 840 (BW62)
+COVERS = {"capacity"}
+TAKES_QUESTION = True
+TABLES = ["eia860m_operating_generators"]
+CSV_NAME = "erw_2026_research_capacity_by_technology.csv"
+
+
+def read_question(question):
+    q = " " + re.sub(r"\s+", " ", re.sub(r"[^a-z0-9 ]+", " ", (question or "").lower())) + " "
+    techs = sorted({key for w, key in WORDS.items() if f" {w.replace('-', ' ')} " in q})
+    if len(techs) != 1:
+        raise NoData("the question names no technology this answer reads (solar, wind, nuclear, coal, natural gas, hydro, geothermal), or more than one")
+    states = states_in(q)      # chain 840 (BW62)
+    if "west virginia" in states and "virginia" in states and q.count(" virginia ") == q.count(" west virginia "):
+        states.remove("virginia")
+    if len(states) > 1:
+        raise NoData("the question names more than one state; this answer reads one")
+    tech = techs[0]
+    if tech == "wind" and (" offshore " in q) != (" onshore " in q):
+        tech = "offshore wind" if " offshore " in q else "onshore wind"
+    return tech, (CODES[states[0]] if states else "US")
+
+
+def compute(in_dir=None, question=None):
+    tech, place = read_question(question)
+    word, eia = TECH[tech]
+    d = read_table("eia860m_operating_generators", in_dir, keep=lambda c: c["technology"].isin(eia) & ((c["state"] == place) | (place == "US")))
+    where = place_name(place)
+    if d.empty:
+        raise NoData(f"no operating {word} generators are listed for {where}")
+    vint = sorted(d["vintage"].unique())
+    if len(vint) != 1:
+        raise NoData(f"the table holds more than one month ({', '.join(vint)})")
+    num = lambda v: float(v) if str(v).strip() not in ("", "nan") else None      # noqa: E731
+    rows = [{"entity": r["entity_id"], "name": r["name"], "state": r["state"], "technology": r["technology"],
+             "nameplate_mw": float(r["nameplate_mw"]), "net_summer_mw": num(r["net_summer_mw"]), "operating_year": r["operating_year"],
+             "month": vint[0], "table": TABLES[0], "read": r["retrieved_at"]} for _, r in d.iterrows()]
+    label = pd.Period(vint[0], "M").strftime("%B %Y")
+    return rows, {"tables": [table_line(t_, in_dir) for t_ in TABLES], "where": where, "label": label, "word": word, "eia": eia,
+                  "asks": f"How many MW of {word} generators were operating in {where} in {label} (EIA-860M's latest month held)?"}
+
+
+def numbers(rows):
+    mw = sum(r["nameplate_mw"] for r in rows)
+    ns = [r["net_summer_mw"] for r in rows if r["net_summer_mw"] is not None]
+    return {"month": rows[0]["month"], "generators": len(rows), "nameplate_mw": round(mw, 6), "net_summer_mw": round(sum(ns), 6),
+            "with_net_summer": len(ns), "largest_mw": max(r["nameplate_mw"] for r in rows)}
+
+
+def card(rows, meta, n):
+    summer = (f"; {fmt(n['net_summer_mw'], 0)} MW net in summer" if n["with_net_summer"] == n["generators"]
+              else f"; {fmt(n['net_summer_mw'], 0)} MW net in summer for the {n['with_net_summer']} that state it")
+    sub = (f"In {meta['label']}, {fmt(n['nameplate_mw'], 0)} MW of {meta['word']} generating capacity (nameplate) was operating in {meta['where']}, "
+           f"{fmt(n['generators'], 0)} generators EIA-860M lists{summer}")
+    why = (f"EIA's Preliminary Monthly Electric Generator Inventory (EIA-860M), the operating generators of its latest month held, EIA's technologies "
+           f"{', '.join(meta['eia'])}: nameplate MW summed, and the net summer capacity EIA lists for each. Generators under 1 MW (most rooftop "
+           "solar among them) are not in EIA-860M.")
+    by = {}
+    for r in rows:
+        by[r["operating_year"]] = by.get(r["operating_year"], 0.0) + r["nameplate_mw"]
+    ys = sorted(by)
+    chart = {"kind": "bars_free", "x": ys, "x_label": f"Year each generator began operating, {meta['where']}",
+             "series": [{"name": "Nameplate MW still operating", "type": "bar", "unit": "MW", "values": [round(by[y], 1) for y in ys]}],
+             "y_left_label": "MW", "decimals": 0}
+    return {"title": TITLE, "subtitle": sub, "why": why, "chart": chart,
+            "callouts": [callout(f"{meta['word'].capitalize()} operating, {meta['where']}", meta["label"], f"{fmt(n['nameplate_mw'], 0)} MW",
+                                 "net in summer", f"{fmt(n['net_summer_mw'], 0)} MW")]}
+
+
+PY = '''"""Reproduces the card's numbers from its CSV (ERW Research, capacity_by_technology). Python 3, pandas."""
+import sys
+import pandas as pd
+
+path = sys.argv[1] if len(sys.argv) > 1 else "%s"
+skip = sum(1 for line in open(path, encoding="utf-8") if line.startswith("#"))
+d = pd.read_csv(path, skiprows=skip)
+print("generators=%%d" %% len(d))
+print("nameplate_mw=%%.3f" %% d["nameplate_mw"].sum())
+print("net_summer_mw=%%.3f" %% d["net_summer_mw"].sum())
+''' % CSV_NAME
+
+
+def stata(nhead):
+    return do_file([
+        "* ERW Research, capacity_by_technology: reproduces the card's numbers from its CSV",
+        "clear all",
+        f'import delimited "{CSV_NAME}", varnames({nhead + 1}) rowrange({nhead + 2}) stringcols(_all) clear',
+        "destring nameplate_mw net_summer_mw, replace force",
+        'display "generators=" _N',
+        "egen mw = total(nameplate_mw)",
+        "egen ns = total(net_summer_mw)",
+        'display "nameplate_mw=" %14.3f mw[1]',
+        'display "net_summer_mw=" %14.3f ns[1]',
+    ])
+
+
+SOURCE_PATH = os.path.abspath(__file__)
+
+
+# chain 840 (the sixth twenty): a median, or a size threshold, is not the card's figure
+AVOID = tuple(globals().get("AVOID", ())) + (" or more", " or larger", "at least ", "larger than", "bigger than", "greater than", "smaller than", "less than")
+
+
+# chain 840 (window 2's row BW60): the question the refusal offers for this card, answered as typed (ASKS lists its choices)
+EXAMPLE = 'How many MW of solar generators were operating in Texas in the latest month EIA-860M lists?'

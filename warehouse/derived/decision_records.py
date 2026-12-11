@@ -29,6 +29,7 @@ import argparse
 import datetime as dt
 import json
 import os
+import re
 import sys
 
 import numpy as np
@@ -251,6 +252,28 @@ def dc_index():
         return json.load(f)
 
 
+def flex_to(in_dir):
+    """Chain 840 (the laptop's row FW33): the last whole month the curtailment table holds, read from its own header line
+    "# Window: <first> to <last>" (a day): the month of the last day if that day ends its month, else the month before.
+    An hour with no row is an hour without curtailment, so the window is never carried past the day the table names.
+    FLEX_TO is the month this gave when record 3 was built (the file retrieved 2026-12-04, window to 2026-12-03)."""
+    path = os.path.join(in_dir, CURTAIL_TABLE + ".csv")
+    with open(path, encoding="utf-8") as f:
+        for line in f:
+            if not line.startswith("#"):
+                break
+            if line.startswith("# Window:"):
+                last = pd.Timestamp(line.split(" to ")[1].split(".")[0].strip()[:10])
+                end = last + pd.Timedelta(days=1)
+                return (last if end.month != last.month else last.replace(day=1) - pd.Timedelta(days=1)).strftime("%Y-%m")
+    raise SystemExit(f"{CURTAIL_TABLE}: no '# Window:' line in its header, so the last whole month it holds is not known")
+
+
+def flex_end(month):
+    """The first hour after a month, UTC."""
+    return pd.Timestamp(month + "-01", tz="UTC") + pd.offsets.MonthBegin(1)
+
+
 def curtailment_hours(in_dir):
     """{UTC hour start} in which CAISO curtailed at least the load's own size, FLEX_MW MWh, of wind and solar in all (every
     hourly variable of the table summed: both fuels, every reason, local and system), January to November 2026. Any
@@ -261,12 +284,21 @@ def curtailment_hours(in_dir):
     df = df[df["freq"] == "PT1H"]
     tot = df.groupby("ts_utc")["value"].sum()
     ts = pd.to_datetime(tot[tot >= FLEX_MW].index, utc=True)
-    return set(ts[(ts >= pd.Timestamp(FLEX_FROM + "-01", tz="UTC")) & (ts < pd.Timestamp("2026-12-01", tz="UTC"))])
+    return set(ts[(ts >= pd.Timestamp(FLEX_FROM + "-01", tz="UTC")) & (ts < flex_end(flex_to(in_dir)))])
 
 
 def record_flex(in_dir, ci_dir, log):
-    hours = pd.date_range(pd.Timestamp(FLEX_FROM + "-01", tz="UTC"), pd.Timestamp("2026-12-01", tz="UTC"), freq="h", inclusive="left")
-    df, src = cp.prices_of("caiso", "rtm", log)
+    to = flex_to(in_dir)        # chain 840 (FW33): read from the table, not typed
+    hours = pd.date_range(pd.Timestamp(FLEX_FROM + "-01", tz="UTC"), flex_end(to), freq="h", inclusive="left")
+    said = []
+    df, src = cp.prices_of("caiso", "rtm", lambda m: (said.append(m), log(m)))
+    # chain 840 (window 2's row BW46): prices_of hands back the rolling table's name alone, while its log line names every
+    # table it read (the year of history, then the rolling table); each of them goes in the record's tables, so that each
+    # dollar traces to the table it came from
+    for m in said:
+        got = re.search(r"\((\S+?)(?: and (\S+?))?\), ", m)
+        if got:
+            src = " and ".join(t for t in got.groups() if t)
     price = cp.hourly(df).reindex(hours)
     inten = bc.read_intensity(ci_dir, bc.BA["caiso"]).reindex(hours)
     cur = curtailment_hours(in_dir)
@@ -283,7 +315,7 @@ def record_flex(in_dir, ci_dir, log):
     log(f"  flexible: {n_cur} curtailment hours, {int(kept.sum())} with price and intensity; {energy:,} MWh; "
         f"USD {flex_cost / energy:.2f} per MWh against {mean_p:.2f} flat; {flex_kg / energy:.1f} kg per MWh against {mean_i:.1f}")
     return dict(kind="flexible", question="A 50 MW flexible load in California: run only in the hours of curtailment, or take the same energy flat?",
-                grid="caiso", hub=pb.MAIN["caiso"], months=[FLEX_FROM, FLEX_TO], hours_window=len(hours), hours_curtailed=n_cur,
+                grid="caiso", hub=pb.MAIN["caiso"], months=[FLEX_FROM, to], hours_window=len(hours), hours_curtailed=n_cur,
                 hours_kept=int(kept.sum()), hours_both_held=int(both.sum()), energy_mwh=energy,
                 options=[dict(label="flexible", mw=FLEX_MW, hours=int(kept.sum()), cost_usd=round(flex_cost, 2), t_co2=round(flex_kg / 1000, 4),
                               usd_per_mwh=round(flex_cost / energy, 4), kg_per_mwh=round(flex_kg / energy, 4)),

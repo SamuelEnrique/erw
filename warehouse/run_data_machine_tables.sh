@@ -17,6 +17,10 @@
 #     dm_nrc_reactor_status         nrc_reactor_status               the NRC's file of the last 365 days: one request
 #     dm_nuclear_outages_gen        eia_nuclear_outages_generator_daily  session 3795: EIA's days after the held table's
 #                                                                    newest, asked fresh (--new-days): one request a day
+#     dm_nuclear_outages_us         eia_nuclear_outages_daily        chain 840 (the laptop's row FW32): the U.S. total, 2 requests
+#                                                                      a run (trial 10 December 2026, 21,849 rows to that day); it
+#                                                                      had stopped at 21 October, in no schedule. The facility table
+#                                                                      (up to 98 requests a run over whole windows) is not scheduled
 #     dm_nuclear_fleet              nuclear_fleet_status             derived (the reactor status and the outages just
 #                                                                    read); no request
 #     dm_caiso_emergencies          caiso_grid_emergencies           CAISO's Grid Emergencies History Report: one document
@@ -150,6 +154,7 @@ TABLE_STEPS=(
   "dm_curtailment_profile|caiso_curtailment_profile|weekly|warehouse/derived/curtailment_profile.py --snapshot"
   "dm_queue_statistics|iso_queue_statistics|weekly|warehouse/derived/queue_statistics.py --restore"
   "dm_nuclear_outages_gen|eia_nuclear_outages_generator_daily|daily|warehouse/connectors/eia_nuclear_outages_generator.py --new-days"
+  "dm_nuclear_outages_us|eia_nuclear_outages_daily|daily|warehouse/connectors/eia_nuclear_outages.py"
   "dm_nuclear_fleet|nuclear_fleet_status|daily|warehouse/derived/nuclear_fleet_status.py"
   "dm_peak_premium|ercot_peak_premium_annual,ercot_peak_premium_monthly|daily|warehouse/derived/ercot_peak_premium.py --split"
   "dm_cost_of_power|cost_of_power_monthly,cost_of_power_hourly_profile,cost_of_power_carbon|daily|warehouse/derived/cost_of_power.py"
@@ -157,7 +162,7 @@ TABLE_STEPS=(
 )
 # session 271: the weekly load of every table this block and warehouse/run_data_machine.sh write (the loader takes
 # only those a live-set rule names, and writes what changed)
-WEEKLY_LIVE='^(iso_zone_prices_history|caiso_reliability_daily|caiso_grid_emergencies|storage_owners_monthly|shoulder_hours_monthly|ercot_rtm_price_adders|scarcity_hours_by_grid|eia930_daily_total_interchange|caiso_wind_solar_forecast|ercot_wind_solar_forecast|nrc_reactor_status|caiso_curtailment_intervals|ercot_large_load_status|ercot_all_hub_prices_history|ercot_sced_esr_hourly|ercot_storage_rt_monthly|ercot_storage_node_basis|clean_energy_hourly|clean_energy_summary|noaa_grid_weather_hourly|noaa_grid_weather_daily|noaa_grid_weather_stations|noaa_station_weather_hourly|ercot_rtm_node_prices|ercot_zone_prices_history|carb_auction_allowance_prices|carb_lcfs_credit_prices|merchant_revenue_monthly|generation_mix_hourly_profile|generation_mix_records|eia_nuclear_outages_generator_daily|nuclear_fleet_status|caiso_curtailment_profile|iso_queue_statistics|ercot_peak_premium_annual|ercot_peak_premium_monthly|cost_of_power_monthly|cost_of_power_hourly_profile|cost_of_power_carbon|eia930_demand_weather)$'
+WEEKLY_LIVE='^(iso_zone_prices_history|caiso_reliability_daily|caiso_grid_emergencies|storage_owners_monthly|shoulder_hours_monthly|ercot_rtm_price_adders|scarcity_hours_by_grid|eia930_daily_total_interchange|caiso_wind_solar_forecast|ercot_wind_solar_forecast|nrc_reactor_status|caiso_curtailment_intervals|ercot_large_load_status|ercot_all_hub_prices_history|ercot_sced_esr_hourly|ercot_storage_rt_monthly|ercot_storage_node_basis|clean_energy_hourly|clean_energy_summary|noaa_grid_weather_hourly|noaa_grid_weather_daily|noaa_grid_weather_stations|noaa_station_weather_hourly|ercot_rtm_node_prices|ercot_zone_prices_history|carb_auction_allowance_prices|carb_lcfs_credit_prices|merchant_revenue_monthly|generation_mix_hourly_profile|generation_mix_records|eia_nuclear_outages_generator_daily|eia_nuclear_outages_daily|nuclear_fleet_status|caiso_curtailment_profile|iso_queue_statistics|ercot_peak_premium_annual|ercot_peak_premium_monthly|cost_of_power_monthly|cost_of_power_hourly_profile|cost_of_power_carbon|eia930_demand_weather)$'
 
 # the tables of this block that the live set holds (warehouse/supabase/live_set.yaml gives each its rule; the others
 # are histories, or held out of the catalogue, and are not loaded), and session 244's table, which only this machine builds

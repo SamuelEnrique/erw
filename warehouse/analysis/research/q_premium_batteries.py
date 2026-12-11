@@ -19,6 +19,7 @@ MATCH = [("premium", "spread", "evening", "peak"), ("texas", "ercot"), ("batter"
 # chain 825 (the laptop's row FV7): the places and the measures this answer covers; a question naming another is refused (engine.pick)
 PLACES = {"texas", "ercot"}
 COVERS = {"price", "premium", "spread"}
+SPANS = True      # chain 840: it reads every year held, so a span to now is its own question
 TABLES = ["ercot_peak_premium_annual", "storage_buildout_monthly"]
 HUB = "HB_BUSAVG"
 CSV_NAME = "erw_2026_research_premium_batteries_texas.csv"
@@ -138,3 +139,7 @@ def stata(nhead):
 
 
 SOURCE_PATH = os.path.abspath(__file__)
+
+
+# chain 840 (window 2's rows BW37 and BW39): one word turned; BW37 (1): the evening premium is not the morning's
+AVOID = tuple(globals().get("AVOID", ())) + ("morning", "midday", "overnight")

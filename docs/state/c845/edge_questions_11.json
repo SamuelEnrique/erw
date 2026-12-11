@@ -1,0 +1,25 @@
+{
+ "_about": "Chain 845 (part D, session 16053): twenty questions, written at 03:00 UTC on 11 December 2026 and committed before any was put to the engine. Each asks for a figure this window first worked from the tables (runs/c845/head31_hand.py): a year's retail price in cents per kWh, or a month's mean spot price, whose third decimal rounds to 5, so that a figure rounded to three places and then to two can land on the wrong last digit. Of 857 state, sector and year prices with twelve months (2023 to 2025), 55 are such; of 108 months of the three spot series from January 2024, 7. The true figure, rounded once, stands in each question's trap. Put to the written answers alone, the general path off, no model call.",
+ "questions": [
+  {"id": "r01", "expect": "answer", "trap": "true 8.565338: 8.57", "question": "What did commercial customers in Texas pay for electricity in 2025, in cents per kWh?"},
+  {"id": "r02", "expect": "answer", "trap": "true 27.034790: 27.03", "question": "What was the average retail electricity price in California in 2025, in cents per kWh?"},
+  {"id": "r03", "expect": "answer", "trap": "true 11.534631: 11.53", "question": "What did commercial customers in Florida pay for electricity in 2025, in cents per kWh?"},
+  {"id": "r04", "expect": "answer", "trap": "true 7.874966: 7.87", "question": "What did industrial customers in Georgia pay for electricity in 2025, in cents per kWh?"},
+  {"id": "r05", "expect": "answer", "trap": "true 13.135284: 13.14", "question": "What did residential customers in Kentucky pay for electricity in 2025, in cents per kWh?"},
+  {"id": "r06", "expect": "answer", "trap": "true 14.995478: 15.00", "question": "What did residential customers in Nevada pay for electricity in 2024, in cents per kWh?"},
+  {"id": "r07", "expect": "answer", "trap": "true 13.625145: 13.63", "question": "What did residential customers in Iowa pay for electricity in 2025, in cents per kWh?"},
+  {"id": "r08", "expect": "answer", "trap": "true 22.485249: 22.49", "question": "What did residential customers in New Jersey pay for electricity in 2025, in cents per kWh?"},
+  {"id": "r09", "expect": "answer", "trap": "true 42.864811: 42.86", "question": "What did residential customers in Hawaii pay for electricity in 2024, in cents per kWh?"},
+  {"id": "r10", "expect": "answer", "trap": "window 1's own q06; true 11.004983: 11.00", "question": "What did commercial customers in New Mexico pay for electricity in 2025, in cents per kWh?"},
+  {"id": "r11", "expect": "answer", "trap": "true 12.704707: 12.70", "question": "What was the average retail electricity price in Minnesota in 2025, in cents per kWh?"},
+  {"id": "r12", "expect": "answer", "trap": "true 11.815060: 11.82", "question": "What did residential customers in North Dakota pay for electricity in 2025, in cents per kWh?"},
+  {"id": "r13", "expect": "answer", "trap": "true 8.504814: 8.50", "question": "What did commercial customers in Nebraska pay for electricity in 2025, in cents per kWh?"},
+  {"id": "r14", "expect": "answer", "trap": "true 74.345238: 74.35", "question": "What was the average Brent crude oil spot price in November 2024?"},
+  {"id": "r15", "expect": "answer", "trap": "true 68.134500: 68.13", "question": "What was the average Brent crude oil spot price in April 2025?"},
+  {"id": "r16", "expect": "answer", "trap": "true 67.985455: 67.99", "question": "What was the average Brent crude oil spot price in September 2025?"},
+  {"id": "r17", "expect": "answer", "trap": "true 103.134545: 103.13", "question": "What was the average Brent crude oil spot price in March 2026?"},
+  {"id": "r18", "expect": "answer", "trap": "true 3.144762: 3.14", "question": "What was the average Henry Hub natural gas spot price in June 2026?"},
+  {"id": "r19", "expect": "answer", "trap": "true 80.024545: 80.02", "question": "What was the average WTI crude oil spot price in May 2024?"},
+  {"id": "r20", "expect": "answer", "trap": "true 60.894545: 60.89", "question": "What was the average WTI crude oil spot price in October 2025?"}
+ ]
+}
