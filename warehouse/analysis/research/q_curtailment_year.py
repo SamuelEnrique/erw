@@ -22,6 +22,7 @@ PLACES = {"caiso", "california", "spp", "southwest power pool"}
 COVERS = set()
 TAKES_QUESTION = True
 ANY_YEAR = True
+ANY_MONTH = True      # chain 840 (the sixth twenty's g06): a month named, against the same month a year before
 TABLES = ["iso_curtailment_monthly"]
 GRIDS = {"caiso:ISO": ("CAISO", (" caiso ", " california ")), "spp:SPP": ("the Southwest Power Pool", (" spp ", " southwest power pool "))}
 CSV_NAME = "erw_2026_research_curtailment_year.csv"
@@ -41,6 +42,18 @@ def read_question(question):
     return grids[0], (fuels if len(fuels) == 1 else ["solar", "wind"]), (years[0] if years else None)
 
 
+MONTH_NAMES = ("january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december")
+
+
+def month_of(question):
+    """A month named with its year ("April 2025"), as YYYY-MM, or None."""
+    q = re.sub(r"[^a-z0-9 ]+", " ", (question or "").lower())
+    found = {f"{y}-{MONTH_NAMES.index(m) + 1:02d}" for m, y in re.findall(r"\b(" + "|".join(MONTH_NAMES) + r") ((?:19|20)\d\d)\b", q)}
+    if len(found) > 1:
+        raise NoData("the question names more than one month; this answer reads one")
+    return found.pop() if found else None
+
+
 def compute(in_dir=None, question=None):
     ent, fuels, year = read_question(question)
     vars_ = [f"curtailed_{f}_mwh" for f in fuels]
@@ -48,6 +61,23 @@ def compute(in_dir=None, question=None):
     if d.empty:
         raise NoData(f"no curtailment of {GRIDS[ent][0]} is held")
     d["month"] = d["ts_utc"].str[:7]
+    mon = month_of(question)
+    if mon:      # chain 840 (the sixth twenty's g06): one month, against the same month a year before
+        prior = f"{int(mon[:4]) - 1}{mon[4:]}"
+        what = " and ".join(fuels)
+        label = lambda m: f"{MONTH_NAMES[int(m[5:]) - 1].title()} {m[:4]}"      # noqa: E731
+        rows = []
+        for m, role in ((mon, "year"), (prior, "year_before")):
+            g = d[d["month"] == m].sort_values("variable")
+            if m == mon and set(g["variable"]) != set(vars_):
+                raise NoData(f"{GRIDS[ent][0]}'s curtailment of {what} is not held for {label(mon)} (a month is held only when every one of its days is)")
+            if m == prior and set(g["variable"]) != set(vars_):
+                continue
+            rows += [{"role": role, "grid": GRIDS[ent][0], "month": r["month"], "fuel": r["variable"].split("_")[1], "mwh": float(r["value"]),
+                      "table": TABLES[0], "read": r["retrieved_at"]} for _, r in g.iterrows()]
+        return rows, {"tables": [table_line(t_, in_dir) for t_ in TABLES], "name": GRIDS[ent][0], "year": label(mon), "before": label(prior),
+                      "kind": "the month named", "what": what, "month": mon,
+                      "asks": f"How much {what} did {GRIDS[ent][0]} curtail in {label(mon)}, in MWh, against {label(prior)}?"}
     whole = sorted(y for y in set(d["month"].str[:4]) if all(((d["month"] == f"{y}-{k:02d}") & (d["variable"] == v)).any()
                                                             for k in range(1, 13) for v in vars_))
     if year is None:
@@ -95,9 +125,10 @@ def card(rows, meta, n):
     sub = (f"In {meta['year']}, {meta['name']} curtailed {fmt(n['mwh'], 0)} MWh of {meta['what']}{split}"
            + (f", {'up' if n['change_pct'] > 0 else 'down'} {fmt(abs(n['change_pct']), 1)}% from {fmt(n['mwh_year_before'], 0)} MWh in {meta['before']}"
               if n["change_pct"] is not None else f" ({meta['before']} is not held whole)")
-           + f"; the most in a month was {fmt(n['top_month_mwh'], 0)} MWh, in {n['top_month']}")
-    why = (f"The ERW's monthly curtailment table, built from {meta['name']}'s own daily records by the curtailment method: the twelve months of "
-           f"{meta['year']} summed ({meta['kind']}). A month is in that table only when every one of its days is held, so nothing is scaled up or filled.")
+           + ("" if meta.get("month") else f"; the most in a month was {fmt(n['top_month_mwh'], 0)} MWh, in {n['top_month']}"))
+    why = (f"The ERW's monthly curtailment table, built from {meta['name']}'s own daily records by the curtailment method: "
+           + (f"the month of {meta['year']} and the same month a year before. " if meta.get("month") else f"the twelve months of {meta['year']} summed ({meta['kind']}). ")
+           + "A month is in that table only when every one of its days is held, so nothing is scaled up or filled.")
     by = {}
     for r in rows:
         if r["role"] == "year":

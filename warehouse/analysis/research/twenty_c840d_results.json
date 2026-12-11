@@ -27,7 +27,7 @@
    "subject": "power",
    "expect": "answer",
    "question": "How many MW of wind generators were operating in Oklahoma in the latest month of EIA-860M?",
-   "seconds": 0.7
+   "seconds": 0.8
   },
   {
    "outcome": "answered",
@@ -45,7 +45,7 @@
    "subject": "transmission",
    "expect": "answer",
    "question": "How many MW of solar projects are active in SPP's interconnection queue?",
-   "seconds": 0.7
+   "seconds": 0.8
   },
   {
    "outcome": "answered",
@@ -69,7 +69,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "What was the average day-ahead price at ERCOT's Houston hub in September 2026?",
-   "seconds": 4.6
+   "seconds": 5.0
   },
   {
    "outcome": "answered",
@@ -93,13 +93,15 @@
    "subject": "prices",
    "expect": "answer",
    "question": "In how many hours of 2025 was the real-time price at ERCOT's West hub below zero?",
-   "seconds": 5.7
+   "seconds": 6.6
   },
   {
    "outcome": "answered",
    "answer": "peak_demand_year",
    "sentence": "In 2025, demand on CAISO peaked at 43,860 MW over an hour, on 21 August 2025 (local time)",
    "numbers": {
+    "low_mw": 11819.0,
+    "low_hour_utc": "2025-07-31T20:00:00Z",
     "peak_mw": 43860.0,
     "peak_hour_utc": "2025-08-22T02:00:00Z",
     "hours_held": 8760,
@@ -111,7 +113,7 @@
    "subject": "power",
    "expect": "answer",
    "question": "What was CAISO's highest hourly demand in 2025, in MW?",
-   "seconds": 7.6
+   "seconds": 8.7
   },
   {
    "outcome": "answered",
@@ -132,7 +134,7 @@
    "subject": "power",
    "expect": "answer",
    "question": "How much wind and solar did SPP curtail in 2025?",
-   "seconds": 0.6
+   "seconds": 0.7
   },
   {
    "outcome": "answered",
@@ -152,7 +154,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "What was the average retail price of electricity for industrial customers in Texas in 2025?",
-   "seconds": 1.2
+   "seconds": 1.4
   },
   {
    "outcome": "answered",
@@ -172,7 +174,7 @@
    "subject": "storage",
    "expect": "answer",
    "question": "How many MW of battery storage were operating in Arizona in the latest month of EIA-860M?",
-   "seconds": 0.6
+   "seconds": 0.7
   },
   {
    "outcome": "answered",
@@ -199,7 +201,7 @@
    "subject": "gas",
    "expect": "answer",
    "question": "What was the average Henry Hub spot price in November 2026?",
-   "seconds": 0.6
+   "seconds": 0.7
   },
   {
    "outcome": "refused",
@@ -240,7 +242,7 @@
    "subject": "power",
    "expect": "answer",
    "question": "What share of CAISO's electricity generation came from solar in 2025?",
-   "seconds": 12.3
+   "seconds": 12.7
   },
   {
    "outcome": "answered",
@@ -306,7 +308,7 @@
    "subject": "oil",
    "expect": "answer",
    "question": "What was the average WTI crude oil spot price in October 2026?",
-   "seconds": 0.6
+   "seconds": 0.7
   },
   {
    "outcome": "answered",
@@ -340,6 +342,7 @@
     "reactors": 95,
     "out_whole": 17,
     "out_part": 4,
+    "running": 74,
     "outage_mw": 18233.981,
     "capacity_mw": 100056.7
    },
@@ -348,7 +351,7 @@
    "subject": "nuclear",
    "expect": "answer",
    "question": "How many US nuclear reactors were out of service on 1 November 2026?",
-   "seconds": 4.1
+   "seconds": 4.2
   },
   {
    "outcome": "answered",
@@ -417,7 +420,7 @@
    "subject": "power",
    "expect": "answer",
    "question": "How many MW of large load were observed running in ERCOT in its latest report?",
-   "seconds": 0.5
+   "seconds": 0.7
   },
   {
    "outcome": "refused",

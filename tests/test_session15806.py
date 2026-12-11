@@ -504,12 +504,13 @@ class Bw30to33(unittest.TestCase):
                   "What was the highest real-time price in ERCOT during Winter Storm Uri in February 2021?",
                   "In which month of 2025 was the average real-time price at ERCOT's hub average lowest, and what was it?",
                   "What was the average real-time price at CAISO's NP15 hub in 2025?",
-                  "How much wind and solar did CAISO curtail in May 2025, in MWh?",
                   "For how many hours were CAISO's Flex Alerts in effect in 2022?",
                   "What share of the electricity generated on ERCOT at noon came from solar in June 2025?"):
             m, why = engine.pick(q)
             self.assertIsNone(m, q)
             self.assertTrue(why[0] in ("period",) or (why[0] == "none" and not why[1]), (q, why))
+        # the sixth twenty (twenty_c840e.json, g06) taught the curtailment card a month named: it now answers this with the month's own figure
+        self.assertEqual(engine.pick("How much wind and solar did CAISO curtail in May 2025, in MWh?")[0].NAME, "curtailment_year")
         for q, name in (("What was the average real-time price at ERCOT's South hub in 2025?", "ercot_hub_price"),
                         ("How many hours did the SP15 day-ahead price go negative in 2024?", "hub_price_year"),
                         ("How much wind and solar did CAISO curtail in 2025?", "curtailment_year"),
@@ -572,7 +573,9 @@ class Bw36(unittest.TestCase):
         self.assertEqual(r.plants_named("Was it a hot summer for nuclear?"), [])
         self.assertEqual(engine.pick("Was the Palisades reactor out of service on 4 July 2026?")[0].NAME, "nuclear_reactors_day")
         self.assertEqual(engine.pick("How much US nuclear capacity was out of service on 4 July 2026?")[0].NAME, "nuclear_outage_day")
-        self.assertIsNone(engine.pick("In how many hours of August 2023 was the real-time price at ERCOT's North hub above USD 1,000 per MWh?")[0])
+        # the sixth twenty (h01) taught the hub card to count above a price: it now answers this with the count, not its mean
+        self.assertEqual(engine.pick("In how many hours of August 2023 was the real-time price at ERCOT's North hub above USD 1,000 per MWh?")[0].NAME,
+                         "ercot_hub_price")
 
 
 class Bw32(unittest.TestCase):
@@ -661,6 +664,40 @@ class Bw37to39(unittest.TestCase):
         self.assertEqual(c.series_of("distillate inventories"), "eia:WDISTUS1")
         self.assertEqual(engine.pick("How much gasoline was in US stocks in the latest week, against a year before?")[0].NAME, "crude_stocks_week")
         self.assertEqual(engine.pick("How much natural gas is in US storage this week?")[0].NAME, "gas_storage_week")
+
+
+class SixthTwenty(unittest.TestCase):
+    """Chain 840 (D2, the sixth twenty, twenty_c840e.json): a year's lowest hour, a month of curtailment, hours above a
+    price, reactors running; a median or a size threshold is not given a card's mean or total."""
+
+    def test_picks(self):
+        import engine
+        for q, want in (("What was ERCOT's lowest hourly demand in 2025, in MW?", "peak_demand_year"),
+                        ("How much solar did CAISO curtail in April 2025, in MWh?", "curtailment_year"),
+                        ("How many hours of 2025 had a real-time price above USD 100 per MWh at ERCOT's North hub?", "ercot_hub_price"),
+                        ("How many US nuclear reactors were running with no outage on 1 November 2026?", "nuclear_reactors_day")):
+            m, why = engine.pick(q)
+            self.assertIsNotNone(m, (q, why))
+            self.assertEqual(m.NAME, want, q)
+        for q in ("What was the median real-time price at ERCOT's West hub in October 2026?",
+                  "How many battery generators of 100 MW or more were operating in California in the latest month of EIA-860M?"):
+            self.assertIsNone(engine.pick(q)[0], q)
+
+    def test_threshold_and_month_read(self):
+        import q_curtailment_year as c
+        import q_ercot_hub_price as h
+        self.assertEqual(h.threshold_of("above USD 100 per MWh"), 100.0)
+        self.assertEqual(h.threshold_of("over $1,000"), 1000.0)
+        self.assertIsNone(h.threshold_of("over 2025"))
+        self.assertEqual(c.month_of("How much solar did CAISO curtail in April 2025?"), "2025-04")
+        self.assertIsNone(c.month_of("How much solar did CAISO curtail in 2025?"))
+
+    def test_above_counts(self):
+        import q_ercot_hub_price as h
+        d = [{"usd_mwh": v, "threshold_usd": 100.0, "interval_start_utc": f"2025-01-01T0{i}:00:00Z"} for i, v in enumerate((50.0, 150.0, 101.0))]
+        r = [{"usd_mwh": v, "threshold_usd": 100.0, "interval_start_utc": f"2025-01-01T00:{m}:00Z"} for m, v in (("00", 90.0), ("15", 400.0), ("30", 20.0), ("45", 10.0))]
+        n = h.above_counts(d, r)
+        self.assertEqual((n["dam_hours_above"], n["rtm_intervals_above"], n["rtm_hours_any_above"], n["rtm_hours_mean_above"]), (2, 1, 1, 1))
 
 
 class Lng(unittest.TestCase):

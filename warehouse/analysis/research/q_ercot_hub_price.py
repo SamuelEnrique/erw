@@ -24,8 +24,7 @@ ASKS = ("What was the mean day-ahead and real-time price at an ERCOT trading hub
         "over a month or a year, and the gap between them?")
 MATCH = [("ercot", "texas"), ("hub", "real-time", "real time", "day-ahead", "day ahead"), ("price", "usd", "$", "mwh", "gap", "spread")]
 AVOID = ("forecast", "future", "henry hub", "gas", "premium", "batter", "earn", "carbon", "node", "basis", "retail", "pump", "crude") + HOUR_OF_DAY + ("highest", "lowest", "maximum", "minimum", " peak", "spike", "which month", "what month", "which day", "what day", "storm", " uri ",
-                                                    "above usd", "above $", "over usd", "over $", "more than usd", "more than $", "exceed", "higher than usd",
-                                                    "below usd", "under usd", "less than usd", "above 1", "above 2", "above 5")      # chain 840 (BW30): it gives a period's means, not an hour of the day, an extreme or which month
+                                                    "below usd", "under usd", "less than usd")      # chain 840 (the sixth twenty's h01): a price above a threshold is now counted      # chain 840 (BW30): it gives a period's means, not an hour of the day, an extreme or which month
 PLACES = {"ercot", "texas", "houston", "north", "south", "west"}
 COVERS = {"price", "cost"}
 TAKES_QUESTION = True
@@ -36,6 +35,18 @@ HUBS = {"HB_NORTH": ("ERCOT's North hub", (" north ",)), "HB_HOUSTON": ("ERCOT's
         "HB_SOUTH": ("ERCOT's South hub", (" south ",)), "HB_WEST": ("ERCOT's West hub", (" west ",)),
         "HB_HUBAVG": ("ERCOT's hub average", (" hub average ", " hub avg ", " hubavg ")), "HB_BUSAVG": ("ERCOT's bus average", (" bus average ", " busavg "))}
 TZ = "America/Chicago"
+ABOVE_WORDS = re.compile(r"\b(above|over|more than|exceed\w*|higher than)\b")
+ABOVE = re.compile(r"\b(?:above|over|more than|exceed\w*|higher than)\s+(?:usd\s*|\$\s*)(\d[\d,]*(?:\.\d+)?)|"
+                   r"\b(?:above|over|more than|exceed\w*|higher than)\s+(\d[\d,]*(?:\.\d+)?)\s*(?:usd\s*)?(?:per mwh|/mwh|a mwh|dollars)")
+
+
+def threshold_of(question):
+    """The price threshold a question counts above (USD per MWh), or None. Chain 840 (the sixth twenty's h01)."""
+    q = (question or "").lower()
+    found = {float((a or b).replace(",", "")) for a, b in ABOVE.findall(q)}
+    if len(found) > 1:
+        raise NoData("the question names more than one price threshold; this answer counts above one")
+    return found.pop() if found else None
 CSV_NAME = "erw_2026_research_ercot_hub_price.csv"
 
 
@@ -103,8 +114,13 @@ def compute(in_dir=None, question=None):
                   "table": TABLES[0], "read": r["retrieved_at"]} for _, r in g.iterrows()]
     words = HUBS[hub][0] + ("" if named else " (no hub was named)")
     negative = bool(re.search(r"below zero|negative|under zero|less than zero", (question or "").lower()))
+    above = threshold_of(question)
+    if above is None and ABOVE_WORDS.search((question or "").lower()) and re.search(r"\b(hours?|intervals?|how often|how many times)\b", (question or "").lower()):
+        raise NoData("the question counts hours above a price this answer could not read as USD per MWh")
+    for r in rows:
+        r["threshold_usd"] = above
     return rows, {"tables": [table_line(t_, in_dir) for t_ in TABLES], "hub": hub, "words": words, "label": label, "kind": kind, "lead": lead, "is_month": is_month,
-                  "negative": negative,
+                  "negative": negative, "above": above,
                   "asks": f"What were the mean day-ahead and real-time prices at {words} over {label}, and the gap between them? ({kind})"}
 
 
@@ -120,7 +136,19 @@ def numbers(rows):
             # chain 840 (D2, window 2's row BW23): hours below zero said three ways, never as intervals added as fractions of an hour
             "rtm_hours_any_negative": len({x["interval_start_utc"][:13] for x in r_ if x["usd_mwh"] < 0}),
             "rtm_hours_mean_negative": sum(1 for v in hour_means(r_).values() if v < 0),
-            "dam_hours_negative": sum(1 for x in d if x["usd_mwh"] < 0)}
+            "dam_hours_negative": sum(1 for x in d if x["usd_mwh"] < 0),
+            **above_counts(d, r_)}
+
+
+def above_counts(d, r_):
+    """Chain 840 (the sixth twenty's h01): counts above the question's threshold, said the same three ways as below zero."""
+    x = d[0].get("threshold_usd") if d else None
+    if x is None:
+        return {}
+    return {"threshold_usd": x, "rtm_intervals_above": sum(1 for v in r_ if v["usd_mwh"] > x),
+            "rtm_hours_any_above": len({v["interval_start_utc"][:13] for v in r_ if v["usd_mwh"] > x}),
+            "rtm_hours_mean_above": sum(1 for v in hour_means(r_).values() if v > x),
+            "dam_hours_above": sum(1 for v in d if v["usd_mwh"] > x)}
 
 
 def hour_means(r_):
@@ -139,6 +167,12 @@ def card(rows, meta, n):
                f"15-minute intervals: {fmt(n['rtm_hours_any_negative'], 0)} clock hours held at least one such interval, and in "
                f"{fmt(n['rtm_hours_mean_negative'], 0)} the hour's mean was below zero; the day-ahead price was below zero in "
                f"{fmt(n['dam_hours_negative'], 0)} of {fmt(n['dam_hours'], 0)} hours")
+    elif meta.get("above") is not None:
+        x = fmt(meta["above"], 0 if float(meta["above"]).is_integer() else 2)
+        sub = (f"In {lab}, the real-time price at {w} was above USD {x} per MWh in {fmt(n['rtm_intervals_above'], 0)} of its {fmt(n['rtm_intervals'], 0)} "
+               f"15-minute intervals: {fmt(n['rtm_hours_any_above'], 0)} clock hours held at least one such interval, and in "
+               f"{fmt(n['rtm_hours_mean_above'], 0)} the hour's mean was above it; the day-ahead price was above it in "
+               f"{fmt(n['dam_hours_above'], 0)} of {fmt(n['dam_hours'], 0)} hours")
     elif meta["lead"] == "rtm":
         sub = f"The real-time price at {w} averaged USD {fmt(n['rtm_mean_usd'], 2)} per MWh over {lab}; the day-ahead price averaged USD {fmt(n['dam_mean_usd'], 2)}"
     elif meta["lead"] == "dam":
@@ -147,7 +181,7 @@ def card(rows, meta, n):
         sub = (f"Over {lab}, the day-ahead price at {w} averaged USD {fmt(n['dam_mean_usd'], 2)} per MWh and the real-time price USD "
                f"{fmt(n['rtm_mean_usd'], 2)}")
     way = "above" if n["gap_usd"] > 0 else "below" if n["gap_usd"] < 0 else "level with"
-    if not meta.get("negative"):
+    if not meta.get("negative") and meta.get("above") is None:
         sub += (f", so day-ahead ran USD {fmt(abs(n['gap_usd']), 2)} {way} real-time" if n["gap_usd"] else ", level with each other")
     max_local = pd.Timestamp(n["rtm_max_interval_utc"]).tz_convert(TZ).strftime("%d %B %Y, %H:%M").lstrip("0")
     why = (f"ERCOT's settlement point prices at the hub ({meta['hub']}), as the warehouse holds them: the plain mean of the {fmt(n['dam_hours'], 0)} day-ahead "
@@ -188,6 +222,12 @@ r = d[d["market"] == "real-time"].assign(h=lambda x: x["interval_start_utc"].str
 print("rtm_hours_any_negative=%%d" %% r.loc[r["usd_mwh"] < 0, "h"].nunique())
 print("rtm_hours_mean_negative=%%d" %% (r.groupby("h")["usd_mwh"].mean() < 0).sum())
 print("dam_hours_negative=%%d" %% (da < 0).sum())
+if "threshold_usd" in d.columns and d["threshold_usd"].notna().any():
+    x = float(d["threshold_usd"].dropna().iloc[0])
+    print("rtm_intervals_above=%%d" %% (rt > x).sum())
+    print("rtm_hours_any_above=%%d" %% r.loc[r["usd_mwh"] > x, "h"].nunique())
+    print("rtm_hours_mean_above=%%d" %% (r.groupby("h")["usd_mwh"].mean() > x).sum())
+    print("dam_hours_above=%%d" %% (da > x).sum())
 ''' % CSV_NAME
 
 
@@ -208,3 +248,7 @@ def stata(nhead):
 
 
 SOURCE_PATH = os.path.abspath(__file__)
+
+
+# chain 840 (the sixth twenty): a median, or a size threshold, is not the card's figure
+AVOID = tuple(globals().get("AVOID", ())) + ("median", "percentile", "quartile")
