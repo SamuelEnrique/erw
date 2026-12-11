@@ -21,3 +21,14 @@ Every "wrong" line is in `roundHA/score.txt` and `roundHB/score.txt`. Here, for 
 | B5, eighth year of rising prices | A nominal streak through years of inflation (9) | True, and not mendable from the ERW: it holds no price index | Does not go forward |
 
 Controls, for the record: the queue's divorce line was named by every reader of both batches (as in every round since chain 865); the Thanksgiving post's "ovens" as a cause by about half. Neither is mended: they are the owner's posts as posted, kept as controls.
+
+## Rounds M and V (chain 880)
+
+Round M (`roundM/score.txt`) was not valid (the queue control passed no draw). Round V (`roundV/score.txt`), read with two negative controls, is **valid but for the queue**, as registered beforehand: Thanksgiving passed 3 draws, the batteries and the eleven weeks of gasoline (two of 10 December's seven) passed 0 each, and the queue again passed 0 (the outsider could not say what "capacity that asked to connect to the grid" means, in every draw).
+
+| Candidate | R4 draws, round M | R4 draws, round V | Faults named in round V (readers of 9) | Verdict |
+|---|---|---|---|---|
+| Christmas lights | 3 | 3 | none | Survives, with the queue caveat |
+| Gasoline fell 15.6% in four weeks | 3 | 3 | Episodes counted how? (2); set beside 2008 and 2020 it hints at a crash (2); data ends 30 November (1) | Not true: the answer to Q29 counts runs of consecutive weeks, and the same five earlier spells stand at any line from -15% to -16%; the run-up to $4.478 is in the post. On the day, the newest week is added. Survives, with the caveat |
+| The price map | 3 | 3 | No Ohio (3, the outsider persona lives there); a price averaged from revenue (1) | Not true: the post says "the average price for each unit of electricity used", and Ohio is on the map (+11.6%). Survives, with the caveat |
+| Easter, not Christmas | 3 | 2 | Easter stands for any mild spring Sunday (2) | Already said ("a spring Sunday, when few homes need heat or air conditioning"). Survives, with the caveat |
