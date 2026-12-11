@@ -103,13 +103,18 @@ export function Decisions({ worked }: { worked: DecisionRecord[] }) {
         <p>
           <strong>{c.records.toLocaleString("en-US")}</strong> records ({worked.length} worked, {read ? mine.length : "…"} made in this browser), for projects of{" "}
           <strong>{c.mw.toLocaleString("en-US", { maximumFractionDigits: 0 })} MW</strong> in all (each record&apos;s option A{c.shared ? `; a project two records share, at the same place and size, counted once: ${c.shared} ${c.shared === 1 ? "record repeats" : "records repeat"} one, as worked records 2 and 4 share one load` : ""}).
-          B less A in tons, record by record (never added: a battery&apos;s tons avoided and a load&apos;s tons caused are different things):
+          B less A in tons at the average rate, record by record, with the marginal rate beside it where the record holds it (never added: a battery&apos;s tons avoided and a load&apos;s tons caused are different things):
         </p>
         <ul className="ml-4 list-disc" data-count-tons={c.tByRecord.length}>
-          {c.tByRecord.map((x) => <li key={x.id}><span data-count-way>{x.way}</span> ({tons(x.t, true)}): {x.question}</li>)}
+          {/* chain 840 (window 2's row BW25): the marginal difference beside the average one, so the list and the records agree on what they show */}
+          {c.tByRecord.map((x) => {
+            const r = all.find((y) => y.id === x.id);
+            const dm = r?.tm ? printedDifference(r.tm.a, r.tm.b) : null;
+            return <li key={x.id}><span data-count-way>{x.way}</span> ({tons(x.t, true)}){dm !== null && r?.tm ? <span data-count-way-marginal>; at the marginal rate, {wayWords(dm, r.tm.words)} ({tons(dm, true)})</span> : null}: {x.question}</li>;
+          })}
         </ul>
         {c.tSame ? <p>{c.tSame} more with the same dispatch in A and B, so no difference in CO2 to show.</p> : null}
-        <p className="text-muted">Modeled, at average rates; not savings.</p>
+        <p className="text-muted">Modeled; the list leads with the average rate, and each record below gives both where it holds them; not savings.</p>
       </div>
       {mine.length ? <h2 className="mb-2 text-xl">Made in this browser</h2> : null}
       {mine.map((r) => <Record key={r.id} r={r} onRemove={() => { removeRecord(r.id); setMine(loadRecords()); }} />)}

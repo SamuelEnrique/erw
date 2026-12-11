@@ -20,14 +20,22 @@ from research_common import NoData, callout, do_file, fmt, read_table, table_lin
 NAME = "crude_stocks_week"
 TITLE = "US CRUDE OIL STOCKS, THIS WEEK AGAINST THE PAST"
 ASKS = "How much commercial crude oil was in US stocks in the latest week, against a year before and the five-year average?"
-MATCH = [("crude", "strategic petroleum reserve"), ("stock", "inventor", "storage", "stored", "reserve")]      # chain 840 (BW27): the reserve asked by name
+MATCH = [("crude", "strategic petroleum reserve", "gasoline", "distillate", "diesel", "heating oil", "jet fuel", "kerosene", "propane"),      # chain 840 (BW38): the products the table holds
+         ("stock", "inventor", "storage", "stored", "reserve")]      # chain 840 (BW27): the reserve asked by name
 AVOID = ("proved", "proven", " reserves", "forecast")      # chain 840 (BW27): proved reserves are not the reserve's stocks
 PLACES = set()
 COVERS = set()
 TAKES_QUESTION = True
 SERIES = {"eia:WCESTUS1": ("US commercial crude oil stocks (excluding the Strategic Petroleum Reserve)", "crude oil stocks excluding the SPR"),
           "eia:WCRSTUS1": ("US crude oil stocks including the Strategic Petroleum Reserve", "crude oil stocks including the SPR"),
-          "eia:WCSSTUS1": ("Crude oil in the US Strategic Petroleum Reserve", "crude oil in the SPR")}
+          "eia:WCSSTUS1": ("Crude oil in the US Strategic Petroleum Reserve", "crude oil in the SPR"),
+          # chain 840 (window 2's row BW38): the products of the same weekly report, as the table names them
+          "eia:WGTSTUS1": ("US stocks of total gasoline", "total gasoline stocks"),
+          "eia:WDISTUS1": ("US stocks of distillate fuel oil (diesel and heating oil)", "distillate fuel oil stocks"),
+          "eia:WKJSTUS1": ("US stocks of kerosene-type jet fuel", "kerosene-type jet fuel stocks"),
+          "eia:WPRSTUS1": ("US stocks of propane and propylene (excluding propylene at terminals)", "propane and propylene stocks")}
+TITLES = {"eia:WGTSTUS1": "US GASOLINE STOCKS, THIS WEEK AGAINST THE PAST", "eia:WDISTUS1": "US DISTILLATE STOCKS, THIS WEEK AGAINST THE PAST",
+          "eia:WKJSTUS1": "US JET FUEL STOCKS, THIS WEEK AGAINST THE PAST", "eia:WPRSTUS1": "US PROPANE STOCKS, THIS WEEK AGAINST THE PAST"}
 TABLES = ["eia_petroleum_stocks_weekly"]
 ENTITY = "eia:WCESTUS1"
 CSV_NAME = "erw_2026_research_crude_stocks_week.csv"
@@ -35,6 +43,12 @@ CSV_NAME = "erw_2026_research_crude_stocks_week.csv"
 
 def series_of(question):
     q = " " + " ".join((question or "").lower().replace("-", " ").split()) + " "
+    products = [e for e, words in (("eia:WGTSTUS1", ("gasoline",)), ("eia:WDISTUS1", ("distillate", "diesel", "heating oil")),
+                                   ("eia:WKJSTUS1", ("jet fuel", "kerosene")), ("eia:WPRSTUS1", ("propane",))) if any(w in q for w in words)]
+    if len(products) > 1 or (products and " crude " in q):
+        raise NoData("the question names more than one product; this answer reads one")
+    if products:
+        return products[0]
     if " strategic " not in q and " spr " not in q and " reserve " not in q:
         return ENTITY
     if any(w in q for w in ("exclud", " commercial ", " not counting ", " without ", " other than ", " outside ")):
@@ -61,7 +75,9 @@ def compute(in_dir=None, question=None):
                      "table": TABLES[0], "read": None if v is None else v[1]})
     for w in sorted(x for x in by if x > (t - pd.Timedelta(days=364 * 2)).strftime("%Y-%m-%d") and x != last):      # the chart's two years
         rows.append({"role": "chart", "week": w, "years_before": None, "stocks_kbbl": by[w][0], "table": TABLES[0], "read": by[w][1]})
-    return rows, {"tables": [table_line(t_, in_dir) for t_ in TABLES], "entity": ent}
+    return rows, {"tables": [table_line(t_, in_dir) for t_ in TABLES], "entity": ent,
+                  **({"asks": f"How much {SERIES[ent][1].replace(' stocks', '')} was in US stocks in the latest week, against a year before and the five-year average?"}
+                     if ent in TITLES else {})}
 
 
 def numbers(rows):
@@ -100,7 +116,7 @@ def card(rows, meta, n):
              "series": [{"name": f"US {SERIES[ent][1]}, million barrels", "type": "line", "unit": "million bbl",
                          "values": [round(r["stocks_kbbl"] / 1000, 1) for r in ch]}],
              "y_left_label": "million barrels", "decimals": 1}
-    return {"title": TITLE, "subtitle": sub, "why": why, "chart": chart,
+    return {"title": TITLES.get(ent, TITLE), "subtitle": sub, "why": why, "chart": chart,
             "callouts": [callout("Crude stocks, the same week", n["year_before_week"], f"{mb(n['year_before_kbbl'])} million bbl", n["latest_week"], f"{mb(n['latest_kbbl'])} million bbl"),
                          callout("Against the five-year average", "five-year average",
                                  f"{mb(n['five_year_avg_kbbl'])} million bbl" if n["five_year_avg_kbbl"] is not None else "not given", n["latest_week"],

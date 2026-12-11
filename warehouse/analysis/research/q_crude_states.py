@@ -133,3 +133,7 @@ def stata(nhead):
 
 
 SOURCE_PATH = os.path.abspath(__file__)
+
+
+# chain 840 (window 2's rows BW37 and BW39): one word turned; BW37 (6): where it fell is not where it grew
+AVOID = tuple(globals().get("AVOID", ())) + (" fell", " fall", "declin", " drop", "shrank", "decreas", "least", "lowest")

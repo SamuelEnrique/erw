@@ -137,3 +137,7 @@ def stata(nhead):
 
 
 SOURCE_PATH = os.path.abspath(__file__)
+
+
+# chain 840 (window 2's rows BW37 and BW39): one word turned; BW37 (8): the price, not how many were sold
+AVOID = tuple(globals().get("AVOID", ())) + ("how many", " sold", "volume", "quantity")

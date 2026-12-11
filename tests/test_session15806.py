@@ -531,8 +531,10 @@ class Bw34(unittest.TestCase):
 
     def test_no_one_megawatt_claim(self):
         here = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "warehouse", "analysis", "research")
-        for f in ("q_battery_capacity.py", "q_battery_states.py"):
-            self.assertNotIn("of 1 MW or more)", open(os.path.join(here, f), encoding="utf-8").read(), f)
+        for f in ("q_battery_capacity.py", "q_battery_states.py", "q_capacity_by_technology.py"):      # the last: the fifth twenty's e01
+            text = open(os.path.join(here, f), encoding="utf-8").read()
+            for claim in ("batteries of 1 MW or more)", "generators of 1 MW or more{summer}", "operating generator of 1 MW or more, with"):
+                self.assertNotIn(claim, text, f)
 
 
 class Bw35(unittest.TestCase):
@@ -571,6 +573,94 @@ class Bw36(unittest.TestCase):
         self.assertEqual(engine.pick("Was the Palisades reactor out of service on 4 July 2026?")[0].NAME, "nuclear_reactors_day")
         self.assertEqual(engine.pick("How much US nuclear capacity was out of service on 4 July 2026?")[0].NAME, "nuclear_outage_day")
         self.assertIsNone(engine.pick("In how many hours of August 2023 was the real-time price at ERCOT's North hub above USD 1,000 per MWh?")[0])
+
+
+class Bw32(unittest.TestCase):
+    """Chain 840 (D2, window 2's row BW32): a margin the report published for a coming summer is answered; a forecast in
+    words, and a year to come for any other answer, are still refused."""
+
+    def test_published_ahead(self):
+        import engine
+        m, why = engine.pick("What planning reserve margin does ERCOT's latest Capacity, Demand and Reserves report give for summer 2027?")
+        self.assertEqual(m.NAME, "ercot_reserve_margin", why)
+        for q in ("What will ERCOT's reserve margin be in summer 2028?", "What was ERCOT's peak demand in 2027?", "What will Henry Hub cost in 2027?"):
+            m, why = engine.pick(q)
+            self.assertIsNone(m, q)
+            self.assertIn("the ERW answers from what was published, not forecasts", why[1], q)
+
+
+class FifthTwenty(unittest.TestCase):
+    """Chain 840 (D2, the fifth twenty): a state named in the crude ranking, LNG for a year, the MW observed running, and a
+    question naming more than one period sent to the planner (only when the planner is on)."""
+
+    def test_state_named(self):
+        import q_crude_states_year as c
+        self.assertEqual(c.state_named("How much crude oil did Texas produce per day in 2025?"), "Texas")
+        self.assertEqual(c.state_named("West Virginia's crude output"), "West Virginia")
+        self.assertIsNone(c.state_named("Which states produced the most crude oil in 2025?"))
+        import engine
+        self.assertEqual(engine.pick("How much crude oil did Texas produce per day in 2025?")[0].NAME, "crude_states_year")
+
+    def test_lng_year_numbers(self):
+        import q_lng_exports as g
+        rows = [{"role": "year", "month": f"2025-{k:02d}", "mmcf": 31.0 * 1000 if k in (1, 3, 5, 7, 8, 10, 12) else 30.0 * 1000} for k in range(1, 13)]
+        rows = [dict(r, mmcf=(28.0 * 1000 if r["month"] == "2025-02" else r["mmcf"])) for r in rows]
+        rows += [dict(r, role="year_before", month="2024" + r["month"][4:], mmcf=r["mmcf"] / 2) for r in rows]
+        n = g.numbers(rows)
+        self.assertEqual(n["year_bcf_d"], 1.0)
+        self.assertEqual(n["change_pct"], 100.0)
+
+    def test_running_mw_asked(self):
+        import engine
+        self.assertEqual(engine.pick("How many MW of large load were observed running in ERCOT in its latest report?")[0].NAME, "large_loads_texas_peak_share")
+
+    def test_more_than_one_period_goes_to_the_planner_when_on(self):
+        import engine
+        import general
+        seen = []
+        old_on, old_answer = engine.general_on, general.answer
+        engine.general_on = lambda: True
+        general.answer = lambda question, *a, **k: seen.append(question) or {"id": "research_general", "question": question}
+        try:
+            with tempfile.TemporaryDirectory() as d:      # the card refuses two years before it reads a row
+                c = engine.answer("How did the average real-time price at ERCOT's North hub in 2025 compare with 2024?", in_dir=d, checks=False, log=lambda *a: None)
+        finally:
+            engine.general_on, general.answer = old_on, old_answer
+        self.assertEqual(c["id"], "research_general")
+        self.assertEqual(len(seen), 1)
+
+
+class Bw37to39(unittest.TestCase):
+    """Chain 840 (D2, window 2's rows BW37 to BW39): a question with one word turned (least for most, morning for evening,
+    fell for grew, gasoline for gas) is not given the card unchanged."""
+
+    TURNED = ["How far has the morning price premium in Texas moved as batteries were added, year by year?",
+              "Where did curtailment of wind and solar fall in the last two years, among the grids held?",
+              "How much of the large load ERCOT has approved to energize was not yet drawing power in the latest report?",
+              "How many large load projects has ERCOT approved to energize?",
+              "Which state's crude oil production fell most over the last year?",
+              "Which US nuclear plant was out of service for the most days this year?",
+              "How many California carbon allowances were sold at auction over the last year?",
+              "Which states have the least battery storage operating?",
+              "Which countries sent the least crude oil to the United States in 2025?",
+              "What was the lowest hour of wind generation on ERCOT in March 2026?",
+              "Which state had the cheapest residential electricity in 2025?",
+              "What was the average day-ahead price at CAISO's SP15 hub in the evening hours of 2025?",
+              "How many Flex Alerts did CAISO cancel in 2022?"]
+
+    def test_turned_words_leave_the_card(self):
+        import engine
+        for q in self.TURNED:
+            m, why = engine.pick(q)
+            self.assertIsNone(m, q)
+
+    def test_gasoline_stocks(self):
+        import engine
+        import q_crude_stocks as c
+        self.assertEqual(c.series_of("How much gasoline was in US stocks in the latest week?"), "eia:WGTSTUS1")
+        self.assertEqual(c.series_of("distillate inventories"), "eia:WDISTUS1")
+        self.assertEqual(engine.pick("How much gasoline was in US stocks in the latest week, against a year before?")[0].NAME, "crude_stocks_week")
+        self.assertEqual(engine.pick("How much natural gas is in US storage this week?")[0].NAME, "gas_storage_week")
 
 
 class Lng(unittest.TestCase):

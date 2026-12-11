@@ -29,6 +29,7 @@ NAME = "gas_storage_week"
 TITLE = "US GAS IN STORAGE, THIS WEEK AGAINST THE PAST"
 ASKS = "How much working gas is in US storage in the latest week, against a year before and the five-year average?"
 MATCH = [("gas",), ("storage", "stored", "inventor", "stocks")]
+AVOID = ("gasoline", "propane", "distillate", "diesel", "jet fuel")      # chain 840 (BW38): "gasoline" holds the letters of "gas"
 # chain 825 (the laptop's row FV7): the places and the measures this answer covers; a question naming another is refused (engine.pick)
 PLACES = {"lower 48", "south central", "midwest", "east", "mountain", "pacific", "salt", "nonsalt"}
 COVERS = set()

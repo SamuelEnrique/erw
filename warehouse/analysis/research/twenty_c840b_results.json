@@ -156,7 +156,7 @@
    "subject": "transmission",
    "expect": "answer",
    "question": "How much electricity did the Southwest Power Pool send to its neighbouring grids in 2024?",
-   "seconds": 3.7
+   "seconds": 3.5
   },
   {
    "outcome": "answered",
@@ -174,7 +174,7 @@
    "subject": "transmission",
    "expect": "answer",
    "question": "How many MW of battery storage are active in the interconnection queue of the Southeast?",
-   "seconds": 0.8
+   "seconds": 0.7
   },
   {
    "outcome": "answered",
@@ -196,7 +196,7 @@
    "subject": "transmission",
    "expect": "answer",
    "question": "Which neighbouring grid did ERCOT exchange the most electricity with in 2025?",
-   "seconds": 4.3
+   "seconds": 4.1
   },
   {
    "outcome": "answered",
@@ -220,7 +220,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "What was the average real-time price at ERCOT's South hub in 2025?",
-   "seconds": 6.0
+   "seconds": 5.8
   },
   {
    "outcome": "answered",
@@ -289,7 +289,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "What was the highest day-ahead price at SPP's North hub in 2025?",
-   "seconds": 2.5
+   "seconds": 2.4
   },
   {
    "outcome": "refused",
