@@ -1,6 +1,6 @@
 # The kill step: why it killed your two best posts, and a change that passes both and still kills the seven of 10 December
 
-For Samuel's ruling. Chain 865, window 2, sessions 16600 to 16602, 11 December 2026. **Proposed, not applied:** `docs/methods/research_editor.md` is unchanged.
+For Samuel's ruling. Chain 865, window 2, sessions 16600 to 16603, 11 December 2026. **Proposed, not applied:** `docs/methods/research_editor.md` is unchanged.
 
 ## The answer on one screen
 
@@ -12,7 +12,7 @@ For Samuel's ruling. Chain 865, window 2, sessions 16600 to 16602, 11 December 2
 
 **The proposed step (R4).** For each post, read on the day it would go out, three readers as now (investor, engineer, outsider), three times (nine fresh readers):
 
-- **The outsider decides.** She must stop, and all three readers must say correctly what it means, in at least two of the three draws.
+- **The outsider decides.** The outsider must stop, and all three readers must say correctly what it means, in at least two of the three draws.
 - **The professionals guard the meaning and the facts, not the novelty.** Their "known already" never kills. If both stop, the post is labelled "trade too".
 - **Every reader names what is wrong or misleading.** The editor checks each fault against the source. A true fault is mended and the mended words go through the step again. Ruling 2 below asks whether a fault in a joke hook should kill.
 
@@ -25,6 +25,17 @@ For Samuel's ruling. Chain 865, window 2, sessions 16600 to 16602, 11 December 2
 | The seven of 10 December: PJM prices, coal, Dominion, batteries, Campbell, gasoline | 0 each | 0 each | 0 |
 | The seven: Christmas the quietest day | 1 (dies) | 1 (dies) | 0 |
 | Diesel against gasoline (chain 850's survivor) | 2 | 2 | 2 and 2 |
+
+**Three more rounds, with the December films beside them** (rounds 3 to 5, 27 more readers, registered the same way; `posts-2026-12-11-films.md`):
+
+| R4, draws passed | Round 3 | Round 4 | Round 5 | All five rounds |
+|---|---|---|---|---|
+| Thanksgiving (control) | 3 | 3 | 3 | 15 of 15 |
+| Queue and divorce (control) | **0** | 2 | 2 | 10 of 15 |
+| Gasoline, of the seven | 0 | 0 | 0 | 0 of 15 |
+| Batteries, of the seven | 0 | 0 | 0 | 0 of 15 |
+
+**The queue's margin is thin too.** In round 3 the outsider stopped for the divorce line in two draws of three and, in all three, could not say what "capacity that asked to connect to the grid" means. Round 3 failed its own validity test for that reason; rounds 4 and 5 passed it. R4 carries your queue post in most rounds, not all: mending "capacity" into plain words (ruling 2) would likely help more than any rule.
 
 **The margin is thin, on one post.** Christmas passed one draw in each round, because one outsider in three stopped for it. One more stop in a round would carry it. Christmas also carries a fault that 8 of the 12 professional answers named (the day is set against weekdays, not against Sundays). With the fault rule it goes back for mending either way.
 

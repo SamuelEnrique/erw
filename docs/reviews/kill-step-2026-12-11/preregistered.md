@@ -79,6 +79,6 @@ Round 4 asks three new draws of three fresh readers the nine posts of `batch4.md
 
 ## Round 5: two films mended again, registered after round 4 and before any reader of round 5 (session 16603)
 
-Round 4 (`round4/`, `round4/score.txt`) is valid: under R4 Thanksgiving passed 3 draws, the queue 2, the gasoline and the batteries 0. Two true faults stood against films: the Christmas caption said "last Thanksgiving" on 22 December 2026 for the 2025 day (three readers); the map's first line said "cost more" where the measure is the price for each unit (two readers). Thanksgiving 2026's busiest hour was also 11 am (`days.py` with 26 November 2026 added: 498,129 MW, hour beginning 11, Eastern), so the Christmas caption now says so.
+Round 4 (`round4/`, `round4/score.txt`) is valid: under R4 Thanksgiving passed 3 draws, the queue 2, the gasoline and the batteries 0. Two true faults stood against films: the Christmas caption said "last Thanksgiving" on 22 December 2026 for the 2025 day (four readers); the map's first line said "cost more" where the measure is the price for each unit (two readers). Thanksgiving 2026's busiest hour was also 11 am (`days.py` with 26 November 2026 added: 498,129 MW, hour beginning 11, Eastern), so the Christmas caption now says so.
 
 Round 5 asks three new draws of three fresh readers the six posts of `batch5.md` (H1 Christmas, H2 batteries, H3 queue, H4 map, H5 gasoline, H6 Thanksgiving), the prompts unchanged, with round 3's validity test and scoring.
