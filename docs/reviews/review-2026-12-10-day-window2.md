@@ -1,6 +1,6 @@
 # For Samuel, tonight: window 2's day of 10 December (chain 845), kept current
 
-Lab-desktop window 2, sessions 16000 onward. Last written 02:21 UTC, 11 December 2026. Parts A to C are done; part D as far as the spending cap allowed, and since then with no model call.
+Lab-desktop window 2, sessions 16000 onward. Last written 02:26 UTC, 11 December 2026. Parts A to C are done; part D as far as the spending cap allowed, and since then with no model call.
 
 ## Friday's path (part A): walked in a browser, and it runs
 
@@ -21,7 +21,7 @@ Lab-desktop window 2, sessions 16000 onward. Last written 02:21 UTC, 11 December
   - Research's first paragraph says "One of the written answers" (no "ten"), and a section "Twenty more: oil and power" stands at its foot (step 5).
   - Worked record 3's line at the marginal rate now says itself why its figure is too high for curtailed hours (step 4).
   - No figure of the path is in the landing's diff.
-- **Do not type in the Research box on Friday.** A typed question outside the written answers reaches a model (part D below). The stored cards, the eighteen answers of "Twenty more" and worked records 2 and 4 of Decisions were each worked a second time by hand here and are right.
+- **Do not type in the Research box on Friday.** A typed question outside the written answers reaches a model (part D below). The stored cards, the eighteen answers of "Twenty more" and worked records 2 and 4 of Decisions were each worked a second time by hand here and are right; record 3 comes out within one percent on the older carbon table this machine holds, and its list of tables leaves out the one its prices come from (BW46, can wait).
 
 ## Thesis Builder (part B): no report cleared the bar
 
