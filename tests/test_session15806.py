@@ -573,6 +573,20 @@ class Bw36(unittest.TestCase):
         self.assertIsNone(engine.pick("In how many hours of August 2023 was the real-time price at ERCOT's North hub above USD 1,000 per MWh?")[0])
 
 
+class Bw32(unittest.TestCase):
+    """Chain 840 (D2, window 2's row BW32): a margin the report published for a coming summer is answered; a forecast in
+    words, and a year to come for any other answer, are still refused."""
+
+    def test_published_ahead(self):
+        import engine
+        m, why = engine.pick("What planning reserve margin does ERCOT's latest Capacity, Demand and Reserves report give for summer 2027?")
+        self.assertEqual(m.NAME, "ercot_reserve_margin", why)
+        for q in ("What will ERCOT's reserve margin be in summer 2028?", "What was ERCOT's peak demand in 2027?", "What will Henry Hub cost in 2027?"):
+            m, why = engine.pick(q)
+            self.assertIsNone(m, q)
+            self.assertIn("the ERW answers from what was published, not forecasts", why[1], q)
+
+
 class Lng(unittest.TestCase):
     def test_eias_total_not_the_terminals_sum(self):
         import engine

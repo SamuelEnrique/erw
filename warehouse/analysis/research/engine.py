@@ -54,6 +54,16 @@ def words(q):
     return " " + re.sub(r"[^a-z0-9%-]+", " ", q.lower()) + " "
 
 
+def _best(w):
+    """The module pick() would choose for the words w, before any place, measure or period check."""
+    best, best_n = None, 0
+    for name in MODULES:
+        m = load(name)
+        if all(any(k in w for k in grp) for grp in m.MATCH) and len(m.MATCH) > best_n and not any(k in w for k in getattr(m, "AVOID", ())):
+            best, best_n = m, len(m.MATCH)
+    return best, best_n
+
+
 def pick(question):
     """(module or None, why): the module whose every MATCH group the question holds; the most groups wins. Chain 825
     (the laptop's rows FV7 and FV8): a held grid's place, PJM's and the subjects not held are read first, before any
@@ -66,7 +76,8 @@ def pick(question):
     nothing = sorted({v for k, v in NOT_HELD.items() if f" {k} " in w or (k.endswith("*") and f" {k[:-1]}" in w)})
     # chain 840 (part D2, the twenty's o10): a year after this one is a forecast, refused before any model is asked
     this_year = dt.datetime.now(dt.timezone.utc).year
-    if any(int(y) > this_year for y in re.findall(r"\b((?:19|20)\d\d)\b", question)):
+    ahead = any(int(y) > this_year for y in re.findall(r"\b((?:19|20)\d\d)\b", question))
+    if ahead:
         nothing = sorted(set(nothing) | {"the ERW answers from what was published, not forecasts"})
     # chain 840 (D2, the third twenty's q05): a question about what will be, or about next season or year, is a forecast too
     if re.search(r"\b(will|going to|expected to)\b.*\b(be|cost|reach|rise|fall|average|look)\b|\bnext (week|month|summer|winter|spring|fall|autumn|year|quarter)\b",
@@ -78,6 +89,13 @@ def pick(question):
                  r"do you (recommend|advise|suggest)|(which|what) (is|would be) (the )?(better|best|smarter|safer) (choice|option|bet|place|grid|market|investment)|"
                  r"worth (investing|building|buying)|ought (i|we) to)\b", question, re.I):
         nothing = sorted(set(nothing) | {"the ERW gives figures, not advice, and does not say which option is better; it can give the figures of each"})
+    # chain 840 (window 2's row BW32): a year to come is not refused when the only reason is the year and the answer is a
+    # figure a report already published for that year (PUBLISHED_AHEAD: ERCOT's planning reserve margin for summer 2027)
+    if ahead and nothing == ["the ERW answers from what was published, not forecasts"] and not re.search(
+            r"\b(will|going to|expected to)\b|\bnext (week|month|summer|winter|spring|fall|autumn|year|quarter)\b", question, re.I):
+        m_, _ = _best(w)
+        if m_ is not None and getattr(m_, "PUBLISHED_AHEAD", False):
+            nothing = []
     if nothing:
         return None, ("none", nothing)
     best, best_n = None, 0
