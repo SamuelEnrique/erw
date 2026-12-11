@@ -13,14 +13,14 @@ the fleet's count follows. A word that is also a common word is taken only with 
 import os
 import re
 
-from q_nuclear_outage_day import MONTHS, PLANT_WORDS, PLANTS, named_day
+from q_nuclear_outage_day import DAY_WORDS, MONTHS, PLANT_WORDS, PLANTS, named_day
 from research_common import NoData, callout, do_file, fmt, read_table, table_line
 
 NAME = "nuclear_reactors_day"
 TITLE = "US NUCLEAR REACTORS OUT OF SERVICE ON A DAY"
 ASKS = "How many US nuclear reactors were out of service, wholly or in part, on a named day?"
 MATCH = [("reactor",) + PLANT_WORDS, ("how many", "number of", "count", "which") + PLANT_WORDS,
-         ("outage", "out of service", "offline", "off line", "down", "refuel", "shut"), tuple(MONTHS)]
+         ("outage", "out of service", "offline", "off line", "down", "refuel", "shut"), tuple(MONTHS) + DAY_WORDS]      # chain 840 (BW70, BW71)
 
 
 def plants_named(question):
@@ -37,7 +37,7 @@ CSV_NAME = "erw_2026_research_nuclear_reactors_day.csv"
 
 
 def compute(in_dir=None, question=None):
-    day = named_day(question)
+    day = named_day(question, in_dir, "eia_nuclear_outages_generator_daily")
     want = day.strftime("%Y-%m-%d")
     d = read_table("eia_nuclear_outages_generator_daily", in_dir,
                    keep=lambda c: (c["ts_utc"].str[:10] == want) & c["variable"].isin(["capacity", "outage"]))

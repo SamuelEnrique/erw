@@ -137,7 +137,8 @@ def pick(question):
               and not (getattr(best, "ANY_MONTH", False) and (re.fullmatch(r"[a-z]+", m.group(0).lower())
                                                                or re.fullmatch(r"may (19|20)\d\d", m.group(0).lower())      # chain 840 (BW33): May with its year
                                                                or m.group(0) in MONTH_YEARS(question)))      # or a named month and its year (a year alone is not)
-              and not (getattr(best, "ANY_DAY", False) and re.fullmatch(r"\d{1,2}(st|nd|rd|th)? (of )?[a-z]{3}", m.group(0).lower()))]      # or a named day
+              and not (getattr(best, "ANY_DAY", False) and re.fullmatch(r"\d{1,2}(st|nd|rd|th)? (of )?[a-z]{3}", m.group(0).lower()))      # or a named day
+              and not (getattr(best, "ANY_DAY", False) and m.group(0) in ISO_YEARS(question))]      # chain 840 (BW71): or a day written 2026-07-04
     if period:
         return None, ("period", [best.ASKS, period[0]])
     # chain 840 (D2): "since 2020" or "over the last five years" asks for a span to now; an answer that reads one year,
@@ -161,6 +162,10 @@ def pick(question):
 
 PERIOD = re.compile(r"\b(19|20)\d{2}\b|\b(january|february|march|april|june|july|august|september|october|november|december)\b|\bmay (?:19|20)\d\d\b|"
                     r"\b\d{1,2}(st|nd|rd|th)? (of )?(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)", re.I)
+
+
+def ISO_YEARS(question):      # noqa: N802  chain 840 (window 2's row BW71): the years of days written as the cards write them (2026-07-04)
+    return set(re.findall(r"\b((?:19|20)\d{2})-\d{2}-\d{2}\b", question or ""))
 
 
 def MONTH_YEARS(question):      # noqa: N802  chain 840 (D2): the years that follow a month's name ("September 2026")
