@@ -1,0 +1,7 @@
+{"refusals":29,"sent_back_by_rt1":2,"which":[{"id":"M5","now":[],"after":["61.20"]},{"id":"M5b","now":[],"after":["61.20"]}]}
+(node:12136) [DEP0205] DeprecationWarning: `module.register()` is deprecated. Use `module.registerHooks()` instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:12136) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///C:/Users/lossa/Documents/erw-c890/site/lib/chat/refused.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to \\?\C:\Users\lossa\Documents\erw-c890\site\package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)

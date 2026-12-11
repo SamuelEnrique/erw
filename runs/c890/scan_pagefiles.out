@@ -1,0 +1,14 @@
+{"file": "site/data/curtailment/ercot.json", "numbers_under_a_held_grid": 0, "paths": []}
+{"file": "site/data/curtailment/ercot_zones.json", "numbers_under_a_held_grid": 0, "paths": []}
+{"file": "site/data/curtailment/free_energy.json", "numbers_under_a_held_grid": 0, "paths": []}
+{"file": "site/data/curtailment/shares.json", "numbers_under_a_held_grid": 0, "paths": []}
+{"file": "site/data/curtailment/where_when.json", "numbers_under_a_held_grid": 0, "paths": []}
+{"file": "site/data/curtailment/worth.json", "numbers_under_a_held_grid": 0, "paths": []}
+{"file": "site/data/curtailment/zone_shapes.json", "numbers_under_a_held_grid": 2, "paths": [["sources/nyiso_subzones/bytes", 1], ["sources/ny_gis_catalogue/bytes", 1]]}
+{"file": "site/data/datacenter/index.json", "numbers_under_a_held_grid": 2, "paths": [["blank/nyiso/std_hours_behind_utc", 1], ["blank/isone/std_hours_behind_utc", 1]]}
+{"file": "site/data/resources/coal_fields.json", "numbers_under_a_held_grid": 0, "paths": []}
+{"file": "site/data/resources/hover_fields_added.json", "numbers_under_a_held_grid": 0, "paths": []}
+{"file": "site/data/resources/layer_notes_added.json", "numbers_under_a_held_grid": 0, "paths": []}
+{"file": "site/data/resources/manifest.json", "numbers_under_a_held_grid": 0, "paths": []}
+{"file": "site/data/resources/manifest_added.json", "numbers_under_a_held_grid": 0, "paths": []}
+{"file": "site/data/seller/capture.json", "numbers_under_a_held_grid": 0, "paths": []}
