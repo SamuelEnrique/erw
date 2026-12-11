@@ -660,6 +660,11 @@ class TrySeven(unittest.TestCase):
         self.assertFalse(R.is_plan("ERCOT's Batch Zero Verification concluded that 234 Large Loads are qualified."))
         self.assertFalse(R.is_plan("The law requires that the Commission propose a rule within 90 days, and the rule will apply to new loads."))
 
+    def test_the_stages_words_on_its_reading_are_not_the_events(self):
+        self.assertEqual(R._CITED.sub("", "The queue reached 474 GW by the end of July, according to the cited passage."),
+                         "The queue reached 474 GW by the end of July.")
+        self.assertEqual(R._CITED.sub("", "Prices rose, according to the EIA."), "Prices rose, according to the EIA.")
+
     def test_an_untitled_action_is_not_repeated_under_policy(self):
         src = open(os.path.join(ROOT, "warehouse", "thesis", "run.py"), encoding="utf-8").read()
         self.assertIn('"title": named, "why": ""', src)

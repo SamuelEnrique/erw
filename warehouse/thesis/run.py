@@ -1408,6 +1408,8 @@ def is_plan(text):
         return False
     return not _DONE.search(text[:m.start()])
 
+_CITED = re.compile(r",? (?:according to|as stated in|per) (?:the|its) (?:cited |quoted )?(?:passages?|pages?|sources?|excerpts?)(?=[.;,]|$)", re.I)
+
 
 def _own_words(line):
     """A line's words of five letters or more in lower case, not small words."""
@@ -3945,6 +3947,9 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
         if hit:
             log(f"    last twelve months: the scope leaves {hit}s out; left out: {clean(e.get('what', ''))[:100]!r}")
             continue
+        # chain 875 (the fourth written leads pass: "The large load interconnection queue reached 474 GW by the end of July,
+        # according to the cited passage."): the stage's words about its own reading are not the event's
+        e = dict(e, what=_CITED.sub("", e.get("what", "")))
         what = T(e.get("what", ""), ids, "last twelve months")
         if what["text"] == "not confirmed":
             # the verdict on run d29458: "Kairos Power lined up USD 643 million ...: USD 368 million from ..." was lost whole
