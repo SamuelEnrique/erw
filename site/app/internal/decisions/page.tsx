@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { Brand } from "@/components/Brand";
 import { internalRequest } from "@/lib/internalview";
-import { WORKED, workedRecords } from "@/lib/decisionworked";
+import { WORKED, heatRateChoices, workedRecords } from "@/lib/decisionworked";
 import { Decisions } from "./Decisions";
 
 // Chain 820, session 15003 (part B): Decisions. A decision record is a question, two options (place, MW, assumptions),
@@ -22,6 +22,8 @@ export async function generateMetadata(): Promise<Metadata> {
 export default async function DecisionsPage() {
   if (!(await internalRequest())) notFound();
   const worked = workedRecords();
+  // chain 870 (Samuel's part D of 11 December 2026): record 4 built at each heat rate the reader may choose; the fleet's first
+  const byRate = { fleet: worked, new: workedRecords("new") };
   return (
     <Brand noUsage>
       <div className="max-w-6xl" data-decisions="1">
@@ -32,7 +34,7 @@ export default async function DecisionsPage() {
           saving, and no record says which option to take. The four worked records were built {WORKED.built.slice(0, 16).replace("T", " ")} UTC from real rows. Records
           made with &quot;Record this comparison&quot; on the battery tab stay in this browser only. <a className="underline" href="/internal/pages">Internal pages</a>.
         </p>
-        <Decisions worked={worked} />
+        <Decisions worked={worked} byRate={byRate} heat={heatRateChoices()} />
       </div>
     </Brand>
   );

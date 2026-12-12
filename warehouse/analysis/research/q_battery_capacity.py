@@ -40,9 +40,21 @@ TABLES = ["eia860m_operating_generators"]
 CSV_NAME = "erw_2026_research_battery_capacity.csv"
 
 
+# chain 870 (row BW74 of window 2, 11 December 2026): a word that turns the question round, or a part of a state, is
+# refused by name; "not operating in Texas", "outside Texas" and "in West Texas" were given Texas's own sentence
+TURNS = (" not ", " outside ", " except ", " excluding ", " exclude ", " other than ", " besides ", " apart from ", " beyond ")
+PARTS = ("west", "east", "north", "south", "central", "western", "eastern", "northern", "southern", "upstate", "downstate")
+
+
 def read_question(question):
     q = " " + re.sub(r"\s+", " ", re.sub(r"[^a-z0-9 ]+", " ", (question or "").lower())) + " "
+    turn = next((w.strip() for w in TURNS if w in q), None)
+    if turn:
+        raise NoData(f'the question says "{turn}"; this answer reads the batteries operating in one state or the US, not the rest')
     states = states_in(q)      # chain 840 (BW62)
+    part = next((f"{d} {st}" for st in states for d in PARTS if f" {d} {st} " in q and f"{d} {st}" not in PLACES), None)
+    if part:
+        raise NoData(f'the question asks for part of a state ("{part}"); EIA-860M is read here by whole state')
     if "west virginia" in states and "virginia" in states and q.count(" virginia ") == q.count(" west virginia "):
         states.remove("virginia")
     if len(states) > 1:
