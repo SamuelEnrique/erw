@@ -47,3 +47,11 @@
 
 - SPP's 2025 wind gap (4.2 percent): leave internal, or show with the gap stated?
 - Texas waits: show on a page, or keep in the warehouse only?
+
+## Built after the landing, not landed: row C875-2 (branch `wip/c870-E`, `ee603b685`)
+
+- ERCOT stopped giving its large-load status update after 19 June 2026. The same sentences now appear in its Monthly Operational Overview to the Board.
+- The connector now also reads those overviews, but only for dates after the newest status update. That keeps one row a month: 19 June keeps 8,927 MW.
+- The trial run used saved files, with three new requests to ercot.com (robots allow /files/docs/), 5 s apart. It gave 48 rows: the 38 held are unchanged and 10 are new, July to November 2026. Approved to energize went from 8,926 to 9,456 MW; the non-simultaneous peak was 5,115 MW in October. Validator 0; tests 151 passed.
+- Not written to the warehouse and not landed. Ask's first example on Friday's path names the June report, so it should still say 8,927. But `/cost-of-power`'s ERCOT answer (`site/lib/datacenter/answers.ts`) reads the latest row, so it would move to 9,456. Research's fourth card needs a simultaneous peak, which the overviews do not give, so it stays at 8,927.
+- To land it: update `docs/methods/ercot_large_load_status.md`, check each reader with rows that have no simultaneous peak, then run the gate and walk Friday's path.
