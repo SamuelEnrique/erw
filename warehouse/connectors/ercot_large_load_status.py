@@ -30,6 +30,14 @@ Where the reports are found: the meeting pages linked from ERCOT's pages for the
 (the "View Other Years" pages). On each: a document whose name says TAC Report, status update or large load, and any
 zip whose name says large load or LLWG, which is opened and searched the same way.
 
+After the status updates stop (chain 870, session 17110, row C875-2 of window 2, 12 December 2026). The status update
+was last given on 19 June 2026; since then ERCOT states the same sentences ("Of the 9,456 MW that have received Approval
+to Energize, ERCOT has observed a non-simultaneous monthly peak consumption of 5,115 MW in October 2026") in its
+Monthly Operational Overview, a PDF linked from the Board's page (https://www.ercot.com/committees/board), dated on its
+first page. An overview is read only for a day after the newest status update found, so a month the decks cover keeps
+its one row (the May overview, dated 15 June 2026, gives no row beside the status update of 19 June); its rows carry
+the source ercot:monthly_operational_overview, the same variables, and the overview's file in x_document.
+
 License: public. ERCOT's terms (https://www.ercot.com/help/terms, read 2026-10-04): "The publicly available contents
 of this website may be used, reproduced, and redistributed, provided that the contents are not modified and that you
 maintain all copyright and other notices contained in the contents, including this Agreement. Notwithstanding the
@@ -60,6 +68,12 @@ SOURCE = "ercot:large_load_status_update"
 REPORT = "Large Load Interconnection Status Update (the Large Load Integration team's monthly report to TAC and the LLWG)"
 BASE = "https://www.ercot.com"
 INDEXES = ["/committees/tac/llwg", "/committees/tac"]            # each has a page per earlier year: <index>/<year>
+# chain 870 (row C875-2): the Monthly Operational Overviews, after the status updates stop (see the module's text)
+OVERVIEW_SOURCE = "ercot:monthly_operational_overview"
+OVERVIEW_REPORT = "Monthly Operational Overview (ERCOT's monthly report to its Board; the large-load sentences since July 2026)"
+OVERVIEW_INDEX = "/committees/board"
+OVERVIEW = re.compile(r"(?i)Monthly[-_ ]*Operational[-_ ]*Overview[^/]*\.pdf$")
+URL_DAY = re.compile(r"/files/docs/(\d{4})/(\d{2})/(\d{2})/")
 TERMS = "https://www.ercot.com/help/terms"
 UA = {"User-Agent": "Mozilla/5.0 (compatible; ERW-connector/0.1; +https://github.com/SamuelEnrique/erw)"}
 CEILING = 20_000
@@ -142,6 +156,19 @@ def is_status_update(pages):
     return bool(re.search(r"Large\s+Load\s+Interconnection", first, re.I) and re.search(r"Status\s+Update", first, re.I))
 
 
+def is_overview(pages):
+    """A Monthly Operational Overview: its first page says so (chain 870)."""
+    first = pages[0] if pages else ""
+    return bool(re.search(r"Monthly\s+Operational\s+Overview", first, re.I))
+
+
+def newest_update(docs):
+    """The day of the newest status update among docs [(url, name, pages)], or None."""
+    days = [report_date(p[0]) for _, _, p in docs if is_status_update(p)]
+    days = [d for d in days if d]
+    return max(days) if days else None
+
+
 def figures(pages):
     """The figures a status update states in words: [(variable, unit, value, the month as written or "")]. A figure is
     taken once, from the first sentence that matches; a deck that states one twice with two values is an error."""
@@ -160,10 +187,15 @@ def figures(pages):
 def rows_of(docs, retrieved):
     """The table's rows from the status updates read: docs is [(url, name, pages)]. Returns (rows, notes)."""
     rows, notes, seen = [], [], {}
+    last = newest_update(docs)
     for url, name, pages in docs:
         day = report_date(pages[0])
         if day is None:
             notes.append(f"{name}: a status update with no day on its first page; not written ({url})")
+            continue
+        overview = is_overview(pages) and not is_status_update(pages)
+        if overview and last is not None and day <= last:      # chain 870: the decks cover it; one row a month
+            notes.append(f"{name} ({day}): an overview not after the newest status update ({last}); not written")
             continue
         got = figures(pages)
         if not got:
@@ -177,7 +209,7 @@ def rows_of(docs, retrieved):
                 continue
             seen[key] = (value, name)
             rows.append(dict(entity=ENTITY, variable=variable, ts_utc=f"{day}T00:00:00Z", value=value, unit=unit, freq="P1M", geo="US-TX", market="", node="",
-                             source=SOURCE, source_url=url, retrieved_at=retrieved, vintage=f"{day}T00:00:00Z", x_month_as_written=month, x_document=name))
+                             source=OVERVIEW_SOURCE if overview else SOURCE, source_url=url, retrieved_at=retrieved, vintage=f"{day}T00:00:00Z", x_month_as_written=month, x_document=name))
     return rows, notes
 
 
@@ -220,6 +252,24 @@ def collect(log, today):
                             found.append((doc_url, fname, pages))
                             log(f"  {day}: status update {fname}")
     log(f"{n_pages} meeting pages and {n_docs} documents read; {len(found)} status updates")
+    # chain 870 (row C875-2): the overviews dated after the newest status update, from the Board's page; an overview is
+    # asked for only when its address's day is after that update (its first page's day is checked again in rows_of)
+    last = newest_update(found)
+    n_over = 0
+    for doc_url, _ in links(fetch(BASE + OVERVIEW_INDEX, log).text):
+        fname = doc_url.split("/")[-1]
+        u = URL_DAY.search(doc_url)
+        if not OVERVIEW.search(fname) or not u or int(u.group(1)) < year - 1:
+            continue
+        posted = dt.date(int(u.group(1)), int(u.group(2)), int(u.group(3)))
+        if last is not None and posted <= last:
+            continue
+        pages = pages_of(fname, fetch(doc_url, log).content)
+        if is_overview(pages):
+            found.append((doc_url, fname, pages))
+            n_over += 1
+            log(f"  {posted}: overview {fname}")
+    log(f"{n_over} Monthly Operational Overviews after the newest status update ({last})")
     return found
 
 
@@ -252,9 +302,9 @@ def from_dir(d, log):
                         found.append((f"{url}#{inner}", inner.split("/")[-1], pages))
         else:
             pages = pages_of(name, content)
-            if is_status_update(pages):
+            if is_status_update(pages) or (OVERVIEW.search(name) and is_overview(pages)):      # chain 870: overviews too
                 found.append((url, name, pages))
-    log(f"{d}: {len(found)} status updates among the saved documents")
+    log(f"{d}: {len(found)} status updates and overviews among the saved documents")
     return found
 
 
@@ -280,7 +330,7 @@ def main(argv=None):
             ip.RAW.open(CONNECTOR, run_id)
             docs = collect(log, now.strftime("%Y%m%d"))
         if not docs:
-            raise ip.SourceGap("no Large Load Interconnection Status Update was found on ERCOT's LLWG and TAC meeting pages; no table written")
+            raise ip.SourceGap("no Large Load Interconnection Status Update was found on ERCOT's LLWG and TAC meeting pages, nor an overview; no table written")
         rows, notes = rows_of(docs, ip.utc_iso(pd.Timestamp(now)))
         for n in notes:
             log("  " + n)
@@ -304,11 +354,15 @@ def main(argv=None):
             f"Retrieved: {run_id} (UTC) by warehouse/connectors/{CONNECTOR}.py" + (f"; documents read from {a.from_dir}, saved by an earlier run" if a.from_dir else ""),
             f"Run log: warehouse/output/logs/{CONNECTOR}_{run_id}.log",
             f"Source: {SOURCE} ERCOT, {REPORT}; found on the meeting pages of {BASE}{INDEXES[0]} and {BASE}{INDEXES[1]}",
+            f"Source: {OVERVIEW_SOURCE} ERCOT, {OVERVIEW_REPORT}; linked from {BASE}{OVERVIEW_INDEX}; read only for days after the newest status "
+            "update (chain 870), so a month has one row; the row's source and x_document say which report it is",
             "License: public. ERCOT's terms (https://www.ercot.com/help/terms): \"raw data provided in public portions of this website may be used, "
             "reproduced, and redistributed in compilations, charts, and analyses without maintaining such notices.\"",
         ], log, cols=ip.SERIES_COLS + EXTRA)
         ip.update_sources([dict(source=SOURCE, publisher=ip.ISO_PUBLISHERS["ercot"], report=REPORT, report_url=BASE + INDEXES[0],
-                                document_list=BASE + INDEXES[0], license="public", tables=[NAME])])
+                                document_list=BASE + INDEXES[0], license="public", tables=[NAME])]
+                         + ([dict(source=OVERVIEW_SOURCE, publisher=ip.ISO_PUBLISHERS["ercot"], report=OVERVIEW_REPORT, report_url=BASE + OVERVIEW_INDEX,
+                                  document_list=BASE + OVERVIEW_INDEX, license="public", tables=[NAME])] if (t["source"] == OVERVIEW_SOURCE).any() else []))
         status["detail"] = f"{len(t)} rows of {CEILING} from {len(reports)} reports, {reports[0]} to {reports[-1]}"
     except Exception:
         tb = ip.redact(traceback.format_exc())
