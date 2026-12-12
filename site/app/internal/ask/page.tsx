@@ -7,7 +7,8 @@ import { COOKIE } from "@/lib/release";
 import { internalOk } from "@/lib/thesis/server";
 import { Section } from "@/components/Section";
 import { rpc } from "@/lib/supabase";
-import { readLimits, readSalt } from "@/lib/chat/limits";
+import { readEvalCap, readLimits, readSalt } from "@/lib/chat/limits";
+import { deciding, stateOf } from "@/lib/askspend";
 
 // Session 128: what the question-answering tools spend, by day, against their ceilings. Internal: no nav link, not
 // indexed, and gated by a token exactly as /internal/costs is: /internal/ask?token=<INTERNAL_COSTS_TOKEN>. The page
@@ -20,7 +21,7 @@ type Day = { day: string; step: string; calls: number; questions: number; calls_
 type Spend = { today: string; days: Day[]; costliest: { day: string; step: string; calls: number; usd: number | null }[]; visitors_today: number; questions_today: number };
 
 const usd = (v: number) => v.toFixed(4);
-const STEP: Record<string, string> = { site_ask: "The general chat", site_ask_ercot: "Ask ERCOT" };
+const STEP: Record<string, string> = { site_ask: "The general chat", site_ask_ercot: "Ask ERCOT", site_ask_eval: "The evaluation (its own ceiling, not public)" };
 
 export default async function AskSpend({ searchParams }: { searchParams: Promise<Record<string, string | string[] | undefined>> }) {
   const sp = await searchParams;
@@ -40,9 +41,13 @@ export default async function AskSpend({ searchParams }: { searchParams: Promise
   }
   const limits = readLimits();
   const month = s.today.slice(0, 7);
-  const sum = (rows: Day[]) => rows.reduce((a, r) => a + Number(r.usd), 0);
-  const todayUsd = sum(s.days.filter((r) => r.day === s.today));
-  const monthUsd = sum(s.days.filter((r) => r.day.startsWith(month)));
+  // chain 870 (Samuel's part C, 11 December 2026): the public figures are summed as site_ask_admit sums them (migration
+  // 035: every step but the evaluation's), so "reached" here means Ask is not answering; the evaluation's own spend is a
+  // line of its own, against its own ceiling (lib/askspend.ts)
+  const d = deciding(s.days, s.today);
+  const todayUsd = d.day;
+  const monthUsd = d.month;
+  const evalCap = readEvalCap();
   const unpriced = s.days.reduce((a, r) => a + Number(r.unpriced), 0);
   const byDay = [...new Set(s.days.map((r) => r.day))].sort().reverse();
   const closed = !limits || !readSalt();
@@ -56,11 +61,15 @@ export default async function AskSpend({ searchParams }: { searchParams: Promise
           <table className="w-full max-w-2xl text-sm tabular-nums">
             <thead><tr className="border-b border-rule text-left text-xs text-muted"><th className="py-1 pr-3"></th><th className="pr-3 text-right">Spent, USD</th><th className="pr-3 text-right">Ceiling, USD</th><th className="text-right">State</th></tr></thead>
             <tbody>
-              <tr className="border-b border-rule"><td className="py-1 pr-3">Today, {s.today}</td><td className="pr-3 text-right" data-n="today">{usd(todayUsd)}</td><td className="pr-3 text-right">{limits ? limits.daily_usd.toFixed(2) : "not set"}</td><td className="text-right">{limits && todayUsd >= limits.daily_usd ? "reached: not answering" : "under"}</td></tr>
-              <tr className="border-b border-rule"><td className="py-1 pr-3">This month, {month}</td><td className="pr-3 text-right" data-n="month">{usd(monthUsd)}</td><td className="pr-3 text-right">{limits ? limits.monthly_usd.toFixed(2) : "not set"}</td><td className="text-right">{limits && monthUsd >= limits.monthly_usd ? "reached: not answering" : "under"}</td></tr>
+              <tr className="border-b border-rule"><td className="py-1 pr-3">Today, {s.today}</td><td className="pr-3 text-right" data-n="today">{usd(todayUsd)}</td><td className="pr-3 text-right">{limits ? limits.daily_usd.toFixed(2) : "not set"}</td><td className="text-right" data-state="today">{stateOf(todayUsd, limits?.daily_usd)}</td></tr>
+              <tr className="border-b border-rule"><td className="py-1 pr-3">This month, {month}</td><td className="pr-3 text-right" data-n="month">{usd(monthUsd)}</td><td className="pr-3 text-right">{limits ? limits.monthly_usd.toFixed(2) : "not set"}</td><td className="text-right" data-state="month">{stateOf(monthUsd, limits?.monthly_usd)}</td></tr>
+              <tr className="border-b border-rule text-muted"><td className="py-1 pr-3">Evaluation today (not public)</td><td className="pr-3 text-right" data-n="eval-today">{usd(d.evalDay)}</td><td className="pr-3 text-right">{evalCap === null ? "not set" : evalCap.toFixed(2)}</td><td className="text-right">{evalCap === null ? "closed" : stateOf(d.evalDay, evalCap)}</td></tr>
             </tbody>
           </table>
         </div>
+        <p className="mt-2 max-w-3xl text-xs text-muted" data-deciding="1">
+          Today and this month are the public figures that decide whether Ask answers: the general chat and Ask ERCOT, summed as the database&apos;s admission check sums them (site_ask_admit). An evaluation&apos;s questions spend under a ceiling of their own and are left out of both; this month the evaluation spent USD {usd(d.evalMonth)}, shown on its own line under the step &quot;site_ask_eval&quot; below.
+        </p>
         <p className="mt-2 max-w-3xl text-xs text-muted">
           Questions per visitor per day: {limits ? limits.per_visitor_per_day : "not set"}. Today: {s.questions_today} questions admitted from {s.visitors_today} visitors (a visitor is counted by a keyed hash of its address that changes each day; no address is stored).
           {closed ? <span className="font-semibold text-ink"> The tools are closed: {limits ? "ASK_VISITOR_SALT is not set on the server" : "the ceilings are not set"}.</span> : null}

@@ -1,0 +1,53 @@
+# `eurostat_data_centre_electricity_annual`
+
+One European country's data centres' electricity consumption in one year.
+
+| | |
+|---|---|
+| Shape | series (eurostat family; tier source) |
+| Keys | entity, variable, ts_utc |
+| Time | ts_utc is the year's 1 January at 00:00:00Z, a label for the calendar year (freq P1Y). |
+| Span | 2020-01-01T00:00:00Z to 2024-01-01T00:00:00Z (P1Y) |
+| Rows | 85 in the staged file; 85 in coverage.csv; 85 in the Redivis draft |
+| Checked | draft = file; file = coverage |
+| Read from the source | 2026-10-26T03:25:03Z to 2026-10-26T03:25:03Z (each row's retrieved_at); header: Retrieved: 20261026T032717Z (UTC) by warehouse/connectors/eurostat_data_centres.py; the file retrieved 2026-10-26T03:25:03Z |
+| Revisions | Merged by key (entity, variable, ts_utc): a revised figure replaces the old; vintage is not filled. |
+| Staged from | this machine's warehouse/output |
+| Units | MWh |
+| Publishers | Eurostat (Statistical Office of the European Union) |
+| Source | Eurostat (Statistical Office of the European Union), Data centres' electricity consumption (isoc_env_ict_nrg), https://ec.europa.eu/eurostat/databrowser/view/isoc_env_ict_nrg/default/table |
+| License | public with acknowledgement (Eurostat's copyright notice, https://ec.europa.eu/eurostat/web/main/help/copyright-notice). Cite: Eurostat, isoc_env_ict_nrg. Eurostat bears no responsibility for this reshaping (GWh written as MWh). ERW verdict: **public** (may be public; [docs/licenses.md](https://github.com/SamuelEnrique/erw/blob/main/docs/licenses.md)) |
+| Method | https://github.com/SamuelEnrique/erw/blob/main/docs/methods/eurostat_data_centre_electricity_annual.md |
+
+## Cite
+
+Eurostat (Statistical Office of the European Union). Data centres' electricity consumption (isoc_env_ict_nrg). Via the Energy Research Warehouse (ERW), table `eurostat_data_centre_electricity_annual`, Redivis dataset `datapages.erw`, version v1.1, https://doi.org/10.57761/4f55-6d55.
+
+## Columns
+
+| Column | Label | Unit | Description |
+|---|---|---|---|
+| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station) | none | Here: eurostat_data_centres:<geo>. Type: text. for example eurostat_data_centres:AL, eurostat_data_centres:AT, eurostat_data_centres:BE; 32 distinct values (read 2026-11-20). |
+| `variable` | What was measured (a price, a load, a count), in snake_case | none | Type: text. values: see the table's variables (read 2026-11-20). |
+| `ts_utc` | The time of the observation, in UTC | none | Type: utc time. values: 2020-01-01T00:00:00Z, 2021-01-01T00:00:00Z, 2022-01-01T00:00:00Z, 2023-01-01T00:00:00Z, 2024-01-01T00:00:00Z (read 2026-11-20). |
+| `value` | The number observed, in the row's unit | the row's unit column | Unit: the row's unit column. Type: number. lowest 0.0, highest 20000000.0; 58 distinct values (read 2026-11-20). |
+| `unit` | The unit of the row's value | none | Type: text. values: MWh (read 2026-11-20). |
+| `freq` | How long the interval of the row is | none | Type: text. values: P1Y (read 2026-11-20). |
+| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX) | none | Here: ISO alpha-2 country code (Eurostat's EL written GR), not ISO 3166-2. Type: text. for example AL, AT, BE; 32 distinct values (read 2026-11-20). |
+| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm) | none | Type: empty. no cell holds a value (read 2026-11-20). |
+| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH) | none | Here: <geo> data centres' electricity consumption, not a pricing node. Type: text. for example AL data centres' electricity consumption, AT data centres' electricity consumption, BE data centres' electricity consumption; 32 distinct values (read 2026-11-20). |
+| `source` | The publisher and its report or product, as organization:report_id (ercot:NP4-190-CD) | none | Type: text. values: eurostat:isoc_env_ict_nrg (read 2026-11-20). |
+| `source_url` | The address of the exact document the row was read from | none | Type: text. values: https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/isoc_env_ict_nrg?format=SDMX-CSV&compressed=false (read 2026-11-20). |
+| `retrieved_at` | When the ERW fetched the document, in UTC | none | Type: utc time. values: 2026-10-26T03:25:03Z (read 2026-11-20). |
+| `vintage` | When the publisher published the document the value came from, in UTC | none | Type: empty. no cell holds a value (read 2026-11-20). |
+| `x_geo_code` | Eurostat's geo code of the country | none | Type: text. for example AL, AT, BE; 32 distinct values (read 2026-11-20). An empty cell: never empty. |
+| `x_flag` | Eurostat's flag of the observation: e estimated | none | Type: text. values: e (read 2026-11-20). An empty cell: No flag on the observation. |
+| `x_conf_status` | Eurostat's confidentiality status of the observation | none | Type: empty. no cell holds a value (read 2026-11-20). An empty cell: Not filled: no cell holds a value (confidential observations have no row). |
+
+## Variables (values of `variable`)
+
+| Variable | Label | Unit | Rows |
+|---|---|---|---|
+| `electricity_consumption` | Electricity consumed by data centres (NACE DATAC), MWh (Eurostat's GWh times 1,000); zeros kept as printed | MWh | 85 |
+
+Drawn by `warehouse/redivis/release_full.py` from `warehouse/metadata/variables/eurostat_data_centre_electricity_annual.yaml`, the codebook (`docs/redivis/codebook/`) and one read of the staged file. Nothing in it is typed by hand.

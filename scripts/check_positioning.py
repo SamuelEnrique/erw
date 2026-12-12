@@ -48,8 +48,13 @@ COPIES = {"G2": "gs_llms.txt", "G4": "gs_docs_llms.txt", "G5": "gs_welcome.md", 
           "E5": "em_methodology.html", "E6": "em_api.html", "E7": "em_readme.md", "E8": "em_app_robots.txt",
           "E9": "em_help_robots.txt"}
 CODE_SUFFIXES = (".py", ".ts", ".tsx", ".js", ".mjs", ".sh", ".ps1", ".yml", ".yaml", ".toml", ".cfg", ".json")
+# chain 870 (row C895-1 of chain 895): the analysis of session 273 reads CAISO's OASIS prices through the library too,
+# as docs/positioning.md section 5.3 says
 IMPORTERS = {"warehouse/connectors/iso_prices.py", "warehouse/connectors/latest_prices.py",
-             "warehouse/connectors/iso_queues.py"}
+             "warehouse/connectors/iso_queues.py", "warehouse/analysis/caiso_southern_nodes.py"}
+# chain 870 (row C895-2): a data file allowed by name, not code: it cites Electricity Maps' public pages as earlier reports
+# of a finding's figure and reads none of its data (section 5.3's table names it)
+NAMES_NOT_CODE = {"site/data/findings_audit.json"}
 
 failures, notes = [], []
 
@@ -201,7 +206,7 @@ def main():
             continue
         if rel.endswith(".py") and re.search(r"^\s*(import gridstatus\b|from gridstatus\b)", text, flags=re.M):
             importers.add(rel)
-        if re.search(r"gridstatusio|api\.gridstatus\.io|electricity ?maps", text, flags=re.I):
+        if re.search(r"gridstatusio|api\.gridstatus\.io|electricity ?maps", text, flags=re.I) and rel not in NAMES_NOT_CODE:
             hosted.append(rel)
     if importers != IMPORTERS:
         fail("the files importing gridstatus are %s, and the document names %s" % (sorted(importers), sorted(IMPORTERS)))
