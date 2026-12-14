@@ -40,6 +40,7 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 - 13:22 Part E: four more leads read; none lists load requests. Berkeley Lab's three large-load reviews are summaries of other reports; PSE's queue address is gone (404); CAISO's EL26-71 report (20 July 2026) has no load list; FERC's ISO-NE order (EL26-72) quotes 'a couple hundred MW of large loads in the formal study phase' (ISO-NE, 27 March 2026). Recorded under 'Leads not read'; runs/c900/lbnl_lll.py.
 - 13:28 Part E: large_load_waits brought current (6 requests to the publishers, robots read first; 490 of 1,500 across sessions). 2,819 rows (was 2,745); 32 waits newly measured; the summary was rebuilt (150 rows, 53 changed; Alberta's median request to energized is 5.55 to 8.77 months, was 8.66 to 10.66, moved by one short wait). Row AF13 for the method note.
 - 13:32 C915-1 checked ahead of its landing (after 16:15): its 8 test files at f5e4b2835, with the branch's own package first on the path (the venv's erw is main's), 185 passed, 1 skipped (runs/c900/c915_tests.out). The gate runs no package test; the daily run's health step does. Frozen files in its diff: 0. C910-2: 103 files, documents and scripts, 0 frozen.
+- 13:36 Combined landing's checks passed (run 49294661220, 13:35:36); its merge job is running. Land3 prepared: task/c900-land-3 (local, worktree erw-land3) = main + C915-1 (f5e4b2835); local build 0; check-reviewer-links 600 pages, 1,867 links, 0 faults; /data/methods/private_data is linked only from private_data_battery, which NEVER shuts. C910-2 waits for 22:30 (window 910's header asks so).
 ## To finish (if this window stops before Part C lands)
 
 Part C (`wip/c900-C`, head `0ee832eb4`, merged with main 01950e859) lands only after 22:30 UTC on 14 December (after
@@ -66,13 +67,12 @@ ercot_storage_dam_awards_monthly changed.
 ### The other landings still queued (written 13:31 UTC)
 
 - **After 16:15 UTC (outside the deploy cutoff), one combined `task/` branch from main:** C915-1
-  (`wip/c915-private-data`, its head when landed; a new address `/data/methods/private_data` that no page links to:
-  prove it with `check-reviewer-links.mjs` on a local build, which the method notes need), C910-2 (`wip/c910-notes`,
-  documents only), and `wip/c900-notes2`'s documents since the second landing (among them row AF9's one changed line
+  (`wip/c915-private-data`, its head when landed; prepared at f5e4b2835 as local `task/c900-land-3` in `erw-land3`; a new address `/data/methods/private_data` that no page links to:
+  prove it with `check-reviewer-links.mjs` on a local build, which the method notes need), and `wip/c900-notes2`'s documents since the second landing (among them row AF9's one changed line
   in `docs/methods/curtailment.md`, whose page a reviewer cannot open). Snapshots before and after; 0 differences
   expected on the 29 pages.
 - **After 22:30 UTC (Monday's path, /internal/research):** C910-1 (`wip/c910-research-land` at `ef2af86c6`) then
-  C910-4 (`6e830f023`, on top of it), with Part C, or Part C alone first. After landing, the row's check on the data
+  C910-4 (`6e830f023`, on top of it) and C910-2 (`wip/c910-notes`, documents; its section's header asks for after 22:30), with Part C, or Part C alone first. After landing, the row's check on the data
   machine: `set RESEARCH_GENERAL=off`, `run_twenty.py --questions warehouse/analysis/research/thirty_c910.json`
   (expected 17 answered, 13 refused).
 - **Not requested:** C910-3 (waits on Samuel's ruling, question 4 of window 910's review page).
