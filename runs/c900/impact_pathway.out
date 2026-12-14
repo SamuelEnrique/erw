@@ -50,7 +50,7 @@ C2 ERCOT: ercot_wind_solar_hsl_daily (license public; last run 2026-12-11T15:00:
 C3 CAISO and SPP curtailed 17,262,908 MWh in 2025. Used in full, displacing at the stated rate: low 0 t (the energy taken by a load that would not otherwise exist), base 11,475,924 t (AVERT's rate for the resource), high 12,422,906 t (AVERT's uniform rate, as if delivered flat)
 D1 battery, ERCOT, 100 MW 4-hour, foresight, 86% round trip, 1 cycle a day, 2025-11 to 2026-10: 4,721 t avoided at the average rate; -9,942 t at the marginal rate (negative: added)
 D1 battery, CAISO, 100 MW 4-hour, foresight, 86% round trip, 1 cycle a day, 2025-12 to 2026-11: 3,437 t avoided at the average rate; -6,067 t at the marginal rate (negative: added)
-E0 table: ercot_large_load_status (license public; last run 2026-12-05T18:44:39Z; 2025-05-28 to 2026-06-19)
+E0 table: ercot_large_load_status (license public; last run 2026-12-12T18:11:44Z; 2025-05-28 to 2026-06-19)
 E1 ERCOT approved_to_energize_mw at 2026-06-19: 8,927 MW (https://www.ercot.com/files/docs/2026/06/18/June-19-LLWG-Report.pptx)
 E1 ERCOT observed_simultaneous_peak_mw at 2026-06-19: 3,675 MW (https://www.ercot.com/files/docs/2026/06/18/June-19-LLWG-Report.pptx)
 E2 ERCOT new_submissions_count as of 2026-03-13: 137 (https://www.ercot.com/files/docs/2026/03/12/March-TAC-Report.pdf; nan)
