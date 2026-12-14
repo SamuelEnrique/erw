@@ -341,8 +341,15 @@ Energized or Recently Cancelled. Totals only. Script `runs/c900/aeso_data_load.p
 - **The MW Type "Data Load" first stands in the copy of 12 November 2024.** Before it, a data centre carried another
   load type, so this series cannot run earlier.
 - **Rows the series leaves out:** a generator listed with a load ("Gas + Data Load") is not taken by the connector's
-  reader, so these totals are a floor of the data-centre load the list holds. The operator's "Data Centre Update" decks
-  were not fetched, and their totals are not compared here.
+  reader, so these totals are a floor of the data-centre load the list holds.
+- **Against the operator's own decks** (its large-load page and two "Data Centre Update" decks, fetched 14 December
+  2026; aeso.ca has no robots file; 3 requests; kept on the data machine in `runs/c900/raw_aeso_dc/`):
+  - March 2025 (Last-Modified 20 March 2025), data centres by region: Calgary 8 projects 3,533 MW, Edmonton 6 and
+    3,161, Central 4 and 2,440, Northwest 2 and 2,200, South 2 and 500. That is 22 projects and 11,834 MW, against 18
+    and 10,775.0 MW in this series on 4 March 2025.
+  - September 2025 (Last-Modified 26 September 2025): "over 20,000 MW of data centre load now on the AESO project
+    list", against 15,080.9 MW in this series on 2 September 2025.
+  - The decks do not say which rows they count, so the gap is stated, not explained.
 - Copies of March to May 2026 are not used: their own dates are not near the month they are named for (the connector's
   rule). Every Data Load row in every copy carries a number.
 - Stocks, not waits. Canada, internal, as Alberta's waits are.
