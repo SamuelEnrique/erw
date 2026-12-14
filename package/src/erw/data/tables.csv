@@ -143,7 +143,7 @@ eia860_plants_annual,public,,,,EIA,"Public: every publisher's terms the ERW read
 eia860_solar_generators,public,,,,EIA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
 eia860_storage_generators,public,,,,EIA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
 eia860_wind_generators,public,,,,EIA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
-eia860m_operating_generators,public,,,,EIA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
+eia860m_operating_generators,public,,,,EIA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",whole
 eia860m_planned_generators,public,,,,EIA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
 eia860m_retired_generators,public,,,,EIA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",whole
 eia860m_retired_generators_all,public,,,,EIA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
@@ -226,7 +226,7 @@ eia_coal_receipts_annual,public,,,,EIA,"Public: every publisher's terms the ERW 
 eia_coal_trade_price_annual,public,,,,EIA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
 eia_county_region,public,,,,Census Bureau,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
 eia_crude_first_purchase_prices,public,,,,EIA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",whole
-eia_crude_imports_by_country,public,,,,EIA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
+eia_crude_imports_by_country,public,,,,EIA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",whole
 eia_crude_imports_detail_monthly,public,,,,EIA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
 eia_crude_production_state_monthly,public,,,,EIA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
 eia_crude_quality_monthly,public,,,,EIA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
@@ -261,7 +261,7 @@ eia_hgl_pipelines,public,,,,EIA,"Public: every publisher's terms the ERW read al
 eia_ice_electricity_daily,internal,,,"ICE, whose prices EIA republishes","EIA; ICE, whose prices EIA republishes",The ERW holds it for its own use only (needs written permission); it is never redistributed.,none
 eia_ieo_projections,public,,,,EIA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
 eia_international_electricity_annual,public,,,,EIA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
-eia_lng_exports_monthly,public,,,,EIA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
+eia_lng_exports_monthly,public,,,,EIA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",whole
 eia_lng_liquefaction_projects,public,,,,EIA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
 eia_lng_storage_annual,public,,,,EIA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
 eia_mecs_manufacturing,public,,,,EIA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
@@ -279,7 +279,7 @@ eia_petroleum_exports_by_destination,public,,,,EIA,"Public: every publisher's te
 eia_petroleum_snd_monthly,public,,,,EIA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
 eia_petroleum_stocks_monthly,public,,,,EIA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
 eia_petroleum_stocks_state_monthly,public,,,,EIA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
-eia_petroleum_stocks_weekly,public,,,,EIA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
+eia_petroleum_stocks_weekly,public,,,,EIA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",whole
 eia_petroleum_supply_weekly,public,,,,EIA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
 eia_petroleum_trade_weekly,public,,,,EIA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
 eia_power_co2_state_annual,public,,,,EIA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
@@ -296,8 +296,8 @@ eia_refinery_production_monthly,public,,,,EIA,"Public: every publisher's terms t
 eia_refinery_utilization_monthly,public,,,,EIA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
 eia_refinery_weekly,public,,,,EIA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
 eia_regional_retail_fuel_prices,public,,,,EIA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
-eia_retail_electricity_prices,public,,,,EIA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
-eia_retail_fuel_prices,public,,,,EIA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
+eia_retail_electricity_prices,public,,,,EIA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",whole
+eia_retail_fuel_prices,public,,,,EIA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",whole
 eia_retail_sales_monthly,public,,,,EIA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",850 days
 eia_sector_energy_consumption_monthly,public,,,,EIA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",850 days
 eia_seds_industrial_annual,public,,,,EIA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
@@ -334,6 +334,8 @@ energy_deals_evidence,internal,,,ANS Nuclear Newswire; Bloomberg; Canary Media; 
 energy_projects,unsettled,license needed,2026-10-21,ISO-NE; MISO; NYISO,CAISO; Census Bureau; EIA; ERCOT; ISO-NE; MISO; NYISO; SPP,"ISO-NE; MISO; NYISO's terms ask for written permission, which the ERW has not recorded (license needed since 2026-10-21).",some rows
 energycom_ghana_electricity_annual,internal,,,"Energy Commission, Ghana","Energy Commission, Ghana",The ERW holds it for its own use only (needs written permission); it is never redistributed.,none
 ens_denmark_electricity_monthly,internal,,,,Danish Energy Agency (Energistyrelsen),The ERW holds it for its own use only (not settled (needs written permission by default)); it is never redistributed.,none
+epa_avert_co2_rates_annual,public,,,,EPA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
+epa_avert_marginal_co2_hourly,public,,,,EPA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
 epa_ghg_inventory_annual,public,,,,EPA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
 epa_ghgrp_facility_emissions,public,,,,EPA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
 epa_ghgrp_power_co2,public,,,,EPA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
@@ -500,7 +502,7 @@ irs_soi_energy_credits_annual,public,,,,"Internal Revenue Service (IRS), Statist
 iso_all_capacity_prices,internal,,,PJM,ISO-NE; MISO; NYISO; PJM,The ERW holds it for its own use only (needs a paid license); it is never redistributed.,none
 iso_curtailment_monthly,public,,,,CAISO; ERCOT; SPP,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",whole
 iso_dam_hub_prices,unsettled,license needed,2026-10-21,MISO,CAISO; ERCOT; MISO; SPP,"MISO's terms ask for written permission, which the ERW has not recorded (license needed since 2026-10-21).",35 days
-iso_hub_prices_history,unsettled,license needed,2026-10-21,ISO-NE; MISO; NYISO,CAISO; ISO-NE; MISO; NYISO; SPP,"ISO-NE; MISO; NYISO's terms ask for written permission, which the ERW has not recorded (license needed since 2026-10-21).",none
+iso_hub_prices_history,unsettled,license needed,2026-10-21,ISO-NE; MISO; NYISO,CAISO; ISO-NE; MISO; NYISO; SPP,"ISO-NE; MISO; NYISO's terms ask for written permission, which the ERW has not recorded (license needed since 2026-10-21).",some rows
 iso_hub_prices_history_2018,public,,,,SPP,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
 iso_queue_snapshot_summary,public,,,,CAISO; ERCOT; SPP,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
 iso_queue_statistics,unsettled,license needed,2026-10-21,ISO-NE; MISO; NYISO,CAISO; ERCOT; ISO-NE; MISO; NYISO; SPP,"ISO-NE; MISO; NYISO's terms ask for written permission, which the ERW has not recorded (license needed since 2026-10-21).",none

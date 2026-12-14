@@ -334,6 +334,8 @@ energy_deals_evidence,ANS Nuclear Newswire; Bloomberg; Canary Media; DOE newsroo
 energy_projects,CAISO; Census Bureau; EIA; ERCOT; ISO-NE; MISO; NYISO; SPP,"the source registry and the tables its header derives it from: caiso_interconnection_queue, eia860m_operating_generators, eia860m_planned_generators, ercot_interconnection_queue, isone_interconnection_queue, miso_interconnection_queue, nyiso_interconnection_queue, spp_interconnection_queue"
 energycom_ghana_electricity_annual,"Energy Commission, Ghana",the source registry
 ens_denmark_electricity_monthly,Danish Energy Agency (Energistyrelsen),the source registry
+epa_avert_co2_rates_annual,EPA,the source registry
+epa_avert_marginal_co2_hourly,EPA,the source registry
 epa_ghg_inventory_annual,EPA,the source registry
 epa_ghgrp_facility_emissions,EPA,the source registry
 epa_ghgrp_power_co2,EPA,the source registry

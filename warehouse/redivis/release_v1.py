@@ -516,6 +516,11 @@ for _t in ("constraints_binding_hourly", "price_congestion_hourly", "constraints
            "generation_outages_hourly", "grid_all_alerts", "caiso_tie_flows_5min"):
     STORAGE_HELD[_t] = ("held: first written on 20 November 2026 (chain 601, session 9000), after the v1 package was prepared; "
                         "not on Redivis: in v1 when the owner adds it to the package's list")
+# Chain 900 (session 21012): EPA AVERT v4.3's avoided and marginal CO2 rates (chain 840's connector, session 15801), public,
+# registered on 14 December 2026, after the v1 package was prepared: held as the other late tables are, and not uploaded
+for _t in ("epa_avert_co2_rates_annual", "epa_avert_marginal_co2_hourly"):
+    STORAGE_HELD[_t] = ("held: first written on 10 December 2026 (chain 840, session 15801) and registered on 14 December 2026 (chain 900), "
+                        "after the v1 package was prepared; not on Redivis: in v1 when the owner adds it to the package's list")
 
 
 UNSETTLED_WHY = "its ERW verdict is unsettled (docs/licenses.md: a publisher's terms not read or not settled); out of v1 until it is settled (chain 229, session 4109)"
