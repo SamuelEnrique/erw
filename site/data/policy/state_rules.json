@@ -1,6 +1,6 @@
 {
- "built_at_utc": "2026-12-06T15:52:31Z",
- "as_of": "2026-12-06",
+ "built_at_utc": "2026-12-14T16:57:28Z",
+ "as_of": "2026-12-14",
  "tables": {
   "large_load_rules": 44,
   "large_load_rules_internal": 76
@@ -2890,7 +2890,7 @@
    ],
    "all_grids": false,
    "why_here": "A case of Southwestern Electric Power Company: a transmission owner of SPP, by the caption of FERC's order in EL26-68.",
-   "in_motion": true
+   "in_motion": false
   },
   {
    "id": "vascc:PUR-2025-00190:proceeding:3ace660df0",
