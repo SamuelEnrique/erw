@@ -338,6 +338,27 @@ TITLE_WORDS = {
     ("iso_curtailment_monthly", "caiso:ISO", "share_curtailed_pct"): "share of CAISO's wind and solar output curtailed in the month",
     ("iso_curtailment_monthly", "spp:SPP", "share_curtailed_pct"): "share of SPP's wind and solar output curtailed in the month",
     ("eia_capacity_factors_annual", "eia_epa_cf:nuclear:all", "capacity_factor"): "US nuclear capacity factor",
+    # chain 905 (the fit check, warehouse/thesis/fit.py): the series of derived tables offered from 14 December 2026, each
+    # titled with what it counts and where, so that a chart's title and a Fact say exactly that
+    ("ercot_storage_dam_awards_monthly", "ercot:esr_fleet", "revenue_total_usd_per_mw"): "day-ahead revenue per MW of ERCOT's battery fleet in the month (energy and ancillary services awarded day-ahead)",
+    ("ercot_storage_dam_awards_monthly", "ercot:esr_fleet", "revenue_ancillary_usd_per_mw"): "day-ahead ancillary service revenue per MW of ERCOT's battery fleet in the month",
+    ("ercot_storage_dam_awards_monthly", "ercot:esr_fleet", "revenue_energy_usd_per_mw"): "day-ahead energy revenue per MW of ERCOT's battery fleet in the month (energy sold less energy bought)",
+    ("ercot_storage_dam_awards_monthly", "ercot:esr_fleet", "mw"): "MW of ERCOT's battery fleet in its day-ahead disclosures, the month's average",
+    ("ercot_as_prices_monthly", "ercot:RRS", "mcpc_dam_mean"): "ERCOT's day-ahead price of Responsive Reserve capacity, the month's hourly average",
+    ("ercot_as_prices_monthly", "ercot:ECRS", "mcpc_dam_mean"): "ERCOT's day-ahead price of ERCOT Contingency Reserve capacity, the month's hourly average",
+    ("ercot_as_prices_monthly", "ercot:REGUP", "mcpc_dam_mean"): "ERCOT's day-ahead price of Regulation Up capacity, the month's hourly average",
+    ("ercot_as_prices_monthly", "ercot:REGDN", "mcpc_dam_mean"): "ERCOT's day-ahead price of Regulation Down capacity, the month's hourly average",
+    ("ercot_as_prices_monthly", "ercot:NSPIN", "mcpc_dam_mean"): "ERCOT's day-ahead price of Non-Spinning Reserve capacity, the month's hourly average",
+    ("caiso_curtailment_profile", "caiso:ISO", "battery_charging_mwh"): "energy CAISO's batteries charged in the month",
+    ("iso_queue_snapshot_summary", "iso_queue:caiso", "withdrawn_count"): "requests withdrawn from CAISO's interconnection queue in the year, by the queue's own withdrawal date",
+    ("iso_queue_snapshot_summary", "iso_queue:caiso", "withdrawn_mw"): "MW of requests withdrawn from CAISO's interconnection queue in the year, by the queue's own withdrawal date",
+    ("iso_queue_snapshot_summary", "iso_queue:caiso", "completed_count"): "requests in CAISO's interconnection queue that reached operation in the year",
+    ("iso_queue_snapshot_summary", "iso_queue:ercot", "completed_count"): "requests in ERCOT's interconnection queue that reached operation in the year",
+    ("iso_queue_snapshot_summary", "iso_queue:ercot", "completed_mw"): "MW of requests in ERCOT's interconnection queue that reached operation in the year",
+    ("iso_queue_snapshot_summary", "iso_queue:ercot", "entered_count"): "requests entering ERCOT's interconnection queue in the year",
+    ("afdc_station_counts_annual", "afdc_st:US", "ev_ports_dc_fast"): "public DC fast charging ports in the United States near the end of December",
+    ("afdc_station_counts_annual", "afdc_st:US", "ev_ports_level2"): "public Level 2 charging ports in the United States near the end of December",
+    ("afdc_station_counts_annual", "afdc_st:US", "ev_locations"): "public electric vehicle charging locations in the United States near the end of December",
 }
 # chain 825 (both verdicts on nuclear try 2, 6 and 6 of 10: "none of the charts measures the niche ... such as the NRC's
 # approved uprates by year"): series computed from an events table of the warehouse, each from its rows as they stand.
@@ -356,6 +377,19 @@ EVENT_SERIES = [
      # chain 875: the NRC's list numbers its rows (1 to 172 as read on 23 October 2026); a reader of try 8 compared another
      # NRC page's count
      "how": "the numbered rows of the NRC's list of approved power uprates, counted"},
+    # chain 905 (the fit check: the niche "projects that leave the interconnection queue" had no series of its own; the
+    # cohort counts of the queue summaries are the status now of a year's entrants, not the year's withdrawals): the
+    # requests Berkeley Lab's Queued Up file marks withdrawn, by the year of their withdrawal date. The file is through
+    # 2025; a withdrawn request with no withdrawal date (about a third in the 2026 edition) is in no year, and the source
+    # line says so
+    {"id": "erw:lbnl_interconnection_queue|lbnl_withdrawn:US|withdrawn_count", "source": "ERW", "table": "lbnl_interconnection_queue",
+     "entity": "lbnl_withdrawn:US", "variable": "withdrawn_count", "unit": "count", "freq": "P1Y",
+     "title": "interconnection requests withdrawn in the year, United States (Berkeley Lab's Queued Up file, by withdrawal date)",
+     "how": "the requests Berkeley Lab's Queued Up file marks withdrawn, counted by the year of their withdrawal date; a withdrawn request with no withdrawal date is counted in no year"},
+    {"id": "erw:lbnl_interconnection_queue|lbnl_withdrawn:US|withdrawn_mw", "source": "ERW", "table": "lbnl_interconnection_queue",
+     "entity": "lbnl_withdrawn:US", "variable": "withdrawn_mw", "unit": "MW", "freq": "P1Y",
+     "title": "MW of interconnection requests withdrawn in the year, United States (Berkeley Lab's Queued Up file, by withdrawal date)",
+     "how": "the capacity of the requests Berkeley Lab's Queued Up file marks withdrawn, summed by the year of their withdrawal date; a withdrawn request with no withdrawal date is counted in no year"},
 ]
 EVENT_TABLES = {e["table"] for e in EVENT_SERIES}
 
@@ -376,6 +410,25 @@ def event_points(table, variable, df, now):
             if y in by.index:
                 n, mwt = n + int(by.loc[y, "n"]), mwt + float(by.loc[y, "mwt"])
             out.append((f"{y}-01-01", round(mwt, 1) if variable == "approved_mwt_cumulative" else float(n)))
+        return out
+    if table == "lbnl_interconnection_queue":
+        # chain 905: the withdrawn requests by the year of their withdrawal date, to the file's own last year (its header's
+        # "requests through the end of YYYY") and to the last ended year, whichever is earlier
+        w = df[(df["q_status"] == "withdrawn") & (df["wd_date"].astype(str).str.match(r"^\d{4}-"))].copy()
+        w["y"] = pd.to_numeric(w["wd_date"].astype(str).str[:4], errors="coerce")
+        w["m"] = pd.to_numeric(w["capacity_mw"], errors="coerce")
+        w = w.dropna(subset=["y"])
+        if w.empty:
+            return []
+        last = int(now[:4]) - 1
+        through = pd.to_numeric(df.get("q_year"), errors="coerce").max() if "q_year" in df.columns else None
+        if through == through and through is not None:
+            last = min(last, int(through))
+        by = w.groupby("y").agg(n=("m", "size"), mw=("m", "sum"))
+        out = []
+        for y in range(max(int(by.index.min()), 2000), last + 1):
+            n, mw = (int(by.loc[y, "n"]), float(by.loc[y, "mw"])) if y in by.index else (0, 0.0)
+            out.append((f"{y}-01-01", round(mw, 1) if variable == "withdrawn_mw" else float(n)))
         return out
     raise RuntimeError(f"no event series for {table}")
 
@@ -405,7 +458,29 @@ DERIVED_OK = {
     "carbon_intensity_monthly": None,
     "state_generation_mix_monthly": None,
     "iso_curtailment_monthly": None,
+    # chain 905 (the fit check, warehouse/thesis/fit.py, 14 December 2026): derived tables that measure a niche's own
+    # question, each with the variables that read plainly month by month or year by year (titles in TITLE_WORDS). ERCOT's
+    # battery fleet as its 60-day disclosures give it: what the fleet was awarded
+    # day-ahead, per MW of the fleet (docs/methods/ercot_storage_dam_awards.md); the duration classes are not offered (a class's MW
+    # moves as resources join it: ENTITY_ONLY)
+    "ercot_storage_dam_awards_monthly": {"revenue_total_usd_per_mw": "day-ahead revenue per MW", "revenue_ancillary_usd_per_mw": "day-ahead ancillary revenue per MW",
+                                         "revenue_energy_usd_per_mw": "day-ahead energy revenue per MW", "mw": "MW of the fleet"},
+    # ERCOT's reserve prices by month: the mean of the day-ahead clearing prices for capacity (the maximum and minimum
+    # are one hour each, not offered)
+    "ercot_as_prices_monthly": {"mcpc_dam_mean": "day-ahead clearing price for capacity, the month's hourly average"},
+    # CAISO's batteries charging, beside its curtailment (the hourly profile columns are not offered)
+    "caiso_curtailment_profile": {"battery_charging_mwh": "energy CAISO's batteries charged in the month"},
+    # the queues' own yearly counts: withdrawn, reached operation and entered in the year, by the queue's own dates
+    # (one snapshot a grid; the snapshot's own rows are not offered: YEARLY_ROWS_ONLY)
+    "iso_queue_snapshot_summary": {"withdrawn_count": "requests withdrawn in the year", "withdrawn_mw": "MW withdrawn in the year",
+                                   "completed_count": "requests that reached operation in the year", "completed_mw": "MW that reached operation in the year",
+                                   "entered_count": "requests entering the queue in the year"},
 }
+# chain 905: tables whose coverage interval names snapshot rows beside yearly ones; only the yearly rows are offered
+YEARLY_ROWS_ONLY = {"iso_queue_snapshot_summary"}
+# chain 905: a derived table offered for some of its entities only
+ENTITY_ONLY = {"ercot_storage_dam_awards_monthly": {"ercot:esr_fleet"}}
+FULL_YEARS_ONLY.add("iso_queue_snapshot_summary")      # the queues' snapshots of October 2026 hold part of 2026
 
 
 # Session 12410 (window 3's hostile read T9): a change computed from one project or a handful ("26.9 months in 1999" was one
@@ -504,6 +579,8 @@ def one_chart_a_measure(picks, by_id, log=None):
 
 def title_of(table, entity, variable):
     """A series' title as a chart shows it: what it measures, then where, without the warehouse's codes."""
+    if (table, entity, variable) in TITLE_WORDS:      # chain 905: the words written for one series stand first
+        return TITLE_WORDS[(table, entity, variable)]
     words = (DERIVED_OK.get(table) or {}).get(variable) if isinstance(DERIVED_OK.get(table), dict) else None
     own = TITLE_WORDS.get((table, entity, variable)) or TITLE_WORDS.get((table, variable)) or next((e["title"] for e in EVENT_SERIES if (e["table"], e["entity"], e["variable"]) == (table, entity, variable)), None)
     if not words and own:
@@ -526,7 +603,9 @@ def warehouse_catalog(table_dir, log=None):
     # the source tables, and (chain 805) the ERW's own yearly and monthly summaries of the interconnection queues, the
     # generator pipeline, demand growth, peak against capacity, carbon intensity and the nuclear fleet, each computed by
     # a method note from public tables and read on its own page; their source line names the ERW table
-    keep = cov[(cov["license"] == "public") & cov["interval"].isin(["P1M", "P1Y", "P1W"])
+    # chain 905: a table of yearly rows beside its snapshot rows (iso_queue_snapshot_summary, interval ";P1Y") is kept for
+    # its yearly rows alone (YEARLY_ROWS_ONLY)
+    keep = cov[(cov["license"] == "public") & (cov["interval"].isin(["P1M", "P1Y", "P1W"]) | cov["table"].isin(list(YEARLY_ROWS_ONLY)))
                & (((cov["derived"] == "no") & (pd.to_numeric(cov["n_nodes"], errors="coerce").fillna(999) <= 40)) | cov["table"].isin(list(DERIVED_OK)))]
     out = []
     for _, c in keep.iterrows():
@@ -541,6 +620,8 @@ def warehouse_catalog(table_dir, log=None):
             continue
         if not {"entity", "variable", "ts_utc", "value"} <= set(df.columns):
             continue
+        if c["table"] in YEARLY_ROWS_ONLY and "freq" in df.columns:
+            df = df[df["freq"] == "P1Y"]
         unit = "unit" in df.columns
         g = df.groupby(["entity", "variable"] + (["unit"] if unit else []))
         for key, part in g:
@@ -549,6 +630,8 @@ def warehouse_catalog(table_dir, log=None):
             ent, var = key[0], key[1]
             allowed = DERIVED_OK.get(c["table"], None) if c["table"] in DERIVED_OK else None
             if isinstance(allowed, dict) and var not in allowed:
+                continue
+            if c["table"] in ENTITY_ONLY and ent not in ENTITY_ONLY[c["table"]]:
                 continue
             out.append({"id": f"erw:{c['table']}|{ent}|{var}", "source": "ERW", "table": c["table"], "entity": ent, "variable": var,
                         "unit": key[2] if unit else "", "freq": c["interval"], "title": title_of(c["table"], ent, var),
@@ -751,6 +834,8 @@ def pull(entry, count, table_dir=None, log=None, raw_dir=None):
             df = pd.DataFrame({"entity": entry["entity"], "variable": entry["variable"], "unit": entry.get("unit", ""),
                                "ts_utc": [p for p, _ in ev], "value": [v for _, v in ev]})
         part = df[(df["entity"] == entry["entity"]) & (df["variable"] == entry["variable"])]
+        if entry["table"] in YEARLY_ROWS_ONLY and "freq" in part.columns:      # chain 905: the yearly rows alone
+            part = part[part["freq"] == "P1Y"]
         # session 12410 (window 3's hostile read T2): a publisher's projection (eia411's x_projected, made in 2016) is
         # not an observation, and is not drawn as one
         if "x_projected" in part.columns:
