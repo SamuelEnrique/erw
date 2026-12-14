@@ -1,0 +1,8 @@
+site calls since the start: 0 for USD 0.0000, of which this chain's own 0 for USD 0.0000 (the rest: the daily run's Ask evaluation and other windows, not counted)
+chain 905 spend USD 0.0000 of 20 (stop at 18.00): ledger 0 calls USD 0.0000 (none); thesis_runs 0 USD 0.0000; site_api_calls 0 USD 0.0000
+Mon Dec 14 10:54:27 UTC 2026
+events stage: 17 events in the store (rank 1: 3, rank 2: 11, rank 3: 3); this pass: 17 new, 2 left out, 8 of 12 leads answered; 7 calls, 21 searches, USD 0.6025; store runs\c905\events\events_merchant-battery-storage-in-ercot-texas-united-states.json
+Mon Dec 14 10:57:03 UTC 2026
+exit=0 secs=156
+site calls since the start: 0 for USD 0.0000, of which this chain's own 0 for USD 0.0000 (the rest: the daily run's Ask evaluation and other windows, not counted)
+chain 905 spend USD 0.6025 of 20 (stop at 18.00): ledger 7 calls USD 0.6025 (thesis 0.6025); thesis_runs 0 USD 0.0000; site_api_calls 0 USD 0.0000
