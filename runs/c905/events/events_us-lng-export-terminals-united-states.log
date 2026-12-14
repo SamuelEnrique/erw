@@ -1,0 +1,49 @@
+2026-12-14T13:14:46Z models list: 14 models: claude-fable-5-2, claude-haiku-5-5, claude-sonnet-5-5, claude-opus-5-5, claude-fable-5-1, claude-opus-5, claude-sonnet-5, claude-fable-5, claude-opus-4-8, claude-opus-4-7, claude-sonnet-4-6, claude-opus-4-6, claude-opus-4-5-20251101, claude-haiku-4-5-20251001
+2026-12-14T13:14:46Z chosen model: claude-sonnet-5-5 (newest Sonnet-class by created_at 2026-09-28 00:00:00+00:00)
+2026-12-14T13:14:46Z events stage: niche 'US LNG export terminals'; geography United States; store runs\c905\events\events_us-lng-export-terminals-united-states.json (0 events held); writer claude-sonnet-5-5, small model claude-haiku-4-5; stop at USD 0.80; the first search is limited to 71 hosts (0 of them companies' own: none)
+2026-12-14T13:15:31Z   api_cost_ledger.csv: rows=913 (this run 1: 1 new, 0 replaced, 912 kept) range=2026-12-04T09:35:12Z..2026-12-14T13:15:30Z
+2026-12-14T13:15:31Z   call 1 (events: the year's events, kind by kind): claude-haiku-4-5, in 17 (cache read 52667, write 80083), out 3789, web searches 9; USD 0.2143; run total USD 0.2143
+2026-12-14T13:15:43Z   api_cost_ledger.csv: rows=914 (this run 1: 1 new, 0 replaced, 913 kept) range=2026-12-04T09:35:12Z..2026-12-14T13:15:43Z
+2026-12-14T13:15:43Z   call 2 (events: the list): claude-sonnet-5-5, in 10522 (cache read 0, write 0), out 2244, web searches 0; USD 0.0435; run total USD 0.2578
+2026-12-14T13:16:20Z   pages: cited 15; held from today 0; copied from the session's shelf 0; requested 13; fetched with text 10; refused by status {'403': 3}; no answer 0; not text 0; empty 0; truncated 0; redirects to a login 0; kept with the last good text 0; robots.txt disallows 0; robots.txt unreadable 2; paused 0; licensed 0; left by the ceiling 0; requests 21 (8 robots.txt, 0 redirect hops); bytes 3,335,189; session so far: 84 addresses, 136 requests
+2026-12-14T13:16:20Z   pages of data vendors (read and labeled, session 158): cited 0; holding text 0
+2026-12-14T13:16:20Z   events, the pages: 15 primary pages cited, 10 gave their text (13 requested, 0 held from today, robots.txt refused 0, unreadable robots.txt 2, failed 0; 21 requests)
+2026-12-14T13:16:22Z   api_cost_ledger.csv: rows=915 (this run 1: 1 new, 0 replaced, 914 kept) range=2026-12-04T09:35:12Z..2026-12-14T13:16:22Z
+2026-12-14T13:16:22Z   call 3 (events: sentences written again without a figure no page holds): claude-haiku-4-5, in 373 (cache read 0, write 0), out 58, web searches 0; USD 0.0007; run total USD 0.2585
+2026-12-14T13:16:22Z   events: 1 sentences held a figure no page holds; written again without it, 1 stand
+2026-12-14T13:16:22Z   events, the search: 15 listed, 15 stand on a primary page (14 new to the store), 0 left out
+2026-12-14T13:16:35Z   api_cost_ledger.csv: rows=916 (this run 1: 1 new, 0 replaced, 915 kept) range=2026-12-04T09:35:12Z..2026-12-14T13:16:35Z
+2026-12-14T13:16:35Z   call 4 (events: a fresh reader, what a principal would expect and is missing): claude-sonnet-5-5, in 2003 (cache read 0, write 0), out 1755, web searches 0; USD 0.0216; run total USD 0.2800
+2026-12-14T13:16:35Z   events, the fresh reader (round 1): 12 leads
+2026-12-14T13:17:09Z   api_cost_ledger.csv: rows=917 (this run 1: 1 new, 0 replaced, 916 kept) range=2026-12-04T09:35:12Z..2026-12-14T13:17:09Z
+2026-12-14T13:17:09Z   call 5 (events: the reader's leads, each looked up): claude-haiku-4-5, in 24 (cache read 146980, write 115134), out 2963, web searches 12; USD 0.2935; run total USD 0.5735
+2026-12-14T13:17:23Z   api_cost_ledger.csv: rows=918 (this run 1: 1 new, 0 replaced, 917 kept) range=2026-12-04T09:35:12Z..2026-12-14T13:17:23Z
+2026-12-14T13:17:23Z   call 6 (events: the list from the leads): claude-sonnet-5-5, in 10020 (cache read 0, write 0), out 2924, web searches 0; USD 0.0493; run total USD 0.6228
+2026-12-14T13:17:59Z   pages: cited 21; held from today 2; copied from the session's shelf 0; requested 15; fetched with text 13; refused by status {'403': 1}; no answer 0; not text 0; empty 0; truncated 0; redirects to a login 0; kept with the last good text 0; robots.txt disallows 1; robots.txt unreadable 4; paused 0; licensed 0; left by the ceiling 0; requests 21 (6 robots.txt, 0 redirect hops); bytes 7,631,879; session so far: 99 addresses, 157 requests
+2026-12-14T13:17:59Z   pages of data vendors (read and labeled, session 158): cited 0; holding text 0
+2026-12-14T13:17:59Z   events, the pages: 21 primary pages cited, 14 gave their text (15 requested, 2 held from today, robots.txt refused 1, unreadable robots.txt 4, failed 0; 21 requests)
+2026-12-14T13:17:59Z     event left out (its date '2026-10-31' is written on no primary page it cites): 2026-10-31 'Venture Global commenced commercial operations at Plaquemines Phase 1, in just over 53 months from the project'
+2026-12-14T13:17:59Z     event left out (its date '2026-09-28' is written on no primary page it cites): 2026-09-28 'Texas LNG asked the Department of Energy to extend its export commencement deadline by five years, to 10 Febru'
+2026-12-14T13:18:01Z   api_cost_ledger.csv: rows=919 (this run 1: 1 new, 0 replaced, 918 kept) range=2026-12-04T09:35:12Z..2026-12-14T13:18:01Z
+2026-12-14T13:18:01Z   call 7 (events: sentences written again without a figure no page holds): claude-haiku-4-5, in 525 (cache read 0, write 0), out 140, web searches 0; USD 0.0012; run total USD 0.6240
+2026-12-14T13:18:01Z   events: 3 sentences held a figure no page holds; written again without it, 3 stand
+2026-12-14T13:18:01Z   events, the leads: 12 searched, 10 answered by a primary page, 21 events listed, 19 stand (16 new), 2 left out
+2026-12-14T13:18:01Z events stage: 30 events in the store (rank 1: 10, rank 2: 17, rank 3: 3); this pass: 30 new, 2 left out, 10 of 12 leads answered; 7 calls, 21 searches, USD 0.6240; store runs\c905\events\events_us-lng-export-terminals-united-states.json
+2026-12-14T13:18:20Z   events, taken out by chain 905 on a verdict: 2026-09-14 'Sempra Infrastructure signed a sales and purchase agreement with Petrobras for approximately tonnes ': its volume and phase number were cut by the figure check, leaving 'approximately tonnes per year'
+2026-12-14T13:18:20Z   events, taken out by chain 905 on a verdict: 2026-11 'Venture Global and China Gas announced an increased sales and purchase agreement for LNG starting, u': its volumes and start year were cut, leaving 'upsizing an earlier agreement by another'
+2026-12-14T13:18:20Z   events, taken out by chain 905 on a verdict: 2026-02 'A natural gas pipeline connecting to the proposed Delfin LNG project offshore in southwestern Louisi': the rupture of 3 February, told by DOE's progress report, is in the store already
+2026-12-14T13:33:33Z models list: 14 models: claude-fable-5-2, claude-haiku-5-5, claude-sonnet-5-5, claude-opus-5-5, claude-fable-5-1, claude-opus-5, claude-sonnet-5, claude-fable-5, claude-opus-4-8, claude-opus-4-7, claude-sonnet-4-6, claude-opus-4-6, claude-opus-4-5-20251101, claude-haiku-4-5-20251001
+2026-12-14T13:33:33Z chosen model: claude-sonnet-5-5 (newest Sonnet-class by created_at 2026-09-28 00:00:00+00:00)
+2026-12-14T13:33:33Z events stage: niche 'US LNG export terminals'; geography United States; store runs\c905\events\events_us-lng-export-terminals-united-states.json (27 events held); writer claude-sonnet-5-5, small model claude-haiku-4-5; stop at USD 0.80; the first search is limited to 71 hosts (0 of them companies' own: none)
+2026-12-14T13:33:33Z   events, the leads of leads_lng1.txt: 3
+2026-12-14T13:33:44Z   api_cost_ledger.csv: rows=930 (this run 1: 1 new, 0 replaced, 929 kept) range=2026-12-04T09:35:12Z..2026-12-14T13:33:43Z
+2026-12-14T13:33:44Z   call 1 (events: the leads written down, each looked up): claude-haiku-4-5, in 17 (cache read 36327, write 44380), out 819, web searches 4; USD 0.1032; run total USD 0.1032
+2026-12-14T13:33:49Z   api_cost_ledger.csv: rows=931 (this run 1: 1 new, 0 replaced, 930 kept) range=2026-12-04T09:35:12Z..2026-12-14T13:33:49Z
+2026-12-14T13:33:49Z   call 2 (events: the list from the leads written down): claude-sonnet-5-5, in 3303 (cache read 0, write 0), out 779, web searches 0; USD 0.0144; run total USD 0.1176
+2026-12-14T13:33:51Z   pages: cited 4; held from today 1; copied from the session's shelf 0; requested 2; fetched with text 2; refused by status none; no answer 0; not text 0; empty 0; truncated 0; redirects to a login 0; kept with the last good text 0; robots.txt disallows 0; robots.txt unreadable 1; paused 0; licensed 0; left by the ceiling 0; requests 3 (1 robots.txt, 0 redirect hops); bytes 287,245; session so far: 101 addresses, 160 requests
+2026-12-14T13:33:51Z   pages of data vendors (read and labeled, session 158): cited 0; holding text 0
+2026-12-14T13:33:51Z   events, the pages: 4 primary pages cited, 2 gave their text (2 requested, 1 held from today, robots.txt refused 0, unreadable robots.txt 1, failed 0; 3 requests)
+2026-12-14T13:33:51Z     event left out (its date '2026-03' is written on no primary page it cites): 2026-03 'The United States exported an estimated 17.9 Bcf/d of LNG in March, the second-highest monthly volume since De'
+2026-12-14T13:33:51Z   events, the leads of leads_lng1.txt: 5 events listed, 4 stand (2 new to the store), 1 left out
+2026-12-14T13:33:51Z events stage: 29 events in the store (rank 1: 11, rank 2: 15, rank 3: 3); this pass: 2 new, 1 left out, 4 of 3 leads answered; 2 calls, 4 searches, USD 0.1176; store runs\c905\events\events_us-lng-export-terminals-united-states.json
+2026-12-14T13:34:15Z   events, taken out by chain 905 on a verdict: 2026-06 'Delfin Midstream Inc. announced a USD 5 billion final investment decision on the first floating LNG ': the FID of 3 June is in the store with its date

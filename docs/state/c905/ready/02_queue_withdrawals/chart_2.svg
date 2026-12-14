@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="360" viewBox="0 0 720 360" font-family="Arial, sans-serif">
+<rect width="720" height="360" fill="#ffffff"/>
+<text x="70" y="24" font-size="15" fill="#111">requests withdrawn from CAISO&#x27;s interconnection queue in the year, by the queue&#x27;s own withdrawal date</text>
+<text x="70" y="42" font-size="12" fill="#555">count</text>
+<line x1="70" y1="300.0" x2="700" y2="300.0" stroke="#999"/>
+<line x1="70" y1="50" x2="70" y2="300" stroke="#999"/>
+<text x="64" y="54.0" font-size="11" text-anchor="end" fill="#333">191</text>
+<text x="64" y="304.0" font-size="11" text-anchor="end" fill="#333">0.00</text>
+<text x="70" y="316" font-size="11" fill="#333">2006-01-01</text>
+<text x="700" y="316" font-size="11" text-anchor="end" fill="#333">2025-01-01</text>
+<path d="M70.0,292.1 L103.2,264.7 L136.3,64.4 L169.5,251.6 L202.6,201.8 L235.8,123.3 L268.9,50.0 L302.1,177.0 L335.3,220.2 L368.4,178.3 L401.6,188.7 L434.7,171.7 L467.9,234.6 L501.1,150.8 L534.2,171.7 L567.4,184.8 L600.5,157.3 L633.7,243.7 L666.8,243.7 L700.0,234.6" fill="none" stroke="#1f5f8b" stroke-width="2"/>
+<text x="70" y="348" font-size="11" fill="#555">Source: ERW table iso_queue_snapshot_summary, retrieved 2026-11-06; series erw:iso_queue_snapshot_summary|iso_queue:caiso|withdrawn_count</text>
+</svg>

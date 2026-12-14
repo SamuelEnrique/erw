@@ -1,6 +1,6 @@
 {
  "from": "2026-10-21",
- "written": "2026-12-05",
+ "written": "2026-12-14",
  "what": "Tables flagged public whose publisher's own page asks for permission or a license (docs/licenses.md). From 2026-10-21 a table with status 'license needed' shows 'license needed' on the site unless a permission is recorded (warehouse/metadata/license_status.csv).",
  "tables": {
   "ai_power_regions": {
@@ -861,6 +861,7 @@
    "status": "public",
    "pages": [
     "/",
+    "/ask",
     "/curtailment",
     "/data",
     "/grid",
@@ -871,9 +872,13 @@
    "status": "public",
    "pages": [
     "/",
+    "/about",
+    "/cost-of-power/battery",
     "/curtailment",
     "/curtailment/where-when",
-    "/data"
+    "/data",
+    "/research",
+    "/terms"
    ]
   },
   "caiso_curtailment_profile": {
@@ -978,6 +983,8 @@
    "status": "public",
    "pages": [
     "/cost-of-power",
+    "/cost-of-power/battery",
+    "/cost-of-power/seller",
     "/data",
     "/datacenters",
     "/grid",
@@ -987,6 +994,7 @@
   "carbon_intensity_monthly": {
    "status": "public",
    "pages": [
+    "/ask",
     "/cost-of-power",
     "/data",
     "/grid"
@@ -1303,6 +1311,7 @@
     "NYISO"
    ],
    "pages": [
+    "/ask",
     "/cost-of-power",
     "/data",
     "/grid",
@@ -2303,6 +2312,7 @@
    "pages": [
     "/",
     "/board",
+    "/cost-of-power/battery",
     "/cost-of-power/seller",
     "/data",
     "/digest",
@@ -2944,6 +2954,19 @@
     "/map"
    ]
   },
+  "epa_avert_co2_rates_annual": {
+   "status": "public",
+   "pages": [
+    "/cost-of-power/seller"
+   ]
+  },
+  "epa_avert_marginal_co2_hourly": {
+   "status": "public",
+   "pages": [
+    "/cost-of-power/battery",
+    "/cost-of-power/seller"
+   ]
+  },
   "epa_ghg_inventory_annual": {
    "status": "public",
    "pages": [
@@ -3091,7 +3114,10 @@
   "ercot_dam_esr_awards": {
    "status": "public",
    "pages": [
-    "/data"
+    "/about",
+    "/data",
+    "/research",
+    "/terms"
    ]
   },
   "ercot_grid_notices": {
@@ -3103,6 +3129,7 @@
   "ercot_hub_prices_daily": {
    "status": "public",
    "pages": [
+    "/ask",
     "/data",
     "/grid"
    ]
@@ -3150,6 +3177,7 @@
   "ercot_peak_premium_annual": {
    "status": "public",
    "pages": [
+    "/ask",
     "/data",
     "/grid",
     "/prices"
@@ -3171,7 +3199,10 @@
   "ercot_rtm_node_prices": {
    "status": "public",
    "pages": [
-    "/data"
+    "/about",
+    "/data",
+    "/research",
+    "/terms"
    ]
   },
   "ercot_rtm_price_adders": {
@@ -3186,7 +3217,10 @@
   "ercot_sced_esr_hourly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/about",
+    "/data",
+    "/research",
+    "/terms"
    ]
   },
   "ercot_storage_dam_awards_monthly": {
@@ -3281,6 +3315,7 @@
    "pages": [
     "/board",
     "/cost-of-power",
+    "/cost-of-power/battery",
     "/cost-of-power/seller",
     "/curtailment",
     "/curtailment/where-when",
@@ -3775,6 +3810,7 @@
   "iso_curtailment_monthly": {
    "status": "public",
    "pages": [
+    "/ask",
     "/curtailment",
     "/data",
     "/grid"
@@ -3795,7 +3831,8 @@
     "/data",
     "/datacenters",
     "/prices",
-    "/research"
+    "/research",
+    "/terms"
    ]
   },
   "iso_hub_prices_history": {
@@ -3895,7 +3932,8 @@
    "pages": [
     "/about",
     "/data",
-    "/research"
+    "/research",
+    "/terms"
    ]
   },
   "iso_zone_prices_history": {
@@ -3909,12 +3947,14 @@
     "/about",
     "/board",
     "/cost-of-power",
+    "/cost-of-power/battery",
     "/cost-of-power/seller",
     "/curtailment",
     "/curtailment/where-when",
     "/data",
     "/datacenters",
-    "/research"
+    "/research",
+    "/terms"
    ]
   },
   "isone_dam_zone_prices": {
@@ -4065,6 +4105,7 @@
     "NYISO"
    ],
    "pages": [
+    "/ask",
     "/cost-of-power/seller",
     "/data",
     "/grid",
@@ -4739,6 +4780,7 @@
   "spp_curtailment_daily": {
    "status": "public",
    "pages": [
+    "/ask",
     "/curtailment",
     "/curtailment/where-when",
     "/data",
@@ -5128,7 +5170,18 @@
     "iso_zone_prices_history"
    ],
    "internal": 0,
-   "public": 0
+   "public": 4
+  },
+  "/terms": {
+   "label": "Terms",
+   "dark": "part",
+   "license_needed": [
+    "iso_dam_hub_prices",
+    "iso_trader_daily",
+    "iso_zone_prices_history"
+   ],
+   "internal": 0,
+   "public": 4
   },
   "/data": {
    "label": "Data and methods",
@@ -5280,12 +5333,13 @@
     "iso_dam_hub_prices",
     "iso_hub_prices_history",
     "iso_rtm_hub_prices",
+    "iso_zone_prices_history",
     "nyiso_as_prices",
     "nyiso_dam_zone_prices",
     "nyiso_rtm_zone_prices"
    ],
-   "internal": 0,
-   "public": 9
+   "internal": 1,
+   "public": 14
   },
   "/cost-of-power/seller": {
    "label": "What a generator earns",
@@ -5299,7 +5353,7 @@
     "merchant_revenue_monthly"
    ],
    "internal": 0,
-   "public": 9
+   "public": 12
   },
   "/cost-of-power": {
    "label": "Cost of power",
@@ -5485,7 +5539,17 @@
     "iso_zone_prices_history"
    ],
    "internal": 0,
-   "public": 15
+   "public": 19
+  },
+  "/ask": {
+   "label": "Ask",
+   "dark": "part",
+   "license_needed": [
+    "cost_of_power_monthly",
+    "merchant_revenue_monthly"
+   ],
+   "internal": 0,
+   "public": 6
   },
   "/events": {
    "label": "Events",

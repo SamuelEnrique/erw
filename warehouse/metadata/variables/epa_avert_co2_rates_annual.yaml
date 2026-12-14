@@ -1,0 +1,207 @@
+# The codebook's metadata of table epa_avert_co2_rates_annual (warehouse/codebook/build_variables.py; chain 630).
+# Read fields are rewritten from the table by the script; written fields (row, time, vintage_rule,
+# label, unit, missing_meaning, source_name, documented_by, particular) are kept. Shared column names
+# are defined in _shared.yaml.
+table: epa_avert_co2_rates_annual
+family: ''
+shape: series
+row: One AVERT region's (or EPA's weighted national average's) avoided CO2 rate for one resource shape in one year, 2017 to
+  2023, as EPA's AVERT v4.3 emission rates workbook gives it.
+time: ts_utc is the year's 1 January (UTC), naming the year of the fleet the rate was modeled on; freq P1Y.
+vintage_rule: Rewritten whole by each run from EPA's workbook of 11 April 2024; vintage is the workbook's own modified time,
+  so a revised workbook replaces every row.
+keys:
+- entity
+- variable
+- ts_utc
+license: public
+tier: source
+interval: P1Y
+source:
+- name: epa:avert_rates U.S. Environmental Protection Agency, AVERT v4.3 Avoided Emission Rates 2017-2023 (April 2024)
+  url: https://www.epa.gov/avert/avoided-emission-rates-generated-avert
+cite: EPA. Via the Energy Research Warehouse (ERW), table `epa_avert_co2_rates_annual`.
+method: docs/methods/avert_marginal.md
+header_title: EPA, AVERT v4.3 avoided CO2 rates by region, year and resource shape, 2017 to 2023 (chain 840, session 15801)
+header_shape: 'Shape: series (docs/datastandard.md v0). entity avert:<region> or avert:national (EPA''s weighted average);
+  variable co2_rate_avoided_<resource>, resource one of onshore_wind, offshore_wind, utility_pv, distributed_pv, utility_pv_storage,
+  distributed_pv_storage, portfolio_ee, uniform_ee; kgCO2/MWh (EPA''s lb/MWh times 0.45359237); ts_utc the year''s 1 January;
+  freq P1Y; geo empty; node the region''s name.'
+read:
+  date: '2026-12-14'
+  rows: 604
+  key_duplicates: 0
+columns:
+- name: entity
+  shared: true
+  type: text
+  values:
+    list:
+      avert:california: 44
+      avert:carolinas: 44
+      avert:central: 37
+      avert:florida: 37
+      avert:mid_atlantic: 44
+      avert:midwest: 37
+      avert:national: 44
+      avert:new_england: 44
+      avert:new_york: 44
+      avert:northwest: 44
+      avert:rocky_mountains: 37
+      avert:southeast: 37
+      avert:southwest: 37
+      avert:tennessee: 37
+      avert:texas: 37
+  missing_cells: 0
+- name: variable
+  shared: true
+  type: text
+  values:
+    see: variables
+  missing_cells: 0
+- name: ts_utc
+  shared: true
+  type: utc time
+  values:
+    list:
+      '2017-01-01T00:00:00Z': 82
+      '2018-01-01T00:00:00Z': 82
+      '2019-01-01T00:00:00Z': 82
+      '2020-01-01T00:00:00Z': 82
+      '2021-01-01T00:00:00Z': 82
+      '2022-01-01T00:00:00Z': 82
+      '2023-01-01T00:00:00Z': 112
+  missing_cells: 0
+- name: value
+  shared: true
+  type: number
+  values:
+    distinct: 604
+    lowest: 429.30413
+    highest: 887.398024
+  missing_cells: 0
+- name: unit
+  shared: true
+  type: text
+  values:
+    list:
+      kgCO2/MWh: 604
+  missing_cells: 0
+- name: freq
+  shared: true
+  type: text
+  values:
+    list:
+      P1Y: 604
+  missing_cells: 0
+- name: geo
+  shared: true
+  type: empty
+  values:
+    note: no cell holds a value
+  missing_cells: 604
+- name: market
+  shared: true
+  type: empty
+  values:
+    note: no cell holds a value
+  missing_cells: 604
+- name: node
+  shared: true
+  type: text
+  values:
+    list:
+      California: 44
+      Carolinas: 44
+      Central: 37
+      Florida: 37
+      Mid-Atlantic: 44
+      Midwest: 37
+      National (EPA's weighted average): 44
+      New England: 44
+      New York: 44
+      Northwest: 44
+      Rocky Mountains: 37
+      Southeast: 37
+      Southwest: 37
+      Tennessee: 37
+      Texas: 37
+  missing_cells: 0
+- name: source
+  shared: true
+  type: text
+  values:
+    list:
+      epa:avert_rates: 604
+  missing_cells: 0
+- name: source_url
+  shared: true
+  type: text
+  values:
+    list:
+      https://www.epa.gov/system/files/documents/2024-04/avert_emission_rates_04-11-24_0.xlsx: 604
+  missing_cells: 0
+- name: retrieved_at
+  shared: true
+  type: utc time
+  values:
+    list:
+      '2026-12-10T19:16:52Z': 604
+  missing_cells: 0
+- name: vintage
+  shared: true
+  type: utc time
+  values:
+    list:
+      '2024-04-12T15:27:39Z': 604
+  missing_cells: 0
+variables:
+- name: co2_rate_avoided_distributed_pv
+  label: CO2 avoided per MWh of distributed solar added, in kg CO2 per MWh
+  unit: kgCO2/MWh
+  rows: 105
+  first: '2017-01-01T00:00:00Z'
+  last: '2023-01-01T00:00:00Z'
+- name: co2_rate_avoided_distributed_pv_storage
+  label: CO2 avoided per MWh of distributed solar paired with storage added, in kg CO2 per MWh
+  unit: kgCO2/MWh
+  rows: 15
+  first: '2023-01-01T00:00:00Z'
+  last: '2023-01-01T00:00:00Z'
+- name: co2_rate_avoided_offshore_wind
+  label: CO2 avoided per MWh of offshore wind added, in kg CO2 per MWh
+  unit: kgCO2/MWh
+  rows: 49
+  first: '2017-01-01T00:00:00Z'
+  last: '2023-01-01T00:00:00Z'
+- name: co2_rate_avoided_onshore_wind
+  label: CO2 avoided per MWh of onshore wind added, in kg CO2 per MWh
+  unit: kgCO2/MWh
+  rows: 105
+  first: '2017-01-01T00:00:00Z'
+  last: '2023-01-01T00:00:00Z'
+- name: co2_rate_avoided_portfolio_ee
+  label: CO2 avoided per MWh of a portfolio energy-efficiency shape, in kg CO2 per MWh
+  unit: kgCO2/MWh
+  rows: 105
+  first: '2017-01-01T00:00:00Z'
+  last: '2023-01-01T00:00:00Z'
+- name: co2_rate_avoided_uniform_ee
+  label: CO2 avoided per MWh of a uniform reduction in every hour, in kg CO2 per MWh
+  unit: kgCO2/MWh
+  rows: 105
+  first: '2017-01-01T00:00:00Z'
+  last: '2023-01-01T00:00:00Z'
+- name: co2_rate_avoided_utility_pv
+  label: CO2 avoided per MWh of utility-scale solar added, in kg CO2 per MWh
+  unit: kgCO2/MWh
+  rows: 105
+  first: '2017-01-01T00:00:00Z'
+  last: '2023-01-01T00:00:00Z'
+- name: co2_rate_avoided_utility_pv_storage
+  label: CO2 avoided per MWh of utility-scale solar paired with storage added, in kg CO2 per MWh
+  unit: kgCO2/MWh
+  rows: 15
+  first: '2023-01-01T00:00:00Z'
+  last: '2023-01-01T00:00:00Z'
+second_look: null
