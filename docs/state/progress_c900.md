@@ -61,6 +61,7 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 - 14:28 Part E: Alberta's two decks reproduced from the list: rows naming a data load, EN1+EN2+EN3 DTS MW summed: 22 and 11,834.0 MW (4 Mar 2025, the deck exactly), 33 and 20,125.9 MW (2 Sep 2025, 'over 20,000'); 65 and 27,804.8 MW on 1 Dec 2026. The connector's first-energization reading sizes Alberta's requests by their first phase: for Samuel's read, not changed.
 - 14:29 Part E: Alberta's 'megawatts not a number' class is 34 requests below zero (reductions of contracted demand), 21 of its 45 measured, 2.37 to 4.86 months: they set the all-sizes median 5.55 to 8.77; requests of zero or more: 24 measured, 40.20 to 40.87 months (runs/c900/aeso_reductions.py). Phases summed move 2 of 165 classes (aeso_size_sum.py). Two earlier lines (13:51) that called them sizes without a number corrected. For Samuel's read; nothing changed.
 - 14:31 Part E: ESIG's large-load report (June 2026) read, 2 requests: names no utility that posts a dated list of load requests; El Paso Electric's posted queues are generators'. No list, nothing to a table.
+- 14:31 Part E: Ontario by size class (runs/c900/ieso_by_size.py): to assessment, 300 MW and over: 12 proposals, 2 measured, 10 still waiting; under 300 MW, medians 0.43 to 2.26 years.
 ## To finish (if this window stops before Part C lands)
 
 Part C (`wip/c900-C`, head `5497c5364`, merged with main 6173ffb67 at 13:38 UTC; scv_freeze check exit 0) lands only after 22:30 UTC on 14 December (after

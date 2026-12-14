@@ -422,3 +422,20 @@ words: a request with no such word may still be a data centre. Script `runs/c900
 - **El Paso Electric:** the report cites its process for loads over 20 MW. A search shows its posted queue files
   (`epe-interconnection-queue_active.pdf` and similar names under `epelectric.com/el-paso-electric/uploads/`) as
   generator queues; no list of load requests was found. Not fetched.
+
+## Ontario (Canada) by size class (session 21032)
+
+From the internal table `ieso_load_waits.csv` (written at 12:24 today; time until the IESO's list shows each stage,
+from the year the list prints), by the size the list prints, in the waits table's classes. Script
+`runs/c900/ieso_by_size.py`, output `.out`. Sizes in MVA or MVAR, or blank, are not converted.
+
+| Size class | Proposals to assessment | Measured | Still waiting | Median years, measured |
+|---|---|---|---|---|
+| under 20 MW | 37 | 20 | 8 | 0.83 to 2.26 |
+| 20 to under 100 MW | 72 | 38 | 20 | 0.64 to 2.14 |
+| 100 to under 300 MW | 24 | 9 | 15 | 0.43 to 2.11 |
+| 300 MW and over | 12 | 2 | 10 | none (fewer than five) |
+| not a plain MW figure | 79 | 23 | 0 | 0.19 to 2.38 |
+
+- Of 12 proposals of 300 MW and over, 10 still wait for the assessment to show complete. The ranges are wide because
+  the start is only a year.
