@@ -18,7 +18,7 @@ TITLE = "THE TEXAS EVENING PRICE PREMIUM, ONE YEAR AGAINST ANOTHER"
 ASKS = "How far did the Texas evening price premium (ERCOT's bus average, evening median less midday median) move from one year to another?"
 MATCH = [("premium",), ("texas", "ercot"), ("evening", "peak")]
 AVOID = ("batter", "storage", "forecast", "carbon", "hour of", "which hours")
-PLACES = {"texas", "ercot"}
+PLACES = {"texas", "ercot", "houston"}      # session 23018: ERCOT's Houston hub is a hub this answer reads
 COVERS = {"price"}
 TAKES_QUESTION = True
 ANY_YEAR = True
@@ -29,6 +29,10 @@ CSV_NAME = "erw_2026_research_premium_years.csv"
 
 
 def compute(in_dir=None, question=None):
+    # chain 910 (session 23018, the fourth twenty's p20): "at ERCOT's West hub" was given the bus average's premium. The hub named is
+    # read as the count answer reads it (the table holds six); a zone, a node or a region is refused there by name
+    from q_premium_years_count import _hub
+    hub, hub_named = _hub(question)
     years = sorted(set(re.findall(r"\b((?:19|20)\d\d)\b", question or "")))
     since = re.search(r"\bsince (?:the (?:start|beginning|end) of )?((?:19|20)\d\d)\b", (question or "").lower())
     if not since and re.search(r"\b(?:last|past) (?:\d+|two|three|four|five|six|seven|eight|nine|ten) years?\b", (question or "").lower()):
@@ -37,7 +41,7 @@ def compute(in_dir=None, question=None):
         raise NoData("the question names no year, or more than two; this answer reads one year against the year before, or two years")
     if len(years) == 1 and not since:
         years = [str(int(years[0]) - 1), years[0]]
-    p = read_table("ercot_peak_premium_annual", in_dir, keep=lambda c: (c["entity"] == f"ercot:{HUB}") & c["variable"].isin(["peak_minus_midday_median", "n_intervals"]))
+    p = read_table("ercot_peak_premium_annual", in_dir, keep=lambda c: (c["entity"] == f"ercot:{hub}") & c["variable"].isin(["peak_minus_midday_median", "n_intervals"]))
     prem = {r["ts_utc"][:4]: (float(r["value"]), r["retrieved_at"]) for _, r in p[p["variable"] == "peak_minus_midday_median"].iterrows() if r["ts_utc"][5:7] == "01"}
     n = {r["ts_utc"][:4]: int(float(r["value"])) for _, r in p[p["variable"] == "n_intervals"].iterrows() if r["ts_utc"][5:7] == "01"}
     if since:      # the year named against the latest whole year the table holds
@@ -52,9 +56,16 @@ def compute(in_dir=None, question=None):
         days = 366 if int(y) % 4 == 0 else 365
         if y not in prem or n.get(y, 0) < days * 96:
             raise NoData(f"the premium of {y} is not held for every one of its 15-minute intervals" + (" (a year in progress)" if y in prem else ""))
-        rows.append({"year": int(y), "hub": HUB, "premium_usd_mwh": prem[y][0], "intervals": n[y], "table": TABLES[0], "read": prem[y][1]})
+        rows.append({"year": int(y), "hub": hub, "premium_usd_mwh": prem[y][0], "intervals": n[y], "table": TABLES[0], "read": prem[y][1]})
     return rows, {"tables": [table_line(t, in_dir) for t in TABLES],
-                  "asks": f"How far did the Texas evening price premium move from {years[0]} to {years[1]}?"}
+                  "hub_named": hub_named,
+                  "asks": (f"How far did the Texas evening price premium move from {years[0]} to {years[1]}?" if not hub_named else
+                           f"How far did the evening price premium at {_place(hub)} move from {years[0]} to {years[1]}?")}
+
+
+def _place(hub):
+    from q_premium_years_count import HUBS
+    return HUBS[hub][0]
 
 
 def numbers(rows):
@@ -66,11 +77,13 @@ def numbers(rows):
 
 def card(rows, meta, n):
     way = "rose" if n["change_usd"] > 0 else "fell" if n["change_usd"] < 0 else "held level"
-    sub = (f"The Texas evening premium {way} from USD {fmt(n['premium_a'], 2)} per MWh in {n['year_a']} to USD {fmt(n['premium_b'], 2)} in {n['year_b']}"
+    named = meta.get("hub_named")
+    sub = (f"The Texas evening premium{' at ' + _place(rows[0]['hub']) if named else ''} {way} from USD {fmt(n['premium_a'], 2)} per MWh in {n['year_a']} to USD {fmt(n['premium_b'], 2)} in {n['year_b']}"
            + (f", USD {fmt(abs(n['change_usd']), 2)} {'more' if n['change_usd'] > 0 else 'less'} ({'+' if n['change_pct'] > 0 else ''}{fmt(n['change_pct'], 1)}%)"
               if n["change_pct"] is not None and n["change_usd"] else
               f", USD {fmt(abs(n['change_usd']), 2)} {'more' if n['change_usd'] > 0 else 'less'}" if n["change_usd"] else ""))
-    why = ("The ERW's ERCOT peak premium at the bus average (HB_BUSAVG): the median real-time price of the evening peak window less the median of the "
+    why = ((f"The ERW's ERCOT peak premium at {_place(rows[0]['hub'])} ({rows[0]['hub']})" if named else
+            "The ERW's ERCOT peak premium at the bus average (HB_BUSAVG)") + ": the median real-time price of the evening peak window less the median of the "
            "midday window, each year's 15-minute intervals in Central time, all of them held (docs/methods/ercot_peak_premium.md). The bus average is not "
            "the hub average.")
     chart = {"kind": "bars_free", "x": [str(r["year"]) for r in rows], "x_label": "ERCOT operating year",

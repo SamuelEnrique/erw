@@ -174,3 +174,7 @@ SOURCE_PATH = os.path.abspath(__file__)
 
 # chain 840 (window 2's row BW60): the question the refusal offers for this card, answered as typed (ASKS lists its choices)
 EXAMPLE = "How much US nuclear capacity was out of service on 4 July 2026, against the same day a year before?"
+
+
+# chain 910 (session 23018): a condition the engine's list (engine.CONDITION) holds since the fourth twenty, which this answer reads
+CONDITIONS_READ = (r"summers?",)      # V C Summer is a plant

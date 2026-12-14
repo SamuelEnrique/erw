@@ -125,3 +125,7 @@ def stata(nhead):
 
 
 SOURCE_PATH = os.path.abspath(__file__)
+
+
+# chain 910 (session 23018, the fourth twenty's p17): "in each of the last three years" was given the latest twelve months
+AVOID = tuple(globals().get("AVOID", ())) + ("each of the last", "each year", "every year", "year by year", "by year")

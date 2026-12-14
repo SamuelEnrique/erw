@@ -207,3 +207,7 @@ AVOID = tuple(globals().get("AVOID", ())) + ("cancel",)
 
 # chain 840 (window 2's row BW60): the question the refusal offers for this card, answered as typed (ASKS lists its choices)
 EXAMPLE = 'How many grid emergency notices did CAISO issue in 2022, by kind?'
+
+
+# chain 910 (session 23018): a condition the engine's list (engine.CONDITION) holds since the fourth twenty, which this answer reads
+CONDITIONS_READ = (r"how many days",)      # it counts the days on which a notice stood

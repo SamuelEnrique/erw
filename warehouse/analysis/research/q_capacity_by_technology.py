@@ -153,3 +153,7 @@ AVOID = tuple(globals().get("AVOID", ())) + ("at the end of each", "end of each 
 
 # chain 840 (window 2's row BW60): the question the refusal offers for this card, answered as typed (ASKS lists its choices)
 EXAMPLE = 'How many MW of solar generators were operating in Texas in the latest month EIA-860M lists?'
+
+
+# chain 910 (session 23018): a condition the engine's list (engine.CONDITION) holds since the fourth twenty, which this answer reads
+CONDITIONS_READ = (r"summers?",)      # net summer capacity is one of its figures
