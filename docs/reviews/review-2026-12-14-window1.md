@@ -21,6 +21,12 @@ Short bullets, newest first. Times UTC. Model spend: USD 0. Progress, one line a
 
 ## Newest first
 
+- **13:36 The other windows' rows, and when each lands.** C905-1 (Thesis Builder's fit check) is in
+  the landing now. C915-1 (the private data package) lands after 16:15 UTC: 185 of its tests pass here, and its new
+  method note `/data/methods/private_data` is linked from no page a reviewer opens (checked on a local build). Its
+  own question 1 to you (land before 20 December, default yes) is answered by that default. C910-1 and C910-4 (typed
+  questions in Research) and C910-2 (documents) land after 22:30 UTC: Research is on your Monday path. C910-3 is not
+  requested.
 - **13:28 Part E: the four queues already followed are brought current.** New copies from NYISO, Grant County PUD,
   Bonneville and Alberta (6 requests). 32 more waits are measured. Alberta's median wait from request to energized is
   now 5.55 to 8.77 months, from 8.66 to 10.66: one short new wait shifted the middle of 45. No other publisher was
