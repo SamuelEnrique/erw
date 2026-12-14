@@ -2713,6 +2713,11 @@ def series_sentence(s):
     first, last = pts[0], pts[-1]
     annual = str(s.get("freq", "")).lower() in ("p1y", "annual", "a", "yearly")
     when = lambda p: str(p)[:4] if annual else day_words(str(p)[:10]) if re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(p)[:10]) else str(p)      # noqa: E731
+    # chain 906 (Part D, the ready niches' sentences: "532,547 MMcf in 1 September 2026"): a monthly series' value is its
+    # month's, and is written as the month
+    if str(s.get("freq", "")).lower() in ("p1m", "monthly", "m"):
+        by_day = when
+        when = lambda p: day_words(str(p)[:10]).split(" ", 1)[1] if re.fullmatch(r"\d{4}-\d{2}-01", str(p)[:10]) else by_day(p)      # noqa: E731
     num = lambda v: f"{v:,.0f}" if abs(v) >= 100 or float(v).is_integer() else f"{v:,.1f}" if abs(v) >= 10 else plain_num(round(v, 3))      # noqa: E731
     # against the same period a year earlier when the series holds it, else its first value
     ago = str(last[0])
@@ -2720,6 +2725,7 @@ def series_sentence(s):
     then = next((p for p in pts if str(p[0]) == ago), first)
     title = clean(s["title"])
     unit = clean(s["unit"])
+    unit = {"pct": "percent"}.get(unit, unit).replace("_", " ")      # chain 906: "2.734 pct", "206 USD/short_ton" read as codes
     unit = "" if unit.lower() in ("count", "number", "units", "unit not stated") or unit.lower() in title.lower() else " " + unit
     if not annual and any(re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(p[0])[:10]) and str(p[0])[8:10] != "01" for p in pts):
         # chain 825 (run fec0ae: "8,927 MW in 19 June 2026"): a series of reports' days says "in the report of"

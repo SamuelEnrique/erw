@@ -16,7 +16,7 @@ mine = [r for r in mine if r.get("freq") == "P1Y"]      # the table's yearly row
 mine = [r for r in mine if str(r.get("x_projected", "")).lower() != "projected"]      # no projection
 pts = sorted((r["ts_utc"][:10], float(r["value"])) for r in mine if r["value"] not in ("", "NA", "nan"))
 pts = [p for p in pts if p[0][:4] != "2026"]      # the year not ended on 2026-12-14 is not drawn
-pts = pts[-240:]      # a run draws the latest 240 values
+pts = pts[-30:]      # a run draws the latest 30 values
 w = csv.writer(sys.stdout, lineterminator="\n")
 w.writerow(["period", "value"])
 for p, v in pts:

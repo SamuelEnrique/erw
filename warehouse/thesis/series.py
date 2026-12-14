@@ -684,7 +684,10 @@ def warehouse_catalog(table_dir, log=None):
             if c["table"] in ENTITY_ONLY and ent not in ENTITY_ONLY[c["table"]]:
                 continue
             out.append({"id": f"erw:{c['table']}|{ent}|{var}", "source": "ERW", "table": c["table"], "entity": ent, "variable": var,
-                        "unit": key[2] if unit else "", "freq": c["interval"], "title": title_of(c["table"], ent, var),
+                        # chain 906: a table kept for its yearly rows alone (interval ";P1Y") gives its series the yearly
+                        # interval, so that a run reads them as years ("50 in 1 January 2025" was written of one)
+                        "unit": key[2] if unit else "", "freq": "P1Y" if c["table"] in YEARLY_ROWS_ONLY else c["interval"],
+                        "title": title_of(c["table"], ent, var),
                         "span": f"{part['ts_utc'].min()[:10]} to {part['ts_utc'].max()[:10]}", "n": int(len(part))})
     for e in EVENT_SERIES:      # chain 825: series computed from an events table, when the table is on this machine
         if os.path.exists(os.path.join(table_dir, e["table"] + ".csv")):

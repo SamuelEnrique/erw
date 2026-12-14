@@ -9,12 +9,19 @@ States". warehouse/thesis/series.py now gives each a title in the publisher's ow
   - a title holds no warehouse code (no underscore, no table or entity prefix) and says the publisher;
   - no title reads as one about batteries or storage, by the fit check's own rule, so no own series is lost to it;
   - the series the fit check lists as these niches' own all have a written title.
+The sentence a run writes in code from a drawn series (run.py, series_sentence) was built for each ready chart too, and
+read: "532,547 MMcf in 1 September 2026", "50 in 1 January 2025", "2.734 pct". These tests also hold:
+  - a monthly series' value is written as its month; a series of reports' days keeps its days;
+  - a unit written as a code ("pct", "USD/short_ton") is written in words;
+  - a table kept for its yearly rows alone gives its series the yearly interval, and its sentence says the year.
 """
 
 import importlib.util
 import os
 import re
+import shutil
 import sys
+import tempfile
 import unittest
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
@@ -32,6 +39,8 @@ def _load(name, *parts):
 
 SR = _load("erw_thesis_series", "warehouse", "thesis", "series.py")
 FT = _load("erw_thesis_fit", "warehouse", "thesis", "fit.py")
+T = _load("erw_test_session169_for_22108", "tests", "test_session169.py")      # its stand-ins load run.py as the thesis tests do
+R = T.R
 
 WRITTEN = {
     ("epa_rfs_rins_monthly", "epa_rfs:d3", "rins_generated"): ("cellulosic biofuel (D3) RINs", "(EPA)"),
@@ -87,6 +96,49 @@ class WrittenTitles(unittest.TestCase):
 
     def test_a_title_not_written_is_made_as_before(self):
         self.assertEqual(SR.title_of("epa_rfs_rins_monthly", "epa_rfs:d6", "rins_generated"), "rins generated, d6")
+
+
+
+class SentencesWrittenInCode(unittest.TestCase):
+    MONTHLY = {"title": "US LNG exports in the month, all terminals (EIA)", "unit": "MMcf", "freq": "P1M",
+               "points": [[f"2025-{m:02d}-01", 400000.0 + m] for m in range(1, 13)] + [[f"2026-{m:02d}-01", 500000.0 + m] for m in range(1, 10)]}
+
+    def test_a_monthly_value_is_written_as_its_month(self):
+        self.assertEqual(R.series_sentence(self.MONTHLY),
+                         "US LNG exports in the month, all terminals (EIA): 500,009 MMcf in September 2026, against 400,009 in September 2025.")
+
+    def test_a_series_of_reports_days_keeps_its_days(self):
+        weekly = {"title": "a weekly price", "unit": "USD/tCO2", "freq": "P1W", "points": [["2026-11-02", 80.0], ["2026-11-09", 87.27]]}
+        self.assertEqual(R.series_sentence(weekly),
+                         "A weekly price: 87.3 USD/tCO2 in the report of 9 November 2026, against 80 in the report of 2 November 2026.")
+
+    def test_a_unit_written_as_a_code_is_written_in_words(self):
+        share = {"title": "share of CAISO's wind and solar output curtailed in the month", "unit": "pct", "freq": "P1M",
+                 "points": [["2025-10-01", 4.018], ["2026-10-01", 2.7344]]}
+        self.assertEqual(R.series_sentence(share), "Share of CAISO's wind and solar output curtailed in the month: 2.734 percent in "
+                                                   "October 2026, against 4.018 in October 2025.")
+        price = {"title": "price of US wood pellet exports in the month (EIA)", "unit": "USD/short_ton", "freq": "P1M",
+                 "points": [["2025-05-01", 203.4], ["2026-05-01", 205.7]]}
+        self.assertEqual(R.series_sentence(price), "Price of US wood pellet exports in the month (EIA): 206 USD/short ton in May 2026, "
+                                                   "against 203 in May 2025.")
+
+    def test_the_yearly_rows_of_a_snapshot_table_are_read_as_years(self):
+        d = tempfile.mkdtemp()
+        try:
+            rows = ["entity,variable,ts_utc,value,unit,freq"]
+            for y in range(2010, 2027):
+                rows.append(f"iso_queue:caiso,withdrawn_count,{y}-01-01T00:00:00Z,{y - 2000},count,P1Y")
+            for i in range(9):
+                rows.append(f"iso_queue:caiso:gas,active_mw,2026-10-{10 + i}T00:00:00Z,{i},MW,")
+            with open(os.path.join(d, "iso_queue_snapshot_summary.csv"), "w", encoding="utf-8") as f:
+                f.write("# test table\n" + "\n".join(rows) + "\n")
+            e = next(e for e in SR.warehouse_catalog(d) if e["table"] == "iso_queue_snapshot_summary")
+            self.assertEqual(e["freq"], "P1Y")
+            s = SR.pull(e, SR.Count(None), d)
+            self.assertEqual(R.series_sentence(dict(s, title="requests withdrawn from CAISO's interconnection queue in the year")),
+                             "Requests withdrawn from CAISO's interconnection queue in the year: 25 in 2025, against 24 in 2024.")
+        finally:
+            shutil.rmtree(d, ignore_errors=True)
 
 
 if __name__ == "__main__":
