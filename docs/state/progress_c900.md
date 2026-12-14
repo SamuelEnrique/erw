@@ -43,7 +43,7 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 - 13:36 Combined landing's checks passed (run 49294661220, 13:35:36); its merge job is running. Land3 prepared: task/c900-land-3 (local, worktree erw-land3) = main + C915-1 (f5e4b2835); local build 0; check-reviewer-links 600 pages, 1,867 links, 0 faults; /data/methods/private_data is linked only from private_data_battery, which NEVER shuts. C910-2 waits for 22:30 (window 910's header asks so).
 ## To finish (if this window stops before Part C lands)
 
-Part C (`wip/c900-C`, head `0ee832eb4`, merged with main 01950e859) lands only after 22:30 UTC on 14 December (after
+Part C (`wip/c900-C`, head `5497c5364`, merged with main 6173ffb67 at 13:38 UTC; scv_freeze check exit 0) lands only after 22:30 UTC on 14 December (after
 the demo window of 21:00 to 22:30 UTC, and outside 14:00 to 16:15 UTC). From the data machine's main checkout:
 
 ```
