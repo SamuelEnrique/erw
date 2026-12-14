@@ -3,7 +3,7 @@
 Short bullets, newest first. Times UTC. Model spend: USD 0 (no model API called). One line a step:
 `docs/state/progress_c906.md`. This window lands nothing; its rows are for chain 900.
 
-## Where it stands (22:47 UTC)
+## Where it stands (23:15 UTC)
 
 - **Part A, the gate's Linux find: closed, waiting on chain 900's gate.** Row C906-1, branch
   `wip/c906-private-ready` (main, plus the private path, plus the mend). It replaces C915-1.
@@ -36,6 +36,8 @@ Short bullets, newest first. Times UTC. Model spend: USD 0 (no model API called)
   - For those three, the events block the writer would get today is built too: LNG 28 events, time to connect 20,
     curtailment 18. One each of LNG and time to connect drops out of the year's window by 1 January.
 - **On 1 January 2027, even with no new data:** all nine still pass the fit check, with the same charts.
+- Each chart's own Python file rebuilds its chart from the table alone: 20 of 20 the same.
+  Each niche also has its chart values in one table (`series_values.csv`).
 - **For your read: time to connect depends on a table fix not yet landed (window 2's row 58, for window 1).**
   - Chain 905's runs read Berkeley Lab's own median months from a corrected copy.
   - A run started from the site reads the warehouse's table instead. For 2025 that gives 65.3 months, up from 61.4.
@@ -70,6 +72,8 @@ Short bullets, newest first. Times UTC. Model spend: USD 0 (no model API called)
   - 19 tests against a calculation by hand;
   - the gate's private test now runs them;
   - Python 3.12: 444 passed; 3.14: 456 passed.
+  - The whole suite, on the branch merged with main: 17 failures. Main itself fails the same 17 in this folder
+    (its site setup), so they are not the branch's.
 - **On the real tables** (a made-up load and contract, so no figure is written):
   - every step exits 0;
   - the replication matched 4085 of 4085 figures;

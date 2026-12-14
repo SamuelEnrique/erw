@@ -168,8 +168,14 @@ worktree `erw-w2-c906`.
 - 22:51 Part D: each ready chart's own Python file (`chart_N.py`, the table alone, no ERW code), run on its table
   (the corrected copy where the chart reads one): the 20 ERW charts give their `chart_N.csv` byte for byte. Geothermal's
   first chart reads EIA's API and needs a key, so it was not run (no request).
-- 22:48 The whole suite started on the Part C branch merged with main (`runs/c906/full_suite_c.out`); its result
-  goes here when it ends.
+- 22:48 to 23:11 The whole suite on the Part C branch merged with main (`scripts/suite_gate.py` in this folder, no
+  key in its environment): 17 failing of 13371. The same 17 fail on main itself in this folder
+  (`runs/c906/fail_mods_main.out`, the 15 modules alone: 181 tests, 17 failures). They are this folder's site setup
+  (node tests, pages drawn from its own site data), and none reads a file the branch changes. One of them rewrote two
+  tracked files under `replication/problem_sets/` from the local page data, as it is known to; both were put back.
+- 23:14 Part D (`thesis-ready` head): each ready niche's chart values in one long table, `series_values.csv` (chart,
+  series id, title, unit, period, value), checked equal to every `chart_N.csv`. `runs/c906/repro_charts.py` is now on
+  the branch, and the index README names it.
 
 ## To finish
 
