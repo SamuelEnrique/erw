@@ -4,7 +4,7 @@ For Samuel. Short bullets. Kept current; the state now is first, then each part 
 
 **Nothing landed. Nothing was sent. No model API was called: USD 0. Everything is on branches** (`wip/c910-notes`, `wip/c910-research`, `wip/c910-research-land`, `wip/c910-extraction`). No page a visitor sees changed and no table was written.
 
-## Since 21:10 UTC (13:10 PST): the second sitting, kept current (last line written 23:14 UTC)
+## Since 21:10 UTC (13:10 PST): the second sitting, kept current (last line written 23:35 UTC)
 
 The window was not running from 17:22 to 21:10 UTC. Still nothing landed, nothing sent, USD 0.
 
@@ -47,7 +47,16 @@ The window was not running from 17:22 to 21:10 UTC. Still nothing landed, nothin
   - For your read: over 2025 the day-ahead price averaged USD 33.74 per MWh at ERCOT's West hub and USD 32.94 at its North hub, over all 8,760 hours. The question asked whether West was cheaper; it was not, and the card gives the two figures without taking the premise.
   - Of 330 earlier questions recorded as answered, asked again before and after: none moved.
 - **"The summer of 2025" at a CAISO hub is now answered** (same commit). SP15 day-ahead: USD 34.18 per MWh over the summer of 2025, USD 36.29 over the summer of 2024, each over all 2,208 hours. Winter, spring, autumn and "last summer" stay refused by name.
-- **The landing cut for chain 900 has sixteen more commits, not yet pushed** (23:13 UTC). On its own tree: 583 tests passed, 1 failed, 6 skipped; the freeze check 0. The one failure is a question about "solar hours" that the curtailment answer takes when C910-8 is left out; its mend is being built. The cut is pushed, and its rows written, when that test passes.
+- **The landing cut for chain 900 is pushed and its row written: C910-17** (23:34 UTC). `wip/c910-research-land-no8` at `9e0fce63e`, twenty commits past C910-16.
+  - On its own tree: 616 tests passed, 6 skipped, none failed; the freeze check 0; a trial merge of main: no conflict.
+  - **The row says first what you should know:** with it, three answers give tons at EPA AVERT's marginal rate on a machine that holds the table. This chain never ran them on the real table. Chain 900 is asked to count one by hand before it lands, or to hold those questions.
+- **The hours with a price below zero that were curtailment hours** (23:30 UTC, `a7e820629`). At SP15 in 2025 the day-ahead price was below zero in 951 of the 8,614 hours compared, and CAISO was curtailing solar in every one of them. 23.7 percent of the hours with curtailment had a price below zero. The card shows no cause between the two.
+- **A sixth thirty, with nothing built for it (23:18 UTC): tonight's second fair count.** 8 are to be refused, 22 are not.
+  - **Main's engine: 5 of 22 as asked. 3 of its 8 answers were to another question.**
+  - **The branch: 9 of 22 as asked. 1 of its 10 answers dropped a condition** (the hours CAISO curtailed "while the grid was dirtier than 200 kg": it gave every hour). Now refused by name. It refused 6 of the 8 by name.
+  - Beside the fifth thirty (main 3 of 20, the branch 12 of 20): at first asking, on questions it has not seen, the branch answers four to six in ten as asked. That is the figure to hold, not the after-counts.
+  - Mended after the asking, none before: five of the misses that were mine. For your read from them: ERCOT's North hub averaged USD 27.06 per MWh day-ahead over 2024 and USD 32.94 over 2025, USD 5.88 apart. Commercial customers paid 8.57 cents per kWh in Texas and 26.16 cents in California in 2025.
+  - Still open from it: a data center "running around the clock" is not yet read as a flat load; "which grid had the lowest-carbon electricity" reaches no answer. Two builders hold both.
 
 ## The state at 17:22 UTC (09:22 PST), the end of the first sitting
 
@@ -195,6 +204,7 @@ In `docs/state/landing_request_window1.md` on `wip/c910-notes`, under "Rows from
 - **C910-14, requested after C910-13:** one commit further (`c18f0bf39`): the third thirty's three mends. 398 tests passed, 4 skipped; the freeze check 0.
 - **C910-15, requested after C910-14:** one commit further (`242218a04`): one year against another ("in 2025, against 2024"), for six answers that read one year. 407 tests passed, 4 skipped; the freeze check 0.
 - **C910-16, requested after C910-15:** one commit further (`87724ba06`): a new answer, a technology's capacity by state. 414 tests passed, 4 skipped; the freeze check 0. The landing branch's head.
+- **C910-17, requested after C910-16 (23:34 UTC):** `wip/c910-research-land-no8` at `9e0fce63e`, twenty commits further, gated at the head only: the second sitting's answers and mends (a grid's CO2 per MWh, the hours CAISO curtailed with price and CO2, waits by state and county, a battery's dollars and tons, the large-load waits as stated, the than-form, a hub's summer, the three thirties). 616 tests passed, 6 skipped; the freeze check 0. It carries the code for the marginal rate, checked on made-up tables only.
 - **C910-3, not requested:** `wip/c910-extraction`. Landing its policy patch changes `policy_actions` at the next daily run; it waits on question 4 and on a read of the changed rows.
 - **An eighth find, C910-F8:** the written answers on main give a whole-period figure to a question that carries a condition (the fourth twenty, above). Mended on the branch, not on main.
 - **Seven finds for window 1** (C910-F1 to F7), none mended here: the daily PJM request against the letter; 24 policy rows never derived; the stated country lost in `datacenter_facilities`; "three worked records" in three places where the files hold four; `docs/platform-tools.md` behind the tools; the stored Research answers rebuilt by no schedule; `docs/licenses.md` calling 2,062 labelled requests "publishers".
