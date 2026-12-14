@@ -404,6 +404,8 @@ words: a request with no such word may still be a data centre. Script `runs/c900
   set its overall median (5.55 to 8.77 months). Without them: 160 requests, 24 measured, 40.20 to 40.87 months.
   For your read: which of the two the summary and Ask should give for Alberta, and whether the class needs its own
   name. Nothing changed.
+  The other publishers have no request below zero: Bonneville's 38 in that class have no figure at all, and New
+  York's 60 and Grant County's one all have a figure of zero or more.
 - **Phases.** Of 232 Alberta request numbers in the table, 165 appear in a saved copy with the three energization
   columns. Summing them (as the operator's decks do) instead of taking the first moves 2 of the 165 to another size
   class (one from 20 to under 100 MW into 300 MW and over, one from under 20 MW into 20 to under 100 MW). The table's
