@@ -42,7 +42,8 @@ What you should see:
 
 - `package/src/erw/private/`, ten files: the workspace, the typing, the check for entities and events, the copy of public tables, the three runs (bills, battery, load), the replication files, the seal, the command line.
 - Three steps kept apart. `add` opens no connection. `pull` takes a table's name and never opens your rows. A run is sealed.
-- The seal stops, before it happens: a connection, a second program, a write outside the workspace.
+- The seal stops, before it happens: a connection, a second program, a write outside the workspace (the Windows registry included), a call into a library through `ctypes`.
+- A bills or terms file saved from a spreadsheet is read as it is saved: empty columns to the right and empty rows at the end are passed over. Dates must be `2026-09-01` and numbers plain; anything else is refused with its line and what to write.
 - Tests: 138 in the four files `package/tests/test_private_*.py` (137 pass, 1 skipped on Windows: a symbolic link this account may not make; a Windows junction stands in for it there). `tests/test_session24003_private.py` runs them inside the landing gate.
 - Fixtures: `package/tests/fixtures/private/`, every file named `fixture_...` and saying so. A test fails if a figure of a fixture's answer appears in a document.
 
