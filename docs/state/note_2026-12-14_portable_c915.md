@@ -99,3 +99,21 @@ python -m erw.private meter --label try
 - The main folder is at `origin/main` as of 11:04 UTC, detached. Its two untracked files of 4 and 10 December (`docs/reviews/scv-2026-12-04/first-visit.md` and folder) are as found.
 - No workspace was made in the home folder. The trials used the session's scratch folder, with fixture files and the real public tables; their figures are written nowhere. The scale trial's two large files were deleted at 13:23 UTC.
 - Two memory files of this laptop's Claude Code were extended (the landing row's merges; the suite and the sweep).
+
+## Taken over by window 2 (chain 906, lab-desktop, 14 December)
+
+The laptop is off; window 2 took the branch over. Its progress: `docs/state/progress_c906.md`. Its review page:
+`docs/reviews/review-2026-12-14-window2-private.md`.
+
+- **Step 2 (the gate's find):** closed in the seal, not skipped; row C906-1 replaces C915-1 and lands
+  `wip/c906-private-ready` (main, the revert of `7665792de`, this branch). Linux is still not run here: no WSL or
+  container on lab-desktop. The row asks chain 900 to gate it there.
+- **Step 3 (the meter run on the real table): done at 21:46 UTC,** from a worktree of this branch, with the
+  workspace in the session's scratch folder. The table was read from lab-desktop's main folder, read-only. The four
+  commands, as written above, all exit 0 in about 10 seconds. The copy holds 140148 rows (the table's every row from
+  1 June 2026; its last interval 05:45 UTC 13 December). The run priced 72 of 72 meter hours from 288 of the hub's
+  15-minute prices. Its answer says it is made up, as the fixture meter is, so its figures are written nowhere.
+  `replicate.py` in the run folder: 308 of 308 figures inside its tolerance. A check without the package
+  (`runs/c906/check_meter_real.py`, which reads the table in chunks) gives the run's figures again; the largest
+  difference is 4e-15. `erw.license` says `public` for the table (ERCOT: "may be public"). Stata: none on
+  lab-desktop either.

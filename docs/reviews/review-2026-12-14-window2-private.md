@@ -3,13 +3,27 @@
 Short bullets, newest first. Times UTC. Model spend: USD 0 (no model API called). One line a step:
 `docs/state/progress_c906.md`. This window lands nothing; its rows are for chain 900.
 
-## Where it stands (21:50 UTC)
+## Where it stands (21:52 UTC)
 
 - **Part A, the gate's Linux find: closed, waiting on chain 900's gate.** Row C906-1, branch
   `wip/c906-private-ready` (main, plus the private path, plus the mend). It replaces C915-1.
-- **Part B, the meter run on a real public table:** next.
-- **Part C, the second decision (a large load's own contract and intervals):** after B.
+- **Part B, the meter run on a real public table: done (21:46).** It works on the real ERCOT hub table. Its answer
+  is made up, because the meter is the fixture, so no figure of it is written anywhere.
+- **Part C, the second decision (a large load's own contract and intervals):** next.
 - **Part D, Thesis Builder ready for its writer:** after C, until stopped.
+
+## Part B: the meter run on the real hub table
+
+- **What ran:** the four commands of the laptop's note, step 3, word for word. The table was read from the data
+  machine's own copy, read-only. The workspace was a scratch folder, outside any repository.
+- **Result:** all four exit 0, in about 10 seconds.
+  - The copy holds 140148 rows: the table's every row from 1 June 2026 to its last interval (13 December).
+  - 72 of 72 meter hours were priced, each from four 15-minute hub prices.
+- **Checked twice:**
+  - the run's own `replicate.py` matched 308 of 308 figures;
+  - a separate script that reads the table without the package gave the same figures to fifteen decimals.
+- **Not real figures:** the meter is the made-up fixture, and the answer says so in its third line.
+- **Stata:** not run (none on this machine).
 
 ## Part A: the hole the gate found, and its relatives
 

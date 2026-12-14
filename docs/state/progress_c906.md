@@ -64,3 +64,12 @@ worktree `erw-w2-c906`.
 - 21:48 Row C906-1 for chain 900 (replaces C915-1) in `docs/state/landing_request_window1.md`, on
   `wip/c906-private-ready` (pushed, `1a0891896`) and on this branch. It asks for the gate on Linux.
 - 21:50 The review page for Samuel begun: `docs/reviews/review-2026-12-14-window2-private.md`.
+- 21:46 Part B, session 22104: the meter run on the real `ercot_all_hub_prices_history`, the note's step 3 word for
+  word, reading `C:\Users\Shared\Documents\erw\warehouse\output` read-only, the workspace in the scratch folder.
+  The four commands exit 0 in about 10 seconds. The copy holds 140148 rows (from 1 June 2026 to the table's last
+  interval, 05:45 UTC 13 December). 72 of 72 meter hours priced, each from four 15-minute prices of `ercot:HB_HUBAVG`.
+  The answer says it is made up (the fixture meter's first line), so no figure of it is written here.
+- 21:47 Checked: `replicate.py` in the run folder 308 of 308 figures; `runs/c906/check_meter_real.py` (no erw
+  package, the table read in chunks, the header skipped by count) the run's figures again, largest difference 4e-15;
+  `erw.license("ercot_all_hub_prices_history")` says public. No Stata on lab-desktop. The note gains a section for
+  window 2.
