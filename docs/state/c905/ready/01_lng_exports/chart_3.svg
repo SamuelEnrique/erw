@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="720" height="360" viewBox="0 0 720 360" font-family="Arial, sans-serif">
 <rect width="720" height="360" fill="#ffffff"/>
-<text x="70" y="24" font-size="15" fill="#111">export price, NGM EPG0 PNG YCAM-Z00 DMCF</text>
+<text x="70" y="24" font-size="15" fill="#111">price of LNG exported from Cameron, LA in the month (EIA, point of exit)</text>
 <text x="70" y="42" font-size="12" fill="#555">USD/Mcf</text>
 <line x1="70" y1="300.0" x2="700" y2="300.0" stroke="#999"/>
 <line x1="70" y1="50" x2="70" y2="300" stroke="#999"/>

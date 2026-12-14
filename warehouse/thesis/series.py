@@ -365,6 +365,7 @@ TITLE_WORDS = {
 _LNG_EXIT = {"YSPL": "Sabine Pass, LA", "YCRP": "Corpus Christi, TX", "YCAM": "Cameron, LA", "YFPT": "Freeport, TX",
              "YCCPL": "Cameron (Calcasieu Pass), LA", "YPLAQ": "Plaquemines, LA", "YCPT": "Cove Point, MD",
              "YELBA": "Elba Island, GA", "YGPT": "Golden Pass, TX"}
+TITLE_WORDS[("eia_gas_trade_monthly", "eia:N9133US2", "export_volume")] = "US LNG exports in the month, all terminals (EIA)"
 for _c, _n in _LNG_EXIT.items():
     TITLE_WORDS[("eia_lng_exports_monthly", f"eia:NGM_EPG0_ENG_{_c}-Z00_MMCF", "export_volume")] = f"LNG exports from {_n} in the month (EIA, point of exit)"
     TITLE_WORDS[("eia_lng_exports_monthly", f"eia:NGM_EPG0_PNG_{_c}-Z00_DMCF", "export_price")] = f"price of LNG exported from {_n} in the month (EIA, point of exit)"

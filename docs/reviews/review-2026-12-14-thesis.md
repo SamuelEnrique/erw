@@ -1,6 +1,6 @@
 # Thesis Builder, 14 December 2026: the niche fits the warehouse first (chain 905, window 2)
 
-Internal. For Samuel. Short bullets; each line says where the detail is. No report has cleared yet (this page is updated as each try is judged). Two niches closed after three tries each: battery storage in ERCOT and time to connect. Curtailment, the next by rank when it was taken, is on its tries.
+Internal. For Samuel. Short bullets; each line says where the detail is. No report has cleared yet (this page is updated as each try is judged). Two niches closed after three tries each: battery storage in ERCOT and time to connect. Curtailment stopped after two (see below). LNG export terminals, first by fit since 13:00, is on its tries.
 
 ## What changed
 
@@ -27,8 +27,12 @@ Internal. For Samuel. Short bullets; each line says where the detail is. No repo
 | 5 | Time to connect (try 2) | `6799fa` (from `93ed5c`) | 5 | 5 | PJM's reopened queue (Cycle 1, April to August 2026) missing; the agreements series' early years (875 MW for the nation in 2015) are the requests whose agreement date the file records, not the nation's; co-located load events and two Policy items outside the scope; Enverus's sale to Blackstone not said |
 | 6 | Time to connect (try 3, the last) | `5e3d1d` (from `5b0781`) | 5 | 5 | Critical Loop (battery microgrids for industrial loads) half of Capital, outside the scope; one open question; PJM's Cycle 1 still missing (its own page carries the held grid's figure in its address, so the run cannot cite it); the Capital lead cites two transmission loans' pages and the Companies lead names transmission and wind owners whose rows were left out |
 | 7 | Curtailed wind and solar power and where the surplus goes (try 1) | `4cfd64` (from `4d021b`) | 4 | 4 | A trend titled about battery charging (bar line 7); AES listed though taken private on 2 December 2026; DOE's hydrogen hubs ("all seven", September 2025: two, 1 October 2025) and a dead bill written as pending; investors named in the cited pages written as not disclosed, project financings called private rounds; April and May's record curtailment missing; a begin-construction deadline given as end-2027 (it was 4 July 2026) |
+| 8 | Curtailment (try 2, the last) | `169059` (from `c71e2d`) | 4 | 4 | Six of seven companies and the one Capital row are storage firms, and a risk is titled on batteries (line 7): the report reads as California storage; Antora's USD 550 million Series C and Quino's Series A written as not disclosed; the headline trend set November 2026 against an abnormally low November 2025 (747% more) while spring's record went untold; Portland General Electric still "scheduled" to join EDAM |
+| 9 | US LNG export terminals (try 1) | `99fb94` (from `a50a44`) | | | (being read) |
 
 Time to connect closed after three failures (5 and 5 at best). What improved: the nation's series in place of one grid's, the scope held on Capital and Policy, every trend Fact equal to its values, every event and company row the readers checked right. What still blocks it: the year's main queue event is PJM's, a grid held for a license, and its figures cannot be shown; the study-software firms are few and small.
+
+Curtailment stopped after two tries (4 and 4 each), a decision of 13:20 UTC: both readers' main fault was that the report is about storage, the outlet most of California's surplus goes to and what line 7 forbids, so a third try could not mend it; the spend left (USD 4.50 at the time) went to LNG, first by fit since 13:00.
 
 Storage closed after three failures (best 5 and 6, try 2). What improved over the three tries: Winter Storm Fern, DRRS's adoption, esVolta's facilities and the named lenders reached the report; every event reader b checked in try 3 was real and dated right. What still blocks it: a market rule that has several steps (a Board vote, then the PUCT, then a second rule for storage), and rounds that are parts of one another; no code rule reads either.
 
