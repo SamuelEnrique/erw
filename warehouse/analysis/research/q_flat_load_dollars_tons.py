@@ -47,7 +47,10 @@ AVOID = ("batter", "storage", "forecast", "on-site", "onsite", "behind the meter
 # chain 910 (the twenty near neighbours, n02): a span this answer does not read. "Last summer" was given the last twelve months
 SPAN_NOT_READ = re.compile(r"\b(summer|winter|spring|autumn|last fall|this fall|in the fall|quarter|q[1-4]|week|weekend|weekday|yesterday|today|this year|"
                            r"year to date|so far|last year|each month|by month|per month|monthly|each day|per day|daily|peak hours?|on peak|off peak|"
-                           r"overnight|at night|evening|morning|midday)\b")
+                           r"overnight|at night|evening|morning|midday|"
+                           # chain 910 (session 23034, the fifth thirty's gc02): "which month of 2025 cost a flat load the most" was given the year's total
+                           r"(?:which|what|every|a single|one) months?|month by month|"
+                           r"(?:dearest|cheapest|costliest|priciest|worst|best|highest|lowest|cleanest|dirtiest|most expensive|least expensive) months?)\b")
 PLACES = {"texas", "ercot", "caiso", "california", "spp", "southwest power pool"}
 COVERS = {"price", "cost", "pay", "load", "emission", "carbon intensit", "bill", "spend"}
 TAKES_QUESTION = True
