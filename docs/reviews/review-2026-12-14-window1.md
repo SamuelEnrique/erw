@@ -22,6 +22,8 @@ Short bullets, newest first. Times UTC. Model spend: USD 0. Progress, one line a
 
 ## Newest first
 
+- **19:53 Landed: `b5c5ad710`** (window 905's newer Thesis head, the SPP queue mend, the bytecode untrack, these
+  notes). The 29 live pages before and after: 0 differences (expected). Window 915's private data path stays out.
 - **19:01 The data machine's own daily run did not run today:** it waited an hour for the lock GitHub's longer run
   held (to 18:30) and stopped at 18:00 UTC. It is started by hand after 22:30 UTC, so no live figure moves during the
   showing. Until then, the tables only this machine builds (ERCOT's load zones and nodes among them) stand as their last run left them (the run of 13 December was stopped from outside).
