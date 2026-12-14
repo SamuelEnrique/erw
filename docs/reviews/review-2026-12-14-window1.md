@@ -22,6 +22,14 @@ Short bullets, newest first. Times UTC. Model spend: USD 0. Progress, one line a
 
 ## Newest first
 
+- **18:18 The daily run's live load, from its own log:** 61 tables loaded, 110,898 rows written, the database at
+  1,922.8 MB after the vacuum (warning line 6,000, limit 7,500). Two tables held as the loader is built to: the news
+  index (model-built, older here than live) and the sources list. **For your decision:** the live sources list has one
+  entry no longer in `sources.csv` ("IEA – International Energy Agency"); only a person removes it
+  (`python warehouse/supabase/load.py --prune`), and until then the sources table stays held.
+- **18:18 Found and mended (lands in the next landing): SPP's queue.** The daily run's SPP queue step failed on a new
+  status in SPP's file, "DISIS PHASE TWO" (last read fine on 7 December). Mapped as active, as SPP's "DISIS STAGE" is,
+  with a test. Until it lands and runs, SPP's queue table stays at its 7 December copy.
 - **17:52 The daily run's live load ran to its end today,** for the first time since 10 December: the live database
   shows the load's closing vacuum at 17:21 UTC. The run itself is still going (3 h 26 min, longer than on 13
   December), so its full result comes later. Every landing waits for it to end.
