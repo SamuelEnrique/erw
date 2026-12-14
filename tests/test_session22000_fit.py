@@ -374,6 +374,18 @@ class NicheTwo(unittest.TestCase):
         self.assertFalse(niche & self.run.scope_words("Governor Abbott Announces Texas Energy Fund Loan For 860 MW Of New Power In West Texas"))
         self.assertTrue(niche & self.run.scope_words("FERC approves interconnection queue reforms"))
 
+    def test_a_title_is_read_over_the_span_it_names(self):
+        s = {"points": [[f"{y}-01-01", v] for y, v in [(2015, 37.8), (2020, 46.1), (2024, 62.7), (2025, 60.8)]], "freq": "P1Y", "title": "median months"}
+        title = "Median request-to-operation time for new power plants rose over the decade"
+        self.assertEqual(self.run.title_direction(title, s), title)
+        self.assertNotEqual(self.run.title_direction("Median time rose in 2025", s), "Median time rose in 2025")
+
+    def test_a_backed_company_is_not_its_listed_namesake(self):
+        class R:
+            sources = {"u": {"title": "Google-backed Tapestry completes deployment of HyperQ AI platform", "cited": []}}
+        self.assertEqual(self.run.backed_namesake("Tapestry", R()), "Google-backed Tapestry")
+        self.assertEqual(self.run.backed_namesake("Fluence", R()), "")
+
     def test_a_capital_sentence_about_the_rows_is_not_written(self):
         out = self.run.no_rows_talk({"text": "The rows hold no public money. Among the private rounds found are a seed round."}, lambda *_: None)
         self.assertEqual(out["text"], "Among the private rounds found are a seed round.")

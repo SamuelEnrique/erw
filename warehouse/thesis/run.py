@@ -2322,6 +2322,10 @@ def only_confirmed(r, t, ids, log, where):
             # PJM") is written without the grid's name; a sentence the grid acts in, or one holding what a grid
             # measures (a price, an auction, load, a queue), is cut as before (events.place_only)
             placed = ev.place_only(s)
+            # chain 905 (time to connect run 5b0781: "for PJM Interconnection's Cycle 1 review" became "in less than a day's
+            # Cycle 1"): a grid named as an owner ("PJM's Cycle 1") is no place, and its sentence is not rewritten
+            if re.search(r"\b(?:PJM|MISO|NYISO|ISO-NE|ISO New England|SPP|Southwest Power Pool|Midcontinent \w+(?: \w+)?)(?: Interconnection)?['\u2019]s\b", s):
+                placed = s
             if placed != s and not HELD_GRID.search(placed):
                 log(f"    {where}: a held grid ({HELD_GRID.search(s).group(1)}) is only the place of a company's own figure; written without its name: {placed[:140]!r}")
                 s = placed
@@ -2909,6 +2913,13 @@ def title_direction(title, s, log=None, where=""):
         # its first), not against the report before it
         cut = (dt.date.fromisoformat(str(last[0])[:10]) - dt.timedelta(days=330)).isoformat()
         prev = next((p for p in reversed(pts) if str(p[0])[:10] <= cut), pts[0])
+    # chain 905 (time to connect run 5b0781: "Median request-to-operation time for new power plants rose over the decade",
+    # 38 months in 2015 and 61 in 2025, written again as "fell in 2025" for the year's 63 to 61): a title that names its
+    # span (over the decade, over ten or five years, since a year) is read over that span
+    span_ = re.search(r"\bover (?:the )?(?:past |last )?(decade|ten years|five years)\b|\bsince ((?:19|20)\d\d)\b", title)
+    if span_ and annual_ and str(last[0])[:4].isdigit():
+        y0 = int(span_.group(2)) if span_.group(2) else int(str(last[0])[:4]) - (5 if span_.group(1) == "five years" else 10)
+        prev = next((p for p in pts if str(p[0])[:4] == str(y0)), prev)
     d = float(last[1]) - float(prev[1])
     up, down = bool(_UP.search(title)), bool(_DOWN.search(title))
     flat = abs(d) <= 1e-9 * max(1.0, abs(float(prev[1])))
@@ -3802,6 +3813,13 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             log(f"    company {name}: status from the status pass: {status or 'its ticker ' + found.get('ticker', '')} [{', '.join(found['sources'])}]")
         if keys & _GOVERNMENT:      # a federal body whose bonds are on the SEC's list
             status = "Government"
+        # chain 905 (time to connect run 5b0781: "Google-backed Tapestry", the interconnection software of Alphabet's X,
+        # stood as Tapestry, Inc., TPR, the maker of Coach bags, by its name alone): a company a cited passage calls
+        # "<someone>-backed" is a backed company, not the listed namesake; no ticker and no listed status by its name
+        backed = backed_namesake(name, r)
+        if backed and (listed or clean(p.get("ticker") or "") or status == "Public"):
+            log(f"    company {name}: a cited passage calls it {backed!r}; not the listed company of that name: no ticker, no status by the name")
+            listed, status, p = False, "" if status == "Public" else status, dict(p, ticker="")
         ticker = re.sub(r"^(?:NYSE|NASDAQ|Nasdaq|NYSEAMERICAN|AMEX|TSX|LSE|ASX)\s*:\s*", "", clean(p["ticker"]))      # chain 825: "NYSE: BEP"
         if status != "Subsidiary" and (listed or ticker):
             # chain 845 (nuclear run 922863: Georgia Power stood as "GPJA, Public"; GPJA is a note of Georgia Power, which
@@ -4086,6 +4104,13 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
         if len(questions) >= 2:
             break
         nk = (x.get("not_known") or "").strip()
+        # "Whether the rulemaking will change study capacity." is the question "Will the rulemaking change study capacity?"
+        nk = nk.split(";")[0].strip()
+        wh = re.match(r"Whether (.{8,}?) will (.+?)[.?]?$", nk)
+        if wh:
+            nk = f"Will {wh.group(1)} {wh.group(2)}?"
+        if any(len(scope_words(nk) & scope_words(q["question"])) >= 4 for q in questions):
+            continue      # the same subject as a question already standing
         if not re.match(r"(?:How|What|Which|When|Who|Will|Would|Does|Do|Is|Are|Can)\b", nk) or any(nk.rstrip(".?") in q["question"] for q in questions):
             continue
         ask_ = nk.rstrip(". ") + ("" if nk.endswith("?") else "?")
@@ -4550,6 +4575,17 @@ def operating_utility(name):
     """An operating utility named for its state or region (Georgia Power, Alabama Power, Duke Energy Carolinas): a
     company whose shares are its parent's. A parent's own name (a Group, a Corporation, Holdings) is not one."""
     return bool(_UTILITY_PLACE.search(name or "")) and not re.search(r"\b(?:Group|Corp|Corporation|Holdings|Enterprise|Inc|Co)\b\.?", name or "")
+
+
+def backed_namesake(name, r):
+    """Chain 905: "<Google>-backed <Name>" in a page of the run; the words, or ""."""
+    rx = re.compile(rf"\b[A-Z][\w.&]*(?:\s[A-Z][\w.&]*)?-backed {re.escape(name)}\b")
+    for s_ in getattr(r, "sources", {}).values():
+        for t_ in [s_.get("title") or ""] + list(s_.get("cited") or []):
+            m = rx.search(t_ or "")
+            if m:
+                return m.group(0)
+    return ""
 
 
 def owned_by(name, r):
