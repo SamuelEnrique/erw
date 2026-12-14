@@ -18,6 +18,10 @@ Short bullets, newest first. Times UTC. Model spend: USD 0. Progress, one line a
 
 ## Newest first
 
+- **13:12 Part B, on the deployed site: load the Grid tab twice before the meeting.** The first load after a quiet
+  spell showed an hour six days old (2026-12-08 05:00 UTC) with "EIA has published nothing newer". The next load,
+  minutes later, showed 2026-12-13 04:00 UTC. The page serves its last copy and refreshes behind it. The demo sheet
+  says so in its pre-meeting step 3 and in step 5's fallback. The battery's CO2 rows read the same as on the build.
 - **13:05 Part E: PG&E's data-center pipeline by stage, February 2025 to September 2026** (internal; Part A cites it
   as [E5]). From PG&E's quarterly earnings slides: 5,500 MW to 12,870 MW, of which 240 MW in construction in
   September 2026. The first stage fell from 3,600 MW (December 2025) to 650 MW (March 2026), then rose to 8,200 MW
