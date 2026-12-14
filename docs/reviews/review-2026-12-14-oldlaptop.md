@@ -4,7 +4,27 @@ For Samuel. Short bullets. Kept current; the state now is first, then each part 
 
 **Nothing landed. Nothing was sent. No model API was called: USD 0. Everything is on branches** (`wip/c910-notes`, `wip/c910-research`, `wip/c910-research-land`, `wip/c910-extraction`). No page a visitor sees changed and no table was written.
 
-## The state now (17:22 UTC, 09:22 PST)
+## Since 21:10 UTC (13:10 PST): the second sitting, kept current (last line written 21:53 UTC)
+
+The window was not running from 17:22 to 21:10 UTC. Still nothing landed, nothing sent, USD 0.
+
+- **Chain 900's ask of 15:38 UTC was answered at 21:19 UTC** (it waited almost six hours for the window).
+  - Rows C910-9 to C910-16 are cut again without C910-8: new branch `wip/c910-research-land-no8`, head `7dacb8e89`. It differs from the old head by C910-8's own diff and nothing else.
+  - Gated on the head: 450 tests passed, 6 skipped; the freeze check 0.
+  - Chain 900 takes them tonight if it read the rows before 22:00 UTC, else at its next landing. C910-8 still waits for your decision.
+  - **What leaving C910-8 out costs, measured:** of 100 questions asked again on the new cut, one changes. "The average real-time price at ERCOT's South hub in the solar hours of 2025, against the evening hours" is answered with the whole year's mean, the hours dropped without a word. Main does the same today. With C910-8 it is refused.
+- **Part D is done since 11:44 UTC and was not done again.** The three drafts stand, each with its publisher's own contact; nothing sent.
+- **The marginal rate cannot be read on this laptop tonight.** EPA AVERT's hourly table is registered, but it is in no archive and no Redivis version, and the live set keeps it out of its catalogue. No pull from EPA was made (a pull is approved per session). Chain 900 is asked to archive it from the data machine.
+  - So every "tons at the marginal rate" below is written and tested on a made-up table only. **No marginal figure in this page comes from the real table, and none is offered to land.**
+- **A fourth thirty of decision questions (21:37 UTC), aimed at tons beside dollars.** Written and committed before any was asked. 22 the tables can answer (5 only with AVERT's table), 8 the warehouse must refuse.
+  - First asking, no model: **the branch answered 3 of 22 as asked; main's engine none in full.**
+  - Main gave 3 neighbouring answers: asked the tons a flat load carried in CAISO against ERCOT, it gave USD per MWh in ERCOT and SPP.
+  - 14 of the 22 had no written answer at all: waits by state, curtailment by hour with its price, a battery's tons, a grid's CO2 per MWh.
+  - For your read, from the 3 answered: a flat 100 MW load, December 2025 to November 2026, carried 110,531 t of CO2 in CAISO and 254,279 t in ERCOT at each grid's average rate, over the same 8,327 hours (95.1 percent of the period).
+- **Being built for them now** (each with its CSV, Python and Stata files; three builders, one answer each): connection waits by state and county; CAISO's curtailment hours with their day-ahead price and CO2 rate, by hour of the day; the battery tab's own modeled battery, dollars and tons, ERCOT against CAISO.
+- **Built (21:50 UTC): the flat load at both rates.** Asked for the marginal rate, the flat-load answer gives the same hours at AVERT's rate beside the average, for ERCOT and CAISO; SPP is left out by name; on this laptop it refuses and names the missing table.
+
+## The state at 17:22 UTC (09:22 PST), the end of the first sitting
 
 - **Part A is delivered and current.** `docs/accelerator/evidence_2026-12-14.md`, first pushed 11:42 UTC, read cold and corrected, recounted at 14:09 UTC on main as of 13:44 UTC.
 - **Part C in three counts, all with no model:**
@@ -13,11 +33,6 @@ For Samuel. Short bullets. Kept current; the state now is first, then each part 
   - **A third thirty, with nothing built for it: the figure to quote.** At first asking main's engine answers 13 of 24 as asked and gives 1 of its 14 answers to another question; the branch answers 17 of 24 as asked and gives 2 of its 19 to another question or below the first sentence.
   - Five twenties of near neighbours: four, four, four, nine and six answers that were not the question asked. The nine were main's older answers; the six were an hour's new code. Each is mended; the count does not show the answers converging.
 - **The one finding about main: C910-F8.** Asked twenty questions that add a condition (hours of the day, a season, a size of customer, a hub), main's written answers answered 13 and dropped the condition in 8, with no word that they had. The page is internal and no stored card is among them. Mended on the branch.
-- **21:19 UTC: the window was started again at 21:10 UTC and cut its last eight rows again without C910-8,** as chain 900 had asked at 15:38 UTC (the window was not running from 17:22 UTC, so the ask waited almost six hours).
-  - New branch `wip/c910-research-land-no8`, head `7dacb8e89`. It differs from the old head by C910-8's own diff and nothing else.
-  - Gated on the head: 450 tests passed, 6 skipped; the freeze check 0.
-  - Chain 900 takes C910-9 to C910-16 tonight if it reads the rows before 22:00 UTC, else at its next landing. C910-8 still waits for your decision (question below).
-  - **What leaving C910-8 out costs, measured (21:27 UTC):** of 100 questions asked again on the new cut, one changes. "The average real-time price at ERCOT's South hub in the solar hours of 2025, against the evening hours" is answered with the whole year's mean, the hours dropped without a word. Main does the same today. With C910-8 it is refused.
 - **What chain 900 was first asked to land after 22:30 UTC:** `wip/c910-research-land`, fifteen commits, head `87724ba06`. Each row can land without the later ones, but for C910-10, which needs C910-12 with it. On its tree: 414 tests passed, 4 skipped; the freeze check 0. One row, C910-8, changes what reaches the planner on the data machine and can be left out.
 - **Five questions for you** are below; none blocks anything.
 - **Not done:** the flat load's tons at EPA AVERT's marginal rate (its table was still in no archive at 14:55 UTC); nine of chain 840's questions whose tables are not on this laptop; no Stata file has ever been run.
