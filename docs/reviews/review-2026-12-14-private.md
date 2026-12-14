@@ -1,0 +1,76 @@
+# Review, 14 December 2026: the private data path (chain 915, portable laptop)
+
+Branch `wip/c915-private-data`. Nothing is on main. Model spend: USD 0.
+
+## What you can do now
+
+- Type your own bills, meter intervals or rate terms into a folder on your machine, and set them beside public ERW tables there. The answer stays in that folder with the CSV, Python and Stata files that reproduce it.
+- How: [`docs/private_data.md`](../private_data.md), seven steps. Every rule: [`docs/methods/private_data.md`](../methods/private_data.md) and [`docs/methods/private_data_battery.md`](../methods/private_data_battery.md).
+- **No real bill, name, address or account number goes into the repository, a commit message, a log or a chat.** The workspace cannot be made inside the repository or OneDrive: the tool refuses.
+
+## Try it in five minutes, with made-up files
+
+On the portable laptop, in PowerShell, from `C:\Users\lossa\Documents\erw`. The first line is needed only until the branch lands.
+
+```
+$env:PYTHONPATH = "C:\Users\lossa\Documents\erw-c915\package\src"
+$f = "C:\Users\lossa\Documents\erw-c915\package\tests\fixtures\private"
+.venv\Scripts\python.exe -m erw.private init
+.venv\Scripts\python.exe -m erw.private add $f\fixture_bills.csv --label try --kind bills --state TX
+.venv\Scripts\python.exe -m erw.private pull eia_retail_electricity_prices --backend live
+.venv\Scripts\python.exe -m erw.private pull ercot_peak_premium_monthly --backend live
+.venv\Scripts\python.exe -m erw.private bills --label try
+```
+
+What you should see:
+
+- `init` prints `C:\Users\lossa\erw-private`.
+- `add` prints "Typed as series: private/private_try_bills.csv, 12 rows" and "Nothing was sent".
+- Each `pull` prints "Copied" with a row count. This is the only step that uses the network.
+- `bills` prints six bill rows, each with a retail price and a wholesale price, then "In sum", then "Nothing was sent". It names December 2026 as a month held in part and not used.
+- The bills are fixtures (invented). The prices beside them are the ERW's real public rows. So the answer is a demonstration, not a finding: do not quote it.
+- Then: airplane mode on, run the last line again. Same answer.
+- To clear it: `.venv\Scripts\python.exe -m erw.private add ... --replace` types over a table; deleting `C:\Users\lossa\erw-private` removes everything.
+
+## With your own bills
+
+- Type each bill as one row: `period_start,period_end,kwh,amount_usd`. Four columns, nothing else. Keep the file outside the repository.
+- Use your own label and your state. Outside Texas you get the retail side only (see below).
+- A refusal may quote the cell that did not fit. That is your figure on your screen. If you ask a session for help, describe the refusal; do not paste it.
+
+## What was built
+
+- `package/src/erw/private/`, nine files: the workspace, the typing, the check for entities and events, the copy of public tables, the two runs, the replication files, the seal, the command line.
+- Three steps kept apart. `add` opens no connection. `pull` takes a table's name and never opens your rows. A run is sealed.
+- The seal stops, before it happens: a connection, a second program, a write outside the workspace.
+- Tests: 109 in `package/tests/test_private_*.py` (108 pass, 1 skipped on Windows: a symbolic link this account may not make). `tests/test_session24003_private.py` runs them inside the landing gate.
+- Fixtures: `package/tests/fixtures/private/`, every file named `fixture_...` and saying so. A test fails if a figure of a fixture's answer appears in a document.
+
+## For your read
+
+- **The seal is not a sandbox.** It is a Python audit hook. It stops this code and pandas. It does not stop code written to evade it, or other programs on the machine. The documents say so. The stronger proof is airplane mode.
+- **Wholesale is Texas only.** The first plan named `cost_of_power_monthly`; it is "license needed", as are the all-grid hub tables. The only public monthly wholesale price is ERCOT's (`ercot_peak_premium_monthly`). For other states the column is empty and says why.
+- **The retail comparison is against a state average.** The answer says each time that a difference is not an overcharge or a saving.
+- **The battery run** is the customer battery tool's arithmetic with your terms and your meter's peak. A missing rate or size is refused; only the tool's own three starting values (4 hours, 21 days, 86 percent) can fall back, and the answer marks each.
+- **Two notes, not one.** Every file in `docs/methods` becomes a page a reviewer can open unless its name shuts it. So the path's note names no battery, and the battery run has `private_data_battery.md`, which the name shuts. A test holds both.
+- **One new address after landing:** `/data/methods/private_data`. No page links to it.
+- **Stata files are written, not run.** No Stata on this laptop. Each file says so.
+- **The utility download reader (Green Button) has not read a real export.** Only a fixture. Your first real file is its first test; the two-column form is the fallback.
+- **Run on Windows only.** The gate's Linux will be the first to run the symbolic-link case.
+- **One figure of fact in the how-to:** on 14 December 2026 the retail table's last month is September 2026 (read from the table).
+
+## Not done
+
+- The decision for a large load on a contract. The contract terms are typed and kept; no run reads them.
+- Bills with energy sent back to the grid, bills split across rates, gas, PDFs.
+- A refusal by the validator, the uploader and the loader of any file whose header says `License: private` (a second lock; question 3).
+- `docs/methods/packages.md` and `package/llms.txt` do not name `erw.private` yet (the first is the three packages' one specification; the second is generated).
+- No real bill was read by this chain, and none was asked for.
+
+## Questions (yes or no; the default holds after 24 hours)
+
+1. May the row land before the reviewers' freeze ends on 20 December? It changes no frozen file and no page; it adds the one address above. **Default: yes**, window 1 lands it when its own queue allows.
+2. A private events table may leave `source_url` empty (a contract has no public address), and so may a row of a private entities table. The warehouse's validator requires it. Keep the two differences? **Default: yes.**
+3. Should a later chain teach the validator, the uploader and the loader to refuse any file whose header says `License: private`? **Default: yes**, as a row for the data machine after 20 December.
+4. Should the standard gain an entity type for a customer's own site? **Default: no.** The label carries the site.
+5. Should a chain build a public monthly wholesale table for a second grid, so the wholesale column opens outside Texas? **Default: no**, until you name the grid.
