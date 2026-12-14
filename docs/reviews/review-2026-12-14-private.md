@@ -2,6 +2,8 @@
 
 Branch `wip/c915-private-data`. Nothing is on main. Model spend: USD 0.
 
+**The landing row is on the branch too, not on main** (the chain's rule: branches only). Window 1 does not see it in its own file. To read it: `git show origin/wip/c915-private-data:docs/state/landing_request_window1.md` (the last section, row C915-1). Question 4 below.
+
 ## What you can do now
 
 - Type your own bills, meter intervals or rate terms into a folder on your machine, and set them beside public ERW tables there. The answer stays in that folder with the CSV, Python and Stata files that reproduce it.
@@ -41,7 +43,7 @@ What you should see:
 ## What was built
 
 - `package/src/erw/private/`, eleven files: the workspace, the typing, the check for entities and events, the copy of public tables, the four runs (bills, battery, load, meter), the replication files, the seal, the command line.
-- Three steps kept apart. `add` opens no connection. `pull` takes a table's name and never opens your rows. A run is sealed.
+- Three steps kept apart. `add` opens no connection. `pull` takes a table's name and at most two dates, and never opens your rows. A run is sealed.
 - The seal stops, before it happens: a connection, a second program, a write outside the workspace (the Windows registry included), a call into a library through `ctypes`, a database opened.
 - **Two holes in the seal found and closed (13:34 and 13:40 UTC).** No run of the package used either; each was a way the seal let through. (1) On Windows, an asyncio loop made before the seal could open a new connection inside it: a test listener on this laptop received the bytes. The seal now stops any socket being made. (2) `shutil.copy2` and `Path.copy` copied a file out of a sealed workspace, by a Windows call the seal did not list. It is listed now.
 - So a sweep was written: 94 ways a Python process writes, changes or removes something on disk, each tried inside a seal and, where safe, again with none to show the try is real. On this laptop every one is stopped. Three things go through and the method note says so: a named memory map, a shared memory block, an anonymous pipe. None is a file or a connection.
@@ -61,9 +63,9 @@ What you should see:
 - **One new address after landing:** `/data/methods/private_data`. No page links to it.
 - **Stata files are written, not run.** No Stata on this laptop. Each file says so.
 - **The utility download reader (Green Button) has not read a real export.** Only a fixture. Your first real file is its first test; the two-column form is the fallback.
-- **Run on Windows only.** The gate's Linux will be the first to run the symbolic-link case.
-- **The whole suite did not finish on this laptop.** Claude Code stopped it for low memory with 17 of 46 processes ended, all OK (5,180 tests). It was not started again. In its place: the package's tests, the gate's own test, and the 57 other modules that read the method notes, the reviewer rule, the site's file lists and the landing files, all OK on the branch (799 tests with the gate's own). The rest is the gate's to run when window 1 lands the row.
-- **The landing row is C915-1**, the last section of `docs/state/landing_request_window1.md` on the branch.
+- **Run on Windows only.** The gate's Linux will be the first to run the symbolic-link case and the sweep. If a call of the sweep goes through a seal there, the gate fails: that is a way through on Linux this laptop could not see, to be closed, not skipped.
+- **The whole suite did not finish on this laptop.** Claude Code stopped it for low memory with 17 of 46 processes ended, all OK (5,180 tests). It was not started again. In its place, on the branch with main merged in: the package's eight test files, the gate's own test, the 57 other modules that read the method notes, the reviewer rule, the site's file lists and the landing files, and the eight test modules chain 900's second landing added or changed. All OK (1,078 tests beside the package's 349). The rest is the gate's to run when window 1 lands the row.
+- **The landing row is C915-1**, the last section of `docs/state/landing_request_window1.md` on the branch. Main moved five times during the chain; each time it was merged in and the row brought up. Twice another window had added to the end of that file: main's file was taken whole and this section put after it.
 - **One figure of fact in the how-to:** on 14 December 2026 the retail table's last month is September 2026 (read from the table).
 
 ## Not done
@@ -77,8 +79,8 @@ What you should see:
 
 ## Questions (yes or no; the default holds after 24 hours)
 
-1. May the row land before the reviewers' freeze ends on 20 December? It changes no frozen file and no page; it adds the one address above. **Default: yes**, window 1 lands it when its own queue allows.
+1. May the row land before the reviewers' freeze ends on 20 December? It changes no frozen file and no page; it adds the one address above. **Default: yes**, window 1 lands it when its own queue allows. Window 1 has to be told, or question 4 answered yes: the row is not in its file on main.
 2. A private events table may leave `source_url` empty (a contract has no public address), and so may a row of a private entities table. The warehouse's validator requires it. Keep the two differences? **Default: yes.**
 3. Should a later chain teach the validator, the uploader and the loader to refuse any file whose header says `License: private`? **Default: yes**, as a row for the data machine after 20 December.
-4. Should the standard gain an entity type for a customer's own site? **Default: no.** The label carries the site.
+4. Should a session put row C915-1's section on main as a documents-only commit, so that window 1's file holds it? This chain's rule was branches only, so it did not. **Default: no**; window 1 reads the row from the branch with the command at the top of this page.
 5. Should a chain build a public monthly wholesale table for a second grid, so the wholesale column opens outside Texas? **Default: no**, until you name the grid.
