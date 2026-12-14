@@ -143,3 +143,8 @@ AVOID = tuple(globals().get("AVOID", ())) + ("spend", "spent", "spending", "inve
 
 # chain 840 (window 2's row BW60): the question the refusal offers for this card, answered as typed (ASKS lists its choices)
 EXAMPLE = 'How much of the large load ERCOT has approved to energize was drawing power at its joint peak, in the latest report and a year before?'
+
+
+# chain 910 (session 23018, the fourth twenty's p18): "how much of the large load ... is data centers" was given the share drawing power
+AVOID = tuple(globals().get("AVOID", ())) + ("is data center", "are data center", "is datacenter", "are datacenter", "from data center", "crypto",
+                                             "bitcoin", "by type", "by kind", "by customer")
