@@ -252,19 +252,62 @@ def test_inside_a_seal_no_pipe_or_socket_is_reached_through_windows_overlapped_c
     assert seen == []                # the reason for the refusal below: the call raises no audit event to stop it by
     held = {n: getattr(_overlapped, n) for n in ("ConnectPipe", "Overlapped", "WSAConnect", "BindLocal")}
     with sealed(tmp_path):
-        with pytest.raises(PrivateRunLeak, match="overlapped calls"):
+        with pytest.raises(PrivateRunLeak, match=r"raises no audit event for the seal to read \(_overlapped\."):
             _overlapped.ConnectPipe(name)
-        with pytest.raises(PrivateRunLeak, match="overlapped calls"):
+        with pytest.raises(PrivateRunLeak, match=r"raises no audit event for the seal to read \(_overlapped\."):
             _overlapped.Overlapped(0)
-        with pytest.raises(PrivateRunLeak, match="overlapped calls"):
+        with pytest.raises(PrivateRunLeak, match=r"raises no audit event for the seal to read \(_overlapped\."):
             _overlapped.WSAConnect(0, ("127.0.0.1", 9))
-        with pytest.raises(PrivateRunLeak, match="overlapped calls"):
+        with pytest.raises(PrivateRunLeak, match=r"raises no audit event for the seal to read \(_overlapped\."):
             _overlapped.BindLocal(0, socket.AF_INET)
     assert {n: getattr(_overlapped, n) for n in held} == held  # put back when the seal closes
     with pytest.raises(RuntimeError):
         with sealed(tmp_path):
             raise RuntimeError("the run failed")
     assert {n: getattr(_overlapped, n) for n in held} == held  # and when the run fails
+
+
+def test_a_call_that_raises_no_audit_event_is_replaced_by_a_refusal_while_a_seal_is_open(tmp_path, monkeypatch):
+    """The way the seal stops what the hook cannot see, held here on a module made up for the test, so that the
+    same holds on a system whose own such modules (dbm.gnu, readline, os.mkfifo) this machine does not have."""
+    import types
+
+    import erw.private.seal as seal_module
+
+    outside = tmp_path / "outside.txt"
+    fake = types.ModuleType("erw_private_test_made_up_module")
+    fake.write_out = lambda: outside.write_bytes(b"made up")
+    fake.harmless = lambda: "read only"
+    monkeypatch.setitem(sys.modules, fake.__name__, fake)
+    monkeypatch.setattr(seal_module, "PAST_THE_HOOK", seal_module.PAST_THE_HOOK + (
+        (fake.__name__, ("write_out", "a_name_it_does_not_have")), ("a_module_that_is_nowhere", ("open",))))
+    real = fake.write_out
+    ws = tmp_path / "ws"
+    ws.mkdir()
+    with sealed(ws):
+        with pytest.raises(PrivateRunLeak, match=r"\(erw_private_test_made_up_module.write_out\)"):
+            fake.write_out()
+        assert fake.harmless() == "read only"
+    assert fake.write_out is real and not outside.exists()
+    with pytest.raises(RuntimeError):
+        with sealed(ws):
+            raise RuntimeError("the run failed")
+    assert fake.write_out is real                             # put back when the run fails, too
+    # this system's own: a database of dbm is refused by its name, before any file is made
+    import dbm
+    import shelve
+
+    opened = dbm.open
+    with sealed(ws):
+        with pytest.raises(PrivateRunLeak, match=r"\(dbm.open\)"):
+            dbm.open(str(tmp_path / "db"), "c")
+        with pytest.raises(PrivateRunLeak, match=r"\(dbm.open\)"):
+            shelve.open(str(ws / "shelf"))                    # in the workspace too: no database is opened
+        if hasattr(os, "mkfifo"):
+            with pytest.raises(PrivateRunLeak, match=r"\(os.mkfifo\)"):
+                os.mkfifo(str(tmp_path / "fifo"))
+    assert dbm.open is opened
+    assert sorted(p.name for p in tmp_path.iterdir()) == ["ws"] and list(ws.iterdir()) == []
 
 
 def test_inside_a_seal_no_database_is_opened_even_in_the_workspace(tmp_path):
