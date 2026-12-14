@@ -85,9 +85,36 @@ def _not_read(question):
                      "intervals and hours above a level named in dollars, or below zero")
 
 
+# chain 910 (session 23046): "the summer of 2025" is read as June, July and August of that year, whole, in Central prevailing time, as the
+# CAISO hub answer reads it since session 23039, and the card says so each time. One season only: a winter straddles two years and the
+# question does not say which, so winter, spring and autumn are refused by name here (and by the engine's list of conditions, where it is)
+SUMMER_MONTHS = (6, 7, 8)
+SUMMER_WORDS = "June, July and August"
+CONDITIONS_READ = (r"\bsummers?\b",)
+
+
+def summer_asked(question):
+    q = " " + re.sub(r"\s+", " ", re.sub(r"[^a-z0-9 ]+", " ", (question or "").lower())) + " "
+    other = re.search(r" (winter|spring|autumn)s? ", q)
+    if other:
+        raise NoData(f"the question names a season this answer does not read ({other.group(1)}); it reads a whole month or year, or the summer of a "
+                     f"year named, as {SUMMER_WORDS} of that year")
+    if not re.search(r" summers? ", q):
+        return False
+    if re.search(r" (?:last|this|next|past|each|every) summers? | summers (?:of|since|from) | summer (?:peak|months? of (?!june)) ", q):
+        raise NoData("the question names a summer this answer does not read (last, this, each summer, or a part of one); it reads the summer of a year "
+                     f"named, as {SUMMER_WORDS} of that year")
+    return True
+
+
 def compute(in_dir=None, question=None):
     _not_read(question)
+    summer = summer_asked(question)
     hub, named, month, year, lead = read_question(question)
+    if summer and month:
+        raise NoData(f"the question names a summer and a month; this answer reads one month, one year, or the summer of a year as {SUMMER_WORDS}")
+    if summer and not year:
+        raise NoData(f"the question names a summer and no year; this answer reads the summer of a year named, as {SUMMER_WORDS} of that year")
     d = read_table("ercot_all_hub_prices_history", in_dir, usecols=["entity", "variable", "ts_utc", "value", "retrieved_at"],
                    keep=lambda c: c["entity"] == f"ercot:{hub}")
     if d.empty:
@@ -101,15 +128,29 @@ def compute(in_dir=None, question=None):
         b = pd.Timestamp((p + 1).start_time).tz_localize(TZ)
         return a, b
 
-    def whole(p):
-        a, b = span(p)
+    def whole_between(a, b):
         hours = (b - a) / pd.Timedelta(hours=1)
         nd = ((dam["local"] >= a) & (dam["local"] < b)).sum()
         nr = ((rtm["local"] >= a) & (rtm["local"] < b)).sum()
         return nd >= 0.99 * hours and nr >= 0.99 * hours * 4, int(nd), int(nr), int(hours)
 
+    def whole(p):
+        return whole_between(*span(p))
+
     newest = min(dam["local"].max(), rtm["local"].max())
-    if month or year:
+    per = None
+    if summer:      # session 23046: the season's own hours are what must be held
+        a = pd.Timestamp(f"{year}-{SUMMER_MONTHS[0]:02d}-01", tz=TZ)
+        b = pd.Timestamp(f"{year}-{SUMMER_MONTHS[-1] + 1:02d}-01", tz=TZ)
+        if b > newest:
+            raise NoData(f"the summer of {year} ({SUMMER_WORDS}) is not over in the table (its newest interval held is "
+                         f"{newest.strftime('%Y-%m-%d %H:%M')} Central)")
+        ok, nd, nr, hours = whole_between(a, b)
+        if not ok:
+            raise NoData(f"the table holds {nd:,} day-ahead hours and {nr:,} real-time intervals of the {hours:,} hours of {SUMMER_WORDS} {year}, "
+                         "under 99 percent")
+        kind = f"the summer of the year named, read as {SUMMER_WORDS}"
+    elif month or year:
         per = pd.Period(month, "M") if month else pd.Period(year, "Y")
         if span(per)[1] > newest:
             raise NoData(f"{per.strftime('%B %Y') if month else year} is not over in the table (its newest interval held is {newest.strftime('%Y-%m-%d %H:%M')} Central)")
@@ -124,9 +165,12 @@ def compute(in_dir=None, question=None):
             if per.year < 2015:
                 raise NoData("the table holds no whole month")
         kind = "no period was named: the latest whole month held"
-    a, b = span(per)
-    is_month = per.freqstr.startswith("M")
-    label = per.strftime("%B %Y") if is_month else str(per.year)
+    if summer:
+        is_month, label = False, f"the summer of {year} ({SUMMER_WORDS})"
+    else:
+        a, b = span(per)
+        is_month = per.freqstr.startswith("M")
+        label = per.strftime("%B %Y") if is_month else str(per.year)
     rows = []
     for var, g in (("dam", dam), ("rtm", rtm)):
         g = g[(g["local"] >= a) & (g["local"] < b)].sort_values("t")
