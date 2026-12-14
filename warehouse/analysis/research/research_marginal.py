@@ -17,6 +17,8 @@ for emissions accounting". Only ERCOT (avert:texas) and CAISO (avert:california)
 name.
 """
 
+import re
+
 import pandas as pd
 
 from research_common import NoData, read_table
@@ -36,7 +38,7 @@ _cache = {}
 
 def asked(question):
     """True when the question asks for a marginal rate (the word, or "both rates")."""
-    w = " " + " ".join((question or "").lower().replace("-", " ").split()) + " "
+    w = " " + " ".join(re.sub(r"[^a-z0-9]+", " ", (question or "").lower()).split()) + " "
     return " marginal" in w or " both rates " in w or " two rates " in w or " each rate " in w
 
 
@@ -54,8 +56,12 @@ def profile(grid, in_dir=None):
     if key in _cache:
         return _cache[key]
     entity = REGION[grid]
-    d = read_table(TABLE, in_dir, usecols=["entity", "variable", "ts_utc", "value", "retrieved_at"],
-                   keep=lambda c: (c["entity"] == entity) & (c["variable"] == VARIABLE) & (c["value"] != ""))
+    try:
+        d = read_table(TABLE, in_dir, usecols=["entity", "variable", "ts_utc", "value", "retrieved_at"],
+                       keep=lambda c: (c["entity"] == entity) & (c["variable"] == VARIABLE) & (c["value"] != ""))
+    except NoData:      # the table's file is not in the folder: said as what it means for the question, and without the folder's path
+        raise NoData(f"the marginal rate is read from EPA AVERT's hourly table ({TABLE}), and that table is not on this machine; "
+                     "the tons at the grid's average rate can be asked for without it") from None
     d = d.drop_duplicates("ts_utc", keep="last")
     if d.empty:
         raise NoData(f"{TABLE} holds no row of {entity} ({VARIABLE})")
