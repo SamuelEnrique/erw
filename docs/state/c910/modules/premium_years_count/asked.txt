@@ -1,0 +1,96 @@
+====================================================================================================
+l02 | In how many of the last five whole years was the Texas evening premium above 10 dollars per MWh?
+log: research: premium_years_count picked (its words: premium, texas, evening, how many) || research: the Python file printed 5 numbers, all matched; Stata not run here (no Stata on this machine)
+id: premium_years_count | answers: In how many of the 5 whole years from 2021 to 2025 was the Texas evening price premium above USD 10.00 per MWh?
+sentence: The Texas evening premium was above USD 10.00 per MWh in 2 of the 5 whole years from 2021 to 2025: 2022, 2025
+why: Year by year, USD per MWh: 2021 2.98; 2022 13.68; 2023 5.68; 2024 8.29; 2025 13.65. The highest was 2022 and the lowest 2021. The premium is the ERW's ERCOT peak premium at the bus average (HB_BUSAVG): the median real-time price of the evening peak window less the median of the midday window, each year's 15-minute intervals in Central time, all of them held (docs/methods/ercot_peak_premium.md). It is a difference of two medians, not what a battery earned, and a count of past years is not a forecast of the next.
+numbers: {"years": 5, "first_year": 2021, "last_year": 2025, "level_usd_mwh": 10.0, "way": "above", "years_counted": 2, "highest_year": 2022, "highest_usd_mwh": 13.68, "lowest_year": 2021, "lowest_usd_mwh": 2.975, "latest_usd_mwh": 13.65}
+python all matched: True | 5 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "ercot_peak_premium_annual", "publisher": "ERCOT", "license": "public", "read": "2026-09-29"}
+seconds: 0.8
+====================================================================================================
+w2 | How many of the past five years saw ERCOT's evening peak premium over $10 per MWh?
+log: research: premium_years_count picked (its words: premium, texas, evening, how many) || research: the Python file printed 5 numbers, all matched; Stata not run here (no Stata on this machine)
+id: premium_years_count | answers: In how many of the 5 whole years from 2021 to 2025 was the Texas evening price premium above USD 10.00 per MWh?
+sentence: The Texas evening premium was above USD 10.00 per MWh in 2 of the 5 whole years from 2021 to 2025: 2022, 2025
+why: Year by year, USD per MWh: 2021 2.98; 2022 13.68; 2023 5.68; 2024 8.29; 2025 13.65. The highest was 2022 and the lowest 2021. The premium is the ERW's ERCOT peak premium at the bus average (HB_BUSAVG): the median real-time price of the evening peak window less the median of the midday window, each year's 15-minute intervals in Central time, all of them held (docs/methods/ercot_peak_premium.md). It is a difference of two medians, not what a battery earned, and a count of past years is not a forecast of the next.
+numbers: {"years": 5, "first_year": 2021, "last_year": 2025, "level_usd_mwh": 10.0, "way": "above", "years_counted": 2, "highest_year": 2022, "highest_usd_mwh": 13.68, "lowest_year": 2021, "lowest_usd_mwh": 2.975, "latest_usd_mwh": 13.65}
+python all matched: True | 5 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "ercot_peak_premium_annual", "publisher": "ERCOT", "license": "public", "read": "2026-09-29"}
+seconds: 0.7
+====================================================================================================
+w3 | Texas evening price premium: in how many of the last 5 years was it more than 10 USD per MWh?
+log: research: premium_years_count picked (its words: premium, texas, evening, how many) || research: the Python file printed 5 numbers, all matched; Stata not run here (no Stata on this machine)
+id: premium_years_count | answers: In how many of the 5 whole years from 2021 to 2025 was the Texas evening price premium above USD 10.00 per MWh?
+sentence: The Texas evening premium was above USD 10.00 per MWh in 2 of the 5 whole years from 2021 to 2025: 2022, 2025
+why: Year by year, USD per MWh: 2021 2.98; 2022 13.68; 2023 5.68; 2024 8.29; 2025 13.65. The highest was 2022 and the lowest 2021. The premium is the ERW's ERCOT peak premium at the bus average (HB_BUSAVG): the median real-time price of the evening peak window less the median of the midday window, each year's 15-minute intervals in Central time, all of them held (docs/methods/ercot_peak_premium.md). It is a difference of two medians, not what a battery earned, and a count of past years is not a forecast of the next.
+numbers: {"years": 5, "first_year": 2021, "last_year": 2025, "level_usd_mwh": 10.0, "way": "above", "years_counted": 2, "highest_year": 2022, "highest_usd_mwh": 13.68, "lowest_year": 2021, "lowest_usd_mwh": 2.975, "latest_usd_mwh": 13.65}
+python all matched: True | 5 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "ercot_peak_premium_annual", "publisher": "ERCOT", "license": "public", "read": "2026-09-29"}
+seconds: 0.7
+====================================================================================================
+since | In how many years since 2019 was the Texas evening premium below 5 dollars per MWh?
+log: research: premium_years_count picked (its words: premium, texas, evening, how many) || research: the Python file printed 5 numbers, all matched; Stata not run here (no Stata on this machine)
+id: premium_years_count | answers: In how many of the 7 whole years from 2019 to 2025 was the Texas evening price premium below USD 5.00 per MWh?
+sentence: The Texas evening premium was below USD 5.00 per MWh in 3 of the 7 whole years from 2019 to 2025: 2019, 2020, 2021
+why: Year by year, USD per MWh: 2019 0.52; 2020 0.62; 2021 2.98; 2022 13.68; 2023 5.68; 2024 8.29; 2025 13.65. The highest was 2022 and the lowest 2019. The premium is the ERW's ERCOT peak premium at the bus average (HB_BUSAVG): the median real-time price of the evening peak window less the median of the midday window, each year's 15-minute intervals in Central time, all of them held (docs/methods/ercot_peak_premium.md). It is a difference of two medians, not what a battery earned, and a count of past years is not a forecast of the next.
+numbers: {"years": 7, "first_year": 2019, "last_year": 2025, "level_usd_mwh": 5.0, "way": "below", "years_counted": 3, "highest_year": 2022, "highest_usd_mwh": 13.68, "lowest_year": 2019, "lowest_usd_mwh": 0.515, "latest_usd_mwh": 13.65}
+python all matched: True | 5 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "ercot_peak_premium_annual", "publisher": "ERCOT", "license": "public", "read": "2026-09-29"}
+seconds: 0.8
+====================================================================================================
+ten | In how many of the last ten years was the Texas evening premium above 10 dollars per MWh?
+log: research: premium_years_count picked (its words: premium, texas, evening, how many) || research: the Python file printed 5 numbers, all matched; Stata not run here (no Stata on this machine)
+id: premium_years_count | answers: In how many of the 10 whole years from 2016 to 2025 was the Texas evening price premium above USD 10.00 per MWh?
+sentence: The Texas evening premium was above USD 10.00 per MWh in 2 of the 10 whole years from 2016 to 2025: 2022, 2025
+why: Year by year, USD per MWh: 2016 0.07; 2017 0.42; 2018 0.25; 2019 0.52; 2020 0.62; 2021 2.98; 2022 13.68; 2023 5.68; 2024 8.29; 2025 13.65. The highest was 2022 and the lowest 2016. The premium is the ERW's ERCOT peak premium at the bus average (HB_BUSAVG): the median real-time price of the evening peak window less the median of the midday window, each year's 15-minute intervals in Central time, all of them held (docs/methods/ercot_peak_premium.md). It is a difference of two medians, not what a battery earned, and a count of past years is not a forecast of the next.
+numbers: {"years": 10, "first_year": 2016, "last_year": 2025, "level_usd_mwh": 10.0, "way": "above", "years_counted": 2, "highest_year": 2022, "highest_usd_mwh": 13.68, "lowest_year": 2016, "lowest_usd_mwh": 0.065, "latest_usd_mwh": 13.65}
+python all matched: True | 5 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "ercot_peak_premium_annual", "publisher": "ERCOT", "license": "public", "read": "2026-09-29"}
+seconds: 0.8
+====================================================================================================
+r1 | In how many of the last five years was the evening premium in New York above 10 dollars per MWh?
+log: research: not answered (held: ['NYISO'])
+REFUSED: The warehouse cannot answer this honestly: it names NYISO, whose data the ERW holds only under a license it does not have (the publisher's terms ask for written permission, and none is recorded), so no figure of it is shown.
+seconds: 0.0
+====================================================================================================
+r2 | In how many of the last five years was the California evening premium above 10 dollars per MWh?
+log: research: not answered (none: [])
+REFUSED: The warehouse holds no table that answers this question as it is asked.
+seconds: 0.0
+====================================================================================================
+r3 | In how many of the last five years was the Texas evening premium high?
+log: research: premium_years_count picked (its words: premium, texas, evening, how many) || research: premium_years_count not answered (the question names no level in dollars per MWh with above or below; this answer counts the years above or below a level)
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question names no level in dollars per MWh with above or below; this answer counts the years above or below a level.
+seconds: 0.0
+====================================================================================================
+r4 | In how many of the last twenty years was the Texas evening premium above 10 dollars per MWh?
+log: research: premium_years_count picked (its words: premium, texas, evening, how many) || research: premium_years_count not answered (the question names a span of years this answer does not read; it counts over the last two to twelve whole years, or the years since one named)
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question names a span of years this answer does not read; it counts over the last two to twelve whole years, or the years since one named.
+seconds: 0.0
+====================================================================================================
+r5 | In how many of the next five years will the Texas evening premium be above 10 dollars per MWh?
+log: research: not answered (none: ['the ERW answers from what was published, not forecasts'])
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the ERW answers from what was published, not forecasts.
+seconds: 0.0
+====================================================================================================
+keep1 | How far did the Texas evening price premium move from 2019 to 2025?
+log: research: premium_years picked (its words: premium, texas, evening) || research: the Python file printed 3 numbers, all matched; Stata not run here (no Stata on this machine)
+id: premium_years | answers: How far did the Texas evening price premium move from 2019 to 2025?
+sentence: The Texas evening premium rose from USD 0.52 per MWh in 2019 to USD 13.65 in 2025, USD 13.13 more (+2,550.5%)
+why: The ERW's ERCOT peak premium at the bus average (HB_BUSAVG): the median real-time price of the evening peak window less the median of the midday window, each year's 15-minute intervals in Central time, all of them held (docs/methods/ercot_peak_premium.md). The bus average is not the hub average.
+numbers: {"year_a": 2019, "premium_a": 0.515, "year_b": 2025, "premium_b": 13.65, "change_usd": 13.135, "change_pct": 2550.485437}
+python all matched: True | 3 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "ercot_peak_premium_annual", "publisher": "ERCOT", "license": "public", "read": "2026-09-29"}
+seconds: 0.8
+====================================================================================================
+keep2 | How far has the evening price premium in Texas fallen as batteries were added, year by year?
+log: research: premium_batteries_texas picked (its words: premium, texas, batter) || research: the Python file printed 7 numbers, all matched; Stata not run here (no Stata on this machine)
+id: premium_batteries_texas | answers: How far has the evening price premium in Texas moved as batteries were added, year by year?
+sentence: The Texas evening premium rose from USD 0.52 per MWh in 2019 to USD 13.65 in 2025, while ERCOT's battery power in operation grew from 114 MW to 13,909 MW; its highest year was 2022, at USD 13.68
+why: The premium is the median real-time price at ERCOT's bus average (HB_BUSAVG) from 16:00 to 21:00, less the median from 12:00 to 16:00, for each year. It did not fall as batteries were added: it was USD 0.52 in 2019, the first year the fleet held 100 MW or more, and USD 13.65 in 2025, a change of USD 13.13. The two series are set side by side; nothing here says one moved the other. So far in 2026 it is USD 13.92, with 19,605 MW in operation at the end of 2026-10 (a partial year).
+numbers: {"last_full_year": 2025, "premium_last": 13.65, "battery_last": 13909.3, "premium_peak_year": 2022, "premium_peak": 13.68, "change_from_peak": -0.03, "first_fleet_year": 2019, "premium_first_fleet": 0.515, "battery_first_fleet": 114.2, "change_from_first_fleet": 13.135, "partial_year": 2026, "premium_partial": 13.92, "battery_partial": 19604.9, "battery_partial_month": "2026-10"}
+python all matched: True | 7 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "ercot_peak_premium_annual", "publisher": "ERCOT", "license": "public", "read": "2026-12-12"}
+table: {"table": "storage_buildout_monthly", "publisher": "EIA", "license": "public", "read": "2026-12-13"}
+seconds: 1.6

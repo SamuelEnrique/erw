@@ -1,0 +1,389 @@
+{
+ "id": "premium_batteries_texas",
+ "card_id": "premium_batteries_texas",
+ "kind": "visual",
+ "params": {
+  "question": "How far has the evening price premium in Texas fallen as batteries were added, year by year?"
+ },
+ "inputs_words": {
+  "question": "How far has the evening price premium in Texas fallen as batteries were added, year by year?"
+ },
+ "numbers": {
+  "last_full_year": 2025,
+  "premium_last": 13.65,
+  "battery_last": 13909.3,
+  "premium_peak_year": 2022,
+  "premium_peak": 13.68,
+  "change_from_peak": -0.03,
+  "first_fleet_year": 2019,
+  "premium_first_fleet": 0.515,
+  "battery_first_fleet": 114.2,
+  "change_from_first_fleet": 13.135,
+  "partial_year": 2026,
+  "premium_partial": 13.92,
+  "battery_partial": 19604.9,
+  "battery_partial_month": "2026-10"
+ },
+ "tables": [
+  "ercot_peak_premium_annual",
+  "storage_buildout_monthly"
+ ],
+ "computed_at": "2026-12-14T12:01:51Z",
+ "method": "https://github.com/SamuelEnrique/erw/blob/main/docs/methods/research_typed_questions.md",
+ "question": "How far has the evening price premium in Texas fallen as batteries were added, year by year?",
+ "source_line": "Source: ERCOT, ERW table ercot_peak_premium_annual, read 2026-12-12; EIA, ERW table storage_buildout_monthly, read 2026-12-13.",
+ "footnote": "Rows behind it: ercot_peak_premium_annual (ERCOT; license public; read 2026-12-12); storage_buildout_monthly (EIA; license public; read 2026-12-13). 12 rows in the CSV. The premium is the ERCOT peak premium method's `peak_minus_midday_median` at ERCOT's bus average (HB_BUSAVG, its average over the hubs' buses, not the hub average HB_HUBAVG): the median real-time price from 16:00 to 21:00 local, less the median from 12:00 to 16:00, for each ERCOT operating year (ercot_peak_premium_annual). The battery fleet is ERCOT's battery power in operation at each year's end, from EIA-860M (storage_buildout_monthly, iso:ercot, battery_operating_mw, December; for the current year the latest month held). Each full year is a row; the current year is a row marked partial. Nothing is fitted: the two series are set side by side, and no cause is written.",
+ "csv_header": [
+  "Energy Research Warehouse (ERW): Research, THE TEXAS EVENING PREMIUM AND THE BATTERY FLEET",
+  "The question as typed: How far has the evening price premium in Texas fallen as batteries were added, year by year?",
+  "Computed 2026-12-14T12:01:51Z by warehouse/analysis/research/q_premium_batteries.py; method /data/methods/research_typed_questions on the ERW site",
+  "Table ercot_peak_premium_annual: publisher ERCOT; license public; read 2026-12-12",
+  "Table storage_buildout_monthly: publisher EIA; license public; read 2026-12-13",
+  "Each row names its table and the day its figures were read (the retrieved_at of the rows behind it)."
+ ],
+ "csv_sha256": "d0fe633fe961d26f4e9648c2087065a8a172ec30d6c320ef61d049881e327c91",
+ "title": "THE TEXAS EVENING PREMIUM AND THE BATTERY FLEET",
+ "subtitle": "The Texas evening premium rose from USD 0.52 per MWh in 2019 to USD 13.65 in 2025, while ERCOT's battery power in operation grew from 114 MW to 13,909 MW; its highest year was 2022, at USD 13.68",
+ "why": "The premium is the median real-time price at ERCOT's bus average (HB_BUSAVG) from 16:00 to 21:00, less the median from 12:00 to 16:00, for each year. It did not fall as batteries were added: it was USD 0.52 in 2019, the first year the fleet held 100 MW or more, and USD 13.65 in 2025, a change of USD 13.13. The two series are set side by side; nothing here says one moved the other. So far in 2026 it is USD 13.92, with 19,605 MW in operation at the end of 2026-10 (a partial year).",
+ "chart": {
+  "kind": "lines",
+  "x": [
+   "2015",
+   "2016",
+   "2017",
+   "2018",
+   "2019",
+   "2020",
+   "2021",
+   "2022",
+   "2023",
+   "2024",
+   "2025",
+   "2026*"
+  ],
+  "x_label": "ERCOT operating year (* partial)",
+  "series": [
+   {
+    "name": "Evening premium, USD/MWh (peak median less midday median)",
+    "type": "line",
+    "unit": "USD/MWh",
+    "values": [
+     -0.14,
+     0.065,
+     0.42,
+     0.25,
+     0.515,
+     0.625,
+     2.975,
+     13.68,
+     5.685,
+     8.285,
+     13.65,
+     13.92
+    ]
+   },
+   {
+    "name": "Battery power in operation at the year's end, GW",
+    "type": "line",
+    "unit": "GW",
+    "values": [
+     0.04,
+     0.041,
+     0.073,
+     0.094,
+     0.114,
+     0.225,
+     0.83,
+     2.138,
+     4.178,
+     8.294,
+     13.909,
+     19.605
+    ]
+   }
+  ],
+  "y_left_label": "USD/MWh and GW",
+  "decimals": 2
+ },
+ "callouts": [
+  {
+   "label": "Evening premium",
+   "before": {
+    "period": "2019",
+    "text": "USD 0.52"
+   },
+   "after": {
+    "period": "2025",
+    "text": "USD 13.65"
+   },
+   "unit": "per MWh"
+  },
+  {
+   "label": "Battery power in operation",
+   "before": {
+    "period": "2019",
+    "text": "114 MW"
+   },
+   "after": {
+    "period": "2025",
+    "text": "13,909 MW"
+   },
+   "unit": ""
+  },
+  {
+   "label": "Highest premium",
+   "before": {
+    "period": "2022",
+    "text": "USD 13.68"
+   },
+   "after": {
+    "period": "2025",
+    "text": "USD 13.65"
+   },
+   "unit": "per MWh"
+  }
+ ],
+ "answers": "How far has the evening price premium in Texas moved as batteries were added, year by year?",
+ "table_lines": [
+  {
+   "table": "ercot_peak_premium_annual",
+   "publisher": "ERCOT",
+   "license": "public",
+   "read": "2026-12-12"
+  },
+  {
+   "table": "storage_buildout_monthly",
+   "publisher": "EIA",
+   "license": "public",
+   "read": "2026-12-13"
+  }
+ ],
+ "rows": [
+  {
+   "year": 2015,
+   "partial": 0,
+   "premium_usd_mwh": -0.14,
+   "intervals": 35040,
+   "battery_mw": 40.0,
+   "battery_month": "2015-12",
+   "premium_table": "ercot_peak_premium_annual",
+   "premium_variable": "ercot:HB_BUSAVG peak_minus_midday_median",
+   "premium_read": "2026-09-29T00:57:34Z",
+   "battery_table": "storage_buildout_monthly",
+   "battery_variable": "iso:ercot battery_operating_mw",
+   "battery_read": "2026-12-04T15:12:12Z"
+  },
+  {
+   "year": 2016,
+   "partial": 0,
+   "premium_usd_mwh": 0.065,
+   "intervals": 35136,
+   "battery_mw": 41.0,
+   "battery_month": "2016-12",
+   "premium_table": "ercot_peak_premium_annual",
+   "premium_variable": "ercot:HB_BUSAVG peak_minus_midday_median",
+   "premium_read": "2026-09-29T00:57:34Z",
+   "battery_table": "storage_buildout_monthly",
+   "battery_variable": "iso:ercot battery_operating_mw",
+   "battery_read": "2026-12-04T15:12:12Z"
+  },
+  {
+   "year": 2017,
+   "partial": 0,
+   "premium_usd_mwh": 0.42,
+   "intervals": 35040,
+   "battery_mw": 73.0,
+   "battery_month": "2017-12",
+   "premium_table": "ercot_peak_premium_annual",
+   "premium_variable": "ercot:HB_BUSAVG peak_minus_midday_median",
+   "premium_read": "2026-09-29T00:57:34Z",
+   "battery_table": "storage_buildout_monthly",
+   "battery_variable": "iso:ercot battery_operating_mw",
+   "battery_read": "2026-12-04T15:12:12Z"
+  },
+  {
+   "year": 2018,
+   "partial": 0,
+   "premium_usd_mwh": 0.25,
+   "intervals": 35040,
+   "battery_mw": 94.3,
+   "battery_month": "2018-12",
+   "premium_table": "ercot_peak_premium_annual",
+   "premium_variable": "ercot:HB_BUSAVG peak_minus_midday_median",
+   "premium_read": "2026-09-29T00:57:34Z",
+   "battery_table": "storage_buildout_monthly",
+   "battery_variable": "iso:ercot battery_operating_mw",
+   "battery_read": "2026-12-04T15:12:12Z"
+  },
+  {
+   "year": 2019,
+   "partial": 0,
+   "premium_usd_mwh": 0.515,
+   "intervals": 35040,
+   "battery_mw": 114.2,
+   "battery_month": "2019-12",
+   "premium_table": "ercot_peak_premium_annual",
+   "premium_variable": "ercot:HB_BUSAVG peak_minus_midday_median",
+   "premium_read": "2026-09-29T00:57:34Z",
+   "battery_table": "storage_buildout_monthly",
+   "battery_variable": "iso:ercot battery_operating_mw",
+   "battery_read": "2026-12-04T15:12:12Z"
+  },
+  {
+   "year": 2020,
+   "partial": 0,
+   "premium_usd_mwh": 0.625,
+   "intervals": 35136,
+   "battery_mw": 225.4,
+   "battery_month": "2020-12",
+   "premium_table": "ercot_peak_premium_annual",
+   "premium_variable": "ercot:HB_BUSAVG peak_minus_midday_median",
+   "premium_read": "2026-09-29T00:57:34Z",
+   "battery_table": "storage_buildout_monthly",
+   "battery_variable": "iso:ercot battery_operating_mw",
+   "battery_read": "2026-12-04T15:12:12Z"
+  },
+  {
+   "year": 2021,
+   "partial": 0,
+   "premium_usd_mwh": 2.975,
+   "intervals": 35040,
+   "battery_mw": 829.9,
+   "battery_month": "2021-12",
+   "premium_table": "ercot_peak_premium_annual",
+   "premium_variable": "ercot:HB_BUSAVG peak_minus_midday_median",
+   "premium_read": "2026-09-29T00:57:34Z",
+   "battery_table": "storage_buildout_monthly",
+   "battery_variable": "iso:ercot battery_operating_mw",
+   "battery_read": "2026-12-04T15:12:12Z"
+  },
+  {
+   "year": 2022,
+   "partial": 0,
+   "premium_usd_mwh": 13.68,
+   "intervals": 35040,
+   "battery_mw": 2138.0,
+   "battery_month": "2022-12",
+   "premium_table": "ercot_peak_premium_annual",
+   "premium_variable": "ercot:HB_BUSAVG peak_minus_midday_median",
+   "premium_read": "2026-09-29T00:57:34Z",
+   "battery_table": "storage_buildout_monthly",
+   "battery_variable": "iso:ercot battery_operating_mw",
+   "battery_read": "2026-12-04T15:12:12Z"
+  },
+  {
+   "year": 2023,
+   "partial": 0,
+   "premium_usd_mwh": 5.685,
+   "intervals": 35040,
+   "battery_mw": 4177.5,
+   "battery_month": "2023-12",
+   "premium_table": "ercot_peak_premium_annual",
+   "premium_variable": "ercot:HB_BUSAVG peak_minus_midday_median",
+   "premium_read": "2026-09-29T00:57:34Z",
+   "battery_table": "storage_buildout_monthly",
+   "battery_variable": "iso:ercot battery_operating_mw",
+   "battery_read": "2026-12-04T15:12:12Z"
+  },
+  {
+   "year": 2024,
+   "partial": 0,
+   "premium_usd_mwh": 8.285,
+   "intervals": 35136,
+   "battery_mw": 8293.8,
+   "battery_month": "2024-12",
+   "premium_table": "ercot_peak_premium_annual",
+   "premium_variable": "ercot:HB_BUSAVG peak_minus_midday_median",
+   "premium_read": "2026-09-29T00:57:34Z",
+   "battery_table": "storage_buildout_monthly",
+   "battery_variable": "iso:ercot battery_operating_mw",
+   "battery_read": "2026-10-03T08:00:34Z"
+  },
+  {
+   "year": 2025,
+   "partial": 0,
+   "premium_usd_mwh": 13.65,
+   "intervals": 35040,
+   "battery_mw": 13909.3,
+   "battery_month": "2025-12",
+   "premium_table": "ercot_peak_premium_annual",
+   "premium_variable": "ercot:HB_BUSAVG peak_minus_midday_median",
+   "premium_read": "2026-09-29T00:57:34Z",
+   "battery_table": "storage_buildout_monthly",
+   "battery_variable": "iso:ercot battery_operating_mw",
+   "battery_read": "2026-10-03T08:00:34Z"
+  },
+  {
+   "year": 2026,
+   "partial": 1,
+   "premium_usd_mwh": 13.92,
+   "intervals": 33120,
+   "battery_mw": 19604.9,
+   "battery_month": "2026-10",
+   "premium_table": "ercot_peak_premium_annual",
+   "premium_variable": "ercot:HB_BUSAVG peak_minus_midday_median",
+   "premium_read": "2026-12-12T18:20:45Z",
+   "battery_table": "storage_buildout_monthly",
+   "battery_variable": "iso:ercot battery_operating_mw",
+   "battery_read": "2026-11-25T15:07:41Z"
+  }
+ ],
+ "rows_count": 12,
+ "csv_name": "erw_2026_research_premium_batteries_texas.csv",
+ "csv_text": "# Energy Research Warehouse (ERW): Research, THE TEXAS EVENING PREMIUM AND THE BATTERY FLEET\n# The question as typed: How far has the evening price premium in Texas fallen as batteries were added, year by year?\n# Computed 2026-12-14T12:01:51Z by warehouse/analysis/research/q_premium_batteries.py; method /data/methods/research_typed_questions on the ERW site\n# Table ercot_peak_premium_annual: publisher ERCOT; license public; read 2026-12-12\n# Table storage_buildout_monthly: publisher EIA; license public; read 2026-12-13\n# Each row names its table and the day its figures were read (the retrieved_at of the rows behind it).\nyear,partial,premium_usd_mwh,intervals,battery_mw,battery_month,premium_table,premium_variable,premium_read,battery_table,battery_variable,battery_read\n2015,0,-0.14,35040,40.0,2015-12,ercot_peak_premium_annual,ercot:HB_BUSAVG peak_minus_midday_median,2026-09-29T00:57:34Z,storage_buildout_monthly,iso:ercot battery_operating_mw,2026-12-04T15:12:12Z\n2016,0,0.065,35136,41.0,2016-12,ercot_peak_premium_annual,ercot:HB_BUSAVG peak_minus_midday_median,2026-09-29T00:57:34Z,storage_buildout_monthly,iso:ercot battery_operating_mw,2026-12-04T15:12:12Z\n2017,0,0.42,35040,73.0,2017-12,ercot_peak_premium_annual,ercot:HB_BUSAVG peak_minus_midday_median,2026-09-29T00:57:34Z,storage_buildout_monthly,iso:ercot battery_operating_mw,2026-12-04T15:12:12Z\n2018,0,0.25,35040,94.3,2018-12,ercot_peak_premium_annual,ercot:HB_BUSAVG peak_minus_midday_median,2026-09-29T00:57:34Z,storage_buildout_monthly,iso:ercot battery_operating_mw,2026-12-04T15:12:12Z\n2019,0,0.515,35040,114.2,2019-12,ercot_peak_premium_annual,ercot:HB_BUSAVG peak_minus_midday_median,2026-09-29T00:57:34Z,storage_buildout_monthly,iso:ercot battery_operating_mw,2026-12-04T15:12:12Z\n2020,0,0.625,35136,225.4,2020-12,ercot_peak_premium_annual,ercot:HB_BUSAVG peak_minus_midday_median,2026-09-29T00:57:34Z,storage_buildout_monthly,iso:ercot battery_operating_mw,2026-12-04T15:12:12Z\n2021,0,2.975,35040,829.9,2021-12,ercot_peak_premium_annual,ercot:HB_BUSAVG peak_minus_midday_median,2026-09-29T00:57:34Z,storage_buildout_monthly,iso:ercot battery_operating_mw,2026-12-04T15:12:12Z\n2022,0,13.68,35040,2138.0,2022-12,ercot_peak_premium_annual,ercot:HB_BUSAVG peak_minus_midday_median,2026-09-29T00:57:34Z,storage_buildout_monthly,iso:ercot battery_operating_mw,2026-12-04T15:12:12Z\n2023,0,5.685,35040,4177.5,2023-12,ercot_peak_premium_annual,ercot:HB_BUSAVG peak_minus_midday_median,2026-09-29T00:57:34Z,storage_buildout_monthly,iso:ercot battery_operating_mw,2026-12-04T15:12:12Z\n2024,0,8.285,35136,8293.8,2024-12,ercot_peak_premium_annual,ercot:HB_BUSAVG peak_minus_midday_median,2026-09-29T00:57:34Z,storage_buildout_monthly,iso:ercot battery_operating_mw,2026-10-03T08:00:34Z\n2025,0,13.65,35040,13909.3,2025-12,ercot_peak_premium_annual,ercot:HB_BUSAVG peak_minus_midday_median,2026-09-29T00:57:34Z,storage_buildout_monthly,iso:ercot battery_operating_mw,2026-10-03T08:00:34Z\n2026,1,13.92,33120,19604.9,2026-10,ercot_peak_premium_annual,ercot:HB_BUSAVG peak_minus_midday_median,2026-12-12T18:20:45Z,storage_buildout_monthly,iso:ercot battery_operating_mw,2026-11-25T15:07:41Z\n",
+ "downloads": {
+  "csv": "erw_2026_research_premium_batteries_texas.csv",
+  "python": "premium_batteries_texas.py",
+  "stata": "premium_batteries_texas.do"
+ },
+ "python_file": "\"\"\"Reproduces the card's numbers from its CSV (ERW Research, premium_batteries_texas). Python 3, pandas.\"\"\"\nimport sys\nimport pandas as pd\n\npath = sys.argv[1] if len(sys.argv) > 1 else \"erw_2026_research_premium_batteries_texas.csv\"\nskip = sum(1 for line in open(path, encoding=\"utf-8\") if line.startswith(\"#\"))\nd = pd.read_csv(path, skiprows=skip)\nfull = d[d[\"partial\"] == 0].sort_values(\"year\")\nlast = full.iloc[-1]\npeak = full.loc[full[\"premium_usd_mwh\"].idxmax()]\nfirst = full[full[\"battery_mw\"] >= 100].iloc[0]\nprint(\"last_full_year=%d\" % last[\"year\"])\nprint(\"premium_last=%.4f\" % last[\"premium_usd_mwh\"])\nprint(\"battery_last=%.1f\" % last[\"battery_mw\"])\nprint(\"premium_peak_year=%d\" % peak[\"year\"])\nprint(\"first_fleet_year=%d\" % first[\"year\"])\nprint(\"premium_first_fleet=%.4f\" % first[\"premium_usd_mwh\"])\nprint(\"change_from_first_fleet=%.4f\" % (last[\"premium_usd_mwh\"] - first[\"premium_usd_mwh\"]))\n",
+ "do_file": "* ERW Research, premium_batteries_texas: reproduces the card's numbers from its CSV\n\nclear all\n\nimport delimited \"erw_2026_research_premium_batteries_texas.csv\", varnames(7) rowrange(8) stringcols(_all) clear\n\ndestring year partial premium_usd_mwh battery_mw, replace force\n\nkeep if partial == 0\n\nsort year\n\ndisplay \"last_full_year=\" year[_N]\n\ndisplay \"premium_last=\" %9.4f premium_usd_mwh[_N]\n\ndisplay \"battery_last=\" %9.1f battery_mw[_N]\n\ngen long order = _n\n\nquietly summarize order if battery_mw >= 100\n\nlocal f = r(min)\n\ndisplay \"first_fleet_year=\" year[`f']\n\ndisplay \"premium_first_fleet=\" %9.4f premium_usd_mwh[`f']\n\ndisplay \"change_from_first_fleet=\" %9.4f premium_usd_mwh[_N] - premium_usd_mwh[`f']\n\negen double top = max(premium_usd_mwh)\n\nquietly summarize year if premium_usd_mwh == top\n\ndisplay \"premium_peak_year=\" r(min)\n",
+ "reproduced": {
+  "python": [
+   {
+    "key": "last_full_year",
+    "card": 2025,
+    "file": "2025",
+    "matched": true
+   },
+   {
+    "key": "premium_last",
+    "card": 13.65,
+    "file": "13.6500",
+    "matched": true
+   },
+   {
+    "key": "battery_last",
+    "card": 13909.3,
+    "file": "13909.3",
+    "matched": true
+   },
+   {
+    "key": "premium_peak_year",
+    "card": 2022,
+    "file": "2022",
+    "matched": true
+   },
+   {
+    "key": "first_fleet_year",
+    "card": 2019,
+    "file": "2019",
+    "matched": true
+   },
+   {
+    "key": "premium_first_fleet",
+    "card": 0.515,
+    "file": "0.5150",
+    "matched": true
+   },
+   {
+    "key": "change_from_first_fleet",
+    "card": 13.135,
+    "file": "13.1350",
+    "matched": true
+   }
+  ],
+  "python_all_matched": true,
+  "stata": "not run here (no Stata on this machine)"
+ }
+}

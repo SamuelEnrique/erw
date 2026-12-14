@@ -1,0 +1,220 @@
+{
+ "id": "premium_years_count",
+ "card_id": "premium_years_count",
+ "kind": "visual",
+ "params": {
+  "question": "In how many of the last twenty years was the Texas evening premium above 10 dollars per MWh?"
+ },
+ "inputs_words": {
+  "question": "In how many of the last twenty years was the Texas evening premium above 10 dollars per MWh?"
+ },
+ "numbers": {
+  "years": 5,
+  "first_year": 2021,
+  "last_year": 2025,
+  "level_usd_mwh": 10.0,
+  "way": "above",
+  "years_counted": 2,
+  "highest_year": 2022,
+  "highest_usd_mwh": 13.68,
+  "lowest_year": 2021,
+  "lowest_usd_mwh": 2.975,
+  "latest_usd_mwh": 13.65
+ },
+ "tables": [
+  "ercot_peak_premium_annual"
+ ],
+ "computed_at": "2026-12-14T12:00:12Z",
+ "method": "https://github.com/SamuelEnrique/erw/blob/main/docs/methods/research_typed_questions.md",
+ "question": "In how many of the last twenty years was the Texas evening premium above 10 dollars per MWh?",
+ "source_line": "Source: ERCOT, ERW table ercot_peak_premium_annual, read 2026-09-29.",
+ "footnote": "Rows behind it: ercot_peak_premium_annual (ERCOT; license public; read 2026-09-29). 5 rows in the CSV. Chain 910 (14 December 2026, the thirty's l02, a lender's question). The ERW's ERCOT peak premium (ercot_peak_premium_annual, docs/methods/ercot_peak_premium.md): for each ERCOT operating year, at the bus average (HB_BUSAVG), the median real-time price of the evening peak window less the median of the midday window, USD per MWh (peak_minus_midday_median). The question names how many years back (two to twelve; five if it names none) or a year since, and a level in dollars per MWh with \"above\", \"over\", \"more than\", \"at least\", \"below\", \"under\" or \"less than\". The years are the latest whole ones the table holds, each with every one of its 15-minute intervals; a year in progress is not counted. The card gives each year's premium, so the count can be read against the years themselves. A premium is a difference of two medians at the bus average: it is not what a battery earned, and a count of years above a level is not a forecast of the next year.",
+ "csv_header": [
+  "Energy Research Warehouse (ERW): Research, THE TEXAS EVENING PREMIUM: YEARS ABOVE OR BELOW A LEVEL",
+  "The question as typed: In how many of the last twenty years was the Texas evening premium above 10 dollars per MWh?",
+  "Computed 2026-12-14T12:00:12Z by warehouse/analysis/research/q_premium_years_count.py; method /data/methods/research_typed_questions on the ERW site",
+  "Table ercot_peak_premium_annual: publisher ERCOT; license public; read 2026-09-29",
+  "Each row names its table and the day its figures were read (the retrieved_at of the rows behind it)."
+ ],
+ "csv_sha256": "035d14b369923edbaac81545c01fb0550428b6b5017a8496dc5164a5994f2bc1",
+ "title": "THE TEXAS EVENING PREMIUM: YEARS ABOVE OR BELOW A LEVEL",
+ "subtitle": "The Texas evening premium was above USD 10.00 per MWh in 2 of the 5 whole years from 2021 to 2025: 2022, 2025",
+ "why": "Year by year, USD per MWh: 2021 2.98; 2022 13.68; 2023 5.68; 2024 8.29; 2025 13.65. The highest was 2022 and the lowest 2021. The premium is the ERW's ERCOT peak premium at the bus average (HB_BUSAVG): the median real-time price of the evening peak window less the median of the midday window, each year's 15-minute intervals in Central time, all of them held (docs/methods/ercot_peak_premium.md). It is a difference of two medians, not what a battery earned, and a count of past years is not a forecast of the next.",
+ "chart": {
+  "kind": "bars_free",
+  "x": [
+   "2021",
+   "2022",
+   "2023",
+   "2024",
+   "2025"
+  ],
+  "x_label": "ERCOT operating year",
+  "series": [
+   {
+    "name": "Evening premium, USD per MWh",
+    "type": "bar",
+    "unit": "USD/MWh",
+    "values": [
+     2.975,
+     13.68,
+     5.685,
+     8.285,
+     13.65
+    ]
+   },
+   {
+    "name": "The level named, USD per MWh",
+    "type": "bar",
+    "unit": "USD/MWh",
+    "values": [
+     10.0,
+     10.0,
+     10.0,
+     10.0,
+     10.0
+    ]
+   }
+  ],
+  "y_left_label": "USD per MWh",
+  "decimals": 2
+ },
+ "callouts": [
+  {
+   "label": "Years above USD 10.00",
+   "before": {
+    "period": "of",
+    "text": "5 years"
+   },
+   "after": {
+    "period": "counted",
+    "text": "2"
+   },
+   "unit": ""
+  },
+  {
+   "label": "Texas evening premium",
+   "before": {
+    "period": "2021",
+    "text": "USD 2.98"
+   },
+   "after": {
+    "period": "2022",
+    "text": "USD 13.68"
+   },
+   "unit": "per MWh"
+  }
+ ],
+ "answers": "In how many of the 5 whole years from 2021 to 2025 was the Texas evening price premium above USD 10.00 per MWh?",
+ "table_lines": [
+  {
+   "table": "ercot_peak_premium_annual",
+   "publisher": "ERCOT",
+   "license": "public",
+   "read": "2026-09-29"
+  }
+ ],
+ "rows": [
+  {
+   "year": 2021,
+   "hub": "HB_BUSAVG",
+   "premium_usd_mwh": 2.975,
+   "intervals": 35040,
+   "level_usd_mwh": 10.0,
+   "way": "above",
+   "counted": 0,
+   "table": "ercot_peak_premium_annual",
+   "read": "2026-09-29T00:57:34Z"
+  },
+  {
+   "year": 2022,
+   "hub": "HB_BUSAVG",
+   "premium_usd_mwh": 13.68,
+   "intervals": 35040,
+   "level_usd_mwh": 10.0,
+   "way": "above",
+   "counted": 1,
+   "table": "ercot_peak_premium_annual",
+   "read": "2026-09-29T00:57:34Z"
+  },
+  {
+   "year": 2023,
+   "hub": "HB_BUSAVG",
+   "premium_usd_mwh": 5.685,
+   "intervals": 35040,
+   "level_usd_mwh": 10.0,
+   "way": "above",
+   "counted": 0,
+   "table": "ercot_peak_premium_annual",
+   "read": "2026-09-29T00:57:34Z"
+  },
+  {
+   "year": 2024,
+   "hub": "HB_BUSAVG",
+   "premium_usd_mwh": 8.285,
+   "intervals": 35136,
+   "level_usd_mwh": 10.0,
+   "way": "above",
+   "counted": 0,
+   "table": "ercot_peak_premium_annual",
+   "read": "2026-09-29T00:57:34Z"
+  },
+  {
+   "year": 2025,
+   "hub": "HB_BUSAVG",
+   "premium_usd_mwh": 13.65,
+   "intervals": 35040,
+   "level_usd_mwh": 10.0,
+   "way": "above",
+   "counted": 1,
+   "table": "ercot_peak_premium_annual",
+   "read": "2026-09-29T00:57:34Z"
+  }
+ ],
+ "rows_count": 5,
+ "csv_name": "erw_2026_research_premium_years_count.csv",
+ "csv_text": "# Energy Research Warehouse (ERW): Research, THE TEXAS EVENING PREMIUM: YEARS ABOVE OR BELOW A LEVEL\n# The question as typed: In how many of the last twenty years was the Texas evening premium above 10 dollars per MWh?\n# Computed 2026-12-14T12:00:12Z by warehouse/analysis/research/q_premium_years_count.py; method /data/methods/research_typed_questions on the ERW site\n# Table ercot_peak_premium_annual: publisher ERCOT; license public; read 2026-09-29\n# Each row names its table and the day its figures were read (the retrieved_at of the rows behind it).\nyear,hub,premium_usd_mwh,intervals,level_usd_mwh,way,counted,table,read\n2021,HB_BUSAVG,2.975,35040,10.0,above,0,ercot_peak_premium_annual,2026-09-29T00:57:34Z\n2022,HB_BUSAVG,13.68,35040,10.0,above,1,ercot_peak_premium_annual,2026-09-29T00:57:34Z\n2023,HB_BUSAVG,5.685,35040,10.0,above,0,ercot_peak_premium_annual,2026-09-29T00:57:34Z\n2024,HB_BUSAVG,8.285,35136,10.0,above,0,ercot_peak_premium_annual,2026-09-29T00:57:34Z\n2025,HB_BUSAVG,13.65,35040,10.0,above,1,ercot_peak_premium_annual,2026-09-29T00:57:34Z\n",
+ "downloads": {
+  "csv": "erw_2026_research_premium_years_count.csv",
+  "python": "premium_years_count.py",
+  "stata": "premium_years_count.do"
+ },
+ "python_file": "\"\"\"Reproduces the card's numbers from its CSV (ERW Research, premium_years_count). Python 3, pandas.\"\"\"\nimport sys\nimport pandas as pd\n\npath = sys.argv[1] if len(sys.argv) > 1 else \"erw_2026_research_premium_years_count.csv\"\nskip = sum(1 for line in open(path, encoding=\"utf-8\") if line.startswith(\"#\"))\nd = pd.read_csv(path, skiprows=skip).sort_values(\"year\")\nlevel, way = float(d[\"level_usd_mwh\"].iloc[0]), d[\"way\"].iloc[0]\nhit = d[\"premium_usd_mwh\"] > level if way == \"above\" else d[\"premium_usd_mwh\"] < level\nprint(\"years=%d\" % len(d))\nprint(\"years_counted=%d\" % int(hit.sum()))\nprint(\"highest_usd_mwh=%.4f\" % d[\"premium_usd_mwh\"].max())\nprint(\"lowest_usd_mwh=%.4f\" % d[\"premium_usd_mwh\"].min())\nprint(\"latest_usd_mwh=%.4f\" % d[\"premium_usd_mwh\"].iloc[-1])\n",
+ "do_file": "* ERW Research, premium_years_count: reproduces the card's numbers from its CSV\n\nclear all\n\nimport delimited \"erw_2026_research_premium_years_count.csv\", varnames(6) rowrange(7) stringcols(_all) clear\n\ndestring premium_usd_mwh year level_usd_mwh, replace force\n\nsort year\n\ngen byte hit = cond(way == \"above\", premium_usd_mwh > level_usd_mwh, premium_usd_mwh < level_usd_mwh)\n\nquietly count\n\ndisplay \"years=\" r(N)\n\nquietly count if hit == 1\n\ndisplay \"years_counted=\" r(N)\n\nquietly summarize premium_usd_mwh\n\ndisplay \"highest_usd_mwh=\" %12.4f r(max)\n\ndisplay \"lowest_usd_mwh=\" %12.4f r(min)\n\ndisplay \"latest_usd_mwh=\" %12.4f premium_usd_mwh[_N]\n",
+ "reproduced": {
+  "python": [
+   {
+    "key": "years",
+    "card": 5,
+    "file": "5",
+    "matched": true
+   },
+   {
+    "key": "years_counted",
+    "card": 2,
+    "file": "2",
+    "matched": true
+   },
+   {
+    "key": "highest_usd_mwh",
+    "card": 13.68,
+    "file": "13.6800",
+    "matched": true
+   },
+   {
+    "key": "lowest_usd_mwh",
+    "card": 2.975,
+    "file": "2.9750",
+    "matched": true
+   },
+   {
+    "key": "latest_usd_mwh",
+    "card": 13.65,
+    "file": "13.6500",
+    "matched": true
+   }
+  ],
+  "python_all_matched": true,
+  "stata": "not run here (no Stata on this machine)"
+ }
+}

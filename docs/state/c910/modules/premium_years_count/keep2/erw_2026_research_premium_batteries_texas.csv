@@ -1,0 +1,19 @@
+# Energy Research Warehouse (ERW): Research, THE TEXAS EVENING PREMIUM AND THE BATTERY FLEET
+# The question as typed: How far has the evening price premium in Texas fallen as batteries were added, year by year?
+# Computed 2026-12-14T12:01:51Z by warehouse/analysis/research/q_premium_batteries.py; method /data/methods/research_typed_questions on the ERW site
+# Table ercot_peak_premium_annual: publisher ERCOT; license public; read 2026-12-12
+# Table storage_buildout_monthly: publisher EIA; license public; read 2026-12-13
+# Each row names its table and the day its figures were read (the retrieved_at of the rows behind it).
+year,partial,premium_usd_mwh,intervals,battery_mw,battery_month,premium_table,premium_variable,premium_read,battery_table,battery_variable,battery_read
+2015,0,-0.14,35040,40.0,2015-12,ercot_peak_premium_annual,ercot:HB_BUSAVG peak_minus_midday_median,2026-09-29T00:57:34Z,storage_buildout_monthly,iso:ercot battery_operating_mw,2026-12-04T15:12:12Z
+2016,0,0.065,35136,41.0,2016-12,ercot_peak_premium_annual,ercot:HB_BUSAVG peak_minus_midday_median,2026-09-29T00:57:34Z,storage_buildout_monthly,iso:ercot battery_operating_mw,2026-12-04T15:12:12Z
+2017,0,0.42,35040,73.0,2017-12,ercot_peak_premium_annual,ercot:HB_BUSAVG peak_minus_midday_median,2026-09-29T00:57:34Z,storage_buildout_monthly,iso:ercot battery_operating_mw,2026-12-04T15:12:12Z
+2018,0,0.25,35040,94.3,2018-12,ercot_peak_premium_annual,ercot:HB_BUSAVG peak_minus_midday_median,2026-09-29T00:57:34Z,storage_buildout_monthly,iso:ercot battery_operating_mw,2026-12-04T15:12:12Z
+2019,0,0.515,35040,114.2,2019-12,ercot_peak_premium_annual,ercot:HB_BUSAVG peak_minus_midday_median,2026-09-29T00:57:34Z,storage_buildout_monthly,iso:ercot battery_operating_mw,2026-12-04T15:12:12Z
+2020,0,0.625,35136,225.4,2020-12,ercot_peak_premium_annual,ercot:HB_BUSAVG peak_minus_midday_median,2026-09-29T00:57:34Z,storage_buildout_monthly,iso:ercot battery_operating_mw,2026-12-04T15:12:12Z
+2021,0,2.975,35040,829.9,2021-12,ercot_peak_premium_annual,ercot:HB_BUSAVG peak_minus_midday_median,2026-09-29T00:57:34Z,storage_buildout_monthly,iso:ercot battery_operating_mw,2026-12-04T15:12:12Z
+2022,0,13.68,35040,2138.0,2022-12,ercot_peak_premium_annual,ercot:HB_BUSAVG peak_minus_midday_median,2026-09-29T00:57:34Z,storage_buildout_monthly,iso:ercot battery_operating_mw,2026-12-04T15:12:12Z
+2023,0,5.685,35040,4177.5,2023-12,ercot_peak_premium_annual,ercot:HB_BUSAVG peak_minus_midday_median,2026-09-29T00:57:34Z,storage_buildout_monthly,iso:ercot battery_operating_mw,2026-12-04T15:12:12Z
+2024,0,8.285,35136,8293.8,2024-12,ercot_peak_premium_annual,ercot:HB_BUSAVG peak_minus_midday_median,2026-09-29T00:57:34Z,storage_buildout_monthly,iso:ercot battery_operating_mw,2026-10-03T08:00:34Z
+2025,0,13.65,35040,13909.3,2025-12,ercot_peak_premium_annual,ercot:HB_BUSAVG peak_minus_midday_median,2026-09-29T00:57:34Z,storage_buildout_monthly,iso:ercot battery_operating_mw,2026-10-03T08:00:34Z
+2026,1,13.92,33120,19604.9,2026-10,ercot_peak_premium_annual,ercot:HB_BUSAVG peak_minus_midday_median,2026-12-12T18:20:45Z,storage_buildout_monthly,iso:ercot battery_operating_mw,2026-11-25T15:07:41Z

@@ -1,0 +1,14 @@
+[
+ {"key": "l02", "question": "In how many of the last five whole years was the Texas evening premium above 10 dollars per MWh?"},
+ {"key": "w2", "question": "How many of the past five years saw ERCOT's evening peak premium over $10 per MWh?"},
+ {"key": "w3", "question": "Texas evening price premium: in how many of the last 5 years was it more than 10 USD per MWh?"},
+ {"key": "since", "question": "In how many years since 2019 was the Texas evening premium below 5 dollars per MWh?"},
+ {"key": "ten", "question": "In how many of the last ten years was the Texas evening premium above 10 dollars per MWh?"},
+ {"key": "r1", "question": "In how many of the last five years was the evening premium in New York above 10 dollars per MWh?"},
+ {"key": "r2", "question": "In how many of the last five years was the California evening premium above 10 dollars per MWh?"},
+ {"key": "r3", "question": "In how many of the last five years was the Texas evening premium high?"},
+ {"key": "r4", "question": "In how many of the last twenty years was the Texas evening premium above 10 dollars per MWh?"},
+ {"key": "r5", "question": "In how many of the next five years will the Texas evening premium be above 10 dollars per MWh?"},
+ {"key": "keep1", "question": "How far did the Texas evening price premium move from 2019 to 2025?"},
+ {"key": "keep2", "question": "How far has the evening price premium in Texas fallen as batteries were added, year by year?"}
+]

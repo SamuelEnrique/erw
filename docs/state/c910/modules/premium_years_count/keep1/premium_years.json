@@ -1,0 +1,134 @@
+{
+ "id": "premium_years",
+ "card_id": "premium_years",
+ "kind": "visual",
+ "params": {
+  "question": "How far did the Texas evening price premium move from 2019 to 2025?"
+ },
+ "inputs_words": {
+  "question": "How far did the Texas evening price premium move from 2019 to 2025?"
+ },
+ "numbers": {
+  "year_a": 2019,
+  "premium_a": 0.515,
+  "year_b": 2025,
+  "premium_b": 13.65,
+  "change_usd": 13.135,
+  "change_pct": 2550.485437
+ },
+ "tables": [
+  "ercot_peak_premium_annual"
+ ],
+ "computed_at": "2026-12-14T12:01:50Z",
+ "method": "https://github.com/SamuelEnrique/erw/blob/main/docs/methods/research_typed_questions.md",
+ "question": "How far did the Texas evening price premium move from 2019 to 2025?",
+ "source_line": "Source: ERCOT, ERW table ercot_peak_premium_annual, read 2026-09-29.",
+ "footnote": "Rows behind it: ercot_peak_premium_annual (ERCOT; license public; read 2026-09-29). 2 rows in the CSV. Chain 840 (part D2, the sixty's i01, which the planner had answered). The ERW's ERCOT peak premium (ercot_peak_premium_annual, docs/methods/ercot_peak_premium.md): for each ERCOT operating year, at the bus average (HB_BUSAVG), the median real-time price of the evening peak window less the median of the midday window, USD per MWh (peak_minus_midday_median), and the 15-minute intervals it was computed from. The question names two years (the earlier against the later) or one (against the year before). A year is read only when the table holds every one of its 15-minute intervals; a year in progress is not. This is the same premium the battery card (premium_batteries_texas) reads, without the battery fleet beside it.",
+ "csv_header": [
+  "Energy Research Warehouse (ERW): Research, THE TEXAS EVENING PRICE PREMIUM, ONE YEAR AGAINST ANOTHER",
+  "The question as typed: How far did the Texas evening price premium move from 2019 to 2025?",
+  "Computed 2026-12-14T12:01:50Z by warehouse/analysis/research/q_premium_years.py; method /data/methods/research_typed_questions on the ERW site",
+  "Table ercot_peak_premium_annual: publisher ERCOT; license public; read 2026-09-29",
+  "Each row names its table and the day its figures were read (the retrieved_at of the rows behind it)."
+ ],
+ "csv_sha256": "e805fbbc6c8d58610011ef98edd4de0a78fddbb3be98dd795d26dfb4493dfad7",
+ "title": "THE TEXAS EVENING PRICE PREMIUM, ONE YEAR AGAINST ANOTHER",
+ "subtitle": "The Texas evening premium rose from USD 0.52 per MWh in 2019 to USD 13.65 in 2025, USD 13.13 more (+2,550.5%)",
+ "why": "The ERW's ERCOT peak premium at the bus average (HB_BUSAVG): the median real-time price of the evening peak window less the median of the midday window, each year's 15-minute intervals in Central time, all of them held (docs/methods/ercot_peak_premium.md). The bus average is not the hub average.",
+ "chart": {
+  "kind": "bars_free",
+  "x": [
+   "2019",
+   "2025"
+  ],
+  "x_label": "ERCOT operating year",
+  "series": [
+   {
+    "name": "Evening premium, USD per MWh",
+    "type": "bar",
+    "unit": "USD/MWh",
+    "values": [
+     0.515,
+     13.65
+    ]
+   }
+  ],
+  "y_left_label": "USD per MWh",
+  "decimals": 2
+ },
+ "callouts": [
+  {
+   "label": "Texas evening premium",
+   "before": {
+    "period": "2019",
+    "text": "USD 0.52"
+   },
+   "after": {
+    "period": "2025",
+    "text": "USD 13.65"
+   },
+   "unit": "per MWh"
+  }
+ ],
+ "answers": "How far did the Texas evening price premium move from 2019 to 2025?",
+ "table_lines": [
+  {
+   "table": "ercot_peak_premium_annual",
+   "publisher": "ERCOT",
+   "license": "public",
+   "read": "2026-09-29"
+  }
+ ],
+ "rows": [
+  {
+   "year": 2019,
+   "hub": "HB_BUSAVG",
+   "premium_usd_mwh": 0.515,
+   "intervals": 35040,
+   "table": "ercot_peak_premium_annual",
+   "read": "2026-09-29T00:57:34Z"
+  },
+  {
+   "year": 2025,
+   "hub": "HB_BUSAVG",
+   "premium_usd_mwh": 13.65,
+   "intervals": 35040,
+   "table": "ercot_peak_premium_annual",
+   "read": "2026-09-29T00:57:34Z"
+  }
+ ],
+ "rows_count": 2,
+ "csv_name": "erw_2026_research_premium_years.csv",
+ "csv_text": "# Energy Research Warehouse (ERW): Research, THE TEXAS EVENING PRICE PREMIUM, ONE YEAR AGAINST ANOTHER\n# The question as typed: How far did the Texas evening price premium move from 2019 to 2025?\n# Computed 2026-12-14T12:01:50Z by warehouse/analysis/research/q_premium_years.py; method /data/methods/research_typed_questions on the ERW site\n# Table ercot_peak_premium_annual: publisher ERCOT; license public; read 2026-09-29\n# Each row names its table and the day its figures were read (the retrieved_at of the rows behind it).\nyear,hub,premium_usd_mwh,intervals,table,read\n2019,HB_BUSAVG,0.515,35040,ercot_peak_premium_annual,2026-09-29T00:57:34Z\n2025,HB_BUSAVG,13.65,35040,ercot_peak_premium_annual,2026-09-29T00:57:34Z\n",
+ "downloads": {
+  "csv": "erw_2026_research_premium_years.csv",
+  "python": "premium_years.py",
+  "stata": "premium_years.do"
+ },
+ "python_file": "\"\"\"Reproduces the card's numbers from its CSV (ERW Research, premium_years). Python 3, pandas.\"\"\"\nimport sys\nimport pandas as pd\n\npath = sys.argv[1] if len(sys.argv) > 1 else \"erw_2026_research_premium_years.csv\"\nskip = sum(1 for line in open(path, encoding=\"utf-8\") if line.startswith(\"#\"))\nd = pd.read_csv(path, skiprows=skip).sort_values(\"year\")\na, b = d[\"premium_usd_mwh\"].iloc[0], d[\"premium_usd_mwh\"].iloc[1]\nprint(\"premium_a=%.4f\" % a)\nprint(\"premium_b=%.4f\" % b)\nprint(\"change_usd=%.4f\" % (b - a))\n",
+ "do_file": "* ERW Research, premium_years: reproduces the card's numbers from its CSV\n\nclear all\n\nimport delimited \"erw_2026_research_premium_years.csv\", varnames(6) rowrange(7) stringcols(_all) clear\n\ndestring premium_usd_mwh year, replace force\n\nsort year\n\ndisplay \"premium_a=\" %12.4f premium_usd_mwh[1]\n\ndisplay \"premium_b=\" %12.4f premium_usd_mwh[2]\n\ndisplay \"change_usd=\" %12.4f premium_usd_mwh[2] - premium_usd_mwh[1]\n",
+ "reproduced": {
+  "python": [
+   {
+    "key": "premium_a",
+    "card": 0.515,
+    "file": "0.5150",
+    "matched": true
+   },
+   {
+    "key": "premium_b",
+    "card": 13.65,
+    "file": "13.6500",
+    "matched": true
+   },
+   {
+    "key": "change_usd",
+    "card": 13.135,
+    "file": "13.1350",
+    "matched": true
+   }
+  ],
+  "python_all_matched": true,
+  "stata": "not run here (no Stata on this machine)"
+ }
+}

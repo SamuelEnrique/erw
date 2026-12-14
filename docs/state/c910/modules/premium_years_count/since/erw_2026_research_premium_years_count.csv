@@ -1,0 +1,13 @@
+# Energy Research Warehouse (ERW): Research, THE TEXAS EVENING PREMIUM: YEARS ABOVE OR BELOW A LEVEL
+# The question as typed: In how many years since 2019 was the Texas evening premium below 5 dollars per MWh?
+# Computed 2026-12-14T12:01:49Z by warehouse/analysis/research/q_premium_years_count.py; method /data/methods/research_typed_questions on the ERW site
+# Table ercot_peak_premium_annual: publisher ERCOT; license public; read 2026-09-29
+# Each row names its table and the day its figures were read (the retrieved_at of the rows behind it).
+year,hub,premium_usd_mwh,intervals,level_usd_mwh,way,counted,table,read
+2019,HB_BUSAVG,0.515,35040,5.0,below,1,ercot_peak_premium_annual,2026-09-29T00:57:34Z
+2020,HB_BUSAVG,0.625,35136,5.0,below,1,ercot_peak_premium_annual,2026-09-29T00:57:34Z
+2021,HB_BUSAVG,2.975,35040,5.0,below,1,ercot_peak_premium_annual,2026-09-29T00:57:34Z
+2022,HB_BUSAVG,13.68,35040,5.0,below,0,ercot_peak_premium_annual,2026-09-29T00:57:34Z
+2023,HB_BUSAVG,5.685,35040,5.0,below,0,ercot_peak_premium_annual,2026-09-29T00:57:34Z
+2024,HB_BUSAVG,8.285,35136,5.0,below,0,ercot_peak_premium_annual,2026-09-29T00:57:34Z
+2025,HB_BUSAVG,13.65,35040,5.0,below,0,ercot_peak_premium_annual,2026-09-29T00:57:34Z
