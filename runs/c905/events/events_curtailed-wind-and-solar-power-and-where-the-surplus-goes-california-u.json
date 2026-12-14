@@ -241,31 +241,6 @@
    "day": "2026-12-14"
   },
   {
-   "date": "2026-05-01",
-   "what": "The California Energy Commission approved the 300 MW Soda Mountain Solar Project in San Bernardino County, California, on 2,670 acres of federal land, including a 1,200 MWh battery energy storage system.",
-   "kind": "order or decision of a regulator, a commission, a governor or a court",
-   "rank": 2,
-   "parties": "California Energy Commission; Soda Mountain Solar Project",
-   "sources": [
-    {
-     "url": "https://www.pv-magazine.com/2026/05/01/california-sets-precedent-by-overriding-local-blockade-for-massive-solar-plus-storage-project/",
-     "title": "California sets precedent by overriding local blockade for massive solar-plus-storage project - pv magazine Global",
-     "page_age": "227 days ago",
-     "passages": [
-      "01 May 2026\n\nThe California Energy Commission has approved the 300 MW Soda Mountain Solar Project, marking the first time a major solar development ha...",
-      "Located on\u00a02,670 acres\u00a0of federal land in San Bernardino County, the project includes a 1,200 MWh battery energy storage system.\n\n",
-      "The California Energy Commission has approved the 300 MW Soda Mountain Solar Project, marking the first time a major solar development has successfully used a state-level \u201copt-in\u201d procedure to bypass local opposition to an energy project. Located on 2,670 acres of federal land in San Bernardino County, the project includes a 1,200 MWh battery energy storage system."
-     ],
-     "read": "the page, fetched by the run",
-     "retrieved": "2026-12-14",
-     "primary": "trade or business press"
-    }
-   ],
-   "found_by": "search",
-   "lead": "",
-   "day": "2026-12-14"
-  },
-  {
    "date": "2026-05-13",
    "what": "Interior Secretary Doug Burgum said the administration will appeal a federal judge's ruling blocking his department from enforcing policies that stalled solar and wind permits.",
    "kind": "other",
@@ -337,30 +312,6 @@
    ],
    "found_by": "blind lead",
    "lead": "Large battery storage projects reaching commercial operation in California in 2026 (e.g. Edwards Sanborn expansions, Moss Landing replacement, Diablo Canyon area, LS Power, Arevon, Intersect Power), and CAISO battery capacity milestone exceeding 15 GW",
-   "day": "2026-12-14"
-  },
-  {
-   "date": "2026-06",
-   "what": "California Independent System Operator reported June 2026 wind and solar curtailment totalling 600,081 MWh.",
-   "kind": "record or published count",
-   "rank": 2,
-   "parties": "California Independent System Operator",
-   "sources": [
-    {
-     "url": "https://www.caiso.com/documents/key-statistics-jun-2026.pdf",
-     "title": "KEY STATISTICS 23,218 MW June 15, 2026 at 11:45 a.m. Previous record:",
-     "page_age": "",
-     "passages": [
-      "June 2026 curtailment:\n\n600,081 MWh\n\n26,572\n\n242,714\n\n774,415\n\n1,460,005 1,448,995\n\nWind and solar\n\ncurtailment totals\n\ncapacity (NQC) = 65,337 MW\n\n17...",
-      "KEY STATISTICS Peaks for June 2026 PEAK DEMAND1 SOLAR PEAK1 WIND PEAK1 38,588 MW 23,218 MW 7,733 MW June 12, 6:02 p.m. Previous year: 9,189 MW 7,380 MW 24,870 MW Historical statistics and records (as of 7/7/2026) New record PEAK DEMAND SOLAR PEAK WIND PEAK 52,061 MW 23,218 MW 8,312 MW Sept. June 15, 2026 at 11:45 a.m. May 15, 2026 at 1:41 a.m. 50,270 MW, July 24, 2006 23.022 MW, June 13, 2026 7,748 MW, May 4, 2026 PEAK NET IMPORTS STEEPEST 3-HOUR AVERAGE RAMP 11,894 MW 24,567 MWh Sept."
-     ],
-     "read": "the page, fetched by the run",
-     "retrieved": "2026-12-14",
-     "primary": "grid operator"
-    }
-   ],
-   "found_by": "search",
-   "lead": "",
    "day": "2026-12-14"
   },
   {
@@ -460,6 +411,54 @@
    ],
    "found_by": "lead",
    "lead": "Large offtake or supply agreements with named buyers for California solar-plus-storage (e.g. CCAs such as Clean Power Alliance, CPA, Ava, with developers; data-center buyers; PG&E, SCE contracts)",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-04",
+   "what": "California ISO's monthly market performance report states that curtailment of renewable energy increased in April 2026 compared to the previous month, with most curtailments continuing to be solar.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "California ISO",
+   "sources": [
+    {
+     "url": "https://www.caiso.com/content/monthly-market-performance/apr-2026/renewable-resource.html",
+     "title": "Section 11 Renewable Resource",
+     "page_age": "",
+     "passages": [
+      "**The curtailment of renewable energy increased in April 2026** compared to the previous month. Most curtailments continued to be solar.\n\n",
+      "The curtailment of renewable energy increased in April 2026 compared to the previous month."
+     ],
+     "read": "the page, fetched by the run",
+     "retrieved": "2026-12-14",
+     "primary": "grid operator"
+    }
+   ],
+   "found_by": "written lead",
+   "lead": "CAISO's record wind and solar curtailment in April and May 2026, from CAISO's monthly key statistics or its curtailment reports",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-10-01",
+   "what": "Portland General Electric will officially join the Extended Day-Ahead Market operated by California ISO, a milestone in the evolution of the Western energy market.",
+   "kind": "market design or grid operator's rule",
+   "rank": 2,
+   "parties": "Portland General Electric; California ISO",
+   "sources": [
+    {
+     "url": "https://www.caiso.com/about/news/energy-matters-blog/caiso-and-portland-general-electric-prepare-for-edam-go-live",
+     "title": "CAISO and Portland General Electric prepare for EDAM Go-Live",
+     "page_age": "76 days ago",
+     "passages": [
+      "**On October 1, 2026, Portland General Electric (PGE) will officially join the Extended Day-Ahead Market (EDAM)**, achieving another important milesto...",
+      "CAISO and Portland General Electric prepare for EDAM Go-Live On October 1, 2026, Portland General Electric (PGE) will officially join the Extended Day-Ahead Market (EDAM), achieving another important milestone in the continued evolution of the Western energy market."
+     ],
+     "read": "the page, fetched by the run",
+     "retrieved": "2026-12-14",
+     "primary": "grid operator"
+    }
+   ],
+   "found_by": "written lead",
+   "lead": "Portland General Electric joining the Extended Day-Ahead Market in October 2026",
    "day": "2026-12-14"
   }
  ],
@@ -665,6 +664,26 @@
    ],
    "found_by": "a reader's verdict, checked (chain 905)",
    "day": "2026-12-14"
+  },
+  {
+   "date": "2026-05-01",
+   "what": "The California Energy Commission approved the 300 MW Soda Mountain Solar Project in San Bernardino County, California, on 2,670 acres of federal land, including a 1,200 MWh battery energy storage system.",
+   "reason": "dated by its article (1 May); the Commission approved it on 27 April; one solar project's approval, not curtailment or where the surplus goes",
+   "pages": [
+    "https://www.pv-magazine.com/2026/05/01/california-sets-precedent-by-overriding-local-blockade-for-massive-solar-plus-storage-project/"
+   ],
+   "found_by": "a reader's verdict, checked (chain 905)",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-06",
+   "what": "California Independent System Operator reported June 2026 wind and solar curtailment totalling 600,081 MWh.",
+   "reason": "one routine month's total, which the trends draw; both readers asked for spring's record instead (April's report is in the store)",
+   "pages": [
+    "https://www.caiso.com/documents/key-statistics-jun-2026.pdf"
+   ],
+   "found_by": "a reader's verdict, checked (chain 905)",
+   "day": "2026-12-14"
   }
  ],
  "passes": [
@@ -702,6 +721,18 @@
    "searches": 0,
    "calls": 0,
    "search": false
+  },
+  {
+   "day": "2026-12-14",
+   "new": 2,
+   "left_out": 0,
+   "leads": 3,
+   "leads_found": 2,
+   "written_leads": "leads_cu1.txt",
+   "usd": 0.0777,
+   "searches": 3,
+   "calls": 2,
+   "search": true
   }
  ],
  "checks": [
@@ -867,6 +898,28 @@
        "url": "https://www.caiso.com/about/news/news-releases/iso-board-of-governors-approves-2025-2026-transmission-plan"
       }
      ]
+    }
+   ]
+  },
+  {
+   "day": "2026-12-14",
+   "kind": "leads",
+   "who": "leads_cu1.txt",
+   "leads": [
+    {
+     "expect": "CAISO's record wind and solar curtailment in April and May 2026, from CAISO's monthly key statistics or its curtailment reports",
+     "search": "CAISO record curtailment April 2026 key statistics",
+     "state": "found"
+    },
+    {
+     "expect": "Portland General Electric joining the Extended Day-Ahead Market in October 2026",
+     "search": "Portland General Electric joins EDAM October 2026",
+     "state": "found"
+    },
+    {
+     "expect": "DOE's cancellation of the California hydrogen hub (ARCHES) funding in October 2025",
+     "search": "DOE cancels ARCHES hydrogen hub October 2025",
+     "state": "not found"
     }
    ]
   }

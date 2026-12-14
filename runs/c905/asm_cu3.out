@@ -1,0 +1,4 @@
+Mon Dec 14 13:13:05 UTC 2026
+thesis run 20261214T131306Z-19c2db: assembled again from 20261214T130549Z-c71e2d, no model call; trends 2 (2 drawn with a real series); state runs\c905\state\curtailed-wind-and-solar-power-and-where-the-surpl_20261214T131306Z-19c2db.json
+exit=0
+log=warehouse/output/logs/thesis_run_20261214T131306Z.log
