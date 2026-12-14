@@ -83,6 +83,7 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 - 19:54 Land4: window 910's documents (C910-2) brought to its notes head (292ee04dc; landing file: main's block kept, window 910's rows C910-6 to C910-16 taken; every row once; no em dash). Its new docs/accelerator/evidence_2026-12-14.md read: facts only, no proposal text found; its section 4's three terms questions (Halcyon's twelve requests before its terms were read, Grid Status's competitive-analysis clause, Modo's copies) pointed to on the review page.
 - 20:21 Pre-showing walk on the deployed site (runs/c900/walk_pre.out): five steps at 1440 and 1280, no sideways scroll; battery card 80.40 USD per kW a year; the four records' figures as the sheet; Grid first load 2026-12-13 04:00 UTC. Demo sheet: Ask's live answer expected to fail (the key at its limit, window 905's record), go to the stored answer; not tried (no model call).
 - 20:26 Docs pushed to main (0850d15cd, 20:22: the demo sheet with Ask's fallback first, the walk, review page, progress, Part E; this window's files only, each last changed on main by this window). Vercel success 20:25:55; snapshots c900-before-docs4 and c900-after-docs4: 0 differences (expected). From 21:00 to 22:30 UTC nothing lands; land4 after 22:30.
+- 20:29 Land4 ready: merged with main (c24e46f6f), scv_freeze 0, no frozen file, reviewer.ts and release.ts untouched, no em dash added, build 0, reviewer links 599 pages 1,866 links 0 faults, research and landing-file tests 294 passed 1 skipped. The order at 22:30 written in To finish; the data machine's run after land4's after snapshot, so its loads do not show in that comparison.
 ## To finish (if this window stops before Part C lands)
 
 Part C (`wip/c900-C`, head `5497c5364`, merged with main 6173ffb67 at 13:38 UTC; scv_freeze check exit 0) lands only after 22:30 UTC on 14 December (after
@@ -109,6 +110,13 @@ ercot_storage_dam_awards_monthly changed.
 ### The other landings still queued (written 13:31 UTC)
 
 - **Land3 waits for GitHub's daily run (49303406502) to end, as well as for 16:15:** a landing merged while it runs makes its commit step's push fail (it checked out main at 14:00).
+- **At 22:30 UTC, in this order:** (1) `erw-c900c` at `c24e46f6f` (saved `wip/c900-land4`; merged with main 20:26,
+  scv_freeze 0, build 0, reviewer links 599 pages 0 faults, tests 294 passed 1 skipped): `git fetch` and merge
+  origin/main if it moved (rebuild and links if `site/` or `docs/methods/` changed), before snapshot
+  `c900-before-land4`, `git push origin HEAD:task/c900-land-4`; (2) at the merge's Vercel success, after snapshot and
+  compare; mark C910-1, -2, -4, -5, -6, -7 and Part C landed, C910-8 to -16 not (C910-8 left out, the rest stand on it);
+  (3) on the data machine, `RESEARCH_GENERAL=off run_twenty.py --questions warehouse/analysis/research/thirty_c910.json`
+  (expected 24 answered, 6 refused); (4) then the data machine's run, below.
 - **The data machine's daily run, by hand, after land4 (after 22:30 UTC):** today's scheduled run waited 60 min for the lock and stopped at 18:00 UTC ("not taken", task result 1); GitHub's run held the lock to 18:30. Not started before the showing, so no live figure moves between 21:00 and 22:30. Then: `Start-ScheduledTask -TaskName 'ERW data machine daily'` (it runs as the machine's own task, not under this shell), and read `runs/data_machine_daily.out` and its health rows.
 - **The waits tables' metadata moves to land4** (decided 16:03): the data machine's run holds the lock from 17:00 in the main checkout, so `build_coverage.py --only '^large_load_wait'` and the manifest rows are done after it ends, into `erw-c900c`. Neither table is in the live set, so the loader's coverage check does not read them meanwhile.
 - **(Superseded, kept:) After 16:15 UTC, first, in the main checkout:** `git pull --ff-only origin main` (GitHub's daily metadata), then
