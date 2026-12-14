@@ -500,3 +500,27 @@ def upgrade(row):
                                                               "usd": out.get("dollars"), "term_years": out.get("term_years")})),
                fields_version="upgraded")
     return out
+
+
+def reread(row, evidence, text):
+    """A stored row marked "upgraded" read again with what upgrade() did not have: its evidence sentences (the
+    internal table energy_deals_evidence) and its stories' words. No model. Two fields only: kind, by kind_of as a
+    new extraction passes it, and stage, from the deal's own words, only where status and stage are both empty.
+    Returns (row, notes); the caller writes the stage's span to the evidence table and the status from the stage,
+    as session 2259 does for a new extraction. A row of another fields_version is returned as it is."""
+    out, notes = dict(row), []
+    if (out.get("fields_version") or "") != "upgraded":
+        return out, notes
+    parties = [p for p in str(out.get("other_parties") or "").split(";") if p.strip()]
+    k, kb = kind_of({**out, "kind": "", "other_parties": parties, "evidence": " ".join(evidence)}, text)
+    if k != (out.get("kind") or ""):
+        notes.append(f"kind {out.get('kind')!r} to {k!r}: {kb}")
+        out.update(kind=k, kind_basis=kb)
+    if not (out.get("status") or "").strip() and not (out.get("stage") or "").strip():
+        for ev in evidence:
+            s, span = stage_from_words(ev)
+            if s:
+                notes.append(f"stage {s!r} from the words {span!r}")
+                out["stage"] = s
+                break
+    return out, notes
