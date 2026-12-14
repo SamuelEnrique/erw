@@ -163,6 +163,10 @@ Script `runs/c900/ieso_waits.py` (its docstring is the method in full), output `
 - **BC Hydro's transmission load statistics** ("Interconnections Statistics ... Transmission Load", quarterly PDFs on
   app.bchydro.com): BC Hydro's terms are on the license record as needing express permission to copy (read 1398), and
   app.bchydro.com did not answer its robots request. Not fetched.
+- **Dominion Energy (Virginia), session 21019:** its 12 earnings exhibits filed with the SEC from February 2024 to
+  October 2026 (`d-ex99.htm`, 25 requests, `runs/c900/sec_slides.py`) mention data centers only in the risk factors;
+  no contracted or requested capacity is stated in them (`runs/c900/dominion_read.out`). Its slides are not filed with
+  the SEC, and the Virginia commission's site is paused.
 - **SPP's High Impact Large Load process**: no request-level list found published; SPP's own figures are aggregates.
 
 ## PG&E (California): the data-center pipeline by stage, quarter by quarter (session 21018)
