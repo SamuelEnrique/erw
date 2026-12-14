@@ -30,7 +30,7 @@
    "subject": "oil",
    "expect": "answer",
    "question": "What were US commercial crude oil stocks, excluding the Strategic Petroleum Reserve, in the latest week reported?",
-   "seconds": 0.9
+   "seconds": 1.0
   },
   {
    "outcome": "answered",
@@ -65,7 +65,7 @@
    "subject": "oil",
    "expect": "answer",
    "question": "How much crude oil did the United States import from Canada in the latest month held?",
-   "seconds": 0.7
+   "seconds": 0.9
   },
   {
    "outcome": "answered",
@@ -122,7 +122,7 @@
    "subject": "oil",
    "expect": "answer",
    "question": "How much liquefied natural gas did the United States export in the latest month held?",
-   "seconds": 0.7
+   "seconds": 0.6
   },
   {
    "outcome": "answered",
@@ -252,7 +252,7 @@
    "subject": "oil",
    "expect": "answer",
    "question": "Which state's crude oil production grew most over the last year?",
-   "seconds": 1.2
+   "seconds": 1.1
   },
   {
    "outcome": "refused",
@@ -298,7 +298,7 @@
    "subject": "power",
    "expect": "answer",
    "question": "How much electricity did US wind turbines generate in 2025?",
-   "seconds": 0.8
+   "seconds": 0.9
   },
   {
    "outcome": "answered",
@@ -352,7 +352,7 @@
    "subject": "power",
    "expect": "answer",
    "question": "What was the average US residential retail price of electricity in the latest month held?",
-   "seconds": 2.2
+   "seconds": 2.3
   },
   {
    "outcome": "answered",
@@ -386,7 +386,7 @@
    "subject": "power",
    "expect": "answer",
    "question": "How much electricity did Texas generate from solar in the latest month held?",
-   "seconds": 0.8
+   "seconds": 0.9
   },
   {
    "outcome": "answered",
@@ -406,7 +406,7 @@
    "subject": "power",
    "expect": "answer",
    "question": "How many MW of battery storage were operating in Texas in the latest month held?",
-   "seconds": 0.7
+   "seconds": 0.8
   },
   {
    "outcome": "answered",
@@ -426,7 +426,7 @@
    "subject": "power",
    "expect": "answer",
    "question": "How much electricity was sold to commercial customers in Texas in the latest month held?",
-   "seconds": 2.2
+   "seconds": 2.3
   },
   {
    "outcome": "refused",
@@ -474,7 +474,7 @@
    "subject": "power",
    "expect": "answer",
    "question": "Which fuel generated the most electricity in California in 2025?",
-   "seconds": 0.8
+   "seconds": 0.9
   },
   {
    "outcome": "answered",
@@ -508,7 +508,7 @@
    "subject": "power",
    "expect": "answer",
    "question": "How much electricity did US nuclear plants generate in 2025?",
-   "seconds": 0.8
+   "seconds": 0.9
   },
   {
    "outcome": "refused",

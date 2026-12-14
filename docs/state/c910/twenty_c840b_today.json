@@ -28,7 +28,7 @@
    "subject": "transmission",
    "expect": "answer",
    "question": "How many gigawatts of solar are waiting in ERCOT's interconnection queue right now?",
-   "seconds": 0.7
+   "seconds": 0.9
   },
   {
    "outcome": "answered",
@@ -46,7 +46,7 @@
    "subject": "transmission",
    "expect": "answer",
    "question": "How long does it typically take a wind project in the Southwest Power Pool to go from interconnection request to commercial operation?",
-   "seconds": 0.6
+   "seconds": 0.7
   },
   {
    "outcome": "refused",
@@ -78,7 +78,7 @@
    "subject": "transmission",
    "expect": "answer",
    "question": "How many MW of gas projects are active in CAISO's queue?",
-   "seconds": 0.6
+   "seconds": 0.7
   },
   {
    "outcome": "for the planner",
@@ -192,7 +192,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "What was the average real-time price at ERCOT's South hub in 2025?",
-   "seconds": 12.1
+   "seconds": 12.2
   },
   {
    "outcome": "answered",
@@ -213,7 +213,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "How many hours did the SP15 day-ahead price go negative in 2024?",
-   "seconds": 5.0
+   "seconds": 4.9
   },
   {
    "outcome": "answered",
@@ -240,7 +240,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "How did Brent crude's average price in September 2026 compare with September 2025?",
-   "seconds": 0.9
+   "seconds": 0.7
   },
   {
    "outcome": "answered",
@@ -261,7 +261,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "What was the highest day-ahead price at SPP's North hub in 2025?",
-   "seconds": 5.1
+   "seconds": 5.0
   },
   {
    "outcome": "refused",
@@ -293,7 +293,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "What did commercial customers in New Mexico pay for electricity in 2025, in cents per kWh?",
-   "seconds": 2.3
+   "seconds": 2.5
   },
   {
    "outcome": "answered",
@@ -319,7 +319,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "Was ERCOT's day-ahead price at the Houston hub above or below real-time on average in July 2026?",
-   "seconds": 9.3
+   "seconds": 9.4
   },
   {
    "outcome": "answered",
@@ -360,7 +360,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "What was the Henry Hub gas price on 2 November 2026?",
-   "seconds": 0.8
+   "seconds": 0.7
   },
   {
    "outcome": "answered",
@@ -379,7 +379,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "How much did the Texas evening price premium change between 2021 and 2022?",
-   "seconds": 0.7
+   "seconds": 0.6
   }
  ]
 }

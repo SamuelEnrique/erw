@@ -1,0 +1,11 @@
+# Chain 910 (session 23023): the third thirty's three questions this batch mends, and near neighbours of each written before the mends were run
+Which three states have the most solar generating capacity operating?
+How many MW of solar generators were operating in Texas in the latest month EIA-860M lists?
+What did a 4-hour battery in ERCOT earn per MW in total over the last twelve months?
+What did a 4-hour battery in ERCOT earn per MW in each of the last twelve months?
+What did a 2-hour battery in CAISO earn per MW altogether over the last six months on the day-ahead schedule?
+What did ECRS pay on average in ERCOT's day-ahead market in 2024, in dollars per MW per hour?
+What did ECRS pay on average in ERCOT's day-ahead market in 2024 against 2023?
+What did ECRS pay on average in ERCOT in 2025 against 2024, in dollars per MW per hour?
+What did ECRS pay on average in ERCOT's day-ahead market in 2022?
+What did regulation up pay on average in ERCOT in 2025?

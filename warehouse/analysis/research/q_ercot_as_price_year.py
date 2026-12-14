@@ -107,6 +107,7 @@ def compute(in_dir=None, question=None):
         return [x for x in days_of(y) if "mcpc_dam_mean" not in by.get(x, {})]
 
     kind = "the years named"
+    one_named = len(years) == 1
     if not years:
         whole = [y for y in range(int(first[:4]), int(last[:4]) + 1) if not lacking(y)]
         if not whole:
@@ -115,11 +116,20 @@ def compute(in_dir=None, question=None):
     elif len(years) == 1:
         years, kind = [years[0] - 1, years[0]], "one year was named: it is read against the year before"
     rows = []
+    alone = None
     for y in sorted(years, reverse=True):      # the later year first, so a refusal names the year asked before the year it is read against
         gone = lacking(y)
+        if gone and one_named and y == min(years):
+            # chain 910 (session 23023, the third thirty's y03): one year was asked, and the year the answer sets beside it is not held
+            # whole. The year asked is given alone and the card says why; it was refused, which the question had not earned
+            alone = (f"{y} is held for {len(days_of(y)) - len(gone)} of its {len(days_of(y))} days"
+                     + (f" (lacking {spans(gone)})" if len(gone) < len(days_of(y)) else "") + ", so no year is set beside it")
+            continue
         if gone:
             raise NoData(f"{name} is not held for every day of {y}: {len(days_of(y)) - len(gone)} of its {len(days_of(y))} days are held"
                          + (f", lacking {spans(gone)}" if len(gone) < len(days_of(y)) else "") + f"; {span}")
+    if alone:
+        years, kind = [max(years)], "one year was named: the year before is not held whole, so it is given alone"
     for y in sorted(years):
         for x in days_of(y):
             b = by[x]
@@ -131,13 +141,19 @@ def compute(in_dir=None, question=None):
         if got < 0.99 * has:
             raise NoData(f"the table holds {got:,} of the {has:,} hours of {name} in {y}, under 99 percent")
     short = [r["day"] for r in rows if r["hours"] < r["hours_in_day"]]
-    return rows, {"tables": [table_line(t, in_dir) for t in TABLES], "name": name, "kind": kind, "short": short,
-                  "asks": (f"What did {name} clear at on average in ERCOT's day-ahead market in {years[1]} against {years[0]}, in USD per MW per hour "
+    return rows, {"tables": [table_line(t, in_dir) for t in TABLES], "name": name, "kind": kind, "short": short, "alone": alone,
+                  "asks": (f"What did {name} clear at on average in ERCOT's day-ahead market in {years[0]}, in USD per MW per hour (the mean of the "
+                           f"year's daily means)? ({kind})" if alone else
+                           f"What did {name} clear at on average in ERCOT's day-ahead market in {years[1]} against {years[0]}, in USD per MW per hour "
                            f"(the mean of each year's daily means)? ({kind})")}
 
 
 def numbers(rows):
-    ya, yb = sorted({r["year"] for r in rows})
+    ys = sorted({r["year"] for r in rows})
+    if len(ys) == 1:      # session 23023: one year given alone
+        return {"year_b": ys[0], "mean_b": round(sum(r["mcpc_dam_mean"] for r in rows) / len(rows), 6), "days_b": len(rows),
+                "hours_b": sum(r["hours"] for r in rows)}
+    ya, yb = ys
     a, b = [r for r in rows if r["year"] == ya], [r for r in rows if r["year"] == yb]
     ma, mb = sum(r["mcpc_dam_mean"] for r in a) / len(a), sum(r["mcpc_dam_mean"] for r in b) / len(b)
     pct = pct_of(mb, ma)
@@ -148,6 +164,22 @@ def numbers(rows):
 
 def card(rows, meta, n):
     name = meta["name"]
+    if "year_a" not in n:      # session 23023 (y03): the year asked, alone
+        short = (f" {len(meta['short'])} days hold fewer hours than they have; their means are of the hours held, not filled." if meta["short"] else "")
+        sub = (f"{name} in ERCOT's day-ahead market paid an average of USD {fmt(n['mean_b'], 2)} per MW per hour in {n['year_b']}; "
+               f"{meta['alone']}")
+        why = (f"ERCOT's day-ahead market clearing price for capacity (MCPC) of {name}, from the ERW's daily roll-up of ERCOT's hourly prices "
+               "(ercot_as_prices_daily, variable mcpc_dam_mean; docs/methods/ercot_as_prices_rollup.md). The year's figure is the plain mean of its "
+               f"daily means, every day of the year held: {fmt(n['days_b'], 0)} days and {fmt(n['hours_b'], 0)} hours in {n['year_b']}, each day the "
+               f"mean of its hours on ERCOT's Central clock.{short} USD per MW per hour is the payment for 1 MW of capacity held for one hour; it is "
+               "not USD per MWh. Left out: ERCOT's real-time reserve prices (not held), the MW ERCOT bought, whether a given offer cleared, and any "
+               f"energy sold or bought when a reserve is deployed. ({meta['kind'].capitalize()}.)")
+        chart = {"kind": "bars_free", "x": [str(n["year_b"])], "x_label": f"Year, ERCOT day-ahead market, {name}",
+                 "series": [{"name": f"{name}, mean of the daily means, USD per MW per hour", "type": "bar", "unit": "USD/MW-hour",
+                             "values": [round(n["mean_b"], 4)]}], "y_left_label": "USD per MW per hour", "decimals": 2}
+        return {"title": TITLE, "subtitle": sub, "why": why, "chart": chart,
+                "callouts": [callout(name + ", day-ahead", str(n["year_b"]), f"USD {fmt(n['mean_b'], 2)}", "the year before", "not held whole",
+                                     "per MW per hour")]}
     way = "more" if n["change_usd"] > 0 else "less"
     sub = (f"{name} in ERCOT's day-ahead market paid an average of USD {fmt(n['mean_b'], 2)} per MW per hour in {n['year_b']} against USD "
            f"{fmt(n['mean_a'], 2)} in {n['year_a']}" + (f", USD {fmt(abs(n['change_usd']), 2)} {way}" if n["change_usd"] else ", the same"))
@@ -177,7 +209,14 @@ import pandas as pd
 path = sys.argv[1] if len(sys.argv) > 1 else "%s"
 skip = sum(1 for line in open(path, encoding="utf-8") if line.startswith("#"))
 d = pd.read_csv(path, skiprows=skip)
-ya, yb = sorted(d["year"].unique())
+ys = sorted(d["year"].unique())
+if len(ys) == 1:      # one year given alone: the year before was not held whole
+    print("year_b=%%d" %% ys[0])
+    print("mean_b=%%.6f" %% d["mcpc_dam_mean"].mean())
+    print("days_b=%%d" %% len(d))
+    print("hours_b=%%d" %% d["hours"].sum())
+    raise SystemExit(0)
+ya, yb = ys
 a, b = d[d["year"] == ya], d[d["year"] == yb]
 ma, mb = a["mcpc_dam_mean"].mean(), b["mcpc_dam_mean"].mean()
 print("year_a=%%d" %% ya)
