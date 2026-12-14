@@ -1,0 +1,86 @@
+A0 stated: a 1 GW load at a 80% load factor uses 7,008,000 MWh a year
+A1 tables: carbon_intensity_hourly (license public; last run 2026-12-11T14:50:19Z; 2018-07-02 to 2026-12-09); epa_avert_co2_rates_annual (not yet in coverage.csv)
+A2 ERCOT: average 314.6 kg/MWh (mean of 8,664 hours of 2025, eia930:ERCO intensity_demand); marginal 586.8 kg/MWh (AVERT 2023 uniform EE rate, avert:texas; Texas: 86% of the state's sales in the Texas region (Table 6))
+A2 CAISO: average 190.0 kg/MWh (mean of 8,616 hours of 2025, eia930:CISO intensity_demand); marginal 470.4 kg/MWh (AVERT 2023 uniform EE rate, avert:california; California: 100% California (Table 6))
+A2 SPP: average 421.7 kg/MWh (mean of 7,680 hours of 2025, eia930:SWPP intensity_demand); marginal 789.2 kg/MWh (AVERT 2023 uniform EE rate, avert:central; Kansas: 100% Central; Oklahoma 95% Central (Table 6))
+A2 MISO: average 452.9 kg/MWh (mean of 8,712 hours of 2025, eia930:MISO intensity_demand); marginal 776.4 kg/MWh (AVERT 2023 uniform EE rate, avert:midwest; Wisconsin: 100% Midwest; Illinois 35% Midwest, the MISO part (Table 6, footnote 40))
+A2 PJM: average 333.2 kg/MWh (mean of 8,640 hours of 2025, eia930:PJM intensity_demand); marginal 618.3 kg/MWh (AVERT 2023 uniform EE rate, avert:mid_atlantic; Pennsylvania, New Jersey, Maryland: 100% Mid-Atlantic; Illinois 65%, the PJM part (Table 6, footnote 40))
+A2 NYISO: average 257.9 kg/MWh (mean of 8,688 hours of 2025, eia930:NYIS intensity_demand); marginal 475.4 kg/MWh (AVERT 2023 uniform EE rate, avert:new_york; New York: 100% New York (Table 6))
+A2 ISO-NE: average 236.4 kg/MWh (mean of 8,758 hours of 2025, eia930:ISNE intensity_demand); marginal 483.0 kg/MWh (AVERT 2023 uniform EE rate, avert:new_england; Massachusetts, Connecticut, Maine, New Hampshire, Rhode Island, Vermont: 100% New England (Table 6))
+A3 CAISO or SPP: 1,623,685 t a year at the average rate (lower: CAISO); 2,233,938 t at the marginal rate (lower: CAISO)
+A3 SPP or NYISO: 1,147,428 t a year at the average rate (lower: NYISO); 2,199,073 t at the marginal rate (lower: NYISO)
+A3 SPP or ISO-NE: 1,298,694 t a year at the average rate (lower: ISO-NE); 2,145,264 t at the marginal rate (lower: ISO-NE)
+A3 CAISO or MISO: 1,842,173 t a year at the average rate (lower: CAISO); 2,144,803 t at the marginal rate (lower: CAISO)
+A3 MISO or NYISO: 1,365,916 t a year at the average rate (lower: NYISO); 2,109,938 t at the marginal rate (lower: NYISO)
+A3 MISO or ISO-NE: 1,517,181 t a year at the average rate (lower: ISO-NE); 2,056,129 t at the marginal rate (lower: ISO-NE)
+A3 ERCOT or SPP: 750,157 t a year at the average rate (lower: ERCOT); 1,417,989 t at the marginal rate (lower: ERCOT)
+A3 ERCOT or MISO: 968,645 t a year at the average rate (lower: ERCOT); 1,328,854 t at the marginal rate (lower: ERCOT)
+A3 SPP or PJM: 620,053 t a year at the average rate (lower: PJM); 1,197,228 t at the marginal rate (lower: PJM)
+A3 MISO or PJM: 838,541 t a year at the average rate (lower: PJM); 1,108,093 t at the marginal rate (lower: PJM)
+A3 CAISO or PJM: 1,003,632 t a year at the average rate (lower: CAISO); 1,036,709 t at the marginal rate (lower: CAISO)
+A3 PJM or NYISO: 527,375 t a year at the average rate (lower: NYISO); 1,001,845 t at the marginal rate (lower: NYISO)
+A3 PJM or ISO-NE: 678,641 t a year at the average rate (lower: ISO-NE); 948,036 t at the marginal rate (lower: ISO-NE)
+A3 ERCOT or CAISO: 873,528 t a year at the average rate (lower: CAISO); 815,949 t at the marginal rate (lower: CAISO)
+A3 ERCOT or NYISO: 397,271 t a year at the average rate (lower: NYISO); 781,084 t at the marginal rate (lower: NYISO)
+A3 ERCOT or ISO-NE: 548,537 t a year at the average rate (lower: ISO-NE); 727,275 t at the marginal rate (lower: ISO-NE)
+A3 ERCOT or PJM: 130,104 t a year at the average rate (lower: ERCOT); 220,761 t at the marginal rate (lower: ERCOT)
+A3 SPP or MISO: 218,488 t a year at the average rate (lower: SPP); 89,135 t at the marginal rate (lower: MISO); the lower grid differs by rate
+A3 CAISO or ISO-NE: 324,991 t a year at the average rate (lower: CAISO); 88,673 t at the marginal rate (lower: CAISO)
+A3 NYISO or ISO-NE: 151,265 t a year at the average rate (lower: ISO-NE); 53,809 t at the marginal rate (lower: NYISO); the lower grid differs by rate
+A3 CAISO or NYISO: 476,256 t a year at the average rate (lower: CAISO); 34,865 t at the marginal rate (lower: CAISO)
+A4 over the 21 pairs, per GW a year: marginal smallest 34,865 t, median 1,036,709 t, largest 2,233,938 t; average smallest 130,104 t, median 750,157 t, largest 1,842,173 t
+A5 pairs whose lower grid differs between the two rates: 2 of 21: SPP/MISO, NYISO/ISO-NE
+B0 files: site/data/decisions/worked.json (built 2026-12-10T13:49:35Z) and worked_marginal.json (built 2026-12-10T19:36:58Z), by warehouse/derived/decision_records.py
+B1 record 1, 100 MW 2-hour battery at HB_WEST: 2,473 t avoided at the average rate; -5,392 t at the marginal rate (negative: added)
+B1 record 1, 100 MW 2-hour battery at HB_HOUSTON: 791 t avoided at the average rate; -4,995 t at the marginal rate (negative: added)
+B2 record 2, 300 MW flat load, average rate: ERCOT 759,364 t, CAISO 344,358 t over 8,352 common hours; CAISO less ERCOT -415,005 t
+B2 record 2, 300 MW flat load, marginal rate: ERCOT 1,398,897 t, CAISO 1,074,772 t over 8,352 common hours; CAISO less ERCOT -324,124 t
+B3 record 3, 50 MW flexible load in CAISO's curtailment hours, average rate: flexible 11,731.6 t (76.2 kg/MWh), flat 19,789.6 t (128.6 kg/MWh); flat less flexible 8,058.0 t
+B3 record 3, 50 MW flexible load in CAISO's curtailment hours, marginal rate: flexible 65,865.0 t (428.0 kg/MWh), flat 65,990.6 t (428.8 kg/MWh); flat less flexible 125.5 t
+B4 record 4, 300 MW in Texas, average rate: the grid 790,891 t over 8,664 hours; an on-site aeroderivative (9,447 Btu/kWh, 499.8 kg/MWh) 1,299,186 t; gas less grid 508,296 t
+B4 record 4, 300 MW in Texas, marginal rate: the grid 1,448,710 t over 8,664 hours; an on-site aeroderivative (9,447 Btu/kWh, 499.8 kg/MWh) 1,299,186 t; gas less grid -149,524 t
+C0 table: iso_curtailment_monthly (license public; last run 2026-12-11T15:01:09Z; 2014-03-01 to 2026-11-01)
+C1 CAISO solar curtailed in 2025: 3,482,323 MWh (12 months); AVERT 2023 utility_pv rate avert:california 430.6 kg/MWh, uniform 470.4 kg/MWh
+C1 CAISO wind curtailed in 2025: 283,305 MWh (12 months); AVERT 2023 onshore_wind rate avert:california 429.3 kg/MWh, uniform 470.4 kg/MWh
+C1 SPP solar curtailed in 2025: 107,902 MWh (12 months); AVERT 2023 utility_pv rate avert:central 735.3 kg/MWh, uniform 789.2 kg/MWh
+C1 SPP wind curtailed in 2025: 13,389,378 MWh (12 months); AVERT 2023 onshore_wind rate avert:central 730.1 kg/MWh, uniform 789.2 kg/MWh
+C2 ERCOT: ercot_wind_solar_hsl_daily (license public; last run 2026-12-11T15:00:35Z; 2026-09-19 to 2026-12-10); variables ['solar_below_hsl_mwh', 'solar_generation_mwh', 'solar_hsl_mwh', 'wind_below_hsl_mwh', 'wind_generation_mwh', 'wind_hsl_mwh']; ERCOT publishes no curtailment figure, and no whole year is held: not counted below
+C3 CAISO and SPP curtailed 17,262,908 MWh in 2025. Used in full, displacing at the stated rate: low 0 t (the energy taken by a load that would not otherwise exist), base 11,475,924 t (AVERT's rate for the resource), high 12,422,906 t (AVERT's uniform rate, as if delivered flat)
+D1 battery, ERCOT, 100 MW 4-hour, foresight, 86% round trip, 1 cycle a day, 2025-11 to 2026-10: 4,721 t avoided at the average rate; -9,942 t at the marginal rate (negative: added)
+D1 battery, CAISO, 100 MW 4-hour, foresight, 86% round trip, 1 cycle a day, 2025-12 to 2026-11: 3,394 t avoided at the average rate; -6,067 t at the marginal rate (negative: added)
+E0 table: ercot_large_load_status (license public; last run 2026-12-12T18:11:44Z; 2025-05-28 to 2026-06-19)
+E1 ERCOT approved_to_energize_mw at 2026-06-19: 8,927 MW (https://www.ercot.com/files/docs/2026/06/18/June-19-LLWG-Report.pptx)
+E1 ERCOT observed_simultaneous_peak_mw at 2026-06-19: 3,675 MW (https://www.ercot.com/files/docs/2026/06/18/June-19-LLWG-Report.pptx)
+E2 ERCOT new_submissions_count as of 2026-03-13: 137 (https://www.ercot.com/files/docs/2026/03/12/March-TAC-Report.pdf; nan)
+E2 ERCOT new_submissions_mw as of 2026-03-13: 140,000 (https://www.ercot.com/files/docs/2026/03/12/March-TAC-Report.pdf; nan)
+E3 ERCOT approved to energize: 6,874 MW at 2025-05-28, 8,927 MW at 2026-06-19: 1,938 MW a year over the 387 days
+F0 table: interconnection_queue_summary (license public; last run 2026-11-20T11:35:05Z; 1995-01-01 to 2025-01-01) (LBNL, Queued Up 2026 edition, requests through 2025)
+F1 battery MW active in the queue, caiso: 109,820 MW (2025-01-01)
+F1 battery MW active in the queue, ercot: 165,315 MW (2025-01-01)
+F1 battery MW active in the queue, spp: 30,842 MW (2025-01-01)
+F1 battery MW active in the queue, miso: 54,937 MW (2025-01-01)
+F1 battery MW active in the queue, pjm: 29,009 MW (2025-01-01)
+F1 battery MW active in the queue, nyiso: 11,071 MW (2025-01-01)
+F1 battery MW active in the queue, isone: 6,841 MW (2025-01-01)
+F1 battery MW active in the queue, us: 544,128 MW (2025-01-01)
+F2 standalone battery MW entering the queue, caiso: 2022 377, 2023 90,770, 2024 0, 2025 0; mean 22,787 MW a year
+F2 standalone battery MW entering the queue, ercot: 2022 25,743, 2023 36,780, 2024 40,771, 2025 24,731; mean 32,006 MW a year
+F2 standalone battery MW entering the queue, spp: 2022 4,219, 2023 20,448, 2024 4,019, 2025 19,091; mean 11,944 MW a year
+F2 standalone battery MW entering the queue, miso: 2022 34,456, 2023 540, 2024 29,884, 2025 26,395; mean 22,819 MW a year
+F2 standalone battery MW entering the queue, pjm: 2022 17,752, 2023 5,499, 2024 20, 2025 9,401; mean 8,168 MW a year
+F2 standalone battery MW entering the queue, nyiso: 2022 14,342, 2023 18,841, 2024 39,630, 2025 210; mean 18,256 MW a year
+F2 standalone battery MW entering the queue, isone: 2022 4,851, 2023 12,948, 2024 11,797, 2025 5; mean 7,400 MW a year
+F2 standalone battery MW entering the queue, us: 2022 151,270, 2023 238,408, 2024 157,429, 2025 104,394; mean 162,875 MW a year
+F3 US: 1,629 batteries of 100 MW a year entered the queues, on the mean of 2022 to 2025
+G0 stated: tons per decision low, base, high = the smallest, median and largest marginal pair difference (A4); decisions a year = GW sited; the ERW's share s is a variable, shown at 0.01, 0.1, 1
+G1 ERCOT's approvals to energize, a year (E3): 1.9 GW x 34,865 t per GW = 67,554 t a year at s = 1; s = 0.01: 676 t, s = 0.1: 6,755 t
+G1 ERCOT's approvals to energize, a year (E3): 1.9 GW x 1,036,709 t per GW = 2,008,747 t a year at s = 1; s = 0.01: 20,087 t, s = 0.1: 200,875 t
+G1 ERCOT's approvals to energize, a year (E3): 1.9 GW x 2,233,938 t per GW = 4,328,518 t a year at s = 1; s = 0.01: 43,285 t, s = 0.1: 432,852 t
+G1 ERCOT's recent requests, once (E2): 140.0 GW x 34,865 t per GW = 4,881,046 t a year at s = 1; s = 0.01: 48,810 t, s = 0.1: 488,105 t
+G1 ERCOT's recent requests, once (E2): 140.0 GW x 1,036,709 t per GW = 145,139,324 t a year at s = 1; s = 0.01: 1,451,393 t, s = 0.1: 14,513,932 t
+G1 ERCOT's recent requests, once (E2): 140.0 GW x 2,233,938 t per GW = 312,751,281 t a year at s = 1; s = 0.01: 3,127,513 t, s = 0.1: 31,275,128 t
+G2 a gigaton a year at the low tons per GW (34,865 t): 28,682 GW of large load a year sited by the ERW at s = 1; at s = 0.01: 2,868,238 GW, at s = 0.1: 286,824 GW
+G2 a gigaton a year at the base tons per GW (1,036,709 t): 965 GW of large load a year sited by the ERW at s = 1; at s = 0.01: 96,459 GW, at s = 0.1: 9,646 GW
+G2 a gigaton a year at the high tons per GW (2,233,938 t): 448 GW of large load a year sited by the ERW at s = 1; at s = 0.01: 44,764 GW, at s = 0.1: 4,476 GW
+G3 battery: the choice between record 1's two hubs moves 398 t a year at the marginal rate, 1,682 t at the average; x 1,629 batteries of 100 MW a year (F3) = 647,478 to 2,740,067 t a year at s = 1; a gigaton a year at the marginal figure: 2,515,533 such decisions a year
+G4 curtailed energy of CAISO and SPP in 2025, used in full: low 0, base 11,475,924, high 12,422,906 t a year at s = 1; a gigaton a year is 87 times the base
