@@ -21,6 +21,7 @@ Every file read is a FIXTURE under package/tests/fixtures/private: invented numb
 """
 
 import ast
+import multiprocessing
 import os
 import runpy
 import shutil
@@ -78,6 +79,8 @@ def test_inside_a_seal_no_other_program_is_started(tmp_path):
             subprocess.run([sys.executable, "-c", "print(1)"])
         with pytest.raises(PrivateRunLeak, match="start another program"):
             os.system("echo 1")
+        with pytest.raises(PrivateRunLeak, match="start another program"):
+            multiprocessing.Process(target=int).start()   # CreateProcess on Windows, a fork or a spawn elsewhere
     assert subprocess.run([sys.executable, "-c", "print(1)"], capture_output=True).returncode == 0
 
 

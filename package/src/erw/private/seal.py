@@ -50,6 +50,7 @@ NETWORK_EVENTS = frozenset({
 PROCESS_EVENTS = frozenset({
     "subprocess.Popen", "os.system", "os.exec", "os.posix_spawn", "os.spawn", "os.startfile", "os.startfile/2",
     "os.fork", "os.forkpty", "pty.spawn",
+    "_winapi.CreateProcess",  # how multiprocessing starts a process on Windows, without subprocess
 })
 # the events that change the disk, with the positions of the paths each one names
 PATH_EVENTS = {

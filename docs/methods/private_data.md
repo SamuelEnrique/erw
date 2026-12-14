@@ -173,7 +173,7 @@ Each run happens inside `erw.private.sealed(workspace)`. While it is open, three
 | Stopped | How it is seen |
 |---|---|
 | Reaching the network: a socket connecting, binding or sending to an address, a host name looked up, a request of `urllib`, `http.client`, `ftplib`, `smtplib` and their like, a browser opened | the interpreter's audit events for each |
-| Starting another program: `subprocess`, `os.system`, `os.exec`, `os.spawn`, `os.startfile`, a fork | the same |
+| Starting another program: `subprocess`, `os.system`, `os.exec`, `os.spawn`, `os.startfile`, a fork, a process of `multiprocessing` | the same |
 | A write outside the workspace: a file opened for writing, a folder made, a file renamed, removed, copied or moved to a path whose real location (links followed) is not under the workspace | the `open` event with its mode, and the events of `os` and `shutil` that change the disk |
 
 How: one Python audit hook (`sys.addaudithook`), added the first time a seal is opened and idle whenever none is. While a seal is open Python also writes no bytecode files, since those land beside the modules, outside the workspace. Reading is not limited: a run reads its own code and the standard library from where they are installed.
@@ -181,7 +181,7 @@ How: one Python audit hook (`sys.addaudithook`), added the first time a seal is 
 **What the seal is not.** It is not a sandbox, and this note does not claim one:
 
 - It sees what Python code does through the interpreter: this package, pandas' reading and writing of files, the standard library. Code written to get around it (a C extension calling the operating system itself, `ctypes`) is not seen.
-- A connection opened before the seal and kept open could still carry bytes; the hook sees a socket connect, not each later send on it. The runs hold no connection and import no module that does (section 7's source test), and `pull` runs in its own call.
+- A connection opened before the seal and kept open could still carry bytes, and a file opened for writing before it could still be written: the hook sees a socket connect and a file opened, not each later send or write. The runs hold no connection and import no module that does (section 7's source test), and `pull` runs in its own call.
 - It guards one process. Another program on the machine (a backup, a sync client, an indexer) reads the disk as it always does: hence the workspace's place rules.
 
 The wall the code cannot touch is the machine's own: **switch the network off, then run.** After the public tables are pulled, a run needs no connection, and with none the answer is the same file for file. [`docs/private_data.md`](../private_data.md) gives the steps.
