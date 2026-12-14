@@ -100,6 +100,17 @@ Each is a file `warehouse/analysis/research/q_<name>.py` on `wip/c910-research`,
 
 Also on the branch: a card's read day is the newest read its table's header records (`research_common.header_retrieved`); the refusals for Northern Virginia and for the two trackers (`engine_places.NOT_HELD`).
 
+## The new cards, read by the editor's standard
+
+The same tests as `docs/reviews/research-editor-read-2026-12-14.md`, on the eleven cards the new answers gave to the thirty (their sentences are in `docs/state/c910/thirty_results.txt`).
+
+- **Four of the eleven set places side by side in the sentence,** which none of the stored ten does: hubs (v01) and grids (v03, b01, b02). Six set periods or outcomes beside each other: months (l01), years (l02, l04, l05, i01), the two ways a project leaves a queue (l06). One gives a single figure for one grid and year (b06).
+- **None passes "one breath".** A decision card carries at least two figures for each option. The shortest (l02) has two numbers and two years; b01 has three sums and an hour count.
+- **None has a comparison from the reader's world or a person in it** (tests 2 and 4). They are answers to a question a person in the trade asked, not findings to be said aloud.
+- **Each says what it is not in its own paragraph,** in the card's words: "not what a battery earned" (v01), "not the chance a project entering today is built" (l06), "not what adding the load would add" (b02).
+- **Two lead with the weaker of two true sentences,** as three stored cards do. l04 leads with 2025's average, and the question asked for five years and the largest change; i01 leads with the first and last year-ends and puts the three between in its paragraph. Wording mends, not made here.
+- **Dates.** By construction, not by a read of each card: every new answer's rows carry their own read time, and a table's header is read by the mended rule, so the fault of stored cards 1 and 4 is not repeated on the tables where it was found.
+
 ## Twenty near neighbours, and what they caught
 
 Twenty more questions, two for each new answer, were written after the answers were built and before the engine was run on any of them (`docs/state/c910/twenty_c910.json`, pushed 12:33 UTC): for each answer one question it should take, in another place, period or setting, and one a careful reader expects it to refuse.
