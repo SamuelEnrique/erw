@@ -63,6 +63,7 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 - 14:31 Part E: ESIG's large-load report (June 2026) read, 2 requests: names no utility that posts a dated list of load requests; El Paso Electric's posted queues are generators'. No list, nothing to a table.
 - 14:31 Part E: Ontario by size class (runs/c900/ieso_by_size.py): to assessment, 300 MW and over: 12 proposals, 2 measured, 10 still waiting; under 300 MW, medians 0.43 to 2.26 years.
 - 14:54 Two more rows merged, nothing landed. C915-1 brought to 359d2675d by window 915 (a stop of its seal, a network sweep): merged into land3 (832dde580, saved wip/c900-land3; C905-1's mark kept); its tests 429 passed, 6 skipped (runs/c900/c915_tests2.out); no new link in its method note. C910-7 (34f340a92, mends from a third twenty): merged into land4 (b553a0d88, saved wip/c900-land4), its method-note lines held with AF14; research tests 294 passed, 1 skipped. Window 910's 9465a5808 is not requested yet. GitHub's daily still in its main step.
+- 15:17 Row C910-8 (9465a5808, requested 14:58 with 'it can also be left out'): merged into land4 (4be94e61f; research tests 305 passed, 1 skipped) and reverted (69f957f41): it sends some Research questions to the planner (a model call); the key is at its limit until 2027-01-01 and this chain spends nothing on models. For Samuel's decision; review page bullet. GitHub's daily still in its main step at 15:15.
 ## To finish (if this window stops before Part C lands)
 
 Part C (`wip/c900-C`, head `5497c5364`, merged with main 6173ffb67 at 13:38 UTC; scv_freeze check exit 0) lands only after 22:30 UTC on 14 December (after
@@ -106,7 +107,11 @@ ercot_storage_dam_awards_monthly changed.
   `c900-before-land4`, `git push origin HEAD:task/c900-land-4`, the after snapshot at the merge's Vercel success, and
   compare (0 differences expected). After landing, on the data machine, row C910-1's check:
   `set RESEARCH_GENERAL=off`, `run_twenty.py --questions warehouse/analysis/research/thirty_c910.json` (expected, with
-  C910-6 merged at 14:23 (`a19c02c96`) and C910-7 at 14:53 (`b553a0d88`, saved `wip/c900-land4`): 24 answered, 6 refused, as rows C910-6 and C910-7 state). C910-6's
+  C910-6 merged at 14:23 (`a19c02c96`) and C910-7 at 14:53 (`b553a0d88`, saved `wip/c900-land4`): 24 answered, 6 refused, as rows C910-6 and C910-7 state). **C910-8 is left out** (merged at 15:15 as `4be94e61f`, tests 305 passed, 1
+  skipped, then reverted by `69f957f41`; its row allows it): with the general path on, it sends questions with five
+  kinds of condition to the planner, a model call, and the key is at its limit until 1 January 2027. To land it later,
+  revert `69f957f41` (a plain merge of `wip/c910-research-land` will not bring its changes back); its method-note lines
+  are in `runs/c900/af14_research_note_c910_8.diff`. C910-6's
   two method-note paragraphs wait with AF14 (`runs/c900/af14_research_note_c910_6.diff`).
 - **Not requested:** C910-3 (waits on Samuel's ruling, question 4 of window 910's review page).
 - **20:30 to 20:50 UTC, before Samuel's 21:00 showing:** walk the deployed site once more in the internal view

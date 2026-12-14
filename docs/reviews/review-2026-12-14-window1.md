@@ -22,6 +22,14 @@ Short bullets, newest first. Times UTC. Model spend: USD 0. Progress, one line a
 
 ## Newest first
 
+- **15:17 For your decision: window 910's row C910-8, left out of tonight's Research landing.** It makes the
+  Research page send questions with one of five kinds of condition (hours of the day, a season, a count and two more)
+  to the planner, a model call, where main gives a written answer at no cost. The API key is at its usage limit until
+  1 January 2027, and this chain spends nothing on models. Its row says it can be left out. Its tests passed here (305
+  research tests). It lands when you say so.
+- **14:55 Windows 915 and 910 sent newer heads; merged and tested, nothing landed.** C915-1's seal mend (429 passed,
+  6 skipped) lands after 16:15; window 915 notes its seal sweeps have never run on Linux, where the gate runs, so the
+  gate is their first Linux run. C910-7 (mends from a third twenty) lands after 22:30.
 - **14:29 For your read: Alberta's median wait is mostly reductions.** Of Alberta's 45 measured requests to
   energized, 21 lower a load's contracted demand (megawatts below zero), at 2.37 to 4.86 months; they set the overall
   median of 5.55 to 8.77 months. The 24 that add load take 40.20 to 40.87 months. The connector labels the reductions
