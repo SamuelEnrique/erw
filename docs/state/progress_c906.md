@@ -53,3 +53,14 @@ worktree `erw-w2-c906`.
   files: Python 3.12.10 425 passed, 66 skipped; Python 3.14.7 437 passed, 54 skipped (exit 0 both). The gate's own
   `tests.test_session24003_private` on 3.12 OK; with the six modules that read every method note (12210, 12213,
   142, 147, 158, 160) on 3.14: 236 tests OK, 1 skipped.
+- 21:41 Session 22103. `wip/c906-private-ready` made: `origin/main` at `0850d15cd`, the revert of `7665792de` (C915-1's
+  40 files back; the only conflict, the landing file, taken as main's), then `wip/c915-private-data` merged in with
+  no conflict. 43 files against main, 0 of `scripts/scv_freeze.py files` (339 lines), `check` exit 0. On it: the nine
+  package files 425 passed on 3.12 and 437 on 3.14 (exit 0 both); the gate's private test and the six method-note
+  readers 236 OK; the nine modules that read the landing files 139 OK.
+- 21:45 A mistake caught: a `;` chain went on after a branch switch failed (the doc tests had rewritten ten tracked
+  bytecode files under `warehouse/thesis`), and a revert started on the private branch. Aborted before any commit;
+  the bytecode files put back. Each step is now guarded (`|| exit`).
+- 21:48 Row C906-1 for chain 900 (replaces C915-1) in `docs/state/landing_request_window1.md`, on
+  `wip/c906-private-ready` (pushed, `1a0891896`) and on this branch. It asks for the gate on Linux.
+- 21:50 The review page for Samuel begun: `docs/reviews/review-2026-12-14-window2-private.md`.
