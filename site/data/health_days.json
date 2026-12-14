@@ -1,8 +1,8 @@
 {
  "about": "Written by warehouse/health.py from the table erw_health: per UTC day, each scheduled job's steps by outcome, and the failures that count. green_days is the number of days in a row, back from counted_to, without a failed step.",
- "written": "2026-12-11T08:12Z",
+ "written": "2026-12-13T07:39Z",
  "green_days": 0,
- "counted_to": "2026-12-10",
+ "counted_to": "2026-12-12",
  "days": {
   "2026-10-02": {
    "rows": 91,
@@ -6393,6 +6393,211 @@
      "workflow": "local:SU-4QC3QR3",
      "step": "dm_carb_lcfs",
      "reason": "carb_lcfs SKIPPED: stale at source: RuntimeError: the newest week CARB holds is 2026-09-14, 87 days old (limit 28)"
+    }
+   ]
+  },
+  "2026-12-11": {
+   "rows": 767,
+   "failed": 1,
+   "missing": [],
+   "short": [],
+   "jobs": {
+    "chain watch": {
+     "ok": 480,
+     "skipped": 1,
+     "retried": 0,
+     "failed": 0,
+     "runs": 97
+    },
+    "daily prices": {
+     "ok": 20,
+     "skipped": 10,
+     "retried": 1,
+     "failed": 1,
+     "runs": 2
+    },
+    "hourly network": {
+     "ok": 18,
+     "skipped": 7,
+     "retried": 0,
+     "failed": 0,
+     "runs": 25
+    },
+    "latest prices": {
+     "ok": 97,
+     "skipped": 1,
+     "retried": 0,
+     "failed": 0,
+     "runs": 98
+    },
+    "local:SU-4QC3QR3": {
+     "ok": 127,
+     "skipped": 4,
+     "retried": 0,
+     "failed": 0,
+     "runs": 131
+    },
+    "local:lab-desktop": {
+     "ok": 22,
+     "skipped": 0,
+     "retried": 0,
+     "failed": 0,
+     "runs": 22
+    },
+    "local:portable-laptop": {
+     "ok": 1,
+     "skipped": 0,
+     "retried": 0,
+     "failed": 0,
+     "runs": 1
+    }
+   },
+   "failures": [
+    {
+     "at": "2026-12-11T16:21",
+     "workflow": "daily prices",
+     "step": "supabase_load",
+     "reason": "FAILED: coverage.csv is older than the tables it describes; nothing loaded. Run python warehouse/metadata/build_coverage.py (and read its exit code) first."
+    }
+   ],
+   "stale": [
+    {
+     "at": "2026-12-11T15:20",
+     "workflow": "daily prices",
+     "step": "ercot_as_prices",
+     "reason": "ercot_as_prices SKIPPED: stale at source (no request: ruling 2 of 6 November 2026 (docs/state/rulings_2026-11-06.md): ERCOT's /misapp and /misdownload paths, which its robots file disallows, are not a"
+    },
+    {
+     "at": "2026-12-11T18:11",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_carb_lcfs",
+     "reason": "carb_lcfs SKIPPED: stale at source: RuntimeError: the newest week CARB holds is 2026-09-14, 88 days old (limit 28)"
+    }
+   ]
+  },
+  "2026-12-12": {
+   "rows": 772,
+   "failed": 7,
+   "missing": [],
+   "short": [],
+   "jobs": {
+    "chain watch": {
+     "ok": 480,
+     "skipped": 2,
+     "retried": 0,
+     "failed": 0,
+     "runs": 98
+    },
+    "daily prices": {
+     "ok": 65,
+     "skipped": 18,
+     "retried": 1,
+     "failed": 7,
+     "runs": 2
+    },
+    "hourly network": {
+     "ok": 17,
+     "skipped": 7,
+     "retried": 0,
+     "failed": 0,
+     "runs": 24
+    },
+    "latest prices": {
+     "ok": 96,
+     "skipped": 0,
+     "retried": 0,
+     "failed": 0,
+     "runs": 96
+    },
+    "local:SU-4QC3QR3": {
+     "ok": 76,
+     "skipped": 3,
+     "retried": 0,
+     "failed": 0,
+     "runs": 79
+    },
+    "local:lab-desktop": {
+     "ok": 3,
+     "skipped": 0,
+     "retried": 0,
+     "failed": 0,
+     "runs": 3
+    }
+   },
+   "failures": [
+    {
+     "at": "2026-12-12T07:59",
+     "workflow": "daily prices",
+     "step": "supply_page",
+     "reason": "FileNotFoundError: caiso_fuel_supply_history is not in /home/runner/work/erw/erw/warehouse/output: California's gas burn on CAISO's own supply throughout needs it"
+    },
+    {
+     "at": "2026-12-12T08:55",
+     "workflow": "daily prices",
+     "step": "held_public",
+     "reason": "held_public: 1 new: a held, internal or paused table's figures in a public place; nothing may be published until they are out"
+    },
+    {
+     "at": "2026-12-12T08:55",
+     "workflow": "daily prices",
+     "step": "daily run",
+     "reason": "carried over from the previous coverage (not in warehouse/output here): 603 tables: abs_suriname_electricity_annual, aedg_alaska_generation_monthly, aeso_alberta_load_hourly, afdc_ev_charging_state_an"
+    },
+    {
+     "at": "2026-12-12T15:19",
+     "workflow": "daily prices",
+     "step": "ercot",
+     "reason": "ercot DAM RTM failed: ercot DAM FAILED, no output file written: ValueError: No objects to concatenate"
+    },
+    {
+     "at": "2026-12-12T16:10",
+     "workflow": "daily prices",
+     "step": "supply_page",
+     "reason": "FileNotFoundError: caiso_fuel_supply_history is not in /home/runner/work/erw/erw/warehouse/output: California's gas burn on CAISO's own supply throughout needs it"
+    },
+    {
+     "at": "2026-12-12T17:16",
+     "workflow": "daily prices",
+     "step": "held_public",
+     "reason": "held_public: 1 new: a held, internal or paused table's figures in a public place; nothing may be published until they are out"
+    },
+    {
+     "at": "2026-12-12T17:16",
+     "workflow": "daily prices",
+     "step": "daily run",
+     "reason": "carried over from the previous coverage (not in warehouse/output here): 604 tables: abs_suriname_electricity_annual, aedg_alaska_generation_monthly, aeso_alberta_load_hourly, afdc_ev_charging_state_an"
+    }
+   ],
+   "stale": [
+    {
+     "at": "2026-12-12T08:04",
+     "workflow": "daily prices",
+     "step": "ercot_as_prices",
+     "reason": "ercot_as_prices SKIPPED: stale at source (no request: ruling 2 of 6 November 2026 (docs/state/rulings_2026-11-06.md): ERCOT's /misapp and /misdownload paths, which its robots file disallows, are not a"
+    },
+    {
+     "at": "2026-12-12T08:07",
+     "workflow": "daily prices",
+     "step": "carb_lcfs",
+     "reason": "carb_lcfs SKIPPED: stale at source: RuntimeError: the newest week CARB holds is 2026-09-21, 82 days old (limit 28)"
+    },
+    {
+     "at": "2026-12-12T16:16",
+     "workflow": "daily prices",
+     "step": "ercot_as_prices",
+     "reason": "ercot_as_prices SKIPPED: stale at source (no request: ruling 2 of 6 November 2026 (docs/state/rulings_2026-11-06.md): ERCOT's /misapp and /misdownload paths, which its robots file disallows, are not a"
+    },
+    {
+     "at": "2026-12-12T16:18",
+     "workflow": "daily prices",
+     "step": "carb_lcfs",
+     "reason": "carb_lcfs SKIPPED: stale at source: RuntimeError: the newest week CARB holds is 2026-09-28, 75 days old (limit 28)"
+    },
+    {
+     "at": "2026-12-12T18:02",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_carb_lcfs",
+     "reason": "carb_lcfs SKIPPED: stale at source: RuntimeError: the newest week CARB holds is 2026-09-14, 89 days old (limit 28)"
     }
    ]
   }

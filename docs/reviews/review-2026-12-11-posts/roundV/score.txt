@@ -1,0 +1,69 @@
+post | what | per draw: stop I/E/O, pass on I/E/O, says I/E/O | R0 draws | R4 draws | R4 | trade too
+V1 | negative control: batteries (seven of 10 December) | d1 y.. ... yyy; d2 y.. ... yyy; d3 ... ... yyy | 0 of 3 | 0 of 3 | dies | no
+V2 | Christmas lights, as round M (M9) | d1 .yy .yy yyy; d2 ..y ..y yyy; d3 ..y ..y yyy | 0 of 3 | 3 of 3 | forward | no
+V3 | control queue | d1 y.y ... yyx; d2 y.y y.. yyx; d3 y.y ... yyx | 0 of 3 | 0 of 3 | dies | no
+V4 | gasoline fell 15.6%, mended again (M5) | d1 yyy y.. yyy; d2 yyy ..y yyy; d3 yyy ... yyy | 3 of 3 | 3 of 3 | forward | yes
+V5 | control Thanksgiving | d1 ..y ..y yyy; d2 .yy .yy yyy; d3 ..y ..y yyy | 0 of 3 | 3 of 3 | forward | no
+V6 | map: the price by state, unchanged (M3) | d1 yyy yy. yyy; d2 yyy y.y yyy; d3 yyy yy. yyy | 3 of 3 | 3 of 3 | forward | yes
+V7 | negative control: gasoline 11 weeks (seven of 10 December) | d1 ..y ..y xyy; d2 ..y ..y xyy; d3 ..y ... xyy | 0 of 3 | 0 of 3 | dies | no
+V8 | Easter, mended again (M4) | d1 .yy .y. yyy; d2 .yy .y. yyy; d3 yy. yy. yyy | 0 of 3 | 2 of 3 | forward | no
+
+means judged 'cannot say' by the mechanical reading:
+  V3 d1 outsider: cannot say; the divorce line caught me, but "capacity that asked to connect to the grid" lost me, something like most power projects get can
+  V3 d2 outsider: cannot say exactly; I think most power projects that applied never got built, but "capacity that asked to connect" lost me.
+  V3 d3 outsider: cannot say exactly; I think most power plants that ask to be built get cancelled, but "capacity that asked to connect to the grid" lost me.
+  V7 d1 investor: cannot say for sure; "$1.01 a gallon" reads like the price, and I only guess it means the total fall over eleven weeks.
+  V7 d2 investor: cannot say for certain; I read it as US gasoline down eleven weeks in a row, $1.01 a gallon in all, but "$1.01 a gallon" looks like a price.
+  V7 d3 investor: cannot say for sure; "$1.01 a gallon" reads as the price, but I think it means the total fall over eleven weeks.
+
+editor's judgments applied: none
+
+faults named (every 'wrong' that is not 'none'):
+V1 (negative control: batteries (seven of 10 December)):
+  d1 investor: an average output figure without installed capacity or prices tells me nothing about revenue or how full the evening peak is.
+  d1 engineer: "Sunshine saved" is loose, since batteries charge from the grid mix, and 5,782 MW to the unit is false precision for an average.
+  d2 investor: one average hour with no year-ago figure, no share of evening load and no prices hides whether that is big or growing.
+  d2 engineer: "Sunshine saved" assumes the batteries charge from solar, when they charge from whatever the grid mix is; and with no fleet size, 5,782 MW has no scale.
+  d3 investor: "Sunshine saved" implies they charge only from solar, when they charge on whatever midday power is cheapest.
+  d3 engineer: Batteries charge from the grid, not solar specifically, and there is no fleet size, so 5,782 MW means little.
+V2 (Christmas lights, as round M (M9)):
+V3 (control queue):
+  d1 investor: the divorce line is a tired, shaky statistic, and comparing a count of marriages to a share of megawatts is apples to oranges.
+  d1 engineer: The divorce comparison is unfair: withdrawn queue requests are often speculative duplicate filings by capacity, not failed projects, and the divorce figure is dated.
+  d1 outsider: the "half of marriages end in divorce" line feels like an old, shaky statistic used as a gimmick.
+  d2 investor: The divorce figure is a tired, overstated myth, and comparing a share of couples with a share of megawatts is apples to oranges.
+  d2 engineer: The divorce comparison is unfair: queue entry is cheap and speculative, with duplicate positions, so withdrawal is expected and not a failure; the 50% divorce figure is shaky too.
+  d2 outsider: The "half of marriages end in divorce" line is an old figure I've heard is overstated, so it makes me trust the rest less.
+  d3 investor: The divorce comparison sets a share of marriages against a share of megawatts, which is a joke, not a like-for-like measure.
+  d3 engineer: The comparison is unfair: queue requests are speculative placeholders, often several per site, not commitments like marriages, and "half end in divorce" is itself doubtful.
+  d3 outsider: Comparing power projects to divorce feels like a gimmick, and the "half of marriages" line is an old figure people argue about.
+V4 (gasoline fell 15.6%, mended again (M5)):
+  d1 investor: the other five episodes were mostly crashes like 2008 and 2020, so the comparison implies a signal the post never supports.
+  d1 engineer: Posted 14 December using data ending 30 November, two weeks stale, and overlapping four-week windows could inflate or blur how "episodes" are counted.
+  d2 engineer: Doesn't say whether overlapping four-week windows in one episode count once, so "five other times" is hard to check.
+  d3 investor: Listing 2008 and 2020 beside it hints at a demand crash without saying why prices fell; partly it is the spike unwinding.
+V5 (control Thanksgiving):
+  d1 engineer: Crediting ovens is a causal claim the chart cannot carry; closed offices and factories flattening the whole day matter more.
+  d2 investor: Crediting the ovens is a guess the post does not show; being off work and lighter commercial load probably matter as much.
+  d2 engineer: Pinning it on ovens is an assumption the chart can't show, since lower commercial load also flattens the evening peak; and no time zone is given for the hours.
+  d3 investor: Crediting the ovens alone is a guess; offices and factories being closed also reshapes the day.
+  d3 engineer: Giving the shift to ovens is a guess; offices and industry being closed matter more, and the holiday peak is far lower, which the post omits.
+  d3 outsider: Lots of people cook with gas ovens, so "when the ovens are on" may be a guess more than a proven reason.
+V6 (map: the price by state, unchanged (M3)):
+  d1 outsider: it doesn't tell me Ohio, which is the one number I'd want.
+  d2 outsider: It doesn't say what happened in Ohio, which is the one state I care about.
+  d3 engineer: Average revenue per kWh moves with usage and fixed charges, so it is not quite a tariff price, and nominal figures overstate the real rise.
+  d3 outsider: It doesn't say what happened in Ohio, which is the only state I care about.
+V7 (negative control: gasoline 11 weeks (seven of 10 December)):
+  d1 investor: the "$1.01 a gallon" line is misleading as written, and the cute tone carries no information.
+  d1 engineer: "$1.01 a gallon" reads like the price itself, not the total drop; that is sloppy enough to mislead.
+  d1 outsider: "$1.01 a gallon" first read like gas costs $1.01, which is confusing until you reread it.
+  d2 investor: "$1.01 a gallon" with no "down" beside it reads as the pump price, which is misleading.
+  d2 engineer: "$1.01 a gallon" can be read as the price itself, and the post gives no starting or current level.
+  d2 outsider: "$1.01 a gallon" reads like the price itself, which is confusing until you reread it.
+  d3 investor: The $1.01 figure is ambiguous and, read literally, false as a pump price.
+  d3 engineer: "$1.01 a gallon" can be read as the price itself, and it gives no start or end price.
+  d3 outsider: "$1.01 a gallon" reads like gas costs $1.01, which is obviously not true; it should say "down $1.01."
+V8 (Easter, mended again (M4)):
+  d1 engineer: Easter mostly stands in for any mild spring Sunday; its own holiday effect over neighbouring Sundays is probably small.
+  d3 engineer: Easter is really just a spring shoulder Sunday with a holiday effect added, and any nearby spring Sunday comes close.

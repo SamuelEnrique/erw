@@ -1,0 +1,116 @@
+post | what | per draw: stop I/E/O, pass on I/E/O, says I/E/O | R0 draws | R4 draws | R4 | trade too
+K1 | seven gasoline (P14) | d1 .yy ..y xxy; d2 yyy ..y xxx; d3 yyy ... xxx | 0 of 3 | 0 of 3 | dies | yes
+K2 | seven batteries (P2) | d1 y.. ... yyx; d2 y.. ... yyx; d3 y.. ... yyy | 0 of 3 | 0 of 3 | dies | no
+K3 | control queue (P11) | d1 y.y ... yyy; d2 y.y y.. yyy; d3 ..y ... yyy | 0 of 3 | 3 of 3 | forward | no
+K4 | control Thanksgiving (P3) | d1 ..y ..y yyy; d2 .yy ..y yyy; d3 .yy .yy yyy | 0 of 3 | 3 of 3 | forward | no
+K5 | seven coal (P12) | d1 yy. yy. yyy; d2 yy. yy. yyx; d3 yy. yy. yyy | 0 of 3 | 0 of 3 | dies | yes
+K6 | seven Dominion (P10) | d1 yy. ... yyx; d2 y.. y.. yyy; d3 yy. y.. yyx | 0 of 3 | 0 of 3 | dies | yes
+K7 | seven Christmas (P8) | d1 ..y ... yyy; d2 ..y ... yyy; d3 ... ... yyy | 0 of 3 | 2 of 3 | forward | no
+K8 | filler CA-TX bills (P1) | d1 yyy .y. yyy; d2 yyy yy. yyy; d3 y.y yy. yyy | 2 of 3 | 3 of 3 | forward | yes
+K9 | seven PJM prices (P6) | d1 yy. y.. yyx; d2 yyy y.. yyx; d3 yyy y.. yyx | 0 of 3 | 0 of 3 | dies | yes
+K10 | filler prices 7 yrs (P5) | d1 ..y ... yyy; d2 ..y ... yyy; d3 ..y ... yyy | 0 of 3 | 3 of 3 | forward | no
+K11 | seven Campbell (P4) | d1 yy. ... yyx; d2 y.. ... yyx; d3 .y. ... yyy | 0 of 3 | 0 of 3 | dies | no
+K12 | filler wait 5.4 yrs (P9) | d1 y.. ... yyy; d2 ... ... yyy; d3 y.. ... yyy | 0 of 3 | 0 of 3 | dies | no
+
+means judged 'cannot say' by the mechanical reading:
+  K1 d1 investor: cannot say; "$1.01 a gallon" reads as the pump price, which is impossible, so it is probably the total drop, but it never says.
+  K1 d1 engineer: US regular gasoline prices have fallen for eleven weeks in a row, by $1.01 a gallon in total, or to $1.01; I cannot tell which.
+  K1 d2 investor: cannot say: "$1.01 a gallon" reads as the pump price, which is implausible, so maybe it means the total drop.
+  K1 d2 engineer: cannot say; it claims US regular gasoline is $1.01 a gallon, which cannot be the pump price, so perhaps it means the total drop.
+  K1 d2 outsider: Gas prices have dropped eleven weeks in a row, though I cannot tell if gas is $1.01 or dropped by $1.01.
+  K1 d3 investor: cannot say; "$1.01 a gallon" reads as the pump price, which is impossible today, so maybe it is the total drop over eleven weeks.
+  K1 d3 engineer: cannot say; "$1.01 a gallon" reads as the pump price, which is absurd, or as a cumulative drop, which the line never says.
+  K1 d3 outsider: Gas prices have dropped every week for eleven weeks, but I cannot tell if gas costs $1.01 or fell by $1.01.
+  K2 d1 outsider: cannot say; Texas batteries charging at lunch and giving power at dinner, but I don't know what 5,782 MW means or whose batteries.
+  K2 d2 outsider: cannot say; "5,782 MW" means nothing to me, something about Texas batteries saving sunshine for evening.
+  K5 d2 outsider: cannot say for sure; "GW" tripped me, but it seems no coal plants closed this year.
+  K6 d1 outsider: cannot say; power use in some company's "grid zone" is up 42%, but I don't know Dominion or where that is.
+  K6 d3 outsider: cannot say; I know Dominion from a gas bill, but "grid zone" and where this is lost me.
+  K9 d1 outsider: cannot say; some states' power prices went up almost 11%, but I don't know what PJM is or if Ohio is in it.
+  K9 d2 outsider: cannot say fully; some group of states called "PJM" saw power prices rise 10.9%, but I do not know if Ohio is one.
+  K9 d3 outsider: cannot say fully; prices rose faster in "PJM states", but I do not know what PJM or a capacity auction is, or if Ohio counts.
+  K11 d1 outsider: cannot say; some Michigan coal plant was supposed to close but kept running, and I don't know what GWh means.
+  K11 d2 outsider: cannot say; a Michigan coal plant was supposed to close but kept running, and "GWh" lost me.
+
+editor's judgments applied: none
+
+faults named (every 'wrong' that is not 'none'):
+K1 (seven gasoline (P14)):
+  d1 investor: As written it says gas costs $1.01 a gallon, which is either a typo or badly misleading.
+  d1 engineer: "$1.01 a gallon" reads as the pump price, which nobody is paying, so it is either a cumulative drop written badly or simply wrong.
+  d1 outsider: $1.01 a gallon can't be right, I paid nearly three dollars last week, so maybe it fell by $1.01?
+  d2 investor: Either the price is wrong or the line is badly written; "$1.01 a gallon" with no "down by" looks like an error.
+  d2 engineer: $1.01 a gallon is not a believable US average price; if it is the cumulative fall, the post says it badly.
+  d2 outsider: "$1.01 a gallon" reads like the price, and I have not seen gas that cheap in decades, so it confused me.
+  d3 investor: As written it says US regular gas costs $1.01 a gallon, which is not credible and makes me distrust the poster.
+  d3 engineer: The $1.01 is ambiguous: either a price nobody pays or an unlabelled eleven-week drop, and I cannot tell which.
+  d3 outsider: Gas is nowhere near $1.01 a gallon here, so either the number is wrong or it is badly worded.
+K2 (seven batteries (P2)):
+  d1 investor: Without fleet size or the price spread captured, 5,782 MW tells me volume, not whether storage revenues are holding up.
+  d2 engineer: Batteries charge from the grid at midday, not from sunshine as such; calling it stored solar is a loose shorthand.
+K3 (control queue (P11)):
+  d1 investor: Much withdrawn capacity is speculative or duplicate filings, so "do worse than marriages" overstates real project failure, and the divorce figure is itself shaky.
+  d1 engineer: The divorce comparison is cute but unfair: queue requests are cheap speculative options, many filed in duplicate, so high withdrawal is partly by design.
+  d1 outsider: The half-of-marriages-end-in-divorce line is an old number I've heard isn't true anymore, and comparing it to power projects is just a gimmick.
+  d2 investor: The "half of marriages end in divorce" opener is a dated myth, which weakens a post about precise numbers.
+  d2 engineer: The divorce comparison is unfair, since queue positions are cheap speculative options and many projects file several requests; withdrawal is the system working.
+  d2 outsider: The divorce line is a tired, shaky statistic used as a joke, and "capacity" lost me a bit.
+  d3 investor: The divorce comparison is glib, and withdrawal includes speculative duplicate requests, so "do worse" overstates real project failure.
+  d3 engineer: The divorce comparison is glib; withdrawal is how speculative queue positions are meant to clear, not a failure like a broken marriage.
+  d3 outsider: Comparing power projects to marriages is a cheap hook, and the half-of-marriages-divorce line is an old, shaky statistic.
+K4 (control Thanksgiving (P3)):
+  d1 engineer: Crediting "the ovens" is a guess the chart cannot carry; commercial and industrial load dropping out matters as much as residential cooking.
+  d2 engineer: Blaming the ovens is a guess the chart cannot carry; closed offices and factories reshape the whole day too.
+  d2 outsider: It credits ovens alone, but everyone being home from work probably matters too.
+  d3 investor: "When the ovens are on" is a guess at the cause, presented as fact.
+  d3 engineer: Pinning the shift on ovens is a guess the chart cannot carry; lower commercial load and a shrunken evening peak explain it equally.
+  d3 outsider: It may not be only ovens; people being home from work probably matters too.
+K5 (seven coal (P12)):
+  d1 investor: Picking 2022, a peak year, as the comparison flatters the contrast, and it does not say whether the zero comes from orders or delays.
+  d1 engineer: Retirements cluster at year end and are reported with a lag, so "0 so far" in December may not hold, and 2022 is a peak year picked for contrast.
+  d2 investor: Zero may partly reflect reporting lag, and it does not say whether federal orders or economics kept plants open.
+  d2 engineer: Zero in December may partly be reporting lag or delayed dates; the post gives no reason, such as federal orders keeping plants open.
+  d3 investor: Zero in December may partly reflect reporting lag, and "farewell tour" hides that federal orders, not plant owners, are driving it.
+  d3 engineer: Measuring against the peak year exaggerates the drop, and "so far" in December may only reflect late reporting of retirements.
+K6 (seven Dominion (P10)):
+  d1 investor: It does not say why or say anything about peak versus average, and the startup line is filler.
+  d2 investor: It never says data centers drive it, and the startup joke adds nothing.
+  d3 investor: It does not name data centres or the source, and 42% is high enough that I would check it before repeating.
+  d3 engineer: It does not say whether zone boundaries or metering changed, and average load says nothing about peak or reserve margin.
+K7 (seven Christmas (P8)):
+  d1 engineer: Comparing a holiday to weekdays rather than to weekends makes the drop look bigger than anything unusual.
+  d2 engineer: Comparing a holiday with weekdays only flatters the drop; against a December Sunday it would look ordinary.
+  d3 engineer: Weekday comparison without weather adjustment, and one year only, so the 19 percent could easily move several points year to year.
+K8 (filler CA-TX bills (P1)):
+  d1 engineer: The bill comparison flips by season, Texas far higher in summer, and California's average price hides large discounts for low-income customers.
+  d2 investor: It ignores climate and housing differences, so it hints at a fairness comparison it does not make.
+  d2 engineer: Averages hide a lot: California's mild coastal climate, discount programs and the spread of bills by region.
+  d2 outsider: It does not say why Texans use so much more, probably air conditioning, which makes the comparison feel a bit unfair.
+  d3 engineer: Mostly fair, but usage differences are climate and housing, not thrift, and an average bill hides California's low-income discount programs.
+K9 (seven PJM prices (P6)):
+  d1 investor: Tying this week's capacity auction to this year's retail rises implies a causal link the numbers alone do not show.
+  d1 engineer: "PJM states" is fuzzy since several are only partly in PJM, and pinning the gap on the auction ignores rate cases, fuel and transmission costs.
+  d2 investor: It implies the capacity auction caused the rise, which the numbers shown do not establish.
+  d2 engineer: It implies the capacity auction caused the gap, and several "PJM states" are only partly in PJM.
+  d2 outsider: It never explains PJM or a capacity auction, so I cannot tell if this is about my bill.
+  d3 investor: It implies the capacity auction caused the retail rise, when distribution and other costs also drive household bills.
+  d3 engineer: It implies the auction drives the gap, but state averages mix distribution and policy costs and several states are only partly in PJM.
+  d3 outsider: It assumes I know what PJM is and whether I live in one of those states.
+K10 (filler prices 7 yrs (P5)):
+  d1 investor: It does not say whether this is nominal; in real terms the streak is much less striking.
+  d1 engineer: Nominal, not inflation adjusted; in real terms prices were flat or falling for the first few of those years.
+  d2 investor: Nominal prices only; after inflation the story is much less dramatic.
+  d2 engineer: Probably nominal prices; much of the rise is general inflation, and the 2018 fall was a rounding-sized dip.
+  d2 outsider: It does not say by how much, so I cannot tell if it is a little or a lot.
+  d3 investor: It does not say nominal or inflation adjusted, and in nominal terms seven straight rises is unremarkable.
+  d3 engineer: These are nominal prices; adjusted for inflation several of those "rising" years were flat or falling, and the 2018 dip was a rounding-level change.
+K11 (seven Campbell (P4)):
+  d1 investor: Unclear whether 3,645 GWh is the whole year or only after the planned closing, which changes the point a lot.
+  d1 engineer: It is unclear whether 3,645 GWh is the whole year or only the output after the planned closing date, and the post's wording implies the latter.
+  d2 investor: It omits that a federal emergency order kept it open, and it is unclear whether 3,645 GWh is after May or all year.
+  d2 engineer: It omits the federal emergency order that kept Campbell open and who pays, and it is unclear whether the figure is all 2025.
+  d3 investor: It is unclear whether 3,645 GWh is the whole year or only after May, and it omits the federal order behind it.
+  d3 engineer: The retirement party framing hides that a federal emergency order, not the owner, kept it running; "after" versus whole-year output is slightly unclear.
+K12 (filler wait 5.4 yrs (P9)):
+  d2 engineer: It counts only plants that got built, so it says nothing about projects still waiting or withdrawn.
+  d3 engineer: It counts only projects that got built, so it understates the queue's real delay; the college comparison adds nothing.

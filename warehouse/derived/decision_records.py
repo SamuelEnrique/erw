@@ -360,7 +360,17 @@ GAS_PLANT = dict(
     tx_source="the same document, Table 4, \"Total overnight capital costs of new electricity generating technologies by "
               "region\", region 1 (TRE, Texas Reliability Entity), page 7 (page 13 of the PDF)",
     beside=dict(technology="Combined-cycle--single-shaft", size_mw=627, heat_rate_btu_per_kwh=6226, vom_usd_per_mwh=3.49,
-                fom_usd_per_kw_year=16.23, overnight_usd_per_kw=1086, overnight_tx_usd_per_kw=980))
+                fom_usd_per_kw_year=16.23, overnight_usd_per_kw=1086, overnight_tx_usd_per_kw=980),
+    # Chain 870, session 17030 (Samuel's part D of 11 December 2026): the reader chooses the turbine's heat rate, EIA's new
+    # unit above or the fleet's tested rate here, and the record opens at the fleet's. Read by chain 860 at 09:55 UTC on
+    # 11 December from the workbook below (kept in runs/c860/eia82/ on the data machine, sha256 4bff5a80...c971f): the
+    # row "Gas Turbine", column "Natural Gas", year 2025. The table's notes: heat rate at full load, weighted by net
+    # summer capacity, from Form EIA-860. Only the heat rate changes with the choice; the O&M and capital stay the new unit's.
+    fleet=dict(heat_rate_btu_per_kwh=10975,
+               what="the US gas-turbine fleet's average tested heat rate, natural gas, 2025: at full load, weighted by net summer capacity",
+               source="EIA, Electric Power Annual, Table 8.2, \"Average Tested Heat Rates by Prime Mover and Energy Source, "
+                      "2015 - 2025\", row Gas Turbine, column Natural Gas, 2025 (from Form EIA-860)",
+               url="https://www.eia.gov/electricity/annual/xls/epa_08_02.xlsx", retrieved="2026-12-11T09:55:00Z"))
 GAS_CO2 = dict(kg_per_mmbtu=52.91, lb_per_mmbtu=116.65,
                source="EIA, Carbon Dioxide Emissions Coefficients, by fuel, natural gas (release date 18 September 2024)",
                url="https://www.eia.gov/environment/emissions/co2_vol_mass.php", retrieved="2026-12-10T11:08:00Z",

@@ -36,6 +36,9 @@ import { XY } from "./Charts";
 import { internalRequest } from "@/lib/internalview";
 import zonesJson from "@/data/curtailment/ercot_zones.json";
 import { TexasZones, type ZonesFile } from "./TexasZones";
+// chain 870 (part A): below the system level, by place and hour; SPP's only in the internal view (BelowSystem.tsx)
+import belowJson from "@/data/curtailment/below_system.json";
+import { CaliforniaBelow, SppBelow, type BelowFile } from "./BelowSystem";
 
 // session 215: the price table whose hold the free-energy and worth sections of a grid take their words from
 const priceTableOf = (grid: string) => (grid === "isone" ? "isone_dam_zone_prices" : grid === "nyiso" ? "nyiso_dam_zone_prices" : "iso_dam_hub_prices");
@@ -352,6 +355,8 @@ export default async function CurtailmentPage({ searchParams }: { searchParams: 
           {c.grid === "caiso" ? <California c={keep} period={period} r={r} /> : null}
           {c.grid === "ercot" ? <Texas file={ercot} estimate={FACE.ercot.line} /> : null}
           {c.grid === "ercot" && internal ? <TexasZones file={zonesJson as unknown as ZonesFile} /> : null}
+          {c.grid === "caiso" ? <CaliforniaBelow file={belowJson as unknown as BelowFile} /> : null}
+          {c.grid === "spp" && internal ? <SppBelow file={belowJson as unknown as BelowFile} /> : null}
 
           {/* session 215: the prices behind "Where free energy is" and "What it is worth" are the grid's own hub and zone
               tables (free_energy.json and worth.json name them); a grid whose tables are "license needed" today

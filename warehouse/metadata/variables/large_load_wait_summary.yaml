@@ -159,6 +159,20 @@ columns:
   source_name: null
   documented_by: connector large_load_wait_summary.py
 variables:
+- name: expected_at_least
+  label: ERCOT only (chain 870). ERCOT's projection, not a measured wait, from a QSA's date to the first day of the quarter
+    ERCOT projects for the cohort's energization, in months of 30.4375 days (days in x_days)
+  unit: month
+  rows: 2
+  first: '2026-08-26T00:00:00Z'
+  last: '2026-08-26T00:00:00Z'
+- name: expected_at_most
+  label: ERCOT only (chain 870). The same projection to the last day of that quarter, in months of 30.4375 days (days
+    in x_days)
+  unit: month
+  rows: 2
+  first: '2026-08-26T00:00:00Z'
+  last: '2026-08-26T00:00:00Z'
 - name: lower_bounds
   label: The requests still waiting, or seen in two copies only (lower bounds, never in a median)
   unit: count
@@ -197,4 +211,11 @@ variables:
   rows: 26
   first: '2026-07-30T00:00:00Z'
   last: '2026-11-15T00:00:00Z'
+- name: waited_at_least
+  label: ERCOT only (chain 870). A lower bound shared by every load of a cohort ERCOT counts in aggregate, from a day ERCOT
+    states to the document that still counts the cohort waiting, in months of 30.4375 days (days in x_days); no median
+  unit: month
+  rows: 1
+  first: '2026-08-26T00:00:00Z'
+  last: '2026-08-26T00:00:00Z'
 second_look: null

@@ -2,7 +2,7 @@
 // Chain 820, session 15003 (part B): the records of /internal/decisions, worked and kept in this browser, and the count.
 // One record fits one screen at 1280 px: the question, the two options side by side with their assumptions, the dollars,
 // the tons and B less A, then the tables read in a small table, and a citation line to copy.
-import { useEffect, useState } from "react";
+import { useEffect, useState, type ReactNode } from "react";
 import { citation, countOf, loadRecords, printedDifference, removeRecord, wayWords, type DecisionRecord, type Option } from "@/lib/decisionrecord";
 
 const usd = (v: number | null, signed = false) => (v === null ? null : `${signed && v > 0 ? "+" : v < 0 ? "-" : ""}USD ${Math.abs(Math.round(v)).toLocaleString("en-US")}`);
@@ -43,7 +43,25 @@ function Side({ o, usdOver, tOver, tm, tmWhy }: { o: Option; usdOver?: string; t
   );
 }
 
-function Record({ r, onRemove }: { r: DecisionRecord; onRemove?: () => void }) {
+type Heat = { key: "fleet" | "new"; label: string; source: string };
+
+// chain 870 (Samuel's part D of 11 December 2026): record 4's heat rate, chosen by the reader; each choice names its source
+function HeatChooser({ heat, rate, setRate }: { heat: Heat[]; rate: string; setRate: (k: "fleet" | "new") => void }) {
+  return (
+    <fieldset className="mt-1 border border-rule p-2 text-xs" data-heat-rate={rate}>
+      <legend className="px-1 font-semibold">The turbine's heat rate</legend>
+      {heat.map((h) => (
+        <label key={h.key} className="mr-4 inline-flex items-baseline gap-1">
+          <input type="radio" name="heat-rate" value={h.key} checked={rate === h.key} onChange={() => setRate(h.key)} data-heat-choice={h.key} />
+          <span><span className="font-semibold">{h.label}</span> <span className="text-muted">({h.source})</span></span>
+        </label>
+      ))}
+      <p className="mt-1 text-muted">Only the heat rate changes: the turbine's fuel and CO2 move with it; its O&amp;M and capital stay the new unit's, and the grid's figures do not move.</p>
+    </fieldset>
+  );
+}
+
+function Record({ r, onRemove, chooser }: { r: DecisionRecord; onRemove?: () => void; chooser?: ReactNode }) {
   const [copied, setCopied] = useState(false);
   // chain 840 (rows BW6, BW2): the differences of the figures as printed, and which way the tons run, in words
   const du = printedDifference(r.a.usd, r.b.usd), dt = printedDifference(r.a.t, r.b.t);
@@ -55,6 +73,7 @@ function Record({ r, onRemove }: { r: DecisionRecord; onRemove?: () => void }) {
     <article className="mb-6 border-t-2 border-ink pt-2" data-record={r.id} data-record-from={r.from}>
       <h2 className="text-lg font-semibold">{r.question}</h2>
       <p className="text-xs text-muted">{r.period}. Dollars: {r.usdWords}. Tons: {r.tWords}.{r.tm ? ` At the marginal rate: ${r.tm.words}.` : ""}</p>
+      {chooser}
       <div className="mt-2 grid gap-2 md:grid-cols-[1fr_1fr_14rem]">
         <Side o={r.a} usdOver={r.usdOver} tOver={r.tOver} tm={r.tm?.a} tmWhy={r.tm?.aWhy} />
         <Side o={r.b} usdOver={r.usdOver} tOver={r.tOver} tm={r.tm?.b} tmWhy={r.tm?.bWhy} />
@@ -91,9 +110,12 @@ function Record({ r, onRemove }: { r: DecisionRecord; onRemove?: () => void }) {
   );
 }
 
-export function Decisions({ worked }: { worked: DecisionRecord[] }) {
+export function Decisions({ worked: fleetWorked, byRate, heat }: { worked: DecisionRecord[]; byRate?: Record<"fleet" | "new", DecisionRecord[]>; heat?: Heat[] }) {
   const [mine, setMine] = useState<DecisionRecord[]>([]);
   const [read, setRead] = useState(false);
+  const [rate, setRate] = useState<"fleet" | "new">("fleet");
+  const worked = byRate?.[rate] ?? fleetWorked;
+  const chooser = heat && heat.length > 1 && byRate ? <HeatChooser heat={heat} rate={rate} setRate={setRate} /> : null;
   useEffect(() => { setMine(loadRecords()); setRead(true); }, []);
   const all = [...mine, ...worked];
   const c = countOf(all);
@@ -119,7 +141,7 @@ export function Decisions({ worked }: { worked: DecisionRecord[] }) {
       {mine.length ? <h2 className="mb-2 text-xl">Made in this browser</h2> : null}
       {mine.map((r) => <Record key={r.id} r={r} onRemove={() => { removeRecord(r.id); setMine(loadRecords()); }} />)}
       <h2 className="mb-2 text-xl">Worked records</h2>
-      {worked.map((r) => <Record key={r.id} r={r} />)}
+      {worked.map((r) => <Record key={r.id} r={r} chooser={r.id === "worked-gas" ? chooser : undefined} />)}
     </>
   );
 }

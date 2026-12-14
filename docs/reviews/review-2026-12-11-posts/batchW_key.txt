@@ -1,0 +1,8 @@
+W1=control Thanksgiving
+W2=Easter, video line as the film is built (V8)
+W3=negative control: gasoline 11 weeks (seven of 10 December)
+W4=map: the price by state, video line as built (V6)
+W5=Christmas lights, video line as built (V2)
+W6=negative control: batteries (seven of 10 December)
+W7=gasoline fell 15.6%, video line as built (V4)
+W8=control queue

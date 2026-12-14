@@ -1,0 +1,80 @@
+post | what | per draw: stop I/E/O, pass on I/E/O, says I/E/O | R0 draws | R4 draws | R4 | trade too
+W1 | control Thanksgiving | d1 .yy ..y yyy; d2 ..y ... yyy; d3 .yy .y. yyy | 0 of 3 | 3 of 3 | forward | no
+W2 | Easter, video line as the film is built (V8) | d1 yyy .y. yyy; d2 yy. .y. yyy; d3 .yy .yy yyy | 1 of 3 | 2 of 3 | forward | yes
+W3 | negative control: gasoline 11 weeks (seven of 10 December) | d1 ..y ... xxx; d2 ..y ... xxy; d3 ..y ... xxx | 0 of 3 | 0 of 3 | dies | no
+W4 | map: the price by state, video line as built (V6) | d1 yyy y.. yyy; d2 yyy y.. yyy; d3 yyy y.. yyy | 3 of 3 | 3 of 3 | forward | yes
+W5 | Christmas lights, video line as built (V2) | d1 ..y .yy yyy; d2 ..y ..y yyy; d3 ..y ..y yyy | 0 of 3 | 3 of 3 | forward | no
+W6 | negative control: batteries (seven of 10 December) | d1 y.. ... yyy; d2 y.. ... yyy; d3 y.. ... yyx | 0 of 3 | 0 of 3 | dies | no
+W7 | gasoline fell 15.6%, video line as built (V4) | d1 yyy ... yyy; d2 yyy y.. yyy; d3 yyy ... yyy | 3 of 3 | 3 of 3 | forward | yes
+W8 | control queue | d1 ..y ... yyx; d2 ..y ... yyx; d3 y.y ... yyx | 0 of 3 | 0 of 3 | dies | no
+
+means judged 'cannot say' by the mechanical reading:
+  W3 d1 investor: cannot say for sure; "$1.01 a gallon" reads like the price, which is absurd, so I assume it fell $1.01 over eleven weeks.
+  W3 d1 engineer: cannot say; "$1.01 a gallon" reads like the pump price, which is absurd, so I assume it is the total drop over eleven weeks.
+  W3 d1 outsider: Gas prices have dropped eleven weeks in a row, but I cannot tell if $1.01 is the price or how much it fell.
+  W3 d2 investor: cannot say; "$1.01 a gallon" reads as the pump price, which is implausible, so I assume it is the total fall over eleven weeks.
+  W3 d2 engineer: cannot say; "down 11 weeks straight, $1.01 a gallon" reads like the price is $1.01, and I can't tell whether $1.01 is the total drop.
+  W3 d3 investor: cannot say for sure: "$1.01 a gallon" reads like the price itself, though I guess it means the total drop over eleven weeks.
+  W3 d3 engineer: cannot say; "down 11 weeks straight, $1.01 a gallon" reads as if gas costs $1.01, or maybe fell $1.01 in total.
+  W3 d3 outsider: Gas prices have dropped every week for eleven weeks, but I cannot tell whether $1.01 is the drop or the price.
+  W6 d3 outsider: cannot say; "MW" and "batteries" on a grid lost me, something about Texas saving sunshine for evening.
+  W8 d1 outsider: cannot say; the divorce line caught me, then "capacity" and "asked to connect to the grid" lost me, something about power projects being can
+  W8 d2 outsider: cannot say; the divorce line caught me, then "capacity that asked to connect to the grid" lost me completely.
+  W8 d3 outsider: cannot say; the divorce line caught me, then "capacity that asked to connect to the grid" lost me completely.
+
+editor's judgments applied: none
+
+faults named (every 'wrong' that is not 'none'):
+W1 (control Thanksgiving):
+  d1 engineer: The ovens are a guess at the cause; it says nothing about whether the shifted peak is higher or lower than normal.
+  d2 investor: "when the ovens are on" is asserted as the cause, not shown; it could just be no workday pattern.
+  d2 engineer: Holiday load looks like a Sunday load, with offices shut, so blaming ovens is a guess the chart cannot show; and "6 to 7 pm" doesn't say which time zone.
+  d2 outsider: "when the ovens are on" sounds like a guess about the cause, though it is probably right.
+  d3 engineer: Crediting it all to ovens is a guess; holiday load looks like a weekend, with offices shut and lighting and heating patterns changed too.
+W2 (Easter, video line as the film is built (V8)):
+  d1 engineer: Easter is only special for being a spring Sunday that moves around; any mild April Sunday would do, so naming Easter overstates it.
+  d2 investor: The rooftop solar part is offered as a cause without any number behind it.
+  d3 engineer: Easter is just the spring Sunday that happens to fall right; the holiday itself does little, though the post mostly says so.
+W3 (negative control: gasoline 11 weeks (seven of 10 December)):
+  d1 investor: the $1.01 figure is ambiguous enough to look like an error, and the cute lines add nothing.
+  d1 engineer: The headline number is ambiguous enough to read as a $1.01 gallon, which is misleading.
+  d1 outsider: "$1.01 a gallon" reads like the price at the pump, which cannot be right, so it looks like a mistake.
+  d2 investor: The headline figure is ambiguous enough to read as a $1.01 gas price, which is misleading.
+  d2 engineer: The $1.01 figure has no label, so it reads as the pump price, which is absurd; the cute copy hides the only number.
+  d2 outsider: "$1.01 a gallon" reads like gas costs a dollar, which is plainly not what I pay in Ohio.
+  d3 investor: "$1.01 a gallon" without "down" or a start and end price reads as an impossible pump price.
+  d3 engineer: The line as written suggests a $1.01 pump price, which is plainly not true, and the cute tone does not help.
+  d3 outsider: Gas is not $1.01 a gallon anywhere I fill up, so that line reads as wrong or confusing.
+W4 (map: the price by state, video line as built (V6)):
+  d1 investor: nominal, so against roughly 3% inflation the real rise is smaller than the headline suggests, though it is flagged.
+  d1 engineer: Not inflation-adjusted, so roughly half the rise is general inflation, and Connecticut's fall likely reflects charges moved off bills, not cheaper power.
+  d2 investor: Nominal only, so roughly half the rise is inflation, and Connecticut's fall likely reflects a charge shift the post does not explain.
+  d2 outsider: It does not tell me what happened in Ohio, which is the only state I care about.
+  d3 engineer: Average revenue per kWh is not anyone's tariff, and nominal 6% against roughly 3% inflation is a smaller real rise than it sounds.
+  d3 outsider: It does not say what happened in Ohio, which is the one state I care about.
+W5 (Christmas lights, video line as built (V2)):
+W6 (negative control: batteries (seven of 10 December)):
+  d1 investor: no context on installed capacity or the evening price, so I cannot tell if 5,782 MW is strong or weak.
+  d1 engineer: "Sunshine saved" implies they charge from solar specifically; they charge from the grid on price, and no fleet size is given to judge 5,782 MW.
+  d2 investor: "Sunshine saved" implies they charge only from solar, which the post does not show; the tone is a bit cute for the number.
+  d2 engineer: "Sunshine saved" is a simplification, since batteries charge on cheap grid hours, not solar alone; without installed capacity, 5,782 MW has no scale.
+  d3 engineer: Batteries charge on cheap prices, not specifically sunshine, and an average of 5,782 MW means little without the fleet's size.
+W7 (gasoline fell 15.6%, video line as built (V4)):
+  d1 investor: it follows a sharp climb, so it is partly a reversal, not comparable to 2008 or 2020 demand collapses.
+  d1 engineer: I doubt 2014 had a four-week fall that steep, since that slide was long and gradual, but I cannot check it here.
+  d2 investor: Listing crisis years like 2008 and 2020 hints at a demand shock, when this may simply be the September spike unwinding.
+  d2 engineer: Not quite unfair, but steep falls nearly always follow spikes, so the rarity partly reflects the late-September climb it mentions.
+  d2 outsider: It stops at 30 November, so I still do not know what gas costs now.
+  d3 investor: listing 2008 and 2020 beside today hints at a crash without saying the cause, which could mislead.
+  d3 engineer: Starting the window on 2 November rather than the September peak is a choice, and the earlier years' causes differ completely.
+  d3 outsider: Listing 2008 and 2020 makes it sound like a crash is coming without saying whether that matters.
+W8 (control queue):
+  d1 investor: the divorce statistic is dated and the comparison is unfair, since many queue requests are speculative placeholders, not failed projects.
+  d1 engineer: The divorce line is a stale, disputed statistic, and withdrawal largely reflects speculative and duplicate queue positions, not projects "failing" like marriages.
+  d1 outsider: The "half of marriages end in divorce" figure is an old, shaky claim, and joking about divorce feels cheap for a point about power.
+  d2 investor: "Half of marriages end in divorce" is a tired, overstated statistic, and the comparison is glib.
+  d2 engineer: The divorce line is a dated, disputed statistic, and a queue withdrawal is no failed marriage: many requests are speculative duplicate positions, never meant to be built.
+  d2 outsider: The "half of marriages end in divorce" line is an old figure I have heard is out of date.
+  d3 investor: the divorce comparison is glib, the "half" figure is a disputed statistic, and queue requests are often speculative placeholders rather than failed projects.
+  d3 engineer: The divorce figure is an outdated myth, and queue capacity is inflated by speculative and duplicate requests, so "worse than marriages" is unfair.
+  d3 outsider: The "half of marriages end in divorce" line is an old, shaky number and feels like a cheap hook.

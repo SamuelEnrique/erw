@@ -4,6 +4,8 @@ Energy Research Warehouse (ERW), session 189. Written and read on 11 October 202
 
 Sections 3a and 3b, on PUDL and the Stanford grid platform, were added on 10 December 2026 (chain 830, session 15400) from pages read that day (section 8.5). The other sections stand as read on 11 October 2026 and were not read again; where the repository has moved since, section 3c says so.
 
+Section 1a, which sets the whole document on Samuel's three phases, and section 3e, what PUDL's, Grid Status's and the Stanford platform's pages said on 11 December 2026, were added that day (chain 895, session 17900) from pages read then (section 8.7). The longer reading, with every count of the ERW recounted, is `docs/architecture/three-phases.md`. No earlier statement was removed. Where a later reading changes an earlier one, the earlier stands with its date and the later is beside it.
+
 ## 1. What this document is
 
 - A comparison of the ERW with two companies that publish electricity data: Grid Status and Electricity Maps.
@@ -16,6 +18,41 @@ Sections 3a and 3b, on PUDL and the Stanford grid platform, were added on 10 Dec
 - **How to read "does not".** It means that the thing was not found on the pages read. Section 8 lists those pages. The companies have more pages than were read: the ceiling was 30 requests.
 - **This is a dated reading.** Both companies change their products often. Before quoting this document, read the page again and change the date.
 - The ERW has no connection with either company and is endorsed by neither.
+
+## 1a. The three phases (added 11 December 2026)
+
+Samuel's framework for the ERW has three phases, and this document now reads every neighbor on them.
+
+- **Phase 1, harmonization.** Every source is cleaned into one standard, with source, read time, vintage and license on every row.
+- **Phase 2, the context layer.** One record that the tools, the Python package and the AI all read, and no number without its query.
+- **Phase 3, the research agent.** A decision answered in dollars and tons, with the file that reproduces it.
+
+### 1a.1 Where each sits
+
+Each cell rests on the markers of the section named in its row. A marker's date is its row's date in section 8. "Not found" means not found on the pages read.
+
+| | Phase 1: harmonization | Phase 2: the context layer | Phase 3: the research agent | Read on |
+|---|---|---|---|---|
+| Grid Status (sections 2, 3e) | The market's data for nine grid operators and the EIA; hosted data "with consistent column names, timestamp formats, and DST handling" [G2] [G11]; a source URL and primary key for each dataset [G8] | A REST API, Snowflake delivery, and since 23 November 2026 (section 3c) a hosted MCP server through which an AI client can search its datasets, query them and run read-only SQL [G2] [G10] [G12] | Commentary by its Markets team and advisory calls [G9]; a decision in dollars and tons was not found | 11 October and 11 December 2026 |
+| Electricity Maps (section 3) | Open parsers that "collect and standardize electricity data" [E7]; gaps filled by estimates [E4] | An API with five kinds of endpoint and a datasets portal [E2] [E6] | Its own forecasts for power markets [E2]; a decision in dollars and tons was not found | 11 October 2026 (section 3c: 10 December, for the count only) |
+| PUDL (sections 3a, 3e) | The government's forms cleaned, linked across years and agencies, tested after every nightly build, raw inputs archived [P1] | Parquet and DuckDB, a data viewer, a DOI for each stable release, and an agent skill for AI coding agents [P2] | Not found: the data serve their users' own analysis [P1] | 10 and 11 December 2026 |
+| The Stanford grid platform (sections 3b, 3e) | Planned: generation, transmission, outages, emissions, prices, weather and demographics [S5] | Planned: "a near-real-time visualization and decision-support tool" [S5] | Planned: estimates of electricity not served and assessments of investments [S5] | 10 and 11 December 2026 |
+| EIA's Hourly Electric Grid Monitor (section 3d) | The source itself, "preliminary data" made available "as-is" [H9] | Dashboards, an API and bulk files, free [H3] [H7] | Not its subject [H7] | 10 December 2026 |
+| The ERW (sections 4 to 6) | 601 public tables. `source` is on every row of all of them; the address and read time on every row of 557 (56.9 percent of public rows); the vintage on every row of 214 (18.3 percent). The license is kept per source and per table, not per row | A Python package with three backends, a briefing for AI assistants, `/ask` with a check that every number came from a query, and every number a page draws through its number component carrying the table and key it was read from. One table is in a released version. No public API and no MCP server | A decision record in dollars and tons, and typed questions answered only when the CSV, Python and Stata files reproduce them. Internal only | 11 December 2026, `docs/architecture/three-phases.md` |
+
+### 1a.2 Where this document's sections fall
+
+| Phase | Sections |
+|---|---|
+| 1, harmonization | 3a (PUDL), 3d (the federal source), 4.3 (the whole system in one warehouse), 4.4 (provenance by design), 5 (the overlap on purpose, and the one dependency), 6.3 (being current) |
+| 2, the context layer | 4.4 (a citable, versioned record), 4.5 (questions answered from the tables), 6.1 and 6.2 (the API, the service, freshness) |
+| 3, the research agent | 3b (the Stanford platform's planned metrics), 4.1 (the cost-of-power tools), 4.2 (the finding cards) |
+
+### 1a.3 What follows
+
+- **Phase 1.** PUDL is ahead on the federal forms, and Grid Status and EIA are ahead on the market's data and on being current. The ERW's own count shows what it lacks: the read time is missing on 43.1 percent of public rows and the vintage on most (`docs/architecture/three-phases.md`, section 1.3).
+- **Phase 2.** Grid Status (a hosted MCP server) and PUDL (an agent skill and versions with DOIs) let an outside AI read their data today. The ERW's context layer is real but internal. A check of every number against the query it came from was not found on the other projects' pages read.
+- **Phase 3.** None of the pages read describes a decision answered in dollars and tons with a file that reproduces it. The Stanford platform's page plans the nearest thing: investments assessed on cost and on emissions. The ERW's phase 3 exists today and is internal only.
 
 ## 2. Grid Status
 
@@ -221,6 +258,33 @@ The federal page the ERW's largest tables come from, set beside the ERW as a nei
 - **What the ERW adds beside it.** Prices and ancillary service prices beside those hours (41 tables), so that an hour's megawatts become a project's dollars and tons; queues, large-load tariffs, policy and projects; and one clock, where the Monitor publishes each balancing authority in a local time zone of the authority's choosing and names six that report in a zone "users might not expect". [H7]
 - **What follows.** The ERW is not a better grid monitor and should not be presented as one. Where a reader wants the grid's condition this hour, the right answer is to send them to EIA.
 
+## 3e. PUDL, Grid Status and the Stanford grid platform, read again on 11 December 2026
+
+Read for section 1a from the pages of section 8.7. Where a page's copy has the same hash as the copy of 10 December, the page did not change and the earlier sections stand.
+
+### 3e.1 Grid Status
+
+- **A hosted MCP server.** "For AI agents: connect to the Grid Status MCP server" [G2]. It "lets AI assistants and coding agents search our datasets, query grid data, read Grid Status Insights, and more" [G12].
+  - Among its tools, one "Runs a read-only SQL query across datasets, for aggregates, rankings, and joins" [G12].
+  - "The agent acts as you, so it can only reach the data your plan includes." [G12]
+  - Its page suggests a way to work: "use MCP to explore datasets and draft a query, then ask the agent to turn it into a script that uses the API key and the Python client" [G12].
+- **The open-source library** now reads "Minimally processed data fetched directly from ISO, EIA, and EPA sources" [G11]. On 11 October it named ISO and EIA sources (section 2.1).
+- **Worked examples.** "Complete, copy-paste-ready examples for common energy market analysis tasks using the Grid Status API" [G13].
+- **The Insights** are still written by people: "Each post is authored by our own Grid Status Markets team" [G9].
+- **What this changes here.** Section 4.5 said, on 11 October, that whether either company answers questions over its data was not found. Since then, Grid Status's MCP server lets a user's own AI client ask questions of its data [G12]. Section 4.5's sentence stands as a reading of that day.
+
+### 3e.2 PUDL
+
+- The copies of its index, its data access page, its target datasets and its citation page have the same hashes as on 10 December 2026 (section 8.7). Section 3a stands.
+- **Its context layer for AI.** The PUDL agent skill teaches an AI coding agent to "discover which PUDL tables exist and what each table and column means" and to "surface data-quality caveats and usage warnings recorded in the table metadata" [P2].
+- Its newest release is still v2026.12.0 of 8 December 2026 [P3].
+
+### 3e.3 The Stanford grid platform
+
+- Its page's text is as quoted in section 3b.1. The page names the platform "An integrated platform for grid reliability, affordability, and sustainability", and no other name for it was found on the pages read [S5].
+- The Accelerator's list of project pages, unchanged since 10 December, holds one page for it [S3].
+- **Where its plan meets the three phases.** "Beyond visualization, the platform will generate new metrics and insights, including estimates of electricity not served during outages and assessments of investments that can improve reliability, reduce costs, lower emissions, and strengthen resilience." [S5] That is phase 3 seen from the public interest: an investment judged on its cost and its emissions.
+
 ## 4. What the ERW does that was not found on their pages
 
 Status words: **built** means the code, the table and the page exist in this repository. **In review** means a visitor cannot open the page today: every page of the site is `review` in `site/lib/release.ts` (session 166), and the internal view opens them (`docs/release-gate.md`).
@@ -278,6 +342,7 @@ One data standard, three table shapes (`docs/datastandard.md`). What each table 
 
 - `/ask` answers a question from the warehouse with four read-only tools. Every number in an answer must appear in a tool result (`ARCHITECTURE.md`, section 1; `warehouse/chat/`). Built, in review.
 - Grid Status's "Ask the docs" searches its documentation [G2]. Whether either company answers questions over its data was not found on the pages read.
+- **Added 11 December 2026.** Grid Status's hosted MCP server now lets a user's own AI client search, query and run read-only SQL over its datasets [G12] (section 3e.1). What the ERW's `/ask` adds is its check: every number in an answer must appear in a tool result. A check of that kind was not found on the pages read. `/ask` is in review, and the ERW has no server an outside AI client can connect to.
 
 ## 5. Where the ERW overlaps on purpose
 
@@ -312,6 +377,10 @@ The ERW depends on Grid Status's open-source library. It depends on nothing else
 - **Where it is not used.** Where the library's reading would break an ERW rule, the connector reads the report itself. Example: `warehouse/connectors/caiso_as_prices.py`, because the library's reader fills missing cells with zero (`docs/methods/capacity_and_ancillary.md`).
 - **Under which license.** The three-clause BSD text, "Copyright 2022 James Max Kanter" [L1]. The ERW installs the library from PyPI and does not redistribute it. The third clause forbids using the holder's or contributors' names to endorse a derived product: the ERW claims no endorsement.
 - **What is not used.** The hosted Grid Status API, its Python client `gridstatusio`, and any Grid Status dataset. Any Electricity Maps parser, API or dataset. A search of the repository's code for both names on 11 October 2026 found only the three imports above (the search is in `scripts/check_positioning.py`).
+- **Read again on 11 December 2026.** The same search finds two more files.
+  - A fourth file imports the library: `warehouse/analysis/caiso_southern_nodes.py` (session 273), an analysis that reads CAISO's OASIS prices through it. It reads CAISO's own reports, as the three connectors do.
+  - One data file names Electricity Maps: `site/data/findings_audit.json`, where a finding's check of whether it is already known cites Electricity Maps' public "grid in review" pages as earlier reports. No data of Electricity Maps is read or held.
+  - The check's own list of importers in `scripts/check_positioning.py` still names three files, so the check fails on both until its list is mended. That is a change to code, not to this document.
 - **The risk.** A change in the library, or an end to its maintenance, would stop three connectors. `.claude/skills/erw-add-connector/SKILL.md` records the library bugs already worked around.
 
 ## 6. Where they are ahead of the ERW
@@ -328,6 +397,7 @@ The ERW depends on Grid Status's open-source library. It depends on nothing else
 | People | A Markets team that writes commentary and takes advisory calls [G9] | One builder, working in sessions with an AI assistant, as a Stanford independent study (`README.md`, "Lineage" and "Session log"; `CLAUDE.md`) |
 | Working tools | Alerts, custom dashboards, a forecast-vintage tool [G4] | None of the three: `docs/tools.md` lists every tool |
 | Commercial standing | It sells paid subscriptions, Enterprise subscriptions and contracts [G8] [G9] [G10]. The pages read give no customer count | No customer and no price. No page is open to visitors today (`site/lib/release.ts`) |
+| AI clients (added 11 December 2026) | A hosted MCP server any MCP client can connect to, with tools to search datasets, query them and run read-only SQL [G12] | None. `/ask` and Research's planner are the ERW's own AI readers, in review or internal (`docs/architecture/three-phases.md`, section 2.3) |
 
 The ERW's price connectors are built on Grid Status's library (section 5.3). On reading grid operators' reports, the ERW follows; it does not lead.
 
@@ -364,6 +434,8 @@ Counted from the ERW's own register, `warehouse/metadata/coverage.csv` as commit
 - **Not complete about them.** Their prices (Grid Status), terms of use (both), customers and funding were not read and are not stated. A thing not found on the pages read may still exist.
 - **Not a partner.** The ERW uses one open-source library of Grid Status under its license. Neither company reviews or endorses the ERW, and neither was asked about this document.
 - **Not permanent.** Section 4 lists what was not found on their pages on one day. Either company could add any of it.
+- **Not yet a context layer an outside AI can read** (added 11 December 2026). Grid Status and PUDL offer one today (section 3e). The ERW's is internal (section 1a).
+- **Not a ranking on the three phases.** Section 1a sets each project where its own pages place it. It gives no score.
 
 ## 8. Sources
 
@@ -441,6 +513,9 @@ Requests in all: 29 of a ceiling of 30 (`archive/sessions/SESSION_189_REPORT.md`
 | `scripts/check_positioning.py` | The check of this document |
 | `docs/reviews/accelerator-2026-12-10/difference.csv`, `docs/reviews/accelerator-2026-12-10/build_difference.py`, `docs/reviews/accelerator-2026-12-10/difference_totals.md`, `docs/reviews/accelerator-2026-12-10/difference.md`, `exports/redivis-starter/README.md` | Sections 3a to 3c: the count of the ERW's public tables beside PUDL and Grid Status, its builder, its totals, and the one-screen reading with CommonGrid |
 | `docs/reviews/accelerator-2026-12-10/difference_more_totals.md`, `docs/reviews/accelerator-2026-12-10/build_difference_more.py`, `docs/reviews/accelerator-2026-12-10/difference_more_rules.csv` | Sections 3c and 3d: the same count beside Electricity Maps and EIA's Hourly Electric Grid Monitor, its builder and the rules read from their pages |
+| `warehouse/run_data_machine_tables.sh` | Section 6.3: the tables put on the data machine's daily run in session 247 |
+| `docs/architecture/three-phases.md` | Sections 1a, 3e, 4.5, 6.1 and 7: the ERW and its neighbors on the three phases, every count recounted by `docs/architecture/three_phases_count.py` |
+| `warehouse/analysis/caiso_southern_nodes.py`, `site/data/findings_audit.json` | Section 5.3: the fourth file that imports the library, and the data file that names Electricity Maps |
 
 ### 8.5 Pages read on 10 December 2026 (sections 3a to 3c)
 
@@ -478,3 +553,29 @@ Fetched between 09:01 and 09:22 UTC on 10 December 2026, 22 requests in all, eac
 | H3 | `https://www.eia.gov/opendata/` | The open data page: the API route for hourly balancing authority data, the bulk files, "free of charge" | `a3103bddc4d0` |
 | H7 | `https://www.eia.gov/electricity/930-content/about.html` | "About the EIA-930 data": the data elements, their timing, the emissions method, the downloads | `3f99228141fd` |
 | H9 | `https://www.eia.gov/electricity/930-content/notes-sources/all-visuals.html` | The source line and disclaimer under every chart | `1065016a6a73` |
+
+### 8.7 Pages read on 11 December 2026 (sections 1a and 3e)
+
+Fetched between 21:21 and 21:29 UTC on 11 December 2026, 19 requests in all, each host's robots file first (raw.githubusercontent.com has none: section 8.2). "Copy" is the first twelve characters of the SHA-256 of the copy kept during the session (in the folder runs/c895/pages, which git ignores: the copies are the publishers' text and are not republished here). An ID already used in sections 8.1 or 8.5 names the same address, read again. The same list, with what each page was read for in `docs/architecture/three-phases.md`, is that document's section 6. Electricity Maps' pages and EIA's were not read again: section 1a's cells for them rest on the readings of sections 8.1 and 8.6.
+
+| ID | Address | Read for | Copy |
+|---|---|---|---|
+| P0 | `https://docs.catalyst.coop/robots.txt` | Whether the host may be read: it disallows nothing | `8fa3036c68bf` |
+| P1 | `https://docs.catalyst.coop/pudl/en/latest/index.html.md` | Unchanged since 10 December (same hash) | `e7f69805a96d` |
+| P2 | `https://docs.catalyst.coop/pudl/en/latest/data_access.html.md` | The agent skill; unchanged since 10 December (same hash) | `bea4f8afb5b9` |
+| P3 | `https://docs.catalyst.coop/pudl/en/latest/release_notes.html.md` | The newest release | `fa77a5d934b1` |
+| P9 | `https://docs.catalyst.coop/pudl/en/latest/data_sources/future_data.html.md` | Unchanged since 10 December (same hash) | `a7ed61685593` |
+| P15 | `https://docs.catalyst.coop/pudl/en/latest/citations_media/how_to_cite_pudl.html.md` | Unchanged since 10 December (same hash) | `a9094329640c` |
+| G1 | `https://www.gridstatus.io/robots.txt` | Whether the host may be read: it disallows nothing | `542aa08826bf` |
+| G2 | `https://www.gridstatus.io/llms.txt` | The MCP server, the API, the documentation search; unchanged since 10 December (same hash) | `637fad729cae` |
+| G3 | `https://docs.gridstatus.io/robots.txt` | Whether the host may be read: it allows every path | `b4790d0e0dc9` |
+| G4 | `https://docs.gridstatus.io/llms.txt` | The index of its documentation | `ae7af024b488` |
+| G8 | `https://docs.gridstatus.io/data/data-catalog.md` | The catalog's annotations for each dataset | `3fa302a24688` |
+| G9 | `https://docs.gridstatus.io/monitor/insights-feed.md` | Who writes the Insights | `15efa4f5e65f` |
+| G11 | `https://raw.githubusercontent.com/gridstatus/gridstatus/main/README.md` | The open-source library against the hosted service | `53f659e4927a` |
+| G12 | `https://docs.gridstatus.io/developers/ai-agents/mcp-server.md` | The hosted MCP server: what it does, its tools, its access | `9a0f61ae7da0` |
+| G13 | `https://docs.gridstatus.io/developers/guides/recipes.md` | Its worked examples of analysis | `ccb533e2aceb` |
+| S0 | `https://sustainability-accelerator.stanford.edu/robots.txt` | Whether the host may be read: it disallows nothing | `0f7f662636af` |
+| S1 | `https://sustainability-accelerator.stanford.edu/project/data-commons-climate-energy-and-sustainability/` | The Stanford Data Commons | `61f49ae99f44` |
+| S3 | `https://sustainability-accelerator.stanford.edu/sdss_project-sitemap.xml` | The list of project pages; unchanged since 10 December (same hash) | `d0a3a6dca2f1` |
+| S5 | `https://sustainability-accelerator.stanford.edu/project/integrated-platform-grid-reliability-affordability-and-sustainability/` | The grid platform; its text as quoted in section 3b.1 | `b75f7fa5e2ea` |

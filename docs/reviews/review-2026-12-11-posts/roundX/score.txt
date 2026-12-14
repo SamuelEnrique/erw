@@ -1,0 +1,72 @@
+post | what | per draw: stop I/E/O, pass on I/E/O, says I/E/O | R0 draws | R4 draws | R4 | trade too
+X1 | Christmas lights, video line as built (V2) | d1 ..y ..y yyy; d2 ..y ..y yyy; d3 ..y ..y yyy | 0 of 3 | 3 of 3 | forward | no
+X2 | control queue | d1 y.y ... yyx; d2 y.. ... yyx; d3 y.. ... yyx | 0 of 3 | 0 of 3 | dies | no
+X3 | Easter, video line as the film is built (V8) | d1 yyy .yy yyy; d2 yyy .yy yyy; d3 yyy .yy yyy | 3 of 3 | 3 of 3 | forward | yes
+X4 | negative control: batteries (seven of 10 December) | d1 ... ... yyy; d2 y.. ... yyy; d3 ... ... yyy | 0 of 3 | 0 of 3 | dies | no
+X5 | gasoline fell 15.6%, mended (2014 to 2015, the newest week) (W7) | d1 yyy ..y yyy; d2 yyy ... yyy; d3 yyy ..y yyy | 3 of 3 | 3 of 3 | forward | yes
+X6 | control Thanksgiving | d1 ..y ... yyy; d2 .yy ..y yyy; d3 .yy ... yyy | 0 of 3 | 3 of 3 | forward | no
+X7 | map: the price by state, video line as built (V6) | d1 yyy y.y yyy; d2 yyy yyy yyy; d3 yyy y.y yyy | 3 of 3 | 3 of 3 | forward | yes
+X8 | negative control: gasoline 11 weeks (seven of 10 December) | d1 ..y ... yyy; d2 ..y ..y yxy; d3 ..y ..y xyy | 0 of 3 | 1 of 3 | dies | no
+
+means judged 'cannot say' by the mechanical reading:
+  X2 d1 outsider: cannot say exactly; most power projects that applied to hook up apparently quit, but "capacity" and "connect to the grid" lost me.
+  X2 d2 outsider: cannot say exactly; something about most power projects giving up on joining something, but "capacity" and "connect to the grid" lost me.
+  X2 d3 outsider: cannot say; the divorce line caught my eye, but "capacity that asked to connect to the grid" lost me, something about power projects getting
+  X8 d2 engineer: cannot say for sure: "$1.01 a gallon" reads at first as the price, and only on a second look as the total fall over eleven weeks.
+  X8 d3 investor: cannot say for sure; "$1.01 a gallon" reads like the price, though I think it means the total drop over eleven weeks.
+
+editor's judgments applied: none
+
+faults named (every 'wrong' that is not 'none'):
+X1 (Christmas lights, video line as built (V2)):
+X2 (control queue):
+  d1 investor: Comparing this to marriages is glib: many queue requests are speculative or duplicate placeholders, so "withdrawn" overstates failure, and the divorce figure is dated.
+  d1 engineer: The divorce comparison is unfair: developers file speculative duplicate requests, so withdrawn capacity is not a failure rate the way divorce is.
+  d1 outsider: Opening with a divorce statistic feels cheap, and that "half of marriages" figure is old and disputed.
+  d2 investor: The divorce comparison is glib, and queue capacity is inflated by speculative placeholder requests, so "do worse" overstates real project failure.
+  d2 engineer: The divorce comparison is cheap: queue requests are often speculative placeholders, so a high withdrawal rate is the queue's design, not a failure rate like marriage.
+  d2 outsider: The divorce line feels like a cheap hook, and I have heard the "half of marriages" figure is outdated.
+  d3 investor: The divorce line is a tired, disputed statistic, and withdrawals include many speculative and duplicate requests, so "do worse" overstates the failure.
+  d3 engineer: The divorce comparison is unfair, since queue requests are cheap speculative options and duplicate positions, not commitments, and "half of marriages" is itself a shaky number.
+  d3 outsider: Comparing marriages to power projects feels like a gimmick, and the half-of-marriages-end-in-divorce figure is something I have heard is not really true anymore.
+X3 (Easter, video line as the film is built (V8)):
+  d2 engineer: It credits Easter itself when any mild April Sunday might be nearly as low; the post half admits this.
+  d3 engineer: Easter is mostly standing in for "mild spring Sunday"; any nearby Sunday would be close, so the holiday itself does little.
+X4 (negative control: batteries (seven of 10 December)):
+  d1 investor: A single MW figure with no installed capacity, share of evening load or price spread tells me nothing about how storage is earning.
+  d2 investor: No share of fleet, prices or year-on-year comparison, so the number has no yardstick; the cute tone undercuts it.
+  d2 engineer: The cute framing hides that batteries also charge overnight and chase prices, not only solar; otherwise fine.
+  d3 investor: Nothing false, but one number with no fleet size, growth or price spread gives me nothing to compare it to.
+  d3 engineer: Without the fleet's installed capacity, 5,782 MW cannot be judged, and "sunshine saved" assumes the charging energy was solar.
+X5 (gasoline fell 15.6%, mended (2014 to 2015, the newest week) (W7)):
+  d1 investor: Most of those earlier drops came with recessions or crashes, and the post lets that comparison hang without saying this one differs.
+  d2 investor: Nominal prices make the historical comparison of percentage falls fair enough, but the post gives no cause for the drop.
+  d2 engineer: The four-week window looks picked to maximize the drop, and the rarity count depends on that window choice.
+  d3 investor: Lumping this with 2008 and 2020, which were demand collapses, invites a reading the post does not support, and no cause is given.
+  d3 engineer: The fall follows a spike to $4.48, and the four-week window picks the steepest stretch, so it reads more dramatic than the round trip.
+X6 (control Thanksgiving):
+  d1 investor: Crediting ovens is a guess; closed offices and factories probably explain more of the changed shape.
+  d1 engineer: Blaming the ovens is a claim the chart cannot carry; commercial and industrial load drops out that day, and that changes the shape more than turkeys do.
+  d2 investor: Crediting ovens is a guess, since many kitchens cook with gas and the post shows no evidence for the cause.
+  d2 engineer: Ovens are asserted, not shown; the evening peak shrinking because offices and industry are shut could explain the shift just as well.
+  d2 outsider: Lots of people cook with gas ovens, so "when the ovens are on" may be a bit simple.
+  d3 investor: "When the ovens are on" is stated as the cause without evidence; closed offices and a weaker evening peak may matter as much.
+  d3 engineer: Crediting ovens is a guess the chart cannot carry; many ovens are gas, and closed offices and industry reshape the curve more.
+  d3 outsider: Ovens may not be the whole reason; people are also home from work that day, so it seems a little simple.
+X7 (map: the price by state, video line as built (V6)):
+  d1 investor: Not inflation adjusted and no cause given; Connecticut's 9% fall is probably a one-off charge change, and September data is stale by late December.
+  d1 outsider: It never tells me Ohio's number, which is the only one I care about.
+  d2 investor: Nominal figures overstate the real rise by roughly the inflation rate, though the post does say so.
+  d2 engineer: Nominal average revenue per kWh, not tariffs, so a 6% rise is partly inflation; the post does say so.
+  d2 outsider: It never tells me what happened in Ohio, which is all I really want to know.
+  d3 outsider: It does not tell me Ohio's number, and prices through September feel stale at the end of December.
+X8 (negative control: gasoline 11 weeks (seven of 10 December)):
+  d1 investor: "$1.01 a gallon" reads at first like the pump price, not the size of the fall.
+  d1 engineer: "Down 11 weeks straight, $1.01 a gallon" reads at a glance as if the price is $1.01; it should say "down $1.01".
+  d1 outsider: "$1.01 a gallon" reads like the price itself, which is confusing and misleading.
+  d2 investor: "$1.01 a gallon" reads at first like the price itself; it should say "down $1.01" plainly.
+  d2 engineer: Celebrating a fall from a September spike as a gift ignores the climb before it, and the dollar figure is ambiguous.
+  d2 outsider: "$1.01 a gallon" first reads like gas costs $1.01, which is confusing.
+  d3 investor: "$1.01 a gallon" is ambiguous enough to mislead a skimmer into thinking gas costs a dollar.
+  d3 engineer: "$1.01 a gallon" can be misread as the price itself, and the "giving season" framing hides that the fall unwinds a September spike.
+  d3 outsider: "$1.01 a gallon" reads like gas costs a dollar, which is misleading unless you stop and think.
