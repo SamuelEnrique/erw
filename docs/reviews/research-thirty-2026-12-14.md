@@ -219,17 +219,17 @@ Three rounds of twenty, and in each four were given a neighbouring answer or the
 
 ## A second thirty of decision questions (14:56 UTC): the fairer count
 
-The first thirty are answered 24 of 24 by answers written or mended for them. A second thirty of new questions in the same four voices, written before any table was opened for them and committed before any was asked (`docs/state/c910/thirty_b_c910.json`, `500153d06`), is the fairer measure of what a decision question gets today. Read by hand against the tables: 25 are questions the warehouse's tables could answer and 5 it must refuse (a capacity price in ERCOT, which has no such market; ISO-NE; MISO; a delivered price in Phoenix; data centers announced, which only the tracker built from news text holds).
+The first thirty are answered 24 of 24 by answers written or mended for them. A second thirty of new questions in the same four voices, written before any table was opened for them and committed before any was asked (`docs/state/c910/thirty_b_c910.json`, `500153d06`), is the fairer measure of what a decision question gets today. Read by hand against the tables: 24 are questions the warehouse's tables could answer and 6 it must refuse (a capacity price in ERCOT, which has no such market; ISO-NE; MISO; a delivered price in Phoenix; data centers announced, which only the tracker built from news text holds; and the large loads still waiting for ERCOT's approval, which its status report as held does not give and the one table of waits holds as internal). This page said 25 and 5 until 15:39 UTC: the large-load question had been counted as answerable before its table was read.
 
-| Of the 25 the tables could answer | Main's engine (`thirty_b_main.txt`) | The branch at 14:56 (`thirty_b_results.txt`) | The branch at 15:35, after its mends and two more answers (`thirty_b_c910_results_after.json` on `wip/c910-research`) |
+| Of the 24 the tables could answer | Main's engine (`thirty_b_main.txt`) | The branch at 14:56 (`thirty_b_results.txt`) | The branch at 15:35, after its mends and two more answers (`thirty_b_c910_results_after.json` on `wip/c910-research`) |
 |---|---:|---:|---:|
 | Answered, the question asked | 6 | 12 | 20 |
 | Answered with a neighbouring answer | 4 | 3 | 0 |
 | Answered with another denominator than the one asked, said in the sentence | 0 | 1 | 0 |
 | Refused by name though the tables hold it | 7 | 4 | 1 |
 | Refused by name, rightly in part (the tons of a load in SPP in 2025: the hourly rate is held for 7,679 of 8,760 hours) | 0 | 1 | 1 |
-| Taken by no written answer | 8 | 4 | 3 |
-| Of the 5 it must refuse: answered | 0 | 0 | 0 |
+| Taken by no written answer | 7 | 3 | 2 |
+| Of the 6 it must refuse: answered | 0 | 0 | 0 |
 
 What the second thirty found in the branch as it stood, each mended and pinned by `tests/test_session23019_research_second_thirty.py`:
 
@@ -239,9 +239,9 @@ What the second thirty found in the branch as it stood, each mended and pinned b
 - **Two refusals that side by side now answers.** CAISO's NP15 against SP15 in 2025 (mean day-ahead price USD 38.23 against 32.22 per MWh), and the battery fleet of ERCOT against CAISO at year-ends (13,909 MW against 15,777 MW at the end of 2025; 19,605 against 17,266 in October 2026).
 - The three new figures that are counts or sums were recomputed by hand with the `csv` module (`docs/state/c910/modules/second_thirty/handcheck.txt` on `wip/c910-research`).
 
-Two of those not answered were held by a card already and kept from the question, and each was then let through (session 23020, 15:35 UTC; `tests/test_session23020_research_capacity_began.py`; both recomputed by hand): solar against wind that began operating in a year (Texas, 2025: 8,280 MW of solar in 50 generators, 1,667 MW of wind in 8, still operating in October 2026), and a hub's highest price and its day (ERCOT's hub average, 2025: USD 3,553.10 per MWh in the 15-minute interval beginning 7 April 2025, 06:45 Central; the highest day-ahead hour USD 813.12, on 20 February 2025). That makes 20 of the 25. Still not answered, each from a table the warehouse holds: a price over hours of the day; large loads still waiting for approval; a county; the MW of one fuel in two grids' queues; and the tons of a load in SPP in 2025, where the hourly rate is held for too few hours.
+Two of those not answered were held by a card already and kept from the question, and each was then let through (session 23020, 15:35 UTC; `tests/test_session23020_research_capacity_began.py`; both recomputed by hand): solar against wind that began operating in a year (Texas, 2025: 8,280 MW of solar in 50 generators, 1,667 MW of wind in 8, still operating in October 2026), and a hub's highest price and its day (ERCOT's hub average, 2025: USD 3,553.10 per MWh in the 15-minute interval beginning 7 April 2025, 06:45 Central; the highest day-ahead hour USD 813.12, on 20 February 2025). That makes 20 of the 24. Still not answered, each from a table the warehouse holds: a price over hours of the day; a county; the MW of one fuel in two grids' queues; and the tons of a load in SPP in 2025, where the hourly rate is held for too few hours.
 
-The count to carry: on thirty new decision questions, with no model, main's engine gives the question asked 6 times of 25 and a neighbouring answer 4 times; the branch gives the question asked 20 times of 25 and, after its own mends, no neighbouring answer on these thirty. The four twenties say that a fifth set of questions would find some.
+The count to carry: on thirty new decision questions, with no model, main's engine gives the question asked 6 times of 24 and a neighbouring answer 4 times; the branch gives the question asked 20 times of 24 and, after its own mends, no neighbouring answer on these thirty. The four twenties say that a fifth set of questions would find some.
 
 ## A fourth twenty, for the answers on main (14:34 UTC), and what they caught
 
