@@ -1,20 +1,20 @@
 # Chain 915, the portable laptop: the private data path (note)
 
-Energy Research Warehouse (ERW). Kept current; newest state first. Sessions 24000 to 24011. Started 11:04 UTC on 14 December 2026; stop 21:04 UTC. Model spend: USD 0 (no model API called). Step by step: `docs/state/progress_c915.md`. For Samuel in short bullets: `docs/reviews/review-2026-12-14-private.md`.
+Energy Research Warehouse (ERW). Kept current; newest state first. Sessions 24000 to 24012. Started 11:04 UTC on 14 December 2026; stop 21:04 UTC. Model spend: USD 0 (no model API called). Step by step: `docs/state/progress_c915.md`. For Samuel in short bullets: `docs/reviews/review-2026-12-14-private.md`.
 
-## Where it stands (13:59 UTC)
+## Where it stands (14:33 UTC)
 
-- **Parts A to D are built, tested and pushed** on `wip/c915-private-data`. Nothing is on main. No frozen file is touched (`scripts/scv_freeze.py files`, 339 lines, 0 in common with the branch's 40 files), no page, no table, no workflow.
-- **The landing row is C915-1**, the last section of `docs/state/landing_request_window1.md`, for chain 900. State: requested, can wait. Code and method notes as of `f91f8da6f`, with `origin/main` merged in at `fa96d89a0` (chain 900's second landing).
+- **Parts A to D are built, tested and pushed** on `wip/c915-private-data`. Nothing is on main. No frozen file is touched (`scripts/scv_freeze.py files`, 339 lines, 0 in common with the branch's 41 files), no page, no table, no workflow.
+- **The landing row is C915-1**, the last section of `docs/state/landing_request_window1.md`, for chain 900. State: requested, can wait. Code and method notes as of `359d2675d`, with `origin/main` merged in at `fa96d89a0` (chain 900's second landing).
 - **The row is on the branch, not on main** (this chain's rule: branches only). Window 1 does not see it in its own file. To read it: `git show origin/wip/c915-private-data:docs/state/landing_request_window1.md`. Question 4 of the review page asks whether a session should put the section on main.
 - **The whole suite did not finish on this laptop.** Run on `215376061`, Claude Code stopped it for low memory at about 12:29 UTC: 17 of 46 processes had ended, all OK, 5,180 tests. It was not started again (the harness says not to, unasked).
-- **Run in its place on `f91f8da6f`:** the eight package test files (349 tests, 343 pass, 6 skipped; on a copy with CRLF line endings 342 pass, 7 skipped); the gate's own test, the 57 other modules that read the method notes, the reviewer rule, the site's file lists or the landing files (21 of them from the part of the suite that had not been reached) and the eight test modules chain 900's second landing added or changed: 1,078 tests OK, 21 skipped. The rest of the suite from `test_session17090` on is the gate's to run.
+- **Run in its place on `359d2675d`:** the nine package test files (426 tests, 420 pass, 6 skipped; on a copy with CRLF line endings 418 pass, 8 skipped, the two more needing a clone); the gate's own test, the 57 other modules that read the method notes, the reviewer rule, the site's file lists or the landing files (21 of them from the part of the suite that had not been reached) and the eight test modules chain 900's second landing added or changed: 1,078 tests OK, 21 skipped. The rest of the suite from `test_session17090` on is the gate's to run.
 - **Nothing here has run on Linux**, where the gate runs (see "Not done").
 
 ## To finish (for window 1, or a later session)
 
 1. Land the row: a `task/` branch from `wip/c915-private-data`, with rule 8's snapshot before and after. Expected differences on the 29 pages: none.
-2. If the gate fails in `package/tests/test_private_seal_sweep.py` with "went through a seal": that call writes past the seal on Linux. Add its audit event to `PATH_EVENTS`, or its name to `PAST_THE_HOOK`, in `package/src/erw/private/seal.py`. Do not skip the try.
+2. If the gate fails in `package/tests/test_private_seal_sweep.py` with "went through a seal": that call writes past the seal on Linux. Add its audit event to `PATH_EVENTS`, or its name to `PAST_THE_HOOK`, in `package/src/erw/private/seal.py`. If it fails in `test_private_seal_network.py` with "returned inside a seal" or "the listener heard": that call reaches out past the seal on Linux; add its event to `NETWORK_EVENTS`. Do not skip the try. A test that waits for ever writes where it stands after two minutes, and the gate's test ends the run at fifteen.
 3. The meter run's first run on the real table, on a machine that holds `warehouse/output/ercot_all_hub_prices_history.csv` (the fixture meter stands in for a meter; its answer says it is made up):
 
 ```
@@ -43,17 +43,20 @@ python -m erw.private meter --label try
 - `seal.py`: an audit hook. While a run is open, a connection, a socket made, a second program, a write outside the workspace (the registry and the system log included), a database opened or a call through `ctypes` raises before it happens.
 - `__main__.py`: `python -m erw.private init | check | add | pull | bills | battery | load | meter | list`.
 
-**Two holes in the seal, found on this laptop and closed.** No run of the package used either.
+**Four faults in the seal, found on this laptop and closed.** No run of the package used any of them.
 
 - Session 24010. On Windows, an asyncio loop made before the seal opened a new connection inside it through the `_overlapped` module, which raises no `socket.connect` event: a listener on this laptop (loopback, nothing left the machine) received the bytes. The seal now stops a socket being made at all, and opens no database (a database writes where its statements say).
 - Session 24011. `shutil.copy2` and `Path.copy` copied a file out of a sealed workspace on Windows, through `_winapi.CopyFile2`, an event the seal had not listed. The seal's own tests had tried `shutil.copy`, which goes another way.
 - So `package/tests/test_private_seal_sweep.py` was written: 94 ways a Python process writes, changes or removes something on disk, each tried in a seal and, where safe, again with none, so that each try is real. With the event taken out of the list the sweep fails on the four calls that go that way.
+- Session 24012. A logging handler that writes to a socket caught the seal's stop as it catches any error of its socket, and carried on: nothing was sent, and the call came back as if nothing had been tried, so a run would have gone on to write its answer. `PrivateRunLeak` is now a `BaseException`, which code that catches `Exception` does not hold back. Code that means to catch a stop names it; the command line does.
+- So a second sweep, `package/tests/test_private_seal_network.py`: 41 ways a Python process reaches another machine, each tried in a seal against a listener the test starts on this machine's own address (127.0.0.1; nothing leaves the machine), and 34 of them again with none, where the listener must hear them. With `PrivateRunLeak` made an `Exception` again on a copy, the sweep fails on the four logging handlers.
+- The second sweep found the fourth fault at its first run: on Windows a name looked up through an asyncio loop inside a seal was stopped in its thread, and the loop then waited for ever, because session 24010 had refused every overlapped operation and a loop on Windows wakes itself by one. An overlapped operation may now read, and nothing else.
 - Calls that raise no audit event at all (Windows' `_overlapped`, `dbm`, `os.mkfifo` and `os.mknod`, `readline`'s history) are replaced by a refusal while a seal is open. The way is held by a test on a module made up for it.
 - Not stopped, and said in the method note: a named memory map, a shared memory block, an anonymous pipe (memory of the same machine: no file, no connection).
 
 **A lock in the gate** (session 24009): `tests/test_session24003_private.py` stops a landing when a tracked `.csv`, `.tsv`, `.txt` or `.json` file is a typed private table, a private answer, a run's manifest or rows marked `private`. It stops a landing, not a push.
 
-**Tests**: `package/tests/test_private_intake.py`, `test_private_seal.py`, `test_private_run.py`, `test_private_load.py`, `test_private_meter.py`, `test_private_madeup.py`, `test_private_pull.py`, `test_private_seal_sweep.py`: 349 tests, 343 pass, 6 skipped on Windows (five calls of the sweep that are not on Windows or need a package not installed, and a symbolic link this account may not make; a junction stands in for it). `tests/test_session24003_private.py` runs them in the gate (9 tests of its own).
+**Tests**: `package/tests/test_private_intake.py`, `test_private_seal.py`, `test_private_run.py`, `test_private_load.py`, `test_private_meter.py`, `test_private_madeup.py`, `test_private_pull.py`, `test_private_seal_sweep.py`, `test_private_seal_network.py`: 426 tests, 420 pass, 6 skipped on Windows (five calls of the sweep that are not on Windows or need a package not installed, and a symbolic link this account may not make; a junction stands in for it). `tests/test_session24003_private.py` runs them in the gate (9 tests of its own).
 
 **Fixtures**: `package/tests/fixtures/private/`, ten CSV files and their maker, each named `fixture_...` and saying so in its first line. Invented, not data.
 
@@ -73,6 +76,8 @@ python -m erw.private meter --label try
 10. **Off Windows the sweep passes over a call that fails for a reason of its own** (no display for a clipboard, no right to make a node), since this laptop cannot see those reasons. What holds everywhere: no call goes through a seal, and none changes anything outside.
 11. **The landing file's merges.** Main was merged in five times. Twice another window had added a section to the end of `landing_request_window1.md` and the merge stopped on it: main's file was taken whole and this chain's section put after it, so against main the file differs by this section alone (8 lines added, none taken away).
 12. **The row stays on the branch.** See "Where it stands".
+13. **A stop of the seal is a `BaseException`** (session 24012), as an interrupt from the keyboard is. It is unusual for a package's own error, and it is on purpose: the other choice leaves it to every library between the run and the hook whether a stop is heard. What it costs: code that wraps a private run in `except Exception` to tidy up does not see a stop; it sees the run end.
+14. **The second sweep opens connections, to this machine alone.** Every address in it is 127.0.0.1 and every name looked up is `localhost`. The ways that would read the system's proxy settings or open a browser are tried inside a seal only.
 
 ## Not done, and why
 
