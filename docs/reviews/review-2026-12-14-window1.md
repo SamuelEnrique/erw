@@ -2,7 +2,7 @@
 
 Short bullets, newest first. Times UTC. Model spend: USD 0. Progress, one line a step: `docs/state/progress_c900.md`.
 
-## Where each part stands (12:57 UTC)
+## Where each part stands (13:29 UTC)
 
 - **The daily run:** the Supabase load step's fault of 11 December is mended and landed (11:29). Today's 14:00 run
   shows whether it is green; read here after it.
@@ -12,8 +12,11 @@ Short bullets, newest first. Times UTC. Model spend: USD 0. Progress, one line a
 - **C, ancillary income between two bounds:** built and checked on a local build (internal view, ERCOT only; reviewer
   links 0 faults). It lands after 14:30 PST.
 - **D, SPP's wind gap:** SPP's posted 2025 files equal the table; they agree with the monitor's page 82, not its page 54. SPP stays internal until you say which it must match.
-- **E, large-load waits:** Ontario followed (Canada, internal); Texas's history and Oncor's queue by quarter
-  (internal). Continuing.
+- **E, large-load waits:** Ontario followed (Canada, internal). Texas's history, Oncor's queue by quarter, PG&E's
+  pipeline by stage (internal). The four queues already followed brought current (13:28). No other public list of
+  load requests found. Continuing.
+- **Landing now:** `task/c900-land-2`, window 905's row C905-1 (Thesis Builder's fit check, code only) with these
+  notes. The two thesis method notes wait for 20 December (row AF12).
 - **For your decision:** the branch `wip/c900-notes` (12:36 below).
 
 ## Newest first
