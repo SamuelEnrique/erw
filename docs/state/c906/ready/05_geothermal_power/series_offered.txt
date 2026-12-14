@@ -1,0 +1,99 @@
+# Geothermal power in the US, geography United States: what a run's writer reads below its fixed instructions (warehouse/thesis/run.py,
+# execute_market), built 2026-12-14 with no model call by runs/c906/ready_series.py. The small call for the series'
+# words is not made: a paid run may offer more series after the niche's own. Below the line, word for word.
+# ----
+The series marked "the niche's own series" measure this niche's own question (How much geothermal power does the US generate and have in operation, and is it growing?): Write trend 1 on [W1], trend 2 on [W2]: each is a different measure of the niche's own question, and a run can draw it; write each of these trends even where the notes say little of it, about what its series shows over the years it holds (its rise or fall, its highest and lowest), and never on another series in its place. Write the trends on them, one trend a series and each on a different measure (the words after "the niche's own series:"; two series of one measure are one measure, and the second is not drawn), before any other series; a trend is written on an unmarked series only when every marked one has a trend. At most two trends are drawn from one table (the name in brackets after each series): a third trend on the same table is not drawn, so choose the marked series of the other tables before a third of one table. 
+
+The series:
+[W1] US net generation, geothermal, all sectors (EIA, thousand MWh, annual) (the niche's own series: US geothermal generation)
+[W2] capacity factor, geothermal, all (eia_capacity_factors_monthly, ratio, 2023-01-01 to 2025-12-01) (the niche's own series: US geothermal capacity factor)
+[W3] power:co2:geothermal, electric power industry (epa_ghg_inventory_annual, tCO2e, 1990-01-01 to 2022-01-01)
+[W4] power uprates the NRC has approved in total, United States (nrc_license_actions, count, from the table's first event to the last ended year)
+[W5] megawatts thermal of power uprates the NRC has approved in total, United States (nrc_license_actions, MWt, from the table's first event to the last ended year)
+[W6] median months from interconnection request to operation, generation projects (power plants, not loads) that began operating in the year (Berkeley Lab), United States (interconnection_durations_summary, month, 1999-01-01 to 2025-01-01)
+[W7] time adjusted capacity, geothermal, all (eia_capacity_factors_monthly, MW, 2023-01-01 to 2025-12-01)
+[W8] direct:co2 from fossil fuel combustion, electric power industry (epa_ghg_inventory_annual, tCO2e, 1990-01-01 to 2022-01-01)
+[W9] direct:electrical equipment, electric power industry (epa_ghg_inventory_annual, tCO2e, 1990-01-01 to 2022-01-01)
+[W10] direct:incineration of waste, electric power industry (epa_ghg_inventory_annual, tCO2e, 1990-01-01 to 2022-01-01)
+[W11] direct:other process uses of carbonates, electric power industry (epa_ghg_inventory_annual, tCO2e, 1990-01-01 to 2022-01-01)
+[W12] direct:stationary combustion, electric power industry (epa_ghg_inventory_annual, tCO2e, 1990-01-01 to 2022-01-01)
+[W13] direct:total, electric power industry (epa_ghg_inventory_annual, tCO2e, 1990-01-01 to 2022-01-01)
+[W14] power:cf4, electric power industry (epa_ghg_inventory_annual, tCO2e, 1990-01-01 to 2022-01-01)
+[W15] power:cf4:electrical equipment, electric power industry (epa_ghg_inventory_annual, tCO2e, 1990-01-01 to 2022-01-01)
+[W16] power:ch4, electric power industry (epa_ghg_inventory_annual, tCO2e, 1990-01-01 to 2022-01-01)
+[W17] power:ch4:incineration of waste, electric power industry (epa_ghg_inventory_annual, tCO2e, 1990-01-01 to 2022-01-01)
+[W18] power:ch4:stationary sourcesa, electric power industry (epa_ghg_inventory_annual, tCO2e, 1990-01-01 to 2022-01-01)
+[W19] power:co2, electric power industry (epa_ghg_inventory_annual, tCO2e, 1990-01-01 to 2022-01-01)
+[W20] power:co2:coal, electric power industry (epa_ghg_inventory_annual, tCO2e, 1990-01-01 to 2022-01-01)
+[W21] power:co2:fossil fuel combustion, electric power industry (epa_ghg_inventory_annual, tCO2e, 1990-01-01 to 2022-01-01)
+[W22] power:co2:incineration of waste, electric power industry (epa_ghg_inventory_annual, tCO2e, 1990-01-01 to 2022-01-01)
+[W23] power:co2:natural gas, electric power industry (epa_ghg_inventory_annual, tCO2e, 1990-01-01 to 2022-01-01)
+[W24] power:co2:other process uses of carbonates, electric power industry (epa_ghg_inventory_annual, tCO2e, 1990-01-01 to 2022-01-01)
+[W25] power:co2:petroleum, electric power industry (epa_ghg_inventory_annual, tCO2e, 1990-01-01 to 2022-01-01)
+[W26] power:n2o, electric power industry (epa_ghg_inventory_annual, tCO2e, 1990-01-01 to 2022-01-01)
+[W27] power:n2o:incineration of waste, electric power industry (epa_ghg_inventory_annual, tCO2e, 1990-01-01 to 2022-01-01)
+[W28] power:n2o:stationary sourcesa, electric power industry (epa_ghg_inventory_annual, tCO2e, 1990-01-01 to 2022-01-01)
+[W29] power:sf6, electric power industry (epa_ghg_inventory_annual, tCO2e, 1990-01-01 to 2022-01-01)
+[W30] power:sf6:electrical equipment, electric power industry (epa_ghg_inventory_annual, tCO2e, 1990-01-01 to 2022-01-01)
+[W31] power:total, electric power industry (epa_ghg_inventory_annual, tCO2e, 1990-01-01 to 2022-01-01)
+[W32] power rate, boulder canyon project (wapa_energy_sales_annual, USD/MWh, 2007-10-01 to 2024-10-01)
+[W33] power rate, central valley project (wapa_energy_sales_annual, USD/MWh, 2007-10-01 to 2024-10-01)
+[W34] power rate, loveland area projects (wapa_energy_sales_annual, USD/MWh, 2007-10-01 to 2024-10-01)
+[W35] power rate, parker davis project (wapa_energy_sales_annual, USD/MWh, 2007-10-01 to 2024-10-01)
+[W36] power rate, pick sloan missouri basin program eastern division (wapa_energy_sales_annual, USD/MWh, 2007-10-01 to 2024-10-01)
+[W37] power rate, salt lake city area integrated projects (wapa_energy_sales_annual, USD/MWh, 2007-10-01 to 2024-10-01)
+[W38] capacity factor, geothermal, all (eia_capacity_factors_annual, ratio, 2015-01-01 to 2025-01-01)
+[W39] time adjusted capacity, geothermal, all (eia_capacity_factors_annual, MW, 2015-01-01 to 2025-01-01)
+[W40] battery storage operating at the month's end (power), outside isos (storage_buildout_monthly, MW, 2015-01-01 to 2026-10-01)
+[W41] battery storage operating at the month's end (power), total (storage_buildout_monthly, MW, 2015-01-01 to 2026-10-01)
+[W42] battery storage power added, net, in the twelve months to the month, outside isos (storage_buildout_monthly, MW, 2016-01-01 to 2026-10-01)
+[W43] battery storage power added, net, in the twelve months to the month, total (storage_buildout_monthly, MW, 2016-01-01 to 2026-10-01)
+[W44] conventional thermal power, se (scb_sweden_electricity_monthly, MWh, 1974-01-01 to 2026-08-01)
+[W45] hydro power, se (scb_sweden_electricity_monthly, MWh, 1974-01-01 to 2026-08-01)
+[W46] nuclear power, se (scb_sweden_electricity_monthly, MWh, 1974-01-01 to 2026-08-01)
+[W47] combined heat and power chp, fi (statfi_finland_electricity_monthly, MWh, 1992-01-01 to 2026-06-01)
+[W48] conventional condensing power, fi (statfi_finland_electricity_monthly, MWh, 1992-01-01 to 2026-06-01)
+[W49] hydro power, fi (statfi_finland_electricity_monthly, MWh, 1992-01-01 to 2026-06-01)
+[W50] nuclear power, fi (statfi_finland_electricity_monthly, MWh, 1992-01-01 to 2026-06-01)
+[W51] solar power, fi (statfi_finland_electricity_monthly, MWh, 1992-01-01 to 2026-06-01)
+[W52] wind power, fi (statfi_finland_electricity_monthly, MWh, 1992-01-01 to 2026-06-01)
+[W53] consumption in power intensive manufacturing, norway (ssb_norway_electricity_monthly, MWh, 1993-01-01 to 2026-09-01)
+[W54] hydro power generation, norway (ssb_norway_electricity_monthly, MWh, 1993-01-01 to 2026-09-01)
+[W55] thermal power generation, norway (ssb_norway_electricity_monthly, MWh, 1993-01-01 to 2026-09-01)
+[W56] wind power generation, norway (ssb_norway_electricity_monthly, MWh, 1999-01-01 to 2026-09-01)
+[W57] battery storage operating at the month's end (power), caiso (storage_buildout_monthly, MW, 2015-01-01 to 2026-10-01)
+[W58] battery storage operating at the month's end (power), ercot (storage_buildout_monthly, MW, 2015-01-01 to 2026-10-01)
+[W59] battery storage power added, net, in the twelve months to the month, caiso (storage_buildout_monthly, MW, 2016-01-01 to 2026-10-01)
+[W60] battery storage power added, net, in the twelve months to the month, ercot (storage_buildout_monthly, MW, 2016-01-01 to 2026-10-01)
+[W61] solar power, se (scb_sweden_electricity_monthly, MWh, 2019-01-01 to 2026-08-01)
+[W62] US net generation, solar, all sectors (EIA, thousand MWh, annual)
+[W63] US net generation, wind, all sectors (EIA, thousand MWh, annual)
+[W64] US net generation, nuclear, all sectors (EIA, thousand MWh, annual)
+[W65] US net generation, natural gas, all sectors (EIA, thousand MWh, annual)
+[W66] US net generation, coal, all sectors (EIA, thousand MWh, annual)
+[W67] US net generation, conventional hydroelectric, all sectors (EIA, thousand MWh, annual)
+[W68] US net generation, all fuels, all sectors (EIA, thousand MWh, annual)
+[W69] US natural gas gross withdrawals (EIA, million cubic feet, annual)
+[W70] US natural gas vented and flared (EIA, million cubic feet, annual)
+[W71] US natural gas marketed production (EIA, million cubic feet, annual)
+[W72] US field production of crude oil (EIA, thousand barrels per day, annual)
+[W73] US natural gas total consumption (EIA, million cubic feet, annual)
+[W74] Geothermal energy consumption, US (EIA, trillion Btu, annual)
+[W75] Solar energy consumption, US (EIA, trillion Btu, annual)
+[W76] Wind energy consumption, US (EIA, trillion Btu, annual)
+[W77] Total renewable energy production, US (EIA, trillion Btu, annual)
+[W78] Total primary energy consumption, US (EIA, trillion Btu, annual)
+[W79] US average retail price of electricity, industrial (EIA, cents per kWh, annual)
+[W80] US retail sales of electricity, commercial sector (EIA, million kWh, annual)
+
+What the tables hold:
+eia_capacity_factors_monthly: 
+epa_ghg_inventory_annual: 
+nrc_license_actions: 
+interconnection_durations_summary: 
+wapa_energy_sales_annual: 
+eia_capacity_factors_annual: 
+storage_buildout_monthly: 
+scb_sweden_electricity_monthly: 
+statfi_finland_electricity_monthly: 
+ssb_norway_electricity_monthly: 

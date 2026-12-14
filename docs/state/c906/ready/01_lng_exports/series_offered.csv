@@ -1,0 +1,81 @@
+w,series_id,title,table_or_source,unit,span_or_freq,own_series,measure,trend_told,values_held
+W1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",eia_gas_trade_monthly,MMcf,2015-01-01 to 2026-09-01,yes,US LNG exports,1,141
+W2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",eia_lng_exports_monthly,MMcf,2016-02-01 to 2026-09-01,yes,LNG exports by terminal,2,128
+W3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",eia_lng_exports_monthly,USD/Mcf,2016-02-01 to 2026-09-01,yes,LNG export price,3,92
+W4,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YCPT-Z00_MMCF|export_volume,"LNG exports from Cove Point, MD in the month (EIA, point of exit)",eia_lng_exports_monthly,MMcf,2018-03-01 to 2026-09-01,,,,102
+W5,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YCRP-Z00_MMCF|export_volume,"LNG exports from Corpus Christi, TX in the month (EIA, point of exit)",eia_lng_exports_monthly,MMcf,2018-12-01 to 2026-09-01,,,,94
+W6,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YCAM-Z00_MMCF|export_volume,"LNG exports from Cameron, LA in the month (EIA, point of exit)",eia_lng_exports_monthly,MMcf,2019-05-01 to 2026-09-01,,,,88
+W7,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YFPT-Z00_MMCF|export_volume,"LNG exports from Freeport, TX in the month (EIA, point of exit)",eia_lng_exports_monthly,MMcf,2013-11-01 to 2026-09-01,,,,84
+W8,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YELBA-Z00_MMCF|export_volume,"LNG exports from Elba Island, GA in the month (EIA, point of exit)",eia_lng_exports_monthly,MMcf,2019-12-01 to 2026-09-01,,,,75
+W9,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YCPT-Z00_DMCF|export_price,"price of LNG exported from Cove Point, MD in the month (EIA, point of exit)",eia_lng_exports_monthly,USD/Mcf,2018-03-01 to 2026-09-01,,,,66
+W10,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YCRP-Z00_DMCF|export_price,"price of LNG exported from Corpus Christi, TX in the month (EIA, point of exit)",eia_lng_exports_monthly,USD/Mcf,2018-12-01 to 2026-09-01,,,,58
+W11,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YCAM-Z00_DMCF|export_price,"price of LNG exported from Cameron, LA in the month (EIA, point of exit)",eia_lng_exports_monthly,USD/Mcf,2022-01-01 to 2026-09-01,,,,57
+W12,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YELBA-Z00_DMCF|export_price,"price of LNG exported from Elba Island, GA in the month (EIA, point of exit)",eia_lng_exports_monthly,USD/Mcf,2022-01-01 to 2026-09-01,,,,57
+W13,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YFPT-Z00_DMCF|export_price,"price of LNG exported from Freeport, TX in the month (EIA, point of exit)",eia_lng_exports_monthly,USD/Mcf,2013-11-01 to 2026-09-01,,,,56
+W14,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YCCPL-Z00_MMCF|export_volume,"LNG exports from Cameron (Calcasieu Pass), LA in the month (EIA, point of exit)",eia_lng_exports_monthly,MMcf,2022-03-01 to 2026-09-01,,,,55
+W15,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YCCPL-Z00_DMCF|export_price,"price of LNG exported from Cameron (Calcasieu Pass), LA in the month (EIA, point of exit)",eia_lng_exports_monthly,USD/Mcf,2022-03-01 to 2026-09-01,,,,55
+W16,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YPLAQ-Z00_MMCF|export_volume,"LNG exports from Plaquemines, LA in the month (EIA, point of exit)",eia_lng_exports_monthly,MMcf,2024-12-01 to 2026-09-01,,,,22
+W17,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YPLAQ-Z00_DMCF|export_price,"price of LNG exported from Plaquemines, LA in the month (EIA, point of exit)",eia_lng_exports_monthly,USD/Mcf,2024-12-01 to 2026-09-01,,,,22
+W18,erw:cer_gas_trade|cer_gas_trade:CA:LNG|exports,"exports, CA, LNG",cer_gas_trade,Mcf,2013-01-01 to 2025-12-01,,,,155
+W19,erw:afdc_station_counts_annual|afdc_st:US|stations_lng,"stations lng, United States",afdc_station_counts_annual,count,2007-01-01 to 2025-01-01,,,,19
+W20,erw:eia_wood_pellets_monthly|eia_wood_pellets:export:US|export_price,"export price, export, US",eia_wood_pellets_monthly,USD/short_ton,2016-01-01 to 2026-05-01,,,,113
+W21,erw:eia_primary_energy_monthly|eia:TEEXBUS|exports,"exports, TEEXBUS",eia_primary_energy_monthly,TBtu,1973-01-01 to 2026-08-01,,,,644
+W22,erw:eia_gas_trade_monthly|eia:N9132CN2|export_volume,"export volume, N9132CN2",eia_gas_trade_monthly,MMcf,2015-01-01 to 2026-09-01,,,,141
+W23,erw:eia_gas_trade_monthly|eia:N9132MX2|export_volume,"export volume, N9132MX2",eia_gas_trade_monthly,MMcf,2015-01-01 to 2026-09-01,,,,141
+W24,erw:eia_gas_trade_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"export volume, NGM EPG0 ENG YSPL-Z00 MMCF",eia_gas_trade_monthly,MMcf,2016-02-01 to 2026-09-01,,,,128
+W25,erw:eia_gas_trade_monthly|eia:NGM_EPG0_ENG_YFLF-Z00_MMCF|export_volume,"export volume, NGM EPG0 ENG YFLF-Z00 MMCF",eia_gas_trade_monthly,MMcf,2017-02-01 to 2026-09-01,,,,116
+W26,erw:eia_gas_trade_monthly|eia:NGM_EPG0_ENG_YLRD-Z00_MMCF|export_volume,"export volume, NGM EPG0 ENG YLRD-Z00 MMCF",eia_gas_trade_monthly,MMcf,2015-10-01 to 2024-11-01,,,,107
+W27,erw:eia_gas_trade_monthly|eia:NGM_EPG0_ENG_YCPT-Z00_MMCF|export_volume,"export volume, NGM EPG0 ENG YCPT-Z00 MMCF",eia_gas_trade_monthly,MMcf,2018-03-01 to 2026-09-01,,,,102
+W28,erw:eia_gas_trade_monthly|eia:NGM_EPG0_ENG_YCRP-Z00_MMCF|export_volume,"export volume, NGM EPG0 ENG YCRP-Z00 MMCF",eia_gas_trade_monthly,MMcf,2018-12-01 to 2026-09-01,,,,94
+W29,erw:eia_gas_trade_monthly|eia:NGM_EPG0_ENG_YCAM-Z00_MMCF|export_volume,"export volume, NGM EPG0 ENG YCAM-Z00 MMCF",eia_gas_trade_monthly,MMcf,2019-05-01 to 2026-09-01,,,,88
+W30,erw:eia_gas_trade_monthly|eia:NGM_EPG0_ENG_YFPT-Z00_MMCF|export_volume,"export volume, NGM EPG0 ENG YFPT-Z00 MMCF",eia_gas_trade_monthly,MMcf,2015-01-01 to 2026-09-01,,,,82
+W31,erw:eia_gas_trade_monthly|eia:NGM_EPG0_ENG_YELBA-Z00_MMCF|export_volume,"export volume, NGM EPG0 ENG YELBA-Z00 MMCF",eia_gas_trade_monthly,MMcf,2019-12-01 to 2026-09-01,,,,75
+W32,erw:eia_gas_trade_monthly|eia:NGM_EPG0_ENG_YNOGS-Z00_MMCF|export_volume,"export volume, NGM EPG0 ENG YNOGS-Z00 MMCF",eia_gas_trade_monthly,MMcf,2015-01-01 to 2022-08-01,,,,74
+W33,erw:eia_gas_trade_monthly|eia:NGM_EPG0_ENG_YOTAY-Z00_MMCF|export_volume,"export volume, NGM EPG0 ENG YOTAY-Z00 MMCF",eia_gas_trade_monthly,MMcf,2015-01-01 to 2021-05-01,,,,60
+W34,erw:eia_gas_trade_monthly|eia:NGM_EPG0_ENG_YCCPL-Z00_MMCF|export_volume,"export volume, NGM EPG0 ENG YCCPL-Z00 MMCF",eia_gas_trade_monthly,MMcf,2022-03-01 to 2026-09-01,,,,55
+W35,erw:eia_gas_trade_monthly|eia:NGM_EPG0_ENG_YMIA-Z00_MMCF|export_volume,"export volume, NGM EPG0 ENG YMIA-Z00 MMCF",eia_gas_trade_monthly,MMcf,2016-02-01 to 2026-09-01,,,,47
+W36,erw:eia_gas_trade_monthly|eia:NGM_EPG0_ENG_YUSNI-Z00_MMCF|export_volume,"export volume, NGM EPG0 ENG YUSNI-Z00 MMCF",eia_gas_trade_monthly,MMcf,2020-12-01 to 2026-09-01,,,,46
+W37,erw:eia_gas_trade_monthly|eia:NGM_EPG0_ENG_YALTA-Z00_MMCF|export_volume,"export volume, NGM EPG0 ENG YALTA-Z00 MMCF",eia_gas_trade_monthly,MMcf,2024-08-01 to 2026-08-01,,,,22
+W38,erw:eia_gas_trade_monthly|eia:NGM_EPG0_ENG_YPLAQ-Z00_MMCF|export_volume,"export volume, NGM EPG0 ENG YPLAQ-Z00 MMCF",eia_gas_trade_monthly,MMcf,2024-12-01 to 2026-09-01,,,,22
+W39,erw:afdc_station_counts_annual|afdc_st:AK|stations_lng,"stations lng, AK",afdc_station_counts_annual,count,2007-01-01 to 2025-01-01,,,,19
+W40,erw:afdc_station_counts_annual|afdc_st:AL|stations_lng,"stations lng, AL",afdc_station_counts_annual,count,2007-01-01 to 2025-01-01,,,,19
+W41,erw:afdc_station_counts_annual|afdc_st:AR|stations_lng,"stations lng, AR",afdc_station_counts_annual,count,2007-01-01 to 2025-01-01,,,,19
+W42,erw:afdc_station_counts_annual|afdc_st:AZ|stations_lng,"stations lng, AZ",afdc_station_counts_annual,count,2007-01-01 to 2025-01-01,,,,19
+W43,erw:afdc_station_counts_annual|afdc_st:CA|stations_lng,"stations lng, CA",afdc_station_counts_annual,count,2007-01-01 to 2025-01-01,,,,19
+W44,erw:afdc_station_counts_annual|afdc_st:CO|stations_lng,"stations lng, CO",afdc_station_counts_annual,count,2007-01-01 to 2025-01-01,,,,19
+W45,erw:afdc_station_counts_annual|afdc_st:CT|stations_lng,"stations lng, CT",afdc_station_counts_annual,count,2007-01-01 to 2025-01-01,,,,19
+W46,erw:afdc_station_counts_annual|afdc_st:DC|stations_lng,"stations lng, DC",afdc_station_counts_annual,count,2007-01-01 to 2025-01-01,,,,19
+W47,erw:afdc_station_counts_annual|afdc_st:DE|stations_lng,"stations lng, DE",afdc_station_counts_annual,count,2007-01-01 to 2025-01-01,,,,19
+W48,erw:afdc_station_counts_annual|afdc_st:FL|stations_lng,"stations lng, FL",afdc_station_counts_annual,count,2007-01-01 to 2025-01-01,,,,19
+W49,erw:afdc_station_counts_annual|afdc_st:GA|stations_lng,"stations lng, GA",afdc_station_counts_annual,count,2007-01-01 to 2025-01-01,,,,19
+W50,erw:afdc_station_counts_annual|afdc_st:HI|stations_lng,"stations lng, HI",afdc_station_counts_annual,count,2007-01-01 to 2025-01-01,,,,19
+W51,erw:afdc_station_counts_annual|afdc_st:IA|stations_lng,"stations lng, IA",afdc_station_counts_annual,count,2007-01-01 to 2025-01-01,,,,19
+W52,erw:afdc_station_counts_annual|afdc_st:ID|stations_lng,"stations lng, ID",afdc_station_counts_annual,count,2007-01-01 to 2025-01-01,,,,19
+W53,erw:afdc_station_counts_annual|afdc_st:IL|stations_lng,"stations lng, IL",afdc_station_counts_annual,count,2007-01-01 to 2025-01-01,,,,19
+W54,erw:afdc_station_counts_annual|afdc_st:IN|stations_lng,"stations lng, IN",afdc_station_counts_annual,count,2007-01-01 to 2025-01-01,,,,19
+W55,erw:afdc_station_counts_annual|afdc_st:KS|stations_lng,"stations lng, KS",afdc_station_counts_annual,count,2007-01-01 to 2025-01-01,,,,19
+W56,erw:afdc_station_counts_annual|afdc_st:KY|stations_lng,"stations lng, KY",afdc_station_counts_annual,count,2007-01-01 to 2025-01-01,,,,19
+W57,erw:afdc_station_counts_annual|afdc_st:LA|stations_lng,"stations lng, LA",afdc_station_counts_annual,count,2007-01-01 to 2025-01-01,,,,19
+W58,erw:afdc_station_counts_annual|afdc_st:MA|stations_lng,"stations lng, MA",afdc_station_counts_annual,count,2007-01-01 to 2025-01-01,,,,19
+W59,erw:afdc_station_counts_annual|afdc_st:MD|stations_lng,"stations lng, MD",afdc_station_counts_annual,count,2007-01-01 to 2025-01-01,,,,19
+W60,erw:afdc_station_counts_annual|afdc_st:ME|stations_lng,"stations lng, ME",afdc_station_counts_annual,count,2007-01-01 to 2025-01-01,,,,19
+W61,eia:generation:GEO,"US net generation, geothermal, all sectors",EIA,thousand MWh,annual,,,,
+W62,eia:generation:SUN,"US net generation, solar, all sectors",EIA,thousand MWh,annual,,,,
+W63,eia:generation:WND,"US net generation, wind, all sectors",EIA,thousand MWh,annual,,,,
+W64,eia:generation:NUC,"US net generation, nuclear, all sectors",EIA,thousand MWh,annual,,,,
+W65,eia:generation:NG,"US net generation, natural gas, all sectors",EIA,thousand MWh,annual,,,,
+W66,eia:generation:COL,"US net generation, coal, all sectors",EIA,thousand MWh,annual,,,,
+W67,eia:generation:HYC,"US net generation, conventional hydroelectric, all sectors",EIA,thousand MWh,annual,,,,
+W68,eia:generation:ALL,"US net generation, all fuels, all sectors",EIA,thousand MWh,annual,,,,
+W69,eia:N9010US2,US natural gas gross withdrawals,EIA,million cubic feet,annual,,,,
+W70,eia:N9040US2,US natural gas vented and flared,EIA,million cubic feet,annual,,,,
+W71,eia:N9050US2,US natural gas marketed production,EIA,million cubic feet,annual,,,,
+W72,eia:MCRFPUS2,US field production of crude oil,EIA,thousand barrels per day,annual,,,,
+W73,eia:N9140US2,US natural gas total consumption,EIA,million cubic feet,annual,,,,
+W74,eia:mer:GETCBUS,"Geothermal energy consumption, US",EIA,trillion Btu,annual,,,,
+W75,eia:mer:SOTCBUS,"Solar energy consumption, US",EIA,trillion Btu,annual,,,,
+W76,eia:mer:WYTCBUS,"Wind energy consumption, US",EIA,trillion Btu,annual,,,,
+W77,eia:mer:REPRBUS,"Total renewable energy production, US",EIA,trillion Btu,annual,,,,
+W78,eia:mer:TETCBUS,"Total primary energy consumption, US",EIA,trillion Btu,annual,,,,
+W79,eia:retail-price:IND,"US average retail price of electricity, industrial",EIA,cents per kWh,annual,,,,
+W80,eia:retail-sales:COM,"US retail sales of electricity, commercial sector",EIA,million kWh,annual,,,,

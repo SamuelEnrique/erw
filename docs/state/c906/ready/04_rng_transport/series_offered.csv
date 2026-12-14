@@ -1,0 +1,83 @@
+w,series_id,title,table_or_source,unit,span_or_freq,own_series,measure,trend_told,values_held
+W1,erw:epa_rfs_rins_monthly|epa_rfs:d3|rins_generated,"rins generated, d3",epa_rfs_rins_monthly,count,2012-04-01 to 2026-09-01,yes,D3 RINs generated,1,158
+W2,erw:carb_lcfs_credit_prices|carb:lcfs_credit|credit_price_weekly_avg,"credit price weekly avg, lcfs credit",carb_lcfs_credit_prices,USD/tCO2,2019-01-07 to 2026-11-09,yes,LCFS credit price,2,410
+W3,erw:state_generation_mix_monthly|eia:US|net_generation_natural_gas_mwh,"net generation natural gas mwh, United States",state_generation_mix_monthly,MWh,2001-01-01 to 2026-09-01,,,,309
+W4,erw:eia_capacity_factors_monthly|eia_epa_cf:natural_gas:combined_cycle|capacity_factor,"capacity factor, natural gas, combined cycle",eia_capacity_factors_monthly,ratio,2023-01-01 to 2025-12-01,,,,36
+W5,erw:eia_capacity_factors_monthly|eia_epa_cf:natural_gas:combined_cycle|time_adjusted_capacity,"time adjusted capacity, natural gas, combined cycle",eia_capacity_factors_monthly,MW,2023-01-01 to 2025-12-01,,,,36
+W6,erw:eia_capacity_factors_monthly|eia_epa_cf:natural_gas:gas_turbine|capacity_factor,"capacity factor, natural gas, gas turbine",eia_capacity_factors_monthly,ratio,2023-01-01 to 2025-12-01,,,,36
+W7,erw:eia_capacity_factors_monthly|eia_epa_cf:natural_gas:gas_turbine|time_adjusted_capacity,"time adjusted capacity, natural gas, gas turbine",eia_capacity_factors_monthly,MW,2023-01-01 to 2025-12-01,,,,36
+W8,erw:eia_capacity_factors_monthly|eia_epa_cf:natural_gas:internal_combustion|capacity_factor,"capacity factor, natural gas, internal combustion",eia_capacity_factors_monthly,ratio,2023-01-01 to 2025-12-01,,,,36
+W9,erw:eia_capacity_factors_monthly|eia_epa_cf:natural_gas:internal_combustion|time_adjusted_capacity,"time adjusted capacity, natural gas, internal combustion",eia_capacity_factors_monthly,MW,2023-01-01 to 2025-12-01,,,,36
+W10,erw:eia_capacity_factors_monthly|eia_epa_cf:natural_gas:steam_turbine|capacity_factor,"capacity factor, natural gas, steam turbine",eia_capacity_factors_monthly,ratio,2023-01-01 to 2025-12-01,,,,36
+W11,erw:eia_capacity_factors_monthly|eia_epa_cf:natural_gas:steam_turbine|time_adjusted_capacity,"time adjusted capacity, natural gas, steam turbine",eia_capacity_factors_monthly,MW,2023-01-01 to 2025-12-01,,,,36
+W12,erw:epa_ghg_inventory_annual|epa_ghgi:electric_power_industry|power:co2:natural_gas,"power:co2:natural gas, electric power industry",epa_ghg_inventory_annual,tCO2e,1990-01-01 to 2022-01-01,,,,33
+W13,erw:epa_ghg_inventory_annual|epa_ghgi:industry|direct:natural_gas_systems,"direct:natural gas systems, industry",epa_ghg_inventory_annual,tCO2e,1990-01-01 to 2022-01-01,,,,33
+W14,erw:eia_capacity_factors_annual|eia_epa_cf:natural_gas:combined_cycle|capacity_factor,"capacity factor, natural gas, combined cycle",eia_capacity_factors_annual,ratio,2015-01-01 to 2025-01-01,,,,11
+W15,erw:eia_capacity_factors_annual|eia_epa_cf:natural_gas:combined_cycle|time_adjusted_capacity,"time adjusted capacity, natural gas, combined cycle",eia_capacity_factors_annual,MW,2015-01-01 to 2025-01-01,,,,11
+W16,erw:eia_capacity_factors_annual|eia_epa_cf:natural_gas:gas_turbine|capacity_factor,"capacity factor, natural gas, gas turbine",eia_capacity_factors_annual,ratio,2015-01-01 to 2025-01-01,,,,11
+W17,erw:eia_capacity_factors_annual|eia_epa_cf:natural_gas:gas_turbine|time_adjusted_capacity,"time adjusted capacity, natural gas, gas turbine",eia_capacity_factors_annual,MW,2015-01-01 to 2025-01-01,,,,11
+W18,erw:eia_capacity_factors_annual|eia_epa_cf:natural_gas:internal_combustion|capacity_factor,"capacity factor, natural gas, internal combustion",eia_capacity_factors_annual,ratio,2015-01-01 to 2025-01-01,,,,11
+W19,erw:eia_capacity_factors_annual|eia_epa_cf:natural_gas:internal_combustion|time_adjusted_capacity,"time adjusted capacity, natural gas, internal combustion",eia_capacity_factors_annual,MW,2015-01-01 to 2025-01-01,,,,11
+W20,erw:eia_capacity_factors_annual|eia_epa_cf:natural_gas:steam_turbine|capacity_factor,"capacity factor, natural gas, steam turbine",eia_capacity_factors_annual,ratio,2015-01-01 to 2025-01-01,,,,11
+W21,erw:eia_capacity_factors_annual|eia_epa_cf:natural_gas:steam_turbine|time_adjusted_capacity,"time adjusted capacity, natural gas, steam turbine",eia_capacity_factors_annual,MW,2015-01-01 to 2025-01-01,,,,11
+W22,erw:eia_heat_rates_annual|eia_epa_heat_rate:natural_gas|heat_rate,"heat rate, natural gas",eia_heat_rates_annual,MMBtu/MWh,2015-01-01 to 2025-01-01,,,,11
+W23,erw:wb_commodity_prices_monthly|wb_pink:natural_gas_us|price,"price, natural gas us",wb_commodity_prices_monthly,USD/MMBtu,1960-01-01 to 2026-09-01,,,,801
+W24,erw:state_generation_mix_monthly|eia:AK|net_generation_natural_gas_mwh,"net generation natural gas mwh, AK",state_generation_mix_monthly,MWh,2001-01-01 to 2026-09-01,,,,309
+W25,erw:state_generation_mix_monthly|eia:AL|net_generation_natural_gas_mwh,"net generation natural gas mwh, AL",state_generation_mix_monthly,MWh,2001-01-01 to 2026-09-01,,,,309
+W26,erw:state_generation_mix_monthly|eia:AR|net_generation_natural_gas_mwh,"net generation natural gas mwh, AR",state_generation_mix_monthly,MWh,2001-01-01 to 2026-09-01,,,,309
+W27,erw:state_generation_mix_monthly|eia:AZ|net_generation_natural_gas_mwh,"net generation natural gas mwh, AZ",state_generation_mix_monthly,MWh,2001-01-01 to 2026-09-01,,,,309
+W28,erw:state_generation_mix_monthly|eia:CA|net_generation_natural_gas_mwh,"net generation natural gas mwh, CA",state_generation_mix_monthly,MWh,2001-01-01 to 2026-09-01,,,,309
+W29,erw:state_generation_mix_monthly|eia:CO|net_generation_natural_gas_mwh,"net generation natural gas mwh, CO",state_generation_mix_monthly,MWh,2001-01-01 to 2026-09-01,,,,309
+W30,erw:state_generation_mix_monthly|eia:CT|net_generation_natural_gas_mwh,"net generation natural gas mwh, CT",state_generation_mix_monthly,MWh,2001-01-01 to 2026-09-01,,,,309
+W31,erw:state_generation_mix_monthly|eia:DE|net_generation_natural_gas_mwh,"net generation natural gas mwh, DE",state_generation_mix_monthly,MWh,2001-01-01 to 2026-09-01,,,,309
+W32,erw:state_generation_mix_monthly|eia:FL|net_generation_natural_gas_mwh,"net generation natural gas mwh, FL",state_generation_mix_monthly,MWh,2001-01-01 to 2026-09-01,,,,309
+W33,erw:state_generation_mix_monthly|eia:GA|net_generation_natural_gas_mwh,"net generation natural gas mwh, GA",state_generation_mix_monthly,MWh,2001-01-01 to 2026-09-01,,,,309
+W34,erw:state_generation_mix_monthly|eia:IA|net_generation_natural_gas_mwh,"net generation natural gas mwh, IA",state_generation_mix_monthly,MWh,2001-01-01 to 2026-09-01,,,,309
+W35,erw:state_generation_mix_monthly|eia:ID|net_generation_natural_gas_mwh,"net generation natural gas mwh, ID",state_generation_mix_monthly,MWh,2001-01-01 to 2026-09-01,,,,309
+W36,erw:state_generation_mix_monthly|eia:IL|net_generation_natural_gas_mwh,"net generation natural gas mwh, IL",state_generation_mix_monthly,MWh,2001-01-01 to 2026-09-01,,,,309
+W37,erw:state_generation_mix_monthly|eia:IN|net_generation_natural_gas_mwh,"net generation natural gas mwh, IN",state_generation_mix_monthly,MWh,2001-01-01 to 2026-09-01,,,,309
+W38,erw:state_generation_mix_monthly|eia:KS|net_generation_natural_gas_mwh,"net generation natural gas mwh, KS",state_generation_mix_monthly,MWh,2001-01-01 to 2026-09-01,,,,309
+W39,erw:state_generation_mix_monthly|eia:KY|net_generation_natural_gas_mwh,"net generation natural gas mwh, KY",state_generation_mix_monthly,MWh,2001-01-01 to 2026-09-01,,,,309
+W40,erw:state_generation_mix_monthly|eia:LA|net_generation_natural_gas_mwh,"net generation natural gas mwh, LA",state_generation_mix_monthly,MWh,2001-01-01 to 2026-09-01,,,,309
+W41,erw:state_generation_mix_monthly|eia:MA|net_generation_natural_gas_mwh,"net generation natural gas mwh, MA",state_generation_mix_monthly,MWh,2001-01-01 to 2026-09-01,,,,309
+W42,erw:state_generation_mix_monthly|eia:MD|net_generation_natural_gas_mwh,"net generation natural gas mwh, MD",state_generation_mix_monthly,MWh,2001-01-01 to 2026-09-01,,,,309
+W43,erw:state_generation_mix_monthly|eia:ME|net_generation_natural_gas_mwh,"net generation natural gas mwh, ME",state_generation_mix_monthly,MWh,2001-01-01 to 2026-09-01,,,,309
+W44,erw:state_generation_mix_monthly|eia:MI|net_generation_natural_gas_mwh,"net generation natural gas mwh, MI",state_generation_mix_monthly,MWh,2001-01-01 to 2026-09-01,,,,309
+W45,erw:state_generation_mix_monthly|eia:MN|net_generation_natural_gas_mwh,"net generation natural gas mwh, MN",state_generation_mix_monthly,MWh,2001-01-01 to 2026-09-01,,,,309
+W46,erw:state_generation_mix_monthly|eia:MO|net_generation_natural_gas_mwh,"net generation natural gas mwh, MO",state_generation_mix_monthly,MWh,2001-01-01 to 2026-09-01,,,,309
+W47,erw:state_generation_mix_monthly|eia:MS|net_generation_natural_gas_mwh,"net generation natural gas mwh, MS",state_generation_mix_monthly,MWh,2001-01-01 to 2026-09-01,,,,309
+W48,erw:state_generation_mix_monthly|eia:NC|net_generation_natural_gas_mwh,"net generation natural gas mwh, NC",state_generation_mix_monthly,MWh,2001-01-01 to 2026-09-01,,,,309
+W49,erw:state_generation_mix_monthly|eia:ND|net_generation_natural_gas_mwh,"net generation natural gas mwh, ND",state_generation_mix_monthly,MWh,2001-01-01 to 2026-09-01,,,,309
+W50,erw:state_generation_mix_monthly|eia:NH|net_generation_natural_gas_mwh,"net generation natural gas mwh, NH",state_generation_mix_monthly,MWh,2001-01-01 to 2026-09-01,,,,309
+W51,erw:state_generation_mix_monthly|eia:NJ|net_generation_natural_gas_mwh,"net generation natural gas mwh, NJ",state_generation_mix_monthly,MWh,2001-01-01 to 2026-09-01,,,,309
+W52,erw:state_generation_mix_monthly|eia:NM|net_generation_natural_gas_mwh,"net generation natural gas mwh, NM",state_generation_mix_monthly,MWh,2001-01-01 to 2026-09-01,,,,309
+W53,erw:state_generation_mix_monthly|eia:NV|net_generation_natural_gas_mwh,"net generation natural gas mwh, NV",state_generation_mix_monthly,MWh,2001-01-01 to 2026-09-01,,,,309
+W54,erw:state_generation_mix_monthly|eia:NY|net_generation_natural_gas_mwh,"net generation natural gas mwh, NY",state_generation_mix_monthly,MWh,2001-01-01 to 2026-09-01,,,,309
+W55,erw:state_generation_mix_monthly|eia:OH|net_generation_natural_gas_mwh,"net generation natural gas mwh, OH",state_generation_mix_monthly,MWh,2001-01-01 to 2026-09-01,,,,309
+W56,erw:state_generation_mix_monthly|eia:OK|net_generation_natural_gas_mwh,"net generation natural gas mwh, OK",state_generation_mix_monthly,MWh,2001-01-01 to 2026-09-01,,,,309
+W57,erw:state_generation_mix_monthly|eia:OR|net_generation_natural_gas_mwh,"net generation natural gas mwh, OR",state_generation_mix_monthly,MWh,2001-01-01 to 2026-09-01,,,,309
+W58,erw:state_generation_mix_monthly|eia:PA|net_generation_natural_gas_mwh,"net generation natural gas mwh, PA",state_generation_mix_monthly,MWh,2001-01-01 to 2026-09-01,,,,309
+W59,erw:state_generation_mix_monthly|eia:RI|net_generation_natural_gas_mwh,"net generation natural gas mwh, RI",state_generation_mix_monthly,MWh,2001-01-01 to 2026-09-01,,,,309
+W60,erw:state_generation_mix_monthly|eia:SC|net_generation_natural_gas_mwh,"net generation natural gas mwh, SC",state_generation_mix_monthly,MWh,2001-01-01 to 2026-09-01,,,,309
+W61,erw:state_generation_mix_monthly|eia:SD|net_generation_natural_gas_mwh,"net generation natural gas mwh, SD",state_generation_mix_monthly,MWh,2001-01-01 to 2026-09-01,,,,309
+W62,erw:state_generation_mix_monthly|eia:TN|net_generation_natural_gas_mwh,"net generation natural gas mwh, TN",state_generation_mix_monthly,MWh,2001-01-01 to 2026-09-01,,,,309
+W63,eia:generation:GEO,"US net generation, geothermal, all sectors",EIA,thousand MWh,annual,,,,
+W64,eia:generation:SUN,"US net generation, solar, all sectors",EIA,thousand MWh,annual,,,,
+W65,eia:generation:WND,"US net generation, wind, all sectors",EIA,thousand MWh,annual,,,,
+W66,eia:generation:NUC,"US net generation, nuclear, all sectors",EIA,thousand MWh,annual,,,,
+W67,eia:generation:NG,"US net generation, natural gas, all sectors",EIA,thousand MWh,annual,,,,
+W68,eia:generation:COL,"US net generation, coal, all sectors",EIA,thousand MWh,annual,,,,
+W69,eia:generation:HYC,"US net generation, conventional hydroelectric, all sectors",EIA,thousand MWh,annual,,,,
+W70,eia:generation:ALL,"US net generation, all fuels, all sectors",EIA,thousand MWh,annual,,,,
+W71,eia:N9010US2,US natural gas gross withdrawals,EIA,million cubic feet,annual,,,,
+W72,eia:N9040US2,US natural gas vented and flared,EIA,million cubic feet,annual,,,,
+W73,eia:N9050US2,US natural gas marketed production,EIA,million cubic feet,annual,,,,
+W74,eia:MCRFPUS2,US field production of crude oil,EIA,thousand barrels per day,annual,,,,
+W75,eia:N9140US2,US natural gas total consumption,EIA,million cubic feet,annual,,,,
+W76,eia:mer:GETCBUS,"Geothermal energy consumption, US",EIA,trillion Btu,annual,,,,
+W77,eia:mer:SOTCBUS,"Solar energy consumption, US",EIA,trillion Btu,annual,,,,
+W78,eia:mer:WYTCBUS,"Wind energy consumption, US",EIA,trillion Btu,annual,,,,
+W79,eia:mer:REPRBUS,"Total renewable energy production, US",EIA,trillion Btu,annual,,,,
+W80,eia:mer:TETCBUS,"Total primary energy consumption, US",EIA,trillion Btu,annual,,,,
+W81,eia:retail-price:IND,"US average retail price of electricity, industrial",EIA,cents per kWh,annual,,,,
+W82,eia:retail-sales:COM,"US retail sales of electricity, commercial sector",EIA,million kWh,annual,,,,

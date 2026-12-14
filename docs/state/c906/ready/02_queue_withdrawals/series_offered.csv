@@ -1,0 +1,83 @@
+w,series_id,title,table_or_source,unit,span_or_freq,own_series,measure,trend_told,values_held
+W1,erw:lbnl_interconnection_queue|lbnl_withdrawn:US|withdrawn_mw,"MW of interconnection requests withdrawn in the year, United States (Berkeley Lab's Queued Up file, by withdrawal date)",lbnl_interconnection_queue,MW,from the table's first event to the last ended year,yes,US requests withdrawn,1,0
+W2,erw:iso_queue_snapshot_summary|iso_queue:caiso|withdrawn_count,"requests withdrawn from CAISO's interconnection queue in the year, by the queue's own withdrawal date",iso_queue_snapshot_summary,count,2006-01-01 to 2026-01-01,yes,CAISO requests withdrawn,2,21
+W3,erw:iso_queue_snapshot_summary|iso_queue:caiso|completed_count,requests in CAISO's interconnection queue that reached operation in the year,iso_queue_snapshot_summary,count,2005-01-01 to 2026-01-01,yes,requests reaching operation,3,21
+W4,erw:lbnl_interconnection_queue|lbnl_withdrawn:US|withdrawn_count,"interconnection requests withdrawn in the year, United States (Berkeley Lab's Queued Up file, by withdrawal date)",lbnl_interconnection_queue,count,from the table's first event to the last ended year,yes,US requests withdrawn,,0
+W5,erw:iso_queue_snapshot_summary|iso_queue:ercot|completed_count,requests in ERCOT's interconnection queue that reached operation in the year,iso_queue_snapshot_summary,count,2017-01-01 to 2026-01-01,yes,requests reaching operation,,10
+W6,erw:interconnection_agreements_by_grid|interconnection_agreements:us|projects_signed_in_year,"interconnection agreements signed in the year, United States",interconnection_agreements_by_grid,count,2002-01-01 to 2025-01-01,,,,17
+W7,erw:interconnection_agreements_by_grid|interconnection_agreements:caiso|projects_signed_in_year,"interconnection agreements signed in the year, caiso",interconnection_agreements_by_grid,count,2011-01-01 to 2025-01-01,,,,13
+W8,erw:interconnection_agreements_by_grid|interconnection_agreements:west|projects_signed_in_year,"interconnection agreements signed in the year, west",interconnection_agreements_by_grid,count,2013-01-01 to 2025-01-01,,,,12
+W9,erw:interconnection_agreements_by_grid|interconnection_agreements:ercot|projects_signed_in_year,"interconnection agreements signed in the year, ercot",interconnection_agreements_by_grid,count,2015-01-01 to 2025-01-01,,,,11
+W10,erw:interconnection_queue_summary|queue:us:all|mw_entered,"MW of requests entering the interconnection queue in the year, United States, all technologies",interconnection_queue_summary,MW,1995-01-01 to 2025-01-01,,,,30
+W11,erw:interconnection_queue_summary|queue:us:all|requests_entered,"requests entering the interconnection queue in the year, United States, all technologies",interconnection_queue_summary,count,1995-01-01 to 2025-01-01,,,,30
+W12,erw:interconnection_durations_summary|lbnl_durations:us|median_months,"median months from interconnection request to operation, generation projects (power plants, not loads) that began operating in the year (Berkeley Lab), United States",interconnection_durations_summary,month,1999-01-01 to 2025-01-01,,,,27
+W13,erw:interconnection_durations_summary|lbnl_durations:us|projects,"projects that began operating in the year in Berkeley Lab's sample, United States",interconnection_durations_summary,count,1999-01-01 to 2025-01-01,,,,27
+W14,erw:interconnection_agreements_by_grid|interconnection_agreements:us|mw_signed_in_year,"MW of interconnection agreements signed in the year, United States",interconnection_agreements_by_grid,MW,2002-01-01 to 2025-01-01,,,,17
+W15,erw:interconnection_queue_summary|queue:us:other|mw_entered,"MW of requests entering the interconnection queue in the year, us, other",interconnection_queue_summary,MW,1995-01-01 to 2025-01-01,,,,30
+W16,erw:interconnection_queue_summary|queue:us:other|requests_entered,"requests entering the interconnection queue in the year, us, other",interconnection_queue_summary,count,1995-01-01 to 2025-01-01,,,,30
+W17,erw:interconnection_queue_summary|queue:us:gas|mw_entered,"MW of requests entering the interconnection queue in the year, us, gas",interconnection_queue_summary,MW,1997-01-01 to 2025-01-01,,,,29
+W18,erw:interconnection_queue_summary|queue:us:gas|requests_entered,"requests entering the interconnection queue in the year, us, gas",interconnection_queue_summary,count,1997-01-01 to 2025-01-01,,,,29
+W19,erw:interconnection_queue_summary|queue:us:wind|mw_entered,"MW of requests entering the interconnection queue in the year, us, wind",interconnection_queue_summary,MW,1999-01-01 to 2025-01-01,,,,27
+W20,erw:interconnection_queue_summary|queue:us:wind|requests_entered,"requests entering the interconnection queue in the year, us, wind",interconnection_queue_summary,count,1999-01-01 to 2025-01-01,,,,27
+W21,erw:interconnection_queue_summary|queue:us:solar|mw_entered,"MW of requests entering the interconnection queue in the year, us, solar",interconnection_queue_summary,MW,2000-01-01 to 2025-01-01,,,,23
+W22,erw:interconnection_queue_summary|queue:us:solar|requests_entered,"requests entering the interconnection queue in the year, us, solar",interconnection_queue_summary,count,2000-01-01 to 2025-01-01,,,,23
+W23,erw:interconnection_queue_summary|queue:us:offshore_wind|mw_entered,"MW of requests entering the interconnection queue in the year, us, offshore wind",interconnection_queue_summary,MW,2005-01-01 to 2025-01-01,,,,20
+W24,erw:interconnection_queue_summary|queue:us:offshore_wind|requests_entered,"requests entering the interconnection queue in the year, us, offshore wind",interconnection_queue_summary,count,2005-01-01 to 2025-01-01,,,,20
+W25,erw:interconnection_queue_summary|queue:us:solar_battery|mw_entered,"MW of requests entering the interconnection queue in the year, us, solar battery",interconnection_queue_summary,MW,2006-01-01 to 2025-01-01,,,,20
+W26,erw:interconnection_queue_summary|queue:us:solar_battery|requests_entered,"requests entering the interconnection queue in the year, us, solar battery",interconnection_queue_summary,count,2006-01-01 to 2025-01-01,,,,20
+W27,erw:interconnection_queue_summary|queue:us:battery|mw_entered,"MW of requests entering the interconnection queue in the year, us, battery",interconnection_queue_summary,MW,2008-01-01 to 2025-01-01,,,,18
+W28,erw:interconnection_queue_summary|queue:us:battery|requests_entered,"requests entering the interconnection queue in the year, us, battery",interconnection_queue_summary,count,2008-01-01 to 2025-01-01,,,,18
+W29,erw:interconnection_queue_summary|queue:southeast:all|mw_entered,"MW of requests entering the interconnection queue in the year, southeast, all",interconnection_queue_summary,MW,1997-01-01 to 2025-01-01,,,,29
+W30,erw:interconnection_queue_summary|queue:southeast:all|requests_entered,"requests entering the interconnection queue in the year, southeast, all",interconnection_queue_summary,count,1997-01-01 to 2025-01-01,,,,29
+W31,erw:interconnection_queue_summary|queue:southeast:gas|mw_entered,"MW of requests entering the interconnection queue in the year, southeast, gas",interconnection_queue_summary,MW,1997-01-01 to 2025-01-01,,,,29
+W32,erw:interconnection_queue_summary|queue:southeast:gas|requests_entered,"requests entering the interconnection queue in the year, southeast, gas",interconnection_queue_summary,count,1997-01-01 to 2025-01-01,,,,29
+W33,erw:interconnection_queue_summary|queue:southeast:other|mw_entered,"MW of requests entering the interconnection queue in the year, southeast, other",interconnection_queue_summary,MW,1997-01-01 to 2025-01-01,,,,29
+W34,erw:interconnection_queue_summary|queue:southeast:other|requests_entered,"requests entering the interconnection queue in the year, southeast, other",interconnection_queue_summary,count,1997-01-01 to 2025-01-01,,,,29
+W35,erw:interconnection_queue_summary|queue:west:all|mw_entered,"MW of requests entering the interconnection queue in the year, west, all",interconnection_queue_summary,MW,2000-01-01 to 2025-01-01,,,,26
+W36,erw:interconnection_queue_summary|queue:west:all|requests_entered,"requests entering the interconnection queue in the year, west, all",interconnection_queue_summary,count,2000-01-01 to 2025-01-01,,,,26
+W37,erw:interconnection_queue_summary|queue:west:gas|mw_entered,"MW of requests entering the interconnection queue in the year, west, gas",interconnection_queue_summary,MW,2000-01-01 to 2025-01-01,,,,26
+W38,erw:interconnection_queue_summary|queue:west:gas|requests_entered,"requests entering the interconnection queue in the year, west, gas",interconnection_queue_summary,count,2000-01-01 to 2025-01-01,,,,26
+W39,erw:interconnection_queue_summary|queue:west:wind|mw_entered,"MW of requests entering the interconnection queue in the year, west, wind",interconnection_queue_summary,MW,2000-01-01 to 2025-01-01,,,,26
+W40,erw:interconnection_queue_summary|queue:west:wind|requests_entered,"requests entering the interconnection queue in the year, west, wind",interconnection_queue_summary,count,2000-01-01 to 2025-01-01,,,,26
+W41,erw:interconnection_queue_summary|queue:caiso:all|mw_entered,"MW of requests entering the interconnection queue in the year, caiso, all",interconnection_queue_summary,MW,1999-01-01 to 2023-01-01,,,,25
+W42,erw:interconnection_queue_summary|queue:caiso:all|requests_entered,"requests entering the interconnection queue in the year, caiso, all",interconnection_queue_summary,count,1999-01-01 to 2023-01-01,,,,25
+W43,erw:interconnection_queue_summary|queue:ercot:all|mw_entered,"MW of requests entering the interconnection queue in the year, ercot, all",interconnection_queue_summary,MW,2001-01-01 to 2025-01-01,,,,25
+W44,erw:interconnection_queue_summary|queue:ercot:all|requests_entered,"requests entering the interconnection queue in the year, ercot, all",interconnection_queue_summary,count,2001-01-01 to 2025-01-01,,,,25
+W45,erw:interconnection_queue_summary|queue:ercot:wind|mw_entered,"MW of requests entering the interconnection queue in the year, ercot, wind",interconnection_queue_summary,MW,2001-01-01 to 2025-01-01,,,,25
+W46,erw:interconnection_queue_summary|queue:ercot:wind|requests_entered,"requests entering the interconnection queue in the year, ercot, wind",interconnection_queue_summary,count,2001-01-01 to 2025-01-01,,,,25
+W47,erw:interconnection_queue_summary|queue:west:other|mw_entered,"MW of requests entering the interconnection queue in the year, west, other",interconnection_queue_summary,MW,2001-01-01 to 2025-01-01,,,,25
+W48,erw:interconnection_queue_summary|queue:west:other|requests_entered,"requests entering the interconnection queue in the year, west, other",interconnection_queue_summary,count,2001-01-01 to 2025-01-01,,,,25
+W49,erw:interconnection_queue_summary|queue:ercot:gas|mw_entered,"MW of requests entering the interconnection queue in the year, ercot, gas",interconnection_queue_summary,MW,2002-01-01 to 2025-01-01,,,,23
+W50,erw:interconnection_queue_summary|queue:ercot:gas|requests_entered,"requests entering the interconnection queue in the year, ercot, gas",interconnection_queue_summary,count,2002-01-01 to 2025-01-01,,,,23
+W51,erw:interconnection_durations_summary|lbnl_durations:west|median_months,"median months from interconnection request to operation, generation projects (power plants, not loads) that began operating in the year (Berkeley Lab), west",interconnection_durations_summary,month,2004-01-01 to 2025-01-01,,,,22
+W52,erw:interconnection_durations_summary|lbnl_durations:west|projects,"projects that began operating in the year in Berkeley Lab's sample, west",interconnection_durations_summary,count,2004-01-01 to 2025-01-01,,,,22
+W53,erw:interconnection_durations_summary|lbnl_durations:southeast|median_months,"median months from interconnection request to operation, generation projects (power plants, not loads) that began operating in the year (Berkeley Lab), southeast",interconnection_durations_summary,month,1999-01-01 to 2025-01-01,,,,21
+W54,erw:interconnection_durations_summary|lbnl_durations:southeast|projects,"projects that began operating in the year in Berkeley Lab's sample, southeast",interconnection_durations_summary,count,1999-01-01 to 2025-01-01,,,,21
+W55,erw:interconnection_queue_summary|queue:caiso:gas|mw_entered,"MW of requests entering the interconnection queue in the year, caiso, gas",interconnection_queue_summary,MW,1999-01-01 to 2021-01-01,,,,21
+W56,erw:interconnection_queue_summary|queue:caiso:gas|requests_entered,"requests entering the interconnection queue in the year, caiso, gas",interconnection_queue_summary,count,1999-01-01 to 2021-01-01,,,,21
+W57,erw:interconnection_queue_summary|queue:caiso:other|mw_entered,"MW of requests entering the interconnection queue in the year, caiso, other",interconnection_queue_summary,MW,2000-01-01 to 2023-01-01,,,,21
+W58,erw:interconnection_queue_summary|queue:caiso:other|requests_entered,"requests entering the interconnection queue in the year, caiso, other",interconnection_queue_summary,count,2000-01-01 to 2023-01-01,,,,21
+W59,erw:interconnection_queue_summary|queue:caiso:wind|mw_entered,"MW of requests entering the interconnection queue in the year, caiso, wind",interconnection_queue_summary,MW,2002-01-01 to 2023-01-01,,,,21
+W60,erw:interconnection_queue_summary|queue:caiso:wind|requests_entered,"requests entering the interconnection queue in the year, caiso, wind",interconnection_queue_summary,count,2002-01-01 to 2023-01-01,,,,21
+W61,erw:interconnection_queue_summary|queue:ercot:other|mw_entered,"MW of requests entering the interconnection queue in the year, ercot, other",interconnection_queue_summary,MW,2002-01-01 to 2025-01-01,,,,21
+W62,erw:interconnection_queue_summary|queue:ercot:other|requests_entered,"requests entering the interconnection queue in the year, ercot, other",interconnection_queue_summary,count,2002-01-01 to 2025-01-01,,,,21
+W63,eia:generation:GEO,"US net generation, geothermal, all sectors",EIA,thousand MWh,annual,,,,
+W64,eia:generation:SUN,"US net generation, solar, all sectors",EIA,thousand MWh,annual,,,,
+W65,eia:generation:WND,"US net generation, wind, all sectors",EIA,thousand MWh,annual,,,,
+W66,eia:generation:NUC,"US net generation, nuclear, all sectors",EIA,thousand MWh,annual,,,,
+W67,eia:generation:NG,"US net generation, natural gas, all sectors",EIA,thousand MWh,annual,,,,
+W68,eia:generation:COL,"US net generation, coal, all sectors",EIA,thousand MWh,annual,,,,
+W69,eia:generation:HYC,"US net generation, conventional hydroelectric, all sectors",EIA,thousand MWh,annual,,,,
+W70,eia:generation:ALL,"US net generation, all fuels, all sectors",EIA,thousand MWh,annual,,,,
+W71,eia:N9010US2,US natural gas gross withdrawals,EIA,million cubic feet,annual,,,,
+W72,eia:N9040US2,US natural gas vented and flared,EIA,million cubic feet,annual,,,,
+W73,eia:N9050US2,US natural gas marketed production,EIA,million cubic feet,annual,,,,
+W74,eia:MCRFPUS2,US field production of crude oil,EIA,thousand barrels per day,annual,,,,
+W75,eia:N9140US2,US natural gas total consumption,EIA,million cubic feet,annual,,,,
+W76,eia:mer:GETCBUS,"Geothermal energy consumption, US",EIA,trillion Btu,annual,,,,
+W77,eia:mer:SOTCBUS,"Solar energy consumption, US",EIA,trillion Btu,annual,,,,
+W78,eia:mer:WYTCBUS,"Wind energy consumption, US",EIA,trillion Btu,annual,,,,
+W79,eia:mer:REPRBUS,"Total renewable energy production, US",EIA,trillion Btu,annual,,,,
+W80,eia:mer:TETCBUS,"Total primary energy consumption, US",EIA,trillion Btu,annual,,,,
+W81,eia:retail-price:IND,"US average retail price of electricity, industrial",EIA,cents per kWh,annual,,,,
+W82,eia:retail-sales:COM,"US retail sales of electricity, commercial sector",EIA,million kWh,annual,,,,
