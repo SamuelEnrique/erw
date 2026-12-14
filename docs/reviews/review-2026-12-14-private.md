@@ -43,7 +43,7 @@ What you should see:
 - `package/src/erw/private/`, nine files: the workspace, the typing, the check for entities and events, the copy of public tables, the two runs, the replication files, the seal, the command line.
 - Three steps kept apart. `add` opens no connection. `pull` takes a table's name and never opens your rows. A run is sealed.
 - The seal stops, before it happens: a connection, a second program, a write outside the workspace.
-- Tests: 109 in `package/tests/test_private_*.py` (108 pass, 1 skipped on Windows: a symbolic link this account may not make). `tests/test_session24003_private.py` runs them inside the landing gate.
+- Tests: 110 in `package/tests/test_private_*.py` (109 pass, 1 skipped on Windows: a symbolic link this account may not make). `tests/test_session24003_private.py` runs them inside the landing gate.
 - Fixtures: `package/tests/fixtures/private/`, every file named `fixture_...` and saying so. A test fails if a figure of a fixture's answer appears in a document.
 
 ## For your read

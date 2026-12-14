@@ -161,6 +161,31 @@ def test_a_utilitys_export_is_typed_and_its_account_lines_are_left_behind(tmp_pa
         assert word not in everything
 
 
+def test_an_export_with_the_unit_in_the_column_name_a_cost_column_and_us_dates_is_typed(tmp_path):
+    """A second layout utilities use: USAGE (kWh) with no UNITS column, a COST column written with a currency sign,
+    NOTES, quarter hours, and dates written month first. Made up here: invented lines, not anyone's export."""
+    ws = Workspace.create(tmp_path / "ws")
+    f = tmp_path / "export.csv"
+    f.write_text("Name,FIXTURE PERSON (INVENTED)\nAddress,\"1 FIXTURE STREET (INVENTED), NOWHERE\"\n"
+                 "Account Number,0000000000\nService,Service 1\n\n"
+                 "TYPE,DATE,START TIME,END TIME,USAGE (kWh),COST,NOTES\n"
+                 "Electric usage,7/1/2026,00:00,00:14,0.25,$0.07,\n"
+                 "Electric usage,7/1/2026,00:15,00:29,0.5,$0.14,estimated\n"
+                 "Electric usage,7/1/2026,00:30,00:44,0.75,$0.21,\n"
+                 "Electric usage,7/1/2026,00:45,00:59,1,$0.28,\n", encoding="utf-8")
+    r = add(ws, f, label="home", kind="meter", tz="America/Los_Angeles")
+    comments, df = typed(ws, r["table"])
+    assert list(df.columns) == ["entity", "variable", "ts_utc", "value", "unit", "freq", "source", "retrieved_at",
+                                "x_license"]
+    assert df["ts_utc"].tolist() == ["2026-07-01T07:00:00Z", "2026-07-01T07:15:00Z", "2026-07-01T07:30:00Z",
+                                     "2026-07-01T07:45:00Z"]          # 1 July, month first; Pacific summer time
+    assert df["value"].tolist() == ["0.00025", "0.0005", "0.00075", "0.001"] and set(df["freq"]) == {"PT15M"}
+    everything = every_text(ws.root)
+    for word in ("FIXTURE PERSON", "FIXTURE STREET", "0000000000", "$", "estimated", "Service 1", "COST", "NOTES"):
+        assert word not in everything, word
+    assert any("5 line(s) above the header row" in c for c in comments)
+
+
 def test_terms_are_typed_with_their_units_converted_by_the_stated_rule(tmp_path):
     ws = Workspace.create(tmp_path / "ws")
     r = add(ws, FIX / "fixture_terms.csv", label="home", kind="terms")

@@ -61,6 +61,7 @@ The second list is a list of names. A sync program under another name, a network
 | The hour that happens twice when daylight saving ends: two rows in the file's order are read as the first and the second; one row alone is refused until the reader says which it is (`--ambiguous first` or `second`). A time in the hour that is skipped in spring is refused | the file is the only witness; nothing is assumed |
 | Intervals of 15, 30 or 60 minutes, every row on that grid, no interval twice. A missing interval is an omitted row, and the table's header counts the gaps | the standard's rule for a gap |
 | In an export, every line above the header row is passed over and never kept; rows of another service (gas) are passed over; a unit other than kWh is refused | those first lines hold a name, an address and an account number |
+| In an export, only the date, the start time and the usage are read: a cost column, a notes column and the end time are not kept. A date written `9/1/2026` is read month first, as utilities in the US write it; the plain forms take `2026-09-01` alone | the export is the utility's own layout; a file the reader types has one form of date and no guess |
 
 **`terms`**: one row a term of a contract or a rate plan, the columns `term`, `value`, `unit`, and `from` (the date the term holds from) or one date for the whole file (`--from`).
 

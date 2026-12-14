@@ -126,7 +126,7 @@ version 16
 * the public prices by month: retail, and wholesale where the month holds every interval
 import delimited using "inputs_public.csv", clear varnames(1) stringcols(_all)
 gen month = substr(ts_utc, 1, 7)
-destring value x_intervals_in_month, replace
+destring value x_intervals_in_month, replace   // destring keeps every digit (double where a float would not)
 preserve
 keep if role == "retail"
 keep month value
@@ -168,19 +168,19 @@ merge m:1 month using `wholesale', keep(master match) nogenerate
 collapse (mean) retail wholesale (count) n_retail = retail n_wholesale = wholesale, by(period_start days energy_mwh amount_usd)
 replace retail = . if n_retail < days
 replace wholesale = . if n_wholesale < days
-gen bill = amount_usd / energy_mwh if energy_mwh > 0
-gen bill_less_retail = bill - retail
-gen at_retail = retail * energy_mwh
-gen amount_less_at_retail = amount_usd - at_retail
-gen wholesale_energy = wholesale * energy_mwh
-gen wholesale_share = 100 * wholesale_energy / amount_usd if amount_usd > 0
+gen double bill = amount_usd / energy_mwh if energy_mwh > 0
+gen double bill_less_retail = bill - retail
+gen double at_retail = retail * energy_mwh
+gen double amount_less_at_retail = amount_usd - at_retail
+gen double wholesale_energy = wholesale * energy_mwh
+gen double wholesale_share = 100 * wholesale_energy / amount_usd if amount_usd > 0
 format bill retail bill_less_retail wholesale wholesale_share %12.4f
 list period_start days energy_mwh amount_usd bill retail bill_less_retail wholesale wholesale_share, noobs
 tempfile mine
 save `mine'
 
 * beside the figures the run wrote
-import delimited using "bills_vs_prices.csv", clear varnames(1)
+import delimited using "bills_vs_prices.csv", clear varnames(1) asdouble
 capture destring retail_usd_per_mwh wholesale_usd_per_mwh bill_usd_per_mwh wholesale_share_pct, replace
 merge 1:1 period_start using `mine', assert(match) nogenerate
 assert abs(bill - bill_usd_per_mwh) < 0.00001 if !missing(bill_usd_per_mwh)
