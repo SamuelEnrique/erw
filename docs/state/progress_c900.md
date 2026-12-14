@@ -55,6 +55,7 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 - 13:58 GitHub's daily: the schedule start of 04:42 today ran its gate and lock steps and skipped the work (pull, validate, coverage, commit: skipped), so the 14:00 dispatch is today's run, the first on the mend of 11:19. A full local dry run of load.py is no test of it (this machine's copies of GitHub's tables are older than main's coverage: 45 listed, as expected); the 14:00 run's own load step is.
 - 14:00 GitHub's daily started: run 49303406502 (workflow_dispatch, 14:00:12). Its steps are read when it ends, every failed one opened.
 - 14:23 Window 905 asked for a newer head of C905-1 (60595689f, its row on main at 13:44): 12 commits on f62fded6d, warehouse/thesis fit.py, run.py, series.py, a test, documents; no method note, no file of the freeze list, no new bytecode. Merged into task/c900-land-3 (b682f3bc5), then origin/main (791fc13f0: window 905's review and progress at main's newer text; row C905-1 at 60595689f marked, AF12 kept). Thesis tests and test_session22000_fit: 574 passed, 1 skipped (runs/c900/c905_new_tests.out). land3 saved at wip/c900-land3 7b41acbd5; lands after 16:15.
+- 14:25 Row C910-6 (window 910, new): wip/c910-research-land at 615f0e542, two research answers (queue fuel shares, retail months back). Merged into land4 (a19c02c96, saved wip/c900-land4), its method-note paragraphs held with AF14 (runs/c900/af14_research_note_c910_6.diff). No site file, no frozen file. Research tests on land4: 286 passed, 1 skipped (runs/c900/land4_tests_c910_6.out). Lands after 22:30 UTC: the Research page is on the demo path.
 ## To finish (if this window stops before Part C lands)
 
 Part C (`wip/c900-C`, head `5497c5364`, merged with main 6173ffb67 at 13:38 UTC; scv_freeze check exit 0) lands only after 22:30 UTC on 14 December (after
@@ -97,8 +98,9 @@ ercot_storage_dam_awards_monthly changed.
   `check-reviewer-links.mjs --port 4952` if main changed `site/` or `docs/methods/`, then the before snapshot
   `c900-before-land4`, `git push origin HEAD:task/c900-land-4`, the after snapshot at the merge's Vercel success, and
   compare (0 differences expected). After landing, on the data machine, row C910-1's check:
-  `set RESEARCH_GENERAL=off`, `run_twenty.py --questions warehouse/analysis/research/thirty_c910.json` (expected 17
-  answered, 13 refused).
+  `set RESEARCH_GENERAL=off`, `run_twenty.py --questions warehouse/analysis/research/thirty_c910.json` (expected, with
+  C910-6 merged at 14:23 (`a19c02c96`, saved `wip/c900-land4`): 24 answered, 6 refused, as row C910-6 states). C910-6's
+  two method-note paragraphs wait with AF14 (`runs/c900/af14_research_note_c910_6.diff`).
 - **Not requested:** C910-3 (waits on Samuel's ruling, question 4 of window 910's review page).
 - **20:30 to 20:50 UTC, before Samuel's 21:00 showing:** walk the deployed site once more in the internal view
   (`node runs/c900/walk_monday.mjs https://erw-flame.vercel.app runs/c900/walk_pre`), load the Grid tab twice, read
