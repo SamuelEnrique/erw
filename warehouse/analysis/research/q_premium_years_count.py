@@ -31,7 +31,25 @@ SPANS = True
 # the engine does not apply a condition a card has not said it reads: this card reads a level
 CONDITIONS_READ = (r"at least \d[\d,]*", r"(?:greater|smaller) than")
 TABLES = ["ercot_peak_premium_annual"]
-HUB = "HB_BUSAVG"
+HUB = "HB_BUSAVG"      # the hub read when the question names none
+# chain 910 (the second twenty, m02): the hubs the table holds, and the words that name each
+HUBS = {"HB_BUSAVG": ("ERCOT's bus average", (" bus average ", " hb busavg ")), "HB_HUBAVG": ("ERCOT's hub average", (" hub average ", " hb hubavg ")),
+        "HB_NORTH": ("ERCOT's North hub", (" north hub ", " hb north ")), "HB_HOUSTON": ("ERCOT's Houston hub", (" houston hub ", " hb houston ")),
+        "HB_SOUTH": ("ERCOT's South hub", (" south hub ", " hb south ")), "HB_WEST": ("ERCOT's West hub", (" west hub ", " hb west "))}
+
+
+def _hub(question):
+    """(the hub's node, whether the question named it): one hub, the bus average when none is named; a zone, a node or a region is NoData."""
+    q = " " + re.sub(r"[^a-z0-9]+", " ", (question or "").lower()) + " "
+    q = re.sub(r" (north|houston|south|west) (?:trading )?hub s? ?", lambda m: f" {m.group(1)} hub ", q)
+    named = [node for node, (_, words) in HUBS.items() if any(w in q for w in words)]
+    if len(named) > 1:
+        raise NoData("the question names more than one hub; this answer reads one")
+    other = re.search(r" (load zone|zone|lz \w+|node|nodal|panhandle|west texas|north texas|south texas|east texas|houston|dallas|austin|san antonio) ", q)
+    if other and not named:
+        raise NoData(f"the question names {other.group(1)}; the premium is held at ERCOT's four trading hubs (North, Houston, South, West), its hub "
+                     "average and its bus average, not at a zone, a node or a region")
+    return (named[0] if named else HUB), bool(named)
 CSV_NAME = "erw_2026_research_premium_years_count.csv"
 WORDS = {"two": 2, "three": 3, "four": 4, "five": 5, "six": 6, "seven": 7, "eight": 8, "nine": 9, "ten": 10, "eleven": 11, "twelve": 12}
 ABOVE = ("above", "over", "more than", "greater than", "at least", "exceed", "exceeded", "exceeds", "higher than")
@@ -74,7 +92,8 @@ def _span(question):
 def compute(in_dir=None, question=None):
     way, level = _level(question)
     back, since = _span(question)
-    p = read_table("ercot_peak_premium_annual", in_dir, keep=lambda c: (c["entity"] == f"ercot:{HUB}") & c["variable"].isin(["peak_minus_midday_median", "n_intervals"]))
+    hub, hub_named = _hub(question)
+    p = read_table("ercot_peak_premium_annual", in_dir, keep=lambda c: (c["entity"] == f"ercot:{hub}") & c["variable"].isin(["peak_minus_midday_median", "n_intervals"]))
     prem = {r["ts_utc"][:4]: (float(r["value"]), r["retrieved_at"]) for _, r in p[p["variable"] == "peak_minus_midday_median"].iterrows() if r["ts_utc"][5:7] == "01"}
     n = {r["ts_utc"][:4]: int(float(r["value"])) for _, r in p[p["variable"] == "n_intervals"].iterrows() if r["ts_utc"][5:7] == "01"}
     whole = sorted(y for y in prem if n.get(y, 0) >= (366 if int(y) % 4 == 0 else 365) * 96)
@@ -91,10 +110,11 @@ def compute(in_dir=None, question=None):
     want = list(range(int(years[0]), int(years[-1]) + 1))
     if [int(y) for y in years] != want:
         raise NoData("a year between " + years[0] + " and " + years[-1] + " is not held whole: " + ", ".join(str(y) for y in want if str(y) not in years))
-    rows = [{"year": int(y), "hub": HUB, "premium_usd_mwh": prem[y][0], "intervals": n[y], "level_usd_mwh": level, "way": way,
+    rows = [{"year": int(y), "hub": hub, "premium_usd_mwh": prem[y][0], "intervals": n[y], "level_usd_mwh": level, "way": way,
              "counted": int(_hit(prem[y][0], way, level)), "table": TABLES[0], "read": prem[y][1]} for y in years]
     return rows, {"tables": [table_line(t, in_dir) for t in TABLES],
-                  "asks": f"In how many of the {len(years)} whole years from {years[0]} to {years[-1]} was the Texas evening price premium {way} USD {fmt(level, 2)} per MWh?"}
+                  "asks": f"In how many of the {len(years)} whole years from {years[0]} to {years[-1]} was the Texas evening price premium at {HUBS[hub][0]} {way} USD {fmt(level, 2)} per MWh?"
+                          + ("" if hub_named else " (No hub was named: the bus average.)")}
 
 
 def numbers(rows):
@@ -106,11 +126,12 @@ def numbers(rows):
 
 def card(rows, meta, n):
     which = [str(r["year"]) for r in rows if r["counted"]]
-    sub = (f"The Texas evening premium was {n['way']} USD {fmt(n['level_usd_mwh'], 2)} per MWh in {n['years_counted']} of the {n['years']} whole years "
+    place = HUBS[rows[0]["hub"]][0]
+    sub = (f"The Texas evening premium at {place} was {n['way']} USD {fmt(n['level_usd_mwh'], 2)} per MWh in {n['years_counted']} of the {n['years']} whole years "
            f"from {n['first_year']} to {n['last_year']}" + (": " + ", ".join(which) if which else ""))
     why = ("Year by year, USD per MWh: " + "; ".join(f"{r['year']} {fmt(r['premium_usd_mwh'], 2)}" for r in rows)
-           + f". The highest was {n['highest_year']} and the lowest {n['lowest_year']}. The premium is the ERW's ERCOT peak premium at the bus average "
-           "(HB_BUSAVG): the median real-time price of the evening peak window less the median of the midday window, each year's 15-minute intervals in "
+           + f". The highest was {n['highest_year']} and the lowest {n['lowest_year']}. The premium is the ERW's ERCOT peak premium at {place} "
+           f"({rows[0]['hub']}): the median real-time price of the evening peak window less the median of the midday window, each year's 15-minute intervals in "
            "Central time, all of them held (docs/methods/ercot_peak_premium.md). It is a difference of two medians, not what a battery earned, and a count "
            "of past years is not a forecast of the next.")
     chart = {"kind": "bars_free", "x": [str(r["year"]) for r in rows], "x_label": "ERCOT operating year",

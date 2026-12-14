@@ -146,5 +146,10 @@ SOURCE_PATH = os.path.abspath(__file__)
 AVOID = tuple(globals().get("AVOID", ())) + (" or more", " or larger", "at least ", "larger than", "bigger than", "greater than", "smaller than", "less than")
 
 
+# chain 910 (the second twenty, m11): "at the end of each of the last five years" was given the latest month; EIA-860M is held for
+# its latest month only, so a run of year-ends is not this card's figure
+AVOID = tuple(globals().get("AVOID", ())) + ("at the end of each", "end of each year", "each of the last", "each year", "year by year", "by year", "year-end", "year end")
+
+
 # chain 840 (window 2's row BW60): the question the refusal offers for this card, answered as typed (ASKS lists its choices)
 EXAMPLE = 'How many MW of solar generators were operating in Texas in the latest month EIA-860M lists?'
