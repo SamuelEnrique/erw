@@ -202,6 +202,9 @@ Script `runs/c900/ieso_waits.py` (its docstring is the method in full), output `
   (its copyright page). No license verdict is on the record. Nothing of it goes to a table or a page, and its archived
   copies were not asked for. 6 requests (robots files of www.quebec.ca and cdn-contenu.quebec.ca, the page, the PDF,
   the conditions of use and the copyright page).
+- **Western Area Power Administration (session 21024):** a third-party tracker lists WAPA Sierra Nevada queue entries
+  with "L" codes, which may be load requests. www.wapa.gov's robots file (read 14 December 2026) disallows `/` for
+  every agent, so nothing of wapa.gov was asked for. Its license record (public domain, read 54) does not change that.
 - **SPP's High Impact Large Load process**: no request-level list found published; SPP's own figures are aggregates.
 
 ## PG&E (California): the data-center pipeline by stage, quarter by quarter (session 21018)
