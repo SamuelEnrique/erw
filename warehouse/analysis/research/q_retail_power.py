@@ -9,6 +9,8 @@ latest month held when it names no year, or a calendar year the tables hold whol
 twelve months, customers their monthly mean, and the price the twelve monthly prices weighted by each month's sales (a
 month's price is EIA's revenue over its sales, so the weighted mean is the year's revenue over its sales). A month or a
 year not held is not filled: it is not answered. Chain 840 (part D2, the sixty's c02): a month named with its year is read too.
+Chain 910 (session 23016, the thirty's b04): "over the last twelve months" is read too: the last N months held (2 to 36),
+consecutive, summed as a year is; the span ends with the latest month held, which the first sentence names.
 """
 
 import os
@@ -22,7 +24,8 @@ from research_common import NoData, callout, do_file, fmt, read_table, table_lin
 
 NAME = "retail_power"
 TITLE = "WHAT ELECTRICITY COST RETAIL CUSTOMERS"
-ASKS = "What did electricity cost retail customers, how much was sold and to how many, in a state or the US, in the latest month held or a whole year?"
+ASKS = ("What did electricity cost retail customers, how much was sold and to how many, in a state or the US, in the latest month held, a whole "
+        "year, or the last months held (two to 36)?")
 MATCH = [("electricity", "power"), ("retail", "residential", "commercial", "industrial", "customer", " sold", "sales", "household", " home", "business")]
 AVOID = ("generat", "wholesale", "spot", " hub", "lmp", "data center", "datacenter", "batter", "storage", "outage", "forecast",
          "interconnect", " queue", "power pool", "commercial operation")      # chain 840 (D2, t02): "Southwest Power Pool" is not retail power
@@ -38,6 +41,24 @@ SECTOR_WORDS = [("residential", "RES"), ("household", "RES"), (" home", "RES"), 
 CSV_NAME = "erw_2026_research_retail_power.csv"
 
 
+ROLL = re.compile(r" (?:last|past|previous|trailing|latest|recent) (\d+|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|eighteen|twenty four) months? ")
+NUMBER = {"two": 2, "three": 3, "four": 4, "five": 5, "six": 6, "seven": 7, "eight": 8, "nine": 9, "ten": 10, "eleven": 11, "twelve": 12, "eighteen": 18,
+          "twenty four": 24}
+NUMBER_WORD = {**{v: k for k, v in NUMBER.items()}, 24: "twenty-four"}
+
+
+def months_back(question):
+    """N when the question asks for the last N months (chain 910, session 23016), None when it names no such span; an N outside 2 to 36 is NoData."""
+    q = " " + re.sub(r"\s+", " ", re.sub(r"[^a-z0-9 ]+", " ", (question or "").lower())) + " "
+    m = ROLL.search(q)
+    if m is None:
+        return None
+    n = int(m.group(1)) if m.group(1).isdigit() else NUMBER[m.group(1)]
+    if not 2 <= n <= 36:
+        raise NoData(f"the question asks for the last {n} months; this answer sums a span of 2 to 36 months ending with the latest month held")
+    return n
+
+
 def read_question(question):
     q = " " + re.sub(r"\s+", " ", re.sub(r"[^a-z0-9 ]+", " ", (question or "").lower())) + " "
     states = states_in(q)      # chain 840 (BW62)
@@ -51,12 +72,15 @@ def read_question(question):
     years = sorted(set(re.findall(r"\b((?:19|20)\d\d)\b", q)))
     if len(years) > 1:
         raise NoData("the question names more than one year; this answer reads one period")
-    # chain 910 (session 23014, the thirty's b04): a span of months ending now ("over the last twelve months") is not read
-    # here; it was given the latest month alone, a neighbouring figure. It is refused by name, and nothing is summed for it
-    roll = re.search(r" (?:last|past|previous|trailing|latest|recent) (?:\d+|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|eighteen) months? ", q)
-    if roll:
-        raise NoData(f"the question asks for the {roll.group(0).strip()}; this answer reads the latest month held, a month named with its year, "
-                     "or a calendar year held whole, not a span of months ending now")
+    # chain 910 (session 23014, the thirty's b04): a span of months ending now ("over the last twelve months") was given the latest
+    # month alone, a neighbouring figure, and was then refused by name. Session 23016: it is read (months_back, summed in compute);
+    # beside a year named it is two periods, and refused
+    if months_back(question) is not None and years:
+        raise NoData("the question names a span of months ending now and a year; this answer reads one period")
+    each = re.search(r" (?:each|every) (?:of the |one of the )?(?:last |past |previous )?(?:\w+ )?months? | month by month | by month ", q)
+    if each:      # session 23016: "in each of the last twelve months" was given the twelve months' one mean
+        raise NoData(f"the question asks for {each.group(0).strip()}; this answer gives one figure for its period (a month, a year, or the last "
+                     "months held together), not a figure for each month")
     # chain 910 (session 23013; found by the side-by-side build): "last year" and "over the past year" were given the latest month
     # alone, and "West Texas" was read as Texas. A year not named and a part of a state are refused by name
     loose = re.search(r" (?:last|past|previous|prior) year | (?:the|a) year (?:before|earlier|ago) | this year | year to date | so far ", q)
@@ -86,7 +110,19 @@ def compute(in_dir=None, question=None):
     full = sorted(m for m, g in d.groupby("month") if g["what"].nunique() == 3)
     if not full:
         raise NoData(f"no month holds the price, the sales and the customers of {place}, {SECTORS[sector]}")
-    if month is not None:
+    back = months_back(question)
+    if back is not None:      # chain 910 (session 23016): the last N months held, consecutive; a missing month is not filled
+        if month is not None:
+            raise NoData("the question names a span of months ending now and a month; this answer reads one period")
+        span = full[-back:]
+        if len(span) < back:
+            raise NoData(f"the tables hold {len(full)} months for {place}, {SECTORS[sector]}, fewer than the {back} asked")
+        if len(pd.period_range(span[0], span[-1], freq="M")) != back:
+            raise NoData(f"the last {back} months held for {place}, {SECTORS[sector]} are not consecutive ({span[0]} to {span[-1]}); a month not held "
+                         "is not filled")
+        label = f"the {NUMBER_WORD.get(back, back)} months to {pd.Period(span[-1], 'M').strftime('%B %Y')}"
+        kind = f"the last {back} months held: the span ends with the latest month held, not with today"
+    elif month is not None:
         if month not in full:
             raise NoData(f"the tables do not hold {pd.Period(month, 'M').strftime('%B %Y')} for {place}, {SECTORS[sector]} (the latest month held is {full[-1]})")
         span = [month]
@@ -105,7 +141,7 @@ def compute(in_dir=None, question=None):
     where = place_name(place)
     asks = (f"What did electricity cost {cust_words(SECTORS[sector])} in {where}, how much was sold and to how many, in {label}? ({kind})")
     return rows, {"tables": [table_line(t_, in_dir) for t_ in TABLES], "asks": asks, "where": where, "sector": sector, "label": label,
-                  "kind": kind, "measure": measure}
+                  "kind": kind, "measure": measure, "back": back}
 
 
 def cust_words(who):
@@ -143,8 +179,8 @@ def card(rows, meta, n):
         sub = f"In {label}, {cust_words(who)} in {where} paid an average {price}, on {sold} sold to {cust}"
     why = (f"EIA's retail sales data (Form EIA-861M), {who}, {where}: {n['months']} month{'s' if n['months'] != 1 else ''}, {n['first_month']} to "
            f"{n['last_month']} ({meta['kind']}). "
-           + ("The year's price is the monthly prices weighted by each month's sales, which is the year's revenue over its sales; customers are the "
-              "monthly mean. " if n["months"] > 1 else "")
+           + ((f"The {'period' if meta.get('back') else 'year'}'s price is the monthly prices weighted by each month's sales, which is the "
+               f"{'period' if meta.get('back') else 'year'}'s revenue over its sales; customers are the monthly mean. ") if n["months"] > 1 else "")
            + "The price is EIA's average revenue per unit sold, taxes as EIA reports them; it is not a tariff."
            + (" EIA gives no customer count before 2008 (the table holds a zero), so no count is shown." if none_ else ""))
     pr = sorted({r["month"] for r in rows})
