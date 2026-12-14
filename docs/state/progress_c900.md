@@ -65,6 +65,7 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 - 14:54 Two more rows merged, nothing landed. C915-1 brought to 359d2675d by window 915 (a stop of its seal, a network sweep): merged into land3 (832dde580, saved wip/c900-land3; C905-1's mark kept); its tests 429 passed, 6 skipped (runs/c900/c915_tests2.out); no new link in its method note. C910-7 (34f340a92, mends from a third twenty): merged into land4 (b553a0d88, saved wip/c900-land4), its method-note lines held with AF14; research tests 294 passed, 1 skipped. Window 910's 9465a5808 is not requested yet. GitHub's daily still in its main step.
 - 15:17 Row C910-8 (9465a5808, requested 14:58 with 'it can also be left out'): merged into land4 (4be94e61f; research tests 305 passed, 1 skipped) and reverted (69f957f41): it sends some Research questions to the planner (a model call); the key is at its limit until 2027-01-01 and this chain spends nothing on models. For Samuel's decision; review page bullet. GitHub's daily still in its main step at 15:15.
 - 15:39 Window 910 added C910-9 (c5d6b7454) and C910-10 (d6982f9a0), both on top of C910-8, offering to cut them onto C910-7 if C910-8 is left out. Asked for that in land3's landing file (5a7478ef9, reaches main with land3); window 910 is not reachable by message from here. Land3 now also waits for the daily run to end (a landing during it fails its push); the daily is in its main step at 15:38.
+- 16:00 GitHub's daily still in its main step (started 14:25; on 13 Dec the same step took 2 h 23 min, to 16:47): land3 follows its end. The data machine's run (17:00) pulls with --rebase before its push and retries, so a landing during it is safe; the waits metadata moves to land4, after that run frees the lock. The data machine's last log (13 Dec) had two coverage gates fail on conflict markers in docs/coverage.md, the stopped merge mended at 10:35; coverage built clean at 13:54 today. Window 910 added C910-11 (cb9b2d30b, the count in its note, with C910-9 or C910-10).
 ## To finish (if this window stops before Part C lands)
 
 Part C (`wip/c900-C`, head `5497c5364`, merged with main 6173ffb67 at 13:38 UTC; scv_freeze check exit 0) lands only after 22:30 UTC on 14 December (after
@@ -91,7 +92,8 @@ ercot_storage_dam_awards_monthly changed.
 ### The other landings still queued (written 13:31 UTC)
 
 - **Land3 waits for GitHub's daily run (49303406502) to end, as well as for 16:15:** a landing merged while it runs makes its commit step's push fail (it checked out main at 14:00).
-- **After 16:15 UTC, first, in the main checkout:** `git pull --ff-only origin main` (GitHub's daily metadata), then
+- **The waits tables' metadata moves to land4** (decided 16:03): the data machine's run holds the lock from 17:00 in the main checkout, so `build_coverage.py --only '^large_load_wait'` and the manifest rows are done after it ends, into `erw-c900c`. Neither table is in the live set, so the loader's coverage check does not read them meanwhile.
+- **(Superseded, kept:) After 16:15 UTC, first, in the main checkout:** `git pull --ff-only origin main` (GitHub's daily metadata), then
   under the lock `build_coverage.py --only '^large_load_wait'` (exit read), and carry the two rows of
   `runs/c900/meta_stores_1354.patch` for `archive_manifest.csv` by hand (the archive itself was written at 13:54); copy
   the five changed metadata files into `erw-land3`, commit them there, then `git checkout --` them in main before the
