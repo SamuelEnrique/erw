@@ -137,6 +137,56 @@ def test_a_link_out_of_the_workspace_does_not_fool_the_seal(tmp_path):
     assert list(out.iterdir()) == []
 
 
+@pytest.mark.skipif(sys.platform != "win32", reason="a junction is a folder link of Windows")
+def test_a_junction_out_of_the_workspace_does_not_fool_the_seal(tmp_path):
+    """The folder link an ordinary Windows account can make: the case the symbolic link test skips there."""
+    import _winapi
+    ws = Workspace.create(tmp_path / "ws")
+    out = tmp_path / "outside"
+    out.mkdir()
+    _winapi.CreateJunction(str(out), str(ws.runs / "door"))
+    with sealed(ws.root):
+        with pytest.raises(PrivateRunLeak, match="write outside its workspace"):
+            open(ws.runs / "door" / "leak.txt", "w")
+        with pytest.raises(PrivateRunLeak, match="write outside its workspace"):
+            _winapi.CreateJunction(str(ws.private), str(out / "door_in"))
+    assert list(out.iterdir()) == []
+
+
+def test_inside_a_seal_no_library_is_called_past_the_interpreter(tmp_path):
+    """ctypes reaches the operating system without an event the hook could read a path or an address from, so inside
+    a seal no ctypes call is made at all: not a function found before the seal, not a new one, not a new library."""
+    import ctypes
+    ws = Workspace.create(tmp_path / "ws")
+    found_before = ctypes.pythonapi.Py_IsInitialized
+    with sealed(ws.root):
+        with pytest.raises(PrivateRunLeak, match="outside the interpreter"):
+            found_before()
+        with pytest.raises(PrivateRunLeak, match="outside the interpreter"):
+            ctypes.pythonapi.Py_GetVersion
+        with pytest.raises(PrivateRunLeak, match="outside the interpreter"):
+            ctypes.CDLL("kernel32" if sys.platform == "win32" else None)
+    assert found_before() == 1   # the seal is off again: the same call goes through
+
+
+@pytest.mark.skipif(sys.platform != "win32", reason="the registry is Windows'")
+def test_inside_a_seal_nothing_is_written_to_the_registry(tmp_path):
+    import winreg
+    ws = Workspace.create(tmp_path / "ws")
+    name = r"Software\erw_private_test_never_made"
+    try:
+        with sealed(ws.root):
+            with pytest.raises(PrivateRunLeak, match="write outside its workspace"):
+                winreg.CreateKey(winreg.HKEY_CURRENT_USER, name)
+        with pytest.raises(FileNotFoundError):
+            winreg.OpenKey(winreg.HKEY_CURRENT_USER, name)
+    finally:
+        try:
+            winreg.DeleteKey(winreg.HKEY_CURRENT_USER, name)   # only there if the seal failed
+        except OSError:
+            pass
+
+
 def test_one_seal_at_a_time_and_only_on_a_folder(tmp_path):
     ws = Workspace.create(tmp_path / "ws")
     with sealed(ws.root):

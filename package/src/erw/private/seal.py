@@ -15,8 +15,11 @@ taken out again, so it stays for the life of the process, idle.
 While a seal is open Python also writes no bytecode files, since those would land beside the modules, outside the
 workspace.
 
+While a seal is open a call into a library through ctypes is stopped too (a run makes none), and so is a write to
+the Windows registry or to the system log: each is a way out of the workspace that is not a file.
+
 What the seal is not: a sandbox. It stops what Python code does through the interpreter (this package, pandas, the
-standard library). Code written to get around it (a C extension that calls the operating system itself, ctypes) is
+standard library, ctypes). Code written to get around it (a C extension that calls the operating system itself) is
 not stopped. The run's own code is short and is read in docs/methods/private_data.md; a reader who wants a wall the
 code cannot touch runs it with the network switched off, and the answer is the same.
 
@@ -27,6 +30,7 @@ from __future__ import annotations
 
 import os
 import sys
+import threading
 from contextlib import contextmanager
 from typing import Optional
 
@@ -45,12 +49,21 @@ NETWORK_EVENTS = frozenset({
     "urllib.Request", "http.client.connect", "http.client.send", "ftplib.connect", "ftplib.sendcmd",
     "smtplib.connect", "smtplib.send", "imaplib.open", "imaplib.send", "poplib.connect", "poplib.putline",
     "nntplib.connect", "nntplib.putline", "telnetlib.Telnet.open", "telnetlib.Telnet.write", "webbrowser.open",
+    "_winapi.CreateNamedPipe",   # a named pipe of Windows can be reached from another machine
+    "winreg.ConnectRegistry",    # another machine's registry
 })
 # the events that start another program, which the hook could not follow
 PROCESS_EVENTS = frozenset({
     "subprocess.Popen", "os.system", "os.exec", "os.posix_spawn", "os.spawn", "os.startfile", "os.startfile/2",
     "os.fork", "os.forkpty", "pty.spawn",
     "_winapi.CreateProcess",  # how multiprocessing starts a process on Windows, without subprocess
+})
+# a call into a library past the interpreter: what it does there the hook cannot see, so it is not made at all
+FOREIGN_EVENTS = frozenset({"ctypes.dlopen", "ctypes.dlsym", "ctypes.dlsym/handle", "ctypes.call_function"})
+# a write that is not a file's: the registry of Windows, the system log
+ELSEWHERE_EVENTS = frozenset({
+    "winreg.CreateKey", "winreg.DeleteKey", "winreg.DeleteValue", "winreg.SetValue", "winreg.SaveKey",
+    "winreg.LoadKey", "syslog.syslog", "syslog.openlog",
 })
 # the events that change the disk, with the positions of the paths each one names
 PATH_EVENTS = {
@@ -59,10 +72,13 @@ PATH_EVENTS = {
     "shutil.copyfile": (1,), "shutil.copymode": (1,), "shutil.copystat": (1,), "shutil.copytree": (1,),
     "shutil.move": (0, 1), "shutil.rmtree": (0,), "shutil.make_archive": (0,), "shutil.unpack_archive": (1,),
     "tempfile.mkstemp": (0,), "tempfile.mkdtemp": (0,), "sqlite3.connect": (0,),
+    "os.setxattr": (0,), "os.removexattr": (0,), "os.chflags": (0,), "_winapi.CreateJunction": (1,),
 }
+_GENERIC_WRITE = 0x40000000 | 0x10000000   # GENERIC_WRITE, GENERIC_ALL: _winapi.CreateFile's desired access
 _WRITE_FLAGS = os.O_WRONLY | os.O_RDWR | os.O_APPEND | os.O_CREAT | os.O_TRUNC
 
-_state = {"root": None, "installed": False, "busy": False}
+_state = {"root": None, "installed": False}
+_busy = threading.local()   # set while this thread resolves a path: those calls raise audit events of their own
 
 
 def _real(path) -> str:
@@ -93,7 +109,7 @@ def _writes(mode, flags) -> bool:
 
 def _hook(event: str, args) -> None:
     root = _state["root"]
-    if root is None or _state["busy"]:
+    if root is None or getattr(_busy, "on", False):
         return
     if event in NETWORK_EVENTS:
         raise PrivateRunLeak(f"a private run is open and the process tried to reach the network ({event}). "
@@ -101,21 +117,32 @@ def _hook(event: str, args) -> None:
     if event in PROCESS_EVENTS:
         raise PrivateRunLeak(f"a private run is open and the process tried to start another program ({event}). "
                              "It was stopped first.")
+    if event in FOREIGN_EVENTS:
+        raise PrivateRunLeak(f"a private run is open and the process tried to call a library outside the interpreter "
+                             f"({event}). It was stopped first: a private run calls none.")
+    if event in ELSEWHERE_EVENTS:
+        raise PrivateRunLeak(f"a private run is open and the process tried to write outside its workspace ({event}). "
+                             "Nothing was written: the call was stopped first.")
     if event == "open":
         path, mode, flags = (tuple(args) + (None, None, None))[:3]
         if not _writes(mode, flags):
             return
-        positions, paths = (0,), (path,)
+        paths = (path,)
+    elif event == "_winapi.CreateFile":   # a file or a pipe opened past open(): (name, desired access, ...)
+        path, access = (tuple(args) + (None, None))[:2]
+        if not (isinstance(access, int) and access & _GENERIC_WRITE):
+            return
+        paths = (path,)
     elif event in PATH_EVENTS:
         positions = PATH_EVENTS[event]
         paths = tuple(args[i] for i in positions if i < len(args))
     else:
         return
-    _state["busy"] = True  # the path is resolved with calls that raise audit events of their own
+    _busy.on = True
     try:
         outside = [p for p in paths if not _inside(p, root)]
     finally:
-        _state["busy"] = False
+        _busy.on = False
     if outside:
         raise PrivateRunLeak(f"a private run is open and the process tried to write outside its workspace ({event}). "
                              "Nothing was written: the call was stopped first. The workspace is the only folder a "

@@ -16,9 +16,9 @@ Energy Research Warehouse (ERW). Kept current; newest state first. Sessions 2400
   - `public.py`: `pull`, the one step with a connection. A table's name and nothing else; public tables only; never opens the private folder.
   - `run.py`, `load.py`: three sealed runs. Bills beside the state's retail price and, in Texas, ERCOT's hub price. The customer battery tool's arithmetic on the reader's terms and meter. A flat load's last twelve whole months at the hub beside the reader's contract (the Datacenters page's contract arithmetic).
   - `replication.py`: the Python and Stata files each run writes beside its answer and CSVs.
-  - `seal.py`: an audit hook. While a run is open, a connection, a second program or a write outside the workspace raises before it happens.
+  - `seal.py`: an audit hook. While a run is open, a connection, a second program, a write outside the workspace (the registry and the system log included) or a call through `ctypes` raises before it happens.
   - `__main__.py`: `python -m erw.private init | check | add | pull | bills | battery | load | list`.
-- **Tests**: `package/tests/test_private_intake.py`, `test_private_seal.py`, `test_private_run.py`, `test_private_load.py`: 130 tests, 129 pass, 1 skipped on Windows (a symbolic link this account may not make). `tests/test_session24003_private.py` runs them in the gate (7 tests).
+- **Tests**: `package/tests/test_private_intake.py`, `test_private_seal.py`, `test_private_run.py`, `test_private_load.py`: 138 tests, 137 pass, 1 skipped on Windows (a symbolic link this account may not make; a junction stands in for it there). `tests/test_session24003_private.py` runs them in the gate (7 tests).
 - **Fixtures**: `package/tests/fixtures/private/`, nine CSV files and their maker, each named `fixture_...` and saying so in its first line. Invented, not data.
 - **Documents**: `docs/private_data.md` (how to), `docs/methods/private_data.md` (every rule), `docs/methods/private_data_battery.md` (the battery run, apart, because a reviewer can open any note whose name does not shut it), the review page, a section of `package/README.md`.
 

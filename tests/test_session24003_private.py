@@ -44,7 +44,7 @@ class ThePackagesOwnTests(unittest.TestCase):
         self.assertEqual(r.returncode, 0, (r.stdout + r.stderr)[-6000:])
         counted = re.search(r"(\d+) passed", r.stdout)
         self.assertIsNotNone(counted, r.stdout[-2000:])
-        self.assertGreaterEqual(int(counted.group(1)), 125)
+        self.assertGreaterEqual(int(counted.group(1)), 132)
         self.assertNotIn("failed", r.stdout.splitlines()[-1])
 
 
