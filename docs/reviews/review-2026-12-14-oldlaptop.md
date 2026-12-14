@@ -4,15 +4,15 @@ For Samuel. Short bullets. Kept current; the state now is first, then each part 
 
 **Nothing landed. Nothing was sent. No model API was called: USD 0. Everything is on branches** (`wip/c910-notes`, `wip/c910-research`, `wip/c910-research-land`, `wip/c910-extraction`). No page a visitor sees changed and no table was written.
 
-## The state now (15:40 UTC, 07:40 PST)
+## The state now (15:59 UTC, 07:59 PST)
 
 - **Part A is delivered and current.** `docs/accelerator/evidence_2026-12-14.md`, first pushed 11:42 UTC, read cold and corrected, recounted at 14:09 UTC on main as of 13:44 UTC.
 - **Part C in three counts, all with no model:**
   - The first thirty decision questions: 24 of the 24 the tables could answer are answered, 6 of 6 refused. Answers were built for these, so it is the weaker count.
   - A second thirty of new questions, the fairer count: main's engine gives the question asked 6 times of 24 and a neighbouring answer 4 times; the branch 20 of 24 and none.
-  - Four twenties of near neighbours: four caught each time among this chain's own answers, and the rate did not fall.
+  - Five twenties of near neighbours: four, four, four, nine and six answers that were not the question asked. The nine were main's older answers; the six were an hour's new code. Each is mended; the count does not show the answers converging.
 - **The one finding about main: C910-F8.** Asked twenty questions that add a condition (hours of the day, a season, a size of customer, a hub), main's written answers answered 13 and dropped the condition in 8, with no word that they had. The page is internal and no stored card is among them. Mended on the branch.
-- **What chain 900 is asked to land after 22:30 UTC:** `wip/c910-research-land`, ten commits, head `cb9b2d30b`. Each row can land without the later ones. On its tree: 376 tests passed, 4 skipped; the freeze check 0. One row, C910-8, changes what reaches the planner on the data machine and can be left out.
+- **What chain 900 is asked to land after 22:30 UTC:** `wip/c910-research-land`, eleven commits, head `44d238d5c`. Each row can land without the later ones, but for C910-10, which needs C910-12 with it. On its tree: 384 tests passed, 4 skipped; the freeze check 0. One row, C910-8, changes what reaches the planner on the data machine and can be left out.
 - **Five questions for you** are below; none blocks anything.
 - **Not done:** the flat load's tons at EPA AVERT's marginal rate (its table was still in no archive at 14:55 UTC); nine of chain 840's questions whose tables are not on this laptop; no Stata file has ever been run.
 
@@ -97,6 +97,8 @@ For Samuel. Short bullets. Kept current; the state now is first, then each part 
   - The page is internal only, and none of the twelve stored cards is among them.
   - Mended on the branch (C910-8): five kinds of condition join the engine's list; four answers mended one by one. After it, 6 of the 20 are answered, none with a neighbouring answer; 14 go to no written answer.
   - The list of conditions is longer and is still a list. A condition worded another way is still dropped.
+- **A fifth twenty, at 15:41 UTC, was aimed at the hour's new code and caught six of the eight it answered** (the same review, its own section). Three were by the reading of "highest" added twenty minutes before: "in each month" and "the second-highest" given the year's highest, a count of times at the price cap given the year's means. Each is mended with a test, and C910-12 carries them.
+  - For your read: of the 64,099 MW that entered CAISO's queue in 2020, 0.2 percent had reached operation by the end of 2025; 72.8 percent had withdrawn.
 - **Three refusals now say why:** Northern Virginia is in PJM; the deal tracker and the data center tracker are held under the news outlets' terms.
 
 ## Part D: the license requests (drafts, nothing sent)
@@ -134,7 +136,8 @@ In `docs/state/landing_request_window1.md` on `wip/c910-notes`, under "Rows from
 - **C910-8, requested after C910-7, and it can be left out:** one commit further (`9465a5808`): the mend of find C910-F8. 350 tests passed, 4 skipped; the freeze check 0. With the general path on, a question carrying one of the five kinds of condition reaches the planner (a model call inside the day's cap) where main answers it from a written answer at no cost.
 - **C910-9, requested after C910-8:** one commit further (`c5d6b7454`): the second thirty's mends. 366 tests passed, 4 skipped; the freeze check 0.
 - **C910-10, requested after C910-9:** one commit further (`d6982f9a0`): two answers the cards already held (generators that began operating in a year; a hub's highest price). 376 tests passed, 4 skipped; the freeze check 0.
-- **C910-11, requested with C910-10:** one documents-only commit further (`cb9b2d30b`): the method note's count of the second thirty corrected (24 and 6, not 25 and 5). The landing branch's head.
+- **C910-11, requested with C910-10:** one documents-only commit further (`cb9b2d30b`): the method note's count of the second thirty corrected (24 and 6, not 25 and 5).
+- **C910-12, requested with C910-10:** one commit further (`44d238d5c`): the fifth twenty's mends, three of them to what C910-10 added. 384 tests passed, 4 skipped; the freeze check 0. The landing branch's head.
 - **C910-3, not requested:** `wip/c910-extraction`. Landing its policy patch changes `policy_actions` at the next daily run; it waits on question 4 and on a read of the changed rows.
 - **An eighth find, C910-F8:** the written answers on main give a whole-period figure to a question that carries a condition (the fourth twenty, above). Mended on the branch, not on main.
 - **Seven finds for window 1** (C910-F1 to F7), none mended here: the daily PJM request against the letter; 24 policy rows never derived; the stated country lost in `datacenter_facilities`; "three worked records" in three places where the files hold four; `docs/platform-tools.md` behind the tools; the stored Research answers rebuilt by no schedule; `docs/licenses.md` calling 2,062 labelled requests "publishers".

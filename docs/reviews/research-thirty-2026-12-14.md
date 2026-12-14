@@ -277,6 +277,27 @@ The mends, pinned by `tests/test_session23018_research_fourth_twenty.py` on `wip
 
 What this round says that the first three did not: the answers on main were each tested, by chain 840, with twenties of their own, and still gave eight of thirteen a whole-period figure for a conditioned question. The cause is one of form. An answer is picked by the words it knows and is silent about the words it does not, and the engine's list of conditions was short. The list is now longer and is still a list: a condition worded another way is still dropped. Asked again after the mends, the thirty, the three earlier twenties, the ten, chain 840's five twenties and the twelve stored cards' questions give the same outcomes and numbers.
 
+## A fifth twenty, for the hour's new code (15:41 UTC), and what they caught
+
+Twenty more, written and committed before the engine was run on any (`docs/state/c910/twenty_e_c910.json`, `5601c3bf5`), aimed at what sessions 23019 and 23020 had added in the hour before.
+
+| | First asking (`docs/state/c910/twenty_e_results.txt`) | After the mends (`twenty_e_results_after.txt`) |
+|---|---:|---:|
+| Answered, the question asked | 2 | 4 |
+| Answered with a neighbouring answer, or another denominator than the one asked | 6 | 0 |
+| Refused by name | 4 | 6 |
+| Taken by no written answer (left for the planner, not asked) | 8 | 10 |
+
+What it caught, each pinned by `tests/test_session23021_research_fifth_twenty.py` on `wip/c910-research`:
+
+- **Three by the reading of "highest" added at 15:35 UTC** (`ercot_hub_price`): "the highest real-time price in each month of 2025" and "the second-highest" were each given the year's highest, and "how many times did the price reach the price cap" the year's means. A part of a period, a rank, and a count with no level in USD per MWh are now refused by name before any table is read.
+- **"From energy alone"** was counted on energy and ancillary services together (`battery_month_revenue`). Not taken now.
+- **"What share of the MW that entered CAISO's queue in 2020 has reached operation"** was given the MW of those that had left (`queue_outcomes`). By MW too it now gives all that entered: of 64,099 MW, 0.2 percent had reached operation by the end of 2025, 72.8 percent had withdrawn and 27.0 percent were still active.
+- **"The projects that entered the queue in 2019 and withdrew"** were given the projects that reached operation in 2019 (`interconnection_time`, an answer older than this chain). Not taken now.
+- **One question went to no answer that an answer should take:** the share still active of a year's entrants. Now answered: of the 159 battery projects that entered ERCOT's queue in 2021, 9.4 percent had reached operation by the end of 2025, 10.7 percent had withdrawn and 79.9 percent were still active or suspended. Both cohorts were recounted by hand.
+
+Five rounds of twenty: four, four, four, nine and six answers that were not the question asked. The two highest counts came where no round had yet looked: the answers on main, and an hour's new code. Nothing here shows the answers converging. What it shows is that each new reading of a question needs a round of its own before it is trusted, and that the round is cheap: twenty questions, written first, about ten minutes to ask and compare.
+
 ## Decisions made without you, each undone by leaving its commit off
 
 - **A grid is kept in the flat-load answer at 95 percent of the period's hours, not 99.** The warehouse holds the hourly CO2 rate for 98.9 percent of 2025's hours in ERCOT and 98.4 in CAISO, so a rule of 99 would refuse every grid's tons for 2025. The card gives the hours counted and their share in its first sentence, names the months under 99 percent, and says the figures are of those hours only. Under it, the dollars and tons together for the last twelve months are refused today: ERCOT and CAISO hold both in 8,279 of 8,760 hours, 94.5 percent.
