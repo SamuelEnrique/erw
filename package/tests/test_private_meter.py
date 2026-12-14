@@ -353,6 +353,54 @@ def test_the_replication_file_reproduces_every_figure_and_reads_only_the_files_b
         assert word not in do, word
 
 
+def test_a_meter_of_power_is_priced_as_its_energy_over_each_interval(tmp_path):
+    ws = home(tmp_path)
+    hourly = tmp_path / "power_hourly.csv"                    # kW over an hour is that many kWh
+    hourly.write_text(MADE_UP + "start,kw\n2026-07-01 00:00,2000\n2026-07-01 01:00,4000\n", encoding="utf-8")
+    add(ws, hourly, label="plant", kind="meter", tz="America/Chicago", state="TX")
+    r = run_meter(ws, "plant")
+    assert [x["energy_mwh"] for x in r["rows"]] == [2.0, 4.0]
+    assert r["sums"]["at_hub_usd"] == pytest.approx(2.0 * 20.0 + 4.0 * 21.0)
+    assert r["sums"]["hub_mean_usd_per_mwh"] == pytest.approx(20.5)
+    assert r["sums"]["meter_usd_per_mwh"] == pytest.approx(124.0 / 6.0)
+    quarter = tmp_path / "power_quarter.csv"                  # 4,000 kW over a quarter hour is 1 MWh
+    quarter.write_text(MADE_UP + "start,kw\n" + "".join(f"2026-07-01 18:{m:02d},4000\n" for m in (0, 15, 30, 45)),
+                       encoding="utf-8")
+    add(ws, quarter, label="shop", kind="meter", tz="America/Chicago", state="TX")
+    r = run_meter(ws, "shop")
+    assert [x["energy_mwh"] for x in r["rows"]] == [1.0] * 4
+    assert [x["hub_usd_per_mwh"] for x in r["rows"]] == [80.0, 100.0, 120.0, 140.0]     # each quarter its own price
+    assert r["sums"]["at_hub_usd"] == pytest.approx(440.0) and r["sums"]["at_hub_less_even_usd"] == pytest.approx(0.0)
+    done = subprocess.run([sys.executable, "-I", str(Path(r["folder"]) / "replicate.py")], capture_output=True,
+                          text=True, encoding="utf-8")
+    assert done.returncode == 0 and "36 of 36 figures inside the tolerance" in done.stdout, done.stdout + done.stderr
+
+
+def test_the_night_the_clocks_go_back_keeps_both_hours_of_one_oclock(tmp_path):
+    # 1 November 2026 on America/Chicago: 01:00 happens twice, at 06:00 and at 07:00 UTC
+    ws = Workspace.create(tmp_path / "ws")
+    meter = tmp_path / "night.csv"
+    meter.write_text(MADE_UP + "start,kwh\n" + "".join(f"2026-11-01T{h:02d}:00:00Z,{1000 * (h - 4)}\n"
+                                                        for h in (5, 6, 7, 8)), encoding="utf-8")
+    add(ws, meter, label="night", kind="meter", state="TX")
+    prices = tmp_path / f"{HISTORY}.csv"
+    rows = [f"ercot:HB_HUBAVG,spp_rtm,2026-11-01T{5 + k // 4:02d}:{15 * (k % 4):02d}:00Z,{10 + k}.0,USD/MWh,PT15M,"
+            "US-TX,ercot_rtm,HB_HUBAVG,fixture:made_up,2026-12-14T00:00:00Z,2026" for k in range(16)]
+    head = (FIX / f"fixture_public_{HISTORY}.csv").read_text(encoding="utf-8").splitlines()[1]
+    prices.write_text(MADE_UP + head + "\n" + "\n".join(rows) + "\n", encoding="utf-8")
+    pull(ws, HISTORY, from_file=prices)
+    r = run_meter(ws, "night")
+    assert [x["local_start"] for x in r["rows"]] == [
+        "2026-11-01T00:00:00-05:00", "2026-11-01T01:00:00-05:00", "2026-11-01T01:00:00-06:00",
+        "2026-11-01T02:00:00-06:00"]
+    assert [x["hub_usd_per_mwh"] for x in r["rows"]] == [11.5, 15.5, 19.5, 23.5]
+    assert r["sums"]["priced"] == 4 and [m["month"] for m in r["months"]] == ["2026-11"]
+    assert r["sums"]["at_hub_usd"] == pytest.approx(1 * 11.5 + 2 * 15.5 + 3 * 19.5 + 4 * 23.5)
+    done = subprocess.run([sys.executable, "-I", str(Path(r["folder"]) / "replicate.py")], capture_output=True,
+                          text=True, encoding="utf-8")
+    assert done.returncode == 0 and "36 of 36 figures inside the tolerance" in done.stdout, done.stdout + done.stderr
+
+
 def test_no_figure_of_the_fixtures_answer_is_written_in_a_document(tmp_path):
     docs = [ROOT / "docs" / "private_data.md", ROOT / "docs" / "methods" / "private_data.md",
             ROOT / "docs" / "methods" / "private_data_battery.md",
