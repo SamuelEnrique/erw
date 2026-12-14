@@ -152,3 +152,10 @@ worktree `erw-w2-c906`.
   machine's 734 tables open so, the LCFS credit price among them. `table_about` now skips the note; test 10 of
   `tests/test_session22108_titles.py`; 61 thesis test files: 1080 passed. Rebuilt and checked again: nine the same.
   Row C906-3 brought to `085284c26` (138 files).
+- 22:44 Part D (`bade08641`): for the three ready niches with an events store, `events_offered.txt`, the block of the
+  year's events a run would give its writer today, made by the run's own functions in its order
+  (`runs/c906/ready_events.py`; a researcher made without a client numbers the sources). LNG offers 28 of 28,
+  time to connect 20 of 28 (today's rules leave eight out), curtailment 18 of 18. One event each of LNG and time to
+  connect leaves the year's window by 1 January 2027.
+- 22:45 Part D (`runs/c906/fit_on_day.py`): the fit check on 1 January 2027 on today's tables, with no row added. The
+  nine still fit, each with the same drawable series; the five refused stay refused.

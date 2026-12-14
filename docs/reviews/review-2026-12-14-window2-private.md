@@ -3,7 +3,7 @@
 Short bullets, newest first. Times UTC. Model spend: USD 0 (no model API called). One line a step:
 `docs/state/progress_c906.md`. This window lands nothing; its rows are for chain 900.
 
-## Where it stands (22:42 UTC)
+## Where it stands (22:46 UTC)
 
 - **Part A, the gate's Linux find: closed, waiting on chain 900's gate.** Row C906-1, branch
   `wip/c906-private-ready` (main, plus the private path, plus the mend). It replaces C915-1.
@@ -33,6 +33,9 @@ Short bullets, newest first. Times UTC. Model spend: USD 0 (no model API called)
   - the small words call;
   - research.
   - Three niches have their events store already (LNG, time to connect, curtailment). Six have none.
+  - For those three, the events block the writer would get today is built too: LNG 28 events, time to connect 20,
+    curtailment 18. One each of LNG and time to connect drops out of the year's window by 1 January.
+- **On 1 January 2027, even with no new data:** all nine still pass the fit check, with the same charts.
 - **Four faults found while building, mended (row C906-3):**
   - five niches' own series reached the writer as column names, for example "rins generated, d3"; they now carry the
     publisher's own words;
