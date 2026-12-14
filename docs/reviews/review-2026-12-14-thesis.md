@@ -19,7 +19,8 @@ Internal. For Samuel. Short bullets; each line says where the detail is. No repo
 | Try | Niche | Run | Reader a | Reader b | What blocked |
 |---|---|---|---:|---:|---|
 | 1 | Merchant battery storage in ERCOT | `1e63d0` | 4 | 4 | Scope put tolled batteries out and then in; a "share" title over a level; a title verb against its Fact; January 2026 (Winter Storm Fern) as base, unnamed; Jupiter's USD 1.4 billion and GridStor's USD 120 million missing; a rescinded moratorium given as standing |
-| 2 | Battery storage in ERCOT | `453e79` | | | (being read) |
+| 2 | Battery storage in ERCOT | `453e79` | 5 | 6 | A grid-forming incentive written as adopted (it is a proposal, tabled); investors "not disclosed" where the Companies row names them; esVolta's latest round wrong; DRRS and Winter Storm Fern missing; two reserve prices one story; a part month set against a whole one; two fleet sizes from two counts; a data-center rule under Policy, which the scope left out |
+| 3 | Battery storage in ERCOT | `a5ea06` | | | (being read; the last try on this niche) |
 
 Line 2 (every trend a real series that measures the niche) passed in try 1 from both readers for the fleet series. The verdicts are beside each report in `docs/state/c905/reports/`.
 
