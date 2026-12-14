@@ -1,0 +1,63 @@
+.................................C:\Users\Shared\Documents\erw-w2\warehouse\chat\tools.py:164: ResourceWarning: unclosed file <_io.TextIOWrapper name='C:\\Users\\Shared\\Documents\\erw-w2\\docs\\grids\\grids.json' mode='r' encoding='utf-8'>
+  GRIDS = {g["slug"]: g for g in json.load(open(os.path.join(ROOT, "docs", "grids", "grids.json"), encoding="utf-8"))["grids"]}
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+C:\Users\Shared\Documents\erw-w2\warehouse\chat\tools.py:170: ResourceWarning: unclosed file <_io.TextIOWrapper name='C:\\Users\\Shared\\Documents\\erw-w2\\docs\\grids\\grid_tables.json' mode='r' encoding='utf-8'>
+  GRID_TABLES = json.load(open(GRID_TABLES_PATH, encoding="utf-8"))["grids"] if os.path.exists(GRID_TABLES_PATH) else {}
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+C:\Users\Shared\Documents\erw-w2\warehouse/chat\ask.py:66: ResourceWarning: unclosed file <_io.TextIOWrapper name='C:\\Users\\Shared\\Documents\\erw-w2\\package\\llms.txt' mode='r' encoding='utf-8'>
+  BRIEFING = open(os.path.join(ROOT, "package", "llms.txt"), encoding="utf-8").read().strip()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+.....................C:\Users\Shared\Documents\erw-w2\tests\test_session142.py:411: ResourceWarning: unclosed file <_io.TextIOWrapper name='C:\\Users\\Shared\\AppData\\Local\\Temp\\tmpo2zbwu42\\spent.json' mode='w' encoding='cp1252'>
+  json.dump({"usd": spent}, open(os.path.join(tmp, "spent.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+C:\Users\Shared\Documents\erw-w2\warehouse\thesis\run.py:5432: ResourceWarning: unclosed file <_io.TextIOWrapper name='C:\\Users\\Shared\\AppData\\Local\\Temp\\tmpo2zbwu42\\spent.json' mode='r' encoding='cp1252'>
+  spent = json.load(open(args.spent_file))["usd"] if os.path.exists(args.spent_file) else 0.0
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+C:\Users\Shared\Documents\erw-w2\tests\test_session142.py:424: ResourceWarning: unclosed file <_io.TextIOWrapper name='C:\\Users\\Shared\\AppData\\Local\\Temp\\tmpo2zbwu42\\spent.json' mode='r' encoding='cp1252'>
+  self.assertEqual(json.load(open(os.path.join(tmp, "spent.json")))["usd"], round(5.5 - need + 0.01, 4))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+...C:\Users\Shared\Documents\erw-w2\tests\test_session142.py:411: ResourceWarning: unclosed file <_io.TextIOWrapper name='C:\\Users\\Shared\\AppData\\Local\\Temp\\tmp5sbm5mr3\\spent.json' mode='w' encoding='cp1252'>
+  json.dump({"usd": spent}, open(os.path.join(tmp, "spent.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+C:\Users\Shared\Documents\erw-w2\warehouse\thesis\run.py:5432: ResourceWarning: unclosed file <_io.TextIOWrapper name='C:\\Users\\Shared\\AppData\\Local\\Temp\\tmp5sbm5mr3\\spent.json' mode='r' encoding='cp1252'>
+  spent = json.load(open(args.spent_file))["usd"] if os.path.exists(args.spent_file) else 0.0
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+C:\Users\Shared\Documents\erw-w2\warehouse\thesis\run.py:5514: ResourceWarning: unclosed file <_io.TextIOWrapper name='C:\\Users\\Shared\\AppData\\Local\\Temp\\tmp5sbm5mr3\\state\\partial_run-y.json' mode='w' encoding='utf-8'>
+  json.dump(r.partial, open(keep, "w", encoding="utf-8"), default=str)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+thesis run run-y STOPPED at its spending limit
+C:\Users\Shared\Documents\erw-w2\warehouse\thesis\run.py:5537: ResourceWarning: unclosed file <_io.TextIOWrapper name='C:\\Users\\Shared\\AppData\\Local\\Temp\\tmp5sbm5mr3\\spent.json' mode='r' encoding='cp1252'>
+  spent = json.load(open(args.spent_file))["usd"] if os.path.exists(args.spent_file) else 0.0
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+C:\Users\Shared\Documents\erw-w2\warehouse\thesis\run.py:5538: ResourceWarning: unclosed file <_io.TextIOWrapper name='C:\\Users\\Shared\\AppData\\Local\\Temp\\tmp5sbm5mr3\\spent.json' mode='w' encoding='cp1252'>
+  json.dump({"usd": round(spent + usd, 4)}, open(args.spent_file, "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+C:\Users\Shared\Documents\erw-w2\tests\test_session142.py:468: ResourceWarning: unclosed file <_io.TextIOWrapper name='C:\\Users\\Shared\\AppData\\Local\\Temp\\tmp5sbm5mr3\\state\\partial_run-y.json' mode='r' encoding='utf-8'>
+  kept = json.load(open(os.path.join(tmp, "state", "partial_run-y.json"), encoding="utf-8"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+C:\Users\Shared\Documents\erw-w2\tests\test_session142.py:470: ResourceWarning: unclosed file <_io.TextIOWrapper name='C:\\Users\\Shared\\AppData\\Local\\Temp\\tmp5sbm5mr3\\spent.json' mode='r' encoding='cp1252'>
+  self.assertEqual(json.load(open(os.path.join(tmp, "spent.json")))["usd"], 0.71)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+.................C:\Users\Shared\Documents\erw-w2\tests\test_session147.py:227: ResourceWarning: unclosed file <_io.TextIOWrapper name='C:\\Users\\Shared\\AppData\\Local\\Temp\\tmpj75a0ksx\\count.json' mode='r' encoding='cp1252'>
+  self.assertEqual(json.load(open(path))["addresses"], 3)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+C:\Users\Shared\Documents\erw-w2\tests\test_session147.py:230: ResourceWarning: unclosed file <_io.TextIOWrapper name='C:\\Users\\Shared\\AppData\\Local\\Temp\\tmpj75a0ksx\\count.json' mode='r' encoding='cp1252'>
+  self.assertEqual(json.load(open(path))["addresses"], 4)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+...............................C:\Users\Shared\Documents\erw-w2\tests\test_session147.py:453: ResourceWarning: unclosed file <_io.TextIOWrapper name='C:\\Users\\Shared\\AppData\\Local\\Temp\\tmpaw7zkv4u\\s.json' mode='w' encoding='utf-8'>
+  json.dump(old, open(path, "w", encoding="utf-8"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+......C:\Users\Shared\Documents\erw-w2\tests\test_session147.py:630: ResourceWarning: unclosed file <_io.TextIOWrapper name='C:\\Users\\Shared\\AppData\\Local\\Temp\\tmpafl3af7x\\e\\s.json' mode='r' encoding='utf-8'>
+  saved = json.load(open(path, encoding="utf-8"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+.C:\Users\Shared\Documents\erw-w2\tests\test_session147.py:649: ResourceWarning: unclosed file <_io.TextIOWrapper name='C:\\Users\\Shared\\AppData\\Local\\Temp\\tmpzhb2g4z9\\s.json' mode='w' encoding='utf-8'>
+  json.dump(FIX["store"], open(path, "w", encoding="utf-8"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+.........C:\Users\Shared\Documents\erw-w2\tests\test_session147.py:847: ResourceWarning: unclosed file <_io.TextIOWrapper name='C:\\Users\\Shared\\AppData\\Local\\Temp\\tmp8c6x5n4q\\e\\geothermal-mapping-and-sensing__united-states__startups.json' mode='r' encoding='utf-8'>
+  self.assertEqual(json.load(open(path, encoding="utf-8"))["niche"], NICHE)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+...................................................................................................................
+----------------------------------------------------------------------
+Ran 236 tests in 39.132s
+
+OK

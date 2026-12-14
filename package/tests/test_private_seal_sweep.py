@@ -424,3 +424,52 @@ def test_what_the_seal_does_not_stop_is_memory_of_this_machine_and_is_said(tmp_p
     if note.is_file():
         text = note.read_text(encoding="utf-8")
         assert "Memory shared by name with another program of the same machine" in text
+
+
+def test_a_block_of_shared_memory_by_name_is_refused_and_put_back(tmp_path, monkeypatch):
+    """Chain 906: _posixshmem.shm_open and shm_unlink (Linux and macOS) make and remove a block of shared memory by
+    its name, and the hook reads no event of theirs. While a seal is open each is replaced in its module by a refusal,
+    and put back when the seal closes. Here on a stand-in module, so that the replacing is seen on every system,
+    Windows (which has no _posixshmem) included."""
+    import types
+
+    made = []
+    stand_in = types.ModuleType("_posixshmem")
+    stand_in.shm_open = lambda *args, **kwargs: made.append(("shm_open", args)) or 3
+    stand_in.shm_unlink = lambda *args, **kwargs: made.append(("shm_unlink", args))
+    own = (stand_in.shm_open, stand_in.shm_unlink)
+    monkeypatch.setitem(sys.modules, "_posixshmem", stand_in)
+    ws, _out = folders(tmp_path)
+    with sealed(ws):
+        with pytest.raises(PrivateRunLeak):
+            stand_in.shm_open("/erw_made_up", os.O_CREAT | os.O_RDWR, 0o600)
+        with pytest.raises(PrivateRunLeak):
+            stand_in.shm_unlink("/erw_made_up")
+    assert made == []
+    assert (stand_in.shm_open, stand_in.shm_unlink) == own
+
+
+@pytest.mark.skipif(sys.platform == "win32", reason="_posixshmem is Linux's and macOS'")
+def test_inside_a_seal_no_block_of_shared_memory_is_made(tmp_path):
+    """Chain 906: on Linux a block of shared memory made by name is a file under /dev/shm that outlives the run.
+    Inside a seal neither multiprocessing.shared_memory nor _posixshmem makes one; with no seal the same call does, so
+    the try is a real one."""
+    shm = pytest.importorskip("_posixshmem")
+    from multiprocessing import shared_memory
+
+    name = f"erw_made_up_{os.getpid()}"
+    ws, _out = folders(tmp_path)
+    with sealed(ws):
+        with pytest.raises(PrivateRunLeak):
+            shared_memory.SharedMemory(name=name, create=True, size=16)
+        with pytest.raises(PrivateRunLeak):
+            shm.shm_open("/" + name, os.O_CREAT | os.O_EXCL | os.O_RDWR, 0o600)
+    with pytest.raises(FileNotFoundError):
+        os.close(shm.shm_open("/" + name, os.O_RDWR, 0o600))
+    fd = shm.shm_open("/" + name, os.O_CREAT | os.O_EXCL | os.O_RDWR, 0o600)    # with no seal: made
+    try:
+        os.close(fd)
+        if os.path.isdir("/dev/shm"):
+            assert os.path.exists("/dev/shm/" + name)
+    finally:
+        shm.shm_unlink("/" + name)
