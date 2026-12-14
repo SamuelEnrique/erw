@@ -2519,6 +2519,13 @@ def scope_words(text):
     return {w.rstrip("s") for w in re.findall(r"[a-z]{4,}", t)} - _SCOPE_STOP
 
 
+def scope_out(item, text, own=frozenset()):
+    """Chain 905: does a text fall under a scope's out line? Two of the line's words, the niche's own taken out, or one
+    of the two-word names written as one ("data centers", "large loads")."""
+    hit = (scope_words(item) - set(own)) & scope_words(text)
+    return len(hit) >= 2 or bool(hit & {"datacenter", "largeload"})
+
+
 _SCALE = {"mw": {"kw": 1e-3, "mw": 1.0, "gw": 1e3}, "mwh": {"kwh": 1e-3, "mwh": 1.0, "gwh": 1e3, "twh": 1e6}}
 
 
@@ -2937,7 +2944,12 @@ def title_direction(title, s, log=None, where=""):
         run_from = p
     long_flat = flat and str(run_from[0])[:4].isdigit() and str(last[0])[:4].isdigit() and int(str(last[0])[:4]) - int(str(run_from[0])[:4]) >= 3
     said_flat = bool(re.search(r"\bdid not change in \d{4}$", title))
-    if not reach and not high_claim and not (long_flat and said_flat) and not ((up and not down and d <= 0) or (down and not up and d >= 0)):
+    # chain 905 (time-to-connect run f622a6: "Capacity requested in ERCOT's queue each year is tracked"): a title that
+    # says only that its series exists says nothing a reader can check; it is written from the series
+    vague = not up and not down and bool(re.search(r"\b(?:is|are) (?:tracked|measured|recorded|counted|reported|monitored)\b|\byear by year$|\bvaried\b", title))
+    if vague and log:
+        log(f"    {where}: the title says no direction ({title!r})")
+    if not vague and not reach and not high_claim and not (long_flat and said_flat) and not ((up and not down and d <= 0) or (down and not up and d >= 0)):
         return title
     what = clean(s.get("title", ""))
     what = re.sub(r",\s*(?:United States|US|U\.S\.)(?:,.*)?$", "", what).strip()
@@ -2961,8 +2973,13 @@ def title_direction(title, s, log=None, where=""):
         new = f"{what[:1].upper() + what[1:]} {verb} in {year}" if what else title
         if high_claim and what and annual:
             new += f", {'its lowest' if low_rank == 0 else 'its second lowest'} value since {str(pts[0][0])[:4]}"
+    if vague and not reach and not high_claim:
+        # the writer's own subject stays; what it did and when is said in place of "is tracked"
+        subject = re.sub(r"\s+(?:(?:is|are) (?:tracked|measured|recorded|counted|reported|monitored)\b.*|year by year|varied\b.*)$", "", title).strip(" ,")
+        if len(subject) >= 12:
+            new = f"{subject} {verb} {'from ' + day_words(str(pts[0][0])[:10]).split(' ', 1)[-1] + ' to ' if from_first and re.fullmatch(r'[0-9]{4}-[0-9]{2}-[0-9]{2}', str(pts[0][0])[:10]) else 'in '}{year}"
     if log and new != title:
-        said = "high" if high_claim else "no change in the year" if (long_flat and said_flat) else "a rise" if up else "a fall"
+        said = "high" if high_claim else "no change in the year" if (long_flat and said_flat) else "no direction" if vague else "a rise" if up else "a fall"
         log(f"    {where}: the title says {said} and the series' latest change is {plain_num(round(d, 3))}; written again: {new!r}")
     return new
 
@@ -4028,7 +4045,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             # chain 905 (both readers of storage try 2: "PUCT Approves New ERCOT Process to Manage Electricity Requests from
             # Data Centers" under Policy, in a report whose scope put large-load interconnection rules out): an action whose
             # title shares two words with one of the scope's own out-of-scope lines is not listed
-            out_line = next((x_ for x_ in sc.get("out_of_scope") or [] if p and len(scope_words(x_.get("item", "")) & scope_words(p.get("title", ""))) >= 2), None)
+            out_line = next((x_ for x_ in sc.get("out_of_scope") or [] if p and scope_out(x_.get("item", ""), p.get("title", ""), scope_words(f"{niche} {sc['definition']}"))), None)
             if out_line:
                 log(f"    policy: {clean(p.get('title', ''))[:90]!r} is what the scope leaves out ({clean(out_line['item'])[:60]!r}); not listed")
                 continue
@@ -4108,6 +4125,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
     outside = [two.get(w + "s", two.get(w, w)) if w in _QUALIFIERS else w for w in outside]
     outside = [w for w in outside if w not in _QUALIFIERS]
     outside = [w for w in outside if w not in own_words]
+    own_sw = scope_words(f"{niche} {sc['definition']}")
     for e in tim.get("changed") or []:
         ids = keep(e.get("sources"))
         date = clean(e.get("date", ""))
@@ -4125,6 +4143,13 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             hit = ""
         if hit:
             log(f"    last twelve months: the scope leaves {hit}s out; left out: {clean(e.get('what', ''))[:100]!r}")
+            continue
+        # chain 905 (time-to-connect run f622a6: the PUCT's Batch Zero process "for large loads of 75 MW or more" listed in
+        # a report whose scope put large loads out, its first word "Interconnection" being the niche's own): an event that
+        # shares two words with one out line is outside it, whatever rank the stage gave it
+        out_line = next((x_ for x_ in sc["out_of_scope"] if scope_out(x_.get("item", ""), e.get("what", ""), own_sw)), None)
+        if out_line:
+            log(f"    last twelve months: the scope leaves out {clean(out_line['item'])[:60]!r}; left out: {clean(e.get('what', ''))[:100]!r}")
             continue
         # chain 875 (the fourth written leads pass: "The large load interconnection queue reached 474 GW by the end of July,
         # according to the cited passage."): the stage's words about its own reading are not the event's

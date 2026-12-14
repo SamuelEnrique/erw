@@ -313,6 +313,23 @@ class NicheTwo(unittest.TestCase):
         self.assertIn("79 months in 2020", out)
         self.assertIn("110 months in 2025", out)
 
+    def test_a_title_with_no_direction_says_what_its_series_did(self):
+        s = {"points": [["2023-01-01", 90000.0], ["2024-01-01", 114757.0], ["2025-01-01", 106525.0]], "freq": "P1Y",
+             "title": "MW of requests entering the interconnection queue in the year, ercot, all"}
+        self.assertEqual(self.run.title_direction("Capacity requested in ERCOT's queue each year is tracked", s),
+                         "Capacity requested in ERCOT's queue each year fell in 2025")
+        self.assertEqual(self.run.title_direction("Capacity requested in ERCOT's queue fell in 2025", s),
+                         "Capacity requested in ERCOT's queue fell in 2025")
+
+    def test_an_event_the_scope_leaves_out_shares_two_words_not_the_niches_own(self):
+        out = self.run.scope_words("Interconnection of large loads such as datacenters as customers")
+        own = self.run.scope_words("Time to connect new power plants to the grid: the wait in an interconnection queue")
+        ev = "The PUCT approved the Batch Zero interconnection process for large loads of 75 MW or more."
+        item = "Interconnection of large loads such as datacenters as customers"
+        self.assertTrue(self.run.scope_out(item, ev, own))
+        self.assertFalse(self.run.scope_out(item, "FERC approved PJM's expedited interconnection track for new generators", own))
+        self.assertTrue(self.run.scope_out("Large-load (datacenter) interconnection rules", "PUCT approves a process for data centers and large power users"))
+
     def test_a_capital_sentence_about_the_rows_is_not_written(self):
         out = self.run.no_rows_talk({"text": "The rows hold no public money. Among the private rounds found are a seed round."}, lambda *_: None)
         self.assertEqual(out["text"], "Among the private rounds found are a seed round.")

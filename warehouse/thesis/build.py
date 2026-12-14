@@ -503,6 +503,9 @@ def check_numbers(r, text, ids, log, where):
     # name, not a figure; and a fact (a trend's, or the sentence at the head of a tab: "fact" in `where`) none of whose
     # figures a cited source holds is not kept with its figures tagged
     ident = {n for m in re.findall(r"\b[A-Z][A-Za-z]*-\d+(?:-\d+)+\b", text) for n in re.findall(r"\d+", m)}
+    # chain 905 (time-to-connect run f622a6: "... CLAI Ventures, 9Zero (not confirmed: 9)"): a name that begins with its
+    # digits (9Zero, 8 Rivers' "8Rivers", 3Degrees) is a name, not a figure
+    ident |= set(re.findall(r"\b(\d+)[A-Z][a-z]+\b", text))
     bad = [b for b in bad if b.replace(",", "") not in ident]
     figures = [n for n in re.findall(r"\d[\d,.]*", text) if n.rstrip(".,").replace(",", "") not in ident]
     if bad and pool and "fact" in where and len({b.rstrip(".,") for b in bad}) >= len({f.rstrip(".,") for f in figures}):
