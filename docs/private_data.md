@@ -97,7 +97,7 @@ python -m erw.private pull ercot_peak_premium_monthly
 
 The first is the retail side for every state. The second is the wholesale side, held for Texas only (see "What it cannot do yet"). `pull` reads from wherever your `erw` package reads ([`package/README.md`](../package/README.md), "Where the tables come from"); add `--backend live` or `--backend redivis` to choose. If the table is not where the package looked, the command says so and copies nothing: name the other backend. On a machine that already has the table as a file, `--from-file PATH` places that copy and opens no connection.
 
-What this step tells the other side: that your machine asked for a named public table. It takes a table's name and nothing else, and it never opens your `private` folder. It copies only a table whose license is public.
+What this step tells the other side: that your machine asked for a named public table. It takes a table's name (and a first and a last date, if you type `--start` or `--end`) and nothing else, and it never opens your `private` folder. It copies only a table whose license is public.
 
 ## 5. Run
 

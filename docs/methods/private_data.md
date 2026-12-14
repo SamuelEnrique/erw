@@ -16,7 +16,7 @@ This note covers the workspace, the typing, the public side, the bills run, the 
 | `pull` | a table's name, and a first and last date if the reader types them | one copy of a public ERW table in `public/` | yes, unless `--from-file` |
 | a run (`bills`, `load`, and the third run) | `private/` and `public/` | one new folder in `runs/` | none: sealed (section 6) |
 
-The design rests on that separation. The one step with a connection takes a table's name and nothing else, never opens `private/`, and refuses to start while a run is open. The steps that read the reader's rows open no connection. So no private value can reach a request, by accident or by a fault in the code: the code that sends and the code that reads private rows are never the same code, and a test reads the source to hold that (section 7).
+The design rests on that separation. The one step with a connection takes a table's name, at most two dates (each checked to be a date) and nothing else, never opens `private/`, and refuses to start while a run is open. The steps that read the reader's rows open no connection. So no private value can reach a request, by accident or by a fault in the code: the code that sends and the code that reads private rows are never the same code, and a test reads the source to hold that (section 7).
 
 ## 2. The workspace
 

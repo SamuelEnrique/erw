@@ -25,6 +25,7 @@ from __future__ import annotations
 
 import os
 import re
+from datetime import date
 from typing import List, Optional
 
 from .. import ownfile
@@ -46,6 +47,11 @@ def pull(ws: Workspace, table: str, start: Optional[str] = None, end: Optional[s
                                       "of one.")
     if not isinstance(table, str) or not re.match(r"^[a-z0-9]+(_[a-z0-9]+)*$", table):
         raise PrivateWorkspaceRefused(f"{table!r} is not a table's name (lowercase letters, digits, underscores).")
+    for name, value in (("start", start), ("end", end)):
+        # what goes to the other side is a table's name and at most two dates: a date is checked to be one
+        if value is not None and not (isinstance(value, str) and _is_date(value)):
+            raise PrivateWorkspaceRefused(f"{name} is {value!r}: a date is written 2026-09-01. pull takes a table's "
+                                          "name and two dates, and nothing else.")
     out = ws.public / f"{table}.csv"
     if from_file is not None:
         return _place(ws, table, os.fspath(from_file), out)
@@ -84,6 +90,16 @@ def pull(ws: Workspace, table: str, start: Optional[str] = None, end: Optional[s
     _write(out, header, df)
     ws.log("pull", table, shape_of_columns(list(df.columns)), len(df), version)
     return {"table": table, "rows": int(len(df)), "path": str(out), "version_line": version}
+
+
+def _is_date(text: str) -> bool:
+    if not re.match(r"^\d{4}-\d{2}-\d{2}$", text):
+        return False
+    try:
+        date.fromisoformat(text)
+    except ValueError:
+        return False
+    return True
 
 
 def _place(ws: Workspace, table: str, path: str, out) -> dict:

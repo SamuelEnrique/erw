@@ -368,6 +368,13 @@ def test_pull_asks_for_a_table_by_name_and_never_opens_the_private_folder(tmp_pa
     assert text[6] == "# Second line broken"  # a header line never breaks the comment block
     assert text[7].startswith("entity,variable,ts_utc") and text[8].split(",")[2] == "2026-01-01T00:00:00Z"
     assert r["rows"] == 1
+    # a date is a date: nothing else is passed on in its place, and nothing is asked
+    for words in ("900 kWh in March", "2026-01-01; a note", "2026-13-01", 20260101):
+        with pytest.raises(PrivateWorkspaceRefused, match="a date is written 2026-09-01"):
+            pull(ws, "fixture_all_prices", start=words)
+        with pytest.raises(PrivateWorkspaceRefused, match="a date is written 2026-09-01"):
+            pull(ws, "fixture_all_prices", end=words)
+    assert len(asked) == 2
     # the signature takes nothing a private row could ride in on
     import inspect
     from erw.private.public import pull as real_pull
