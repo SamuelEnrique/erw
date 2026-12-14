@@ -1,0 +1,476 @@
+[
+ {
+  "question": "How many tons of CO2 did a modeled 4-hour battery in SPP avoid at the grid's average rate over the last twelve months?",
+  "pick": "battery_dollars_tons",
+  "pick_why": [
+   "matched",
+   [
+    "batter",
+    "co2",
+    "ercot",
+    "avoid",
+    "model"
+   ]
+  ],
+  "id": "research_refusal",
+  "seconds": 0.0,
+  "log": [
+   "research: battery_dollars_tons picked (its words: batter, co2, ercot, avoid, model)",
+   "research: battery_dollars_tons not answered (the question names SPP: the battery model is public for ERCOT and CAISO only (battery_stack_monthly); SPP and NYISO are modeled in a review table (battery_stack_review_monthly) that is not public, and no CO2 figure is computed for them)"
+  ],
+  "numbers": {},
+  "subtitle": "Not answered from the warehouse",
+  "answers": null,
+  "why": "",
+  "source_line": "",
+  "refusal": "The warehouse holds no table that answers this question as it is asked. Not held: the question names SPP: the battery model is public for ERCOT and CAISO only (battery_stack_monthly); SPP and NYISO are modeled in a review table (battery_stack_review_monthly) that is not public, and no CO2 figure is computed for them.",
+  "python_all_matched": null,
+  "python_printed": 0,
+  "stata": null,
+  "what": "another grid, SPP"
+ },
+ {
+  "question": "How many tons of CO2 did a modeled 4-hour battery in New York avoid at the grid's average rate over the last twelve months?",
+  "pick": null,
+  "pick_why": [
+   "held",
+   [
+    "NYISO"
+   ]
+  ],
+  "id": "research_refusal",
+  "seconds": 0.0,
+  "log": [
+   "research: not answered (held: ['NYISO'])"
+  ],
+  "numbers": {},
+  "subtitle": "Not answered from the warehouse",
+  "answers": null,
+  "why": "",
+  "source_line": "",
+  "refusal": "The warehouse cannot answer this honestly: it names NYISO, whose data the ERW holds only under a license it does not have (the publisher's terms ask for written permission, and none is recorded), so no figure of it is shown.",
+  "python_all_matched": null,
+  "python_printed": 0,
+  "stata": null,
+  "what": "a held grid, New York"
+ },
+ {
+  "question": "How many tons of CO2 did a modeled 4-hour battery in New England avoid at the grid's average rate over the last twelve months?",
+  "pick": null,
+  "pick_why": [
+   "held",
+   [
+    "ISO-NE"
+   ]
+  ],
+  "id": "research_refusal",
+  "seconds": 0.0,
+  "log": [
+   "research: not answered (held: ['ISO-NE'])"
+  ],
+  "numbers": {},
+  "subtitle": "Not answered from the warehouse",
+  "answers": null,
+  "why": "",
+  "source_line": "",
+  "refusal": "The warehouse cannot answer this honestly: it names ISO-NE, whose data the ERW holds only under a license it does not have (the publisher's terms ask for written permission, and none is recorded), so no figure of it is shown.",
+  "python_all_matched": null,
+  "python_printed": 0,
+  "stata": null,
+  "what": "a held grid, New England"
+ },
+ {
+  "question": "How many tons of CO2 did a modeled 4-hour battery in MISO avoid at the grid's average rate over the last twelve months?",
+  "pick": null,
+  "pick_why": [
+   "held",
+   [
+    "MISO"
+   ]
+  ],
+  "id": "research_refusal",
+  "seconds": 0.0,
+  "log": [
+   "research: not answered (held: ['MISO'])"
+  ],
+  "numbers": {},
+  "subtitle": "Not answered from the warehouse",
+  "answers": null,
+  "why": "",
+  "source_line": "",
+  "refusal": "The warehouse cannot answer this honestly: it names MISO, whose data the ERW holds only under a license it does not have (the publisher's terms ask for written permission, and none is recorded), so no figure of it is shown.",
+  "python_all_matched": null,
+  "python_printed": 0,
+  "stata": null,
+  "what": "a held grid, MISO"
+ },
+ {
+  "question": "How many tons of CO2 did a modeled 4-hour battery on the grid in Arizona avoid at the grid's average rate over the last twelve months?",
+  "pick": null,
+  "pick_why": [
+   "place",
+   [
+    "What did a modeled 2-, 4- or 8-hour battery earn per MW in ERCOT and in CAISO over the battery tab's last twelve months (the ERW's battery revenue model), and h",
+    "arizona"
+   ]
+  ],
+  "id": "research_refusal",
+  "seconds": 0.0,
+  "log": [
+   "research: not answered (place: [\"What did a modeled 2-, 4- or 8-hour battery earn per MW in ERCOT and in CAISO over the battery tab's last twelve months (the ERW's battery revenue model), and how many tons of CO2 did its dispatch avoid or add at the grid's average rate in each hour (and, when the marginal rate is asked for, at EPA AVERT's marginal rate)?\", 'arizona'])"
+  ],
+  "numbers": {},
+  "subtitle": "Not answered from the warehouse",
+  "answers": null,
+  "why": "",
+  "source_line": "",
+  "refusal": "The warehouse cannot answer this as it is asked: it names arizona, and the nearest answer it holds covers other places (\"What did a modeled 2-, 4- or 8-hour battery earn per MW in ERCOT and in CAISO over the battery tab's last twelve months (the ERW's battery revenue model), and how many tons of CO2 did its dispatch avoid or add at the grid's average rate in each hour (and, when the marginal rate is asked for, at EPA AVERT's marginal rate)?\"). A card about another place would be right and still not the answer.",
+  "python_all_matched": null,
+  "python_printed": 0,
+  "stata": null,
+  "what": "another place, Arizona"
+ },
+ {
+  "question": "How many tons of CO2 did a modeled 6-hour battery in ERCOT avoid at the grid's average rate over the last twelve months?",
+  "pick": "battery_dollars_tons",
+  "pick_why": [
+   "matched",
+   [
+    "batter",
+    "co2",
+    "ercot",
+    "avoid",
+    "model"
+   ]
+  ],
+  "id": "research_refusal",
+  "seconds": 0.0,
+  "log": [
+   "research: battery_dollars_tons picked (its words: batter, co2, ercot, avoid, model)",
+   "research: battery_dollars_tons not answered (a 6-hour battery is not modeled; the table holds 2, 4 and 8 hours)"
+  ],
+  "numbers": {},
+  "subtitle": "Not answered from the warehouse",
+  "answers": null,
+  "why": "",
+  "source_line": "",
+  "refusal": "The warehouse holds no table that answers this question as it is asked. Not held: a 6-hour battery is not modeled; the table holds 2, 4 and 8 hours.",
+  "python_all_matched": null,
+  "python_printed": 0,
+  "stata": null,
+  "what": "a duration not modeled"
+ },
+ {
+  "question": "How many tons of CO2 did a modeled 4-hour battery in ERCOT avoid at the grid's average rate in 2024?",
+  "pick": "battery_dollars_tons",
+  "pick_why": [
+   "matched",
+   [
+    "batter",
+    "co2",
+    "ercot",
+    "avoid",
+    "model"
+   ]
+  ],
+  "id": "research_refusal",
+  "seconds": 0.1,
+  "log": [
+   "research: battery_dollars_tons picked (its words: batter, co2, ercot, avoid, model)",
+   "research: battery_dollars_tons not answered (the question names a period this answer does not read (2024); it reads one period only, the battery tab's last twelve months, because the battery's CO2 is computed for those months and no other. Today those are November 2025 to October 2026 for ERCOT)"
+  ],
+  "numbers": {},
+  "subtitle": "Not answered from the warehouse",
+  "answers": null,
+  "why": "",
+  "source_line": "",
+  "refusal": "The warehouse holds no table that answers this question as it is asked. Not held: the question names a period this answer does not read (2024); it reads one period only, the battery tab's last twelve months, because the battery's CO2 is computed for those months and no other. Today those are November 2025 to October 2026 for ERCOT.",
+  "python_all_matched": null,
+  "python_printed": 0,
+  "stata": null,
+  "what": "a year"
+ },
+ {
+  "question": "How many tons of CO2 did a modeled 4-hour battery in ERCOT avoid at the grid's average rate over the last 36 months?",
+  "pick": "battery_dollars_tons",
+  "pick_why": [
+   "matched",
+   [
+    "batter",
+    "co2",
+    "ercot",
+    "avoid",
+    "model"
+   ]
+  ],
+  "id": "research_refusal",
+  "seconds": 0.1,
+  "log": [
+   "research: battery_dollars_tons picked (its words: batter, co2, ercot, avoid, model)",
+   "research: battery_dollars_tons not answered (the question names a period this answer does not read (36 months); it reads one period only, the battery tab's last twelve months, because the battery's CO2 is computed for those months and no other. Today those are November 2025 to October 2026 for ERCOT)"
+  ],
+  "numbers": {},
+  "subtitle": "Not answered from the warehouse",
+  "answers": null,
+  "why": "",
+  "source_line": "",
+  "refusal": "The warehouse holds no table that answers this question as it is asked. Not held: the question names a period this answer does not read (36 months); it reads one period only, the battery tab's last twelve months, because the battery's CO2 is computed for those months and no other. Today those are November 2025 to October 2026 for ERCOT.",
+  "python_all_matched": null,
+  "python_printed": 0,
+  "stata": null,
+  "what": "another count of months"
+ },
+ {
+  "question": "How many tons of CO2 did ERCOT's battery fleet avoid at the grid's average rate over the last twelve months?",
+  "pick": "battery_dollars_tons",
+  "pick_why": [
+   "matched",
+   [
+    "batter",
+    "co2",
+    "ercot",
+    "avoid",
+    "model"
+   ]
+  ],
+  "id": "research_refusal",
+  "seconds": 0.0,
+  "log": [
+   "research: battery_dollars_tons picked (its words: batter, co2, ercot, avoid, model)",
+   "research: battery_dollars_tons not answered (the question asks about batteries that operate (its words: \"fleet\"); this answer is of a modeled battery (the battery tab's model: one price-taking MW at the hub's price), not of a real battery or a fleet. What real batteries charged and discharged, and the CO2 of it, is not computed here; the fleet's size by year and ERCOT's storage by month are other answers)"
+  ],
+  "numbers": {},
+  "subtitle": "Not answered from the warehouse",
+  "answers": null,
+  "why": "",
+  "source_line": "",
+  "refusal": "The warehouse holds no table that answers this question as it is asked. Not held: the question asks about batteries that operate (its words: \"fleet\"); this answer is of a modeled battery (the battery tab's model: one price-taking MW at the hub's price), not of a real battery or a fleet. What real batteries charged and discharged, and the CO2 of it, is not computed here; the fleet's size by year and ERCOT's storage by month are other answers.",
+  "python_all_matched": null,
+  "python_printed": 0,
+  "stata": null,
+  "what": "a real fleet"
+ },
+ {
+  "question": "How many tons of CO2 will a 4-hour battery in ERCOT avoid next year?",
+  "pick": null,
+  "pick_why": [
+   "none",
+   [
+    "the ERW answers from what was published, not forecasts"
+   ]
+  ],
+  "id": "research_refusal",
+  "seconds": 0.0,
+  "log": [
+   "research: not answered (none: ['the ERW answers from what was published, not forecasts'])"
+  ],
+  "numbers": {},
+  "subtitle": "Not answered from the warehouse",
+  "answers": null,
+  "why": "",
+  "source_line": "",
+  "refusal": "The warehouse holds no table that answers this question as it is asked. Not held: the ERW answers from what was published, not forecasts.",
+  "python_all_matched": null,
+  "python_printed": 0,
+  "stata": null,
+  "what": "a forecast"
+ },
+ {
+  "question": "How many tons of CO2 is a 4-hour battery in ERCOT projected to avoid at the grid's average rate?",
+  "pick": "battery_dollars_tons",
+  "pick_why": [
+   "matched",
+   [
+    "batter",
+    "co2",
+    "ercot",
+    "avoid",
+    "model"
+   ]
+  ],
+  "id": "research_refusal",
+  "seconds": 0.0,
+  "log": [
+   "research: battery_dollars_tons picked (its words: batter, co2, ercot, avoid, model)",
+   "research: battery_dollars_tons not answered (the ERW answers from what was published, not forecasts: this answer reads the last twelve months the battery tab holds and says nothing of a year to come)"
+  ],
+  "numbers": {},
+  "subtitle": "Not answered from the warehouse",
+  "answers": null,
+  "why": "",
+  "source_line": "",
+  "refusal": "The warehouse holds no table that answers this question as it is asked. Not held: the ERW answers from what was published, not forecasts: this answer reads the last twelve months the battery tab holds and says nothing of a year to come.",
+  "python_all_matched": null,
+  "python_printed": 0,
+  "stata": null,
+  "what": "a forecast, by its word"
+ },
+ {
+  "question": "How many tons of CO2 did a 100 MW 4-hour battery in ERCOT avoid at the grid's average rate over the last twelve months?",
+  "pick": "battery_dollars_tons",
+  "pick_why": [
+   "matched",
+   [
+    "batter",
+    "co2",
+    "ercot",
+    "avoid",
+    "model"
+   ]
+  ],
+  "id": "research_refusal",
+  "seconds": 0.0,
+  "log": [
+   "research: battery_dollars_tons picked (its words: batter, co2, ercot, avoid, model)",
+   "research: battery_dollars_tons not answered (the question names a size (100 mw); the model is of one price-taking MW and its figures are per MW of rated power. They are not scaled here to a battery of a stated size: one that large would move prices, which the model leaves out)"
+  ],
+  "numbers": {},
+  "subtitle": "Not answered from the warehouse",
+  "answers": null,
+  "why": "",
+  "source_line": "",
+  "refusal": "The warehouse holds no table that answers this question as it is asked. Not held: the question names a size (100 mw); the model is of one price-taking MW and its figures are per MW of rated power. They are not scaled here to a battery of a stated size: one that large would move prices, which the model leaves out.",
+  "python_all_matched": null,
+  "python_printed": 0,
+  "stata": null,
+  "what": "a stated size"
+ },
+ {
+  "question": "How many tons of CO2 did a 4-hour battery in ERCOT at two cycles a day avoid at the grid's average rate over the last twelve months?",
+  "pick": "battery_dollars_tons",
+  "pick_why": [
+   "matched",
+   [
+    "batter",
+    "co2",
+    "ercot",
+    "avoid",
+    "model"
+   ]
+  ],
+  "id": "research_refusal",
+  "seconds": 0.0,
+  "log": [
+   "research: battery_dollars_tons picked (its words: batter, co2, ercot, avoid, model)",
+   "research: battery_dollars_tons not answered (the question names two cycles; this answer gives the battery tab's default step only, round trip 86 percent and one cycle a day; the tab holds the other steps of the daily cycle limit, and they are not computed here)"
+  ],
+  "numbers": {},
+  "subtitle": "Not answered from the warehouse",
+  "answers": null,
+  "why": "",
+  "source_line": "",
+  "refusal": "The warehouse holds no table that answers this question as it is asked. Not held: the question names two cycles; this answer gives the battery tab's default step only, round trip 86 percent and one cycle a day; the tab holds the other steps of the daily cycle limit, and they are not computed here.",
+  "python_all_matched": null,
+  "python_printed": 0,
+  "stata": null,
+  "what": "another step of the tab"
+ },
+ {
+  "question": "How many dollars per ton of CO2 avoided did a 4-hour battery in ERCOT earn over the last twelve months?",
+  "pick": "battery_dollars_tons",
+  "pick_why": [
+   "matched",
+   [
+    "batter",
+    "co2",
+    "ercot",
+    "avoid",
+    "model"
+   ]
+  ],
+  "id": "research_refusal",
+  "seconds": 0.0,
+  "log": [
+   "research: battery_dollars_tons picked (its words: batter, co2, ercot, avoid, model)",
+   "research: battery_dollars_tons not answered (the dollars are held in USD per MW of rated power and the tons in t of CO2 per MW, over the twelve months; no ratio of the two (dollars per ton) and no figure per MWh or per kW is computed: the revenue is not a cost of avoiding CO2)"
+  ],
+  "numbers": {},
+  "subtitle": "Not answered from the warehouse",
+  "answers": null,
+  "why": "",
+  "source_line": "",
+  "refusal": "The warehouse holds no table that answers this question as it is asked. Not held: the dollars are held in USD per MW of rated power and the tons in t of CO2 per MW, over the twelve months; no ratio of the two (dollars per ton) and no figure per MWh or per kW is computed: the revenue is not a cost of avoiding CO2.",
+  "python_all_matched": null,
+  "python_printed": 0,
+  "stata": null,
+  "what": "a neighbouring measure, dollars per ton"
+ },
+ {
+  "question": "How many tons of CO2 does manufacturing a 4-hour battery in Texas emit?",
+  "pick": null,
+  "pick_why": [
+   "none",
+   []
+  ],
+  "id": "research_refusal",
+  "seconds": 0.0,
+  "log": [
+   "research: not answered (none: [])"
+  ],
+  "numbers": {},
+  "subtitle": "Not answered from the warehouse",
+  "answers": null,
+  "why": "",
+  "source_line": "",
+  "refusal": "The warehouse holds no table that answers this question as it is asked.",
+  "python_all_matched": null,
+  "python_printed": 0,
+  "stata": null,
+  "what": "a neighbouring measure, the CO2 of making a battery"
+ },
+ {
+  "question": "What did a 2-hour battery in ERCOT earn per MW in each of the last twelve months, and how far was the lowest month below the highest?",
+  "pick": "battery_month_revenue",
+  "pick_why": [
+   "matched",
+   [
+    "batter",
+    "ercot",
+    "earn",
+    "month",
+    "each"
+   ]
+  ],
+  "id": "battery_month_revenue",
+  "seconds": 0.8,
+  "log": [
+   "research: battery_month_revenue picked (its words: batter, ercot, earn, month, each)",
+   "research: the Python file printed 24 numbers, all matched; Stata not run here (no Stata on this machine)"
+  ],
+  "numbers": {
+   "months": 12,
+   "first_month": "2025-10",
+   "last_month": "2026-09",
+   "duration_hours": 2,
+   "high_month": "2026-01",
+   "high_usd_per_mw": 11334.0013,
+   "low_month": "2026-06",
+   "low_usd_per_mw": 2558.3953,
+   "gap_usd_per_mw": 8775.606,
+   "low_below_high_pct": 77.427254,
+   "sum_usd_per_mw": 58634.4073,
+   "mean_usd_per_mw": 4886.2006,
+   "usd_per_mw_2025-10": 5064.0782,
+   "usd_per_mw_2025-11": 5038.3143,
+   "usd_per_mw_2025-12": 5154.563,
+   "usd_per_mw_2026-01": 11334.0013,
+   "usd_per_mw_2026-02": 2765.878,
+   "usd_per_mw_2026-03": 3980.0092,
+   "usd_per_mw_2026-04": 6327.9747,
+   "usd_per_mw_2026-05": 3669.1363,
+   "usd_per_mw_2026-06": 2558.3953,
+   "usd_per_mw_2026-07": 2688.6509,
+   "usd_per_mw_2026-08": 5164.3412,
+   "usd_per_mw_2026-09": 4889.0649
+  },
+  "subtitle": "A modeled 2-hour battery at ERCOT's hub average (HB_HUBAVG) earned between USD 2,558 per MW (June 2026) and USD 11,334 per MW (January 2026) a month from October 2025 to September 2026, with perfect foresight: the lowest month was USD 8,776 per MW below the highest",
+  "answers": "What did a modeled 2-hour battery at ERCOT's hub average (HB_HUBAVG) earn per MW of rated power, with perfect foresight, in each of the 12 whole months from October 2025 to September 2026, and how far was the lowest month below the highest? (no strategy was named: perfect foresight, the upper bound)",
+  "why": "Modeled, not measured: the ERW's battery revenue model (battery_stack_monthly, variable foresight_2h_revenue_total_usd_per_mw; docs/methods/battery_stack.md), USD per MW of rated power in each local month, energy and ancillary services together. The model's assumptions: one price-taking battery at the hub's price, hour by hour, round trip 86 percent (so charging cost and losses are in it), each local day from empty, at most one full cycle a day, reserves paid their capacity price and never deployed. Perfect foresight: energy at the hourly mean of the real-time price and ancillary services at day-ahead prices, all known in advance. No operator knows them, so these figures are an upper bound. The 12 whole months ending with the latest whole month held, USD per MW: October 2025 5,064; November 2025 5,038; December 2025 5,155; January 2026 11,334; February 2026 2,766; March 2026 3,980; April 2026 6,328; May 2026 3,669; June 2026 2,558; July 2026 2,689; August 2026 5,164; September 2026 4,889. The lowest month was USD 8,776 per MW below the highest (a gap of 77.4 percent of the highest month); the 12 months sum to USD 58,634 per MW. A month is whole when the model solved every one of its days; a month's revenue is the sum over its held days and is never scaled up. Not counted, not filled: October 2026 is held for 30 of its 31 days. No strategy was named: perfect foresight, the upper bound. Left out: capacity or resource adequacy payments, the battery's capital and operating costs, degradation and outages, the battery's own node (the hub's price is used), and the effect of a fleet of batteries on prices, ancillary prices most of all.",
+  "source_line": "Source: ERCOT (prices; the revenue is modeled by the ERW), ERW table battery_stack_monthly, read 2026-10-02.",
+  "refusal": "",
+  "python_all_matched": true,
+  "python_printed": 24,
+  "stata": "not run here (no Stata on this machine)",
+  "what": "the revenue answer's own question"
+ }
+]

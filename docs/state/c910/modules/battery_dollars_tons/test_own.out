@@ -1,0 +1,8 @@
+.................                                                        [100%]
+============================= slowest 5 durations =============================
+11.04s call     tests/test_session23030_research_battery_dollars_tons.py::OnAMadeUpWorld::test_the_marginal_rate_alone_and_both_rates_with_days_left_out
+7.30s call     tests/test_session23030_research_battery_dollars_tons.py::OnAMadeUpWorld::test_two_grids_dollars_and_tons_by_hand_and_the_python_file
+6.12s call     tests/test_session23030_research_battery_dollars_tons.py::OnAMadeUpWorld::test_one_grid_at_both_rates_the_marginal_path_whole
+5.23s call     tests/test_session23030_research_battery_dollars_tons.py::OnAMadeUpWorld::test_a_dispatch_that_is_not_the_tables_gives_no_tons_and_the_model_is_left_as_it_was
+0.27s setup    tests/test_session23030_research_battery_dollars_tons.py::OnAMadeUpWorld::test_a_dispatch_that_is_not_the_tables_gives_no_tons_and_the_model_is_left_as_it_was
+17 passed in 30.87s
