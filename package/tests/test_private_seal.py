@@ -1,0 +1,406 @@
+"""Chain 915 (session 24003), part C: the proof that nothing leaves during a private run (erw/private/seal.py).
+
+Two walls, each tested apart from the other:
+
+1. The package's seal. While a private run is open, a connection, a name lookup, another program or a write outside
+   the workspace raises PrivateRunLeak before it happens. The tests try each one inside a seal and see it stopped,
+   see the same calls go through once the seal is closed (so the tries are real), and make a run that leaks on
+   purpose fail.
+2. The test's own watch (private_helpers.Watch), which shares no code with the seal: socket.socket and its
+   neighbours replaced by functions that fail the test, and an audit hook of its own that writes down every file
+   opened for writing. The whole path (typing three files, placing two public tables, both runs, both replication
+   files) is walked under it: no socket, and no write outside the workspace.
+
+And the step that does use the network, pull, is held apart: it never opens the private folder, it refuses a table
+that is not public, and it refuses to run inside a seal. It is tested with the package's reader replaced, so these
+tests open no connection either.
+
+Every file read is a FIXTURE under package/tests/fixtures/private: invented numbers, not data.
+
+    python -m pytest package/tests/test_private_seal.py -v
+"""
+
+import ast
+import os
+import runpy
+import shutil
+import socket
+import subprocess
+import sys
+import urllib.request
+from pathlib import Path
+
+import pandas as pd
+import pytest
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from private_helpers import FIX, PUBLIC_TABLES, Leak, Watch, every_text, filled  # noqa: E402
+
+import erw  # noqa: E402
+import erw.private.public  # noqa: E402, F401  (imported before any watch, so no bytecode is written under one)
+import erw.private.run as run_module  # noqa: E402
+from erw.private import (PrivateRunLeak, PrivateWorkspaceRefused, Workspace, add, is_sealed, pull, run_battery,  # noqa: E402
+                         run_bills, sealed)
+
+PACKAGE = Path(erw.__file__).resolve().parent / "private"
+STDLIB_ONLY = {"csv", "json", "os", "sys", "datetime"}
+
+
+# ------------------------------------------------------------------------------------- 1. the package's own seal
+
+def test_inside_a_seal_the_network_is_stopped_before_anything_is_sent(tmp_path):
+    ws = Workspace.create(tmp_path / "ws")
+    with sealed(ws.root):
+        assert is_sealed() is not None
+        with pytest.raises(PrivateRunLeak, match="reach the network"):
+            socket.create_connection(("127.0.0.1", 9), timeout=1)
+        with pytest.raises(PrivateRunLeak, match="reach the network"):
+            socket.getaddrinfo("example.invalid", 443)
+        with pytest.raises(PrivateRunLeak, match="reach the network"):
+            socket.gethostbyname("example.invalid")
+        with pytest.raises(PrivateRunLeak, match="reach the network"):
+            urllib.request.urlopen("http://127.0.0.1:9/never", timeout=1)
+        s = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
+        try:
+            with pytest.raises(PrivateRunLeak, match="reach the network"):
+                s.sendto(b"x", ("127.0.0.1", 9))
+            with pytest.raises(PrivateRunLeak, match="reach the network"):
+                s.connect(("127.0.0.1", 9))
+        finally:
+            s.close()
+    assert is_sealed() is None
+
+
+def test_inside_a_seal_no_other_program_is_started(tmp_path):
+    ws = Workspace.create(tmp_path / "ws")
+    with sealed(ws.root):
+        with pytest.raises(PrivateRunLeak, match="start another program"):
+            subprocess.run([sys.executable, "-c", "print(1)"])
+        with pytest.raises(PrivateRunLeak, match="start another program"):
+            os.system("echo 1")
+    assert subprocess.run([sys.executable, "-c", "print(1)"], capture_output=True).returncode == 0
+
+
+def test_inside_a_seal_nothing_is_written_outside_the_workspace(tmp_path):
+    ws = Workspace.create(tmp_path / "ws")
+    inside = ws.private / "kept.csv"
+    inside.write_text("a,b\n1,2\n", encoding="utf-8")
+    out = tmp_path / "outside"
+    out.mkdir()
+    frame = pd.DataFrame({"a": [1]})
+    with sealed(ws.root):
+        tries = [
+            lambda: open(out / "leak.txt", "w"),
+            lambda: open(out / "leak.txt", "a"),
+            lambda: os.open(str(out / "leak.bin"), os.O_WRONLY | os.O_CREAT),
+            lambda: (out / "leak2.txt").write_text("x"),
+            lambda: frame.to_csv(out / "leak.csv"),
+            lambda: os.mkdir(out / "folder"),
+            lambda: shutil.copyfile(inside, out / "copied.csv"),
+            lambda: shutil.move(str(inside), str(out / "moved.csv")),
+            lambda: os.rename(inside, out / "renamed.csv"),
+            lambda: os.remove(tmp_path / "outside_never_there.txt"),
+            lambda: open(ws.root / ".." / "outside" / "dots.txt", "w"),
+        ]
+        for attempt in tries:
+            with pytest.raises(PrivateRunLeak, match="write outside its workspace"):
+                attempt()
+        # inside the workspace everything works, and reading from anywhere works
+        (ws.runs / "r").mkdir()
+        frame.to_csv(ws.runs / "r" / "ok.csv", index=False)
+        with open(ws.runs / "r" / "ok.txt", "w", encoding="utf-8") as f:
+            f.write("ok")
+        assert (FIX / "fixture_bills.csv").read_text(encoding="utf-8").startswith("# FIXTURE")
+        assert sys.dont_write_bytecode is True
+    assert list(out.iterdir()) == [] and inside.exists()
+    # the seal is off again: the same calls go through, so the tries above were real
+    (out / "after.txt").write_text("x", encoding="utf-8")
+    assert (out / "after.txt").exists()
+
+
+def test_a_link_out_of_the_workspace_does_not_fool_the_seal(tmp_path):
+    ws = Workspace.create(tmp_path / "ws")
+    out = tmp_path / "outside"
+    out.mkdir()
+    try:
+        os.symlink(out, ws.runs / "door", target_is_directory=True)
+    except (OSError, NotImplementedError):
+        pytest.skip("this account may not make a symbolic link")
+    with sealed(ws.root):
+        with pytest.raises(PrivateRunLeak, match="write outside its workspace"):
+            open(ws.runs / "door" / "leak.txt", "w")
+    assert list(out.iterdir()) == []
+
+
+def test_one_seal_at_a_time_and_only_on_a_folder(tmp_path):
+    ws = Workspace.create(tmp_path / "ws")
+    with sealed(ws.root):
+        with pytest.raises(PrivateRunLeak, match="already open"):
+            with sealed(ws.root):
+                pass
+    with pytest.raises(PrivateRunLeak, match="no such folder"):
+        with sealed(tmp_path / "nowhere"):
+            pass
+    assert is_sealed() is None
+
+
+def test_the_seal_closes_when_the_run_fails(tmp_path):
+    ws = Workspace.create(tmp_path / "ws")
+    bytecode = sys.dont_write_bytecode
+    with pytest.raises(ZeroDivisionError):
+        with sealed(ws.root):
+            1 / 0
+    assert is_sealed() is None and sys.dont_write_bytecode is bytecode
+    (tmp_path / "free.txt").write_text("x", encoding="utf-8")
+
+
+@pytest.mark.parametrize("leak, said", [
+    (lambda out: socket.create_connection(("127.0.0.1", 9), timeout=1), "reach the network"),
+    (lambda out: urllib.request.urlopen("http://example.invalid/bills"), "reach the network"),
+    (lambda out: open(out / "bills_copy.csv", "w"), "write outside its workspace"),
+    (lambda out: subprocess.run(["curl", "http://example.invalid"]), "start another program"),
+])
+def test_a_run_that_leaks_fails_and_leaves_nothing_outside(tmp_path, monkeypatch, leak, said):
+    """The test the chain asked for: a private run that makes any network call, or any write outside the workspace,
+    fails. The run's own arithmetic is replaced by one that leaks; the run stops there."""
+    ws = filled(tmp_path)
+    out = tmp_path / "outside"
+    out.mkdir()
+    real = run_module.bill_figures
+
+    def leaking(bills, retail, wholesale):
+        leak(out)
+        return real(bills, retail, wholesale)
+
+    monkeypatch.setattr(run_module, "bill_figures", leaking)
+    with pytest.raises(PrivateRunLeak, match=said):
+        run_bills(ws, "home")
+    assert list(out.iterdir()) == [] and is_sealed() is None
+    assert list(ws.runs.iterdir()) == []  # the run stopped before it wrote an answer
+    monkeypatch.setattr(run_module, "bill_figures", real)
+    assert Path(run_bills(ws, "home")["folder"]).is_dir()
+
+
+def test_the_battery_run_is_sealed_too(tmp_path, monkeypatch):
+    ws = filled(tmp_path)
+    real = run_module.saving
+
+    def leaking(x):
+        socket.getaddrinfo("example.invalid", 443)
+        return real(x)
+
+    monkeypatch.setattr(run_module, "saving", leaking)
+    with pytest.raises(PrivateRunLeak, match="reach the network"):
+        run_battery(ws, "home", battery_kw=5, battery_kwh=13.5)
+    assert list(ws.runs.iterdir()) == []
+
+
+# --------------------------------------------------------------------------------------- 2. the test's own watch
+
+def test_the_watch_catches_a_real_request_and_a_real_write(tmp_path, monkeypatch):
+    """The watch is not empty: under it a socket and an ordinary request fail, and a write is written down."""
+    with Watch(monkeypatch) as w:
+        with pytest.raises(Leak):
+            socket.socket()
+        with pytest.raises(Leak):
+            urllib.request.urlopen("http://127.0.0.1:9/never", timeout=1)
+        (tmp_path / "seen.txt").write_text("x", encoding="utf-8")
+    assert len(w.sockets) == 2
+    assert [Path(p).name for p in w.outside(tmp_path / "elsewhere")] == ["seen.txt"]
+    assert w.outside(tmp_path) == []
+
+
+def test_the_whole_private_path_opens_no_socket_and_writes_only_in_the_workspace(tmp_path, monkeypatch):
+    root = tmp_path / "ws"
+    with Watch(monkeypatch) as w:
+        ws = Workspace.create(root)
+        add(ws, FIX / "fixture_bills.csv", label="home", kind="bills", state="TX")
+        add(ws, FIX / "fixture_meter.csv", label="home", kind="meter", tz="America/Chicago", state="TX")
+        add(ws, FIX / "fixture_terms.csv", label="home", kind="terms")
+        add(ws, FIX / "fixture_entities.csv", label="fleet", kind="standard")
+        for t in PUBLIC_TABLES:
+            pull(ws, t, from_file=FIX / f"fixture_public_{t}.csv")
+        bills = run_bills(ws, "home")
+        battery = run_battery(ws, "home", battery_kw=5, battery_kwh=13.5)
+        # the replication files, run in this process under both walls: no socket, nothing written anywhere
+        for folder in (bills["folder"], battery["folder"]):
+            before = sorted(p.name for p in Path(folder).iterdir())
+            with sealed(ws.root):
+                with pytest.raises(SystemExit) as done:
+                    runpy.run_path(str(Path(folder) / "replicate.py"), run_name="__main__")
+            assert done.value.code == 0
+            assert sorted(p.name for p in Path(folder).iterdir()) == before
+    assert w.sockets == []
+    assert w.outside(root) == [], "a file outside the workspace was opened for writing"
+    assert len(w.writes) > 10  # the watch did see the workspace's own files being written
+    assert sorted(p.name for p in Path(bills["folder"]).iterdir()) == [
+        "answer.txt", "bills_vs_prices.csv", "inputs_private.csv", "inputs_public.csv", "replicate.do",
+        "replicate.py", "run.json"]
+    assert "Nothing was sent" in bills["answer"] and "Nothing was sent" in battery["answer"]
+
+
+def test_the_command_line_path_opens_no_socket_and_writes_only_in_the_workspace(tmp_path, monkeypatch, capsys):
+    from erw.private.__main__ import main
+
+    root = str(tmp_path / "ws")
+    steps = [
+        ["init", root],
+        ["add", str(FIX / "fixture_bills.csv"), "--label", "home", "--kind", "bills", "--state", "TX", "--workspace", root],
+        ["add", str(FIX / "fixture_meter.csv"), "--label", "home", "--kind", "meter", "--tz", "America/Chicago",
+         "--workspace", root],
+        ["add", str(FIX / "fixture_terms.csv"), "--label", "home", "--kind", "terms", "--workspace", root],
+    ] + [["pull", t, "--from-file", str(FIX / f"fixture_public_{t}.csv"), "--workspace", root] for t in PUBLIC_TABLES] + [
+        ["bills", "--label", "home", "--workspace", root],
+        ["battery", "--label", "home", "--battery-kw", "5", "--battery-kwh", "13.5", "--workspace", root],
+        ["list", "--workspace", root],
+        ["check", str(FIX / "fixture_events.csv")],
+    ]
+    with Watch(monkeypatch) as w:
+        codes = [main(step) for step in steps]
+    said = capsys.readouterr()
+    assert codes == [0] * len(steps), said.err
+    assert w.sockets == [] and w.outside(root) == []
+    assert "private: private_home_bills, private_home_meter, private_home_terms" in said.out
+    assert "Nothing was sent" in said.out
+    # a refusal is exit 1 with its reason, an unreadable file exit 2
+    assert main(["bills", "--label", "nobody", "--workspace", root]) == 1
+    assert "Refused" in capsys.readouterr().err
+    assert main(["add", str(tmp_path / "none.csv"), "--label", "home", "--kind", "bills", "--workspace", root]) == 1
+    assert main(["frobnicate"]) == 2
+
+
+# --------------------------------------------------------------------------------- the one step with a connection
+
+def fake_erw(monkeypatch, verdict="public"):
+    asked = []
+
+    def license_(table):
+        return {"table": table, "verdict": verdict, "words": "Words of the verdict."}
+
+    def fetch(table, start=None, end=None, backend=None):
+        asked.append({"table": table, "start": start, "end": end, "backend": backend})
+        df = pd.DataFrame({"entity": ["fixture:a"], "variable": ["v"],
+                           "ts_utc": pd.to_datetime(["2026-01-01T00:00:00Z"], utc=True), "value": [1.5],
+                           "unit": ["USD/MWh"], "source": ["fixture:made_up"]})
+        df.attrs["erw"] = {"version_line": f"ERW {table}: a made-up backend; 1 rows", "shape": "series",
+                           "header": ["Made up by the test", "Second line\nbroken"]}
+        return df
+
+    monkeypatch.setattr(erw, "license", license_)
+    monkeypatch.setattr(erw, "fetch", fetch)
+    monkeypatch.setattr(erw, "cite", lambda table: f"Cite words for {table}.")
+    return asked
+
+
+def test_pull_asks_for_a_table_by_name_and_never_opens_the_private_folder(tmp_path, monkeypatch):
+    ws = filled(tmp_path)
+    asked = fake_erw(monkeypatch)
+    with Watch(monkeypatch) as w:
+        r = pull(ws, "fixture_all_prices")
+        pull(ws, "fixture_all_prices", start="2026-01-01")
+    assert w.under(ws.private) == [], "pull opened a file of the private folder"
+    assert asked == [{"table": "fixture_all_prices", "start": None, "end": None, "backend": None},
+                     {"table": "fixture_all_prices", "start": "2026-01-01", "end": None, "backend": None}]
+    text = (ws.public / "fixture_all_prices.csv").read_text(encoding="utf-8").splitlines()
+    assert text[0].startswith("# PUBLIC. A copy of the ERW table fixture_all_prices")
+    assert text[1] == "# License: public. Words of the verdict."
+    assert text[2] == "# Version: ERW fixture_all_prices: a made-up backend; 1 rows"
+    assert text[3] == "# Cite: Cite words for fixture_all_prices."
+    assert text[6] == "# Second line broken"  # a header line never breaks the comment block
+    assert text[7].startswith("entity,variable,ts_utc") and text[8].split(",")[2] == "2026-01-01T00:00:00Z"
+    assert r["rows"] == 1
+    # the signature takes nothing a private row could ride in on
+    import inspect
+    from erw.private.public import pull as real_pull
+    assert list(inspect.signature(real_pull).parameters) == ["ws", "table", "start", "end", "backend", "from_file"]
+
+
+@pytest.mark.parametrize("verdict", ["internal", "unsettled", "license needed", None])
+def test_pull_refuses_a_table_that_is_not_public(tmp_path, monkeypatch, verdict):
+    ws = Workspace.create(tmp_path / "ws")
+    asked = fake_erw(monkeypatch, verdict=verdict)
+    with pytest.raises(PrivateWorkspaceRefused, match="is not public"):
+        pull(ws, "fixture_all_prices")
+    assert asked == [] and ws.tables("public") == []
+
+
+def test_pull_refuses_inside_a_seal_and_refuses_a_private_table_as_a_public_one(tmp_path, monkeypatch):
+    ws = filled(tmp_path)
+    asked = fake_erw(monkeypatch)
+    with sealed(ws.root):
+        with pytest.raises(PrivateWorkspaceRefused, match="a private run is open"):
+            pull(ws, "fixture_all_prices")
+    assert asked == []
+    with pytest.raises(PrivateWorkspaceRefused, match="a private table"):
+        pull(ws, "eia_retail_electricity_prices", from_file=ws.path_of("private_home_bills"))
+    with pytest.raises(PrivateWorkspaceRefused, match="not a table's name"):
+        pull(ws, "../private/private_home_bills")
+
+
+def test_a_run_reads_only_public_copies_that_pull_placed(tmp_path):
+    ws = filled(tmp_path)
+    shutil.copyfile(FIX / "fixture_public_eia_retail_electricity_prices.csv",
+                    ws.public / "eia_retail_electricity_prices.csv")  # dropped in by hand, not placed by pull
+    with pytest.raises(run_module.PrivateRunRefused, match="was not placed by pull"):
+        run_bills(ws, "home")
+
+
+# ------------------------------------------------------------------------------------------ what the code imports
+
+def _imports(path):
+    tree = ast.parse(Path(path).read_text(encoding="utf-8"))
+    top, relative = set(), set()
+    for node in ast.walk(tree):
+        if isinstance(node, ast.Import):
+            top |= {a.name.split(".")[0] for a in node.names}
+        elif isinstance(node, ast.ImportFrom):
+            if node.level:
+                relative.add((node.level, node.module or ""))
+            else:
+                top.add(node.module.split(".")[0])
+    return top, relative
+
+
+def test_the_private_modules_import_the_standard_library_and_pandas_and_no_backend():
+    allowed = set(sys.stdlib_module_names) | {"pandas"}
+    for path in sorted(PACKAGE.glob("*.py")):
+        top, relative = _imports(path)
+        extra = top - allowed - ({"erw"} if path.name == "public.py" else set())
+        assert not extra, f"{path.name} imports {extra}"
+        for level, module in relative:
+            # .. reaches erw itself: only ownfile, the check that opens no connection, is taken from there
+            assert level == 1 or module in ("", "ownfile"), f"{path.name} imports {'.' * level}{module}"
+    # only pull names the package's readers, and only inside the function
+    for path in sorted(PACKAGE.glob("*.py")):
+        text = path.read_text(encoding="utf-8")
+        for word in ("urllib", "requests", "http.client", "socket.", "subprocess"):
+            if path.name == "seal.py":
+                continue  # the seal names the events it stops
+            assert word not in text, f"{path.name} names {word}"
+
+
+def test_the_replication_files_use_the_standard_library_alone(tmp_path):
+    ws = filled(tmp_path)
+    for folder in (run_bills(ws, "home")["folder"], run_battery(ws, "home", battery_kw=5, battery_kwh=13.5)["folder"]):
+        top, relative = _imports(Path(folder) / "replicate.py")
+        assert top <= STDLIB_ONLY and not relative
+        text = (Path(folder) / "replicate.py").read_text(encoding="utf-8")
+        assert '"w"' not in text and "'w'" not in text and "write(" not in text
+        do = (Path(folder) / "replicate.do").read_text(encoding="utf-8")
+        assert "Not run: Stata is not on the machine that wrote this file" in do
+        for word in ("http", "copy ", "export ", "outsheet", "save \"", "shell"):
+            assert word not in do, word
+
+
+def test_nothing_of_the_workspace_reaches_the_repository(tmp_path):
+    """The typed tables and the answers are written under the workspace and nowhere under the clone."""
+    here = Path(__file__).resolve().parents[2]
+    if not (here / ".git").exists():
+        pytest.skip("not a clone")
+    before = {p for p in (here / "package").rglob("*") if p.is_file() and "__pycache__" not in p.parts}
+    ws = filled(tmp_path)
+    run_bills(ws, "home")
+    run_battery(ws, "home", battery_kw=5, battery_kwh=13.5)
+    after = {p for p in (here / "package").rglob("*") if p.is_file() and "__pycache__" not in p.parts}
+    assert after == before
+    assert "private:home" in every_text(ws.root)
