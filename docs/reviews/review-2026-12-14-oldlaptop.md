@@ -4,7 +4,7 @@ For Samuel. Short bullets. Kept current; the state now is first, then each part 
 
 **Nothing landed. Nothing was sent. No model API was called: USD 0. Everything is on branches** (`wip/c910-notes`, `wip/c910-research`, `wip/c910-research-land`, `wip/c910-extraction`). No page a visitor sees changed and no table was written.
 
-## Since 21:10 UTC (13:10 PST): the second sitting, kept current (last line written 23:47 UTC)
+## Since 21:10 UTC (13:10 PST): the second sitting, kept current (last line written 23:50 UTC)
 
 The window was not running from 17:22 to 21:10 UTC. Still nothing landed, nothing sent, USD 0.
 
@@ -14,7 +14,9 @@ The window was not running from 17:22 to 21:10 UTC. Still nothing landed, nothin
   - The same hour, a year apart: 15 April at 21:00 UTC (early afternoon in California), 158.4 kg in 2025 and 34.0 in 2026.
   - Day by day: 209 to 227 kg on each of 9 to 15 December 2025; 156 to 173 on each of 16 to 19 December.
   - In January to May 2025 the lowest hour of the day falls between 14:00 and 17:00 UTC (6 to 9 a.m. Pacific standard time); in every month after the step, between 18:00 and 22:00 UTC (10 a.m. to 2 p.m.), where California's solar is.
-  - The rows before the step were read on 4 December 2026; the rows after it on 30 September 2026 or later. The table's header places "the join" of CAISO's own series on that day and says this rate is EIA's on both sides.
+  - **Corrected at 23:50 UTC, wrong as first pushed at 23:48:** I wrote that the rows before the step were read on 4 December 2026 and the rows after it later. Not so. The read day changes on 2 December 2025, two weeks before the step, with no change of level there (247.7, 249.9, 238.6 kg on 1, 2 and 3 December). The rows on both sides of the step were read on the same day, 30 September 2026.
+  - What the hours show: no jump in the night hours of 16 December (221.4 kg at 07:00 UTC, 211.0 at 08:00). The change is in the daylight hours. On 15 December they are the day's highest (235.5 kg at 20:00 UTC, noon in California); on 16 December its lowest (110.9 at 20:00 UTC). From that day the rate dips at midday every day; in the December days before it, it does not.
+  - The table's header places "the join" of CAISO's own series at 08:00 UTC on that day and says this rate is EIA's on both sides.
   - **I do not know which side is right, and did not try to settle it.** What follows from it tonight: a CAISO figure for 2025 and one for 2026 are not comparable, and CAISO against ERCOT in 2025 is on the earlier basis.
   - **Touched by it, each marked below:** CAISO's 189.5 kg per MWh for 2025; the 171.6 kg in the hours CAISO curtailed in 2025; the 110,531 t of a flat load (15 of its days are before the step); the battery's 24.3 t in CAISO (six of its weeks are before the step); the hours of the day for 2025.
   - The evidence, counted with the `csv` module: `docs/state/c910/find_f9_ciso_rate_break.txt`. It is a row for chain 900, whose table it is. The cards will say it until the table's maker rules.

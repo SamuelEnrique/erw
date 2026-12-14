@@ -118,3 +118,69 @@ EIA's California gas series is CAISO's own (EIA's gas CO2 over CAISO's gas MWh 0
 balancing authority: EIA-930, the held rows as they stand. The UTC day 2025-12-16 and the month 2025-12 hold the join and are not written for California's intensity_generation; an hour, day or month C
 AISO's supply does not hold completely is not written and never taken from EIA.
 --
+
+== 6. Added after a correction: CAISO day by day, 26 November to 9 December 2025. The rows' read day changes on 2 December 2025, with no change of level there
+2025-11-26: rows 24 | read 2026-12-04 | mean  250.9 | lowest 22Z  205.7 | highest 10Z  307.5
+2025-11-27: rows 24 | read 2026-12-04 | mean  252.6 | lowest 01Z  211.3 | highest 12Z  283.1
+2025-11-28: rows 24 | read 2026-12-04 | mean  232.0 | lowest 15Z  172.3 | highest 11Z  262.9
+2025-11-29: rows 24 | read 2026-12-04 | mean  229.3 | lowest 02Z  189.6 | highest 11Z  273.4
+2025-11-30: rows 24 | read 2026-12-04 | mean  231.4 | lowest 16Z  189.2 | highest 10Z  274.7
+2025-12-01: rows 24 | read 2026-12-04 | mean  247.7 | lowest 01Z  198.6 | highest 09Z  307.4
+2025-12-02: rows 23 | read 2026-09-30,2026-12-04 | mean  249.9 | lowest 23Z  194.0 | highest 10Z  298.9
+2025-12-03: rows 24 | read 2026-09-30 | mean  238.6 | lowest 02Z  198.3 | highest 09Z  287.1
+2025-12-04: rows 24 | read 2026-09-30 | mean  247.6 | lowest 23Z  194.5 | highest 11Z  291.0
+2025-12-05: rows 24 | read 2026-09-30 | mean  224.8 | lowest 23Z  179.7 | highest 11Z  248.2
+2025-12-06: rows 24 | read 2026-09-30 | mean  192.8 | lowest 16Z  141.8 | highest 07Z  223.3
+2025-12-07: rows 24 | read 2026-09-30 | mean  199.7 | lowest 00Z  160.1 | highest 10Z  237.9
+2025-12-08: rows 24 | read 2026-09-30 | mean  216.9 | lowest 01Z  173.2 | highest 11Z  259.5
+2025-12-09: rows 24 | read 2026-09-30 | mean  226.7 | lowest 01Z  194.6 | highest 11Z  264.0
+
+== 7. Added after a correction: CAISO hour by hour, 15 and 16 December 2025. No jump at 08:00Z on the 16th (the header's join hour); the daylight hours (16Z to 22Z) are the day's highest on the 15th and its lowest on the 16th
+2025-12-15T00:00:00Z | demand 184.385 (erw:carbon_intensity, read 2026-09-30) | generation 173.469 (erw:carbon_intensity, read 2026-09-30)
+2025-12-15T01:00:00Z | demand 169.795 (erw:carbon_intensity, read 2026-09-30) | generation 153.362 (erw:carbon_intensity, read 2026-09-30)
+2025-12-15T02:00:00Z | demand 173.738 (erw:carbon_intensity, read 2026-09-30) | generation 151.055 (erw:carbon_intensity, read 2026-09-30)
+2025-12-15T03:00:00Z | demand 184.239 (erw:carbon_intensity, read 2026-09-30) | generation 160.581 (erw:carbon_intensity, read 2026-09-30)
+2025-12-15T04:00:00Z | demand 193.726 (erw:carbon_intensity, read 2026-09-30) | generation 173.475 (erw:carbon_intensity, read 2026-09-30)
+2025-12-15T05:00:00Z | demand 208.951 (erw:carbon_intensity, read 2026-09-30) | generation 192.545 (erw:carbon_intensity, read 2026-09-30)
+2025-12-15T06:00:00Z | demand 230.516 (erw:carbon_intensity, read 2026-09-30) | generation 225.729 (erw:carbon_intensity, read 2026-09-30)
+2025-12-15T07:00:00Z | demand 225.890 (erw:carbon_intensity, read 2026-09-30) | generation 230.732 (erw:carbon_intensity, read 2026-09-30)
+2025-12-15T08:00:00Z | demand 219.000 (erw:carbon_intensity, read 2026-09-30) | generation 229.183 (erw:carbon_intensity, read 2026-09-30)
+2025-12-15T09:00:00Z | demand 229.824 (erw:carbon_intensity, read 2026-09-30) | generation 246.249 (erw:carbon_intensity, read 2026-09-30)
+2025-12-15T10:00:00Z | demand 241.070 (erw:carbon_intensity, read 2026-09-30) | generation 268.565 (erw:carbon_intensity, read 2026-09-30)
+2025-12-15T11:00:00Z | demand 236.114 (erw:carbon_intensity, read 2026-09-30) | generation 258.406 (erw:carbon_intensity, read 2026-09-30)
+2025-12-15T12:00:00Z | demand 232.450 (erw:carbon_intensity, read 2026-09-30) | generation 251.581 (erw:carbon_intensity, read 2026-09-30)
+2025-12-15T13:00:00Z | demand 217.094 (erw:carbon_intensity, read 2026-09-30) | generation 222.387 (erw:carbon_intensity, read 2026-09-30)
+2025-12-15T14:00:00Z | demand 196.384 (erw:carbon_intensity, read 2026-09-30) | generation 189.453 (erw:carbon_intensity, read 2026-09-30)
+2025-12-15T15:00:00Z | demand 192.762 (erw:carbon_intensity, read 2026-09-30) | generation  186.35 (erw:carbon_intensity, read 2026-09-30)
+2025-12-15T16:00:00Z | demand 194.224 (erw:carbon_intensity, read 2026-09-30) | generation 198.661 (erw:carbon_intensity, read 2026-09-30)
+2025-12-15T17:00:00Z | demand 198.250 (erw:carbon_intensity, read 2026-09-30) | generation 208.040 (erw:carbon_intensity, read 2026-09-30)
+2025-12-15T18:00:00Z | demand 215.703 (erw:carbon_intensity, read 2026-09-30) | generation 234.753 (erw:carbon_intensity, read 2026-09-30)
+2025-12-15T19:00:00Z | demand 221.546 (erw:carbon_intensity, read 2026-09-30) | generation 243.010 (erw:carbon_intensity, read 2026-09-30)
+2025-12-15T20:00:00Z | demand 235.479 (erw:carbon_intensity, read 2026-09-30) | generation 265.054 (erw:carbon_intensity, read 2026-09-30)
+2025-12-15T21:00:00Z | demand 224.348 (erw:carbon_intensity, read 2026-09-30) | generation 247.732 (erw:carbon_intensity, read 2026-09-30)
+2025-12-15T22:00:00Z | demand 213.692 (erw:carbon_intensity, read 2026-09-30) | generation 229.178 (erw:carbon_intensity, read 2026-09-30)
+2025-12-15T23:00:00Z | demand 176.335 (erw:carbon_intensity, read 2026-09-30) | generation 172.762 (erw:carbon_intensity, read 2026-09-30)
+2025-12-16T00:00:00Z | demand 181.502 (erw:carbon_intensity, read 2026-09-30) | generation 173.289 (erw:carbon_intensity, read 2026-09-30)
+2025-12-16T01:00:00Z | demand 174.365 (erw:carbon_intensity, read 2026-09-30) | generation 165.993 (erw:carbon_intensity, read 2026-09-30)
+2025-12-16T02:00:00Z | demand 181.774 (erw:carbon_intensity, read 2026-09-30) | generation 172.722 (erw:carbon_intensity, read 2026-09-30)
+2025-12-16T03:00:00Z | demand 187.869 (erw:carbon_intensity, read 2026-09-30) | generation 183.973 (erw:carbon_intensity, read 2026-09-30)
+2025-12-16T04:00:00Z | demand 194.654 (erw:carbon_intensity, read 2026-09-30) | generation 191.831 (erw:carbon_intensity, read 2026-09-30)
+2025-12-16T05:00:00Z | demand 203.580 (erw:carbon_intensity, read 2026-09-30) | generation 202.817 (erw:carbon_intensity, read 2026-09-30)
+2025-12-16T06:00:00Z | demand 209.900 (erw:carbon_intensity, read 2026-09-30) | generation 210.370 (erw:carbon_intensity, read 2026-09-30)
+2025-12-16T07:00:00Z | demand 221.357 (erw:carbon_intensity, read 2026-09-30) | generation 233.167 (erw:carbon_intensity, read 2026-09-30)
+2025-12-16T08:00:00Z | demand 211.021 (erw:carbon_intensity, read 2026-09-30) | generation 187.487 (erw:carbon_intensity_caiso, read 2026-11-17)
+2025-12-16T09:00:00Z | demand 218.593 (erw:carbon_intensity, read 2026-09-30) | generation 199.200 (erw:carbon_intensity_caiso, read 2026-11-17)
+2025-12-16T10:00:00Z | demand 218.088 (erw:carbon_intensity, read 2026-09-30) | generation 208.098 (erw:carbon_intensity_caiso, read 2026-11-17)
+2025-12-16T11:00:00Z | demand 215.859 (erw:carbon_intensity, read 2026-09-30) | generation 203.660 (erw:carbon_intensity_caiso, read 2026-11-17)
+2025-12-16T12:00:00Z | demand 213.781 (erw:carbon_intensity, read 2026-09-30) | generation 192.216 (erw:carbon_intensity_caiso, read 2026-11-17)
+2025-12-16T13:00:00Z | demand 207.198 (erw:carbon_intensity, read 2026-09-30) | generation 181.819 (erw:carbon_intensity_caiso, read 2026-11-17)
+2025-12-16T14:00:00Z | demand 176.548 (erw:carbon_intensity, read 2026-09-30) | generation 146.409 (erw:carbon_intensity_caiso, read 2026-11-17)
+2025-12-16T15:00:00Z | demand 168.627 (erw:carbon_intensity, read 2026-09-30) | generation 137.855 (erw:carbon_intensity_caiso, read 2026-11-17)
+2025-12-16T16:00:00Z | demand 133.039 (erw:carbon_intensity, read 2026-09-30) | generation 123.834 (erw:carbon_intensity_caiso, read 2026-11-17)
+2025-12-16T17:00:00Z | demand 113.681 (erw:carbon_intensity, read 2026-09-30) | generation 105.495 (erw:carbon_intensity_caiso, read 2026-11-17)
+2025-12-16T18:00:00Z | demand 113.688 (erw:carbon_intensity, read 2026-09-30) | generation 112.125 (erw:carbon_intensity_caiso, read 2026-11-17)
+2025-12-16T19:00:00Z | demand  114.18 (erw:carbon_intensity, read 2026-09-30) | generation 125.545 (erw:carbon_intensity_caiso, read 2026-11-17)
+2025-12-16T20:00:00Z | demand 110.924 (erw:carbon_intensity, read 2026-09-30) | generation 120.893 (erw:carbon_intensity_caiso, read 2026-11-17)
+2025-12-16T21:00:00Z | demand 114.110 (erw:carbon_intensity, read 2026-09-30) | generation 117.464 (erw:carbon_intensity_caiso, read 2026-11-17)
+2025-12-16T22:00:00Z | demand 117.553 (erw:carbon_intensity, read 2026-09-30) | generation 109.227 (erw:carbon_intensity_caiso, read 2026-11-17)
+2025-12-16T23:00:00Z | demand 147.484 (erw:carbon_intensity, read 2026-09-30) | generation 129.574 (erw:carbon_intensity_caiso, read 2026-11-17)
