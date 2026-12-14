@@ -179,6 +179,8 @@ worktree `erw-w2-c906`.
 - 23:16 The three rows' branches combine cleanly (`git merge-tree`, no checkout): C906-1 is inside C906-2, and
   C906-3 merges with either. The thesis branch at `2bfb41bdb`: 166 files against main, none frozen, none under `site/`.
   The whole suite on it started at 23:15 (`runs/c906/full_suite_d.out`).
+- 23:38 The whole suite on the thesis branch (`2bfb41bdb`): 17 failing of 13372, the same 17 names as on main in
+  this folder. Row C906-3 updated with it and the branch's file count.
 
 ## To finish
 

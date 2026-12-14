@@ -3,7 +3,7 @@
 Short bullets, newest first. Times UTC. Model spend: USD 0 (no model API called). One line a step:
 `docs/state/progress_c906.md`. This window lands nothing; its rows are for chain 900.
 
-## Where it stands (23:15 UTC)
+## Where it stands (23:40 UTC)
 
 - **Part A, the gate's Linux find: closed, waiting on chain 900's gate.** Row C906-1, branch
   `wip/c906-private-ready` (main, plus the private path, plus the mend). It replaces C915-1.
@@ -51,6 +51,7 @@ Short bullets, newest first. Times UTC. Model spend: USD 0 (no model API called)
   - a table rebuilt from the warehouse's archive (106 of 734 on the data machine, the LCFS credit price among them) was
     described to the writer by the restore's note instead of what it holds; the run now reads the table's own header.
   - Tests: 1080 pass. The lists were checked again: all nine the same.
+  - The whole suite on the branch: the same 17 failures as main in this folder, none of them the branch's.
 - **For your read (not mended):** the RNG niche's first chart, D3 RINs, falls from 135.9 million in August 2026 to
   16.4 million in September, the newest month of EPA's file. D6 in the same file falls about 8%. The table's own
   header says its latest year is partial and EPA corrects figures. Should a run draw a publisher's newest month when
