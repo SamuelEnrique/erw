@@ -52,6 +52,24 @@ def _n(word):
     return int(word) if word.isdigit() else COUNT[word]
 
 
+# chain 910 (session 23019, the second thirty's n01): "in how many of the last twelve months did it earn less than 3,000 dollars per MW"
+# was given the lowest and the highest month. A level in dollars with above or below is counted; the number must be followed by its
+# currency, so that "over the last 12 months" and "more than 2 hours" are not levels
+LEVEL = re.compile(r"\b(less than|below|under|fewer than|smaller than|more than|above|over|greater than|at least|at most|at or above|at or below)\s+"
+                   r"(?:(?:usd\s*|us\$\s*|\$\s*)(\d[\d,]*(?:\.\d+)?)|(\d[\d,]*(?:\.\d+)?)\s*(?:usd|dollars?|\$))")
+
+
+def _level(question):
+    """(way, level in USD per MW) when the question sets the months against a level in dollars, else None. above and below are strict."""
+    m = LEVEL.search((question or "").lower())
+    if not m:
+        return None
+    w = m.group(1)
+    way = ("at or above" if w in ("at least", "at or above") else "at or below" if w in ("at most", "at or below")
+           else "below" if w in ("less than", "below", "under", "fewer than", "smaller than") else "above")
+    return way, float((m.group(2) or m.group(3)).replace(",", ""))
+
+
 def read_question(question):
     """(grid, duration in hours, strategy, months, what was not named): read from the question's words, or NoData."""
     q = " " + re.sub(r"\s+", " ", re.sub(r"[^a-z0-9 ]+", " ", (question or "").lower())) + " "
@@ -131,6 +149,7 @@ def compute(in_dir=None, question=None):
                      + "; ".join(f"{label(mo)} is held for {days(mo)[0]} of its {days(mo)[1]} days" for mo in short[:6])
                      + "; a month's revenue is the sum over its held days and is not scaled up")
     after = [f"{label(mo)} is held for {days(mo)[0]} of its {days(mo)[1]} days" for mo in sorted(by) if mo > ready[-1]]
+    level = _level(question)
     rows = []
     for mo in want:
         b = by[mo]
@@ -139,13 +158,18 @@ def compute(in_dir=None, question=None):
                      "revenue_energy_usd_per_mw": b["revenue_energy_usd_per_mw"][0] if "revenue_energy_usd_per_mw" in b else None,
                      "revenue_ancillary_usd_per_mw": b["revenue_ancillary_usd_per_mw"][0] if "revenue_ancillary_usd_per_mw" in b else None,
                      "days_held": days(mo)[0], "days_in_month": days(mo)[1], "table": TABLES[0], "read": max(v[1] for v in b.values())})
+    if level:      # the level and its direction are in every row, so the card's Python file counts from the CSV alone
+        for r in rows:
+            r["way"], r["level_usd_per_mw"] = level
     said = (" (" + "; ".join(unsaid) + ")") if unsaid else ""
     lines = [table_line(t, in_dir) for t in TABLES]
     for x in lines:      # the register names both grids' operators for this table; the rows read rest on one grid's prices, and the revenue is the ERW's model
         x["publisher"] = f"{grid_name} (prices; the revenue is modeled by the ERW)"
     return rows, {"tables": lines, "grid": grid_name, "hub_words": hub_words, "strategy": strat, "duration": dur,
                   "unsaid": unsaid, "after": after,
-                  "asks": (f"What did a modeled {dur}-hour battery at {hub_words} earn per MW of rated power, {STRATEGIES[strat][0]}, in each of the "
+                  "asks": (f"In how many of the {months} whole months from {label(want[0])} to {label(want[-1])} did a modeled {dur}-hour battery at "
+                           f"{hub_words} earn {level[0]} USD {fmt(level[1], 0)} per MW of rated power, {STRATEGIES[strat][0]}?{said}" if level else
+                           f"What did a modeled {dur}-hour battery at {hub_words} earn per MW of rated power, {STRATEGIES[strat][0]}, in each of the "
                            f"{months} whole months from {label(want[0])} to {label(want[-1])}, and how far was the lowest month below the highest?{said}")}
 
 
@@ -160,6 +184,10 @@ def numbers(rows):
          "low_month": lo["month"], "low_usd_per_mw": round(lo["revenue_total_usd_per_mw"], 4), "gap_usd_per_mw": round(gap, 4),
          "low_below_high_pct": round(gap / hi["revenue_total_usd_per_mw"] * 100, 6) if hi["revenue_total_usd_per_mw"] > 0 else None,
          "sum_usd_per_mw": round(total, 4), "mean_usd_per_mw": round(total / len(rs), 4)}
+    if rs[0].get("level_usd_per_mw") is not None:      # session 23019: the months against a level named
+        lv, way = float(rs[0]["level_usd_per_mw"]), rs[0]["way"]
+        hit = {"above": lambda x: x > lv, "below": lambda x: x < lv, "at or above": lambda x: x >= lv, "at or below": lambda x: x <= lv}[way]
+        n["level_usd_per_mw"], n["months_counted"] = lv, sum(1 for r in rs if hit(r["revenue_total_usd_per_mw"]))
     for r in rs:      # each month's own figure, as the card's paragraph and chart print it
         n["usd_per_mw_" + r["month"]] = round(r["revenue_total_usd_per_mw"], 4)
     return n
@@ -171,6 +199,14 @@ def card(rows, meta, n):
     sub = (f"A modeled {dur}-hour battery at {meta['hub_words']} earned between USD {fmt(n['low_usd_per_mw'], 0)} per MW ({label(n['low_month'])}) and "
            f"USD {fmt(n['high_usd_per_mw'], 0)} per MW ({label(n['high_month'])}) a month from {label(n['first_month'])} to {label(n['last_month'])}, "
            f"{STRATEGIES[strat][0]}: the lowest month was USD {fmt(n['gap_usd_per_mw'], 0)} per MW below the highest")
+    if "months_counted" in n:      # session 23019: the count first, with the months it counts when they are few
+        lv, way = n["level_usd_per_mw"], rs[0]["way"]
+        hit = {"above": lambda x: x > lv, "below": lambda x: x < lv, "at or above": lambda x: x >= lv, "at or below": lambda x: x <= lv}[way]
+        which = [r for r in rs if hit(r["revenue_total_usd_per_mw"])]
+        named = (": " + ", ".join(f"{label(r['month'])} (USD {fmt(n['usd_per_mw_' + r['month']], 0)})" for r in which)) if 0 < len(which) <= 6 else ""
+        sub = (f"A modeled {dur}-hour battery at {meta['hub_words']} earned {way} USD {fmt(lv, 0)} per MW in {n['months_counted']} of the "
+               f"{n['months']} months from {label(n['first_month'])} to {label(n['last_month'])}, {STRATEGIES[strat][0]}{named}; the lowest month was USD "
+               f"{fmt(n['low_usd_per_mw'], 0)} per MW and the highest USD {fmt(n['high_usd_per_mw'], 0)}")
     each = "; ".join(f"{label(r['month'])} {fmt(n['usd_per_mw_' + r['month']], 0)}" for r in rs)
     pct = f" (a gap of {fmt(n['low_below_high_pct'], 1)} percent of the highest month)" if n["low_below_high_pct"] is not None else ""
     why = (f"Modeled, not measured: the ERW's battery revenue model (battery_stack_monthly, variable {strat}_{dur}h_revenue_total_usd_per_mw; "
@@ -217,6 +253,11 @@ print("sum_usd_per_mw=%%.4f" %% v.sum())
 print("mean_usd_per_mw=%%.4f" %% v.mean())
 for m, x in zip(d["month"], v):
     print("usd_per_mw_%%s=%%.4f" %% (m, x))
+if "level_usd_per_mw" in d.columns:      # the question set the months against a level
+    lv, way = float(d["level_usd_per_mw"].iloc[0]), d["way"].iloc[0]
+    hit = {"above": v > lv, "below": v < lv, "at or above": v >= lv, "at or below": v <= lv}[way]
+    print("level_usd_per_mw=%%.4f" %% lv)
+    print("months_counted=%%d" %% hit.sum())
 ''' % CSV_NAME
 
 
@@ -248,3 +289,7 @@ def stata(nhead):
 
 
 SOURCE_PATH = os.path.abspath(__file__)
+
+
+# chain 910 (session 23019): conditions of the engine's list that this answer reads since it counts months against a level
+CONDITIONS_READ = (r"at least \d[\d,]*", r"(?:greater|smaller) than")

@@ -1,0 +1,9 @@
+# Chain 910 (session 23019): the second thirty's questions the second batch is for, and neighbours of each written before the mends were run
+How many MWh of solar did CAISO curtail in each month of 2025?
+How many MWh of wind and solar did CAISO curtail in 2025?
+In how many of the last twelve months did a 2-hour battery in ERCOT earn less than 3,000 dollars per MW?
+In how many of the last twelve months did a 4-hour battery in CAISO earn at least 5,000 dollars per MW on the day-ahead schedule?
+What did a 2-hour battery in ERCOT earn per MW in each of the last twelve months, and how far was the lowest month below the highest?
+What share of the solar projects that entered CAISO's interconnection queue in 2019 have reached operation?
+Of the projects that entered ERCOT's interconnection queue in 2018 and have left it, what share reached operation?
+Of the projects that have left ERCOT's interconnection queue, what share reached operation and what share withdrew?

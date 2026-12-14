@@ -28,7 +28,7 @@
    "subject": "storage",
    "expect": "answer",
    "question": "How much battery storage capacity came online in Texas in 2025?",
-   "seconds": 0.9
+   "seconds": 0.8
   },
   {
    "outcome": "answered",
@@ -51,7 +51,7 @@
    "subject": "storage",
    "expect": "answer",
    "question": "What was the most ERCOT's batteries discharged in a single hour in July 2026?",
-   "seconds": 6.8
+   "seconds": 6.7
   },
   {
    "outcome": "answered",
@@ -95,7 +95,7 @@
    "subject": "storage",
    "expect": "answer",
    "question": "How much natural gas was in underground storage in the Lower 48 in the latest week reported?",
-   "seconds": 0.7
+   "seconds": 0.6
   },
   {
    "outcome": "answered",
@@ -115,7 +115,7 @@
    "subject": "storage",
    "expect": "answer",
    "question": "How many megawatts of batteries were added in Arizona in 2024?",
-   "seconds": 0.8
+   "seconds": 0.7
   },
   {
    "outcome": "answered",
@@ -139,7 +139,7 @@
    "subject": "storage",
    "expect": "answer",
    "question": "How did US working gas in storage compare with the five-year average in the latest week?",
-   "seconds": 0.7
+   "seconds": 0.6
   },
   {
    "outcome": "refused",
@@ -171,7 +171,7 @@
    "subject": "storage",
    "expect": "answer",
    "question": "How much battery capacity was added in California in 2023?",
-   "seconds": 0.9
+   "seconds": 0.7
   },
   {
    "outcome": "answered",
@@ -194,7 +194,7 @@
    "subject": "storage",
    "expect": "answer",
    "question": "What was the average hourly charging of ERCOT's battery fleet in July 2026?",
-   "seconds": 6.8
+   "seconds": 6.9
   },
   {
    "outcome": "answered",

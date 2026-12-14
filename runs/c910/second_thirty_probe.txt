@@ -1,0 +1,9 @@
+# Chain 910 (session 23019): the second thirty's questions this batch of mends is for, and neighbours of each written before the mends were run
+How much liquefied natural gas did the United States export in 2025, against 2024?
+How much liquefied natural gas did the United States export in 2025, against 2022?
+Which county in Texas has the most battery storage operating?
+How many MW of battery storage were operating in Texas in the latest month?
+What was the average day-ahead price at CAISO's NP15 hub in 2025, against SP15?
+In how many hours of 2025 was the day-ahead price at CAISO's SP15 hub below zero, against NP15 and against ZP26?
+How many MW of battery storage were operating in ERCOT at the end of each of the last three years, against CAISO?
+How many MW of battery storage were operating in ERCOT at the end of 2025, against the United States?
