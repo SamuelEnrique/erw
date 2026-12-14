@@ -1,6 +1,6 @@
 # The private battery run: what a battery saves a customer, on the reader's own terms and meter (`erw.private.run_battery`)
 
-Energy Research Warehouse (ERW). Written by session 24004 (chain 915, 14 December 2026). This is one of the three runs of the private data path. The path itself (the workspace, the typing of a reader's files, the seal that keeps a run on the machine, the tests that hold it) is in [`private_data.md`](private_data.md), and every rule there holds here. This note says only what this run adds: where each of the tool's nine numbers comes from, and what is refused.
+Energy Research Warehouse (ERW). Written by session 24004 (chain 915, 14 December 2026). This is one of the four runs of the private data path. The path itself (the workspace, the typing of a reader's files, the seal that keeps a run on the machine, the tests that hold it) is in [`private_data.md`](private_data.md), and every rule there holds here. This note says only what this run adds: where each of the tool's nine numbers comes from, and what is refused.
 
 **No private figure is in this note.** The tests read fixtures (`package/tests/fixtures/private/`): invented, named as fixtures. No figure of a fixture's answer is quoted here.
 

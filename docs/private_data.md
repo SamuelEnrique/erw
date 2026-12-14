@@ -79,7 +79,7 @@ python -m erw.private check my_file.csv
 
 ```
 python -m erw.private add bills.csv --label home --kind bills --state TX
-python -m erw.private add usage.csv --label home --kind meter --tz America/Chicago
+python -m erw.private add usage.csv --label home --kind meter --tz America/Chicago --state TX
 python -m erw.private add plan.csv  --label home --kind terms
 python -m erw.private add contract.csv --label site1 --kind terms --state TX
 ```
@@ -93,9 +93,12 @@ A refusal may quote the cell that did not fit. That is a value of yours on your 
 ```
 python -m erw.private pull eia_retail_electricity_prices
 python -m erw.private pull ercot_peak_premium_monthly
+python -m erw.private pull ercot_all_hub_prices_history --start 2026-01-01
 ```
 
 The first is the retail side for every state. The second is the wholesale side, held for Texas only (see "What it cannot do yet"). `pull` reads from wherever your `erw` package reads ([`package/README.md`](../package/README.md), "Where the tables come from"); add `--backend live` or `--backend redivis` to choose. If the table is not where the package looked, the command says so and copies nothing: name the other backend. On a machine that already has the table as a file, `--from-file PATH` places that copy and opens no connection.
+
+The third is for the meter run only: ERCOT's hub prices by 15-minute interval. It is a long table, so name the first day of your meter with `--start` and do not copy it whole. On 14 December 2026 the live set does not hold it and no released Redivis version does: it is read on a machine that holds the warehouse's files (see "What it cannot do yet").
 
 What this step tells the other side: that your machine asked for a named public table. It takes a table's name (and a first and a last date, if you type `--start` or `--end`) and nothing else, and it never opens your `private` folder. It copies only a table whose license is public.
 
@@ -105,9 +108,10 @@ What this step tells the other side: that your machine asked for a named public 
 python -m erw.private bills --label home
 python -m erw.private battery --label home --battery-kw 5 --battery-kwh 13.5
 python -m erw.private load --label site1
+python -m erw.private meter --label home
 ```
 
-`bills` sets each bill beside the state's average retail price for the sector (`--sector RES`, `COM`, `IND` or `ALL`) and, in Texas, beside the wholesale price at ERCOT's hub average (`--hub ercot:HB_NORTH` for another hub). `battery` runs the ERW's customer battery arithmetic with your terms and your meter's peak in place of the fields a visitor types; the two sizes in the example line are placeholders for the battery you are asking about, and you can write them in the terms file instead. `load` takes a contract for energy (the terms `contract_price`, `contract_share` and `contract_mw`, typed with `--state TX`) and sets a flat load's last twelve whole months at ERCOT's hub price beside the same months with that share of the energy at the contract's price; `--mw`, `--price` and `--share`, typed for a run, take the place of the file's terms for that run.
+`bills` sets each bill beside the state's average retail price for the sector (`--sector RES`, `COM`, `IND` or `ALL`) and, in Texas, beside the wholesale price at ERCOT's hub average (`--hub ercot:HB_NORTH` for another hub). `battery` runs the ERW's customer battery arithmetic with your terms and your meter's peak in place of the fields a visitor types; the two sizes in the example line are placeholders for the battery you are asking about, and you can write them in the terms file instead. `load` takes a contract for energy (the terms `contract_price`, `contract_share` and `contract_mw`, typed with `--state TX`) and sets a flat load's last twelve whole months at ERCOT's hub price beside the same months with that share of the energy at the contract's price; `--mw`, `--price` and `--share`, typed for a run, take the place of the file's terms for that run. `meter` prices each interval of your meter at ERCOT's hub price for that interval and sets the sum beside the same energy spread evenly over the same intervals; the meter must be typed with `--state TX`, and an interval the price table does not hold whole is counted and left out.
 
 Each run prints its answer and writes a folder under `runs` in the workspace:
 
@@ -147,4 +151,5 @@ Everything is in the one folder. `python -m erw.private list` says what it holds
 - **Wholesale outside Texas.** The ERW's monthly hub prices for the other grids are not under a public license on 14 December 2026, and a private run reads public tables only. For another state the wholesale columns are empty and the answer says so. The retail side works for every state.
 - **A real utility download.** The Green Button reader is tested on a fixture made for the tests, not yet on a real utility's file. If yours is refused, the two-column form always works.
 - Bills with energy sent back to the grid, bills split across several rates, gas, and PDFs.
-- A large load that turns off or moves its energy. The load run is a flat load's, and Texas only.
+- A large load that turns off or moves its energy in answer to the price. The load run is a flat load's, and Texas only.
+- **The meter run on the real price table.** It has been made on a fixture only: the laptop that wrote it could not read `ercot_all_hub_prices_history`. Interval prices outside Texas are not under a public license.

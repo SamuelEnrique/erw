@@ -12,16 +12,16 @@ Energy Research Warehouse (ERW). Kept current; newest state first. Sessions 2400
 
 ## What was built
 
-- **`package/src/erw/private/`**, ten files, on top of row 77's own-file check (`erw/ownfile.py`):
+- **`package/src/erw/private/`**, eleven files, on top of row 77's own-file check (`erw/ownfile.py`):
   - `workspace.py`: one folder outside any repository and any synced folder (refused inside either, at `init` and at every later call).
   - `intake.py`, `shapes.py`: a reader's bills, meter intervals and terms typed as `series`; a file already in a standard shape (`series`, `entities`, `events`) checked and stamped. Every row: `source`, `retrieved_at`, `x_license` = `private`.
   - `public.py`: `pull`, the one step with a connection. A table's name and nothing else; public tables only; never opens the private folder.
-  - `run.py`, `load.py`: three sealed runs. Bills beside the state's retail price and, in Texas, ERCOT's hub price. The customer battery tool's arithmetic on the reader's terms and meter. A flat load's last twelve whole months at the hub beside the reader's contract (the Datacenters page's contract arithmetic).
+  - `run.py`, `load.py`, `meter.py`: four sealed runs. The fourth (session 24006): a meter's intervals at ERCOT's hub price for each 15-minute interval, beside the same energy spread evenly. Bills beside the state's retail price and, in Texas, ERCOT's hub price. The customer battery tool's arithmetic on the reader's terms and meter. A flat load's last twelve whole months at the hub beside the reader's contract (the Datacenters page's contract arithmetic).
   - `replication.py`: the Python and Stata files each run writes beside its answer and CSVs.
   - `seal.py`: an audit hook. While a run is open, a connection, a second program, a write outside the workspace (the registry and the system log included) or a call through `ctypes` raises before it happens.
   - `__main__.py`: `python -m erw.private init | check | add | pull | bills | battery | load | list`.
-- **Tests**: `package/tests/test_private_intake.py`, `test_private_seal.py`, `test_private_run.py`, `test_private_load.py`: 140 tests, 139 pass, 1 skipped on Windows (a symbolic link this account may not make; a junction stands in for it there). `tests/test_session24003_private.py` runs them in the gate (7 tests).
-- **Fixtures**: `package/tests/fixtures/private/`, nine CSV files and their maker, each named `fixture_...` and saying so in its first line. Invented, not data.
+- **Tests**: `package/tests/test_private_intake.py`, `test_private_seal.py`, `test_private_run.py`, `test_private_load.py`, `test_private_meter.py`: 156 tests, 155 pass, 1 skipped on Windows (a symbolic link this account may not make; a junction stands in for it there). `tests/test_session24003_private.py` runs them in the gate (7 tests).
+- **Fixtures**: `package/tests/fixtures/private/`, ten CSV files and their maker, each named `fixture_...` and saying so in its first line. Invented, not data.
 - **Documents**: `docs/private_data.md` (how to), `docs/methods/private_data.md` (every rule), `docs/methods/private_data_battery.md` (the battery run, apart, because a reviewer can open any note whose name does not shut it), the review page, a section of `package/README.md`.
 
 ## Decisions made without asking
@@ -37,6 +37,7 @@ Energy Research Warehouse (ERW). Kept current; newest state first. Sessions 2400
 
 ## Not done, and why
 
+- **The meter run has not read the real interval table.** `ercot_all_hub_prices_history` is public, but it is not in the live set or a released Redivis version, and this laptop holds no copy: `pull` with `--backend redivis` answered that it knows no such table. The run is tested on a fixture written from the table's variables file. Its first real run is on a machine that holds the warehouse's files.
 - **Stata was not run.** There is none on this laptop. Each `.do` file says so in its first lines. The bills file was proofread and one fault mended (it computed in single precision against asserts of five decimals).
 - **No Linux run.** The symbolic-link test is skipped on this Windows account; the gate's Linux is the first to run it.
 - **No real utility export was read**, and no real bill. The Green Button reader is tested on two made-up layouts.

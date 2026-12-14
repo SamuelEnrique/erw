@@ -182,6 +182,7 @@ python -m erw.private add bills.csv --label home --kind bills --state TX
 python -m erw.private pull eia_retail_electricity_prices           # the one step with a connection: a table's name, nothing else
 python -m erw.private bills --label home                           # sealed: no connection, no write outside the folder
 python -m erw.private load --label site1                           # a flat load at the hub beside your contract; sealed
+python -m erw.private meter --label home                           # your meter's intervals at the hub's 15-minute price; sealed
 ```
 
 Three steps are kept apart: `add` reads your file and opens no connection; `pull` copies a public table and never

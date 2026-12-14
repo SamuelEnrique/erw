@@ -40,11 +40,11 @@ What you should see:
 
 ## What was built
 
-- `package/src/erw/private/`, ten files: the workspace, the typing, the check for entities and events, the copy of public tables, the three runs (bills, battery, load), the replication files, the seal, the command line.
+- `package/src/erw/private/`, eleven files: the workspace, the typing, the check for entities and events, the copy of public tables, the four runs (bills, battery, load, meter), the replication files, the seal, the command line.
 - Three steps kept apart. `add` opens no connection. `pull` takes a table's name and never opens your rows. A run is sealed.
 - The seal stops, before it happens: a connection, a second program, a write outside the workspace (the Windows registry included), a call into a library through `ctypes`.
 - A bills or terms file saved from a spreadsheet is read as it is saved: empty columns to the right and empty rows at the end are passed over. Dates must be `2026-09-01` and numbers plain; anything else is refused with its line and what to write.
-- Tests: 140 in the four files `package/tests/test_private_*.py` (139 pass, 1 skipped on Windows: a symbolic link this account may not make; a Windows junction stands in for it there). `tests/test_session24003_private.py` runs them inside the landing gate.
+- Tests: 156 in the five files `package/tests/test_private_*.py` (155 pass, 1 skipped on Windows: a symbolic link this account may not make; a Windows junction stands in for it there). `tests/test_session24003_private.py` runs them inside the landing gate.
 - Fixtures: `package/tests/fixtures/private/`, every file named `fixture_...` and saying so. A test fails if a figure of a fixture's answer appears in a document.
 
 ## For your read
@@ -53,19 +53,21 @@ What you should see:
 - **Wholesale is Texas only.** The first plan named `cost_of_power_monthly`; it is "license needed", as are the all-grid hub tables. The only public monthly wholesale price is ERCOT's (`ercot_peak_premium_monthly`). For other states the column is empty and says why.
 - **The retail comparison is against a state average.** The answer says each time that a difference is not an overcharge or a saving.
 - **The load run** is the Datacenters page's contract arithmetic: a flat load's last twelve whole months at ERCOT's hub price, beside the same months with a share of the energy at your contract's price. Texas only. A missing price or share is refused; only the size falls back, to the page's 100 MW, and the answer says so. One price stands for all twelve months.
+- **The meter run** (added at 12:46 UTC) prices each interval of your meter at ERCOT's hub price for that 15-minute interval, and sets the sum beside the same energy spread evenly. Texas only. An interval the price table does not hold whole is counted and left out. **It has run on a fixture only:** the table it reads (`ercot_all_hub_prices_history`, public) is not in the live set or a released Redivis version, and this laptop holds no copy. Its first run on the real table is on a machine that holds the warehouse's files.
 - **The battery run** is the customer battery tool's arithmetic with your terms and your meter's peak. A missing rate or size is refused; only the tool's own three starting values (4 hours, 21 days, 86 percent) can fall back, and the answer marks each.
 - **Two notes, not one.** Every file in `docs/methods` becomes a page a reviewer can open unless its name shuts it. So the path's note names no battery, and the battery run has `private_data_battery.md`, which the name shuts. A test holds both.
 - **One new address after landing:** `/data/methods/private_data`. No page links to it.
 - **Stata files are written, not run.** No Stata on this laptop. Each file says so.
 - **The utility download reader (Green Button) has not read a real export.** Only a fixture. Your first real file is its first test; the two-column form is the fallback.
 - **Run on Windows only.** The gate's Linux will be the first to run the symbolic-link case.
-- **The whole suite did not finish on this laptop.** Claude Code stopped it for low memory with 17 of 46 processes ended, all OK (5,180 tests). It was not started again. In its place: the package's 140 tests, the gate's own test, and the 60 modules that read the method notes, the reviewer rule, the site's file lists and the landing files, all OK on the branch. The rest is the gate's to run when window 1 lands the row.
+- **The whole suite did not finish on this laptop.** Claude Code stopped it for low memory with 17 of 46 processes ended, all OK (5,180 tests). It was not started again. In its place: the package's tests, the gate's own test, and the 60 modules that read the method notes, the reviewer rule, the site's file lists and the landing files, all OK on the branch. The rest is the gate's to run when window 1 lands the row.
 - **The landing row is C915-1**, the last section of `docs/state/landing_request_window1.md` on the branch.
 - **One figure of fact in the how-to:** on 14 December 2026 the retail table's last month is September 2026 (read from the table).
 
 ## Not done
 
-- A large load that turns off or moves its energy. The load run is a flat load's: the public monthly table holds means, not hours.
+- A large load that turns off or moves its energy in answer to the price. The load run is a flat load's; the meter run prices what a meter recorded.
+- The meter run on the real interval table (see above).
 - Bills with energy sent back to the grid, bills split across rates, gas, PDFs.
 - A refusal by the validator, the uploader and the loader of any file whose header says `License: private` (a second lock; question 3).
 - `docs/methods/packages.md` and `package/llms.txt` do not name `erw.private` yet (the first is the three packages' one specification; the second is generated).

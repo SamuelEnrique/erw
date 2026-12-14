@@ -20,7 +20,8 @@ import unittest
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PRIVATE = os.path.join(ROOT, "package", "src", "erw", "private")
-FILES = ["test_private_intake.py", "test_private_seal.py", "test_private_run.py", "test_private_load.py"]
+FILES = ["test_private_intake.py", "test_private_seal.py", "test_private_run.py", "test_private_load.py",
+         "test_private_meter.py"]
 
 
 def src(*parts):
@@ -44,7 +45,7 @@ class ThePackagesOwnTests(unittest.TestCase):
         self.assertEqual(r.returncode, 0, (r.stdout + r.stderr)[-6000:])
         counted = re.search(r"(\d+) passed", r.stdout)
         self.assertIsNotNone(counted, r.stdout[-2000:])
-        self.assertGreaterEqual(int(counted.group(1)), 132)
+        self.assertGreaterEqual(int(counted.group(1)), 148)
         self.assertNotIn("failed", r.stdout.splitlines()[-1])
 
 
@@ -81,6 +82,8 @@ class TheSource(unittest.TestCase):
             self.assertIn("with sealed(ws.root):", body, name)
         load = src("package", "src", "erw", "private", "load.py")
         self.assertIn("with sealed(ws.root):", load.split("def run_load(", 1)[1].split("\ndef ", 1)[0])
+        meter = src("package", "src", "erw", "private", "meter.py")
+        self.assertIn("with sealed(ws.root):", meter.split("def run_meter(", 1)[1].split("\ndef ", 1)[0])
         public = src("package", "src", "erw", "private", "public.py")
         head = public.split("def pull(", 1)[1].split("import erw", 1)[0]
         self.assertIn("if is_sealed():", head)

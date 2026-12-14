@@ -6,7 +6,7 @@ Energy Research Warehouse (ERW). Written by session 24004 (chain 915, 14 Decembe
 
 **It is not a page.** Nothing here is on the site. It is code a reader runs on their own machine: `python -m erw.private`, or `from erw.private import ...`.
 
-This note covers the workspace, the typing, the public side, the bills run, the load run and the seal. The package's third run, on a rate plan's terms and a meter's intervals, has a note of its own.
+This note covers the workspace, the typing, the public side, the bills run, the load run, the meter run and the seal. The package's fourth run, on a rate plan's terms and a meter's peak, has a note of its own.
 
 ## 1. Three steps, kept apart
 
@@ -14,7 +14,7 @@ This note covers the workspace, the typing, the public side, the bills run, the 
 |---|---|---|---|
 | `add` | one file of the reader's | one typed table in `private/` | none |
 | `pull` | a table's name, and a first and last date if the reader types them | one copy of a public ERW table in `public/` | yes, unless `--from-file` |
-| a run (`bills`, `load`, and the third run) | `private/` and `public/` | one new folder in `runs/` | none: sealed (section 6) |
+| a run (`bills`, `load`, `meter`, and the fourth run) | `private/` and `public/` | one new folder in `runs/` | none: sealed (section 6) |
 
 The design rests on that separation. The one step with a connection takes a table's name, at most two dates (each checked to be a date) and nothing else, never opens `private/`, and refuses to start while a run is open. The steps that read the reader's rows open no connection. So no private value can reach a request, by accident or by a fault in the code: the code that sends and the code that reads private rows are never the same code, and a test reads the source to hold that (section 7).
 
@@ -67,7 +67,7 @@ The second list is a list of names. A sync program under another name, a network
 
 | Rule | Why |
 |---|---|
-| A term is one of a fixed list (`erw.private.TERMS`): energy rates, the demand charge, the fixed charge, the peak's hours and days, a contract's price, share and power, and the terms the third run reads | a free-text term could not be read by a run, and could hold anything |
+| A term is one of a fixed list (`erw.private.TERMS`): energy rates, the demand charge, the fixed charge, the peak's hours and days, a contract's price, share and power, and the terms the fourth run reads | a free-text term could not be read by a run, and could hold anything |
 | Each term is written in a unit of its list and converted exactly: cents per kWh and USD per MWh to USD per kWh; kW and kWh to MW and MWh; USD a month as USD; days as a count | the standard's closed list of units |
 | `ts_utc` is the date the term holds from. A later value takes a later date; the same term twice from one date is refused | a run reads the terms in force on a day |
 
@@ -97,16 +97,18 @@ A `source_url` that is given must still be `http` or `https`: a path on the read
 
 The standard has no entity type for a customer's own site. A reader's `entities` file uses the types the standard has (`plant`, `data_center`, `company` and the rest); a site with none of them is carried by its label in the `series` tables. A new type is a change to the standard and is not made here.
 
-## 5. The public side, the bills run and the load run
+## 5. The public side, the bills run, the load run and the meter run
 
 ### Which tables a run reads
 
-`pull` copies a table only when `erw.license(table)` gives the verdict `public`. On 14 December 2026 the runs read two, the bills run both and the load run the second:
+`pull` copies a table only when `erw.license(table)` gives the verdict `public`. On 14 December 2026 the runs read three: the bills run the first two, the load run the second, the meter run the third.
 
 | Side | Table | The row read | License verdict |
 |---|---|---|---|
 | Retail | `eia_retail_electricity_prices` ([note](eia_retail_electricity_prices.md)) | `eia:retail_price:<state>:<sector>`, `retail_price`, USD/MWh, a month. Sector `RES`, `COM`, `IND` or `ALL` | public |
 | Wholesale, Texas only | `ercot_peak_premium_monthly` ([note](ercot_peak_premium.md)) | `ercot:HB_HUBAVG` (or another ERCOT hub the reader names), `all_mean`: the plain mean of the month's 15-minute real-time settlement point prices, USD/MWh; and `n_intervals`, the count behind it | public |
+
+| Wholesale by interval, Texas only | `ercot_all_hub_prices_history` | `ercot:HB_HUBAVG` (or another ERCOT hub the reader names), `spp_rtm`: ERCOT's real-time settlement point price at the hub for one 15-minute interval, USD/MWh | public |
 
 **For a place outside Texas the wholesale columns are empty, and the answer says why.** The ERW's tables of monthly hub prices for the other grids carry the verdict `license needed` on this date, and a private run does not read a table that is not public. No price is borrowed from another place. A new place is one line in `erw.private.run.WHOLESALE` once a public table holds its price.
 
@@ -170,6 +172,35 @@ What the answer says the figures are not: the wholesale energy at a hub and noth
 
 The run's folder holds `answer.txt`, `load_inputs.csv` (the three numbers with where each came from), `load_months.csv`, `load_figures.csv`, the reader's terms and the public rows used, `run.json`, `replicate.py` and `replicate.do`. Dollar figures here reach the millions, so this replication compares to one part in a million (and to 0.000001 for a figure below 1).
 
+### The meter run
+
+`run_meter` (`python -m erw.private meter`) sets the reader's own meter intervals beside the hub's price, interval by interval. The bills run and the load run read a month's mean; this run reads the intervals themselves, from `ercot_all_hub_prices_history`.
+
+| Figure | Rule |
+|---|---|
+| The energy of a meter interval | as typed, in MWh |
+| The price of a meter interval | the plain mean of the hub's 15-minute prices inside it: one for a meter of 15 minutes, two for 30, four for an hour. Only when the copy holds every one of them |
+| Its cost at the hub | its energy times that price |
+| The meter's own price | the costs summed, over the energy summed: the energy-weighted price, USD/MWh |
+| The plain mean of the hub's price | the mean of the intervals' prices, each interval once |
+| The same energy spread evenly | the plain mean times the energy, USD; and the cost at the hub less it |
+| The meter's price less the plain mean | what the shape of the reader's use adds or takes away at the hub, USD/MWh |
+
+| Rule | Why |
+|---|---|
+| A meter interval without every price inside it is not priced. It is counted, named by month in the answer, and left out of every sum but two: the count of intervals and the energy of all intervals | nothing is estimated, and a price is not carried from a neighbouring interval |
+| The month of an interval is the month of its start on the grid's clock (`America/Chicago`) | the months of the monthly table are that clock's |
+| Within a meter interval longer than 15 minutes, the energy is taken as even across the price intervals inside it | the meter says no more |
+| Only the one hub's rows of the meter's span are read from the copy, in pieces | the table held 3,141,072 rows on 12 December 2026 (`warehouse/metadata/coverage.csv`); a reader pulls it from the meter's first day (`pull ercot_all_hub_prices_history --start 2026-01-01`), not whole |
+| A copy in another unit and a price held twice for one interval are refused; a row without a number is an interval not held | as for the monthly copies: nothing is converted and nothing is chosen |
+| The place is the state the meter was typed with (`--state`). Texas only (`erw.private.meter.INTERVAL`); another place is refused with the reason, and no price is borrowed | no other grid's interval prices are under a public license on this date |
+
+What the answer says the figures are not: the wholesale energy at a hub and nothing else (no delivery, ancillary service or uplift charges, capacity charge, retailer's margin or taxes), so not what a retail plan charges and not a bill; a trading hub's price, not a load zone's and not the meter's own point on the grid; intervals that have passed. A difference between the two prices is a difference, not a gain or a loss the reader would have had.
+
+The run's folder holds `answer.txt`, `meter_intervals.csv` (each interval with its start on the grid's clock, its energy, price and cost), `meter_months.csv`, `meter_figures.csv`, the reader's meter rows and the public rows used, `run.json`, `replicate.py` and `replicate.do`. The replication prices every interval again and compares each figure; it reads an interval's month from the run's own file and checks that the local start written there is the same moment as the UTC start.
+
+**Where the table can be read, on 14 December 2026.** `ercot_all_hub_prices_history` is public, but the live set does not hold it and no released Redivis version does: `pull` reads it on a machine that holds the warehouse's files, or from a copy of that file (`--from-file`). On the laptop that wrote this run the table could not be read, so the run has been made on a fixture written from the table's variables file (`warehouse/metadata/variables/ercot_all_hub_prices_history.yaml`) and not yet on the table itself.
+
 ## 6. The seal
 
 Each run happens inside `erw.private.sealed(workspace)`. While it is open, four things raise `PrivateRunLeak` before they happen, and the run stops:
@@ -204,6 +235,7 @@ The wall the code cannot touch is the machine's own: **switch the network off, t
 | `test_private_seal.py`, the source | any module of `erw.private` imports something outside the standard library and pandas, other than `public.py` importing `erw` for its readers; or names `urllib`, `requests`, `http.client`, a socket call or `subprocess` outside the seal's own list of events |
 | `test_private_intake.py` | a workspace is made inside a repository or a synced folder; a typed row lacks `source`, `retrieved_at` or the license; the reader's file name, folder, an export's account lines or a refused column's values appear in any file of the workspace or in the log; a misfit is typed instead of refused; in a clone, a typed table fails the warehouse's validator |
 | `test_private_load.py` | a figure of the load run differs from the calculation by hand written in the test, or from the page's own two lines of arithmetic; a month held in part is used, or a span with a month missing is shortened; a term dated after the twelve months is used; a missing price or share is assumed; a place without a public wholesale table gets a figure; a run made to leak does not fail; its replication does not reproduce every figure |
+| `test_private_meter.py` | a figure of the meter run differs from the calculation by hand written in the test; an interval without every price inside it is priced or filled; a month is not the grid's clock's; a copy in another unit, a price held twice, a copy without the meter's days, a place without a public interval table or a meter typed without a state is not refused; a row of another hub or of the day-ahead market is read; the run leaks; the replication file does not reproduce every figure, or still passes after a figure is changed |
 | `test_private_run.py` | a figure differs from the calculation by hand written in the test; a month not held, or held in part, is filled; a place without a public wholesale table gets a wholesale figure; the answer holds a word of advice; a replication file does not reproduce every figure, or still passes after a figure is changed by hand; a document quotes a figure of a fixture's answer |
 
 The limits of the proof are the seal's (section 6): the tests show what this code does, on Python's own account of it. They do not show what other software on the machine does.
@@ -229,5 +261,6 @@ The folder can be copied elsewhere and reproduced alone: the replication reads o
 - The Green Button reader was written without a real export at hand and is tested against a fixture made for the tests. It has not yet read a real utility's export; one that differs is refused in words, and nothing is typed from it.
 - One wholesale place (section 5). No capacity, delivery or tax component is set beside a bill: the ERW holds none of them by place under a public license.
 - A bill with energy sent back to the grid, a bill split into several rates, gas, and a meter in a unit other than kWh or kW are not read.
-- The load run is a flat load's. A load that turns off or moves its energy, as the Datacenters page also models, is not built here: it needs hourly prices, and the public monthly table holds means.
+- The load run is a flat load's, and the meter run prices the energy a meter recorded. A load that turns off or moves its energy in answer to the price, as the Datacenters page also models, is not built here.
+- The meter run has not yet been made on the real interval table (section 5, "The meter run").
 - The warehouse's own gates do not yet know the license `private`. A typed table should never reach them, and the workspace's place rules are what keeps it away; a refusal by the validator, the uploader and the loader of any file whose header says `License: private` would be a second lock and is not built.
