@@ -1,7 +1,8 @@
 """Chain 900, part D (session 21013): SPP's wind curtailment against its market monitor, year by year.
 
 Reads spp_curtailment_daily (warehouse/output) and, when given, one of SPP's monthly VER files saved by hand
-(runs/c900/spp_raw/m202503.csv, requested once on 14 December 2026 from
+(runs/c900/spp_raw/m202503.csv on the data machine only, never in the repository: SPP's terms are on the license
+record as needing written permission; requested once on 14 December 2026 from
 https://portal.spp.org/file-browser-api/download/ver-curtailments?path=/2025/03/VER-Curtailments-MONTHLY-202503.csv),
 and prints: the yearly average MW of redispatch and manual curtailment and of "curtailed for energy", beside the market
 monitor's figures (SPP MMU, State of the Market 2025, runs/c601/spp_mmu_2025.txt, the text of the PDF saved in
