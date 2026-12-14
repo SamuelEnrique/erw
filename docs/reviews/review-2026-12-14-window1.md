@@ -22,6 +22,8 @@ Short bullets, newest first. Times UTC. Model spend: USD 0. Progress, one line a
 
 ## Newest first
 
+- **18:59 The daily run is green:** GitHub's run of 14:00 ended in success at 18:58, every step passed (its live load,
+  its commit to main at 18:30, the package tests). The fault of 11 December is mended.
 - **18:56 Window 915's private data path (C915-1) did not land: the gate found a way through its seal on Linux.**
   The gate's tests run on Linux, where window 915's seal tests had never run. One failed: a `ctypes` call made inside
   a seal was not stopped ("DID NOT RAISE PrivateRunLeak", Python 3.12; 404 of the package's other tests passed). Its
