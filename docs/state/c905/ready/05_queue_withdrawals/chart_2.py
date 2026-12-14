@@ -1,5 +1,5 @@
-"""Reproduces chart_3.csv from the ERW table iso_queue_snapshot_summary alone (no ERW code): entity iso_queue:caiso, variable withdrawn_count.
-Written by runs/c905/ready.py on 2026-12-14. Usage: python chart_3.py [path/to/iso_queue_snapshot_summary.csv] > chart_3.csv
+"""Reproduces chart_2.csv from the ERW table iso_queue_snapshot_summary alone (no ERW code): entity iso_queue:caiso, variable withdrawn_count.
+Written by runs/c905/ready.py on 2026-12-14. Usage: python chart_2.py [path/to/iso_queue_snapshot_summary.csv] > chart_2.csv
 """
 import csv
 import sys

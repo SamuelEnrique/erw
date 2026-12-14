@@ -1,5 +1,5 @@
-"""Reproduces chart_1.csv: interconnection requests withdrawn in the year, United States (Berkeley Lab's Queued Up file, by withdrawal date). From the ERW table lbnl_interconnection_queue alone (no ERW code).
-How: the requests Berkeley Lab's Queued Up file marks withdrawn, counted by the year of their withdrawal date; a withdrawn request with no withdrawal date is counted in no year; from 2000, to the file's last request year and the last ended year, whichever is earlier.
+"""Reproduces chart_1.csv: MW of interconnection requests withdrawn in the year, United States (Berkeley Lab's Queued Up file, by withdrawal date). From the ERW table lbnl_interconnection_queue alone (no ERW code).
+How: the capacity of the requests Berkeley Lab's Queued Up file marks withdrawn, summed by the year of their withdrawal date; a withdrawn request with no withdrawal date is counted in no year; from 2000, to the file's last request year and the last ended year, whichever is earlier.
 Written by runs/c905/ready.py on 2026-12-14. Usage: python chart_1.py [path/to/lbnl_interconnection_queue.csv] > chart_1.csv
 """
 import csv
@@ -30,5 +30,5 @@ w = csv.writer(sys.stdout, lineterminator="\n")
 w.writerow(["period", "value"])
 for y in range(max(min(by), 2000), last + 1):
     n, mw = by.get(y, (0, 0.0))
-    v = float(n)
+    v = round(mw, 1)
     w.writerow([f"{y}-01-01", repr(v) if v != int(v) else int(v)])

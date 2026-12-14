@@ -105,8 +105,10 @@ NICHES = [
      "names": ["projects that leave the interconnection queue", "projects leaving the interconnection queue", "interconnection queue withdrawals",
                "withdrawals from the interconnection queue", "projects that leave the queue"],
      "question": "How many interconnection requests withdraw from the queues each year, and how many reach operation instead?",
-     "own": [own("lbnl_interconnection_queue", r"lbnl_withdrawn:US", r"withdrawn_count", "US requests withdrawn", "requests withdrawn from US queues in the year (Berkeley Lab, by withdrawal date)"),
-             own("lbnl_interconnection_queue", r"lbnl_withdrawn:US", r"withdrawn_mw", "US MW withdrawn", "MW withdrawn from US queues in the year (Berkeley Lab, by withdrawal date)"),
+     # chain 905: the requests and their MW are one count of one set of requests (as a fleet's MW and MWh), one measure;
+     # the MW first, the size a reader compares with Berkeley Lab's own figure
+     "own": [own("lbnl_interconnection_queue", r"lbnl_withdrawn:US", r"withdrawn_mw", "US requests withdrawn", "MW withdrawn from US queues in the year (Berkeley Lab, by withdrawal date; requests with no date in no year)"),
+             own("lbnl_interconnection_queue", r"lbnl_withdrawn:US", r"withdrawn_count", "US requests withdrawn", "requests withdrawn from US queues in the year (Berkeley Lab, by withdrawal date)"),
              own("iso_queue_snapshot_summary", r"iso_queue:caiso", r"withdrawn_count", "CAISO requests withdrawn", "requests withdrawn from CAISO's queue in the year, by its own dates"),
              own("iso_queue_snapshot_summary", r"iso_queue:(caiso|ercot)", r"completed_count", "requests reaching operation", "requests in CAISO's or ERCOT's queue that reached operation in the year")],
      "near": [own("interconnection_queue_summary", r"queue:us:all", r"mw_entered", "US MW entering", "MW entering US queues in the year"),

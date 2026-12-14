@@ -1,5 +1,5 @@
-* Reproduces chart_4.csv from the ERW table iso_queue_snapshot_summary: entity iso_queue:caiso, variable completed_count.
-* Written by runs/c905/ready.py on 2026-12-14. Run from the repository's folder: do chart_4.do
+* Reproduces chart_2.csv from the ERW table iso_queue_snapshot_summary: entity iso_queue:caiso, variable withdrawn_count.
+* Written by runs/c905/ready.py on 2026-12-14. Run from the repository's folder: do chart_2.do
 clear
 local path "warehouse/output/iso_queue_snapshot_summary.csv"
 * the provenance header's lines begin with #: they are counted and skipped, never read as rows
@@ -14,7 +14,7 @@ while substr(`"`macval(line)'"', 1, 1) == "#" {
 file close `fh'
 import delimited using "`path'", rowrange(`=`skip'+2') varnames(`=`skip'+1') stringcols(_all) clear
 keep if entity == "iso_queue:caiso"
-keep if variable == "completed_count"
+keep if variable == "withdrawn_count"
 gen period = substr(ts_utc, 1, 10)
 destring value, replace force
 capture confirm variable unit

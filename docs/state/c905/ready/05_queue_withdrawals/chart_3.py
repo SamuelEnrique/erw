@@ -1,5 +1,5 @@
-"""Reproduces chart_4.csv from the ERW table iso_queue_snapshot_summary alone (no ERW code): entity iso_queue:caiso, variable completed_count.
-Written by runs/c905/ready.py on 2026-12-14. Usage: python chart_4.py [path/to/iso_queue_snapshot_summary.csv] > chart_4.csv
+"""Reproduces chart_3.csv from the ERW table iso_queue_snapshot_summary alone (no ERW code): entity iso_queue:caiso, variable completed_count.
+Written by runs/c905/ready.py on 2026-12-14. Usage: python chart_3.py [path/to/iso_queue_snapshot_summary.csv] > chart_3.csv
 """
 import csv
 import sys

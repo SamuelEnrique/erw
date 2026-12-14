@@ -10,10 +10,10 @@ the latest value.
 | # | Niche | Its own question | Series a run can draw | Tables | Latest value | Fit | Notes |
 |---:|---|---|---:|---:|---|---|---|
 | 1 | Merchant battery storage in ERCOT | How much battery storage operates in ERCOT, and what do ERCOT's markets pay it for energy and reserves? | 4 | 3 | 2026-10 | fits | Three tables: the fleet (EIA-860M), what it earned day-ahead (ERCOT's 60-day disclosures, December 2025 to September 2026) and the reserve prices it sells into. Bar line 7 names "a trend or title about batteries or storage": every reader of the six storage tries of 10 December recorded it and did not count it for a storage niche; it stays a risk |
-| 2 | Projects that leave the interconnection queue | How many interconnection requests withdraw from the queues each year, and how many reach operation instead? | 4 | 2 | 2025-01 | fits | Two series new on 14 December: Berkeley Lab's withdrawals by year of withdrawal (a third of withdrawn requests carry no date and are in no year) and CAISO's own withdrawals and completions by year (to 2025) |
-| 3 | Time to connect new power plants to the grid | How long does a new power plant wait from its interconnection request to operation, and how much capacity enters and leaves the wait? | 3 | 3 | 2025-01 | fits | Berkeley Lab's yearly summaries end with 2025; ERCOT's and CAISO's own queues add MW entered. The writer drew power plants' waits for the datacenter niche, where readers failed them as a neighbour; here they are the niche's own |
-| 4 | Curtailed wind and solar power and where the surplus goes | How much wind and solar output do the grids curtail, and what takes up the surplus (batteries charging, exports, flexible load)? | 3 | 2 | 2026-11 | fits | CAISO only: SPP is a held grid, and ERCOT's output below its limits is held from September 2026 (two months, too short). The surplus side is CAISO's batteries charging (September 2025 on); exports are not held as a series |
-| 5 | US LNG export terminals | How much liquefied natural gas do US terminals export, and at what price? | 3 | 2 | 2026-09 | fits | Strong series, but the companies are mostly listed (Cheniere, Venture Global, NextDecade): bar line 3's rounds are few |
+| 2 | Time to connect new power plants to the grid | How long does a new power plant wait from its interconnection request to operation, and how much capacity enters and leaves the wait? | 3 | 3 | 2025-01 | fits | Berkeley Lab's yearly summaries end with 2025; ERCOT's and CAISO's own queues add MW entered. The writer drew power plants' waits for the datacenter niche, where readers failed them as a neighbour; here they are the niche's own |
+| 3 | Curtailed wind and solar power and where the surplus goes | How much wind and solar output do the grids curtail, and what takes up the surplus (batteries charging, exports, flexible load)? | 3 | 2 | 2026-11 | fits | CAISO only: SPP is a held grid, and ERCOT's output below its limits is held from September 2026 (two months, too short). The surplus side is CAISO's batteries charging (September 2025 on); exports are not held as a series |
+| 4 | US LNG export terminals | How much liquefied natural gas do US terminals export, and at what price? | 3 | 2 | 2026-09 | fits | Strong series, but the companies are mostly listed (Cheniere, Venture Global, NextDecade): bar line 3's rounds are few |
+| 5 | Projects that leave the interconnection queue | How many interconnection requests withdraw from the queues each year, and how many reach operation instead? | 3 | 2 | 2025-01 | fits | Two series new on 14 December: Berkeley Lab's withdrawals by year of withdrawal (a third of withdrawn requests carry no date and are in no year) and CAISO's own withdrawals and completions by year (to 2025) |
 | 6 | Public EV fast charging in the US | How many public fast-charging ports does the US have each year, and how many electric vehicles do they serve? | 3 | 2 | 2025-01 | fits | Yearly to 2025 (DOE AFDC, counted near each December's end): the newest year is a year back |
 | 7 | Renewable natural gas for transport (D3 RINs) | How much biogas-based fuel is produced for transport under the Renewable Fuel Standard, and what credits does it earn? | 2 | 2 | 2026-11 | fits | EPA moved renewable natural gas from fuel category 190 to 215 in 2025, so the yearly series by category break; the monthly D3 total and the LCFS price fit |
 | 8 | Geothermal power in the US | How much geothermal power does the US generate and have in operation, and is it growing? | 2 | 2 | 2025-12 | fits | EIA's US geothermal generation (an outside series, read at the run) and the fleet's capacity factor; the fleet's capacity is level since 2025 and does not fit. Next-generation geothermal has no series of its own |
@@ -43,23 +43,13 @@ the latest value.
 - Held nearest: `erw:storage_buildout_monthly|iso:caiso|battery_operating_mw` (2015-01-01 to 2026-10-01): battery storage operating in CAISO
 - Held nearest: `erw:ercot_storage_dam_awards_monthly|ercot:esr_fleet|mw` (2026-01-01 to 2026-08-01): shares the niche's words
 
-### 2. Projects that leave the interconnection queue (fits)
-
-- Drawn: `erw:lbnl_interconnection_queue|lbnl_withdrawn:US|withdrawn_count` (2000-01-01 to 2025-01-01): requests withdrawn from US queues in the year (Berkeley Lab, by withdrawal date)
-- Drawn: `erw:lbnl_interconnection_queue|lbnl_withdrawn:US|withdrawn_mw` (2000-01-01 to 2025-01-01): MW withdrawn from US queues in the year (Berkeley Lab, by withdrawal date)
-- Drawn: `erw:iso_queue_snapshot_summary|iso_queue:caiso|withdrawn_count` (2006-01-01 to 2025-01-01): requests withdrawn from CAISO's queue in the year, by its own dates
-- Drawn: `erw:iso_queue_snapshot_summary|iso_queue:caiso|completed_count` (2005-01-01 to 2025-01-01): requests in CAISO's or ERCOT's queue that reached operation in the year
-- Fits, not drawn with the others (a measure counted already, or a third chart of one table): `erw:iso_queue_snapshot_summary|iso_queue:ercot|completed_count`
-- Held nearest: `erw:interconnection_queue_summary|queue:us:all|mw_entered` (1995-01-01 to 2025-01-01): MW entering US queues in the year
-- Held nearest: `erw:interconnection_durations_summary|lbnl_durations:us|median_months` (1999-01-01 to 2025-01-01): median months from request to operation, US
-
-### 3. Time to connect new power plants to the grid (fits)
+### 2. Time to connect new power plants to the grid (fits)
 
 - Drawn: `erw:interconnection_durations_summary|lbnl_durations:us|median_months` (2000-01-01 to 2025-01-01): median months from interconnection request to operation, US, by the year projects began operating (Berkeley Lab)
 - Drawn: `erw:interconnection_queue_summary|queue:us:all|mw_entered` (1997-01-01 to 2025-01-01): MW of requests entering US interconnection queues in the year
 - Drawn: `erw:interconnection_agreements_by_grid|interconnection_agreements:us|mw_signed_in_year` (2014-01-01 to 2025-01-01): MW of interconnection agreements signed in the year, US
 
-### 4. Curtailed wind and solar power and where the surplus goes (fits)
+### 3. Curtailed wind and solar power and where the surplus goes (fits)
 
 - Drawn: `erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh` (2014-06-01 to 2026-11-01): CAISO's solar output curtailed in the month, MWh
 - Drawn: `erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct` (2014-05-01 to 2026-10-01): the share of CAISO's wind and solar output curtailed in the month
@@ -67,7 +57,7 @@ the latest value.
 - Fits, not drawn with the others (a measure counted already, or a third chart of one table): `erw:iso_curtailment_monthly|caiso:ISO|curtailed_wind_mwh`
 - Held nearest: `erw:storage_buildout_monthly|iso:caiso|battery_operating_mw` (2015-01-01 to 2026-10-01): battery storage operating in CAISO
 
-### 5. US LNG export terminals (fits)
+### 4. US LNG export terminals (fits)
 
 - Drawn: `erw:eia_gas_trade_monthly|eia:N9133US2|export_volume` (2015-01-01 to 2026-09-01): US LNG exports in the month, all terminals (EIA)
 - Drawn: `erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YCAM-Z00_MMCF|export_volume` (2019-05-01 to 2026-09-01): LNG exports of one terminal in the month (EIA)
@@ -86,6 +76,16 @@ the latest value.
 - Fits, not drawn with the others (a measure counted already, or a third chart of one table): `erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YFPT-Z00_DMCF|export_price`
 - Fits, not drawn with the others (a measure counted already, or a third chart of one table): `erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YPLAQ-Z00_DMCF|export_price`
 - Fits, not drawn with the others (a measure counted already, or a third chart of one table): `erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price`
+
+### 5. Projects that leave the interconnection queue (fits)
+
+- Drawn: `erw:lbnl_interconnection_queue|lbnl_withdrawn:US|withdrawn_mw` (2000-01-01 to 2025-01-01): MW withdrawn from US queues in the year (Berkeley Lab, by withdrawal date; requests with no date in no year)
+- Drawn: `erw:iso_queue_snapshot_summary|iso_queue:caiso|withdrawn_count` (2006-01-01 to 2025-01-01): requests withdrawn from CAISO's queue in the year, by its own dates
+- Drawn: `erw:iso_queue_snapshot_summary|iso_queue:caiso|completed_count` (2005-01-01 to 2025-01-01): requests in CAISO's or ERCOT's queue that reached operation in the year
+- Fits, not drawn with the others (a measure counted already, or a third chart of one table): `erw:lbnl_interconnection_queue|lbnl_withdrawn:US|withdrawn_count`
+- Fits, not drawn with the others (a measure counted already, or a third chart of one table): `erw:iso_queue_snapshot_summary|iso_queue:ercot|completed_count`
+- Held nearest: `erw:interconnection_queue_summary|queue:us:all|mw_entered` (1995-01-01 to 2025-01-01): MW entering US queues in the year
+- Held nearest: `erw:interconnection_durations_summary|lbnl_durations:us|median_months` (1999-01-01 to 2025-01-01): median months from request to operation, US
 
 ### 6. Public EV fast charging in the US (fits)
 
