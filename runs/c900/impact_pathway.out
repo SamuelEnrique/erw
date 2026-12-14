@@ -37,8 +37,10 @@ B2 record 2, 300 MW flat load, average rate: ERCOT 759,364 t, CAISO 344,358 t ov
 B2 record 2, 300 MW flat load, marginal rate: ERCOT 1,398,897 t, CAISO 1,074,772 t over 8,352 common hours; CAISO less ERCOT -324,124 t
 B3 record 3, 50 MW flexible load in CAISO's curtailment hours, average rate: flexible 11,731.6 t (76.2 kg/MWh), flat 19,789.6 t (128.6 kg/MWh); flat less flexible 8,058.0 t
 B3 record 3, 50 MW flexible load in CAISO's curtailment hours, marginal rate: flexible 65,865.0 t (428.0 kg/MWh), flat 65,990.6 t (428.8 kg/MWh); flat less flexible 125.5 t
-B4 record 4, 300 MW in Texas, average rate: the grid 790,891 t over 8,664 hours; an on-site aeroderivative (9,447 Btu/kWh, 499.8 kg/MWh) 1,299,186 t; gas less grid 508,296 t
-B4 record 4, 300 MW in Texas, marginal rate: the grid 1,448,710 t over 8,664 hours; an on-site aeroderivative (9,447 Btu/kWh, 499.8 kg/MWh) 1,299,186 t; gas less grid -149,524 t
+B4 record 4, 300 MW in Texas, average rate, EIA's tested fleet rate, the page's default (10,975 Btu/kWh, 580.7 kg/MWh): the grid 790,891 t over 8,664 hours; gas on site 1,509,322 t; gas less grid 718,432 t
+B4 record 4, 300 MW in Texas, marginal rate, EIA's tested fleet rate, the page's default (10,975 Btu/kWh, 580.7 kg/MWh): the grid 1,448,710 t over 8,664 hours; gas on site 1,509,322 t; gas less grid 60,612 t
+B4 record 4, 300 MW in Texas, average rate, EIA AEO2026 new aeroderivative, the other choice (9,447 Btu/kWh, 499.8 kg/MWh): the grid 790,891 t over 8,664 hours; gas on site 1,299,186 t; gas less grid 508,296 t
+B4 record 4, 300 MW in Texas, marginal rate, EIA AEO2026 new aeroderivative, the other choice (9,447 Btu/kWh, 499.8 kg/MWh): the grid 1,448,710 t over 8,664 hours; gas on site 1,299,186 t; gas less grid -149,524 t
 C0 table: iso_curtailment_monthly (license public; last run 2026-12-11T15:01:09Z; 2014-03-01 to 2026-11-01)
 C1 CAISO solar curtailed in 2025: 3,482,323 MWh (12 months); AVERT 2023 utility_pv rate avert:california 430.6 kg/MWh, uniform 470.4 kg/MWh
 C1 CAISO wind curtailed in 2025: 283,305 MWh (12 months); AVERT 2023 onshore_wind rate avert:california 429.3 kg/MWh, uniform 470.4 kg/MWh
@@ -47,8 +49,8 @@ C1 SPP wind curtailed in 2025: 13,389,378 MWh (12 months); AVERT 2023 onshore_wi
 C2 ERCOT: ercot_wind_solar_hsl_daily (license public; last run 2026-12-11T15:00:35Z; 2026-09-19 to 2026-12-10); variables ['solar_below_hsl_mwh', 'solar_generation_mwh', 'solar_hsl_mwh', 'wind_below_hsl_mwh', 'wind_generation_mwh', 'wind_hsl_mwh']; ERCOT publishes no curtailment figure, and no whole year is held: not counted below
 C3 CAISO and SPP curtailed 17,262,908 MWh in 2025. Used in full, displacing at the stated rate: low 0 t (the energy taken by a load that would not otherwise exist), base 11,475,924 t (AVERT's rate for the resource), high 12,422,906 t (AVERT's uniform rate, as if delivered flat)
 D1 battery, ERCOT, 100 MW 4-hour, foresight, 86% round trip, 1 cycle a day, 2025-11 to 2026-10: 4,721 t avoided at the average rate; -9,942 t at the marginal rate (negative: added)
-D1 battery, CAISO, 100 MW 4-hour, foresight, 86% round trip, 1 cycle a day, 2025-12 to 2026-11: 3,394 t avoided at the average rate; -6,067 t at the marginal rate (negative: added)
-E0 table: ercot_large_load_status (license public; last run 2026-12-12T18:11:44Z; 2025-05-28 to 2026-06-19)
+D1 battery, CAISO, 100 MW 4-hour, foresight, 86% round trip, 1 cycle a day, 2025-12 to 2026-11: 3,437 t avoided at the average rate; -6,067 t at the marginal rate (negative: added)
+E0 table: ercot_large_load_status (license public; last run 2026-12-05T18:44:39Z; 2025-05-28 to 2026-06-19)
 E1 ERCOT approved_to_energize_mw at 2026-06-19: 8,927 MW (https://www.ercot.com/files/docs/2026/06/18/June-19-LLWG-Report.pptx)
 E1 ERCOT observed_simultaneous_peak_mw at 2026-06-19: 3,675 MW (https://www.ercot.com/files/docs/2026/06/18/June-19-LLWG-Report.pptx)
 E2 ERCOT new_submissions_count as of 2026-03-13: 137 (https://www.ercot.com/files/docs/2026/03/12/March-TAC-Report.pdf; nan)

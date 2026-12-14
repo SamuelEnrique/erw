@@ -143,17 +143,21 @@ def main():
                           f"({fmt(a['kg_per_mwh'], 1)} kg/MWh), flat {fmt(b['t_co2'], 1)} t ({fmt(b['kg_per_mwh'], 1)} kg/MWh); flat less flexible {fmt(b['t_co2'] - a['t_co2'], 1)} t")
         elif k == "gas":
             p = ra["plant"]
-            kg_gas = p["heat_rate_btu_per_kwh"] / 1000 * ra["co2"]["kg_per_mmbtu"]  # kg per MWh: MMBtu per MWh x kg per MMBtu
             months = [f"{y}-{m:02d}" for y, m in [(2025, 11), (2025, 12)] + [(2026, i) for i in range(1, 11)]]
             ld = next(r for r in wa["records"] if r["kind"] == "load")
             ldm = next(r for r in wm["records"] if r["kind"] == "load")
-            for lab, rec in (("average", ld), ("marginal", ldm)):
-                ms = rec["intensity"]["months"]["ercot"]
-                hrs = sum(ms[m][1] for m in months)
-                grid_t = sum(ms[m][0] for m in months) * ra["mw"] / 1000
-                gas_t = kg_gas * ra["mw"] * hrs / 1000
-                say("B4", f"record 4, {ra['mw']} MW in Texas, {lab} rate: the grid {fmt(grid_t)} t over {hrs:,} hours; an on-site aeroderivative "
-                          f"({p['heat_rate_btu_per_kwh']:,} Btu/kWh, {fmt(kg_gas, 1)} kg/MWh) {fmt(gas_t)} t; gas less grid {fmt(gas_t - grid_t)} t")
+            # chain 870 (part D): the page's default is EIA's tested fleet rate where the file holds it; the new unit is the other choice
+            heats = ([("EIA's tested fleet rate, the page's default", p["fleet"]["heat_rate_btu_per_kwh"])] if p.get("fleet") else []) + \
+                    [("EIA AEO2026 new aeroderivative, the other choice", p["heat_rate_btu_per_kwh"])]
+            for hlab, heat in heats:
+                kg_gas = heat / 1000 * ra["co2"]["kg_per_mmbtu"]  # kg per MWh: MMBtu per MWh x kg per MMBtu
+                for lab, rec in (("average", ld), ("marginal", ldm)):
+                    ms = rec["intensity"]["months"]["ercot"]
+                    hrs = sum(ms[m][1] for m in months)
+                    grid_t = sum(ms[m][0] for m in months) * ra["mw"] / 1000
+                    gas_t = kg_gas * ra["mw"] * hrs / 1000
+                    say("B4", f"record 4, {ra['mw']} MW in Texas, {lab} rate, {hlab} ({heat:,} Btu/kWh, {fmt(kg_gas, 1)} kg/MWh): "
+                              f"the grid {fmt(grid_t)} t over {hrs:,} hours; gas on site {fmt(gas_t)} t; gas less grid {fmt(gas_t - grid_t)} t")
 
     # ---- 1c: curtailed energy held, and a stated displaced rate ----
     cm = read(root, "iso_curtailment_monthly")

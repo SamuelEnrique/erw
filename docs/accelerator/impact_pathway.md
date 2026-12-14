@@ -83,7 +83,12 @@ chain 840 reported on 10 December.
 | 1. 100 MW 2-hour battery, HB_HOUSTON [B1] | 791 t avoided | 4,995 t added | turns |
 | 2. 300 MW flat load, CAISO less ERCOT, 8,352 common hours [B2] | -415,005 t | -324,124 t | same |
 | 3. 50 MW in CAISO's curtailment hours, flat less flexible [B3] | 8,058.0 t | 125.5 t | same, 98 percent smaller |
-| 4. 300 MW in Texas, on-site aeroderivative less the grid, 8,664 hours [B4] | +508,296 t | -149,524 t | turns |
+| 4. 300 MW in Texas, gas on site less the grid, 8,664 hours, EIA's tested fleet heat rate (10,975 Btu/kWh), the page's default since chain 870 [B4] | +718,432 t | +60,612 t | same |
+| 4. the same, EIA AEO2026's new aeroderivative (9,447 Btu/kWh), the page's other choice [B4] | +508,296 t | -149,524 t | turns |
+
+The page prints record 2's difference as 415,006 t and record 4's as 718,431 t, rounding each side before it
+subtracts; record 1's hub difference at the marginal rate it prints as 397 t (398 t in section 3, from the unrounded
+per-MW figures). Whether record 4's sign turns depends on the heat rate the reader chooses.
 
 Record 3's marginal figure is near zero because AVERT gives CAISO's curtailment hours a fossil rate (428.0 kg/MWh in
 those hours against 428.8 flat) [B3]: it cannot see that the margin in those hours is spilled solar.
