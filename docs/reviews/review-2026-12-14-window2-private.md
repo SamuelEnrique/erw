@@ -33,7 +33,6 @@ Short bullets, newest first. Times UTC. Model spend: USD 0 (no model API called)
   - the small words call;
   - research.
   - Three niches have their events store already (LNG, time to connect, curtailment). Six have none.
-
 - **Three faults found while building, mended (row C906-3):**
   - five niches' own series reached the writer as column names, for example "rins generated, d3"; they now carry the
     publisher's own words;
@@ -44,7 +43,7 @@ Short bullets, newest first. Times UTC. Model spend: USD 0 (no model API called)
 - **For your read (not mended):** the RNG niche's first chart, D3 RINs, falls from 135.9 million in August 2026 to
   16.4 million in September, the newest month of EPA's file. D6 in the same file falls about 8%. The table's own
   header says its latest year is partial and EPA corrects figures. Should a run draw a publisher's newest month when
-  the table says it may be partial?
+  the table says it may be partial? (Question 4.)
 
 ## Part C: a large load's own contract, on its own intervals
 
@@ -116,3 +115,8 @@ Short bullets, newest first. Times UTC. Model spend: USD 0 (no model API called)
    changes nothing a visitor sees; the laptop's question 1, unchanged).
 2. May the large-load run land with it, as row C906-2, under the same terms? Default: yes (the same internal note,
    no page, no visitor change).
+3. May the thesis mends and the ready niches land, as row C906-3? Default: yes (the thesis package and documents
+   only; no page, no visitor change; the thesis method notes wait after the freeze).
+4. Should a Thesis Builder run leave out a publisher's newest month when the table's own header says the latest year
+   is partial (EPA's RIN file: D3 at 16.4 million in September 2026 against 135.9 million in August)? Default: no
+   change (the run draws it as the table holds it, and a reader may fail the report for it).
