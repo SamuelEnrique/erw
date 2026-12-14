@@ -54,7 +54,10 @@ MODULES = [m for m in ("q_premium_batteries", "q_battery_half_revenue", "q_curta
                                    # chain 910 (session 23022): the second thirty's d08, batteries by county
                                    "q_battery_counties",
                                    # chain 910 (session 23025): the third thirty's x07, a technology's capacity by state
-                                   "q_capacity_states")
+                                   "q_capacity_states",
+                                   # chain 910 (sessions 23028 to 23030): tons of CO2 beside dollars: connection waits by state and county;
+                                   # CAISO's curtailment hours with their price and CO2 rate; a modeled battery's dollars and tons, grid against grid
+                                   "q_interconnection_time_states", "q_curtailment_hours_price_co2", "q_battery_dollars_tons")
            if os.path.exists(os.path.join(HERE, m + ".py"))]
 import engine_places as ep  # noqa: E402
 # grids whose prices or queues the ERW holds only under a license it does not have (license_status: NYISO, ISO-NE, MISO),
