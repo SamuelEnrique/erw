@@ -81,3 +81,7 @@ ercot_storage_dam_awards_monthly changed.
   machine: `set RESEARCH_GENERAL=off`, `run_twenty.py --questions warehouse/analysis/research/thirty_c910.json`
   (expected 17 answered, 13 refused).
 - **Not requested:** C910-3 (waits on Samuel's ruling, question 4 of window 910's review page).
+- **20:30 to 20:50 UTC, before Samuel's 21:00 showing:** walk the deployed site once more in the internal view
+  (`node runs/c900/walk_monday.mjs https://erw-flame.vercel.app runs/c900/walk_pre`), load the Grid tab twice, read
+  `/internal/ask` Today and This month, and write the hour shown and the spend into the demo sheet's "Before the
+  meeting". No landing touches the path from 21:00 to 22:30 UTC.
