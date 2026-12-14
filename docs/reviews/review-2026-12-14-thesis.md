@@ -37,6 +37,9 @@ Line 2 (every trend a real series that measures the niche) passed in try 1 from 
 ## For Samuel's ruling
 
 - Bar line 7 forbids "a trend or title about batteries or storage". Both readers of try 1 asked for a ruling: read as written, no report on the best-fitting niche can pass it. Reader b did not fail the report on it; reader a said the report would fail on it alone, and failed it on other faults. Today's runs treat batteries as shown (`BATTERIES_SHOWN`, as since chain 825). Should a battery niche be written at all?
+- Since 13:00 the fit check applies line 7 as written: no battery or storage series is drawn, and ERCOT storage is refused. Line 7 also reaches curtailment: batteries are where most of California's midday surplus goes, so a report on "where the surplus goes" either names them or leaves its own question half answered (reader a of curtailment try 2: "the report is about California storage, not curtailment"; a risk titled "Battery fire and permitting rules" was failed under line 7). Does line 7 cover a battery company, a risk or a Policy item, or only a trend and the report's title?
+- PJM's figures are held for a license, so the year's largest queue event (PJM's Cycle 1, over 700 projects accepted in August 2026) cannot be told with its numbers; both readers of time to connect try 3 failed the report for leaving it out. A held grid's event told without a figure: allowed?
+- Policy is left with one paragraph when the year's events name no document on their pages (a market launch, a plan approved by a board). Readers call that thin. Should such an event stand under Policy with its page, not a document's name?
 
 ## Part D, ready with no model call (`docs/state/c905/ready/`)
 

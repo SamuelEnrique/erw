@@ -1,0 +1,867 @@
+{
+ "version": 1,
+ "niche": "US LNG export terminals",
+ "geography": "United States",
+ "events": [
+  {
+   "date": "2026-06-03",
+   "what": "Delfin Midstream reached a final investment decision on the first US floating LNG export vessel off Louisiana, adding about 4.4 million metric tons/year of capacity, with startup scheduled for 2030.",
+   "kind": "private round or project finance",
+   "rank": 1,
+   "parties": "Delfin Midstream; Louisiana",
+   "sources": [
+    {
+     "url": "https://www.spglobal.com/energy/en/news-research/latest-news/electric-power/060326-delfin-reaches-final-investment-decision-on-us-first-floating-lng-export-project",
+     "title": "Delfin reaches final investment decision on US' first floating LNG export project",
+     "page_age": "193 days ago",
+     "passages": [
+      "Offtakers of the project include US upstream producer Expand Energy, the UK's Centrica, Germany's state-owned SEFE and commodities traders Vitol and G...",
+      "Delfin said a group of investors led by BlackRock's Global Infrastructure Partners, which includes Mitsui, Vitol and **Diameter Capital Partners agree...",
+      "Delfin said a group of investors led by BlackRock's Global Infrastructure Partners, which includes Mitsui, Vitol and Diameter Capital Partners agreed ..."
+     ],
+     "read": "the passage the search cited",
+     "retrieved": "2026-12-14",
+     "primary": "trade or business press"
+    },
+    {
+     "url": "https://finance.yahoo.com/sectors/energy/articles/u-build-first-ever-floating-000000932.html",
+     "title": "U.S. To Build Its First Ever Floating LNG Export Terminal",
+     "page_age": "185 days ago",
+     "passages": [
+      "# U.S. To Build Its First Ever Floating LNG Export Terminal\nFollowing a Final Investment Decision (FID) on June 3, 2026 , first LNG production and exp...",
+      "**The U.S. has approved its first offshore floating LNG export terminal, with Houston-based Delfin Midstream receiving a license** for a $5 billion FL...",
+      "The U.S. Maritime Administration (MARAD) has issued a license to Houston-based Delfin Midstream to construct a $5-billion floating liquefied natural g...",
+      "Following a Final Investment Decision (FID) on June 3, 2026 , first LNG production and exports are targeted to begin between 2029 and 2030. The initial vessel is designed to export 4.4 million tonnes of LNG per year, backed by long-term supply agreements with global energy giants."
+     ],
+     "read": "the page, fetched by the run",
+     "retrieved": "2026-12-14",
+     "primary": "trade or business press"
+    }
+   ],
+   "found_by": "search",
+   "lead": "",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-06",
+   "what": "Delfin Midstream named offtakers for its floating LNG project: Expand Energy, Centrica, SEFE, Vitol and Gunvor.",
+   "kind": "agreement with a buyer or a supplier",
+   "rank": 2,
+   "parties": "Delfin Midstream; Expand Energy; Centrica; SEFE; Vitol; Gunvor",
+   "sources": [
+    {
+     "url": "https://www.spglobal.com/energy/en/news-research/latest-news/electric-power/060326-delfin-reaches-final-investment-decision-on-us-first-floating-lng-export-project",
+     "title": "Delfin reaches final investment decision on US' first floating LNG export project",
+     "page_age": "193 days ago",
+     "passages": [
+      "Offtakers of the project include US upstream producer Expand Energy, the UK's Centrica, Germany's state-owned SEFE and commodities traders Vitol and G...",
+      "Delfin said a group of investors led by BlackRock's Global Infrastructure Partners, which includes Mitsui, Vitol and **Diameter Capital Partners agree...",
+      "Delfin said a group of investors led by BlackRock's Global Infrastructure Partners, which includes Mitsui, Vitol and Diameter Capital Partners agreed ..."
+     ],
+     "read": "the passage the search cited",
+     "retrieved": "2026-12-14",
+     "primary": "trade or business press"
+    }
+   ],
+   "found_by": "search",
+   "lead": "",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-03-13",
+   "what": "Venture Global Inc. announced a final investment decision and financing close for the second phase of its CP2 terminal in Louisiana, an expansion valued at USD 8.6 billion.",
+   "kind": "private round or project finance",
+   "rank": 1,
+   "parties": "Venture Global Inc.; CP2; Banco Santander; Bank of America; Bank of China; Goldman Sachs; Banco Bilbao Vizcaya Argentaria; MUFG Bank Ltd.; Louisiana",
+   "sources": [
+    {
+     "url": "https://www.bloomberg.com/news/articles/2026-03-13/venture-global-greenlights-8-6-billion-us-lng-export-expansion",
+     "title": "Venture Global Greenlights $8.6 Billion US LNG Export Expansion - Bloomberg",
+     "page_age": "275 days ago",
+     "passages": [
+      "# Venture Global Greenlights $8.6 Billion US LNG Export Expansion\nMarch 13, 2026 at 2:28 PM UTC\n\nVenture Global Inc. will move forward with an $8.6 bi..."
+     ],
+     "read": "the passage the search cited",
+     "retrieved": "2026-12-14",
+     "primary": "trade or business press"
+    }
+   ],
+   "found_by": "search",
+   "lead": "",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-04-02",
+   "what": "The Department of Energy authorized Southern LNG Company to export LNG from the Elba Island Terminal to non-FTA countries, in a volume equivalent to 28.25 billion cubic feet per year of natural gas.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 2,
+   "parties": "Department of Energy; Southern LNG Company; Elba Island Terminal",
+   "sources": [
+    {
+     "url": "https://www.energy.gov/sites/default/files/2026-04/ord5404.pdf",
+     "title": "UNITED STATES OF AMERICA DEPARTMENT OF ENERGY",
+     "page_age": "256 days ago",
+     "passages": [
+      "5404\n\nAPRIL 2, 2026\n\n(LNG) in a volume equivalent to 28.25 billion cubic feet (Bcf) per year (Bcf/yr) of natural gas\n\n(approximately 0.08 Bcf per day ...",
+      "\u201d^18 SLNG states that, through these\n\nmodifications, the maximum liquefaction capacity at the Elba Island Terminal will increase from\n\n130 Bcf/yr to 1...",
+      "(SLNG) filed an application (Application)1 with the Department of Energy\u2019s (DOE) Office of Fossil Energy and Carbon Management (FECM) (now known as the Hydrocarbons and Geothermal Energy Office)2 under section 3(a) of the Natural Gas Act (NGA).3 SLNG requests authorization to \u201cengage in additional long-term, multi-contract exports of domestically produced liquefied natural gas\u201d (LNG) in a volume equivalent to 28.25 billion cubic feet (Bcf) per year (Bcf/yr) of natural gas (approximately 0.08 Bcf per day (Bcf/d)) from its Elba Island Terminal (or Liquefaction Project), located in Chatham County In sum, DOE grants the Application, as amended by the Amendment Application and Supplement, in the full volume requested\u201428.25 Bcf/yr of natural gas, or approximately 0.08 Bcf/d\u2014subject to the Terms and Conditions and Ordering Paragraphs set forth herein. DESCRIPTION OF REQUEST In the Application, SLNG is requesting long-term, multi-contract authorization to export LNG in an additional volume of 28.25 Bcf/yr of natural gas by vessel from the Elba Island Terminal to non-FTA countries.114 SLNG states that this authorization, if granted, will align its total non-FTA export volume with the Elba Island Terminal\u2019s \u201cmaximum LNG production capacity,\u201d which was proposed to FERC at the time of the Application and which FERC has now approved.115 Additionally, in the Application Amendment and Supplement, SLNG requests authority to export the LNG in two add Export Quantity This Order grants SLNG\u2019s Application to export LNG to non-FTA countries in the full volume of LNG requested, equivalent to 28.25 Bcf/yr of natural gas. SLNG is authorized to export this LNG in a volume equivalent to 28.25 Bcf/yr of natural gas in three ways: (i) by vessel, (ii) in approved ISO containers on vessels, and (iii) loaded into bunkering vessels for transfer as marine fuel to ships located within the territorial sea of a foreign country 314 See infra Appendix."
+     ],
+     "read": "the page, fetched by the run",
+     "retrieved": "2026-12-14",
+     "primary": "agency or regulator"
+    }
+   ],
+   "found_by": "search",
+   "lead": "",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-05-06",
+   "what": "The Department of Energy Hydrocarbons and Geothermal Energy Office issued Order No. 5418 authorizing Plaquemines Expansion to export LNG, equivalent to 1,624.25 Bcf/yr of natural gas for a 20-year term.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 1,
+   "parties": "Department of Energy; Plaquemines Expansion, LLC",
+   "sources": [
+    {
+     "url": "https://www.energy.gov/sites/default/files/2026-10/Plaquemines%20Expansion%20October%202026%20DOE%20Progress%20Report.pdf",
+     "title": "Plaquemines Expansion October 2026 DOE Progress ...",
+     "page_age": "74 days ago",
+     "passages": [
+      "On May 6, 2026, DOE/HGEO issued Order No. **5418, authorizing Plaquemines Expansion**\n\nOctober 1, 2026\n\nAttention: Plaquemines Expansion, LLC\n\nDocket ...",
+      "5418 \u2013 Semi-annual Status Report Dear Staff of the Hydrocarbons and Geothermal Energy Office: 5418 issued in Docket No. 5418, DOE/HGEO granted long-term, multi-contract authorization to export liquefied natural gas (\u201cLNG\u201d) to countries with which the United States currently has, or in the future will have, a Free Trade Agreement (\u201cFTA\u201d) requiring the national treatment of natural gas in connection with the proposed Plaquemines Expansion Project (the \u201cProject\u201d), as described further below. 5418, authorizing Plaquemines Expansion to export LNG from the Project to nations with which the United States currently has, or in the future will have, an FTA. 5418."
+     ],
+     "read": "the page, fetched by the run",
+     "retrieved": "2026-12-14",
+     "primary": "agency or regulator"
+    },
+    {
+     "url": "https://www.energy.gov/sites/default/files/2026-05/ord5418.pdf",
+     "title": "UNITED STATES OF AMERICA DEPARTMENT OF ENERGY HYDROCARBONS AND GEOTHERMAL ENERGY OFFICE ________________________________________",
+     "page_age": "221 days ago",
+     "passages": [
+      "\u201d^32\n\nPlaquemines Expansion would start \u201cconstruction of the new facilities for the Expansion\n\nProject soon after the receipt of FERC authorization an...",
+      "The volume authorized in this Order is equivalent to 1,624.25 Bcf/yr of natural gas for a 20-year\n\nterm to commence on the date of first commercial ex...",
+      "DESCRIPTION OF REQUEST On November 17, 2025, Plaquemines Expansion, LLC (Plaquemines Expansion) filed an application (Application)1 with the Department of Energy's (DOE) Office of Fossil Energy and Carbon Management (FECM) (now known as the Hydrocarbons and Geothermal Energy Office)2 under section 3 of the Natural Gas Act (NGA).3 Plaquemines Expansion requests long- term, multi-contract authorization to export domestically produced liquefied natural gas (LNG) in a volume equivalent to 1,624.25 billion cubic feet (Bcf) per year (Bcf/yr) of natural gas, or approximately 31 million metric tons pe trade in natural gas (FTA countries),8 and any other country with which trade is not prohibited by U.S. law or policy (non-FTA countries).9 As relevant here, Plaquemines Expansion seeks the FTA authorization for a term of 20 years after commercial exports begin, plus a three-year Make-up Period, consistent with recent DOE practice.10 Plaquemines Expansion requests this authorization on its own behalf and as agent for other entities that may hold title to the LNG at the time of export.11 Plaquemines Expansion\u2019s affiliate, Plaquemines LNG, is currently authorized to export domestically produced  capable of producing the equivalent of 1,624.25 Bcf/yr of natural gas.14 Thus, the combined total LNG production capacity of the Plaquemines Terminal and the Expansion Project (together, the Plaquemines Facilities), at peak optimal conditions would be 58.2 MTPA, or the approximate equivalent of 3,029.58 Bcf/yr of natural gas.15 Therefore, in the Application, Plaquemines Expansion proposes to increase the maximum volume of authorized FTA and non- FTA exports from the Plaquemines Facilities, on a non-additive basis, to correspond with that increased LNG production capacity.16 The portion of Plaq The volume authorized in this Order is equivalent to 1,624.25 Bcf/yr of natural gas for a 20-year term to commence on the date of first commercial export from the Expansion Project. 31, 2050 16-28-LNG 3866-B June 13, 2022 Volume increase 165.33 25-143-LNG 5418 May 6, 2026 - 1,624.25 Total FTA 3,029.58 Volume Table 2: Orders Issued by DOE for the Long-Term Export of Domestically Produced LNG from the Plaquemines Terminal or Plaquemines Expansion Project to Non-FTA Countries Docket No."
+     ],
+     "read": "the page, fetched by the run",
+     "retrieved": "2026-12-14",
+     "primary": "agency or regulator"
+    }
+   ],
+   "found_by": "search",
+   "lead": "",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-07-23",
+   "what": "The Department of Energy authorized Argent LNG, LLC to export LNG from its proposed Port Fourchon project in Louisiana, equivalent to 1,293.75 Bcf/yr of natural gas for a 20-year term.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 2,
+   "parties": "Department of Energy; Argent LNG, LLC; Port Fourchon; Louisiana",
+   "sources": [
+    {
+     "url": "https://www.energy.gov/sites/default/files/2026-07/ord5447.pdf",
+     "title": "UNITED STATES OF AMERICA DEPARTMENT OF ENERGY",
+     "page_age": "144 days ago",
+     "passages": [
+      "Order is equivalent to **1,293.75** Bcf/yr of natural gas for a 20-year term to commence on the date\n\n)\n\nARGENT LNG, LLC ) DOCKET NO. ",
+      "The volume authorized in this\n\nOrder is equivalent to 1,293.75 Bcf/yr of natural gas for a 20-year term to commence on the date\n\nof first commercial e...",
+      "DESCRIPTION OF REQUEST On March 10, 2026, Argent LNG, LLC (Argent LNG) filed an application (Application)1 with the Department of Energy\u2019s (DOE) Hydrocarbons and Geothermal Energy Office (HGEO)2 under section 3 of the Natural Gas Act (NGA)3 and Part 590 of DOE\u2019s regulations.4 Argent LNG requests long-term, multi-contract authorization to export domestically produced liquefied natural gas (LNG) in a volume equivalent to 1,293.75 billion cubic feet (Bcf) per year (Bcf/yr) of natural gas, or approximately 25 million metric tons per annum (mtpa) of LNG.5 Argent LNG seeks to export this LNG by vess Subsequently, on November 20, 2025, FECM changed its name to the Hydrocarbons and Geothermal Energy Office (HGEO). represents that Jonathan Bass is the sole member of Argent Holdings.19 Argent LNG also states that its officers and directors are all U.S. citizens, and that it \u201cis not owned, in whole or in part, directly or indirectly, by any foreign government, nor has it committed by contract to allow such ownership by any foreign government.\u201d20 Proposed Argent LNG Project. 20 Id. The volume authorized in this Order is equivalent to 1,293.75 Bcf/yr of natural gas for a 20-year term to commence on the date of first commercial export from the Project."
+     ],
+     "read": "the page, fetched by the run",
+     "retrieved": "2026-12-14",
+     "primary": "agency or regulator"
+    }
+   ],
+   "found_by": "search",
+   "lead": "",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-08-25",
+   "what": "The D.C. Circuit Court of Appeals rejected environmental groups' challenge to the Federal Energy Regulatory Commission's authorization of Venture Global's CP2 LNG terminal and CP Express pipeline in Louisiana.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 2,
+   "parties": "D.C. Circuit Court of Appeals; Federal Energy Regulatory Commission; Venture Global; CP2 LNG; CP Express; Louisiana",
+   "sources": [
+    {
+     "url": "https://www.eenews.net/articles/dc-circuit-upholds-ferc-approval-of-louisiana-lng-terminal/",
+     "title": "DC Circuit upholds FERC approval of Louisiana LNG terminal - E&E News by POLITICO",
+     "page_age": "95 days ago",
+     "passages": [
+      "A federal appeals court has roundly rejected environmental groups\u2019 challenge to the federal government\u2019s approval of a massive liquefied natural gas e...",
+      "Circuit Court of Appeals found that the Federal Energy Regulatory Commission complied with federal law when it authorized construction of Venture Glob...",
+      "The court tossed out a lawsuit from green groups and commercial fishermen against the CP2 project. The court tossed out a lawsuit from green groups and commercial fishermen against the CP2 project. DC Circuit upholds FERC approval of Louisiana LNG terminal The court tossed out a lawsuit from green groups and commercial fishermen against the CP2 project. DC Circuit upholds FERC approval of Louisiana LNG terminal"
+     ],
+     "read": "the page, fetched by the run",
+     "retrieved": "2026-12-14",
+     "primary": "trade or business press"
+    }
+   ],
+   "found_by": "search",
+   "lead": "",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-10",
+   "what": "The Federal Energy Regulatory Commission voted unanimously to propose an LNG blanket authorization program letting eligible activities at LNG facilities proceed without case-specific authorization orders.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 1,
+   "parties": "Federal Energy Regulatory Commission",
+   "sources": [
+    {
+     "url": "https://www.ferc.gov/news-events/news/ferc-takes-historic-action-launching-first-lng-authorization-program",
+     "title": "FERC Takes Historic Action Launching First LNG Authorization Program",
+     "page_age": "60 days ago",
+     "passages": [
+      "In a historic, unanimous vote, the Federal Energy Regulatory Commission (FERC) **proposed accelerating liquefied natural gas (LNG) infrastructure deve...",
+      "** **RM26-2-001** **|** **Presentation**\n\nIn a historic, unanimous vote, the Federal Energy Regulatory Commission (FERC) proposed accelerating liquefi...",
+      "In a Notice of Proposed Rulemaking (NOPR), FERC proposes to establish an LNG blanket authorization program to allow eligible activities at LNG facilit..."
+     ],
+     "read": "the passage the search cited",
+     "retrieved": "2026-12-14",
+     "primary": "agency or regulator"
+    }
+   ],
+   "found_by": "search",
+   "lead": "",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-02-10",
+   "what": "The Department of Energy issued an order on Golden Pass LNG Terminal LLC's application for blanket authorization, effective for two years from 30 March 2026 through 29 March 2028.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 3,
+   "parties": "Department of Energy; Golden Pass LNG Terminal LLC",
+   "sources": [
+    {
+     "url": "https://www.energy.gov/sites/default/files/2026-02/26-4-LNG.pdf",
+     "title": "UNITED STATES OF AMERICA DEPARTMENT OF ENERGY",
+     "page_age": "291 days ago",
+     "passages": [
+      "5390\n\nFEBRUARY 10, 2026\n\nOn January 9, 2026, Golden Pass LNG Terminal LLC (Golden Pass LNG Terminal) filed an application\n\nwith the Hydrocarbons and G...",
+      "This authorization shall\n\nbe effective for a two-year term beginning on March 30, 2026, and extending through March 29, 2028.\n\n",
+      "DESCRIPTION OF REQUEST On January 9, 2026, Golden Pass LNG Terminal LLC (Golden Pass LNG Terminal) filed an application with the Hydrocarbons and Geothermal Energy Office (HGEO) of the Department of Energy (DOE) requesting blanket authorization under section 3 of the Natural Gas Act (NGA)1 for the authority summarized in the list below. The applicant requests the authorization for a two-year term beginning on March 30, 2026.2 Golden Pass LNG Terminal is a Delaware limited liability company with its principal place of business in Houston, Texas. 5095, extends through March 29, 2026. This authorization shall be effective for a two-year term beginning on March 30, 2026, and extending through March 29, 2028. Monthly Reports: With respect to the imports and/or exports authorized by this Order, Golden Pass LNG Terminal shall file with the Office of Global Energy Security, within 30 days following the last day of each calendar month, a report on Form FE-746R indicating whether imports and/or exports have been made."
+     ],
+     "read": "the page, fetched by the run",
+     "retrieved": "2026-12-14",
+     "primary": "agency or regulator"
+    }
+   ],
+   "found_by": "search",
+   "lead": "",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-03-30",
+   "what": "Golden Pass LNG achieved first LNG production from Train 1 as it began commissioning and startup.",
+   "kind": "construction, first operation or restart step",
+   "rank": 2,
+   "parties": "Golden Pass LNG",
+   "sources": [
+    {
+     "url": "https://www.energy.gov/documents/20260401-doegp-semi-annual-reportpdf",
+     "title": "RECEIVED",
+     "page_age": "257 days ago",
+     "passages": [
+      "GPLNG has commenced commissioning and startup of Train 1, with first LNG production achieved on March 30, **2026**. ",
+      "12-156-LNG Golden Pass LNG Export Project Semi-Annual Report \u2013 April 1, 2026 To: Office of Regulation and International Engagement In accordance with Ordering Paragraph J of DOE/FE Order No. 3978 issued April 25, 2017, Golden Pass LNG Terminal LLC (\u201cGPLNG\u201d) submits its semi-annual report describing the progress of the GPLNG Export Project at the Golden Pass LNG Terminal due April 1, 2026. 3147 & 3978 Golden Pass LNG Export Project Semi-Annual Report April 1, 2026 Background of the Golden Pass Export Project On December 21, 2016, the Federal Energy Regulatory Commission (\u201cFERC\u201d or \u201cCommission\u201d) authorized Golden Pass LNG Terminal LLC (\u201cGPLNG\u201d or \u201cGolden Pass\u201d), and Golden Pass Pipeline LLC, to construct and operate the Golden Pass LNG Export Project. Status of Long-Term Gas Supply Contracts Since the last Semi - Annual Report, Golden Pass LNG Terminal LLC (GPLNG) has reported signing one new long-term natural gas sale and purchase agreement supply contract, TGNR East Texas II LLC (formerly Rockcliff Energy Operating LLC) (\u201cTGNR\u201d). Certificate Pages: 1 Initials: 0 Aida Chavez AutoNav: Enabled aida.chavez@goldenpasslng.com EnvelopeId Stamping: Enabled IP Address: 149.20.201.213 Time Zone: (UTC-08:00) Pacific Time (US & Canada) Record Tracking Status: Original Holder: Aida Chavez Location: DocuSign 4/1/2026 7:03:47 AM aida.chavez@goldenpasslng.com Signer Events Signature Timestamp Alex Savva Sent: 4/1/2026 7:08:32 AM alex.savva@goldenpasslng.com Viewed: 4/1/2026 12:05:59 PM President & CEO Signed: 4/1/2026 12:07:42 PM Golden Pass LNG Signature Adoption: Pre-selected Style Security Level: Email, Account Authentication (None"
+     ],
+     "read": "the page, fetched by the run",
+     "retrieved": "2026-12-14",
+     "primary": "agency or regulator"
+    }
+   ],
+   "found_by": "search",
+   "lead": "",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-04-22",
+   "what": "Golden Pass LNG, the 9th US LNG export terminal, shipped its first cargo from Train 1.",
+   "kind": "construction, first operation or restart step",
+   "rank": 1,
+   "parties": "Golden Pass LNG",
+   "sources": [
+    {
+     "url": "https://www.eia.gov/todayinenergy/detail.php?id=67564",
+     "title": "The 9th U.S. liquefied natural gas export terminal, Golden Pass, ships first cargo - U.S. Energy Information Administration (EIA)",
+     "page_age": "235 days ago",
+     "passages": [
+      "On April 22, 2026, Golden Pass LNG\u2014the 9th liquefied natural gas (LNG) terminal in the United States\u2014shipped its first cargo from Train 1, according t...",
+      "The 9th U.S. liquefied natural gas export terminal, Golden Pass, ships first cargo The article has been changed to reflect Corpus Christi and Corpus Christi Liquefaction Stage 3 as one terminal, reflecting the co-location of these projects, although having different liquefaction train technologies. On April 22, 2026, Golden Pass LNG\u2014the 9th liquefied natural gas (LNG) terminal in the United States\u2014shipped its first cargo from Train 1, according to the project developer."
+     ],
+     "read": "the page, fetched by the run",
+     "retrieved": "2026-12-14",
+     "primary": "agency or regulator"
+    }
+   ],
+   "found_by": "search",
+   "lead": "",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-08-28",
+   "what": "Cheniere Energy, Inc. completed its Corpus Christi Liquefaction Stage 3 Project in Texas, taking custody and control of the seventh and last LNG train.",
+   "kind": "construction, first operation or restart step",
+   "rank": 1,
+   "parties": "Cheniere Energy, Inc.; Corpus Christi Liquefaction Stage 3; Texas",
+   "sources": [
+    {
+     "url": "https://www.eia.gov/todayinenergy/detail.php?id=68144",
+     "title": "Corpus Christi LNG expansion makes facility the second-largest in the United States - U.S. Energy Information Administration (EIA)",
+     "page_age": "90 days ago",
+     "passages": [
+      "**On August 28, 2026, Cheniere Energy**, Inc., completed its Corpus Christi Liquefaction Stage 3 Project (CCL Stage 3) in Texas, taking custody and co...",
+      "On August 28, 2026, Cheniere Energy, Inc., completed its Corpus Christi Liquefaction Stage 3 Project (CCL Stage 3) in Texas, taking custody and control of the seventh and last liquefied natural gas (LNG) train in the project. CCL Stage 3, which started producing LNG in December 2024, is part of the larger Corpus Christi LNG Terminal in San Patricio County, Texas."
+     ],
+     "read": "the page, fetched by the run",
+     "retrieved": "2026-12-14",
+     "primary": "agency or regulator"
+    }
+   ],
+   "found_by": "search",
+   "lead": "",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-06",
+   "what": "Cheniere issued USD 1.0 billion of 5.350% Senior Notes due 2036 and USD 750 million of 6.050% Senior Notes.",
+   "kind": "private round or project finance",
+   "rank": 2,
+   "parties": "Cheniere",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1383650/000138365026000031/cqp20262ndqtrerex991.htm",
+     "title": "Cheniere Partners Reports Second Quarter 2026 Results ...",
+     "page_age": "",
+     "passages": [
+      "**In June 2026, we issued $1.0 billion aggregate principal amount of 5.350% Senior Notes due 2036 and $750 million aggregate principal amount of 6.050..."
+     ],
+     "read": "the passage the search cited",
+     "retrieved": "2026-12-14",
+     "primary": "SEC filing"
+    }
+   ],
+   "found_by": "search",
+   "lead": "",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-11-30",
+   "what": "Cheniere Energy announced a positive final investment decision on the first phase of the SPL Expansion Project, adding 6.5 to 7.0 million tonnes per annum of LNG production capacity.",
+   "kind": "construction, first operation or restart step",
+   "rank": 1,
+   "parties": "Cheniere Energy; SPL Expansion Project",
+   "sources": [
+    {
+     "url": "https://www.energy.gov/sites/default/files/2026-12/ord5527.pdf",
+     "title": "UNITED STATES OF AMERICA DEPARTMENT OF ENERGY HYDROCARBONS AND GEOTHERMAL",
+     "page_age": "",
+     "passages": [
+      "LLC; CCL Midscale 8-9, LLC; and/or Corpus Christi Liquefaction Stage IV, LLC are authorized to export domestically produced LNG from the CCL Terminal ...",
+      "See Cheniere Energy, Inc., \u201cCheniere Announces Positive Final Investment Decision\u201d (Nov. 30, 2026), https://lngir.cheniere.com/news-events/press-relea...",
+      "7 C. Commencement of Operations Within Seven Years ..................................................... (i) The Corpus Christi Liquefaction Stage 3 Project (Stage 3 Project), consisting of midscale natural gas liquefaction trains (Midscale Trains) 1\u20137 and supporting infrastructure; and (ii) The Trains 8 & 9 Project, consisting of Midscale Trains 8 and 9 and supporting infrastructure.6 CCL seeks to export this LNG from the CCL Midscale Complex to: (i) any country with which the United States has entered into a free trade agreement (FTA) requiring national treatment for trade in natural gas (FTA countries), under NGA section 3(c);7 and (ii) any other country with 1 Corpus Christi Liquefaction, LLC 9, 2018, 18-78-LNG 4277-B Liquefaction, (Midscale 582.14 as amended LLC Trains 1\u20137) Cheniere Marketing, LLC Liquefaction Apr. 10, Corpus Christi Stage 3 Project 18-78-LNG 4490-B 2020, as Liquefaction, (Midscale 582.14 amended LLC Trains 1\u20137) Cheniere Marketing, LLC Liquefaction 19-124- Mar."
+     ],
+     "read": "the page, fetched by the run",
+     "retrieved": "2026-12-14",
+     "primary": "agency or regulator"
+    },
+    {
+     "url": "https://finance.yahoo.com/energy/articles/cheniere-announces-positive-final-investment-133000823.html?.tsrc=rss",
+     "title": "Cheniere Announces Positive Final Investment Decision on the First Phase of the SPL Expansion Project and Provides Updated Company Outlook",
+     "page_age": "13 days ago",
+     "passages": [
+      "HOUSTON, November 30, 2026--Cheniere Announces Positive Final Investment Decision on the First Phase of the SPL Expansion Project and Provides Updated...",
+      "Announcing positive Final Investment Decision on Phase 1 of the SPL Expansion Project, adding 6.5 - 7.0 million tonnes per annum of LNG production capacity The lump sum, turnkey, engineering, procurement and construction (EPC) agreement with Bechtel for Phase 1 includes a single train, Train 7, a boil-off gas re-liquefaction unit, along with supporting infrastructure and tie-ins to the existing Sabine Pass LNG Terminal. Inclusive of estimated debottlenecking, Phase 1 has an expected total production capacity of approximately 6.5 to 7.0 million tonnes per annum (\"mtpa\") of liquefied natural gas (\"LNG\") and is commercially underpinned by long-term agreements with creditworthy counterparties. The first phase of the CCL Expansion Project is expected to add up to approximately 6 to 7 mtpa of liquefaction capacity at the Corpus Christi LNG Terminal."
+     ],
+     "read": "the page, fetched by the run",
+     "retrieved": "2026-12-14",
+     "primary": "trade or business press"
+    }
+   ],
+   "found_by": "lead",
+   "lead": "Final investment decisions on other large US LNG projects in 2026, such as Woodside Louisiana LNG Train 4/5, Commonwealth LNG, Lake Charles LNG (Energy Transfer), Sabine Pass Stage 5, Texas LNG, Rio Grande Train 5/6 or Port Arthur Phase 2",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-05-15",
+   "what": "Caturus announced a positive final investment decision for the 9.5 million tonnes per annum Commonwealth LNG export facility in Cameron Parish, Louisiana, with successful closing of USD 9.75 billion in project financing.",
+   "kind": "private round or project finance",
+   "rank": 1,
+   "parties": "Caturus; Commonwealth LNG; Louisiana",
+   "sources": [
+    {
+     "url": "https://www.prnewswire.com/news-releases/commonwealth-lng-final-investment-decision-attracts-global-syndicate-of-leading-banks-302795906.html",
+     "title": "Commonwealth LNG Final Investment Decision Attracts Global Syndicate of Leading Banks",
+     "page_age": "187 days ago",
+     "passages": [
+      "# Commonwealth LNG Final Investment Decision Attracts Global Syndicate of Leading Banks\n## Share this article\nHOUSTON, June 10, 2026 /PRNewswire/ -- C...",
+      "HOUSTON, June 10, 2026 /PRNewswire/ -- Caturus, LLC (\"Caturus\"), an independent integrated natural gas and LNG company, today announced the participation of 20 leading international financial institutions in the previously announced financing of its 9.5 million tonnes per annum Commonwealth LNG export facility in Cameron Parish, Louisiana. The platform comprises Caturus Energy, formerly Kimmeridge Texas Gas, an upstream operator with more than 1 Bcfe/d net production across ~280,000 net acres in Texas, and Commonwealth LNG, a 9.5 Mtpa liquefied natural gas export terminal project located on the U.S. CATURUS ANNOUNCES FINAL INVESTMENT DECISION FOR 9.5 MTPA COMMONWEALTH LNG EXPORT FACILITY IN CAMERON, LA"
+     ],
+     "read": "the page, fetched by the run",
+     "retrieved": "2026-12-14",
+     "primary": "company release"
+    },
+    {
+     "url": "https://www.prnewswire.com/news-releases/caturus-announces-final-investment-decision-for-9-5-mtpa-commonwealth-lng-export-facility-in-cameron-la-302773264.html",
+     "title": "CATURUS ANNOUNCES FINAL INVESTMENT DECISION FOR 9.5 MTPA COMMONWEALTH LNG EXPORT FACILITY IN CAMERON, LA",
+     "page_age": "213 days ago",
+     "passages": [
+      "HOUSTON, May 15, 2026 /PRNewswire/ -- Caturus LLC (\"Caturus\" or \"The Company\") today announced it has made a positive **Final Investment Decision (FID...",
+      "\u2026it has made a positive Final Investment Decision (FID) for its Commonwealth LNG project that includes **successful closing of $9.75 billion in projec...",
+      "CATURUS ANNOUNCES FINAL INVESTMENT DECISION FOR 9.5 MTPA COMMONWEALTH LNG EXPORT FACILITY IN CAMERON, LA CATURUS ANNOUNCES FINAL INVESTMENT DECISION FOR 9.5 MTPA COMMONWEALTH LNG EXPORT FACILITY IN CAMERON, LA HOUSTON, May 15, 2026 /PRNewswire/ -- Caturus LLC (\"Caturus\" or \"The Company\") today announced it has made a positive Final Investment Decision (FID) for its Commonwealth LNG project that includes successful closing of $9.75 billion in project financing for construction of the 9.5 million tonnes per annum (Mtpa) liquefied natural gas (LNG) export facility in Cameron Parish, Louisiana. The platform comprises Caturus Energy, formerly Kimmeridge Texas Gas, an upstream operator with more than 1 Bcfe/d net production across ~280,000 net acres in Texas, and Commonwealth LNG, a 9.5 Mtpa liquefied natural gas export terminal project located on the U.S."
+     ],
+     "read": "the page, fetched by the run",
+     "retrieved": "2026-12-14",
+     "primary": "company release"
+    }
+   ],
+   "found_by": "lead",
+   "lead": "Final investment decisions on other large US LNG projects in 2026, such as Woodside Louisiana LNG Train 4/5, Commonwealth LNG, Lake Charles LNG (Energy Transfer), Sabine Pass Stage 5, Texas LNG, Rio Grande Train 5/6 or Port Arthur Phase 2",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-02-27",
+   "what": "Venture Global and Hanwha Aerospace announced a 20-year sales and purchase agreement for 1.5 million tonnes per annum of LNG starting in 2030.",
+   "kind": "agreement with a buyer or a supplier",
+   "rank": 1,
+   "parties": "Venture Global; Hanwha Aerospace",
+   "sources": [
+    {
+     "url": "https://finance.yahoo.com/news/venture-global-announces-long-term-000000660.html",
+     "title": "Venture Global Announces New Long-Term LNG Partnership with Hanwha of Korea",
+     "page_age": "290 days ago",
+     "passages": [
+      "ARLINGTON, Va., February 27, 2026--(BUSINESS WIRE)--Today, Venture Global, Inc. (NYSE: VG) and Hanwha Aerospace Co., Ltd. **announced the execution of...",
+      "ARLINGTON, Va., February 27, 2026--Venture Global Announces New Long-Term LNG Partnership with Hanwha of Korea for 1.5 MTPA ARLINGTON, Va., February 27, 2026--Venture Global Announces New Long-Term LNG Partnership with Hanwha of Korea for 1.5 MTPA ARLINGTON, Va., February 27, 2026--Venture Global Announces New Long-Term LNG Partnership with Hanwha of Korea for 1.5 MTPA 20-year sales and purchase agreement marks Venture Global's first SPA with a Korean entity (NYSE: VG) and Hanwha Aerospace Co., Ltd. announced the execution of a new Sales and Purchase Agreement (SPA) for the purchase of 1.5 million tonnes per annum (MTPA) of U.S. liquefied natural gas (LNG) from Venture Global for twenty years starting in 2030."
+     ],
+     "read": "the page, fetched by the run",
+     "retrieved": "2026-12-14",
+     "primary": "trade or business press"
+    }
+   ],
+   "found_by": "lead",
+   "lead": "Long-term SPAs and HOAs with named buyers (e.g. Venture Global, Cheniere, NextDecade, Woodside, Sempra with Japanese, Korean, European, Indian buyers)",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-10",
+   "what": "Venture Global and ConocoPhillips announced a 20-year sales and purchase agreement under which ConocoPhillips will buy 1.0 million tonnes per annum of LNG starting in 2030.",
+   "kind": "agreement with a buyer or a supplier",
+   "rank": 1,
+   "parties": "Venture Global; ConocoPhillips",
+   "sources": [
+    {
+     "url": "https://www.businesswire.com/news/home/20261001098196/en/Venture-Global-and-ConocoPhillips-Announce-20-Year-LNG-Sales-and-Purchase-Agreement",
+     "title": "Venture Global and ConocoPhillips Announce 20-Year LNG Sales and Purchase Agreement",
+     "page_age": "73 days ago",
+     "passages": [
+      "Under the SPA, ConocoPhillips will **buy 1.0 million tonnes per annum (MTPA) of LNG from Venture Global for 20 years**, starting in 2030.\n\n",
+      "Under the SPA, ConocoPhillips will buy 1.0 million tonnes per annum (MTPA) of LNG from Venture Global for 20 years, starting in 2030.\n\n"
+     ],
+     "read": "the passage the search cited",
+     "retrieved": "2026-12-14",
+     "primary": "company release"
+    }
+   ],
+   "found_by": "lead",
+   "lead": "Long-term SPAs and HOAs with named buyers (e.g. Venture Global, Cheniere, NextDecade, Woodside, Sempra with Japanese, Korean, European, Indian buyers)",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-09-29",
+   "what": "Cheniere Marketing entered into a long-term LNG sale and purchase agreement with Petrobras for approximately 0.8 million tonnes per annum of LNG on a free-on-board basis for 22 years.",
+   "kind": "agreement with a buyer or a supplier",
+   "rank": 2,
+   "parties": "Cheniere Marketing; Petrobras",
+   "sources": [
+    {
+     "url": "https://finance.yahoo.com/energy/articles/cheniere-petrobras-sign-long-term-123000754.html",
+     "title": "Cheniere and Petrobras Sign Long-Term LNG Sale and Purchase Agreement",
+     "page_age": "76 days ago",
+     "passages": [
+      "HOUSTON, September 29, **2026--Cheniere and Petrobras Sign Long-Term LNG Sale and Purchase Agreement**\n\nHOUSTON, September 29, 2026--Cheniere and Petr...",
+      "Under the SPA, Petrobras has agreed to purchase approximately 0.8 million tonnes per annum (\"mtpa\") of LNG from Cheniere Marketing on a free-on-board (FOB) basis for 22 years."
+     ],
+     "read": "the page, fetched by the run",
+     "retrieved": "2026-12-14",
+     "primary": "trade or business press"
+    }
+   ],
+   "found_by": "lead",
+   "lead": "Long-term SPAs and HOAs with named buyers (e.g. Venture Global, Cheniere, NextDecade, Woodside, Sempra with Japanese, Korean, European, Indian buyers)",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-07",
+   "what": "NextDecade's Phase 1 LLC completed an offering of USD 3.5 billion aggregate principal amount of senior secured notes.",
+   "kind": "private round or project finance",
+   "rank": 2,
+   "parties": "NextDecade; Phase 1 LLC",
+   "sources": [
+    {
+     "url": "https://www.businesswire.com/news/home/20260730544785/en/NextDecade-Provides-Second-Quarter-2026-Business-Update",
+     "title": "NextDecade Provides Second Quarter 2026 Business Update",
+     "page_age": "137 days ago",
+     "passages": [
+      "In July **2026**, Phase 1 LLC completed an offering of $3.5 **billion** aggregate principal amount of senior secured notes.\n\n"
+     ],
+     "read": "the passage the search cited",
+     "retrieved": "2026-12-14",
+     "primary": "company release"
+    }
+   ],
+   "found_by": "lead",
+   "lead": "Project financing and debt closes for Woodside Louisiana LNG, Commonwealth LNG, Rio Grande, Port Arthur Phase 2 and Lake Charles, plus Sempra/NextDecade equity sell-downs",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-09",
+   "what": "The United States exported 17.77 Bcf/d of LNG to 34 countries in September 2026, the highest rate for the month of September since tracking began in 1997.",
+   "kind": "record or published count",
+   "rank": 3,
+   "parties": "U.S. Energy Information Administration; United States",
+   "sources": [
+    {
+     "url": "https://www.eia.gov/naturalgas/monthly/",
+     "title": "Natural Gas Monthly Report",
+     "page_age": "14 days ago",
+     "passages": [
+      "**Net natural gas exports (exports minus imports) were 618 Bcf, or 20.60 Bcf/d, in September 2026**. ",
+      "The United States exported 3.75 times more natural gas than it imported in September 2026, as natural gas imports decreased while exports increased ye...",
+      "Data for September 2026 | Release Date: November 30, 2026 | Next Release: December 31, 2026 | full report Liquefied natural gas (LNG) exports: The daily rate of LNG exports in September 2026 was 17.9% higher than the daily rate in September 2025, the highest rate for the month of September since we began tracking LNG exports in 1997. In September 2026, the United States exported 17.77 Bcf/d of LNG to 34 countries."
+     ],
+     "read": "the page, fetched by the run",
+     "retrieved": "2026-12-14",
+     "primary": "agency or regulator"
+    }
+   ],
+   "found_by": "lead",
+   "lead": "US LNG export volume records published by EIA or operators in 2026 (monthly or annual feedgas and exports)",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-02-03",
+   "what": "Delfin pipeline ruptured about 650 feet north of the shoreline during testing, causing a fire and release of approximately 56 MMcf of natural gas.",
+   "kind": "failure, fire or closure",
+   "rank": 2,
+   "parties": "Delfin",
+   "sources": [
+    {
+     "url": "https://www.energy.gov/documents/delfin-april-2026-doe-progress-report-040126pdf",
+     "title": "555 Eleventh Street, N.W., Suite 1000 Washington, D.C. 20004-1304",
+     "page_age": "257 days ago",
+     "passages": [
+      "Certain environmental organizations have filed an appeal in the U.S. Court of Appeals for the\n\n**April 1, 2026**\n\nOn February 3, 2026, Delfin was cond...",
+      "For that purpose, Delfin was running a cleaning pig with an in-line inspection tool through the pipeline, when there was a pipeline rupture approximately 650 feet north of the shoreline, with a resulting fire and a release of approximately 56 MMcf of natural gas."
+     ],
+     "read": "the page, fetched by the run",
+     "retrieved": "2026-12-14",
+     "primary": "agency or regulator"
+    }
+   ],
+   "found_by": "lead",
+   "lead": "Outcome of the Delfin pipeline explosion: cause, regulator findings, repairs and any effect on schedule; also outages, fires or hurricane shutdowns at Freeport LNG, Sabine Pass and others in 2026",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-02-06",
+   "what": "The Pipeline and Hazardous Materials Safety Administration issued a Correction Action Order to Delfin after the pipeline rupture, in Docket No. CPF 4-2026-028-CAO.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 2,
+   "parties": "Pipeline and Hazardous Materials Safety Administration; Delfin",
+   "sources": [
+    {
+     "url": "https://www.energy.gov/documents/delfin-april-2026-doe-progress-report-040126pdf",
+     "title": "555 Eleventh Street, N.W., Suite 1000 Washington, D.C. 20004-1304",
+     "page_age": "257 days ago",
+     "passages": [
+      "Certain environmental organizations have filed an appeal in the U.S. Court of Appeals for the\n\n**April 1, 2026**\n\nOn February 3, 2026, Delfin was cond...",
+      "April 1, 2026 Page 2 recognizing that it will be the first offshore LNG export project.1 On June 15, 2025, Delfin submitted its executed DWPA license to MARAD, and the license is now fully effective. April 1, 2026 Page 3 On February 3, 2026, Delfin was conducting testing of the integrity and status of its pipeline that extends from offshore in the Gulf of America to a termination point approximately one-mile onshore near Johnson Bayou in Cameron Parish, Louisiana, which is currently out of service but will be used to transport gas for the Project. The Pipeline and Hazardous Materials Safety Administration of the Department of Transportation (\u201cPHMSA\u201d) initiated an investigation of this incident and issued a Correction Action Order on February 6, 2026, in its Docket No. CPF 4- 2026-028-CAO. On January 13, 2026, Delfin notified DOE that Delfin and Centrica, together with Delfin FLNG 1 LLC (\u201cDelfin FLNG 1,\u201d a new limited liability company that will own and operate the Project\u2019s first FLNGV), entered into a Deed of Novation and Amendment and Restatement in respect of their previously executed SPA."
+     ],
+     "read": "the page, fetched by the run",
+     "retrieved": "2026-12-14",
+     "primary": "agency or regulator"
+    }
+   ],
+   "found_by": "lead",
+   "lead": "Outcome of the Delfin pipeline explosion: cause, regulator findings, repairs and any effect on schedule; also outages, fires or hurricane shutdowns at Freeport LNG, Sabine Pass and others in 2026",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-04-30",
+   "what": "The Department of Energy granted Cameron LNG an extension of its export commencement deadline from 5 May 2026 to 16 March 2033.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 2,
+   "parties": "Department of Energy; Cameron LNG",
+   "sources": [
+    {
+     "url": "https://www.energy.gov/sites/default/files/2026-04/ord3846-C.pdf",
+     "title": "UNITED STATES OF AMERICA DEPARTMENT OF ENERGY",
+     "page_age": "229 days ago",
+     "passages": [
+      "3846 (as previously amended), in part, as follows:\n\n(i) DOE is granting the requested extension of Cameron LNG\u2019s export\n\ncommencement deadline of May ...",
+      "Cameron Terminal, and . . . extend[ing] through December 31, 2050.\u201d6 Further, Cameron LNG \u201cmust commence commercial export operations . . . no later than May 5, 2026.\u201d7 On October 23, 2025, Cameron LNG filed a consolidated \u201cApplication for Commencement Extension, Term Extension, and Partial Vacatur\u201d (Amendment Application)8 under NGA section 3.9 In the portion of the Amendment Application that applies to Order No. (1) To extend Cameron LNG\u2019s existing deadline to commence non-FTA exports from May 5, 2026, to March 16, 2033;11 (2) To vacate 165 Bcf/yr of the 515 Bcf/yr authorized export volume, so that Cameron LNG is authorized to export LNG in a volume equivalent to 350 Bcf/yr of natural gas from the Expansion Project to non-FTA countries;12 and (3) To amend the export term to extend through \u201cthe later of twenty years after the date of first commercial export or December 31, 2050, with an additional three-year make- up period.\u201d13 FERC Amendment Order. Cameron LNG now has until March 16, 2033, to commence non-FTA exports from the Expansion Project, consistent with the FERC 2025 Extension Order; (ii) DOE is granting the requested partial vacatur of Cameron LNG\u2019s authorized non-FTA export volume associated with the proposed Train 5 at the Expansion Project (165 Bcf/yr of natural gas), consistent with the FERC Amendment Order; and (iii) DOE is granting in part Cameron LNG\u2019s requested amendment to extend its non- FTA export term \u201cto the later of twenty years after the date of first commercial export or December 31, 2050, with an additional three Extension of Export Commencement Deadline Cameron LNG asks DOE to extend the existing commencement deadline for non-FTA exports from the Expansion Project from May 5, 2026, to March 16, 2033, stating that \u201cgood cause exists to grant this request.\u201d41 Cameron LNG asserts that, in the time since DOE issued Order No. 3846-A from May 5, 2026, to March 16, 2033.73 As noted above, FERC recently issued an order extending Cameron LNG\u2019s construction and in-service deadline for the Amended Expansion Project to March 16, 2033.74 Cameron LNG\u2019s requested commencement extension to March 16, 2033, would align these FERC and DOE deadlines.75 Although DOE has the responsibility to independently evaluate any application to extend the deadline by which exports must commence from the Expansion Project (and the discretion to impose a different deadline than FERC), we nonetheless find FERC\u2019s grant of the extension to be a co"
+     ],
+     "read": "the page, fetched by the run",
+     "retrieved": "2026-12-14",
+     "primary": "agency or regulator"
+    }
+   ],
+   "found_by": "lead",
+   "lead": "Other DOE non-FTA export authorizations or extensions in 2026 and any rulings on the DOE LNG study or public interest policy",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2025-12",
+   "what": "The Department of Energy extended Louisiana LNG's deadline to commence exports from 2 May 2026 to 31 December 2029.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 2,
+   "parties": "Department of Energy; Louisiana LNG",
+   "sources": [
+    {
+     "url": "https://www.energy.gov/sites/default/files/2025-12/ord4373-C.pdf",
+     "title": "UNITED STATES OF AMERICA DEPARTMENT OF ENERGY",
+     "page_age": "363 days ago",
+     "passages": [
+      "specifically, to **extend the deadline to commence exports from May 2, 2026, to December 31**, \u00b7 commencement deadline set forth in its non-FTA **auth...",
+      "4373 is\n\namended to state as follows:\n\nDOE will add as a condition of the authorization that Louisiana\n\nLNG must commence LNG export operations no lat...",
+      "\u2022 On June 12, 2025\u2014shortly after Louisiana LNG filed the Request in this proceeding\u2014FERC issued an order granting a second extension (FERC 2025 Extension Order).14 DOE takes administrative notice of this FERC order, which gives Louisiana LNG and its affiliate \u201cuntil and including December 31, 2029 to complete construction of [the] Woodside Louisiana LNG and Driftwood Pipeline Projects and make them available for service.\u201d15 FERC granted this most recent extension \u201c[b]ased on the facts presented in the request and the case record,\u201d including evidence that the Project is \u201cactively under construc 4373, DOE required Louisiana LNG to \u201ccommence export operations using the planned liquefaction facilities no later than seven years from the date of issuance of this Order\u201d\u2014i.e., by May 2, 2026.17 In the Request, Louisiana LNG asks DOE to amend this export commencement deadline to align it with the December 31, 2029 construction and in-service deadline then-pending and now approved in the 2025 FERC Extension Order.18 Thus, the Request, if granted, would extend Louisiana LNG\u2019s current export commencement deadline by approximately 44 months (i.e., 3 years and 8 months), to December 31, 2029.19 T that it may commence exports from the Project by December 31, 2029.\u201d34 Louisiana LNG notes that this requested extension \u201cis submitted in parallel to the [2025] extension request to FERC,\u201d and thus proposes to align Louisiana LNG\u2019s NGA authorizations from both agencies \u201cin terms of approved timeframes.\u201d35 A. 4373 \u201cwill align with other Project milestones, including, but not limited to, the [FERC] deadline for completion of construction and placing the Project in-service.\u201d51 Therefore, citing DOE precedent, Louisiana LNG requests an export commencement deadline of December 31, 2029\u2014 which (as discussed above) is the same deadline as the construction and in-service deadline for the Project granted by FERC on June 12, 2025.52 IV. Grant of Requested Export Commencement Extension Louisiana LNG asserts that it has demonstrated good cause for an extension of the export commencement deadline set forth in its non-FTA authorization\u2014from May 2, 2026, to December 31, 2029."
+     ],
+     "read": "the page, fetched by the run",
+     "retrieved": "2026-12-14",
+     "primary": "agency or regulator"
+    }
+   ],
+   "found_by": "lead",
+   "lead": "Other DOE non-FTA export authorizations or extensions in 2026 and any rulings on the DOE LNG study or public interest policy",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-01-27",
+   "what": "XRG, owned by the Abu Dhabi National Oil Company, announced it will acquire an additional 7.6% equity interest in Trains 4 and 5 at NextDecade's Rio Grande LNG project from Global Infrastructure Partners.",
+   "kind": "acquisition or merger",
+   "rank": 2,
+   "parties": "XRG; Abu Dhabi National Oil Company; NextDecade; Rio Grande LNG; Global Infrastructure Partners",
+   "sources": [
+    {
+     "url": "https://finance.yahoo.com/news/xrg-increase-stake-nextdecade-rio-131517247.html",
+     "title": "XRG to increase stake in NextDecade\u2019s Rio Grande LNG project",
+     "page_age": "321 days ago",
+     "passages": [
+      "The energy investment company, owned by the Abu Dhabi National Oil Company (ADNOC), **will acquire an additional 7.6% equity interest in Trains 4 and ...",
+      "The energy investment company, owned by the Abu Dhabi National Oil Company (ADNOC), will acquire an additional 7.6% equity interest in Trains 4 and 5 ...",
+      "Trains 4 and 5 are each expected to produce around 6mtpa of LNG and are backed by long-term deals with offtakers. XRG will acquire an additional 7.6% stake in Trains 4 and 5 at the Rio Grande LNG project. The energy investment company, owned by the Abu Dhabi National Oil Company (ADNOC), will acquire an additional 7.6% equity interest in Trains 4 and 5 at the project from Global Infrastructure Partners (GIP), a subsidiary of BlackRock. In September 2025, NextDecade made a positive final investment decision on Train 4, fully funding it along with its related infrastructure and issuing a full notice to proceed to Bechtel Energy. Similarly, in October 2025, NextDecade approved Train 5's development and funding."
+     ],
+     "read": "the page, fetched by the run",
+     "retrieved": "2026-12-14",
+     "primary": "trade or business press"
+    }
+   ],
+   "found_by": "lead",
+   "lead": "Acquisitions or equity stakes in US LNG assets or projects (e.g. Chevron, ADNOC, Energy Transfer, Venture Global stakes)",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-10-07",
+   "what": "The ICC International Court of Arbitration informed Venture Global Calcasieu Pass that a partial final award was issued in its arbitration with Galp Trading, finding it breached its obligation to declare COD in a timely manner.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 2,
+   "parties": "International Chamber of Commerce; Venture Global Calcasieu Pass; Galp Trading",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/2007855/000200785526000072/vg-20261007.htm",
+     "title": "vg-20261007",
+     "page_age": "",
+     "passages": [
+      "On October 7, 2026, the International Chamber of Commerce (\u201cICC\u201d) International Court of Arbitration informed Venture Global Calcasieu Pass, LLC (\u201cVGC...",
+      "Remedies will be determined in a separate damages hearing, which has not been scheduled but is anticipated to occur in 2027 or 2028. "
+     ],
+     "read": "the passage the search cited",
+     "retrieved": "2026-12-14",
+     "primary": "SEC filing"
+    }
+   ],
+   "found_by": "lead",
+   "lead": "Venture Global arbitration outcomes with Shell, BP, Repsol and others over Calcasieu Pass cargoes, and the CP2 or Plaquemines FERC and court rulings",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-01",
+   "what": "An arbitration tribunal ruled in Venture Global's favor in its dispute with Repsol, with the International Chamber of Commerce denying Repsol's claims and awarding fees to Venture Global.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 2,
+   "parties": "Venture Global; Repsol; International Chamber of Commerce",
+   "sources": [
+    {
+     "url": "https://ca.finance.yahoo.com/news/why-venture-global-vg-gained-031623597.html",
+     "title": "Here is Why Venture Global (VG) Gained This Week",
+     "page_age": "321 days ago",
+     "passages": [
+      "Venture Global, Inc. (NYSE:VG) soared on January 21 after an arbitration tribunal ruled in its favor in a dispute with Spain\u2019s Repsol. ",
+      "The International Chamber of Commerce denied Repsol\u2019s claims and awarded fees to VG after it found that the LNG operator had acted as a \u2018reasonable an...",
+      "The share price of Venture Global, Inc. Venture Global, Inc. The share price of Venture Global, Inc. Venture Global, Inc. Here is Why Venture Global (VG) Gained This Week"
+     ],
+     "read": "the page, fetched by the run",
+     "retrieved": "2026-12-14",
+     "primary": "trade or business press"
+    }
+   ],
+   "found_by": "lead",
+   "lead": "Venture Global arbitration outcomes with Shell, BP, Repsol and others over Calcasieu Pass cargoes, and the CP2 or Plaquemines FERC and court rulings",
+   "day": "2026-12-14"
+  }
+ ],
+ "leads": [
+  {
+   "expect": "Final investment decisions on other large US LNG projects in 2026, such as Woodside Louisiana LNG Train 4/5, Commonwealth LNG, Lake Charles LNG (Energy Transfer), Sabine Pass Stage 5, Texas LNG, Rio Grande Train 5/6 or Port Arthur Phase 2",
+   "why": "The list shows only CP2 Phase 2 and Delfin FIDs, and 2025-26 was a heavy FID cycle with more projects expected to close",
+   "search": "final investment decision LNG export 2026 Commonwealth LNG Lake Charles Sabine Pass expansion Texas LNG Rio Grande Train 5",
+   "found": true,
+   "day": "2026-12-14"
+  },
+  {
+   "expect": "Long-term SPAs and HOAs with named buyers (e.g. Venture Global, Cheniere, NextDecade, Woodside, Sempra with Japanese, Korean, European, Indian buyers)",
+   "why": "Offtake contracts drive FIDs and the list holds only Delfin's offtakers",
+   "search": "LNG sale and purchase agreement 2026 20-year US LNG Venture Global Cheniere NextDecade Sempra buyer",
+   "found": true,
+   "day": "2026-12-14"
+  },
+  {
+   "expect": "Outcome of the FERC blanket authorization proposal: final rule issued or comment period closed, and whether it took effect",
+   "why": "The list holds only a proposal, so its status today is unknown",
+   "search": "FERC LNG blanket authorization final rule 2026",
+   "found": true,
+   "day": "2026-12-14"
+  },
+  {
+   "expect": "Plaquemines LNG status in 2026: Phase 2 completion, all blocks online, records, and the CP2 Phase 1 first LNG",
+   "why": "First operations at the largest new terminals are missing apart from Golden Pass and Corpus Christi",
+   "search": "Venture Global Plaquemines CP2 first LNG 2026 Phase 2 completion",
+   "found": false,
+   "day": "2026-12-14"
+  },
+  {
+   "expect": "Golden Pass Train 2 and Train 3 startup or first cargo, and the Train 1 commercial operations date",
+   "why": "Train 1 was the only Golden Pass step listed, but later trains were scheduled for 2026-27",
+   "search": "Golden Pass LNG Train 2 first LNG 2026",
+   "found": true,
+   "day": "2026-12-14"
+  },
+  {
+   "expect": "Project financing and debt closes for Woodside Louisiana LNG, Commonwealth LNG, Rio Grande, Port Arthur Phase 2 and Lake Charles, plus Sempra/NextDecade equity sell-downs",
+   "why": "Only Venture Global and Cheniere debt appear; project financings in 2026 are likely much larger",
+   "search": "LNG project financing close 2026 billion Rio Grande Port Arthur Woodside Louisiana Commonwealth",
+   "found": true,
+   "day": "2026-12-14"
+  },
+  {
+   "expect": "US LNG export volume records published by EIA or operators in 2026 (monthly or annual feedgas and exports)",
+   "why": "No operator or agency record appears in the list",
+   "search": "US LNG exports record month 2026 EIA",
+   "found": true,
+   "day": "2026-12-14"
+  },
+  {
+   "expect": "Outcome of the Delfin pipeline explosion: cause, regulator findings, repairs and any effect on schedule; also outages, fires or hurricane shutdowns at Freeport LNG, Sabine Pass and others in 2026",
+   "why": "A failure with no follow-up, and no operational outages are listed despite frequent Freeport trips",
+   "search": "Freeport LNG outage 2026 trip shutdown; Delfin pipeline explosion cause investigation",
+   "found": true,
+   "day": "2026-12-14"
+  },
+  {
+   "expect": "Other DOE non-FTA export authorizations or extensions in 2026 and any rulings on the DOE LNG study or public interest policy",
+   "why": "The list shows only some DOE orders, and large pending applications such as Commonwealth and Lake Charles extensions may have been decided",
+   "search": "DOE non-FTA export authorization LNG 2026 order extension commencement deadline",
+   "found": true,
+   "day": "2026-12-14"
+  },
+  {
+   "expect": "Tariffs, trade deals and laws affecting LNG, such as EU, Japan and Korea US energy purchase commitments, China tariffs on US LNG, and steel tariffs on construction",
+   "why": "Trade policy shapes buyers and costs and nothing of it appears",
+   "search": "US LNG tariffs 2026 China EU energy purchase commitment trade deal",
+   "found": false,
+   "day": "2026-12-14"
+  },
+  {
+   "expect": "Acquisitions or equity stakes in US LNG assets or projects (e.g. Chevron, ADNOC, Energy Transfer, Venture Global stakes)",
+   "why": "No M&A events appear",
+   "search": "acquisition stake US LNG project 2026 equity ADNOC Energy Transfer",
+   "found": true,
+   "day": "2026-12-14"
+  },
+  {
+   "expect": "Venture Global arbitration outcomes with Shell, BP, Repsol and others over Calcasieu Pass cargoes, and the CP2 or Plaquemines FERC and court rulings",
+   "why": "Major contract disputes and court decisions with the largest exporter are unmentioned",
+   "search": "Venture Global arbitration ruling 2026 Shell BP Calcasieu Pass",
+   "found": true,
+   "day": "2026-12-14"
+  }
+ ],
+ "left_out": [
+  {
+   "date": "2026-10-31",
+   "what": "Venture Global commenced commercial operations at Plaquemines Phase 1, in just over 53 months from the project's final investment decision.",
+   "reason": "its date '2026-10-31' is written on no primary page it cites",
+   "pages": [
+    "https://www.morningstar.com/news/business-wire/20261110976135/venture-global-reports-third-quarter-2026-results"
+   ],
+   "found_by": "lead",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-09-28",
+   "what": "Texas LNG asked the Department of Energy to extend its export commencement deadline by five years, to 10 February 2032.",
+   "reason": "its date '2026-09-28' is written on no primary page it cites",
+   "pages": [
+    "https://www.federalregister.gov/documents/2026/10/20/2026-21425/texas-lng-brownsville-llc-request-for-extension-of-export-commencement-deadline"
+   ],
+   "found_by": "lead",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-09-14",
+   "what": "Sempra Infrastructure signed a sales and purchase agreement with Petrobras for approximately tonnes per year of LNG from Port Arthur LNG Phase in Texas.",
+   "reason": "its volume and phase number were cut by the figure check, leaving 'approximately tonnes per year'",
+   "pages": [
+    "https://ca.finance.yahoo.com/news/sempra-locks-petrobras-20-u-003328108.html"
+   ],
+   "found_by": "a reader's verdict, checked (chain 905)",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-11",
+   "what": "Venture Global and China Gas announced an increased sales and purchase agreement for LNG starting, upsizing an earlier agreement by another.",
+   "reason": "its volumes and start year were cut, leaving 'upsizing an earlier agreement by another'",
+   "pages": [
+    "https://www.businesswire.com/news/home/20261117124885/en/Venture-Global-and-China-Gas-Announce-Increased-Long-Term-LNG-Agreement"
+   ],
+   "found_by": "a reader's verdict, checked (chain 905)",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-02",
+   "what": "A natural gas pipeline connecting to the proposed Delfin LNG project offshore in southwestern Louisiana exploded during routine maintenance.",
+   "reason": "the rupture of 3 February, told by DOE's progress report, is in the store already",
+   "pages": [
+    "https://www.bloomberg.com/news/articles/2026-02-03/pipeline-explodes-at-delfin-lng-planned-project-in-louisiana"
+   ],
+   "found_by": "a reader's verdict, checked (chain 905)",
+   "day": "2026-12-14"
+  }
+ ],
+ "passes": [
+  {
+   "day": "2026-12-14",
+   "new": 30,
+   "left_out": 2,
+   "leads": 12,
+   "leads_found": 10,
+   "usd": 0.624,
+   "searches": 21,
+   "calls": 7,
+   "search": true
+  }
+ ]
+}
