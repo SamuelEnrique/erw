@@ -26,3 +26,11 @@ Stop: 21:04 UTC on 14 December 2026 (ten hours from the start at 11:04 UTC).
 - Part D (session 24004): `docs/private_data.md`, `docs/methods/private_data.md`, the review page `docs/reviews/review-2026-12-14-private.md`, the note.
 
 ## Steps
+
+- 11:17 Part A built and pushed (`26e35ebac`): `package/src/erw/private/` (a folder, not the one file the plan named): `workspace.py`, `shapes.py`, `intake.py`, `seal.py`. A workspace is refused inside a repository or a synced folder. Fixtures, named as fixtures, in `package/tests/fixtures/private/`.
+- 11:20 A change to the plan, found by reading the license of each table: `cost_of_power_monthly` and the all-grid hub tables are held (license needed), so the run does not read them. The wholesale side is `ercot_peak_premium_monthly` (public), for Texas only; another place gets the retail side and the reason in words.
+- 11:27 Part B built and pushed (`718059a37`): `public.py` (the one step with a connection, public tables only), `run.py` (the bills run and the battery run, both sealed), `replication.py` (the Python and Stata files each run writes), `__main__.py` (the command line).
+- 11:32 Part C pushed (`3457f764d`): `package/tests/test_private_intake.py` 63 passed; `test_private_seal.py` 23 passed, 1 skipped (a symbolic link this Windows account may not make).
+- 11:34 The runs' tests pushed (`7abe9ef39`): `test_private_run.py` 20 passed.
+- 11:36 A trial outside the repository (the session's scratch folder): the two public tables pulled from the live set (114,946 and 31,080 rows), the fixture bills typed, the bills run made in 2.2 seconds, its `replicate.py` 48 of 48. One bill's retail and wholesale price worked by hand from the pulled rows: both agree. The trial's figures mix invented bills with real prices and are written nowhere.
+- Not done yet: part D's two documents, the review page, the whole suite, the landing row, the note.
