@@ -254,6 +254,8 @@ def test_the_terms_in_force_are_those_of_the_meters_last_day(tmp_path):
      "most often a rate written in cents"),
     ("demand_charge,0,USD/kW-month\nenergy_rate,0.2,USD/kWh\n", {"battery_kw": 5, "battery_kwh": 10, "round_trip": 0},
      "roundTrip is 0"),
+    ("demand_charge,0,USD/kW-month\nenergy_rate,0.2,USD/kWh\n", {"battery_kw": float("nan"), "battery_kwh": 10},
+     "batteryKw is nan"),
 ])
 def test_a_missing_or_impossible_number_is_refused_never_assumed(tmp_path, terms, kw, said):
     ws = filled(tmp_path)

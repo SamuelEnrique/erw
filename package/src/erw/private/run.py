@@ -521,7 +521,7 @@ def _run_battery(ws: Workspace, label: str, battery_kw, battery_kwh, round_trip)
         put("roundTrip", 86.0, DEFAULT_FROM)
     for field, low, high, zero, _start, unit in FIELDS:
         v = x[field]
-        if v < low or v > high or (v == 0 and not zero):
+        if v != v or v < low or v > high or (v == 0 and not zero):   # v != v: not a number, typed as nan
             raise PrivateRunRefused(f"{field} is {v:g} {unit}, outside what the tool takes ({low:g} to {high:g}"
                                     f"{'' if zero else ', not zero'}): {origin[field]}. A rate above USD 1 per kWh is "
                                     "most often a rate written in cents.")

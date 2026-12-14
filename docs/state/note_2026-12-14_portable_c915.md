@@ -18,7 +18,7 @@ Energy Research Warehouse (ERW). Kept current; newest state first. Sessions 2400
   - `replication.py`: the Python and Stata files each run writes beside its answer and CSVs.
   - `seal.py`: an audit hook. While a run is open, a connection, a second program, a write outside the workspace (the registry and the system log included) or a call through `ctypes` raises before it happens.
   - `__main__.py`: `python -m erw.private init | check | add | pull | bills | battery | load | list`.
-- **Tests**: `package/tests/test_private_intake.py`, `test_private_seal.py`, `test_private_run.py`, `test_private_load.py`: 139 tests, 138 pass, 1 skipped on Windows (a symbolic link this account may not make; a junction stands in for it there). `tests/test_session24003_private.py` runs them in the gate (7 tests).
+- **Tests**: `package/tests/test_private_intake.py`, `test_private_seal.py`, `test_private_run.py`, `test_private_load.py`: 140 tests, 139 pass, 1 skipped on Windows (a symbolic link this account may not make; a junction stands in for it there). `tests/test_session24003_private.py` runs them in the gate (7 tests).
 - **Fixtures**: `package/tests/fixtures/private/`, nine CSV files and their maker, each named `fixture_...` and saying so in its first line. Invented, not data.
 - **Documents**: `docs/private_data.md` (how to), `docs/methods/private_data.md` (every rule), `docs/methods/private_data_battery.md` (the battery run, apart, because a reviewer can open any note whose name does not shut it), the review page, a section of `package/README.md`.
 
