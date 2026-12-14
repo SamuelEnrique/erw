@@ -202,3 +202,8 @@ def SIDE_NUMBER(question, meta, n):      # noqa: N802
 # chain 910 (session 23023, the third thirty's x07): "which three states have the most solar capacity" was given the country's total
 AVOID = tuple(globals().get("AVOID", ())) + ("which state", "what state", "which states", "what states", "states have", "state has the most",
                                              "top state", "by state", "three states", "five states", "ten states", "rank", "leading state")
+
+
+# chain 910 (session 23024): this answer reads one year at a time, so a question that sets one year against another ("in 2025, against
+# 2024") is asked once a year and given one card (engine.sides_named, after the entity sides)
+YEAR_SIDES = True

@@ -183,3 +183,8 @@ def SIDE_NUMBER(question, meta, n):      # noqa: N802
             "max_usd": (key, f"Highest hourly day-ahead price of {y}", "USD {} per MWh", 2),
             "min_usd": (key, f"Lowest hourly day-ahead price of {y}", "USD {} per MWh", 2),
             "mean_usd": (key, f"Mean day-ahead price over {y}", "USD {} per MWh", 2)}[key]
+
+
+# chain 910 (session 23024): this answer reads one year at a time, so a question that sets one year against another ("in 2025, against
+# 2024") is asked once a year and given one card (engine.sides_named, after the entity sides)
+YEAR_SIDES = True
