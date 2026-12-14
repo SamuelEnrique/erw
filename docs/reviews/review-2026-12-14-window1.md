@@ -22,7 +22,7 @@ Short bullets, newest first. Times UTC. Model spend: USD 0. Progress, one line a
 
 ## Newest first
 
-- **20:24 Monday's path walked on the deployed site:** all five steps load, the figures match the demo sheet, the Grid
+- **20:21 Monday's path walked on the deployed site:** all five steps load, the figures match the demo sheet, the Grid
   tab shows 13 December on its first load. **Ask's live answer is expected to fail** (the API key is at its limit); the
   sheet now says to go straight to the stored answer on the page.
 - **19:54 For your read before it lands (22:30, with window 910's documents): `docs/accelerator/evidence_2026-12-14.md`.**
