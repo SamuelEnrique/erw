@@ -59,3 +59,9 @@ Stop: 21:04 UTC on 14 December 2026 (ten hours from the start at 11:04 UTC).
 - 13:03 `origin/main` merged in at `8e8b34acd` (chain 900's documents; no file in common). Head `1da7a3df2`. 38 files against main; 0 on the reviewer freeze's list; `scripts/freeze.py status` exit 0.
 - 13:05 On that head: six package files, 165 tests, 164 pass, 1 skipped; the gate's test and the 57 other modules, 799 OK.
 - 13:06 Row C915-1, the note and the review page brought up to it, in the same commit as these lines.
+- 13:10 A scale trial in the scratch folder (invented rows, the long table's shape and length): `pull --from-file` held a file whole in memory, 216 MB for a tenth of the table, and passed over `--start` in silence.
+- 13:14 Session 24008 (checked free) pushed (`781cead98`): `pull --from-file` keeps the rows starting in [start, end) and copies a file over 64 MB in pieces. The whole trial file, 3,141,360 rows: 23.5 seconds, 206 MB at the most; the meter run on it 6.7 seconds, 156 MB. `package/tests/test_private_pull.py`, 10 tests.
+- 13:17 Two more meter cases held by tests (`c702a436e`): a meter of power in kW, and the night the clocks go back (both hours of one o'clock kept, each at its own price).
+- 13:19 `origin/main` merged in at `6802debef`. Window 2 had added a section to the end of `landing_request_window1.md`, so the merge stopped on that file: main's file taken whole, this chain's section put after it (against main: 8 lines added, none taken away). Head `2f3b91c2f`.
+- 13:21 On that head: seven package files, 177 tests, 176 pass, 1 skipped; the gate's test and the 57 other modules, 799 OK.
+- 13:22 Row C915-1, the note and the review page brought up to it, in the same commit as these lines.
