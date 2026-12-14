@@ -2,11 +2,13 @@
 
 Energy Research Warehouse (ERW). Kept current; newest state first. Sessions 24000 to 24005. Started 11:04 UTC on 14 December 2026; stop 21:04 UTC. Model spend: USD 0 (no model API called). Step by step: `docs/state/progress_c915.md`. For Samuel in short bullets: `docs/reviews/review-2026-12-14-private.md`.
 
-## Where it stands (12:08 UTC)
+## Where it stands (12:38 UTC)
 
-- **Parts A to D are built, tested and pushed** on `wip/c915-private-data`. Nothing is on main. No frozen file is touched (`scripts/scv_freeze.py files`), no page, no table, no workflow.
-- **The whole suite is running** on a clean second worktree (`C:\Users\lossa\Documents\erw-c915-suite`, detached at `215376061`, the branch with `origin/main` merged in at `861a10f0f`), started 12:06 UTC: `scripts/suite_batches.py --batch 40`, output in this session's scratch folder. The landing row is written when it ends.
-- **The landing row is not written yet.** It goes in `docs/state/landing_request_window1.md` on this branch, as the chain asks, for chain 900.
+- **Parts A to D are built, tested and pushed** on `wip/c915-private-data`. Nothing is on main. No frozen file is touched (`scripts/scv_freeze.py files`, 0 in common), no page, no table, no workflow.
+- **The landing row is written: C915-1**, the last section of `docs/state/landing_request_window1.md` on the branch (`origin/wip/c915-private-data`), for chain 900. State: requested, can wait. Code and method notes as of `2c857e982`; `origin/main` merged in at `01950e859`.
+- **The whole suite did not finish on this laptop.** Run on `215376061` (the branch with main merged in), Claude Code stopped it for low memory at about 12:29 UTC: 17 of 46 processes had ended, all OK, 5,180 tests. It was not started again (the harness says not to, unasked). An earlier run on `1596d2eff` was stopped by this session at 11 processes, none failed, because the branch had moved.
+- **Run in its place on `2c857e982`:** the four package test files (140 tests, 139 pass, 1 skipped); the gate's own test (7 OK); the 22 modules the suite had not reached that read the method notes, the reviewer rule or the site's file lists (270 tests OK, 2 skipped); the 29 modules of the reviewer rule and the method notes, again (429 OK, 17 skipped); with the row in place, the nine tests that read the landing files (139 OK, 2 skipped). The rest of the suite from `test_session17090` on is the gate's to run.
+- **If Samuel wants the whole suite here:** in a clean worktree at the branch head, with no build, server or browser running, in PowerShell `$env:ERW_LOCK_EXEMPT = "1"`, then `..\erw\.venv\Scripts\python.exe scripts\suite_batches.py --batch 40` with its output to a file and the exit code read.
 
 ## What was built
 
@@ -44,6 +46,6 @@ Energy Research Warehouse (ERW). Kept current; newest state first. Sessions 2400
 
 ## Left on the laptop
 
-- Worktrees: `C:\Users\lossa\Documents\erw-c915` (the branch) and `C:\Users\lossa\Documents\erw-c915-suite` (clean, for the suite; remove with `git worktree remove` once the row has landed).
+- Worktree: `C:\Users\lossa\Documents\erw-c915` (the branch). The second one made for the suite, `erw-c915-suite`, was removed at 12:37 UTC.
 - The main folder is at `origin/main` as of 11:04 UTC, detached. Its two untracked files of 4 and 10 December (`docs/reviews/scv-2026-12-04/first-visit.md` and folder) are as found.
 - No workspace was made in the home folder. The trials used the session's scratch folder, with fixture files and the real public tables; their figures are written nowhere.

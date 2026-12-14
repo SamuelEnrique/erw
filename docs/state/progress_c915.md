@@ -44,4 +44,10 @@ Stop: 21:04 UTC on 14 December 2026 (ten hours from the start at 11:04 UTC).
 - 12:09 The seal also stops a process started by `multiprocessing` on Windows (`_winapi.CreateProcess`); the new files hold no form of text that only Python 3.12 or later reads (the gate runs 3.12, this laptop 3.14; checked with a script, the generated replication files too).
 - 12:12 Pushed (`d3d6d09d4`): eight files typed as a spreadsheet saves them. One fault found and mended: empty columns to the right of the table were refused with every column named as appearing twice. Now a column with no name and no value, and empty rows at the end, are passed over; a refusal names the row's own line with blank lines counted.
 - 12:16 Pushed (`015c89bb5`): the audit events of the three runs were counted (none is a `ctypes`, registry or system-log event), so inside a seal those are stopped too, with a named pipe and a write through `_winapi.CreateFile`. A Windows junction stands in for the link test this account may not make. The four test files: 138 tests, 137 pass, 1 skipped.
-- Waiting on: the whole suite (on `215376061`). Then a last run on the final head, the landing row and the note.
+- 12:19 Pushed (`e4155a37c`): a run reads a public copy's own unit and converts nothing; a month held twice is refused; a row without a number is a month not held.
+- 12:21 Pushed (`5ff027cc5`): a battery size typed as not-a-number is refused.
+- 12:24 Pushed (`2c857e982`): `pull` checks that a start or an end is a date before anything is asked. The four test files: 140 tests, 139 pass, 1 skipped; on a CRLF copy 138 pass, 2 skipped.
+- 12:29 The whole suite was stopped by Claude Code for low memory: 17 of 46 processes ended, all OK, 5,180 tests, on `215376061`. Not started again. Its clean worktree was removed at 12:37.
+- 12:33 In its place, on `2c857e982`: the 22 modules the suite had not reached that read the method notes, the reviewer rule or the site's file lists, 270 tests OK; the 29 modules of the reviewer rule and the notes from the part that had run, 429 OK.
+- 12:36 `origin/main` merged in again (`01950e859`, chain 900's AVERT tables) and the landing row pushed (`0738357af`): C915-1, the last section of `docs/state/landing_request_window1.md`. The nine tests that read the landing files: 139 OK.
+- 12:38 The review page and the note brought up to this state.
