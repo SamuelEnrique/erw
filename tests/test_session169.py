@@ -315,6 +315,10 @@ class MarketRun(unittest.TestCase):
         # session 14500: a series that ends three calendar years back is not drawn; the test's series ends in 2023 and
         # these tests are not about its age (tests/test_session14500_thesis.py pins the rule)
         self.stale, R.STALE_YEARS = R.STALE_YEARS, 99
+        # chain 905: these tests are not about the fit check, which refuses this niche on a catalog of one outside series
+        # (tests/test_session22000_fit.py pins it); it is switched off here as THESIS_FIT=off switches it off in a run
+        self.fit_env = os.environ.get("THESIS_FIT")
+        os.environ["THESIS_FIT"] = "off"
         SR.catalog = lambda table_dir, log=None: [dict(SR.BY_ID["eia:generation:GEO"])]
         SR.pull = lambda entry, count, table_dir=None, log=None, raw_dir=None: json.loads(json.dumps(SERIES))
         import pandas as pd
@@ -330,6 +334,10 @@ class MarketRun(unittest.TestCase):
     def tearDown(self):
         SR.pull, SR.catalog, R.tb.policy_candidates = self.real
         R.STALE_YEARS = self.stale
+        if self.fit_env is None:
+            os.environ.pop("THESIS_FIT", None)
+        else:
+            os.environ["THESIS_FIT"] = self.fit_env
 
     def run_it(self):
         r = FakeR(self.client)

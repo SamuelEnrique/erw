@@ -37,7 +37,21 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-import series as sr  # noqa: E402
+
+
+def _series():
+    """series.py under the name run.py loads it by ("erw_thesis_series"), so that a run and its fit check share one module."""
+    import importlib.util
+    if "erw_thesis_series" in sys.modules:
+        return sys.modules["erw_thesis_series"]
+    spec = importlib.util.spec_from_file_location("erw_thesis_series", os.path.join(HERE, "series.py"))
+    mod = importlib.util.module_from_spec(spec)
+    sys.modules["erw_thesis_series"] = mod
+    spec.loader.exec_module(mod)
+    return mod
+
+
+sr = _series()
 
 MIN_FIT = 2                 # the line of 14 December 2026: "With fewer than two, the builder refuses the niche"
 MIN_POINTS = sr.MIN_POINTS  # 8

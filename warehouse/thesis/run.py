@@ -81,9 +81,15 @@ es = _load("erw_thesis_store", os.path.join(HERE, "store.py"))      # session 14
 pv = _load("erw_thesis_providers", os.path.join(HERE, "providers.py"))   # session 150: the data providers of the fetch stage
 sr = _load("erw_thesis_series", os.path.join(HERE, "series.py"))     # session 169: the real series a trend is drawn with
 ev = _load("erw_thesis_events", os.path.join(HERE, "events.py"))     # chain 845: the year's events, found before the writer
+ft = _load("erw_thesis_fit", os.path.join(HERE, "fit.py"))          # chain 905: the niche's own series, checked before the writer
 import iso_prices as ip  # noqa: E402
 
 TABLE_DIR = None                # --in-dir: read the warehouse's tables from another folder (a working copy has few of them)
+
+
+class Refused(RuntimeError):
+    """Chain 905: the fit check refused the niche before any call was paid for (warehouse/thesis/fit.py). Its text is the
+    refusal a reader is given: the niche by name, its question, and what the warehouse holds nearest."""
 
 FORMAT = pv.PITCHBOOK.format     # "erw-pitchbook-1": the request a run writes is PitchBook's, as before session 150
 RUN_USD = 1.0                   # one run's hard stop unless --max-usd says less (session 169: the owner lowered it from 2.00)
@@ -1728,6 +1734,18 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
     cat = [e for e in cat if not HELD_SERIES.search(f"{e['id']} {e.get('title', '')}")]      # session 14500: no series of a held grid
     cat = [e for e in cat if not NOT_SHOWN_SUBJECT.search(f"{e['id']} {e.get('title', '')}".replace("_", " "))]      # nor one about batteries or storage
     log(f"  series catalog: {n_cat - len(cat)} series of grids held for a license are not offered")
+    # chain 905 (review-2026-12-11-thesis.md: twenty-seven tries failed the bar's line 2, no series of the niche's own
+    # question being held): the fit check, before any call is paid for. A niche with fewer than two current series that
+    # measure its own question is refused by name, with what the warehouse holds nearest (THESIS_FIT=off runs it anyway,
+    # the check logged)
+    fit = ft.check(niche, cat, dt.date.today(), TABLE_DIR or ip.OUT_DIR)
+    for ln_ in ft.lines(fit):
+        log("  " + ln_)
+    r.fit = fit
+    if not fit["ok"] and os.environ.get("THESIS_FIT", "on") != "off":
+        raise Refused(fit["refusal"])
+    own_ids_ = [f["id"] for f in fit["fits"]] if fit["how"] == "listed" else []
+    own_first = [next(e for e in cat if e["id"] == i) for i in dict.fromkeys(own_ids_) if any(e["id"] == i for e in cat)]
     # session 14500: the words a series about this niche would carry, from one small call. The niche's own words find
     # "transmission" for grid-enhancing technologies and miss the curtailment and queue series that measure what it
     # serves; three runs of 6 December drew one trend or none for that reason.
@@ -1739,11 +1757,18 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
     outside = [e for e in near if e.get("source") != "ERW"]
     seen = set()
     near = [e for e in first + [e for e in near if e.get("source") == "ERW"] if not (e["id"] in seen or seen.add(e["id"]))][:max(0, 80 - len(outside))] + outside
+    if own_first:      # chain 905: the niche's own series first, each once, then the rest as before
+        mine = {e["id"] for e in own_first}
+        near = own_first + [e for e in near if e["id"] not in mine]
     # what each offered table holds, in its own header's words, so that a trend and a term say what is counted
     held = list(dict.fromkeys(e["table"] for e in near if e.get("source") == "ERW" and e.get("table")))[:14]
     table_lines = "\n".join(f"{n}: {table_about(n, full=True)}" for n in held)
+    mine_ = {e["id"] for e in own_first}
     near_lines = "\n".join(f"[W{i}] {e['title']} ({e.get('table') or e['source']}, {e.get('unit') or 'unit not stated'}, {e.get('span') or e['freq']})"
-                           for i, e in enumerate(near, 1))
+                           + (" (the niche's own series)" if e["id"] in mine_ else "") for i, e in enumerate(near, 1))
+    own_rule = (f"The series marked \"the niche's own series\" measure this niche's own question ({fit['question']}): write the trends on "
+                "them, one trend a series and each on a different measure, before any other series; a trend is written on an unmarked "
+                "series only when every marked one has a trend. " if own_first else "")
     today = dt.date.today()
     since = today - dt.timedelta(days=365)
     # chain 845 (the eighteen verdicts of 10 December: the events of the year a principal opens the report for were
@@ -1862,7 +1887,7 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         "series, it is not a source. Below the list, each table says what its series count: write a trend, and a term of the "
         "scope, about exactly that (a queue of power plants waiting to connect is not a queue of datacenters; utilities' "
         "purchases of enrichment are not HALEU production), and where the series is a neighbour of the niche's own subject, "
-        "say in the claim why it bears on the niche.\n\nThe series:\n" + (near_lines or "none")
+        "say in the claim why it bears on the niche. " + own_rule + "\n\nThe series:\n" + (near_lines or "none")
         + "\n\nWhat the tables hold:\n" + (table_lines or "none")),
         notes, SCHEMA_M1, model=None)       # chain 805: the run's writer model, which follows the list; the small one named no series in two runs of three
     # session 14500: no trend or title about batteries or storage (the owner's word of 6 December 2026): such a trend is deleted
@@ -2099,7 +2124,8 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
     state = {"run_id": run_id, "niche": niche, "stage": stage, "geography": geography, "model": r.model, "small_model": SMALL, "cost": r.cost, "calls": r.calls,
              "searches": r.searches, "sources": r.sources, "erw": r.erw, "notes": notes, "m1": m1, "m2": m2, "picks": picks, "pulls": pulls,
              "series_requests": count.n, "write": w, "policy": chosen, "company_search": COMPANY_SEARCH,
-             "scope_check": getattr(r, "scope_record", None) or {}, "status_pass": getattr(r, "status_found", None) or {}}
+             "scope_check": getattr(r, "scope_record", None) or {}, "status_pass": getattr(r, "status_found", None) or {},
+             "fit": {k: fit.get(k) for k in ("key", "name", "how", "question", "ok")} | {"drawable": [f["id"] for f in fit["drawable"]], "fits": [f["id"] for f in fit["fits"]]}}
     if events_from:      # chain 845: the events offered, by this run's own source ids, for a later assembly with no model
         state["year_events"], state["events_from"] = r.year_events, str(events_from)      # not "offered": the series pick reuses that name
     if research_from:
@@ -3391,6 +3417,16 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             for t in whole:
                 log(f"  trend {t['n']} ({t['title']!r}): its series is of the whole fleet, a neighbouring subject of a niche about a part of it; left out of the report")
             trends = [dict(t, n=i) for i, t in enumerate([t for t in trends if t not in whole], 1)]
+    # chain 905 (the fit check, warehouse/thesis/fit.py; the bar's line 2 asks that each series bear on this niche rather
+    # than on a neighbouring subject): for a niche whose own question and series are written down, a trend drawn from a
+    # series that is not among them is left out while MIN_FIT trends of the niche's own series stay drawn
+    is_own = ft.own_ids(niche)
+    if is_own is not None:
+        other = [t for t in trends if t["series"] and not is_own(t["series"]["id"])]
+        if other and len([t for t in trends if t["series"] and is_own(t["series"]["id"])]) >= ft.MIN_FIT:
+            for t in other:
+                log(f"  trend {t['n']} ({t['title']!r}): its series {t['series']['id']} is not among the niche's own (fit.py); left out of the report")
+            trends = [dict(t, n=i) for i, t in enumerate([t for t in trends if t not in other], 1)]
     # chain 845 (both readers of nuclear try 4: "trends 1 and 2 are one flat fact drawn twice", the megawatts thermal
     # and the count of the same approvals): of two trends drawn from one table and one entity whose variables differ
     # only in how the same thing is counted, the first stays, when two trends still stand without the second
@@ -4986,6 +5022,12 @@ def one(conn, run_id, niche, stage, geography, args, log):
         line = (f"thesis run {run_id}: {r.calls} calls, {r.searches} searches, USD {usd:.4f}, {(time.time() - t0) / 60:.1f} min; trends {len(report['trends'])}"
                 + (f" ({drawn} drawn with a real series)" if market else "") + f"; funnel {' > '.join(str(s['n']) for s in f) or 'a connector tab'}; state {os.path.relpath(path, ROOT)}")
         log(line); print(line)
+    except Refused as exc:      # chain 905: refused by the fit check before any call was paid for
+        usd = r.cost if r is not None else 0.0
+        log(f"run {run_id} REFUSED by the fit check: {exc}")
+        if conn is not None:
+            fail(conn, run_id, str(exc), usd)
+        print(f"thesis run {run_id} REFUSED: {exc}")
     except tb.Budget as exc:
         usd = r.cost if r is not None else 0.0
         log(f"run {run_id} stopped at its spending limit: {exc}")

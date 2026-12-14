@@ -1,0 +1,208 @@
+"""Session 22000 (chain 905, lab-desktop window 2): Thesis Builder's fit check, before the writer.
+
+Energy Research Warehouse (ERW). No model call, no network. Twenty-seven tries of two niches failed the bar's line 2
+(every trend a real series that measures the niche) because the warehouse held no series of either niche's own question
+(docs/reviews/review-2026-12-11-thesis.md). warehouse/thesis/fit.py checks, before any call is paid for, that a niche's
+own question has at least two current, moving series a run can draw; with fewer, the builder refuses the niche by name and
+says what the warehouse holds nearest. These tests hold:
+  - a listed niche is matched by any of its names; its series fit only when current, long enough and moving;
+  - two ways of counting one thing are one measure, and at most two charts come from one table;
+  - a refusal names the niche, its question and what is held nearest, and run.py raises it before any model call;
+  - a niche not on the list is checked by its words, and the result says so;
+  - the new series (Berkeley Lab's withdrawals by year, the queues' own yearly rows) are computed from the rows as they
+    stand, and a written title for one series stands first.
+"""
+
+import datetime as dt
+import importlib.util
+import os
+import shutil
+import sys
+import tempfile
+import unittest
+
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
+
+
+def _load(name, *parts):
+    if name in sys.modules:
+        return sys.modules[name]
+    spec = importlib.util.spec_from_file_location(name, os.path.join(ROOT, *parts))
+    mod = importlib.util.module_from_spec(spec)
+    sys.modules[name] = mod
+    spec.loader.exec_module(mod)
+    return mod
+
+
+SR = _load("erw_thesis_series", "warehouse", "thesis", "series.py")
+FT = _load("erw_thesis_fit", "warehouse", "thesis", "fit.py")
+TODAY = dt.date(2026, 12, 14)
+
+
+def entry(table, entity, variable, span, n=40, freq="P1M", title=""):
+    return {"id": f"erw:{table}|{entity}|{variable}", "source": "ERW", "table": table, "entity": entity, "variable": variable,
+            "unit": "", "freq": freq, "title": title or f"{variable}, {entity}", "span": span, "n": n}
+
+
+class Match(unittest.TestCase):
+    def test_names(self):
+        for name in ("Merchant battery storage in ERCOT", "merchant battery storage in ercot", "Battery storage in Texas",
+                     "Projects that leave the interconnection queue", "Datacenter time to power", "data center time to power",
+                     "Nuclear restarts and uprates", "curtailed power and where surplus goes"):
+            self.assertIsNotNone(FT.match(name), name)
+        self.assertIsNone(FT.match("hydrogen electrolyzers"))
+
+    def test_every_niche_has_a_question_and_ten_or_more_are_listed(self):
+        self.assertGreaterEqual(len(FT.NICHES), 10)
+        for n in FT.NICHES:
+            self.assertTrue(n["question"].endswith("?"), n["key"])
+            self.assertEqual(len({n["key"] for n in FT.NICHES}), len(FT.NICHES))
+
+    def test_held_grids_as_the_run_holds_them(self):
+        run = _load("erw_thesis_run", "warehouse", "thesis", "run.py")
+        self.assertEqual(FT.HELD.pattern, run.HELD_SERIES.pattern)
+
+
+class Check(unittest.TestCase):
+    def setUp(self):
+        self.dir = tempfile.mkdtemp()
+
+    def tearDown(self):
+        shutil.rmtree(self.dir, ignore_errors=True)
+
+    def test_two_current_series_fit_and_one_refuses(self):
+        cat = [entry("storage_buildout_monthly", "iso:ercot", "battery_operating_mw", "2015-01-01 to 2026-10-01"),
+               entry("ercot_as_prices_monthly", "ercot:RRS", "mcpc_dam_mean", "2018-01-01 to 2026-10-01")]
+        r = FT.check("Merchant battery storage in ERCOT", cat, TODAY)
+        self.assertTrue(r["ok"])
+        self.assertEqual(len(r["drawable"]), 2)
+        self.assertEqual(r["refusal"], "")
+        r = FT.check("Merchant battery storage in ERCOT", cat[:1] + [entry("storage_buildout_monthly", "us:total", "battery_operating_mw", "2015-01-01 to 2026-10-01")], TODAY)
+        self.assertFalse(r["ok"])
+        self.assertIn('Thesis Builder does not write "Merchant battery storage in ERCOT"', r["refusal"])
+        self.assertIn("How much battery storage operates in ERCOT", r["refusal"])
+        self.assertIn("Held nearest:", r["refusal"])
+        self.assertIn("battery_operating_mw, us:total", r["refusal"])      # the near rule's series, by its title
+
+    def test_stale_series_do_not_fit(self):
+        cat = [entry("storage_buildout_monthly", "iso:ercot", "battery_operating_mw", "2015-01-01 to 2025-06-01"),
+               entry("ercot_as_prices_monthly", "ercot:RRS", "mcpc_dam_mean", "2018-01-01 to 2026-10-01")]
+        r = FT.check("Merchant battery storage in ERCOT", cat, TODAY)
+        self.assertFalse(r["ok"])
+        self.assertTrue(any("2025-06" in u["why"] for u in r["unfit"]))
+        a = entry("interconnection_durations_summary", "lbnl_durations:us", "median_months", "1999-01-01 to 2023-01-01", freq="P1Y")
+        self.assertEqual(FT.currency(a, TODAY)[0], "stale")
+        a["span"] = "1999-01-01 to 2024-01-01"
+        self.assertEqual(FT.currency(a, TODAY)[0], "current")
+        # a table of snapshot and yearly rows is read by its yearly rows (coverage interval ";P1Y")
+        b = entry("iso_queue_snapshot_summary", "iso_queue:caiso", "withdrawn_count", "2006-01-01 to 2025-01-01", freq=";P1Y")
+        self.assertEqual(FT.currency(b, TODAY)[0], "current")
+
+    def test_level_series_do_not_fit(self):
+        pts = [["2018-01-01", 10.0], ["2019-01-01", 12.0], ["2020-01-01", 15.0], ["2021-01-01", 15.0], ["2022-01-01", 15.0],
+               ["2023-01-01", 15.0], ["2024-01-01", 15.0], ["2025-01-01", 15.0]]
+        self.assertEqual(FT.level(pts), "2020")
+        self.assertEqual(FT.level(pts[:5]), "")
+        pts[-1][1] = 16.0
+        self.assertEqual(FT.level(pts), "")
+
+    def test_one_measure_counted_once_and_two_charts_a_table(self):
+        fits = [{"id": "a", "table": "t1", "measure": "m1"}, {"id": "b", "table": "t1", "measure": "m1"},
+                {"id": "c", "table": "t1", "measure": "m2"}, {"id": "d", "table": "t1", "measure": "m3"}, {"id": "e", "table": "t2", "measure": "m4"}]
+        self.assertEqual([f["id"] for f in FT._count(fits)], ["a", "c", "e"])
+
+    def test_held_grid_series_are_not_offered(self):
+        cat = [entry("storage_buildout_monthly", "iso:pjm", "battery_operating_mw", "2015-01-01 to 2026-10-01"),
+               entry("storage_buildout_monthly", "iso:ercot", "battery_operating_mw", "2015-01-01 to 2026-10-01")]
+        self.assertEqual([e["entity"] for e in FT.offered(cat)], ["iso:ercot"])
+
+    def test_a_niche_with_no_series_of_its_own_is_refused(self):
+        cat = [entry("ercot_large_load_status", "ercot:large_load", "approved_to_energize_mw", "2025-05-28 to 2026-06-19", n=12)]
+        r = FT.check("Datacenter time to power", cat, TODAY)
+        self.assertFalse(r["ok"])
+        self.assertIn("holds 0 current series", r["refusal"])
+        self.assertIn("approved_to_energize_mw", r["near"][0]["id"])
+
+    def test_a_niche_not_listed_is_checked_by_its_words(self):
+        cat = [entry("eia_hydrogen_monthly", "us", "hydrogen_electrolyzer_capacity", "2015-01-01 to 2026-10-01"),
+               entry("eia_hydrogen_monthly", "us", "hydrogen_electrolyzer_output", "2015-01-01 to 2026-10-01"),
+               entry("eia_gas_monthly", "us", "gas_output", "2015-01-01 to 2026-10-01")]
+        r = FT.check("hydrogen electrolyzer output", cat, TODAY)
+        self.assertEqual(r["how"], "words")
+        self.assertIn("erw:eia_hydrogen_monthly|us|hydrogen_electrolyzer_output", [f["id"] for f in r["fits"]])
+        self.assertNotIn("erw:eia_gas_monthly|us|gas_output", [f["id"] for f in r["fits"]])
+        self.assertTrue(any("by its words only" in ln for ln in FT.lines(r)))
+
+    def test_own_ids_names_the_rules_series(self):
+        is_own = FT.own_ids("Merchant battery storage in ERCOT")
+        self.assertTrue(is_own("erw:ercot_as_prices_monthly|ercot:ECRS|mcpc_dam_mean"))
+        self.assertFalse(is_own("erw:storage_buildout_monthly|us:total|battery_operating_mw"))
+        self.assertFalse(is_own("eia:generation:SUN"))
+        self.assertIsNone(FT.own_ids("hydrogen electrolyzers"))
+
+
+class Refusal(unittest.TestCase):
+    def test_run_refuses_before_any_call(self):
+        run = _load("erw_thesis_run", "warehouse", "thesis", "run.py")
+
+        class NoCall:
+            model, max_usd, cost, calls, searches = "writer", 1.0, 0.0, 0, 0
+            sources, erw, partial = {}, [], None
+
+            def __getattr__(self, name):
+                raise AssertionError(f"a call was made before the fit check refused: {name}")
+
+        empty = tempfile.mkdtemp()
+        old, old_env = run.TABLE_DIR, os.environ.pop("THESIS_FIT", None)
+        run.TABLE_DIR = empty
+        try:
+            with self.assertRaises(run.Refused) as cm:
+                run.execute_market(NoCall(), "test-run", "Datacenter time to power", "", "United States", lambda *_: None)
+            self.assertIn('does not write "Datacenter time to power"', str(cm.exception))
+        finally:
+            run.TABLE_DIR = old
+            if old_env is not None:
+                os.environ["THESIS_FIT"] = old_env
+            shutil.rmtree(empty, ignore_errors=True)
+
+
+class NewSeries(unittest.TestCase):
+    def test_withdrawals_by_year_from_berkeley_labs_rows(self):
+        import pandas as pd
+        df = pd.DataFrame({"q_status": ["withdrawn", "withdrawn", "withdrawn", "active", "withdrawn", "withdrawn"],
+                           "wd_date": ["2023-02-01", "2023-11-30", "2025-05-05", "", "", "2026-01-15"],
+                           "capacity_mw": ["100", "50.5", "200", "999", "70", "10"], "q_year": ["2020", "2021", "2025", "2025", "2019", "2025"]})
+        n = dict(SR.event_points("lbnl_interconnection_queue", "withdrawn_count", df, "2026-12-14"))
+        mw = dict(SR.event_points("lbnl_interconnection_queue", "withdrawn_mw", df, "2026-12-14"))
+        self.assertEqual(n, {"2023-01-01": 2.0, "2024-01-01": 0.0, "2025-01-01": 1.0})      # no date: no year; 2026 past the file's last year
+        self.assertEqual(mw["2023-01-01"], 150.5)
+        self.assertEqual(mw["2024-01-01"], 0.0)
+
+    def test_written_title_for_one_series_stands_first(self):
+        self.assertEqual(SR.title_of("ercot_as_prices_monthly", "ercot:RRS", "mcpc_dam_mean"),
+                         "ERCOT's day-ahead price of Responsive Reserve capacity, the month's hourly average")
+        self.assertIn("ERCOT's battery fleet", SR.title_of("ercot_storage_dam_awards_monthly", "ercot:esr_fleet", "revenue_total_usd_per_mw"))
+        # a variable of the table with no written title keeps the table's words
+        self.assertTrue(SR.title_of("ercot_as_prices_monthly", "ercot:RRS", "mcpc_dam_max").startswith("mcpc dam max"))
+
+    def test_queue_summary_offers_its_yearly_rows_only(self):
+        d = tempfile.mkdtemp()
+        try:
+            rows = ["entity,variable,ts_utc,value,unit,freq"]
+            for y in range(2010, 2027):
+                rows.append(f"iso_queue:caiso,withdrawn_count,{y}-01-01T00:00:00Z,{y - 2000},count,P1Y")
+            for i in range(9):
+                rows.append(f"iso_queue:caiso:gas,active_mw,2026-10-{10 + i}T00:00:00Z,{i},MW,")
+            with open(os.path.join(d, "iso_queue_snapshot_summary.csv"), "w", encoding="utf-8") as f:
+                f.write("# test table\n" + "\n".join(rows) + "\n")
+            cat = SR.warehouse_catalog(d)
+            ids = [e["id"] for e in cat if e["table"] == "iso_queue_snapshot_summary"]
+            self.assertEqual(ids, ["erw:iso_queue_snapshot_summary|iso_queue:caiso|withdrawn_count"])
+            s = SR.pull(cat[[e["id"] for e in cat].index(ids[0])], SR.Count(None), d)
+            self.assertEqual(s["points"][-1][0][:4], "2025")      # the year not ended is not drawn
+        finally:
+            shutil.rmtree(d, ignore_errors=True)
+
+
+if __name__ == "__main__":
+    unittest.main()
