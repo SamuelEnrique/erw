@@ -157,8 +157,8 @@ def compute(in_dir=None, question=None):
     if span:
         raise NoData(f"the question names a span this answer does not read ({span.group(1)}); it reads a calendar year named, or the last twelve whole months")
     if " marginal " in w:      # chain 910 (n03): refused by name, where before the question went to no answer at all
-        raise NoData("the question asks for a marginal rate; the hourly CO2 rates this answer reads are each grid's average rate (EIA-930), and no "
-                     "marginal rate is among the warehouse's registered tables")
+        raise NoData("the question asks for a marginal rate; the hourly CO2 rates this answer reads are each grid's average rate (EIA-930), and EPA AVERT's "
+                     "marginal rates (epa_avert_marginal_co2_hourly, registered on 14 December 2026) are not read by this answer")
     mw, stated = _mw(question)
     grids = _grids(question)
     asked = _asked(question)
