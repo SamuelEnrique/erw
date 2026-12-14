@@ -148,3 +148,15 @@ Script `runs/c900/ieso_waits.py` (its docstring is the method in full), output `
   proposal left the list in any copy.
 - **For the method note** (after the freeze, row AF11): a section "Ontario (Canada)" with these lines and the rule that
   differs.
+
+## Leads not read, and why (session 21016)
+
+- **PNNL-38441** (a 2026 review of large-load interconnection practice): www.pnnl.gov redirects the PDF to
+  pnnldoc.pnnl.gov, whose robots file answered 403; nothing of that host was asked again.
+- **Georgia Power's quarterly large-load reports** (Georgia PSC Docket 55378; one is held in
+  `utility_large_load_queue_totals`): the Georgia PSC's terms are on the license record as "needs written permission"
+  (read 1775). No further filing was read.
+- **BC Hydro's transmission load statistics** ("Interconnections Statistics ... Transmission Load", quarterly PDFs on
+  app.bchydro.com): BC Hydro's terms are on the license record as needing express permission to copy (read 1398), and
+  app.bchydro.com did not answer its robots request. Not fetched.
+- **SPP's High Impact Large Load process**: no request-level list found published; SPP's own figures are aggregates.
