@@ -1,0 +1,192 @@
+
+== 1 no derived field at all (instrument empty): 24 rows
+    federalregister:2026-25260 | 2026-12-11 | BLM | notice |  | Public Land Order No. 7968; John R. Fox Range, Fort Huachuca Withdrawal, Arizona
+    federalregister:2026-24030 | 2026-11-27 | BLM | notice |  | Proposed Class II Reinstatement of Terminated Oil and Gas Lease MTM 111932 Richland County
+    federalregister:2026-24029 | 2026-11-27 | BLM | notice |  | Proposed Class II Reinstatement of Terminated Oil and Gas Lease NDM 111938, Billings Count
+    federalregister:2026-23605 | 2026-11-19 | BLM | notice |  | Notice of Application for 299 ROW Application for Coastal Connect Services, LLC; Florida
+    federalregister:2026-21645 | 2026-10-23 | BLM | notice |  | Termination of the Environmental Impact Statement and Associated Resource Management Plan 
+    federalregister:2026-16070 | 2026-08-06 | BLM | notice |  | Notice of Proposed Reinstatement of BLM New Mexico Terminated Oil and Gas Lease: NMNM14203
+    federalregister:2026-15270 | 2026-07-29 | BLM | notice |  | Notice of Intent To Prepare a Resource Management Plan Amendment and Environmental Impact 
+    federalregister:2026-12734 | 2026-06-24 | BLM | proposed_rule |  | Oil and Gas Leasing
+    federalregister:2026-10826 | 2026-06-01 | BLM | notice |  | Notice of Realty Action: Calcasieu Pass Non-Competitive Direct Sale, Cameron Parish, LA
+    federalregister:2026-09441 | 2026-05-12 | BLM | notice |  | Notice of Proposed Reinstatement of BLM New Mexico Terminated Oil and Gas Lease: TXNM13942
+    federalregister:2026-08563 | 2026-05-04 | BLM | notice |  | Proposed Reinstatement of BLM New Mexico Terminated Oil and Gas Leases: NMNM128371 and NMN
+    federalregister:2026-08331 | 2026-04-29 | BLM | notice |  | Notice of Proposed Reinstatement of BLM New Mexico Terminated Oil and Gas Leases: NMNM1303
+    federalregister:2026-08330 | 2026-04-29 | BLM | notice |  | Proposed Reinstatement of BLM New Mexico Terminated Oil and Gas Lease: NMNM105294482
+    federalregister:2026-08235 | 2026-04-28 | Interior | notice |  | National Environmental Policy Act Implementing Procedures for the Bureau of Land Managemen
+    federalregister:2026-07397 | 2026-04-16 | BLM | notice |  | Notice of Realty Action: Recreation and Public Purposes Act Classification; Rapides and La
+    federalregister:2026-04538 | 2026-03-09 | BLM | notice |  | Notice of Proposed Reinstatement of BLM New Mexico Terminated Oil and Gas Lease: NMNM13934
+    federalregister:2026-03396 | 2026-02-20 | BLM | notice |  | Notice of Proposed Reinstatement of BLM New Mexico Terminated Oil and Gas Leases, Lea and 
+    federalregister:2026-02181 | 2026-02-03 | BLM | notice |  | Call for Nominations and Comments for the 2026 Coastal Plain Oil and Gas Lease Sale
+    federalregister:2025-22812 | 2025-12-15 | BLM | notice |  | Public Land Order No. 7967; National Defense Operating Area Withdrawal, San Diego and Impe
+    federalregister:2025-22820 | 2025-12-15 | BLM | rule |  | Waste Prevention, Production Subject to Royalties, and Resource Conservation; Extension of
+    federalregister:2025-21454 | 2025-11-28 | BLM | notice |  | Notice of Proposed Reinstatement of BLM New Mexico Terminated Oil and Gas Leases: NMNM 141
+    federalregister:2025-19982 | 2025-11-17 | BLM | rule |  | Rescission of the Management and Protection of the National Petroleum Reserve in Alaska Re
+    federalregister:2025-19624 | 2025-10-22 | BLM | notice |  | Call for Nominations and Comments for the 2025 National Petroleum Reserve in Alaska Oil an
+    federalregister:2025-19237 | 2025-10-02 | BLM | notice |  | Implementing Section 50203 of the One Big Beautiful Bill Act
+   of them: retrieved_at empty 24 ; text_status empty 24 ; scored 0
+
+== 2 status line 'request for comment', instrument application, title without application/request/petition: 18 rows
+    federalregister:2026-21634 | 2026-10-23 | application | filed | General Applicability Public Interest Waiver to Indian Tribes Proposed Extension of Manufa
+    federalregister:2026-21623 | 2026-10-22 | application | filed | Draft NUREG: Report on Waste Burial Charges: Changes in Decommissioning Waste Disposal Cos
+    federalregister:2026-14702 | 2026-07-22 | application | filed | Draft NUREG: Training Review Criteria and Procedures
+    federalregister:2026-11290 | 2026-06-05 | application | filed | State of Indiana: NRC Staff Assessment of a Proposed Agreement Between the Nuclear Regulat
+    federalregister:2026-10702 | 2026-05-29 | application | filed | State of Indiana: NRC Staff Assessment of a Proposed Agreement Between the Nuclear Regulat
+    federalregister:2026-10323 | 2026-05-22 | application | filed | State of Indiana: NRC Staff Assessment of a Proposed Agreement Between the Nuclear Regulat
+
+== 3 a flow written 'dekatherms/day', 'Dth/day' or 'dekatherms a day' in the abstract or first paragraph, figure empty: 2 rows
+    federalregister:2026-19907 | 2026-09-29 |  | Guardian Pipeline, LLC; Notice of Schedule for the Preparation of an Environmental Assessm
+    federalregister:2025-23297 | 2025-12-18 |  | Northwest Pipeline, LLC; Notice of Availability of the Environmental Assessment for the Pr
+
+== 3b the same wording, figure filled: 1 rows
+    federalregister:2026-04871 | 2026-03-12 | 627000 | Dth/d | Venture Global Gator Express, LLC; Notice of Request Under Blanket Authorization and Estab
+
+== 4 'Hawai' in the title, abstract or first paragraph, states without HI: 3 rows
+    federalregister:2026-22161 | 2026-10-30 |  | Longboard TerminalCo, LLC; Notice of Scoping Period Requesting Comments on Environmental I
+    federalregister:2026-14716 | 2026-07-22 | ID | Notice of Inventory Completion: U.S. Department of Energy, Idaho Operations Office, Idaho 
+    federalregister:2026-05037 | 2026-03-16 | CA | Notice of Intended Repatriation: U.S. Department of Energy, Office of Petroleum Reserves, 
+
+== 5 FERC hydro notices whose first paragraph is the one opening line, states empty: 3 rows
+    federalregister:2026-19583 | 2026-09-24 |  | GR Catalyst One, LLC; Notice of Application Accepted for Filing and Soliciting Motions To 
+    federalregister:2026-19582 | 2026-09-24 |  | GR Catalyst One, LLC; Notice of Scoping Period Requesting Comments on Environmental Issues
+    federalregister:2026-19241 | 2026-09-21 |  | NorthWestern Energy; Notice of Application Accepted for Filing, Soliciting Motions To Inte
+   the same opening line, states filled: 86
+
+== 6 'Notice of Intent To Prepare an Environmental Assessment', dates empty: 57 rows
+    federalregister:2026-24226 | 2026-11-30 |  | Greenwood County, South Carolina; Notice of Intent To Prepare an Environmental Assessment
+    federalregister:2026-23889 | 2026-11-24 |  | The City of Columbus, Ohio; Notice of Intent To Prepare an Environmental Assessment
+    federalregister:2026-23831 | 2026-11-24 |  | Seefeld Corporation; Notice of Intent To Prepare an Environmental Assessment
+    federalregister:2026-23231 | 2026-11-16 |  | Great River Hydro, LLC; Notice of Intent To Prepare an Environmental Assessment
+    federalregister:2026-21984 | 2026-10-28 |  | Northern States Power Company; Notice of Intent To Prepare an Environmental Assessment
+    federalregister:2026-21990 | 2026-10-28 |  | Northern States Power Company; Notice of Intent To Prepare an Environmental Assessment
+   the same title, dates filled: 4
+
+== 7a an evidence span that holds a rule line '-----': 71 rows
+    federalregister:2026-25357 | 2026-12-14 | PECO Energy Company; Building for the Future Through Electric Regional Transmission Planni
+    federalregister:2026-25076 | 2026-12-10 | Double E Pipeline, LLC; Notice of Schedule for the Preparation of an Environmental Assessm
+    federalregister:2026-23894 | 2026-11-24 | Southern Star Central Gas Pipeline, Inc.; Notice of Schedule for the Preparation of an Env
+    federalregister:2026-23835 | 2026-11-24 | Tres Palacios Gas Storage LLC; Notice of Schedule for the Preparation of an Environmental 
+    federalregister:2026-23442 | 2026-11-18 | Natural Gas Pipeline of America, LLC; Horizon Pipeline Company, LLC; Notice of Schedule fo
+    federalregister:2026-22721 | 2026-11-06 | Transcontinental Gas Pipe Line Company, LLC; Notice of Schedule for the Preparation of an 
+
+== 7b figure_evidence that begins in mid-sentence (a lower-case letter, a stop or a comma first): 37 rows
+    federalregister:2026-24230 | 2026-11-30 | rface area of 2.5 acres; (4) an existing 48-foot-long headgate structure, equipped with tw
+    federalregister:2026-23834 | 2026-11-24 | souri 63385, filed in the above referenced docket, a prior notice request pursuant to sect
+    federalregister:2026-23285 | 2026-11-16 | h inflatable rubber crest gates with maximum crest elevations of 136 feet National Geodeti
+    federalregister:2026-20997 | 2026-10-14 | .2 feet msl; a reservoir with a surface area of 19 acres, storage capacity of 163 acre-fee
+    federalregister:2026-20881 | 2026-10-13 | ong, 4-foot-high flashboard section from the center of the spillway to the South Carolina 
+    federalregister:2026-20883 | 2026-10-13 | ower reservoirs consisting of: (a) a 17-foot diameter, 200-foot-high vertical shaft; (b) a
+
+== 7c place_words that begin in mid-sentence: 14 rows
+    federalregister:2026-21425 | 2026-10-20 | 's Office of Fossil Energy (now known as the Hydrocarbons and Geothermal Energy Office) au
+    federalregister:2026-20345 | 2026-10-05 | preparation.'' The CP, which is immediately effective, authorizes TVA to construct a power
+    federalregister:2026-18868 | 2026-09-15 | rity protections should be required for all Bulk-Power System transmission stations and su
+    federalregister:2026-18453 | 2026-09-10 | minal Disconnect Project (Project) would involve the removal of the Regasification Facilit
+    federalregister:2026-18056 | 2026-09-03 | pared to evaluate a right- of-way (ROW) application to construct up to two new high-voltag
+    federalregister:2026-11228 | 2026-06-04 | y imported into the United States from foreign sources for a two-year period commencing ``
+
+== 7d dates_evidence span that begins in mid-sentence: 44 rows
+    federalregister:2026-25357 | 2026-12-14 | deadline for response no later than February 17, 2027, to: (1) the Order No. 1920 \1\ regi
+    federalregister:2026-24519 | 2026-12-03 | ppropriate heading: ``Comments on Pre-Application Document,'' ``Study Requests,'' ``Commen
+    federalregister:2026-24422 | 2026-12-02 | the Federal Register's record: effective_on 2026-11-13
+    federalregister:2026-22603 | 2026-11-05 | heading: ``Comments on Pre-Application Document,'' ``Study Requests,'' ``Comments on Scopi
+    federalregister:2026-22293 | 2026-11-02 | the Federal Register's record: effective_on 2026-11-02
+    federalregister:2026-21781 | 2026-10-26 | the Federal Register's record: effective_on 2026-08-18
+
+== 8a docket_ids with a label kept ('CEQ ID', 'ASLBP NO', 'OE '): 38 rows
+    federalregister:2026-25366 | 2026-12-14 | 52-008;CEQ ID: EISX-429-00-000-1796644098;NRC-2008-0476
+    federalregister:2026-25069 | 2026-12-10 | 55-78205-SP;ASLBP NO. 27-998-01-SP-BD01
+    federalregister:2026-24852 | 2026-12-08 | 50-0183;50-0070;CEQ ID. EAXX-429-00-000-1784705117;NRC-2026-5512
+    federalregister:2026-24582 | 2026-12-04 | 40-8903-LA-2;ASLBP NO. 27-997-01-LA-BD01
+    federalregister:2026-24536 | 2026-12-03 | 40-9075-LR;ASLBP NO. 25-987-01-LR-BD01
+    federalregister:2026-24274 | 2026-11-30 | OE EA-433-B
+
+== 8b docket_ids with a bare fragment of one to three digits: 1 rows
+    federalregister:2026-21587 | 2026-10-22 | Docket Nos. 50-317, 50-318, 72-08, 50-461, 72-1046, 50-352, 50-353, 72-65, 50-277, 50-278, | 50-317;50-318;72-08;50-461;72-1046;50-352;50-353;72-65;50-277;50-278;72-29;50-272;50-311;7
+
+== 9 releases read as announcement whose title says licenses, authorizes, proposes, schedules, approves, issues, orders or loan: 46 rows
+    doe:5884dd902a81 | 2026-12-09 | Energy Department Announces $3 Billion Loan to Strengthen Grid Reliability and Energy Secu
+    nrc:659d101be121 | 2026-11-30 | NRC Licenses World’s First Commercial Laser Uranium Enrichment Plant
+    doe:b3c5089474fe | 2026-11-17 | Energy Department Announces $2.8 Billion Loan to Strengthen Grid Reliability and Help Lowe
+    doe:3071d3c77ffb | 2026-11-10 | Energy Department Closes $480 Million Loan to Expand American Energy Production and Streng
+    doe:6e838a77b7a7 | 2026-10-28 | Energy Department Closes $5.1 Billion Loan to Lower Electricity Costs and Strengthen Grid 
+    doe:9aa7e3cac0d9 | 2026-10-27 | Energy Department Announces $5 Billion Loan to Boost Nuclear Power and Help Lower Costs in
+    doe:24e5dd11b236 | 2026-10-23 | Energy Department Authorizes Strategic Petroleum Reserve Exchange to Support Fuel Supply S
+    nrc:dae7d264761a | 2026-10-23 | NRC Proposes $36,000 Civil Penalty Against Industrial Radiography Company for Safety Viola
+    doe:94820ef6b488 | 2026-10-21 | Energy Department Authorizes Exchange from Northeast Home Heating Oil Reserve
+    doe:7f41bc243288 | 2026-10-10 | Energy Department Authorizes Strategic Petroleum Reserve Exchange to Address Supply Disrup
+    puct:e6c4880eeda4 | 2026-10-07 | Governor Abbott Announces Texas Energy Fund Loan For 452 MW West Texas Natural Gas Power P
+    nrc:2dd9247c49ed | 2026-09-11 | NRC Proposes Broad Overhaul of Nuclear Reactor Regulations
+   releases: 306 ; read as announcement: 174
+
+== 10 title or status line says cancel, action_status scheduled: 2 rows
+    federalregister:2026-22918 | 2026-11-10 | meeting | scheduled | President's Council of Advisors on Science and Technology (PCAST)
+    federalregister:2026-02425 | 2026-02-06 | meeting | scheduled | Columbia Gas Transmission, LLC; Notice of Cancellation of Public Scoping Session for the S
+
+== 11 a comment, meeting, intervention or filing date of an earlier calendar year than the document: 57 rows
+    federalregister:2026-25249 | 2026-12-14 | comments_due=2024-06-03; effective=2026-12-14 | Energy Conservation Program: Energy Conservation Standards for Consumer Conventional Cooki
+    federalregister:2026-24731 | 2026-12-07 | effective=2027-01-06; comments_due=2026-05-26; filing_due=2014-07-17; review_petition_due= | Kentucky; Approval of State Plans for Designated Facilities and Pollutants; Control of Emi
+    federalregister:2026-24390 | 2026-12-02 | effective=2026-12-02; filing_due=2023-03-01; filing_due=2026-12-05; review_petition_due=20 | Air Plan Approval; Michigan; Redesignation of the Detroit, MI Area to Attainment of the 20
+    federalregister:2026-23580 | 2026-11-19 | effective=2026-12-21; filing_due=2014-07-17; review_petition_due=2027-01-19 | Approval and Promulgation of State Air Quality Plans for Designated Facilities and Polluta
+    federalregister:2026-20518 | 2026-10-07 | effective=2027-02-01; intervention_due=2026-10-22; intervention_due=2026-10-23; comments_d | Revision of ACS-26 Rate Schedules; Public Hearing and Opportunities for Public Review and 
+    federalregister:2026-20517 | 2026-10-07 | meeting=2022-03-29; effective=2026-12-07 | Energy Conservation Program: Test Procedures for Commercial Warm Air Furnaces
+
+== 12 title 'exemptions' (plural), instrument notice: 6 rows
+    federalregister:2026-23887 | 2026-11-24 | notice | effective | Southern Nuclear Operating Company; Vogtle Electric Generating Plant, Units 3 and 4; Exemp
+    federalregister:2026-21587 | 2026-10-22 | notice | issued | Issuance of Multiple Exemptions
+    federalregister:2026-16434 | 2026-08-12 | notice | issued | Issuance of Multiple Exemptions
+    federalregister:2026-07450 | 2026-04-16 | notice | issued | Issuance of Multiple Exemptions
+    federalregister:2026-05118 | 2026-03-17 | notice | issued | Issuance of Multiple Exemptions
+    federalregister:2025-22318 | 2025-12-09 | notice | issued | Issuance of Multiple Exemptions
+
+== 14 'technical conference' in the title, dates empty: 8 rows
+    federalregister:2026-25207 | 2026-12-11 | The Federal Energy Regulatory Commission (Commission) hereby gives notice that members of 
+    federalregister:2026-22762 | 2026-11-09 | On Wednesday, October 21, 2026, the Federal Energy Regulatory Commission (Commission) conv
+    federalregister:2026-22723 | 2026-11-06 | Take notice that Commission staff will convene a technical conference in the above-referen
+    federalregister:2026-12085 | 2026-06-16 | The Federal Energy Regulatory Commission (Commission) will convene its annual Commissioner
+    federalregister:2026-09924 | 2026-05-18 | Take notice that the Federal Energy Regulatory Commission (Commission) will convene a Chai
+    federalregister:2026-07151 | 2026-04-14 | In an order issued on October 8, 2004, the Commission set forth a guideline for Other Fede
+   'technical conference' in the title, dates filled: 2
+
+== 16a 'scoping comment sessions' or 'site review' in the title, instrument notice: 3 rows
+    federalregister:2026-23057 | 2026-11-12 | notice | issued | Pacific Gas and Electric Company; Notice of Scoping Comment Sessions and Environmental Sit
+    federalregister:2026-19446 | 2026-09-23 | notice | issued | Pontook Operating Limited Partnership, New Hampshire Department of Environmental Services;
+    federalregister:2026-12464 | 2026-06-22 | notice | issued | City of Spokane; Notice of Scoping Comment Sessions and Environmental Site Review
+
+== 16b 'failure to file' in the title, instrument application: 2 rows
+    federalregister:2026-20658 | 2026-10-08 | application | filed | Shoshone Irrigation District; Notice of Existing Licensee's Failure To File a Timely Notic
+    federalregister:2026-20577 | 2026-10-08 | application | filed | Willis D. Deveny; Notice of Existing Licensee's Failure To File a Timely Notice of Intent 
+
+== 16c 'reasonable period of time' in the title, instrument application: 44 rows
+    federalregister:2026-23673 | 2026-11-20 | application | filed | Nevada Irrigation District; Notice of Reasonable Period of Time for Water Quality Certific
+    federalregister:2026-22714 | 2026-11-06 | application | filed | Blue Earth County, Minnesota; Notice of Reasonable Period of Time for Water Quality Certif
+    federalregister:2026-21365 | 2026-10-19 | application | filed | Erie Boulevard Hydropower, L.P.; Notice of Reasonable Period of Time for Water Quality Cer
+    federalregister:2026-21284 | 2026-10-19 | application | filed | Erie Boulevard Hydropower, L.P.; Notice of Reasonable Period of Time for Water Quality Cer
+    federalregister:2026-21363 | 2026-10-19 | application | filed | Erie Boulevard Hydropower, L.P.; Notice of Reasonable Period of Time for Water Quality Cer
+    federalregister:2026-19279 | 2026-09-21 | application | filed | Southern California Edison; Notice of Reasonable Period of Time for Water Quality Certific
+
+== 16d 'construction permit' or 'license' with status line 'issuance', instrument notice: 4 rows
+    federalregister:2026-23029 | 2026-11-12 | notice | issued | Long Mott Energy, LLC; Long Mott Generating Station; Construction Permit
+    federalregister:2026-20345 | 2026-10-05 | notice | issued | Tennessee Valley Authority; Clinch River Nuclear Unit 1; Construction Permit and Record of
+    federalregister:2026-09328 | 2026-05-12 | notice | issued | Regulatory Issue Summary: Combined License Review Performance and Reporting
+    federalregister:2026-05067 | 2026-03-16 | notice | issued | US SFR Owner, LLC; Kemmerer Power Station, Unit 1; Construction Permit and Record of Decis
+
+== 17 sector policy on an NRC row tagged nuclear: 113 rows
+    federalregister:2026-22293 | 2026-11-02 | Alternatives to the Use of Credit Ratings
+    federalregister:2026-21587 | 2026-10-22 | Issuance of Multiple Exemptions
+    nrc:2dd9247c49ed | 2026-09-11 | NRC Proposes Broad Overhaul of Nuclear Reactor Regulations
+    nrc:222760a9625a | 2026-09-08 | NRC Advisory: NRC to Hold Public Webinar on New Reactor Licensing Pathways
+    nrc:0994c5fb7b55 | 2026-09-04 | Modern Regulation for a New Nuclear Era
+    nrc:f2af956636ad | 2026-09-03 | NRC to Host 7th Artificial Intelligence Workshop
+   NRC rows scored: 504
+
+== scored rows 1998 ; unscored 232 ; newest scored_at 2026-11-12T22:08:23Z ; sector policy 502
+   releases with an abstract or first paragraph kept: 0 of 306
+
+== stored printed texts of rows in the table: 1618
+   A 'plans to issue an EA by <date>': 26 texts; the date held in `dates` on 0, not held on 26
+   B 'Issuance of (the) Final/License Order--<date>': 7 texts; the date held in `dates` on 0, not held on 7
+   C 'draft/final supplemental EIS <date>' in a schedule: 1 texts; the date held in `dates` on 0, not held on 1
+   D 'convene a technical conference ... <date>': 0 texts; the date held in `dates` on 0, not held on 0
+   E 'immediately effective ... issued on <date>': 2 texts; the date held in `dates` on 0, not held on 2
+   F 'site review ... on <weekday>, <date>': 2 texts; the date held in `dates` on 1, not held on 1

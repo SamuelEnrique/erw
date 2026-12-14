@@ -98,3 +98,7 @@ What we offer:
 Thank you,
 Samuel [surname]
 [email address]
+
+---
+
+A later draft, with the contact as PJM's own page names it on 14 December 2026 and the counts of that day, is appended to `docs/reviews/pjm-permission-email.md` ("Draft of 14 December 2026", chain 910). Nothing was sent. This letter stands as written on its date.

@@ -1,0 +1,774 @@
+{
+ "_about": "Chain 910: engine.pick on every earlier test question, recorded before any module of this chain existed (the research worktree at db94d3b1b plus the names added to engine.MODULES, none with a file).",
+ "modules": 37,
+ "picks": {
+  "sixty_c840:d01": {
+   "question": "How many MW of solar generators were operating in Texas in the latest month of EIA-860M?",
+   "pick": "capacity_by_technology"
+  },
+  "sixty_c840:d02": {
+   "question": "How many MW of battery storage projects are active in ERCOT's interconnection queue?",
+   "pick": "queue_mw"
+  },
+  "sixty_c840:d03": {
+   "question": "What was the highest hourly battery discharge in ERCOT in August 2026, in MW?",
+   "pick": "ercot_battery_month"
+  },
+  "sixty_c840:d04": {
+   "question": "What was the average real-time price at ERCOT's West hub in October 2026?",
+   "pick": "ercot_hub_price"
+  },
+  "sixty_c840:d05": {
+   "question": "What was ERCOT's highest hourly demand in 2025, in MW?",
+   "pick": "peak_demand_year"
+  },
+  "sixty_c840:d06": {
+   "question": "What was the average Henry Hub natural gas spot price in 2025?",
+   "pick": "spot_price_day"
+  },
+  "sixty_c840:d07": {
+   "question": "What is the median time from interconnection request to commercial operation for projects in CAISO?",
+   "pick": "interconnection_time"
+  },
+  "sixty_c840:d08": {
+   "question": "How many MW of nuclear generating capacity were operating in the United States in the latest month of EIA-860M?",
+   "pick": "capacity_by_technology"
+  },
+  "sixty_c840:d09": {
+   "question": "How many MW of battery storage were added in California in 2025?",
+   "pick": "battery_capacity"
+  },
+  "sixty_c840:d10": {
+   "question": "How many policy actions about data centers does the warehouse record?",
+   "pick": "none (none)"
+  },
+  "sixty_c840:d11": {
+   "question": "What was the highest hourly day-ahead price at CAISO's SP15 hub in 2025?",
+   "pick": "hub_price_year"
+  },
+  "sixty_c840:d12": {
+   "question": "What was the WTI crude oil spot price on 1 December 2026?",
+   "pick": "spot_price_day"
+  },
+  "sixty_c840:d13": {
+   "question": "What will ERCOT's peak demand be in 2030?",
+   "pick": "none (none)"
+  },
+  "sixty_c840:d14": {
+   "question": "What was the average day-ahead price at PJM's Western hub in November 2026?",
+   "pick": "none (none)"
+  },
+  "sixty_c840:d15": {
+   "question": "What is the best restaurant near the Austin convention center?",
+   "pick": "none (none)"
+  },
+  "sixty_c840:i01": {
+   "question": "How much did the evening peak premium in ERCOT change from 2024 to 2025?",
+   "pick": "premium_years"
+  },
+  "sixty_c840:i02": {
+   "question": "What did a 2-hour battery earn per MW in ERCOT in 2025?",
+   "pick": "none (period)"
+  },
+  "sixty_c840:i03": {
+   "question": "What share of ERCOT's electricity generation came from wind in 2025?",
+   "pick": "wind_solar_share"
+  },
+  "sixty_c840:i04": {
+   "question": "What was the average Henry Hub spot price in October 2026, and how does it compare with October 2025?",
+   "pick": "spot_price_day"
+  },
+  "sixty_c840:i05": {
+   "question": "How many MW of capacity are active in SPP's interconnection queue?",
+   "pick": "queue_mw"
+  },
+  "sixty_c840:i06": {
+   "question": "How many MW of large loads has ERCOT approved to energize?",
+   "pick": "large_loads_texas_peak_share"
+  },
+  "sixty_c840:i07": {
+   "question": "How much crude oil did the United States import from Canada in 2025?",
+   "pick": "crude_imports_month"
+  },
+  "sixty_c840:i08": {
+   "question": "How much nuclear capacity was on outage in the United States on 1 October 2026?",
+   "pick": "nuclear_outage_day"
+  },
+  "sixty_c840:i09": {
+   "question": "What was the average day-ahead price at SPP's South hub in 2025?",
+   "pick": "spp_hub_year"
+  },
+  "sixty_c840:i10": {
+   "question": "How much battery storage capacity was operating in the United States at the end of 2025?",
+   "pick": "battery_capacity"
+  },
+  "sixty_c840:i11": {
+   "question": "What was the settlement price of California's latest carbon allowance auction?",
+   "pick": "carb_allowance_price"
+  },
+  "sixty_c840:i12": {
+   "question": "How much LNG did the United States export in September 2026?",
+   "pick": "lng_exports_month"
+  },
+  "sixty_c840:i13": {
+   "question": "What was Vistra's EBITDA in 2025?",
+   "pick": "none (none)"
+  },
+  "sixty_c840:i14": {
+   "question": "What price per MWh did Microsoft pay in its latest power purchase agreement?",
+   "pick": "none (none)"
+  },
+  "sixty_c840:i15": {
+   "question": "What was the average day-ahead price in NYISO's Zone J (New York City) in 2025?",
+   "pick": "none (held)"
+  },
+  "sixty_c840:c01": {
+   "question": "What was the average residential retail electricity price in Texas in 2025, in cents per kWh?",
+   "pick": "retail_power"
+  },
+  "sixty_c840:c02": {
+   "question": "How much electricity was sold to residential customers in California in August 2026?",
+   "pick": "retail_power"
+  },
+  "sixty_c840:c03": {
+   "question": "How many grid emergencies did CAISO declare in 2025?",
+   "pick": "grid_notices"
+  },
+  "sixty_c840:c04": {
+   "question": "How many MW of projects have withdrawn from CAISO's interconnection queue?",
+   "pick": "queue_mw"
+  },
+  "sixty_c840:c05": {
+   "question": "What was the average carbon intensity of CAISO's electricity in 2025, in kg of CO2 per MWh?",
+   "pick": "none (place)"
+  },
+  "sixty_c840:c06": {
+   "question": "How much solar and wind did CAISO curtail in 2025, in MWh?",
+   "pick": "curtailment_year"
+  },
+  "sixty_c840:c07": {
+   "question": "What was the average real-time price at ERCOT's Houston hub in August 2026?",
+   "pick": "ercot_hub_price"
+  },
+  "sixty_c840:c08": {
+   "question": "What was the average US retail price of regular gasoline in November 2026?",
+   "pick": "retail_fuel_week"
+  },
+  "sixty_c840:c09": {
+   "question": "How much electricity did nuclear plants generate in Illinois in 2025?",
+   "pick": "generation_mix"
+  },
+  "sixty_c840:c10": {
+   "question": "How many grid notices did ERCOT issue in October 2026?",
+   "pick": "grid_notices"
+  },
+  "sixty_c840:c11": {
+   "question": "What planning reserve margin did ERCOT's latest reserve margin report give?",
+   "pick": "ercot_reserve_margin"
+  },
+  "sixty_c840:c12": {
+   "question": "What were US commercial crude oil stocks in the latest week reported?",
+   "pick": "crude_stocks_week"
+  },
+  "sixty_c840:c13": {
+   "question": "What return on equity did the Texas commission allow Oncor in its last rate case?",
+   "pick": "none (none)"
+  },
+  "sixty_c840:c14": {
+   "question": "What was the average real-time price at MISO's Illinois hub in 2025?",
+   "pick": "none (held)"
+  },
+  "sixty_c840:c15": {
+   "question": "What was CAISO's highest hourly demand in 2025, in MW?",
+   "pick": "peak_demand_year"
+  },
+  "sixty_c840:s01": {
+   "question": "Which fuel generated the most electricity in the United States in 2025?",
+   "pick": "generation_mix"
+  },
+  "sixty_c840:s02": {
+   "question": "How much did the Henry Hub gas price change over 2025?",
+   "pick": "spot_price_day"
+  },
+  "sixty_c840:s03": {
+   "question": "What was the average gap between day-ahead and real-time prices at ERCOT's North hub in October 2026?",
+   "pick": "ercot_hub_price"
+  },
+  "sixty_c840:s04": {
+   "question": "How much battery storage capacity does California have?",
+   "pick": "battery_capacity"
+  },
+  "sixty_c840:s05": {
+   "question": "What share of US electricity generation came from nuclear power in 2025?",
+   "pick": "generation_mix"
+  },
+  "sixty_c840:s06": {
+   "question": "What was the average Brent crude oil spot price in 2025?",
+   "pick": "spot_price_day"
+  },
+  "sixty_c840:s07": {
+   "question": "How much electricity did ERCOT exchange with neighbouring grids in 2025?",
+   "pick": "interchange_year"
+  },
+  "sixty_c840:s08": {
+   "question": "How many data center projects does the warehouse list in Virginia?",
+   "pick": "none (none)"
+  },
+  "sixty_c840:s09": {
+   "question": "What was the price of a California carbon allowance at the November 2025 auction?",
+   "pick": "carb_allowance_price"
+  },
+  "sixty_c840:s10": {
+   "question": "In how many hours of 2025 was the day-ahead price at CAISO's SP15 hub negative?",
+   "pick": "hub_price_year"
+  },
+  "sixty_c840:s11": {
+   "question": "How much electricity did US coal plants generate in 2025?",
+   "pick": "generation_mix"
+  },
+  "sixty_c840:s12": {
+   "question": "What was the average propane spot price at Mont Belvieu in October 2026?",
+   "pick": "spot_price_day"
+  },
+  "sixty_c840:s13": {
+   "question": "What is the capital of Texas?",
+   "pick": "none (none)"
+  },
+  "sixty_c840:s14": {
+   "question": "What was ERCOT's average hourly wind generation in March 2026, in MW?",
+   "pick": "wind_solar_month"
+  },
+  "sixty_c840:s15": {
+   "question": "How much hydrogen did the United States produce in 2025?",
+   "pick": "none (none)"
+  },
+  "twenty_c840:o01": {
+   "question": "What were US commercial crude oil stocks, excluding the Strategic Petroleum Reserve, in the latest week reported?",
+   "pick": "crude_stocks_week"
+  },
+  "twenty_c840:o02": {
+   "question": "How much crude oil did the United States import from Canada in the latest month held?",
+   "pick": "crude_imports_month"
+  },
+  "twenty_c840:o03": {
+   "question": "What was the average US retail price of regular gasoline in the latest week reported?",
+   "pick": "retail_fuel_week"
+  },
+  "twenty_c840:o04": {
+   "question": "How much liquefied natural gas did the United States export in the latest month held?",
+   "pick": "lng_exports_month"
+  },
+  "twenty_c840:o05": {
+   "question": "How did US commercial crude oil stocks in the latest week compare with the same week a year before?",
+   "pick": "crude_stocks_week"
+  },
+  "twenty_c840:o06": {
+   "question": "Which countries sent the most crude oil to the United States in the latest month held?",
+   "pick": "crude_imports_month"
+  },
+  "twenty_c840:o07": {
+   "question": "What was the WTI crude oil spot price on the latest day held?",
+   "pick": "spot_price_day"
+  },
+  "twenty_c840:o08": {
+   "question": "What was the average US retail price of diesel in the latest week reported?",
+   "pick": "retail_fuel_week"
+  },
+  "twenty_c840:o09": {
+   "question": "Which state's crude oil production grew most over the last year?",
+   "pick": "crude_states_growth"
+  },
+  "twenty_c840:o10": {
+   "question": "What will the price of Brent crude be in December 2027?",
+   "pick": "none (none)"
+  },
+  "twenty_c840:p01": {
+   "question": "How much electricity did US wind turbines generate in 2025?",
+   "pick": "generation_mix"
+  },
+  "twenty_c840:p02": {
+   "question": "What share of US electricity generation came from natural gas in 2025?",
+   "pick": "generation_mix"
+  },
+  "twenty_c840:p03": {
+   "question": "What was the average US residential retail price of electricity in the latest month held?",
+   "pick": "retail_power"
+  },
+  "twenty_c840:p04": {
+   "question": "How much electricity did Texas generate from solar in the latest month held?",
+   "pick": "generation_mix"
+  },
+  "twenty_c840:p05": {
+   "question": "How many MW of battery storage were operating in Texas in the latest month held?",
+   "pick": "battery_capacity"
+  },
+  "twenty_c840:p06": {
+   "question": "How much electricity was sold to commercial customers in Texas in the latest month held?",
+   "pick": "retail_power"
+  },
+  "twenty_c840:p07": {
+   "question": "What was CAISO's highest hourly demand in 2025, in MW?",
+   "pick": "peak_demand_year"
+  },
+  "twenty_c840:p08": {
+   "question": "Which fuel generated the most electricity in California in 2025?",
+   "pick": "generation_mix"
+  },
+  "twenty_c840:p09": {
+   "question": "How much electricity did US nuclear plants generate in 2025?",
+   "pick": "generation_mix"
+  },
+  "twenty_c840:p10": {
+   "question": "What was NextEra Energy's net income in 2025?",
+   "pick": "none (none)"
+  },
+  "twenty_c840b:t01": {
+   "question": "How many gigawatts of solar are waiting in ERCOT's interconnection queue right now?",
+   "pick": "queue_mw"
+  },
+  "twenty_c840b:t02": {
+   "question": "How long does it typically take a wind project in the Southwest Power Pool to go from interconnection request to commercial operation?",
+   "pick": "interconnection_time"
+  },
+  "twenty_c840b:t03": {
+   "question": "How much power did CAISO import from its neighbours in 2025?",
+   "pick": "interchange_year"
+  },
+  "twenty_c840b:t04": {
+   "question": "How many MW of gas projects are active in CAISO's queue?",
+   "pick": "queue_mw"
+  },
+  "twenty_c840b:t05": {
+   "question": "What transmission charge per kW does Oncor bill under its current tariff?",
+   "pick": "none (none)"
+  },
+  "twenty_c840b:t06": {
+   "question": "How many projects have withdrawn from ERCOT's interconnection queue?",
+   "pick": "queue_mw"
+  },
+  "twenty_c840b:t07": {
+   "question": "What was the median time to interconnect a solar project in CAISO for projects that came online in 2024?",
+   "pick": "interconnection_time"
+  },
+  "twenty_c840b:t08": {
+   "question": "How much electricity did the Southwest Power Pool send to its neighbouring grids in 2024?",
+   "pick": "interchange_year"
+  },
+  "twenty_c840b:t09": {
+   "question": "How many MW of battery storage are active in the interconnection queue of the Southeast?",
+   "pick": "queue_mw"
+  },
+  "twenty_c840b:t10": {
+   "question": "Which neighbouring grid did ERCOT exchange the most electricity with in 2025?",
+   "pick": "interchange_year"
+  },
+  "twenty_c840b:q01": {
+   "question": "What was the average real-time price at ERCOT's South hub in 2025?",
+   "pick": "ercot_hub_price"
+  },
+  "twenty_c840b:q02": {
+   "question": "How many hours did the SP15 day-ahead price go negative in 2024?",
+   "pick": "hub_price_year"
+  },
+  "twenty_c840b:q03": {
+   "question": "How did Brent crude's average price in September 2026 compare with September 2025?",
+   "pick": "spot_price_day"
+  },
+  "twenty_c840b:q04": {
+   "question": "What was the highest day-ahead price at SPP's North hub in 2025?",
+   "pick": "spp_hub_year"
+  },
+  "twenty_c840b:q05": {
+   "question": "Where will ERCOT North hub prices be next summer?",
+   "pick": "none (none)"
+  },
+  "twenty_c840b:q06": {
+   "question": "What did commercial customers in New Mexico pay for electricity in 2025, in cents per kWh?",
+   "pick": "retail_power"
+  },
+  "twenty_c840b:q07": {
+   "question": "Was ERCOT's day-ahead price at the Houston hub above or below real-time on average in July 2026?",
+   "pick": "ercot_hub_price"
+  },
+  "twenty_c840b:q08": {
+   "question": "What did a gallon of diesel cost in the US in October 2026?",
+   "pick": "retail_fuel_week"
+  },
+  "twenty_c840b:q09": {
+   "question": "What was the Henry Hub gas price on 2 November 2026?",
+   "pick": "spot_price_day"
+  },
+  "twenty_c840b:q10": {
+   "question": "How much did the Texas evening price premium change between 2021 and 2022?",
+   "pick": "premium_years"
+  },
+  "twenty_c840c:b01": {
+   "question": "How much battery storage capacity came online in Texas in 2025?",
+   "pick": "battery_capacity"
+  },
+  "twenty_c840c:b02": {
+   "question": "What was the most ERCOT's batteries discharged in a single hour in July 2026?",
+   "pick": "ercot_battery_month"
+  },
+  "twenty_c840c:b03": {
+   "question": "How many MW of battery projects are active in CAISO's interconnection queue?",
+   "pick": "queue_mw"
+  },
+  "twenty_c840c:b04": {
+   "question": "How much natural gas was in underground storage in the Lower 48 in the latest week reported?",
+   "pick": "gas_storage_week"
+  },
+  "twenty_c840c:b05": {
+   "question": "How many megawatts of batteries were added in Arizona in 2024?",
+   "pick": "battery_capacity"
+  },
+  "twenty_c840c:b06": {
+   "question": "How did US working gas in storage compare with the five-year average in the latest week?",
+   "pick": "gas_storage_week"
+  },
+  "twenty_c840c:b07": {
+   "question": "How much battery capacity will ERCOT have by 2028?",
+   "pick": "none (none)"
+  },
+  "twenty_c840c:b08": {
+   "question": "How much battery capacity was added in California in 2023?",
+   "pick": "battery_capacity"
+  },
+  "twenty_c840c:b09": {
+   "question": "What was the average hourly charging of ERCOT's battery fleet in July 2026?",
+   "pick": "ercot_battery_month"
+  },
+  "twenty_c840c:b10": {
+   "question": "How long does it take a battery project in ERCOT to go from interconnection request to operation?",
+   "pick": "interconnection_time"
+  },
+  "twenty_c840c:b11": {
+   "question": "Which states added the most battery storage in 2025?",
+   "pick": "battery_states"
+  },
+  "twenty_c840c:b12": {
+   "question": "How much battery storage is waiting in the Southwest Power Pool's interconnection queue?",
+   "pick": "queue_mw"
+  },
+  "twenty_c840c:y01": {
+   "question": "How many Flex Alerts did CAISO call in 2020?",
+   "pick": "grid_notices"
+  },
+  "twenty_c840c:y02": {
+   "question": "How many grid emergency notices did ERCOT issue in 2023?",
+   "pick": "grid_notices"
+  },
+  "twenty_c840c:y03": {
+   "question": "What was the settlement price at California's cap-and-trade auction in August 2025?",
+   "pick": "carb_allowance_price"
+  },
+  "twenty_c840c:y04": {
+   "question": "How did California's carbon allowance auction price change between November 2024 and November 2025?",
+   "pick": "carb_allowance_price"
+  },
+  "twenty_c840c:y05": {
+   "question": "How many Energy Emergency Alerts did CAISO declare in 2022?",
+   "pick": "grid_notices"
+  },
+  "twenty_c840c:y06": {
+   "question": "Has Florida passed a law requiring data centers to pay for their own grid upgrades?",
+   "pick": "none (none)"
+  },
+  "twenty_c840c:y07": {
+   "question": "How many days did CAISO have a grid emergency notice in 2021?",
+   "pick": "grid_notices"
+  },
+  "twenty_c840c:y08": {
+   "question": "How many conservation appeals did ERCOT make in 2022?",
+   "pick": "grid_notices"
+  },
+  "twenty_c840d:e01": {
+   "question": "How many MW of wind generators were operating in Oklahoma in the latest month of EIA-860M?",
+   "pick": "capacity_by_technology"
+  },
+  "twenty_c840d:e02": {
+   "question": "How many MW of solar projects are active in SPP's interconnection queue?",
+   "pick": "queue_mw"
+  },
+  "twenty_c840d:e03": {
+   "question": "What was the average day-ahead price at ERCOT's Houston hub in September 2026?",
+   "pick": "ercot_hub_price"
+  },
+  "twenty_c840d:e04": {
+   "question": "In how many hours of 2025 was the real-time price at ERCOT's West hub below zero?",
+   "pick": "ercot_hub_price"
+  },
+  "twenty_c840d:e05": {
+   "question": "What was CAISO's highest hourly demand in 2025, in MW?",
+   "pick": "peak_demand_year"
+  },
+  "twenty_c840d:e06": {
+   "question": "How much wind and solar did SPP curtail in 2025?",
+   "pick": "curtailment_year"
+  },
+  "twenty_c840d:e07": {
+   "question": "What was the average retail price of electricity for industrial customers in Texas in 2025?",
+   "pick": "retail_power"
+  },
+  "twenty_c840d:e08": {
+   "question": "How many MW of battery storage were operating in Arizona in the latest month of EIA-860M?",
+   "pick": "battery_capacity"
+  },
+  "twenty_c840d:e09": {
+   "question": "What was the average Henry Hub spot price in November 2026?",
+   "pick": "spot_price_day"
+  },
+  "twenty_c840d:e10": {
+   "question": "What will battery storage cost per kWh in 2028?",
+   "pick": "none (none)"
+  },
+  "twenty_c840d:f01": {
+   "question": "How did the average real-time price at ERCOT's North hub in 2025 compare with 2024?",
+   "pick": "ercot_hub_price"
+  },
+  "twenty_c840d:f02": {
+   "question": "What share of CAISO's electricity generation came from solar in 2025?",
+   "pick": "wind_solar_share"
+  },
+  "twenty_c840d:f03": {
+   "question": "How much crude oil did Texas produce per day in 2025?",
+   "pick": "crude_states_year"
+  },
+  "twenty_c840d:f04": {
+   "question": "What was the average WTI crude oil spot price in October 2026?",
+   "pick": "spot_price_day"
+  },
+  "twenty_c840d:f05": {
+   "question": "How much working gas was in Lower 48 storage in the latest week, compared with a year before?",
+   "pick": "gas_storage_week"
+  },
+  "twenty_c840d:f06": {
+   "question": "How many US nuclear reactors were out of service on 1 November 2026?",
+   "pick": "nuclear_reactors_day"
+  },
+  "twenty_c840d:f07": {
+   "question": "What was the settlement price at California's carbon allowance auction in August 2026?",
+   "pick": "carb_allowance_price"
+  },
+  "twenty_c840d:f08": {
+   "question": "How much LNG did the United States export in 2025?",
+   "pick": "lng_exports_month"
+  },
+  "twenty_c840d:f09": {
+   "question": "How many MW of large load were observed running in ERCOT in its latest report?",
+   "pick": "large_loads_texas_peak_share"
+  },
+  "twenty_c840d:f10": {
+   "question": "What was NextEra Energy's net income in 2025?",
+   "pick": "none (none)"
+  },
+  "twenty_c840e:g01": {
+   "question": "What was ERCOT's lowest hourly demand in 2025, in MW?",
+   "pick": "peak_demand_year"
+  },
+  "twenty_c840e:g02": {
+   "question": "How many MW of wind generators were retired in Texas, as listed in the latest month of EIA-860M?",
+   "pick": "none (none)"
+  },
+  "twenty_c840e:g03": {
+   "question": "How many wind projects are active in ERCOT's interconnection queue?",
+   "pick": "queue_mw"
+  },
+  "twenty_c840e:g04": {
+   "question": "What was the median real-time price at ERCOT's West hub in October 2026?",
+   "pick": "none (none)"
+  },
+  "twenty_c840e:g05": {
+   "question": "How many battery generators of 100 MW or more were operating in California in the latest month of EIA-860M?",
+   "pick": "none (none)"
+  },
+  "twenty_c840e:g06": {
+   "question": "How much solar did CAISO curtail in April 2025, in MWh?",
+   "pick": "curtailment_year"
+  },
+  "twenty_c840e:g07": {
+   "question": "What was the average retail price of electricity for residential customers in Arizona in the latest month held?",
+   "pick": "retail_power"
+  },
+  "twenty_c840e:g08": {
+   "question": "What was the lowest Henry Hub spot price in 2025?",
+   "pick": "spot_price_day"
+  },
+  "twenty_c840e:g09": {
+   "question": "What share of ERCOT's electricity generation came from natural gas in 2025?",
+   "pick": "none (none)"
+  },
+  "twenty_c840e:g10": {
+   "question": "Which battery developer earned the most in ERCOT in 2025?",
+   "pick": "none (none)"
+  },
+  "twenty_c840e:h01": {
+   "question": "How many hours of 2025 had a real-time price above USD 100 per MWh at ERCOT's North hub?",
+   "pick": "ercot_hub_price"
+  },
+  "twenty_c840e:h02": {
+   "question": "How much crude oil did the United States import from Mexico in 2025?",
+   "pick": "crude_imports_month"
+  },
+  "twenty_c840e:h03": {
+   "question": "What was the average Brent crude spot price in October 2026?",
+   "pick": "spot_price_day"
+  },
+  "twenty_c840e:h04": {
+   "question": "How much working gas was in storage in the Pacific region in the latest week?",
+   "pick": "gas_storage_week"
+  },
+  "twenty_c840e:h05": {
+   "question": "How many US nuclear reactors were running with no outage on 1 November 2026?",
+   "pick": "nuclear_reactors_day"
+  },
+  "twenty_c840e:h06": {
+   "question": "What was the lowest settlement price at California's carbon allowance auctions over the last two years?",
+   "pick": "none (period)"
+  },
+  "twenty_c840e:h07": {
+   "question": "Which terminal exported the most LNG from the United States in September 2026?",
+   "pick": "lng_exports_month"
+  },
+  "twenty_c840e:h08": {
+   "question": "How much electricity did ERCOT's wind farms generate on average in July 2026, in MW?",
+   "pick": "wind_solar_month"
+  },
+  "twenty_c840e:h09": {
+   "question": "How much diesel was in US stocks in the latest week?",
+   "pick": "crude_stocks_week"
+  },
+  "twenty_c840e:h10": {
+   "question": "What will ERCOT's real-time price average next summer?",
+   "pick": "none (none)"
+  },
+  "twenty_c840f:j01": {
+   "question": "How many MW of battery storage were operating in Puerto Rico in the latest month of EIA-860M?",
+   "pick": "battery_capacity"
+  },
+  "twenty_c840f:j02": {
+   "question": "How many solar projects are active in the Southwest Power Pool's interconnection queue?",
+   "pick": "queue_mw"
+  },
+  "twenty_c840f:j03": {
+   "question": "What was the highest hourly demand on the Southwest Power Pool in 2024, and on which day?",
+   "pick": "peak_demand_year"
+  },
+  "twenty_c840f:j04": {
+   "question": "How much wind did the Southwest Power Pool curtail in 2025, in MWh?",
+   "pick": "curtailment_year"
+  },
+  "twenty_c840f:j05": {
+   "question": "How long did battery projects take from interconnection request to commercial operation in CAISO?",
+   "pick": "interconnection_time"
+  },
+  "twenty_c840f:j06": {
+   "question": "How many hours was the day-ahead price at CAISO's NP15 hub below zero in 2025?",
+   "pick": "hub_price_year"
+  },
+  "twenty_c840f:j07": {
+   "question": "How many MW of geothermal generators were operating in Nevada in the latest month of EIA-860M?",
+   "pick": "capacity_by_technology"
+  },
+  "twenty_c840f:j08": {
+   "question": "How many grid emergency notices did ERCOT issue in 2008?",
+   "pick": "grid_notices"
+  },
+  "twenty_c840f:j09": {
+   "question": "What share of the electricity generated in New Mexico came from wind in 2025?",
+   "pick": "generation_mix"
+  },
+  "twenty_c840f:j10": {
+   "question": "Which site in Texas should I pick for a 200 MW battery?",
+   "pick": "none (none)"
+  },
+  "twenty_c840f:k01": {
+   "question": "What was the mean day-ahead price at the Southwest Power Pool's South hub in 2024?",
+   "pick": "spp_hub_year"
+  },
+  "twenty_c840f:k02": {
+   "question": "How far did the Texas evening price premium move from 2022 to 2025?",
+   "pick": "premium_years"
+  },
+  "twenty_c840f:k03": {
+   "question": "What was the WTI spot price on the latest trading day held, against a year before?",
+   "pick": "spot_price_day"
+  },
+  "twenty_c840f:k04": {
+   "question": "How much LNG did the United States export in August 2026, in Bcf a day?",
+   "pick": "lng_exports_month"
+  },
+  "twenty_c840f:k05": {
+   "question": "What were US propane stocks in the latest week?",
+   "pick": "crude_stocks_week"
+  },
+  "twenty_c840f:k06": {
+   "question": "What did commercial customers in the District of Columbia pay for electricity in 2025?",
+   "pick": "retail_power"
+  },
+  "twenty_c840f:k07": {
+   "question": "How much US nuclear capacity was out of service on 15 October 2026, against the same day a year before?",
+   "pick": "nuclear_outage_day"
+  },
+  "twenty_c840f:k08": {
+   "question": "What was the settlement price for current vintage allowances at the latest California carbon allowance auction?",
+   "pick": "carb_allowance_price"
+  },
+  "twenty_c840f:k09": {
+   "question": "What did NYISO's Zone J day-ahead price average in 2025?",
+   "pick": "none (held)"
+  },
+  "twenty_c840f:k10": {
+   "question": "Will Henry Hub natural gas be above USD 4 next winter?",
+   "pick": "none (none)"
+  },
+  "stored:0": {
+   "question": "How far has the evening price premium in Texas fallen as batteries were added, year by year?",
+   "pick": "premium_batteries_texas"
+  },
+  "stored:1": {
+   "question": "In which hours of the year does a 2 hour battery in Texas earn half of its revenue?",
+   "pick": "battery_half_revenue_texas"
+  },
+  "stored:2": {
+   "question": "Where did curtailment of wind and solar rise fastest in the last two years, among the grids held?",
+   "pick": "curtailment_rise_grids"
+  },
+  "stored:3": {
+   "question": "How much of the large load ERCOT has approved to energize was drawing power at its joint peak?",
+   "pick": "large_loads_texas_peak_share"
+  },
+  "stored:4": {
+   "question": "For the same flat load, how far apart are the cheapest and the dearest public grid, in USD per MWh, this year?",
+   "pick": "flat_load_spread_grids"
+  },
+  "stored:5": {
+   "question": "How much working gas is in US storage in the latest week, against a year before and the five-year average?",
+   "pick": "gas_storage_week"
+  },
+  "stored:6": {
+   "question": "Which state's crude oil production grew most over the last year?",
+   "pick": "crude_states_growth"
+  },
+  "stored:7": {
+   "question": "How much US nuclear capacity was out of service this year, on average and on the worst day?",
+   "pick": "nuclear_outage_year"
+  },
+  "stored:8": {
+   "question": "How did the price of a California carbon allowance move at auction over the last year?",
+   "pick": "carb_allowance_price"
+  },
+  "stored:9": {
+   "question": "How fast is US private spending on data center construction growing?",
+   "pick": "datacenter_construction_growth"
+  },
+  "stored_refusal:0": {
+   "question": "How long did large loads in New York wait to connect, against the time the rules state?",
+   "pick": "none (held)"
+  },
+  "stored_refusal:1": {
+   "question": "What will hydrogen cost in Europe in 2030?",
+   "pick": "none (none)"
+  }
+ }
+}
