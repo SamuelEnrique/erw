@@ -4,9 +4,20 @@ For Samuel. Short bullets. Kept current; the state now is first, then each part 
 
 **Nothing landed. Nothing was sent. No model API was called: USD 0. Everything is on branches** (`wip/c910-notes`, `wip/c910-research`, `wip/c910-research-land`, `wip/c910-extraction`). No page a visitor sees changed and no table was written.
 
-## Since 21:10 UTC (13:10 PST): the second sitting, kept current (last line written 23:35 UTC)
+## Since 21:10 UTC (13:10 PST): the second sitting, kept current (last line written 23:47 UTC)
 
 The window was not running from 17:22 to 21:10 UTC. Still nothing landed, nothing sent, USD 0.
+
+- **Read this before any CAISO tons figure below: California's hourly CO2 rate has a step in it (find C910-F9, 23:46 UTC).**
+  - In the table every tons answer reads (`carbon_intensity_hourly`, the rate of the electricity consumed), California's rows change level and daily shape on 16 December 2025. ERCOT's rows show no step.
+  - The same month, a year apart: April 146.8 kg per MWh in 2025, 73.7 in 2026. May 152.2, then 63.1. June 157.0, then 71.7. ERCOT's April: 262.2, then 284.9.
+  - The same hour, a year apart: 15 April at 21:00 UTC (early afternoon in California), 158.4 kg in 2025 and 34.0 in 2026.
+  - Day by day: 209 to 227 kg on each of 9 to 15 December 2025; 156 to 173 on each of 16 to 19 December.
+  - In January to May 2025 the lowest hour of the day falls between 14:00 and 17:00 UTC (6 to 9 a.m. Pacific standard time); in every month after the step, between 18:00 and 22:00 UTC (10 a.m. to 2 p.m.), where California's solar is.
+  - The rows before the step were read on 4 December 2026; the rows after it on 30 September 2026 or later. The table's header places "the join" of CAISO's own series on that day and says this rate is EIA's on both sides.
+  - **I do not know which side is right, and did not try to settle it.** What follows from it tonight: a CAISO figure for 2025 and one for 2026 are not comparable, and CAISO against ERCOT in 2025 is on the earlier basis.
+  - **Touched by it, each marked below:** CAISO's 189.5 kg per MWh for 2025; the 171.6 kg in the hours CAISO curtailed in 2025; the 110,531 t of a flat load (15 of its days are before the step); the battery's 24.3 t in CAISO (six of its weeks are before the step); the hours of the day for 2025.
+  - The evidence, counted with the `csv` module: `docs/state/c910/find_f9_ciso_rate_break.txt`. It is a row for chain 900, whose table it is. The cards will say it until the table's maker rules.
 
 - **Chain 900's ask of 15:38 UTC was answered at 21:19 UTC** (it waited almost six hours for the window).
   - Rows C910-9 to C910-16 are cut again without C910-8: new branch `wip/c910-research-land-no8`, head `7dacb8e89`. It differs from the old head by C910-8's own diff and nothing else.
@@ -21,13 +32,13 @@ The window was not running from 17:22 to 21:10 UTC. Still nothing landed, nothin
   - **Asked again at 22:28 UTC, after the builds: 13 of 22 answered, each the question asked.** All 7 to refuse are refused by name. 2 are refused for too few projects, with the counts. 2 name the marginal table. 5 have no answer yet: the four battery questions, and the negative-price hours that were curtailment hours.
   - Main gave 3 neighbouring answers: asked the tons a flat load carried in CAISO against ERCOT, it gave USD per MWh in ERCOT and SPP.
   - 14 of the 22 had no written answer at all: waits by state, curtailment by hour with its price, a battery's tons, a grid's CO2 per MWh.
-  - For your read, from the 3 answered: a flat 100 MW load, December 2025 to November 2026, carried 110,531 t of CO2 in CAISO and 254,279 t in ERCOT at each grid's average rate, over the same 8,327 hours (95.1 percent of the period).
+  - For your read, from the 3 answered: a flat 100 MW load, December 2025 to November 2026, carried 110,531 t of CO2 in CAISO and 254,279 t in ERCOT at each grid's average rate, over the same 8,327 hours (95.1 percent of the period). **CAISO's rate: see C910-F9, the first bullet.**
 - **Built for them by 22:14 UTC, each with its CSV, Python and Stata files and a hand check** (on `wip/c910-research`; no Stata file was ever run):
-  - **CO2 per MWh, grid against grid.** 2025: 189.5 kg on CAISO, 315.2 kg on ERCOT, at each grid's average rate, over the same 8,518 hours. SPP is left out by name: its hourly rate is held for 7,679 of the year's 8,760 hours.
-  - **The hours CAISO curtailed, with their price and CO2 rate.** 2025: day-ahead USD 27.47 per MWh in the 4,799 curtailment hours against USD 45.01 in the others; the grid's rate 171.6 kg per MWh against 213.0. A 50 MW load in those hours alone: USD 6.59 million and 41,178 t, against USD 15.18 million and 81,802 t in every hour.
+  - **CO2 per MWh, grid against grid.** 2025: 189.5 kg on CAISO, 315.2 kg on ERCOT, at each grid's average rate, over the same 8,518 hours. SPP is left out by name: its hourly rate is held for 7,679 of the year's 8,760 hours. **CAISO's rate: see C910-F9, the first bullet.**
+  - **The hours CAISO curtailed, with their price and CO2 rate.** 2025: day-ahead USD 27.47 per MWh in the 4,799 curtailment hours against USD 45.01 in the others; the grid's rate 171.6 kg per MWh against 213.0. A 50 MW load in those hours alone: USD 6.59 million and 41,178 t, against USD 15.18 million and 81,802 t in every hour. **CAISO's rate: see C910-F9, the first bullet.**
   - **Connection waits by state and county.** Projects that reached operation in 2021 to 2025, median months from request: California 95.45 (74 projects), Kansas 84.2, Oklahoma 71.6, Georgia 64.05, Florida 54.4, Idaho 53.0, Texas 46.9 (311 projects).
   - **The flat load at both rates.** ERCOT and CAISO; SPP left out by name; on this laptop it refuses and names the missing table.
-  - **A modeled battery's dollars and tons, ERCOT against CAISO** (built by 22:40 UTC, `e9a233043`). A modeled 4-hour battery, per MW, perfect foresight (an upper bound), November 2025 to October 2026: ERCOT USD 80,402 and 47.2 t of CO2 avoided at the grid's average rate; CAISO USD 80,116 and 24.3 t.
+  - **A modeled battery's dollars and tons, ERCOT against CAISO** (built by 22:40 UTC, `e9a233043`). A modeled 4-hour battery, per MW, perfect foresight (an upper bound), November 2025 to October 2026: ERCOT USD 80,402 and 47.2 t of CO2 avoided at the grid's average rate; CAISO USD 80,116 and 24.3 t. **CAISO's rate: see C910-F9, the first bullet.**
     - The tons come from the battery tab's own builder, called for the one case; no second model was written. ERCOT's figures equal the site's file. CAISO's differ from the site's only by the window (the card reads the twelve months both grids hold).
     - An average rate is not what a battery changes on the grid; the card says so. The three battery questions at the marginal rate are refused, naming the missing table.
     - CAISO asked alone is refused on this laptop: its ancillary price table here ends on 6 November 2026, short of the month the model needs.
