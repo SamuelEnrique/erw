@@ -58,7 +58,9 @@ MODULES = [m for m in ("q_premium_batteries", "q_battery_half_revenue", "q_curta
                                    # chain 910 (sessions 23028 to 23030): tons of CO2 beside dollars: connection waits by state and county;
                                    # CAISO's curtailment hours with their price and CO2 rate; a modeled battery's dollars and tons, grid against grid
                                    "q_interconnection_time_states", "q_curtailment_hours_price_co2", "q_battery_dollars_tons",
-                                   "q_grid_co2_rate")      # session 23031: a grid's kg of CO2 per MWh, one grid against another
+                                   "q_grid_co2_rate",      # session 23031: a grid's kg of CO2 per MWh, one grid against another
+                                   # session 23037 (the fourth thirty's fc08): the waits public filings state for a large load, by grid
+                                   "q_large_load_waits_stated")
            if os.path.exists(os.path.join(HERE, m + ".py"))]
 import engine_places as ep  # noqa: E402
 # grids whose prices or queues the ERW holds only under a license it does not have (license_status: NYISO, ISO-NE, MISO),
@@ -450,6 +452,11 @@ def _one(question, typed, mod, notes, in_dir, out_dir, checks, log, keep=None, p
 # and the engine asks that same answer once a side (sides_named, side_by_side). Nothing here reads a table or computes a
 # figure of its own except the one difference: every other number is a side's own, with the side's prefix.
 COMPARE = re.compile(r"(?<![a-z0-9])(?:against|versus|vs\.?|compared with|compared to)(?![a-z0-9])")
+# session 23036: "cheaper at A than at B". The size words of CONDITION (larger, bigger, greater, smaller than) are not here: "larger than
+# 100 MW" is a condition on the projects counted, not one side set against another
+THAN = re.compile(r"(?<![a-z0-9])than(?![a-z0-9])")
+COMPARATIVE = re.compile(r"(?<![a-z0-9])(?:cheaper|dearer|costlier|pricier|higher|lower|more|less|fewer|longer|shorter|faster|slower|cleaner|dirtier)(?![a-z0-9])")
+SHARED_STARTS = {"in", "on", "over", "during", "for", "since", "from", "per", "by"}      # "than in Ohio in 2025": the second "in" begins the shared words
 SIDE_FILL = {"the", "its", "their", "and", "or", "that", "those", "of", "s"}      # small words a later side may come with ("against its North hub")
 MAX_SIDES = 3
 SUBTITLE_MAX = 420
@@ -465,7 +472,11 @@ def sides_named(question, mod):
     entity of SIDES before the first of them; after it one or two other entities and nothing else but comparison words,
     small words (SIDE_FILL) and words the part before already holds ("against the North hub": a later side cannot bring a
     year, a measure or a condition of its own). Each one-side question is the part before the comparison word with that one
-    entity's words replaced by another side's. Words are matched whole, the longest phrase first."""
+    entity's words replaced by another side's. Words are matched whole, the longest phrase first.
+
+    Session 23036: "than" after a comparative ("how much cheaper at A than at B") is a comparison word too, and the words after
+    the last side ("in 2025, on average") are every side's: they are put after each one-side question, unless they could be the last
+    side's own (a period where the part before the comparison word already holds one, or any condition)."""
     groups = _side_groups(mod)
     if not groups or getattr(mod, "SIDE_NUMBER", None) is None:
         return None
@@ -484,7 +495,13 @@ def _sides_from(question, groups):
     q = re.sub(r"\s+", " ", question or "").strip()
     low = q.lower()
     cut = COMPARE.search(low)
-    if not cut or len(low) != len(q):
+    if not cut:
+        # chain 910 (session 23036, the fifth thirty's ga01): "how much cheaper was A than B" sets two sides against each other as
+        # "A against B" does. Read only when a comparative stands before "than"; "more than 1,000 MWh" has no side after it and falls out below
+        cut = THAN.search(low)
+        if not cut or not COMPARATIVE.search(low[:cut.start()]):
+            return None
+    if len(low) != len(q):
         return None
     head, tail = q[:cut.start()], q[cut.start():]
     phrases = sorted(((p, i) for i, g in enumerate(groups) for p in g), key=lambda x: -len(x[0]))
@@ -507,18 +524,38 @@ def _sides_from(question, groups):
             others.append((i, tail[a:b]))
     if len(others) + 1 > MAX_SIDES:
         return None
+    held = set(re.findall(r"[a-z0-9]+", head.lower()))
+
+    def strange(text):
+        return [w for w in re.findall(r"[a-z0-9]+", THAN.sub(" ", COMPARE.sub(" ", text))) if w not in SIDE_FILL and w not in held]
+    # session 23036: what follows the last side ("than at its North hub in 2025, on average") belongs to every side, not to the last
+    # one: it is put after each one-side question. Not when it could be the last side's own: a period where the part before holds a
+    # period ("in 2025 against the North hub in 2024"), a condition ("on weekdays", "in the evening hours"), or another comparison
+    end = th[-1][1]
+    trail = tail[end:]
+    shared = ""
+    if strange(trail.lower()):
+        pos = 0
+        for m in re.finditer(r"[a-z0-9]+", trail.lower()):      # the words the part before holds ("hub", "s") stay with the side;
+            if m.group(0) in SHARED_STARTS or (m.group(0) not in SIDE_FILL and m.group(0) not in held):      # a preposition begins what is shared
+                pos = m.start()
+                break
+        shared = trail[pos:].strip(" ?.,;:")
+        low_s = " " + shared.lower() + " "
+        if COMPARE.search(low_s) or THAN.search(low_s) or (PERIOD.search(head) and PERIOD.search(shared)) or CONDITION.search(low_s):
+            return None      # a condition after the last side ("against its North hub on weekdays") stays unsplit, as session 23014 pinned it
+        tail = tail[:end]
     rest = tail.lower()
     for a, b, _ in reversed(th):
         rest = rest[:a] + " " + rest[b:]
-    held = set(re.findall(r"[a-z0-9]+", head.lower()))
-    if any(w not in SIDE_FILL and w not in held for w in re.findall(r"[a-z0-9]+", COMPARE.sub(" ", rest))):
+    if strange(rest):
         return None
 
     def asked(words_):
         out = head
         for a, b, _ in reversed(hh):
             out = out[:a] + words_ + out[b:]
-        return out.rstrip(" ,;:.") + "?"
+        return out.rstrip(" ,;:.") + (" " + shared if shared else "") + "?"
     first = head[hh[0][0]:hh[0][1]]
     return [(first, asked(first))] + [(typed_, asked(typed_)) for _, typed_ in others]
 
