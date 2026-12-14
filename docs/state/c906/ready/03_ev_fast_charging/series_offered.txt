@@ -7,7 +7,7 @@ The series marked "the niche's own series" measure this niche's own question (Ho
 The series:
 [W1] public DC fast charging ports in the United States near the end of December (afdc_station_counts_annual, count, 2014-01-01 to 2025-01-01) (the niche's own series: US DC fast ports)
 [W2] public electric vehicle charging locations in the United States near the end of December (afdc_station_counts_annual, count, 2007-01-01 to 2025-01-01) (the niche's own series: US charging locations)
-[W3] registrations ev, United States (afdc_vehicle_registrations_annual, count, 2016-01-01 to 2025-01-01) (the niche's own series: US EV registrations)
+[W3] light-duty electric vehicles (EV, not plug-in hybrids) registered in the United States (DOE AFDC) (afdc_vehicle_registrations_annual, count, 2016-01-01 to 2025-01-01) (the niche's own series: US EV registrations)
 [W4] public Level 2 charging ports in the United States near the end of December (afdc_station_counts_annual, count, 2014-01-01 to 2025-01-01)
 [W5] energy CAISO's batteries charged in the month (caiso_curtailment_profile, MWh, 2025-09-01 to 2026-11-01)
 [W6] ev ports dc fast, AK (afdc_station_counts_annual, count, 2014-01-01 to 2025-01-01)

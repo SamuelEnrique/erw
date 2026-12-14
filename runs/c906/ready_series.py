@@ -209,7 +209,15 @@ def main():
     refused = [r["name"] for r in ranked if not r["ok"]]
     tail = ["", f"Refused by the fit check today ({len(refused)}): " + "; ".join(refused) + ". Their refusals are in chain 905's build.", "",
             f"The offered series are the run's own code (`warehouse/thesis/run.py`, execute_market, characters {s0} to {s1} of its "
-            "source), run here with the small call for the series' words replaced by the run's answer when that call fails."]
+            "source), run here with the small call for the series' words replaced by the run's answer when that call fails.", "",
+            "Checked apart by `runs/c906/check_offered.py` (its output beside it, `runs/c906/check_offered*.out`): for each niche, "
+            "`execute_market` itself is called with a stand-in for the model that refuses the small call and stops the run at its "
+            "first research call, capturing its text; nothing is sent. The series list the run gives must be the list in "
+            "`series_offered.txt`, line for line.", "",
+            "What a run still needs when the key returns: its writer (the two structure calls and the checks that call the model), "
+            "the small call for the series' words (it may add series after the niche's own), and its research. "
+            f"{sum(1 for x in index if '| yes |' in x)} of the niches have an events store from chain 905; the rest have none, and "
+            "building one is paid calls too."]
     with open(os.path.join(a.out, "README.md"), "w", encoding="utf-8", newline="\n") as fh:
         fh.write("\n".join(head + index + tail) + "\n")
     print(f"{len(fits)} niches fit; {len(refused)} refused")

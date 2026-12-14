@@ -1,11 +1,11 @@
 w,series_id,title,table_or_source,unit,span_or_freq,own_series,measure,trend_told,values_held
 W1,eia:generation:GEO,"US net generation, geothermal, all sectors",EIA,thousand MWh,annual,yes,US geothermal generation,1,
-W2,erw:eia_capacity_factors_monthly|eia_epa_cf:geothermal:all|capacity_factor,"capacity factor, geothermal, all",eia_capacity_factors_monthly,ratio,2023-01-01 to 2025-12-01,yes,US geothermal capacity factor,2,36
+W2,erw:eia_capacity_factors_monthly|eia_epa_cf:geothermal:all|capacity_factor,US geothermal capacity factor in the month (EIA),eia_capacity_factors_monthly,ratio,2023-01-01 to 2025-12-01,yes,US geothermal capacity factor,2,36
 W3,erw:epa_ghg_inventory_annual|epa_ghgi:electric_power_industry|power:co2:geothermal,"power:co2:geothermal, electric power industry",epa_ghg_inventory_annual,tCO2e,1990-01-01 to 2022-01-01,,,,33
 W4,erw:nrc_license_actions|nrc_uprates:US|approved_count_cumulative,"power uprates the NRC has approved in total, United States",nrc_license_actions,count,from the table's first event to the last ended year,,,,0
 W5,erw:nrc_license_actions|nrc_uprates:US|approved_mwt_cumulative,"megawatts thermal of power uprates the NRC has approved in total, United States",nrc_license_actions,MWt,from the table's first event to the last ended year,,,,0
 W6,erw:interconnection_durations_summary|lbnl_durations:us|median_months,"median months from interconnection request to operation, generation projects (power plants, not loads) that began operating in the year (Berkeley Lab), United States",interconnection_durations_summary,month,1999-01-01 to 2025-01-01,,,,27
-W7,erw:eia_capacity_factors_monthly|eia_epa_cf:geothermal:all|time_adjusted_capacity,"time adjusted capacity, geothermal, all",eia_capacity_factors_monthly,MW,2023-01-01 to 2025-12-01,,,,36
+W7,erw:eia_capacity_factors_monthly|eia_epa_cf:geothermal:all|time_adjusted_capacity,US geothermal capacity in operation in the month (EIA),eia_capacity_factors_monthly,MW,2023-01-01 to 2025-12-01,,,,36
 W8,erw:epa_ghg_inventory_annual|epa_ghgi:electric_power_industry|direct:co2_from_fossil_fuel_combustion,"direct:co2 from fossil fuel combustion, electric power industry",epa_ghg_inventory_annual,tCO2e,1990-01-01 to 2022-01-01,,,,33
 W9,erw:epa_ghg_inventory_annual|epa_ghgi:electric_power_industry|direct:electrical_equipment,"direct:electrical equipment, electric power industry",epa_ghg_inventory_annual,tCO2e,1990-01-01 to 2022-01-01,,,,33
 W10,erw:epa_ghg_inventory_annual|epa_ghgi:electric_power_industry|direct:incineration_of_waste,"direct:incineration of waste, electric power industry",epa_ghg_inventory_annual,tCO2e,1990-01-01 to 2022-01-01,,,,33

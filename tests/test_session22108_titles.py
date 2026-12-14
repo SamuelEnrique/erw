@@ -39,7 +39,7 @@ WRITTEN = {
     ("afdc_vehicle_registrations_annual", "afdc_reg:US", "registrations_ev"): ("electric vehicles (EV, not plug-in hybrids)", "(DOE AFDC)"),
     ("eia_wood_pellets_monthly", "eia_wood_pellets:export:US", "export_price"): ("price of US wood pellet exports", "(EIA)"),
     ("eia_wood_pellets_monthly", "eia_wood_pellets:sales:US-TOTAL", "domestic_price"): ("price of wood pellets sold in the US", "(EIA)"),
-    ("eia_wood_pellets_monthly", "eia_wood_pellets:capacity:US-TOTAL", "facilities"): ("wood pellet plants", "(EIA)"),
+    ("eia_wood_pellets_monthly", "eia_wood_pellets:capacity:US-TOTAL", "facilities"): ("wood pellet facilities", "(EIA)"),
     ("eia_uranium_marketing_annual", "eia_uranium:us", "purchased_foreign_origin"): ("foreign-origin uranium bought", "(EIA)"),
     ("eia_uranium_marketing_annual", "eia_uranium:us", "price_purchased_total"): ("weighted-average price of the uranium", "(EIA)"),
     ("eia_uranium_marketing_annual", "eia_uranium:us", "enrichment_foreign_origin"): ("foreign-origin enrichment services bought", "(EIA)"),

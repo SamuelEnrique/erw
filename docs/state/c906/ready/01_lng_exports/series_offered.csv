@@ -18,7 +18,7 @@ W16,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YPLAQ-Z00_MMCF|export_volume,"L
 W17,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YPLAQ-Z00_DMCF|export_price,"price of LNG exported from Plaquemines, LA in the month (EIA, point of exit)",eia_lng_exports_monthly,USD/Mcf,2024-12-01 to 2026-09-01,,,,22
 W18,erw:cer_gas_trade|cer_gas_trade:CA:LNG|exports,"exports, CA, LNG",cer_gas_trade,Mcf,2013-01-01 to 2025-12-01,,,,155
 W19,erw:afdc_station_counts_annual|afdc_st:US|stations_lng,"stations lng, United States",afdc_station_counts_annual,count,2007-01-01 to 2025-01-01,,,,19
-W20,erw:eia_wood_pellets_monthly|eia_wood_pellets:export:US|export_price,"export price, export, US",eia_wood_pellets_monthly,USD/short_ton,2016-01-01 to 2026-05-01,,,,113
+W20,erw:eia_wood_pellets_monthly|eia_wood_pellets:export:US|export_price,price of US wood pellet exports in the month (EIA),eia_wood_pellets_monthly,USD/short_ton,2016-01-01 to 2026-05-01,,,,113
 W21,erw:eia_primary_energy_monthly|eia:TEEXBUS|exports,"exports, TEEXBUS",eia_primary_energy_monthly,TBtu,1973-01-01 to 2026-08-01,,,,644
 W22,erw:eia_gas_trade_monthly|eia:N9132CN2|export_volume,"export volume, N9132CN2",eia_gas_trade_monthly,MMcf,2015-01-01 to 2026-09-01,,,,141
 W23,erw:eia_gas_trade_monthly|eia:N9132MX2|export_volume,"export volume, N9132MX2",eia_gas_trade_monthly,MMcf,2015-01-01 to 2026-09-01,,,,141

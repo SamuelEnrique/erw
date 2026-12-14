@@ -1,6 +1,6 @@
 w,series_id,title,table_or_source,unit,span_or_freq,own_series,measure,trend_told,values_held
-W1,erw:epa_rfs_rins_monthly|epa_rfs:d3|rins_generated,"rins generated, d3",epa_rfs_rins_monthly,count,2012-04-01 to 2026-09-01,yes,D3 RINs generated,1,158
-W2,erw:carb_lcfs_credit_prices|carb:lcfs_credit|credit_price_weekly_avg,"credit price weekly avg, lcfs credit",carb_lcfs_credit_prices,USD/tCO2,2019-01-07 to 2026-11-09,yes,LCFS credit price,2,410
+W1,erw:epa_rfs_rins_monthly|epa_rfs:d3|rins_generated,"cellulosic biofuel (D3) RINs generated in the month, United States (EPA)",epa_rfs_rins_monthly,count,2012-04-01 to 2026-09-01,yes,D3 RINs generated,1,158
+W2,erw:carb_lcfs_credit_prices|carb:lcfs_credit|credit_price_weekly_avg,"California's Low Carbon Fuel Standard credit price, the week's volume-weighted average of credit transfers (CARB)",carb_lcfs_credit_prices,USD/tCO2,2019-01-07 to 2026-11-09,yes,LCFS credit price,2,410
 W3,erw:state_generation_mix_monthly|eia:US|net_generation_natural_gas_mwh,"net generation natural gas mwh, United States",state_generation_mix_monthly,MWh,2001-01-01 to 2026-09-01,,,,309
 W4,erw:eia_capacity_factors_monthly|eia_epa_cf:natural_gas:combined_cycle|capacity_factor,"capacity factor, natural gas, combined cycle",eia_capacity_factors_monthly,ratio,2023-01-01 to 2025-12-01,,,,36
 W5,erw:eia_capacity_factors_monthly|eia_epa_cf:natural_gas:combined_cycle|time_adjusted_capacity,"time adjusted capacity, natural gas, combined cycle",eia_capacity_factors_monthly,MW,2023-01-01 to 2025-12-01,,,,36

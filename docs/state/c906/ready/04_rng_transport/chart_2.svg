@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="720" height="360" viewBox="0 0 720 360" font-family="Arial, sans-serif">
 <rect width="720" height="360" fill="#ffffff"/>
-<text x="70" y="24" font-size="15" fill="#111">credit price weekly avg, lcfs credit</text>
+<text x="70" y="24" font-size="15" fill="#111">California&#x27;s Low Carbon Fuel Standard credit price, the week&#x27;s volume-weighted average of credit transfers (CARB)</text>
 <text x="70" y="42" font-size="12" fill="#555">USD/tCO2</text>
 <line x1="70" y1="300.0" x2="700" y2="300.0" stroke="#999"/>
 <line x1="70" y1="50" x2="70" y2="300" stroke="#999"/>

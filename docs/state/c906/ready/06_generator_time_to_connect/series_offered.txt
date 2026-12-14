@@ -41,7 +41,7 @@ The series:
 [W34] biofuels plant net production per day, M EPOOXO YNP R30 MBBLD (eia_oxygenate_production_monthly, kbbl/d, 2010-01-01 to 2025-12-01)
 [W35] biofuels plant net production, M EPOOXO YNP R30 MBBL (eia_oxygenate_production_monthly, kbbl, 2010-01-01 to 2025-12-01)
 [W36] time adjusted capacity, coal, all (eia_capacity_factors_monthly, MW, 2023-01-01 to 2025-12-01)
-[W37] time adjusted capacity, geothermal, all (eia_capacity_factors_monthly, MW, 2023-01-01 to 2025-12-01)
+[W37] US geothermal capacity in operation in the month (EIA) (eia_capacity_factors_monthly, MW, 2023-01-01 to 2025-12-01)
 [W38] time adjusted capacity, hydroelectric, all (eia_capacity_factors_monthly, MW, 2023-01-01 to 2025-12-01)
 [W39] time adjusted capacity, natural gas, combined cycle (eia_capacity_factors_monthly, MW, 2023-01-01 to 2025-12-01)
 [W40] time adjusted capacity, natural gas, gas turbine (eia_capacity_factors_monthly, MW, 2023-01-01 to 2025-12-01)

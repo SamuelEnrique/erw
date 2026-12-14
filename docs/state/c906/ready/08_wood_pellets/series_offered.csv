@@ -1,7 +1,7 @@
 w,series_id,title,table_or_source,unit,span_or_freq,own_series,measure,trend_told,values_held
-W1,erw:eia_wood_pellets_monthly|eia_wood_pellets:export:US|export_price,"export price, export, US",eia_wood_pellets_monthly,USD/short_ton,2016-01-01 to 2026-05-01,yes,pellet export price,1,113
-W2,erw:eia_wood_pellets_monthly|eia_wood_pellets:sales:US-TOTAL|domestic_price,"domestic price, sales, US-TOTAL",eia_wood_pellets_monthly,USD/short_ton,2016-01-01 to 2026-05-01,yes,pellet domestic price,2,125
-W3,erw:eia_wood_pellets_monthly|eia_wood_pellets:capacity:US-TOTAL|facilities,"facilities, capacity, US-TOTAL",eia_wood_pellets_monthly,count,2016-01-01 to 2026-05-01,yes,pellet plants,,125
+W1,erw:eia_wood_pellets_monthly|eia_wood_pellets:export:US|export_price,price of US wood pellet exports in the month (EIA),eia_wood_pellets_monthly,USD/short_ton,2016-01-01 to 2026-05-01,yes,pellet export price,1,113
+W2,erw:eia_wood_pellets_monthly|eia_wood_pellets:sales:US-TOTAL|domestic_price,price of wood pellets sold in the US in the month (EIA),eia_wood_pellets_monthly,USD/short_ton,2016-01-01 to 2026-05-01,yes,pellet domestic price,2,125
+W3,erw:eia_wood_pellets_monthly|eia_wood_pellets:capacity:US-TOTAL|facilities,wood pellet facilities in the US in the month (EIA),eia_wood_pellets_monthly,count,2016-01-01 to 2026-05-01,yes,pellet plants,,125
 W4,erw:eia_wood_pellets_monthly|eia_wood_pellets:capacity:US-TOTAL|fte_employees,"fte employees, capacity, US-TOTAL",eia_wood_pellets_monthly,count,2016-01-01 to 2026-05-01,,,,125
 W5,erw:eia_wood_pellets_monthly|eia_wood_pellets:capacity:EAST|facilities,"facilities, capacity, EAST",eia_wood_pellets_monthly,count,2016-01-01 to 2026-05-01,,,,125
 W6,erw:eia_wood_pellets_monthly|eia_wood_pellets:capacity:EAST|fte_employees,"fte employees, capacity, EAST",eia_wood_pellets_monthly,count,2016-01-01 to 2026-05-01,,,,125

@@ -5,10 +5,10 @@
 The series marked "the niche's own series" measure this niche's own question (Where does the uranium and enrichment US reactors buy come from, and at what price?): Write trend 1 on [W1], trend 2 on [W2]: each is a different measure of the niche's own question, and a run can draw it; write each of these trends even where the notes say little of it, about what its series shows over the years it holds (its rise or fall, its highest and lowest), and never on another series in its place. Write the trends on them, one trend a series and each on a different measure (the words after "the niche's own series:"; two series of one measure are one measure, and the second is not drawn), before any other series; a trend is written on an unmarked series only when every marked one has a trend. At most two trends are drawn from one table (the name in brackets after each series): a third trend on the same table is not drawn, so choose the marked series of the other tables before a third of one table. 
 
 The series:
-[W1] purchased foreign origin, United States (eia_uranium_marketing_annual, lb, 2003-01-01 to 2025-01-01) (the niche's own series: uranium of foreign origin bought)
-[W2] price purchased total, United States (eia_uranium_marketing_annual, USD/lb, 2003-01-01 to 2025-01-01) (the niche's own series: uranium price paid)
-[W3] enrichment foreign origin, United States (eia_uranium_marketing_annual, SWU, 2003-01-01 to 2025-01-01) (the niche's own series: enrichment of foreign origin)
-[W4] enrichment price, United States (eia_uranium_marketing_annual, USD/SWU, 2006-01-01 to 2025-01-01) (the niche's own series: enrichment price)
+[W1] foreign-origin uranium bought by US reactor owners and operators in the year (EIA) (eia_uranium_marketing_annual, lb, 2003-01-01 to 2025-01-01) (the niche's own series: uranium of foreign origin bought)
+[W2] weighted-average price of the uranium US reactor owners and operators bought in the year (EIA) (eia_uranium_marketing_annual, USD/lb, 2003-01-01 to 2025-01-01) (the niche's own series: uranium price paid)
+[W3] foreign-origin enrichment services bought by US reactor owners and operators in the year (EIA) (eia_uranium_marketing_annual, SWU, 2003-01-01 to 2025-01-01) (the niche's own series: enrichment of foreign origin)
+[W4] average price of the enrichment services US reactor owners and operators bought in the year (EIA) (eia_uranium_marketing_annual, USD/SWU, 2006-01-01 to 2025-01-01) (the niche's own series: enrichment price)
 [W5] enrichment total, United States (eia_uranium_marketing_annual, SWU, 2003-01-01 to 2025-01-01)
 [W6] enrichment us origin, United States (eia_uranium_marketing_annual, SWU, 2003-01-01 to 2025-01-01)
 [W7] feed deliveries, United States (eia_uranium_marketing_annual, lb, 2003-01-01 to 2025-01-01)

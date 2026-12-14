@@ -18,6 +18,6 @@ Refused by the fit check today (5): Merchant battery storage in ERCOT; Datacente
 
 The offered series are the run's own code (`warehouse/thesis/run.py`, execute_market, characters 127019 to 130949 of its source), run here with the small call for the series' words replaced by the run's answer when that call fails.
 
-Checked apart (`runs/c906/check_offered.py`, output `runs/c906/check_offered.out`): for each niche, `execute_market` itself was called with a stand-in for the model that refuses the small call and stops the run at its first research call, capturing its text; nothing was sent. In all nine the series list the run gave is the list in `series_offered.txt`, line for line.
+Checked apart by `runs/c906/check_offered.py` (its output beside it, `runs/c906/check_offered*.out`): for each niche, `execute_market` itself is called with a stand-in for the model that refuses the small call and stops the run at its first research call, capturing its text; nothing is sent. The series list the run gives must be the list in `series_offered.txt`, line for line.
 
-What a run still needs when the key returns: its writer (the two structure calls and the checks that call the model), the small call for the series' words (it may add series after the niche's own), and its research. Three niches have an events store from chain 905 (LNG, time to connect, curtailment); six have none, and building one is paid calls too.
+What a run still needs when the key returns: its writer (the two structure calls and the checks that call the model), the small call for the series' words (it may add series after the niche's own), and its research. 3 of the niches have an events store from chain 905; the rest have none, and building one is paid calls too.

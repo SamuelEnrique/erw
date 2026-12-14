@@ -13,7 +13,7 @@ Fit check of 2026-12-14 (run's catalog, held grids and battery or storage series
 ## The charts a run can draw
 
 - Chart 1: `eia:generation:GEO`, read from an outside API: chain 905's files of 13:00 UTC copied, not asked again (no request from this window); a run asks the API itself
-- Chart 2: capacity factor, geothermal, all. `erw:eia_capacity_factors_monthly|eia_epa_cf:geothermal:all|capacity_factor`, 36 values, 2023-01-01 to 2025-12-01; `chart_2.py` and `chart_2.do` read the table `eia_capacity_factors_monthly`; the Python file was run on 2026-12-14 and gives these values; the same values as chain 905's build
+- Chart 2: US geothermal capacity factor in the month (EIA). `erw:eia_capacity_factors_monthly|eia_epa_cf:geothermal:all|capacity_factor`, 36 values, 2023-01-01 to 2025-12-01; `chart_2.py` and `chart_2.do` read the table `eia_capacity_factors_monthly`; the Python file was run on 2026-12-14 and gives these values; the same values as chain 905's build
 
 ## What a run still needs
 

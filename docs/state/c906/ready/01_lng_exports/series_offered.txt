@@ -24,7 +24,7 @@ The series:
 [W17] price of LNG exported from Plaquemines, LA in the month (EIA, point of exit) (eia_lng_exports_monthly, USD/Mcf, 2024-12-01 to 2026-09-01)
 [W18] exports, CA, LNG (cer_gas_trade, Mcf, 2013-01-01 to 2025-12-01)
 [W19] stations lng, United States (afdc_station_counts_annual, count, 2007-01-01 to 2025-01-01)
-[W20] export price, export, US (eia_wood_pellets_monthly, USD/short_ton, 2016-01-01 to 2026-05-01)
+[W20] price of US wood pellet exports in the month (EIA) (eia_wood_pellets_monthly, USD/short_ton, 2016-01-01 to 2026-05-01)
 [W21] exports, TEEXBUS (eia_primary_energy_monthly, TBtu, 1973-01-01 to 2026-08-01)
 [W22] export volume, N9132CN2 (eia_gas_trade_monthly, MMcf, 2015-01-01 to 2026-09-01)
 [W23] export volume, N9132MX2 (eia_gas_trade_monthly, MMcf, 2015-01-01 to 2026-09-01)

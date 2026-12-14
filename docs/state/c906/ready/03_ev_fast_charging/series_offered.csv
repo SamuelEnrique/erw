@@ -1,7 +1,7 @@
 w,series_id,title,table_or_source,unit,span_or_freq,own_series,measure,trend_told,values_held
 W1,erw:afdc_station_counts_annual|afdc_st:US|ev_ports_dc_fast,public DC fast charging ports in the United States near the end of December,afdc_station_counts_annual,count,2014-01-01 to 2025-01-01,yes,US DC fast ports,1,12
 W2,erw:afdc_station_counts_annual|afdc_st:US|ev_locations,public electric vehicle charging locations in the United States near the end of December,afdc_station_counts_annual,count,2007-01-01 to 2025-01-01,yes,US charging locations,2,16
-W3,erw:afdc_vehicle_registrations_annual|afdc_reg:US|registrations_ev,"registrations ev, United States",afdc_vehicle_registrations_annual,count,2016-01-01 to 2025-01-01,yes,US EV registrations,3,10
+W3,erw:afdc_vehicle_registrations_annual|afdc_reg:US|registrations_ev,"light-duty electric vehicles (EV, not plug-in hybrids) registered in the United States (DOE AFDC)",afdc_vehicle_registrations_annual,count,2016-01-01 to 2025-01-01,yes,US EV registrations,3,10
 W4,erw:afdc_station_counts_annual|afdc_st:US|ev_ports_level2,public Level 2 charging ports in the United States near the end of December,afdc_station_counts_annual,count,2014-01-01 to 2025-01-01,,,,12
 W5,erw:caiso_curtailment_profile|caiso:ISO|battery_charging_mwh,energy CAISO's batteries charged in the month,caiso_curtailment_profile,MWh,2025-09-01 to 2026-11-01,,,,15
 W6,erw:afdc_station_counts_annual|afdc_st:AK|ev_ports_dc_fast,"ev ports dc fast, AK",afdc_station_counts_annual,count,2014-01-01 to 2025-01-01,,,,12

@@ -12,8 +12,8 @@ Fit check of 2026-12-14 (run's catalog, held grids and battery or storage series
 
 ## The charts a run can draw
 
-- Chart 1: rins generated, d3. `erw:epa_rfs_rins_monthly|epa_rfs:d3|rins_generated`, 158 values, 2012-04-01 to 2026-09-01; `chart_1.py` and `chart_1.do` read the table `epa_rfs_rins_monthly`; the Python file was run on 2026-12-14 and gives these values; the same values as chain 905's build
-- Chart 2: credit price weekly avg, lcfs credit. `erw:carb_lcfs_credit_prices|carb:lcfs_credit|credit_price_weekly_avg`, 240 values, 2022-04-11 to 2026-11-09; `chart_2.py` and `chart_2.do` read the table `carb_lcfs_credit_prices`; the Python file was run on 2026-12-14 and gives these values; the same values as chain 905's build
+- Chart 1: cellulosic biofuel (D3) RINs generated in the month, United States (EPA). `erw:epa_rfs_rins_monthly|epa_rfs:d3|rins_generated`, 158 values, 2012-04-01 to 2026-09-01; `chart_1.py` and `chart_1.do` read the table `epa_rfs_rins_monthly`; the Python file was run on 2026-12-14 and gives these values; the same values as chain 905's build
+- Chart 2: California's Low Carbon Fuel Standard credit price, the week's volume-weighted average of credit transfers (CARB). `erw:carb_lcfs_credit_prices|carb:lcfs_credit|credit_price_weekly_avg`, 240 values, 2022-04-11 to 2026-11-09; `chart_2.py` and `chart_2.do` read the table `carb_lcfs_credit_prices`; the Python file was run on 2026-12-14 and gives these values; the same values as chain 905's build
 
 ## What a run still needs
 

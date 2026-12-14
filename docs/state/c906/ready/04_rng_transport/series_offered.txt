@@ -5,8 +5,8 @@
 The series marked "the niche's own series" measure this niche's own question (How much biogas-based fuel is produced for transport under the Renewable Fuel Standard, and what credits does it earn?): Write trend 1 on [W1], trend 2 on [W2]: each is a different measure of the niche's own question, and a run can draw it; write each of these trends even where the notes say little of it, about what its series shows over the years it holds (its rise or fall, its highest and lowest), and never on another series in its place. Write the trends on them, one trend a series and each on a different measure (the words after "the niche's own series:"; two series of one measure are one measure, and the second is not drawn), before any other series; a trend is written on an unmarked series only when every marked one has a trend. At most two trends are drawn from one table (the name in brackets after each series): a third trend on the same table is not drawn, so choose the marked series of the other tables before a third of one table. 
 
 The series:
-[W1] rins generated, d3 (epa_rfs_rins_monthly, count, 2012-04-01 to 2026-09-01) (the niche's own series: D3 RINs generated)
-[W2] credit price weekly avg, lcfs credit (carb_lcfs_credit_prices, USD/tCO2, 2019-01-07 to 2026-11-09) (the niche's own series: LCFS credit price)
+[W1] cellulosic biofuel (D3) RINs generated in the month, United States (EPA) (epa_rfs_rins_monthly, count, 2012-04-01 to 2026-09-01) (the niche's own series: D3 RINs generated)
+[W2] California's Low Carbon Fuel Standard credit price, the week's volume-weighted average of credit transfers (CARB) (carb_lcfs_credit_prices, USD/tCO2, 2019-01-07 to 2026-11-09) (the niche's own series: LCFS credit price)
 [W3] net generation natural gas mwh, United States (state_generation_mix_monthly, MWh, 2001-01-01 to 2026-09-01)
 [W4] capacity factor, natural gas, combined cycle (eia_capacity_factors_monthly, ratio, 2023-01-01 to 2025-12-01)
 [W5] time adjusted capacity, natural gas, combined cycle (eia_capacity_factors_monthly, MW, 2023-01-01 to 2025-12-01)

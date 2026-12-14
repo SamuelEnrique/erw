@@ -6,12 +6,12 @@ The series marked "the niche's own series" measure this niche's own question (Ho
 
 The series:
 [W1] US net generation, geothermal, all sectors (EIA, thousand MWh, annual) (the niche's own series: US geothermal generation)
-[W2] capacity factor, geothermal, all (eia_capacity_factors_monthly, ratio, 2023-01-01 to 2025-12-01) (the niche's own series: US geothermal capacity factor)
+[W2] US geothermal capacity factor in the month (EIA) (eia_capacity_factors_monthly, ratio, 2023-01-01 to 2025-12-01) (the niche's own series: US geothermal capacity factor)
 [W3] power:co2:geothermal, electric power industry (epa_ghg_inventory_annual, tCO2e, 1990-01-01 to 2022-01-01)
 [W4] power uprates the NRC has approved in total, United States (nrc_license_actions, count, from the table's first event to the last ended year)
 [W5] megawatts thermal of power uprates the NRC has approved in total, United States (nrc_license_actions, MWt, from the table's first event to the last ended year)
 [W6] median months from interconnection request to operation, generation projects (power plants, not loads) that began operating in the year (Berkeley Lab), United States (interconnection_durations_summary, month, 1999-01-01 to 2025-01-01)
-[W7] time adjusted capacity, geothermal, all (eia_capacity_factors_monthly, MW, 2023-01-01 to 2025-12-01)
+[W7] US geothermal capacity in operation in the month (EIA) (eia_capacity_factors_monthly, MW, 2023-01-01 to 2025-12-01)
 [W8] direct:co2 from fossil fuel combustion, electric power industry (epa_ghg_inventory_annual, tCO2e, 1990-01-01 to 2022-01-01)
 [W9] direct:electrical equipment, electric power industry (epa_ghg_inventory_annual, tCO2e, 1990-01-01 to 2022-01-01)
 [W10] direct:incineration of waste, electric power industry (epa_ghg_inventory_annual, tCO2e, 1990-01-01 to 2022-01-01)

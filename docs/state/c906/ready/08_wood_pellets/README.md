@@ -12,8 +12,8 @@ Fit check of 2026-12-14 (run's catalog, held grids and battery or storage series
 
 ## The charts a run can draw
 
-- Chart 1: export price, export, US. `erw:eia_wood_pellets_monthly|eia_wood_pellets:export:US|export_price`, 113 values, 2016-01-01 to 2026-05-01; `chart_1.py` and `chart_1.do` read the table `eia_wood_pellets_monthly`; the Python file was run on 2026-12-14 and gives these values; the same values as chain 905's build
-- Chart 2: domestic price, sales, US-TOTAL. `erw:eia_wood_pellets_monthly|eia_wood_pellets:sales:US-TOTAL|domestic_price`, 125 values, 2016-01-01 to 2026-05-01; `chart_2.py` and `chart_2.do` read the table `eia_wood_pellets_monthly`; the Python file was run on 2026-12-14 and gives these values; the same values as chain 905's build
+- Chart 1: price of US wood pellet exports in the month (EIA). `erw:eia_wood_pellets_monthly|eia_wood_pellets:export:US|export_price`, 113 values, 2016-01-01 to 2026-05-01; `chart_1.py` and `chart_1.do` read the table `eia_wood_pellets_monthly`; the Python file was run on 2026-12-14 and gives these values; the same values as chain 905's build
+- Chart 2: price of wood pellets sold in the US in the month (EIA). `erw:eia_wood_pellets_monthly|eia_wood_pellets:sales:US-TOTAL|domestic_price`, 125 values, 2016-01-01 to 2026-05-01; `chart_2.py` and `chart_2.do` read the table `eia_wood_pellets_monthly`; the Python file was run on 2026-12-14 and gives these values; the same values as chain 905's build
 
 ## What a run still needs
 

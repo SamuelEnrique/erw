@@ -381,7 +381,7 @@ TITLE_WORDS.update({
         "light-duty electric vehicles (EV, not plug-in hybrids) registered in the United States (DOE AFDC)",
     ("eia_wood_pellets_monthly", "eia_wood_pellets:export:US", "export_price"): "price of US wood pellet exports in the month (EIA)",
     ("eia_wood_pellets_monthly", "eia_wood_pellets:sales:US-TOTAL", "domestic_price"): "price of wood pellets sold in the US in the month (EIA)",
-    ("eia_wood_pellets_monthly", "eia_wood_pellets:capacity:US-TOTAL", "facilities"): "wood pellet plants in the US in the month (EIA)",
+    ("eia_wood_pellets_monthly", "eia_wood_pellets:capacity:US-TOTAL", "facilities"): "wood pellet facilities in the US in the month (EIA)",
     ("eia_uranium_marketing_annual", "eia_uranium:us", "purchased_foreign_origin"):
         "foreign-origin uranium bought by US reactor owners and operators in the year (EIA)",
     ("eia_uranium_marketing_annual", "eia_uranium:us", "price_purchased_total"):

@@ -1,8 +1,8 @@
 w,series_id,title,table_or_source,unit,span_or_freq,own_series,measure,trend_told,values_held
-W1,erw:eia_uranium_marketing_annual|eia_uranium:us|purchased_foreign_origin,"purchased foreign origin, United States",eia_uranium_marketing_annual,lb,2003-01-01 to 2025-01-01,yes,uranium of foreign origin bought,1,20
-W2,erw:eia_uranium_marketing_annual|eia_uranium:us|price_purchased_total,"price purchased total, United States",eia_uranium_marketing_annual,USD/lb,2003-01-01 to 2025-01-01,yes,uranium price paid,2,23
-W3,erw:eia_uranium_marketing_annual|eia_uranium:us|enrichment_foreign_origin,"enrichment foreign origin, United States",eia_uranium_marketing_annual,SWU,2003-01-01 to 2025-01-01,yes,enrichment of foreign origin,,23
-W4,erw:eia_uranium_marketing_annual|eia_uranium:us|enrichment_price,"enrichment price, United States",eia_uranium_marketing_annual,USD/SWU,2006-01-01 to 2025-01-01,yes,enrichment price,,20
+W1,erw:eia_uranium_marketing_annual|eia_uranium:us|purchased_foreign_origin,foreign-origin uranium bought by US reactor owners and operators in the year (EIA),eia_uranium_marketing_annual,lb,2003-01-01 to 2025-01-01,yes,uranium of foreign origin bought,1,20
+W2,erw:eia_uranium_marketing_annual|eia_uranium:us|price_purchased_total,weighted-average price of the uranium US reactor owners and operators bought in the year (EIA),eia_uranium_marketing_annual,USD/lb,2003-01-01 to 2025-01-01,yes,uranium price paid,2,23
+W3,erw:eia_uranium_marketing_annual|eia_uranium:us|enrichment_foreign_origin,foreign-origin enrichment services bought by US reactor owners and operators in the year (EIA),eia_uranium_marketing_annual,SWU,2003-01-01 to 2025-01-01,yes,enrichment of foreign origin,,23
+W4,erw:eia_uranium_marketing_annual|eia_uranium:us|enrichment_price,average price of the enrichment services US reactor owners and operators bought in the year (EIA),eia_uranium_marketing_annual,USD/SWU,2006-01-01 to 2025-01-01,yes,enrichment price,,20
 W5,erw:eia_uranium_marketing_annual|eia_uranium:us|enrichment_total,"enrichment total, United States",eia_uranium_marketing_annual,SWU,2003-01-01 to 2025-01-01,,,,23
 W6,erw:eia_uranium_marketing_annual|eia_uranium:us|enrichment_us_origin,"enrichment us origin, United States",eia_uranium_marketing_annual,SWU,2003-01-01 to 2025-01-01,,,,23
 W7,erw:eia_uranium_marketing_annual|eia_uranium:us|feed_deliveries,"feed deliveries, United States",eia_uranium_marketing_annual,lb,2003-01-01 to 2025-01-01,,,,23
