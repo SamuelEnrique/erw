@@ -341,8 +341,8 @@ Energized or Recently Cancelled. Totals only. Script `runs/c900/aeso_data_load.p
 - **The MW Type "Data Load" first stands in the copy of 12 November 2024.** Before it, a data centre carried another
   load type, so this series cannot run earlier.
 - **Rows the series leaves out:** a generator listed with a load ("Gas + Data Load") is not taken by the connector's
-  reader. The operator's own deck of September 2025 states "over 20,000 MW of data centre load" on the list (a search
-  result's words, the deck not fetched), against 15,080.9 MW here on 2 September 2025. The gap is not measured.
+  reader, so these totals are a floor of the data-centre load the list holds. The operator's "Data Centre Update" decks
+  were not fetched, and their totals are not compared here.
 - Copies of March to May 2026 are not used: their own dates are not near the month they are named for (the connector's
   rule). Every Data Load row in every copy carries a number.
 - Stocks, not waits. Canada, internal, as Alberta's waits are.
