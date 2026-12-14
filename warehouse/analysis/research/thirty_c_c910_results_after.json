@@ -1,13 +1,13 @@
 {
  "asked_on": "14 December 2026",
  "summary": {
-  "answered": 20,
+  "answered": 21,
   "refused": 6,
-  "for the planner": 4,
+  "for the planner": 3,
   "right_refusals": 3,
   "usd": 0.0,
   "questions": 30,
-  "reproduced": 20
+  "reproduced": 21
  },
  "rows": [
   {
@@ -40,7 +40,7 @@
    "subject": "storage",
    "expect": "answer",
    "question": "How many MW of battery storage began operating in Arizona in 2025?",
-   "seconds": 0.8
+   "seconds": 0.9
   },
   {
    "outcome": "answered",
@@ -78,7 +78,7 @@
    "subject": "transmission",
    "expect": "answer",
    "question": "What share of the gas projects that entered ERCOT's interconnection queue in 2022 have withdrawn?",
-   "seconds": 1.2
+   "seconds": 1.1
   },
   {
    "outcome": "refused",
@@ -126,16 +126,32 @@
    "seconds": 0.0
   },
   {
-   "outcome": "for the planner",
-   "answer": null,
-   "sentence": null,
-   "numbers": {},
-   "why": "none",
+   "outcome": "answered",
+   "answer": "capacity_states",
+   "sentence": "In October 2026, the most solar generating capacity (nameplate) operating was in Texas, 35,079 MW in 266 generators EIA-860M lists; then California (26,016 MW), Florida (13,494 MW); the country's 175,075 MW stand in 51 states and territories, 43% of it in these 3",
+   "numbers": {
+    "month": "2026-10",
+    "us_mw": 175074.7,
+    "us_generators": 8436,
+    "states": 51,
+    "top_n": 3,
+    "top_1_state": "TX",
+    "top_1_mw": 35079.2,
+    "top_1_generators": 266,
+    "top_2_state": "CA",
+    "top_2_mw": 26015.7,
+    "top_2_generators": 1172,
+    "top_3_state": "FL",
+    "top_3_mw": 13494.2,
+    "top_3_generators": 229,
+    "top_share_pct": 42.604157
+   },
+   "reproduced": true,
    "id": "x07",
    "subject": "power",
    "expect": "unsure",
    "question": "Which three states have the most solar generating capacity operating?",
-   "seconds": 0.0
+   "seconds": 1.3
   },
   {
    "outcome": "answered",
@@ -161,7 +177,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "What was the average real-time price at ERCOT's West hub in March 2026?",
-   "seconds": 9.2
+   "seconds": 10.1
   },
   {
    "outcome": "answered",
@@ -255,7 +271,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "What did ECRS pay on average in ERCOT's day-ahead market in 2024, in dollars per MW per hour?",
-   "seconds": 0.9
+   "seconds": 1.0
   },
   {
    "outcome": "answered",
@@ -300,7 +316,7 @@
    "subject": "oil",
    "expect": "answer",
    "question": "What was the spot price of WTI crude on the latest trading day, against a year before?",
-   "seconds": 0.8
+   "seconds": 0.7
   },
   {
    "outcome": "answered",
@@ -376,7 +392,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "What did industrial customers pay per kWh for electricity in Virginia in 2025, against Georgia?",
-   "seconds": 5.1
+   "seconds": 4.5
   },
   {
    "outcome": "answered",
@@ -396,7 +412,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "What would a flat 200 MW load have paid for day-ahead energy in CAISO over the last twelve months?",
-   "seconds": 13.3
+   "seconds": 13.0
   },
   {
    "outcome": "refused",
@@ -581,7 +597,7 @@
    "subject": "oil",
    "expect": "answer",
    "question": "Which countries sent the most crude oil to the United States in 2025?",
-   "seconds": 1.2
+   "seconds": 0.8
   },
   {
    "outcome": "answered",
@@ -600,7 +616,7 @@
    "subject": "power",
    "expect": "answer",
    "question": "How many MW of nuclear generators were operating in the United States in the latest month?",
-   "seconds": 0.9
+   "seconds": 0.8
   },
   {
    "outcome": "refused",
@@ -658,7 +674,7 @@
    "subject": "gas",
    "expect": "unsure",
    "question": "How much liquefied natural gas did the Sabine Pass terminal export in the latest month?",
-   "seconds": 0.7
+   "seconds": 0.6
   }
  ]
 }

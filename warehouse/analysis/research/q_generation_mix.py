@@ -226,3 +226,8 @@ SOURCE_PATH = os.path.abspath(__file__)
 # chain 840 (window 2's row BW53, p10): a plant named is not a state's or the country's generation
 from q_nuclear_outage_day import PLANT_WORDS as _PLANTS  # noqa: E402
 AVOID = tuple(globals().get("AVOID", ())) + tuple(_PLANTS) + ("reactor", " plant ", "station")
+
+
+# chain 910 (session 23025): "which state generated the most electricity from solar" was given the country's total
+AVOID = tuple(globals().get("AVOID", ())) + ("which state", "what state", "which states", "what states", "states generated", "top state",
+                                             "leading state", "by state", "rank the states", "states ranked")
