@@ -1,0 +1,59 @@
+Q1: What share of the MW in ERCOT's interconnection queue is battery storage?
+   log: research: queue_mw picked (its words: queue, interconnection, mw)
+   log: research: the Python file printed 4 numbers, all matched; Stata not run here (no Stata on this machine)
+   id: queue_mw | sides: None
+   title: WHAT STANDS IN A GRID'S INTERCONNECTION QUEUE
+   answers: How many battery projects, and how many MW, are active in ERCOT's interconnection queue (ERCOT's own queue report, the latest read)?
+   sentence: 815 battery projects, 152.4 GW in all, were active in ERCOT's interconnection queue, in ERCOT's queue report read on 2026-12-07
+   why: ERCOT's own queue report, the latest read: the requests listed as active whose technology names battery, their capacity summed as the report gives it. A request in the queue is not a plant: many withdraw before they are built.
+   numbers: {"projects": 815, "mw": 152388.89, "hybrids": 0, "unsplit": 0, "mw_unsplit": 0, "mw_single": 152388.89, "largest_mw": 1043.08}
+   reproduced: True | printed 4 | stata: not run here (no Stata on this machine)
+   rows: 815 | csv: erw_2026_research_queue_mw.csv | chart x: ['2018', '2019', '2020', '2021', '2022', '2023']
+   seconds: 0.8
+
+Q2: What share of the MW in ERCOT's interconnection queue is battery storage, against solar?
+   log: research: queue_mw picked (its words: queue, interconnection, mw)
+   log: research: side by side, battery storage against solar: queue_mw is asked once a side
+   log: research: side by side not answered (the question sets battery storage against solar side by side, and the side solar is not answered (asked alone it is another answer's question, wind_solar_share); a card with a side missing is not shown)
+   REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question sets battery storage against solar side by side, and the side solar is not answered (asked alone it is another answer's question, wind_solar_share); a card with a side missing is not shown.
+   seconds: 0.1
+
+Q3: What did industrial customers pay per kWh for electricity in Texas last year?
+   log: research: retail_power picked (its words: electricity, retail)
+   log: research: the Python file printed 4 numbers, all matched; Stata not run here (no Stata on this machine)
+   id: retail_power | sides: None
+   title: WHAT ELECTRICITY COST RETAIL CUSTOMERS
+   answers: What did electricity cost industrial customers in Texas, how much was sold and to how many, in September 2026? (no year was named: the latest month held)
+   sentence: In September 2026, industrial customers in Texas paid an average 6.99 cents per kWh (USD 69.9 per MWh), on 15.23 million MWh sold to 407,373 customer accounts
+   why: EIA's retail sales data (Form EIA-861M), industrial, Texas: 1 month, 2026-09 to 2026-09 (no year was named: the latest month held). The price is EIA's average revenue per unit sold, taxes as EIA reports them; it is not a tariff.
+   numbers: {"months": 1, "first_month": "2026-09", "last_month": "2026-09", "price_usd_mwh": 69.9, "price_cents_kwh": 6.99, "sales_mwh": 15228443.34, "customers": 407373.0}
+   reproduced: True | printed 4 | stata: not run here (no Stata on this machine)
+   rows: 3 | csv: erw_2026_research_retail_power.csv | chart x: ['2026-09']
+   seconds: 2.5
+
+Q4: What did industrial customers pay per kWh for electricity in Texas over the past year?
+   log: research: retail_power picked (its words: electricity, retail)
+   log: research: the Python file printed 4 numbers, all matched; Stata not run here (no Stata on this machine)
+   id: retail_power | sides: None
+   title: WHAT ELECTRICITY COST RETAIL CUSTOMERS
+   answers: What did electricity cost industrial customers in Texas, how much was sold and to how many, in September 2026? (no year was named: the latest month held)
+   sentence: In September 2026, industrial customers in Texas paid an average 6.99 cents per kWh (USD 69.9 per MWh), on 15.23 million MWh sold to 407,373 customer accounts
+   why: EIA's retail sales data (Form EIA-861M), industrial, Texas: 1 month, 2026-09 to 2026-09 (no year was named: the latest month held). The price is EIA's average revenue per unit sold, taxes as EIA reports them; it is not a tariff.
+   numbers: {"months": 1, "first_month": "2026-09", "last_month": "2026-09", "price_usd_mwh": 69.9, "price_cents_kwh": 6.99, "sales_mwh": 15228443.34, "customers": 407373.0}
+   reproduced: True | printed 4 | stata: not run here (no Stata on this machine)
+   rows: 3 | csv: erw_2026_research_retail_power.csv | chart x: ['2026-09']
+   seconds: 2.6
+
+Q5: What did industrial customers pay per kWh for electricity in West Texas in 2025?
+   log: research: retail_power picked (its words: electricity, retail)
+   log: research: the Python file printed 4 numbers, all matched; Stata not run here (no Stata on this machine)
+   id: retail_power | sides: None
+   title: WHAT ELECTRICITY COST RETAIL CUSTOMERS
+   answers: What did electricity cost industrial customers in Texas, how much was sold and to how many, in 2025? (the year named)
+   sentence: In 2025, industrial customers in Texas paid an average 6.35 cents per kWh (USD 63.5 per MWh), on 188.11 million MWh sold to 398,647 customer accounts on average
+   why: EIA's retail sales data (Form EIA-861M), industrial, Texas: 12 months, 2025-01 to 2025-12 (the year named). The year's price is the monthly prices weighted by each month's sales, which is the year's revenue over its sales; customers are the monthly mean. The price is EIA's average revenue per unit sold, taxes as EIA reports them; it is not a tariff.
+   numbers: {"months": 12, "first_month": "2025-01", "last_month": "2025-12", "price_usd_mwh": 63.539966, "price_cents_kwh": 6.353997, "sales_mwh": 188107900.99, "customers": 398647.1}
+   reproduced: True | printed 4 | stata: not run here (no Stata on this machine)
+   rows: 36 | csv: erw_2026_research_retail_power.csv | chart x: ['2025-01', '2025-02', '2025-03', '2025-04', '2025-05', '2025-06']
+   seconds: 2.5
+

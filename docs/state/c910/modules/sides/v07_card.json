@@ -1,0 +1,189 @@
+{
+ "id": "v07",
+ "question": "What was the average day-ahead price at SPP's South hub in 2025, against its North hub?",
+ "outcome": "answered",
+ "answer": "spp_hub_year",
+ "sides": [
+  "South",
+  "North"
+ ],
+ "side_number": {
+  "key": "mean_usd",
+  "label": "Mean day-ahead price over 2025",
+  "unit": "USD per MWh"
+ },
+ "title": "AN SPP HUB'S DAY-AHEAD PRICE OVER A YEAR, SIDE BY SIDE",
+ "answers": "Side by side, South against North: (South) What was the day-ahead price at SPP's South hub in 2025: its mean, its highest and lowest hour, its hours below zero? (the year named); (North) What was the day-ahead price at SPP's North hub in 2025: its mean, its highest and lowest hour, its hours below zero? (the year named)",
+ "subtitle": "In 2025, the day-ahead price at SPP's South hub averaged USD 29.34 per MWh over all 8,760 hours; its highest hour was USD 165.15, on 21 February 2025, its lowest USD -29.05, and it was below zero in 729 hours; In 2025, the day-ahead price at SPP's North hub averaged USD 28.09 per MWh over all 8,760 hours; its highest hour was USD 284.02, on 2 October 2025, its lowest USD -36.55, and it was below zero in 623 hours",
+ "why": "Mean day-ahead price over 2025: the largest, South (USD 29.34 per MWh), less the smallest, North (USD 28.09 per MWh), is USD 1.25 per MWh. Each side is its own answer, asked alone and computed over its own rows: the sides are not cut to the same hours or rows, and only this one figure is set against the others.\n\nSouth: In 2025, the day-ahead price at SPP's South hub averaged USD 29.34 per MWh over all 8,760 hours; its highest hour was USD 165.15, on 21 February 2025, its lowest USD -29.05, and it was below zero in 729 hours. SPP's day-ahead locational marginal price at SPP's South hub, each hour of 2025 in SPP's local standard time, UTC-6 (the year named). The highest hour is the one beginning 2025-02-21 12:00 UTC. The mean is of the hours, not weighted by load. Only SPP's rows of the table are read.\n\nNorth: In 2025, the day-ahead price at SPP's North hub averaged USD 28.09 per MWh over all 8,760 hours; its highest hour was USD 284.02, on 2 October 2025, its lowest USD -36.55, and it was below zero in 623 hours. SPP's day-ahead locational marginal price at SPP's North hub, each hour of 2025 in SPP's local standard time, UTC-6 (the year named). The highest hour is the one beginning 2025-10-02 22:00 UTC. The mean is of the hours, not weighted by load. Only SPP's rows of the table are read.",
+ "numbers": {
+  "south_hours": 8760,
+  "south_mean_usd": 29.3353,
+  "south_max_usd": 165.1465,
+  "south_max_hour_utc": "2025-02-21T12:00:00Z",
+  "south_min_usd": -29.0512,
+  "south_min_hour_utc": "2025-03-28T06:00:00Z",
+  "south_negative_hours": 729,
+  "south_zero_or_below_hours": 730,
+  "north_hours": 8760,
+  "north_mean_usd": 28.0902,
+  "north_max_usd": 284.0169,
+  "north_max_hour_utc": "2025-10-02T22:00:00Z",
+  "north_min_usd": -36.546,
+  "north_min_hour_utc": "2025-10-12T04:00:00Z",
+  "north_negative_hours": 623,
+  "north_zero_or_below_hours": 625,
+  "sides_apart": 1.2451
+ },
+ "chart": {
+  "kind": "bars_free",
+  "x": [
+   "South",
+   "North"
+  ],
+  "x_label": "Mean day-ahead price over 2025",
+  "series": [
+   {
+    "name": "Mean day-ahead price over 2025",
+    "type": "bar",
+    "unit": "USD per MWh",
+    "values": [
+     29.34,
+     28.09
+    ]
+   }
+  ],
+  "y_left_label": "USD per MWh",
+  "decimals": 2
+ },
+ "callouts": [
+  {
+   "label": "Mean day-ahead price over 2025",
+   "before": {
+    "period": "South",
+    "text": "USD 29.34 per MWh"
+   },
+   "after": {
+    "period": "North",
+    "text": "USD 28.09 per MWh"
+   },
+   "unit": ""
+  }
+ ],
+ "source_line": "Source: SPP, ERW table iso_hub_prices_history, read 2026-11-28.",
+ "footnote": "Rows behind it: iso_hub_prices_history (SPP; license public for the rows read (SPP); the table also holds ISO-NE, MISO, NYISO under a license the ERW does not have, not read here; read 2026-11-28). 17520 rows in the CSV (South 8760, North 8760). Rows read: iso_hub_prices_history: only the rows of SPP are read; ISO-NE, MISO, NYISO are held and not read. Chain 840 (part D2, the sixty's i09, refused until now). SPP's day-ahead locational marginal prices at its two trading hubs, as the warehouse holds them (iso_hub_prices_history, variable lmp_dam, USD per MWh, each hour): SPPNORTH_HUB (from September 2024) and SPPSOUTH_HUB (from July 2023). Only SPP's rows of the table are read (READS): its ISO-NE, MISO and NYISO rows are held under a license the ERW does not have. The question names the hub (with none, the South hub, which the card says) and a year (with none, the latest past year held). A year's hours are those of SPP's local standard time (UTC-6), and a year is answered only when at least 99 percent of its hours are held (the card says which days lack hours; an hour not held is not filled). The mean is of the hours, not weighted by load. Real-time prices are not read here.",
+ "csv_header": [
+  "Energy Research Warehouse (ERW): Research, AN SPP HUB'S DAY-AHEAD PRICE OVER A YEAR, side by side",
+  "The question as typed: What was the average day-ahead price at SPP's South hub in 2025, against its North hub?",
+  "Computed 2026-12-14T12:55:31Z by warehouse/analysis/research/q_spp_hub_year.py, asked once a side by engine.py; method /data/methods/research_typed_questions on the ERW site",
+  "Table iso_hub_prices_history: publisher SPP; license public for the rows read (SPP); the table also holds ISO-NE, MISO, NYISO under a license the ERW does not have, not read here; read 2026-11-28",
+  "Rows read: iso_hub_prices_history: only the rows of SPP are read; ISO-NE, MISO, NYISO are held and not read",
+  "Each row names its table and the day its figures were read (the retrieved_at of the rows behind it).",
+  "Sides: South (8760 rows, asked as: What was the average day-ahead price at SPP's South hub in 2025?); North (8760 rows, asked as: What was the average day-ahead price at SPP's North hub in 2025?). The first column, side, names the side a row belongs to; each side's rows are those of its own answer."
+ ],
+ "csv_name": "erw_2026_research_spp_hub_year.csv",
+ "csv_bytes": 1784092,
+ "csv_sha256": "9aa5b10631b05c07a8977dcc3b45ea30ed7931aa7b4be2f9f5093c764be79bbd",
+ "rows_count": 17520,
+ "first_rows": [
+  {
+   "side": "South",
+   "hub": "South",
+   "entity": "spp:SPPSOUTH_HUB",
+   "hour_utc": "2025-01-01T06:00:00Z",
+   "usd_per_mwh": 27.8403,
+   "table": "iso_hub_prices_history",
+   "read": "2026-11-28T11:51:02Z"
+  },
+  {
+   "side": "South",
+   "hub": "South",
+   "entity": "spp:SPPSOUTH_HUB",
+   "hour_utc": "2025-01-01T07:00:00Z",
+   "usd_per_mwh": 25.6212,
+   "table": "iso_hub_prices_history",
+   "read": "2026-11-28T11:51:02Z"
+  }
+ ],
+ "table_lines": [
+  {
+   "table": "iso_hub_prices_history",
+   "publisher": "SPP",
+   "license": "public for the rows read (SPP); the table also holds ISO-NE, MISO, NYISO under a license the ERW does not have, not read here",
+   "read": "2026-11-28"
+  }
+ ],
+ "reproduced": {
+  "python": [
+   {
+    "key": "south_hours",
+    "card": 8760,
+    "file": "8760",
+    "matched": true
+   },
+   {
+    "key": "south_mean_usd",
+    "card": 29.3353,
+    "file": "29.3353",
+    "matched": true
+   },
+   {
+    "key": "south_max_usd",
+    "card": 165.1465,
+    "file": "165.1465",
+    "matched": true
+   },
+   {
+    "key": "south_min_usd",
+    "card": -29.0512,
+    "file": "-29.0512",
+    "matched": true
+   },
+   {
+    "key": "south_negative_hours",
+    "card": 729,
+    "file": "729",
+    "matched": true
+   },
+   {
+    "key": "north_hours",
+    "card": 8760,
+    "file": "8760",
+    "matched": true
+   },
+   {
+    "key": "north_mean_usd",
+    "card": 28.0902,
+    "file": "28.0902",
+    "matched": true
+   },
+   {
+    "key": "north_max_usd",
+    "card": 284.0169,
+    "file": "284.0169",
+    "matched": true
+   },
+   {
+    "key": "north_min_usd",
+    "card": -36.546,
+    "file": "-36.5460",
+    "matched": true
+   },
+   {
+    "key": "north_negative_hours",
+    "card": 623,
+    "file": "623",
+    "matched": true
+   },
+   {
+    "key": "sides_apart",
+    "card": 1.2451,
+    "file": "1.245100",
+    "matched": true
+   }
+  ],
+  "python_all_matched": true,
+  "stata": "not run here (no Stata on this machine)"
+ },
+ "seconds": 10.8
+}

@@ -1,0 +1,7 @@
+{
+ "id": "i03",
+ "question": "What share of the MW in ERCOT's and CAISO's interconnection queues is battery storage, against solar and against gas?",
+ "outcome": "refused",
+ "refusal": "The warehouse holds no table that answers this question as it is asked. Not held: the question sets battery storage against solar against gas side by side, and the side battery storage is not answered (the question names no grid this answer reads (ERCOT, CAISO, the Southwest Power Pool, the West or the Southeast), or more than one); a card with a side missing is not shown.",
+ "seconds": 0.0
+}

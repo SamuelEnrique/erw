@@ -196,3 +196,22 @@ AVOID = tuple(globals().get("AVOID", ())) + ("signed", "agreement", " ia ", "sgi
 
 # chain 840 (window 2's row BW60): the question the refusal offers for this card, answered as typed (ASKS lists its choices)
 EXAMPLE = "How many projects, and how many MW, are active in ERCOT's interconnection queue?"
+
+
+# chain 910 (session 23014): side by side (engine.side_by_side). The fuels are this answer's interchangeable entities, each
+# by the words ASKED_FUEL reads; the grids are not (their queues come from different reports of different days). The one
+# number the fuels are compared on is the MW when the question asks for MW or capacity, the count of projects when it asks
+# for projects alone, and no card when it asks for both. A project that names two technologies is counted under each fuel
+# it names, as in the single answer, so the sides of a grid with hybrids overlap: each side's own paragraph says how many
+SIDES = (("battery storage", "batteries", "battery", "storage"), ("solar",), ("wind",), ("gas", "natural gas"), ("nuclear",))
+
+
+def SIDE_NUMBER(question, meta, n):      # noqa: N802
+    q = " " + re.sub(r"\s+", " ", re.sub(r"[^a-z0-9 ]+", " ", (question or "").lower())) + " "
+    mw = bool(re.search(r" (mw|megawatts?|gw|gigawatts?|capacity|how much) ", q))
+    count = bool(re.search(r" (projects?|requests?) ", q))
+    if mw and count:
+        raise NoData("the question asks for both the projects and their MW; side by side sets one figure against the other")
+    where = ({"active": "active in", "withdrawn": "withdrawn from", "completed": "listed as completed in"}[meta["status"]]
+             + f" {poss(meta['words'])} interconnection queue ({meta['report']})")
+    return ("projects", f"Projects {where}", "projects", 0) if count else ("mw", f"MW {where}", "MW", 0)

@@ -1,0 +1,103 @@
+# Energy Research Warehouse (ERW): Research, WIND AND SOLAR CURTAILED IN A YEAR, side by side
+# The question as typed: How many MWh of wind and solar did SPP curtail in 2025, against CAISO?
+# Computed 2026-12-14T12:55:19Z by warehouse/analysis/research/q_curtailment_year.py, asked once a side by engine.py; method /data/methods/research_typed_questions on the ERW site
+# Table iso_curtailment_monthly: publisher CAISO; ERCOT; SPP; license public; read 2026-09-29
+# Each row names its table and the day its figures were read (the retrieved_at of the rows behind it).
+# Sides: SPP (48 rows, asked as: How many MWh of wind and solar did SPP curtail in 2025?); CAISO (48 rows, asked as: How many MWh of wind and solar did CAISO curtail in 2025?). The first column, side, names the side a row belongs to; each side's rows are those of its own answer.
+side,role,grid,month,fuel,mwh,table,read
+SPP,year,the Southwest Power Pool,2025-01,solar,4448.661,iso_curtailment_monthly,2026-09-29T01:09:39Z
+SPP,year,the Southwest Power Pool,2025-01,wind,1039117.73,iso_curtailment_monthly,2026-09-29T01:09:40Z
+SPP,year,the Southwest Power Pool,2025-02,solar,8244.288,iso_curtailment_monthly,2026-09-29T01:09:39Z
+SPP,year,the Southwest Power Pool,2025-02,wind,1116326.088,iso_curtailment_monthly,2026-09-29T01:09:40Z
+SPP,year,the Southwest Power Pool,2025-03,solar,21726.759000000002,iso_curtailment_monthly,2026-09-29T01:09:39Z
+SPP,year,the Southwest Power Pool,2025-03,wind,2381248.284,iso_curtailment_monthly,2026-09-29T01:09:40Z
+SPP,year,the Southwest Power Pool,2025-04,solar,25075.264,iso_curtailment_monthly,2026-09-29T01:09:39Z
+SPP,year,the Southwest Power Pool,2025-04,wind,2332972.61,iso_curtailment_monthly,2026-09-29T01:09:40Z
+SPP,year,the Southwest Power Pool,2025-05,solar,6623.459,iso_curtailment_monthly,2026-09-29T01:09:39Z
+SPP,year,the Southwest Power Pool,2025-05,wind,584851.539,iso_curtailment_monthly,2026-09-29T01:09:40Z
+SPP,year,the Southwest Power Pool,2025-06,solar,11458.691,iso_curtailment_monthly,2026-09-29T01:09:39Z
+SPP,year,the Southwest Power Pool,2025-06,wind,914024.833,iso_curtailment_monthly,2026-09-29T01:09:40Z
+SPP,year,the Southwest Power Pool,2025-07,solar,1487.994,iso_curtailment_monthly,2026-09-29T01:09:39Z
+SPP,year,the Southwest Power Pool,2025-07,wind,282419.953,iso_curtailment_monthly,2026-09-29T01:09:40Z
+SPP,year,the Southwest Power Pool,2025-08,solar,683.893,iso_curtailment_monthly,2026-09-29T01:09:39Z
+SPP,year,the Southwest Power Pool,2025-08,wind,279148.864,iso_curtailment_monthly,2026-09-29T01:09:40Z
+SPP,year,the Southwest Power Pool,2025-09,solar,1287.24,iso_curtailment_monthly,2026-09-29T01:09:39Z
+SPP,year,the Southwest Power Pool,2025-09,wind,618148.339,iso_curtailment_monthly,2026-09-29T01:09:40Z
+SPP,year,the Southwest Power Pool,2025-10,solar,11193.425,iso_curtailment_monthly,2026-09-29T01:09:39Z
+SPP,year,the Southwest Power Pool,2025-10,wind,1539932.482,iso_curtailment_monthly,2026-09-29T01:09:40Z
+SPP,year,the Southwest Power Pool,2025-11,solar,9135.923999999999,iso_curtailment_monthly,2026-09-29T01:09:39Z
+SPP,year,the Southwest Power Pool,2025-11,wind,1187513.058,iso_curtailment_monthly,2026-09-29T01:09:40Z
+SPP,year,the Southwest Power Pool,2025-12,solar,6536.754,iso_curtailment_monthly,2026-09-29T01:09:39Z
+SPP,year,the Southwest Power Pool,2025-12,wind,1113673.925,iso_curtailment_monthly,2026-09-29T01:09:40Z
+SPP,year_before,the Southwest Power Pool,2024-01,solar,2331.273,iso_curtailment_monthly,2026-09-29T01:09:39Z
+SPP,year_before,the Southwest Power Pool,2024-01,wind,878265.738,iso_curtailment_monthly,2026-09-29T01:09:40Z
+SPP,year_before,the Southwest Power Pool,2024-02,solar,7831.285,iso_curtailment_monthly,2026-09-29T01:09:39Z
+SPP,year_before,the Southwest Power Pool,2024-02,wind,1241216.306,iso_curtailment_monthly,2026-09-29T01:09:40Z
+SPP,year_before,the Southwest Power Pool,2024-03,solar,9229.054,iso_curtailment_monthly,2026-09-29T01:09:39Z
+SPP,year_before,the Southwest Power Pool,2024-03,wind,1994773.014,iso_curtailment_monthly,2026-09-29T01:09:40Z
+SPP,year_before,the Southwest Power Pool,2024-04,solar,20357.986,iso_curtailment_monthly,2026-09-29T01:09:39Z
+SPP,year_before,the Southwest Power Pool,2024-04,wind,2559933.32,iso_curtailment_monthly,2026-09-29T01:09:40Z
+SPP,year_before,the Southwest Power Pool,2024-05,solar,9070.962,iso_curtailment_monthly,2026-09-29T01:09:39Z
+SPP,year_before,the Southwest Power Pool,2024-05,wind,1202011.52,iso_curtailment_monthly,2026-09-29T01:09:40Z
+SPP,year_before,the Southwest Power Pool,2024-06,solar,5211.1,iso_curtailment_monthly,2026-09-29T01:09:39Z
+SPP,year_before,the Southwest Power Pool,2024-06,wind,1047881.855,iso_curtailment_monthly,2026-09-29T01:09:40Z
+SPP,year_before,the Southwest Power Pool,2024-07,solar,2315.491,iso_curtailment_monthly,2026-09-29T01:09:39Z
+SPP,year_before,the Southwest Power Pool,2024-07,wind,657088.467,iso_curtailment_monthly,2026-09-29T01:09:40Z
+SPP,year_before,the Southwest Power Pool,2024-08,solar,672.501,iso_curtailment_monthly,2026-09-29T01:09:39Z
+SPP,year_before,the Southwest Power Pool,2024-08,wind,337118.851,iso_curtailment_monthly,2026-09-29T01:09:40Z
+SPP,year_before,the Southwest Power Pool,2024-09,solar,2669.213,iso_curtailment_monthly,2026-09-29T01:09:39Z
+SPP,year_before,the Southwest Power Pool,2024-09,wind,704626.3150000001,iso_curtailment_monthly,2026-09-29T01:09:40Z
+SPP,year_before,the Southwest Power Pool,2024-10,solar,8707.083,iso_curtailment_monthly,2026-09-29T01:09:39Z
+SPP,year_before,the Southwest Power Pool,2024-10,wind,2117303.788,iso_curtailment_monthly,2026-09-29T01:09:40Z
+SPP,year_before,the Southwest Power Pool,2024-11,solar,11822.321,iso_curtailment_monthly,2026-09-29T01:09:39Z
+SPP,year_before,the Southwest Power Pool,2024-11,wind,1709013.322,iso_curtailment_monthly,2026-09-29T01:09:40Z
+SPP,year_before,the Southwest Power Pool,2024-12,solar,3641.281,iso_curtailment_monthly,2026-09-29T01:09:39Z
+SPP,year_before,the Southwest Power Pool,2024-12,wind,1119099.867,iso_curtailment_monthly,2026-09-29T01:09:40Z
+CAISO,year,CAISO,2025-01,solar,114966.973,iso_curtailment_monthly,2026-09-29T01:09:38Z
+CAISO,year,CAISO,2025-01,wind,15299.977,iso_curtailment_monthly,2026-09-29T01:09:38Z
+CAISO,year,CAISO,2025-02,solar,479628.928,iso_curtailment_monthly,2026-09-29T01:09:38Z
+CAISO,year,CAISO,2025-02,wind,22887.459,iso_curtailment_monthly,2026-09-29T01:09:38Z
+CAISO,year,CAISO,2025-03,solar,857176.847,iso_curtailment_monthly,2026-09-29T01:09:38Z
+CAISO,year,CAISO,2025-03,wind,61842.691999999995,iso_curtailment_monthly,2026-09-29T01:09:38Z
+CAISO,year,CAISO,2025-04,solar,686707.684,iso_curtailment_monthly,2026-09-29T01:09:38Z
+CAISO,year,CAISO,2025-04,wind,51477.116,iso_curtailment_monthly,2026-09-29T01:09:38Z
+CAISO,year,CAISO,2025-05,solar,382842.084,iso_curtailment_monthly,2026-09-29T01:09:38Z
+CAISO,year,CAISO,2025-05,wind,68840.885,iso_curtailment_monthly,2026-09-29T01:09:38Z
+CAISO,year,CAISO,2025-06,solar,246336.027,iso_curtailment_monthly,2026-09-29T01:09:38Z
+CAISO,year,CAISO,2025-06,wind,9542.559,iso_curtailment_monthly,2026-09-29T01:09:38Z
+CAISO,year,CAISO,2025-07,solar,139903.299,iso_curtailment_monthly,2026-09-29T01:09:38Z
+CAISO,year,CAISO,2025-07,wind,5555.09,iso_curtailment_monthly,2026-09-29T01:09:38Z
+CAISO,year,CAISO,2025-08,solar,123218.478,iso_curtailment_monthly,2026-09-29T01:09:38Z
+CAISO,year,CAISO,2025-08,wind,6888.953,iso_curtailment_monthly,2026-09-29T01:09:38Z
+CAISO,year,CAISO,2025-09,solar,168928.717,iso_curtailment_monthly,2026-09-29T01:09:38Z
+CAISO,year,CAISO,2025-09,wind,10705.449,iso_curtailment_monthly,2026-09-29T01:09:38Z
+CAISO,year,CAISO,2025-10,solar,235941.408,iso_curtailment_monthly,2026-09-29T01:09:38Z
+CAISO,year,CAISO,2025-10,wind,20461.156,iso_curtailment_monthly,2026-09-29T01:09:38Z
+CAISO,year,CAISO,2025-11,solar,22747.225000000002,iso_curtailment_monthly,2026-09-29T01:09:38Z
+CAISO,year,CAISO,2025-11,wind,4443.189,iso_curtailment_monthly,2026-09-29T01:09:38Z
+CAISO,year,CAISO,2025-12,solar,23925.213,iso_curtailment_monthly,2026-09-29T01:09:38Z
+CAISO,year,CAISO,2025-12,wind,5360.47,iso_curtailment_monthly,2026-09-29T01:09:38Z
+CAISO,year_before,CAISO,2024-01,solar,95504.91,iso_curtailment_monthly,2026-09-29T01:09:38Z
+CAISO,year_before,CAISO,2024-01,wind,5515.19,iso_curtailment_monthly,2026-09-29T01:09:38Z
+CAISO,year_before,CAISO,2024-02,solar,213625.728,iso_curtailment_monthly,2026-09-29T01:09:38Z
+CAISO,year_before,CAISO,2024-02,wind,15263.348,iso_curtailment_monthly,2026-09-29T01:09:38Z
+CAISO,year_before,CAISO,2024-03,solar,675588.243,iso_curtailment_monthly,2026-09-29T01:09:38Z
+CAISO,year_before,CAISO,2024-03,wind,54677.156,iso_curtailment_monthly,2026-09-29T01:09:38Z
+CAISO,year_before,CAISO,2024-04,solar,797801.562,iso_curtailment_monthly,2026-09-29T01:09:38Z
+CAISO,year_before,CAISO,2024-04,wind,41781.078,iso_curtailment_monthly,2026-09-29T01:09:38Z
+CAISO,year_before,CAISO,2024-05,solar,638130.697,iso_curtailment_monthly,2026-09-29T01:09:38Z
+CAISO,year_before,CAISO,2024-05,wind,57244.152,iso_curtailment_monthly,2026-09-29T01:09:38Z
+CAISO,year_before,CAISO,2024-06,solar,219203.113,iso_curtailment_monthly,2026-09-29T01:09:38Z
+CAISO,year_before,CAISO,2024-06,wind,27425.379,iso_curtailment_monthly,2026-09-29T01:09:38Z
+CAISO,year_before,CAISO,2024-07,solar,62500.684,iso_curtailment_monthly,2026-09-29T01:09:38Z
+CAISO,year_before,CAISO,2024-07,wind,5147.021,iso_curtailment_monthly,2026-09-29T01:09:38Z
+CAISO,year_before,CAISO,2024-08,solar,70809.306,iso_curtailment_monthly,2026-09-29T01:09:38Z
+CAISO,year_before,CAISO,2024-08,wind,760.11,iso_curtailment_monthly,2026-09-29T01:09:38Z
+CAISO,year_before,CAISO,2024-09,solar,118410.625,iso_curtailment_monthly,2026-09-29T01:09:38Z
+CAISO,year_before,CAISO,2024-09,wind,2277.665,iso_curtailment_monthly,2026-09-29T01:09:38Z
+CAISO,year_before,CAISO,2024-10,solar,142376.036,iso_curtailment_monthly,2026-09-29T01:09:38Z
+CAISO,year_before,CAISO,2024-10,wind,9526.004,iso_curtailment_monthly,2026-09-29T01:09:38Z
+CAISO,year_before,CAISO,2024-11,solar,142083.497,iso_curtailment_monthly,2026-09-29T01:09:38Z
+CAISO,year_before,CAISO,2024-11,wind,5328.375,iso_curtailment_monthly,2026-09-29T01:09:38Z
+CAISO,year_before,CAISO,2024-12,solar,16565.548,iso_curtailment_monthly,2026-09-29T01:09:38Z
+CAISO,year_before,CAISO,2024-12,wind,5831.166,iso_curtailment_monthly,2026-09-29T01:09:38Z

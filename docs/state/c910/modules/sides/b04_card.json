@@ -1,0 +1,7 @@
+{
+ "id": "b04",
+ "question": "What did industrial customers pay per kWh for electricity in Texas over the last twelve months, against Arizona and against Ohio?",
+ "outcome": "refused",
+ "refusal": "The warehouse holds no table that answers this question as it is asked. Not held: the question sets Texas against Arizona against Ohio side by side, and the side Texas is not answered (the question asks for the last twelve months; this answer reads the latest month held, a month named with its year, or a calendar year held whole, not a span of months ending now); a card with a side missing is not shown.",
+ "seconds": 0.0
+}

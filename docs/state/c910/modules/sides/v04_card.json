@@ -1,0 +1,256 @@
+{
+ "id": "v04",
+ "question": "In how many hours of 2025 was the real-time price at ERCOT's West hub below zero, against the North hub?",
+ "outcome": "answered",
+ "answer": "ercot_hub_price",
+ "sides": [
+  "West",
+  "North"
+ ],
+ "side_number": {
+  "key": "rtm_hours_mean_negative",
+  "label": "Clock hours of 2025 whose mean real-time price was below zero",
+  "unit": "hours"
+ },
+ "title": "AN ERCOT HUB'S DAY-AHEAD AND REAL-TIME PRICES, SIDE BY SIDE",
+ "answers": "Side by side, West against North: (West) What were the mean day-ahead and real-time prices at ERCOT's West hub over 2025, and the gap between them? (the year named); (North) What were the mean day-ahead and real-time prices at ERCOT's North hub over 2025, and the gap between them? (the year named)",
+ "subtitle": "Clock hours of 2025 whose mean real-time price was below zero: West 638 hours; North 224 hours",
+ "why": "Clock hours of 2025 whose mean real-time price was below zero: the largest, West (638 hours), less the smallest, North (224 hours), is 414 hours. Each side is its own answer, asked alone and computed over its own rows: the sides are not cut to the same hours or rows, and only this one figure is set against the others.\n\nWest: In 2025, the real-time price at ERCOT's West hub was below zero in 2,650 of its 35,040 15-minute intervals: 782 clock hours held at least one such interval, and in 638 the hour's mean was below zero; the day-ahead price was below zero in 341 of 8,760 hours. ERCOT's settlement point prices at the hub (HB_WEST), as the warehouse holds them: the plain mean of the 8,760 day-ahead hours and of the 35,040 real-time 15-minute intervals of 2025 in Central prevailing time (the year named); not weighted by load. The highest real-time interval was USD 3,699.40, beginning 7 April 2025, 06:45 Central; 2,650 intervals were below zero.\n\nNorth: In 2025, the real-time price at ERCOT's North hub was below zero in 949 of its 35,040 15-minute intervals: 296 clock hours held at least one such interval, and in 224 the hour's mean was below zero; the day-ahead price was below zero in 0 of 8,760 hours. ERCOT's settlement point prices at the hub (HB_NORTH), as the warehouse holds them: the plain mean of the 8,760 day-ahead hours and of the 35,040 real-time 15-minute intervals of 2025 in Central prevailing time (the year named); not weighted by load. The highest real-time interval was USD 3,740.11, beginning 7 April 2025, 06:45 Central; 949 intervals were below zero.",
+ "numbers": {
+  "west_dam_hours": 8760,
+  "west_rtm_intervals": 35040,
+  "west_dam_mean_usd": 33.73599771689498,
+  "west_rtm_mean_usd": 32.87850428082192,
+  "west_gap_usd": 0.8574934360730566,
+  "west_rtm_max_usd": 3699.4,
+  "west_rtm_max_interval_utc": "2025-04-07T11:45:00Z",
+  "west_rtm_negative_intervals": 2650,
+  "west_rtm_hours_any_negative": 782,
+  "west_rtm_hours_mean_negative": 638,
+  "west_dam_hours_negative": 341,
+  "north_dam_hours": 8760,
+  "north_rtm_intervals": 35040,
+  "north_dam_mean_usd": 32.94201712328767,
+  "north_rtm_mean_usd": 32.015822488584476,
+  "north_gap_usd": 0.9261946347031937,
+  "north_rtm_max_usd": 3740.11,
+  "north_rtm_max_interval_utc": "2025-04-07T11:45:00Z",
+  "north_rtm_negative_intervals": 949,
+  "north_rtm_hours_any_negative": 296,
+  "north_rtm_hours_mean_negative": 224,
+  "north_dam_hours_negative": 0,
+  "sides_apart": 414
+ },
+ "chart": {
+  "kind": "bars_free",
+  "x": [
+   "West",
+   "North"
+  ],
+  "x_label": "Clock hours of 2025 whose mean real-time price was below zero",
+  "series": [
+   {
+    "name": "Clock hours of 2025 whose mean real-time price was below zero",
+    "type": "bar",
+    "unit": "hours",
+    "values": [
+     638.0,
+     224.0
+    ]
+   }
+  ],
+  "y_left_label": "hours",
+  "decimals": 0
+ },
+ "callouts": [
+  {
+   "label": "Clock hours of 2025 whose mean real-time price was below zero",
+   "before": {
+    "period": "West",
+    "text": "638 hours"
+   },
+   "after": {
+    "period": "North",
+    "text": "224 hours"
+   },
+   "unit": ""
+  }
+ ],
+ "source_line": "Source: ERCOT, ERW table ercot_all_hub_prices_history, read 2026-09-26.",
+ "footnote": "Rows behind it: ercot_all_hub_prices_history (ERCOT; license public; read 2026-09-26). 87600 rows in the CSV (West 43800, North 43800). Chain 840 (part D2, the sixty's c07, d04 and s03, refused until now). ERCOT's settlement point prices at its trading hubs, as the warehouse holds them (ercot_all_hub_prices_history): the day-ahead price each hour (spp_dam) and the real-time price each 15-minute interval (spp_rtm), USD per MWh, from 2015. The question names the hub (North, Houston, South, West, the hub average or the bus average; with none, the hub average, which the card says) and a month with its year or a year (with none, the latest whole month held). The period's hours are ERCOT's own, Central prevailing time (America/Chicago), and a period is answered only when it is over and at least 99 percent of its day-ahead hours and of its real-time intervals are held (an hour or interval not held is not filled). The means are plain means over the hours (day-ahead) and the intervals (real-time), not weighted by load; the gap is the day-ahead mean less the real-time mean.",
+ "csv_header": [
+  "Energy Research Warehouse (ERW): Research, AN ERCOT HUB'S DAY-AHEAD AND REAL-TIME PRICES, side by side",
+  "The question as typed: In how many hours of 2025 was the real-time price at ERCOT's West hub below zero, against the North hub?",
+  "Computed 2026-12-14T12:55:17Z by warehouse/analysis/research/q_ercot_hub_price.py, asked once a side by engine.py; method /data/methods/research_typed_questions on the ERW site",
+  "Table ercot_all_hub_prices_history: publisher ERCOT; license public; read 2026-09-26",
+  "Each row names its table and the day its figures were read (the retrieved_at of the rows behind it).",
+  "Sides: West (43800 rows, asked as: In how many hours of 2025 was the real-time price at ERCOT's West hub below zero?); North (43800 rows, asked as: In how many hours of 2025 was the real-time price at ERCOT's North hub below zero?). The first column, side, names the side a row belongs to; each side's rows are those of its own answer."
+ ],
+ "csv_name": "erw_2026_research_ercot_hub_price.csv",
+ "csv_bytes": 8923820,
+ "csv_sha256": "e3b4705653f5dac44d5af8d38bc0845f6668f00de50c7dc4c16185a57ad288f8",
+ "rows_count": 87600,
+ "first_rows": [
+  {
+   "side": "West",
+   "hub": "HB_WEST",
+   "market": "day-ahead",
+   "interval_start_utc": "2025-01-01T06:00:00Z",
+   "usd_mwh": 23.67,
+   "table": "ercot_all_hub_prices_history",
+   "read": "2026-09-26T00:35:55Z",
+   "threshold_usd": null
+  },
+  {
+   "side": "West",
+   "hub": "HB_WEST",
+   "market": "day-ahead",
+   "interval_start_utc": "2025-01-01T07:00:00Z",
+   "usd_mwh": 21.96,
+   "table": "ercot_all_hub_prices_history",
+   "read": "2026-09-26T00:35:55Z",
+   "threshold_usd": null
+  }
+ ],
+ "table_lines": [
+  {
+   "table": "ercot_all_hub_prices_history",
+   "publisher": "ERCOT",
+   "license": "public",
+   "read": "2026-09-26"
+  }
+ ],
+ "reproduced": {
+  "python": [
+   {
+    "key": "west_dam_hours",
+    "card": 8760,
+    "file": "8760",
+    "matched": true
+   },
+   {
+    "key": "west_rtm_intervals",
+    "card": 35040,
+    "file": "35040",
+    "matched": true
+   },
+   {
+    "key": "west_dam_mean_usd",
+    "card": 33.73599771689498,
+    "file": "33.736",
+    "matched": true
+   },
+   {
+    "key": "west_rtm_mean_usd",
+    "card": 32.87850428082192,
+    "file": "32.879",
+    "matched": true
+   },
+   {
+    "key": "west_gap_usd",
+    "card": 0.8574934360730566,
+    "file": "0.857",
+    "matched": true
+   },
+   {
+    "key": "west_rtm_max_usd",
+    "card": 3699.4,
+    "file": "3699.400",
+    "matched": true
+   },
+   {
+    "key": "west_rtm_negative_intervals",
+    "card": 2650,
+    "file": "2650",
+    "matched": true
+   },
+   {
+    "key": "west_rtm_hours_any_negative",
+    "card": 782,
+    "file": "782",
+    "matched": true
+   },
+   {
+    "key": "west_rtm_hours_mean_negative",
+    "card": 638,
+    "file": "638",
+    "matched": true
+   },
+   {
+    "key": "west_dam_hours_negative",
+    "card": 341,
+    "file": "341",
+    "matched": true
+   },
+   {
+    "key": "north_dam_hours",
+    "card": 8760,
+    "file": "8760",
+    "matched": true
+   },
+   {
+    "key": "north_rtm_intervals",
+    "card": 35040,
+    "file": "35040",
+    "matched": true
+   },
+   {
+    "key": "north_dam_mean_usd",
+    "card": 32.94201712328767,
+    "file": "32.942",
+    "matched": true
+   },
+   {
+    "key": "north_rtm_mean_usd",
+    "card": 32.015822488584476,
+    "file": "32.016",
+    "matched": true
+   },
+   {
+    "key": "north_gap_usd",
+    "card": 0.9261946347031937,
+    "file": "0.926",
+    "matched": true
+   },
+   {
+    "key": "north_rtm_max_usd",
+    "card": 3740.11,
+    "file": "3740.110",
+    "matched": true
+   },
+   {
+    "key": "north_rtm_negative_intervals",
+    "card": 949,
+    "file": "949",
+    "matched": true
+   },
+   {
+    "key": "north_rtm_hours_any_negative",
+    "card": 296,
+    "file": "296",
+    "matched": true
+   },
+   {
+    "key": "north_rtm_hours_mean_negative",
+    "card": 224,
+    "file": "224",
+    "matched": true
+   },
+   {
+    "key": "north_dam_hours_negative",
+    "card": 0,
+    "file": "0",
+    "matched": true
+   },
+   {
+    "key": "sides_apart",
+    "card": 414,
+    "file": "414.000000",
+    "matched": true
+   }
+  ],
+  "python_all_matched": true,
+  "stata": "not run here (no Stata on this machine)"
+ },
+ "seconds": 27.4
+}

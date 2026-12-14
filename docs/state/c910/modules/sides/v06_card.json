@@ -1,0 +1,170 @@
+{
+ "id": "v06",
+ "question": "How many MW of battery storage began operating in Texas in 2025, against California?",
+ "outcome": "answered",
+ "answer": "battery_capacity",
+ "sides": [
+  "Texas",
+  "California"
+ ],
+ "side_number": {
+  "key": "nameplate_mw",
+  "label": "Battery storage that began operating in 2025 and was still operating in October 2026",
+  "unit": "MW"
+ },
+ "title": "BATTERY STORAGE OPERATING, SIDE BY SIDE",
+ "answers": "Side by side, Texas against California: (Texas) How many MW of battery storage that began operating in 2025 were operating in Texas in October 2026 (EIA-860M's latest month held)?; (California) How many MW of battery storage that began operating in 2025 were operating in California in October 2026 (EIA-860M's latest month held)?",
+ "subtitle": "5,816 MW of battery storage in Texas began operating in 2025 and was still operating in October 2026 (56 battery generators EIA-860M lists), 9,884 MWh of energy, 1.70 hours at full power; 3,406 MW of battery storage in California began operating in 2025 and was still operating in October 2026 (53 battery generators EIA-860M lists), 10,798 MWh for the 52 that state it",
+ "why": "Battery storage that began operating in 2025 and was still operating in October 2026: the largest, Texas (5,815.5 MW), less the smallest, California (3,406.5 MW), is 2,409.0 MW. Each side is its own answer, asked alone and computed over its own rows: the sides are not cut to the same hours or rows, and only this one figure is set against the others.\n\nTexas: 5,816 MW of battery storage in Texas began operating in 2025 and was still operating in October 2026 (56 battery generators EIA-860M lists), 9,884 MWh of energy, 1.70 hours at full power. EIA's Preliminary Monthly Electric Generator Inventory (EIA-860M), the operating generators of its latest month held, technology \"Batteries\": nameplate MW summed, and the energy capacity EIA lists for each. Flywheels and other storage are not in it. Only those whose operating year is 2025: a battery that began operating that year and has retired since is not in this month's list, so the figure is what was added and still runs.\n\nCalifornia: 3,406 MW of battery storage in California began operating in 2025 and was still operating in October 2026 (53 battery generators EIA-860M lists), 10,798 MWh for the 52 that state it. EIA's Preliminary Monthly Electric Generator Inventory (EIA-860M), the operating generators of its latest month held, technology \"Batteries\": nameplate MW summed, and the energy capacity EIA lists for each. Flywheels and other storage are not in it. Only those whose operating year is 2025: a battery that began operating that year and has retired since is not in this month's list, so the figure is what was added and still runs.",
+ "numbers": {
+  "texas_month": "2026-10",
+  "texas_generators": 56,
+  "texas_nameplate_mw": 5815.5,
+  "texas_energy_mwh": 9884.2,
+  "texas_with_energy": 56,
+  "texas_hours": 1.69963,
+  "texas_largest_mw": 304.0,
+  "california_month": "2026-10",
+  "california_generators": 53,
+  "california_nameplate_mw": 3406.5,
+  "california_energy_mwh": 10798.0,
+  "california_with_energy": 52,
+  "california_hours": null,
+  "california_largest_mw": 500.0,
+  "sides_apart": 2409.0
+ },
+ "chart": {
+  "kind": "bars_free",
+  "x": [
+   "Texas",
+   "California"
+  ],
+  "x_label": "Battery storage that began operating in 2025 and was still operating in October 2026",
+  "series": [
+   {
+    "name": "Battery storage that began operating in 2025 and was still operating in October 2026",
+    "type": "bar",
+    "unit": "MW",
+    "values": [
+     5815.5,
+     3406.5
+    ]
+   }
+  ],
+  "y_left_label": "MW",
+  "decimals": 1
+ },
+ "callouts": [
+  {
+   "label": "Battery storage that began operating in 2025 and was still operating in October 2026",
+   "before": {
+    "period": "Texas",
+    "text": "5,815.5 MW"
+   },
+   "after": {
+    "period": "California",
+    "text": "3,406.5 MW"
+   },
+   "unit": ""
+  }
+ ],
+ "source_line": "Source: EIA, ERW table eia860m_operating_generators, read 2026-11-25.",
+ "footnote": "Rows behind it: eia860m_operating_generators (EIA; license public; read 2026-11-25). 109 rows in the CSV (Texas 56, California 53). Chain 840 (part D2, the twenty's p05). EIA's Preliminary Monthly Electric Generator Inventory (Form EIA-860M), as the warehouse holds it (eia860m_operating_generators): one row per operating generator EIA-860M lists, with its state, technology, nameplate capacity (MW) and, for storage, its energy capacity (MWh), as of the month of the file (the rows' vintage). The question names the state (the US when it names none). Batteries are the generators EIA lists with the technology \"Batteries\"; flywheels and other storage are not counted. EIA-860M is meant for generators of 1 MW or more, but the file lists some smaller (chain 840, window 2's row BW34: 73 battery rows under 1 MW), so the count is of the rows it lists. The month is the file's own; an earlier month is not held in this table, so a question naming one is not answered here.",
+ "csv_header": [
+  "Energy Research Warehouse (ERW): Research, BATTERY STORAGE OPERATING, side by side",
+  "The question as typed: How many MW of battery storage began operating in Texas in 2025, against California?",
+  "Computed 2026-12-14T12:55:21Z by warehouse/analysis/research/q_battery_capacity.py, asked once a side by engine.py; method /data/methods/research_typed_questions on the ERW site",
+  "Table eia860m_operating_generators: publisher EIA; license public; read 2026-11-25",
+  "Each row names its table and the day its figures were read (the retrieved_at of the rows behind it).",
+  "Sides: Texas (56 rows, asked as: How many MW of battery storage began operating in Texas in 2025?); California (53 rows, asked as: How many MW of battery storage began operating in California in 2025?). The first column, side, names the side a row belongs to; each side's rows are those of its own answer."
+ ],
+ "csv_name": "erw_2026_research_battery_capacity.csv",
+ "csv_bytes": 15103,
+ "csv_sha256": "7ec0f3c87bbc8b56b05e85bf6fced43b10bebcd6c49cd15c227adb89269c3883",
+ "rows_count": 109,
+ "first_rows": [
+  {
+   "side": "Texas",
+   "entity": "eia860:66540:SES",
+   "name": "Shamrock Wind",
+   "state": "TX",
+   "balancing_authority": "ERCO",
+   "nameplate_mw": 100.0,
+   "energy_mwh": 100.0,
+   "operating_year": "2025",
+   "month": "2026-10",
+   "table": "eia860m_operating_generators",
+   "read": "2026-11-25T15:07:17Z"
+  },
+  {
+   "side": "Texas",
+   "entity": "eia860:68687:RGC01",
+   "name": "Rio Grande City BESS 2",
+   "state": "TX",
+   "balancing_authority": "ERCO",
+   "nameplate_mw": 9.9,
+   "energy_mwh": 24.7,
+   "operating_year": "2025",
+   "month": "2026-10",
+   "table": "eia860m_operating_generators",
+   "read": "2026-11-25T15:07:17Z"
+  }
+ ],
+ "table_lines": [
+  {
+   "table": "eia860m_operating_generators",
+   "publisher": "EIA",
+   "license": "public",
+   "read": "2026-11-25"
+  }
+ ],
+ "reproduced": {
+  "python": [
+   {
+    "key": "texas_generators",
+    "card": 56,
+    "file": "56",
+    "matched": true
+   },
+   {
+    "key": "texas_nameplate_mw",
+    "card": 5815.5,
+    "file": "5815.500",
+    "matched": true
+   },
+   {
+    "key": "texas_energy_mwh",
+    "card": 9884.2,
+    "file": "9884.200",
+    "matched": true
+   },
+   {
+    "key": "california_generators",
+    "card": 53,
+    "file": "53",
+    "matched": true
+   },
+   {
+    "key": "california_nameplate_mw",
+    "card": 3406.5,
+    "file": "3406.500",
+    "matched": true
+   },
+   {
+    "key": "california_energy_mwh",
+    "card": 10798.0,
+    "file": "10798.000",
+    "matched": true
+   },
+   {
+    "key": "sides_apart",
+    "card": 2409.0,
+    "file": "2409.000000",
+    "matched": true
+   }
+  ],
+  "python_all_matched": true,
+  "stata": "not run here (no Stata on this machine)"
+ },
+ "seconds": 1.6
+}

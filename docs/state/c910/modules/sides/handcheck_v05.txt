@@ -1,0 +1,16 @@
+spp (spp:SPP), 2025:
+   months: by hand 12 | card 12 | match
+   mwh: by hand 13497280.057000000001 | card 13497280.057 | match
+   solar_mwh: by hand 107902.352000000001 | card 107902.352 | match
+   wind_mwh: by hand 13389377.705 | card 13389377.705 | match
+   mwh_year_before: by hand 15652191.9130000001 | card 15652191.913 | match
+caiso (caiso:ISO), 2025:
+   months: by hand 12 | card 12 | match
+   mwh: by hand 3765627.877999999997 | card 3765627.878 | match
+   solar_mwh: by hand 3482322.883000000002 | card 3482322.883 | match
+   wind_mwh: by hand 283304.994999999995 | card 283304.995 | match
+   mwh_year_before: by hand 3423376.593 | card 3423376.593 | match
+largest less smallest: by hand 9731652.179000000004 MWh (spp less caiso) | card sides_apart 9731652.179 MWh | match
+the card's sentence: In 2025, the Southwest Power Pool curtailed 13,497,280 MWh of solar and wind (solar 108 GWh, wind 13,389 GWh), down 13.8% from 15,652,192 MWh in 2024; the most in a month was 2,402,975 MWh, in 2025-03; In 2025, CAISO curtailed 3,765,628 MWh of solar and wind (solar 3,482 GWh, wind 283 GWh), up 10.0% from 3,423,377 MWh in 2024; the most in a month was 919,020 MWh, in 2025-03
+the card's paragraph begins: Solar and wind curtailed in 2025: the largest, SPP (13,497,280 MWh), less the smallest, CAISO (3,765,628 MWh), is 9,731,652 MWh. Each side is its own answer, asked alone and computed over its own rows: the sides are not cut to the same hours or rows, and only this one figure is set against the others.
+RESULT: every figure matches

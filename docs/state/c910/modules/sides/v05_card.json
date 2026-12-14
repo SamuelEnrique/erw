@@ -1,0 +1,178 @@
+{
+ "id": "v05",
+ "question": "How many MWh of wind and solar did SPP curtail in 2025, against CAISO?",
+ "outcome": "answered",
+ "answer": "curtailment_year",
+ "sides": [
+  "SPP",
+  "CAISO"
+ ],
+ "side_number": {
+  "key": "mwh",
+  "label": "Solar and wind curtailed in 2025",
+  "unit": "MWh"
+ },
+ "title": "WIND AND SOLAR CURTAILED IN A YEAR, SIDE BY SIDE",
+ "answers": "Side by side, SPP against CAISO: (SPP) How much solar and wind did the Southwest Power Pool curtail in 2025, in MWh, against 2024? (the year named); (CAISO) How much solar and wind did CAISO curtail in 2025, in MWh, against 2024? (the year named)",
+ "subtitle": "In 2025, the Southwest Power Pool curtailed 13,497,280 MWh of solar and wind (solar 108 GWh, wind 13,389 GWh), down 13.8% from 15,652,192 MWh in 2024; the most in a month was 2,402,975 MWh, in 2025-03; In 2025, CAISO curtailed 3,765,628 MWh of solar and wind (solar 3,482 GWh, wind 283 GWh), up 10.0% from 3,423,377 MWh in 2024; the most in a month was 919,020 MWh, in 2025-03",
+ "why": "Solar and wind curtailed in 2025: the largest, SPP (13,497,280 MWh), less the smallest, CAISO (3,765,628 MWh), is 9,731,652 MWh. Each side is its own answer, asked alone and computed over its own rows: the sides are not cut to the same hours or rows, and only this one figure is set against the others.\n\nSPP: In 2025, the Southwest Power Pool curtailed 13,497,280 MWh of solar and wind (solar 108 GWh, wind 13,389 GWh), down 13.8% from 15,652,192 MWh in 2024; the most in a month was 2,402,975 MWh, in 2025-03. The ERW's monthly curtailment table, built from the Southwest Power Pool's own daily records by the curtailment method: the twelve months of 2025 summed (the year named). A month is in that table only when every one of its days is held, so nothing is scaled up or filled.\n\nCAISO: In 2025, CAISO curtailed 3,765,628 MWh of solar and wind (solar 3,482 GWh, wind 283 GWh), up 10.0% from 3,423,377 MWh in 2024; the most in a month was 919,020 MWh, in 2025-03. The ERW's monthly curtailment table, built from CAISO's own daily records by the curtailment method: the twelve months of 2025 summed (the year named). A month is in that table only when every one of its days is held, so nothing is scaled up or filled.",
+ "numbers": {
+  "spp_mwh": 13497280.057,
+  "spp_months": 12,
+  "spp_mwh_year_before": 15652191.913,
+  "spp_solar_mwh": 107902.352,
+  "spp_wind_mwh": 13389377.705,
+  "spp_change_pct": -13.767477,
+  "spp_top_month": "2025-03",
+  "spp_top_month_mwh": 2402975.043,
+  "caiso_mwh": 3765627.878,
+  "caiso_months": 12,
+  "caiso_mwh_year_before": 3423376.593,
+  "caiso_solar_mwh": 3482322.883,
+  "caiso_wind_mwh": 283304.995,
+  "caiso_change_pct": 9.997477,
+  "caiso_top_month": "2025-03",
+  "caiso_top_month_mwh": 919019.539,
+  "sides_apart": 9731652.179
+ },
+ "chart": {
+  "kind": "bars_free",
+  "x": [
+   "SPP",
+   "CAISO"
+  ],
+  "x_label": "Solar and wind curtailed in 2025",
+  "series": [
+   {
+    "name": "Solar and wind curtailed in 2025",
+    "type": "bar",
+    "unit": "MWh",
+    "values": [
+     13497280.0,
+     3765628.0
+    ]
+   }
+  ],
+  "y_left_label": "MWh",
+  "decimals": 0
+ },
+ "callouts": [
+  {
+   "label": "Solar and wind curtailed in 2025",
+   "before": {
+    "period": "SPP",
+    "text": "13,497,280 MWh"
+   },
+   "after": {
+    "period": "CAISO",
+    "text": "3,765,628 MWh"
+   },
+   "unit": ""
+  }
+ ],
+ "source_line": "Source: CAISO; ERCOT; SPP, ERW table iso_curtailment_monthly, read 2026-09-29.",
+ "footnote": "Rows behind it: iso_curtailment_monthly (CAISO; ERCOT; SPP; license public; read 2026-09-29). 96 rows in the CSV (SPP 48, CAISO 48). Chain 840 (part D2, the sixty's c06, refused until now). The ERW's monthly curtailment table (iso_curtailment_monthly, derived from the operators' own daily records by the curtailment method, docs/methods/curtailment.md): CAISO's and the Southwest Power Pool's curtailed solar and wind, MWh, each month. A month is in that table only when every one of its days is held, so a year is answered only when all twelve of its months are there. The question names the grid (CAISO or SPP), a year (else the latest whole year held) and may name one fuel (wind or solar; else both). ERCOT's curtailment is held as a daily estimate against the resources' limits, not in this table, and is not read here.",
+ "csv_header": [
+  "Energy Research Warehouse (ERW): Research, WIND AND SOLAR CURTAILED IN A YEAR, side by side",
+  "The question as typed: How many MWh of wind and solar did SPP curtail in 2025, against CAISO?",
+  "Computed 2026-12-14T12:55:19Z by warehouse/analysis/research/q_curtailment_year.py, asked once a side by engine.py; method /data/methods/research_typed_questions on the ERW site",
+  "Table iso_curtailment_monthly: publisher CAISO; ERCOT; SPP; license public; read 2026-09-29",
+  "Each row names its table and the day its figures were read (the retrieved_at of the rows behind it).",
+  "Sides: SPP (48 rows, asked as: How many MWh of wind and solar did SPP curtail in 2025?); CAISO (48 rows, asked as: How many MWh of wind and solar did CAISO curtail in 2025?). The first column, side, names the side a row belongs to; each side's rows are those of its own answer."
+ ],
+ "csv_name": "erw_2026_research_curtailment_year.csv",
+ "csv_bytes": 10303,
+ "csv_sha256": "ecc2e71fc846d60517d368c4b1e816fa666cd8806ae794e115ec8199c1eea8bc",
+ "rows_count": 96,
+ "first_rows": [
+  {
+   "side": "SPP",
+   "role": "year",
+   "grid": "the Southwest Power Pool",
+   "month": "2025-01",
+   "fuel": "solar",
+   "mwh": 4448.661,
+   "table": "iso_curtailment_monthly",
+   "read": "2026-09-29T01:09:39Z"
+  },
+  {
+   "side": "SPP",
+   "role": "year",
+   "grid": "the Southwest Power Pool",
+   "month": "2025-01",
+   "fuel": "wind",
+   "mwh": 1039117.73,
+   "table": "iso_curtailment_monthly",
+   "read": "2026-09-29T01:09:40Z"
+  }
+ ],
+ "table_lines": [
+  {
+   "table": "iso_curtailment_monthly",
+   "publisher": "CAISO; ERCOT; SPP",
+   "license": "public",
+   "read": "2026-09-29"
+  }
+ ],
+ "reproduced": {
+  "python": [
+   {
+    "key": "spp_mwh",
+    "card": 13497280.057,
+    "file": "13497280.057",
+    "matched": true
+   },
+   {
+    "key": "spp_months",
+    "card": 12,
+    "file": "12",
+    "matched": true
+   },
+   {
+    "key": "spp_mwh_year_before",
+    "card": 15652191.913,
+    "file": "15652191.913",
+    "matched": true
+   },
+   {
+    "key": "spp_top_month_mwh",
+    "card": 2402975.043,
+    "file": "2402975.043",
+    "matched": true
+   },
+   {
+    "key": "caiso_mwh",
+    "card": 3765627.878,
+    "file": "3765627.878",
+    "matched": true
+   },
+   {
+    "key": "caiso_months",
+    "card": 12,
+    "file": "12",
+    "matched": true
+   },
+   {
+    "key": "caiso_mwh_year_before",
+    "card": 3423376.593,
+    "file": "3423376.593",
+    "matched": true
+   },
+   {
+    "key": "caiso_top_month_mwh",
+    "card": 919019.539,
+    "file": "919019.539",
+    "matched": true
+   },
+   {
+    "key": "sides_apart",
+    "card": 9731652.179,
+    "file": "9731652.179000",
+    "matched": true
+   }
+  ],
+  "python_all_matched": true,
+  "stata": "not run here (no Stata on this machine)"
+ },
+ "seconds": 1.5
+}

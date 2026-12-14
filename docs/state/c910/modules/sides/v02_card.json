@@ -1,0 +1,230 @@
+{
+ "id": "v02",
+ "question": "How many MW of battery storage are active in ERCOT's interconnection queue, against solar and against gas?",
+ "outcome": "answered",
+ "answer": "queue_mw",
+ "sides": [
+  "battery storage",
+  "solar",
+  "gas"
+ ],
+ "side_number": {
+  "key": "mw",
+  "label": "MW active in ERCOT's interconnection queue (ERCOT's own queue report, the latest read)",
+  "unit": "MW"
+ },
+ "title": "WHAT STANDS IN A GRID'S INTERCONNECTION QUEUE, SIDE BY SIDE",
+ "answers": "Side by side, battery storage against solar against gas: (battery storage) How many battery projects, and how many MW, are active in ERCOT's interconnection queue (ERCOT's own queue report, the latest read)?; (solar) How many solar projects, and how many MW, are active in ERCOT's interconnection queue (ERCOT's own queue report, the latest read)?; (gas) How many gas projects, and how many MW, are active in ERCOT's interconnection queue (ERCOT's own queue report, the latest read)?",
+ "subtitle": "815 battery projects, 152.4 GW in all, were active in ERCOT's interconnection queue, in ERCOT's queue report read on 2026-12-07; 555 solar projects, 140.9 GW in all, were active in ERCOT's interconnection queue, in ERCOT's queue report read on 2026-12-07; 139 gas projects, 88.2 GW in all, were active in ERCOT's interconnection queue, in ERCOT's queue report read on 2026-12-07",
+ "why": "MW active in ERCOT's interconnection queue (ERCOT's own queue report, the latest read): the largest, battery storage (152,389 MW), less the smallest, gas (88,178 MW), is 64,211 MW; solar gives 140,923 MW. Each side is its own answer, asked alone and computed over its own rows: the sides are not cut to the same hours or rows, and only this one figure is set against the others.\n\nbattery storage: 815 battery projects, 152.4 GW in all, were active in ERCOT's interconnection queue, in ERCOT's queue report read on 2026-12-07. ERCOT's own queue report, the latest read: the requests listed as active whose technology names battery, their capacity summed as the report gives it. A request in the queue is not a plant: many withdraw before they are built.\n\nsolar: 555 solar projects, 140.9 GW in all, were active in ERCOT's interconnection queue, in ERCOT's queue report read on 2026-12-07. ERCOT's own queue report, the latest read: the requests listed as active whose technology names solar, their capacity summed as the report gives it. A request in the queue is not a plant: many withdraw before they are built.\n\ngas: 139 gas projects, 88.2 GW in all, were active in ERCOT's interconnection queue, in ERCOT's queue report read on 2026-12-07. ERCOT's own queue report, the latest read: the requests listed as active whose technology names gas, their capacity summed as the report gives it. A request in the queue is not a plant: many withdraw before they are built.",
+ "numbers": {
+  "battery_storage_projects": 815,
+  "battery_storage_mw": 152388.89,
+  "battery_storage_hybrids": 0,
+  "battery_storage_unsplit": 0,
+  "battery_storage_mw_unsplit": 0,
+  "battery_storage_mw_single": 152388.89,
+  "battery_storage_largest_mw": 1043.08,
+  "solar_projects": 555,
+  "solar_mw": 140923.05,
+  "solar_hybrids": 0,
+  "solar_unsplit": 0,
+  "solar_mw_unsplit": 0,
+  "solar_mw_single": 140923.05,
+  "solar_largest_mw": 1200.0,
+  "gas_projects": 139,
+  "gas_mw": 88178.17,
+  "gas_hybrids": 0,
+  "gas_unsplit": 0,
+  "gas_mw_unsplit": 0,
+  "gas_mw_single": 88178.17,
+  "gas_largest_mw": 2992.0,
+  "sides_apart": 64210.72
+ },
+ "chart": {
+  "kind": "bars_free",
+  "x": [
+   "battery storage",
+   "solar",
+   "gas"
+  ],
+  "x_label": "MW active in ERCOT's interconnection queue (ERCOT's own queue report, the latest read)",
+  "series": [
+   {
+    "name": "MW active in ERCOT's interconnection queue (ERCOT's own queue report, the latest read)",
+    "type": "bar",
+    "unit": "MW",
+    "values": [
+     152389.0,
+     140923.0,
+     88178.0
+    ]
+   }
+  ],
+  "y_left_label": "MW",
+  "decimals": 0
+ },
+ "callouts": [
+  {
+   "label": "MW active in ERCOT's interconnection queue (ERCOT's own queue report, the latest read)",
+   "before": {
+    "period": "battery storage",
+    "text": "152,389 MW"
+   },
+   "after": {
+    "period": "solar",
+    "text": "140,923 MW"
+   },
+   "unit": ""
+  },
+  {
+   "label": "MW active in ERCOT's interconnection queue (ERCOT's own queue report, the latest read)",
+   "before": {
+    "period": "battery storage",
+    "text": "152,389 MW"
+   },
+   "after": {
+    "period": "gas",
+    "text": "88,178 MW"
+   },
+   "unit": ""
+  }
+ ],
+ "source_line": "Source: ERCOT, ERW table ercot_interconnection_queue, read 2026-12-07.",
+ "footnote": "Rows behind it: ercot_interconnection_queue (ERCOT; license public; read 2026-12-07). 1509 rows in the CSV (battery storage 815, solar 555, gas 139). Chain 840 (part D2, the sixty's d02, i05 and c04, refused until now). For ERCOT and CAISO, the operator's own current queue report as the warehouse holds it (ercot_interconnection_queue: ERCOT's Generation Interconnection Status report; caiso_interconnection_queue: CAISO's queue report; both read through gridstatus, the report's date said). For the Southwest Power Pool and Berkeley Lab's non-ISO West and Southeast, Berkeley Lab's Queued Up data file (lbnl_interconnection_queue, the 2026 edition, the queues as they stood at the end of 2025), which the card says. The status is the one asked (active when none is), the fuel the one named (all when none is). A project listed with two technologies (solar with storage) is counted under each it names, and its MW is the whole project's as the report gives it: the card says how many such hybrids are in the count. Berkeley Lab gives each technology's own MW, which is used for its regions.",
+ "csv_header": [
+  "Energy Research Warehouse (ERW): Research, WHAT STANDS IN A GRID'S INTERCONNECTION QUEUE, side by side",
+  "The question as typed: How many MW of battery storage are active in ERCOT's interconnection queue, against solar and against gas?",
+  "Computed 2026-12-14T12:54:50Z by warehouse/analysis/research/q_queue_mw.py, asked once a side by engine.py; method /data/methods/research_typed_questions on the ERW site",
+  "Table ercot_interconnection_queue: publisher ERCOT; license public; read 2026-12-07",
+  "Each row names its table and the day its figures were read (the retrieved_at of the rows behind it).",
+  "Sides: battery storage (815 rows, asked as: How many MW of battery storage are active in ERCOT's interconnection queue?); solar (555 rows, asked as: How many MW of solar are active in ERCOT's interconnection queue?); gas (139 rows, asked as: How many MW of gas are active in ERCOT's interconnection queue?). The first column, side, names the side a row belongs to; each side's rows are those of its own answer."
+ ],
+ "csv_name": "erw_2026_research_queue_mw.csv",
+ "csv_bytes": 248641,
+ "csv_sha256": "9cbab8ff243592563935968fa23ac172c1c08af94b624c08d2c023993007234f",
+ "rows_count": 1509,
+ "first_rows": [
+  {
+   "side": "battery storage",
+   "grid": "ERCOT",
+   "queue_id": "22INR0383",
+   "name": "BRP Musca BESS",
+   "status": "active",
+   "technology": "Other - Battery Energy Storage",
+   "mw": 100.51,
+   "hybrid": 0,
+   "queue_date": "2020-07-24",
+   "report": "2026-12-07",
+   "table": "ercot_interconnection_queue",
+   "read": "2026-12-07T14:53:34Z"
+  },
+  {
+   "side": "battery storage",
+   "grid": "ERCOT",
+   "queue_id": "23INR0232",
+   "name": "Hoke Storage",
+   "status": "active",
+   "technology": "Other - Battery Energy Storage",
+   "mw": 33.17,
+   "hybrid": 0,
+   "queue_date": "2021-04-22",
+   "report": "2026-12-07",
+   "table": "ercot_interconnection_queue",
+   "read": "2026-12-07T14:53:34Z"
+  }
+ ],
+ "table_lines": [
+  {
+   "table": "ercot_interconnection_queue",
+   "publisher": "ERCOT",
+   "license": "public",
+   "read": "2026-12-07"
+  }
+ ],
+ "reproduced": {
+  "python": [
+   {
+    "key": "battery_storage_projects",
+    "card": 815,
+    "file": "815",
+    "matched": true
+   },
+   {
+    "key": "battery_storage_mw",
+    "card": 152388.89,
+    "file": "152388.890",
+    "matched": true
+   },
+   {
+    "key": "battery_storage_hybrids",
+    "card": 0,
+    "file": "0",
+    "matched": true
+   },
+   {
+    "key": "battery_storage_mw_single",
+    "card": 152388.89,
+    "file": "152388.890",
+    "matched": true
+   },
+   {
+    "key": "solar_projects",
+    "card": 555,
+    "file": "555",
+    "matched": true
+   },
+   {
+    "key": "solar_mw",
+    "card": 140923.05,
+    "file": "140923.050",
+    "matched": true
+   },
+   {
+    "key": "solar_hybrids",
+    "card": 0,
+    "file": "0",
+    "matched": true
+   },
+   {
+    "key": "solar_mw_single",
+    "card": 140923.05,
+    "file": "140923.050",
+    "matched": true
+   },
+   {
+    "key": "gas_projects",
+    "card": 139,
+    "file": "139",
+    "matched": true
+   },
+   {
+    "key": "gas_mw",
+    "card": 88178.17,
+    "file": "88178.170",
+    "matched": true
+   },
+   {
+    "key": "gas_hybrids",
+    "card": 0,
+    "file": "0",
+    "matched": true
+   },
+   {
+    "key": "gas_mw_single",
+    "card": 88178.17,
+    "file": "88178.170",
+    "matched": true
+   },
+   {
+    "key": "sides_apart",
+    "card": 64210.72,
+    "file": "64210.720000",
+    "matched": true
+   }
+  ],
+  "python_all_matched": true,
+  "stata": "not run here (no Stata on this machine)"
+ },
+ "seconds": 2.5
+}

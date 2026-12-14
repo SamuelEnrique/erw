@@ -164,3 +164,21 @@ AVOID = tuple(globals().get("AVOID", ())) + (" or more", " or larger", "at least
 # chain 840 (window 2's row BW41): a ranking of states is battery_states', not one total
 AVOID = tuple(globals().get("AVOID", ())) + ("rank the states", "states ranked", "ranking of states", "the states by ", "each state", "every state", "state by state")
 
+
+# chain 910 (session 23014): side by side (engine.side_by_side). The states are this answer's interchangeable entities
+# (Washington is left out: the word is also the District's, which this answer reads from two words). The one number the
+# states are compared on is the nameplate MW; the MWh only when the question asks for MWh and not MW, and then only when
+# EIA lists an energy capacity for every battery counted (a partial MWh is not set against another)
+SIDES = tuple(sorted(ALL_STATES - {"washington"}))
+
+
+def SIDE_NUMBER(question, meta, n):      # noqa: N802
+    q = (question or "").lower()
+    what = (f"Battery storage that began operating in {meta['added']} and was still operating in {meta['label']}" if meta.get("added")
+            else f"Battery storage operating in {meta['label']}")
+    if re.search(r"\bmwh\b|megawatt[- ]hours|energy capacity", q) and not re.search(r"\bmw\b|megawatts?\b(?![- ]hours)", q):
+        if n["with_energy"] != n["generators"]:
+            raise NoData("EIA-860M lists no energy capacity for some of the batteries counted, so a side's MWh is not whole and is not set against another's")
+        return ("energy_mwh", what + ", energy capacity", "MWh", 0)
+    return ("nameplate_mw", what, "MW", 0)
+
