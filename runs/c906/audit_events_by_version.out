@@ -1,0 +1,80 @@
+cpython-3.12.tar.gz: 192 events
+
+cpython-3.13.tar.gz: 194 events; raised here and not in cpython-3.12.tar.gz:
+  _thread.start_joinable_thread            Modules/_threadmodule.c
+  _winapi.CreateEventW                     Modules/_winapi.c
+  _winapi.CreateMutexW                     Modules/_winapi.c
+  _winapi.OpenEventW                       Modules/_winapi.c
+  _winapi.OpenMutexW                       Modules/_winapi.c
+  time.sleep                               Modules/timemodule.c
+  (in cpython-3.12.tar.gz and not here: ['nntplib.connect', 'nntplib.putline', 'telnetlib.Telnet.open', 'telnetlib.Telnet.write'])
+
+cpython-3.13.tar.gz: events raised in other files or other numbers of places than in cpython-3.12.tar.gz:
+  builtins.input                   cpython-3.12.tar.gz: {'Python/bltinmodule.c': 1}
+                                   here: {'Lib/_pyrepl/readline.py': 1, 'Python/bltinmodule.c': 1}
+  builtins.input/result            cpython-3.12.tar.gz: {'Python/bltinmodule.c': 1}
+                                   here: {'Lib/_pyrepl/readline.py': 1, 'Python/bltinmodule.c': 1}
+  compile                          cpython-3.12.tar.gz: {'Parser/peg_api.c': 2, 'Python/Python-ast.c': 1}
+                                   here: {'Parser/peg_api.c': 3, 'Python/Python-ast.c': 1}
+  cpython.run_interactivehook      cpython-3.12.tar.gz: {'Modules/main.c': 1}
+                                   here: {'Lib/asyncio/__main__.py': 1, 'Modules/main.c': 1}
+  cpython.run_startup              cpython-3.12.tar.gz: {'Modules/main.c': 1}
+                                   here: {'Lib/_pyrepl/main.py': 1, 'Lib/asyncio/__main__.py': 1, 'Modules/main.c': 1}
+  cpython.run_stdin                cpython-3.12.tar.gz: {'Lib/asyncio/__main__.py': 1, 'Modules/main.c': 2}
+                                   here: {'Lib/asyncio/__main__.py': 1, 'Modules/main.c': 1}
+  import                           cpython-3.12.tar.gz: {'Python/import.c': 1, 'Python/importdl.c': 1}
+                                   here: {'Python/import.c': 2}
+  pathlib.Path.glob                cpython-3.12.tar.gz: {'Lib/pathlib.py': 1}
+                                   here: {'Lib/pathlib/_local.py': 1}
+  pathlib.Path.rglob               cpython-3.12.tar.gz: {'Lib/pathlib.py': 1}
+                                   here: {'Lib/pathlib/_local.py': 1}
+  pathlib.Path.walk                cpython-3.12.tar.gz: {'Lib/pathlib.py': 1}
+                                   here: {'Lib/pathlib/_local.py': 1}
+  sys.setprofile                   cpython-3.12.tar.gz: {'Python/legacy_tracing.c': 1}
+                                   here: {'Python/legacy_tracing.c': 2}
+  sys.settrace                     cpython-3.12.tar.gz: {'Python/legacy_tracing.c': 1}
+                                   here: {'Python/legacy_tracing.c': 2}
+
+cpython-3.14.tar.gz: 199 events; raised here and not in cpython-3.12.tar.gz:
+  _posixsubprocess.fork_exec               Modules/_posixsubprocess.c
+  _thread.start_joinable_thread            Modules/_threadmodule.c
+  _winapi.CreateEventW                     Modules/_winapi.c
+  _winapi.CreateMutexW                     Modules/_winapi.c
+  _winapi.OpenEventW                       Modules/_winapi.c
+  _winapi.OpenMutexW                       Modules/_winapi.c
+  cpython.PyConfig_Set                     Python/initconfig.c
+  cpython.remote_debugger_script           Python/ceval_gil.c
+  ctypes.memoryview_at                     Modules/_ctypes/_ctypes.c
+  sys.remote_exec                          Python/sysmodule.c
+  time.sleep                               Modules/timemodule.c
+  (in cpython-3.12.tar.gz and not here: ['nntplib.connect', 'nntplib.putline', 'telnetlib.Telnet.open', 'telnetlib.Telnet.write'])
+
+cpython-3.14.tar.gz: events raised in other files or other numbers of places than in cpython-3.12.tar.gz:
+  builtins.input                   cpython-3.12.tar.gz: {'Python/bltinmodule.c': 1}
+                                   here: {'Lib/_pyrepl/readline.py': 1, 'Python/bltinmodule.c': 1}
+  builtins.input/result            cpython-3.12.tar.gz: {'Python/bltinmodule.c': 1}
+                                   here: {'Lib/_pyrepl/readline.py': 1, 'Python/bltinmodule.c': 1}
+  compile                          cpython-3.12.tar.gz: {'Parser/peg_api.c': 2, 'Python/Python-ast.c': 1}
+                                   here: {'Parser/peg_api.c': 3, 'Python/Python-ast.c': 1}
+  cpython.run_interactivehook      cpython-3.12.tar.gz: {'Modules/main.c': 1}
+                                   here: {'Lib/asyncio/__main__.py': 1, 'Modules/main.c': 1}
+  cpython.run_startup              cpython-3.12.tar.gz: {'Modules/main.c': 1}
+                                   here: {'Lib/_pyrepl/main.py': 1, 'Lib/asyncio/__main__.py': 1, 'Modules/main.c': 1}
+  cpython.run_stdin                cpython-3.12.tar.gz: {'Lib/asyncio/__main__.py': 1, 'Modules/main.c': 2}
+                                   here: {'Lib/asyncio/__main__.py': 1, 'Modules/main.c': 1}
+  ctypes.call_function             cpython-3.12.tar.gz: {'Modules/_ctypes/callproc.c': 2}
+                                   here: {'Modules/_ctypes/callproc.c': 3}
+  import                           cpython-3.12.tar.gz: {'Python/import.c': 1, 'Python/importdl.c': 1}
+                                   here: {'Python/import.c': 2}
+  open                             cpython-3.12.tar.gz: {'Modules/_io/fileio.c': 1, 'Modules/posixmodule.c': 1, 'Python/fileutils.c': 4}
+                                   here: {'Modules/_io/fileio.c': 1, 'Modules/posixmodule.c': 1, 'Modules/readline.c': 8, 'Python/fileutils.c': 3}
+  pathlib.Path.glob                cpython-3.12.tar.gz: {'Lib/pathlib.py': 1}
+                                   here: {'Lib/pathlib/__init__.py': 1}
+  pathlib.Path.rglob               cpython-3.12.tar.gz: {'Lib/pathlib.py': 1}
+                                   here: {'Lib/pathlib/__init__.py': 1}
+  pathlib.Path.walk                cpython-3.12.tar.gz: {'Lib/pathlib.py': 1}
+                                   here: {'Lib/pathlib/__init__.py': 1}
+  sys.setprofile                   cpython-3.12.tar.gz: {'Python/legacy_tracing.c': 1}
+                                   here: {'Python/legacy_tracing.c': 2}
+  sys.settrace                     cpython-3.12.tar.gz: {'Python/legacy_tracing.c': 1}
+                                   here: {'Python/legacy_tracing.c': 2}
