@@ -1770,7 +1770,13 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
     near_lines = "\n".join(f"[W{i}] {e['title']} ({e.get('table') or e['source']}, {e.get('unit') or 'unit not stated'}, {e.get('span') or e['freq']})"
                            + ((f" (the niche's own series: {measure_of[e['id']]})" if measure_of.get(e["id"]) else " (the niche's own series)")
                               if e["id"] in mine_ else "") for i, e in enumerate(near, 1))
-    own_rule = (f"The series marked \"the niche's own series\" measure this niche's own question ({fit['question']}): write the trends on "
+    # chain 905 (storage run cd5f81 wrote three trends and left both reserve-price series aside): the series a run can draw
+    # are named by their numbers, one trend each, in the order the fit check gives
+    w_of = {e["id"]: i for i, e in enumerate(near, 1)}
+    order_ = [w_of[f["id"]] for f in fit["drawable"] if f["id"] in w_of][:4] if own_first else []
+    order_words = (" Write " + ", ".join(f"trend {k} on [W{w}]" for k, w in enumerate(order_, 1))
+                   + ": each is a different measure of the niche's own question, and a run can draw it. " if len(order_) >= 2 else " ")
+    own_rule = (f"The series marked \"the niche's own series\" measure this niche's own question ({fit['question']}):{order_words}Write the trends on "
                 "them, one trend a series and each on a different measure (the words after \"the niche's own series:\"; two series of one "
                 "measure are one measure, and the second is not drawn), before any other series; a trend is written on an unmarked "
                 "series only when every marked one has a trend. At most two trends are drawn from one table (the name in brackets after "
@@ -2164,7 +2170,9 @@ MEASURED = re.compile(r"\d[\d,.]*\s*-?\s*(?:%|percent|[kMGT]W\b|[kMGT]Wh\b|kV\b|
 # a market size or a forecast of one (the report mills' figure, whoever repeats it) is never written
 PROJECTION = re.compile(r"\bCAGR\b|\bcompound annual\b|\bmarket (?:size|value|is valued|was valued|is worth)\b|\bmarket\b[^.;]{0,60}\b(?:valued at|worth|reach|grow to)\b[^.;]{0,30}\d"
                         r"|\b(?:projected|forecast|forecasted|expected|estimated|anticipated|poised|set) to (?:reach|grow to|hit|exceed|surpass)\b[^.;]{0,40}(?:billion|million|trillion)"
-                        r"|(?:billion|million|trillion)\b[^.;]{0,40}\bby 20(?:2[7-9]|[3-9]\d)\b[^.;]{0,40}\b(?:market|forecast|CAGR)", re.I)
+                        r"|(?:billion|million|trillion)\b[^.;]{0,40}\bby 20(?:2[7-9]|[3-9]\d)\b[^.;]{0,40}\b(?:market|forecast|CAGR)"
+                        # chain 905 (storage run cd5f81: "USD 17 per kW projected for 2025" in a trend's Fact)
+                        r"|\d[\d,.]*[^.;]{0,40}\b(?:projected|forecast|forecasted) (?:for|in|by|through) (?:19|20)\d\d\b", re.I)
 # the owner's word of 6 December 2026: no trend or title about batteries or storage, and so no series about them
 NOT_SHOWN_SUBJECT = re.compile(r"\bbatter(?:y|ies)\b|\bstorage\b|\bBESS\b", re.I)
 # in a sentence or a row (a company, a round): batteries and energy storage, never a reactor's fuel or waste storage
@@ -2825,6 +2833,12 @@ def title_direction(title, s, log=None, where=""):
     if (not reach and share and str(s.get("unit") or "").lower() not in ("percent", "ratio", "%", "share")
             and not re.search(r"share|percent|proportion", clean(s.get("title", "")), re.I)):
         reach = share
+    # chain 905 (storage run cd5f81: "Battery revenue per kW has fallen from its 2023 level" over a series of 2026 alone):
+    # a year before the series' first value is a comparison the series cannot show
+    first_y = str(pts[0][0])[:4]
+    early = next((m for m in re.finditer(r"\b(?:19|20)\d\d\b", title) if first_y.isdigit() and int(m.group(0)) < int(first_y)), None)
+    if not reach and early:
+        reach = early
     # datacenter run 41dc6a: "Approved large loads in ERCOT draw less than their approvals" over a series of the loads'
     # peaks alone: a comparison with a second quantity of the same things (their approvals, its capacity, its target) is
     # one a single series cannot show

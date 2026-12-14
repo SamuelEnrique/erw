@@ -229,5 +229,32 @@ class NewSeries(unittest.TestCase):
             shutil.rmtree(d, ignore_errors=True)
 
 
+class Titles(unittest.TestCase):
+    """The readers of ERCOT storage try 1 and the run after it (14 December): titles their series cannot show."""
+
+    def setUp(self):
+        self.run = _load("erw_thesis_run", "warehouse", "thesis", "run.py")
+        months = ["2026-01-01", "2026-02-01", "2026-03-01", "2026-04-01", "2026-05-01", "2026-06-01", "2026-07-01", "2026-08-01"]
+        self.s = {"points": [[m, v] for m, v in zip(months, [2357, 446, 704, 1131, 724, 484, 682, 1018])], "freq": "P1M",
+                  "unit": "USD/MW", "title": "day-ahead revenue per MW of ERCOT's battery fleet in the month"}
+
+    def test_a_monthly_series_without_a_year_before_is_read_from_its_first_month(self):
+        t = self.run.title_direction("Battery revenue per MW rose", self.s)
+        self.assertIn("fell from January 2026 to August 2026", t)
+        self.assertEqual(self.run.title_direction("Battery revenue per MW fell", self.s), "Battery revenue per MW fell")
+
+    def test_a_share_over_a_level_is_written_again(self):
+        t = self.run.title_direction("Ancillary services make up a smaller share of battery revenue", dict(self.s, title="day-ahead ancillary service revenue per MW"))
+        self.assertNotIn("share", t)
+
+    def test_a_year_before_the_series_is_written_again(self):
+        t = self.run.title_direction("Battery revenue per kW has fallen from its 2023 level", self.s)
+        self.assertNotIn("2023", t)
+
+    def test_a_projection_for_a_year_is_a_projection(self):
+        self.assertTrue(self.run.PROJECTION.search("Average annual revenue dropped from USD 149 per kW in 2023 to USD 17 per kW projected for 2025."))
+        self.assertFalse(self.run.PROJECTION.search("Revenue fell from USD 149 per kW in 2023 to USD 24 per kW in 2025."))
+
+
 if __name__ == "__main__":
     unittest.main()
