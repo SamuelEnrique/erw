@@ -85,7 +85,7 @@ Energy Research Warehouse (ERW), chain 910, session 23000, the code machine. For
 
 - **Sentence.** "Between 2025-07 and 2026-07, crude output grew most in New Mexico: 185 thousand barrels a day more, to 2,420".
 - **Tests.** 1 yes. 5 yes in form. 3 in part: "the largest fall was Texas (-72)" is in the paragraph and is the stronger line.
-- **Fault: not read since October.** The question says "over the last year". The newest month is July 2026, and the table was last read on 21 October 2026 (the register's `last_run`); 137 tables were last run on 23 October and 55 on 21 October (`docs/accelerator/evidence_2026-12-14.md`, section 1.1). The card gives the months and the read day. It does not say that the table has not been read for eight weeks, and whether EIA has published later months was not checked here.
+- **Fault: not read since October.** The question says "over the last year". The newest month is July 2026, and the table was last read on 21 October 2026 (the register's `last_run`); 137 tables were last run on 23 October and 54 on 21 October (`docs/accelerator/evidence_2026-12-14.md`, section 1.1). The card gives the months and the read day. It does not say that the table has not been read for eight weeks, and whether EIA has published later months was not checked here.
 
 ### Card 7. US nuclear capacity out of service this year (`nuclear_outage_year`)
 

@@ -10,7 +10,7 @@ Rules, so that anyone can redo them:
 - C (being current), the rule of docs/reviews/accelerator-2026-12-10/difference.md section 8: a table holds daily
   or finer data when the first interval the register gives for it is a day or shorter (PT... or P1D); its age is
   the whole days from its newest observation (ts_max) to the day counted to. Counted to 14 December 2026 (today)
-  and to 11 December 2026 (the day the register was last written), public tables only.
+  and to the day of the newest last_run the register holds, public tables only.
 - L (licenses): warehouse/metadata/license_verdicts.csv, license_status.csv, license_reads.csv,
   license_confirmations.csv as committed, and the lines of docs/licenses.md "Read these first".
 - R (the daily run): the commits on origin/main whose subject begins "Daily prices", by day.
@@ -28,7 +28,7 @@ from collections import Counter
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 TODAY = dt.date(2026, 12, 14)
-REGISTER_DAY = dt.date(2026, 12, 11)
+REGISTER_DAY = None  # set below from the register: the day of its newest last_run
 
 
 def rd(path):
@@ -64,7 +64,8 @@ print()
 print("C0 tables", len(cov), "| public", len(pub), "| internal", len(cov) - len(pub))
 fp = [r for r in pub if fine(r["interval"])]
 print("C1 public tables of daily or finer data:", len(fp))
-for label, ref in (("C2 to 14 December 2026", TODAY), ("C3 to 11 December 2026", REGISTER_DAY)):
+REGISTER_DAY = day(max((r["last_run"] or "") for r in cov))
+for label, ref in (("C2 to 14 December 2026", TODAY), ("C3 to " + REGISTER_DAY.isoformat() + ", the day of the newest last_run in the register", REGISTER_DAY)):
     ages = []
     nodate = 0
     for r in fp:

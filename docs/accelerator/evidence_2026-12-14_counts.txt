@@ -1,7 +1,7 @@
-== docs/architecture/three_phases_count.py, run 14 December 2026 (labels T1 on are this file's line numbers in this block)
+== docs/architecture/three_phases_count.py, run 14 December 2026
 coverage.csv tables 718
   by license {'public': 601, 'internal': 117}
-  rows by license {'public': 176574211, 'internal': 24351799} total 200926010
+  rows by license {'public': 177000924, 'internal': 24346135} total 201347059
   public share of tables 83.7%
   public share of rows 87.9%
   by license and tier {('public', 'source'): 483, ('public', 'derived'): 96, ('internal', 'source'): 99, ('internal', 'derived'): 7, ('public', 'model_extracted'): 22, ('internal', 'model_extracted'): 11}
@@ -15,8 +15,8 @@ sources.csv sources 774
   publishers with a public source 156
   sources with no license 0
 paused_sources.csv rows 2 ['miso', 'vascc']
-tests/test_*.py files 1823
-  def test_ functions 13245
+tests/test_*.py files 1825
+  def test_ functions 13252
 platform-tools.md tool rows 31
   status {'yes': 6, 'partial': 19, 'no': 2, 'planned': 4}
 warehouse/analysis/findings modules 24
@@ -26,7 +26,7 @@ site/lib/release.ts addresses 91 live: ['/demos', '/demos/battery', '/demos/netw
 warehouse/connectors .py files 483
 docs/methods notes 635
 warehouse/output csv files on this machine 226
-coverage.csv last commit 864637d5c 2026-12-11 17:17:17 +0000
+coverage.csv last commit c6e712047 2026-12-14 02:58:29 -0800
 
 part 2: provenance on every row
 scope public tables 601 rows 170214558
@@ -51,22 +51,22 @@ scope all tables 718 rows 194550434
   read dates of the metadata files: earliest 2026-11-20 latest 2026-11-30
 
 == docs/accelerator/evidence_2026-12-14_counts.py, run 14 December 2026
-counted on 2026-12-14 | HEAD a6f8b83ff | origin/main 1337b9875
-coverage.csv last commit: 864637d5c 2026-12-11T17:17:17Z
+counted on 2026-12-14 | HEAD 1fdd47c08 | origin/main 861a10f0f
+coverage.csv last commit: c6e712047 2026-12-14T02:58:29-08:00
 
 C0 tables 718 | public 601 | internal 117
 C1 public tables of daily or finer data: 159
-C2 to 14 December 2026: no older than 7 days 44 | no older than 2 days 12 | newest observation ahead of the day counted to 2 | 8 to 330 days 83 | more than 330 days 32 | no date 0
-C3 to 11 December 2026: no older than 7 days 68 | no older than 2 days 39 | newest observation ahead of the day counted to 12 | 8 to 330 days 59 | more than 330 days 32 | no date 0
-C4 the ten most common newest days among them: [('2026-12-10', 10), ('2026-12-09', 9), ('2026-10-23', 8), ('2026-12-05', 8), ('2026-12-11', 8), ('2026-12-06', 8), ('2026-12-04', 8), ('2026-12-12', 7), ('2026-10-22', 7), ('2026-11-29', 5)]
-C5 of them ending 21 to 23 October 2026: 18
-C6 tables by the day of their last run (the ten most common): [('2026-10-23', 137), ('2026-10-24', 123), ('2026-12-11', 82), ('2026-10-21', 55), ('2026-12-05', 49), ('2026-10-25', 48), ('2026-11-16', 25), ('2026-10-26', 24), ('2026-10-22', 24), ('2026-11-30', 22)]
-C7 newest last_run in the register: 2026-12-11T15:31:36Z
-C8 public tables last run on 2026-12-11: 76 | on or after 2026-12-07: 82
+C2 to 14 December 2026: no older than 7 days 70 | no older than 2 days 30 | newest observation ahead of the day counted to 4 | 8 to 330 days 57 | more than 330 days 32 | no date 0
+C3 to 2026-12-13, the day of the newest last_run in the register: no older than 7 days 75 | no older than 2 days 48 | newest observation ahead of the day counted to 6 | 8 to 330 days 52 | more than 330 days 32 | no date 0
+C4 the ten most common newest days among them: [('2026-12-11', 18), ('2026-12-12', 16), ('2026-12-10', 10), ('2026-12-09', 9), ('2026-10-23', 8), ('2026-12-13', 8), ('2026-10-22', 7), ('2026-12-06', 5), ('2026-11-07', 4), ('2026-12-05', 3)]
+C5 of them ending 21 to 23 October 2026: 17
+C6 tables by the day of their last run (the ten most common): [('2026-10-23', 137), ('2026-10-24', 123), ('2026-12-11', 80), ('2026-10-21', 54), ('2026-10-25', 48), ('2026-12-12', 37), ('2026-11-16', 25), ('2026-10-26', 24), ('2026-10-22', 24), ('2026-11-18', 20)]
+C7 newest last_run in the register: 2026-12-13T02:51:36Z
+C8 public tables last run on 2026-12-11: 74 | on or after 2026-12-07: 129
 C9 by license and tier: {('public', 'source'): 483, ('public', 'derived'): 96, ('internal', 'source'): 99, ('internal', 'derived'): 7, ('public', 'model_extracted'): 22, ('internal', 'model_extracted'): 11}
 C10 validator_status: {'pass': 715, 'pass, 1 warnings': 3}
 C11 tables with a warning: ['census_metro_population', 'generator_pipeline_by_grid', 'iso_queue_snapshot_summary']
-C12 rows 200926010 | public 176574211 | internal 24351799
+C12 rows 201347059 | public 177000924 | internal 24346135
 C13 model_extracted tables: 33 | public 22 | rows 224982
 C14 public tables by the register's iso column (the twelve most common): [('none', 177), ('CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP', 50), ('ERCOT', 38), ('eurostat', 27), ('desnz', 17), ('CAISO', 15), ('eia861', 13), ('CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP;US48', 9), ('eia860', 9), ('SUBBA', 9), ('CAISO;ERCOT;ISO-NE;MISO;NYISO;SPP', 8), ('epa', 8)]
 
@@ -99,6 +99,6 @@ K4 package/llms.txt lines 1581 | characters 316974
 K5 codebook.json in the package: top-level keys ['shared', 'tables'] | tables 598 | columns 10706
 K6 files of package/src/erw/data: ['codebook.json', 'tables.csv']
 
-V1 tests/test_*.py files 1823 | def test_ functions 13245 | files that name erw_validate 50
+V1 tests/test_*.py files 1825 | def test_ functions 13252 | files that name erw_validate 50
 V2 warehouse/validate/erw_validate.py lines 588
 V3 method notes in docs/methods: 635
