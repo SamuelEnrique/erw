@@ -175,6 +175,22 @@ Script `runs/c900/ieso_waits.py` (its docstring is the method in full), output `
   190 GW of load requests at various stages of development"; on 12 February 2026, "signed agreements for an additional
   28 gigawatts (GW) of load since last October, bringing the incremental demand to 56 GW of new load by 2030"
   (`runs/c900/aep_read.out`). Two dated statements, not a series; nothing written to a table.
+- **Berkeley Lab's large-load reviews (session 21022):** three of them read on eta-publications.lbl.gov (robots read
+  first; `/sites/default/files/` is allowed): `wip_lbnl_lllreview_oct_update_2025.pdf` (Last-Modified 7 November
+  2025, 66 pages), `lbnl_lllreview_september_2026.pdf` (27 August 2026, 62 pages) and `lbnl_lllreview_112026_vs2.pdf`
+  (28 October 2026, 69 pages), by `runs/c900/lbnl_lll.py`. They summarise other reports and list no utility's requests,
+  so no wait comes from them. The files and their text stay on the data machine.
+- **Puget Sound Energy's interconnection queue page** (robots: nothing disallowed): the address a search gave
+  (`/pages/transmission/transmission-services/interconnection-queue`) now redirects to PSE's 404 page. Not followed
+  further.
+- **CAISO's informational report on large loads and co-located loads** (FERC Docket EL26-71, 20 July 2026, 19 pages;
+  CAISO's robots disallow only `/resources/*`): it describes CAISO's generator interconnection process and its load
+  forecast. It holds no list of load requests.
+- **FERC's order on ISO New England (Docket EL26-72-000, 195 FERC ¶ 61,215, 115 pages, from iso-ne.com):** its
+  footnote 22 cites ISO-NE's Final Draft 2026 Large Load Forecast (27 March 2026) as "noting that there are a couple
+  hundred MW of large loads in the formal study phase". That is FERC's account of ISO-NE's words. ISO-NE's own
+  presentation was not fetched: ISO-NE's terms are on the license record as "needs written permission". The waits
+  note already records that ISO-NE's posted queue lists no load.
 - **SPP's High Impact Large Load process**: no request-level list found published; SPP's own figures are aggregates.
 
 ## PG&E (California): the data-center pipeline by stage, quarter by quarter (session 21018)

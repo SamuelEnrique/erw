@@ -37,6 +37,7 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 - 13:13 C905-1 (window 905's request, wip/c905-thesis at f62fded6d): lands combined with the notes, without its two method-note changes (docs/methods/thesis.md, thesis_builder.md: pages open to a reviewer), which wait as row AF12. The branch head has moved on to de4abc112; the row's head is landed.
 - 13:14 Combined landing pushed: task/c900-land-2 at fe8a8eda2 (run 49294661220): C905-1 (f62fded6d merged; the two thesis notes kept at main's text, AF12) and the notes since 8e8b34acd. Before snapshot c900-before-land2 (29 pages, 0 failed). Frozen files in the diff: 0.
 - 13:15 AF9 is not held by the freeze: /data/methods/curtailment is shut to a reviewer by NEVER (site/lib/reviewer.ts). The note's SPP paragraph (page 54, the check of 14 December, the twelve months) is applied on wip/c900-notes2 as one changed line against main; it lands after 16:15 UTC. Test 17080 pins only sections left alone.
+- 13:22 Part E: four more leads read; none lists load requests. Berkeley Lab's three large-load reviews are summaries of other reports; PSE's queue address is gone (404); CAISO's EL26-71 report (20 July 2026) has no load list; FERC's ISO-NE order (EL26-72) quotes 'a couple hundred MW of large loads in the formal study phase' (ISO-NE, 27 March 2026). Recorded under 'Leads not read'; runs/c900/lbnl_lll.py.
 ## To finish (if this window stops before Part C lands)
 
 Part C (`wip/c900-C`, head `0ee832eb4`, merged with main 01950e859) lands only after 22:30 UTC on 14 December (after
