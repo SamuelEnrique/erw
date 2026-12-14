@@ -22,7 +22,7 @@ Short bullets, newest first. Times UTC. Model spend: USD 0. Progress, one line a
 
 ## Newest first
 
-- **20:00 For your read before it lands (22:30, with window 910's documents): `docs/accelerator/evidence_2026-12-14.md`.**
+- **19:54 For your read before it lands (22:30, with window 910's documents): `docs/accelerator/evidence_2026-12-14.md`.**
   Window 910's facts-only comparison of the ERW with six other projects. Its section 4 records three terms questions
   of its own: twelve requests to Halcyon's site before its terms (browser only) were read, none after, nothing used but
   one sentence of the terms; Grid Status's terms bar "competitive analysis", so whether a side-by-side falls under
