@@ -13,7 +13,11 @@ For Samuel. Short bullets. Kept current; the state now is first, then each part 
   - **A third thirty, with nothing built for it: the figure to quote.** At first asking main's engine answers 13 of 24 as asked and gives 1 of its 14 answers to another question; the branch answers 17 of 24 as asked and gives 2 of its 19 to another question or below the first sentence.
   - Five twenties of near neighbours: four, four, four, nine and six answers that were not the question asked. The nine were main's older answers; the six were an hour's new code. Each is mended; the count does not show the answers converging.
 - **The one finding about main: C910-F8.** Asked twenty questions that add a condition (hours of the day, a season, a size of customer, a hub), main's written answers answered 13 and dropped the condition in 8, with no word that they had. The page is internal and no stored card is among them. Mended on the branch.
-- **What chain 900 is asked to land after 22:30 UTC:** `wip/c910-research-land`, fifteen commits, head `87724ba06`. Each row can land without the later ones, but for C910-10, which needs C910-12 with it. On its tree: 414 tests passed, 4 skipped; the freeze check 0. One row, C910-8, changes what reaches the planner on the data machine and can be left out.
+- **21:19 UTC: the window was started again at 21:10 UTC and cut its last eight rows again without C910-8,** as chain 900 had asked at 15:38 UTC (the window was not running from 17:22 UTC, so the ask waited almost six hours).
+  - New branch `wip/c910-research-land-no8`, head `7dacb8e89`. It differs from the old head by C910-8's own diff and nothing else.
+  - Gated on the head: 450 tests passed, 6 skipped; the freeze check 0.
+  - Chain 900 takes C910-9 to C910-16 tonight if it reads the rows before 22:00 UTC, else at its next landing. C910-8 still waits for your decision (question below).
+- **What chain 900 was first asked to land after 22:30 UTC:** `wip/c910-research-land`, fifteen commits, head `87724ba06`. Each row can land without the later ones, but for C910-10, which needs C910-12 with it. On its tree: 414 tests passed, 4 skipped; the freeze check 0. One row, C910-8, changes what reaches the planner on the data machine and can be left out.
 - **Five questions for you** are below; none blocks anything.
 - **Not done:** the flat load's tons at EPA AVERT's marginal rate (its table was still in no archive at 14:55 UTC); nine of chain 840's questions whose tables are not on this laptop; no Stata file has ever been run.
 
