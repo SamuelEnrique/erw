@@ -3365,10 +3365,14 @@ def part_of_larger(rounds, texts_of, log):
         whole = None
         for y in rounds:
             b, u = _usd(y.get("amount")), _months(y.get("date"))
-            if y is x or None in (a, b, t, u) or b <= a or not 0 <= u - t <= 6 or _firm(y.get("company", "")) != _firm(x.get("company", "")):
+            # a month later at least: two rounds of one month (esVolta's loan and its tax equity of one release) are two
+            if y is x or None in (a, b, t, u) or b <= a or not 1 <= u - t <= 6 or _firm(y.get("company", "")) != _firm(x.get("company", "")):
                 continue
-            words = re.escape(re.search(r"[\d.,]+", x["amount"]).group(0)) + r"\s*(?:million|m\b)"
-            if re.search(words, " ".join(texts_of(y.get("sources") or [])), re.I):
+            small = re.escape(re.search(r"[\d.,]+", x["amount"]).group(0)) + r"\s*(?:million|m\b)"
+            large = re.escape(re.search(r"[\d.,]+", y["amount"]).group(0)) + r"\s*(?:million|billion|bn\b|m\b)"
+            # the larger's passages give the smaller as a part, or the smaller's own passages stand in the larger's account
+            if (re.search(small, " ".join(texts_of(y.get("sources") or [])), re.I)
+                    or re.search(large, " ".join(texts_of(x.get("sources") or [])), re.I)):
                 whole = y
                 break
         if whole:

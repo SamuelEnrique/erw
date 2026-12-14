@@ -310,6 +310,12 @@ class PartOfLarger(unittest.TestCase):
         out = run.part_of_larger(rows, lambda ids: [texts.get(i, "") for i in ids], lambda *_: None)
         self.assertEqual([x["amount"] for x in out], ["1.4 billion USD", "325 million USD"])
         self.assertEqual(len(run.part_of_larger(rows, lambda ids: [""], lambda *_: None)), 3)
+        texts = {"S27": "Jupiter Power secures $1.4 billion. In July 2026, Jupiter Power closed a $536 million senior secured facility."}
+        self.assertEqual(len(run.part_of_larger(rows, lambda ids: [texts.get(i, "") for i in ids], lambda *_: None)), 2)
+        same_month = [{"date": "2026-11", "company": "esVolta", "amount": "126.1 million USD", "sources": ["S40"]},
+                      {"date": "2026-11", "company": "esVolta", "amount": "55.1 million USD", "sources": ["S40"]}]
+        both = {"S40": "esVolta closed a $126.1 million project financing and a $55.1 million tax equity financing."}
+        self.assertEqual(len(run.part_of_larger(same_month, lambda ids: [both.get(i, "") for i in ids], lambda *_: None)), 2)
 
 
 class NicheTwo(unittest.TestCase):
