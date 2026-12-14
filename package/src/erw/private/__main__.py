@@ -95,8 +95,9 @@ def main(argv=None) -> int:
         if args.command == "add":
             r = add(ws, args.file, label=args.label, kind=args.kind, state=args.state, tz=args.tz, start=args.start,
                     ambiguous=args.ambiguous, replace=args.replace)
-            print(f"Typed as {r['shape']}: private/{r['table']}.csv, {r['rows']} rows ({r['summary']}). Every row "
-                  "carries source, retrieved_at and x_license private.")
+            rows = "1 row" if r["rows"] == 1 else f"{r['rows']} rows"
+            print(f"Typed as {r['shape']}: private/{r['table']}.csv, {rows} ({r['summary']}). Every row carries "
+                  "source, retrieved_at and x_license private.")
             print(ownfile.SENT)
         elif args.command == "pull":
             from .public import pull
