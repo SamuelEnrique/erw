@@ -18,6 +18,10 @@ Short bullets, newest first. Times UTC. Model spend: USD 0. Progress, one line a
 
 ## Newest first
 
+- **13:10 Part E: PG&E's data-center pipeline by stage, February 2025 to September 2026** (internal; Part A cites it
+  as [E5]). From PG&E's quarterly earnings slides: 5,500 MW to 12,870 MW, of which 240 MW in construction in
+  September 2026. The first stage fell from 3,600 MW (December 2025) to 650 MW (March 2026), then rose to 8,200 MW
+  (June 2026), next to the decks' "2026 Cluster Study". These are stocks by stage, not waits.
 - **13:02 Landed: the window's documents** (merge `8e8b34acd`): parts A, B, D and E, this page and the after-freeze rows.
   Live pages before and after: 29 pages, 0 differences.
 - **12:36 For your decision: delete the branch `wip/c900-notes`.** Before 12:33 it carried SPP's March 2025 file

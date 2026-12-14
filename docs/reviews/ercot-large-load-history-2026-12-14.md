@@ -164,3 +164,36 @@ Script `runs/c900/ieso_waits.py` (its docstring is the method in full), output `
   app.bchydro.com): BC Hydro's terms are on the license record as needing express permission to copy (read 1398), and
   app.bchydro.com did not answer its robots request. Not fetched.
 - **SPP's High Impact Large Load process**: no request-level list found published; SPP's own figures are aggregates.
+
+## PG&E (California): the data-center pipeline by stage, quarter by quarter (session 21018)
+
+PG&E's earnings slides, filed each quarter with the SEC in the same Form 8-K as its release (an HTML exhibit,
+"...earningspresentation..."), print its data-center pipeline ("applications for new data center load requesting
+20 MW or more", the held row's words) by stage, for the quarter and the one before. Internal table
+`warehouse/output/analysis_internal/pge_data_center_pipeline.csv` (56 rows); script `runs/c900/pge_slides.py`
+(output `runs/c900/pge_table.out`). Requests: 23 to www.sec.gov through the SEC connector's client (robots read at
+12:12 UTC). Not Texas, so not held by the Texas line; internal because it is new and unreviewed.
+
+| As of (the deck's words) | Total MW | Application (or intake) and preliminary engineering | Final engineering | Construction agreement | Construction |
+|---|---|---|---|---|---|
+| 4 February 2025 | 5,500 | 4,050 | 1,400 (a) | | 50 |
+| March 2025 | 8,700 | 7,250 | 1,400 | | 50 |
+| June 2025 | 10,000 | 8,450 | 1,500 | | 50 |
+| September 2025 | 9,600 | 7,950 | 1,600 | | 50 |
+| December 2025 | 7,250 | 3,600 | 3,550 | | 100 |
+| March 2026, as first printed (April deck) | 5,390 | 650 | 3,550 | | 140 |
+| March 2026, as restated (July deck) | 5,090 | 1,700 | 3,110 | 140 | 140 |
+| June 2026 | 12,710 | 8,200 | 3,880 | 490 | 140 |
+| September 2026 | 12,870 | 8,350 | 3,880 | 400 | 240 |
+
+(a) In the February 2025 deck's text the value stands apart from its label; it is taken because the total less the
+other two stages equals it. Where two decks print the same quarter alike, one row is shown here; the table keeps both.
+
+- **What the decks say beside it** (their words): December 2025: "Energized first 40 MW data center under historic
+  San Jose Implementation Agreement"; March 2026: "Evaluating 10+ GWs of pre-application interest", a "2026 Cluster
+  Study" with "Q3: Capacity availability and timelines provided to customers".
+- **What it is not:** stocks by stage, not requests followed. No wait is measured from it. The fall of the first stage
+  from 3,600 MW (December 2025) to 650 MW (March 2026), then the rise to 8,200 MW (June 2026), comes beside the
+  decks' "2026 Cluster Study" words; the decks do not say how many MW left and how many came.
+- **CenterPoint (Houston):** its releases of 2023 to 2026 name no queue figure (`runs/c900/centerpoint.out`); its
+  slides were not read.
