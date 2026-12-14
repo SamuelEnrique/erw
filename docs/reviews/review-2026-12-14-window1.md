@@ -18,7 +18,7 @@ Short bullets, newest first. Times UTC. Model spend: USD 0. Progress, one line a
 
 ## Newest first
 
-- **13:12 Part B, on the deployed site: load the Grid tab twice before the meeting.** The first load after a quiet
+- **13:09 Part B, on the deployed site: load the Grid tab twice before the meeting.** The first load after a quiet
   spell showed an hour six days old (2026-12-08 05:00 UTC) with "EIA has published nothing newer". The next load,
   minutes later, showed 2026-12-13 04:00 UTC. The page serves its last copy and refreshes behind it. The demo sheet
   says so in its pre-meeting step 3 and in step 5's fallback. The battery's CO2 rows read the same as on the build.
