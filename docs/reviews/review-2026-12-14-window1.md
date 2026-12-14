@@ -24,7 +24,7 @@ Short bullets, newest first. Times UTC. Model spend: USD 0. Progress, one line a
 
 - **19:01 The data machine's own daily run did not run today:** it waited an hour for the lock GitHub's longer run
   held (to 18:30) and stopped at 18:00 UTC. It is started by hand after 22:30 UTC, so no live figure moves during the
-  showing. Until then, the tables only this machine builds (ERCOT's load zones and nodes among them) stand at 13 December.
+  showing. Until then, the tables only this machine builds (ERCOT's load zones and nodes among them) stand as their last run left them (the run of 13 December was stopped from outside).
 - **18:59 The daily run is green:** GitHub's run of 14:00 ended in success at 18:58, every step passed (its live load,
   its commit to main at 18:30, the package tests). The fault of 11 December is mended.
 - **18:56 Window 915's private data path (C915-1) did not land: the gate found a way through its seal on Linux.**
