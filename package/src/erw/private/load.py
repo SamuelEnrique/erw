@@ -132,8 +132,8 @@ def _run_load(ws: Workspace, label: str, mw, price, share, hub) -> dict:
     entity = hub or conf["entity"]
     if entity not in conf["entities"]:
         raise PrivateRunRefused(f"hub is one of {', '.join(conf['entities'])}; got {hub!r}.")
-    prices, price_rows, facts = _public_months(ws, conf["table"], entity, conf["variable"])
-    counts, count_rows, _ = _public_months(ws, conf["table"], entity, conf["count"])
+    prices, price_rows, facts = _public_months(ws, conf["table"], entity, conf["variable"], "USD/MWh")
+    counts, count_rows, _ = _public_months(ws, conf["table"], entity, conf["count"], "count")
     span, missing = last_whole_months(prices, counts, conf["tz"], conf["minutes"])
     if not span or missing:
         raise PrivateRunRefused(

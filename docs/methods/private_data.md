@@ -132,6 +132,9 @@ In sum, over the bills that have the price in question for every one of their da
 
 - **A month the copy does not hold.** A bill with one such day has no price on that side: the cell is empty and the month is named in the row's last columns and in the answer. Nothing is estimated, carried over from the month before or taken from another sector or state.
 - **A month the wholesale table holds in part.** A month counts only when `n_intervals` equals the number of 15-minute intervals of that calendar month on ERCOT's clock (`America/Chicago`): 96 a day, four fewer in the month daylight saving begins, four more in the month it ends. The month in progress, and a month with a missing interval, is named as held in part and not used.
+- **A row of the copy without a number** is a month not held.
+
+Two things about a copy are refused, not worked around: a row in a unit other than the one the run reads (`USD/MWh` for a price, `count` for the intervals), since nothing is converted; and a month the copy holds twice for the one entity and variable, since the run chooses no value.
 
 ### What the comparison is not
 

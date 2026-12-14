@@ -156,14 +156,34 @@ def _private(ws: Workspace, table: str) -> pd.DataFrame:
     return df
 
 
-def _public_months(ws: Workspace, table: str, entity: str, variable: str):
-    """{month: value} of one entity and variable of a public copy, the rows as written, and the copy's facts."""
+def _public_months(ws: Workspace, table: str, entity: str, variable: str, unit: str):
+    """{month: value} of one entity and variable of a public copy, the rows as written, and the copy's facts.
+    A row without a number is a month not held. A row in another unit, or a month that appears twice, is refused:
+    nothing is converted and nothing is chosen."""
     try:
         df, facts = read_public(ws, table)
     except PrivateWorkspaceRefused as exc:
         raise PrivateRunRefused(f"{exc} Copy it first: python -m erw.private pull {table}")
     rows = df[(df["entity"] == entity) & (df["variable"] == variable)]
-    months = {r["ts_utc"][:7]: float(r["value"]) for r in rows.to_dict("records")}
+    if "unit" in rows.columns:
+        other = sorted(set(rows["unit"]) - {unit})
+        if other:
+            raise PrivateRunRefused(f"public/{table}.csv holds {variable} of {entity} in {', '.join(other)}, where the "
+                                    f"run reads {unit}. Nothing is converted. Copy the table again: python -m "
+                                    f"erw.private pull {table}")
+    months: Dict[str, float] = {}
+    for r in rows.to_dict("records"):
+        try:
+            value = float(r["value"])
+        except ValueError:
+            continue
+        if value != value:   # a not-a-number is a month not held
+            continue
+        month = r["ts_utc"][:7]
+        if month in months:
+            raise PrivateRunRefused(f"public/{table}.csv holds {variable} of {entity} more than once for {month}. "
+                                    "The run reads one value a month and chooses none.")
+        months[month] = value
     return months, rows, facts
 
 
@@ -259,7 +279,7 @@ def _run_bills(ws: Workspace, label: str, sector: str, hub: Optional[str]) -> di
     bills.sort(key=lambda b: b["start"])
 
     retail_entity = f"eia:retail_price:{state}:{sector}"
-    retail, retail_rows, retail_facts = _public_months(ws, RETAIL["table"], retail_entity, RETAIL["variable"])
+    retail, retail_rows, retail_facts = _public_months(ws, RETAIL["table"], retail_entity, RETAIL["variable"], "USD/MWh")
     if not retail:
         raise PrivateRunRefused(f"public/{RETAIL['table']}.csv holds no row for {retail_entity}. If the copy was "
                                 "pulled from a date, pull the whole table.")
@@ -277,8 +297,8 @@ def _run_bills(ws: Workspace, label: str, sector: str, hub: Optional[str]) -> di
         if entity not in conf["entities"]:
             raise PrivateRunRefused(f"hub is one of {', '.join(conf['entities'])}; got {hub!r}.")
         try:
-            prices, price_rows, wfacts = _public_months(ws, conf["table"], entity, conf["variable"])
-            counts, count_rows, _ = _public_months(ws, conf["table"], entity, conf["count"])
+            prices, price_rows, wfacts = _public_months(ws, conf["table"], entity, conf["variable"], "USD/MWh")
+            counts, count_rows, _ = _public_months(ws, conf["table"], entity, conf["count"], "count")
         except PrivateRunRefused as exc:
             why = f"public/{conf['table']}.csv is not in the workspace, so the wholesale columns are left empty ({exc})"
         else:

@@ -148,6 +148,32 @@ def test_what_the_bills_run_refuses(tmp_path):
     assert list(ws.runs.iterdir()) == []  # a refused run writes nothing
 
 
+def test_a_public_copy_is_read_for_what_it_says_and_nothing_is_converted_or_chosen(tmp_path):
+    """The copy's own unit is read, not assumed. A row in another unit and a month held twice are refused; a row
+    without a number is a month not held, named as such."""
+    ws = filled(tmp_path)
+    copy = ws.public / "eia_retail_electricity_prices.csv"
+    as_pulled = copy.read_text(encoding="utf-8")
+    january = "eia:retail_price:TX:RES,retail_price,2026-01-01T00:00:00Z,150.0,USD/MWh,"
+    assert as_pulled.count(january) == 1
+
+    def rewrite(old, new):
+        copy.write_text(as_pulled.replace(old, new), encoding="utf-8", newline="\n")
+
+    rewrite(january, january.replace("150.0,USD/MWh", "15.0,cents/kWh"))
+    with pytest.raises(PrivateRunRefused, match="in cents/kWh, where the run reads USD/MWh. Nothing is converted"):
+        run_bills(ws, "home")
+    rewrite(january, january + "P1M,US-TX,fixture:made_up,2026-12-14T00:00:00Z\n" + january)
+    with pytest.raises(PrivateRunRefused, match="more than once for 2026-01"):
+        run_bills(ws, "home")
+    assert list(ws.runs.iterdir()) == []
+    rewrite(january, january.replace("150.0,", ","))
+    r = run_bills(ws, "home")
+    first = r["rows"][0]   # 15 January to 13 February: January is not held now
+    assert first["retail_usd_per_mwh"] is None and first["retail_missing"] == "2026-01"
+    assert first["wholesale_usd_per_mwh"] is not None
+
+
 def test_the_answer_states_and_compares_and_names_every_source(tmp_path):
     ws = filled(tmp_path)
     r = run_bills(ws, "home")
