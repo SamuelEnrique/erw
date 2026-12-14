@@ -144,3 +144,11 @@ worktree `erw-w2-c906`.
   own header says "the latest year is partial, and EPA's figures change when reports are corrected". A run would draw
   September and, if the writer did not state it, write that it fell from 114,289,372 in September 2025. Only one EPA
   file is kept on the data machine, so the ERW's own data cannot show how a month grows after its first report.
+- 22:41 Part D (`c54b6f83e`, `085284c26`): the ready charts' newest values against the one before and a year earlier
+  (`runs/c906/newest_values.py`): one marked, D3 (question 4). The writer's "What the tables hold" lines were empty in
+  the ready build (no `TABLE_DIR` set; set now as run.py's main sets it, and the build stops on an empty line). With
+  them filled, a fault of the run: a table rebuilt from the ERW archive was described to the writer by the restore's
+  note ("Rebuilt from the ERW archive by warehouse/restore_tables.py ..."), not its own header. 106 of the data
+  machine's 734 tables open so, the LCFS credit price among them. `table_about` now skips the note; test 10 of
+  `tests/test_session22108_titles.py`; 61 thesis test files: 1080 passed. Rebuilt and checked again: nine the same.
+  Row C906-3 brought to `085284c26` (138 files).
