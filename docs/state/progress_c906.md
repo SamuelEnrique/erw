@@ -181,6 +181,9 @@ worktree `erw-w2-c906`.
   The whole suite on it started at 23:15 (`runs/c906/full_suite_d.out`).
 - 23:38 The whole suite on the thesis branch (`2bfb41bdb`): 17 failing of 13372, the same 17 names as on main in
   this folder. Row C906-3 updated with it and the branch's file count.
+- 23:44 Part D: `docs/state/c906/ready/run_commands.md` (`runs/c906/run_commands.py`), each ready niche's run command
+  as text: chain 905's run script with the niche and geography of its ready list and its events store where one
+  exists. Nothing run.
 
 ## To finish
 
@@ -193,7 +196,8 @@ For chain 900 (this window lands nothing):
 
 For Samuel: questions 1 to 4 on `docs/reviews/review-2026-12-14-window2-private.md`.
 
-When the key returns (1 January 2027), a run of a ready niche is the run of `runs/c905/run_local.sh`. That means:
+When the key returns (1 January 2027), a run of a ready niche is the run of `runs/c905/run_local.sh`, one line a
+niche in `docs/state/c906/ready/run_commands.md` (on `wip/c906-thesis-ready`). That means:
 - with `THESIS_TABLE_OVER=C:/Users/Shared/Documents/erw-w2/runs/c875/tables` until row 58 of window 2's landing file
   lands (only time to connect reads that table);
 - `--niche` and `--geography` as `docs/state/c906/ready/NN_key/series_offered.txt` names them in its first line;
