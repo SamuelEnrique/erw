@@ -215,7 +215,10 @@ STATUS_WORDS = [
     ("under_construction", r"\bbr(?:oke|eaks) ground\b|\bunder construction\b|\bconstruction (?:began|begins|starts|started|is underway)\b|"
                            r"\bstart(?:s|ed)? work\b|\bon track to (?:go live|open|be completed|come online)\b|"
                            r"\bdue to be (?:delivered|completed|online)\b|\bnearing completion\b"),
-    ("permitted", r"\bapprov(?:ed|es)\b|\bpermitted\b|\bgranted\b|\brezon\w*|\bcleared\b"),
+    # chain 910 (session 23006): "cleared" only where a body or a purpose follows ("cleared by the commission",
+    # "cleared for construction"); the read of 14 December 2026 found a row stored permitted whose words say
+    # "trees were cleared" (docs/reviews/extraction-read-2026-12-14/facilities_60.md, item 4)
+    ("permitted", r"\bapprov(?:ed|es)\b|\bpermitted\b|\bgranted\b|\brezon\w*|\bcleared (?:by|for|to)\b"),
     ("applied", r"\bfil(?:ed|es)\b|\bappl(?:ied|ies)\b|\bsubmitted\b|\bs(?:eeks?|ought) approval\b|\brequests? (?:a )?permit\b"),
     ("announced", r"\bannounc\w*|\bunveil\w*|\breveals?\b|\bplans?\b|\bpropos(?:es|ed)\b|\bwill build\b"),
 ]
