@@ -185,6 +185,9 @@ def SIDE_NUMBER(question, meta, n):      # noqa: N802
 
 # chain 910 (session 23019, the second thirty's d08): "which county in Texas has the most" was given the state's total
 AVOID = tuple(globals().get("AVOID", ())) + (" county", " counties", " city ", " cities", " utility ", " utilities", "zip code")
+# chain 910 (session 23035, the fourth thirty's fb04): "the median wait from interconnection request to operation for battery projects ... that
+# began operating in 2024" came here for "batter" and "operating" and was refused for its wait; it is the interconnection-time answer's question
+AVOID = AVOID + ("interconnection request", "request to operation", "request to commercial", " wait", "how long")
 
 
 # chain 910 (session 23024): this answer reads one year at a time, so a question that sets one year against another ("in 2025, against

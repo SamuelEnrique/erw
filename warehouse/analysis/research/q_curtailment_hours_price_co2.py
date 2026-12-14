@@ -46,8 +46,14 @@ MEASURE_WORDS = ("price", "co2", "carbon", "emission", " cost", "paid", " pay", 
 # Five groups, the first written twice. engine.pick gives a question to the answer with the most groups, and the first of two that tie. "In the
 # hours when CAISO curtailed solar, what was the price?" holds every word of the curtailment-hours answer's four groups, which refuses it for its
 # price; this answer, later in the engine's list, takes such a question only with a group more. The count questions stay with that answer (AVOID).
+# chain 910 (session 23035, the fourth thirty's fa08): "how much wind did the Southwest Power Pool curtail between midnight and 6 a.m." names
+# hours by the clock and no word of the groups below: it was taken by no answer. A clock word now counts as a word of time and of the hours
+# of the day, so the question comes here and is refused by name (SPP's table is daily; for CAISO one named hour or run of hours is not given)
+CLOCK_WORDS = ("midnight", " noon ", "midday", " a m ", " p m ", " am ", " pm ", "overnight", "at night", "in the morning", "in the evening",
+               "in the afternoon")
+MEASURE_WORDS = MEASURE_WORDS + CLOCK_WORDS
 MATCH = [("curtail",), ("caiso", "california", "spp", "southwest power pool", "ercot", "texas"),      # SPP, ERCOT and Texas are taken and refused by name
-         ("hour", " when ", " while ", "during", "whenever", " times "), MEASURE_WORDS, ("curtail",)]
+         ("hour", " when ", " while ", "during", "whenever", " times ") + CLOCK_WORDS, MEASURE_WORDS, ("curtail",)]
 # a count of hours is the curtailment-hours answer's question (with a price beside it, that answer refuses it by name, as before this one existed);
 # a battery is the battery answers'; a delivered or retail price is nobody's here
 AVOID = ("how many hours", "how many clock hours", "how many of the hours", "in how many", "number of hours", "number of clock hours", "count of hours",
