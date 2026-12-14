@@ -11,13 +11,18 @@ Short bullets, newest first. Times UTC. Model spend: USD 0. Progress, one line a
 - **B, Monday's path:** walked, `docs/reviews/demo-2026-12-14.md` (one row a step, with the fallback).
 - **C, ancillary income between two bounds:** built and checked on a local build (internal view, ERCOT only; reviewer
   links 0 faults). It lands after 14:30 PST.
-- **D, SPP's wind gap:** traced to the market monitor's own two figures for 2025; SPP stays internal.
+- **D, SPP's wind gap:** SPP's posted 2025 files equal the table; they agree with the monitor's page 82, not its page 54. SPP stays internal until you say which it must match.
 - **E, large-load waits:** Ontario followed (Canada, internal); Texas's history and Oncor's queue by quarter
   (internal). Continuing.
 - **For your decision:** the branch `wip/c900-notes` (12:36 below).
 
 ## Newest first
 
+- **13:12 Part D, closed as far as SPP's data reach: no revision explains the 4.2 percent.** SPP's twelve
+  monthly files of 2025, as posted today, equal the table month by month (to 0.1 MWh). Wind redispatch and manual
+  curtailment averaged 1,313.6 MW. The market monitor prints 1,382 MW on page 54 and "just over 1,300 MW" on page
+  82 of the same report, and SPP's data agree with page 82. **For your decision:** which figure SPP must match before
+  it leaves the internal view.
 - **13:09 Part B, on the deployed site: load the Grid tab twice before the meeting.** The first load after a quiet
   spell showed an hour six days old (2026-12-08 05:00 UTC) with "EIA has published nothing newer". The next load,
   minutes later, showed 2026-12-13 04:00 UTC. The page serves its last copy and refreshes behind it. The demo sheet
