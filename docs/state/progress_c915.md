@@ -69,3 +69,8 @@ Stop: 21:04 UTC on 14 December 2026 (ten hours from the start at 11:04 UTC).
 - 13:27 The review page's five-minute trial run again as written, in a scratch workspace: each thing the page says the reader will see is there, and the answer's third line now says the bills are made up.
 - 13:28 The seven package files on a CRLF copy of the head: 175 pass, 2 skipped.
 - 13:29 Row C915-1 and the note brought up to `f5e4b2835`, in the same commit as these lines.
+- 13:34 A hole in the seal, found with a listener on this laptop (loopback): on Windows an asyncio loop made before the seal opened a new connection inside it, and the bytes arrived. No run does this. Closed: no socket is made in a seal, no overlapped call, no database. Session 24010 (checked free), pushed (`285534f99`).
+- 13:40 A second hole: `shutil.copy2` and `Path.copy` copied a file out of a sealed workspace on Windows (`_winapi.CopyFile2`). Closed. A sweep of 94 ways of writing written as a test file; on this laptop every one is stopped but memory shared by name and an anonymous pipe, which the note names. Session 24011 (checked free), pushed (`1f5a7c608`).
+- 13:48 `origin/main` merged in at `fa96d89a0` (chain 900's second landing, 337 commits, 271 files). The landing file stopped the merge again; same answer: main's file whole, this chain's section after it. Head `f91f8da6f`.
+- 13:53 On that head: eight package files, 349 tests, 343 pass, 6 skipped (CRLF copy: 342 and 7); the gate's test, the 57 other modules and the eight modules the landing added or changed, 1,078 OK.
+- 13:55 Row C915-1 and the note brought up to it, in the same commit as these lines.
