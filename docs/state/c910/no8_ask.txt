@@ -1,0 +1,33 @@
+== thirty_c910 exit=0
+v02: refused  -> answered queue_mw
+v04: refused  -> answered ercot_hub_price
+v05: refused  -> answered curtailment_year
+v06: refused  -> answered battery_capacity
+v07: refused  -> answered spp_hub_year
+l03: numbers differ: dam_max_hour_utc None -> 2025-02-20T13:00:00Z; dam_max_usd None -> 913.72
+l06: numbers differ: entered None -> 3757; entered_mw None -> 804596.0; operating_mw_of_entered_pct None -> 11.843979; operating_of_entered_pct None -> 16.31621; still_mw_of_entered_pct None -> 55.596217; still_of_entered_pct None -> 52.861326
+b04: refused  -> answered retail_power
+b05: numbers differ: dam_max_hour_utc None -> 2025-02-20T13:00:00Z; dam_max_usd None -> 813.12
+i03: refused  -> answered queue_fuel_shares
+30 questions; 10 differ; 24 answered after, 24 reproduced
+== twenty_c910 exit=0
+n15: numbers differ: entered None -> 1498; entered_mw None -> 327091.455; operating_mw_of_entered_pct None -> 4.790537; operating_of_entered_pct None -> 8.811749; still_mw_of_entered_pct None -> 21.183134; still_of_entered_pct None -> 14.753004
+20 questions; 1 differ; 9 answered after, 9 reproduced
+== twenty_b_c910 exit=0
+m12: numbers differ: entered None -> 1464; entered_mw None -> 278593.96; operating_mw_of_entered_pct None -> 2.884406; operating_of_entered_pct None -> 4.371585; still_mw_of_entered_pct None -> 89.405535; still_of_entered_pct None -> 86.270492
+m14: numbers differ: entered None -> 2837; entered_mw None -> 580313.04; operating_mw_of_entered_pct None -> 7.769996; operating_of_entered_pct None -> 10.539302; still_mw_of_entered_pct None -> 26.254764; still_of_entered_pct None -> 24.391963
+20 questions; 2 differ; 13 answered after, 13 reproduced
+== twenty_c_c910 exit=0
+20 questions; 0 differ; 9 answered after, 9 reproduced
+== ten_sides_c910 exit=0
+s01: numbers differ: houston_dam_max_hour_utc None -> 2025-02-20T12:00:00Z; houston_dam_max_usd None -> 772.08; south_dam_max_hour_utc None -> 2025-02-20T13:00:00Z; south_dam_max_usd None -> 658.8; west_dam_max_hour_utc None -> 2025-02-20T13:00:00Z; west_dam_max_usd None -> 911.12
+s03: numbers differ: low_month None -> 2025-11; low_month_mwh None -> 27190.414
+s10: numbers differ: caiso_low_month None -> 2024-12; caiso_low_month_mwh None -> 22396.714; spp_low_month None -> 2024-08; spp_low_month_mwh None -> 337791.352
+10 questions; 3 differ; 4 answered after, 4 reproduced
+== thirty_b_c910 exit=0
+d01: for the planner  -> answered ercot_hub_price
+30 questions; 1 differ; 22 answered after, 22 reproduced
+== thirty_c_c910 exit=0
+30 questions; 0 differ; 21 answered after, 21 reproduced
+== twenty_e_c910 exit=0
+20 questions; 0 differ; 7 answered after, 7 reproduced

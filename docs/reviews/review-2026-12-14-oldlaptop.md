@@ -17,6 +17,7 @@ For Samuel. Short bullets. Kept current; the state now is first, then each part 
   - New branch `wip/c910-research-land-no8`, head `7dacb8e89`. It differs from the old head by C910-8's own diff and nothing else.
   - Gated on the head: 450 tests passed, 6 skipped; the freeze check 0.
   - Chain 900 takes C910-9 to C910-16 tonight if it reads the rows before 22:00 UTC, else at its next landing. C910-8 still waits for your decision (question below).
+  - **What leaving C910-8 out costs, measured (21:27 UTC):** of 100 questions asked again on the new cut, one changes. "The average real-time price at ERCOT's South hub in the solar hours of 2025, against the evening hours" is answered with the whole year's mean, the hours dropped without a word. Main does the same today. With C910-8 it is refused.
 - **What chain 900 was first asked to land after 22:30 UTC:** `wip/c910-research-land`, fifteen commits, head `87724ba06`. Each row can land without the later ones, but for C910-10, which needs C910-12 with it. On its tree: 414 tests passed, 4 skipped; the freeze check 0. One row, C910-8, changes what reaches the planner on the data machine and can be left out.
 - **Five questions for you** are below; none blocks anything.
 - **Not done:** the flat load's tons at EPA AVERT's marginal rate (its table was still in no archive at 14:55 UTC); nine of chain 840's questions whose tables are not on this laptop; no Stata file has ever been run.
