@@ -15,12 +15,16 @@ Short bullets, newest first. Times UTC. Model spend: USD 0. Progress, one line a
 - **E, large-load waits:** Ontario followed (Canada, internal). Texas's history, Oncor's queue by quarter, PG&E's
   pipeline by stage (internal). The four queues already followed brought current (13:28). No other public list of
   load requests found. Continuing.
-- **Landing now:** `task/c900-land-2`, window 905's row C905-1 (Thesis Builder's fit check, code only) with these
-  notes. The two thesis method notes wait for 20 December (row AF12).
+- **Landed 13:37:** C905-1 with these notes. **Next landings:** C915-1 after 16:15 UTC; Part C, C910-1, C910-4 and
+  C910-2 after 22:30 UTC.
 - **For your decision:** the branch `wip/c900-notes` (12:36 below).
 
 ## Newest first
 
+- **13:41 Landed: C905-1 and this window's notes (`6173ffb67`).** Window 905's fit check for Thesis
+  Builder (code and tests only), the demo sheet's Grid reload note, Part D's check of twelve months, and Part E's
+  reads. Snapshot before and after: 29 pages, 0 differences, as expected. Thesis Builder's two method notes wait for
+  20 December (row AF12): a reviewer can open their pages.
 - **13:36 The other windows' rows, and when each lands.** C905-1 (Thesis Builder's fit check) is in
   the landing now. C915-1 (the private data package) lands after 16:15 UTC: 185 of its tests pass here, and its new
   method note `/data/methods/private_data` is linked from no page a reviewer opens (checked on a local build). Its
