@@ -1,8 +1,0 @@
-# FIXTURE made up for the tests of erw.private (package/tests): invented numbers, not data, not a real bill.
-period_start,period_end,kwh,amount_usd
-2026-01-15,2026-02-13,900,135.00
-2026-02-14,2026-03-15,820,127.10
-2026-03-16,2026-04-14,700,112.00
-2026-04-15,2026-05-14,760,121.60
-2026-05-15,2026-06-13,1040,171.60
-2026-06-14,2026-07-14,1380,234.60

@@ -1,4 +1,0 @@
-# FIXTURE made up for the tests of erw.private (package/tests): invented things, not data.
-entity_id,entity_type,name,geo,capacity_mw,status,source
-mine:plant_1,plant,Fixture plant one,US-TX,12.5,operating,mine:asset_list
-mine:plant_2,plant,Fixture plant two,US-TX,40,planned,mine:asset_list

@@ -1,9 +1,0 @@
-# FIXTURE made up for the tests of erw.private (package/tests): invented numbers, not data, not a real rate plan.
-term,value,unit,from
-energy_rate_peak,32,cents/kWh,2026-01-01
-energy_rate_offpeak,0.12,USD/kWh,2026-01-01
-demand_charge,0,USD/kW-month,2026-01-01
-fixed_charge,10,USD/month,2026-01-01
-peak_start_hour,16,hour,2026-01-01
-peak_end_hour,21,hour,2026-01-01
-peak_days_per_month,30,days,2026-01-01
