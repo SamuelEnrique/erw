@@ -255,6 +255,28 @@ Two of those not answered were held by a card already and kept from the question
 
 The count to carry: on thirty new decision questions, with no model, main's engine gives the question asked 6 times of 24 and a neighbouring answer 4 times; the branch gives the question asked 21 times of 24 and, after its own mends, no neighbouring answer on these thirty. The four twenties say that a fifth set of questions would find some.
 
+## A third thirty, with nothing built for it (16:18 UTC): the figure to quote
+
+By 16:00 UTC the second thirty had been built for as the first had. A third thirty of new questions in the same four voices was written before any table was opened for them and committed before any was asked (`docs/state/c910/thirty_c_c910.json`, `f77d8d7a3`). Read against the tables: 24 the warehouse's tables could answer and 6 it must refuse (a forward price; NYISO; a load's wait in Georgia; reactor restarts; batteries in every US queue, which needs the rows of grids held under a license the ERW does not have; and ERCOT's curtailment, which no table holds).
+
+| Of the 24 the tables could answer, at first asking | Main's engine (`thirty_c_main.txt`) | The branch (`thirty_c_results.txt`) |
+|---|---:|---:|
+| Answered, the question asked | 13 | 17 |
+| Answered with a neighbouring answer | 1 | 1 |
+| Answered with the figure asked in the second paragraph | 0 | 1 |
+| Refused by name though the tables hold it | 4 | 4 |
+| Refused by name, rightly: fewer than five battery projects reached operation in SPP in 2021 to 2025 | 1 | 1 |
+| Taken by no written answer | 5 | 0 |
+| Of the 6 it must refuse: answered | 0 | 0 |
+
+- **The neighbouring answer is main's and the branch's alike:** "Which three states have the most solar generating capacity operating?" was given the country's total by the generator card, an answer older than this chain. Not taken now.
+- **The figure in the second paragraph:** a 4-hour battery's twelve months "in total" was led by its lowest and highest month. The sum now leads: USD 81,402 per MW over the twelve months to September 2026 at ERCOT's hub average, modeled with perfect foresight.
+- **One of the four refusals was false:** "What did ECRS pay on average in ERCOT's day-ahead market in 2024?" was refused because 2023, the year the answer sets beside it, is held from 10 June only. The question named one year. It is now given alone: USD 8.23 per MW per hour, and the card says why no year stands beside it.
+- **The other three refusals stand:** wind in Oklahoma against Kansas (the generator card sets technologies side by side, not states); ERCOT's hub average in 2025 against 2024 (the answer reads one year); and a load's tons at the marginal rate (EPA AVERT's table was registered today and is not read).
+- Both new figures were recomputed by hand (`docs/state/c910/modules/third_thirty/handcheck.txt` on `wip/c910-research`); `tests/test_session23023_research_third_thirty.py`, 8 tests. After the mends the branch answers 19 of the 24, each as asked.
+
+The count to carry is the first asking, not the count after mending: on thirty new decision questions that nothing was built for, with no model, main's engine answers 13 of 24 as asked and gives 1 of its 14 answers to another question; the branch answers 17 of 24 as asked and gives 2 of its 19 answers to another question, or with the asked figure below the first sentence. The day's work moved the first number from 13 to 17. It did not make an answer safe to trust unread.
+
 ## A fourth twenty, for the answers on main (14:34 UTC), and what they caught
 
 The first three twenties were aimed at this chain's answers. The fourth (`docs/state/c910/twenty_d_c910.json`, `270036813`, written and committed before any was asked) put a condition, a measure or a place beside the question of an answer older than this chain, in the four personas' words. Main's own engine was asked the same twenty and gave the same thirteen answers and numbers (`docs/state/c910/twenty_d_main.json`).
