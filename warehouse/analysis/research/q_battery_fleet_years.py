@@ -59,8 +59,10 @@ def read_question(question):
     if " outside " in q or " not in " in q:
         raise NoData("this answer reads the United States or one grid's balancing area, not what lies outside one")
     if any(w in q for w in ADDED):
+        # chain 910 (session 23045, the sixth thirty's hd01): the refusal names the answer that is held for one year of first operation
         raise NoData("this answer gives the MW operating at each year's end, not what was added or retired in a year; the change between two "
-                     "year-ends is net of retirements")
+                     "year-ends is net of retirements. Held, for one year named: the battery generators that began operating in that year and "
+                     "still operate (\"How many MW of battery storage that began operating in 2025 were operating in the United States?\")")
     if re.search(r"\b(mwh|gwh|energy capacity|duration|hours of storage)\b", q):
         raise NoData("this answer gives nameplate MW at each year's end; the MWh at each year's end is in storage_buildout_monthly "
                      "(battery_operating_mwh) but is not given here")

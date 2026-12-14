@@ -71,6 +71,13 @@ NOT_HELD_RE = [
                 r"\b(?:ercot|texas)(?: s)?(?: (?:wind|solar|renewable|renewables|and|or))* curtail\w*"),
      "no curtailment figure is held for ERCOT (ERCOT publishes no figure of the wind or solar it curtailed that the warehouse holds); curtailment "
      "is held for CAISO and the Southwest Power Pool"),
+    # chain 910 (session 23045, the sixth thirty's hb01; the fifth twenty's e10 kept the monthly battery answer away from it and named nothing)
+    (re.compile(r"\bbatter\w*\b[a-z0-9 ,%-]{0,90}\b(?:arbitrage (?:alone|only)|energy arbitrage|(?:from|on) arbitrage|energy (?:alone|only)|"
+                r"(?:no|without) ancillary)\b|"
+                r"\b(?:arbitrage (?:alone|only)|energy arbitrage|energy[- ]only)\b[a-z0-9 ,%-]{0,90}\bbatter\w*"),
+     "what a battery would earn from energy arbitrage alone is not modeled: the ERW's battery revenue model sets energy and ancillary services "
+     "together hour by hour (battery_stack_monthly), and the energy part of that total is not what a battery trading energy alone would earn; "
+     "held: the modeled total per MW by month, for ERCOT and CAISO"),
 ]
 
 # a place a module may not cover: the states, some cities and the grids
