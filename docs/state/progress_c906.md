@@ -1,0 +1,55 @@
+# Chain 906 (lab-desktop, window 2): progress, one line a step
+
+Energy Research Warehouse (ERW). Sessions 22100 to 22999 (each checked free on origin/main and every branch first).
+Started 21:09 UTC on 14 December 2026. Model spend: USD 0 (no model API called). Folder `erw-w2` and worktrees beside
+it; nothing checked out, pulled or edited in `erw`. This window lands nothing: its rows go to
+`docs/state/landing_request_window1.md` for chain 900. For Samuel in short bullets:
+`docs/reviews/review-2026-12-14-window2-private.md`.
+
+The branch: `wip/c915-private-data`, taken over from the personal laptop (chain 915, off), worked in the sparse
+worktree `erw-w2-c906`.
+
+## Steps (times UTC)
+
+- 21:09 Session 22100. Read the chain's rules (840, 820, 800), the laptop's note
+  `docs/state/note_2026-12-14_portable_c915.md`, row C915-1 on the branch and on main, and window 1's finding of 18:56
+  (`docs/reviews/review-2026-12-14-window1.md`). Sessions 22100 to 22105 checked free. Drive C: 7.6 GB free.
+- 21:12 No WSL and no container on this machine (`wsl.exe` says it is not installed; no docker, no podman). The
+  package's tests cannot run on Linux here: the row asks chain 900's gate to run them.
+- 21:15 The gate's job log read (run 49361650288, job 151910105679, Python 3.12.16 on Linux): the test fails at its
+  first try, a `ctypes` function found before the seal and called inside it.
+- 21:17 Cause found in CPython's own source (`Modules/_ctypes/callproc.c`, branches 3.12, 3.13, 3.14): on Python 3.12
+  and 3.13 a call of a foreign function raises no audit event (`ctypes.call_function` is raised there only by
+  `_ctypes.call_function`, a function kept for debugging); Python 3.14 raises it on every call. The laptop ran 3.14,
+  the gate 3.12. The hole is the version's, on every system, not Linux's.
+- 21:19 Two more of its kind in the same source: `_posixsubprocess.fork_exec` (how `multiprocessing` starts a process
+  by its spawn and forkserver methods on Linux and macOS, and its resource tracker) raises no event on 3.12 and 3.13
+  and an event the seal did not list on 3.14; and `os.open` with `dir_fd` raises an `open` event that does not carry
+  the `dir_fd`.
+- 21:21 Python 3.12.10 unpacked from python.org's NuGet package into the session's scratch folder (no install), with
+  pandas 2.3.3, numpy 2.5.5, pytest 9.2.0 in a venv there. The gate's failure reproduced on Windows on 3.12: the nine
+  package files, 1 failed (the same test), 407 passed, 18 skipped.
+- 21:31 Session 22101, the seal (`package/src/erw/private/seal.py`). On Python 3.12 and 3.13 every class of ctypes
+  function gets a call that refuses while a seal is open, and ctypes' base names a refusing class so that a class made
+  inside the seal refuses too; all put back when it closes. Loading ctypes for the first time inside a seal is refused.
+  `_posixsubprocess.fork_exec` refused (an event on 3.14, a replaced name on 3.12 and 3.13). A name given with a
+  folder held open (`dir_fd`) judged in that folder; a bare name given to `os.open` for writing refused where `dir_fd`
+  exists; a file's mode, owner, times, size or attributes changed through a number judged by where its file is
+  (refused where the system cannot say); `fcntl.ioctl` refused.
+- 21:31 The tests: the write sweep 93 to 129 ways (ctypes four ways, each start method of multiprocessing,
+  `os.posix_spawn`, a fork, `os.spawnv`, ten `dir_fd` ways, five through a number held open to read, xattr, chown,
+  ioctl); the network sweep 41 to 45 (unix sockets, a socket pair); five tests in the seal file. Against the old seal
+  on Python 3.12 the four ctypes ways of the sweep fail: a kernel32 call wrote a file outside the workspace.
+  Committed `136e31700`, pushed.
+- 21:35 A sweep of CPython's own audit events, 3.12 against 3.13 and 3.14, from the three branches' source
+  (`runs/c906/audit_events_by_version.py`, its output beside it, ignored): the events and call sites that differ.
+  Version gaps: ctypes' call (closed above), `_posixsubprocess.fork_exec` (closed above), readline's history (already
+  refused), and on 3.14 `sys.remote_exec`, which the seal did not list: on this machine a Python started before
+  the seal, asked by it, wrote a file. Now refused, with a test (fails on the old seal on 3.14). The rest are
+  Windows' named events and mutexes (memory of the same machine; the note now names them), sleeps and threads.
+- 21:37 Lost and remade: adding `site` to the worktree's sparse checkout removed the ignored folder `runs/c906` (two
+  scripts and the first logs). The audit script was written again; `runs` is now in the sparse set.
+- 21:39 The method note `docs/methods/private_data.md`, sections 6 and 7, brought to the seal. The nine package
+  files: Python 3.12.10 425 passed, 66 skipped; Python 3.14.7 437 passed, 54 skipped (exit 0 both). The gate's own
+  `tests.test_session24003_private` on 3.12 OK; with the six modules that read every method note (12210, 12213,
+  142, 147, 158, 160) on 3.14: 236 tests OK, 1 skipped.

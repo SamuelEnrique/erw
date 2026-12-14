@@ -173,6 +173,209 @@ def test_inside_a_seal_no_library_is_called_past_the_interpreter(tmp_path):
     assert found_before() == 1   # the seal is off again: the same call goes through
 
 
+def test_where_a_ctypes_call_raises_no_event_every_class_of_function_refuses_and_is_put_back(tmp_path, monkeypatch):
+    """Chain 906 (session 22101). The gate's first run on Linux (Python 3.12.16, 14 December 2026) failed the test
+    above: a ctypes function found before the seal was called inside it. On Python 3.12 and 3.13 a call of a ctypes
+    function raises no audit event (Python 3.14 raises ctypes.call_function on every call), so there the seal gives
+    every class of ctypes function a call that refuses. This test takes that way on every Python, 3.14 included, so
+    that a machine on either can see it work: a function found before the seal, a prototype made before it, one made
+    inside it and a class written inside it, each at an address taken before the seal; then everything is put back."""
+    import ctypes
+    import _ctypes
+    from erw.private import seal as seal_module
+
+    monkeypatch.setattr(seal_module, "_CALLS_RAISE_AN_EVENT", False)
+    ws = Workspace.create(tmp_path / "ws")
+    found_before = ctypes.pythonapi.Py_IsInitialized
+    address = ctypes.cast(found_before, ctypes.c_void_p).value
+    made_before = ctypes.CFUNCTYPE(ctypes.c_int)
+    real_base = _ctypes.CFuncPtr
+    with sealed(ws.root):
+        assert ctypes._CFuncPtr is not real_base and _ctypes.CFuncPtr is not real_base
+        with pytest.raises(PrivateRunLeak, match="outside the interpreter"):
+            found_before()
+        with pytest.raises(PrivateRunLeak, match="outside the interpreter"):
+            made_before(address)()
+        made_inside = ctypes.CFUNCTYPE(ctypes.c_ushort, ctypes.c_ushort, ctypes.c_ushort, ctypes.c_ushort)
+        with pytest.raises(PrivateRunLeak, match="outside the interpreter"):
+            made_inside(address)(0, 0, 0)
+
+        class Written(ctypes._CFuncPtr):
+            _flags_ = made_before._flags_
+            _restype_ = ctypes.c_int
+
+        with pytest.raises(PrivateRunLeak, match="outside the interpreter"):
+            Written(address)()
+        with pytest.raises(PrivateRunLeak, match="outside the interpreter"):
+            ctypes.cast(found_before, ctypes.c_void_p)
+    # put back: the names name ctypes' own base again, no class made before the seal keeps the refusing call, and
+    # every function goes through, the two classes made inside the seal included
+    assert ctypes._CFuncPtr is real_base and _ctypes.CFuncPtr is real_base
+    stack = [real_base]
+    while stack:
+        for cls in stack.pop().__subclasses__():
+            stack.append(cls)
+            if not issubclass(cls, seal_module._ctypes_held["shut"]):
+                assert cls.__dict__.get("__call__") is not seal_module._foreign_call, cls
+    assert found_before() == 1 and made_before(address)() == 1
+    assert made_inside(address)(0, 0, 0) == 1 and Written(address)() == 1
+
+
+def test_ctypes_loaded_for_the_first_time_inside_a_seal_is_refused(tmp_path):
+    """Chain 906: on Python 3.12 and 3.13 a class of function made while ctypes loads inside a seal would not be one
+    the seal had shut, so loading it there is refused, on every Python (on Linux its load already asks for a library
+    and was stopped; on Windows it was not). Tried in a fresh interpreter, with the seal's file loaded alone: pandas,
+    which this process has loaded, loads ctypes with it."""
+    script = tmp_path / "load_ctypes_inside.py"
+    ws = tmp_path / "ws"
+    ws.mkdir()
+    script.write_text(
+        "import importlib.util, sys\n"
+        "spec = importlib.util.spec_from_file_location('seal_alone', sys.argv[1])\n"
+        "seal = importlib.util.module_from_spec(spec)\n"
+        "spec.loader.exec_module(seal)\n"
+        "if '_ctypes' in sys.modules:\n"
+        "    print('loaded before'); raise SystemExit(0)\n"
+        "try:\n"
+        "    with seal.sealed(sys.argv[2]):\n"
+        "        import ctypes\n"
+        "    print('went through')\n"
+        "except seal.PrivateRunLeak as stop:\n"
+        "    print('stopped', '_ctypes' in sys.modules, 'load ctypes' in str(stop))\n", encoding="utf-8")
+    r = subprocess.run([sys.executable, "-I", str(script), str(PACKAGE / "seal.py"), str(ws)],
+                       capture_output=True, text=True, timeout=120)
+    assert r.returncode == 0, r.stderr
+    if r.stdout.strip() == "loaded before":
+        pytest.skip("this interpreter loads ctypes at its start")
+    assert r.stdout.strip() == "stopped False True", r.stdout + r.stderr
+    assert list(ws.iterdir()) == []
+
+
+@pytest.mark.skipif(not hasattr(sys, "remote_exec"), reason="sys.remote_exec is Python 3.14's")
+def test_inside_a_seal_no_other_python_is_made_to_run_a_script(tmp_path):
+    """Chain 906, found comparing the audit events of CPython 3.12 and 3.14: since 3.14 sys.remote_exec asks another
+    Python process of the machine, one already running, to run a script, and that process is outside the seal. A
+    child started before the seal is asked inside it (stopped) and after it (it writes the file, so the try is real)."""
+    ws = Workspace.create(tmp_path / "ws")
+    out = tmp_path / "out"
+    out.mkdir()
+    made = out / "made_by_another_python.txt"
+    script = tmp_path / "script.py"
+    script.write_text(f"open({str(made)!r}, 'w').write('made up')\n", encoding="utf-8")
+    python = getattr(sys, "_base_executable", None) or sys.executable   # a venv's python.exe on Windows is a launcher
+    child = subprocess.Popen([python, "-c", "import time\nfor _ in range(600): time.sleep(0.05)"])
+    try:
+        import time
+        time.sleep(1.0)
+        with sealed(ws.root):
+            with pytest.raises(PrivateRunLeak, match="start another program"):
+                sys.remote_exec(child.pid, str(script))
+        time.sleep(1.0)
+        assert not made.exists()
+        try:
+            sys.remote_exec(child.pid, str(script))
+        except (RuntimeError, OSError, PermissionError) as exc:   # this system will not let one process ask another
+            pytest.skip(f"sys.remote_exec is refused here with no seal ({type(exc).__name__}: {exc})")
+        for _ in range(100):
+            if made.exists():
+                break
+            time.sleep(0.05)
+        assert made.exists(), "the child did not run the script even with no seal: the try is not a real one"
+    finally:
+        child.kill()
+        child.wait()
+
+
+@pytest.mark.parametrize("method", ["spawn", "forkserver", "fork"])
+def test_inside_a_seal_no_process_is_started_by_any_method_of_multiprocessing(tmp_path, method):
+    """Chain 906: on Linux and macOS the spawn and forkserver methods, and multiprocessing's resource tracker, start a
+    program through _posixsubprocess.fork_exec, past subprocess. On Python 3.12 and 3.13 that call raises no audit
+    event (CPython's Modules/_posixsubprocess.c), and the seal did not list the one 3.14 raises. The fork method is
+    os.fork. Each is stopped, and once the seal is closed the spawn method starts a process (so the try is real)."""
+    if method not in multiprocessing.get_all_start_methods():
+        pytest.skip(f"{method} is not a start method on this system")
+    ws = Workspace.create(tmp_path / "ws")
+    context = multiprocessing.get_context(method)
+    with sealed(ws.root):
+        with pytest.raises(PrivateRunLeak, match="start another program|fork_exec|reach the network"):
+            context.Process(target=int).start()
+    if method == "spawn":
+        p = context.Process(target=int)
+        p.start()
+        p.join(60)
+        assert p.exitcode == 0
+
+
+def test_a_name_given_with_a_folder_held_open_is_judged_in_that_folder(tmp_path, monkeypatch):
+    """Chain 906, found reading CPython's Modules/posixmodule.c after the gate's first Linux run: on Linux and macOS a
+    name may be given relative to a folder held open by a number (dir_fd), and the seal judged every relative name from
+    the current folder. With the current folder in the workspace, a name given with a folder outside it held open went
+    through. And a file held open only to read could have its mode, owner, times or attributes changed through its
+    number. The events are given to the hook here by hand, with where each number points made up for the test, so
+    that every system runs this; the sweep tries the real calls on Linux and macOS."""
+    from erw.private import seal as seal_module
+
+    ws = Workspace.create(tmp_path / "ws")
+    out = tmp_path / "out"
+    out.mkdir()
+    (out / "victim.txt").write_text("made up\n", encoding="utf-8")
+    points = {5: str(out), 6: ws.root, 8: str(out / "victim.txt"), 9: os.path.join(ws.root, "mine.txt")}
+    monkeypatch.setattr(seal_module, "_descriptor_path", lambda fd: points.get(fd))
+    monkeypatch.setattr(seal_module, "_HAS_DIR_FD", True)
+    monkeypatch.chdir(ws.root)
+    inside = os.path.join(ws.root, "a.txt")
+    by_folder = [("os.mkdir", ("x", 0o777, "F")), ("os.rmdir", ("x", "F")), ("os.remove", ("x", "F")),
+                 ("os.rename", (inside, "x", -1, "F")), ("os.link", (inside, "x", -1, "F")),
+                 ("os.symlink", (inside, "x", "F")), ("os.utime", ("x", None, None, "F")),
+                 ("os.chmod", ("x", 0o444, "F")), ("os.chown", ("x", 0, 0, "F")), ("shutil.rmtree", ("x", "F"))]
+    by_number = [("os.chmod", ("N", 0o444, -1)), ("os.chown", ("N", 0, 0, -1)), ("os.utime", ("N", None, None, -1)),
+                 ("os.truncate", ("N", 0)), ("os.setxattr", ("N", "user.x", b"x", 0)),
+                 ("os.removexattr", ("N", "user.x"))]
+
+    def given(args, mark, value):
+        return tuple(value if a == mark else a for a in args)
+
+    with sealed(ws.root):
+        for event, args in by_folder:
+            with pytest.raises(PrivateRunLeak, match="write outside"):
+                seal_module._hook(event, given(args, "F", 5))        # out, held open
+            with pytest.raises(PrivateRunLeak, match="write outside"):
+                seal_module._hook(event, given(args, "F", 7))        # a number this system cannot place
+            seal_module._hook(event, given(args, "F", 6))            # the workspace, held open: passes
+            seal_module._hook(event, given(args, "F", -1))           # no folder: the current one, the workspace
+        for event, args in by_number:
+            with pytest.raises(PrivateRunLeak, match="write outside"):
+                seal_module._hook(event, given(args, "N", 8))        # a file outside, held open to read
+            with pytest.raises(PrivateRunLeak, match="write outside"):
+                seal_module._hook(event, given(args, "N", 7))
+            seal_module._hook(event, given(args, "N", 9))            # a file of the workspace: passes
+        # os.open's own event carries no dir_fd (mode None): a bare name written is refused where dir_fd exists; the
+        # built-in open's (a mode) has none, and is judged from the current folder; a full path is judged as itself
+        with pytest.raises(PrivateRunLeak, match="write outside"):
+            seal_module._hook("open", ("x.txt", None, os.O_WRONLY | os.O_CREAT))
+        seal_module._hook("open", ("x.txt", "w", os.O_WRONLY | os.O_CREAT))
+        seal_module._hook("open", (inside, None, os.O_WRONLY | os.O_CREAT))
+        seal_module._hook("open", ("x.txt", None, os.O_RDONLY))     # a read
+        seal_module._hook("open", (8, "w", 0))                      # a number opened again as a file: as before
+        monkeypatch.setattr(seal_module, "_HAS_DIR_FD", False)     # Windows: no dir_fd, the current folder
+        seal_module._hook("open", ("x.txt", None, os.O_WRONLY | os.O_CREAT))
+    assert sorted(p.name for p in out.iterdir()) == ["victim.txt"]
+
+
+@pytest.mark.skipif(not sys.platform.startswith("linux"), reason="/proc/self/fd is Linux's")
+def test_on_linux_a_number_is_placed_by_proc(tmp_path):
+    from erw.private import seal as seal_module
+
+    folder = os.open(tmp_path, os.O_RDONLY)
+    r, w = os.pipe()
+    try:
+        assert seal_module._descriptor_path(folder) == os.path.realpath(tmp_path)
+        assert seal_module._descriptor_path(r) is None and seal_module._descriptor_path(99999) is None
+    finally:
+        for fd in (folder, r, w):
+            os.close(fd)
+
+
 @pytest.mark.skipif(sys.platform != "win32", reason="the registry is Windows'")
 def test_inside_a_seal_nothing_is_written_to_the_registry(tmp_path):
     import winreg

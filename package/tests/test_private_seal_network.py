@@ -195,6 +195,21 @@ def ways(e):
         if not webbrowser.open(url):       # False: this system has no browser to open (the gate's Linux has none)
             raise NotImplementedError("no browser on this system")
 
+    def unix(make):
+        """Chain 906: a socket by a name on disk (Linux and macOS); the name is made up and nothing listens there."""
+        def call():
+            if sys.platform == "win32":
+                raise NotImplementedError("not on Windows")
+            return make()
+        return call
+
+    def unix_connects():
+        s = socket.socket(socket.AF_UNIX, socket.SOCK_STREAM)
+        try:
+            s.connect("/made/up/erw_private_socket")
+        finally:
+            s.close()
+
     return {
         "socket.create_connection": (lambda: socket.create_connection(here, timeout=1).close(), "tcp"),
         "a new socket connects": (new_socket_connects, "tcp"),
@@ -246,6 +261,14 @@ def ways(e):
         # never carried out with no seal: each would open a program
         "webbrowser.open": (browser, None),
         "os.startfile of an address": (lambda: os.startfile(url), None),
+        # chain 906, tried inside a seal only: a socket by a name on disk, which the system log and the forkserver of
+        # multiprocessing use on Linux, and a pair of sockets (each is a socket made, which the seal stops)
+        "a unix socket connects": (unix(unix_connects), None),
+        "logging.handlers.SysLogHandler to the system's log socket": (
+            unix(lambda: logging.handlers.SysLogHandler(address="/dev/log").close()), None),
+        "multiprocessing.connection.Client by a unix name": (
+            unix(lambda: Client("/made/up/erw_private_socket", family="AF_UNIX").close()), None),
+        "socket.socketpair": (lambda: [s.close() for s in socket.socketpair()], None),
     }
 
 
@@ -264,9 +287,22 @@ NOT_HERE = ((AttributeError, ImportError, ModuleNotFoundError, NotImplementedErr
 
 
 def test_the_sweep_is_long_and_holds_the_two_things_that_were_found():
-    assert len(NAMES) >= 40 and len(CARRIED_OUT) >= 32
+    assert len(NAMES) >= 44 and len(CARRIED_OUT) >= 32
     assert "asyncio on a loop made before the seal" in NAMES and "logging.handlers.SocketHandler" in NAMES
+    assert "a unix socket connects" in NAMES and "socket.socketpair" in NAMES
     assert not issubclass(PrivateRunLeak, Exception) and issubclass(PrivateRunLeak, BaseException)
+
+
+def test_what_the_seal_does_not_stop_on_the_network_is_said():
+    """A connection opened before the seal and kept open can still carry bytes: the hook sees a socket made,
+    connected, bound and sent to an address, not each later send on a connection already made. The method note says
+    so, and this test fails if it stops saying so. (The command line opens a run in a process of its own, which holds
+    no connection.)"""
+    note = Path(__file__).resolve().parents[2] / "docs" / "methods" / "private_data.md"
+    if not note.is_file():
+        pytest.skip("the method note is not in this checkout")
+    text = note.read_text(encoding="utf-8")
+    assert "A connection opened before the seal and kept open could still carry bytes" in text
 
 
 # a loop whose making a seal stopped half way (asyncio.run) is thrown away by Python later, with a complaint of its

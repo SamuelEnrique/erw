@@ -16,7 +16,12 @@ While a seal is open Python also writes no bytecode files, since those would lan
 workspace.
 
 While a seal is open a call into a library through ctypes is stopped too (a run makes none), and so is a write to
-the Windows registry or to the system log: each is a way out of the workspace that is not a file.
+the Windows registry, to the system log or through a device's control call: each is a way out of the workspace that
+is not a file.
+
+On Python 3.12 and 3.13 the interpreter raises no audit event when a ctypes function is called (Python 3.14 does), so
+there the seal gives every class of ctypes function a call that refuses while it is open (found on 14 December 2026
+by the gate's run on Python 3.12 on Linux, after the laptop's runs on 3.14 had passed: see _CALLS_RAISE_AN_EVENT).
 
 What the seal is not: a sandbox. It stops what Python code does through the interpreter (this package, pandas, the
 standard library, ctypes). Code written to get around it (a C extension that calls the operating system itself) is
@@ -66,13 +71,23 @@ PROCESS_EVENTS = frozenset({
     "subprocess.Popen", "os.system", "os.exec", "os.posix_spawn", "os.spawn", "os.startfile", "os.startfile/2",
     "os.fork", "os.forkpty", "pty.spawn",
     "_winapi.CreateProcess",  # how multiprocessing starts a process on Windows, without subprocess
+    # how multiprocessing starts a process on Linux and macOS by its spawn and forkserver methods, and its resource
+    # tracker, without subprocess. Raised since Python 3.14; on 3.12 and 3.13 the call raises no event and is in
+    # PAST_THE_HOOK (found on 14 December 2026 in CPython's Modules/_posixsubprocess.c, after the gate's ctypes find)
+    "_posixsubprocess.fork_exec",
+    # Python 3.14: another Python process of the machine made to run a script (found on 14 December 2026 comparing
+    # the audit events of CPython 3.12 and 3.14: on this machine a child process wrote a file when asked this way)
+    "sys.remote_exec",
 })
-# a call into a library past the interpreter: what it does there the hook cannot see, so it is not made at all
+# a call into a library past the interpreter: what it does there the hook cannot see, so it is not made at all.
+# ctypes.call_function is raised on every call of a ctypes function since Python 3.14 only: see _CALLS_RAISE_AN_EVENT
 FOREIGN_EVENTS = frozenset({"ctypes.dlopen", "ctypes.dlsym", "ctypes.dlsym/handle", "ctypes.call_function"})
-# a write that is not a file's: the registry of Windows, the system log
+# a write that is not a file's: the registry of Windows, the system log, and a device's control call (fcntl.ioctl:
+# on Linux one can change a file's flags through a descriptor open only to read, or type into the terminal the run
+# was started from, which the shell then runs; a private run makes none)
 ELSEWHERE_EVENTS = frozenset({
     "winreg.CreateKey", "winreg.DeleteKey", "winreg.DeleteValue", "winreg.SetValue", "winreg.SaveKey",
-    "winreg.LoadKey", "syslog.syslog", "syslog.openlog",
+    "winreg.LoadKey", "syslog.syslog", "syslog.openlog", "fcntl.ioctl",
 })
 # the events that change the disk, with the positions of the paths each one names
 # a database writes where its own statements say (ATTACH DATABASE, VACUUM INTO, a backup), which the hook cannot
@@ -86,11 +101,14 @@ DATABASE_EVENTS = frozenset({"sqlite3.connect", "sqlite3.connect/handle", "sqlit
 #     hook: ConnectPipe raised no event.
 #   dbm and its C modules make a database file where they are told; a private run opens no database.
 #   os.mkfifo and os.mknod make a node on disk; readline writes its history to a path.
+#   _posixsubprocess.fork_exec starts a program (Linux and macOS): multiprocessing's spawn and forkserver methods and
+#     its resource tracker call it without subprocess, and on Python 3.12 and 3.13 it raises no event.
 PAST_THE_HOOK = (
     ("_overlapped", ("ConnectPipe", "WSAConnect", "BindLocal")),
     ("dbm", ("open",)), ("dbm.gnu", ("open",)), ("dbm.ndbm", ("open",)), ("_gdbm", ("open",)), ("_dbm", ("open",)),
     ("os", ("mkfifo", "mknod")), ("posix", ("mkfifo", "mknod")),
     ("readline", ("write_history_file", "append_history_file")),
+    ("_posixsubprocess", ("fork_exec",)),
 )
 # _overlapped.Overlapped is the object of one Windows operation that ends later. While a seal is open it may read
 # and be asked how it ended, and nothing else: its other operations connect a socket made before the seal to an
@@ -114,8 +132,38 @@ PATH_EVENTS = {
     # past open(): found on 14 December 2026, when both copied a file out of a sealed workspace
     "_winapi.CopyFile2": (1,),
 }
+# Of the events above, those whose arguments also carry a folder held open (dir_fd, on Linux and macOS) that a relative
+# path is relative to: {event: {position of a path: position of its dir_fd}}; -1 or None is the current folder. Found
+# on 14 December 2026 reading CPython's Modules/posixmodule.c: the seal judged every relative path from the current
+# folder, so with the current folder in the workspace a name given with a folder held open outside went through.
+DIR_FD = {"os.mkdir": {0: 2}, "os.rmdir": {0: 1}, "os.remove": {0: 1}, "os.rename": {0: 2, 1: 3},
+          "os.link": {0: 2, 1: 3}, "os.symlink": {1: 2}, "os.chmod": {0: 2}, "os.chown": {0: 3}, "os.utime": {0: 3},
+          "shutil.rmtree": {0: 1}}
+# os.open's own event (open, with no mode) does not carry its dir_fd: on a system that has one, a relative path given
+# to os.open for writing is refused inside a seal, since the hook cannot know what it is relative to. The built-in
+# open has no dir_fd, and its relative paths are judged from the current folder as before.
+_HAS_DIR_FD = os.open in os.supports_dir_fd
+# The events that change a file's mode, owner, times, size or attributes and may name it by a descriptor (os.chmod of
+# a descriptor is fchmod). A file held open only to read can be changed this way, so here a descriptor is judged by
+# where its file is, and refused where this system cannot say (found on 14 December 2026 with the dir_fd above).
+BY_DESCRIPTOR = frozenset({"os.chmod", "os.chown", "os.utime", "os.truncate", "os.setxattr", "os.removexattr"})
 _GENERIC_WRITE = 0x40000000 | 0x10000000   # GENERIC_WRITE, GENERIC_ALL: _winapi.CreateFile's desired access
 _WRITE_FLAGS = os.O_WRONLY | os.O_RDWR | os.O_APPEND | os.O_CREAT | os.O_TRUNC
+
+# A call of a ctypes function. Python 3.14 raises ctypes.call_function on every such call (in _ctypes_callproc).
+# Python 3.12 and 3.13 raise it only from _ctypes.call_function, a function kept for debugging, and not when a
+# function is called: there a function found before a seal was called inside it, on Linux and on Windows alike (found
+# on 14 December 2026 by the gate's run on Python 3.12; CPython's Modules/_ctypes/callproc.c, branches 3.12 to 3.14).
+# Where calls raise no event, while a seal is open every class of ctypes function in the process (each a subclass of
+# _ctypes.CFuncPtr; that base itself makes none) gets a __call__ that refuses, and the names ctypes._CFuncPtr and
+# _ctypes.CFuncPtr name a subclass whose call refuses while a seal is open, so that a class made inside the seal by
+# ctypes (CFUNCTYPE, WINFUNCTYPE, PYFUNCTYPE, a library's own class) or written there on either name refuses too.
+# Not stopped: a class written inside a seal on a reference to _ctypes.CFuncPtr taken before it, applied to an address
+# taken before it; code written to get around the seal, as a C extension is. On every Python, loading ctypes for the
+# first time inside a seal is refused (its import event): a private run calls none.
+_CALLS_RAISE_AN_EVENT = sys.version_info >= (3, 14)
+_ABSENT = object()   # what a class held as its own __call__ when it held none
+_ctypes_held = {"real": None, "call": None, "shut": None}
 
 _state = {"root": None, "installed": False}
 _busy = threading.local()   # set while this thread resolves a path: those calls raise audit events of their own
@@ -125,20 +173,65 @@ def _real(path) -> str:
     return os.path.normcase(os.path.realpath(os.fspath(path)))
 
 
-def _inside(path, root: str) -> bool:
-    """Whether a path the hook was handed lies in the workspace. A file descriptor (a number) is a file already
-    open, which the hook saw when it was opened."""
+def _under(text: str, root: str) -> bool:
+    real = _real(text)
+    return real == root or real.startswith(root + os.sep)
+
+
+def _descriptor_path(fd: int) -> Optional[str]:
+    """Where the file or folder a descriptor holds open is, or None where this system cannot say: Linux reads
+    /proc/self/fd, macOS asks fcntl for F_GETPATH, and elsewhere (Windows) there is no answer."""
+    if sys.platform.startswith("linux"):
+        try:
+            target = os.readlink(f"/proc/self/fd/{fd}")
+        except OSError:
+            return None
+        # a pipe or a socket reads as "pipe:[...]" or "socket:[...]"; a file removed since as "... (deleted)"
+        return target if target.startswith("/") and not target.endswith(" (deleted)") else None
+    if sys.platform == "darwin":
+        try:
+            import fcntl
+            raw = fcntl.fcntl(fd, fcntl.F_GETPATH, bytes(1024))
+        except (ImportError, AttributeError, OSError):
+            return None
+        text = os.fsdecode(raw.split(b"\0", 1)[0])
+        return text or None
+    return None
+
+
+def _inside(path, root: str, dir_fd=None, *, by_descriptor: bool = False, folder_unseen: bool = False) -> bool:
+    """Whether a path the hook was handed lies in the workspace.
+
+    A descriptor (a number) opened again as a file (open(fd)) is a file already open, which the hook saw when it was
+    opened. A descriptor whose file's mode, owner, times, size or attributes are changed (by_descriptor) is judged by
+    where its file is, and refused where this system cannot say. A relative path given with a folder held open
+    (dir_fd) is judged in that folder, and refused where this system cannot say where it is; folder_unseen: the event
+    does not carry the dir_fd its call may have had (os.open), so on a system with dir_fd a relative path is refused."""
+    if isinstance(path, bool):
+        return False
     if isinstance(path, int):
-        return True
+        if not by_descriptor:
+            return True
+        where = _descriptor_path(path)
+        return where is not None and _under(where, root)
     if isinstance(path, bytes):
         path = os.fsdecode(path)
     if not isinstance(path, (str, os.PathLike)):
         return False
     text = os.fspath(path)
+    if isinstance(text, bytes):
+        text = os.fsdecode(text)
     if text in (os.devnull, ":memory:", ""):
         return text != ""
-    real = _real(text)
-    return real == root or real.startswith(root + os.sep)
+    if not os.path.isabs(text):
+        if isinstance(dir_fd, int) and not isinstance(dir_fd, bool) and dir_fd >= 0:
+            folder = _descriptor_path(dir_fd)
+            if folder is None:
+                return False
+            text = os.path.join(folder, text)
+        elif folder_unseen and _HAS_DIR_FD:
+            return False
+    return _under(text, root)
 
 
 def _writes(mode, flags) -> bool:
@@ -167,24 +260,32 @@ def _hook(event: str, args) -> None:
         raise PrivateRunLeak(f"a private run is open and the process tried to open a database ({event}). It was "
                              "stopped first: a database writes where its own statements say, and a private run "
                              "opens none.")
+    if event == "import" and args and args[0] == "_ctypes":   # ctypes loaded for the first time inside a seal
+        raise PrivateRunLeak("a private run is open and the process tried to load ctypes, to call a library outside "
+                             "the interpreter. It was stopped first: a private run calls none.")
+    folder_unseen = by_descriptor = False
     if event == "open":
         path, mode, flags = (tuple(args) + (None, None, None))[:3]
         if not _writes(mode, flags):
             return
-        paths = (path,)
+        paths = ((path, None),)
+        folder_unseen = mode is None   # os.open's event: its dir_fd, if it had one, is not among the arguments
     elif event == "_winapi.CreateFile":   # a file or a pipe opened past open(): (name, desired access, ...)
         path, access = (tuple(args) + (None, None))[:2]
         if not (isinstance(access, int) and access & _GENERIC_WRITE):
             return
-        paths = (path,)
+        paths = ((path, None),)
     elif event in PATH_EVENTS:
-        positions = PATH_EVENTS[event]
-        paths = tuple(args[i] for i in positions if i < len(args))
+        folders = DIR_FD.get(event, {})
+        paths = tuple((args[i], args[folders[i]] if i in folders and folders[i] < len(args) else None)
+                      for i in PATH_EVENTS[event] if i < len(args))
+        by_descriptor = event in BY_DESCRIPTOR
     else:
         return
     _busy.on = True
     try:
-        outside = [p for p in paths if not _inside(p, root)]
+        outside = [p for p, folder in paths
+                   if not _inside(p, root, folder, by_descriptor=by_descriptor, folder_unseen=folder_unseen)]
     finally:
         _busy.on = False
     if outside:
@@ -218,12 +319,58 @@ def _reading_overlapped(real):
     return Overlapped
 
 
-def _shut_past_the_hook():
-    """Replace every name of PAST_THE_HOOK that this system has by a refusal. Returns [(module, name, what it
-    held)], to be put back."""
+def _refuse_a_foreign_call():
+    raise PrivateRunLeak("a private run is open and the process tried to call a library outside the interpreter "
+                         "(a ctypes function called). It was stopped first: a private run calls none.")
+
+
+def _foreign_call(self, *args, **kwargs):
+    """The __call__ of a class of ctypes function where the interpreter raises no event for the call: a refusal while
+    a seal is open, and otherwise the function's own call."""
+    if _state["root"] is not None:
+        _refuse_a_foreign_call()
+    return _ctypes_held["call"](self, *args, **kwargs)
+
+
+def _shut_foreign_calls(held: list) -> None:
+    """Where a call of a ctypes function raises no audit event (_CALLS_RAISE_AN_EVENT), give every class of one a
+    __call__ that refuses while a seal is open, and let ctypes._CFuncPtr and _ctypes.CFuncPtr name a class that
+    refuses too. Appends (object, name, what it held) to held, _ABSENT for a class that held no __call__ of its own.
+    Where ctypes is not loaded there is nothing to shut: loading it inside a seal is refused by its import event."""
+    module = sys.modules.get("_ctypes")
+    if _CALLS_RAISE_AN_EVENT or module is None:
+        return
+    real = _ctypes_held["real"] or module.CFuncPtr
+    if _ctypes_held["real"] is None:
+        _ctypes_held["real"], _ctypes_held["call"] = real, real.__dict__["__call__"]
+    if _ctypes_held["shut"] is None:
+        # its own _flags_, as ctypes asks of every class of function; a class made from it names its own
+        _ctypes_held["shut"] = type(real)("SealedCFuncPtr", (real,), {
+            "_flags_": getattr(module, "FUNCFLAG_CDECL", 1), "__call__": _foreign_call, "__module__": __name__,
+            "__doc__": "What ctypes._CFuncPtr names while a private run is open: a call refuses while a seal is."})
+    stack, seen = [real], set()
+    while stack:
+        for cls in stack.pop().__subclasses__():
+            if cls in seen:
+                continue
+            seen.add(cls)
+            stack.append(cls)
+            held.append((cls, "__call__", cls.__dict__.get("__call__", _ABSENT)))
+            setattr(cls, "__call__", _foreign_call)
+    for owner in (module, sys.modules.get("ctypes")):
+        attribute = "CFuncPtr" if owner is module else "_CFuncPtr"
+        if owner is not None and getattr(owner, attribute, None) is real:
+            held.append((owner, attribute, real))
+            setattr(owner, attribute, _ctypes_held["shut"])
+
+
+def _shut_past_the_hook(held: list) -> None:
+    """Replace every name of PAST_THE_HOOK that this system has by a refusal, and shut ctypes' calls where they raise
+    no event. Appends (module or class, name, what it held) to held as it goes, so that what was replaced is put back
+    even when a later replacement fails."""
     import importlib
 
-    held = []
+    _shut_foreign_calls(held)
     for module_name, names in PAST_THE_HOOK:
         module = sys.modules.get(module_name)
         if module is None:
@@ -246,7 +393,15 @@ def _shut_past_the_hook():
     if overlapped is not None and hasattr(overlapped, "Overlapped"):
         held.append((overlapped, "Overlapped", overlapped.Overlapped))
         overlapped.Overlapped = _reading_overlapped(overlapped.Overlapped)
-    return held
+
+
+def _put_back(held: list) -> None:
+    for owner, name, value in reversed(held):
+        if value is _ABSENT:
+            delattr(owner, name)
+        else:
+            setattr(owner, name, value)
+    held.clear()
 
 
 def is_sealed() -> Optional[str]:
@@ -267,12 +422,12 @@ def sealed(root):
         _state["installed"] = True
     bytecode = sys.dont_write_bytecode
     sys.dont_write_bytecode = True
-    held = _shut_past_the_hook()
-    _state["root"] = real
+    held = []
     try:
+        _shut_past_the_hook(held)
+        _state["root"] = real
         yield real
     finally:
         _state["root"] = None
-        for module, name, value in reversed(held):
-            setattr(module, name, value)
+        _put_back(held)
         sys.dont_write_bytecode = bytecode

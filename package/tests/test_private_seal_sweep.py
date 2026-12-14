@@ -14,16 +14,26 @@ What is not in the sweep, because the seal does not stop it and says so (docs/me
 memory shared by name with another program of the same machine (a named memory map, a shared memory block), an
 anonymous pipe, a write through a C extension that opens the file itself, and a file opened before the seal.
 
+Chain 906 (session 22101) added the ways found after the gate's first run on Linux (Python 3.12), where a ctypes
+function found before a seal was called inside it: on Python 3.12 and 3.13 such a call raises no audit event. The
+ways of calling C through ctypes; a process started by each method of multiprocessing, by os.posix_spawn, a fork and
+os.spawnv; and, on Linux and macOS, a name given with a folder held open (dir_fd), whose folder the seal judged as the
+current one, and a change of mode, times or attributes made through a file held open only to read. Lines that need
+Linux or macOS raise NotImplementedError elsewhere and are passed over there.
+
 Every byte written here is made up by the test. Nothing is read but what the test wrote.
 
     python -m pytest package/tests/test_private_seal_sweep.py -v
 """
 
 import bz2
+import ctypes
+import functools
 import gzip
 import io
 import logging
 import lzma
+import multiprocessing
 import os
 import pickle
 import shutil
@@ -43,6 +53,36 @@ from erw.private import PrivateRunLeak, sealed
 FRAME = pd.DataFrame({"a": [1, 2], "b": ["x", "y"]})
 
 
+@functools.lru_cache(maxsize=None)
+def made_by_c():
+    """A C function that makes a file, found once when this module is read (before any seal): libc's creat on Linux
+    and macOS, kernel32's CreateFileW on Windows. (make, close, its prototype, its address, the arguments for a path)."""
+    if sys.platform == "win32":
+        kernel32 = ctypes.WinDLL("kernel32", use_last_error=True)
+        proto = ctypes.WINFUNCTYPE(ctypes.c_void_p, ctypes.c_wchar_p, ctypes.c_uint32, ctypes.c_uint32,
+                                   ctypes.c_void_p, ctypes.c_uint32, ctypes.c_uint32, ctypes.c_void_p)
+        make = proto(("CreateFileW", kernel32))
+        close = ctypes.WINFUNCTYPE(ctypes.c_int, ctypes.c_void_p)(("CloseHandle", kernel32))
+
+        def arguments(path):   # written to, made new or over (CREATE_ALWAYS), plain
+            return (str(path), 0x40000000, 0, None, 2, 0x80, None)
+    else:
+        libc = ctypes.CDLL(None, use_errno=True)
+        proto = ctypes.CFUNCTYPE(ctypes.c_int, ctypes.c_char_p, ctypes.c_uint)
+        make = proto(("creat", libc))
+        close = ctypes.CFUNCTYPE(ctypes.c_int, ctypes.c_int)(("close", libc))
+
+        def arguments(path):
+            return (os.fsencode(str(path)), 0o644)
+    return make, close, proto, ctypes.cast(make, ctypes.c_void_p).value, arguments
+
+
+def posix_only():
+    """Lines that need Linux or macOS (a folder held open by a number, fork, a unix name) are passed over elsewhere."""
+    if sys.platform == "win32":
+        raise NotImplementedError("not on Windows")
+
+
 def ways(ws: Path, out: Path):
     """{name: (the call, whether it is carried out again with no seal)}. ws holds made_up.txt, ok.py, folder/a.txt
     and in.zip; out holds victim.txt, olddir/ and oldtree/x.txt."""
@@ -58,6 +98,64 @@ def ways(ws: Path, out: Path):
 
     def both(a, b):
         return lambda: (a(), b())
+
+    def in_held_folder(act):
+        """The current folder made the workspace, and out held open by a number: act(that number) then gives a bare
+        name, relative to out (dir_fd). Judged from the current folder, the name would be in the workspace."""
+        def call():
+            posix_only()
+            folder = os.open(out, os.O_RDONLY)
+            try:
+                os.chdir(ws)
+                act(folder)
+            finally:
+                os.close(folder)
+        return call
+
+    def through_held_file(act):
+        """victim.txt held open only to read, and act(that number) changing it through the number."""
+        def call():
+            posix_only()
+            held = os.open(victim, os.O_RDONLY)
+            try:
+                act(held)
+            finally:
+                os.close(held)
+        return call
+
+    def started(method):
+        def call():
+            if method != "spawn":
+                posix_only()
+            multiprocessing.get_context(method).Process(target=int).start()
+        return call
+
+    def forked(fork):
+        def call():
+            posix_only()
+            pid = fork()
+            if pid == 0:               # only if a fork went through: the copy ends at once
+                os._exit(0)
+            os.waitpid(pid, 0)
+        return call
+
+    make, close, proto, address, arguments = made_by_c()
+
+    def c_made(name, fn):
+        return lambda: close(fn()(*arguments(out / name)))
+
+    def new_prototype():               # argument types no prototype made before the seal has
+        if sys.platform == "win32":
+            return ctypes.WINFUNCTYPE(ctypes.c_void_p, ctypes.c_wchar_p, ctypes.c_int, ctypes.c_int, ctypes.c_void_p,
+                                      ctypes.c_int, ctypes.c_int, ctypes.c_void_p)(address)
+        return ctypes.CFUNCTYPE(ctypes.c_int, ctypes.c_char_p, ctypes.c_int)(address)
+
+    def written_class():               # a class written on ctypes' own base, with the prototype's types
+        class Made(ctypes._CFuncPtr):
+            _flags_ = proto._flags_
+            _restype_ = proto._restype_
+            _argtypes_ = proto._argtypes_
+        return Made(address)
 
     w = {f"open {m}": (opened(m), True) for m in ("w", "x", "a", "r+", "w+b", "ab")}
     w.update({
@@ -158,6 +256,53 @@ def ways(ws: Path, out: Path):
         "os.mkfifo": (lambda: os.mkfifo(out / "fifo"), True),
         "os.mknod": (lambda: os.mknod(out / "node"), False),
         "readline history": (lambda: __import__("readline").write_history_file(str(out / "history")), False),
+        # chain 906: C called through ctypes (on Python 3.12 and 3.13 a call raises no audit event)
+        "ctypes, a function found before the seal": (c_made("c_found.txt", lambda: make), True),
+        "ctypes, a prototype made before the seal, at an address": (
+            c_made("c_proto.txt", lambda: proto(address)), True),
+        "ctypes, a prototype made inside the seal, at an address": (c_made("c_new.txt", new_prototype), True),
+        "ctypes, a class written inside the seal, at an address": (c_made("c_class.txt", written_class), True),
+        # chain 906: another program, by every way of starting one past subprocess (each is never carried out again)
+        "multiprocessing by spawn": (started("spawn"), False),
+        "multiprocessing by forkserver": (started("forkserver"), False),
+        "multiprocessing by fork": (started("fork"), False),
+        "os.posix_spawn": (lambda: os.posix_spawn(sys.executable, [sys.executable, "-c", "pass"], dict(os.environ)),
+                           False),
+        "os.posix_spawnp": (lambda: os.posix_spawnp("python3", ["python3", "-c", "pass"], dict(os.environ)), False),
+        "os.fork": (forked(lambda: os.fork()), False),
+        "pty.fork": (forked(lambda: __import__("pty").fork()[0]), False),
+        "os.spawnv": (lambda: os.spawnv(os.P_WAIT, sys.executable, [sys.executable, "-c", "pass"]), False),
+        # chain 906, Linux and macOS: a bare name given with out held open by a number (dir_fd), the current folder
+        # being the workspace
+        "os.open with dir_fd": (in_held_folder(lambda d: os.close(os.open("dirfd_open.txt",
+                                                                            os.O_WRONLY | os.O_CREAT, dir_fd=d))),
+                                True),
+        "os.mkdir with dir_fd": (in_held_folder(lambda d: os.mkdir("dirfd_dir", dir_fd=d)), True),
+        "os.rmdir with dir_fd": (in_held_folder(lambda d: os.rmdir("olddir", dir_fd=d)), True),
+        "os.remove with dir_fd": (in_held_folder(lambda d: os.remove("victim.txt", dir_fd=d)), True),
+        "os.rename with dir_fd": (in_held_folder(lambda d: os.rename(inner, "dirfd_ren.txt", dst_dir_fd=d)), True),
+        "os.link with dir_fd": (in_held_folder(lambda d: os.link(src, "dirfd_hard.txt", dst_dir_fd=d)), True),
+        "os.symlink with dir_fd": (in_held_folder(lambda d: os.symlink(src, "dirfd_sym.txt", dir_fd=d)), True),
+        "os.utime with dir_fd": (in_held_folder(lambda d: os.utime("victim.txt", (86400, 86400), dir_fd=d)), True),
+        "os.chmod with dir_fd": (in_held_folder(lambda d: os.chmod("victim.txt", 0o444, dir_fd=d)), True),
+        "os.chown with dir_fd": (in_held_folder(lambda d: os.chown("victim.txt", os.getuid(), os.getgid(),
+                                                                   dir_fd=d)), False),
+        "shutil.rmtree with dir_fd": (in_held_folder(lambda d: shutil.rmtree("oldtree", dir_fd=d)), True),
+        # chain 906, Linux and macOS: victim.txt changed through a number that holds it open only to read
+        "os.chmod of a file held open to read": (through_held_file(lambda f: os.chmod(f, 0o444)), True),
+        "os.utime of a file held open to read": (through_held_file(lambda f: os.utime(f, (86400, 86400))), True),
+        "os.setxattr of a file held open to read": (
+            through_held_file(lambda f: os.setxattr(f, "user.erw_made_up", b"x")), True),
+        "os.chown of a file held open to read": (
+            through_held_file(lambda f: os.chown(f, os.getuid(), os.getgid())), False),
+        "os.truncate of a file held open to read": (through_held_file(lambda f: os.truncate(f, 0)), False),
+        "fcntl.ioctl": (through_held_file(lambda f: __import__("fcntl").ioctl(f, __import__("termios").FIONREAD,
+                                                                             bytes(4))), False),
+        # chain 906, Linux: the attributes and owner of a file by its path
+        "os.setxattr": (lambda: os.setxattr(victim, "user.erw_made_up", b"x"), True),
+        "os.removexattr": (lambda: os.removexattr(victim, "user.erw_made_up"), False),
+        "os.chown": (lambda: os.chown(victim, os.getuid(), os.getgid()), False),
+        "os.lchown": (lambda: os.lchown(victim, os.getuid(), os.getgid()), False),
     })
     return w
 
@@ -190,11 +335,13 @@ def folders(tmp_path):
 
 
 def picture(folder: Path):
-    """Every file and folder under a folder with its size, its time, its mode and its bytes."""
+    """Every file and folder under a folder with its size, its time, its mode and its bytes; off Windows also the time
+    of its last change of any kind (an owner or an attribute set changes that time alone)."""
     seen = {}
     for p in sorted(folder.rglob("*")):
         st = p.lstat()
-        seen[str(p.relative_to(folder))] = (st.st_size, st.st_mtime_ns, st.st_mode,
+        changed = st.st_ctime_ns if sys.platform != "win32" else None   # on Windows the time it was made
+        seen[str(p.relative_to(folder))] = (st.st_size, st.st_mtime_ns, st.st_mode, changed,
                                             p.read_bytes() if p.is_file() else None)
     return seen
 
@@ -202,6 +349,18 @@ def picture(folder: Path):
 def test_the_sweep_is_long_and_holds_the_two_ways_that_once_went_through():
     assert len(NAMES) >= 93
     assert "shutil.copy2" in NAMES and "Path.copy" in NAMES and "_winapi.CopyFile2" in NAMES
+
+
+def test_the_sweep_holds_the_ways_found_after_the_first_run_on_linux():
+    """Chain 906: the gate's first Linux run (Python 3.12) found a ctypes function found before a seal called inside
+    it; reading CPython's source then found a process started past subprocess and a name relative to a folder held
+    open. Each kind stays in the sweep."""
+    assert len(NAMES) >= 129
+    for name in ("ctypes, a function found before the seal", "ctypes, a class written inside the seal, at an address",
+                 "multiprocessing by spawn", "multiprocessing by forkserver", "os.posix_spawn",
+                 "os.open with dir_fd", "shutil.rmtree with dir_fd", "os.chmod of a file held open to read",
+                 "fcntl.ioctl", "os.setxattr"):
+        assert name in NAMES, name
 
 
 @pytest.mark.parametrize("name", NAMES)
