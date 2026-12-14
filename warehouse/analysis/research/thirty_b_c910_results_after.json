@@ -1,13 +1,13 @@
 {
  "asked_on": "14 December 2026",
  "summary": {
-  "answered": 18,
+  "answered": 20,
   "refused": 4,
-  "for the planner": 8,
+  "for the planner": 6,
   "right_refusals": 2,
   "usd": 0.0,
   "questions": 30,
-  "reproduced": 18
+  "reproduced": 20
  },
  "rows": [
   {
@@ -23,16 +23,30 @@
    "seconds": 0.0
   },
   {
-   "outcome": "for the planner",
-   "answer": null,
-   "sentence": null,
-   "numbers": {},
-   "why": "period",
+   "outcome": "answered",
+   "answer": "capacity_by_technology",
+   "sentence": "8,280 MW of solar generating capacity (nameplate) in Texas began operating in 2025 and was still operating in October 2026, 50 generators EIA-860M lists; 8,253 MW net in summer; 1,667 MW of wind generating capacity (nameplate) in Texas began operating in 2025 and was still operating in October 2026, 8 generators EIA-860M lists; 1,667 MW net in summer",
+   "numbers": {
+    "solar_month": "2026-10",
+    "solar_generators": 50,
+    "solar_nameplate_mw": 8280.5,
+    "solar_net_summer_mw": 8253.4,
+    "solar_with_net_summer": 50,
+    "solar_largest_mw": 600.0,
+    "wind_month": "2026-10",
+    "wind_generators": 8,
+    "wind_nameplate_mw": 1667.1,
+    "wind_net_summer_mw": 1667.1,
+    "wind_with_net_summer": 8,
+    "wind_largest_mw": 301.0,
+    "sides_apart": 6613.4
+   },
+   "reproduced": true,
    "id": "d02",
    "subject": "power",
    "expect": "unsure",
    "question": "How many MW of solar began operating in Texas in 2025, against wind?",
-   "seconds": 0.0
+   "seconds": 1.6
   },
   {
    "outcome": "answered",
@@ -67,7 +81,7 @@
    "subject": "transmission",
    "expect": "answer",
    "question": "How many MW of solar are active in the Southwest Power Pool's interconnection queue, against wind and against battery storage?",
-   "seconds": 2.6
+   "seconds": 3.0
   },
   {
    "outcome": "answered",
@@ -238,16 +252,30 @@
    "seconds": 0.7
   },
   {
-   "outcome": "for the planner",
-   "answer": null,
-   "sentence": null,
-   "numbers": {},
-   "why": "none",
+   "outcome": "answered",
+   "answer": "ercot_hub_price",
+   "sentence": "In 2025, the highest real-time price at ERCOT's hub average was USD 3,553.10 per MWh, in the 15-minute interval beginning 7 April 2025, 06:45 Central; the highest day-ahead price was USD 813.12 per MWh, in the hour beginning 20 February 2025, 07:00 Central",
+   "numbers": {
+    "dam_hours": 8760,
+    "rtm_intervals": 35040,
+    "dam_mean_usd": 33.49715296803653,
+    "rtm_mean_usd": 32.49063670091324,
+    "gap_usd": 1.0065162671232883,
+    "rtm_max_usd": 3553.1,
+    "rtm_max_interval_utc": "2025-04-07T11:45:00Z",
+    "dam_max_usd": 813.12,
+    "dam_max_hour_utc": "2025-02-20T13:00:00Z",
+    "rtm_negative_intervals": 904,
+    "rtm_hours_any_negative": 273,
+    "rtm_hours_mean_negative": 215,
+    "dam_hours_negative": 23
+   },
+   "reproduced": true,
    "id": "n02",
    "subject": "prices",
    "expect": "unsure",
    "question": "What was the highest real-time price at ERCOT's hub average in 2025, and on what day?",
-   "seconds": 0.0
+   "seconds": 11.5
   },
   {
    "outcome": "answered",
@@ -319,7 +347,7 @@
    "subject": "prices",
    "expect": "unsure",
    "question": "What was the average day-ahead price at CAISO's NP15 hub in 2025, against SP15?",
-   "seconds": 9.2
+   "seconds": 10.2
   },
   {
    "outcome": "answered",
@@ -376,7 +404,7 @@
    "subject": "prices",
    "expect": "unsure",
    "question": "What would a flat 500 MW load have paid for day-ahead energy in SPP in 2025, and how many tons of CO2 did it carry?",
-   "seconds": 8.4
+   "seconds": 9.2
   },
   {
    "outcome": "answered",
@@ -411,7 +439,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "What did commercial customers pay per kWh for electricity in Georgia in 2025, against North Carolina and against Tennessee?",
-   "seconds": 6.8
+   "seconds": 7.3
   },
   {
    "outcome": "answered",
@@ -427,7 +455,7 @@
    "subject": "power",
    "expect": "answer",
    "question": "How many Energy Emergency Alerts did ERCOT issue in 2025?",
-   "seconds": 0.6
+   "seconds": 0.7
   },
   {
    "outcome": "answered",
@@ -463,7 +491,7 @@
    "subject": "power",
    "expect": "unsure",
    "question": "What share of the electricity generated in Texas came from wind and solar in 2025?",
-   "seconds": 0.8
+   "seconds": 1.3
   },
   {
    "outcome": "answered",
@@ -499,7 +527,7 @@
    "subject": "power",
    "expect": "answer",
    "question": "How much electricity did Arizona generate from natural gas in 2025, against nuclear?",
-   "seconds": 0.8
+   "seconds": 1.3
   },
   {
    "outcome": "for the planner",
@@ -622,7 +650,7 @@
    "subject": "carbon",
    "expect": "answer",
    "question": "What did a California carbon allowance cost at the latest auction, against a year before?",
-   "seconds": 0.6
+   "seconds": 0.5
   },
   {
    "outcome": "for the planner",

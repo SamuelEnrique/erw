@@ -44,6 +44,11 @@ PLACES = set(ALL_STATES) | {"district of columbia", "washington dc", "washington
 COVERS = {"capacity"}
 TAKES_QUESTION = True
 ANY_MONTH = True      # chain 840 (BW71): EIA-860M's own latest month, named, is read; any other month is refused
+# chain 910 (session 23020, the second thirty's d02): a year in which generators began operating is read, as the battery card reads it;
+# a year named any other way is refused by name (EIA-860M is held for its latest month only)
+ANY_YEAR = True
+ADDED = (" added", " new ", " came online", " come online", " began operating", " begun operating", " commissioned", " brought online", " built",
+         " entered service", " started operating")
 TABLES = ["eia860m_operating_generators"]
 CSV_NAME = "erw_2026_research_capacity_by_technology.csv"
 
@@ -67,11 +72,22 @@ def read_question(question):
 def compute(in_dir=None, question=None):
     question, month_named = month_taken_out(question)      # chain 840 (BW71)
     tech, place = read_question(question)
+    ql = " " + re.sub(r"\s+", " ", re.sub(r"[^a-z0-9 ]+", " ", (question or "").lower())) + " "
+    years = sorted(set(re.findall(r"\b((?:19|20)\d\d)\b", ql)))      # the latest month, if named, is already taken out
+    if len(years) > 1:
+        raise NoData("the question names more than one year; this answer reads the generators that began operating in one")
+    if years and not any(w in ql for w in ADDED):
+        raise NoData(f"the question names {years[0]}; EIA-860M is held for its latest month only, so what was operating in a past year is not held; "
+                     "the generators that began operating in a year and still operate are")
     word, eia = TECH[tech]
     d = read_table("eia860m_operating_generators", in_dir, keep=lambda c: c["technology"].isin(eia) & ((c["state"] == place) | (place == "US")))
     where = place_name(place)
     if d.empty:
         raise NoData(f"no operating {word} generators are listed for {where}")
+    if years:
+        d = d[d["operating_year"].astype(str).str[:4] == years[0]]
+        if d.empty:
+            raise NoData(f"no operating {word} generator that began operating in {years[0]} is listed for {where}")
     vint = sorted(d["vintage"].unique())
     if len(vint) != 1:
         raise NoData(f"the table holds more than one month ({', '.join(vint)})")
@@ -81,8 +97,11 @@ def compute(in_dir=None, question=None):
              "nameplate_mw": float(r["nameplate_mw"]), "net_summer_mw": num(r["net_summer_mw"]), "operating_year": r["operating_year"],
              "month": vint[0], "table": TABLES[0], "read": r["retrieved_at"]} for _, r in d.iterrows()]
     label = pd.Period(vint[0], "M").strftime("%B %Y")
-    return rows, {"tables": [table_line(t_, in_dir) for t_ in TABLES], "where": where, "label": label, "word": word, "eia": eia,
-                  "asks": f"How many MW of {word} generators were operating in {where} in {label} (EIA-860M's latest month held)?"}
+    added = years[0] if years else None
+    return rows, {"tables": [table_line(t_, in_dir) for t_ in TABLES], "where": where, "label": label, "word": word, "eia": eia, "added": added,
+                  "asks": (f"How many MW of {word} generators that began operating in {added} were operating in {where} in {label} (EIA-860M's latest "
+                           "month held)?" if added else
+                           f"How many MW of {word} generators were operating in {where} in {label} (EIA-860M's latest month held)?")}
 
 
 def numbers(rows):
@@ -97,9 +116,15 @@ def card(rows, meta, n):
               else f"; {fmt(n['net_summer_mw'], 0)} MW net in summer for the {n['with_net_summer']} that state it")
     sub = (f"In {meta['label']}, {fmt(n['nameplate_mw'], 0)} MW of {meta['word']} generating capacity (nameplate) was operating in {meta['where']}, "
            f"{fmt(n['generators'], 0)} generators EIA-860M lists{summer}")
+    if meta.get("added"):      # session 23020: what began operating in the year named and still operates
+        sub = (f"{fmt(n['nameplate_mw'], 0)} MW of {meta['word']} generating capacity (nameplate) in {meta['where']} began operating in {meta['added']} and "
+               f"was still operating in {meta['label']}, {fmt(n['generators'], 0)} generators EIA-860M lists{summer}")
     why = (f"EIA's Preliminary Monthly Electric Generator Inventory (EIA-860M), the operating generators of its latest month held, EIA's technologies "
            f"{', '.join(meta['eia'])}: nameplate MW summed, and the net summer capacity EIA lists for each. Generators under 1 MW (most rooftop "
-           "solar among them) are not in EIA-860M.")
+           "solar among them) are not in EIA-860M."
+           + (f" Only those whose operating year is {meta['added']}: a generator that began operating that year and has retired since is not in this "
+              "month's list, so the figure is what was added and still runs; a unit added at an older plant carries its own year."
+              if meta.get("added") else ""))
     by = {}
     for r in rows:
         by[r["operating_year"]] = by.get(r["operating_year"], 0.0) + r["nameplate_mw"]
@@ -157,3 +182,14 @@ EXAMPLE = 'How many MW of solar generators were operating in Texas in the latest
 
 # chain 910 (session 23019, the second thirty's d08): "which county in Texas has the most" was given the state's total
 AVOID = tuple(globals().get("AVOID", ())) + (" county", " counties", " city ", " cities", " utility ", " utilities", "zip code")
+
+
+# chain 910 (session 23020): side by side (engine.side_by_side). The technologies are this answer's interchangeable entities ("solar ...,
+# against wind"); the states are the battery card's. The one number they are compared on is the nameplate MW
+SIDES = (("solar",), ("wind",), ("nuclear",), ("coal",), ("natural gas", "gas"), ("hydro", "hydroelectric"), ("geothermal",))
+
+
+def SIDE_NUMBER(question, meta, n):      # noqa: N802
+    what = (f"Generating capacity that began operating in {meta['added']} and was still operating in {meta['label']}, {meta['where']}" if meta.get("added")
+            else f"Generating capacity operating in {meta['label']}, {meta['where']}")
+    return ("nameplate_mw", what, "MW", 0)
