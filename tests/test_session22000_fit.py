@@ -203,6 +203,31 @@ class NewSeries(unittest.TestCase):
         finally:
             shutil.rmtree(d, ignore_errors=True)
 
+    def test_a_month_held_in_part_is_not_drawn(self):
+        # storage try 1 (run 402deb): "USD 50 per MW in September 2026, down 90%", a month the table held two days of
+        d = tempfile.mkdtemp()
+        try:
+            rows = ["entity,variable,ts_utc,value,unit,freq"]
+            months = [f"2025-{m:02d}-01" for m in range(1, 13)] + ["2026-01-01"]
+            for i, t in enumerate(months):
+                held = 2 if t == "2026-01-01" else (26 if t == "2025-01-01" else 31)
+                rows += [f"ercot:esr_fleet,revenue_total_usd_per_mw,{t}T00:00:00Z,{1000 + 10 * i},USD/MW,P1M",
+                         f"ercot:esr_fleet,days_held,{t}T00:00:00Z,{held},count,P1M",
+                         f"ercot:esr_fleet,days_in_month,{t}T00:00:00Z,31,count,P1M"]
+            with open(os.path.join(d, "ercot_storage_dam_awards_monthly.csv"), "w", encoding="utf-8") as f:
+                f.write("# test table\n" + "\n".join(rows) + "\n")
+            import pandas as pd
+            df = pd.read_csv(os.path.join(d, "ercot_storage_dam_awards_monthly.csv"), skiprows=1, dtype=str)
+            self.assertEqual(SR.part_months(df, "ercot_storage_dam_awards_monthly", "ercot:esr_fleet"),
+                             {"2025-01-01", "2026-01-01"})
+            e = entry("ercot_storage_dam_awards_monthly", "ercot:esr_fleet", "revenue_total_usd_per_mw", "", freq="P1M")
+            e["unit"] = "USD/MW"
+            s = SR.pull(e, SR.Count(None), d)
+            self.assertEqual([p[0][:7] for p in s["points"]][0], "2025-02")
+            self.assertEqual(s["points"][-1][0][:7], "2025-12")
+        finally:
+            shutil.rmtree(d, ignore_errors=True)
+
 
 if __name__ == "__main__":
     unittest.main()

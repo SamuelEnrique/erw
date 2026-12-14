@@ -481,6 +481,9 @@ YEARLY_ROWS_ONLY = {"iso_queue_snapshot_summary"}
 # chain 905: a derived table offered for some of its entities only
 ENTITY_ONLY = {"ercot_storage_dam_awards_monthly": {"ercot:esr_fleet"}}
 FULL_YEARS_ONLY.add("iso_queue_snapshot_summary")      # the queues' snapshots of October 2026 hold part of 2026
+# chain 905 (storage try 1, run 402deb: "USD 50 per MW in September 2026, down 90%", a month of which the table held two
+# days): a table whose monthly sums count the days it held is drawn for whole months only, by its own day counts
+WHOLE_MONTHS_ONLY = {"ercot_storage_dam_awards_monthly": ("days_held", "days_in_month")}
 
 
 # Session 12410 (window 3's hostile read T9): a change computed from one project or a handful ("26.9 months in 1999" was one
@@ -592,6 +595,17 @@ def title_of(table, entity, variable):
     return f"{what}, {where}"
 
 
+def part_months(df, table, entity):
+    """Chain 905: the months (YYYY-MM-DD of ts_utc) an entity of a WHOLE_MONTHS_ONLY table held in part, by the table's
+    own day counts: a month with fewer days held than its days, or with no count, is held in part."""
+    held_v, full_v = WHOLE_MONTHS_ONLY[table]
+    days = df[df["entity"] == entity]
+    held_ = {str(t)[:10]: _num(v) for t, v in zip(days.loc[days["variable"] == held_v, "ts_utc"], days.loc[days["variable"] == held_v, "value"])}
+    full_ = {str(t)[:10]: _num(v) for t, v in zip(days.loc[days["variable"] == full_v, "ts_utc"], days.loc[days["variable"] == full_v, "value"])}
+    return {str(t)[:10] for t in days["ts_utc"]
+            if held_.get(str(t)[:10]) is None or full_.get(str(t)[:10]) is None or held_[str(t)[:10]] < full_[str(t)[:10]]}
+
+
 def warehouse_catalog(table_dir, log=None):
     """[entry] for each entity and variable of the warehouse's public series tables of a monthly, weekly or annual
     interval held on this machine. An entry's id is erw:<table>|<entity>|<variable>."""
@@ -622,6 +636,9 @@ def warehouse_catalog(table_dir, log=None):
             continue
         if c["table"] in YEARLY_ROWS_ONLY and "freq" in df.columns:
             df = df[df["freq"] == "P1Y"]
+        if c["table"] in WHOLE_MONTHS_ONLY:      # chain 905: a month held in part is no value of the catalog's span
+            part_ = {(e, t) for e in df["entity"].unique() for t in part_months(df, c["table"], e)}
+            df = df[[(e, t[:10]) not in part_ for e, t in zip(df["entity"], df["ts_utc"])]]
         unit = "unit" in df.columns
         g = df.groupby(["entity", "variable"] + (["unit"] if unit else []))
         for key, part in g:
@@ -836,6 +853,11 @@ def pull(entry, count, table_dir=None, log=None, raw_dir=None):
         part = df[(df["entity"] == entry["entity"]) & (df["variable"] == entry["variable"])]
         if entry["table"] in YEARLY_ROWS_ONLY and "freq" in part.columns:      # chain 905: the yearly rows alone
             part = part[part["freq"] == "P1Y"]
+        if entry["table"] in WHOLE_MONTHS_ONLY:      # chain 905: months the table held in part are not drawn
+            part_ = part_months(df, entry["table"], entry["entity"])
+            if log and set(part["ts_utc"].str[:10]) & part_:
+                log(f"    {entry['id']}: {', '.join(t[:7] for t in sorted(set(part['ts_utc'].str[:10]) & part_))} held in part (days held below the month's days); not drawn")
+            part = part[~part["ts_utc"].str[:10].isin(part_)]
         # session 12410 (window 3's hostile read T2): a publisher's projection (eia411's x_projected, made in 2016) is
         # not an observation, and is not drawn as one
         if "x_projected" in part.columns:
