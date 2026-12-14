@@ -45,6 +45,8 @@ STATUSES = ("operating", "withdrawn", "active", "suspended", "unknown")
 ENTRY = r"(?:entered|entering|enter|joined|joining|filed|submitted|applied|queued|requested|requesting)"
 EXIT = r"\b(?:left|leaving|leave|exit\w*|withdr\w*|operat\w*|built|online|completed|by|until|before|after)\b"
 CSV_NAME = "erw_2026_research_queue_outcomes.csv"
+FILE_END = "2025"      # the file stands at the end of this year (Berkeley Lab's Queued Up, 2026 edition), as every sentence of the card says
+AS_OF = re.compile(r"\b(?:by|at|as of|as at|through|to|until|up to) (?:the )?(?:end|close) of ((?:19|20)\d\d)\b|\b(?:as of|as at) ((?:19|20)\d\d)\b")
 
 
 def read_question(question):
@@ -65,7 +67,16 @@ def read_question(question):
     if is_fuel:
         raise NoData(f"the question asks what share of what left a queue is {is_fuel.group(1)}; this answer gives, of one fuel's projects that left "
                      "(or of all), the share that reached operation and the share that withdrew, not one fuel's part of what left")
-    years = sorted(set(re.findall(r"\b((?:19|20)\d\d)\b", q)))
+    # chain 910 (session 23032, the fourth thirty's fb08): "entered in 2021 ... had reached operation by the end of 2025" names the day
+    # the file stands at, not a second year of entry; it was refused as two years. The file's own end is read as that and no more; a
+    # question that asks how the projects stood at the end of another year is refused by that name
+    as_of = [m.group(1) or m.group(2) for m in AS_OF.finditer(q)]
+    other_day = [y for y in as_of if y != FILE_END]
+    if other_day:
+        raise NoData(f"the question asks how the projects stood at the end of {other_day[0]}; this answer reads Berkeley Lab's file as it stands, the queues "
+                     f"at the end of {FILE_END}, and holds no earlier edition")
+    q_years = AS_OF.sub(" ", q) if as_of else q
+    years = sorted(set(re.findall(r"\b((?:19|20)\d\d)\b", q_years)))
     if len(years) > 1:
         raise NoData("the question names more than one year; this answer reads the projects of every year of entry, or of one")
     year = None
