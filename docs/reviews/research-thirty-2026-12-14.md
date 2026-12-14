@@ -100,6 +100,28 @@ Each is a file `warehouse/analysis/research/q_<name>.py` on `wip/c910-research`,
 
 Also on the branch: a card's read day is the newest read its table's header records (`research_common.header_retrieved`); the refusals for Northern Virginia and for the two trackers (`engine_places.NOT_HELD`).
 
+## Twenty near neighbours, and what they caught
+
+Twenty more questions, two for each new answer, were written after the answers were built and before the engine was run on any of them (`docs/state/c910/twenty_c910.json`, pushed 12:33 UTC): for each answer one question it should take, in another place, period or setting, and one a careful reader expects it to refuse.
+
+| | First asking (`docs/state/c910/twenty_results.txt`) | After the mends (`twenty_results_after.txt`) |
+|---|---:|---:|
+| Answered, the question asked | 9 | 9 |
+| Answered with a neighbouring answer | 4 | 0 |
+| Refused by name | 3 | 7 |
+| Taken by no written answer (left for the planner, not asked) | 4 | 4 |
+
+The four it caught, each now a refusal that names what was asked and pinned by `tests/test_session23013_research_near_neighbours.py`:
+
+- **"last summer"** was given the last twelve months (`flat_load_dollars_tons`). A season, a quarter, a week, "so far this year" and "each month" are now refused: "it reads a calendar year named, or the last twelve whole months".
+- **"at ERCOT's West hub"** was given the modeled revenue at the hub average (`battery_month_revenue`). Another hub, a zone or a node is now refused: the model "is held at ERCOT's hub average (HB_HUBAVG) and at CAISO's SP15 hub only".
+- **"how long do projects wait ... today"** was given the time the finished projects took (`interconnection_time_grids`). Now refused: "how long a request made today waits is not held".
+- **"in each month of 2025"** was given the year's mean by an answer that existed before today (`spot_price_day`). It no longer takes a run of months.
+
+Also from the twenty: "at the marginal rate" went to no answer and is now refused by name; a flat load in SPP in 2024 is refused with its count, since SPP's day-ahead hub history holds 2,923 of that year's 8,784 hours. Of the 192 earlier test questions, none changed hands after the mends (`runs/c910/pick_regress.py`).
+
+Four of twenty is the rate at which a new answer, written and tested by its own builder, still answered a question it was not asked. The thirty's own count of none rests on thirty questions the answers were written for.
+
 ## Decisions made without you, each undone by leaving its commit off
 
 - **A grid is kept in the flat-load answer at 95 percent of the period's hours, not 99.** The warehouse holds the hourly CO2 rate for 98.9 percent of 2025's hours in ERCOT and 98.4 in CAISO, so a rule of 99 would refuse every grid's tons for 2025. The card gives the hours counted and their share in its first sentence, names the months under 99 percent, and says the figures are of those hours only. Under it, the dollars and tons together for the last twelve months are refused today: ERCOT and CAISO hold both in 8,279 of 8,760 hours, 94.5 percent.
