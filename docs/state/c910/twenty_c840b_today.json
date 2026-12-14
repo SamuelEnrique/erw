@@ -154,7 +154,7 @@
    "subject": "transmission",
    "expect": "answer",
    "question": "How many MW of battery storage are active in the interconnection queue of the Southeast?",
-   "seconds": 0.9
+   "seconds": 1.0
   },
   {
    "outcome": "refused",
@@ -190,7 +190,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "What was the average real-time price at ERCOT's South hub in 2025?",
-   "seconds": 11.7
+   "seconds": 13.0
   },
   {
    "outcome": "answered",
@@ -211,7 +211,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "How many hours did the SP15 day-ahead price go negative in 2024?",
-   "seconds": 5.3
+   "seconds": 5.5
   },
   {
    "outcome": "answered",
@@ -238,7 +238,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "How did Brent crude's average price in September 2026 compare with September 2025?",
-   "seconds": 0.7
+   "seconds": 0.8
   },
   {
    "outcome": "answered",
@@ -259,7 +259,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "What was the highest day-ahead price at SPP's North hub in 2025?",
-   "seconds": 5.2
+   "seconds": 5.1
   },
   {
    "outcome": "refused",
@@ -291,7 +291,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "What did commercial customers in New Mexico pay for electricity in 2025, in cents per kWh?",
-   "seconds": 2.0
+   "seconds": 2.5
   },
   {
    "outcome": "answered",
@@ -315,7 +315,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "Was ERCOT's day-ahead price at the Houston hub above or below real-time on average in July 2026?",
-   "seconds": 8.5
+   "seconds": 9.9
   },
   {
    "outcome": "answered",
@@ -335,7 +335,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "What did a gallon of diesel cost in the US in October 2026?",
-   "seconds": 0.8
+   "seconds": 0.7
   },
   {
    "outcome": "answered",

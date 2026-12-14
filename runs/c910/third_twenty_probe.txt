@@ -1,0 +1,7 @@
+# Chain 910: probes written while reading the third twenty's outcomes (14:20 UTC), before any mend
+In how many of the last five years was the evening premium at ERCOT's Houston hub at most 5 dollars per MWh?
+How many MW of wind are active in ERCOT's interconnection queue, compared with a year ago?
+How many MW of solar projects paired with storage are active in CAISO's interconnection queue?
+What did a flat 300 MW load pay for energy in ERCOT in 2025 at real-time prices, and how many tons of CO2 did it carry?
+Over the last twelve months, what was the average daily gap between the four dearest and the four cheapest real-time hours at ERCOT's West hub, against Houston?
+Over the last twelve months, what was the average daily gap between the four dearest and the four cheapest real-time hours at ERCOT's North hub?
