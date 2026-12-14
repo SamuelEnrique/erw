@@ -18,6 +18,7 @@ compare the three grids whose prices the ERW publishes, and a question that name
 """
 
 import os
+import re
 
 import pandas as pd
 
@@ -45,6 +46,12 @@ TABLES = [flat.CI_TABLE, rm.TABLE]
 CSV_NAME = "erw_2026_research_grid_co2_rate.csv"
 FLOOR = flat.FLOOR
 CONDITIONS_READ = (r"summers?", r"winters?", r"springs?", r"autumns?")      # refused by name in compute (the flat-load answer's spans)
+# session 23034 (the fifth thirty's ga05 and gd02, asked 13 minutes after this answer was written): "how many tons does a MWh of new solar
+# displace" and "the cleanest hour of the day against the dirtiest" were each given the period's mean. Neither is this answer's figure
+DISPLACED = re.compile(r"\b(displac\w*|avoid\w*|offset\w*|abat\w*|saves?|saved|saving)\b")
+BY_HOUR = re.compile(r"\b(hours? of (?:the |a |an average |a typical )?day|time of day|(?:clean|dirti|green|low|high|bes|wors)\w* hours?|by hour|hour by hour|"
+                     r"\d{1,2} ?(?:a m|p m|am|pm)|midnight|noon|midday|evenings?|nights?|overnight|mornings?|afternoons?|daytime|on peak|off peak|peak hours?|"
+                     r"solar hours?|weekends?|weekdays?|daily)\b")
 
 
 def compute(in_dir=None, question=None):
@@ -52,6 +59,14 @@ def compute(in_dir=None, question=None):
     span = flat.SPAN_NOT_READ.search(w)
     if span:
         raise NoData(f"the question names a span this answer does not read ({span.group(1)}); it reads a calendar year named, or the last twelve whole months")
+    moved = DISPLACED.search(w)
+    if moved:
+        raise NoData(f"the question asks what is {moved.group(1)}; a grid's average rate is what its average MWh carried, not what one more MWh of "
+                     "generation or one less of load takes off the grid, and the ERW holds no table of displaced CO2 by fuel or project")
+    hour = BY_HOUR.search(w)
+    if hour:
+        raise NoData(f"the question asks for part of the day or the week ({hour.group(1)}); this answer gives the mean of every hour of the period, "
+                     "not a rate by hour of the day")
     grids = flat._grids(question)
     marginal = rm.asked(question)
     average = not marginal or any(k in w for k in flat.AVERAGE_WORDS)

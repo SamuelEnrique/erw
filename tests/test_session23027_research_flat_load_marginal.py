@@ -153,6 +153,17 @@ class TheNumbers(General):
 
 
 class TheRefusals(General):
+    def test_a_month_asked_for_is_refused_by_name_not_given_the_year(self):
+        # session 23034, the fifth thirty's gc02: "which month of 2025 cost a flat 100 MW load the most" was given the year's total
+        with tempfile.TemporaryDirectory() as d, tempfile.TemporaryDirectory() as out:
+            tables(d, marginal=False)
+            for question, said in ((f"Which month of {YEAR} cost a flat 100 MW load the most at day-ahead prices in ERCOT?", "which month"),
+                                   (f"What did a flat 100 MW load pay for day-ahead energy in ERCOT in its dearest month of {YEAR}?", "dearest month"),
+                                   (f"What did a flat 100 MW load pay for day-ahead energy in ERCOT in {YEAR}, month by month?", "month by month")):
+                card = engine.answer(question, in_dir=d, out_dir=out, checks=True, log=lambda *a: None)
+                self.assertEqual(card["id"], "research_refusal", question)
+                self.assertIn(f"a span this answer does not read ({said})", card["refusal"], question)
+
     def test_a_grid_with_no_marginal_rate_asked_alone_is_refused_by_name(self):
         with tempfile.TemporaryDirectory() as d, tempfile.TemporaryDirectory() as out:
             tables(d)
