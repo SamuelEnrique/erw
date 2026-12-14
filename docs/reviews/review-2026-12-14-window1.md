@@ -4,8 +4,8 @@ Short bullets, newest first. Times UTC. Model spend: USD 0. Progress, one line a
 
 ## Where each part stands (13:46 UTC)
 
-- **The daily run:** the Supabase load step's fault of 11 December is mended and landed (11:29). Today's 14:00 run
-  shows whether it is green; read here after it.
+- **The daily run:** the Supabase load step's fault of 11 December is mended and landed (11:29). GitHub's daily run
+  starts at 14:00 UTC and the data machine's at 17:00 UTC; both are read here when they end.
 - **AVERT's two tables:** registered and landed (12:33).
 - **A, the impact pathway:** done, `docs/accelerator/impact_pathway.md`, every line from `runs/c900/`. Oncor's queue
   added as [E6] (13:44).
