@@ -72,4 +72,7 @@ Branches: `wip/c910-notes` (documents: parts A, B, D, the review page, this note
 
 ## Open at the last line written
 
-- Nothing landed. Rows for chain 900 are being written into `docs/state/landing_request_window1.md` on `wip/c910-notes`.
+- Nothing landed.
+- 12:54 **Rows for chain 900 written** (`de38d2a1d`, `docs/state/landing_request_window1.md` on `wip/c910-notes`, "Rows from the old laptop"): C910-1 requested for after 22:30 UTC, `wip/c910-research-land` at `ef2af86c6` (one commit on `origin/main` `01950e859`, cut by `runs/c910/land_cut.sh` from `wip/c910-research` `15ea06029` without the trial cards: 138 files, 2.0 MB; on its clean tree 283 tests passed, 4 skipped; `scv_freeze.py check` 0); C910-2 the documents; C910-3 the extraction mends, offered and not requested; finds C910-F1 to F7.
+- Worktrees of this chain: `C:\Users\lossa\Documents\erw-c910-research` (`wip/c910-research`), `erw-c910-extraction` (`wip/c910-extraction`), `erw-c910-land` (`wip/c910-research-land`). All three are pushed.
+- If this window stops here, what is left: the side-by-side build (session 23014, uncommitted in `erw-c910-research`: `engine.py` and six modules modified, `tests/test_session23014_research_sides.py` new) to be read, committed and requested as its own row; ten near neighbours for it (`docs/state/c910/ten_sides_c910.json`) to be asked; the evidence file's counts once more if a daily run commits before 16:00 UTC (`docs/accelerator/evidence_2026-12-14_counts.py`).

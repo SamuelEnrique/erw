@@ -90,7 +90,12 @@ For Samuel. Short bullets. Kept current; the newest state is at the top. Times U
 
 ## Rows for chain 900
 
-- None requested yet. They will be listed here and in `docs/state/landing_request_window1.md` on `wip/c910-notes`, for landing after 22:30 UTC (14:30 PST).
+In `docs/state/landing_request_window1.md` on `wip/c910-notes`, under "Rows from the old laptop":
+
+- **C910-1, requested for after 22:30 UTC (14:30 PST):** `wip/c910-research-land` at `ef2af86c6`, one commit on main: the ten answers, their tests, the method note's section, the stored CSV, Python and Stata files. Gated here: 283 tests passed, 4 skipped, 0 failed; the freeze check 0; none of 192 earlier test questions changes hands. It touches no table, no `site/` file and no page a visitor sees.
+- **C910-2, requested when a landing is being made anyway:** the documents of `wip/c910-notes`.
+- **C910-3, not requested:** `wip/c910-extraction`. Landing its policy patch changes `policy_actions` at the next daily run; it waits on question 4 below and on a read of the changed rows.
+- **Seven finds for window 1** (C910-F1 to F7), none mended here: the daily PJM request against the letter; 24 policy rows never derived; the stated country lost in `datacenter_facilities`; "three worked records" in three places where the files hold four; `docs/platform-tools.md` behind the tools; the stored Research answers rebuilt by no schedule; `docs/licenses.md` calling 2,062 labelled requests "publishers".
 
 ## Decisions made without you, each undone by one commit or one constant
 
@@ -102,5 +107,5 @@ For Samuel. Short bullets. Kept current; the newest state is at the top. Times U
 ## Not done yet
 
 - A cold second read of the evidence file by a reader who saw none of the work (running), and its counts once more: main moved at 12:28 UTC (EPA AVERT's two tables registered: 720 tables).
-- "Side by side" for the 7 comparison questions (running).
-- A slim branch for landing, and the rows for chain 900.
+- "Side by side" for the 7 comparison questions (running at 12:55 UTC; it will be a row of its own).
+- The flat load's tons at EPA AVERT's marginal rate, beside the average: the table was registered on main at 12:28 UTC and is on neither Redivis nor the archive yet, so it cannot be read on this machine today.
