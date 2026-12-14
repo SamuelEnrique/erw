@@ -1,4 +1,4 @@
-* Reproduces chart_2.csv from the ERW table eia_lng_exports_monthly: entity eia:NGM_EPG0_ENG_YCAM-Z00_MMCF, variable export_volume.
+* Reproduces chart_2.csv from the ERW table eia_lng_exports_monthly: entity eia:NGM_EPG0_ENG_YSPL-Z00_MMCF, variable export_volume.
 * Written by runs/c905/ready.py on 2026-12-14. Run from the repository's folder: do chart_2.do
 clear
 local path "warehouse/output/eia_lng_exports_monthly.csv"
@@ -13,7 +13,7 @@ while substr(`"`macval(line)'"', 1, 1) == "#" {
 }
 file close `fh'
 import delimited using "`path'", rowrange(`=`skip'+2') varnames(`=`skip'+1') stringcols(_all) clear
-keep if entity == "eia:NGM_EPG0_ENG_YCAM-Z00_MMCF"
+keep if entity == "eia:NGM_EPG0_ENG_YSPL-Z00_MMCF"
 keep if variable == "export_volume"
 gen period = substr(ts_utc, 1, 10)
 destring value, replace force

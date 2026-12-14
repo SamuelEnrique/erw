@@ -1,4 +1,4 @@
-"""Reproduces chart_2.csv from the ERW table eia_lng_exports_monthly alone (no ERW code): entity eia:NGM_EPG0_ENG_YCAM-Z00_MMCF, variable export_volume.
+"""Reproduces chart_2.csv from the ERW table eia_lng_exports_monthly alone (no ERW code): entity eia:NGM_EPG0_ENG_YSPL-Z00_MMCF, variable export_volume.
 Written by runs/c905/ready.py on 2026-12-14. Usage: python chart_2.py [path/to/eia_lng_exports_monthly.csv] > chart_2.csv
 """
 import csv
@@ -10,7 +10,7 @@ head = 0
 while lines[head].startswith("#"):      # the provenance header: counted, never read as rows
     head += 1
 rows = list(csv.DictReader(lines[head:]))
-mine = [r for r in rows if r["entity"] == "eia:NGM_EPG0_ENG_YCAM-Z00_MMCF" and r["variable"] == "export_volume"]
+mine = [r for r in rows if r["entity"] == "eia:NGM_EPG0_ENG_YSPL-Z00_MMCF" and r["variable"] == "export_volume"]
 mine = [r for r in mine if r.get("unit", "MMcf") == "MMcf"]
 mine = [r for r in mine if str(r.get("x_projected", "")).lower() != "projected"]      # no projection
 pts = sorted((r["ts_utc"][:10], float(r["value"])) for r in mine if r["value"] not in ("", "NA", "nan"))
