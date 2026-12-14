@@ -6,16 +6,16 @@ Stata file that reproduce the values from the table alone. A refused niche has i
 
 | # | Niche | Fit | Charts ready | Folder |
 |---:|---|---|---:|---|
-| 1 | Merchant battery storage in ERCOT | fits | 4 | `01_ercot_merchant_storage/` |
-| 2 | Curtailed wind and solar power and where the surplus goes | fits | 3 | `02_curtailment_surplus/` |
-| 3 | US LNG export terminals | fits | 3 | `03_lng_exports/` |
-| 4 | Projects that leave the interconnection queue | fits | 3 | `04_queue_withdrawals/` |
-| 5 | Public EV fast charging in the US | fits | 3 | `05_ev_fast_charging/` |
-| 6 | Renewable natural gas for transport (D3 RINs) | fits | 2 | `06_rng_transport/` |
-| 7 | Geothermal power in the US | fits | 2 | `07_geothermal_power/` |
-| 8 | Time to connect new power plants to the grid | fits | 2 | `08_generator_time_to_connect/` |
-| 9 | US wood pellet production for export | fits | 2 | `09_wood_pellets/` |
-| 10 | Uranium and enrichment for US reactors | fits | 2 | `10_uranium_fuel/` |
+| 1 | US LNG export terminals | fits | 3 | `01_lng_exports/` |
+| 2 | Projects that leave the interconnection queue | fits | 3 | `02_queue_withdrawals/` |
+| 3 | Public EV fast charging in the US | fits | 3 | `03_ev_fast_charging/` |
+| 4 | Renewable natural gas for transport (D3 RINs) | fits | 2 | `04_rng_transport/` |
+| 5 | Geothermal power in the US | fits | 2 | `05_geothermal_power/` |
+| 6 | Time to connect new power plants to the grid | fits | 2 | `06_generator_time_to_connect/` |
+| 7 | Curtailed wind and solar power and where the surplus goes | fits | 2 | `07_curtailment_surplus/` |
+| 8 | US wood pellet production for export | fits | 2 | `08_wood_pellets/` |
+| 9 | Uranium and enrichment for US reactors | fits | 2 | `09_uranium_fuel/` |
+| 10 | Merchant battery storage in ERCOT | refused | 1 | `10_ercot_merchant_storage/` |
 | 11 | Datacenter time to power | refused | 0 | `11_datacenter_time_to_power/` |
 | 12 | Gas plants beside data centers | refused | 0 | `12_gas_beside_datacenters/` |
 | 13 | Large-load waits for power, where they are measured | refused | 0 | `13_large_load_waits/` |

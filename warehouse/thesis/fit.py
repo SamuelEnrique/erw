@@ -62,6 +62,9 @@ PER_TABLE = 2               # at most two charts from one table (series.one_char
 HELD = re.compile(r"(?:^|[:_|/\s,(])(?:pjm|miso|nyiso|nyis|isone|isne|iso-ne|iso_ne|spp|swpp)(?:[:_|.\-/\s,)]|$)", re.I)
 
 
+BATTERY = re.compile(r"\b(?:batter(?:y|ies)(?![ -]electric)|(?<!gas )(?<!natural gas )(?<!underground )storage)\b", re.I)      # not a battery electric vehicle, not gas in storage
+
+
 def own(table, entity, variable, measure, what):
     """A series that answers a niche's question: the table, regular expressions for the entity and the variable (whole
     match), the measure it gives (two rules of one measure count once) and what it is, in words."""
@@ -310,6 +313,10 @@ def check(niche, cat, today=None, table_dir=None):
                 if not why:
                     state, why = currency(e, today, pts)
                     why = why if state != "current" else ""
+                # chain 905 (both readers of curtailment try 1: "Battery charging energy in CAISO is higher than a year earlier"):
+                # the readers' bar (line 7) admits no trend or title about batteries or storage, so no such series is drawn
+                if not why and BATTERY.search(f"{rule['measure']} {rule['what']} {e.get('variable', '')} {e.get('title', '')}"):
+                    why = "about batteries or storage: the readers' bar admits no trend about them"
                 if not why and pts:
                     since = level(pts)
                     if since:

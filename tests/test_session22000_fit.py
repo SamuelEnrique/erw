@@ -71,12 +71,19 @@ class Check(unittest.TestCase):
         shutil.rmtree(self.dir, ignore_errors=True)
 
     def test_two_current_series_fit_and_one_refuses(self):
-        cat = [entry("storage_buildout_monthly", "iso:ercot", "battery_operating_mw", "2015-01-01 to 2026-10-01"),
-               entry("ercot_as_prices_monthly", "ercot:RRS", "mcpc_dam_mean", "2018-01-01 to 2026-10-01")]
-        r = FT.check("Merchant battery storage in ERCOT", cat, TODAY)
+        cat = [entry("iso_curtailment_monthly", "caiso:ISO", "curtailed_solar_mwh", "2014-06-01 to 2026-11-01"),
+               entry("iso_curtailment_monthly", "caiso:ISO", "share_curtailed_pct", "2014-05-01 to 2026-10-01"),
+               entry("caiso_curtailment_profile", "caiso:ISO", "battery_charging_mwh", "2025-09-01 to 2026-11-01")]
+        r = FT.check("curtailment", cat, TODAY)
         self.assertTrue(r["ok"])
         self.assertEqual(len(r["drawable"]), 2)
         self.assertEqual(r["refusal"], "")
+        # chain 905: the readers' bar (line 7) admits no trend about batteries or storage: that series is not drawn
+        self.assertTrue(any("batteries or storage" in u["why"] for u in r["unfit"] if "battery_charging" in u.get("id", u.get("rule", ""))))
+        storage = [entry("storage_buildout_monthly", "iso:ercot", "battery_operating_mw", "2015-01-01 to 2026-10-01"),
+                   entry("ercot_as_prices_monthly", "ercot:RRS", "mcpc_dam_mean", "2018-01-01 to 2026-10-01")]
+        self.assertFalse(FT.check("Merchant battery storage in ERCOT", storage, TODAY)["ok"])
+        cat = storage
         r = FT.check("Merchant battery storage in ERCOT", cat[:1] + [entry("storage_buildout_monthly", "us:total", "battery_operating_mw", "2015-01-01 to 2026-10-01")], TODAY)
         self.assertFalse(r["ok"])
         self.assertIn('Thesis Builder does not write "Merchant battery storage in ERCOT"', r["refusal"])

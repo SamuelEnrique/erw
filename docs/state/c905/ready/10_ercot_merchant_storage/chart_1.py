@@ -1,17 +1,17 @@
-"""Reproduces chart_3.csv from the ERW table caiso_curtailment_profile alone (no ERW code): entity caiso:ISO, variable battery_charging_mwh.
-Written by runs/c905/ready.py on 2026-12-14. Usage: python chart_3.py [path/to/caiso_curtailment_profile.csv] > chart_3.csv
+"""Reproduces chart_1.csv from the ERW table ercot_as_prices_monthly alone (no ERW code): entity ercot:NSPIN, variable mcpc_dam_mean.
+Written by runs/c905/ready.py on 2026-12-14. Usage: python chart_1.py [path/to/ercot_as_prices_monthly.csv] > chart_1.csv
 """
 import csv
 import sys
 
-path = sys.argv[1] if len(sys.argv) > 1 else "warehouse/output/caiso_curtailment_profile.csv"
+path = sys.argv[1] if len(sys.argv) > 1 else "warehouse/output/ercot_as_prices_monthly.csv"
 lines = open(path, encoding="utf-8").read().splitlines()
 head = 0
 while lines[head].startswith("#"):      # the provenance header: counted, never read as rows
     head += 1
 rows = list(csv.DictReader(lines[head:]))
-mine = [r for r in rows if r["entity"] == "caiso:ISO" and r["variable"] == "battery_charging_mwh"]
-mine = [r for r in mine if r.get("unit", "MWh") == "MWh"]
+mine = [r for r in rows if r["entity"] == "ercot:NSPIN" and r["variable"] == "mcpc_dam_mean"]
+mine = [r for r in mine if r.get("unit", "USD/MW-hour") == "USD/MW-hour"]
 mine = [r for r in mine if str(r.get("x_projected", "")).lower() != "projected"]      # no projection
 pts = sorted((r["ts_utc"][:10], float(r["value"])) for r in mine if r["value"] not in ("", "NA", "nan"))
 # a month that had not ended when the table was retrieved (its header's Retrieved line) is not drawn
