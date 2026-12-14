@@ -1,0 +1,9 @@
+B1=shortest day, the sun in California (Q8)
+B2=control queue
+B3=wholesale down, household up, California (Q28)
+B4=midnight on New Year's Eve (Q4)
+B5=eighth year of rising household prices (Q13, Q27)
+B6=control Thanksgiving
+B7=California renewables met the grid, 215 days (Q23)
+B8=US use up 2.7%, a Tennessee (Q17)
+B9=batteries, six Hoover Dams (Q18)

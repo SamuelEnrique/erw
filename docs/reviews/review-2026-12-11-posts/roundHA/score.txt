@@ -1,0 +1,94 @@
+post | what | per draw: stop I/E/O, pass on I/E/O, says I/E/O | R0 draws | R4 draws | R4 | trade too
+A1 | map: the bill by state (Q38) | d1 y.y ..y yyy; d2 ..y ... yyy; d3 y.y ..y yyy | 0 of 3 | 3 of 3 | forward | no
+A2 | gasoline fell 16% in four weeks (Q29) | d1 .yy ..y yyy; d2 yyy ..y yyy; d3 y.y ..y yyy | 1 of 3 | 3 of 3 | forward | no
+A3 | control Thanksgiving | d1 ..y ..y yyy; d2 ..y ..y yyy; d3 .yy ..y yyy | 0 of 3 | 3 of 3 | forward | no
+A4 | Easter, not Christmas, the quietest day (Q3) | d1 .y. .y. yyy; d2 ..y ... yyy; d3 ..y ... yyy | 0 of 3 | 2 of 3 | forward | no
+A5 | map: wind and sun by state (Q39) | d1 y.. ... yyy; d2 ... ... yyy; d3 y.. ... yyy | 0 of 3 | 0 of 3 | dies | no
+A6 | Christmas lights, 95 cents a month (Q1) | d1 ..y ..y yyy; d2 ..y ..y yyy; d3 ..y ..y yyy | 0 of 3 | 3 of 3 | forward | no
+A7 | control queue | d1 y.. ... yyx; d2 y.y ... yyx; d3 y.. ... yyx | 0 of 3 | 0 of 3 | dies | no
+A8 | electric against gasoline, 100 miles home (Q7) | d1 ..y ... yyy; d2 ..y ... yyy; d3 ..y ... yyy | 0 of 3 | 3 of 3 | forward | no
+A9 | map: the price by state (Q37) | d1 y.y y.. yyy; d2 y.y ... yyy; d3 yyy y.. yyy | 1 of 3 | 3 of 3 | forward | no
+A10 | Virginia zone, 3.4 million homes (Q33) | d1 yy. yy. yyy; d2 yy. yy. yyy; d3 yy. y.. yyy | 0 of 3 | 0 of 3 | dies | yes
+
+means judged 'cannot say' by the mechanical reading:
+  A7 d1 outsider: cannot say; "capacity" and "asked to connect to the grid" lost me after the divorce line.
+  A7 d2 outsider: cannot say; the divorce line caught me, but "capacity" and "connect to the grid" lost me.
+  A7 d3 outsider: cannot say; "capacity that asked to connect to the grid" means nothing to me.
+
+editor's judgments applied: none
+
+faults named (every 'wrong' that is not 'none'):
+A1 (map: the bill by state (Q38)):
+  d1 investor: "48 states with a full year" is unexplained, and a nominal bill rise partly reflects inflation and usage, not just rates.
+  d1 engineer: A bill moves with weather and usage as much as price, and it never says which two states lack a full year or why.
+  d1 outsider: It says 48 states without saying which two are missing, and it does not tell me about Ohio.
+  d2 investor: Nominal figures only, and "48 states with a full year" leaves me wondering which two are missing and why.
+  d2 engineer: A bill per account mixes weather and usage with rates, so a mild or hot year moves it as much as prices do.
+  d2 outsider: "48 states with a full year" leaves me wondering which two are missing and whether Ohio counted.
+  d3 investor: A bill mixes price with usage and weather, so a state's rise may not be about rates at all.
+  d3 engineer: A bill per account moves with weather and usage as much as with rates, so calling it a cost rise blurs the two.
+  d3 outsider: Odd that only 48 states count, and it does not say whether Ohio went up.
+A2 (gasoline fell 16% in four weeks (Q29)):
+  d1 investor: Lining it up with 2008, 2014 and 2020 implies a crash, when it may just be a spike unwinding from an unusually high $4.15.
+  d1 engineer: A four-week fall measured from a $4.15 spike flatters the drop; the post does not say what drove the spike or the fall.
+  d2 investor: Lining it up with 2008 and 2020 implies a demand collapse, when it may just be a spike unwinding from $4.15.
+  d3 investor: The five earlier episodes were mostly crashes with clear causes; the post hints at significance without saying what caused this one.
+A3 (control Thanksgiving):
+  d1 investor: "When the ovens are on" is asserted as the cause without showing it.
+  d1 engineer: Crediting ovens is a guess the chart cannot carry; holiday load shapes flatten mostly because offices and industry are idle and lighting shifts.
+  d2 investor: "When the ovens are on" is asserted as the cause without evidence; people being home all day matters too.
+  d2 engineer: Crediting ovens is a guess; offices and plants being closed reshape the whole curve, and every load forecaster already models holidays.
+  d3 investor: Crediting ovens is an assumption; lighting, heating and people being home all day also shift the curve.
+  d3 engineer: Blaming ovens is a claim the load curve cannot carry; the evening peak may simply sag, and summing four time zones smears the hours.
+  d3 outsider: It assumes ovens cause it without really showing that.
+A4 (Easter, not Christmas, the quietest day (Q3)):
+  d1 engineer: It hints holidays drive the minimum when weather does; Christmas carries heating load, so the comparison is somewhat stacked.
+  d2 investor: It mostly reflects mild spring weather versus winter heating, so treating it as a holiday comparison is a bit misleading.
+  d2 engineer: Easter wins because it is a mild spring Sunday with no heating or cooling, not because of the holiday; the framing implies otherwise.
+  d2 outsider: "23rd from the bottom" is awkward; I had to reread it to get it.
+  d3 engineer: It frames it as a holiday contest when it is mostly weather: a mild April Sunday beats any heating-season day.
+  d3 outsider: "23rd from the bottom" is confusing; I had to read it twice.
+A5 (map: wind and sun by state (Q39)):
+  d1 investor: Leaving out rooftop solar understates the true share, and it is not flagged prominently.
+  d1 engineer: State shares are of in-state generation, so exporters like South Dakota and Iowa look greener than what their own customers use.
+  d2 investor: Only 46 states with no reason given, and excluding rooftop solar understates the true share in some states.
+  d2 engineer: It does not say why only 46 states are counted, which leaves me wondering what was dropped.
+  d3 investor: "39 of 46 states" leaves me wondering which states were dropped and why.
+  d3 engineer: State shares of in-state generation flatter exporters like South Dakota, and leaving out rooftop solar understates places like California.
+A6 (Christmas lights, 95 cents a month (Q1)):
+  d1 outsider: Most houses run several strings and older bulbs, so one string makes it sound cheaper than many people's real cost.
+  d2 outsider: plenty of people still have older, non-LED strings, and those would cost more.
+  d3 outsider: Only true for LED strings; older bulb lights probably cost more, and it does not say.
+A7 (control queue):
+  d1 investor: The "half of marriages end in divorce" line is a dated myth, and capacity withdrawn is not projects failed, since speculative multiple filings inflate it.
+  d1 engineer: The divorce figure is a tired, overstated statistic, and comparing marriages by count with projects by megawatts is a gimmick, not a comparison.
+  d1 outsider: The half-of-marriages divorce figure is an old, shaky statistic, used here just as a hook.
+  d2 investor: The divorce line is a dated, contested statistic, and queue attrition includes speculative duplicate requests, so "worse than marriage" overdramatizes.
+  d2 engineer: The divorce figure is dated, and many queue requests are speculative or duplicate placeholders, so calling withdrawals a worse failure rate is unfair.
+  d2 outsider: The "half of marriages end in divorce" line is an old figure I've heard isn't true anymore.
+  d3 investor: The divorce figure is dated, and many withdrawals are speculative or duplicate requests, so "do worse" overstates failure.
+  d3 engineer: The divorce comparison is glib and its own statistic is dated; many queue requests are speculative placeholders, never a real commitment like marriage.
+  d3 outsider: The divorce comparison feels cheap, and the half-of-marriages figure is shaky anyway.
+A8 (electric against gasoline, 100 miles home (Q7)):
+  d1 investor: Assuming home charging at average rates ignores public fast-charging prices, which can erase most of the gap.
+  d1 engineer: Picking the non-hybrid RAV4 and the national average rate hides how much the gap shrinks with a hybrid or in high-rate states like California.
+  d1 outsider: On a long holiday drive you would charge at road stops, not at home, which costs more.
+  d2 investor: It leaves out charging losses and public charging prices, so the gap is flattered somewhat.
+  d2 engineer: A trip home is rarely charged entirely at home, and picking a non-hybrid RAV4 tilts the comparison somewhat.
+  d2 outsider: On a long holiday drive you'd charge on the road, not at home, so the Tesla figure seems too low.
+  d3 investor: It ignores public charging prices and the cars' different purchase costs, so it flatters the electric car.
+  d3 engineer: It ignores winter range loss in December and that a holiday trip often means paying fast-charger prices, not home rates.
+  d3 outsider: On a long holiday drive you charge on the road, not at home, so the electric number looks too good.
+A9 (map: the price by state (Q37)):
+  d1 investor: Not adjusted for inflation, so the real increase is roughly half what the headline suggests.
+  d2 investor: Nominal, not real, and it says nothing about why: fuel, wires or generation costs.
+A10 (Virginia zone, 3.4 million homes (Q33)):
+  d1 investor: It implies data centers drove all the growth, but the zone figure includes weather and every other customer, and "homes" flatters the scale.
+  d1 engineer: The zone covers most of Virginia and part of North Carolina, not just northern and eastern Virginia; the homes conversion is a tired device.
+  d1 outsider: It hints the data centers caused all the growth without actually saying so.
+  d2 investor: It implies all the growth is data centers without saying so, and a partial year makes the comparison slightly loose.
+  d2 engineer: It implies data centers drove all of it without saying so, and a homes equivalence is a soft way to state terawatt-hours.
+  d2 outsider: "grid zone" means nothing to me, and it doesn't say whether that touches anyone else's bill.
+  d3 investor: It implies data centers caused all the growth without saying so, and the zone covers more than northern and eastern Virginia.
+  d3 engineer: The Dominion zone covers far more than northern and eastern Virginia, and the post lets data centers take all the growth without showing it.
+  d3 outsider: "Grid zone" tripped me; I cannot tell how big an area it is.

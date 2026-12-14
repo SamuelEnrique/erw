@@ -102,6 +102,18 @@ adds each source of session 165, its terms word for word, what was pulled and wh
   Nothing on the page speaks of automated requests. The use here is research and nothing of Alberta's is published:
   held internal. Whether this project's use is "non-commercial" is the owner's to weigh.
 
+## ERCOT (Texas): aggregates only (chain 870, 11 December 2026)
+
+Texas is the third US jurisdiction in `large_load_wait_summary`, beside the New York ISO and Bonneville, but not in the same way. **ERCOT publishes no request by name, number or size**, so no Texas wait can be followed request by request as New York's and Bonneville's are. The monthly report ERCOT's Nodal Protocol section 3.2.7 asks for (NPRR1267, approved by the Commission in 2025) would aggregate requests by load zone, transmission provider, load type, the quarter the request was submitted, the quarter energization was requested, size and status, with at least five customers a category; ERCOT's list of approved revision requests gives it no effective date ("upon system implementation"), and no such report is posted. ERCOT's monthly queue charts are pictures, and the ERW reads no number off a picture.
+
+What ERCOT does state, in dated documents, is read by code from the documents as saved, each figure from its own sentence with its slide or page and address in the row's note (`x_note`):
+
+- **Held by the pause** (`llwaitsum:ercot:approval_to_energize_paused`): ERCOT's Batch Zero update to its Technical Advisory Committee (26 August 2026, slide 10) counts 17 large loads that "have finished all ERCOT processes except have not received ERCOT's approval to energize", and its slide 2 dates the pause to 3 August 2026. Every one of them had waited at least the 23 days between the two dates for that approval alone: `waited_at_least`, a lower bound, with all 17 counted as lower bounds and none as measured. ERCOT said it would approve no data-center load until its Batch Zero verification was complete, and filed the verification's results on 10 December 2026 (its audit report, page 12), 129 days after the pause began; its approved total stood at 9,456 MW in both its July and its October 2026 operational overviews. Both facts are in the note, not in a bound: neither says when a given load was approved.
+- **Two QSA cohorts** (`llwaitsum:ercot:qsa_2026_08_...` and `..._2026_11_...`): the same deck (slide 8) projects energization in Q1 2027 for the 6 loads of the 1 August 2026 Quarterly Stability Assessment and in Q2 2027 for the 17 potentially eligible for the 1 November one. `expected_at_least` and `expected_at_most` are the days from the assessment's date to the projected quarter's first and last day: ERCOT's projection, never a measured wait. ERCOT says inclusion in a QSA does not by itself authorize energization.
+- **Batch Zero** (`llwaitsum:ercot:batch_zero_qualified`): 344 loads qualified on the verification (the audit report's table, page 7; 18 disqualified); ERCOT was required to publish the Batch Zero study's report on 9 April 2027 (page 10). No energization date is stated for them, so no interval is made.
+
+ERCOT's terms allow its raw data to be "used, reproduced, and redistributed in compilations, charts, and analyses", so Texas's rows carry the verdict public; the table stays internal while any publisher's rows are.
+
 ## ISO New England: nothing can be followed
 
 - Its terms were read first (`https://www.iso-ne.com/legal-privacy`, saved 9 October 2026 00:43:38 UTC, sha256

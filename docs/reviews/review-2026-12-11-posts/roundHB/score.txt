@@ -1,0 +1,98 @@
+post | what | per draw: stop I/E/O, pass on I/E/O, says I/E/O | R0 draws | R4 draws | R4 | trade too
+B1 | shortest day, the sun in California (Q8) | d1 .y. ... yyy; d2 ... ... yyy; d3 ... ... yyy | 0 of 3 | 0 of 3 | dies | no
+B2 | control queue | d1 y.y ... yyy; d2 y.y ... yyy; d3 ..y ... yyy | 0 of 3 | 3 of 3 | forward | no
+B3 | wholesale down, household up, California (Q28) | d1 y.y y.y yyy; d2 y.y y.. yyy; d3 y.y y.. yyy | 0 of 3 | 3 of 3 | forward | no
+B4 | midnight on New Year's Eve (Q4) | d1 .yy ... yyy; d2 .yy ... yyy; d3 .y. .y. yyy | 0 of 3 | 2 of 3 | forward | no
+B5 | eighth year of rising household prices (Q13, Q27) | d1 ..y ..y yyy; d2 y.y y.y yyy; d3 ..y ..y yyy | 0 of 3 | 3 of 3 | forward | no
+B6 | control Thanksgiving | d1 .yy ..y yyy; d2 .yy ..y yyy; d3 .yy ..y yyy | 0 of 3 | 3 of 3 | forward | no
+B7 | California renewables met the grid, 215 days (Q23) | d1 yy. ... yyy; d2 yy. ... yyy; d3 .y. ... yyx | 0 of 3 | 0 of 3 | dies | yes
+B8 | US use up 2.7%, a Tennessee (Q17) | d1 yy. yy. yyy; d2 yy. y.. yyy; d3 yy. yy. yyy | 0 of 3 | 0 of 3 | dies | yes
+B9 | batteries, six Hoover Dams (Q18) | d1 y.. ... yyx; d2 y.. ... yyx; d3 yy. ... yyy | 0 of 3 | 0 of 3 | dies | no
+
+means judged 'cannot say' by the mechanical reading:
+  B7 d3 outsider: cannot say for sure; something about California's renewables covering its needs for an hour on more days, but then gas still ran, which conf
+  B9 d1 outsider: cannot say; "megawatts" and batteries compared to Hoover Dams lost me, I guess lots of big batteries were added.
+  B9 d2 outsider: cannot say exactly; lots of big batteries were added, but "megawatts" lost me and I do not know what six Hoover Dams of batteries means.
+
+editor's judgments applied: none
+
+faults named (every 'wrong' that is not 'none'):
+B1 (shortest day, the sun in California (Q8)):
+  d1 investor: A single day each is weather-dependent, so this could be a cloudy day rather than the season.
+  d1 engineer: One day each is weather and weekday luck; both solstices fell on weekends, which lifts the share by lowering load.
+  d2 engineer: Two single days are at the mercy of weather, so one cloudy or clear day could move either number a lot.
+  d3 investor: Leaving out rooftop solar understates the sun's real share, and a winter-summer ratio is not news to anyone in the sector.
+  d3 engineer: One day against one day depends on clouds and load that day, so "half" is partly weather, not just daylight.
+B2 (control queue):
+  d1 investor: The divorce line is a tired myth, and speculative queue requests are not failed marriages; many were placeholders from the start.
+  d1 engineer: The divorce line is a tired, inaccurate hook, and speculative queue requests withdrawing is not projects "doing worse" than marriages.
+  d1 outsider: Comparing power projects to marriages is a cheap hook, and the "half of marriages end in divorce" line is an old, shaky number.
+  d2 investor: It sets a share of marriages against a share of megawatts, and the divorce figure is a dated cliche, so the comparison is decorative, not analytical.
+  d2 engineer: The divorce comparison is cheap: many queue requests are speculative placeholders filed in bulk, nothing like a marriage, and the divorce figure itself is shaky.
+  d2 outsider: The divorce line is a tired, shaky statistic, and comparing marriages to power projects is just a gimmick.
+  d3 investor: The divorce figure is dated and the comparison is cute but unfair, since speculative developers file many duplicate queue requests expecting most to die.
+  d3 engineer: The divorce comparison is a gimmick: a queue position is a cheap option, many are speculative duplicates, and "half of marriages" is itself a shaky figure.
+  d3 outsider: The divorce comparison is a cheap hook, and "half of marriages end in divorce" is an old, shaky number.
+B3 (wholesale down, household up, California (Q28)):
+  d1 investor: It compares a Southern California market price with a statewide household price, and household bills are mostly wires and wildfire costs anyway.
+  d1 engineer: Wholesale energy is a small slice of a California retail bill, so setting the two side by side implies a link that barely exists.
+  d1 outsider: It doesn't say why, so it makes the power company look greedy without explaining; "wholesale" I only half understand.
+  d2 investor: It sets a Southern California market price beside a statewide retail price, and retail is mostly wires, wildfire and policy costs, not energy.
+  d2 engineer: It sets one hub's wholesale price against a statewide retail rate, and energy is a small slice of a California bill dominated by wires and wildfire costs.
+  d2 outsider: It hints someone is pocketing the difference but never says why bills rose, which feels a bit unfair without an explanation.
+  d3 investor: It sets a Southern California wholesale price against a statewide household price, so the two lines do not quite cover the same thing.
+  d3 engineer: It implies retail should follow wholesale, but energy is a minor part of California rates, and it compares a Southern California price with a statewide one.
+  d3 outsider: It hints someone is pocketing the difference but never says why bills rose, which feels a little unfair.
+B4 (midnight on New Year's Eve (Q4)):
+  d1 engineer: "Midnight" in Eastern time is 9 pm in California, so the national curve blends time zones and blurs any midnight effect.
+  d2 engineer: Midnight Eastern is 9 pm in the West, so the Lower 48 total at "midnight" mixes time zones and blurs any midnight effect.
+  d3 engineer: Midnight Eastern is only 9 pm in the West, so a national hourly curve cannot isolate "midnight", and the two nights' temperatures are not matched.
+B5 (eighth year of rising household prices (Q13, Q27)):
+  d1 investor: Nominal prices, so much of the eight-year streak is just inflation; real prices were roughly flat in the early years.
+  d1 engineer: A nominal streak through an inflationary period overstates it; general inflation explains a good part of the rise since 2021.
+  d1 outsider: Not counting inflation makes it sound worse, since groceries and everything else went up too.
+  d2 investor: Unadjusted for inflation, the streak and the one-third rise look worse than the real increase, which matters given 2021 to 2023 inflation.
+  d2 engineer: In nominal terms, "a third more since 2021" overstates things, since general inflation took a large share of that rise.
+  d2 outsider: Not adjusting for inflation makes the rise sound bigger than it really is, since everything went up since 2021.
+  d3 investor: In nominal terms, so a good part of the rise since 2021 is general inflation, which the headline glosses over.
+  d3 engineer: The eight-year streak leans on inflation; adjusted for it, much of the rise since 2021 shrinks, and a nominal streak is a weak headline.
+  d3 outsider: Calling it "this year" when it only covers through September, and not adjusting for inflation makes the jump look bigger.
+B6 (control Thanksgiving):
+  d1 investor: "When the ovens are on" is an assumed cause, not shown, and the post gives no data period.
+  d1 engineer: Saying the ovens cause it is a guess the chart cannot support; the profile looks like an ordinary holiday or weekend, with commercial load gone.
+  d1 outsider: It says the ovens cause it but gives no proof or source.
+  d2 investor: Crediting the shift to ovens is a guess; offices and factories being shut likely matters more, and no year is named.
+  d2 engineer: A load curve cannot show that ovens cause the shift, since closed offices and changed routines reshape the whole day, and no year or region is given.
+  d2 outsider: Lots of people cook on gas ovens, so I am not sure it is really the ovens.
+  d3 investor: Crediting ovens alone is a guess; the post shows a shift, not its cause.
+  d3 engineer: "When the ovens are on" is a causal claim the chart cannot carry; the evening peak mostly drops because commercial and industrial load is off.
+  d3 outsider: It says the ovens cause it, but the post doesn't show that; it's a guess, even if a good one.
+B7 (California renewables met the grid, 215 days (Q23)):
+  d1 investor: "Made as much power as the grid was using" reads like 100% renewable hours, though gas and imports still ran, so the surplus went to exports, storage or curtailment.
+  d1 engineer: Matching load while gas and imports still run means surplus went to exports, storage or curtailment; the headline still invites a "100% renewable" reading.
+  d1 outsider: "At least an hour" is a pretty low bar, and it admits gas still ran then.
+  d2 investor: "Made as much power as the grid was using" invites reading it as 100% renewable hours, though gas and imports still ran.
+  d2 engineer: "Matched use" invites reading the hours as 100% renewable, when the surplus was exported or curtailed while gas still ran; the caveat helps, but only partly.
+  d2 outsider: It says renewables made as much as was used, then says gas still ran, which confused me.
+  d3 investor: "Made as much power as the grid was using" reads like a fully clean grid, though gas and imports ran and the surplus was exported or curtailed.
+  d3 engineer: Mostly fair, but matching load in one hour says little while gas still ran and exports and curtailment rose in those hours.
+  d3 outsider: Saying renewables made as much as was used, then saying gas still ran, sounds contradictory.
+B8 (US use up 2.7%, a Tennessee (Q17)):
+  d1 investor: Not weather-adjusted and gives no cause, so I cannot tell how much is data centers versus a hot summer or cold winter.
+  d1 engineer: It is not weather-normalized, so part of the 2.7% may be weather rather than structural growth.
+  d1 outsider: It doesn't say why use went up, and the year isn't even finished.
+  d2 investor: It does not say how much is weather rather than data centers or electrification, which is the part I care about.
+  d2 engineer: Growth is not weather-adjusted, and it compares a partial year with Tennessee's full year, though the size is roughly right.
+  d3 investor: It is not weather-adjusted, so part of the gain could be a hotter summer or colder winter rather than structural demand.
+  d3 engineer: It is not weather-normalised, so it cannot say how much is structural growth, and it compares about 49 weeks with Tennessee's full year.
+  d3 outsider: It doesn't say why use went up, and "this year" stops at 10 December.
+B9 (batteries, six Hoover Dams (Q18)):
+  d1 investor: Hoover Dam comparison is misleading: batteries deliver a few hours at that power, the dam runs continuously.
+  d1 engineer: Comparing battery megawatts to Hoover Dam ignores that batteries run for hours, not continuously; energy and capacity factor make the comparison unfair.
+  d1 outsider: A battery and a dam seem like different things, so the comparison feels off, though I can't say why.
+  d2 investor: Comparing battery megawatts to Hoover Dam ignores that batteries run a few hours, and it buries that growth has slowed sharply.
+  d2 engineer: Equating battery megawatts with Hoover Dams ignores duration: a four-hour battery delivers far less energy than a dam, and no MWh figure is given.
+  d2 outsider: A battery only stores power and a dam makes it, so comparing them seems misleading.
+  d3 investor: Comparing battery megawatts to Hoover Dam is misleading, since batteries discharge for a few hours while the dam generates for many.
+  d3 engineer: Comparing battery MW with Hoover Dam MW ignores duration: mostly four-hour batteries are not six Hoovers, and the post gives no MWh.
+  d3 outsider: A battery runs down and a dam keeps going, so "as much power as six Hoover Dams" feels like a stretch.

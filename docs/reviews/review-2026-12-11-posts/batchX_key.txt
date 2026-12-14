@@ -1,0 +1,8 @@
+X1=Christmas lights, video line as built (V2)
+X2=control queue
+X3=Easter, video line as the film is built (V8)
+X4=negative control: batteries (seven of 10 December)
+X5=gasoline fell 15.6%, mended (2014 to 2015, the newest week) (W7)
+X6=control Thanksgiving
+X7=map: the price by state, video line as built (V6)
+X8=negative control: gasoline 11 weeks (seven of 10 December)

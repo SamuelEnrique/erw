@@ -1,0 +1,10 @@
+A1=map: the bill by state (Q38)
+A2=gasoline fell 16% in four weeks (Q29)
+A3=control Thanksgiving
+A4=Easter, not Christmas, the quietest day (Q3)
+A5=map: wind and sun by state (Q39)
+A6=Christmas lights, 95 cents a month (Q1)
+A7=control queue
+A8=electric against gasoline, 100 miles home (Q7)
+A9=map: the price by state (Q37)
+A10=Virginia zone, 3.4 million homes (Q33)
