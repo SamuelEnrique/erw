@@ -365,6 +365,15 @@ class NicheTwo(unittest.TestCase):
         s["points"][2][1] = 31600.0
         self.assertIn("year after year", self.run.title_direction("Capacity under signed agreements has risen sharply year after year", s))
 
+    def test_co_located_load_is_a_large_load(self):
+        self.assertTrue(self.run.scope_out("Interconnection of large loads such as datacenters as customers",
+                                           "FERC accepted PJM's filing on customers seeking to serve co-located load"))
+
+    def test_a_policy_title_sharing_no_word_with_the_niche(self):
+        niche = self.run.scope_words("Time to connect new power plants to the grid: the wait in an interconnection queue")
+        self.assertFalse(niche & self.run.scope_words("Governor Abbott Announces Texas Energy Fund Loan For 860 MW Of New Power In West Texas"))
+        self.assertTrue(niche & self.run.scope_words("FERC approves interconnection queue reforms"))
+
     def test_a_capital_sentence_about_the_rows_is_not_written(self):
         out = self.run.no_rows_talk({"text": "The rows hold no public money. Among the private rounds found are a seed round."}, lambda *_: None)
         self.assertEqual(out["text"], "Among the private rounds found are a seed round.")

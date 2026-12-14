@@ -183,7 +183,7 @@
   },
   {
    "date": "2026-02-12",
-   "what": "The PJM Interconnection's board approved a transmission expansion plan that includes Dominion Energy's Virginia utility building roughly billion in projects.",
+   "what": "The PJM Interconnection's board approved a transmission expansion plan.",
    "kind": "market design or grid operator's rule",
    "rank": 2,
    "parties": "PJM Interconnection; Dominion Energy",
@@ -460,7 +460,7 @@
   },
   {
    "date": "2026-06-09",
-   "what": "The Federal Energy Regulatory Commission approved PJM Interconnection's proposed expedited interconnection track, under which PJM will consider up to interconnection requests a year for resources of at least that can come online within years.",
+   "what": "The Federal Energy Regulatory Commission approved PJM Interconnection's proposed expedited interconnection track.",
    "kind": "order or decision of a regulator, a commission, a governor or a court",
    "rank": 1,
    "parties": "Federal Energy Regulatory Commission; PJM Interconnection",
@@ -592,7 +592,7 @@
   },
   {
    "date": "2026-08-03",
-   "what": "PJM Interconnection announced that new generation projects, capable of generating, qualified to be studied in the first Cycle of its reformed interconnection process.",
+   "what": "PJM Interconnection announced that new generation projects qualified to be studied in the first Cycle of its reformed interconnection process.",
    "kind": "market design or grid operator's rule",
    "rank": 1,
    "parties": "PJM Interconnection",
@@ -699,7 +699,7 @@
   },
   {
    "date": "2026-11-11",
-   "what": "Tapestry completed the first deployment of its HyperQ AI platform for PJM Interconnection's Cycle 1 interconnection review, reviewing site control documentation for 220GW of proposed generation in less than a day.",
+   "what": "Tapestry completed the first deployment of its HyperQ AI platform for PJM Interconnection's Cycle 1 interconnection review.",
    "kind": "construction, first operation or restart step",
    "rank": 2,
    "parties": "Tapestry; PJM Interconnection",

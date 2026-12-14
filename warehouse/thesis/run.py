@@ -2516,6 +2516,7 @@ def scope_words(text):
     """Chain 905: a scope line's or a title's content words, a datacenter written one way ("data centers" is "datacenter")."""
     t = re.sub(r"\bdata[ -]?cent(?:er|re)s?\b", "datacenter", clean(str(text)).lower())
     t = re.sub(r"\blarge[ -]loads?\b", "largeload", re.sub(r"\blarge power users?\b", "largeload", t))
+    t = re.sub(r"\bco-?located loads?\b", "largeload", t)      # chain 905: a load beside a plant is a large load (time to connect try 2)
     return {w.rstrip("s") for w in re.findall(r"[a-z]{4,}", t)} - _SCOPE_STOP
 
 
@@ -4126,6 +4127,13 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             # Data Centers" under Policy, in a report whose scope put large-load interconnection rules out): an action whose
             # title shares two words with one of the scope's own out-of-scope lines is not listed
             out_line = next((x_ for x_ in sc.get("out_of_scope") or [] if p and scope_out(x_.get("item", ""), p.get("title", ""), scope_words(f"{niche} {sc['definition']}"))), None)
+            # chain 905 (both readers of time to connect try 2: a DOE award for reconductoring lines and a Texas loan for a
+            # gas plant under Policy, in a report on interconnection waits): an action whose title shares no word with the
+            # niche's name, definition or in-scope lines is padding; it is not listed
+            niche_sw = scope_words(f"{niche} {sc['definition']} " + " ".join(str(y_.get("item", "")) for y_ in sc.get("in_scope") or []))
+            if p and not out_line and not (niche_sw & scope_words(p.get("title", ""))):
+                log(f"    policy: {clean(p.get('title', ''))[:90]!r} shares no word with the niche; not listed")
+                continue
             if out_line:
                 log(f"    policy: {clean(p.get('title', ''))[:90]!r} is what the scope leaves out ({clean(out_line['item'])[:60]!r}); not listed")
                 continue
@@ -4417,7 +4425,12 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
     # repeats word for word): a timing sentence an evidence bullet already says is not written twice; the bullet stays
     said = {s_.strip() for e in timing["evidence"] for s_ in sentences((e or {}).get("text", "")) if s_.strip()}
     if isinstance(timing["text"], dict) and said:
-        own = [s_ for s_ in sentences(timing["text"].get("text", "")) if s_.strip() not in said]
+        # chain 905 (reader a of time to connect try 2: the sentence again after a bullet's "The queue is in continuous
+        # use:"): a sentence a bullet holds after its own lead-in is the same sentence
+        flat_ = lambda t_: re.sub(r"[^a-z0-9]+", " ", t_.lower()).strip()      # noqa: E731
+        bullets_ = [flat_(b_) for b_ in said]
+        own = [s_ for s_ in sentences(timing["text"].get("text", "")) if s_.strip() not in said
+               and not (len(flat_(s_)) >= 40 and any(flat_(s_) in b_ for b_ in bullets_))]
         if len(own) < len(sentences(timing["text"].get("text", ""))):
             log(f"    timing: {len(sentences(timing['text'].get('text', ''))) - len(own)} sentence(s) an evidence bullet already says; not written twice")
             timing["text"] = dict(timing["text"], text=" ".join(own), sources=timing["text"].get("sources", []) if own else [])

@@ -137,7 +137,8 @@ REPORT_MILLS += ("marketsandmarkets.com", "grandviewresearch.com", "precedencere
                  # market design's definition, a scraped company profile and a stock site behind a company row, content
                  # sites behind a round and a definition, where the grid operator's or the company's own page says it
                  "ainvest.com", "crustdata.com", "6ix.com", "igrownews.com", "howtostoreelectricity.com", "thedailyenergy.com",
-                 "battery-tech.net", "quantlogix.ai")      # Sacra stays readable and labeled (tests 158 and 160, the ruling of 8 October)      # data vendors (cbinsights, dealroom, tracxn) stay readable and labeled: the ruling of 8 October
+                 "battery-tech.net", "quantlogix.ai",
+                 "gccfbd.org", "interconnectionqueues.com")      # Sacra stays readable and labeled (tests 158 and 160, the ruling of 8 October)      # data vendors (cbinsights, dealroom, tracxn) stay readable and labeled: the ruling of 8 October
 SEARCH_BLOCKED = list(LICENSED_HOSTS) + list(REPORT_MILLS)
 # A report mill's release on a newswire (a run of 5 December cited "Electrical Asset Management Software Market
 # Outlook Report 2026-2035 ... 11.5% CAGR and 11.29 billion opportunity" on GlobeNewswire for its incumbents). The wires

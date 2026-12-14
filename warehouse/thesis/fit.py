@@ -121,8 +121,10 @@ NICHES = [
      # months stood beside the nation's 61 unnamed); and not Berkeley Lab's withdrawals by withdrawal date, which count
      # only the requests that carry one (429 GW in 2025, where Berkeley Lab's report says more than 750)
      "own": [own("interconnection_durations_summary", r"lbnl_durations:us", r"median_months", "median months to operation", "median months from interconnection request to operation, US, by the year projects began operating (Berkeley Lab)"),
-             own("interconnection_queue_summary", r"queue:us:all", r"mw_entered", "MW entering the queue", "MW of requests entering US interconnection queues in the year"),
-             own("interconnection_agreements_by_grid", r"interconnection_agreements:us", r"mw_signed_in_year", "MW of agreements signed", "MW of interconnection agreements signed in the year, US")],
+             own("interconnection_queue_summary", r"queue:us:all", r"mw_entered", "MW entering the queue", "MW of requests entering US interconnection queues in the year")],
+     # chain 905 (both readers of time to connect try 2: "875 MW in 2015" of agreements for the whole country): the
+     # agreements by year count the requests whose agreement date Berkeley Lab's file records, few in the early years;
+     # not the nation's agreements, and not drawn as such
      "near": []},
     {"key": "large_load_waits", "name": "Large-load waits for power, where they are measured",
      "names": ["large-load waits where they are measured", "large load waits", "large-load waits for power", "large-load waits for power, where they are measured",
