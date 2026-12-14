@@ -2843,8 +2843,11 @@ def title_direction(title, s, log=None, where=""):
     # chain 845 (a reader of nuclear try 4: "... approved in total held level in 2025" is not an English sentence)
     verb = "did not change" if flat else ("rose" if d > 0 else "fell")
     annual = str(s.get("freq", "")).lower() in ("p1y", "annual", "a", "yearly")
-    on_day = not annual and bool(re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(last[0])[:10]))
-    year = str(last[0])[:4] if annual else day_words(str(last[0])[:10]) if on_day else str(last[0])
+    # chain 905 (storage run e56dba: "... rose in the report of 1 August 2026" over a monthly series): a month is its month
+    monthly = str(s.get("freq", "")).lower() in ("p1m", "monthly", "m")
+    on_day = not annual and not monthly and bool(re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(last[0])[:10]))
+    year = (str(last[0])[:4] if annual else day_words(str(last[0])[:10]) if on_day
+            else day_words(str(last[0])[:10]).split(" ", 1)[-1] if monthly and re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(last[0])[:10]) else str(last[0]))
     if on_day:      # chain 825 (run 53088e: "fell in 19 June 2026"): a report's day is "in the report of", against the one before
         new = f"{what[:1].upper() + what[1:]} {verb} in the report of {year}" if what else title
     elif long_flat and annual:
