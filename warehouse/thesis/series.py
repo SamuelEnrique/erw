@@ -360,6 +360,14 @@ TITLE_WORDS = {
     ("afdc_station_counts_annual", "afdc_st:US", "ev_ports_level2"): "public Level 2 charging ports in the United States near the end of December",
     ("afdc_station_counts_annual", "afdc_st:US", "ev_locations"): "public electric vehicle charging locations in the United States near the end of December",
 }
+# chain 905 (LNG run a50a44: "one US LNG terminal (series code YCAM-Z00)"): EIA's points of exit for LNG, named as EIA's
+# own series names them (the table's header, eia:natural-gas/move/poe2)
+_LNG_EXIT = {"YSPL": "Sabine Pass, LA", "YCRP": "Corpus Christi, TX", "YCAM": "Cameron, LA", "YFPT": "Freeport, TX",
+             "YCCPL": "Cameron (Calcasieu Pass), LA", "YPLAQ": "Plaquemines, LA", "YCPT": "Cove Point, MD",
+             "YELBA": "Elba Island, GA", "YGPT": "Golden Pass, TX"}
+for _c, _n in _LNG_EXIT.items():
+    TITLE_WORDS[("eia_lng_exports_monthly", f"eia:NGM_EPG0_ENG_{_c}-Z00_MMCF", "export_volume")] = f"LNG exports from {_n} in the month (EIA, point of exit)"
+    TITLE_WORDS[("eia_lng_exports_monthly", f"eia:NGM_EPG0_PNG_{_c}-Z00_DMCF", "export_price")] = f"price of LNG exported from {_n} in the month (EIA, point of exit)"
 # chain 825 (both verdicts on nuclear try 2, 6 and 6 of 10: "none of the charts measures the niche ... such as the NRC's
 # approved uprates by year"): series computed from an events table of the warehouse, each from its rows as they stand.
 # The NRC's list of approved power uprates (nrc_license_actions, read 23 October 2026) holds every approval to date; the

@@ -2577,6 +2577,23 @@ def scaled_twin(text, s, log, where):
     return " ".join(out)
 
 
+def place_of_code(text, s, log=None, where=""):
+    """Chain 905 (LNG run a50a44: "Monthly export volume at one US LNG terminal (series code YCAM-Z00)"): a series whose
+    title names its place ("LNG exports from Cameron, LA in the month") is not written as "one terminal" by its code."""
+    m = re.search(r"\bfrom (.+?) in the month\b", str(s.get("title") or ""))
+    if not m or not text:
+        return text
+    place = m.group(1)
+    out = re.sub(r"\b[Oo]ne (?:US |U\.S\. )?(?:LNG )?(?:export )?terminal's\b", f"{place}'s", text)
+    out = re.sub(r"\b[Oo]ne (?:US |U\.S\. )?(?:LNG )?(?:export )?terminal(?: \(series code [^)]*\))?", place, out)
+    out = re.sub(r"\s*\(series code [^)]*\)", "", out)
+    if where.endswith("title") and place.split(",")[0] not in out:      # a title on one place's series names it, as one grid's does
+        out = f"{place}: {out[:1].lower() + out[1:] if re.match(r'[A-Z][a-z]+ [a-z]', out) else out}"
+    if out != text and log:
+        log(f"    {where}: the series' place is named, not 'one terminal' by its code: {out[:100]!r}")
+    return out[:1].upper() + out[1:] if text[:1].isupper() else out
+
+
 def series_again(text, s, log, where):
     """Chain 905 (time-to-connect run eced76: "The median time ... at California ISO was 110 months in 2025 ... from 63
     months in 2015", then "Nationally, the median project built in 2025 took 110 months ..., compared to 63 months in
@@ -3442,7 +3459,7 @@ def financings_word(fact, rounds, log):
     if not text or not rounds or not re.search(r"\brounds\b", text):
         return fact
     kinds = [str(x.get("kind") or x.get("round") or "") for x in rounds]
-    if all(re.search(r"(?i)financ|loan|debt|credit facility", k) and not re.search(r"(?i)\bseries\b|\bseed\b|\bequity\b|\bventure\b", k) for k in kinds):
+    if all(re.search(r"(?i)financ|loan|debt|credit facility|\bnotes?\b|\bbonds?\b|offering", k) and not re.search(r"(?i)\bseries\b|\bseed\b|\bequity\b|\bventure\b", k) for k in kinds):
         out = re.sub(r"\brounds\b", "financings", text)
         log("    capital fact: every row is a financing, none a round of equity: 'rounds' written as 'financings'")
         return dict(fact, text=out)
@@ -3626,6 +3643,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             said = unit_figure_off_series(said, s, log, f"trend {n} fact")
             said = scaled_twin(said, s, log, f"trend {n} fact")
             said = series_again(said, s, log, f"trend {n} fact")
+            said = place_of_code(said, s, log, f"trend {n} fact")
         said = re.sub(r"(?<![\d.])\d+% \((\d+(?:\.\d+)?%)\)", r"\1", said)
         said = base_after_percent(said)
         if s:
@@ -3641,6 +3659,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
         if s:
             item["title"] = series_checked(item["title"], s, log, f"trend {n} title")      # session 12410 (T7): a title's figure too
             item["title"] = title_direction(item["title"], s, log, f"trend {n} title")
+            item["title"] = place_of_code(item["title"], s, log, f"trend {n} title")
             # chain 825 (both readers of storage try 1: the curtailment trends never said they were CAISO's)
             grid_ = re.match(r"(?:share of )?(CAISO|ERCOT|SPP|PJM|NYISO|ISO-NE|MISO)\b", clean(s["title"]))
             _STATE = {"CAISO": "California", "ERCOT": "Texas", "NYISO": "New York", "ISO-NE": "New England", "SPP": "Southwest Power Pool"}
@@ -4263,6 +4282,11 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             # gas plant under Policy, in a report on interconnection waits): an action whose title shares no word with the
             # niche's name, definition or in-scope lines is padding; it is not listed
             niche_sw = scope_words(f"{niche} {sc['definition']} " + " ".join(str(y_.get("item", "")) for y_ in sc.get("in_scope") or []))
+            # chain 905 (LNG run a50a44: "UNITED STATES OF AMERICA DEPARTMENT OF ENERGY" as an action's title): a title in
+            # capitals only is a document's letterhead, not what the document does; not listed
+            if p and re.fullmatch(r"[A-Z0-9 ,.&'()-]{6,}", clean(p.get("title", ""))):
+                log(f"    policy: {clean(p.get('title', ''))[:90]!r} is a letterhead, not a title; not listed")
+                continue
             if p and not out_line and not ((niche_sw - _POLICY_GENERIC) & scope_words(p.get("title", ""))):
                 log(f"    policy: {clean(p.get('title', ''))[:90]!r} shares no word with the niche; not listed")
                 continue
@@ -4618,6 +4642,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             # stamp read as text, stood as a title): marks no title holds, a filing receipt and a clock time are no title
             titled = (len(named.split()) >= 3 and not re.match(r"\d|Federal Register,? Vol", named) and not re.match(r"[\w-]+(?:\.[\w-]+)+: ", named) and not re.search(r"\b[A-Z]{2} \d{5}\b|: [\w%.-]+\.(?:pdf|htm|html)$", named)
                       and not re.search(r"[~<>{}|^]|\bFiling Receipt\b|\b\d\d:\d\d:\d\d\b", named)
+                      and not re.fullmatch(r"[A-Z0-9 ,.&'()_-]{6,}", named)      # chain 905 (LNG run a50a44): a letterhead in capitals
                       and ev.primary_kind(page["url"]) in ("agency or regulator", "grid operator")
                       and not re.search(r"/(?:articles?|news|blog|stories|newsroom|press-releases?)/", page["url"], re.I))
             if not titled:

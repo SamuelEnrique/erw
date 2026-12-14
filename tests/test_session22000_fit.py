@@ -418,6 +418,13 @@ class NicheTwo(unittest.TestCase):
         finally:
             self.run._ROWS_GONE[:] = []
 
+    def test_one_terminal_is_named_by_its_place(self):
+        s = {"title": "LNG exports from Cameron, LA in the month (EIA, point of exit)"}
+        self.assertEqual(self.run.place_of_code("Monthly export volume at one US LNG terminal (series code YCAM-Z00) was 57,460 MMcf.", s),
+                         "Monthly export volume at Cameron, LA was 57,460 MMcf.")
+        self.assertEqual(self.run.place_of_code("LNG export prices rose in September 2026", s, None, "trend 3 title"),
+                         "Cameron, LA: LNG export prices rose in September 2026")
+
     def test_financings_are_not_rounds(self):
         f = {"text": "Among the private rounds found is Arevon Energy's USD 920 million financing."}
         out = self.run.financings_word(f, [{"kind": "Project financing package"}], lambda *_: None)
