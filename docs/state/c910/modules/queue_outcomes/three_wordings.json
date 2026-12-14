@@ -1,0 +1,83 @@
+[
+ {
+  "question": "Of the projects that have left ERCOT's interconnection queue, what share reached operation and what share withdrew?",
+  "picked": "queue_outcomes",
+  "numbers": {
+   "left": 1771,
+   "operating": 613,
+   "withdrawn": 1158,
+   "operating_share_pct": 34.613213,
+   "withdrawn_share_pct": 65.386787,
+   "left_mw": 357271.06,
+   "operating_mw": 95296.18,
+   "withdrawn_mw": 261974.88,
+   "operating_mw_share_pct": 26.673356,
+   "withdrawn_mw_share_pct": 73.326644,
+   "active": 1796,
+   "suspended": 190,
+   "unknown": 0,
+   "still_mw": 447324.94,
+   "hybrids": 19,
+   "unsplit": 19,
+   "negative": 1
+  },
+  "subtitle": "Of the 1,771 projects that had left ERCOT's interconnection queue by the end of 2025, 34.6% had reached operation and 65.4% had withdrawn (Berkeley Lab's Queued Up file)",
+  "answers": "Of the projects that had left ERCOT's interconnection queue by the end of 2025 (Berkeley Lab's Queued Up file, 2026 edition), what share reached operation and what share withdrew, by count and by MW?",
+  "python_all_matched": true,
+  "stata": "not run here (no Stata on this machine)"
+ },
+ {
+  "question": "What percent of the projects no longer active in ERCOT's interconnection queue are operating, and what percent withdrew?",
+  "picked": "queue_outcomes",
+  "numbers": {
+   "left": 1771,
+   "operating": 613,
+   "withdrawn": 1158,
+   "operating_share_pct": 34.613213,
+   "withdrawn_share_pct": 65.386787,
+   "left_mw": 357271.06,
+   "operating_mw": 95296.18,
+   "withdrawn_mw": 261974.88,
+   "operating_mw_share_pct": 26.673356,
+   "withdrawn_mw_share_pct": 73.326644,
+   "active": 1796,
+   "suspended": 190,
+   "unknown": 0,
+   "still_mw": 447324.94,
+   "hybrids": 19,
+   "unsplit": 19,
+   "negative": 1
+  },
+  "subtitle": "Of the 1,771 projects that had left ERCOT's interconnection queue by the end of 2025, 34.6% had reached operation and 65.4% had withdrawn (Berkeley Lab's Queued Up file)",
+  "answers": "Of the projects that had left ERCOT's interconnection queue by the end of 2025 (Berkeley Lab's Queued Up file, 2026 edition), what share reached operation and what share withdrew, by count and by MW?",
+  "python_all_matched": true,
+  "stata": "not run here (no Stata on this machine)"
+ },
+ {
+  "question": "In Texas, what fraction of the interconnection queue requests that exited the queue were built, and what fraction were withdrawn?",
+  "picked": "queue_outcomes",
+  "numbers": {
+   "left": 1771,
+   "operating": 613,
+   "withdrawn": 1158,
+   "operating_share_pct": 34.613213,
+   "withdrawn_share_pct": 65.386787,
+   "left_mw": 357271.06,
+   "operating_mw": 95296.18,
+   "withdrawn_mw": 261974.88,
+   "operating_mw_share_pct": 26.673356,
+   "withdrawn_mw_share_pct": 73.326644,
+   "active": 1796,
+   "suspended": 190,
+   "unknown": 0,
+   "still_mw": 447324.94,
+   "hybrids": 19,
+   "unsplit": 19,
+   "negative": 1
+  },
+  "subtitle": "Of the 1,771 projects that had left ERCOT's interconnection queue by the end of 2025, 34.6% had reached operation and 65.4% had withdrawn (Berkeley Lab's Queued Up file)",
+  "answers": "Of the projects that had left ERCOT's interconnection queue by the end of 2025 (Berkeley Lab's Queued Up file, 2026 edition), what share reached operation and what share withdrew, by count and by MW?",
+  "python_all_matched": true,
+  "stata": "not run here (no Stata on this machine)"
+ }
+]

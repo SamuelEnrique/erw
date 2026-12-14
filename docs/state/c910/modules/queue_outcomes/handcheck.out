@@ -1,0 +1,17 @@
+question: Of the projects that have left ERCOT's interconnection queue, what share reached operation and what share withdrew?
+card: Of the 1,771 projects that had left ERCOT's interconnection queue by the end of 2025, 34.6% had reached operation and 65.4% had withdrawn (Berkeley Lab's Queued Up file)
+q_status counts in the file, region ERCOT: {'active': 1796, 'operational': 613, 'suspended': 190, 'withdrawn': 1158}
+left: card 1,771 | by hand 1,771 | match
+operating: card 613 | by hand 613 | match
+withdrawn: card 1,158 | by hand 1,158 | match
+operating_share_pct: card 34.6 | by hand 34.6 | match
+withdrawn_share_pct: card 65.4 | by hand 65.4 | match
+operating_mw: card 95,296 | by hand 95,296 | match
+withdrawn_mw: card 261,975 | by hand 261,975 | match
+left_mw: card 357,271 | by hand 357,271 | match
+operating_mw_share_pct: card 26.7 | by hand 26.7 | match
+withdrawn_mw_share_pct: card 73.3 | by hand 73.3 | match
+active: card 1,796 | by hand 1,796 | match
+suspended: card 190 | by hand 190 | match
+still_mw: card 447,325 | by hand 447,325 | match
+13 of 13 match to the card's rounding

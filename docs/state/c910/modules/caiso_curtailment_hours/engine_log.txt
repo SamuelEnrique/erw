@@ -1,0 +1,62 @@
+--- wording 1: In how many hours of 2025 was CAISO curtailing solar, and how many MWh did it curtail in those hours?
+research: caiso_curtailment_hours picked (its words: curtail, caiso, hours, how many hours)
+research: the Python file printed 14 numbers, all matched; Stata not run here (no Stata on this machine)
+--- wording 2: How many hours in 2025 did CAISO curtail solar, and how much energy was curtailed in those hours?
+research: caiso_curtailment_hours picked (its words: curtail, caiso, hours, how many hours)
+research: the Python file printed 14 numbers, all matched; Stata not run here (no Stata on this machine)
+--- wording 3: Count the hours of 2025 with solar curtailment in California, and the MWh curtailed in them.
+research: caiso_curtailment_hours picked (its words: curtail, caiso, hours, how many hours)
+research: the Python file printed 14 numbers, all matched; Stata not run here (no Stata on this machine)
+--- refusal: In how many hours of 2025 was SPP curtailing wind, and how many MWh did it curtail in those hours?
+research: caiso_curtailment_hours picked (its words: curtail, caiso, hours, how many hours)
+research: caiso_curtailment_hours not answered (the Southwest Power Pool's curtailment is held by day, not by hour, in the tables an answer may read (its hourly table is internal until it is matched against SPP's market monitor); this answer counts CAISO's hours)
+--- refusal: In how many hours of 2025 was ERCOT curtailing solar, and how many MWh did it curtail in those hours?
+--- refusal: In how many hours of 2025 was New York curtailing wind, and how many MWh did it curtail in those hours?
+--- refusal: In how many hours of 2025 was MISO curtailing wind, and how many MWh did it curtail in those hours?
+--- refusal: In how many hours of 2026 was CAISO curtailing solar, and how many MWh did it curtail in those hours?
+research: caiso_curtailment_hours picked (its words: curtail, caiso, hours, how many hours)
+research: caiso_curtailment_hours not answered (CAISO's solar curtailment is not held for every day of 2026: 28 of its days are not in the table (the table holds 2019-01-01 to 2026-12-03; whole years held: 2019 to 2025); of 2026, January to November 2026 is whole, and "2026 so far" is answered)
+--- refusal: In how many hours of 2018 was CAISO curtailing solar, and how many MWh did it curtail in those hours?
+research: caiso_curtailment_hours picked (its words: curtail, caiso, hours, how many hours)
+research: caiso_curtailment_hours not answered (CAISO's solar curtailment is not held for every day of 2018: 365 of its days are not in the table (the table holds 2019-01-01 to 2026-12-03; whole years held: 2019 to 2025))
+--- refusal: In how many hours of December 2026 was CAISO curtailing solar?
+research: caiso_curtailment_hours picked (its words: curtail, caiso, hours, how many hours)
+research: caiso_curtailment_hours not answered (CAISO's solar curtailment is not held for every day of December 2026: 28 of the days it touches are not in the table (the table holds 2019-01-01 to 2026-12-03; whole years held: 2019 to 2025))
+--- refusal: In how many hours of 2025 was CAISO curtailing solar for local congestion?
+research: caiso_curtailment_hours picked (its words: curtail, caiso, hours, how many hours)
+research: caiso_curtailment_hours not answered (the question names a reason for the curtailment; this answer counts every reason together (local and system; economic, self-schedule and operator instruction), and the reasons by month are on the ERW's curtailment page)
+--- refusal: In how many hours of 2025 was CAISO curtailing less than 100 MWh of solar?
+research: caiso_curtailment_hours picked (its words: curtail, caiso, hours, how many hours)
+research: caiso_curtailment_hours not answered (the question asks for the hours below a threshold; this answer counts the hours above zero, or above a threshold in MWh or MW)
+--- refusal: In how many hours of 2025 was CAISO curtailing solar while prices were negative?
+--- refusal: In how many hours of 2025 was CAISO curtailing solar, and what was the longest run of consecutive hours?
+research: caiso_curtailment_hours picked (its words: curtail, caiso, hours, how many hours)
+research: caiso_curtailment_hours not answered (the question asks for a run of hours or for hours a day; this answer counts the clock hours of a year, a month or a year so far)
+--- refusal: In how many hours of 2024 and 2025 was CAISO curtailing solar?
+research: caiso_curtailment_hours picked (its words: curtail, caiso, hours, how many hours)
+research: caiso_curtailment_hours not answered (the question names more than one year; this answer reads one year, one month or a year so far)
+--- refusal: How much wind and solar did CAISO curtail in 2025, in MWh, against the year before?
+--- also: In how many hours of 2025 was CAISO curtailing wind, and how many MWh did it curtail in those hours?
+research: caiso_curtailment_hours picked (its words: curtail, caiso, hours, how many hours)
+research: the Python file printed 14 numbers, all matched; Stata not run here (no Stata on this machine)
+--- also: In how many hours of 2025 was CAISO curtailing wind or solar, and how many MWh did it curtail in those hours?
+research: caiso_curtailment_hours picked (its words: curtail, caiso, hours, how many hours)
+research: the Python file printed 16 numbers, all matched; Stata not run here (no Stata on this machine)
+--- also: In how many hours of 2025 was CAISO curtailing more than 1,000 MWh of solar, and how many MWh did it curtail in those hours?
+research: caiso_curtailment_hours picked (its words: curtail, caiso, hours, how many hours)
+research: the Python file printed 14 numbers, all matched; Stata not run here (no Stata on this machine)
+--- also: In how many hours of 2025 was CAISO curtailing at least 2,000 MW of solar?
+research: caiso_curtailment_hours picked (its words: curtail, caiso, hours, how many hours)
+research: the Python file printed 14 numbers, all matched; Stata not run here (no Stata on this machine)
+--- also: In how many hours of 2026 so far was CAISO curtailing solar, and how many MWh did it curtail in those hours?
+research: caiso_curtailment_hours picked (its words: curtail, caiso, hours, how many hours)
+research: the Python file printed 14 numbers, all matched; Stata not run here (no Stata on this machine)
+--- also: In how many hours of November 2026 was CAISO curtailing solar, and how many MWh did it curtail in those hours?
+research: caiso_curtailment_hours picked (its words: curtail, caiso, hours, how many hours)
+research: the Python file printed 14 numbers, all matched; Stata not run here (no Stata on this machine)
+--- also: In how many hours of June 2025 was CAISO curtailing solar, and how many MWh did it curtail in those hours?
+research: caiso_curtailment_hours picked (its words: curtail, caiso, hours, how many hours)
+research: the Python file printed 14 numbers, all matched; Stata not run here (no Stata on this machine)
+--- also: In how many hours was CAISO curtailing solar, and how many MWh did it curtail in those hours?
+research: caiso_curtailment_hours picked (its words: curtail, caiso, hours, how many hours)
+research: the Python file printed 14 numbers, all matched; Stata not run here (no Stata on this machine)

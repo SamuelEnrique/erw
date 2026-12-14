@@ -1,0 +1,77 @@
+[
+ {
+  "question": "In how many hours of 2025 was CAISO curtailing solar, and how many MWh did it curtail in those hours?",
+  "picked": "caiso_curtailment_hours",
+  "numbers": {
+   "hours": 4082,
+   "mwh": 3482322.874656,
+   "share_hours_pct": 46.598174,
+   "hours_in_period": 8760,
+   "threshold_mwh": 0.0,
+   "hours_any": 4082,
+   "mwh_all": 3482322.874656,
+   "share_mwh_pct": 100.0,
+   "hours_over_1_mwh": 3896,
+   "hours_at_most_001_mwh": 0,
+   "local_mwh": 2912133.188199,
+   "system_mwh": 570189.686405,
+   "unspecified_mwh": 0.0,
+   "top_hour_mwh": 9381.924584,
+   "top_hour_pst": "2025-03-18 15:00"
+  },
+  "subtitle": "CAISO curtailed solar in 4,082 clock hours of 2025 (Pacific standard time), 46.6% of its hours, and 3,482,323 MWh in those hours",
+  "answers": "In how many clock hours of 2025 (Pacific standard time) was CAISO curtailing solar, how many MWh did it curtail in those hours, and what share of the period's hours were they? (the year named)",
+  "python_all_matched": true,
+  "stata": "not run here (no Stata on this machine)"
+ },
+ {
+  "question": "How many hours in 2025 did CAISO curtail solar, and how much energy was curtailed in those hours?",
+  "picked": "caiso_curtailment_hours",
+  "numbers": {
+   "hours": 4082,
+   "mwh": 3482322.874656,
+   "share_hours_pct": 46.598174,
+   "hours_in_period": 8760,
+   "threshold_mwh": 0.0,
+   "hours_any": 4082,
+   "mwh_all": 3482322.874656,
+   "share_mwh_pct": 100.0,
+   "hours_over_1_mwh": 3896,
+   "hours_at_most_001_mwh": 0,
+   "local_mwh": 2912133.188199,
+   "system_mwh": 570189.686405,
+   "unspecified_mwh": 0.0,
+   "top_hour_mwh": 9381.924584,
+   "top_hour_pst": "2025-03-18 15:00"
+  },
+  "subtitle": "CAISO curtailed solar in 4,082 clock hours of 2025 (Pacific standard time), 46.6% of its hours, and 3,482,323 MWh in those hours",
+  "answers": "In how many clock hours of 2025 (Pacific standard time) was CAISO curtailing solar, how many MWh did it curtail in those hours, and what share of the period's hours were they? (the year named)",
+  "python_all_matched": true,
+  "stata": "not run here (no Stata on this machine)"
+ },
+ {
+  "question": "Count the hours of 2025 with solar curtailment in California, and the MWh curtailed in them.",
+  "picked": "caiso_curtailment_hours",
+  "numbers": {
+   "hours": 4082,
+   "mwh": 3482322.874656,
+   "share_hours_pct": 46.598174,
+   "hours_in_period": 8760,
+   "threshold_mwh": 0.0,
+   "hours_any": 4082,
+   "mwh_all": 3482322.874656,
+   "share_mwh_pct": 100.0,
+   "hours_over_1_mwh": 3896,
+   "hours_at_most_001_mwh": 0,
+   "local_mwh": 2912133.188199,
+   "system_mwh": 570189.686405,
+   "unspecified_mwh": 0.0,
+   "top_hour_mwh": 9381.924584,
+   "top_hour_pst": "2025-03-18 15:00"
+  },
+  "subtitle": "CAISO curtailed solar in 4,082 clock hours of 2025 (Pacific standard time), 46.6% of its hours, and 3,482,323 MWh in those hours",
+  "answers": "In how many clock hours of 2025 (Pacific standard time) was CAISO curtailing solar, how many MWh did it curtail in those hours, and what share of the period's hours were they? (the year named)",
+  "python_all_matched": true,
+  "stata": "not run here (no Stata on this machine)"
+ }
+]
