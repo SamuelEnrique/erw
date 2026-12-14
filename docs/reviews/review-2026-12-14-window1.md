@@ -22,6 +22,11 @@ Short bullets, newest first. Times UTC. Model spend: USD 0. Progress, one line a
 
 ## Newest first
 
+- **20:00 For your read before it lands (22:30, with window 910's documents): `docs/accelerator/evidence_2026-12-14.md`.**
+  Window 910's facts-only comparison of the ERW with six other projects. Its section 4 records three terms questions
+  of its own: twelve requests to Halcyon's site before its terms (browser only) were read, none after, nothing used but
+  one sentence of the terms; Grid Status's terms bar "competitive analysis", so whether a side-by-side falls under
+  that line is put to you; Modo Energy's pages copied on that machine, outside git, short descriptions quoted.
 - **19:53 Landed: `b5c5ad710`** (window 905's newer Thesis head, the SPP queue mend, the bytecode untrack, these
   notes). The 29 live pages before and after: 0 differences (expected). Window 915's private data path stays out.
 - **19:01 The data machine's own daily run did not run today:** it waited an hour for the lock GitHub's longer run
