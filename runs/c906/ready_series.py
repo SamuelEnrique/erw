@@ -202,7 +202,8 @@ def main():
               "(1 January 2027).",
               "- The research: the run's searches for the market, its companies and the last twelve months are paid calls. "
               + (f"An events store from chain 905 is ready (`runs/c905/events/{has_store[0]}`, read on primary pages before the key's "
-                 "limit): a run takes it with `--events-from`." if has_store else
+                 "limit): a run takes it with `--events-from`. The block of the year's events a run would give its writer, made by the run's "
+                 "own functions (`runs/c906/ready_events.py`): `events_offered.txt`." if has_store else
                  "No events store has been built for this niche: the stage before the writer needs the key too."), ""]
         with open(os.path.join(d, "README.md"), "w", encoding="utf-8", newline="\n") as fh:
             fh.write("\n".join(L) + "\n")

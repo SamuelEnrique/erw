@@ -20,5 +20,5 @@ Fit check of 2026-12-14 (run's catalog, held grids and battery or storage series
 ## What a run still needs
 
 - The writer: the two structure calls, then the checks that call the model. None can be made until the key returns (1 January 2027).
-- The research: the run's searches for the market, its companies and the last twelve months are paid calls. An events store from chain 905 is ready (`runs/c905/events/events_time-to-connect-new-power-plants-to-the-grid-united-states.json`, read on primary pages before the key's limit): a run takes it with `--events-from`.
+- The research: the run's searches for the market, its companies and the last twelve months are paid calls. An events store from chain 905 is ready (`runs/c905/events/events_time-to-connect-new-power-plants-to-the-grid-united-states.json`, read on primary pages before the key's limit): a run takes it with `--events-from`. The block of the year's events a run would give its writer, made by the run's own functions (`runs/c906/ready_events.py`): `events_offered.txt`.
 
