@@ -65,3 +65,7 @@ Stop: 21:04 UTC on 14 December 2026 (ten hours from the start at 11:04 UTC).
 - 13:19 `origin/main` merged in at `6802debef`. Window 2 had added a section to the end of `landing_request_window1.md`, so the merge stopped on that file: main's file taken whole, this chain's section put after it (against main: 8 lines added, none taken away). Head `2f3b91c2f`.
 - 13:21 On that head: seven package files, 177 tests, 176 pass, 1 skipped; the gate's test and the 57 other modules, 799 OK.
 - 13:22 Row C915-1, the note and the review page brought up to it, in the same commit as these lines.
+- 13:26 Session 24009 (checked free) pushed (`f5e4b2835`): the gate's test stops a landing when a tracked data file is a reader's own (a typed table, an answer, a run's manifest, rows marked `private`). On this branch: none found among 28,251 tracked files. A second test makes a clone in a temporary folder and holds that each form is found.
+- 13:27 The review page's five-minute trial run again as written, in a scratch workspace: each thing the page says the reader will see is there, and the answer's third line now says the bills are made up.
+- 13:28 The seven package files on a CRLF copy of the head: 175 pass, 2 skipped.
+- 13:29 Row C915-1 and the note brought up to `f5e4b2835`, in the same commit as these lines.
