@@ -2,25 +2,30 @@
 
 Short bullets, newest first. Times UTC. Model spend: USD 0. Progress, one line a step: `docs/state/progress_c900.md`.
 
-## Where each part stands (13:29 UTC)
+## Where each part stands (13:46 UTC)
 
 - **The daily run:** the Supabase load step's fault of 11 December is mended and landed (11:29). Today's 14:00 run
   shows whether it is green; read here after it.
 - **AVERT's two tables:** registered and landed (12:33).
-- **A, the impact pathway:** done, `docs/accelerator/impact_pathway.md`, every line from `runs/c900/`.
+- **A, the impact pathway:** done, `docs/accelerator/impact_pathway.md`, every line from `runs/c900/`. Oncor's queue
+  added as [E6] (13:44).
 - **B, Monday's path:** walked, `docs/reviews/demo-2026-12-14.md` (one row a step, with the fallback).
 - **C, ancillary income between two bounds:** built and checked on a local build (internal view, ERCOT only; reviewer
   links 0 faults). It lands after 14:30 PST.
 - **D, SPP's wind gap:** SPP's posted 2025 files equal the table; they agree with the monitor's page 82, not its page 54. SPP stays internal until you say which it must match.
 - **E, large-load waits:** Ontario followed (Canada, internal). Texas's history, Oncor's queue by quarter, PG&E's
   pipeline by stage (internal). The four queues already followed brought current (13:28). No other public list of
-  load requests found. Continuing.
+  load requests found (six more leads read today). The waits note's text for after 20 December is drafted.
 - **Landed 13:37:** C905-1 with these notes. **Next landings:** C915-1 after 16:15 UTC; Part C, C910-1, C910-4 and
   C910-2 after 22:30 UTC.
 - **For your decision:** the branch `wip/c900-notes` (12:36 below).
 
 ## Newest first
 
+- **13:46 Found and mended (lands after 16:15): 10 bytecode files tracked on main.** Window 905's branch committed
+  `warehouse/thesis/__pycache__/*.pyc`, which `.gitignore` excludes, and C905-1 carried them onto main at 13:37. Python
+  rewrites them when the thesis code runs, which leaves tracked files changed in a checkout. The next landing untracks
+  them (the files stay on disk), and the landing file asks window 905 to untrack them on its branch.
 - **13:46 For your decision: keeping every copy of the four queues.** The waits note asks that every new
   copy be kept, but nothing pulls them on a schedule: the last pull was 16 November, and today's was by hand. A weekly
   pull of the publishers' current copies would cost about 6 requests a week (490 of the 1,500 approved are spent). Yes
