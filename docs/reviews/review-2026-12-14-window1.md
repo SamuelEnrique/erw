@@ -22,6 +22,12 @@ Short bullets, newest first. Times UTC. Model spend: USD 0. Progress, one line a
 
 ## Newest first
 
+- **18:56 Window 915's private data path (C915-1) did not land: the gate found a way through its seal on Linux.**
+  The gate's tests run on Linux, where window 915's seal tests had never run. One failed: a `ctypes` call made inside
+  a seal was not stopped ("DID NOT RAISE PrivateRunLeak", Python 3.12; 404 of the package's other tests passed). Its
+  own row says such a finding is to be closed, not skipped. Taken out; the rest of the landing (window 905's newer
+  Thesis head, the SPP queue mend, the bytecode untrack, these notes) is back in the gate. The row is marked with the
+  evidence for window 915.
 - **18:18 The daily run's live load, from its own log:** 61 tables loaded, 110,898 rows written, the database at
   1,922.8 MB after the vacuum (warning line 6,000, limit 7,500). Two tables held as the loader is built to: the news
   index (model-built, older here than live) and the sources list. **For your decision:** the live sources list has one
