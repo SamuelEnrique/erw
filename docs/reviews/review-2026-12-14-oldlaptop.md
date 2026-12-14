@@ -88,7 +88,7 @@ For Samuel. Short bullets. Kept current; the newest state is at the top. Times U
 2. **Grid Status's terms bar "competitive analysis of the Data". May the evidence file keep its side-by-side from Grid Status's public product pages?** Default: it stays, on a branch, and is not published.
 3. **Should the daily run stop requesting PJM's workbook until PJM answers?** Default: no change (it is chain 900's workflow); the question is a row in its landing file.
 4. **Should the stored deal rows be passed through today's kind and stage rules (16 of 89 marks on the sample, no other value changed)?** Default: no table is changed; the function lands with no caller.
-5. **Should a Research card say when its table has not been read for more than one publishing period?** Default: the function stays on the branch and shows nothing.
+5. **Should a Research card say when its table has not been read for more than one publishing period?** Default: nothing is built; the fault stays as the editor's read records it.
 
 ## Rows for chain 900
 

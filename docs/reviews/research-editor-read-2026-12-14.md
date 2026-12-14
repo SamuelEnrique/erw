@@ -135,7 +135,7 @@ Each stored question was asked again today through main's own engine, with no mo
 Each is a mend on a branch or a ruling; none was applied to main.
 
 1. **The read day on a card must be true** (cards 1 and 4, and any card on `ercot_all_hub_prices_history` or `iso_hub_prices_history`). Mended on `wip/c910-research` (`db94d3b1b`): `research_common.header_retrieved` reads the newest of the header's `Retrieved:` line and the `Appended:` and newest-run lines the daily append writes, the rule the coverage builder has had since chain 840. With a test of seven cases. A row that draws on two tables still gives one read day for both; that is not mended.
-2. **A card says when its table is behind its source** (cards 3, 6, 7, 9). The register holds each table's last run; a card whose table was last run more than one publishing period ago can say so in one line. Built as a function on the branch; whether the line shows is a ruling.
+2. **A card says when its table is behind its source** (cards 3, 6, 7, 9). The register holds each table's last run; a card whose table was last run more than one publishing period ago can say so in one line. Not built: it changes what every card shows, so it is for Samuel's ruling first.
 3. **Card 3 loses the New York words.** A wording mend; the figures do not move. For Samuel's ruling: the words are his page's.
 4. **Cards 0, 2 and 4 lead with the stronger true sentence.** For Samuel's ruling.
 5. **A refusal offers the nearest three questions, not all 37.** For Samuel's ruling: it changes what every refusal shows.
