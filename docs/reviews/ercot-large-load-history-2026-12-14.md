@@ -350,6 +350,8 @@ Energized or Recently Cancelled. Totals only. Script `runs/c900/aeso_data_load.p
   - September 2025 (Last-Modified 26 September 2025): "over 20,000 MW of data centre load now on the AESO project
     list", against 15,080.9 MW in this series on 2 September 2025.
   - The decks do not say which rows they count, so the gap is stated, not explained.
+  - Source: © Alberta Electric System Operator. Its terms (license record, read 46) allow use "for non-commercial,
+    personal or educational purposes" with copyright notices kept. The figures are quoted here and written to no table.
 - Copies of March to May 2026 are not used: their own dates are not near the month they are named for (the connector's
   rule). Every Data Load row in every copy carries a number.
 - Stocks, not waits. Canada, internal, as Alberta's waits are.
