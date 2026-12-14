@@ -13,8 +13,11 @@ Fit check of 2026-12-14 (run's catalog, held grids and battery or storage series
 ## The charts a run can draw
 
 - Chart 1: public DC fast charging ports in the United States near the end of December. `erw:afdc_station_counts_annual|afdc_st:US|ev_ports_dc_fast`, 12 values, 2014-01-01 to 2025-01-01; `chart_1.py` and `chart_1.do` read the table `afdc_station_counts_annual`; the Python file was run on 2026-12-14 and gives these values; the same values as chain 905's build
+  - The sentence a run writes in code from this series when the writer's own do not state its latest value (run.py, series_sentence): "Public DC fast charging ports in the United States near the end of December: 68,599 in 2025, against 51,393 in 2024."
 - Chart 2: public electric vehicle charging locations in the United States near the end of December. `erw:afdc_station_counts_annual|afdc_st:US|ev_locations`, 16 values, 2007-01-01 to 2025-01-01; `chart_2.py` and `chart_2.do` read the table `afdc_station_counts_annual`; the Python file was run on 2026-12-14 and gives these values; the same values as chain 905's build
+  - The sentence a run writes in code from this series when the writer's own do not state its latest value (run.py, series_sentence): "Public electric vehicle charging locations in the United States near the end of December: 85,692 in 2025, against 79,763 in 2024."
 - Chart 3: light-duty electric vehicles (EV, not plug-in hybrids) registered in the United States (DOE AFDC). `erw:afdc_vehicle_registrations_annual|afdc_reg:US|registrations_ev`, 10 values, 2016-01-01 to 2025-01-01; `chart_3.py` and `chart_3.do` read the table `afdc_vehicle_registrations_annual`; the Python file was run on 2026-12-14 and gives these values; the same values as chain 905's build
+  - The sentence a run writes in code from this series when the writer's own do not state its latest value (run.py, series_sentence): "Light-duty electric vehicles (EV, not plug-in hybrids) registered in the United States (DOE AFDC): 5,689,100 in 2025, against 4,503,700 in 2024."
 
 ## What a run still needs
 

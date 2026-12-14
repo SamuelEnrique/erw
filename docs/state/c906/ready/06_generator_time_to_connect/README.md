@@ -13,7 +13,9 @@ Fit check of 2026-12-14 (run's catalog, held grids and battery or storage series
 ## The charts a run can draw
 
 - Chart 1: median months from interconnection request to operation, generation projects (power plants, not loads) that began operating in the year (Berkeley Lab), United States. `erw:interconnection_durations_summary|lbnl_durations:us|median_months`, 22 values, 2004-01-01 to 2025-01-01; `chart_1.py` and `chart_1.do` read the table `interconnection_durations_summary`; the Python file was run on 2026-12-14 and gives these values; the same values as chain 905's build
+  - The sentence a run writes in code from this series when the writer's own do not state its latest value (run.py, series_sentence): "Median months from interconnection request to operation, generation projects (power plants, not loads) that began operating in the year (Berkeley Lab), United States: 60.8 in 2025, against 62.7 in 2024."
 - Chart 2: MW of requests entering the interconnection queue in the year, United States, all technologies. `erw:interconnection_queue_summary|queue:us:all|mw_entered`, 29 values, 1997-01-01 to 2025-01-01; `chart_2.py` and `chart_2.do` read the table `interconnection_queue_summary`; the Python file was run on 2026-12-14 and gives these values; the same values as chain 905's build
+  - The sentence a run writes in code from this series when the writer's own do not state its latest value (run.py, series_sentence): "MW of requests entering the interconnection queue in the year, United States, all technologies: 549,988 in 2025, against 536,732 in 2024."
 
 ## What a run still needs
 

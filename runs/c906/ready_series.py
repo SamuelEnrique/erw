@@ -185,6 +185,10 @@ def main():
             charts += 1
             L.append(f"- Chart {i}: {e.get('title') or f_['id']}. `{f_['id']}`, {len(pts)} values, {pts[0][0]} to {pts[-1][0]}; "
                      f"{how}; {same_csv(os.path.join(d, f'chart_{i}.csv'), prev) or 'chain 905 has no build of it'}")
+            # the sentence a run writes in code from the drawn series (run.py, series_sentence), as it pulls it (sr.pull)
+            s_ = sr.pull(dict(e), sr.Count(None), a.in_dir)
+            L.append(f"  - The sentence a run writes in code from this series when the writer's own do not state its latest "
+                     f"value (run.py, series_sentence): \"{rn.series_sentence(s_)}\"")
         has_store = [s for s in stores if s.startswith("events_") and not s.endswith("_pages.json")
                      and re.sub(r"[^a-z0-9]+", "-", niche.lower()).strip("-")[:40] in s]
         L += ["", "## What a run still needs", "",

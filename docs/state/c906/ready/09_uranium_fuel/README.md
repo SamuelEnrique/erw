@@ -13,7 +13,9 @@ Fit check of 2026-12-14 (run's catalog, held grids and battery or storage series
 ## The charts a run can draw
 
 - Chart 1: foreign-origin uranium bought by US reactor owners and operators in the year (EIA). `erw:eia_uranium_marketing_annual|eia_uranium:us|purchased_foreign_origin`, 20 values, 2003-01-01 to 2025-01-01; `chart_1.py` and `chart_1.do` read the table `eia_uranium_marketing_annual`; the Python file was run on 2026-12-14 and gives these values; the same values as chain 905's build
+  - The sentence a run writes in code from this series when the writer's own do not state its latest value (run.py, series_sentence): "Foreign-origin uranium bought by US reactor owners and operators in the year (EIA): 43,500,000 lb in 2025, against 51,600,000 in 2024."
 - Chart 2: weighted-average price of the uranium US reactor owners and operators bought in the year (EIA). `erw:eia_uranium_marketing_annual|eia_uranium:us|price_purchased_total`, 23 values, 2003-01-01 to 2025-01-01; `chart_2.py` and `chart_2.do` read the table `eia_uranium_marketing_annual`; the Python file was run on 2026-12-14 and gives these values; the same values as chain 905's build
+  - The sentence a run writes in code from this series when the writer's own do not state its latest value (run.py, series_sentence): "Weighted-average price of the uranium US reactor owners and operators bought in the year (EIA): 58.5 USD/lb in 2025, against 52.7 in 2024."
 
 ## What a run still needs
 
