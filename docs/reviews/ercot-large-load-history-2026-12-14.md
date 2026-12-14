@@ -146,6 +146,10 @@ Script `runs/c900/ieso_waits.py` (its docstring is the method in full), output `
   Committed flag is a change in the list, not a reading of what it means: the page today does not say. The status
   words are kept as written ("Part 1 SIA Comp", "Unspecified", "Cancelled", and one "Actice" in August 2026). No
   proposal left the list in any copy.
+- **Load proposals whose name says data center** (`python -I runs/c900/ieso_waits.py names`; the name's own words, so a
+  data center not named so is not counted): none in any copy from 2019 to 20 January 2024; 1 (342 MW) on 6 June 2024;
+  3 on 26 February 2025 (1,062 MW stated, one with no MW); 7 (1,576 MW) on 4 September 2025; 13 (2,524.8 MW) on
+  14 December 2026, of which 11 "Active", 1 "On-Hold", 1 "Complete".
 - **For the method note** (after the freeze, row AF11): a section "Ontario (Canada)" with these lines and the rule that
   differs.
 
