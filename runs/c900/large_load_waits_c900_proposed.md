@@ -1,0 +1,258 @@
+# Large load waits: how a wait is measured from dated copies of a public queue
+
+The table `large_load_waits` (internal: on no page, in no live set, in no public dataset), the connector
+`warehouse/connectors/large_load_waits.py`, and the one-page summary
+[`docs/accelerator/large_load_waits.md`](../accelerator/large_load_waits.md). Sessions 155 and 160 (New York ISO,
+Grant County PUD, ERCOT) and session 165 (Bonneville Power Administration, the Alberta Electric System Operator,
+ISO New England). Approved pulls: session 165's ceilings are 1,500,000 rows of requests (the owner's), 1,500 requests
+and 3 GB, counted across all three sessions. No model call.
+
+Tables: `large_load_waits` (named here by session 2960).
+
+This note was first written in session 165. The rule, the labels and the terms of the Internet Archive, NYISO, Grant
+County PUD and ERCOT are written out on the one-page summary and are not repeated here: this note points to them and
+adds each source of session 165, its terms word for word, what was pulled and what could not be followed.
+
+## The method, in five lines
+
+- A list of requests that is published again and again says how long a request waited without being asked: the day
+  it first stands in a dated copy, the day its status changes, the day it first reads energized.
+- **A request is followed by the publisher's own identifier.** One seen in one copy only is not followed; neither is
+  one whose identifier stands on two differing rows of one copy, or whose printed request date differs between copies.
+- **A copy is dated by its publisher, never by the day the Internet Archive captured it.**
+- **A duration is a range between copies, never a midpoint**: at least, from the later bound of the start to the
+  earlier bound of the end; at most, from the earlier bound of the start to the later bound of the end. A request
+  still waiting is a **lower bound** and is labeled one. Nothing is filled, interpolated or averaged over lower bounds.
+- A stage is counted only where a copy shows it in the publisher's words. The words are kept beside the class.
+
+## Bonneville Power Administration (United States)
+
+- **The source.** The workbook `InterconnectionQueueOutput` that Bonneville's interconnection page links
+  (`https://www.bpa.gov/energy-and-services/transmission/interconnection`), titled "Bonneville Power Administration
+  Interconnection Request Queue". One sheet, one row a request.
+- **Confirmed on the current copy before anything was followed.** Its columns begin "Request Number", "Request Date",
+  "Project Name", "Requestor", "Comments", "Point Of Interconnection", "Status", "State", "County", "Connection Type".
+  The Connection Type is `GI` (a generator) or `LL` (a line or load interconnection), and the Request Number of an
+  `LL` row is the letter L and a number that stands in every copy. So it holds load requests with an identifier.
+- **What a row is.** An `LL` request is a customer utility's request for a line or a load. No copy says which is a
+  large load: every `LL` request is followed and none is called a large load.
+- **The date of a copy** is the day and time the workbook prints above its header (a date cell, or text such as
+  "03/19/2013 09:06").
+- **Megawatts** are the cell "Max Summer MW" ("Max Outputs Summer" in the copies of 2010 to 2013) as written; blank
+  where it is blank. For a line the figure may not be a load.
+- **Status words and their classes** (the collecting agent's reading, not a person's review): `RECEIVED` is class 1;
+  `STUDY` and `STUDY COMPLETED` class 2; `E&P EXECUTED` class 3; `CONST AGRMT EXE` class 4; `ENERGIZED` class 5 and
+  in service; `WITHDRAWN` the request left. `CONFIRMED`, `COMPLETED` and `BPA COMPLETED` are explained in no copy: they
+  are kept and placed on no class, and a request whose last copy shows one gives no lower bound to a milestone.
+  Bonneville prints no construction status, so no "request to construction" is made.
+- **What was pulled.** The Internet Archive lists 23 captures of the workbook under three addresses (7 of 2010 to
+  2013, 16 of 2022 to 2026), 21 distinct files; each distinct file was fetched once, and the current file once from
+  Bonneville. 22 dated copies read, 27 May 2010 to 8 October 2026; none between 19 March 2013 and 31 March 2022.
+- **Followed.** 458 requests seen, 433 followed; 23 seen in one copy only; 2 whose printed request date differs
+  between copies.
+- **The limit that matters.** An end that fell in the nine years with no copy is "measured" by the rule, with a range
+  as wide as the gap. The summary gives the durations whose end fell in those years apart from the others.
+- **Terms.** Bonneville's site links one legal page, a privacy policy
+  (`https://www.bpa.gov/about/who-we-are/privacy`, saved 9 October 2026 00:41:29 UTC, sha256
+  `4877efd39c18215c22d16f1921312319bf4c390907c3d6f063cb342d6c45ef47`), and states no terms of use for its documents.
+  It is an agency of the United States government. Quoted word for word:
+  "When you visit our website to read pages or download information, we automatically collect and store the following information only:"
+  "We use this information to measure the number of visitors to the different sections of our site, and to help make our site more useful to visitors."
+  Nothing on the page speaks of automated requests or of reuse. Held internal until a person rules.
+
+## Alberta Electric System Operator (Canada, not the United States)
+
+- **Every row and every figure of Alberta's says Canada**: the entity is written "Alberta Electric System Operator
+  (Canada)" on every row, and the summary gives its figures in a section of its own.
+- **The source.** The monthly "Connection Project List", one workbook a month, each named for its month, linked from
+  `https://www.aeso.ca/grid/transmission-projects/connection-project-reporting/`.
+- **Confirmed on the current copy.** Its columns are "Status", "Project Name", "Planning Area", "Cluster", "Project
+  Type", "MW Type", "Stage", "CA Modelled", "Inclusion", "Applied On", then megawatts and in-service dates for up to
+  three energizations. A project's name begins with its project number (P and a number), which stands in every copy.
+  The MW Type marks a load: `Load`, and from 2024 `Data Load`, `Distribution Load` and `Industrial Load`.
+- **What is not taken.** A generator listed with a load (`Gas + Data Load`). The MW Types `DTS` and `STS`, of which
+  the list says: "DTS and STS project types denote active contract change requests and are not governed by the
+  Connection Process".
+- **The date of a copy** is the day the workbook was last saved, by its own properties; for the `.xls` lists of 2016
+  to 2018, the Last-Modified the publisher gave the file, as the Archive kept it. A day that is not near the month the
+  file is named for (20 days before its first day to 45 days after) is the day the file was saved or posted again:
+  the copy is then not used. Three were not used (February 2018, March 2026, April 2026).
+- **Status.** `Recently Energized` and `Recently Cancelled` are the list's own words (a section's title from April
+  2021, the column "Status" from 2025). Otherwise the status is the stage number as printed, `Stage 0` to `Stage 6`.
+  **No copy says what a stage number stands for**, and the guide to the list is a separate document that was not in
+  the approved pull: the numbers are placed on none of the five classes. So Alberta's intervals are request to
+  energized, request to withdrawal, and the time shown in each numbered stage.
+- **Megawatts** are the first load figure of the row as written ("Load MW", "DTS MW Change", the "DTS MW" of the
+  first energization).
+- **Phases.** The lists of 2016 to 2020 give a project one row a phase. Where its rows show one stage, the first row
+  is read; where they differ, the project is not followed.
+- **The sample.** The Archive lists 535 captures of 100 monthly files (September 2016 to September 2026). One capture
+  a month was asked for, the latest of each file, the first month of each quarter first so that a pull stopped early
+  would still hold one copy a quarter. All 100 were fetched, and the newest file (September 2026) once from the
+  operator. 97 dated copies read, 26 September 2016 to 1 September 2026.
+- **Followed.** 236 load projects seen, 213 followed; 22 seen in one copy only; 1 whose printed date differs between
+  copies. 46 followed projects are in no later copy and no copy says why: each lower bound of theirs ends at the last
+  copy that held the project and is not a wait still running.
+- **Terms.** The page the site's footer links as Legal, "Terms and Conditions" (`https://www.aeso.ca/legal/`, saved 9
+  October 2026 00:41:30 UTC, sha256 `43ac55d5dd8f91bc7872977f9e5bf5402719e2bc2f1a40ced1c6e37c179aa8f2`). Quoted
+  word for word:
+  "All material on this Web site is protected by copyright."
+  "The material may be used and copied for non-commercial, personal or educational purposes, provided that the material is not modified and that copyright notices are not deleted."
+  "Any other use of this material without the AESO's written permission is prohibited."
+  Nothing on the page speaks of automated requests. The use here is research and nothing of Alberta's is published:
+  held internal. Whether this project's use is "non-commercial" is the owner's to weigh.
+
+## Ontario (Canada): load proposals followed through the IESO's Application Status list (chain 900, 14 December 2026)
+
+**Canada, not the United States**, as Alberta's section is. Internal: the table `ieso_load_waits` on the data machine,
+one row a proposal and stage.
+
+- **The list.** The IESO's Application Status page, in its words: "This list provides the status of all connection
+  proposals (transmission, load, generation and ancillary services) that have submitted a connection application
+  package and executed the required agreement." It is drawn from one file,
+  `https://www.ieso.ca/-/media/files/IESO/files/applicationstatusdata.json`: 2,100 proposals on 14 December 2026, each
+  with the IESO's identifier, the year it prints before the number, a type, a size, a proposed in-service quarter, a
+  status and a Committed flag.
+- **Read first.** ieso.ca's robots file disallows nothing under `/-/media/` or the page and names no agent. The IESO's
+  terms are on the license record as "may be public", each reproduction carrying the IESO's copyright notice. Requests:
+  3 to the IESO and 19 to the Internet Archive (one capture answered 302 and was left).
+- **The copies.** 15, from 20 February 2019 to 14 December 2026: one a year to 2023, then two to five a year. Every
+  copy has the same twelve fields.
+- **The one rule that differs.** This note dates a copy by its publisher. This file carries no date (no Last-Modified,
+  today or in the Archive's saved headers), and the page's "Last Updated" line has no capture beside the copies of
+  2019 to 2023. So a copy is dated by its capture, and what is measured is **the time until the list showed a stage**:
+  a stage first shown by a copy and not by the one before was published after the earlier copy's last capture and by
+  the later copy's first capture. The start is the year the IESO prints, 1 January to 31 December (no later than the
+  first copy holding the proposal). Ranges, never midpoints; the labels are this note's.
+- **Load proposals.** Type, in every copy, one of "Load", "Additional Load", "New load facility", "Increase load"
+  ("Load Transfer", 5 proposals, not taken). 258 seen; 248 followed; 8 in one copy only; 2 whose type changed between
+  copies.
+
+| Stage (the list's words) | Proposals | Range, median of each side |
+|---|---|---|
+| Assessment "Complete", measured | 92 | at least 0.47 years, at most 2.15 years |
+| "Complete" already in the first copy holding it | 79 | (an upper bound each) |
+| Still "Active" or "On-Hold" on 14 December 2026 | 53 | waited at least 0.16 to 7.95 years |
+| "Committed" = Yes, measured | 69 | at least 1.17 years, at most 2.67 years |
+| The Committed flag cleared after a Yes, measured | 36 | at least 2.63 years, at most 4.12 years |
+| "Withdrawn", measured | 24 | at least 1.64 years, at most 2.79 years |
+
+- **What it is not.** The ranges are wide: the start is a year, and the early copies are a year apart. The cleared
+  Committed flag is a change in the list, not a reading of what it means: the page today does not say. The status
+  words are kept as written. No proposal left the list in any copy.
+
+## ERCOT (Texas): aggregates only (chain 870, 11 December 2026)
+
+Texas is the third US jurisdiction in `large_load_wait_summary`, beside the New York ISO and Bonneville, but not in the same way. **ERCOT publishes no request by name, number or size**, so no Texas wait can be followed request by request as New York's and Bonneville's are. The monthly report ERCOT's Nodal Protocol section 3.2.7 asks for (NPRR1267, approved by the Commission in 2025) would aggregate requests by load zone, transmission provider, load type, the quarter the request was submitted, the quarter energization was requested, size and status, with at least five customers a category; ERCOT's list of approved revision requests gives it no effective date ("upon system implementation"), and no such report is posted. ERCOT's monthly queue charts are pictures, and the ERW reads no number off a picture.
+
+What ERCOT does state, in dated documents, is read by code from the documents as saved, each figure from its own sentence with its slide or page and address in the row's note (`x_note`):
+
+- **Held by the pause** (`llwaitsum:ercot:approval_to_energize_paused`): ERCOT's Batch Zero update to its Technical Advisory Committee (26 August 2026, slide 10) counts 17 large loads that "have finished all ERCOT processes except have not received ERCOT's approval to energize", and its slide 2 dates the pause to 3 August 2026. Every one of them had waited at least the 23 days between the two dates for that approval alone: `waited_at_least`, a lower bound, with all 17 counted as lower bounds and none as measured. ERCOT said it would approve no data-center load until its Batch Zero verification was complete, and filed the verification's results on 10 December 2026 (its audit report, page 12), 129 days after the pause began; its approved total stood at 9,456 MW in both its July and its October 2026 operational overviews. Both facts are in the note, not in a bound: neither says when a given load was approved.
+- **Two QSA cohorts** (`llwaitsum:ercot:qsa_2026_08_...` and `..._2026_11_...`): the same deck (slide 8) projects energization in Q1 2027 for the 6 loads of the 1 August 2026 Quarterly Stability Assessment and in Q2 2027 for the 17 potentially eligible for the 1 November one. `expected_at_least` and `expected_at_most` are the days from the assessment's date to the projected quarter's first and last day: ERCOT's projection, never a measured wait. ERCOT says inclusion in a QSA does not by itself authorize energization.
+- **Batch Zero** (`llwaitsum:ercot:batch_zero_qualified`): 344 loads qualified on the verification (the audit report's table, page 7; 18 disqualified); ERCOT was required to publish the Batch Zero study's report on 9 April 2027 (page 10). No energization date is stated for them, so no interval is made.
+
+ERCOT's terms allow its raw data to be "used, reproduced, and redistributed in compilations, charts, and analyses", so Texas's rows carry the verdict public; the table stays internal while any publisher's rows are.
+
+**Held from documents the connector does not reach (chain 900, 14 December 2026).** ERCOT's approved-to-energize
+figure is also held from 13 dated documents: its Monthly Operational Overviews of June to October 2026, which state the
+status update's sentences since July 2026, and its "LLI Queue Status Update" decks of 2023 and 2024 under /files/docs/.
+They are read with the connector's own functions and kept in an internal table beside the public one. The two decks of
+2022 state no figure in words. With them the figure runs from 2,620 MW on 31 May 2023 to 9,456 MW on 17 November 2026,
+unchanged in the four overviews after ERCOT's pause of 3 August 2026. These are totals: no Texas wait is followed
+request by request.
+
+## ISO New England: nothing can be followed
+
+- Its terms were read first (`https://www.iso-ne.com/legal-privacy`, saved 9 October 2026 00:43:38 UTC, sha256
+  `553276137bf1aeed92031e4b0b20d43634864d0696dbc302e7b48f5080982c72`). Quoted word for word:
+  "By using this website, you signify your assent to these Terms and Conditions."
+  "You are also hereby put on notice that the Content is protected by copyright under United States laws."
+  "Any duplication of the Content or non-personal use may violate copyright, trademark, and other laws."
+  Nothing on the page forbids an automated request.
+- Its posted queue (`https://irtt.iso-ne.com/reports/external`) was then read once, by one plain request (saved, sha256
+  `1f93220d5653001eece1c959efe193a504a71905802bd62d79dba2e36fa048bf`). Its columns: "Cluster", "QP", "Updated", "Type",
+  "Requested", "Alternative Name", "Unit", "Fuel Type", "Net MW", "Summer MW", "Winter MW", "County", "ST", "Op Date",
+  "Sync Date", "W/D Date", "POI", "Serv", "SIS", "I39", "TO Report", "Dev", "Zone", "FS", "SIS", "OS", "FAC", "IA",
+  "Project Status", "Status", "Jurisdiction".
+- It lists 1,751 requests, and the Type of every one is G (1,569), ETU (170) or TS (12): generators, elective
+  transmission upgrades and transmission service. **No row is a load.** A queue of generators cannot say how long a
+  load waited: no dated copy of it was asked for, and no wait was made from it.
+
+## Pennsylvania's utilities: no queue found published
+
+- Listings only, four requests to the Internet Archive, nothing of theirs fetched: every address of the sites of PPL
+  Electric Utilities, PECO, Duquesne Light and FirstEnergy that names a large load or a queue.
+- PPL Electric: one capture of one tariff rule about large load interconnections (August 2026): a rule, not a queue;
+  not opened. FirstEnergy: Maryland's generator and community solar queues. Duquesne Light: style files of its site.
+  PECO: nothing. A listing that returns nothing may be the listing's limit, not the Archive's holdings.
+- No other lead was taken in its place: none of session 155's other listings names a queue of loads.
+
+## The pull of session 165, against its ceilings
+
+| Source | Requests | Bytes | Rows of requests read |
+|---|---|---|---|
+| Internet Archive: Bonneville's workbook, 21 distinct captures | 21 | 4,110,437 | 5,901 |
+| Internet Archive: Alberta's monthly list, 100 captures | 100 | 5,996,029 | 3,371 |
+| Internet Archive: 4 listings for Pennsylvania's utilities | 4 | 11,420 | 0 |
+| Bonneville: its interconnection page, its privacy page, the current workbook | 3 | 469,425 | 458 |
+| Alberta's operator: its project reporting page (twice), its Legal page (twice), the current list | 5 | 345,113 | 0 more (the current list is the same file as the Archive's capture of it: 95 rows, counted once) |
+| ISO New England: its queue page, its Legal and Privacy page, the posted queue | 3 | 3,808,850 | 0 (1,751 generator and transmission rows seen, none a load) |
+| **Session 165** | **136** | **14,741,274** | **9,730** |
+| **All three sessions, against the ceilings** | **378 of 1,500** | **86,698,732 of 3,221,225,472** | **10,705 of 1,500,000** |
+
+- The Archive was asked at most once every 2.5 seconds, by one process at a time. No 429 and no 503. Every answer was
+  200. No login, CAPTCHA or browser check was met. No picture was met among these copies, and none was read.
+- Every request carried the contact string "ERW research project, github.com/SamuelEnrique/erw" and no address of a
+  person. No request to misoenergy.org; no PJM Data Miner or API request.
+- Rows are counted as session 155 counted them: the rows of load requests read from each distinct copy. Counting
+  every row of every copy read instead (generators too) gives 49,980 (Bonneville 23,007, Alberta 26,973), still far
+  inside the ceiling.
+- The Internet Archive's terms are quoted on the one-page summary ("The pull, and the terms") and are unchanged.
+- Each saved file is listed in `warehouse/raw/large_load_waits/captures.csv` (not in git) with its address, sha256 and
+  retrieval time; each request in `requests.csv` beside it.
+
+## What stays internal, and what a tracked file may hold
+
+No request, project name or megawatt of a request of any publisher here is in a tracked file: the summary and this
+note give counts and days only. The table, the copies and the working files beside the table are on the data machine.
+
+## Brought current (session 7008, chain 301, 16 November 2026)
+
+- **Robots and terms read again first.** Robots files: NYISO, Grant County PUD, ERCOT and Bonneville answered 200, and no rule touches the paths read (ERCOT's disallows `/misapp` and `/misdownload`, which the connector never asks); the Internet Archive and Alberta's operator answered 404 (no file). No file names an AI agent. `--terms`: every quoted sentence of the Archive, Grant County PUD, ERCOT, Bonneville, Alberta and ISO New England still stands word for word (6 requests).
+- **The copies published since 9 October.** NYISO's workbook (one copy), Bonneville's workbook (one copy: it was not asked before this session, since the connector skipped an address it had saved; Bonneville publishes again at that one address, and it is now asked on every pull, as NYISO's is), and Alberta's lists of October and November 2026 (the connector took the newest month only, and now takes every month after the oldest held). Grant County PUD's page links the same queue file as on 9 October (dated 30 July 2026). ERCOT's committee pages list no status report newer than those held. The Internet Archive's listings were not asked again (the connector keeps a listing once; refreshing it would rewrite the saved listings): the copies since 9 October come from the publishers.
+- **The pull against this goal's ceilings** (300 requests, 1 GB): 6 robots files, 6 terms pages, 99 to the publishers (89 of them ERCOT's committee and meeting pages, back to 2022); about 7 MB. The connector's own ceilings across every session: 484 of 1,500 requests.
+- **Other publishers.** The research pass of 13 November (`docs/research/large_load/utilities_2026-11-13.csv`) read 122 rules; 78 rows have a queue_size other than "not published", 43 of them a figure of their own (the others point to another row), and none publishes a dated list of load requests with its own identifiers: each prints a total (MW requested or committed, or a count of requests). Those are kept as dated totals in `utility_large_load_queue_totals` (below), not followed.
+
+## Brought current (chain 900, 14 December 2026)
+
+- **Robots read first.** NYISO, Grant County PUD and Bonneville answered 200, and no rule touches the paths asked;
+  Alberta's operator answered 404 (no file). None names an AI agent.
+- **The publishers' current copies only** (the Internet Archive's listings were not asked again): 6 requests. NYISO's
+  workbook, Grant County PUD's transmission page and its queue (now at a new address under
+  `/images/2026/Transmission-Queue/`), Bonneville's workbook, Alberta's reporting page and its December list. The
+  connector's own ceilings across every session: 490 of 1,500 requests, 95.9 MB of 3 GB.
+- **What changed.** The table holds 2,819 rows (2,745 on 16 November). Requests followed: Alberta 232 (217), Bonneville
+  458 (453), Grant County PUD 1 (1), New York ISO 77 (74). 32 rows are measured that were not: 26 Bonneville's, 4
+  Alberta's, 2 New York's. In the summary, Alberta's request to energized has 45 requests measured (44), and its median
+  moved from 8.66 to 10.66 months to 5.55 to 8.77 months: among the 44, the middle two ranges began at 5.55 and 11.76
+  months, and the one added wait is short (53 to 78 days). Bonneville's request to energized: 78 measured, 67.20 to
+  127.56 months (77, 67.52 to 128.53). New York's request to energized: still none measured; 56 lower bounds.
+
+## The public summary: `large_load_wait_summary` (session 7008)
+
+`warehouse/derived/large_load_wait_summary.py` writes one row a publisher, interval and figure, from `large_load_waits`: the requests with a row for the interval; those measured; the lower bounds (still waiting, or seen in two copies only) and the upper bounds, counted apart; and, where five or more are measured, the median of the shorter end and the median of the longer end of the measured ranges (a range of medians, never a midpoint), written in months of 30.4375 days (the data standard's unit month, as `interconnection_durations` writes its waits) with the median in whole days in `x_days`. No request is named and no megawatt is given.
+
+Each row carries its publisher's verdict for derived statistics (`x_license`) and the words of the terms it rests on (`x_terms`):
+
+| Publisher | Verdict | The words it rests on |
+|---|---|---|
+| New York ISO | internal | its legal notice confers no license (session 149) |
+| Grant County PUD | internal (unclear: the owner's question) | "All information collected at this Web site or through this Service becomes a public record that may be subject to inspection by the public unless an exemption in law exists." and "All Rights Reserved" |
+| Bonneville Power Administration | internal (unclear: the owner's question) | an agency of the United States government whose site states no terms of use; its privacy page only |
+| Alberta Electric System Operator (Canada) | internal | "The material may be used and copied for non-commercial, personal or educational purposes, provided that the material is not modified and that copyright notices are not deleted." "Any other use of this material without the AESO's written permission is prohibited." |
+
+So the table is internal until a person rules on Bonneville and Grant County PUD. The "Time to connect" column of the All grids tab can show its figures for a publisher once that publisher's rows are public (`docs/state/data_ready_c301.md`).
+
+## Dated totals: `utility_large_load_queue_totals` (session 7008)
+
+Written by `warehouse/connectors/large_load_research.py` from the research file's `queue_size` column: one row a utility (or commission) whose documents print a queue figure, the figure in the publisher's words with its cite (`x_figure`, `x_figure_cite`), dated by the first full date the figure's words print (24 of 34), else by the day read. A pointer to another row ("see row:"), "not published" and "no figure published" are not figures. Rows whose source asks written permission or allows personal use only (9) are not written and are named in the header with that reason. The figures are phrases (GW, MW, counts of requests or customers) and are never summed. Method of the research itself: `docs/research/large_load/README.md`; of the connector: `docs/methods/large_load_research.md`.
