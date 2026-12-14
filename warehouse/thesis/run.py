@@ -3456,14 +3456,14 @@ def gone_from_lead(fact, players, log):
     text = fact.get("text", "") if isinstance(fact, dict) else ""
     held = {k for p in players or [] for k in tb.corp_keys(p.get("name", ""))}
     gone = [g for g in list(_SCOPE_GONE) + list(_ROWS_GONE) if not tb.corp_keys(g) & held]
-    if not text or not gone:
+    if not text:
         return fact
     out = text
     for g in dict.fromkeys(gone):
         nm = re.escape(clean(g).split(" (")[0])
-        if len(nm) < 4 or not re.search(rf"\b{nm}\b", out):
+        if len(nm) < 4 or not re.search(rf"\b{nm}(?!\w)", out):
             continue
-        for pat in (rf",\s*{nm}\b(?!\s+and\b)", rf"\b{nm},\s*", rf",?\s+and\s+{nm}\b", rf"\b{nm}\s+and\s+"):
+        for pat in (rf",\s*{nm}(?!\w)(?!\s+and\b)", rf",?\s+and\s+(?:the\s+)?{nm}(?!\w)", rf"\b{nm},\s*", rf"\b{nm}\s+and\s+"):
             got = re.sub(pat, "", out, count=1)
             if got != out:
                 out = got
@@ -3473,6 +3473,14 @@ def gone_from_lead(fact, players, log):
             if got == out:      # else the sentence that names it
                 got = " ".join(x_ for x_ in sentences(out) if not re.search(rf"\b{nm}\b", x_))
             out = got
+    # chain 905 (curtailment run c71e2d: "... and and the California Independent System Operator as grid operator."): a grid
+    # operator named in the lead is the market, not a company of it; a doubled "and" left by a cut is one
+    out = re.sub(r",?\s*(?:and\s+)?(?:the\s+)?(?:[A-Z][a-z]+\s+){0,3}(?:Independent System Operator|Interconnection|Power Pool|ISO|RTO)\b(?:\s*\([A-Z-]+\))?\s+as\s+(?:the\s+)?(?:grid|system|market) operator\b", "", out)
+    out = re.sub(r",?\s*(?:\band\s+)?(?<!\w)as\s+(?:the\s+)?(?:grid|system|market) operator\b", "", out)      # its name cut before
+    out = re.sub(r"\band\s+and\b", "and", out)
+    out = re.sub(r",?\s+and\s*([.;])", r"\1", out)
+    # a "such as" list a cut left with commas and no "and" gets its "and" back
+    out = re.sub(r"(such as (?:(?!\band\b)[^.;])*?), ((?:(?!\band\b)[^,.;])+)(?=[.;]|$)", r"\1 and \2", out)
     out = re.sub(r"\s{2,}", " ", re.sub(r",\s*,", ",", out)).strip()
     if out != text:
         log(f"    companies fact: companies left out by the scope or a rule, with no row, taken out of its lists: {out[:120]!r}")
@@ -3484,10 +3492,11 @@ def no_rows_talk(fact, log):
     """Chain 905 (reader a of storage try 2: "The rows hold no public money" reads as a machine's): a Capital sentence
     about the table's rows rather than the money is not written; the rows are below it for a reader to see."""
     text = fact.get("text") or ""
-    kept = [s_ for s_ in sentences(text) if not re.match(r"(?:The|These|Its) (?:Capital )?rows (?:hold|have|show|contain|include) no\b|No (?:public|private) (?:money|funding|round)s? (?:appears?|is shown|is found) in the rows\b", s_)]
+    kept = [s_ for s_ in sentences(text) if not re.match(r"(?:The|These|Its) (?:Capital )?rows (?:hold|have|show|contain|include) no\b|No (?:public|private) (?:money|funding|round)s? (?:appears?|is shown|is found) in the rows\b", s_)
+            and not re.search(r"\b(?:not present|none|nothing|no \w+(?: \w+)?) in the rows\b|\bin the rows, which hold no\b|\bthe rows(?:, which)? hold no\b", s_)]
     if len(kept) < len(sentences(text)):
         log(f"    capital fact: a sentence about the rows, not the money, is not written: {text[:100]!r}")
-        return dict(fact, text=" ".join(kept))
+        return dict(fact, text=" ".join(kept), sources=fact.get("sources", []) if kept else [])      # no sentence, no source list
     return fact
 
 
@@ -3708,6 +3717,13 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
     # chain 905 (the fit check, warehouse/thesis/fit.py; the bar's line 2 asks that each series bear on this niche rather
     # than on a neighbouring subject): for a niche whose own question and series are written down, a trend drawn from a
     # series that is not among them is left out while MIN_FIT trends of the niche's own series stay drawn
+    # chain 905 (both readers of curtailment tries 1 and 2: "Energy charged by CAISO batteries"): the readers' bar admits no
+    # trend about batteries or storage; such a trend is left out whatever stays
+    batt_ = [t for t in trends if t["series"] and ft.BATTERY.search(f"{t['series']['id']} {t['series'].get('title', '')} {t['title']}")]
+    for t in batt_:
+        log(f"  trend {t['n']} ({t['title']!r}): about batteries or storage, which the readers' bar admits no trend about; left out of the report")
+    if batt_:
+        trends = [dict(t, n=i) for i, t in enumerate([t for t in trends if t not in batt_], 1)]
     is_own = ft.own_ids(niche)
     if is_own is not None:
         other = [t for t in trends if t["series"] and not is_own(t["series"]["id"])]
@@ -4104,6 +4120,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
     if sum(1 for p in players if p["status"]) >= 4:      # chain 825: was 6
         for p in [p for p in players if not p["status"]]:
             log(f"    company {p['name']}: no source states its status; the row is left out")
+            _ROWS_GONE.append(p["name"])      # chain 905: and the Companies lead names it no more
         players = [p for p in players if p["status"]]
     # chain 905 (both readers of time to connect try 1: "two of the six companies are grid operators", and try 2 called
     # PJM private): a grid operator is the market a niche's companies work in, not one of them; it is not a row
@@ -4112,6 +4129,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
     not_firm = lambda p: bool(grid_op.search(f"{p.get('kind') or ''}") or (p.get("status") or "") == "Government")      # noqa: E731
     for p in [p for p in players if not_firm(p)]:
         log(f"    company {p['name']}: a grid operator or a government body, the market the companies work in, not a company of it; not a row")
+        _ROWS_GONE.append(p["name"])
     players = [p for p in players if not not_firm(p)]
     # chain 905 (reader a of curtailment try 1: AES "as of 2023", from a blog of 2023, stood as listed on the NYSE a fortnight
     # after its sale took it private): a company whose row the pages date two years or more before the run, with no
@@ -4121,6 +4139,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             and not re.search(r"\d", str(p.get("latest_round") or ""))]
     for p in old_:
         log(f"    company {p['name']}: its row is as of {p['as_of']}, two years or more before the run, with no round; not a row")
+        _ROWS_GONE.append(p["name"])
     players = [p for p in players if p not in old_]
     inc_ids = sorted({i for p in players for i in p["sources"]})
     risks = []

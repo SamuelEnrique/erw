@@ -370,7 +370,8 @@ def own_ids(niche):
     entry = match(niche)
     if entry is None:
         return None
-    return lambda sid: any(rule_matches(r, _id_entry(sid)) for r in entry["own"])
+    own_ = [r for r in entry["own"] if not BATTERY.search(f"{r['measure']} {r['what']}")]      # chain 905: none about batteries
+    return lambda sid: any(rule_matches(r, _id_entry(sid)) for r in own_)
 
 
 def _id_entry(sid):
