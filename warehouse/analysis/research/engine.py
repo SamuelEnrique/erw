@@ -484,7 +484,27 @@ def sides_named(question, mod):
         years = sorted(set(re.findall(r"(?<![a-z0-9])((?:19|20)\d\d)(?![a-z0-9])", (question or "").lower())))
         if len(years) >= 2:
             named = _sides_from(question, [(y,) for y in years])
+        if named is None and len(years) == 2:
+            named = _year_change(question)
     return named
+
+
+# chain 910 (session 23044, the sixth thirty's hb02): "by how much did the price change from 2024 to 2025" sets one year against another
+# as "in 2025, against 2024" does. Read only with a word of change beside the two years, so that "the total from 2021 to 2025", a span
+# of years, is not turned into its two ends
+YEAR_SPAN = re.compile(r"(?<![a-z0-9])(?:from|between) ((?:19|20)\d\d) (?:to|and) ((?:19|20)\d\d)(?![a-z0-9])")
+CHANGE = re.compile(r"(?<![a-z0-9])(?:change[ds]?|differ(?:ed|s)?|difference|r[io]se|risen|f[ae]ll|fallen|increase[ds]?|decrease[ds]?|grow|grew|grown|"
+                    r"drop(?:ped|s)?|move[ds]?|go up|go down|went up|went down)(?![a-z0-9])")
+
+
+def _year_change(question):
+    """[(year, the one-year question)] for "... change from 2024 to 2025 ...", or None: the span is replaced by "in <year>" for each."""
+    q = re.sub(r"\s+", " ", question or "").strip()
+    low = q.lower()
+    m = YEAR_SPAN.search(low)
+    if len(low) != len(q) or not m or m.group(1) == m.group(2) or not CHANGE.search(low) or COMPARE.search(low) or THAN.search(low):
+        return None
+    return [(y, q[:m.start()] + "in " + y + q[m.end():]) for y in (m.group(1), m.group(2))]
 
 
 def _sides_from(question, groups):

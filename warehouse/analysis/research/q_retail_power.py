@@ -232,6 +232,9 @@ SOURCE_PATH = os.path.abspath(__file__)
 
 # chain 840 (window 2's rows BW37 and BW39): one word turned; BW39: one place, not a ranking of states
 AVOID = tuple(globals().get("AVOID", ())) + ("cheapest", "most expensive", "lowest", "highest", "which state", "what state")
+# chain 910 (session 23044, the sixth thirty's hc03): "what did commercial customers pay per kWh in Texas" names neither electricity nor
+# power; a price per kWh paid by a class of customer is this answer's
+MATCH = [tuple(MATCH[0]) + ("per kwh", "a kwh", "per kilowatt")] + list(MATCH[1:])
 
 
 # chain 910 (session 23014): side by side (engine.side_by_side). The states are this answer's interchangeable entities

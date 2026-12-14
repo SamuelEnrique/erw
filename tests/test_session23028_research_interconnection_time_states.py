@@ -131,9 +131,14 @@ class ThePick(General):
                         ("How long did projects in the state of Massachusetts take from interconnection request to operation?", "none (held)"),
                         ("In which PJM states did projects take longest from interconnection request to operation?", "none (none)"),
                         ("In which states will projects take longest from interconnection request to operation in 2027?", "none (none)"),
-                        ("In which states did projects take longest from interconnection request to operation since 2015?", "none (period)"),
                         ("In which states did projects take longest from interconnection request to operation in March 2024?", "none (period)")):
             self.assertEqual(self.name(q), kind, q)
+        # session 23044 (the sixth thirty's ha05): "since 2015" was pinned here as refused at the pick (none (period)), which with the general
+        # path on sends it to the planner. The answer now takes a "since" itself: the card's own five years are read, and any other span,
+        # this one included, is refused by name in compute (tests/test_session23044_research_sixth_thirty_mends.py)
+        q = "In which states did projects take longest from interconnection request to operation since 2015?"
+        self.assertEqual(self.name(q), "interconnection_time_states", q)
+        self.assertEqual(mod.read_question(q)["year"], (2015, None))
 
     def test_a_neighbouring_measure_is_not_taken(self):
         for q in ("In which states did the most MW withdraw from the interconnection queue?",

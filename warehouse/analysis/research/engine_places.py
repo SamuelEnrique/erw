@@ -63,6 +63,14 @@ NOT_HELD_RE = [
      "no price of a round-the-clock or carbon-free supply contract is held"),
     (re.compile(r"\braised the most\b|\b(?:funding|venture|financing) rounds?\b|\bdata cent(?:er|re)s?(?: projects?)?(?: (?:were|was|are|is|have been))? announced\b|"
                 r"\bannounced data cent(?:er|re)s?\b"), _TRACKERS),
+    # chain 910 (session 23044, the sixth thirty's hd04 and hd06): two more figures no table an answer may read holds, each named by a phrase
+    (re.compile(r"\bstart[ -]?ups?\b[a-z0-9 ,%-]{0,60}\brais(?:e|ed|ing)\b|\brais(?:e|ed|ing)\b[a-z0-9 ,%-]{0,60}\bstart[ -]?ups?\b|"
+                r"\bventure (?:capital|funding|money|dollars|investment)\b"), _TRACKERS),
+    (re.compile(r"\bcurtail\w*(?: (?:wind|solar|renewables?|renewable|power|energy|generation|output|and|or|of|the|its|was|were|did|much|more|less))* "
+                r"(?:in|by|on|across|than|than in) (?:ercot|texas)\b|"
+                r"\b(?:ercot|texas)(?: s)?(?: (?:wind|solar|renewable|renewables|and|or))* curtail\w*"),
+     "no curtailment figure is held for ERCOT (ERCOT publishes no figure of the wind or solar it curtailed that the warehouse holds); curtailment "
+     "is held for CAISO and the Southwest Power Pool"),
 ]
 
 # a place a module may not cover: the states, some cities and the grids
