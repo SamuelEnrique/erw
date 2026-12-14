@@ -1,0 +1,11 @@
+list nyiso: nyiso.com/documents/20142/1407078/ (prefix) already listed, C:\Users\Shared\Documents\erw\warehouse\raw\large_load_waits\listings\nyiso_876121afee.json
+list nyiso: nyiso.com/public/webdocs/markets_operations/services/planning/Documents_and_Resources/Interconnection_Studies/NYISO_Interconnection_Queue/ (prefix) already listed, C:\Users\Shared\Documents\erw\warehouse\raw\large_load_waits\listings\nyiso_4ced55c964.json
+list grantpud: grantpud.org (domain) already listed, C:\Users\Shared\Documents\erw\warehouse\raw\large_load_waits\listings\grantpud_8078232511.json
+list grantpud: grantpud.org/ (prefix) already listed, C:\Users\Shared\Documents\erw\warehouse\raw\large_load_waits\listings\grantpud_1f55003b09.json
+pull bpa: 23 captures wanted, 21 distinct by digest; this run fetched 0, failed 0, refused 0; listed and not a copy of the queue by its address: 95
+pull grantpud: 7 captures wanted, 7 distinct by digest; this run fetched 0, failed 0, refused 0; listed and not a copy of the queue by its address: 175
+pull nyiso: 67 captures wanted, 37 distinct by digest; this run fetched 0, failed 0, refused 0; listed and not a copy of the queue by its address: 0
+pull aeso: 100 captures wanted, 100 distinct by digest; this run fetched 0, failed 0, refused 0; listed and not a copy of the queue by its address: 40
+count: 169 copies read, 6 not read; 12,090 rows of requests against a ceiling of 1,500,000
+requests 490 of 1,500; bytes 95,867,639 of 3,221,225,472; rows 12,090 of 1,500,000
+large_load_waits: ok: ; run log C:\Users\Shared\Documents\erw\warehouse\output\logs\large_load_waits_20261214T132255Z.log

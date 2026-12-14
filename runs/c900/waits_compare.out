@@ -1,0 +1,27 @@
+labels: ['lower bound', 'measured', 'two copies only', 'upper bound']
+entity_group      Alberta Electric System Operator (Canada) Bonneville Power Administration Grant County Public Utility District New York ISO
+requests_16nov                                          217                             453                                    1           74
+rows_16nov                                              637                            1600                                    5          503
+measured_16nov                                          364                             651                                    0          176
+lower_bound_16nov                                       214                             583                                    4          272
+last_copy_16nov                                  2026-11-03                      2026-11-15                           2026-07-30   2026-11-05
+requests_14dec                                          232                             458                                    1           77
+rows_14dec                                              668                            1619                                    5          527
+measured_14dec                                          367                             672                                    0          178
+lower_bound_14dec                                       218                             653                                    4          278
+last_copy_14dec                                  2026-12-01                      2026-12-14                           2026-12-02   2026-12-09
+
+rows measured on 14 December that were not measured on 16 November: 32
+entity_group                               interval                  label_old      
+Alberta Electric System Operator (Canada)  in stage                  lower bound        4
+                                                                     two copies only    1
+                                           request to energized      two copies only    1
+Bonneville Power Administration            in stage                  lower bound        7
+                                                                     two copies only    7
+                                           in stage, then withdrawn  NaN                1
+                                           request to agreement      lower bound        1
+                                           request to energized      NaN                1
+                                           request to study          two copies only    6
+                                           request to withdrawal     NaN                1
+New York ISO                               in stage                  two copies only    1
+                                           request to study          two copies only    1
