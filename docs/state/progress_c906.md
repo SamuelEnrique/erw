@@ -184,6 +184,14 @@ worktree `erw-w2-c906`.
 - 23:41 Part D: `docs/state/c906/ready/run_commands.md` (`runs/c906/run_commands.py`), each ready niche's run command
   as text: chain 905's run script with the niche and geography of its ready list and its events store where one
   exists. Nothing run.
+- 23:47 Part A, a sixth relative (`a83fbed8f` on `wip/c906-private-ready`): `_posixshmem.shm_open` and
+  `shm_unlink` (Linux and macOS). `multiprocessing.shared_memory` makes a block by name with them; on Linux the block
+  is a file under `/dev/shm` that outlives the run, and no event of the hook names it. The method note had said
+  memory shared by name makes no file. Now in `PAST_THE_HOOK`, refused while a seal is open. Two tests: a stand-in
+  module, refused and put back on every system (it fails without the mend), and the real call on Linux and macOS
+  (the gate's to run). Python 3.14, 439 passed; 3.12, 427 passed; the note's readers 236 OK.
+- 23:51 Merged into `wip/c906-large-load` (`5b12abe3d`, no conflict): 3.14, 457 passed; 3.12, 445 passed; the
+  note's readers 236 OK in window 2's folder, renderer run included. Rows C906-1 and C906-2 name the new heads.
 
 ## To finish
 
