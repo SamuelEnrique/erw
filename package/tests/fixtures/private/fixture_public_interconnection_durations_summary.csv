@@ -1,0 +1,16 @@
+# FIXTURE made up for the tests of erw.private (package/tests): invented numbers in the shape of the ERW table interconnection_durations_summary. Not its rows, not data.
+entity,variable,ts_utc,value,unit,freq,geo,market,node,source,source_url,retrieved_at,vintage
+lbnl_durations:ercot,median_months,2024-01-01T00:00:00Z,30.0,month,P1Y,US,,ERCOT,fixture:made_up,,2026-12-14T00:00:00Z,
+lbnl_durations:ercot,p25_months,2024-01-01T00:00:00Z,20.0,month,P1Y,US,,ERCOT,fixture:made_up,,2026-12-14T00:00:00Z,
+lbnl_durations:ercot,p75_months,2024-01-01T00:00:00Z,45.0,month,P1Y,US,,ERCOT,fixture:made_up,,2026-12-14T00:00:00Z,
+lbnl_durations:ercot,projects,2024-01-01T00:00:00Z,100.0,count,P1Y,US,,ERCOT,fixture:made_up,,2026-12-14T00:00:00Z,
+lbnl_durations:ercot,median_months_5y,2024-01-01T00:00:00Z,33.0,month,P1Y,US,,ERCOT,fixture:made_up,,2026-12-14T00:00:00Z,
+lbnl_durations:ercot,projects_5y,2024-01-01T00:00:00Z,400.0,count,P1Y,US,,ERCOT,fixture:made_up,,2026-12-14T00:00:00Z,
+lbnl_durations:ercot,median_months,2025-01-01T00:00:00Z,36.5,month,P1Y,US,,ERCOT,fixture:made_up,,2026-12-14T00:00:00Z,
+lbnl_durations:ercot,p25_months,2025-01-01T00:00:00Z,24.0,month,P1Y,US,,ERCOT,fixture:made_up,,2026-12-14T00:00:00Z,
+lbnl_durations:ercot,p75_months,2025-01-01T00:00:00Z,50.25,month,P1Y,US,,ERCOT,fixture:made_up,,2026-12-14T00:00:00Z,
+lbnl_durations:ercot,projects,2025-01-01T00:00:00Z,120.0,count,P1Y,US,,ERCOT,fixture:made_up,,2026-12-14T00:00:00Z,
+lbnl_durations:ercot,median_months_5y,2025-01-01T00:00:00Z,34.0,month,P1Y,US,,ERCOT,fixture:made_up,,2026-12-14T00:00:00Z,
+lbnl_durations:ercot,projects_5y,2025-01-01T00:00:00Z,450.0,count,P1Y,US,,ERCOT,fixture:made_up,,2026-12-14T00:00:00Z,
+lbnl_durations:ercot,projects,2026-01-01T00:00:00Z,7.0,count,P1Y,US,,ERCOT,fixture:made_up,,2026-12-14T00:00:00Z,
+lbnl_durations:pjm,median_months,2025-01-01T00:00:00Z,9999.0,month,P1Y,US,,PJM,fixture:made_up,,2026-12-14T00:00:00Z,

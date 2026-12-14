@@ -11,6 +11,7 @@
     python -m erw.private battery --label home [--battery-kw 5 --battery-kwh 13.5] [--round-trip 86]
     python -m erw.private load --label site1 [--mw 50 --price 41.5 --share 60] [--hub ercot:HB_NORTH]
     python -m erw.private meter --label home [--hub ercot:HB_NORTH]
+    python -m erw.private large --label site1 [--hub ercot:HB_NORTH]     (a meter and terms under one label)
     python -m erw.private list
 
 Every command but init takes --workspace FOLDER (default: ERW_PRIVATE_DIR, else erw-private in the home folder).
@@ -77,6 +78,10 @@ def _parser() -> argparse.ArgumentParser:
     s = ws_arg(sub.add_parser("meter", help="your meter's intervals at the hub's interval price (sealed)"))
     s.add_argument("--label", required=True)
     s.add_argument("--hub", default=None)
+    s = ws_arg(sub.add_parser("large", help="a large load's intervals on its contract, beside the hub's price, the "
+                                            "grid's two carbon rates and the waits to connect (sealed)"))
+    s.add_argument("--label", required=True)
+    s.add_argument("--hub", default=None)
     ws_arg(sub.add_parser("list", help="what the workspace holds"))
     return p
 
@@ -126,6 +131,11 @@ def main(argv=None) -> int:
         elif args.command == "meter":
             from .meter import run_meter
             r = run_meter(ws, args.label, hub=args.hub)
+            print(r["answer"])
+            print(f"Written to {r['folder']}")
+        elif args.command == "large":
+            from .large import run_large
+            r = run_large(ws, args.label, hub=args.hub)
             print(r["answer"])
             print(f"Written to {r['folder']}")
         else:
