@@ -1,0 +1,24 @@
+A. SPP area, yearly average MW (MWh over the year's hours)
+  year    days  redispatch+manual  of it wind  of it solar  for energy  monitor  difference
+  2014     306               32.8        32.8          0.0         0.0           
+  2015     365               33.8        33.8          0.0         0.0           
+  2016     366               86.6        86.6          0.0         0.0           
+  2017     365              193.5       193.5          0.0         0.0           
+  2018     364               95.7        95.7          0.0         0.0           
+  2019     365              135.8       135.8          0.0         0.0      137  -0.9% (p. 54: 'increased substantially from 137 MW')
+  2020     366              243.0       243.0          0.0         0.0           
+  2021     365              725.3       725.3          0.0         0.0           
+  2022     365             1247.8      1247.1          0.7        35.6           
+  2023     365             1081.1      1077.5          3.6       227.2           
+  2024     366             1487.0      1479.0          8.0       294.9     1483  +0.3% (p. 54: 'to 1,483 MW')
+  2025     365             1324.2      1313.6         10.6       216.5     1382  -4.2% (p. 54: 'falling to 1,382 MW from 1,483 MW in 2024')
+  2026     344             1250.7      1230.4         20.3       174.7           
+  the same report on 2025: p. 82: 'Curtailments average just over 1,300 MW'; solar: p. 54: 'solar curtailments average only 10 MW per hour and represent only 0.73% of total curtailments'
+B. SPP's monthly file for March 2025 against the table: 8916 intervals, 31 days
+  WindRedispatchCurtailments: file 1,855,720.0 MWh, table 1,855,720.0 MWh, largest day difference 0.001 MWh
+  WindManualCurtailments: file 121,492.9 MWh, table 121,492.9 MWh, largest day difference 0.000 MWh
+  WindCurtailedForEnergy: file 404,035.4 MWh, table 404,035.4 MWh, largest day difference 0.001 MWh
+  SolarRedispatchCurtailments: file 16,827.1 MWh, table 16,827.1 MWh, largest day difference 0.000 MWh
+  SolarManualCurtailments: file 100.3 MWh, table 100.3 MWh, largest day difference 0.000 MWh
+  SolarCurtailedForEnergy: file 4,799.4 MWh, table 4,799.4 MWh, largest day difference 0.000 MWh
+  largest difference of any day and column: 0.001 MWh

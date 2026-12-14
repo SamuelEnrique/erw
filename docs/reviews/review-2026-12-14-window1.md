@@ -4,6 +4,20 @@ Short bullets, newest first. Times UTC. Model spend: USD 0. Progress, one line a
 
 ## Newest first
 
+- **12:05 Part D: SPP's 4.2 percent wind gap is not in SPP's data.** The definition (redispatch plus manual) matches
+  the market monitor in 2019 (135.8 against 137 MW) and 2024 (1,487.0 against 1,483). For 2025, SPP's own monthly file
+  for March equals the table to 0.001 MWh, every day is complete, and no annual 2025 file is posted. The monitor's
+  report has two 2025 figures: 1,382 MW (page 54) and "just over 1,300 MW" (page 82). The table's 1,324.2 agrees with
+  the second. **SPP stays internal** until you say which figure it must match. The method note is corrected (page 54,
+  not 53). Script: `runs/c900/spp_gap.py`.
+- **12:00 Part C built, lands after 14:30 PST (`wip/c900-C`).** The battery's ancillary income between two bounds, in
+  the internal view, ERCOT only. Default 100 MW 4-hour, January to August 2026: the model takes 17.10 USD per kW, and
+  ERCOT's storage fleet was awarded 3.00 day-ahead (17.5 percent). By service, the fleet got 2.4 percent of the model's
+  regulation down and 39.6 percent of its non-spin. **Batteries of 4 hours and over were awarded almost nothing**
+  (0.01 USD per kW over 7 months, 10 to 750 MW of them). This agrees with the line already under the income table.
+- **11:58 AVERT's two tables registered (landing `task/c900-avert`).** Tonight's data run would have stopped at
+  coverage without it. They are held out of v1 and the live catalogue, like the other late tables, so there is no
+  Redivis upload. Adding them to v1 is your choice.
 - **11:15 Part B done: `docs/reviews/demo-2026-12-14.md`.** Your path at 13:00 PST, one row a step: the battery
   tab's two CO2 rows (4,721 t avoided at the average rate, 9,942 t added at the marginal), the four Decisions records,
   one typed Research question, Ask, and the Grid network view. Walked on a local build at 1440 and 1280 px: no
