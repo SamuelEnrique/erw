@@ -20,7 +20,7 @@ import unittest
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PRIVATE = os.path.join(ROOT, "package", "src", "erw", "private")
-FILES = ["test_private_intake.py", "test_private_seal.py", "test_private_run.py"]
+FILES = ["test_private_intake.py", "test_private_seal.py", "test_private_run.py", "test_private_load.py"]
 
 
 def src(*parts):
@@ -29,7 +29,7 @@ def src(*parts):
 
 
 class ThePackagesOwnTests(unittest.TestCase):
-    def test_the_three_files_pass_on_this_checkouts_code(self):
+    def test_the_four_files_pass_on_this_checkouts_code(self):
         try:
             import pytest  # noqa: F401
         except ImportError:
@@ -44,7 +44,7 @@ class ThePackagesOwnTests(unittest.TestCase):
         self.assertEqual(r.returncode, 0, (r.stdout + r.stderr)[-6000:])
         counted = re.search(r"(\d+) passed", r.stdout)
         self.assertIsNotNone(counted, r.stdout[-2000:])
-        self.assertGreaterEqual(int(counted.group(1)), 100)
+        self.assertGreaterEqual(int(counted.group(1)), 125)
         self.assertNotIn("failed", r.stdout.splitlines()[-1])
 
 
@@ -79,6 +79,8 @@ class TheSource(unittest.TestCase):
         for name in ("run_bills", "run_battery"):
             body = run.split(f"def {name}(", 1)[1].split("\ndef ", 1)[0]
             self.assertIn("with sealed(ws.root):", body, name)
+        load = src("package", "src", "erw", "private", "load.py")
+        self.assertIn("with sealed(ws.root):", load.split("def run_load(", 1)[1].split("\ndef ", 1)[0])
         public = src("package", "src", "erw", "private", "public.py")
         head = public.split("def pull(", 1)[1].split("import erw", 1)[0]
         self.assertIn("if is_sealed():", head)

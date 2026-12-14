@@ -1,6 +1,6 @@
 # The private battery run: what a battery saves a customer, on the reader's own terms and meter (`erw.private.run_battery`)
 
-Energy Research Warehouse (ERW). Written by session 24004 (chain 915, 14 December 2026). This is the second run of the private data path. The path itself (the workspace, the typing of a reader's files, the seal that keeps a run on the machine, the tests that hold it) is in [`private_data.md`](private_data.md), and every rule there holds here. This note says only what this run adds: where each of the tool's nine numbers comes from, and what is refused.
+Energy Research Warehouse (ERW). Written by session 24004 (chain 915, 14 December 2026). This is one of the three runs of the private data path. The path itself (the workspace, the typing of a reader's files, the seal that keeps a run on the machine, the tests that hold it) is in [`private_data.md`](private_data.md), and every rule there holds here. This note says only what this run adds: where each of the tool's nine numbers comes from, and what is refused.
 
 **No private figure is in this note.** The tests read fixtures (`package/tests/fixtures/private/`): invented, named as fixtures. No figure of a fixture's answer is quoted here.
 
@@ -57,4 +57,4 @@ One folder under `runs/`, written inside the seal:
 
 As the tool's note says of the page (its section 10), and as the answer repeats: the figures are the saving on the bill alone, modeled on nine numbers. The price of the battery, its upkeep and wear, taxes, fixed charges, solar and any program payment are not in them. They give no payback and no return, and the run gives no advice.
 
-The run compares nothing with the public record: it is the one decision of the path where the reader's own contract terms stand where the tool's defaults stood. The decision for a large load, with a contract's price, share and power, is not built; those terms are typed and wait for it.
+The run compares nothing with the public record: the tool reads no table. The path's two other runs do ([`private_data.md`](private_data.md), section 5).

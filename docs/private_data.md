@@ -81,6 +81,7 @@ python -m erw.private check my_file.csv
 python -m erw.private add bills.csv --label home --kind bills --state TX
 python -m erw.private add usage.csv --label home --kind meter --tz America/Chicago
 python -m erw.private add plan.csv  --label home --kind terms
+python -m erw.private add contract.csv --label site1 --kind terms --state TX
 ```
 
 `--state` is your state's two letters. `--tz` is your clock's zone name (`America/Los_Angeles`, `America/New_York`). Each command says what it typed and how many rows. A file that does not fit is refused with what to change, and nothing is added. To type a corrected file over the old table, add `--replace`.
@@ -103,9 +104,10 @@ What this step tells the other side: that your machine asked for a named public 
 ```
 python -m erw.private bills --label home
 python -m erw.private battery --label home --battery-kw 5 --battery-kwh 13.5
+python -m erw.private load --label site1
 ```
 
-`bills` sets each bill beside the state's average retail price for the sector (`--sector RES`, `COM`, `IND` or `ALL`) and, in Texas, beside the wholesale price at ERCOT's hub average (`--hub ercot:HB_NORTH` for another hub). `battery` runs the ERW's customer battery arithmetic with your terms and your meter's peak in place of the fields a visitor types; the two sizes in the example line are placeholders for the battery you are asking about, and you can write them in the terms file instead.
+`bills` sets each bill beside the state's average retail price for the sector (`--sector RES`, `COM`, `IND` or `ALL`) and, in Texas, beside the wholesale price at ERCOT's hub average (`--hub ercot:HB_NORTH` for another hub). `battery` runs the ERW's customer battery arithmetic with your terms and your meter's peak in place of the fields a visitor types; the two sizes in the example line are placeholders for the battery you are asking about, and you can write them in the terms file instead. `load` takes a contract for energy (the terms `contract_price`, `contract_share` and `contract_mw`, typed with `--state TX`) and sets a flat load's last twelve whole months at ERCOT's hub price beside the same months with that share of the energy at the contract's price; `--mw`, `--price` and `--share` stand in for a term the file does not hold.
 
 Each run prints its answer and writes a folder under `runs` in the workspace:
 
@@ -125,7 +127,7 @@ Three ways, the first the strongest:
 
 1. **Switch the network off, then run.** After step 4, turn on airplane mode (or pull the cable) and run step 5 and `replicate.py`. Everything works, and the answer is the same. Step 4 is the only step that fails without a network.
 2. **Run the tests.** From the repository: `python -m pytest package/tests/test_private_seal.py -v`. They try to connect, to start a program and to write outside a workspace during a run, and each try must be stopped; then they walk the whole path with sockets replaced by a function that fails the test.
-3. **Read the code.** `package/src/erw/private/` is nine short files. Only `public.py` (step 4) imports anything that can open a connection.
+3. **Read the code.** `package/src/erw/private/` is ten short files. Only `public.py` (step 4) imports anything that can open a connection.
 
 What this does not cover: other software on your machine. A backup or a sync program reads your disk whatever the ERW does, which is why the workspace is kept out of synced folders. And your terminal keeps what a run printed until you close it.
 
@@ -145,4 +147,4 @@ Everything is in the one folder. `python -m erw.private list` says what it holds
 - **Wholesale outside Texas.** The ERW's monthly hub prices for the other grids are not under a public license on 14 December 2026, and a private run reads public tables only. For another state the wholesale columns are empty and the answer says so. The retail side works for every state.
 - **A real utility download.** The Green Button reader is tested on a fixture made for the tests, not yet on a real utility's file. If yours is refused, the two-column form always works.
 - Bills with energy sent back to the grid, bills split across several rates, gas, and PDFs.
-- The decision for a large load on a contract. The contract terms are typed and kept; no run reads them yet.
+- A large load that turns off or moves its energy. The load run is a flat load's, and Texas only.

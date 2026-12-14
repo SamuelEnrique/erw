@@ -39,7 +39,7 @@ __all__ = [
     "Workspace", "default_folder", "PrivateWorkspaceRefused", "LICENSE",
     "add", "check", "KINDS", "TERMS", "PrivateFileRefused",
     "sealed", "is_sealed", "PrivateRunLeak",
-    "pull", "run_bills", "run_battery",
+    "pull", "run_bills", "run_battery", "run_load",
 ]
 
 
@@ -59,4 +59,11 @@ def run_bills(*args, **kwargs):
 def run_battery(*args, **kwargs):
     """What a battery saves the reader, on the reader's own terms and meter (erw/private/run.py)."""
     from .run import run_battery as _run
+    return _run(*args, **kwargs)
+
+
+def run_load(*args, **kwargs):
+    """A flat load's last twelve months at a hub's price, beside the same months on the reader's contract
+    (erw/private/load.py)."""
+    from .load import run_load as _run
     return _run(*args, **kwargs)

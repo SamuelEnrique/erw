@@ -9,6 +9,7 @@
     python -m erw.private pull TABLE [--start 2024-01-01] [--from-file COPY.csv]
     python -m erw.private bills --label home [--sector RES] [--hub ercot:HB_NORTH]
     python -m erw.private battery --label home [--battery-kw 5 --battery-kwh 13.5] [--round-trip 86]
+    python -m erw.private load --label site1 [--mw 50 --price 41.5 --share 60] [--hub ercot:HB_NORTH]
     python -m erw.private list
 
 Every command but init takes --workspace FOLDER (default: ERW_PRIVATE_DIR, else erw-private in the home folder).
@@ -66,6 +67,12 @@ def _parser() -> argparse.ArgumentParser:
     s.add_argument("--battery-kw", type=float, default=None)
     s.add_argument("--battery-kwh", type=float, default=None)
     s.add_argument("--round-trip", type=float, default=None)
+    s = ws_arg(sub.add_parser("load", help="a flat load at the hub's price beside your contract (sealed)"))
+    s.add_argument("--label", required=True)
+    s.add_argument("--mw", type=float, default=None)
+    s.add_argument("--price", type=float, default=None)
+    s.add_argument("--share", type=float, default=None)
+    s.add_argument("--hub", default=None)
     ws_arg(sub.add_parser("list", help="what the workspace holds"))
     return p
 
@@ -104,6 +111,11 @@ def main(argv=None) -> int:
             from .run import run_battery
             r = run_battery(ws, args.label, battery_kw=args.battery_kw, battery_kwh=args.battery_kwh,
                             round_trip=args.round_trip)
+            print(r["answer"])
+            print(f"Written to {r['folder']}")
+        elif args.command == "load":
+            from .load import run_load
+            r = run_load(ws, args.label, mw=args.mw, price=args.price, share=args.share, hub=args.hub)
             print(r["answer"])
             print(f"Written to {r['folder']}")
         else:

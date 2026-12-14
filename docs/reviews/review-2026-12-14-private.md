@@ -40,10 +40,10 @@ What you should see:
 
 ## What was built
 
-- `package/src/erw/private/`, nine files: the workspace, the typing, the check for entities and events, the copy of public tables, the two runs, the replication files, the seal, the command line.
+- `package/src/erw/private/`, ten files: the workspace, the typing, the check for entities and events, the copy of public tables, the three runs (bills, battery, load), the replication files, the seal, the command line.
 - Three steps kept apart. `add` opens no connection. `pull` takes a table's name and never opens your rows. A run is sealed.
 - The seal stops, before it happens: a connection, a second program, a write outside the workspace.
-- Tests: 110 in `package/tests/test_private_*.py` (109 pass, 1 skipped on Windows: a symbolic link this account may not make). `tests/test_session24003_private.py` runs them inside the landing gate.
+- Tests: 130 in the four files `package/tests/test_private_*.py` (129 pass, 1 skipped on Windows: a symbolic link this account may not make). `tests/test_session24003_private.py` runs them inside the landing gate.
 - Fixtures: `package/tests/fixtures/private/`, every file named `fixture_...` and saying so. A test fails if a figure of a fixture's answer appears in a document.
 
 ## For your read
@@ -51,6 +51,7 @@ What you should see:
 - **The seal is not a sandbox.** It is a Python audit hook. It stops this code and pandas. It does not stop code written to evade it, or other programs on the machine. The documents say so. The stronger proof is airplane mode.
 - **Wholesale is Texas only.** The first plan named `cost_of_power_monthly`; it is "license needed", as are the all-grid hub tables. The only public monthly wholesale price is ERCOT's (`ercot_peak_premium_monthly`). For other states the column is empty and says why.
 - **The retail comparison is against a state average.** The answer says each time that a difference is not an overcharge or a saving.
+- **The load run** is the Datacenters page's contract arithmetic: a flat load's last twelve whole months at ERCOT's hub price, beside the same months with a share of the energy at your contract's price. Texas only. A missing price or share is refused; only the size falls back, to the page's 100 MW, and the answer says so. One price stands for all twelve months.
 - **The battery run** is the customer battery tool's arithmetic with your terms and your meter's peak. A missing rate or size is refused; only the tool's own three starting values (4 hours, 21 days, 86 percent) can fall back, and the answer marks each.
 - **Two notes, not one.** Every file in `docs/methods` becomes a page a reviewer can open unless its name shuts it. So the path's note names no battery, and the battery run has `private_data_battery.md`, which the name shuts. A test holds both.
 - **One new address after landing:** `/data/methods/private_data`. No page links to it.
@@ -61,7 +62,7 @@ What you should see:
 
 ## Not done
 
-- The decision for a large load on a contract. The contract terms are typed and kept; no run reads them.
+- A large load that turns off or moves its energy. The load run is a flat load's: the public monthly table holds means, not hours.
 - Bills with energy sent back to the grid, bills split across rates, gas, PDFs.
 - A refusal by the validator, the uploader and the loader of any file whose header says `License: private` (a second lock; question 3).
 - `docs/methods/packages.md` and `package/llms.txt` do not name `erw.private` yet (the first is the three packages' one specification; the second is generated).
