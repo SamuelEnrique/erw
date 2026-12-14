@@ -318,7 +318,7 @@ written. Script `runs/c900/waits_by_size.py`, output `runs/c900/waits_by_size.ou
   Alberta's 26 and New York's 16 have all yet to show energized in any copy read.
 - **Alberta's overall median (5.55 to 8.77 months, above) comes mostly from reductions of contracted demand:** the
   class the connector labels "megawatts not a number" holds, for Alberta, only requests whose megawatts are a number
-  below zero (corrected at 14:31; first written here as requests without a number). 21 of its 45 measured, at 2.37 to
+  below zero (corrected at 14:29; first written here as requests without a number). 21 of its 45 measured, at 2.37 to
   4.86 months. Requests of zero megawatts or more: 160, of which 24 measured, at 40.20 to 40.87 months
   (`runs/c900/aeso_reductions.py`, output `.out`). The overall figure and the by-class figures describe different
   requests.
