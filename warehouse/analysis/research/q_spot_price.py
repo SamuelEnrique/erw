@@ -307,5 +307,9 @@ SOURCE_PATH = os.path.abspath(__file__)
 AVOID = tuple(globals().get("AVOID", ())) + ("median", "percentile", "quartile")
 
 
+# chain 910 (the twenty near neighbours, n20): "in each month of 2025" was given the year's mean; a run of months is not this card's figure
+AVOID = tuple(globals().get("AVOID", ())) + ("each month", "every month", "by month", "month by month", "monthly")
+
+
 # chain 840 (window 2's row BW60): the question the refusal offers for this card, answered as typed (ASKS lists its choices)
 EXAMPLE = 'What was the spot price of Henry Hub natural gas on the latest trading day held, against a year before?'

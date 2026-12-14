@@ -47,6 +47,12 @@ def read_question(question):
                      "the one-grid answer reads one")
     if len(grids) > 3:
         raise NoData("the question names more than three grids; this answer sets two or three side by side")
+    # chain 910 (the twenty near neighbours, n08): "how long do projects wait today" asks the wait of a request made now, which the table
+    # of finished projects does not hold; the finished projects' time is not given in its place
+    now = re.search(r"\b(today|now|currently|at present|right now|these days|this year|will)\b", q)
+    if now:
+        raise NoData(f"the question asks about {now.group(1)}; the table holds the projects that finished, to the end of 2025, and how long a request made "
+                     "today waits is not held (ask how long the projects that reached operation took)")
     fuels = sorted({v for k, v in one.FUELS.items() if f" {k} " in q or f" {k}s " in q})
     other = [w for w in ("hydro", "geothermal", "coal", "nuclear", "biomass", "hydrogen", " oil ", "offshore") if w in q]
     if other:

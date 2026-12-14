@@ -33,7 +33,11 @@ EXAMPLE = "What did a flat 300 MW load pay for day-ahead energy in ERCOT against
 # covers one grid's hub and refuses the others as places it does not cover (the thirty's b01)
 MATCH = [("flat", "baseload", "round-the-clock", "around the clock", "24/7", "constant load"), (" load",), (" mw ", "megawatt"),
          ("paid", " pay", "cost", " tons", "tonnes", "co2", "carbon", "dollar", "emission", " bill", "spend")]
-AVOID = ("batter", "storage", "forecast", "marginal", "on-site", "onsite", "behind the meter", "gas turbine", "retail", "tariff", "delivered")
+AVOID = ("batter", "storage", "forecast", "on-site", "onsite", "behind the meter", "gas turbine", "retail", "tariff", "delivered")
+# chain 910 (the twenty near neighbours, n02): a span this answer does not read. "Last summer" was given the last twelve months
+SPAN_NOT_READ = re.compile(r"\b(summer|winter|spring|autumn|last fall|this fall|in the fall|quarter|q[1-4]|week|weekend|weekday|yesterday|today|this year|"
+                           r"year to date|so far|last year|each month|by month|per month|monthly|each day|per day|daily|peak hours?|on peak|off peak|"
+                           r"overnight|at night|evening|morning|midday)\b")
 PLACES = {"texas", "ercot", "caiso", "california", "spp", "southwest power pool"}
 COVERS = {"price", "cost", "pay", "load", "emission", "carbon intensit", "bill", "spend"}
 TAKES_QUESTION = True
@@ -148,6 +152,13 @@ def _period(question, in_dir, grids, asked):
 
 
 def compute(in_dir=None, question=None):
+    w = _words(question)
+    span = SPAN_NOT_READ.search(w)
+    if span:
+        raise NoData(f"the question names a span this answer does not read ({span.group(1)}); it reads a calendar year named, or the last twelve whole months")
+    if " marginal " in w:      # chain 910 (n03): refused by name, where before the question went to no answer at all
+        raise NoData("the question asks for a marginal rate; the hourly CO2 rates this answer reads are each grid's average rate (EIA-930), and no "
+                     "marginal rate is among the warehouse's registered tables")
     mw, stated = _mw(question)
     grids = _grids(question)
     asked = _asked(question)

@@ -59,6 +59,13 @@ def read_question(question):
     if len(grids) != 1:
         raise NoData("the question names more than one grid; this answer reads one, ERCOT or CAISO" if grids else
                      "the question names no grid; the battery revenue model is held for ERCOT and CAISO")
+    # chain 910 (the twenty near neighbours, n10): the model is run at one place a grid, ERCOT's hub average and CAISO's SP15 hub;
+    # a question that names another hub, a zone or a node was given the hub average's figure as if it were that place's
+    other = re.search(r"\b(west hub|north hub|south hub|houston hub|panhandle|hb west|hb north|hb south|hb houston|np15|zp26|load zone|lz \w+|node|nodal|"
+                      r"west texas|north texas|south texas|houston|dallas|austin|san antonio)\b", q)
+    if other:
+        raise NoData(f"the question names {other.group(1)}; the battery revenue model is held at ERCOT's hub average (HB_HUBAVG) and at CAISO's SP15 hub only, "
+                     "not at another hub, a zone or a node")
     if re.search(r"\b(kw|kilowatt|kilowatts|kwh|mwh|kw month|kw year)\b", q):
         raise NoData("the model's revenue is held in USD per MW of rated power in a month; it is not given here per kW, per kWh or per MWh")
     if re.search(r"\b(this month|this year|year to date|so far|last year|calendar year)\b", q):
