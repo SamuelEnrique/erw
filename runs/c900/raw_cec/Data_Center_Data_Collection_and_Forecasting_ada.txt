@@ -1,0 +1,201 @@
+Data Center Data Collection and Forecasting
+
+Demand Analysis Working Group
+August 12, 2026
+2026 IEPR Forecast
+
+Meetings and Workshops
+
+Date               Meeting
+Aug 12; 10-12pm    DAWG: Known Loads
+Aug 12; 1-3pm      DAWG: Data Centers
+Aug 14; 10-12pm    DAWG: Inputs & Assumptions
+Aug 20; 1-5pm      IEPR Workshop: Inputs and Assumptions
+Aug 31; 9-12:30pm  IEPR Workshop: Load Modifier Inputs and Assumptions
+Nov 12             IEPR Workshop: Load Modifier Draft Forecast
+Dec 14             IEPR Workshop: Overall Draft Forecast
+
+DAWG Meetings
+IEPR Workshops
+
+                                                                        2
+      Agenda
+
+· IEPR Data Center Forecast Methodology
+    · Jeremy Smith, CEC
+
+· Roundtable Discussion on Data Center Data Collection and Forecasting
+    · Jenny Conde, Pacific Gas & Electric
+    · Oscar Marroquin, Southern California Edison
+    · Darell Holmes, Valley Electric Association
+    · Lena Perkins, City of Palo Alto
+    · Eric Shum, Silicon Valley Power
+    · Maren Wenzel, Silicon Valley Clean Energy
+    · Prachi Avasthy, San Jose Clean Energy
+    · Margie Otto, Vernon Public Utilities
+
+                                                                                                                                             3
+IEPR Data Center Forecast Methodology
+California Data Center Landscape
+
+· In December 2025, about:         Data Center Capacity Requests
+    · 300 data centers                       (Dec 2025, MW)
+    · 1 GW demand (~2% of CAISO
+      system peak)                      30,000
+
+· In December 2025, utilities      Capacity (MW)  25,000    23,278  8,604 MW
+  operating in CAISO reported:                    20,000     Total  Inquiries
+    · Signed agreements: 5 GW                     15,000            9,587 MW
+    · Active applications: 9.6 GW                 10,000            Active Applications
+    · Inquiries: 8.6 GW                                             5,086 MW
+                                                   5,000            Signed Agreements
+    Source: CEC Staff                                    0
+                                                                                          5
+            Two Scenarios Used for Planning
+
+                  CAISO Annual Peak
+
+    80,000                                            Planning Forecast
+                                                      · Resource Adequacy
+    70,000                                            · Integrated Resource Planning
+                                                      · Transmission Planning Process
+MW  60,000
+                                                      Local Reliability Scenario (Higher)
+    50,000                                            · Local Transmission Planning
+                                                      · Distribution Planning Process
+    40,000
+            2025       2030  2035  2040         2045
+                  Planning
+                             Local Reliability
+
+    Source: CEC Staff 6
+  Data Center Forecast Methodology
+
+1 Request data center energization requests from utilities:
+     · Application status, requested capacity, timeline, location
+
+2 Apply assumptions:
+     · Utilization factor (67%): requested capacity vs. max
+       demand
+     · Confidence level: Probability of project completion, varies
+       based on application status
+     · Ramping: Years to reach full capacity
+
+3 Use interval meter data from existing data centers to develop
+     an hourly load profile and quantify contribution to system
+     peak
+
+                                                                                                                                      7
+Project Groupings and Confidence Levels
+
+For the 2025 IEPR:
+
+ Group Group Definition Low     Mid         High
+Number
+                             (Baseline &    (Local
+1  Signed Agreement    50%    Planning    Reliability
+                              Scenario)   Scenario)
+2  Active Application  -
+                                70%         100%
+3  Inquiry             -        33%         50%
+                                            10%
+                                  -
+
+Source: CEC Staff 8
+Energization Milestones and Project Groupings
+
+              Completion                    2024 IEPR  2025 IEPR 2026 IEPR
+              Confidence
+
+                            Inquiry         Group 3    Group 3
+                       Application for      Group 2    Group 2
+
+Energization                Service                                                       TBD
+  Process            Engineering Study      Group 1
+
+Milestones               In-Progress                              Group 1
+                     Engineering Study
+
+                          Complete
+              Signed Agreement for Service
+
+                Signed Work Performance
+                     Agreement (WPA)
+                        Construction
+
+                     Initial Energization
+
+              Ramp to Full Capacity
+
+                                                       Source: CEC Staff                       9
+                  Hourly Load Factor Profiles (2025 IEPR)
+
+                            Average Annual Data Center    Average Weekday Data Center
+                         Load Factor Profile by Day Type  Load Factor Profile by Season
+
+             96%                                                                                                 96%
+
+             94%                                                  94%
+
+             92%                      Weekday             Summer  92%
+             90%
+Load Factor                                                       90%
+
+             88%                                          Winter  88%
+                                                                  86%
+             86%
+             84%                      Weekend                     84%
+
+             82%                                                  82%
+
+             80%                                                                                                         80%
+                     1 3 5 7 9 11 13 15 17 19 21 23       1 3 5 7 9 11 13 15 17 19 21 23
+
+             Source: CEC Staff  Hour                      Hour
+                                                                                             10
+Data Center Demand Growth (2025 IEPR)
+
+2025 IEPR: Planning  2025 IEPR: Local Reliability
+
+Source: CEC Staff 11
+      2026 IEPR Data Center Forecast Process
+
+Data center project data requests will be sent to:
+    · Pacific Gas & Electric, Southern California Edison, San Diego Gas & Electric, Silicon
+       Valley Power, City of Palo Alto Utilities, Burbank Water and Power, San Jose Clean
+       Energy, Vernon Public Utilities, Valley Electric Association (NV, part of CAISO)
+
+Next steps:
+    · Present preliminary results at a DAWG and IEPR workshop later this year.
+    · In November/December, CEC will check if the data center application queue has
+       changed significantly before finalizing the forecast for proposed adoption in January
+    · In Q1 2027, CEC will request information to disaggregate data center load impacts
+       to busbar to support the CAISO's transmission planning
+
+                                                                                                                                           12
+      Areas of Interest for 2026 IEPR Cycle
+
+· Increasing engagement with utilities and CCAs
+· Improving project tracking beyond signed agreement for service
+· Building a longitudinal dataset to track project milestone progress over time
+· Tracking potential for sites to provide their own generation
+· Developing unique load profiles for various data center types and/or sizes
+· Improve visibility into emerging data center projects for CCAs and other LSEs
+
+                                                                                                                                           13
+      CEC Data Center Resources
+
+· 2025 IEPR
+· CEC Energy Planning Library - Documentation
+· CED 2025 Data Center Growth Forecast Methodology
+· CEC Data Centers Webpage
+
+                                                                                                                                           14
+Thank You!
+
+Jeremy Smith, Supervisor
+Sector Modeling Unit, Demand Analysis Branch
+Energy Assessments Division
+Jeremy.Smith@energy.ca.gov
+Utility Presentations
+

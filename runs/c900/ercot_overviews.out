@@ -1,0 +1,45 @@
+https://www.ercot.com/files/docs/2026/07/17/ERCOT-Monthly-Operational-Overview-June-2026.pdf: HTTP 200, 1122925 bytes, application/pdf
+  27 pages; first page: 'CONPFUIDBELNICTIAL ERCOT Monthly Operational Overview (June 2026) ERCOT Public July 16, 2026'
+https://www.ercot.com/files/docs/2026/08/17/ERCOT-Monthly-Operational-Overview-July-2026.pdf: HTTP 200, 1419950 bytes, application/pdf
+  31 pages; first page: 'CONPFUIDBELNICTIAL ERCOT Monthly Operational Overview (July 2026) ERCOT Public August 17, 2026'
+https://www.ercot.com/files/docs/2026/09/16/ERCOT-Monthly-Operational-Overview-August-2026.pdf: HTTP 200, 1586391 bytes, application/pdf
+  31 pages; first page: 'CONPFUIDBELNICTIAL ERCOT Monthly Operational Overview (August 2026) ERCOT Public September 16, 2026'
+https://www.ercot.com/files/docs/2026/10/16/ERCOT-Monthly-Operational-Overview-September.pdf: HTTP 200, 1425516 bytes, application/pdf
+  31 pages; first page: 'CONPFUIDBELNICTIAL ERCOT Monthly Operational Overview (September 2026) ERCOT Public October 16, 2026'
+https://www.ercot.com/files/docs/2026/11/17/ERCOT-Monthly-Operational-Overview-October-2026.pdf: HTTP 200, 1185246 bytes, application/pdf
+  31 pages; first page: 'CONPFUIDBELNICTIAL ERCOT Monthly Operational Overview (October 2026) ERCOT Public November 17, 2026'
+https://www.ercot.com/files/docs/2022/09/26/LLI%20Queue%20Status%20Update%20-%202022-09-26.pdf: HTTP 200, 193175 bytes, application/pdf
+  6 pages; first page: 'Large Load Interconnection Status LFLTF Meeting September 26, 2022'
+https://www.ercot.com/files/docs/2022/10/24/LLI%20Queue%20Update%20-%202022-10-24.pdf: HTTP 200, 149723 bytes, application/pdf
+  5 pages; first page: 'Large Load Interconnection Status LFLTF Meeting October 24, 2022'
+https://www.ercot.com/files/docs/2023/05/31/LLI%20Queue%20Status%20Update%20-%202023-05-31.pdf: HTTP 200, 282883 bytes, application/pdf
+  6 pages; first page: 'Large Load Interconnection Status Agee Springer Large Load Interconnection Manager May 31, 2023'
+https://www.ercot.com/files/docs/2023/09/06/LLI%20Queue%20Status%20Update%20-%202023-09-06.pdf: HTTP 200, 344261 bytes, application/pdf
+  5 pages; first page: 'Large Load Interconnection Status Agee Springer Large Load Interconnection Manager September 6, 2023'
+https://www.ercot.com/files/docs/2023/10/20/LLI%20Queue%20Status%20Update%20-%202023-10-23.pdf: HTTP 200, 323938 bytes, application/pdf
+  5 pages; first page: 'Large Load Interconnection Status Agee Springer Large Load Interconnection Manager October 23, 2023'
+https://www.ercot.com/files/docs/2023/12/08/LLI%20Queue%20Status%20Update%20-%202023-12-11.pdf: HTTP 200, 320541 bytes, application/pdf
+  6 pages; first page: 'Large Load Interconnection Status Evan Neel Large Load Interconnection December 11, 2023'
+https://www.ercot.com/files/docs/2024/05/05/LLI%20Queue%20Status%20Update%20-%202024_5_2.pdf: HTTP 200, 340394 bytes, application/pdf
+  9 pages; first page: 'Large Load Interconnection Status & Analytics Update Evan Neel Large Load Integration May 6, 2024'
+https://www.ercot.com/files/docs/2024/09/05/LLI%20Queue%20Status%20Update%20-%202024-9-6.pdf: HTTP 200, 275008 bytes, application/pdf
+  8 pages; first page: 'Large Load Interconnection Status Update Large Load Integration Team Sep 6, 2024'
+  note: LLI Queue Status Update - 2022-09-26.pdf (2022-09-26): states none of the figures in words; not written (https://www.ercot.com/files/docs/2022/09/26/LLI%20Queue%20Status%20Update%20-%202022-09-26.pdf)
+  note: LLI Queue Update - 2022-10-24.pdf (2022-10-24): states none of the figures in words; not written (https://www.ercot.com/files/docs/2022/10/24/LLI%20Queue%20Update%20-%202022-10-24.pdf)
+  note: LLI Queue Status Update - 2024-9-6.pdf: no day on its first page; not written (https://www.ercot.com/files/docs/2024/09/05/LLI%20Queue%20Status%20Update%20-%202024-9-6.pdf)
+  2023-05-31 approved_to_energize_mw 2620 (month as written: -) LLI Queue Status Update - 2023-05-31.pdf
+  2023-09-06 approved_to_energize_mw 3055 (month as written: -) LLI Queue Status Update - 2023-09-06.pdf
+  2023-10-23 approved_to_energize_mw 3077 (month as written: -) LLI Queue Status Update - 2023-10-23.pdf
+  2023-12-11 approved_to_energize_mw 3188 (month as written: -) LLI Queue Status Update - 2023-12-11.pdf
+  2024-05-06 approved_to_energize_mw 4479 (month as written: -) LLI Queue Status Update - 2024_5_2.pdf
+  2026-07-16 approved_to_energize_mw 8926 (month as written: -) ERCOT-Monthly-Operational-Overview-June-2026.pdf
+  2026-08-17 approved_to_energize_mw 9456 (month as written: -) ERCOT-Monthly-Operational-Overview-July-2026.pdf
+  2026-09-16 approved_to_energize_mw 9456 (month as written: -) ERCOT-Monthly-Operational-Overview-August-2026.pdf
+  2026-10-16 approved_to_energize_mw 9456 (month as written: -) ERCOT-Monthly-Operational-Overview-September.pdf
+  2026-11-17 approved_to_energize_mw 9456 (month as written: -) ERCOT-Monthly-Operational-Overview-October-2026.pdf
+  2026-07-16 observed_nonsimultaneous_peak_mw 3966 (month as written: June 2026) ERCOT-Monthly-Operational-Overview-June-2026.pdf
+  2026-08-17 observed_nonsimultaneous_peak_mw 4370 (month as written: July 2026) ERCOT-Monthly-Operational-Overview-July-2026.pdf
+  2026-09-16 observed_nonsimultaneous_peak_mw 4316 (month as written: August 2026) ERCOT-Monthly-Operational-Overview-August-2026.pdf
+  2026-10-16 observed_nonsimultaneous_peak_mw 4132 (month as written: September 2026) ERCOT-Monthly-Operational-Overview-September.pdf
+  2026-11-17 observed_nonsimultaneous_peak_mw 5115 (month as written: October 2026) ERCOT-Monthly-Operational-Overview-October-2026.pdf
+C:\Users\Shared\Documents\erw\warehouse\output\analysis_internal\ercot_large_load_overview.csv: 15 rows from 13 documents
