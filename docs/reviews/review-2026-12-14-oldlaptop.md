@@ -4,7 +4,7 @@ For Samuel. Short bullets. Kept current; the state now is first, then each part 
 
 **Nothing landed. Nothing was sent. No model API was called: USD 0. Everything is on branches** (`wip/c910-notes`, `wip/c910-research`, `wip/c910-research-land`, `wip/c910-extraction`). No page a visitor sees changed and no table was written.
 
-## Since 21:10 UTC (13:10 PST): the second sitting, kept current (last line written 22:31 UTC)
+## Since 21:10 UTC (13:10 PST): the second sitting, kept current (last line written 23:14 UTC)
 
 The window was not running from 17:22 to 21:10 UTC. Still nothing landed, nothing sent, USD 0.
 
@@ -27,16 +27,27 @@ The window was not running from 17:22 to 21:10 UTC. Still nothing landed, nothin
   - **The hours CAISO curtailed, with their price and CO2 rate.** 2025: day-ahead USD 27.47 per MWh in the 4,799 curtailment hours against USD 45.01 in the others; the grid's rate 171.6 kg per MWh against 213.0. A 50 MW load in those hours alone: USD 6.59 million and 41,178 t, against USD 15.18 million and 81,802 t in every hour.
   - **Connection waits by state and county.** Projects that reached operation in 2021 to 2025, median months from request: California 95.45 (74 projects), Kansas 84.2, Oklahoma 71.6, Georgia 64.05, Florida 54.4, Idaho 53.0, Texas 46.9 (311 projects).
   - **The flat load at both rates.** ERCOT and CAISO; SPP left out by name; on this laptop it refuses and names the missing table.
-  - Still being built: the battery tab's own modeled battery, dollars and tons, ERCOT against CAISO.
+  - **A modeled battery's dollars and tons, ERCOT against CAISO** (built by 22:40 UTC, `e9a233043`). A modeled 4-hour battery, per MW, perfect foresight (an upper bound), November 2025 to October 2026: ERCOT USD 80,402 and 47.2 t of CO2 avoided at the grid's average rate; CAISO USD 80,116 and 24.3 t.
+    - The tons come from the battery tab's own builder, called for the one case; no second model was written. ERCOT's figures equal the site's file. CAISO's differ from the site's only by the window (the card reads the twelve months both grids hold).
+    - An average rate is not what a battery changes on the grid; the card says so. The three battery questions at the marginal rate are refused, naming the missing table.
+    - CAISO asked alone is refused on this laptop: its ancillary price table here ends on 6 November 2026, short of the month the model needs.
 - **A fifth thirty, with nothing built for it (22:05 UTC): the fair count of tonight.** 20 the tables can answer.
   - **Main's engine: 3 of 20 as asked. 3 of its 6 answers were to another question.**
   - **The branch: 12 of 20 as asked. 3 of its 15 answers were to another question,** two of them from the answer written thirteen minutes before. All three are now refused by name.
   - Beside the third thirty (main 13 of 24, the branch 17): the share moves with the set. What holds in both: about one answer in six on the branch is not the question asked, and the newest code gives the newest of them. **No answer here is safe to show unread.**
   - **Asked again at 22:28 UTC, after the mends: 13 of 20 answered, each the question asked, none to another question.** All 8 to refuse are refused by name (6 of them named nothing before). 4 are refused by name though the tables hold them; 3 have no answer.
   - For your read, from the mends: CAISO curtailed the most wind and solar in March 2025 (919,020 MWh) and the least in November (27,190 MWh). The 5 battery projects that reached operation in CAISO in 2024 took a median 95.7 months from request; 8 solar-plus-battery projects are not in that figure, and the card now says so.
-- **Two questions a large-load buyer asks first still get nothing, and are not refused by name, because the tables hold part of each:** how long a load would wait for a connection in Texas, and how many MW of large loads are waiting in ERCOT.
-  - Held and public: waits as public documents state them (`large_load_public`, not to be summed) and the MW ERCOT has approved to energize (`ercot_large_load_status`: 8,927 MW in the report of 19 June 2026). ERCOT publishes its queue by status as a picture, and the ERW reads no number off a picture.
-  - An answer for them is the next one worth building. It needs your word on how a wait "as stated" may be shown.
+- **The two questions a large-load buyer asks first now get an answer or a refusal by name** (built by 23:10 UTC, `706ed2619`). They were: how long a load would wait for a connection in Texas, and how many MW of large loads are waiting in ERCOT.
+  - **The wait: answered as a list, never as one figure.** Public documents state 12 waits for a large load on ERCOT's grid (3 measured, 7 expected, 1 general statement, 1 with no duration written), in 7 documents of 4 entities. The measured ones, as written: approximately 220 days (ERCOT, a commission filing of 1 May 2025); 825 days and 687 days (Oncor, a filing of 25 August 2025). CAISO's grid: 3, all expected. SPP's: 3, all expected.
+  - No duration is added, averaged or ranked: the entities count differently, and one document often states a total and its parts. Your ruling of 14 October (facts with a link, no quoted text, not to be summed) is in the table's header and is what the card follows; an earlier line here said it needed your word, which was wrong.
+  - **The wait of a load of a stated size (150 MW) is refused by name:** no statement held is tied to a load's size.
+  - **The MW waiting in ERCOT's queue is refused by name:** ERCOT publishes its queue by status as a picture, and the ERW reads no number off a picture. The refusal names what is held: 8,927 MW approved to energize in the report of 19 June 2026.
+  - Rows of PJM's, NYISO's and MISO's grids are never read or counted. A place outside the three grids (Virginia) is refused at the pick.
+- **"Cheaper at A than at B" is now read as a comparison** (23:05 UTC, `8835df0bc`). Until tonight only "against" and "versus" were.
+  - For your read: over 2025 the day-ahead price averaged USD 33.74 per MWh at ERCOT's West hub and USD 32.94 at its North hub, over all 8,760 hours. The question asked whether West was cheaper; it was not, and the card gives the two figures without taking the premise.
+  - Of 330 earlier questions recorded as answered, asked again before and after: none moved.
+- **"The summer of 2025" at a CAISO hub is now answered** (same commit). SP15 day-ahead: USD 34.18 per MWh over the summer of 2025, USD 36.29 over the summer of 2024, each over all 2,208 hours. Winter, spring, autumn and "last summer" stay refused by name.
+- **The landing cut for chain 900 has sixteen more commits, not yet pushed** (23:13 UTC). On its own tree: 583 tests passed, 1 failed, 6 skipped; the freeze check 0. The one failure is a question about "solar hours" that the curtailment answer takes when C910-8 is left out; its mend is being built. The cut is pushed, and its rows written, when that test passes.
 
 ## The state at 17:22 UTC (09:22 PST), the end of the first sitting
 
@@ -196,6 +207,9 @@ In `docs/state/landing_request_window1.md` on `wip/c910-notes`, under "Rows from
 - **An ERCOT project with no state in Berkeley Lab's file is not counted as Texas.** 16 such projects reached operation in 2025, so Texas's 2025 figure is of 53 projects where ERCOT's is of more. The card gives the count. A person may rule that an ERCOT row is Texas.
 - **"By the end of 2025" in a queue question is read as the day Berkeley Lab's file stands at,** not as a second year. Undo: `AS_OF` in `q_queue_outcomes.py`.
 - **Six kinds of question are refused before any answer is tried** (a project's displaced tons, a connection cost, a default rate, a 24/7 supply's price, the largest raise, data center projects announced). Undo: `NOT_HELD_RE` in `engine_places.py`.
+- **"The summer of 2025" is June, July and August,** not the four months to September that a grid operator's summer often holds. The card says the months. Undo: `SUMMER_MONTHS` in `q_hub_price_year.py`.
+- **The battery's dollars-and-tons card reads the battery tab's twelve months** (November 2025 to October 2026), one month later than the older battery revenue card's. The two cards can therefore show two twelve-month figures for the same battery. A person may rule which window both read.
+- **The large-load card's first sentence holds more than three numbers** (the count, its readings, the measured waits as written), against the builders' rule of three: a list of statements has no single figure to lead with.
 - **Part A names no person of another project.** The reader's notes named the Stanford page's team as that page does; the names were taken out before the commit.
 - **Halcyon is described from search summaries only,** marked each time.
 
