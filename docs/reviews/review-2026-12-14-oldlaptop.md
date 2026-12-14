@@ -4,7 +4,7 @@ For Samuel. Short bullets. Kept current; the state now is first, then each part 
 
 **Nothing landed. Nothing was sent. No model API was called: USD 0. Everything is on branches** (`wip/c910-notes`, `wip/c910-research`, `wip/c910-research-land`, `wip/c910-extraction`). No page a visitor sees changed and no table was written.
 
-## Since 21:10 UTC (13:10 PST): the second sitting, kept current (last line written 21:53 UTC)
+## Since 21:10 UTC (13:10 PST): the second sitting, kept current (last line written 22:16 UTC)
 
 The window was not running from 17:22 to 21:10 UTC. Still nothing landed, nothing sent, USD 0.
 
@@ -21,8 +21,16 @@ The window was not running from 17:22 to 21:10 UTC. Still nothing landed, nothin
   - Main gave 3 neighbouring answers: asked the tons a flat load carried in CAISO against ERCOT, it gave USD per MWh in ERCOT and SPP.
   - 14 of the 22 had no written answer at all: waits by state, curtailment by hour with its price, a battery's tons, a grid's CO2 per MWh.
   - For your read, from the 3 answered: a flat 100 MW load, December 2025 to November 2026, carried 110,531 t of CO2 in CAISO and 254,279 t in ERCOT at each grid's average rate, over the same 8,327 hours (95.1 percent of the period).
-- **Being built for them now** (each with its CSV, Python and Stata files; three builders, one answer each): connection waits by state and county; CAISO's curtailment hours with their day-ahead price and CO2 rate, by hour of the day; the battery tab's own modeled battery, dollars and tons, ERCOT against CAISO.
-- **Built (21:50 UTC): the flat load at both rates.** Asked for the marginal rate, the flat-load answer gives the same hours at AVERT's rate beside the average, for ERCOT and CAISO; SPP is left out by name; on this laptop it refuses and names the missing table.
+- **Built for them by 22:15 UTC, each with its CSV, Python and Stata files and a hand check** (on `wip/c910-research`; no Stata file was ever run):
+  - **CO2 per MWh, grid against grid.** 2025: 189.5 kg on CAISO, 315.2 kg on ERCOT, at each grid's average rate, over the same 8,518 hours. SPP is left out by name: its hourly rate is held for 7,679 of the year's 8,760 hours.
+  - **The hours CAISO curtailed, with their price and CO2 rate.** 2025: day-ahead USD 27.47 per MWh in the 4,799 curtailment hours against USD 45.01 in the others; the grid's rate 171.6 kg per MWh against 213.0. A 50 MW load in those hours alone: USD 6.59 million and 41,178 t, against USD 15.18 million and 81,802 t in every hour.
+  - **Connection waits by state and county.** Projects that reached operation in 2021 to 2025, median months from request: California 95.45 (74 projects), Kansas 84.2, Oklahoma 71.6, Georgia 64.05, Florida 54.4, Idaho 53.0, Texas 46.9 (311 projects).
+  - **The flat load at both rates.** ERCOT and CAISO; SPP left out by name; on this laptop it refuses and names the missing table.
+  - Still being built: the battery tab's own modeled battery, dollars and tons, ERCOT against CAISO.
+- **A fifth thirty, with nothing built for it (22:05 UTC): the fair count of tonight.** 20 the tables can answer.
+  - **Main's engine: 3 of 20 as asked. 3 of its 6 answers were to another question.**
+  - **The branch: 12 of 20 as asked. 3 of its 15 answers were to another question,** two of them from the answer written thirteen minutes before. All three are now refused by name.
+  - Beside the third thirty (main 13 of 24, the branch 17): the share moves with the set. What holds in both: about one answer in six on the branch is not the question asked, and the newest code gives the newest of them. **No answer here is safe to show unread.**
 
 ## The state at 17:22 UTC (09:22 PST), the end of the first sitting
 

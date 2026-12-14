@@ -334,6 +334,52 @@ What it caught, each pinned by `tests/test_session23021_research_fifth_twenty.py
 
 Five rounds of twenty: four, four, four, nine and six answers that were not the question asked. The two highest counts came where no round had yet looked: the answers on main, and an hour's new code. Nothing here shows the answers converging. What it shows is that each new reading of a question needs a round of its own before it is trusted, and that the round is cheap: twenty questions, written first, about ten minutes to ask and compare.
 
+## A fourth thirty, on tons beside dollars (21:37 UTC): a built-for set
+
+The second sitting's subject is what the people who decide ask most: tons of CO2 beside dollars, for a load or a battery in one grid against another, curtailment by place and hour, and connection waits by place. Thirty questions on it were written and committed before any was asked (`docs/state/c910/thirty_d_c910.json`; `335f61fd7` at 21:37:35 UTC). Answers were being built for the subject as they were written, so the first asking, on the branch as it stood before those answers (`87724ba06`), is the count of what such a question got until tonight. Read against the tables: 22 the tables can answer, 5 of them only with EPA AVERT's hourly marginal table, which is registered but is in no archive this laptop can read; 8 the warehouse must refuse.
+
+| Of the 22 the tables can answer, at first asking | Main's engine (`thirty_d_main.txt`) | The branch before the builds (`thirty_d_results.txt`) |
+|---|---:|---:|
+| Answered, the question asked | 0 | 3 |
+| Answered in half (one of the two figures asked) | 2 | 0 |
+| Answered with a neighbouring answer | 3 | 1 |
+| Answered for one grid of the two, the other named below the first sentence | 0 | 1 |
+| Refused by name though the tables hold it | 0 | 1 |
+| Refused, naming the marginal table | 0 | 2 |
+| Taken by no written answer | 17 | 14 |
+| Of the 8 it must refuse: refused by name | 3 | 4 |
+
+- **Main's three neighbouring answers:** the price "in the hours CAISO curtailed" was given SP15's whole year; a count of hours above 1,000 MWh of curtailed solar was given the year's MWh; the tons a flat load carried in CAISO against ERCOT were given USD per MWh for ERCOT and SPP.
+- **The three the branch answered as asked,** each reprinted by its Python file: 907 clock hours of 2025 with more than 1,000 MWh of solar curtailed in CAISO; a flat 100 MW load, December 2025 to November 2026, 110,531 t of CO2 in CAISO and 254,279 t in ERCOT at each grid's average rate over the same 8,327 hours; 4,868 hours and 3,765,628 MWh of wind and solar curtailed in CAISO in 2025.
+- **What was built for it by 22:15 UTC, each with its CSV, Python and Stata files and a hand check by the csv module** (`wip/c910-research`; the Stata files are written and were never run):
+  - **A grid's CO2 per MWh, one grid against another** (`grid_co2_rate`, `7da69d742`): in 2025 a MWh carried 189.5 kg on CAISO and 315.2 kg on ERCOT at each grid's average rate, over the same 8,518 hours (97.2 percent of the year); in the twelve months to November 2026, 132.7 kg and 305.4 kg over 8,327 hours. SPP is left out by name: its hourly rate is held for 7,679 of 2025's 8,760 hours.
+  - **The hours CAISO curtailed, with their price and CO2 rate** (`curtailment_hours_price_co2`, `07025eaf6`): in the 4,799 curtailment hours of 2025 compared, the day-ahead price averaged USD 27.47 per MWh against USD 45.01 in the other 3,815, and the grid's average rate 171.6 kg per MWh against 213.0. A 50 MW load taken only in those hours: USD 6.59 million and 41,178 t, against USD 15.18 million and 81,802 t in every hour compared. The most was curtailed in the hours beginning 12:00, 13:00 and 14:00 Pacific standard time: 40.1 percent of the year's MWh. 237 figures recomputed by hand, none differing.
+  - **Connection waits by state and county** (`interconnection_time_states`, `3fb08ecea`): of the projects that reached operation in 2021 to 2025 in the five regions read, the median months from request to operation, longest first: California 95.45 (74 projects), Kansas 84.2 (11), Oklahoma 71.6 (19), Georgia 64.05 (12), Florida 54.4 (115), Idaho 53.0 (18), Texas 46.9 (311). A state needs ten projects and a county five; Arizona (7) against Nevada (0) is refused with those counts. Recounted by the builder's hand check and again by the main session's own (`spot_check_main_session.txt`).
+  - **The flat load at the marginal rate beside the average** (`d991e43a6`) and **the false refusal mended** (`5f63f78d7`): of the 347 battery projects that entered CAISO's queue in 2021, 1 had reached operation by the end of 2025 (0.3 percent), 208 had withdrawn (59.9 percent) and 138 were still waiting (39.8 percent), counted again with the csv module.
+- **Not built by 22:15 UTC:** the modeled battery's dollars and tons (a builder is on it). **Never computed from real rows:** any figure at the marginal rate.
+- The count after the builds is below, when the set is asked again.
+
+## A fifth thirty, with nothing built for it (22:05 UTC)
+
+Written and committed before any was asked (`docs/state/c910/thirty_e_c910.json`; `ffb61b2dc` at 22:05:55 UTC), spread wider than the fourth: prices, queues, fleets, with the tons beside them. Asked at once on main's engine (`0850d15cd`) and on the branch as committed (`ffb61b2dc`), no model. Read against the tables: 20 the tables can answer; 7 the warehouse must refuse (displaced tons, a connection cost, a default rate, a 24/7 supply's cost, the large loads waiting, a forecast, and SPP's CO2 rate in 2024, held for 8,183 of the year's 8,784 hours); 3 the writer cannot place without opening a table (a state's battery MW at a past date, the largest raise for long-duration storage, data center MW announced in Texas).
+
+| Of the 20 the tables can answer, at first asking | Main's engine (`thirty_e_main.txt`) | The branch (`thirty_e_results.txt`) |
+|---|---:|---:|
+| Answered, the question asked | 3 | 12 |
+| Answered with a neighbouring answer | 3 | 2 |
+| Refused by name though the tables hold it | 7 | 2 |
+| Taken by no written answer | 7 | 4 |
+| Of the 7 it must refuse: refused by name | 1 | 2 |
+| Of the 7 it must refuse: answered | 0 | 1 |
+
+- **Main's three neighbouring answers:** the evening premium "at ERCOT's hub average" was given the bus average's (USD 5.68 to 13.65, where the hub average's is 6.50 to 14.52), with no word that the hub was dropped; the share of SPP's gas MW that withdrew was given the MW withdrawn; the battery MW at the end of each of five years was given October 2026 alone.
+- **The branch's three answers that were not the question asked, two of them from the answer written thirteen minutes before:** "how many tons does a MWh of new solar displace in ERCOT against CAISO" and "the cleanest hour of the day against the dirtiest in CAISO" were each given a grid's mean rate by `grid_co2_rate`; "which month of 2025 cost a flat 100 MW load the most" was given the year's total. Each is now refused by name (`c7dfe2c98`, tests in the two answers' files).
+- **The twelve as asked,** among them: 269 solar projects (54.9 GW) and 125 wind (27.4 GW) active in SPP's queue; 17.9 percent of the 112 solar projects that entered ERCOT's queue in 2020 operating by the end of 2025; the real-time price at ERCOT's West hub below zero in 782 clock hours of 2025 (in 638 the hour's mean was); wind in SPP a median 79.2 months from request to operation against 52.5 in ERCOT; a flat 100 MW load in SPP in 2025, USD 25.2 million at day-ahead prices; industrial customers 6.35 cents per kWh in Texas against 9.49 in Virginia.
+- **The two false refusals on the branch, not yet mended:** the share of ERCOT's electricity from wind and solar together (the answer reads one of the two); nuclear MW in the queues of ERCOT and SPP (the answer reads one grid).
+- **The four with no written answer:** one ERCOT hub against another at day-ahead prices; the month of most and least curtailment; one summer against another; a load that runs only from 10 a.m. to 4 p.m.
+
+**Two sets with nothing built for them now stand side by side.** The third thirty: main 13 of 24 as asked, the branch 17. The fifth: main 3 of 20, the branch 12. The fifth sets one thing against another more often (a hub, a state, a year, a fuel), which is what main's answers refuse. The share depends on the set; neither is a rate to quote alone. What both show the same: of the answers given, about one in six on the branch (2 of 19, then 3 of 15) and more on main (1 of 14, then 3 of 6) was an answer to another question, and the newest code gave the newest of them.
+
 ## Decisions made without you, each undone by leaving its commit off
 
 - **A grid is kept in the flat-load answer at 95 percent of the period's hours, not 99.** The warehouse holds the hourly CO2 rate for 98.9 percent of 2025's hours in ERCOT and 98.4 in CAISO, so a rule of 99 would refuse every grid's tons for 2025. The card gives the hours counted and their share in its first sentence, names the months under 99 percent, and says the figures are of those hours only. Under it, the dollars and tons together for the last twelve months are refused today: ERCOT and CAISO hold both in 8,279 of 8,760 hours, 94.5 percent.
