@@ -2998,7 +2998,13 @@ def title_direction(title, s, log=None, where=""):
             if log:
                 log(f"    {where}: the title says {every.group(0).strip(' ,')!r} and its series moved the other way in a recent year; written: {trimmed!r}")
             title = trimmed
-    if not vague and not reach and not high_claim and not (long_flat and said_flat) and not ((up and not down and d <= 0) or (down and not up and d >= 0)):
+    # chain 905 (both readers of LNG try 1): "rose in September 2026" on a monthly series is read against August
+    _mon = str(s.get("freq", "")).lower() in ("p1m", "monthly", "m")
+    mom_against = (_mon and len(pts) >= 2 and bool(re.search(r"\bin (?:January|February|March|April|May|June|July|August|September|October|November|December) \d{4}\b", title))
+                   and ((up and not down and float(last[1]) < float(pts[-2][1])) or (down and not up and float(last[1]) > float(pts[-2][1]))))
+    if mom_against and log:
+        log(f"    {where}: the title's month moved the other way from the month before ({plain_num(pts[-2][1])} to {plain_num(last[1])})")
+    if not vague and not reach and not high_claim and not mom_against and not (long_flat and said_flat) and not ((up and not down and d <= 0) or (down and not up and d >= 0)):
         return title
     what = clean(s.get("title", ""))
     what = re.sub(r",\s*(?:United States|US|U\.S\.)(?:,.*)?$", "", what).strip()
@@ -3008,6 +3014,15 @@ def title_direction(title, s, log=None, where=""):
     annual = str(s.get("freq", "")).lower() in ("p1y", "annual", "a", "yearly")
     # chain 905 (storage run e56dba: "... rose in the report of 1 August 2026" over a monthly series): a month is its month
     monthly = str(s.get("freq", "")).lower() in ("p1m", "monthly", "m")
+    # chain 905 (both readers of LNG try 1: "LNG export prices rose in September 2026", from 8.01 in August to 7.17, higher
+    # only than September 2025): a monthly series read against the same month a year earlier says so
+    yoy_ = ""
+    if monthly and len(pts) >= 2 and str(prev[0])[:7] != str(pts[-2][0])[:7] and not from_first:
+        yoy_ = ("was higher than a year earlier in" if d > 0 else "was lower than a year earlier in" if d < 0 else "was the same as a year earlier in")
+    if mom_against and not yoy_:      # a title against its month, read month on month: what the month did
+        yoy_ = f"{verb} from {day_words(str(pts[-2][0])[:10]).split(' ', 1)[-1]} to"
+    if mom_against and vague is False:      # the writer's subject stays, as for a vague title
+        vague = True
     on_day = not annual and not monthly and bool(re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(last[0])[:10]))
     year = (str(last[0])[:4] if annual else day_words(str(last[0])[:10]) if on_day
             else day_words(str(last[0])[:10]).split(" ", 1)[-1] if monthly and re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(last[0])[:10]) else str(last[0]))
@@ -3020,13 +3035,17 @@ def title_direction(title, s, log=None, where=""):
         new = f"{what[:1].upper() + what[1:]} did not change from {str(run_from[0])[:4]} to {year}" if what else title
     else:
         new = f"{what[:1].upper() + what[1:]} {verb} in {year}" if what else title
+        if yoy_ and what:
+            new = f"{what[:1].upper() + what[1:]} {yoy_} {year}"
         if high_claim and what and annual:
             new += f", {'its lowest' if low_rank == 0 else 'its second lowest'} value since {str(pts[0][0])[:4]}"
     if vague and not reach and not high_claim:
         # the writer's own subject stays; what it did and when is said in place of "is tracked"
-        subject = re.sub(r"\s+(?:(?:is|are) (?:tracked|measured|recorded|counted|reported|monitored)\b.*|year by year|varied\b.*)$", "", title).strip(" ,")
+        subject = re.sub(r"\s+(?:(?:is|are) (?:tracked|measured|recorded|counted|reported|monitored)\b.*|year by year|varied\b.*|(?:rose|fell|grew|declined|increased|decreased|climbed|dropped)\b.*)$", "", title).strip(" ,")
+        if yoy_ and re.search(r"(?<!s)s$", subject.split()[-1] if subject.split() else ""):      # "prices were", not "prices was"
+            yoy_ = yoy_.replace("was ", "were ", 1)
         if len(subject) >= 12:
-            new = f"{subject} {verb} {'from ' + day_words(str(pts[0][0])[:10]).split(' ', 1)[-1] + ' to ' if from_first and re.fullmatch(r'[0-9]{4}-[0-9]{2}-[0-9]{2}', str(pts[0][0])[:10]) else 'in '}{year}"
+            new = f"{subject} {yoy_ + ' ' if yoy_ and not from_first else verb + ' '}{'from ' + day_words(str(pts[0][0])[:10]).split(' ', 1)[-1] + ' to ' if from_first and re.fullmatch(r'[0-9]{4}-[0-9]{2}-[0-9]{2}', str(pts[0][0])[:10]) else ('' if yoy_ else 'in ')}{year}"
     if log and new != title:
         said = "high" if high_claim else "no change in the year" if (long_flat and said_flat) else "no direction" if vague else "a rise" if up else "a fall"
         log(f"    {where}: the title says {said} and the series' latest change is {plain_num(round(d, 3))}; written again: {new!r}")
@@ -3461,6 +3480,7 @@ def financings_word(fact, rounds, log):
     kinds = [str(x.get("kind") or x.get("round") or "") for x in rounds]
     if all(re.search(r"(?i)financ|loan|debt|credit facility|\bnotes?\b|\bbonds?\b|offering", k) and not re.search(r"(?i)\bseries\b|\bseed\b|\bequity\b|\bventure\b", k) for k in kinds):
         out = re.sub(r"\brounds\b", "financings", text)
+        out = re.sub(r"\bprivate financings\b", "financings", out)      # LNG try 1: a listed company's notes are not private
         log("    capital fact: every row is a financing, none a round of equity: 'rounds' written as 'financings'")
         return dict(fact, text=out)
     return fact

@@ -362,7 +362,7 @@ TITLE_WORDS = {
 }
 # chain 905 (LNG run a50a44: "one US LNG terminal (series code YCAM-Z00)"): EIA's points of exit for LNG, named as EIA's
 # own series names them (the table's header, eia:natural-gas/move/poe2)
-_LNG_EXIT = {"YSPL": "Sabine Pass, LA", "YCRP": "Corpus Christi, TX", "YCAM": "Cameron, LA", "YFPT": "Freeport, TX",
+_LNG_EXIT = {"YSPL": "Sabine Pass, LA (Cheniere's terminal)", "YCRP": "Corpus Christi, TX", "YCAM": "Cameron, LA", "YFPT": "Freeport, TX",
              "YCCPL": "Cameron (Calcasieu Pass), LA", "YPLAQ": "Plaquemines, LA", "YCPT": "Cove Point, MD",
              "YELBA": "Elba Island, GA", "YGPT": "Golden Pass, TX"}
 TITLE_WORDS[("eia_gas_trade_monthly", "eia:N9133US2", "export_volume")] = "US LNG exports in the month, all terminals (EIA)"

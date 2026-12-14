@@ -425,10 +425,19 @@ class NicheTwo(unittest.TestCase):
         self.assertEqual(self.run.place_of_code("LNG export prices rose in September 2026", s, None, "trend 3 title"),
                          "Cameron, LA: LNG export prices rose in September 2026")
 
+    def test_a_month_title_is_read_against_the_month_before(self):
+        pts = [[f"2025-{i:02d}-01", 6.5] for i in range(1, 13)] + [["2026-08-01", 8.01], ["2026-09-01", 7.17]]
+        s = {"points": pts, "freq": "P1M", "title": "price of LNG exported from Sabine Pass, LA in the month"}
+        self.assertEqual(self.run.title_direction("LNG export prices rose in September 2026", s),
+                         "LNG export prices were higher than a year earlier in September 2026")
+        self.assertEqual(self.run.title_direction("LNG export prices are tracked month by month for one terminal", s),
+                         "LNG export prices were higher than a year earlier in September 2026")
+
     def test_financings_are_not_rounds(self):
         f = {"text": "Among the private rounds found is Arevon Energy's USD 920 million financing."}
         out = self.run.financings_word(f, [{"kind": "Project financing package"}], lambda *_: None)
-        self.assertIn("private financings", out["text"])
+        self.assertIn("financings found", out["text"])
+        self.assertNotIn("private financings", out["text"])
         self.assertEqual(self.run.financings_word(f, [{"kind": "Series A"}], lambda *_: None), f)
 
     def test_the_capital_lead_cites_the_rows_it_names(self):
