@@ -47,8 +47,14 @@ CSV_NAME = "erw_2026_research_queue_mw.csv"
 def read_question(question):
     q = " " + re.sub(r"\s+", " ", re.sub(r"[^a-z0-9 ]+", " ", (question or "").lower())) + " "
     grids = [g for g, (words, _) in GRIDS.items() if any(w in q for w in words)]
-    if len(grids) != 1:
-        raise NoData("the question names no grid this answer reads (ERCOT, CAISO, the Southwest Power Pool, the West or the Southeast), or more than one")
+    if len(grids) > 1:
+        # chain 910 (session 23042, the fifth thirty's gd03): two grids named were told "no grid this answer reads, or more than one".
+        # The refusal now says which, and why the queues are not set or added together (session 23014's reason, in the reader's words)
+        raise NoData(f"the question names more than one grid ({', '.join(WORDS[g] for g in grids)}); each grid's queue is read from a different "
+                     "report of a different day (ERCOT's and CAISO's own reports, Berkeley Lab's yearly file for the others), so this answer "
+                     "does not add them or set one against another: ask for one grid at a time")
+    if not grids:
+        raise NoData("the question names no grid this answer reads (ERCOT, CAISO, the Southwest Power Pool, the West or the Southeast)")
     fuels = [f for f, words in ASKED_FUEL.items() if any(w in q for w in words)]
     other = [w for w in ("hydro", "geothermal", "coal", "biomass", "hydrogen", " oil ", "offshore", "pumped") if w in q]
     if other:      # chain 840 (window 2's row BW62): a fuel the card does not read is not answered with every fuel's projects
