@@ -411,3 +411,14 @@ words: a request with no such word may still be a data centre. Script `runs/c900
   class (one from 20 to under 100 MW into 300 MW and over, one from under 20 MW into 20 to under 100 MW). The table's
   class equals the first-figure class for all 165. All 36 of them classed "megawatts not a number" carry a figure
   below zero. Script `runs/c900/aeso_size_sum.py`, output `.out`.
+
+## Two more leads, no list (session 21031)
+
+- **ESIG, "Large Loads Interconnection Process" (June 2026),**
+  `https://www.esig.energy/wp-content/uploads/2026/06/ESIG-Large-Loads-Interconnection-Process-report-2026a.pdf`,
+  read 14 December 2026 (robots allows every path but filtered listings; 2 requests; kept on the data machine in
+  `runs/c900/raw_esig/`). It calls for "queue transparency" and names no utility that posts a dated list of load
+  requests. Its figures are others' (ERCOT's "over 410 GW" as of March 2026, MISO's "more than 13 GW"), not used here.
+- **El Paso Electric:** the report cites its process for loads over 20 MW. A search shows its posted queue files
+  (`epe-interconnection-queue_active.pdf` and similar names under `epelectric.com/el-paso-electric/uploads/`) as
+  generator queues; no list of load requests was found. Not fetched.
