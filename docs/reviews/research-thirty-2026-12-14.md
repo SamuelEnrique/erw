@@ -18,13 +18,14 @@ Energy Research Warehouse (ERW), chain 910, sessions 23000 and 23011 to 23014, t
 | Of the 24: answered, every number reprinted by the card's Python file | 17 |
 | Of the 17: the card answers the question asked (read one by one, below) | 17; one of them for two of the three grids asked, the third named and left out (b02) |
 | Of the 24: refused | 7, every one because it sets one place, hub, fuel or grid against another and the written answer reads one at a time |
+| The same 24 after "side by side" (13:00 UTC, below) | 22 answered (17 by an answer alone, 5 side by side); 2 refused (b04, i03) |
 | Answered by an answer written today | 11 questions, by 10 new answers |
 | Answered by an answer that existed | 6 |
 | Stata do-files run | 0 (no Stata on any machine of the ERW; each is written) |
 | Model calls | 0 |
 
-- **By reader, answered of answerable:** developer 2 of 7; lender 7 of 7; large-load buyer 5 of 6; venture investor 3 of 4.
-- **The seven refused are one fault, not seven.** A decision question is usually a comparison: this hub against that one, Texas against California, batteries against solar. Six existing answers read one side at a time and refuse a second. A general mend, the same answer asked once a side and the sides set in one card, is being built on the branch (`docs/state/progress_c910.md`); the developer's low count is that fault.
+- **By reader, answered of answerable, at the first asking:** developer 2 of 7; lender 7 of 7; large-load buyer 5 of 6; venture investor 3 of 4. **After side by side:** developer 7 of 7; lender 7 of 7; large-load buyer 5 of 6; venture investor 3 of 4.
+- **The seven refused were one fault, not seven.** A decision question is usually a comparison: this hub against that one, Texas against California, batteries against solar. Six existing answers read one side at a time and refused a second; the developer's low count is that fault. It was then mended in general ("Side by side", below): with it, 22 of the 24 are answered.
 - **Before today's answers,** the same thirty through the engine as it stands on main, with no model (`docs/state/c910/thirty_before.json`, printed in `thirty_before.txt`): 9 answered, 12 refused, 9 left for the planner. Of the 9 answered, 6 answer the question asked (l03, l08, b03, b05, i02, i06) and 3 answer a neighbouring one: l04 got the latest trading day's price in place of five years' averages, b06 the year's MWh in place of the hours, i01 the latest month in place of five year-ends. With today's answers on the branch: 17 answered, none of them a neighbouring question; 13 refused; none left for the planner.
 
 ## Each question
@@ -100,6 +101,28 @@ Each is a file `warehouse/analysis/research/q_<name>.py` on `wip/c910-research`,
 
 Also on the branch: a card's read day is the newest read its table's header records (`research_common.header_retrieved`); the refusals for Northern Virginia and for the two trackers (`engine_places.NOT_HELD`).
 
+## Side by side: the seven comparison questions (session 23014, 13:00 UTC)
+
+The mend is in the engine, not in each answer: a question that sets one hub, grid, state or fuel against another ("against", "versus", "vs", "compared with", "compared to"; two or three sides, exactly one of them before the comparison word) is asked once a side of the same written answer and given one card, with one CSV, one Python file that reprints every side's numbers, and one do-file. A side that is refused refuses the whole, by name; no card is shown with a side missing. Six answers that existed declare their sides (`docs/state/c910/modules/sides.md` on the research branch).
+
+| # | Now | The sides, on the one number compared | Apart |
+|---|---|---|---|
+| v02 | Answered (`queue_mw`) | MW active in ERCOT's queue, in its report read 7 December 2026: battery storage 152,389; solar 140,923; gas 88,178 | 64,211 MW |
+| v04 | Answered (`ercot_hub_price`) | Clock hours of 2025 whose mean real-time price was below zero: West 638; North 224 (hours with any 15-minute interval below zero: 782 and 296, in each side's paragraph) | 414 hours |
+| v05 | Answered (`curtailment_year`) | Wind and solar curtailed in 2025: SPP 13,497,280 MWh; CAISO 3,765,628 MWh. The two operators do not count curtailment the same way (`docs/methods/curtailment.md`) | 9,731,652 MWh |
+| v06 | Answered (`battery_capacity`) | Battery MW that began operating in 2025 and were still operating in October 2026: Texas 5,815.5; California 3,406.5 | 2,409.0 MW |
+| v07 | Answered (`spp_hub_year`) | Mean day-ahead price over 2025: South hub USD 29.34 per MWh; North hub USD 28.09 | USD 1.25 |
+| b04 | Refused, by name | "over the last twelve months": the retail power answer reads a year or a month. Asked "in 2025" the three states are answered: Texas 6.35, Arizona 8.05, Ohio 8.39 cents per kWh | |
+| i03 | Refused | Two grids, three fuels and a share: not a pattern the mend reads | |
+
+- Each answered card's Python file reprinted every number; each side's figures and the difference were recomputed by hand with the `csv` module (`runs/c910/handcheck_sides_*.py`, five scripts, all match).
+- The thirty, asked again: 22 answered, 8 refused (`docs/state/c910/thirty_after_sides.json` on the research branch). The 17 answered before keep the same answer and the same numbers.
+- **Found on the way and mended:** "over the last twelve months" had been answered by the retail power answer with the latest month alone (September 2026). It now refuses a span of months ending now.
+- **Found on the way and not mended** (answers that existed before today): `queue_mw` answers a question that asks for a share with projects and MW; `retail_power` gives the latest month to "last year"; it reads "West Texas" as Texas.
+- **For your read, a choice the builder made:** hours below zero at a hub are differenced on the hour's mean (638 and 224), not on hours with any interval below zero (782 and 296). Both counts are on the card.
+- **Ten near neighbours, written before the build's result was seen** (`docs/state/c910/ten_sides_c910.json`; outcomes in `ten_sides_results.txt`): 4 answered, each the question asked (three hubs side by side; two states; two grids; and solar against wind inside one CAISO card); 6 refused (two years of one hub; four states; four fuels; a comparison with no comparison word; PJM by name; two operators' queues). None was given a neighbouring answer.
+- **Limits the builder states:** a card is as slow and as large as its sides together (two ERCOT hubs over a year: 27 seconds, an 8.9 MB CSV); one number is differenced; the sides are not cut to the same hours; the do-file's export and import round trip has never been run.
+
 ## The new cards, read by the editor's standard
 
 The same tests as `docs/reviews/research-editor-read-2026-12-14.md`, on the eleven cards the new answers gave to the thirty (their sentences are in `docs/state/c910/thirty_results.txt`).
@@ -142,8 +165,8 @@ Four of twenty is the rate at which a new answer, written and tested by its own 
 
 ## What the thirty say, in five lines
 
-- The warehouse could answer 24 of these 30 and had to refuse 6. With today's answers it answers 17 of the 24 with no model, each reproduced by its own Python file and checked by hand.
-- What it refuses of the 24 is comparison, a fault of form that one mend reaches.
+- The warehouse could answer 24 of these 30 and had to refuse 6. With today's answers it answers 22 of the 24 with no model (17 by an answer alone, 5 side by side), each reproduced by its own Python file and checked by hand.
+- What it refused of the 24 was comparison, a fault of form that one mend reached for five of seven.
 - What it must refuse of the 30 is licenses: PJM, New York, and the two trackers built from news text. Those four questions are among the first a large-load buyer and an investor ask.
 - No answer yet gives dollars and tons for a whole decision with its capital, its tax and its wait. `flat_load_dollars_tons` gives a year's wholesale energy and the CO2 at the average rate for a load: the first typed answer with both, and far from a decision record.
 - Every figure above is from tables restored on this machine today. The stored answers for the page must be computed on the data machine, by chain 900, from its own tables.

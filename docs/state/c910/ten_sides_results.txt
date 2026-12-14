@@ -1,0 +1,41 @@
+asked on 14 December 2026 | {"answered": 4, "refused": 6, "for the planner": 0, "right_refusals": 5, "usd": 0.0, "questions": 10, "reproduced": 4}
+
+s01 [prices; expect answer] ANSWERED by ercot_hub_price | reproduced True | 43.7 s
+  Q: In how many hours of 2025 was the real-time price at ERCOT's Houston hub below zero, against the South hub and against the West hub?
+  A: Clock hours of 2025 whose mean real-time price was below zero: Houston 142 hours; South 235 hours; West 638 hours
+
+s02 [prices; expect refuse] REFUSED | 0.0 s
+  Q: What was the average day-ahead price at SPP's North hub in 2025 against 2024?
+  A: The warehouse holds no table that answers this question as it is asked. Not held: the question names more than one year; this answer reads one.
+
+s03 [power; expect unsure] ANSWERED by curtailment_year | reproduced True | 0.7 s
+  Q: How many MWh of solar did CAISO curtail in 2025, against wind?
+  A: In 2025, CAISO curtailed 3,765,628 MWh of solar and wind (solar 3,482 GWh, wind 283 GWh), up 10.0% from 3,423,377 MWh in 2024; the most in a month was 919,020 MWh, in 2025-03
+
+s04 [storage; expect refuse] REFUSED | 0.0 s
+  Q: How many MW of battery storage were operating in Texas against California against Arizona against Nevada?
+  A: The warehouse holds no table that answers this question as it is asked. Not held: the question names more than one state; this answer reads one.
+
+s05 [prices; expect unsure] ANSWERED by retail_power | reproduced True | 5.3 s
+  Q: What did commercial customers pay per kWh for electricity in California in 2025, against Arizona?
+  A: In 2025, commercial customers in California paid an average 26.16 cents per kWh (USD 261.6 per MWh), on 114.17 million MWh sold to 1,775,141 customer accounts on average; In 2025, commercial customers in Arizona paid an average 12.45 cents per kWh (USD 124.5 per MWh), on 37.62 million MWh sold to 352,528 customer accounts on average
+
+s06 [transmission; expect unsure] REFUSED | 0.0 s
+  Q: How many MW of wind are active in ERCOT's interconnection queue, against CAISO's?
+  A: The warehouse holds no table that answers this question as it is asked. Not held: the question names no grid this answer reads (ERCOT, CAISO, the Southwest Power Pool, the West or the Southeast), or more than one.
+
+s07 [transmission; expect refuse] REFUSED | 0.0 s
+  Q: How many MW of solar are active in ERCOT's interconnection queue, against battery storage, against gas and against wind?
+  A: The warehouse holds no table that answers this question as it is asked. Not held: the question names more than one fuel; this answer reads one, or all.
+
+s08 [prices; expect refuse] REFUSED | 0.0 s
+  Q: Was the real-time price at ERCOT's West hub below zero more often than at the North hub in 2025?
+  A: The warehouse holds no table that answers this question as it is asked. Not held: the question names more than one hub; this answer reads one.
+
+s09 [prices; expect refuse] REFUSED | 0.0 s
+  Q: What was the average day-ahead price at ERCOT's North hub in 2025 versus PJM's Western hub?
+  A: The warehouse holds no table that answers this question as it is asked. Not held: PJM's prices and queues are not in the tables the ERW answers from.
+
+s10 [power; expect answer] ANSWERED by curtailment_year | reproduced True | 1.6 s
+  Q: How many MWh of wind and solar did SPP curtail in 2024, compared with CAISO?
+  A: In 2024, the Southwest Power Pool curtailed 15,652,192 MWh of solar and wind (solar 84 GWh, wind 15,568 GWh), up 36.6% from 11,461,315 MWh in 2023; the most in a month was 2,580,291 MWh, in 2024-04; In 2024, CAISO curtailed 3,423,377 MWh of solar and wind (solar 3,193 GWh, wind 231 GWh), up 28.7% from 2,659,526 MWh in 2023; the most in a month was 839,583 MWh, in 2024-04

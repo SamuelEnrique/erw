@@ -58,7 +58,8 @@ For Samuel. Short bullets. Kept current; the newest state is at the top. Times U
 - **The count, with no model:**
   - 6 the warehouse must refuse (advice, PJM twice, New York, the two news trackers): all 6 refused by name.
   - 24 it can answer: 17 answered, each reprinted by its Python file and checked by hand by another route; 7 refused.
-  - The 7 are one fault: each sets one hub, state, fuel or grid against another, and the answer reads one at a time. A general mend ("side by side") is being built.
+  - The 7 were one fault: each sets one hub, state, fuel or grid against another, and the answer reads one at a time. Mended in general at 13:00 UTC ("side by side": the same answer asked once a side, one card): 5 of the 7 are now answered, each side checked by hand. So 22 of the 24 are answered with no model. The 2 left: retail prices "over the last twelve months" (the answer reads a year or a month, and says so), and a share across two grids and three fuels.
+  - For your read, side by side: real-time hours of 2025 below zero, West hub 638 against North 224 (by the hour's mean; 782 and 296 by any interval). Batteries that began operating in 2025: Texas 5,816 MW, California 3,407 MW. ERCOT's queue: battery storage 152 GW, solar 141 GW, gas 88 GW.
   - On main's engine the same thirty give 9 answers: 6 to the question asked, 3 to a neighbouring one.
 - **Ten new written answers on `wip/c910-research`,** each with its CSV, Python file and Stata do-file (no Stata file was run: no machine has Stata). The one nearest a decision: a flat load's day-ahead cost and its CO2 at each grid's average hourly rate, over the same hours.
   - For your read: a flat 300 MW load in 2025: ERCOT USD 85.2 million and 805,512 t; CAISO USD 89.7 million and 484,366 t, over the same 8,518 hours (97.2 percent of the year). SPP is left out by name: its hourly rate is held for 7,679 of 8,760 hours.
@@ -94,6 +95,7 @@ In `docs/state/landing_request_window1.md` on `wip/c910-notes`, under "Rows from
 
 - **C910-1, requested for after 22:30 UTC (14:30 PST):** `wip/c910-research-land` at `ef2af86c6`, one commit on main: the ten answers, their tests, the method note's section, the stored CSV, Python and Stata files. Gated here: 283 tests passed, 4 skipped, 0 failed; the freeze check 0; none of 192 earlier test questions changes hands. It touches no table, no `site/` file and no page a visitor sees.
 - **C910-2, requested when a landing is being made anyway:** the documents of `wip/c910-notes`.
+- **C910-4, requested after C910-1:** the same branch one commit further (`6e830f023`): side by side. 295 tests passed, 4 skipped. C910-1 can land without it.
 - **C910-3, not requested:** `wip/c910-extraction`. Landing its policy patch changes `policy_actions` at the next daily run; it waits on question 4 below and on a read of the changed rows.
 - **Seven finds for window 1** (C910-F1 to F7), none mended here: the daily PJM request against the letter; 24 policy rows never derived; the stated country lost in `datacenter_facilities`; "three worked records" in three places where the files hold four; `docs/platform-tools.md` behind the tools; the stored Research answers rebuilt by no schedule; `docs/licenses.md` calling 2,062 labelled requests "publishers".
 
@@ -107,5 +109,5 @@ In `docs/state/landing_request_window1.md` on `wip/c910-notes`, under "Rows from
 ## Not done yet
 
 - A cold second read of the evidence file by a reader who saw none of the work (running), and its counts once more: main moved at 12:28 UTC (EPA AVERT's two tables registered: 720 tables).
-- "Side by side" for the 7 comparison questions (running at 12:55 UTC; it will be a row of its own).
+- Three faults in answers that existed before today, found by the side-by-side build and not mended yet: the queue answer gives MW to a question that asks for a share; the retail power answer gives the latest month to "last year", and reads "West Texas" as Texas.
 - The flat load's tons at EPA AVERT's marginal rate, beside the average: the table was registered on main at 12:28 UTC and is on neither Redivis nor the archive yet, so it cannot be read on this machine today.
