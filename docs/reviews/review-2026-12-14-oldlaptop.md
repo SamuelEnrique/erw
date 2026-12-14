@@ -34,7 +34,10 @@ For Samuel. Short bullets. Kept current; the newest state is at the top. Times U
 - **Deals:** 43 of 106 clean; 13 of 106 are not deals. Today's own model-free rules, run over the stored rows in a trial, remove 32 of the 89 marks and change 4 right values.
 - **Policy:** a model fills three columns only. 25 of 60 rows clean. A patch to one file removes instrument 9 of 13, status 9 of 12, dates 4 of 8. All 53 checkable evidence spans stand word for word.
 - **Found beside it:** 24 policy rows never derived (all BLM or Interior); a stated country lost between `datacenter_projects` and the table the page reads (16 rows).
-- **The three patches** are being put on `wip/c910-extraction` with tests. None is applied to a table.
+- **The three patches are on `wip/c910-extraction`** (`2c53ebb29`), each with its test; 45 new tests pass, and 93 other test files that name a changed module pass (1,371 passed, 0 failed, 29 skipped). None is applied to a table.
+  - Deals: `fields.reread` has no caller. Landing it changes no table.
+  - Policy: landing it changes `policy_actions` at the connector's next daily run (the connector derives every listed document again). The 93, 87 and 39 changed rows must be read on the data machine first.
+  - Facilities: one status word narrowed; only a new extraction reads it.
 
 ## Part C: Research
 
@@ -44,8 +47,19 @@ For Samuel. Short bullets. Kept current; the newest state is at the top. Times U
   - Two cards say "read 2026-09-26" of a table whose rows run to December (mended on the branch, with a test).
   - Three rest on tables not read since October (crude by state, nuclear outages, construction spending); one on a report of June.
   - Card 3 still carries the New York question's words. Cards 0, 2 and 4 lead with the weaker of two true sentences.
+  - Asked again today, card 5 (gas in storage) changed sign against a year before in four days, and card 7 (nuclear outages) moved from 8,406 MW to 9,162 MW. Nothing rebuilds the stored answers on a schedule.
 - **Thirty decision questions, written before any table was opened:** `docs/state/c910/thirty_c910.json` (developer 8, lender 8, large-load buyer 8, venture investor 6).
-- **The answer modules:** being built on `wip/c910-research`. State in `docs/state/progress_c910.md`.
+- **Read:** `docs/reviews/research-thirty-2026-12-14.md`: each question, whether the warehouse can answer it, from which tables, what it must refuse, and what it got.
+- **The count, with no model:**
+  - 6 the warehouse must refuse (advice, PJM twice, New York, the two news trackers): all 6 refused by name.
+  - 24 it can answer: 17 answered, each reprinted by its Python file and checked by hand by another route; 7 refused.
+  - The 7 are one fault: each sets one hub, state, fuel or grid against another, and the answer reads one at a time. A general mend ("side by side") is being built.
+  - On main's engine the same thirty give 9 answers: 6 to the question asked, 3 to a neighbouring one.
+- **Ten new written answers on `wip/c910-research`,** each with its CSV, Python file and Stata do-file (no Stata file was run: no machine has Stata). The one nearest a decision: a flat load's day-ahead cost and its CO2 at each grid's average hourly rate, over the same hours.
+  - For your read: a flat 300 MW load in 2025: ERCOT USD 85.2 million and 805,512 t; CAISO USD 89.7 million and 484,366 t, over the same 8,518 hours (97.2 percent of the year). SPP is left out by name: its hourly rate is held for 7,679 of 8,760 hours.
+  - For your read: the daily gap between the four dearest and four cheapest real-time hours, December 2025 to November 2026: West hub USD 60.85 per MWh, Houston USD 43.49.
+- **Twenty near neighbours, written after the answers and before they were asked,** caught four answers given to a question that was not asked ("last summer" given the last twelve months; "at ERCOT's West hub" given the hub average). Each is now a named refusal with a test.
+- **Three refusals now say why:** Northern Virginia is in PJM; the deal tracker and the data center tracker are held under the news outlets' terms.
 
 ## Part D: the license requests (drafts, nothing sent)
 
@@ -73,7 +87,15 @@ For Samuel. Short bullets. Kept current; the newest state is at the top. Times U
 
 - None requested yet. They will be listed here and in `docs/state/landing_request_window1.md` on `wip/c910-notes`, for landing after 22:30 UTC (14:30 PST).
 
+## Decisions made without you, each undone by one commit or one constant
+
+- **The flat-load answer keeps a grid at 95 percent of the period's hours, not 99.** At 99 every grid's tons for 2025 would be refused (the hourly rate is held for 98.9 percent of 2025 in ERCOT, 98.4 in CAISO). The card's first sentence gives the hours counted and their share. Undo: `FLOOR` in `q_flat_load_dollars_tons.py`.
+- **"The last five years" is five whole years;** the year in progress is shown beside them, not counted.
+- **Part A names no person of another project.** The reader's notes named the Stanford page's team as that page does; the names were taken out before the commit.
+- **Halcyon is described from search summaries only,** marked each time.
+
 ## Not done yet
 
-- A cold second read of the evidence file, and its counts once more if a daily run commits before 16:00 UTC.
-- The answer modules, their run on the thirty, and their hand checks.
+- A cold second read of the evidence file by a reader who saw none of the work (running), and its counts once more: main moved at 12:28 UTC (EPA AVERT's two tables registered: 720 tables).
+- "Side by side" for the 7 comparison questions (running).
+- A slim branch for landing, and the rows for chain 900.
