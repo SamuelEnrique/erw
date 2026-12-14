@@ -24,15 +24,29 @@ Branches: `wip/c910-notes` (documents: parts A, B, D, the review page, this note
 - 11:22 `docs/accelerator/evidence_2026-12-14_counts.py` written and run (labels C, R, L, K, V): being current counted to today and to the register's day (44 and 68 of 159 public daily-or-finer tables within a week), license verdicts by publisher (281: 130 may be public, 150 need written permission, 1 a paid license) and by table (542 public, 117 internal, 59 unsettled, as `docs/licenses.md` of 5 December gives it), the package (0.1.0, not on PyPI, 8 test files, 76 functions).
 - 11:25 First draft pushed (`88abd536d`): phases 1 and 2, "what is true today" and "what must not be said". Sections 1.3, 2.3, 3 and 4 wait for the two readers.
 
+- 11:30 The reader of the other projects' pages returned: `docs/state/c910/others_read.md` (83 logged requests, 19 robots files, 8 searches). **One fault of this chain, reported at the top of the review page:** it made eleven requests to `halcyon.io` and one to `app.halcyon.io` before it read Halcyon's terms of use, which forbid access by any tool but a browser; none after. Nothing of those copies is quoted. Three more terms lines wait for a ruling (Grid Status, Modo Energy, Ask the Grid).
+- 11:36 The phase 3 facts returned: `docs/state/c910/phase3_facts.md`, counts in `docs/state/c910/phase3_counts.txt` (four worked records, not three; 37 answer modules; 12 stored cards; Thesis Builder: 45 of 46 verdicts "NOT YET").
+- 11:40 `origin/main` (`861a10f0f`) merged into the branch: chain 900's replay of the data machine's records of 12 December changed 55 lines of `coverage.csv`. Both count scripts run again: rows 201,347,059; within a week 70 of 159 (44 on the register of 11 December); tests 1,825 files, 13,252 functions.
+- 11:42 **Part A pushed whole** (`16996d493`): three phases, each with what is true today, what must not be said, what the six projects' pages said today and where each is ahead; section 4 lists the pages and the four terms questions. To do before 16:00 UTC: a cold read, and the counts once more if a daily run commits.
+
 ## Part B: `docs/reviews/extraction-read-2026-12-14.md`
 
 - 11:12 Three readers started, one a table, each with the rubric of the audits of 6 November: the same 106 deals again (`docs/reviews/deals-audit-2026-11-06/sample_deals.csv`), 60 policy actions (a fixed sample across publishers), 60 datacenter facilities (the 6 November sample's rows still present, filled with rows first seen since). Each reads against the row's own stored text only: no web request, no model API. Their files go to `docs/reviews/extraction-read-2026-12-14/`.
+
+- 11:27 The facilities read returned: all 60 rows of the 6 November sample are still present and unchanged since their extraction of 5 November, so no class fell by a mend; 30 rows the mended extractor wrote on 12 and 13 November were read beside them (status missed 10 of 60 against 0 of 30; status wrong 3 and 3).
+- 11:38 The deals read returned: all 106 present; fault marks 86 on 6 November, 89 today (82 with the first reader's calls kept); a dry run of today's model-free rules removes 32 of the 89. `energy_deals` and `datacenter_projects` were last extracted on 13 November (the register).
+- The policy read is still running.
 
 ## Part C: Research
 
 - 11:28 Thirty decision questions written before any table was opened or the engine run, and pushed (`97b046881`): `docs/state/c910/thirty_c910.json`. Eight a developer, eight a lender, eight a large-load buyer, six a venture investor; four expected to be refused (advice, PJM twice, New York), seven marked unsure.
 - 11:30 Worktree `C:\Users\lossa\Documents\erw-c910-research` on `wip/c910-research` from `origin/main`. The engine is run with `RESEARCH_GENERAL=off` throughout: the general path calls a model, and the spend is USD 0.
 - 11:32 `runs/c910/module_tables.py`: the 37 answer modules read 50 tables; 18 are not on this machine (EIA-930's hourly tables, the nuclear outage tables, crude by state, the construction table, the reserve margins, the interconnection durations). `scripts/sync.py --check` started on the tables the thirty need.
+
+- 11:32 Every stored answer read as a research editor: `docs/reviews/research-editor-read-2026-12-14.md` (`dc9ac2556`). Ten answers, two refusals: all ten reproduced by their Python file, none run in Stata; two with one or two numbers in the sentence; none with a comparison from the reader's world; two cards give a read day false on its face ("read 2026-09-26" of a table whose rows run to December); three rest on a table not read since October.
+- 11:33 On `wip/c910-research`: the thirty (`8c8096ca3`) and the first mend, a card's read day is the newest read its table's header records (`db94d3b1b`, `tests/test_session23000_research_read_day.py`, 7 passed).
+- 11:34 `runs/c910/thirty_pick.py` (no table read): 18 of the thirty are taken by a written answer and 12 by none (`docs/state/c910/thirty_pick.txt`). Several of the 18 are taken by an answer to a neighbouring question (v01, l02, i01, b06): the full run will show which.
+- 11:42 `scripts/sync.py` restored 20 tables that were behind (the archive, then Redivis); a second pass is restoring the tables held in the archive only, and `carbon_intensity_hourly`, which had diverged.
 
 ## Part D: license request drafts
 

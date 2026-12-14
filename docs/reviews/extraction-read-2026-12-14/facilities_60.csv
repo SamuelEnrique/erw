@@ -1,0 +1,61 @@
+n,entity_id,earlier_n,not_a_facility,operator,site,state,mw,mw_basis,status,power_source,utility,timeline,confidence_fit,join,changed_since,note
+G001,datacenter:f760a20e4df11013,F001,0,ok,ok,ok,ok,na,ok,ok,ok,ok,ok,ok,,Clean: 'Google Plans to Spend $17 Billion on Wyoming Data Center'.
+G002,datacenter:71da369c2534a51b,F002,0,missed,ok,ok,ok,na,ok,ok,ok,ok,ok,ok,,Operator missed: 'the Sky Data Centers site in Santa Rosa' is kept as the site's name only.
+G003,datacenter:26f9ec2585f00352,F003,0,ok,ok,ok,ok,unstated,ok,ok,ok,ok,ok,ok,,"Clean on the rubric: '1GW data centre complex'. [country not stored: Australia] 'in Western Australia', no place on the row."
+G004,datacenter:baff39f65f4de6ce,F004,0,ok,ok,ok,ok,na,ok,ok,ok,ok,ok,ok,,"Clean: 'Ohio Prometheus data center campus, with first phase live'."
+G005,datacenter:7d078deeea2862d9,F005,0,ok,ok,ok,ok,unstated,ok,ok,ok,ok,ok,ok,,"Clean on the rubric: '225MW off-grid data center in Zaragoza, Spain'. [country not stored: Spain]"
+G006,datacenter:729fec70e0b76957,F006,0,ok,ok,ok,ok,unstated,ok,ok,ok,ok,ok,ok,,"'Nebius signs on for 50MW at Neom's Oxagon data center': a tenant's share kept as the facility's MW. [stored basis unstated, words say tenant] [country not stored: Saudi Arabia]"
+G007,datacenter:73f5f80add88c1dd,F007,0,ok,ok,ok,ok,na,ok,ok,ok,ok,ok,ok,,"Clean on the rubric: 'data centers in Roubaix, France', 'operational phase'. [country not stored: France]"
+G008,datacenter:54f4f537c619fae2,F008,0,ok,ok,ok,ok,na,ok,ok,ok,ok,ok,ok,,"Clean on the rubric: 'tops out latest data center in Espoo, Finland'. [country not stored: Finland]"
+G009,datacenter:4496cb1283f8d540,F009,0,ok,ok,ok,ok,unstated,ok,ok,ok,ok,ok,ok,,"Clean: '400MW data center eyed at old Navy cyber site in San Diego, California'; no status word."
+G010,datacenter:c81a4a427b3a5ab9,F010,0,ok,ok,missed,ok,na,missed,ok,ok,wrong,ok,ok,power_source missed>ok; timeline ok>wrong,"State and status missed: 'Indiana utility NiSource for planned data center in the state'. Year wrong: planned_year 2028 is the power deal's, 'Will commence in 2028'."
+G011,datacenter:0ab791a1a6aaa28f,F011,0,ok,ok,ok,ok,na,ok,ok,ok,ok,ok,ok,,"Clean: 'Stack files for second building at Lancaster campus, Texas'."
+G012,datacenter:0403e02384dfcae9,F012,0,ok,ok,ok,ok,unstated,ok,ok,ok,ok,ok,ok,,"Clean: 'pivot 18MW site into an AI data center' in 'Youngstown, Ohio'."
+G013,datacenter:853911f874fddca3,F013,0,ok,ok,ok,ok,na,missed,ok,ok,ok,ok,ok,,Status missed: 'GreenSquare launches first phase of data center campus'. [country not stored: Australia]
+G014,datacenter:c0fef225a96cedcb,F014,0,ok,ok,ok,ok,unstated,ok,ok,ok,ok,ok,ok,,"Clean on the rubric: 'Work starts on 64MW facility', 'Mumbai campus, India'. [country not stored: India]"
+G015,datacenter:c0622f16dc1b0ccc,F015,0,missed,ok,ok,ok,na,ok,ok,ok,ok,ok,ok,,"Developers missed: 'Brookfield, NextEra to Build $100 Billion AI Hub'; neither is on the row."
+G016,datacenter:e05f1dd107c9c629,F016,0,ok,ok,ok,ok,unstated,ok,ok,ok,ok,ok,ok,,"Clean: 'Soluna files to build 112MW data center building in Willacy, Texas'."
+G017,datacenter:ddd465e2c1be8ed0,F017,0,ok,ok,ok,ok,unstated,ok,ok,ok,ok,too_low,ok,not_a_facility 1>0; confidence_fit ok>too_low,"One site, read as a facility: 'proposed 6MW data center acquisition', 'Site has the potential to expand'; clean row at 0.5. [country not stored: United States] 'enter US market'."
+G018,datacenter:949ca87047903b5e,F018,0,ok,ok,ok,ok,unstated,missed,ok,ok,missed,ok,ok,status ok>missed,"Status and year missed: 'build-out of Project Matador campus', 'due to be delivered next year'. [stored basis unstated, words say phase] 'first 222MW data center'."
+G019,datacenter:c4f082f57bbb9d30,F019,0,ok,ok,ok,ok,na,ok,ok,ok,ok,too_low,ok,,Clean row at 0.4: 'Scaleway to build AMD-powered AI supercomputer in Sweden'. [country not stored: Sweden]
+G020,datacenter:e4b28514063c5cbf,F020,0,ok,ok,ok,ok,na,ok,ok,ok,ok,ok,ok,,"Clean on the rubric: 'Edge data center will be deployed in Swanbank'. [country not stored: Australia] 'in Queensland, Australia'."
+G021,datacenter:5349407ee728d7cc,F021,0,ok,ok,ok,ok,na,ok,ok,ok,ok,ok,ok,,"Clean on the rubric: 'lease capacity from the ""AI Gigafactory"" in the Port of Rotterdam'. [country not stored: Netherlands]"
+G022,datacenter:e77b0dc99e73f858,F022,0,ok,ok,ok,ok,na,ok,ok,ok,ok,ok,ok,,Clean: 'Cipher extends Barber Lake data center lease commitments'; no place in the words.
+G023,datacenter:57d038e7ec2310fe,F023,0,ok,ok,ok,ok,unstated,ok,ok,ok,ok,ok,ok,,"Clean on the rubric: 'begins work on KIX15 data center in Japan', 'adds 24MW'. [country not stored: Japan]"
+G024,datacenter:916dadc8c67ec730,F024,0,ok,ok,ok,ok,na,ok,ok,ok,ok,ok,ok,status missed>ok,"No status word in 'Yandex's data center in Kaluga has taken a hit', so the empty status is read as right. [country not stored: Russia] 'drone strikes in Russia'."
+G025,datacenter:428e3c2eddd50cb5,F025,0,ok,ok,ok,ok,unstated,ok,ok,ok,ok,ok,ok,,"Clean on the rubric: 'KT Cloud plans 50MW data center project in Incheon, South Korea'. [country not stored: South Korea]"
+G026,datacenter:366940be6097f80c,F026,0,ok,ok,ok,ok,na,ok,ok,ok,ok,ok,ok,,"Clean on the rubric: 'additional $1bn investment in data center campus in Inzai, Japan'. [country not stored: Japan]"
+G027,datacenter:da059f4749c88ed5,F027,0,ok,missed,ok,ok,na,ok,ok,ok,ok,ok,ok,timeline missed>ok,"Township missed: 'Newport Township, Luzerne County, Pennsylvania'; the county alone is stored. The visible words state no year for the facility."
+G028,datacenter:1ebfd6be1b14ae53,F028,0,wrong,ok,ok,ok,na,ok,ok,ok,ok,ok,ok,,"Operator wrong: 'Axe Compute acquires full ownership of AI cluster', 'Duos still owns facility'; the row names Axe Compute for the facility."
+G029,datacenter:50bd11f976fa42bb,F029,0,ok,ok,ok,ok,na,ok,ok,ok,ok,ok,ok,state missed>ok,"Clean: 'acquiring IBM's Almaden Research Center in San Jose'; the words name no state ('Silicon Valley'), so the empty state is read as right."
+G030,datacenter:b76ed77d8278674e,F030,0,ok,ok,ok,ok,unstated,ok,ok,ok,ok,ok,ok,,"Clean on the rubric: '75MW data center in Salo, Finland', 'First phase to go live in 2028'. [country not stored: Finland]"
+G031,datacenter:b05cf8fddf3b6250,F031,0,ok,ok,ok,ok,na,ok,ok,ok,ok,ok,ok,,Clean on the rubric; the row keeps Maine only of 'off remote coastlines in Maine and Alaska'.
+G032,datacenter:8dfbe73ed841949d,F032,0,ok,ok,missed,ok,na,missed,missed,ok,ok,ok,ok,,"State, status and power missed: 'NJ data center polluted for a year', 'DataOne's unpermitted generator fleet'; the row holds the operator only."
+G033,datacenter:0a7df4c78cb7b4d5,F033,0,ok,ok,ok,ok,na,ok,ok,ok,ok,ok,ok,,"Clean on the rubric: 'Castle IT to open new data center in Saint-Omer, France'. [country not stored: France]"
+G034,datacenter:3eafc23ef57016a7,F034,0,ok,ok,ok,ok,na,ok,ok,ok,ok,ok,ok,,"Clean: 'Skybox & Prologis file for fourth data center in Hutto, Texas'."
+G035,datacenter:04a5a4836e54f365,F035,0,ok,ok,ok,ok,na,wrong,ok,ok,ok,ok,ok,,Status wrong: stored under_construction; 'First project planned for power plant at Chiba'. [country not stored: Japan] 'AI infrastructure in Japan'.
+G036,datacenter:c2e3a6ce19bfa103,F036,0,missed,ok,ok,ok,na,missed,ok,ok,ok,ok,ok,,Operator and status missed: 'Balearic Islands launches new data center for critical government systems'; the row holds a city only.
+G037,datacenter:0ae5b4f73b7c8038,F037,0,ok,ok,ok,ok,na,ok,ok,ok,ok,ok,ok,,"Clean: 'Google named as customer for Crusoe's data center campus in Amarillo, Texas'."
+G038,datacenter:a407765d418e25a3,F038,0,ok,ok,ok,ok,unstated,ok,ok,ok,ok,ok,ok,,"Clean on the rubric: 'Goodman withdraws application for 90MW data center campus in Sydney, Australia'. [country not stored: Australia]"
+G039,datacenter:a5ed4d9e781b4826,F039,0,ok,ok,ok,ok,na,ok,ok,ok,ok,too_low,ok,,"Clean row at 0.5: 'Pauses Wyoming Site'; a pause has no word in the status vocabulary, the empty status is read as right."
+G040,datacenter:3be9e39be2dbc5f8,F040,1,ok,ok,ok,ok,na,ok,ok,ok,ok,ok,ok,,"Not one facility: 'Plow $52 Billion Into French Data Centers', 'build up AI data centres in France'; a country, no site."
+G041,datacenter:de8d578a62e29f99,F041,0,ok,ok,ok,ok,na,missed,ok,ok,ok,ok,ok,,Status missed: 'on track to go live in mid-2026'. [country not stored: India] 'biggest India data center'.
+G042,datacenter:a2afc3666d76ae24,F042,0,ok,ok,ok,ok,na,ok,ok,ok,ok,too_low,ok,,Clean row at 0.5: 'Amazon's Chile data center moves ahead'. [country not stored: Chile]
+G043,datacenter:6b427de28446ade0,F043,0,ok,ok,ok,ok,na,ok,ok,ok,ok,too_low,ok,,Clean row at 0.5: 'Compass Pulls Out of Massive Virginia Data Center'.
+G044,datacenter:4c0c586172f3e273,F044,0,ok,ok,ok,ok,na,ok,ok,ok,ok,ok,ok,,Clean on the rubric: 'Microsoft Takes Over Stargate Norway Data Center From OpenAI'. [country not stored: Norway]
+G045,datacenter:d1743a1260aaa8d2,F045,0,ok,ok,ok,ok,na,ok,ok,ok,ok,ok,ok,,Clean: 'Meta Is Transforming Rural Louisiana With a $200 Billion Data Center'; no status word.
+G046,datacenter:56f16afc173e9d7a,F046,0,ok,ok,missed,ok,na,ok,ok,ok,ok,ok,ok,,State missed: 'Microsoft to rent Texas data center dropped by Oracle and OpenAI'.
+G047,datacenter:bc8e743da28f58ba,F047,0,ok,ok,ok,ok,na,ok,ok,ok,ok,ok,ok,,Clean: 'Amazon plans $12 billion Louisiana data center buildout'.
+G048,datacenter:cc25623c00096b26,F048,1,ok,ok,ok,ok,na,ok,ok,ok,ok,ok,ok,not_a_facility 0>1,"Not one facility: 'WEC Energy boosts spending by $1 billion as Microsoft data centers expand in Wisconsin'; several sites of a state, none named."
+G049,datacenter:a7e4f5df9b75bf92,F049,0,ok,ok,ok,ok,unstated,missed,ok,ok,ok,ok,ok,,Status missed: 'to invest $11 billion in 2.5 GW data centre park in Maharashtra'. [country not stored: India] 'India's Lodha Developers'.
+G050,datacenter:6f8f93eaa753b05b,F050,0,wrong,ok,ok,ok,na,ok,ok,ok,ok,ok,ok,,Operator wrong: 'TikTok owner weighs data center project in Brazil'; the row names TikTok. [country not stored: Brazil]
+G051,datacenter:9ef88b4f9ec36b87,F051,0,ok,ok,ok,ok,na,wrong,ok,ok,ok,ok,ok,,Status wrong: stored announced on a Memphis row whose site 'increased Tennessee gas turbines'; the plan is the 'Mississippi data center'. [two places folded]
+G052,datacenter:4d01260b8a7464ae,F052,0,ok,ok,ok,ok,na,ok,ok,ok,ok,too_low,ok,,"One site, read as a facility: 'Huge AI Data Center Planned for Pennsylvania Coal Plant Site'; a state only, clean row at 0.5."
+G053,datacenter:e6f907340e138ce4,F053,0,ok,ok,ok,ok,na,wrong,ok,ok,ok,ok,ok,not_a_facility 1>0,Status wrong: stored cancelled from 'OpenAI halts Stargate UK data centre project' on a row with 'First Stargate Site' and 'Stargate Sites'. [two places folded]
+G054,datacenter:b949143df40beb95,F054,0,ok,ok,ok,ok,na,missed,ok,ok,ok,ok,ok,status ok>missed; confidence_fit too_low>ok,"Status missed: 'SoftBank, OpenAI to build AI data centre in Japan'. [country not stored: Japan]"
+G055,datacenter:d7911a69f8c6388b,F055,1,ok,ok,missed,ok,na,ok,ok,ok,ok,ok,ok,,Not said to be a data center: 'Super Micro to Build Third California Campus'; California is not stored either.
+G056,datacenter:780428960f26c20e,F056,0,ok,ok,ok,ok,na,missed,ok,ok,ok,ok,ok,,Status missed: 'Launches Infrastructure Region in Mexico'; the same row holds 'UAE data center struck by objects'. [two places folded] [country not stored: Mexico and UAE]
+G057,datacenter:662010be3993e035,F057,1,ok,ok,ok,ok,na,ok,ok,ok,ok,ok,ok,,"Not a facility: 'TeraWulf jumps on $19 billion data center lease deal with Anthropic'; a lease, no site or place."
+G058,datacenter:39fbfb544bc7079e,F058,0,ok,ok,ok,ok,na,ok,ok,ok,ok,ok,ok,,Clean: 'QTS terminates Digital Gateway data center project in Virginia'.
+G059,datacenter:f3209ce78e32b9a7,F059,0,ok,ok,ok,ok,na,missed,ok,ok,ok,ok,ok,,Status missed: 'Vultr to Build $1 Billion Chip Cluster in Ohio for AI'.
+G060,datacenter:25dcf2257226bef9,F060,0,ok,ok,ok,ok,na,ok,ok,ok,ok,ok,ok,,"Clean: 'submitted a right-of-way application for a data center project on federal lands in Idaho', 'Gas-Powered', 'Ada County, Idaho'."

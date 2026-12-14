@@ -1,0 +1,107 @@
+n,event_id,present_today,not_a_deal,party,kind,kind_ok,mw,mwh,usd,price,term,status,ai_power,place,confidence_fit,changed_since,note
+D001,deal:35a62f0ede4aa8ea,yes,0,ok,project_finance,0,ok,ok,wrong,ok,ok,missed,ok,ok,ok,kind_ok;usd;status,kind other: 'to serve as credit backstop for TeraWulf data center' is finance for a named asset (fields.other_of). usd 19bn is the lease's: 'contracted to Anthropic under $19bn deal'. 'to serve' not stored as status. [reader's call on the same stored value: kind_ok; usd; status]
+D002,deal:659b6089d572ed2c,yes,0,ok,fuel_supply,1,ok,ok,ok,ok,ok,ok,ok,ok,ok,place,Clean: 'signed an 11-year LNG supply agreement with AxDo'. country Bahamas is stored today ('Bahamas LNG hub'); the 6 November read graded place missed. Cause not traced: the row's extracted_at is the run the audit read.
+D003,deal:567b55ed4ac03562,yes,0,ok,m_and_a,1,ok,ok,ok,ok,ok,ok,ok,ok,ok,,Clean: '892-MW Acquisition'; seller and place not named in the story.
+D004,deal:b66945982ccee061,yes,0,ok,compute_capacity,1,ok,ok,ok,ok,ok,ok,wrong,ok,too_low,,ai_power False with a datacenter operator and a neocloud as parties: 'STTGDC to host Neysa GPUs at data center'; clear deal at 0.5. mw 22 is in no held story (its second story is not in news_stories): not checkable.
+D005,deal:339c7169038b8512,yes,0,ok,vocabulary_gap,0,ok,ok,ok,ok,ok,ok,ok,ok,ok,,"No kind for a pipeline order, stored other: '$580 million US gas pipeline order'. ai_power True kept as the load: 'tied to data centre buildout'. Buyer not named."
+D006,deal:2eafe13b10e3f733,yes,0,ok,smr,1,ok,ok,ok,ok,ok,ok,ok,missed,ok,,country empty: 'planned UK BWRX-300 fleet'. kind smr from 'BWRX-300'; signed is 'signed a letter of intent'.
+D007,deal:1484d8a08b093107,yes,0,ok,compute_capacity,1,ok,ok,ok,ok,ok,ok,ok,ok,ok,,"Clean: 'lease capacity to Applied spin-out ChronoScale', '50MW data center in Texas'; kind compute_capacity."
+D008,deal:318c513fd0f4fe8d,yes,0,ok,capital,1,ok,ok,ok,ok,ok,ok,ok,ok,ok,,Fund raise counted a deal as on 6 November: 'Raises $2.5B for Energy Fund'; investors not named.
+D009,deal:db4eb1a261d42d37,yes,0,ok,capital,1,ok,ok,ok,ok,ok,ok,ok,ok,ok,,Fund close counted a deal as on 6 November: '$8.7 Billion Final Close'.
+D010,deal:d6eda0ffd6db76cd,yes,0,ok,smr,1,ok,ok,ok,ok,ok,ok,wrong,ok,ok,,ai_power False with Amazon a party: 'Amazon would purchase the power under a long-term contract'.
+D011,deal:69803a9d2dbc9ab3,yes,0,ok,capital,1,ok,ok,ok,ok,ok,ok,ok,ok,ok,,"Clean: '$173-million term loan facility', '135 MW across six states'; the lenders are stored as buyer."
+D012,deal:f30f7dba7d3e8203,yes,0,ok,nuclear_restart_uprate,1,ok,ok,ok,ok,ok,ok,ok,ok,ok,,Clean: 'Fund Billions in Illinois Nuclear Upgrades in Exchange for Future Power'; kind nuclear_restart_uprate; seller not named.
+D013,deal:949ca87047903b5e,yes,0,ok,project_finance,0,ok,ok,ok,ok,ok,ok,ok,ok,ok,kind_ok,kind other: 'sign credit support deal for build-out of Project Matador campus' is finance for a named asset (fields.other_of). '222MW' stored. [reader's call on the same stored value: kind_ok]
+D014,deal:a31f8b9fdfd9c540,yes,0,ok,other,1,ok,ok,ok,ok,ok,ok,ok,ok,ok,,"'Mainspring, AEP Strike Deal to Bring Power Online Faster': kind and roles not stated, other acceptable."
+D015,deal:b3005daccd02ba9b,yes,0,ok,capital,1,ok,ok,ok,ok,ok,ok,ok,missed,ok,,country empty: 'funding for Malaysia expansion'.
+D016,deal:feca51575e39c1a3,yes,0,ok,capital,1,ok,ok,ok,ok,ok,ok,ok,ok,ok,,'extends $1.6 billion IPO'; an IPO counted a deal as on 6 November.
+D017,deal:39135f920162d9c0,yes,0,ok,m_and_a,1,ok,ok,ok,ok,ok,ok,ok,missed,ok,,country empty: 'select Indonesian assets'.
+D018,deal:2f48b82f84ab121d,yes,0,ok,storage,1,ok,ok,ok,ok,ok,ok,ok,ok,ok,,"Clean: '509 MW solar-plus-storage project', 'long-term corporate power purchase agreement' with Tesla; kind storage by the vocabulary's order."
+D019,deal:2663cbb6f04644cc,yes,0,ok,m_and_a,1,ok,ok,missed,ok,ok,ok,ok,ok,ok,,dollars empty: 'Sold for About $1 Billion'. The flag 'headline: USD 1 billion; record: none' is on the row since; the value is not.
+D020,deal:1c72f10bdf69e42c,yes,0,ok,m_and_a,1,ok,ok,ok,ok,ok,ok,ok,ok,ok,kind_ok,"Clean now: kind m_and_a is stored beside deal_type other: 'Chevron Exits Hess Midstream', 'swap transaction'."
+D021,deal:a2aca5279840a842,yes,0,ok,gas_buildout,0,ok,ok,ok,ok,ok,missed,ok,ok,ok,,"kind ppa: 'Big Step Toward Hyperscaler PPA', 'locked in about 1,200 MW of natural gas-fired generation equipment' is a gas buildout, not yet a PPA; 'locked in' not stored as status."
+D022,deal:468cbffc921e97d3,yes,1,na,other,1,ok,ok,ok,ok,ok,ok,ok,ok,ok,,"A plan, not a deal: 'Black Hills plans $1.8 billion investment to power Google's data center'."
+D023,deal:36ca228d7079e592,yes,0,ok,storage,1,missed,ok,ok,ok,ok,ok,ok,missed,ok,,mw empty: 'adding 181MWdc of solar'; country empty: 'hybrid PPAs in Spain'.
+D024,deal:70bf30d372e1d674,yes,0,ok,nuclear_restart_uprate,0,ok,ok,ok,ok,ok,ok,ok,missed,ok,kind_ok,state PA only: 'its Davis-Besse and Perry plants in Ohio'. kind capital (new column): 'to finance uprates and modernization' at named plants is nuclear_restart_uprate by the vocabulary's order.
+D025,deal:7c912391555cd43f,yes,0,ok,other,1,ok,ok,ok,ok,ok,ok,ok,ok,ok,,'signed two strategic agreements' for 'Venezuela's energy infrastructure'; counterparty not named.
+D026,deal:a2a154f028c25154,yes,0,incomplete,m_and_a,1,ok,ok,ok,ok,ok,missed,ok,ok,ok,,seller empty: 'Acquisition of EnCap Delaware Basin Assets'; 'Seals Acquisition' not stored as status.
+D027,deal:5d7dd292d411fe86,yes,0,ok,capital,1,ok,ok,ok,ok,ok,ok,ok,ok,ok,,"'Broadcom to lend Anthropic up to $42 billion'; later stories say '$63 Billion Deal'. The borrower is stored as buyer, against the extractor's rule (the lender is the buyer); not counted, as on 6 November."
+D028,deal:c1cb6c30a633082c,yes,0,ok,capital,1,ok,ok,ok,ok,ok,ok,ok,ok,ok,,Clean: 'Eni and Ares completed a transaction to inject new capital'.
+D029,deal:4084febc595fa579,yes,0,ok,m_and_a,1,ok,ok,ok,ok,ok,ok,ok,missed,ok,,country empty: 'BP's Indonesian offshore blocks'.
+D030,deal:0645c551b80339d4,yes,0,ok,gas_buildout,0,ok,ok,ok,ok,ok,missed,ok,ok,ok,,kind other: '1.7-GW Mobile Gas Power Deal' is gas_buildout in today's vocabulary; 'Strike' not stored as status.
+D031,deal:3c1f461ac1000983,yes,0,ok,other,1,ok,ok,missed,ok,ok,ok,ok,missed,ok,,dollars empty: 'GBP3.6 billion (USD4.8 billion)'; country empty: 'UK's Sellafield site'; partners not named.
+D032,deal:f2dc6da3fa975d52,yes,0,ok,fuel_supply,1,ok,ok,ok,ok,missed,ok,ok,ok,ok,,term_years empty: '22-Year LNG Contract to Supply Petrobras'.
+D033,deal:0fd206cfe66ac078,yes,0,ok,other,1,ok,ok,ok,ok,ok,ok,ok,ok,ok,,"FEED award, other acceptable: 'awarded the front-end engineering design (FEED) contract'."
+D034,deal:774c0e53e6d1cb12,yes,0,ok,offtake,1,ok,ok,ok,ok,ok,ok,ok,ok,ok,,"Fiber supply, offtake acceptable as on 6 November: 'Agreement With Corning for Optical Fiber'."
+D035,deal:22b0579a1e248432,yes,1,na,other,1,ok,ok,ok,ok,ok,ok,ok,ok,ok,,"A pledge, no counterparty: 'SoftBank pledges', 'to Plow $52 Billion Into French Data Centers'."
+D036,deal:0f9355edf142b244,yes,0,ok,capital,1,ok,ok,ok,ok,ok,missed,ok,missed,ok,,"status empty: 'After €4.5 Billion Capital Raise' (a sum in euros, so empty dollars is right); country empty: 'Greece's PPC'."
+D037,deal:c65b59169f156a81,yes,0,ok,m_and_a,1,ok,ok,ok,ok,ok,ok,wrong,missed,ok,,ai_power True with no AI party: 'as AI demand booms'; country empty: 'form biggest US power company'.
+D038,deal:aa2e02e91c72a746,yes,0,wrong,behind_the_meter,1,ok,ok,ok,ok,ok,ok,ok,ok,ok,party,"Blackstone in other_parties is a backer, not a party: 'Blackstone-Backed VoltaGrid Secures $1B Investment'; the investor is not named. kind behind_the_meter from the investment's purpose. [reader's call on the same stored value: party]"
+D039,deal:76c5707d996203e0,yes,0,wrong,other,1,ok,ok,ok,ok,ok,ok,ok,ok,ok,party,"Infratil in other_parties is a shareholder, not a party: 'Infratil Shares Surge as CDC Signs Monster Data Center Deal'; counterparty not named. [reader's call on the same stored value: party]"
+D040,deal:d95b872e9057aff4,yes,0,unnamed,capital,1,ok,ok,ok,ok,ok,ok,ok,ok,ok,,buyer is a description: 'Investors push for higher yield'; the issuer is not named.
+D041,deal:56515d0b03437e3a,yes,0,unnamed,compute_capacity,1,ok,ok,ok,ok,ok,ok,ok,ok,ok,,buyer is a description: 'lease with US hyperscaler'.
+D042,deal:b7d98d30694db89a,yes,0,ok,m_and_a,1,ok,ok,ok,ok,ok,ok,wrong,ok,ok,,ai_power False with AirTrunk the buyer (a name on fields.AI_PARTIES): 'AirTrunk to Acquire Lumina CloudInfra'.
+D043,deal:8de0945a262e0ec4,yes,0,ok,ppa,1,ok,ok,ok,ok,ok,ok,ok,ok,ok,,Clean: 'NiSource signs long-term power deal with Alphabet'; no term number.
+D044,deal:876d7eaaaa7c3e3e,yes,0,ok,compute_capacity,1,ok,ok,ok,ok,ok,ok,ok,ok,ok,kind_ok,Clean now: kind compute_capacity is stored beside deal_type offtake: 'Anthropic Agrees to Rent CoreWeave AI Capacity'.
+D045,deal:874509dccbc2cc33,yes,0,ok,ppa,0,ok,ok,wrong,ok,ok,ok,ok,ok,ok,kind_ok;usd,"kind gas_buildout (new column) rests on technology gas, a word no held story has: 'sign exclusive deal for power supply'. usd 7bn is the plant's: 'Over $7 Billion Texas Power Plant' (fields.sum_of_other's case). [reader's call on the same stored value: usd]"
+D046,deal:d1743a1260aaa8d2,yes,0,wrong,other,1,ok,ok,ok,ok,ok,ok,ok,ok,ok,,Meta pays and is stored as seller: 'Meta Agrees to Fund Local Energy Infrastructure'.
+D047,deal:2339b303a618a9ae,yes,0,ok,gas_buildout,1,missed,ok,ok,ok,ok,ok,ok,ok,ok,,"mw empty: 'Develop Half-GW, Gas-Fired Permian Power Plant'; kind gas_buildout."
+D048,deal:ed8521af85c8a52c,yes,1,na,capital,1,ok,ok,ok,ok,ok,ok,ok,ok,ok,,"A seeking, not done: 'DayOne Seeks to Boost Loan to Record $7 Billion'."
+D049,deal:c8852887c03f87d5,yes,0,ok,capital,1,ok,ok,ok,ok,ok,ok,ok,ok,ok,,Clean: 'Nvidia to invest $2 billion in neocloud Nebius'.
+D050,deal:83bde9a08b36147b,yes,0,ok,compute_capacity,1,ok,ok,ok,ok,ok,ok,ok,ok,ok,,Clean: 'Oracle and OpenAI scrap deal'; cancelled; kind compute_capacity.
+D051,deal:f2f22cf152918e6c,yes,0,ok,capital,1,ok,ok,ok,ok,ok,missed,ok,ok,ok,,"status and stage empty: 'MARA, Starwood Partner to Develop AI Data Centers'."
+D052,deal:77a5c76011035157,yes,0,ok,ppa,1,ok,ok,ok,ok,ok,ok,ok,ok,ok,,Clean: 'signs 20-year power supply deal with Google'.
+D053,deal:ea05c1c8dcb87843,yes,0,ok,compute_capacity,1,ok,ok,wrong,ok,ok,ok,ok,ok,ok,usd,"usd 3.8bn is the funding's, not the lease's: 'Funded by $3.8 Billion of Junk Bonds' (fields.sum_of_other's case); lessor not named. [reader's call on the same stored value: usd]"
+D054,deal:5ac7930b22b1601a,yes,0,unnamed,capital,1,ok,ok,ok,ok,ok,ok,ok,ok,too_high,,seller is a description: 'Fusion Startup Raises $450 Million'; confidence 0.75 with no party named.
+D055,deal:372f82090712a843,yes,1,na,other,0,ok,ok,ok,ok,ok,ok,ok,missed,ok,,"A project one party leads, no counterparty: 'G42 Leads $1 Billion Data Center Project in Vietnam' (fields.project_led's case); country empty."
+D056,deal:c0a548cc4173a58a,yes,0,ok,capital,1,ok,ok,ok,ok,ok,ok,ok,ok,ok,,"'in talks to raise $40bn in investments from Nvidia, Amazon and Microsoft': matches; rumored."
+D057,deal:1d226768a5a645a4,yes,0,ok,capital,1,ok,ok,ok,ok,ok,ok,wrong,missed,ok,,ai_power True on a motive: 'leaning on data center boom'; country empty: 'US IPO'.
+D058,deal:2be28a4ee81ce815,yes,0,ok,m_and_a,1,ok,ok,ok,ok,ok,missed,ok,missed,ok,,"'to Buy' not stored as status; state and country empty: 'US Shale Gas', 'Texas, Louisiana'; stories differ ('$7.2 Billion', '$5.2 Billion')."
+D059,deal:7096cc91f56fe7fc,yes,0,ok,compute_capacity,1,ok,ok,ok,ok,ok,missed,ok,ok,ok,kind_ok,'Forges' not stored as status. kind compute_capacity is now stored beside deal_type offtake: 'Computing Partnership With Cerebras'.
+D060,deal:4d9ab573daa7963d,yes,0,ok,project_finance,1,ok,ok,ok,ok,ok,ok,ok,ok,ok,,'Apollo Backs ... with $3.5 Billion Capital Solution': matches.
+D061,deal:f4b919aa13c5aa8c,yes,0,ok,other,1,ok,ok,ok,ok,ok,ok,ok,ok,ok,,"ONEOK and MPLX in other_parties, 'Deal Dominates Permian NGL Race': kind not stated, other acceptable."
+D062,deal:0046c6c22995488c,yes,0,ok,m_and_a,1,ok,ok,ok,ok,ok,ok,ok,ok,ok,,'Woodside Divests Greater Angostura Assets to Perenco for $206MM': matches.
+D063,deal:722119ed198f0d55,yes,0,ok,capital,1,ok,ok,ok,ok,ok,ok,ok,ok,ok,,'ADQ partners with ECP for $25 billion-plus data centre energy projects': matches.
+D064,deal:9069ed9b05cd16b0,yes,0,ok,other,0,ok,ok,ok,ok,ok,ok,ok,ok,ok,,kind offtake: 'CoreWeave inks $11.9 billion contract with OpenAI' names no energy product; the compute rule (fields.KIND_WORDS) needs a word this headline lacks.
+D065,deal:a8b9ac3dfab79eec,yes,1,na,behind_the_meter,1,ok,ok,ok,ok,ok,ok,ok,ok,ok,,Talks with one party named: 'Diamondback in Talks to Build Permian NatGas Power for Data Centers' (fields.one_party_talks's case).
+D066,deal:ad1f71bb7cc60e26,yes,1,na,capital,1,missed,ok,ok,ok,ok,ok,ok,ok,ok,,"Two governments, not a deal: 'France, UAE agree to develop 1 gigawatt AI data centre'; mw empty, flagged since ('headline: 1000 MW; record: none')."
+D067,deal:4dc4fc5e8e77c99f,yes,0,ok,m_and_a,1,ok,ok,ok,ok,ok,ok,ok,ok,ok,,'Eversource to sell water supply unit in $2.4 billion deal': buyer not named in the story.
+D068,deal:41be1c6151ef2b3c,yes,0,ok,m_and_a,1,ok,ok,ok,ok,ok,ok,ok,missed,ok,,"country empty: 'blockbuster $16.4 billion US power deal'; stories differ ('$16.4 billion', '$27bn')."
+D069,deal:a5afffa17eb98c67,yes,0,ok,ppa,1,ok,ok,wrong,ok,ok,missed,ok,ok,ok,,usd 15bn is the investment's: 'to invest $15 billion in AI infrastructure and buy nuclear power in Finland'; 'to invest ... and buy' not stored as status; seller not named.
+D070,deal:c0b604a7c446e7f8,yes,0,wrong,compute_capacity,1,ok,ok,ok,ok,ok,ok,ok,ok,ok,kind_ok,"Nvidia in other_parties is a backer, not a party: 'Nvidia-backed Firmus signs deal with OpenAI'. kind compute_capacity is now stored beside deal_type offtake: 'data centre capacity'."
+D071,deal:db835cd9b54140ca,yes,0,ok,capital,1,ok,ok,wrong,ok,ok,ok,ok,ok,ok,,"usd 2.4bn is the valuation: 'valued at $2.4 billion'; flagged since ('headline: USD 10 billion; record: USD 2.4 billion'), the value unchanged."
+D072,deal:afae3b463fc52410,yes,0,ok,m_and_a,1,ok,ok,ok,ok,ok,ok,ok,ok,ok,,'Williams Closes $5.5B Momentum Deal': matches.
+D073,deal:43f84d02835d83c3,yes,0,ok,m_and_a,1,ok,ok,ok,ok,ok,ok,ok,ok,ok,,'Prysmian strikes $3.8 billion deal to buy Atkore in US electrical push': matches.
+D074,deal:662010be3993e035,yes,0,ok,compute_capacity,1,ok,ok,ok,ok,ok,ok,ok,ok,ok,,'$19 billion data center lease deal with Anthropic': matches; kind compute_capacity.
+D075,deal:a2b96d77aeeae5b6,yes,1,na,gas_buildout,1,ok,ok,ok,ok,ok,ok,ok,ok,ok,kind_ok,One party's investment decision: 'Pembina approves Alberta power project tied to major data center development'; kind gas_buildout is now stored ('Gas-Fired Data Center Project').
+D076,deal:19e7207b672ee8c2,yes,0,ok,m_and_a,1,ok,ok,ok,ok,ok,missed,ok,ok,ok,,status and stage empty: 'EDF to Sell North America Renewables to KKR'.
+D077,deal:48a6a74d68d4b404,yes,1,na,m_and_a,1,ok,ok,ok,ok,ok,unsupported,ok,ok,ok,,"A permission, no buyer or sale: 'Putin Allows TotalEnergies to Sell 10% Stake'; status announced has no words under it."
+D078,deal:8a945483b276e549,yes,0,ok,m_and_a,1,ok,ok,ok,ok,ok,missed,ok,ok,ok,,status and stage empty: 'Weatherford To Scoop Up NCS Multistage'.
+D079,deal:035188a3c9494648,yes,0,ok,fuel_supply,1,ok,ok,ok,ok,ok,ok,ok,ok,ok,,'INEOS signs LNG supply agreement with Marubeni Corporation': matches.
+D080,deal:6f5bdc9189887384,yes,0,ok,nuclear_restart_uprate,0,ok,ok,ok,ok,ok,ok,ok,ok,too_low,kind_ok,"kind capital (new column): 'May Restart Abandoned US Nuclear Project' is nuclear_restart_uprate by session 2258's rule, which the stored row never passed. Clear deal at 0.4: 'to form joint venture for nuclear power'."
+D081,deal:2dc34cc98d67cedf,yes,0,ok,project_finance,1,ok,ok,ok,ok,ok,missed,ok,ok,ok,,"status and stage empty: 'Meta picks Morgan Stanley, JPMorgan ... source says'."
+D082,deal:b8dc662702316f9c,yes,0,unnamed,fuel_supply,1,ok,ok,ok,ok,ok,ok,ok,ok,ok,,"parties are countries, the buying refiner is not named: 'India makes first Iranian oil buy'."
+D083,deal:894a59a0280447cd,yes,0,ok,offtake,1,ok,ok,ok,ok,ok,ok,ok,ok,ok,,'Nth Cycle signs $1.1 billion lithium offtake deal with Trafigura': matches.
+D084,deal:797386660b4bb23c,yes,0,ok,m_and_a,1,ok,ok,ok,ok,ok,ok,ok,ok,ok,,'Shell to offload Jiffy Lube to Monomoy Capital for $1.3 billion': matches.
+D085,deal:d15fd09aa175af10,yes,1,na,m_and_a,0,ok,ok,ok,ok,ok,ok,ok,ok,ok,not_a_deal;party,"A seeking with one party named, as D048 and D094: 'LS Power power looks to raise $2.1 billion stake sale in NRG Energy'. kind capital for a stake sale (m_and_a). [reader's call on the same stored value: not_a_deal]"
+D086,deal:0213fdd16caee260,yes,1,na,other,1,ok,ok,ok,ok,ok,ok,ok,ok,ok,,A pledge by one party: 'Amazon Pledges Nearly $40 Billion to Expand AI Data-Center Infrastructure in Spain'.
+D087,deal:91e61d016dbfc5df,yes,0,ok,fuel_supply,1,ok,ok,ok,ok,ok,ok,ok,ok,ok,,'Supply LNG for 27 Years to Japan's Jera': matches.
+D088,deal:dbcf0c27dd38d652,yes,0,unnamed,fuel_supply,1,ok,ok,ok,ok,ok,missed,ok,ok,ok,,"seller is a description, buyer a country: 'Greek joint venture will supply US LNG to Ukraine'; 'will supply' not stored as status."
+D089,deal:2d5cf81691f0f1bf,yes,0,ok,m_and_a,1,ok,ok,ok,ok,ok,ok,ok,ok,ok,,'Devon Energy to Buy Coterra for $21.5 Billion' (Bloomberg '$21.4 Billion'): matches.
+D090,deal:8fcd26786e2ea4b9,yes,1,na,capital,1,ok,ok,ok,ok,ok,ok,ok,ok,ok,,"A possibility, no investor named: 'Orano May Seek Investors for $5 Billion Nuclear-Fuel Plant in US'."
+D091,deal:5a1cc0f3babd4c0d,yes,0,ok,m_and_a,1,ok,ok,ok,ok,ok,ok,wrong,missed,ok,,"ai_power True on a motive: 'to Deepen AI Bet'; country empty: 'US Gas-Power Fleet'; stories differ ('$4 Billion', '$4.7 billion')."
+D092,deal:6dda720d7b302872,yes,0,wrong,m_and_a,1,ok,ok,ok,ok,ok,missed,ok,ok,ok,,"Vital in other_parties is another deal, not a party: 'Ahead of Closing Vital Deal'; 'Sells' not stored as status; buyer not named."
+D093,deal:ae1826a4c606119d,yes,0,unnamed,capital,1,ok,ok,ok,ok,ok,ok,ok,ok,ok,,buyer is a description: 'Mozambique LNG partners to provide additional equity'.
+D094,deal:7e51c91e399619ae,yes,1,na,capital,1,ok,ok,ok,wrong,ok,ok,ok,ok,ok,,"A seeking: 'Energy Transfer seeks 80% equity selldown'; 80 with unit % is still stored as a price (price_value, price_unit)."
+D095,deal:911cb2d401b35ff1,yes,0,ok,compute_capacity,1,ok,ok,ok,ok,ok,ok,ok,ok,too_low,,"Clear deal at 0.55: 'Deutsche Telekom, Nvidia to launch $1.2 billion AI cloud'; kind compute_capacity is now stored."
+D096,deal:940dcbc91554a2e0,yes,0,ok,capital,1,ok,ok,ok,ok,ok,ok,ok,ok,ok,,'Eni Inks Deal With Malaysia's Petronas on New Oil-And-Gas Venture': matches; country Malaysia is the party's home.
+D097,deal:320000c88b81ec0a,yes,0,ok,compute_capacity,1,ok,ok,ok,ok,ok,ok,ok,ok,ok,kind_ok,"Clean now: kind compute_capacity is stored beside deal_type offtake: 'OpenAI, Amazon Sign $38 Billion Cloud Deal'."
+D098,deal:aaef977aa062d939,yes,0,ok,m_and_a,1,ok,ok,ok,ok,ok,ok,ok,ok,ok,,'Chart Industries backs sale to Baker Hughes for $13.6 billion': matches.
+D099,deal:5da707b261f42509,yes,0,ok,m_and_a,1,ok,ok,ok,ok,ok,ok,ok,ok,ok,,'Citadel in Talks to Buy Haynesville Assets from Comstock': matches; rumored.
+D100,deal:ba60780d44728a0e,yes,0,ok,capital,1,ok,ok,ok,ok,ok,ok,ok,missed,ok,party;kind_ok,"country empty: 'US government takes 5% stakes in Lithium Americas'. kind capital is now stored beside deal_type joint_venture (an equity stake). The buyer is the US government itself, a named party to this reader. [reader's call on the same stored value: party]"
+D101,deal:255dfb5da45c1c07,yes,0,ok,capital,1,ok,ok,ok,ok,ok,ok,ok,ok,ok,,'Meridiam Raises $1.8 Billion': matches; a fund raise counted a deal as on 6 November.
+D102,deal:ed9baf8b84b589a8,yes,1,na,other,0,ok,ok,ok,ok,ok,ok,ok,ok,ok,,"A project phase by its partners, no transaction: 'Launch New Phase of Azerbaijan Gas Project'."
+D103,deal:d82a30b9bbde4034,yes,0,wrong,m_and_a,1,ok,ok,ok,ok,ok,missed,ok,missed,ok,,DNO in other_parties is a rival bidder: 'outbidding Norway's DNO'; 'raises Capricorn offer' not stored as status; country empty: 'Egypt entry'.
+D104,deal:afe40d045b8ea74b,yes,0,ok,m_and_a,1,ok,ok,ok,ok,ok,ok,ok,ok,ok,,'Eaton signs agreement to acquire COL Group': matches.
+D105,deal:5453b24bfaa3651a,yes,0,ok,m_and_a,1,ok,ok,ok,ok,ok,ok,ok,ok,ok,,"'signed an agreement to acquire 100% of Aquila Clean Energy APAC': matches; ESR is 'focused on logistics real estate and data centres', ai_power False kept as borderline."
+D106,deal:ed28bf483b54a211,yes,0,ok,capital,1,ok,ok,ok,ok,ok,ok,ok,ok,ok,,"'binding term sheet signed', 'up to $100 million' for Hermes 2: matches."

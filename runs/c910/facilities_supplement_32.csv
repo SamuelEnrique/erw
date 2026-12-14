@@ -1,0 +1,33 @@
+n,entity_id,first_story_at,extracted_at,read,not_a_facility,operator,site,state,mw,mw_basis,status,power_source,utility,timeline,confidence_fit,join,note
+X01,datacenter:ccee36dbcff2c052,2026-11-13,2026-11-13,0,0,ok,ok,ok,ok,na,ok,ok,ok,ok,ok,ok,Not read: the story is not in today's news_stories.csv; evidence 'Syntys breaks ground on 20MW data center in Qatar'.
+X02,datacenter:7e462145c3a432bd,2026-11-13,2026-11-13,0,0,ok,ok,ok,ok,na,ok,ok,ok,ok,ok,ok,"Not read: the story is not in today's news_stories.csv; evidence 'Insite DC files for four-building data center campus outside Melbourne, Australia'."
+X03,datacenter:a75de68773052d1d,2026-11-12,2026-11-12,1,0,ok,ok,ok,ok,na,ok,ok,ok,ok,ok,ok,Clean: 'Forest County Potawatomi Community seeks to expand Milwaukee data center'.
+X04,datacenter:af78bcc4b4dab67b,2026-11-12,2026-11-12,1,0,ok,ok,ok,ok,unstated,ok,ok,ok,ok,ok,ok,"Clean: 'CDC files to develop 1.4GW data center campus in Kemps Creek, Australia'; stored basis total by the vocabulary's 'a campus of N GW'."
+X05,datacenter:09a9756452f88df8,2026-11-12,2026-11-12,1,0,ok,ok,ok,ok,na,ok,ok,ok,ok,ok,ok,"Clean: 'Developers propose ""inference point facility"" in Swansea, Massachusetts'."
+X06,datacenter:6c646a4899168a52,2026-11-11,2026-11-12,1,0,ok,ok,ok,ok,na,ok,ok,ok,ok,too_low,ok,Clean row at 0.5: 'geothermal power in Utah ... for a proposed campus'; the 396 MW of power is rightly not the facility's MW.
+X07,datacenter:b3b53e1b2c5a5bda,2026-11-05,2026-11-12,1,0,ok,ok,ok,ok,na,ok,ok,ok,ok,ok,ok,Clean: 'Z Squared Advances Debt-Free Arkansas AI Campus'.
+X08,datacenter:8f4e8707dfaf4c65,2026-10-30,2026-11-12,1,0,ok,ok,ok,ok,na,ok,ok,wrong,ok,ok,ok,"Utility wrong: 'inks MoU with Blue Whale Energy to explore feasibility of a distributed virtual power plant'; a study partner, not a supplier."
+X09,datacenter:5718597a7424d507,2026-10-30,2026-11-12,1,0,ok,ok,ok,ok,unstated,ok,ok,ok,ok,ok,ok,"Clean: 'L&T breaks ground on second Chennai data center', '52MW facility to support firm's cloud unit, Vyoma'."
+X10,datacenter:158a9443dc85bc55,2026-10-30,2026-11-12,1,0,ok,missed,ok,ok,na,ok,ok,ok,ok,ok,ok,Site missed: 'Hyundai to develop data center in Saemangeum'; the row has the country only.
+X11,datacenter:8c47599d9b3da79d,2026-10-29,2026-11-12,1,0,ok,ok,ok,ok,unstated,ok,ok,ok,ok,ok,ok,"Clean: '700MW data center project proposed outside Lansing, Michigan'."
+X12,datacenter:5de57afe9f05d140,2026-10-29,2026-11-12,1,0,ok,ok,ok,ok,unstated,ok,ok,ok,ok,ok,ok,"Clean: 'OneQode leases 14MW from AdaniConneX in India'; stored basis tenant, as the words say."
+X13,datacenter:c50390d1dfa39337,2026-10-29,2026-11-12,1,0,ok,ok,ok,ok,na,wrong,ok,ok,ok,ok,ok,"Status wrong: stored cancelled; 'Quantum DC cancels Australian data center community meeting', the meeting and not the project."
+X14,datacenter:a52da935acb03d88,2026-10-29,2026-11-12,1,0,ok,ok,ok,ok,total,ok,ok,ok,ok,ok,ok,Clean: 'contracted large loads ... a 10.4-GW data center in Ohio being developed by SB Energy'.
+X15,datacenter:0b769e9a81932dac,2026-10-29,2026-11-12,1,0,ok,ok,ok,wrong,unstated,ok,ok,ok,ok,ok,ok,MW doubtful: 'reserved combined cycle turbines for a 1.2-GW data center-focused project in West Virginia' reads as the generation project's size.
+X16,datacenter:60a8ada26e0bc7a1,2026-10-29,2026-11-12,1,0,ok,missed,ok,ok,unstated,ok,ok,ok,ok,ok,ok,"Site missed: 'Docklands office campus in UK', 'next to existing London campus'; the row has the country only."
+X17,datacenter:a8782d169cef8b82,2026-10-29,2026-11-12,1,0,ok,ok,ok,ok,na,ok,ok,ok,ok,ok,ok,Clean: 'Volta acquires Reynolds House data center site in Manchester'.
+X18,datacenter:e92a5fd4db9f390e,2026-10-28,2026-11-12,1,0,ok,ok,ok,ok,na,ok,ok,ok,ok,too_low,ok,Clean row at 0.5: 'Banks Shelve Bond Sale for Anthropic-Tied Texas Data Center'; the operator is read from 'Anthropic-Tied'.
+X19,datacenter:0819e443d8f14717,2026-10-28,2026-11-12,1,0,ok,ok,ok,ok,na,ok,missed,ok,ok,ok,ok,Power missed: 'Gigawatt-scale off-grid data center campus proposed in Western Australia'.
+X20,datacenter:3da0c7c28bb87ac8,2026-10-28,2026-11-12,1,0,ok,ok,ok,ok,na,ok,ok,ok,ok,ok,ok,"Clean: 'US Signal acquires data center in Hillsboro, Oregon'."
+X21,datacenter:b64442470e251a3f,2026-10-28,2026-11-12,1,0,ok,missed,ok,ok,na,ok,ok,ok,ok,ok,ok,"Site missed: 'proposed outside Adelaide, Australia'; the row has the country only."
+X22,datacenter:a6ae8c637ad9600f,2026-10-27,2026-11-12,1,0,ok,ok,ok,ok,unstated,ok,ok,ok,ok,ok,ok,"Clean: '520MW data center planned in Eatonton, Georgia'."
+X23,datacenter:5fa577156ff74bfd,2026-10-27,2026-11-12,1,0,missed,ok,ok,ok,unstated,wrong,ok,ok,ok,ok,ok,"Owner missed: 'leasing 22.5MW from atNorth data center in Denmark'. Status wrong: stored announced; 'Company goes live', and 'plans' is the 'global backbone expansion'."
+X24,datacenter:a29116db91bad1d0,2026-10-27,2026-11-12,1,0,ok,ok,ok,ok,na,ok,ok,ok,ok,ok,ok,"Clean: 'OpenAI applies for federal permit to build portion of Effingham County, Georgia, data center'."
+X25,datacenter:e644c77d877867f6,2026-10-26,2026-11-12,1,0,ok,ok,ok,ok,na,ok,ok,ok,ok,ok,ok,Clean: 'AirTrunk Secures $3 Billion Green Loan for Sydney Data Center'.
+X26,datacenter:4cc80167685768a4,2026-10-26,2026-11-12,1,0,ok,ok,ok,ok,na,ok,ok,ok,ok,ok,ok,"Clean: 'Cadence unveils Nvidia-powered AI data center in Munich, Germany'."
+X27,datacenter:a198fd475558e5de,2026-10-26,2026-11-12,1,0,ok,ok,ok,ok,unstated,ok,ok,ok,ok,ok,ok,Clean: 'launching with 30MW at group's planned Cambridge development'.
+X28,datacenter:5c415c862407088a,2026-10-26,2026-11-12,1,0,ok,ok,ok,ok,na,ok,ok,ok,ok,ok,ok,"Clean: 'Reserve Bank of India launches data center in Bhubaneswar, Odisha', stored operating."
+X29,datacenter:9af90d03d8a02efc,2026-10-26,2026-11-12,1,0,ok,ok,ok,ok,na,wrong,ok,ok,ok,ok,ok,"Status wrong: stored permitted; 'Google ordered to suspend site work at two data centers', and 'cleared' is '250,000 trees were cleared'."
+X30,datacenter:69cee9528d31f5dd,2026-10-26,2026-11-12,1,0,ok,ok,ok,ok,na,ok,ok,ok,ok,ok,ok,"Clean: 'AWS plans to expand data center footprint in Montgomery County, Missouri'."
+X31,datacenter:5a8005f687c3a2f0,2026-10-26,2026-11-12,1,0,ok,ok,ok,ok,na,ok,ok,ok,ok,ok,ok,"Clean: 'open house to discuss plans in Posey County, Indiana', its own row beside the Missouri one."
+X32,datacenter:ce0c49454d5968bc,2026-10-26,2026-11-12,1,0,ok,ok,ok,ok,na,ok,ok,ok,ok,ok,ok,"Clean: 'Microsoft acquires 37 acres in Licking County, Ohio', 'expand its data center footprint'."
