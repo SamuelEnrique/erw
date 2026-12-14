@@ -74,6 +74,11 @@ For Samuel. Short bullets. Kept current; the newest state is at the top. Times U
   - For your read: of the MW that had left the Southwest Power Pool's queue by the end of 2025, 10.5 percent reached operation; by count of projects, 13.9 percent.
 - **A third twenty, at 14:13 UTC, caught four more and one missed answer** (the same review, its own section): "solar paired with storage" given each fuel's share; "compared with a year ago" given the queue as it stands (also by the older queue card); "real-time energy" given day-ahead dollars; "at the North hub, against the South hub" led by West and Houston; the Houston hub's premium not picked at all. Each is mended with a test. **The rate has not fallen in three rounds,** and the third caught an answer written the same hour: a fourth round would be expected to find more.
   - For your read: the daily gap between the two dearest and the two cheapest real-time hours, December 2025 to November 2026: West USD 73.55 per MWh, North 67.47, South 57.53, Houston 53.88.
+- **A fourth twenty, at 14:34 UTC, was aimed at the answers already on main, and it is the finding of this part.** Each question put a condition beside an older answer's own question. Main's engine answered 13 of the 20: 4 as asked, 8 with the condition dropped and the whole period or population given, 1 with two fuels added into one. Every number shown was true of its table; no sentence said the condition was not applied.
+  - Three of the eight: SP15's price "during the solar hours" given the whole year's mean; what "the largest industrial customers" paid given all industrial customers; the evening premium "at ERCOT's West hub" given the bus average's (USD 2.98 to 13.65, where the West hub's is 4.88 to 18.64).
+  - The page is internal only, and none of the twelve stored cards is among them.
+  - Mended on the branch (C910-8): five kinds of condition join the engine's list; four answers mended one by one. After it, 6 of the 20 are answered, none with a neighbouring answer; 14 go to no written answer.
+  - The list of conditions is longer and is still a list. A condition worded another way is still dropped.
 - **Three refusals now say why:** Northern Virginia is in PJM; the deal tracker and the data center tracker are held under the news outlets' terms.
 
 ## Part D: the license requests (drafts, nothing sent)
@@ -105,10 +110,12 @@ In `docs/state/landing_request_window1.md` on `wip/c910-notes`, under "Rows from
 - **C910-1, requested for after 22:30 UTC (14:30 PST):** `wip/c910-research-land` at `ef2af86c6`, one commit on main: the ten answers, their tests, the method note's section, the stored CSV, Python and Stata files. Gated here: 283 tests passed, 4 skipped, 0 failed; the freeze check 0; none of 192 earlier test questions changes hands. It touches no table, no `site/` file and no page a visitor sees.
 - **C910-2, requested when a landing is being made anyway:** the documents of `wip/c910-notes`.
 - **C910-4, requested after C910-1:** the same branch one commit further (`6e830f023`): side by side. 295 tests passed, 4 skipped. C910-1 can land without it.
+- **C910-8, requested after C910-7, and it can be left out:** one commit further (`9465a5808`): the mend of find C910-F8. 350 tests passed, 4 skipped; the freeze check 0. With the general path on, a question carrying one of the five kinds of condition reaches the planner (a model call inside the day's cap) where main answers it from a written answer at no cost.
 - **C910-7, requested after C910-6:** one commit further (`34f340a92`): the third twenty's mends. 339 tests passed, 4 skipped; the freeze check 0.
 - **C910-6, requested after C910-5:** one commit further (`615f0e542`): the answers for the thirty's last two questions. 331 tests passed, 4 skipped; the freeze check 0.
 - **C910-5, requested after C910-4:** two commits further (`dae187457`): mends only. Three refusals in older answers and the second twenty's four mends. 312 tests passed, 4 skipped; the freeze check 0. C910-1 and C910-4 can land without it.
 - **C910-3, not requested:** `wip/c910-extraction`. Landing its policy patch changes `policy_actions` at the next daily run; it waits on question 4 below and on a read of the changed rows.
+- **An eighth find, C910-F8:** the written answers on main give a whole-period figure to a question that carries a condition (the fourth twenty, above). Mended on the branch, not on main.
 - **Seven finds for window 1** (C910-F1 to F7), none mended here: the daily PJM request against the letter; 24 policy rows never derived; the stated country lost in `datacenter_facilities`; "three worked records" in three places where the files hold four; `docs/platform-tools.md` behind the tools; the stored Research answers rebuilt by no schedule; `docs/licenses.md` calling 2,062 labelled requests "publishers".
 
 ## Decisions made without you, each undone by one commit or one constant

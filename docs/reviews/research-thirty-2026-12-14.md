@@ -217,6 +217,40 @@ What it caught, each pinned by `tests/test_session23017_research_third_twenty.py
 
 Three rounds of twenty, and in each four were given a neighbouring answer or the figure asked outside the first sentence. The rate did not fall from one round to the next, and the third round caught an answer written and tested the same hour. A fourth round would be expected to find more. After this round's mends the thirty, the two earlier twenties, the ten and chain 840's five twenties were asked again: no outcome, answer or number moved.
 
+## A fourth twenty, for the answers on main (14:34 UTC), and what they caught
+
+The first three twenties were aimed at this chain's answers. The fourth (`docs/state/c910/twenty_d_c910.json`, `270036813`, written and committed before any was asked) put a condition, a measure or a place beside the question of an answer older than this chain, in the four personas' words. Main's own engine was asked the same twenty and gave the same thirteen answers and numbers (`docs/state/c910/twenty_d_main.json`).
+
+| | First asking, the branch and main alike (`twenty_d_results.txt`) | After the mends (`twenty_d_results_after.txt`) |
+|---|---:|---:|
+| Answered, the question asked | 4 | 6 |
+| Answered with a condition of the question dropped | 8 | 0 |
+| Answered with the two fuels asked added into one figure | 1 | 0 |
+| Refused by name | 0 | 0 |
+| Taken by no written answer (left for the planner, not asked) | 7 | 14 |
+
+The eight, each a true figure of the table for a question that was not the one asked:
+
+| Asked | Given |
+|---|---|
+| SP15's day-ahead price in 2025 "during the solar hours" | The whole year's mean, USD 32.22 per MWh |
+| ERCOT West's day-ahead price "in the summer of 2025" | The year 2025's mean, USD 33.74 |
+| "On how many days" of 2025 SPP North was above USD 100 | The year's mean, highest hour and hours below zero |
+| What "the largest industrial customers" paid in Texas in 2025 | All industrial customers, 6.35 cents per kWh |
+| Gas projects in ERCOT's queue that "have posted financial security" | Every active gas project, 139 and 88.2 GW |
+| Data center construction spending "in each of the last three years" | The latest twelve months against the twelve before |
+| How much of ERCOT's approved large load "is data centers" | The share drawing power at the joint peak, 41.2 percent |
+| The evening premium "at ERCOT's West hub", 2021 to 2025 | The bus average's, USD 2.98 to 13.65 (the West hub's is 4.88 to 18.64) |
+
+The mends, pinned by `tests/test_session23018_research_fourth_twenty.py` on `wip/c910-research`:
+
+- **Five are conditions no card applies,** so they join the engine's own list (the rule chain 840 wrote for "excluding", "per capita", "on-peak" and the like): hours of the day, a season, a count of days, a size of customer or project, a stage of the queue. A question that carries one is no longer given a card. The six answers that do read one (a reserve margin's season, the days a notice stood, net summer capacity, the V C Summer plant, two that refuse a season in their own words) declare it and keep their questions.
+- **The premium from one year to another reads the hub named,** as the count answer does. With no hub named its words are as before.
+- **The generation mix gives each fuel named, then their sum:** Texas, 2025: wind 130.1 TWh (21.7 percent) and utility-scale solar 66.1 TWh (11.0 percent), together 196.2 TWh.
+- **Two answers leave one wording each** ("in each of the last three years"; "is data centers").
+
+What this round says that the first three did not: the answers on main were each tested, by chain 840, with twenties of their own, and still gave eight of thirteen a whole-period figure for a conditioned question. The cause is one of form. An answer is picked by the words it knows and is silent about the words it does not, and the engine's list of conditions was short. The list is now longer and is still a list: a condition worded another way is still dropped. Asked again after the mends, the thirty, the three earlier twenties, the ten, chain 840's five twenties and the twelve stored cards' questions give the same outcomes and numbers.
+
 ## Decisions made without you, each undone by leaving its commit off
 
 - **A grid is kept in the flat-load answer at 95 percent of the period's hours, not 99.** The warehouse holds the hourly CO2 rate for 98.9 percent of 2025's hours in ERCOT and 98.4 in CAISO, so a rule of 99 would refuse every grid's tons for 2025. The card gives the hours counted and their share in its first sentence, names the months under 99 percent, and says the figures are of those hours only. Under it, the dollars and tons together for the last twelve months are refused today: ERCOT and CAISO hold both in 8,279 of 8,760 hours, 94.5 percent.
