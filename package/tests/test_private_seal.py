@@ -251,6 +251,41 @@ def test_ctypes_loaded_for_the_first_time_inside_a_seal_is_refused(tmp_path):
     assert list(ws.iterdir()) == []
 
 
+@pytest.mark.skipif(not hasattr(sys, "remote_exec"), reason="sys.remote_exec is Python 3.14's")
+def test_inside_a_seal_no_other_python_is_made_to_run_a_script(tmp_path):
+    """Chain 906, found comparing the audit events of CPython 3.12 and 3.14: since 3.14 sys.remote_exec asks another
+    Python process of the machine, one already running, to run a script, and that process is outside the seal. A
+    child started before the seal is asked inside it (stopped) and after it (it writes the file, so the try is real)."""
+    ws = Workspace.create(tmp_path / "ws")
+    out = tmp_path / "out"
+    out.mkdir()
+    made = out / "made_by_another_python.txt"
+    script = tmp_path / "script.py"
+    script.write_text(f"open({str(made)!r}, 'w').write('made up')\n", encoding="utf-8")
+    python = getattr(sys, "_base_executable", None) or sys.executable   # a venv's python.exe on Windows is a launcher
+    child = subprocess.Popen([python, "-c", "import time\nfor _ in range(600): time.sleep(0.05)"])
+    try:
+        import time
+        time.sleep(1.0)
+        with sealed(ws.root):
+            with pytest.raises(PrivateRunLeak, match="start another program"):
+                sys.remote_exec(child.pid, str(script))
+        time.sleep(1.0)
+        assert not made.exists()
+        try:
+            sys.remote_exec(child.pid, str(script))
+        except (RuntimeError, OSError, PermissionError) as exc:   # this system will not let one process ask another
+            pytest.skip(f"sys.remote_exec is refused here with no seal ({type(exc).__name__}: {exc})")
+        for _ in range(100):
+            if made.exists():
+                break
+            time.sleep(0.05)
+        assert made.exists(), "the child did not run the script even with no seal: the try is not a real one"
+    finally:
+        child.kill()
+        child.wait()
+
+
 @pytest.mark.parametrize("method", ["spawn", "forkserver", "fork"])
 def test_inside_a_seal_no_process_is_started_by_any_method_of_multiprocessing(tmp_path, method):
     """Chain 906: on Linux and macOS the spawn and forkserver methods, and multiprocessing's resource tracker, start a

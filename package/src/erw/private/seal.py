@@ -75,6 +75,9 @@ PROCESS_EVENTS = frozenset({
     # tracker, without subprocess. Raised since Python 3.14; on 3.12 and 3.13 the call raises no event and is in
     # PAST_THE_HOOK (found on 14 December 2026 in CPython's Modules/_posixsubprocess.c, after the gate's ctypes find)
     "_posixsubprocess.fork_exec",
+    # Python 3.14: another Python process of the machine made to run a script (found on 14 December 2026 comparing
+    # the audit events of CPython 3.12 and 3.14: on this machine a child process wrote a file when asked this way)
+    "sys.remote_exec",
 })
 # a call into a library past the interpreter: what it does there the hook cannot see, so it is not made at all.
 # ctypes.call_function is raised on every call of a ctypes function since Python 3.14 only: see _CALLS_RAISE_AN_EVENT

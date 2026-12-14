@@ -29,3 +29,27 @@ worktree `erw-w2-c906`.
 - 21:21 Python 3.12.10 unpacked from python.org's NuGet package into the session's scratch folder (no install), with
   pandas 2.3.3, numpy 2.5.5, pytest 9.2.0 in a venv there. The gate's failure reproduced on Windows on 3.12: the nine
   package files, 1 failed (the same test), 407 passed, 18 skipped.
+- 21:31 Session 22101, the seal (`package/src/erw/private/seal.py`). On Python 3.12 and 3.13 every class of ctypes
+  function gets a call that refuses while a seal is open, and ctypes' base names a refusing class so that a class made
+  inside the seal refuses too; all put back when it closes. Loading ctypes for the first time inside a seal is refused.
+  `_posixsubprocess.fork_exec` refused (an event on 3.14, a replaced name on 3.12 and 3.13). A name given with a
+  folder held open (`dir_fd`) judged in that folder; a bare name given to `os.open` for writing refused where `dir_fd`
+  exists; a file's mode, owner, times, size or attributes changed through a number judged by where its file is
+  (refused where the system cannot say); `fcntl.ioctl` refused.
+- 21:31 The tests: the write sweep 93 to 129 ways (ctypes four ways, each start method of multiprocessing,
+  `os.posix_spawn`, a fork, `os.spawnv`, ten `dir_fd` ways, five through a number held open to read, xattr, chown,
+  ioctl); the network sweep 41 to 45 (unix sockets, a socket pair); five tests in the seal file. Against the old seal
+  on Python 3.12 the four ctypes ways of the sweep fail: a kernel32 call wrote a file outside the workspace.
+  Committed `136e31700`, pushed.
+- 21:35 A sweep of CPython's own audit events, 3.12 against 3.13 and 3.14, from the three branches' source
+  (`runs/c906/audit_events_by_version.py`, its output beside it, ignored): the events and call sites that differ.
+  Version gaps: ctypes' call (closed above), `_posixsubprocess.fork_exec` (closed above), readline's history (already
+  refused), and on 3.14 `sys.remote_exec`, which the seal did not list: on this machine a Python started before
+  the seal, asked by it, wrote a file. Now refused, with a test (fails on the old seal on 3.14). The rest are
+  Windows' named events and mutexes (memory of the same machine; the note now names them), sleeps and threads.
+- 21:37 Lost and remade: adding `site` to the worktree's sparse checkout removed the ignored folder `runs/c906` (two
+  scripts and the first logs). The audit script was written again; `runs` is now in the sparse set.
+- 21:39 The method note `docs/methods/private_data.md`, sections 6 and 7, brought to the seal. The nine package
+  files: Python 3.12.10 425 passed, 66 skipped; Python 3.14.7 437 passed, 54 skipped (exit 0 both). The gate's own
+  `tests.test_session24003_private` on 3.12 OK; with the six modules that read every method note (12210, 12213,
+  142, 147, 158, 160) on 3.14: 236 tests OK, 1 skipped.
