@@ -4,6 +4,12 @@ Short bullets, newest first. Times UTC. Model spend: USD 0. Progress, one line a
 
 ## Newest first
 
+- **12:36 For your decision: delete the branch `wip/c900-notes`.** Before 12:33 it carried SPP's March 2025 file
+  (SPP's terms need written permission) and the screenshots and logs of the internal pages from the walks. The
+  repository is public, so that branch shows them to anyone. They are gone from its head, and nothing of them goes to
+  main: the notes land from a clean commit (`task/c900-notes-1`). The branch's history still holds them, and my force
+  push to rewrite it was refused. The copies stay on the data machine in `runs/c900/`. Notes continue on
+  `wip/c900-notes2`.
 - **12:33 Landed: EPA AVERT's two tables registered** (merge `01950e859`). They are in coverage, the license record
   and the codebook, held out of Redivis v1 and the live catalogue as late tables are. Live pages before and after:
   29 pages, 0 differences.
