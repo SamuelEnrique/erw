@@ -67,7 +67,26 @@ def read_question(question):
     return (hubs[0] if hubs else "HB_HUBAVG"), bool(hubs), month, (years[0] if years and not month else None), lead
 
 
+def _not_read(question):
+    """NoData for what the question asks and this answer does not give, read from the question alone, before any table."""
+    ql = (question or "").lower()
+    # chain 910 (session 23021, the fifth twenty's e05 to e07): one period's figures are not a figure for each month, the second-highest
+    # price is not the highest, and a count of how often something happened needs a level in USD per MWh
+    each = re.search(r"\b(?:each|every) (?:month|day|week|hour|quarter)\b|\bmonth by month\b|\bby month\b|\bmonthly\b|\bdaily\b|\bday by day\b", ql)
+    if each:
+        raise NoData(f"the question asks for \"{each.group(0)}\"; this answer gives one period's figures (a month or a year), not a figure for each "
+                     "part of it")
+    rank = re.search(r"\b(second|third|fourth|fifth|\d+(?:st|nd|rd|th))[- ](?:highest|largest|dearest)\b|\btop (?:\d+|two|three|five|ten)\b", ql)
+    if rank:
+        raise NoData(f"the question asks for \"{rank.group(0)}\"; this answer holds a period's highest price and its time, and no other rank")
+    if re.search(r"\b(how often|how many times)\b", ql) and threshold_of(question) is None and not re.search(
+            r"below zero|negative|under zero|less than zero", ql):
+        raise NoData("the question counts how often something happened to the price and names no level in USD per MWh; this answer counts the "
+                     "intervals and hours above a level named in dollars, or below zero")
+
+
 def compute(in_dir=None, question=None):
+    _not_read(question)
     hub, named, month, year, lead = read_question(question)
     d = read_table("ercot_all_hub_prices_history", in_dir, usecols=["entity", "variable", "ts_utc", "value", "retrieved_at"],
                    keep=lambda c: c["entity"] == f"ercot:{hub}")
@@ -303,3 +322,7 @@ def SIDE_NUMBER(question, meta, n):      # noqa: N802
     return {"dam": ("dam_mean_usd", f"Mean day-ahead price over {lab}", "USD {} per MWh", 2),
             "rtm": ("rtm_mean_usd", f"Mean real-time price over {lab}", "USD {} per MWh", 2),
             "gap": ("gap_usd", f"Day-ahead mean less real-time mean over {lab}", "USD {} per MWh", 2)}[meta["lead"]]
+
+
+# chain 910 (session 23021, the fifth twenty's e07): a price cap is not a level this answer reads
+AVOID = tuple(globals().get("AVOID", ())) + ("price cap", "offer cap", " the cap", "ceiling", "scarcity", "ordc")

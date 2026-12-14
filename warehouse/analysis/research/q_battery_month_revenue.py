@@ -293,3 +293,8 @@ SOURCE_PATH = os.path.abspath(__file__)
 
 # chain 910 (session 23019): conditions of the engine's list that this answer reads since it counts months against a level
 CONDITIONS_READ = (r"at least \d[\d,]*", r"(?:greater|smaller) than")
+
+
+# chain 910 (session 23021, the fifth twenty's e10): "from energy alone" was counted on energy and ancillary services together
+AVOID = tuple(globals().get("AVOID", ())) + ("energy alone", "from energy", "energy revenue", "energy market alone", "ancillary alone",
+                                             "without ancillary", "no ancillary")

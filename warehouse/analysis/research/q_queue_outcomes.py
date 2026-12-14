@@ -25,7 +25,7 @@ ASKS = ("Of the projects that have left the interconnection queue of ERCOT, CAIS
 EXAMPLE = "Of the projects that have left ERCOT's interconnection queue, what share reached operation and what share withdrew?"
 MATCH = [("queue",), ("interconnect", "project", "request"),
          ("share", "percent", "fraction", "proportion", " rate", "what part", "how many of"),
-         ("left", "exited", "no longer active", "no longer in", "withdr", "reached operation", "operational", "operating", "built", "completed",
+         ("left", "exited", "still active", "still waiting", "still in the queue", "remain", "no longer active", "no longer in", "withdr", "reached operation", "operational", "operating", "built", "completed",
           "in service", "came online", "dropped out", "cancel")]
 AVOID = ("how long", "median", "months", "duration", "wait time", "waiting time", " the wait", "delay", "price", "cost", "fee", "forecast",
          "data center", "large load", "signed", "agreement", " ia ", "sgia", "lgia", "facilities study", "feasibility",
@@ -158,6 +158,11 @@ def numbers(rows):
             # session 23019: the same counts over every request of the rows, those still waiting among them
             "entered": len(rows), "operating_of_entered_pct": share(len(op), len(rows)), "withdrawn_of_entered_pct": share(len(wd), len(rows)),
             "still_of_entered_pct": share(len(still), len(rows)),
+            # session 23021 (the fifth twenty's e13): the same three by MW
+            "entered_mw": round(sum(float(r["mw"]) for r in rows), 6),
+            "operating_mw_of_entered_pct": share(op_mw, sum(float(r["mw"]) for r in rows)),
+            "withdrawn_mw_of_entered_pct": share(wd_mw, sum(float(r["mw"]) for r in rows)),
+            "still_mw_of_entered_pct": share(sum(float(r["mw"]) for r in still), sum(float(r["mw"]) for r in rows)),
             "hybrids": sum(int(r["hybrid"]) for r in left), "unsplit": sum(int(r["unsplit"]) for r in left),
             "negative": sum(float(r["mw"]) < 0 for r in left)}
 
@@ -176,6 +181,13 @@ def card(rows, meta, n):
         sub = (f"Of the {fmt(n['left_mw'], 0)} MW of {what}{left_words(grid, year)} by the end of 2025, {fmt(n['operating_mw_share_pct'], 1)}% "
                f"had reached operation and {fmt(n['withdrawn_mw_share_pct'], 1)}% had withdrawn, by MW; by count, "
                f"{fmt(n['operating_share_pct'], 1)}% and {fmt(n['withdrawn_share_pct'], 1)}% of {fmt(n['left'], 0)} projects (Berkeley Lab's Queued Up file)")
+    if meta.get("of_entered") and meta.get("by_mw") and n["operating_mw_of_entered_pct"] is not None:      # session 23021 (e13)
+        waiting = "still active or suspended" + (" or of unknown status" if n["unknown"] else "")
+        sub = (f"Of the {fmt(n['entered_mw'], 0)} MW of {what} that entered {QUEUE[grid]} in {year}, {fmt(n['operating_mw_of_entered_pct'], 1)}% had "
+               f"reached operation by the end of 2025, {fmt(n['withdrawn_mw_of_entered_pct'], 1)}% had withdrawn and "
+               f"{fmt(n['still_mw_of_entered_pct'], 1)}% were {waiting}, by MW; by count, {fmt(n['operating_of_entered_pct'], 1)}%, "
+               f"{fmt(n['withdrawn_of_entered_pct'], 1)}% and {fmt(n['still_of_entered_pct'], 1)}% of {fmt(n['entered'], 0)} projects "
+               "(Berkeley Lab's Queued Up file)")
     by_mw = (f"by MW, {fmt(n['operating_mw'], 0)} MW operating ({fmt(n['operating_mw_share_pct'], 1)}%) and {fmt(n['withdrawn_mw'], 0)} MW withdrawn "
              f"({fmt(n['withdrawn_mw_share_pct'], 1)}%)" if n["operating_mw_share_pct"] is not None else "by MW no share is given (the MW that left is not above zero)")
     types = {"battery": "Berkeley Lab's type Battery (its Other Storage is not counted)", "solar": "Berkeley Lab's type Solar",
@@ -236,6 +248,11 @@ print("entered=%%d" %% len(d))
 print("operating_of_entered_pct=%%.6f" %% (len(op) / len(d) * 100))
 print("withdrawn_of_entered_pct=%%.6f" %% (len(wd) / len(d) * 100))
 print("still_of_entered_pct=%%.6f" %% (len(still) / len(d) * 100))
+print("entered_mw=%%.3f" %% d["mw"].sum())
+if d["mw"].sum() > 0:
+    print("operating_mw_of_entered_pct=%%.6f" %% (op["mw"].sum() / d["mw"].sum() * 100))
+    print("withdrawn_mw_of_entered_pct=%%.6f" %% (wd["mw"].sum() / d["mw"].sum() * 100))
+    print("still_mw_of_entered_pct=%%.6f" %% (still["mw"].sum() / d["mw"].sum() * 100))
 print("active=%%d" %% (d["status"] == "active").sum())
 print("suspended=%%d" %% (d["status"] == "suspended").sum())
 print("unknown=%%d" %% (d["status"] == "unknown").sum())
