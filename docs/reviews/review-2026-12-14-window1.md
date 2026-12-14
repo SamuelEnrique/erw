@@ -22,6 +22,9 @@ Short bullets, newest first. Times UTC. Model spend: USD 0. Progress, one line a
 
 ## Newest first
 
+- **17:52 The daily run's live load ran to its end today,** for the first time since 10 December: the live database
+  shows the load's closing vacuum at 17:21 UTC. The run itself is still going (3 h 26 min, longer than on 13
+  December), so its full result comes later. Every landing waits for it to end.
 - **15:17 For your decision: window 910's row C910-8, left out of tonight's Research landing.** It makes the
   Research page send questions with one of five kinds of condition (hours of the day, a season, a count and two more)
   to the planner, a model call, where main gives a written answer at no cost. The API key is at its usage limit until
