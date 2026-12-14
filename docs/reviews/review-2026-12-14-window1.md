@@ -22,7 +22,7 @@ Short bullets, newest first. Times UTC. Model spend: USD 0. Progress, one line a
 
 ## Newest first
 
-- **14:35 Part E: Alberta's decks reproduced, and a reading of Alberta's megawatts for your read.** The operator's
+- **14:28 Part E: Alberta's decks reproduced, and a reading of Alberta's megawatts for your read.** The operator's
   data-centre figures (22 projects and 11,834 MW in March 2025; "over 20,000 MW" in September 2025) come out exactly
   from its own list when the generator-with-data-load rows are counted and the three energization columns are added
   (20,125.9 MW in September 2025; 65 projects and 27,804.8 MW on 1 December 2026). The connector reads only the first
