@@ -182,3 +182,6 @@ def SIDE_NUMBER(question, meta, n):      # noqa: N802
         return ("energy_mwh", what + ", energy capacity", "MWh", 0)
     return ("nameplate_mw", what, "MW", 0)
 
+
+# chain 910 (session 23019, the second thirty's d08): "which county in Texas has the most" was given the state's total
+AVOID = tuple(globals().get("AVOID", ())) + (" county", " counties", " city ", " cities", " utility ", " utilities", "zip code")

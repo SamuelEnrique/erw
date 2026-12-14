@@ -157,3 +157,7 @@ EXAMPLE = 'How many MW of solar generators were operating in Texas in the latest
 
 # chain 910 (session 23018): a condition the engine's list (engine.CONDITION) holds since the fourth twenty, which this answer reads
 CONDITIONS_READ = (r"summers?",)      # net summer capacity is one of its figures
+
+
+# chain 910 (session 23019, the second thirty's d08): "which county in Texas has the most" was given the state's total
+AVOID = tuple(globals().get("AVOID", ())) + (" county", " counties", " city ", " cities", " utility ", " utilities", "zip code")

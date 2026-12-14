@@ -229,3 +229,13 @@ def stata(nhead):
 
 
 SOURCE_PATH = os.path.abspath(__file__)
+
+
+# chain 910 (session 23019, the second thirty's w06): side by side (engine.side_by_side). The balancing areas are this answer's
+# interchangeable entities (the United States is not: it holds them). The one number they are compared on is the MW operating at the
+# latest year-end read; each side's own paragraph gives its other year-ends, and the engine refuses when the sides' years differ
+SIDES = (("ercot",), ("caiso",), ("spp", "southwest power pool"))
+
+
+def SIDE_NUMBER(question, meta, n):      # noqa: N802
+    return ("last_mw", f"Battery storage operating at the end of {n['last_year']}", "MW", 0)

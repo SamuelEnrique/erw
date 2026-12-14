@@ -101,7 +101,10 @@ def compute(in_dir=None, question=None):
                   "table": TABLES[0], "read": r["retrieved_at"]} for _, r in g.iterrows()]
     what = " and ".join(fuels)
     return rows, {"tables": [table_line(t_, in_dir) for t_ in TABLES], "name": GRIDS[ent][0], "year": year, "before": before, "kind": kind,
-                  "what": what, "asks": f"How much {what} did {GRIDS[ent][0]} curtail in {year}, in MWh, against {before}? ({kind})"}
+                  "what": what,
+                  # chain 910 (session 23019, the second thirty's d06): "in each month of 2025" was given the year's total
+                  "each": bool(re.search(r"\b(?:each|every) month\b|\bmonth by month\b|\bby month\b|\bmonthly\b", (question or "").lower())),
+                  "asks": f"How much {what} did {GRIDS[ent][0]} curtail in {year}, in MWh, against {before}? ({kind})"}
 
 
 def numbers(rows):
@@ -119,6 +122,8 @@ def numbers(rows):
         by[r["month"]] = by.get(r["month"], 0.0) + r["mwh"]
     top = max(by, key=by.get)
     out["top_month"], out["top_month_mwh"] = top, round(by[top], 6)
+    low = min(by, key=by.get)      # session 23019: the smallest month, for a question that asks each month
+    out["low_month"], out["low_month_mwh"] = low, round(by[low], 6)
     return out
 
 
@@ -136,6 +141,10 @@ def card(rows, meta, n):
         if r["role"] == "year":
             by[r["month"]] = by.get(r["month"], 0.0) + r["mwh"]
     ms = sorted(by)
+    if meta.get("each") and not meta.get("month"):      # session 23019 (d06): the range of the twelve first, then the twelve
+        sub = (f"In each month of {meta['year']}, {meta['name']} curtailed {meta['what']}: from {fmt(n['low_month_mwh'], 0)} MWh in {n['low_month']} to "
+               f"{fmt(n['top_month_mwh'], 0)} MWh in {n['top_month']}, {fmt(n['mwh'], 0)} MWh over the year")
+        why += " By month, MWh: " + "; ".join(f"{m} {fmt(by[m], 0)}" for m in ms) + "."
     chart = {"kind": "bars_free", "x": ms, "x_label": f"Month of {meta['year']}, {meta['name']}",
              "series": [{"name": f"Curtailed {meta['what']}, MWh", "type": "bar", "unit": "MWh", "values": [round(by[m], 0) for m in ms]}],
              "y_left_label": "MWh", "decimals": 0}
@@ -159,6 +168,7 @@ if len(b):
     print("mwh_year_before=%%.3f" %% b["mwh"].sum())
 m = a.groupby("month")["mwh"].sum()
 print("top_month_mwh=%%.3f" %% m.max())
+print("low_month_mwh=%%.3f" %% m.min())
 ''' % CSV_NAME
 
 
