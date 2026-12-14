@@ -22,6 +22,11 @@ Short bullets, newest first. Times UTC. Model spend: USD 0. Progress, one line a
 
 ## Newest first
 
+- **14:31 For your read: Alberta's median wait is mostly reductions.** Of Alberta's 45 measured requests to
+  energized, 21 lower a load's contracted demand (megawatts below zero), at 2.37 to 4.86 months; they set the overall
+  median of 5.55 to 8.77 months. The 24 that add load take 40.20 to 40.87 months. The connector labels the reductions
+  "megawatts not a number". Which figure the summary and Ask give for Alberta is yours to decide; nothing changed.
+  Summing a request's phases, as the operator's decks do, moves 2 of 165 Alberta requests to another size class.
 - **14:28 Part E: Alberta's decks reproduced, and a reading of Alberta's megawatts for your read.** The operator's
   data-centre figures (22 projects and 11,834 MW in March 2025; "over 20,000 MW" in September 2025) come out exactly
   from its own list when the generator-with-data-load rows are counted and the three energization columns are added
@@ -40,8 +45,8 @@ Short bullets, newest first. Times UTC. Model spend: USD 0. Progress, one line a
   15,080.9 MW, here. The gap is stated, not explained. For your read.
 - **13:51 Part E: waits to energized, by size.** Of 88 requests of 300 MW and over (Alberta, Bonneville,
   New York), 5 have reached energized in the copies read, all Bonneville's: 93.27 to 103.82 months (median range). Alberta's
-  overall median of 5.55 to 8.77 months comes from requests without a numeric size. Its requests with one took 37.82 to
-  42.84 months. Table in the Part E document.
+  overall median of 5.55 to 8.77 months comes mostly from reductions of contracted demand (corrected at 14:31: first
+  written here as requests without a numeric size). Its requests in the numbered classes took 37.82 to 42.84 months. Table in the Part E document.
 - **13:46 Found and mended (lands after 16:15): 10 bytecode files tracked on main.** Window 905's branch committed
   `warehouse/thesis/__pycache__/*.pyc`, which `.gitignore` excludes, and C905-1 carried them onto main at 13:37. Python
   rewrites them when the thesis code runs, which leaves tracked files changed in a checkout. The next landing untracks

@@ -19,6 +19,7 @@ every release, read by no page). No request-level list exists for Texas: ERCOT p
 | By size class | Alberta, Bonneville, New York | request to energized by size | yes |
 | Alberta's data-centre load | Alberta (Canada) | Data Load MW by copy, November 2024 to December 2026 | no: stocks |
 | Data centres by name | Alberta, Bonneville, New York | request to energized, named data centres against the rest | yes |
+| Alberta's megawatts | Alberta (Canada) | reductions against additions; phases summed | yes |
 
 ## What was read
 
@@ -315,9 +316,12 @@ written. Script `runs/c900/waits_by_size.py`, output `runs/c900/waits_by_size.ou
 
 - **Of 88 requests of 300 MW and over at the three publishers, 5 are measured to energized, all Bonneville's.**
   Alberta's 26 and New York's 16 have all yet to show energized in any copy read.
-- **Alberta's overall median (5.55 to 8.77 months, above) comes from requests whose megawatts are not a number:** 21
-  of its 45 measured, at 2.37 to 4.86 months. Its measured requests with a number take 37.82 to 42.84 months by class.
-  The overall figure and the by-class figures describe different requests.
+- **Alberta's overall median (5.55 to 8.77 months, above) comes mostly from reductions of contracted demand:** the
+  class the connector labels "megawatts not a number" holds, for Alberta, only requests whose megawatts are a number
+  below zero (corrected at 14:31; first written here as requests without a number). 21 of its 45 measured, at 2.37 to
+  4.86 months. Requests of zero megawatts or more: 160, of which 24 measured, at 40.20 to 40.87 months
+  (`runs/c900/aeso_reductions.py`, output `.out`). The overall figure and the by-class figures describe different
+  requests.
 - New York's classes under 100 MW and Grant County PUD's one request: fewer than five measured, no median.
 
 ## Alberta (Canada): data-centre load on the operator's project list, copy by copy (session 21026)
@@ -391,3 +395,17 @@ words: a request with no such word may still be a data centre. Script `runs/c900
   named as data centres are measured, against 63 lower bounds still open.
 - The lower bounds' medians are the time already waited by requests not yet energized, not their waits.
 - Grant County PUD: one request, no such word.
+
+## Alberta's megawatts: reductions, and phases (session 21030)
+
+- **Reductions.** Of Alberta's 194 requests in `large_load_waits` with a request-to-energized row, 34 have megawatts
+  below zero as last written: a load lowering its contracted demand. The connector's size classes start at zero, so it
+  labels them "megawatts not a number". They are 21 of Alberta's 45 measured waits, at 2.37 to 4.86 months, and they
+  set its overall median (5.55 to 8.77 months). Without them: 160 requests, 24 measured, 40.20 to 40.87 months.
+  For your read: which of the two the summary and Ask should give for Alberta, and whether the class needs its own
+  name. Nothing changed.
+- **Phases.** Of 232 Alberta request numbers in the table, 165 appear in a saved copy with the three energization
+  columns. Summing them (as the operator's decks do) instead of taking the first moves 2 of the 165 to another size
+  class (one from 20 to under 100 MW into 300 MW and over, one from under 20 MW into 20 to under 100 MW). The table's
+  class equals the first-figure class for all 165. All 36 of them classed "megawatts not a number" carry a figure
+  below zero. Script `runs/c900/aeso_size_sum.py`, output `.out`.
