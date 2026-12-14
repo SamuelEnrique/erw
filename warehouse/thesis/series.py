@@ -881,6 +881,13 @@ def pull(entry, count, table_dir=None, log=None, raw_dir=None):
         if not retrieved:      # chain 825: "Retrieved: 20261023T205539Z (UTC)"
             m = re.search(r"[Rr]etrieved[^0-9]*(\d{4})(\d{2})(\d{2})T", head)
             retrieved = f"{m.group(1)}-{m.group(2)}-{m.group(3)}" if m else ""
+        # chain 905 (reader a of storage try 2: October 2026's reserve prices, from a table retrieved on 20 October, set
+        # against a whole October 2025): a month that had not ended when its table was retrieved is not drawn
+        if (str(entry.get("freq", "")).upper() in ("P1M", "MONTHLY") and pts and retrieved
+                and str(pts[-1][0])[:7] == retrieved[:7] and entry["table"] not in WHOLE_MONTHS_ONLY):
+            if log:
+                log(f"    {entry['id']}: {str(pts[-1][0])[:7]} had not ended when the table was retrieved ({retrieved}); not drawn")
+            pts = pts[:-1]
         url, note = f"erw:{entry['table']}", f"ERW table {entry['table']}"
     elif src == "EIA":
         key = os.environ.get("EIA_API_KEY") or _env_key("EIA_API_KEY")
@@ -1037,7 +1044,10 @@ def describe(s, for_writer=False):
     def change(a, b, words):
         if a[1] and a[0] != b[0]:
             c = (b[1] - a[1]) / abs(a[1]) * 100
-            extra.append(f"{words} {a[0]} to {b[0]}: {c:.0f}% ({c:.1f}%), a difference of {plain(round(b[1] - a[1], 6))}")
+            # chain 905 (reader a of storage try 2: "It is 100% below its highest value"): a fall that rounds to all of it
+            # is given as what is left, which a reader can say ("less than 1% of it")
+            left = f"; the latest is {abs(b[1] / a[1]) * 100:.2g}% of it, say \"less than 1% of\"" if round(c) <= -99 and abs(b[1] / a[1]) < 0.01 else ""
+            extra.append(f"{words} {a[0]} to {b[0]}: {c:.0f}% ({c:.1f}%), a difference of {plain(round(b[1] - a[1], 6))}{left}")
     vals = [p for p in pts if p[1] is not None]
     recent = annual = False
     if len(vals) >= 3:

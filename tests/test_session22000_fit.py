@@ -256,5 +256,47 @@ class Titles(unittest.TestCase):
         self.assertFalse(self.run.PROJECTION.search("Revenue fell from USD 149 per kW in 2023 to USD 24 per kW in 2025."))
 
 
+class TryTwo(unittest.TestCase):
+    """The readers of ERCOT storage try 2 (14 December)."""
+
+    def setUp(self):
+        self.run = _load("erw_thesis_run", "warehouse", "thesis", "run.py")
+
+    def test_another_count_of_the_series_measure_in_a_scaled_unit_is_not_written(self):
+        s = {"unit": "MW", "points": [["2026-03-01", 15667.0], ["2026-09-01", 19194.6], ["2026-10-01", 19604.9]]}
+        t = ("Battery storage operating in ERCOT was 19,605 MW in October 2026. Installed capacity was 14.96 GW at the end of "
+             "the first quarter of 2026. A record 2 GW was added in one quarter.")
+        out = self.run.scaled_twin(t, s, lambda *_: None, "test")
+        self.assertNotIn("14.96 GW", out)
+        self.assertIn("19,605 MW", out)
+        self.assertIn("2 GW was added", out)
+        self.assertIn("15.667 GW", self.run.scaled_twin(t.replace("14.96", "15.667"), s, lambda *_: None, "test"))   # the series' own value
+
+    def test_a_policy_title_the_scope_leaves_out(self):
+        a = self.run.scope_words("Large-load (datacenter) interconnection rules")
+        b = self.run.scope_words("PUCT Approves New ERCOT Process to Manage Electricity Requests from Data Centers, Large Power Users")
+        self.assertGreaterEqual(len(a & b), 2)
+        self.assertLess(len(a & self.run.scope_words("ERCOT adopts a four-hour reserve service")), 2)
+
+    def test_a_month_not_ended_at_retrieval_is_not_drawn(self):
+        d = tempfile.mkdtemp()
+        try:
+            rows = ["entity,variable,ts_utc,value,unit,freq"] + [f"ercot:RRS,mcpc_dam_mean,2026-{m:02d}-01T00:00:00Z,{m},USD/MW-hour,P1M" for m in range(1, 11)]
+            with open(os.path.join(d, "ercot_as_prices_monthly.csv"), "w", encoding="utf-8") as f:
+                f.write("# Retrieved: 20261020T010330Z (UTC)\n" + "\n".join(rows) + "\n")
+            e = entry("ercot_as_prices_monthly", "ercot:RRS", "mcpc_dam_mean", "", freq="P1M")
+            e["unit"] = "USD/MW-hour"
+            self.assertEqual(SR.pull(e, SR.Count(None), d)["points"][-1][0], "2026-09-01")
+        finally:
+            shutil.rmtree(d, ignore_errors=True)
+
+    def test_a_near_total_fall_is_given_as_what_is_left(self):
+        lines = SR.describe({"points": [["2020-01-01", 10.0], ["2021-02-01", 3809.0], ["2022-01-01", 50.0], ["2023-01-01", 20.0], ["2026-09-01", 0.9]],
+                                 "unit": "USD/MW-hour", "freq": "P1M", "title": "t", "id": "x", "source": "ERW"})
+        if lines is None:
+            self.skipTest("series_lines is named otherwise here")
+        self.assertIn("less than 1% of", " ".join(lines) if isinstance(lines, list) else str(lines))
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -2507,6 +2507,55 @@ def no_second_figure(text, s, log, where, every=False, own=None):
     return " ".join(out)
 
 
+_SCOPE_STOP = {"ercot", "texas", "rules", "rule", "process", "approves", "approved", "power", "grid", "electricity", "market",
+               "markets", "energy", "projects", "project", "from", "with", "that", "their", "other", "into", "requests", "users",
+               "manage", "new", "commission", "utility", "public", "puct", "and", "the", "for"}
+
+
+def scope_words(text):
+    """Chain 905: a scope line's or a title's content words, a datacenter written one way ("data centers" is "datacenter")."""
+    t = re.sub(r"\bdata[ -]?cent(?:er|re)s?\b", "datacenter", clean(str(text)).lower())
+    t = re.sub(r"\blarge[ -]loads?\b", "largeload", re.sub(r"\blarge power users?\b", "largeload", t))
+    return {w.rstrip("s") for w in re.findall(r"[a-z]{4,}", t)} - _SCOPE_STOP
+
+
+_SCALE = {"mw": {"kw": 1e-3, "mw": 1.0, "gw": 1e3}, "mwh": {"kwh": 1e-3, "mwh": 1.0, "gwh": 1e3, "twh": 1e6}}
+
+
+def scaled_twin(text, s, log, where):
+    """Chain 905 (both readers of storage try 2: "Installed capacity was 14.96 GW at the end of the first quarter of 2026"
+    and "18.7 GW in the third quarter" beside a chart of 15,667 MW in March and 19,195 MW in September, from another
+    count, never reconciled): a later sentence of a drawn Fact that gives the series' own measure in a scaled unit (GW
+    for a series in MW), within a tenth of one of the series' values and not equal to it, is another count of the same
+    thing; it is not written. The series' figure stays."""
+    unit = clean(s.get("unit") or "").lower()
+    scales = _SCALE.get(unit)
+    vals = [float(v) for _, v in s.get("points") or [] if v not in (None, 0)]
+    if not scales or not vals:
+        return text
+    out = []
+    for i, sent in enumerate(sentences(text)):
+        twin = None
+        for m in re.finditer(r"(?<![\w.,-])(\d[\d,]*(?:\.\d+)?)\s*(kW|MW|GW|kWh|MWh|GWh|TWh)\b", sent) if i else ():
+            k = scales.get(m.group(2).lower())
+            if k is None:
+                continue
+            raw = m.group(1).replace(",", "")
+            x = float(raw) * k
+            places = len(raw.split(".")[1]) if "." in raw else 0
+            same = lambda v: abs(v - x) <= 0.5 * 10 ** -places * k + 1e-9      # noqa: E731
+            if any(same(v) for v in vals):
+                continue
+            if any(abs(x - v) / abs(v) <= 0.10 for v in vals):
+                twin = m.group(0)
+                break
+        if twin:
+            log(f"    {where}: a sentence gives {twin} for the series' own measure, another count beside the series' values; not written: {sent[:140]!r}")
+        else:
+            out.append(sent)
+    return " ".join(out)
+
+
 def unit_figure_off_series(text, s, log, where):
     """Chain 825 (both readers of run fec0ae: "Of the 9,456 MW approved to energize, ERCOT observed a non-simultaneous
     monthly peak of 5,115 MW in October" under a chart whose values are 8,927 and 3,900): a later sentence of a drawn
@@ -3373,6 +3422,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
         if s:
             said = no_second_figure(said, s, log, f"trend {n} fact")
             said = unit_figure_off_series(said, s, log, f"trend {n} fact")
+            said = scaled_twin(said, s, log, f"trend {n} fact")
         said = re.sub(r"(?<![\d.])\d+% \((\d+(?:\.\d+)?%)\)", r"\1", said)
         said = base_after_percent(said)
         if s:
@@ -3748,7 +3798,9 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             if not (figure and isinstance(got, str) and figure.group(0).rstrip(".,") in got and tb.corp_keys(row["company"]) & tb.corp_keys(p["name"])):
                 continue
             # chain 825 (storage try 1: "T. Rowe Price" written "T"): an initial's or a company suffix's full stop is not a sentence's end
-            lead = re.search(r"\b(?:(?:co-)?led by|from|with investors including) ((?:\b[A-Z]\.|\b(?:Inc|Co|Corp|Ltd|Jr|St)\.|[^.;])+)", got)
+            # chain 905 (both readers of storage try 2: "Expanded debt facility, USD 325 million, June 2026, with Nuveen Energy
+            # Infrastructure Credit, ..." in the Companies row, "not disclosed" in its Capital row): ", with" and a name is a lead too
+            lead = re.search(r"(?:\b(?:(?:co-)?led by|from|with investors including)|,\s+with(?= [A-Z])) ((?:\b[A-Z]\.|\b(?:Inc|Co|Corp|Ltd|Jr|St)\.|[^.;])+)", got)
             if lead and not isinstance(row["investors"], str):
                 row["investors"] = lead.group(1).strip()
                 log(f"    capital {row['company']}: its investors from the company's confirmed round ({row['investors'][:60]!r})")
@@ -3935,6 +3987,13 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             # chain 875 (both readers of nuclear try 7: the NRC's draft environmental assessment for Duane Arnold stood
             # under Policy, from the policy monitor, beside the same step in the year's list): one plant's licensing
             # step is that plant's event, not policy, from the monitor as from the year's list
+            # chain 905 (both readers of storage try 2: "PUCT Approves New ERCOT Process to Manage Electricity Requests from
+            # Data Centers" under Policy, in a report whose scope put large-load interconnection rules out): an action whose
+            # title shares two words with one of the scope's own out-of-scope lines is not listed
+            out_line = next((x_ for x_ in sc.get("out_of_scope") or [] if p and len(scope_words(x_.get("item", "")) & scope_words(p.get("title", ""))) >= 2), None)
+            if out_line:
+                log(f"    policy: {clean(p.get('title', ''))[:90]!r} is what the scope leaves out ({clean(out_line['item'])[:60]!r}); not listed")
+                continue
             if p and plant_decision(f"{clean(p.get('title', ''))} {clean(x.get('why_it_matters', ''))}", ev.KINDS[5], m2["incumbents"]["players"]):
                 log(f"    policy: {clean(p.get('title', ''))[:90]!r} is a regulator's step on one plant, not policy; not listed")
                 continue
