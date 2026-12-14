@@ -1,0 +1,32 @@
+# Thesis Builder, 14 December 2026: the niche fits the warehouse first (chain 905, window 2)
+
+Internal. For Samuel. Short bullets; each line says where the detail is. No report has cleared yet (this page is updated as each try is judged).
+
+## What changed
+
+- The fit check runs before the writer, with no model call (`warehouse/thesis/fit.py`). For a niche it lists the warehouse series that measure the niche's own question. With fewer than two, the run is refused by name, before any paid call, and the refusal says what is held nearest.
+- Example, run for real: "Datacenter time to power" refused in 6 s, USD 0: "the warehouse holds 0 current series that measure its own question (How many months does a data center wait from its request for power to its connection?) ... Held nearest: large loads with ERCOT's approval to energize; median months from interconnection request to operation (power plants', not loads')." (`runs/c905/refuse_dc.out`)
+- A niche that fits has its own series offered first, each marked with its measure, and the writer is told which to put the first trends on. At assembly a trend on a neighbour's series is left out while two of the niche's own stay.
+- Tests: `tests/test_session22000_fit.py` (20). The 66 test files that name the thesis: 1,064 passed, 11 skipped.
+
+## Fourteen niches ranked by fit (`docs/state/c905/niche_fit.md`)
+
+- Ten fit: ERCOT battery storage (5 series from 3 tables), time to connect new power plants (4), projects that leave the queue (4), curtailment and where the surplus goes (3), LNG export terminals (3), public EV fast charging (3), renewable natural gas (2), geothermal (2), wood pellets (2), uranium (2).
+- Four refused by name: datacenter time to power, gas plants beside data centers, large-load waits, nuclear restarts and uprates. These are the niches of the 27 failed tries before today, and the reason they failed.
+
+## Each try, its two scores, what blocked
+
+| Try | Niche | Run | Reader a | Reader b | What blocked |
+|---|---|---|---:|---:|---|
+| 1 | Merchant battery storage in ERCOT | `1e63d0` | 4 | 4 | Scope put tolled batteries out and then in; a "share" title over a level; a title verb against its Fact; January 2026 (Winter Storm Fern) as base, unnamed; Jupiter's USD 1.4 billion and GridStor's USD 120 million missing; a rescinded moratorium given as standing |
+| 2 | Battery storage in ERCOT | `453e79` | | | (being read) |
+
+Line 2 (every trend a real series that measures the niche) passed in try 1 from both readers for the fleet series. The verdicts are beside each report in `docs/state/c905/reports/`.
+
+## For Samuel's ruling
+
+- Bar line 7 forbids "a trend or title about batteries or storage". Both readers of try 1 asked for a ruling: read as written, no report on the best-fitting niche can pass it. Reader b did not fail the report on it; reader a said the report would fail on it alone, and failed it on other faults. Today's runs treat batteries as shown (`BATTERIES_SHOWN`, as since chain 825). Should a battery niche be written at all?
+
+## Part D, ready with no model call (`docs/state/c905/ready/`)
+
+- For each of the fourteen niches: the fit verdict; for the ten that fit, 30 charts, each with its values (CSV), a plain SVG, and a Python and a Stata file that reproduce it from the table alone. Every Python file was run and gives its chart's values. The Stata files were not run (no Stata on this machine).
