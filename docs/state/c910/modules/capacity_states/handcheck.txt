@@ -1,0 +1,3 @@
+solar: 8436 generators, 175,075 MW, in 51 states and territories; the 5 largest hold 52%: TX 35,079 MW (266); CA 26,016 MW (1172); FL 13,494 MW (229); AZ 9,695 MW (176); NC 7,283 MW (803)
+wind: 1587 generators, 168,148 MW, in 44 states and territories; the 5 largest hold 54%: TX 44,706 MW (246); OK 13,742 MW (75); IA 13,411 MW (158); KS 9,714 MW (56); IL 8,661 MW (63)
+nuclear: 96 generators, 103,698 MW, in 28 states and territories; the 2 largest hold 22%: IL 12,415 MW (11); PA 10,513 MW (9)
