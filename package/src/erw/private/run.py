@@ -35,7 +35,7 @@ from .. import ownfile
 from . import replication
 from .public import read_public
 from .seal import sealed
-from .workspace import LICENSE, PrivateWorkspaceRefused, Workspace, now_utc
+from .workspace import LICENSE, MADE_UP_LINE, PrivateWorkspaceRefused, Workspace, now_utc
 
 __all__ = ["run_bills", "run_battery", "PrivateRunRefused", "RETAIL", "SECTORS", "WHOLESALE", "FIELDS",
            "period_price", "saving", "intervals_in_month"]
@@ -185,6 +185,32 @@ def _public_months(ws: Workspace, table: str, entity: str, variable: str, unit: 
                                     "The run reads one value a month and chooses none.")
         months[month] = value
     return months, rows, facts
+
+
+def _made_up_lines(ws: Workspace, private_tables: List[str], public_facts: List[Optional[dict]]) -> List[str]:
+    """The lines an answer opens with when a file behind it says it is made up: a typed table whose file said so, a
+    public copy whose header says so. Empty when none does."""
+    out = []
+    mine = []
+    for t in private_tables:
+        with open(ws.path_of(t), encoding="utf-8", newline="") as f:
+            head = []
+            for text in f:
+                if not text.startswith("#"):
+                    break
+                head.append(text.rstrip("\r\n"))
+        if MADE_UP_LINE in head:
+            mine.append(t)
+    if mine:
+        out.append(f"FIXTURE. The file typed as {', '.join(mine)} said in its first lines that it is made up: these "
+                   "are not anyone's figures.")
+    theirs = [f["table"] for f in public_facts if f and f.get("fixture")]
+    if theirs:
+        out.append(f"FIXTURE. The copy of {', '.join(theirs)} says in its header that it is made up: these are not "
+                   "the table's prices.")
+    if out:
+        out.append("So this answer is a demonstration of the form, not a finding.")
+    return out
 
 
 def _money(v: Optional[float], places: int = 2) -> str:
@@ -352,8 +378,10 @@ def _run_bills(ws: Workspace, label: str, sector: str, hub: Optional[str]) -> di
     own_out["value"] = own_out["value"].map(repr)
     own_out.to_csv(folder / "inputs_private.csv", index=False, lineterminator="\n")
     _write_csv(folder / "inputs_public.csv", PUBLIC_COLUMNS, public_rows)
+    made_up = _made_up_lines(ws, [table], tables)
     manifest = {
         "run": "bills", "made": made, "label": label, "geo": geo, "sector": sector, "license": LICENSE,
+        "made_up": bool(made_up),
         "private_table": table, "retail": {"table": RETAIL["table"], "entity": retail_entity,
                                            "variable": RETAIL["variable"], "what": RETAIL["what"]},
         "wholesale": wconf, "wholesale_empty_because": why, "tables": tables,
@@ -367,7 +395,7 @@ def _run_bills(ws: Workspace, label: str, sector: str, hub: Optional[str]) -> di
 
     lines = [
         "ERW private run: the bills beside the prices held for the place and the months",
-        PRIVATE_LINE,
+        PRIVATE_LINE, *made_up,
         f"Made {made}. Label {label}; place {geo}; sector {SECTORS[sector]} ({sector}).",
         "",
         "What was set beside what",
@@ -546,7 +574,8 @@ def _run_battery(ws: Workspace, label: str, battery_kw, battery_kwh, round_trip)
         out["ts_utc"] = out["ts_utc"].dt.strftime(ownfile.TS_FMT)
         out["value"] = out["value"].map(repr)
         out.to_csv(folder / name, index=False, lineterminator="\n")
-    manifest = {"run": "battery", "made": made, "label": label, "license": LICENSE,
+    made_up = _made_up_lines(ws, [terms_table, meter_table], [])
+    manifest = {"run": "battery", "made": made, "label": label, "license": LICENSE, "made_up": bool(made_up),
                 "private_tables": [terms_table, meter_table], "tables": [],
                 "tool": "What a battery saves a customer (/battery/customer)",
                 "method": "docs/methods/battery_customer.md, section 3; docs/methods/private_data_battery.md",
@@ -559,7 +588,7 @@ def _run_battery(ws: Workspace, label: str, battery_kw, battery_kwh, round_trip)
 
     lines = [
         "ERW private run: what a battery saves a customer, on the reader's own terms and meter",
-        PRIVATE_LINE,
+        PRIVATE_LINE, *made_up,
         f"Made {made}. Label {label}.",
         "",
         "The nine numbers, and where each came from",

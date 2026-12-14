@@ -33,8 +33,8 @@ from typing import Dict, List, Optional
 import pandas as pd
 
 from .. import ownfile
-from .run import (PRIVATE_LINE, PUBLIC_COLUMNS, SEALED_LINE, WHOLESALE, PrivateRunRefused, _cell, _money, _private,
-                  _public_months, _terms_in_force, _text, _write_csv, intervals_in_month)
+from .run import (PRIVATE_LINE, PUBLIC_COLUMNS, SEALED_LINE, WHOLESALE, PrivateRunRefused, _cell, _made_up_lines,
+                  _money, _private, _public_months, _terms_in_force, _text, _write_csv, intervals_in_month)
 from .seal import sealed
 from .workspace import LICENSE, Workspace, now_utc
 
@@ -202,8 +202,10 @@ def _run_load(ws: Workspace, label: str, mw, price, share, hub) -> dict:
     public_rows += [dict(r, role="wholesale_count", table=conf["table"], license="public",
                          x_intervals_in_month=expected[r["ts_utc"][:7]]) for r in count_rows.to_dict("records")]
     _write_csv(folder / "inputs_public.csv", PUBLIC_COLUMNS, public_rows)
+    made_up = _made_up_lines(ws, [table], [facts])
     manifest = {
         "run": "load", "made": made, "label": label, "geo": geo, "license": LICENSE, "private_table": table,
+        "made_up": bool(made_up),
         "wholesale": {"table": conf["table"], "entity": entity, "variable": conf["variable"], "count": conf["count"],
                       "minutes": conf["minutes"], "tz": conf["tz"], "what": conf["what"]},
         "months": span, "tables": [facts],
@@ -220,7 +222,7 @@ def _run_load(ws: Workspace, label: str, mw, price, share, hub) -> dict:
     lines = [
         "ERW private run: a flat load's last twelve months at the hub's price, beside the same months on the "
         "reader's contract",
-        PRIVATE_LINE,
+        PRIVATE_LINE, *made_up,
         f"Made {made}. Label {label}; place {geo}.",
         "",
         "The numbers, and where each came from",

@@ -31,7 +31,7 @@ from typing import List, Optional
 from .. import ownfile
 from .seal import is_sealed
 from .shapes import shape_of_columns
-from .workspace import PrivateWorkspaceRefused, Workspace, now_utc
+from .workspace import MADE_UP_WORDS, PrivateWorkspaceRefused, Workspace, now_utc
 
 __all__ = ["pull", "read_public", "read_public_rows", "PUBLIC_MARK"]
 
@@ -156,7 +156,8 @@ def _facts(table: str, comments: List[str]) -> dict:
     def line(prefix: str) -> str:
         return next((c[len(prefix):] for c in comments if c.startswith(prefix)), "")
 
-    return {"table": table, "license": line("# License: "), "version": line("# Version: "), "cite": line("# Cite: ")}
+    return {"table": table, "license": line("# License: "), "version": line("# Version: "), "cite": line("# Cite: "),
+            "fixture": any(word in c for c in comments for word in MADE_UP_WORDS)}
 
 
 def read_public_rows(ws: Workspace, table: str, entity: str, variable: str, first: str, last: str,

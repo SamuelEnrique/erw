@@ -28,7 +28,7 @@ What you should see:
 - `add` prints "Typed as series: private/private_try_bills.csv, 12 rows" and "Nothing was sent".
 - Each `pull` prints "Copied" with a row count. This is the only step that uses the network.
 - `bills` prints six bill rows, each with a retail price and a wholesale price, then "In sum", then "Nothing was sent". It names December 2026 as a month held in part and not used.
-- The bills are fixtures (invented). The prices beside them are the ERW's real public rows. So the answer is a demonstration, not a finding: do not quote it.
+- The bills are fixtures (invented). The prices beside them are the ERW's real public rows. So the answer is a demonstration, not a finding: do not quote it. Since session 24007 the answer says this itself, in its third line ("FIXTURE. The file typed as private_try_bills said in its first lines that it is made up").
 - Then: airplane mode on, run the last line again. Same answer.
 - To clear it: `.venv\Scripts\python.exe -m erw.private add ... --replace` types over a table; deleting `C:\Users\lossa\erw-private` removes everything.
 
@@ -44,7 +44,7 @@ What you should see:
 - Three steps kept apart. `add` opens no connection. `pull` takes a table's name and never opens your rows. A run is sealed.
 - The seal stops, before it happens: a connection, a second program, a write outside the workspace (the Windows registry included), a call into a library through `ctypes`.
 - A bills or terms file saved from a spreadsheet is read as it is saved: empty columns to the right and empty rows at the end are passed over. Dates must be `2026-09-01` and numbers plain; anything else is refused with its line and what to write.
-- Tests: 156 in the five files `package/tests/test_private_*.py` (155 pass, 1 skipped on Windows: a symbolic link this account may not make; a Windows junction stands in for it there). `tests/test_session24003_private.py` runs them inside the landing gate.
+- Tests: 165 in the six files `package/tests/test_private_*.py` (164 pass, 1 skipped on Windows: a symbolic link this account may not make; a Windows junction stands in for it there). `tests/test_session24003_private.py` runs them inside the landing gate.
 - Fixtures: `package/tests/fixtures/private/`, every file named `fixture_...` and saying so. A test fails if a figure of a fixture's answer appears in a document.
 
 ## For your read

@@ -27,6 +27,11 @@ from typing import List, Optional
 __all__ = ["Workspace", "PrivateWorkspaceRefused", "default_folder", "LICENSE"]
 
 LICENSE = "private"
+# written into a typed table's header when the reader's file said, in its first lines, that it is made up (a test
+# fixture, an example): a run then says so in its answer, so that a demonstration is never read as a finding
+MADE_UP_LINE = ("# FIXTURE. The file typed said in its first lines that it is made up: invented numbers, not a real "
+                "bill, meter or contract.")
+MADE_UP_WORDS = ("FIXTURE", "MADE UP")
 MARKER = "ERW_PRIVATE_WORKSPACE.txt"
 MARKER_TEXT = """ERW private workspace
 

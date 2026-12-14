@@ -8,7 +8,7 @@ What it does: you type your own electricity bills, your meter's intervals or a c
 
 **No real bill, name, address or account number goes into the repository, a commit message, a log, an issue or a chat.** That includes a figure from a bill, a line of an answer, a screenshot of one, and the text of a refusal that quotes a cell of your file. The tool is built so that this takes no effort (your workspace cannot be inside a repository, and the tool writes only there), but the tool cannot stop a copy and paste. Read anything before you paste it.
 
-Every example file in the repository is a fixture: invented numbers, the file named `fixture_...`, in `package/tests/fixtures/private/`. They show each form. They are not anyone's bills.
+Every example file in the repository is a fixture: invented numbers, the file named `fixture_...`, in `package/tests/fixtures/private/`. They show each form. They are not anyone's bills. Each says `FIXTURE` in its first line, and a run that reads one opens its answer by saying so: "a demonstration of the form, not a finding".
 
 ## Before you start
 

@@ -31,8 +31,8 @@ from typing import Dict, List, Optional
 
 from .. import ownfile
 from .public import read_public_rows
-from .run import (PRIVATE_LINE, PUBLIC_COLUMNS, SEALED_LINE, STEP_HOURS, PrivateRunRefused, _money, _private, _text,
-                  _write_csv)
+from .run import (PRIVATE_LINE, PUBLIC_COLUMNS, SEALED_LINE, STEP_HOURS, PrivateRunRefused, _made_up_lines, _money,
+                  _private, _text, _write_csv)
 from .seal import sealed
 from .workspace import LICENSE, PrivateWorkspaceRefused, Workspace, now_utc
 
@@ -200,8 +200,10 @@ def _run_meter(ws: Workspace, label: str, hub: Optional[str]) -> dict:
     _write_csv(folder / "inputs_public.csv", PUBLIC_COLUMNS,
                [dict(r, role="wholesale_interval", table=conf["table"], license="public")
                 for r in public.to_dict("records")])
+    made_up = _made_up_lines(ws, [table], [facts])
     manifest = {
         "run": "meter", "made": made, "label": label, "geo": geo, "license": LICENSE, "private_table": table,
+        "made_up": bool(made_up),
         "wholesale": {"table": conf["table"], "entity": entity, "variable": conf["variable"],
                       "minutes": conf["minutes"], "tz": conf["tz"], "what": conf["what"]},
         "meter_minutes": step, "months": [m["month"] for m in months], "tables": [facts],
@@ -220,7 +222,7 @@ def _run_meter(ws: Workspace, label: str, hub: Optional[str]) -> dict:
     lines = [
         "ERW private run: the reader's meter intervals at the hub's interval price, beside the same energy spread "
         "evenly",
-        PRIVATE_LINE,
+        PRIVATE_LINE, *made_up,
         f"Made {made}. Label {label}; place {geo}.",
         "",
         "The numbers, and where each came from",

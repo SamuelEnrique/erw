@@ -41,7 +41,7 @@ import pandas as pd
 from .. import ownfile
 from ..ownfile import GEO_RE, RESERVED, REQUIRED, STANDARD, TS_FMT
 from . import shapes
-from .workspace import LICENSE, Workspace, now_utc
+from .workspace import LICENSE, MADE_UP_LINE, MADE_UP_WORDS, Workspace, now_utc
 
 __all__ = ["add", "PrivateFileRefused", "KINDS", "TERMS"]
 
@@ -127,6 +127,20 @@ def _date(text: str, what: str, line: int) -> date:
         return date.fromisoformat(t)
     except ValueError:
         raise PrivateFileRefused(f"line {line}: {what} is {text!r}, which is not a real date.")
+
+
+def _says_made_up(path: str) -> bool:
+    """Whether the reader's file says FIXTURE or MADE UP of itself: in its first line, or in a line beginning
+    with # among its first thirty. A word further down, in a row or a column's name, is not read: a real bill may
+    hold it (a lighting fixture's charge). The words themselves are not copied: the typed table gets one fixed
+    line."""
+    try:
+        with open(path, encoding="utf-8-sig", errors="replace", newline="") as f:
+            head = [next(f, "") for _ in range(30)]
+    except OSError:
+        return False
+    said = head[:1] + [text for text in head[1:] if text.startswith("#")]
+    return any(word in text for text in said for word in MADE_UP_WORDS)
 
 
 def _geo(state: Optional[str]) -> str:
@@ -472,7 +486,7 @@ def add(ws: Workspace, path, label: str, kind: str, state: Optional[str] = None,
         f"# License: {LICENSE}. Not ERW data. Keep this file out of any repository, upload or message.",
         f"# Kind: {kind}. Read: {read_at}. The name and the folder of the reader's file are not recorded; its "
         f"SHA-256 is {_sha256(path)}.",
-    ] + [f"# {r}" for r in rules]
+    ] + [f"# {r}" for r in rules] + ([MADE_UP_LINE] if _says_made_up(path) else [])
     tmp = ws.private / f"{table}.csv.part"
     with open(tmp, "w", encoding="utf-8", newline="") as f:
         f.write("\n".join(header) + "\n")
