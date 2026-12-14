@@ -8,6 +8,7 @@ For Samuel. Short bullets. Kept current; the newest state is at the top. Times U
 
 - **A reader of this chain fetched Halcyon's pages against its terms.** Its robots file allows the pages; its terms of use forbid access by any tool but a browser. Eleven requests to `halcyon.io` and one to `app.halcyon.io` were made before that line was read, and none after. Nothing from those copies is quoted or used. The copies sit in `runs/c910/pages/halcyon_*` on this machine, in a folder git ignores. Halcyon is described in part A from search summaries only, each marked, and needs your own reading in a browser.
 - **Times in the progress note before 11:29 were written a few minutes off** (corrected there). The commits' own times are exact.
+- **A regression was stopped for low memory at 13:07 UTC and not started again.** Claude Code stopped `runs/c910/answers_regress.py` (it asks again every earlier test question recorded as answered) when the laptop had 0.07 GB of 7.31 GB free. No Python of this chain was running besides it; the two largest processes were Windows' memory compression (3.0 GB) and Google Drive's (1.8 GB). What it guards, the three refusals of 13:06, is kept out of the landing request until it has run.
 
 ## Part A: the evidence file (pushed 11:42 UTC, 03:42 PST)
 
@@ -109,5 +110,5 @@ In `docs/state/landing_request_window1.md` on `wip/c910-notes`, under "Rows from
 ## Not done yet
 
 - A cold second read of the evidence file by a reader who saw none of the work (running), and its counts once more: main moved at 12:28 UTC (EPA AVERT's two tables registered: 720 tables).
-- Three faults in answers that existed before today, found by the side-by-side build and not mended yet: the queue answer gives MW to a question that asks for a share; the retail power answer gives the latest month to "last year", and reads "West Texas" as Texas.
+- Three faults in answers that existed before today, found by the side-by-side build: the queue answer gave MW to a question that asks for a share; the retail power answer gave the latest month to "last year", and read "West Texas" as Texas. Each is now a named refusal with a test on `wip/c910-research` (`6c499df89`). They are not in the landing request yet: the regression that asks every earlier test question again was stopped for low memory (above) and has not run on that commit.
 - The flat load's tons at EPA AVERT's marginal rate, beside the average: the table was registered on main at 12:28 UTC and is on neither Redivis nor the archive yet, so it cannot be read on this machine today.
