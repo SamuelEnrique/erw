@@ -31,6 +31,7 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 
 - 13:10 Part E, PG&E (California): its quarterly earnings slides (SEC 8-K exhibits, 11 decks fetched) give the data-center pipeline by stage, February 2025 to September 2026; 56 rows in the internal table analysis_internal/pge_data_center_pipeline.csv (runs/c900/pge_slides.py). CenterPoint's releases name no queue figure (runs/c900/centerpoint.out).
 - 13:08 Part E, Dominion: 12 earnings exhibits from the SEC hold no data-center capacity figure (risk factors only); recorded under leads.
+- 13:10 Part E, Southern, Entergy, Xcel, AEP: SEC earnings exhibits searched; only AEP's state GW figures (two dates, system-wide); recorded under leads, no table.
 ## To finish (if this window stops before Part C lands)
 
 Part C (`wip/c900-C`, head `0ee832eb4`, merged with main 01950e859) lands only after 22:30 UTC on 14 December (after

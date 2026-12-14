@@ -167,6 +167,14 @@ Script `runs/c900/ieso_waits.py` (its docstring is the method in full), output `
   October 2026 (`d-ex99.htm`, 25 requests, `runs/c900/sec_slides.py`) mention data centers only in the risk factors;
   no contracted or requested capacity is stated in them (`runs/c900/dominion_read.out`). Its slides are not filed with
   the SEC, and the Virginia commission's site is paused.
+- **Southern Company, Entergy, Xcel, AEP (session 21020):** each one's earnings exhibits filed with the SEC from 2024
+  (`runs/c900/sec_slides.py`, 12 a company, about 25 requests each; Xcel's carry no exhibit the script's pattern
+  finds) were searched for a pipeline, queue or large load stated in GW. Southern's and Entergy's: none. AEP's two
+  releases state system-wide figures (all its states, Texas among them): on 29 October 2025, "28 gigawatts (GW) of load
+  additions by 2030 ... backed by Electric Service Agreements or Letters of Agreement and ... supported by an additional
+  190 GW of load requests at various stages of development"; on 12 February 2026, "signed agreements for an additional
+  28 gigawatts (GW) of load since last October, bringing the incremental demand to 56 GW of new load by 2030"
+  (`runs/c900/aep_read.out`). Two dated statements, not a series; nothing written to a table.
 - **SPP's High Impact Large Load process**: no request-level list found published; SPP's own figures are aggregates.
 
 ## PG&E (California): the data-center pipeline by stage, quarter by quarter (session 21018)
