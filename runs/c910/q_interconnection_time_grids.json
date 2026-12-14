@@ -1,0 +1,16 @@
+[
+ {"key": "v03", "question": "For solar projects that reached operation in ERCOT, how many months did it take from interconnection request to operation, against CAISO?"},
+ {"key": "w2", "question": "How long did solar projects take from interconnection request to operation in ERCOT against CAISO?"},
+ {"key": "w3", "question": "Interconnection request to operation for solar: the median months in ERCOT compared with CAISO?"},
+ {"key": "three", "question": "How long did projects take from interconnection request to operation in ERCOT versus CAISO versus SPP?"},
+ {"key": "y24", "question": "How long did battery projects that reached operation in 2024 take from interconnection request to operation in ERCOT against CAISO?"},
+ {"key": "r1", "question": "How long did solar projects take from interconnection request to operation in ERCOT against New York?"},
+ {"key": "r2", "question": "How long did solar projects take from interconnection request to operation in ERCOT against PJM?"},
+ {"key": "r3", "question": "How long did nuclear projects take from interconnection request to operation in ERCOT against CAISO?"},
+ {"key": "r4", "question": "How long will solar projects take from interconnection request to operation in ERCOT against CAISO next year?"},
+ {"key": "r5", "question": "How long did solar projects take from interconnection request to operation in ERCOT in 2023 against 2024?"},
+ {"key": "keep1", "question": "How long did projects take from interconnection request to commercial operation in ERCOT?"},
+ {"key": "b07", "question": "What would a 100 MW data center pay for power in Northern Virginia against Dallas?"},
+ {"key": "i04", "question": "How many data center projects in the ERW's tracker name on-site gas as their power source, against nuclear?"},
+ {"key": "i05", "question": "How many dollars of energy deals with an AI lab or a data center operator as the buyer were announced in each quarter of 2026?"}
+]
