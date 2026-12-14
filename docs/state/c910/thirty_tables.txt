@@ -1,0 +1,42 @@
+v01 answered | battery_spread_hubs (new) | tables: ercot_all_hub_prices_history (public) | hand check files: handcheck_v01.txt, handcheck_y25.txt
+v02 refused
+v03 answered | interconnection_time_grids (new) | tables: interconnection_durations (public) | hand check files: handcheck_three.txt, handcheck_v03.txt
+v04 refused
+v05 refused
+v06 refused
+v07 refused
+v08 refused
+l01 answered | battery_month_revenue (new) | tables: battery_stack_monthly (public) | hand check files: handcheck.out
+l02 answered | premium_years_count (new) | tables: ercot_peak_premium_annual (public) | hand check files: handcheck_l02.txt
+l03 answered | ercot_hub_price | tables: ercot_all_hub_prices_history (public) | hand check files: none in this chain
+l04 answered | spot_price_years (new) | tables: eia_fuel_spot_prices (public) | hand check files: handcheck.out
+l05 answered | ercot_as_price_year (new) | tables: ercot_as_prices_daily (public) | hand check files: handcheck.out
+l06 answered | queue_outcomes (new) | tables: lbnl_interconnection_queue (public) | hand check files: handcheck.out
+l07 refused
+l08 answered | ercot_reserve_margin | tables: ercot_cdr_reserve_margins (public) | hand check files: none in this chain
+b01 answered | flat_load_dollars_tons (new) | tables: ercot_all_hub_prices_history (public); iso_hub_prices_history (license needed); iso_dam_hub_prices (license needed); carbon_intensity_hourly (public) | hand check files: handcheck_b01.txt, handcheck_b02.txt, handcheck_ex.txt
+b02 answered | flat_load_dollars_tons (new) | tables: ercot_all_hub_prices_history (public); iso_hub_prices_history (license needed); iso_dam_hub_prices (license needed); carbon_intensity_hourly (public) | hand check files: handcheck_b01.txt, handcheck_b02.txt, handcheck_ex.txt
+b03 answered | large_loads_texas_peak_share | tables: ercot_large_load_status (public) | hand check files: none in this chain
+b04 refused
+b05 answered | ercot_hub_price | tables: ercot_all_hub_prices_history (public) | hand check files: none in this chain
+b06 answered | caiso_curtailment_hours (new) | tables: caiso_curtailment_intervals (public) | hand check files: handcheck.out
+b07 refused
+b08 refused
+i01 answered | battery_fleet_years (new) | tables: storage_buildout_monthly (public) | hand check files: handcheck.out
+i02 answered | datacenter_construction_growth | tables: census_c30_construction_monthly (public) | hand check files: none in this chain
+i03 refused
+i04 refused
+i05 refused
+i06 answered | nuclear_outage_year | tables: eia_nuclear_outages_daily (public) | hand check files: none in this chain
+
+new modules and their tables:
+  battery_fleet_years | storage_buildout_monthly | READS {}
+  battery_month_revenue | battery_stack_monthly | READS {}
+  battery_spread_hubs | ercot_all_hub_prices_history | READS {}
+  caiso_curtailment_hours | caiso_curtailment_intervals | READS {}
+  ercot_as_price_year | ercot_as_prices_daily | READS {}
+  flat_load_dollars_tons | ercot_all_hub_prices_history, iso_hub_prices_history, iso_dam_hub_prices, carbon_intensity_hourly | READS {'iso_hub_prices_history': ['CAISO', 'SPP'], 'iso_dam_hub_prices': ['CAISO', 'ERCOT', 'SPP']}
+  interconnection_time_grids | interconnection_durations | READS {}
+  premium_years_count | ercot_peak_premium_annual | READS {}
+  queue_outcomes | lbnl_interconnection_queue | READS {'lbnl_interconnection_queue': ['Berkeley Lab']}
+  spot_price_years | eia_fuel_spot_prices | READS {}

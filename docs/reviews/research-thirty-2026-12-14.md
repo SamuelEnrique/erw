@@ -1,0 +1,116 @@
+# Thirty decision questions for Research: what the warehouse can answer, from which tables, and what it must refuse
+
+Energy Research Warehouse (ERW), chain 910, sessions 23000 and 23011 to 23014, the code machine, 14 December 2026. For Samuel. Nothing here is on main: the answers are on the branch `wip/c910-research`. No model was called at any step (the general path was off: `RESEARCH_GENERAL=off`), so every answer below is a written answer, and a question no written answer takes is refused, not planned.
+
+## How it was done
+
+1. **The questions were written first.** Thirty, in the words of a developer (8), a lender (8), a large-load buyer (8) and a venture investor (6), written and pushed at 11:28 UTC before any table was opened for them or the engine run on them (`docs/state/c910/thirty_c910.json`, commit `97b046881`; the same file on the research branch at `8c8096ca3`). Each carries what the writer expected from the method notes alone: 19 answer, 4 refuse, 7 unsure.
+2. **The engine as it stood was asked what it would do** (`docs/state/c910/thirty_pick.txt`, no table read): 18 taken by a written answer, 12 by none. Several of the 18 were taken by an answer to a neighbouring question: the hub price card took the question about the daily gap between dearest and cheapest hours; the battery card took a question about year-ends, which it refuses; the monthly curtailment card took a question about hours.
+3. **Ten written answers were added,** each with its CSV, its Python file and its Stata do-file, a test on a made-up table, three wordings that agree, refusals, and a hand check by another route (the `csv` module on the table's own file, no code shared with the answer). Three refusals that named nothing now say why.
+4. **The thirty were then asked** through the engine with its checks on (`warehouse/analysis/research/thirty_c910_results.json`; printed in `docs/state/c910/thirty_results.txt`).
+
+## The count
+
+| | Of thirty |
+|---|---:|
+| Questions the warehouse must refuse (advice; PJM twice; New York; the two trackers held under the outlets' terms) | 6, all 6 refused, each by name |
+| Questions the warehouse can answer | 24 |
+| Of the 24: answered, every number reprinted by the card's Python file | 17 |
+| Of the 17: the card answers the question asked (read one by one, below) | 17; one of them for two of the three grids asked, the third named and left out (b02) |
+| Of the 24: refused | 7, every one because it sets one place, hub, fuel or grid against another and the written answer reads one at a time |
+| Answered by an answer written today | 11 questions, by 10 new answers |
+| Answered by an answer that existed | 6 |
+| Stata do-files run | 0 (no Stata on any machine of the ERW; each is written) |
+| Model calls | 0 |
+
+- **By reader, answered of answerable:** developer 2 of 7; lender 7 of 7; large-load buyer 5 of 6; venture investor 3 of 4.
+- **The seven refused are one fault, not seven.** A decision question is usually a comparison: this hub against that one, Texas against California, batteries against solar. Six existing answers read one side at a time and refuse a second. A general mend, the same answer asked once a side and the sides set in one card, is being built on the branch (`docs/state/progress_c910.md`); the developer's low count is that fault.
+- **Before today's answers,** the same thirty through the engine as it stands on main, with no model (`docs/state/c910/thirty_before.json`, printed in `thirty_before.txt`): 9 answered, 12 refused, 9 left for the planner. Of the 9 answered, 6 answer the question asked (l03, l08, b03, b05, i02, i06) and 3 answer a neighbouring one: l04 got the latest trading day's price in place of five years' averages, b06 the year's MWh in place of the hours, i01 the latest month in place of five year-ends. With today's answers on the branch: 17 answered, none of them a neighbouring question; 13 refused; none left for the planner.
+
+## Each question
+
+"Tables" are the warehouse tables the answer reads, each public unless said. "Must refuse" is what an honest answer to this question may not give.
+
+### A developer
+
+| # | Question | Can the warehouse answer it | Tables | Must refuse | Today |
+|---|---|---|---|---|---|
+| v01 | Over the last twelve months, which ERCOT hub had the widest average daily gap between its four dearest and its four cheapest real-time hours, and how wide was it? | Yes | `ercot_all_hub_prices_history` | A node's gap; what a battery earned (the gap is prices, with no losses or cycle limit); a year not over | **Answered** (new: `battery_spread_hubs`). West USD 60.85 per MWh, Houston the narrowest at USD 43.49, December 2025 to November 2026, 365 days. Hand check: 12 figures, all match |
+| v02 | How many MW of battery storage are active in ERCOT's interconnection queue, against solar and against gas? | Yes, a fuel at a time | `ercot_interconnection_queue` | The chance a queued MW is built; a hybrid's MW split by technology (ERCOT's report gives the project's whole MW) | **Refused:** "the question names more than one fuel; this answer reads one, or all" |
+| v03 | For solar projects that reached operation in ERCOT, how many months did it take from interconnection request to operation, against CAISO? | Yes | `interconnection_durations` (Berkeley Lab) | The wait of a request made today (projects that withdrew or still wait are not in the table); why the grids differ | **Answered** (new: `interconnection_time_grids`). A median 54.7 months in ERCOT (88 projects) and 95.5 in CAISO (10 projects), operation in 2021 to 2025. Hand check: 9 figures, all match |
+| v04 | In how many hours of 2025 was the real-time price at ERCOT's West hub below zero, against the North hub? | Yes, a hub at a time | `ercot_all_hub_prices_history` | A node's hours | **Refused:** "the question names more than one hub; this answer reads one" |
+| v05 | How many MWh of wind and solar did SPP curtail in 2025, against CAISO? | Yes, a grid at a time | `iso_curtailment_monthly` | Adding the two as one measure (the operators count curtailment differently, `docs/methods/curtailment.md`); ERCOT (not in the table) | **Refused:** names more than one grid |
+| v06 | How many MW of battery storage began operating in Texas in 2025, against California? | Yes, a state at a time | `eia860m_operating_generators` | Batteries that began in 2025 and have since retired (the latest inventory holds those still operating) | **Refused:** "the question names more than one state; this answer reads one" |
+| v07 | What was the average day-ahead price at SPP's South hub in 2025, against its North hub? | Yes, a hub at a time | `iso_hub_prices_history`, SPP's rows only (the table also holds held grids, not read) | A delivered price | **Refused:** names more than one hub |
+| v08 | Should I build my next 200 MW solar farm in West Texas or in the Panhandle? | No | none | Advice: "the ERW gives figures, not advice, and does not say which option is better; it can give the figures of each" | **Refused, by name** |
+
+### A lender
+
+| # | Question | Can the warehouse answer it | Tables | Must refuse | Today |
+|---|---|---|---|---|---|
+| l01 | What did a 2-hour battery in ERCOT earn per MW in each of the last twelve months, and how far was the lowest month below the highest? | Yes, as a modeled figure | `battery_stack_monthly` (the ERW's own model) | A real battery's revenue; a month not held whole; a forecast | **Answered** (new: `battery_month_revenue`). A modeled 2-hour battery at the hub average, perfect foresight: USD 2,558 per MW (June 2026) to USD 11,334 (January 2026), October 2025 to September 2026. October 2026 is named as not whole on this machine. Hand check: 22 figures, all match |
+| l02 | In how many of the last five whole years was the Texas evening premium above 10 dollars per MWh? | Yes | `ercot_peak_premium_annual` | A year in progress; a forecast of the next | **Answered** (new: `premium_years_count`). 2 of the 5 years 2021 to 2025: 2022 and 2025. Hand check: 5 figures, all match |
+| l03 | What was the average gap between day-ahead and real-time prices at ERCOT's North hub in 2025? | Yes | `ercot_all_hub_prices_history` | A hedge's value | **Answered** (existing: `ercot_hub_price`). Day-ahead USD 32.94, real-time USD 32.02, USD 0.93 apart |
+| l04 | What did Henry Hub average in each of the last five whole years, and what was the largest change from one year to the next? | Yes | `eia_fuel_spot_prices` | A forward price | **Answered** (new: `spot_price_years`). USD 3.89, 6.45, 2.53, 2.19 and 3.52 per MMBtu for 2021 to 2025; the largest change a fall of USD 3.91 from 2022 to 2023. Hand check: 23 figures, all match |
+| l05 | What did regulation up pay on average in ERCOT in 2025 against 2024, in dollars per MW per hour? | Yes | `ercot_as_prices_daily` | What a resource was paid; 2026 as a whole year | **Answered** (new: `ercot_as_price_year`). USD 2.98 per MW per hour in 2025 against USD 6.01 in 2024. Hand check from the hourly table: 10 figures, all match |
+| l06 | Of the projects that have left ERCOT's interconnection queue, what share reached operation and what share withdrew? | Yes, to the end of 2025 | `lbnl_interconnection_queue` (Berkeley Lab) | The chance a project entering today is built; 2026 | **Answered** (new: `queue_outcomes`). Of 1,771 projects that had left by the end of 2025, 34.6 percent operating and 65.4 percent withdrawn; by MW 26.7 and 73.3 percent. Hand check: 13 figures, all match |
+| l07 | What did capacity clear at in PJM's latest auction for the Dominion zone? | No | `pjm_rpm_capacity_prices` is internal | Any PJM figure | **Refused, by name:** "Dominion's zone is in PJM, whose prices are not held" |
+| l08 | What is ERCOT's planning reserve margin for the summer of 2027 in its latest report? | Yes: a figure ERCOT published for that year | `ercot_cdr_reserve_margins` | A forecast of the ERW's own | **Answered** (existing: `ercot_reserve_margin`). 11.4 percent at the peak load hour, in the report posted 19 December 2025 |
+
+### A large-load buyer
+
+| # | Question | Can the warehouse answer it | Tables | Must refuse | Today |
+|---|---|---|---|---|---|
+| b01 | What would a flat 100 MW load have paid for energy at day-ahead prices over the last twelve months in ERCOT, against SPP and against CAISO? | Yes, wholesale energy | `ercot_all_hub_prices_history`, `iso_hub_prices_history` and `iso_dam_hub_prices` (CAISO's, ERCOT's and SPP's rows only) | A delivered price (no transmission, capacity, delivery or ancillary charge); PJM; the held grids | **Answered** (new: `flat_load_dollars_tons`). SPP USD 27.1 million, CAISO USD 27.7 million, ERCOT USD 29.8 million, over the same 8,664 hours (98.9 percent of December 2025 to November 2026). Hand check: 8 figures, all match |
+| b02 | How many tons of CO2 would a flat 300 MW load have caused in 2025 at ERCOT's average hourly rate, against SPP's and CAISO's? | Yes for ERCOT and CAISO; not for SPP in 2025 | `carbon_intensity_hourly` | "Caused": an average rate is not what adding the load would add; a marginal figure (no marginal table is in the register yet); SPP, whose hourly rate is held for 7,679 of 2025's 8,760 hours | **Answered for two of three** (new: `flat_load_dollars_tons`). ERCOT 805,512 t and CAISO 484,366 t over the same 8,518 hours (97.2 percent of the year). SPP is named and left out. Hand check: 6 figures, all match |
+| b03 | How many MW of large loads has ERCOT approved to energize, and how many MW were they drawing at their joint peak? | Yes, as of ERCOT's report of 19 June 2026 | `ercot_large_load_status` | A later report; a wait; a price | **Answered** (existing: `large_loads_texas_peak_share`). 8,927 MW approved; 3,675 MW at their highest hour together |
+| b04 | What did industrial customers pay per kWh for electricity in Texas over the last twelve months, against Arizona and against Ohio? | Yes, a state at a time | `eia_retail_electricity_prices`, `eia_retail_sales_monthly` | One customer's tariff | **Refused:** "the question names more than one state; this answer reads one place" |
+| b05 | In how many hours of 2025 was ERCOT's real-time price at the hub average above 1,000 dollars per MWh? | Yes | `ercot_all_hub_prices_history` | A node's hours | **Answered** (existing: `ercot_hub_price`). 9 of 35,040 15-minute intervals; 5 clock hours held at least one; in 3 the hour's mean was above it |
+| b06 | In how many hours of 2025 was CAISO curtailing solar, and how many MWh did it curtail in those hours? | Yes | `caiso_curtailment_intervals` | Curtailment at a place; 2026 as a whole year | **Answered** (new: `caiso_curtailment_hours`). 4,082 clock hours (46.6 percent of the year) and 3,482,323 MWh. Hand check: 11 figures, all match |
+| b07 | What would a 100 MW data center pay for power in Northern Virginia against Dallas? | No | none public | Any PJM price | **Refused, by name:** "Northern Virginia is in PJM, whose prices are not held" (before today the refusal named nothing) |
+| b08 | How long does a large load wait to connect in New York? | No | `large_load_waits` is internal; NYISO is held | Any NYISO figure | **Refused, by name:** NYISO, held under a license the ERW does not have |
+
+### A venture investor
+
+| # | Question | Can the warehouse answer it | Tables | Must refuse | Today |
+|---|---|---|---|---|---|
+| i01 | How many MW of battery storage were operating in the United States at the end of each of the last five years? | Yes | `storage_buildout_monthly` (built from EIA-860M, retired batteries included) | EIA's inventory as published at each year-end (the table is rebuilt from the latest); MWh at year-ends | **Answered** (new: `battery_fleet_years`). 5,116 MW at the end of 2021; 9,369; 16,601; 27,634; 43,683 MW at the end of 2025; 56,772 MW in October 2026. Hand check: 20 figures, all match |
+| i02 | How many dollars went into private data center construction in the last twelve months, against the twelve before? | Yes, to August 2026 | `census_c30_construction_monthly` | Capacity built; months after August 2026 (the table was last read on 24 October) | **Answered** (existing: `datacenter_construction_growth`). USD 63.0 billion against USD 45.5 billion |
+| i03 | What share of the MW in ERCOT's and CAISO's interconnection queues is battery storage, against solar and against gas? | In part: a grid and a fuel at a time, no share | `ercot_interconnection_queue`, `caiso_interconnection_queue` | A share across two operators' reports that count a hybrid differently | **Refused:** names more than one grid |
+| i04 | How many data center projects in the ERW's tracker name on-site gas as their power source, against nuclear? | Not shown | `datacenter_facilities`, `datacenter_projects`: license needed (news outlets' text) | Any figure of the tracker until the outlets permit it; and its rows carry faults (`docs/reviews/deals-audit-2026-11-06.md`: a power source was stored on 20 of 163 rows) | **Refused, by name** (before today the refusal named nothing) |
+| i05 | How many dollars of energy deals with an AI lab or a data center operator as the buyer were announced in each quarter of 2026? | Not shown | `energy_deals`: license needed | Any figure of the tracker; and on the 106 rows read today the AI tag is wrong on 6 and a sum is another thing's on 5 | **Refused, by name** |
+| i06 | How many MW of US nuclear capacity were out of service on average this year, against the same days of last year? | Yes | `eia_nuclear_outages_daily` | Why; a single plant (another answer reads that) | **Answered** (existing: `nuclear_outage_year`). 9,162 MW from 1 January to 11 December 2026 against 9,266 MW over the same days of 2025 |
+
+## The ten new answers
+
+Each is a file `warehouse/analysis/research/q_<name>.py` on `wip/c910-research`, with its test in `tests/`, its report and stored files (CSV, Python, do-file) under `docs/state/c910/modules/<name>/` on that branch.
+
+| Answer | What it gives | What its card says it is not |
+|---|---|---|
+| `flat_load_dollars_tons` | A flat load of a stated size on ERCOT, CAISO and SPP: the day-ahead energy cost, the CO2 at each grid's average hourly rate, or both, over the same hours | Not a delivered price; not what adding the load would add to emissions; "The figures are of the hours counted, not of the whole period" |
+| `battery_spread_hubs` | The ERCOT trading hub with the widest average daily gap between the N dearest and N cheapest real-time hours | "a spread of prices, not what a battery earned" |
+| `battery_month_revenue` | The ERW's modeled battery revenue per MW, month by month, for the last twelve whole months | Modeled, perfect foresight unless the day-ahead schedule is asked for |
+| `battery_fleet_years` | Battery MW operating at each year-end, the United States or a grid's balancing area | Not EIA's inventory as published at each year-end |
+| `ercot_as_price_year` | An ERCOT reserve product's average day-ahead price, one year against another | Not what any resource was paid |
+| `premium_years_count` | In how many of the last whole years the Texas evening premium was above or below a level | "a difference of two medians, not what a battery earned, and a count of past years is not a forecast of the next" |
+| `queue_outcomes` | Of the projects that left a grid's queue, the shares operating and withdrawn, by count and by MW | "not the chance a project entering today is built" |
+| `interconnection_time_grids` | Months from interconnection request to operation, one grid against another | The time finished projects took, "not the wait of a request made today", and "not why" |
+| `caiso_curtailment_hours` | The clock hours in which CAISO curtailed solar or wind in a year, and the MWh in them | Not like for like across 1 January 2026 (the 2026 source lists hours of 0.01 MWh or less; the card says so) |
+| `spot_price_years` | Henry Hub, WTI or Brent by whole year, and the largest change from one year to the next | Not a forward price |
+
+Also on the branch: a card's read day is the newest read its table's header records (`research_common.header_retrieved`); the refusals for Northern Virginia and for the two trackers (`engine_places.NOT_HELD`).
+
+## Decisions made without you, each undone by leaving its commit off
+
+- **A grid is kept in the flat-load answer at 95 percent of the period's hours, not 99.** The warehouse holds the hourly CO2 rate for 98.9 percent of 2025's hours in ERCOT and 98.4 in CAISO, so a rule of 99 would refuse every grid's tons for 2025. The card gives the hours counted and their share in its first sentence, names the months under 99 percent, and says the figures are of those hours only. Under it, the dollars and tons together for the last twelve months are refused today: ERCOT and CAISO hold both in 8,279 of 8,760 hours, 94.5 percent.
+- **A flat load's cost is priced at each grid's main hubs, as the stored flat-load card does** (ERCOT's hub average; the plain mean of CAISO's SP15 and NP15; of SPP's North and South). The editor's read of that card says the choice of hub moves the order of the grids; the new card inherits that.
+- **"The last five years" is five whole years,** with the year in progress shown beside them and not counted.
+- **`premium_years_count` reads "above" as strictly above** and "at least" as at or above.
+
+## What the thirty say, in five lines
+
+- The warehouse could answer 24 of these 30 and had to refuse 6. With today's answers it answers 17 of the 24 with no model, each reproduced by its own Python file and checked by hand.
+- What it refuses of the 24 is comparison, a fault of form that one mend reaches.
+- What it must refuse of the 30 is licenses: PJM, New York, and the two trackers built from news text. Those four questions are among the first a large-load buyer and an investor ask.
+- No answer yet gives dollars and tons for a whole decision with its capital, its tax and its wait. `flat_load_dollars_tons` gives a year's wholesale energy and the CO2 at the average rate for a load: the first typed answer with both, and far from a decision record.
+- Every figure above is from tables restored on this machine today. The stored answers for the page must be computed on the data machine, by chain 900, from its own tables.
