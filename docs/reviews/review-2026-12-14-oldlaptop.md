@@ -97,7 +97,7 @@ For Samuel. Short bullets. Kept current; the state now is first, then each part 
   - The page is internal only, and none of the twelve stored cards is among them.
   - Mended on the branch (C910-8): five kinds of condition join the engine's list; four answers mended one by one. After it, 6 of the 20 are answered, none with a neighbouring answer; 14 go to no written answer.
   - The list of conditions is longer and is still a list. A condition worded another way is still dropped.
-- **A fifth twenty, at 15:41 UTC, was aimed at the hour's new code and caught six of the eight it answered** (the same review, its own section). Three were by the reading of "highest" added twenty minutes before: "in each month" and "the second-highest" given the year's highest, a count of times at the price cap given the year's means. Each is mended with a test, and C910-12 carries them.
+- **A fifth twenty, at 15:41 UTC, was aimed at the hour's new code and caught six of the eight it answered** (the same review, its own section). Three were by the reading of "highest" added at 15:35 UTC, six minutes before the twenty were written down: "in each month" and "the second-highest" given the year's highest, a count of times at the price cap given the year's means. Each is mended with a test, and C910-12 carries them.
   - For your read: of the 64,099 MW that entered CAISO's queue in 2020, 0.2 percent had reached operation by the end of 2025; 72.8 percent had withdrawn.
 - **Three refusals now say why:** Northern Virginia is in PJM; the deal tracker and the data center tracker are held under the news outlets' terms.
 
