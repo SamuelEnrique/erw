@@ -120,10 +120,21 @@ def compute(in_dir=None, question=None):
             rows.append({"hub": HUBS[node], "node": node, "month": m, "hours_each_end": k, "days": int(len(x)), "sum_daily_gap_usd_mwh": round(float(x["gap"].sum()), 6),
                          "widest_day": x.loc[x["gap"].idxmax(), "day"], "widest_day_gap_usd_mwh": round(float(x["gap"].max()), 6),
                          "table": TABLES[0], "market": "ercot_rtm", "read": read.loc[m]})
-    asks = (f"At which ERCOT trading hub was the average daily gap between {_ends(k)} widest, {words}?"
+    # chain 910 (session 23017, the third twenty's k12): the hubs the question names lead the first sentence. All four are still
+    # computed and ranked; a hub named is read by its word, and "West Texas" is not the West hub
+    ql = (question or "").lower()
+    asked = [name for name in HUBS.values() if re.search(rf"\b{name.lower()}\b(?! texas)", ql)]
+    asked = asked if 0 < len(asked) < len(HUBS) else []
+    asks = ((f"At ERCOT's {_and(asked)} hub{'s' if len(asked) > 1 else ''}, what was the average daily gap between {_ends(k)}, {words}, and at which "
+             "of the four trading hubs was it widest?" if asked else
+             f"At which ERCOT trading hub was the average daily gap between {_ends(k)} widest, {words}?")
             + ("" if stated else " (No number of hours was named: four at each end.)"))
     return rows, {"tables": [table_line(t_, in_dir) for t_ in TABLES], "asks": asks, "words": words, "days": len(days),
-                  "days_period": sum(pd.Period(m, "M").days_in_month for m in months), "k": k}
+                  "days_period": sum(pd.Period(m, "M").days_in_month for m in months), "k": k, "asked": asked}
+
+
+def _and(parts):
+    return parts[0] if len(parts) == 1 else ", ".join(parts[:-1]) + " and " + parts[-1]
 
 
 def numbers(rows):
@@ -147,6 +158,12 @@ def card(rows, meta, n):
     order = sorted({r["hub"] for r in rows}, key=lambda hub: -n[f"{hub.lower()}_gap_usd_mwh"])
     sub = (f"{meta['words'][0].upper() + meta['words'][1:]}, the average daily gap between {_ends(k)} was widest at "
            f"ERCOT's {n['widest_hub']} hub, USD {fmt(n['widest_gap_usd_mwh'], 2)} per MWh, and narrowest at {n['narrowest_hub']}, USD {fmt(n['narrowest_gap_usd_mwh'], 2)}")
+    asked = meta.get("asked") or []
+    if asked and set(asked) != {n["widest_hub"], n["narrowest_hub"]}:      # the hubs asked first, then where they stand among the four
+        said = _and([f"USD {fmt(n[a.lower() + '_gap_usd_mwh'], 2)} per MWh at {'ERCOT' + chr(39) + 's' if i == 0 else 'the'} {a} hub" for i, a in enumerate(asked)])
+        sub = (f"{meta['words'][0].upper() + meta['words'][1:]}, the average daily gap between {_ends(k)} was {said}; of the four trading hubs it was "
+               f"widest at {n['widest_hub']} (USD {fmt(n['widest_gap_usd_mwh'], 2)}) and narrowest at {n['narrowest_hub']} "
+               f"(USD {fmt(n['narrowest_gap_usd_mwh'], 2)})")
     why = ("By hub, USD per MWh: " + "; ".join(f"{hub} {fmt(n[hub.lower() + '_gap_usd_mwh'], 2)}" for hub in order)
            + f". The hubs are USD {fmt(n['hubs_apart_usd_mwh'], 2)} apart. Counted over {fmt(n['days'], 0)} of the period's {fmt(meta['days_period'], 0)} days, those on which "
            f"every hub holds at least 23 hours. The widest single day at {n['widest_hub']} was {n['widest_hub_widest_day']}, USD "

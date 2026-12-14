@@ -65,6 +65,16 @@ def read_question(question):
     if group:      # a group of fuels is not one of the report's technologies, and the answer does not draw the group's line
         raise NoData(f"the question names {group.group(1)}, a group of fuels; this answer reads the fuels by name (battery storage, solar, wind, gas, "
                      "nuclear) and does not add them into a group")
+    # chain 910 (session 23017, the third twenty's k01 and k04): a pairing of two technologies, and a comparison with an earlier day
+    pair = re.search(r" (paired with|paired|pairs|hybrids?|co located|colocated|combined with|together with|plus|with (?:battery |energy )?storage|"
+                     r"with batter\w*|with solar|with wind) ", q)
+    if pair:
+        raise NoData(f"the question asks about projects \"{pair.group(1)}\"; this answer counts a project under each fuel it names and gives no "
+                     "share for a pairing of two (its second paragraph says how many of a fuel's projects name another technology)")
+    then = re.search(r" (a year ago|year ago|a year earlier|year earlier|the year before|last year|years ago|a month ago|changed|change|grown|growth|grew|risen|rose|fallen|fell|trend|over time|since|than it was|than before) ", q)
+    if then:
+        raise NoData(f"the question says \"{then.group(1)}\"; a queue is read as its report stands on one day, and this answer does not compare "
+                     "it with an earlier day")
     fat = {f: min(q.find(w) for w in words if w in q) for f, words in queue.ASKED_FUEL.items() if any(w in q for w in words)}
     fuels = sorted(fat, key=fat.get) or list(FUEL_WORDS)
     gone = re.search(r" (withdr\w*|completed|operating|operational|in service|left|built) ", q)

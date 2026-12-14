@@ -156,6 +156,11 @@ def compute(in_dir=None, question=None):
     span = SPAN_NOT_READ.search(w)
     if span:
         raise NoData(f"the question names a span this answer does not read ({span.group(1)}); it reads a calendar year named, or the last twelve whole months")
+    # chain 910 (session 23017, the third twenty's k10): "real-time energy" was given day-ahead dollars
+    rt = re.search(r" (real time|realtime|rtm|rt|spot|15 minute|five minute|5 minute) ", " " + re.sub(r"[^a-z0-9]+", " ", (question or "").lower()) + " ")
+    if rt:
+        raise NoData(f"the question asks for {rt.group(1)} prices; this answer prices the load at each grid's day-ahead hourly prices and reads no "
+                     "real-time price")
     if " marginal " in w:      # chain 910 (n03): refused by name, where before the question went to no answer at all
         raise NoData("the question asks for a marginal rate; the hourly CO2 rates this answer reads are each grid's average rate (EIA-930), and EPA AVERT's "
                      "marginal rates (epa_avert_marginal_co2_hourly, registered on 14 December 2026) are not read by this answer")
@@ -258,7 +263,9 @@ def card(rows, meta, n):
         if per:
             return " and ".join(x for x in ((f"USD {fmt(n[k + '_usd_mwh'], 2)}" if has_usd else ""), (f"{fmt(n[k + '_kg_mwh'], 1)} kg of CO2" if has_t else "")) if x)
         return " and ".join(x for x in ((f"USD {fmt(n[k + '_usd'] / 1e6, 1)} million" if has_usd else ""), (f"{fmt(n[k + '_t'], 0)} t of CO2" if has_t else "")) if x)
-    sub = f"A flat {fmt(mw, 0)} MW load {meta['words']}: " + "; ".join(f"{g} {of(g)}" for g in kept) + f", {over}"
+    # session 23017: the first sentence names the price whenever it gives dollars
+    sub = (f"A flat {fmt(mw, 0)} MW load {meta['words']}" + (", at day-ahead prices" if has_usd else "") + ": "
+           + "; ".join(f"{g} {of(g)}" for g in kept) + f", {over}")
     why = (f"A flat load takes {fmt(mw, 0)} MW in every hour: {fmt(n['mwh'], 0)} MWh over those hours. Per MWh"
            + (", day-ahead energy" if has_usd else "") + (" and" if has_usd and has_t else ",") + (" CO2 at the grid's average rate in each hour" if has_t else "")
            + ": " + "; ".join(f"{g} {of(g, True)}" for g in kept) + ". ")

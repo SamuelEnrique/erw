@@ -61,6 +61,11 @@ def read_question(question):
     if part:
         raise NoData(f"the question asks for a {part.group(1)}; this answer gives the projects and the MW of one fuel, or of all fuels, in one queue, "
                      "and does not divide one by the other")
+    # chain 910 (session 23017, the third twenty's k04): "compared with a year ago" was given the report as it stands, with no comparison
+    then = re.search(r" (a year ago|year ago|a year earlier|year earlier|the year before|last year|years ago|a month ago|changed|change|grown|growth|grew|risen|rose|fallen|fell|trend|over time|since|than it was|than before) ", q)
+    if then:
+        raise NoData(f"the question says \"{then.group(1)}\"; the queue is read as its report stands on one day, and this answer does not compare "
+                     "it with an earlier day")
     status = "withdrawn" if " withdr" in q else "completed" if any(w in q for w in (" completed ", " operating ", " operational ", " in service ")) else "active"
     if re.search(r"\b(19|20)\d\d\b", q):
         raise NoData("the queue is read as its report stands, not as of a year named")

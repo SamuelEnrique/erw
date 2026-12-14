@@ -23,7 +23,7 @@ EXAMPLE = "In how many of the last five whole years was the Texas evening premiu
 # four groups, one more than premium_years, whose words this question also holds
 MATCH = [("premium",), ("texas", "ercot"), ("evening", "peak"), ("how many", "number of years", "how often", "count of years")]
 AVOID = ("batter", "storage", "forecast", "carbon", "hour of", "which hours", "which year", "what year")
-PLACES = {"texas", "ercot"}
+PLACES = {"texas", "ercot", "houston"}      # session 23017 (the third twenty's k16): ERCOT's Houston hub is a hub this answer reads
 COVERS = {"price"}
 TAKES_QUESTION = True
 ANY_YEAR = True
