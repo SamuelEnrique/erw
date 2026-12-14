@@ -118,7 +118,7 @@ worktree `erw-w2-c906`.
   main untracks the ten bytecode files chain 900's note named, so the old branch is left as it stands).
 - 22:21 Part D (`f3e2789f5`, `docs/state/c906/ready/`, `runs/c906/ready_series.py`): the nine niches the fit check
   passes, each with the series a run offers its writer (`series_offered.csv` and the writer's text word for word,
-  `series_offered.txt`) and the charts read again from today's tables (21 ERW charts, each Python file run, all the same
+  `series_offered.txt`) and the charts read again from today's tables (20 ERW charts, each Python file run, all the same
   values as chain 905's build of 13:00; geothermal's EIA API chart copied, not asked again). The offered list is run.py's
   own block, with the small call for the series' words replaced by the run's answer when that call fails. Checked apart
   (`runs/c906/check_offered.py`): `execute_market` itself, with a stand-in that refuses every call and stops at the first

@@ -26,7 +26,7 @@ Short bullets, newest first. Times UTC. Model spend: USD 0 (no model API called)
   to put on them, do not depend on that call.
 - **Checked apart:** the run itself was started with a stand-in that refuses every model call, and stopped before its
   first search. In all nine niches it gave the same list.
-- **Charts:** read again from today's tables. All 21 warehouse charts give the same values as chain 905's build at
+- **Charts:** read again from today's tables. All 20 warehouse charts give the same values as chain 905's build at
   13:00. The one geothermal chart from EIA's API was copied, not fetched again.
 - **What a run still needs when the key returns (1 January 2027):**
   - the writer;
