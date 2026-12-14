@@ -195,6 +195,11 @@ def main():
             s_ = sr.pull(dict(e), sr.Count(None), a.in_dir)
             L.append(f"  - The sentence a run writes in code from this series when the writer's own do not state its latest "
                      f"value (run.py, series_sentence): \"{rn.series_sentence(s_)}\"")
+            if over and os.path.exists(os.path.join(over, e["table"] + ".csv")):
+                L.append(f"  - Read from the corrected copy `{os.path.relpath(over, ROOT).replace(os.sep, '/')}/{e['table']}.csv`, as chain "
+                         "905's runs read it (row 58 of `docs/state/landing_request_window2.md`, a table fix for window 1, not landed). "
+                         "A run started from the site sets no override and reads the warehouse's own table, whose values differ: "
+                         "`runs/c906/override_effect.out`.")
         has_store = [s for s in stores if s.startswith("events_") and not s.endswith("_pages.json")
                      and re.sub(r"[^a-z0-9]+", "-", niche.lower()).strip("-")[:40] in s]
         L += ["", "## What a run still needs", "",
