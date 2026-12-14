@@ -1,8 +1,8 @@
 {
  "about": "Written by warehouse/health.py from the table erw_health: per UTC day, each scheduled job's steps by outcome, and the failures that count. green_days is the number of days in a row, back from counted_to, without a failed step.",
- "written": "2026-12-13T16:47Z",
+ "written": "2026-12-14T05:56Z",
  "green_days": 0,
- "counted_to": "2026-12-12",
+ "counted_to": "2026-12-13",
  "days": {
   "2026-10-02": {
    "rows": 91,
@@ -6598,6 +6598,378 @@
      "workflow": "local:SU-4QC3QR3",
      "step": "dm_carb_lcfs",
      "reason": "carb_lcfs SKIPPED: stale at source: RuntimeError: the newest week CARB holds is 2026-09-14, 89 days old (limit 28)"
+    }
+   ]
+  },
+  "2026-12-13": {
+   "rows": 806,
+   "failed": 48,
+   "missing": [],
+   "short": [],
+   "jobs": {
+    "chain watch": {
+     "ok": 480,
+     "skipped": 2,
+     "retried": 0,
+     "failed": 0,
+     "runs": 98
+    },
+    "daily prices": {
+     "ok": 35,
+     "skipped": 18,
+     "retried": 0,
+     "failed": 5,
+     "runs": 2
+    },
+    "hourly network": {
+     "ok": 17,
+     "skipped": 8,
+     "retried": 0,
+     "failed": 0,
+     "runs": 25
+    },
+    "latest prices": {
+     "ok": 96,
+     "skipped": 2,
+     "retried": 0,
+     "failed": 0,
+     "runs": 98
+    },
+    "local:SU-4QC3QR3": {
+     "ok": 98,
+     "skipped": 1,
+     "retried": 0,
+     "failed": 43,
+     "runs": 142
+    },
+    "weekly vacuum": {
+     "ok": 1,
+     "skipped": 0,
+     "retried": 0,
+     "failed": 0,
+     "runs": 1
+    }
+   },
+   "failures": [
+    {
+     "at": "2026-12-13T03:34",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_commit",
+     "reason": "git pull --rebase exit 1: committed here, not pushed"
+    },
+    {
+     "at": "2026-12-13T07:39",
+     "workflow": "daily prices",
+     "step": "held_public",
+     "reason": "held_public: 1 new: a held, internal or paused table's figures in a public place; nothing may be published until they are out"
+    },
+    {
+     "at": "2026-12-13T07:39",
+     "workflow": "daily prices",
+     "step": "daily run",
+     "reason": "carried over from the previous coverage (not in warehouse/output here): 608 tables: abs_suriname_electricity_annual, aedg_alaska_generation_monthly, aeso_alberta_load_hourly, afdc_ev_charging_state_an"
+    },
+    {
+     "at": "2026-12-13T16:25",
+     "workflow": "daily prices",
+     "step": "policy_monitor_refresh",
+     "reason": "policy_monitor_refresh: FAILED for cpuc (recorded; the others ran): cpuc: not asked again today: the request failed: ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'apps.cpuc.ca.gov\\',"
+    },
+    {
+     "at": "2026-12-13T16:47",
+     "workflow": "daily prices",
+     "step": "held_public",
+     "reason": "held_public: 1 new: a held, internal or paused table's figures in a public place; nothing may be published until they are out"
+    },
+    {
+     "at": "2026-12-13T16:47",
+     "workflow": "daily prices",
+     "step": "daily run",
+     "reason": "carried over from the previous coverage (not in warehouse/output here): 609 tables: abs_suriname_electricity_annual, aedg_alaska_generation_monthly, aeso_alberta_load_hourly, afdc_ev_charging_state_an"
+    },
+    {
+     "at": "2026-12-13T17:31",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_sync",
+     "reason": "sync: 4 restored, 0 failed"
+    },
+    {
+     "at": "2026-12-13T17:39",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_node_stores",
+     "reason": "ercot_rtm_node_prices FAILED: coverage exited 1, a gate; the steps after it were not run for this table"
+    },
+    {
+     "at": "2026-12-13T17:44",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_node_rt_stores_daily",
+     "reason": "node_basis_daily FAILED: coverage exited 1, a gate; the steps after it were not run for this table"
+    },
+    {
+     "at": "2026-12-13T17:45",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_node_rt_stores_summary",
+     "reason": "node_basis_summary FAILED: coverage exited 1, a gate; the steps after it were not run for this table"
+    },
+    {
+     "at": "2026-12-13T17:46",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_node_rt_stores_hourly",
+     "reason": "ercot_node_prices_hourly FAILED: coverage exited 1, a gate; the steps after it were not run for this table"
+    },
+    {
+     "at": "2026-12-13T17:47",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_carb_auction_stores",
+     "reason": "carb_auction_allowance_prices FAILED: coverage exited 1, a gate; the steps after it were not run for this table"
+    },
+    {
+     "at": "2026-12-13T17:49",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_orpuc_dockets",
+     "reason": "policy_monitor_refresh: FAILED for orpuc (recorded; the others ran): orpuc: not asked again today: the request failed: ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='apps.puc.state.or.us'"
+    },
+    {
+     "at": "2026-12-13T17:51",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_rt_adders_stores",
+     "reason": "ercot_rtm_price_adders FAILED: coverage exited 1, a gate; the steps after it were not run for this table"
+    },
+    {
+     "at": "2026-12-13T17:52",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_eia930_total_interchange_stores",
+     "reason": "eia930_daily_total_interchange FAILED: coverage exited 1, a gate; the steps after it were not run for this table"
+    },
+    {
+     "at": "2026-12-13T17:54",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_caiso_ws_forecast_stores",
+     "reason": "caiso_wind_solar_forecast FAILED: coverage exited 1, a gate; the steps after it were not run for this table"
+    },
+    {
+     "at": "2026-12-13T17:55",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_ercot_ws_forecast_stores",
+     "reason": "ercot_wind_solar_forecast FAILED: coverage exited 1, a gate; the steps after it were not run for this table"
+    },
+    {
+     "at": "2026-12-13T17:57",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_nrc_reactor_status_stores",
+     "reason": "nrc_reactor_status FAILED: coverage exited 1, a gate; the steps after it were not run for this table"
+    },
+    {
+     "at": "2026-12-13T17:58",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_caiso_emergencies_stores",
+     "reason": "caiso_grid_emergencies FAILED: coverage exited 1, a gate; the steps after it were not run for this table"
+    },
+    {
+     "at": "2026-12-13T17:59",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_caiso_reliability_stores",
+     "reason": "caiso_reliability_daily FAILED: coverage exited 1, a gate; the steps after it were not run for this table"
+    },
+    {
+     "at": "2026-12-13T18:02",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_ercot_large_load_stores",
+     "reason": "ercot_large_load_status FAILED: coverage exited 1, a gate; the steps after it were not run for this table"
+    },
+    {
+     "at": "2026-12-13T18:06",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_ercot_hub_append_stores",
+     "reason": "ercot_all_hub_prices_history FAILED: coverage exited 1, a gate; the steps after it were not run for this table"
+    },
+    {
+     "at": "2026-12-13T18:07",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_nuclear_outages_us_stores",
+     "reason": "eia_nuclear_outages_daily FAILED: coverage exited 1, a gate; the steps after it were not run for this table"
+    },
+    {
+     "at": "2026-12-13T18:09",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_nuclear_fleet_stores",
+     "reason": "nuclear_fleet_status FAILED: coverage exited 1, a gate; the steps after it were not run for this table"
+    },
+    {
+     "at": "2026-12-13T18:10",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_peak_premium_stores",
+     "reason": "ercot_peak_premium_annual FAILED: coverage exited 1, a gate; the steps after it were not run for this table"
+    },
+    {
+     "at": "2026-12-13T18:11",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_peak_premium_stores_ercot_peak_premium_monthly",
+     "reason": "ercot_peak_premium_monthly FAILED: coverage exited 1, a gate; the steps after it were not run for this table"
+    },
+    {
+     "at": "2026-12-13T18:13",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_cost_of_power_stores",
+     "reason": "cost_of_power_monthly FAILED: coverage exited 1, a gate; the steps after it were not run for this table"
+    },
+    {
+     "at": "2026-12-13T18:14",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_cost_of_power_stores_cost_of_power_hourly_profile",
+     "reason": "cost_of_power_hourly_profile FAILED: coverage exited 1, a gate; the steps after it were not run for this table"
+    },
+    {
+     "at": "2026-12-13T18:15",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_cost_of_power_stores_cost_of_power_carbon",
+     "reason": "cost_of_power_carbon FAILED: coverage exited 1, a gate; the steps after it were not run for this table"
+    },
+    {
+     "at": "2026-12-13T18:16",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_live_set_coverage",
+     "reason": "ValueError: cannot carry over ['<<<<<< (an HTML error page followed; it is in the step's log)"
+    },
+    {
+     "at": "2026-12-13T18:18",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_live_set",
+     "reason": "FAILED: coverage.csv is older than the tables it describes; nothing loaded. Run python warehouse/metadata/build_coverage.py (and read its exit code) first."
+    },
+    {
+     "at": "2026-12-13T18:31",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_stores_eia930_region_hourly",
+     "reason": "eia930_region_hourly FAILED: coverage exited 1, a gate; the steps after it were not run for this table"
+    },
+    {
+     "at": "2026-12-13T18:35",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_stores_eia930_ba_demand_hourly",
+     "reason": "eia930_ba_demand_hourly FAILED: coverage exited 1, a gate; the steps after it were not run for this table"
+    },
+    {
+     "at": "2026-12-13T18:41",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_stores_eia930_ba_supply_hourly",
+     "reason": "eia930_ba_supply_hourly FAILED: coverage exited 1, a gate; the steps after it were not run for this table"
+    },
+    {
+     "at": "2026-12-13T18:43",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_stores_eia930_region_pair_hourly",
+     "reason": "eia930_region_pair_hourly FAILED: coverage exited 1, a gate; the steps after it were not run for this table"
+    },
+    {
+     "at": "2026-12-13T18:44",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_stores_eia930_ba_interchange_hourly_2025",
+     "reason": "eia930_ba_interchange_hourly_2025 FAILED: coverage exited 1, a gate; the steps after it were not run for this table"
+    },
+    {
+     "at": "2026-12-13T18:46",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_stores_eia930_ba_interchange_hourly_2026",
+     "reason": "eia930_ba_interchange_hourly_2026 FAILED: coverage exited 1, a gate; the steps after it were not run for this table"
+    },
+    {
+     "at": "2026-12-13T18:50",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_stores_eia930_region_fuel_hourly",
+     "reason": "eia930_region_fuel_hourly FAILED: coverage exited 1, a gate; the steps after it were not run for this table"
+    },
+    {
+     "at": "2026-12-13T18:54",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_stores_eia930_ba_wind_solar_hourly",
+     "reason": "eia930_ba_wind_solar_hourly FAILED: coverage exited 1, a gate; the steps after it were not run for this table"
+    },
+    {
+     "at": "2026-12-13T19:02",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_stores_interchange_pair_daily",
+     "reason": "interchange_pair_daily FAILED: coverage exited 1, a gate; the steps after it were not run for this table"
+    },
+    {
+     "at": "2026-12-13T19:03",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_stores_interchange_pair_monthly",
+     "reason": "interchange_pair_monthly FAILED: coverage exited 1, a gate; the steps after it were not run for this table"
+    },
+    {
+     "at": "2026-12-13T19:05",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_stores_ba_trade_partners",
+     "reason": "ba_trade_partners FAILED: coverage exited 1, a gate; the steps after it were not run for this table"
+    },
+    {
+     "at": "2026-12-13T19:06",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_stores_interchange_event_pairs",
+     "reason": "interchange_event_pairs FAILED: coverage exited 1, a gate; the steps after it were not run for this table"
+    },
+    {
+     "at": "2026-12-13T19:13",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_stores_subba",
+     "reason": "eia930_subba_demand_hourly FAILED: coverage exited 1, a gate; the steps after it were not run for this table"
+    },
+    {
+     "at": "2026-12-13T21:31",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_predict_tables_stores_demand",
+     "reason": "predict_demand_forecasts FAILED: coverage exited 1, a gate; the steps after it were not run for this table"
+    },
+    {
+     "at": "2026-12-13T21:32",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_predict_tables_stores_price",
+     "reason": "predict_price_forecasts FAILED: coverage exited 1, a gate; the steps after it were not run for this table"
+    },
+    {
+     "at": "2026-12-13T21:35",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_predict_backtest_stores_demand",
+     "reason": "predict_demand_backtest FAILED: coverage exited 1, a gate; the steps after it were not run for this table"
+    },
+    {
+     "at": "2026-12-13T21:36",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_predict_backtest_stores_price",
+     "reason": "predict_price_backtest FAILED: coverage exited 1, a gate; the steps after it were not run for this table"
+    }
+   ],
+   "stale": [
+    {
+     "at": "2026-12-13T06:50",
+     "workflow": "daily prices",
+     "step": "ercot_as_prices",
+     "reason": "ercot_as_prices SKIPPED: stale at source (no request: ruling 2 of 6 November 2026 (docs/state/rulings_2026-11-06.md): ERCOT's /misapp and /misdownload paths, which its robots file disallows, are not a"
+    },
+    {
+     "at": "2026-12-13T06:51",
+     "workflow": "daily prices",
+     "step": "carb_lcfs",
+     "reason": "carb_lcfs SKIPPED: stale at source: RuntimeError: the newest week CARB holds is 2026-09-14, 90 days old (limit 28)"
+    },
+    {
+     "at": "2026-12-13T15:46",
+     "workflow": "daily prices",
+     "step": "ercot_as_prices",
+     "reason": "ercot_as_prices SKIPPED: stale at source (no request: ruling 2 of 6 November 2026 (docs/state/rulings_2026-11-06.md): ERCOT's /misapp and /misdownload paths, which its robots file disallows, are not a"
+    },
+    {
+     "at": "2026-12-13T15:48",
+     "workflow": "daily prices",
+     "step": "carb_lcfs",
+     "reason": "carb_lcfs SKIPPED: stale at source: RuntimeError: the newest week CARB holds is 2026-09-14, 90 days old (limit 28)"
+    },
+    {
+     "at": "2026-12-13T17:47",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_carb_lcfs",
+     "reason": "carb_lcfs SKIPPED: stale at source: RuntimeError: the newest week CARB holds is 2026-09-14, 90 days old (limit 28)"
     }
    ]
   }
