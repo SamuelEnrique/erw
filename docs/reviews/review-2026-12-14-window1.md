@@ -22,6 +22,27 @@ Short bullets, newest first. Times UTC. Model spend: USD 0. Progress, one line a
 
 ## Newest first
 
+- **20:21 Monday's path walked on the deployed site:** all five steps load, the figures match the demo sheet, the Grid
+  tab shows 13 December on its first load. **Ask's live answer is expected to fail** (the API key is at its limit); the
+  sheet now says to go straight to the stored answer on the page.
+- **19:54 For your read before it lands (22:30, with window 910's documents): `docs/accelerator/evidence_2026-12-14.md`.**
+  Window 910's facts-only comparison of the ERW with six other projects. Its section 4 records three terms questions
+  of its own: twelve requests to Halcyon's site before its terms (browser only) were read, none after, nothing used but
+  one sentence of the terms; Grid Status's terms bar "competitive analysis", so whether a side-by-side falls under
+  that line is put to you; Modo Energy's pages copied on that machine, outside git, short descriptions quoted.
+- **19:53 Landed: `b5c5ad710`** (window 905's newer Thesis head, the SPP queue mend, the bytecode untrack, these
+  notes). The 29 live pages before and after: 0 differences (expected). Window 915's private data path stays out.
+- **19:01 The data machine's own daily run did not run today:** it waited an hour for the lock GitHub's longer run
+  held (to 18:30) and stopped at 18:00 UTC. It is started by hand after 22:30 UTC, so no live figure moves during the
+  showing. Until then, the tables only this machine builds (ERCOT's load zones and nodes among them) stand as their last run left them (the run of 13 December was stopped from outside).
+- **18:59 The daily run is green:** GitHub's run of 14:00 ended in success at 18:58, every step passed (its live load,
+  its commit to main at 18:30, the package tests). The fault of 11 December is mended.
+- **18:56 Window 915's private data path (C915-1) did not land: the gate found a way through its seal on Linux.**
+  The gate's tests run on Linux, where window 915's seal tests had never run. One failed: a `ctypes` call made inside
+  a seal was not stopped ("DID NOT RAISE PrivateRunLeak", Python 3.12; 404 of the package's other tests passed). Its
+  own row says such a finding is to be closed, not skipped. Taken out; the rest of the landing (window 905's newer
+  Thesis head, the SPP queue mend, the bytecode untrack, these notes) is back in the gate. The row is marked with the
+  evidence for window 915.
 - **18:18 The daily run's live load, from its own log:** 61 tables loaded, 110,898 rows written, the database at
   1,922.8 MB after the vacuum (warning line 6,000, limit 7,500). Two tables held as the loader is built to: the news
   index (model-built, older here than live) and the sources list. **For your decision:** the live sources list has one
