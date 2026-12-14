@@ -63,3 +63,43 @@ Approved to energize, MW, 23 dated documents (10 new, 13 already in the public t
 > and kept in an internal table beside the public one. The two decks of 2022 state no figure in words. With them the
 > figure runs from 2,620 MW on 31 May 2023 to 9,456 MW on 17 November 2026, unchanged in the four overviews after
 > ERCOT's pause of 3 August 2026. These are totals: no Texas wait is followed request by request.
+
+## Oncor's LC&I interconnection queue, quarter by quarter (session 21015)
+
+Oncor, the largest transmission and distribution utility in ERCOT, states its large commercial and industrial (LC&I)
+interconnection queue in the earnings release it files each quarter with the SEC (Form 8-K, Item 2.02, Exhibit 99.1).
+The warehouse held one copy of it (30 September 2026, `utility_large_load_queue_totals`); the releases since 2022 give
+the series. Internal, as Texas's figures are: `warehouse/output/analysis_internal/oncor_lci_queue.csv` on the data
+machine, 27 rows.
+
+- **Read:** www.sec.gov's robots file first (12:12 UTC: `/Archives/edgar/data` allowed; no AI agent named; no crawl
+  delay); then Oncor's submissions list, and for each of its 20 earnings 8-Ks of 2022 to 2026 the filing index and
+  Exhibit 99.1, and its 20 Forms 10-Q and 10-K: 62 requests through the SEC connector's own client (its contact string,
+  a quarter of a second apart). Every answer 200. The 10-Q and 10-K never use the word "queue"; the figures are in the
+  releases only. The releases of 2022 and 2023 state no LC&I queue figure.
+- **Rule:** a figure is taken only from a sentence that names the LC&I queue (or the sentence right after it that
+  begins "Those requests"), dated by the day the sentence states ("As of June 30, 2025", "at the end of the third quarter
+  of 2026"), or, when it states none, by the sentence before it in the same release (marked in `x_date_note`). Words
+  such as "over" and "approximately" are kept in `x_qualifier`. Script `runs/c900/oncor_queue.py`, output
+  `runs/c900/oncor_read.out` (every sentence and every row).
+
+| As of | LC&I requests in queue | GW from data centers | GW from other industry |
+|---|---|---|---|
+| 2024-03-31 | 299 | | |
+| 2024-06-30 | 341 | | |
+| 2024-12-31 | (the queue "exceeded 137 gigawatts") | | |
+| 2025-03-31 | 506 | 156 | over 22 |
+| 2025-06-30 | 552 | approximately 186 | over 19 |
+| 2025-09-30 | over 600 | approximately 210 | over 16 |
+| 2025-12-31 | 650 | approximately 255 | over 18 |
+| 2026-03-31 | 697 | approximately 271 | over 18 |
+| 2026-06-30 | 737 | approximately 282 | over 16 |
+| 2026-09-30 | 795 | approximately 293 | approximately 19 |
+
+Generation and LC&I requests together, as 2024's releases count them: 781 (31 March), 814 (30 June), 884 (30 September).
+
+**What it is not:** a stock of requests at each quarter's end. No release says how many requests left the queue, were
+connected, or how long any waited, so no wait is measured from it: it bounds nothing about one request's time. It says
+how fast the queue grew: from 299 requests (31 March 2024) to 795 (30 September 2026), and data-center gigawatts from
+156 (31 March 2025) to about 293 (30 September 2026). (For the method note, row AF10: the same rule as ERCOT's
+documents, in the same section.)

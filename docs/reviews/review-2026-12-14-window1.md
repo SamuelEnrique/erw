@@ -4,6 +4,10 @@ Short bullets, newest first. Times UTC. Model spend: USD 0. Progress, one line a
 
 ## Newest first
 
+- **12:16 Part E: Oncor's large-load queue by quarter, 2024 to 2026** (the same document, internal). Oncor's quarterly
+  earnings releases (SEC, 8-K Exhibit 99.1) count its LC&I interconnection queue: 299 requests (31 March 2024) to 795
+  (30 September 2026); data-center gigawatts from 156 (31 March 2025) to about 293. These are stocks: no release says
+  how many requests left or connected, **so no wait is measured from them**.
 - **12:15 Part E: ERCOT's approved-to-energize history back to May 2023**
   (`docs/reviews/ercot-large-load-history-2026-12-14.md`, internal). ERCOT's 2023 and 2024 decks and its overviews
   of June to October 2026 add 10 dated figures: 2,620 MW (31 May 2023) to 9,456 MW (17 November 2026), 1,972 MW a year.
