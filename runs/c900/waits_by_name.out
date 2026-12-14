@@ -1,0 +1,9 @@
+warehouse/output/large_load_waits.csv: request to energized, by publisher and by name
+publisher                                     name                   requests measured  lower  median months (at least to at most); lower bounds' median days_at_least
+Alberta Electric System Operator (Canada)     name says data centre        34        0     25  (fewer than five measured: no median); 18.37
+Alberta Electric System Operator (Canada)     no such word                160       45     84  5.55 to 8.77; 23.39
+Bonneville Power Administration               name says data centre        17        3     14  (fewer than five measured: no median); 20.63
+Bonneville Power Administration               no such word                232       75    146  67.71 to 131.06; 37.44
+Grant County Public Utility District          no such word                  1        0      1  (fewer than five measured: no median); -
+New York ISO                                  name says data centre        12        0     12  (fewer than five measured: no median); 18.56
+New York ISO                                  no such word                 48        2     41  (fewer than five measured: no median); 19.25

@@ -18,6 +18,7 @@ every release, read by no page). No request-level list exists for Texas: ERCOT p
 | Brought current | NYISO, Grant County PUD, Bonneville, Alberta | today's copies; 32 more waits measured | yes |
 | By size class | Alberta, Bonneville, New York | request to energized by size | yes |
 | Alberta's data-centre load | Alberta (Canada) | Data Load MW by copy, November 2024 to December 2026 | no: stocks |
+| Data centres by name | Alberta, Bonneville, New York | request to energized, named data centres against the rest | yes |
 
 ## What was read
 
@@ -361,3 +362,23 @@ Energized or Recently Cancelled. Totals only. Script `runs/c900/aeso_data_load.p
   24, Stage 3: 2). For those 55, the days from the applied-on date the list prints to 1 December 2026: minimum 29,
   quartiles 124, 559 and 712, maximum 967 (median 18.37 months). Lower bounds on a wait, since none has ended; a
   project applied before November 2024 stood under another MW Type until then.
+
+## Request to energized, data centres by name against the rest (session 21028)
+
+From `large_load_waits` as rewritten at 13:20 today, request to energized, split by whether any name the request
+carried says "data center", "data centre", "data load", "crypto", "bitcoin" or "hyperscale". A name is the publisher's
+words: a request with no such word may still be a data centre. Script `runs/c900/waits_by_name.py`, output `.out`.
+
+| Publisher | Name | Requests | Measured | Lower bounds | Median months, measured | Median months, lower bounds |
+|---|---|---|---|---|---|---|
+| Alberta (Canada) | says data centre | 34 | 0 | 25 | none (fewer than five) | 18.37 |
+| Alberta (Canada) | no such word | 160 | 45 | 84 | 5.55 to 8.77 | 23.39 |
+| Bonneville | says data centre | 17 | 3 | 14 | none (fewer than five) | 20.63 |
+| Bonneville | no such word | 232 | 75 | 146 | 67.71 to 131.06 | 37.44 |
+| New York ISO | says data centre | 12 | 0 | 12 | none (fewer than five) | 18.56 |
+| New York ISO | no such word | 48 | 2 | 41 | none (fewer than five) | 19.25 |
+
+- **No publisher has five measured data-centre waits**, so no median is given for them. Across the three, 3 requests
+  named as data centres are measured, against 63 lower bounds still open.
+- The lower bounds' medians are the time already waited by requests not yet energized, not their waits.
+- Grant County PUD: one request, no such word.
