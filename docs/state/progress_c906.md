@@ -165,3 +165,24 @@ worktree `erw-w2-c906`.
   landed). A run started from the site sets no override and reads the warehouse's own table. For 2025 that gives 65.3
   months, up from 61.4, where Berkeley Lab's own table gives 60.82, down from 62.71: the year's direction reverses.
   The niche's README says so.
+
+## To finish
+
+For chain 900 (this window lands nothing):
+
+1. Row C906-1, `wip/c906-private-ready`: gate on Linux (no WSL or container here). The 27 sweep lines for Linux and
+   macOS have their first run there.
+2. Row C906-2, `wip/c906-large-load`: after C906-1 (it carries C906-1's commits).
+3. Row C906-3, `wip/c906-thesis-ready`: alone or after C906-2 (no file in common).
+
+For Samuel: questions 1 to 4 on `docs/reviews/review-2026-12-14-window2-private.md`.
+
+When the key returns (1 January 2027), a run of a ready niche is the run of `runs/c905/run_local.sh`. That means:
+- with `THESIS_TABLE_OVER=C:/Users/Shared/Documents/erw-w2/runs/c875/tables` until row 58 of window 2's landing file
+  lands (only time to connect reads that table);
+- `--niche` and `--geography` as `docs/state/c906/ready/NN_key/series_offered.txt` names them in its first line;
+- for LNG, time to connect and curtailment, `--events-from runs/c905/events/events_<niche>-<geography>.json`;
+- a new spend ledger and cap for the new chain.
+
+The writer's list and the charts are in the niche's folder. The list was built without the small words call; the run
+makes that call itself.
