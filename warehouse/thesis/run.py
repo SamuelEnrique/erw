@@ -1768,7 +1768,9 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
                            + (" (the niche's own series)" if e["id"] in mine_ else "") for i, e in enumerate(near, 1))
     own_rule = (f"The series marked \"the niche's own series\" measure this niche's own question ({fit['question']}): write the trends on "
                 "them, one trend a series and each on a different measure, before any other series; a trend is written on an unmarked "
-                "series only when every marked one has a trend. " if own_first else "")
+                "series only when every marked one has a trend. At most two trends are drawn from one table (the name in brackets after "
+                "each series): a third trend on the same table is not drawn, so choose the marked series of the other tables before a "
+                "third of one table. " if own_first else "")
     today = dt.date.today()
     since = today - dt.timedelta(days=365)
     # chain 845 (the eighteen verdicts of 10 December: the events of the year a principal opens the report for were
@@ -1986,10 +1988,14 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         for k, v in got.items():
             picks[rest[k - 1]] = v
     by_id = {e["id"]: e for e in cat}
-    # chain 805: a series is drawn beside a trend only when it names the trend's subject (series.shares_subject)
+    # chain 805: a series is drawn beside a trend only when it names the trend's subject (series.shares_subject).
+    # chain 905 (run b25435: "Annual capacity additions level off" beside ERCOT's battery power added in twelve months,
+    # refused for its words): a series the fit check judged one of the niche's own is not refused for its title's words;
+    # the writer titles the trend again beside its series, as for every drawn trend
+    mine_ids = {f["id"] for f in fit["fits"]} if fit["how"] == "listed" else set()
     for n in list(picks):
         e = by_id.get(picks[n]["id"])
-        if e is not None and not sr.shares_subject(m1["trends"][n - 1]["title"], e):
+        if e is not None and picks[n]["id"] not in mine_ids and not sr.shares_subject(m1["trends"][n - 1]["title"], e):
             log(f"  trend {n}: {picks[n]['id']} does not name the trend's subject ({m1['trends'][n - 1]['title']!r}); the trend is not drawn")
             del picks[n]
     picks = sr.one_chart_a_measure(picks, by_id, log)      # session 12410 (T10): one chart a measure

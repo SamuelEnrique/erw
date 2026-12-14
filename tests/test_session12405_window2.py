@@ -32,7 +32,8 @@ class ThesisRunner(unittest.TestCase):
         self.assertFalse(sr.shares_subject("Projects and wells in development", cap))     # the second geothermal run of 4 December
         self.assertFalse(sr.shares_subject("United States national trends", cap))          # place words alone are no subject
         run = src("warehouse", "thesis", "run.py")
-        self.assertIn("if e is not None and not sr.shares_subject(m1[\"trends\"][n - 1][\"title\"], e):", run)
+        # chain 905: a series the fit check judged the niche's own is not refused for its title's words (test_session22000_fit)
+        self.assertIn("if e is not None and picks[n][\"id\"] not in mine_ids and not sr.shares_subject(m1[\"trends\"][n - 1][\"title\"], e):", run)
         # the house style is asked of every writer prompt that writes the report's own sentences (session 12407)
         self.assertEqual(run.count("+ NEUTRAL + HOUSE"), 3)
         self.assertIn('write \\"datacenter\\" as one word, and money as USD before the figure', run)

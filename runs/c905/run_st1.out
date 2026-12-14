@@ -1,0 +1,8 @@
+site calls since the start: 0 for USD 0.0000, of which this chain's own 0 for USD 0.0000 (the rest: the daily run's Ask evaluation and other windows, not counted)
+chain 905 spend USD 0.8525 of 20 (stop at 18.00): ledger 12 calls USD 0.8525 (thesis 0.8525); thesis_runs 0 USD 0.0000; site_api_calls 0 USD 0.0000
+Mon Dec 14 10:58:46 UTC 2026
+thesis run 20261214T105847Z-b25435 STOPPED at its spending limit
+Mon Dec 14 11:03:01 UTC 2026
+exit=0 secs=255
+site calls since the start: 0 for USD 0.0000, of which this chain's own 0 for USD 0.0000 (the rest: the daily run's Ask evaluation and other windows, not counted)
+chain 905 spend USD 1.8035 of 20 (stop at 18.00): ledger 19 calls USD 1.8035 (thesis 1.8035); thesis_runs 0 USD 0.0000; site_api_calls 0 USD 0.0000
