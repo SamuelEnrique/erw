@@ -22,6 +22,12 @@ Short bullets, newest first. Times UTC. Model spend: USD 0. Progress, one line a
 
 ## Newest first
 
+- **14:35 Part E: Alberta's decks reproduced, and a reading of Alberta's megawatts for your read.** The operator's
+  data-centre figures (22 projects and 11,834 MW in March 2025; "over 20,000 MW" in September 2025) come out exactly
+  from its own list when the generator-with-data-load rows are counted and the three energization columns are added
+  (20,125.9 MW in September 2025; 65 projects and 27,804.8 MW on 1 December 2026). The connector reads only the first
+  energization, so every Alberta request in the waits table is sized, and size-classed, by its first phase. Not
+  changed; the choice of reading is yours.
 - **14:26 Two newer rows from the other windows, merged and tested; nothing landed.** Window 905 asks for a
   newer head of C905-1 (`60595689f`: its fit check's code and a test, 574 passed, 1 skipped); it lands after 16:15.
   Window 910 adds C910-6 (two Research answers: a queue's share by fuel, retail prices over the last months held;

@@ -350,7 +350,16 @@ Energized or Recently Cancelled. Totals only. Script `runs/c900/aeso_data_load.p
     and 10,775.0 MW in this series on 4 March 2025.
   - September 2025 (Last-Modified 26 September 2025): "over 20,000 MW of data centre load now on the AESO project
     list", against 15,080.9 MW in this series on 2 September 2025.
-  - The decks do not say which rows they count, so the gap is stated, not explained.
+  - **The gap explained (session 21029):** both decks are reproduced from the list itself when every row whose MW
+    Type names a data load ("Data Load" and "Gas + Data Load") is counted and its three demand columns (EN1, EN2 and
+    EN3 DTS MW, the first, second and third energization) are summed. 4 March 2025: 22 projects, 11,834.0 MW, the
+    deck's own figures exactly. 2 September 2025: 33 projects, 20,125.9 MW, against the deck's "over 20,000 MW". On
+    1 December 2026 the same count gives 65 projects and 27,804.8 MW. Scripts `runs/c900/aeso_data_load_all.py` (every
+    copy, the first energization) and `runs/c900/aeso_data_load_en.py` (three copies, three ways), outputs `.out`.
+  - **So EN2 and EN3 are additions, not totals**, and the table above (the connector's reader: MW Type exactly "Data
+    Load", the first energization only) is a floor in two ways. The same reading sets the megawatts, and so the size
+    class, of every Alberta request in `large_load_waits`: a request energized in phases is classed by its first
+    phase. For your read; the connector is not changed.
   - Source: © Alberta Electric System Operator. Its terms (license record, read 46) allow use "for non-commercial,
     personal or educational purposes" with copyright notices kept. The figures are quoted here and written to no table.
 - Copies of March to May 2026 are not used: their own dates are not near the month they are named for (the connector's
