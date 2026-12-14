@@ -192,15 +192,16 @@ Script `runs/c900/ieso_waits.py` (its docstring is the method in full), output `
   presentation was not fetched: ISO-NE's terms are on the license record as "needs written permission". The waits
   note already records that ISO-NE's posted queue lists no load.
 - **Québec (Canada), session 21024:** a load of 5 MW or more (50 kW for cryptocurrency mining) needs the minister's
-  authorization before Hydro-Québec connects it. The ministry's page "Obtenir l'autorisation pour le raccordement d'un
-  projet d'une puissance de 5 MW et plus" (quebec.ca; robots read first, the page's path not disallowed) lists the
-  companies granted a block "en date du 30 septembre 2026": "38 blocs d'électricité, représentant environ 1 700 MW",
-  cancelled projects included. Each is listed by year of authorization (2023 to 2026), place, sector and project; one is
-  a data center (2023). It gives no megawatts per project, no request date and no decision date, so no wait comes from
-  it. The ministry's access-to-information answer of 7 October 2026 (`RA_20261007_Projets-interet-public-5MW-et-plus.pdf`,
-  5 pages) holds its list as pictures of pages only (pages 4 and 5 have no text). It was not read. No license verdict
-  for the Québec government is on the record, so nothing of it is written to a table. 4 requests (robots files of
-  www.quebec.ca and cdn-contenu.quebec.ca, the page, the PDF).
+  authorization before Hydro-Québec connects it. The ministry's page on that authorization (quebec.ca; robots read
+  first, the page's path not disallowed) lists the companies granted a block as of 30 September 2026: 38 blocks, about
+  1,700 MW in all, cancelled projects included. Each is listed by year of authorization (2023 to 2026), place, sector
+  and project, and one is a data center (2023). The page gives no megawatts per project and no request or decision
+  date, so no wait comes from it. The ministry's access-to-information answer of 7 October 2026 (5 pages) holds its
+  list as pictures of pages only, and was not read. **Terms:** quebec.ca's conditions of use make the site available
+  "exclusivement pour usage personnel et non commercial", and reproduction needs the government's authorization
+  (its copyright page). No license verdict is on the record. Nothing of it goes to a table or a page, and its archived
+  copies were not asked for. 6 requests (robots files of www.quebec.ca and cdn-contenu.quebec.ca, the page, the PDF,
+  the conditions of use and the copyright page).
 - **SPP's High Impact Large Load process**: no request-level list found published; SPP's own figures are aggregates.
 
 ## PG&E (California): the data-center pipeline by stage, quarter by quarter (session 21018)
