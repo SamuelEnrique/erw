@@ -355,3 +355,9 @@ Energized or Recently Cancelled. Totals only. Script `runs/c900/aeso_data_load.p
 - Copies of March to May 2026 are not used: their own dates are not near the month they are named for (the connector's
   rule). Every Data Load row in every copy carries a number.
 - Stocks, not waits. Canada, internal, as Alberta's waits are.
+- **What became of them (session 21027, `runs/c900/aeso_data_load_waits.py`, output `.out`):** of 67 projects
+  ever listed as Data Load across the 100 copies read, none was ever filed Recently Energized, 10 were filed Recently
+  Cancelled, 2 left the list with no end filed, and 55 stand in the stages on 1 December 2026 (Stage 1: 29, Stage 2:
+  24, Stage 3: 2). For those 55, the days from the applied-on date the list prints to 1 December 2026: minimum 29,
+  quartiles 124, 559 and 712, maximum 967 (median 18.37 months). Lower bounds on a wait, since none has ended; a
+  project applied before November 2024 stood under another MW Type until then.
