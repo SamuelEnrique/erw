@@ -1,0 +1,16 @@
+south (spp:SPPSOUTH_HUB), day-ahead, 2025 in UTC-6 (8,760 hours in the year):
+   hours: by hand 8760 | card 8760 | match
+   mean_usd: by hand 29.3353 | card 29.3353 | match
+   max_usd: by hand 165.1465 | card 165.1465 | match
+   min_usd: by hand -29.0512 | card -29.0512 | match
+   negative_hours: by hand 729 | card 729 | match
+north (spp:SPPNORTH_HUB), day-ahead, 2025 in UTC-6 (8,760 hours in the year):
+   hours: by hand 8760 | card 8760 | match
+   mean_usd: by hand 28.0902 | card 28.0902 | match
+   max_usd: by hand 284.0169 | card 284.0169 | match
+   min_usd: by hand -36.546 | card -36.546 | match
+   negative_hours: by hand 623 | card 623 | match
+largest less smallest of the means: by hand 1.2451 USD per MWh (south less north) | card sides_apart 1.2451 | match
+the card's sentence: In 2025, the day-ahead price at SPP's South hub averaged USD 29.34 per MWh over all 8,760 hours; its highest hour was USD 165.15, on 21 February 2025, its lowest USD -29.05, and it was below zero in 729 hours; In 2025, the day-ahead price at SPP's North hub averaged USD 28.09 per MWh over all 8,760 hours; its highest hour was USD 284.02, on 2 October 2025, its lowest USD -36.55, and it was below zero in 623 hours
+the card's paragraph begins: Mean day-ahead price over 2025: the largest, South (USD 29.34 per MWh), less the smallest, North (USD 28.09 per MWh), is USD 1.25 per MWh. Each side is its own answer, asked alone and computed over its own rows: the sides are not cut to the same hours or rows, and only this one figure is set against the others.
+RESULT: every figure matches

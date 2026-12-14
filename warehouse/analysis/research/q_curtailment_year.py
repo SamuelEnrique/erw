@@ -180,3 +180,13 @@ SOURCE_PATH = os.path.abspath(__file__)
 
 # chain 840 (window 2's row BW60): the question the refusal offers for this card, answered as typed (ASKS lists its choices)
 EXAMPLE = 'How much wind and solar did CAISO curtail in 2025, in MWh, against the year before?'
+
+
+# chain 910 (session 23014): side by side (engine.side_by_side). The two grids are this answer's interchangeable entities,
+# each by either of its names; the one number the grids are compared on is the MWh curtailed in the year or month read
+# (of the fuel named, or of wind and solar together)
+SIDES = (("spp", "southwest power pool"), ("caiso", "california"))
+
+
+def SIDE_NUMBER(question, meta, n):      # noqa: N802
+    return ("mwh", f"{meta['what'][0].upper() + meta['what'][1:]} curtailed in {meta['year']}", "MWh", 0)

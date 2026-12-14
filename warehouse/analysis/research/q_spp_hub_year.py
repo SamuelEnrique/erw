@@ -148,3 +148,24 @@ AVOID = tuple(globals().get("AVOID", ())) + ("median", "percentile", "quartile")
 
 # chain 840 (window 2's row BW60): the question the refusal offers for this card, answered as typed (ASKS lists its choices)
 EXAMPLE = "What was the day-ahead price at the Southwest Power Pool's North hub over 2025: its mean, its highest and lowest hour?"
+
+
+# chain 910 (session 23014): side by side (engine.side_by_side). The two hubs are this answer's interchangeable entities;
+# the one number the hubs are compared on is the figure the question asks for: the mean unless it asks for the hours below
+# zero, the highest hour or the lowest hour, and no card when it asks for more than one of them
+SIDES = ("north", "south")
+
+
+def SIDE_NUMBER(question, meta, n):      # noqa: N802
+    q = " " + re.sub(r"\s+", " ", re.sub(r"[^a-z0-9 ]+", " ", (question or "").lower())) + " "
+    y = meta["year"]
+    asked = [k for k, rx in (("negative_hours", r" below zero | negative | under zero | less than zero "), ("max_usd", r" (highest|maximum|max|dearest) "),
+                             ("min_usd", r" (lowest|minimum|min|cheapest) "), ("mean_usd", r" (average|mean|averaged) ")) if re.search(rx, q)]
+    if len(asked) > 1:
+        raise NoData("the question asks for more than one figure of the hub's year (its mean, its highest hour, its lowest hour, its hours below zero); "
+                     "side by side sets one figure against the other")
+    key = asked[0] if asked else "mean_usd"
+    return {"negative_hours": (key, f"Hours of {y} with a day-ahead price below zero", "hours", 0),
+            "max_usd": (key, f"Highest hourly day-ahead price of {y}", "USD {} per MWh", 2),
+            "min_usd": (key, f"Lowest hourly day-ahead price of {y}", "USD {} per MWh", 2),
+            "mean_usd": (key, f"Mean day-ahead price over {y}", "USD {} per MWh", 2)}[key]

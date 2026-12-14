@@ -1,0 +1,116 @@
+# Energy Research Warehouse (ERW): Research, BATTERY STORAGE OPERATING, side by side
+# The question as typed: How many MW of battery storage began operating in Texas in 2025, against California?
+# Computed 2026-12-14T12:55:21Z by warehouse/analysis/research/q_battery_capacity.py, asked once a side by engine.py; method /data/methods/research_typed_questions on the ERW site
+# Table eia860m_operating_generators: publisher EIA; license public; read 2026-11-25
+# Each row names its table and the day its figures were read (the retrieved_at of the rows behind it).
+# Sides: Texas (56 rows, asked as: How many MW of battery storage began operating in Texas in 2025?); California (53 rows, asked as: How many MW of battery storage began operating in California in 2025?). The first column, side, names the side a row belongs to; each side's rows are those of its own answer.
+side,entity,name,state,balancing_authority,nameplate_mw,energy_mwh,operating_year,month,table,read
+Texas,eia860:66540:SES,Shamrock Wind,TX,ERCO,100.0,100.0,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+Texas,eia860:68687:RGC01,Rio Grande City BESS 2,TX,ERCO,9.9,24.7,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+Texas,eia860:69244:ESR1,Cross Trails Energy Storage Project,TX,ERCO,58.3,114.0,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+Texas,eia860:68423:SGES2,St Gall Energy Storage II,TX,ERCO,100.0,200.0,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+Texas,eia860:68613:GUAJ1,Guajillo Energy Storage,TX,ERCO,228.7,228.7,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+Texas,eia860:68842:CHILB,Chillingham Storage,TX,ERCO,150.0,150.0,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+Texas,eia860:69366:SMTM2,SME Mission II BESS,TX,ERCO,10.0,10.0,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+Texas,eia860:67740:AES,Anole Energy Storage,TX,ERCO,240.0,480.0,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+Texas,eia860:68189:GKDBS,Great Kiskadee Storage,TX,ERCO,100.0,249.4,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+Texas,eia860:69407:3008,Dogfish BESS,TX,ERCO,75.0,75.0,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+Texas,eia860:69454:CRBA1,Crosby Clean Energy Center (BESS),TX,ERCO,12.0,20.9,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+Texas,eia860:69574:BSOU2,BESS TX Top Gear - BSHOU002,TX,ERCO,10.0,25.1,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+Texas,eia860:65644:LU2BA,Lumina II Solar Project,TX,ERCO,160.0,320.0,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+Texas,eia860:68809:HL001,Hidden Lakes Reliability Project,TX,ERCO,220.0,440.0,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+Texas,eia860:69333:GOODW,Regis Goodwin LLC,TX,ERCO,9.9,9.9,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+Texas,eia860:69414:BSBES,Blevins Solar & Storage,TX,ERCO,180.0,360.0,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+Texas,eia860:69460:WIBA1,Winmil Clean Energy Center (BESS),TX,ERCO,12.0,20.9,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+Texas,eia860:65588:ANTLA,Antlia,TX,ERCO,70.0,140.0,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+Texas,eia860:66337:SGES1,Tidwell Prairie Storage 1,TX,ERCO,200.0,400.0,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+Texas,eia860:67968:BES,Burksol Energy Storage,TX,ERCO,100.0,200.0,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+Texas,eia860:69459:SPBA1,Spencer Clean Energy Center (BESS),TX,ERCO,12.0,20.9,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+Texas,eia860:66872:BESS,"Estonian Solar Project, LLC",TX,ERCO,100.0,158.3,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+Texas,eia860:65860:AVILA,Avila,TX,ERCO,160.0,320.0,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+Texas,eia860:66871:BESS,"GulfStar Power, LLC",TX,ERCO,300.0,467.0,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+Texas,eia860:67737:SMTIR,SMT Ironman Battery Storage Plant,TX,ERCO,304.0,440.8,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+Texas,eia860:68874:IES,Inertia Energy Storage,TX,ERCO,13.0,45.0,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+Texas,eia860:69298:ESR2,PP Jaguar BESS LLC,TX,ERCO,150.0,340.0,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+Texas,eia860:69456:MABA1,Maverick Clean Energy Center (BESS),TX,ERCO,12.0,20.9,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+Texas,eia860:65645:LU1BA,Lumina Solar Project,TX,ERCO,160.0,320.0,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+Texas,eia860:67843:FARM,Farmersville West,TX,ERCO,9.9,24.7,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+Texas,eia860:68686:MCC01,Citrus City BESS,TX,ERCO,9.9,24.7,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+Texas,eia860:69045:WAL,Sealy BESS,TX,ERCO,200.0,400.0,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+Texas,eia860:69976:IEYE1,I-Eye ESS,TX,ERCO,10.0,19.9,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+Texas,eia860:65589:CARNA,Carina,TX,ERCO,150.0,300.0,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+Texas,eia860:67752:FTDUN,Fort Duncan BESS,TX,ERCO,102.6,205.1,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+Texas,eia860:67845:JUTX5,Junction BESS,TX,ERCO,9.9,24.7,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+Texas,eia860:67963:TYNNB,Tynan,TX,ERCO,9.9,9.9,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+Texas,eia860:69365:SMTD1,SMT Dallas BESS,TX,ERCO,10.0,10.0,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+Texas,eia860:69975:TELV1,Telview ESS,TX,ERCO,10.0,19.9,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+Texas,eia860:65861:CACHI,Cachi,TX,ERCO,200.0,400.0,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+Texas,eia860:66688:BASS1,"Bright Arrow Solar, LLC",TX,ERCO,103.6,100.0,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+Texas,eia860:66905:BESS,Ables Springs Solar & Storage,TX,ERCO,100.0,157.7,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+Texas,eia860:68513:CWHBA,"Cartwheel 1 - Storage, LLC",TX,ERCO,300.0,300.0,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+Texas,eia860:69026:TANZ,Tanzanite Storage,TX,ERCO,283.2,283.2,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+Texas,eia860:68460:7137,Roadrunner Crossing Energy Storage,TX,ERCO,150.0,150.0,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+Texas,eia860:68912:12341,Padua 1,TX,ERCO,50.0,200.0,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+Texas,eia860:69331:CARRI,Regis Carrizo Springs,TX,ERCO,9.9,9.9,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+Texas,eia860:69575:BSOU4,BESS TX Panda - BSHOU004,TX,ERCO,10.0,10.0,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+Texas,eia860:67495:RUSSK,Russek,TX,ERCO,9.9,9.9,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+Texas,eia860:68146:ANGBA,Angelo Storage,TX,ERCO,100.0,249.4,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+Texas,eia860:68879:BCNV1,Bocanova Energy Storage,TX,ERCO,150.0,300.0,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+Texas,eia860:68906:PFBA,Pine Forest Solar I,TX,DOPD,200.0,200.0,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+Texas,eia860:67598:DWES,Desert Willow Energy Storage,TX,ERCO,150.0,300.0,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+Texas,eia860:68496:LOWR1,Lower Rio Energy Storage,TX,ERCO,60.0,120.0,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+Texas,eia860:69298:ESR1,PP Jaguar BESS LLC,TX,ERCO,150.0,340.0,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+Texas,eia860:69576:BS004,Non-PLD US-El Paso - BSSAT004,TX,ERCO,9.9,13.7,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+California,eia860:68524:4654B,Bishop Ranch - BR 15-AA,CA,CISO,0.5,1.1,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+California,eia860:68525:4656B,Bishop Ranch - BR 15-CC,CA,CISO,0.5,1.1,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+California,eia860:69358:CRCBA,Calistoga Resilency Center,CA,CISO,11.3,11.9,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+California,eia860:70096:RCCBA,Riverside Community College,CA,CISO,0.5,2.0,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+California,eia860:66660:HAN,Lead BESS 1,CA,CISO,99.4,99.4,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+California,eia860:66662:BIA,Lead BESS 2,CA,CISO,32.0,32.0,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+California,eia860:67764:RBESS,Rosamond South 1,CA,CISO,117.0,472.0,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+California,eia860:67850:ALBS1,Arrowleaf Solar and Storage,CA,IID,35.0,140.0,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+California,eia860:61803:10003,"Sierra Energy Storage, LLC",CA,CISO,10.0,40.0,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+California,eia860:65396:BW1,Black Walnut Energy Storage LLC,CA,CISO,15.0,15.0,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+California,eia860:66659:MAL,Acid BESS,CA,CISO,97.0,97.0,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+California,eia860:68997:TFPBA,Thermo Fisher Pleasanton,CA,CISO,0.7,2.6,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+California,eia860:66648:BLKWL,Blackwell?s Corner Storage Facility,CA,CISO,2.0,9.0,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+California,eia860:66699:LHC2,Lockhart Solar PV II,CA,CISO,59.7,59.7,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+California,eia860:68523:4977B,Bishop Ranch - BR 8-Q,CA,CISO,0.5,1.1,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+California,eia860:66890:AZALB,"SF Azalea, LLC",CA,CISO,38.0,152.0,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+California,eia860:70111:KSBA,Kern Co Sheriff,CA,CISO,0.4,1.5,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+California,eia860:65657:HESJG,"San Jacinto Grid, LLC",CA,CISO,65.0,40.0,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+California,eia860:67288:BESSA,Foster Clean Power A,CA,CISO,1.3,5.2,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+California,eia860:67299:10101,Pome BESS,CA,CISO,100.0,400.0,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+California,eia860:68891:VISB,Visalia - (CA),CA,CISO,1.0,3.9,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+California,eia860:61169:61169,"Eland Solar & Storage Center, Phase 2 Hy",CA,LDWP,150.0,600.0,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+California,eia860:65656:HEORG,"Ortega Grid, LLC",CA,CISO,20.0,40.0,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+California,eia860:66599:1,Dark Sky Energy Center,CA,CISO,7.3,7.1,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+California,eia860:66661:HEN,Electrolyte BESS,CA,CISO,99.4,99.4,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+California,eia860:67680:KOLA,Kola Energy Center,CA,CISO,275.0,1100.0,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+California,eia860:64864:WS3BA,Chaparral Springs,CA,CISO,36.0,144.0,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+California,eia860:65733:HECAR,Carris Storage I,CA,CISO,10.0,20.0,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+California,eia860:10444:LHC1,"Lockhart Solar PV, LLC",CA,CISO,69.0,69.0,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+California,eia860:67829:MES2,Mordor ES2,CA,CISO,20.0,80.0,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+California,eia860:68522:4975B,Bishop Ranch - BR 8-O,CA,CISO,0.5,1.1,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+California,eia860:70512:VMBA1,Viejas Microgrid,CA,CISO,17.5,,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+California,eia860:55510:HER,Border Hybrid Energy Center,CA,CISO,54.1,54.1,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+California,eia860:64210:50LWB,Bellefield Solar and Energy Storage Farm,CA,CISO,500.0,2000.0,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+California,eia860:64633:20SDB,Rexford Solar Farm,CA,CISO,240.0,960.0,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+California,eia860:65591:AVEPB,AVEP BESS,CA,CISO,126.0,504.0,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+California,eia860:66286:PERE1,Peregrine Energy Storage LLC,CA,CISO,200.0,400.0,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+California,eia860:67828:MES1,Mordor ES1,CA,CISO,25.0,100.0,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+California,eia860:65664:GENBA,Sandrini Solar 100,CA,CISO,95.4,368.0,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+California,eia860:67859:BESSB,Foster Clean Power B,CA,CISO,1.2,5.4,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+California,eia860:69072:20,Fresno-Clovis RWRF,CA,CISO,2.3,2.3,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+California,eia860:66494:NOVA5,Menifee Power Bank,CA,CISO,60.0,240.0,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+California,eia860:67039:NOBAT,"Northern Orchard Solar PV, LLC",CA,CISO,92.0,368.0,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+California,eia860:67680:KOLA2,Kola Energy Center,CA,CISO,125.0,700.0,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+California,eia860:67931:DAG1,Daggett 1,CA,CISO,113.5,454.0,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+California,eia860:68012:CAB11,Caballero,CA,CISO,99.7,398.8,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+California,eia860:68023:SBBS1,BCE Seal Beach,CA,CISO,16.7,64.0,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+California,eia860:64636:92JTB,Big Rock Solar Farm,CA,CISO,200.0,200.0,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+California,eia860:64864:CHAPB,Chaparral Springs,CA,CISO,52.0,208.0,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+California,eia860:67277:4657B,Bishop Ranch - BR 15-DD,CA,CISO,0.5,1.1,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+California,eia860:65635:HEDS1,Hecate Energy Desert Storage 1 LLC,CA,CISO,10.0,20.0,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+California,eia860:67278:4146B,Bishop Ranch - BR 2600,CA,CISO,1.1,2.1,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+California,eia860:69712:162B,San Diego Sockers,CA,CISO,0.5,1.1,2025,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z

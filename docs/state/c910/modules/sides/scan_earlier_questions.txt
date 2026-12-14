@@ -1,0 +1,26 @@
+answers that declare SIDES: q_retail_power, q_battery_capacity, q_ercot_hub_price, q_spp_hub_year, q_queue_mw, q_curtailment_year
+SIDE BY SIDE thirty_c910:v02 (queue_mw): How many MW of battery storage are active in ERCOT's interconnection queue, against solar and against gas?
+      battery storage: How many MW of battery storage are active in ERCOT's interconnection queue?
+      solar: How many MW of solar are active in ERCOT's interconnection queue?
+      gas: How many MW of gas are active in ERCOT's interconnection queue?
+SIDE BY SIDE thirty_c910:v04 (ercot_hub_price): In how many hours of 2025 was the real-time price at ERCOT's West hub below zero, against the North hub?
+      West: In how many hours of 2025 was the real-time price at ERCOT's West hub below zero?
+      North: In how many hours of 2025 was the real-time price at ERCOT's North hub below zero?
+SIDE BY SIDE thirty_c910:v05 (curtailment_year): How many MWh of wind and solar did SPP curtail in 2025, against CAISO?
+      SPP: How many MWh of wind and solar did SPP curtail in 2025?
+      CAISO: How many MWh of wind and solar did CAISO curtail in 2025?
+SIDE BY SIDE thirty_c910:v06 (battery_capacity): How many MW of battery storage began operating in Texas in 2025, against California?
+      Texas: How many MW of battery storage began operating in Texas in 2025?
+      California: How many MW of battery storage began operating in California in 2025?
+SIDE BY SIDE thirty_c910:v07 (spp_hub_year): What was the average day-ahead price at SPP's South hub in 2025, against its North hub?
+      South: What was the average day-ahead price at SPP's South hub in 2025?
+      North: What was the average day-ahead price at SPP's North hub in 2025?
+SIDE BY SIDE thirty_c910:b04 (retail_power): What did industrial customers pay per kWh for electricity in Texas over the last twelve months, against Arizona and against Ohio?
+      Texas: What did industrial customers pay per kWh for electricity in Texas over the last twelve months?
+      Arizona: What did industrial customers pay per kWh for electricity in Arizona over the last twelve months?
+      Ohio: What did industrial customers pay per kWh for electricity in Ohio over the last twelve months?
+SIDE BY SIDE thirty_c910:i03 (queue_mw): What share of the MW in ERCOT's and CAISO's interconnection queues is battery storage, against solar and against gas?
+      battery storage: What share of the MW in ERCOT's and CAISO's interconnection queues is battery storage?
+      solar: What share of the MW in ERCOT's and CAISO's interconnection queues is solar?
+      gas: What share of the MW in ERCOT's and CAISO's interconnection queues is gas?
+questions: 222 | holding a comparison word: 20 | read as side by side: 7

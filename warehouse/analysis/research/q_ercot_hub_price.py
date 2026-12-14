@@ -258,3 +258,28 @@ AVOID = tuple(globals().get("AVOID", ())) + ("median", "percentile", "quartile")
 
 # chain 840 (window 2's row BW60): the question the refusal offers for this card, answered as typed (ASKS lists its choices)
 EXAMPLE = "What was the mean day-ahead and real-time price at ERCOT's North hub over 2025, and the gap between them?"
+
+
+# chain 910 (session 23014): side by side (engine.side_by_side). The four hubs a question names by one word are this answer's
+# interchangeable entities (the hub average and the bus average are not: they are read from two words). The one number the
+# hubs are compared on depends on the question: the count below zero or above its threshold when it counts hours (the
+# day-ahead hours when it names day-ahead alone; else the clock hours whose mean real-time price was below zero or above
+# it: ERCOT's real-time price is one of 15-minute intervals, and of the card's three counts the hour's mean is the one that
+# is a price of an hour), the day-ahead mean, the real-time mean or the gap when it names one; and no card when it names none
+SIDES = ("north", "houston", "south", "west")
+
+
+def SIDE_NUMBER(question, meta, n):      # noqa: N802
+    lab, dam = meta["label"], meta["lead"] == "dam"
+    if meta.get("negative"):
+        return (("dam_hours_negative", f"Hours of {lab} with a day-ahead price below zero", "hours", 0) if dam else
+                ("rtm_hours_mean_negative", f"Clock hours of {lab} whose mean real-time price was below zero", "hours", 0))
+    if meta.get("above") is not None:
+        x = fmt(meta["above"], 0 if float(meta["above"]).is_integer() else 2)
+        return (("dam_hours_above", f"Hours of {lab} with a day-ahead price above USD {x} per MWh", "hours", 0) if dam else
+                ("rtm_hours_mean_above", f"Clock hours of {lab} whose mean real-time price was above USD {x} per MWh", "hours", 0))
+    if meta["lead"] == "both":
+        raise NoData("the question does not say which figure to set side by side: the day-ahead mean, the real-time mean or the gap between them")
+    return {"dam": ("dam_mean_usd", f"Mean day-ahead price over {lab}", "USD {} per MWh", 2),
+            "rtm": ("rtm_mean_usd", f"Mean real-time price over {lab}", "USD {} per MWh", 2),
+            "gap": ("gap_usd", f"Day-ahead mean less real-time mean over {lab}", "USD {} per MWh", 2)}[meta["lead"]]

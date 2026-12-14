@@ -51,6 +51,12 @@ def read_question(question):
     years = sorted(set(re.findall(r"\b((?:19|20)\d\d)\b", q)))
     if len(years) > 1:
         raise NoData("the question names more than one year; this answer reads one period")
+    # chain 910 (session 23014, the thirty's b04): a span of months ending now ("over the last twelve months") is not read
+    # here; it was given the latest month alone, a neighbouring figure. It is refused by name, and nothing is summed for it
+    roll = re.search(r" (?:last|past|previous|trailing|latest|recent) (?:\d+|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|eighteen) months? ", q)
+    if roll:
+        raise NoData(f"the question asks for the {roll.group(0).strip()}; this answer reads the latest month held, a month named with its year, "
+                     "or a calendar year held whole, not a span of months ending now")
     measure = "price" if re.search(r"\b(price|cost|pay|paid|rate)", q) else "customers" if "customer" in q and re.search(r"\bhow many\b", q) else \
         "sales" if re.search(r"\b(sold|sales|consum|use|used)\b", q) else "price"
     return (CODES[states[0]] if states else "US"), (sectors[0] if sectors else "ALL"), (years[0] if years else None), measure
@@ -181,3 +187,19 @@ SOURCE_PATH = os.path.abspath(__file__)
 
 # chain 840 (window 2's rows BW37 and BW39): one word turned; BW39: one place, not a ranking of states
 AVOID = tuple(globals().get("AVOID", ())) + ("cheapest", "most expensive", "lowest", "highest", "which state", "what state")
+
+
+# chain 910 (session 23014): side by side (engine.side_by_side). The states are this answer's interchangeable entities
+# (Washington is left out: the word is also the District's, which this answer reads from two words). The one number the
+# states are compared on is the measure the question asks for, as the single answer reads it: the average price, the MWh
+# sold or the customer accounts, over the one period the answer reads
+SIDES = tuple(sorted(ALL_STATES - {"washington"}))
+
+
+def SIDE_NUMBER(question, meta, n):      # noqa: N802
+    who, label = cust_words(SECTORS[meta["sector"]]), meta["label"]
+    if meta["measure"] == "sales":
+        return ("sales_mwh", f"Electricity sold to {who} in {label}", "MWh", 0)
+    if meta["measure"] == "customers":
+        return ("customers", f"Customer accounts, {SECTORS[meta['sector']]}, in {label}" + (" (the monthly mean)" if n["months"] > 1 else ""), "accounts", 0)
+    return ("price_cents_kwh", f"Average retail price paid by {who} in {label}", "{} cents per kWh", 2)
