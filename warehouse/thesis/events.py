@@ -1514,6 +1514,9 @@ def dateline_passage(text, date):
     return re.sub(r"\s+", " ", text[max(0, m.start() - 160):m.end() + 40]).strip()
 
 
+_NAME_NUMBER = re.compile(r"\b(?:Cycle|Unit|Phase|Cluster|Batch|Window|Part|Section|Order No\.|Order|Docket No\.|Transition Cycle) \d+\b")
+
+
 def register(r, store, today=None, pages=None):
     """The store's events as this run's sources: each page is a source of the run with its passages (a blocked host as
     the list stands today is not carried, and an event left with no primary page is not offered). Returns the events
@@ -1525,7 +1528,10 @@ def register(r, store, today=None, pages=None):
         if not in_span(e["date"], today):
             continue
         what = place_only(e["what"], e.get("parties", ""))
-        if _HELD_NAME.search(what) and re.search(r"\d", what):
+        # chain 905 (time to connect try 3: "PJM Interconnection's Cycle 1 interconnection review", a name's number, kept
+        # Tapestry's HyperQ event out as a held grid's figure): a name's own number (Cycle 1, Order No. 2023, Section 2110)
+        # is not a figure
+        if _HELD_NAME.search(what) and re.search(r"\d", _NAME_NUMBER.sub("", what)):
             # a held grid's own figure (an auction's megawatts): the writer would cut the sentence, and its page would
             # stand among the references with the figure in its title or address (a reader of nuclear try 4)
             continue

@@ -2516,7 +2516,7 @@ def scope_words(text):
     """Chain 905: a scope line's or a title's content words, a datacenter written one way ("data centers" is "datacenter")."""
     t = re.sub(r"\bdata[ -]?cent(?:er|re)s?\b", "datacenter", clean(str(text)).lower())
     t = re.sub(r"\blarge[ -]loads?\b", "largeload", re.sub(r"\blarge power users?\b", "largeload", t))
-    t = re.sub(r"\bco-?located loads?\b", "largeload", t)      # chain 905: a load beside a plant is a large load (time to connect try 2)
+    t = re.sub(r"\bco-?located loads?\b|\bco-?location arrangements?\b", "largeload", t)      # chain 905: a load beside a plant is a large load (time to connect try 2)
     return {w.rstrip("s") for w in re.findall(r"[a-z]{4,}", t)} - _SCOPE_STOP
 
 
@@ -4023,10 +4023,12 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
         players = [p for p in players if p["status"]]
     # chain 905 (both readers of time to connect try 1: "two of the six companies are grid operators", and try 2 called
     # PJM private): a grid operator is the market a niche's companies work in, not one of them; it is not a row
-    grid_op = re.compile(r"\b(?:grid operator|system operator|regional transmission organi[sz]ation|independent system operator|RTO|ISO)\b", re.I)
-    for p in [p for p in players if grid_op.search(f"{p.get('kind') or ''}")]:
-        log(f"    company {p['name']}: a grid operator, the market the companies work in, not a company of it; not a row")
-    players = [p for p in players if not grid_op.search(f"{p.get('kind') or ''}")]
+    grid_op = re.compile(r"\b(?:grid operator|system operator|regional transmission organi[sz]ation|independent system operator|RTO|ISO|regulator)\b", re.I)
+    # time to connect try 3: the Federal Energy Regulatory Commission stood as a company, status "Government"
+    not_firm = lambda p: bool(grid_op.search(f"{p.get('kind') or ''}") or (p.get("status") or "") == "Government")      # noqa: E731
+    for p in [p for p in players if not_firm(p)]:
+        log(f"    company {p['name']}: a grid operator or a government body, the market the companies work in, not a company of it; not a row")
+    players = [p for p in players if not not_firm(p)]
     inc_ids = sorted({i for p in players for i in p["sources"]})
     risks = []
     for x in m2["risks"]["risks"]:
@@ -4131,7 +4133,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             # gas plant under Policy, in a report on interconnection waits): an action whose title shares no word with the
             # niche's name, definition or in-scope lines is padding; it is not listed
             niche_sw = scope_words(f"{niche} {sc['definition']} " + " ".join(str(y_.get("item", "")) for y_ in sc.get("in_scope") or []))
-            if p and not out_line and not (niche_sw & scope_words(p.get("title", ""))):
+            if p and not out_line and not ((niche_sw - _POLICY_GENERIC) & scope_words(p.get("title", ""))):
                 log(f"    policy: {clean(p.get('title', ''))[:90]!r} shares no word with the niche; not listed")
                 continue
             if out_line:
@@ -4805,8 +4807,19 @@ def plant_decision(text, kind, players):
     # try 7 of chain 875: the NRC's assessments for the Crane and Duane Arnold restarts name the plant, not its owner
     if _ONE_PLANT.search(text or ""):
         return True
+    # chain 905 (time to connect try 3: the Federal Energy Regulatory Commission stood as a "company", and every FERC
+    # order, the year's queue rules among them, was read as "a decision on one company's plant" by its word "Federal"):
+    # a government body is not a company here, and a word that only qualifies is no company's key
     return any(re.search(rf"\b{re.escape(k.split()[0])}\b", text or "", re.I)
-               for p in players or [] for k in tb.corp_keys(p.get("name", "")) if k and len(k.split()[0]) >= 4)
+               for p in players or [] if not _GOV_BODY.search(f"{p.get('name', '')} {p.get('status') or ''}")
+               for k in tb.corp_keys(p.get("name", "")) if k and len(k.split()[0]) >= 4 and k.split()[0].lower() not in _QUALIFIERS)
+
+
+# chain 905 (time to connect try 3: "Speed to Power Investments ... to Lower Electricity Costs" kept for "cost", which the
+# niche's "network upgrade costs" holds): words any agency's release holds say nothing of the niche
+_POLICY_GENERIC = {"cost", "price", "state", "investment", "reliability", "improve", "lower", "announce", "support", "department",
+                   "federal", "national", "billion", "million", "program", "fund", "funding", "plan", "rule", "order", "year", "time"}
+_GOV_BODY = re.compile(r"\b(?:Government|Commission|Department of|Agency|Administration|Regulatory|Federal Energy|Bureau|Ministry|Office of)\b")
 
 
 _ONE_PLANT = re.compile(r"\b(?:power plant|nuclear plant|reactor(?: vessel)?|units? \d|energy center|generating station|nuclear station|clean energy center)\b", re.I)
