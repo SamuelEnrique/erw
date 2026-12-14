@@ -6,6 +6,18 @@ the data machine, `warehouse/output/analysis_internal/ercot_large_load_overview.
 every release, read by no page). No request-level list exists for Texas: ERCOT publishes totals only
 (`docs/methods/large_load_waits.md`, "ERCOT (Texas): aggregates only"), so what dated copies give is totals over time.
 
+**This document holds all of Part E, not only ERCOT.** In order below:
+
+| Section | Jurisdiction | What it gives | Waits measured? |
+|---|---|---|---|
+| The figures | ERCOT (Texas) | approved to energize, May 2023 to November 2026, totals | no: totals only |
+| Oncor's LC&I queue | Oncor (inside ERCOT) | requests and GW by quarter, March 2024 to September 2026 | no: stocks |
+| Ontario | IESO (Canada) | 248 load proposals followed in 15 copies | yes: ranges by stage |
+| Leads not read | PNNL, Georgia, BC Hydro, Dominion, Southern, Entergy, Xcel, AEP, Berkeley Lab, PSE, CAISO, ISO-NE, Québec, WAPA, other Canadian utilities, Duke, SPP | why each gives no wait | no |
+| PG&E | PG&E (California) | data-center pipeline by stage, February 2025 to September 2026 | no: stocks |
+| Brought current | NYISO, Grant County PUD, Bonneville, Alberta | today's copies; 32 more waits measured | yes |
+| By size class | Alberta, Bonneville, New York | request to energized by size | yes |
+
 ## What was read
 
 - ercot.com's robots file first (12:07 UTC): `/files/docs/` is not disallowed; no AI agent is named; no crawl delay.
