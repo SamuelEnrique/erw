@@ -1,0 +1,11 @@
+# Chain 875: leads for the datacenter store, from what the readers of datacenter try 6 (11 December) named missing or
+# wrong. Each is a lead, not a fact: it is searched on primary pages, and only an event read on a page joins the store.
+ERCOT's pause on new approvals to energize large loads of 75 MW or more, and whether it is still in force in December 2026 | ERCOT pause approvals to energize large loads 75 MW 2026
+The Public Utility Commission of Texas's standard large load interconnection agreement put out for comment, and the comment deadline, late 2026 | PUCT standard large load interconnection agreement comments December 2026
+The Public Utility Commission of Texas's open meeting of 17 December 2026 on ERCOT's datacenter reports | PUCT open meeting 17 December 2026 ERCOT large load reports
+The Department of Energy's loan guarantees to Georgia Power and to Alabama Power in February 2026, each company's amount | DOE loan guarantee Georgia Power Alabama Power amount billion February 2026
+Giga Energy's raise of December 2026: the round's name, its equity and its debt | Giga Energy Series B equity debt December 2026
+Oregon's pause on permits for datacenters: the date it ends | Oregon data center permit pause end date 2027
+The Federal Energy Regulatory Commission's order on co-location of large loads at power plants in PJM, December 2025 | FERC PJM co-location order December 2025
+Alphabet's purchase of Intersect Power, December 2025 | Alphabet Intersect acquisition December 2025
+How many grid operators answered FERC's show cause orders on large loads in November 2026 | grid operators responses FERC show cause large load November 2026

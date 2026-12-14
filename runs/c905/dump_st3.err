@@ -1,0 +1,4 @@
+trend 1 Table check (this dump's, not the report's): 142 values drawn, 0 differ from the warehouse table storage_buildout_monthly
+trend 2 Table check (this dump's, not the report's): 105 values drawn, 0 differ from the warehouse table ercot_as_prices_monthly
+trend 3 Table check (this dump's, not the report's): 8 values drawn, 0 differ from the warehouse table ercot_storage_dam_awards_monthly
+trend 4 Table check (this dump's, not the report's): 8 values drawn, 0 differ from the warehouse table ercot_storage_dam_awards_monthly

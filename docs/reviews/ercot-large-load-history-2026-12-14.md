@@ -146,6 +146,10 @@ Script `runs/c900/ieso_waits.py` (its docstring is the method in full), output `
   Committed flag is a change in the list, not a reading of what it means: the page today does not say. The status
   words are kept as written ("Part 1 SIA Comp", "Unspecified", "Cancelled", and one "Actice" in August 2026). No
   proposal left the list in any copy.
+- **Load proposals whose name says data center** (`python -I runs/c900/ieso_waits.py names`; the name's own words, so a
+  data center not named so is not counted): none in any copy from 2019 to 20 January 2024; 1 (342 MW) on 6 June 2024;
+  3 on 26 February 2025 (1,062 MW stated, one with no MW); 7 (1,576 MW) on 4 September 2025; 13 (2,524.8 MW) on
+  14 December 2026, of which 11 "Active", 1 "On-Hold", 1 "Complete".
 - **For the method note** (after the freeze, row AF11): a section "Ontario (Canada)" with these lines and the rule that
   differs.
 
@@ -159,4 +163,49 @@ Script `runs/c900/ieso_waits.py` (its docstring is the method in full), output `
 - **BC Hydro's transmission load statistics** ("Interconnections Statistics ... Transmission Load", quarterly PDFs on
   app.bchydro.com): BC Hydro's terms are on the license record as needing express permission to copy (read 1398), and
   app.bchydro.com did not answer its robots request. Not fetched.
+- **Dominion Energy (Virginia), session 21019:** its 12 earnings exhibits filed with the SEC from February 2024 to
+  October 2026 (`d-ex99.htm`, 25 requests, `runs/c900/sec_slides.py`) mention data centers only in the risk factors;
+  no contracted or requested capacity is stated in them (`runs/c900/dominion_read.out`). Its slides are not filed with
+  the SEC, and the Virginia commission's site is paused.
+- **Southern Company, Entergy, Xcel, AEP (session 21020):** each one's earnings exhibits filed with the SEC from 2024
+  (`runs/c900/sec_slides.py`, 12 a company, about 25 requests each; Xcel's carry no exhibit the script's pattern
+  finds) were searched for a pipeline, queue or large load stated in GW. Southern's and Entergy's: none. AEP's two
+  releases state system-wide figures (all its states, Texas among them): on 29 October 2025, "28 gigawatts (GW) of load
+  additions by 2030 ... backed by Electric Service Agreements or Letters of Agreement and ... supported by an additional
+  190 GW of load requests at various stages of development"; on 12 February 2026, "signed agreements for an additional
+  28 gigawatts (GW) of load since last October, bringing the incremental demand to 56 GW of new load by 2030"
+  (`runs/c900/aep_read.out`). Two dated statements, not a series; nothing written to a table.
 - **SPP's High Impact Large Load process**: no request-level list found published; SPP's own figures are aggregates.
+
+## PG&E (California): the data-center pipeline by stage, quarter by quarter (session 21018)
+
+PG&E's earnings slides, filed each quarter with the SEC in the same Form 8-K as its release (an HTML exhibit,
+"...earningspresentation..."), print its data-center pipeline ("applications for new data center load requesting
+20 MW or more", the held row's words) by stage, for the quarter and the one before. Internal table
+`warehouse/output/analysis_internal/pge_data_center_pipeline.csv` (56 rows); script `runs/c900/pge_slides.py`
+(output `runs/c900/pge_table.out`). Requests: 23 to www.sec.gov through the SEC connector's client (robots read at
+12:12 UTC). Not Texas, so not held by the Texas line; internal because it is new and unreviewed.
+
+| As of (the deck's words) | Total MW | Application (or intake) and preliminary engineering | Final engineering | Construction agreement | Construction |
+|---|---|---|---|---|---|
+| 4 February 2025 | 5,500 | 4,050 | 1,400 (a) | | 50 |
+| March 2025 | 8,700 | 7,250 | 1,400 | | 50 |
+| June 2025 | 10,000 | 8,450 | 1,500 | | 50 |
+| September 2025 | 9,600 | 7,950 | 1,600 | | 50 |
+| December 2025 | 7,250 | 3,600 | 3,550 | | 100 |
+| March 2026, as first printed (April deck) | 5,390 | 650 | 3,550 | | 140 |
+| March 2026, as restated (July deck) | 5,090 | 1,700 | 3,110 | 140 | 140 |
+| June 2026 | 12,710 | 8,200 | 3,880 | 490 | 140 |
+| September 2026 | 12,870 | 8,350 | 3,880 | 400 | 240 |
+
+(a) In the February 2025 deck's text the value stands apart from its label; it is taken because the total less the
+other two stages equals it. Where two decks print the same quarter alike, one row is shown here; the table keeps both.
+
+- **What the decks say beside it** (their words): December 2025: "Energized first 40 MW data center under historic
+  San Jose Implementation Agreement"; March 2026: "Evaluating 10+ GWs of pre-application interest", a "2026 Cluster
+  Study" with "Q3: Capacity availability and timelines provided to customers".
+- **What it is not:** stocks by stage, not requests followed. No wait is measured from it. The fall of the first stage
+  from 3,600 MW (December 2025) to 650 MW (March 2026), then the rise to 8,200 MW (June 2026), comes beside the
+  decks' "2026 Cluster Study" words; the decks do not say how many MW left and how many came.
+- **CenterPoint (Houston):** its releases of 2023 to 2026 name no queue figure (`runs/c900/centerpoint.out`); its
+  slides were not read.
