@@ -205,6 +205,14 @@ Script `runs/c900/ieso_waits.py` (its docstring is the method in full), output `
 - **Western Area Power Administration (session 21024):** a third-party tracker lists WAPA Sierra Nevada queue entries
   with "L" codes, which may be load requests. www.wapa.gov's robots file (read 14 December 2026) disallows `/` for
   every agent, so nothing of wapa.gov was asked for. Its license record (public domain, read 54) does not change that.
+- **Other Canadian utilities (session 21025, one search, no fetch):** for Manitoba Hydro, SaskPower, NB Power, Nova
+  Scotia Power and Hydro One, no published list of load connection requests was found. BC Hydro publishes a business
+  practice for its load interconnection queue, but not the queue (and its terms need permission, above). Alberta's
+  operator's dated "Data Centre Update" decks state the data-centre MW on its project list. That project list is the
+  one already followed, so they were not fetched.
+- **Duke Energy:** already read by the research pass of 13 November (`docs/research/large_load/utilities_2026-11-13.csv`,
+  rows duke-01 to duke-05: "not published"; its semiannual large-load reports to the North Carolina commission were
+  searched then). Today's search found nothing newer.
 - **SPP's High Impact Large Load process**: no request-level list found published; SPP's own figures are aggregates.
 
 ## PG&E (California): the data-center pipeline by stage, quarter by quarter (session 21018)
