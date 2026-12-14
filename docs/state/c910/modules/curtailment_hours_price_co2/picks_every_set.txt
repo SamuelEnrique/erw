@@ -1,0 +1,66 @@
+question sets: 18 | questions: 440 | the engine's modules: 54
+questions whose pick differs with this module in the list: 4
+  thirty_d_c910.json fa03 (expected: unsure): none (period) -> curtailment_hours_price_co2
+      At which hours of the day did CAISO curtail the most solar in 2025?
+  thirty_d_c910.json fa04 (expected: unsure): hub_price_year -> curtailment_hours_price_co2
+      In the hours CAISO curtailed wind or solar in 2025, what was the average day-ahead price at SP15?
+  thirty_d_c910.json fa05 (expected: refuse): none (none) -> curtailment_hours_price_co2
+      How many MWh of solar did ERCOT curtail in each hour of the day in 2025?
+  thirty_d_c910.json fc03 (expected: unsure): none (measure) -> curtailment_hours_price_co2
+      What would a 50 MW load that ran only in the hours CAISO curtailed solar in 2025 have paid for day-ahead energy, against running in every hour?
+of them, moved to something other than this module: 0
+of them, taken from another written answer: 1
+  thirty_d_c910.json fa04: hub_price_year -> curtailment_hours_price_co2
+every question with the word curtail, and its pick now:
+  sixty_c840.json c06 (expected: answer): curtailment_year
+      How much solar and wind did CAISO curtail in 2025, in MWh?
+  ten_sides_c910.json s03 (expected: unsure): curtailment_year
+      How many MWh of solar did CAISO curtail in 2025, against wind?
+  ten_sides_c910.json s10 (expected: answer): curtailment_year
+      How many MWh of wind and solar did SPP curtail in 2024, compared with CAISO?
+  thirty_b_c910.json d06 (expected: unsure): curtailment_year
+      How many MWh of solar did CAISO curtail in each month of 2025?
+  thirty_c910.json v05 (expected: answer): curtailment_year
+      How many MWh of wind and solar did SPP curtail in 2025, against CAISO?
+  thirty_c910.json b06 (expected: unsure): caiso_curtailment_hours
+      In how many hours of 2025 was CAISO curtailing solar, and how many MWh did it curtail in those hours?
+  thirty_c_c910.json x06 (expected: unsure): none (none)
+      How many MWh of wind did ERCOT curtail in 2025?
+  thirty_d_c910.json fa03 (expected: unsure): curtailment_hours_price_co2
+      At which hours of the day did CAISO curtail the most solar in 2025?
+  thirty_d_c910.json fa04 (expected: unsure): curtailment_hours_price_co2
+      In the hours CAISO curtailed wind or solar in 2025, what was the average day-ahead price at SP15?
+  thirty_d_c910.json fa05 (expected: refuse): curtailment_hours_price_co2
+      How many MWh of solar did ERCOT curtail in each hour of the day in 2025?
+  thirty_d_c910.json fa08 (expected: refuse): none (none)
+      How much wind did the Southwest Power Pool curtail between midnight and 6 a.m. in 2025?
+  thirty_d_c910.json fb06 (expected: answer): caiso_curtailment_hours
+      In how many hours of 2025 did CAISO curtail more than 1,000 MWh of solar?
+  thirty_d_c910.json fc03 (expected: unsure): curtailment_hours_price_co2
+      What would a 50 MW load that ran only in the hours CAISO curtailed solar in 2025 have paid for day-ahead energy, against running in every hour?
+  thirty_d_c910.json fd03 (expected: unsure): caiso_curtailment_hours
+      How much solar and wind did CAISO curtail in 2025, and in how many hours?
+  thirty_d_c910.json fd06 (expected: unsure): none (measure)
+      How many hours of 2025 had a negative day-ahead price at CAISO's SP15, and in how many of them was CAISO curtailing solar?
+  thirty_e_c910.json ga04 (expected: unsure): none (period)
+      In which month of 2025 did CAISO curtail the most wind and solar, and in which the least?
+  twenty_c840d.json e06 (expected: answer): curtailment_year
+      How much wind and solar did SPP curtail in 2025?
+  twenty_c840e.json g06 (expected: answer): curtailment_year
+      How much solar did CAISO curtail in April 2025, in MWh?
+  twenty_c840f.json j04 (expected: answer): curtailment_year
+      How much wind did the Southwest Power Pool curtail in 2025, in MWh?
+  twenty_c910.json n17 (expected: answer): caiso_curtailment_hours
+      In how many hours of 2025 was CAISO curtailing wind, and how many MWh did it curtail in those hours?
+  twenty_c910.json n18 (expected: refuse): none (none)
+      In how many hours of 2025 was ERCOT curtailing solar?
+  twenty_c_c910.json k14 (expected: refuse): none (none)
+      In how many hours of 2025 did ERCOT curtail wind or solar?
+  twenty_c_c910.json k15 (expected: unsure): caiso_curtailment_hours
+      In how many hours of March 2026 did CAISO curtail wind or solar?
+  twenty_d_c910.json p10 (expected: refuse): none (none)
+      What share of its wind and solar generation did CAISO curtail in 2025?
+  twenty_e_c910.json e15 (expected: unsure): curtailment_year
+      How many MWh of wind did the Southwest Power Pool curtail in each month of 2025, against CAISO?
+  twenty_e_c910.json e16 (expected: unsure): curtailment_year
+      In which month of 2025 did CAISO curtail the most solar, and how many MWh?
