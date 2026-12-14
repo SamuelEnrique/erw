@@ -118,7 +118,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "What was the average retail price of electricity for residential customers in Arizona in the latest month held?",
-   "seconds": 2.3
+   "seconds": 1.9
   },
   {
    "outcome": "answered",
@@ -145,7 +145,7 @@
    "subject": "gas",
    "expect": "answer",
    "question": "What was the lowest Henry Hub spot price in 2025?",
-   "seconds": 0.7
+   "seconds": 0.8
   },
   {
    "outcome": "for the planner",
@@ -200,7 +200,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "How many hours of 2025 had a real-time price above USD 100 per MWh at ERCOT's North hub?",
-   "seconds": 12.3
+   "seconds": 12.9
   },
   {
    "outcome": "answered",
@@ -235,7 +235,7 @@
    "subject": "oil",
    "expect": "answer",
    "question": "How much crude oil did the United States import from Mexico in 2025?",
-   "seconds": 1.0
+   "seconds": 0.9
   },
   {
    "outcome": "answered",
@@ -262,7 +262,7 @@
    "subject": "oil",
    "expect": "answer",
    "question": "What was the average Brent crude spot price in October 2026?",
-   "seconds": 0.9
+   "seconds": 0.7
   },
   {
    "outcome": "answered",

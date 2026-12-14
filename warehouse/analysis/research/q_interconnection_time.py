@@ -146,3 +146,8 @@ AVOID = tuple(globals().get("AVOID", ())) + ("longest", "shortest", "fastest", "
 
 # chain 840 (window 2's row BW60): the question the refusal offers for this card, answered as typed (ASKS lists its choices)
 EXAMPLE = 'How long did projects take from interconnection request to commercial operation in ERCOT?'
+
+
+# chain 910 (session 23021, the fifth twenty's e14): "the projects that entered the queue in 2019 and withdrew" were given the projects
+# that reached operation in 2019. The year this answer reads is the year of operation, and it reads only projects that reached it
+AVOID = tuple(globals().get("AVOID", ())) + ("withdr", "entered", "stay in the queue", "stayed in the queue", "still waiting", "cancel")
