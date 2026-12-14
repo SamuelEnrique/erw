@@ -69,7 +69,10 @@ class Block(unittest.TestCase):
 
     def test_search_tool_given_the_list(self):
         src = open(os.path.join(THESIS, "build.py"), encoding="utf-8").read()
-        self.assertIn('"blocked_domains": SEARCH_BLOCKED}]', src)
+        # chain 845: the events stage may give the search a list of allowed hosts instead (the tool takes one list or the
+        # other); with none given the blocked list is sent as before, and no blocked host is ever on an allowed list
+        self.assertIn('{"blocked_domains": SEARCH_BLOCKED})}]', src)
+        self.assertIn('allowed = [d for d in (domains or []) if not blocked_host("https://" + d + "/")]', src)
         self.assertIn("if sid:\n                                tags.append(sid)", src)
 
     def test_sec_list_beside_in_dir(self):

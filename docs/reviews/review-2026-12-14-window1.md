@@ -1,0 +1,117 @@
+# Window 1, Monday 14 December 2026 (chain 900): for your read
+
+Short bullets, newest first. Times UTC. Model spend: USD 0. Progress, one line a step: `docs/state/progress_c900.md`.
+
+## Where each part stands (12:57 UTC)
+
+- **The daily run:** the Supabase load step's fault of 11 December is mended and landed (11:29). Today's 14:00 run
+  shows whether it is green; read here after it.
+- **AVERT's two tables:** registered and landed (12:33).
+- **A, the impact pathway:** done, `docs/accelerator/impact_pathway.md`, every line from `runs/c900/`.
+- **B, Monday's path:** walked, `docs/reviews/demo-2026-12-14.md` (one row a step, with the fallback).
+- **C, ancillary income between two bounds:** built and checked on a local build (internal view, ERCOT only; reviewer
+  links 0 faults). It lands after 14:30 PST.
+- **D, SPP's wind gap:** SPP's posted 2025 files equal the table; they agree with the monitor's page 82, not its page 54. SPP stays internal until you say which it must match.
+- **E, large-load waits:** Ontario followed (Canada, internal); Texas's history and Oncor's queue by quarter
+  (internal). Continuing.
+- **For your decision:** the branch `wip/c900-notes` (12:36 below).
+
+## Newest first
+
+- **13:12 Part D, closed as far as SPP's data reach: no revision explains the 4.2 percent.** SPP's twelve
+  monthly files of 2025, as posted today, equal the table month by month (to 0.1 MWh). Wind redispatch and manual
+  curtailment averaged 1,313.6 MW. The market monitor prints 1,382 MW on page 54 and "just over 1,300 MW" on page
+  82 of the same report, and SPP's data agree with page 82. **For your decision:** which figure SPP must match before
+  it leaves the internal view.
+- **13:09 Part B, on the deployed site: load the Grid tab twice before the meeting.** The first load after a quiet
+  spell showed an hour six days old (2026-12-08 05:00 UTC) with "EIA has published nothing newer". The next load,
+  minutes later, showed 2026-12-13 04:00 UTC. The page serves its last copy and refreshes behind it. The demo sheet
+  says so in its pre-meeting step 3 and in step 5's fallback. The battery's CO2 rows read the same as on the build.
+- **13:05 Part E: PG&E's data-center pipeline by stage, February 2025 to September 2026** (internal; Part A cites it
+  as [E5]). From PG&E's quarterly earnings slides: 5,500 MW to 12,870 MW, of which 240 MW in construction in
+  September 2026. The first stage fell from 3,600 MW (December 2025) to 650 MW (March 2026), then rose to 8,200 MW
+  (June 2026), next to the decks' "2026 Cluster Study". These are stocks by stage, not waits.
+- **13:02 Landed: the window's documents** (merge `8e8b34acd`): parts A, B, D and E, this page and the after-freeze rows.
+  Live pages before and after: 29 pages, 0 differences.
+- **12:36 For your decision: delete the branch `wip/c900-notes`.** Before 12:33 it carried SPP's March 2025 file
+  (SPP's terms need written permission) and the screenshots and logs of the internal pages from the walks. The
+  repository is public, so that branch shows them to anyone. They are gone from its head, and nothing of them goes to
+  main: the notes land from a clean commit (`task/c900-notes-1`). The branch's history still holds them, and my force
+  push to rewrite it was refused. The copies stay on the data machine in `runs/c900/`. Notes continue on
+  `wip/c900-notes2`.
+- **12:33 Landed: EPA AVERT's two tables registered** (merge `01950e859`). They are in coverage, the license record
+  and the codebook, held out of Redivis v1 and the live catalogue as late tables are. Live pages before and after:
+  29 pages, 0 differences.
+- **12:26 Part E: Ontario's load proposals followed through 15 dated copies (Canada, internal).** The IESO's Application
+  Status list, 2019 to 2026: 248 load proposals followed. Assessment complete: 92 measured, at least 0.47 and at most
+  2.15 years (the medians of each side); 53 still waiting, from 0.16 to 7.95 years. **One rule differs from the
+  waits note, for your read:** the file carries no date, so a copy is dated by its Archive capture, and what is measured
+  is the time until the list showed a stage. Method row AF11 waits for the freeze to end.
+- **12:24 Part A: California's requests added** (impact_pathway.md, section 2, [E4]). The California Energy
+  Commission's August 2026 deck: utilities in CAISO reported 23,278 MW of data-center capacity requests in December 2025
+  (5,086 signed, 9,587 active applications, 8,604 inquiries). Two dated totals, not a series.
+- **12:16 Part E: Oncor's large-load queue by quarter, 2024 to 2026** (the same document, internal). Oncor's quarterly
+  earnings releases (SEC, 8-K Exhibit 99.1) count its LC&I interconnection queue: 299 requests (31 March 2024) to 795
+  (30 September 2026); data-center gigawatts from 156 (31 March 2025) to about 293. These are stocks: no release says
+  how many requests left or connected, **so no wait is measured from them**.
+- **12:15 Part E: ERCOT's approved-to-energize history back to May 2023**
+  (`docs/reviews/ercot-large-load-history-2026-12-14.md`, internal). ERCOT's 2023 and 2024 decks and its overviews
+  of June to October 2026 add 10 dated figures: 2,620 MW (31 May 2023) to 9,456 MW (17 November 2026), 1,972 MW a year.
+  **The figure has stood at 9,456 MW in every overview since 17 August 2026**, after ERCOT's pause of 3 August. The rows
+  are in an internal table, and the public table and Ask's answer are unchanged. No other jurisdiction publishes a
+  request-level load queue that the earlier pass or Berkeley Lab's June 2026 report names. Berkeley Lab (page 24):
+  "most transmission owners, transmission providers, and distribution utilities do not publish data on load
+  interconnection queues".
+- **12:12 Two method-note changes wait for 20 December** (rows AF9 and AF10 of `docs/state/after_freeze.md`).
+  Their pages are open to a reviewer, so their text waits: the SPP paragraph (part D) and the ERCOT history (part E).
+- **12:05 Part D: SPP's 4.2 percent wind gap is not in SPP's data.** The definition (redispatch plus manual) matches
+  the market monitor in 2019 (135.8 against 137 MW) and 2024 (1,487.0 against 1,483). For 2025, SPP's own monthly file
+  for March equals the table to 0.001 MWh, every day is complete, and no annual 2025 file is posted. The monitor's
+  report has two 2025 figures: 1,382 MW (page 54) and "just over 1,300 MW" (page 82). The table's 1,324.2 agrees with
+  the second. **SPP stays internal** until you say which figure it must match. The method note's correction (page 54,
+  not 53) waits for 20 December (row AF9). Script: `runs/c900/spp_gap.py`.
+- **12:00 Part C built, lands after 14:30 PST (`wip/c900-C`).** The battery's ancillary income between two bounds, in
+  the internal view, ERCOT only. Default 100 MW 4-hour, January to August 2026: the model takes 17.10 USD per kW, and
+  ERCOT's storage fleet was awarded 3.00 day-ahead (17.5 percent). By service, the fleet got 2.4 percent of the model's
+  regulation down and 39.6 percent of its non-spin. **Batteries of 4 hours and over were awarded almost nothing**
+  (0.01 USD per kW over 7 months, 10 to 750 MW of them). This agrees with the line already under the income table.
+- **11:58 AVERT's two tables registered (landing `task/c900-avert`).** Tonight's data run would have stopped at
+  coverage without it. They are held out of v1 and the live catalogue, like the other late tables, so there is no
+  Redivis upload. Adding them to v1 is your choice.
+- **11:15 Part B done: `docs/reviews/demo-2026-12-14.md`.** Your path at 13:00 PST, one row a step: the battery
+  tab's two CO2 rows (4,721 t avoided at the average rate, 9,942 t added at the marginal), the four Decisions records,
+  one typed Research question, Ask, and the Grid network view. Walked on a local build at 1440 and 1280 px: no
+  sideways scroll, no page error, nothing to mend on the five pages.
+  - **Type Research's question exactly as the sheet gives it.** Looser wording ("Where does a Texas battery earn half
+    its revenue?") is taken by no written answer and goes to the model.
+  - **Record 4 keeps its sign at the page's default.** Since chain 870 Decisions uses EIA's tested fleet heat rate
+    (10,975 Btu per kWh): +718,431 t at the average rate, +60,612 t at the marginal. The sign turns only with the new
+    turbine's rate (9,447), the other choice.
+  - The Grid view's latest hour on the build was 2026-12-12 04:00 UTC: the daily runs of 12 and 13 December stopped
+    before their commit (below).
+- **10:55 Part A drafted: `docs/accelerator/impact_pathway.md`.** Every line printed by `runs/c900/impact_pathway.py`
+  from tables held. Per GW of large load a year (80 percent load factor, stated), siting in one grid rather than
+  another moves 34,865 t (CAISO or NYISO) to 2,233,938 t (CAISO or SPP) at the marginal rate; median 1,036,709 t.
+  **A gigaton a year takes 965 GW of large load a year whose grid the ERW decides outright** at the median (448 GW at
+  the largest pair difference). ERCOT approves about 1.9 GW a year to energize and received about 140 GW of requests
+  in its recent wave. Curtailed energy of CAISO and SPP in 2025, used in full: 0 to 12.4 Mt a year. The ERW's share is
+  a variable, shown at 0.01, 0.1 and 1.
+- **10:59 The daily run, mended (landing, `task/c900-daily-mend`).**
+  - 11 December: the Supabase load was refused because the loader and the coverage builder read
+    `iso_hub_prices_history`'s run two ways (chain 840's FW31 changed one of them). Now one rule, with a test.
+  - 12 and 13 December: the run stopped before the live set, the commit and the Redivis draft, because the staged
+    Redivis documents (`docs/redivis/release-full/`, chain 885) carried six ids of `news_stories` and
+    `large_load_statements`, internal tables. The examples are removed from three descriptions; chain 885's generator
+    will write them again on its next staging unless it leaves them out (for window 4).
+  - The data machine's checkout had been left mid-merge since 13 December 09:00 PST, so that day's run failed its
+    coverage gate. Resolved; `scripts/sync.py` now resolves or aborts such a merge instead of leaving it.
+  - The 12 and 13 December page files failed ten consistency tests on a clean copy and stay on
+    `wip/red-dm-2026-12-13`; tonight's run rebuilds them. Only that run's records (coverage, archive manifest, Redivis
+    record) are replayed onto main.
+- **11:05 Drive C was full (42 MB).** Seven clean, pushed worktrees of earlier chains removed: 13 GB free. Tonight's
+  data run needs room; the other 40-odd worktrees hold about 1.6 GB each.
+
+## Open, with a default that holds after 24 hours
+
+1. Chain 885's Redivis staging writes example values of internal tables into `docs/redivis/release-full/`. Leave
+   examples out for internal and held tables in its generator? Default: yes, at window 4's next staging.

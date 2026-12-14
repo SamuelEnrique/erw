@@ -1,0 +1,32 @@
+before: c875-before2, 2026-12-11T23:22:32.492Z, https://erw-flame.vercel.app
+after:  c875-after2, 2026-12-11T23:27:09.563Z, https://erw-flame.vercel.app
+/: 0 differences
+/about: 0 differences
+/storage: 0 differences
+/cost-of-power/seller: 0 differences
+/network: 0 differences
+/cost-of-power/battery: 0 differences
+/cost-of-power/battery?grid=ercot&dur=2&strat=foresight: 0 differences
+/cost-of-power/battery?grid=ercot&dur=2&strat=dayahead: 0 differences
+/cost-of-power/battery?grid=ercot&dur=4&strat=foresight: 0 differences
+/cost-of-power/battery?grid=ercot&dur=4&strat=dayahead: 0 differences
+/cost-of-power/battery?grid=ercot&dur=8&strat=foresight: 0 differences
+/cost-of-power/battery?grid=ercot&dur=8&strat=dayahead: 0 differences
+/cost-of-power/battery?grid=caiso&dur=2&strat=foresight: 0 differences
+/cost-of-power/battery?grid=caiso&dur=2&strat=dayahead: 0 differences
+/cost-of-power/battery?grid=caiso&dur=4&strat=foresight: 0 differences
+/cost-of-power/battery?grid=caiso&dur=4&strat=dayahead: 0 differences
+/cost-of-power/battery?grid=caiso&dur=8&strat=foresight: 0 differences
+/cost-of-power/battery?grid=caiso&dur=8&strat=dayahead: 0 differences
+/cost-of-power/seller?iso=caiso&asset=solar: 0 differences
+/cost-of-power/seller?iso=caiso&asset=wind: 0 differences
+/terms: 0 differences
+/data/methods/battery_stack: 0 differences
+/data/methods/cost_of_power: 0 differences
+/data/methods/grid_network: 0 differences
+/data/methods/storage: 0 differences
+/demos: 0 differences
+/demos/battery: 0 differences
+/demos/network: 0 differences
+/demos/datacenter: 0 differences
+0 differences in all; 0 checked number keys in the before snapshot

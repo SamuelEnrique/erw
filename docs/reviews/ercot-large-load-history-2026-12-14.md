@@ -1,0 +1,211 @@
+# ERCOT's large loads approved to energize, May 2023 to November 2026 (chain 900, part E, for your read)
+
+Lab-desktop window 1, session 21014, 14 December 2026. Internal: Texas's large-load figures stay in the warehouse and
+the internal view. The public table `ercot_large_load_status` is not touched; the new rows are in an internal table on
+the data machine, `warehouse/output/analysis_internal/ercot_large_load_overview.csv` (outside coverage, the live set and
+every release, read by no page). No request-level list exists for Texas: ERCOT publishes totals only
+(`docs/methods/large_load_waits.md`, "ERCOT (Texas): aggregates only"), so what dated copies give is totals over time.
+
+## What was read
+
+- ercot.com's robots file first (12:07 UTC): `/files/docs/` is not disallowed; no AI agent is named; no crawl delay.
+- 13 documents, one request each, five seconds apart, every one HTTP 200 and a PDF (bytes kept by sha256 in
+  `runs/c900/raw_ercot/` on the data machine, with `manifest.csv`):
+  - ERCOT's Monthly Operational Overviews of June to October 2026 (posted 16 July to 17 November 2026), which since
+    July state the status update's sentences (chain 875's finding, row C875-2 of `docs/state/landing_request_window2.md`).
+  - ERCOT's "LLI Queue Status Update" decks of 26 September 2022 to 6 September 2024 under `/files/docs/`, which the
+    connector never reaches: it reads this year's and last year's meeting pages only.
+- Each figure taken by the connector's own functions (`pages_of`, `report_date`, `figures`), so only from a sentence in
+  ERCOT's words ("Of the N MW that have received Approval to Energize"). One addition of this script, said so in the
+  row: the deck of 6 September 2024 dates its first page "Sep 6, 2024", a short month the connector's reader does not
+  take; the script reads it.
+- **Not written:** the two decks of 2022 (26 September and 24 October) state no figure in words: their figures are in
+  charts, and the ERW does not read a number off a picture. The deck of 6 September 2024 states its two peaks with no
+  month, so the connector's reader takes neither; only its approved figure is written.
+
+Scripts: `runs/c900/ercot_overviews.py` (the pull, run under the data lock; `--from-raw` rebuilds from the saved bytes
+with no request) and `runs/c900/ercot_history.py` (the figures below, from the public and the internal table together).
+Outputs: `runs/c900/ercot_overviews.out`, `ercot_overviews_2.out`, `ercot_history.out`.
+
+## The figures
+
+Approved to energize, MW, 23 dated documents (10 new, 13 already in the public table):
+
+| Document date | MW | Table | Change from the document before |
+|---|---|---|---|
+| 2023-05-31 | 2,620 | internal (new) | |
+| 2023-09-06 | 3,055 | internal (new) | +435 over 98 days |
+| 2023-10-23 | 3,077 | internal (new) | +22 over 47 days |
+| 2023-12-11 | 3,188 | internal (new) | +111 over 49 days |
+| 2024-05-06 | 4,479 | internal (new) | +1,291 over 147 days |
+| 2024-09-06 | 5,496 | internal (new) | +1,017 over 123 days |
+| 2025-05-28 | 6,874 | public | +1,378 over 264 days |
+| 2026-06-19 | 8,927 | public | (eleven documents between, in the output) |
+| 2026-07-16 | 8,926 | internal (new) | -1 over 27 days |
+| 2026-08-17 | 9,456 | internal (new) | +530 over 32 days |
+| 2026-09-16 | 9,456 | internal (new) | 0 |
+| 2026-10-16 | 9,456 | internal (new) | 0 |
+| 2026-11-17 | 9,456 | internal (new) | 0 |
+
+- From the first to the last: +6,836 MW over 1,266 days, **1,972 MW a year** (Part A used 1,938 a year from the public
+  table's span alone).
+- **Unchanged at 9,456 MW in the four overviews from 17 August to 17 November 2026.** The waits note records ERCOT's
+  pause of approvals to energize from 3 August 2026 (its Batch Zero update to TAC of 26 August 2026, slide 2); the
+  overviews show no approved MW added in the three months after it.
+- Observed non-simultaneous monthly peak of the approved loads, as each overview names the month: 3,966 MW (June 2026),
+  4,370 (July), 4,316 (August), 4,132 (September), 5,115 (October).
+
+## For the method note (after 20 December: row AF10 of `docs/state/after_freeze.md`)
+
+> ERCOT's approved-to-energize figure is also held from 13 dated documents the connector does not reach: its Monthly
+> Operational Overviews of June to October 2026, which state the status update's sentences since July 2026, and its
+> "LLI Queue Status Update" decks of 2023 and 2024 under /files/docs/. They are read with the connector's own functions
+> and kept in an internal table beside the public one. The two decks of 2022 state no figure in words. With them the
+> figure runs from 2,620 MW on 31 May 2023 to 9,456 MW on 17 November 2026, unchanged in the four overviews after
+> ERCOT's pause of 3 August 2026. These are totals: no Texas wait is followed request by request.
+
+## Oncor's LC&I interconnection queue, quarter by quarter (session 21015)
+
+Oncor Electric Delivery, a transmission and distribution utility in ERCOT (a TSP, as the held row says), states its large commercial and industrial (LC&I)
+interconnection queue in the earnings release it files each quarter with the SEC (Form 8-K, Item 2.02, Exhibit 99.1).
+The warehouse held one copy of it (30 September 2026, `utility_large_load_queue_totals`); the releases since 2022 give
+the series. Internal, as Texas's figures are: `warehouse/output/analysis_internal/oncor_lci_queue.csv` on the data
+machine, 27 rows.
+
+- **Read:** www.sec.gov's robots file first (12:12 UTC: `/Archives/edgar/data` allowed; no AI agent named; no crawl
+  delay); then Oncor's submissions list, and for each of its 20 earnings 8-Ks of 2022 to 2026 the filing index and
+  Exhibit 99.1, and its 20 Forms 10-Q and 10-K: 62 requests through the SEC connector's own client (its contact string,
+  a quarter of a second apart). Every answer 200. The 10-Q and 10-K never use the word "queue"; the figures are in the
+  releases only. The releases of 2022 and 2023 state no LC&I queue figure.
+- **Rule:** a figure is taken only from a sentence that names the LC&I queue (or the sentence right after it that
+  begins "Those requests"), dated by the day the sentence states ("As of June 30, 2025", "at the end of the third quarter
+  of 2026"), or, when it states none, by the sentence before it in the same release (marked in `x_date_note`). Words
+  such as "over" and "approximately" are kept in `x_qualifier`. Script `runs/c900/oncor_queue.py`, output
+  `runs/c900/oncor_read.out` (every sentence and every row).
+
+| As of | LC&I requests in queue | GW from data centers | GW from other industry |
+|---|---|---|---|
+| 2024-03-31 | 299 | | |
+| 2024-06-30 | 341 | | |
+| 2024-12-31 | (the queue "exceeded 137 gigawatts") | | |
+| 2025-03-31 | 506 | 156 | over 22 |
+| 2025-06-30 | 552 | approximately 186 | over 19 |
+| 2025-09-30 | over 600 | approximately 210 | over 16 |
+| 2025-12-31 | 650 | approximately 255 | over 18 |
+| 2026-03-31 | 697 | approximately 271 | over 18 |
+| 2026-06-30 | 737 | approximately 282 | over 16 |
+| 2026-09-30 | 795 | approximately 293 | approximately 19 |
+
+Generation and LC&I requests together, as 2024's releases count them: 781 (31 March), 814 (30 June), 884 (30 September).
+
+**What it is not:** a stock of requests at each quarter's end. No release says how many requests left the queue, were
+connected, or how long any waited, so no wait is measured from it: it bounds nothing about one request's time. It says
+how fast the queue grew: from 299 requests (31 March 2024) to 795 (30 September 2026), and data-center gigawatts from
+156 (31 March 2025) to about 293 (30 September 2026). (For the method note, row AF10: the same rule as ERCOT's
+documents, in the same section.)
+
+## Ontario (Canada): load proposals followed through the IESO's Application Status list (session 21016)
+
+**Canada, not the United States**, as Alberta's section of the waits note is. Internal:
+`warehouse/output/analysis_internal/ieso_load_waits.csv` on the data machine, 364 rows (one a proposal and stage).
+Script `runs/c900/ieso_waits.py` (its docstring is the method in full), output `runs/c900/ieso_read.out`.
+
+- **The list.** The IESO's Application Status page, in its words: "This list provides the status of all connection
+  proposals (transmission, load, generation and ancillary services) that have submitted a connection application
+  package and executed the required agreement." The table is drawn from one file,
+  `https://www.ieso.ca/-/media/files/IESO/files/applicationstatusdata.json`: 2,100 proposals on 14 December 2026, each
+  with the IESO's identifier (`CaaId`), the year it prints before the number (`CaaIdAndDate`, "2026-930"), a type, a
+  size, a proposed in-service quarter, a status (`SiaStatus`) and a Committed flag.
+- **Read first.** ieso.ca's robots file (12:19 UTC: nothing under `/-/media/` or the page disallowed; no agent named);
+  the IESO's terms are on the license record (read 1880: "may be public", each reproduction carrying the IESO's
+  copyright notice; the table's header carries it). web.archive.org's robots file answers 404; the Archive's terms were
+  saved by session 155. Requests: 3 to the IESO (robots, the page, the file); 19 to the Archive (its robots file,
+  2 listings, a header read of one capture, 15 copies, one of which answered 302 (21 February 2024) and was left).
+- **The copies.** 15: 20 February 2019 to 14 December 2026, one a year to 2023, then two to five a year. Every copy has
+  the same twelve fields.
+- **The one rule that differs from the waits note.** The note dates a copy by its publisher. This file carries no date
+  (no Last-Modified, today or in the Archive's saved headers), and the page's "Last Updated" line has no capture beside
+  the copies of 2019 to 2023. So a copy is dated by its capture, and what is measured is **the time until the list
+  showed a stage**: a stage first shown by a copy and not by the one before was published after the earlier copy's last
+  capture and by the later copy's first capture. The start is the year the IESO prints, 1 January to 31 December (no
+  later than the first copy holding the proposal). Ranges, never midpoints; labels as the note's.
+- **Load proposals.** Type, in every copy, one of "Load", "Additional Load", "New load facility", "Increase load"
+  ("Load Transfer", 5 proposals, not taken). 258 seen; 248 followed; 8 in one copy only; 2 whose type changed between
+  copies.
+
+| Stage (the list's words) | Proposals | Range, median of each side |
+|---|---|---|
+| Assessment "Complete", measured | 92 | at least 0.47 years, at most 2.15 years |
+| "Complete" already in the first copy holding it | 79 | (an upper bound each) |
+| Still "Active" or "On-Hold" on 14 December 2026 | 53 | waited at least 0.16 to 7.95 years |
+| "Committed" = Yes, measured | 69 | at least 1.17 years, at most 2.67 years |
+| The Committed flag cleared after a Yes, measured | 36 | at least 2.63 years, at most 4.12 years |
+| "Withdrawn", measured | 24 | at least 1.64 years, at most 2.79 years |
+
+- **What it is not.** The ranges are wide: the start is a year, and the early copies are a year apart. The cleared
+  Committed flag is a change in the list, not a reading of what it means: the page today does not say. The status
+  words are kept as written ("Part 1 SIA Comp", "Unspecified", "Cancelled", and one "Actice" in August 2026). No
+  proposal left the list in any copy.
+- **Load proposals whose name says data center** (`python -I runs/c900/ieso_waits.py names`; the name's own words, so a
+  data center not named so is not counted): none in any copy from 2019 to 20 January 2024; 1 (342 MW) on 6 June 2024;
+  3 on 26 February 2025 (1,062 MW stated, one with no MW); 7 (1,576 MW) on 4 September 2025; 13 (2,524.8 MW) on
+  14 December 2026, of which 11 "Active", 1 "On-Hold", 1 "Complete".
+- **For the method note** (after the freeze, row AF11): a section "Ontario (Canada)" with these lines and the rule that
+  differs.
+
+## Leads not read, and why (session 21016)
+
+- **PNNL-38441** (a 2026 review of large-load interconnection practice): www.pnnl.gov redirects the PDF to
+  pnnldoc.pnnl.gov, whose robots file answered 403; nothing of that host was asked again.
+- **Georgia Power's quarterly large-load reports** (Georgia PSC Docket 55378; one is held in
+  `utility_large_load_queue_totals`): the Georgia PSC's terms are on the license record as "needs written permission"
+  (read 1775). No further filing was read.
+- **BC Hydro's transmission load statistics** ("Interconnections Statistics ... Transmission Load", quarterly PDFs on
+  app.bchydro.com): BC Hydro's terms are on the license record as needing express permission to copy (read 1398), and
+  app.bchydro.com did not answer its robots request. Not fetched.
+- **Dominion Energy (Virginia), session 21019:** its 12 earnings exhibits filed with the SEC from February 2024 to
+  October 2026 (`d-ex99.htm`, 25 requests, `runs/c900/sec_slides.py`) mention data centers only in the risk factors;
+  no contracted or requested capacity is stated in them (`runs/c900/dominion_read.out`). Its slides are not filed with
+  the SEC, and the Virginia commission's site is paused.
+- **Southern Company, Entergy, Xcel, AEP (session 21020):** each one's earnings exhibits filed with the SEC from 2024
+  (`runs/c900/sec_slides.py`, 12 a company, about 25 requests each; Xcel's carry no exhibit the script's pattern
+  finds) were searched for a pipeline, queue or large load stated in GW. Southern's and Entergy's: none. AEP's two
+  releases state system-wide figures (all its states, Texas among them): on 29 October 2025, "28 gigawatts (GW) of load
+  additions by 2030 ... backed by Electric Service Agreements or Letters of Agreement and ... supported by an additional
+  190 GW of load requests at various stages of development"; on 12 February 2026, "signed agreements for an additional
+  28 gigawatts (GW) of load since last October, bringing the incremental demand to 56 GW of new load by 2030"
+  (`runs/c900/aep_read.out`). Two dated statements, not a series; nothing written to a table.
+- **SPP's High Impact Large Load process**: no request-level list found published; SPP's own figures are aggregates.
+
+## PG&E (California): the data-center pipeline by stage, quarter by quarter (session 21018)
+
+PG&E's earnings slides, filed each quarter with the SEC in the same Form 8-K as its release (an HTML exhibit,
+"...earningspresentation..."), print its data-center pipeline ("applications for new data center load requesting
+20 MW or more", the held row's words) by stage, for the quarter and the one before. Internal table
+`warehouse/output/analysis_internal/pge_data_center_pipeline.csv` (56 rows); script `runs/c900/pge_slides.py`
+(output `runs/c900/pge_table.out`). Requests: 23 to www.sec.gov through the SEC connector's client (robots read at
+12:12 UTC). Not Texas, so not held by the Texas line; internal because it is new and unreviewed.
+
+| As of (the deck's words) | Total MW | Application (or intake) and preliminary engineering | Final engineering | Construction agreement | Construction |
+|---|---|---|---|---|---|
+| 4 February 2025 | 5,500 | 4,050 | 1,400 (a) | | 50 |
+| March 2025 | 8,700 | 7,250 | 1,400 | | 50 |
+| June 2025 | 10,000 | 8,450 | 1,500 | | 50 |
+| September 2025 | 9,600 | 7,950 | 1,600 | | 50 |
+| December 2025 | 7,250 | 3,600 | 3,550 | | 100 |
+| March 2026, as first printed (April deck) | 5,390 | 650 | 3,550 | | 140 |
+| March 2026, as restated (July deck) | 5,090 | 1,700 | 3,110 | 140 | 140 |
+| June 2026 | 12,710 | 8,200 | 3,880 | 490 | 140 |
+| September 2026 | 12,870 | 8,350 | 3,880 | 400 | 240 |
+
+(a) In the February 2025 deck's text the value stands apart from its label; it is taken because the total less the
+other two stages equals it. Where two decks print the same quarter alike, one row is shown here; the table keeps both.
+
+- **What the decks say beside it** (their words): December 2025: "Energized first 40 MW data center under historic
+  San Jose Implementation Agreement"; March 2026: "Evaluating 10+ GWs of pre-application interest", a "2026 Cluster
+  Study" with "Q3: Capacity availability and timelines provided to customers".
+- **What it is not:** stocks by stage, not requests followed. No wait is measured from it. The fall of the first stage
+  from 3,600 MW (December 2025) to 650 MW (March 2026), then the rise to 8,200 MW (June 2026), comes beside the
+  decks' "2026 Cluster Study" words; the decks do not say how many MW left and how many came.
+- **CenterPoint (Houston):** its releases of 2023 to 2026 name no queue figure (`runs/c900/centerpoint.out`); its
+  slides were not read.

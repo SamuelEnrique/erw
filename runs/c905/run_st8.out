@@ -1,0 +1,8 @@
+site calls since the start: 0 for USD 0.0000, of which this chain's own 0 for USD 0.0000 (the rest: the daily run's Ask evaluation and other windows, not counted)
+chain 905 spend USD 8.6503 of 20 (stop at 18.00): ledger 107 calls USD 8.6503 (thesis 8.6503); thesis_runs 0 USD 0.0000; site_api_calls 0 USD 0.0000
+Mon Dec 14 11:51:13 UTC 2026
+thesis run 20261214T115114Z-a5ea06: 10 calls, 15 searches, USD 0.8532, 3.4 min; trends 4 (4 drawn with a real series); funnel a connector tab; state runs\c905\state\battery-storage-in-ercot_20261214T115114Z-a5ea06.json
+Mon Dec 14 11:54:39 UTC 2026
+exit=0 secs=206
+site calls since the start: 0 for USD 0.0000, of which this chain's own 0 for USD 0.0000 (the rest: the daily run's Ask evaluation and other windows, not counted)
+chain 905 spend USD 9.5034 of 20 (stop at 18.00): ledger 117 calls USD 9.5034 (thesis 9.5034); thesis_runs 0 USD 0.0000; site_api_calls 0 USD 0.0000

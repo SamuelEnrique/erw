@@ -1,0 +1,8 @@
+site calls since the start: 0 for USD 0.0000, of which this chain's own 0 for USD 0.0000 (the rest: the daily run's Ask evaluation and other windows, not counted)
+chain 905 spend USD 4.1038 of 20 (stop at 18.00): ledger 49 calls USD 4.1038 (thesis 4.1038); thesis_runs 0 USD 0.0000; site_api_calls 0 USD 0.0000
+Mon Dec 14 11:24:09 UTC 2026
+events stage: 23 events in the store (rank 1: 5, rank 2: 11, rank 3: 7); this pass: 23 new, 3 left out, 6 of 12 leads answered; 7 calls, 20 searches, USD 0.6312; store runs\c905\events\events_time-to-connect-new-power-plants-to-the-grid-united-states.json
+Mon Dec 14 11:27:58 UTC 2026
+exit=0 secs=229
+site calls since the start: 0 for USD 0.0000, of which this chain's own 0 for USD 0.0000 (the rest: the daily run's Ask evaluation and other windows, not counted)
+chain 905 spend USD 5.0286 of 20 (stop at 18.00): ledger 59 calls USD 5.0286 (thesis 5.0286); thesis_runs 0 USD 0.0000; site_api_calls 0 USD 0.0000

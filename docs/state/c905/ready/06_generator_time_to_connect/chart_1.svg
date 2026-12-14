@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="360" viewBox="0 0 720 360" font-family="Arial, sans-serif">
+<rect width="720" height="360" fill="#ffffff"/>
+<text x="70" y="24" font-size="15" fill="#111">median months from interconnection request to operation, generation projects (power plants, not loads) that began operating in the year (Berkeley Lab), United States</text>
+<text x="70" y="42" font-size="12" fill="#555">month</text>
+<line x1="70" y1="300.0" x2="700" y2="300.0" stroke="#999"/>
+<line x1="70" y1="50" x2="70" y2="300" stroke="#999"/>
+<text x="64" y="54.0" font-size="11" text-anchor="end" fill="#333">62.71</text>
+<text x="64" y="304.0" font-size="11" text-anchor="end" fill="#333">0.00</text>
+<text x="70" y="316" font-size="11" fill="#333">2004-01-01</text>
+<text x="700" y="316" font-size="11" text-anchor="end" fill="#333">2025-01-01</text>
+<path d="M70.0,179.9 L100.0,229.6 L130.0,210.2 L160.0,198.1 L190.0,213.3 L220.0,176.1 L250.0,166.4 L280.0,159.1 L310.0,174.5 L340.0,157.3 L370.0,117.8 L400.0,149.3 L430.0,124.6 L460.0,141.0 L490.0,133.1 L520.0,114.7 L550.0,116.4 L580.0,100.8 L610.0,80.1 L640.0,77.7 L670.0,50.0 L700.0,57.5" fill="none" stroke="#1f5f8b" stroke-width="2"/>
+<text x="70" y="348" font-size="11" fill="#555">Source: ERW table interconnection_durations_summary, retrieved 2026-12-10; series erw:interconnection_durations_summary|lbnl_durations:us|median_months</text>
+</svg>

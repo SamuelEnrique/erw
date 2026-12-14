@@ -1,0 +1,8 @@
+site calls since the start: 0 for USD 0.0000, of which this chain's own 0 for USD 0.0000 (the rest: the daily run's Ask evaluation and other windows, not counted)
+chain 905 spend USD 13.1561 of 20 (stop at 18.00): ledger 167 calls USD 13.1561 (thesis 13.1561); thesis_runs 0 USD 0.0000; site_api_calls 0 USD 0.0000
+Mon Dec 14 12:42:40 UTC 2026
+events stage: 19 events in the store (rank 1: 6, rank 2: 9, rank 3: 4); this pass: 0 new, 0 left out, 0 of 0 leads answered; 0 calls, 0 searches, USD 0.0000; store runs\c905\events\events_curtailed-wind-and-solar-power-and-where-the-surplus-goes-california-u.json
+Mon Dec 14 12:42:43 UTC 2026
+exit=0 secs=3
+site calls since the start: 0 for USD 0.0000, of which this chain's own 0 for USD 0.0000 (the rest: the daily run's Ask evaluation and other windows, not counted)
+chain 905 spend USD 13.1561 of 20 (stop at 18.00): ledger 167 calls USD 13.1561 (thesis 13.1561); thesis_runs 0 USD 0.0000; site_api_calls 0 USD 0.0000

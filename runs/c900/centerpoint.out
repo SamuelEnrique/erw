@@ -1,0 +1,29 @@
+CENTERPOINT ENERGY INC: 16 earnings 8-Ks from 2023-01-01
+2026-10-27: tm2628051d1_ex99-1.htm HTTP 200, 284678 bytes
+2026-07-28: tm2621002d1_ex99-1.htm HTTP 200, 89854 bytes
+2026-04-23: tm2612248d1_ex99-1.htm HTTP 200, 75626 bytes
+2026-02-19: no exhibit 99 in ['0001130310-26-000010-index-headers.html', '0001130310-26-000010-index.html', '0001130310-26-000010.txt', '0001130310-26-000010-xbrl.zip', 'cnp-20260219.htm', 'cnp-20260219.xsd', 'cnp-20260219_def.xml', 'cnp-20260219_htm.xml']
+2025-10-23: no exhibit 99 in ['0001130310-25-000138-index-headers.html', '0001130310-25-000138-index.html', '0001130310-25-000138.txt', '0001130310-25-000138-xbrl.zip', 'cnp-20251023.htm', 'cnp-20251023.xsd', 'cnp-20251023_def.xml', 'cnp-20251023_htm.xml']
+2025-07-24: no exhibit 99 in ['0001130310-25-000114-index-headers.html', '0001130310-25-000114-index.html', '0001130310-25-000114.txt', '0001130310-25-000114-xbrl.zip', 'cnp-20250724.htm', 'cnp-20250724.xsd', 'cnp-20250724_def.xml', 'cnp-20250724_htm.xml']
+2025-04-24: no exhibit 99 in ['0001130310-25-000080-index-headers.html', '0001130310-25-000080-index.html', '0001130310-25-000080.txt', '0001130310-25-000080-xbrl.zip', 'cnp-20250424.htm', 'cnp-20250424.xsd', 'cnp-20250424_def.xml', 'cnp-20250424_htm.xml']
+2025-02-20: ex-991.htm HTTP 200, 26749 bytes
+2024-10-28: no exhibit 99 in ['0001130310-24-000117-index-headers.html', '0001130310-24-000117-index.html', '0001130310-24-000117.txt', '0001130310-24-000117-xbrl.zip', 'cnp-20241028.htm', 'cnp-20241028.xsd', 'cnp-20241028_def.xml', 'cnp-20241028_htm.xml']
+2024-07-30: no exhibit 99 in ['0001130310-24-000094-index-headers.html', '0001130310-24-000094-index.html', '0001130310-24-000094.txt', '0001130310-24-000094-xbrl.zip', 'cnp-20240730.htm', 'cnp-20240730.xsd', 'cnp-20240730_def.xml', 'cnp-20240730_htm.xml']
+2024-04-30: exhibit991pressrelease.htm HTTP 200, 20427 bytes
+2024-02-20: exhibit991earningspressr.htm HTTP 200, 24177 bytes
+2023-10-26: exhibit991-earningspress.htm HTTP 200, 20927 bytes
+2023-07-27: exhibit991earningspressr.htm HTTP 200, 27601 bytes
+2023-04-27: exhibit991pressreleaseq1.htm HTTP 200, 20609 bytes
+2023-02-17: exhibit991pressreleaseq4.htm HTTP 200, 28370 bytes
+requests this run: 27
+== filed 2023-02-17 https://www.sec.gov/Archives/edgar/data/1130310/000113031023000014/exhibit991pressreleaseq4.htm
+== filed 2023-04-27 https://www.sec.gov/Archives/edgar/data/1130310/000113031023000062/exhibit991pressreleaseq1.htm
+== filed 2023-07-27 https://www.sec.gov/Archives/edgar/data/1130310/000113031023000111/exhibit991earningspressr.htm
+== filed 2023-10-26 https://www.sec.gov/Archives/edgar/data/1130310/000113031023000148/exhibit991-earningspress.htm
+== filed 2024-02-20 https://www.sec.gov/Archives/edgar/data/1130310/000113031024000011/exhibit991earningspressr.htm
+== filed 2024-04-30 https://www.sec.gov/Archives/edgar/data/1130310/000113031024000067/exhibit991pressrelease.htm
+== filed 2025-02-20 https://www.sec.gov/Archives/edgar/data/1130310/000113031025000043/ex-991.htm
+== filed 2026-04-23 https://www.sec.gov/Archives/edgar/data/1130310/000110465926047123/tm2612248d1_ex99-1.htm
+== filed 2026-07-28 https://www.sec.gov/Archives/edgar/data/1130310/000110465926087279/tm2621002d1_ex99-1.htm
+== filed 2026-10-27 https://www.sec.gov/Archives/edgar/data/1130310/000110465926118963/tm2628051d1_ex99-1.htm
+   (12) federal, state and local legislative, executive and regulatory actions or developments, including any actions resulting from Hurricane Beryl, pipeline integrity and safety, actions relating to our facilities and changes in regulation, legislation and governmental actions pertaining to the utility model, proposed large- load customer connections, trade (including tariffs, bans, retaliatory trade measures taken against the United States or related government action), tax legislation and guidance (including further changes to or clarification of the One Big Beautiful Bill Act and the Inflati
