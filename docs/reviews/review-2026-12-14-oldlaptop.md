@@ -15,13 +15,18 @@ For Samuel. Short bullets. Kept current; the newest state is at the top. Times U
 - **Its shape:** three phases; under each, what is true today, what must not be said, what six other projects publish and where each is ahead. Section 4 lists every page read.
 - **Every ERW count is printed by a script today** (`evidence_2026-12-14_counts.txt` beside it; phase 3 in `docs/state/c910/phase3_counts.txt`).
 - **Five counts to know before you write from it:**
-  - 718 tables, 201,347,059 rows. Flagged public: 601 tables. Public by the license verdict: 542; unsettled 59; internal 117.
-  - Being current: 70 of 159 public tables of daily or finer data are within a week, 30 within two days. It was 44 and 12 until 10:58 UTC, when chain 900 replayed the data machine's run of 12 December. GitHub's daily run has not committed since 11 December; chain 900's mend merged at 11:18 UTC.
-  - The read time is on every row of 557 of 601 public tables (56.9 percent of rows); the vintage on 214 (18.3 percent); a license column on 3.
+  - 720 tables, 201,365,183 rows (main as of 12:28 UTC, with EPA AVERT's two tables registered). Flagged public: 603 tables. Public by the license verdict: 544; unsettled 59; internal 117.
+  - Being current: 70 of 160 tables of daily or finer data flagged public are within a week, 30 within two days (14 of the 70 are held, 4 are forecasts). It was 44 and 12 until 10:58 UTC, when chain 900 replayed the data machine's run of 12 December. GitHub's daily run has not committed since 11 December; chain 900's mend merged at 11:18 UTC.
+  - The read time is on every row of 559 of 603 public tables (56.9 percent of rows); the vintage on 216 (18.3 percent); a license column on 3.
   - The sixty: 57 asked; 30 answered (27 right, 3 a neighbouring question, 0 a wrong number); all 10 unanswerable refused; 17 answerable refused.
   - Decisions: four worked records, not three. Record 1's carbon sign turns between the average and the marginal rate.
 - **Where the others are ahead, in one line each:** Grid Status, Ask the Grid and Modo Energy each have a public API and an MCP server today; PUDL has a DOI on every release and one license; Ask the Grid has a question-answering agent open on a free plan and names 25 grids; Modo Energy has a large-load tool with delivered cost.
 - **Not found on any page read:** a published test of an AI's answers with answered, refused and wrong counted; dollars and tons for two options at both carbon rates; a file that reprints an answer's numbers with the rule that an unreproduced answer is not shown. Each line is bounded by the pages read.
+- **A reader who saw none of the work read it cold** (`docs/state/c910/evidence_cold_read.md`): 18 faults of fact, 5 of quotation, 10 of tone or rule, 12 of consistency, 10 likely misreadings, 10 "must not be said" lines missing. All are mended in the file as it stands (13:00 UTC). The three that mattered most:
+  - "The ERW covers all seven US grids" was listed as not to be said. It is true of EIA's tables. What must not be said is that it publishes all seven grids' prices.
+  - The license record's "2,062 publishers" are 2,062 labelled requests, 981 of them robots files. `docs/licenses.md` itself says "publishers"; the evidence file now says what the rows are.
+  - The battery audit's higher range (14,000 to 15,000 t) had been left out.
+- **Ten lines were added to "what must not be said",** among them: "open source" or "open data" (the repository has no license), "users" or "customers" (the repository records none), "13,252 tests pass" (counted, not run), "the ERW reads the operators' reports with its own code" (three connectors import Grid Status's library).
 - **"Ask the Grid" is a separate company's product** (Parisi Labs, Inc., `askthegrid.com`), not a feature of any of the other five.
 - **The Stanford platform's page is unchanged in substance:** future tense, no address for the platform, no dataset, "Status: Active".
 

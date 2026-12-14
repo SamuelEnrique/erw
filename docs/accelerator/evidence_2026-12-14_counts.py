@@ -113,7 +113,7 @@ days = {}
 for line in log.splitlines():
     when, _, subj = line.partition("|")
     m = re.match(r"Daily prices (\d{4}-\d{2}-\d{2})", subj)
-    if m:
+    if m and "2026-11-28" <= m.group(1) <= TODAY.isoformat():      # the span only (the cold read: the log also reaches the commit of 27 November)
         days.setdefault(m.group(1), []).append(when)
 d = dt.date(2026, 11, 28)
 missing = []
