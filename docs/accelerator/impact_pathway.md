@@ -150,6 +150,10 @@ copy.
     (https://www.energy.ca.gov/sites/default/files/2025-11/2025_IEPR_Preliminary_Data_Center_Forecast_ada.pdf, slide 7).
   - Requested capacity, not load: the CEC's method takes a data center's peak as about 67 percent of its requested
     capacity (the same deck) and weights each status by a confidence level.
+  - PG&E alone, by its quarterly earnings slides (SEC Form 8-K exhibits, read today; internal table
+    `pge_data_center_pipeline`, `runs/c900/pge_slides.py`): a data-center pipeline of 5,500 MW (4 February 2025),
+    10,000 MW (June 2025), 7,250 MW (December 2025) and 12,870 MW (September 2026), of which 240 MW in construction
+    (https://www.sec.gov/Archives/edgar/data/1004980/000100498026000056/q326earningspresentation.htm) [E5].
 - **Large load, other grids.** No grid but ERCOT is held as a measured public series of requests. NYISO's load queue is
   held but needs NYISO's written permission, so no figure of it is given here. Utilities' own printed totals are held
   (`utility_large_load_queue_totals`, 35 rows, each with its document) but their definitions differ and are not added.
@@ -218,5 +222,5 @@ Tables read: `carbon_intensity_hourly`, `epa_avert_co2_rates_annual`, `iso_curta
 `ercot_wind_solar_hsl_daily`, `ercot_large_load_status`, `interconnection_queue_summary`; files read:
 `site/data/decisions/worked.json`, `worked_marginal.json`, `site/data/battery_carbon.json`,
 `battery_carbon_marginal.json`. California's request figures [E4]: `python runs/c900/cec_read.py` (no request; reads the
-saved text of the CEC's decks). Each table's license and last run are printed on the output's first line for it
+saved text of the CEC's decks); PG&E's [E5]: `python runs/c900/pge_slides.py table` (no request; reads the saved slides). Each table's license and last run are printed on the output's first line for it
 ([A1], [C0], [C2], [E0], [F0]).

@@ -1,0 +1,12 @@
+# Chain 905: leads for the ERCOT storage store, from what both readers of storage try 1 (14 December) named missing or stale.
+# Each is a lead, not a fact: it is searched on primary pages, and only an event read on a page joins the store.
+What became of the Hill County, Texas moratorium on new data center and energy storage developments of May 2026 (rescinded in June 2026?) | Hill County commissioners rescind moratorium data center battery storage June 2026
+The latest ERCOT record for battery discharge in summer 2026 (above 11,980 MW, perhaps 13,255 MW in August 2026) | ERCOT battery discharge record August 2026 MW
+Winter Storm Fern in January 2026 and the scarcity prices and battery revenue it brought in ERCOT | Winter Storm Fern January 2026 ERCOT prices batteries
+Jupiter Power's financing of about USD 1.4 billion for ten battery projects, announced in September 2026, and its ownership by a BlackRock fund | Jupiter Power 1.4 billion financing September 2026
+GridStor's USD 120 million financing for the Gunnar project from NORD/LB and Siemens Financial Services, March 2026 | GridStor NORD/LB Siemens Financial Services 120 million Gunnar
+Hunt Energy Network's purchase of the 100 MW / 200 MWh Fort Duncan battery from Recurrent Energy, February 2026 | Hunt Energy Network Fort Duncan Recurrent Energy battery acquisition
+Energy Vault's purchase of Goshe Energy Storage's development pipeline (Development Vault), September 2026 | Energy Vault Goshe Development Vault acquisition September 2026
+The lenders and equity investors of Spearmint Energy's Red Egret financing (May 2026) and of its USD 325 million facility (June 2026) | Spearmint Energy Red Egret financing First Citizens Investec Nuveen
+Equinor's East Point Energy Citrus Flatts battery entering operation on a fully merchant basis, September 2026 | East Point Energy Citrus Flatts operation September 2026
+The Texas Legislature's 2025 law on battery energy storage siting and fire safety, and the PUCT's rule implementing it in 2026 | Texas battery energy storage fire safety law 2025 PUCT rule 2026
