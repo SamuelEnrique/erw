@@ -26,7 +26,7 @@ contract's terms as the reader typed them. Over the same intervals it sets side 
   gives the hour's month and local standard hour (2023's fleet), as the battery tab reads it
   (docs/methods/avert_marginal.md);
 - what the public record holds of the wait to connect on the same grid: Berkeley Lab's months from request to
-  operation for the grid's generation and storage requests, and ERCOT's own large load status report. Neither is a
+  operation for the grid's generation and storage projects, and ERCOT's own large load status report. Neither is a
   large load's measured wait: no public table holds one for Texas (docs/methods/datacenter_cost.md, "How long a large
   load waits").
 
@@ -79,7 +79,7 @@ PLACES = {
             "table": "interconnection_durations_summary", "entity": "lbnl_durations:ercot",
             "variables": ["median_months", "p25_months", "p75_months", "projects", "median_months_5y", "projects_5y"],
             "what": "Berkeley Lab's months from interconnection request to commercial operation, ERCOT's generation "
-                    "and storage requests that began operating in a year (docs/methods/interconnection_durations.md)",
+                    "and storage projects that began operating in a year (docs/methods/interconnection_durations.md)",
         },
         "status": {
             "table": "ercot_large_load_status", "entity": "ercot:large_load",
@@ -550,7 +550,7 @@ def _run_large(ws: Workspace, label: str, hub: Optional[str]) -> dict:
         f"(25th percentile {wait('durations', 'p25_months')}, 75th {wait('durations', 'p75_months')}), "
         f"{wait('durations', 'projects', '{:,.0f}')} projects; over the five years to {year}: median "
         f"{wait('durations', 'median_months_5y')} months, {wait('durations', 'projects_5y', '{:,.0f}')} projects. "
-        "These are requests to connect generation and storage, not a load.",
+        "These are generation and storage projects that asked to connect, not a load.",
     ]
     status_said = [f"{v} {wait('status', v, '{:,.0f}')} {by[('status', v)].get('unit', '')}".rstrip()
                    for v in sc["variables"] if ("status", v) in by]
