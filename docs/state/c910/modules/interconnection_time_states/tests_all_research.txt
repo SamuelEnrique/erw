@@ -1,0 +1,13 @@
+.................s......s............................................... [ 19%]
+........................................................................ [ 38%]
+........................................................................ [ 57%]
+........................................................................ [ 76%]
+........................................................................ [ 95%]
+..................                                                       [100%]
+============================== warnings summary ===============================
+tests/test_session23031_research_grid_co2_rate.py::TheNumbers::test_no_year_named_reads_the_last_twelve_whole_months
+  C:\Users\lossa\Documents\erw-c910-research\warehouse\analysis\research\q_flat_load_dollars_tons.py:168: UserWarning: Converting to Period representation will drop timezone information.
+    end = (newest + pd.Timedelta(hours=1)).to_period("M").to_timestamp().tz_localize("UTC")      # the start of the month after the last whole one
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+376 passed, 2 skipped, 1 warning in 135.69s (0:02:15)

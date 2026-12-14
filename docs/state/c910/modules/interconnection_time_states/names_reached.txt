@@ -1,0 +1,4 @@
+STATE MN Minnesota: picked none (held: ['MISO']), expected interconnection_time_states
+COUNTY St Lucie, FL: read as 'St. Lucie' in FL
+COUNTY Chippewa, MN: picked none (held: ['MISO'])
+states 25 | counties 396 | not reached by name: 3
