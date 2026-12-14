@@ -1,8 +1,21 @@
 # Review page: chain 910, the old laptop, 14 December 2026
 
-For Samuel. Short bullets. Kept current; the newest state is at the top. Times UTC (PST is 8 hours behind).
+For Samuel. Short bullets. Kept current; the state now is first, then each part in the order it was done. Times UTC (PST is 8 hours behind).
 
-**Nothing landed. Nothing was sent. No model API was called: USD 0. Everything is on branches** (`wip/c910-notes`, `wip/c910-research`, `wip/c910-extraction`). No page a visitor sees changed and no table was written.
+**Nothing landed. Nothing was sent. No model API was called: USD 0. Everything is on branches** (`wip/c910-notes`, `wip/c910-research`, `wip/c910-research-land`, `wip/c910-extraction`). No page a visitor sees changed and no table was written.
+
+## The state now (17:22 UTC, 09:22 PST)
+
+- **Part A is delivered and current.** `docs/accelerator/evidence_2026-12-14.md`, first pushed 11:42 UTC, read cold and corrected, recounted at 14:09 UTC on main as of 13:44 UTC.
+- **Part C in three counts, all with no model:**
+  - The first thirty decision questions: 24 of the 24 the tables could answer are answered, 6 of 6 refused. Answers were built for these, so it is the weaker count.
+  - A second thirty of new questions: main's engine gives the question asked 6 times of 24 and a neighbouring answer 4 times; the branch 12 at first asking, 21 after being built for.
+  - **A third thirty, with nothing built for it: the figure to quote.** At first asking main's engine answers 13 of 24 as asked and gives 1 of its 14 answers to another question; the branch answers 17 of 24 as asked and gives 2 of its 19 to another question or below the first sentence.
+  - Five twenties of near neighbours: four, four, four, nine and six answers that were not the question asked. The nine were main's older answers; the six were an hour's new code. Each is mended; the count does not show the answers converging.
+- **The one finding about main: C910-F8.** Asked twenty questions that add a condition (hours of the day, a season, a size of customer, a hub), main's written answers answered 13 and dropped the condition in 8, with no word that they had. The page is internal and no stored card is among them. Mended on the branch.
+- **What chain 900 is asked to land after 22:30 UTC:** `wip/c910-research-land`, fifteen commits, head `87724ba06`. Each row can land without the later ones, but for C910-10, which needs C910-12 with it. On its tree: 414 tests passed, 4 skipped; the freeze check 0. One row, C910-8, changes what reaches the planner on the data machine and can be left out.
+- **Five questions for you** are below; none blocks anything.
+- **Not done:** the flat load's tons at EPA AVERT's marginal rate (its table was still in no archive at 14:55 UTC); nine of chain 840's questions whose tables are not on this laptop; no Stata file has ever been run.
 
 ## Not meant, said first
 
@@ -27,7 +40,7 @@ For Samuel. Short bullets. Kept current; the newest state is at the top. Times U
   - "The ERW covers all seven US grids" was listed as not to be said. It is true of EIA's tables. What must not be said is that it publishes all seven grids' prices.
   - The license record's "2,062 publishers" are 2,062 labelled requests, 981 of them robots files. `docs/licenses.md` itself says "publishers"; the evidence file now says what the rows are.
   - The battery audit's higher range (14,000 to 15,000 t) had been left out.
-- **Ten lines were added to "what must not be said",** among them: "open source" or "open data" (the repository has no license), "users" or "customers" (the repository records none), "13,252 tests pass" (counted, not run), "the ERW reads the operators' reports with its own code" (three connectors import Grid Status's library).
+- **Ten lines were added to "what must not be said",** among them: "open source" or "open data" (the repository has no license), "users" or "customers" (the repository records none), "13,424 tests pass" (counted, not run), "the ERW reads the operators' reports with its own code" (three connectors import Grid Status's library).
 - **"Ask the Grid" is a separate company's product** (Parisi Labs, Inc., `askthegrid.com`), not a feature of any of the other five.
 - **The Stanford platform's page is unchanged in substance:** future tense, no address for the platform, no dataset, "Status: Active".
 
@@ -62,13 +75,38 @@ For Samuel. Short bullets. Kept current; the newest state is at the top. Times U
   - The 7 were one fault: each sets one hub, state, fuel or grid against another, and the answer reads one at a time. Mended in general at 13:00 UTC ("side by side": the same answer asked once a side, one card): 5 of the 7 are now answered, each side checked by hand. So 22 of the 24 are answered with no model. The 2 left: retail prices "over the last twelve months" (the answer reads a year or a month, and says so), and a share across two grids and three fuels.
   - For your read, side by side: real-time hours of 2025 below zero, West hub 638 against North 224 (by the hour's mean; 782 and 296 by any interval). Batteries that began operating in 2025: Texas 5,816 MW, California 3,407 MW. ERCOT's queue: battery storage 152 GW, solar 141 GW, gas 88 GW.
   - On main's engine the same thirty give 9 answers: 6 to the question asked, 3 to a neighbouring one.
-- **Ten new written answers on `wip/c910-research`,** each with its CSV, Python file and Stata do-file (no Stata file was run: no machine has Stata). The one nearest a decision: a flat load's day-ahead cost and its CO2 at each grid's average hourly rate, over the same hours.
+- **The last two were then built (13:40 to 14:05 UTC): 24 of the 24 are answered with no model,** each reprinted by its Python file and checked by hand; the 6 it must refuse are refused. Read the count with the three bullets on near neighbours below: three twenties each found four of twenty given a neighbouring answer, or the figure asked outside the first sentence, before their mends.
+  - For your read: the share of the MW active in the queue in projects that name battery storage: ERCOT 35.4 percent of 430 GW; CAISO 95.1 percent of 74 GW, where 153 of 258 projects name two technologies and are counted under each (battery storage alone: 31.6 percent).
+  - For your read: industrial retail price, October 2025 to September 2026: Texas 6.69 cents per kWh, Arizona 7.81, Ohio 9.95.
+- **Thirteen new written answers on `wip/c910-research`** (ten, then `queue_fuel_shares`, `battery_counties` and `capacity_states`), each with its CSV, Python file and Stata do-file (no Stata file was run: no machine has Stata). The one nearest a decision: a flat load's day-ahead cost and its CO2 at each grid's average hourly rate, over the same hours.
   - For your read: a flat 300 MW load in 2025: ERCOT USD 85.2 million and 805,512 t; CAISO USD 89.7 million and 484,366 t, over the same 8,518 hours (97.2 percent of the year). SPP is left out by name: its hourly rate is held for 7,679 of 8,760 hours.
   - For your read: the daily gap between the four dearest and four cheapest real-time hours, December 2025 to November 2026: West hub USD 60.85 per MWh, Houston USD 43.49.
 - **Twenty near neighbours, written after the answers and before they were asked,** caught four answers given to a question that was not asked ("last summer" given the last twelve months; "at ERCOT's West hub" given the hub average). Each is now a named refusal with a test.
 - **A second twenty, at 13:12 UTC, caught four more** (`docs/reviews/research-thirty-2026-12-14.md`, its own section): "at ERCOT's West hub" given the bus average's premium; "each of the last five winters" given calendar years; solar "at the end of each of the last five years" given October 2026 alone; "what share of the MW" led by the share of the projects. Each is mended with a test. Two twenties, four caught in each: a new answer still takes about one question in five it was not asked.
   - For your read: the evening premium above USD 10 per MWh in the whole years 2021 to 2025: 2 of 5 at ERCOT's bus average, 3 of 5 at the West hub.
   - For your read: of the MW that had left the Southwest Power Pool's queue by the end of 2025, 10.5 percent reached operation; by count of projects, 13.9 percent.
+- **A third twenty, at 14:13 UTC, caught four more and one missed answer** (the same review, its own section): "solar paired with storage" given each fuel's share; "compared with a year ago" given the queue as it stands (also by the older queue card); "real-time energy" given day-ahead dollars; "at the North hub, against the South hub" led by West and Houston; the Houston hub's premium not picked at all. Each is mended with a test. **The rate has not fallen in three rounds,** and the third caught an answer written the same hour: a fourth round would be expected to find more.
+  - For your read: the daily gap between the two dearest and the two cheapest real-time hours, December 2025 to November 2026: West USD 73.55 per MWh, North 67.47, South 57.53, Houston 53.88.
+- **A second thirty of new decision questions (14:56 UTC) is the fairer count.** The first thirty are 24 of 24 because answers were built for them. Of 24 new questions the tables could answer, with no model: main's engine gives the question asked 6 times and a neighbouring answer 4 times; the branch gave 12 and 3 as it stood, and 21 and 0 after its mends and three more answers. Of the 6 it must refuse, none was answered by either. (This bullet said 25 and 5 until 15:39 UTC: one question, large loads still waiting for ERCOT's approval, is held by no public table.)
+  - For your read: none of the 77 solar projects that entered CAISO's queue in 2019 had reached operation by the end of 2025; 72.7 percent had withdrawn, 27.3 percent were still waiting.
+  - For your read: a modeled 2-hour battery at ERCOT's hub average earned under USD 3,000 per MW in 3 of the 12 months to September 2026 (perfect foresight, an upper bound).
+  - For your read: in Texas, 8,280 MW of solar and 1,667 MW of wind began operating in 2025 and still ran in October 2026 (EIA-860M).
+  - For your read: the highest real-time price at ERCOT's hub average in 2025 was USD 3,553.10 per MWh, in the 15 minutes from 06:45 Central on 7 April.
+  - For your read: the most battery storage operating in Texas in October 2026 was in Brazoria County, 2,010 MW, then Pecos (1,010), Fort Bend (850), Harris (776) and Hidalgo (758), of 19,805 MW in 93 counties (EIA-860M).
+  - Not answered still: a price over hours of the day; one fuel's MW in two grids' queues.
+- **A third thirty (16:18 UTC), for which no answer was built, is the fairest count of the day** (the same review, its own section). First asking, no model: main's engine 13 of 24 as asked, 1 neighbouring; the branch 17 of 24 as asked, 1 neighbouring, 1 with the figure asked below the first sentence, and one false refusal. The three are mended (C910-14); the first asking is what to quote.
+  - For your read: ECRS cleared at USD 8.23 per MW per hour on average in ERCOT's day-ahead market in 2024, USD 2.46 in 2025.
+  - For your read: a modeled 4-hour battery at ERCOT's hub average earned USD 81,402 per MW over the twelve months to September 2026 (perfect foresight, an upper bound).
+- **A thirteenth answer (17:20 UTC): a technology's capacity by state.** For your read: the most solar capacity operating in October 2026 was in Texas, 35,079 MW, then California (26,016 MW) and Florida (13,494 MW); the most wind in Texas, 44,706 MW, then Oklahoma (13,742 MW) and Iowa (13,411 MW) (EIA-860M, generators of 1 MW or more).
+- **One year against another (16:57 UTC).** "In 2025, against 2024" was refused by every answer that reads one year. Six answers are now asked once a year, as side by side asks them once a hub. Nothing else changed in any question set.
+  - For your read: ERCOT's hub average, day-ahead: USD 33.50 per MWh in 2025 against USD 28.09 in 2024. Batteries that began operating in Texas: 5,816 MW in 2025, 4,120 MW in 2024, 2,044 MW in 2023 (those still operating in October 2026).
+- **A fourth twenty, at 14:34 UTC, was aimed at the answers already on main, and it is the finding of this part.** Each question put a condition beside an older answer's own question. Main's engine answered 13 of the 20: 4 as asked, 8 with the condition dropped and the whole period or population given, 1 with two fuels added into one. Every number shown was true of its table; no sentence said the condition was not applied.
+  - Three of the eight: SP15's price "during the solar hours" given the whole year's mean; what "the largest industrial customers" paid given all industrial customers; the evening premium "at ERCOT's West hub" given the bus average's (USD 2.98 to 13.65, where the West hub's is 4.88 to 18.64).
+  - The page is internal only, and none of the twelve stored cards is among them.
+  - Mended on the branch (C910-8): five kinds of condition join the engine's list; four answers mended one by one. After it, 6 of the 20 are answered, none with a neighbouring answer; 14 go to no written answer.
+  - The list of conditions is longer and is still a list. A condition worded another way is still dropped.
+- **A fifth twenty, at 15:41 UTC, was aimed at the hour's new code and caught six of the eight it answered** (the same review, its own section). Three were by the reading of "highest" committed at 15:34 UTC, seven minutes before the twenty were: "in each month" and "the second-highest" given the year's highest, a count of times at the price cap given the year's means. Each is mended with a test, and C910-12 carries them.
+  - For your read: of the 64,099 MW that entered CAISO's queue in 2020, 0.2 percent had reached operation by the end of 2025; 72.8 percent had withdrawn.
 - **Three refusals now say why:** Northern Virginia is in PJM; the deal tracker and the data center tracker are held under the news outlets' terms.
 
 ## Part D: the license requests (drafts, nothing sent)
@@ -101,7 +139,19 @@ In `docs/state/landing_request_window1.md` on `wip/c910-notes`, under "Rows from
 - **C910-2, requested when a landing is being made anyway:** the documents of `wip/c910-notes`.
 - **C910-4, requested after C910-1:** the same branch one commit further (`6e830f023`): side by side. 295 tests passed, 4 skipped. C910-1 can land without it.
 - **C910-5, requested after C910-4:** two commits further (`dae187457`): mends only. Three refusals in older answers and the second twenty's four mends. 312 tests passed, 4 skipped; the freeze check 0. C910-1 and C910-4 can land without it.
-- **C910-3, not requested:** `wip/c910-extraction`. Landing its policy patch changes `policy_actions` at the next daily run; it waits on question 4 below and on a read of the changed rows.
+- **C910-6, requested after C910-5:** one commit further (`615f0e542`): the answers for the thirty's last two questions. 331 tests passed, 4 skipped; the freeze check 0.
+- **C910-7, requested after C910-6:** one commit further (`34f340a92`): the third twenty's mends. 339 tests passed, 4 skipped; the freeze check 0.
+- **C910-8, requested after C910-7, and it can be left out:** one commit further (`9465a5808`): the mend of find C910-F8. 350 tests passed, 4 skipped; the freeze check 0. With the general path on, a question carrying one of the five kinds of condition reaches the planner (a model call inside the day's cap) where main answers it from a written answer at no cost.
+- **C910-9, requested after C910-8:** one commit further (`c5d6b7454`): the second thirty's mends. 366 tests passed, 4 skipped; the freeze check 0.
+- **C910-10, requested after C910-9:** one commit further (`d6982f9a0`): two answers the cards already held (generators that began operating in a year; a hub's highest price). 376 tests passed, 4 skipped; the freeze check 0.
+- **C910-11, requested with C910-10:** one documents-only commit further (`cb9b2d30b`): the method note's count of the second thirty corrected (24 and 6, not 25 and 5).
+- **C910-12, requested with C910-10:** one commit further (`44d238d5c`): the fifth twenty's mends, three of them to what C910-10 added. 384 tests passed, 4 skipped; the freeze check 0.
+- **C910-13, requested after C910-12:** one commit further (`641ab113b`): a new answer, batteries by county. 390 tests passed, 4 skipped; the freeze check 0.
+- **C910-14, requested after C910-13:** one commit further (`c18f0bf39`): the third thirty's three mends. 398 tests passed, 4 skipped; the freeze check 0.
+- **C910-15, requested after C910-14:** one commit further (`242218a04`): one year against another ("in 2025, against 2024"), for six answers that read one year. 407 tests passed, 4 skipped; the freeze check 0.
+- **C910-16, requested after C910-15:** one commit further (`87724ba06`): a new answer, a technology's capacity by state. 414 tests passed, 4 skipped; the freeze check 0. The landing branch's head.
+- **C910-3, not requested:** `wip/c910-extraction`. Landing its policy patch changes `policy_actions` at the next daily run; it waits on question 4 and on a read of the changed rows.
+- **An eighth find, C910-F8:** the written answers on main give a whole-period figure to a question that carries a condition (the fourth twenty, above). Mended on the branch, not on main.
 - **Seven finds for window 1** (C910-F1 to F7), none mended here: the daily PJM request against the letter; 24 policy rows never derived; the stated country lost in `datacenter_facilities`; "three worked records" in three places where the files hold four; `docs/platform-tools.md` behind the tools; the stored Research answers rebuilt by no schedule; `docs/licenses.md` calling 2,062 labelled requests "publishers".
 
 ## Decisions made without you, each undone by one commit or one constant
@@ -113,6 +163,6 @@ In `docs/state/landing_request_window1.md` on `wip/c910-notes`, under "Rows from
 
 ## Not done yet
 
-- The evidence file's counts once more if main's register moves before 16:00 UTC (08:00 PST): it has not moved since 12:28 UTC.
-- Nine questions chain 840's files record as answered could not be asked here: their tables are not on this laptop (`docs/state/c910/earlier_twenties_lost.txt`). The pick of each is unchanged; the answers themselves are unchecked after today's mends, and no commit of this chain changes the five answers they go to (the engine around them did change: side by side).
+- The evidence file's counts once more if main's register moves before 16:00 UTC (08:00 PST): it has not moved since 12:28 UTC. Main itself moved at 13:14 and 13:44 UTC (chain 905's Thesis fit check, chain 900's second landing); the file's test count and its Thesis Builder lines were recounted at 14:09 UTC (1,829 test files, 13,424 test functions; 33 reports and 66 verdicts, 65 "NOT YET"; the newest stages now on main).
+- Nine questions chain 840's files record as answered could not be asked here: their tables are not on this laptop (`docs/state/c910/earlier_twenties_lost.txt`). The pick of each is unchanged after every mend of today; the answers themselves are unchecked, and no commit of this chain changes the five answers they go to (the engine around them did change: side by side, and a longer list of conditions).
 - The flat load's tons at EPA AVERT's marginal rate, beside the average: the table was registered on main at 12:28 UTC and is on neither Redivis nor the archive yet, so it cannot be read on this machine today.

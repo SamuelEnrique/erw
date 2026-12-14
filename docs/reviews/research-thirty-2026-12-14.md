@@ -19,6 +19,7 @@ Energy Research Warehouse (ERW), chain 910, sessions 23000 and 23011 to 23014, t
 | Of the 17: the card answers the question asked (read one by one, below) | 17; one of them for two of the three grids asked, the third named and left out (b02) |
 | Of the 24: refused | 7, every one because it sets one place, hub, fuel or grid against another and the written answer reads one at a time |
 | The same 24 after "side by side" (13:00 UTC, below) | 22 answered (17 by an answer alone, 5 side by side); 2 refused (b04, i03) |
+| The same 24 after the last two (14:05 UTC, below) | 24 answered (18 by an answer alone, 6 side by side); none refused |
 | Answered by an answer written today | 11 questions, by 10 new answers |
 | Answered by an answer that existed | 6 |
 | Stata do-files run | 0 (no Stata on any machine of the ERW; each is written) |
@@ -112,8 +113,8 @@ The mend is in the engine, not in each answer: a question that sets one hub, gri
 | v05 | Answered (`curtailment_year`) | Wind and solar curtailed in 2025: SPP 13,497,280 MWh; CAISO 3,765,628 MWh. The two operators do not count curtailment the same way (`docs/methods/curtailment.md`) | 9,731,652 MWh |
 | v06 | Answered (`battery_capacity`) | Battery MW that began operating in 2025 and were still operating in October 2026: Texas 5,815.5; California 3,406.5 | 2,409.0 MW |
 | v07 | Answered (`spp_hub_year`) | Mean day-ahead price over 2025: South hub USD 29.34 per MWh; North hub USD 28.09 | USD 1.25 |
-| b04 | Refused, by name | "over the last twelve months": the retail power answer reads a year or a month. Asked "in 2025" the three states are answered: Texas 6.35, Arizona 8.05, Ohio 8.39 cents per kWh | |
-| i03 | Refused | Two grids, three fuels and a share: not a pattern the mend reads | |
+| b04 | Refused, by name | "over the last twelve months": the retail power answer reads a year or a month. Asked "in 2025" the three states are answered: Texas 6.35, Arizona 8.05, Ohio 8.39 cents per kWh | Answered at 14:05 UTC: "The last two", below |
+| i03 | Refused | Two grids, three fuels and a share: not a pattern the mend reads | Answered at 13:50 UTC by a new answer: "The last two", below |
 
 - Each answered card's Python file reprinted every number; each side's figures and the difference were recomputed by hand with the `csv` module (`runs/c910/handcheck_sides_*.py`, five scripts, all match).
 - The thirty, asked again: 22 answered, 8 refused (`docs/state/c910/thirty_after_sides.json` on the research branch). The 17 answered before keep the same answer and the same numbers.
@@ -133,6 +134,18 @@ The same tests as `docs/reviews/research-editor-read-2026-12-14.md`, on the elev
 - **Each says what it is not in its own paragraph,** in the card's words: "not what a battery earned" (v01), "not the chance a project entering today is built" (l06), "not what adding the load would add" (b02).
 - **Two lead with the weaker of two true sentences,** as three stored cards do. l04 leads with 2025's average, and the question asked for five years and the largest change; i01 leads with the first and last year-ends and puts the three between in its paragraph. Wording mends, not made here.
 - **Dates.** By construction, not by a read of each card: every new answer's rows carry their own read time, and a table's header is read by the mended rule, so the fault of stored cards 1 and 4 is not repeated on the tables where it was found.
+
+## The later cards, read by the same standard
+
+The cards written after that read: the two for the first thirty's last questions (i03, b04) and the twenty the second thirty got (`docs/state/c910/thirty_b_results_after.txt` holds each first sentence).
+
+- **Three first sentences pass "one breath",** which none of the first eleven did. "ERCOT's news releases and operations messages list no Energy Emergency Alert in 2025" (g03). The two retail cards set side by side: three prices in a unit a buyer uses (b04: Texas 6.69 cents per kWh, Arizona 7.81, Ohio 9.95; g02 likewise).
+- **Three could be said aloud and would move what a reader believes.** None of the 77 solar projects that entered CAISO's queue in 2019 had reached operation six years on (d05). By the MW of the projects that name it, battery storage is 35 percent of ERCOT's queue and 95 percent of CAISO's, where most projects are hybrids (i03). Texas added five times the solar it added wind in 2025 (d02: 8,280 MW against 1,667). The card states the two figures and not the ratio or the years; the sentence a person would say is not the card's.
+- **A side-by-side card of two sides leads with both sides' whole sentences.** CAISO's NP15 against SP15 (n05) runs to 394 characters and sixteen numbers, dates among them, where the question asked for two means; the card of three sides gets one short line ("Hours of 2025 with a day-ahead price below zero: SP15 976 hours; NP15 288 hours; ZP26 952 hours"). The rule is length: the short line is used only past 420 characters (`SUBTITLE_MAX` in `engine.py`). Using the short line whenever a question sets sides against each other would be a change to every two-side card's first sentence. Not made here.
+- **One card prints cents to three decimals.** g02: "Georgia 11.534 cents per kWh". The engine adds a decimal when the difference of two printed figures would not equal the printed difference. A buyer's unit has two decimals at most. Not mended.
+- **A caveat that changes the reading is in the first sentence, not below it,** on the cards where it matters most: "153 of 258 projects name two technologies and each is counted with its whole MW" (i03); "modeled" and "with perfect foresight" (d07, n01); "the twelve months to September 2026" (b04: the span ends with the latest month held, not today).
+- **None has a comparison from the reader's world or a person in it,** as before. They answer a question a person in the trade asked.
+- **A refusal is sometimes the better card.** "No grid named holds a day-ahead price and an hourly CO2 rate in the same hour in at least 95 percent of the hours in 2025: SPP 7,679 of 8,760 hours" (g01) tells a buyer exactly what is missing; the dollars alone could have been given and were not, because the question asked for both.
 
 ## Twenty near neighbours, and what they caught
 
@@ -155,6 +168,21 @@ The four it caught, each now a refusal that names what was asked and pinned by `
 Also from the twenty: "at the marginal rate" went to no answer and is now refused by name (the answer reads average rates; EPA AVERT's marginal rates, registered on main at 12:28 UTC today, are not read by it); a flat load in SPP in 2024 is refused with its count, since SPP's day-ahead hub history holds 2,923 of that year's 8,784 hours. Of the 192 earlier test questions, none changed hands after the mends (`runs/c910/pick_regress.py`).
 
 Four of twenty is the rate at which a new answer, written and tested by its own builder, still answered a question it was not asked. The thirty's own count of none rests on thirty questions the answers were written for.
+
+## The last two: i03 and b04 (sessions 23015 and 23016, 13:40 to 14:05 UTC)
+
+After side by side, two of the 24 were still refused. Each now has an answer, built and checked the same way (three wordings; a hand check by another route; near neighbours written before the answer was run on any).
+
+- **i03, "What share of the MW in ERCOT's and CAISO's interconnection queues is battery storage, against solar and against gas?"** A new written answer, `queue_fuel_shares`. ERCOT (430,233 MW active, its report read on 7 December 2026): battery storage 35.4 percent, solar 32.8, gas 20.5. CAISO (73,700 MW, the same day): battery storage 95.1 percent, solar 57.8, gas 0.4. The two are not alike: 153 of CAISO's 258 active projects name two technologies, its report gives such a project one MW figure, and it is counted under each fuel it names; the first sentence says so, and the second paragraph gives the projects that name battery storage alone, 31.6 percent of CAISO's MW. ERCOT's report as held lists none. The report: `docs/state/c910/modules/queue_fuel_shares.md` on `wip/c910-research`.
+- **b04, "What did industrial customers pay per kWh for electricity in Texas over the last twelve months, against Arizona and against Ohio?"** The retail power answer now reads a span of months ending with the latest month held. October 2025 to September 2026 (EIA-861M): Texas 6.69 cents per kWh, Arizona 7.81, Ohio 9.95; Ohio less Texas 3.26 cents. The span ends with September 2026, the latest month held, not with today, and the first sentence says so. The report: `docs/state/c910/modules/retail_months_back.md`.
+- **What their near neighbours caught, each now a named refusal with a test:** "what share of the MW withdrawn from CAISO's queue was solar" was given the share of the solar projects that withdrew (`queue_outcomes`); "in each of the last twelve months" was given the twelve months' one mean (`retail_power`); "renewable" is a group of fuels and is not added up.
+
+| | Main's engine | The ten answers | After side by side | After the last two |
+|---|---:|---:|---:|---:|
+| Of the 24 the warehouse can answer: answered, the question asked | 6 | 17 | 22 | 24 |
+| Of the 6 it must refuse: refused by name | | 6 | 6 | 6 |
+
+`docs/state/c910/thirty_after_retail_span.json` on `wip/c910-research` holds the last asking: 24 answered, each reprinted by its Python file, 6 refused, no model. The 24 is a count on the thirty questions the answers were then written or mended for. The fairer measure of the same answers is the twenties of near neighbours (three by 14:30 UTC): four of twenty each time given a neighbouring answer, or the figure asked outside the first sentence, before their mends.
 
 ## A second twenty of near neighbours (13:12 UTC), and what they caught
 
@@ -179,6 +207,133 @@ Four of twenty again: the same rate as the first twenty, on questions aimed at t
 
 After all the mends, asked again with no model: the thirty, the first twenty and the ten side-by-side neighbours give the same outcome, answer and numbers on every one of the 60 (`docs/state/c910/thirty_final.json` and the two beside it, on `wip/c910-research`); none of the 192 earlier test questions is picked by a different answer; the example question of each of the six mended answers is answered by its own answer and reprinted (`docs/state/c910/examples_after_mends.txt`). Chain 840's five twenties, asked again one set at a time (`docs/state/c910/earlier_twenties_today.txt`): of 82 recorded as answered, 73 are answered by the same answer and reprinted and 9 are refused because their table is not on this machine (`earlier_twenties_lost.txt` names each); none goes to a different answer. Those nine are not checked here.
 
+## A third twenty of near neighbours (14:13 UTC), and what they caught
+
+Twenty more, written and committed before the engine was run on any (`docs/state/c910/twenty_c_c910.json`, `3d5a3c37a`), aimed at the two answers written after the second twenty, at the answers that read the large tables, at the premium count now that it reads a hub, and at side by side.
+
+| | First asking (`docs/state/c910/twenty_c_results.txt`) | After the mends (`twenty_c_results_after.txt`) |
+|---|---:|---:|
+| Answered, the question asked | 7 | 9 |
+| Answered with a neighbouring answer | 3 | 0 |
+| Answered with the figures asked in the second paragraph, not the first | 1 | 0 |
+| Refused by name | 2 | 5 |
+| Taken by no written answer (left for the planner, not asked) | 7 | 6 |
+
+What it caught, each pinned by `tests/test_session23017_research_third_twenty.py` on `wip/c910-research`:
+
+- **"solar projects paired with storage"** was given solar's share and battery storage's share of ERCOT's queue (`queue_fuel_shares`, written an hour before). A pairing of two technologies is now refused by name.
+- **"is wind, compared with a year ago"** was given the share as the report stands, with no comparison (`queue_fuel_shares`); the queue card, an answer older than this chain, did the same with its MW. Both now refuse a comparison with an earlier day: a queue is held as its report stood on one day.
+- **"real-time energy"** was given a flat load's day-ahead dollars, in a first sentence that did not name the price (`flat_load_dollars_tons`). Real-time is now refused by name, and the first sentence says "at day-ahead prices" whenever it gives dollars.
+- **"at ERCOT's North hub, against the South hub"** was led by the West and Houston hubs, the widest and the narrowest (`battery_spread_hubs`); the two asked were in the second paragraph. The hubs named now lead: the daily gap between the two dearest and the two cheapest real-time hours, December 2025 to November 2026, was USD 67.47 per MWh at the North hub and USD 57.53 at the South hub (widest West, USD 73.55; narrowest Houston, USD 53.88). All 12 figures of that card were recomputed by hand by another route.
+- **One question went to no answer that an answer should take:** the evening premium "at ERCOT's Houston hub" (the word was not among the places the premium count lists). It is now answered: at or below USD 5.00 per MWh in 2 of the 5 whole years 2021 to 2025 (2021 and 2023; USD 1.75 and 4.78, read from the table's rows).
+
+Three rounds of twenty, and in each four were given a neighbouring answer or the figure asked outside the first sentence. The rate did not fall from one round to the next, and the third round caught an answer written and tested the same hour. A fourth round would be expected to find more. After this round's mends the thirty, the two earlier twenties, the ten and chain 840's five twenties were asked again: no outcome, answer or number moved.
+
+## A second thirty of decision questions (14:56 UTC): the fairer count
+
+The first thirty are answered 24 of 24 by answers written or mended for them. A second thirty of new questions in the same four voices, written before any table was opened for them and committed before any was asked (`docs/state/c910/thirty_b_c910.json`, `500153d06`), is the fairer measure of what a decision question gets today. Read by hand against the tables: 24 are questions the warehouse's tables could answer and 6 it must refuse (a capacity price in ERCOT, which has no such market; ISO-NE; MISO; a delivered price in Phoenix; data centers announced, which only the tracker built from news text holds; and the large loads still waiting for ERCOT's approval, which its status report as held does not give and the one table of waits holds as internal). This page said 25 and 5 until 15:39 UTC: the large-load question had been counted as answerable before its table was read.
+
+| Of the 24 the tables could answer | Main's engine (`thirty_b_main.txt`) | The branch at 14:56 (`thirty_b_results.txt`) | The branch at 16:14, after its mends and three more answers (`thirty_b_c910_results_after.json` on `wip/c910-research`) |
+|---|---:|---:|---:|
+| Answered, the question asked | 6 | 12 | 21 |
+| Answered with a neighbouring answer | 4 | 3 | 0 |
+| Answered with another denominator than the one asked, said in the sentence | 0 | 1 | 0 |
+| Refused by name though the tables hold it | 7 | 4 | 1 |
+| Refused by name, rightly in part (the tons of a load in SPP in 2025: the hourly rate is held for 7,679 of 8,760 hours) | 0 | 1 | 1 |
+| Taken by no written answer | 7 | 3 | 1 |
+| Of the 6 it must refuse: answered | 0 | 0 | 0 |
+
+What the second thirty found in the branch as it stood, each mended and pinned by `tests/test_session23019_research_second_thirty.py`:
+
+- **A false refusal.** "How much LNG did the United States export in 2025, against 2024?" was refused as two years by an answer whose figure is a year against the year before. Now answered: 5,509 billion cubic feet in 2025, up 26.1 percent on 2024.
+- **Three neighbouring answers.** "Which county in Texas has the most battery storage" was given the state's total (not taken now). CAISO's solar curtailment "in each month of 2025" was given the year's total (now the range first: from 22,747 MWh in November to 857,177 MWh in March, 3,482,323 MWh over the year, and the twelve listed). "In how many of the last twelve months did a 2-hour battery in ERCOT earn less than 3,000 dollars per MW" was given the lowest and highest month (now counted: 3 of the 12 to September 2026, February, June and July 2026, modeled with perfect foresight).
+- **Another denominator.** "What share of the solar projects that entered CAISO's queue in 2019 have reached operation" was given the share of the 56 that had left. Asked of those that entered, it now gives all 77: none had reached operation by the end of 2025, 72.7 percent had withdrawn, 27.3 percent were still active or suspended.
+- **Two refusals that side by side now answers.** CAISO's NP15 against SP15 in 2025 (mean day-ahead price USD 38.23 against 32.22 per MWh), and the battery fleet of ERCOT against CAISO at year-ends (13,909 MW against 15,777 MW at the end of 2025; 19,605 against 17,266 in October 2026).
+- The three new figures that are counts or sums were recomputed by hand with the `csv` module (`docs/state/c910/modules/second_thirty/handcheck.txt` on `wip/c910-research`).
+
+Two of those not answered were held by a card already and kept from the question, and each was then let through (session 23020, committed 15:34 UTC; `tests/test_session23020_research_capacity_began.py`; both recomputed by hand): solar against wind that began operating in a year (Texas, 2025: 8,280 MW of solar in 50 generators, 1,667 MW of wind in 8, still operating in October 2026), and a hub's highest price and its day (ERCOT's hub average, 2025: USD 3,553.10 per MWh in the 15-minute interval beginning 7 April 2025, 06:45 Central; the highest day-ahead hour USD 813.12, on 20 February 2025). That makes 20 of the 24, and a county answer written after it (session 23022, committed 16:14 UTC: Texas's operating battery storage by county, Brazoria first with 2,010 MW of the state's 19,805 MW in 93 counties, recounted by hand) makes 21. Still not answered, each from a table the warehouse holds: a price over hours of the day; the MW of one fuel in two grids' queues; and the tons of a load in SPP in 2025, where the hourly rate is held for too few hours.
+
+The count to carry: on thirty new decision questions, with no model, main's engine gives the question asked 6 times of 24 and a neighbouring answer 4 times; the branch gives the question asked 21 times of 24 and, after its own mends, no neighbouring answer on these thirty. The four twenties say that a fifth set of questions would find some.
+
+## A third thirty, with nothing built for it (16:18 UTC): the figure to quote
+
+By 16:00 UTC the second thirty had been built for as the first had. A third thirty of new questions in the same four voices was written before any table was opened for them and committed before any was asked (`docs/state/c910/thirty_c_c910.json`, `f77d8d7a3`). Read against the tables: 24 the warehouse's tables could answer and 6 it must refuse (a forward price; NYISO; a load's wait in Georgia; reactor restarts; batteries in every US queue, which needs the rows of grids held under a license the ERW does not have; and ERCOT's curtailment, which no table holds).
+
+| Of the 24 the tables could answer, at first asking | Main's engine (`thirty_c_main.txt`) | The branch (`thirty_c_results.txt`) |
+|---|---:|---:|
+| Answered, the question asked | 13 | 17 |
+| Answered with a neighbouring answer | 1 | 1 |
+| Answered with the figure asked in the second paragraph | 0 | 1 |
+| Refused by name though the tables hold it | 4 | 4 |
+| Refused by name, rightly: fewer than five battery projects reached operation in SPP in 2021 to 2025 | 1 | 1 |
+| Taken by no written answer | 5 | 0 |
+| Of the 6 it must refuse: answered | 0 | 0 |
+
+- **The neighbouring answer is main's and the branch's alike:** "Which three states have the most solar generating capacity operating?" was given the country's total by the generator card, an answer older than this chain. Not taken now.
+- **The figure in the second paragraph:** a 4-hour battery's twelve months "in total" was led by its lowest and highest month. The sum now leads: USD 81,402 per MW over the twelve months to September 2026 at ERCOT's hub average, modeled with perfect foresight.
+- **One of the four refusals was false:** "What did ECRS pay on average in ERCOT's day-ahead market in 2024?" was refused because 2023, the year the answer sets beside it, is held from 10 June only. The question named one year. It is now given alone: USD 8.23 per MW per hour, and the card says why no year stands beside it.
+- **The other three refusals stand:** wind in Oklahoma against Kansas (the generator card sets technologies side by side, not states); ERCOT's hub average in 2025 against 2024 (the answer reads one year); and a load's tons at the marginal rate (EPA AVERT's table was registered today and is not read).
+- Both new figures were recomputed by hand (`docs/state/c910/modules/third_thirty/handcheck.txt` on `wip/c910-research`); `tests/test_session23023_research_third_thirty.py`, 8 tests. After the mends the branch answers 19 of the 24, each as asked.
+- **One of the three standing refusals was then answered in general** (session 23024, committed 16:57 UTC): one year against another. An answer that reads one year at a time is asked once a year, as side by side asks it once a hub or a state. ERCOT's hub average: USD 33.50 per MWh day-ahead in 2025 against USD 28.09 in 2024, recomputed by hand. That makes 20 of the 24; two questions of the fifth twenty that set 2025 against 2024 are answered by the same change.
+- **The ranking the generator card had mistaken was then given an answer of its own** (`capacity_states`, session 23025, committed 17:20 UTC): the most solar capacity operating in October 2026 was in Texas, 35,079 MW, then California (26,016 MW) and Florida (13,494 MW), 43 percent of the country's 175,075 MW between them, recounted by hand. That makes 21 of the 24.
+
+The count to carry is the first asking, not the count after mending: on thirty new decision questions that nothing was built for, with no model, main's engine answers 13 of 24 as asked and gives 1 of its 14 answers to another question; the branch answers 17 of 24 as asked and gives 2 of its 19 answers to another question, or with the asked figure below the first sentence. The day's work moved the first number from 13 to 17. It did not make an answer safe to trust unread.
+
+## A fourth twenty, for the answers on main (14:34 UTC), and what they caught
+
+The first three twenties were aimed at this chain's answers. The fourth (`docs/state/c910/twenty_d_c910.json`, `270036813`, written and committed before any was asked) put a condition, a measure or a place beside the question of an answer older than this chain, in the four personas' words. Main's own engine was asked the same twenty and gave the same thirteen answers and numbers (`docs/state/c910/twenty_d_main.json`).
+
+| | First asking, the branch and main alike (`twenty_d_results.txt`) | After the mends (`twenty_d_results_after.txt`) |
+|---|---:|---:|
+| Answered, the question asked | 4 | 6 |
+| Answered with a condition of the question dropped | 8 | 0 |
+| Answered with the two fuels asked added into one figure | 1 | 0 |
+| Refused by name | 0 | 0 |
+| Taken by no written answer (left for the planner, not asked) | 7 | 14 |
+
+The eight, each a true figure of the table for a question that was not the one asked:
+
+| Asked | Given |
+|---|---|
+| SP15's day-ahead price in 2025 "during the solar hours" | The whole year's mean, USD 32.22 per MWh |
+| ERCOT West's day-ahead price "in the summer of 2025" | The year 2025's mean, USD 33.74 |
+| "On how many days" of 2025 SPP North was above USD 100 | The year's mean, highest hour and hours below zero |
+| What "the largest industrial customers" paid in Texas in 2025 | All industrial customers, 6.35 cents per kWh |
+| Gas projects in ERCOT's queue that "have posted financial security" | Every active gas project, 139 and 88.2 GW |
+| Data center construction spending "in each of the last three years" | The latest twelve months against the twelve before |
+| How much of ERCOT's approved large load "is data centers" | The share drawing power at the joint peak, 41.2 percent |
+| The evening premium "at ERCOT's West hub", 2021 to 2025 | The bus average's, USD 2.98 to 13.65 (the West hub's is 4.88 to 18.64) |
+
+The mends, pinned by `tests/test_session23018_research_fourth_twenty.py` on `wip/c910-research`:
+
+- **Five are conditions no card applies,** so they join the engine's own list (the rule chain 840 wrote for "excluding", "per capita", "on-peak" and the like): hours of the day, a season, a count of days, a size of customer or project, a stage of the queue. A question that carries one is no longer given a card. The six answers that do read one (a reserve margin's season, the days a notice stood, net summer capacity, the V C Summer plant, two that refuse a season in their own words) declare it and keep their questions.
+- **The premium from one year to another reads the hub named,** as the count answer does. With no hub named its words are as before.
+- **The generation mix gives each fuel named, then their sum:** Texas, 2025: wind 130.1 TWh (21.7 percent) and utility-scale solar 66.1 TWh (11.0 percent), together 196.2 TWh.
+- **Two answers leave one wording each** ("in each of the last three years"; "is data centers").
+
+What this round says that the first three did not: the answers on main were each tested, by chain 840, with twenties of their own, and still gave eight of thirteen a whole-period figure for a conditioned question. The cause is one of form. An answer is picked by the words it knows and is silent about the words it does not, and the engine's list of conditions was short. The list is now longer and is still a list: a condition worded another way is still dropped. Asked again after the mends, the thirty, the three earlier twenties, the ten, chain 840's five twenties and the twelve stored cards' questions give the same outcomes and numbers.
+
+## A fifth twenty, for the hour's new code (15:41 UTC), and what they caught
+
+Twenty more, written and committed before the engine was run on any (`docs/state/c910/twenty_e_c910.json`, `5601c3bf5`), aimed at what sessions 23019 and 23020 had added in the hour before.
+
+| | First asking (`docs/state/c910/twenty_e_results.txt`) | After the mends (`twenty_e_results_after.txt`) |
+|---|---:|---:|
+| Answered, the question asked | 2 | 4 |
+| Answered with a neighbouring answer, or another denominator than the one asked | 6 | 0 |
+| Refused by name | 4 | 6 |
+| Taken by no written answer (left for the planner, not asked) | 8 | 10 |
+
+What it caught, each pinned by `tests/test_session23021_research_fifth_twenty.py` on `wip/c910-research`:
+
+- **Three by the reading of "highest" committed at 15:34 UTC** (`ercot_hub_price`): "the highest real-time price in each month of 2025" and "the second-highest" were each given the year's highest, and "how many times did the price reach the price cap" the year's means. A part of a period, a rank, and a count with no level in USD per MWh are now refused by name before any table is read.
+- **"From energy alone"** was counted on energy and ancillary services together (`battery_month_revenue`). Not taken now.
+- **"What share of the MW that entered CAISO's queue in 2020 has reached operation"** was given the MW of those that had left (`queue_outcomes`). By MW too it now gives all that entered: of 64,099 MW, 0.2 percent had reached operation by the end of 2025, 72.8 percent had withdrawn and 27.0 percent were still active.
+- **"The projects that entered the queue in 2019 and withdrew"** were given the projects that reached operation in 2019 (`interconnection_time`, an answer older than this chain). Not taken now.
+- **One question went to no answer that an answer should take:** the share still active of a year's entrants. Now answered: of the 159 battery projects that entered ERCOT's queue in 2021, 9.4 percent had reached operation by the end of 2025, 10.7 percent had withdrawn and 79.9 percent were still active or suspended. Both cohorts were recounted by hand.
+
+Five rounds of twenty: four, four, four, nine and six answers that were not the question asked. The two highest counts came where no round had yet looked: the answers on main, and an hour's new code. Nothing here shows the answers converging. What it shows is that each new reading of a question needs a round of its own before it is trusted, and that the round is cheap: twenty questions, written first, about ten minutes to ask and compare.
+
 ## Decisions made without you, each undone by leaving its commit off
 
 - **A grid is kept in the flat-load answer at 95 percent of the period's hours, not 99.** The warehouse holds the hourly CO2 rate for 98.9 percent of 2025's hours in ERCOT and 98.4 in CAISO, so a rule of 99 would refuse every grid's tons for 2025. The card gives the hours counted and their share in its first sentence, names the months under 99 percent, and says the figures are of those hours only. Under it, the dollars and tons together for the last twelve months are refused today: ERCOT and CAISO hold both in 8,279 of 8,760 hours, 94.5 percent.
@@ -188,8 +343,8 @@ After all the mends, asked again with no model: the thirty, the first twenty and
 
 ## What the thirty say, in five lines
 
-- The warehouse could answer 24 of these 30 and had to refuse 6. With today's answers it answers 22 of the 24 with no model (17 by an answer alone, 5 side by side), each reproduced by its own Python file and checked by hand.
-- What it refused of the 24 was comparison, a fault of form that one mend reached for five of seven.
+- The warehouse could answer 24 of these 30 and had to refuse 6. With today's answers it answers 24 of the 24 with no model (18 by an answer alone, 6 side by side), each reproduced by its own Python file and checked by hand. The answers were written and mended for these thirty; asked twenty near neighbours, three times, the same answers gave four of twenty a neighbouring answer, or the figure asked outside the first sentence, before their mends.
+- What it refused of the 24 at first was comparison, a fault of form that one mend reached for five of seven; the other two each took an answer of its own (a share of a queue by fuel; a span of months).
 - What it must refuse of the 30 is licenses: PJM, New York, and the two trackers built from news text. Those four questions are among the first a large-load buyer and an investor ask.
 - No answer yet gives dollars and tons for a whole decision with its capital, its tax and its wait. `flat_load_dollars_tons` gives a year's wholesale energy and the CO2 at the average rate for a load: the first typed answer with both, and far from a decision record.
 - Every figure above is from tables restored on this machine today. The stored answers for the page must be computed on the data machine, by chain 900, from its own tables.

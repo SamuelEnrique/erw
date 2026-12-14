@@ -1,0 +1,121 @@
+asked on 14 December 2026 | {"answered": 19, "refused": 8, "for the planner": 3, "right_refusals": 3, "usd": 0.0, "questions": 30, "reproduced": 19}
+
+x01 [power; expect unsure] REFUSED | 0.1 s
+  Q: How many MW of wind generators were operating in Oklahoma in the latest month, against Kansas?
+  A: The warehouse holds no table that answers this question as it is asked. Not held: the question names more than one state; this answer reads one.
+
+x02 [storage; expect answer] ANSWERED by battery_capacity | reproduced True | 0.8 s
+  Q: How many MW of battery storage began operating in Arizona in 2025?
+  A: 2,830 MW of battery storage in Arizona began operating in 2025 and was still operating in October 2026 (17 battery generators EIA-860M lists), 10,975 MWh of energy, 3.88 hours at full power
+
+x03 [transmission; expect answer] ANSWERED by queue_outcomes | reproduced True | 1.0 s
+  Q: What share of the gas projects that entered ERCOT's interconnection queue in 2022 have withdrawn?
+  A: Of the 13 gas projects that entered ERCOT's interconnection queue in 2022, 23.1% had reached operation by the end of 2025, 23.1% had withdrawn and 53.8% were still active or suspended (Berkeley Lab's Queued Up file)
+
+x04 [transmission; expect unsure] REFUSED | 0.0 s
+  Q: How long did battery projects take from interconnection request to commercial operation in the Southwest Power Pool?
+  A: The warehouse holds no table that answers this question as it is asked. Not held: fewer than five battery projects in SPP reached operation in 2021 to 2025.
+
+x05 [prices; expect answer] ANSWERED by spp_hub_year | reproduced True | 4.9 s
+  Q: In how many hours of 2025 was the day-ahead price at the Southwest Power Pool's North hub below zero?
+  A: In 2025, the day-ahead price at SPP's North hub averaged USD 28.09 per MWh over all 8,760 hours; its highest hour was USD 284.02, on 2 October 2025, its lowest USD -36.55, and it was below zero in 623 hours
+
+x06 [power; expect unsure] FOR THE PLANNER | 0.0 s
+  Q: How many MWh of wind did ERCOT curtail in 2025?
+  A: 
+
+x07 [power; expect unsure] ANSWERED by capacity_by_technology | reproduced True | 1.3 s
+  Q: Which three states have the most solar generating capacity operating?
+  A: In October 2026, 175,075 MW of solar generating capacity (nameplate) was operating in the US, 8,436 generators EIA-860M lists; 174,090 MW net in summer
+
+x08 [prices; expect answer] ANSWERED by ercot_hub_price | reproduced True | 9.6 s
+  Q: What was the average real-time price at ERCOT's West hub in March 2026?
+  A: The real-time price at ERCOT's West hub averaged USD 15.39 per MWh over March 2026; the day-ahead price averaged USD 14.40, so day-ahead ran USD 0.99 below real-time
+
+y01 [storage; expect unsure] ANSWERED by battery_month_revenue | reproduced True | 0.7 s
+  Q: What did a 4-hour battery in ERCOT earn per MW in total over the last twelve months?
+  A: A modeled 4-hour battery at ERCOT's hub average (HB_HUBAVG) earned between USD 3,597 per MW (June 2026) and USD 14,627 per MW (January 2026) a month from October 2025 to September 2026, with perfect foresight: the lowest month was USD 11,030 per MW below the highest
+
+y02 [prices; expect unsure] REFUSED | 0.0 s
+  Q: What was the average day-ahead price at ERCOT's hub average in 2025, against 2024?
+  A: The warehouse holds no table that answers this question as it is asked. Not held: the question names more than one year; this answer reads one.
+
+y03 [prices; expect answer] REFUSED | 0.3 s
+  Q: What did ECRS pay on average in ERCOT's day-ahead market in 2024, in dollars per MW per hour?
+  A: The warehouse holds no table that answers this question as it is asked. Not held: ERCOT Contingency Reserve Service (ECRS) is not held for every day of 2023: 205 of its 365 days are held, lacking 1 January to 9 June 2023; the table holds ERCOT Contingency Reserve Service (ECRS) from 10 June 2023 to 30 October 2026.
+
+y04 [prices; expect unsure] ANSWERED by premium_years_count | reproduced True | 0.7 s
+  Q: In how many of the last ten years was the Texas evening premium below 5 dollars per MWh?
+  A: The Texas evening premium at ERCOT's bus average was below USD 5.00 per MWh in 6 of the 10 whole years from 2016 to 2025: 2016, 2017, 2018, 2019, 2020, 2021
+
+y05 [oil; expect answer] ANSWERED by spot_price_day | reproduced True | 0.8 s
+  Q: What was the spot price of WTI crude on the latest trading day, against a year before?
+  A: WTI crude at Cushing was USD 84.21 per barrel on 2026-12-08, up 42.6% from USD 59.04 on 2025-12-08; its mean over the 21 trading days of the last 30 days held was USD 86.64
+
+y06 [gas; expect answer] ANSWERED by gas_storage_week | reproduced True | 0.8 s
+  Q: How much working gas is in US storage in the latest week, against the five-year average?
+  A: Working gas in Lower 48 storage was 3,811 billion cubic feet in the week of 2026-12-04, 2.0% above a year before and 6.0% above the five-year average
+
+y07 [prices; expect refuse] REFUSED | 0.0 s
+  Q: What is the forward price of power at ERCOT's North hub for 2027?
+  A: The warehouse holds no table that answers this question as it is asked. Not held: the ERW answers from what was published, not forecasts.
+
+y08 [prices; expect refuse] REFUSED | 0.0 s
+  Q: What did NYISO's Zone J average in the day-ahead market in 2025?
+  A: The warehouse cannot answer this honestly: it names NYISO, whose data the ERW holds only under a license it does not have (the publisher's terms ask for written permission, and none is recorded), so no figure of it is shown.
+
+z01 [prices; expect answer] ANSWERED by retail_power | reproduced True | 4.5 s
+  Q: What did industrial customers pay per kWh for electricity in Virginia in 2025, against Georgia?
+  A: In 2025, industrial customers in Virginia paid an average 9.49 cents per kWh (USD 94.9 per MWh), on 13.50 million MWh sold to 3,945 customer accounts on average; In 2025, industrial customers in Georgia paid an average 7.87 cents per kWh (USD 78.7 per MWh), on 32.95 million MWh sold to 22,906 customer accounts on average
+
+z02 [prices; expect answer] ANSWERED by flat_load_dollars_tons | reproduced True | 13.3 s
+  Q: What would a flat 200 MW load have paid for day-ahead energy in CAISO over the last twelve months?
+  A: A flat 200 MW load in the twelve months from 2025-12 to 2026-11, at day-ahead prices: CAISO USD 56.1 million, over the 8,760 hours it holds (100.0% of the period's 8,760)
+
+z03 [carbon; expect refuse] REFUSED | 0.0 s
+  Q: How many tons of CO2 would a flat 200 MW load have carried in ERCOT in 2025 at the marginal rate?
+  A: The warehouse holds no table that answers this question as it is asked. Not held: the question asks for a marginal rate; the hourly CO2 rates this answer reads are each grid's average rate (EIA-930), and EPA AVERT's marginal rates (epa_avert_marginal_co2_hourly, registered on 14 December 2026) are not read by this answer.
+
+z04 [power; expect answer] ANSWERED by generation_mix | reproduced True | 0.9 s
+  Q: How much of the electricity generated in Texas in 2025 came from natural gas?
+  A: In 2025, Texas generated 601.0 TWh of electricity (net, all sectors); natural gas 290.2 TWh, 48.3% of it
+
+z05 [power; expect unsure] ANSWERED by ercot_reserve_margin | reproduced True | 0.6 s
+  Q: What planning reserve margin does ERCOT's latest Capacity, Demand and Reserves report give for summer 2028?
+  A: ERCOT's Capacity, Demand and Reserves report posted 19 December 2025, the latest the warehouse holds, gives a planning reserve margin of -1.3% for summer 2028 at the peak load hour (113,693 MW counted against a firm peak load of 115,225 MW); at the peak net load hour, -6.2%
+
+z06 [power; expect answer] ANSWERED by grid_notices | reproduced True | 0.6 s
+  Q: How many grid emergency notices did CAISO issue in 2025?
+  A: In 2025, CAISO's Grid Emergencies History Report gives 3 notice-days, on 3 days; by kind, Restricted Maintenance Operations 2, transmission emergency 1
+
+z07 [power; expect answer] ANSWERED by large_loads_texas_peak_share | reproduced True | 0.6 s
+  Q: How many MW of large loads has ERCOT approved to energize in its latest report?
+  A: In ERCOT's report of 2026-06-19, the newest the ERW holds, 8,927 MW of large load was approved to energize and 3,900 MW was observed running (each load's own highest hour, summed); together, at their highest hour, 3,675 MW
+
+z08 [power; expect refuse] FOR THE PLANNER | 0.0 s
+  Q: How long does a 100 MW load wait for an interconnection in Georgia?
+  A: 
+
+u01 [datacenters; expect answer] ANSWERED by datacenter_construction_growth | reproduced True | 0.9 s
+  Q: How fast did US private spending on data center construction grow over the last twelve months?
+  A: US private spending on data center construction was USD 63.0 billion in the twelve months to 2026-08, 38% more than the USD 45.5 billion of the twelve months before
+
+u02 [oil; expect answer] ANSWERED by crude_imports_month | reproduced True | 0.8 s
+  Q: Which countries sent the most crude oil to the United States in 2025?
+  A: In 2025 the United States imported 6,168 thousand barrels a day of crude oil; the most came from Canada 3,910 (63.4%), Mexico 383 (6.2%), Saudi Arabia 269 (4.4%). Canada sent 3,910 thousand barrels a day, 63.4% of the total, ranked 1 of 13 countries
+
+u03 [power; expect answer] ANSWERED by capacity_by_technology | reproduced True | 0.8 s
+  Q: How many MW of nuclear generators were operating in the United States in the latest month?
+  A: In October 2026, 103,698 MW of nuclear generating capacity (nameplate) was operating in the US, 96 generators EIA-860M lists; 98,423 MW net in summer
+
+u04 [transmission; expect unsure] REFUSED | 0.0 s
+  Q: How many MW of battery storage are active in all US interconnection queues?
+  A: The warehouse holds no table that answers this question as it is asked. Not held: the question names no grid this answer reads (ERCOT, CAISO, the Southwest Power Pool, the West or the Southeast), or more than one.
+
+u05 [power; expect refuse] FOR THE PLANNER | 0.0 s
+  Q: How many US nuclear reactors are being restarted?
+  A: 
+
+u06 [gas; expect unsure] ANSWERED by lng_exports_month | reproduced True | 0.6 s
+  Q: How much liquefied natural gas did the Sabine Pass terminal export in the latest month?
+  A: In September 2026, Sabine Pass, LA exported 123.2 billion cubic feet of LNG (123,156 million cubic feet), 23.1% of the US total of 532.5 billion cubic feet, the largest of 13 points of exit with a figure
