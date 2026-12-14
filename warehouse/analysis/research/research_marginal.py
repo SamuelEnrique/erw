@@ -61,7 +61,7 @@ def profile(grid, in_dir=None):
                        keep=lambda c: (c["entity"] == entity) & (c["variable"] == VARIABLE) & (c["value"] != ""))
     except NoData:      # the table's file is not in the folder: said as what it means for the question, and without the folder's path
         raise NoData(f"the marginal rate is read from EPA AVERT's hourly table ({TABLE}), and that table is not on this machine; "
-                     "the tons at the grid's average rate can be asked for without it") from None
+                     "the same figure at the grid's average rate can be asked for without it") from None
     d = d.drop_duplicates("ts_utc", keep="last")
     if d.empty:
         raise NoData(f"{TABLE} holds no row of {entity} ({VARIABLE})")

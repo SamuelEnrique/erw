@@ -1,0 +1,10 @@
+[
+ {"key": "fb05", "question": "How many kilograms of CO2 per MWh did ERCOT's grid emit on average in 2025, against CAISO's?"},
+ {"key": "fd01", "question": "How many more kilograms of CO2 does a MWh used in Texas carry than a MWh used in California, on average over the last twelve months?"},
+ {"key": "w3", "question": "What was the carbon intensity of the grid in ERCOT against CAISO in 2025, in kg of CO2 per MWh?"},
+ {"key": "w4", "question": "CO2 per MWh on the ERCOT grid against the California grid in 2025?"},
+ {"key": "w5", "question": "Which grid carried less CO2 per MWh in 2025, ERCOT, CAISO or SPP?"},
+ {"key": "r1", "question": "What was the marginal CO2 rate per MWh on the ERCOT grid in 2025?"},
+ {"key": "r2", "question": "How many kilograms of CO2 per MWh did the SPP grid emit on average in 2025?"},
+ {"key": "r3", "question": "How many kilograms of CO2 per MWh did ERCOT's grid emit on average in the summer of 2025?"}
+]
