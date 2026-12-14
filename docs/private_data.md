@@ -133,7 +133,7 @@ What this does not cover: other software on your machine. A backup or a sync pro
 
 ## 7. Clean up
 
-Everything is in the one folder. `python -m erw.private list` says what it holds. To remove a run, delete its folder under `runs`. To remove everything, delete the workspace folder. Nothing is kept anywhere else: no cache, no copy, no record outside the folder.
+Everything is in the one folder. `python -m erw.private list` says what it holds. To remove a run, delete its folder under `runs`. To remove everything, delete the workspace folder. Nothing of your files is kept anywhere else: no cache, no copy, no record outside the folder. (Step 4 reads a public table through the `erw` package, which on a machine that holds the tables as files keeps its own small cache about those public files under `~/.cache/erw`. It holds nothing of yours: step 4 never opens your rows.)
 
 ## What never to do
 
