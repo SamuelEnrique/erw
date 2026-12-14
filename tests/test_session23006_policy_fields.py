@@ -198,6 +198,7 @@ class TheDocketIds(unittest.TestCase):
         self.assertEqual(F.docket_ids("OE Docket No. EA-999-Z"), "EA-999-Z")                       # was "OE EA-999-Z"
         self.assertEqual(F.docket_ids("Docket No. M70-9999-ML;ASLBP No. 99-999-01-ML-BD02"),
                          "M70-9999-ML;99-999-01-ML-BD02")                    # was "...;ASLBP NO. 99-999-01-ML-BD02"
+        self.assertEqual(derived("Made-Up Station; Exemption", docket="OE Docket No. EA-999-Z")["docket_ids"], "EA-999-Z")
 
     def test_an_environmental_reviews_identifier_is_no_docket(self):
         self.assertEqual(F.docket_ids("Docket No. 52-999;CEQ ID: EISX-000-00-000-0000000000;NRC-2099-0001"),
@@ -212,7 +213,6 @@ class TheDocketIds(unittest.TestCase):
         self.assertEqual(F.docket_ids("Project No. 99997-000"), "99997-000")
         self.assertEqual(F.docket_ids("Docket No. CP99-999-000"), "CP99-999-000")
         self.assertEqual(F.docket_ids("Docket ID BOEM-2099-0001;1010-ZZ99"), "BOEM-2099-0001;1010-ZZ99")
-        self.assertEqual(derived("Made-Up Station; Exemption", docket="OE Docket No. EA-999-Z")["docket_ids"], "EA-999-Z")
 
 
 class TheSpan(unittest.TestCase):

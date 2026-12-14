@@ -31,6 +31,7 @@ class Cleared(unittest.TestCase):
             self.assertEqual(ff.status_from_words(words), ("", ""), words)
 
     def test_cleared_by_a_body_or_for_a_purpose_is_permitted(self):
+        """Permitted before the patch too; the span now holds the word that follows."""
         for words, span in (("Made-Up Ridge data center cleared by the commission", "cleared by"),
                             ("Made-Up Hollow campus cleared for construction", "cleared for"),
                             ("Developer cleared to build 300 MW campus in Made-Up County", "cleared to"),
@@ -45,10 +46,12 @@ class Cleared(unittest.TestCase):
             self.assertEqual(ff.status_from_words(words), ("permitted", span), words)
 
     def test_the_order_of_the_statuses_is_as_before(self):
-        """A status earlier in the list still wins over cleared, and a later one is read where cleared no longer is."""
+        """A status earlier in the list still wins over cleared."""
         self.assertEqual(ff.status_from_words("campus cleared for construction, then cancelled")[0], "cancelled")
         self.assertEqual(ff.status_from_words("cleared by the commission after it broke ground")[0], "under_construction")
-        # before the patch this was permitted (the bare word); the later word is now read
+
+    def test_a_later_word_is_read_where_cleared_no_longer_is(self):
+        # before the patch this was permitted (the bare word)
         self.assertEqual(ff.status_from_words("trees were cleared; developer plans a campus"), ("announced", "plans"))
 
     def test_only_the_one_pattern_changed(self):

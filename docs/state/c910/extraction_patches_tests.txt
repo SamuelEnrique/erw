@@ -1,0 +1,229 @@
+Chain 910 (session 23006): the tests run on wip/c910-extraction, 14 December 2026, the code machine
+
+Every pytest call wrote to its own file and its exit code was read before the next step; none was piped.
+Python: the main copy's .venv. The worktree holds no .env, no key was in the environment, and it holds no
+table (warehouse/output is not in git), so the cases that read a table skip here: part 5 lists them.
+Not run: the whole suite, the site build, the validator on tables, any loader.
+
+1. The three new files, in one call (the patched modules)
+   tests/test_session23006_deals_reread.py tests/test_session23006_policy_fields.py tests/test_session23006_facility_cleared.py
+   45 passed in 2.25s
+
+2. The same three files against the modules as origin/main 861a10f0f has them (a copy under runs/c910/before/,
+   written by `git show`): the cases of a changed rule fail there, the cases that must stay as they were pass
+   tests/test_session23006_deals_reread.py: 10 failed, 2 passed in 0.21s
+      PASSED TheMadeUpRows::test_upgrade_read_them_from_the_row_alone
+      PASSED NoCaller::test_nothing_in_the_deals_code_calls_it
+      FAILED Kind::test_a_restart_in_the_stories_words
+      FAILED Kind::test_the_kind_changes_with_the_evidence
+      FAILED Kind::test_the_row_given_is_not_changed
+      FAILED Kind::test_without_the_evidence_the_kind_stays
+      FAILED Stage::test_a_stored_status_or_stage_is_never_replaced
+      FAILED Stage::test_an_empty_status_gets_a_stage_from_the_words
+      FAILED Stage::test_the_first_evidence_sentence_that_says_a_stage_wins
+      FAILED Stage::test_words_that_say_no_stage_leave_it_empty
+      FAILED OnlyUpgradedRows::test_a_row_of_another_fields_version_is_returned_unchanged
+      FAILED SecondPass::test_a_second_pass_changes_nothing
+   tests/test_session23006_policy_fields.py: 19 failed, 8 passed in 0.22s
+      PASSED TheInstrumentAndTheStatusThatFollows::test_a_request_for_something_else_is_still_an_application
+      PASSED TheInstrumentAndTheStatusThatFollows::test_a_termination_with_no_comment_asked_is_still_withdrawn
+      PASSED TheInstrumentAndTheStatusThatFollows::test_narrowed_the_plural_exemptions_of_an_environmental_assessment_stays_a_review
+      PASSED TheDates::test_narrowed_a_drafts_past_notice_of_availability_is_not_a_step
+      PASSED TheDates::test_narrowed_the_date_a_revised_schedule_replaces_is_not_taken
+      PASSED TheFigure::test_the_forms_read_before_are_read_as_before
+      PASSED TheDocketIds::test_the_forms_read_before_are_read_as_before
+      PASSED TheSpan::test_a_span_with_no_rule_line_is_as_before
+      FAILED TheInstrumentAndTheStatusThatFollows::test_a_certifying_agencys_deadline_is_a_notice
+      FAILED TheInstrumentAndTheStatusThatFollows::test_a_construction_permit_issued_is_an_order
+      FAILED TheInstrumentAndTheStatusThatFollows::test_a_licensees_failure_to_file_is_a_notice
+      FAILED TheInstrumentAndTheStatusThatFollows::test_a_meeting_called_off_is_withdrawn
+      FAILED TheInstrumentAndTheStatusThatFollows::test_a_release_that_licenses_or_authorizes_is_an_order
+      FAILED TheInstrumentAndTheStatusThatFollows::test_a_release_that_schedules_outreach_is_a_meeting
+      FAILED TheInstrumentAndTheStatusThatFollows::test_a_request_for_comment_is_not_an_application
+      FAILED TheInstrumentAndTheStatusThatFollows::test_a_termination_opened_for_comment_is_proposed
+      FAILED TheInstrumentAndTheStatusThatFollows::test_exemptions_issued_are_an_order
+      FAILED TheInstrumentAndTheStatusThatFollows::test_scoping_comment_sessions_and_a_site_review_are_a_meeting
+      FAILED TheDates::test_a_permit_immediately_effective_takes_the_day_it_was_issued
+      FAILED TheDates::test_a_review_date_gained_from_plans_to_issue_an_ea_by
+      FAILED TheDates::test_a_schedules_lines_for_a_supplemental_eis_and_the_order
+      FAILED TheDates::test_the_revised_schedules_own_date_is_taken
+      FAILED TheFigure::test_dekatherms_a_day_written_with_a_stroke
+      FAILED TheDocketIds::test_a_bare_fragment_takes_its_docket
+      FAILED TheDocketIds::test_a_label_is_taken_off
+      FAILED TheDocketIds::test_an_environmental_reviews_identifier_is_no_docket
+      FAILED TheSpan::test_a_footnotes_rule_line_is_taken_off_a_span
+   tests/test_session23006_facility_cleared.py: 4 failed, 2 passed in 0.56s
+      PASSED Cleared::test_the_order_of_the_statuses_is_as_before
+      PASSED Cleared::test_the_other_words_for_permitted_are_as_before
+      FAILED Cleared::test_a_later_word_is_read_where_cleared_no_longer_is
+      FAILED Cleared::test_cleared_by_a_body_or_for_a_purpose_is_permitted
+      FAILED Cleared::test_land_cleared_is_no_status
+      FAILED Cleared::test_only_the_one_pattern_changed
+
+3. Every other test file that names a changed module or imports a module that imports one
+   The list is printed by runs/c910/x_importers.py (depth 3): a file is on it where it names deals.fields,
+   'from fields', 'import fields', warehouse/deals, policy.fields, policy/fields, facility_fields, deal_fields or
+   policy_fields, or imports one of the modules below and names that module's folder.
+   modules that import a changed module, or one that does: 28
+   scripts/check_policy.py: policy
+   scripts/deals_backfill.py: facilities (imports warehouse/datacenters/extract.py)
+   warehouse/connectors/policy_sources.py: policy
+   warehouse/datacenters/eval/dc_fixture.py: facilities (imports warehouse/datacenters/extract.py)
+   warehouse/datacenters/extract.py: facilities
+   warehouse/datacenters/operators/run.py: facilities (imports warehouse/datacenters/extract.py)
+   warehouse/deals/counterparties.py: deals
+   warehouse/deals/crosscheck.py: deals
+   warehouse/deals/dedupe.py: deals
+   warehouse/deals/eval/fixture.py: deals (imports warehouse/deals/extract.py)
+   warehouse/deals/eval/one_day.py: facilities (imports warehouse/datacenters/eval/dc_fixture.py)
+   warehouse/deals/eval/sample.py: deals (imports warehouse/deals/extract.py)
+   warehouse/deals/eval/score.py: deals (imports warehouse/deals/eval/sample.py)
+   warehouse/deals/extract.py: deals
+   warehouse/derived/datacenter_tracker_rollups.py: facilities
+   warehouse/news/brief.py: policy (imports warehouse/policy/score.py)
+   warehouse/news/roundup.py: policy (imports warehouse/policy/score.py)
+   warehouse/policy/audit/audit_check.py: policy (imports warehouse/connectors/policy_sources.py)
+   warehouse/policy/audit/audit_refix.py: policy (imports warehouse/connectors/policy_sources.py)
+   warehouse/policy/audit/audit_truth.py: policy (imports warehouse/connectors/policy_sources.py)
+   warehouse/policy/impact.py: policy
+   warehouse/policy/monitor_site.py: policy
+   warehouse/policy/reads.py: policy (imports warehouse/connectors/policy_sources.py)
+   warehouse/policy/recheck.py: policy (imports warehouse/policy/reads.py)
+   warehouse/policy/records.py: policy
+   warehouse/policy/rule_reads.py: policy (imports warehouse/policy/score.py)
+   warehouse/policy/score.py: policy (imports warehouse/connectors/policy_sources.py)
+   warehouse/thesis/build.py: policy (imports warehouse/policy/score.py)
+
+   test files on the list: 96 (the three new ones among them; the other 93 ran in the batches below)
+   tests/test_audit_companies_7.py | imports warehouse/thesis/build.py
+   tests/test_audit_deals_1.py | names warehouse/deals
+   tests/test_audit_home_13.py | imports warehouse/thesis/build.py
+   tests/test_audit_policy_4.py | names policy/fields
+   tests/test_audit_small_8.py | imports warehouse/news/brief.py
+   tests/test_board_1621.py | imports warehouse/news/brief.py
+   tests/test_check_policy.py | imports scripts/check_policy.py
+   tests/test_periodicals.py | imports warehouse/news/brief.py, warehouse/news/roundup.py, warehouse/policy/score.py
+   tests/test_periodicals_1973.py | imports warehouse/news/brief.py, warehouse/news/roundup.py
+   tests/test_periodicals_3457.py | imports warehouse/news/brief.py, warehouse/news/roundup.py
+   tests/test_policy_fields.py | names policy/fields; imports warehouse/connectors/policy_sources.py, warehouse/policy/score.py
+   tests/test_policy_impact.py | imports warehouse/policy/impact.py
+   tests/test_policy_monitor_site.py | imports warehouse/policy/monitor_site.py
+   tests/test_policy_places.py | imports warehouse/connectors/policy_sources.py
+   tests/test_policy_records.py | names policy_fields; imports warehouse/policy/records.py
+   tests/test_ready_held_out.py | names warehouse/deals
+   tests/test_ready_held_out_site.py | imports warehouse/policy/monitor_site.py
+   tests/test_session10000_carbon_window.py | imports warehouse/policy/monitor_site.py
+   tests/test_session113.py | names warehouse/deals; imports warehouse/deals/extract.py
+   tests/test_session11802_switches.py | names warehouse/deals; imports warehouse/datacenters/extract.py, warehouse/deals/extract.py, warehouse/policy/reads.py, warehouse/policy/score.py
+   tests/test_session12405_window2.py | imports warehouse/thesis/build.py
+   tests/test_session12410_terms.py | imports warehouse/thesis/build.py
+   tests/test_session13501_thesis_block.py | imports warehouse/thesis/build.py
+   tests/test_session14500_thesis.py | imports warehouse/thesis/build.py
+   tests/test_session154.py | imports warehouse/policy/rule_reads.py
+   tests/test_session154_audit.py | imports warehouse/connectors/policy_sources.py, warehouse/policy/audit/audit_check.py, warehouse/policy/audit/audit_refix.py
+   tests/test_session157.py | imports warehouse/connectors/policy_sources.py, warehouse/policy/reads.py, warehouse/policy/recheck.py, warehouse/policy/score.py
+   tests/test_session157_audit.py | imports warehouse/policy/audit/audit_check.py, warehouse/policy/audit/audit_truth.py
+   tests/test_session166_datacenters.py | imports warehouse/datacenters/extract.py
+   tests/test_session169.py | imports warehouse/datacenters/operators/run.py
+   tests/test_session170.py | imports warehouse/news/roundup.py
+   tests/test_session176.py | imports warehouse/datacenters/extract.py, warehouse/deals/extract.py, warehouse/news/brief.py, warehouse/news/roundup.py, warehouse/policy/reads.py, warehouse/policy/score.py
+   tests/test_session1876.py | imports scripts/check_policy.py
+   tests/test_session1882.py | imports warehouse/news/brief.py, warehouse/news/roundup.py
+   tests/test_session1894.py | imports warehouse/news/brief.py, warehouse/news/roundup.py
+   tests/test_session1895.py | imports warehouse/news/brief.py, warehouse/news/roundup.py
+   tests/test_session1896.py | imports warehouse/news/roundup.py
+   tests/test_session1897.py | imports warehouse/news/brief.py, warehouse/news/roundup.py
+   tests/test_session1907.py | imports warehouse/news/brief.py, warehouse/news/roundup.py
+   tests/test_session1908.py | imports warehouse/news/roundup.py
+   tests/test_session192.py | imports warehouse/news/brief.py, warehouse/news/roundup.py
+   tests/test_session206.py | imports warehouse/news/brief.py, warehouse/news/roundup.py, warehouse/policy/score.py
+   tests/test_session2206.py | imports warehouse/news/brief.py
+   tests/test_session2232_deals.py | names warehouse/deals; imports warehouse/deals/eval/fixture.py
+   tests/test_session2233_deals.py | names warehouse/deals; imports warehouse/deals/dedupe.py, warehouse/deals/eval/fixture.py
+   tests/test_session2234_deals.py | names warehouse/deals; imports warehouse/deals/counterparties.py, warehouse/deals/eval/fixture.py
+   tests/test_session2235_deals.py | names warehouse/deals; imports warehouse/deals/crosscheck.py, warehouse/deals/eval/fixture.py
+   tests/test_session2236_deals.py | names facility_fields; imports warehouse/datacenters/eval/dc_fixture.py, warehouse/derived/datacenter_tracker_rollups.py
+   tests/test_session2237_deals.py | names warehouse/deals; imports scripts/deals_backfill.py, warehouse/deals/crosscheck.py, warehouse/deals/eval/fixture.py
+   tests/test_session2241_deals.py | names warehouse/deals
+   tests/test_session2250_deals.py | names warehouse/deals; imports warehouse/deals/counterparties.py
+   tests/test_session2256_deals.py | names warehouse/deals; imports warehouse/deals/eval/fixture.py
+   tests/test_session2257_deals.py | names warehouse/deals; imports warehouse/deals/eval/fixture.py
+   tests/test_session2258_deals.py | names warehouse/deals; imports warehouse/deals/eval/fixture.py
+   tests/test_session2259_deals.py | names warehouse/deals; imports warehouse/deals/eval/fixture.py
+   tests/test_session2260_deals.py | names warehouse/deals; imports warehouse/deals/dedupe.py, warehouse/deals/eval/fixture.py
+   tests/test_session2261_deals.py | imports warehouse/datacenters/eval/dc_fixture.py, warehouse/datacenters/extract.py
+   tests/test_session2262_deals.py | imports warehouse/datacenters/eval/dc_fixture.py, warehouse/datacenters/extract.py
+   tests/test_session2263_deals.py | names facility_fields; imports warehouse/datacenters/eval/dc_fixture.py
+   tests/test_session2270_deals.py | names warehouse/deals; imports warehouse/deals/eval/fixture.py
+   tests/test_session2271_deals.py | names warehouse/deals; imports warehouse/deals/crosscheck.py, warehouse/deals/eval/fixture.py
+   tests/test_session2272_deals.py | imports warehouse/datacenters/eval/dc_fixture.py, warehouse/datacenters/extract.py
+   tests/test_session2273_deals.py | names facility_fields; imports warehouse/datacenters/eval/dc_fixture.py
+   tests/test_session2275_deals.py | names warehouse/deals; imports warehouse/deals/eval/fixture.py
+   tests/test_session2276_deals.py | imports warehouse/datacenters/eval/dc_fixture.py, warehouse/datacenters/extract.py
+   tests/test_session2277_deals.py | names warehouse/deals; imports warehouse/deals/eval/fixture.py
+   tests/test_session2284_deals.py | imports warehouse/datacenters/eval/dc_fixture.py, warehouse/deals/eval/fixture.py
+   tests/test_session2285_deals.py | names warehouse/deals; imports warehouse/deals/eval/fixture.py
+   tests/test_session2286_deals.py | imports warehouse/datacenters/eval/dc_fixture.py, warehouse/datacenters/extract.py
+   tests/test_session2288_deals.py | names warehouse/deals; imports warehouse/deals/eval/fixture.py
+   tests/test_session23006_deals_reread.py | names warehouse/deals
+   tests/test_session23006_facility_cleared.py | names facility_fields
+   tests/test_session23006_policy_fields.py | names policy/fields
+   tests/test_session232.py | imports warehouse/news/brief.py
+   tests/test_session238.py | imports warehouse/news/roundup.py
+   tests/test_session267.py | imports warehouse/news/brief.py
+   tests/test_session329.py | imports warehouse/datacenters/extract.py, warehouse/deals/extract.py
+   tests/test_session3889.py | imports warehouse/derived/datacenter_tracker_rollups.py
+   tests/test_session3967_coverage.py | imports warehouse/derived/datacenter_tracker_rollups.py
+   tests/test_session3979.py | imports warehouse/derived/datacenter_tracker_rollups.py
+   tests/test_session46.py | imports warehouse/policy/reads.py
+   tests/test_session470.py | imports warehouse/deals/extract.py, warehouse/news/brief.py, warehouse/news/roundup.py
+   tests/test_session531.py | names warehouse/deals; imports warehouse/deals/extract.py
+   tests/test_session532.py | imports warehouse/news/brief.py, warehouse/news/roundup.py
+   tests/test_session577.py | imports warehouse/news/brief.py, warehouse/news/roundup.py
+   tests/test_session7002_policy.py | names import fields; imports warehouse/connectors/policy_sources.py, warehouse/policy/monitor_site.py, warehouse/policy/reads.py, warehouse/policy/records.py
+   tests/test_session7006_policy_replication.py | imports warehouse/connectors/policy_sources.py, warehouse/policy/monitor_site.py
+   tests/test_session7202_key_refusal.py | imports warehouse/datacenters/extract.py, warehouse/deals/extract.py, warehouse/news/brief.py, warehouse/news/roundup.py, warehouse/policy/reads.py, warehouse/policy/score.py
+   tests/test_session7405_trackers.py | imports warehouse/deals/extract.py
+   tests/test_session801.py | imports warehouse/news/brief.py, warehouse/news/roundup.py
+   tests/test_session802.py | imports warehouse/news/brief.py, warehouse/news/roundup.py
+   tests/test_session803.py | imports warehouse/news/brief.py
+   tests/test_session804.py | imports warehouse/news/brief.py
+   tests/test_session805.py | imports warehouse/news/brief.py
+   tests/test_session806.py | imports warehouse/news/brief.py, warehouse/news/roundup.py
+   tests/test_session807.py | imports warehouse/news/brief.py
+
+4. The batches (at most 15 files a pytest call), in the list's order
+   batch 1 exit=0 files=15 | 372 passed, 1 skipped, 84 subtests passed in 33.72s
+   batch 2 exit=0 files=15 | 309 passed, 19 skipped, 5 subtests passed in 40.08s
+   batch 3 exit=0 files=15 | 268 passed, 5 skipped in 36.14s
+   batch 4 exit=0 files=15 | 78 passed, 1 skipped in 20.43s
+   batch 5 exit=0 files=15 | 126 passed in 34.41s
+   batch 6 exit=0 files=15 | 186 passed, 3 skipped, 40 subtests passed in 165.12s (0:02:45)
+   batch 7 exit=0 files=3 | 32 passed in 7.60s
+   in all: 1371 passed, 29 skipped, 0 failed, 0 error, 129 subtests passed
+   failed or in error: 0
+   No test failed, so no clean copy of origin/main was made to tell an old failure from a new one.
+
+5. The skips, with pytest's reason (a second run of the same batches with -rs; its exit codes: exit=0, exit=0, exit=0, exit=0, exit=0, exit=0, exit=0)
+   SKIPPED [1] tests\test_periodicals.py:1923: no v2 Roundup fixture here
+   SKIPPED [1] tests\test_session113.py:281: energy_deals is not on this machine
+   SKIPPED [1] tests\test_session113.py:273: energy_deals is not on this machine
+   SKIPPED [1] tests\test_session113.py:290: energy_deals is not on this machine
+   SKIPPED [1] tests\test_session113.py:266: energy_deals is not on this machine
+   SKIPPED [8] ..\erw\.venv\Lib\site-packages\_pytest\unittest.py:523: energy_deals is not on this machine
+   SKIPPED [1] tests\test_session113.py:438: energy_deals is not on this machine
+   SKIPPED [1] tests\test_session12405_window2.py:121: node or the site's node_modules is not here
+   SKIPPED [1] tests\test_session154.py:244: the passes' files are not on this machine
+   SKIPPED [1] tests\test_session154.py:257: the passes' files are not on this machine
+   SKIPPED [1] tests\test_session154.py:632: the saved FERC orders are not on this machine
+   SKIPPED [1] tests\test_session154.py:705: policy_actions is not on this machine
+   SKIPPED [1] tests\test_session157_audit.py:94: the table on this machine is not the one the sample was drawn from (its hash differs)
+   SKIPPED [1] tests\test_session170.py:208: lbnl_interconnection_queue is not on this machine
+   SKIPPED [1] tests\test_session170.py:336: the full recomputation runs only with ERW_FINDINGS_FULL=1
+   SKIPPED [1] tests\test_session176.py:312: no scored story in the last 400 hours on this machine
+   SKIPPED [1] tests\test_session1876.py:56: site/node_modules is not on this copy
+   SKIPPED [1] tests\test_session1876.py:50: site/node_modules is not on this copy
+   SKIPPED [1] tests\test_session2241_deals.py:83: energy_deals or node is not on this machine
+   SKIPPED [1] tests\test_session46.py:54: warehouse/output/policy_reads.csv is not on this machine
+   SKIPPED [1] tests\test_session46.py:68: warehouse/output/policy_reads.csv is not on this machine
+   SKIPPED [1] tests\test_session470.py:335: a page is live, or the issue is not here

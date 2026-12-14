@@ -1,0 +1,417 @@
+Chain 910 (session 23006): the readers' three trials, run again against the branch wip/c910-extraction
+
+Run on 14 December 2026 on the code machine, on the worktree erw-c910-extraction at commit 6f57ebd3e.
+Each script is the reader's, copied to this worktree's runs/c910/ (not in git) with its module path pointed at
+this worktree and its inputs read from the main copy (the checkout erw beside it: warehouse/output, the stored
+printed texts and the readers' working files), read only. What else each copy changes is the table of
+docs/state/c910/extraction_patches.md, section 'The trials: how each was run'. Nothing was written to a table; no
+model was called; no request was made. The lines below are each script's print, whole.
+
+====================================================================================================
+1. energy_deals: fields.reread on the 106 sampled rows
+command: runs/c910/trial_deals_patchcheck.py <main copy>   (the reader's runs/c910/deals_reread_patchcheck.py, session 23001)
+====================================================================================================
+module: warehouse/deals/fields.py of the worktree erw-c910-extraction
+rows changed: 13 of 106 (D001, D013, D021, D024, D026, D030, D051, D069, D076, D080, D081, D088, D103)
+kind: 6 faults removed, 0 other changes
+stage: 10 status-missed faults removed, 0 other changes
+rows where a value other than kind, kind_basis or stage changed: 0 []
+rows a second pass changed: 0 []
+rows of the draw by fields_version: {'upgraded': 106}
+
+====================================================================================================
+2. policy_actions: warehouse/policy/fields.py before and after, on all 2,230 rows
+command: runs/c910/trial_policy.py <main copy> <fields.py of origin/main 861a10f0f>   (the reader's runs/c910/policy_trial.py, session 23002)
+====================================================================================================
+before: runs/c910/before/warehouse/policy/fields.py | after: warehouse/policy/fields.py of the worktree erw-c910-extraction
+digest of every changed value: 3ef669b820787faa
+rows 2230; derived from a stored printed text 1618; the copy as it stands gives the table's own instrument on 2198
+rows whose evidence spans change (a rule line taken off, or a date added): 92
+dates: rows that gain a date 35, rows that lose one 0; rows gaining by kind {'decision_due': 7, 'effective': 2, 'review_due': 27}
+rows that change by field: {'instrument': 93, 'action_status': 87, 'dates': 35, 'next_step_date': 29, 'figure_value': 1, 'docket_ids': 39}
+
+== instrument: 93 rows change
+     65  application -> notice
+     11  announcement -> meeting
+      9  notice -> order
+      5  announcement -> order
+      3  notice -> meeting
+   nrc:659d101be121 2026-11-30 | NRC Licenses World’s First Commercial Laser Uranium Enrichment Plant | announcement -> order
+   federalregister:2026-23887 2026-11-24 | Southern Nuclear Operating Company; Vogtle Electric Generating Plant, Units 3 and 4; Exe | notice -> order
+   federalregister:2026-23673 2026-11-20 | Nevada Irrigation District; Notice of Reasonable Period of Time for Water Quality Certif | application -> notice
+   federalregister:2026-23029 2026-11-12 | Long Mott Energy, LLC; Long Mott Generating Station; Construction Permit | notice -> order
+   federalregister:2026-23057 2026-11-12 | Pacific Gas and Electric Company; Notice of Scoping Comment Sessions and Environmental S | notice -> meeting
+   federalregister:2026-22714 2026-11-06 | Blue Earth County, Minnesota; Notice of Reasonable Period of Time for Water Quality Cert | application -> notice
+   doe:24e5dd11b236 2026-10-23 | Energy Department Authorizes Strategic Petroleum Reserve Exchange to Support Fuel Supply | announcement -> order
+   federalregister:2026-21634 2026-10-23 | General Applicability Public Interest Waiver to Indian Tribes Proposed Extension of Manu | application -> notice
+   federalregister:2026-21587 2026-10-22 | Issuance of Multiple Exemptions | notice -> order
+   federalregister:2026-21623 2026-10-22 | Draft NUREG: Report on Waste Burial Charges: Changes in Decommissioning Waste Disposal C | application -> notice
+   doe:94820ef6b488 2026-10-21 | Energy Department Authorizes Exchange from Northeast Home Heating Oil Reserve | announcement -> order
+   federalregister:2026-21363 2026-10-19 | Erie Boulevard Hydropower, L.P.; Notice of Reasonable Period of Time for Water Quality C | application -> notice
+   federalregister:2026-21365 2026-10-19 | Erie Boulevard Hydropower, L.P.; Notice of Reasonable Period of Time for Water Quality C | application -> notice
+   federalregister:2026-21284 2026-10-19 | Erie Boulevard Hydropower, L.P.; Notice of Reasonable Period of Time for Water Quality C | application -> notice
+   doe:7f41bc243288 2026-10-10 | Energy Department Authorizes Strategic Petroleum Reserve Exchange to Address Supply Disr | announcement -> order
+   federalregister:2026-20658 2026-10-08 | Shoshone Irrigation District; Notice of Existing Licensee's Failure To File a Timely Not | application -> notice
+   federalregister:2026-20577 2026-10-08 | Willis D. Deveny; Notice of Existing Licensee's Failure To File a Timely Notice of Inten | application -> notice
+   federalregister:2026-20345 2026-10-05 | Tennessee Valley Authority; Clinch River Nuclear Unit 1; Construction Permit and Record  | notice -> order
+   federalregister:2026-19446 2026-09-23 | Pontook Operating Limited Partnership, New Hampshire Department of Environmental Service | notice -> meeting
+   federalregister:2026-19280 2026-09-21 | Brown Bear II Hydro, Inc.; Notice of Reasonable Period of Time for Water Quality Certifi | application -> notice
+   federalregister:2026-19279 2026-09-21 | Southern California Edison; Notice of Reasonable Period of Time for Water Quality Certif | application -> notice
+   federalregister:2026-18990 2026-09-16 | Great Lakes Hydro America, LLC; Notice of Reasonable Period of Time for Water Quality Ce | application -> notice
+   federalregister:2026-18989 2026-09-16 | Great Lakes Hydro America, LLC; Notice of Reasonable Period of Time for Water Quality Ce | application -> notice
+   federalregister:2026-18359 2026-09-09 | Green River Power Corporation; Notice of Reasonable Period of Time for Water Quality Cer | application -> notice
+   federalregister:2026-18038 2026-09-03 | Village of Saranac Lake; Notice of Reasonable Period of Time for Water Quality Certifica | application -> notice
+   federalregister:2026-17321 2026-08-25 | Power House Systems, LLC; Notice of Reasonable Period of Time for Water Quality Certific | application -> notice
+   federalregister:2026-17257 2026-08-24 | Bangor-Pacific Hydro Associates; Notice of Reasonable Period of Time for Water Quality C | application -> notice
+   federalregister:2026-16834 2026-08-18 | Town of Dover-Foxcroft; Notice of Reasonable Period of Time for Water Quality Certificat | application -> notice
+   federalregister:2026-16434 2026-08-12 | Issuance of Multiple Exemptions | notice -> order
+   federalregister:2026-16326 2026-08-11 | Lyonsdale Associates, LLC; Notice of Reasonable Period of Time for Water Quality Certifi | application -> notice
+   federalregister:2026-16327 2026-08-11 | Marlow Hydro, LLC; Notice of Reasonable Period of Time for Water Quality Certification A | application -> notice
+   federalregister:2026-16241 2026-08-10 | Banister Hydro, Inc.; Notice of Reasonable Period of Time for Water Quality Certificatio | application -> notice
+   federalregister:2026-16064 2026-08-06 | Oglethorpe Power Corporation; Notice of Reasonable Period of Time for Water Quality Cert | application -> notice
+   federalregister:2026-14702 2026-07-22 | Draft NUREG: Training Review Criteria and Procedures | application -> notice
+   federalregister:2026-13844 2026-07-09 | Notice of Availability of Draft 2026 National Transmission Needs Study and Request for C | application -> notice
+   federalregister:2026-13696 2026-07-07 | Lewis Ridge Pumped Storage, LLC; Notice of Reasonable Period of Time for Water Quality C | application -> notice
+   nrc:18549ea09628 2026-07-02 | NRC Schedules Public Outreach to Discuss Grand Gulf Plant Performance | announcement -> meeting
+   federalregister:2026-12466 2026-06-22 | PacifiCorp; Notice of Reasonable Period of Time for Water Quality Certification Applicat | application -> notice
+   federalregister:2026-12464 2026-06-22 | City of Spokane; Notice of Scoping Comment Sessions and Environmental Site Review | notice -> meeting
+   federalregister:2026-12224 2026-06-18 | KEI (Maine) Power Management (III), LLC; Notice of Reasonable Period of Time for Water Q | application -> notice
+   nrc:35c2596ea61e 2026-06-18 | NRC Schedules Public Outreach to Discuss River Bend Nuclear Power Plant Performance | announcement -> meeting
+   nrc:a018430dfbe1 2026-06-18 | NRC Schedules Public Outreach to Discuss Columbia Generating Station Performance | announcement -> meeting
+   federalregister:2026-12222 2026-06-18 | Hackett Mills Hydro Associates, LLC; Notice of Reasonable Period of Time for Water Quali | application -> notice
+   federalregister:2026-11535 2026-06-09 | Erie Boulevard Hydropower, L.P.; Errata Notice and Notice of Reasonable Period of Time f | application -> notice
+   nrc:766e6ea59940 2026-06-05 | NRC Schedules Public Outreach to Discuss Diablo Canyon Power Plant Performance | announcement -> meeting
+   federalregister:2026-11290 2026-06-05 | State of Indiana: NRC Staff Assessment of a Proposed Agreement Between the Nuclear Regul | application -> notice
+   nrc:636b5e4dbc88 2026-06-02 | NRC Schedules Public Outreach to Discuss Callaway Nuclear Power Plant Performance | announcement -> meeting
+   federalregister:2026-10987 2026-06-02 | EONY Generation Limited; Notice of Reasonable Period of Time for Water Quality Certifica | application -> notice
+   federalregister:2026-10786 2026-05-29 | Northern States Power Company; Notice of Reasonable Period of Time for Water Quality Cer | application -> notice
+   federalregister:2026-10702 2026-05-29 | State of Indiana: NRC Staff Assessment of a Proposed Agreement Between the Nuclear Regul | application -> notice
+   federalregister:2026-10784 2026-05-29 | Northern States Power Company; Notice of Reasonable Period of Time for Water Quality Cer | application -> notice
+   federalregister:2026-10656 2026-05-29 | Ashuelot River Hydro, Inc.; Notice of Reasonable Period of Time for Water Quality Certif | application -> notice
+   federalregister:2026-10501 2026-05-27 | Pacific Gas and Electric Company; Notice of Reasonable Period of Time for Water Quality  | application -> notice
+   federalregister:2026-10500 2026-05-27 | Green Mountain Power Corporation; Notice of Reasonable Period of Time for Water Quality  | application -> notice
+   federalregister:2026-10323 2026-05-22 | State of Indiana: NRC Staff Assessment of a Proposed Agreement Between the Nuclear Regul | application -> notice
+   federalregister:2026-10165 2026-05-21 | State of Indiana: NRC Staff Assessment of a Proposed Agreement Between the Nuclear Regul | application -> notice
+   federalregister:2026-10074 2026-05-20 | Level 3 Probabilistic Risk Assessment Project Documentation (Volume 1) | application -> notice
+   federalregister:2026-09919 2026-05-18 | R.J. Fortier Hydropower, Inc.; Notice of Reasonable Period of Time for Water Quality Cer | application -> notice
+   federalregister:2026-09921 2026-05-18 | Virginia Electric and Power Company d/b/a Dominion Energy Virginia, Allegheny Generating | application -> notice
+   federalregister:2026-09778 2026-05-15 | State of Indiana: NRC Staff Assessment of a Proposed Agreement Between the Nuclear Regul | application -> notice
+   nrc:f6318b575575 2026-05-14 | NRC Schedules Public Outreach to Discuss South Texas Project Plant Performance | announcement -> meeting
+   nrc:c43dfbda860b 2026-05-14 | NRC Schedules Public Outreach to Discuss Palo Verde Nuclear Power Plant Performance | announcement -> meeting
+   nrc:f3eb00ca2910 2026-05-12 | NRC Schedules Public Outreach to Discuss Waterford Nuclear Power Plant Performance | announcement -> meeting
+   federalregister:2026-09065 2026-05-07 | Wiscons8, LLC; Notice of Reasonable Period of Time for Water Quality Certification Appli | application -> notice
+   federalregister:2026-08215 2026-04-28 | Duke Energy Carolinas, LLC; Notice of Reasonable Period of Time for Water Quality Certif | application -> notice
+   federalregister:2026-07446 2026-04-16 | Green Mountain Power Corporation; Notice of Reasonable Period of Time for Water Quality  | application -> notice
+   federalregister:2026-07450 2026-04-16 | Issuance of Multiple Exemptions | notice -> order
+   nrc:e4a2b4f782e0 2026-04-07 | NRC Schedules Public Outreach to Discuss Comanche Peak Nuclear Power Plant Performance | announcement -> meeting
+   nrc:2ee9377b8c96 2026-04-02 | NRC Schedules Public Outreach to Discuss Arkansas Nuclear One Power Plant Performance | announcement -> meeting
+   federalregister:2026-05888 2026-03-26 | Ohio Power and Light, LLC; Notice of Reasonable Period of Time for Water Quality Certifi | application -> notice
+   federalregister:2026-05118 2026-03-17 | Issuance of Multiple Exemptions | notice -> order
+   federalregister:2026-05067 2026-03-16 | US SFR Owner, LLC; Kemmerer Power Station, Unit 1; Construction Permit and Record of Dec | notice -> order
+   federalregister:2026-04660 2026-03-10 | Pacific Gas & Electric Company; Notice of Reasonable Period of Time for Water Quality Ce | application -> notice
+   federalregister:2026-03365 2026-02-20 | State of Wyoming: NRC Staff Assessment of a Proposed Amendment to the Agreement Between  | application -> notice
+   federalregister:2026-03113 2026-02-18 | STS Hydropower, LLC; Charter Township of Van Buren, Michigan; Notice of Reasonable Perio | application -> notice
+   nrc:5e77aa679aa0 2026-02-13 | NRC Licenses TRISO-X LLC Fuel Fabrication Facility in Tennessee | announcement -> order
+   federalregister:2026-02917 2026-02-13 | State of Wyoming: NRC Staff Assessment of a Proposed Amendment to the Agreement Between  | application -> notice
+   federalregister:2026-02317 2026-02-06 | State of Wyoming: NRC Staff Assessment of a Proposed Amendment to the Agreement Between  | application -> notice
+   federalregister:2026-02071 2026-02-02 | Categorical Exclusion for Advanced Nuclear Reactors | application -> notice
+   federalregister:2026-01918 2026-01-30 | Forestport Hydro, LLC; Notice of Reasonable Period of Time for Water Quality Certificati | application -> notice
+   federalregister:2026-01850 2026-01-30 | State of Wyoming: NRC Staff Assessment of a Proposed Amendment to the Agreement Between  | application -> notice
+   federalregister:2026-01923 2026-01-30 | Nevada Irrigation District: Notice of Reasonable Period of Time for Water Quality Certif | application -> notice
+   federalregister:2026-01571 2026-01-27 | Call for Information and Nominations for Central California Outer Continental Shelf Oil  | application -> notice
+   federalregister:2026-01568 2026-01-27 | Call for Information and Nominations for Southern California Outer Continental Shelf Oil | application -> notice
+   nrc:ec4f32e3368e 2025-12-19 | NRC Schedules Public Workshop on Probabilistic Risk Assessment | announcement -> meeting
+   federalregister:2025-23415 2025-12-19 | Powertech USA, Inc.; Dewey-Burdock In Situ Uranium Recovery Project; Draft Programmatic  | application -> notice
+   federalregister:2025-22318 2025-12-09 | Issuance of Multiple Exemptions | notice -> order
+   federalregister:2025-21706 2025-12-01 | Current Hydro Project 19, LLC; Notice of Reasonable Period of Time for Water Quality Cer | application -> notice
+   federalregister:2025-21705 2025-12-01 | Pike Island Hydropower Corporation; Notice of Reasonable Period of Time for Water Qualit | application -> notice
+   federalregister:2025-20760 2025-11-24 | Notice of Availability of the 11th National Outer Continental Shelf Oil and Gas Leasing  | application -> notice
+   federalregister:2025-20405 2025-11-20 | Village of Swanton, Vermont; Notice of Reasonable Period of Time for Water Quality Certi | application -> notice
+   federalregister:2025-19972 2025-11-17 | Town of Wells, New York; Notice of Reasonable Period of Time for Water Quality Certifica | application -> notice
+   federalregister:2025-19161 2025-10-01 | Eagle Creek Reusens Hydro, LLC; Notice Of Reasonable Period of Time for Water Quality Ce | application -> notice
+
+== action_status: 87 rows change
+     63  filed -> issued
+     11  announced -> scheduled
+      5  announced -> issued
+      3  issued -> scheduled
+      2  scheduled -> withdrawn
+      2  filed -> effective
+      1  withdrawn -> proposed
+   nrc:659d101be121 2026-11-30 | NRC Licenses World’s First Commercial Laser Uranium Enrichment Plant | announced -> issued
+   federalregister:2026-23673 2026-11-20 | Nevada Irrigation District; Notice of Reasonable Period of Time for Water Quality Certif | filed -> issued
+   federalregister:2026-23057 2026-11-12 | Pacific Gas and Electric Company; Notice of Scoping Comment Sessions and Environmental S | issued -> scheduled
+   federalregister:2026-22918 2026-11-10 | President's Council of Advisors on Science and Technology (PCAST) | scheduled -> withdrawn
+   federalregister:2026-22714 2026-11-06 | Blue Earth County, Minnesota; Notice of Reasonable Period of Time for Water Quality Cert | filed -> issued
+   doe:24e5dd11b236 2026-10-23 | Energy Department Authorizes Strategic Petroleum Reserve Exchange to Support Fuel Supply | announced -> issued
+   federalregister:2026-21634 2026-10-23 | General Applicability Public Interest Waiver to Indian Tribes Proposed Extension of Manu | filed -> issued
+   federalregister:2026-21623 2026-10-22 | Draft NUREG: Report on Waste Burial Charges: Changes in Decommissioning Waste Disposal C | filed -> issued
+   doe:94820ef6b488 2026-10-21 | Energy Department Authorizes Exchange from Northeast Home Heating Oil Reserve | announced -> issued
+   federalregister:2026-21363 2026-10-19 | Erie Boulevard Hydropower, L.P.; Notice of Reasonable Period of Time for Water Quality C | filed -> issued
+   federalregister:2026-21365 2026-10-19 | Erie Boulevard Hydropower, L.P.; Notice of Reasonable Period of Time for Water Quality C | filed -> issued
+   federalregister:2026-21284 2026-10-19 | Erie Boulevard Hydropower, L.P.; Notice of Reasonable Period of Time for Water Quality C | filed -> issued
+   federalregister:2026-20997 2026-10-14 | ECOsponsible, LLC; Notice of Termination of License (Major Project) by Implied Surrender | withdrawn -> proposed
+   doe:7f41bc243288 2026-10-10 | Energy Department Authorizes Strategic Petroleum Reserve Exchange to Address Supply Disr | announced -> issued
+   federalregister:2026-20658 2026-10-08 | Shoshone Irrigation District; Notice of Existing Licensee's Failure To File a Timely Not | filed -> issued
+   federalregister:2026-20577 2026-10-08 | Willis D. Deveny; Notice of Existing Licensee's Failure To File a Timely Notice of Inten | filed -> issued
+   federalregister:2026-19446 2026-09-23 | Pontook Operating Limited Partnership, New Hampshire Department of Environmental Service | issued -> scheduled
+   federalregister:2026-19280 2026-09-21 | Brown Bear II Hydro, Inc.; Notice of Reasonable Period of Time for Water Quality Certifi | filed -> issued
+   federalregister:2026-19279 2026-09-21 | Southern California Edison; Notice of Reasonable Period of Time for Water Quality Certif | filed -> issued
+   federalregister:2026-18990 2026-09-16 | Great Lakes Hydro America, LLC; Notice of Reasonable Period of Time for Water Quality Ce | filed -> issued
+   federalregister:2026-18989 2026-09-16 | Great Lakes Hydro America, LLC; Notice of Reasonable Period of Time for Water Quality Ce | filed -> issued
+   federalregister:2026-18359 2026-09-09 | Green River Power Corporation; Notice of Reasonable Period of Time for Water Quality Cer | filed -> issued
+   federalregister:2026-18038 2026-09-03 | Village of Saranac Lake; Notice of Reasonable Period of Time for Water Quality Certifica | filed -> issued
+   federalregister:2026-17321 2026-08-25 | Power House Systems, LLC; Notice of Reasonable Period of Time for Water Quality Certific | filed -> issued
+   federalregister:2026-17257 2026-08-24 | Bangor-Pacific Hydro Associates; Notice of Reasonable Period of Time for Water Quality C | filed -> issued
+   federalregister:2026-16834 2026-08-18 | Town of Dover-Foxcroft; Notice of Reasonable Period of Time for Water Quality Certificat | filed -> issued
+   federalregister:2026-16326 2026-08-11 | Lyonsdale Associates, LLC; Notice of Reasonable Period of Time for Water Quality Certifi | filed -> issued
+   federalregister:2026-16327 2026-08-11 | Marlow Hydro, LLC; Notice of Reasonable Period of Time for Water Quality Certification A | filed -> issued
+   federalregister:2026-16241 2026-08-10 | Banister Hydro, Inc.; Notice of Reasonable Period of Time for Water Quality Certificatio | filed -> issued
+   federalregister:2026-16064 2026-08-06 | Oglethorpe Power Corporation; Notice of Reasonable Period of Time for Water Quality Cert | filed -> issued
+   federalregister:2026-14702 2026-07-22 | Draft NUREG: Training Review Criteria and Procedures | filed -> issued
+   federalregister:2026-13844 2026-07-09 | Notice of Availability of Draft 2026 National Transmission Needs Study and Request for C | filed -> issued
+   federalregister:2026-13696 2026-07-07 | Lewis Ridge Pumped Storage, LLC; Notice of Reasonable Period of Time for Water Quality C | filed -> issued
+   nrc:18549ea09628 2026-07-02 | NRC Schedules Public Outreach to Discuss Grand Gulf Plant Performance | announced -> scheduled
+   federalregister:2026-12466 2026-06-22 | PacifiCorp; Notice of Reasonable Period of Time for Water Quality Certification Applicat | filed -> issued
+   federalregister:2026-12464 2026-06-22 | City of Spokane; Notice of Scoping Comment Sessions and Environmental Site Review | issued -> scheduled
+   federalregister:2026-12224 2026-06-18 | KEI (Maine) Power Management (III), LLC; Notice of Reasonable Period of Time for Water Q | filed -> issued
+   nrc:35c2596ea61e 2026-06-18 | NRC Schedules Public Outreach to Discuss River Bend Nuclear Power Plant Performance | announced -> scheduled
+   nrc:a018430dfbe1 2026-06-18 | NRC Schedules Public Outreach to Discuss Columbia Generating Station Performance | announced -> scheduled
+   federalregister:2026-12222 2026-06-18 | Hackett Mills Hydro Associates, LLC; Notice of Reasonable Period of Time for Water Quali | filed -> issued
+   federalregister:2026-11535 2026-06-09 | Erie Boulevard Hydropower, L.P.; Errata Notice and Notice of Reasonable Period of Time f | filed -> issued
+   nrc:766e6ea59940 2026-06-05 | NRC Schedules Public Outreach to Discuss Diablo Canyon Power Plant Performance | announced -> scheduled
+   federalregister:2026-11290 2026-06-05 | State of Indiana: NRC Staff Assessment of a Proposed Agreement Between the Nuclear Regul | filed -> issued
+   nrc:636b5e4dbc88 2026-06-02 | NRC Schedules Public Outreach to Discuss Callaway Nuclear Power Plant Performance | announced -> scheduled
+   federalregister:2026-10987 2026-06-02 | EONY Generation Limited; Notice of Reasonable Period of Time for Water Quality Certifica | filed -> issued
+   federalregister:2026-10786 2026-05-29 | Northern States Power Company; Notice of Reasonable Period of Time for Water Quality Cer | filed -> issued
+   federalregister:2026-10702 2026-05-29 | State of Indiana: NRC Staff Assessment of a Proposed Agreement Between the Nuclear Regul | filed -> issued
+   federalregister:2026-10784 2026-05-29 | Northern States Power Company; Notice of Reasonable Period of Time for Water Quality Cer | filed -> issued
+   federalregister:2026-10656 2026-05-29 | Ashuelot River Hydro, Inc.; Notice of Reasonable Period of Time for Water Quality Certif | filed -> issued
+   federalregister:2026-10501 2026-05-27 | Pacific Gas and Electric Company; Notice of Reasonable Period of Time for Water Quality  | filed -> issued
+   federalregister:2026-10500 2026-05-27 | Green Mountain Power Corporation; Notice of Reasonable Period of Time for Water Quality  | filed -> issued
+   federalregister:2026-10323 2026-05-22 | State of Indiana: NRC Staff Assessment of a Proposed Agreement Between the Nuclear Regul | filed -> issued
+   federalregister:2026-10165 2026-05-21 | State of Indiana: NRC Staff Assessment of a Proposed Agreement Between the Nuclear Regul | filed -> effective
+   federalregister:2026-10074 2026-05-20 | Level 3 Probabilistic Risk Assessment Project Documentation (Volume 1) | filed -> issued
+   federalregister:2026-09919 2026-05-18 | R.J. Fortier Hydropower, Inc.; Notice of Reasonable Period of Time for Water Quality Cer | filed -> issued
+   federalregister:2026-09921 2026-05-18 | Virginia Electric and Power Company d/b/a Dominion Energy Virginia, Allegheny Generating | filed -> issued
+   federalregister:2026-09778 2026-05-15 | State of Indiana: NRC Staff Assessment of a Proposed Agreement Between the Nuclear Regul | filed -> issued
+   nrc:f6318b575575 2026-05-14 | NRC Schedules Public Outreach to Discuss South Texas Project Plant Performance | announced -> scheduled
+   nrc:c43dfbda860b 2026-05-14 | NRC Schedules Public Outreach to Discuss Palo Verde Nuclear Power Plant Performance | announced -> scheduled
+   nrc:f3eb00ca2910 2026-05-12 | NRC Schedules Public Outreach to Discuss Waterford Nuclear Power Plant Performance | announced -> scheduled
+   federalregister:2026-09065 2026-05-07 | Wiscons8, LLC; Notice of Reasonable Period of Time for Water Quality Certification Appli | filed -> issued
+   federalregister:2026-08215 2026-04-28 | Duke Energy Carolinas, LLC; Notice of Reasonable Period of Time for Water Quality Certif | filed -> issued
+   federalregister:2026-07446 2026-04-16 | Green Mountain Power Corporation; Notice of Reasonable Period of Time for Water Quality  | filed -> issued
+   nrc:e4a2b4f782e0 2026-04-07 | NRC Schedules Public Outreach to Discuss Comanche Peak Nuclear Power Plant Performance | announced -> scheduled
+   nrc:2ee9377b8c96 2026-04-02 | NRC Schedules Public Outreach to Discuss Arkansas Nuclear One Power Plant Performance | announced -> scheduled
+   federalregister:2026-05888 2026-03-26 | Ohio Power and Light, LLC; Notice of Reasonable Period of Time for Water Quality Certifi | filed -> issued
+   federalregister:2026-04660 2026-03-10 | Pacific Gas & Electric Company; Notice of Reasonable Period of Time for Water Quality Ce | filed -> issued
+   federalregister:2026-03365 2026-02-20 | State of Wyoming: NRC Staff Assessment of a Proposed Amendment to the Agreement Between  | filed -> issued
+   federalregister:2026-03113 2026-02-18 | STS Hydropower, LLC; Charter Township of Van Buren, Michigan; Notice of Reasonable Perio | filed -> issued
+   nrc:5e77aa679aa0 2026-02-13 | NRC Licenses TRISO-X LLC Fuel Fabrication Facility in Tennessee | announced -> issued
+   federalregister:2026-02917 2026-02-13 | State of Wyoming: NRC Staff Assessment of a Proposed Amendment to the Agreement Between  | filed -> issued
+   federalregister:2026-02317 2026-02-06 | State of Wyoming: NRC Staff Assessment of a Proposed Amendment to the Agreement Between  | filed -> issued
+   federalregister:2026-02425 2026-02-06 | Columbia Gas Transmission, LLC; Notice of Cancellation of Public Scoping Session for the | scheduled -> withdrawn
+   federalregister:2026-02071 2026-02-02 | Categorical Exclusion for Advanced Nuclear Reactors | filed -> effective
+   federalregister:2026-01918 2026-01-30 | Forestport Hydro, LLC; Notice of Reasonable Period of Time for Water Quality Certificati | filed -> issued
+   federalregister:2026-01850 2026-01-30 | State of Wyoming: NRC Staff Assessment of a Proposed Amendment to the Agreement Between  | filed -> issued
+   federalregister:2026-01923 2026-01-30 | Nevada Irrigation District: Notice of Reasonable Period of Time for Water Quality Certif | filed -> issued
+   federalregister:2026-01571 2026-01-27 | Call for Information and Nominations for Central California Outer Continental Shelf Oil  | filed -> issued
+   federalregister:2026-01568 2026-01-27 | Call for Information and Nominations for Southern California Outer Continental Shelf Oil | filed -> issued
+   nrc:ec4f32e3368e 2025-12-19 | NRC Schedules Public Workshop on Probabilistic Risk Assessment | announced -> scheduled
+   federalregister:2025-23415 2025-12-19 | Powertech USA, Inc.; Dewey-Burdock In Situ Uranium Recovery Project; Draft Programmatic  | filed -> issued
+   federalregister:2025-21706 2025-12-01 | Current Hydro Project 19, LLC; Notice of Reasonable Period of Time for Water Quality Cer | filed -> issued
+   federalregister:2025-21705 2025-12-01 | Pike Island Hydropower Corporation; Notice of Reasonable Period of Time for Water Qualit | filed -> issued
+   federalregister:2025-20760 2025-11-24 | Notice of Availability of the 11th National Outer Continental Shelf Oil and Gas Leasing  | filed -> issued
+   federalregister:2025-20405 2025-11-20 | Village of Swanton, Vermont; Notice of Reasonable Period of Time for Water Quality Certi | filed -> issued
+   federalregister:2025-19972 2025-11-17 | Town of Wells, New York; Notice of Reasonable Period of Time for Water Quality Certifica | filed -> issued
+   federalregister:2025-19161 2025-10-01 | Eagle Creek Reusens Hydro, LLC; Notice Of Reasonable Period of Time for Water Quality Ce | filed -> issued
+
+== dates: 35 rows change
+   federalregister:2026-20345 2026-10-05 | Tennessee Valley Authority; Clinch River Nuclear Unit 1; Construction Permit and Record  | gained ['effective=2026-09-28'] lost []
+   federalregister:2026-19907 2026-09-29 | Guardian Pipeline, LLC; Notice of Schedule for the Preparation of an Environmental Asses | gained ['decision_due=2027-06-17'] lost []
+   federalregister:2026-18988 2026-09-16 | Black Canyon Hydro, LLC; Notice of Intent To Prepare a Supplemental Environmental Impact | gained ['review_due=2027-01-14', 'review_due=2027-07-16', 'decision_due=2027-10-21'] lost []
+   federalregister:2026-18640 2026-09-14 | The Dam, LLC; Notice of Intent To Prepare an Environmental Assessment | gained ['review_due=2026-12-15'] lost []
+   federalregister:2026-17632 2026-08-28 | Gulf South Pipeline Company, LLC; Notice of Intent To Prepare an Environmental Impact St | gained ['decision_due=2027-12-16'] lost []
+   federalregister:2026-15881 2026-08-05 | PacifiCorp; Notice of Intent To Prepare an Environmental Assessment | gained ['review_due=2026-11-06'] lost []
+   federalregister:2026-15880 2026-08-05 | PacifiCorp; Notice of Intent To Prepare an Environmental Assessment | gained ['review_due=2026-11-06'] lost []
+   federalregister:2026-15541 2026-07-31 | Dominion Energy South Carolina, Inc; Notice of Intent To Prepare an Environmental Assess | gained ['review_due=2026-09-30'] lost []
+   federalregister:2026-15542 2026-07-31 | Town of Dover-Foxcroft; Notice of Intent To Prepare an Environmental Assessment | gained ['review_due=2027-01-08'] lost []
+   federalregister:2026-14591 2026-07-20 | R.J. Fortier Hydropower, Inc.; Notice of Intent To Prepare an Environmental Assessment | gained ['review_due=2026-11-30'] lost []
+   federalregister:2026-13595 2026-07-06 | Public Service Company of Colorado; Notice of Intent To Prepare an Environmental Assessm | gained ['review_due=2026-10-20'] lost []
+   federalregister:2026-12626 2026-06-24 | Erie Boulevard Hydropower L.P.; Notice of Intent To Prepare an Environmental Assessment | gained ['review_due=2026-11-02'] lost []
+   federalregister:2026-12221 2026-06-18 | Wiscons8, LLC; Notice of Intent To Prepare an Environmental Assessment | gained ['review_due=2026-08-28'] lost []
+   federalregister:2026-12334 2026-06-18 | Hawks Nest Hydro, LLC; Notice of Intent To Prepare an Environmental Assessment | gained ['review_due=2026-10-30'] lost []
+   federalregister:2026-11086 2026-06-03 | City of Chignik; Notice of Intent To Prepare an Environmental Assessment | gained ['review_due=2026-08-25'] lost []
+   federalregister:2026-07548 2026-04-17 | Glencoe Mill, LLC; Notice of Intent To Prepare an Environmental Assessment | gained ['review_due=2026-09-14'] lost []
+   federalregister:2026-06884 2026-04-09 | Pacific Gas and Electric Company; Notice of Intent To Prepare an Environmental Assessmen | gained ['review_due=2026-05-29'] lost []
+   federalregister:2026-05067 2026-03-16 | US SFR Owner, LLC; Kemmerer Power Station, Unit 1; Construction Permit and Record of Dec | gained ['effective=2026-03-09'] lost []
+   federalregister:2026-05057 2026-03-16 | White Pine Waterpower, LLC; Notice of Revised Schedule for White Pine Pumped Storage Pro | gained ['decision_due=2028-10-19'] lost []
+   federalregister:2026-04953 2026-03-13 | Black Canyon Hydro, LLC; Notice of Revised Schedule for the Seminoe Pumped Storage Proje | gained ['decision_due=2026-09-17'] lost []
+   federalregister:2026-04551 2026-03-09 | Sugar River Hydro II, LLC; Notice of Revised Schedule for Environmental Assessment | gained ['review_due=2026-07-10'] lost []
+   federalregister:2026-03666 2026-02-24 | PacifiCorp; Notice of Intent To Prepare an Environmental Assessment | gained ['review_due=2026-04-15'] lost []
+   federalregister:2026-03115 2026-02-18 | City of Aspen; Notice of Revised Schedule for Environmental Assessment | gained ['review_due=2026-03-27'] lost []
+   federalregister:2026-02516 2026-02-09 | Northern Illinois Hydropower, LLC; Notice of Intent To Prepare an Environmental Assessme | gained ['review_due=2026-07-14'] lost []
+   federalregister:2026-02035 2026-02-02 | Great River Hydro, LLC; Notice of Intent To Prepare an Environmental Assessment | gained ['review_due=2026-04-10'] lost []
+   federalregister:2026-02064 2026-02-02 | Ohio Power and Light, LLC; Notice Of Schedule for The Final License Order for The Robert | gained ['decision_due=2027-03-18'] lost []
+   federalregister:2026-02034 2026-02-02 | Eugene Water & Electric Board; Notice of Intent To Prepare an Environmental Assessment | gained ['review_due=2026-07-31'] lost []
+   federalregister:2026-00473 2026-01-13 | Dominion Energy South Carolina, Inc.; Notice of Intent To Prepare an Environmental Asses | gained ['review_due=2026-02-06'] lost []
+   federalregister:2026-00020 2026-01-06 | Tennessee Gas Pipeline Company, LLC; Southern Natural Gas Company, LLC; Elba Express Com | gained ['decision_due=2026-07-31'] lost []
+   federalregister:2025-23709 2025-12-23 | Avista Corporation; Notice of Intent To Prepare an Environmental Assessment | gained ['review_due=2026-04-10'] lost []
+   federalregister:2025-22735 2025-12-15 | Georgia Power Company; Notice of Intent To Prepare an Environmental Assessment | gained ['review_due=2026-02-27'] lost []
+   federalregister:2025-22451 2025-12-10 | Tygart LLC; Notice of Intent To Prepare an Environmental Assessment | gained ['review_due=2026-01-09'] lost []
+   federalregister:2025-21708 2025-12-01 | Domtar Paper Company, LLC; Notice of Revised Schedule for Environmental Assessment | gained ['review_due=2025-12-12'] lost []
+   federalregister:2025-20662 2025-11-24 | California Department of Water Resources; Notice of Intent To Prepare an Environmental A | gained ['review_due=2025-12-15'] lost []
+   federalregister:2025-20618 2025-11-21 | Blue Earth County; Notice of Intent To Prepare an Environmental Assessment | gained ['review_due=2026-04-01'] lost []
+
+== next_step_date: 29 rows change
+   federalregister:2026-18640 2026-09-14 | The Dam, LLC; Notice of Intent To Prepare an Environmental Assessment |  -> 2026-12-15
+   federalregister:2026-15881 2026-08-05 | PacifiCorp; Notice of Intent To Prepare an Environmental Assessment |  -> 2026-11-06
+   federalregister:2026-15880 2026-08-05 | PacifiCorp; Notice of Intent To Prepare an Environmental Assessment |  -> 2026-11-06
+   federalregister:2026-15541 2026-07-31 | Dominion Energy South Carolina, Inc; Notice of Intent To Prepare an Environmental Assess |  -> 2026-09-30
+   federalregister:2026-15542 2026-07-31 | Town of Dover-Foxcroft; Notice of Intent To Prepare an Environmental Assessment |  -> 2027-01-08
+   federalregister:2026-14591 2026-07-20 | R.J. Fortier Hydropower, Inc.; Notice of Intent To Prepare an Environmental Assessment |  -> 2026-11-30
+   federalregister:2026-13595 2026-07-06 | Public Service Company of Colorado; Notice of Intent To Prepare an Environmental Assessm |  -> 2026-10-20
+   federalregister:2026-12626 2026-06-24 | Erie Boulevard Hydropower L.P.; Notice of Intent To Prepare an Environmental Assessment |  -> 2026-11-02
+   federalregister:2026-12221 2026-06-18 | Wiscons8, LLC; Notice of Intent To Prepare an Environmental Assessment |  -> 2026-08-28
+   federalregister:2026-12334 2026-06-18 | Hawks Nest Hydro, LLC; Notice of Intent To Prepare an Environmental Assessment |  -> 2026-10-30
+   federalregister:2026-11086 2026-06-03 | City of Chignik; Notice of Intent To Prepare an Environmental Assessment |  -> 2026-08-25
+   federalregister:2026-07548 2026-04-17 | Glencoe Mill, LLC; Notice of Intent To Prepare an Environmental Assessment |  -> 2026-09-14
+   federalregister:2026-06884 2026-04-09 | Pacific Gas and Electric Company; Notice of Intent To Prepare an Environmental Assessmen |  -> 2026-05-29
+   federalregister:2026-05057 2026-03-16 | White Pine Waterpower, LLC; Notice of Revised Schedule for White Pine Pumped Storage Pro |  -> 2028-10-19
+   federalregister:2026-04551 2026-03-09 | Sugar River Hydro II, LLC; Notice of Revised Schedule for Environmental Assessment |  -> 2026-07-10
+   federalregister:2026-03666 2026-02-24 | PacifiCorp; Notice of Intent To Prepare an Environmental Assessment |  -> 2026-04-15
+   federalregister:2026-03115 2026-02-18 | City of Aspen; Notice of Revised Schedule for Environmental Assessment |  -> 2026-03-27
+   federalregister:2026-02516 2026-02-09 | Northern Illinois Hydropower, LLC; Notice of Intent To Prepare an Environmental Assessme |  -> 2026-07-14
+   federalregister:2026-02035 2026-02-02 | Great River Hydro, LLC; Notice of Intent To Prepare an Environmental Assessment |  -> 2026-04-10
+   federalregister:2026-02064 2026-02-02 | Ohio Power and Light, LLC; Notice Of Schedule for The Final License Order for The Robert |  -> 2027-03-18
+   federalregister:2026-02034 2026-02-02 | Eugene Water & Electric Board; Notice of Intent To Prepare an Environmental Assessment |  -> 2026-07-31
+   federalregister:2026-00473 2026-01-13 | Dominion Energy South Carolina, Inc.; Notice of Intent To Prepare an Environmental Asses |  -> 2026-02-06
+   federalregister:2026-00020 2026-01-06 | Tennessee Gas Pipeline Company, LLC; Southern Natural Gas Company, LLC; Elba Express Com |  -> 2026-07-31
+   federalregister:2025-23709 2025-12-23 | Avista Corporation; Notice of Intent To Prepare an Environmental Assessment |  -> 2026-04-10
+   federalregister:2025-22735 2025-12-15 | Georgia Power Company; Notice of Intent To Prepare an Environmental Assessment |  -> 2026-02-27
+   federalregister:2025-22451 2025-12-10 | Tygart LLC; Notice of Intent To Prepare an Environmental Assessment |  -> 2026-01-09
+   federalregister:2025-21708 2025-12-01 | Domtar Paper Company, LLC; Notice of Revised Schedule for Environmental Assessment |  -> 2025-12-12
+   federalregister:2025-20662 2025-11-24 | California Department of Water Resources; Notice of Intent To Prepare an Environmental A |  -> 2025-12-15
+   federalregister:2025-20618 2025-11-21 | Blue Earth County; Notice of Intent To Prepare an Environmental Assessment |  -> 2026-04-01
+
+== figure_value: 1 rows change
+   federalregister:2026-19907 2026-09-29 | Guardian Pipeline, LLC; Notice of Schedule for the Preparation of an Environmental Asses |  -> 536903
+
+== docket_ids: 39 rows change
+   federalregister:2026-25366 2026-12-14 | Virginia Electric and Power Company (Doing Business as Dominion Energy Virginia); North  | 52-008;CEQ ID: EISX-429-00-000-1796644098;NRC-2008-0476 -> 52-008;NRC-2008-0476
+   federalregister:2026-25069 2026-12-10 | Establishment of Atomic Safety and Licensing Board; Daniel Billings | 55-78205-SP;ASLBP NO. 27-998-01-SP-BD01 -> 55-78205-SP;27-998-01-SP-BD01
+   federalregister:2026-24852 2026-12-08 | NorthStar Vallecitos LLC; License Amendment Request for the Vallecitos Nuclear Center; H | 50-0183;50-0070;CEQ ID. EAXX-429-00-000-1784705117;NRC-2026- -> 50-0183;50-0070;NRC-2026-5512
+   federalregister:2026-24582 2026-12-04 | Homestake Mining Company of California; Establishment of Atomic Safety and Licensing Boa | 40-8903-LA-2;ASLBP NO. 27-997-01-LA-BD01 -> 40-8903-LA-2;27-997-01-LA-BD01
+   federalregister:2026-24536 2026-12-03 | Notice of Atomic Safety and Licensing Board Reconstitution: Powertech (USA) Inc. (Dewey- | 40-9075-LR;ASLBP NO. 25-987-01-LR-BD01 -> 40-9075-LR;25-987-01-LR-BD01
+   federalregister:2026-24274 2026-11-30 | Application for Renewal of Authorization To Export Electric Energy; SociVolta, Inc. | OE EA-433-B -> EA-433-B
+   federalregister:2026-24275 2026-11-30 | Application for Renewal of Authorization To Export Electric Energy; Trafigura Trading LL | OE EA-491-A -> EA-491-A
+   federalregister:2026-24272 2026-11-30 | Application for Renewal of Authorization to Export Electric Energy; SociVolta, Inc. | OE EA-493-A -> EA-493-A
+   federalregister:2026-24273 2026-11-30 | Application To Amend Authorization To Export Electric Energy; Hill County Electric Coope | OE EA-118-A -> EA-118-A
+   federalregister:2026-24276 2026-11-30 | Application for Renewal of Authorization To Export Electric Energy; Trafigura Trading LL | OE EA-490-A -> EA-490-A
+   federalregister:2026-24019 2026-11-25 | Orano Enrichment USA, LLC; Uranium Enrichment Facility; Draft Environmental Impact State | 70-7038;CEQ ID EISX-429-00-000-1770360643;NRC-2026-2906 -> 70-7038;NRC-2026-2906
+   federalregister:2026-22796 2026-11-09 | Application for Authorization To Export Electric Energy; KPT Energy LLC | OE EA-532 -> EA-532
+   federalregister:2026-22476 2026-11-04 | Application for Renewal of Authorization To Export Electric Energy; Tenaska Power Servic | OE EA-243-E -> EA-243-E
+   federalregister:2026-22475 2026-11-04 | Application for Renewal of Authorization To Export Electric Energy; Heartland Generation | OE EA-492-A -> EA-492-A
+   federalregister:2026-22466 2026-11-04 | Application for RENEWAL of Authorization To Export Electric Energy; Tenaska Power Servic | OE EA-431-B -> EA-431-B
+   federalregister:2026-21996 2026-10-28 | Global Laser Enrichment, LLC; Paducah Laser Enrichment Facility; Final Environmental Imp | 70-7033;CEQ ID EISX-429-00-000-1754990851;NRC-2025-1007 -> 70-7033;NRC-2025-1007
+   federalregister:2026-21587 2026-10-22 | Issuance of Multiple Exemptions | 50-317;50-318;72-08;50-461;72-1046;50-352;50-353;72-65;50-27 -> 50-317;50-318;72-08;50-461;72-1046;50-352;50-353;72-65;50-27
+   federalregister:2026-21424 2026-10-20 | Application for Authorization To Export Electric Energy; Clear Power LLC | OE EA-531 -> EA-531
+   federalregister:2026-19294 2026-09-22 | Establishment of Atomic Safety and Licensing Board | 50-619-CP ASLBP NO. 26-996-01-CP-BD01 -> 50-619-CP 26-996-01-CP-BD01
+   federalregister:2026-15962 2026-08-06 | NuFuels, Inc.; Establishment of Atomic Safety and Licensing Board | 40-8968-LR;ASLBP NO. 26-995-01-MLR-BD01 -> 40-8968-LR;26-995-01-MLR-BD01
+   federalregister:2026-14653 2026-07-21 | DISA Technologies, Inc.; Environmental Assessment and Finding of No Significant Impact | 40-38417;CEQ ID EAXX-429-00-000-1784130326;NRC-2026-3499 -> 40-38417;NRC-2026-3499
+   federalregister:2026-13004 2026-06-29 | NextEra Energy Duane Arnold, LLC; Establishment of Atomic Safety and Licensing Board | 50-331-LA;ASLBP NO. 26-994-02-LA-BD01 -> 50-331-LA;26-994-02-LA-BD01
+   federalregister:2026-12093 2026-06-16 | Application for Renewal of Authorization To Export Electric Energy; Mercuria Commodities | OE EA-488-A -> EA-488-A
+   federalregister:2026-10374 2026-05-26 | Louisiana Energy Services, LLC, dba Urenco USA; National Enrichment Facility; Revised En | 70-3103;CEQ ID EAXX-429-00-000-1775693431;NRC-2026-1156 -> 70-3103;NRC-2026-1156
+   federalregister:2026-09949 2026-05-19 | Global Laser Enrichment, LLC; Establishment of Atomic Safety and Licensing Board | M70-7033-ML;ASLBP NO. 26-992-01-ML-BD02 -> M70-7033-ML;26-992-01-ML-BD02
+   federalregister:2026-09763 2026-05-15 | Constellation Energy Generation, LLC; Establishment of Atomic Safety and Licensing Board | 50-289-LA;ASLBP NO. 26-993-01-LA-BD01 -> 50-289-LA;26-993-01-LA-BD01
+   federalregister:2026-09553 2026-05-13 | Global Laser Enrichment, LLC; Establishment of Atomic Safety and Licensing Board | 70-7033-ML ASLBP NO. 26-992-01-ML-BD01 -> 70-7033-ML 26-992-01-ML-BD01
+   federalregister:2026-07742 2026-04-21 | Duke Energy Carolinas, LLC; Catawba Nuclear Station, Units 1 and 2; Independent Spent Fu | 72-1031;50-413;50-414;CEQ ID: EAXX-429-00-000-1775697562;NRC -> 72-1031;50-413;50-414;NRC-2026-1486
+   federalregister:2026-07701 2026-04-21 | Constellation Energy Generation, LLC; Braidwood Station, Units 1 and 2, Byron Station, U | STN 50-456;STN 50-457;72-73;STN 50-454;STN 50-455;72-68;50-3 -> STN 50-456;STN 50-457;72-73;STN 50-454;STN 50-455;72-68;50-3
+   federalregister:2026-07319 2026-04-15 | Louisiana Energy Services, LLC, dba Urenco USA; National Enrichment Facility; Environmen | 70-3103;CEQ ID EAXX-429-00-000-1775693431;NRC-2026-1156 -> 70-3103;NRC-2026-1156
+   federalregister:2026-05955 2026-03-27 | Global Laser Enrichment, LLC; Paducah Laser Enrichment Facility; Draft Environmental Imp | 70-7033;CEQ ID EISX-429-00-000-1754990851;NRC-2025-1007 -> 70-7033;NRC-2025-1007
+   federalregister:2026-05612 2026-03-23 | Application for Renewal of Authorization To Export Electric Energy; Mercuria Energy Amer | OE EA-487-A -> EA-487-A
+   federalregister:2026-05611 2026-03-23 | Application for Authorization To Export Electric Energy; DMG Blockchain Solutions Inc. | OE EA-530 -> EA-530
+   federalregister:2026-05621 2026-03-23 | Application for Renewal of Authorization To Export Electric Energy; MAG Energy Solutions | OE EA-306-D -> EA-306-D
+   federalregister:2026-05608 2026-03-23 | Application for Renewal of Authorization To Export Electric Energy; TransAlta Energy Mar | OE EA-216-F -> EA-216-F
+   federalregister:2026-05622 2026-03-23 | Application for Renewal of Authorization To Export Electric Energy; Rainbow Energy Marke | OE EA-375-C -> EA-375-C
+   federalregister:2026-05610 2026-03-23 | Application for Authorization To Export Electric Energy; GB II New York LLC | OE EA-529 -> EA-529
+   federalregister:2026-05609 2026-03-23 | Application for Authorization To Export Electric Energy; Oswego Harbor Power LLC | OE EA-528 -> EA-528
+   federalregister:2026-03415 2026-02-20 | Atomic Safety and Licensing Board Panel; Before Administrative Judges: Stefan R. Wolfe,  | 50-614-CP;ASLBP NO. 25-991-01-CP-BD01 -> 50-614-CP;25-991-01-CP-BD01
+
+====================================================================================================
+3. datacenter facilities: the word rules on the 60 sampled rows, the 121 one-story rows and the 32 rows of 12 and 13 November
+command: runs/c910/trial_facilities_wordrules.py <main copy>   (the reader's runs/c910/facilities_wordrules.py, session 23003)
+====================================================================================================
+modules: warehouse/datacenters/extract.py and warehouse/datacenters/facility_fields.py of the worktree erw-c910-extraction
+the permitted pattern: \bapprov(?:ed|es)\b|\bpermitted\b|\bgranted\b|\brezon\w*|\bcleared (?:by|for|to)\b
+## part 1: the 60 sampled rows, a stored field empty and what the word rule reads
+G005 F005 n_stories=1 country: 'Spain' from 'in Zaragoza, Spain'
+G006 F006 n_stories=1 country: 'Saudi Arabia' from 'in Saudi Arabia'
+G007 F007 n_stories=1 country: 'France' from 'in Roubaix, France'
+G010 F010 n_stories=1 state: 'IN' from 'Indiana'
+G013 F013 n_stories=1 country: 'Australia' from 'in Sydney, Australia'
+G017 F017 n_stories=1 country: 'United States' from 'enter US market'
+G018 F018 n_stories=1 status: 'under_construction' from 'due to be delivered'
+G020 F020 n_stories=1 country: 'Australia' from 'in Queensland, Australia'
+G023 F023 n_stories=1 country: 'Japan' from 'in Japan'
+G025 F025 n_stories=1 country: 'South Korea' from 'in Incheon, South Korea'
+G026 F026 n_stories=1 country: 'Japan' from 'in Inzai, Japan'
+G032 F032 n_stories=1 power_source: 'generator fleet' from 'behind_the_meter_gas'
+G033 F033 n_stories=1 country: 'France' from 'in Saint-Omer, France'
+G035 F035 n_stories=2 country: 'Japan' from 'in Japan'
+G038 F038 n_stories=1 country: 'Australia' from 'in Sydney, Australia'
+G040 F040 n_stories=4 country: 'France' from 'in France'
+G041 F041 n_stories=1 country: 'India' from 'India data center'
+G041 F041 n_stories=1 status: 'under_construction' from 'on track to go live'
+G042 F042 n_stories=1 country: 'Chile' from 'Chile data center'
+G044 F044 n_stories=1 country: 'Norway' from 'Norway'
+G046 F046 n_stories=2 state: 'TX' from 'Texas'
+G050 F050 n_stories=1 country: 'Brazil' from 'in Brazil'
+G054 F054 n_stories=1 country: 'Japan' from 'in Japan'
+G055 F055 n_stories=1 state: 'CA' from 'California'
+G056 F056 n_stories=4 country: 'Mexico' from 'in Mexico'
+rows a rule would fill, by field: {'country': 19, 'state': 3, 'status': 2, 'power_source': 1}
+of them rows with one story: {'country': 16, 'state': 2, 'status': 2, 'power_source': 1}
+
+## part 3: the whole table, rows of fields_version upgraded with one story that no other row holds
+rows of fields_version upgraded 163; of them with one story no other row holds 121
+of those, rows with the field empty: {'country': 89, 'state': 89, 'status': 58, 'power_source': 111}
+of those, rows a word rule would fill: {'country': 33, 'state': 5, 'status': 5, 'power_source': 1}
+
+## part 2: rows extracted after 6 November, the stored status against the word rule
+X01 datacenter:ccee36dbcff2c052 stored=under_construction evidence_rule=under_construction:'breaks ground' cluster_rule=-:''
+X02 datacenter:7e462145c3a432bd stored=applied evidence_rule=applied:'files' cluster_rule=-:''
+X03 datacenter:a75de68773052d1d stored=- evidence_rule=-:'' cluster_rule=-:''
+X04 datacenter:af78bcc4b4dab67b stored=applied evidence_rule=applied:'files' cluster_rule=applied:'files'
+X05 datacenter:09a9756452f88df8 stored=announced evidence_rule=-:'' cluster_rule=-:''
+X06 datacenter:6c646a4899168a52 stored=announced evidence_rule=announced:'proposed' cluster_rule=announced:'proposed'
+X07 datacenter:b3b53e1b2c5a5bda stored=- evidence_rule=-:'' cluster_rule=-:''
+X08 datacenter:8f4e8707dfaf4c65 stored=- evidence_rule=-:'' cluster_rule=-:''
+X09 datacenter:5718597a7424d507 stored=under_construction evidence_rule=under_construction:'breaks ground' cluster_rule=under_construction:'breaks ground'
+X10 datacenter:158a9443dc85bc55 stored=announced evidence_rule=-:'' cluster_rule=-:''
+X11 datacenter:8c47599d9b3da79d stored=announced evidence_rule=announced:'proposed' cluster_rule=announced:'proposed'
+X12 datacenter:5de57afe9f05d140 stored=announced evidence_rule=-:'' cluster_rule=-:''
+X13 datacenter:c50390d1dfa39337 stored=cancelled evidence_rule=cancelled:'cancels' cluster_rule=cancelled:'cancels'
+X14 datacenter:a52da935acb03d88 stored=announced evidence_rule=-:'' cluster_rule=announced:'plan'
+X15 datacenter:0b769e9a81932dac stored=- evidence_rule=-:'' cluster_rule=-:''
+X16 datacenter:60a8ada26e0bc7a1 stored=announced evidence_rule=announced:'plans' cluster_rule=announced:'plans'
+X17 datacenter:a8782d169cef8b82 stored=- evidence_rule=-:'' cluster_rule=-:''
+X18 datacenter:e92a5fd4db9f390e stored=- evidence_rule=-:'' cluster_rule=-:''
+X19 datacenter:0819e443d8f14717 stored=announced evidence_rule=announced:'proposed' cluster_rule=announced:'proposed'
+X20 datacenter:3da0c7c28bb87ac8 stored=- evidence_rule=-:'' cluster_rule=-:''
+X21 datacenter:b64442470e251a3f stored=announced evidence_rule=announced:'proposed' cluster_rule=announced:'proposed'
+X22 datacenter:a6ae8c637ad9600f stored=announced evidence_rule=-:'' cluster_rule=-:''
+X23 datacenter:5fa577156ff74bfd stored=announced evidence_rule=-:'' cluster_rule=announced:'plans'
+X24 datacenter:a29116db91bad1d0 stored=applied evidence_rule=applied:'applies' cluster_rule=applied:'applies'
+X25 datacenter:e644c77d877867f6 stored=- evidence_rule=-:'' cluster_rule=-:''
+X26 datacenter:4cc80167685768a4 stored=announced evidence_rule=announced:'unveils' cluster_rule=announced:'unveils'
+X27 datacenter:a198fd475558e5de stored=announced evidence_rule=-:'' cluster_rule=-:''
+X28 datacenter:5c415c862407088a stored=operating evidence_rule=-:'' cluster_rule=-:''
+X29 datacenter:9af90d03d8a02efc stored=permitted evidence_rule=-:'' cluster_rule=-:''
+X30 datacenter:69cee9528d31f5dd stored=announced evidence_rule=announced:'plans' cluster_rule=announced:'plans'
+X31 datacenter:5a8005f687c3a2f0 stored=announced evidence_rule=announced:'plans' cluster_rule=announced:'plans'
+X32 datacenter:ce0c49454d5968bc stored=- evidence_rule=-:'' cluster_rule=-:''
+rows of part 2: 32
+of them, the evidence gives no status and the cluster's words give the stored one: 2 ["X14 announced:'plan'", "X23 announced:'plans'"]
+of them, stored permitted: ['X29']
+
