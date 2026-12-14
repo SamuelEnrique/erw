@@ -1,14 +1,9 @@
 card: How many tons of CO2 would a flat 300 MW load have caused in 2025 at ERCOT's average hourly rate, against SPP's and CAISO's?
-grids kept by the card: ['CAISO', 'ERCOT'] | window 2025-01-01T00:00:00Z to 2026-01-01T00:00:00Z | MW 300.0
+grids kept by the card: ['CAISO', 'ERCOT'] | window 2025-01-01T00:00:00Z to 2026-01-01T00:00:00Z | MW 300.0 | dollars False | tons True
 hours: by hand 8518 | card 8518 | MATCH
-caiso_usd: by hand 89,651,536.5915 | card 89,651,536.5600 | MATCH
 caiso_t: by hand 484,366.2720 | card 484,366.2720 | MATCH
-caiso_usd_mwh: by hand 35.0832 | card 35.0832 | MATCH
 caiso_kg_mwh: by hand 189.5462 | card 189.5462 | MATCH
-ercot_usd: by hand 85,226,058.0000 | card 85,226,058.0000 | MATCH
 ercot_t: by hand 805,511.8142 | card 805,511.8140 | MATCH
-ercot_usd_mwh: by hand 33.3514 | card 33.3514 | MATCH
 ercot_kg_mwh: by hand 315.2195 | card 315.2195 | MATCH
-usd_apart: by hand 4,425,478.5915 | card 4,425,478.5600 | MATCH
 t_apart: by hand 321,145.5422 | card 321,145.5420 | MATCH
-ALL MATCH
+6 figures; ALL MATCH

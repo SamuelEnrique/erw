@@ -137,6 +137,31 @@ class TheNumbers(General):
             self.assertAlmostEqual(card["numbers"]["ercot_t"], 300 * 400 * 8660 / 1000, places=3)
             self.assertTrue(card["reproduced"]["python_all_matched"])
 
+    def test_only_the_dollars_when_only_dollars_are_asked_and_no_rate_is_needed(self):
+        with tempfile.TemporaryDirectory() as d, tempfile.TemporaryDirectory() as out:
+            tables(d, swpp_rate_hours=10, ciso_lacks=5000)                  # hardly any rate held: the dollars do not need one
+            card = engine.answer(f"What would a flat 100 MW load have paid for energy at day-ahead prices in {YEAR} in ERCOT, against SPP and against CAISO?",
+                                 in_dir=d, out_dir=out, checks=True, log=lambda *a: None)
+            self.assertEqual(card["id"], "flat_load_dollars_tons", card.get("refusal"))
+            n = card["numbers"]
+            self.assertEqual((n["grids"], n["hours"]), (3, 8760))
+            self.assertAlmostEqual(n["spp_usd"], 100 * 12 * 8760, places=2)
+            self.assertFalse([k for k in n if k.endswith("_t") or k.endswith("_kg_mwh") or "co2" in k], n)
+            self.assertNotIn("CO2", card["subtitle"])
+            self.assertEqual([x["table"] for x in card["table_lines"] if x["table"] == "carbon_intensity_hourly"], [])
+            self.assertTrue(card["reproduced"]["python_all_matched"], card["reproduced"])
+
+    def test_only_the_tons_when_only_tons_are_asked(self):
+        with tempfile.TemporaryDirectory() as d, tempfile.TemporaryDirectory() as out:
+            tables(d)
+            card = engine.answer(f"How many tons of CO2 would a flat 300 MW load have caused in {YEAR} at ERCOT's average hourly rate, against CAISO's?",
+                                 in_dir=d, out_dir=out, checks=True, log=lambda *a: None)
+            n = card["numbers"]
+            self.assertFalse([k for k in n if "usd" in k or "cost" in k], n)
+            self.assertAlmostEqual(n["t_apart"], 300 * (400 - 200) * 8660 / 1000, places=3)
+            self.assertEqual((n["lowest_co2_grid"], n["highest_co2_grid"]), ("CAISO", "ERCOT"))
+            self.assertTrue(card["reproduced"]["python_all_matched"], card["reproduced"])
+
     def test_three_grids_when_all_hold_enough(self):
         with tempfile.TemporaryDirectory() as d, tempfile.TemporaryDirectory() as out:
             tables(d, swpp_rate_hours=8760)

@@ -1,0 +1,59 @@
+# Energy Research Warehouse (ERW): Research, A FLAT LOAD ON EACH GRID: DOLLARS AND TONS OF CO2
+# The question as typed: A 300 MW baseload load in Texas or California in 2025: the day-ahead cost and the carbon?
+# Computed 2026-12-14T12:09:44Z by warehouse/analysis/research/q_flat_load_dollars_tons.py; method /data/methods/research_typed_questions on the ERW site
+# Table ercot_all_hub_prices_history: publisher ERCOT; license public; read 2026-09-26
+# Table iso_hub_prices_history: publisher CAISO; SPP; license public for the rows read (CAISO, SPP); the table also holds ISO-NE, MISO, NYISO under a license the ERW does not have, not read here; read 2026-10-19
+# Table iso_dam_hub_prices: publisher CAISO; ERCOT; SPP; license public for the rows read (CAISO, ERCOT, SPP); the table also holds MISO under a license the ERW does not have, not read here; read 2026-12-13
+# Table carbon_intensity_hourly: publisher EIA; license public; read 2026-12-04
+# Rows read: iso_hub_prices_history: only the rows of CAISO, SPP are read; ISO-NE, MISO, NYISO are held and not read
+# Rows read: iso_dam_hub_prices: only the rows of CAISO, ERCOT, SPP are read; MISO are held and not read
+# Each row names its table and the day its figures were read (the retrieved_at of the rows behind it).
+grid,measure,month,mw,hours,hours_in_month,sum,unit,table,tables,read
+ERCOT,price,2025-01,300.0,744,744,22629.49,USD per MWh summed over the hours,ercot_all_hub_prices_history,ercot_all_hub_prices_history 8760 hub-hours,2026-09-26T00:35:55Z
+ERCOT,co2,2025-01,300.0,744,744,263058.5121,kg CO2 per MWh summed over the hours,carbon_intensity_hourly,carbon_intensity_hourly eia930:ERCO intensity_demand,2026-09-30T00:30:58Z
+ERCOT,price,2025-02,300.0,672,672,22075.7,USD per MWh summed over the hours,ercot_all_hub_prices_history,ercot_all_hub_prices_history 8760 hub-hours,2026-09-26T00:35:55Z
+ERCOT,co2,2025-02,300.0,672,672,212074.0489,kg CO2 per MWh summed over the hours,carbon_intensity_hourly,carbon_intensity_hourly eia930:ERCO intensity_demand,2026-09-30T00:30:58Z
+ERCOT,price,2025-03,300.0,672,744,19750.25,USD per MWh summed over the hours,ercot_all_hub_prices_history,ercot_all_hub_prices_history 8760 hub-hours,2026-09-26T00:35:55Z
+ERCOT,co2,2025-03,300.0,672,744,170454.2979,kg CO2 per MWh summed over the hours,carbon_intensity_hourly,carbon_intensity_hourly eia930:ERCO intensity_demand,2026-09-30T00:30:58Z
+ERCOT,price,2025-04,300.0,720,720,22729.33,USD per MWh summed over the hours,ercot_all_hub_prices_history,ercot_all_hub_prices_history 8760 hub-hours,2026-09-26T00:35:55Z
+ERCOT,co2,2025-04,300.0,720,720,188759.5247,kg CO2 per MWh summed over the hours,carbon_intensity_hourly,carbon_intensity_hourly eia930:ERCO intensity_demand,2026-09-30T00:30:58Z
+ERCOT,price,2025-05,300.0,744,744,26770.04,USD per MWh summed over the hours,ercot_all_hub_prices_history,ercot_all_hub_prices_history 8760 hub-hours,2026-09-26T00:35:55Z
+ERCOT,co2,2025-05,300.0,744,744,228627.2512,kg CO2 per MWh summed over the hours,carbon_intensity_hourly,carbon_intensity_hourly eia930:ERCO intensity_demand,2026-09-30T00:30:58Z
+ERCOT,price,2025-06,300.0,720,720,22593.74,USD per MWh summed over the hours,ercot_all_hub_prices_history,ercot_all_hub_prices_history 8760 hub-hours,2026-09-26T00:35:55Z
+ERCOT,co2,2025-06,300.0,720,720,223405.4223,kg CO2 per MWh summed over the hours,carbon_intensity_hourly,carbon_intensity_hourly eia930:ERCO intensity_demand,2026-09-30T00:30:58Z
+ERCOT,price,2025-07,300.0,743,744,26220.05,USD per MWh summed over the hours,ercot_all_hub_prices_history,ercot_all_hub_prices_history 8760 hub-hours,2026-09-26T00:35:55Z
+ERCOT,co2,2025-07,300.0,743,744,248910.4753,kg CO2 per MWh summed over the hours,carbon_intensity_hourly,carbon_intensity_hourly eia930:ERCO intensity_demand,2026-09-30T00:30:58Z
+ERCOT,price,2025-08,300.0,744,744,30271.44,USD per MWh summed over the hours,ercot_all_hub_prices_history,ercot_all_hub_prices_history 8760 hub-hours,2026-09-26T00:35:55Z
+ERCOT,co2,2025-08,300.0,744,744,265355.2951,kg CO2 per MWh summed over the hours,carbon_intensity_hourly,carbon_intensity_hourly eia930:ERCO intensity_demand,2026-09-30T00:30:58Z
+ERCOT,price,2025-09,300.0,720,720,22810.5,USD per MWh summed over the hours,ercot_all_hub_prices_history,ercot_all_hub_prices_history 8760 hub-hours,2026-09-26T00:35:55Z
+ERCOT,co2,2025-09,300.0,720,720,255132.2541,kg CO2 per MWh summed over the hours,carbon_intensity_hourly,carbon_intensity_hourly eia930:ERCO intensity_demand,2026-09-30T00:30:58Z
+ERCOT,price,2025-10,300.0,719,744,24053.21,USD per MWh summed over the hours,ercot_all_hub_prices_history,ercot_all_hub_prices_history 8760 hub-hours,2026-09-26T00:35:55Z
+ERCOT,co2,2025-10,300.0,719,744,238082.4734,kg CO2 per MWh summed over the hours,carbon_intensity_hourly,carbon_intensity_hourly eia930:ERCO intensity_demand,2026-09-30T00:30:58Z
+ERCOT,price,2025-11,300.0,673,720,23579.4,USD per MWh summed over the hours,ercot_all_hub_prices_history,ercot_all_hub_prices_history 8760 hub-hours,2026-09-26T00:35:55Z
+ERCOT,co2,2025-11,300.0,673,720,198196.425,kg CO2 per MWh summed over the hours,carbon_intensity_hourly,carbon_intensity_hourly eia930:ERCO intensity_demand,2026-09-30T00:30:58Z
+ERCOT,price,2025-12,300.0,647,744,20603.71,USD per MWh summed over the hours,ercot_all_hub_prices_history,ercot_all_hub_prices_history 8760 hub-hours,2026-09-26T00:35:55Z
+ERCOT,co2,2025-12,300.0,647,744,192983.4007,kg CO2 per MWh summed over the hours,carbon_intensity_hourly,carbon_intensity_hourly eia930:ERCO intensity_demand,2026-09-30T00:30:58Z
+CAISO,price,2025-01,300.0,744,744,33362.5794,USD per MWh summed over the hours,iso_hub_prices_history,iso_hub_prices_history 17520 hub-hours,2026-10-19T22:53:53Z
+CAISO,co2,2025-01,300.0,744,744,166940.1369,kg CO2 per MWh summed over the hours,carbon_intensity_hourly,carbon_intensity_hourly eia930:CISO intensity_demand,2026-12-04T14:53:22Z
+CAISO,price,2025-02,300.0,672,672,24760.9,USD per MWh summed over the hours,iso_hub_prices_history,iso_hub_prices_history 17520 hub-hours,2026-10-19T22:53:53Z
+CAISO,co2,2025-02,300.0,672,672,132380.2538,kg CO2 per MWh summed over the hours,carbon_intensity_hourly,carbon_intensity_hourly eia930:CISO intensity_demand,2026-12-04T14:53:22Z
+CAISO,price,2025-03,300.0,672,744,18854.9967,USD per MWh summed over the hours,iso_hub_prices_history,iso_hub_prices_history 17520 hub-hours,2026-10-19T22:53:53Z
+CAISO,co2,2025-03,300.0,672,744,107961.3383,kg CO2 per MWh summed over the hours,carbon_intensity_hourly,carbon_intensity_hourly eia930:CISO intensity_demand,2026-12-04T14:53:22Z
+CAISO,price,2025-04,300.0,720,720,14216.7642,USD per MWh summed over the hours,iso_hub_prices_history,iso_hub_prices_history 17520 hub-hours,2026-10-19T22:53:53Z
+CAISO,co2,2025-04,300.0,720,720,105665.18,kg CO2 per MWh summed over the hours,carbon_intensity_hourly,carbon_intensity_hourly eia930:CISO intensity_demand,2026-12-04T14:53:22Z
+CAISO,price,2025-05,300.0,744,744,17861.3413,USD per MWh summed over the hours,iso_hub_prices_history,iso_hub_prices_history 17520 hub-hours,2026-10-19T22:53:53Z
+CAISO,co2,2025-05,300.0,744,744,113242.2958,kg CO2 per MWh summed over the hours,carbon_intensity_hourly,carbon_intensity_hourly eia930:CISO intensity_demand,2026-12-04T14:53:22Z
+CAISO,price,2025-06,300.0,720,720,21377.8375,USD per MWh summed over the hours,iso_hub_prices_history,iso_hub_prices_history 17520 hub-hours,2026-10-19T22:53:53Z
+CAISO,co2,2025-06,300.0,720,720,113004.6696,kg CO2 per MWh summed over the hours,carbon_intensity_hourly,carbon_intensity_hourly eia930:CISO intensity_demand,2026-12-04T14:53:22Z
+CAISO,price,2025-07,300.0,743,744,27344.1686,USD per MWh summed over the hours,iso_hub_prices_history,iso_hub_prices_history 17520 hub-hours,2026-10-19T22:53:53Z
+CAISO,co2,2025-07,300.0,743,744,128022.0423,kg CO2 per MWh summed over the hours,carbon_intensity_hourly,carbon_intensity_hourly eia930:CISO intensity_demand,2026-12-04T14:53:22Z
+CAISO,price,2025-08,300.0,744,744,29597.1842,USD per MWh summed over the hours,iso_hub_prices_history,iso_hub_prices_history 17520 hub-hours,2026-10-19T22:53:53Z
+CAISO,co2,2025-08,300.0,744,744,153470.1671,kg CO2 per MWh summed over the hours,carbon_intensity_hourly,carbon_intensity_hourly eia930:CISO intensity_demand,2026-12-04T14:53:22Z
+CAISO,price,2025-09,300.0,720,720,30636.2293,USD per MWh summed over the hours,iso_hub_prices_history,iso_hub_prices_history 17520 hub-hours,2026-10-19T22:53:53Z
+CAISO,co2,2025-09,300.0,720,720,156014.7082,kg CO2 per MWh summed over the hours,carbon_intensity_hourly,carbon_intensity_hourly eia930:CISO intensity_demand,2026-12-04T14:53:22Z
+CAISO,price,2025-10,300.0,719,744,26342.4939,USD per MWh summed over the hours,iso_hub_prices_history,iso_hub_prices_history 17520 hub-hours,2026-10-19T22:53:53Z
+CAISO,co2,2025-10,300.0,719,744,159996.7394,kg CO2 per MWh summed over the hours,carbon_intensity_hourly,carbon_intensity_hourly eia930:CISO intensity_demand,2026-12-04T14:53:22Z
+CAISO,price,2025-11,300.0,673,720,30531.5976,USD per MWh summed over the hours,iso_hub_prices_history,iso_hub_prices_history 17520 hub-hours,2026-10-19T22:53:53Z
+CAISO,co2,2025-11,300.0,673,720,162001.1166,kg CO2 per MWh summed over the hours,carbon_intensity_hourly,carbon_intensity_hourly eia930:CISO intensity_demand,2026-12-04T14:53:22Z
+CAISO,price,2025-12,300.0,647,744,23952.3625,USD per MWh summed over the hours,iso_hub_prices_history,iso_hub_prices_history 17520 hub-hours,2026-10-19T22:53:53Z
+CAISO,co2,2025-12,300.0,647,744,115855.5919,kg CO2 per MWh summed over the hours,carbon_intensity_hourly,carbon_intensity_hourly eia930:CISO intensity_demand,2026-12-04T14:53:22Z

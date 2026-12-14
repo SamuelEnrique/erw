@@ -1,0 +1,868 @@
+{
+ "id": "flat_load_dollars_tons",
+ "card_id": "flat_load_dollars_tons",
+ "kind": "visual",
+ "params": {
+  "question": "For a round-the-clock load of 300 megawatts in 2025, what did day-ahead energy cost and how much CO2 came with it, ERCOT against CAISO?"
+ },
+ "inputs_words": {
+  "question": "For a round-the-clock load of 300 megawatts in 2025, what did day-ahead energy cost and how much CO2 came with it, ERCOT against CAISO?"
+ },
+ "numbers": {
+  "mw": 300.0,
+  "grids": 2,
+  "hours": 8518,
+  "hours_period": 8760,
+  "caiso_usd": 89651536.56,
+  "caiso_usd_mwh": 35.0832,
+  "caiso_t": 484366.272,
+  "caiso_kg_mwh": 189.5462,
+  "ercot_usd": 85226058.0,
+  "ercot_usd_mwh": 33.3514,
+  "ercot_t": 805511.814,
+  "ercot_kg_mwh": 315.2195,
+  "mwh": 2555400.0,
+  "lowest_cost_grid": "ERCOT",
+  "highest_cost_grid": "CAISO",
+  "usd_apart": 4425478.56,
+  "lowest_co2_grid": "CAISO",
+  "highest_co2_grid": "ERCOT",
+  "t_apart": 321145.542
+ },
+ "tables": [
+  "ercot_all_hub_prices_history",
+  "iso_hub_prices_history",
+  "iso_dam_hub_prices",
+  "carbon_intensity_hourly"
+ ],
+ "computed_at": "2026-12-14T12:09:17Z",
+ "method": "https://github.com/SamuelEnrique/erw/blob/main/docs/methods/research_typed_questions.md",
+ "question": "For a round-the-clock load of 300 megawatts in 2025, what did day-ahead energy cost and how much CO2 came with it, ERCOT against CAISO?",
+ "source_line": "Source: ERCOT, ERW table ercot_all_hub_prices_history, read 2026-09-26; CAISO; SPP, ERW table iso_hub_prices_history, read 2026-10-19; CAISO; ERCOT; SPP, ERW table iso_dam_hub_prices, read 2026-12-13; EIA, ERW table carbon_intensity_hourly, read 2026-12-04.",
+ "footnote": "Rows behind it: ercot_all_hub_prices_history (ERCOT; license public; read 2026-09-26); iso_hub_prices_history (CAISO; SPP; license public for the rows read (CAISO, SPP); the table also holds ISO-NE, MISO, NYISO under a license the ERW does not have, not read here; read 2026-10-19); iso_dam_hub_prices (CAISO; ERCOT; SPP; license public for the rows read (CAISO, ERCOT, SPP); the table also holds MISO under a license the ERW does not have, not read here; read 2026-12-13); carbon_intensity_hourly (EIA; license public; read 2026-12-04). 48 rows in the CSV. Rows read: iso_hub_prices_history: only the rows of CAISO, SPP are read; ISO-NE, MISO, NYISO are held and not read. Rows read: iso_dam_hub_prices: only the rows of CAISO, ERCOT, SPP are read; MISO are held and not read. Chain 910 (14 December 2026, the thirty's b01 and b02). A flat load takes the same MW in every hour. On each public grid (ERCOT, CAISO, SPP) its cost is the day-ahead hourly price at the grid's main hubs, as the flat-load card reads them (flat_load_spread_grids: ERCOT's hub average HB_HUBAVG; the plain mean of CAISO's SP15 and NP15; of SPP's North and South hubs), and its CO2 is that hour's energy at the balancing authority's average rate (carbon_intensity_hourly, intensity_demand: EIA-930's CO2 of the electricity consumed over demand, kg per MWh; ERCO, CISO, SWPP), the rate the decision record uses. The answer gives what the question asks: the dollars, the tons, or both. The period is a calendar year named, or the twelve whole months to the latest whole month every series asked for holds, on the UTC clock. A grid is in the answer only when it holds what is asked (a price, a rate, or both in the same hour) in at least 95 percent of the period's hours; one that does not is named with its count and left out. The grids kept are then compared over the same hours, those every kept grid holds, and the count of those hours is on the card: the dollars and tons are of those hours, not of the whole period, and no missing hour is filled. Day-ahead energy only: no transmission, capacity, delivery or ancillary charge. The rate is the grid's average in the hour, not the marginal plant's, and a flat load added to a grid would not change emissions by this amount. NYISO, ISO-NE and MISO are held under a license the ERW does not have and are not read; PJM's prices are not in the warehouse.",
+ "csv_header": [
+  "Energy Research Warehouse (ERW): Research, A FLAT LOAD ON EACH GRID: DOLLARS AND TONS OF CO2",
+  "The question as typed: For a round-the-clock load of 300 megawatts in 2025, what did day-ahead energy cost and how much CO2 came with it, ERCOT against CAISO?",
+  "Computed 2026-12-14T12:09:17Z by warehouse/analysis/research/q_flat_load_dollars_tons.py; method /data/methods/research_typed_questions on the ERW site",
+  "Table ercot_all_hub_prices_history: publisher ERCOT; license public; read 2026-09-26",
+  "Table iso_hub_prices_history: publisher CAISO; SPP; license public for the rows read (CAISO, SPP); the table also holds ISO-NE, MISO, NYISO under a license the ERW does not have, not read here; read 2026-10-19",
+  "Table iso_dam_hub_prices: publisher CAISO; ERCOT; SPP; license public for the rows read (CAISO, ERCOT, SPP); the table also holds MISO under a license the ERW does not have, not read here; read 2026-12-13",
+  "Table carbon_intensity_hourly: publisher EIA; license public; read 2026-12-04",
+  "Rows read: iso_hub_prices_history: only the rows of CAISO, SPP are read; ISO-NE, MISO, NYISO are held and not read",
+  "Rows read: iso_dam_hub_prices: only the rows of CAISO, ERCOT, SPP are read; MISO are held and not read",
+  "Each row names its table and the day its figures were read (the retrieved_at of the rows behind it)."
+ ],
+ "csv_sha256": "66d3f25e82111d6c3c479d1ac23d3d7e7c0e4b8164aacf9617ff18ec5ef71ec0",
+ "title": "A FLAT LOAD ON EACH GRID: DOLLARS AND TONS OF CO2",
+ "subtitle": "A flat 300 MW load in 2025: ERCOT USD 85.2 million and 805,512 t of CO2; CAISO USD 89.7 million and 484,366 t of CO2, over the same 8,518 hours every grid compared holds (97.2% of the period's 8,760)",
+ "why": "A flat load takes 300 MW in every hour: 2,555,400 MWh over those hours. Per MWh, day-ahead energy and CO2 at the grid's average rate in each hour: ERCOT USD 33.35 and 315.2 kg of CO2; CAISO USD 35.08 and 189.5 kg of CO2. The lowest cost was on ERCOT and the highest on CAISO, USD 4.43 million apart. The least CO2 was on CAISO and the most on ERCOT, 321,146 t apart. The grid with the lowest cost is not the grid with the least CO2. Months with under 99 percent of their hours in the comparison: 2025-03, 2025-10, 2025-11, 2025-12. The price is the day-ahead hourly price at each grid's main hubs (ERCOT's hub average; the plain mean of CAISO's SP15 and NP15; of SPP's North and South hubs). Energy only: no transmission, capacity, delivery or ancillary charge. The rate is EIA-930's CO2 of the electricity consumed over demand, by balancing authority (carbon_intensity_hourly, intensity_demand). An average rate is not the marginal plant's: these tons are what the grid's average MWh carried in those hours, not what adding the load would add. The figures are of the hours counted, not of the whole period; no missing hour is filled. NYISO, ISO-NE and MISO are held under a license the ERW does not have; PJM's prices are not in the warehouse.",
+ "chart": {
+  "kind": "bars_free",
+  "x": [
+   "ERCOT",
+   "CAISO"
+  ],
+  "x_label": "Grid",
+  "series": [
+   {
+    "name": "Day-ahead energy, USD per MWh",
+    "type": "bar",
+    "unit": "USD/MWh",
+    "values": [
+     33.35,
+     35.08
+    ]
+   },
+   {
+    "name": "CO2 at the average rate, kg per MWh, divided by 10",
+    "type": "bar",
+    "unit": "10 kg/MWh",
+    "values": [
+     31.52,
+     18.95
+    ]
+   }
+  ],
+  "y_left_label": "USD per MWh ; kg CO2 per MWh divided by 10",
+  "decimals": 2
+ },
+ "callouts": [
+  {
+   "label": "Day-ahead energy over the hours counted",
+   "before": {
+    "period": "ERCOT",
+    "text": "USD 85.23 million"
+   },
+   "after": {
+    "period": "CAISO",
+    "text": "USD 89.65 million"
+   },
+   "unit": ""
+  },
+  {
+   "label": "CO2 at the average hourly rate",
+   "before": {
+    "period": "ERCOT",
+    "text": "805,512 t"
+   },
+   "after": {
+    "period": "CAISO",
+    "text": "484,366 t"
+   },
+   "unit": ""
+  },
+  {
+   "label": "Hours counted",
+   "before": {
+    "period": "of the period",
+    "text": "8,760"
+   },
+   "after": {
+    "period": "counted",
+    "text": "8,518"
+   },
+   "unit": ""
+  }
+ ],
+ "answers": "What did a flat 300 MW load pay for day-ahead energy, and how much CO2 did it carry at each grid's average hourly rate, in 2025, on ERCOT, CAISO?",
+ "table_lines": [
+  {
+   "table": "ercot_all_hub_prices_history",
+   "publisher": "ERCOT",
+   "license": "public",
+   "read": "2026-09-26"
+  },
+  {
+   "table": "iso_hub_prices_history",
+   "publisher": "CAISO; SPP",
+   "license": "public for the rows read (CAISO, SPP); the table also holds ISO-NE, MISO, NYISO under a license the ERW does not have, not read here",
+   "read": "2026-10-19"
+  },
+  {
+   "table": "iso_dam_hub_prices",
+   "publisher": "CAISO; ERCOT; SPP",
+   "license": "public for the rows read (CAISO, ERCOT, SPP); the table also holds MISO under a license the ERW does not have, not read here",
+   "read": "2026-12-13"
+  },
+  {
+   "table": "carbon_intensity_hourly",
+   "publisher": "EIA",
+   "license": "public",
+   "read": "2026-12-04"
+  }
+ ],
+ "rows": [
+  {
+   "grid": "ERCOT",
+   "measure": "price",
+   "month": "2025-01",
+   "mw": 300.0,
+   "hours": 744,
+   "hours_in_month": 744,
+   "sum": 22629.49,
+   "unit": "USD per MWh summed over the hours",
+   "table": "ercot_all_hub_prices_history",
+   "tables": "ercot_all_hub_prices_history 8760 hub-hours",
+   "read": "2026-09-26T00:35:55Z"
+  },
+  {
+   "grid": "ERCOT",
+   "measure": "co2",
+   "month": "2025-01",
+   "mw": 300.0,
+   "hours": 744,
+   "hours_in_month": 744,
+   "sum": 263058.5121,
+   "unit": "kg CO2 per MWh summed over the hours",
+   "table": "carbon_intensity_hourly",
+   "tables": "carbon_intensity_hourly eia930:ERCO intensity_demand",
+   "read": "2026-09-30T00:30:58Z"
+  },
+  {
+   "grid": "ERCOT",
+   "measure": "price",
+   "month": "2025-02",
+   "mw": 300.0,
+   "hours": 672,
+   "hours_in_month": 672,
+   "sum": 22075.7,
+   "unit": "USD per MWh summed over the hours",
+   "table": "ercot_all_hub_prices_history",
+   "tables": "ercot_all_hub_prices_history 8760 hub-hours",
+   "read": "2026-09-26T00:35:55Z"
+  },
+  {
+   "grid": "ERCOT",
+   "measure": "co2",
+   "month": "2025-02",
+   "mw": 300.0,
+   "hours": 672,
+   "hours_in_month": 672,
+   "sum": 212074.0489,
+   "unit": "kg CO2 per MWh summed over the hours",
+   "table": "carbon_intensity_hourly",
+   "tables": "carbon_intensity_hourly eia930:ERCO intensity_demand",
+   "read": "2026-09-30T00:30:58Z"
+  },
+  {
+   "grid": "ERCOT",
+   "measure": "price",
+   "month": "2025-03",
+   "mw": 300.0,
+   "hours": 672,
+   "hours_in_month": 744,
+   "sum": 19750.25,
+   "unit": "USD per MWh summed over the hours",
+   "table": "ercot_all_hub_prices_history",
+   "tables": "ercot_all_hub_prices_history 8760 hub-hours",
+   "read": "2026-09-26T00:35:55Z"
+  },
+  {
+   "grid": "ERCOT",
+   "measure": "co2",
+   "month": "2025-03",
+   "mw": 300.0,
+   "hours": 672,
+   "hours_in_month": 744,
+   "sum": 170454.2979,
+   "unit": "kg CO2 per MWh summed over the hours",
+   "table": "carbon_intensity_hourly",
+   "tables": "carbon_intensity_hourly eia930:ERCO intensity_demand",
+   "read": "2026-09-30T00:30:58Z"
+  },
+  {
+   "grid": "ERCOT",
+   "measure": "price",
+   "month": "2025-04",
+   "mw": 300.0,
+   "hours": 720,
+   "hours_in_month": 720,
+   "sum": 22729.33,
+   "unit": "USD per MWh summed over the hours",
+   "table": "ercot_all_hub_prices_history",
+   "tables": "ercot_all_hub_prices_history 8760 hub-hours",
+   "read": "2026-09-26T00:35:55Z"
+  },
+  {
+   "grid": "ERCOT",
+   "measure": "co2",
+   "month": "2025-04",
+   "mw": 300.0,
+   "hours": 720,
+   "hours_in_month": 720,
+   "sum": 188759.5247,
+   "unit": "kg CO2 per MWh summed over the hours",
+   "table": "carbon_intensity_hourly",
+   "tables": "carbon_intensity_hourly eia930:ERCO intensity_demand",
+   "read": "2026-09-30T00:30:58Z"
+  },
+  {
+   "grid": "ERCOT",
+   "measure": "price",
+   "month": "2025-05",
+   "mw": 300.0,
+   "hours": 744,
+   "hours_in_month": 744,
+   "sum": 26770.04,
+   "unit": "USD per MWh summed over the hours",
+   "table": "ercot_all_hub_prices_history",
+   "tables": "ercot_all_hub_prices_history 8760 hub-hours",
+   "read": "2026-09-26T00:35:55Z"
+  },
+  {
+   "grid": "ERCOT",
+   "measure": "co2",
+   "month": "2025-05",
+   "mw": 300.0,
+   "hours": 744,
+   "hours_in_month": 744,
+   "sum": 228627.2512,
+   "unit": "kg CO2 per MWh summed over the hours",
+   "table": "carbon_intensity_hourly",
+   "tables": "carbon_intensity_hourly eia930:ERCO intensity_demand",
+   "read": "2026-09-30T00:30:58Z"
+  },
+  {
+   "grid": "ERCOT",
+   "measure": "price",
+   "month": "2025-06",
+   "mw": 300.0,
+   "hours": 720,
+   "hours_in_month": 720,
+   "sum": 22593.74,
+   "unit": "USD per MWh summed over the hours",
+   "table": "ercot_all_hub_prices_history",
+   "tables": "ercot_all_hub_prices_history 8760 hub-hours",
+   "read": "2026-09-26T00:35:55Z"
+  },
+  {
+   "grid": "ERCOT",
+   "measure": "co2",
+   "month": "2025-06",
+   "mw": 300.0,
+   "hours": 720,
+   "hours_in_month": 720,
+   "sum": 223405.4223,
+   "unit": "kg CO2 per MWh summed over the hours",
+   "table": "carbon_intensity_hourly",
+   "tables": "carbon_intensity_hourly eia930:ERCO intensity_demand",
+   "read": "2026-09-30T00:30:58Z"
+  },
+  {
+   "grid": "ERCOT",
+   "measure": "price",
+   "month": "2025-07",
+   "mw": 300.0,
+   "hours": 743,
+   "hours_in_month": 744,
+   "sum": 26220.05,
+   "unit": "USD per MWh summed over the hours",
+   "table": "ercot_all_hub_prices_history",
+   "tables": "ercot_all_hub_prices_history 8760 hub-hours",
+   "read": "2026-09-26T00:35:55Z"
+  },
+  {
+   "grid": "ERCOT",
+   "measure": "co2",
+   "month": "2025-07",
+   "mw": 300.0,
+   "hours": 743,
+   "hours_in_month": 744,
+   "sum": 248910.4753,
+   "unit": "kg CO2 per MWh summed over the hours",
+   "table": "carbon_intensity_hourly",
+   "tables": "carbon_intensity_hourly eia930:ERCO intensity_demand",
+   "read": "2026-09-30T00:30:58Z"
+  },
+  {
+   "grid": "ERCOT",
+   "measure": "price",
+   "month": "2025-08",
+   "mw": 300.0,
+   "hours": 744,
+   "hours_in_month": 744,
+   "sum": 30271.44,
+   "unit": "USD per MWh summed over the hours",
+   "table": "ercot_all_hub_prices_history",
+   "tables": "ercot_all_hub_prices_history 8760 hub-hours",
+   "read": "2026-09-26T00:35:55Z"
+  },
+  {
+   "grid": "ERCOT",
+   "measure": "co2",
+   "month": "2025-08",
+   "mw": 300.0,
+   "hours": 744,
+   "hours_in_month": 744,
+   "sum": 265355.2951,
+   "unit": "kg CO2 per MWh summed over the hours",
+   "table": "carbon_intensity_hourly",
+   "tables": "carbon_intensity_hourly eia930:ERCO intensity_demand",
+   "read": "2026-09-30T00:30:58Z"
+  },
+  {
+   "grid": "ERCOT",
+   "measure": "price",
+   "month": "2025-09",
+   "mw": 300.0,
+   "hours": 720,
+   "hours_in_month": 720,
+   "sum": 22810.5,
+   "unit": "USD per MWh summed over the hours",
+   "table": "ercot_all_hub_prices_history",
+   "tables": "ercot_all_hub_prices_history 8760 hub-hours",
+   "read": "2026-09-26T00:35:55Z"
+  },
+  {
+   "grid": "ERCOT",
+   "measure": "co2",
+   "month": "2025-09",
+   "mw": 300.0,
+   "hours": 720,
+   "hours_in_month": 720,
+   "sum": 255132.2541,
+   "unit": "kg CO2 per MWh summed over the hours",
+   "table": "carbon_intensity_hourly",
+   "tables": "carbon_intensity_hourly eia930:ERCO intensity_demand",
+   "read": "2026-09-30T00:30:58Z"
+  },
+  {
+   "grid": "ERCOT",
+   "measure": "price",
+   "month": "2025-10",
+   "mw": 300.0,
+   "hours": 719,
+   "hours_in_month": 744,
+   "sum": 24053.21,
+   "unit": "USD per MWh summed over the hours",
+   "table": "ercot_all_hub_prices_history",
+   "tables": "ercot_all_hub_prices_history 8760 hub-hours",
+   "read": "2026-09-26T00:35:55Z"
+  },
+  {
+   "grid": "ERCOT",
+   "measure": "co2",
+   "month": "2025-10",
+   "mw": 300.0,
+   "hours": 719,
+   "hours_in_month": 744,
+   "sum": 238082.4734,
+   "unit": "kg CO2 per MWh summed over the hours",
+   "table": "carbon_intensity_hourly",
+   "tables": "carbon_intensity_hourly eia930:ERCO intensity_demand",
+   "read": "2026-09-30T00:30:58Z"
+  },
+  {
+   "grid": "ERCOT",
+   "measure": "price",
+   "month": "2025-11",
+   "mw": 300.0,
+   "hours": 673,
+   "hours_in_month": 720,
+   "sum": 23579.4,
+   "unit": "USD per MWh summed over the hours",
+   "table": "ercot_all_hub_prices_history",
+   "tables": "ercot_all_hub_prices_history 8760 hub-hours",
+   "read": "2026-09-26T00:35:55Z"
+  },
+  {
+   "grid": "ERCOT",
+   "measure": "co2",
+   "month": "2025-11",
+   "mw": 300.0,
+   "hours": 673,
+   "hours_in_month": 720,
+   "sum": 198196.425,
+   "unit": "kg CO2 per MWh summed over the hours",
+   "table": "carbon_intensity_hourly",
+   "tables": "carbon_intensity_hourly eia930:ERCO intensity_demand",
+   "read": "2026-09-30T00:30:58Z"
+  },
+  {
+   "grid": "ERCOT",
+   "measure": "price",
+   "month": "2025-12",
+   "mw": 300.0,
+   "hours": 647,
+   "hours_in_month": 744,
+   "sum": 20603.71,
+   "unit": "USD per MWh summed over the hours",
+   "table": "ercot_all_hub_prices_history",
+   "tables": "ercot_all_hub_prices_history 8760 hub-hours",
+   "read": "2026-09-26T00:35:55Z"
+  },
+  {
+   "grid": "ERCOT",
+   "measure": "co2",
+   "month": "2025-12",
+   "mw": 300.0,
+   "hours": 647,
+   "hours_in_month": 744,
+   "sum": 192983.4007,
+   "unit": "kg CO2 per MWh summed over the hours",
+   "table": "carbon_intensity_hourly",
+   "tables": "carbon_intensity_hourly eia930:ERCO intensity_demand",
+   "read": "2026-09-30T00:30:58Z"
+  },
+  {
+   "grid": "CAISO",
+   "measure": "price",
+   "month": "2025-01",
+   "mw": 300.0,
+   "hours": 744,
+   "hours_in_month": 744,
+   "sum": 33362.5794,
+   "unit": "USD per MWh summed over the hours",
+   "table": "iso_hub_prices_history",
+   "tables": "iso_hub_prices_history 17520 hub-hours",
+   "read": "2026-10-19T22:53:53Z"
+  },
+  {
+   "grid": "CAISO",
+   "measure": "co2",
+   "month": "2025-01",
+   "mw": 300.0,
+   "hours": 744,
+   "hours_in_month": 744,
+   "sum": 166940.1369,
+   "unit": "kg CO2 per MWh summed over the hours",
+   "table": "carbon_intensity_hourly",
+   "tables": "carbon_intensity_hourly eia930:CISO intensity_demand",
+   "read": "2026-12-04T14:53:22Z"
+  },
+  {
+   "grid": "CAISO",
+   "measure": "price",
+   "month": "2025-02",
+   "mw": 300.0,
+   "hours": 672,
+   "hours_in_month": 672,
+   "sum": 24760.9,
+   "unit": "USD per MWh summed over the hours",
+   "table": "iso_hub_prices_history",
+   "tables": "iso_hub_prices_history 17520 hub-hours",
+   "read": "2026-10-19T22:53:53Z"
+  },
+  {
+   "grid": "CAISO",
+   "measure": "co2",
+   "month": "2025-02",
+   "mw": 300.0,
+   "hours": 672,
+   "hours_in_month": 672,
+   "sum": 132380.2538,
+   "unit": "kg CO2 per MWh summed over the hours",
+   "table": "carbon_intensity_hourly",
+   "tables": "carbon_intensity_hourly eia930:CISO intensity_demand",
+   "read": "2026-12-04T14:53:22Z"
+  },
+  {
+   "grid": "CAISO",
+   "measure": "price",
+   "month": "2025-03",
+   "mw": 300.0,
+   "hours": 672,
+   "hours_in_month": 744,
+   "sum": 18854.9967,
+   "unit": "USD per MWh summed over the hours",
+   "table": "iso_hub_prices_history",
+   "tables": "iso_hub_prices_history 17520 hub-hours",
+   "read": "2026-10-19T22:53:53Z"
+  },
+  {
+   "grid": "CAISO",
+   "measure": "co2",
+   "month": "2025-03",
+   "mw": 300.0,
+   "hours": 672,
+   "hours_in_month": 744,
+   "sum": 107961.3383,
+   "unit": "kg CO2 per MWh summed over the hours",
+   "table": "carbon_intensity_hourly",
+   "tables": "carbon_intensity_hourly eia930:CISO intensity_demand",
+   "read": "2026-12-04T14:53:22Z"
+  },
+  {
+   "grid": "CAISO",
+   "measure": "price",
+   "month": "2025-04",
+   "mw": 300.0,
+   "hours": 720,
+   "hours_in_month": 720,
+   "sum": 14216.7642,
+   "unit": "USD per MWh summed over the hours",
+   "table": "iso_hub_prices_history",
+   "tables": "iso_hub_prices_history 17520 hub-hours",
+   "read": "2026-10-19T22:53:53Z"
+  },
+  {
+   "grid": "CAISO",
+   "measure": "co2",
+   "month": "2025-04",
+   "mw": 300.0,
+   "hours": 720,
+   "hours_in_month": 720,
+   "sum": 105665.18,
+   "unit": "kg CO2 per MWh summed over the hours",
+   "table": "carbon_intensity_hourly",
+   "tables": "carbon_intensity_hourly eia930:CISO intensity_demand",
+   "read": "2026-12-04T14:53:22Z"
+  },
+  {
+   "grid": "CAISO",
+   "measure": "price",
+   "month": "2025-05",
+   "mw": 300.0,
+   "hours": 744,
+   "hours_in_month": 744,
+   "sum": 17861.3413,
+   "unit": "USD per MWh summed over the hours",
+   "table": "iso_hub_prices_history",
+   "tables": "iso_hub_prices_history 17520 hub-hours",
+   "read": "2026-10-19T22:53:53Z"
+  },
+  {
+   "grid": "CAISO",
+   "measure": "co2",
+   "month": "2025-05",
+   "mw": 300.0,
+   "hours": 744,
+   "hours_in_month": 744,
+   "sum": 113242.2958,
+   "unit": "kg CO2 per MWh summed over the hours",
+   "table": "carbon_intensity_hourly",
+   "tables": "carbon_intensity_hourly eia930:CISO intensity_demand",
+   "read": "2026-12-04T14:53:22Z"
+  },
+  {
+   "grid": "CAISO",
+   "measure": "price",
+   "month": "2025-06",
+   "mw": 300.0,
+   "hours": 720,
+   "hours_in_month": 720,
+   "sum": 21377.8375,
+   "unit": "USD per MWh summed over the hours",
+   "table": "iso_hub_prices_history",
+   "tables": "iso_hub_prices_history 17520 hub-hours",
+   "read": "2026-10-19T22:53:53Z"
+  },
+  {
+   "grid": "CAISO",
+   "measure": "co2",
+   "month": "2025-06",
+   "mw": 300.0,
+   "hours": 720,
+   "hours_in_month": 720,
+   "sum": 113004.6696,
+   "unit": "kg CO2 per MWh summed over the hours",
+   "table": "carbon_intensity_hourly",
+   "tables": "carbon_intensity_hourly eia930:CISO intensity_demand",
+   "read": "2026-12-04T14:53:22Z"
+  },
+  {
+   "grid": "CAISO",
+   "measure": "price",
+   "month": "2025-07",
+   "mw": 300.0,
+   "hours": 743,
+   "hours_in_month": 744,
+   "sum": 27344.1686,
+   "unit": "USD per MWh summed over the hours",
+   "table": "iso_hub_prices_history",
+   "tables": "iso_hub_prices_history 17520 hub-hours",
+   "read": "2026-10-19T22:53:53Z"
+  },
+  {
+   "grid": "CAISO",
+   "measure": "co2",
+   "month": "2025-07",
+   "mw": 300.0,
+   "hours": 743,
+   "hours_in_month": 744,
+   "sum": 128022.0423,
+   "unit": "kg CO2 per MWh summed over the hours",
+   "table": "carbon_intensity_hourly",
+   "tables": "carbon_intensity_hourly eia930:CISO intensity_demand",
+   "read": "2026-12-04T14:53:22Z"
+  },
+  {
+   "grid": "CAISO",
+   "measure": "price",
+   "month": "2025-08",
+   "mw": 300.0,
+   "hours": 744,
+   "hours_in_month": 744,
+   "sum": 29597.1842,
+   "unit": "USD per MWh summed over the hours",
+   "table": "iso_hub_prices_history",
+   "tables": "iso_hub_prices_history 17520 hub-hours",
+   "read": "2026-10-19T22:53:53Z"
+  },
+  {
+   "grid": "CAISO",
+   "measure": "co2",
+   "month": "2025-08",
+   "mw": 300.0,
+   "hours": 744,
+   "hours_in_month": 744,
+   "sum": 153470.1671,
+   "unit": "kg CO2 per MWh summed over the hours",
+   "table": "carbon_intensity_hourly",
+   "tables": "carbon_intensity_hourly eia930:CISO intensity_demand",
+   "read": "2026-12-04T14:53:22Z"
+  },
+  {
+   "grid": "CAISO",
+   "measure": "price",
+   "month": "2025-09",
+   "mw": 300.0,
+   "hours": 720,
+   "hours_in_month": 720,
+   "sum": 30636.2293,
+   "unit": "USD per MWh summed over the hours",
+   "table": "iso_hub_prices_history",
+   "tables": "iso_hub_prices_history 17520 hub-hours",
+   "read": "2026-10-19T22:53:53Z"
+  },
+  {
+   "grid": "CAISO",
+   "measure": "co2",
+   "month": "2025-09",
+   "mw": 300.0,
+   "hours": 720,
+   "hours_in_month": 720,
+   "sum": 156014.7082,
+   "unit": "kg CO2 per MWh summed over the hours",
+   "table": "carbon_intensity_hourly",
+   "tables": "carbon_intensity_hourly eia930:CISO intensity_demand",
+   "read": "2026-12-04T14:53:22Z"
+  },
+  {
+   "grid": "CAISO",
+   "measure": "price",
+   "month": "2025-10",
+   "mw": 300.0,
+   "hours": 719,
+   "hours_in_month": 744,
+   "sum": 26342.4939,
+   "unit": "USD per MWh summed over the hours",
+   "table": "iso_hub_prices_history",
+   "tables": "iso_hub_prices_history 17520 hub-hours",
+   "read": "2026-10-19T22:53:53Z"
+  },
+  {
+   "grid": "CAISO",
+   "measure": "co2",
+   "month": "2025-10",
+   "mw": 300.0,
+   "hours": 719,
+   "hours_in_month": 744,
+   "sum": 159996.7394,
+   "unit": "kg CO2 per MWh summed over the hours",
+   "table": "carbon_intensity_hourly",
+   "tables": "carbon_intensity_hourly eia930:CISO intensity_demand",
+   "read": "2026-12-04T14:53:22Z"
+  },
+  {
+   "grid": "CAISO",
+   "measure": "price",
+   "month": "2025-11",
+   "mw": 300.0,
+   "hours": 673,
+   "hours_in_month": 720,
+   "sum": 30531.5976,
+   "unit": "USD per MWh summed over the hours",
+   "table": "iso_hub_prices_history",
+   "tables": "iso_hub_prices_history 17520 hub-hours",
+   "read": "2026-10-19T22:53:53Z"
+  },
+  {
+   "grid": "CAISO",
+   "measure": "co2",
+   "month": "2025-11",
+   "mw": 300.0,
+   "hours": 673,
+   "hours_in_month": 720,
+   "sum": 162001.1166,
+   "unit": "kg CO2 per MWh summed over the hours",
+   "table": "carbon_intensity_hourly",
+   "tables": "carbon_intensity_hourly eia930:CISO intensity_demand",
+   "read": "2026-12-04T14:53:22Z"
+  },
+  {
+   "grid": "CAISO",
+   "measure": "price",
+   "month": "2025-12",
+   "mw": 300.0,
+   "hours": 647,
+   "hours_in_month": 744,
+   "sum": 23952.3625,
+   "unit": "USD per MWh summed over the hours",
+   "table": "iso_hub_prices_history",
+   "tables": "iso_hub_prices_history 17520 hub-hours",
+   "read": "2026-10-19T22:53:53Z"
+  },
+  {
+   "grid": "CAISO",
+   "measure": "co2",
+   "month": "2025-12",
+   "mw": 300.0,
+   "hours": 647,
+   "hours_in_month": 744,
+   "sum": 115855.5919,
+   "unit": "kg CO2 per MWh summed over the hours",
+   "table": "carbon_intensity_hourly",
+   "tables": "carbon_intensity_hourly eia930:CISO intensity_demand",
+   "read": "2026-12-04T14:53:22Z"
+  }
+ ],
+ "rows_count": 48,
+ "csv_name": "erw_2026_research_flat_load_dollars_tons.csv",
+ "csv_text": "# Energy Research Warehouse (ERW): Research, A FLAT LOAD ON EACH GRID: DOLLARS AND TONS OF CO2\n# The question as typed: For a round-the-clock load of 300 megawatts in 2025, what did day-ahead energy cost and how much CO2 came with it, ERCOT against CAISO?\n# Computed 2026-12-14T12:09:17Z by warehouse/analysis/research/q_flat_load_dollars_tons.py; method /data/methods/research_typed_questions on the ERW site\n# Table ercot_all_hub_prices_history: publisher ERCOT; license public; read 2026-09-26\n# Table iso_hub_prices_history: publisher CAISO; SPP; license public for the rows read (CAISO, SPP); the table also holds ISO-NE, MISO, NYISO under a license the ERW does not have, not read here; read 2026-10-19\n# Table iso_dam_hub_prices: publisher CAISO; ERCOT; SPP; license public for the rows read (CAISO, ERCOT, SPP); the table also holds MISO under a license the ERW does not have, not read here; read 2026-12-13\n# Table carbon_intensity_hourly: publisher EIA; license public; read 2026-12-04\n# Rows read: iso_hub_prices_history: only the rows of CAISO, SPP are read; ISO-NE, MISO, NYISO are held and not read\n# Rows read: iso_dam_hub_prices: only the rows of CAISO, ERCOT, SPP are read; MISO are held and not read\n# Each row names its table and the day its figures were read (the retrieved_at of the rows behind it).\ngrid,measure,month,mw,hours,hours_in_month,sum,unit,table,tables,read\nERCOT,price,2025-01,300.0,744,744,22629.49,USD per MWh summed over the hours,ercot_all_hub_prices_history,ercot_all_hub_prices_history 8760 hub-hours,2026-09-26T00:35:55Z\nERCOT,co2,2025-01,300.0,744,744,263058.5121,kg CO2 per MWh summed over the hours,carbon_intensity_hourly,carbon_intensity_hourly eia930:ERCO intensity_demand,2026-09-30T00:30:58Z\nERCOT,price,2025-02,300.0,672,672,22075.7,USD per MWh summed over the hours,ercot_all_hub_prices_history,ercot_all_hub_prices_history 8760 hub-hours,2026-09-26T00:35:55Z\nERCOT,co2,2025-02,300.0,672,672,212074.0489,kg CO2 per MWh summed over the hours,carbon_intensity_hourly,carbon_intensity_hourly eia930:ERCO intensity_demand,2026-09-30T00:30:58Z\nERCOT,price,2025-03,300.0,672,744,19750.25,USD per MWh summed over the hours,ercot_all_hub_prices_history,ercot_all_hub_prices_history 8760 hub-hours,2026-09-26T00:35:55Z\nERCOT,co2,2025-03,300.0,672,744,170454.2979,kg CO2 per MWh summed over the hours,carbon_intensity_hourly,carbon_intensity_hourly eia930:ERCO intensity_demand,2026-09-30T00:30:58Z\nERCOT,price,2025-04,300.0,720,720,22729.33,USD per MWh summed over the hours,ercot_all_hub_prices_history,ercot_all_hub_prices_history 8760 hub-hours,2026-09-26T00:35:55Z\nERCOT,co2,2025-04,300.0,720,720,188759.5247,kg CO2 per MWh summed over the hours,carbon_intensity_hourly,carbon_intensity_hourly eia930:ERCO intensity_demand,2026-09-30T00:30:58Z\nERCOT,price,2025-05,300.0,744,744,26770.04,USD per MWh summed over the hours,ercot_all_hub_prices_history,ercot_all_hub_prices_history 8760 hub-hours,2026-09-26T00:35:55Z\nERCOT,co2,2025-05,300.0,744,744,228627.2512,kg CO2 per MWh summed over the hours,carbon_intensity_hourly,carbon_intensity_hourly eia930:ERCO intensity_demand,2026-09-30T00:30:58Z\nERCOT,price,2025-06,300.0,720,720,22593.74,USD per MWh summed over the hours,ercot_all_hub_prices_history,ercot_all_hub_prices_history 8760 hub-hours,2026-09-26T00:35:55Z\nERCOT,co2,2025-06,300.0,720,720,223405.4223,kg CO2 per MWh summed over the hours,carbon_intensity_hourly,carbon_intensity_hourly eia930:ERCO intensity_demand,2026-09-30T00:30:58Z\nERCOT,price,2025-07,300.0,743,744,26220.05,USD per MWh summed over the hours,ercot_all_hub_prices_history,ercot_all_hub_prices_history 8760 hub-hours,2026-09-26T00:35:55Z\nERCOT,co2,2025-07,300.0,743,744,248910.4753,kg CO2 per MWh summed over the hours,carbon_intensity_hourly,carbon_intensity_hourly eia930:ERCO intensity_demand,2026-09-30T00:30:58Z\nERCOT,price,2025-08,300.0,744,744,30271.44,USD per MWh summed over the hours,ercot_all_hub_prices_history,ercot_all_hub_prices_history 8760 hub-hours,2026-09-26T00:35:55Z\nERCOT,co2,2025-08,300.0,744,744,265355.2951,kg CO2 per MWh summed over the hours,carbon_intensity_hourly,carbon_intensity_hourly eia930:ERCO intensity_demand,2026-09-30T00:30:58Z\nERCOT,price,2025-09,300.0,720,720,22810.5,USD per MWh summed over the hours,ercot_all_hub_prices_history,ercot_all_hub_prices_history 8760 hub-hours,2026-09-26T00:35:55Z\nERCOT,co2,2025-09,300.0,720,720,255132.2541,kg CO2 per MWh summed over the hours,carbon_intensity_hourly,carbon_intensity_hourly eia930:ERCO intensity_demand,2026-09-30T00:30:58Z\nERCOT,price,2025-10,300.0,719,744,24053.21,USD per MWh summed over the hours,ercot_all_hub_prices_history,ercot_all_hub_prices_history 8760 hub-hours,2026-09-26T00:35:55Z\nERCOT,co2,2025-10,300.0,719,744,238082.4734,kg CO2 per MWh summed over the hours,carbon_intensity_hourly,carbon_intensity_hourly eia930:ERCO intensity_demand,2026-09-30T00:30:58Z\nERCOT,price,2025-11,300.0,673,720,23579.4,USD per MWh summed over the hours,ercot_all_hub_prices_history,ercot_all_hub_prices_history 8760 hub-hours,2026-09-26T00:35:55Z\nERCOT,co2,2025-11,300.0,673,720,198196.425,kg CO2 per MWh summed over the hours,carbon_intensity_hourly,carbon_intensity_hourly eia930:ERCO intensity_demand,2026-09-30T00:30:58Z\nERCOT,price,2025-12,300.0,647,744,20603.71,USD per MWh summed over the hours,ercot_all_hub_prices_history,ercot_all_hub_prices_history 8760 hub-hours,2026-09-26T00:35:55Z\nERCOT,co2,2025-12,300.0,647,744,192983.4007,kg CO2 per MWh summed over the hours,carbon_intensity_hourly,carbon_intensity_hourly eia930:ERCO intensity_demand,2026-09-30T00:30:58Z\nCAISO,price,2025-01,300.0,744,744,33362.5794,USD per MWh summed over the hours,iso_hub_prices_history,iso_hub_prices_history 17520 hub-hours,2026-10-19T22:53:53Z\nCAISO,co2,2025-01,300.0,744,744,166940.1369,kg CO2 per MWh summed over the hours,carbon_intensity_hourly,carbon_intensity_hourly eia930:CISO intensity_demand,2026-12-04T14:53:22Z\nCAISO,price,2025-02,300.0,672,672,24760.9,USD per MWh summed over the hours,iso_hub_prices_history,iso_hub_prices_history 17520 hub-hours,2026-10-19T22:53:53Z\nCAISO,co2,2025-02,300.0,672,672,132380.2538,kg CO2 per MWh summed over the hours,carbon_intensity_hourly,carbon_intensity_hourly eia930:CISO intensity_demand,2026-12-04T14:53:22Z\nCAISO,price,2025-03,300.0,672,744,18854.9967,USD per MWh summed over the hours,iso_hub_prices_history,iso_hub_prices_history 17520 hub-hours,2026-10-19T22:53:53Z\nCAISO,co2,2025-03,300.0,672,744,107961.3383,kg CO2 per MWh summed over the hours,carbon_intensity_hourly,carbon_intensity_hourly eia930:CISO intensity_demand,2026-12-04T14:53:22Z\nCAISO,price,2025-04,300.0,720,720,14216.7642,USD per MWh summed over the hours,iso_hub_prices_history,iso_hub_prices_history 17520 hub-hours,2026-10-19T22:53:53Z\nCAISO,co2,2025-04,300.0,720,720,105665.18,kg CO2 per MWh summed over the hours,carbon_intensity_hourly,carbon_intensity_hourly eia930:CISO intensity_demand,2026-12-04T14:53:22Z\nCAISO,price,2025-05,300.0,744,744,17861.3413,USD per MWh summed over the hours,iso_hub_prices_history,iso_hub_prices_history 17520 hub-hours,2026-10-19T22:53:53Z\nCAISO,co2,2025-05,300.0,744,744,113242.2958,kg CO2 per MWh summed over the hours,carbon_intensity_hourly,carbon_intensity_hourly eia930:CISO intensity_demand,2026-12-04T14:53:22Z\nCAISO,price,2025-06,300.0,720,720,21377.8375,USD per MWh summed over the hours,iso_hub_prices_history,iso_hub_prices_history 17520 hub-hours,2026-10-19T22:53:53Z\nCAISO,co2,2025-06,300.0,720,720,113004.6696,kg CO2 per MWh summed over the hours,carbon_intensity_hourly,carbon_intensity_hourly eia930:CISO intensity_demand,2026-12-04T14:53:22Z\nCAISO,price,2025-07,300.0,743,744,27344.1686,USD per MWh summed over the hours,iso_hub_prices_history,iso_hub_prices_history 17520 hub-hours,2026-10-19T22:53:53Z\nCAISO,co2,2025-07,300.0,743,744,128022.0423,kg CO2 per MWh summed over the hours,carbon_intensity_hourly,carbon_intensity_hourly eia930:CISO intensity_demand,2026-12-04T14:53:22Z\nCAISO,price,2025-08,300.0,744,744,29597.1842,USD per MWh summed over the hours,iso_hub_prices_history,iso_hub_prices_history 17520 hub-hours,2026-10-19T22:53:53Z\nCAISO,co2,2025-08,300.0,744,744,153470.1671,kg CO2 per MWh summed over the hours,carbon_intensity_hourly,carbon_intensity_hourly eia930:CISO intensity_demand,2026-12-04T14:53:22Z\nCAISO,price,2025-09,300.0,720,720,30636.2293,USD per MWh summed over the hours,iso_hub_prices_history,iso_hub_prices_history 17520 hub-hours,2026-10-19T22:53:53Z\nCAISO,co2,2025-09,300.0,720,720,156014.7082,kg CO2 per MWh summed over the hours,carbon_intensity_hourly,carbon_intensity_hourly eia930:CISO intensity_demand,2026-12-04T14:53:22Z\nCAISO,price,2025-10,300.0,719,744,26342.4939,USD per MWh summed over the hours,iso_hub_prices_history,iso_hub_prices_history 17520 hub-hours,2026-10-19T22:53:53Z\nCAISO,co2,2025-10,300.0,719,744,159996.7394,kg CO2 per MWh summed over the hours,carbon_intensity_hourly,carbon_intensity_hourly eia930:CISO intensity_demand,2026-12-04T14:53:22Z\nCAISO,price,2025-11,300.0,673,720,30531.5976,USD per MWh summed over the hours,iso_hub_prices_history,iso_hub_prices_history 17520 hub-hours,2026-10-19T22:53:53Z\nCAISO,co2,2025-11,300.0,673,720,162001.1166,kg CO2 per MWh summed over the hours,carbon_intensity_hourly,carbon_intensity_hourly eia930:CISO intensity_demand,2026-12-04T14:53:22Z\nCAISO,price,2025-12,300.0,647,744,23952.3625,USD per MWh summed over the hours,iso_hub_prices_history,iso_hub_prices_history 17520 hub-hours,2026-10-19T22:53:53Z\nCAISO,co2,2025-12,300.0,647,744,115855.5919,kg CO2 per MWh summed over the hours,carbon_intensity_hourly,carbon_intensity_hourly eia930:CISO intensity_demand,2026-12-04T14:53:22Z\n",
+ "downloads": {
+  "csv": "erw_2026_research_flat_load_dollars_tons.csv",
+  "python": "flat_load_dollars_tons.py",
+  "stata": "flat_load_dollars_tons.do"
+ },
+ "python_file": "\"\"\"Reproduces the card's numbers from its CSV (ERW Research, flat_load_dollars_tons). Python 3, pandas.\"\"\"\nimport sys\nimport pandas as pd\n\npath = sys.argv[1] if len(sys.argv) > 1 else \"erw_2026_research_flat_load_dollars_tons.csv\"\nskip = sum(1 for line in open(path, encoding=\"utf-8\") if line.startswith(\"#\"))\nd = pd.read_csv(path, skiprows=skip)\nd = d[d[\"measure\"].isin([\"price\", \"co2\"])]\nmw = float(d[\"mw\"].iloc[0])\nusd, t = {}, {}\nfor g, x in d.groupby(\"grid\"):\n    p, c = x[x[\"measure\"] == \"price\"], x[x[\"measure\"] == \"co2\"]\n    h = int((p if len(p) else c)[\"hours\"].sum())\n    k = g.lower()\n    if len(p):\n        usd[g] = mw * p[\"sum\"].astype(float).sum()\n        print(\"%s_usd=%.2f\" % (k, usd[g]))\n        print(\"%s_usd_mwh=%.4f\" % (k, p[\"sum\"].astype(float).sum() / h))\n    if len(c):\n        t[g] = mw * c[\"sum\"].astype(float).sum() / 1000\n        print(\"%s_t=%.3f\" % (k, t[g]))\n        print(\"%s_kg_mwh=%.4f\" % (k, c[\"sum\"].astype(float).sum() / h))\nprint(\"hours=%d\" % h)\nprint(\"mwh=%.3f\" % (mw * h))\nif len(usd) > 1:\n    print(\"usd_apart=%.2f\" % (max(usd.values()) - min(usd.values())))\nif len(t) > 1:\n    print(\"t_apart=%.3f\" % (max(t.values()) - min(t.values())))\n",
+ "do_file": "* ERW Research, flat_load_dollars_tons: reproduces the card's numbers from its CSV\n\n* a measure the question did not ask for has no rows: its columns then print as missing\n\nclear all\n\nimport delimited \"erw_2026_research_flat_load_dollars_tons.csv\", varnames(11) rowrange(12) stringcols(_all) clear\n\nkeep if measure == \"price\" | measure == \"co2\"\n\ndestring mw hours sum, replace force\n\ngen double usd = mw * sum if measure == \"price\"\n\ngen double t = mw * sum / 1000 if measure == \"co2\"\n\nbysort grid measure: egen double h = total(hours)\n\ncollapse (sum) usd t (max) h (first) mw (count) n_usd = usd n_t = t, by(grid)\n\nreplace usd = . if n_usd == 0\n\nreplace t = . if n_t == 0\n\ngen double usd_mwh = usd / (mw * h)\n\ngen double kg_mwh = t * 1000 / (mw * h)\n\nformat usd %15.2f\n\nformat t %15.3f\n\nlist grid usd t usd_mwh kg_mwh h, noobs\n\nquietly summarize usd\n\ndisplay \"usd_apart=\" %15.2f r(max) - r(min)\n\nquietly summarize t\n\ndisplay \"t_apart=\" %15.3f r(max) - r(min)\n\ndisplay \"hours=\" h[1]\n",
+ "reproduced": {
+  "python": [
+   {
+    "key": "caiso_usd",
+    "card": 89651536.56,
+    "file": "89651536.56",
+    "matched": true
+   },
+   {
+    "key": "caiso_usd_mwh",
+    "card": 35.0832,
+    "file": "35.0832",
+    "matched": true
+   },
+   {
+    "key": "caiso_t",
+    "card": 484366.272,
+    "file": "484366.272",
+    "matched": true
+   },
+   {
+    "key": "caiso_kg_mwh",
+    "card": 189.5462,
+    "file": "189.5462",
+    "matched": true
+   },
+   {
+    "key": "ercot_usd",
+    "card": 85226058.0,
+    "file": "85226058.00",
+    "matched": true
+   },
+   {
+    "key": "ercot_usd_mwh",
+    "card": 33.3514,
+    "file": "33.3514",
+    "matched": true
+   },
+   {
+    "key": "ercot_t",
+    "card": 805511.814,
+    "file": "805511.814",
+    "matched": true
+   },
+   {
+    "key": "ercot_kg_mwh",
+    "card": 315.2195,
+    "file": "315.2195",
+    "matched": true
+   },
+   {
+    "key": "hours",
+    "card": 8518,
+    "file": "8518",
+    "matched": true
+   },
+   {
+    "key": "mwh",
+    "card": 2555400.0,
+    "file": "2555400.000",
+    "matched": true
+   },
+   {
+    "key": "usd_apart",
+    "card": 4425478.56,
+    "file": "4425478.56",
+    "matched": true
+   },
+   {
+    "key": "t_apart",
+    "card": 321145.542,
+    "file": "321145.542",
+    "matched": true
+   }
+  ],
+  "python_all_matched": true,
+  "stata": "not run here (no Stata on this machine)"
+ }
+}

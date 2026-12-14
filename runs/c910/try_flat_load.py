@@ -21,6 +21,9 @@ OUT = sys.argv[1] if len(sys.argv) > 1 else os.path.join(WT, "docs", "state", "c
 QS = [
     ("b02", "How many tons of CO2 would a flat 300 MW load have caused in 2025 at ERCOT's average hourly rate, against SPP's and CAISO's?"),
     ("b01", "What would a flat 100 MW load have paid for energy at day-ahead prices over the last twelve months in ERCOT, against SPP and against CAISO?"),
+    ("ex", "What did a flat 300 MW load pay for day-ahead energy in ERCOT against CAISO in 2025, and how many tons of CO2 did it carry?"),
+    ("ex2", "For a round-the-clock load of 300 megawatts in 2025, what did day-ahead energy cost and how much CO2 came with it, ERCOT against CAISO?"),
+    ("ex3", "A 300 MW baseload load in Texas or California in 2025: the day-ahead cost and the carbon?"),
     ("w1", "What would a flat 100 MW load have paid for day-ahead energy, and how many tons of CO2 would it have carried, in ERCOT against CAISO over the last twelve months?"),
     ("w2", "For a round-the-clock load of 100 megawatts, what did day-ahead energy cost and how much CO2 came with it over the last twelve months, ERCOT against CAISO?"),
     ("w3", "A 100 MW baseload load in Texas or California: the day-ahead cost and the carbon over the last twelve months?"),

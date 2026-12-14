@@ -10,15 +10,19 @@ mw = float(d["mw"].iloc[0])
 usd, t = {}, {}
 for g, x in d.groupby("grid"):
     p, c = x[x["measure"] == "price"], x[x["measure"] == "co2"]
-    h = int(p["hours"].sum())
-    usd[g], t[g] = mw * p["sum"].astype(float).sum(), mw * c["sum"].astype(float).sum() / 1000
+    h = int((p if len(p) else c)["hours"].sum())
     k = g.lower()
-    print("%s_usd=%.2f" % (k, usd[g]))
-    print("%s_t=%.3f" % (k, t[g]))
-    print("%s_usd_mwh=%.4f" % (k, p["sum"].astype(float).sum() / h))
-    print("%s_kg_mwh=%.4f" % (k, c["sum"].astype(float).sum() / h))
+    if len(p):
+        usd[g] = mw * p["sum"].astype(float).sum()
+        print("%s_usd=%.2f" % (k, usd[g]))
+        print("%s_usd_mwh=%.4f" % (k, p["sum"].astype(float).sum() / h))
+    if len(c):
+        t[g] = mw * c["sum"].astype(float).sum() / 1000
+        print("%s_t=%.3f" % (k, t[g]))
+        print("%s_kg_mwh=%.4f" % (k, c["sum"].astype(float).sum() / h))
 print("hours=%d" % h)
 print("mwh=%.3f" % (mw * h))
 if len(usd) > 1:
     print("usd_apart=%.2f" % (max(usd.values()) - min(usd.values())))
+if len(t) > 1:
     print("t_apart=%.3f" % (max(t.values()) - min(t.values())))
