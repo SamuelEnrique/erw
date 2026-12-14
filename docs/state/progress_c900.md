@@ -69,6 +69,7 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 - 16:03 Land3 brought to the landing's content: notes2's 62 files (63f33b19a; none holds the SEC contact string, checked whole and by its email part; no em dash; no frozen file). Tests reading docs/methods/curtailment.md: 152 passed, 11 skipped. Local build exit 0; check-reviewer-links --port 4951: 600 pages, 1,867 links, 0 faults. scv_freeze check on land3 read. Landing waits for GitHub's daily run to end.
 - 16:25 GitHub's daily still in its main step (2 h so far). Window 910 added C910-12 (44d238d5c) and C910-13 (641ab113b); C910-9 to C910-13 all stand on C910-8 and wait for the cut onto C910-7 asked in land3's landing file.
 - 16:55 GitHub's daily still in its main step (2 h 30 min; the job's limit is 300 min, to 19:00). Land3 keeps waiting for its end; the data machine's run starts at 17:00 in the main checkout.
+- 17:10 GitHub's daily still in its main step (2 h 45 min). The data machine's run started at 17:00 and waits for the data lock, which run 49303406502 holds (to 19:45 at most).
 ## To finish (if this window stops before Part C lands)
 
 Part C (`wip/c900-C`, head `5497c5364`, merged with main 6173ffb67 at 13:38 UTC; scv_freeze check exit 0) lands only after 22:30 UTC on 14 December (after
