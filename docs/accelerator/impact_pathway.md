@@ -139,6 +139,17 @@ copy.
   - New requests: ERCOT's March 2026 report to TAC, page 3: "ERCOT has recently received 137 new LLI submissions.
     Preliminary review indicates these total approximately 140,000 MW" (https://www.ercot.com/files/docs/2026/03/12/March-TAC-Report.pdf,
     retrieved 13 December 2026, read 14 December 2026) [E2]. A request is not a built facility.
+- **Large load asking to connect, California (CAISO's utilities).** Not a table held: two decks of the California
+  Energy Commission, read today from copies fetched today after its robots file (14 December 2026; addresses and sha256
+  in `runs/c900/raw_cec/manifest.csv`; reprinted by `runs/c900/cec_read.py`) [E4]:
+  - "In December 2025, utilities operating in CAISO reported" data-center capacity requests of 23,278 MW: 5,086 MW
+    signed agreements, 9,587 MW active applications and 8,604 MW inquiries (the three add to 23,277; the deck prints
+    23,278) (https://www.energy.ca.gov/sites/default/files/2026-08/Data_Center_Data_Collection_and_Forecasting_ada.pdf,
+    slide 5).
+  - Applications without inquiries, PG&E 5,808 MW (December 2024) and 10,080 MW (summer 2025); SCE 963 MW and 143 MW
+    (https://www.energy.ca.gov/sites/default/files/2025-11/2025_IEPR_Preliminary_Data_Center_Forecast_ada.pdf, slide 7).
+  - Requested capacity, not load: the CEC's method takes a data center's peak as about 67 percent of its requested
+    capacity (the same deck) and weights each status by a confidence level.
 - **Large load, other grids.** No grid but ERCOT is held as a measured public series of requests. NYISO's load queue is
   held but needs NYISO's written permission, so no figure of it is given here. Utilities' own printed totals are held
   (`utility_large_load_queue_totals`, 35 rows, each with its document) but their definitions differ and are not added.
@@ -182,7 +193,8 @@ Low, base and high tons per decision are the smallest, median and largest margin
 **A gigaton a year, plainly.** At the base tons per GW (1,036,709 t), a gigaton a year takes 965 GW of large load a year
 whose grid the ERW decides outright (`s` = 1); 9,646 GW at `s` = 0.1. At the high figure (2,233,938 t per GW) it takes
 448 GW a year at `s` = 1; at the low figure (34,865 t per GW) 28,682 GW [G2]. ERCOT approved about 1.9 GW a year to
-energize [E3] and received about 140 GW of requests in its recent wave [E2]. At the battery line's marginal
+energize [E3] and received about 140 GW of requests in its recent wave [E2]; California's utilities reported 23.3 GW of
+data-center capacity requests in December 2025 [E4]. At the battery line's marginal
 figure (398 t a choice), a gigaton a year takes 2,515,533 battery hub choices a year [G3]; curtailed energy used in full gives
 about one eighty-seventh of a gigaton at the base rate [G4]. None of the decisions counted here reaches a gigaton a year
 on the tables held.
@@ -193,7 +205,7 @@ on the tables held.
   marginal figures here are short-run and fossil-only.
 - A measured load factor for large loads (ERCOT's observed peak over approved MW is one input, [E1] and [E3], but not an
   energy figure).
-- Measured requests for grids other than ERCOT in a public series.
+- Measured requests for grids other than ERCOT in a public series (California's is two dated totals, [E4]).
 - The ERW's share `s`: no table measures it.
 
 ## Reproduce
@@ -205,5 +217,6 @@ python runs/c900/impact_pathway.py --root <the data machine's checkout> > runs/c
 Tables read: `carbon_intensity_hourly`, `epa_avert_co2_rates_annual`, `iso_curtailment_monthly`,
 `ercot_wind_solar_hsl_daily`, `ercot_large_load_status`, `interconnection_queue_summary`; files read:
 `site/data/decisions/worked.json`, `worked_marginal.json`, `site/data/battery_carbon.json`,
-`battery_carbon_marginal.json`. Each table's license and last run are printed on the output's first line for it
+`battery_carbon_marginal.json`. California's request figures [E4]: `python runs/c900/cec_read.py` (no request; reads the
+saved text of the CEC's decks). Each table's license and last run are printed on the output's first line for it
 ([A1], [C0], [C2], [E0], [F0]).

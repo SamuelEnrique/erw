@@ -4,6 +4,9 @@ Short bullets, newest first. Times UTC. Model spend: USD 0. Progress, one line a
 
 ## Newest first
 
+- **12:24 Part A: California's requests added** (impact_pathway.md, section 2, [E4]). The California Energy
+  Commission's August 2026 deck: utilities in CAISO reported 23,278 MW of data-center capacity requests in December 2025
+  (5,086 signed, 9,587 active applications, 8,604 inquiries). Two dated totals, not a series.
 - **12:16 Part E: Oncor's large-load queue by quarter, 2024 to 2026** (the same document, internal). Oncor's quarterly
   earnings releases (SEC, 8-K Exhibit 99.1) count its LC&I interconnection queue: 299 requests (31 March 2024) to 795
   (30 September 2026); data-center gigawatts from 156 (31 March 2025) to about 293. These are stocks: no release says
