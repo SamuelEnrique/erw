@@ -1775,7 +1775,9 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
     w_of = {e["id"]: i for i, e in enumerate(near, 1)}
     order_ = [w_of[f["id"]] for f in fit["drawable"] if f["id"] in w_of][:4] if own_first else []
     order_words = (" Write " + ", ".join(f"trend {k} on [W{w}]" for k, w in enumerate(order_, 1))
-                   + ": each is a different measure of the niche's own question, and a run can draw it. " if len(order_) >= 2 else " ")
+                   + ": each is a different measure of the niche's own question, and a run can draw it; write each of these trends even "
+                   "where the notes say little of it, about what its series shows over the years it holds (its rise or fall, its "
+                   "highest and lowest), and never on another series in its place. " if len(order_) >= 2 else " ")
     own_rule = (f"The series marked \"the niche's own series\" measure this niche's own question ({fit['question']}):{order_words}Write the trends on "
                 "them, one trend a series and each on a different measure (the words after \"the niche's own series:\"; two series of one "
                 "measure are one measure, and the second is not drawn), before any other series; a trend is written on an unmarked "
