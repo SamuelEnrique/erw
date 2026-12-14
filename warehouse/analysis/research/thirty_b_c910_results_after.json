@@ -1,13 +1,13 @@
 {
  "asked_on": "14 December 2026",
  "summary": {
-  "answered": 20,
+  "answered": 21,
   "refused": 4,
-  "for the planner": 6,
+  "for the planner": 5,
   "right_refusals": 2,
   "usd": 0.0,
   "questions": 30,
-  "reproduced": 20
+  "reproduced": 21
  },
  "rows": [
   {
@@ -46,7 +46,7 @@
    "subject": "power",
    "expect": "unsure",
    "question": "How many MW of solar began operating in Texas in 2025, against wind?",
-   "seconds": 1.6
+   "seconds": 2.0
   },
   {
    "outcome": "answered",
@@ -105,7 +105,7 @@
    "subject": "transmission",
    "expect": "answer",
    "question": "How long did wind projects that reached operation in the Southwest Power Pool take from interconnection request to operation, against ERCOT?",
-   "seconds": 0.7
+   "seconds": 0.6
   },
   {
    "outcome": "answered",
@@ -143,7 +143,7 @@
    "subject": "transmission",
    "expect": "answer",
    "question": "What share of the solar projects that entered CAISO's interconnection queue in 2019 have reached operation?",
-   "seconds": 1.2
+   "seconds": 1.1
   },
   {
    "outcome": "answered",
@@ -165,7 +165,7 @@
    "subject": "power",
    "expect": "unsure",
    "question": "How many MWh of solar did CAISO curtail in each month of 2025?",
-   "seconds": 0.8
+   "seconds": 0.6
   },
   {
    "outcome": "answered",
@@ -202,19 +202,40 @@
    "subject": "storage",
    "expect": "answer",
    "question": "What did a 4-hour battery at CAISO's SP15 hub earn per MW in each of the last twelve months?",
-   "seconds": 0.8
+   "seconds": 0.6
   },
   {
-   "outcome": "for the planner",
-   "answer": null,
-   "sentence": null,
-   "numbers": {},
-   "why": "none",
+   "outcome": "answered",
+   "answer": "battery_counties",
+   "sentence": "In October 2026, the most battery storage operating in Texas was in Brazoria County, 2,010 MW in 20 battery generators EIA-860M lists; then Pecos (1,010 MW), Fort Bend (850 MW), Harris (776 MW), Hidalgo (758 MW); the state's 19,805 MW stand in 93 counties",
+   "numbers": {
+    "month": "2026-10",
+    "state_mw": 19804.9,
+    "state_generators": 271,
+    "counties": 93,
+    "no_county_generators": 0,
+    "top_1_county": "Brazoria",
+    "top_1_mw": 2010.2,
+    "top_1_generators": 20,
+    "top_2_county": "Pecos",
+    "top_2_mw": 1010.1,
+    "top_2_generators": 12,
+    "top_3_county": "Fort Bend",
+    "top_3_mw": 850.0,
+    "top_3_generators": 5,
+    "top_4_county": "Harris",
+    "top_4_mw": 776.2,
+    "top_4_generators": 12,
+    "top_5_county": "Hidalgo",
+    "top_5_mw": 757.9,
+    "top_5_generators": 16
+   },
+   "reproduced": true,
    "id": "d08",
    "subject": "storage",
    "expect": "unsure",
    "question": "Which county in Texas has the most battery storage operating?",
-   "seconds": 0.0
+   "seconds": 0.8
   },
   {
    "outcome": "answered",
@@ -253,7 +274,7 @@
    "subject": "storage",
    "expect": "unsure",
    "question": "In how many of the last twelve months did a 2-hour battery in ERCOT earn less than 3,000 dollars per MW?",
-   "seconds": 0.8
+   "seconds": 0.6
   },
   {
    "outcome": "answered",
@@ -351,7 +372,7 @@
    "subject": "prices",
    "expect": "unsure",
    "question": "What was the average day-ahead price at CAISO's NP15 hub in 2025, against SP15?",
-   "seconds": 10.1
+   "seconds": 10.2
   },
   {
    "outcome": "answered",
@@ -408,7 +429,7 @@
    "subject": "prices",
    "expect": "unsure",
    "question": "What would a flat 500 MW load have paid for day-ahead energy in SPP in 2025, and how many tons of CO2 did it carry?",
-   "seconds": 9.4
+   "seconds": 8.8
   },
   {
    "outcome": "answered",
@@ -443,7 +464,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "What did commercial customers pay per kWh for electricity in Georgia in 2025, against North Carolina and against Tennessee?",
-   "seconds": 7.1
+   "seconds": 6.3
   },
   {
    "outcome": "answered",
@@ -531,7 +552,7 @@
    "subject": "power",
    "expect": "answer",
    "question": "How much electricity did Arizona generate from natural gas in 2025, against nuclear?",
-   "seconds": 1.1
+   "seconds": 0.8
   },
   {
    "outcome": "for the planner",
@@ -596,7 +617,7 @@
    "subject": "storage",
    "expect": "answer",
    "question": "Which states added the most battery storage in 2025?",
-   "seconds": 0.8
+   "seconds": 0.9
   },
   {
    "outcome": "answered",
@@ -616,7 +637,7 @@
    "subject": "gas",
    "expect": "answer",
    "question": "How much liquefied natural gas did the United States export in 2025, against 2024?",
-   "seconds": 0.6
+   "seconds": 0.8
   },
   {
    "outcome": "refused",
@@ -654,7 +675,7 @@
    "subject": "carbon",
    "expect": "answer",
    "question": "What did a California carbon allowance cost at the latest auction, against a year before?",
-   "seconds": 0.6
+   "seconds": 0.7
   },
   {
    "outcome": "for the planner",
