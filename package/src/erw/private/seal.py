@@ -103,12 +103,18 @@ DATABASE_EVENTS = frozenset({"sqlite3.connect", "sqlite3.connect/handle", "sqlit
 #   os.mkfifo and os.mknod make a node on disk; readline writes its history to a path.
 #   _posixsubprocess.fork_exec starts a program (Linux and macOS): multiprocessing's spawn and forkserver methods and
 #     its resource tracker call it without subprocess, and on Python 3.12 and 3.13 it raises no event.
+#   _posixshmem.shm_open and shm_unlink (Linux and macOS) make and remove a block of shared memory by its name, as
+#     multiprocessing.shared_memory does. On Linux the block is a file under /dev/shm that any program of the machine
+#     with the right can read, and it stays after the run ends until it is removed or the machine restarts: a write
+#     outside the workspace that no event of the hook names (found on 14 December 2026 sweeping the gate's find's
+#     relatives; the method note had said that memory shared by name makes no file, which on Linux is not so).
 PAST_THE_HOOK = (
     ("_overlapped", ("ConnectPipe", "WSAConnect", "BindLocal")),
     ("dbm", ("open",)), ("dbm.gnu", ("open",)), ("dbm.ndbm", ("open",)), ("_gdbm", ("open",)), ("_dbm", ("open",)),
     ("os", ("mkfifo", "mknod")), ("posix", ("mkfifo", "mknod")),
     ("readline", ("write_history_file", "append_history_file")),
     ("_posixsubprocess", ("fork_exec",)),
+    ("_posixshmem", ("shm_open", "shm_unlink")),
 )
 # _overlapped.Overlapped is the object of one Windows operation that ends later. While a seal is open it may read
 # and be asked how it ended, and nothing else: its other operations connect a socket made before the seal to an
