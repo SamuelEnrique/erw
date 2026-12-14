@@ -69,6 +69,7 @@ AVOID = ("price", " cost ", " costs ", " fee ", " fees ", "withdr", "how many pr
 COVERS = set(one.COVERS) | {"cost", "pay"}
 TAKES_QUESTION = True
 ANY_YEAR = True
+SPANS = True      # session 23044: "since 2021" and "over the last five years" are read here (the card's own span) or refused by name here
 TABLES = ["interconnection_durations"]
 # the table is public and its one publisher is Berkeley Lab, so no publisher's rows are named here (READS is for a table that holds a held
 # publisher's rows). The regions read are the one-grid answer's; every other region's rows are dropped as the table is read
@@ -123,7 +124,19 @@ def read_question(question):
         raise NoData("the question names more than one fuel; this answer reads one, or all")
     years = sorted(set(re.findall(r"\b((?:19|20)\d\d)\b", q)))
     rng = re.search(r"\b((?:19|20)\d\d) to ((?:19|20)\d\d)\b", q)
-    if len(years) == 2 and rng:      # the card's own span, "2021 to 2025", is read in compute (the one-grid answer's rule)
+    # chain 910 (session 23044, the sixth thirty's ha05): "among projects finished since 2021" names the card's own span when 2021 is the
+    # first of the five latest years; the engine refused every "since" before the answer was tried (SPANS, below). Another span is refused
+    # by name, here or in compute
+    since = re.search(r"\bsince (?:the (?:start|beginning) of )?((?:19|20)\d\d)\b", q)
+    lastn = re.search(r"\b(?:in|over|during) the (?:last|past) (\d+|two|three|four|five|six|seven|eight|nine|ten) years?\b", q)
+    if lastn and lastn.group(1) not in ("5", "five"):
+        raise NoData(f"the question asks for {lastn.group(0).strip()}; this answer reads one year of operation, or the five latest years in the file")
+    if re.search(r"\bsince (?:the (?:start|beginning|end) of )?(?:january|february|march|april|may|june|july|august|september|october|november|december)\b", q) \
+            or re.search(r"\bsince the end of (?:19|20)\d\d\b", q):
+        raise NoData("the question names a span from a month or from a year's end; this answer reads one year of operation, or the five latest years in the file")
+    if since and len(years) == 1:
+        year = (int(since.group(1)), None)      # to the file's last year: read in compute, where that year is known
+    elif len(years) == 2 and rng:      # the card's own span, "2021 to 2025", is read in compute (the one-grid answer's rule)
         year = (int(rng.group(1)), int(rng.group(2)))
     elif len(years) > 1:
         raise NoData("the question names more than one year; this answer reads one year of operation, or the five latest")
@@ -232,7 +245,9 @@ def compute(in_dir=None, question=None):
     oy = d["operation_year"].astype(int)
     first, last = int(oy.min()), int(oy.max())
     if isinstance(year, tuple):
-        if year != (last - 4, last):
+        if year[1] is None and year[0] != last - 4:      # session 23044: "since 2019" is not the card's span
+            raise NoData(f"this answer reads one year of operation, or the five latest years in the file ({last - 4} to {last}), not every year since {year[0]}")
+        if year[1] is not None and year != (last - 4, last):
             raise NoData(f"this answer reads one year of operation, or the five latest years in the file ({last - 4} to {last}), not {year[0]} to {year[1]}")
         year = None
     if year and not first <= year <= last:

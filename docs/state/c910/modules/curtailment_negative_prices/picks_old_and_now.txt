@@ -1,0 +1,218 @@
+questions: 595 | of them in the record of 22:57 UTC: 550 | modules now: 55
+the words for a part of the day, all in AVOID now: True 
+
+1. the record against this module's old AVOID today (a difference is not this module's: MATCH and the rest of it did not change): 1
+   thirty_c_c910:z08: large_load_waits_stated -> none (place)
+       How long does a 100 MW load wait for an interconnection in Georgia?
+
+2. picks that moved with this session's AVOID (old -> now): 23
+   MOVED thirty_d_c910:fd06: none (measure) -> curtailment_hours_price_co2
+       How many hours of 2025 had a negative day-ahead price at CAISO's SP15, and in how many of them was CAISO curtailing solar?
+   MOVED probe:3: none (measure) -> curtailment_hours_price_co2
+       How many hours of 2025 had a negative day-ahead price at CAISO's SP15, and in how many of them was CAISO curtailing solar?
+   MOVED probe:9: none (measure) -> curtailment_hours_price_co2
+       How many hours of 2025 had a day-ahead price under zero while CAISO was curtailing wind?
+   MOVED probe:30: none (measure) -> curtailment_hours_price_co2
+       How many hours of 2025 had a day-ahead price below USD 10 per MWh while CAISO was curtailing solar?
+   MOVED probe:47: none (measure) -> curtailment_hours_price_co2
+       How many hours of 2025 had a negative real-time price at CAISO's SP15, and in how many of them was CAISO curtailing solar?
+   MOVED probe:48: none (measure) -> curtailment_hours_price_co2
+       How many hours of 2025 had a negative day-ahead price at SPP's South hub, and in how many of them was SPP curtailing wind?
+   MOVED probe:49: ercot_hub_price -> curtailment_hours_price_co2
+       How many hours of 2025 had a negative day-ahead price at ERCOT's West hub, and in how many of them was ERCOT curtailing wind?
+   MOVED probe:53: none (measure) -> curtailment_hours_price_co2
+       How many hours of 2026 had a negative day-ahead price at CAISO's SP15, and in how many of them was CAISO curtailing solar?
+   MOVED probe:54: none (measure) -> curtailment_hours_price_co2
+       How many hours of 2022 had a negative day-ahead price at CAISO's SP15, and in how many of them was CAISO curtailing solar?
+   MOVED probe:55: none (measure) -> none (period)
+       How many hours of June 2025 had a negative day-ahead price at CAISO's SP15, and in how many of them was CAISO curtailing solar?
+   MOVED probe:58: none (measure) -> curtailment_hours_price_co2
+       How many hours of 2025 had a negative day-ahead price at SP15 against NP15, and in how many of them was CAISO curtailing solar?
+   MOVED probe:59: none (measure) -> curtailment_hours_price_co2
+       How many hours of 2025 had a day-ahead price at or below zero at SP15 while CAISO was curtailing solar?
+   MOVED probe:72: none (measure) -> curtailment_hours_price_co2
+       How many hours of 2025 had a day-ahead price below zero at SP15, and how many of those were hours in which CAISO curtailed solar?
+   MOVED probe:73: none (measure) -> curtailment_hours_price_co2
+       How many hours of 2025 had a negative day-ahead price in CAISO, and in how many of them was CAISO curtailing solar?
+   MOVED probe:74: none (measure) -> curtailment_hours_price_co2
+       How many hours of 2025 had a day-ahead price below zero while CAISO was curtailing wind or solar?
+   MOVED probe:75: none (measure) -> curtailment_hours_price_co2
+       How many hours of 2025 had a day-ahead price under zero at NP15 while CAISO was curtailing wind?
+   MOVED probe:76: none (measure) -> curtailment_hours_price_co2
+       How many hours of 2025 had a negative day-ahead price at SP15, and in how many of them was CAISO curtailing more than 500 MWh of solar?
+   MOVED probe:77: none (measure) -> curtailment_hours_price_co2
+       How many hours of the last twelve months had a negative day-ahead price in CAISO, and in how many of them was CAISO curtailing solar?
+   MOVED probe:78: none (measure) -> curtailment_hours_price_co2
+       How many hours of 2024 had a negative day-ahead price at CAISO's SP15, and in how many of them was CAISO curtailing solar?
+   MOVED probe:79: caiso_curtailment_hours -> curtailment_hours_price_co2
+       How many hours of 2025 was CAISO curtailing solar, and how many tons of CO2 did the grid emit in those hours?
+   MOVED probe:80: caiso_curtailment_hours -> curtailment_hours_price_co2
+       How many hours of 2025 had solar curtailment in CAISO, and what was the grid's CO2 rate in them?
+   MOVED probe:81: caiso_curtailment_hours -> curtailment_hours_price_co2
+       How many hours of 2025 had solar curtailment in CAISO overnight?
+   MOVED probe:86: none (measure) -> curtailment_hours_price_co2
+       How many hours of 2025 had a negative day-ahead price at SP15, or one below 5 dollars, while CAISO was curtailing solar?
+   of them, in a question set, the stored answers or an EXAMPLE (not the probe list): ['thirty_d_c910:fd06']
+   of them, taken from another written answer (the pick before was a module): ['probe:49 (ercot_hub_price)', 'probe:79 (caiso_curtailment_hours)', 'probe:80 (caiso_curtailment_hours)', 'probe:81 (caiso_curtailment_hours)']
+   of them, moved to something other than this module: ['probe:55']
+
+3. picks that moved because of the words for a part of the day (now without them -> now): 0
+   of them, not in the probe list: []
+
+4. every probe question: old -> now
+   probe:3: none (measure) -> curtailment_hours_price_co2
+       How many hours of 2025 had a negative day-ahead price at CAISO's SP15, and in how many of them was CAISO curtailing solar?
+   probe:4: none (measure) -> none (measure)
+       In how many hours of 2025 was the day-ahead price at SP15 below zero, and in how many of those hours was CAISO curtailing solar?
+   probe:5: curtailment_hours_price_co2 -> curtailment_hours_price_co2
+       Of the hours in 2025 with a negative day-ahead price at SP15, how many were hours in which CAISO curtailed solar?
+   probe:6: none (measure) -> none (measure)
+       In how many hours of 2025 was CAISO curtailing solar while prices were negative?
+   probe:7: curtailment_hours_price_co2 -> curtailment_hours_price_co2
+       In the hours CAISO curtailed solar in 2025, how often was the day-ahead price negative?
+   probe:8: none (measure) -> none (measure)
+       What share of the hours CAISO curtailed wind or solar in 2025 had a day-ahead price below zero?
+   probe:9: none (measure) -> curtailment_hours_price_co2
+       How many hours of 2025 had a day-ahead price under zero while CAISO was curtailing wind?
+   probe:10: none (measure) -> none (measure)
+       Number of hours with negative day-ahead prices in CAISO over the last twelve months, and the number of them with solar curtailment
+   probe:12: caiso_curtailment_hours -> caiso_curtailment_hours
+       In how many hours of 2025 was CAISO curtailing solar, and how many MWh did it curtail in those hours?
+   probe:13: caiso_curtailment_hours -> caiso_curtailment_hours
+       In how many hours of 2025 was CAISO curtailing solar?
+   probe:14: caiso_curtailment_hours -> caiso_curtailment_hours
+       How many hours did CAISO curtail wind in 2024?
+   probe:15: caiso_curtailment_hours -> caiso_curtailment_hours
+       In how many hours of 2025 did CAISO curtail more than 1,000 MWh of solar?
+   probe:16: caiso_curtailment_hours -> caiso_curtailment_hours
+       What share of the hours of 2025 had solar curtailment in CAISO?
+   probe:17: caiso_curtailment_hours -> caiso_curtailment_hours
+       How much solar and wind did CAISO curtail in 2025, and in how many hours?
+   probe:18: caiso_curtailment_hours -> caiso_curtailment_hours
+       In how many hours of June 2025 was CAISO curtailing wind?
+   probe:19: caiso_curtailment_hours -> caiso_curtailment_hours
+       In how many hours of 2026 so far was CAISO curtailing wind or solar?
+   probe:21: hub_price_year -> hub_price_year
+       In how many hours of 2025 was the day-ahead price at CAISO's SP15 hub negative?
+   probe:22: hub_price_year -> hub_price_year
+       How many hours did the SP15 day-ahead price go negative in 2024?
+   probe:23: hub_price_year -> hub_price_year
+       How many hours of 2025 had a negative day-ahead price at CAISO's SP15?
+   probe:24: hub_price_year -> hub_price_year
+       In how many hours of 2025 was the day-ahead price at CAISO's NP15 hub below zero?
+   probe:25: spp_hub_year -> spp_hub_year
+       In how many hours of 2025 was the day-ahead price at SPP's South hub below zero?
+   probe:26: ercot_hub_price -> ercot_hub_price
+       In how many hours of 2025 was the real-time price at ERCOT's West hub below zero?
+   probe:28: none (measure) -> none (measure)
+       In how many hours of 2025 was CAISO curtailing solar, and what was the day-ahead price in those hours?
+   probe:29: none (measure) -> none (measure)
+       In how many hours of 2025 was CAISO curtailing solar while the day-ahead price was above 50 dollars per MWh?
+   probe:30: none (measure) -> curtailment_hours_price_co2
+       How many hours of 2025 had a day-ahead price below USD 10 per MWh while CAISO was curtailing solar?
+   probe:31: none (measure) -> none (measure)
+       In how many hours of 2025 was CAISO curtailing solar, and what did power cost in them?
+   probe:32: caiso_curtailment_hours -> caiso_curtailment_hours
+       In how many hours of 2025 was CAISO curtailing solar, and how many tons of CO2 did the grid emit in those hours?
+   probe:33: caiso_curtailment_hours -> caiso_curtailment_hours
+       In how many hours of 2025 was CAISO curtailing solar, and what was the grid's CO2 rate in those hours?
+   probe:34: caiso_curtailment_hours -> caiso_curtailment_hours
+       In how many hours of 2025 was CAISO curtailing solar, and how many dollars was that?
+   probe:35: caiso_curtailment_hours -> caiso_curtailment_hours
+       How many hours did CAISO curtail solar overnight in 2025?
+   probe:36: caiso_curtailment_hours -> caiso_curtailment_hours
+       How many hours did CAISO curtail wind at night in 2025?
+   probe:37: none (none) -> none (none)
+       In how many hours of 2025 was CAISO curtailing solar at 5 pm?
+   probe:38: caiso_curtailment_hours -> caiso_curtailment_hours
+       In how many hours of 2025 was CAISO curtailing solar in the morning?
+   probe:39: none (none) -> none (none)
+       In how many hours of 2025 was CAISO curtailing solar at each hour of the day?
+   probe:40: none (measure) -> none (measure)
+       What share of the hours of 2025 had solar curtailment in CAISO, and what was the price?
+   probe:41: caiso_curtailment_hours -> caiso_curtailment_hours
+       In how many hours of 2025 was CAISO curtailing solar that batteries could have stored?
+   probe:42: caiso_curtailment_hours -> caiso_curtailment_hours
+       In how many hours of 2025 was CAISO curtailing solar for local congestion?
+   probe:43: none (measure) -> none (measure)
+       In how many hours of 2025 was SPP curtailing wind, and what was the price?
+   probe:44: none (none) -> none (none)
+       How many hours did the Southwest Power Pool curtail wind between midnight and 6 a.m. in 2025?
+   probe:45: none (none) -> none (none)
+       In how many hours of 2025 was ERCOT curtailing wind while prices were negative?
+   probe:47: none (measure) -> curtailment_hours_price_co2
+       How many hours of 2025 had a negative real-time price at CAISO's SP15, and in how many of them was CAISO curtailing solar?
+   probe:48: none (measure) -> curtailment_hours_price_co2
+       How many hours of 2025 had a negative day-ahead price at SPP's South hub, and in how many of them was SPP curtailing wind?
+   probe:49: ercot_hub_price -> curtailment_hours_price_co2
+       How many hours of 2025 had a negative day-ahead price at ERCOT's West hub, and in how many of them was ERCOT curtailing wind?
+   probe:50: none (held) -> none (held)
+       How many hours of 2025 had a negative day-ahead price in New York, and in how many of them was New York curtailing wind?
+   probe:51: none (held) -> none (held)
+       How many hours of 2025 had a negative day-ahead price in MISO, and in how many of them was MISO curtailing wind?
+   probe:52: none (held) -> none (held)
+       How many hours of 2025 had a negative day-ahead price in New England, and in how many of them was New England curtailing solar?
+   probe:53: none (measure) -> curtailment_hours_price_co2
+       How many hours of 2026 had a negative day-ahead price at CAISO's SP15, and in how many of them was CAISO curtailing solar?
+   probe:54: none (measure) -> curtailment_hours_price_co2
+       How many hours of 2022 had a negative day-ahead price at CAISO's SP15, and in how many of them was CAISO curtailing solar?
+   probe:55: none (measure) -> none (period)
+       How many hours of June 2025 had a negative day-ahead price at CAISO's SP15, and in how many of them was CAISO curtailing solar?
+   probe:56: curtailment_hours_price_co2 -> curtailment_hours_price_co2
+       Why were day-ahead prices negative in the hours CAISO curtailed solar in 2025?
+   probe:57: curtailment_hours_price_co2 -> curtailment_hours_price_co2
+       Why were prices negative in California in 2025 when CAISO curtailed solar?
+   probe:58: none (measure) -> curtailment_hours_price_co2
+       How many hours of 2025 had a negative day-ahead price at SP15 against NP15, and in how many of them was CAISO curtailing solar?
+   probe:59: none (measure) -> curtailment_hours_price_co2
+       How many hours of 2025 had a day-ahead price at or below zero at SP15 while CAISO was curtailing solar?
+   probe:60: curtailment_hours_price_co2 -> curtailment_hours_price_co2
+       How negative was the day-ahead price at SP15 in the hours CAISO curtailed solar in 2025?
+   probe:61: curtailment_hours_price_co2 -> curtailment_hours_price_co2
+       At which hours of the day were day-ahead prices negative while CAISO was curtailing solar in 2025?
+   probe:62: curtailment_hours_price_co2 -> curtailment_hours_price_co2
+       What would a 50 MW load have paid in the hours CAISO curtailed solar in 2025 while prices were negative?
+   probe:64: curtailment_hours_price_co2 -> curtailment_hours_price_co2
+       In the hours CAISO curtailed solar or wind in 2025, what was the day-ahead price and the grid's CO2 rate, against the other hours?
+   probe:65: curtailment_hours_price_co2 -> curtailment_hours_price_co2
+       At which hours of the day did CAISO curtail the most solar in 2025?
+   probe:66: curtailment_hours_price_co2 -> curtailment_hours_price_co2
+       In the hours CAISO curtailed wind or solar in 2025, what was the average day-ahead price at SP15?
+   probe:67: curtailment_hours_price_co2 -> curtailment_hours_price_co2
+       What would a 50 MW load that ran only in the hours CAISO curtailed solar in 2025 have paid for day-ahead energy, against running in every hour?
+   probe:68: hub_price_year -> hub_price_year
+       What was the day-ahead price at CAISO's SP15 hub over 2025: its highest and lowest hour, its hours below zero, and its mean?
+   probe:69: curtailment_year -> curtailment_year
+       How much wind and solar did CAISO curtail in 2025, in MWh, against the year before?
+   probe:70: none (none) -> none (none)
+       What would a battery have paid to charge only in the hours CAISO curtailed solar in 2025?
+   probe:72: none (measure) -> curtailment_hours_price_co2
+       How many hours of 2025 had a day-ahead price below zero at SP15, and how many of those were hours in which CAISO curtailed solar?
+   probe:73: none (measure) -> curtailment_hours_price_co2
+       How many hours of 2025 had a negative day-ahead price in CAISO, and in how many of them was CAISO curtailing solar?
+   probe:74: none (measure) -> curtailment_hours_price_co2
+       How many hours of 2025 had a day-ahead price below zero while CAISO was curtailing wind or solar?
+   probe:75: none (measure) -> curtailment_hours_price_co2
+       How many hours of 2025 had a day-ahead price under zero at NP15 while CAISO was curtailing wind?
+   probe:76: none (measure) -> curtailment_hours_price_co2
+       How many hours of 2025 had a negative day-ahead price at SP15, and in how many of them was CAISO curtailing more than 500 MWh of solar?
+   probe:77: none (measure) -> curtailment_hours_price_co2
+       How many hours of the last twelve months had a negative day-ahead price in CAISO, and in how many of them was CAISO curtailing solar?
+   probe:78: none (measure) -> curtailment_hours_price_co2
+       How many hours of 2024 had a negative day-ahead price at CAISO's SP15, and in how many of them was CAISO curtailing solar?
+   probe:79: caiso_curtailment_hours -> curtailment_hours_price_co2
+       How many hours of 2025 was CAISO curtailing solar, and how many tons of CO2 did the grid emit in those hours?
+   probe:80: caiso_curtailment_hours -> curtailment_hours_price_co2
+       How many hours of 2025 had solar curtailment in CAISO, and what was the grid's CO2 rate in them?
+   probe:81: caiso_curtailment_hours -> curtailment_hours_price_co2
+       How many hours of 2025 had solar curtailment in CAISO overnight?
+   probe:82: none (measure) -> none (measure)
+       In the solar hours of 2025, what was the day-ahead price when CAISO curtailed?
+   probe:83: none (measure) -> none (measure)
+       What was the day-ahead price in the evening hours when CAISO curtailed wind in 2025?
+   probe:84: none (measure) -> none (measure)
+       In the daytime hours of 2025 in which CAISO curtailed solar, what was the grid's CO2 rate?
+   probe:85: curtailment_hours_price_co2 -> curtailment_hours_price_co2
+       In the hours CAISO curtailed solar in 2025 with a negative day-ahead price, what was the grid's CO2 rate?
+   probe:86: none (measure) -> curtailment_hours_price_co2
+       How many hours of 2025 had a negative day-ahead price at SP15, or one below 5 dollars, while CAISO was curtailing solar?

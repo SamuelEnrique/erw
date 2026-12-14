@@ -44,6 +44,12 @@ NOT_GIVEN = (((" local", "congestion", "system wide", "systemwide", "oversupply"
              ((" price", "batter", "charg", "worth", "value", "negative", "below zero", "of generation", "of output", "of production"),
               "the question asks for more than the count of hours (prices, batteries, what the energy was worth, or a share of output); this answer "
               "gives the clock hours with curtailment and the MWh curtailed in them"),
+             # chain 910 (session 23044, the sixth thirty's hd02): "while its grid was dirtier than 200 kg of CO2 per MWh" was given every hour
+             ((" co2 ", " carbon ", "emission", " dirtier ", " cleaner ", " dirtiest ", " cleanest ", " kg ", " kilograms ", " intensity "),
+              "the question sets the hours of curtailment beside the grid's CO2 rate; this answer counts the clock hours with curtailment and reads "
+              "no CO2 rate, and no answer counts the hours above or below a rate. Held: the grid's average CO2 rate in the hours CAISO curtailed "
+              "against the other hours (\"In the hours CAISO curtailed solar or wind in 2025, what was the day-ahead price and the grid's CO2 "
+              "rate, against the other hours?\")"),
              ((" spp ", " southwest power pool "),
               "the Southwest Power Pool's curtailment is held by day, not by hour, in the tables an answer may read (its hourly table is internal "
               "until it is matched against SPP's market monitor); this answer counts CAISO's hours"))

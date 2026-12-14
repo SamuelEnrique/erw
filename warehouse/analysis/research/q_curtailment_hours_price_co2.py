@@ -21,6 +21,17 @@ of that table), with its caveats. A load that runs in curtailment hours is not s
 curtailed: CAISO publishes one figure for its whole system and nothing says where on the grid a curtailment was. Day-ahead
 energy only: no real-time price, no transmission, capacity, delivery or ancillary charge. ERCOT has no curtailment table
 in the warehouse and SPP's is daily: both are refused by name.
+
+Chain 910 (session 23038, the fourth thirty's fd06): the hours with a day-ahead price below zero. When the question asks
+how many hours had a price below zero (negative, below zero, under zero, less than zero) together with curtailment, the same
+hours compared are counted by their price: the hours with a day-ahead price below zero (at the hub named, else at the plain mean
+of SP15 and NP15), how many of them were curtailment hours, that share, and the other way round, the share of the
+curtailment hours that had a price below zero. A price of exactly zero is not below zero, and the hours at exactly zero
+are counted beside. The hours that hold a price and no CO2 rate are not compared, as in every figure of this answer; their
+count below zero is given apart, so that the count over every hour with a price can be read. The file's 24 rows gain these
+counts by hour of the day, and only then. A level other than zero, "at or below zero", why prices were below zero, how far
+below, a load or a CO2 rate in those hours, and their hours of the day are refused by name; so is a count of hours asked
+with no price below zero, whose count of curtailment hours is the curtailment-hours answer's.
 """
 
 import datetime as dt
@@ -38,14 +49,16 @@ NAME = "curtailment_hours_price_co2"
 TITLE = "THE HOURS CAISO CURTAILED WIND OR SOLAR: THEIR DAY-AHEAD PRICE AND CO2 RATE"
 ASKS = ("In the clock hours in which CAISO curtailed wind or solar, over a year named or the last twelve whole months: what was the day-ahead price and "
         "the grid's average CO2 rate against the other hours, what would a load of a stated MW have paid and carried in those hours against the same "
-        "load in every hour, and at which hours of the day does the curtailment fall?")
+        "load in every hour, and at which hours of the day does the curtailment fall? Or: in how many of those hours compared was the day-ahead "
+        "price below zero, and in how many of the hours below zero was CAISO curtailing?")
 EXAMPLE = "In the hours CAISO curtailed solar or wind in 2025, what was the day-ahead price and the grid's CO2 rate, against the other hours?"
 # what the question must hold beside curtailment: a word of time (the hours, or "when"), and a price, a cost or CO2 word, or the hours of the day
 MEASURE_WORDS = ("price", "co2", "carbon", "emission", " cost", "paid", " pay", "dollar", " tons", "tonnes", " bill", "spend", " usd ",
                  "hour of the day", "hours of the day", "hour of day", "hours of day", "time of day", "times of day")
 # Five groups, the first written twice. engine.pick gives a question to the answer with the most groups, and the first of two that tie. "In the
 # hours when CAISO curtailed solar, what was the price?" holds every word of the curtailment-hours answer's four groups, which refuses it for its
-# price; this answer, later in the engine's list, takes such a question only with a group more. The count questions stay with that answer (AVOID).
+# price; this answer, later in the engine's list, takes such a question only with a group more. The count questions stay with that answer (AVOID;
+# session 23038 narrowed two of its words, see below).
 # chain 910 (session 23035, the fourth thirty's fa08): "how much wind did the Southwest Power Pool curtail between midnight and 6 a.m." names
 # hours by the clock and no word of the groups below: it was taken by no answer. A clock word now counts as a word of time and of the hours
 # of the day, so the question comes here and is refused by name (SPP's table is daily; for CAISO one named hour or run of hours is not given)
@@ -56,9 +69,23 @@ MATCH = [("curtail",), ("caiso", "california", "spp", "southwest power pool", "e
          ("hour", " when ", " while ", "during", "whenever", " times ") + CLOCK_WORDS, MEASURE_WORDS, ("curtail",)]
 # a count of hours is the curtailment-hours answer's question (with a price beside it, that answer refuses it by name, as before this one existed);
 # a battery is the battery answers'; a delivered or retail price is nobody's here
-AVOID = ("how many hours", "how many clock hours", "how many of the hours", "in how many", "number of hours", "number of clock hours", "count of hours",
+# chain 910 (session 23038, the fourth thirty's fd06): until now AVOID held "how many hours" and "in how many", which kept every count away.
+# "How many hours of 2025 had a negative day-ahead price at CAISO's SP15, and in how many of them was CAISO curtailing solar?" holds both and is
+# this answer's figure, and engine.pick drops an answer for any one AVOID word whatever else the question holds: a word cannot be avoided
+# "unless the price is below zero". So the two are narrowed to the forms in which the curtailment is what is counted, the curtailment-hours
+# answer's own wording ("in how many hours", "how many hours did", "how many hours was", "how many hours were"); every other count word stays.
+# A count that now reaches this answer is read in read_question: with a day-ahead price below zero it is answered, any other is refused by name.
+# A plain count of curtailment hours holds no word of MEASURE_WORDS and never matched this answer
+COUNT_WORDS = ("how many hours", "how many clock hours", "how many of the hours", "in how many", "number of hours", "number of clock hours",
+               "count of hours", "count the hours", "count of clock hours", "count the clock hours", "share of hours", "share of the hours",
+               "percent of hours", "percent of the hours", "fraction of hours", "fraction of the hours")      # what read_question takes for a count
+AVOID = ("in how many hours", "how many hours did", "how many hours was", "how many hours were", "how many clock hours", "how many of the hours",
+         "number of hours", "number of clock hours", "count of hours",
          "count the hours", "count of clock hours", "count the clock hours", "share of hours", "share of the hours", "percent of hours",
          "percent of the hours", "fraction of hours", "fraction of the hours", "forecast", "batter", "storage", "retail", "tariff", "delivered")
+# chain 910 (session 23038): a part of the day is not applied by this answer; said here so that the pick does not rest on the engine's list of conditions
+AVOID = AVOID + ("solar hours", "sunlight hours", "daylight hours", "daytime hours", "evening hours", "morning hours", "afternoon hours",
+                 "nighttime hours", "midday hours")
 PLACES = {"caiso", "california", "spp", "southwest power pool", "ercot", "texas", "los angeles", "san diego", "san francisco"}      # all but CAISO refused by name
 COVERS = {"price", "cost", "pay", "load", "emission", "carbon intensit", "bill", "spend"}
 TAKES_QUESTION = True
@@ -91,6 +118,23 @@ CLOCK_HOUR = re.compile(r"\b\d{1,2}\s*(?:a\.?\s?m\.?|p\.?\s?m\.?)(?![a-z])|\bnoo
                         r"o'?clock")
 USD_WORDS = ("paid", " pay", "cost", "dollar", " bill", "spend", "price", " usd ")
 CO2_WORDS = (" tons", "tonnes", "co2", "carbon", "emission")
+# session 23038: a price below zero, as the question may word it; zero written as a figure in dollars ("below $0") is read the same
+BELOW_ZERO = re.compile(r" negative | below zero | under zero | less than zero ")
+ZERO_DOLLARS = re.compile(r"\b(?:below|under|less than|lower than)\s+(?:(?:usd|us\$|\$)\s*0(?:\.0+)?(?![\d.])|0(?:\.0+)?\s*(?:usd\b|us\$|\$|dollars?\b)|"
+                          r"0(?:\.0+)?(?![\d.])(?!\s*(?:mwh|mw|gwh|gw|megawatt|gigawatt|percent|%|hours?|cents?)))")
+# a price level named in dollars: only zero is read, so that any other level is refused by name and not counted as if it were zero
+PRICE_LEVEL = re.compile(r"\b(?:below|under|less than|lower than|cheaper than|at most|no more than|above|over|more than|higher than|greater than|at least|"
+                         r"exceed(?:ed|ing|s)?|in excess of)\s+(?:minus\s+|negative\s+)?(?:(?:usd|us\$|\$)\s*-?\d+(?:\.\d+)?|"
+                         r"-?\d+(?:\.\d+)?\s*(?:usd\b|us\$|\$|dollars?\b|cents?\b))")
+AT_OR_BELOW = re.compile(r" at or below zero | at or under zero | zero or below | zero or less | zero or lower | zero or under | zero or negative | "
+                         r"negative or zero | not positive | non positive | nonpositive | at most zero | no more than zero | no higher than zero | "
+                         r"not above zero ")
+WHY_WORDS = re.compile(r" why | what caused | what causes | what drove | what drives | cause of | causes of | reason for | reasons for | explain")
+HOW_FAR = re.compile(r" how negative | how low | how far below | how far under | how deep | most negative | average negative | mean negative | "
+                     r"median negative | negative (?:day ahead )?prices? (?:averaged?|mean) ")
+COUNT_ASKED = re.compile(r" how many | number of | count of | count the | share of | percent of | percentage of | fraction of | what share | what percent ")
+HOURS_EXAMPLE = "In how many hours of 2025 was CAISO curtailing solar, and how many MWh did it curtail in those hours?"
+BELOW_EXAMPLE = "How many hours of 2025 had a negative day-ahead price at CAISO's SP15, and in how many of them was CAISO curtailing solar?"
 MARGINAL_HERE = ("In an hour with curtailed wind or solar the true marginal rate is near zero wherever a load can reach the curtailed energy, and AVERT's "
                  "fossil-only rate does not see it, so the marginal tons of the curtailment hours are an upper reading.")
 
@@ -124,9 +168,39 @@ def read_question(question):
     if rt:
         raise NoData(f"the question asks for {rt.group(1)} prices; this answer sets the curtailment hours beside CAISO's day-ahead hourly price and "
                      "reads no real-time price")
-    if re.search(r" negative | below zero | under zero | less than zero ", w):
-        raise NoData("the question asks about prices below zero; this answer gives the mean day-ahead price and the mean CO2 rate of the curtailment "
-                     "hours beside the other hours, and does not count hours by their price")
+    # session 23038: a price below zero is counted (until then it was refused by name); what is asked beside it and not given is refused here
+    below_zero = bool(BELOW_ZERO.search(w) or ZERO_DOLLARS.search(t))
+    at_or = AT_OR_BELOW.search(w)
+    level = next((m.group(0) for m in PRICE_LEVEL.finditer(t) if not ZERO_DOLLARS.fullmatch(m.group(0))), None)
+    gives = ("this answer counts the hours with a day-ahead price below zero, how many of them were curtailment hours, and the share of the "
+             "curtailment hours that had a price below zero")
+    if at_or:
+        raise NoData(f"the question asks for prices at or below zero ({at_or.group(0).strip()}); {gives}, and gives the count of hours at exactly "
+                     "zero beside them (a price of exactly zero is not below zero)")
+    if below_zero or any(k in w for k in COUNT_WORDS):
+        if level:
+            raise NoData(f"the question names a price level other than zero ({level}); this answer counts hours by their price only below zero, "
+                         "and gives the mean day-ahead price of the curtailment hours beside the other hours")
+    if below_zero:
+        if "price" not in w and " lmp" not in w:
+            raise NoData("the question says negative or below zero and names no price; this answer counts the hours with a day-ahead price below "
+                         "zero beside the curtailment hours")
+        if WHY_WORDS.search(w):
+            raise NoData(f"the question asks why prices were below zero; {gives}, in the same hours, and gives no cause: nothing in the tables says "
+                         "that a curtailment set a price or a price a curtailment")
+        if HOW_FAR.search(w):
+            raise NoData(f"the question asks how far below zero prices were; {gives}, and not the level of the prices below zero")
+    elif any(k in w for k in COUNT_WORDS):
+        clock = CLOCK_HOUR.search(t)
+        part = clock.group(0).strip() if clock else next((k.strip() for k in CLOCK_WORDS + BY_HOUR if k in w), None)
+        if part:
+            raise NoData(f"the question asks for a count of hours by the time of day ({part}); the curtailment-hours answer counts the hours of a "
+                         "year, a month or a year so far and applies no part of the day, and this answer gives the 24 hours of the day in its file "
+                         "and leads with those that hold the most curtailed MWh (\"At which hours of the day did CAISO curtail the most solar in "
+                         "2025?\"); neither counts the hours of one part of the day")
+        raise NoData("the question asks for a count of hours and names no price below zero; the count of the hours with curtailment is the "
+                     f"curtailment-hours answer's (\"{HOURS_EXAMPLE}\"), and this answer counts hours by their price only below zero (\"{BELOW_EXAMPLE}\"); "
+                     "asked without a count, it gives the mean day-ahead price and the mean CO2 rate of the curtailment hours beside the other hours")
     stat = re.search(r" (median|percentile|quartile) | (lowest|highest|minimum|maximum|cheapest|dearest) (?:day ahead |hourly |energy |average |mean )*"
                      r"(?:price|rate|co2|carbon|cost) ", w)
     if stat:
@@ -135,7 +209,8 @@ def read_question(question):
     for keys, why in hours_answer.NOT_GIVEN[:1]:      # a reason for the curtailment: every reason is counted together, as in that answer
         if any(k in w for k in keys):
             raise NoData(why)
-    if any(k in w for k in hours_answer.NOT_GIVEN[1][0]):
+    # session 23038: "had a day-ahead price below zero" holds the words " a day " and was refused as hours a day; the price's own name is not that
+    if any(k in w.replace(" a day ahead ", " a dayahead ") for k in hours_answer.NOT_GIVEN[1][0]):
         raise NoData("the question asks for a run of hours or for hours a day; this answer compares the clock hours with curtailment and the other "
                      "hours of a year or of the last twelve whole months, and gives the 24 hours of the day")
     if any(k in w for k in (" worth ", " value of ", " of generation ", " of output ", " of production ", " lost revenue ")):
@@ -192,10 +267,27 @@ def read_question(question):
     by_hour = any(k in w for k in BY_HOUR)
     if hubs and "price" not in asked:
         asked = ["price"] + asked      # a hub is named: its price is asked
+    marginal = research_marginal.asked(question)
+    if below_zero:      # session 23038: the hours below zero are counted, and nothing else is given of them
+        gives = "this answer counts the hours with a day-ahead price below zero and how many of them were curtailment hours"
+        if mw:
+            raise NoData(f"the question names a load of {mw:,.0f} MW in the hours with a price below zero; {gives}, and gives no bill for those hours "
+                         "(a load's day-ahead dollars and tons are given for the curtailment hours, asked without the price below zero)")
+        if by_hour:
+            raise NoData(f"the question asks at which hours of the day prices were below zero; {gives} over a year or the last twelve whole months, "
+                         "and leads with no hour of the day")
+        if "co2" in asked or marginal:
+            raise NoData(f"the question asks for CO2 in the hours with a price below zero; {gives}, and gives no CO2 rate for those hours (the mean "
+                         "CO2 rate is given for the curtailment hours beside the other hours, asked without the price below zero)")
+        if not COUNT_ASKED.search(w):      # "how often was the price negative" stays refused, as before session 23038: the count is given when asked
+            raise NoData("the question asks about prices below zero and does not ask how many hours; asked as a count of hours "
+                         f"(\"{BELOW_EXAMPLE}\"), {gives}. Asked without the price below zero, this answer gives the mean day-ahead price and the "
+                         "mean CO2 rate of the curtailment hours beside the other hours")
+        asked = ["price"]
     # a question about the hours of the day that names neither a price nor CO2 is answered with the hours alone (the paragraph holds the rest)
     return {"fuels": fuels, "threshold": threshold, "period": ("year", years[0]) if years else ("last12", None), "mw": mw,
-            "asked": asked or ([] if by_hour else ["price", "co2"]), "by_hour": by_hour, "marginal": research_marginal.asked(question),
-            "hub": hubs[0] if hubs else None}
+            "asked": asked or ([] if by_hour else ["price", "co2"]), "by_hour": by_hour, "marginal": marginal,
+            "hub": hubs[0] if hubs else None, "below_zero": below_zero}
 
 
 def _what(fuels):
@@ -349,7 +441,10 @@ def compute(in_dir=None, question=None):
         marginal = marginal.to_dict()
     by = {k: {"curtailment_hours": 0, "curtailed_mwh": 0.0, "price_sum_curtailment": 0.0, "rate_sum_curtailment": 0.0, "marginal_sum_curtailment": 0.0,
               "other_hours": 0, "curtailed_mwh_other_hours": 0.0, "price_sum_other": 0.0, "rate_sum_other": 0.0, "marginal_sum_other": 0.0,
-              "curtailment_hours_not_compared": 0, "curtailed_mwh_not_compared": 0.0, "read": ""} for k in range(24)}
+              "curtailment_hours_not_compared": 0, "curtailed_mwh_not_compared": 0.0, "read": "",
+              # session 23038: the hours by their price, counted only when the question asks about a price below zero
+              "below": 0, "below_curtailment": 0, "zero": 0, "zero_curtailment": 0, "below_not_compared": 0,
+              "below_curtailment_not_compared": 0} for k in range(24)}
 
     def hour_of_day(h):
         return (int(h[11:13]) - 8) % 24      # the UTC hour on Pacific standard time
@@ -365,7 +460,21 @@ def compute(in_dir=None, question=None):
         x[f"rate_sum_{side}"] += float(rate[h])
         if marginal is not None:
             x[f"marginal_sum_{side}"] += float(marginal[h])
+        if rq["below_zero"]:      # a price of exactly zero is not below zero: it is counted apart
+            p = float(price[h])
+            if p < 0:
+                x["below"] += 1
+                x["below_curtailment"] += side == "curtailment"
+            elif p == 0:
+                x["zero"] += 1
+                x["zero_curtailment"] += side == "curtailment"
     held = set(joint)
+    if rq["below_zero"]:      # the hours that hold a price and no rate are not compared; their count below zero is given apart
+        for h, p in price.items():
+            if h not in held and float(p) < 0:
+                x = by[hour_of_day(h)]
+                x["below_not_compared"] += 1
+                x["below_curtailment_not_compared"] += h in counted
     for h, v in counted.items():
         if h not in held:
             x = by[hour_of_day(h)]
@@ -393,6 +502,11 @@ def compute(in_dir=None, question=None):
                "price_sum_other": round(x["price_sum_other"], 6), "rate_sum_other": round(x["rate_sum_other"], 6)}
         if marginal is not None:
             row.update({"marginal_sum_curtailment": round(x["marginal_sum_curtailment"], 6), "marginal_sum_other": round(x["marginal_sum_other"], 6)})
+        if rq["below_zero"]:      # of the hours compared, by their price; and of the hours with a price and no rate (not compared)
+            row.update({"price_below_zero_hours": int(x["below"]), "price_below_zero_curtailment_hours": int(x["below_curtailment"]),
+                        "price_zero_hours": int(x["zero"]), "price_zero_curtailment_hours": int(x["zero_curtailment"]),
+                        "price_below_zero_hours_not_compared": int(x["below_not_compared"]),
+                        "price_below_zero_curtailment_hours_not_compared": int(x["below_curtailment_not_compared"])})
         row.update({"curtailed_mwh_other_hours": round(x["curtailed_mwh_other_hours"], 6),
                     "curtailment_hours_not_compared": x["curtailment_hours_not_compared"],
                     "curtailed_mwh_not_compared": round(x["curtailed_mwh_not_compared"], 6),
@@ -419,9 +533,13 @@ def compute(in_dir=None, question=None):
         asks += " Led by the hours of the day with the most curtailed MWh."
     if marginal is not None:
         asks += " With EPA AVERT's marginal rate beside the average rate."
+    if rq["below_zero"]:
+        asks = (f"In how many of the clock hours of {label} was CAISO's day-ahead price ({hub_words}) below zero, in how many of those hours was "
+                f"CAISO curtailing {of}{what}, and what share of the curtailment hours had a price below zero: on Pacific standard time, over the "
+                f"hours that hold the price, the grid's CO2 rate and the curtailment record. A price of exactly zero is not below zero. ({said})")
     return rows, {"tables": lines, "asks": asks, "what": what, "label": label, "said": said, "thr": thr, "asked": rq["asked"],
                   "by_hour": rq["by_hour"], "floor_used": floor_used, "basis": sorted({b_ for r in crows for b_ in str(r["basis"]).split("+")}),
-                  "price_tables": ptables, "hub": rq["hub"], "hub_words": hub_words}
+                  "price_tables": ptables, "hub": rq["hub"], "hub_words": hub_words, "below_zero": rq["below_zero"]}
 
 
 def _num(x):
@@ -477,6 +595,20 @@ def numbers(rows):
                   "load_all_t": round(mw * (rc + ro) / 1000, 3)})
         if has_marginal:
             n.update({"load_curtailment_t_marginal": round(mw * mc / 1000, 3), "load_all_t_marginal": round(mw * (mc + mo) / 1000, 3)})
+    if "price_below_zero_hours" in r0:      # session 23038: the hours compared by their price, when the question asked about a price below zero
+        nb, nbc = int(total("price_below_zero_hours")), int(total("price_below_zero_curtailment_hours"))
+        nbn, nbcn = int(total("price_below_zero_hours_not_compared")), int(total("price_below_zero_curtailment_hours_not_compared"))
+        n.update({"price_below_zero_hours": nb, "price_below_zero_curtailment_hours": nbc, "price_below_zero_other_hours": nb - nbc,
+                  "price_below_zero_share_pct": round(nb / (hc + ho) * 100, 6),
+                  "price_below_zero_share_of_curtailment_hours_pct": round(nbc / hc * 100, 6),
+                  "price_below_zero_share_of_other_hours_pct": round((nb - nbc) / ho * 100, 6),
+                  "price_zero_hours": int(total("price_zero_hours")), "price_zero_curtailment_hours": int(total("price_zero_curtailment_hours")),
+                  # the hours that hold a price and no rate are not compared: their count, and the counts over every hour with a price
+                  "hours_with_price_not_compared": n["hours_with_price"] - (hc + ho),
+                  "price_below_zero_hours_not_compared": nbn, "price_below_zero_curtailment_hours_not_compared": nbcn,
+                  "price_below_zero_hours_with_price": nb + nbn, "price_below_zero_curtailment_hours_with_price": nbc + nbcn})
+        if nb:
+            n["curtailment_share_of_price_below_zero_pct"] = round(nbc / nb * 100, 6)
     return n
 
 
@@ -486,6 +618,32 @@ def _usd(v):
 
 def _clock(k):
     return f"{int(k):02d}:00"
+
+
+def _below_words(n, what, of, hub):
+    """Session 23038: the paragraph's sentences on the hours with a day-ahead price below zero, every figure from numbers()."""
+    nb, nbc, hc, ho = n["price_below_zero_hours"], n["price_below_zero_curtailment_hours"], n["curtailment_hours"], n["other_hours"]
+    at = (f"at the {hub[1]} hub" if hub else "on the plain mean of the SP15 and NP15 hubs (an hour in which one hub alone was below zero is counted "
+          "only if the mean was)")
+    s = (f"A price below zero: {fmt(nb, 0)} of the {fmt(n['hours_compared'], 0)} hours compared ({fmt(n['price_below_zero_share_pct'], 1)}%) had a "
+         f"day-ahead price below zero {at}. ")
+    if nb:
+        s += (f"CAISO was curtailing {of}{what} in {fmt(nbc, 0)} of them ({fmt(n['curtailment_share_of_price_below_zero_pct'], 1)}%) and in "
+              f"{fmt(n['price_below_zero_other_hours'], 0)} it was not. ")
+    s += (f"The other way round: of the {fmt(hc, 0)} curtailment hours compared, {fmt(nbc, 0)} had a price below zero "
+          f"({fmt(n['price_below_zero_share_of_curtailment_hours_pct'], 1)}%); of the {fmt(ho, 0)} other hours, "
+          f"{fmt(n['price_below_zero_other_hours'], 0)} ({fmt(n['price_below_zero_share_of_other_hours_pct'], 1)}%). "
+          f"A price of exactly zero is not below zero: {fmt(n['price_zero_hours'], 0)} of the hours compared were at exactly zero "
+          f"({fmt(n['price_zero_curtailment_hours'], 0)} of them curtailment hours) and are in none of these counts. ")
+    if n["hours_with_price_not_compared"]:
+        s += (f"{fmt(n['hours_with_price_not_compared'], 0)} hours of the period hold a price and no CO2 rate and are not compared: "
+              f"{fmt(n['price_below_zero_hours_not_compared'], 0)} of them had a price below zero, "
+              f"{fmt(n['price_below_zero_curtailment_hours_not_compared'], 0)} of those in curtailment hours, so that over every hour of the period "
+              f"with a price ({fmt(n['hours_with_price'], 0)}) {fmt(n['price_below_zero_hours_with_price'], 0)} were below zero and "
+              f"{fmt(n['price_below_zero_curtailment_hours_with_price'], 0)} of those were curtailment hours. ")
+    else:
+        s += "Every hour of the period that holds a price is compared. "
+    return s + "The file's 24 rows hold these counts by hour of the day. "
 
 
 def card(rows, meta, n):
@@ -498,7 +656,17 @@ def card(rows, meta, n):
     tops = " and ".join([", ".join(_clock(k) for k in top[:-1]), _clock(top[-1])]) if len(top) > 1 else _clock(top[0])
     hub = meta.get("hub")
     at_hub = f" at {hub[1]}" if hub else ""
-    if meta["by_hour"]:
+    below = bool(meta.get("below_zero")) and "price_below_zero_hours" in n      # session 23038: the hours by their price are what was asked
+    if below:
+        where = at_hub or ", the mean of SP15 and NP15,"
+        if n["price_below_zero_hours"]:
+            sub = (f"In {label} CAISO's day-ahead price{where} was below zero in {fmt(n['price_below_zero_hours'], 0)} of the hours compared "
+                   f"(Pacific standard time), and CAISO was curtailing {of}{what} in {fmt(n['price_below_zero_curtailment_hours'], 0)} of them "
+                   f"({fmt(n['curtailment_share_of_price_below_zero_pct'], 1)}%)")
+        else:
+            sub = (f"In {label} CAISO's day-ahead price{where} was below zero in none of the {fmt(n['hours_compared'], 0)} hours compared (Pacific "
+                   f"standard time); CAISO was curtailing {of}{what} in {fmt(n['curtailment_hours'], 0)} of those hours")
+    elif meta["by_hour"]:
         sub = (f"In {label} CAISO curtailed the most {of}{what} in the hour{'s' if len(top) > 1 else ''} of the day beginning {tops} (Pacific standard "
                f"time): {fmt(n['top_hours_share_pct'], 1)}% of the {fmt(n['curtailed_mwh_all'], 0)} MWh curtailed")
         if "top_hours_price_curtailment_usd_mwh" in n and (has_usd or has_t):
@@ -551,8 +719,10 @@ def card(rows, meta, n):
     if thr:
         why += f" (the others include hours with curtailment at or under the threshold, {fmt(n['curtailed_mwh_other_hours'], 0)} MWh in all)"
     why += (f"; {fmt(n['curtailment_hours_not_compared'], 0)} more curtailment hours ({fmt(n['curtailed_mwh_not_compared'], 0)} MWh) lack a price or a "
-            "rate and are in neither mean. No hour is filled. "
-            f"Day-ahead price: USD {fmt(n['price_curtailment_usd_mwh'], 2)} per MWh in the curtailment hours and USD {fmt(n['price_other_usd_mwh'], 2)} in "
+            "rate and are in neither mean. No hour is filled. ")
+    if below:
+        why += _below_words(n, what, of, hub)
+    why += (f"Day-ahead price: USD {fmt(n['price_curtailment_usd_mwh'], 2)} per MWh in the curtailment hours and USD {fmt(n['price_other_usd_mwh'], 2)} in "
             f"the others, USD {fmt(abs(n['price_apart_usd_mwh']), 2)} apart (USD {fmt(n['price_all_usd_mwh'], 2)} over every hour compared). "
             f"CO2 at the grid's average rate in each hour (EIA-930, consumed): {fmt(n['rate_curtailment_kg_mwh'], 1)} kg per MWh in the curtailment hours "
             f"and {fmt(n['rate_other_kg_mwh'], 1)} in the others, {fmt(abs(n['rate_apart_kg_mwh']), 1)} apart ({fmt(n['rate_all_kg_mwh'], 1)} over every "
@@ -579,6 +749,9 @@ def card(rows, meta, n):
             "price: no real-time price, and no "
             "transmission, capacity, delivery or ancillary charge. The rate is the grid's average in the hour, not the marginal plant's: the tons are "
             "what the grid's average MWh carried in those hours, not what adding a load would add. ")
+    if below:
+        why += ("Nor does it say that a curtailment set a price below zero, or a price below zero a curtailment: the two are counted in the same "
+                "clock hours and no cause is shown. ")
     if has_marginal:
         why += research_marginal.CAVEAT + " " + MARGINAL_HERE + " "
     if not thr:
@@ -587,7 +760,13 @@ def card(rows, meta, n):
                 "can be named (\"more than 500 MWh\").")
     x = [_clock(k) for k in range(24)]
     ordered = sorted(rows, key=lambda r: int(r["hour_of_day_pst"]))
-    if meta["by_hour"]:
+    if below:
+        with_c = [int(_num(r["price_below_zero_curtailment_hours"]) or 0) for r in ordered]
+        series = [{"name": f"Hours with a price below zero, with {what} curtailment", "type": "bar", "unit": "hours", "values": with_c},
+                  {"name": "Hours with a price below zero, without", "type": "bar", "unit": "hours",
+                   "values": [int(_num(r["price_below_zero_hours"]) or 0) - c for r, c in zip(ordered, with_c)]}]
+        y_label, dec = "Hours of the period", 0
+    elif meta["by_hour"]:
         series = [{"name": f"MWh of {what} curtailed in the period's curtailment hours", "type": "bar", "unit": "MWh",
                    "values": [round((_num(r["curtailed_mwh"]) or 0.0) + (_num(r["curtailed_mwh_not_compared"]) or 0.0), 0) for r in ordered]}]
         y_label, dec = "MWh", 0
@@ -610,6 +789,11 @@ def card(rows, meta, n):
             callout("CO2 at the grid's average rate", "curtailment hours", f"{fmt(n['rate_curtailment_kg_mwh'], 1)} kg", "other hours",
                     f"{fmt(n['rate_other_kg_mwh'], 1)} kg", "per MWh"),
             callout("Hours compared", "with curtailment", fmt(n["curtailment_hours"], 0), "without", fmt(n["other_hours"], 0), "")]
+    if below:      # the counts asked lead; the mean price of the two groups of hours stays beside them
+        outs = [callout(f"Hours with a day-ahead price below zero, {hub[1] if hub else 'the mean of SP15 and NP15'}", "of the hours compared",
+                        fmt(n["price_below_zero_hours"], 0), f"of them with {what} curtailment", fmt(n["price_below_zero_curtailment_hours"], 0), ""),
+                callout("Share of the hours with a price below zero", "curtailment hours", f"{fmt(n['price_below_zero_share_of_curtailment_hours_pct'], 1)}%",
+                        "other hours", f"{fmt(n['price_below_zero_share_of_other_hours_pct'], 1)}%", ""), outs[2], outs[0]]
     if mw:
         outs.append(callout(f"A {fmt(mw, 0)} MW load, day-ahead energy", "curtailment hours only", _usd(n["load_curtailment_usd"]), "every hour compared",
                             _usd(n["load_all_usd"]), ""))
@@ -682,6 +866,24 @@ if pd.notna(mw) and float(mw) > 0:      # a load of a stated MW: in the curtailm
     if marginal:
         print("load_curtailment_t_marginal=%%.3f" %% (mw * mc / 1000))
         print("load_all_t_marginal=%%.3f" %% (mw * (mc + mo) / 1000))
+if "price_below_zero_hours" in d.columns:      # the hours by their day-ahead price, when the question asked about a price below zero
+    nb, nbc = int(d["price_below_zero_hours"].sum()), int(d["price_below_zero_curtailment_hours"].sum())
+    nbn, nbcn = int(d["price_below_zero_hours_not_compared"].sum()), int(d["price_below_zero_curtailment_hours_not_compared"].sum())
+    print("price_below_zero_hours=%%d" %% nb)
+    print("price_below_zero_curtailment_hours=%%d" %% nbc)
+    print("price_below_zero_other_hours=%%d" %% (nb - nbc))
+    print("price_below_zero_share_pct=%%.6f" %% (nb / (hc + ho) * 100))
+    print("price_below_zero_share_of_curtailment_hours_pct=%%.6f" %% (nbc / hc * 100))
+    print("price_below_zero_share_of_other_hours_pct=%%.6f" %% ((nb - nbc) / ho * 100))
+    print("price_zero_hours=%%d" %% d["price_zero_hours"].sum())      # a price of exactly zero is not below zero
+    print("price_zero_curtailment_hours=%%d" %% d["price_zero_curtailment_hours"].sum())
+    print("hours_with_price_not_compared=%%d" %% (d["hours_with_price"].iloc[0] - (hc + ho)))      # a price and no CO2 rate
+    print("price_below_zero_hours_not_compared=%%d" %% nbn)
+    print("price_below_zero_curtailment_hours_not_compared=%%d" %% nbcn)
+    print("price_below_zero_hours_with_price=%%d" %% (nb + nbn))      # over every hour of the period that holds a price
+    print("price_below_zero_curtailment_hours_with_price=%%d" %% (nbc + nbcn))
+    if nb:
+        print("curtailment_share_of_price_below_zero_pct=%%.6f" %% (nbc / nb * 100))
 ''' % CSV_NAME
 
 
@@ -762,6 +964,37 @@ def stata(nhead):
          '    display "marginal_all_kg_mwh=" %12.4f (mc + mo) / (hc + ho)',
          '    display "load_curtailment_t_marginal=" %16.3f mw[1] * mc / 1000',
          '    display "load_all_t_marginal=" %16.3f mw[1] * (mc + mo) / 1000',
+         "}"],
+        "* the hours by their day-ahead price, when the file holds their columns (the question asked about a price below zero)",
+        "* a price of exactly zero is not below zero; the hours with a price and no CO2 rate are not compared and are counted apart",
+        "capture confirm variable price_below_zero_hours",
+        ["if _rc == 0 {",
+         "    destring price_below_zero_hours price_below_zero_curtailment_hours price_zero_hours price_zero_curtailment_hours, replace force",
+         "    destring price_below_zero_hours_not_compared price_below_zero_curtailment_hours_not_compared, replace force",
+         "    quietly summarize price_below_zero_hours",
+         "    scalar nb = r(sum)",
+         "    quietly summarize price_below_zero_curtailment_hours",
+         "    scalar nbc = r(sum)",
+         "    quietly summarize price_below_zero_hours_not_compared",
+         "    scalar nbn = r(sum)",
+         "    quietly summarize price_below_zero_curtailment_hours_not_compared",
+         "    scalar nbcn = r(sum)",
+         '    display "price_below_zero_hours=" nb',
+         '    display "price_below_zero_curtailment_hours=" nbc',
+         '    display "price_below_zero_other_hours=" nb - nbc',
+         '    display "price_below_zero_share_pct=" %12.6f nb / (hc + ho) * 100',
+         '    display "curtailment_share_of_price_below_zero_pct=" %12.6f nbc / nb * 100',
+         '    display "price_below_zero_share_of_curtailment_hours_pct=" %12.6f nbc / hc * 100',
+         '    display "price_below_zero_share_of_other_hours_pct=" %12.6f (nb - nbc) / ho * 100',
+         "    quietly summarize price_zero_hours",
+         '    display "price_zero_hours=" r(sum)',
+         "    quietly summarize price_zero_curtailment_hours",
+         '    display "price_zero_curtailment_hours=" r(sum)',
+         '    display "hours_with_price_not_compared=" hours_with_price[1] - (hc + ho)',
+         '    display "price_below_zero_hours_not_compared=" nbn',
+         '    display "price_below_zero_curtailment_hours_not_compared=" nbcn',
+         '    display "price_below_zero_hours_with_price=" nb + nbn',
+         '    display "price_below_zero_curtailment_hours_with_price=" nbc + nbcn',
          "}"],
     ])
 
