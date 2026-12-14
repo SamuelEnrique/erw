@@ -25,3 +25,35 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 - 12:26 Part C build: check-reviewer-links passed (599 pages, 1,864 links, 0 faults; port 4943 released).
 - 12:29 Part A rerun on main after the 12 December replay: one line changed (ercot_large_load_status's last run in coverage, 5 to 12 December); every figure the same. Output replaced.
 - 12:33 AVERT registration landed: merge 01950e859 (run 49280917741, checks success 12:27:07); Vercel success 12:32:41. Snapshot c900-after-avert against c900-before-avert: 29 pages, 0 differences (expected: no page reads the registration). epa_avert_co2_rates_annual and epa_avert_marginal_co2_hourly are in coverage.csv on main.
+- 12:36 Notes landing started: task/c900-notes-1 (ee36abf02), one commit from origin/main 01950e859 with the 40 document and script files; before snapshot c900-before-notes (29 pages, 0 failed). Held off main and out of the new commit: runs/c900/spp_raw/ (SPP's terms need written permission), runs/c900/walk/, walk_c/ and ask_spend/ (internal pages). They were pushed earlier on wip/c900-notes, whose history still holds them; a force push to rewrite it was refused, so that branch is left for Samuel to delete. Notes continue on wip/c900-notes2.
+- 12:56 Part C: wip/c900-C merged with origin/main 01950e859 (0ee832eb4, pushed). Tests on the merge: Part C's own and the first 120 of 400 related files, 1,112 passed, 65 skipped. Two failures seen in a wider run are environmental and fail on main too: test_audit_prices_5's node legend test (node_modules present; the gate skips it), test_session1011's llms copy (a stale site/content from an earlier build; the gate has none). Lands after 22:30 UTC.
+- 13:02 Notes landed: merge 8e8b34acd (run 49287557285, checks success 12:57:01); Vercel success 13:01:54. Snapshot c900-after-notes against c900-before-notes: 29 pages, 0 differences (expected: documents and scripts only). Main checkout at 8e8b34acd. The next notes landing will carry what is on wip/c900-notes2 since.
+
+- 13:05 Part E, PG&E (California): its quarterly earnings slides (SEC 8-K exhibits, 11 decks fetched) give the data-center pipeline by stage, February 2025 to September 2026; 56 rows in the internal table analysis_internal/pge_data_center_pipeline.csv (runs/c900/pge_slides.py). CenterPoint's releases name no queue figure (runs/c900/centerpoint.out).
+- 13:06 Part E, Dominion: 12 earnings exhibits from the SEC hold no data-center capacity figure (risk factors only); recorded under leads.
+- 13:07 Part E, Southern, Entergy, Xcel, AEP: SEC earnings exhibits searched; only AEP's state GW figures (two dates, system-wide); recorded under leads, no table.
+- 13:09 Part B on the deployed site (runs/c900/walk_monday.mjs against erw-flame.vercel.app, internal view; output kept on the data machine): the same battery CO2 rows (4,721 t; -9,942 t). The Grid page's first load served a copy from the hourly file of 11 December (hour 2026-12-08 05:00 UTC, 'EIA has published nothing newer'), the second the refresh of 13:05 (2026-12-13 04:00 UTC). The demo sheet now says: load the Grid tab twice; reload once if the hour is days old.
+- 13:12 Part D: SPP's twelve monthly VER files of 2025 fetched (11 requests; kept on the data machine) and compared with spp_curtailment_daily: every month equal to 0.1 MWh; wind redispatch and manual 11,507,105.8 MWh, 1,313.6 MW, the table's figure. No revision explains the gap to the monitor's 1,382 MW (p. 54); its p. 82 ('just over 1,300 MW') agrees with SPP's data. runs/c900/spp_months.py; its output stays on the data machine.
+- 13:13 C905-1 (window 905's request, wip/c905-thesis at f62fded6d): lands combined with the notes, without its two method-note changes (docs/methods/thesis.md, thesis_builder.md: pages open to a reviewer), which wait as row AF12. The branch head has moved on to de4abc112; the row's head is landed.
+## To finish (if this window stops before Part C lands)
+
+Part C (`wip/c900-C`, head `0ee832eb4`, merged with main 01950e859) lands only after 22:30 UTC on 14 December (after
+the demo window of 21:00 to 22:30 UTC, and outside 14:00 to 16:15 UTC). From the data machine's main checkout:
+
+```
+cd C:/Users/Shared/Documents/erw && git pull --ff-only origin main
+.venv/Scripts/python.exe scripts/freeze.py status            # exit 0: no REVIEW_FREEZE
+cd C:/Users/Shared/Documents/erw-c900c && git fetch origin && git merge --no-edit origin/main
+C:/Users/Shared/Documents/erw/.venv/Scripts/python.exe scripts/scv_freeze.py check > ../erw/runs/c900/c_scv.out 2>&1; echo "exit=$?"   # 0
+C:/Users/Shared/Documents/erw/.venv/Scripts/python.exe -m pytest tests/test_c900_as_bounds.py -q > ../erw/runs/c900/c_own.out 2>&1; echo "exit=$?"
+cd site && node scripts/check-reviewer-links.mjs --port 4943 > ../../erw/runs/c900/c_links.out 2>&1; echo "exit=$?"   # needs a build: npm run build first if site/ changed
+cd C:/Users/Shared/Documents/erw && node site/scripts/snapshot-live.mjs take c900-before-C
+cd C:/Users/Shared/Documents/erw-c900c && git push origin HEAD:task/c900-as-bounds
+# when the merge's Vercel status is success:
+cd C:/Users/Shared/Documents/erw && node site/scripts/snapshot-live.mjs take c900-after-C && node site/scripts/snapshot-live.mjs compare c900-before-C c900-after-C
+```
+
+Expected: 0 differences on the 29 live pages (the block is internal only; /cost-of-power/battery shows a visitor the
+in-review page). The block reads `site/data/battery_as_bounds.json`; rebuild it with
+`.venv/Scripts/python.exe warehouse/derived/battery_as_bounds.py` only if battery_stack_monthly or
+ercot_storage_dam_awards_monthly changed.
