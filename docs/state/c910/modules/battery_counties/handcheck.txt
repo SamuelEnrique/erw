@@ -1,0 +1,7 @@
+TX: 271 battery generators, 19,805 MW, in 93 counties; with no county: 0
+   the five largest: Brazoria 2,010 MW (20); Pecos 1,010 MW (12); Fort Bend 850 MW (5); Harris 776 MW (12); Hidalgo 758 MW (16)
+   Harris: 776 MW in 12 generators, 3.9% of the state's, rank 4
+   Travis: 226 MW in 3 generators, 1.1% of the state's, rank 26
+CA: 313 battery generators, 16,508 MW, in 33 counties; with no county: 0
+   the five largest: Riverside 4,065 MW (37); Kern 3,225 MW (43); San Diego 1,537 MW (43); San Bernardino 1,370 MW (19); Los Angeles 1,062 MW (31)
+   Kern: 3,225 MW in 43 generators, 19.5% of the state's, rank 2
