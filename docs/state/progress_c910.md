@@ -35,7 +35,9 @@ Branches: `wip/c910-notes` (documents: parts A, B, D, the review page, this note
 
 - 11:27 The facilities read returned: all 60 rows of the 6 November sample are still present and unchanged since their extraction of 5 November, so no class fell by a mend; 30 rows the mended extractor wrote on 12 and 13 November were read beside them (status missed 10 of 60 against 0 of 30; status wrong 3 and 3).
 - 11:38 The deals read returned: all 106 present; fault marks 86 on 6 November, 89 today (82 with the first reader's calls kept); a dry run of today's model-free rules removes 32 of the 89. `energy_deals` and `datacenter_projects` were last extracted on 13 November (the register).
-- The policy read is still running.
+- 11:44 The policy read returned: a model fills three columns only (`significance`, `sector`, `why`); the instrument, status, dates, figure and docket ids are written rules. 25 of 60 rows clean; all 53 checkable evidence spans stand word for word; 24 rows of the table were never derived.
+- 11:45 **Part B pushed whole** (`f1d9b010f`): `docs/reviews/extraction-read-2026-12-14.md` with the three reads, their grades and tallies, and each mend's trial ("after" is a trial, no table was changed).
+- 12:10 The three mends are on `wip/c910-extraction` (`2c53ebb29`, session 23006), each with a test: `fields.reread` for deals (no caller: landing changes no table), the policy rules patch (landing changes `policy_actions` at the connector's next run: the changed rows must be read first), the narrowed status word for facilities. 45 new tests pass; 93 other test files that name or import a changed module: 1,371 passed, 0 failed, 29 skipped. The readers' counts are confirmed from the branch. Not requested for landing: it waits on a ruling (review page, question 4).
 
 ## Part C: Research
 
@@ -48,10 +50,19 @@ Branches: `wip/c910-notes` (documents: parts A, B, D, the review page, this note
 - 11:34 `runs/c910/thirty_pick.py` (no table read): 18 of the thirty are taken by a written answer and 12 by none (`docs/state/c910/thirty_pick.txt`). Several of the 18 are taken by an answer to a neighbouring question (v01, l02, i01, b06): the full run will show which.
 - 11:42 `scripts/sync.py` restored 20 tables that were behind (the archive, then Redivis); a second pass is restoring the tables held in the archive only, and `carbon_intensity_hourly`, which had diverged.
 
+- 11:50 Tables for the answers: `runs/c910/in`, a folder of hard links to `warehouse/output` and to `runs/archive_restore` (five tables rebuilt by `warehouse/archive/restore.py --from-bucket`: the ERCOT hub price history to the run of 12 December, the construction table, crude by state, the reserve margins, the interconnection durations). Nothing written under `warehouse/`.
+- 11:58 to 12:25 Ten written answers on `wip/c910-research`, each with its test on a made-up table, three wordings that agree, refusals, and a hand check with the `csv` module: `flat_load_dollars_tons` (dollars, tons or both for a flat load, grid against grid), `battery_spread_hubs`, `premium_years_count`, `interconnection_time_grids` (session 23013, the main session); `battery_month_revenue`, `ercot_as_price_year`, `battery_fleet_years` (session 23011); `queue_outcomes`, `caiso_curtailment_hours`, `spot_price_years` (session 23012). `engine_places.NOT_HELD` names Northern Virginia as PJM and the two trackers as held. `runs/c910/pick_regress.py`: of 192 earlier test questions, 0 changed hands.
+- 12:27 **The thirty asked, no model** (`thirty_c910_results.json`, `cbf964ee2`): 17 answered, each reproduced by its Python file; 13 refused. Of the 24 the warehouse can answer, 17 answered and 7 refused, every one of the 7 because it sets one place, hub, fuel or grid against another. All 6 it must refuse are refused by name. On main's engine the same thirty give 9 answers, 6 to the question asked and 3 to a neighbouring one (`docs/state/c910/thirty_before.json`). Read one by one in `docs/reviews/research-thirty-2026-12-14.md` (`f82df3aee`).
+- 12:30 The method note's section for this chain is on the research branch (`be84607ee`).
+- 12:30 Running: "side by side" in the engine (session 23014): a comparison question asked once a side of the same answer and set in one card, for the 7 refused; and a cold read of the evidence file by a reader who saw none of the work (session 23015).
+- A decision made without a human, in the flat-load answer: a grid is kept at 95 percent of the period's hours, not 99 (the hourly CO2 rate is held for 98.9 percent of 2025 in ERCOT and 98.4 in CAISO; at 99 every grid's tons for 2025 would be refused). The card gives the hours counted and their share in its first sentence. Undone by changing `FLOOR` in `q_flat_load_dollars_tons.py`.
+
 ## Part D: license request drafts
 
 - 11:26 A drafter started: PJM, ISO-NE and NYISO, each draft appended to the earlier one in `docs/reviews/` (nothing overwritten), the contact only as the publisher's own page names it, robots file first, at most six page requests a publisher, no request to MISO. Nothing is sent.
 
+- 11:44 **Part D pushed** (`9676df3a6`, session 23005): a draft of 14 December appended to each of `docs/reviews/pjm-permission-email.md`, `isone-permission-email.md` and `nyiso-permission-email.md`, the earlier drafts untouched; the contact as each publisher's own page names it today (PJM: no contact for permission named, the General Counsel by post; ISO-NE: `info@iso-ne.com`; NYISO: none named, Stakeholder Services); a pointer line added to the two later letters in `docs/reviews/licenses/`. Nothing sent. Found: the daily run still requests PJM's RPM workbook once a day; no file records any letter as sent.
+
 ## Open at the last line written
 
-- Nothing landed, nothing requested yet.
+- Nothing landed. Rows for chain 900 are being written into `docs/state/landing_request_window1.md` on `wip/c910-notes`.

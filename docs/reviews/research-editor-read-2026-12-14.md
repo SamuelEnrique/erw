@@ -113,13 +113,31 @@ Energy Research Warehouse (ERW), chain 910, session 23000, the code machine. For
 - **Hydrogen in Europe in 2030.** Refused three ways at once: no hydrogen series, no forecasts, US only. Right.
 - **One fault of form on both.** After its first sentence each refusal lists "The questions it answers today" from (1) to the last module's: 37 example questions in one paragraph. A reader who was refused wants the two or three nearest, not all 37.
 
+## The stored cards against today's tables
+
+Each stored question was asked again today through main's own engine, with no model, on the tables restored on this machine this morning (`runs/c910/stored_today.py`; output `docs/state/c910/stored_today.txt`). A difference is not a fault of the stored card: it was right for the tables of 10 December. It shows what a snapshot becomes. No scheduled run rebuilds `site/data/research/answers.json`: `build_page.py` is named in no workflow and in neither daily script.
+
+| Card | Stored on 10 December | The same question today | What moved |
+|---|---|---|---|
+| 0, the premium and the fleet | fleet in 2019: 107 MW; 2026 to date: USD 13.97 | 114 MW; USD 13.92 | The fleet's 2019 figure in `storage_buildout_monthly` (rebuilt from a later EIA-860M inventory); more of 2026 |
+| 4, the flat load | ERCOT USD 34.21, SPP USD 31.32, over 8,166 hours to 11 December | USD 34.07 and USD 31.17, over 8,238 hours to 14 December | Three more days |
+| 5, gas in storage | week of 27 November: 3,834 Bcf, "2.0% below a year before", 3.4 percent above the five-year average | week of 4 December: 3,811 Bcf, 2.0 percent above a year before, 6.0 percent above the five-year average | A new week. The comparison with a year before changed sign |
+| 7, nuclear outages | to 21 October: 8,406 MW against 8,877 MW | to 11 December: 9,162 MW against 9,266 MW | The data machine's run of 12 December read the table again (the register as merged today gives its newest day as 11 December) |
+| 3, large loads | "drew 41.2% of their approved 8,927 MW" | "8,927 MW of large load was approved to energize and 3,900 MW was observed running ...; together, at their highest hour, 3,675 MW" | The answer's own code was mended after the page was built (10 December, 20:32 PST); the figures are the same report's |
+| 1, 2, 8, 9 | percentages to one or two places | the same figures to six places | Rounding only (the code keeps six places since 10 December) |
+| 6, crude by state | July 2026 | the same, no number differs | Nothing: the table has not been read since 21 October |
+
+- Cards 10 and 11 are refused today as they were.
+- All ten answers reprint from their Python files today.
+
 ## What the read asks for, in order
 
 Each is a mend on a branch or a ruling; none was applied to main.
 
-1. **The read day on a card must be true** (cards 1 and 4, and any card on `ercot_all_hub_prices_history` or `iso_hub_prices_history`). Mend on `wip/c910-research`: `research_common.header_retrieved` reads the newest of the header's `Retrieved:` and `Appended:` lines, and the engine takes a row's read day from a `tables` field as well as `table`. With a test.
+1. **The read day on a card must be true** (cards 1 and 4, and any card on `ercot_all_hub_prices_history` or `iso_hub_prices_history`). Mended on `wip/c910-research` (`db94d3b1b`): `research_common.header_retrieved` reads the newest of the header's `Retrieved:` line and the `Appended:` and newest-run lines the daily append writes, the rule the coverage builder has had since chain 840. With a test of seven cases. A row that draws on two tables still gives one read day for both; that is not mended.
 2. **A card says when its table is behind its source** (cards 3, 6, 7, 9). The register holds each table's last run; a card whose table was last run more than one publishing period ago can say so in one line. Built as a function on the branch; whether the line shows is a ruling.
 3. **Card 3 loses the New York words.** A wording mend; the figures do not move. For Samuel's ruling: the words are his page's.
 4. **Cards 0, 2 and 4 lead with the stronger true sentence.** For Samuel's ruling.
 5. **A refusal offers the nearest three questions, not all 37.** For Samuel's ruling: it changes what every refusal shows.
-6. **The step from a figure to a decision.** Five cards bear on a decision and none gives dollars or tons. The thirty decision questions of this chain (`docs/state/c910/thirty_c910.json`), written before any table was opened, are the test of how far the warehouse can go: `docs/reviews/research-thirty-2026-12-14.md`.
+6. **The stored answers are rebuilt on a schedule, or each says the day it was built in its first line.** Card 5's comparison changed sign in four days. For Samuel's ruling: the rebuild is the data machine's, and it changes what the internal page shows.
+7. **The step from a figure to a decision.** Five cards bear on a decision and none gives dollars or tons. The thirty decision questions of this chain (`docs/state/c910/thirty_c910.json`), written before any table was opened, are the test of how far the warehouse can go: `docs/reviews/research-thirty-2026-12-14.md`.
