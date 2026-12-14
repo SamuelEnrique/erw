@@ -114,3 +114,13 @@ worktree `erw-w2-c906`.
   main, none of `scripts/scv_freeze.py files`; `check` exit 0.
 - 22:15 Row C906-2 for chain 900 in `docs/state/landing_request_window1.md` on `wip/c906-large-load` (after C906-1;
   the branch carries C906-1's commits, and lands after it). The review page: Part C's bullets and question 2.
+- 22:16 Part D begins in `erw-w2`, on a new branch `wip/c906-thesis-ready` from `origin/main` (C905-1 has landed, and
+  main untracks the ten bytecode files chain 900's note named, so the old branch is left as it stands).
+- 22:21 Part D (`f3e2789f5`, `docs/state/c906/ready/`, `runs/c906/ready_series.py`): the nine niches the fit check
+  passes, each with the series a run offers its writer (`series_offered.csv` and the writer's text word for word,
+  `series_offered.txt`) and the charts read again from today's tables (21 ERW charts, each Python file run, all the same
+  values as chain 905's build of 13:00; geothermal's EIA API chart copied, not asked again). The offered list is run.py's
+  own block, with the small call for the series' words replaced by the run's answer when that call fails. Checked apart
+  (`runs/c906/check_offered.py`): `execute_market` itself, with a stand-in that refuses every call and stops at the first
+  research call, gives the same list in all nine. What a run still needs: its writer, the small call, and research. Events
+  stores exist for three (LNG, time to connect, curtailment); six have none.

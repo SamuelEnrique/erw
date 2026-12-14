@@ -3,7 +3,7 @@
 Short bullets, newest first. Times UTC. Model spend: USD 0 (no model API called). One line a step:
 `docs/state/progress_c906.md`. This window lands nothing; its rows are for chain 900.
 
-## Where it stands (22:14 UTC)
+## Where it stands (22:22 UTC)
 
 - **Part A, the gate's Linux find: closed, waiting on chain 900's gate.** Row C906-1, branch
   `wip/c906-private-ready` (main, plus the private path, plus the mend). It replaces C915-1.
@@ -12,7 +12,26 @@ Short bullets, newest first. Times UTC. Model spend: USD 0 (no model API called)
 - **Part C, the second decision: built, tested, ready for chain 900 (row C906-2).** A large load's own intervals on its
   own contract, set beside the hub's price, the grid's two carbon rates and the waits to connect. Branch
   `wip/c906-large-load`, which lands after C906-1.
-- **Part D, Thesis Builder ready for its writer:** next, until stopped.
+- **Part D, Thesis Builder ready for its writer: the nine niches built (22:21).** Branch `wip/c906-thesis-ready`,
+  documents only: `docs/state/c906/ready/`.
+
+## Part D: the nine niches, ready for their writer (no model call)
+
+- **For each niche that fits:**
+  - the list of series a run shows its writer, in its order and word for word;
+  - each chart a run can draw.
+- **The series list is the run's own code.** One thing differs: the small call that suggests extra words is not
+  made, and the run does what it does when that call fails. The niche's own series, and the trends the writer is told
+  to put on them, do not depend on that call.
+- **Checked apart:** the run itself was started with a stand-in that refuses every model call, and stopped before its
+  first search. In all nine niches it gave the same list.
+- **Charts:** read again from today's tables. All 21 warehouse charts give the same values as chain 905's build at
+  13:00. The one geothermal chart from EIA's API was copied, not fetched again.
+- **What a run still needs when the key returns (1 January 2027):**
+  - the writer;
+  - the small words call;
+  - research.
+  - Three niches have their events store already (LNG, time to connect, curtailment). Six have none.
 
 ## Part C: a large load's own contract, on its own intervals
 
