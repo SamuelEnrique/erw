@@ -119,8 +119,8 @@ Script `runs/c900/ieso_waits.py` (its docstring is the method in full), output `
 - **Read first.** ieso.ca's robots file (12:19 UTC: nothing under `/-/media/` or the page disallowed; no agent named);
   the IESO's terms are on the license record (read 1880: "may be public", each reproduction carrying the IESO's
   copyright notice; the table's header carries it). web.archive.org's robots file answers 404; the Archive's terms were
-  saved by session 155. Requests: 4 to the IESO (robots, the page, the file, a header read of one capture), 3 Archive
-  listings and 15 Archive copies, one of which answered 302 (21 February 2024) and was left.
+  saved by session 155. Requests: 3 to the IESO (robots, the page, the file); 19 to the Archive (its robots file,
+  2 listings, a header read of one capture, 15 copies, one of which answered 302 (21 February 2024) and was left).
 - **The copies.** 15: 20 February 2019 to 14 December 2026, one a year to 2023, then two to five a year. Every copy has
   the same twelve fields.
 - **The one rule that differs from the waits note.** The note dates a copy by its publisher. This file carries no date
