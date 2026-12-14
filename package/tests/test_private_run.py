@@ -322,7 +322,9 @@ def test_no_figure_of_a_fixtures_answer_is_written_in_a_document(tmp_path):
     """The fixtures are invented. The figures their answers hold appear in no document of the repository that
     describes the private path, so none can be read as a real figure."""
     docs = [ROOT / "docs" / "private_data.md", ROOT / "docs" / "methods" / "private_data.md",
-            ROOT / "docs" / "reviews" / "review-2026-12-14-private.md", ROOT / "package" / "README.md"]
+            ROOT / "docs" / "methods" / "private_data_battery.md",
+            ROOT / "docs" / "reviews" / "review-2026-12-14-private.md", ROOT / "package" / "README.md",
+            ROOT / "docs" / "state" / "progress_c915.md", ROOT / "docs" / "state" / "note_2026-12-14_portable_c915.md"]
     docs = [d for d in docs if d.is_file()]
     if not docs:
         pytest.skip("not a clone, or the documents are not written yet")
@@ -341,3 +343,20 @@ def test_no_figure_of_a_fixtures_answer_is_written_in_a_document(tmp_path):
         text = d.read_text(encoding="utf-8")
         found = sorted(f for f in figures if f in text)
         assert not found, f"{d.name} holds figure(s) of a fixture's answer: {found}"
+
+
+def test_the_open_method_note_names_no_page_a_reviewer_may_not_open():
+    """Every note of docs/methods is a page a reviewer can open unless site/lib/reviewer.ts shuts it by its name
+    (Samuel's ruling of 4 December 2026: no battery, storage, seller or game name in what a reviewer receives). So
+    the path's note names none of them, and the second run has a note whose own name shuts it."""
+    import re
+
+    note = ROOT / "docs" / "methods" / "private_data.md"
+    if not note.is_file():
+        pytest.skip("not a clone, or the note is not written yet")
+    found = sorted(set(re.findall(r"batter\w*|storage|shoulder|seller|game\w*", note.read_text(encoding="utf-8"), re.I)))
+    assert not found, found
+    assert (ROOT / "docs" / "methods" / "private_data_battery.md").is_file()
+    reviewer = ROOT / "site" / "lib" / "reviewer.ts"
+    if reviewer.is_file():
+        assert "export const NEVER = /batter|" in reviewer.read_text(encoding="utf-8")

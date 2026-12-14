@@ -324,6 +324,19 @@ def test_pull_refuses_a_table_that_is_not_public(tmp_path, monkeypatch, verdict)
     assert asked == [] and ws.tables("public") == []
 
 
+def test_a_table_the_backend_cannot_give_is_a_refusal_in_words(tmp_path, monkeypatch):
+    ws = Workspace.create(tmp_path / "ws")
+    fake_erw(monkeypatch)
+
+    def nowhere(table, start=None, end=None, backend=None):
+        raise FileNotFoundError(f"No ERW table named {table}.")
+
+    monkeypatch.setattr(erw, "fetch", nowhere)
+    with pytest.raises(PrivateWorkspaceRefused, match="could not be read .* Nothing was copied.* --backend live"):
+        pull(ws, "fixture_all_prices")
+    assert ws.tables("public") == [] and list(ws.public.iterdir()) == []
+
+
 def test_pull_refuses_inside_a_seal_and_refuses_a_private_table_as_a_public_one(tmp_path, monkeypatch):
     ws = filled(tmp_path)
     asked = fake_erw(monkeypatch)

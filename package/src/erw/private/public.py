@@ -29,6 +29,7 @@ from typing import List, Optional
 
 from .. import ownfile
 from .seal import is_sealed
+from .shapes import shape_of_columns
 from .workspace import PrivateWorkspaceRefused, Workspace, now_utc
 
 __all__ = ["pull", "read_public", "PUBLIC_MARK"]
@@ -50,12 +51,21 @@ def pull(ws: Workspace, table: str, start: Optional[str] = None, end: Optional[s
         return _place(ws, table, os.fspath(from_file), out)
     import erw  # the backends are imported here and nowhere else in erw.private
 
-    verdict = erw.license(table)
+    try:
+        verdict = erw.license(table)
+    except Exception as exc:  # the package says in its own words that it knows no such table
+        raise PrivateWorkspaceRefused(f"{table}: {exc} Nothing was copied.") from exc
     if verdict.get("verdict") != "public":
         raise PrivateWorkspaceRefused(
             f"{table} is not public ({verdict.get('verdict')}): {verdict.get('words', '')} A private run reads "
             "public tables only, so it is not copied.")
-    df = erw.fetch(table, start=start, end=end, backend=backend)
+    try:
+        df = erw.fetch(table, start=start, end=end, backend=backend)
+    except Exception as exc:  # no file on this machine, no key, no network: each backend says it its own way
+        raise PrivateWorkspaceRefused(
+            f"{table} could not be read ({type(exc).__name__}: {exc}). Nothing was copied. pull reads from the "
+            "backend the erw package uses on this machine; name another (backend='live' or 'redivis', --backend "
+            "live), or place a copy already on disk (from_file, --from-file).") from exc
     facts = df.attrs.get("erw", {})
     if len(df) == 0:
         raise PrivateWorkspaceRefused(f"{table} gave no rows for the dates asked; nothing was copied.")
@@ -72,7 +82,7 @@ def pull(ws: Workspace, table: str, start: Optional[str] = None, end: Optional[s
         "# The table's own header follows.",
     ] + [f"# {h}" for h in facts.get("header", [])]
     _write(out, header, df)
-    ws.log("pull", table, facts.get("shape", ""), len(df), version)
+    ws.log("pull", table, shape_of_columns(list(df.columns)), len(df), version)
     return {"table": table, "rows": int(len(df)), "path": str(out), "version_line": version}
 
 

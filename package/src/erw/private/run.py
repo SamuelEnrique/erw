@@ -380,8 +380,8 @@ def _run_bills(ws: Workspace, label: str, sector: str, hub: Optional[str]) -> di
         lines.append("- No bill has a retail price held for every one of its days.")
     missing_r = sorted({m for r in rows for m in r["retail_missing"].split(";") if m})
     if missing_r:
-        lines.append(f"- Months with no retail price in the copy: {', '.join(missing_r)}. The table ends "
-                     f"{max(retail)}; EIA publishes a month about three months after it ends.")
+        lines.append(f"- Months with no retail price in the copy: {', '.join(missing_r)}. The copy's last month "
+                     f"for this state and sector is {max(retail)}.")
     if with_w:
         lines.append(
             f"- The {w_sum['bills']} bills with a wholesale price held for every day: the same energy at the hub's "
@@ -529,7 +529,8 @@ def _run_battery(ws: Workspace, label: str, battery_kw, battery_kwh, round_trip)
     manifest = {"run": "battery", "made": made, "label": label, "license": LICENSE,
                 "private_tables": [terms_table, meter_table], "tables": [],
                 "tool": "What a battery saves a customer (/battery/customer)",
-                "method": "docs/methods/battery_customer.md, section 3; docs/methods/private_data.md", "sealed": True}
+                "method": "docs/methods/battery_customer.md, section 3; docs/methods/private_data_battery.md",
+                "sealed": True}
     with open(folder / "run.json", "w", encoding="utf-8", newline="\n") as f:
         json.dump(manifest, f, indent=1)
         f.write("\n")
@@ -553,8 +554,8 @@ def _run_battery(ws: Workspace, label: str, battery_kw, battery_kwh, round_trip)
          f"{s['in_kwh_day']:.0f} kWh in off peak, a day; USD {_money(s['energy_saving_month_usd'], 0)} a month."
          if s["moving_energy_pays"] else
          f"- Moving energy does not pay at these rates (it would from a peak rate of USD "
-         f"{s['break_even_peak_rate_usd_per_kwh']:.3f} per kWh): run for the peak alone, the energy is USD "
-         f"{_money(s['energy_saving_month_usd'], 0)} a month."),
+         f"{s['break_even_peak_rate_usd_per_kwh']:.3f} per kWh): the figures count the battery run for the peak "
+         f"alone, and the energy is USD {_money(s['energy_saving_month_usd'], 0)} a month."),
         f"- Together: USD {_money(s['saving_month_usd'], 0)} a month, USD {_money(s['saving_year_usd'], 0)} a year "
         "(twelve times the month).",
         "",

@@ -1,0 +1,202 @@
+# A reader's own files beside the public record, on the reader's own machine (`erw.private`)
+
+Energy Research Warehouse (ERW). Written by session 24004 (chain 915, 14 December 2026) as the one note for the private data path of the `erw` Python package: where a reader's own file is kept, how it is typed into the ERW's three table shapes, which public tables a run sets beside it, the arithmetic of every figure the bills run prints, the seal that keeps a run on the machine, the tests that hold the seal, and what the path does not do. It builds on the package's own-file check (`package/src/erw/ownfile.py`, chain 830). How a person uses it, step by step: [`docs/private_data.md`](../private_data.md).
+
+**No private figure is in this note, in the repository or in any log.** The files the tests read are fixtures: invented numbers, each file named `fixture_...` and saying so on its first line (`package/tests/fixtures/private/`). No figure of a fixture is quoted here or in any other document, and a test fails if one is (`package/tests/test_private_run.py`, the last test).
+
+**It is not a page.** Nothing here is on the site. It is code a reader runs on their own machine: `python -m erw.private`, or `from erw.private import ...`.
+
+This note covers the workspace, the typing, the public side, the bills run and the seal. The package's second run, on a contract's terms and a meter's intervals, has a note of its own.
+
+## 1. Three steps, kept apart
+
+| Step | What it reads | What it writes | A connection |
+|---|---|---|---|
+| `add` | one file of the reader's | one typed table in `private/` | none |
+| `pull` | a table's name, and a first and last date if the reader types them | one copy of a public ERW table in `public/` | yes, unless `--from-file` |
+| a run (`bills`, and the second run) | `private/` and `public/` | one new folder in `runs/` | none: sealed (section 6) |
+
+The design rests on that separation. The one step with a connection takes a table's name and nothing else, never opens `private/`, and refuses to start while a run is open. The steps that read the reader's rows open no connection. So no private value can reach a request, by accident or by a fault in the code: the code that sends and the code that reads private rows are never the same code, and a test reads the source to hold that (section 7).
+
+## 2. The workspace
+
+One folder, by default `erw-private` in the home folder, or the folder `ERW_PRIVATE_DIR` names:
+
+| In it | What it is |
+|---|---|
+| `ERW_PRIVATE_WORKSPACE.txt` | what the folder is; a later call looks for it |
+| `.gitignore` | one rule, `*`: if a repository is ever made around the folder, nothing in it is added |
+| `private/` | the reader's rows, typed. Every row carries `source`, `retrieved_at` and `x_license` = `private` |
+| `public/` | copies of public ERW tables, each with its license, version line, citation and the table's own header |
+| `runs/<time>_<run>_<label>/` | one folder a run: the answer and the files that reproduce it |
+| `log.csv` | what was typed, copied and run, and when: a table's name, its shape, a row count. No file name, no folder, no value |
+
+A workspace is refused in two places, at `init` and again at every later call:
+
+- **Inside a repository** (a folder with `.git`, `.hg` or `.svn` at or above it). A commit or a push would carry the rows out with no one meaning to send them.
+- **Inside a folder a sync program copies to its servers** (a path with a part named OneDrive, Dropbox, Google Drive, My Drive, iCloud Drive, Mobile Documents or Box, or under the folder the system's `OneDrive` variables name). On many Windows machines the Documents folder is such a folder; the home folder itself usually is not.
+
+The second list is a list of names. A sync program under another name, a network drive and a backup program are not recognized: the reader chooses the folder and the check catches the common mistakes.
+
+## 3. Typing a file
+
+`add` reads one file and writes one table in a standard shape ([`docs/datastandard.md`](../datastandard.md)). Four kinds.
+
+**`bills`**: one row a bill, the columns `period_start`, `period_end`, `kwh`, `amount_usd`, and `demand_kw` if the bill has one.
+
+| Rule | Why |
+|---|---|
+| One bill becomes two `series` rows, `billed_energy` in MWh (kWh divided by 1,000, in exact decimal arithmetic) and `billed_amount` in USD; a third, `billed_demand` in MW, when `demand_kw` is given | the standard's units hold no kWh and no kW |
+| `ts_utc` is the period's first day at `00:00:00Z`; `x_period_end` is its last day, that day included; `freq` is the period's length in days (`P30D`) | the standard asks a period of a day or longer to be stamped at midnight UTC; a bill's days are calendar days at the site |
+| A date is written `2026-09-01`. A number is a plain number with a point: no currency sign, no thousands separator | `03/04/2026` is two different days to two readers; a guess is worse than a refusal |
+| A period that ends before it starts, a period over 100 days, energy below zero, and two bills that share a day are refused | each is most often a typing mistake; a bill for energy sent back to the grid is not read by this kind |
+| `--state TX` writes `geo` = `US-TX` on every row | the bills run needs the place |
+
+**`meter`**: one row an interval. Either the columns `start` and `kwh` (or `kw`), or a utility's export in the Green Button layout (`DATE`, `START TIME`, `USAGE`, with `TYPE` and `UNITS` when present).
+
+| Rule | Why |
+|---|---|
+| One interval becomes one row: `energy_use` in MWh, or `load` in MW for a file in kW | as above |
+| `ts_utc` is the interval's start in UTC. A file in local time needs `--tz` (a zone's name, `America/Chicago`); a file whose every row is written `2026-09-01T21:00:00Z` needs none | the standard stores UTC, and a file's clock is not in the file |
+| The hour that happens twice when daylight saving ends: two rows in the file's order are read as the first and the second; one row alone is refused until the reader says which it is (`--ambiguous first` or `second`). A time in the hour that is skipped in spring is refused | the file is the only witness; nothing is assumed |
+| Intervals of 15, 30 or 60 minutes, every row on that grid, no interval twice. A missing interval is an omitted row, and the table's header counts the gaps | the standard's rule for a gap |
+| In an export, every line above the header row is passed over and never kept; rows of another service (gas) are passed over; a unit other than kWh is refused | those first lines hold a name, an address and an account number |
+
+**`terms`**: one row a term of a contract or a rate plan, the columns `term`, `value`, `unit`, and `from` (the date the term holds from) or one date for the whole file (`--from`).
+
+| Rule | Why |
+|---|---|
+| A term is one of a fixed list (`erw.private.TERMS`): energy rates, the demand charge, the fixed charge, the peak's hours and days, a contract's price, share and power, and the terms the second run reads | a free-text term could not be read by a run, and could hold anything |
+| Each term is written in a unit of its list and converted exactly: cents per kWh and USD per MWh to USD per kWh; kW and kWh to MW and MWh; USD a month as USD; days as a count | the standard's closed list of units |
+| `ts_utc` is the date the term holds from. A later value takes a later date; the same term twice from one date is refused | a run reads the terms in force on a day |
+
+**`standard`**: a file already in one of the three shapes (`series`, `entities`, `events`). It is checked (section 4), its columns are kept as written, `retrieved_at` is filled where empty and `x_license` is set.
+
+On every kind:
+
+- The typed table is named `private_<label>_<kind>` (or `_series`, `_entities`, `_events`). The label is the reader's short name for the site, lowercase letters, digits and underscores, at most 20 characters. It is written into every row (`entity` = `private:<label>`), so it should name nothing a stranger could use.
+- `source` is `private:<label>_<kind>`, `retrieved_at` is the moment the file was read, `x_license` is `private`. The table's header says `PRIVATE`, `License: private`, the kind, the read time, the rules applied and the SHA-256 of the reader's file.
+- **What is never copied**: the name of the reader's file, its folder, the lines above an export's header row, and any column the kind does not name. A file with such a column is refused, not trimmed, and the refusal names the column and never its values.
+- A refusal says what was found and what to write, and leaves nothing behind. It may quote the one cell that did not fit (a number written with a comma, say), so a refusal can show a value of the file on the reader's own screen; it is written to no file.
+- The typed table is checked again after it is written. If it did not pass, it is removed: a fault of the code is not left in the workspace as data.
+
+## 4. The check, and two differences from the warehouse's validator
+
+`erw.private.check(path)` says which shape a file is, from its header row as the validator decides it, and whether it fits. A `series` file goes to `erw.check_file` (chain 830). An `entities` or `events` file is checked here under the validator's own check names. In a clone, `package/tests/test_private_intake.py` holds the lists (entity types, statuses, columns, units) equal to those of `warehouse/validate/erw_validate.py` and runs every typed fixture table through the validator itself.
+
+Two differences, both on purpose and both stated in the report:
+
+| The validator | A private table | Why |
+|---|---|---|
+| An `events` row needs a `source_url` | It may be empty | a contract in a drawer has no public address |
+| An `entities` table with a `source_url` column needs an address on every row | A row may leave it empty | the same |
+
+A `source_url` that is given must still be `http` or `https`: a path on the reader's disk is refused, since it would write a folder's name into the table.
+
+The standard has no entity type for a customer's own site. A reader's `entities` file uses the types the standard has (`plant`, `data_center`, `company` and the rest); a site with none of them is carried by its label in the `series` tables. A new type is a change to the standard and is not made here.
+
+## 5. The public side, and the bills run
+
+### Which tables a run reads
+
+`pull` copies a table only when `erw.license(table)` gives the verdict `public`. On 14 December 2026 the bills run reads two:
+
+| Side | Table | The row read | License verdict |
+|---|---|---|---|
+| Retail | `eia_retail_electricity_prices` ([note](eia_retail_electricity_prices.md)) | `eia:retail_price:<state>:<sector>`, `retail_price`, USD/MWh, a month. Sector `RES`, `COM`, `IND` or `ALL` | public |
+| Wholesale, Texas only | `ercot_peak_premium_monthly` ([note](ercot_peak_premium.md)) | `ercot:HB_HUBAVG` (or another ERCOT hub the reader names), `all_mean`: the plain mean of the month's 15-minute real-time settlement point prices, USD/MWh; and `n_intervals`, the count behind it | public |
+
+**For a place outside Texas the wholesale columns are empty, and the answer says why.** The ERW's tables of monthly hub prices for the other grids carry the verdict `license needed` on this date, and a private run does not read a table that is not public. No price is borrowed from another place. A new place is one line in `erw.private.run.WHOLESALE` once a public table holds its price.
+
+A run reads only a copy that `pull` placed (its first line says so). A file dropped into `public/` by hand is refused.
+
+### The arithmetic
+
+For each bill, with `E` its energy in MWh, `A` its amount in USD and `d` its days:
+
+| Figure | Rule |
+|---|---|
+| The bill's own price | `A / E`, USD/MWh. Empty when `E` is zero |
+| A monthly price over the bill's days | the mean over the `d` days, each day at the price of its own calendar month: the sum over the months of (days of the bill in the month times the month's price), over `d` |
+| Retail price | that mean of the state's monthly retail price |
+| The bill less retail | the bill's own price less the retail price, USD/MWh |
+| The same energy at retail | retail price times `E`, USD; and `A` less it |
+| Wholesale price | that mean of the hub's monthly price |
+| Energy at the hub's price | wholesale price times `E`, USD; and its share of the bill, 100 times it over `A` |
+
+In sum, over the bills that have the price in question for every one of their days: the energy, the amounts, the amount over the energy, the same energy at the public price (the sum of the bills' own products), and the difference. A bill without the price is in the first sum line (every bill) and in no other.
+
+### What is left empty
+
+- **A month the copy does not hold.** A bill with one such day has no price on that side: the cell is empty and the month is named in the row's last columns and in the answer. Nothing is estimated, carried over from the month before or taken from another sector or state.
+- **A month the wholesale table holds in part.** A month counts only when `n_intervals` equals the number of 15-minute intervals of that calendar month on ERCOT's clock (`America/Chicago`): 96 a day, four fewer in the month daylight saving begins, four more in the month it ends. The month in progress, and a month with a missing interval, is named as held in part and not used.
+
+### What the comparison is not
+
+The answer states both in words, every time:
+
+- The state's average price is the average over every customer of the sector in the state, on every utility and plan. A difference from it is a difference. It is not an overcharge and not a saving.
+- The wholesale price is the hub's energy price alone. A bill also pays for delivery, capacity, programs and taxes. The share says how much of the bill the same energy at the hub's price would be; it is not what the energy cost the supplier.
+- The mean over days gives each day of a month the month's one price. It does not weight by when in the month, or in the day, the reader used energy; a meter table would allow that, and this run does not do it.
+
+The run states and compares. It gives no advice, and a test reads the answer for words of advice.
+
+## 6. The seal
+
+Each run happens inside `erw.private.sealed(workspace)`. While it is open, three things raise `PrivateRunLeak` before they happen, and the run stops:
+
+| Stopped | How it is seen |
+|---|---|
+| Reaching the network: a socket connecting, binding or sending to an address, a host name looked up, a request of `urllib`, `http.client`, `ftplib`, `smtplib` and their like, a browser opened | the interpreter's audit events for each |
+| Starting another program: `subprocess`, `os.system`, `os.exec`, `os.spawn`, `os.startfile`, a fork | the same |
+| A write outside the workspace: a file opened for writing, a folder made, a file renamed, removed, copied or moved to a path whose real location (links followed) is not under the workspace | the `open` event with its mode, and the events of `os` and `shutil` that change the disk |
+
+How: one Python audit hook (`sys.addaudithook`), added the first time a seal is opened and idle whenever none is. While a seal is open Python also writes no bytecode files, since those land beside the modules, outside the workspace. Reading is not limited: a run reads its own code and the standard library from where they are installed.
+
+**What the seal is not.** It is not a sandbox, and this note does not claim one:
+
+- It sees what Python code does through the interpreter: this package, pandas' reading and writing of files, the standard library. Code written to get around it (a C extension calling the operating system itself, `ctypes`) is not seen.
+- A connection opened before the seal and kept open could still carry bytes; the hook sees a socket connect, not each later send on it. The runs hold no connection and import no module that does (section 7's source test), and `pull` runs in its own call.
+- It guards one process. Another program on the machine (a backup, a sync client, an indexer) reads the disk as it always does: hence the workspace's place rules.
+
+The wall the code cannot touch is the machine's own: **switch the network off, then run.** After the public tables are pulled, a run needs no connection, and with none the answer is the same file for file. [`docs/private_data.md`](../private_data.md) gives the steps.
+
+## 7. The proof, as tests
+
+`package/tests/` (pytest; no test opens a connection, and every file read is a fixture):
+
+| Test file | What fails it |
+|---|---|
+| `test_private_seal.py`, the seal | inside a seal, any of: a connection, a name lookup, a request, a datagram, a second program, a file or folder written, copied, moved, renamed or removed outside the workspace, by a plain path, a path with `..` or a link. The same calls are then made with the seal closed and go through, so each try is real |
+| `test_private_seal.py`, a run that leaks | a run whose arithmetic is replaced by one that connects, requests, writes outside or starts a program does not raise, or leaves a file outside, or leaves a run folder behind |
+| `test_private_seal.py`, the test's own watch | with `socket.socket` and its neighbours replaced by functions that fail the test, and a second audit hook that shares no code with the seal writing down every file opened for writing: the whole path (typing four files, placing two public tables, both runs, both replication files, and the same again through the command line) opens a socket or writes one file outside the workspace |
+| `test_private_seal.py`, `pull` | `pull` opens any file under `private/`; takes an argument a private row could ride in on; copies a table whose verdict is not `public`; runs inside a seal; places a private table as a public one |
+| `test_private_seal.py`, the source | any module of `erw.private` imports something outside the standard library and pandas, other than `public.py` importing `erw` for its readers; or names `urllib`, `requests`, `http.client`, a socket call or `subprocess` outside the seal's own list of events |
+| `test_private_intake.py` | a workspace is made inside a repository or a synced folder; a typed row lacks `source`, `retrieved_at` or the license; the reader's file name, folder, an export's account lines or a refused column's values appear in any file of the workspace or in the log; a misfit is typed instead of refused; in a clone, a typed table fails the warehouse's validator |
+| `test_private_run.py` | a figure differs from the calculation by hand written in the test; a month not held, or held in part, is filled; a place without a public wholesale table gets a wholesale figure; the answer holds a word of advice; a replication file does not reproduce every figure, or still passes after a figure is changed by hand; a document quotes a figure of a fixture's answer |
+
+The limits of the proof are the seal's (section 6): the tests show what this code does, on Python's own account of it. They do not show what other software on the machine does.
+
+## 8. The answer and its files
+
+A run writes one folder and nothing else:
+
+| File | What it is |
+|---|---|
+| `answer.txt` | the answer in words: what was set beside what, every figure, what is missing and why, what the comparison is not, each table with its license, version line and citation |
+| `bills_vs_prices.csv` | one row a bill, every figure, to six decimals |
+| `inputs_private.csv`, `inputs_public.csv` | the rows the run used: the reader's, and the public rows with table, license and, for a count, the intervals the month should hold |
+| `run.json` | what was asked, the tables read and their version lines |
+| `replicate.py` | recomputes every figure from the CSV files beside it and compares, within 0.000001. Standard library only; it opens no connection and writes nothing. Exit `0` every figure agrees, `1` one does not, `2` a file is missing |
+| `replicate.do` | the same in Stata. **Not run**: Stata is not on the machine that wrote it, and the file says so in its first lines |
+
+The folder can be copied elsewhere and reproduced alone: the replication reads only the files beside it. It holds the reader's figures and is as private as the bills.
+
+## 9. What it does not do
+
+- It reads CSV files. A bill on paper or in a PDF is typed by the reader into four columns.
+- The Green Button reader was written without a real export at hand and is tested against a fixture made for the tests. It has not yet read a real utility's export; one that differs is refused in words, and nothing is typed from it.
+- One wholesale place (section 5). No capacity, delivery or tax component is set beside a bill: the ERW holds none of them by place under a public license.
+- A bill with energy sent back to the grid, a bill split into several rates, gas, and a meter in a unit other than kWh or kW are not read.
+- The terms of a contract for energy (`contract_price`, `contract_share`, `contract_power`) are typed and stamped; no run reads them yet.
+- The warehouse's own gates do not yet know the license `private`. A typed table should never reach them, and the workspace's place rules are what keeps it away; a refusal by the validator, the uploader and the loader of any file whose header says `License: private` would be a second lock and is not built.

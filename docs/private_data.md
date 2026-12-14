@@ -1,0 +1,148 @@
+# Your own files beside the public record, on your own machine
+
+Energy Research Warehouse (ERW). Written by session 24004 (chain 915, 14 December 2026). This is the how-to. The rules and their reasons are in [`docs/methods/private_data.md`](methods/private_data.md) and, for the battery run, [`docs/methods/private_data_battery.md`](methods/private_data_battery.md).
+
+What it does: you type your own electricity bills, your meter's intervals or a contract's terms into a folder on your machine, copy the public ERW tables you need into the same folder, and run a comparison there. The answer is written in that folder with the files that reproduce it. Your files are read on your machine. They are sent nowhere.
+
+## The one rule
+
+**No real bill, name, address or account number goes into the repository, a commit message, a log, an issue or a chat.** That includes a figure from a bill, a line of an answer, a screenshot of one, and the text of a refusal that quotes a cell of your file. The tool is built so that this takes no effort (your workspace cannot be inside a repository, and the tool writes only there), but the tool cannot stop a copy and paste. Read anything before you paste it.
+
+Every example file in the repository is a fixture: invented numbers, the file named `fixture_...`, in `package/tests/fixtures/private/`. They show each form. They are not anyone's bills.
+
+## Before you start
+
+- Python 3.9 or later with the `erw` package from a clone of the repository (`pip install -e package`, or the repository's own `.venv`).
+- A folder for the workspace **outside the repository and outside OneDrive, Dropbox, Google Drive, iCloud and Box**. The default is `erw-private` in your home folder (`C:\Users\<you>\erw-private`). On Windows the Documents folder is often inside OneDrive: do not use it. The tool refuses a folder inside a repository or a synced folder and says why.
+- Your files as CSV. The tool does not read a PDF: you type a bill's four numbers yourself.
+
+The commands below are written `python -m erw.private`. In the repository on Windows that is `.venv\Scripts\python.exe -m erw.private`.
+
+## 1. Make the workspace
+
+```
+python -m erw.private init
+```
+
+It prints the folder. To use another folder, name it (`init D:\private\erw`) and pass `--workspace D:\private\erw` to every later command, or set `ERW_PRIVATE_DIR` once.
+
+## 2. Write your files
+
+Keep them anywhere outside the repository. Three plain forms.
+
+**Bills**, one row a bill. `period_end` is the last day the bill covers, that day included.
+
+```
+period_start,period_end,kwh,amount_usd
+```
+
+Dates as `2026-09-01`. Numbers plain, with a point: no `$`, no comma in a thousand. Add a fifth column `demand_kw` if the bill has a billed demand. **No other column**: not the account, not the address, not the utility's name. The tool refuses a file that has one.
+
+**Meter intervals.** Either your utility's download as it comes (the Green Button CSV: columns `DATE`, `START TIME`, `USAGE`), or two columns:
+
+```
+start,kwh
+```
+
+with `start` as `2026-09-01 14:00` on your local clock (you name the clock in step 3), or `2026-09-01T21:00:00Z` in UTC. Intervals of 15, 30 or 60 minutes. A utility's download opens with lines that hold your name, address and account number: the tool passes over them and keeps none of them. You do not need to remove them, and you may.
+
+**Terms** of your rate plan or contract, one row a term:
+
+```
+term,value,unit,from
+```
+
+| `term` | `unit` |
+|---|---|
+| `energy_rate` (a plan with one rate) | `USD/kWh`, `cents/kWh` or `USD/MWh` |
+| `energy_rate_peak`, `energy_rate_offpeak` | the same |
+| `demand_charge` (write `0` if your plan has none) | `USD/kW-month` |
+| `fixed_charge` | `USD/month` |
+| `peak_start_hour`, `peak_end_hour` | `hour` (16 and 21 for 4 pm to 9 pm) |
+| `peak_days_per_month` | `days` |
+| `battery_power`, `battery_energy`, `round_trip` | `kW` or `MW`; `kWh` or `MWh`; `pct` |
+| `contract_price`, `contract_share`, `contract_mw` | `USD/MWh` or `USD/kWh`; `pct`; `MW` or `kW` |
+
+`from` is the date the term holds from. When a rate changed, write the term twice with its two dates.
+
+A fourth kind, `standard`, takes a file already in one of the ERW's shapes (`series`, `entities`, `events`): see [`docs/datastandard.md`](datastandard.md).
+
+## 3. Check and type them
+
+`check` reads a file and says whether it fits. It writes nothing.
+
+```
+python -m erw.private check my_file.csv
+```
+
+`add` types a file into the workspace. Choose a short label for the site (`home`, `site1`). The label is written into every row, so make it nothing a stranger could use: not a street, not a name.
+
+```
+python -m erw.private add bills.csv --label home --kind bills --state TX
+python -m erw.private add usage.csv --label home --kind meter --tz America/Chicago
+python -m erw.private add plan.csv  --label home --kind terms
+```
+
+`--state` is your state's two letters. `--tz` is your clock's zone name (`America/Los_Angeles`, `America/New_York`). Each command says what it typed and how many rows. A file that does not fit is refused with what to change, and nothing is added. To type a corrected file over the old table, add `--replace`.
+
+A refusal may quote the cell that did not fit. That is a value of yours on your screen: do not paste it elsewhere.
+
+## 4. Copy the public tables (the one step with a connection)
+
+```
+python -m erw.private pull eia_retail_electricity_prices
+python -m erw.private pull ercot_peak_premium_monthly
+```
+
+The first is the retail side for every state. The second is the wholesale side, held for Texas only (see "What it cannot do yet"). `pull` reads from wherever your `erw` package reads ([`package/README.md`](../package/README.md), "Where the tables come from"); add `--backend live` or `--backend redivis` to choose. If the table is not where the package looked, the command says so and copies nothing: name the other backend. On a machine that already has the table as a file, `--from-file PATH` places that copy and opens no connection.
+
+What this step tells the other side: that your machine asked for a named public table. It takes a table's name and nothing else, and it never opens your `private` folder. It copies only a table whose license is public.
+
+## 5. Run
+
+```
+python -m erw.private bills --label home
+python -m erw.private battery --label home --battery-kw 5 --battery-kwh 13.5
+```
+
+`bills` sets each bill beside the state's average retail price for the sector (`--sector RES`, `COM`, `IND` or `ALL`) and, in Texas, beside the wholesale price at ERCOT's hub average (`--hub ercot:HB_NORTH` for another hub). `battery` runs the ERW's customer battery arithmetic with your terms and your meter's peak in place of the fields a visitor types; the two sizes in the example line are placeholders for the battery you are asking about, and you can write them in the terms file instead.
+
+Each run prints its answer and writes a folder under `runs` in the workspace:
+
+| File | What it is |
+|---|---|
+| `answer.txt` | the answer in words, with what is missing and why, and each table's license and citation |
+| the `.csv` files | every figure, and the rows the run used |
+| `replicate.py`, `replicate.do` | the Python and Stata files that recompute every figure from the CSV files beside them |
+
+To reproduce: in the run's folder, `python replicate.py`. It prints each figure beside the run's and ends `N of N figures inside the tolerance`. The Stata file does the same; it was written on a machine without Stata and has not been run.
+
+A cell is empty when the public table does not hold the month. On 14 December 2026 the retail table's last month is September 2026, and a month in progress is never used. The answer names the month. Nothing is estimated.
+
+## 6. See for yourself that nothing leaves
+
+Three ways, the first the strongest:
+
+1. **Switch the network off, then run.** After step 4, turn on airplane mode (or pull the cable) and run step 5 and `replicate.py`. Everything works, and the answer is the same. Step 4 is the only step that fails without a network.
+2. **Run the tests.** From the repository: `python -m pytest package/tests/test_private_seal.py -v`. They try to connect, to start a program and to write outside a workspace during a run, and each try must be stopped; then they walk the whole path with sockets replaced by a function that fails the test.
+3. **Read the code.** `package/src/erw/private/` is nine short files. Only `public.py` (step 4) imports anything that can open a connection.
+
+What this does not cover: other software on your machine. A backup or a sync program reads your disk whatever the ERW does, which is why the workspace is kept out of synced folders. And your terminal keeps what a run printed until you close it.
+
+## 7. Clean up
+
+Everything is in the one folder. `python -m erw.private list` says what it holds. To remove a run, delete its folder under `runs`. To remove everything, delete the workspace folder. Nothing is kept anywhere else: no cache, no copy, no record outside the folder.
+
+## What never to do
+
+- Do not move or copy the workspace, or any file from its `private` or `runs` folders, into the repository or a synced folder.
+- Do not paste an answer, a row or a refusal into a commit message, an issue, a session report or a chat with an assistant. To report a fault, reproduce it with a fixture file first.
+- Do not turn one of your files into a test fixture. A fixture is invented from nothing.
+- Do not name a label after a street, a person or an account.
+
+## What it cannot do yet
+
+- **Wholesale outside Texas.** The ERW's monthly hub prices for the other grids are not under a public license on 14 December 2026, and a private run reads public tables only. For another state the wholesale columns are empty and the answer says so. The retail side works for every state.
+- **A real utility download.** The Green Button reader is tested on a fixture made for the tests, not yet on a real utility's file. If yours is refused, the two-column form always works.
+- Bills with energy sent back to the grid, bills split across several rates, gas, and PDFs.
+- The decision for a large load on a contract. The contract terms are typed and kept; no run reads them yet.
