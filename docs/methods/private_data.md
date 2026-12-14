@@ -206,13 +206,14 @@ The run's folder holds `answer.txt`, `meter_intervals.csv` (each interval with i
 
 ## 6. The seal
 
-Each run happens inside `erw.private.sealed(workspace)`. While it is open, four things raise `PrivateRunLeak` before they happen, and the run stops:
+Each run happens inside `erw.private.sealed(workspace)`. While it is open, five things raise `PrivateRunLeak` before they happen, and the run stops:
 
 | Stopped | How it is seen |
 |---|---|
-| Reaching the network: a socket connecting, binding or sending to an address, a host name looked up, a request of `urllib`, `http.client`, `ftplib`, `smtplib` and their like, a browser opened | the interpreter's audit events for each |
+| Reaching the network: a socket made at all, or one made earlier connecting, binding or sending to an address, a host name looked up, a request of `urllib`, `http.client`, `ftplib`, `smtplib` and their like, a browser opened | the interpreter's audit events for each. On Windows, the calls of the `_overlapped` module that connect a pipe by its name or a socket by its handle raise no audit event, so while a seal is open those names of the module are replaced by a refusal and put back when it closes |
 | Starting another program: `subprocess`, `os.system`, `os.exec`, `os.spawn`, `os.startfile`, a fork, a process of `multiprocessing` | the same |
 | A write outside the workspace: a file opened for writing, a folder made, a file renamed, removed, copied or moved to a path whose real location (links and Windows junctions followed) is not under the workspace; a write to the Windows registry or to the system log | the `open` event with its mode, the events of `os` and `shutil` that change the disk, and those of `winreg` and `syslog` |
+| A database opened (`sqlite3`), wherever its file is | the `sqlite3` events. A database writes where its own statements say (`ATTACH DATABASE`, `VACUUM INTO`), which the hook cannot read; a run opens none |
 | A call into a library through `ctypes`: a library loaded, a function looked up, a function called, one found before the seal included | the `ctypes` events. What such a call does the hook cannot read, so inside a seal none is made; a run makes none |
 
 How: one Python audit hook (`sys.addaudithook`), added the first time a seal is opened and idle whenever none is. While a seal is open Python also writes no bytecode files, since those land beside the modules, outside the workspace. Reading is not limited: a run reads its own code and the standard library from where they are installed.
@@ -220,7 +221,7 @@ How: one Python audit hook (`sys.addaudithook`), added the first time a seal is 
 **What the seal is not.** It is not a sandbox, and this note does not claim one:
 
 - It sees what Python code does through the interpreter: this package, pandas' reading and writing of files, the standard library, `ctypes`. Code written to get around it (a C extension calling the operating system itself) is not seen.
-- A connection opened before the seal and kept open could still carry bytes, and a file opened for writing before it could still be written: the hook sees a socket connect and a file opened, not each later send or write. The runs hold no connection and import no module that does (section 7's source test), and `pull` runs in its own call.
+- A connection opened before the seal and kept open could still carry bytes, and a file opened for writing before it could still be written: the hook sees a socket made or connected and a file opened, not each later send or write. (A socket made before the seal and not yet connected reaches nothing inside it: connecting, binding and sending to an address are each stopped.) The runs hold no connection and import no module that does (section 7's source test), and `pull` runs in its own call.
 - It guards one process. Another program on the machine (a backup, a sync client, an indexer) reads the disk as it always does: hence the workspace's place rules.
 
 The wall the code cannot touch is the machine's own: **switch the network off, then run.** After the public tables are pulled, a run needs no connection, and with none the answer is the same file for file. [`docs/private_data.md`](../private_data.md) gives the steps.
@@ -231,7 +232,7 @@ The wall the code cannot touch is the machine's own: **switch the network off, t
 
 | Test file | What fails it |
 |---|---|
-| `test_private_seal.py`, the seal | inside a seal, any of: a connection, a name lookup, a request, a datagram, a second program, a file or folder written, copied, moved, renamed or removed outside the workspace, by a plain path, a path with `..`, a link or a Windows junction; a key written to the registry; a `ctypes` function called, looked up or loaded. The same calls are then made with the seal closed and go through, so each try is real |
+| `test_private_seal.py`, the seal | inside a seal, any of: a connection, a name lookup, a request, a datagram, a second program, a file or folder written, copied, moved, renamed or removed outside the workspace, by a plain path, a path with `..`, a link or a Windows junction; a key written to the registry; a `ctypes` function called, looked up or loaded; a socket made; a new connection through an asyncio loop that existed before the seal (found on 14 December 2026: on Windows it went through, and a listener on the same machine got the bytes, until the making of a socket was stopped); a pipe or a socket reached through Windows' overlapped calls; a database opened, in the workspace or out of it. The same calls are then made with the seal closed and go through, so each try is real |
 | `test_private_seal.py`, a run that leaks | a run whose arithmetic is replaced by one that connects, requests, writes outside or starts a program does not raise, or leaves a file outside, or leaves a run folder behind |
 | `test_private_seal.py`, the test's own watch | with `socket.socket` and its neighbours replaced by functions that fail the test, and a second audit hook that shares no code with the seal writing down every file opened for writing: the whole path (typing four files, placing two public tables, both runs, both replication files, and the same again through the command line) opens a socket or writes one file outside the workspace |
 | `test_private_seal.py`, `pull` | `pull` opens any file under `private/`; takes an argument a private row could ride in on; copies a table whose verdict is not `public`; runs inside a seal; places a private table as a public one |

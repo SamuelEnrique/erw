@@ -44,6 +44,10 @@ class PrivateRunLeak(RuntimeError):
 
 # the events of the interpreter that reach, or could reach, another machine
 NETWORK_EVENTS = frozenset({
+    # making a socket at all: on Windows an asyncio loop that existed before the seal connects a new socket to an
+    # address through the _overlapped module, which raises no socket.connect (found on 14 December 2026 with a
+    # listener on this machine: the bytes arrived). A private run makes no socket, so the making is what is stopped
+    "socket.__new__",
     "socket.connect", "socket.bind", "socket.sendto", "socket.sendmsg", "socket.getaddrinfo", "socket.gethostbyname",
     "socket.gethostbyaddr", "socket.getnameinfo", "socket.sethostname",
     "urllib.Request", "http.client.connect", "http.client.send", "ftplib.connect", "ftplib.sendcmd",
@@ -66,12 +70,22 @@ ELSEWHERE_EVENTS = frozenset({
     "winreg.LoadKey", "syslog.syslog", "syslog.openlog",
 })
 # the events that change the disk, with the positions of the paths each one names
+# a database writes where its own statements say (ATTACH DATABASE, VACUUM INTO, a backup), which the hook cannot
+# read: inside a seal none is opened, wherever its file is. A private run opens none
+DATABASE_EVENTS = frozenset({"sqlite3.connect", "sqlite3.connect/handle", "sqlite3.enable_load_extension",
+                             "sqlite3.load_extension"})
+# Windows' _overlapped module (asyncio's proactor loop is built on it) connects a pipe by its name, which can be
+# another machine's, and connects, binds and sends on a socket by its handle, and raises no audit event for any of
+# them (seen on 14 December 2026 with a second hook: ConnectPipe raised none). While a seal is open these names of
+# the module are replaced by a refusal, and put back when it closes
+OVERLAPPED_NAMES = ("ConnectPipe", "Overlapped", "WSAConnect", "BindLocal")
+
 PATH_EVENTS = {
     "os.mkdir": (0,), "os.rmdir": (0,), "os.remove": (0,), "os.rename": (0, 1), "os.link": (0, 1),
     "os.symlink": (1,), "os.truncate": (0,), "os.chmod": (0,), "os.chown": (0,), "os.utime": (0,),
     "shutil.copyfile": (1,), "shutil.copymode": (1,), "shutil.copystat": (1,), "shutil.copytree": (1,),
     "shutil.move": (0, 1), "shutil.rmtree": (0,), "shutil.make_archive": (0,), "shutil.unpack_archive": (1,),
-    "tempfile.mkstemp": (0,), "tempfile.mkdtemp": (0,), "sqlite3.connect": (0,),
+    "tempfile.mkstemp": (0,), "tempfile.mkdtemp": (0,),
     "os.setxattr": (0,), "os.removexattr": (0,), "os.chflags": (0,), "_winapi.CreateJunction": (1,),
 }
 _GENERIC_WRITE = 0x40000000 | 0x10000000   # GENERIC_WRITE, GENERIC_ALL: _winapi.CreateFile's desired access
@@ -123,6 +137,10 @@ def _hook(event: str, args) -> None:
     if event in ELSEWHERE_EVENTS:
         raise PrivateRunLeak(f"a private run is open and the process tried to write outside its workspace ({event}). "
                              "Nothing was written: the call was stopped first.")
+    if event in DATABASE_EVENTS:
+        raise PrivateRunLeak(f"a private run is open and the process tried to open a database ({event}). It was "
+                             "stopped first: a database writes where its own statements say, and a private run "
+                             "opens none.")
     if event == "open":
         path, mode, flags = (tuple(args) + (None, None, None))[:3]
         if not _writes(mode, flags):
@@ -149,6 +167,24 @@ def _hook(event: str, args) -> None:
                              "private run writes to.")
 
 
+def _refuse_overlapped(*_args, **_kwargs):
+    raise PrivateRunLeak("a private run is open and the process tried to reach a pipe or a socket through Windows' "
+                         "overlapped calls (_overlapped), which raise no audit event. It was stopped first.")
+
+
+def _shut_overlapped():
+    """Replace the names of OVERLAPPED_NAMES by the refusal. Returns (the module, what the names held), or
+    (None, {}) where there is no such module (anything but Windows)."""
+    try:
+        import _overlapped
+    except ImportError:
+        return None, {}
+    held = {n: getattr(_overlapped, n) for n in OVERLAPPED_NAMES if hasattr(_overlapped, n)}
+    for n in held:
+        setattr(_overlapped, n, _refuse_overlapped)
+    return _overlapped, held
+
+
 def is_sealed() -> Optional[str]:
     """The workspace folder of the open seal, or None."""
     return _state["root"]
@@ -167,9 +203,12 @@ def sealed(root):
         _state["installed"] = True
     bytecode = sys.dont_write_bytecode
     sys.dont_write_bytecode = True
+    module, held = _shut_overlapped()
     _state["root"] = real
     try:
         yield real
     finally:
         _state["root"] = None
+        for name, value in held.items():
+            setattr(module, name, value)
         sys.dont_write_bytecode = bytecode
