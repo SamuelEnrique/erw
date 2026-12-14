@@ -13,7 +13,9 @@ The sentence a run writes in code from a drawn series (run.py, series_sentence) 
 read: "532,547 MMcf in 1 September 2026", "50 in 1 January 2025", "2.734 pct". These tests also hold:
   - a monthly series' value is written as its month; a series of reports' days keeps its days;
   - a unit written as a code ("pct", "USD/short_ton") is written in words;
-  - a table kept for its yearly rows alone gives its series the yearly interval, and its sentence says the year.
+  - a table kept for its yearly rows alone gives its series the yearly interval, and its sentence says the year;
+  - a table rebuilt from the ERW archive is described to the writer by its own header, not by the restore's note
+    (106 of the data machine's 734 tables opened with it on 14 December 2026).
 """
 
 import importlib.util
@@ -139,6 +141,26 @@ class SentencesWrittenInCode(unittest.TestCase):
                              "Requests withdrawn from CAISO's interconnection queue in the year: 25 in 2025, against 24 in 2024.")
         finally:
             shutil.rmtree(d, ignore_errors=True)
+
+
+
+class WhatTheTablesHold(unittest.TestCase):
+    def test_a_table_rebuilt_from_the_archive_is_read_by_its_own_header(self):
+        old = R.TABLE_DIR
+        with tempfile.TemporaryDirectory() as d:
+            with open(os.path.join(d, "restored.csv"), "w", encoding="utf-8") as f:
+                f.write("# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261204T161524Z-github "
+                        "(2026-12-04T16:15:24Z); that run's own header of the table follows\n"
+                        "# Energy Research Warehouse (ERW): a test agency's weekly credit price, written for the test (session 132)\n"
+                        "# Shape: series (docs/datastandard.md v0). price: the week's average price, USD per credit\n"
+                        "entity,variable,ts_utc,value\n")
+            R.TABLE_DIR = d
+            try:
+                self.assertEqual(R.table_about("restored"), "a test agency's weekly credit price, written for the test")
+                self.assertEqual(R.table_about("restored", full=True),
+                                 "a test agency's weekly credit price, written for the test. price: the week's average price, USD per credit")
+            finally:
+                R.TABLE_DIR = old
 
 
 if __name__ == "__main__":

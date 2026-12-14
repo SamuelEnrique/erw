@@ -53,7 +53,7 @@ def main():
     ap.add_argument("--in-dir", required=True)
     ap.add_argument("--ready", required=True)
     a = ap.parse_args()
-    rn.TABLE_DIR = a.in_dir
+    rn.TABLE_DIR = rn.tb.TABLE_DIR = os.path.abspath(a.in_dir)      # as run.py's main sets them
     head = rn.MARKET_RESEARCH + rn.MARKET_SERIES
     bad = 0
     for d in sorted(os.listdir(a.ready)):

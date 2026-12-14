@@ -2455,6 +2455,11 @@ def table_about(table, full=False):
     try:
         with open(path, encoding="utf-8") as f:
             line = f.readline()
+            # chain 906 (Part D: the writer was told "Rebuilt from the ERW archive by warehouse/restore_tables.py ..." of
+            # the LCFS credit price; 106 of the data machine's 734 tables open so): a table rebuilt from the archive opens
+            # with the restore's note, and its own header follows
+            while line.startswith("# Rebuilt from the ERW archive"):
+                line = f.readline()
             more = f.readline() if full else ""
     except OSError:
         return ""

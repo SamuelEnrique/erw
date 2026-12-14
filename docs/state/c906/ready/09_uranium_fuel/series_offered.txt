@@ -87,5 +87,5 @@ The series:
 [W80] US retail sales of electricity, commercial sector (EIA, million kWh, annual)
 
 What the tables hold:
-eia_uranium_marketing_annual: 
-nuclear_fleet_status: 
+eia_uranium_marketing_annual: EIA, Uranium Marketing Annual Report, the summary tables: uranium bought by U.S. reactor owners and operators, its price, feed, enrichment, loadings, foreign trade and inventories. entity eia_uranium:us; variable the column's meaning (purchased_<seller or origin or contract>, price_purchased_<...>, feed_deliveries, uranium_loaded, enrichment_<origin or total>, enrichment_price, foreign_purchases_<...>, foreign_sales, broker_purchases_from_foreign, inventories_<...>, price_<...>); unit lb (pounds of U3O8 equivalent: EIA's million pounds times 1,000,000), USD/lb, SWU (million SWU times 1,000,000), USD/SWU (Decision 55); ts_utc the delivery year's 1 January; freq P1Y; geo US; node EIA's heading.
+nuclear_fleet_status: the U.S. reactor fleet by reactor and year, and by grid and year: capacity, outages, long outages, available energy, uprates, restarts and retirements (derived, session 2955). entity nuclear_fleet:<facility>:<generator> (a reactor), nuclear_fleet:grid:<BA>, nuclear_fleet:US; ts_utc the year's first day, freq P1Y; variables capacity_mw (MW), outage_share (ratio), full_outage_days (count), long_outages (count), available_mwh (MWh), days_held (count), capacity_change_mw (MW), reactors (count); x_first and x_last a reactor's first and last days held.

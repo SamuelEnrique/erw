@@ -87,9 +87,9 @@ The series:
 [W80] US retail sales of electricity, commercial sector (EIA, million kWh, annual)
 
 What the tables hold:
-eia_wood_pellets_monthly: 
-eia_oxygenate_production_monthly: 
-eia_gas_trade_monthly: 
-frb_utility_output_monthly: 
-eia_petroleum_supply_weekly: 
-eia_primary_energy_monthly: 
+eia_wood_pellets_monthly: EIA, densified biomass (wood pellets): domestic and export prices, plants and employees, a month. entity eia_wood_pellets:<sales|export|capacity>:<region>; variable domestic_price or export_price (USD/short_ton), facilities or fte_employees (count), feedstock_cost (USD/short_ton, by fuel type); ts_utc the month's first day; freq P1M; node EIA's region or fuel name. EIA's tonnages are not taken.
+eia_oxygenate_production_monthly: EIA, oxygenate plant production (fuel ethanol, MTBE and other oxygenates), the U.S. and the PADDs, a month. entity eia_oxygenate_production:<series>; variable oxygenate_plant_production or biofuels_plant_net_production (kbbl), each with _per_day (kbbl/d); ts_utc the month's first day; freq P1M; node EIA's series name (the product and area). The PADDs are parts of the U.S.: a sum takes one level.
+eia_gas_trade_monthly: EIA monthly natural gas trade: pipeline flows with Mexico and Canada, LNG exports in all and by terminal, LNG imports, from 2015. freq P1M; ts_utc is EIA's date at 00:00:00Z (a weekly value's is the date the report week ends, a monthly value's the first day of the month). node is EIA's name of the series. Variables: export_volume, import_volume. Units per row.
+frb_utility_output_monthly: the Federal Reserve's G.17, industrial production and capacity utilization of electric and gas utilities, a month. entity frb_g17:<G.17 series code>; variable production (unit index, the G.17 release's base 2017 = 100; Decision 53) or utilization (pct of capacity); seasonally adjusted; ts_utc the month's first day; freq P1M; geo US; node the series' title. Codes: G2211A2 electric and gas utilities; G2211 electric power; G22111 generation (N221112 fossil fuel, N221113 nuclear, G221111A4T8 hydroelectric, renewables and other, with N221111 hydroelectric and N221114T8 renewables and other); G22112 transmission and distribution (N22
+eia_petroleum_supply_weekly: EIA weekly petroleum stocks, crude production, refinery utilization and inputs, and trade, from 2010 (Weekly Petroleum Status Report). freq P1W; ts_utc is EIA's date at 00:00:00Z (a weekly value's is the date the report week ends, a monthly value's the first day of the month). node is EIA's name of the series. Variables: crude_input, flow, production, stocks, utilization. Units per row.
+eia_primary_energy_monthly: EIA Monthly Energy Review: U.S. primary energy production, imports, exports and consumption, in all and by source, monthly, TBtu. freq P1M: ts_utc is the date EIA reports at 00:00:00Z (weekly: week-ending date; monthly: first of the month).

@@ -119,6 +119,9 @@ def main():
     now = dt.datetime.now(dt.timezone.utc)
     today, day = now.date(), now.date().isoformat()
     code, s0, s1 = the_block()
+    # as run.py's main sets them from --in-dir: table_about reads the tables' headers from TABLE_DIR (the first build
+    # of 22:21 left it unset, and every "What the tables hold" line was empty)
+    rn.TABLE_DIR = rn.tb.TABLE_DIR = os.path.abspath(a.in_dir)
     over = os.environ.get("THESIS_TABLE_OVER", "")
     cat_all = sr.catalog(a.in_dir)
     ranked = ft.rank([e for e in cat_all if not rn.HELD_SERIES.search(f"{e['id']} {e.get('title', '')}")
@@ -145,6 +148,9 @@ def main():
                 w.writerow([f"W{i}", e["id"], e["title"], e.get("table") or e["source"], e.get("unit") or "",
                             e.get("span") or e["freq"], "yes" if e["id"] in mine else "", measure_of.get(e["id"], ""),
                             trend_of.get(i, ""), e.get("n", "")])
+        empty = [n_ for n_ in ns["held"] if os.path.exists(os.path.join(a.in_dir, n_ + ".csv")) and not rn.table_about(n_, full=True)]
+        if empty:
+            sys.exit(f"{niche}: no words for the tables {empty}, though they are on disk: read table_about before using this")
         text = (ns["own_rule"] + "\n\nThe series:\n" + (ns["near_lines"] or "none") + "\n\nWhat the tables hold:\n"
                 + (ns["table_lines"] or "none"))
         with open(os.path.join(d, "series_offered.txt"), "w", encoding="utf-8", newline="\n") as f:

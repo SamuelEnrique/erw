@@ -87,9 +87,9 @@ The series:
 [W80] US retail sales of electricity, commercial sector (EIA, million kWh, annual)
 
 What the tables hold:
-eia_gas_trade_monthly: 
-eia_lng_exports_monthly: 
-cer_gas_trade: 
-afdc_station_counts_annual: 
-eia_wood_pellets_monthly: 
-eia_primary_energy_monthly: 
+eia_gas_trade_monthly: EIA monthly natural gas trade: pipeline flows with Mexico and Canada, LNG exports in all and by terminal, LNG imports, from 2015. freq P1M; ts_utc is EIA's date at 00:00:00Z (a weekly value's is the date the report week ends, a monthly value's the first day of the month). node is EIA's name of the series. Variables: export_volume, import_volume. Units per row.
+eia_lng_exports_monthly: EIA US LNG exports by terminal: volume and price, monthly. freq P1M: ts_utc is the date EIA reports at 00:00:00Z (weekly: week-ending date; monthly: first of the month).
+cer_gas_trade: the Canada Energy Regulator, Canada's natural gas trade with the U.S., a month: pipeline exports in total and by U.S. region, LNG exports, the export price, and historical imports. entity cer_gas_trade:CA (pipeline trade with the U.S.), cer_gas_trade:CA:US_WEST, :US_MIDWEST, :US_EAST (pipeline exports by the U.S. region of the border crossing; the three sum to CA's exports), cer_gas_trade:CA:LNG (LNG exports, gaseous equivalent); variables exports and imports (Mcf, the CER's thousand cubic feet) and export_price and import_price (USD/MMBtu, the CER's); ts_utc the month's first day; freq P1M; geo CA.
+afdc_station_counts_annual: U.S. Department of Energy, Alternative Fuels Data Center, historical alternative fueling station counts by state and fuel type, near the end of each December, 2007 to 2025. entity afdc_st:<state> or afdc_st:US (the sheet's Total row); variable stations_<fuel>, ev_locations, ev_ports and, from 2014, ev_ports_level1, _level2, _dc_fast and the hydrogen and propane designations; unit count; ts_utc the year's first day (the count is as of late December); freq P1Y; node the column as printed; x_layout the sheet's form.
+eia_wood_pellets_monthly: EIA, densified biomass (wood pellets): domestic and export prices, plants and employees, a month. entity eia_wood_pellets:<sales|export|capacity>:<region>; variable domestic_price or export_price (USD/short_ton), facilities or fte_employees (count), feedstock_cost (USD/short_ton, by fuel type); ts_utc the month's first day; freq P1M; node EIA's region or fuel name. EIA's tonnages are not taken.
+eia_primary_energy_monthly: EIA Monthly Energy Review: U.S. primary energy production, imports, exports and consumption, in all and by source, monthly, TBtu. freq P1M: ts_utc is the date EIA reports at 00:00:00Z (weekly: week-ending date; monthly: first of the month).
