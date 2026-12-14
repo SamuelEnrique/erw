@@ -55,6 +55,12 @@ def read_question(question):
         raise NoData(f"the question names {other[0].strip()}; this answer reads battery, solar, wind, gas and nuclear projects, or all")
     if len(fuels) > 1:
         raise NoData("the question names more than one fuel; this answer reads one, or all")
+    # chain 910 (session 23013; found by the side-by-side build): "what share of the MW in ERCOT's queue is battery storage" was
+    # given the projects and the MW, not a share. A share is refused by name; the answer does not divide one figure by another
+    part = re.search(r"\b(share|percent|percentage|proportion|fraction|ratio)\b", q)
+    if part:
+        raise NoData(f"the question asks for a {part.group(1)}; this answer gives the projects and the MW of one fuel, or of all fuels, in one queue, "
+                     "and does not divide one by the other")
     status = "withdrawn" if " withdr" in q else "completed" if any(w in q for w in (" completed ", " operating ", " operational ", " in service ")) else "active"
     if re.search(r"\b(19|20)\d\d\b", q):
         raise NoData("the queue is read as its report stands, not as of a year named")

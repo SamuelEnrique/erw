@@ -57,6 +57,15 @@ def read_question(question):
     if roll:
         raise NoData(f"the question asks for the {roll.group(0).strip()}; this answer reads the latest month held, a month named with its year, "
                      "or a calendar year held whole, not a span of months ending now")
+    # chain 910 (session 23013; found by the side-by-side build): "last year" and "over the past year" were given the latest month
+    # alone, and "West Texas" was read as Texas. A year not named and a part of a state are refused by name
+    loose = re.search(r" (?:last|past|previous|prior) year | (?:the|a) year (?:before|earlier|ago) | this year | year to date | so far ", q)
+    if loose and not years:
+        raise NoData(f"the question says \"{loose.group(0).strip()}\" without naming the year; this answer reads the latest month held, a month named with "
+                     "its year, or a calendar year named and held whole")
+    part = re.search(r" (?:west|east|north|south|central|northern|southern|eastern|western|upstate|downstate|coastal) (" + "|".join(sorted(CODES, key=len, reverse=True)) + r") ", q)
+    if part and f"{part.group(0).strip()}" not in CODES:      # "west virginia", "north dakota" and the like are states of their own
+        raise NoData(f"the question names {part.group(0).strip()}, a part of a state; EIA's retail figures are held by state, and a part of a state is not held")
     measure = "price" if re.search(r"\b(price|cost|pay|paid|rate)", q) else "customers" if "customer" in q and re.search(r"\bhow many\b", q) else \
         "sales" if re.search(r"\b(sold|sales|consum|use|used)\b", q) else "price"
     return (CODES[states[0]] if states else "US"), (sectors[0] if sectors else "ALL"), (years[0] if years else None), measure
