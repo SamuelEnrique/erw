@@ -6,6 +6,8 @@ Energy Research Warehouse (ERW), chain 910, session 23004. Gathered for `docs/ac
 
 **Not on main.** Anything marked "on a branch, not on main" was read with `git show` from `origin/wip/c905-thesis` (as this machine held it, `a5fa386f7`) or `origin/wip/c875-thesis` (`3eb1896ce`). Neither is an ancestor of `origin/main` (counts, section 5).
 
+**Later the same day.** At 14:12 UTC `origin/main` (`fa96d89a0`) held both of those branches (merged at 13:14 UTC, `de46523a1`) and chain 905's reports of today. Where this file says "on a branch, not on main" of Thesis Builder's year's-events stage or fit check (section 5.3), or counts 23 reports and 46 verdicts (section 5.2 and line 15 of section 7), the later count is `docs/state/c910/phase3_counts_1410.txt`: both stages on main; 33 reports and 66 verdicts, 65 of them "NOT YET", one scoring 7.
+
 ## 0. What was said on 11 December, and what differs today
 
 `docs/architecture/three-phases.md`, section 3 (written 11 December 2026) defines phase 3 as "a decision answered in dollars and tons, with the file that reproduces it" (line 5) and lists what exists: the decision record, Research by typed question (37 modules), the general path, the cost-of-power tools, the finding cards, the editor's standard, Thesis Builder (lines 110 to 126). Its section 3.3 lists what is missing: dollars and tons together for any decision; reach (the planner reads only the live set); readers (both pages internal); the two halves joined ("No answer has both yet", line 133).

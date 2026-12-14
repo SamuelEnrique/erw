@@ -328,7 +328,7 @@ for x in entries:
     p(f"   {x[0]} | {x[1]} | {x[2]} minutes | USD {x[3]} | {x[4]} charts | {x[5]} sources | {'internalOnly' if x[6] else 'reviewer too'}")
 p("Reports and second readers' verdicts kept in docs/state/ (the first line of each verdict file's first twelve that gives a score of 10):")
 total_r = total_v = not_yet = seven = unread = 0
-for d in ["docs/state/c825/reports", "docs/state/c845/reports", "docs/state/c875/reports"]:
+for d in ["docs/state/c825/reports", "docs/state/c845/reports", "docs/state/c875/reports", "docs/state/c905/reports"]:      # c905 added at 14:10 UTC, when main held it
     fs_ = files(d + "/*.md")
     reps = [x for x in fs_ if "_verdict_" not in x]
     vers = [x for x in fs_ if "_verdict_" in x]

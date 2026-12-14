@@ -1,0 +1,770 @@
+
+====================================================================================================
+0. When and where this was read
+====================================================================================================
+read at (UTC): 2026-12-14T14:09:14Z
+branch: wip/c910-notes
+HEAD: d34087c0460f17f2386e5674eae8c39b3a438804 2026-12-14T06:08:32-08:00 Merge remote-tracking branch 'origin/main' into wip/c910-notes
+origin/main as this machine holds it (no fetch made by this script): fa96d89a05bbe129c892aa23622e9d050b49d9fa 2026-12-14T05:44:11-08:00 Chain 905 (window 2, docs only): LNG try 2 (no model call) judged 5 and 5; Part C ends with no report cleared, the Anthropic API key at its usage limit until 2027-01-01; progress to 13:44 UTC
+files of HEAD that differ from origin/main: 112
+    docs/accelerator/evidence_2026-12-14.md
+    docs/accelerator/evidence_2026-12-14_counts.py
+    docs/accelerator/evidence_2026-12-14_counts.txt
+    docs/reviews/extraction-read-2026-12-14.md
+    docs/reviews/extraction-read-2026-12-14/deals_106.csv
+    docs/reviews/extraction-read-2026-12-14/deals_106.md
+    docs/reviews/extraction-read-2026-12-14/deals_106_tally.txt
+    docs/reviews/extraction-read-2026-12-14/facilities_60.csv
+    docs/reviews/extraction-read-2026-12-14/facilities_60.md
+    docs/reviews/extraction-read-2026-12-14/facilities_60_tally.txt
+    docs/reviews/extraction-read-2026-12-14/policy_60.csv
+    docs/reviews/extraction-read-2026-12-14/policy_60.md
+    docs/reviews/extraction-read-2026-12-14/policy_60_tally.txt
+    docs/reviews/findings-second-read-2026-11-06.md
+    docs/reviews/isone-permission-email.md
+    docs/reviews/licenses/nyiso-permission-letter.md
+    docs/reviews/licenses/pjm-permission-letter.md
+    docs/reviews/nyiso-permission-email.md
+    docs/reviews/pjm-permission-email.md
+    docs/reviews/research-editor-read-2026-12-14.md
+    docs/reviews/research-thirty-2026-12-14.md
+    docs/reviews/review-2026-12-14-oldlaptop.md
+    docs/state/c910/earlier_twenties_lost.txt
+    docs/state/c910/earlier_twenties_today.txt
+    docs/state/c910/evidence_cold_read.md
+    docs/state/c910/examples_after_mends.txt
+    docs/state/c910/license_holdings.txt
+    docs/state/c910/license_requests.md
+    docs/state/c910/module_brief.md
+    docs/state/c910/others_read.md
+    docs/state/c910/phase3_counts.txt
+    docs/state/c910/phase3_facts.md
+    docs/state/c910/pick_baseline.json
+    docs/state/c910/stored_answers.txt
+    docs/state/c910/stored_today.txt
+    docs/state/c910/ten_sides_c910.json
+    docs/state/c910/ten_sides_results.txt
+    docs/state/c910/thirty_before.json
+    docs/state/c910/thirty_before.txt
+    docs/state/c910/thirty_c910.json
+    docs/state/c910/thirty_pick.txt
+    docs/state/c910/thirty_results.txt
+    docs/state/c910/thirty_tables.txt
+    docs/state/c910/twenty_b_c910.json
+    docs/state/c910/twenty_b_results.txt
+    docs/state/c910/twenty_b_results_after.txt
+    docs/state/c910/twenty_c910.json
+    docs/state/c910/twenty_results.txt
+    docs/state/c910/twenty_results_after.txt
+    docs/state/landing_request_window1.md
+    docs/state/progress_c910.md
+    runs/c910/answers_dump.py
+    runs/c910/answers_rows.py
+    runs/c910/cold_read_checks.out
+    runs/c910/cold_read_checks.py
+    runs/c910/cold_read_checks2.out
+    runs/c910/cold_read_checks2.py
+    runs/c910/cold_read_checks3.out
+    runs/c910/cold_read_checks3.py
+    runs/c910/deals_reread_backers.py
+    runs/c910/deals_reread_build.py
+    runs/c910/deals_reread_draw.py
+    runs/c910/deals_reread_patchcheck.out
+    runs/c910/deals_reread_patchcheck.py
+    runs/c910/deals_reread_refinish.out
+    runs/c910/deals_reread_refinish.py
+    runs/c910/deals_reread_tally.py
+    runs/c910/emdash_check.py
+    runs/c910/evidence_counts.py
+    runs/c910/evidence_patch.py
+    runs/c910/evidence_patch2.py
+    runs/c910/evidence_top.md
+    runs/c910/facilities_draw.py
+    runs/c910/facilities_grades.py
+    runs/c910/facilities_supplement_32.csv
+    runs/c910/facilities_tally.py
+    runs/c910/facilities_wordrules.out
+    runs/c910/facilities_wordrules.py
+    runs/c910/fetch.sh
+    runs/c910/fetch_log.txt
+    runs/c910/land_cut.sh
+    runs/c910/land_cut_m14.sh
+    runs/c910/land_cut_mends.sh
+    runs/c910/land_cut_sides.sh
+    runs/c910/landing_rows_finds.md
+    runs/c910/landing_rows_requests.md
+    runs/c910/landing_rows_sides.md
+    runs/c910/license_holdings.py
+    runs/c910/link_in.py
+    runs/c910/mem.py
+    runs/c910/module_tables.py
+    runs/c910/notes_patch_1335.py
+    runs/c910/pdftext.py
+    runs/c910/phase3_counts.py
+    runs/c910/pick_regress.py
+    runs/c910/policy_counts.out
+    runs/c910/policy_counts.py
+    runs/c910/policy_draw.py
+    runs/c910/policy_fields.patch
+    runs/c910/policy_grades.py
+    runs/c910/policy_patch_build.py
+    runs/c910/policy_spans.py
+    runs/c910/policy_tally.py
+    runs/c910/policy_trial.py
+    runs/c910/policy_trial_file.py
+    runs/c910/resolve_landing.py
+    runs/c910/stored_today.py
+    runs/c910/thirty_patch_sides.py
+    runs/c910/thirty_pick.py
+    runs/c910/thirty_show.py
+    runs/c910/thirty_tables.py
+    runs/c910/totext.py
+origin/wip/c905-thesis as this machine holds it: a5fa386f790c5313706faee55646426add784208 2026-12-14T02:58:42-08:00 Chain 905 (window 2, sessions 22006 to 22009): the ERCOT storage store: 22 events (search pass, from-pages, blind check, tidy), USD 0.85
+origin/wip/c875-thesis as this machine holds it: 3eb1896ce9f5d01a035a19e122544171351e7e80 2026-12-11T15:27:23-08:00 Chain 875 (window 2): snapshots around the final docs push: 0 differences on the 29 live pages; the window stops
+
+====================================================================================================
+1. docs/platform-tools.md: the tools by status word
+====================================================================================================
+   1 | Energy Digest                                                          | yes
+   2 | Real-time price board                                                  | partial
+   3 | Energy project map                                                     | partial (session 16)
+   4 | Datacenter power tracker                                               | partial (v0, sessions 16 and 17)
+   5 | Signature data explorers (live thesis charts, starting with ERCOT peak | yes
+   6 | Energy deal tracker                                                    | partial (v0, session 15)
+   7 | Grid stress and real-time conditions                                   | partial (session 15)
+   8 | Regional power-price heatmap                                           | partial
+   9 | Flagship newsletter                                                    | partial
+  10 | Energy-intelligence company database                                   | partial (seeded, session 25)
+  11 | Capital flows tracker                                                  | no
+  12 | Policy and regulatory monitor                                          | partial (session 24)
+  13 | Deep-dive report library                                               | partial
+  14 | Weekly state-of-energy brief                                           | yes (session 17; the Energy Roundup since session 23)
+  15 | Data downloads and methodology                                         | partial
+  16 | Cost-of-power model                                                    | partial
+  17 | Economic forecasting tool                                              | no
+  18 | Predictive and scenario layer                                          | partial
+  19 | Data and API products                                                  | partial
+  20 | AI chat over the warehouse                                             | partial (v0)
+  21 | Energy mix explorer                                                    | yes (session 18)
+  22 | Curtailment tracker                                                    | partial (session 18)
+  23 | Consumption by sector                                                  | yes (session 18)
+  24 | Trader view                                                            | partial (session 19)
+  25 | Email digest                                                           | partial (session 19)
+  26 | Automated Analysis (on the site                                        | yes (session 23)
+  27 | Thesis Builder                                                         | partial (v0, session 25)
+  28 | Problem set builder for educators                                      | planned
+  29 | Run the grid                                                           | planned
+  30 | Case study builder in the HBS format                                   | planned
+  31 | Energy meme generator                                                  | planned
+numbered tools: 31
+  status 'no': 2 (tools 11, 17)
+  status 'partial': 19 (tools 2, 3, 4, 6, 7, 8, 9, 10, 12, 13, 15, 16, 18, 19, 20, 22, 24, 25, 27)
+  status 'planned': 4 (tools 28, 29, 30, 31)
+  status 'yes': 6 (tools 1, 5, 14, 21, 23, 26)
+
+====================================================================================================
+2. site/lib/release.ts: live and review today
+====================================================================================================
+entries: 91 | live: 4 | review: 87
+live entries: /demos, /demos/battery, /demos/network, /demos/datacenter
+  /cost-of-power/battery             review
+  /cost-of-power/seller              review
+  /cost-of-power                     review
+  /cost-of-power?view=allgrids       review
+  /cost-of-power?view=grids          review
+  /explore/ercot-peak-premium        review
+  /explorer/ercot-peak-premium       review
+  /curtailment                       review
+  /battery/customer                  review
+  /impact                            review
+  /research                          review
+  /ask                               review
+  /thesis                            review
+  /internal/decisions                exempt from the curtain (the route checks the internal token or cookie itself)
+  /internal/research                 exempt from the curtain (the route checks the internal token or cookie itself)
+  /internal/waits                    exempt from the curtain (the route checks the internal token or cookie itself)
+  /demos                             live
+  /demos/battery                     live
+  /demos/datacenter                  live
+  /demos/network                     live
+guards read from the route files:
+  site/app/internal/decisions/page.tsx:23: if (!(await internalRequest())) notFound();
+  site/app/internal/research/page.tsx:34: if (want.length < 24 || !(await internalOk((await cookies()).get(COOKIE)?.value))) notFound();
+  site/app/thesis/page.tsx:286: if (!viewer) notFound();
+
+====================================================================================================
+3. The worked decision records: site/data/decisions/worked.json (average rate) and worked_marginal.json (marginal rate)
+====================================================================================================
+worked.json: records 4; built 2026-12-10T13:49:35Z; built_by warehouse/derived/decision_records.py
+   what: ERW: the worked decision records of /internal/decisions, made from real rows (chain 820). Modeled under the stated assumptions; average carbon rates, not marginal; never savings.
+worked_marginal.json: records 4; built 2026-12-10T19:36:58Z; built_by warehouse/derived/decision_records.py
+   what: ERW: the worked decision records of /internal/decisions, made from real rows (chain 820). Modeled under the stated assumptions; average carbon rates, not marginal; never savings.
+
+--- record 1 (kind battery) ---
+question: Where does a 100 MW, 2-hour battery in Texas earn more after tax, and what does each do to CO2?
+same question in the marginal file: True
+MW: 100
+tables named by the record: battery_stack_monthly, carbon_intensity_hourly, ercot_all_hub_prices_history, ercot_as_prices, iso_rtm_hub_prices
+hours 2, strategy foresight, round trip 86, cycles 1; check: the same run at HB_HUBAVG reproduces battery_stack_monthly month by month (to USD 0.005 per MW)
+  option A: hub HB_WEST; months 2025-11 to 2026-10
+     held: revenue_usd_per_mw_year 64505.8448 (a year's revenue before tax, per MW; the after-tax NPV is not in the file: the page computes it)
+     average rate,  held: t_avoided_per_mw 24.7331 over 359 days; t_avoided_counting_left_per_mw 6.7983
+     marginal rate, held: t_avoided_per_mw -53.9248 over 359 days; t_avoided_counting_left_per_mw -94.9746
+     times the record's 100 MW (arithmetic here): average 2,473.3 t avoided; marginal -5,392.5 t avoided (a negative figure is CO2 added)
+  option B: hub HB_HOUSTON; months 2025-11 to 2026-10
+     held: revenue_usd_per_mw_year 55606.6068 (a year's revenue before tax, per MW; the after-tax NPV is not in the file: the page computes it)
+     average rate,  held: t_avoided_per_mw 7.91 over 359 days; t_avoided_counting_left_per_mw 5.0089
+     marginal rate, held: t_avoided_per_mw -49.9495 over 359 days; t_avoided_counting_left_per_mw -55.2291
+     times the record's 100 MW (arithmetic here): average 791.0 t avoided; marginal -4,994.9 t avoided (a negative figure is CO2 added)
+  B less A, t avoided (arithmetic here): average -1,682.3; marginal 397.5
+
+--- record 2 (kind load) ---
+question: A 300 MW flat load: Texas or California? The wholesale cost of energy, the wait where it is held, and the CO2.
+same question in the marginal file: True
+MW: 300
+tables named by the record: carbon_intensity_hourly, ercot_all_hub_prices_history, ercot_zone_prices_history, iso_dam_hub_prices, iso_hub_prices_history, iso_rtm_hub_prices, iso_zone_prices_history, large_load_statements
+  options as the file holds them: [{"grid": "ercot"}, {"grid": "caiso"}]
+  the file holds no dollars and no tons for this record: it holds intensity (hourly intensity summed by month); the page computes the dollars (lib/datacenter.ts) and the tons (lib/decisionworked.ts)
+
+--- record 3 (kind flexible) ---
+question: A 50 MW flexible load in California: run only in the hours of curtailment, or take the same energy flat?
+same question in the marginal file: True
+MW: (held on each option)
+tables named by the record: caiso_curtailment_intervals, carbon_intensity_hourly, iso_rtm_hub_prices
+grid caiso, hub TH_SP15_GEN-APND, months ['2026-01', '2026-11']; hours_window 8016, hours_curtailed 3180, hours_kept 3078, hours_both_held 7656, energy_mwh 153900
+rule: the flexible load runs at 50 MW in each hour CAISO curtailed at least 50 MWh of wind and solar in all (any reason, local or system) and holds a price and an intensity; the flat load takes the same MWh evenly over every hour of the window, at the mean price and the mean intensity of the hours both are held (as the datacenter page's flat load takes the mean price of the hours held)
+  option A, average file:  {"label": "flexible", "mw": 50, "hours": 3078, "cost_usd": 2070725.19, "t_co2": 11731.634, "usd_per_mwh": 13.455, "kg_per_mwh": 76.2289}
+  option A, marginal file: {"label": "flexible", "mw": 50, "hours": 3078, "cost_usd": 2070725.19, "t_co2": 65865.0409, "usd_per_mwh": 13.455, "kg_per_mwh": 427.973}
+  option B, average file:  {"label": "flat", "mw": 19.1991, "hours": 8016, "cost_usd": 4461255.56, "t_co2": 19789.6474, "usd_per_mwh": 28.988, "kg_per_mwh": 128.5877}
+  option B, marginal file: {"label": "flat", "mw": 19.1991, "hours": 8016, "cost_usd": 4461255.56, "t_co2": 65990.5784, "usd_per_mwh": 28.988, "kg_per_mwh": 428.7887}
+  B less A (arithmetic here): USD 2,390,530.37; t CO2 average 8,058.0; t CO2 marginal 125.5
+
+--- record 4 (kind gas) ---
+question: A 300 MW flat load in Texas: join ERCOT, or build a simple-cycle gas turbine on site? A year's cost of energy and the CO2.
+same question in the marginal file: True
+MW: 300
+tables named by the record: eia_fuel_spot_prices
+  plant: Combustion turbine--aeroderivative, 211 MW a unit, heat rate 9447 Btu/kWh, variable O&M 5.97, fixed O&M 9.99, overnight 2275 (Texas 2058) USD/kW, 2025 dollars
+  beside: {"technology": "Combined-cycle--single-shaft", "size_mw": 627, "heat_rate_btu_per_kwh": 6226, "vom_usd_per_mwh": 3.49, "fom_usd_per_kw_year": 16.23, "overnight_usd_per_kw": 1086, "overnight_tx_usd_per_kw": 980}
+  fleet heat rate choice: 10975 (the US gas-turbine fleet's average tested heat rate, natural gas, 2025: at full load, weighted by net summer capacity)
+  co2: 52.91 kg per MMBtu (CO2 from burning the gas, as EIA-930's intensity counts it; not the methane lost before the plant)
+  the file holds no dollars and no tons for this record: the page computes them from these inputs, Henry Hub's monthly means and record 2's option A
+
+Signs that turn between the two files, where both files hold the tons (records 1 and 3):
+   record 1, option A (HB_WEST): 24.7331 t per MW at the average rate, -53.9248 at the marginal rate
+   record 1, option B (HB_HOUSTON): 7.91 t per MW at the average rate, -49.9495 at the marginal rate
+   record 1, B less A: -1,682.3 t at the average rate, 397.5 t at the marginal rate
+
+The same records as /internal/decisions computes them (average rate), by site/scripts/c820-decisions-print.mjs:
+node exit code: 0
+   
+   worked-battery: Where does a 100 MW, 2-hour battery in Texas earn more after tax, and what does each do to CO2?
+     November 2025 to October 2026 (the battery tab's last twelve months when this record was built, 10 December 2026)
+     A, HB_WEST | ERCOT, HB_WEST | 100 MW | usd -2675428.66 | t 2473.3100
+         Revenue, the twelve months: USD 6,450,584 over 364 days held
+         After-tax cash to equity: year 1 USD 14,062,025 (with the bonus allowance's tax saving to a tax-paying owner), year 2 USD 3,036,551; IRR 9.63 percent
+         CO2 if the charge left at a day's end were counted: 680 t (77.3 MWh per MW left at the days' ends; the method note says why, by hub)
+         CO2, days counted: the 359 days held at both hubs; left out of both, 5 days on which either hub's battery moved energy in an hour with no intensity: 2025-12-02, 2025-12-03, 2025-12-04, 2025-12-05, 2025-12-06
+     B, HB_HOUSTON | ERCOT, HB_HOUSTON | 100 MW | usd -7196025.25 | t 791.0000
+         Revenue, the twelve months: USD 5,560,661 over 364 days held
+         After-tax cash to equity: year 1 USD 13,358,985 (with the bonus allowance's tax saving to a tax-paying owner), year 2 USD 2,351,790; IRR 5.10 percent
+         CO2 if the charge left at a day's end were counted: 501 t (9.8 MWh per MW left at the days' ends; the method note says why, by hub)
+         CO2, days counted: the 359 days held at both hubs; left out of both, 5 days on which either hub's battery moved energy in an hour with no intensity: 2025-12-02, 2025-12-03, 2025-12-04, 2025-12-05, 2025-12-06
+     B less A: usd -4520596.59; t -1682.3100
+   
+   worked-load: A 300 MW flat load: Texas or California? The wholesale cost of energy, the wait where it is held, and the CO2.
+     November 2025 to October 2026 (the last twelve months complete at both grids when this record was built, 10 December 2026)
+     A, Texas | ERCOT, LZ_NORTH | 300 MW | usd 89539548.00 | t 759363.5369
+         Price per MWh: USD 34.07 (8,760 hours held of 8,760)
+         CO2, hours counted: the 8,352 hours of 8,760 held at both grids; this grid lacks an hour on 2025-12-02, 2025-12-03, 2025-12-04, 2025-12-05, 2025-12-06
+         Wait to connect: not measured here; stated as measured: ERCOT, approximately 220 days (average, in-service (delay against the in-service date); Public Utility Commission of Texas, Project No. 55999, item 121, page 8, 2025-05-01); Oncor Electric Delivery, 825 days (average, retail transmission interconnections placed in service (from initial submission to energizing the interconnection); Public Utility Commission of Texas, Docket No. 58306 (Oncor's rate case), item 210, page 64, 2025-08-25); Oncor Electric Del
+     B, California | CAISO, TH_SP15_GEN-APND | 300 MW | usd 78066879.00 | t 344358.3128
+         Price per MWh: USD 29.71 (8,760 hours held of 8,760)
+         CO2, hours counted: the 8,352 hours of 8,760 held at both grids; this grid lacks an hour on 2025-11-01, 2025-11-02, 2025-12-02, 2026-01-24, 2026-01-25, 2026-01-29, 2026-01-30, 2026-01-31, 2026-02-01, 2026-02-08, 2026-02-09, 2026-02-10, 2026-03-05, 2026-03-06, 2026-03-07, 2026-03-08, 2026-04-22, 2026-04-23, 2026-10-29, 2026-10-30, 2026-10-31
+         Wait to connect: not held: the waits file measures no CAISO stage and states no CAISO figure
+     B less A: usd -11472669.00; t -415005.2241
+   
+   worked-flexible: A 50 MW flexible load in California: run only in the hours of curtailment, or take the same energy flat?
+     January 2026 to November 2026 (the months CAISO's curtailment is held by the hour)
+     A, in curtailment hours | CAISO, TH_SP15_GEN-APND | 50 MW | usd 2070725.19 | t 11731.6340
+         Price per MWh: USD 13.46
+         CO2 per MWh: 76.2 kg
+         Hours run: 3,078 of 8,016
+         Not in the dollars: they are energy alone: option A needs 50 MW of load to take what 19.2 MW takes flat, running 38 percent of the hours; the cost of that capacity is not here
+     B, flat | CAISO, TH_SP15_GEN-APND | 19.1991 MW | usd 4461255.56 | t 19789.6474
+         Price per MWh: USD 28.99
+         CO2 per MWh: 128.6 kg
+         Hours run: 8,016 of 8,016
+         Price and CO2, hours counted: the means of the 7,656 hours of 8,016 that hold both a price and an intensity
+     B less A: usd 2390530.37; t 8058.0134
+   
+   worked-gas: A 300 MW flat load in Texas: join ERCOT, or build a simple-cycle gas turbine on site? A year's cost of energy and the CO2.
+     November 2025 to October 2026 (ERCOT's last twelve complete months when this record was built, 10 December 2026)
+     A, the grid | ERCOT, LZ_NORTH | 300 MW | usd 89539548.00 | t 790890.5851
+         Price per MWh: USD 34.07 (8,760 hours held of 8,760)
+         CO2, hours counted: the 8,664 hours of 8,760 for which ERCO's intensity is held
+         The same load in record 2: 759,364 t there, over the 8,352 hours California's intensity is also held, so that both grids count the same hours; here over ERCO's own
+         Wait to connect: not measured here; stated as measured: ERCOT, approximately 220 days (average, in-service (delay against the in-service date); Public Utility Commission of Texas, Project No. 55999, item 121, page 8, 2025-05-01); Oncor Electric Delivery, 825 days (average, retail transmission interconnections placed in service (from initial submission to energizing the interconnection); Public Utility Commission of Texas, Docket No. 58306 (Oncor's rate case), item 210, page 64, 2025-08-25); Oncor Electric Del
+     B, a gas turbine on site | on site, in Texas | 300 MW | usd 121967512.56 | t 1509322.3002
+         Heat rate: 10,975 Btu per kWh (EIA's tested fleet rate, 2025): 580.7 kg CO2 per MWh at 52.91 kg per MMBtu
+         Fuel, the twelve months: USD 103,281,353: 2,628,000 MWh at 10.975 MMBtu per MWh and Henry Hub USD 3.58 per MMBtu on average
+         O&M, the twelve months: variable USD 15,689,160, fixed USD 2,997,000 (2025 dollars)
+         Capital, not in the dollars above: overnight USD 2,058 per kW in Texas, USD 617,400,000 for 300 MW (2025 dollars; the same document, Table 4, "Total overnight capital costs of new electricity generating technologies by region", region 1 (TRE, Texas Reliability Entity), page 7 (page 13 of the PDF); the national figure of Table 3 is USD 2,275 per kW), before interest during construction and before any spare unit
+         CO2, hours counted: the same 8,664 hours as A; over every hour of the twelve months, 1,526,046 t
+         Why this plant: the table's gas turbine built in units near a large load's size; the table has no engine row; its single-shaft combined cycle is worked the same way beside it
+         The combined cycle, worked the same way: Combined-cycle--single-shaft, 627 MW a unit: 6,226 Btu per kWh, variable O&M USD 3.49 per MWh, fixed USD 16.23 per kW a year, overnight USD 980 per kW in Texas (Table 4; USD 1,086 in Table 3). In B's place, over the same months and hours: USD 72,631,126 and 856,222 t CO2; less A: -USD 16,908,422 and +65,332 t
+     B less A: usd 32427964.56; t 718431.7150
+   
+   count: 4 records, 450 MW (option A of each); B less A by record: worked-battery -1682.0 t; worked-load -415006.0 t; worked-flexible 8058.0 t; worked-gas 718431.0 t; same dispatch: 0
+   stderr (first 600 characters): (node:23132) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///C:/Users/lossa/Documents/erw/site/lib/decisionworked.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to \\?\C:\Users\lossa\Documents\erw\site\package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+Where a browser-made record is kept (site/lib/decisionrecord.ts):
+   51: export const STORE = "erw.decisions.v1";
+   76: try { return readStore(window.localStorage.getItem(STORE)); } catch { return []; }
+   79: try { window.localStorage.setItem(STORE, JSON.stringify(rs)); return true; } catch { return false; }
+
+====================================================================================================
+4. Research by typed question: modules, stored answers, test sets
+====================================================================================================
+question modules (warehouse/analysis/research/q_*.py): 37
+   q_battery_capacity, q_battery_half_revenue, q_battery_states, q_capacity_by_technology, q_carb_allowance, q_crude_imports, q_crude_states, q_crude_states_year, q_crude_stocks, q_curtailment_rise, q_curtailment_year, q_datacenter_construction, q_ercot_battery_month, q_ercot_hub_price, q_flat_load_spread, q_gas_storage, q_generation_mix, q_grid_notices, q_hub_price_year, q_interchange_year, q_interconnection_time, q_large_loads_texas, q_lng_exports, q_nuclear_outage_day, q_nuclear_outages, q_nuclear_reactors_day, q_peak_demand, q_premium_batteries, q_premium_years, q_queue_mw, q_reserve_margin, q_retail_fuel, q_retail_power, q_spot_price, q_spp_hub_year, q_wind_solar_month, q_wind_solar_share
+
+site/data/research/answers.json: built_by warehouse/analysis/research/build_page.py; computed_at 2026-12-10T11:10:49Z; cards 12: answers 10, refusals 2
+  1. id premium_batteries_texas
+     question: How far has the evening price premium in Texas fallen as batteries were added, year by year?
+     module: warehouse/analysis/research/q_premium_batteries.py
+     sentence (subtitle): The Texas evening premium rose from USD 0.52 per MWh in 2019 to USD 13.65 in 2025, while ERCOT's battery power in operation grew from 107 MW to 13,909 MW; its highest year was 2022, at USD 13.68
+     first callout: {"label": "Evening premium", "before": {"period": "2019", "text": "USD 0.52"}, "after": {"period": "2025", "text": "USD 13.65"}, "unit": "per MWh"}
+     tables: ercot_peak_premium_annual, storage_buildout_monthly
+     reproduced: keys ['python', 'python_all_matched', 'stata']; python numbers matched 7 of 7; python_all_matched True; stata "not run here (no Stata on this machine)"
+     stored in the card: csv_text 3157 characters (erw_2026_research_premium_batteries_texas.csv), python_file 903, do_file 835; rows_count 12
+  2. id battery_half_revenue_texas
+     question: In which hours of the year does a 2 hour battery in Texas earn half of its revenue?
+     module: warehouse/analysis/research/q_battery_half_revenue.py
+     sentence (subtitle): In 2025, half of a 2-hour Texas battery's discharge revenue came from 178 of its 730 discharge hours (24.4%), on 108 days
+     first callout: {"label": "Hours that earn half", "before": {"period": "of", "text": "730 hours"}, "after": {"period": "half in", "text": "178 hours"}, "unit": ""}
+     tables: ercot_all_hub_prices_history
+     reproduced: keys ['python', 'python_all_matched', 'stata']; python numbers matched 6 of 6; python_all_matched True; stata "not run here (no Stata on this machine)"
+     stored in the card: csv_text 85740 characters (erw_2026_research_battery_half_revenue_texas.csv), python_file 781, do_file 678; rows_count 730
+  3. id curtailment_rise_grids
+     question: Where did curtailment of wind and solar rise fastest in the last two years, among the grids held?
+     module: warehouse/analysis/research/q_curtailment_rise.py
+     sentence (subtitle): Of the grids held, curtailment of wind and solar rose fastest in CAISO: 5.63 million MWh in the twelve months to 2026-11, 64% more than the 3.44 million MWh two years before
+     first callout: {"label": "CAISO curtailed, twelve months", "before": {"period": "2024-11", "text": "3.44 million MWh"}, "after": {"period": "2026-11", "text": "5.63 million MWh"}, "unit": ""}
+     tables: iso_curtailment_monthly
+     reproduced: keys ['python', 'python_all_matched', 'stata']; python numbers matched 8 of 8; python_all_matched True; stata "not run here (no Stata on this machine)"
+     stored in the card: csv_text 5661 characters (erw_2026_research_curtailment_rise_grids.csv), python_file 849, do_file 575; rows_count 48
+  4. id large_loads_texas_peak_share
+     question: How much of the large load ERCOT has approved to energize was drawing power at its joint peak?
+     module: warehouse/analysis/research/q_large_loads_texas.py
+     sentence (subtitle): In ERCOT's report of 2026-06-19, large loads approved to energize drew 41.2% of their approved 8,927 MW at their highest hour together, against 50.1% in the report of 2025-05-28
+     first callout: {"label": "Approved to energize", "before": {"period": "2025-05-28", "text": "6,874 MW"}, "after": {"period": "2026-06-19", "text": "8,927 MW"}, "unit": ""}
+     tables: ercot_large_load_status
+     reproduced: keys ['python', 'python_all_matched', 'stata']; python numbers matched 5 of 5; python_all_matched True; stata "not run here (no Stata on this machine)"
+     stored in the card: csv_text 2056 characters (erw_2026_research_large_loads_texas_peak_share.csv), python_file 952, do_file 701; rows_count 12
+  5. id flat_load_spread_grids
+     question: For the same flat load, how far apart are the cheapest and the dearest public grid, in USD per MWh, this year?
+     module: warehouse/analysis/research/q_flat_load_spread.py
+     sentence (subtitle): For the same flat load bought day-ahead this year, ERCOT cost USD 34.21 per MWh and SPP USD 31.32, USD 2.89 apart, over the same 8,166 hours
+     first callout: {"label": "Cheapest and dearest grid", "before": {"period": "SPP", "text": "USD 31.32"}, "after": {"period": "ERCOT", "text": "USD 34.21"}, "unit": "per MWh"}
+     tables: ercot_all_hub_prices_history, iso_hub_prices_history, iso_dam_hub_prices
+     reproduced: keys ['python', 'python_all_matched', 'stata']; python numbers matched 7 of 7; python_all_matched True; stata "not run here (no Stata on this machine)"
+     stored in the card: csv_text 2156 characters (erw_2026_research_flat_load_spread_grids.csv), python_file 756, do_file 665; rows_count 5
+  6. id gas_storage_week
+     question: How much working gas is in US storage in the latest week, against a year before and the five-year average?
+     module: warehouse/analysis/research/q_gas_storage.py
+     sentence (subtitle): Working gas in Lower 48 storage was 3,834 billion cubic feet in the week of 2026-11-27, 2.0% below a year before and 3.4% above the five-year average
+     first callout: {"label": "Working gas, the same week", "before": {"period": "2025-11-28", "text": "3,913 Bcf"}, "after": {"period": "2026-11-27", "text": "3,834 Bcf"}, "unit": ""}
+     tables: eia_gas_storage_weekly
+     reproduced: keys ['python', 'python_all_matched', 'stata']; python numbers matched 5 of 5; python_all_matched True; stata "not run here (no Stata on this machine)"
+     stored in the card: csv_text 8193 characters (erw_2026_research_gas_storage_week.csv), python_file 789, do_file 710; rows_count 109
+  7. id crude_states_growth
+     question: Which state's crude oil production grew most over the last year?
+     module: warehouse/analysis/research/q_crude_states.py
+     sentence (subtitle): Between 2025-07 and 2026-07, crude output grew most in New Mexico: 185 thousand barrels a day more, to 2,420
+     first callout: {"label": "New Mexico, thousand barrels a day", "before": {"period": "2025-07", "text": "2,235"}, "after": {"period": "2026-07", "text": "2,420"}, "unit": ""}
+     tables: eia_crude_production_state_monthly
+     reproduced: keys ['python', 'python_all_matched', 'stata']; python numbers matched 6 of 6; python_all_matched True; stata "not run here (no Stata on this machine)"
+     stored in the card: csv_text 5052 characters (erw_2026_research_crude_states_growth.csv), python_file 912, do_file 592; rows_count 34
+  8. id nuclear_outage_year
+     question: How much US nuclear capacity was out of service this year, on average and on the worst day?
+     module: warehouse/analysis/research/q_nuclear_outages.py
+     sentence (subtitle): From 1 January to 2026-10-21, US nuclear capacity out of service averaged 8,406 MW (8.5% of the fleet), against 8,877 MW over the same days of 2025; the worst day was 2026-04-20, 22,175 MW
+     first callout: {"label": "Average capacity in outage", "before": {"period": "2025", "text": "8,877 MW"}, "after": {"period": "2026", "text": "8,406 MW"}, "unit": ""}
+     tables: eia_nuclear_outages_daily
+     reproduced: keys ['python', 'python_all_matched', 'stata']; python numbers matched 8 of 8; python_all_matched True; stata "not run here (no Stata on this machine)"
+     stored in the card: csv_text 47878 characters (erw_2026_research_nuclear_outage_year.csv), python_file 755, do_file 492; rows_count 588
+  9. id carb_allowance_price
+     question: How did the price of a California carbon allowance move at auction over the last year?
+     module: warehouse/analysis/research/q_carb_allowance.py
+     sentence (subtitle): A current-vintage California allowance settled at USD 32.88 per ton at the 2026-11 auction; it rose 16.1% from USD 28.32 four auctions before
+     first callout: {"label": "Settlement price, per ton", "before": {"period": "2025-11", "text": "USD 28.32"}, "after": {"period": "2026-11", "text": "USD 32.88"}, "unit": ""}
+     tables: carb_auction_allowance_prices
+     reproduced: keys ['python', 'python_all_matched', 'stata']; python numbers matched 7 of 7; python_all_matched True; stata "not run here (no Stata on this machine)"
+     stored in the card: csv_text 5533 characters (erw_2026_research_carb_allowance_price.csv), python_file 845, do_file 606; rows_count 57
+  10. id datacenter_construction_growth
+     question: How fast is US private spending on data center construction growing?
+     module: warehouse/analysis/research/q_datacenter_construction.py
+     sentence (subtitle): US private spending on data center construction was USD 63.0 billion in the twelve months to 2026-08, 38% more than the USD 45.5 billion of the twelve months before
+     first callout: {"label": "Twelve months put in place", "before": {"period": "2025-08", "text": "USD 45.5 bn"}, "after": {"period": "2026-08", "text": "USD 63.0 bn"}, "unit": ""}
+     tables: census_c30_construction_monthly
+     reproduced: keys ['python', 'python_all_matched', 'stata']; python numbers matched 5 of 5; python_all_matched True; stata "not run here (no Stata on this machine)"
+     stored in the card: csv_text 12008 characters (erw_2026_research_datacenter_construction_growth.csv), python_file 873, do_file 584; rows_count 152
+  refusal: How long did large loads in New York wait to connect, against the time the rules state?
+  refusal: What will hydrogen cost in Europe in 2030?
+
+The sixty (questions file warehouse/analysis/research/sixty_c840.json; outcomes site/data/research/sixty_c840.json):
+   questions in the questions file: 60 | expect: {'answer': 50, 'refuse': 10}
+   _about: Chain 840 (session 15804, part B4): sixty questions for Research, written at 19:58 UTC on 10 December 2026 before the engine was run on any of them, and committed before the first was asked. Fifteen each as a developer, an investor, a commission's staff and a student would ask, across power, gas, oil, nuclear, storage, transmission, prices and policy. expect: answer (the warehouse may answer it) o
+   the summary block of site/data/research/sixty_c840.json, as the file holds it:
+"summary": {
+  "questions": 60,
+  "asked": 57,
+  "not_asked": [
+   "s11",
+   "s12",
+   "s14"
+  ],
+  "unanswerable": 10,
+  "unanswerable_refused": 10,
+  "answerable_asked": 47,
+  "answered": 30,
+  "answered_right": 27,
+  "answered_another_question": 3,
+  "answered_wrong_number": 0,
+  "refused_answerable": 17,
+  "usd": 4.5658,
+  "planner_questions": 44,
+  "usd_mean": 0.1038,
+  "usd_median": 0.0931,
+  "usd_max": 0.2654,
+  "over_usd_005": 32,
+  "seconds_median": 13.9,
+  "seconds_max": 36.6,
+  "over_60_seconds": 0,
+  "by_subject": {
+   "gas": {
+    "answerable_asked": 4,
+    "answered": 3
+   },
+   "nuclear": {
+    "answerable_asked": 4,
+    "answered": 3
+   },
+   "oil": {
+    "answerable_asked": 5,
+    "answered": 2
+   },
+   "policy": {
+    "answerable_asked": 4,
+    "answered": 3
+   },
+   "power": {
+    "answerable_asked": 11,
+    "answered": 6
+   },
+   "prices": {
+    "answerable_asked": 8,
+    "answered": 5
+   },
+   "storage": {
+    "answerable_asked": 6,
+    "answered": 5
+   },
+   "transmission": {
+    "answerable_asked": 5,
+    "answered": 3
+   }
+  }
+ }
+   rows: 60 | asked: 57 | by outcome: {'answered': 30, 'not asked': 3, 'refused': 27}
+   by how: {'': 3, 'answered': 25, 'local read refused': 1, 'not reproduced': 2, 'off topic': 3, 'planner not_in_warehouse': 16, 'refusal': 5, 'written': 5}
+   asked, by expect and outcome: {'answer/answered': 30, 'answer/not asked': 0, 'answer/refused': 17, 'refuse/answered': 0, 'refuse/not asked': 0, 'refuse/refused': 10}
+   hand checks (sixty_c840_checks.json): 30 | by verdict: {'another question': 3, 'right': 27}
+
+The sets of twenty (warehouse/analysis/research/twenty_c840*.json and their results files):
+   warehouse/analysis/research/twenty_c840.json: questions 20, expect {'answer': 18, 'refuse': 2}
+      warehouse/analysis/research/twenty_c840_results.json: asked_on 11 December 2026; summary {"answered": 18, "refused": 2, "for the planner": 0, "right_refusals": 2, "usd": 0.0, "questions": 20, "reproduced": 18}
+      rows 20; by outcome (counted here) {'answered': 18, 'refused': 2}; reproduced true 18
+   warehouse/analysis/research/twenty_c840b.json: questions 20, expect {'answer': 18, 'refuse': 2}
+      warehouse/analysis/research/twenty_c840b_results.json: asked_on 11 December 2026; summary {"answered": 16, "refused": 3, "for the planner": 1, "right_refusals": 1, "usd": 0.0, "questions": 20, "reproduced": 16}
+      rows 20; by outcome (counted here) {'answered': 16, 'for the planner': 1, 'refused': 3}; reproduced true 16
+   warehouse/analysis/research/twenty_c840c.json: questions 20, expect {'answer': 18, 'refuse': 2}
+      warehouse/analysis/research/twenty_c840c_results.json: asked_on 11 December 2026; summary {"answered": 18, "refused": 1, "for the planner": 1, "right_refusals": 1, "usd": 0.0, "questions": 20, "reproduced": 18}
+      rows 20; by outcome (counted here) {'answered': 18, 'for the planner': 1, 'refused': 1}; reproduced true 18
+   warehouse/analysis/research/twenty_c840d.json: questions 20, expect {'answer': 18, 'refuse': 2}
+      warehouse/analysis/research/twenty_c840d_results.json: asked_on 11 December 2026; summary {"answered": 17, "refused": 3, "for the planner": 0, "right_refusals": 2, "usd": 0.0, "questions": 20, "reproduced": 17}
+      rows 20; by outcome (counted here) {'answered': 17, 'refused': 3}; reproduced true 17
+   warehouse/analysis/research/twenty_c840e.json: questions 20, expect {'answer': 18, 'refuse': 2}
+      warehouse/analysis/research/twenty_c840e_results.json: asked_on 11 December 2026; summary {"answered": 13, "refused": 1, "for the planner": 6, "right_refusals": 1, "usd": 0.0, "questions": 20, "reproduced": 13}
+      rows 20; by outcome (counted here) {'answered': 13, 'for the planner': 6, 'refused': 1}; reproduced true 13
+   warehouse/analysis/research/twenty_c840f.json: questions 20, expect {'answer': 16, 'refuse': 4}
+      warehouse/analysis/research/twenty_c840f_results.json: no such file in this checkout
+   site/data/research/twenty_c840.json (the copy the page reads): asked_on 11 December 2026; summary {"answered": 18, "refused": 2, "for the planner": 0, "right_refusals": 2, "usd": 0.0, "questions": 20, "reproduced": 18}; rows 20
+
+The general path's cap and switch (warehouse/analysis/research/engine.py):
+   251: # chain 840 (part B): the general path, on unless RESEARCH_GENERAL=off. Each question it plans costs model calls,
+   253: # (runs/research_general_spend.csv) and asks nothing once RESEARCH_GENERAL_DAILY_USD (default USD 1.00) is spent.
+   258: return os.environ.get("RESEARCH_GENERAL", "on") != "off"
+   263: cap = float(os.environ.get("RESEARCH_GENERAL_DAILY_USD", "1.00"))
+   299: card = general.answer(typed, in_dir, out_dir, step=os.environ.get("RESEARCH_GENERAL_STEP", "site_ask"), left=general_left(), log=log)
+   326: card = general.answer(typed, in_dir, out_dir, step=os.environ.get("RESEARCH_GENERAL_STEP", "site_ask"), left=general_left(), log=log)
+The planner the general path calls (warehouse/analysis/research/general.py):
+   7: The planner is the site's Ask loop (site/lib/chat/ask.ts ask(), imported unchanged by site/scripts/research-general.mjs):
+   9: grouping), runs it on the live set and writes one answer whose numbers its own check finds in what it read. This file
+   19: local reads hold back the same rows the site holds back (ASK_HOLD=on).
+docs/state/spend_c840.csv: 45 lines; header: at_utc,what,usd,question_id,step,note
+   last line: 2026-12-10T20:08:07Z,research test s10,0.220470,bbcc81bd706ef47b3f20a1f531dde744,site_ask_eval,planner not_in_warehouse
+
+====================================================================================================
+5. Thesis Builder: modules, stored outputs, reports and verdicts
+====================================================================================================
+warehouse/thesis/ in this checkout:
+   build.py (1381 lines)
+   connectors/: __init__.py, crunchbase.py, harmonic.py, pitchbook.py
+   eval/: compare_runs.py, prove_accept.py, spot_check.py, stability.py
+   events.py (1757 lines)
+   fit.py (434 lines)
+   pages.py (790 lines)
+   providers.py (89 lines)
+   run.py (5640 lines)
+   series.py (1088 lines)
+   store.py (267 lines)
+   tie.py (986 lines)
+   vendor_pages.csv
+   warehouse_catalog.csv.gz
+warehouse/thesis/ on origin/wip/c875-thesis (a branch, not main): build.py, connectors, eval, events.py, pages.py, providers.py, run.py, series.py, store.py, tie.py, vendor_pages.csv, warehouse_catalog.csv.gz
+   origin/wip/c875-thesis is an ancestor of origin/main: True
+warehouse/thesis/ on origin/wip/c905-thesis (a branch, not main): build.py, connectors, eval, events.py, fit.py, pages.py, providers.py, run.py, series.py, store.py, tie.py, vendor_pages.csv, warehouse_catalog.csv.gz
+   origin/wip/c905-thesis is an ancestor of origin/main: True
+docs/thesis/: 5 files
+   grid-scale-battery-storage-software-for-merchant-operators.xlsx (147,553 bytes)
+   subsurface-heat-mapping-for-geothermal-2026-09-29.xlsx (47,301 bytes)
+   subsurface-heat-mapping-for-geothermal-session-34.xlsx (50,286 bytes)
+   subsurface-heat-mapping-for-geothermal-session-36a.xlsx (51,184 bytes)
+   subsurface-heat-mapping-for-geothermal.xlsx (53,591 bytes)
+site/lib/thesis/showcase.ts SHOWCASE: 3 reports; marked internalOnly: 3 ; shown to a reviewer: 0
+   20261206T234951Z-b8277f | Nuclear restarts and new reactors | 10.7 minutes | USD 2.26 | 3 charts | 50 sources | internalOnly
+   20261206T235016Z-0dab26 | Uranium enrichment and HALEU fuel supply | 2.8 minutes | USD 0.61 | 4 charts | 33 sources | internalOnly
+   20261205T100847Z-aaea5a | Transmission and interconnection software | 2.3 minutes | USD 0.36 | 3 charts | 29 sources | internalOnly
+Reports and second readers' verdicts kept in docs/state/ (the first line of each verdict file's first twelve that gives a score of 10):
+   docs/state/c825/reports: 9 reports, 18 verdicts
+      dc_try1_verdict_a.md: NOT YET, 5/10
+      dc_try1_verdict_b.md: NOT YET, 4/10
+      dc_try2_verdict_a.md: NOT YET, 5 of 10
+      dc_try2_verdict_b.md: NOT YET, 5/10
+      dc_try3_verdict_a.md: NOT YET, 4/10 (datacenter time to power, US, run 20261210T100705Z-a7c1c1, judged 10 Decemb
+      dc_try3_verdict_b.md: NOT YET, 4/10
+      nuc_try1_verdict_a.md: NOT YET, 4/10
+      nuc_try1_verdict_b.md: NOT YET, 4/10
+      nuc_try2_verdict_a.md: NOT YET, 6 of 10
+      nuc_try2_verdict_b.md: NOT YET, 6/10
+      nuc_try3_verdict_a.md: NOT YET, 5 of 10
+      nuc_try3_verdict_b.md: NOT YET, 4 of 10
+      st_try1_verdict_a.md: NOT YET, 3/10
+      st_try1_verdict_b.md: NOT YET, 3 / 10
+      st_try2_verdict_a.md: NOT YET, 4/10
+      st_try2_verdict_b.md: NOT YET, 4/10
+      st_try3_verdict_a.md: NOT YET, 5/10
+      st_try3_verdict_b.md: NOT YET, 3/10
+      scores in this folder: lowest 3, highest 6
+   docs/state/c845/reports: 8 reports, 16 verdicts
+      dc_try4_verdict_a.md: NOT YET. Score 5 out of 10 for "I would forward this to a partner".
+      dc_try4_verdict_b.md: NOT YET. Score 5 out of 10** for "I would forward this to a partner".
+      dc_try5_verdict_a.md: NOT YET. Score 4 out of 10.
+      dc_try5_verdict_b.md: NOT YET. Score 4 out of 10 for "I would forward this to a partner".
+      nuc_try4_verdict_a.md: NOT YET, 6 out of 10
+      nuc_try4_verdict_b.md: NOT YET, 6/10. The ledger (companies, loans, deals, dates) is right and I would use it mys
+      nuc_try5_verdict_a.md: NOT YET. 6 out of 10** for "I would forward this to a partner".
+      nuc_try5_verdict_b.md: NOT YET. Score 6 out of 10.
+      nuc_try6_verdict_a.md: NOT YET. 6 out of 10.
+      nuc_try6_verdict_b.md: SHOW. Score 7 out of 10.** A narrow 7: every company row and every capital row checked out
+      st_try4_verdict_a.md: NOT YET. Score 5 out of 10** for "I would forward this to a partner".
+      st_try4_verdict_b.md: NOT YET. Score 5 out of 10 for "I would forward this to a partner".
+      st_try5_verdict_a.md: NOT YET. Score 5 out of 10 for "I would forward this to a partner".
+      st_try5_verdict_b.md: NOT YET. Score 5 out of 10** for "I would forward this to a partner".
+      st_try6_verdict_a.md: NOT YET. Score 5 out of 10** for "I would forward this to a partner".
+      st_try6_verdict_b.md: NOT YET. Score 5 out of 10** for "I would forward this to a partner".
+      scores in this folder: lowest 4, highest 7
+   docs/state/c875/reports: 6 reports, 12 verdicts
+      dc_try6_verdict_a.md: NOT YET, 4/10
+      dc_try6_verdict_b.md: NOT YET, 4/10
+      dc_try7_verdict_a.md: NOT YET, 5/10
+      dc_try7_verdict_b.md: NOT YET, 5/10 for "I would forward this to a partner"
+      dc_try8_verdict_a.md: NOT YET, 4/10
+      dc_try8_verdict_b.md: NOT YET, 4 / 10
+      nuc_try7_verdict_a.md: NOT YET, 5 out of 10
+      nuc_try7_verdict_b.md: NOT YET, 5/10
+      nuc_try8_verdict_a.md: NOT YET, 5 of 10
+      nuc_try8_verdict_b.md: NOT YET, 5 of 10
+      nuc_try9_verdict_a.md: NOT YET, 6 of 10
+      nuc_try9_verdict_b.md: NOT YET, 6 of 10
+      scores in this folder: lowest 4, highest 6
+   docs/state/c905/reports: 10 reports, 20 verdicts
+      cu_try1_verdict_a.md: NOT YET, 4 of 10.
+      cu_try1_verdict_b.md: NOT YET, 4 of 10.
+      cu_try2_verdict_a.md: NOT YET, 4 of 10.
+      cu_try2_verdict_b.md: NOT YET, 4 of 10
+      lng_try1_verdict_a.md: NOT YET, 4 of 10
+      lng_try1_verdict_b.md: NOT YET, score 3 of 10
+      lng_try2_verdict_a.md: NOT YET, 5 of 10
+      lng_try2_verdict_b.md: NOT YET, 5 of 10
+      st_try1_verdict_a.md: NOT YET, 4 out of 10.
+      st_try1_verdict_b.md: NOT YET. Score 4 of 10 for "I would forward this to a partner".
+      st_try2_verdict_a.md: NOT YET, 5/10.
+      st_try2_verdict_b.md: NOT YET, 6 of 10
+      st_try3_verdict_a.md: NOT YET, 5 of 10.
+      st_try3_verdict_b.md: NOT YET, 5 out of 10.
+      tc_try1_verdict_a.md: NOT YET, 4 of 10
+      tc_try1_verdict_b.md: NOT YET, 4 of 10
+      tc_try2_verdict_a.md: NOT YET, 5 of 10
+      tc_try2_verdict_b.md: NOT YET, 5/10
+      tc_try3_verdict_a.md: NOT YET, 5 of 10
+      tc_try3_verdict_b.md: NOT YET, 5 of 10 (I would not yet forward this to a partner)
+      scores in this folder: lowest 3, highest 6
+   in all: 33 reports, 66 verdicts; verdict lines that say NOT YET: 65; verdicts scoring 7 or more of 10: 1; verdict files with no score line read: 0
+Spending limits in warehouse/thesis/run.py and build.py (as this checkout holds them):
+   warehouse/thesis/run.py:45: Costs: every model call is logged (api_cost_ledger, step thesis). A run stops at --max-usd; --spent-file and
+   warehouse/thesis/run.py:95: RUN_USD = 1.0                   # one run's hard stop unless --max-usd says less (session 169: the owner lowered it from 2.00)
+   warehouse/thesis/run.py:96: DAY_USD = 8.0                   # the tool's spend in a UTC day, counted from thesis_runs, for runs the page starts
+   warehouse/thesis/run.py:805: STAGE_USD = {"research a": 0.45, "structure a": 0.16, "landscape": 0.85, "risks": 0.12, "structure landscape": 0.34, "structure rest": 0.16}
+   warehouse/thesis/run.py:963: COMPANY_SEARCH = False
+   warehouse/thesis/run.py:975: MARKET_USD = {"market research": 0.30, "market research companies": 0.25, "market structure": 0.13, "market structure rest": 0.14,
+   warehouse/thesis/run.py:5540: ap.add_argument("--max-usd", type=float, default=RUN_USD)
+   warehouse/thesis/build.py:8: python warehouse/thesis/build.py "..." --max-usd 6 --out docs/thesis/my-niche.xlsx
+   warehouse/thesis/build.py:1047: ap.add_argument("--max-usd", type=float, default=6.0)
+
+====================================================================================================
+6. The finding cards (Automated Analysis)
+====================================================================================================
+run_finding.FINDINGS (the registered findings): 11
+   batteries_lunch, gas_sets_price, queue_divorce, peak_hour_moved, who_rescues_whom, negative_prices_west, batteries_curtailment, batteries_lunch_grids, peak_hour_grids, batteries_curtailment_hourly, impact_study
+   each has its module file: True
+python files in warehouse/analysis/findings/ (not __init__): 24 of which registered findings: 11 and others: 13
+   others: audit_page, card_image, card_statistics, cross_check_rows, daily_chart, findings_common, findings_scanner, hunt, hunt_measures, publisher_figure, roundup_pick, run_finding, worker
+python files in warehouse/analysis/findings/deep/ (not __init__): 48
+site/data/findings/*.json: 15 (batteries_curtailment.json, batteries_curtailment_hourly.json, batteries_lunch.json, batteries_lunch_grids.json, catalogue.json, gas_sets_price.json, impact_study.json, negative_prices_west.json, peak_hour_grids.json, peak_hour_moved.json, queue_divorce.json, siting_battery_swing.json, siting_flexible.json, siting_gigawatt.json, who_rescues_whom.json)
+site/public/findings/ by extension: {'.csv': 14, '.do': 11, '.png': 28, '.py': 12}
+docs/findings/**/*.md (the deep hunt's drafts and their folders' notes): 550
+
+====================================================================================================
+7. Replication files in the repository
+====================================================================================================
+   site/public/battery/erw_2026_battery_carbon_marginal_replication.do (2,731 bytes)
+   site/public/battery/erw_2026_battery_carbon_marginal_replication.py (3,683 bytes)
+   site/public/battery/erw_2026_battery_carbon_replication.do (3,040 bytes)
+   site/public/battery/erw_2026_battery_carbon_replication.py (3,859 bytes)
+   site/public/battery/erw_2026_battery_replication.do (12,217 bytes)
+   site/public/battery/erw_2026_battery_replication.py (10,575 bytes)
+   site/public/datacenter/erw_2026_datacenter_replication.do (10,888 bytes)
+   site/public/datacenter/erw_2026_datacenter_replication.py (12,213 bytes)
+   site/public/findings/erw_2026_research_replication.py (21,774 bytes)
+   site/public/grid/erw_2026_grid_replication.csv (11,230 bytes)
+   site/public/grid/erw_2026_grid_replication.do (4,626 bytes)
+   site/public/grid/erw_2026_grid_replication.py (4,931 bytes)
+   site/public/seller/erw_2026_generator_replication.do (13,667 bytes)
+   site/public/seller/erw_2026_generator_replication.py (14,515 bytes)
+replication/ folders: 43
+   replication/battery/: __pycache__, assumptions.csv, assumptions.json, page_figures.csv, page_figures.json, replicate.do, replicate.py
+   replication/generator/: assumptions.csv, assumptions.json, page_figures.csv, page_figures.json, replicate.do, replicate.py
+   replication/datacenter/: __pycache__, assumptions.csv, assumptions.json, figures_of_the_page.py, page_figures.csv, page_figures.json, replicate.do, replicate.py
+   replication/battery_customer/: __pycache__, cases.json, page_figures.csv, page_figures.json, replicate.do, replicate.py
+   replication/ercot_peak_premium/: __pycache__, from_hourly.py, page_figures.csv, page_figures.json, replicate.do, replicate.py
+   replication/curtailment/: free_energy.py, replicate.do, replicate.py
+   replication/impact/: __pycache__, datacenter, page_figures.csv, page_figures.json, projects.csv, replicate.do, replicate.py, rows
+   replication/analysis/: assumptions.csv, assumptions.json, figures_of_the_page.py, page_figures.csv, page_figures.json, replicate.do, replicate.py
+Lines that say a Stata file was not run:
+   docs/methods/research_typed_questions.md:11: ...force). Stata is not on the machine that computed the stored answers: the files were written and the Python run there, and the Stata state is said, "not run here"....
+   docs/methods/research_typed_questions.md:103: ...so. A number the planner computed that no read returns (a sum of two figures, a share it worked out) cannot be shown. The Stata files are written and not run on the data machine (no Stata there)....
+   site/app/internal/research/page.tsx:61: ...tables by another route. Stata is not on the machine that computed them, so the Stata files were written but not run there....
+   docs/methods/datacenter_pays_algorithm.md:403: ...every numeric variable destrung with force; the sentinel recoded variable by variable before any loop or collapse; real numbers as doubles). **It has never been run: Stata is not on this machine.**...
+   docs/methods/datacenter_pays_algorithm.md:436: ...public files and `assumptions.csv`, and ending with the headline figures beside the page's. Stata is not on the machine that wrote it, so the do-file has not been run; `tests/test_session1492.py` holds it to the house rules an...
+   docs/methods/datacenter_pays_algorithm.md:472: ...| 16 | The do-file has never been run | new | Open. Yours |...
+   docs/methods/automated_analysis_findings.md:302: ...- The do-files have not been run: Stata is not on the code machine....
+
+====================================================================================================
+8. Test files that name each tool (a grep, counted here)
+====================================================================================================
+files searched: {'tests/**/test_*.py': 1829, 'package/tests/test_*.py': 8, 'site/scripts/test-*.mjs and check-*.mjs': 264}
+   the battery tab                          /cost-of-power/battery/  -> 92 files [71, 0, 21]
+   the battery model                        /battery_stack|batterystack/  -> 85 files [64, 0, 21]
+   the battery's and generator's CO2        /battery_carbon|generator_carbon|epa_avert/  -> 5 files [5, 0, 0]
+   the after-tax panel                      /aftertax|after_tax/  -> 6 files [5, 0, 1]
+   the generator tab                        /cost-of-power/seller/  -> 67 files [49, 0, 18]
+   the generator model                      /merchant_revenue|lib/merchant|capture_price/  -> 62 files [47, 0, 15]
+   the datacenter cost page                 /datacenter_pays|datacenter_cost|lib/datacenter|datacenter_page/  -> 70 files [52, 0, 18]
+   the All grids view                       /allgrids|AllGrids|lib/siting/  -> 77 files [59, 1, 17]
+   the decision record                      /internal/decisions|decision_record|decisionworked|decisionrecord/  -> 11 files [9, 0, 2]
+   Research by typed question               /internal/research|analysis/research|research_typed/  -> 6 files [6, 0, 0]
+   the general path                         /research_general|research-general|general\.py/  -> 2 files [2, 0, 0]
+   Thesis Builder                           /(?i)thesis/  -> 96 files [71, 1, 24]
+   the finding cards                        /analysis/findings|run_finding|findings_common/  -> 31 files [30, 0, 1]
+   the editor's standard and film check     /research_editor|check_post_film/  -> 0 files [0, 0, 0]
+   the ERCOT peak-premium explorer          /ercot-peak-premium|ercot_peak_premium/  -> 42 files [33, 4, 5]
+   the curtailment page                     //curtailment|iso_curtailment_monthly/  -> 59 files [47, 0, 12]
+   large-load waits                         /large_load_waits|internal/waits/  -> 20 files [15, 0, 5]
+   what a battery saves a customer          /battery/customer|customerbattery/  -> 22 files [16, 0, 6]
+   the economic impact tool                 //impact\b|nlr_jedi|impact_tax_rules/  -> 54 files [44, 0, 10]
+   (the three numbers in brackets: tests/, package/tests/, site/scripts/)
+
+====================================================================================================
+9. Held and paused publishers, as the registers hold them
+====================================================================================================
+warehouse/metadata/license_status.csv: 50 rows; header: table,status,from,publishers,verdict,permission,permission_ref,note
+   publishers named on rows with status 'license needed' (tables each): {'ANS Nuclear Newswire': 6, 'Amazon Web Services': 5, 'Bloomberg': 8, 'Canary Media': 6, 'CivicPlus': 1, 'Data Center Dynamics': 8, 'Data Center Frontier': 8, 'Data Center Knowledge': 6, 'Digital Realty': 5, 'Electrek': 6, 'Energy-Storage.news': 8, 'Equinix': 5, 'Financial Times': 8, 'Google': 5, 'Hart Energy': 8, 'Heatmap News': 8, 'Hydrogen Insight': 1, 'ISO-NE': 30, 'JPT': 6, 'LNG Prime': 6, 'Latitude Media': 8, 'Louisiana Department of Revenue': 1, 'MISO': 28, 'Meta': 5, 'Microsoft': 5, 'NYISO': 35, 'Natural Gas Intelligence': 8, 'OilPrice.com': 8, 'Oracle': 5, 'POWER Magazine': 8, 'Public Utility Commission of Texas': 7, 'Reuters': 8, 'Rigzone': 6, 'Switch': 5, 'T&D World': 1, 'Utility Dive': 8, 'Vantage Data Centers': 5, 'WSJ': 8, 'pv magazine USA': 6}
+warehouse/metadata/paused_sources.csv: 2 rows: miso since 2026-10-04, vascc since 2026-10-10
+warehouse/analysis/research/engine_places.py HELD names the grids: ISO-NE, MISO, NYISO
+   NOT_HELD names pjm: True
+
+====================================================================================================
+10. The tons the battery and generator tabs read, as their files hold them
+====================================================================================================
+site/data/battery_carbon.json: built 2026-12-10T10:27:25Z; built_by warehouse/derived/battery_carbon.py; cases 12: caiso|dayahead|2, caiso|dayahead|4, caiso|dayahead|8, caiso|foresight|2, caiso|foresight|4, caiso|foresight|8, ercot|dayahead|2, ercot|dayahead|4, ercot|dayahead|8, ercot|foresight|2, ercot|foresight|4, ercot|foresight|8
+   ercot|foresight|4, cell 86|1 (the default): {"t_avoided_per_mw": 47.2056, "days_solved": 364, "days_carbon": 359, "days_out": 5, "mwh_charged_per_mw": 1528.6246, "mwh_discharged_per_mw": 1307.7938, "t_charged_per_mw": 399.3982, "t_discharged_per_mw": 444.4197, "mwh_left_per_mw": 7.9341, "t_left_per_mw": 2.1842, "why": "5 of 364 solved days left out: on each the battery charges or discharges in an hour for which carbon_intensity_hourly holds no intensity_demand of eia930:ERCO (2025-12-02, 2025-12-03, 2025-12-04, 2025-12-05, 2025-12-06)"}
+   ercot|foresight|2, cell 86|1 (the default): {"t_avoided_per_mw": 21.5344, "days_solved": 364, "days_carbon": 360, "days_out": 4, "mwh_charged_per_mw": 777.7554, "mwh_discharged_per_mw": 659.5433, "t_charged_per_mw": 208.2833, "t_discharged_per_mw": 226.5843, "mwh_left_per_mw": 10.8446, "t_left_per_mw": 3.2333, "why": "4 of 364 solved days left out: on each the battery charges or discharges in an hour for which carbon_intensity_hourly holds no intensity_demand of eia930:ERCO (2025-12-03, 2025-12-04, 2025-12-05, 2025-12-06)"}
+   ercot|foresight|8, cell 86|1 (the default): {"t_avoided_per_mw": 48.3897, "days_solved": 364, "days_carbon": 359, "days_out": 5, "mwh_charged_per_mw": 2788.8256, "mwh_discharged_per_mw": 2392.89, "t_charged_per_mw": 747.5652, "t_discharged_per_mw": 794.1896, "mwh_left_per_mw": 6.3953, "t_left_per_mw": 1.7653, "why": "5 of 364 solved days left out: on each the battery charges or discharges in an hour for which carbon_intensity_hourly holds no intensity_demand of eia930:ERCO (2025-12-02, 2025-12-03, 2025-12-04, 2025-12-05, 2025-12-06)"}
+   caiso|foresight|4, cell 86|1 (the default): {"t_avoided_per_mw": 34.3723, "days_solved": 364, "days_carbon": 340, "days_out": 24, "mwh_charged_per_mw": 1383.0443, "mwh_discharged_per_mw": 1183.2181, "t_charged_per_mw": 141.6861, "t_discharged_per_mw": 175.5532, "mwh_left_per_mw": 7.2093, "t_left_per_mw": 0.5052, "why": "24 of 364 solved days left out: on each the battery charges or discharges in an hour for which carbon_intensity_hourly holds no intensity_demand of eia930:CISO (2025-12-02, 2026-01-24, 2026-01-25, 2026-01-29, 2026-01-30, 2026-01-31, ...)"}
+site/data/battery_carbon_marginal.json: built 2026-12-10T19:26:34Z; built_by warehouse/derived/battery_carbon_marginal.py; cases 12: caiso|dayahead|2, caiso|dayahead|4, caiso|dayahead|8, caiso|foresight|2, caiso|foresight|4, caiso|foresight|8, ercot|dayahead|2, ercot|dayahead|4, ercot|dayahead|8, ercot|foresight|2, ercot|foresight|4, ercot|foresight|8
+   ercot|foresight|4, cell 86|1 (the default): {"t_avoided_per_mw": -99.4235, "days_solved": 364, "days_carbon": 359, "days_out": 5, "mwh_charged_per_mw": 1528.6246, "mwh_discharged_per_mw": 1307.7938, "t_charged_per_mw": 843.6703, "t_discharged_per_mw": 740.0376, "mwh_left_per_mw": 7.9341, "t_left_per_mw": 4.2091, "why": "5 of 364 solved days left out: on each the battery charges or discharges in an hour for which carbon_intensity_hourly holds no intensity_demand of eia930:ERCO (2025-12-02, 2025-12-03, 2025-12-04, 2025-12-05, 2025-12-06)"}
+   ercot|foresight|2, cell 86|1 (the default): {"t_avoided_per_mw": -52.5781, "days_solved": 364, "days_carbon": 360, "days_out": 4, "mwh_charged_per_mw": 777.7554, "mwh_discharged_per_mw": 659.5433, "t_charged_per_mw": 430.1628, "t_discharged_per_mw": 371.7705, "mwh_left_per_mw": 10.8446, "t_left_per_mw": 5.8142, "why": "4 of 364 solved days left out: on each the battery charges or discharges in an hour for which carbon_intensity_hourly holds no intensity_demand of eia930:ERCO (2025-12-03, 2025-12-04, 2025-12-05, 2025-12-06)"}
+   ercot|foresight|8, cell 86|1 (the default): {"t_avoided_per_mw": -175.9816, "days_solved": 364, "days_carbon": 359, "days_out": 5, "mwh_charged_per_mw": 2788.8256, "mwh_discharged_per_mw": 2392.89, "t_charged_per_mw": 1533.9252, "t_discharged_per_mw": 1354.622, "mwh_left_per_mw": 6.3953, "t_left_per_mw": 3.3216, "why": "5 of 364 solved days left out: on each the battery charges or discharges in an hour for which carbon_intensity_hourly holds no intensity_demand of eia930:ERCO (2025-12-02, 2025-12-03, 2025-12-04, 2025-12-05, 2025-12-06)"}
+   caiso|foresight|4, cell 86|1 (the default): {"t_avoided_per_mw": -60.67, "days_solved": 364, "days_carbon": 339, "days_out": 25, "mwh_charged_per_mw": 1377.731, "mwh_discharged_per_mw": 1178.6487, "t_charged_per_mw": 582.6766, "t_discharged_per_mw": 518.9435, "mwh_left_per_mw": 7.2093, "t_left_per_mw": 3.063, "why": "25 of 364 solved days left out: on each the battery charges or discharges in an hour for which carbon_intensity_hourly holds no intensity_demand of eia930:CISO (2026-01-24, 2026-01-25, 2026-01-29, 2026-01-30, 2026-01-31, 2026-02-01, ...)"}
+site/data/seller/carbon.json: built 2026-12-10T10:17:33Z; built_by warehouse/derived/generator_carbon.py
+   ercot solar: {"mwh_per_mw": 2538.2938, "mwh_per_mw_carbon": 2521.6303, "t_per_mw": 620.6029, "kg_per_mwh": 246.1118, "days": 364}
+   ercot wind: {"mwh_per_mw": 3015.6113, "mwh_per_mw_carbon": 2985.4598, "t_per_mw": 867.2577, "kg_per_mwh": 290.4938, "days": 364}
+   caiso solar: {"mwh_per_mw": 2046.2864, "mwh_per_mw_carbon": 1959.4374, "t_per_mw": 164.5354, "kg_per_mwh": 83.9708, "days": 365}
+   caiso wind: {"mwh_per_mw": 2422.4245, "mwh_per_mw_carbon": 2325.6854, "t_per_mw": 291.6333, "kg_per_mwh": 125.3967, "days": 365}
+site/data/seller/carbon_marginal.json: built 2026-12-10T19:33:48Z; built_by warehouse/derived/generator_carbon_marginal.py
+   ercot solar: {"mwh_per_mw": 2538.2938, "mwh_per_mw_carbon": 2521.6303, "t_per_mw": 1430.713, "kg_per_mwh": 567.3762, "days": 364, "epa_rate_kg_per_mwh": 564.8045, "epa_rate_t_per_mw": 1424.2281, "epa_rate_variable": "co2_rate_avoided_utility_pv"}
+   ercot wind: {"mwh_per_mw": 3015.6113, "mwh_per_mw_carbon": 2985.4598, "t_per_mw": 1658.9634, "kg_per_mwh": 555.681, "days": 364, "epa_rate_kg_per_mwh": 555.2337, "epa_rate_t_per_mw": 1657.628, "epa_rate_variable": "co2_rate_avoided_onshore_wind"}
+   caiso solar: {"mwh_per_mw": 2046.2864, "mwh_per_mw_carbon": 1959.4374, "t_per_mw": 836.7161, "kg_per_mwh": 427.0185, "days": 365, "epa_rate_kg_per_mwh": 430.6371, "epa_rate_t_per_mw": 843.8064, "epa_rate_variable": "co2_rate_avoided_utility_pv"}
+   caiso wind: {"mwh_per_mw": 2422.4245, "mwh_per_mw_carbon": 2325.6854, "t_per_mw": 1000.8452, "kg_per_mwh": 430.3442, "days": 365, "epa_rate_kg_per_mwh": 429.3041, "epa_rate_t_per_mw": 998.4263, "epa_rate_variable": "co2_rate_avoided_onshore_wind"}
+
+====================================================================================================
+11. Files that are, or are not, in this checkout
+====================================================================================================
+   REVIEW_FREEZE: not in the checkout
+   site/app/cost-of-power/LoadCarbonMarginal.tsx: not in the checkout
+   site/data/load_carbon_marginal.json: not in the checkout
+   warehouse/derived/load_carbon_marginal.py: not in the checkout
+   warehouse/thesis/events.py: in the checkout
+   warehouse/thesis/fit.py: in the checkout
+   warehouse/analysis/research/twenty_c840f_results.json: not in the checkout
+   docs/state/progress_c905.md: in the checkout
+   docs/state/c905/niche_fit.md: in the checkout
+   site/data/decisions/worked.json: in the checkout
+   site/data/decisions/worked_marginal.json: in the checkout
+   runs/research_general_spend.csv: not in the checkout
+   site/app/internal/decisions/page.tsx: in the checkout
+   site/app/internal/research/page.tsx: in the checkout
+   site/app/thesis/page.tsx: in the checkout
+   .github/workflows/thesis.yml: in the checkout
+   origin/wip/c905-thesis:docs/state/progress_c905.md: on that branch
+   origin/wip/c905-thesis:docs/state/c905/niche_fit.md: on that branch
+   origin/wip/c905-thesis:warehouse/thesis/fit.py: on that branch
+   origin/wip/c875-thesis:warehouse/thesis/events.py: on that branch
+
+end of counts

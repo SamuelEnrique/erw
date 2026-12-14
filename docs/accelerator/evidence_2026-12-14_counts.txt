@@ -15,8 +15,8 @@ sources.csv sources 776
   publishers with a public source 156
   sources with no license 0
 paused_sources.csv rows 2 ['miso', 'vascc']
-tests/test_*.py files 1825
-  def test_ functions 13252
+tests/test_*.py files 1829
+  def test_ functions 13424
 platform-tools.md tool rows 31
   status {'yes': 6, 'partial': 19, 'no': 2, 'planned': 4}
 warehouse/analysis/findings modules 24
@@ -51,7 +51,7 @@ scope all tables 720 rows 194568558
   read dates of the metadata files: earliest 2026-11-20 latest 2026-12-14
 
 == docs/accelerator/evidence_2026-12-14_counts.py, run 14 December 2026
-counted on 2026-12-14 | HEAD 2666c4511 | origin/main 01950e859
+counted on 2026-12-14 | HEAD d34087c04 | origin/main fa96d89a0
 coverage.csv last commit: 1ea9e8bac 2026-12-14T03:57:56-08:00
 
 C0 tables 720 | public 603 | internal 117
@@ -99,6 +99,6 @@ K4 package/llms.txt lines 1583 | characters 317756
 K5 codebook.json in the package: top-level keys ['shared', 'tables'] | tables 598 | columns 10706
 K6 files of package/src/erw/data: ['codebook.json', 'tables.csv']
 
-V1 tests/test_*.py files 1825 | def test_ functions 13252 | files that name erw_validate 50
+V1 tests/test_*.py files 1829 | def test_ functions 13424 | files that name erw_validate 50
 V2 warehouse/validate/erw_validate.py lines 588
 V3 method notes in docs/methods: 635

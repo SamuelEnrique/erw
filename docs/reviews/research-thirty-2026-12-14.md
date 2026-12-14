@@ -19,6 +19,7 @@ Energy Research Warehouse (ERW), chain 910, sessions 23000 and 23011 to 23014, t
 | Of the 17: the card answers the question asked (read one by one, below) | 17; one of them for two of the three grids asked, the third named and left out (b02) |
 | Of the 24: refused | 7, every one because it sets one place, hub, fuel or grid against another and the written answer reads one at a time |
 | The same 24 after "side by side" (13:00 UTC, below) | 22 answered (17 by an answer alone, 5 side by side); 2 refused (b04, i03) |
+| The same 24 after the last two (14:05 UTC, below) | 24 answered (18 by an answer alone, 6 side by side); none refused |
 | Answered by an answer written today | 11 questions, by 10 new answers |
 | Answered by an answer that existed | 6 |
 | Stata do-files run | 0 (no Stata on any machine of the ERW; each is written) |
@@ -112,8 +113,8 @@ The mend is in the engine, not in each answer: a question that sets one hub, gri
 | v05 | Answered (`curtailment_year`) | Wind and solar curtailed in 2025: SPP 13,497,280 MWh; CAISO 3,765,628 MWh. The two operators do not count curtailment the same way (`docs/methods/curtailment.md`) | 9,731,652 MWh |
 | v06 | Answered (`battery_capacity`) | Battery MW that began operating in 2025 and were still operating in October 2026: Texas 5,815.5; California 3,406.5 | 2,409.0 MW |
 | v07 | Answered (`spp_hub_year`) | Mean day-ahead price over 2025: South hub USD 29.34 per MWh; North hub USD 28.09 | USD 1.25 |
-| b04 | Refused, by name | "over the last twelve months": the retail power answer reads a year or a month. Asked "in 2025" the three states are answered: Texas 6.35, Arizona 8.05, Ohio 8.39 cents per kWh | |
-| i03 | Refused | Two grids, three fuels and a share: not a pattern the mend reads | |
+| b04 | Refused, by name | "over the last twelve months": the retail power answer reads a year or a month. Asked "in 2025" the three states are answered: Texas 6.35, Arizona 8.05, Ohio 8.39 cents per kWh | Answered at 14:05 UTC: "The last two", below |
+| i03 | Refused | Two grids, three fuels and a share: not a pattern the mend reads | Answered at 13:50 UTC by a new answer: "The last two", below |
 
 - Each answered card's Python file reprinted every number; each side's figures and the difference were recomputed by hand with the `csv` module (`runs/c910/handcheck_sides_*.py`, five scripts, all match).
 - The thirty, asked again: 22 answered, 8 refused (`docs/state/c910/thirty_after_sides.json` on the research branch). The 17 answered before keep the same answer and the same numbers.
@@ -156,6 +157,21 @@ Also from the twenty: "at the marginal rate" went to no answer and is now refuse
 
 Four of twenty is the rate at which a new answer, written and tested by its own builder, still answered a question it was not asked. The thirty's own count of none rests on thirty questions the answers were written for.
 
+## The last two: i03 and b04 (sessions 23015 and 23016, 13:40 to 14:05 UTC)
+
+After side by side, two of the 24 were still refused. Each now has an answer, built and checked the same way (three wordings; a hand check by another route; near neighbours written before the answer was run on any).
+
+- **i03, "What share of the MW in ERCOT's and CAISO's interconnection queues is battery storage, against solar and against gas?"** A new written answer, `queue_fuel_shares`. ERCOT (430,233 MW active, its report read on 7 December 2026): battery storage 35.4 percent, solar 32.8, gas 20.5. CAISO (73,700 MW, the same day): battery storage 95.1 percent, solar 57.8, gas 0.4. The two are not alike: 153 of CAISO's 258 active projects name two technologies, its report gives such a project one MW figure, and it is counted under each fuel it names; the first sentence says so, and the second paragraph gives the projects that name battery storage alone, 31.6 percent of CAISO's MW. ERCOT's report as held lists none. The report: `docs/state/c910/modules/queue_fuel_shares.md` on `wip/c910-research`.
+- **b04, "What did industrial customers pay per kWh for electricity in Texas over the last twelve months, against Arizona and against Ohio?"** The retail power answer now reads a span of months ending with the latest month held. October 2025 to September 2026 (EIA-861M): Texas 6.69 cents per kWh, Arizona 7.81, Ohio 9.95; Ohio less Texas 3.26 cents. The span ends with September 2026, the latest month held, not with today, and the first sentence says so. The report: `docs/state/c910/modules/retail_months_back.md`.
+- **What their near neighbours caught, each now a named refusal with a test:** "what share of the MW withdrawn from CAISO's queue was solar" was given the share of the solar projects that withdrew (`queue_outcomes`); "in each of the last twelve months" was given the twelve months' one mean (`retail_power`); "renewable" is a group of fuels and is not added up.
+
+| | Main's engine | The ten answers | After side by side | After the last two |
+|---|---:|---:|---:|---:|
+| Of the 24 the warehouse can answer: answered, the question asked | 6 | 17 | 22 | 24 |
+| Of the 6 it must refuse: refused by name | | 6 | 6 | 6 |
+
+`docs/state/c910/thirty_after_retail_span.json` on `wip/c910-research` holds the last asking: 24 answered, each reprinted by its Python file, 6 refused, no model. The 24 is a count on the thirty questions the answers were then written or mended for. The fairer measure of the same answers is the two twenties of near neighbours: four of twenty, twice, given an answer to a question that was not asked, before their mends.
+
 ## A second twenty of near neighbours (13:12 UTC), and what they caught
 
 Twenty more, written and committed before the engine was run on any (`docs/state/c910/twenty_b_c910.json`, `a17b8ca0c`), aimed at the new answers that read small tables: the laptop was short of memory at that hour.
@@ -188,8 +204,8 @@ After all the mends, asked again with no model: the thirty, the first twenty and
 
 ## What the thirty say, in five lines
 
-- The warehouse could answer 24 of these 30 and had to refuse 6. With today's answers it answers 22 of the 24 with no model (17 by an answer alone, 5 side by side), each reproduced by its own Python file and checked by hand.
-- What it refused of the 24 was comparison, a fault of form that one mend reached for five of seven.
+- The warehouse could answer 24 of these 30 and had to refuse 6. With today's answers it answers 24 of the 24 with no model (18 by an answer alone, 6 side by side), each reproduced by its own Python file and checked by hand. The answers were written and mended for these thirty; asked twenty near neighbours, twice, the same answers gave four of twenty an answer to a question that was not asked, before their mends.
+- What it refused of the 24 at first was comparison, a fault of form that one mend reached for five of seven; the other two each took an answer of its own (a share of a queue by fuel; a span of months).
 - What it must refuse of the 30 is licenses: PJM, New York, and the two trackers built from news text. Those four questions are among the first a large-load buyer and an investor ask.
 - No answer yet gives dollars and tons for a whole decision with its capital, its tax and its wait. `flat_load_dollars_tons` gives a year's wholesale energy and the CO2 at the average rate for a load: the first typed answer with both, and far from a decision record.
 - Every figure above is from tables restored on this machine today. The stored answers for the page must be computed on the data machine, by chain 900, from its own tables.
