@@ -45,7 +45,9 @@ class General(unittest.TestCase):
 class AConditionNoCardReads(General):
     def test_the_five_kinds_are_not_given_the_whole_period_or_population(self):
         for q, word in (("What was the average day-ahead price at CAISO's SP15 hub in 2025 during the solar hours?", "solar hours"),
-                        ("What was the average day-ahead price at ERCOT's West hub in the summer of 2025?", "summer"),
+                        # session 23046: the ERCOT hub answer reads the summer of a year since then (as the CAISO hub answer since 23039), so
+                        # the season no card reads is pinned on the Southwest Power Pool's hub, whose answer reads whole years only
+                        ("What was the average day-ahead price at the Southwest Power Pool's North hub in the summer of 2025?", "summer"),
                         ("On how many days of 2025 was the day-ahead price at the Southwest Power Pool's North hub above 100 dollars per MWh in any hour?", "how many days"),
                         ("What did the largest industrial customers pay per kWh for electricity in Texas in 2025?", "largest industrial customers"),
                         ("How many MW of gas projects active in ERCOT's interconnection queue have posted financial security?", "financial security")):
