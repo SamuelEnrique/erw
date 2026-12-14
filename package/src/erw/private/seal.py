@@ -37,9 +37,14 @@ from typing import Optional
 __all__ = ["PrivateRunLeak", "sealed", "is_sealed"]
 
 
-class PrivateRunLeak(RuntimeError):
+class PrivateRunLeak(BaseException):
     """A private run tried to reach the network, start a program, or write outside its workspace. Nothing was sent
-    or written: the call was stopped first."""
+    or written: the call was stopped first.
+
+    Not an Exception, on purpose: a library that catches Exception around its own work and carries on (a logging
+    handler does, around the socket it writes to) would otherwise hide the stop, and the run would go on to write an
+    answer as if nothing had been tried. Seen on 14 December 2026 with logging.handlers.SocketHandler: nothing was
+    sent, and the call returned. Catch it by its name."""
 
 
 # the events of the interpreter that reach, or could reach, another machine
@@ -82,11 +87,18 @@ DATABASE_EVENTS = frozenset({"sqlite3.connect", "sqlite3.connect/handle", "sqlit
 #   dbm and its C modules make a database file where they are told; a private run opens no database.
 #   os.mkfifo and os.mknod make a node on disk; readline writes its history to a path.
 PAST_THE_HOOK = (
-    ("_overlapped", ("ConnectPipe", "Overlapped", "WSAConnect", "BindLocal")),
+    ("_overlapped", ("ConnectPipe", "WSAConnect", "BindLocal")),
     ("dbm", ("open",)), ("dbm.gnu", ("open",)), ("dbm.ndbm", ("open",)), ("_gdbm", ("open",)), ("_dbm", ("open",)),
     ("os", ("mkfifo", "mknod")), ("posix", ("mkfifo", "mknod")),
     ("readline", ("write_history_file", "append_history_file")),
 )
+# _overlapped.Overlapped is the object of one Windows operation that ends later. While a seal is open it may read
+# and be asked how it ended, and nothing else: its other operations connect a socket made before the seal to an
+# address (ConnectEx), send a datagram to one (WSASendTo), write, send a file or accept a caller, with no audit event.
+# It is not refused whole, as it was for an hour on 14 December 2026: an asyncio loop on Windows wakes itself by such
+# a read, and without it a loop run inside a seal waited for ever once a thread handed it a result.
+OVERLAPPED_MAY = frozenset({"WSARecv", "WSARecvInto", "ReadFile", "ReadFileInto", "getresult", "cancel", "address",
+                            "pending", "error", "event"})
 # replaced only where the process has already loaded it: loading readline changes how a terminal behaves, and a seal
 # does not do that to a process that had not asked for it. A private run loads none
 ONLY_IF_LOADED = frozenset({"readline"})
@@ -188,6 +200,24 @@ def _refusal(module: str, name: str):
     return refuse
 
 
+def _reading_overlapped(real):
+    """What _overlapped.Overlapped is while a seal is open: the same object, reached through a door that lets the
+    names of OVERLAPPED_MAY through and refuses every other while a seal is open."""
+
+    class Overlapped:
+        __slots__ = ("_held",)
+
+        def __init__(self, *args, **kwargs):
+            object.__setattr__(self, "_held", real(*args, **kwargs))
+
+        def __getattr__(self, name):
+            if name not in OVERLAPPED_MAY and _state["root"] is not None:
+                _refusal("_overlapped", f"Overlapped.{name}")()
+            return getattr(self._held, name)
+
+    return Overlapped
+
+
 def _shut_past_the_hook():
     """Replace every name of PAST_THE_HOOK that this system has by a refusal. Returns [(module, name, what it
     held)], to be put back."""
@@ -207,6 +237,15 @@ def _shut_past_the_hook():
             if hasattr(module, name):
                 held.append((module, name, getattr(module, name)))
                 setattr(module, name, _refusal(module_name, name))
+    overlapped = sys.modules.get("_overlapped")
+    if overlapped is None and sys.platform == "win32":
+        try:
+            overlapped = importlib.import_module("_overlapped")
+        except Exception:  # a build of Python without it: nothing of it can be called
+            overlapped = None
+    if overlapped is not None and hasattr(overlapped, "Overlapped"):
+        held.append((overlapped, "Overlapped", overlapped.Overlapped))
+        overlapped.Overlapped = _reading_overlapped(overlapped.Overlapped)
     return held
 
 

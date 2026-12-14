@@ -22,7 +22,8 @@ import unittest
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PRIVATE = os.path.join(ROOT, "package", "src", "erw", "private")
 FILES = ["test_private_intake.py", "test_private_seal.py", "test_private_run.py", "test_private_load.py",
-         "test_private_meter.py", "test_private_madeup.py", "test_private_pull.py", "test_private_seal_sweep.py"]
+         "test_private_meter.py", "test_private_madeup.py", "test_private_pull.py", "test_private_seal_sweep.py",
+         "test_private_seal_network.py"]
 
 
 def src(*parts):
@@ -40,13 +41,20 @@ class ThePackagesOwnTests(unittest.TestCase):
         # this checkout's package first, whatever copy the interpreter has installed
         env["PYTHONPATH"] = os.path.join(ROOT, "package", "src") + os.pathsep + env.get("PYTHONPATH", "")
         env.pop("ERW_PRIVATE_DIR", None)
-        r = subprocess.run([sys.executable, "-m", "pytest", "-q", "-p", "no:cacheprovider"]
-                           + [os.path.join(ROOT, "package", "tests", f) for f in FILES],
-                           cwd=ROOT, env=env, capture_output=True, text=True, timeout=900)
+        try:
+            # a test that waits for ever writes where it stands after two minutes, and the run is ended at fifteen
+            r = subprocess.run([sys.executable, "-m", "pytest", "-q", "-p", "no:cacheprovider",
+                                "-o", "faulthandler_timeout=120"]
+                               + [os.path.join(ROOT, "package", "tests", f) for f in FILES],
+                               cwd=ROOT, env=env, capture_output=True, text=True, timeout=900)
+        except subprocess.TimeoutExpired as exc:
+            said = "".join(part.decode("utf-8", "replace") if isinstance(part, bytes) else (part or "")
+                           for part in (exc.stdout, exc.stderr))
+            self.fail("the package's tests did not end in 900 seconds. The last they wrote:\n" + said[-6000:])
         self.assertEqual(r.returncode, 0, (r.stdout + r.stderr)[-6000:])
         counted = re.search(r"(\d+) passed", r.stdout)
         self.assertIsNotNone(counted, r.stdout[-2000:])
-        self.assertGreaterEqual(int(counted.group(1)), 280)
+        self.assertGreaterEqual(int(counted.group(1)), 330)
         self.assertNotIn("failed", r.stdout.splitlines()[-1])
 
 

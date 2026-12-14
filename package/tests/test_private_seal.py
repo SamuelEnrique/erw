@@ -254,13 +254,18 @@ def test_inside_a_seal_no_pipe_or_socket_is_reached_through_windows_overlapped_c
     with sealed(tmp_path):
         with pytest.raises(PrivateRunLeak, match=r"raises no audit event for the seal to read \(_overlapped\."):
             _overlapped.ConnectPipe(name)
-        with pytest.raises(PrivateRunLeak, match=r"raises no audit event for the seal to read \(_overlapped\."):
-            _overlapped.Overlapped(0)
+        one = _overlapped.Overlapped(0)            # the object of one operation: it may read, and nothing else
+        assert one.pending is False and callable(one.WSARecv) and callable(one.getresult)
+        for name in ("ConnectEx", "WSASendTo", "WSASend", "WriteFile", "AcceptEx", "TransmitFile",
+                     "ConnectNamedPipe", "DisconnectEx", "WSARecvFrom"):
+            with pytest.raises(PrivateRunLeak, match=r"\(_overlapped\.Overlapped\." + name + r"\)"):
+                getattr(one, name)
         with pytest.raises(PrivateRunLeak, match=r"raises no audit event for the seal to read \(_overlapped\."):
             _overlapped.WSAConnect(0, ("127.0.0.1", 9))
         with pytest.raises(PrivateRunLeak, match=r"raises no audit event for the seal to read \(_overlapped\."):
             _overlapped.BindLocal(0, socket.AF_INET)
     assert {n: getattr(_overlapped, n) for n in held} == held  # put back when the seal closes
+    assert callable(one.ConnectEx)                             # and an object made inside it refuses nothing after
     with pytest.raises(RuntimeError):
         with sealed(tmp_path):
             raise RuntimeError("the run failed")
