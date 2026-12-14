@@ -167,6 +167,8 @@ def compute(in_dir=None, question=None):
         x["publisher"] = f"{grid_name} (prices; the revenue is modeled by the ERW)"
     return rows, {"tables": lines, "grid": grid_name, "hub_words": hub_words, "strategy": strat, "duration": dur,
                   "unsaid": unsaid, "after": after,
+                  # chain 910 (session 23023, the third thirty's y01): asked in total, the sum of the months leads the card
+                  "total": bool(re.search(r"\b(in total|in all|altogether|total|sum|summed|added up|cumulative)\b", (question or "").lower())),
                   "asks": (f"In how many of the {months} whole months from {label(want[0])} to {label(want[-1])} did a modeled {dur}-hour battery at "
                            f"{hub_words} earn {level[0]} USD {fmt(level[1], 0)} per MW of rated power, {STRATEGIES[strat][0]}?{said}" if level else
                            f"What did a modeled {dur}-hour battery at {hub_words} earn per MW of rated power, {STRATEGIES[strat][0]}, in each of the "
@@ -199,6 +201,11 @@ def card(rows, meta, n):
     sub = (f"A modeled {dur}-hour battery at {meta['hub_words']} earned between USD {fmt(n['low_usd_per_mw'], 0)} per MW ({label(n['low_month'])}) and "
            f"USD {fmt(n['high_usd_per_mw'], 0)} per MW ({label(n['high_month'])}) a month from {label(n['first_month'])} to {label(n['last_month'])}, "
            f"{STRATEGIES[strat][0]}: the lowest month was USD {fmt(n['gap_usd_per_mw'], 0)} per MW below the highest")
+    if meta.get("total") and "months_counted" not in n:      # session 23023 (y01): the sum asked for, then the range
+        sub = (f"A modeled {dur}-hour battery at {meta['hub_words']} earned USD {fmt(n['sum_usd_per_mw'], 0)} per MW in total over the "
+               f"{n['months']} months from {label(n['first_month'])} to {label(n['last_month'])}, {STRATEGIES[strat][0]}; the lowest month was USD "
+               f"{fmt(n['low_usd_per_mw'], 0)} per MW ({label(n['low_month'])}) and the highest USD {fmt(n['high_usd_per_mw'], 0)} "
+               f"({label(n['high_month'])})")
     if "months_counted" in n:      # session 23019: the count first, with the months it counts when they are few
         lv, way = n["level_usd_per_mw"], rs[0]["way"]
         hit = {"above": lambda x: x > lv, "below": lambda x: x < lv, "at or above": lambda x: x >= lv, "at or below": lambda x: x <= lv}[way]
