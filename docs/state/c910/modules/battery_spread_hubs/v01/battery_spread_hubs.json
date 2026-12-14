@@ -1,0 +1,886 @@
+{
+ "id": "battery_spread_hubs",
+ "card_id": "battery_spread_hubs",
+ "kind": "visual",
+ "params": {
+  "question": "Over the last twelve months, which ERCOT hub had the widest average daily gap between its four dearest and its four cheapest real-time hours, and how wide was it?"
+ },
+ "inputs_words": {
+  "question": "Over the last twelve months, which ERCOT hub had the widest average daily gap between its four dearest and its four cheapest real-time hours, and how wide was it?"
+ },
+ "numbers": {
+  "hours_each_end": 4,
+  "days": 365,
+  "houston_gap_usd_mwh": 43.4943,
+  "north_gap_usd_mwh": 54.8425,
+  "south_gap_usd_mwh": 47.2934,
+  "west_gap_usd_mwh": 60.847,
+  "widest_hub": "West",
+  "widest_gap_usd_mwh": 60.847,
+  "narrowest_hub": "Houston",
+  "narrowest_gap_usd_mwh": 43.4943,
+  "hubs_apart_usd_mwh": 17.3527,
+  "widest_hub_widest_day": "2026-01-25",
+  "widest_hub_widest_day_gap_usd_mwh": 879.8575
+ },
+ "tables": [
+  "ercot_all_hub_prices_history"
+ ],
+ "computed_at": "2026-12-14T12:14:40Z",
+ "method": "https://github.com/SamuelEnrique/erw/blob/main/docs/methods/research_typed_questions.md",
+ "question": "Over the last twelve months, which ERCOT hub had the widest average daily gap between its four dearest and its four cheapest real-time hours, and how wide was it?",
+ "source_line": "Source: ERCOT, ERW table ercot_all_hub_prices_history, read 2026-12-01.",
+ "footnote": "Rows behind it: ercot_all_hub_prices_history (ERCOT; license public; read 2026-12-01). 48 rows in the CSV. Chain 910 (14 December 2026, the thirty's v01, a storage developer's question). ERCOT's real-time settlement point prices at its four trading hubs (North, Houston, South, West; ercot_all_hub_prices_history, market ercot_rtm, each 15-minute interval, USD per MWh). For each hub and each day on ERCOT's own clock (Central prevailing time): an hour's price is the plain mean of the 15-minute intervals held in it; the day's gap is the mean of its N dearest hours less the mean of its N cheapest (N from the question, one to eight; four when it names none); the hub's figure is the plain mean of the daily gaps. The period is a calendar year named, or the twelve whole months to the latest whole month held. A period is answered only when it is over and every hub holds at least 99 percent of its 15-minute intervals; a day counts only when every hub holds at least 23 of its hours, so that the four hubs are compared over the same days. The hub average (HB_HUBAVG) and the bus average are not hubs a project sits at and are not ranked. The gap is a spread of prices, not what a battery earned: it takes the dearest and cheapest hours as known, and leaves out round-trip losses, the limit of one cycle, charging that does not fit the day, ancillary services and any node's difference from its hub.",
+ "csv_header": [
+  "Energy Research Warehouse (ERW): Research, THE DAILY PRICE GAP AT ERCOT'S HUBS, DEAREST HOURS AGAINST CHEAPEST",
+  "The question as typed: Over the last twelve months, which ERCOT hub had the widest average daily gap between its four dearest and its four cheapest real-time hours, and how wide was it?",
+  "Computed 2026-12-14T12:14:40Z by warehouse/analysis/research/q_battery_spread_hubs.py; method /data/methods/research_typed_questions on the ERW site",
+  "Table ercot_all_hub_prices_history: publisher ERCOT; license public; read 2026-12-01",
+  "Each row names its table and the day its figures were read (the retrieved_at of the rows behind it)."
+ ],
+ "csv_sha256": "e3efadf8907928f9fc270b70ae62613aece43ff1fb33328c19a021f213e0b8d0",
+ "title": "THE DAILY PRICE GAP AT ERCOT'S HUBS, DEAREST HOURS AGAINST CHEAPEST",
+ "subtitle": "In the twelve months from 2025-12 to 2026-11, the average daily gap between the 4 dearest and the 4 cheapest real-time hours was widest at ERCOT's West hub, USD 60.85 per MWh, and narrowest at Houston, USD 43.49",
+ "why": "By hub, USD per MWh: West 60.85; North 54.84; South 47.29; Houston 43.49. The hubs are USD 17.35 apart. Counted over 365 of the period's 365 days, those on which every hub holds at least 23 hours. The widest single day at West was 2026-01-25, USD 879.86; a mean of daily gaps is pulled up by a few such days. Each hour's price is the plain mean of its 15-minute real-time settlement prices, on ERCOT's own clock (Central prevailing time). The gap is a spread of prices, not what a battery earned: it takes each day's dearest and cheapest hours as known, and leaves out round-trip losses, the limit of one cycle a day, ancillary services and a node's difference from its hub. The hub average and the bus average are not ranked.",
+ "chart": {
+  "kind": "lines",
+  "x": [
+   "2025-12",
+   "2026-01",
+   "2026-02",
+   "2026-03",
+   "2026-04",
+   "2026-05",
+   "2026-06",
+   "2026-07",
+   "2026-08",
+   "2026-09",
+   "2026-10",
+   "2026-11"
+  ],
+  "x_label": "Month (Central time)",
+  "series": [
+   {
+    "name": "West hub, mean daily gap, USD/MWh",
+    "type": "line",
+    "unit": "USD/MWh",
+    "values": [
+     71.94,
+     125.42,
+     46.72,
+     55.5,
+     80.49,
+     38.65,
+     35.68,
+     35.91,
+     66.05,
+     53.32,
+     60.76,
+     57.85
+    ]
+   },
+   {
+    "name": "North hub, mean daily gap, USD/MWh",
+    "type": "line",
+    "unit": "USD/MWh",
+    "values": [
+     51.5,
+     114.26,
+     44.02,
+     47.18,
+     76.43,
+     33.93,
+     29.07,
+     32.38,
+     64.96,
+     64.7,
+     50.91,
+     47.67
+    ]
+   },
+   {
+    "name": "South hub, mean daily gap, USD/MWh",
+    "type": "line",
+    "unit": "USD/MWh",
+    "values": [
+     61.3,
+     83.15,
+     35.92,
+     44.64,
+     68.29,
+     31.2,
+     26.99,
+     30.53,
+     51.16,
+     43.06,
+     45.48,
+     44.5
+    ]
+   },
+   {
+    "name": "Houston hub, mean daily gap, USD/MWh",
+    "type": "line",
+    "unit": "USD/MWh",
+    "values": [
+     34.08,
+     67.66,
+     35.64,
+     45.93,
+     67.72,
+     31.65,
+     28.28,
+     29.46,
+     54.21,
+     47.38,
+     45.39,
+     33.88
+    ]
+   }
+  ],
+  "y_left_label": "USD per MWh",
+  "decimals": 2
+ },
+ "callouts": [
+  {
+   "label": "Mean daily gap",
+   "before": {
+    "period": "Houston",
+    "text": "USD 43.49"
+   },
+   "after": {
+    "period": "West",
+    "text": "USD 60.85"
+   },
+   "unit": "per MWh"
+  },
+  {
+   "label": "Days counted",
+   "before": {
+    "period": "of the period",
+    "text": "365"
+   },
+   "after": {
+    "period": "counted",
+    "text": "365"
+   },
+   "unit": ""
+  }
+ ],
+ "answers": "At which ERCOT trading hub was the average daily gap between the 4 dearest and the 4 cheapest real-time hours widest, in the twelve months from 2025-12 to 2026-11?",
+ "table_lines": [
+  {
+   "table": "ercot_all_hub_prices_history",
+   "publisher": "ERCOT",
+   "license": "public",
+   "read": "2026-12-01"
+  }
+ ],
+ "rows": [
+  {
+   "hub": "Houston",
+   "node": "HB_HOUSTON",
+   "month": "2025-12",
+   "hours_each_end": 4,
+   "days": 31,
+   "sum_daily_gap_usd_mwh": 1056.335,
+   "widest_day": "2025-12-08",
+   "widest_day_gap_usd_mwh": 71.425625,
+   "table": "ercot_all_hub_prices_history",
+   "market": "ercot_rtm",
+   "read": "2026-09-26T00:32:17Z"
+  },
+  {
+   "hub": "Houston",
+   "node": "HB_HOUSTON",
+   "month": "2026-01",
+   "hours_each_end": 4,
+   "days": 31,
+   "sum_daily_gap_usd_mwh": 2097.6075,
+   "widest_day": "2026-01-28",
+   "widest_day_gap_usd_mwh": 481.688125,
+   "table": "ercot_all_hub_prices_history",
+   "market": "ercot_rtm",
+   "read": "2026-09-26T00:36:19Z"
+  },
+  {
+   "hub": "Houston",
+   "node": "HB_HOUSTON",
+   "month": "2026-02",
+   "hours_each_end": 4,
+   "days": 28,
+   "sum_daily_gap_usd_mwh": 997.9475,
+   "widest_day": "2026-02-01",
+   "widest_day_gap_usd_mwh": 163.8575,
+   "table": "ercot_all_hub_prices_history",
+   "market": "ercot_rtm",
+   "read": "2026-09-26T00:36:19Z"
+  },
+  {
+   "hub": "Houston",
+   "node": "HB_HOUSTON",
+   "month": "2026-03",
+   "hours_each_end": 4,
+   "days": 31,
+   "sum_daily_gap_usd_mwh": 1423.73,
+   "widest_day": "2026-03-23",
+   "widest_day_gap_usd_mwh": 406.15125,
+   "table": "ercot_all_hub_prices_history",
+   "market": "ercot_rtm",
+   "read": "2026-09-26T00:36:19Z"
+  },
+  {
+   "hub": "Houston",
+   "node": "HB_HOUSTON",
+   "month": "2026-04",
+   "hours_each_end": 4,
+   "days": 30,
+   "sum_daily_gap_usd_mwh": 2031.7,
+   "widest_day": "2026-04-27",
+   "widest_day_gap_usd_mwh": 413.3675,
+   "table": "ercot_all_hub_prices_history",
+   "market": "ercot_rtm",
+   "read": "2026-09-26T00:36:19Z"
+  },
+  {
+   "hub": "Houston",
+   "node": "HB_HOUSTON",
+   "month": "2026-05",
+   "hours_each_end": 4,
+   "days": 31,
+   "sum_daily_gap_usd_mwh": 981.014375,
+   "widest_day": "2026-05-26",
+   "widest_day_gap_usd_mwh": 117.470625,
+   "table": "ercot_all_hub_prices_history",
+   "market": "ercot_rtm",
+   "read": "2026-09-26T00:36:19Z"
+  },
+  {
+   "hub": "Houston",
+   "node": "HB_HOUSTON",
+   "month": "2026-06",
+   "hours_each_end": 4,
+   "days": 30,
+   "sum_daily_gap_usd_mwh": 848.375625,
+   "widest_day": "2026-06-06",
+   "widest_day_gap_usd_mwh": 93.98875,
+   "table": "ercot_all_hub_prices_history",
+   "market": "ercot_rtm",
+   "read": "2026-09-26T00:36:19Z"
+  },
+  {
+   "hub": "Houston",
+   "node": "HB_HOUSTON",
+   "month": "2026-07",
+   "hours_each_end": 4,
+   "days": 31,
+   "sum_daily_gap_usd_mwh": 913.234375,
+   "widest_day": "2026-07-22",
+   "widest_day_gap_usd_mwh": 145.714375,
+   "table": "ercot_all_hub_prices_history",
+   "market": "ercot_rtm",
+   "read": "2026-09-26T00:36:19Z"
+  },
+  {
+   "hub": "Houston",
+   "node": "HB_HOUSTON",
+   "month": "2026-08",
+   "hours_each_end": 4,
+   "days": 31,
+   "sum_daily_gap_usd_mwh": 1680.44375,
+   "widest_day": "2026-08-26",
+   "widest_day_gap_usd_mwh": 352.099375,
+   "table": "ercot_all_hub_prices_history",
+   "market": "ercot_rtm",
+   "read": "2026-09-26T00:40:07Z"
+  },
+  {
+   "hub": "Houston",
+   "node": "HB_HOUSTON",
+   "month": "2026-09",
+   "hours_each_end": 4,
+   "days": 30,
+   "sum_daily_gap_usd_mwh": 1421.328125,
+   "widest_day": "2026-09-16",
+   "widest_day_gap_usd_mwh": 176.6425,
+   "table": "ercot_all_hub_prices_history",
+   "market": "ercot_rtm",
+   "read": "2026-10-03T14:06:37Z"
+  },
+  {
+   "hub": "Houston",
+   "node": "HB_HOUSTON",
+   "month": "2026-10",
+   "hours_each_end": 4,
+   "days": 31,
+   "sum_daily_gap_usd_mwh": 1407.143125,
+   "widest_day": "2026-10-05",
+   "widest_day_gap_usd_mwh": 173.500625,
+   "table": "ercot_all_hub_prices_history",
+   "market": "ercot_rtm",
+   "read": "2026-11-05T22:42:01Z"
+  },
+  {
+   "hub": "Houston",
+   "node": "HB_HOUSTON",
+   "month": "2026-11",
+   "hours_each_end": 4,
+   "days": 30,
+   "sum_daily_gap_usd_mwh": 1016.5425,
+   "widest_day": "2026-11-02",
+   "widest_day_gap_usd_mwh": 126.6875,
+   "table": "ercot_all_hub_prices_history",
+   "market": "ercot_rtm",
+   "read": "2026-12-01T14:38:44Z"
+  },
+  {
+   "hub": "North",
+   "node": "HB_NORTH",
+   "month": "2025-12",
+   "hours_each_end": 4,
+   "days": 31,
+   "sum_daily_gap_usd_mwh": 1596.551875,
+   "widest_day": "2025-12-14",
+   "widest_day_gap_usd_mwh": 212.74875,
+   "table": "ercot_all_hub_prices_history",
+   "market": "ercot_rtm",
+   "read": "2026-09-26T00:32:17Z"
+  },
+  {
+   "hub": "North",
+   "node": "HB_NORTH",
+   "month": "2026-01",
+   "hours_each_end": 4,
+   "days": 31,
+   "sum_daily_gap_usd_mwh": 3542.18625,
+   "widest_day": "2026-01-25",
+   "widest_day_gap_usd_mwh": 881.90375,
+   "table": "ercot_all_hub_prices_history",
+   "market": "ercot_rtm",
+   "read": "2026-09-26T00:36:19Z"
+  },
+  {
+   "hub": "North",
+   "node": "HB_NORTH",
+   "month": "2026-02",
+   "hours_each_end": 4,
+   "days": 28,
+   "sum_daily_gap_usd_mwh": 1232.47375,
+   "widest_day": "2026-02-01",
+   "widest_day_gap_usd_mwh": 228.050625,
+   "table": "ercot_all_hub_prices_history",
+   "market": "ercot_rtm",
+   "read": "2026-09-26T00:36:19Z"
+  },
+  {
+   "hub": "North",
+   "node": "HB_NORTH",
+   "month": "2026-03",
+   "hours_each_end": 4,
+   "days": 31,
+   "sum_daily_gap_usd_mwh": 1462.694375,
+   "widest_day": "2026-03-23",
+   "widest_day_gap_usd_mwh": 424.710625,
+   "table": "ercot_all_hub_prices_history",
+   "market": "ercot_rtm",
+   "read": "2026-09-26T00:36:19Z"
+  },
+  {
+   "hub": "North",
+   "node": "HB_NORTH",
+   "month": "2026-04",
+   "hours_each_end": 4,
+   "days": 30,
+   "sum_daily_gap_usd_mwh": 2292.795,
+   "widest_day": "2026-04-27",
+   "widest_day_gap_usd_mwh": 510.595625,
+   "table": "ercot_all_hub_prices_history",
+   "market": "ercot_rtm",
+   "read": "2026-09-26T00:36:19Z"
+  },
+  {
+   "hub": "North",
+   "node": "HB_NORTH",
+   "month": "2026-05",
+   "hours_each_end": 4,
+   "days": 31,
+   "sum_daily_gap_usd_mwh": 1051.9175,
+   "widest_day": "2026-05-26",
+   "widest_day_gap_usd_mwh": 123.225625,
+   "table": "ercot_all_hub_prices_history",
+   "market": "ercot_rtm",
+   "read": "2026-09-26T00:36:19Z"
+  },
+  {
+   "hub": "North",
+   "node": "HB_NORTH",
+   "month": "2026-06",
+   "hours_each_end": 4,
+   "days": 30,
+   "sum_daily_gap_usd_mwh": 872.120625,
+   "widest_day": "2026-06-06",
+   "widest_day_gap_usd_mwh": 102.6925,
+   "table": "ercot_all_hub_prices_history",
+   "market": "ercot_rtm",
+   "read": "2026-09-26T00:36:19Z"
+  },
+  {
+   "hub": "North",
+   "node": "HB_NORTH",
+   "month": "2026-07",
+   "hours_each_end": 4,
+   "days": 31,
+   "sum_daily_gap_usd_mwh": 1003.740625,
+   "widest_day": "2026-07-22",
+   "widest_day_gap_usd_mwh": 143.87,
+   "table": "ercot_all_hub_prices_history",
+   "market": "ercot_rtm",
+   "read": "2026-09-26T00:36:19Z"
+  },
+  {
+   "hub": "North",
+   "node": "HB_NORTH",
+   "month": "2026-08",
+   "hours_each_end": 4,
+   "days": 31,
+   "sum_daily_gap_usd_mwh": 2013.758125,
+   "widest_day": "2026-08-26",
+   "widest_day_gap_usd_mwh": 397.403125,
+   "table": "ercot_all_hub_prices_history",
+   "market": "ercot_rtm",
+   "read": "2026-09-26T00:40:07Z"
+  },
+  {
+   "hub": "North",
+   "node": "HB_NORTH",
+   "month": "2026-09",
+   "hours_each_end": 4,
+   "days": 30,
+   "sum_daily_gap_usd_mwh": 1941.075,
+   "widest_day": "2026-09-16",
+   "widest_day_gap_usd_mwh": 433.7225,
+   "table": "ercot_all_hub_prices_history",
+   "market": "ercot_rtm",
+   "read": "2026-10-03T14:06:37Z"
+  },
+  {
+   "hub": "North",
+   "node": "HB_NORTH",
+   "month": "2026-10",
+   "hours_each_end": 4,
+   "days": 31,
+   "sum_daily_gap_usd_mwh": 1578.05875,
+   "widest_day": "2026-10-07",
+   "widest_day_gap_usd_mwh": 167.549375,
+   "table": "ercot_all_hub_prices_history",
+   "market": "ercot_rtm",
+   "read": "2026-11-05T22:42:01Z"
+  },
+  {
+   "hub": "North",
+   "node": "HB_NORTH",
+   "month": "2026-11",
+   "hours_each_end": 4,
+   "days": 30,
+   "sum_daily_gap_usd_mwh": 1430.133125,
+   "widest_day": "2026-11-11",
+   "widest_day_gap_usd_mwh": 246.195625,
+   "table": "ercot_all_hub_prices_history",
+   "market": "ercot_rtm",
+   "read": "2026-12-01T14:38:44Z"
+  },
+  {
+   "hub": "South",
+   "node": "HB_SOUTH",
+   "month": "2025-12",
+   "hours_each_end": 4,
+   "days": 31,
+   "sum_daily_gap_usd_mwh": 1900.215625,
+   "widest_day": "2025-12-01",
+   "widest_day_gap_usd_mwh": 303.039375,
+   "table": "ercot_all_hub_prices_history",
+   "market": "ercot_rtm",
+   "read": "2026-09-26T00:32:17Z"
+  },
+  {
+   "hub": "South",
+   "node": "HB_SOUTH",
+   "month": "2026-01",
+   "hours_each_end": 4,
+   "days": 31,
+   "sum_daily_gap_usd_mwh": 2577.78875,
+   "widest_day": "2026-01-25",
+   "widest_day_gap_usd_mwh": 585.495625,
+   "table": "ercot_all_hub_prices_history",
+   "market": "ercot_rtm",
+   "read": "2026-09-26T00:36:19Z"
+  },
+  {
+   "hub": "South",
+   "node": "HB_SOUTH",
+   "month": "2026-02",
+   "hours_each_end": 4,
+   "days": 28,
+   "sum_daily_gap_usd_mwh": 1005.664375,
+   "widest_day": "2026-02-01",
+   "widest_day_gap_usd_mwh": 125.50125,
+   "table": "ercot_all_hub_prices_history",
+   "market": "ercot_rtm",
+   "read": "2026-09-26T00:36:19Z"
+  },
+  {
+   "hub": "South",
+   "node": "HB_SOUTH",
+   "month": "2026-03",
+   "hours_each_end": 4,
+   "days": 31,
+   "sum_daily_gap_usd_mwh": 1383.893125,
+   "widest_day": "2026-03-23",
+   "widest_day_gap_usd_mwh": 393.30625,
+   "table": "ercot_all_hub_prices_history",
+   "market": "ercot_rtm",
+   "read": "2026-09-26T00:36:19Z"
+  },
+  {
+   "hub": "South",
+   "node": "HB_SOUTH",
+   "month": "2026-04",
+   "hours_each_end": 4,
+   "days": 30,
+   "sum_daily_gap_usd_mwh": 2048.6875,
+   "widest_day": "2026-04-24",
+   "widest_day_gap_usd_mwh": 423.195,
+   "table": "ercot_all_hub_prices_history",
+   "market": "ercot_rtm",
+   "read": "2026-09-26T00:36:19Z"
+  },
+  {
+   "hub": "South",
+   "node": "HB_SOUTH",
+   "month": "2026-05",
+   "hours_each_end": 4,
+   "days": 31,
+   "sum_daily_gap_usd_mwh": 967.095,
+   "widest_day": "2026-05-26",
+   "widest_day_gap_usd_mwh": 104.050625,
+   "table": "ercot_all_hub_prices_history",
+   "market": "ercot_rtm",
+   "read": "2026-09-26T00:36:19Z"
+  },
+  {
+   "hub": "South",
+   "node": "HB_SOUTH",
+   "month": "2026-06",
+   "hours_each_end": 4,
+   "days": 30,
+   "sum_daily_gap_usd_mwh": 809.604375,
+   "widest_day": "2026-06-06",
+   "widest_day_gap_usd_mwh": 94.100625,
+   "table": "ercot_all_hub_prices_history",
+   "market": "ercot_rtm",
+   "read": "2026-09-26T00:36:19Z"
+  },
+  {
+   "hub": "South",
+   "node": "HB_SOUTH",
+   "month": "2026-07",
+   "hours_each_end": 4,
+   "days": 31,
+   "sum_daily_gap_usd_mwh": 946.525,
+   "widest_day": "2026-07-22",
+   "widest_day_gap_usd_mwh": 145.841875,
+   "table": "ercot_all_hub_prices_history",
+   "market": "ercot_rtm",
+   "read": "2026-09-26T00:36:19Z"
+  },
+  {
+   "hub": "South",
+   "node": "HB_SOUTH",
+   "month": "2026-08",
+   "hours_each_end": 4,
+   "days": 31,
+   "sum_daily_gap_usd_mwh": 1585.98875,
+   "widest_day": "2026-08-26",
+   "widest_day_gap_usd_mwh": 337.52,
+   "table": "ercot_all_hub_prices_history",
+   "market": "ercot_rtm",
+   "read": "2026-09-26T00:40:07Z"
+  },
+  {
+   "hub": "South",
+   "node": "HB_SOUTH",
+   "month": "2026-09",
+   "hours_each_end": 4,
+   "days": 30,
+   "sum_daily_gap_usd_mwh": 1291.85875,
+   "widest_day": "2026-09-02",
+   "widest_day_gap_usd_mwh": 149.9625,
+   "table": "ercot_all_hub_prices_history",
+   "market": "ercot_rtm",
+   "read": "2026-10-03T14:06:37Z"
+  },
+  {
+   "hub": "South",
+   "node": "HB_SOUTH",
+   "month": "2026-10",
+   "hours_each_end": 4,
+   "days": 31,
+   "sum_daily_gap_usd_mwh": 1409.780625,
+   "widest_day": "2026-10-07",
+   "widest_day_gap_usd_mwh": 153.371875,
+   "table": "ercot_all_hub_prices_history",
+   "market": "ercot_rtm",
+   "read": "2026-11-05T22:42:01Z"
+  },
+  {
+   "hub": "South",
+   "node": "HB_SOUTH",
+   "month": "2026-11",
+   "hours_each_end": 4,
+   "days": 30,
+   "sum_daily_gap_usd_mwh": 1334.985,
+   "widest_day": "2026-11-11",
+   "widest_day_gap_usd_mwh": 257.8075,
+   "table": "ercot_all_hub_prices_history",
+   "market": "ercot_rtm",
+   "read": "2026-12-01T14:38:44Z"
+  },
+  {
+   "hub": "West",
+   "node": "HB_WEST",
+   "month": "2025-12",
+   "hours_each_end": 4,
+   "days": 31,
+   "sum_daily_gap_usd_mwh": 2230.089375,
+   "widest_day": "2025-12-14",
+   "widest_day_gap_usd_mwh": 292.5175,
+   "table": "ercot_all_hub_prices_history",
+   "market": "ercot_rtm",
+   "read": "2026-09-26T00:32:17Z"
+  },
+  {
+   "hub": "West",
+   "node": "HB_WEST",
+   "month": "2026-01",
+   "hours_each_end": 4,
+   "days": 31,
+   "sum_daily_gap_usd_mwh": 3887.94625,
+   "widest_day": "2026-01-25",
+   "widest_day_gap_usd_mwh": 879.8575,
+   "table": "ercot_all_hub_prices_history",
+   "market": "ercot_rtm",
+   "read": "2026-09-26T00:36:19Z"
+  },
+  {
+   "hub": "West",
+   "node": "HB_WEST",
+   "month": "2026-02",
+   "hours_each_end": 4,
+   "days": 28,
+   "sum_daily_gap_usd_mwh": 1308.163125,
+   "widest_day": "2026-02-01",
+   "widest_day_gap_usd_mwh": 208.434375,
+   "table": "ercot_all_hub_prices_history",
+   "market": "ercot_rtm",
+   "read": "2026-09-26T00:36:19Z"
+  },
+  {
+   "hub": "West",
+   "node": "HB_WEST",
+   "month": "2026-03",
+   "hours_each_end": 4,
+   "days": 31,
+   "sum_daily_gap_usd_mwh": 1720.471875,
+   "widest_day": "2026-03-23",
+   "widest_day_gap_usd_mwh": 432.01875,
+   "table": "ercot_all_hub_prices_history",
+   "market": "ercot_rtm",
+   "read": "2026-09-26T00:36:19Z"
+  },
+  {
+   "hub": "West",
+   "node": "HB_WEST",
+   "month": "2026-04",
+   "hours_each_end": 4,
+   "days": 30,
+   "sum_daily_gap_usd_mwh": 2414.68625,
+   "widest_day": "2026-04-27",
+   "widest_day_gap_usd_mwh": 506.414375,
+   "table": "ercot_all_hub_prices_history",
+   "market": "ercot_rtm",
+   "read": "2026-09-26T00:36:19Z"
+  },
+  {
+   "hub": "West",
+   "node": "HB_WEST",
+   "month": "2026-05",
+   "hours_each_end": 4,
+   "days": 31,
+   "sum_daily_gap_usd_mwh": 1198.149375,
+   "widest_day": "2026-05-02",
+   "widest_day_gap_usd_mwh": 135.46,
+   "table": "ercot_all_hub_prices_history",
+   "market": "ercot_rtm",
+   "read": "2026-09-26T00:36:19Z"
+  },
+  {
+   "hub": "West",
+   "node": "HB_WEST",
+   "month": "2026-06",
+   "hours_each_end": 4,
+   "days": 30,
+   "sum_daily_gap_usd_mwh": 1070.35875,
+   "widest_day": "2026-06-06",
+   "widest_day_gap_usd_mwh": 104.780625,
+   "table": "ercot_all_hub_prices_history",
+   "market": "ercot_rtm",
+   "read": "2026-09-26T00:36:19Z"
+  },
+  {
+   "hub": "West",
+   "node": "HB_WEST",
+   "month": "2026-07",
+   "hours_each_end": 4,
+   "days": 31,
+   "sum_daily_gap_usd_mwh": 1113.09125,
+   "widest_day": "2026-07-22",
+   "widest_day_gap_usd_mwh": 156.174375,
+   "table": "ercot_all_hub_prices_history",
+   "market": "ercot_rtm",
+   "read": "2026-09-26T00:36:19Z"
+  },
+  {
+   "hub": "West",
+   "node": "HB_WEST",
+   "month": "2026-08",
+   "hours_each_end": 4,
+   "days": 31,
+   "sum_daily_gap_usd_mwh": 2047.53375,
+   "widest_day": "2026-08-26",
+   "widest_day_gap_usd_mwh": 450.15625,
+   "table": "ercot_all_hub_prices_history",
+   "market": "ercot_rtm",
+   "read": "2026-09-26T00:40:07Z"
+  },
+  {
+   "hub": "West",
+   "node": "HB_WEST",
+   "month": "2026-09",
+   "hours_each_end": 4,
+   "days": 30,
+   "sum_daily_gap_usd_mwh": 1599.53625,
+   "widest_day": "2026-09-02",
+   "widest_day_gap_usd_mwh": 185.62375,
+   "table": "ercot_all_hub_prices_history",
+   "market": "ercot_rtm",
+   "read": "2026-10-03T14:06:37Z"
+  },
+  {
+   "hub": "West",
+   "node": "HB_WEST",
+   "month": "2026-10",
+   "hours_each_end": 4,
+   "days": 31,
+   "sum_daily_gap_usd_mwh": 1883.5,
+   "widest_day": "2026-10-08",
+   "widest_day_gap_usd_mwh": 210.8325,
+   "table": "ercot_all_hub_prices_history",
+   "market": "ercot_rtm",
+   "read": "2026-11-05T22:42:01Z"
+  },
+  {
+   "hub": "West",
+   "node": "HB_WEST",
+   "month": "2026-11",
+   "hours_each_end": 4,
+   "days": 30,
+   "sum_daily_gap_usd_mwh": 1735.625,
+   "widest_day": "2026-11-11",
+   "widest_day_gap_usd_mwh": 310.678125,
+   "table": "ercot_all_hub_prices_history",
+   "market": "ercot_rtm",
+   "read": "2026-12-01T14:38:44Z"
+  }
+ ],
+ "rows_count": 48,
+ "csv_name": "erw_2026_research_battery_spread_hubs.csv",
+ "csv_text": "# Energy Research Warehouse (ERW): Research, THE DAILY PRICE GAP AT ERCOT'S HUBS, DEAREST HOURS AGAINST CHEAPEST\n# The question as typed: Over the last twelve months, which ERCOT hub had the widest average daily gap between its four dearest and its four cheapest real-time hours, and how wide was it?\n# Computed 2026-12-14T12:14:40Z by warehouse/analysis/research/q_battery_spread_hubs.py; method /data/methods/research_typed_questions on the ERW site\n# Table ercot_all_hub_prices_history: publisher ERCOT; license public; read 2026-12-01\n# Each row names its table and the day its figures were read (the retrieved_at of the rows behind it).\nhub,node,month,hours_each_end,days,sum_daily_gap_usd_mwh,widest_day,widest_day_gap_usd_mwh,table,market,read\nHouston,HB_HOUSTON,2025-12,4,31,1056.335,2025-12-08,71.425625,ercot_all_hub_prices_history,ercot_rtm,2026-09-26T00:32:17Z\nHouston,HB_HOUSTON,2026-01,4,31,2097.6075,2026-01-28,481.688125,ercot_all_hub_prices_history,ercot_rtm,2026-09-26T00:36:19Z\nHouston,HB_HOUSTON,2026-02,4,28,997.9475,2026-02-01,163.8575,ercot_all_hub_prices_history,ercot_rtm,2026-09-26T00:36:19Z\nHouston,HB_HOUSTON,2026-03,4,31,1423.73,2026-03-23,406.15125,ercot_all_hub_prices_history,ercot_rtm,2026-09-26T00:36:19Z\nHouston,HB_HOUSTON,2026-04,4,30,2031.7,2026-04-27,413.3675,ercot_all_hub_prices_history,ercot_rtm,2026-09-26T00:36:19Z\nHouston,HB_HOUSTON,2026-05,4,31,981.014375,2026-05-26,117.470625,ercot_all_hub_prices_history,ercot_rtm,2026-09-26T00:36:19Z\nHouston,HB_HOUSTON,2026-06,4,30,848.375625,2026-06-06,93.98875,ercot_all_hub_prices_history,ercot_rtm,2026-09-26T00:36:19Z\nHouston,HB_HOUSTON,2026-07,4,31,913.234375,2026-07-22,145.714375,ercot_all_hub_prices_history,ercot_rtm,2026-09-26T00:36:19Z\nHouston,HB_HOUSTON,2026-08,4,31,1680.44375,2026-08-26,352.099375,ercot_all_hub_prices_history,ercot_rtm,2026-09-26T00:40:07Z\nHouston,HB_HOUSTON,2026-09,4,30,1421.328125,2026-09-16,176.6425,ercot_all_hub_prices_history,ercot_rtm,2026-10-03T14:06:37Z\nHouston,HB_HOUSTON,2026-10,4,31,1407.143125,2026-10-05,173.500625,ercot_all_hub_prices_history,ercot_rtm,2026-11-05T22:42:01Z\nHouston,HB_HOUSTON,2026-11,4,30,1016.5425,2026-11-02,126.6875,ercot_all_hub_prices_history,ercot_rtm,2026-12-01T14:38:44Z\nNorth,HB_NORTH,2025-12,4,31,1596.551875,2025-12-14,212.74875,ercot_all_hub_prices_history,ercot_rtm,2026-09-26T00:32:17Z\nNorth,HB_NORTH,2026-01,4,31,3542.18625,2026-01-25,881.90375,ercot_all_hub_prices_history,ercot_rtm,2026-09-26T00:36:19Z\nNorth,HB_NORTH,2026-02,4,28,1232.47375,2026-02-01,228.050625,ercot_all_hub_prices_history,ercot_rtm,2026-09-26T00:36:19Z\nNorth,HB_NORTH,2026-03,4,31,1462.694375,2026-03-23,424.710625,ercot_all_hub_prices_history,ercot_rtm,2026-09-26T00:36:19Z\nNorth,HB_NORTH,2026-04,4,30,2292.795,2026-04-27,510.595625,ercot_all_hub_prices_history,ercot_rtm,2026-09-26T00:36:19Z\nNorth,HB_NORTH,2026-05,4,31,1051.9175,2026-05-26,123.225625,ercot_all_hub_prices_history,ercot_rtm,2026-09-26T00:36:19Z\nNorth,HB_NORTH,2026-06,4,30,872.120625,2026-06-06,102.6925,ercot_all_hub_prices_history,ercot_rtm,2026-09-26T00:36:19Z\nNorth,HB_NORTH,2026-07,4,31,1003.740625,2026-07-22,143.87,ercot_all_hub_prices_history,ercot_rtm,2026-09-26T00:36:19Z\nNorth,HB_NORTH,2026-08,4,31,2013.758125,2026-08-26,397.403125,ercot_all_hub_prices_history,ercot_rtm,2026-09-26T00:40:07Z\nNorth,HB_NORTH,2026-09,4,30,1941.075,2026-09-16,433.7225,ercot_all_hub_prices_history,ercot_rtm,2026-10-03T14:06:37Z\nNorth,HB_NORTH,2026-10,4,31,1578.05875,2026-10-07,167.549375,ercot_all_hub_prices_history,ercot_rtm,2026-11-05T22:42:01Z\nNorth,HB_NORTH,2026-11,4,30,1430.133125,2026-11-11,246.195625,ercot_all_hub_prices_history,ercot_rtm,2026-12-01T14:38:44Z\nSouth,HB_SOUTH,2025-12,4,31,1900.215625,2025-12-01,303.039375,ercot_all_hub_prices_history,ercot_rtm,2026-09-26T00:32:17Z\nSouth,HB_SOUTH,2026-01,4,31,2577.78875,2026-01-25,585.495625,ercot_all_hub_prices_history,ercot_rtm,2026-09-26T00:36:19Z\nSouth,HB_SOUTH,2026-02,4,28,1005.664375,2026-02-01,125.50125,ercot_all_hub_prices_history,ercot_rtm,2026-09-26T00:36:19Z\nSouth,HB_SOUTH,2026-03,4,31,1383.893125,2026-03-23,393.30625,ercot_all_hub_prices_history,ercot_rtm,2026-09-26T00:36:19Z\nSouth,HB_SOUTH,2026-04,4,30,2048.6875,2026-04-24,423.195,ercot_all_hub_prices_history,ercot_rtm,2026-09-26T00:36:19Z\nSouth,HB_SOUTH,2026-05,4,31,967.095,2026-05-26,104.050625,ercot_all_hub_prices_history,ercot_rtm,2026-09-26T00:36:19Z\nSouth,HB_SOUTH,2026-06,4,30,809.604375,2026-06-06,94.100625,ercot_all_hub_prices_history,ercot_rtm,2026-09-26T00:36:19Z\nSouth,HB_SOUTH,2026-07,4,31,946.525,2026-07-22,145.841875,ercot_all_hub_prices_history,ercot_rtm,2026-09-26T00:36:19Z\nSouth,HB_SOUTH,2026-08,4,31,1585.98875,2026-08-26,337.52,ercot_all_hub_prices_history,ercot_rtm,2026-09-26T00:40:07Z\nSouth,HB_SOUTH,2026-09,4,30,1291.85875,2026-09-02,149.9625,ercot_all_hub_prices_history,ercot_rtm,2026-10-03T14:06:37Z\nSouth,HB_SOUTH,2026-10,4,31,1409.780625,2026-10-07,153.371875,ercot_all_hub_prices_history,ercot_rtm,2026-11-05T22:42:01Z\nSouth,HB_SOUTH,2026-11,4,30,1334.985,2026-11-11,257.8075,ercot_all_hub_prices_history,ercot_rtm,2026-12-01T14:38:44Z\nWest,HB_WEST,2025-12,4,31,2230.089375,2025-12-14,292.5175,ercot_all_hub_prices_history,ercot_rtm,2026-09-26T00:32:17Z\nWest,HB_WEST,2026-01,4,31,3887.94625,2026-01-25,879.8575,ercot_all_hub_prices_history,ercot_rtm,2026-09-26T00:36:19Z\nWest,HB_WEST,2026-02,4,28,1308.163125,2026-02-01,208.434375,ercot_all_hub_prices_history,ercot_rtm,2026-09-26T00:36:19Z\nWest,HB_WEST,2026-03,4,31,1720.471875,2026-03-23,432.01875,ercot_all_hub_prices_history,ercot_rtm,2026-09-26T00:36:19Z\nWest,HB_WEST,2026-04,4,30,2414.68625,2026-04-27,506.414375,ercot_all_hub_prices_history,ercot_rtm,2026-09-26T00:36:19Z\nWest,HB_WEST,2026-05,4,31,1198.149375,2026-05-02,135.46,ercot_all_hub_prices_history,ercot_rtm,2026-09-26T00:36:19Z\nWest,HB_WEST,2026-06,4,30,1070.35875,2026-06-06,104.780625,ercot_all_hub_prices_history,ercot_rtm,2026-09-26T00:36:19Z\nWest,HB_WEST,2026-07,4,31,1113.09125,2026-07-22,156.174375,ercot_all_hub_prices_history,ercot_rtm,2026-09-26T00:36:19Z\nWest,HB_WEST,2026-08,4,31,2047.53375,2026-08-26,450.15625,ercot_all_hub_prices_history,ercot_rtm,2026-09-26T00:40:07Z\nWest,HB_WEST,2026-09,4,30,1599.53625,2026-09-02,185.62375,ercot_all_hub_prices_history,ercot_rtm,2026-10-03T14:06:37Z\nWest,HB_WEST,2026-10,4,31,1883.5,2026-10-08,210.8325,ercot_all_hub_prices_history,ercot_rtm,2026-11-05T22:42:01Z\nWest,HB_WEST,2026-11,4,30,1735.625,2026-11-11,310.678125,ercot_all_hub_prices_history,ercot_rtm,2026-12-01T14:38:44Z\n",
+ "downloads": {
+  "csv": "erw_2026_research_battery_spread_hubs.csv",
+  "python": "battery_spread_hubs.py",
+  "stata": "battery_spread_hubs.do"
+ },
+ "python_file": "\"\"\"Reproduces the card's numbers from its CSV (ERW Research, battery_spread_hubs). Python 3, pandas.\"\"\"\nimport sys\nimport pandas as pd\n\npath = sys.argv[1] if len(sys.argv) > 1 else \"erw_2026_research_battery_spread_hubs.csv\"\nskip = sum(1 for line in open(path, encoding=\"utf-8\") if line.startswith(\"#\"))\nd = pd.read_csv(path, skiprows=skip)\ng = d.groupby(\"hub\").agg(s=(\"sum_daily_gap_usd_mwh\", \"sum\"), days=(\"days\", \"sum\"))\ng[\"gap\"] = g[\"s\"] / g[\"days\"]\nfor hub, r in g.iterrows():\n    print(\"%s_gap_usd_mwh=%.4f\" % (hub.lower(), r[\"gap\"]))\nprint(\"days=%d\" % int(g[\"days\"].iloc[0]))\nprint(\"widest_hub=%s\" % g[\"gap\"].idxmax())\nprint(\"widest_gap_usd_mwh=%.4f\" % g[\"gap\"].max())\nprint(\"narrowest_hub=%s\" % g[\"gap\"].idxmin())\nprint(\"narrowest_gap_usd_mwh=%.4f\" % g[\"gap\"].min())\nprint(\"hubs_apart_usd_mwh=%.4f\" % (g[\"gap\"].max() - g[\"gap\"].min()))\nprint(\"widest_hub_widest_day_gap_usd_mwh=%.4f\" % d[d[\"hub\"] == g[\"gap\"].idxmax()][\"widest_day_gap_usd_mwh\"].max())\n",
+ "do_file": "* ERW Research, battery_spread_hubs: reproduces the card's numbers from its CSV\n\nclear all\n\nimport delimited \"erw_2026_research_battery_spread_hubs.csv\", varnames(6) rowrange(7) stringcols(_all) clear\n\ndestring days sum_daily_gap_usd_mwh widest_day_gap_usd_mwh, replace force\n\ncollapse (sum) s = sum_daily_gap_usd_mwh days (max) widest = widest_day_gap_usd_mwh, by(hub)\n\ngen double gap = s / days\n\nsort gap\n\nformat gap %12.4f\n\nlist hub gap days widest, noobs\n\ndisplay \"days=\" days[1]\n\ndisplay \"narrowest_hub=\" hub[1]\n\ndisplay \"narrowest_gap_usd_mwh=\" %12.4f gap[1]\n\ndisplay \"widest_hub=\" hub[_N]\n\ndisplay \"widest_gap_usd_mwh=\" %12.4f gap[_N]\n\ndisplay \"hubs_apart_usd_mwh=\" %12.4f gap[_N] - gap[1]\n\ndisplay \"widest_hub_widest_day_gap_usd_mwh=\" %12.4f widest[_N]\n",
+ "reproduced": {
+  "python": [
+   {
+    "key": "houston_gap_usd_mwh",
+    "card": 43.4943,
+    "file": "43.4943",
+    "matched": true
+   },
+   {
+    "key": "north_gap_usd_mwh",
+    "card": 54.8425,
+    "file": "54.8425",
+    "matched": true
+   },
+   {
+    "key": "south_gap_usd_mwh",
+    "card": 47.2934,
+    "file": "47.2934",
+    "matched": true
+   },
+   {
+    "key": "west_gap_usd_mwh",
+    "card": 60.847,
+    "file": "60.8470",
+    "matched": true
+   },
+   {
+    "key": "days",
+    "card": 365,
+    "file": "365",
+    "matched": true
+   },
+   {
+    "key": "widest_hub",
+    "card": "West",
+    "file": "West",
+    "matched": true
+   },
+   {
+    "key": "widest_gap_usd_mwh",
+    "card": 60.847,
+    "file": "60.8470",
+    "matched": true
+   },
+   {
+    "key": "narrowest_hub",
+    "card": "Houston",
+    "file": "Houston",
+    "matched": true
+   },
+   {
+    "key": "narrowest_gap_usd_mwh",
+    "card": 43.4943,
+    "file": "43.4943",
+    "matched": true
+   },
+   {
+    "key": "hubs_apart_usd_mwh",
+    "card": 17.3527,
+    "file": "17.3527",
+    "matched": true
+   },
+   {
+    "key": "widest_hub_widest_day_gap_usd_mwh",
+    "card": 879.8575,
+    "file": "879.8575",
+    "matched": true
+   }
+  ],
+  "python_all_matched": true,
+  "stata": "not run here (no Stata on this machine)"
+ }
+}

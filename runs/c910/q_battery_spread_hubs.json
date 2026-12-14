@@ -1,0 +1,13 @@
+[
+ {"key": "v01", "question": "Over the last twelve months, which ERCOT hub had the widest average daily gap between its four dearest and its four cheapest real-time hours, and how wide was it?"},
+ {"key": "w2", "question": "Which ERCOT hub had the widest spread between its four most expensive and four least expensive real-time hours of the day, on average over the last twelve months?"},
+ {"key": "w3", "question": "At which Texas trading hub was the daily gap between the 4 dearest and 4 cheapest real-time hours widest over the last twelve months?"},
+ {"key": "y25", "question": "In 2025, which ERCOT hub had the widest average daily gap between its two dearest and its two cheapest real-time hours?"},
+ {"key": "r1", "question": "Which NYISO hub had the widest average daily gap between its four dearest and its four cheapest real-time hours?"},
+ {"key": "r2", "question": "Which ERCOT hub will have the widest daily gap between its dearest and cheapest hours next year?"},
+ {"key": "r3", "question": "In 2026, which ERCOT hub had the widest average daily gap between its four dearest and its four cheapest real-time hours?"},
+ {"key": "r4", "question": "Which ERCOT hub had the widest average daily gap between its four dearest and its four cheapest day-ahead hours over the last twelve months?"},
+ {"key": "r5", "question": "Which CAISO hub had the widest gap between its four dearest and four cheapest real-time hours over the last twelve months?"},
+ {"key": "keep1", "question": "What was the mean day-ahead and real-time price at ERCOT's North hub in 2025, and the gap between them?"},
+ {"key": "keep2", "question": "In which hours of the year does a 2 hour battery in Texas earn half of its revenue?"}
+]

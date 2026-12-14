@@ -1,0 +1,205 @@
+"""Research answer: at which ERCOT trading hub the daily gap between the dearest and the cheapest real-time hours was widest.
+
+Chain 910 (14 December 2026, the thirty's v01, a storage developer's question). ERCOT's real-time settlement point prices
+at its four trading hubs (North, Houston, South, West; ercot_all_hub_prices_history, market ercot_rtm, each 15-minute
+interval, USD per MWh). For each hub and each day on ERCOT's own clock (Central prevailing time): an hour's price is the
+plain mean of the 15-minute intervals held in it; the day's gap is the mean of its N dearest hours less the mean of its N
+cheapest (N from the question, one to eight; four when it names none); the hub's figure is the plain mean of the daily
+gaps. The period is a calendar year named, or the twelve whole months to the latest whole month held. A period is
+answered only when it is over and every hub holds at least 99 percent of its 15-minute intervals; a day counts only when
+every hub holds at least 23 of its hours, so that the four hubs are compared over the same days. The hub average
+(HB_HUBAVG) and the bus average are not hubs a project sits at and are not ranked. The gap is a spread of prices, not
+what a battery earned: it takes the dearest and cheapest hours as known, and leaves out round-trip losses, the limit of
+one cycle, charging that does not fit the day, ancillary services and any node's difference from its hub.
+"""
+
+import os
+import re
+
+import pandas as pd
+
+from research_common import NoData, callout, do_file, fmt, read_table, table_line
+
+NAME = "battery_spread_hubs"
+TITLE = "THE DAILY PRICE GAP AT ERCOT'S HUBS, DEAREST HOURS AGAINST CHEAPEST"
+ASKS = ("At which ERCOT trading hub (North, Houston, South or West) was the average daily gap between the dearest and the cheapest real-time hours "
+        "widest, over a year named or the last twelve whole months, and how wide was it?")
+EXAMPLE = "Over the last twelve months, which ERCOT hub had the widest average daily gap between its four dearest and its four cheapest real-time hours?"
+# four groups, one more than the hub price answer (ERCOT, hub, price), which gives means and not a daily gap
+MATCH = [("ercot", "texas"), ("hub",), ("gap", "spread", "difference", "apart"),
+         ("dearest", "cheapest", "most expensive", "least expensive", "highest hours", "lowest hours", "top hours", "bottom hours", "top and bottom",
+          "highest-priced", "lowest-priced", "highest priced", "lowest priced")]
+AVOID = ("day-ahead", "day ahead", "forecast", "carbon", "premium", "node", "retail", "evening", "midday", "revenue", "earn", "batteries were added")
+PLACES = {"texas", "ercot", "houston"}
+COVERS = {"price"}
+TAKES_QUESTION = True
+ANY_YEAR = True
+TABLES = ["ercot_all_hub_prices_history"]
+HUBS = {"HB_NORTH": "North", "HB_HOUSTON": "Houston", "HB_SOUTH": "South", "HB_WEST": "West"}
+TZ = "America/Chicago"
+CSV_NAME = "erw_2026_research_battery_spread_hubs.csv"
+WORDS = {"one": 1, "two": 2, "three": 3, "four": 4, "five": 5, "six": 6, "seven": 7, "eight": 8}
+
+
+def _n_hours(question):
+    q = (question or "").lower()
+    num = r"(\d|" + "|".join(WORDS) + r")"
+    m = (re.search(num + r"\s+(?:dearest|cheapest|most expensive|least expensive|highest|lowest|top|bottom)", q)
+         or re.search(num + r"[- ]hours?\b(?! of)", q))
+    if not m:
+        return 4, False
+    k = int(m.group(1)) if m.group(1).isdigit() else WORDS[m.group(1)]
+    if not 1 <= k <= 8:
+        raise NoData("this answer reads one to eight hours a day at each end")
+    return k, True
+
+
+def compute(in_dir=None, question=None):
+    k, stated = _n_hours(question)
+    years = sorted(set(re.findall(r"\b((?:19|20)\d\d)\b", question or "")))
+    if len(years) > 1:
+        raise NoData("the question names more than one year; this answer reads one year, or the last twelve whole months")
+    now = pd.Timestamp.now(tz=TZ)
+    want_years = [str(int(years[0]) + d) for d in (-1, 0, 1)] if years else [str(now.year - 2), str(now.year - 1), str(now.year), str(now.year + 1)]
+    h = read_table("ercot_all_hub_prices_history", in_dir, usecols=["ts_utc", "value", "market", "node", "year", "retrieved_at"],
+                   keep=lambda c: (c["market"] == "ercot_rtm") & c["node"].isin(list(HUBS)) & c["year"].isin(want_years))
+    if h.empty:
+        raise NoData("no real-time prices of ERCOT's trading hubs are held for the period")
+    h = h.drop_duplicates(["node", "ts_utc"]).copy()
+    t = pd.to_datetime(h["ts_utc"], format="%Y-%m-%dT%H:%M:%SZ", utc=True)
+    h["value"] = h["value"].astype(float)
+    # the hour is floored on the UTC clock and read on the Central one (its offsets are whole hours): November's repeated hour is two hours
+    h["local_hour"] = t.dt.floor("h").dt.tz_convert(TZ)
+    h["month"] = h["local_hour"].dt.strftime("%Y-%m")
+    if years:
+        months = [f"{years[0]}-{m:02d}" for m in range(1, 13)]
+        if int(years[0]) >= now.year:
+            raise NoData(f"{years[0]} is not over; this answer reads a whole year, or the last twelve whole months")
+        words = f"in {years[0]}"
+    else:
+        # the latest whole month every hub holds at 99 percent of its intervals, and the eleven before it
+        cnt = h.groupby(["month", "node"]).size().unstack("node")
+        full = [m for m in sorted(cnt.index) if all(cnt.loc[m].get(n, 0) >= 0.99 * pd.Period(m, "M").days_in_month * 96 for n in HUBS)
+                and pd.Period(m, "M") < pd.Period(now.strftime("%Y-%m"), "M")]
+        if not full:
+            raise NoData("no whole month of real-time prices is held for the four hubs")
+        end = pd.Period(full[-1], "M")
+        months = [str(end - i) for i in range(11, -1, -1)]
+        words = f"in the twelve months from {months[0]} to {months[-1]}"
+    h = h[h["month"].isin(months)]
+    lacking = []
+    for m in months:
+        need = 0.99 * pd.Period(m, "M").days_in_month * 96
+        for node in HUBS:
+            got = int(((h["month"] == m) & (h["node"] == node)).sum())
+            if got < need:
+                lacking.append(f"{HUBS[node]} {m} ({got:,} of {pd.Period(m, 'M').days_in_month * 96:,} intervals)")
+    if lacking:
+        raise NoData(f"the real-time prices {words} are not held at 99 percent for every hub: " + "; ".join(lacking[:6]))
+    hourly = h.groupby(["node", "local_hour"]).agg(price=("value", "mean"), read=("retrieved_at", "max")).reset_index()
+    hourly["day"] = hourly["local_hour"].dt.strftime("%Y-%m-%d")
+    hours_in_day = hourly.groupby(["node", "day"]).size().unstack("node")
+    days = sorted(d for d in hours_in_day.index if all(hours_in_day.loc[d].get(n, 0) >= 23 for n in HUBS))
+    if not days:
+        raise NoData("no day holds 23 hours at every hub")
+    hourly = hourly[hourly["day"].isin(days)]
+    rows = []
+    for node, g in hourly.groupby("node"):
+        g = g.sort_values(["day", "price", "local_hour"])
+        low = g.groupby("day").head(k).groupby("day")["price"].mean()
+        high = g.groupby("day").tail(k).groupby("day")["price"].mean()
+        gap = (high - low).rename("gap").reset_index()
+        gap["month"] = gap["day"].str[:7]
+        read = g.groupby(g["day"].str[:7])["read"].max()
+        for m, x in gap.groupby("month"):
+            rows.append({"hub": HUBS[node], "node": node, "month": m, "hours_each_end": k, "days": int(len(x)), "sum_daily_gap_usd_mwh": round(float(x["gap"].sum()), 6),
+                         "widest_day": x.loc[x["gap"].idxmax(), "day"], "widest_day_gap_usd_mwh": round(float(x["gap"].max()), 6),
+                         "table": TABLES[0], "market": "ercot_rtm", "read": read.loc[m]})
+    asks = (f"At which ERCOT trading hub was the average daily gap between the {k} dearest and the {k} cheapest real-time hours widest, {words}?"
+            + ("" if stated else " (No number of hours was named: four at each end.)"))
+    return rows, {"tables": [table_line(t_, in_dir) for t_ in TABLES], "asks": asks, "words": words, "days": len(days),
+                  "days_period": sum(pd.Period(m, "M").days_in_month for m in months), "k": k}
+
+
+def numbers(rows):
+    hubs = sorted({r["hub"] for r in rows})
+    n = {"hours_each_end": int(rows[0]["hours_each_end"]), "days": sum(int(r["days"]) for r in rows if r["hub"] == hubs[0])}
+    gap = {}
+    for hub in hubs:
+        x = [r for r in rows if r["hub"] == hub]
+        gap[hub] = sum(float(r["sum_daily_gap_usd_mwh"]) for r in x) / sum(int(r["days"]) for r in x)
+        n[f"{hub.lower()}_gap_usd_mwh"] = round(gap[hub], 4)
+    wide, narrow = max(gap, key=gap.get), min(gap, key=gap.get)
+    top = max((r for r in rows if r["hub"] == wide), key=lambda r: float(r["widest_day_gap_usd_mwh"]))
+    n.update({"widest_hub": wide, "widest_gap_usd_mwh": round(gap[wide], 4), "narrowest_hub": narrow, "narrowest_gap_usd_mwh": round(gap[narrow], 4),
+              "hubs_apart_usd_mwh": round(gap[wide] - gap[narrow], 4), "widest_hub_widest_day": top["widest_day"],
+              "widest_hub_widest_day_gap_usd_mwh": round(float(top["widest_day_gap_usd_mwh"]), 4)})
+    return n
+
+
+def card(rows, meta, n):
+    k = n["hours_each_end"]
+    order = sorted({r["hub"] for r in rows}, key=lambda hub: -n[f"{hub.lower()}_gap_usd_mwh"])
+    sub = (f"{meta['words'][0].upper() + meta['words'][1:]}, the average daily gap between the {k} dearest and the {k} cheapest real-time hours was widest at "
+           f"ERCOT's {n['widest_hub']} hub, USD {fmt(n['widest_gap_usd_mwh'], 2)} per MWh, and narrowest at {n['narrowest_hub']}, USD {fmt(n['narrowest_gap_usd_mwh'], 2)}")
+    why = ("By hub, USD per MWh: " + "; ".join(f"{hub} {fmt(n[hub.lower() + '_gap_usd_mwh'], 2)}" for hub in order)
+           + f". The hubs are USD {fmt(n['hubs_apart_usd_mwh'], 2)} apart. Counted over {fmt(n['days'], 0)} of the period's {fmt(meta['days_period'], 0)} days, those on which "
+           f"every hub holds at least 23 hours. The widest single day at {n['widest_hub']} was {n['widest_hub_widest_day']}, USD "
+           f"{fmt(n['widest_hub_widest_day_gap_usd_mwh'], 2)}; a mean of daily gaps is pulled up by a few such days. Each hour's price is the plain mean of its "
+           "15-minute real-time settlement prices, on ERCOT's own clock (Central prevailing time). The gap is a spread of prices, not what a battery earned: "
+           "it takes each day's dearest and cheapest hours as known, and leaves out round-trip losses, the limit of one cycle a day, ancillary services and a "
+           "node's difference from its hub. The hub average and the bus average are not ranked.")
+    months = sorted({r["month"] for r in rows})
+    chart = {"kind": "lines", "x": months, "x_label": "Month (Central time)",
+             "series": [{"name": f"{hub} hub, mean daily gap, USD/MWh", "type": "line", "unit": "USD/MWh",
+                         "values": [round(next(float(r["sum_daily_gap_usd_mwh"]) / int(r["days"]) for r in rows if r["hub"] == hub and r["month"] == m), 2) for m in months]}
+                        for hub in order],
+             "y_left_label": "USD per MWh", "decimals": 2}
+    return {"title": TITLE, "subtitle": sub, "why": why, "chart": chart,
+            "callouts": [callout("Mean daily gap", n["narrowest_hub"], f"USD {fmt(n['narrowest_gap_usd_mwh'], 2)}", n["widest_hub"], f"USD {fmt(n['widest_gap_usd_mwh'], 2)}", "per MWh"),
+                         callout("Days counted", "of the period", fmt(meta["days_period"], 0), "counted", fmt(n["days"], 0), "")]}
+
+
+PY = '''"""Reproduces the card's numbers from its CSV (ERW Research, battery_spread_hubs). Python 3, pandas."""
+import sys
+import pandas as pd
+
+path = sys.argv[1] if len(sys.argv) > 1 else "%s"
+skip = sum(1 for line in open(path, encoding="utf-8") if line.startswith("#"))
+d = pd.read_csv(path, skiprows=skip)
+g = d.groupby("hub").agg(s=("sum_daily_gap_usd_mwh", "sum"), days=("days", "sum"))
+g["gap"] = g["s"] / g["days"]
+for hub, r in g.iterrows():
+    print("%%s_gap_usd_mwh=%%.4f" %% (hub.lower(), r["gap"]))
+print("days=%%d" %% int(g["days"].iloc[0]))
+print("widest_hub=%%s" %% g["gap"].idxmax())
+print("widest_gap_usd_mwh=%%.4f" %% g["gap"].max())
+print("narrowest_hub=%%s" %% g["gap"].idxmin())
+print("narrowest_gap_usd_mwh=%%.4f" %% g["gap"].min())
+print("hubs_apart_usd_mwh=%%.4f" %% (g["gap"].max() - g["gap"].min()))
+print("widest_hub_widest_day_gap_usd_mwh=%%.4f" %% d[d["hub"] == g["gap"].idxmax()]["widest_day_gap_usd_mwh"].max())
+''' % CSV_NAME
+
+
+def stata(nhead):
+    return do_file([
+        "* ERW Research, battery_spread_hubs: reproduces the card's numbers from its CSV",
+        "clear all",
+        f'import delimited "{CSV_NAME}", varnames({nhead + 1}) rowrange({nhead + 2}) stringcols(_all) clear',
+        "destring days sum_daily_gap_usd_mwh widest_day_gap_usd_mwh, replace force",
+        "collapse (sum) s = sum_daily_gap_usd_mwh days (max) widest = widest_day_gap_usd_mwh, by(hub)",
+        "gen double gap = s / days",
+        "sort gap",
+        "format gap %12.4f",
+        "list hub gap days widest, noobs",
+        'display "days=" days[1]',
+        'display "narrowest_hub=" hub[1]',
+        'display "narrowest_gap_usd_mwh=" %12.4f gap[1]',
+        'display "widest_hub=" hub[_N]',
+        'display "widest_gap_usd_mwh=" %12.4f gap[_N]',
+        'display "hubs_apart_usd_mwh=" %12.4f gap[_N] - gap[1]',
+        'display "widest_hub_widest_day_gap_usd_mwh=" %12.4f widest[_N]',
+    ])
+
+
+SOURCE_PATH = os.path.abspath(__file__)
