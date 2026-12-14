@@ -298,5 +298,25 @@ class TryTwo(unittest.TestCase):
         self.assertIn("less than 1% of", " ".join(lines) if isinstance(lines, list) else str(lines))
 
 
+class NicheTwo(unittest.TestCase):
+    """Time to connect, run eced76 read before its readers (14 December)."""
+
+    def setUp(self):
+        self.run = _load("erw_thesis_run", "warehouse", "thesis", "run.py")
+
+    def test_a_later_sentence_giving_the_series_again_is_not_written(self):
+        s = {"points": [["2015-01-01", 63.0], ["2020-01-01", 79.0], ["2024-01-01", 94.0], ["2025-01-01", 110.0]]}
+        t = ("The median time at California ISO was 110 months in 2025, up from 94 months in 2024. It was 79 months in 2020. "
+             "Nationally, the median project built in 2025 took 110 months, compared to 63 months in 2015.")
+        out = self.run.series_again(t, s, lambda *_: None, "test")
+        self.assertNotIn("Nationally", out)
+        self.assertIn("79 months in 2020", out)
+        self.assertIn("110 months in 2025", out)
+
+    def test_a_capital_sentence_about_the_rows_is_not_written(self):
+        out = self.run.no_rows_talk({"text": "The rows hold no public money. Among the private rounds found are a seed round."}, lambda *_: None)
+        self.assertEqual(out["text"], "Among the private rounds found are a seed round.")
+
+
 if __name__ == "__main__":
     unittest.main()

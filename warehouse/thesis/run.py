@@ -2556,6 +2556,32 @@ def scaled_twin(text, s, log, where):
     return " ".join(out)
 
 
+def series_again(text, s, log, where):
+    """Chain 905 (time-to-connect run eced76: "The median time ... at California ISO was 110 months in 2025 ... from 63
+    months in 2015", then "Nationally, the median project built in 2025 took 110 months ..., compared to 63 months in
+    2015", one grid's figures given again as the nation's): a later sentence of a drawn Fact that holds the series'
+    latest value and another of its values says the series again, under whatever name it gives; it is not written."""
+    vals = [float(v) for _, v in s.get("points") or [] if v is not None]
+    if len(vals) < 2:
+        return text
+    latest = vals[-1]
+    out = []
+    for i, sent in enumerate(sentences(text)):
+        nums = []
+        for m in re.finditer(r"(?<![\w.,-])(\d[\d,]*(?:\.\d+)?)(?![\d%])", sent) if i else ():
+            raw = m.group(1).rstrip(",").replace(",", "")
+            if re.fullmatch(r"(?:19|20)\d\d", raw):
+                continue
+            places = len(raw.split(".")[1]) if "." in raw else 0
+            nums.append((float(raw), 0.5 * 10 ** -places + 1e-9))
+        own = lambda v: any(abs(x - v) <= tol for x, tol in nums)      # noqa: E731
+        if nums and own(latest) and any(own(v) for v in vals[:-1] if abs(v - latest) > 1e-9):
+            log(f"    {where}: a later sentence gives the series' own figures again; not written: {sent[:140]!r}")
+            continue
+        out.append(sent)
+    return " ".join(out)
+
+
 def unit_figure_off_series(text, s, log, where):
     """Chain 825 (both readers of run fec0ae: "Of the 9,456 MW approved to energize, ERCOT observed a non-simultaneous
     monthly peak of 5,115 MW in October" under a chart whose values are 8,927 and 3,900): a later sentence of a drawn
@@ -3298,6 +3324,17 @@ def capital_lead(fact, rounds, log):
     return {"text": text, "sources": sorted({i for x in rounds[:4] for i in x["sources"]})}
 
 
+def no_rows_talk(fact, log):
+    """Chain 905 (reader a of storage try 2: "The rows hold no public money" reads as a machine's): a Capital sentence
+    about the table's rows rather than the money is not written; the rows are below it for a reader to see."""
+    text = fact.get("text") or ""
+    kept = [s_ for s_ in sentences(text) if not re.match(r"(?:The|These|Its) (?:Capital )?rows (?:hold|have|show|contain|include) no\b", s_)]
+    if len(kept) < len(sentences(text)):
+        log(f"    capital fact: a sentence about the rows, not the money, is not written: {text[:100]!r}")
+        return dict(fact, text=" ".join(kept))
+    return fact
+
+
 def found_not_largest(fact, log):
     """Chain 825 (both readers of datacenter try 2: "the largest private rounds are Emerald AI's USD 150 million" while
     VoltaGrid raised USD 1 billion in May): the Capital rows are what the run found, not the whole market. "The largest X
@@ -3423,6 +3460,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             said = no_second_figure(said, s, log, f"trend {n} fact")
             said = unit_figure_off_series(said, s, log, f"trend {n} fact")
             said = scaled_twin(said, s, log, f"trend {n} fact")
+            said = series_again(said, s, log, f"trend {n} fact")
         said = re.sub(r"(?<![\d.])\d+% \((\d+(?:\.\d+)?%)\)", r"\1", said)
         said = base_after_percent(said)
         if s:
@@ -4356,7 +4394,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
     report = {"version": REPORT_VERSION, "niche": niche, "stage": stage, "geography": geography, "built": ip.utc_iso(dt.datetime.now(dt.timezone.utc)),
               "sources": [], "scope": scope, "trends": trends,
               "landscape": {"fact": {"text": "", "sources": []}, "rule": "", "companies": []}, "funnel": {"stages": [], "companies": []}, "pipeline": {"companies": []},
-              "capital": {"fact": capital_lead(gone_named(found_not_largest(largest_checked(F(T(w.get("capital", "") or cap["fact"], cap_ids or cap["fact_sources"], "capital fact")), rounds, changed, log), log), log, rounds), rounds, log), "rounds": rounds},
+              "capital": {"fact": capital_lead(gone_named(no_rows_talk(found_not_largest(largest_checked(F(T(w.get("capital", "") or cap["fact"], cap_ids or cap["fact_sources"], "capital fact")), rounds, changed, log), log), log), log, rounds), rounds, log), "rounds": rounds},
               "incumbents": {"fact": named_have_rows(F(T(w.get("incumbents", "") or m2["incumbents"]["fact"], inc_ids or m2["incumbents"]["fact_sources"], "incumbents fact")), players, log), "players": players},
               "risks": risks, "policy": policy, "timing": timing, "open_questions": questions,
               "connector_tabs": {"note": CONNECTOR_NOTE, "columns": CONNECTOR_TABS}}
