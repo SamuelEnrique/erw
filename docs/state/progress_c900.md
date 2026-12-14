@@ -46,6 +46,7 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 - 13:42 Proposed text for the waits note (rows AF10, AF11, AF13 together): runs/c900/large_load_waits_c900_proposed.md, main's note with three sections added (Ontario; ERCOT's held documents; brought current), no runs/ path; the five tests that read the note pass on it (137 passed, 12 skipped; tried in erw-land3, file restored). Found: C905-1 brought 10 tracked .pyc files onto main (first added by window 905 in 221fb6d1b; .gitignore excludes them); untracked on task/c900-land-3 (08db5a980), with a note for window 905 in the landing file.
 - 13:43 Part E: QuÃ©bec read (the minister's 5 MW authorizations): 38 blocks, about 1,700 MW, at 30 September 2026, by year only, with no request or decision date; the access answer's list is pictures. No wait; recorded under leads.
 - 13:45 Part A: [E6] added to section 2, Oncor's LC&I queue (795 requests, about 293 GW from data centers at the end of Q3 2026; 506 and 156 GW on 31 March 2025), stated as one utility's stock, not added to ERCOT's figures; Reproduce names oncor_queue.py read.
+- 13:50 The 22:30 landing prepared: branch task/c900-land-4 in erw-c900c (saved as wip/c900-land4 at a6aabbb30) = Part C (5497c5364) + C910-1, C910-4, C910-5 (6e830f023, dae187457) + C910-2 (wip/c910-notes at b27867b69), with research_typed_questions.md kept at main's text (row AF14: a reviewer opens it; the section names the battery model). Tests: Part C's, every research test and 15210, RESEARCH_GENERAL=off: 267 passed, 1 skipped. Build 0; check-reviewer-links 599 pages, 1,866 links, 0 faults.
 ## To finish (if this window stops before Part C lands)
 
 Part C (`wip/c900-C`, head `5497c5364`, merged with main 6173ffb67 at 13:38 UTC; scv_freeze check exit 0) lands only after 22:30 UTC on 14 December (after
@@ -76,10 +77,15 @@ ercot_storage_dam_awards_monthly changed.
   prove it with `check-reviewer-links.mjs` on a local build, which the method notes need), and `wip/c900-notes2`'s documents since the second landing (among them row AF9's one changed line
   in `docs/methods/curtailment.md`, whose page a reviewer cannot open). Snapshots before and after; 0 differences
   expected on the 29 pages.
-- **After 22:30 UTC (Monday's path, /internal/research):** C910-1 (`wip/c910-research-land` at `ef2af86c6`) then
-  C910-4 (`6e830f023`, on top of it) and C910-2 (`wip/c910-notes`, documents; its section's header asks for after 22:30), with Part C, or Part C alone first. After landing, the row's check on the data
-  machine: `set RESEARCH_GENERAL=off`, `run_twenty.py --questions warehouse/analysis/research/thirty_c910.json`
-  (expected 17 answered, 13 refused).
+- **After 22:30 UTC (Monday's path, /internal/research):** one branch, prepared and checked at 13:50:
+  `task/c900-land-4` in `erw-c900c` (saved as `wip/c900-land4` at `a6aabbb30`): Part C, C910-1, C910-4, C910-5
+  and C910-2, with `docs/methods/research_typed_questions.md` at main's text (row AF14). To land: in `erw-c900c`,
+  `git fetch origin && git merge --no-edit origin/main`, then `scripts/scv_freeze.py check` (exit 0), then rebuild and
+  `check-reviewer-links.mjs --port 4952` if main changed `site/` or `docs/methods/`, then the before snapshot
+  `c900-before-land4`, `git push origin HEAD:task/c900-land-4`, the after snapshot at the merge's Vercel success, and
+  compare (0 differences expected). After landing, on the data machine, row C910-1's check:
+  `set RESEARCH_GENERAL=off`, `run_twenty.py --questions warehouse/analysis/research/thirty_c910.json` (expected 17
+  answered, 13 refused).
 - **Not requested:** C910-3 (waits on Samuel's ruling, question 4 of window 910's review page).
 - **20:30 to 20:50 UTC, before Samuel's 21:00 showing:** walk the deployed site once more in the internal view
   (`node runs/c900/walk_monday.mjs https://erw-flame.vercel.app runs/c900/walk_pre`), load the Grid tab twice, read
