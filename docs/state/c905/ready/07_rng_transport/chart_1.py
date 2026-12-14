@@ -14,6 +14,12 @@ mine = [r for r in rows if r["entity"] == "epa_rfs:d3" and r["variable"] == "rin
 mine = [r for r in mine if r.get("unit", "count") == "count"]
 mine = [r for r in mine if str(r.get("x_projected", "")).lower() != "projected"]      # no projection
 pts = sorted((r["ts_utc"][:10], float(r["value"])) for r in mine if r["value"] not in ("", "NA", "nan"))
+# a month that had not ended when the table was retrieved (its header's Retrieved line) is not drawn
+import re
+top = "\n".join(lines[:head])
+m = re.search(r"[Rr]etrieved[^0-9]*(\d{4})-?(\d{2})", top)
+if m and pts and pts[-1][0][:7] == f"{m.group(1)}-{m.group(2)}":
+    pts = pts[:-1]
 pts = pts[-240:]      # a run draws the latest 240 values
 w = csv.writer(sys.stdout, lineterminator="\n")
 w.writerow(["period", "value"])

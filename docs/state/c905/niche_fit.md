@@ -9,9 +9,9 @@ the latest value.
 
 | # | Niche | Its own question | Series a run can draw | Tables | Latest value | Fit | Notes |
 |---:|---|---|---:|---:|---|---|---|
-| 1 | Merchant battery storage in ERCOT | How much battery storage operates in ERCOT, and what do ERCOT's markets pay it for energy and reserves? | 5 | 3 | 2026-10 | fits | Three tables: the fleet (EIA-860M), what it earned day-ahead (ERCOT's 60-day disclosures, December 2025 to September 2026) and the reserve prices it sells into. Bar line 7 names "a trend or title about batteries or storage": every reader of the six storage tries of 10 December recorded it and did not count it for a storage niche; it stays a risk |
-| 2 | Time to connect new power plants to the grid | How long does a new power plant wait from its interconnection request to operation, and how much capacity enters and leaves the wait? | 4 | 4 | 2025-01 | fits | Berkeley Lab's yearly summaries end with 2025; ERCOT's and CAISO's own queues add MW entered. The writer drew power plants' waits for the datacenter niche, where readers failed them as a neighbour; here they are the niche's own |
-| 3 | Projects that leave the interconnection queue | How many interconnection requests withdraw from the queues each year, and how many reach operation instead? | 4 | 2 | 2025-01 | fits | Two series new on 14 December: Berkeley Lab's withdrawals by year of withdrawal (a third of withdrawn requests carry no date and are in no year) and CAISO's own withdrawals and completions by year (to 2025) |
+| 1 | Merchant battery storage in ERCOT | How much battery storage operates in ERCOT, and what do ERCOT's markets pay it for energy and reserves? | 4 | 3 | 2026-10 | fits | Three tables: the fleet (EIA-860M), what it earned day-ahead (ERCOT's 60-day disclosures, December 2025 to September 2026) and the reserve prices it sells into. Bar line 7 names "a trend or title about batteries or storage": every reader of the six storage tries of 10 December recorded it and did not count it for a storage niche; it stays a risk |
+| 2 | Projects that leave the interconnection queue | How many interconnection requests withdraw from the queues each year, and how many reach operation instead? | 4 | 2 | 2025-01 | fits | Two series new on 14 December: Berkeley Lab's withdrawals by year of withdrawal (a third of withdrawn requests carry no date and are in no year) and CAISO's own withdrawals and completions by year (to 2025) |
+| 3 | Time to connect new power plants to the grid | How long does a new power plant wait from its interconnection request to operation, and how much capacity enters and leaves the wait? | 3 | 3 | 2025-01 | fits | Berkeley Lab's yearly summaries end with 2025; ERCOT's and CAISO's own queues add MW entered. The writer drew power plants' waits for the datacenter niche, where readers failed them as a neighbour; here they are the niche's own |
 | 4 | Curtailed wind and solar power and where the surplus goes | How much wind and solar output do the grids curtail, and what takes up the surplus (batteries charging, exports, flexible load)? | 3 | 2 | 2026-11 | fits | CAISO only: SPP is a held grid, and ERCOT's output below its limits is held from September 2026 (two months, too short). The surplus side is CAISO's batteries charging (September 2025 on); exports are not held as a series |
 | 5 | US LNG export terminals | How much liquefied natural gas do US terminals export, and at what price? | 3 | 2 | 2026-09 | fits | Strong series, but the companies are mostly listed (Cheniere, Venture Global, NextDecade): bar line 3's rounds are few |
 | 6 | Public EV fast charging in the US | How many public fast-charging ports does the US have each year, and how many electric vehicles do they serve? | 3 | 2 | 2025-01 | fits | Yearly to 2025 (DOE AFDC, counted near each December's end): the newest year is a year back |
@@ -29,37 +29,21 @@ the latest value.
 ### 1. Merchant battery storage in ERCOT (fits)
 
 - Drawn: `erw:storage_buildout_monthly|iso:ercot|battery_operating_mw` (2015-01-01 to 2026-10-01): battery storage operating in ERCOT at each month's end, MW (EIA-860M)
-- Drawn: `erw:storage_buildout_monthly|iso:ercot|battery_operating_mwh` (2015-01-01 to 2026-10-01): battery storage operating in ERCOT at each month's end, MWh (EIA-860M)
-- Drawn: `erw:ercot_storage_dam_awards_monthly|ercot:esr_fleet|revenue_total_usd_per_mw` (2025-12-01 to 2026-09-01): what ERCOT's battery fleet was awarded day-ahead, per MW, each month (ERCOT's 60-day disclosures)
-- Drawn: `erw:ercot_storage_dam_awards_monthly|ercot:esr_fleet|revenue_ancillary_usd_per_mw` (2025-12-01 to 2026-09-01): the fleet's day-ahead ancillary service revenue per MW
-- Drawn: `erw:ercot_as_prices_monthly|ercot:ECRS|mcpc_dam_mean` (2023-06-01 to 2026-10-01): ERCOT's day-ahead clearing prices for reserve capacity, the services batteries sell, by month
+- Drawn: `erw:ercot_as_prices_monthly|ercot:RRS|mcpc_dam_mean` (2018-01-01 to 2026-09-01): ERCOT's day-ahead price of Responsive Reserve capacity, by month (a service batteries sell)
+- Drawn: `erw:ercot_storage_dam_awards_monthly|ercot:esr_fleet|revenue_total_usd_per_mw` (2026-01-01 to 2026-08-01): what ERCOT's battery fleet was awarded day-ahead, per MW, each month (ERCOT's 60-day disclosures)
+- Drawn: `erw:ercot_storage_dam_awards_monthly|ercot:esr_fleet|revenue_ancillary_usd_per_mw` (2026-01-01 to 2026-08-01): the fleet's day-ahead ancillary service revenue per MW
+- Fits, not drawn with the others (a measure counted already, or a third chart of one table): `erw:storage_buildout_monthly|iso:ercot|battery_operating_mwh`
 - Fits, not drawn with the others (a measure counted already, or a third chart of one table): `erw:storage_buildout_monthly|iso:ercot|battery_operating_mw_net_added_12m`
-- Fits, not drawn with the others (a measure counted already, or a third chart of one table): `erw:ercot_storage_dam_awards_monthly|ercot:esr_fleet|revenue_energy_usd_per_mw`
+- Fits, not drawn with the others (a measure counted already, or a third chart of one table): `erw:ercot_as_prices_monthly|ercot:ECRS|mcpc_dam_mean`
 - Fits, not drawn with the others (a measure counted already, or a third chart of one table): `erw:ercot_as_prices_monthly|ercot:NSPIN|mcpc_dam_mean`
 - Fits, not drawn with the others (a measure counted already, or a third chart of one table): `erw:ercot_as_prices_monthly|ercot:REGDN|mcpc_dam_mean`
 - Fits, not drawn with the others (a measure counted already, or a third chart of one table): `erw:ercot_as_prices_monthly|ercot:REGUP|mcpc_dam_mean`
-- Fits, not drawn with the others (a measure counted already, or a third chart of one table): `erw:ercot_as_prices_monthly|ercot:RRS|mcpc_dam_mean`
+- Fits, not drawn with the others (a measure counted already, or a third chart of one table): `erw:ercot_storage_dam_awards_monthly|ercot:esr_fleet|revenue_energy_usd_per_mw`
 - Held nearest: `erw:storage_buildout_monthly|us:total|battery_operating_mw` (2015-01-01 to 2026-10-01): battery storage operating in the United States
 - Held nearest: `erw:storage_buildout_monthly|iso:caiso|battery_operating_mw` (2015-01-01 to 2026-10-01): battery storage operating in CAISO
-- Held nearest: `erw:ercot_storage_dam_awards_monthly|ercot:esr_fleet|mw` (2025-12-01 to 2026-09-01): shares the niche's words
+- Held nearest: `erw:ercot_storage_dam_awards_monthly|ercot:esr_fleet|mw` (2026-01-01 to 2026-08-01): shares the niche's words
 
-### 2. Time to connect new power plants to the grid (fits)
-
-- Drawn: `erw:interconnection_durations_summary|lbnl_durations:caiso|median_months` (2006-01-01 to 2025-01-01): median months from interconnection request to operation, by the year projects began operating (Berkeley Lab)
-- Drawn: `erw:interconnection_queue_summary|queue:ercot:all|mw_entered` (2002-01-01 to 2025-01-01): MW of requests entering the interconnection queues in the year
-- Drawn: `erw:interconnection_agreements_by_grid|interconnection_agreements:caiso|mw_signed_in_year` (2017-01-01 to 2025-01-01): MW of interconnection agreements signed in the year
-- Drawn: `erw:lbnl_interconnection_queue|lbnl_withdrawn:US|withdrawn_mw` (2000-01-01 to 2025-01-01): MW withdrawn from US queues in the year
-- Fits, not drawn with the others (a measure counted already, or a third chart of one table): `erw:interconnection_durations_summary|lbnl_durations:ercot|median_months`
-- Fits, not drawn with the others (a measure counted already, or a third chart of one table): `erw:interconnection_durations_summary|lbnl_durations:southeast|median_months`
-- Fits, not drawn with the others (a measure counted already, or a third chart of one table): `erw:interconnection_durations_summary|lbnl_durations:us|median_months`
-- Fits, not drawn with the others (a measure counted already, or a third chart of one table): `erw:interconnection_durations_summary|lbnl_durations:west|median_months`
-- Fits, not drawn with the others (a measure counted already, or a third chart of one table): `erw:interconnection_queue_summary|queue:us:all|mw_entered`
-- Fits, not drawn with the others (a measure counted already, or a third chart of one table): `erw:interconnection_agreements_by_grid|interconnection_agreements:ercot|mw_signed_in_year`
-- Fits, not drawn with the others (a measure counted already, or a third chart of one table): `erw:interconnection_agreements_by_grid|interconnection_agreements:us|mw_signed_in_year`
-- Fits, not drawn with the others (a measure counted already, or a third chart of one table): `erw:interconnection_agreements_by_grid|interconnection_agreements:west|mw_signed_in_year`
-- Does not fit: `erw:interconnection_queue_summary|queue:caiso:all|mw_entered`: its last value is for 2023
-
-### 3. Projects that leave the interconnection queue (fits)
+### 2. Projects that leave the interconnection queue (fits)
 
 - Drawn: `erw:lbnl_interconnection_queue|lbnl_withdrawn:US|withdrawn_count` (2000-01-01 to 2025-01-01): requests withdrawn from US queues in the year (Berkeley Lab, by withdrawal date)
 - Drawn: `erw:lbnl_interconnection_queue|lbnl_withdrawn:US|withdrawn_mw` (2000-01-01 to 2025-01-01): MW withdrawn from US queues in the year (Berkeley Lab, by withdrawal date)
@@ -68,6 +52,12 @@ the latest value.
 - Fits, not drawn with the others (a measure counted already, or a third chart of one table): `erw:iso_queue_snapshot_summary|iso_queue:ercot|completed_count`
 - Held nearest: `erw:interconnection_queue_summary|queue:us:all|mw_entered` (1995-01-01 to 2025-01-01): MW entering US queues in the year
 - Held nearest: `erw:interconnection_durations_summary|lbnl_durations:us|median_months` (1999-01-01 to 2025-01-01): median months from request to operation, US
+
+### 3. Time to connect new power plants to the grid (fits)
+
+- Drawn: `erw:interconnection_durations_summary|lbnl_durations:us|median_months` (2000-01-01 to 2025-01-01): median months from interconnection request to operation, US, by the year projects began operating (Berkeley Lab)
+- Drawn: `erw:interconnection_queue_summary|queue:us:all|mw_entered` (1997-01-01 to 2025-01-01): MW of requests entering US interconnection queues in the year
+- Drawn: `erw:interconnection_agreements_by_grid|interconnection_agreements:us|mw_signed_in_year` (2014-01-01 to 2025-01-01): MW of interconnection agreements signed in the year, US
 
 ### 4. Curtailed wind and solar power and where the surplus goes (fits)
 

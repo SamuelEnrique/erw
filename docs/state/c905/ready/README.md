@@ -6,9 +6,9 @@ Stata file that reproduce the values from the table alone. A refused niche has i
 
 | # | Niche | Fit | Charts ready | Folder |
 |---:|---|---|---:|---|
-| 1 | Merchant battery storage in ERCOT | fits | 5 | `01_ercot_merchant_storage/` |
-| 2 | Time to connect new power plants to the grid | fits | 4 | `02_generator_time_to_connect/` |
-| 3 | Projects that leave the interconnection queue | fits | 4 | `03_queue_withdrawals/` |
+| 1 | Merchant battery storage in ERCOT | fits | 4 | `01_ercot_merchant_storage/` |
+| 2 | Projects that leave the interconnection queue | fits | 4 | `02_queue_withdrawals/` |
+| 3 | Time to connect new power plants to the grid | fits | 3 | `03_generator_time_to_connect/` |
 | 4 | Curtailed wind and solar power and where the surplus goes | fits | 3 | `04_curtailment_surplus/` |
 | 5 | US LNG export terminals | fits | 3 | `05_lng_exports/` |
 | 6 | Public EV fast charging in the US | fits | 3 | `06_ev_fast_charging/` |

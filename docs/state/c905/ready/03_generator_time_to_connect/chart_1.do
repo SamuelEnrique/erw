@@ -1,7 +1,7 @@
-* Reproduces chart_3.csv from the ERW table interconnection_agreements_by_grid: entity interconnection_agreements:caiso, variable mw_signed_in_year.
-* Written by runs/c905/ready.py on 2026-12-14. Run from the repository's folder: do chart_3.do
+* Reproduces chart_1.csv from the ERW table interconnection_durations_summary: entity lbnl_durations:us, variable median_months.
+* Written by runs/c905/ready.py on 2026-12-14. Run from the repository's folder: do chart_1.do
 clear
-local path "warehouse/output/interconnection_agreements_by_grid.csv"
+local path "warehouse/output/interconnection_durations_summary.csv"
 * the provenance header's lines begin with #: they are counted and skipped, never read as rows
 tempname fh
 file open `fh' using "`path'", read text
@@ -13,12 +13,12 @@ while substr(`"`macval(line)'"', 1, 1) == "#" {
 }
 file close `fh'
 import delimited using "`path'", rowrange(`=`skip'+2') varnames(`=`skip'+1') stringcols(_all) clear
-keep if entity == "interconnection_agreements:caiso"
-keep if variable == "mw_signed_in_year"
+keep if entity == "lbnl_durations:us"
+keep if variable == "median_months"
 gen period = substr(ts_utc, 1, 10)
 destring value, replace force
 capture confirm variable unit
-if !_rc keep if unit == "MW"
+if !_rc keep if unit == "month"
 capture confirm variable x_projected
 if !_rc drop if lower(x_projected) == "projected"
 drop if missing(value)

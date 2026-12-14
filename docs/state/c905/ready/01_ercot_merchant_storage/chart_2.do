@@ -1,7 +1,7 @@
-* Reproduces chart_2.csv from the ERW table storage_buildout_monthly: entity iso:ercot, variable battery_operating_mw_net_added_12m.
+* Reproduces chart_2.csv from the ERW table ercot_as_prices_monthly: entity ercot:RRS, variable mcpc_dam_mean.
 * Written by runs/c905/ready.py on 2026-12-14. Run from the repository's folder: do chart_2.do
 clear
-local path "warehouse/output/storage_buildout_monthly.csv"
+local path "warehouse/output/ercot_as_prices_monthly.csv"
 * the provenance header's lines begin with #: they are counted and skipped, never read as rows
 tempname fh
 file open `fh' using "`path'", read text
@@ -13,12 +13,12 @@ while substr(`"`macval(line)'"', 1, 1) == "#" {
 }
 file close `fh'
 import delimited using "`path'", rowrange(`=`skip'+2') varnames(`=`skip'+1') stringcols(_all) clear
-keep if entity == "iso:ercot"
-keep if variable == "battery_operating_mw_net_added_12m"
+keep if entity == "ercot:RRS"
+keep if variable == "mcpc_dam_mean"
 gen period = substr(ts_utc, 1, 10)
 destring value, replace force
 capture confirm variable unit
-if !_rc keep if unit == "MW"
+if !_rc keep if unit == "USD/MW-hour"
 capture confirm variable x_projected
 if !_rc drop if lower(x_projected) == "projected"
 drop if missing(value)

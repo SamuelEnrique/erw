@@ -1,4 +1,4 @@
-* Reproduces chart_2.csv from the ERW table interconnection_queue_summary: entity queue:ercot:all, variable mw_entered.
+* Reproduces chart_2.csv from the ERW table interconnection_queue_summary: entity queue:us:all, variable mw_entered.
 * Written by runs/c905/ready.py on 2026-12-14. Run from the repository's folder: do chart_2.do
 clear
 local path "warehouse/output/interconnection_queue_summary.csv"
@@ -13,7 +13,7 @@ while substr(`"`macval(line)'"', 1, 1) == "#" {
 }
 file close `fh'
 import delimited using "`path'", rowrange(`=`skip'+2') varnames(`=`skip'+1') stringcols(_all) clear
-keep if entity == "queue:ercot:all"
+keep if entity == "queue:us:all"
 keep if variable == "mw_entered"
 gen period = substr(ts_utc, 1, 10)
 destring value, replace force

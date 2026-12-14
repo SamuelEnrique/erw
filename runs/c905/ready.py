@@ -114,6 +114,13 @@ def py_file(e, out_csv, today):
     lines.append('pts = sorted((r["ts_utc"][:10], float(r["value"])) for r in mine if r["value"] not in ("", "NA", "nan"))')
     if full_years:
         lines.append(f'pts = [p for p in pts if p[0][:4] != "{today[:4]}"]      # the year not ended on {today} is not drawn')
+    if str(e.get("freq", "")).upper() in ("P1M", "MONTHLY") and not whole:
+        lines += ["# a month that had not ended when the table was retrieved (its header's Retrieved line) is not drawn",
+                  "import re",
+                  'top = "\\n".join(lines[:head])',
+                  'm = re.search(r"[Rr]etrieved[^0-9]*(\\d{4})-?(\\d{2})", top)',
+                  'if m and pts and pts[-1][0][:7] == f"{m.group(1)}-{m.group(2)}":',
+                  "    pts = pts[:-1]"]
     lines += tail_py(e)
     lines += ['w = csv.writer(sys.stdout, lineterminator="\\n")', 'w.writerow(["period", "value"])', "for p, v in pts:",
               "    w.writerow([p, repr(v) if v != int(v) else int(v)])", ""]
