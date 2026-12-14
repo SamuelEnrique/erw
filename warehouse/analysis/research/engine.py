@@ -462,6 +462,18 @@ def sides_named(question, mod):
     groups = _side_groups(mod)
     if not groups or getattr(mod, "SIDE_NUMBER", None) is None:
         return None
+    named = _sides_from(question, groups)
+    if named is None and getattr(mod, "YEAR_SIDES", False):
+        # chain 910 (session 23024): one year set against another, for an answer that reads one year at a time. Tried only when the
+        # answer's own entities give no sides, so an entity card is never turned into a year card
+        years = sorted(set(re.findall(r"(?<![a-z0-9])((?:19|20)\d\d)(?![a-z0-9])", (question or "").lower())))
+        if len(years) >= 2:
+            named = _sides_from(question, [(y,) for y in years])
+    return named
+
+
+def _sides_from(question, groups):
+    """sides_named for one list of entity groups: the answer's SIDES, or the years the question names."""
     q = re.sub(r"\s+", " ", question or "").strip()
     low = q.lower()
     cut = COMPARE.search(low)
@@ -633,6 +645,9 @@ def side_by_side(typed, mod, named, notes, in_dir, out_dir, checks, log):
     labels = [lab for lab, _ in named]
     # a side's prefix is its entity's first name in SIDES, so "the Southwest Power Pool" and "SPP" give the same numbers' names
     slugs = [re.sub(r"[^a-z0-9]+", "_", next((g[0] for g in _side_groups(mod) if lab.lower() in g), lab).lower()).strip("_") for lab in labels]
+    by_year = all(re.fullmatch(r"(?:19|20)\d\d", lab) for lab in labels)      # session 23024: the sides are years
+    if by_year:
+        slugs = ["y" + lab for lab in labels]
     against = " against ".join(labels)
     log(f"research: side by side, {against}: {mod.NAME} is asked once a side")
 
@@ -662,6 +677,8 @@ def side_by_side(typed, mod, named, notes, in_dir, out_dir, checks, log):
         sn = [_side_number(mod, q, meta, c["numbers"]) for (_, q), meta, c in zip(named, metas, cards)]
     except common.NoData as exc:
         return no(f"the question sets {against} side by side, and {exc}")
+    if by_year:      # each side's label carries its own year: the same figure once the year is taken out of it
+        sn = [(k, re.sub(r"(?<![0-9])" + lab + r"(?![0-9])", "the year", lab_), unit, d_) for (k, lab_, unit, d_), lab in zip(sn, labels)]
     if len({(k, lab_, unit) for k, lab_, unit, _ in sn}) != 1:      # the same figure over the same period, or no card
         return no(f"the question sets {against} side by side, and the sides do not give the same figure over the same period ("
                   + "; ".join(f"{lab}: {x[1]}" for lab, x in zip(labels, sn)) + ")")

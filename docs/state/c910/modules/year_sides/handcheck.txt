@@ -1,0 +1,3 @@
+ERCOT hub average, day-ahead, 2025: 8760 hours, mean USD 33.50 per MWh
+ERCOT hub average, day-ahead, 2024: 8784 hours, mean USD 28.09 per MWh
+Texas batteries by the year they began operating: 2025 5,815.5 MW (56 generators); 2024 4,120.3 MW (56 generators); 2023 2,043.5 MW (34 generators)

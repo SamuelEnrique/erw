@@ -1,13 +1,13 @@
 {
  "asked_on": "14 December 2026",
  "summary": {
-  "answered": 5,
-  "refused": 6,
+  "answered": 7,
+  "refused": 4,
   "for the planner": 9,
-  "right_refusals": 5,
+  "right_refusals": 3,
   "usd": 0.0,
   "questions": 20,
-  "reproduced": 5
+  "reproduced": 7
  },
  "rows": [
   {
@@ -35,16 +35,30 @@
    "seconds": 0.0
   },
   {
-   "outcome": "refused",
-   "answer": null,
-   "sentence": "The warehouse holds no table that answers this question as it is asked. Not held: the question names more than one year; this answer reads the generators that began operating in one.",
-   "numbers": {},
-   "reproduced": null,
+   "outcome": "answered",
+   "answer": "capacity_by_technology",
+   "sentence": "6,272 MW of wind generating capacity (nameplate) in the US began operating in 2025 and was still operating in October 2026, 31 generators EIA-860M lists; 6,082 MW net in summer; 5,182 MW of wind generating capacity (nameplate) in the US began operating in 2024 and was still operating in October 2026, 32 generators EIA-860M lists; 5,198 MW net in summer",
+   "numbers": {
+    "y2025_month": "2026-10",
+    "y2025_generators": 31,
+    "y2025_nameplate_mw": 6272.2,
+    "y2025_net_summer_mw": 6082.0,
+    "y2025_with_net_summer": 31,
+    "y2025_largest_mw": 598.4,
+    "y2024_month": "2026-10",
+    "y2024_generators": 32,
+    "y2024_nameplate_mw": 5181.9,
+    "y2024_net_summer_mw": 5197.5,
+    "y2024_with_net_summer": 32,
+    "y2024_largest_mw": 350.2,
+    "sides_apart": 1090.3
+   },
+   "reproduced": true,
    "id": "e03",
    "subject": "power",
    "expect": "refuse",
    "question": "How many MW of wind began operating in the United States in 2025, against 2024?",
-   "seconds": 0.0
+   "seconds": 1.6
   },
   {
    "outcome": "for the planner",
@@ -216,7 +230,7 @@
    "subject": "transmission",
    "expect": "unsure",
    "question": "What share of the MW that entered CAISO's interconnection queue in 2020 has reached operation?",
-   "seconds": 0.9
+   "seconds": 1.0
   },
   {
    "outcome": "for the planner",
@@ -260,7 +274,7 @@
    "subject": "power",
    "expect": "unsure",
    "question": "How many MWh of wind did the Southwest Power Pool curtail in each month of 2025, against CAISO?",
-   "seconds": 1.2
+   "seconds": 1.3
   },
   {
    "outcome": "answered",
@@ -285,16 +299,34 @@
    "seconds": 0.6
   },
   {
-   "outcome": "refused",
-   "answer": null,
-   "sentence": "The warehouse holds no table that answers this question as it is asked. Not held: the question names more than one year; this answer reads one.",
-   "numbers": {},
-   "reproduced": null,
+   "outcome": "answered",
+   "answer": "hub_price_year",
+   "sentence": "In 2025, the day-ahead price at CAISO's SP15 hub was below zero in 976 of all 8,760 hours; its highest hour was USD 112.59 per MWh, on 22 August 2025, its lowest USD -40.35, and its mean USD 32.22; In 2024, the day-ahead price at CAISO's SP15 hub was below zero in 1,169 of all 8,784 hours; its highest hour was USD 614.42 per MWh, on 5 September 2024, its lowest USD -67.08, and its mean USD 32.68",
+   "numbers": {
+    "y2025_hours": 8760,
+    "y2025_mean_usd": 32.2183,
+    "y2025_max_usd": 112.58687,
+    "y2025_max_hour_utc": "2025-08-23T02:00:00Z",
+    "y2025_min_usd": -40.35326,
+    "y2025_min_hour_utc": "2025-03-15T22:00:00Z",
+    "y2025_negative_hours": 976,
+    "y2025_zero_or_below_hours": 978,
+    "y2024_hours": 8784,
+    "y2024_mean_usd": 32.6762,
+    "y2024_max_usd": 614.4207,
+    "y2024_max_hour_utc": "2024-09-06T02:00:00Z",
+    "y2024_min_usd": -67.08214,
+    "y2024_min_hour_utc": "2024-04-07T20:00:00Z",
+    "y2024_negative_hours": 1169,
+    "y2024_zero_or_below_hours": 1173,
+    "sides_apart": 0.4579
+   },
+   "reproduced": true,
    "id": "e17",
    "subject": "prices",
    "expect": "refuse",
    "question": "What was the average day-ahead price at CAISO's SP15 hub in 2025, against 2024?",
-   "seconds": 0.0
+   "seconds": 9.3
   },
   {
    "outcome": "for the planner",

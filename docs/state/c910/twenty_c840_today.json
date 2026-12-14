@@ -65,7 +65,7 @@
    "subject": "oil",
    "expect": "answer",
    "question": "How much crude oil did the United States import from Canada in the latest month held?",
-   "seconds": 0.9
+   "seconds": 0.8
   },
   {
    "outcome": "answered",
@@ -92,7 +92,7 @@
    "subject": "oil",
    "expect": "answer",
    "question": "What was the average US retail price of regular gasoline in the latest week reported?",
-   "seconds": 0.8
+   "seconds": 0.7
   },
   {
    "outcome": "answered",
@@ -298,7 +298,7 @@
    "subject": "power",
    "expect": "answer",
    "question": "How much electricity did US wind turbines generate in 2025?",
-   "seconds": 0.9
+   "seconds": 0.8
   },
   {
    "outcome": "answered",
@@ -352,7 +352,7 @@
    "subject": "power",
    "expect": "answer",
    "question": "What was the average US residential retail price of electricity in the latest month held?",
-   "seconds": 2.3
+   "seconds": 2.2
   },
   {
    "outcome": "answered",
@@ -508,7 +508,7 @@
    "subject": "power",
    "expect": "answer",
    "question": "How much electricity did US nuclear plants generate in 2025?",
-   "seconds": 0.9
+   "seconds": 0.8
   },
   {
    "outcome": "refused",

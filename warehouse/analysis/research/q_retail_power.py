@@ -248,3 +248,8 @@ def SIDE_NUMBER(question, meta, n):      # noqa: N802
     if meta["measure"] == "customers":
         return ("customers", f"Customer accounts, {SECTORS[meta['sector']]}, in {label}" + (" (the monthly mean)" if n["months"] > 1 else ""), "accounts", 0)
     return ("price_cents_kwh", f"Average retail price paid by {who} in {label}", "{} cents per kWh", 2)
+
+
+# chain 910 (session 23024): this answer reads one year at a time, so a question that sets one year against another ("in 2025, against
+# 2024") is asked once a year and given one card (engine.sides_named, after the entity sides)
+YEAR_SIDES = True

@@ -1,0 +1,15 @@
+# Chain 910 (session 23024): the questions of today that set one year against another and were refused, and near neighbours written before the change was run
+What was the average day-ahead price at ERCOT's hub average in 2025, against 2024?
+What was the average day-ahead price at CAISO's SP15 hub in 2025, against 2024?
+How many MW of wind began operating in the United States in 2025, against 2024?
+How many MW of battery storage began operating in Texas in 2025, against 2024 and against 2023?
+What did industrial customers pay per kWh for electricity in Texas in 2025, against 2024?
+In how many hours of 2025 was the day-ahead price at the Southwest Power Pool's North hub below zero, against 2024?
+What was the average day-ahead price at ERCOT's West hub in 2025, against the North hub?
+What was the average day-ahead price at ERCOT's West hub in 2025, against the North hub in 2024?
+What was the average day-ahead price at ERCOT's hub average in 2025, against 2030?
+What was the average day-ahead price at ERCOT's hub average in 2025 and 2024?
+What was the average price at ERCOT's hub average in 2025, against 2024?
+How many MWh of wind and solar did CAISO curtail in 2025, against 2024?
+How much liquefied natural gas did the United States export in 2025, against 2024?
+What was the average day-ahead price at ERCOT's hub average in 2025, against 2024 in real terms?
