@@ -199,7 +199,7 @@ Script `runs/c900/ieso_waits.py` (its docstring is the method in full), output `
   a data center (2023). It gives no megawatts per project, no request date and no decision date, so no wait comes from
   it. The ministry's access-to-information answer of 7 October 2026 (`RA_20261007_Projets-interet-public-5MW-et-plus.pdf`,
   5 pages) holds its list as pictures of pages only (pages 4 and 5 have no text). It was not read. No license verdict
-  for the Québec government is on the record, so nothing of it is written to a table. 3 requests (robots files of
+  for the Québec government is on the record, so nothing of it is written to a table. 4 requests (robots files of
   www.quebec.ca and cdn-contenu.quebec.ca, the page, the PDF).
 - **SPP's High Impact Large Load process**: no request-level list found published; SPP's own figures are aggregates.
 
