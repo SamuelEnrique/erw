@@ -169,6 +169,27 @@ What the example leaves to you: the sign of dispatch (the standard sets none; th
 line), the price your battery is paid (a hub's day-ahead price is one choice; a node's real-time price is another),
 and losses, fees and taxes, which a sum of MW times price does not hold.
 
+## Your own files beside public tables, in a private workspace
+
+`erw.private` (chain 915, 14 December 2026) keeps a reader's own bills, meter intervals and contract terms in one
+folder on the reader's machine, typed into the standard's shapes with `source`, `retrieved_at` and the license
+`private` on every row, and runs a comparison there beside copies of public ERW tables. The answer stays in the
+folder with the CSV, Python and Stata files that reproduce it.
+
+```bash
+python -m erw.private init                                         # ~/erw-private; refused inside a repository or a synced folder
+python -m erw.private add bills.csv --label home --kind bills --state TX
+python -m erw.private pull eia_retail_electricity_prices           # the one step with a connection: a table's name, nothing else
+python -m erw.private bills --label home                           # sealed: no connection, no write outside the folder
+```
+
+Three steps are kept apart: `add` reads your file and opens no connection; `pull` copies a public table and never
+opens your rows; a run reads both inside a seal that stops a connection, a second program or a write outside the
+workspace before it happens. `package/tests/test_private_seal.py` fails on any of the three. The seal is an audit
+hook, not a sandbox, and says so: the wall the code cannot touch is to switch the network off and run, and the answer
+is the same. How to use it: [`docs/private_data.md`](../docs/private_data.md). Every rule:
+[`docs/methods/private_data.md`](../docs/methods/private_data.md).
+
 ## Older calls, kept
 
 `erw.info()`, `erw.list_tables()`, `erw.filter(iso=, market=, variable=, node=, start=, end=, license=, sector=)`,

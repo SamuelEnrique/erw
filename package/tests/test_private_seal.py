@@ -212,6 +212,9 @@ def test_the_watch_catches_a_real_request_and_a_real_write(tmp_path, monkeypatch
 
 def test_the_whole_private_path_opens_no_socket_and_writes_only_in_the_workspace(tmp_path, monkeypatch):
     root = tmp_path / "ws"
+    # bytecode is the interpreter's own cache beside a module, not a run's output: a machine that imports a module
+    # for the first time inside the watch would otherwise write one there (a seal turns it off itself)
+    monkeypatch.setattr(sys, "dont_write_bytecode", True)
     with Watch(monkeypatch) as w:
         ws = Workspace.create(root)
         add(ws, FIX / "fixture_bills.csv", label="home", kind="bills", state="TX")
@@ -255,6 +258,7 @@ def test_the_command_line_path_opens_no_socket_and_writes_only_in_the_workspace(
         ["list", "--workspace", root],
         ["check", str(FIX / "fixture_events.csv")],
     ]
+    monkeypatch.setattr(sys, "dont_write_bytecode", True)
     with Watch(monkeypatch) as w:
         codes = [main(step) for step in steps]
     said = capsys.readouterr()
