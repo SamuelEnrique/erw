@@ -70,6 +70,7 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 - 16:25 GitHub's daily still in its main step (2 h so far). Window 910 added C910-12 (44d238d5c) and C910-13 (641ab113b); C910-9 to C910-13 all stand on C910-8 and wait for the cut onto C910-7 asked in land3's landing file.
 - 16:55 GitHub's daily still in its main step (2 h 30 min; the job's limit is 300 min, to 19:00). Land3 keeps waiting for its end; the data machine's run starts at 17:00 in the main checkout.
 - 17:10 GitHub's daily still in its main step (2 h 45 min). The data machine's run started at 17:00 and waits for the data lock, which run 49303406502 holds (to 19:45 at most).
+- 17:31 GitHub's daily in its main step for 3 h 05 min (13 Dec: 2 h 23 min); land3 still waits for it. Window 910 has stacked C910-14 (c18f0bf39), C910-15 (242218a04) and C910-16 (87724ba06) on C910-8 too: the request to cut them onto C910-7 reaches window 910 only when land3 lands. Not cut here: their rows ask to do it themselves, and the later commits build on C910-8's code.
 ## To finish (if this window stops before Part C lands)
 
 Part C (`wip/c900-C`, head `5497c5364`, merged with main 6173ffb67 at 13:38 UTC; scv_freeze check exit 0) lands only after 22:30 UTC on 14 December (after
