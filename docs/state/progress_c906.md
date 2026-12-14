@@ -181,7 +181,7 @@ worktree `erw-w2-c906`.
   The whole suite on it started at 23:15 (`runs/c906/full_suite_d.out`).
 - 23:38 The whole suite on the thesis branch (`2bfb41bdb`): 17 failing of 13372, the same 17 names as on main in
   this folder. Row C906-3 updated with it and the branch's file count.
-- 23:44 Part D: `docs/state/c906/ready/run_commands.md` (`runs/c906/run_commands.py`), each ready niche's run command
+- 23:41 Part D: `docs/state/c906/ready/run_commands.md` (`runs/c906/run_commands.py`), each ready niche's run command
   as text: chain 905's run script with the niche and geography of its ready list and its events store where one
   exists. Nothing run.
 
