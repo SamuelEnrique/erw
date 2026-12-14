@@ -73,3 +73,7 @@ worktree `erw-w2-c906`.
   package, the table read in chunks, the header skipped by count) the run's figures again, largest difference 4e-15;
   `erw.license("ercot_all_hub_prices_history")` says public. No Stata on lab-desktop. The note gains a section for
   window 2.
+- 21:55 `wip/c906-private-ready` brought up to the private branch (docs only; the one conflict, the row both carry, kept
+  as the ready branch's). Row C906-1 now names its code by `bb28bbaa8` and says that later commits are documents and
+  `runs/c906` only. From here, documents go on `wip/c906-private-ready` alone; `wip/c915-private-data` stays at
+  `b91a445a7`.
