@@ -386,6 +386,23 @@ class NicheTwo(unittest.TestCase):
         self.assertEqual(self.run.backed_namesake("Tapestry", R()), "Google-backed Tapestry")
         self.assertEqual(self.run.backed_namesake("Fluence", R()), "")
 
+    def test_the_companies_lead_names_no_company_left_out(self):
+        self.run._ROWS_GONE[:] = ["Grid United (Wyoming Intertie)", "AEP Texas"]
+        self.run._SCOPE_GONE[:] = ["Pattern Energy"]
+        try:
+            t = ("The companies are software firms such as Piq Energy, Tapestry and GridUnity, and transmission and wind "
+                 "developers such as Grid United, Pattern Energy and AEP Texas.")
+            out = self.run.gone_from_lead({"text": t}, [{"name": "Piq Energy"}, {"name": "GridUnity"}], lambda *_: None)
+            self.assertEqual(out["text"], "The companies are software firms such as Piq Energy, Tapestry and GridUnity.")
+        finally:
+            self.run._ROWS_GONE[:] = []
+            self.run._SCOPE_GONE[:] = []
+
+    def test_the_capital_lead_cites_the_rows_it_names(self):
+        rows = [{"company": "Piq Energy", "sources": ["S65"]}, {"company": "Critical Loop", "sources": ["S66"]}]
+        fact = {"text": "Among the rounds found are Critical Loop's Series A and Piq Energy's seed round.", "sources": ["S17", "S65", "S66"]}
+        self.assertEqual(self.run.lead_sources_of_rows(fact, rows, lambda *_: None)["sources"], ["S65", "S66"])
+
     def test_a_capital_sentence_about_the_rows_is_not_written(self):
         out = self.run.no_rows_talk({"text": "The rows hold no public money. Among the private rounds found are a seed round."}, lambda *_: None)
         self.assertEqual(out["text"], "Among the private rounds found are a seed round.")

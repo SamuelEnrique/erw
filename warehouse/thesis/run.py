@@ -3414,6 +3414,57 @@ def part_of_larger(rounds, texts_of, log):
     return out
 
 
+def lead_sources_of_rows(fact, rounds, log):
+    """Chain 905 (both readers of time to connect try 3: the Capital lead on Critical Loop's and Piq Energy's rounds cited
+    the pages of two transmission loans whose rows the scope had left out): a Capital lead whose every sentence names a
+    row's company cites the pages of the rows it names, not the pages of rows left out."""
+    text = fact.get("text") if isinstance(fact, dict) else ""
+    if not text or not rounds:
+        return fact
+    named = []
+    for sent in sentences(text):
+        rows_ = [x for x in rounds if any(re.search(rf"\b{re.escape(k)}\b", sent.lower()) for k in tb.corp_keys(x.get("company", "")) if len(k) >= 4)]
+        if not rows_:
+            return fact
+        named += rows_
+    ids = sorted({i for x in named for i in x.get("sources") or []})
+    if ids and set(ids) != set(fact.get("sources") or []):
+        log(f"    capital fact: cites the pages of the rows it names ({', '.join(ids)}), not {', '.join(sorted(set(fact.get('sources') or []) - set(ids)))[:80]}")
+        return dict(fact, sources=ids)
+    return fact
+
+
+def gone_from_lead(fact, players, log):
+    """Chain 905 (both readers of time to connect try 3: the Companies lead named Grid United, Pattern Energy and AEP Texas,
+    whose Capital rows the scope had left out): in the Companies lead, a company the scope or a rule left out, with no row
+    of its own, is taken out of the list it stands in ("X, Y and Z" or "such as X and Y"); a sentence left naming none goes."""
+    text = fact.get("text", "") if isinstance(fact, dict) else ""
+    held = {k for p in players or [] for k in tb.corp_keys(p.get("name", ""))}
+    gone = [g for g in list(_SCOPE_GONE) + list(_ROWS_GONE) if not tb.corp_keys(g) & held]
+    if not text or not gone:
+        return fact
+    out = text
+    for g in dict.fromkeys(gone):
+        nm = re.escape(clean(g).split(" (")[0])
+        if len(nm) < 4 or not re.search(rf"\b{nm}\b", out):
+            continue
+        for pat in (rf",\s*{nm}\b(?!\s+and\b)", rf"\b{nm},\s*", rf",?\s+and\s+{nm}\b", rf"\b{nm}\s+and\s+"):
+            got = re.sub(pat, "", out, count=1)
+            if got != out:
+                out = got
+                break
+        else:      # the list's only company: its group goes ("and wind developers such as AEP Texas")
+            got = re.sub(rf",?\s*(?:and\s+)?(?:[a-z][\w-]*\s+){{0,8}}(?:such as|including|like)\s+{nm}\b", "", out, count=1)
+            if got == out:      # else the sentence that names it
+                got = " ".join(x_ for x_ in sentences(out) if not re.search(rf"\b{nm}\b", x_))
+            out = got
+    out = re.sub(r"\s{2,}", " ", re.sub(r",\s*,", ",", out)).strip()
+    if out != text:
+        log(f"    companies fact: companies left out by the scope or a rule, with no row, taken out of its lists: {out[:120]!r}")
+        return dict(fact, text=out)
+    return fact
+
+
 def no_rows_talk(fact, log):
     """Chain 905 (reader a of storage try 2: "The rows hold no public money" reads as a machine's): a Capital sentence
     about the table's rows rather than the money is not written; the rows are below it for a reader to see."""
@@ -4539,8 +4590,8 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
     report = {"version": REPORT_VERSION, "niche": niche, "stage": stage, "geography": geography, "built": ip.utc_iso(dt.datetime.now(dt.timezone.utc)),
               "sources": [], "scope": scope, "trends": trends,
               "landscape": {"fact": {"text": "", "sources": []}, "rule": "", "companies": []}, "funnel": {"stages": [], "companies": []}, "pipeline": {"companies": []},
-              "capital": {"fact": capital_lead(gone_named(no_rows_talk(found_not_largest(largest_checked(F(T(w.get("capital", "") or cap["fact"], cap_ids or cap["fact_sources"], "capital fact")), rounds, changed, log), log), log), log, rounds), rounds, log), "rounds": rounds},
-              "incumbents": {"fact": named_have_rows(F(T(w.get("incumbents", "") or m2["incumbents"]["fact"], inc_ids or m2["incumbents"]["fact_sources"], "incumbents fact")), players, log), "players": players},
+              "capital": {"fact": lead_sources_of_rows(capital_lead(gone_named(no_rows_talk(found_not_largest(largest_checked(F(T(w.get("capital", "") or cap["fact"], cap_ids or cap["fact_sources"], "capital fact")), rounds, changed, log), log), log), log, rounds), rounds, log), rounds, log), "rounds": rounds},
+              "incumbents": {"fact": gone_from_lead(named_have_rows(F(T(w.get("incumbents", "") or m2["incumbents"]["fact"], inc_ids or m2["incumbents"]["fact_sources"], "incumbents fact")), players, log), players, log), "players": players},
               "risks": risks, "policy": policy, "timing": timing, "open_questions": questions,
               "connector_tabs": {"note": CONNECTOR_NOTE, "columns": CONNECTOR_TABS}}
     by_id = {s["id"]: s for s in r.sources.values()}
