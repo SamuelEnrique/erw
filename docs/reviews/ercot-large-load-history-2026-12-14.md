@@ -66,7 +66,7 @@ Approved to energize, MW, 23 dated documents (10 new, 13 already in the public t
 
 ## Oncor's LC&I interconnection queue, quarter by quarter (session 21015)
 
-Oncor, the largest transmission and distribution utility in ERCOT, states its large commercial and industrial (LC&I)
+Oncor Electric Delivery, a transmission and distribution utility in ERCOT (a TSP, as the held row says), states its large commercial and industrial (LC&I)
 interconnection queue in the earnings release it files each quarter with the SEC (Form 8-K, Item 2.02, Exhibit 99.1).
 The warehouse held one copy of it (30 September 2026, `utility_large_load_queue_totals`); the releases since 2022 give
 the series. Internal, as Texas's figures are: `warehouse/output/analysis_internal/oncor_lci_queue.csv` on the data
