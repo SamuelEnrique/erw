@@ -221,14 +221,14 @@ Three rounds of twenty, and in each four were given a neighbouring answer or the
 
 The first thirty are answered 24 of 24 by answers written or mended for them. A second thirty of new questions in the same four voices, written before any table was opened for them and committed before any was asked (`docs/state/c910/thirty_b_c910.json`, `500153d06`), is the fairer measure of what a decision question gets today. Read by hand against the tables: 25 are questions the warehouse's tables could answer and 5 it must refuse (a capacity price in ERCOT, which has no such market; ISO-NE; MISO; a delivered price in Phoenix; data centers announced, which only the tracker built from news text holds).
 
-| Of the 25 the tables could answer | Main's engine (`thirty_b_main.txt`) | The branch at 14:56 (`thirty_b_results.txt`) | The branch after its mends (`thirty_b_c910_results_after.json` on `wip/c910-research`) |
+| Of the 25 the tables could answer | Main's engine (`thirty_b_main.txt`) | The branch at 14:56 (`thirty_b_results.txt`) | The branch at 15:35, after its mends and two more answers (`thirty_b_c910_results_after.json` on `wip/c910-research`) |
 |---|---:|---:|---:|
-| Answered, the question asked | 6 | 12 | 18 |
+| Answered, the question asked | 6 | 12 | 20 |
 | Answered with a neighbouring answer | 4 | 3 | 0 |
 | Answered with another denominator than the one asked, said in the sentence | 0 | 1 | 0 |
 | Refused by name though the tables hold it | 7 | 4 | 1 |
 | Refused by name, rightly in part (the tons of a load in SPP in 2025: the hourly rate is held for 7,679 of 8,760 hours) | 0 | 1 | 1 |
-| Taken by no written answer | 8 | 4 | 5 |
+| Taken by no written answer | 8 | 4 | 3 |
 | Of the 5 it must refuse: answered | 0 | 0 | 0 |
 
 What the second thirty found in the branch as it stood, each mended and pinned by `tests/test_session23019_research_second_thirty.py`:
