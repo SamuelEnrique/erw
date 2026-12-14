@@ -118,7 +118,7 @@ The mend is in the engine, not in each answer: a question that sets one hub, gri
 - Each answered card's Python file reprinted every number; each side's figures and the difference were recomputed by hand with the `csv` module (`runs/c910/handcheck_sides_*.py`, five scripts, all match).
 - The thirty, asked again: 22 answered, 8 refused (`docs/state/c910/thirty_after_sides.json` on the research branch). The 17 answered before keep the same answer and the same numbers.
 - **Found on the way and mended:** "over the last twelve months" had been answered by the retail power answer with the latest month alone (September 2026). It now refuses a span of months ending now.
-- **Found on the way and not mended** (answers that existed before today): `queue_mw` answers a question that asks for a share with projects and MW; `retail_power` gives the latest month to "last year"; it reads "West Texas" as Texas.
+- **Found on the way and mended after** (answers that existed before today; session 23013, `tests/test_session23013_research_three_refusals.py`): `queue_mw` gave projects and MW to a question that asks for a share, and now refuses a share, a percent or a proportion by name; `retail_power` gave the latest month to "last year" and read "West Texas" as Texas, and now refuses a year not named and a part of a state.
 - **For your read, a choice the builder made:** hours below zero at a hub are differenced on the hour's mean (638 and 224), not on hours with any interval below zero (782 and 296). Both counts are on the card.
 - **Ten near neighbours, written before the build's result was seen** (`docs/state/c910/ten_sides_c910.json`; outcomes in `ten_sides_results.txt`): 4 answered, each the question asked (three hubs side by side; two states; two grids; and solar against wind inside one CAISO card); 6 refused (two years of one hub; four states; four fuels; a comparison with no comparison word; PJM by name; two operators' queues). None was given a neighbouring answer.
 - **Limits the builder states:** a card is as slow and as large as its sides together (two ERCOT hubs over a year: 27 seconds, an 8.9 MB CSV); one number is differenced; the sides are not cut to the same hours; the do-file's export and import round trip has never been run.
@@ -155,6 +155,29 @@ The four it caught, each now a refusal that names what was asked and pinned by `
 Also from the twenty: "at the marginal rate" went to no answer and is now refused by name (the answer reads average rates; EPA AVERT's marginal rates, registered on main at 12:28 UTC today, are not read by it); a flat load in SPP in 2024 is refused with its count, since SPP's day-ahead hub history holds 2,923 of that year's 8,784 hours. Of the 192 earlier test questions, none changed hands after the mends (`runs/c910/pick_regress.py`).
 
 Four of twenty is the rate at which a new answer, written and tested by its own builder, still answered a question it was not asked. The thirty's own count of none rests on thirty questions the answers were written for.
+
+## A second twenty of near neighbours (13:12 UTC), and what they caught
+
+Twenty more, written and committed before the engine was run on any (`docs/state/c910/twenty_b_c910.json`, `a17b8ca0c`), aimed at the new answers that read small tables: the laptop was short of memory at that hour.
+
+| | First asking (`docs/state/c910/twenty_b_results.txt`) | After the mends (`twenty_b_results_after.txt`) |
+|---|---:|---:|
+| Answered, the question asked | 11 | 13 |
+| Answered with a neighbouring answer | 3 | 0 |
+| Answered with the measure asked in the second paragraph, not the first | 1 | 0 |
+| Refused by name | 2 | 3 |
+| Taken by no written answer (left for the planner, not asked) | 3 | 4 |
+
+The four it caught, each pinned by `tests/test_session23013_research_second_twenty.py`:
+
+- **"at ERCOT's West hub"** was given the bus average's premium (`premium_years_count`): 2 of the 5 whole years 2021 to 2025 above USD 10.00. The table holds the four trading hubs, the hub average and the bus average, so the hub named is now read: at the West hub, 3 of the 5 (2022, 2024, 2025; USD 18.25, 11.57 and 18.65 per MWh, read by hand from the table's five rows). With no hub named the card says "at ERCOT's bus average". A zone, a node or a region of Texas is refused.
+- **"each of the last five winters"** was given five calendar years (`spot_price_years`). A season, a quarter or a month is now refused: "this answer reads whole calendar years".
+- **"MW of solar ... at the end of each of the last five years"** was given October 2026 alone (`capacity_by_technology`, an answer older than this chain). It no longer takes a run of year-ends.
+- **"what share of the MW reached operation"** was led by the share of the projects (`queue_outcomes`); the MW shares sat in the second paragraph. The first sentence now gives the measure asked: of the 427,953 MW that had left the Southwest Power Pool's queue by the end of 2025, 10.5 percent had reached operation; by count, 13.9 percent of 2,145 projects (checked with the `csv` module, `runs/c910/handcheck_m14.py` on `wip/c910-research`). No number changed.
+
+Four of twenty again: the same rate as the first twenty, on questions aimed at the same ten answers after their first mends.
+
+After all the mends, asked again with no model: the thirty, the first twenty and the ten side-by-side neighbours give the same outcome, answer and numbers on every one of the 60 (`docs/state/c910/thirty_final.json` and the two beside it, on `wip/c910-research`); none of the 192 earlier test questions is picked by a different answer; the example question of each of the six mended answers is answered by its own answer and reprinted (`docs/state/c910/examples_after_mends.txt`). Chain 840's five twenties, asked again one set at a time (`docs/state/c910/earlier_twenties_today.txt`): of 82 recorded as answered, 73 are answered by the same answer and reprinted and 9 are refused because their table is not on this machine (`earlier_twenties_lost.txt` names each); none goes to a different answer. Those nine are not checked here.
 
 ## Decisions made without you, each undone by leaving its commit off
 

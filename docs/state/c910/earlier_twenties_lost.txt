@@ -1,0 +1,27 @@
+twenty_c840 p07 (was peak_demand_year) -> refused
+   Q: What was CAISO's highest hourly demand in 2025, in MW?
+   The warehouse holds no table that answers this question as it is asked. Not held: table eia930_ba_demand_hourly is not in C:/Users/lossa/Documents/erw/runs/c910/in.
+twenty_c840b t03 (was interchange_year) -> refused
+   Q: How much power did CAISO import from its neighbours in 2025?
+   The warehouse holds no table that answers this question as it is asked. Not held: the interchange table for 2025 is not on this machine.
+twenty_c840b t10 (was interchange_year) -> refused
+   Q: Which neighbouring grid did ERCOT exchange the most electricity with in 2025?
+   The warehouse holds no table that answers this question as it is asked. Not held: the interchange table for 2025 is not on this machine.
+twenty_c840d e05 (was peak_demand_year) -> refused
+   Q: What was CAISO's highest hourly demand in 2025, in MW?
+   The warehouse holds no table that answers this question as it is asked. Not held: table eia930_ba_demand_hourly is not in C:/Users/lossa/Documents/erw/runs/c910/in.
+twenty_c840d f02 (was wind_solar_share) -> refused
+   Q: What share of CAISO's electricity generation came from solar in 2025?
+   The warehouse holds no table that answers this question as it is asked. Not held: table eia930_ba_wind_solar_hourly is not in C:/Users/lossa/Documents/erw/runs/c910/in.
+twenty_c840d f06 (was nuclear_reactors_day) -> refused
+   Q: How many US nuclear reactors were out of service on 1 November 2026?
+   The warehouse holds no table that answers this question as it is asked. Not held: table eia_nuclear_outages_generator_daily is not in C:/Users/lossa/Documents/erw/runs/c910/in.
+twenty_c840e g01 (was peak_demand_year) -> refused
+   Q: What was ERCOT's lowest hourly demand in 2025, in MW?
+   The warehouse holds no table that answers this question as it is asked. Not held: table eia930_ba_demand_hourly is not in C:/Users/lossa/Documents/erw/runs/c910/in.
+twenty_c840e h05 (was nuclear_reactors_day) -> refused
+   Q: How many US nuclear reactors were running with no outage on 1 November 2026?
+   The warehouse holds no table that answers this question as it is asked. Not held: table eia_nuclear_outages_generator_daily is not in C:/Users/lossa/Documents/erw/runs/c910/in.
+twenty_c840e h08 (was wind_solar_month) -> refused
+   Q: How much electricity did ERCOT's wind farms generate on average in July 2026, in MW?
+   The warehouse holds no table that answers this question as it is asked. Not held: table eia930_ba_wind_solar_hourly is not in C:/Users/lossa/Documents/erw/runs/c910/in.
