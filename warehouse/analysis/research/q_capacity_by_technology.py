@@ -197,3 +197,8 @@ def SIDE_NUMBER(question, meta, n):      # noqa: N802
     what = (f"Generating capacity that began operating in {meta['added']} and was still operating in {meta['label']}, {meta['where']}" if meta.get("added")
             else f"Generating capacity operating in {meta['label']}, {meta['where']}")
     return ("nameplate_mw", what, "MW", 0)
+
+
+# chain 910 (session 23023, the third thirty's x07): "which three states have the most solar capacity" was given the country's total
+AVOID = tuple(globals().get("AVOID", ())) + ("which state", "what state", "which states", "what states", "states have", "state has the most",
+                                             "top state", "by state", "three states", "five states", "ten states", "rank", "leading state")
