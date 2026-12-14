@@ -4,6 +4,9 @@ Short bullets, newest first. Times UTC. Model spend: USD 0. Progress, one line a
 
 ## Newest first
 
+- **12:33 Landed: EPA AVERT's two tables registered** (merge `01950e859`). They are in coverage, the license record
+  and the codebook, held out of Redivis v1 and the live catalogue as late tables are. Live pages before and after:
+  29 pages, 0 differences.
 - **12:26 Part E: Ontario's load proposals followed through 15 dated copies (Canada, internal).** The IESO's Application
   Status list, 2019 to 2026: 248 load proposals followed. Assessment complete: 92 measured, at least 0.47 and at most
   2.15 years (the medians of each side); 53 still waiting, from 0.16 to 7.95 years. **One rule differs from the
