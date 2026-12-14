@@ -21,7 +21,7 @@ import unittest
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PRIVATE = os.path.join(ROOT, "package", "src", "erw", "private")
 FILES = ["test_private_intake.py", "test_private_seal.py", "test_private_run.py", "test_private_load.py",
-         "test_private_meter.py", "test_private_madeup.py"]
+         "test_private_meter.py", "test_private_madeup.py", "test_private_pull.py"]
 
 
 def src(*parts):
@@ -45,7 +45,7 @@ class ThePackagesOwnTests(unittest.TestCase):
         self.assertEqual(r.returncode, 0, (r.stdout + r.stderr)[-6000:])
         counted = re.search(r"(\d+) passed", r.stdout)
         self.assertIsNotNone(counted, r.stdout[-2000:])
-        self.assertGreaterEqual(int(counted.group(1)), 158)
+        self.assertGreaterEqual(int(counted.group(1)), 168)
         self.assertNotIn("failed", r.stdout.splitlines()[-1])
 
 
