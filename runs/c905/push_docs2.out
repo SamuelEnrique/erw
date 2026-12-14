@@ -1,0 +1,25 @@
+commit=ad5a4a2e1c131261e5cdb75ff4a4e79dcdab006c
+docs/reviews/review-2026-12-14-thesis.md
+docs/state/c905/niche_fit.md
+docs/state/c905/ready/01_lng_exports/README.md
+docs/state/c905/ready/01_lng_exports/chart_1.svg
+docs/state/c905/ready/01_lng_exports/chart_2.csv
+docs/state/c905/ready/01_lng_exports/chart_2.do
+docs/state/c905/ready/01_lng_exports/chart_2.py
+docs/state/c905/ready/01_lng_exports/chart_2.svg
+docs/state/c905/ready/01_lng_exports/chart_3.csv
+docs/state/c905/ready/01_lng_exports/chart_3.do
+docs/state/c905/ready/01_lng_exports/chart_3.py
+docs/state/c905/ready/01_lng_exports/chart_3.svg
+docs/state/c905/reports/cu_try2.md
+docs/state/c905/reports/cu_try2_verdict_a.md
+docs/state/c905/reports/cu_try2_verdict_b.md
+docs/state/c905/reports/lng_try1.md
+docs/state/c905/reports/lng_try1_verdict_a.md
+docs/state/c905/reports/lng_try1_verdict_b.md
+docs/state/c905/reports/lng_try2.md
+docs/state/landing_request_window1.md
+docs/state/progress_c905.md
+To https://github.com/SamuelEnrique/erw.git
+   6173ffb67..ad5a4a2e1  ad5a4a2e1c131261e5cdb75ff4a4e79dcdab006c -> main
+push=0
