@@ -135,7 +135,3 @@ def stata(nhead):
 
 
 SOURCE_PATH = os.path.abspath(__file__)
-
-
-# chain 910 (session 23018): a condition the engine's list (engine.CONDITION) holds since the fourth twenty, which this answer reads
-CONDITIONS_READ = (r"summers?", r"winters?", r"springs?", r"autumns?")      # the season named is the season read

@@ -81,13 +81,7 @@ def _best(w):
 CONDITION = re.compile(r"\b(excluding|exclusive of|except|other than|apart from|not counting|leaving out|weekdays?|weekends?|business days|"
                        r"on peak|on-peak|off peak|off-peak|peak hours|inflation|real terms|constant dollars|per customer|per household|"
                        r"per capita|average (?:residential |commercial |industrial )?customer|(?:larger|bigger|greater|smaller) than|"
-                       r"at least \d[\d,]*|\d[\d,]* (?:mw|megawatts?) or (?:more|larger)|because of|due to|caused by|refuel\w*|"
-                       # chain 910 (session 23018, the fourth twenty): hours of the day, a season, a count of days, a size of customer or
-                       # project, a stage of the queue: each was dropped by an older card and the whole period or population given
-                       r"(?:solar|sunlight|daylight|daytime|evening|morning|afternoon|nighttime|overnight|midday) hours?|"
-                       r"summers?|winters?|springs?|autumns?|how many days|"
-                       r"(?:largest|biggest|smallest) (?:\w+ ){0,2}(?:customers?|projects?|loads?|plants?|generators?|users?|buyers?)|"
-                       r"financial security|security deposit|site control)\b")
+                       r"at least \d[\d,]*|\d[\d,]* (?:mw|megawatts?) or (?:more|larger)|because of|due to|caused by|refuel\w*)\b")
 
 
 def pick(question):
