@@ -1,0 +1,49 @@
+read  60 questions in warehouse\analysis\research\sixty_c840.json
+read   0 questions in warehouse\analysis\research\sixty_c840_checks.json
+read  10 questions in warehouse\analysis\research\ten_sides_c910.json
+read  10 questions in warehouse\analysis\research\ten_sides_c910_results.json
+read  30 questions in warehouse\analysis\research\thirty_b_c910.json
+read  30 questions in warehouse\analysis\research\thirty_b_c910_results.json
+read  30 questions in warehouse\analysis\research\thirty_b_c910_results_after.json
+read  30 questions in warehouse\analysis\research\thirty_c910.json
+read  30 questions in warehouse\analysis\research\thirty_c910_results.json
+read  30 questions in warehouse\analysis\research\thirty_c_c910.json
+read  30 questions in warehouse\analysis\research\thirty_c_c910_results.json
+read  30 questions in warehouse\analysis\research\thirty_c_c910_results_after.json
+read  30 questions in warehouse\analysis\research\thirty_d_c910.json
+read  30 questions in warehouse\analysis\research\thirty_d_c910_results.json
+read  30 questions in warehouse\analysis\research\thirty_e_c910.json
+read  20 questions in warehouse\analysis\research\twenty_b_c910.json
+read  20 questions in warehouse\analysis\research\twenty_b_c910_results.json
+read  20 questions in warehouse\analysis\research\twenty_b_c910_results_after.json
+read  20 questions in warehouse\analysis\research\twenty_c840.json
+read  20 questions in warehouse\analysis\research\twenty_c840_results.json
+read  20 questions in warehouse\analysis\research\twenty_c840b.json
+read  20 questions in warehouse\analysis\research\twenty_c840b_results.json
+read  20 questions in warehouse\analysis\research\twenty_c840c.json
+read  20 questions in warehouse\analysis\research\twenty_c840c_results.json
+read  20 questions in warehouse\analysis\research\twenty_c840d.json
+read  20 questions in warehouse\analysis\research\twenty_c840d_results.json
+read  20 questions in warehouse\analysis\research\twenty_c840e.json
+read  20 questions in warehouse\analysis\research\twenty_c840e_results.json
+read  20 questions in warehouse\analysis\research\twenty_c840f.json
+read  20 questions in warehouse\analysis\research\twenty_c910.json
+read  20 questions in warehouse\analysis\research\twenty_c910_results.json
+read  20 questions in warehouse\analysis\research\twenty_c910_results_after.json
+read  20 questions in warehouse\analysis\research\twenty_c_c910.json
+read  20 questions in warehouse\analysis\research\twenty_c_c910_results.json
+read  20 questions in warehouse\analysis\research\twenty_c_c910_results_after.json
+read  20 questions in warehouse\analysis\research\twenty_d_c910.json
+read  20 questions in warehouse\analysis\research\twenty_d_c910_results.json
+read  20 questions in warehouse\analysis\research\twenty_d_c910_results_after.json
+read  20 questions in warehouse\analysis\research\twenty_e_c910.json
+read  20 questions in warehouse\analysis\research\twenty_e_c910_results.json
+read  20 questions in warehouse\analysis\research\twenty_e_c910_results_after.json
+read  46 questions in site\data\research\answers.json
+read  60 questions in site\data\research\sixty_c840.json
+read  20 questions in site\data\research\twenty_c840.json
+questions (each wording once): 445 | modules now: 54 | picks that moved: 4 | taken by interconnection_time_states: 4
+MOVED (warehouse\analysis\research\thirty_d_c910.json): none (place) -> interconnection_time_states: How long did solar projects in Arizona take from interconnection request to commercial operation, against Nevada?
+MOVED (warehouse\analysis\research\thirty_d_c910.json): none (none) -> interconnection_time_states: In which five states did battery projects wait longest between interconnection request and operation?
+MOVED (warehouse\analysis\research\thirty_d_c910.json): none (none) -> interconnection_time_states: Which Texas counties saw wind projects wait longest from interconnection request to operation?
+MOVED (warehouse\analysis\research\thirty_d_c910.json): none (none) -> interconnection_time_states: In which states do solar projects reach operation fastest after their interconnection request?

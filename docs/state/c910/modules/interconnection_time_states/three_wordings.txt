@@ -1,0 +1,19 @@
+W1: In which states did projects take longest from interconnection request to commercial operation?
+   pick: interconnection_time_states
+   log: research: interconnection_time_states picked (its words: interconnect, how long,  which state, request)
+   log: research: the Python file printed 54 numbers, all matched; Stata not run here (no Stata on this machine)
+   interconnection_time_states | python_all_matched True (54 of 54 numbers reprinted)
+      Of the 7 states with at least 10 projects that reached commercial operation in 2021 to 2025 in the regions read, they took longest from interconnection request to operation in California, a median 95.45 months (74 projects); then Kansas 84.2 months (11), Oklahoma 71.6 months (19), Georgia 64.05 months (12), Florida 54.4 months (115)
+W2: Which states had the longest median time from interconnection request to operation?
+   pick: interconnection_time_states
+   log: research: interconnection_time_states picked (its words: interconnect, how long,  which state, request)
+   log: research: the Python file printed 54 numbers, all matched; Stata not run here (no Stata on this machine)
+   interconnection_time_states | python_all_matched True (54 of 54 numbers reprinted)
+      Of the 7 states with at least 10 projects that reached commercial operation in 2021 to 2025 in the regions read, they took longest from interconnection request to operation in California, a median 95.45 months (74 projects); then Kansas 84.2 months (11), Oklahoma 71.6 months (19), Georgia 64.05 months (12), Florida 54.4 months (115)
+W3: By state, where did projects wait longest between their interconnection request and commercial operation?
+   pick: interconnection_time_states
+   log: research: interconnection_time_states picked (its words: interconnect, how long,  which state, request)
+   log: research: the Python file printed 54 numbers, all matched; Stata not run here (no Stata on this machine)
+   interconnection_time_states | python_all_matched True (54 of 54 numbers reprinted)
+      Of the 7 states with at least 10 projects that reached commercial operation in 2021 to 2025 in the regions read, they took longest from interconnection request to operation in California, a median 95.45 months (74 projects); then Kansas 84.2 months (11), Oklahoma 71.6 months (19), Georgia 64.05 months (12), Florida 54.4 months (115)
+three wordings: picked by interconnection_time_states, numbers equal, Python matched: True

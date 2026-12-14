@@ -1,0 +1,58 @@
+# Chain 910 (session 23028): probe questions for interconnection_time_states, written before the answer was first run
+# the three it was written for, as typed
+In which five states did solar projects take longest from interconnection request to operation?
+How long did projects in Arizona take from interconnection request to commercial operation, against Nevada?
+In which Texas counties did wind projects wait longest between interconnection request and operation?
+# its own question, three wordings
+In which states did projects take longest from interconnection request to commercial operation?
+Which states had the longest median time from interconnection request to operation?
+By state, where did projects wait longest between their interconnection request and commercial operation?
+# rankings: a count, the other end, a fuel, a year
+In which three states did projects take shortest from interconnection request to operation?
+Which two states had the fastest projects from interconnection request to operation in 2025?
+In which states did wind projects take longest from interconnection request to operation?
+In which states did battery projects take longest from interconnection request to operation?
+In which states did gas projects take longest from interconnection request to operation?
+Which twenty states had the longest interconnection waits from request to operation?
+# a state named, and two or three
+How long did projects in Florida take from interconnection request to commercial operation?
+How long did projects in the state of Texas take from interconnection request to operation?
+How long did projects in Georgia take from interconnection request to operation, against Florida and Oklahoma?
+How long did solar projects in Florida take from interconnection request to operation compared with Texas, by state?
+How long did projects in Arizona take from interconnection request to commercial operation?
+How long did projects in Virginia take from interconnection request to commercial operation?
+How long did projects in Idaho take from interconnection request to operation in 2012?
+How long did projects in Kansas take from interconnection request to operation in 1990?
+# counties
+In which Texas counties did projects wait longest between interconnection request and operation?
+In which California counties did projects take longest from interconnection request to operation?
+Which three counties of Texas had the shortest time from interconnection request to operation?
+How long did projects in Kern County, California take from interconnection request to operation?
+How long did projects in Hill County, Texas take from interconnection request to operation?
+How long did projects in Travis County, Texas take from interconnection request to operation?
+How long did projects in Contra Costa County, California take from interconnection request to operation?
+Which counties had the longest wait from interconnection request to operation?
+In which counties of Texas and Oklahoma did projects take longest from interconnection request to operation?
+# must stay where they were: a grid's names with no word of a state or county
+How long did projects take in Texas?
+How long did projects take from interconnection request to commercial operation in Texas?
+How long did projects take from interconnection request to commercial operation in ERCOT?
+How long did solar projects take from interconnection request to operation in ERCOT against CAISO?
+How long did solar projects take from interconnection request to operation in Texas against California?
+How long did projects in the United States take from interconnection request to commercial operation?
+# must be refused or left to another: a held grid, PJM, another measure, a period, a region, now
+In which states did projects take longest from interconnection request to operation, New York included?
+How long did projects in Minnesota take from interconnection request to commercial operation?
+How long did projects in PJM states take from interconnection request to operation?
+In which states did the most MW withdraw from the interconnection queue?
+How many projects in Arizona reached operation after an interconnection request?
+In which states did interconnection cost the most per MW and take longest?
+In which states did projects take longest from interconnection request to operation in March 2024?
+In which states did projects take longest from interconnection request to operation since 2015?
+In which states of the Southeast did projects take longest from interconnection request to operation?
+In which states do projects wait longest today from interconnection request to operation?
+In which states did projects take longest from interconnection request to operation in 2020 and 2024?
+What was the longest any project in Florida took from interconnection request to operation?
+Which state has the most solar capacity in its interconnection queue?
+In which states did hydro projects take longest from interconnection request to operation?
+How long did projects in AZ take from interconnection request to commercial operation?
