@@ -16,6 +16,7 @@ import os
 import re
 import subprocess
 import sys
+import tempfile
 import unittest
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -99,7 +100,99 @@ class TheSource(unittest.TestCase):
             self.assertIn("refuse_place(", body, call)
 
 
+# What erw.private writes at the top of a typed table and of an answer, and in a run's manifest. A tracked data file
+# that holds one is a reader's own rows or figures in the repository.
+PRIVATE_MARKS = ("# PRIVATE. A reader's own rows", "# License: private",
+                 "PRIVATE. This folder holds the reader's own figures", '"license": "private"')
+DATA_FILES = ("*.csv", "*.tsv", "*.txt", "*.json")
+
+
+def private_files(folder):
+    """The tracked data files of a git folder that hold a mark of erw.private's, or rows whose x_license is private.
+    None when the folder is not a clone or git is not there."""
+    def grep(*args):
+        try:
+            done = subprocess.run(["git", "-C", folder, "grep", "-l", "-I", "-F", *args, "--", *DATA_FILES],
+                                  capture_output=True, text=True, encoding="utf-8", timeout=600)
+        except (OSError, subprocess.TimeoutExpired):
+            return None
+        return None if done.returncode > 1 else [x for x in done.stdout.splitlines() if x]
+
+    marked = grep(*[a for m in PRIVATE_MARKS for a in ("-e", m)])
+    licensed = grep("-e", "x_license")
+    if marked is None or licensed is None:
+        return None
+    found = set(marked)
+    for name in licensed:
+        if not name.endswith((".csv", ".tsv")):
+            continue
+        with open(os.path.join(folder, name), encoding="utf-8", errors="replace") as f:
+            rows = [x.rstrip("\r\n") for x in f if not x.startswith("#")][:50]
+        if not rows:
+            continue
+        sep = "\t" if name.endswith(".tsv") else ","
+        head = [c.strip().strip('"') for c in rows[0].split(sep)]
+        if "x_license" not in head:
+            continue
+        at = head.index("x_license")
+        for row in rows[1:]:
+            cells = row.split(sep)
+            if len(cells) > at and cells[at].strip().strip('"') == "private":
+                found.add(name)
+                break
+    return sorted(found)
+
+
 class NothingPrivateInTheRepository(unittest.TestCase):
+    def test_no_tracked_data_file_is_a_typed_private_table_or_a_private_answer(self):
+        found = private_files(ROOT)
+        if found is None:
+            self.skipTest("not a clone, or git is not on this machine")
+        self.assertEqual(found, [], "a reader's own rows or figures are in the repository: take the file out of "
+                                    "the commit (and out of the branch's history) before anything lands")
+
+    def test_the_marks_looked_for_are_the_ones_the_package_writes_and_the_search_finds_them(self):
+        intake = src("package", "src", "erw", "private", "intake.py")
+        self.assertIn('f"# PRIVATE. A reader\'s own rows, typed on this machine by erw.private', intake)
+        self.assertIn('f"# License: {LICENSE}.', intake)
+        self.assertIn('LICENSE = "private"', src("package", "src", "erw", "private", "workspace.py"))
+        run = src("package", "src", "erw", "private", "run.py")
+        self.assertIn('PRIVATE_LINE = "PRIVATE. This folder holds the reader\'s own figures.', run)
+        for name in ("run.py", "load.py", "meter.py"):
+            self.assertIn('"license": LICENSE', src("package", "src", "erw", "private", name), name)
+        # a clone made here, holding the forms a workspace's files take: every one is found, and a plain file is not.
+        # The rows are made up by this test: invented numbers, not data.
+        with tempfile.TemporaryDirectory() as tmp:
+            def git(*args):
+                return subprocess.run(["git", "-C", tmp, *args], capture_output=True, text=True, encoding="utf-8")
+
+            try:
+                made = git("init", "-q")
+            except OSError:
+                self.skipTest("git is not on this machine")
+            if made.returncode:
+                self.skipTest("git could not make a repository in a temporary folder")
+            files = {
+                "typed.csv": "# PRIVATE. A reader's own rows, typed on this machine by erw.private (made up)\n"
+                             "entity,variable,ts_utc,value\nmine:a,energy_use,2026-01-01T00:00:00Z,1\n",
+                "second_line.csv": "# made up by a test\n# License: private. Not ERW data.\nentity,value\nmine:a,1\n",
+                "runs/one/answer.txt": "ERW private run: made up by a test\nPRIVATE. This folder holds the reader's "
+                                       "own figures. License: private. Not ERW data.\n",
+                "runs/one/run.json": '{\n "run": "bills",\n "license": "private"\n}\n',
+                "runs/one/inputs_private.csv": "entity,variable,value,x_license\nmine:a,bill_amount,1.0,private\n",
+                "plain.csv": "# a public table, made up by a test\nentity,variable,value,x_license\na,b,1,public\n",
+                "codebook.csv": "name,meaning\nx_license,the license of a row; private in a reader's own table\n",
+                "note.md": "A typed table begins `# PRIVATE. A reader's own rows` and says `# License: private`.\n",
+            }
+            for name, text in files.items():
+                path = os.path.join(tmp, *name.split("/"))
+                os.makedirs(os.path.dirname(path), exist_ok=True)
+                with open(path, "w", encoding="utf-8", newline="\n") as f:
+                    f.write(text)
+            git("add", "-A")
+            self.assertEqual(private_files(tmp), ["runs/one/answer.txt", "runs/one/inputs_private.csv",
+                                                  "runs/one/run.json", "second_line.csv", "typed.csv"])
+
     def test_every_file_of_the_fixture_folder_says_it_is_a_fixture(self):
         folder = os.path.join(ROOT, "package", "tests", "fixtures", "private")
         names = sorted(os.listdir(folder))

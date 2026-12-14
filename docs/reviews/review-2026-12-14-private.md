@@ -69,7 +69,7 @@ What you should see:
 - A large load that turns off or moves its energy in answer to the price. The load run is a flat load's; the meter run prices what a meter recorded.
 - The meter run on the real interval table (see above).
 - Bills with energy sent back to the grid, bills split across rates, gas, PDFs.
-- A refusal by the validator, the uploader and the loader of any file whose header says `License: private` (a second lock; question 3).
+- A refusal by the validator, the uploader and the loader of any file whose header says `License: private` (question 3). Built in its place for now: the gate's test stops a landing when a tracked data file is a typed private table, a private answer, a run's manifest or rows marked `private`. It stops a landing, not a push.
 - `docs/methods/packages.md` and `package/llms.txt` do not name `erw.private` yet (the first is the three packages' one specification; the second is generated).
 - No real bill was read by this chain, and none was asked for.
 

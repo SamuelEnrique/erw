@@ -146,6 +146,8 @@ Everything is in the one folder. `python -m erw.private list` says what it holds
 - Do not turn one of your files into a test fixture. A fixture is invented from nothing.
 - Do not name a label after a street, a person or an account.
 
+If a file does get added by mistake: the gate's test (`tests/test_session24003_private.py`) searches every tracked `.csv`, `.tsv`, `.txt` and `.json` file for the first lines the package writes on a typed table and on an answer, for a run's manifest and for rows whose `x_license` is `private`, and a branch that holds one does not land. That is a stop before `main`, not before a push: a branch pushed to GitHub is already public. So look before you commit (`git status`), and if one was pushed, take it out of the branch's history, not only out of the next commit.
+
 ## What it cannot do yet
 
 - **Wholesale outside Texas.** The ERW's monthly hub prices for the other grids are not under a public license on 14 December 2026, and a private run reads public tables only. For another state the wholesale columns are empty and the answer says so. The retail side works for every state.
