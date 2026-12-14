@@ -87,6 +87,7 @@ STATUS_MAP = {
             "IA FULLY EXECUTED/COMMERCIAL OPERATION": "completed",
             "IA FULLY EXECUTED/ON SUSPENSION": "suspended",
             "IA FULLY EXECUTED/ON SCHEDULE": "active", "IA PENDING": "active", "DISIS STAGE": "active",
+            "DISIS PHASE TWO": "active",  # chain 900, 14 December 2026: first in the queue of that week; a study phase, as DISIS STAGE
             "FACILITY STUDY STAGE": "active", "SPECIAL STUDY": "active", "ERAS": "active", "ICS": "active"},
     "isone": {"Active": "active", "Withdrawn": "withdrawn", "Completed": "completed"},
     "pjm": {"Active": "active", "Withdrawn": "withdrawn", "In Service": "completed",

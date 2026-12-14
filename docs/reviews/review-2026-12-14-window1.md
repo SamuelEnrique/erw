@@ -2,22 +2,94 @@
 
 Short bullets, newest first. Times UTC. Model spend: USD 0. Progress, one line a step: `docs/state/progress_c900.md`.
 
-## Where each part stands (12:57 UTC)
+## Where each part stands (14:26 UTC)
 
-- **The daily run:** the Supabase load step's fault of 11 December is mended and landed (11:29). Today's 14:00 run
-  shows whether it is green; read here after it.
+- **The daily run:** the Supabase load step's fault of 11 December is mended and landed (11:29). GitHub's daily run
+  starts at 14:00 UTC and the data machine's at 17:00 UTC; both are read here when they end.
 - **AVERT's two tables:** registered and landed (12:33).
-- **A, the impact pathway:** done, `docs/accelerator/impact_pathway.md`, every line from `runs/c900/`.
+- **A, the impact pathway:** done, `docs/accelerator/impact_pathway.md`, every line from `runs/c900/`. Oncor's queue
+  added as [E6] (13:44).
 - **B, Monday's path:** walked, `docs/reviews/demo-2026-12-14.md` (one row a step, with the fallback).
 - **C, ancillary income between two bounds:** built and checked on a local build (internal view, ERCOT only; reviewer
   links 0 faults). It lands after 14:30 PST.
 - **D, SPP's wind gap:** SPP's posted 2025 files equal the table; they agree with the monitor's page 82, not its page 54. SPP stays internal until you say which it must match.
-- **E, large-load waits:** Ontario followed (Canada, internal); Texas's history and Oncor's queue by quarter
-  (internal). Continuing.
+- **E, large-load waits:** Ontario followed (Canada, internal). Texas's history, Oncor's queue by quarter, PG&E's
+  pipeline by stage (internal). The four queues already followed brought current (13:28). No other public list of
+  load requests found (six more leads read today). Alberta's data-centre load by copy (14:00). The waits note's text for after 20 December is drafted.
+- **Landed 13:37:** C905-1 with these notes. **Next landings:** C915-1 and C905-1's newer head after 16:15 UTC;
+  Part C and C910-1, -2, -4, -5 and -6 after 22:30 UTC.
 - **For your decision:** the branch `wip/c900-notes` (12:36 below).
 
 ## Newest first
 
+- **18:18 The daily run's live load, from its own log:** 61 tables loaded, 110,898 rows written, the database at
+  1,922.8 MB after the vacuum (warning line 6,000, limit 7,500). Two tables held as the loader is built to: the news
+  index (model-built, older here than live) and the sources list. **For your decision:** the live sources list has one
+  entry no longer in `sources.csv` ("IEA – International Energy Agency"); only a person removes it
+  (`python warehouse/supabase/load.py --prune`), and until then the sources table stays held.
+- **18:18 Found and mended (lands in the next landing): SPP's queue.** The daily run's SPP queue step failed on a new
+  status in SPP's file, "DISIS PHASE TWO" (last read fine on 7 December). Mapped as active, as SPP's "DISIS STAGE" is,
+  with a test. Until it lands and runs, SPP's queue table stays at its 7 December copy.
+- **17:52 The daily run's live load ran to its end today,** for the first time since 10 December: the live database
+  shows the load's closing vacuum at 17:21 UTC. The run itself is still going (3 h 26 min, longer than on 13
+  December), so its full result comes later. Every landing waits for it to end.
+- **15:17 For your decision: window 910's row C910-8, left out of tonight's Research landing.** It makes the
+  Research page send questions with one of five kinds of condition (hours of the day, a season, a count and two more)
+  to the planner, a model call, where main gives a written answer at no cost. The API key is at its usage limit until
+  1 January 2027, and this chain spends nothing on models. Its row says it can be left out. Its tests passed here (305
+  research tests). It lands when you say so.
+- **14:55 Windows 915 and 910 sent newer heads; merged and tested, nothing landed.** C915-1's seal mend (429 passed,
+  6 skipped) lands after 16:15; window 915 notes its seal sweeps have never run on Linux, where the gate runs, so the
+  gate is their first Linux run. C910-7 (mends from a third twenty) lands after 22:30.
+- **14:29 For your read: Alberta's median wait is mostly reductions.** Of Alberta's 45 measured requests to
+  energized, 21 lower a load's contracted demand (megawatts below zero), at 2.37 to 4.86 months; they set the overall
+  median of 5.55 to 8.77 months. The 24 that add load take 40.20 to 40.87 months. The connector labels the reductions
+  "megawatts not a number". Which figure the summary and Ask give for Alberta is yours to decide; nothing changed.
+  Summing a request's phases, as the operator's decks do, moves 2 of 165 Alberta requests to another size class.
+- **14:28 Part E: Alberta's decks reproduced, and a reading of Alberta's megawatts for your read.** The operator's
+  data-centre figures (22 projects and 11,834 MW in March 2025; "over 20,000 MW" in September 2025) come out exactly
+  from its own list when the generator-with-data-load rows are counted and the three energization columns are added
+  (20,125.9 MW in September 2025; 65 projects and 27,804.8 MW on 1 December 2026). The connector reads only the first
+  energization, so every Alberta request in the waits table is sized, and size-classed, by its first phase. Not
+  changed; the choice of reading is yours.
+- **14:26 Two newer rows from the other windows, merged and tested; nothing landed.** Window 905 asks for a
+  newer head of C905-1 (`60595689f`: its fit check's code and a test, 574 passed, 1 skipped); it lands after 16:15.
+  Window 910 adds C910-6 (two Research answers: a queue's share by fuel, retail prices over the last months held;
+  286 research tests passed); it lands after 22:30 with the rest of window 910's rows, because Research is on
+  Monday's path. Its two lines for the Research method note wait for 20 December with the others (AF14).
+- **14:00 Part E: Alberta's data-centre load, copy by copy.** From the operator's saved project lists (no request):
+  "Data Load" first appears on 12 November 2024 (12 projects, 6,455.0 MW) and stands at 55 projects and 19,363.8 MW
+  on 1 December 2026. A floor: rows listed as a generator with a load are not counted. The operator's own decks say
+  22 projects and 11,834 MW (March 2025) and "over 20,000 MW" (September 2025), against 18 and 10,775.0 MW, and
+  15,080.9 MW, here. The gap is stated, not explained. For your read.
+- **13:51 Part E: waits to energized, by size.** Of 88 requests of 300 MW and over (Alberta, Bonneville,
+  New York), 5 have reached energized in the copies read, all Bonneville's: 93.27 to 103.82 months (median range). Alberta's
+  overall median of 5.55 to 8.77 months comes mostly from reductions of contracted demand (corrected at 14:29: first
+  written here as requests without a numeric size). Its requests in the numbered classes took 37.82 to 42.84 months. Table in the Part E document.
+- **13:46 Found and mended (lands after 16:15): 10 bytecode files tracked on main.** Window 905's branch committed
+  `warehouse/thesis/__pycache__/*.pyc`, which `.gitignore` excludes, and C905-1 carried them onto main at 13:37. Python
+  rewrites them when the thesis code runs, which leaves tracked files changed in a checkout. The next landing untracks
+  them (the files stay on disk), and the landing file asks window 905 to untrack them on its branch.
+- **13:46 For your decision: keeping every copy of the four queues.** The waits note asks that every new
+  copy be kept, but nothing pulls them on a schedule: the last pull was 16 November, and today's was by hand. A weekly
+  pull of the publishers' current copies would cost about 6 requests a week (490 of the 1,500 approved are spent). Yes
+  or no. Part E also read WAPA (its robots file forbids every page) and Québec (terms: personal, non-commercial use
+  only; the list has no dates). Neither gives a wait.
+- **13:41 Landed: C905-1 and this window's notes (`6173ffb67`).** Window 905's fit check for Thesis
+  Builder (code and tests only), the demo sheet's Grid reload note, Part D's check of twelve months, and Part E's
+  reads. Snapshot before and after: 29 pages, 0 differences, as expected. Thesis Builder's two method notes wait for
+  20 December (row AF12): a reviewer can open their pages.
+- **13:36 The other windows' rows, and when each lands.** C905-1 (Thesis Builder's fit check) is in
+  the landing now. C915-1 (the private data package) lands after 16:15 UTC: 185 of its tests pass here, and its new
+  method note `/data/methods/private_data` is linked from no page a reviewer opens (checked on a local build). Its
+  own question 1 to you (land before 20 December, default yes) is answered by that default. C910-1 and C910-4 (typed
+  questions in Research) and C910-2 (documents) land after 22:30 UTC: Research is on your Monday path. C910-3 is not
+  requested.
+- **13:28 Part E: the four queues already followed are brought current.** New copies from NYISO, Grant County PUD,
+  Bonneville and Alberta (6 requests). 32 more waits are measured. Alberta's median wait from request to energized is
+  now 5.55 to 8.77 months, from 8.66 to 10.66: one short new wait shifted the middle of 45. No other publisher was
+  found that posts a list of load requests: four more leads were read today, and 122 utilities' rules were read in
+  November.
 - **13:12 Part D, closed as far as SPP's data reach: no revision explains the 4.2 percent.** SPP's twelve
   monthly files of 2025, as posted today, equal the table month by month (to 0.1 MWh). Wind redispatch and manual
   curtailment averaged 1,313.6 MW. The market monitor prints 1,382 MW on page 54 and "just over 1,300 MW" on page

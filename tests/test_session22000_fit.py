@@ -141,8 +141,9 @@ class Check(unittest.TestCase):
         self.assertTrue(any("by its words only" in ln for ln in FT.lines(r)))
 
     def test_own_ids_names_the_rules_series(self):
-        is_own = FT.own_ids("Merchant battery storage in ERCOT")
-        self.assertTrue(is_own("erw:ercot_as_prices_monthly|ercot:ECRS|mcpc_dam_mean"))
+        is_own = FT.own_ids("curtailment")
+        self.assertTrue(is_own("erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh"))
+        self.assertFalse(is_own("erw:caiso_curtailment_profile|caiso:ISO|battery_charging_mwh"))      # chain 905: none about batteries
         self.assertFalse(is_own("erw:storage_buildout_monthly|us:total|battery_operating_mw"))
         self.assertFalse(is_own("eia:generation:SUN"))
         self.assertIsNone(FT.own_ids("hydrogen electrolyzers"))
@@ -404,6 +405,40 @@ class NicheTwo(unittest.TestCase):
         finally:
             self.run._ROWS_GONE[:] = []
             self.run._SCOPE_GONE[:] = []
+
+    def test_a_grid_operator_and_a_gone_row_leave_the_companies_lead(self):
+        self.run._ROWS_GONE[:] = ["ESS Tech, Inc."]
+        try:
+            t = ("The companies are makers such as Tesla and ESS Tech, Inc., and developers such as Avantus, Arevon Energy and "
+                 "and the California Independent System Operator as grid operator.")
+            out = self.run.gone_from_lead({"text": t}, [{"name": "Tesla"}, {"name": "Avantus"}, {"name": "Arevon Energy"}], lambda *_: None)
+            self.assertNotIn("ESS", out["text"])
+            self.assertNotIn("Operator", out["text"])
+            self.assertIn("such as Avantus and Arevon Energy.", out["text"])
+        finally:
+            self.run._ROWS_GONE[:] = []
+
+    def test_one_terminal_is_named_by_its_place(self):
+        s = {"title": "LNG exports from Cameron, LA in the month (EIA, point of exit)"}
+        self.assertEqual(self.run.place_of_code("Monthly export volume at one US LNG terminal (series code YCAM-Z00) was 57,460 MMcf.", s),
+                         "Monthly export volume at Cameron, LA was 57,460 MMcf.")
+        self.assertEqual(self.run.place_of_code("LNG export prices rose in September 2026", s, None, "trend 3 title"),
+                         "Cameron, LA: LNG export prices rose in September 2026")
+
+    def test_a_month_title_is_read_against_the_month_before(self):
+        pts = [[f"2025-{i:02d}-01", 6.5] for i in range(1, 13)] + [["2026-08-01", 8.01], ["2026-09-01", 7.17]]
+        s = {"points": pts, "freq": "P1M", "title": "price of LNG exported from Sabine Pass, LA in the month"}
+        self.assertEqual(self.run.title_direction("LNG export prices rose in September 2026", s),
+                         "LNG export prices were higher than a year earlier in September 2026")
+        self.assertEqual(self.run.title_direction("LNG export prices are tracked month by month for one terminal", s),
+                         "LNG export prices were higher than a year earlier in September 2026")
+
+    def test_financings_are_not_rounds(self):
+        f = {"text": "Among the private rounds found is Arevon Energy's USD 920 million financing."}
+        out = self.run.financings_word(f, [{"kind": "Project financing package"}], lambda *_: None)
+        self.assertIn("financings found", out["text"])
+        self.assertNotIn("private financings", out["text"])
+        self.assertEqual(self.run.financings_word(f, [{"kind": "Series A"}], lambda *_: None), f)
 
     def test_the_capital_lead_cites_the_rows_it_names(self):
         rows = [{"company": "Piq Energy", "sources": ["S65"]}, {"company": "Critical Loop", "sources": ["S66"]}]

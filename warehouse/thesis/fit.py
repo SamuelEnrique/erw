@@ -167,8 +167,11 @@ NICHES = [
      "names": ["us lng export terminals", "lng exports", "us lng exports", "lng export terminals"],
      "question": "How much liquefied natural gas do US terminals export, and at what price?",
      "own": [own("eia_gas_trade_monthly", r"eia:N9133US2", r"export_volume", "US LNG exports", "US LNG exports in the month, all terminals (EIA)"),
-             own("eia_lng_exports_monthly", r"eia:NGM_EPG0_ENG_Y(SPL|CPT|CCPL|CAM|FPT|CRP|ELBA|PLAQ)-Z00_MMCF", r"export_volume", "LNG exports by terminal", "LNG exports of one terminal in the month (EIA)"),
-             own("eia_lng_exports_monthly", r"eia:NGM_EPG0_PNG_Y(SPL|CPT|CCPL|CAM|FPT|CRP|ELBA|PLAQ)-Z00_DMCF", r"export_price", "LNG export price", "the price of one terminal's LNG exports in the month (EIA)")],
+             # chain 905 (both readers of LNG try 1: two trends on "Cameron, LA", a terminal whose owner the report never
+             # named, picked as the catalog's first): the terminal series are Sabine Pass's, the first US export terminal
+             # and Cheniere's, a company every LNG report names
+             own("eia_lng_exports_monthly", r"eia:NGM_EPG0_ENG_YSPL-Z00_MMCF", r"export_volume", "LNG exports by terminal", "LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA)"),
+             own("eia_lng_exports_monthly", r"eia:NGM_EPG0_PNG_YSPL-Z00_DMCF", r"export_price", "LNG export price", "the price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA)")],
      "near": []},
     {"key": "ev_fast_charging", "name": "Public EV fast charging in the US",
      "names": ["public ev fast charging in the us", "public ev fast charging", "ev fast charging", "electric vehicle fast charging", "ev charging networks"],
@@ -370,7 +373,8 @@ def own_ids(niche):
     entry = match(niche)
     if entry is None:
         return None
-    return lambda sid: any(rule_matches(r, _id_entry(sid)) for r in entry["own"])
+    own_ = [r for r in entry["own"] if not BATTERY.search(f"{r['measure']} {r['what']}")]      # chain 905: none about batteries
+    return lambda sid: any(rule_matches(r, _id_entry(sid)) for r in own_)
 
 
 def _id_entry(sid):

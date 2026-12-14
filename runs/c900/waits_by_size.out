@@ -1,0 +1,17 @@
+warehouse/output/large_load_waits.csv: request to energized, by publisher and size class (the table's size_class, megawatts as last written)
+publisher                                     size class             requests measured  lower  median months (at least to at most)
+Alberta Electric System Operator (Canada)     100 to under 300 MW           6        0      4  (fewer than five measured: no median)
+Alberta Electric System Operator (Canada)     20 to under 100 MW           55        7     38  42.58 to 42.84
+Alberta Electric System Operator (Canada)     300 MW and over              26        0     26  (fewer than five measured: no median)
+Alberta Electric System Operator (Canada)     megawatts not a number       34       21      3  2.37 to 4.86
+Alberta Electric System Operator (Canada)     under 20 MW                  73       17     38  37.82 to 38.90
+Bonneville Power Administration               100 to under 300 MW          30        2     28  (fewer than five measured: no median)
+Bonneville Power Administration               20 to under 100 MW           51       10     41  70.36 to 123.56
+Bonneville Power Administration               300 MW and over              46        5     40  93.27 to 103.82
+Bonneville Power Administration               megawatts not a number       38       33      3  46.03 to 152.02
+Bonneville Power Administration               under 20 MW                  84       28     48  77.08 to 135.06
+Grant County Public Utility District          20 to under 100 MW            1        0      1  (fewer than five measured: no median)
+New York ISO                                  100 to under 300 MW          26        1     22  (fewer than five measured: no median)
+New York ISO                                  20 to under 100 MW           17        1     14  (fewer than five measured: no median)
+New York ISO                                  300 MW and over              16        0     16  (fewer than five measured: no median)
+New York ISO                                  under 20 MW                   1        0      1  (fewer than five measured: no median)

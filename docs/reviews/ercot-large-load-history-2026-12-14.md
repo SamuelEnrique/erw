@@ -6,6 +6,21 @@ the data machine, `warehouse/output/analysis_internal/ercot_large_load_overview.
 every release, read by no page). No request-level list exists for Texas: ERCOT publishes totals only
 (`docs/methods/large_load_waits.md`, "ERCOT (Texas): aggregates only"), so what dated copies give is totals over time.
 
+**This document holds all of Part E, not only ERCOT.** In order below:
+
+| Section | Jurisdiction | What it gives | Waits measured? |
+|---|---|---|---|
+| The figures | ERCOT (Texas) | approved to energize, May 2023 to November 2026, totals | no: totals only |
+| Oncor's LC&I queue | Oncor (inside ERCOT) | requests and GW by quarter, March 2024 to September 2026 | no: stocks |
+| Ontario | IESO (Canada) | 248 load proposals followed in 15 copies | yes: ranges by stage |
+| Leads not read | PNNL, Georgia, BC Hydro, Dominion, Southern, Entergy, Xcel, AEP, Berkeley Lab, PSE, CAISO, ISO-NE, Québec, WAPA, other Canadian utilities, Duke, SPP | why each gives no wait | no |
+| PG&E | PG&E (California) | data-center pipeline by stage, February 2025 to September 2026 | no: stocks |
+| Brought current | NYISO, Grant County PUD, Bonneville, Alberta | today's copies; 32 more waits measured | yes |
+| By size class | Alberta, Bonneville, New York | request to energized by size | yes |
+| Alberta's data-centre load | Alberta (Canada) | Data Load MW by copy, November 2024 to December 2026 | no: stocks |
+| Data centres by name | Alberta, Bonneville, New York | request to energized, named data centres against the rest | yes |
+| Alberta's megawatts | Alberta (Canada) | reductions against additions; phases summed | yes |
+
 ## What was read
 
 - ercot.com's robots file first (12:07 UTC): `/files/docs/` is not disallowed; no AI agent is named; no crawl delay.
@@ -175,6 +190,44 @@ Script `runs/c900/ieso_waits.py` (its docstring is the method in full), output `
   190 GW of load requests at various stages of development"; on 12 February 2026, "signed agreements for an additional
   28 gigawatts (GW) of load since last October, bringing the incremental demand to 56 GW of new load by 2030"
   (`runs/c900/aep_read.out`). Two dated statements, not a series; nothing written to a table.
+- **Berkeley Lab's large-load reviews (session 21022):** three of them read on eta-publications.lbl.gov (robots read
+  first; `/sites/default/files/` is allowed): `wip_lbnl_lllreview_oct_update_2025.pdf` (Last-Modified 7 November
+  2025, 66 pages), `lbnl_lllreview_september_2026.pdf` (27 August 2026, 62 pages) and `lbnl_lllreview_112026_vs2.pdf`
+  (28 October 2026, 69 pages), by `runs/c900/lbnl_lll.py`. They summarise other reports and list no utility's requests,
+  so no wait comes from them. The files and their text stay on the data machine.
+- **Puget Sound Energy's interconnection queue page** (robots: nothing disallowed): the address a search gave
+  (`/pages/transmission/transmission-services/interconnection-queue`) now redirects to PSE's 404 page. Not followed
+  further.
+- **CAISO's informational report on large loads and co-located loads** (FERC Docket EL26-71, 20 July 2026, 19 pages;
+  CAISO's robots disallow only `/resources/*`): it describes CAISO's generator interconnection process and its load
+  forecast. It holds no list of load requests.
+- **FERC's order on ISO New England (Docket EL26-72-000, 195 FERC ¶ 61,215, 115 pages, from iso-ne.com):** its
+  footnote 22 cites ISO-NE's Final Draft 2026 Large Load Forecast (27 March 2026) as "noting that there are a couple
+  hundred MW of large loads in the formal study phase". That is FERC's account of ISO-NE's words. ISO-NE's own
+  presentation was not fetched: ISO-NE's terms are on the license record as "needs written permission". The waits
+  note already records that ISO-NE's posted queue lists no load.
+- **Québec (Canada), session 21024:** a load of 5 MW or more (50 kW for cryptocurrency mining) needs the minister's
+  authorization before Hydro-Québec connects it. The ministry's page on that authorization (quebec.ca; robots read
+  first, the page's path not disallowed) lists the companies granted a block as of 30 September 2026: 38 blocks, about
+  1,700 MW in all, cancelled projects included. Each is listed by year of authorization (2023 to 2026), place, sector
+  and project, and one is a data center (2023). The page gives no megawatts per project and no request or decision
+  date, so no wait comes from it. The ministry's access-to-information answer of 7 October 2026 (5 pages) holds its
+  list as pictures of pages only, and was not read. **Terms:** quebec.ca's conditions of use make the site available
+  "exclusivement pour usage personnel et non commercial", and reproduction needs the government's authorization
+  (its copyright page). No license verdict is on the record. Nothing of it goes to a table or a page, and its archived
+  copies were not asked for. 6 requests (robots files of www.quebec.ca and cdn-contenu.quebec.ca, the page, the PDF,
+  the conditions of use and the copyright page).
+- **Western Area Power Administration (session 21024):** a third-party tracker lists WAPA Sierra Nevada queue entries
+  with "L" codes, which may be load requests. www.wapa.gov's robots file (read 14 December 2026) disallows `/` for
+  every agent, so nothing of wapa.gov was asked for. Its license record (public domain, read 54) does not change that.
+- **Other Canadian utilities (session 21025, one search, no fetch):** for Manitoba Hydro, SaskPower, NB Power, Nova
+  Scotia Power and Hydro One, no published list of load connection requests was found. BC Hydro publishes a business
+  practice for its load interconnection queue, but not the queue (and its terms need permission, above). Alberta's
+  operator's dated "Data Centre Update" decks state the data-centre MW on its project list. That project list is the
+  one already followed, so they were not fetched.
+- **Duke Energy:** already read by the research pass of 13 November (`docs/research/large_load/utilities_2026-11-13.csv`,
+  rows duke-01 to duke-05: "not published"; its semiannual large-load reports to the North Carolina commission were
+  searched then). Today's search found nothing newer.
 - **SPP's High Impact Large Load process**: no request-level list found published; SPP's own figures are aggregates.
 
 ## PG&E (California): the data-center pipeline by stage, quarter by quarter (session 21018)
@@ -209,3 +262,180 @@ other two stages equals it. Where two decks print the same quarter alike, one ro
   decks' "2026 Cluster Study" words; the decks do not say how many MW left and how many came.
 - **CenterPoint (Houston):** its releases of 2023 to 2026 name no queue figure (`runs/c900/centerpoint.out`); its
   slides were not read.
+
+## The queues already followed, brought current (session 21023)
+
+`large_load_waits` was last built on 16 November. On 14 December, robots files read first (NYISO, Grant County PUD
+and Bonneville answered 200 and no rule touches the paths asked; Alberta's operator answered 404, no file; none names
+an AI agent), the connector asked the publishers for their current copies only (`--list --pull --publishers
+nyiso,grantpud,bpa,aeso`; the Archive's listings were not asked again). It made 6 requests: NYISO's workbook, Grant
+County PUD's transmission page and its queue (now at a new address under `/images/2026/Transmission-Queue/`),
+Bonneville's workbook, Alberta's reporting page and its December list. That makes 490 of the connector's 1,500
+requests across every session, and 95.9 MB of 3 GB. The table was rebuilt under the data lock
+(`runs/c900/waits_compare.py`, output `runs/c900/waits_compare.out`):
+
+| Publisher | Requests, 16 Nov | Requests, 14 Dec | Rows measured | Rows a lower bound | Last copy read |
+|---|---|---|---|---|---|
+| Alberta Electric System Operator (Canada) | 217 | 232 | 364 to 367 | 214 to 218 | 2026-12-01 |
+| Bonneville Power Administration | 453 | 458 | 651 to 672 | 583 to 653 | 2026-12-14 |
+| Grant County Public Utility District | 1 | 1 | 0 to 0 | 4 to 4 | 2026-12-02 |
+| New York ISO | 74 | 77 | 176 to 178 | 272 to 278 | 2026-12-09 |
+
+32 rows are measured now that were not on 16 November: 26 Bonneville's, 4 Alberta's and 2 New York's. The summary
+without names (`large_load_wait_summary`, internal, not loaded) was rebuilt from it: 150 rows, 53 of them changed. One
+change is large. Alberta's request to energized now has 45 requests measured, one more than before. Its median moved
+from 8.66 to 10.66 months to 5.55 to 8.77 months. The cause: among the 44 measured before, the middle two ranges began
+at 5.55 and 11.76 months, and the one added wait is short (53 to 78 days). Bonneville's request to energized: 78
+measured, 67.20 to 127.56 months (was 77, 67.52 to 128.53). New York's request to energized: still no request
+measured; 56 lower bounds.
+
+The method note `docs/methods/large_load_waits.md` is open to a reviewer: this bringing current goes there after
+20 December (row AF13).
+
+## Request to energized, by size class (session 21025)
+
+From `large_load_waits` as rebuilt today, by the summary's rules: the median of the shorter ends and the median of the
+longer ends of the measured ranges, in months of 30.4375 days, only where five or more are measured; lower bounds
+(still waiting, or seen in two copies only) counted apart. Size class is the table's own, from megawatts as last
+written. Script `runs/c900/waits_by_size.py`, output `runs/c900/waits_by_size.out`. No request is named.
+
+| Publisher | Size class | Requests | Measured | Lower bounds | Median, months |
+|---|---|---|---|---|---|
+| Alberta (Canada) | under 20 MW | 73 | 17 | 38 | 37.82 to 38.90 |
+| Alberta (Canada) | 20 to under 100 MW | 55 | 7 | 38 | 42.58 to 42.84 |
+| Alberta (Canada) | 100 to under 300 MW | 6 | 0 | 4 | (none) |
+| Alberta (Canada) | 300 MW and over | 26 | 0 | 26 | (none) |
+| Alberta (Canada) | megawatts not a number | 34 | 21 | 3 | 2.37 to 4.86 |
+| Bonneville | under 20 MW | 84 | 28 | 48 | 77.08 to 135.06 |
+| Bonneville | 20 to under 100 MW | 51 | 10 | 41 | 70.36 to 123.56 |
+| Bonneville | 100 to under 300 MW | 30 | 2 | 28 | (fewer than five) |
+| Bonneville | 300 MW and over | 46 | 5 | 40 | 93.27 to 103.82 |
+| Bonneville | megawatts not a number | 38 | 33 | 3 | 46.03 to 152.02 |
+| New York ISO | 100 to under 300 MW | 26 | 1 | 22 | (fewer than five) |
+| New York ISO | 300 MW and over | 16 | 0 | 16 | (none) |
+
+- **Of 88 requests of 300 MW and over at the three publishers, 5 are measured to energized, all Bonneville's.**
+  Alberta's 26 and New York's 16 have all yet to show energized in any copy read.
+- **Alberta's overall median (5.55 to 8.77 months, above) comes mostly from reductions of contracted demand:** the
+  class the connector labels "megawatts not a number" holds, for Alberta, only requests whose megawatts are a number
+  below zero (corrected at 14:29; first written here as requests without a number). 21 of its 45 measured, at 2.37 to
+  4.86 months. Requests of zero megawatts or more: 160, of which 24 measured, at 40.20 to 40.87 months
+  (`runs/c900/aeso_reductions.py`, output `.out`). The overall figure and the by-class figures describe different
+  requests.
+- New York's classes under 100 MW and Grant County PUD's one request: fewer than five measured, no median.
+
+## Alberta (Canada): data-centre load on the operator's project list, copy by copy (session 21026)
+
+From the copies of the Alberta Electric System Operator's connection project list already saved by `large_load_waits`
+(no request), read with the connector's own functions: the rows whose MW Type is "Data Load", not filed as Recently
+Energized or Recently Cancelled. Totals only. Script `runs/c900/aeso_data_load.py`, output
+`runs/c900/aeso_data_load.out` (every copy).
+
+| Copy date | Data Load projects in the stages | MW as written, summed |
+|---|---|---|
+| 2024-10-02 and before | 0 | 0 |
+| 2024-11-12 | 12 | 6,455.0 |
+| 2025-03-04 | 18 | 10,775.0 |
+| 2025-07-25 | 28 | 14,990.0 |
+| 2025-12-05 | 38 | 18,710.7 |
+| 2026-02-02 | 42 | 19,560.5 |
+| 2026-06-10 | 40 | 15,310.1 |
+| 2026-10-09 | 44 | 18,693.0 |
+| 2026-12-01 | 55 | 19,363.8 |
+
+- **The MW Type "Data Load" first stands in the copy of 12 November 2024.** Before it, a data centre carried another
+  load type, so this series cannot run earlier.
+- **Rows the series leaves out:** a generator listed with a load ("Gas + Data Load") is not taken by the connector's
+  reader, so these totals are a floor of the data-centre load the list holds.
+- **Against the operator's own decks** (its large-load page and two "Data Centre Update" decks, fetched 14 December
+  2026; aeso.ca has no robots file; 3 requests; kept on the data machine in `runs/c900/raw_aeso_dc/`):
+  - March 2025 (Last-Modified 20 March 2025), data centres by region: Calgary 8 projects 3,533 MW, Edmonton 6 and
+    3,161, Central 4 and 2,440, Northwest 2 and 2,200, South 2 and 500. That is 22 projects and 11,834 MW, against 18
+    and 10,775.0 MW in this series on 4 March 2025.
+  - September 2025 (Last-Modified 26 September 2025): "over 20,000 MW of data centre load now on the AESO project
+    list", against 15,080.9 MW in this series on 2 September 2025.
+  - **The gap explained (session 21029):** both decks are reproduced from the list itself when every row whose MW
+    Type names a data load ("Data Load" and "Gas + Data Load") is counted and its three demand columns (EN1, EN2 and
+    EN3 DTS MW, the first, second and third energization) are summed. 4 March 2025: 22 projects, 11,834.0 MW, the
+    deck's own figures exactly. 2 September 2025: 33 projects, 20,125.9 MW, against the deck's "over 20,000 MW". On
+    1 December 2026 the same count gives 65 projects and 27,804.8 MW. Scripts `runs/c900/aeso_data_load_all.py` (every
+    copy, the first energization) and `runs/c900/aeso_data_load_en.py` (three copies, three ways), outputs `.out`.
+  - **So EN2 and EN3 are additions, not totals**, and the table above (the connector's reader: MW Type exactly "Data
+    Load", the first energization only) is a floor in two ways. The same reading sets the megawatts, and so the size
+    class, of every Alberta request in `large_load_waits`: a request energized in phases is classed by its first
+    phase. For your read; the connector is not changed.
+  - Source: © Alberta Electric System Operator. Its terms (license record, read 46) allow use "for non-commercial,
+    personal or educational purposes" with copyright notices kept. The figures are quoted here and written to no table.
+- Copies of March to May 2026 are not used: their own dates are not near the month they are named for (the connector's
+  rule). Every Data Load row in every copy carries a number.
+- Stocks, not waits. Canada, internal, as Alberta's waits are.
+- **What became of them (session 21027, `runs/c900/aeso_data_load_waits.py`, output `.out`):** of 67 projects
+  ever listed as Data Load across the 100 copies read, none was ever filed Recently Energized, 10 were filed Recently
+  Cancelled, 2 left the list with no end filed, and 55 stand in the stages on 1 December 2026 (Stage 1: 29, Stage 2:
+  24, Stage 3: 2). For those 55, the days from the applied-on date the list prints to 1 December 2026: minimum 29,
+  quartiles 124, 559 and 712, maximum 967 (median 18.37 months). Lower bounds on a wait, since none has ended; a
+  project applied before November 2024 stood under another MW Type until then.
+
+## Request to energized, data centres by name against the rest (session 21028)
+
+From `large_load_waits` as rewritten at 13:20 today, request to energized, split by whether any name the request
+carried says "data center", "data centre", "data load", "crypto", "bitcoin" or "hyperscale". A name is the publisher's
+words: a request with no such word may still be a data centre. Script `runs/c900/waits_by_name.py`, output `.out`.
+
+| Publisher | Name | Requests | Measured | Lower bounds | Median months, measured | Median months, lower bounds |
+|---|---|---|---|---|---|---|
+| Alberta (Canada) | says data centre | 34 | 0 | 25 | none (fewer than five) | 18.37 |
+| Alberta (Canada) | no such word | 160 | 45 | 84 | 5.55 to 8.77 | 23.39 |
+| Bonneville | says data centre | 17 | 3 | 14 | none (fewer than five) | 20.63 |
+| Bonneville | no such word | 232 | 75 | 146 | 67.71 to 131.06 | 37.44 |
+| New York ISO | says data centre | 12 | 0 | 12 | none (fewer than five) | 18.56 |
+| New York ISO | no such word | 48 | 2 | 41 | none (fewer than five) | 19.25 |
+
+- **No publisher has five measured data-centre waits**, so no median is given for them. Across the three, 3 requests
+  named as data centres are measured, against 63 lower bounds still open.
+- The lower bounds' medians are the time already waited by requests not yet energized, not their waits.
+- Grant County PUD: one request, no such word.
+
+## Alberta's megawatts: reductions, and phases (session 21030)
+
+- **Reductions.** Of Alberta's 194 requests in `large_load_waits` with a request-to-energized row, 34 have megawatts
+  below zero as last written: a load lowering its contracted demand. The connector's size classes start at zero, so it
+  labels them "megawatts not a number". They are 21 of Alberta's 45 measured waits, at 2.37 to 4.86 months, and they
+  set its overall median (5.55 to 8.77 months). Without them: 160 requests, 24 measured, 40.20 to 40.87 months.
+  For your read: which of the two the summary and Ask should give for Alberta, and whether the class needs its own
+  name. Nothing changed.
+  The other publishers have no request below zero: Bonneville's 38 in that class have no figure at all, and New
+  York's 60 and Grant County's one all have a figure of zero or more.
+- **Phases.** Of 232 Alberta request numbers in the table, 165 appear in a saved copy with the three energization
+  columns. Summing them (as the operator's decks do) instead of taking the first moves 2 of the 165 to another size
+  class (one from 20 to under 100 MW into 300 MW and over, one from under 20 MW into 20 to under 100 MW). The table's
+  class equals the first-figure class for all 165. All 36 of them classed "megawatts not a number" carry a figure
+  below zero. Script `runs/c900/aeso_size_sum.py`, output `.out`.
+
+## Two more leads, no list (session 21031)
+
+- **ESIG, "Large Loads Interconnection Process" (June 2026),**
+  `https://www.esig.energy/wp-content/uploads/2026/06/ESIG-Large-Loads-Interconnection-Process-report-2026a.pdf`,
+  read 14 December 2026 (robots allows every path but filtered listings; 2 requests; kept on the data machine in
+  `runs/c900/raw_esig/`). It calls for "queue transparency" and names no utility that posts a dated list of load
+  requests. Its figures are others' (ERCOT's "over 410 GW" as of March 2026, MISO's "more than 13 GW"), not used here.
+- **El Paso Electric:** the report cites its process for loads over 20 MW. A search shows its posted queue files
+  (`epe-interconnection-queue_active.pdf` and similar names under `epelectric.com/el-paso-electric/uploads/`) as
+  generator queues; no list of load requests was found. Not fetched.
+
+## Ontario (Canada) by size class (session 21032)
+
+From the internal table `ieso_load_waits.csv` (written at 12:24 today; time until the IESO's list shows each stage,
+from the year the list prints), by the size the list prints, in the waits table's classes. Script
+`runs/c900/ieso_by_size.py`, output `.out`. Sizes in MVA or MVAR, or blank, are not converted.
+
+| Size class | Proposals to assessment | Measured | Still waiting | Median years, measured |
+|---|---|---|---|---|
+| under 20 MW | 37 | 20 | 8 | 0.83 to 2.26 |
+| 20 to under 100 MW | 72 | 38 | 20 | 0.64 to 2.14 |
+| 100 to under 300 MW | 24 | 9 | 15 | 0.43 to 2.11 |
+| 300 MW and over | 12 | 2 | 10 | none (fewer than five) |
+| not a plain MW figure | 79 | 23 | 0 | 0.19 to 2.38 |
+
+- Of 12 proposals of 300 MW and over, 10 still wait for the assessment to show complete. The ranges are wide because
+  the start is only a year.

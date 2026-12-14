@@ -1,0 +1,22 @@
+stage                    size class                   props  meas lower  median years (at least to at most)
+assessment_complete      100 to under 300 MW             24     9    15  0.43 to 2.11
+assessment_complete      20 to under 100 MW              72    38    20  0.64 to 2.14
+assessment_complete      300 MW and over                 12     2    10  (fewer than five)
+assessment_complete      size not a plain MW figure      79    23     0  0.19 to 2.38
+assessment_complete      under 20 MW                     37    20     8  0.83 to 2.26
+committed                100 to under 300 MW              7     7     0  0.64 to 2.15
+committed                20 to under 100 MW              27    26     0  1.15 to 2.52
+committed                300 MW and over                  2     2     0  (fewer than five)
+committed                size not a plain MW figure      24    22     0  1.75 to 3.13
+committed                under 20 MW                     13    12     0  1.21 to 2.38
+committed_flag_cleared   100 to under 300 MW              4     4     0  (fewer than five)
+committed_flag_cleared   20 to under 100 MW              12    12     0  1.90 to 3.05
+committed_flag_cleared   300 MW and over                  2     2     0  (fewer than five)
+committed_flag_cleared   size not a plain MW figure      12    12     0  3.37 to 5.05
+committed_flag_cleared   under 20 MW                      6     6     0  3.27 to 4.90
+withdrawn                100 to under 300 MW              4     4     0  (fewer than five)
+withdrawn                20 to under 100 MW              10     9     0  1.68 to 3.41
+withdrawn                300 MW and over                  3     3     0  (fewer than five)
+withdrawn                size not a plain MW figure       9     4     0  (fewer than five)
+withdrawn                under 20 MW                      5     4     0  (fewer than five)
+sizes not read as a plain MW figure: ['-', '10', '100 MVA', '120 MVA', '150 MVA', '17 MVA', '20 MVA', '20 MVAR', '22 MVA', '250 MVA', '50 MVA', '9.25 MVA']

@@ -1,0 +1,12 @@
+Alberta requests in the table: 232; with EN1 to EN3 columns in a saved copy: 165
+  of these, the table's own class equals the first-figure class: 165
+first figure's class -> summed class: count
+  100 to under 300 MW -> 100 to under 300 MW: 9
+  20 to under 100 MW -> 20 to under 100 MW: 52
+  20 to under 100 MW -> 300 MW and over: 1   (moves)
+  300 MW and over -> 300 MW and over: 30
+  megawatts not a number -> megawatts not a number: 36
+  under 20 MW -> 20 to under 100 MW: 1   (moves)
+  under 20 MW -> under 20 MW: 36
+requests that move class: 2
+classed 'megawatts not a number' with a figure in EN1: 36; of them below zero: 36; zero: 0
