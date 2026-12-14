@@ -97,6 +97,12 @@ def read_question(question):
     return place, fuels, (years[0] if years else None), latest_month
 
 
+def each_asked(question, fuels):
+    """True when the question names two or more fuels one by one (chain 910, session 23018, the fourth twenty's p12): each is then given, and
+    their sum after; "renewable" names one group of several and stays one sum."""
+    return len(fuels) > 1 and "renewable" not in (question or "").lower()
+
+
 def compute(in_dir=None, question=None):
     place, fuels, year, latest_month = read_question(question)
     ent = "eia:" + place
@@ -131,7 +137,7 @@ def compute(in_dir=None, question=None):
     asks = f"How much electricity did {where} generate" + (f" from {' and '.join(GROUPS[f] for f in fuels)}" if fuels else ", and from which fuels,") + \
         f" in {label}? ({kind})"
     return rows, {"tables": [table_line(t_, in_dir) for t_ in TABLES], "asks": asks, "place": place, "where": where, "fuels": fuels,
-                  "label": label, "kind": kind}
+                  "label": label, "kind": kind, "each": each_asked(question, fuels)}
 
 
 def numbers(rows):
@@ -163,6 +169,10 @@ def card(rows, meta, n):
         v = sum(n[f"{f}_mwh"] for f in fuels)
         name = " and ".join(GROUPS[f] for f in fuels)
         sub = f"{lead}; {name} {twh(v)}, {fmt(v / n['total_mwh'] * 100, 1)}% of it"
+        if meta.get("each"):      # session 23018: each fuel named, then together
+            parts = [f"{GROUPS[f]} {twh(n[f + '_mwh'])} ({fmt(n[f + '_share_pct'], 1)}%)" for f in fuels]
+            sub = (f"{lead}; " + ", ".join(parts[:-1]) + " and " + parts[-1]
+                   + f", together {twh(v)}, {fmt(v / n['total_mwh'] * 100, 1)}% of it")
     else:
         sub = f"{lead}; the most came from {GROUPS[rank[0][0]]}, {twh(rank[0][1])} ({fmt(n[rank[0][0] + '_share_pct'], 1)}%)"
     sub += f". The largest source was {GROUPS[rank[0][0]]}" if fuels and rank[0][0] not in fuels else ""
@@ -216,4 +226,3 @@ SOURCE_PATH = os.path.abspath(__file__)
 # chain 840 (window 2's row BW53, p10): a plant named is not a state's or the country's generation
 from q_nuclear_outage_day import PLANT_WORDS as _PLANTS  # noqa: E402
 AVOID = tuple(globals().get("AVOID", ())) + tuple(_PLANTS) + ("reactor", " plant ", "station")
-

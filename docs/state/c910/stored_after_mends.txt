@@ -1,0 +1,13 @@
+same  premium_batteries_texas -> premium_batteries_texas | reproduced True | How far has the evening price premium in Texas fallen as batteries were added, year by year?
+same  battery_half_revenue_texas -> battery_half_revenue_texas | reproduced True | In which hours of the year does a 2 hour battery in Texas earn half of its revenue?
+same  curtailment_rise_grids -> curtailment_rise_grids | reproduced True | Where did curtailment of wind and solar rise fastest in the last two years, among the grids held?
+same  large_loads_texas_peak_share -> large_loads_texas_peak_share | reproduced True | How much of the large load ERCOT has approved to energize was drawing power at its joint peak?
+same  flat_load_spread_grids -> flat_load_spread_grids | reproduced True | For the same flat load, how far apart are the cheapest and the dearest public grid, in USD per MWh, this year?
+same  gas_storage_week -> gas_storage_week | reproduced True | How much working gas is in US storage in the latest week, against a year before and the five-year average?
+same  crude_states_growth -> crude_states_growth | reproduced True | Which state's crude oil production grew most over the last year?
+same  nuclear_outage_year -> nuclear_outage_year | reproduced True | How much US nuclear capacity was out of service this year, on average and on the worst day?
+same  carb_allowance_price -> carb_allowance_price | reproduced True | How did the price of a California carbon allowance move at auction over the last year?
+same  datacenter_construction_growth -> datacenter_construction_growth | reproduced True | How fast is US private spending on data center construction growing?
+same  research_refusal -> research_refusal | reproduced None | How long did large loads in New York wait to connect, against the time the rules state?
+same  research_refusal -> research_refusal | reproduced None | What will hydrogen cost in Europe in 2030?
+stored cards asked: 12 | answered by another answer or refused now: 0
