@@ -1,0 +1,55 @@
+GRID ercot: the table holds 12 rows of a duration; 0 are not a load's wait (wait_counted no), 0 are a figure for every distribution project; 12 are read
+  documents              hand 7            card 7            same
+  entities               hand 4            card 4            same
+  expected               hand 7            card 7            same
+  general_statement      hand 1            card 1            same
+  measured               hand 3            card 3            same
+  newest_document        hand 2026-09-18   card 2026-09-18   same
+  no_duration_written    hand 1            card 1            same
+  oldest_document        hand 2025-05-01   card 2025-05-01   same
+  statements             hand 12           card 12           same
+  rows read that carry megawatts beside the duration: 0 (the size refusal says none does)
+  the card's CSV: 12 rows; missing from it 0; not in the table's rows read 0; fields that differ from the table's 0
+  figures of the rows read that the card's sentence and paragraph do not print as written: 0 
+  entities read: ERCOT; Oncor Electric Delivery; Public Utility Commission of Texas; Texas-New Mexico Power
+  kinds of entity read: grid operator, regulator, utility
+  the stated figures, in the table's own order: 825 days | 15 weeks | approximately 220 days | years | 14 weeks | several months | a few days to many weeks | 16 weeks | ten Business Days | 60 days | 13 weeks | 687 days
+  basis by which each is public: public regulatory filing, publisher's terms read in session 205
+  read days (retrieved_at) of the rows read: 2026-10-13
+GRID caiso: the table holds 23 rows of a duration; 10 are not a load's wait (wait_counted no), 10 are a figure for every distribution project; 3 are read
+  documents              hand 3            card 3            same
+  entities               hand 3            card 3            same
+  expected               hand 3            card 3            same
+  general_statement      hand 0            card 0            same
+  measured               hand 0            card 0            same
+  newest_document        hand 2026-09-24   card 2026-09-24   same
+  no_duration_written    hand 0            card 0            same
+  oldest_document        hand 2025-02-18   card 2025-02-18   same
+  statements             hand 3            card 3            same
+  rows read that carry megawatts beside the duration: 0 (the size refusal says none does)
+  the card's CSV: 3 rows; missing from it 0; not in the table's rows read 0; fields that differ from the table's 0
+  figures of the rows read that the card's sentence and paragraph do not print as written: 0 
+  entities read: California Energy Commission (the data center forecast California ISO relies on); California ISO; Pacific Gas and Electric
+  kinds of entity read: grid operator, state agency, utility
+  the stated figures, in the table's own order: 3-5 years | 6-9 months | 60 to 90 days
+  basis by which each is public: public regulatory filing, publisher's terms read in session 205
+  read days (retrieved_at) of the rows read: 2026-10-13
+GRID spp: the table holds 3 rows of a duration; 0 are not a load's wait (wait_counted no), 0 are a figure for every distribution project; 3 are read
+  documents              hand 1            card 1            same
+  entities               hand 3            card 3            same
+  expected               hand 3            card 3            same
+  general_statement      hand 0            card 0            same
+  measured               hand 0            card 0            same
+  newest_document        hand 2026-08-21   card 2026-08-21   same
+  no_duration_written    hand 0            card 0            same
+  oldest_document        hand 2026-08-21   card 2026-08-21   same
+  statements             hand 3            card 3            same
+  rows read that carry megawatts beside the duration: 0 (the size refusal says none does)
+  the card's CSV: 3 rows; missing from it 0; not in the table's rows read 0; fields that differ from the table's 0
+  figures of the rows read that the card's sentence and paragraph do not print as written: 0 
+  entities read: Nebraska Power Association (statewide: NPPD, OPPD, LES and others); Nebraska Public Power District; Omaha Public Power District
+  kinds of entity read: association of utilities, public power district
+  the stated figures, in the table's own order: at least two years | 1-5 years | up to 5 years
+  basis by which each is public: public regulatory filing
+  read days (retrieved_at) of the rows read: 2026-10-13
+hand check: every number the same

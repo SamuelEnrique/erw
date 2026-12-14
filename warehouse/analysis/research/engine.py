@@ -451,6 +451,9 @@ COMPARE = re.compile(r"(?<![a-z0-9])(?:against|versus|vs\.?|compared with|compar
 THAN = re.compile(r"(?<![a-z0-9])than(?![a-z0-9])")
 COMPARATIVE = re.compile(r"(?<![a-z0-9])(?:cheaper|dearer|costlier|pricier|higher|lower|more|less|fewer|longer|shorter|faster|slower|cleaner|dirtier)(?![a-z0-9])")
 SHARED_STARTS = {"in", "on", "over", "during", "for", "since", "from", "per", "by"}      # "than in Ohio in 2025": the second "in" begins the shared words
+# a part of the day, of the week or of the year after the last side is never shared, whatever the list of conditions (CONDITION) holds
+TRAIL_OWN = re.compile(r"(?<![a-z0-9])(?:(?:solar|sunlight|daylight|daytime|evening|morning|afternoon|nighttime|overnight|midday|peak|off peak|on peak) hours?|"
+                       r"summers?|winters?|springs?|autumns?|weekdays?|weekends?|overnight|at night)(?![a-z0-9])")
 SIDE_FILL = {"the", "its", "their", "and", "or", "that", "those", "of", "s"}      # small words a later side may come with ("against its North hub")
 MAX_SIDES = 3
 SUBTITLE_MAX = 420
@@ -536,7 +539,8 @@ def _sides_from(question, groups):
                 break
         shared = trail[pos:].strip(" ?.,;:")
         low_s = " " + shared.lower() + " "
-        if COMPARE.search(low_s) or THAN.search(low_s) or (PERIOD.search(head) and PERIOD.search(shared)) or CONDITION.search(low_s):
+        if (COMPARE.search(low_s) or THAN.search(low_s) or (PERIOD.search(head) and PERIOD.search(shared)) or CONDITION.search(low_s)
+                or TRAIL_OWN.search(low_s)):
             return None      # a condition after the last side ("against its North hub on weekdays") stays unsplit, as session 23014 pinned it
         tail = tail[:end]
     rest = tail.lower()
