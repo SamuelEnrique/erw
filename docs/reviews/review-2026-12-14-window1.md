@@ -2,6 +2,20 @@
 
 Short bullets, newest first. Times UTC. Model spend: USD 0. Progress, one line a step: `docs/state/progress_c900.md`.
 
+## Where each part stands (12:57 UTC)
+
+- **The daily run:** the Supabase load step's fault of 11 December is mended and landed (11:29). Today's 14:00 run
+  shows whether it is green; read here after it.
+- **AVERT's two tables:** registered and landed (12:33).
+- **A, the impact pathway:** done, `docs/accelerator/impact_pathway.md`, every line from `runs/c900/`.
+- **B, Monday's path:** walked, `docs/reviews/demo-2026-12-14.md` (one row a step, with the fallback).
+- **C, ancillary income between two bounds:** built and checked on a local build (internal view, ERCOT only; reviewer
+  links 0 faults). It lands after 14:30 PST.
+- **D, SPP's wind gap:** traced to the market monitor's own two figures for 2025; SPP stays internal.
+- **E, large-load waits:** Ontario followed (Canada, internal); Texas's history and Oncor's queue by quarter
+  (internal). Continuing.
+- **For your decision:** the branch `wip/c900-notes` (12:36 below).
+
 ## Newest first
 
 - **12:36 For your decision: delete the branch `wip/c900-notes`.** Before 12:33 it carried SPP's March 2025 file
