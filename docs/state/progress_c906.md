@@ -157,9 +157,9 @@ worktree `erw-w2-c906`.
   (`runs/c906/ready_events.py`; a researcher made without a client numbers the sources). LNG offers 28 of 28,
   time to connect 20 of 28 (today's rules leave eight out), curtailment 18 of 18. One event each of LNG and time to
   connect leaves the year's window by 1 January 2027.
-- 22:45 Part D (`runs/c906/fit_on_day.py`): the fit check on 1 January 2027 on today's tables, with no row added. The
+- 22:44 Part D (`runs/c906/fit_on_day.py`): the fit check on 1 January 2027 on today's tables, with no row added. The
   nine still fit, each with the same drawable series; the five refused stay refused.
-- 22:49 Part D (`runs/c906/override_effect.py`): the ready charts read three tables from chain 905's corrected copies
+- 22:47 Part D (`runs/c906/override_effect.py`): the ready charts read three tables from chain 905's corrected copies
   (`runs/c875/tables`), as its runs did. Of the nine niches only time to connect uses one: Berkeley Lab's median months
   from request to operation (row 58 of `docs/state/landing_request_window2.md`, a table fix for window 1, not
   landed). A run started from the site sets no override and reads the warehouse's own table. For 2025 that gives 65.3
