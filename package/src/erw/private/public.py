@@ -33,7 +33,7 @@ from .seal import is_sealed
 from .shapes import shape_of_columns
 from .workspace import PrivateWorkspaceRefused, Workspace, now_utc
 
-__all__ = ["pull", "read_public", "PUBLIC_MARK"]
+__all__ = ["pull", "read_public", "read_public_rows", "PUBLIC_MARK"]
 
 PUBLIC_MARK = "# PUBLIC. A copy of the ERW table "
 TS_OUT = "%Y-%m-%dT%H:%M:%SZ"
@@ -149,8 +149,45 @@ def read_public(ws: Workspace, table: str):
         raise PrivateWorkspaceRefused(f"public/{table}.csv was not placed by pull (its first line does not say it is "
                                       "a public copy). Place it again: python -m erw.private pull " + table)
 
+    return df, _facts(table, comments)
+
+
+def _facts(table: str, comments: List[str]) -> dict:
     def line(prefix: str) -> str:
         return next((c[len(prefix):] for c in comments if c.startswith(prefix)), "")
 
-    return df, {"table": table, "license": line("# License: "), "version": line("# Version: "),
-                "cite": line("# Cite: ")}
+    return {"table": table, "license": line("# License: "), "version": line("# Version: "), "cite": line("# Cite: ")}
+
+
+def read_public_rows(ws: Workspace, table: str, entity: str, variable: str, first: str, last: str,
+                     chunk: int = 200000):
+    """The rows of one entity and variable of a public copy whose ts_utc lies from first to last (both included,
+    written as the copy writes a time), read in pieces so that a long table is never held whole in memory.
+    Returns (frame of strings, the copy's facts). Refuses a file that pull did not place."""
+    import pandas as pd
+
+    path = ws.path_of(table, "public")
+    comments: List[str] = []
+    with open(path, encoding="utf-8", newline="") as f:
+        for text in f:
+            if not text.startswith("#"):
+                break
+            comments.append(text.rstrip("\r\n"))
+    if not any(c.startswith(PUBLIC_MARK) for c in comments):
+        raise PrivateWorkspaceRefused(f"public/{table}.csv was not placed by pull (its first line does not say it is "
+                                      "a public copy). Place it again: python -m erw.private pull " + table)
+    kept, columns = [], None
+    for part in pd.read_csv(path, skiprows=len(comments), dtype=str, keep_default_na=False, na_values=[],
+                            encoding="utf-8", chunksize=chunk):
+        if columns is None:
+            columns = list(part.columns)
+            lacking = [c for c in ("entity", "variable", "ts_utc", "value") if c not in columns]
+            if lacking:
+                raise PrivateWorkspaceRefused(f"public/{table}.csv is not a series table: it lacks "
+                                              f"{', '.join(lacking)}.")
+        hit = part[(part["entity"] == entity) & (part["variable"] == variable)
+                   & (part["ts_utc"] >= first) & (part["ts_utc"] <= last)]
+        if len(hit):
+            kept.append(hit)
+    df = pd.concat(kept, ignore_index=True) if kept else pd.DataFrame(columns=columns or [])
+    return df, _facts(table, comments)
