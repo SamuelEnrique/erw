@@ -315,6 +315,10 @@ class MarketRun(unittest.TestCase):
         # session 14500: a series that ends three calendar years back is not drawn; the test's series ends in 2023 and
         # these tests are not about its age (tests/test_session14500_thesis.py pins the rule)
         self.stale, R.STALE_YEARS = R.STALE_YEARS, 99
+        # chain 905: these tests are not about the fit check, which refuses this niche on a catalog of one outside series
+        # (tests/test_session22000_fit.py pins it); it is switched off here as THESIS_FIT=off switches it off in a run
+        self.fit_env = os.environ.get("THESIS_FIT")
+        os.environ["THESIS_FIT"] = "off"
         SR.catalog = lambda table_dir, log=None: [dict(SR.BY_ID["eia:generation:GEO"])]
         SR.pull = lambda entry, count, table_dir=None, log=None, raw_dir=None: json.loads(json.dumps(SERIES))
         import pandas as pd
@@ -330,6 +334,10 @@ class MarketRun(unittest.TestCase):
     def tearDown(self):
         SR.pull, SR.catalog, R.tb.policy_candidates = self.real
         R.STALE_YEARS = self.stale
+        if self.fit_env is None:
+            os.environ.pop("THESIS_FIT", None)
+        else:
+            os.environ["THESIS_FIT"] = self.fit_env
 
     def run_it(self):
         r = FakeR(self.client)
@@ -350,7 +358,13 @@ class MarketRun(unittest.TestCase):
         self.assertIn("never argues which company or approach will win", r.research_args["prompt"])
         # session 14500: a second pass, on the small model too, asks for the companies' status and latest round, the last
         # twelve months and the open questions; it builds no list of startups and reads no licensed database
-        self.assertEqual(len(r.research_calls), 2)
+        # chain 845: and one short pass, after the rows are written, asks what the companies the rows left without a
+        # status are (listed, privately held, whose subsidiary): it is given their names and finds no company
+        self.assertEqual(len(r.research_calls), 3)
+        self.assertEqual(r.research_calls[2]["model"], R.SMALL)
+        self.assertIn("Never guess and never answer from memory", r.research_calls[2]["prompt"])
+        self.assertIn("The companies:\n- ", r.research_calls[2]["prompt"])
+        self.assertLessEqual(r.research_calls[2]["max_searches"], 8)
         self.assertEqual(r.research_calls[1]["model"], R.SMALL)
         self.assertIn("last twelve months", r.research_calls[1]["prompt"])
         self.assertIn("Never guess a status or a round", r.research_calls[1]["prompt"])
@@ -360,7 +374,9 @@ class MarketRun(unittest.TestCase):
         # session 14500: the series pick is on the run's model too (the small one matched one trend of five in a run of 6 December)
         # and one small call first asks for the words of the niche's series (the stand-in has no answer for it: the run goes on)
         # chain 825: and one small call last reads the companies and the year's events against the report's own scope
-        self.assertEqual(models, [R.SMALL, "stand-in-sonnet", "stand-in-sonnet", R.SMALL])
+        # chain 845: and one small call, after the rows are written, reads what the status pass's pages say of the companies
+        # the rows left without a status (the stand-in has no answer for it: the rows stay as they were)
+        self.assertEqual(models, [R.SMALL, R.SMALL, "stand-in-sonnet", "stand-in-sonnet", R.SMALL])
         self.assertEqual(r.guarded, ["market research", "market research companies", "market structure", "market structure rest", "series pick", "market write"])
         self.assertEqual(request["companies"], [])
         self.assertIn("This run names no company", request["paste_text"])

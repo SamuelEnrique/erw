@@ -1,0 +1,7 @@
+Chain 875 (window 2): the chain file, its resume file, progress, note, the review page's draft, the verdicts and the rows for window 1
+
+Documents only (lab-desktop window 2, which lands nothing; code on wip/c875-thesis). Nuclear restarts and uprates stopped
+after three failures today (best 6 and 6, try 9); datacenter time to power 4 and 4 (try 6), try 7 with two fresh readers.
+Rows C875-1 to C875-3 for window 1 in docs/state/landing_request_window2.md.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

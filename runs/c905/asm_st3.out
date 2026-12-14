@@ -1,0 +1,4 @@
+Mon Dec 14 12:08:27 UTC 2026
+thesis run 20261214T120828Z-ac807a: assembled again from 20261214T115114Z-a5ea06, no model call; trends 4 (4 drawn with a real series); state runs\c905\state\battery-storage-in-ercot_20261214T120828Z-ac807a.json
+exit=0
+log=warehouse/output/logs/thesis_run_20261214T120828Z.log

@@ -1,0 +1,15 @@
+2019-02-20: 0 load proposals naming a data center; 0.0 MW stated; {}
+2020-03-09: 0 load proposals naming a data center; 0.0 MW stated; {}
+2021-05-21: 0 load proposals naming a data center; 0.0 MW stated; {}
+2022-02-17: 0 load proposals naming a data center; 0.0 MW stated; {}
+2023-02-10: 0 load proposals naming a data center; 0.0 MW stated; {}
+2024-01-20: 0 load proposals naming a data center; 0.0 MW stated; {}
+2024-06-06: 1 load proposals naming a data center; 342.0 MW stated; {'Active': 1}
+2024-08-22: 2 load proposals naming a data center; 342.0 MW stated (1 with no MW); {'Active': 2}
+2025-02-26: 3 load proposals naming a data center; 1,062.0 MW stated (1 with no MW); {'Complete': 2, 'Active': 1}
+2025-09-04: 7 load proposals naming a data center; 1,576.0 MW stated; {'Complete': 2, 'Active': 5}
+2026-06-01: 9 load proposals naming a data center; 1,814.8 MW stated; {'Active': 5, 'Complete': 2, 'On-Hold': 2}
+2026-08-09: 9 load proposals naming a data center; 1,814.8 MW stated; {'Active': 5, 'Complete': 2, 'On-Hold': 2}
+2026-08-20: 11 load proposals naming a data center; 2,044.8 MW stated; {'Active': 9, 'On-Hold': 1, 'Complete': 1}
+2026-10-17: 11 load proposals naming a data center; 2,044.8 MW stated; {'Active': 9, 'On-Hold': 1, 'Complete': 1}
+2026-12-14: 13 load proposals naming a data center; 2,524.8 MW stated; {'Active': 11, 'On-Hold': 1, 'Complete': 1}
