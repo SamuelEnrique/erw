@@ -1,0 +1,104 @@
+== docs/architecture/three_phases_count.py, run 14 December 2026 (labels T1 on are this file's line numbers in this block)
+coverage.csv tables 718
+  by license {'public': 601, 'internal': 117}
+  rows by license {'public': 176574211, 'internal': 24351799} total 200926010
+  public share of tables 83.7%
+  public share of rows 87.9%
+  by license and tier {('public', 'source'): 483, ('public', 'derived'): 96, ('internal', 'source'): 99, ('internal', 'derived'): 7, ('public', 'model_extracted'): 22, ('internal', 'model_extracted'): 11}
+  by license and derived {('public', 'no'): 526, ('public', 'yes'): 75, ('internal', 'no'): 113, ('internal', 'yes'): 4}
+  validator_status {'pass': 715, 'pass, 1 warnings': 3}
+  with an interval (series) or not {('public', 'series'): 593, ('public', 'entities or events'): 8, ('internal', 'series'): 116, ('internal', 'entities or events'): 1}
+  public tables naming a source_report 601
+sources.csv sources 774
+  distinct publishers 310
+  sources by license {'internal': 190, 'public': 584}
+  publishers with a public source 156
+  sources with no license 0
+paused_sources.csv rows 2 ['miso', 'vascc']
+tests/test_*.py files 1823
+  def test_ functions 13245
+platform-tools.md tool rows 31
+  status {'yes': 6, 'partial': 19, 'no': 2, 'planned': 4}
+warehouse/analysis/findings modules 24
+warehouse/analysis/research question modules (q_*.py) 37
+package/tests test files 8 def test_ functions 76
+site/lib/release.ts addresses 91 live: ['/demos', '/demos/battery', '/demos/network', '/demos/datacenter']
+warehouse/connectors .py files 483
+docs/methods notes 635
+warehouse/output csv files on this machine 226
+coverage.csv last commit 864637d5c 2026-12-11 17:17:17 +0000
+
+part 2: provenance on every row
+scope public tables 601 rows 170214558
+  source        column present 601 | filled on every row 601 (100.0% of rows) | partly   0 | empty   0 | no count 0
+  source_url    column present 571 | filled on every row 571 ( 56.9% of rows) | partly   0 | empty   0 | no count 0
+  retrieved_at  column present 557 | filled on every row 557 ( 56.9% of rows) | partly   0 | empty   0 | no count 0
+  vintage       column present 534 | filled on every row 214 ( 18.3% of rows) | partly   8 | empty 312 | no count 0
+  license       column present   3 | filled on every row   3 (  0.1% of rows) | partly   0 | empty   0 | no count 0
+  source, source_url and retrieved_at all filled on every row: 557 tables, 56.9% of rows
+  those three and vintage all filled on every row: 214 tables, 18.3% of rows
+  largest public tables with no retrieved_at column: eia930_ba_supply_hourly (9142846), eia930_ba_demand_hourly (7834892), eia930_region_fuel_hourly (7511587), eia930_forecast_error_hourly (4797750), eia930_region_hourly (3065858), eia930_ba_interchange_hourly_2019 (2649713)
+  rows of the public tables with no retrieved_at column: 73378083 (43.1%)
+  read dates of the metadata files: earliest 2026-11-20 latest 2026-11-30
+scope all tables 718 rows 194550434
+  source        column present 718 | filled on every row 718 (100.0% of rows) | partly   0 | empty   0 | no count 0
+  source_url    column present 688 | filled on every row 688 ( 62.3% of rows) | partly   0 | empty   0 | no count 0
+  retrieved_at  column present 666 | filled on every row 666 ( 61.9% of rows) | partly   0 | empty   0 | no count 0
+  vintage       column present 632 | filled on every row 277 ( 26.3% of rows) | partly   9 | empty 346 | no count 0
+  license       column present   3 | filled on every row   3 (  0.1% of rows) | partly   0 | empty   0 | no count 0
+  source, source_url and retrieved_at all filled on every row: 666 tables, 61.9% of rows
+  those three and vintage all filled on every row: 277 tables, 26.3% of rows
+  read dates of the metadata files: earliest 2026-11-20 latest 2026-11-30
+
+== docs/accelerator/evidence_2026-12-14_counts.py, run 14 December 2026
+counted on 2026-12-14 | HEAD a6f8b83ff | origin/main 1337b9875
+coverage.csv last commit: 864637d5c 2026-12-11T17:17:17Z
+
+C0 tables 718 | public 601 | internal 117
+C1 public tables of daily or finer data: 159
+C2 to 14 December 2026: no older than 7 days 44 | no older than 2 days 12 | newest observation ahead of the day counted to 2 | 8 to 330 days 83 | more than 330 days 32 | no date 0
+C3 to 11 December 2026: no older than 7 days 68 | no older than 2 days 39 | newest observation ahead of the day counted to 12 | 8 to 330 days 59 | more than 330 days 32 | no date 0
+C4 the ten most common newest days among them: [('2026-12-10', 10), ('2026-12-09', 9), ('2026-10-23', 8), ('2026-12-05', 8), ('2026-12-11', 8), ('2026-12-06', 8), ('2026-12-04', 8), ('2026-12-12', 7), ('2026-10-22', 7), ('2026-11-29', 5)]
+C5 of them ending 21 to 23 October 2026: 18
+C6 tables by the day of their last run (the ten most common): [('2026-10-23', 137), ('2026-10-24', 123), ('2026-12-11', 82), ('2026-10-21', 55), ('2026-12-05', 49), ('2026-10-25', 48), ('2026-11-16', 25), ('2026-10-26', 24), ('2026-10-22', 24), ('2026-11-30', 22)]
+C7 newest last_run in the register: 2026-12-11T15:31:36Z
+C8 public tables last run on 2026-12-11: 76 | on or after 2026-12-07: 82
+C9 by license and tier: {('public', 'source'): 483, ('public', 'derived'): 96, ('internal', 'source'): 99, ('internal', 'derived'): 7, ('public', 'model_extracted'): 22, ('internal', 'model_extracted'): 11}
+C10 validator_status: {'pass': 715, 'pass, 1 warnings': 3}
+C11 tables with a warning: ['census_metro_population', 'generator_pipeline_by_grid', 'iso_queue_snapshot_summary']
+C12 rows 200926010 | public 176574211 | internal 24351799
+C13 model_extracted tables: 33 | public 22 | rows 224982
+C14 public tables by the register's iso column (the twelve most common): [('none', 177), ('CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP', 50), ('ERCOT', 38), ('eurostat', 27), ('desnz', 17), ('CAISO', 15), ('eia861', 13), ('CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP;US48', 9), ('eia860', 9), ('SUBBA', 9), ('CAISO;ERCOT;ISO-NE;MISO;NYISO;SPP', 8), ('epa', 8)]
+
+R1 days from 28 November to 14 December 2026 with a 'Daily prices' commit on origin/main: 14 | newest: 2026-12-11
+R2 days in that span without one: ['2026-11-28', '2026-12-12', '2026-12-13', '2026-12-14']
+R3 run_status.csv rows 13102 | distinct run ids 3018 | newest run id 20261213T100138Z
+R4 rows of runs from 11 December 2026 on, by run id prefix day, runner and status: {('20261211', 'github', 'ok'): 155, ('20261211', 'github', 'gap'): 92, ('20261211', 'github', 'skipped'): 4, ('20261213', 'github', 'ok'): 7}
+
+L1 license_verdicts.csv publishers with a verdict row: 281
+L2 verdict, as the ERW is today: {'may be public': 130, 'needs written permission': 150, 'needs a paid license': 1}
+L3 verdict, if the ERW sells anything: {'may be public': 120, 'needs written permission': 158, 'needs a paid license': 3}
+L4 license_status.csv rows: 50 | by status: {'license needed': 50}
+L5 license-needed tables by publisher (a table can be under several): [('NYISO', 35), ('ISO-NE', 30), ('MISO', 28), ('Bloomberg', 8), ('Data Center Dynamics', 8), ('Data Center Frontier', 8), ('Energy-Storage.news', 8), ('Financial Times', 8)]
+L6 license_reads.csv rows: 2062
+L7 license_confirmations.csv rows: 162
+L8.1 docs/licenses.md: - **718 tables.** The flag and the verdict agree on 609; a ruling settles 53 (session 324: the "license needed" rows of `license_status.csv`, and 2 tables kept internal by a ruling, and 1 public by the owner's ruling); disagree on 0; 30 are not settled (a publisher not read); 2 is internal by the ERW's own choice; 24 flagged int
+L8.2 docs/licenses.md: - **The ERW's verdict (session 378): 542 public, 117 internal, 59 unsettled** (one word a table, in "Every table"; an unsettled table waits for a permission, a read, or a ruling).
+L8.3 docs/licenses.md: - **2062 publishers in the record: 2059 requests (each sweep under its own ceiling: session 205, 40; sessions 307 and 308, one each; session 311, 60; session 388, 16 with its robots files; sessions 484, 493 and 496, one each), 665 pages read, 1394 that could not be read, 3 not asked (paused).**
+L8.4 docs/licenses.md: - **50 tables are flagged public where a publisher's sentence asks for permission or a license** (50 of them settled as "license needed"). By the publisher that decides it (a table can be under several): NYISO 35; ISO-NE 30; MISO 28; Bloomberg 8; Data Center Dynamics 8; Data Center Frontier 8; Energy-Storage.news 8; Financial Ti
+L8.5 docs/licenses.md: - **24 tables are flagged internal where the sentence read allows them:** `csp_latvia_electricity_monthly`, `econtrol_austria_electricity_monthly`, `ferc714_area_demand_2006`, `ferc714_area_demand_2007`, `ferc714_area_demand_2008`, `ferc714_area_demand_2009`, `ferc714_area_demand_2010`, `ferc714_area_demand_2011`, `ferc714_area_
+L8.6 docs/licenses.md: - **24 tables that may be public today would need permission if the ERW sells anything** (SPP 15; Canada Energy Regulator (CER) 2; Alberta Electric System Operator (AESO), Canada 1; California Energy Commission (CEC) 1; E-Control (Energie-Control Austria) 1; IMF 1; IMF PortWatch 1; Red Electrica (REE) 1; RRC 1).
+L8.7 docs/licenses.md: - **Confirmed against the publisher's current page (chain 229, session 4101 on): 162 publishers, 0 of them with a sentence no longer on the page.** 46 tables rest on a verdict read more than 30 days before the newest read in the record (2026-11-27) and not confirmed since.
+L9 docs/licenses.md last commit: 7b8ccede9 2026-12-05T02:01:40-08:00
+L10 paused_sources.csv: ['Midcontinent Independent System Operator (MISO)', 'Virginia State Corporation Commission (SCC)']
+
+K1 package name and version: erw-energy 0.1.0
+K2 modules of package/src/erw: ['__init__.py', 'api.py', 'backends.py', 'codebook.py', 'counter.py', 'errors.py', 'licenses.py', 'live.py', 'ownfile.py', 'provenance.py', 'remote.py']
+K3 package/tests test files 8 | def test_ functions 76
+K4 package/llms.txt lines 1581 | characters 316974
+K5 codebook.json in the package: top-level keys ['shared', 'tables'] | tables 598 | columns 10706
+K6 files of package/src/erw/data: ['codebook.json', 'tables.csv']
+
+V1 tests/test_*.py files 1823 | def test_ functions 13245 | files that name erw_validate 50
+V2 warehouse/validate/erw_validate.py lines 588
+V3 method notes in docs/methods: 635
