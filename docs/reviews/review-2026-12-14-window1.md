@@ -22,6 +22,10 @@ Short bullets, newest first. Times UTC. Model spend: USD 0. Progress, one line a
 
 ## Newest first
 
+- **13:51 Part E: waits to energized, by size.** Of 88 requests of 300 MW and over (Alberta, Bonneville,
+  New York), 5 have reached energized in the copies read, all Bonneville's: 93 to 104 months (median range). Alberta's
+  overall median of about 6 to 9 months comes from requests without a numeric size. Its requests with one took about
+  38 to 43 months. Table in the Part E document.
 - **13:46 Found and mended (lands after 16:15): 10 bytecode files tracked on main.** Window 905's branch committed
   `warehouse/thesis/__pycache__/*.pyc`, which `.gitignore` excludes, and C905-1 carried them onto main at 13:37. Python
   rewrites them when the thesis code runs, which leaves tracked files changed in a checkout. The next landing untracks

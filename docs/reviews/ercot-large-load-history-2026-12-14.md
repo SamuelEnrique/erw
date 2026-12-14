@@ -268,3 +268,32 @@ measured; 56 lower bounds.
 
 The method note `docs/methods/large_load_waits.md` is open to a reviewer: this bringing current goes there after
 20 December (row AF13).
+
+## Request to energized, by size class (session 21025)
+
+From `large_load_waits` as rebuilt today, by the summary's rules: the median of the shorter ends and the median of the
+longer ends of the measured ranges, in months of 30.4375 days, only where five or more are measured; lower bounds
+(still waiting, or seen in two copies only) counted apart. Size class is the table's own, from megawatts as last
+written. Script `runs/c900/waits_by_size.py`, output `runs/c900/waits_by_size.out`. No request is named.
+
+| Publisher | Size class | Requests | Measured | Lower bounds | Median, months |
+|---|---|---|---|---|---|
+| Alberta (Canada) | under 20 MW | 73 | 17 | 38 | 37.82 to 38.90 |
+| Alberta (Canada) | 20 to under 100 MW | 55 | 7 | 38 | 42.58 to 42.84 |
+| Alberta (Canada) | 100 to under 300 MW | 6 | 0 | 4 | (none) |
+| Alberta (Canada) | 300 MW and over | 26 | 0 | 26 | (none) |
+| Alberta (Canada) | megawatts not a number | 34 | 21 | 3 | 2.37 to 4.86 |
+| Bonneville | under 20 MW | 84 | 28 | 48 | 77.08 to 135.06 |
+| Bonneville | 20 to under 100 MW | 51 | 10 | 41 | 70.36 to 123.56 |
+| Bonneville | 100 to under 300 MW | 30 | 2 | 28 | (fewer than five) |
+| Bonneville | 300 MW and over | 46 | 5 | 40 | 93.27 to 103.82 |
+| Bonneville | megawatts not a number | 38 | 33 | 3 | 46.03 to 152.02 |
+| New York ISO | 100 to under 300 MW | 26 | 1 | 22 | (fewer than five) |
+| New York ISO | 300 MW and over | 16 | 0 | 16 | (none) |
+
+- **Of 88 requests of 300 MW and over at the three publishers, 5 are measured to energized, all Bonneville's.**
+  Alberta's 26 and New York's 16 have all yet to show energized in any copy read.
+- **Alberta's overall median (5.55 to 8.77 months, above) comes from requests whose megawatts are not a number:** 21
+  of its 45 measured, at 2.37 to 4.86 months. Its measured requests with a number take 37.82 to 42.84 months by class.
+  The overall figure and the by-class figures describe different requests.
+- New York's classes under 100 MW and Grant County PUD's one request: fewer than five measured, no median.
