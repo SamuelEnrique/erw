@@ -1,0 +1,450 @@
+{
+ "id": "battery_month_revenue",
+ "card_id": "battery_month_revenue",
+ "kind": "visual",
+ "params": {
+  "question": "What did a 2-hour battery in ERCOT earn per MW in each of the last twelve months, and how far was the lowest month below the highest?"
+ },
+ "inputs_words": {
+  "question": "What did a 2-hour battery in ERCOT earn per MW in each of the last twelve months, and how far was the lowest month below the highest?"
+ },
+ "numbers": {
+  "months": 12,
+  "first_month": "2025-10",
+  "last_month": "2026-09",
+  "duration_hours": 2,
+  "high_month": "2026-01",
+  "high_usd_per_mw": 11334.0013,
+  "low_month": "2026-06",
+  "low_usd_per_mw": 2558.3953,
+  "gap_usd_per_mw": 8775.606,
+  "low_below_high_pct": 77.427254,
+  "sum_usd_per_mw": 58634.4073,
+  "mean_usd_per_mw": 4886.2006,
+  "usd_per_mw_2025-10": 5064.0782,
+  "usd_per_mw_2025-11": 5038.3143,
+  "usd_per_mw_2025-12": 5154.563,
+  "usd_per_mw_2026-01": 11334.0013,
+  "usd_per_mw_2026-02": 2765.878,
+  "usd_per_mw_2026-03": 3980.0092,
+  "usd_per_mw_2026-04": 6327.9747,
+  "usd_per_mw_2026-05": 3669.1363,
+  "usd_per_mw_2026-06": 2558.3953,
+  "usd_per_mw_2026-07": 2688.6509,
+  "usd_per_mw_2026-08": 5164.3412,
+  "usd_per_mw_2026-09": 4889.0649
+ },
+ "tables": [
+  "battery_stack_monthly"
+ ],
+ "computed_at": "2026-12-14T12:06:45Z",
+ "method": "https://github.com/SamuelEnrique/erw/blob/main/docs/methods/research_typed_questions.md",
+ "question": "What did a 2-hour battery in ERCOT earn per MW in each of the last twelve months, and how far was the lowest month below the highest?",
+ "source_line": "Source: ERCOT (prices; the revenue is modeled by the ERW), ERW table battery_stack_monthly, read 2026-10-02.",
+ "footnote": "Rows behind it: battery_stack_monthly (ERCOT (prices; the revenue is modeled by the ERW); license public; read 2026-10-02). 12 rows in the CSV. Chain 910 (session 23011, the thirty's l01). Modeled, not measured: the ERW's battery revenue stack (battery_stack_monthly, docs/methods/battery_stack.md), one price-taking battery at ERCOT's hub average (HB_HUBAVG) or CAISO's SP15 hub, energy and ancillary services co-optimized hour by hour, per MW of rated power and local month (variable <strategy>_<N>h_revenue_total_usd_per_mw, USD per MW). The question names the grid (ERCOT or CAISO, one), the duration (2, 4 or 8 hours; 2 when none is named, said) and the strategy (perfect foresight, the upper bound, or the day-ahead schedule; perfect foresight when none is named, said). The months are the twelve whole calendar months ending with the latest whole month held (or the number of months the question names): a month is whole when the model solved every one of its days (days_held equal to days_in_month), because a month's revenue is the sum over its held days and is never scaled up. A month that is not whole is not counted and not filled; the card names it. Capacity payments, the battery's costs and the effect of a fleet on prices are not in the model.",
+ "csv_header": [
+  "Energy Research Warehouse (ERW): Research, WHAT A MODELED BATTERY EARNED, MONTH BY MONTH",
+  "The question as typed: What did a 2-hour battery in ERCOT earn per MW in each of the last twelve months, and how far was the lowest month below the highest?",
+  "Computed 2026-12-14T12:06:45Z by warehouse/analysis/research/q_battery_month_revenue.py; method /data/methods/research_typed_questions on the ERW site",
+  "Table battery_stack_monthly: publisher ERCOT (prices; the revenue is modeled by the ERW); license public; read 2026-10-02",
+  "Each row names its table and the day its figures were read (the retrieved_at of the rows behind it)."
+ ],
+ "csv_sha256": "e4c101716e988bf01b505d3c68ea412177176f70d5478329e1e4ab155a90c109",
+ "title": "WHAT A MODELED BATTERY EARNED, MONTH BY MONTH",
+ "subtitle": "A modeled 2-hour battery at ERCOT's hub average (HB_HUBAVG) earned between USD 2,558 per MW (June 2026) and USD 11,334 per MW (January 2026) a month from October 2025 to September 2026, with perfect foresight: the lowest month was USD 8,776 per MW below the highest",
+ "why": "Modeled, not measured: the ERW's battery revenue model (battery_stack_monthly, variable foresight_2h_revenue_total_usd_per_mw; docs/methods/battery_stack.md), USD per MW of rated power in each local month, energy and ancillary services together. The model's assumptions: one price-taking battery at the hub's price, hour by hour, round trip 86 percent (so charging cost and losses are in it), each local day from empty, at most one full cycle a day, reserves paid their capacity price and never deployed. Perfect foresight: energy at the hourly mean of the real-time price and ancillary services at day-ahead prices, all known in advance. No operator knows them, so these figures are an upper bound. The 12 whole months ending with the latest whole month held, USD per MW: October 2025 5,064; November 2025 5,038; December 2025 5,155; January 2026 11,334; February 2026 2,766; March 2026 3,980; April 2026 6,328; May 2026 3,669; June 2026 2,558; July 2026 2,689; August 2026 5,164; September 2026 4,889. The lowest month was USD 8,776 per MW below the highest (a gap of 77.4 percent of the highest month); the 12 months sum to USD 58,634 per MW. A month is whole when the model solved every one of its days; a month's revenue is the sum over its held days and is never scaled up. Not counted, not filled: October 2026 is held for 30 of its 31 days. No strategy was named: perfect foresight, the upper bound. Left out: capacity or resource adequacy payments, the battery's capital and operating costs, degradation and outages, the battery's own node (the hub's price is used), and the effect of a fleet of batteries on prices, ancillary prices most of all.",
+ "chart": {
+  "kind": "bars_free",
+  "x": [
+   "2025-10",
+   "2025-11",
+   "2025-12",
+   "2026-01",
+   "2026-02",
+   "2026-03",
+   "2026-04",
+   "2026-05",
+   "2026-06",
+   "2026-07",
+   "2026-08",
+   "2026-09"
+  ],
+  "x_label": "Month, ERCOT, modeled 2-hour battery with perfect foresight",
+  "series": [
+   {
+    "name": "Modeled revenue, USD per MW of rated power",
+    "type": "bar",
+    "unit": "USD/MW",
+    "values": [
+     5064.0,
+     5038.0,
+     5155.0,
+     11334.0,
+     2766.0,
+     3980.0,
+     6328.0,
+     3669.0,
+     2558.0,
+     2689.0,
+     5164.0,
+     4889.0
+    ]
+   }
+  ],
+  "y_left_label": "USD per MW in the month",
+  "decimals": 0
+ },
+ "callouts": [
+  {
+   "label": "Modeled revenue in a month",
+   "before": {
+    "period": "lowest, June 2026",
+    "text": "USD 2,558"
+   },
+   "after": {
+    "period": "highest, January 2026",
+    "text": "USD 11,334"
+   },
+   "unit": "per MW"
+  }
+ ],
+ "answers": "What did a modeled 2-hour battery at ERCOT's hub average (HB_HUBAVG) earn per MW of rated power, with perfect foresight, in each of the 12 whole months from October 2025 to September 2026, and how far was the lowest month below the highest? (no strategy was named: perfect foresight, the upper bound)",
+ "table_lines": [
+  {
+   "table": "battery_stack_monthly",
+   "publisher": "ERCOT (prices; the revenue is modeled by the ERW)",
+   "license": "public",
+   "read": "2026-10-02"
+  }
+ ],
+ "rows": [
+  {
+   "month": "2025-10",
+   "grid": "ERCOT",
+   "hub": "HB_HUBAVG",
+   "strategy": "foresight",
+   "duration_hours": 2,
+   "revenue_total_usd_per_mw": 5064.0782,
+   "revenue_energy_usd_per_mw": 3186.1117,
+   "revenue_ancillary_usd_per_mw": 1877.9665,
+   "days_held": 31,
+   "days_in_month": 31,
+   "table": "battery_stack_monthly",
+   "read": "2026-10-02T21:00:50Z"
+  },
+  {
+   "month": "2025-11",
+   "grid": "ERCOT",
+   "hub": "HB_HUBAVG",
+   "strategy": "foresight",
+   "duration_hours": 2,
+   "revenue_total_usd_per_mw": 5038.3143,
+   "revenue_energy_usd_per_mw": 2225.2705,
+   "revenue_ancillary_usd_per_mw": 2813.0438,
+   "days_held": 30,
+   "days_in_month": 30,
+   "table": "battery_stack_monthly",
+   "read": "2026-10-02T21:00:50Z"
+  },
+  {
+   "month": "2025-12",
+   "grid": "ERCOT",
+   "hub": "HB_HUBAVG",
+   "strategy": "foresight",
+   "duration_hours": 2,
+   "revenue_total_usd_per_mw": 5154.563,
+   "revenue_energy_usd_per_mw": 2188.0674,
+   "revenue_ancillary_usd_per_mw": 2966.4956,
+   "days_held": 31,
+   "days_in_month": 31,
+   "table": "battery_stack_monthly",
+   "read": "2026-10-02T21:00:50Z"
+  },
+  {
+   "month": "2026-01",
+   "grid": "ERCOT",
+   "hub": "HB_HUBAVG",
+   "strategy": "foresight",
+   "duration_hours": 2,
+   "revenue_total_usd_per_mw": 11334.0013,
+   "revenue_energy_usd_per_mw": 4393.9107,
+   "revenue_ancillary_usd_per_mw": 6940.0906,
+   "days_held": 31,
+   "days_in_month": 31,
+   "table": "battery_stack_monthly",
+   "read": "2026-10-02T21:00:50Z"
+  },
+  {
+   "month": "2026-02",
+   "grid": "ERCOT",
+   "hub": "HB_HUBAVG",
+   "strategy": "foresight",
+   "duration_hours": 2,
+   "revenue_total_usd_per_mw": 2765.878,
+   "revenue_energy_usd_per_mw": 1749.4128,
+   "revenue_ancillary_usd_per_mw": 1016.4652,
+   "days_held": 28,
+   "days_in_month": 28,
+   "table": "battery_stack_monthly",
+   "read": "2026-10-02T21:00:50Z"
+  },
+  {
+   "month": "2026-03",
+   "grid": "ERCOT",
+   "hub": "HB_HUBAVG",
+   "strategy": "foresight",
+   "duration_hours": 2,
+   "revenue_total_usd_per_mw": 3980.0092,
+   "revenue_energy_usd_per_mw": 2912.7455,
+   "revenue_ancillary_usd_per_mw": 1067.2637,
+   "days_held": 31,
+   "days_in_month": 31,
+   "table": "battery_stack_monthly",
+   "read": "2026-10-02T21:00:50Z"
+  },
+  {
+   "month": "2026-04",
+   "grid": "ERCOT",
+   "hub": "HB_HUBAVG",
+   "strategy": "foresight",
+   "duration_hours": 2,
+   "revenue_total_usd_per_mw": 6327.9747,
+   "revenue_energy_usd_per_mw": 4219.2582,
+   "revenue_ancillary_usd_per_mw": 2108.7165,
+   "days_held": 30,
+   "days_in_month": 30,
+   "table": "battery_stack_monthly",
+   "read": "2026-10-02T21:00:50Z"
+  },
+  {
+   "month": "2026-05",
+   "grid": "ERCOT",
+   "hub": "HB_HUBAVG",
+   "strategy": "foresight",
+   "duration_hours": 2,
+   "revenue_total_usd_per_mw": 3669.1363,
+   "revenue_energy_usd_per_mw": 1327.9089,
+   "revenue_ancillary_usd_per_mw": 2341.2274,
+   "days_held": 31,
+   "days_in_month": 31,
+   "table": "battery_stack_monthly",
+   "read": "2026-10-02T21:00:50Z"
+  },
+  {
+   "month": "2026-06",
+   "grid": "ERCOT",
+   "hub": "HB_HUBAVG",
+   "strategy": "foresight",
+   "duration_hours": 2,
+   "revenue_total_usd_per_mw": 2558.3953,
+   "revenue_energy_usd_per_mw": 1234.772,
+   "revenue_ancillary_usd_per_mw": 1323.6233,
+   "days_held": 30,
+   "days_in_month": 30,
+   "table": "battery_stack_monthly",
+   "read": "2026-10-02T21:00:50Z"
+  },
+  {
+   "month": "2026-07",
+   "grid": "ERCOT",
+   "hub": "HB_HUBAVG",
+   "strategy": "foresight",
+   "duration_hours": 2,
+   "revenue_total_usd_per_mw": 2688.6509,
+   "revenue_energy_usd_per_mw": 1640.1195,
+   "revenue_ancillary_usd_per_mw": 1048.5314,
+   "days_held": 31,
+   "days_in_month": 31,
+   "table": "battery_stack_monthly",
+   "read": "2026-10-02T21:00:50Z"
+  },
+  {
+   "month": "2026-08",
+   "grid": "ERCOT",
+   "hub": "HB_HUBAVG",
+   "strategy": "foresight",
+   "duration_hours": 2,
+   "revenue_total_usd_per_mw": 5164.3412,
+   "revenue_energy_usd_per_mw": 3774.793,
+   "revenue_ancillary_usd_per_mw": 1389.5482,
+   "days_held": 31,
+   "days_in_month": 31,
+   "table": "battery_stack_monthly",
+   "read": "2026-10-02T21:00:50Z"
+  },
+  {
+   "month": "2026-09",
+   "grid": "ERCOT",
+   "hub": "HB_HUBAVG",
+   "strategy": "foresight",
+   "duration_hours": 2,
+   "revenue_total_usd_per_mw": 4889.0649,
+   "revenue_energy_usd_per_mw": 2651.4203,
+   "revenue_ancillary_usd_per_mw": 2237.6446,
+   "days_held": 30,
+   "days_in_month": 30,
+   "table": "battery_stack_monthly",
+   "read": "2026-10-02T21:00:50Z"
+  }
+ ],
+ "rows_count": 12,
+ "csv_name": "erw_2026_research_battery_month_revenue.csv",
+ "csv_text": "# Energy Research Warehouse (ERW): Research, WHAT A MODELED BATTERY EARNED, MONTH BY MONTH\n# The question as typed: What did a 2-hour battery in ERCOT earn per MW in each of the last twelve months, and how far was the lowest month below the highest?\n# Computed 2026-12-14T12:06:45Z by warehouse/analysis/research/q_battery_month_revenue.py; method /data/methods/research_typed_questions on the ERW site\n# Table battery_stack_monthly: publisher ERCOT (prices; the revenue is modeled by the ERW); license public; read 2026-10-02\n# Each row names its table and the day its figures were read (the retrieved_at of the rows behind it).\nmonth,grid,hub,strategy,duration_hours,revenue_total_usd_per_mw,revenue_energy_usd_per_mw,revenue_ancillary_usd_per_mw,days_held,days_in_month,table,read\n2025-10,ERCOT,HB_HUBAVG,foresight,2,5064.0782,3186.1117,1877.9665,31,31,battery_stack_monthly,2026-10-02T21:00:50Z\n2025-11,ERCOT,HB_HUBAVG,foresight,2,5038.3143,2225.2705,2813.0438,30,30,battery_stack_monthly,2026-10-02T21:00:50Z\n2025-12,ERCOT,HB_HUBAVG,foresight,2,5154.563,2188.0674,2966.4956,31,31,battery_stack_monthly,2026-10-02T21:00:50Z\n2026-01,ERCOT,HB_HUBAVG,foresight,2,11334.0013,4393.9107,6940.0906,31,31,battery_stack_monthly,2026-10-02T21:00:50Z\n2026-02,ERCOT,HB_HUBAVG,foresight,2,2765.878,1749.4128,1016.4652,28,28,battery_stack_monthly,2026-10-02T21:00:50Z\n2026-03,ERCOT,HB_HUBAVG,foresight,2,3980.0092,2912.7455,1067.2637,31,31,battery_stack_monthly,2026-10-02T21:00:50Z\n2026-04,ERCOT,HB_HUBAVG,foresight,2,6327.9747,4219.2582,2108.7165,30,30,battery_stack_monthly,2026-10-02T21:00:50Z\n2026-05,ERCOT,HB_HUBAVG,foresight,2,3669.1363,1327.9089,2341.2274,31,31,battery_stack_monthly,2026-10-02T21:00:50Z\n2026-06,ERCOT,HB_HUBAVG,foresight,2,2558.3953,1234.772,1323.6233,30,30,battery_stack_monthly,2026-10-02T21:00:50Z\n2026-07,ERCOT,HB_HUBAVG,foresight,2,2688.6509,1640.1195,1048.5314,31,31,battery_stack_monthly,2026-10-02T21:00:50Z\n2026-08,ERCOT,HB_HUBAVG,foresight,2,5164.3412,3774.793,1389.5482,31,31,battery_stack_monthly,2026-10-02T21:00:50Z\n2026-09,ERCOT,HB_HUBAVG,foresight,2,4889.0649,2651.4203,2237.6446,30,30,battery_stack_monthly,2026-10-02T21:00:50Z\n",
+ "downloads": {
+  "csv": "erw_2026_research_battery_month_revenue.csv",
+  "python": "battery_month_revenue.py",
+  "stata": "battery_month_revenue.do"
+ },
+ "python_file": "\"\"\"Reproduces the card's numbers from its CSV (ERW Research, battery_month_revenue). Python 3, pandas.\"\"\"\nimport sys\nimport pandas as pd\n\npath = sys.argv[1] if len(sys.argv) > 1 else \"erw_2026_research_battery_month_revenue.csv\"\nskip = sum(1 for line in open(path, encoding=\"utf-8\") if line.startswith(\"#\"))\nd = pd.read_csv(path, skiprows=skip, dtype={\"month\": str}).sort_values(\"month\").reset_index(drop=True)\nv = d[\"revenue_total_usd_per_mw\"]\nhi, lo = v.idxmax(), v.idxmin()\nprint(\"months=%d\" % len(d))\nprint(\"first_month=%s\" % d[\"month\"].iloc[0])\nprint(\"last_month=%s\" % d[\"month\"].iloc[-1])\nprint(\"duration_hours=%d\" % d[\"duration_hours\"].iloc[0])\nprint(\"high_month=%s\" % d[\"month\"][hi])\nprint(\"high_usd_per_mw=%.4f\" % v[hi])\nprint(\"low_month=%s\" % d[\"month\"][lo])\nprint(\"low_usd_per_mw=%.4f\" % v[lo])\nprint(\"gap_usd_per_mw=%.4f\" % (v[hi] - v[lo]))\nif v[hi] > 0:\n    print(\"low_below_high_pct=%.6f\" % ((v[hi] - v[lo]) / v[hi] * 100))\nprint(\"sum_usd_per_mw=%.4f\" % v.sum())\nprint(\"mean_usd_per_mw=%.4f\" % v.mean())\nfor m, x in zip(d[\"month\"], v):\n    print(\"usd_per_mw_%s=%.4f\" % (m, x))\n",
+ "do_file": "* ERW Research, battery_month_revenue: reproduces the card's numbers from its CSV\n\nclear all\n\nimport delimited \"erw_2026_research_battery_month_revenue.csv\", varnames(6) rowrange(7) stringcols(_all) clear\n\ndestring revenue_total_usd_per_mw revenue_energy_usd_per_mw revenue_ancillary_usd_per_mw days_held days_in_month duration_hours, replace force\n\nsort month\n\ndisplay \"months=\" _N\n\ndisplay \"first_month=\" month[1]\n\ndisplay \"last_month=\" month[_N]\n\nsummarize revenue_total_usd_per_mw\n\nlocal high = r(max)\n\nlocal low = r(min)\n\ndisplay \"high_usd_per_mw=\" %14.4f `high'\n\ndisplay \"low_usd_per_mw=\" %14.4f `low'\n\ndisplay \"gap_usd_per_mw=\" %14.4f `high' - `low'\n\ndisplay \"low_below_high_pct=\" %12.6f (`high' - `low') / `high' * 100\n\ndisplay \"sum_usd_per_mw=\" %14.4f r(sum)\n\ndisplay \"mean_usd_per_mw=\" %14.4f r(mean)\n\nlist month revenue_total_usd_per_mw\n\nsort revenue_total_usd_per_mw month\n\ndisplay \"low_month=\" month[1]\n\ngsort -revenue_total_usd_per_mw month\n\ndisplay \"high_month=\" month[1]\n",
+ "reproduced": {
+  "python": [
+   {
+    "key": "months",
+    "card": 12,
+    "file": "12",
+    "matched": true
+   },
+   {
+    "key": "first_month",
+    "card": "2025-10",
+    "file": "2025-10",
+    "matched": true
+   },
+   {
+    "key": "last_month",
+    "card": "2026-09",
+    "file": "2026-09",
+    "matched": true
+   },
+   {
+    "key": "duration_hours",
+    "card": 2,
+    "file": "2",
+    "matched": true
+   },
+   {
+    "key": "high_month",
+    "card": "2026-01",
+    "file": "2026-01",
+    "matched": true
+   },
+   {
+    "key": "high_usd_per_mw",
+    "card": 11334.0013,
+    "file": "11334.0013",
+    "matched": true
+   },
+   {
+    "key": "low_month",
+    "card": "2026-06",
+    "file": "2026-06",
+    "matched": true
+   },
+   {
+    "key": "low_usd_per_mw",
+    "card": 2558.3953,
+    "file": "2558.3953",
+    "matched": true
+   },
+   {
+    "key": "gap_usd_per_mw",
+    "card": 8775.606,
+    "file": "8775.6060",
+    "matched": true
+   },
+   {
+    "key": "low_below_high_pct",
+    "card": 77.427254,
+    "file": "77.427254",
+    "matched": true
+   },
+   {
+    "key": "sum_usd_per_mw",
+    "card": 58634.4073,
+    "file": "58634.4073",
+    "matched": true
+   },
+   {
+    "key": "mean_usd_per_mw",
+    "card": 4886.2006,
+    "file": "4886.2006",
+    "matched": true
+   },
+   {
+    "key": "usd_per_mw_2025-10",
+    "card": 5064.0782,
+    "file": "5064.0782",
+    "matched": true
+   },
+   {
+    "key": "usd_per_mw_2025-11",
+    "card": 5038.3143,
+    "file": "5038.3143",
+    "matched": true
+   },
+   {
+    "key": "usd_per_mw_2025-12",
+    "card": 5154.563,
+    "file": "5154.5630",
+    "matched": true
+   },
+   {
+    "key": "usd_per_mw_2026-01",
+    "card": 11334.0013,
+    "file": "11334.0013",
+    "matched": true
+   },
+   {
+    "key": "usd_per_mw_2026-02",
+    "card": 2765.878,
+    "file": "2765.8780",
+    "matched": true
+   },
+   {
+    "key": "usd_per_mw_2026-03",
+    "card": 3980.0092,
+    "file": "3980.0092",
+    "matched": true
+   },
+   {
+    "key": "usd_per_mw_2026-04",
+    "card": 6327.9747,
+    "file": "6327.9747",
+    "matched": true
+   },
+   {
+    "key": "usd_per_mw_2026-05",
+    "card": 3669.1363,
+    "file": "3669.1363",
+    "matched": true
+   },
+   {
+    "key": "usd_per_mw_2026-06",
+    "card": 2558.3953,
+    "file": "2558.3953",
+    "matched": true
+   },
+   {
+    "key": "usd_per_mw_2026-07",
+    "card": 2688.6509,
+    "file": "2688.6509",
+    "matched": true
+   },
+   {
+    "key": "usd_per_mw_2026-08",
+    "card": 5164.3412,
+    "file": "5164.3412",
+    "matched": true
+   },
+   {
+    "key": "usd_per_mw_2026-09",
+    "card": 4889.0649,
+    "file": "4889.0649",
+    "matched": true
+   }
+  ],
+  "python_all_matched": true,
+  "stata": "not run here (no Stata on this machine)"
+ }
+}

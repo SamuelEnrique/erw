@@ -1,0 +1,23 @@
+question: How many MW of battery storage were operating in the United States at the end of each of the last five years?
+the card: Battery storage operating in the United States rose from 5,116 MW at the end of 2021 to 43,683 MW at the end of 2025; in October 2026, the latest month held, it was 56,772 MW
+year_ends      sum of the parts            5   card            5   match
+first_year     sum of the parts         2021   card         2021   match
+last_year      sum of the parts         2025   card         2025   match
+latest_month   sum of the parts      2026-10   card      2026-10   match
+mw_2021        sum of the parts    5116.3000   card    5116.3000   match
+mw_2022        sum of the parts    9368.7000   card    9368.7000   match
+mw_2023        sum of the parts   16601.3000   card   16601.3000   match
+mw_2024        sum of the parts   27634.3000   card   27634.3000   match
+mw_2025        sum of the parts   43683.2000   card   43683.2000   match
+first_mw       sum of the parts    5116.3000   card    5116.3000   match
+last_mw        sum of the parts   43683.2000   card   43683.2000   match
+change_mw      sum of the parts   38566.9000   card   38566.9000   match
+times          sum of the parts       8.5380   card       8.5380   match
+latest_mw      sum of the parts   56772.2000   card   56772.2000   match
+2021-12: 8 parts added; the five duration buckets of the United States sum to 5116.3000 MW   card 5116.3000   match
+2022-12: 8 parts added; the five duration buckets of the United States sum to 9368.7000 MW   card 9368.7000   match
+2023-12: 8 parts added; the five duration buckets of the United States sum to 16601.3000 MW   card 16601.3000   match
+2024-12: 8 parts added; the five duration buckets of the United States sum to 27634.3000 MW   card 27634.3000   match
+2025-12: 8 parts added; the five duration buckets of the United States sum to 43683.2000 MW   card 43683.2000   match
+2026-10: 8 parts added; the five duration buckets of the United States sum to 56772.2000 MW   card 56772.2000   match
+20 figures checked, 0 different

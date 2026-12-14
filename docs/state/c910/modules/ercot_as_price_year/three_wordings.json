@@ -1,0 +1,74 @@
+{
+ "module": "ercot_as_price_year",
+ "all_picked_by_the_module_and_reprinted": true,
+ "numbers_equal": true,
+ "numbers_the_python_file_did_not_print": [],
+ "wordings": [
+  {
+   "question": "What did regulation up pay on average in ERCOT in 2025 against 2024, in dollars per MW per hour?",
+   "picked": "ercot_as_price_year",
+   "answers": "What did Regulation Up clear at on average in ERCOT's day-ahead market in 2025 against 2024, in USD per MW per hour (the mean of each year's daily means)? (the years named)",
+   "subtitle": "Regulation Up in ERCOT's day-ahead market paid an average of USD 2.98 per MW per hour in 2025 against USD 6.01 in 2024, USD 3.03 less",
+   "numbers": {
+    "year_a": 2024,
+    "mean_a": 6.007586,
+    "days_a": 366,
+    "hours_a": 8784,
+    "year_b": 2025,
+    "mean_b": 2.978542,
+    "days_b": 365,
+    "hours_b": 8760,
+    "change_usd": -3.029043,
+    "change_pct": -50.420307
+   },
+   "python_all_matched": true,
+   "python_numbers_printed": 10,
+   "stata": "not run here (no Stata on this machine)",
+   "refusal": ""
+  },
+  {
+   "question": "ERCOT regulation up clearing price: the 2025 average against the 2024 average, in USD per MW per hour?",
+   "picked": "ercot_as_price_year",
+   "answers": "What did Regulation Up clear at on average in ERCOT's day-ahead market in 2025 against 2024, in USD per MW per hour (the mean of each year's daily means)? (the years named)",
+   "subtitle": "Regulation Up in ERCOT's day-ahead market paid an average of USD 2.98 per MW per hour in 2025 against USD 6.01 in 2024, USD 3.03 less",
+   "numbers": {
+    "year_a": 2024,
+    "mean_a": 6.007586,
+    "days_a": 366,
+    "hours_a": 8784,
+    "year_b": 2025,
+    "mean_b": 2.978542,
+    "days_b": 365,
+    "hours_b": 8760,
+    "change_usd": -3.029043,
+    "change_pct": -50.420307
+   },
+   "python_all_matched": true,
+   "python_numbers_printed": 10,
+   "stata": "not run here (no Stata on this machine)",
+   "refusal": ""
+  },
+  {
+   "question": "What was the average day-ahead price of Regulation Up in Texas in 2024 and in 2025?",
+   "picked": "ercot_as_price_year",
+   "answers": "What did Regulation Up clear at on average in ERCOT's day-ahead market in 2025 against 2024, in USD per MW per hour (the mean of each year's daily means)? (the years named)",
+   "subtitle": "Regulation Up in ERCOT's day-ahead market paid an average of USD 2.98 per MW per hour in 2025 against USD 6.01 in 2024, USD 3.03 less",
+   "numbers": {
+    "year_a": 2024,
+    "mean_a": 6.007586,
+    "days_a": 366,
+    "hours_a": 8784,
+    "year_b": 2025,
+    "mean_b": 2.978542,
+    "days_b": 365,
+    "hours_b": 8760,
+    "change_usd": -3.029043,
+    "change_pct": -50.420307
+   },
+   "python_all_matched": true,
+   "python_numbers_printed": 10,
+   "stata": "not run here (no Stata on this machine)",
+   "refusal": ""
+  }
+ ]
+}

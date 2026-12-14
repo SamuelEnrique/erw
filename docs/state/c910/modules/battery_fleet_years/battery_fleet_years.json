@@ -1,0 +1,260 @@
+{
+ "id": "battery_fleet_years",
+ "card_id": "battery_fleet_years",
+ "kind": "visual",
+ "params": {
+  "question": "How many MW of battery storage were operating in the United States at the end of each of the last five years?"
+ },
+ "inputs_words": {
+  "question": "How many MW of battery storage were operating in the United States at the end of each of the last five years?"
+ },
+ "numbers": {
+  "year_ends": 5,
+  "first_year": 2021,
+  "first_mw": 5116.3,
+  "last_year": 2025,
+  "last_mw": 43683.2,
+  "change_mw": 38566.9,
+  "times": 8.538045,
+  "mw_2021": 5116.3,
+  "mw_2022": 9368.7,
+  "mw_2023": 16601.3,
+  "mw_2024": 27634.3,
+  "mw_2025": 43683.2,
+  "latest_month": "2026-10",
+  "latest_mw": 56772.2
+ },
+ "tables": [
+  "storage_buildout_monthly"
+ ],
+ "computed_at": "2026-12-14T12:02:33Z",
+ "method": "https://github.com/SamuelEnrique/erw/blob/main/docs/methods/research_typed_questions.md",
+ "question": "How many MW of battery storage were operating in the United States at the end of each of the last five years?",
+ "source_line": "Source: EIA, ERW table storage_buildout_monthly, read 2026-12-04.",
+ "footnote": "Rows behind it: storage_buildout_monthly (EIA; license public; read 2026-12-04). 6 rows in the CSV. Chain 910 (session 23011, the thirty's i01). The ERW's storage build-out table (storage_buildout_monthly, variable battery_operating_mw, docs/methods/storage_buildout.md): nameplate MW of the batteries in EIA's operating inventory at each month's end, for the United States (us:total) and for the balancing areas of ERCOT, CAISO and SPP as EIA-860M codes them. The table rebuilds every month from one EIA-860M inventory, its latest: a unit counts from its first operating month to the month before it retired, and retired batteries are in it from EIA's retired lists, so a year-end is not the survivors alone. It is still not EIA's inventory as published at that year-end: a unit's MW is its present MW in every month it operated, and a unit reported late to EIA is dated back when it appears, so the newest months can grow. The question names the area (the United States when none) and the years: \"the last five years\" reads the five latest Decembers held; years named are read as named; \"since 2020\" reads each December from 2020. A December not held is refused, never filled; the year in progress is given as the latest month held and said to be no year-end. States are not in this table.",
+ "csv_header": [
+  "Energy Research Warehouse (ERW): Research, BATTERY STORAGE OPERATING AT EACH YEAR'S END",
+  "The question as typed: How many MW of battery storage were operating in the United States at the end of each of the last five years?",
+  "Computed 2026-12-14T12:02:33Z by warehouse/analysis/research/q_battery_fleet_years.py; method /data/methods/research_typed_questions on the ERW site",
+  "Table storage_buildout_monthly: publisher EIA; license public; read 2026-12-04",
+  "Each row names its table and the day its figures were read (the retrieved_at of the rows behind it)."
+ ],
+ "csv_sha256": "47bb01a1d8fafdbd421a779960c688e61db76321dc865704eaa899721308e0b2",
+ "title": "BATTERY STORAGE OPERATING AT EACH YEAR'S END",
+ "subtitle": "Battery storage operating in the United States rose from 5,116 MW at the end of 2021 to 43,683 MW at the end of 2025; in October 2026, the latest month held, it was 56,772 MW",
+ "why": "MW at each year's end, the United States: 2021 5,116; 2022 9,369; 2023 16,601; 2024 27,634; 2025 43,683 (nameplate MW of the batteries in EIA's operating inventory, plants of 1 MW and above). The end of 2025 is 8.5 times the end of 2021. From the ERW's storage build-out table (storage_buildout_monthly, variable battery_operating_mw, entity us:total; docs/methods/storage_buildout.md), which rebuilds each month's fleet from one EIA-860M inventory, that of October 2026: a unit counts from its first operating month to the month before it retired, retired batteries included from EIA's retired lists, and a value is the fleet at the month's end, so December is the year's end. These are not EIA's inventories as published at each year-end: a unit's MW is its present MW in every month it operated, and a unit reported late to EIA is dated back to its first month when it appears, so the newest months can still grow. 2026 has not ended in the table: October 2026 is its latest month, not a year-end. Left out: batteries behind a customer's meter and plants under 1 MW, pumped hydro and other storage, and energy capacity in MWh. (The 5 latest year-ends held.)",
+ "chart": {
+  "kind": "bars_free",
+  "x": [
+   "2021",
+   "2022",
+   "2023",
+   "2024",
+   "2025",
+   "October 2026 (not a year-end)"
+  ],
+  "x_label": "End of year, the United States",
+  "series": [
+   {
+    "name": "Battery storage operating, nameplate MW",
+    "type": "bar",
+    "unit": "MW",
+    "values": [
+     5116.3,
+     9368.7,
+     16601.3,
+     27634.3,
+     43683.2,
+     56772.2
+    ]
+   }
+  ],
+  "y_left_label": "MW",
+  "decimals": 0
+ },
+ "callouts": [
+  {
+   "label": "Battery storage operating",
+   "before": {
+    "period": "end of 2021",
+    "text": "5,116 MW"
+   },
+   "after": {
+    "period": "end of 2025",
+    "text": "43,683 MW"
+   },
+   "unit": ""
+  }
+ ],
+ "answers": "How many MW of battery storage were operating in the United States at the end of each year from 2021 to 2025? (the 5 latest year-ends held; rebuilt from EIA-860M's October 2026 inventory)",
+ "table_lines": [
+  {
+   "table": "storage_buildout_monthly",
+   "publisher": "EIA",
+   "license": "public",
+   "read": "2026-12-04"
+  }
+ ],
+ "rows": [
+  {
+   "year": 2021,
+   "month": "2021-12",
+   "kind": "year-end",
+   "area": "the United States",
+   "entity": "us:total",
+   "battery_operating_mw": 5116.3,
+   "table": "storage_buildout_monthly",
+   "read": "2026-12-04T15:12:12Z"
+  },
+  {
+   "year": 2022,
+   "month": "2022-12",
+   "kind": "year-end",
+   "area": "the United States",
+   "entity": "us:total",
+   "battery_operating_mw": 9368.7,
+   "table": "storage_buildout_monthly",
+   "read": "2026-12-04T15:12:12Z"
+  },
+  {
+   "year": 2023,
+   "month": "2023-12",
+   "kind": "year-end",
+   "area": "the United States",
+   "entity": "us:total",
+   "battery_operating_mw": 16601.3,
+   "table": "storage_buildout_monthly",
+   "read": "2026-12-04T15:12:12Z"
+  },
+  {
+   "year": 2024,
+   "month": "2024-12",
+   "kind": "year-end",
+   "area": "the United States",
+   "entity": "us:total",
+   "battery_operating_mw": 27634.3,
+   "table": "storage_buildout_monthly",
+   "read": "2026-10-03T08:00:34Z"
+  },
+  {
+   "year": 2025,
+   "month": "2025-12",
+   "kind": "year-end",
+   "area": "the United States",
+   "entity": "us:total",
+   "battery_operating_mw": 43683.2,
+   "table": "storage_buildout_monthly",
+   "read": "2026-11-25T15:07:41Z"
+  },
+  {
+   "year": 2026,
+   "month": "2026-10",
+   "kind": "latest month held",
+   "area": "the United States",
+   "entity": "us:total",
+   "battery_operating_mw": 56772.2,
+   "table": "storage_buildout_monthly",
+   "read": "2026-11-25T15:07:41Z"
+  }
+ ],
+ "rows_count": 6,
+ "csv_name": "erw_2026_research_battery_fleet_years.csv",
+ "csv_text": "# Energy Research Warehouse (ERW): Research, BATTERY STORAGE OPERATING AT EACH YEAR'S END\n# The question as typed: How many MW of battery storage were operating in the United States at the end of each of the last five years?\n# Computed 2026-12-14T12:02:33Z by warehouse/analysis/research/q_battery_fleet_years.py; method /data/methods/research_typed_questions on the ERW site\n# Table storage_buildout_monthly: publisher EIA; license public; read 2026-12-04\n# Each row names its table and the day its figures were read (the retrieved_at of the rows behind it).\nyear,month,kind,area,entity,battery_operating_mw,table,read\n2021,2021-12,year-end,the United States,us:total,5116.3,storage_buildout_monthly,2026-12-04T15:12:12Z\n2022,2022-12,year-end,the United States,us:total,9368.7,storage_buildout_monthly,2026-12-04T15:12:12Z\n2023,2023-12,year-end,the United States,us:total,16601.3,storage_buildout_monthly,2026-12-04T15:12:12Z\n2024,2024-12,year-end,the United States,us:total,27634.3,storage_buildout_monthly,2026-10-03T08:00:34Z\n2025,2025-12,year-end,the United States,us:total,43683.2,storage_buildout_monthly,2026-11-25T15:07:41Z\n2026,2026-10,latest month held,the United States,us:total,56772.2,storage_buildout_monthly,2026-11-25T15:07:41Z\n",
+ "downloads": {
+  "csv": "erw_2026_research_battery_fleet_years.csv",
+  "python": "battery_fleet_years.py",
+  "stata": "battery_fleet_years.do"
+ },
+ "python_file": "\"\"\"Reproduces the card's numbers from its CSV (ERW Research, battery_fleet_years). Python 3, pandas.\"\"\"\nimport sys\nimport pandas as pd\n\npath = sys.argv[1] if len(sys.argv) > 1 else \"erw_2026_research_battery_fleet_years.csv\"\nskip = sum(1 for line in open(path, encoding=\"utf-8\") if line.startswith(\"#\"))\nd = pd.read_csv(path, skiprows=skip, dtype={\"month\": str})\nends = d[d[\"kind\"] == \"year-end\"].sort_values(\"year\").reset_index(drop=True)\nlate = d[d[\"kind\"] == \"latest month held\"]\na, b = ends[\"battery_operating_mw\"].iloc[0], ends[\"battery_operating_mw\"].iloc[-1]\nprint(\"year_ends=%d\" % len(ends))\nprint(\"first_year=%d\" % ends[\"year\"].iloc[0])\nprint(\"first_mw=%.4f\" % a)\nprint(\"last_year=%d\" % ends[\"year\"].iloc[-1])\nprint(\"last_mw=%.4f\" % b)\nprint(\"change_mw=%.4f\" % (b - a))\nif a > 0:\n    print(\"times=%.6f\" % (b / a))\nfor y, v in zip(ends[\"year\"], ends[\"battery_operating_mw\"]):\n    print(\"mw_%d=%.4f\" % (y, v))\nif len(late):\n    print(\"latest_month=%s\" % late[\"month\"].iloc[0])\n    print(\"latest_mw=%.4f\" % late[\"battery_operating_mw\"].iloc[0])\n",
+ "do_file": "* ERW Research, battery_fleet_years: reproduces the card's numbers from its CSV\n\nclear all\n\nimport delimited \"erw_2026_research_battery_fleet_years.csv\", varnames(6) rowrange(7) stringcols(_all) clear\n\ndestring year battery_operating_mw, replace force\n\nlist month battery_operating_mw if kind == \"latest month held\"\n\nkeep if kind == \"year-end\"\n\nsort year\n\ndisplay \"year_ends=\" _N\n\ndisplay \"first_year=\" year[1]\n\ndisplay \"first_mw=\" %14.4f battery_operating_mw[1]\n\ndisplay \"last_year=\" year[_N]\n\ndisplay \"last_mw=\" %14.4f battery_operating_mw[_N]\n\ndisplay \"change_mw=\" %14.4f battery_operating_mw[_N] - battery_operating_mw[1]\n\ndisplay \"times=\" %12.6f battery_operating_mw[_N] / battery_operating_mw[1]\n\nlist year battery_operating_mw\n",
+ "reproduced": {
+  "python": [
+   {
+    "key": "year_ends",
+    "card": 5,
+    "file": "5",
+    "matched": true
+   },
+   {
+    "key": "first_year",
+    "card": 2021,
+    "file": "2021",
+    "matched": true
+   },
+   {
+    "key": "first_mw",
+    "card": 5116.3,
+    "file": "5116.3000",
+    "matched": true
+   },
+   {
+    "key": "last_year",
+    "card": 2025,
+    "file": "2025",
+    "matched": true
+   },
+   {
+    "key": "last_mw",
+    "card": 43683.2,
+    "file": "43683.2000",
+    "matched": true
+   },
+   {
+    "key": "change_mw",
+    "card": 38566.9,
+    "file": "38566.9000",
+    "matched": true
+   },
+   {
+    "key": "times",
+    "card": 8.538045,
+    "file": "8.538045",
+    "matched": true
+   },
+   {
+    "key": "mw_2021",
+    "card": 5116.3,
+    "file": "5116.3000",
+    "matched": true
+   },
+   {
+    "key": "mw_2022",
+    "card": 9368.7,
+    "file": "9368.7000",
+    "matched": true
+   },
+   {
+    "key": "mw_2023",
+    "card": 16601.3,
+    "file": "16601.3000",
+    "matched": true
+   },
+   {
+    "key": "mw_2024",
+    "card": 27634.3,
+    "file": "27634.3000",
+    "matched": true
+   },
+   {
+    "key": "mw_2025",
+    "card": 43683.2,
+    "file": "43683.2000",
+    "matched": true
+   },
+   {
+    "key": "latest_month",
+    "card": "2026-10",
+    "file": "2026-10",
+    "matched": true
+   },
+   {
+    "key": "latest_mw",
+    "card": 56772.2,
+    "file": "56772.2000",
+    "matched": true
+   }
+  ],
+  "python_all_matched": true,
+  "stata": "not run here (no Stata on this machine)"
+ }
+}

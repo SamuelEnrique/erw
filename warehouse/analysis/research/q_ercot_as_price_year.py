@@ -1,0 +1,225 @@
+"""Research answer: what an ERCOT reserve (ancillary service) product cleared at on average in one year against another.
+
+Chain 910 (session 23011, the thirty's l05). ERCOT's day-ahead market clearing price for capacity (MCPC) of one reserve
+product, as the ERW's daily roll-up of ERCOT's hourly prices holds it (ercot_as_prices_daily, variable mcpc_dam_mean,
+docs/methods/ercot_as_prices_rollup.md): each local operating day's mean of its hours, in USD per MW per hour (the payment
+for 1 MW of capacity held for one hour; not USD per MWh). The question names the product (Regulation Up, Regulation Down,
+Responsive Reserve, Non-Spin or ECRS, one) and two years, or one year (read against the year before), or none (the latest
+whole year held against the year before, said). A year's figure is the plain mean of its daily means, as the roll-up's
+note reads a year; it differs from the mean of every hour only through the two clock-change days of 23 and 25 hours. A
+year is answered only when the table holds every one of its days for the product and at least 99 percent of its hours;
+otherwise the answer names the days lacking. Real-time reserve prices are not held and not read.
+"""
+
+import datetime as dt
+import os
+import re
+
+from research_common import HOUR_OF_DAY, NoData, callout, do_file, fmt, pct_of, read_table, table_line
+
+NAME = "ercot_as_price_year"
+TITLE = "AN ERCOT RESERVE PRICE, ONE YEAR AGAINST ANOTHER"
+ASKS = ("What did an ERCOT reserve product (Regulation Up, Regulation Down, Responsive Reserve, Non-Spin or ECRS) clear at on average in the "
+        "day-ahead market in one year against another, in USD per MW per hour?")
+EXAMPLE = "What did regulation up pay on average in ERCOT in 2025 against 2024, in dollars per MW per hour?"
+# the products as ERCOT's table names them, and the words a person types for each (matched on the question with hyphens read as spaces)
+PRODUCTS = {"REGUP": ("Regulation Up", ("regulation up", "reg up", "regup")),
+            "REGDN": ("Regulation Down", ("regulation down", "reg down", "regdn", "regdown")),
+            "RRS": ("Responsive Reserve", ("responsive reserve", " rrs ")),
+            "NSPIN": ("Non-Spin", ("non spin", "nonspin", "nspin")),
+            "ECRS": ("ERCOT Contingency Reserve Service (ECRS)", (" ecrs ", "contingency reserve"))}
+# four groups: the ERCOT hub price answer holds three of these words when a question says "day-ahead price", and a reserve
+# product's clearing price is not a hub's energy price; the last group repeats the product so that the product decides
+MATCH = [("regulation up", "regulation down", "regulation-up", "regulation-down", "reg up", "reg down", "reg-up", "reg-down", "regup", "regdn",
+          "regulation service", "responsive reserve", " rrs ", "non-spin", "non spin", "nonspin", " ecrs ", "contingency reserve", "ancillary"),
+         ("ercot", "texas"),
+         ("pay", "paid", "price", "clear", "cost", "average", "mean", "mcpc", "worth", "fetch"),
+         ("regulation", "reg", "reserve", "spin", "ecrs", "rrs", "ancillary")]
+AVOID = ("batter", "storage", "forecast", "carbon", "co2", "premium", " hub", "procure", "quantit", "how many mw", "how much capacity", "requirement",
+         "award", "offer", "deploy", "reserve margin", "planning reserve", "median", "percentile", "quartile", "highest", "lowest", "maximum", "minimum",
+         "spike", " peak", "which month", "what month", "which day", "what day", "how many hours", "how many days", "hours above", "hours below",
+         "month by month", "each month", "monthly", "by month", "daily", "each day", "quarter", "storm", " uri ", "summer", "winter") + HOUR_OF_DAY
+PLACES = {"ercot", "texas"}
+COVERS = {"price", "pay", "cost"}
+TAKES_QUESTION = True
+ANY_YEAR = True
+TABLES = ["ercot_as_prices_daily"]
+CSV_NAME = "erw_2026_research_ercot_as_price_year.csv"
+
+
+def read_question(question):
+    """(product code, the years named): read from the question's words, or NoData."""
+    q = " " + re.sub(r"\s+", " ", re.sub(r"[^a-z0-9 ]+", " ", (question or "").lower())) + " "
+    if " real time " in q or "realtime" in q or " rtm " in q:
+        raise NoData("ERCOT's real-time reserve prices are not held; the day-ahead market clearing price for capacity is (ercot_as_prices_daily)")
+    found = [code for code, (_, ws) in PRODUCTS.items() if any(w in q for w in ws)]
+    if not found:
+        raise NoData("the question names no reserve product this answer reads; the table holds Regulation Up, Regulation Down, Responsive Reserve, "
+                     "Non-Spin and ECRS, and this answer reads one")
+    if len(found) > 1:
+        raise NoData("the question names more than one reserve product; this answer reads one")
+    years = sorted(set(re.findall(r"\b((?:19|20)\d\d)\b", q)))
+    if len(years) > 2:
+        raise NoData("the question names more than two years; this answer reads one year against the year before, or two years named")
+    if not years and re.search(r"\b(this year|year to date|so far|ytd)\b", q):
+        raise NoData("this year is not whole in the table; this answer reads whole years, every day held")
+    return found[0], [int(y) for y in years]
+
+
+def days_of(year):
+    d, out = dt.date(year, 1, 1), []
+    while d.year == year:
+        out.append(d.isoformat())
+        d += dt.timedelta(days=1)
+    return out
+
+
+def spans(days):
+    """Days in a row as "1 January to 9 June 2023", for a sentence naming the days lacking (at most four runs)."""
+    runs, ds = [], [dt.date.fromisoformat(x) for x in sorted(days)]
+    for d in ds:
+        if runs and (d - runs[-1][1]).days == 1:
+            runs[-1][1] = d
+        else:
+            runs.append([d, d])
+    say = lambda d: f"{d.day} {d.strftime('%B')}"      # noqa: E731
+    out = [say(a) if a == b else f"{say(a)} to {say(b)}" for a, b in runs[:4]]
+    return ", ".join(out) + (" and other days" if len(runs) > 4 else "") + f" {ds[0].year}"
+
+
+def compute(in_dir=None, question=None):
+    code, years = read_question(question)
+    name = PRODUCTS[code][0]
+    d = read_table("ercot_as_prices_daily", in_dir, usecols=["entity", "variable", "ts_utc", "value", "retrieved_at"],
+                   keep=lambda c: (c["entity"] == f"ercot:{code}") & c["variable"].isin(["mcpc_dam_mean", "mcpc_dam_hours", "mcpc_dam_hours_in_day"]))
+    if d.empty:
+        raise NoData(f"no rows of {name} in ercot_as_prices_daily")
+    if d.duplicated(["variable", "ts_utc"]).any():
+        raise NoData("the table holds more than one row for a day and a statistic; it is not read")
+    by = {}
+    for _, r in d.iterrows():
+        by.setdefault(r["ts_utc"][:10], {})[r["variable"]] = (float(r["value"]), r["retrieved_at"])
+    held = sorted(k for k, v in by.items() if "mcpc_dam_mean" in v)
+    first, last = held[0], held[-1]
+    span = f"the table holds {name} from {dt.date.fromisoformat(first).strftime('%d %B %Y').lstrip('0')} to {dt.date.fromisoformat(last).strftime('%d %B %Y').lstrip('0')}"
+
+    def lacking(y):
+        return [x for x in days_of(y) if "mcpc_dam_mean" not in by.get(x, {})]
+
+    kind = "the years named"
+    if not years:
+        whole = [y for y in range(int(first[:4]), int(last[:4]) + 1) if not lacking(y)]
+        if not whole:
+            raise NoData(f"no whole year of {name} is held; {span}")
+        years, kind = [whole[-1] - 1, whole[-1]], "no year was named: the latest whole year held against the year before"
+    elif len(years) == 1:
+        years, kind = [years[0] - 1, years[0]], "one year was named: it is read against the year before"
+    rows = []
+    for y in sorted(years, reverse=True):      # the later year first, so a refusal names the year asked before the year it is read against
+        gone = lacking(y)
+        if gone:
+            raise NoData(f"{name} is not held for every day of {y}: {len(days_of(y)) - len(gone)} of its {len(days_of(y))} days are held"
+                         + (f", lacking {spans(gone)}" if len(gone) < len(days_of(y)) else "") + f"; {span}")
+    for y in sorted(years):
+        for x in days_of(y):
+            b = by[x]
+            if "mcpc_dam_hours" not in b or "mcpc_dam_hours_in_day" not in b:
+                raise NoData(f"the count of hours of {name} on {x} is not held, so the day cannot be shown whole")
+            rows.append({"year": y, "day": x, "product": code, "mcpc_dam_mean": b["mcpc_dam_mean"][0], "hours": int(b["mcpc_dam_hours"][0]),
+                         "hours_in_day": int(b["mcpc_dam_hours_in_day"][0]), "table": TABLES[0], "read": max(v[1] for v in b.values())})
+        got, has = sum(r["hours"] for r in rows if r["year"] == y), sum(r["hours_in_day"] for r in rows if r["year"] == y)
+        if got < 0.99 * has:
+            raise NoData(f"the table holds {got:,} of the {has:,} hours of {name} in {y}, under 99 percent")
+    short = [r["day"] for r in rows if r["hours"] < r["hours_in_day"]]
+    return rows, {"tables": [table_line(t, in_dir) for t in TABLES], "name": name, "kind": kind, "short": short,
+                  "asks": (f"What did {name} clear at on average in ERCOT's day-ahead market in {years[1]} against {years[0]}, in USD per MW per hour "
+                           f"(the mean of each year's daily means)? ({kind})")}
+
+
+def numbers(rows):
+    ya, yb = sorted({r["year"] for r in rows})
+    a, b = [r for r in rows if r["year"] == ya], [r for r in rows if r["year"] == yb]
+    ma, mb = sum(r["mcpc_dam_mean"] for r in a) / len(a), sum(r["mcpc_dam_mean"] for r in b) / len(b)
+    pct = pct_of(mb, ma)
+    return {"year_a": ya, "mean_a": round(ma, 6), "days_a": len(a), "hours_a": sum(r["hours"] for r in a),
+            "year_b": yb, "mean_b": round(mb, 6), "days_b": len(b), "hours_b": sum(r["hours"] for r in b),
+            "change_usd": round(mb - ma, 6), "change_pct": round(pct, 6) if pct is not None else None}
+
+
+def card(rows, meta, n):
+    name = meta["name"]
+    way = "more" if n["change_usd"] > 0 else "less"
+    sub = (f"{name} in ERCOT's day-ahead market paid an average of USD {fmt(n['mean_b'], 2)} per MW per hour in {n['year_b']} against USD "
+           f"{fmt(n['mean_a'], 2)} in {n['year_a']}" + (f", USD {fmt(abs(n['change_usd']), 2)} {way}" if n["change_usd"] else ", the same"))
+    pct = (f" The change is {'+' if n['change_pct'] > 0 else ''}{fmt(n['change_pct'], 1)} percent." if n["change_pct"] is not None and n["change_usd"] else "")
+    short = (f" {len(meta['short'])} days hold fewer hours than they have ({', '.join(meta['short'][:6])}{' and others' if len(meta['short']) > 6 else ''}); "
+             "their means are of the hours held, not filled." if meta["short"] else "")
+    why = (f"ERCOT's day-ahead market clearing price for capacity (MCPC) of {name}, from the ERW's daily roll-up of ERCOT's hourly prices "
+           "(ercot_as_prices_daily, variable mcpc_dam_mean; docs/methods/ercot_as_prices_rollup.md). Each year's figure is the plain mean of its "
+           f"daily means, every day of the year held: {fmt(n['days_a'], 0)} days and {fmt(n['hours_a'], 0)} hours in {n['year_a']}, "
+           f"{fmt(n['days_b'], 0)} days and {fmt(n['hours_b'], 0)} hours in {n['year_b']}, each day the mean of its hours on ERCOT's Central clock. "
+           f"It differs from the mean of every hour only through the two clock-change days of 23 and 25 hours.{short}{pct} USD per MW per hour is the "
+           "payment for 1 MW of capacity held for one hour; it is not USD per MWh. Left out: ERCOT's real-time reserve prices (not held), the MW ERCOT "
+           f"bought, whether a given offer cleared, and any energy sold or bought when a reserve is deployed. ({meta['kind'].capitalize()}.)")
+    chart = {"kind": "bars_free", "x": [str(n["year_a"]), str(n["year_b"])], "x_label": f"Year, ERCOT day-ahead market, {name}",
+             "series": [{"name": f"{name}, mean of the daily means, USD per MW per hour", "type": "bar", "unit": "USD/MW-hour",
+                         "values": [round(n["mean_a"], 4), round(n["mean_b"], 4)]}],
+             "y_left_label": "USD per MW per hour", "decimals": 2}
+    return {"title": TITLE, "subtitle": sub, "why": why, "chart": chart,
+            "callouts": [callout(name + ", day-ahead", str(n["year_a"]), f"USD {fmt(n['mean_a'], 2)}", str(n["year_b"]), f"USD {fmt(n['mean_b'], 2)}",
+                                 "per MW per hour")]}
+
+
+PY = '''"""Reproduces the card's numbers from its CSV (ERW Research, ercot_as_price_year). Python 3, pandas."""
+import sys
+import pandas as pd
+
+path = sys.argv[1] if len(sys.argv) > 1 else "%s"
+skip = sum(1 for line in open(path, encoding="utf-8") if line.startswith("#"))
+d = pd.read_csv(path, skiprows=skip)
+ya, yb = sorted(d["year"].unique())
+a, b = d[d["year"] == ya], d[d["year"] == yb]
+ma, mb = a["mcpc_dam_mean"].mean(), b["mcpc_dam_mean"].mean()
+print("year_a=%%d" %% ya)
+print("mean_a=%%.6f" %% ma)
+print("days_a=%%d" %% len(a))
+print("hours_a=%%d" %% a["hours"].sum())
+print("year_b=%%d" %% yb)
+print("mean_b=%%.6f" %% mb)
+print("days_b=%%d" %% len(b))
+print("hours_b=%%d" %% b["hours"].sum())
+print("change_usd=%%.6f" %% (mb - ma))
+if ma != 0:
+    print("change_pct=%%.6f" %% ((mb - ma) / ma * 100))
+''' % CSV_NAME
+
+
+def stata(nhead):
+    return do_file([
+        "* ERW Research, ercot_as_price_year: reproduces the card's numbers from its CSV",
+        "clear all",
+        f'import delimited "{CSV_NAME}", varnames({nhead + 1}) rowrange({nhead + 2}) stringcols(_all) clear',
+        "destring year mcpc_dam_mean hours hours_in_day, replace force",
+        "summarize year",
+        "local ya = r(min)",
+        "local yb = r(max)",
+        "summarize mcpc_dam_mean if year == `ya'",
+        "local ma = r(mean)",
+        'display "year_a=" `ya\'',
+        'display "mean_a=" %12.6f `ma\'',
+        'display "days_a=" r(N)',
+        "summarize mcpc_dam_mean if year == `yb'",
+        "local mb = r(mean)",
+        'display "year_b=" `yb\'',
+        'display "mean_b=" %12.6f `mb\'',
+        'display "days_b=" r(N)',
+        'display "change_usd=" %12.6f `mb\' - `ma\'',
+        'display "change_pct=" %12.6f (`mb\' - `ma\') / `ma\' * 100',
+        "summarize hours if year == `ya'",
+        'display "hours_a=" r(sum)',
+        "summarize hours if year == `yb'",
+        'display "hours_b=" r(sum)',
+    ])
+
+
+SOURCE_PATH = os.path.abspath(__file__)

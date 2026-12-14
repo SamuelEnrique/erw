@@ -1,0 +1,172 @@
+[
+ {
+  "kind": "refusals",
+  "question": "What did a 2-hour battery in New York earn per MW in each of the last twelve months?",
+  "pick": "none (held)",
+  "card": "research_refusal",
+  "refusal": "The warehouse cannot answer this honestly: it names NYISO, whose data the ERW holds only under a license it does not have (the publisher's terms ask for written permission, and none is recorded), so no figure of it is shown.",
+  "subtitle": "Not answered from the warehouse",
+  "answers": null,
+  "python_all_matched": null
+ },
+ {
+  "kind": "refusals",
+  "question": "What did a 2-hour battery in MISO earn per MW in each of the last twelve months?",
+  "pick": "none (held)",
+  "card": "research_refusal",
+  "refusal": "The warehouse cannot answer this honestly: it names MISO, whose data the ERW holds only under a license it does not have (the publisher's terms ask for written permission, and none is recorded), so no figure of it is shown.",
+  "subtitle": "Not answered from the warehouse",
+  "answers": null,
+  "python_all_matched": null
+ },
+ {
+  "kind": "refusals",
+  "question": "What did a 2-hour battery in SPP earn per MW in each of the last twelve months?",
+  "pick": "none (none)",
+  "card": "research_refusal",
+  "refusal": "The warehouse holds no table that answers this question as it is asked.",
+  "subtitle": "Not answered from the warehouse",
+  "answers": null,
+  "python_all_matched": null
+ },
+ {
+  "kind": "refusals",
+  "question": "What did a 6-hour battery in ERCOT earn per MW in each of the last twelve months?",
+  "pick": "battery_month_revenue",
+  "card": "research_refusal",
+  "refusal": "The warehouse holds no table that answers this question as it is asked. Not held: a 6-hour battery is not modeled; the table holds 2, 4 and 8 hours.",
+  "subtitle": "Not answered from the warehouse",
+  "answers": null,
+  "python_all_matched": null
+ },
+ {
+  "kind": "refusals",
+  "question": "What did a 2-hour battery in ERCOT earn per kW in each of the last twelve months?",
+  "pick": "battery_month_revenue",
+  "card": "research_refusal",
+  "refusal": "The warehouse holds no table that answers this question as it is asked. Not held: the model's revenue is held in USD per MW of rated power in a month; it is not given here per kW, per kWh or per MWh.",
+  "subtitle": "Not answered from the warehouse",
+  "answers": null,
+  "python_all_matched": null
+ },
+ {
+  "kind": "refusals",
+  "question": "What did a 2-hour battery in ERCOT earn per MW in each month of 2021?",
+  "pick": "none (period)",
+  "card": "research_refusal",
+  "refusal": "The warehouse cannot answer this as it is asked: it names 2021, and the nearest answer it holds covers its own span (\"What did a modeled 2-, 4- or 8-hour battery in ERCOT or CAISO earn per MW in each of the last twelve whole months (the ERW's battery revenue model), and how far was the lowest month below the highest?\").",
+  "subtitle": "Not answered from the warehouse",
+  "answers": null,
+  "python_all_matched": null
+ },
+ {
+  "kind": "refusals",
+  "question": "What did a 2-hour battery in CAISO earn per MW in each of the last 36 months?",
+  "pick": "battery_month_revenue",
+  "card": "research_refusal",
+  "refusal": "The warehouse holds no table that answers this question as it is asked. Not held: the 36 months ending with October 2026, the latest whole month held, are not all whole: April 2025 is held for 27 of its 30 days; a month's revenue is the sum over its held days and is not scaled up.",
+  "subtitle": "Not answered from the warehouse",
+  "answers": null,
+  "python_all_matched": null
+ },
+ {
+  "kind": "refusals",
+  "question": "What did a 2-hour battery in ERCOT earn per MW in each of the last twenty months?",
+  "pick": "battery_month_revenue",
+  "card": "research_refusal",
+  "refusal": "The warehouse holds no table that answers this question as it is asked. Not held: \"the last twenty months\" is not a count of months this answer reads; it reads a number from 2 to 36.",
+  "subtitle": "Not answered from the warehouse",
+  "answers": null,
+  "python_all_matched": null
+ },
+ {
+  "kind": "refusals",
+  "question": "What profit did a 2-hour battery in ERCOT make in each of the last twelve months?",
+  "pick": "none (none)",
+  "card": "research_refusal",
+  "refusal": "The warehouse holds no table that answers this question as it is asked.",
+  "subtitle": "Not answered from the warehouse",
+  "answers": null,
+  "python_all_matched": null
+ },
+ {
+  "kind": "refusals",
+  "question": "What did ERCOT's battery fleet earn in each of the last twelve months?",
+  "pick": "none (none)",
+  "card": "research_refusal",
+  "refusal": "The warehouse holds no table that answers this question as it is asked.",
+  "subtitle": "Not answered from the warehouse",
+  "answers": null,
+  "python_all_matched": null
+ },
+ {
+  "kind": "refusals",
+  "question": "What did a 2-hour battery in ERCOT earn from ancillary services in each of the last twelve months?",
+  "pick": "none (measure)",
+  "card": "research_refusal",
+  "refusal": "The warehouse cannot answer this as it is asked: it asks for a figure other than the one it gives, which the nearest answer it holds does not give (\"In which hours of the year does a 2-hour battery in Texas earn half of its revenue?\").",
+  "subtitle": "Not answered from the warehouse",
+  "answers": null,
+  "python_all_matched": null
+ },
+ {
+  "kind": "refusals",
+  "question": "What did a 2-hour battery in ERCOT earn per MW last month?",
+  "pick": "battery_month_revenue",
+  "card": "research_refusal",
+  "refusal": "The warehouse holds no table that answers this question as it is asked. Not held: one month alone is not what this answer gives; it reads the twelve whole months ending with the latest whole month held, or the number of months named.",
+  "subtitle": "Not answered from the warehouse",
+  "answers": null,
+  "python_all_matched": null
+ },
+ {
+  "kind": "refusals",
+  "question": "What did a 2-hour battery in ERCOT and in CAISO earn per MW in each of the last twelve months?",
+  "pick": "battery_month_revenue",
+  "card": "research_refusal",
+  "refusal": "The warehouse holds no table that answers this question as it is asked. Not held: the question names more than one grid; this answer reads one, ERCOT or CAISO.",
+  "subtitle": "Not answered from the warehouse",
+  "answers": null,
+  "python_all_matched": null
+ },
+ {
+  "kind": "also",
+  "question": "What did a 4-hour battery in ERCOT earn per MW on the day-ahead schedule in each of the last twelve months?",
+  "pick": "battery_month_revenue",
+  "card": "battery_month_revenue",
+  "refusal": "",
+  "subtitle": "A modeled 4-hour battery at ERCOT's hub average (HB_HUBAVG) earned between USD 3,257 per MW (June 2026) and USD 14,830 per MW (January 2026) a month from October 2025 to September 2026, on the day-ahead schedule: the lowest month was USD 11,573 per MW below the highest",
+  "answers": "What did a modeled 4-hour battery at ERCOT's hub average (HB_HUBAVG) earn per MW of rated power, on the day-ahead schedule, in each of the 12 whole months from October 2025 to September 2026, and how far was the lowest month below the highest?",
+  "python_all_matched": true
+ },
+ {
+  "kind": "also",
+  "question": "What did a 2-hour battery in CAISO earn per MW in each of the last twelve months, and how far was the lowest month below the highest?",
+  "pick": "battery_month_revenue",
+  "card": "battery_month_revenue",
+  "refusal": "",
+  "subtitle": "A modeled 2-hour battery at CAISO's SP15 hub (TH_SP15_GEN-APND) earned between USD 2,710 per MW (December 2025) and USD 8,739 per MW (August 2026) a month from November 2025 to October 2026, with perfect foresight: the lowest month was USD 6,030 per MW below the highest",
+  "answers": "What did a modeled 2-hour battery at CAISO's SP15 hub (TH_SP15_GEN-APND) earn per MW of rated power, with perfect foresight, in each of the 12 whole months from November 2025 to October 2026, and how far was the lowest month below the highest? (no strategy was named: perfect foresight, the upper bound)",
+  "python_all_matched": true
+ },
+ {
+  "kind": "also",
+  "question": "What did an 8-hour battery in California earn per MW with perfect foresight in each of the last six months?",
+  "pick": "battery_month_revenue",
+  "card": "battery_month_revenue",
+  "refusal": "",
+  "subtitle": "A modeled 8-hour battery at CAISO's SP15 hub (TH_SP15_GEN-APND) earned between USD 7,414 per MW (June 2026) and USD 11,817 per MW (August 2026) a month from May 2026 to October 2026, with perfect foresight: the lowest month was USD 4,402 per MW below the highest",
+  "answers": "What did a modeled 8-hour battery at CAISO's SP15 hub (TH_SP15_GEN-APND) earn per MW of rated power, with perfect foresight, in each of the 6 whole months from May 2026 to October 2026, and how far was the lowest month below the highest?",
+  "python_all_matched": true
+ },
+ {
+  "kind": "also",
+  "question": "What did a 2-hour battery in ERCOT earn per MW in each of the last 36 months?",
+  "pick": "battery_month_revenue",
+  "card": "battery_month_revenue",
+  "refusal": "",
+  "subtitle": "A modeled 2-hour battery at ERCOT's hub average (HB_HUBAVG) earned between USD 2,558 per MW (June 2026) and USD 25,603 per MW (May 2024) a month from October 2023 to September 2026, with perfect foresight: the lowest month was USD 23,045 per MW below the highest",
+  "answers": "What did a modeled 2-hour battery at ERCOT's hub average (HB_HUBAVG) earn per MW of rated power, with perfect foresight, in each of the 36 whole months from October 2023 to September 2026, and how far was the lowest month below the highest? (no strategy was named: perfect foresight, the upper bound)",
+  "python_all_matched": true
+ }
+]

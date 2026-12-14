@@ -1,0 +1,86 @@
+{
+ "module": "battery_fleet_years",
+ "all_picked_by_the_module_and_reprinted": true,
+ "numbers_equal": true,
+ "numbers_the_python_file_did_not_print": [],
+ "wordings": [
+  {
+   "question": "How many MW of battery storage were operating in the United States at the end of each of the last five years?",
+   "picked": "battery_fleet_years",
+   "answers": "How many MW of battery storage were operating in the United States at the end of each year from 2021 to 2025? (the 5 latest year-ends held; rebuilt from EIA-860M's October 2026 inventory)",
+   "subtitle": "Battery storage operating in the United States rose from 5,116 MW at the end of 2021 to 43,683 MW at the end of 2025; in October 2026, the latest month held, it was 56,772 MW",
+   "numbers": {
+    "year_ends": 5,
+    "first_year": 2021,
+    "first_mw": 5116.3,
+    "last_year": 2025,
+    "last_mw": 43683.2,
+    "change_mw": 38566.9,
+    "times": 8.538045,
+    "mw_2021": 5116.3,
+    "mw_2022": 9368.7,
+    "mw_2023": 16601.3,
+    "mw_2024": 27634.3,
+    "mw_2025": 43683.2,
+    "latest_month": "2026-10",
+    "latest_mw": 56772.2
+   },
+   "python_all_matched": true,
+   "python_numbers_printed": 14,
+   "stata": "not run here (no Stata on this machine)",
+   "refusal": ""
+  },
+  {
+   "question": "At each of the past five year ends, how much battery storage capacity was operating in the US, in MW?",
+   "picked": "battery_fleet_years",
+   "answers": "How many MW of battery storage were operating in the United States at the end of each year from 2021 to 2025? (the 5 latest year-ends held; rebuilt from EIA-860M's October 2026 inventory)",
+   "subtitle": "Battery storage operating in the United States rose from 5,116 MW at the end of 2021 to 43,683 MW at the end of 2025; in October 2026, the latest month held, it was 56,772 MW",
+   "numbers": {
+    "year_ends": 5,
+    "first_year": 2021,
+    "first_mw": 5116.3,
+    "last_year": 2025,
+    "last_mw": 43683.2,
+    "change_mw": 38566.9,
+    "times": 8.538045,
+    "mw_2021": 5116.3,
+    "mw_2022": 9368.7,
+    "mw_2023": 16601.3,
+    "mw_2024": 27634.3,
+    "mw_2025": 43683.2,
+    "latest_month": "2026-10",
+    "latest_mw": 56772.2
+   },
+   "python_all_matched": true,
+   "python_numbers_printed": 14,
+   "stata": "not run here (no Stata on this machine)",
+   "refusal": ""
+  },
+  {
+   "question": "Year by year, how many megawatts of batteries were in operation across the United States at the end of the last 5 years?",
+   "picked": "battery_fleet_years",
+   "answers": "How many MW of battery storage were operating in the United States at the end of each year from 2021 to 2025? (the 5 latest year-ends held; rebuilt from EIA-860M's October 2026 inventory)",
+   "subtitle": "Battery storage operating in the United States rose from 5,116 MW at the end of 2021 to 43,683 MW at the end of 2025; in October 2026, the latest month held, it was 56,772 MW",
+   "numbers": {
+    "year_ends": 5,
+    "first_year": 2021,
+    "first_mw": 5116.3,
+    "last_year": 2025,
+    "last_mw": 43683.2,
+    "change_mw": 38566.9,
+    "times": 8.538045,
+    "mw_2021": 5116.3,
+    "mw_2022": 9368.7,
+    "mw_2023": 16601.3,
+    "mw_2024": 27634.3,
+    "mw_2025": 43683.2,
+    "latest_month": "2026-10",
+    "latest_mw": 56772.2
+   },
+   "python_all_matched": true,
+   "python_numbers_printed": 14,
+   "stata": "not run here (no Stata on this machine)",
+   "refusal": ""
+  }
+ ]
+}

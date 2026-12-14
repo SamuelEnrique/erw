@@ -1,0 +1,26 @@
+question: What did a 2-hour battery in ERCOT earn per MW in each of the last twelve months, and how far was the lowest month below the highest?
+the card: A modeled 2-hour battery at ERCOT's hub average (HB_HUBAVG) earned between USD 2,558 per MW (June 2026) and USD 11,334 per MW (January 2026) a month from October 2025 to September 2026, with perfect foresight: the lowest month was USD 8,776 per MW below the highest
+months held but not whole after 2026-09: {'2026-10': '30 days held'}
+months                   hand             12   card             12   match
+first_month              hand        2025-10   card        2025-10   match
+last_month               hand        2026-09   card        2026-09   match
+high_month               hand        2026-01   card        2026-01   match
+high_usd_per_mw          hand     11334.0013   card     11334.0013   match
+low_month                hand        2026-06   card        2026-06   match
+low_usd_per_mw           hand      2558.3953   card      2558.3953   match
+gap_usd_per_mw           hand      8775.6060   card      8775.6060   match
+low_below_high_pct       hand        77.4273   card        77.4273   match
+sum_usd_per_mw           hand     58634.4073   card     58634.4073   match
+usd_per_mw_2025-10       hand      5064.0782   card      5064.0782   match
+usd_per_mw_2025-11       hand      5038.3143   card      5038.3143   match
+usd_per_mw_2025-12       hand      5154.5630   card      5154.5630   match
+usd_per_mw_2026-01       hand     11334.0013   card     11334.0013   match
+usd_per_mw_2026-02       hand      2765.8780   card      2765.8780   match
+usd_per_mw_2026-03       hand      3980.0092   card      3980.0092   match
+usd_per_mw_2026-04       hand      6327.9747   card      6327.9747   match
+usd_per_mw_2026-05       hand      3669.1363   card      3669.1363   match
+usd_per_mw_2026-06       hand      2558.3953   card      2558.3953   match
+usd_per_mw_2026-07       hand      2688.6509   card      2688.6509   match
+usd_per_mw_2026-08       hand      5164.3412   card      5164.3412   match
+usd_per_mw_2026-09       hand      4889.0649   card      4889.0649   match
+22 figures checked, 0 different

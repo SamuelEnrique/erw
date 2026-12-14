@@ -1,0 +1,4164 @@
+{
+ "id": "ercot_as_price_year",
+ "card_id": "ercot_as_price_year",
+ "kind": "visual",
+ "params": {
+  "question": "What did regulation up pay on average in ERCOT in 2025 against 2024, in dollars per MW per hour?"
+ },
+ "inputs_words": {
+  "question": "What did regulation up pay on average in ERCOT in 2025 against 2024, in dollars per MW per hour?"
+ },
+ "numbers": {
+  "year_a": 2024,
+  "mean_a": 6.007586,
+  "days_a": 366,
+  "hours_a": 8784,
+  "year_b": 2025,
+  "mean_b": 2.978542,
+  "days_b": 365,
+  "hours_b": 8760,
+  "change_usd": -3.029043,
+  "change_pct": -50.420307
+ },
+ "tables": [
+  "ercot_as_prices_daily"
+ ],
+ "computed_at": "2026-12-14T12:02:19Z",
+ "method": "https://github.com/SamuelEnrique/erw/blob/main/docs/methods/research_typed_questions.md",
+ "question": "What did regulation up pay on average in ERCOT in 2025 against 2024, in dollars per MW per hour?",
+ "source_line": "Source: ERCOT, ERW table ercot_as_prices_daily, read 2026-10-08.",
+ "footnote": "Rows behind it: ercot_as_prices_daily (ERCOT; license public; read 2026-10-08). 731 rows in the CSV. Chain 910 (session 23011, the thirty's l05). ERCOT's day-ahead market clearing price for capacity (MCPC) of one reserve product, as the ERW's daily roll-up of ERCOT's hourly prices holds it (ercot_as_prices_daily, variable mcpc_dam_mean, docs/methods/ercot_as_prices_rollup.md): each local operating day's mean of its hours, in USD per MW per hour (the payment for 1 MW of capacity held for one hour; not USD per MWh). The question names the product (Regulation Up, Regulation Down, Responsive Reserve, Non-Spin or ECRS, one) and two years, or one year (read against the year before), or none (the latest whole year held against the year before, said). A year's figure is the plain mean of its daily means, as the roll-up's note reads a year; it differs from the mean of every hour only through the two clock-change days of 23 and 25 hours. A year is answered only when the table holds every one of its days for the product and at least 99 percent of its hours; otherwise the answer names the days lacking. Real-time reserve prices are not held and not read.",
+ "csv_header": [
+  "Energy Research Warehouse (ERW): Research, AN ERCOT RESERVE PRICE, ONE YEAR AGAINST ANOTHER",
+  "The question as typed: What did regulation up pay on average in ERCOT in 2025 against 2024, in dollars per MW per hour?",
+  "Computed 2026-12-14T12:02:19Z by warehouse/analysis/research/q_ercot_as_price_year.py; method /data/methods/research_typed_questions on the ERW site",
+  "Table ercot_as_prices_daily: publisher ERCOT; license public; read 2026-10-08",
+  "Each row names its table and the day its figures were read (the retrieved_at of the rows behind it)."
+ ],
+ "csv_sha256": "5ed699da1334bf674f70c2fb2878b4396f6da21911cc5b37aa137bfa84560aab",
+ "title": "AN ERCOT RESERVE PRICE, ONE YEAR AGAINST ANOTHER",
+ "subtitle": "Regulation Up in ERCOT's day-ahead market paid an average of USD 2.98 per MW per hour in 2025 against USD 6.01 in 2024, USD 3.03 less",
+ "why": "ERCOT's day-ahead market clearing price for capacity (MCPC) of Regulation Up, from the ERW's daily roll-up of ERCOT's hourly prices (ercot_as_prices_daily, variable mcpc_dam_mean; docs/methods/ercot_as_prices_rollup.md). Each year's figure is the plain mean of its daily means, every day of the year held: 366 days and 8,784 hours in 2024, 365 days and 8,760 hours in 2025, each day the mean of its hours on ERCOT's Central clock. It differs from the mean of every hour only through the two clock-change days of 23 and 25 hours. The change is -50.4 percent. USD per MW per hour is the payment for 1 MW of capacity held for one hour; it is not USD per MWh. Left out: ERCOT's real-time reserve prices (not held), the MW ERCOT bought, whether a given offer cleared, and any energy sold or bought when a reserve is deployed. (The years named.)",
+ "chart": {
+  "kind": "bars_free",
+  "x": [
+   "2024",
+   "2025"
+  ],
+  "x_label": "Year, ERCOT day-ahead market, Regulation Up",
+  "series": [
+   {
+    "name": "Regulation Up, mean of the daily means, USD per MW per hour",
+    "type": "bar",
+    "unit": "USD/MW-hour",
+    "values": [
+     6.0076,
+     2.9785
+    ]
+   }
+  ],
+  "y_left_label": "USD per MW per hour",
+  "decimals": 2
+ },
+ "callouts": [
+  {
+   "label": "Regulation Up, day-ahead",
+   "before": {
+    "period": "2024",
+    "text": "USD 6.01"
+   },
+   "after": {
+    "period": "2025",
+    "text": "USD 2.98"
+   },
+   "unit": "per MW per hour"
+  }
+ ],
+ "answers": "What did Regulation Up clear at on average in ERCOT's day-ahead market in 2025 against 2024, in USD per MW per hour (the mean of each year's daily means)? (the years named)",
+ "table_lines": [
+  {
+   "table": "ercot_as_prices_daily",
+   "publisher": "ERCOT",
+   "license": "public",
+   "read": "2026-10-08"
+  }
+ ],
+ "rows": [
+  {
+   "year": 2024,
+   "day": "2024-01-01",
+   "product": "REGUP",
+   "mcpc_dam_mean": 3.0313,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-01-02",
+   "product": "REGUP",
+   "mcpc_dam_mean": 3.3588,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-01-03",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.7442,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-01-04",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.4425,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-01-05",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.2046,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-01-06",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.2958,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-01-07",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.6271,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-01-08",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.3521,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-01-09",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.8192,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-01-10",
+   "product": "REGUP",
+   "mcpc_dam_mean": 3.0358,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-01-11",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.3783,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-01-12",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.4892,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-01-13",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.1517,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-01-14",
+   "product": "REGUP",
+   "mcpc_dam_mean": 3.4529,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-01-15",
+   "product": "REGUP",
+   "mcpc_dam_mean": 180.2733,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-01-16",
+   "product": "REGUP",
+   "mcpc_dam_mean": 213.9833,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-01-17",
+   "product": "REGUP",
+   "mcpc_dam_mean": 24.2808,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-01-18",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.2979,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-01-19",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.2213,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-01-20",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.7296,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-01-21",
+   "product": "REGUP",
+   "mcpc_dam_mean": 1.7371,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-01-22",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.7088,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-01-23",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.5588,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-01-24",
+   "product": "REGUP",
+   "mcpc_dam_mean": 3.435,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-01-25",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.2629,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-01-26",
+   "product": "REGUP",
+   "mcpc_dam_mean": 1.8767,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-01-27",
+   "product": "REGUP",
+   "mcpc_dam_mean": 1.9079,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-01-28",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.08,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-01-29",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.5579,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-01-30",
+   "product": "REGUP",
+   "mcpc_dam_mean": 1.9446,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-01-31",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.0488,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-02-01",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.0179,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-02-02",
+   "product": "REGUP",
+   "mcpc_dam_mean": 1.8146,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-02-03",
+   "product": "REGUP",
+   "mcpc_dam_mean": 1.7954,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-02-04",
+   "product": "REGUP",
+   "mcpc_dam_mean": 1.7708,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-02-05",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.8171,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-02-06",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.5983,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-02-07",
+   "product": "REGUP",
+   "mcpc_dam_mean": 1.7804,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-02-08",
+   "product": "REGUP",
+   "mcpc_dam_mean": 1.8533,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-02-09",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.5154,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-02-10",
+   "product": "REGUP",
+   "mcpc_dam_mean": 1.8,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-02-11",
+   "product": "REGUP",
+   "mcpc_dam_mean": 1.7492,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-02-12",
+   "product": "REGUP",
+   "mcpc_dam_mean": 3.2671,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-02-13",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.6046,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-02-14",
+   "product": "REGUP",
+   "mcpc_dam_mean": 1.7913,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-02-15",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.1771,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-02-16",
+   "product": "REGUP",
+   "mcpc_dam_mean": 1.7254,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-02-17",
+   "product": "REGUP",
+   "mcpc_dam_mean": 3.2558,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-02-18",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.515,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-02-19",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.1183,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-02-20",
+   "product": "REGUP",
+   "mcpc_dam_mean": 1.6646,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-02-21",
+   "product": "REGUP",
+   "mcpc_dam_mean": 1.6771,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-02-22",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.2992,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-02-23",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.9025,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-02-24",
+   "product": "REGUP",
+   "mcpc_dam_mean": 1.9563,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-02-25",
+   "product": "REGUP",
+   "mcpc_dam_mean": 3.1842,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-02-26",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.3438,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-02-27",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.6517,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-02-28",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.8304,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-02-29",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.0571,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-03-01",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.4292,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-03-02",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.3333,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-03-03",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.4804,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-03-04",
+   "product": "REGUP",
+   "mcpc_dam_mean": 6.2167,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-03-05",
+   "product": "REGUP",
+   "mcpc_dam_mean": 11.9671,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-03-06",
+   "product": "REGUP",
+   "mcpc_dam_mean": 3.3029,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-03-07",
+   "product": "REGUP",
+   "mcpc_dam_mean": 1.9525,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-03-08",
+   "product": "REGUP",
+   "mcpc_dam_mean": 1.8754,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-03-09",
+   "product": "REGUP",
+   "mcpc_dam_mean": 6.8192,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-03-10",
+   "product": "REGUP",
+   "mcpc_dam_mean": 5.8896,
+   "hours": 23,
+   "hours_in_day": 23,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-03-11",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.1738,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-03-12",
+   "product": "REGUP",
+   "mcpc_dam_mean": 3.4858,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-03-13",
+   "product": "REGUP",
+   "mcpc_dam_mean": 3.1258,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-03-14",
+   "product": "REGUP",
+   "mcpc_dam_mean": 8.5713,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-03-15",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.0592,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-03-16",
+   "product": "REGUP",
+   "mcpc_dam_mean": 3.535,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-03-17",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.9471,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-03-18",
+   "product": "REGUP",
+   "mcpc_dam_mean": 4.5625,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-03-19",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.7587,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-03-20",
+   "product": "REGUP",
+   "mcpc_dam_mean": 6.8329,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-03-21",
+   "product": "REGUP",
+   "mcpc_dam_mean": 13.89,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-03-22",
+   "product": "REGUP",
+   "mcpc_dam_mean": 6.7033,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-03-23",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.1383,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-03-24",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.2283,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-03-25",
+   "product": "REGUP",
+   "mcpc_dam_mean": 3.2829,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-03-26",
+   "product": "REGUP",
+   "mcpc_dam_mean": 6.9346,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-03-27",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.9708,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-03-28",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.3321,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-03-29",
+   "product": "REGUP",
+   "mcpc_dam_mean": 1.7317,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-03-30",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.5654,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-03-31",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.2563,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-04-01",
+   "product": "REGUP",
+   "mcpc_dam_mean": 3.3763,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-04-02",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.5754,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-04-03",
+   "product": "REGUP",
+   "mcpc_dam_mean": 4.4617,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-04-04",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.6488,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-04-05",
+   "product": "REGUP",
+   "mcpc_dam_mean": 1.6046,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-04-06",
+   "product": "REGUP",
+   "mcpc_dam_mean": 1.7688,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-04-07",
+   "product": "REGUP",
+   "mcpc_dam_mean": 6.8571,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-04-08",
+   "product": "REGUP",
+   "mcpc_dam_mean": 8.0688,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-04-09",
+   "product": "REGUP",
+   "mcpc_dam_mean": 4.3271,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-04-10",
+   "product": "REGUP",
+   "mcpc_dam_mean": 4.6104,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-04-11",
+   "product": "REGUP",
+   "mcpc_dam_mean": 15.105,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-04-12",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.0042,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-04-13",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.035,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-04-14",
+   "product": "REGUP",
+   "mcpc_dam_mean": 3.1454,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-04-15",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.7842,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-04-16",
+   "product": "REGUP",
+   "mcpc_dam_mean": 24.2242,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-04-17",
+   "product": "REGUP",
+   "mcpc_dam_mean": 26.1937,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-04-18",
+   "product": "REGUP",
+   "mcpc_dam_mean": 5.8521,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-04-19",
+   "product": "REGUP",
+   "mcpc_dam_mean": 5.0938,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-04-20",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.1375,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-04-21",
+   "product": "REGUP",
+   "mcpc_dam_mean": 4.3317,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-04-22",
+   "product": "REGUP",
+   "mcpc_dam_mean": 4.1846,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-04-23",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.7963,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-04-24",
+   "product": "REGUP",
+   "mcpc_dam_mean": 6.5692,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-04-25",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.53,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-04-26",
+   "product": "REGUP",
+   "mcpc_dam_mean": 4.6983,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-04-27",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.4033,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-04-28",
+   "product": "REGUP",
+   "mcpc_dam_mean": 57.0488,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-04-29",
+   "product": "REGUP",
+   "mcpc_dam_mean": 17.1488,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-04-30",
+   "product": "REGUP",
+   "mcpc_dam_mean": 5.6679,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-05-01",
+   "product": "REGUP",
+   "mcpc_dam_mean": 3.6946,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-05-02",
+   "product": "REGUP",
+   "mcpc_dam_mean": 18.5363,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-05-03",
+   "product": "REGUP",
+   "mcpc_dam_mean": 6.2375,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-05-04",
+   "product": "REGUP",
+   "mcpc_dam_mean": 5.9463,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-05-05",
+   "product": "REGUP",
+   "mcpc_dam_mean": 5.1208,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-05-06",
+   "product": "REGUP",
+   "mcpc_dam_mean": 6.5533,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-05-07",
+   "product": "REGUP",
+   "mcpc_dam_mean": 7.4171,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-05-08",
+   "product": "REGUP",
+   "mcpc_dam_mean": 107.9025,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-05-09",
+   "product": "REGUP",
+   "mcpc_dam_mean": 3.4575,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-05-10",
+   "product": "REGUP",
+   "mcpc_dam_mean": 4.6354,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-05-11",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.9696,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-05-12",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.6358,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-05-13",
+   "product": "REGUP",
+   "mcpc_dam_mean": 11.4254,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-05-14",
+   "product": "REGUP",
+   "mcpc_dam_mean": 16.1354,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-05-15",
+   "product": "REGUP",
+   "mcpc_dam_mean": 3.3675,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-05-16",
+   "product": "REGUP",
+   "mcpc_dam_mean": 9.0496,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-05-17",
+   "product": "REGUP",
+   "mcpc_dam_mean": 65.2338,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-05-18",
+   "product": "REGUP",
+   "mcpc_dam_mean": 4.3663,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-05-19",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.6829,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-05-20",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.75,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-05-21",
+   "product": "REGUP",
+   "mcpc_dam_mean": 3.4863,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-05-22",
+   "product": "REGUP",
+   "mcpc_dam_mean": 3.7638,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-05-23",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.1308,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-05-24",
+   "product": "REGUP",
+   "mcpc_dam_mean": 31.0046,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-05-25",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.2967,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-05-26",
+   "product": "REGUP",
+   "mcpc_dam_mean": 66.865,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-05-27",
+   "product": "REGUP",
+   "mcpc_dam_mean": 16.4942,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-05-28",
+   "product": "REGUP",
+   "mcpc_dam_mean": 3.0825,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-05-29",
+   "product": "REGUP",
+   "mcpc_dam_mean": 4.6142,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-05-30",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.2867,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-05-31",
+   "product": "REGUP",
+   "mcpc_dam_mean": 4.2196,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-06-01",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.0792,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-06-02",
+   "product": "REGUP",
+   "mcpc_dam_mean": 1.8738,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-06-03",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.7388,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-06-04",
+   "product": "REGUP",
+   "mcpc_dam_mean": 3.3954,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-06-05",
+   "product": "REGUP",
+   "mcpc_dam_mean": 9.2196,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-06-06",
+   "product": "REGUP",
+   "mcpc_dam_mean": 9.7713,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-06-07",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.2621,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-06-08",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.4171,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-06-09",
+   "product": "REGUP",
+   "mcpc_dam_mean": 3.3108,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-06-10",
+   "product": "REGUP",
+   "mcpc_dam_mean": 8.2846,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-06-11",
+   "product": "REGUP",
+   "mcpc_dam_mean": 3.3742,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-06-12",
+   "product": "REGUP",
+   "mcpc_dam_mean": 5.1154,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-06-13",
+   "product": "REGUP",
+   "mcpc_dam_mean": 5.6963,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-06-14",
+   "product": "REGUP",
+   "mcpc_dam_mean": 4.4858,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-06-15",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.8942,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-06-16",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.4825,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-06-17",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.0983,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-06-18",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.0437,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-06-19",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.0054,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-06-20",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.8825,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-06-21",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.2567,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-06-22",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.53,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-06-23",
+   "product": "REGUP",
+   "mcpc_dam_mean": 6.3933,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-06-24",
+   "product": "REGUP",
+   "mcpc_dam_mean": 8.1029,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-06-25",
+   "product": "REGUP",
+   "mcpc_dam_mean": 5.0233,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-06-26",
+   "product": "REGUP",
+   "mcpc_dam_mean": 11.1708,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-06-27",
+   "product": "REGUP",
+   "mcpc_dam_mean": 5.8779,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-06-28",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.3383,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-06-29",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.21,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-06-30",
+   "product": "REGUP",
+   "mcpc_dam_mean": 3.0208,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-07-01",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.3779,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-07-02",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.6771,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-07-03",
+   "product": "REGUP",
+   "mcpc_dam_mean": 1.9917,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-07-04",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.925,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-07-05",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.1833,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-07-06",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.9792,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-07-07",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.3608,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-07-08",
+   "product": "REGUP",
+   "mcpc_dam_mean": 3.7254,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-07-09",
+   "product": "REGUP",
+   "mcpc_dam_mean": 7.5279,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-07-10",
+   "product": "REGUP",
+   "mcpc_dam_mean": 4.4604,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-07-11",
+   "product": "REGUP",
+   "mcpc_dam_mean": 4.5133,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-07-12",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.4867,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-07-13",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.0913,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-07-14",
+   "product": "REGUP",
+   "mcpc_dam_mean": 1.8992,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-07-15",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.1733,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-07-16",
+   "product": "REGUP",
+   "mcpc_dam_mean": 3.9342,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-07-17",
+   "product": "REGUP",
+   "mcpc_dam_mean": 3.8346,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-07-18",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.5054,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-07-19",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.4796,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-07-20",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.0429,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-07-21",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.3483,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-07-22",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.7825,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-07-23",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.6675,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-07-24",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.1779,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-07-25",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.9063,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-07-26",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.7058,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-07-27",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.1304,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-07-28",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.1146,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-07-29",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.9983,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-07-30",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.8283,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-07-31",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.7754,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-08-01",
+   "product": "REGUP",
+   "mcpc_dam_mean": 3.5375,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-08-02",
+   "product": "REGUP",
+   "mcpc_dam_mean": 34.9008,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-08-03",
+   "product": "REGUP",
+   "mcpc_dam_mean": 7.2113,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-08-04",
+   "product": "REGUP",
+   "mcpc_dam_mean": 5.79,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-08-05",
+   "product": "REGUP",
+   "mcpc_dam_mean": 7.4854,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-08-06",
+   "product": "REGUP",
+   "mcpc_dam_mean": 32.5604,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-08-07",
+   "product": "REGUP",
+   "mcpc_dam_mean": 22.4646,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-08-08",
+   "product": "REGUP",
+   "mcpc_dam_mean": 4.1754,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-08-09",
+   "product": "REGUP",
+   "mcpc_dam_mean": 5.5167,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-08-10",
+   "product": "REGUP",
+   "mcpc_dam_mean": 4.2329,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-08-11",
+   "product": "REGUP",
+   "mcpc_dam_mean": 3.4221,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-08-12",
+   "product": "REGUP",
+   "mcpc_dam_mean": 3.5621,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-08-13",
+   "product": "REGUP",
+   "mcpc_dam_mean": 3.0492,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-08-14",
+   "product": "REGUP",
+   "mcpc_dam_mean": 4.1308,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-08-15",
+   "product": "REGUP",
+   "mcpc_dam_mean": 8.2321,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-08-16",
+   "product": "REGUP",
+   "mcpc_dam_mean": 7.7517,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-08-17",
+   "product": "REGUP",
+   "mcpc_dam_mean": 3.7871,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-08-18",
+   "product": "REGUP",
+   "mcpc_dam_mean": 7.5017,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-08-19",
+   "product": "REGUP",
+   "mcpc_dam_mean": 19.0383,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-08-20",
+   "product": "REGUP",
+   "mcpc_dam_mean": 29.1604,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-08-21",
+   "product": "REGUP",
+   "mcpc_dam_mean": 4.6738,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-08-22",
+   "product": "REGUP",
+   "mcpc_dam_mean": 3.3133,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-08-23",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.5042,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-08-24",
+   "product": "REGUP",
+   "mcpc_dam_mean": 3.0512,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-08T15:09:03Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-08-25",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.9854,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-08-26",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.9154,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-08-27",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.8754,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-08-28",
+   "product": "REGUP",
+   "mcpc_dam_mean": 3.0083,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-08-29",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.3833,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-08-30",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.3454,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-08-31",
+   "product": "REGUP",
+   "mcpc_dam_mean": 3.3721,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-09-01",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.2629,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-09-02",
+   "product": "REGUP",
+   "mcpc_dam_mean": 1.9742,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-09-03",
+   "product": "REGUP",
+   "mcpc_dam_mean": 1.73,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-09-04",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.0304,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-09-05",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.2021,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-09-06",
+   "product": "REGUP",
+   "mcpc_dam_mean": 1.7387,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-09-07",
+   "product": "REGUP",
+   "mcpc_dam_mean": 1.0604,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-09-08",
+   "product": "REGUP",
+   "mcpc_dam_mean": 1.4063,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-09-09",
+   "product": "REGUP",
+   "mcpc_dam_mean": 1.7258,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-09-10",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.3925,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-09-11",
+   "product": "REGUP",
+   "mcpc_dam_mean": 3.0517,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-09-12",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.6858,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-09-13",
+   "product": "REGUP",
+   "mcpc_dam_mean": 1.9508,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-09-14",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.1313,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-09-15",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.96,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-09-16",
+   "product": "REGUP",
+   "mcpc_dam_mean": 3.5963,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-09-17",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.6129,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-09-18",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.16,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-09-19",
+   "product": "REGUP",
+   "mcpc_dam_mean": 3.3683,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-09-20",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.0146,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-09-21",
+   "product": "REGUP",
+   "mcpc_dam_mean": 1.3958,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-09-22",
+   "product": "REGUP",
+   "mcpc_dam_mean": 1.3308,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-09-23",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.0233,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-09-24",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.25,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-09-25",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.1208,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-09-26",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.0363,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-09-27",
+   "product": "REGUP",
+   "mcpc_dam_mean": 1.7671,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-09-28",
+   "product": "REGUP",
+   "mcpc_dam_mean": 1.6558,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-09-29",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.2833,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-09-30",
+   "product": "REGUP",
+   "mcpc_dam_mean": 3.3542,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-10-01",
+   "product": "REGUP",
+   "mcpc_dam_mean": 4.6908,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-10-02",
+   "product": "REGUP",
+   "mcpc_dam_mean": 4.4454,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-10-03",
+   "product": "REGUP",
+   "mcpc_dam_mean": 4.0438,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-10-04",
+   "product": "REGUP",
+   "mcpc_dam_mean": 5.2967,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-10-05",
+   "product": "REGUP",
+   "mcpc_dam_mean": 4.1338,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-10-06",
+   "product": "REGUP",
+   "mcpc_dam_mean": 4.4883,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-10-07",
+   "product": "REGUP",
+   "mcpc_dam_mean": 17.3446,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-10-08",
+   "product": "REGUP",
+   "mcpc_dam_mean": 7.2192,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-10-09",
+   "product": "REGUP",
+   "mcpc_dam_mean": 3.7054,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-10-10",
+   "product": "REGUP",
+   "mcpc_dam_mean": 4.0979,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-10-11",
+   "product": "REGUP",
+   "mcpc_dam_mean": 3.195,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-10-12",
+   "product": "REGUP",
+   "mcpc_dam_mean": 4.0579,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-10-13",
+   "product": "REGUP",
+   "mcpc_dam_mean": 5.7158,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-10-14",
+   "product": "REGUP",
+   "mcpc_dam_mean": 5.4575,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-10-15",
+   "product": "REGUP",
+   "mcpc_dam_mean": 3.94,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-10-16",
+   "product": "REGUP",
+   "mcpc_dam_mean": 1.5808,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-10-17",
+   "product": "REGUP",
+   "mcpc_dam_mean": 1.3812,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-10-18",
+   "product": "REGUP",
+   "mcpc_dam_mean": 1.3438,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-10-19",
+   "product": "REGUP",
+   "mcpc_dam_mean": 1.3579,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-10-20",
+   "product": "REGUP",
+   "mcpc_dam_mean": 1.4058,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-10-21",
+   "product": "REGUP",
+   "mcpc_dam_mean": 1.9325,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-10-22",
+   "product": "REGUP",
+   "mcpc_dam_mean": 6.5463,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-10-23",
+   "product": "REGUP",
+   "mcpc_dam_mean": 8.6846,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-10-24",
+   "product": "REGUP",
+   "mcpc_dam_mean": 1.8396,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-10-25",
+   "product": "REGUP",
+   "mcpc_dam_mean": 15.8717,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-10-26",
+   "product": "REGUP",
+   "mcpc_dam_mean": 10.9258,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-10-27",
+   "product": "REGUP",
+   "mcpc_dam_mean": 3.7325,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-10-28",
+   "product": "REGUP",
+   "mcpc_dam_mean": 1.8633,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-10-29",
+   "product": "REGUP",
+   "mcpc_dam_mean": 1.6333,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-10-30",
+   "product": "REGUP",
+   "mcpc_dam_mean": 3.1208,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-10-31",
+   "product": "REGUP",
+   "mcpc_dam_mean": 7.6496,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-11-01",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.3783,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-11-02",
+   "product": "REGUP",
+   "mcpc_dam_mean": 1.6033,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-11-03",
+   "product": "REGUP",
+   "mcpc_dam_mean": 1.8196,
+   "hours": 25,
+   "hours_in_day": 25,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-11-04",
+   "product": "REGUP",
+   "mcpc_dam_mean": 1.8671,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-11-05",
+   "product": "REGUP",
+   "mcpc_dam_mean": 4.9421,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-11-06",
+   "product": "REGUP",
+   "mcpc_dam_mean": 3.9746,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-11-07",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.7458,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-11-08",
+   "product": "REGUP",
+   "mcpc_dam_mean": 3.185,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-11-09",
+   "product": "REGUP",
+   "mcpc_dam_mean": 3.405,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-11-10",
+   "product": "REGUP",
+   "mcpc_dam_mean": 10.9383,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-11-11",
+   "product": "REGUP",
+   "mcpc_dam_mean": 11.7446,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-11-12",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.5804,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-11-13",
+   "product": "REGUP",
+   "mcpc_dam_mean": 7.7071,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-11-14",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.7892,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-11-15",
+   "product": "REGUP",
+   "mcpc_dam_mean": 1.295,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-11-16",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.0592,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-11-17",
+   "product": "REGUP",
+   "mcpc_dam_mean": 3.5558,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-11-18",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.8438,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-11-19",
+   "product": "REGUP",
+   "mcpc_dam_mean": 5.7304,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-11-20",
+   "product": "REGUP",
+   "mcpc_dam_mean": 4.1396,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-11-21",
+   "product": "REGUP",
+   "mcpc_dam_mean": 4.9271,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-11-22",
+   "product": "REGUP",
+   "mcpc_dam_mean": 3.4263,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-11-23",
+   "product": "REGUP",
+   "mcpc_dam_mean": 1.5354,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-11-24",
+   "product": "REGUP",
+   "mcpc_dam_mean": 1.4658,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-11-25",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.7396,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-11-26",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.1592,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-11-27",
+   "product": "REGUP",
+   "mcpc_dam_mean": 1.6204,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-11-28",
+   "product": "REGUP",
+   "mcpc_dam_mean": 1.6275,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-11-29",
+   "product": "REGUP",
+   "mcpc_dam_mean": 1.7963,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-11-30",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.2867,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-12-01",
+   "product": "REGUP",
+   "mcpc_dam_mean": 1.68,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-12-02",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.9063,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-12-03",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.0113,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-12-04",
+   "product": "REGUP",
+   "mcpc_dam_mean": 3.4333,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-12-05",
+   "product": "REGUP",
+   "mcpc_dam_mean": 1.7517,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-12-06",
+   "product": "REGUP",
+   "mcpc_dam_mean": 3.0233,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-12-07",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.7846,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-12-08",
+   "product": "REGUP",
+   "mcpc_dam_mean": 1.1554,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-12-09",
+   "product": "REGUP",
+   "mcpc_dam_mean": 1.8467,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-12-10",
+   "product": "REGUP",
+   "mcpc_dam_mean": 1.5912,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-12-11",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.5729,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-12-12",
+   "product": "REGUP",
+   "mcpc_dam_mean": 0.8383,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-12-13",
+   "product": "REGUP",
+   "mcpc_dam_mean": 0.9042,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-12-14",
+   "product": "REGUP",
+   "mcpc_dam_mean": 1.6142,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-12-15",
+   "product": "REGUP",
+   "mcpc_dam_mean": 1.1529,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-12-16",
+   "product": "REGUP",
+   "mcpc_dam_mean": 1.6517,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-12-17",
+   "product": "REGUP",
+   "mcpc_dam_mean": 1.5733,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-12-18",
+   "product": "REGUP",
+   "mcpc_dam_mean": 1.6325,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-12-19",
+   "product": "REGUP",
+   "mcpc_dam_mean": 1.6342,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-12-20",
+   "product": "REGUP",
+   "mcpc_dam_mean": 1.3508,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-12-21",
+   "product": "REGUP",
+   "mcpc_dam_mean": 1.4258,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-12-22",
+   "product": "REGUP",
+   "mcpc_dam_mean": 1.6196,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-12-23",
+   "product": "REGUP",
+   "mcpc_dam_mean": 1.5617,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-12-24",
+   "product": "REGUP",
+   "mcpc_dam_mean": 1.6542,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-12-25",
+   "product": "REGUP",
+   "mcpc_dam_mean": 1.675,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-12-26",
+   "product": "REGUP",
+   "mcpc_dam_mean": 1.8396,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-12-27",
+   "product": "REGUP",
+   "mcpc_dam_mean": 1.8729,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-12-28",
+   "product": "REGUP",
+   "mcpc_dam_mean": 1.8104,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-12-29",
+   "product": "REGUP",
+   "mcpc_dam_mean": 1.9679,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-12-30",
+   "product": "REGUP",
+   "mcpc_dam_mean": 1.5213,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2024,
+   "day": "2024-12-31",
+   "product": "REGUP",
+   "mcpc_dam_mean": 1.1696,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2025,
+   "day": "2025-01-01",
+   "product": "REGUP",
+   "mcpc_dam_mean": 1.3825,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2025,
+   "day": "2025-01-02",
+   "product": "REGUP",
+   "mcpc_dam_mean": 1.3475,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2025,
+   "day": "2025-01-03",
+   "product": "REGUP",
+   "mcpc_dam_mean": 1.34,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2025,
+   "day": "2025-01-04",
+   "product": "REGUP",
+   "mcpc_dam_mean": 0.8054,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2025,
+   "day": "2025-01-05",
+   "product": "REGUP",
+   "mcpc_dam_mean": 0.5675,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2025,
+   "day": "2025-01-06",
+   "product": "REGUP",
+   "mcpc_dam_mean": 4.1204,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2025,
+   "day": "2025-01-07",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.9363,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2025,
+   "day": "2025-01-08",
+   "product": "REGUP",
+   "mcpc_dam_mean": 1.7167,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2025,
+   "day": "2025-01-09",
+   "product": "REGUP",
+   "mcpc_dam_mean": 3.1742,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2025,
+   "day": "2025-01-10",
+   "product": "REGUP",
+   "mcpc_dam_mean": 1.5479,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2025,
+   "day": "2025-01-11",
+   "product": "REGUP",
+   "mcpc_dam_mean": 0.6596,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2025,
+   "day": "2025-01-12",
+   "product": "REGUP",
+   "mcpc_dam_mean": 1.0967,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2025,
+   "day": "2025-01-13",
+   "product": "REGUP",
+   "mcpc_dam_mean": 1.5496,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2025,
+   "day": "2025-01-14",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.2038,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2025,
+   "day": "2025-01-15",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.0083,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2025,
+   "day": "2025-01-16",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.6404,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2025,
+   "day": "2025-01-17",
+   "product": "REGUP",
+   "mcpc_dam_mean": 0.9883,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2025,
+   "day": "2025-01-18",
+   "product": "REGUP",
+   "mcpc_dam_mean": 1.4083,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2025,
+   "day": "2025-01-19",
+   "product": "REGUP",
+   "mcpc_dam_mean": 3.0763,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2025,
+   "day": "2025-01-20",
+   "product": "REGUP",
+   "mcpc_dam_mean": 3.7971,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2025,
+   "day": "2025-01-21",
+   "product": "REGUP",
+   "mcpc_dam_mean": 6.5433,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2025,
+   "day": "2025-01-22",
+   "product": "REGUP",
+   "mcpc_dam_mean": 4.9167,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2025,
+   "day": "2025-01-23",
+   "product": "REGUP",
+   "mcpc_dam_mean": 2.4729,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2025,
+   "day": "2025-01-24",
+   "product": "REGUP",
+   "mcpc_dam_mean": 1.1092,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2025,
+   "day": "2025-01-25",
+   "product": "REGUP",
+   "mcpc_dam_mean": 0.9458,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2025,
+   "day": "2025-01-26",
+   "product": "REGUP",
+   "mcpc_dam_mean": 0.8825,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2025,
+   "day": "2025-01-27",
+   "product": "REGUP",
+   "mcpc_dam_mean": 1.9792,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2025,
+   "day": "2025-01-28",
+   "product": "REGUP",
+   "mcpc_dam_mean": 1.7854,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2025,
+   "day": "2025-01-29",
+   "product": "REGUP",
+   "mcpc_dam_mean": 1.6762,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-08T15:09:03Z"
+  },
+  {
+   "year": 2025,
+   "day": "2025-01-30",
+   "product": "REGUP",
+   "mcpc_dam_mean": 0.6638,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2025,
+   "day": "2025-01-31",
+   "product": "REGUP",
+   "mcpc_dam_mean": 1.9896,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2025,
+   "day": "2025-02-01",
+   "product": "REGUP",
+   "mcpc_dam_mean": 1.6521,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2025,
+   "day": "2025-02-02",
+   "product": "REGUP",
+   "mcpc_dam_mean": 1.5229,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  },
+  {
+   "year": 2025,
+   "day": "2025-02-03",
+   "product": "REGUP",
+   "mcpc_dam_mean": 1.9604,
+   "hours": 24,
+   "hours_in_day": 24,
+   "table": "ercot_as_prices_daily",
+   "read": "2026-10-07T22:00:13Z"
+  }
+ ],
+ "rows_count": 731,
+ "csv_name": "erw_2026_research_ercot_as_price_year.csv",
+ "csv_text": "# Energy Research Warehouse (ERW): Research, AN ERCOT RESERVE PRICE, ONE YEAR AGAINST ANOTHER\n# The question as typed: What did regulation up pay on average in ERCOT in 2025 against 2024, in dollars per MW per hour?\n# Computed 2026-12-14T12:02:19Z by warehouse/analysis/research/q_ercot_as_price_year.py; method /data/methods/research_typed_questions on the ERW site\n# Table ercot_as_prices_daily: publisher ERCOT; license public; read 2026-10-08\n# Each row names its table and the day its figures were read (the retrieved_at of the rows behind it).\nyear,day,product,mcpc_dam_mean,hours,hours_in_day,table,read\n2024,2024-01-01,REGUP,3.0313,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-01-02,REGUP,3.3588,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-01-03,REGUP,2.7442,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-01-04,REGUP,2.4425,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-01-05,REGUP,2.2046,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-01-06,REGUP,2.2958,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-01-07,REGUP,2.6271,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-01-08,REGUP,2.3521,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-01-09,REGUP,2.8192,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-01-10,REGUP,3.0358,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-01-11,REGUP,2.3783,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-01-12,REGUP,2.4892,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-01-13,REGUP,2.1517,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-01-14,REGUP,3.4529,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-01-15,REGUP,180.2733,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-01-16,REGUP,213.9833,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-01-17,REGUP,24.2808,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-01-18,REGUP,2.2979,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-01-19,REGUP,2.2213,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-01-20,REGUP,2.7296,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-01-21,REGUP,1.7371,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-01-22,REGUP,2.7088,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-01-23,REGUP,2.5588,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-01-24,REGUP,3.435,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-01-25,REGUP,2.2629,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-01-26,REGUP,1.8767,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-01-27,REGUP,1.9079,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-01-28,REGUP,2.08,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-01-29,REGUP,2.5579,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-01-30,REGUP,1.9446,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-01-31,REGUP,2.0488,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-02-01,REGUP,2.0179,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-02-02,REGUP,1.8146,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-02-03,REGUP,1.7954,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-02-04,REGUP,1.7708,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-02-05,REGUP,2.8171,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-02-06,REGUP,2.5983,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-02-07,REGUP,1.7804,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-02-08,REGUP,1.8533,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-02-09,REGUP,2.5154,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-02-10,REGUP,1.8,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-02-11,REGUP,1.7492,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-02-12,REGUP,3.2671,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-02-13,REGUP,2.6046,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-02-14,REGUP,1.7913,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-02-15,REGUP,2.1771,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-02-16,REGUP,1.7254,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-02-17,REGUP,3.2558,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-02-18,REGUP,2.515,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-02-19,REGUP,2.1183,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-02-20,REGUP,1.6646,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-02-21,REGUP,1.6771,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-02-22,REGUP,2.2992,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-02-23,REGUP,2.9025,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-02-24,REGUP,1.9563,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-02-25,REGUP,3.1842,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-02-26,REGUP,2.3438,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-02-27,REGUP,2.6517,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-02-28,REGUP,2.8304,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-02-29,REGUP,2.0571,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-03-01,REGUP,2.4292,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-03-02,REGUP,2.3333,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-03-03,REGUP,2.4804,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-03-04,REGUP,6.2167,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-03-05,REGUP,11.9671,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-03-06,REGUP,3.3029,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-03-07,REGUP,1.9525,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-03-08,REGUP,1.8754,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-03-09,REGUP,6.8192,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-03-10,REGUP,5.8896,23,23,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-03-11,REGUP,2.1738,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-03-12,REGUP,3.4858,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-03-13,REGUP,3.1258,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-03-14,REGUP,8.5713,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-03-15,REGUP,2.0592,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-03-16,REGUP,3.535,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-03-17,REGUP,2.9471,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-03-18,REGUP,4.5625,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-03-19,REGUP,2.7587,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-03-20,REGUP,6.8329,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-03-21,REGUP,13.89,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-03-22,REGUP,6.7033,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-03-23,REGUP,2.1383,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-03-24,REGUP,2.2283,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-03-25,REGUP,3.2829,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-03-26,REGUP,6.9346,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-03-27,REGUP,2.9708,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-03-28,REGUP,2.3321,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-03-29,REGUP,1.7317,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-03-30,REGUP,2.5654,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-03-31,REGUP,2.2563,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-04-01,REGUP,3.3763,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-04-02,REGUP,2.5754,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-04-03,REGUP,4.4617,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-04-04,REGUP,2.6488,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-04-05,REGUP,1.6046,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-04-06,REGUP,1.7688,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-04-07,REGUP,6.8571,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-04-08,REGUP,8.0688,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-04-09,REGUP,4.3271,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-04-10,REGUP,4.6104,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-04-11,REGUP,15.105,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-04-12,REGUP,2.0042,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-04-13,REGUP,2.035,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-04-14,REGUP,3.1454,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-04-15,REGUP,2.7842,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-04-16,REGUP,24.2242,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-04-17,REGUP,26.1937,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-04-18,REGUP,5.8521,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-04-19,REGUP,5.0938,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-04-20,REGUP,2.1375,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-04-21,REGUP,4.3317,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-04-22,REGUP,4.1846,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-04-23,REGUP,2.7963,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-04-24,REGUP,6.5692,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-04-25,REGUP,2.53,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-04-26,REGUP,4.6983,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-04-27,REGUP,2.4033,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-04-28,REGUP,57.0488,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-04-29,REGUP,17.1488,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-04-30,REGUP,5.6679,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-05-01,REGUP,3.6946,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-05-02,REGUP,18.5363,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-05-03,REGUP,6.2375,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-05-04,REGUP,5.9463,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-05-05,REGUP,5.1208,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-05-06,REGUP,6.5533,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-05-07,REGUP,7.4171,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-05-08,REGUP,107.9025,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-05-09,REGUP,3.4575,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-05-10,REGUP,4.6354,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-05-11,REGUP,2.9696,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-05-12,REGUP,2.6358,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-05-13,REGUP,11.4254,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-05-14,REGUP,16.1354,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-05-15,REGUP,3.3675,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-05-16,REGUP,9.0496,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-05-17,REGUP,65.2338,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-05-18,REGUP,4.3663,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-05-19,REGUP,2.6829,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-05-20,REGUP,2.75,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-05-21,REGUP,3.4863,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-05-22,REGUP,3.7638,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-05-23,REGUP,2.1308,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-05-24,REGUP,31.0046,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-05-25,REGUP,2.2967,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-05-26,REGUP,66.865,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-05-27,REGUP,16.4942,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-05-28,REGUP,3.0825,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-05-29,REGUP,4.6142,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-05-30,REGUP,2.2867,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-05-31,REGUP,4.2196,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-06-01,REGUP,2.0792,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-06-02,REGUP,1.8738,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-06-03,REGUP,2.7388,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-06-04,REGUP,3.3954,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-06-05,REGUP,9.2196,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-06-06,REGUP,9.7713,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-06-07,REGUP,2.2621,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-06-08,REGUP,2.4171,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-06-09,REGUP,3.3108,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-06-10,REGUP,8.2846,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-06-11,REGUP,3.3742,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-06-12,REGUP,5.1154,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-06-13,REGUP,5.6963,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-06-14,REGUP,4.4858,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-06-15,REGUP,2.8942,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-06-16,REGUP,2.4825,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-06-17,REGUP,2.0983,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-06-18,REGUP,2.0437,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-06-19,REGUP,2.0054,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-06-20,REGUP,2.8825,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-06-21,REGUP,2.2567,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-06-22,REGUP,2.53,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-06-23,REGUP,6.3933,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-06-24,REGUP,8.1029,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-06-25,REGUP,5.0233,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-06-26,REGUP,11.1708,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-06-27,REGUP,5.8779,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-06-28,REGUP,2.3383,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-06-29,REGUP,2.21,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-06-30,REGUP,3.0208,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-07-01,REGUP,2.3779,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-07-02,REGUP,2.6771,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-07-03,REGUP,1.9917,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-07-04,REGUP,2.925,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-07-05,REGUP,2.1833,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-07-06,REGUP,2.9792,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-07-07,REGUP,2.3608,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-07-08,REGUP,3.7254,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-07-09,REGUP,7.5279,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-07-10,REGUP,4.4604,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-07-11,REGUP,4.5133,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-07-12,REGUP,2.4867,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-07-13,REGUP,2.0913,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-07-14,REGUP,1.8992,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-07-15,REGUP,2.1733,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-07-16,REGUP,3.9342,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-07-17,REGUP,3.8346,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-07-18,REGUP,2.5054,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-07-19,REGUP,2.4796,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-07-20,REGUP,2.0429,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-07-21,REGUP,2.3483,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-07-22,REGUP,2.7825,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-07-23,REGUP,2.6675,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-07-24,REGUP,2.1779,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-07-25,REGUP,2.9063,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-07-26,REGUP,2.7058,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-07-27,REGUP,2.1304,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-07-28,REGUP,2.1146,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-07-29,REGUP,2.9983,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-07-30,REGUP,2.8283,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-07-31,REGUP,2.7754,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-08-01,REGUP,3.5375,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-08-02,REGUP,34.9008,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-08-03,REGUP,7.2113,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-08-04,REGUP,5.79,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-08-05,REGUP,7.4854,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-08-06,REGUP,32.5604,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-08-07,REGUP,22.4646,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-08-08,REGUP,4.1754,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-08-09,REGUP,5.5167,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-08-10,REGUP,4.2329,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-08-11,REGUP,3.4221,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-08-12,REGUP,3.5621,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-08-13,REGUP,3.0492,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-08-14,REGUP,4.1308,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-08-15,REGUP,8.2321,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-08-16,REGUP,7.7517,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-08-17,REGUP,3.7871,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-08-18,REGUP,7.5017,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-08-19,REGUP,19.0383,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-08-20,REGUP,29.1604,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-08-21,REGUP,4.6738,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-08-22,REGUP,3.3133,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-08-23,REGUP,2.5042,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-08-24,REGUP,3.0512,24,24,ercot_as_prices_daily,2026-10-08T15:09:03Z\n2024,2024-08-25,REGUP,2.9854,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-08-26,REGUP,2.9154,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-08-27,REGUP,2.8754,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-08-28,REGUP,3.0083,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-08-29,REGUP,2.3833,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-08-30,REGUP,2.3454,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-08-31,REGUP,3.3721,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-09-01,REGUP,2.2629,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-09-02,REGUP,1.9742,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-09-03,REGUP,1.73,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-09-04,REGUP,2.0304,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-09-05,REGUP,2.2021,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-09-06,REGUP,1.7387,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-09-07,REGUP,1.0604,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-09-08,REGUP,1.4063,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-09-09,REGUP,1.7258,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-09-10,REGUP,2.3925,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-09-11,REGUP,3.0517,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-09-12,REGUP,2.6858,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-09-13,REGUP,1.9508,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-09-14,REGUP,2.1313,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-09-15,REGUP,2.96,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-09-16,REGUP,3.5963,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-09-17,REGUP,2.6129,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-09-18,REGUP,2.16,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-09-19,REGUP,3.3683,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-09-20,REGUP,2.0146,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-09-21,REGUP,1.3958,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-09-22,REGUP,1.3308,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-09-23,REGUP,2.0233,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-09-24,REGUP,2.25,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-09-25,REGUP,2.1208,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-09-26,REGUP,2.0363,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-09-27,REGUP,1.7671,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-09-28,REGUP,1.6558,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-09-29,REGUP,2.2833,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-09-30,REGUP,3.3542,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-10-01,REGUP,4.6908,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-10-02,REGUP,4.4454,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-10-03,REGUP,4.0438,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-10-04,REGUP,5.2967,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-10-05,REGUP,4.1338,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-10-06,REGUP,4.4883,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-10-07,REGUP,17.3446,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-10-08,REGUP,7.2192,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-10-09,REGUP,3.7054,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-10-10,REGUP,4.0979,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-10-11,REGUP,3.195,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-10-12,REGUP,4.0579,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-10-13,REGUP,5.7158,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-10-14,REGUP,5.4575,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-10-15,REGUP,3.94,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-10-16,REGUP,1.5808,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-10-17,REGUP,1.3812,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-10-18,REGUP,1.3438,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-10-19,REGUP,1.3579,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-10-20,REGUP,1.4058,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-10-21,REGUP,1.9325,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-10-22,REGUP,6.5463,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-10-23,REGUP,8.6846,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-10-24,REGUP,1.8396,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-10-25,REGUP,15.8717,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-10-26,REGUP,10.9258,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-10-27,REGUP,3.7325,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-10-28,REGUP,1.8633,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-10-29,REGUP,1.6333,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-10-30,REGUP,3.1208,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-10-31,REGUP,7.6496,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-11-01,REGUP,2.3783,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-11-02,REGUP,1.6033,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-11-03,REGUP,1.8196,25,25,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-11-04,REGUP,1.8671,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-11-05,REGUP,4.9421,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-11-06,REGUP,3.9746,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-11-07,REGUP,2.7458,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-11-08,REGUP,3.185,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-11-09,REGUP,3.405,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-11-10,REGUP,10.9383,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-11-11,REGUP,11.7446,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-11-12,REGUP,2.5804,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-11-13,REGUP,7.7071,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-11-14,REGUP,2.7892,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-11-15,REGUP,1.295,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-11-16,REGUP,2.0592,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-11-17,REGUP,3.5558,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-11-18,REGUP,2.8438,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-11-19,REGUP,5.7304,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-11-20,REGUP,4.1396,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-11-21,REGUP,4.9271,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-11-22,REGUP,3.4263,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-11-23,REGUP,1.5354,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-11-24,REGUP,1.4658,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-11-25,REGUP,2.7396,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-11-26,REGUP,2.1592,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-11-27,REGUP,1.6204,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-11-28,REGUP,1.6275,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-11-29,REGUP,1.7963,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-11-30,REGUP,2.2867,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-12-01,REGUP,1.68,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-12-02,REGUP,2.9063,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-12-03,REGUP,2.0113,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-12-04,REGUP,3.4333,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-12-05,REGUP,1.7517,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-12-06,REGUP,3.0233,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-12-07,REGUP,2.7846,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-12-08,REGUP,1.1554,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-12-09,REGUP,1.8467,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-12-10,REGUP,1.5912,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-12-11,REGUP,2.5729,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-12-12,REGUP,0.8383,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-12-13,REGUP,0.9042,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-12-14,REGUP,1.6142,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-12-15,REGUP,1.1529,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-12-16,REGUP,1.6517,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-12-17,REGUP,1.5733,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-12-18,REGUP,1.6325,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-12-19,REGUP,1.6342,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-12-20,REGUP,1.3508,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-12-21,REGUP,1.4258,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-12-22,REGUP,1.6196,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-12-23,REGUP,1.5617,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-12-24,REGUP,1.6542,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-12-25,REGUP,1.675,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-12-26,REGUP,1.8396,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-12-27,REGUP,1.8729,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-12-28,REGUP,1.8104,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-12-29,REGUP,1.9679,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-12-30,REGUP,1.5213,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2024,2024-12-31,REGUP,1.1696,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-01-01,REGUP,1.3825,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-01-02,REGUP,1.3475,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-01-03,REGUP,1.34,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-01-04,REGUP,0.8054,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-01-05,REGUP,0.5675,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-01-06,REGUP,4.1204,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-01-07,REGUP,2.9363,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-01-08,REGUP,1.7167,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-01-09,REGUP,3.1742,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-01-10,REGUP,1.5479,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-01-11,REGUP,0.6596,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-01-12,REGUP,1.0967,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-01-13,REGUP,1.5496,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-01-14,REGUP,2.2038,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-01-15,REGUP,2.0083,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-01-16,REGUP,2.6404,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-01-17,REGUP,0.9883,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-01-18,REGUP,1.4083,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-01-19,REGUP,3.0763,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-01-20,REGUP,3.7971,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-01-21,REGUP,6.5433,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-01-22,REGUP,4.9167,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-01-23,REGUP,2.4729,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-01-24,REGUP,1.1092,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-01-25,REGUP,0.9458,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-01-26,REGUP,0.8825,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-01-27,REGUP,1.9792,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-01-28,REGUP,1.7854,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-01-29,REGUP,1.6762,24,24,ercot_as_prices_daily,2026-10-08T15:09:03Z\n2025,2025-01-30,REGUP,0.6638,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-01-31,REGUP,1.9896,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-02-01,REGUP,1.6521,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-02-02,REGUP,1.5229,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-02-03,REGUP,1.9604,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-02-04,REGUP,1.4829,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-02-05,REGUP,1.2167,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-02-06,REGUP,1.9875,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-02-07,REGUP,1.8042,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-02-08,REGUP,1.2671,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-02-09,REGUP,1.3533,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-02-10,REGUP,2.0363,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-02-11,REGUP,1.2675,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-02-12,REGUP,1.4354,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-02-13,REGUP,1.7042,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-02-14,REGUP,2.3921,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-02-15,REGUP,1.355,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-02-16,REGUP,1.8113,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-02-17,REGUP,1.5663,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-02-18,REGUP,1.3938,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-02-19,REGUP,4.0913,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-02-20,REGUP,28.1525,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-02-21,REGUP,12.2687,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-02-22,REGUP,2.8538,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-02-23,REGUP,1.2346,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-02-24,REGUP,1.1729,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-02-25,REGUP,1.2496,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-02-26,REGUP,0.9662,24,24,ercot_as_prices_daily,2026-10-08T15:09:03Z\n2025,2025-02-27,REGUP,1.5188,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-02-28,REGUP,1.5,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-03-01,REGUP,1.8829,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-03-02,REGUP,0.9588,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-03-03,REGUP,1.135,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-03-04,REGUP,1.2104,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-03-05,REGUP,2.7433,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-03-06,REGUP,1.3017,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-03-07,REGUP,5.3558,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-03-08,REGUP,1.6071,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-03-09,REGUP,4.3061,23,23,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-03-10,REGUP,5.0942,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-03-11,REGUP,1.9617,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-03-12,REGUP,1.9446,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-03-13,REGUP,2.7942,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-03-14,REGUP,2.3121,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-03-15,REGUP,3.2312,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-03-16,REGUP,4.1875,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-03-17,REGUP,1.055,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-03-18,REGUP,1.1425,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-03-19,REGUP,2.6333,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-03-20,REGUP,4.0829,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-03-21,REGUP,2.2604,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-03-22,REGUP,1.395,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-03-23,REGUP,1.2783,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-03-24,REGUP,7.7871,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-03-25,REGUP,5.1767,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-03-26,REGUP,1.7188,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-03-27,REGUP,1.6475,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-03-28,REGUP,2.1579,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-03-29,REGUP,1.3521,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-03-30,REGUP,1.8937,24,24,ercot_as_prices_daily,2026-10-08T15:09:03Z\n2025,2025-03-31,REGUP,3.62,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-04-01,REGUP,1.4233,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-04-02,REGUP,5.1233,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-04-03,REGUP,4.2825,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-04-04,REGUP,2.1554,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-04-05,REGUP,1.0992,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-04-06,REGUP,1.645,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-04-07,REGUP,6.0904,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-04-08,REGUP,2.2283,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-04-09,REGUP,2.3592,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-04-10,REGUP,2.8113,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-04-11,REGUP,2.8971,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-04-12,REGUP,1.3329,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-04-13,REGUP,1.5517,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-04-14,REGUP,2.6121,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-04-15,REGUP,3.8354,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-04-16,REGUP,1.8833,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-04-17,REGUP,1.6321,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-04-18,REGUP,1.8442,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-04-19,REGUP,1.7196,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-04-20,REGUP,7.0171,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-04-21,REGUP,4.5633,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-04-22,REGUP,2.7671,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-04-23,REGUP,2.5079,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-04-24,REGUP,3.065,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-04-25,REGUP,2.5437,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-04-26,REGUP,2.9829,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-04-27,REGUP,1.8921,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-04-28,REGUP,2.41,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-04-29,REGUP,3.0021,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-04-30,REGUP,4.125,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-05-01,REGUP,12.3558,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-05-02,REGUP,3.5521,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-05-03,REGUP,4.7775,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-05-04,REGUP,2.6721,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-05-05,REGUP,2.98,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-05-06,REGUP,8.9613,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-05-07,REGUP,6.8446,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-05-08,REGUP,7.9117,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-05-09,REGUP,3.4821,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-05-10,REGUP,3.1242,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-05-11,REGUP,3.9367,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-05-12,REGUP,5.6275,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-05-13,REGUP,5.6167,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-05-14,REGUP,7.9825,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-05-15,REGUP,12.7988,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-05-16,REGUP,10.2404,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-05-17,REGUP,2.5508,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-05-18,REGUP,2.495,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-05-19,REGUP,2.4075,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-05-20,REGUP,24.41,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-05-21,REGUP,4.8013,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-05-22,REGUP,3.2967,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-05-23,REGUP,2.6796,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-05-24,REGUP,2.5425,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-05-25,REGUP,3.9604,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-05-26,REGUP,2.8983,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-05-27,REGUP,4.1317,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-05-28,REGUP,3.1358,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-05-29,REGUP,3.3033,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-05-30,REGUP,7.7533,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-05-31,REGUP,5.8833,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-06-01,REGUP,2.9771,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-06-02,REGUP,2.5342,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-06-03,REGUP,2.5475,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-06-04,REGUP,3.9304,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-06-05,REGUP,2.6621,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-06-06,REGUP,3.0917,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-06-07,REGUP,5.6367,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-06-08,REGUP,4.1025,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-06-09,REGUP,4.7675,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-06-10,REGUP,3.9854,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-06-11,REGUP,3.0154,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-06-12,REGUP,3.05,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-06-13,REGUP,2.2013,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-06-14,REGUP,2.4779,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-06-15,REGUP,2.9992,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-06-16,REGUP,2.765,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-06-17,REGUP,1.6967,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-06-18,REGUP,5.2063,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-06-19,REGUP,3.3579,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-06-20,REGUP,1.6354,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-06-21,REGUP,1.5483,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-06-22,REGUP,1.4967,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-06-23,REGUP,2.77,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-06-24,REGUP,3.0613,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-06-25,REGUP,2.4988,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-06-26,REGUP,2.4446,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-06-27,REGUP,2.6542,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-06-28,REGUP,2.5842,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-06-29,REGUP,2.5179,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-06-30,REGUP,4.6367,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-07-01,REGUP,4.1196,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-07-02,REGUP,2.485,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-07-03,REGUP,1.7396,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-07-04,REGUP,1.2621,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-07-05,REGUP,1.5338,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-07-06,REGUP,2.265,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-07-07,REGUP,2.2817,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-07-08,REGUP,2.4133,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-07-09,REGUP,1.545,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-07-10,REGUP,1.6863,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-07-11,REGUP,1.2325,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-07-12,REGUP,2.0013,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-07-13,REGUP,2.1879,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-07-14,REGUP,2.6104,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-07-15,REGUP,1.8629,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-07-16,REGUP,2.5379,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-07-17,REGUP,2.4696,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-07-18,REGUP,1.6371,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-07-19,REGUP,1.9783,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-07-20,REGUP,1.3763,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-07-21,REGUP,1.6929,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-07-22,REGUP,1.7158,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-07-23,REGUP,1.89,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-07-24,REGUP,3.4996,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-07-25,REGUP,3.4575,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-07-26,REGUP,1.3575,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-07-27,REGUP,1.42,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-07-28,REGUP,2.4533,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-07-29,REGUP,3.8733,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-07-30,REGUP,10.9054,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-07-31,REGUP,5.1554,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-08-01,REGUP,3.3171,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-08-02,REGUP,3.5608,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-08-03,REGUP,3.3408,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-08-04,REGUP,2.3088,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-08-05,REGUP,2.2804,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-08-06,REGUP,1.5946,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-08-07,REGUP,1.5975,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-08-08,REGUP,1.9529,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-08-09,REGUP,1.4104,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-08-10,REGUP,1.8442,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-08-11,REGUP,3.4133,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-08-12,REGUP,6.28,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-08-13,REGUP,3.9854,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-08-14,REGUP,2.1954,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-08-15,REGUP,1.4775,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-08-16,REGUP,1.6196,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-08-17,REGUP,2.0425,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-08-18,REGUP,4.8217,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-08-19,REGUP,12.7392,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-08-20,REGUP,4.7129,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-08-21,REGUP,4.18,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-08-22,REGUP,2.5492,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-08-23,REGUP,1.9454,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-08-24,REGUP,2.6983,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-08-25,REGUP,3.0712,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-08-26,REGUP,1.6004,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-08-27,REGUP,1.8313,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-08-28,REGUP,3.2042,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-08-29,REGUP,3.815,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-08-30,REGUP,1.8679,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-08-31,REGUP,1.8613,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-09-01,REGUP,3.0133,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-09-02,REGUP,3.1704,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-09-03,REGUP,2.3396,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-09-04,REGUP,2.1721,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-09-05,REGUP,2.0783,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-09-06,REGUP,1.8967,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-09-07,REGUP,1.5967,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-09-08,REGUP,1.0458,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-09-09,REGUP,1.0975,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-09-10,REGUP,1.1775,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-09-11,REGUP,1.4992,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-09-12,REGUP,1.4342,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-09-13,REGUP,1.2879,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-09-14,REGUP,1.7296,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-09-15,REGUP,2.5304,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-09-16,REGUP,2.7983,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-09-17,REGUP,1.7829,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-09-18,REGUP,2.0633,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-09-19,REGUP,1.5133,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-09-20,REGUP,1.4742,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-09-21,REGUP,1.5558,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-09-22,REGUP,2.1142,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-09-23,REGUP,2.5942,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-09-24,REGUP,2.0063,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-09-25,REGUP,3.0908,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-09-26,REGUP,2.0596,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-09-27,REGUP,1.8025,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-09-28,REGUP,1.8975,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-09-29,REGUP,2.7038,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-09-30,REGUP,3.0021,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-10-01,REGUP,2.4033,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-10-02,REGUP,1.8829,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-10-03,REGUP,1.9479,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-10-04,REGUP,1.5175,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-10-05,REGUP,1.7438,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-10-06,REGUP,3.2788,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-10-07,REGUP,3.0158,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-10-08,REGUP,3.0496,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-10-09,REGUP,2.8971,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-10-10,REGUP,2.6058,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-10-11,REGUP,1.6679,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-10-12,REGUP,2.0129,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-10-13,REGUP,3.5904,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-10-14,REGUP,4.1746,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-10-15,REGUP,3.8983,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-10-16,REGUP,1.9042,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-10-17,REGUP,3.3933,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-10-18,REGUP,2.8138,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-10-19,REGUP,1.45,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-10-20,REGUP,2.2342,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-10-21,REGUP,4.6613,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-10-22,REGUP,2.1067,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-10-23,REGUP,1.9346,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-10-24,REGUP,1.7421,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-10-25,REGUP,3.6313,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-10-26,REGUP,3.5975,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-10-27,REGUP,3.6754,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-10-28,REGUP,1.5658,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-10-29,REGUP,2.1883,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-10-30,REGUP,3.9238,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-10-31,REGUP,2.2008,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-11-01,REGUP,2.8092,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-11-02,REGUP,2.0212,25,25,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-11-03,REGUP,1.9558,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-11-04,REGUP,2.0204,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-11-05,REGUP,4.4688,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-11-06,REGUP,3.2721,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-11-07,REGUP,8.6229,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-11-08,REGUP,3.1292,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-11-09,REGUP,1.2975,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-11-10,REGUP,3.8204,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-11-11,REGUP,2.0467,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-11-12,REGUP,4.9,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-11-13,REGUP,2.5608,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-11-14,REGUP,2.5033,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-11-15,REGUP,2.8842,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-11-16,REGUP,5.6058,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-11-17,REGUP,2.6775,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-11-18,REGUP,6.1438,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-11-19,REGUP,4.0246,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-11-20,REGUP,2.7708,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-11-21,REGUP,3.6833,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-11-22,REGUP,2.8229,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-11-23,REGUP,3.21,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-11-24,REGUP,3.4004,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-11-25,REGUP,3.5725,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-11-26,REGUP,3.4275,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-11-27,REGUP,2.5254,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-11-28,REGUP,1.1633,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-11-29,REGUP,1.5021,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-11-30,REGUP,1.6796,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-12-01,REGUP,5.8775,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-12-02,REGUP,5.4358,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-12-03,REGUP,2.9029,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-12-04,REGUP,4.3471,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-12-05,REGUP,10.8871,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-12-06,REGUP,7.7333,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-12-07,REGUP,4.8813,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-12-08,REGUP,5.0796,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-12-09,REGUP,3.2937,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-12-10,REGUP,3.4271,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-12-11,REGUP,2.9313,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-12-12,REGUP,2.1271,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-12-13,REGUP,2.3775,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-12-14,REGUP,2.0321,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-12-15,REGUP,3.2758,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-12-16,REGUP,2.1104,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-12-17,REGUP,2.1929,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-12-18,REGUP,1.5371,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-12-19,REGUP,1.7396,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-12-20,REGUP,1.2179,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-12-21,REGUP,2.1838,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-12-22,REGUP,1.5196,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-12-23,REGUP,1.0429,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-12-24,REGUP,0.7017,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-12-25,REGUP,1.2692,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-12-26,REGUP,1.3513,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-12-27,REGUP,0.8167,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-12-28,REGUP,0.6279,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-12-29,REGUP,1.3858,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-12-30,REGUP,1.7021,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n2025,2025-12-31,REGUP,1.4892,24,24,ercot_as_prices_daily,2026-10-07T22:00:13Z\n",
+ "downloads": {
+  "csv": "erw_2026_research_ercot_as_price_year.csv",
+  "python": "ercot_as_price_year.py",
+  "stata": "ercot_as_price_year.do"
+ },
+ "python_file": "\"\"\"Reproduces the card's numbers from its CSV (ERW Research, ercot_as_price_year). Python 3, pandas.\"\"\"\nimport sys\nimport pandas as pd\n\npath = sys.argv[1] if len(sys.argv) > 1 else \"erw_2026_research_ercot_as_price_year.csv\"\nskip = sum(1 for line in open(path, encoding=\"utf-8\") if line.startswith(\"#\"))\nd = pd.read_csv(path, skiprows=skip)\nya, yb = sorted(d[\"year\"].unique())\na, b = d[d[\"year\"] == ya], d[d[\"year\"] == yb]\nma, mb = a[\"mcpc_dam_mean\"].mean(), b[\"mcpc_dam_mean\"].mean()\nprint(\"year_a=%d\" % ya)\nprint(\"mean_a=%.6f\" % ma)\nprint(\"days_a=%d\" % len(a))\nprint(\"hours_a=%d\" % a[\"hours\"].sum())\nprint(\"year_b=%d\" % yb)\nprint(\"mean_b=%.6f\" % mb)\nprint(\"days_b=%d\" % len(b))\nprint(\"hours_b=%d\" % b[\"hours\"].sum())\nprint(\"change_usd=%.6f\" % (mb - ma))\nif ma != 0:\n    print(\"change_pct=%.6f\" % ((mb - ma) / ma * 100))\n",
+ "do_file": "* ERW Research, ercot_as_price_year: reproduces the card's numbers from its CSV\n\nclear all\n\nimport delimited \"erw_2026_research_ercot_as_price_year.csv\", varnames(6) rowrange(7) stringcols(_all) clear\n\ndestring year mcpc_dam_mean hours hours_in_day, replace force\n\nsummarize year\n\nlocal ya = r(min)\n\nlocal yb = r(max)\n\nsummarize mcpc_dam_mean if year == `ya'\n\nlocal ma = r(mean)\n\ndisplay \"year_a=\" `ya'\n\ndisplay \"mean_a=\" %12.6f `ma'\n\ndisplay \"days_a=\" r(N)\n\nsummarize mcpc_dam_mean if year == `yb'\n\nlocal mb = r(mean)\n\ndisplay \"year_b=\" `yb'\n\ndisplay \"mean_b=\" %12.6f `mb'\n\ndisplay \"days_b=\" r(N)\n\ndisplay \"change_usd=\" %12.6f `mb' - `ma'\n\ndisplay \"change_pct=\" %12.6f (`mb' - `ma') / `ma' * 100\n\nsummarize hours if year == `ya'\n\ndisplay \"hours_a=\" r(sum)\n\nsummarize hours if year == `yb'\n\ndisplay \"hours_b=\" r(sum)\n",
+ "reproduced": {
+  "python": [
+   {
+    "key": "year_a",
+    "card": 2024,
+    "file": "2024",
+    "matched": true
+   },
+   {
+    "key": "mean_a",
+    "card": 6.007586,
+    "file": "6.007586",
+    "matched": true
+   },
+   {
+    "key": "days_a",
+    "card": 366,
+    "file": "366",
+    "matched": true
+   },
+   {
+    "key": "hours_a",
+    "card": 8784,
+    "file": "8784",
+    "matched": true
+   },
+   {
+    "key": "year_b",
+    "card": 2025,
+    "file": "2025",
+    "matched": true
+   },
+   {
+    "key": "mean_b",
+    "card": 2.978542,
+    "file": "2.978542",
+    "matched": true
+   },
+   {
+    "key": "days_b",
+    "card": 365,
+    "file": "365",
+    "matched": true
+   },
+   {
+    "key": "hours_b",
+    "card": 8760,
+    "file": "8760",
+    "matched": true
+   },
+   {
+    "key": "change_usd",
+    "card": -3.029043,
+    "file": "-3.029043",
+    "matched": true
+   },
+   {
+    "key": "change_pct",
+    "card": -50.420307,
+    "file": "-50.420307",
+    "matched": true
+   }
+  ],
+  "python_all_matched": true,
+  "stata": "not run here (no Stata on this machine)"
+ }
+}
