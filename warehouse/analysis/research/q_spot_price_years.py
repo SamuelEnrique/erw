@@ -87,7 +87,15 @@ def read_question(question):
     return ent, ("default", 5)
 
 
+# chain 910 (the second twenty, m04): "each of the last five winters" was given calendar years. A season, a quarter or a month is not a year
+NOT_A_YEAR = re.compile(r"\b(winters?|summers?|springs?|autumns?|heating seasons?|injection seasons?|quarters?|q[1-4]|months?|weeks?|january|february|march|april|"
+                        r"june|july|august|september|october|november|december)\b")
+
+
 def compute(in_dir=None, question=None):
+    part = NOT_A_YEAR.search((question or "").lower())
+    if part:
+        raise NoData(f"the question asks about {part.group(1)}; this answer reads whole calendar years, each the plain mean of its trading days")
     ent, how = read_question(question)
     name = WHICH[ent][0]
     d = read_table(TABLES[0], in_dir, keep=lambda c: (c["entity"] == ent) & (c["variable"] == "spot_price"))
