@@ -1,17 +1,19 @@
 # Thesis Builder, 14 December 2026: the niche fits the warehouse first (chain 905, window 2)
 
-Internal. For Samuel. Short bullets; each line says where the detail is. No report has cleared yet (this page is updated as each try is judged). Two niches closed after three tries each: battery storage in ERCOT and time to connect; the third, curtailment, is next.
+Internal. For Samuel. Short bullets; each line says where the detail is. No report has cleared yet (this page is updated as each try is judged). Two niches closed after three tries each: battery storage in ERCOT and time to connect. Curtailment, the next by rank when it was taken, is on its tries.
 
 ## What changed
 
 - The fit check runs before the writer, with no model call (`warehouse/thesis/fit.py`). For a niche it lists the warehouse series that measure the niche's own question. With fewer than two, the run is refused by name, before any paid call, and the refusal says what is held nearest.
 - Example, run for real: "Datacenter time to power" refused in 6 s, USD 0: "the warehouse holds 0 current series that measure its own question (How many months does a data center wait from its request for power to its connection?) ... Held nearest: large loads with ERCOT's approval to energize; median months from interconnection request to operation (power plants', not loads')." (`runs/c905/refuse_dc.out`)
 - A niche that fits has its own series offered first, each marked with its measure, and the writer is told which to put the first trends on. At assembly a trend on a neighbour's series is left out while two of the niche's own stay.
-- Tests: `tests/test_session22000_fit.py` (20). The 66 test files that name the thesis: 1,064 passed, 11 skipped.
+- Since 13:00 UTC the fit check draws no series about batteries or storage: bar line 7 admits no trend about them, and both readers of curtailment try 1 failed its battery charging trend on it. A battery electric vehicle and gas in storage are not such. ERCOT battery storage is now refused (1 series).
+- Tests: `tests/test_session22000_fit.py` (20 then; 39 at 13:00). The 66 test files that name the thesis: 1,064 passed, 11 skipped.
 
 ## Fourteen niches ranked by fit (`docs/state/c905/niche_fit.md`)
 
-- Ten fit: ERCOT battery storage (5 series from 3 tables), time to connect new power plants (4), projects that leave the queue (4), curtailment and where the surplus goes (3), LNG export terminals (3), public EV fast charging (3), renewable natural gas (2), geothermal (2), wood pellets (2), uranium (2).
+- First ranking (morning): ten fit: ERCOT battery storage (5 series from 3 tables), time to connect new power plants (4), projects that leave the queue (4), curtailment and where the surplus goes (3), LNG export terminals (3), public EV fast charging (3), renewable natural gas (2), geothermal (2), wood pellets (2), uranium (2). The tries took them in that order.
+- Ranking at 13:00, after two mends of the fit check (time to connect lost Berkeley Lab's agreements by recorded date, not the nation's; no battery or storage series): nine fit: LNG export terminals (3), projects that leave the queue (3), public EV fast charging (3), renewable natural gas (2), geothermal (2), time to connect (2), curtailment (2), wood pellets (2), uranium (2). Five refused: ERCOT battery storage and the four below. Decision: curtailment keeps its three tries (the rule is three failures, then the next); LNG is next after it.
 - Four refused by name: datacenter time to power, gas plants beside data centers, large-load waits, nuclear restarts and uprates. These are the niches of the 27 failed tries before today, and the reason they failed.
 
 ## Each try, its two scores, what blocked
@@ -24,6 +26,7 @@ Internal. For Samuel. Short bullets; each line says where the detail is. No repo
 | 4 | Time to connect new power plants to the grid (try 1) | `d3c9eb` (from `f622a6`) | 4 | 4 | Open questions empty; two transmission loans and a data-center company the scope put out; withdrawals by withdrawal date about half of Berkeley Lab's own 2025 figure; California's figures beside the nation's; the study-software companies (Enverus and Pearl Street, Tapestry, Nira) missing |
 | 5 | Time to connect (try 2) | `6799fa` (from `93ed5c`) | 5 | 5 | PJM's reopened queue (Cycle 1, April to August 2026) missing; the agreements series' early years (875 MW for the nation in 2015) are the requests whose agreement date the file records, not the nation's; co-located load events and two Policy items outside the scope; Enverus's sale to Blackstone not said |
 | 6 | Time to connect (try 3, the last) | `5e3d1d` (from `5b0781`) | 5 | 5 | Critical Loop (battery microgrids for industrial loads) half of Capital, outside the scope; one open question; PJM's Cycle 1 still missing (its own page carries the held grid's figure in its address, so the run cannot cite it); the Capital lead cites two transmission loans' pages and the Companies lead names transmission and wind owners whose rows were left out |
+| 7 | Curtailed wind and solar power and where the surplus goes (try 1) | `4cfd64` (from `4d021b`) | 4 | 4 | A trend titled about battery charging (bar line 7); AES listed though taken private on 2 December 2026; DOE's hydrogen hubs ("all seven", September 2025: two, 1 October 2025) and a dead bill written as pending; investors named in the cited pages written as not disclosed, project financings called private rounds; April and May's record curtailment missing; a begin-construction deadline given as end-2027 (it was 4 July 2026) |
 
 Time to connect closed after three failures (5 and 5 at best). What improved: the nation's series in place of one grid's, the scope held on Capital and Policy, every trend Fact equal to its values, every event and company row the readers checked right. What still blocks it: the year's main queue event is PJM's, a grid held for a license, and its figures cannot be shown; the study-software firms are few and small.
 
@@ -37,4 +40,4 @@ Line 2 (every trend a real series that measures the niche) passed in try 1 from 
 
 ## Part D, ready with no model call (`docs/state/c905/ready/`)
 
-- For each of the fourteen niches: the fit verdict; for the ten that fit, 30 charts, each with its values (CSV), a plain SVG, and a Python and a Stata file that reproduce it from the table alone. Every Python file was run and gives its chart's values. The Stata files were not run (no Stata on this machine).
+- For each of the fourteen niches, in the 13:00 order: the fit verdict; for the nine that fit, 21 charts (and the one series refused ERCOT storage still has), each with its values (CSV), a plain SVG, and a Python and a Stata file that reproduce it from the table alone. Every Python file was run and gives its chart's values. The Stata files were not run (no Stata on this machine).
