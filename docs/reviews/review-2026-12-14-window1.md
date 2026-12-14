@@ -18,6 +18,8 @@ Short bullets, newest first. Times UTC. Model spend: USD 0. Progress, one line a
 
 ## Newest first
 
+- **13:02 Landed: the window's documents** (merge `8e8b34acd`): parts A, B, D and E, this page and the after-freeze rows.
+  Live pages before and after: 29 pages, 0 differences.
 - **12:36 For your decision: delete the branch `wip/c900-notes`.** Before 12:33 it carried SPP's March 2025 file
   (SPP's terms need written permission) and the screenshots and logs of the internal pages from the walks. The
   repository is public, so that branch shows them to anyone. They are gone from its head, and nothing of them goes to
