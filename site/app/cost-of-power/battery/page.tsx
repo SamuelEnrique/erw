@@ -15,6 +15,8 @@ import stepsData from "@/data/battery_scenario_steps.json";
 import carbonData from "@/data/battery_carbon.json";
 import carbonMarginalData from "@/data/battery_carbon_marginal.json";
 import { carbonCase, type CarbonFile } from "@/lib/battery/carbon";
+import asBoundsData from "@/data/battery_as_bounds.json";
+import { asBounds, type AsFile } from "@/lib/battery/asbounds";  // chain 900, session 21011: the ancillary bounds, the internal view only
 import { batteryTables } from "@/lib/decisiontables";  // chain 820, session 15003: "Record this comparison", the internal view only
 import { ATB, debtUsd, defaultsOf, isOldParam, isScenarioParam, parseScenarios, scenarioNotes, stepState, stepsOffered, type StepFile } from "@/lib/battery/finance";
 import { parseView } from "@/lib/battery/view";
@@ -22,6 +24,7 @@ import { attempt } from "@/lib/supabase";
 import { STORAGE_VARS as nodeVars, storageRows } from "@/lib/nodebasisread";
 import { CostTabs } from "../Tabs";
 import { AfterTax } from "./AfterTax";
+import { AncillaryBounds } from "./AncillaryBounds";
 import { Income } from "./Income";
 import { V } from "./nums";
 import { NODE_LIST, placeNotes } from "./place";
@@ -164,6 +167,7 @@ export default async function Battery({ searchParams }: { searchParams: Promise<
   const products = PRODUCTS[x.grid];
   const scenarioParams = Object.fromEntries(Object.entries(q).filter(([k, v]) => (isScenarioParam(k) || isOldParam(k)) && v !== undefined).sort(([a], [b]) => a.localeCompare(b))) as Record<string, string>;
   const beside = awardsBeside(awardsData as unknown as AwardsSnapshot, x.grid, x.strat, x.dur);
+  const asView = internal ? asBounds(asBoundsData as unknown as AsFile, x.grid, x.strat, x.dur, x.mw) : null;
   // session 257: the events of the grid shown, from the stress table's rows (a grid in review holds none and is not asked)
   const stressRead = g.review || !read.ok ? null : await attempt(() => stressRowsOf(g.entity!, asked));
   const events = stressRead?.ok ? stress(stressRead.data, x.strat, x.dur) : [];
@@ -245,6 +249,8 @@ export default async function Battery({ searchParams }: { searchParams: Promise<
 
                   <Income ms={ms} x={x} pre={key} gridName={g.name} products={products} capacityWords={CAPACITY_WORDS[x.grid]} em={em}
                     events={events.map((e) => ({ event: e.event, short: e.short, label: e.label }))} />
+                  {/* chain 900, session 21011 (part C): the ancillary income between the model's prices and ERCOT's storage awards, the internal view only (AncillaryBounds.tsx) */}
+                  {internal && asView ? <AncillaryBounds v={asView} gridName={g.name} /> : null}
                   {beside ? (
                     <p className="mt-3 max-w-3xl text-sm" data-awards-beside={`${x.strat}_${x.dur}h`}>
                       Day-ahead ancillary services, {monthName(beside.first)} to {monthName(beside.last)}: this model takes USD <Num check={`bsa|${x.strat}_${x.dur}h|model`} raw={beside.model}>{two(beside.model)}</Num> per

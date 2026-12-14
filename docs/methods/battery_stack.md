@@ -310,6 +310,51 @@ The page was not edited. `site/lib/batterystack.ts` lists CAISO as ready (`ready
 
 - **Session 257 (13 October 2026) did the first two rows.** The page reads the stress table's rows for the grid shown (`site/app/cost-of-power/battery/read.ts`, `stressRowsOf`) and its sentence names the events they hold: ERCOT's three by name, as before, and CAISO's by their days, with the same download. `stress()` reads the events from the rows, so a new CAISO notice needs no line of code. Under "Income by stream" CAISO has one line: the model's 2025 energy and regulation income for a 4-hour battery on the day-ahead schedule, computed from `battery_stack_monthly` with check keys (`year_kw:2025:energy` and `year_kw:2025:regup+regdn`: USD 42.31 and 42.25 per kW as the table stood that day), beside the market monitor's real-fleet figures of the table above (35 and 9), typed in `site/lib/batterystack.ts` (`FLEET_BESIDE`) with the report cited and held to this note by `tests/test_session257.py`. `awardsBeside` stays ERCOT's: it reads ERCOT's awards. The third row still waits for a pull.
 
+## Ancillary income between two bounds (chain 900, for review)
+
+In the internal view only, ERCOT only, under the income table: the battery's ancillary income over the months held,
+once at this model's prices and once at what ERCOT's storage fleet was actually awarded, for the reader's MW, strategy
+and hours. No figure of the page outside this block changed.
+
+- **Upper bound:** `battery_stack_monthly`, entity `ercot:HB_HUBAVG`, the variables `<strategy>_<N>h_revenue_<service>_usd_per_mw`
+  for regulation up and down, Responsive Reserve, ECRS and Non-Spin, and `..._revenue_ancillary_usd_per_mw`, their total.
+  The model sells every reserve at the hour's day-ahead clearing price, as far as its MW allow, and every MW it offers
+  clears: no battery can be paid more for the same day-ahead awards, so it is an upper bound.
+- **Lower bound:** `ercot_storage_dam_awards_monthly`, entity `ercot:esr_fleet`, `revenue_<service>_usd_per_mw`: ERCOT's
+  day-ahead awards to every Energy Storage Resource, valued at the day-ahead prices, over the MW of every resource, one
+  with no award included, times the reader's MW. Day-ahead awards only: real-time ancillary money is in neither figure,
+  and resources that sold energy instead, or offered nothing, count in the MW. So it is a lower bound on what a battery
+  of the fleet's average was paid day-ahead for reserves, not on what any one battery earned.
+- **The months:** only those both tables hold whole (`days_held` equal to `days_in_month` in each). On 14 December 2026
+  that is January to August 2026, 8 months; December 2025 (26 of 31 days of awards) and September 2026 (2 of 30) are
+  listed in the CSV with `whole` 0 and summed nowhere. Nothing is scaled to a year.
+- **The class:** the same awards for the duration class of the reader's hours (2 hours: resources of 2 to 4 hours; 4 and
+  8 hours: 4 hours and over, by each resource's highest state of charge over its highest output seen in real time,
+  `ercot_storage_dam_awards.md`), over the whole months in which the class holds MW, with the model and the fleet over the
+  same months. The class of 4 hours and over held 9.9 to 750 MW in February to August 2026.
+- **The total:** the model's energy income over the same months (`..._revenue_energy_usd_per_mw`) is added to each bound to
+  give the income in total. It is the model's in both totals: the block bounds the ancillary stream only.
+- **Built** by `warehouse/derived/battery_as_bounds.py` into `site/data/battery_as_bounds.json` and the replication data
+  `/battery/erw_2026_battery_as_bounds.csv`; `erw_2026_battery_as_bounds_replication.py` (run) and `.do` (written, not
+  run: Stata is not on the machine) print the sums for any case. It writes nothing under `warehouse/output`.
+
+The default case (ERCOT, 4 hours, perfect foresight), January to August 2026, USD per kW, as the replication prints it:
+
+| Service | Upper: the model | Lower: the fleet's awards | Lower over upper |
+|---|---|---|---|
+| Regulation up | 3.93 | 0.27 | 6.8% |
+| Regulation down | 5.92 | 0.14 | 2.4% |
+| Responsive Reserve | 3.01 | 0.88 | 29.3% |
+| ECRS | 1.44 | 0.59 | 41.1% |
+| Non-Spin | 2.80 | 1.11 | 39.6% |
+| All ancillary services | 17.10 | 3.00 | 17.5% |
+
+The model's energy income over the same months is 36.21 per kW, so the income in total is 53.32 per kW at the upper
+bound and 39.21 at the lower. The class of 4 hours and over, over its 7 whole months, was awarded 0.01 per kW in
+ancillary services against the fleet's 1.64 and the model's 10.45. The two bounds agree with the line under the income
+table (`battery_awards_beside.json`, built 17 November 2026): 2.1378 and 0.3747 per kW a month over the same 8 months
+are 17.10 and 3.00.
+
 ## The daily run
 
 `warehouse/run_daily.sh` refreshes `ercot_as_prices` and `caiso_as_prices` (CAISO: the last days, merged into the table restored from the Redivis draft) and then runs the builder, each under `warehouse/health.py`. `iso_capacity_prices.py` runs on the first day of each month. On the GitHub runner the ERCOT price history is not present, so the builder recomputes the months the rolling price tables reach and keeps every earlier month from its own table, restored from the draft: a month is never replaced by one resting on fewer days. A row whose value did not change keeps its `retrieved_at`.
