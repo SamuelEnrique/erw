@@ -1,7 +1,7 @@
 """Chain 910 (session 23013): what the second twenty of near neighbours taught three answers.
 
 The second twenty (warehouse/analysis/research/twenty_b_c910.json) were written before the engine was run on any of them.
-Three were given a neighbouring answer; each is pinned here.
+Three were given a neighbouring answer and a fourth (m14) the right figures in the wrong order; each is pinned here.
 
   m02  "the evening premium at ERCOT's West hub" was given the bus average's premium (premium_years_count). The table
        holds the four trading hubs, the hub average and the bus average, so the hub named is now read; a zone, a node or
@@ -111,6 +111,39 @@ class ARunOfYearEnds(General):
         mod, _ = engine.pick("How many MW of solar generators were operating in Texas in the latest month of EIA-860M?")
         self.assertIsNotNone(mod)
         self.assertEqual(mod.NAME, "capacity_by_technology")
+
+
+class AShareOfTheMW(General):
+    """m14: "what share of the MW reached operation" was led by the share of the projects; the MW shares sat in the second
+    paragraph. The rows are MADE UP: one project of 100 MW operating, three of 300 MW withdrawn."""
+
+    def rows(self):
+        made = [("operating", 100.0)] + [("withdrawn", 300.0)] * 3
+        return [{"status": s, "mw": mw, "hybrid": 0, "unsplit": 0} for s, mw in made]
+
+    def sentence(self, by_mw):
+        import q_queue_outcomes as outcomes
+        rows = self.rows()
+        meta = {"grid": "ERCOT", "words": "ERCOT", "fuel": None, "year": None, "no_year": 0, "by_mw": by_mw, "tables": [], "asks": ""}
+        return outcomes.card(rows, meta, outcomes.numbers(rows))["subtitle"]
+
+    def test_the_megawatts_lead_when_the_megawatts_are_asked(self):
+        s = self.sentence(True)
+        self.assertTrue(s.startswith("Of the 1,000 MW of projects that had left ERCOT's interconnection queue"), s)
+        self.assertIn("10.0% had reached operation and 90.0% had withdrawn, by MW", s)
+        self.assertIn("by count, 25.0% and 75.0% of 4 projects", s)
+
+    def test_the_count_leads_otherwise(self):
+        s = self.sentence(False)
+        self.assertTrue(s.startswith("Of the 4 projects that had left ERCOT's interconnection queue"), s)
+        self.assertIn("25.0% had reached operation and 75.0% had withdrawn", s)
+        self.assertNotIn("by MW", s)
+
+    def test_the_words_that_ask_for_megawatts(self):
+        import q_queue_outcomes as outcomes
+        self.assertTrue(outcomes.BY_MW.search("of the projects that have left the southwest power pool's interconnection queue, what share of the mw reached operation?"))
+        self.assertTrue(outcomes.BY_MW.search("of the battery capacity that has left caiso's interconnection queue, what share reached operation?"))
+        self.assertIsNone(outcomes.BY_MW.search("of the projects that have left ercot's interconnection queue, what share reached operation and what share withdrew?"))
 
 
 if __name__ == "__main__":

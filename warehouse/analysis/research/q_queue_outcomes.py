@@ -84,6 +84,10 @@ def left_words(grid, year):
     return f" that entered {QUEUE[grid]} in {year} and had left" if year is not None else f" that had left {QUEUE[grid]}"
 
 
+# chain 910 (the second twenty, m14): a question that asks the share "of the MW" is led by the MW shares, not by the count's
+BY_MW = re.compile(r"\b(mw|gw|megawatts?|gigawatts?|capacity)\b")
+
+
 def compute(in_dir=None, question=None):
     grid, fuel, year = read_question(question)
     d = read_table(TABLES[0], in_dir, keep=lambda c: c["region"] == grid)      # this region's rows only; a held grid's rows are never read
@@ -121,6 +125,7 @@ def compute(in_dir=None, question=None):
     order = {s: i for i, s in enumerate(STATUSES)}
     rows.sort(key=lambda x: (order[x["status"]], str(x["queue_date"]), str(x["queue_id"])))
     return rows, {"tables": [table_line(t, in_dir) for t in TABLES], "grid": grid, "words": WORDS[grid], "fuel": fuel, "year": year, "no_year": no_year,
+                  "by_mw": bool(BY_MW.search((question or "").lower())),
                   "asks": (f"Of the {what}projects{left_words(grid, year)} by the end of 2025 (Berkeley Lab's "
                            "Queued Up file, 2026 edition), what share reached operation and what share withdrew, by count and by MW?")}
 
@@ -151,6 +156,10 @@ def card(rows, meta, n):
     what = f"{fuel} projects" if fuel else "projects"
     sub = (f"Of the {fmt(n['left'], 0)} {what}{left_words(grid, year)} by the end of 2025, {fmt(n['operating_share_pct'], 1)}% had reached operation and "
            f"{fmt(n['withdrawn_share_pct'], 1)}% had withdrawn (Berkeley Lab's Queued Up file)")
+    if meta.get("by_mw") and n["operating_mw_share_pct"] is not None:
+        sub = (f"Of the {fmt(n['left_mw'], 0)} MW of {what}{left_words(grid, year)} by the end of 2025, {fmt(n['operating_mw_share_pct'], 1)}% "
+               f"had reached operation and {fmt(n['withdrawn_mw_share_pct'], 1)}% had withdrawn, by MW; by count, "
+               f"{fmt(n['operating_share_pct'], 1)}% and {fmt(n['withdrawn_share_pct'], 1)}% of {fmt(n['left'], 0)} projects (Berkeley Lab's Queued Up file)")
     by_mw = (f"by MW, {fmt(n['operating_mw'], 0)} MW operating ({fmt(n['operating_mw_share_pct'], 1)}%) and {fmt(n['withdrawn_mw'], 0)} MW withdrawn "
              f"({fmt(n['withdrawn_mw_share_pct'], 1)}%)" if n["operating_mw_share_pct"] is not None else "by MW no share is given (the MW that left is not above zero)")
     types = {"battery": "Berkeley Lab's type Battery (its Other Storage is not counted)", "solar": "Berkeley Lab's type Solar",
