@@ -217,6 +217,32 @@ What it caught, each pinned by `tests/test_session23017_research_third_twenty.py
 
 Three rounds of twenty, and in each four were given a neighbouring answer or the figure asked outside the first sentence. The rate did not fall from one round to the next, and the third round caught an answer written and tested the same hour. A fourth round would be expected to find more. After this round's mends the thirty, the two earlier twenties, the ten and chain 840's five twenties were asked again: no outcome, answer or number moved.
 
+## A second thirty of decision questions (14:56 UTC): the fairer count
+
+The first thirty are answered 24 of 24 by answers written or mended for them. A second thirty of new questions in the same four voices, written before any table was opened for them and committed before any was asked (`docs/state/c910/thirty_b_c910.json`, `500153d06`), is the fairer measure of what a decision question gets today. Read by hand against the tables: 25 are questions the warehouse's tables could answer and 5 it must refuse (a capacity price in ERCOT, which has no such market; ISO-NE; MISO; a delivered price in Phoenix; data centers announced, which only the tracker built from news text holds).
+
+| Of the 25 the tables could answer | Main's engine (`thirty_b_main.txt`) | The branch at 14:56 (`thirty_b_results.txt`) | The branch after its mends (`thirty_b_c910_results_after.json` on `wip/c910-research`) |
+|---|---:|---:|---:|
+| Answered, the question asked | 6 | 12 | 18 |
+| Answered with a neighbouring answer | 4 | 3 | 0 |
+| Answered with another denominator than the one asked, said in the sentence | 0 | 1 | 0 |
+| Refused by name though the tables hold it | 7 | 4 | 1 |
+| Refused by name, rightly in part (the tons of a load in SPP in 2025: the hourly rate is held for 7,679 of 8,760 hours) | 0 | 1 | 1 |
+| Taken by no written answer | 8 | 4 | 5 |
+| Of the 5 it must refuse: answered | 0 | 0 | 0 |
+
+What the second thirty found in the branch as it stood, each mended and pinned by `tests/test_session23019_research_second_thirty.py`:
+
+- **A false refusal.** "How much LNG did the United States export in 2025, against 2024?" was refused as two years by an answer whose figure is a year against the year before. Now answered: 5,509 billion cubic feet in 2025, up 26.1 percent on 2024.
+- **Three neighbouring answers.** "Which county in Texas has the most battery storage" was given the state's total (not taken now). CAISO's solar curtailment "in each month of 2025" was given the year's total (now the range first: from 22,747 MWh in November to 857,177 MWh in March, 3,482,323 MWh over the year, and the twelve listed). "In how many of the last twelve months did a 2-hour battery in ERCOT earn less than 3,000 dollars per MW" was given the lowest and highest month (now counted: 3 of the 12 to September 2026, February, June and July 2026, modeled with perfect foresight).
+- **Another denominator.** "What share of the solar projects that entered CAISO's queue in 2019 have reached operation" was given the share of the 56 that had left. Asked of those that entered, it now gives all 77: none had reached operation by the end of 2025, 72.7 percent had withdrawn, 27.3 percent were still active or suspended.
+- **Two refusals that side by side now answers.** CAISO's NP15 against SP15 in 2025 (mean day-ahead price USD 38.23 against 32.22 per MWh), and the battery fleet of ERCOT against CAISO at year-ends (13,909 MW against 15,777 MW at the end of 2025; 19,605 against 17,266 in October 2026).
+- The three new figures that are counts or sums were recomputed by hand with the `csv` module (`docs/state/c910/modules/second_thirty/handcheck.txt` on `wip/c910-research`).
+
+Still not answered of the 25, each a table the warehouse holds: a price over hours of the day; solar or wind that began operating in a year; a hub's highest price and its day; large loads still waiting for approval; a county; the MW of one fuel in two grids' queues. Each would take an answer of its own, and none was written here.
+
+The count to carry: on thirty new decision questions, with no model, main's engine gives the question asked 6 times of 25 and a neighbouring answer 4 times; the branch gives the question asked 18 times of 25 and, after three rounds of its own mends, no neighbouring answer on these thirty. The four twenties say that a fifth set of questions would find some.
+
 ## A fourth twenty, for the answers on main (14:34 UTC), and what they caught
 
 The first three twenties were aimed at this chain's answers. The fourth (`docs/state/c910/twenty_d_c910.json`, `270036813`, written and committed before any was asked) put a condition, a measure or a place beside the question of an answer older than this chain, in the four personas' words. Main's own engine was asked the same twenty and gave the same thirteen answers and numbers (`docs/state/c910/twenty_d_main.json`).
