@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="360" viewBox="0 0 720 360" font-family="Arial, sans-serif">
+<rect width="720" height="360" fill="#ffffff"/>
+<text x="70" y="24" font-size="15" fill="#111">geothermal (US net generation, geothermal, all sectors)</text>
+<text x="70" y="42" font-size="12" fill="#555">thousand megawatthours</text>
+<line x1="70" y1="300.0" x2="700" y2="300.0" stroke="#999"/>
+<line x1="70" y1="50" x2="70" y2="300" stroke="#999"/>
+<text x="64" y="54.0" font-size="11" text-anchor="end" fill="#333">16,367</text>
+<text x="64" y="304.0" font-size="11" text-anchor="end" fill="#333">0.00</text>
+<text x="70" y="316" font-size="11" fill="#333">2001</text>
+<text x="700" y="316" font-size="11" text-anchor="end" fill="#333">2025</text>
+<path d="M70.0,90.1 L96.2,78.7 L122.5,79.7 L148.8,73.8 L175.0,75.6 L201.2,77.5 L227.5,76.4 L253.8,73.3 L280.0,70.8 L306.2,67.5 L332.5,66.1 L358.8,62.3 L385.0,59.1 L411.2,57.5 L437.5,56.9 L463.8,58.3 L490.0,56.7 L516.2,56.1 L542.5,63.7 L568.8,57.3 L595.0,56.0 L621.2,54.3 L647.5,50.0 L673.8,64.7 L700.0,61.3" fill="none" stroke="#1f5f8b" stroke-width="2"/>
+<text x="70" y="348" font-size="11" fill="#555">Source: EIA API v2, retrieved 2026-12-14; series eia:generation:GEO</text>
+</svg>
