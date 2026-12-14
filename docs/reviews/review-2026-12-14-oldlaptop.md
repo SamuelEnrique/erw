@@ -117,6 +117,6 @@ In `docs/state/landing_request_window1.md` on `wip/c910-notes`, under "Rows from
 
 ## Not done yet
 
-- The evidence file's counts once more if main's register moves before 16:00 UTC (08:00 PST): it has not moved since 12:28 UTC. Main itself moved at 13:14 and 13:44 UTC (chain 905's Thesis fit check, chain 900's second landing); the file's test count and its Thesis Builder lines were recounted at 14:12 UTC (1,829 test files, 13,424 test functions; 33 reports and 66 verdicts, 65 "NOT YET"; the newest stages now on main).
+- The evidence file's counts once more if main's register moves before 16:00 UTC (08:00 PST): it has not moved since 12:28 UTC. Main itself moved at 13:14 and 13:44 UTC (chain 905's Thesis fit check, chain 900's second landing); the file's test count and its Thesis Builder lines were recounted at 14:09 UTC (1,829 test files, 13,424 test functions; 33 reports and 66 verdicts, 65 "NOT YET"; the newest stages now on main).
 - Nine questions chain 840's files record as answered could not be asked here: their tables are not on this laptop (`docs/state/c910/earlier_twenties_lost.txt`). The pick of each is unchanged; the answers themselves are unchecked after today's mends, and no commit of this chain changes the five answers they go to (the engine around them did change: side by side).
 - The flat load's tons at EPA AVERT's marginal rate, beside the average: the table was registered on main at 12:28 UTC and is on neither Redivis nor the archive yet, so it cannot be read on this machine today.
