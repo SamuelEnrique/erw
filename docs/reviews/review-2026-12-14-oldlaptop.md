@@ -4,7 +4,7 @@ For Samuel. Short bullets. Kept current; the state now is first, then each part 
 
 **Nothing landed. Nothing was sent. No model API was called: USD 0. Everything is on branches** (`wip/c910-notes`, `wip/c910-research`, `wip/c910-research-land`, `wip/c910-extraction`). No page a visitor sees changed and no table was written.
 
-## Since 21:10 UTC (13:10 PST): the second sitting, kept current (last line written 22:14 UTC)
+## Since 21:10 UTC (13:10 PST): the second sitting, kept current (last line written 22:31 UTC)
 
 The window was not running from 17:22 to 21:10 UTC. Still nothing landed, nothing sent, USD 0.
 
@@ -16,8 +16,9 @@ The window was not running from 17:22 to 21:10 UTC. Still nothing landed, nothin
 - **Part D is done since 11:44 UTC and was not done again.** The three drafts stand, each with its publisher's own contact; nothing sent.
 - **The marginal rate cannot be read on this laptop tonight.** EPA AVERT's hourly table is registered, but it is in no archive and no Redivis version, and the live set keeps it out of its catalogue. No pull from EPA was made (a pull is approved per session). Chain 900 is asked to archive it from the data machine.
   - So every "tons at the marginal rate" below is written and tested on a made-up table only. **No marginal figure in this page comes from the real table, and none is offered to land.**
-- **A fourth thirty of decision questions (21:37 UTC), aimed at tons beside dollars.** Written and committed before any was asked. 22 the tables can answer (5 only with AVERT's table), 8 the warehouse must refuse.
+- **A fourth thirty of decision questions (21:37 UTC), aimed at tons beside dollars.** Written and committed before any was asked. 22 the tables can answer (5 only with AVERT's table), 7 the warehouse must refuse, 1 not placed.
   - First asking, no model: **the branch answered 3 of 22 as asked; main's engine none in full.**
+  - **Asked again at 22:28 UTC, after the builds: 13 of 22 answered, each the question asked.** All 7 to refuse are refused by name. 2 are refused for too few projects, with the counts. 2 name the marginal table. 5 have no answer yet: the four battery questions, and the negative-price hours that were curtailment hours.
   - Main gave 3 neighbouring answers: asked the tons a flat load carried in CAISO against ERCOT, it gave USD per MWh in ERCOT and SPP.
   - 14 of the 22 had no written answer at all: waits by state, curtailment by hour with its price, a battery's tons, a grid's CO2 per MWh.
   - For your read, from the 3 answered: a flat 100 MW load, December 2025 to November 2026, carried 110,531 t of CO2 in CAISO and 254,279 t in ERCOT at each grid's average rate, over the same 8,327 hours (95.1 percent of the period).
@@ -31,6 +32,11 @@ The window was not running from 17:22 to 21:10 UTC. Still nothing landed, nothin
   - **Main's engine: 3 of 20 as asked. 3 of its 6 answers were to another question.**
   - **The branch: 12 of 20 as asked. 3 of its 15 answers were to another question,** two of them from the answer written thirteen minutes before. All three are now refused by name.
   - Beside the third thirty (main 13 of 24, the branch 17): the share moves with the set. What holds in both: about one answer in six on the branch is not the question asked, and the newest code gives the newest of them. **No answer here is safe to show unread.**
+  - **Asked again at 22:28 UTC, after the mends: 13 of 20 answered, each the question asked, none to another question.** All 8 to refuse are refused by name (6 of them named nothing before). 4 are refused by name though the tables hold them; 3 have no answer.
+  - For your read, from the mends: CAISO curtailed the most wind and solar in March 2025 (919,020 MWh) and the least in November (27,190 MWh). The 5 battery projects that reached operation in CAISO in 2024 took a median 95.7 months from request; 8 solar-plus-battery projects are not in that figure, and the card now says so.
+- **Two questions a large-load buyer asks first still get nothing, and are not refused by name, because the tables hold part of each:** how long a load would wait for a connection in Texas, and how many MW of large loads are waiting in ERCOT.
+  - Held and public: waits as public documents state them (`large_load_public`, not to be summed) and the MW ERCOT has approved to energize (`ercot_large_load_status`: 8,927 MW in the report of 19 June 2026). ERCOT publishes its queue by status as a picture, and the ERW reads no number off a picture.
+  - An answer for them is the next one worth building. It needs your word on how a wait "as stated" may be shown.
 
 ## The state at 17:22 UTC (09:22 PST), the end of the first sitting
 
@@ -186,6 +192,10 @@ In `docs/state/landing_request_window1.md` on `wip/c910-notes`, under "Rows from
 
 - **The flat-load answer keeps a grid at 95 percent of the period's hours, not 99.** At 99 every grid's tons for 2025 would be refused (the hourly rate is held for 98.9 percent of 2025 in ERCOT, 98.4 in CAISO). The card's first sentence gives the hours counted and their share. Undo: `FLOOR` in `q_flat_load_dollars_tons.py`.
 - **"The last five years" is five whole years;** the year in progress is shown beside them, not counted.
+- **A state's median wait needs ten finished projects, a county's five** (the second sitting). At five for a state, solar would rank five states where ten ranks three, and Arizona alone (7 projects, 73.9 months) would be answered. Undo: `STATE_FLOOR` in `q_interconnection_time_states.py`.
+- **An ERCOT project with no state in Berkeley Lab's file is not counted as Texas.** 16 such projects reached operation in 2025, so Texas's 2025 figure is of 53 projects where ERCOT's is of more. The card gives the count. A person may rule that an ERCOT row is Texas.
+- **"By the end of 2025" in a queue question is read as the day Berkeley Lab's file stands at,** not as a second year. Undo: `AS_OF` in `q_queue_outcomes.py`.
+- **Six kinds of question are refused before any answer is tried** (a project's displaced tons, a connection cost, a default rate, a 24/7 supply's price, the largest raise, data center projects announced). Undo: `NOT_HELD_RE` in `engine_places.py`.
 - **Part A names no person of another project.** The reader's notes named the Stanford page's team as that page does; the names were taken out before the commit.
 - **Halcyon is described from search summaries only,** marked each time.
 
