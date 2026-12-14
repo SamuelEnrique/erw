@@ -3,14 +3,42 @@
 Short bullets, newest first. Times UTC. Model spend: USD 0 (no model API called). One line a step:
 `docs/state/progress_c906.md`. This window lands nothing; its rows are for chain 900.
 
-## Where it stands (21:53 UTC)
+## Where it stands (22:14 UTC)
 
 - **Part A, the gate's Linux find: closed, waiting on chain 900's gate.** Row C906-1, branch
   `wip/c906-private-ready` (main, plus the private path, plus the mend). It replaces C915-1.
 - **Part B, the meter run on a real public table: done (21:46).** It works on the real ERCOT hub table. Its answer
   is made up, because the meter is the fixture, so no figure of it is written anywhere.
-- **Part C, the second decision (a large load's own contract and intervals):** next.
-- **Part D, Thesis Builder ready for its writer:** after C, until stopped.
+- **Part C, the second decision: built, tested, ready for chain 900 (row C906-2).** A large load's own intervals on its
+  own contract, set beside the hub's price, the grid's two carbon rates and the waits to connect. Branch
+  `wip/c906-large-load`, which lands after C906-1.
+- **Part D, Thesis Builder ready for its writer:** next, until stopped.
+
+## Part C: a large load's own contract, on its own intervals
+
+- **What it is:** `python -m erw.private large`. The reader types two files under one label: the load's intervals and
+  the contract's terms (price and share). The answer stays on the reader's machine, with CSV, Python and Stata files.
+- **Per interval:**
+  - the energy at ERCOT's hub price, and the same energy on the contract, by the terms in force at that moment;
+  - the CO2 at the grid's average rate of the hour (EIA-930), and at the marginal rate (EPA AVERT, 2023 fleet, by
+    month and hour).
+- **Beside it, as written:**
+  - Berkeley Lab's months from request to operation for ERCOT's projects;
+  - ERCOT's own large load status report.
+  - The answer says that neither is a load's wait: no public table holds one for Texas.
+- **Proof:**
+  - 19 tests against a calculation by hand;
+  - the gate's private test now runs them;
+  - Python 3.12: 444 passed; 3.14: 456 passed.
+- **On the real tables** (a made-up load and contract, so no figure is written):
+  - every step exits 0;
+  - the replication matched 4085 of 4085 figures;
+  - both carbon rates matched the battery tab's own AVERT reader and the hourly table read separately, exactly.
+- **Not here:** a real meter or contract; Stata (none on this machine); a grid other than ERCOT.
+- **For your read:**
+  - the contract is the Datacenters page's (a share at the contract price, the rest at the hub), taken interval by
+    interval;
+  - a fixed-megawatt block contract is not modeled.
 
 ## Part B: the meter run on the real hub table
 
@@ -54,3 +82,5 @@ Short bullets, newest first. Times UTC. Model spend: USD 0 (no model API called)
 
 1. May the private path land before the freeze ends on 20 December, if the gate passes on Linux? Default: yes (it
    changes nothing a visitor sees; the laptop's question 1, unchanged).
+2. May the large-load run land with it, as row C906-2, under the same terms? Default: yes (the same internal note,
+   no page, no visitor change).

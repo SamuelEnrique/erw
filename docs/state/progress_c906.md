@@ -91,3 +91,26 @@ worktree `erw-w2-c906`.
   - ERCOT's own large load status report (`ercot_large_load_status`).
 
   `large_load_waits` is internal (the method note: "not measured here" for Texas), so the run does not read it.
+- 22:00 `erw/private/large.py` and `python -m erw.private large`: the large-load run. Per interval: the hub's price
+  (the meter run's rule); the contract by the terms in force at the interval's start (`contract_price` and
+  `contract_share`; `contract_mw` is not read and the answer says so); the CO2 at the hour's average rate and at
+  AVERT's rate for the interval's month and local standard hour. It sums over the intervals that hold each part, and
+  counts the rest by month. Beside these, the waits as written: Berkeley Lab's newest year with a median, and ERCOT's
+  newest report. The answer says that neither is a load's wait. It writes CSV files, `replicate.py` (standard library)
+  and `replicate.do` (Stata; not run, none here). The fixtures are written by
+  `package/tests/fixtures/private/make_fixtures_large.py`.
+- 22:08 `package/tests/test_private_large.py`: 19 tests, against a calculation by hand from the fixtures' rules. The
+  gate's `tests/test_session24003_private.py` runs it, holds `large.py` to the seal and the license mark, and lets the
+  second fixture maker stand in the fixture folder. Two faults fixed on the way: the word "requests" in the module (the
+  seal test forbids the library's name) and the maker's name (the gate's fixture rule). Ten package files: Python
+  3.12.10 444 passed, 66 skipped; Python 3.14.7 456 passed, 54 skipped; the gate's test OK on both.
+- 22:08 Trial on the five real tables, read-only from `C:\Users\Shared\Documents\erw\warehouse\output`, with the
+  made-up load and contract. Every command exits 0; `replicate.py` gives 4085 of 4085. Both rates of all 288 intervals
+  match exactly, against the battery tab's own AVERT reader (`warehouse/derived/battery_carbon_marginal.py`,
+  `profile()`) and the hourly table read apart from the package (`runs/c906/check_large_real.py`). The real AVERT
+  table fills all 288 cells. No figure is written: the load is the fixture.
+- 22:12 The method note (section 5 "The large-load run", sections 7 and 9), the how-to and the package README. The
+  meter run's first run on the real table is now said there too. The doc-reading tests: 236 OK. 62 files against
+  main, none of `scripts/scv_freeze.py files`; `check` exit 0.
+- 22:15 Row C906-2 for chain 900 in `docs/state/landing_request_window1.md` on `wip/c906-large-load` (after C906-1;
+  the branch carries C906-1's commits, and lands after it). The review page: Part C's bullets and question 2.
