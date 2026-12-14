@@ -47,7 +47,7 @@
    "subject": "transmission",
    "expect": "answer",
    "question": "How many MW of solar projects are active in SPP's interconnection queue?",
-   "seconds": 0.8
+   "seconds": 0.9
   },
   {
    "outcome": "answered",
@@ -61,6 +61,8 @@
     "gap_usd": 0.5730451388888866,
     "rtm_max_usd": 452.68,
     "rtm_max_interval_utc": "2026-09-03T01:00:00Z",
+    "dam_max_usd": 109.36,
+    "dam_max_hour_utc": "2026-09-22T00:00:00Z",
     "rtm_negative_intervals": 0,
     "rtm_hours_any_negative": 0,
     "rtm_hours_mean_negative": 0,
@@ -71,7 +73,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "What was the average day-ahead price at ERCOT's Houston hub in September 2026?",
-   "seconds": 7.9
+   "seconds": 9.1
   },
   {
    "outcome": "answered",
@@ -85,6 +87,8 @@
     "gap_usd": 0.8574934360730566,
     "rtm_max_usd": 3699.4,
     "rtm_max_interval_utc": "2025-04-07T11:45:00Z",
+    "dam_max_usd": 911.12,
+    "dam_max_hour_utc": "2025-02-20T13:00:00Z",
     "rtm_negative_intervals": 2650,
     "rtm_hours_any_negative": 782,
     "rtm_hours_mean_negative": 638,
@@ -95,7 +99,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "In how many hours of 2025 was the real-time price at ERCOT's West hub below zero?",
-   "seconds": 10.9
+   "seconds": 12.2
   },
   {
    "outcome": "refused",
@@ -150,7 +154,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "What was the average retail price of electricity for industrial customers in Texas in 2025?",
-   "seconds": 2.4
+   "seconds": 2.3
   },
   {
    "outcome": "answered",
@@ -170,7 +174,7 @@
    "subject": "storage",
    "expect": "answer",
    "question": "How many MW of battery storage were operating in Arizona in the latest month of EIA-860M?",
-   "seconds": 1.1
+   "seconds": 0.8
   },
   {
    "outcome": "answered",
@@ -272,7 +276,7 @@
    "subject": "oil",
    "expect": "answer",
    "question": "How much crude oil did Texas produce per day in 2025?",
-   "seconds": 0.9
+   "seconds": 0.8
   },
   {
    "outcome": "answered",
@@ -323,7 +327,7 @@
    "subject": "gas",
    "expect": "answer",
    "question": "How much working gas was in Lower 48 storage in the latest week, compared with a year before?",
-   "seconds": 0.8
+   "seconds": 0.7
   },
   {
    "outcome": "refused",

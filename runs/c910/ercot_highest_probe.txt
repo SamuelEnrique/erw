@@ -1,0 +1,11 @@
+# Chain 910 (session 23020): the second thirty's n02, two more wordings, and near neighbours written before the mend was run
+What was the highest real-time price at ERCOT's hub average in 2025, and on what day?
+On what day of 2025 was the real-time price at ERCOT's hub average highest, and how high was it?
+What was the maximum real-time price at ERCOT's hub average in 2025?
+What was the highest day-ahead price at ERCOT's North hub in August 2025?
+What was the highest real-time price at ERCOT's West hub in 2025, against the North hub?
+What was the lowest real-time price at ERCOT's hub average in 2025?
+On which day of 2025 was the real-time price at ERCOT's hub average lowest?
+What was the mean day-ahead and real-time price at ERCOT's North hub over 2025, and the gap between them?
+What was the highest price at an ERCOT node in 2025?
+What was the highest hourly demand in ERCOT in 2025?

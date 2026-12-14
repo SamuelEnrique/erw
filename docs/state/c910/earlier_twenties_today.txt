@@ -9,25 +9,30 @@ p07: answered peak_demand_year -> refused
 == twenty_c840b exit=0
 t03: answered interchange_year -> refused 
 t10: answered interchange_year -> refused 
+q01: numbers differ: dam_max_hour_utc None -> 2025-02-20T13:00:00Z; dam_max_usd None -> 658.8
+q07: numbers differ: dam_max_hour_utc None -> 2026-07-23T01:00:00Z; dam_max_usd None -> 221.34
 q08: numbers differ: gasoline_change_usd 1.25 -> None; gasoline_usd 4.3095 -> None; gasoline_week 2026-10-26 -> None; gasoline_weeks 4 -> None; gasoline_year_before_usd 3.0598 -> None; gasoline_year_before_week 2025-10-27 -> None
-20 questions; 3 differ; 14 answered after, 14 reproduced
+20 questions; 5 differ; 14 answered after, 14 reproduced
 == twenty_c840c exit=0
 b04: numbers differ: five_year_avg_bcf 3707.2 -> 3595.0; latest_bcf 3834.0 -> 3811.0; latest_week 2026-11-27 -> 2026-12-04; vs_five_year_bcf 126.8 -> 216.0; vs_five_year_pct 3.420371 -> 6.008345; vs_year_before_bcf -79.0 -> 76.0
 b06: numbers differ: five_year_avg_bcf 3707.2 -> 3595.0; latest_bcf 3834.0 -> 3811.0; latest_week 2026-11-27 -> 2026-12-04; vs_five_year_bcf 126.8 -> 216.0; vs_five_year_pct 3.420371 -> 6.008345; vs_year_before_bcf -79.0 -> 76.0
 20 questions; 2 differ; 18 answered after, 18 reproduced
 == twenty_c840d exit=0
+e03: numbers differ: dam_max_hour_utc None -> 2026-09-22T00:00:00Z; dam_max_usd None -> 109.36
+e04: numbers differ: dam_max_hour_utc None -> 2025-02-20T13:00:00Z; dam_max_usd None -> 911.12
 e05: answered peak_demand_year -> refused 
 e06: numbers differ: low_month None -> 2025-08; low_month_mwh None -> 279832.757
 f02: answered wind_solar_share -> refused 
 f05: numbers differ: five_year_avg_bcf 3707.2 -> 3595.0; latest_bcf 3834.0 -> 3811.0; latest_week 2026-11-27 -> 2026-12-04; vs_five_year_bcf 126.8 -> 216.0; vs_five_year_pct 3.420371 -> 6.008345; vs_year_before_bcf -79.0 -> 76.0
 f06: answered nuclear_reactors_day -> refused 
-20 questions; 5 differ; 14 answered after, 14 reproduced
+20 questions; 7 differ; 14 answered after, 14 reproduced
 == twenty_c840e exit=0
 g01: answered peak_demand_year -> refused 
 g06: numbers differ: low_month None -> 2025-04; low_month_mwh None -> 686707.684
+h01: numbers differ: dam_max_hour_utc None -> 2025-02-20T13:00:00Z; dam_max_usd None -> 913.72
 h02: numbers differ: named_level_with None -> 0
 h04: numbers differ: five_year_avg_bcf 279.4 -> 272.2; latest_bcf 299.0 -> 297.0; latest_week 2026-11-27 -> 2026-12-04; vs_five_year_bcf 19.6 -> 24.8; vs_five_year_pct 7.015032 -> 9.110948; vs_year_before_bcf -16.0 -> -9.0
 h05: answered nuclear_reactors_day -> refused 
 h08: answered wind_solar_month -> refused 
 h09: numbers differ: five_year_avg_kbbl 117969.6 -> 119118.2; latest_kbbl 106809.0 -> 112703.0; latest_week 2026-11-27 -> 2026-12-04; vs_five_year_kbbl -11160.6 -> -6415.2; vs_five_year_pct -9.460573 -> -5.385575; vs_year_before_kbbl -7477.0 -> -4085.0
-20 questions; 7 differ; 10 answered after, 10 reproduced
+20 questions; 8 differ; 10 answered after, 10 reproduced

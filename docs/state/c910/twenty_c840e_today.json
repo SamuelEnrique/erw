@@ -52,7 +52,7 @@
    "subject": "transmission",
    "expect": "answer",
    "question": "How many wind projects are active in ERCOT's interconnection queue?",
-   "seconds": 0.7
+   "seconds": 0.6
   },
   {
    "outcome": "for the planner",
@@ -118,7 +118,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "What was the average retail price of electricity for residential customers in Arizona in the latest month held?",
-   "seconds": 2.2
+   "seconds": 2.3
   },
   {
    "outcome": "answered",
@@ -145,7 +145,7 @@
    "subject": "gas",
    "expect": "answer",
    "question": "What was the lowest Henry Hub spot price in 2025?",
-   "seconds": 0.8
+   "seconds": 0.7
   },
   {
    "outcome": "for the planner",
@@ -183,6 +183,8 @@
     "gap_usd": 0.9261946347031937,
     "rtm_max_usd": 3740.11,
     "rtm_max_interval_utc": "2025-04-07T11:45:00Z",
+    "dam_max_usd": 913.72,
+    "dam_max_hour_utc": "2025-02-20T13:00:00Z",
     "rtm_negative_intervals": 949,
     "rtm_hours_any_negative": 296,
     "rtm_hours_mean_negative": 224,
@@ -198,7 +200,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "How many hours of 2025 had a real-time price above USD 100 per MWh at ERCOT's North hub?",
-   "seconds": 12.4
+   "seconds": 12.3
   },
   {
    "outcome": "answered",
@@ -233,7 +235,7 @@
    "subject": "oil",
    "expect": "answer",
    "question": "How much crude oil did the United States import from Mexico in 2025?",
-   "seconds": 0.9
+   "seconds": 1.0
   },
   {
    "outcome": "answered",
@@ -260,7 +262,7 @@
    "subject": "oil",
    "expect": "answer",
    "question": "What was the average Brent crude spot price in October 2026?",
-   "seconds": 0.7
+   "seconds": 0.9
   },
   {
    "outcome": "answered",
@@ -372,7 +374,7 @@
    "subject": "oil",
    "expect": "answer",
    "question": "How much diesel was in US stocks in the latest week?",
-   "seconds": 0.9
+   "seconds": 0.8
   },
   {
    "outcome": "refused",
