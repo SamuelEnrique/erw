@@ -63,6 +63,30 @@ def git(*args, check=True):
     return r.stdout.strip()
 
 
+def merge_or_abort():
+    """Chain 900 (session 21002): merge origin/main into local commits, never leaving the merge stopped.
+
+    On 13 December 2026 the data machine's sync merged origin/main into the page files of 12 December and stopped on
+    conflicts in the generated metadata and the board's page files. The merge was left in the checkout: that day's
+    coverage gate failed on the conflict markers in docs/coverage.md for every table, the board page on those in
+    board.json, and the checkout stayed stopped until a session resolved it. Now a stopped merge whose conflicts are all
+    generated metadata is resolved row by row (scripts/resolve_metadata.py, the rule the nightly commit's rebase uses)
+    and committed; any other stopped merge is aborted, main stays at its local commits, and the error is raised."""
+    r = subprocess.run(["git", "merge", "--no-edit", "-q", "origin/main"], cwd=ROOT, capture_output=True, text=True)
+    if r.returncode == 0:
+        return
+    unmerged = git("diff", "--name-only", "--diff-filter=U", check=False).split()
+    resolver = os.path.join(ROOT, "scripts", "resolve_metadata.py")
+    if unmerged and os.path.exists(resolver):
+        rr = subprocess.run([sys.executable, resolver], cwd=ROOT, capture_output=True, text=True)
+        if rr.returncode == 0:
+            git("commit", "--no-edit", "-q")
+            return
+    subprocess.run(["git", "merge", "--abort"], cwd=ROOT, capture_output=True, text=True)
+    raise RuntimeError(f"git merge origin/main stopped on {len(unmerged)} conflicted files ({', '.join(unmerged[:5])}): "
+                       f"the merge was aborted and main keeps its local commits; {r.stderr.strip()[:200]}")
+
+
 def pull():
     git("fetch", "-q", "origin")
     branch = git("rev-parse", "--abbrev-ref", "HEAD")
@@ -75,7 +99,7 @@ def pull():
     before = git("rev-parse", "HEAD")
     r = subprocess.run(["git", "merge", "--ff-only", "-q", "origin/main"], cwd=ROOT, capture_output=True, text=True)
     if r.returncode != 0:
-        git("merge", "--no-edit", "-q", "origin/main")
+        merge_or_abort()
     after = git("rev-parse", "HEAD")
     n = git("rev-list", "--count", f"{before}..{after}")
     return f"main: {n} new commits merged ({before[:7]} to {after[:7]})"
