@@ -20,7 +20,9 @@ Internal. For Samuel. Short bullets; each line says where the detail is. No repo
 |---|---|---|---:|---:|---|
 | 1 | Merchant battery storage in ERCOT | `1e63d0` | 4 | 4 | Scope put tolled batteries out and then in; a "share" title over a level; a title verb against its Fact; January 2026 (Winter Storm Fern) as base, unnamed; Jupiter's USD 1.4 billion and GridStor's USD 120 million missing; a rescinded moratorium given as standing |
 | 2 | Battery storage in ERCOT | `453e79` | 5 | 6 | A grid-forming incentive written as adopted (it is a proposal, tabled); investors "not disclosed" where the Companies row names them; esVolta's latest round wrong; DRRS and Winter Storm Fern missing; two reserve prices one story; a part month set against a whole one; two fleet sizes from two counts; a data-center rule under Policy, which the scope left out |
-| 3 | Battery storage in ERCOT | `a5ea06` | | | (being read; the last try on this niche) |
+| 3 | Battery storage in ERCOT | `a5ea06` | 5 | 5 | DRRS written as open to storage since June: storage's part is NPRR1340, recommended by ERCOT's Board on 8 December 2026 and still before the PUCT; Jupiter's USD 536 million counted beside the USD 1.4 billion it is part of; trends 3 and 4 measured from January 2026, the storm month, and one measure split in two; Goshe called private after its sale to Energy Vault; Lydian's USD 689 million holds no ERCOT battery; investors "not disclosed" where the sources name them |
+
+Storage closed after three failures (best 5 and 6, try 2). What improved over the three tries: Winter Storm Fern, DRRS's adoption, esVolta's facilities and the named lenders reached the report; every event reader b checked in try 3 was real and dated right. What still blocks it: a market rule that has several steps (a Board vote, then the PUCT, then a second rule for storage), and rounds that are parts of one another; no code rule reads either.
 
 Line 2 (every trend a real series that measures the niche) passed in try 1 from both readers for the fleet series. The verdicts are beside each report in `docs/state/c905/reports/`.
 
