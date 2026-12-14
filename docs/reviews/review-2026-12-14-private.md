@@ -60,7 +60,7 @@ What you should see:
 - **Stata files are written, not run.** No Stata on this laptop. Each file says so.
 - **The utility download reader (Green Button) has not read a real export.** Only a fixture. Your first real file is its first test; the two-column form is the fallback.
 - **Run on Windows only.** The gate's Linux will be the first to run the symbolic-link case.
-- **The whole suite did not finish on this laptop.** Claude Code stopped it for low memory with 17 of 46 processes ended, all OK (5,180 tests). It was not started again. In its place: the package's tests, the gate's own test, and the 57 other modules that read the method notes, the reviewer rule, the site's file lists and the landing files, all OK on the branch (792 tests). The rest is the gate's to run when window 1 lands the row.
+- **The whole suite did not finish on this laptop.** Claude Code stopped it for low memory with 17 of 46 processes ended, all OK (5,180 tests). It was not started again. In its place: the package's tests, the gate's own test, and the 57 other modules that read the method notes, the reviewer rule, the site's file lists and the landing files, all OK on the branch (799 tests with the gate's own). The rest is the gate's to run when window 1 lands the row.
 - **The landing row is C915-1**, the last section of `docs/state/landing_request_window1.md` on the branch.
 - **One figure of fact in the how-to:** on 14 December 2026 the retail table's last month is September 2026 (read from the table).
 
