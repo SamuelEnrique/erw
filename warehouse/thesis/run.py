@@ -2958,6 +2958,17 @@ def title_direction(title, s, log=None, where=""):
     vague = not up and not down and bool(re.search(r"\b(?:is|are) (?:tracked|measured|recorded|counted|reported|monitored)\b|\byear by year$|\bvaried\b", title))
     if vague and log:
         log(f"    {where}: the title says no direction ({title!r})")
+    # chain 905 (time to connect run 93ed5c: "has risen sharply year after year" over agreements that fell in 2022): a
+    # title that says every year, over a series that moved the other way in one of its last six years, loses those words
+    every = re.search(r",?\s*(?:year after year|every year|each year since \d{4}|in each of the last \w+ years|for \w+ consecutive years|without a break)\b", title)
+    if every and (up or down):
+        last6 = [float(p[1]) for p in pts[-7:]]
+        against = any((b < a) if up else (b > a) for a, b in zip(last6, last6[1:]))
+        if against:
+            trimmed = (title[:every.start()] + title[every.end():]).strip(" ,")
+            if log:
+                log(f"    {where}: the title says {every.group(0).strip(' ,')!r} and its series moved the other way in a recent year; written: {trimmed!r}")
+            title = trimmed
     if not vague and not reach and not high_claim and not (long_flat and said_flat) and not ((up and not down and d <= 0) or (down and not up and d >= 0)):
         return title
     what = clean(s.get("title", ""))
@@ -4009,6 +4020,12 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
         for p in [p for p in players if not p["status"]]:
             log(f"    company {p['name']}: no source states its status; the row is left out")
         players = [p for p in players if p["status"]]
+    # chain 905 (both readers of time to connect try 1: "two of the six companies are grid operators", and try 2 called
+    # PJM private): a grid operator is the market a niche's companies work in, not one of them; it is not a row
+    grid_op = re.compile(r"\b(?:grid operator|system operator|regional transmission organi[sz]ation|independent system operator|RTO|ISO)\b", re.I)
+    for p in [p for p in players if grid_op.search(f"{p.get('kind') or ''}")]:
+        log(f"    company {p['name']}: a grid operator, the market the companies work in, not a company of it; not a row")
+    players = [p for p in players if not grid_op.search(f"{p.get('kind') or ''}")]
     inc_ids = sorted({i for p in players for i in p["sources"]})
     risks = []
     for x in m2["risks"]["risks"]:

@@ -357,6 +357,14 @@ class NicheTwo(unittest.TestCase):
         self.assertFalse(self.run.head_out("Battery storage in CAISO and other grids", "Spearmint Energy battery project financing",
                                            self.run.scope_words("Grid-scale battery energy storage in ERCOT")))
 
+    def test_year_after_year_over_a_series_that_fell_once(self):
+        s = {"points": [["2020-01-01", 17235.0], ["2021-01-01", 31596.0], ["2022-01-01", 28733.0], ["2023-01-01", 58533.0],
+                        ["2024-01-01", 59671.0], ["2025-01-01", 112118.0]], "freq": "P1Y", "title": "MW of agreements, US"}
+        self.assertEqual(self.run.title_direction("Capacity under signed agreements has risen sharply year after year", s),
+                         "Capacity under signed agreements has risen sharply")
+        s["points"][2][1] = 31600.0
+        self.assertIn("year after year", self.run.title_direction("Capacity under signed agreements has risen sharply year after year", s))
+
     def test_a_capital_sentence_about_the_rows_is_not_written(self):
         out = self.run.no_rows_talk({"text": "The rows hold no public money. Among the private rounds found are a seed round."}, lambda *_: None)
         self.assertEqual(out["text"], "Among the private rounds found are a seed round.")
