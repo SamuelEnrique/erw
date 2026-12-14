@@ -1,0 +1,16 @@
+# FIXTURE made up for the tests of erw.private (package/tests): invented numbers in the shape of the ERW table ercot_peak_premium_monthly. Not ERCOT's prices, not data. July is written short on purpose (a partial month).
+entity,variable,ts_utc,value,unit,freq,geo,market,node,source,retrieved_at
+ercot:HB_HUBAVG,all_mean,2026-01-01T00:00:00Z,30.0,USD/MWh,P1M,US-TX,ercot_rtm,HB_HUBAVG,fixture:made_up,2026-12-14T00:00:00Z
+ercot:HB_HUBAVG,all_mean,2026-02-01T00:00:00Z,32.0,USD/MWh,P1M,US-TX,ercot_rtm,HB_HUBAVG,fixture:made_up,2026-12-14T00:00:00Z
+ercot:HB_HUBAVG,all_mean,2026-03-01T00:00:00Z,34.0,USD/MWh,P1M,US-TX,ercot_rtm,HB_HUBAVG,fixture:made_up,2026-12-14T00:00:00Z
+ercot:HB_HUBAVG,all_mean,2026-04-01T00:00:00Z,36.0,USD/MWh,P1M,US-TX,ercot_rtm,HB_HUBAVG,fixture:made_up,2026-12-14T00:00:00Z
+ercot:HB_HUBAVG,all_mean,2026-05-01T00:00:00Z,38.0,USD/MWh,P1M,US-TX,ercot_rtm,HB_HUBAVG,fixture:made_up,2026-12-14T00:00:00Z
+ercot:HB_HUBAVG,all_mean,2026-06-01T00:00:00Z,40.0,USD/MWh,P1M,US-TX,ercot_rtm,HB_HUBAVG,fixture:made_up,2026-12-14T00:00:00Z
+ercot:HB_HUBAVG,all_mean,2026-07-01T00:00:00Z,42.0,USD/MWh,P1M,US-TX,ercot_rtm,HB_HUBAVG,fixture:made_up,2026-12-14T00:00:00Z
+ercot:HB_HUBAVG,n_intervals,2026-01-01T00:00:00Z,2976,count,P1M,US-TX,ercot_rtm,HB_HUBAVG,fixture:made_up,2026-12-14T00:00:00Z
+ercot:HB_HUBAVG,n_intervals,2026-02-01T00:00:00Z,2688,count,P1M,US-TX,ercot_rtm,HB_HUBAVG,fixture:made_up,2026-12-14T00:00:00Z
+ercot:HB_HUBAVG,n_intervals,2026-03-01T00:00:00Z,2972,count,P1M,US-TX,ercot_rtm,HB_HUBAVG,fixture:made_up,2026-12-14T00:00:00Z
+ercot:HB_HUBAVG,n_intervals,2026-04-01T00:00:00Z,2880,count,P1M,US-TX,ercot_rtm,HB_HUBAVG,fixture:made_up,2026-12-14T00:00:00Z
+ercot:HB_HUBAVG,n_intervals,2026-05-01T00:00:00Z,2976,count,P1M,US-TX,ercot_rtm,HB_HUBAVG,fixture:made_up,2026-12-14T00:00:00Z
+ercot:HB_HUBAVG,n_intervals,2026-06-01T00:00:00Z,2880,count,P1M,US-TX,ercot_rtm,HB_HUBAVG,fixture:made_up,2026-12-14T00:00:00Z
+ercot:HB_HUBAVG,n_intervals,2026-07-01T00:00:00Z,1500,count,P1M,US-TX,ercot_rtm,HB_HUBAVG,fixture:made_up,2026-12-14T00:00:00Z
