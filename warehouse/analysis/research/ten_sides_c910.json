@@ -1,0 +1,25 @@
+{
+ "_about": "Chain 910 (session 23000, part C, going on): ten near neighbours for the side-by-side answers, written at about 12:46 UTC on 14 December 2026 while the side-by-side build (session 23014) was still running and before its result was seen or the engine run on any of these, and committed before any mend they call for. expect is the writer's, from the design given to the builder (a comparison word, two or three sides, one of them before the comparison word, the same answer asked once a side), not from a table or from the built code. No model: RESEARCH_GENERAL=off.",
+ "questions": [
+  {"id": "s01", "persona": "developer", "subject": "prices", "expect": "answer",
+   "question": "In how many hours of 2025 was the real-time price at ERCOT's Houston hub below zero, against the South hub and against the West hub?"},
+  {"id": "s02", "persona": "lender", "subject": "prices", "expect": "refuse",
+   "question": "What was the average day-ahead price at SPP's North hub in 2025 against 2024?"},
+  {"id": "s03", "persona": "developer", "subject": "power", "expect": "unsure",
+   "question": "How many MWh of solar did CAISO curtail in 2025, against wind?"},
+  {"id": "s04", "persona": "venture investor", "subject": "storage", "expect": "refuse",
+   "question": "How many MW of battery storage were operating in Texas against California against Arizona against Nevada?"},
+  {"id": "s05", "persona": "large-load buyer", "subject": "prices", "expect": "unsure",
+   "question": "What did commercial customers pay per kWh for electricity in California in 2025, against Arizona?"},
+  {"id": "s06", "persona": "developer", "subject": "transmission", "expect": "unsure",
+   "question": "How many MW of wind are active in ERCOT's interconnection queue, against CAISO's?"},
+  {"id": "s07", "persona": "developer", "subject": "transmission", "expect": "refuse",
+   "question": "How many MW of solar are active in ERCOT's interconnection queue, against battery storage, against gas and against wind?"},
+  {"id": "s08", "persona": "developer", "subject": "prices", "expect": "refuse",
+   "question": "Was the real-time price at ERCOT's West hub below zero more often than at the North hub in 2025?"},
+  {"id": "s09", "persona": "large-load buyer", "subject": "prices", "expect": "refuse",
+   "question": "What was the average day-ahead price at ERCOT's North hub in 2025 versus PJM's Western hub?"},
+  {"id": "s10", "persona": "developer", "subject": "power", "expect": "answer",
+   "question": "How many MWh of wind and solar did SPP curtail in 2024, compared with CAISO?"}
+ ]
+}

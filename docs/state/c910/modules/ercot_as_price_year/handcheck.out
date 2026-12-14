@@ -1,0 +1,17 @@
+question: What did regulation up pay on average in ERCOT in 2025 against 2024, in dollars per MW per hour?
+the card: Regulation Up in ERCOT's day-ahead market paid an average of USD 2.98 per MW per hour in 2025 against USD 6.01 in 2024, USD 3.03 less
+year_a                     hand         2024   card         2024   match
+days_a                     hand          366   card          366   match
+hours_a                    hand         8784   card         8784   match
+mean_a                     hand     6.007587   card     6.007586   match
+mean_of_every_hour_a       hand 6.007118624772313   (not a number of the card: shown for the reader)
+days_not_of_24_hours_a     hand [('2024-03-10', 23), ('2024-11-03', 25)]   (not a number of the card: shown for the reader)
+year_b                     hand         2025   card         2025   match
+days_b                     hand          365   card          365   match
+hours_b                    hand         8760   card         8760   match
+mean_b                     hand     2.978545   card     2.978542   match
+mean_of_every_hour_b       hand 2.978277397260274   (not a number of the card: shown for the reader)
+days_not_of_24_hours_b     hand [('2025-03-09', 23), ('2025-11-02', 25)]   (not a number of the card: shown for the reader)
+change_usd                 hand    -3.029043   card    -3.029043   match
+change_pct                 hand   -50.420286   card   -50.420307   match
+10 figures checked, 0 different

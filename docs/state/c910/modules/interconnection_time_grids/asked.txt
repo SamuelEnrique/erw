@@ -1,0 +1,95 @@
+====================================================================================================
+v03 | For solar projects that reached operation in ERCOT, how many months did it take from interconnection request to operation, against CAISO?
+log: research: interconnection_time_grids picked (its words: interconnect, how long,  against ) || research: the Python file printed 9 numbers, all matched; Stata not run here (no Stata on this machine)
+id: interconnection_time_grids | answers: How long did solar projects that reached operation in 2021 to 2025 take from interconnection request to operation in ERCOT against CAISO? (no year was named: the five latest years of operation in the file)
+sentence: Solar projects that reached commercial operation in 2021 to 2025 took a median 54.7 months in ERCOT (88 projects) and 95.5 months in CAISO (10 projects) from interconnection request to operation
+why: Half of each grid's projects took between: ERCOT 46.2 and 64.5 months; CAISO 75.2 and 112.9 months. The medians are 40.9 months apart. Berkeley Lab's Queued Up data file (2026 edition, through 2025), the projects of each region that reached operation in 2021 to 2025 (no year was named: the five latest years of operation in the file), fuel Solar: the months from request to operation of each project, their median and quartiles, not weighted by MW. Projects that withdrew or still wait are not counted, so this is the time the finished projects took, not the wait of a request made today, and the difference between two grids says how their finished projects differed, not why.
+numbers: {"ercot_projects": 88, "ercot_median_months": 54.7, "ercot_p25_months": 46.25, "ercot_p75_months": 64.45, "caiso_projects": 10, "caiso_median_months": 95.55, "caiso_p25_months": 75.25, "caiso_p75_months": 112.875, "longest_median_grid": "CAISO", "shortest_median_grid": "ERCOT", "medians_apart_months": 40.85}
+python all matched: True | 9 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "interconnection_durations", "publisher": "Berkeley Lab", "license": "public", "read": "2026-10-02"}
+seconds: 0.6
+====================================================================================================
+w2 | How long did solar projects take from interconnection request to operation in ERCOT against CAISO?
+log: research: interconnection_time_grids picked (its words: interconnect, how long,  against ) || research: the Python file printed 9 numbers, all matched; Stata not run here (no Stata on this machine)
+id: interconnection_time_grids | answers: How long did solar projects that reached operation in 2021 to 2025 take from interconnection request to operation in ERCOT against CAISO? (no year was named: the five latest years of operation in the file)
+sentence: Solar projects that reached commercial operation in 2021 to 2025 took a median 54.7 months in ERCOT (88 projects) and 95.5 months in CAISO (10 projects) from interconnection request to operation
+why: Half of each grid's projects took between: ERCOT 46.2 and 64.5 months; CAISO 75.2 and 112.9 months. The medians are 40.9 months apart. Berkeley Lab's Queued Up data file (2026 edition, through 2025), the projects of each region that reached operation in 2021 to 2025 (no year was named: the five latest years of operation in the file), fuel Solar: the months from request to operation of each project, their median and quartiles, not weighted by MW. Projects that withdrew or still wait are not counted, so this is the time the finished projects took, not the wait of a request made today, and the difference between two grids says how their finished projects differed, not why.
+numbers: {"ercot_projects": 88, "ercot_median_months": 54.7, "ercot_p25_months": 46.25, "ercot_p75_months": 64.45, "caiso_projects": 10, "caiso_median_months": 95.55, "caiso_p25_months": 75.25, "caiso_p75_months": 112.875, "longest_median_grid": "CAISO", "shortest_median_grid": "ERCOT", "medians_apart_months": 40.85}
+python all matched: True | 9 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "interconnection_durations", "publisher": "Berkeley Lab", "license": "public", "read": "2026-10-02"}
+seconds: 0.6
+====================================================================================================
+w3 | Interconnection request to operation for solar: the median months in ERCOT compared with CAISO?
+log: research: interconnection_time_grids picked (its words: interconnect, how long,  against ) || research: the Python file printed 9 numbers, all matched; Stata not run here (no Stata on this machine)
+id: interconnection_time_grids | answers: How long did solar projects that reached operation in 2021 to 2025 take from interconnection request to operation in ERCOT against CAISO? (no year was named: the five latest years of operation in the file)
+sentence: Solar projects that reached commercial operation in 2021 to 2025 took a median 54.7 months in ERCOT (88 projects) and 95.5 months in CAISO (10 projects) from interconnection request to operation
+why: Half of each grid's projects took between: ERCOT 46.2 and 64.5 months; CAISO 75.2 and 112.9 months. The medians are 40.9 months apart. Berkeley Lab's Queued Up data file (2026 edition, through 2025), the projects of each region that reached operation in 2021 to 2025 (no year was named: the five latest years of operation in the file), fuel Solar: the months from request to operation of each project, their median and quartiles, not weighted by MW. Projects that withdrew or still wait are not counted, so this is the time the finished projects took, not the wait of a request made today, and the difference between two grids says how their finished projects differed, not why.
+numbers: {"ercot_projects": 88, "ercot_median_months": 54.7, "ercot_p25_months": 46.25, "ercot_p75_months": 64.45, "caiso_projects": 10, "caiso_median_months": 95.55, "caiso_p25_months": 75.25, "caiso_p75_months": 112.875, "longest_median_grid": "CAISO", "shortest_median_grid": "ERCOT", "medians_apart_months": 40.85}
+python all matched: True | 9 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "interconnection_durations", "publisher": "Berkeley Lab", "license": "public", "read": "2026-10-02"}
+seconds: 0.6
+====================================================================================================
+three | How long did projects take from interconnection request to operation in ERCOT versus CAISO versus SPP?
+log: research: interconnection_time_grids picked (its words: interconnect, how long,  against ) || research: the Python file printed 13 numbers, all matched; Stata not run here (no Stata on this machine)
+id: interconnection_time_grids | answers: How long did projects that reached operation in 2021 to 2025 take from interconnection request to operation in ERCOT against CAISO against the Southwest Power Pool? (no year was named: the five latest years of operation in the file)
+sentence: Projects that reached commercial operation in 2021 to 2025 took a median 45.5 months in ERCOT (322 projects), 95.1 months in CAISO (74 projects) and 70.0 months in the Southwest Power Pool (56 projects) from interconnection request to operation
+why: Half of each grid's projects took between: ERCOT 29.9 and 56.4 months; CAISO 78.5 and 114.1 months; the Southwest Power Pool 57.0 and 91.9 months. The medians are 49.5 months apart. Berkeley Lab's Queued Up data file (2026 edition, through 2025), the projects of each region that reached operation in 2021 to 2025 (no year was named: the five latest years of operation in the file): the months from request to operation of each project, their median and quartiles, not weighted by MW. Projects that withdrew or still wait are not counted, so this is the time the finished projects took, not the wait of a request made today, and the difference between two grids says how their finished projects differed, not why.
+numbers: {"ercot_projects": 322, "ercot_median_months": 45.55, "ercot_p25_months": 29.9, "ercot_p75_months": 56.375, "caiso_projects": 74, "caiso_median_months": 95.1, "caiso_p25_months": 78.55, "caiso_p75_months": 114.075, "spp_projects": 56, "spp_median_months": 70.05, "spp_p25_months": 56.975, "spp_p75_months": 91.9, "longest_median_grid": "CAISO", "shortest_median_grid": "ERCOT", "medians_apart_months": 49.55}
+python all matched: True | 13 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "interconnection_durations", "publisher": "Berkeley Lab", "license": "public", "read": "2026-10-02"}
+seconds: 0.6
+====================================================================================================
+y24 | How long did battery projects that reached operation in 2024 take from interconnection request to operation in ERCOT against CAISO?
+log: research: interconnection_time_grids picked (its words: interconnect, how long,  against ) || research: interconnection_time_grids not answered (fewer than five battery projects in ERCOT reached operation in 2024: 0; that grid is not compared)
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: fewer than five battery projects in ERCOT reached operation in 2024: 0; that grid is not compared.
+seconds: 0.0
+====================================================================================================
+r1 | How long did solar projects take from interconnection request to operation in ERCOT against New York?
+log: research: not answered (held: ['NYISO'])
+REFUSED: The warehouse cannot answer this honestly: it names NYISO, whose data the ERW holds only under a license it does not have (the publisher's terms ask for written permission, and none is recorded), so no figure of it is shown.
+seconds: 0.0
+====================================================================================================
+r2 | How long did solar projects take from interconnection request to operation in ERCOT against PJM?
+log: research: not answered (none: ["PJM's prices and queues are not in the tables the ERW answers from"])
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: PJM's prices and queues are not in the tables the ERW answers from.
+seconds: 0.0
+====================================================================================================
+r3 | How long did nuclear projects take from interconnection request to operation in ERCOT against CAISO?
+log: research: interconnection_time_grids picked (its words: interconnect, how long,  against ) || research: interconnection_time_grids not answered (the question names nuclear; this answer reads solar, wind, gas and battery projects, or all)
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question names nuclear; this answer reads solar, wind, gas and battery projects, or all.
+seconds: 0.0
+====================================================================================================
+r4 | How long will solar projects take from interconnection request to operation in ERCOT against CAISO next year?
+log: research: not answered (none: ['the ERW answers from what was published, not forecasts'])
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the ERW answers from what was published, not forecasts.
+seconds: 0.0
+====================================================================================================
+r5 | How long did solar projects take from interconnection request to operation in ERCOT in 2023 against 2024?
+log: research: interconnection_time_grids picked (its words: interconnect, how long,  against ) || research: interconnection_time_grids not answered (the question names fewer than two grids this answer reads (CAISO, ERCOT, the Southwest Power Pool, the West or the Southeast); the one-grid answer reads one)
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question names fewer than two grids this answer reads (CAISO, ERCOT, the Southwest Power Pool, the West or the Southeast); the one-grid answer reads one.
+seconds: 0.0
+====================================================================================================
+keep1 | How long did projects take from interconnection request to commercial operation in ERCOT?
+log: research: interconnection_time picked (its words: interconnect, how long) || research: the Python file printed 4 numbers, all matched; Stata not run here (no Stata on this machine)
+id: interconnection_time | answers: How long did projects that reached operation in 2021 to 2025 in ERCOT take from interconnection request to operation? (no year was named: the five latest years of operation in the file)
+sentence: The 322 projects that reached commercial operation in 2021 to 2025 in ERCOT took a median 45.5 months (3.8 years) from interconnection request to operation; half took between 29.9 and 56.4 months
+why: Berkeley Lab's Queued Up data file (2026 edition, through 2025), the projects in its region ERCOT that reached operation in 2021 to 2025 (no year was named: the five latest years of operation in the file): the months from request to operation of each, their median and quartiles, not weighted by MW (48,283 MW in all). Projects that withdrew or still wait are not counted, so this is the time the finished projects took, not the wait of a request made today.
+numbers: {"projects": 322, "median_months": 45.55, "p25_months": 29.9, "p75_months": 56.375, "mw": 48283.16}
+python all matched: True | 4 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "interconnection_durations", "publisher": "Berkeley Lab", "license": "public", "read": "2026-10-02"}
+seconds: 0.6
+====================================================================================================
+b07 | What would a 100 MW data center pay for power in Northern Virginia against Dallas?
+log: research: not answered (none: ['Northern Virginia is in PJM, whose prices are not held'])
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: Northern Virginia is in PJM, whose prices are not held.
+seconds: 0.0
+====================================================================================================
+i04 | How many data center projects in the ERW's tracker name on-site gas as their power source, against nuclear?
+log: research: not answered (none: ["the ERW's trackers of deals and data center projects rest on news outlets' text and are held until they permit it (license needed); no figure of them is shown"])
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the ERW's trackers of deals and data center projects rest on news outlets' text and are held until they permit it (license needed); no figure of them is shown.
+seconds: 0.0
+====================================================================================================
+i05 | How many dollars of energy deals with an AI lab or a data center operator as the buyer were announced in each quarter of 2026?
+log: research: not answered (none: ["the deal tracker rests on news outlets' text and is held until they permit it (license needed); no figure of it is shown"])
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the deal tracker rests on news outlets' text and is held until they permit it (license needed); no figure of it is shown.
+seconds: 0.0

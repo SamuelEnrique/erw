@@ -1,0 +1,16 @@
+texas (TX), batteries whose operating year is 2025, in the file of 2026-10:
+   month: by hand 2026-10 | card 2026-10 | match
+   generators: by hand 56 | card 56 | match
+   nameplate_mw: by hand 5815.5 | card 5815.5 | match
+   energy_mwh: by hand 9884.2 | card 9884.2 | match
+   with_energy: by hand 56 | card 56 | match
+california (CA), batteries whose operating year is 2025, in the file of 2026-10:
+   month: by hand 2026-10 | card 2026-10 | match
+   generators: by hand 53 | card 53 | match
+   nameplate_mw: by hand 3406.5 | card 3406.5 | match
+   energy_mwh: by hand 10798.0 | card 10798.0 | match
+   with_energy: by hand 52 | card 52 | match
+largest less smallest: by hand 2409.0 MW (texas less california) | card sides_apart 2409.0 MW | match
+the card's sentence: 5,816 MW of battery storage in Texas began operating in 2025 and was still operating in October 2026 (56 battery generators EIA-860M lists), 9,884 MWh of energy, 1.70 hours at full power; 3,406 MW of battery storage in California began operating in 2025 and was still operating in October 2026 (53 battery generators EIA-860M lists), 10,798 MWh for the 52 that state it
+the card's paragraph begins: Battery storage that began operating in 2025 and was still operating in October 2026: the largest, Texas (5,815.5 MW), less the smallest, California (3,406.5 MW), is 2,409.0 MW. Each side is its own answer, asked alone and computed over its own rows: the sides are not cut to the same hours or rows, and only this one figure is set against the others.
+RESULT: every figure matches

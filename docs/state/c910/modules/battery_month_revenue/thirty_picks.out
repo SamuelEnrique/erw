@@ -1,0 +1,31 @@
+v01 ercot_hub_price                  Over the last twelve months, which ERCOT hub had the widest average daily gap between its four dearest and its
+v02 queue_mw                         How many MW of battery storage are active in ERCOT's interconnection queue, against solar and against gas?
+v03 none (none)                      For solar projects that reached operation in ERCOT, how many months did it take from interconnection request t
+v04 ercot_hub_price                  In how many hours of 2025 was the real-time price at ERCOT's West hub below zero, against the North hub?
+v05 curtailment_year                 How many MWh of wind and solar did SPP curtail in 2025, against CAISO?
+v06 battery_capacity                 How many MW of battery storage began operating in Texas in 2025, against California?
+v07 spp_hub_year                     What was the average day-ahead price at SPP's South hub in 2025, against its North hub?
+v08 none (none)                      Should I build my next 200 MW solar farm in West Texas or in the Panhandle?
+l01 battery_month_revenue            What did a 2-hour battery in ERCOT earn per MW in each of the last twelve months, and how far was the lowest m  <- mine, as meant
+l02 premium_years_count              In how many of the last five whole years was the Texas evening premium above 10 dollars per MWh?
+l03 ercot_hub_price                  What was the average gap between day-ahead and real-time prices at ERCOT's North hub in 2025?
+l04 spot_price_years                 What did Henry Hub average in each of the last five whole years, and what was the largest change from one year
+l05 ercot_as_price_year              What did regulation up pay on average in ERCOT in 2025 against 2024, in dollars per MW per hour?  <- mine, as meant
+l06 queue_outcomes                   Of the projects that have left ERCOT's interconnection queue, what share reached operation and what share with
+l07 none (none)                      What did capacity clear at in PJM's latest auction for the Dominion zone?
+l08 ercot_reserve_margin             What is ERCOT's planning reserve margin for the summer of 2027 in its latest report?
+b01 flat_load_dollars_tons           What would a flat 100 MW load have paid for energy at day-ahead prices over the last twelve months in ERCOT, a
+b02 flat_load_dollars_tons           How many tons of CO2 would a flat 300 MW load have caused in 2025 at ERCOT's average hourly rate, against SPP'
+b03 large_loads_texas_peak_share     How many MW of large loads has ERCOT approved to energize, and how many MW were they drawing at their joint pe
+b04 retail_power                     What did industrial customers pay per kWh for electricity in Texas over the last twelve months, against Arizon
+b05 ercot_hub_price                  In how many hours of 2025 was ERCOT's real-time price at the hub average above 1,000 dollars per MWh?
+b06 caiso_curtailment_hours          In how many hours of 2025 was CAISO curtailing solar, and how many MWh did it curtail in those hours?
+b07 none (none)                      What would a 100 MW data center pay for power in Northern Virginia against Dallas?
+b08 none (held)                      How long does a large load wait to connect in New York?
+i01 battery_fleet_years              How many MW of battery storage were operating in the United States at the end of each of the last five years?  <- mine, as meant
+i02 datacenter_construction_growth   How many dollars went into private data center construction in the last twelve months, against the twelve befo
+i03 queue_mw                         What share of the MW in ERCOT's and CAISO's interconnection queues is battery storage, against solar and again
+i04 none (none)                      How many data center projects in the ERW's tracker name on-site gas as their power source, against nuclear?
+i05 none (none)                      How many dollars of energy deals with an AI lab or a data center operator as the buyer were announced in each 
+i06 nuclear_outage_year              How many MW of US nuclear capacity were out of service on average this year, against the same days of last yea
+questions of the thirty taken by one of the three modules that were not written for it: 0
