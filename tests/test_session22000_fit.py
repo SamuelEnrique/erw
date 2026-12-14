@@ -298,6 +298,20 @@ class TryTwo(unittest.TestCase):
         self.assertIn("less than 1% of", " ".join(lines) if isinstance(lines, list) else str(lines))
 
 
+class PartOfLarger(unittest.TestCase):
+    """Both readers of storage try 3: a round inside a larger one is not a row of its own."""
+
+    def test_the_smaller_round_its_larger_rounds_passages_give_is_one_row(self):
+        run = _load("erw_thesis_run", "warehouse", "thesis", "run.py")
+        rows = [{"date": "2026-09-16", "company": "Jupiter Power LLC", "amount": "1.4 billion USD", "sources": ["S36"]},
+                {"date": "2026-07", "company": "Jupiter Power", "amount": "536 million USD", "sources": ["S27"]},
+                {"date": "2026-06-23", "company": "Spearmint Energy", "amount": "325 million USD", "sources": ["S26"]}]
+        texts = {"S36": "Jupiter closed USD 1.4 billion across four transactions, including a $536 million facility in July."}
+        out = run.part_of_larger(rows, lambda ids: [texts.get(i, "") for i in ids], lambda *_: None)
+        self.assertEqual([x["amount"] for x in out], ["1.4 billion USD", "325 million USD"])
+        self.assertEqual(len(run.part_of_larger(rows, lambda ids: [""], lambda *_: None)), 3)
+
+
 class NicheTwo(unittest.TestCase):
     """Time to connect, run eced76 read before its readers (14 December)."""
 

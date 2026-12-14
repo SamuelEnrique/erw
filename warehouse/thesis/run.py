@@ -3341,6 +3341,43 @@ def capital_lead(fact, rounds, log):
     return {"text": text, "sources": sorted({i for x in rounds[:4] for i in x["sources"]})}
 
 
+def _usd(amount):
+    m = re.search(r"([\d.,]+) (million|billion)", amount) if isinstance(amount, str) else None
+    return float(m.group(1).replace(",", "")) * (1e3 if m.group(2) == "billion" else 1) if m else None
+
+
+def _months(date):
+    m = re.match(r"(\d{4})-(\d{2})", date) if isinstance(date, str) else None
+    return int(m.group(1)) * 12 + int(m.group(2)) if m else None
+
+
+def _firm(name):
+    return re.sub(r"[^a-z0-9 ]", "", re.sub(r",?\s+(?:LLC|L\.?L\.?C\.?|Inc\.?|Corp\.?|LP|L\.P\.|Ltd\.?)$", "", clean(name), flags=re.I).lower()).strip()
+
+
+def part_of_larger(rounds, texts_of, log):
+    """Chain 905 (both readers of storage try 3: Jupiter Power's USD 536 million facility of July listed beside the USD
+    1.4 billion of September, which it is part of): a company's smaller round, dated up to six months before its larger
+    one, whose amount the larger round's own passages give, is a part of it; it is not a row of its own."""
+    out = []
+    for x in rounds:
+        a, t = _usd(x.get("amount")), _months(x.get("date"))
+        whole = None
+        for y in rounds:
+            b, u = _usd(y.get("amount")), _months(y.get("date"))
+            if y is x or None in (a, b, t, u) or b <= a or not 0 <= u - t <= 6 or _firm(y.get("company", "")) != _firm(x.get("company", "")):
+                continue
+            words = re.escape(re.search(r"[\d.,]+", x["amount"]).group(0)) + r"\s*(?:million|m\b)"
+            if re.search(words, " ".join(texts_of(y.get("sources") or [])), re.I):
+                whole = y
+                break
+        if whole:
+            log(f"    capital {x.get('company')}: its {x.get('amount')} of {x.get('date')} is given in the passages of its {whole.get('amount')} of {whole.get('date')} as part of it; one row")
+            continue
+        out.append(x)
+    return out
+
+
 def no_rows_talk(fact, log):
     """Chain 905 (reader a of storage try 2: "The rows hold no public money" reads as a machine's): a Capital sentence
     about the table's rows rather than the money is not written; the rows are below it for a reader to see."""
@@ -3941,6 +3978,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             rounds.sort(key=lambda x: x["date"] if isinstance(x["date"], str) else "", reverse=True)
             used.update(row["sources"])
             log(f"    capital {p['name']}: no Capital row held its confirmed round; a row is written from it: {got[:100]!r}")
+    rounds = part_of_larger(rounds, r.texts_of, log)
     # the owner's bar: each company with its true status. With six or more whose status a source or the SEC's list
     # gives, a company left without one is not shown.
     # the verdict on the final round of 6 December: Global Laser Enrichment's row said "jointly-controlled venture between
