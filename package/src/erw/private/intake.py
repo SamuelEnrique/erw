@@ -141,11 +141,25 @@ def _geo(state: Optional[str]) -> str:
 
 
 def _template(path: str, known: List[str], required: List[str], kind: str):
-    """The rows of a plain file of one kind: (frame of strings with normalized column names, lines above the header)."""
+    """The rows of a plain file of one kind: (frame of strings with normalized column names, each row's line in the
+    file). A spreadsheet saves the empty columns to the right of a table and the empty rows under it: a column with no
+    name and no value is passed over, and so are the rows with no value at the file's end."""
     comments, names, df, _bom = ownfile._read(path)
     cols = [_norm(n) for n in names]
-    if len(set(cols)) != len(cols):
-        raise PrivateFileRefused(f"a column name appears more than once: {', '.join(cols)}.")
+    lines = _data_lines(path, len(comments), len(df))
+    filled = [bool((df.iloc[:, j].str.strip() != "").any()) for j in range(len(cols))]
+    for j, c in enumerate(cols):
+        if not c and filled[j]:
+            raise PrivateFileRefused(f"column {j + 1} has no name in the header row and holds values. Name it, or take "
+                                     "it out.")
+    keep = [j for j, c in enumerate(cols) if c]
+    df, cols = df.iloc[:, keep].copy(), [cols[j] for j in keep]
+    while len(df) and not (df.iloc[-1].str.strip() != "").any():
+        df, lines = df.iloc[:-1], lines[:-1]
+    twice = sorted({c for c in cols if cols.count(c) > 1})
+    if twice:
+        raise PrivateFileRefused(f"a column name appears more than once: {', '.join(twice)}. Keep one column of each "
+                                 "name.")
     unknown = [c for c in cols if c not in known]
     if unknown:
         raise PrivateFileRefused(
@@ -158,16 +172,27 @@ def _template(path: str, known: List[str], required: List[str], kind: str):
     df.columns = cols
     if len(df) == 0:
         raise PrivateFileRefused(f"the {kind} file holds no rows under its header.")
-    return df, len(comments)
+    return df, lines
+
+
+def _data_lines(path: str, above: int, rows: int) -> List[int]:
+    """The line of the file each data row stands on: the parser passes over a blank line, so a row's place in the
+    frame is not its line. When the count does not come out (a quoted value that runs over two lines), the rows are
+    numbered in order from the header."""
+    found = []
+    with open(path, encoding="utf-8-sig", newline="") as f:
+        for n, text in enumerate(f, start=1):
+            if n > above + 1 and text.strip():
+                found.append(n)
+    return found if len(found) == rows else [above + 2 + i for i in range(rows)]
 
 
 # ------------------------------------------------------------------------------------------------------------ bills
 
 def _bills(path: str, label: str, geo: str, read_at: str):
-    df, skipped = _template(path, BILL_COLUMNS, BILL_REQUIRED, "bills")
+    df, lines = _template(path, BILL_COLUMNS, BILL_REQUIRED, "bills")
     rows, periods = [], []
-    for i, r in enumerate(df.to_dict("records")):
-        line = skipped + 2 + i
+    for line, r in zip(lines, df.to_dict("records")):
         start = _date(r["period_start"], "period_start", line)
         end = _date(r["period_end"], "period_end", line)
         if end < start:
@@ -328,10 +353,9 @@ def _meter(path: str, label: str, geo: str, read_at: str, tz: Optional[str], amb
 # ------------------------------------------------------------------------------------------------------------ terms
 
 def _terms(path: str, label: str, geo: str, read_at: str, start: Optional[str]):
-    df, skipped = _template(path, ["term", "value", "unit", "from"], ["term", "value", "unit"], "terms")
+    df, lines = _template(path, ["term", "value", "unit", "from"], ["term", "value", "unit"], "terms")
     rows = []
-    for i, r in enumerate(df.to_dict("records")):
-        line = skipped + 2 + i
+    for line, r in zip(lines, df.to_dict("records")):
         term = _norm(r["term"])
         if term not in TERMS:
             raise PrivateFileRefused(f"line {line}: the term {r['term']!r} is not one this kind reads. The terms: "

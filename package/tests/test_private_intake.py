@@ -306,6 +306,36 @@ def test_a_bills_file_that_does_not_fit_is_refused_in_words(tmp_path, body, said
     assert ws.tables() == [] and not list(ws.private.iterdir())
 
 
+def test_a_spreadsheets_empty_columns_and_rows_are_passed_over(tmp_path):
+    """A spreadsheet saves the empty columns to the right of a table and the empty rows under it. Neither is a column
+    or a row: the file types as the table the plain file gives."""
+    ws = Workspace.create(tmp_path / "ws")
+    add(ws, write(tmp_path / "a.csv", BILL_HEAD + "2026-01-01,2026-01-31,500,80\n"), label="one", kind="bills")
+    saved = "period_start,period_end,kwh,amount_usd,,\n2026-01-01,2026-01-31,500,80,,\n,,,,,\n,,,,,\n"
+    add(ws, write(tmp_path / "b.csv", saved), label="two", kind="bills")
+    keep = ["variable", "ts_utc", "value", "unit", "freq", "x_period_end"]
+    one, two = typed(ws, "private_one_bills")[1][keep], typed(ws, "private_two_bills")[1][keep]
+    assert len(one) == 2 and one.equals(two)
+
+
+@pytest.mark.parametrize("text, said", [
+    # a column without a name that holds a value is not passed over
+    ("period_start,period_end,kwh,amount_usd,\n2026-01-01,2026-01-31,500,80,note\n", "column 5 has no name"),
+    # the name that appears twice is named, and no other
+    ("period_start,period_end,kwh,kwh,amount_usd\n2026-01-01,2026-01-31,500,500,80\n", "more than once: kwh. Keep"),
+    # a blank line is passed over by the parser: the refusal still names the row's own line in the file
+    # (one line of the test's own header, the header row, a row, a blank line, the row at fault)
+    (BILL_HEAD + "2026-01-01,2026-01-31,500,80\n\n2026-02-01,2026-02-28,x,70\n", "line 5: kwh"),
+    # an empty row between two bills is a fault of the file, said with its line
+    (BILL_HEAD + "2026-01-01,2026-01-31,500,80\n,,,\n2026-02-01,2026-02-28,400,70\n", "line 4: period_start is ''"),
+])
+def test_a_spreadsheets_other_leavings_are_refused_with_their_place(tmp_path, text, said):
+    ws = Workspace.create(tmp_path / "ws")
+    with pytest.raises(PrivateFileRefused, match=said):
+        add(ws, write(tmp_path / "b.csv", text), label="home", kind="bills")
+    assert ws.tables() == [] and not list(ws.private.iterdir())
+
+
 @pytest.mark.parametrize("body, kw, said", [
     ("start,kwh\n2026-07-01 00:00,1\n2026-07-01 01:00,1\n", {}, "name no zone"),
     ("start,kwh\n2026-07-01 00:00,1\n2026-07-01 01:00,1\n", {"tz": "Mars/Olympus"}, "could not be put on the clock"),
