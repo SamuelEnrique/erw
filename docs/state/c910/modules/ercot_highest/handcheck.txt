@@ -1,0 +1,2 @@
+highest real-time 15-minute interval of 2025 at HB_HUBAVG: USD 3,553.10 per MWh, beginning 07 April 2025, 06:45 Central (2025-04-07T11:45:00Z)
+highest day-ahead hour of 2025 at HB_HUBAVG: USD 813.12 per MWh, beginning 20 February 2025, 07:00 Central (2025-02-20T13:00:00Z)
