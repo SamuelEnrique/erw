@@ -61,9 +61,10 @@ def test_a_workspace_is_refused_inside_a_repository(tmp_path):
     with pytest.raises(PrivateWorkspaceRefused, match="inside a repository"):
         Workspace.create(repo / "data" / "mine")
     assert not (repo / "data").exists()
-    with pytest.raises(PrivateWorkspaceRefused, match="inside a repository"):
-        Workspace.create(ROOT / "private_workspace_never_made")
-    assert not (ROOT / "private_workspace_never_made").exists()
+    if (ROOT / ".git").exists():  # in a clone (or a worktree of one): the repository itself refuses
+        with pytest.raises(PrivateWorkspaceRefused, match="inside a repository"):
+            Workspace.create(ROOT / "private_workspace_never_made")
+        assert not (ROOT / "private_workspace_never_made").exists()
 
 
 def test_a_repository_made_around_a_workspace_later_closes_it(tmp_path):
