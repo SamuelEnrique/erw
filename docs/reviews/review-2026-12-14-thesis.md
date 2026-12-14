@@ -1,6 +1,6 @@
 # Thesis Builder, 14 December 2026: the niche fits the warehouse first (chain 905, window 2)
 
-Internal. For Samuel. Short bullets; each line says where the detail is. No report has cleared yet (this page is updated as each try is judged).
+Internal. For Samuel. Short bullets; each line says where the detail is. No report has cleared yet (this page is updated as each try is judged). Two niches closed after three tries each: battery storage in ERCOT and time to connect; the third, curtailment, is next.
 
 ## What changed
 
@@ -23,7 +23,9 @@ Internal. For Samuel. Short bullets; each line says where the detail is. No repo
 | 3 | Battery storage in ERCOT | `a5ea06` | 5 | 5 | DRRS written as open to storage since June: storage's part is NPRR1340, recommended by ERCOT's Board on 8 December 2026 and still before the PUCT; Jupiter's USD 536 million counted beside the USD 1.4 billion it is part of; trends 3 and 4 measured from January 2026, the storm month, and one measure split in two; Goshe called private after its sale to Energy Vault; Lydian's USD 689 million holds no ERCOT battery; investors "not disclosed" where the sources name them |
 | 4 | Time to connect new power plants to the grid (try 1) | `d3c9eb` (from `f622a6`) | 4 | 4 | Open questions empty; two transmission loans and a data-center company the scope put out; withdrawals by withdrawal date about half of Berkeley Lab's own 2025 figure; California's figures beside the nation's; the study-software companies (Enverus and Pearl Street, Tapestry, Nira) missing |
 | 5 | Time to connect (try 2) | `6799fa` (from `93ed5c`) | 5 | 5 | PJM's reopened queue (Cycle 1, April to August 2026) missing; the agreements series' early years (875 MW for the nation in 2015) are the requests whose agreement date the file records, not the nation's; co-located load events and two Policy items outside the scope; Enverus's sale to Blackstone not said |
-| 6 | Time to connect (try 3, the last) | `5e3d1d` (from `5b0781`) | | | (being read) |
+| 6 | Time to connect (try 3, the last) | `5e3d1d` (from `5b0781`) | 5 | 5 | Critical Loop (battery microgrids for industrial loads) half of Capital, outside the scope; one open question; PJM's Cycle 1 still missing (its own page carries the held grid's figure in its address, so the run cannot cite it); the Capital lead cites two transmission loans' pages and the Companies lead names transmission and wind owners whose rows were left out |
+
+Time to connect closed after three failures (5 and 5 at best). What improved: the nation's series in place of one grid's, the scope held on Capital and Policy, every trend Fact equal to its values, every event and company row the readers checked right. What still blocks it: the year's main queue event is PJM's, a grid held for a license, and its figures cannot be shown; the study-software firms are few and small.
 
 Storage closed after three failures (best 5 and 6, try 2). What improved over the three tries: Winter Storm Fern, DRRS's adoption, esVolta's facilities and the named lenders reached the report; every event reader b checked in try 3 was real and dated right. What still blocks it: a market rule that has several steps (a Board vote, then the PUCT, then a second rule for storage), and rounds that are parts of one another; no code rule reads either.
 
