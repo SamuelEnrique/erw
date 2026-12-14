@@ -1,0 +1,265 @@
+..................FFFFF................................................. [ 23%]
+........................................................................ [ 46%]
+........................................................................ [ 70%]
+........................................................................ [ 93%]
+...................                                                      [100%]
+================================== FAILURES ===================================
+___________ MarketRun.test_a_trend_is_drawn_only_with_a_real_series ___________
+
+self = <test_session169.MarketRun testMethod=test_a_trend_is_drawn_only_with_a_real_series>
+
+    def test_a_trend_is_drawn_only_with_a_real_series(self):
+>       _, report, _, state = self.run_it()
+                              ^^^^^^^^^^^^^
+
+tests\test_session169.py:392: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+tests\test_session169.py:336: in run_it
+    report, request, key, state = R.execute_market(r, "20261009T070000Z-test01", "Geothermal mapping and sensing", "", "US", lambda *_: None)
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+r = <test_session169.FakeR object at 0x0000023E41F78830>
+run_id = '20261009T070000Z-test01', niche = 'Geothermal mapping and sensing'
+stage = '', geography = 'US'
+log = <function MarketRun.run_it.<locals>.<lambda> at 0x0000023E41FED850>
+series_count = None, raw_dir = None, research_from = (), events_from = None
+
+    def execute_market(r, run_id, niche, stage, geography, log, series_count=None, raw_dir=None, research_from=(), events_from=None):
+        """The run since session 169. Returns (report, pitchbook_request, key, state). Chain 845: events_from names the
+        events store of the niche (events.py): its events, each read on a primary page, head the notes."""
+        log(f"run {run_id}: niche {niche!r}; stage {stage or 'any'}; geography {geography or 'any'}; the market research (no company search); "
+            f"writer {r.model}, small model {SMALL}; stop at USD {r.max_usd:.2f}")
+        sysm = (f"You research one niche for an investor's market report, for the Energy Research Warehouse (ERW). Niche: {niche}. "
+                f"Stage of interest: {stage or 'any'}. Geography: {geography or 'any, US first'}. Rules: state facts with their numbers "
+                "exactly as the source gives them, and cite them. Write \"not disclosed\" where a source does not give a figure. Never "
+                "invent a company, a number, a round or an investor. No one reads your reply before the report is built and no one can "
+                "answer a question: never ask one or wait for one. Where the series offered do not measure the niche, research the "
+                "niche as it is named and say which series, if any, bear on it.")
+        # chain 805: the series the warehouse holds nearest the niche, named to the research so that the five trends it
+        # looks for are ones a real series measures (the activity the niche serves or depends on), not market-report shares
+        cat = sr.catalog(TABLE_DIR or ip.OUT_DIR, log)
+        n_cat = len(cat)
+        cat = [e for e in cat if not HELD_SERIES.search(f"{e['id']} {e.get('title', '')}")]      # session 14500: no series of a held grid
+        cat = [e for e in cat if not NOT_SHOWN_SUBJECT.search(f"{e['id']} {e.get('title', '')}".replace("_", " "))]      # nor one about batteries or storage
+        log(f"  series catalog: {n_cat - len(cat)} series of grids held for a license are not offered")
+        # chain 905 (review-2026-12-11-thesis.md: twenty-seven tries failed the bar's line 2, no series of the niche's own
+        # question being held): the fit check, before any call is paid for. A niche with fewer than two current series that
+        # measure its own question is refused by name, with what the warehouse holds nearest (THESIS_FIT=off runs it anyway,
+        # the check logged)
+        fit = ft.check(niche, cat, dt.date.today(), TABLE_DIR or ip.OUT_DIR)
+        for ln_ in ft.lines(fit):
+            log("  " + ln_)
+        r.fit = fit
+        if not fit["ok"] and os.environ.get("THESIS_FIT", "on") != "off":
+>           raise Refused(fit["refusal"])
+E           erw_thesis_run.Refused: Thesis Builder does not write "Geothermal mapping and sensing": it is not among the niches whose own question is written down, and 0 current series of the warehouse share two of its words. Held nearest: nothing near it.
+
+warehouse\thesis\run.py:1746: Refused
+_____ MarketRun.test_no_company_is_searched_and_the_small_model_extracts ______
+
+self = <test_session169.MarketRun testMethod=test_no_company_is_searched_and_the_small_model_extracts>
+
+    def test_no_company_is_searched_and_the_small_model_extracts(self):
+>       r, report, request, state = self.run_it()
+                                    ^^^^^^^^^^^^^
+
+tests\test_session169.py:346: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+tests\test_session169.py:336: in run_it
+    report, request, key, state = R.execute_market(r, "20261009T070000Z-test01", "Geothermal mapping and sensing", "", "US", lambda *_: None)
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+r = <test_session169.FakeR object at 0x0000023E41CFCCD0>
+run_id = '20261009T070000Z-test01', niche = 'Geothermal mapping and sensing'
+stage = '', geography = 'US'
+log = <function MarketRun.run_it.<locals>.<lambda> at 0x0000023E42078040>
+series_count = None, raw_dir = None, research_from = (), events_from = None
+
+    def execute_market(r, run_id, niche, stage, geography, log, series_count=None, raw_dir=None, research_from=(), events_from=None):
+        """The run since session 169. Returns (report, pitchbook_request, key, state). Chain 845: events_from names the
+        events store of the niche (events.py): its events, each read on a primary page, head the notes."""
+        log(f"run {run_id}: niche {niche!r}; stage {stage or 'any'}; geography {geography or 'any'}; the market research (no company search); "
+            f"writer {r.model}, small model {SMALL}; stop at USD {r.max_usd:.2f}")
+        sysm = (f"You research one niche for an investor's market report, for the Energy Research Warehouse (ERW). Niche: {niche}. "
+                f"Stage of interest: {stage or 'any'}. Geography: {geography or 'any, US first'}. Rules: state facts with their numbers "
+                "exactly as the source gives them, and cite them. Write \"not disclosed\" where a source does not give a figure. Never "
+                "invent a company, a number, a round or an investor. No one reads your reply before the report is built and no one can "
+                "answer a question: never ask one or wait for one. Where the series offered do not measure the niche, research the "
+                "niche as it is named and say which series, if any, bear on it.")
+        # chain 805: the series the warehouse holds nearest the niche, named to the research so that the five trends it
+        # looks for are ones a real series measures (the activity the niche serves or depends on), not market-report shares
+        cat = sr.catalog(TABLE_DIR or ip.OUT_DIR, log)
+        n_cat = len(cat)
+        cat = [e for e in cat if not HELD_SERIES.search(f"{e['id']} {e.get('title', '')}")]      # session 14500: no series of a held grid
+        cat = [e for e in cat if not NOT_SHOWN_SUBJECT.search(f"{e['id']} {e.get('title', '')}".replace("_", " "))]      # nor one about batteries or storage
+        log(f"  series catalog: {n_cat - len(cat)} series of grids held for a license are not offered")
+        # chain 905 (review-2026-12-11-thesis.md: twenty-seven tries failed the bar's line 2, no series of the niche's own
+        # question being held): the fit check, before any call is paid for. A niche with fewer than two current series that
+        # measure its own question is refused by name, with what the warehouse holds nearest (THESIS_FIT=off runs it anyway,
+        # the check logged)
+        fit = ft.check(niche, cat, dt.date.today(), TABLE_DIR or ip.OUT_DIR)
+        for ln_ in ft.lines(fit):
+            log("  " + ln_)
+        r.fit = fit
+        if not fit["ok"] and os.environ.get("THESIS_FIT", "on") != "off":
+>           raise Refused(fit["refusal"])
+E           erw_thesis_run.Refused: Thesis Builder does not write "Geothermal mapping and sensing": it is not among the niches whose own question is written down, and 0 current series of the warehouse share two of its words. Held nearest: nothing near it.
+
+warehouse\thesis\run.py:1746: Refused
+______ MarketRun.test_the_literal_number_check_runs_on_the_written_text _______
+
+self = <test_session169.MarketRun testMethod=test_the_literal_number_check_runs_on_the_written_text>
+
+    def test_the_literal_number_check_runs_on_the_written_text(self):
+>       _, report, _, _ = self.run_it()
+                          ^^^^^^^^^^^^^
+
+tests\test_session169.py:407: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+tests\test_session169.py:336: in run_it
+    report, request, key, state = R.execute_market(r, "20261009T070000Z-test01", "Geothermal mapping and sensing", "", "US", lambda *_: None)
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+r = <test_session169.FakeR object at 0x0000023E41CFC410>
+run_id = '20261009T070000Z-test01', niche = 'Geothermal mapping and sensing'
+stage = '', geography = 'US'
+log = <function MarketRun.run_it.<locals>.<lambda> at 0x0000023E42078930>
+series_count = None, raw_dir = None, research_from = (), events_from = None
+
+    def execute_market(r, run_id, niche, stage, geography, log, series_count=None, raw_dir=None, research_from=(), events_from=None):
+        """The run since session 169. Returns (report, pitchbook_request, key, state). Chain 845: events_from names the
+        events store of the niche (events.py): its events, each read on a primary page, head the notes."""
+        log(f"run {run_id}: niche {niche!r}; stage {stage or 'any'}; geography {geography or 'any'}; the market research (no company search); "
+            f"writer {r.model}, small model {SMALL}; stop at USD {r.max_usd:.2f}")
+        sysm = (f"You research one niche for an investor's market report, for the Energy Research Warehouse (ERW). Niche: {niche}. "
+                f"Stage of interest: {stage or 'any'}. Geography: {geography or 'any, US first'}. Rules: state facts with their numbers "
+                "exactly as the source gives them, and cite them. Write \"not disclosed\" where a source does not give a figure. Never "
+                "invent a company, a number, a round or an investor. No one reads your reply before the report is built and no one can "
+                "answer a question: never ask one or wait for one. Where the series offered do not measure the niche, research the "
+                "niche as it is named and say which series, if any, bear on it.")
+        # chain 805: the series the warehouse holds nearest the niche, named to the research so that the five trends it
+        # looks for are ones a real series measures (the activity the niche serves or depends on), not market-report shares
+        cat = sr.catalog(TABLE_DIR or ip.OUT_DIR, log)
+        n_cat = len(cat)
+        cat = [e for e in cat if not HELD_SERIES.search(f"{e['id']} {e.get('title', '')}")]      # session 14500: no series of a held grid
+        cat = [e for e in cat if not NOT_SHOWN_SUBJECT.search(f"{e['id']} {e.get('title', '')}".replace("_", " "))]      # nor one about batteries or storage
+        log(f"  series catalog: {n_cat - len(cat)} series of grids held for a license are not offered")
+        # chain 905 (review-2026-12-11-thesis.md: twenty-seven tries failed the bar's line 2, no series of the niche's own
+        # question being held): the fit check, before any call is paid for. A niche with fewer than two current series that
+        # measure its own question is refused by name, with what the warehouse holds nearest (THESIS_FIT=off runs it anyway,
+        # the check logged)
+        fit = ft.check(niche, cat, dt.date.today(), TABLE_DIR or ip.OUT_DIR)
+        for ln_ in ft.lines(fit):
+            log("  " + ln_)
+        r.fit = fit
+        if not fit["ok"] and os.environ.get("THESIS_FIT", "on") != "off":
+>           raise Refused(fit["refusal"])
+E           erw_thesis_run.Refused: Thesis Builder does not write "Geothermal mapping and sensing": it is not among the niches whose own question is written down, and 0 current series of the warehouse share two of its words. Held nearest: nothing near it.
+
+warehouse\thesis\run.py:1746: Refused
+__ MarketRun.test_the_report_keeps_every_key_and_empties_the_connector_tabs ___
+
+self = <test_session169.MarketRun testMethod=test_the_report_keeps_every_key_and_empties_the_connector_tabs>
+
+    def test_the_report_keeps_every_key_and_empties_the_connector_tabs(self):
+>       _, report, _, _ = self.run_it()
+                          ^^^^^^^^^^^^^
+
+tests\test_session169.py:379: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+tests\test_session169.py:336: in run_it
+    report, request, key, state = R.execute_market(r, "20261009T070000Z-test01", "Geothermal mapping and sensing", "", "US", lambda *_: None)
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+r = <test_session169.FakeR object at 0x0000023E41FF1A70>
+run_id = '20261009T070000Z-test01', niche = 'Geothermal mapping and sensing'
+stage = '', geography = 'US'
+log = <function MarketRun.run_it.<locals>.<lambda> at 0x0000023E420794E0>
+series_count = None, raw_dir = None, research_from = (), events_from = None
+
+    def execute_market(r, run_id, niche, stage, geography, log, series_count=None, raw_dir=None, research_from=(), events_from=None):
+        """The run since session 169. Returns (report, pitchbook_request, key, state). Chain 845: events_from names the
+        events store of the niche (events.py): its events, each read on a primary page, head the notes."""
+        log(f"run {run_id}: niche {niche!r}; stage {stage or 'any'}; geography {geography or 'any'}; the market research (no company search); "
+            f"writer {r.model}, small model {SMALL}; stop at USD {r.max_usd:.2f}")
+        sysm = (f"You research one niche for an investor's market report, for the Energy Research Warehouse (ERW). Niche: {niche}. "
+                f"Stage of interest: {stage or 'any'}. Geography: {geography or 'any, US first'}. Rules: state facts with their numbers "
+                "exactly as the source gives them, and cite them. Write \"not disclosed\" where a source does not give a figure. Never "
+                "invent a company, a number, a round or an investor. No one reads your reply before the report is built and no one can "
+                "answer a question: never ask one or wait for one. Where the series offered do not measure the niche, research the "
+                "niche as it is named and say which series, if any, bear on it.")
+        # chain 805: the series the warehouse holds nearest the niche, named to the research so that the five trends it
+        # looks for are ones a real series measures (the activity the niche serves or depends on), not market-report shares
+        cat = sr.catalog(TABLE_DIR or ip.OUT_DIR, log)
+        n_cat = len(cat)
+        cat = [e for e in cat if not HELD_SERIES.search(f"{e['id']} {e.get('title', '')}")]      # session 14500: no series of a held grid
+        cat = [e for e in cat if not NOT_SHOWN_SUBJECT.search(f"{e['id']} {e.get('title', '')}".replace("_", " "))]      # nor one about batteries or storage
+        log(f"  series catalog: {n_cat - len(cat)} series of grids held for a license are not offered")
+        # chain 905 (review-2026-12-11-thesis.md: twenty-seven tries failed the bar's line 2, no series of the niche's own
+        # question being held): the fit check, before any call is paid for. A niche with fewer than two current series that
+        # measure its own question is refused by name, with what the warehouse holds nearest (THESIS_FIT=off runs it anyway,
+        # the check logged)
+        fit = ft.check(niche, cat, dt.date.today(), TABLE_DIR or ip.OUT_DIR)
+        for ln_ in ft.lines(fit):
+            log("  " + ln_)
+        r.fit = fit
+        if not fit["ok"] and os.environ.get("THESIS_FIT", "on") != "off":
+>           raise Refused(fit["refusal"])
+E           erw_thesis_run.Refused: Thesis Builder does not write "Geothermal mapping and sensing": it is not among the niches whose own question is written down, and 0 current series of the warehouse share two of its words. Held nearest: nothing near it.
+
+warehouse\thesis\run.py:1746: Refused
+____ MarketRun.test_the_stages_fit_the_run_and_one_stops_before_it_starts _____
+
+self = <test_session169.MarketRun testMethod=test_the_stages_fit_the_run_and_one_stops_before_it_starts>
+
+    def test_the_stages_fit_the_run_and_one_stops_before_it_starts(self):
+        self.assertLessEqual(sum(R.MARKET_USD[k] for k in R.MARKET_STAGES), R.RUN_USD)
+        r = FakeR(self.client, cap=0.20)      # session 14500: the market pass now reserves USD 0.30 (it was 0.45 under a cap of 0.30)
+        with self.assertRaises(R.tb.Budget):
+>           R.execute_market(r, "20261009T070000Z-test02", "Geothermal mapping and sensing", "", "", lambda *_: None)
+
+tests\test_session169.py:419: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+    def execute_market(r, run_id, niche, stage, geography, log, series_count=None, raw_dir=None, research_from=(), events_from=None):
+        """The run since session 169. Returns (report, pitchbook_request, key, state). Chain 845: events_from names the
+        events store of the niche (events.py): its events, each read on a primary page, head the notes."""
+        log(f"run {run_id}: niche {niche!r}; stage {stage or 'any'}; geography {geography or 'any'}; the market research (no company search); "
+            f"writer {r.model}, small model {SMALL}; stop at USD {r.max_usd:.2f}")
+        sysm = (f"You research one niche for an investor's market report, for the Energy Research Warehouse (ERW). Niche: {niche}. "
+                f"Stage of interest: {stage or 'any'}. Geography: {geography or 'any, US first'}. Rules: state facts with their numbers "
+                "exactly as the source gives them, and cite them. Write \"not disclosed\" where a source does not give a figure. Never "
+                "invent a company, a number, a round or an investor. No one reads your reply before the report is built and no one can "
+                "answer a question: never ask one or wait for one. Where the series offered do not measure the niche, research the "
+                "niche as it is named and say which series, if any, bear on it.")
+        # chain 805: the series the warehouse holds nearest the niche, named to the research so that the five trends it
+        # looks for are ones a real series measures (the activity the niche serves or depends on), not market-report shares
+        cat = sr.catalog(TABLE_DIR or ip.OUT_DIR, log)
+        n_cat = len(cat)
+        cat = [e for e in cat if not HELD_SERIES.search(f"{e['id']} {e.get('title', '')}")]      # session 14500: no series of a held grid
+        cat = [e for e in cat if not NOT_SHOWN_SUBJECT.search(f"{e['id']} {e.get('title', '')}".replace("_", " "))]      # nor one about batteries or storage
+        log(f"  series catalog: {n_cat - len(cat)} series of grids held for a license are not offered")
+        # chain 905 (review-2026-12-11-thesis.md: twenty-seven tries failed the bar's line 2, no series of the niche's own
+        # question being held): the fit check, before any call is paid for. A niche with fewer than two current series that
+        # measure its own question is refused by name, with what the warehouse holds nearest (THESIS_FIT=off runs it anyway,
+        # the check logged)
+        fit = ft.check(niche, cat, dt.date.today(), TABLE_DIR or ip.OUT_DIR)
+        for ln_ in ft.lines(fit):
+            log("  " + ln_)
+        r.fit = fit
+        if not fit["ok"] and os.environ.get("THESIS_FIT", "on") != "off":
+>           raise Refused(fit["refusal"])
+E           erw_thesis_run.Refused: Thesis Builder does not write "Geothermal mapping and sensing": it is not among the niches whose own question is written down, and 0 current series of the warehouse share two of its words. Held nearest: nothing near it.
+
+warehouse\thesis\run.py:1746: Refused
+=========================== short test summary info ===========================
+FAILED tests/test_session169.py::MarketRun::test_a_trend_is_drawn_only_with_a_real_series
+FAILED tests/test_session169.py::MarketRun::test_no_company_is_searched_and_the_small_model_extracts
+FAILED tests/test_session169.py::MarketRun::test_the_literal_number_check_runs_on_the_written_text
+FAILED tests/test_session169.py::MarketRun::test_the_report_keeps_every_key_and_empties_the_connector_tabs
+FAILED tests/test_session169.py::MarketRun::test_the_stages_fit_the_run_and_one_stops_before_it_starts
+5 failed, 302 passed in 11.05s
