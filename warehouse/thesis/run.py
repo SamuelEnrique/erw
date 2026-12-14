@@ -3434,6 +3434,21 @@ def lead_sources_of_rows(fact, rounds, log):
     return fact
 
 
+def financings_word(fact, rounds, log):
+    """Chain 905 (both readers of curtailment try 1: "Among the private rounds found are IPX Power's committed project
+    financing"): when every row is a financing (debt, a loan, a credit facility, project finance) and none a round of
+    equity, the lead says financings, not rounds."""
+    text = fact.get("text") if isinstance(fact, dict) else ""
+    if not text or not rounds or not re.search(r"\brounds\b", text):
+        return fact
+    kinds = [str(x.get("kind") or x.get("round") or "") for x in rounds]
+    if all(re.search(r"(?i)financ|loan|debt|credit facility", k) and not re.search(r"(?i)\bseries\b|\bseed\b|\bequity\b|\bventure\b", k) for k in kinds):
+        out = re.sub(r"\brounds\b", "financings", text)
+        log("    capital fact: every row is a financing, none a round of equity: 'rounds' written as 'financings'")
+        return dict(fact, text=out)
+    return fact
+
+
 def gone_from_lead(fact, players, log):
     """Chain 905 (both readers of time to connect try 3: the Companies lead named Grid United, Pattern Energy and AEP Texas,
     whose Capital rows the scope had left out): in the Companies lead, a company the scope or a rule left out, with no row
@@ -4098,6 +4113,15 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
     for p in [p for p in players if not_firm(p)]:
         log(f"    company {p['name']}: a grid operator or a government body, the market the companies work in, not a company of it; not a row")
     players = [p for p in players if not not_firm(p)]
+    # chain 905 (reader a of curtailment try 1: AES "as of 2023", from a blog of 2023, stood as listed on the NYSE a fortnight
+    # after its sale took it private): a company whose row the pages date two years or more before the run, with no
+    # round, says nothing of the last twelve months; it is not a row
+    year_ = dt.datetime.now(dt.timezone.utc).year
+    old_ = [p for p in players if re.match(r"(?:19|20)\d\d", str(p.get("as_of") or "")) and int(str(p["as_of"])[:4]) <= year_ - 2
+            and not re.search(r"\d", str(p.get("latest_round") or ""))]
+    for p in old_:
+        log(f"    company {p['name']}: its row is as of {p['as_of']}, two years or more before the run, with no round; not a row")
+    players = [p for p in players if p not in old_]
     inc_ids = sorted({i for p in players for i in p["sources"]})
     risks = []
     for x in m2["risks"]["risks"]:
@@ -4601,7 +4625,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
     report = {"version": REPORT_VERSION, "niche": niche, "stage": stage, "geography": geography, "built": ip.utc_iso(dt.datetime.now(dt.timezone.utc)),
               "sources": [], "scope": scope, "trends": trends,
               "landscape": {"fact": {"text": "", "sources": []}, "rule": "", "companies": []}, "funnel": {"stages": [], "companies": []}, "pipeline": {"companies": []},
-              "capital": {"fact": lead_sources_of_rows(capital_lead(gone_named(no_rows_talk(found_not_largest(largest_checked(F(T(w.get("capital", "") or cap["fact"], cap_ids or cap["fact_sources"], "capital fact")), rounds, changed, log), log), log), log, rounds), rounds, log), rounds, log), "rounds": rounds},
+              "capital": {"fact": financings_word(lead_sources_of_rows(capital_lead(gone_named(no_rows_talk(found_not_largest(largest_checked(F(T(w.get("capital", "") or cap["fact"], cap_ids or cap["fact_sources"], "capital fact")), rounds, changed, log), log), log), log, rounds), rounds, log), rounds, log), rounds, log), "rounds": rounds},
               "incumbents": {"fact": gone_from_lead(named_have_rows(F(T(w.get("incumbents", "") or m2["incumbents"]["fact"], inc_ids or m2["incumbents"]["fact_sources"], "incumbents fact")), players, log), players, log), "players": players},
               "risks": risks, "policy": policy, "timing": timing, "open_questions": questions,
               "connector_tabs": {"note": CONNECTOR_NOTE, "columns": CONNECTOR_TABS}}
