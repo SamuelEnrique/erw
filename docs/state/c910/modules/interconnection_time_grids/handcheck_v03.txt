@@ -1,0 +1,13 @@
+card answers: How long did solar projects that reached operation in 2021 to 2025 take from interconnection request to operation in ERCOT against CAISO? (no year was named: the five latest years of operation in the file)
+grids ['ERCOT', 'CAISO'] | fuel Solar | years of operation 2021 to 2025
+projects whose months differ from their own two dates by more than the table's rounding: 0
+ercot_projects: by hand 88.000000 | card 88.000000 | MATCH
+ercot_median_months: by hand 54.700000 | card 54.700000 | MATCH
+ercot_p25_months: by hand 46.250000 | card 46.250000 | MATCH
+ercot_p75_months: by hand 64.450000 | card 64.450000 | MATCH
+caiso_projects: by hand 10.000000 | card 10.000000 | MATCH
+caiso_median_months: by hand 95.550000 | card 95.550000 | MATCH
+caiso_p25_months: by hand 75.250000 | card 75.250000 | MATCH
+caiso_p75_months: by hand 112.875000 | card 112.875000 | MATCH
+medians_apart_months: by hand 40.850000 | card 40.850000 | MATCH
+ALL MATCH

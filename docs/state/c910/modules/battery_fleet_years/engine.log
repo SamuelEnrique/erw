@@ -1,0 +1,57 @@
+--- wording 1: How many MW of battery storage were operating in the United States at the end of each of the last five years?
+research: battery_fleet_years picked (its words: batter, mw, end of each)
+research: the Python file printed 14 numbers, all matched; Stata not run here (no Stata on this machine)
+--- wording 2: At each of the past five year ends, how much battery storage capacity was operating in the US, in MW?
+research: battery_fleet_years picked (its words: batter, mw, end of each)
+research: the Python file printed 14 numbers, all matched; Stata not run here (no Stata on this machine)
+--- wording 3: Year by year, how many megawatts of batteries were in operation across the United States at the end of the last 5 years?
+research: battery_fleet_years picked (its words: batter, mw, end of each)
+research: the Python file printed 14 numbers, all matched; Stata not run here (no Stata on this machine)
+--- refusals 1: How many MW of battery storage were operating in New York at the end of each of the last five years?
+research: not answered (held: ['NYISO'])
+--- refusals 2: How many MW of battery storage were operating in MISO at the end of each of the last five years?
+research: not answered (held: ['MISO'])
+--- refusals 3: How many MW of battery storage were operating in PJM at the end of each of the last five years?
+research: not answered (none: ["PJM's prices and queues are not in the tables the ERW answers from"])
+--- refusals 4: How many MW of battery storage were operating in Texas at the end of each of the last five years?
+research: not answered (place: ["How many MW of battery storage were operating in the United States (or in ERCOT's, CAISO's or SPP's balancing area) at the end of each of the last five years?", 'texas'])
+--- refusals 5: How many MW of battery storage were operating in Arizona at the end of each of the last five years?
+research: not answered (place: ["How many MW of battery storage were operating in the United States (or in ERCOT's, CAISO's or SPP's balancing area) at the end of each of the last five years?", 'arizona'])
+--- refusals 6: How many MW of battery storage were operating in the United States at the end of each year from 2012 to 2016?
+research: battery_fleet_years picked (its words: batter, mw, end of each)
+research: battery_fleet_years not answered (the Decembers of 2012, 2013, 2014 are not held for the United States, so those year-ends are not given; the table holds the year-ends of 2015 to 2025, and its latest month is October 2026)
+--- refusals 7: How many MW of battery storage were operating in the United States at the end of each year from 2024 to 2026?
+research: battery_fleet_years picked (its words: batter, mw, end of each)
+research: battery_fleet_years not answered (December 2026 is not held for the United States, so that year-end is not given; the table holds the year-ends of 2015 to 2025, and its latest month is October 2026)
+--- refusals 8: How many MWh of battery storage were operating in the United States at the end of each of the last five years?
+research: battery_fleet_years picked (its words: batter, mw, end of each)
+research: battery_fleet_years not answered (this answer gives nameplate MW at each year's end; the MWh at each year's end is in storage_buildout_monthly (battery_operating_mwh) but is not given here)
+--- refusals 9: How many MW of battery storage were added in the United States in each of the last five years?
+research: battery_fleet_years picked (its words: batter, mw, end of each)
+research: battery_fleet_years not answered (this answer gives the MW operating at each year's end, not what was added or retired in a year; the change between two year-ends is net of retirements)
+--- refusals 10: How many MW of battery storage were operating in each state at the end of each of the last five years?
+research: battery_fleet_years picked (its words: batter, mw, end of each)
+research: battery_fleet_years not answered (the storage build-out table holds the United States and grids' balancing areas, not states; the MW operating in a state is held for EIA-860M's latest month only)
+--- refusals 11: How many MW of battery storage were operating in the United States at the end of each of the last twenty years?
+research: battery_fleet_years picked (its words: batter, mw, end of each)
+research: battery_fleet_years not answered ("the last twenty years" is not a count of years this answer reads; it reads a number from two to twelve, or years named)
+--- refusals 12: How many MW of battery storage will be operating in the United States at the end of each year to 2030?
+research: not answered (none: ['the ERW answers from what was published, not forecasts'])
+--- refusals 13: How much battery storage capacity was operating in the United States at the end of 2025?
+research: battery_capacity picked (its words: batter, mw)
+research: battery_capacity not answered (the MW operating at a time in 2025 is not held (this table is EIA-860M's latest month only); the batteries that began operating in a year are)
+--- refusals 14: How many MW of battery storage were operating in Texas in the latest month held?
+research: battery_capacity picked (its words: batter, mw)
+research: the Python file printed 3 numbers, all matched; Stata not run here (no Stata on this machine)
+--- also 1: How many MW of battery storage were operating in ERCOT at the end of each of the last five years?
+research: battery_fleet_years picked (its words: batter, mw, end of each)
+research: the Python file printed 14 numbers, all matched; Stata not run here (no Stata on this machine)
+--- also 2: How many MW of battery storage were operating in CAISO at the end of each year since 2020?
+research: battery_fleet_years picked (its words: batter, mw, end of each)
+research: the Python file printed 15 numbers, all matched; Stata not run here (no Stata on this machine)
+--- also 3: How many MW of battery storage were operating in SPP at the end of each of the last three years?
+research: battery_fleet_years picked (its words: batter, mw, end of each)
+research: the Python file printed 12 numbers, all matched; Stata not run here (no Stata on this machine)
+--- also 4: How many MW of battery storage were operating in the United States at the end of each year from 2015 to 2019?
+research: battery_fleet_years picked (its words: batter, mw, end of each)
+research: the Python file printed 12 numbers, all matched; Stata not run here (no Stata on this machine)

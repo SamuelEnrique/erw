@@ -31,7 +31,16 @@ NOT_HELD = {"pjm": "PJM's prices and queues are not in the tables the ERW answer
             "net income": "no company's accounts or share prices are held", "ebitda": "no company's accounts or share prices are held",
             "earnings per share": "no company's accounts or share prices are held", "share price": "no company's accounts or share prices are held",
             "stock price": "no company's accounts or share prices are held", "market cap*": "no company's accounts or share prices are held",
-            "dividend*": "no company's accounts or share prices are held"}
+            "dividend*": "no company's accounts or share prices are held",
+            # chain 910 (14 December 2026, the thirty's b07, i04 and i05): three refusals that named nothing. Northern Virginia is a
+            # place a large-load buyer types for PJM; the deal tracker and the data center tracker rest on news outlets' text and are
+            # "license needed" in license_status.csv (energy_deals, deal_counterparties, datacenter_projects, datacenter_facilities)
+            "northern virginia": "Northern Virginia is in PJM, whose prices are not held", "loudoun": "Loudoun County is in PJM, whose prices are not held",
+            "ashburn": "Ashburn is in PJM, whose prices are not held", "dominion": "Dominion's zone is in PJM, whose prices are not held",
+            "energy deals": "the deal tracker rests on news outlets' text and is held until they permit it (license needed); no figure of it is shown",
+            "deal tracker": "the deal tracker rests on news outlets' text and is held until they permit it (license needed); no figure of it is shown",
+            "tracker": "the ERW's trackers of deals and data center projects rest on news outlets' text and are held until they permit it (license needed); "
+                       "no figure of them is shown"}
 
 # a place a module may not cover: the states, some cities and the grids
 PLACES_NAMED = ALL_STATES | {"houston", "dallas", "austin", "san antonio", "los angeles", "san francisco", "san diego", "phoenix", "atlanta",
