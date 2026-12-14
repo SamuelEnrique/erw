@@ -79,8 +79,10 @@ def test_inside_a_seal_no_other_program_is_started(tmp_path):
             subprocess.run([sys.executable, "-c", "print(1)"])
         with pytest.raises(PrivateRunLeak, match="start another program"):
             os.system("echo 1")
-        with pytest.raises(PrivateRunLeak, match="start another program"):
-            multiprocessing.Process(target=int).start()   # CreateProcess on Windows, a fork or a spawn elsewhere
+        # the start method differs by system: CreateProcess on Windows, a fork on Linux, and where a fork server
+        # is the default its listening socket is stopped first, as a reach for the network
+        with pytest.raises(PrivateRunLeak, match="start another program|reach the network"):
+            multiprocessing.Process(target=int).start()
     assert subprocess.run([sys.executable, "-c", "print(1)"], capture_output=True).returncode == 0
 
 
