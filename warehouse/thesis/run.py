@@ -1744,7 +1744,10 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
     r.fit = fit
     if not fit["ok"] and os.environ.get("THESIS_FIT", "on") != "off":
         raise Refused(fit["refusal"])
-    own_ids_ = [f["id"] for f in fit["fits"]] if fit["how"] == "listed" else []
+    # chain 905 (run 986cdd drew 2 of 4 trends: battery MW and MWh, one measure, and a third chart of one table): the series
+    # a run can draw come first, and each is marked with its measure
+    own_ids_ = [f["id"] for f in fit["drawable"] + fit["fits"]] if fit["how"] == "listed" else []
+    measure_of = {f["id"]: f.get("measure") or "" for f in fit["fits"]} if fit["how"] == "listed" else {}
     own_first = [next(e for e in cat if e["id"] == i) for i in dict.fromkeys(own_ids_) if any(e["id"] == i for e in cat)]
     # session 14500: the words a series about this niche would carry, from one small call. The niche's own words find
     # "transmission" for grid-enhancing technologies and miss the curtailment and queue series that measure what it
@@ -1765,9 +1768,11 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
     table_lines = "\n".join(f"{n}: {table_about(n, full=True)}" for n in held)
     mine_ = {e["id"] for e in own_first}
     near_lines = "\n".join(f"[W{i}] {e['title']} ({e.get('table') or e['source']}, {e.get('unit') or 'unit not stated'}, {e.get('span') or e['freq']})"
-                           + (" (the niche's own series)" if e["id"] in mine_ else "") for i, e in enumerate(near, 1))
+                           + ((f" (the niche's own series: {measure_of[e['id']]})" if measure_of.get(e["id"]) else " (the niche's own series)")
+                              if e["id"] in mine_ else "") for i, e in enumerate(near, 1))
     own_rule = (f"The series marked \"the niche's own series\" measure this niche's own question ({fit['question']}): write the trends on "
-                "them, one trend a series and each on a different measure, before any other series; a trend is written on an unmarked "
+                "them, one trend a series and each on a different measure (the words after \"the niche's own series:\"; two series of one "
+                "measure are one measure, and the second is not drawn), before any other series; a trend is written on an unmarked "
                 "series only when every marked one has a trend. At most two trends are drawn from one table (the name in brackets after "
                 "each series): a third trend on the same table is not drawn, so choose the marked series of the other tables before a "
                 "third of one table. " if own_first else "")
