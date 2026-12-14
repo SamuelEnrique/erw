@@ -2796,6 +2796,11 @@ def title_direction(title, s, log=None, where=""):
     ago = f"{int(ago[:4]) - 1}{ago[4:]}" if ago[:4].isdigit() else ""
     prev = next((p for p in pts if str(p[0]) == ago), pts[-2])
     annual_ = str(s.get("freq", "")).lower() in ("p1y", "annual", "a", "yearly")
+    # chain 905 (both readers of storage try 1: "rose in August 2026" over a Fact of a 57% fall since January): a monthly
+    # series with no value a year before its latest is read from its first value, and a title written again says so
+    from_first = (str(s.get("freq", "")).lower() in ("p1m", "monthly", "m") and not any(str(p[0]) == ago for p in pts))
+    if from_first:
+        prev = pts[0]
     if not annual_ and re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(last[0])[:10]) and str(last[0])[8:10] != "01":
         # chain 825 (a reader of run fec0ae: "the title says approvals fell; the series rose 30% over the year"): a series
         # of reports' days is read over the year to its latest report, against the report a year or more before (else
@@ -2814,6 +2819,12 @@ def title_direction(title, s, log=None, where=""):
     other = re.search(r"\bthan (?:in |the |those (?:in|of) )?([A-Z][A-Za-z]{3,})", title)
     if not reach and other and other.group(1).lower() not in clean(s.get("title", "")).lower():
         reach = other
+    # chain 905 (both readers of storage try 1: "Ancillary services make up a smaller share of battery revenue" over the
+    # level of ancillary revenue per MW): a share or a proportion is claimed only over a series that is one
+    share = re.search(r"\b(?:share|proportion|percentage|fraction|portion) of\b|\bshare\b", title, re.I)
+    if (not reach and share and str(s.get("unit") or "").lower() not in ("percent", "ratio", "%", "share")
+            and not re.search(r"share|percent|proportion", clean(s.get("title", "")), re.I)):
+        reach = share
     # datacenter run 41dc6a: "Approved large loads in ERCOT draw less than their approvals" over a series of the loads'
     # peaks alone: a comparison with a second quantity of the same things (their approvals, its capacity, its target) is
     # one a single series cannot show
@@ -2850,6 +2861,9 @@ def title_direction(title, s, log=None, where=""):
             else day_words(str(last[0])[:10]).split(" ", 1)[-1] if monthly and re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(last[0])[:10]) else str(last[0]))
     if on_day:      # chain 825 (run 53088e: "fell in 19 June 2026"): a report's day is "in the report of", against the one before
         new = f"{what[:1].upper() + what[1:]} {verb} in the report of {year}" if what else title
+    elif from_first and re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(pts[0][0])[:10]):      # chain 905: read from the series' first month
+        new = (f"{what[:1].upper() + what[1:]} {verb} from {day_words(str(pts[0][0])[:10]).split(' ', 1)[-1]} to {year}"
+               if what else title)
     elif long_flat and annual:
         new = f"{what[:1].upper() + what[1:]} did not change from {str(run_from[0])[:4]} to {year}" if what else title
     else:
