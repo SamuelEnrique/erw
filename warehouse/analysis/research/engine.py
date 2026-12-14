@@ -48,7 +48,9 @@ MODULES = [m for m in ("q_premium_batteries", "q_battery_half_revenue", "q_curta
                                    # chain 910 (14 December 2026): the thirty decision questions (thirty_c910.json); a name with no file is skipped
                                    "q_flat_load_dollars_tons", "q_battery_month_revenue", "q_ercot_as_price_year", "q_queue_outcomes",
                                    "q_caiso_curtailment_hours", "q_battery_fleet_years", "q_battery_spread_hubs", "q_spot_price_years",
-                                   "q_premium_years_count", "q_interconnection_time_grids")
+                                   "q_premium_years_count", "q_interconnection_time_grids",
+                                   # chain 910 (session 23015): the thirty's i03, a queue's MW by fuel as shares
+                                   "q_queue_fuel_shares")
            if os.path.exists(os.path.join(HERE, m + ".py"))]
 import engine_places as ep  # noqa: E402
 # grids whose prices or queues the ERW holds only under a license it does not have (license_status: NYISO, ISO-NE, MISO),

@@ -59,6 +59,12 @@ def read_question(question):
     fuels = [f for f, words in ASKED_FUEL.items() if any(w in q for w in words)]
     if len(fuels) > 1:
         raise NoData("the question names more than one fuel; this answer reads one, or all")
+    # chain 910 (session 23015): "what share of the MW withdrawn from CAISO's queue was solar" asks what part of what left is one
+    # fuel; it was given, of the solar projects that left, the share that withdrew. The fuel as what the share is is refused
+    is_fuel = re.search(r" (?:is|was|are|were|came from|comes from|made up of) (?:in )?(?:the )?(batter\w*|storage|solar|wind|natural gas|gas|nuclear) ", q)
+    if is_fuel:
+        raise NoData(f"the question asks what share of what left a queue is {is_fuel.group(1)}; this answer gives, of one fuel's projects that left "
+                     "(or of all), the share that reached operation and the share that withdrew, not one fuel's part of what left")
     years = sorted(set(re.findall(r"\b((?:19|20)\d\d)\b", q)))
     if len(years) > 1:
         raise NoData("the question names more than one year; this answer reads the projects of every year of entry, or of one")

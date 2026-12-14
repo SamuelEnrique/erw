@@ -163,12 +163,14 @@ class Split(unittest.TestCase):
         with self.assertRaises(q_queue_mw.NoData):
             q_queue_mw.SIDE_NUMBER("How many solar projects, and how many MW, are active in ERCOT's interconnection queue?", que, {})
 
-    def test_retail_power_refuses_a_span_of_months_by_name(self):
-        """The thirty's b04: "over the last twelve months" was given the latest month alone; it is refused, for one state or three."""
+    def test_retail_power_does_not_give_the_latest_month_to_a_span_of_months(self):
+        """The thirty's b04: "over the last twelve months" was given the latest month alone. Session 23014 refused it by name;
+        session 23016 reads it (tests/test_session23016_research_retail_months_back.py). Here: it is a span of twelve, never
+        the one month, and a span beside a year is still refused."""
+        self.assertEqual(q_retail_power.months_back("What did industrial customers pay per kWh for electricity in Texas over the last twelve months?"), 12)
         with self.assertRaises(q_retail_power.NoData) as e:
-            q_retail_power.read_question("What did industrial customers pay per kWh for electricity in Texas over the last twelve months?")
-        self.assertIn("the last twelve months", str(e.exception))
-        self.assertIn("not a span of months ending now", str(e.exception))
+            q_retail_power.read_question("What did industrial customers pay per kWh for electricity in Texas over the last twelve months of 2024?")
+        self.assertIn("a span of months ending now and a year", str(e.exception))
         for q in ("What did industrial customers pay per kWh for electricity in Texas in 2025?",
                   "What did residential customers in Ohio pay for electricity in the latest month?",
                   "What did electricity cost residential customers in California in September 2026?"):
