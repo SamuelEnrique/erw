@@ -176,6 +176,9 @@ worktree `erw-w2-c906`.
 - 23:14 Part D (`thesis-ready` head): each ready niche's chart values in one long table, `series_values.csv` (chart,
   series id, title, unit, period, value), checked equal to every `chart_N.csv`. `runs/c906/repro_charts.py` is now on
   the branch, and the index README names it.
+- 23:16 The three rows' branches combine cleanly (`git merge-tree`, no checkout): C906-1 is inside C906-2, and
+  C906-3 merges with either. The thesis branch at `2bfb41bdb`: 166 files against main, none frozen, none under `site/`.
+  The whole suite on it started at 23:15 (`runs/c906/full_suite_d.out`).
 
 ## To finish
 
