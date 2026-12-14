@@ -4,6 +4,11 @@ Short bullets, newest first. Times UTC. Model spend: USD 0. Progress, one line a
 
 ## Newest first
 
+- **12:26 Part E: Ontario's load proposals followed through 15 dated copies (Canada, internal).** The IESO's Application
+  Status list, 2019 to 2026: 248 load proposals followed. Assessment complete: 92 measured, at least 0.47 and at most
+  2.15 years (the medians of each side); 53 still waiting, from 0.16 to 7.95 years. **One rule differs from the
+  waits note, for your read:** the file carries no date, so a copy is dated by its Archive capture, and what is measured
+  is the time until the list showed a stage. Method row AF11 waits for the freeze to end.
 - **12:24 Part A: California's requests added** (impact_pathway.md, section 2, [E4]). The California Energy
   Commission's August 2026 deck: utilities in CAISO reported 23,278 MW of data-center capacity requests in December 2025
   (5,086 signed, 9,587 active applications, 8,604 inquiries). Two dated totals, not a series.

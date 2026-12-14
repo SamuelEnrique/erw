@@ -103,3 +103,48 @@ connected, or how long any waited, so no wait is measured from it: it bounds not
 how fast the queue grew: from 299 requests (31 March 2024) to 795 (30 September 2026), and data-center gigawatts from
 156 (31 March 2025) to about 293 (30 September 2026). (For the method note, row AF10: the same rule as ERCOT's
 documents, in the same section.)
+
+## Ontario (Canada): load proposals followed through the IESO's Application Status list (session 21016)
+
+**Canada, not the United States**, as Alberta's section of the waits note is. Internal:
+`warehouse/output/analysis_internal/ieso_load_waits.csv` on the data machine, 364 rows (one a proposal and stage).
+Script `runs/c900/ieso_waits.py` (its docstring is the method in full), output `runs/c900/ieso_read.out`.
+
+- **The list.** The IESO's Application Status page, in its words: "This list provides the status of all connection
+  proposals (transmission, load, generation and ancillary services) that have submitted a connection application
+  package and executed the required agreement." The table is drawn from one file,
+  `https://www.ieso.ca/-/media/files/IESO/files/applicationstatusdata.json`: 2,100 proposals on 14 December 2026, each
+  with the IESO's identifier (`CaaId`), the year it prints before the number (`CaaIdAndDate`, "2026-930"), a type, a
+  size, a proposed in-service quarter, a status (`SiaStatus`) and a Committed flag.
+- **Read first.** ieso.ca's robots file (12:19 UTC: nothing under `/-/media/` or the page disallowed; no agent named);
+  the IESO's terms are on the license record (read 1880: "may be public", each reproduction carrying the IESO's
+  copyright notice; the table's header carries it). web.archive.org's robots file answers 404; the Archive's terms were
+  saved by session 155. Requests: 4 to the IESO (robots, the page, the file, a header read of one capture), 3 Archive
+  listings and 15 Archive copies, one of which answered 302 (21 February 2024) and was left.
+- **The copies.** 15: 20 February 2019 to 14 December 2026, one a year to 2023, then two to five a year. Every copy has
+  the same twelve fields.
+- **The one rule that differs from the waits note.** The note dates a copy by its publisher. This file carries no date
+  (no Last-Modified, today or in the Archive's saved headers), and the page's "Last Updated" line has no capture beside
+  the copies of 2019 to 2023. So a copy is dated by its capture, and what is measured is **the time until the list
+  showed a stage**: a stage first shown by a copy and not by the one before was published after the earlier copy's last
+  capture and by the later copy's first capture. The start is the year the IESO prints, 1 January to 31 December (no
+  later than the first copy holding the proposal). Ranges, never midpoints; labels as the note's.
+- **Load proposals.** Type, in every copy, one of "Load", "Additional Load", "New load facility", "Increase load"
+  ("Load Transfer", 5 proposals, not taken). 258 seen; 248 followed; 8 in one copy only; 2 whose type changed between
+  copies.
+
+| Stage (the list's words) | Proposals | Range, median of each side |
+|---|---|---|
+| Assessment "Complete", measured | 92 | at least 0.47 years, at most 2.15 years |
+| "Complete" already in the first copy holding it | 79 | (an upper bound each) |
+| Still "Active" or "On-Hold" on 14 December 2026 | 53 | waited at least 0.16 to 7.95 years |
+| "Committed" = Yes, measured | 69 | at least 1.17 years, at most 2.67 years |
+| The Committed flag cleared after a Yes, measured | 36 | at least 2.63 years, at most 4.12 years |
+| "Withdrawn", measured | 24 | at least 1.64 years, at most 2.79 years |
+
+- **What it is not.** The ranges are wide: the start is a year, and the early copies are a year apart. The cleared
+  Committed flag is a change in the list, not a reading of what it means: the page today does not say. The status
+  words are kept as written ("Part 1 SIA Comp", "Unspecified", "Cancelled", and one "Actice" in August 2026). No
+  proposal left the list in any copy.
+- **For the method note** (after the freeze, row AF11): a section "Ontario (Canada)" with these lines and the rule that
+  differs.
