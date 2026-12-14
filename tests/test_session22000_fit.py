@@ -350,6 +350,13 @@ class NicheTwo(unittest.TestCase):
         self.assertFalse(self.run.scope_out(item, "FERC approved PJM's expedited interconnection track for new generators", own))
         self.assertTrue(self.run.scope_out("Large-load (datacenter) interconnection rules", "PUCT approves a process for data centers and large power users"))
 
+    def test_a_capital_row_under_the_out_lines_head_word(self):
+        item = "Transmission planning and permitting as a separate activity"
+        self.assertTrue(self.run.head_out(item, "AEP Texas Loan to fund nearly 100 transmission projects"))
+        self.assertFalse(self.run.head_out(item, "Piq Energy Seed"))
+        self.assertFalse(self.run.head_out("Battery storage in CAISO and other grids", "Spearmint Energy battery project financing",
+                                           self.run.scope_words("Grid-scale battery energy storage in ERCOT")))
+
     def test_a_capital_sentence_about_the_rows_is_not_written(self):
         out = self.run.no_rows_talk({"text": "The rows hold no public money. Among the private rounds found are a seed round."}, lambda *_: None)
         self.assertEqual(out["text"], "Among the private rounds found are a seed round.")

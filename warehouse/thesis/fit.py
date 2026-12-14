@@ -115,10 +115,12 @@ NICHES = [
      "names": ["time to connect new power plants", "time to connect new power plants to the grid", "generator interconnection delays",
                "interconnection queue delays", "generator interconnection", "time to interconnect"],
      "question": "How long does a new power plant wait from its interconnection request to operation, and how much capacity enters and leaves the wait?",
-     "own": [own("interconnection_durations_summary", r"lbnl_durations:(us|ercot|caiso|west|southeast)", r"median_months", "median months to operation", "median months from interconnection request to operation, by the year projects began operating (Berkeley Lab)"),
-             own("interconnection_queue_summary", r"queue:(us|ercot|caiso):all", r"mw_entered", "MW entering the queue", "MW of requests entering the interconnection queues in the year"),
-             own("interconnection_agreements_by_grid", r"interconnection_agreements:(us|ercot|caiso|west)", r"mw_signed_in_year", "MW of agreements signed", "MW of interconnection agreements signed in the year"),
-             own("lbnl_interconnection_queue", r"lbnl_withdrawn:US", r"withdrawn_mw", "US MW withdrawn", "MW withdrawn from US queues in the year")],
+     # chain 905 (both readers of time to connect try 1): the nation's series, not one grid's (California's median of 110
+     # months stood beside the nation's 61 unnamed); and not Berkeley Lab's withdrawals by withdrawal date, which count
+     # only the requests that carry one (429 GW in 2025, where Berkeley Lab's report says more than 750)
+     "own": [own("interconnection_durations_summary", r"lbnl_durations:us", r"median_months", "median months to operation", "median months from interconnection request to operation, US, by the year projects began operating (Berkeley Lab)"),
+             own("interconnection_queue_summary", r"queue:us:all", r"mw_entered", "MW entering the queue", "MW of requests entering US interconnection queues in the year"),
+             own("interconnection_agreements_by_grid", r"interconnection_agreements:us", r"mw_signed_in_year", "MW of agreements signed", "MW of interconnection agreements signed in the year, US")],
      "near": []},
     {"key": "large_load_waits", "name": "Large-load waits for power, where they are measured",
      "names": ["large-load waits where they are measured", "large load waits", "large-load waits for power", "large-load waits for power, where they are measured",

@@ -2526,6 +2526,15 @@ def scope_out(item, text, own=frozenset()):
     return len(hit) >= 2 or bool(hit & {"datacenter", "largeload"})
 
 
+def head_out(item, text, own=frozenset()):
+    """Chain 905: the out line's head word (its first word of six letters or more that only qualifies nothing and is not
+    the niche's own: "Transmission" of "Transmission planning and permitting") in a text."""
+    m = next((w for w in re.findall(r"[A-Za-z]{6,}", clean(item)) if w.lower() not in _QUALIFIERS), None)
+    w = m.lower().rstrip("s") if m else ""
+    return bool(w) and w not in set(own) and w not in {"interconnection", "connection", "project", "company", "companies"} \
+        and bool(re.search(rf"\b{re.escape(w)}", clean(text), re.I))
+
+
 _SCALE = {"mw": {"kw": 1e-3, "mw": 1.0, "gw": 1e3}, "mwh": {"kwh": 1e-3, "mwh": 1.0, "gwh": 1e3, "twh": 1e6}}
 
 
@@ -4050,6 +4059,18 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             log(f"    open question: its explanation was cut whole; left out: {ask_[:100]!r}")
             continue
         questions.append({"question": ask_, "why": why})
+    # chain 905 (reader b of time to connect try 1: "Open questions:" stood empty, every reason cut by the checks): with
+    # fewer than two left, a risk's Not known that is already a question (How, What, Which, When, Will ...) is one, its
+    # reason the risk's own checked line, on the risk's sources
+    for x in risks:
+        if len(questions) >= 2:
+            break
+        nk = (x.get("not_known") or "").strip()
+        if not re.match(r"(?:How|What|Which|When|Who|Will|Would|Does|Do|Is|Are|Can)\b", nk) or any(nk.rstrip(".?") in q["question"] for q in questions):
+            continue
+        ask_ = nk.rstrip(". ") + ("" if nk.endswith("?") else "?")
+        questions.append({"question": ask_, "why": {"text": x["how"], "sources": x["sources"]}})
+        log(f"    open question: fewer than two stood; a risk's Not known is one: {ask_[:100]!r}")
     # session 14500: the sentence above the actions is the one written from the notes; the pick's own sentence restated
     # the niche ("... niche encompasses regulatory approvals ...") and is no longer asked for
     policy = {"fact": clean(m1.get("policy_fact", "")), "actions": []}
@@ -4826,7 +4847,25 @@ def stage_keeps_company(r, sc, players, out_c, log):
 def _scope_kept(r, sc, players, rounds, changed, out_c, out_e, log):
     """The scope check's answers, less what the scope's own lines and the stage overrule, applied."""
     out_c = stage_keeps_company(r, sc, players, out_c, log)
-    return _scope_apply(players, rounds, changed, out_c, stage_keeps(r, changed, out_e, log, players, out_c), log)
+    # chain 905 (both readers of time to connect try 1: GridCARE, whose platform helps data centers reach power, stood
+    # among the companies of a report whose scope put large loads out, and two transmission loans led Capital in a report
+    # whose scope put transmission out): what the model's check let stand, the scope's own words leave out, a company by
+    # two of an out line's words or one two-word name, a Capital row by the line's head word as well
+    own_ = scope_words(f"{sc.get('definition', '')} " + " ".join(str(x.get("item", "")) for x in sc.get("in_scope") or []))
+    for n, p in enumerate(players, 1):
+        line_ = next((x["item"] for x in sc.get("out_of_scope") or [] if scope_out(x.get("item", ""), f"{p.get('kind') or ''} {p.get('role') or p.get('metric') or ''} {p['value'] if isinstance(p.get('value'), str) else ''}", own_)), None)
+        if n not in out_c and line_:
+            out_c[n] = f"the scope leaves out {clean(line_)[:80]}"
+    kept_ = []
+    for x in rounds:
+        text_ = f"{x.get('company', '')} {x.get('kind', '')}"
+        line_ = next((y["item"] for y in sc.get("out_of_scope") or [] if scope_out(y.get("item", ""), text_, own_) or head_out(y.get("item", ""), text_, own_)), None)
+        if line_:
+            log(f"    capital {x['company']}: its row falls under the scope's out line {clean(line_)[:70]!r}; left out")
+            _ROWS_GONE.append(x["company"])
+            continue
+        kept_.append(x)
+    return _scope_apply(players, kept_, changed, out_c, stage_keeps(r, changed, out_e, log, players, out_c), log)
 
 
 def _scope_apply(players, rounds, changed, out_c, out_e, log):

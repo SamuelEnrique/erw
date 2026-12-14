@@ -661,6 +661,66 @@
    "found_by": "search",
    "lead": "",
    "day": "2026-12-14"
+  },
+  {
+   "date": "2026-12",
+   "what": "President Donald Trump signed the Bipartisan American Affordability and Jobs Act into law, which includes Section 2110 directing FERC to start a rulemaking requiring utilities to use computing technologies such as artificial intelligence to expedite interconnection studies.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 1,
+   "parties": "Bipartisan American Affordability and Jobs Act; FERC; President of the United States",
+   "sources": [
+    {
+     "url": "https://www.energy-storage.news/trump-signs-baaja-into-law-bess-renewables-oil-and-gas-industries-all-claim-victory/",
+     "title": "Trump signs BAAJA into law: BESS, renewables, oil, and gas industries all claim victory",
+     "page_age": "9 days ago",
+     "passages": [
+      "**BAAJA signed into law by Trump** Signed by the President on 3 December, the bill was passed by the Senate on 19 November and by the House of Represe..."
+     ],
+     "read": "the passage the search cited",
+     "retrieved": "2026-12-14",
+     "primary": "trade or business press"
+    },
+    {
+     "url": "https://www.congress.gov/crs-product/R49506",
+     "title": "Bipartisan American Affordability and Jobs Act (BAAJA) of 2026: Summary of All Sections",
+     "page_age": "13 days ago",
+     "passages": [
+      "** Section 2110 would direct FERC to initiate a rulemaking within one year after enactment of BAAJA to require utilities to share and employ, as appro...",
+      "Section 2111 would direct FERC and DOE to publish a reference specification identifying data needed to fully automate interconnection studies, includi..."
+     ],
+     "read": "the passage the search cited",
+     "retrieved": "2026-12-14",
+     "primary": "agency or regulator"
+    }
+   ],
+   "found_by": "written lead",
+   "lead": "The Bipartisan American Affordability and Jobs Act (BAAJA), signed 3 December 2026: its interconnection provisions, deadlines set for FERC and a requirement that grid operators automate interconnection studies with software",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-11-11",
+   "what": "Tapestry completed the first deployment of its HyperQ AI platform for PJM Interconnection's Cycle 1 interconnection review, reviewing site control documentation for 220GW of proposed generation in less than a day.",
+   "kind": "construction, first operation or restart step",
+   "rank": 2,
+   "parties": "Tapestry; PJM Interconnection",
+   "sources": [
+    {
+     "url": "https://www.datacenterdynamics.com/en/news/google-backed-tapestry-completes-deployment-of-hyperq-ai-platform-for-pjms-cycle-1-interconnection-review/",
+     "title": "Google-backed Tapestry completes deployment of HyperQ AI platform for PJM's Cycle 1 interconnection review - DCD",
+     "page_age": "6 days ago",
+     "passages": [
+      "Google-backed energy software company Tapestry has completed the first deployment of its HyperQ AI platform for **PJM Interconnection\u2019s Cycle 1** wind...",
+      "According to the company, its platform successfully reviewed site control documentation for 220GW of proposed generation in less than a day. Tapestry ...",
+      "Google-backed Tapestry completes deployment of HyperQ AI platform for PJM's Cycle 1 interconnection review Google-backed energy software company Tapestry has completed the first deployment of its HyperQ AI platform for PJM Interconnection\u2019s Cycle 1 window, the grid operator's reformed interconnection queue cycle. According to the company, its platform successfully reviewed site control documentation for 220GW of proposed generation in less than a day. The company said 202GW of the screened capacity advanced into Phase 1 of the study process. Cycle 1 is the first application window under PJM\u2019s reformed interconnection process, which handles new generation requests in large, concurrent batches."
+     ],
+     "read": "the page, fetched by the run",
+     "retrieved": "2026-12-14",
+     "primary": "trade or business press"
+    }
+   ],
+   "found_by": "written lead",
+   "lead": "Tapestry (Alphabet) and PJM: the interconnection study tool in use at PJM in 2026",
+   "day": "2026-12-14"
   }
  ],
  "leads": [
@@ -976,6 +1036,18 @@
    "searches": 0,
    "calls": 0,
    "search": false
+  },
+  {
+   "day": "2026-12-14",
+   "new": 2,
+   "left_out": 0,
+   "leads": 5,
+   "leads_found": 2,
+   "written_leads": "leads_tc1.txt",
+   "usd": 0.2003,
+   "searches": 8,
+   "calls": 2,
+   "search": true
   }
  ],
  "checks": [
@@ -1139,6 +1211,38 @@
        "url": "https://www.axios.com/2026/01/15/trump-offshore-wind-court"
       }
      ]
+    }
+   ]
+  },
+  {
+   "day": "2026-12-14",
+   "kind": "leads",
+   "who": "leads_tc1.txt",
+   "leads": [
+    {
+     "expect": "The Bipartisan American Affordability and Jobs Act (BAAJA), signed 3 December 2026: its interconnection provisions, deadlines set for FERC and a requirement that grid operators automate interconnection studies with software",
+     "search": "BAAJA interconnection FERC automation software provision December 2026",
+     "state": "found"
+    },
+    {
+     "expect": "Enverus's acquisition of Pearl Street Technologies (SUGAR interconnection study software)",
+     "search": "Enverus acquires Pearl Street Technologies interconnection",
+     "state": "not found"
+    },
+    {
+     "expect": "Tapestry (Alphabet) and PJM: the interconnection study tool in use at PJM in 2026",
+     "search": "Tapestry PJM interconnection study tool 2026",
+     "state": "found"
+    },
+    {
+     "expect": "Nira Energy's funding round or product news on interconnection queue data, 2026",
+     "search": "Nira Energy funding 2026 interconnection",
+     "state": "not found"
+    },
+    {
+     "expect": "Berkeley Lab's Queued Up 2026 edition: capacity withdrawn from US queues in 2025 and the median time from request to operation",
+     "search": "Berkeley Lab Queued Up 2026 withdrawn 2025 median time to operation",
+     "state": "not found"
     }
    ]
   }
