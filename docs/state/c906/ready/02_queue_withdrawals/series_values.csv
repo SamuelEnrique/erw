@@ -1,0 +1,67 @@
+chart,series_id,title,unit,period,value
+1,erw:lbnl_interconnection_queue|lbnl_withdrawn:US|withdrawn_mw,"MW of interconnection requests withdrawn in the year, United States (Berkeley Lab's Queued Up file, by withdrawal date)",MW,2000-01-01,9830
+1,erw:lbnl_interconnection_queue|lbnl_withdrawn:US|withdrawn_mw,"MW of interconnection requests withdrawn in the year, United States (Berkeley Lab's Queued Up file, by withdrawal date)",MW,2001-01-01,25057.9
+1,erw:lbnl_interconnection_queue|lbnl_withdrawn:US|withdrawn_mw,"MW of interconnection requests withdrawn in the year, United States (Berkeley Lab's Queued Up file, by withdrawal date)",MW,2002-01-01,59004.8
+1,erw:lbnl_interconnection_queue|lbnl_withdrawn:US|withdrawn_mw,"MW of interconnection requests withdrawn in the year, United States (Berkeley Lab's Queued Up file, by withdrawal date)",MW,2003-01-01,37350.1
+1,erw:lbnl_interconnection_queue|lbnl_withdrawn:US|withdrawn_mw,"MW of interconnection requests withdrawn in the year, United States (Berkeley Lab's Queued Up file, by withdrawal date)",MW,2004-01-01,21742.8
+1,erw:lbnl_interconnection_queue|lbnl_withdrawn:US|withdrawn_mw,"MW of interconnection requests withdrawn in the year, United States (Berkeley Lab's Queued Up file, by withdrawal date)",MW,2005-01-01,18003.2
+1,erw:lbnl_interconnection_queue|lbnl_withdrawn:US|withdrawn_mw,"MW of interconnection requests withdrawn in the year, United States (Berkeley Lab's Queued Up file, by withdrawal date)",MW,2006-01-01,23676.1
+1,erw:lbnl_interconnection_queue|lbnl_withdrawn:US|withdrawn_mw,"MW of interconnection requests withdrawn in the year, United States (Berkeley Lab's Queued Up file, by withdrawal date)",MW,2007-01-01,32119
+1,erw:lbnl_interconnection_queue|lbnl_withdrawn:US|withdrawn_mw,"MW of interconnection requests withdrawn in the year, United States (Berkeley Lab's Queued Up file, by withdrawal date)",MW,2008-01-01,100240
+1,erw:lbnl_interconnection_queue|lbnl_withdrawn:US|withdrawn_mw,"MW of interconnection requests withdrawn in the year, United States (Berkeley Lab's Queued Up file, by withdrawal date)",MW,2009-01-01,82755.4
+1,erw:lbnl_interconnection_queue|lbnl_withdrawn:US|withdrawn_mw,"MW of interconnection requests withdrawn in the year, United States (Berkeley Lab's Queued Up file, by withdrawal date)",MW,2010-01-01,57858.7
+1,erw:lbnl_interconnection_queue|lbnl_withdrawn:US|withdrawn_mw,"MW of interconnection requests withdrawn in the year, United States (Berkeley Lab's Queued Up file, by withdrawal date)",MW,2011-01-01,85228.5
+1,erw:lbnl_interconnection_queue|lbnl_withdrawn:US|withdrawn_mw,"MW of interconnection requests withdrawn in the year, United States (Berkeley Lab's Queued Up file, by withdrawal date)",MW,2012-01-01,115586.9
+1,erw:lbnl_interconnection_queue|lbnl_withdrawn:US|withdrawn_mw,"MW of interconnection requests withdrawn in the year, United States (Berkeley Lab's Queued Up file, by withdrawal date)",MW,2013-01-01,65786.3
+1,erw:lbnl_interconnection_queue|lbnl_withdrawn:US|withdrawn_mw,"MW of interconnection requests withdrawn in the year, United States (Berkeley Lab's Queued Up file, by withdrawal date)",MW,2014-01-01,57400.9
+1,erw:lbnl_interconnection_queue|lbnl_withdrawn:US|withdrawn_mw,"MW of interconnection requests withdrawn in the year, United States (Berkeley Lab's Queued Up file, by withdrawal date)",MW,2015-01-01,59987.8
+1,erw:lbnl_interconnection_queue|lbnl_withdrawn:US|withdrawn_mw,"MW of interconnection requests withdrawn in the year, United States (Berkeley Lab's Queued Up file, by withdrawal date)",MW,2016-01-01,66843.5
+1,erw:lbnl_interconnection_queue|lbnl_withdrawn:US|withdrawn_mw,"MW of interconnection requests withdrawn in the year, United States (Berkeley Lab's Queued Up file, by withdrawal date)",MW,2017-01-01,86402.8
+1,erw:lbnl_interconnection_queue|lbnl_withdrawn:US|withdrawn_mw,"MW of interconnection requests withdrawn in the year, United States (Berkeley Lab's Queued Up file, by withdrawal date)",MW,2018-01-01,93866.9
+1,erw:lbnl_interconnection_queue|lbnl_withdrawn:US|withdrawn_mw,"MW of interconnection requests withdrawn in the year, United States (Berkeley Lab's Queued Up file, by withdrawal date)",MW,2019-01-01,144188.1
+1,erw:lbnl_interconnection_queue|lbnl_withdrawn:US|withdrawn_mw,"MW of interconnection requests withdrawn in the year, United States (Berkeley Lab's Queued Up file, by withdrawal date)",MW,2020-01-01,176331.2
+1,erw:lbnl_interconnection_queue|lbnl_withdrawn:US|withdrawn_mw,"MW of interconnection requests withdrawn in the year, United States (Berkeley Lab's Queued Up file, by withdrawal date)",MW,2021-01-01,127612.2
+1,erw:lbnl_interconnection_queue|lbnl_withdrawn:US|withdrawn_mw,"MW of interconnection requests withdrawn in the year, United States (Berkeley Lab's Queued Up file, by withdrawal date)",MW,2022-01-01,130016.1
+1,erw:lbnl_interconnection_queue|lbnl_withdrawn:US|withdrawn_mw,"MW of interconnection requests withdrawn in the year, United States (Berkeley Lab's Queued Up file, by withdrawal date)",MW,2023-01-01,211169.9
+1,erw:lbnl_interconnection_queue|lbnl_withdrawn:US|withdrawn_mw,"MW of interconnection requests withdrawn in the year, United States (Berkeley Lab's Queued Up file, by withdrawal date)",MW,2024-01-01,338067.1
+1,erw:lbnl_interconnection_queue|lbnl_withdrawn:US|withdrawn_mw,"MW of interconnection requests withdrawn in the year, United States (Berkeley Lab's Queued Up file, by withdrawal date)",MW,2025-01-01,429419
+2,erw:iso_queue_snapshot_summary|iso_queue:caiso|withdrawn_count,"requests withdrawn from CAISO's interconnection queue in the year, by the queue's own withdrawal date",count,2006-01-01,6
+2,erw:iso_queue_snapshot_summary|iso_queue:caiso|withdrawn_count,"requests withdrawn from CAISO's interconnection queue in the year, by the queue's own withdrawal date",count,2007-01-01,27
+2,erw:iso_queue_snapshot_summary|iso_queue:caiso|withdrawn_count,"requests withdrawn from CAISO's interconnection queue in the year, by the queue's own withdrawal date",count,2008-01-01,180
+2,erw:iso_queue_snapshot_summary|iso_queue:caiso|withdrawn_count,"requests withdrawn from CAISO's interconnection queue in the year, by the queue's own withdrawal date",count,2009-01-01,37
+2,erw:iso_queue_snapshot_summary|iso_queue:caiso|withdrawn_count,"requests withdrawn from CAISO's interconnection queue in the year, by the queue's own withdrawal date",count,2010-01-01,75
+2,erw:iso_queue_snapshot_summary|iso_queue:caiso|withdrawn_count,"requests withdrawn from CAISO's interconnection queue in the year, by the queue's own withdrawal date",count,2011-01-01,135
+2,erw:iso_queue_snapshot_summary|iso_queue:caiso|withdrawn_count,"requests withdrawn from CAISO's interconnection queue in the year, by the queue's own withdrawal date",count,2012-01-01,191
+2,erw:iso_queue_snapshot_summary|iso_queue:caiso|withdrawn_count,"requests withdrawn from CAISO's interconnection queue in the year, by the queue's own withdrawal date",count,2013-01-01,94
+2,erw:iso_queue_snapshot_summary|iso_queue:caiso|withdrawn_count,"requests withdrawn from CAISO's interconnection queue in the year, by the queue's own withdrawal date",count,2014-01-01,61
+2,erw:iso_queue_snapshot_summary|iso_queue:caiso|withdrawn_count,"requests withdrawn from CAISO's interconnection queue in the year, by the queue's own withdrawal date",count,2015-01-01,93
+2,erw:iso_queue_snapshot_summary|iso_queue:caiso|withdrawn_count,"requests withdrawn from CAISO's interconnection queue in the year, by the queue's own withdrawal date",count,2016-01-01,85
+2,erw:iso_queue_snapshot_summary|iso_queue:caiso|withdrawn_count,"requests withdrawn from CAISO's interconnection queue in the year, by the queue's own withdrawal date",count,2017-01-01,98
+2,erw:iso_queue_snapshot_summary|iso_queue:caiso|withdrawn_count,"requests withdrawn from CAISO's interconnection queue in the year, by the queue's own withdrawal date",count,2018-01-01,50
+2,erw:iso_queue_snapshot_summary|iso_queue:caiso|withdrawn_count,"requests withdrawn from CAISO's interconnection queue in the year, by the queue's own withdrawal date",count,2019-01-01,114
+2,erw:iso_queue_snapshot_summary|iso_queue:caiso|withdrawn_count,"requests withdrawn from CAISO's interconnection queue in the year, by the queue's own withdrawal date",count,2020-01-01,98
+2,erw:iso_queue_snapshot_summary|iso_queue:caiso|withdrawn_count,"requests withdrawn from CAISO's interconnection queue in the year, by the queue's own withdrawal date",count,2021-01-01,88
+2,erw:iso_queue_snapshot_summary|iso_queue:caiso|withdrawn_count,"requests withdrawn from CAISO's interconnection queue in the year, by the queue's own withdrawal date",count,2022-01-01,109
+2,erw:iso_queue_snapshot_summary|iso_queue:caiso|withdrawn_count,"requests withdrawn from CAISO's interconnection queue in the year, by the queue's own withdrawal date",count,2023-01-01,43
+2,erw:iso_queue_snapshot_summary|iso_queue:caiso|withdrawn_count,"requests withdrawn from CAISO's interconnection queue in the year, by the queue's own withdrawal date",count,2024-01-01,43
+2,erw:iso_queue_snapshot_summary|iso_queue:caiso|withdrawn_count,"requests withdrawn from CAISO's interconnection queue in the year, by the queue's own withdrawal date",count,2025-01-01,50
+3,erw:iso_queue_snapshot_summary|iso_queue:caiso|completed_count,requests in CAISO's interconnection queue that reached operation in the year,count,2005-01-01,4
+3,erw:iso_queue_snapshot_summary|iso_queue:caiso|completed_count,requests in CAISO's interconnection queue that reached operation in the year,count,2006-01-01,5
+3,erw:iso_queue_snapshot_summary|iso_queue:caiso|completed_count,requests in CAISO's interconnection queue that reached operation in the year,count,2008-01-01,1
+3,erw:iso_queue_snapshot_summary|iso_queue:caiso|completed_count,requests in CAISO's interconnection queue that reached operation in the year,count,2009-01-01,9
+3,erw:iso_queue_snapshot_summary|iso_queue:caiso|completed_count,requests in CAISO's interconnection queue that reached operation in the year,count,2010-01-01,10
+3,erw:iso_queue_snapshot_summary|iso_queue:caiso|completed_count,requests in CAISO's interconnection queue that reached operation in the year,count,2011-01-01,1
+3,erw:iso_queue_snapshot_summary|iso_queue:caiso|completed_count,requests in CAISO's interconnection queue that reached operation in the year,count,2012-01-01,11
+3,erw:iso_queue_snapshot_summary|iso_queue:caiso|completed_count,requests in CAISO's interconnection queue that reached operation in the year,count,2013-01-01,19
+3,erw:iso_queue_snapshot_summary|iso_queue:caiso|completed_count,requests in CAISO's interconnection queue that reached operation in the year,count,2014-01-01,23
+3,erw:iso_queue_snapshot_summary|iso_queue:caiso|completed_count,requests in CAISO's interconnection queue that reached operation in the year,count,2015-01-01,20
+3,erw:iso_queue_snapshot_summary|iso_queue:caiso|completed_count,requests in CAISO's interconnection queue that reached operation in the year,count,2016-01-01,17
+3,erw:iso_queue_snapshot_summary|iso_queue:caiso|completed_count,requests in CAISO's interconnection queue that reached operation in the year,count,2017-01-01,9
+3,erw:iso_queue_snapshot_summary|iso_queue:caiso|completed_count,requests in CAISO's interconnection queue that reached operation in the year,count,2018-01-01,9
+3,erw:iso_queue_snapshot_summary|iso_queue:caiso|completed_count,requests in CAISO's interconnection queue that reached operation in the year,count,2019-01-01,10
+3,erw:iso_queue_snapshot_summary|iso_queue:caiso|completed_count,requests in CAISO's interconnection queue that reached operation in the year,count,2020-01-01,3
+3,erw:iso_queue_snapshot_summary|iso_queue:caiso|completed_count,requests in CAISO's interconnection queue that reached operation in the year,count,2021-01-01,19
+3,erw:iso_queue_snapshot_summary|iso_queue:caiso|completed_count,requests in CAISO's interconnection queue that reached operation in the year,count,2022-01-01,14
+3,erw:iso_queue_snapshot_summary|iso_queue:caiso|completed_count,requests in CAISO's interconnection queue that reached operation in the year,count,2023-01-01,12
+3,erw:iso_queue_snapshot_summary|iso_queue:caiso|completed_count,requests in CAISO's interconnection queue that reached operation in the year,count,2024-01-01,15
+3,erw:iso_queue_snapshot_summary|iso_queue:caiso|completed_count,requests in CAISO's interconnection queue that reached operation in the year,count,2025-01-01,16

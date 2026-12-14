@@ -1,0 +1,301 @@
+chart,series_id,title,unit,period,value
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2014-06-01,1566.2350000000001
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2014-07-01,1525.706
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2014-08-01,1064.435
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2014-09-01,554.494
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2014-10-01,5810.8640000000005
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2014-11-01,3776.8450000000003
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2014-12-01,8054.427
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2015-01-01,5631.7210000000005
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2015-02-01,10200.77
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2015-03-01,19363.678
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2015-04-01,21895.419
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2015-05-01,34689.522
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2015-06-01,9305.512
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2015-07-01,5512.039
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2015-08-01,6497.988
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2015-09-01,2895.123
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2015-10-01,3801.848
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2015-11-01,9496.484
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2015-12-01,7891.687
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2016-01-01,6073.288
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2016-02-01,16341.244
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2016-03-01,41006.948000000004
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2016-04-01,32009.801
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2016-05-01,21864.594
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2016-06-01,14626.629
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2016-07-01,4305.352
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2016-08-01,5565.807
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2016-09-01,20269.697
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2016-10-01,23296.085
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2016-11-01,23993.136
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2016-12-01,19065.408
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2017-01-01,20517.105
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2017-02-01,48480.997
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2017-03-01,73493.652
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2017-04-01,83192.713
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2017-05-01,31667.545
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2017-06-01,22467.359
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2017-07-01,6627.638
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2017-08-01,4602.814
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2017-09-01,18120.408
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2017-10-01,15374.673999999999
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2017-11-01,11396.341
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2017-12-01,9603.786
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2018-01-01,11763.627
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2018-02-01,35524.055
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2018-03-01,92085.071
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2018-04-01,60708.297
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2018-05-01,63507.517
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2018-06-01,19331.96
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2018-07-01,7509.947999999999
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2018-08-01,13905.256
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2018-09-01,13914.277
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2018-10-01,82390.908
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2018-11-01,23359.578
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2018-12-01,8356.226
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2019-01-01,12314.071
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2019-02-01,79779.745
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2019-03-01,119986.20999999999
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2019-04-01,183740.484
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2019-05-01,214258.291
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2019-06-01,41252.145
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2019-07-01,19889.136
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2019-08-01,14052.166
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2019-09-01,56763.127
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2019-10-01,47333.42
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2019-11-01,67493.08
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2019-12-01,64822.625
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2020-01-01,130069.557
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2020-02-01,150212.736
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2020-03-01,165767.855
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2020-04-01,309803.337
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2020-05-01,242049.551
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2020-06-01,197759.438
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2020-07-01,29309.45
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2020-08-01,22673.037
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2020-09-01,52747.206
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2020-10-01,91157.443
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2020-11-01,57453.595
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2020-12-01,48216.853
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2021-01-01,57293.261
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2021-02-01,130879.311
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2021-03-01,323572.034
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2021-04-01,175368.086
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2021-05-01,317048.948
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2021-06-01,87512.475
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2021-07-01,31938.089
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2021-08-01,31837.68
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2021-09-01,35999.034
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2021-10-01,133307.368
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2021-11-01,42590.23
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2021-12-01,58979.390999999996
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2022-01-01,56761.083
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2022-02-01,258516.28399999999
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2022-03-01,436000.541
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2022-04-01,565470.696
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2022-05-01,462275.709
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2022-06-01,193760.286
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2022-07-01,91639.391
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2022-08-01,32883.328
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2022-09-01,56414.801
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2022-10-01,87230.401
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2022-11-01,65182.95
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2022-12-01,14122.952000000001
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2023-01-01,49551.749
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2023-02-01,193402.038
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2023-03-01,571597.373
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2023-04-01,672010.281
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2023-05-01,348136.006
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2023-06-01,192035.27300000002
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2023-07-01,55704.541
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2023-08-01,48379.245
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2023-09-01,73386.04
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2023-10-01,204586.085
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2023-11-01,68878.735
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2023-12-01,31256.031
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2024-01-01,95504.91
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2024-02-01,213625.728
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2024-03-01,675588.243
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2024-04-01,797801.562
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2024-05-01,638130.697
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2024-06-01,219203.113
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2024-07-01,62500.684
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2024-08-01,70809.306
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2024-09-01,118410.625
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2024-10-01,142376.036
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2024-11-01,142083.497
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2024-12-01,16565.548
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2025-01-01,114966.973
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2025-02-01,479628.928
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2025-03-01,857176.847
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2025-04-01,686707.684
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2025-05-01,382842.084
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2025-06-01,246336.027
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2025-07-01,139903.299
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2025-08-01,123218.478
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2025-09-01,168928.717
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2025-10-01,235941.408
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2025-11-01,22747.225000000002
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2025-12-01,23925.213
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2026-01-01,21446.023999999998
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2026-02-01,230828.318
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2026-03-01,727191.3200000001
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2026-04-01,1348695.2550000001
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2026-05-01,1361345.63
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2026-06-01,563500.031
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2026-07-01,226958.218
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2026-08-01,146935.872
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2026-09-01,163494.642
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2026-10-01,154267.631
+1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,MWh,2026-11-01,192591.958
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2014-05-01,0.3584
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2014-06-01,0.1079
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2014-07-01,0.0961
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2014-08-01,0.0541
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2014-09-01,0.0385
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2014-10-01,0.3721
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2014-11-01,0.629
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2014-12-01,1.4391
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2015-01-01,0.9031
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2015-02-01,0.9941
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2015-03-01,1.0746
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2015-04-01,1.0439
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2015-05-01,1.2694
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2015-06-01,0.445
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2015-07-01,0.3022
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2015-08-01,0.2372
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2015-09-01,0.1927
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2015-10-01,0.4192
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2015-11-01,0.8979
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2015-12-01,0.567
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2016-01-01,0.4986
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2016-02-01,1.0919
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2016-03-01,1.5322
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2016-04-01,1.2566
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2016-05-01,0.7744
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2016-06-01,0.4343
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2016-07-01,0.136
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2016-08-01,0.1839
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2016-09-01,0.8483
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2016-10-01,1.1686
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2016-11-01,1.7803
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2016-12-01,1.8173
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2017-01-01,1.2623
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2017-02-01,2.5446
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2017-03-01,2.4947
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2017-04-01,2.2427
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2017-05-01,0.7764
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2017-06-01,0.4879
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2017-07-01,0.1543
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2017-08-01,0.1537
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2017-09-01,0.5255
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2017-10-01,0.4831
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2017-11-01,0.5007
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2017-12-01,0.8007
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2018-01-01,0.5662
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2018-02-01,1.2693
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2018-03-01,2.7922
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2018-04-01,1.5972
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2018-05-01,1.3672
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2018-06-01,0.3771
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2018-07-01,0.1892
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2018-08-01,0.2992
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2018-09-01,0.3606
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2018-10-01,2.5563
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2018-11-01,0.9838
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2018-12-01,0.3783
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2019-01-01,0.5902
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2019-02-01,2.9115
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2019-03-01,3.3726
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2019-04-01,4.1741
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2019-05-01,4.4435
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2019-06-01,0.9375
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2019-07-01,0.3927
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2019-08-01,0.2903
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2019-09-01,1.3787
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2019-10-01,1.382
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2019-11-01,3.2941
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2019-12-01,3.691
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2020-01-01,5.1346
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2020-02-01,4.907
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2020-03-01,5.0327
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2020-04-01,6.8297
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2020-05-01,4.7878
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2020-06-01,3.7761
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2020-07-01,0.5615
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2020-08-01,0.4912
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2020-09-01,1.5463
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2020-10-01,3.0009
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2020-11-01,2.2375
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2020-12-01,2.1163
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2021-01-01,2.1846
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2021-02-01,3.6565
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2021-03-01,7.0279
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2021-04-01,3.2631
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2021-05-01,5.019
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2021-06-01,1.6046
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2021-07-01,0.6627
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2021-08-01,0.7014
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2021-09-01,0.8085
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2021-10-01,3.3431
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2021-11-01,1.3904
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2021-12-01,2.3187
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2022-01-01,1.8683
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2022-02-01,7.0877
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2022-03-01,9.2084
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2022-04-01,9.7487
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2022-05-01,7.053
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2022-06-01,3.1824
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2022-07-01,1.6353
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2022-08-01,0.6535
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2022-09-01,1.3972
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2022-10-01,2.4656
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2022-11-01,1.9057
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2022-12-01,0.52
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2023-01-01,1.4679
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2023-02-01,5.2983
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2023-03-01,12.0036
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2023-04-01,11.3777
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2023-05-01,5.7702
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2023-06-01,3.0659
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2023-07-01,0.8477
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2023-08-01,0.8653
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2023-09-01,1.3319
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2023-10-01,4.0165
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2023-11-01,1.707
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2023-12-01,1.0009
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2024-01-01,2.5906
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2024-02-01,5.2055
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2024-03-01,11.5653
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2024-04-01,11.2769
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2024-05-01,7.7292
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2024-06-01,2.8503
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2024-07-01,0.877
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2024-08-01,0.9285
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2024-09-01,1.7918
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2024-10-01,2.5863
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2024-11-01,3.0783
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2024-12-01,0.5468
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2025-01-01,2.6485
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2025-02-01,9.5002
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2025-03-01,12.8807
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2025-04-01,9.0313
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2025-05-01,4.951
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2025-06-01,2.7568
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2025-07-01,1.5509
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2025-08-01,1.5619
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2025-09-01,2.6413
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2025-10-01,4.0176
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2025-11-01,0.6515
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2025-12-01,0.7142
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2026-01-01,0.6123
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2026-02-01,4.7896
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2026-03-01,9.8601
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2026-04-01,15.81
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2026-05-01,13.5784
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2026-06-01,5.6189
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2026-07-01,2.4782
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2026-08-01,1.6567
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2026-09-01,2.0625
+2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,pct,2026-10-01,2.7344

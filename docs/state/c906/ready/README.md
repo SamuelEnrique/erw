@@ -20,4 +20,6 @@ The offered series are the run's own code (`warehouse/thesis/run.py`, execute_ma
 
 Checked apart by `runs/c906/check_offered.py` (its output beside it, `runs/c906/check_offered*.out`): for each niche, `execute_market` itself is called with a stand-in for the model that refuses the small call and stops the run at its first research call, capturing its text; nothing is sent. The series list the run gives must be the list in `series_offered.txt`, line for line.
 
+Each chart's own Python file (`chart_N.py`: the table alone, no ERW code) is run on its table by `runs/c906/repro_charts.py` (output `runs/c906/repro_charts.out`) and must give its `chart_N.csv` byte for byte; a chart read from an outside API needs that API's key and is not run.
+
 What a run still needs when the key returns: its writer (the two structure calls and the checks that call the model), the small call for the series' words (it may add series after the niche's own), and its research. 3 of the niches have an events store from chain 905; the rest have none, and building one is paid calls too.
