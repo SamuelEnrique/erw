@@ -2,7 +2,7 @@
 
 Short bullets, newest first. Times UTC. Model spend: USD 0. Progress, one line a step: `docs/state/progress_c900.md`.
 
-## Where each part stands (13:46 UTC)
+## Where each part stands (14:26 UTC)
 
 - **The daily run:** the Supabase load step's fault of 11 December is mended and landed (11:29). GitHub's daily run
   starts at 14:00 UTC and the data machine's at 17:00 UTC; both are read here when they end.
@@ -15,13 +15,23 @@ Short bullets, newest first. Times UTC. Model spend: USD 0. Progress, one line a
 - **D, SPP's wind gap:** SPP's posted 2025 files equal the table; they agree with the monitor's page 82, not its page 54. SPP stays internal until you say which it must match.
 - **E, large-load waits:** Ontario followed (Canada, internal). Texas's history, Oncor's queue by quarter, PG&E's
   pipeline by stage (internal). The four queues already followed brought current (13:28). No other public list of
-  load requests found (six more leads read today). The waits note's text for after 20 December is drafted.
-- **Landed 13:37:** C905-1 with these notes. **Next landings:** C915-1 after 16:15 UTC; Part C, C910-1, C910-4 and
-  C910-2 after 22:30 UTC.
+  load requests found (six more leads read today). Alberta's data-centre load by copy (14:00). The waits note's text for after 20 December is drafted.
+- **Landed 13:37:** C905-1 with these notes. **Next landings:** C915-1 and C905-1's newer head after 16:15 UTC;
+  Part C and C910-1, -2, -4, -5 and -6 after 22:30 UTC.
 - **For your decision:** the branch `wip/c900-notes` (12:36 below).
 
 ## Newest first
 
+- **14:26 Two newer rows from the other windows, merged and tested; nothing landed.** Window 905 asks for a
+  newer head of C905-1 (`60595689f`: its fit check's code and a test, 574 passed, 1 skipped); it lands after 16:15.
+  Window 910 adds C910-6 (two Research answers: a queue's share by fuel, retail prices over the last months held;
+  286 research tests passed); it lands after 22:30 with the rest of window 910's rows, because Research is on
+  Monday's path. Its two lines for the Research method note wait for 20 December with the others (AF14).
+- **14:00 Part E: Alberta's data-centre load, copy by copy.** From the operator's saved project lists (no request):
+  "Data Load" first appears on 12 November 2024 (12 projects, 6,455.0 MW) and stands at 55 projects and 19,363.8 MW
+  on 1 December 2026. A floor: rows listed as a generator with a load are not counted. The operator's own decks say
+  22 projects and 11,834 MW (March 2025) and "over 20,000 MW" (September 2025), against 18 and 10,775.0 MW, and
+  15,080.9 MW, here. The gap is stated, not explained. For your read.
 - **13:51 Part E: waits to energized, by size.** Of 88 requests of 300 MW and over (Alberta, Bonneville,
   New York), 5 have reached energized in the copies read, all Bonneville's: 93.27 to 103.82 months (median range). Alberta's
   overall median of 5.55 to 8.77 months comes from requests without a numeric size. Its requests with one took 37.82 to
