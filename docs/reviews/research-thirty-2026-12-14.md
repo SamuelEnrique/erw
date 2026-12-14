@@ -170,7 +170,7 @@ After side by side, two of the 24 were still refused. Each now has an answer, bu
 | Of the 24 the warehouse can answer: answered, the question asked | 6 | 17 | 22 | 24 |
 | Of the 6 it must refuse: refused by name | | 6 | 6 | 6 |
 
-`docs/state/c910/thirty_after_retail_span.json` on `wip/c910-research` holds the last asking: 24 answered, each reprinted by its Python file, 6 refused, no model. The 24 is a count on the thirty questions the answers were then written or mended for. The fairer measure of the same answers is the two twenties of near neighbours: four of twenty, twice, given an answer to a question that was not asked, before their mends.
+`docs/state/c910/thirty_after_retail_span.json` on `wip/c910-research` holds the last asking: 24 answered, each reprinted by its Python file, 6 refused, no model. The 24 is a count on the thirty questions the answers were then written or mended for. The fairer measure of the same answers is the twenties of near neighbours (three by 14:30 UTC): four of twenty each time given a neighbouring answer, or the figure asked outside the first sentence, before their mends.
 
 ## A second twenty of near neighbours (13:12 UTC), and what they caught
 
@@ -195,6 +195,28 @@ Four of twenty again: the same rate as the first twenty, on questions aimed at t
 
 After all the mends, asked again with no model: the thirty, the first twenty and the ten side-by-side neighbours give the same outcome, answer and numbers on every one of the 60 (`docs/state/c910/thirty_final.json` and the two beside it, on `wip/c910-research`); none of the 192 earlier test questions is picked by a different answer; the example question of each of the six mended answers is answered by its own answer and reprinted (`docs/state/c910/examples_after_mends.txt`). Chain 840's five twenties, asked again one set at a time (`docs/state/c910/earlier_twenties_today.txt`): of 82 recorded as answered, 73 are answered by the same answer and reprinted and 9 are refused because their table is not on this machine (`earlier_twenties_lost.txt` names each); none goes to a different answer. Those nine are not checked here.
 
+## A third twenty of near neighbours (14:13 UTC), and what they caught
+
+Twenty more, written and committed before the engine was run on any (`docs/state/c910/twenty_c_c910.json`, `3d5a3c37a`), aimed at the two answers written after the second twenty, at the answers that read the large tables, at the premium count now that it reads a hub, and at side by side.
+
+| | First asking (`docs/state/c910/twenty_c_results.txt`) | After the mends (`twenty_c_results_after.txt`) |
+|---|---:|---:|
+| Answered, the question asked | 7 | 9 |
+| Answered with a neighbouring answer | 3 | 0 |
+| Answered with the figures asked in the second paragraph, not the first | 1 | 0 |
+| Refused by name | 2 | 5 |
+| Taken by no written answer (left for the planner, not asked) | 7 | 6 |
+
+What it caught, each pinned by `tests/test_session23017_research_third_twenty.py` on `wip/c910-research`:
+
+- **"solar projects paired with storage"** was given solar's share and battery storage's share of ERCOT's queue (`queue_fuel_shares`, written an hour before). A pairing of two technologies is now refused by name.
+- **"is wind, compared with a year ago"** was given the share as the report stands, with no comparison (`queue_fuel_shares`); the queue card, an answer older than this chain, did the same with its MW. Both now refuse a comparison with an earlier day: a queue is held as its report stood on one day.
+- **"real-time energy"** was given a flat load's day-ahead dollars, in a first sentence that did not name the price (`flat_load_dollars_tons`). Real-time is now refused by name, and the first sentence says "at day-ahead prices" whenever it gives dollars.
+- **"at ERCOT's North hub, against the South hub"** was led by the West and Houston hubs, the widest and the narrowest (`battery_spread_hubs`); the two asked were in the second paragraph. The hubs named now lead: the daily gap between the two dearest and the two cheapest real-time hours, December 2025 to November 2026, was USD 67.47 per MWh at the North hub and USD 57.53 at the South hub (widest West, USD 73.55; narrowest Houston, USD 53.88). All 12 figures of that card were recomputed by hand by another route.
+- **One question went to no answer that an answer should take:** the evening premium "at ERCOT's Houston hub" (the word was not among the places the premium count lists). It is now answered: at or below USD 5.00 per MWh in 2 of the 5 whole years 2021 to 2025 (2021 and 2023; USD 1.75 and 4.78, read from the table's rows).
+
+Three rounds of twenty, and in each four were given a neighbouring answer or the figure asked outside the first sentence. The rate did not fall from one round to the next, and the third round caught an answer written and tested the same hour. A fourth round would be expected to find more. After this round's mends the thirty, the two earlier twenties, the ten and chain 840's five twenties were asked again: no outcome, answer or number moved.
+
 ## Decisions made without you, each undone by leaving its commit off
 
 - **A grid is kept in the flat-load answer at 95 percent of the period's hours, not 99.** The warehouse holds the hourly CO2 rate for 98.9 percent of 2025's hours in ERCOT and 98.4 in CAISO, so a rule of 99 would refuse every grid's tons for 2025. The card gives the hours counted and their share in its first sentence, names the months under 99 percent, and says the figures are of those hours only. Under it, the dollars and tons together for the last twelve months are refused today: ERCOT and CAISO hold both in 8,279 of 8,760 hours, 94.5 percent.
@@ -204,7 +226,7 @@ After all the mends, asked again with no model: the thirty, the first twenty and
 
 ## What the thirty say, in five lines
 
-- The warehouse could answer 24 of these 30 and had to refuse 6. With today's answers it answers 24 of the 24 with no model (18 by an answer alone, 6 side by side), each reproduced by its own Python file and checked by hand. The answers were written and mended for these thirty; asked twenty near neighbours, twice, the same answers gave four of twenty an answer to a question that was not asked, before their mends.
+- The warehouse could answer 24 of these 30 and had to refuse 6. With today's answers it answers 24 of the 24 with no model (18 by an answer alone, 6 side by side), each reproduced by its own Python file and checked by hand. The answers were written and mended for these thirty; asked twenty near neighbours, three times, the same answers gave four of twenty a neighbouring answer, or the figure asked outside the first sentence, before their mends.
 - What it refused of the 24 at first was comparison, a fault of form that one mend reached for five of seven; the other two each took an answer of its own (a share of a queue by fuel; a span of months).
 - What it must refuse of the 30 is licenses: PJM, New York, and the two trackers built from news text. Those four questions are among the first a large-load buyer and an investor ask.
 - No answer yet gives dollars and tons for a whole decision with its capital, its tax and its wait. `flat_load_dollars_tons` gives a year's wholesale energy and the CO2 at the average rate for a load: the first typed answer with both, and far from a decision record.
