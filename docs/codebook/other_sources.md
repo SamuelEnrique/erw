@@ -2,7 +2,7 @@
 
 Drawn from `warehouse/metadata/variables/` by `warehouse/codebook/build_docs.py`; never written by hand. The column names many tables share (`ts_utc`, `value`, `entity` and the others) are defined once in [`_shared.yaml`](../../warehouse/metadata/variables/_shared.yaml) and in the [index](README.md).
 
-**What the family holds.** 107 public tables (10 entities, 7 events, 90 series; tiers: 4 derived, 103 source); 107 documented in full.
+**What the family holds.** 109 public tables (10 entities, 7 events, 92 series; tiers: 4 derived, 105 source); 109 documented in full.
 
 - [`abs_suriname_electricity_annual`](#abs_suriname_electricity_annual): One year's value of one Suriname electricity measure (EBS's demand by category, net generation, net consumption or capacity, or a Staatsolie plant's generation), from the statistics office's Environment Statistics Publication.
 - [`aedg_alaska_generation_monthly`](#aedg_alaska_generation_monthly): One Alaska service area's electricity generation from one fuel in one month, from the Alaska Energy Data Gateway.
@@ -45,6 +45,8 @@ Drawn from `warehouse/metadata/variables/` by `warehouse/codebook/build_docs.py`
 - [`elexon_gb_demand_daily`](#elexon_gb_demand_daily): Great Britain's Initial National Demand Outturn summed over one settlement day, from Elexon's BMRS.
 - [`emi_nz_generation_demand_monthly`](#emi_nz_generation_demand_monthly): New Zealand's, the North Island's or the South Island's grid generation or demand in one month, from the Electricity Authority's EMI reports.
 - [`energinet_dk_production_hourly`](#energinet_dk_production_hourly): One Danish price area's (DK1 or DK2) value of one production, consumption or exchange measure in one hour, from Energinet's settlement data.
+- [`epa_avert_co2_rates_annual`](#epa_avert_co2_rates_annual): One AVERT region's (or EPA's weighted national average's) avoided CO2 rate for one resource shape in one year, 2017 to 2023, as EPA's AVERT v4.3 emission rates workbook gives it.
+- [`epa_avert_marginal_co2_hourly`](#epa_avert_marginal_co2_hourly): One AVERT region's marginal CO2 rate in one hour of 2023, worked from EPA's AVERT v4.3 regional data file for that region (Texas and California).
 - [`epe_brazil_consumption_monthly`](#epe_brazil_consumption_monthly): One Brazilian state's electricity consumption or consumers in one market class (captive or free) and sector in one month, from EPE's Statistical Yearbook raw data.
 - [`epra_kenya_electricity_annual`](#epra_kenya_electricity_annual): One fiscal year's value of one Kenyan generation capacity (by grid kind and technology) or electricity consumption (by customer category) measure, from EPRA's Energy and Petroleum Statistics Reports.
 - [`equity_fundamentals_quarterly`](#equity_fundamentals_quarterly): One statement line of one company for one period as one filing reported it (a later filing that repeats the period is a row of its own).
@@ -1828,6 +1830,81 @@ Variables (21):
 | `solar_power_lt10kw` | Solar power production, installations under 10 kW | MWh | 31250 | 2024-12-31T23:00:00Z | 2026-10-13T23:00:00Z |
 | `solar_power_self_con` | Self-consumption of solar power | MWh | 31250 | 2024-12-31T23:00:00Z | 2026-10-13T23:00:00Z |
 | `unknown_prod` | Production of unknown type | MWh | 31250 | 2024-12-31T23:00:00Z | 2026-10-13T23:00:00Z |
+
+### `epa_avert_co2_rates_annual`
+
+One AVERT region's (or EPA's weighted national average's) avoided CO2 rate for one resource shape in one year, 2017 to 2023, as EPA's AVERT v4.3 emission rates workbook gives it.
+
+Shape: series. Keys: `entity`, `variable`, `ts_utc`. License: public; tier: source. Rows read on 2026-12-14: 604.
+
+- **Time:** ts_utc is the year's 1 January (UTC), naming the year of the fleet the rate was modeled on; freq P1Y.
+- **Revisions:** Rewritten whole by each run from EPA's workbook of 11 April 2024; vintage is the workbook's own modified time, so a revised workbook replaces every row.
+- **Source:** epa:avert_rates U.S. Environmental Protection Agency, AVERT v4.3 Avoided Emission Rates 2017-2023 (April 2024) (https://www.epa.gov/avert/avoided-emission-rates-generated-avert)
+- **Method note:** [`docs/methods/avert_marginal.md`](../methods/avert_marginal.md)
+- **Cite as:** EPA. Via the Energy Research Warehouse (ERW), table `epa_avert_co2_rates_annual`.
+
+| Column | Label | Unit | Type | Values | Empty cells |
+|---|---|---|---|---|---|
+| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station) | none | text | avert:california, avert:carolinas, avert:central, avert:florida, avert:mid_atlantic, avert:midwest, avert:national, avert:new_england, avert:new_york, avert:northwest, avert:rocky_mountains, avert:southeast, avert:southwest, avert:tennessee, avert:texas | 0 |
+| `variable` | What was measured (a price, a load, a count), in snake_case | none | text | see the variables below | 0 |
+| `ts_utc` | The time of the observation, in UTC | none | utc time | 2017-01-01T00:00:00Z, 2018-01-01T00:00:00Z, 2019-01-01T00:00:00Z, 2020-01-01T00:00:00Z, 2021-01-01T00:00:00Z, 2022-01-01T00:00:00Z, 2023-01-01T00:00:00Z | 0 |
+| `value` | The number observed, in the row's unit | the row's unit column | number | 429.30413 to 887.398024; 604 distinct | 0 |
+| `unit` | The unit of the row's value | none | text | kgCO2/MWh | 0 |
+| `freq` | How long the interval of the row is | none | text | P1Y | 0 |
+| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX) | none | empty | no cell holds a value | 604 |
+| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm) | none | empty | no cell holds a value | 604 |
+| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH) | none | text | California, Carolinas, Central, Florida, Mid-Atlantic, Midwest, National (EPA's weighted average), New England, New York, Northwest, Rocky Mountains, Southeast, Southwest, Tennessee, Texas | 0 |
+| `source` | The publisher and its report or product, as organization:report_id (ercot:NP4-190-CD) | none | text | epa:avert_rates | 0 |
+| `source_url` | The address of the exact document the row was read from | none | text | https://www.epa.gov/system/files/documents/2024-04/avert_emission_rates_04-11-24_0.xlsx | 0 |
+| `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-12-10T19:16:52Z | 0 |
+| `vintage` | When the publisher published the document the value came from, in UTC | none | utc time | 2024-04-12T15:27:39Z | 0 |
+
+Variables (8):
+
+| Variable | Label | Unit | Rows | First | Last |
+|---|---|---|---|---|---|
+| `co2_rate_avoided_distributed_pv` | CO2 avoided per MWh of distributed solar added, in kg CO2 per MWh | kgCO2/MWh | 105 | 2017-01-01T00:00:00Z | 2023-01-01T00:00:00Z |
+| `co2_rate_avoided_distributed_pv_storage` | CO2 avoided per MWh of distributed solar paired with storage added, in kg CO2 per MWh | kgCO2/MWh | 15 | 2023-01-01T00:00:00Z | 2023-01-01T00:00:00Z |
+| `co2_rate_avoided_offshore_wind` | CO2 avoided per MWh of offshore wind added, in kg CO2 per MWh | kgCO2/MWh | 49 | 2017-01-01T00:00:00Z | 2023-01-01T00:00:00Z |
+| `co2_rate_avoided_onshore_wind` | CO2 avoided per MWh of onshore wind added, in kg CO2 per MWh | kgCO2/MWh | 105 | 2017-01-01T00:00:00Z | 2023-01-01T00:00:00Z |
+| `co2_rate_avoided_portfolio_ee` | CO2 avoided per MWh of a portfolio energy-efficiency shape, in kg CO2 per MWh | kgCO2/MWh | 105 | 2017-01-01T00:00:00Z | 2023-01-01T00:00:00Z |
+| `co2_rate_avoided_uniform_ee` | CO2 avoided per MWh of a uniform reduction in every hour, in kg CO2 per MWh | kgCO2/MWh | 105 | 2017-01-01T00:00:00Z | 2023-01-01T00:00:00Z |
+| `co2_rate_avoided_utility_pv` | CO2 avoided per MWh of utility-scale solar added, in kg CO2 per MWh | kgCO2/MWh | 105 | 2017-01-01T00:00:00Z | 2023-01-01T00:00:00Z |
+| `co2_rate_avoided_utility_pv_storage` | CO2 avoided per MWh of utility-scale solar paired with storage added, in kg CO2 per MWh | kgCO2/MWh | 15 | 2023-01-01T00:00:00Z | 2023-01-01T00:00:00Z |
+
+### `epa_avert_marginal_co2_hourly`
+
+One AVERT region's marginal CO2 rate in one hour of 2023, worked from EPA's AVERT v4.3 regional data file for that region (Texas and California).
+
+Shape: series. Keys: `entity`, `variable`, `ts_utc`. License: public; tier: source. Rows read on 2026-12-14: 17520.
+
+- **Time:** ts_utc is the hour's start in UTC; the regional data files are in local standard hours (UTC-6 for Texas, UTC-8 for California), shifted to UTC; freq PT1H.
+- **Revisions:** Rewritten whole by each run from EPA's two regional data files of 2023; vintage is each file's own modified time.
+- **Source:** epa:avert_rdf U.S. Environmental Protection Agency, AVERT v4.3 regional data files for 2023 (April 2024) (https://www.epa.gov/avert/download-avert)
+- **Method note:** [`docs/methods/avert_marginal.md`](../methods/avert_marginal.md)
+- **Cite as:** EPA. Via the Energy Research Warehouse (ERW), table `epa_avert_marginal_co2_hourly`.
+
+| Column | Label | Unit | Type | Values | Empty cells |
+|---|---|---|---|---|---|
+| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station) | none | text | avert:california, avert:texas | 0 |
+| `variable` | What was measured (a price, a load, a count), in snake_case | none | text | see the variables below | 0 |
+| `ts_utc` | The time of the observation, in UTC | none | utc time | 2023-01-01T06:00:00Z to 2024-01-01T07:00:00Z; more than 5000 distinct | 0 |
+| `value` | The number observed, in the row's unit | the row's unit column | number | -891.4446 to 867.4245; 2238 distinct | 0 |
+| `unit` | The unit of the row's value | none | text | kgCO2/MWh | 0 |
+| `freq` | How long the interval of the row is | none | text | PT1H | 0 |
+| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX) | none | empty | no cell holds a value | 17520 |
+| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm) | none | empty | no cell holds a value | 17520 |
+| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH) | none | text | California AVERT region, 2023 fleet, Texas AVERT region, 2023 fleet | 0 |
+| `source` | The publisher and its report or product, as organization:report_id (ercot:NP4-190-CD) | none | text | epa:avert_rdf | 0 |
+| `source_url` | The address of the exact document the row was read from | none | text | https://www.epa.gov/system/files/documents/2024-04/avert-rdf-2023-epa_netgen_pmvocnh3-california-20240223-1159.xlsx, https://www.epa.gov/system/files/documents/2024-04/avert-rdf-2023-epa_netgen_pmvocnh3-texas-20240223-2023.xlsx | 0 |
+| `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-12-10T19:17:41Z, 2026-12-10T19:17:42Z | 0 |
+| `vintage` | When the publisher published the document the value came from, in UTC | none | utc time | 2024-04-09T15:27:20Z, 2024-04-09T15:39:11Z | 0 |
+
+Variables (1):
+
+| Variable | Label | Unit | Rows | First | Last |
+|---|---|---|---|---|---|
+| `co2_rate_marginal` | CO2 per MWh of fossil net generation displaced at the hour's regional fossil load, by AVERT's load bins, in kg CO2 per MWh | kgCO2/MWh | 17520 | 2023-01-01T06:00:00Z | 2024-01-01T07:00:00Z |
 
 ### `epe_brazil_consumption_monthly`
 

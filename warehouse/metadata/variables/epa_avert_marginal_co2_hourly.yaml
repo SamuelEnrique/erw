@@ -1,0 +1,139 @@
+# The codebook's metadata of table epa_avert_marginal_co2_hourly (warehouse/codebook/build_variables.py; chain 630).
+# Read fields are rewritten from the table by the script; written fields (row, time, vintage_rule,
+# label, unit, missing_meaning, source_name, documented_by, particular) are kept. Shared column names
+# are defined in _shared.yaml.
+table: epa_avert_marginal_co2_hourly
+family: ''
+shape: series
+row: One AVERT region's marginal CO2 rate in one hour of 2023, worked from EPA's AVERT v4.3 regional data file for that region
+  (Texas and California).
+time: ts_utc is the hour's start in UTC; the regional data files are in local standard hours (UTC-6 for Texas, UTC-8 for California),
+  shifted to UTC; freq PT1H.
+vintage_rule: Rewritten whole by each run from EPA's two regional data files of 2023; vintage is each file's own modified
+  time.
+keys:
+- entity
+- variable
+- ts_utc
+license: public
+tier: source
+interval: PT1H
+source:
+- name: epa:avert_rdf U.S. Environmental Protection Agency, AVERT v4.3 regional data files for 2023 (April 2024)
+  url: https://www.epa.gov/avert/download-avert
+cite: EPA. Via the Energy Research Warehouse (ERW), table `epa_avert_marginal_co2_hourly`.
+method: docs/methods/avert_marginal.md
+header_title: the marginal CO2 rate of each hour of 2023, Texas and California, by AVERT's displacement on EPA's AVERT v4.3
+  regional data files (chain 840, session 15801)
+header_shape: 'Shape: series (docs/datastandard.md v0). entity avert:texas, avert:california; variable co2_rate_marginal (kgCO2
+  per MWh of fossil net generation displaced); ts_utc the hour''s start (the RDF''s local standard hours: UTC-6 Texas, UTC-8
+  California); freq PT1H; node the region and fleet year.'
+read:
+  date: '2026-12-14'
+  rows: 17520
+  key_duplicates: 0
+columns:
+- name: entity
+  shared: true
+  type: text
+  values:
+    list:
+      avert:california: 8760
+      avert:texas: 8760
+  missing_cells: 0
+- name: variable
+  shared: true
+  type: text
+  values:
+    see: variables
+  missing_cells: 0
+- name: ts_utc
+  shared: true
+  type: utc time
+  values:
+    distinct: more than 5000
+    earliest: '2023-01-01T06:00:00Z'
+    latest: '2024-01-01T07:00:00Z'
+  missing_cells: 0
+- name: value
+  shared: true
+  type: number
+  values:
+    distinct: 2238
+    lowest: -891.4446
+    highest: 867.4245
+  missing_cells: 0
+- name: unit
+  shared: true
+  type: text
+  values:
+    list:
+      kgCO2/MWh: 17520
+  missing_cells: 0
+- name: freq
+  shared: true
+  type: text
+  values:
+    list:
+      PT1H: 17520
+  missing_cells: 0
+- name: geo
+  shared: true
+  type: empty
+  values:
+    note: no cell holds a value
+  missing_cells: 17520
+- name: market
+  shared: true
+  type: empty
+  values:
+    note: no cell holds a value
+  missing_cells: 17520
+- name: node
+  shared: true
+  type: text
+  values:
+    list:
+      California AVERT region, 2023 fleet: 8760
+      Texas AVERT region, 2023 fleet: 8760
+  missing_cells: 0
+- name: source
+  shared: true
+  type: text
+  values:
+    list:
+      epa:avert_rdf: 17520
+  missing_cells: 0
+- name: source_url
+  shared: true
+  type: text
+  values:
+    list:
+      https://www.epa.gov/system/files/documents/2024-04/avert-rdf-2023-epa_netgen_pmvocnh3-california-20240223-1159.xlsx: 8760
+      https://www.epa.gov/system/files/documents/2024-04/avert-rdf-2023-epa_netgen_pmvocnh3-texas-20240223-2023.xlsx: 8760
+  missing_cells: 0
+- name: retrieved_at
+  shared: true
+  type: utc time
+  values:
+    list:
+      '2026-12-10T19:17:41Z': 8760
+      '2026-12-10T19:17:42Z': 8760
+  missing_cells: 0
+- name: vintage
+  shared: true
+  type: utc time
+  values:
+    list:
+      '2024-04-09T15:27:20Z': 8760
+      '2024-04-09T15:39:11Z': 8760
+  missing_cells: 0
+variables:
+- name: co2_rate_marginal
+  label: CO2 per MWh of fossil net generation displaced at the hour's regional fossil load, by AVERT's load bins, in kg CO2
+    per MWh
+  unit: kgCO2/MWh
+  rows: 17520
+  first: '2023-01-01T06:00:00Z'
+  last: '2024-01-01T07:00:00Z'
+second_look: null

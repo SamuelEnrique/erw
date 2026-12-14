@@ -225,6 +225,34 @@ def live_flag(table, live_names, review=None):
     return "review" if table in review else "yes"
 
 
+# Chain 900 (session 21001): the hub histories' daily append lines, as warehouse/metadata/build_coverage.py reads them
+# (chain 840, row FW31). From 10 December build_coverage.py set a table's last_run to the later of its 'Retrieved:'
+# run and these, while this loader still read the 'Retrieved:' run alone: on 11 December the two disagreed on
+# iso_hub_prices_history and the daily run's load was refused ("coverage describes the run 2026-12-11T15:14:39Z, the
+# file is from 2026-11-30T04:00:30Z"). Both now read the header by the same rule; tests/test_c900_load_header.py
+# holds them to it.
+APPENDED_RUNS = (re.compile(r"Appended: (\d{8}T\d{6}Z) \(UTC\) by warehouse/connectors/hub_history\.py"),
+                 re.compile(r"newest (?:appended )?run (\d{8}T\d{6}Z) \(UTC\) by warehouse/connectors/hub_history\.py"))
+
+
+def header_run(header):
+    """The run a table's header names, as build_coverage.last_run reads it: the first 'Retrieved:' run, or the later
+    run of the hub histories' daily append where the header names one; '' when there is no 'Retrieved:' line."""
+    run = ""
+    for line in header:
+        m = re.search(r"Retrieved: (\d{8}T\d{6}Z)", line)
+        if m:
+            run = m.group(1)
+            break
+    if not run:
+        return ""
+    for line in header:
+        for rx in APPENDED_RUNS:
+            for m in rx.finditer(line):
+                run = max(run, m.group(1))
+    return dt.datetime.strptime(run, "%Y%m%dT%H%M%SZ").strftime(TS_FMT)
+
+
 def coverage_stale(cov, names, out=None):
     """Session 65: the tables whose coverage row no longer describes the file on this machine, as (table, reason).
 
@@ -241,18 +269,17 @@ def coverage_stale(cov, names, out=None):
             stale.append((n, "not in coverage.csv"))
             continue
         import csv
-        run = ""
+        header = []
         with open(os.path.join(out, n + ".csv"), encoding="utf-8", newline="") as f:
             pos = f.tell()
             line = f.readline()
             while line.startswith("#"):  # the provenance header; comment lines come only before the header row
-                m = re.search(r"Retrieved: (\d{8}T\d{6}Z)", line)
-                if m and not run:
-                    run = dt.datetime.strptime(m.group(1), "%Y%m%dT%H%M%SZ").strftime(TS_FMT)
+                header.append(line)
                 pos = f.tell()
                 line = f.readline()
             f.seek(pos)
             rows = sum(1 for _ in csv.reader(f)) - 1  # records, not lines: a quoted field may hold a line break
+        run = header_run(header)
         if str(by[n]["n_rows"]) != str(rows):
             stale.append((n, f"coverage says {by[n]['n_rows']} rows, the file holds {rows}"))
         elif by[n].get("last_run", "") != run:
