@@ -17,6 +17,7 @@ every release, read by no page). No request-level list exists for Texas: ERCOT p
 | PG&E | PG&E (California) | data-center pipeline by stage, February 2025 to September 2026 | no: stocks |
 | Brought current | NYISO, Grant County PUD, Bonneville, Alberta | today's copies; 32 more waits measured | yes |
 | By size class | Alberta, Bonneville, New York | request to energized by size | yes |
+| Alberta's data-centre load | Alberta (Canada) | Data Load MW by copy, November 2024 to December 2026 | no: stocks |
 
 ## What was read
 
@@ -317,3 +318,31 @@ written. Script `runs/c900/waits_by_size.py`, output `runs/c900/waits_by_size.ou
   of its 45 measured, at 2.37 to 4.86 months. Its measured requests with a number take 37.82 to 42.84 months by class.
   The overall figure and the by-class figures describe different requests.
 - New York's classes under 100 MW and Grant County PUD's one request: fewer than five measured, no median.
+
+## Alberta (Canada): data-centre load on the operator's project list, copy by copy (session 21026)
+
+From the copies of the Alberta Electric System Operator's connection project list already saved by `large_load_waits`
+(no request), read with the connector's own functions: the rows whose MW Type is "Data Load", not filed as Recently
+Energized or Recently Cancelled. Totals only. Script `runs/c900/aeso_data_load.py`, output
+`runs/c900/aeso_data_load.out` (every copy).
+
+| Copy date | Data Load projects in the stages | MW as written, summed |
+|---|---|---|
+| 2024-10-02 and before | 0 | 0 |
+| 2024-11-12 | 12 | 6,455.0 |
+| 2025-03-04 | 18 | 10,775.0 |
+| 2025-07-25 | 28 | 14,990.0 |
+| 2025-12-05 | 38 | 18,710.7 |
+| 2026-02-02 | 42 | 19,560.5 |
+| 2026-06-10 | 40 | 15,310.1 |
+| 2026-10-09 | 44 | 18,693.0 |
+| 2026-12-01 | 55 | 19,363.8 |
+
+- **The MW Type "Data Load" first stands in the copy of 12 November 2024.** Before it, a data centre carried another
+  load type, so this series cannot run earlier.
+- **Rows the series leaves out:** a generator listed with a load ("Gas + Data Load") is not taken by the connector's
+  reader. The operator's own deck of September 2025 states "over 20,000 MW of data centre load" on the list (a search
+  result's words, the deck not fetched), against 15,080.9 MW here on 2 September 2025. The gap is not measured.
+- Copies of March to May 2026 are not used: their own dates are not near the month they are named for (the connector's
+  rule). Every Data Load row in every copy carries a number.
+- Stocks, not waits. Canada, internal, as Alberta's waits are.
