@@ -47,7 +47,7 @@
    "subject": "transmission",
    "expect": "answer",
    "question": "How many MW of solar projects are active in SPP's interconnection queue?",
-   "seconds": 0.8
+   "seconds": 1.0
   },
   {
    "outcome": "answered",
@@ -73,7 +73,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "What was the average day-ahead price at ERCOT's Houston hub in September 2026?",
-   "seconds": 7.9
+   "seconds": 9.3
   },
   {
    "outcome": "answered",
@@ -99,7 +99,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "In how many hours of 2025 was the real-time price at ERCOT's West hub below zero?",
-   "seconds": 11.5
+   "seconds": 12.2
   },
   {
    "outcome": "refused",
@@ -134,7 +134,7 @@
    "subject": "power",
    "expect": "answer",
    "question": "How much wind and solar did SPP curtail in 2025?",
-   "seconds": 0.8
+   "seconds": 0.6
   },
   {
    "outcome": "answered",
@@ -154,7 +154,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "What was the average retail price of electricity for industrial customers in Texas in 2025?",
-   "seconds": 2.6
+   "seconds": 2.5
   },
   {
    "outcome": "answered",
@@ -276,7 +276,7 @@
    "subject": "oil",
    "expect": "answer",
    "question": "How much crude oil did Texas produce per day in 2025?",
-   "seconds": 0.8
+   "seconds": 0.9
   },
   {
    "outcome": "answered",
@@ -303,7 +303,7 @@
    "subject": "oil",
    "expect": "answer",
    "question": "What was the average WTI crude oil spot price in October 2026?",
-   "seconds": 0.7
+   "seconds": 0.9
   },
   {
    "outcome": "answered",
@@ -327,7 +327,7 @@
    "subject": "gas",
    "expect": "answer",
    "question": "How much working gas was in Lower 48 storage in the latest week, compared with a year before?",
-   "seconds": 0.7
+   "seconds": 1.0
   },
   {
    "outcome": "refused",
@@ -385,7 +385,7 @@
    "subject": "gas",
    "expect": "answer",
    "question": "How much LNG did the United States export in 2025?",
-   "seconds": 0.6
+   "seconds": 0.7
   },
   {
    "outcome": "answered",
