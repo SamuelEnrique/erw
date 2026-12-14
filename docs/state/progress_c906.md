@@ -58,12 +58,12 @@ worktree `erw-w2-c906`.
   no conflict. 43 files against main, 0 of `scripts/scv_freeze.py files` (339 lines), `check` exit 0. On it: the nine
   package files 425 passed on 3.12 and 437 on 3.14 (exit 0 both); the gate's private test and the six method-note
   readers 236 OK; the nine modules that read the landing files 139 OK.
-- 21:45 A mistake caught: a `;` chain went on after a branch switch failed (the doc tests had rewritten ten tracked
+- 21:40 A mistake caught: a `;` chain went on after a branch switch failed (the doc tests had rewritten ten tracked
   bytecode files under `warehouse/thesis`), and a revert started on the private branch. Aborted before any commit;
   the bytecode files put back. Each step is now guarded (`|| exit`).
-- 21:48 Row C906-1 for chain 900 (replaces C915-1) in `docs/state/landing_request_window1.md`, on
+- 21:45 Row C906-1 for chain 900 (replaces C915-1) in `docs/state/landing_request_window1.md`, on
   `wip/c906-private-ready` (pushed, `1a0891896`) and on this branch. It asks for the gate on Linux.
-- 21:50 The review page for Samuel begun: `docs/reviews/review-2026-12-14-window2-private.md`.
+- 21:45 The review page for Samuel begun: `docs/reviews/review-2026-12-14-window2-private.md`.
 - 21:46 Part B, session 22104: the meter run on the real `ercot_all_hub_prices_history`, the note's step 3 word for
   word, reading `C:\Users\Shared\Documents\erw\warehouse\output` read-only, the workspace in the scratch folder.
   The four commands exit 0 in about 10 seconds. The copy holds 140148 rows (from 1 June 2026 to the table's last
@@ -73,11 +73,11 @@ worktree `erw-w2-c906`.
   package, the table read in chunks, the header skipped by count) the run's figures again, largest difference 4e-15;
   `erw.license("ercot_all_hub_prices_history")` says public. No Stata on lab-desktop. The note gains a section for
   window 2.
-- 21:55 `wip/c906-private-ready` brought up to the private branch (docs only; the one conflict, the row both carry, kept
+- 21:49 `wip/c906-private-ready` brought up to the private branch (docs only; the one conflict, the row both carry, kept
   as the ready branch's). Row C906-1 now names its code by `bb28bbaa8` and says that later commits are documents and
-  `runs/c906` only. From here, documents go on `wip/c906-private-ready` alone; `wip/c915-private-data` stays at
-  `b91a445a7`.
-- 22:05 Part C, session 22105, begun on `wip/c906-large-load` (from `wip/c906-private-ready`). The second decision,
+  `runs/c906` only. `wip/c915-private-data` stays at `b91a445a7`. From 21:53 the documents go on
+  `wip/c906-large-load`, which carries the ready branch.
+- 21:53 Part C, session 22105, begun on `wip/c906-large-load` (from `wip/c906-private-ready`). The second decision,
   as `docs/architecture/three-phases.md` names the decisions ("which site, which battery or which contract",
   answered in dollars and tons): a large load's own contract on its own intervals. The design: the meter kind for the
   intervals and the terms kind for the contract, under one label. Five public tables beside them, each `public` by
