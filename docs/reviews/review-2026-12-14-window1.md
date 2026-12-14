@@ -2,8 +2,43 @@
 
 Short bullets, newest first. Times UTC. Model spend: USD 0. Progress, one line a step: `docs/state/progress_c900.md`.
 
+## Where each part stands (12:57 UTC)
+
+- **The daily run:** the Supabase load step's fault of 11 December is mended and landed (11:29). Today's 14:00 run
+  shows whether it is green; read here after it.
+- **AVERT's two tables:** registered and landed (12:33).
+- **A, the impact pathway:** done, `docs/accelerator/impact_pathway.md`, every line from `runs/c900/`.
+- **B, Monday's path:** walked, `docs/reviews/demo-2026-12-14.md` (one row a step, with the fallback).
+- **C, ancillary income between two bounds:** built and checked on a local build (internal view, ERCOT only; reviewer
+  links 0 faults). It lands after 14:30 PST.
+- **D, SPP's wind gap:** SPP's posted 2025 files equal the table; they agree with the monitor's page 82, not its page 54. SPP stays internal until you say which it must match.
+- **E, large-load waits:** Ontario followed (Canada, internal); Texas's history and Oncor's queue by quarter
+  (internal). Continuing.
+- **For your decision:** the branch `wip/c900-notes` (12:36 below).
+
 ## Newest first
 
+- **13:12 Part D, closed as far as SPP's data reach: no revision explains the 4.2 percent.** SPP's twelve
+  monthly files of 2025, as posted today, equal the table month by month (to 0.1 MWh). Wind redispatch and manual
+  curtailment averaged 1,313.6 MW. The market monitor prints 1,382 MW on page 54 and "just over 1,300 MW" on page
+  82 of the same report, and SPP's data agree with page 82. **For your decision:** which figure SPP must match before
+  it leaves the internal view.
+- **13:09 Part B, on the deployed site: load the Grid tab twice before the meeting.** The first load after a quiet
+  spell showed an hour six days old (2026-12-08 05:00 UTC) with "EIA has published nothing newer". The next load,
+  minutes later, showed 2026-12-13 04:00 UTC. The page serves its last copy and refreshes behind it. The demo sheet
+  says so in its pre-meeting step 3 and in step 5's fallback. The battery's CO2 rows read the same as on the build.
+- **13:05 Part E: PG&E's data-center pipeline by stage, February 2025 to September 2026** (internal; Part A cites it
+  as [E5]). From PG&E's quarterly earnings slides: 5,500 MW to 12,870 MW, of which 240 MW in construction in
+  September 2026. The first stage fell from 3,600 MW (December 2025) to 650 MW (March 2026), then rose to 8,200 MW
+  (June 2026), next to the decks' "2026 Cluster Study". These are stocks by stage, not waits.
+- **13:02 Landed: the window's documents** (merge `8e8b34acd`): parts A, B, D and E, this page and the after-freeze rows.
+  Live pages before and after: 29 pages, 0 differences.
+- **12:36 For your decision: delete the branch `wip/c900-notes`.** Before 12:33 it carried SPP's March 2025 file
+  (SPP's terms need written permission) and the screenshots and logs of the internal pages from the walks. The
+  repository is public, so that branch shows them to anyone. They are gone from its head, and nothing of them goes to
+  main: the notes land from a clean commit (`task/c900-notes-1`). The branch's history still holds them, and my force
+  push to rewrite it was refused. The copies stay on the data machine in `runs/c900/`. Notes continue on
+  `wip/c900-notes2`.
 - **12:33 Landed: EPA AVERT's two tables registered** (merge `01950e859`). They are in coverage, the license record
   and the codebook, held out of Redivis v1 and the live catalogue as late tables are. Live pages before and after:
   29 pages, 0 differences.

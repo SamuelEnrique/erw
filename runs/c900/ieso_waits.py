@@ -231,5 +231,19 @@ def read():
         print(f"{OUT}: {len(rows)} rows")
 
 
+def names():
+    """In each copy: the load proposals whose name says "data center" or "data centre" (the name's own words; a data
+    center not so named is not counted), their number, the MW the Size field states, and their status."""
+    for c in [c for c in captures() if os.path.exists(os.path.join(RAW, c["file"]))]:
+        dc = [r for r in load(c) if r["Type"] in LOAD_TYPES and re.search(r"data\s*cent(er|re)", r["Name"], re.I)]
+        mws = [re.match(r"\s*([\d.]+)\s*MW", re.sub(r"<[^>]+>", " ", r.get("Size") or "")) for r in dc]
+        stated = sum(float(m.group(1)) for m in mws if m)
+        st = {}
+        for r in dc:
+            st[r["SiaStatus"]] = st.get(r["SiaStatus"], 0) + 1
+        print(f"{c['first'][:10]}: {len(dc)} load proposals naming a data center; {stated:,.1f} MW stated"
+              f"{' (' + str(sum(1 for m in mws if not m)) + ' with no MW)' if any(not m for m in mws) else ''}; {st}")
+
+
 if __name__ == "__main__":
-    {"pull": pull, "read": read}[sys.argv[1]]()
+    {"pull": pull, "read": read, "names": names}[sys.argv[1]]()

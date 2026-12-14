@@ -323,7 +323,9 @@ def _read(path):
 # column names read badly as a chart's title, with the words a reader needs (the place is in the words)
 TITLE_WORDS = {
     ("ercot_large_load_status", "approved_to_energize_mw"): "large loads with ERCOT's approval to energize",
-    ("ercot_large_load_status", "observed_nonsimultaneous_peak_mw"): "ERCOT's approved large loads' own monthly peaks added together",
+    # chain 875 (reader A of datacenter try 6: "5,115 MW on 17 November 2026", the day ERCOT published October's peak):
+    # each value is dated by the report that gives it, and the title says so
+    ("ercot_large_load_status", "observed_nonsimultaneous_peak_mw"): "ERCOT's approved large loads' own monthly peaks added together, as ERCOT reported them on each date",
     ("ercot_large_load_status", "observed_simultaneous_peak_mw"): "ERCOT's approved large loads at their highest hour together",
     ("ercot_large_load_status", "new_submissions_mw"): "large-load requests newly submitted to ERCOT, MW",
     ("ercot_large_load_status", "new_submissions_count"): "large-load requests newly submitted to ERCOT",
@@ -336,6 +338,27 @@ TITLE_WORDS = {
     ("iso_curtailment_monthly", "caiso:ISO", "share_curtailed_pct"): "share of CAISO's wind and solar output curtailed in the month",
     ("iso_curtailment_monthly", "spp:SPP", "share_curtailed_pct"): "share of SPP's wind and solar output curtailed in the month",
     ("eia_capacity_factors_annual", "eia_epa_cf:nuclear:all", "capacity_factor"): "US nuclear capacity factor",
+    # chain 905 (the fit check, warehouse/thesis/fit.py): the series of derived tables offered from 14 December 2026, each
+    # titled with what it counts and where, so that a chart's title and a Fact say exactly that
+    ("ercot_storage_dam_awards_monthly", "ercot:esr_fleet", "revenue_total_usd_per_mw"): "day-ahead revenue per MW of ERCOT's battery fleet in the month (energy and ancillary services awarded day-ahead)",
+    ("ercot_storage_dam_awards_monthly", "ercot:esr_fleet", "revenue_ancillary_usd_per_mw"): "day-ahead ancillary service revenue per MW of ERCOT's battery fleet in the month",
+    ("ercot_storage_dam_awards_monthly", "ercot:esr_fleet", "revenue_energy_usd_per_mw"): "day-ahead energy revenue per MW of ERCOT's battery fleet in the month (energy sold less energy bought)",
+    ("ercot_storage_dam_awards_monthly", "ercot:esr_fleet", "mw"): "MW of ERCOT's battery fleet in its day-ahead disclosures, the month's average",
+    ("ercot_as_prices_monthly", "ercot:RRS", "mcpc_dam_mean"): "ERCOT's day-ahead price of Responsive Reserve capacity, the month's hourly average",
+    ("ercot_as_prices_monthly", "ercot:ECRS", "mcpc_dam_mean"): "ERCOT's day-ahead price of ERCOT Contingency Reserve capacity, the month's hourly average",
+    ("ercot_as_prices_monthly", "ercot:REGUP", "mcpc_dam_mean"): "ERCOT's day-ahead price of Regulation Up capacity, the month's hourly average",
+    ("ercot_as_prices_monthly", "ercot:REGDN", "mcpc_dam_mean"): "ERCOT's day-ahead price of Regulation Down capacity, the month's hourly average",
+    ("ercot_as_prices_monthly", "ercot:NSPIN", "mcpc_dam_mean"): "ERCOT's day-ahead price of Non-Spinning Reserve capacity, the month's hourly average",
+    ("caiso_curtailment_profile", "caiso:ISO", "battery_charging_mwh"): "energy CAISO's batteries charged in the month",
+    ("iso_queue_snapshot_summary", "iso_queue:caiso", "withdrawn_count"): "requests withdrawn from CAISO's interconnection queue in the year, by the queue's own withdrawal date",
+    ("iso_queue_snapshot_summary", "iso_queue:caiso", "withdrawn_mw"): "MW of requests withdrawn from CAISO's interconnection queue in the year, by the queue's own withdrawal date",
+    ("iso_queue_snapshot_summary", "iso_queue:caiso", "completed_count"): "requests in CAISO's interconnection queue that reached operation in the year",
+    ("iso_queue_snapshot_summary", "iso_queue:ercot", "completed_count"): "requests in ERCOT's interconnection queue that reached operation in the year",
+    ("iso_queue_snapshot_summary", "iso_queue:ercot", "completed_mw"): "MW of requests in ERCOT's interconnection queue that reached operation in the year",
+    ("iso_queue_snapshot_summary", "iso_queue:ercot", "entered_count"): "requests entering ERCOT's interconnection queue in the year",
+    ("afdc_station_counts_annual", "afdc_st:US", "ev_ports_dc_fast"): "public DC fast charging ports in the United States near the end of December",
+    ("afdc_station_counts_annual", "afdc_st:US", "ev_ports_level2"): "public Level 2 charging ports in the United States near the end of December",
+    ("afdc_station_counts_annual", "afdc_st:US", "ev_locations"): "public electric vehicle charging locations in the United States near the end of December",
 }
 # chain 825 (both verdicts on nuclear try 2, 6 and 6 of 10: "none of the charts measures the niche ... such as the NRC's
 # approved uprates by year"): series computed from an events table of the warehouse, each from its rows as they stand.
@@ -344,10 +367,29 @@ TITLE_WORDS = {
 EVENT_SERIES = [
     {"id": "erw:nrc_license_actions|nrc_uprates:US|approved_mwt_cumulative", "source": "ERW", "table": "nrc_license_actions",
      "entity": "nrc_uprates:US", "variable": "approved_mwt_cumulative", "unit": "MWt", "freq": "P1Y",
-     "title": "megawatts thermal of power uprates the NRC has approved in total, United States"},
+     "title": "megawatts thermal of power uprates the NRC has approved in total, United States",
+     # chain 875: the NRC's page prints a total beside its rows that differs from their sum (the table's header gives both);
+     # the chart is the rows summed, and its source line says so
+     "how": "the uprates of the NRC's list of approvals, summed row by row"},
     {"id": "erw:nrc_license_actions|nrc_uprates:US|approved_count_cumulative", "source": "ERW", "table": "nrc_license_actions",
      "entity": "nrc_uprates:US", "variable": "approved_count_cumulative", "unit": "count", "freq": "P1Y",
-     "title": "power uprates the NRC has approved in total, United States"},
+     "title": "power uprates the NRC has approved in total, United States",
+     # chain 875: the NRC's list numbers its rows (1 to 172 as read on 23 October 2026); a reader of try 8 compared another
+     # NRC page's count
+     "how": "the numbered rows of the NRC's list of approved power uprates, counted"},
+    # chain 905 (the fit check: the niche "projects that leave the interconnection queue" had no series of its own; the
+    # cohort counts of the queue summaries are the status now of a year's entrants, not the year's withdrawals): the
+    # requests Berkeley Lab's Queued Up file marks withdrawn, by the year of their withdrawal date. The file is through
+    # 2025; a withdrawn request with no withdrawal date (about a third in the 2026 edition) is in no year, and the source
+    # line says so
+    {"id": "erw:lbnl_interconnection_queue|lbnl_withdrawn:US|withdrawn_count", "source": "ERW", "table": "lbnl_interconnection_queue",
+     "entity": "lbnl_withdrawn:US", "variable": "withdrawn_count", "unit": "count", "freq": "P1Y",
+     "title": "interconnection requests withdrawn in the year, United States (Berkeley Lab's Queued Up file, by withdrawal date)",
+     "how": "the requests Berkeley Lab's Queued Up file marks withdrawn, counted by the year of their withdrawal date; a withdrawn request with no withdrawal date is counted in no year"},
+    {"id": "erw:lbnl_interconnection_queue|lbnl_withdrawn:US|withdrawn_mw", "source": "ERW", "table": "lbnl_interconnection_queue",
+     "entity": "lbnl_withdrawn:US", "variable": "withdrawn_mw", "unit": "MW", "freq": "P1Y",
+     "title": "MW of interconnection requests withdrawn in the year, United States (Berkeley Lab's Queued Up file, by withdrawal date)",
+     "how": "the capacity of the requests Berkeley Lab's Queued Up file marks withdrawn, summed by the year of their withdrawal date; a withdrawn request with no withdrawal date is counted in no year"},
 ]
 EVENT_TABLES = {e["table"] for e in EVENT_SERIES}
 
@@ -368,6 +410,25 @@ def event_points(table, variable, df, now):
             if y in by.index:
                 n, mwt = n + int(by.loc[y, "n"]), mwt + float(by.loc[y, "mwt"])
             out.append((f"{y}-01-01", round(mwt, 1) if variable == "approved_mwt_cumulative" else float(n)))
+        return out
+    if table == "lbnl_interconnection_queue":
+        # chain 905: the withdrawn requests by the year of their withdrawal date, to the file's own last year (its header's
+        # "requests through the end of YYYY") and to the last ended year, whichever is earlier
+        w = df[(df["q_status"] == "withdrawn") & (df["wd_date"].astype(str).str.match(r"^\d{4}-"))].copy()
+        w["y"] = pd.to_numeric(w["wd_date"].astype(str).str[:4], errors="coerce")
+        w["m"] = pd.to_numeric(w["capacity_mw"], errors="coerce")
+        w = w.dropna(subset=["y"])
+        if w.empty:
+            return []
+        last = int(now[:4]) - 1
+        through = pd.to_numeric(df.get("q_year"), errors="coerce").max() if "q_year" in df.columns else None
+        if through == through and through is not None:
+            last = min(last, int(through))
+        by = w.groupby("y").agg(n=("m", "size"), mw=("m", "sum"))
+        out = []
+        for y in range(max(int(by.index.min()), 2000), last + 1):
+            n, mw = (int(by.loc[y, "n"]), float(by.loc[y, "mw"])) if y in by.index else (0, 0.0)
+            out.append((f"{y}-01-01", round(mw, 1) if variable == "withdrawn_mw" else float(n)))
         return out
     raise RuntimeError(f"no event series for {table}")
 
@@ -397,7 +458,32 @@ DERIVED_OK = {
     "carbon_intensity_monthly": None,
     "state_generation_mix_monthly": None,
     "iso_curtailment_monthly": None,
+    # chain 905 (the fit check, warehouse/thesis/fit.py, 14 December 2026): derived tables that measure a niche's own
+    # question, each with the variables that read plainly month by month or year by year (titles in TITLE_WORDS). ERCOT's
+    # battery fleet as its 60-day disclosures give it: what the fleet was awarded
+    # day-ahead, per MW of the fleet (docs/methods/ercot_storage_dam_awards.md); the duration classes are not offered (a class's MW
+    # moves as resources join it: ENTITY_ONLY)
+    "ercot_storage_dam_awards_monthly": {"revenue_total_usd_per_mw": "day-ahead revenue per MW", "revenue_ancillary_usd_per_mw": "day-ahead ancillary revenue per MW",
+                                         "revenue_energy_usd_per_mw": "day-ahead energy revenue per MW", "mw": "MW of the fleet"},
+    # ERCOT's reserve prices by month: the mean of the day-ahead clearing prices for capacity (the maximum and minimum
+    # are one hour each, not offered)
+    "ercot_as_prices_monthly": {"mcpc_dam_mean": "day-ahead clearing price for capacity, the month's hourly average"},
+    # CAISO's batteries charging, beside its curtailment (the hourly profile columns are not offered)
+    "caiso_curtailment_profile": {"battery_charging_mwh": "energy CAISO's batteries charged in the month"},
+    # the queues' own yearly counts: withdrawn, reached operation and entered in the year, by the queue's own dates
+    # (one snapshot a grid; the snapshot's own rows are not offered: YEARLY_ROWS_ONLY)
+    "iso_queue_snapshot_summary": {"withdrawn_count": "requests withdrawn in the year", "withdrawn_mw": "MW withdrawn in the year",
+                                   "completed_count": "requests that reached operation in the year", "completed_mw": "MW that reached operation in the year",
+                                   "entered_count": "requests entering the queue in the year"},
 }
+# chain 905: tables whose coverage interval names snapshot rows beside yearly ones; only the yearly rows are offered
+YEARLY_ROWS_ONLY = {"iso_queue_snapshot_summary"}
+# chain 905: a derived table offered for some of its entities only
+ENTITY_ONLY = {"ercot_storage_dam_awards_monthly": {"ercot:esr_fleet"}}
+FULL_YEARS_ONLY.add("iso_queue_snapshot_summary")      # the queues' snapshots of October 2026 hold part of 2026
+# chain 905 (storage try 1, run 402deb: "USD 50 per MW in September 2026, down 90%", a month of which the table held two
+# days): a table whose monthly sums count the days it held is drawn for whole months only, by its own day counts
+WHOLE_MONTHS_ONLY = {"ercot_storage_dam_awards_monthly": ("days_held", "days_in_month")}
 
 
 # Session 12410 (window 3's hostile read T9): a change computed from one project or a handful ("26.9 months in 1999" was one
@@ -469,6 +555,20 @@ def one_chart_a_measure(picks, by_id, log=None):
         # chain 825 (run 53088e drew three of four trends from ERCOT's one large-load report, two of them its two peaks):
         # at most two charts from one table
         t = e.get("table") if e.get("source") == "ERW" else None
+        # chain 845 (both readers of storage try 5: "Texas is named and not measured"; the table's national total and
+        # California had taken its two charts, and ERCOT's own series was refused as the third): a place's series takes
+        # the chart of the national total of the same variable, which is the sum the places make
+        if t and tables.get(t, 0) >= 2 and not str(e.get("entity", "")).startswith("us:"):
+            tot = next((m for m in out if (by_id.get(out[m]["id"]) or {}).get("table") == t
+                        and str((by_id.get(out[m]["id"]) or {}).get("entity", "")).startswith("us:")
+                        and (by_id.get(out[m]["id"]) or {}).get("variable") == e.get("variable")), None)
+            if tot is not None:
+                if log:
+                    log(f"  trend {tot}: {out[tot]['id']} is the national total of what trend {n}'s series ({picks[n]['id']}) measures in one place, "
+                        f"and the table {t} has two charts; the place is drawn and the total is not")
+                seen = {k_: v for k_, v in seen.items() if v[0] != tot}
+                del out[tot]
+                tables[t] -= 1
         if t and tables.get(t, 0) >= 2:
             if log:
                 log(f"  trend {n}: {picks[n]['id']} would be the third chart from the table {t}; the trend is not drawn")
@@ -482,6 +582,8 @@ def one_chart_a_measure(picks, by_id, log=None):
 
 def title_of(table, entity, variable):
     """A series' title as a chart shows it: what it measures, then where, without the warehouse's codes."""
+    if (table, entity, variable) in TITLE_WORDS:      # chain 905: the words written for one series stand first
+        return TITLE_WORDS[(table, entity, variable)]
     words = (DERIVED_OK.get(table) or {}).get(variable) if isinstance(DERIVED_OK.get(table), dict) else None
     own = TITLE_WORDS.get((table, entity, variable)) or TITLE_WORDS.get((table, variable)) or next((e["title"] for e in EVENT_SERIES if (e["table"], e["entity"], e["variable"]) == (table, entity, variable)), None)
     if not words and own:
@@ -491,6 +593,17 @@ def title_of(table, entity, variable):
     where = where.replace(":", ", ").replace("_", " ")
     where = {"us": "United States", "US": "United States", "us, all": "United States, all technologies", "nus": "United States"}.get(where, where)
     return f"{what}, {where}"
+
+
+def part_months(df, table, entity):
+    """Chain 905: the months (YYYY-MM-DD of ts_utc) an entity of a WHOLE_MONTHS_ONLY table held in part, by the table's
+    own day counts: a month with fewer days held than its days, or with no count, is held in part."""
+    held_v, full_v = WHOLE_MONTHS_ONLY[table]
+    days = df[df["entity"] == entity]
+    held_ = {str(t)[:10]: _num(v) for t, v in zip(days.loc[days["variable"] == held_v, "ts_utc"], days.loc[days["variable"] == held_v, "value"])}
+    full_ = {str(t)[:10]: _num(v) for t, v in zip(days.loc[days["variable"] == full_v, "ts_utc"], days.loc[days["variable"] == full_v, "value"])}
+    return {str(t)[:10] for t in days["ts_utc"]
+            if held_.get(str(t)[:10]) is None or full_.get(str(t)[:10]) is None or held_[str(t)[:10]] < full_[str(t)[:10]]}
 
 
 def warehouse_catalog(table_dir, log=None):
@@ -504,7 +617,9 @@ def warehouse_catalog(table_dir, log=None):
     # the source tables, and (chain 805) the ERW's own yearly and monthly summaries of the interconnection queues, the
     # generator pipeline, demand growth, peak against capacity, carbon intensity and the nuclear fleet, each computed by
     # a method note from public tables and read on its own page; their source line names the ERW table
-    keep = cov[(cov["license"] == "public") & cov["interval"].isin(["P1M", "P1Y", "P1W"])
+    # chain 905: a table of yearly rows beside its snapshot rows (iso_queue_snapshot_summary, interval ";P1Y") is kept for
+    # its yearly rows alone (YEARLY_ROWS_ONLY)
+    keep = cov[(cov["license"] == "public") & (cov["interval"].isin(["P1M", "P1Y", "P1W"]) | cov["table"].isin(list(YEARLY_ROWS_ONLY)))
                & (((cov["derived"] == "no") & (pd.to_numeric(cov["n_nodes"], errors="coerce").fillna(999) <= 40)) | cov["table"].isin(list(DERIVED_OK)))]
     out = []
     for _, c in keep.iterrows():
@@ -519,6 +634,11 @@ def warehouse_catalog(table_dir, log=None):
             continue
         if not {"entity", "variable", "ts_utc", "value"} <= set(df.columns):
             continue
+        if c["table"] in YEARLY_ROWS_ONLY and "freq" in df.columns:
+            df = df[df["freq"] == "P1Y"]
+        if c["table"] in WHOLE_MONTHS_ONLY:      # chain 905: a month held in part is no value of the catalog's span
+            part_ = {(e, t) for e in df["entity"].unique() for t in part_months(df, c["table"], e)}
+            df = df[[(e, t[:10]) not in part_ for e, t in zip(df["entity"], df["ts_utc"])]]
         unit = "unit" in df.columns
         g = df.groupby(["entity", "variable"] + (["unit"] if unit else []))
         for key, part in g:
@@ -527,6 +647,8 @@ def warehouse_catalog(table_dir, log=None):
             ent, var = key[0], key[1]
             allowed = DERIVED_OK.get(c["table"], None) if c["table"] in DERIVED_OK else None
             if isinstance(allowed, dict) and var not in allowed:
+                continue
+            if c["table"] in ENTITY_ONLY and ent not in ENTITY_ONLY[c["table"]]:
                 continue
             out.append({"id": f"erw:{c['table']}|{ent}|{var}", "source": "ERW", "table": c["table"], "entity": ent, "variable": var,
                         "unit": key[2] if unit else "", "freq": c["interval"], "title": title_of(c["table"], ent, var),
@@ -729,11 +851,20 @@ def pull(entry, count, table_dir=None, log=None, raw_dir=None):
             df = pd.DataFrame({"entity": entry["entity"], "variable": entry["variable"], "unit": entry.get("unit", ""),
                                "ts_utc": [p for p, _ in ev], "value": [v for _, v in ev]})
         part = df[(df["entity"] == entry["entity"]) & (df["variable"] == entry["variable"])]
+        if entry["table"] in YEARLY_ROWS_ONLY and "freq" in part.columns:      # chain 905: the yearly rows alone
+            part = part[part["freq"] == "P1Y"]
+        if entry["table"] in WHOLE_MONTHS_ONLY:      # chain 905: months the table held in part are not drawn
+            part_ = part_months(df, entry["table"], entry["entity"])
+            if log and set(part["ts_utc"].str[:10]) & part_:
+                log(f"    {entry['id']}: {', '.join(t[:7] for t in sorted(set(part['ts_utc'].str[:10]) & part_))} held in part (days held below the month's days); not drawn")
+            part = part[~part["ts_utc"].str[:10].isin(part_)]
         # session 12410 (window 3's hostile read T2): a publisher's projection (eia411's x_projected, made in 2016) is
         # not an observation, and is not drawn as one
         if "x_projected" in part.columns:
             part = part[part["x_projected"].astype(str).str.lower() != "projected"]
         if entry.get("unit") and "unit" in df.columns:
+            if entry["unit"] == "percent" and not (part["unit"] == "percent").any():      # a saved run's series, shown in percent from the table's ratio
+                entry = dict(entry, unit="ratio")
             part = part[part["unit"] == entry["unit"]]
         pts = sorted((r["ts_utc"][:10], _num(r["value"])) for _, r in part.iterrows())
         if entry["table"] in FULL_YEARS_ONLY and pts and pts[-1][0][:4] == now[:4]:
@@ -750,6 +881,13 @@ def pull(entry, count, table_dir=None, log=None, raw_dir=None):
         if not retrieved:      # chain 825: "Retrieved: 20261023T205539Z (UTC)"
             m = re.search(r"[Rr]etrieved[^0-9]*(\d{4})(\d{2})(\d{2})T", head)
             retrieved = f"{m.group(1)}-{m.group(2)}-{m.group(3)}" if m else ""
+        # chain 905 (reader a of storage try 2: October 2026's reserve prices, from a table retrieved on 20 October, set
+        # against a whole October 2025): a month that had not ended when its table was retrieved is not drawn
+        if (str(entry.get("freq", "")).upper() in ("P1M", "MONTHLY") and pts and retrieved
+                and str(pts[-1][0])[:7] == retrieved[:7] and entry["table"] not in WHOLE_MONTHS_ONLY):
+            if log:
+                log(f"    {entry['id']}: {str(pts[-1][0])[:7]} had not ended when the table was retrieved ({retrieved}); not drawn")
+            pts = pts[:-1]
         url, note = f"erw:{entry['table']}", f"ERW table {entry['table']}"
     elif src == "EIA":
         key = os.environ.get("EIA_API_KEY") or _env_key("EIA_API_KEY")
@@ -825,8 +963,19 @@ def pull(entry, count, table_dir=None, log=None, raw_dir=None):
         pts = thin_ends(pts, counts, log, entry["id"])
         if len(pts) < 3:
             raise RuntimeError(f"{len(pts)} values counting {MIN_COUNT} or more: too few to draw")
-    return {"id": entry["id"], "source": src, "title": entry["title"], "unit": entry.get("unit") or "", "freq": entry["freq"], "url": redact(url),
+    unit = entry.get("unit") or ""
+    pts, unit, note = ratio_as_percent(pts, unit, note)
+    return {"id": entry["id"], "source": src, "title": entry["title"], "unit": unit, "freq": entry["freq"], "url": redact(url),
             "retrieved": retrieved, "points": pts, "cut": cut, "note": note}
+
+
+def ratio_as_percent(pts, unit, note=""):
+    """A series its table keeps as a ratio between 0 and 1 (a capacity factor of 0.911) is handed on in percent (91.1):
+    the same figure as its publisher prints it. Chain 845: both readers of the nuclear report of 10 December met
+    "0.911" beside the publisher's own "91%". Any other series is returned as it came."""
+    if (unit or "").strip().lower() != "ratio" or not pts or not all(isinstance(v, (int, float)) and 0 <= v <= 1 for _p, v in pts):
+        return pts, unit, note
+    return [[p, round(v * 100, 4)] for p, v in pts], "percent", (note + "; " if note else "") + "the table's ratio shown as percent"
 
 
 def parse_fredgraph(body, sid):
@@ -855,6 +1004,29 @@ def _env_key(name):
         return None
 
 
+def year_to_date(vals, unit, plain=str):
+    """Chain 845 (a reader of storage try 4: one month's curtailment set against the same month a year before, "747%
+    more" off a low month, while the report never gave the year's total its own values show): for a monthly series of
+    energy (a unit in Wh), the sum of the latest year's months to date and of the same months a year earlier, with the
+    change between them, when every one of those months is held in both years. Else nothing."""
+    if not re.search(r"Wh\b", unit or "") or not vals or not re.fullmatch(r"\d{4}-\d{2}-01", str(vals[-1][0])[:10]):
+        return []
+    by = {str(p)[:7]: float(v) for p, v in vals}
+    year, last_m = int(str(vals[-1][0])[:4]), int(str(vals[-1][0])[5:7])
+    now = [by.get(f"{year}-{m:02d}") for m in range(1, last_m + 1)]
+    then = [by.get(f"{year - 1}-{m:02d}") for m in range(1, last_m + 1)]
+    if last_m < 3 or None in now or None in then or not sum(then):
+        return []
+    a, b = sum(then), sum(now)
+    c = (b - a) / abs(a) * 100
+    months = f"January to {MONTH_NAMES[last_m - 1]}"
+    return [f"sum of {months} {year}: {plain(round(b, 3))}; sum of {months} {year - 1}: {plain(round(a, 3))}; "
+            f"change in the year to date, {months} {year - 1} to {months} {year}: {c:.0f}% ({c:.1f}%)"]
+
+
+MONTH_NAMES = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
+
+
 def describe(s, for_writer=False):
     """The series' numbers as text, for the literal-number check of the sentence written about it: every value with
     its period, then the first and the latest value and the change between them, as the sentence may state them."""
@@ -872,7 +1044,10 @@ def describe(s, for_writer=False):
     def change(a, b, words):
         if a[1] and a[0] != b[0]:
             c = (b[1] - a[1]) / abs(a[1]) * 100
-            extra.append(f"{words} {a[0]} to {b[0]}: {c:.0f}% ({c:.1f}%), a difference of {plain(round(b[1] - a[1], 6))}")
+            # chain 905 (reader a of storage try 2: "It is 100% below its highest value"): a fall that rounds to all of it
+            # is given as what is left, which a reader can say ("less than 1% of it")
+            left = f"; the latest is {abs(b[1] / a[1]) * 100:.2g}% of it, say \"less than 1% of\"" if round(c) <= -99 and abs(b[1] / a[1]) < 0.01 else ""
+            extra.append(f"{words} {a[0]} to {b[0]}: {c:.0f}% ({c:.1f}%), a difference of {plain(round(b[1] - a[1], 6))}{left}")
     vals = [p for p in pts if p[1] is not None]
     recent = annual = False
     if len(vals) >= 3:
@@ -895,6 +1070,7 @@ def describe(s, for_writer=False):
                 if then is not None and then[0] != first[0]:
                     change(then, last, words)
                     recent = True
+        extra += year_to_date(vals, s.get("unit") or "", plain) if not annual else []
         hi, lo = max(vals, key=lambda p: p[1]), min(vals, key=lambda p: p[1])
         extra.append(f"highest value {plain(hi[1])} in {hi[0]}; lowest value {plain(lo[1])} in {lo[0]}")
         if hi[0] not in (first[0], last[0]):

@@ -1,0 +1,127 @@
+1. fit check: 'Merchant battery storage in ERCOT' (listed): 5 series a run can draw of 11 that fit; fits
+  question: How much battery storage operates in ERCOT, and what do ERCOT's markets pay it for energy and reserves?
+  fits: erw:storage_buildout_monthly|iso:ercot|battery_operating_mw (2015-01-01 to 2026-10-01): battery storage operating in ERCOT at each month's end, MW (EIA-860M)
+  fits: erw:storage_buildout_monthly|iso:ercot|battery_operating_mw_net_added_12m (2016-01-01 to 2026-10-01): battery power added in ERCOT, net, in the twelve months to each month
+  fits: erw:ercot_storage_dam_awards_monthly|ercot:esr_fleet|revenue_total_usd_per_mw (2025-12-01 to 2026-09-01): what ERCOT's battery fleet was awarded day-ahead, per MW, each month (ERCOT's 60-day disclosures)
+  fits: erw:ercot_storage_dam_awards_monthly|ercot:esr_fleet|revenue_ancillary_usd_per_mw (2025-12-01 to 2026-09-01): the fleet's day-ahead ancillary service revenue per MW
+  fits: erw:ercot_as_prices_monthly|ercot:ECRS|mcpc_dam_mean (2023-06-01 to 2026-10-01): ERCOT's day-ahead clearing prices for reserve capacity, the services batteries sell, by month
+  fits, not drawn with the others (a measure counted already, or a third chart of one table): erw:storage_buildout_monthly|iso:ercot|battery_operating_mwh
+  fits, not drawn with the others (a measure counted already, or a third chart of one table): erw:ercot_storage_dam_awards_monthly|ercot:esr_fleet|revenue_energy_usd_per_mw
+  fits, not drawn with the others (a measure counted already, or a third chart of one table): erw:ercot_as_prices_monthly|ercot:NSPIN|mcpc_dam_mean
+  fits, not drawn with the others (a measure counted already, or a third chart of one table): erw:ercot_as_prices_monthly|ercot:REGDN|mcpc_dam_mean
+  fits, not drawn with the others (a measure counted already, or a third chart of one table): erw:ercot_as_prices_monthly|ercot:REGUP|mcpc_dam_mean
+  fits, not drawn with the others (a measure counted already, or a third chart of one table): erw:ercot_as_prices_monthly|ercot:RRS|mcpc_dam_mean
+  held nearest: erw:storage_buildout_monthly|us:total|battery_operating_mw (2015-01-01 to 2026-10-01): battery storage operating in the United States
+  held nearest: erw:storage_buildout_monthly|iso:caiso|battery_operating_mw (2015-01-01 to 2026-10-01): battery storage operating in CAISO
+  held nearest: erw:ercot_storage_dam_awards_monthly|ercot:esr_fleet|mw (2025-12-01 to 2026-09-01): shares the niche's words
+2. fit check: 'Time to connect new power plants to the grid' (listed): 4 series a run can draw of 12 that fit; fits
+  question: How long does a new power plant wait from its interconnection request to operation, and how much capacity enters and leaves the wait?
+  fits: erw:interconnection_durations_summary|lbnl_durations:caiso|median_months (2006-01-01 to 2025-01-01): median months from interconnection request to operation, by the year projects began operating (Berkeley Lab)
+  fits: erw:interconnection_queue_summary|queue:ercot:all|mw_entered (2002-01-01 to 2025-01-01): MW of requests entering the interconnection queues in the year
+  fits: erw:interconnection_agreements_by_grid|interconnection_agreements:caiso|mw_signed_in_year (2017-01-01 to 2025-01-01): MW of interconnection agreements signed in the year
+  fits: erw:lbnl_interconnection_queue|lbnl_withdrawn:US|withdrawn_mw (2000-01-01 to 2025-01-01): MW withdrawn from US queues in the year
+  fits, not drawn with the others (a measure counted already, or a third chart of one table): erw:interconnection_durations_summary|lbnl_durations:ercot|median_months
+  fits, not drawn with the others (a measure counted already, or a third chart of one table): erw:interconnection_durations_summary|lbnl_durations:southeast|median_months
+  fits, not drawn with the others (a measure counted already, or a third chart of one table): erw:interconnection_durations_summary|lbnl_durations:us|median_months
+  fits, not drawn with the others (a measure counted already, or a third chart of one table): erw:interconnection_durations_summary|lbnl_durations:west|median_months
+  fits, not drawn with the others (a measure counted already, or a third chart of one table): erw:interconnection_queue_summary|queue:us:all|mw_entered
+  fits, not drawn with the others (a measure counted already, or a third chart of one table): erw:interconnection_agreements_by_grid|interconnection_agreements:ercot|mw_signed_in_year
+  fits, not drawn with the others (a measure counted already, or a third chart of one table): erw:interconnection_agreements_by_grid|interconnection_agreements:us|mw_signed_in_year
+  fits, not drawn with the others (a measure counted already, or a third chart of one table): erw:interconnection_agreements_by_grid|interconnection_agreements:west|mw_signed_in_year
+  does not fit: erw:interconnection_queue_summary|queue:caiso:all|mw_entered: its last value is for 2023
+3. fit check: 'Projects that leave the interconnection queue' (listed): 4 series a run can draw of 5 that fit; fits
+  question: How many interconnection requests withdraw from the queues each year, and how many reach operation instead?
+  fits: erw:lbnl_interconnection_queue|lbnl_withdrawn:US|withdrawn_count (2000-01-01 to 2025-01-01): requests withdrawn from US queues in the year (Berkeley Lab, by withdrawal date)
+  fits: erw:lbnl_interconnection_queue|lbnl_withdrawn:US|withdrawn_mw (2000-01-01 to 2025-01-01): MW withdrawn from US queues in the year (Berkeley Lab, by withdrawal date)
+  fits: erw:iso_queue_snapshot_summary|iso_queue:caiso|withdrawn_count (2006-01-01 to 2025-01-01): requests withdrawn from CAISO's queue in the year, by its own dates
+  fits: erw:iso_queue_snapshot_summary|iso_queue:caiso|completed_count (2005-01-01 to 2025-01-01): requests in CAISO's or ERCOT's queue that reached operation in the year
+  fits, not drawn with the others (a measure counted already, or a third chart of one table): erw:iso_queue_snapshot_summary|iso_queue:ercot|completed_count
+  held nearest: erw:interconnection_queue_summary|queue:us:all|mw_entered (1995-01-01 to 2025-01-01): MW entering US queues in the year
+  held nearest: erw:interconnection_durations_summary|lbnl_durations:us|median_months (1999-01-01 to 2025-01-01): median months from request to operation, US
+4. fit check: 'Curtailed wind and solar power and where the surplus goes' (listed): 3 series a run can draw of 4 that fit; fits
+  question: How much wind and solar output do the grids curtail, and what takes up the surplus (batteries charging, exports, flexible load)?
+  fits: erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh (2014-06-01 to 2026-11-01): CAISO's solar output curtailed in the month, MWh
+  fits: erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct (2014-05-01 to 2026-10-01): the share of CAISO's wind and solar output curtailed in the month
+  fits: erw:caiso_curtailment_profile|caiso:ISO|battery_charging_mwh (2025-09-01 to 2026-11-01): the energy CAISO's batteries charged in the month: where midday surplus goes
+  fits, not drawn with the others (a measure counted already, or a third chart of one table): erw:iso_curtailment_monthly|caiso:ISO|curtailed_wind_mwh
+  held nearest: erw:storage_buildout_monthly|iso:caiso|battery_operating_mw (2015-01-01 to 2026-10-01): battery storage operating in CAISO
+5. fit check: 'US LNG export terminals' (listed): 3 series a run can draw of 17 that fit; fits
+  question: How much liquefied natural gas do US terminals export, and at what price?
+  fits: erw:eia_gas_trade_monthly|eia:N9133US2|export_volume (2015-01-01 to 2026-09-01): US LNG exports in the month, all terminals (EIA)
+  fits: erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YCAM-Z00_MMCF|export_volume (2019-05-01 to 2026-09-01): LNG exports of one terminal in the month (EIA)
+  fits: erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YCAM-Z00_DMCF|export_price (2022-01-01 to 2026-09-01): the price of one terminal's LNG exports in the month (EIA)
+  fits, not drawn with the others (a measure counted already, or a third chart of one table): erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YCCPL-Z00_MMCF|export_volume
+  fits, not drawn with the others (a measure counted already, or a third chart of one table): erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YCPT-Z00_MMCF|export_volume
+  fits, not drawn with the others (a measure counted already, or a third chart of one table): erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YCRP-Z00_MMCF|export_volume
+  fits, not drawn with the others (a measure counted already, or a third chart of one table): erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YELBA-Z00_MMCF|export_volume
+  fits, not drawn with the others (a measure counted already, or a third chart of one table): erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YFPT-Z00_MMCF|export_volume
+  fits, not drawn with the others (a measure counted already, or a third chart of one table): erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YPLAQ-Z00_MMCF|export_volume
+  fits, not drawn with the others (a measure counted already, or a third chart of one table): erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume
+  fits, not drawn with the others (a measure counted already, or a third chart of one table): erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YCCPL-Z00_DMCF|export_price
+  fits, not drawn with the others (a measure counted already, or a third chart of one table): erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YCPT-Z00_DMCF|export_price
+  fits, not drawn with the others (a measure counted already, or a third chart of one table): erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YCRP-Z00_DMCF|export_price
+  fits, not drawn with the others (a measure counted already, or a third chart of one table): erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YELBA-Z00_DMCF|export_price
+  fits, not drawn with the others (a measure counted already, or a third chart of one table): erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YFPT-Z00_DMCF|export_price
+  fits, not drawn with the others (a measure counted already, or a third chart of one table): erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YPLAQ-Z00_DMCF|export_price
+  fits, not drawn with the others (a measure counted already, or a third chart of one table): erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price
+6. fit check: 'Public EV fast charging in the US' (listed): 3 series a run can draw of 3 that fit; fits
+  question: How many public fast-charging ports does the US have each year, and how many electric vehicles do they serve?
+  fits: erw:afdc_station_counts_annual|afdc_st:US|ev_ports_dc_fast (2014-01-01 to 2025-01-01): public DC fast charging ports in the US near each year's end (DOE AFDC)
+  fits: erw:afdc_station_counts_annual|afdc_st:US|ev_locations (2007-01-01 to 2025-01-01): public EV charging locations in the US near each year's end
+  fits: erw:afdc_vehicle_registrations_annual|afdc_reg:US|registrations_ev (2016-01-01 to 2025-01-01): battery electric vehicles registered in the US (DOE AFDC)
+  held nearest: erw:afdc_station_counts_annual|afdc_st:US|ev_ports_level2 (2014-01-01 to 2025-01-01): public Level 2 ports
+7. fit check: 'Renewable natural gas for transport (D3 RINs)' (listed): 2 series a run can draw of 2 that fit; fits
+  question: How much biogas-based fuel is produced for transport under the Renewable Fuel Standard, and what credits does it earn?
+  fits: erw:epa_rfs_rins_monthly|epa_rfs:d3|rins_generated (2012-04-01 to 2026-09-01): cellulosic (D3) RINs generated each month (EPA EMTS); in 2025, 1,206 million of the 1,291 million were from renewable natural gas, CNG or LNG
+  fits: erw:carb_lcfs_credit_prices|carb:lcfs_credit|credit_price_weekly_avg (2022-04-11 to 2026-11-09): California's Low Carbon Fuel Standard credit price, weekly (a second credit RNG earns)
+  held nearest: erw:epa_rfs_rins_monthly|epa_rfs:d6|rins_generated (2010-07-01 to 2026-09-01): conventional (D6) RINs, mostly corn ethanol
+  held nearest: erw:eia_capacity_factors_monthly|eia_epa_cf:natural_gas:combined_cycle|capacity_factor (2023-01-01 to 2025-12-01): shares the niche's words
+  held nearest: erw:eia_capacity_factors_monthly|eia_epa_cf:natural_gas:combined_cycle|time_adjusted_capacity (2023-01-01 to 2025-12-01): shares the niche's words
+  held nearest: erw:eia_capacity_factors_monthly|eia_epa_cf:natural_gas:gas_turbine|capacity_factor (2023-01-01 to 2025-12-01): shares the niche's words
+8. fit check: 'Geothermal power in the US' (listed): 2 series a run can draw of 2 that fit; fits
+  question: How much geothermal power does the US generate and have in operation, and is it growing?
+  fits: eia:generation:GEO (): US net generation from geothermal, all sectors (EIA)
+  fits: erw:eia_capacity_factors_monthly|eia_epa_cf:geothermal:all|capacity_factor (2023-01-01 to 2025-12-01): US geothermal capacity factor, monthly (EIA)
+  does not fit: erw:eia_capacity_factors_monthly|eia_epa_cf:geothermal:all|time_adjusted_capacity: level since 2025: it measures no change of the last years
+  held nearest: erw:epa_ghg_inventory_annual|epa_ghgi:electric_power_industry|power:co2:geothermal (1990-01-01 to 2022-01-01): shares the niche's words
+9. fit check: 'US wood pellet production for export' (listed): 2 series a run can draw of 3 that fit; fits
+  question: How much wood pellet capacity operates in the US, and what do pellets sell for at home and abroad?
+  fits: erw:eia_wood_pellets_monthly|eia_wood_pellets:export:US|export_price (2016-01-01 to 2026-05-01): the price of US wood pellet exports (EIA)
+  fits: erw:eia_wood_pellets_monthly|eia_wood_pellets:sales:US-TOTAL|domestic_price (2016-01-01 to 2026-05-01): the price of wood pellets sold in the US (EIA)
+  fits, not drawn with the others (a measure counted already, or a third chart of one table): erw:eia_wood_pellets_monthly|eia_wood_pellets:capacity:US-TOTAL|facilities
+  held nearest: erw:eia_wood_pellets_monthly|eia_wood_pellets:capacity:US-TOTAL|fte_employees (2016-01-01 to 2026-05-01): shares the niche's words
+  held nearest: erw:eia_wood_pellets_monthly|eia_wood_pellets:capacity:EAST|facilities (2016-01-01 to 2026-05-01): shares the niche's words
+  held nearest: erw:eia_wood_pellets_monthly|eia_wood_pellets:capacity:EAST|fte_employees (2016-01-01 to 2026-05-01): shares the niche's words
+  held nearest: erw:eia_wood_pellets_monthly|eia_wood_pellets:capacity:SOUTH|facilities (2016-01-01 to 2026-05-01): shares the niche's words
+10. fit check: 'Uranium and enrichment for US reactors' (listed): 2 series a run can draw of 4 that fit; fits
+  question: Where does the uranium and enrichment US reactors buy come from, and at what price?
+  fits: erw:eia_uranium_marketing_annual|eia_uranium:us|purchased_foreign_origin (2003-01-01 to 2025-01-01): uranium of foreign origin bought by US reactor owners and operators (EIA)
+  fits: erw:eia_uranium_marketing_annual|eia_uranium:us|price_purchased_total (2003-01-01 to 2025-01-01): the weighted price US owners and operators paid for uranium (EIA)
+  fits, not drawn with the others (a measure counted already, or a third chart of one table): erw:eia_uranium_marketing_annual|eia_uranium:us|enrichment_foreign_origin
+  fits, not drawn with the others (a measure counted already, or a third chart of one table): erw:eia_uranium_marketing_annual|eia_uranium:us|enrichment_price
+  held nearest: erw:eia_uranium_marketing_annual|eia_uranium:us|enrichment_total (2003-01-01 to 2025-01-01): shares the niche's words
+  held nearest: erw:eia_uranium_marketing_annual|eia_uranium:us|enrichment_us_origin (2003-01-01 to 2025-01-01): shares the niche's words
+11. fit check: 'Datacenter time to power' (listed): 0 series a run can draw of 0 that fit; REFUSED
+  question: How many months does a data center wait from its request for power to its connection?
+  held nearest: erw:ercot_large_load_status|ercot:large_load|approved_to_energize_mw (2025-05-28 to 2026-06-19): large loads with ERCOT's approval to energize, MW (not a wait)
+  held nearest: erw:interconnection_durations_summary|lbnl_durations:us|median_months (1999-01-01 to 2025-01-01): power plants' months from request to operation, not loads'
+  Thesis Builder does not write "Datacenter time to power": the warehouse holds 0 current series that measure its own question (How many months does a data center wait from its request for power to its connection?), and a report needs 2. Held nearest: large loads with ERCOT's approval to energize (2025-05-28 to 2026-06-19); median months from interconnection request to operation, generation projects (power plants, not loads) that began operating in the year (Berkeley Lab), United States (1999-01-01 to 2025-01-01).
+12. fit check: 'Gas plants beside data centers' (listed): 0 series a run can draw of 0 that fit; REFUSED
+  question: How many megawatts of gas-fired plants are built or planned on or beside data center sites, year by year?
+  held nearest: erw:interconnection_queue_summary|queue:ercot:gas|mw_entered (2002-01-01 to 2025-01-01): gas-fired requests entering the queue (any buyer)
+  held nearest: erw:interconnection_queue_summary|queue:us:gas|mw_entered (1997-01-01 to 2025-01-01): gas-fired requests entering the queue (any buyer)
+  held nearest: erw:eia_capacity_factors_monthly|eia_epa_cf:natural_gas:combined_cycle|capacity_factor (2023-01-01 to 2025-12-01): the gas fleet's capacity factor
+  Thesis Builder does not write "Gas plants beside data centers": the warehouse holds 0 current series that measure its own question (How many megawatts of gas-fired plants are built or planned on or beside data center sites, year by year?), and a report needs 2. Held nearest: MW of requests entering the interconnection queue in the year, ercot, gas (2002-01-01 to 2025-01-01); MW of requests entering the interconnection queue in the year, us, gas (1997-01-01 to 2025-01-01); capacity factor, natural gas, combined cycle (2023-01-01 to 2025-12-01).
+13. fit check: 'Large-load waits for power, where they are measured' (listed): 0 series a run can draw of 0 that fit; REFUSED
+  question: How many months does a large load (a data center, a plant) wait from its request for power to its connection, where a grid or a utility measures it?
+  held nearest: erw:ercot_large_load_status|ercot:large_load|approved_to_energize_mw (2025-05-28 to 2026-06-19): large loads with ERCOT's approval to energize, MW (not a wait)
+  held nearest: erw:ercot_large_load_status|ercot:large_load|observed_simultaneous_peak_mw (2025-05-28 to 2026-06-19): ERCOT's approved large loads at their highest hour together (not a wait)
+  held nearest: erw:ercot_large_load_status|ercot:large_load|observed_nonsimultaneous_peak_mw (2025-05-28 to 2026-06-19): shares the niche's words
+  Thesis Builder does not write "Large-load waits for power, where they are measured": the warehouse holds 0 current series that measure its own question (How many months does a large load (a data center, a plant) wait from its request for power to its connection, where a grid or a utility measures it?), and a report needs 2. Held nearest: large loads with ERCOT's approval to energize (2025-05-28 to 2026-06-19); ERCOT's approved large loads at their highest hour together (2025-05-28 to 2026-06-19); ERCOT's approved large loads' own monthly peaks added together, as ERCOT reported them on each date (2025-05-28 to 2026-06-19).
+14. fit check: 'Nuclear restarts and uprates' (listed): 0 series a run can draw of 0 that fit; REFUSED
+  question: How many megawatts of uprates and restarts are approved and added to the US fleet, year by year?
+  does not fit: erw:nrc_license_actions|nrc_uprates:US|approved_mwt_cumulative: level since 2021: it measures no change of the last years
+  does not fit: erw:nrc_license_actions|nrc_uprates:US|approved_count_cumulative: level since 2021: it measures no change of the last years
+  held nearest: erw:nuclear_fleet_status|nuclear_fleet:US|capacity_mw (2007-01-01 to 2026-01-01): the whole fleet's capacity
+  held nearest: erw:eia_capacity_factors_annual|eia_epa_cf:nuclear:all|capacity_factor (2015-01-01 to 2025-01-01): the whole fleet's capacity factor
+  Thesis Builder does not write "Nuclear restarts and uprates": the warehouse holds 0 current series that measure its own question (How many megawatts of uprates and restarts are approved and added to the US fleet, year by year?), and a report needs 2. Held nearest: nuclear capacity in EIA's daily nuclear outage data (each reactor's highest day), United States (2007-01-01 to 2026-01-01); US nuclear capacity factor (2015-01-01 to 2025-01-01).

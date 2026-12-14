@@ -93,10 +93,28 @@ REPORT_MILLS += ("marketsandmarkets.com", "grandviewresearch.com", "precedencere
                  # the verdicts on the final round of 6 December: personal sites, stock-tip letters, content farms and
                  # round aggregators stood behind a loan total, a company's decision and four funding rounds, where the
                  # company's release or the established press gives the same fact
+                 # chain 845 (both readers of nuclear try 4): an IPO tip site and a personal newsletter stood behind a
+                 # withdrawn listing where the SEC's Form RW exists; a job board's dashboard behind the fleet's capacity
+                 # factor; a round aggregator beside the company's own release
+                 "iposcoop.com", "plymouthcountyobserver.substack.com", "nukeworker.com", "pulse2.com", "nuclearintelligencebrief.com",
+                 # chain 845 (both readers of datacenter try 4): a definition on a leasing index's page, Berkeley Lab's
+                 # figures on two content sites, a pause relayed by a coin news site. The deal databases the same readers
+                 # faulted (dealroom.co and its like) stay readable and labeled: the ruling of 8 October 2026
+                 "gpuleaseindex.com", "cryptonews.net", "commercialbuildersandcontractors.com", "secondwatt.com",
                  "karmactive.com", "safeguard.sh", "brownstoneresearch.com", "banthebots.org", "heygotrade.com",
                  "yournews.com", "streamlinefeed.co.ke", "bizpacreview.com", "fusionbenchmark.com", "smrintel.com",
                  "venturecapitaltracker.com", "jaredwatkins.com", "theinnovationattorney.com", "valueaddvc.com",
                  "techwiredaily.net", "dopeswagyolo.com", "unite.ai",
+                 # chain 845 (both readers of storage try 5 and of datacenter try 5): a broker's monthly roundup whose
+                 # rounds are credited to PitchBook and Crunchbase (no PitchBook figure anywhere, the owner's word of
+                 # 5 December), a press-release mirror, unsigned newsletters and story indexes behind a queue's size, a
+                 # fuel cell's delivery time and a share of capacity "likely to come online", and a list of startups
+                 # behind a company row. Vendors' own blogs stay readable (a company's site is its own word); a Risk or
+                 # an open question no longer stands on one alone (run.py, figure_floor)
+                 "castleplacement.com", "capitolhilltimes.com", "privatemarketsminute.com", "theboldnews.com",
+                 "transurfing-volatility.com", "megawatthorizon.com", "technotrenz.com", "reslink.org", "insidedeeptech.com",
+                 "abacusnews.com", "coradvisors.net", "globaldatacenterhub.com",      # not energystartups.org: the saved pages of session 147 cite it (its list stood behind Fluence's row; the floor and the status pass now hold that row)
+                 "andreagiusepperagno.substack.com", "avanzaenergy.substack.com", "mgrid.org",
                  # chain 825 (run 1a6cba of 10 December): an investing app's "statistics" page behind the fleet's figures,
                  # a site of machine-written articles behind the uprates' total, a story aggregator behind the restart
                  # dates and a writer's own site behind a restart's delay, each where EIA, the NRC or the company says it
@@ -114,7 +132,13 @@ REPORT_MILLS += ("marketsandmarkets.com", "grandviewresearch.com", "precedencere
                  "nextmsc.com", "forgeglobal.com",
                  # storage try 2: pages written by machines, a pitch-template seller, vendor lists and a personal library of PDFs
                  "mental-momentum.ai", "quickmarketpitch.com", "exa.ai", "citizenportal.ai", "deyeess.com",
-                 "tycorunenergy.com", "sabanakman.com")      # Sacra stays readable and labeled (tests 158 and 160, the ruling of 8 October)      # data vendors (cbinsights, dealroom, tracxn) stay readable and labeled: the ruling of 8 October
+                 "tycorunenergy.com", "sabanakman.com",
+                 # chain 905 (both readers of ERCOT storage try 1 of 14 December): machine-written market commentary behind a
+                 # market design's definition, a scraped company profile and a stock site behind a company row, content
+                 # sites behind a round and a definition, where the grid operator's or the company's own page says it
+                 "ainvest.com", "crustdata.com", "6ix.com", "igrownews.com", "howtostoreelectricity.com", "thedailyenergy.com",
+                 "battery-tech.net", "quantlogix.ai",
+                 "gccfbd.org", "interconnectionqueues.com")      # Sacra stays readable and labeled (tests 158 and 160, the ruling of 8 October)      # data vendors (cbinsights, dealroom, tracxn) stay readable and labeled: the ruling of 8 October
 SEARCH_BLOCKED = list(LICENSED_HOSTS) + list(REPORT_MILLS)
 # A report mill's release on a newswire (a run of 5 December cited "Electrical Asset Management Software Market
 # Outlook Report 2026-2035 ... 11.5% CAGR and 11.29 billion opportunity" on GlobeNewswire for its incumbents). The wires
@@ -126,6 +150,7 @@ MILL_RELEASE = re.compile(r"market[-_](size|share|report|outlook|forecast|analys
                           r"|\bcagr\b|[-_/](19|20)\d\d[-_](20)\d\d[-_/]", re.I)
 
 
+SPONSORED_PATH = re.compile(r"/(?:partner-content|sponsored(?:-content)?|sponsor-content|brand-?voice|paid-post|advertorial)/", re.I)
 MILL_PATH = re.compile(r"/(?:reports?|industry-reports?|market-reports?|industry-analysis)/[^/]*|market[-_](?:size|share|forecast)|[-_]cagr[-_]|[-_]market[-_](?:report|outlook)[-_](?:19|20)\d\d", re.I)
 
 
@@ -163,6 +188,10 @@ def blocked_host(url):
     hit = next((h for h in SEARCH_BLOCKED if host == h or host.endswith("." + h)), "")
     if not hit and any(host == h or host.endswith("." + h) for h in NEWSWIRES) and MILL_RELEASE.search(u.path or ""):
         hit = f"{host} (a market-report release)"
+    # chain 845 (storage try 5: POWER Magazine's "partner-content" page behind a fire at a plant): a page its publisher
+    # marks as paid for is not that publisher's reporting, on any host
+    if not hit and SPONSORED_PATH.search(u.path or ""):
+        hit = f"{host} (a page paid for by a sponsor)"
     # session 14500: a seller the list does not know yet is known by its address, on a commercial host only (a public
     # body's or a laboratory's own market report, nlr.gov's "2025 U.S. Geothermal Market Report", stays readable)
     if not hit and host.rsplit(".", 1)[-1] in ("com", "co", "io", "net", "biz", "info", "in") and MILL_PATH.search(u.path or ""):
@@ -250,15 +279,18 @@ class Researcher:
             s["cited"].append(cited)
         return s["id"]
 
-    def research(self, what, system, prompt, max_searches, erw_tools=True, max_turns=24, model=None):
+    def research(self, what, system, prompt, max_searches, erw_tools=True, max_turns=24, model=None, domains=None):
         """One agentic pass: web search and the warehouse's tools, until the model ends its turn. Returns the notes
         (text, with each cited passage marked with its source id). Session 169: `model` runs the pass on another
-        model than the run's; the small model (Haiku 4.5) takes the basic web search tool and no effort setting."""
+        model than the run's; the small model (Haiku 4.5) takes the basic web search tool and no effort setting.
+        Chain 845: `domains` limits the search to those hosts (the events stage's primary pages); the search tool
+        takes a list of allowed hosts or of blocked ones, never both, and no blocked host is ever on an allowed list."""
         import tools as erw_tools_mod
         m = model or self.model
         small = "haiku" in m
+        allowed = [d for d in (domains or []) if not blocked_host("https://" + d + "/")]
         tools = [{"type": "web_search_20250305" if small else "web_search_20260209", "name": "web_search", "max_uses": max_searches,
-                  "blocked_domains": SEARCH_BLOCKED}]
+                  **({"allowed_domains": allowed} if allowed else {"blocked_domains": SEARCH_BLOCKED})}]
         if erw_tools:
             tools = [dict(t) for t in erw_tools_mod.TOOLS] + tools
         msgs = [{"role": "user", "content": prompt}]
@@ -472,6 +504,9 @@ def check_numbers(r, text, ids, log, where):
     # name, not a figure; and a fact (a trend's, or the sentence at the head of a tab: "fact" in `where`) none of whose
     # figures a cited source holds is not kept with its figures tagged
     ident = {n for m in re.findall(r"\b[A-Z][A-Za-z]*-\d+(?:-\d+)+\b", text) for n in re.findall(r"\d+", m)}
+    # chain 905 (time-to-connect run f622a6: "... CLAI Ventures, 9Zero (not confirmed: 9)"): a name that begins with its
+    # digits (9Zero, 8 Rivers' "8Rivers", 3Degrees) is a name, not a figure
+    ident |= set(re.findall(r"\b(\d+)[A-Z][a-z]+\b", text))
     bad = [b for b in bad if b.replace(",", "") not in ident]
     figures = [n for n in re.findall(r"\d[\d,.]*", text) if n.rstrip(".,").replace(",", "") not in ident]
     if bad and pool and "fact" in where and len({b.rstrip(".,") for b in bad}) >= len({f.rstrip(".,") for f in figures}):
