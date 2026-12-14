@@ -165,6 +165,11 @@ worktree `erw-w2-c906`.
   landed). A run started from the site sets no override and reads the warehouse's own table. For 2025 that gives 65.3
   months, up from 61.4, where Berkeley Lab's own table gives 60.82, down from 62.71: the year's direction reverses.
   The niche's README says so.
+- 22:51 Part D: each ready chart's own Python file (`chart_N.py`, the table alone, no ERW code), run on its table
+  (the corrected copy where the chart reads one): the 20 ERW charts give their `chart_N.csv` byte for byte. Geothermal's
+  first chart reads EIA's API and needs a key, so it was not run (no request).
+- 22:48 The whole suite started on the Part C branch merged with main (`runs/c906/full_suite_c.out`); its result
+  goes here when it ends.
 
 ## To finish
 
