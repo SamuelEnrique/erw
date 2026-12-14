@@ -77,3 +77,17 @@ worktree `erw-w2-c906`.
   as the ready branch's). Row C906-1 now names its code by `bb28bbaa8` and says that later commits are documents and
   `runs/c906` only. From here, documents go on `wip/c906-private-ready` alone; `wip/c915-private-data` stays at
   `b91a445a7`.
+- 22:05 Part C, session 22105, begun on `wip/c906-large-load` (from `wip/c906-private-ready`). The second decision,
+  as `docs/architecture/three-phases.md` names the decisions ("which site, which battery or which contract",
+  answered in dollars and tons): a large load's own contract on its own intervals. The design: the meter kind for the
+  intervals and the terms kind for the contract, under one label. Five public tables beside them, each `public` by
+  `erw.license`:
+  - the hub's 15-minute price (`ercot_all_hub_prices_history`, as the meter run);
+  - the hour's average rate (`carbon_intensity_hourly`, `eia930:ERCO`, `intensity_demand`);
+  - the marginal rate (`epa_avert_marginal_co2_hourly`, `avert:texas`, by month and local standard hour, as
+    `warehouse/derived/battery_carbon_marginal.py` does);
+  - the waits to connect: Berkeley Lab's request-to-operation durations for ERCOT
+    (`interconnection_durations_summary`), labelled as generators' requests, not loads';
+  - ERCOT's own large load status report (`ercot_large_load_status`).
+
+  `large_load_waits` is internal (the method note: "not measured here" for Texas), so the run does not read it.
