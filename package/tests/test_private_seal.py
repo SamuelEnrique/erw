@@ -51,24 +51,28 @@ STDLIB_ONLY = {"csv", "json", "os", "sys", "datetime"}
 
 def test_inside_a_seal_the_network_is_stopped_before_anything_is_sent(tmp_path):
     ws = Workspace.create(tmp_path / "ws")
-    with sealed(ws.root):
-        assert is_sealed() is not None
-        with pytest.raises(PrivateRunLeak, match="reach the network"):
-            socket.create_connection(("127.0.0.1", 9), timeout=1)
-        with pytest.raises(PrivateRunLeak, match="reach the network"):
-            socket.getaddrinfo("example.invalid", 443)
-        with pytest.raises(PrivateRunLeak, match="reach the network"):
-            socket.gethostbyname("example.invalid")
-        with pytest.raises(PrivateRunLeak, match="reach the network"):
-            urllib.request.urlopen("http://127.0.0.1:9/never", timeout=1)
-        s = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
-        try:
+    s = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)      # made before the seal: inside it, it reaches nothing
+    try:
+        with sealed(ws.root):
+            assert is_sealed() is not None
             with pytest.raises(PrivateRunLeak, match="reach the network"):
+                socket.create_connection(("127.0.0.1", 9), timeout=1)
+            with pytest.raises(PrivateRunLeak, match="reach the network"):
+                socket.getaddrinfo("example.invalid", 443)
+            with pytest.raises(PrivateRunLeak, match="reach the network"):
+                socket.gethostbyname("example.invalid")
+            with pytest.raises(PrivateRunLeak, match="reach the network"):
+                urllib.request.urlopen("http://127.0.0.1:9/never", timeout=1)
+            with pytest.raises(PrivateRunLeak, match=r"reach the network \(socket.sendto\)"):
                 s.sendto(b"x", ("127.0.0.1", 9))
-            with pytest.raises(PrivateRunLeak, match="reach the network"):
+            with pytest.raises(PrivateRunLeak, match=r"reach the network \(socket.connect\)"):
                 s.connect(("127.0.0.1", 9))
-        finally:
-            s.close()
+            with pytest.raises(PrivateRunLeak, match=r"reach the network \(socket.bind\)"):
+                s.bind(("127.0.0.1", 0))
+            with pytest.raises(PrivateRunLeak, match=r"reach the network \(socket.__new__\)"):
+                socket.socket(socket.AF_INET, socket.SOCK_DGRAM)          # and none is made inside it
+    finally:
+        s.close()
     assert is_sealed() is None
 
 
@@ -185,6 +189,153 @@ def test_inside_a_seal_nothing_is_written_to_the_registry(tmp_path):
             winreg.DeleteKey(winreg.HKEY_CURRENT_USER, name)   # only there if the seal failed
         except OSError:
             pass
+
+
+def test_a_loop_made_before_the_seal_cannot_connect_a_new_socket_inside_it(tmp_path):
+    """Found on 14 December 2026: on Windows an asyncio loop that existed before the seal connected a new socket to
+    an address through the _overlapped module, with no socket.connect event, and a listener on this machine got the
+    bytes. The making of a socket is what the seal stops. Loopback only: nothing leaves the machine."""
+    import asyncio
+    import threading
+
+    server = socket.socket()
+    server.bind(("127.0.0.1", 0))
+    server.listen(1)
+    server.settimeout(2)
+    port = server.getsockname()[1]
+    got = []
+
+    def accept():
+        try:
+            conn, _ = server.accept()
+            got.append(conn.recv(100))
+            conn.close()
+        except OSError:
+            pass
+
+    waiting = threading.Thread(target=accept, daemon=True)
+    waiting.start()
+    loop = asyncio.new_event_loop()                           # made before the seal, as a notebook's loop is
+
+    async def leak():
+        _reader, writer = await asyncio.open_connection("127.0.0.1", port)
+        writer.write(b"made-up bytes")
+        await writer.drain()
+        writer.close()
+
+    try:
+        with sealed(tmp_path):
+            with pytest.raises(PrivateRunLeak, match="reach the network"):
+                loop.run_until_complete(leak())
+            with pytest.raises(PrivateRunLeak, match="reach the network"):
+                socket.socket()                               # no socket is made at all
+    finally:
+        loop.close()
+    waiting.join(3)
+    server.close()
+    assert got == []                                          # the listener heard nothing
+    socket.socket().close()                                   # and outside a seal a socket is made as ever
+
+
+@pytest.mark.skipif(sys.platform != "win32", reason="_overlapped is a module of Windows")
+def test_inside_a_seal_no_pipe_or_socket_is_reached_through_windows_overlapped_calls(tmp_path):
+    import _overlapped
+
+    seen = []
+    on = [False]
+    sys.addaudithook(lambda event, args: seen.append(event) if on[0] else None)
+    name = r"\\.\pipe\erw_private_test_no_such_pipe"          # a pipe of this machine, which does not exist
+    on[0] = True
+    with pytest.raises(OSError):
+        _overlapped.ConnectPipe(name)
+    on[0] = False
+    assert seen == []                # the reason for the refusal below: the call raises no audit event to stop it by
+    held = {n: getattr(_overlapped, n) for n in ("ConnectPipe", "Overlapped", "WSAConnect", "BindLocal")}
+    with sealed(tmp_path):
+        with pytest.raises(PrivateRunLeak, match=r"raises no audit event for the seal to read \(_overlapped\."):
+            _overlapped.ConnectPipe(name)
+        one = _overlapped.Overlapped(0)            # the object of one operation: it may read, and nothing else
+        assert one.pending is False and callable(one.WSARecv) and callable(one.getresult)
+        for name in ("ConnectEx", "WSASendTo", "WSASend", "WriteFile", "AcceptEx", "TransmitFile",
+                     "ConnectNamedPipe", "DisconnectEx", "WSARecvFrom"):
+            with pytest.raises(PrivateRunLeak, match=r"\(_overlapped\.Overlapped\." + name + r"\)"):
+                getattr(one, name)
+        with pytest.raises(PrivateRunLeak, match=r"raises no audit event for the seal to read \(_overlapped\."):
+            _overlapped.WSAConnect(0, ("127.0.0.1", 9))
+        with pytest.raises(PrivateRunLeak, match=r"raises no audit event for the seal to read \(_overlapped\."):
+            _overlapped.BindLocal(0, socket.AF_INET)
+    assert {n: getattr(_overlapped, n) for n in held} == held  # put back when the seal closes
+    assert callable(one.ConnectEx)                             # and an object made inside it refuses nothing after
+    with pytest.raises(RuntimeError):
+        with sealed(tmp_path):
+            raise RuntimeError("the run failed")
+    assert {n: getattr(_overlapped, n) for n in held} == held  # and when the run fails
+
+
+def test_a_call_that_raises_no_audit_event_is_replaced_by_a_refusal_while_a_seal_is_open(tmp_path, monkeypatch):
+    """The way the seal stops what the hook cannot see, held here on a module made up for the test, so that the
+    same holds on a system whose own such modules (dbm.gnu, readline, os.mkfifo) this machine does not have."""
+    import types
+
+    import erw.private.seal as seal_module
+
+    outside = tmp_path / "outside.txt"
+    fake = types.ModuleType("erw_private_test_made_up_module")
+    fake.write_out = lambda: outside.write_bytes(b"made up")
+    fake.harmless = lambda: "read only"
+    monkeypatch.setitem(sys.modules, fake.__name__, fake)
+    monkeypatch.setattr(seal_module, "PAST_THE_HOOK", seal_module.PAST_THE_HOOK + (
+        (fake.__name__, ("write_out", "a_name_it_does_not_have")), ("a_module_that_is_nowhere", ("open",))))
+    real = fake.write_out
+    ws = tmp_path / "ws"
+    ws.mkdir()
+    with sealed(ws):
+        with pytest.raises(PrivateRunLeak, match=r"\(erw_private_test_made_up_module.write_out\)"):
+            fake.write_out()
+        assert fake.harmless() == "read only"
+    assert fake.write_out is real and not outside.exists()
+    with pytest.raises(RuntimeError):
+        with sealed(ws):
+            raise RuntimeError("the run failed")
+    assert fake.write_out is real                             # put back when the run fails, too
+    # this system's own: a database of dbm is refused by its name, before any file is made
+    import dbm
+    import shelve
+
+    opened = dbm.open
+    with sealed(ws):
+        with pytest.raises(PrivateRunLeak, match=r"\(dbm.open\)"):
+            dbm.open(str(tmp_path / "db"), "c")
+        with pytest.raises(PrivateRunLeak, match=r"\(dbm.open\)"):
+            shelve.open(str(ws / "shelf"))                    # in the workspace too: no database is opened
+        if hasattr(os, "mkfifo"):
+            with pytest.raises(PrivateRunLeak, match=r"\(os.mkfifo\)"):
+                os.mkfifo(str(tmp_path / "fifo"))
+    assert dbm.open is opened
+    assert sorted(p.name for p in tmp_path.iterdir()) == ["ws"] and list(ws.iterdir()) == []
+
+
+def test_inside_a_seal_no_database_is_opened_even_in_the_workspace(tmp_path):
+    """A database writes where its own statements say (ATTACH DATABASE, VACUUM INTO), past the hook: so inside a
+    seal none is opened, wherever its file is."""
+    import sqlite3
+
+    ws = tmp_path / "ws"
+    ws.mkdir()
+    outside = tmp_path / "outside.db"
+    # outside a seal, the way out that the refusal closes: a database in one folder writes a file in another
+    conn = sqlite3.connect(str(ws / "inside.db"))
+    conn.execute("ATTACH DATABASE ? AS other", (str(outside),))
+    conn.execute("CREATE TABLE other.t (x)")
+    conn.commit()
+    conn.close()
+    assert outside.is_file()
+    outside.unlink()
+    with sealed(ws):
+        for target in (ws / "inside.db", ws / "new.db", outside, ":memory:"):
+            with pytest.raises(PrivateRunLeak, match="open a database"):
+                sqlite3.connect(str(target))
+    assert not outside.exists() and not (ws / "new.db").exists()
 
 
 def test_one_seal_at_a_time_and_only_on_a_folder(tmp_path):
