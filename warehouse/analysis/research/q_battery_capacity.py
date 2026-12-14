@@ -71,7 +71,11 @@ def compute(in_dir=None, question=None):
         raise NoData("the question names more than one year; this answer reads the batteries added in one")
     if years and not any(w in q for w in ADDED):
         raise NoData(f"the MW operating at a time in {years[0]} is not held (this table is EIA-860M's latest month only); "
-                     "the batteries that began operating in a year are")
+                     "the batteries that began operating in a year are"
+                     # session 23036 (the fifth thirty's gb06): the neighbour that holds a year-end is named, with what it does not hold
+                     + ("; the MW operating at each year's end is held for the United States and for the balancing areas of ERCOT, CAISO and "
+                        "the Southwest Power Pool, not by state (storage_buildout_monthly)" if place != "US" else
+                        "; the MW operating at each year's end is held (storage_buildout_monthly): ask for the end of each year"))
     d = read_table("eia860m_operating_generators", in_dir, keep=lambda c: (c["technology"] == "Batteries") & ((c["state"] == place) | (place == "US")))
     if years:
         d = d[d["operating_year"].astype(str).str[:4] == years[0]]

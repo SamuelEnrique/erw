@@ -47,8 +47,31 @@ def read_question(question):
     return (hubs[0] if hubs else "sp15"), bool(hubs), (years[0] if years else None)
 
 
+# chain 910 (session 23039, the fifth thirty's gb04): "the summer of 2025" is read as June, July and August of that year, whole, in
+# California's local standard time, and the card says so each time. One season only: a winter straddles two years and the question
+# does not say which, so winter, spring and autumn stay conditions this answer does not apply (engine.CONDITION refuses them)
+SUMMER_MONTHS = (6, 7, 8)
+SUMMER_WORDS = "June, July and August"
+CONDITIONS_READ = (r"\bsummers?\b",)
+
+
+def summer_asked(question):
+    q = " " + re.sub(r"\s+", " ", re.sub(r"[^a-z0-9 ]+", " ", (question or "").lower())) + " "
+    other = re.search(r" (winter|spring|autumn)s? ", q)
+    if other:      # the engine's list of conditions refuses these before this answer is asked; said here too, for an engine without that list
+        raise NoData(f"the question names a season this answer does not read ({other.group(1)}); it reads a whole year, or the summer of a year "
+                     f"named, as {SUMMER_WORDS} of that year")
+    if not re.search(r" summers? ", q):
+        return False
+    if re.search(r" (?:last|this|next|past|each|every) summers? | summers (?:of|since|from) | summer (?:peak|months? of (?!june)) ", q):
+        raise NoData("the question names a summer this answer does not read (last, this, each summer, or a part of one); it reads the summer of a year "
+                     f"named, as {SUMMER_WORDS} of that year")
+    return True
+
+
 def compute(in_dir=None, question=None):
     hub, named, year = read_question(question)
+    summer = summer_asked(question)
     ent = HUBS[hub]
     d = read_table("iso_hub_prices_history", in_dir, keep=lambda c: (c["entity"] == ent) & (c["variable"] == "lmp_dam"))
     if d.empty:
@@ -60,6 +83,23 @@ def compute(in_dir=None, question=None):
     need = {y: pd.date_range(f"{y}-01-01", f"{int(y) + 1}-01-01", freq="h", inclusive="left") for y in d["year"].unique()}
     held = d.groupby("year")["local"].nunique().to_dict()
     near = sorted(y for y in held if held[y] >= 0.99 * len(need[y]))
+    if summer:      # session 23039: the season's own hours are what must be held, so a summer of a year not yet whole is read
+        if year is None:
+            raise NoData(f"the question names a summer and no year; this answer reads the summer of a year named, as {SUMMER_WORDS} of that year")
+        season = pd.date_range(f"{year}-{SUMMER_MONTHS[0]:02d}-01", f"{year}-{SUMMER_MONTHS[-1] + 1:02d}-01", freq="h", inclusive="left")
+        g = d[(d["year"] == year) & d["local"].dt.month.isin(SUMMER_MONTHS)]
+        if len(g) < 0.99 * len(season):
+            raise NoData(f"the table holds {len(g):,} of the {len(season):,} hours of {SUMMER_WORDS} {year} at {hub.upper()}, under 99 percent")
+        lacking = sorted({h.strftime("%d %B").lstrip("0") for h in season.difference(pd.DatetimeIndex(g["local"]))})
+        rows = [{"hub": hub.upper(), "entity": ent, "hour_utc": r["ts_utc"], "usd_per_mwh": float(r["value"]), "table": TABLES[0], "read": r["retrieved_at"]}
+                for _, r in g.sort_values("ts_utc").iterrows()]
+        words = f"CAISO's {hub.upper()} hub" + ("" if named else " (the question names no hub: SP15, CAISO's southern hub, is read)")
+        when = f"the summer of {year} ({SUMMER_WORDS})"
+        kind = f"the summer of the year named, read as {SUMMER_WORDS}"
+        return rows, {"tables": [table_line(t_, in_dir) for t_ in TABLES], "hub": hub.upper(), "words": words, "year": year, "kind": kind,
+                      "hours_in_year": len(season), "lacking": lacking, "when": when, "summer": True,
+                      "asks": f"What was the day-ahead price at CAISO's {hub.upper()} hub in {when}: its highest and lowest hour, its hours below zero, "
+                              f"and its mean? ({kind})"}
     if year is not None:
         if year not in near:
             raise NoData(f"the table holds {held.get(year, 0):,} of the hours of {year} at {hub.upper()}, under 99 percent")
@@ -95,12 +135,13 @@ def numbers(rows):
 def card(rows, meta, n):
     whole = n["hours"] == meta["hours_in_year"]
     span = f"all {fmt(n['hours'], 0)} hours" if whole else f"the {fmt(n['hours'], 0)} of {fmt(meta['hours_in_year'], 0)} hours held"
-    sub = (f"In {meta['year']}, the day-ahead price at CAISO's {meta['hub']} hub was below zero in {fmt(n['negative_hours'], 0)} of {span}; its highest hour "
+    when = meta.get("when") or meta["year"]      # session 23039: "the summer of 2025 (June, July and August)" when a summer was asked
+    sub = (f"In {when}, the day-ahead price at CAISO's {meta['hub']} hub was below zero in {fmt(n['negative_hours'], 0)} of {span}; its highest hour "
            f"was USD {fmt(n['max_usd'], 2)} per MWh, on {local_day(n['max_hour_utc'])}, its lowest USD {fmt(n['min_usd'], 2)}, and its mean "
            f"USD {fmt(n['mean_usd'], 2)}")
-    gap = "" if whole else (f" The table lacks {meta['hours_in_year'] - n['hours']} hours of {meta['year']}, on {', '.join(meta['lacking'][:8])}"
+    gap = "" if whole else (f" The table lacks {meta['hours_in_year'] - n['hours']} hours of {when}, on {', '.join(meta['lacking'][:8])}"
                             f"{' and other days' if len(meta['lacking']) > 8 else ''}; an hour not held is not filled.")
-    why = (f"CAISO's day-ahead locational marginal price (OASIS PRC_LMP) at {meta['words']}, each hour of {meta['year']} in California's local standard "
+    why = (f"CAISO's day-ahead locational marginal price (OASIS PRC_LMP) at {meta['words']}, each hour of {when} in California's local standard "
            f"time ({meta['kind']}).{gap} The highest hour is the one beginning {n['max_hour_utc'][:13].replace('T', ' ')}:00 UTC; the lowest the one "
            f"beginning {n['min_hour_utc'][:13].replace('T', ' ')}:00 UTC. The mean is of the hours, not weighted by load; "
            f"{fmt(n['zero_or_below_hours'], 0)} hours were at zero or below.")
@@ -109,11 +150,12 @@ def card(rows, meta, n):
         m = (pd.Timestamp(r["hour_utc"]) + pd.Timedelta(hours=OFFSET)).strftime("%Y-%m")
         month[m] = month.get(m, 0) + (1 if r["usd_per_mwh"] < 0 else 0)
     ms = sorted(month)
-    chart = {"kind": "bars_free", "x": ms, "x_label": f"Month of {meta['year']}, CAISO {meta['hub']}",
+    chart = {"kind": "bars_free", "x": ms, "x_label": f"Month of {when}, CAISO {meta['hub']}",
              "series": [{"name": "Hours with a day-ahead price below zero", "type": "bar", "unit": "hours", "values": [month[m] for m in ms]}],
              "y_left_label": "hours", "decimals": 0}
     return {"title": TITLE, "subtitle": sub, "why": why, "chart": chart,
-            "callouts": [callout(f"CAISO {meta['hub']}, day-ahead", meta["year"], f"{fmt(n['negative_hours'], 0)} hours below zero",
+            "callouts": [callout(f"CAISO {meta['hub']}, day-ahead", f"summer {meta['year']}" if meta.get("summer") else meta["year"],
+                                 f"{fmt(n['negative_hours'], 0)} hours below zero",
                                  "highest hour", f"USD {fmt(n['max_usd'], 2)}")]}
 
 
@@ -172,7 +214,7 @@ SIDES = ("sp15", "np15", "zp26")
 
 def SIDE_NUMBER(question, meta, n):      # noqa: N802
     q = " " + re.sub(r"\s+", " ", re.sub(r"[^a-z0-9 ]+", " ", (question or "").lower())) + " "
-    y = meta["year"]
+    y = meta.get("when") or meta["year"]      # session 23039: the summer of the year, when a summer was asked
     asked = [k for k, rx in (("negative_hours", r" below zero | negative | under zero | less than zero "), ("max_usd", r" (highest|maximum|max|dearest) "),
                              ("min_usd", r" (lowest|minimum|min|cheapest) "), ("mean_usd", r" (average|mean|averaged) ")) if re.search(rx, q)]
     if len(asked) > 1:

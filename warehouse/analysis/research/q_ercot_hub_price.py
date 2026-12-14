@@ -331,3 +331,8 @@ AVOID = tuple(globals().get("AVOID", ())) + ("price cap", "offer cap", " the cap
 # chain 910 (session 23024): this answer reads one year at a time, so a question that sets one year against another ("in 2025, against
 # 2024") is asked once a year and given one card (engine.sides_named, after the entity sides)
 YEAR_SIDES = True
+
+
+# chain 910 (session 23036, the fifth thirty's ga01): "how much cheaper was day-ahead power at the West hub than at the North hub" names a price
+# by its comparative; the engine sets the two hubs side by side on the mean the question names (engine.THAN)
+MATCH = MATCH[:2] + [tuple(MATCH[2]) + ("cheaper", "dearer", "more expensive", "less expensive", "costlier", "pricier")]
