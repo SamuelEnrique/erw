@@ -49,6 +49,7 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 - 13:50 The 22:30 landing prepared: branch task/c900-land-4 in erw-c900c (saved as wip/c900-land4 at a6aabbb30) = Part C (5497c5364) + C910-1, C910-4, C910-5 (6e830f023, dae187457) + C910-2 (wip/c910-notes at b27867b69), with research_typed_questions.md kept at main's text (row AF14: a reviewer opens it; the section names the battery model). Tests: Part C's, every research test and 15210, RESEARCH_GENERAL=off: 267 passed, 1 skipped. Build 0; check-reviewer-links 599 pages, 1,866 links, 0 faults.
 - 13:51 Part E: request to energized by size class (runs/c900/waits_by_size.py): of 88 requests of 300 MW and over, 5 measured (Bonneville, 93.27 to 103.82 months); Alberta's overall median comes from its 21 measured with no numeric MW (2.37 to 4.86 months), its numbered classes 37.82 to 42.84.
 - 13:53 Part E: Alberta's Data Load on the operator's project list, copy by copy, from the saved copies (no request; runs/c900/aeso_data_load.py): 12 projects, 6,455.0 MW (2024-11-12, the type's first copy) to 55, 19,363.8 MW (2026-12-01). Gas + Data Load rows not taken.
+- 13:55 The two waits tables' stores (table_stores.py --no-redivis, under the lock): validator 0, coverage row 0, archive 0 for large_load_waits and large_load_wait_summary. Their metadata (coverage.csv, docs/coverage.md, package/llms.txt, the archive manifest, sources.csv) saved as runs/c900/meta_stores_1354.patch with copies in runs/c900/meta_aside/, and main put back to clean (lock free): GitHub's 14:00 run commits the same files, and a modified copy here would stop the 17:00 run's fast-forward. Re-applied in the 16:15 landing, after main is pulled.
 ## To finish (if this window stops before Part C lands)
 
 Part C (`wip/c900-C`, head `5497c5364`, merged with main 6173ffb67 at 13:38 UTC; scv_freeze check exit 0) lands only after 22:30 UTC on 14 December (after
@@ -74,6 +75,11 @@ ercot_storage_dam_awards_monthly changed.
 
 ### The other landings still queued (written 13:31 UTC)
 
+- **After 16:15 UTC, first, in the main checkout:** `git pull --ff-only origin main` (GitHub's daily metadata), then
+  under the lock `build_coverage.py --only '^large_load_wait'` (exit read), and carry the two rows of
+  `runs/c900/meta_stores_1354.patch` for `archive_manifest.csv` by hand (the archive itself was written at 13:54); copy
+  the five changed metadata files into `erw-land3`, commit them there, then `git checkout --` them in main before the
+  landing's pull.
 - **After 16:15 UTC (outside the deploy cutoff), one combined `task/` branch from main:** C915-1
   (`wip/c915-private-data`, its head when landed; prepared at f5e4b2835 as local `task/c900-land-3` in `erw-land3`; a new address `/data/methods/private_data` that no page links to:
   prove it with `check-reviewer-links.mjs` on a local build, which the method notes need), and `wip/c900-notes2`'s documents since the second landing (among them row AF9's one changed line
