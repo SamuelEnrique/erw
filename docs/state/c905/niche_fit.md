@@ -29,22 +29,12 @@ the latest value.
 ### 1. US LNG export terminals (fits)
 
 - Drawn: `erw:eia_gas_trade_monthly|eia:N9133US2|export_volume` (2015-01-01 to 2026-09-01): US LNG exports in the month, all terminals (EIA)
-- Drawn: `erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YCAM-Z00_MMCF|export_volume` (2019-05-01 to 2026-09-01): LNG exports of one terminal in the month (EIA)
-- Drawn: `erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YCAM-Z00_DMCF|export_price` (2022-01-01 to 2026-09-01): the price of one terminal's LNG exports in the month (EIA)
-- Fits, not drawn with the others (a measure counted already, or a third chart of one table): `erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YCCPL-Z00_MMCF|export_volume`
-- Fits, not drawn with the others (a measure counted already, or a third chart of one table): `erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YCPT-Z00_MMCF|export_volume`
-- Fits, not drawn with the others (a measure counted already, or a third chart of one table): `erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YCRP-Z00_MMCF|export_volume`
-- Fits, not drawn with the others (a measure counted already, or a third chart of one table): `erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YELBA-Z00_MMCF|export_volume`
-- Fits, not drawn with the others (a measure counted already, or a third chart of one table): `erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YFPT-Z00_MMCF|export_volume`
-- Fits, not drawn with the others (a measure counted already, or a third chart of one table): `erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YPLAQ-Z00_MMCF|export_volume`
-- Fits, not drawn with the others (a measure counted already, or a third chart of one table): `erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume`
-- Fits, not drawn with the others (a measure counted already, or a third chart of one table): `erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YCCPL-Z00_DMCF|export_price`
-- Fits, not drawn with the others (a measure counted already, or a third chart of one table): `erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YCPT-Z00_DMCF|export_price`
-- Fits, not drawn with the others (a measure counted already, or a third chart of one table): `erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YCRP-Z00_DMCF|export_price`
-- Fits, not drawn with the others (a measure counted already, or a third chart of one table): `erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YELBA-Z00_DMCF|export_price`
-- Fits, not drawn with the others (a measure counted already, or a third chart of one table): `erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YFPT-Z00_DMCF|export_price`
-- Fits, not drawn with the others (a measure counted already, or a third chart of one table): `erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YPLAQ-Z00_DMCF|export_price`
-- Fits, not drawn with the others (a measure counted already, or a third chart of one table): `erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price`
+- Drawn: `erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume` (2016-02-01 to 2026-09-01): LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA)
+- Drawn: `erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price` (2016-02-01 to 2026-09-01): the price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA)
+- Held nearest: `erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YCPT-Z00_MMCF|export_volume` (2018-03-01 to 2026-09-01): shares the niche's words
+- Held nearest: `erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YCRP-Z00_MMCF|export_volume` (2018-12-01 to 2026-09-01): shares the niche's words
+- Held nearest: `erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YCAM-Z00_MMCF|export_volume` (2019-05-01 to 2026-09-01): shares the niche's words
+- Held nearest: `erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YFPT-Z00_MMCF|export_volume` (2013-11-01 to 2026-09-01): shares the niche's words
 
 ### 2. Projects that leave the interconnection queue (fits)
 

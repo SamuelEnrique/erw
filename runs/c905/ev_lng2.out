@@ -1,0 +1,8 @@
+site calls since the start: 0 for USD 0.0000, of which this chain's own 0 for USD 0.0000 (the rest: the daily run's Ask evaluation and other windows, not counted)
+chain 905 spend USD 16.3612 of 20 (stop at 18.00): ledger 206 calls USD 16.3612 (thesis 16.3612); thesis_runs 0 USD 0.0000; site_api_calls 0 USD 0.0000
+Mon Dec 14 13:33:30 UTC 2026
+events stage: 29 events in the store (rank 1: 11, rank 2: 15, rank 3: 3); this pass: 2 new, 1 left out, 4 of 3 leads answered; 2 calls, 4 searches, USD 0.1176; store runs\c905\events\events_us-lng-export-terminals-united-states.json
+Mon Dec 14 13:33:52 UTC 2026
+exit=0 secs=22
+site calls since the start: 0 for USD 0.0000, of which this chain's own 0 for USD 0.0000 (the rest: the daily run's Ask evaluation and other windows, not counted)
+chain 905 spend USD 16.4788 of 20 (stop at 18.00): ledger 208 calls USD 16.4788 (thesis 16.4788); thesis_runs 0 USD 0.0000; site_api_calls 0 USD 0.0000

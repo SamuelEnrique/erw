@@ -139,6 +139,14 @@ copy.
   - New requests: ERCOT's March 2026 report to TAC, page 3: "ERCOT has recently received 137 new LLI submissions.
     Preliminary review indicates these total approximately 140,000 MW" (https://www.ercot.com/files/docs/2026/03/12/March-TAC-Report.pdf,
     retrieved 13 December 2026, read 14 December 2026) [E2]. A request is not a built facility.
+- **Large load asking one utility inside ERCOT: Oncor.** Not a table that leaves the data machine: Oncor's quarterly
+  earnings releases (SEC Form 8-K, Exhibit 99.1, read today; internal table `oncor_lci_queue`,
+  `runs/c900/oncor_queue.py read`) [E6]. At the end of the third quarter of 2026, "Oncor’s active transmission LC&I
+  interconnection queue included 795 requests", which "included approximately 293 gigawatts from data centers and
+  approximately 19 gigawatts of load from various other industrial sectors"
+  (https://www.sec.gov/Archives/edgar/data/1193311/000119312526448721/d159004dex991.htm). On 31 March 2025 the same
+  releases gave 506 requests and 156 GW from data centers. These are requests to one utility, a stock rather than a
+  flow, and they overlap ERCOT's own figures above: they are not added to them.
 - **Large load asking to connect, California (CAISO's utilities).** Not a table held: two decks of the California
   Energy Commission, read today from copies fetched today after its robots file (14 December 2026; addresses and sha256
   in `runs/c900/raw_cec/manifest.csv`; reprinted by `runs/c900/cec_read.py`) [E4]:
@@ -222,5 +230,5 @@ Tables read: `carbon_intensity_hourly`, `epa_avert_co2_rates_annual`, `iso_curta
 `ercot_wind_solar_hsl_daily`, `ercot_large_load_status`, `interconnection_queue_summary`; files read:
 `site/data/decisions/worked.json`, `worked_marginal.json`, `site/data/battery_carbon.json`,
 `battery_carbon_marginal.json`. California's request figures [E4]: `python runs/c900/cec_read.py` (no request; reads the
-saved text of the CEC's decks); PG&E's [E5]: `python runs/c900/pge_slides.py table` (no request; reads the saved slides). Each table's license and last run are printed on the output's first line for it
+saved text of the CEC's decks); PG&E's [E5]: `python runs/c900/pge_slides.py table` (no request; reads the saved slides). Oncor's [E6]: `python runs/c900/oncor_queue.py read` (no request; reads the saved releases). Each table's license and last run are printed on the output's first line for it
 ([A1], [C0], [C2], [E0], [F0]).

@@ -2577,6 +2577,23 @@ def scaled_twin(text, s, log, where):
     return " ".join(out)
 
 
+def place_of_code(text, s, log=None, where=""):
+    """Chain 905 (LNG run a50a44: "Monthly export volume at one US LNG terminal (series code YCAM-Z00)"): a series whose
+    title names its place ("LNG exports from Cameron, LA in the month") is not written as "one terminal" by its code."""
+    m = re.search(r"\bfrom (.+?) in the month\b", str(s.get("title") or ""))
+    if not m or not text:
+        return text
+    place = m.group(1)
+    out = re.sub(r"\b[Oo]ne (?:US |U\.S\. )?(?:LNG )?(?:export )?terminal's\b", f"{place}'s", text)
+    out = re.sub(r"\b[Oo]ne (?:US |U\.S\. )?(?:LNG )?(?:export )?terminal(?: \(series code [^)]*\))?", place, out)
+    out = re.sub(r"\s*\(series code [^)]*\)", "", out)
+    if where.endswith("title") and place.split(",")[0] not in out:      # a title on one place's series names it, as one grid's does
+        out = f"{place}: {out[:1].lower() + out[1:] if re.match(r'[A-Z][a-z]+ [a-z]', out) else out}"
+    if out != text and log:
+        log(f"    {where}: the series' place is named, not 'one terminal' by its code: {out[:100]!r}")
+    return out[:1].upper() + out[1:] if text[:1].isupper() else out
+
+
 def series_again(text, s, log, where):
     """Chain 905 (time-to-connect run eced76: "The median time ... at California ISO was 110 months in 2025 ... from 63
     months in 2015", then "Nationally, the median project built in 2025 took 110 months ..., compared to 63 months in
@@ -2981,7 +2998,13 @@ def title_direction(title, s, log=None, where=""):
             if log:
                 log(f"    {where}: the title says {every.group(0).strip(' ,')!r} and its series moved the other way in a recent year; written: {trimmed!r}")
             title = trimmed
-    if not vague and not reach and not high_claim and not (long_flat and said_flat) and not ((up and not down and d <= 0) or (down and not up and d >= 0)):
+    # chain 905 (both readers of LNG try 1): "rose in September 2026" on a monthly series is read against August
+    _mon = str(s.get("freq", "")).lower() in ("p1m", "monthly", "m")
+    mom_against = (_mon and len(pts) >= 2 and bool(re.search(r"\bin (?:January|February|March|April|May|June|July|August|September|October|November|December) \d{4}\b", title))
+                   and ((up and not down and float(last[1]) < float(pts[-2][1])) or (down and not up and float(last[1]) > float(pts[-2][1]))))
+    if mom_against and log:
+        log(f"    {where}: the title's month moved the other way from the month before ({plain_num(pts[-2][1])} to {plain_num(last[1])})")
+    if not vague and not reach and not high_claim and not mom_against and not (long_flat and said_flat) and not ((up and not down and d <= 0) or (down and not up and d >= 0)):
         return title
     what = clean(s.get("title", ""))
     what = re.sub(r",\s*(?:United States|US|U\.S\.)(?:,.*)?$", "", what).strip()
@@ -2991,6 +3014,15 @@ def title_direction(title, s, log=None, where=""):
     annual = str(s.get("freq", "")).lower() in ("p1y", "annual", "a", "yearly")
     # chain 905 (storage run e56dba: "... rose in the report of 1 August 2026" over a monthly series): a month is its month
     monthly = str(s.get("freq", "")).lower() in ("p1m", "monthly", "m")
+    # chain 905 (both readers of LNG try 1: "LNG export prices rose in September 2026", from 8.01 in August to 7.17, higher
+    # only than September 2025): a monthly series read against the same month a year earlier says so
+    yoy_ = ""
+    if monthly and len(pts) >= 2 and str(prev[0])[:7] != str(pts[-2][0])[:7] and not from_first:
+        yoy_ = ("was higher than a year earlier in" if d > 0 else "was lower than a year earlier in" if d < 0 else "was the same as a year earlier in")
+    if mom_against and not yoy_:      # a title against its month, read month on month: what the month did
+        yoy_ = f"{verb} from {day_words(str(pts[-2][0])[:10]).split(' ', 1)[-1]} to"
+    if mom_against and vague is False:      # the writer's subject stays, as for a vague title
+        vague = True
     on_day = not annual and not monthly and bool(re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(last[0])[:10]))
     year = (str(last[0])[:4] if annual else day_words(str(last[0])[:10]) if on_day
             else day_words(str(last[0])[:10]).split(" ", 1)[-1] if monthly and re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(last[0])[:10]) else str(last[0]))
@@ -3003,13 +3035,17 @@ def title_direction(title, s, log=None, where=""):
         new = f"{what[:1].upper() + what[1:]} did not change from {str(run_from[0])[:4]} to {year}" if what else title
     else:
         new = f"{what[:1].upper() + what[1:]} {verb} in {year}" if what else title
+        if yoy_ and what:
+            new = f"{what[:1].upper() + what[1:]} {yoy_} {year}"
         if high_claim and what and annual:
             new += f", {'its lowest' if low_rank == 0 else 'its second lowest'} value since {str(pts[0][0])[:4]}"
     if vague and not reach and not high_claim:
         # the writer's own subject stays; what it did and when is said in place of "is tracked"
-        subject = re.sub(r"\s+(?:(?:is|are) (?:tracked|measured|recorded|counted|reported|monitored)\b.*|year by year|varied\b.*)$", "", title).strip(" ,")
+        subject = re.sub(r"\s+(?:(?:is|are) (?:tracked|measured|recorded|counted|reported|monitored)\b.*|year by year|varied\b.*|(?:rose|fell|grew|declined|increased|decreased|climbed|dropped)\b.*)$", "", title).strip(" ,")
+        if yoy_ and re.search(r"(?<!s)s$", subject.split()[-1] if subject.split() else ""):      # "prices were", not "prices was"
+            yoy_ = yoy_.replace("was ", "were ", 1)
         if len(subject) >= 12:
-            new = f"{subject} {verb} {'from ' + day_words(str(pts[0][0])[:10]).split(' ', 1)[-1] + ' to ' if from_first and re.fullmatch(r'[0-9]{4}-[0-9]{2}-[0-9]{2}', str(pts[0][0])[:10]) else 'in '}{year}"
+            new = f"{subject} {yoy_ + ' ' if yoy_ and not from_first else verb + ' '}{'from ' + day_words(str(pts[0][0])[:10]).split(' ', 1)[-1] + ' to ' if from_first and re.fullmatch(r'[0-9]{4}-[0-9]{2}-[0-9]{2}', str(pts[0][0])[:10]) else ('' if yoy_ else 'in ')}{year}"
     if log and new != title:
         said = "high" if high_claim else "no change in the year" if (long_flat and said_flat) else "no direction" if vague else "a rise" if up else "a fall"
         log(f"    {where}: the title says {said} and the series' latest change is {plain_num(round(d, 3))}; written again: {new!r}")
@@ -3434,6 +3470,22 @@ def lead_sources_of_rows(fact, rounds, log):
     return fact
 
 
+def financings_word(fact, rounds, log):
+    """Chain 905 (both readers of curtailment try 1: "Among the private rounds found are IPX Power's committed project
+    financing"): when every row is a financing (debt, a loan, a credit facility, project finance) and none a round of
+    equity, the lead says financings, not rounds."""
+    text = fact.get("text") if isinstance(fact, dict) else ""
+    if not text or not rounds or not re.search(r"\brounds\b", text):
+        return fact
+    kinds = [str(x.get("kind") or x.get("round") or "") for x in rounds]
+    if all(re.search(r"(?i)financ|loan|debt|credit facility|\bnotes?\b|\bbonds?\b|offering", k) and not re.search(r"(?i)\bseries\b|\bseed\b|\bequity\b|\bventure\b", k) for k in kinds):
+        out = re.sub(r"\brounds\b", "financings", text)
+        out = re.sub(r"\bprivate financings\b", "financings", out)      # LNG try 1: a listed company's notes are not private
+        log("    capital fact: every row is a financing, none a round of equity: 'rounds' written as 'financings'")
+        return dict(fact, text=out)
+    return fact
+
+
 def gone_from_lead(fact, players, log):
     """Chain 905 (both readers of time to connect try 3: the Companies lead named Grid United, Pattern Energy and AEP Texas,
     whose Capital rows the scope had left out): in the Companies lead, a company the scope or a rule left out, with no row
@@ -3441,14 +3493,14 @@ def gone_from_lead(fact, players, log):
     text = fact.get("text", "") if isinstance(fact, dict) else ""
     held = {k for p in players or [] for k in tb.corp_keys(p.get("name", ""))}
     gone = [g for g in list(_SCOPE_GONE) + list(_ROWS_GONE) if not tb.corp_keys(g) & held]
-    if not text or not gone:
+    if not text:
         return fact
     out = text
     for g in dict.fromkeys(gone):
         nm = re.escape(clean(g).split(" (")[0])
-        if len(nm) < 4 or not re.search(rf"\b{nm}\b", out):
+        if len(nm) < 4 or not re.search(rf"\b{nm}(?!\w)", out):
             continue
-        for pat in (rf",\s*{nm}\b(?!\s+and\b)", rf"\b{nm},\s*", rf",?\s+and\s+{nm}\b", rf"\b{nm}\s+and\s+"):
+        for pat in (rf",\s*{nm}(?!\w)(?!\s+and\b)", rf",?\s+and\s+(?:the\s+)?{nm}(?!\w)", rf"\b{nm},\s*", rf"\b{nm}\s+and\s+"):
             got = re.sub(pat, "", out, count=1)
             if got != out:
                 out = got
@@ -3458,6 +3510,14 @@ def gone_from_lead(fact, players, log):
             if got == out:      # else the sentence that names it
                 got = " ".join(x_ for x_ in sentences(out) if not re.search(rf"\b{nm}\b", x_))
             out = got
+    # chain 905 (curtailment run c71e2d: "... and and the California Independent System Operator as grid operator."): a grid
+    # operator named in the lead is the market, not a company of it; a doubled "and" left by a cut is one
+    out = re.sub(r",?\s*(?:and\s+)?(?:the\s+)?(?:[A-Z][a-z]+\s+){0,3}(?:Independent System Operator|Interconnection|Power Pool|ISO|RTO)\b(?:\s*\([A-Z-]+\))?\s+as\s+(?:the\s+)?(?:grid|system|market) operator\b", "", out)
+    out = re.sub(r",?\s*(?:\band\s+)?(?<!\w)as\s+(?:the\s+)?(?:grid|system|market) operator\b", "", out)      # its name cut before
+    out = re.sub(r"\band\s+and\b", "and", out)
+    out = re.sub(r",?\s+and\s*([.;])", r"\1", out)
+    # a "such as" list a cut left with commas and no "and" gets its "and" back
+    out = re.sub(r"(such as (?:(?!\band\b)[^.;])*?), ((?:(?!\band\b)[^,.;])+)(?=[.;]|$)", r"\1 and \2", out)
     out = re.sub(r"\s{2,}", " ", re.sub(r",\s*,", ",", out)).strip()
     if out != text:
         log(f"    companies fact: companies left out by the scope or a rule, with no row, taken out of its lists: {out[:120]!r}")
@@ -3469,10 +3529,11 @@ def no_rows_talk(fact, log):
     """Chain 905 (reader a of storage try 2: "The rows hold no public money" reads as a machine's): a Capital sentence
     about the table's rows rather than the money is not written; the rows are below it for a reader to see."""
     text = fact.get("text") or ""
-    kept = [s_ for s_ in sentences(text) if not re.match(r"(?:The|These|Its) (?:Capital )?rows (?:hold|have|show|contain|include) no\b|No (?:public|private) (?:money|funding|round)s? (?:appears?|is shown|is found) in the rows\b", s_)]
+    kept = [s_ for s_ in sentences(text) if not re.match(r"(?:The|These|Its) (?:Capital )?rows (?:hold|have|show|contain|include) no\b|No (?:public|private) (?:money|funding|round)s? (?:appears?|is shown|is found) in the rows\b", s_)
+            and not re.search(r"\b(?:not present|none|nothing|no \w+(?: \w+)?) in the rows\b|\bin the rows, which hold no\b|\bthe rows(?:, which)? hold no\b", s_)]
     if len(kept) < len(sentences(text)):
         log(f"    capital fact: a sentence about the rows, not the money, is not written: {text[:100]!r}")
-        return dict(fact, text=" ".join(kept))
+        return dict(fact, text=" ".join(kept), sources=fact.get("sources", []) if kept else [])      # no sentence, no source list
     return fact
 
 
@@ -3602,6 +3663,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             said = unit_figure_off_series(said, s, log, f"trend {n} fact")
             said = scaled_twin(said, s, log, f"trend {n} fact")
             said = series_again(said, s, log, f"trend {n} fact")
+            said = place_of_code(said, s, log, f"trend {n} fact")
         said = re.sub(r"(?<![\d.])\d+% \((\d+(?:\.\d+)?%)\)", r"\1", said)
         said = base_after_percent(said)
         if s:
@@ -3617,6 +3679,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
         if s:
             item["title"] = series_checked(item["title"], s, log, f"trend {n} title")      # session 12410 (T7): a title's figure too
             item["title"] = title_direction(item["title"], s, log, f"trend {n} title")
+            item["title"] = place_of_code(item["title"], s, log, f"trend {n} title")
             # chain 825 (both readers of storage try 1: the curtailment trends never said they were CAISO's)
             grid_ = re.match(r"(?:share of )?(CAISO|ERCOT|SPP|PJM|NYISO|ISO-NE|MISO)\b", clean(s["title"]))
             _STATE = {"CAISO": "California", "ERCOT": "Texas", "NYISO": "New York", "ISO-NE": "New England", "SPP": "Southwest Power Pool"}
@@ -3693,6 +3756,13 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
     # chain 905 (the fit check, warehouse/thesis/fit.py; the bar's line 2 asks that each series bear on this niche rather
     # than on a neighbouring subject): for a niche whose own question and series are written down, a trend drawn from a
     # series that is not among them is left out while MIN_FIT trends of the niche's own series stay drawn
+    # chain 905 (both readers of curtailment tries 1 and 2: "Energy charged by CAISO batteries"): the readers' bar admits no
+    # trend about batteries or storage; such a trend is left out whatever stays
+    batt_ = [t for t in trends if t["series"] and ft.BATTERY.search(f"{t['series']['id']} {t['series'].get('title', '')} {t['title']}")]
+    for t in batt_:
+        log(f"  trend {t['n']} ({t['title']!r}): about batteries or storage, which the readers' bar admits no trend about; left out of the report")
+    if batt_:
+        trends = [dict(t, n=i) for i, t in enumerate([t for t in trends if t not in batt_], 1)]
     is_own = ft.own_ids(niche)
     if is_own is not None:
         other = [t for t in trends if t["series"] and not is_own(t["series"]["id"])]
@@ -4089,6 +4159,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
     if sum(1 for p in players if p["status"]) >= 4:      # chain 825: was 6
         for p in [p for p in players if not p["status"]]:
             log(f"    company {p['name']}: no source states its status; the row is left out")
+            _ROWS_GONE.append(p["name"])      # chain 905: and the Companies lead names it no more
         players = [p for p in players if p["status"]]
     # chain 905 (both readers of time to connect try 1: "two of the six companies are grid operators", and try 2 called
     # PJM private): a grid operator is the market a niche's companies work in, not one of them; it is not a row
@@ -4097,7 +4168,18 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
     not_firm = lambda p: bool(grid_op.search(f"{p.get('kind') or ''}") or (p.get("status") or "") == "Government")      # noqa: E731
     for p in [p for p in players if not_firm(p)]:
         log(f"    company {p['name']}: a grid operator or a government body, the market the companies work in, not a company of it; not a row")
+        _ROWS_GONE.append(p["name"])
     players = [p for p in players if not not_firm(p)]
+    # chain 905 (reader a of curtailment try 1: AES "as of 2023", from a blog of 2023, stood as listed on the NYSE a fortnight
+    # after its sale took it private): a company whose row the pages date two years or more before the run, with no
+    # round, says nothing of the last twelve months; it is not a row
+    year_ = dt.datetime.now(dt.timezone.utc).year
+    old_ = [p for p in players if re.match(r"(?:19|20)\d\d", str(p.get("as_of") or "")) and int(str(p["as_of"])[:4]) <= year_ - 2
+            and not re.search(r"\d", str(p.get("latest_round") or ""))]
+    for p in old_:
+        log(f"    company {p['name']}: its row is as of {p['as_of']}, two years or more before the run, with no round; not a row")
+        _ROWS_GONE.append(p["name"])
+    players = [p for p in players if p not in old_]
     inc_ids = sorted({i for p in players for i in p["sources"]})
     risks = []
     for x in m2["risks"]["risks"]:
@@ -4220,6 +4302,11 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             # gas plant under Policy, in a report on interconnection waits): an action whose title shares no word with the
             # niche's name, definition or in-scope lines is padding; it is not listed
             niche_sw = scope_words(f"{niche} {sc['definition']} " + " ".join(str(y_.get("item", "")) for y_ in sc.get("in_scope") or []))
+            # chain 905 (LNG run a50a44: "UNITED STATES OF AMERICA DEPARTMENT OF ENERGY" as an action's title): a title in
+            # capitals only is a document's letterhead, not what the document does; not listed
+            if p and re.fullmatch(r"[A-Z0-9 ,.&'()-]{6,}", clean(p.get("title", ""))):
+                log(f"    policy: {clean(p.get('title', ''))[:90]!r} is a letterhead, not a title; not listed")
+                continue
             if p and not out_line and not ((niche_sw - _POLICY_GENERIC) & scope_words(p.get("title", ""))):
                 log(f"    policy: {clean(p.get('title', ''))[:90]!r} shares no word with the niche; not listed")
                 continue
@@ -4575,6 +4662,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             # stamp read as text, stood as a title): marks no title holds, a filing receipt and a clock time are no title
             titled = (len(named.split()) >= 3 and not re.match(r"\d|Federal Register,? Vol", named) and not re.match(r"[\w-]+(?:\.[\w-]+)+: ", named) and not re.search(r"\b[A-Z]{2} \d{5}\b|: [\w%.-]+\.(?:pdf|htm|html)$", named)
                       and not re.search(r"[~<>{}|^]|\bFiling Receipt\b|\b\d\d:\d\d:\d\d\b", named)
+                      and not re.fullmatch(r"[A-Z0-9 ,.&'()_-]{6,}", named)      # chain 905 (LNG run a50a44): a letterhead in capitals
                       and ev.primary_kind(page["url"]) in ("agency or regulator", "grid operator")
                       and not re.search(r"/(?:articles?|news|blog|stories|newsroom|press-releases?)/", page["url"], re.I))
             if not titled:
@@ -4601,7 +4689,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
     report = {"version": REPORT_VERSION, "niche": niche, "stage": stage, "geography": geography, "built": ip.utc_iso(dt.datetime.now(dt.timezone.utc)),
               "sources": [], "scope": scope, "trends": trends,
               "landscape": {"fact": {"text": "", "sources": []}, "rule": "", "companies": []}, "funnel": {"stages": [], "companies": []}, "pipeline": {"companies": []},
-              "capital": {"fact": lead_sources_of_rows(capital_lead(gone_named(no_rows_talk(found_not_largest(largest_checked(F(T(w.get("capital", "") or cap["fact"], cap_ids or cap["fact_sources"], "capital fact")), rounds, changed, log), log), log), log, rounds), rounds, log), rounds, log), "rounds": rounds},
+              "capital": {"fact": financings_word(lead_sources_of_rows(capital_lead(gone_named(no_rows_talk(found_not_largest(largest_checked(F(T(w.get("capital", "") or cap["fact"], cap_ids or cap["fact_sources"], "capital fact")), rounds, changed, log), log), log), log, rounds), rounds, log), rounds, log), rounds, log), "rounds": rounds},
               "incumbents": {"fact": gone_from_lead(named_have_rows(F(T(w.get("incumbents", "") or m2["incumbents"]["fact"], inc_ids or m2["incumbents"]["fact_sources"], "incumbents fact")), players, log), players, log), "players": players},
               "risks": risks, "policy": policy, "timing": timing, "open_questions": questions,
               "connector_tabs": {"note": CONNECTOR_NOTE, "columns": CONNECTOR_TABS}}
