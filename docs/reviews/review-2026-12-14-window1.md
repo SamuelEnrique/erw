@@ -18,6 +18,11 @@ Short bullets, newest first. Times UTC. Model spend: USD 0. Progress, one line a
 
 ## Newest first
 
+- **13:28 Part E: the four queues already followed are brought current.** New copies from NYISO, Grant County PUD,
+  Bonneville and Alberta (6 requests). 32 more waits are measured. Alberta's median wait from request to energized is
+  now 5.55 to 8.77 months, from 8.66 to 10.66: one short new wait shifted the middle of 45. No other publisher was
+  found that posts a list of load requests: four more leads were read today, and 122 utilities' rules were read in
+  November.
 - **13:12 Part D, closed as far as SPP's data reach: no revision explains the 4.2 percent.** SPP's twelve
   monthly files of 2025, as posted today, equal the table month by month (to 0.1 MWh). Wind redispatch and manual
   curtailment averaged 1,313.6 MW. The market monitor prints 1,382 MW on page 54 and "just over 1,300 MW" on page

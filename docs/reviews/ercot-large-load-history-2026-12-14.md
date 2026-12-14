@@ -225,3 +225,32 @@ other two stages equals it. Where two decks print the same quarter alike, one ro
   decks' "2026 Cluster Study" words; the decks do not say how many MW left and how many came.
 - **CenterPoint (Houston):** its releases of 2023 to 2026 name no queue figure (`runs/c900/centerpoint.out`); its
   slides were not read.
+
+## The queues already followed, brought current (session 21023)
+
+`large_load_waits` was last built on 16 November. On 14 December, robots files read first (NYISO, Grant County PUD
+and Bonneville answered 200 and no rule touches the paths asked; Alberta's operator answered 404, no file; none names
+an AI agent), the connector asked the publishers for their current copies only (`--list --pull --publishers
+nyiso,grantpud,bpa,aeso`; the Archive's listings were not asked again). It made 6 requests: NYISO's workbook, Grant
+County PUD's transmission page and its queue (now at a new address under `/images/2026/Transmission-Queue/`),
+Bonneville's workbook, Alberta's reporting page and its December list. That makes 490 of the connector's 1,500
+requests across every session, and 95.9 MB of 3 GB. The table was rebuilt under the data lock
+(`runs/c900/waits_compare.py`, output `runs/c900/waits_compare.out`):
+
+| Publisher | Requests, 16 Nov | Requests, 14 Dec | Rows measured | Rows a lower bound | Last copy read |
+|---|---|---|---|---|---|
+| Alberta Electric System Operator (Canada) | 217 | 232 | 364 to 367 | 214 to 218 | 2026-12-01 |
+| Bonneville Power Administration | 453 | 458 | 651 to 672 | 583 to 653 | 2026-12-14 |
+| Grant County Public Utility District | 1 | 1 | 0 to 0 | 4 to 4 | 2026-12-02 |
+| New York ISO | 74 | 77 | 176 to 178 | 272 to 278 | 2026-12-09 |
+
+32 rows are measured now that were not on 16 November: 26 Bonneville's, 4 Alberta's and 2 New York's. The summary
+without names (`large_load_wait_summary`, internal, not loaded) was rebuilt from it: 150 rows, 53 of them changed. One
+change is large. Alberta's request to energized now has 45 requests measured, one more than before. Its median moved
+from 8.66 to 10.66 months to 5.55 to 8.77 months. The cause: among the 44 measured before, the middle two ranges began
+at 5.55 and 11.76 months, and the one added wait is short (53 to 78 days). Bonneville's request to energized: 78
+measured, 67.20 to 127.56 months (was 77, 67.52 to 128.53). New York's request to energized: still no request
+measured; 56 lower bounds.
+
+The method note `docs/methods/large_load_waits.md` is open to a reviewer: this bringing current goes there after
+20 December (row AF13).
