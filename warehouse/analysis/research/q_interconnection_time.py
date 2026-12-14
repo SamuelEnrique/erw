@@ -67,7 +67,12 @@ def compute(in_dir=None, question=None):
     if year and not (int(d["operation_year"].astype(int).min()) <= year <= last):
         raise NoData(f"the file holds years of operation from {d['operation_year'].astype(int).min()} to {last}, not {year}")
     g = d[(d["grid"] == grid) & d["operation_year"].astype(int).between(*span)]
+    hybrids = {}
     if fuel:
+        # chain 910 (session 23035, the fourth thirty's fb04): "battery projects" is read as Berkeley Lab's fuel Battery alone; the projects that
+        # name the fuel beside another (Solar+Battery) are not in the figure, and the card did not say so. They are counted and said
+        mixed = g[(g["fuel"] != fuel) & g["fuel"].astype(str).str.split("+").apply(lambda parts: fuel in [p.strip() for p in parts])]
+        hybrids = {str(k): int(v) for k, v in mixed["fuel"].value_counts().sort_index().items()}
         g = g[g["fuel"] == fuel]
     if len(g) < 5:
         raise NoData(f"fewer than five {fuel.lower() + ' ' if fuel else ''}projects in {grid} reached operation in {span[0]}" + (f" to {span[1]}" if span[0] != span[1] else ""))
@@ -78,6 +83,7 @@ def compute(in_dir=None, question=None):
     kind = "the year named" if year else "no year was named: the five latest years of operation in the file"
     words = {"CAISO": "CAISO", "ERCOT": "ERCOT", "SPP": "the Southwest Power Pool", "West": "the West outside the ISOs", "Southeast": "the Southeast"}[grid]
     return rows, {"tables": [table_line(t_, in_dir) for t_ in TABLES], "grid": grid, "words": words, "fuel": fuel, "when": when, "kind": kind,
+                  "hybrids": hybrids,
                   "asks": f"How long did {fuel.lower() + ' ' if fuel else ''}projects that reached operation {when} in {words} take from interconnection request to operation? ({kind})"}
 
 
@@ -97,6 +103,11 @@ def card(rows, meta, n):
            f"{meta['when']} ({meta['kind']}){', fuel ' + meta['fuel'] if meta['fuel'] else ''}: the months from request to operation of each, their "
            f"median and quartiles, not weighted by MW ({fmt(n['mw'], 0)} MW in all). Projects that withdrew or still wait are not counted, so this "
            "is the time the finished projects took, not the wait of a request made today.")
+    if meta.get("hybrids"):      # session 23035: the projects that name the fuel beside another are not in the figure
+        k = sum(meta["hybrids"].values())
+        why += (f" Not counted: {fmt(k, 0)} more project{'s' if k != 1 else ''} that reached operation {meta['when']} in {meta['words']} and name "
+                f"{meta['fuel'].lower()} beside another technology (" + ", ".join(f"{name} {v}" for name, v in meta["hybrids"].items())
+                + f"); the figure is of Berkeley Lab's fuel {meta['fuel']} alone.")
     by = {}
     for r in rows:
         by.setdefault(r["operation_year"], []).append(r["months"])

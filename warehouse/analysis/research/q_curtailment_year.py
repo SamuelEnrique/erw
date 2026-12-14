@@ -16,8 +16,12 @@ from research_common import HOUR_OF_DAY, NoData, callout, do_file, fmt, read_tab
 NAME = "curtailment_year"
 TITLE = "WIND AND SOLAR CURTAILED IN A YEAR"
 ASKS = "How much wind and solar did CAISO or the Southwest Power Pool curtail in a year, in MWh, against the year before?"
-MATCH = [("curtail",), ("caiso", "california", "spp", "southwest power pool"), ("how much", "mwh", "gwh", "twh", "total", "in 20")]
-AVOID = ("rise fastest", "fastest", "price", "forecast", "hour of", "which hour", "share", "percent") + HOUR_OF_DAY      # chain 840 (BW33): an hour of the day is not the period's figure
+# chain 910 (session 23035, the fifth thirty's ga04): "in which month of 2025 did CAISO curtail the most wind and solar, and in which the
+# least" holds none of the third group's words and was refused against the answer of another question; the months are this answer's own rows
+MATCH = [("curtail",), ("caiso", "california", "spp", "southwest power pool"), ("how much", "mwh", "gwh", "twh", "total", "in 20", "which month", "what month")]
+# chain 840 (BW33): an hour of the day is not the period's figure. Chain 910 (session 23035, found by the builder of the curtailment hours'
+# price): "what would a battery have paid to charge only in the hours CAISO curtailed solar" was given the year's MWh: a bill is not the MWh
+AVOID = ("rise fastest", "fastest", "price", "forecast", "hour of", "which hour", "share", "percent", "batter", " paid", " pay ", " cost", "dollar") + HOUR_OF_DAY
 PLACES = {"caiso", "california", "spp", "southwest power pool"}
 COVERS = set()
 TAKES_QUESTION = True
@@ -103,7 +107,8 @@ def compute(in_dir=None, question=None):
     return rows, {"tables": [table_line(t_, in_dir) for t_ in TABLES], "name": GRIDS[ent][0], "year": year, "before": before, "kind": kind,
                   "what": what,
                   # chain 910 (session 23019, the second thirty's d06): "in each month of 2025" was given the year's total
-                  "each": bool(re.search(r"\b(?:each|every) month\b|\bmonth by month\b|\bby month\b|\bmonthly\b", (question or "").lower())),
+                  # session 23035 (ga04): "in which month ... the most, and in which the least" asks the same range of the twelve
+                  "each": bool(re.search(r"\b(?:each|every|which|what) months?\b|\bmonth by month\b|\bby month\b|\bmonthly\b", (question or "").lower())),
                   "asks": f"How much {what} did {GRIDS[ent][0]} curtail in {year}, in MWh, against {before}? ({kind})"}
 
 

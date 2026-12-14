@@ -116,7 +116,8 @@ def pick(question):
             held = []
     if held:
         return None, ("held", held)
-    nothing = sorted({v for k, v in NOT_HELD.items() if f" {k} " in w or (k.endswith("*") and f" {k[:-1]}" in w)})
+    nothing = sorted({v for k, v in NOT_HELD.items() if f" {k} " in w or (k.endswith("*") and f" {k[:-1]}" in w)}
+                     | {v for rx, v in ep.NOT_HELD_RE if rx.search(w)})      # chain 910 (session 23035): figures no table holds, named by a phrase
     # chain 840 (part D2, the twenty's o10): a year after this one is a forecast, refused before any model is asked
     this_year = dt.datetime.now(dt.timezone.utc).year
     ahead = any(int(y) > this_year for y in re.findall(r"\b((?:19|20)\d\d)\b", question))
