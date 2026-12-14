@@ -4,7 +4,7 @@ For Samuel. Short bullets. Kept current; the state now is first, then each part 
 
 **Nothing landed. Nothing was sent. No model API was called: USD 0. Everything is on branches** (`wip/c910-notes`, `wip/c910-research`, `wip/c910-research-land`, `wip/c910-extraction`). No page a visitor sees changed and no table was written.
 
-## Since 21:10 UTC (13:10 PST): the second sitting, kept current (last line written 22:16 UTC)
+## Since 21:10 UTC (13:10 PST): the second sitting, kept current (last line written 22:14 UTC)
 
 The window was not running from 17:22 to 21:10 UTC. Still nothing landed, nothing sent, USD 0.
 
@@ -21,7 +21,7 @@ The window was not running from 17:22 to 21:10 UTC. Still nothing landed, nothin
   - Main gave 3 neighbouring answers: asked the tons a flat load carried in CAISO against ERCOT, it gave USD per MWh in ERCOT and SPP.
   - 14 of the 22 had no written answer at all: waits by state, curtailment by hour with its price, a battery's tons, a grid's CO2 per MWh.
   - For your read, from the 3 answered: a flat 100 MW load, December 2025 to November 2026, carried 110,531 t of CO2 in CAISO and 254,279 t in ERCOT at each grid's average rate, over the same 8,327 hours (95.1 percent of the period).
-- **Built for them by 22:15 UTC, each with its CSV, Python and Stata files and a hand check** (on `wip/c910-research`; no Stata file was ever run):
+- **Built for them by 22:14 UTC, each with its CSV, Python and Stata files and a hand check** (on `wip/c910-research`; no Stata file was ever run):
   - **CO2 per MWh, grid against grid.** 2025: 189.5 kg on CAISO, 315.2 kg on ERCOT, at each grid's average rate, over the same 8,518 hours. SPP is left out by name: its hourly rate is held for 7,679 of the year's 8,760 hours.
   - **The hours CAISO curtailed, with their price and CO2 rate.** 2025: day-ahead USD 27.47 per MWh in the 4,799 curtailment hours against USD 45.01 in the others; the grid's rate 171.6 kg per MWh against 213.0. A 50 MW load in those hours alone: USD 6.59 million and 41,178 t, against USD 15.18 million and 81,802 t in every hour.
   - **Connection waits by state and county.** Projects that reached operation in 2021 to 2025, median months from request: California 95.45 (74 projects), Kansas 84.2, Oklahoma 71.6, Georgia 64.05, Florida 54.4, Idaho 53.0, Texas 46.9 (311 projects).
