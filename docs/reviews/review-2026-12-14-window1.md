@@ -21,6 +21,11 @@ Short bullets, newest first. Times UTC. Model spend: USD 0. Progress, one line a
 
 ## Newest first
 
+- **13:46 For your decision: keeping every copy of the four queues.** The waits note asks that every new
+  copy be kept, but nothing pulls them on a schedule: the last pull was 16 November, and today's was by hand. A weekly
+  pull of the publishers' current copies would cost about 6 requests a week (490 of the 1,500 approved are spent). Yes
+  or no. Part E also read WAPA (its robots file forbids every page) and Québec (terms: personal, non-commercial use
+  only; the list has no dates). Neither gives a wait.
 - **13:41 Landed: C905-1 and this window's notes (`6173ffb67`).** Window 905's fit check for Thesis
   Builder (code and tests only), the demo sheet's Grid reload note, Part D's check of twelve months, and Part E's
   reads. Snapshot before and after: 29 pages, 0 differences, as expected. Thesis Builder's two method notes wait for
