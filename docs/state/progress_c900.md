@@ -61,3 +61,17 @@ Expected: 0 differences on the 29 live pages (the block is internal only; /cost-
 in-review page). The block reads `site/data/battery_as_bounds.json`; rebuild it with
 `.venv/Scripts/python.exe warehouse/derived/battery_as_bounds.py` only if battery_stack_monthly or
 ercot_storage_dam_awards_monthly changed.
+
+### The other landings still queued (written 13:31 UTC)
+
+- **After 16:15 UTC (outside the deploy cutoff), one combined `task/` branch from main:** C915-1
+  (`wip/c915-private-data`, its head when landed; a new address `/data/methods/private_data` that no page links to:
+  prove it with `check-reviewer-links.mjs` on a local build, which the method notes need), C910-2 (`wip/c910-notes`,
+  documents only), and `wip/c900-notes2`'s documents since the second landing (among them row AF9's one changed line
+  in `docs/methods/curtailment.md`, whose page a reviewer cannot open). Snapshots before and after; 0 differences
+  expected on the 29 pages.
+- **After 22:30 UTC (Monday's path, /internal/research):** C910-1 (`wip/c910-research-land` at `ef2af86c6`) then
+  C910-4 (`6e830f023`, on top of it), with Part C, or Part C alone first. After landing, the row's check on the data
+  machine: `set RESEARCH_GENERAL=off`, `run_twenty.py --questions warehouse/analysis/research/thirty_c910.json`
+  (expected 17 answered, 13 refused).
+- **Not requested:** C910-3 (waits on Samuel's ruling, question 4 of window 910's review page).
