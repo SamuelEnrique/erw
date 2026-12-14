@@ -1,0 +1,2 @@
+C:\Users\Shared\Documents\erw-w2\docs\state\c905\ready\10_uranium_fuel\chart_2.py:1: SyntaxWarning: "\c" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\c"? A raw string is also an option.
+  """Reproduces docs/state/c905/ready\10_uranium_fuel\chart_2.csv from the ERW table eia_uranium_marketing_annual alone (no ERW code): entity eia_uranium:us, variable price_purchased_total.

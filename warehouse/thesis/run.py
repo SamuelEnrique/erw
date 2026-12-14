@@ -3469,7 +3469,7 @@ def no_rows_talk(fact, log):
     """Chain 905 (reader a of storage try 2: "The rows hold no public money" reads as a machine's): a Capital sentence
     about the table's rows rather than the money is not written; the rows are below it for a reader to see."""
     text = fact.get("text") or ""
-    kept = [s_ for s_ in sentences(text) if not re.match(r"(?:The|These|Its) (?:Capital )?rows (?:hold|have|show|contain|include) no\b", s_)]
+    kept = [s_ for s_ in sentences(text) if not re.match(r"(?:The|These|Its) (?:Capital )?rows (?:hold|have|show|contain|include) no\b|No (?:public|private) (?:money|funding|round)s? (?:appears?|is shown|is found) in the rows\b", s_)]
     if len(kept) < len(sentences(text)):
         log(f"    capital fact: a sentence about the rows, not the money, is not written: {text[:100]!r}")
         return dict(fact, text=" ".join(kept))
@@ -4191,7 +4191,18 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             # chain 825 (all four readers of storage tries 1 and 2: a complaint against ISO New England padded Policy in a report
             # whose trends are CAISO's and ERCOT's): an action naming a grid operator that no trend, Fact or scope line names
             # is not listed
-            grid_ = re.search(r"\b(ISO New England|ISO-NE|NYISO|New York Independent System Operator|MISO|Midcontinent|PJM)\b", clean(p.get("title", "")) if p else "")
+            # chain 905 (curtailment run 4d021b: the PUCT's ERCOT large-load process under Policy in a report on California):
+            # ERCOT, its regulator and CAISO and SPP as well, each read with its state's name
+            grid_ = re.search(r"\b(ISO New England|ISO-NE|NYISO|New York Independent System Operator|MISO|Midcontinent|PJM|ERCOT|PUCT|Public Utility Commission of Texas|CAISO|California Independent System Operator|SPP|Southwest Power Pool)\b", clean(p.get("title", "")) if p else "")
+            _ALSO = {"ERCOT": "ERCOT|Texas|PUCT", "PUCT": "ERCOT|Texas|PUCT", "Public": "ERCOT|Texas|PUCT", "CAISO": "CAISO|California",
+                     "California": "CAISO|California", "SPP": "SPP|Southwest Power Pool", "Southwest": "SPP|Southwest Power Pool"}
+            if p and grid_ and grid_.group(1).split()[0] in _ALSO:
+                said = " ".join([str(sc.get("definition", "")), geography] + [str(x_.get("item", "")) for x_ in sc.get("in_scope") or []]
+                                + [f"{t['title']} {t['fact']['text'] if isinstance(t['fact'], dict) else ''}" for t in trends])
+                if not re.search(rf"\b(?:{_ALSO[grid_.group(1).split()[0]]})\b", said):
+                    log(f"    policy: {clean(p.get('title', ''))[:90]!r} is about {grid_.group(1)}, which no trend, scope line or the geography names; not listed")
+                    continue
+                grid_ = None
             if p and grid_:
                 said = " ".join([str(sc.get("definition", ""))] + [str(x_.get("item", "")) for x_ in sc.get("in_scope") or []]
                                 + [f"{t['title']} {t['fact']['text'] if isinstance(t['fact'], dict) else ''}" for t in trends])
@@ -4583,7 +4594,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
         e = (timing["changed"] or changed)[0]
         on_ = "on" if len(e["date"]) == 10 else "in"      # chain 845: "in 25 November 2026" (storage run b36e21)
         timing["text"] = {"text": f"The latest event, {on_} {iso_in_words(e['date'])}: {e['text']['text'][:1].lower() + e['text']['text'][1:]}"
-                          if not re.match(r"[A-Z][a-z]+ [A-Z]", e["text"]["text"]) else f"The latest event, {on_} {iso_in_words(e['date'])}: {e['text']['text']}",
+                          if re.match(r"(?:The|A|An|This|These|Its|Their|One|Two|Three|Four|Five|In|On|At|By|For|After|Before|Under)\b", e["text"]["text"]) else f"The latest event, {on_} {iso_in_words(e['date'])}: {e['text']['text']}",
                           "sources": e["text"]["sources"]}
         log(f"    timing: every sentence of its line was cut; the latest event stands in its place: {timing['text']['text'][:100]!r}")
     risks[:], questions[:], trends = figure_floor(risks, questions, trends, by_src, log)
