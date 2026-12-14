@@ -185,3 +185,8 @@ def SIDE_NUMBER(question, meta, n):      # noqa: N802
 
 # chain 910 (session 23019, the second thirty's d08): "which county in Texas has the most" was given the state's total
 AVOID = tuple(globals().get("AVOID", ())) + (" county", " counties", " city ", " cities", " utility ", " utilities", "zip code")
+
+
+# chain 910 (session 23024): this answer reads one year at a time, so a question that sets one year against another ("in 2025, against
+# 2024") is asked once a year and given one card (engine.sides_named, after the entity sides)
+YEAR_SIDES = True
