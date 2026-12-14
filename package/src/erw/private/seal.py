@@ -1,0 +1,147 @@
+"""The seal of a private run (chain 915, session 24003).
+
+While a private run is open, this process may not reach the network, start another program, or write a file outside
+the private workspace. Each of those raises PrivateRunLeak before it happens, and the run stops.
+
+    from erw.private import sealed
+    with sealed(workspace_folder):
+        ...            # read the reader's own rows, compute, write the answer inside the workspace
+
+How it is done: one Python audit hook (sys.addaudithook), added the first time a seal is opened. The interpreter calls
+it before a socket connects, binds or sends, before a host name is looked up, before a program is started, and before
+a file is opened, made, renamed or removed. The hook does nothing unless a seal is open. Python does not let a hook be
+taken out again, so it stays for the life of the process, idle.
+
+While a seal is open Python also writes no bytecode files, since those would land beside the modules, outside the
+workspace.
+
+What the seal is not: a sandbox. It stops what Python code does through the interpreter (this package, pandas, the
+standard library). Code written to get around it (a C extension that calls the operating system itself, ctypes) is
+not stopped. The run's own code is short and is read in docs/methods/private_data.md; a reader who wants a wall the
+code cannot touch runs it with the network switched off, and the answer is the same.
+
+Standard library only.
+"""
+
+from __future__ import annotations
+
+import os
+import sys
+from contextlib import contextmanager
+from typing import Optional
+
+__all__ = ["PrivateRunLeak", "sealed", "is_sealed"]
+
+
+class PrivateRunLeak(RuntimeError):
+    """A private run tried to reach the network, start a program, or write outside its workspace. Nothing was sent
+    or written: the call was stopped first."""
+
+
+# the events of the interpreter that reach, or could reach, another machine
+NETWORK_EVENTS = frozenset({
+    "socket.connect", "socket.bind", "socket.sendto", "socket.sendmsg", "socket.getaddrinfo", "socket.gethostbyname",
+    "socket.gethostbyaddr", "socket.getnameinfo", "socket.sethostname",
+    "urllib.Request", "http.client.connect", "http.client.send", "ftplib.connect", "ftplib.sendcmd",
+    "smtplib.connect", "smtplib.send", "imaplib.open", "imaplib.send", "poplib.connect", "poplib.putline",
+    "nntplib.connect", "nntplib.putline", "telnetlib.Telnet.open", "telnetlib.Telnet.write", "webbrowser.open",
+})
+# the events that start another program, which the hook could not follow
+PROCESS_EVENTS = frozenset({
+    "subprocess.Popen", "os.system", "os.exec", "os.posix_spawn", "os.spawn", "os.startfile", "os.startfile/2",
+    "os.fork", "os.forkpty", "pty.spawn",
+})
+# the events that change the disk, with the positions of the paths each one names
+PATH_EVENTS = {
+    "os.mkdir": (0,), "os.rmdir": (0,), "os.remove": (0,), "os.rename": (0, 1), "os.link": (0, 1),
+    "os.symlink": (1,), "os.truncate": (0,), "os.chmod": (0,), "os.chown": (0,), "os.utime": (0,),
+    "shutil.copyfile": (1,), "shutil.copymode": (1,), "shutil.copystat": (1,), "shutil.copytree": (1,),
+    "shutil.move": (0, 1), "shutil.rmtree": (0,), "shutil.make_archive": (0,), "shutil.unpack_archive": (1,),
+    "tempfile.mkstemp": (0,), "tempfile.mkdtemp": (0,), "sqlite3.connect": (0,),
+}
+_WRITE_FLAGS = os.O_WRONLY | os.O_RDWR | os.O_APPEND | os.O_CREAT | os.O_TRUNC
+
+_state = {"root": None, "installed": False, "busy": False}
+
+
+def _real(path) -> str:
+    return os.path.normcase(os.path.realpath(os.fspath(path)))
+
+
+def _inside(path, root: str) -> bool:
+    """Whether a path the hook was handed lies in the workspace. A file descriptor (a number) is a file already
+    open, which the hook saw when it was opened."""
+    if isinstance(path, int):
+        return True
+    if isinstance(path, bytes):
+        path = os.fsdecode(path)
+    if not isinstance(path, (str, os.PathLike)):
+        return False
+    text = os.fspath(path)
+    if text in (os.devnull, ":memory:", ""):
+        return text != ""
+    real = _real(text)
+    return real == root or real.startswith(root + os.sep)
+
+
+def _writes(mode, flags) -> bool:
+    if isinstance(mode, str):
+        return any(c in mode for c in "wax+")
+    return isinstance(flags, int) and bool(flags & _WRITE_FLAGS)
+
+
+def _hook(event: str, args) -> None:
+    root = _state["root"]
+    if root is None or _state["busy"]:
+        return
+    if event in NETWORK_EVENTS:
+        raise PrivateRunLeak(f"a private run is open and the process tried to reach the network ({event}). "
+                             "Nothing was sent: the call was stopped first.")
+    if event in PROCESS_EVENTS:
+        raise PrivateRunLeak(f"a private run is open and the process tried to start another program ({event}). "
+                             "It was stopped first.")
+    if event == "open":
+        path, mode, flags = (tuple(args) + (None, None, None))[:3]
+        if not _writes(mode, flags):
+            return
+        positions, paths = (0,), (path,)
+    elif event in PATH_EVENTS:
+        positions = PATH_EVENTS[event]
+        paths = tuple(args[i] for i in positions if i < len(args))
+    else:
+        return
+    _state["busy"] = True  # the path is resolved with calls that raise audit events of their own
+    try:
+        outside = [p for p in paths if not _inside(p, root)]
+    finally:
+        _state["busy"] = False
+    if outside:
+        raise PrivateRunLeak(f"a private run is open and the process tried to write outside its workspace ({event}). "
+                             "Nothing was written: the call was stopped first. The workspace is the only folder a "
+                             "private run writes to.")
+
+
+def is_sealed() -> Optional[str]:
+    """The workspace folder of the open seal, or None."""
+    return _state["root"]
+
+
+@contextmanager
+def sealed(root):
+    """Seal this process to one folder until the block ends: no network, no other program, no write outside it."""
+    real = _real(root)
+    if not os.path.isdir(real):
+        raise PrivateRunLeak(f"no such folder to seal a private run to: {root}")
+    if _state["root"] is not None:
+        raise PrivateRunLeak("a private run is already open in this process")
+    if not _state["installed"]:
+        sys.addaudithook(_hook)
+        _state["installed"] = True
+    bytecode = sys.dont_write_bytecode
+    sys.dont_write_bytecode = True
+    _state["root"] = real
+    try:
+        yield real
+    finally:
+        _state["root"] = None
+        sys.dont_write_bytecode = bytecode

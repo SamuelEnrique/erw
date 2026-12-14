@@ -1,0 +1,4 @@
+# FIXTURE made up for the tests of erw.private (package/tests): invented deals, not data.
+event_id,event_date,event_type,parties,entity_ids,mw,price,currency,status,source,source_url
+mine:contract_1,2026-03-01,ppa,Fixture buyer;Fixture seller,mine:plant_1,10,41.5,USD,signed,mine:contract_file,
+mine:contract_2,2026-06-15,ppa,Fixture buyer;Fixture seller,mine:plant_2,25,38,USD,announced,mine:contract_file,
