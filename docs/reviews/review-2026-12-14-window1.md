@@ -4,12 +4,22 @@ Short bullets, newest first. Times UTC. Model spend: USD 0. Progress, one line a
 
 ## Newest first
 
+- **12:15 Part E: ERCOT's approved-to-energize history back to May 2023**
+  (`docs/reviews/ercot-large-load-history-2026-12-14.md`, internal). ERCOT's 2023 and 2024 decks and its overviews
+  of June to October 2026 add 10 dated figures: 2,620 MW (31 May 2023) to 9,456 MW (17 November 2026), 1,972 MW a year.
+  **The figure has stood at 9,456 MW in every overview since 17 August 2026**, after ERCOT's pause of 3 August. The rows
+  are in an internal table, and the public table and Ask's answer are unchanged. No other jurisdiction publishes a
+  request-level load queue that the earlier pass or Berkeley Lab's June 2026 report names. Berkeley Lab (page 24):
+  "most transmission owners, transmission providers, and distribution utilities do not publish data on load
+  interconnection queues".
+- **12:12 Two method-note changes wait for 20 December** (rows AF9 and AF10 of `docs/state/after_freeze.md`).
+  Their pages are open to a reviewer, so their text waits: the SPP paragraph (part D) and the ERCOT history (part E).
 - **12:05 Part D: SPP's 4.2 percent wind gap is not in SPP's data.** The definition (redispatch plus manual) matches
   the market monitor in 2019 (135.8 against 137 MW) and 2024 (1,487.0 against 1,483). For 2025, SPP's own monthly file
   for March equals the table to 0.001 MWh, every day is complete, and no annual 2025 file is posted. The monitor's
   report has two 2025 figures: 1,382 MW (page 54) and "just over 1,300 MW" (page 82). The table's 1,324.2 agrees with
-  the second. **SPP stays internal** until you say which figure it must match. The method note is corrected (page 54,
-  not 53). Script: `runs/c900/spp_gap.py`.
+  the second. **SPP stays internal** until you say which figure it must match. The method note's correction (page 54,
+  not 53) waits for 20 December (row AF9). Script: `runs/c900/spp_gap.py`.
 - **12:00 Part C built, lands after 14:30 PST (`wip/c900-C`).** The battery's ancillary income between two bounds, in
   the internal view, ERCOT only. Default 100 MW 4-hour, January to August 2026: the model takes 17.10 USD per kW, and
   ERCOT's storage fleet was awarded 3.00 day-ahead (17.5 percent). By service, the fleet got 2.4 percent of the model's

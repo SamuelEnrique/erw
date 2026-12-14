@@ -1,0 +1,65 @@
+# ERCOT's large loads approved to energize, May 2023 to November 2026 (chain 900, part E, for your read)
+
+Lab-desktop window 1, session 21014, 14 December 2026. Internal: Texas's large-load figures stay in the warehouse and
+the internal view. The public table `ercot_large_load_status` is not touched; the new rows are in an internal table on
+the data machine, `warehouse/output/analysis_internal/ercot_large_load_overview.csv` (outside coverage, the live set and
+every release, read by no page). No request-level list exists for Texas: ERCOT publishes totals only
+(`docs/methods/large_load_waits.md`, "ERCOT (Texas): aggregates only"), so what dated copies give is totals over time.
+
+## What was read
+
+- ercot.com's robots file first (12:07 UTC): `/files/docs/` is not disallowed; no AI agent is named; no crawl delay.
+- 13 documents, one request each, five seconds apart, every one HTTP 200 and a PDF (bytes kept by sha256 in
+  `runs/c900/raw_ercot/` on the data machine, with `manifest.csv`):
+  - ERCOT's Monthly Operational Overviews of June to October 2026 (posted 16 July to 17 November 2026), which since
+    July state the status update's sentences (chain 875's finding, row C875-2 of `docs/state/landing_request_window2.md`).
+  - ERCOT's "LLI Queue Status Update" decks of 26 September 2022 to 6 September 2024 under `/files/docs/`, which the
+    connector never reaches: it reads this year's and last year's meeting pages only.
+- Each figure taken by the connector's own functions (`pages_of`, `report_date`, `figures`), so only from a sentence in
+  ERCOT's words ("Of the N MW that have received Approval to Energize"). One addition of this script, said so in the
+  row: the deck of 6 September 2024 dates its first page "Sep 6, 2024", a short month the connector's reader does not
+  take; the script reads it.
+- **Not written:** the two decks of 2022 (26 September and 24 October) state no figure in words: their figures are in
+  charts, and the ERW does not read a number off a picture. The deck of 6 September 2024 states its two peaks with no
+  month, so the connector's reader takes neither; only its approved figure is written.
+
+Scripts: `runs/c900/ercot_overviews.py` (the pull, run under the data lock; `--from-raw` rebuilds from the saved bytes
+with no request) and `runs/c900/ercot_history.py` (the figures below, from the public and the internal table together).
+Outputs: `runs/c900/ercot_overviews.out`, `ercot_overviews_2.out`, `ercot_history.out`.
+
+## The figures
+
+Approved to energize, MW, 23 dated documents (10 new, 13 already in the public table):
+
+| Document date | MW | Table | Change from the document before |
+|---|---|---|---|
+| 2023-05-31 | 2,620 | internal (new) | |
+| 2023-09-06 | 3,055 | internal (new) | +435 over 98 days |
+| 2023-10-23 | 3,077 | internal (new) | +22 over 47 days |
+| 2023-12-11 | 3,188 | internal (new) | +111 over 49 days |
+| 2024-05-06 | 4,479 | internal (new) | +1,291 over 147 days |
+| 2024-09-06 | 5,496 | internal (new) | +1,017 over 123 days |
+| 2025-05-28 | 6,874 | public | +1,378 over 264 days |
+| 2026-06-19 | 8,927 | public | (eleven documents between, in the output) |
+| 2026-07-16 | 8,926 | internal (new) | -1 over 27 days |
+| 2026-08-17 | 9,456 | internal (new) | +530 over 32 days |
+| 2026-09-16 | 9,456 | internal (new) | 0 |
+| 2026-10-16 | 9,456 | internal (new) | 0 |
+| 2026-11-17 | 9,456 | internal (new) | 0 |
+
+- From the first to the last: +6,836 MW over 1,266 days, **1,972 MW a year** (Part A used 1,938 a year from the public
+  table's span alone).
+- **Unchanged at 9,456 MW in the four overviews from 17 August to 17 November 2026.** The waits note records ERCOT's
+  pause of approvals to energize from 3 August 2026 (its Batch Zero update to TAC of 26 August 2026, slide 2); the
+  overviews show no approved MW added in the three months after it.
+- Observed non-simultaneous monthly peak of the approved loads, as each overview names the month: 3,966 MW (June 2026),
+  4,370 (July), 4,316 (August), 4,132 (September), 5,115 (October).
+
+## For the method note (after 20 December: row AF10 of `docs/state/after_freeze.md`)
+
+> ERCOT's approved-to-energize figure is also held from 13 dated documents the connector does not reach: its Monthly
+> Operational Overviews of June to October 2026, which state the status update's sentences since July 2026, and its
+> "LLI Queue Status Update" decks of 2023 and 2024 under /files/docs/. They are read with the connector's own functions
+> and kept in an internal table beside the public one. The two decks of 2022 state no figure in words. With them the
+> figure runs from 2,620 MW on 31 May 2023 to 9,456 MW on 17 November 2026, unchanged in the four overviews after
+> ERCOT's pause of 3 August 2026. These are totals: no Texas wait is followed request by request.

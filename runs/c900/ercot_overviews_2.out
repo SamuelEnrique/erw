@@ -1,0 +1,19 @@
+  note: LLI Queue Status Update - 2022-09-26.pdf (2022-09-26): states none of the figures in words; not written (https://www.ercot.com/files/docs/2022/09/26/LLI%20Queue%20Status%20Update%20-%202022-09-26.pdf)
+  note: LLI Queue Update - 2022-10-24.pdf (2022-10-24): states none of the figures in words; not written (https://www.ercot.com/files/docs/2022/10/24/LLI%20Queue%20Update%20-%202022-10-24.pdf)
+  2023-05-31 approved_to_energize_mw 2620 (month as written: -) LLI Queue Status Update - 2023-05-31.pdf
+  2023-09-06 approved_to_energize_mw 3055 (month as written: -) LLI Queue Status Update - 2023-09-06.pdf
+  2023-10-23 approved_to_energize_mw 3077 (month as written: -) LLI Queue Status Update - 2023-10-23.pdf
+  2023-12-11 approved_to_energize_mw 3188 (month as written: -) LLI Queue Status Update - 2023-12-11.pdf
+  2024-05-06 approved_to_energize_mw 4479 (month as written: -) LLI Queue Status Update - 2024_5_2.pdf
+  2024-09-06 approved_to_energize_mw 5496 (month as written: -) LLI Queue Status Update - 2024-9-6.pdf (dated by its first page's short month, this script's reading)
+  2026-07-16 approved_to_energize_mw 8926 (month as written: -) ERCOT-Monthly-Operational-Overview-June-2026.pdf
+  2026-08-17 approved_to_energize_mw 9456 (month as written: -) ERCOT-Monthly-Operational-Overview-July-2026.pdf
+  2026-09-16 approved_to_energize_mw 9456 (month as written: -) ERCOT-Monthly-Operational-Overview-August-2026.pdf
+  2026-10-16 approved_to_energize_mw 9456 (month as written: -) ERCOT-Monthly-Operational-Overview-September.pdf
+  2026-11-17 approved_to_energize_mw 9456 (month as written: -) ERCOT-Monthly-Operational-Overview-October-2026.pdf
+  2026-07-16 observed_nonsimultaneous_peak_mw 3966 (month as written: June 2026) ERCOT-Monthly-Operational-Overview-June-2026.pdf
+  2026-08-17 observed_nonsimultaneous_peak_mw 4370 (month as written: July 2026) ERCOT-Monthly-Operational-Overview-July-2026.pdf
+  2026-09-16 observed_nonsimultaneous_peak_mw 4316 (month as written: August 2026) ERCOT-Monthly-Operational-Overview-August-2026.pdf
+  2026-10-16 observed_nonsimultaneous_peak_mw 4132 (month as written: September 2026) ERCOT-Monthly-Operational-Overview-September.pdf
+  2026-11-17 observed_nonsimultaneous_peak_mw 5115 (month as written: October 2026) ERCOT-Monthly-Operational-Overview-October-2026.pdf
+C:\Users\Shared\Documents\erw\warehouse\output\analysis_internal\ercot_large_load_overview.csv: 16 rows from 13 documents
