@@ -29,9 +29,9 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 - 12:56 Part C: wip/c900-C merged with origin/main 01950e859 (0ee832eb4, pushed). Tests on the merge: Part C's own and the first 120 of 400 related files, 1,112 passed, 65 skipped. Two failures seen in a wider run are environmental and fail on main too: test_audit_prices_5's node legend test (node_modules present; the gate skips it), test_session1011's llms copy (a stale site/content from an earlier build; the gate has none). Lands after 22:30 UTC.
 - 13:02 Notes landed: merge 8e8b34acd (run 49287557285, checks success 12:57:01); Vercel success 13:01:54. Snapshot c900-after-notes against c900-before-notes: 29 pages, 0 differences (expected: documents and scripts only). Main checkout at 8e8b34acd. The next notes landing will carry what is on wip/c900-notes2 since.
 
-- 13:10 Part E, PG&E (California): its quarterly earnings slides (SEC 8-K exhibits, 11 decks fetched) give the data-center pipeline by stage, February 2025 to September 2026; 56 rows in the internal table analysis_internal/pge_data_center_pipeline.csv (runs/c900/pge_slides.py). CenterPoint's releases name no queue figure (runs/c900/centerpoint.out).
-- 13:08 Part E, Dominion: 12 earnings exhibits from the SEC hold no data-center capacity figure (risk factors only); recorded under leads.
-- 13:10 Part E, Southern, Entergy, Xcel, AEP: SEC earnings exhibits searched; only AEP's state GW figures (two dates, system-wide); recorded under leads, no table.
+- 13:05 Part E, PG&E (California): its quarterly earnings slides (SEC 8-K exhibits, 11 decks fetched) give the data-center pipeline by stage, February 2025 to September 2026; 56 rows in the internal table analysis_internal/pge_data_center_pipeline.csv (runs/c900/pge_slides.py). CenterPoint's releases name no queue figure (runs/c900/centerpoint.out).
+- 13:06 Part E, Dominion: 12 earnings exhibits from the SEC hold no data-center capacity figure (risk factors only); recorded under leads.
+- 13:07 Part E, Southern, Entergy, Xcel, AEP: SEC earnings exhibits searched; only AEP's state GW figures (two dates, system-wide); recorded under leads, no table.
 ## To finish (if this window stops before Part C lands)
 
 Part C (`wip/c900-C`, head `0ee832eb4`, merged with main 01950e859) lands only after 22:30 UTC on 14 December (after
