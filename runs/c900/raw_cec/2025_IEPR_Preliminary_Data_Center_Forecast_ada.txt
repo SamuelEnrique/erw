@@ -1,0 +1,346 @@
+2025 IEPR: Preliminary
+Data Center Forecast
+
+October 30, 2025
+
+               Mathew Cooper
+               Sector Modeling Unit, Demand Analysis Branch
+Methodology
+
+Methodological framework is similar to 2024 IEPR:
+    1. Request application data from utilities
+    2. Apply assumptions to account for:
+         · Utilization Factor (67%)*: Requested capacity vs actual peak
+         · Confidence Level: Probability of project completion
+         · Ramping: Years to reach full capacity
+    3. Use existing AMI data to create 8,760 load factor profile
+
+     *Unchanged from CEDU 2024
+
+                                                                                                                                                                             2
+Data Request Process
+
+· Data request sent to:
+    · PG&E, SCE, SVP, Palo Alto, VEA
+
+· Additional conversations held with:
+    · SDG&E, Burbank, San Jose
+
+· Next steps:
+    · In Nov-Dec, CEC will check if the data center application queue has
+       changed significantly before finalizing the forecast for proposed adoption
+       in January
+    · In Q1 2026, CEC will request information to disaggregate data center load
+       impacts to busbar to support the CAISO's transmission planning
+
+                                                                                                                   3
+Treatment of VEA data centers
+
+· VEA load growth is in Nevada
+· Will not be included in the statewide annual electricity load
+· Will be included in:
+
+    · CAISO hourly load
+    · LSE/BA tables
+
+                                                                                                                   4
+Group Definition Change
+
+         2024 IEPR                       Draft 2025 IEPR
+                                         Signed agreement for electric
+Group 1  Active applications with        service
+Group 2  completed or to-be completed
+         engineering studies             Active application for electric
+                                         service
+         Active applications prior to
+         initiating engineering studies
+
+Group 3 Inquiries                        Inquiries
+
+Source: CEC
+
+      · 2025 Group 1 projects have more certainty than the 2024 Group 1
+         projects, since they signed an agreement with the utility
+
+      · 2025 Group 2 definition combines what was defined as Group 1 and
+         Group 2 in 2024
+
+                                                                                                                           5
+    2025 Capacity Requested
+
+MW  14,000    11,668  5,828
+    12,000     PG&E
+    10,000            1,375                        100      100      2,600
+                                       85                Burbank      VEA
+     8,000                                       SDG&E
+     6,000             SVP Palo Alto SCE        Inquiry
+     4,000               Agreement Application
+     2,000
+
+           0
+
+    Source: CEC                                                   6
+    PG&E and SCE Capacity Requests:
+    2024 and 2025
+
+    December 2024 compared to summer 2025 data
+
+    12,000                                      Total Capacity of Applications*
+    10,000                                      PG&E 2024: 5,808 MW
+                                                PG&E 2025: 10,080 MW
+     8,000                                      SCE 2024: 963 MW
+                                                SCE 2025: 143 MW
+                                                *Does not include inquiries
+
+MW  6,000
+
+    4,000
+
+    2,000
+
+    0                   PG&E 2025               SCE 2024    SCE 2025
+             PG&E 2024                             Inquiry
+                                                                              7
+    Source: CEC  Agreement Application
+                        Data Center Sizes
+
+Number of Applications  40                                         Agreement  Application
+                        35
+                        30                                    51-100                  >100
+                        25                         Requested Capacity (MW)
+                        20                                                                             8
+                        15
+                        10
+
+                         5
+                         0
+
+                                             0-50
+
+                         Source: CEC
+     Proposed Confidence Levels
+
+         2024 IEPR                                                  2025 IEPR
+
+PG&E     Low      Mid      High             Assumptions match what was used for
+Group 1   50%      70%        70%           PG&E last year, except the red values
+Group 2        -        -     50%
+Group 3        -        -     10%            All (except SVP)  Low      Mid      High
+                                             Group 1            50%      70%      100%
+SCE      Low Mid           High              Group 2                 -   33%        50%
+                                             Group 3                 -        -     10%
+T&D planning 100% 100%     100%
+                                            Source: CEC
+Group 1  50% 70%           70%
+
+Group 2  - 50%             50%              Mid: Baseline & Planning Scenario
+                                            High: Local Reliability Scenario
+Group 3  -          - 10% - 50%
+
+                           per SCE
+
+Source: CEC with data inputs from PG&E and
+SCE
+
+                                                                        9
+Ramping Assumptions
+
+Ramping  2024 IEPR              Draft 2025 IEPR
+
+         Year 0-5: 149%         Linear ramp over 7
+         Year 6+: 113%          years
+
+Source: CEC with data from SVP
+
+· Ramping applied to:
+    · Projects without ramping information
+    · Projects with unrealistically large first year capacity
+
+· Group 2 and 3 project schedules shifted to 2028+
+
+                                                               10
+Statewide Data Center Peak Demand
+Mid Case
+
+                           2024 IEPR Mid Case                                             2025 IEPR Mid Case
+
+        City of San Jose SVP SCE PG&E City of Palo Alto                            SVP SCE PGE City of Palo Alto City of Burbank SDGE
+
+    4,000                                                                          4,000                      106 MW lower
+    3,500                                                                          3,500                      in 2040
+    3,000
+    2,500                                                                          3,000
+    2,000
+    1,500                                                                          2,500  259 MW
+    1,000                                                                          2,000  lower in
+                                                                                   1,500  2027
+      500
+         0
+            2024 2026 2028 2030 2032 2034 2036 2038 2040
+
+Source: CEC
+MW
+                                                                               MW
+
+                                                                                   1,000
+
+                                                                                   500
+
+                                                                                   0
+                                                                                      2025 2027 2029 2031 2033 2035 2037 2039
+
+                                                                                                    11
+       Statewide Data Center Peak Demand
+       High Case
+
+                    2024 IEPR High Case                                         SVP SCE     2025 IEPR High Case
+
+ City of San Jose SVP SCE PG&E City of Palo Alto                                6,000    PGE City of Palo Alto City of Burbank SDGE
+                                                                                                                                    1,089 MW
+6,000                                                                           5,000                                               higher in 2040
+
+5,000
+
+4,000                                                                           4,000
+
+MW
+                                                                            MW
+3,000                                                                           3,000
+
+2,000                                                                           2,000
+
+1,000                                                                           1,000
+
+            0                                                                   0
+               2024 2026 2028 2030 2032 2034 2036 2038 2040                        2025 2027 2029 2031 2033 2035 2037 2039
+
+Source: CEC Staff                                                                                                        12
+VEA Data Center Peak Demand
+
+                        2025 IEPR Mid Case                                                           2025 IEPR High Case
+
+1,000                                                                         1,000
+  900                                                                           900
+  800                                                                           800
+  700                                                                           700
+  600                                                                           600
+  500                                                                           500
+  400                                                                           400
+  300                                                                           300
+  200                                                                           200
+  100                                                                           100
+     0                                                                             0
+        2025 2027 2029 2031 2033 2035 2037 2039                                       2025 2027 2029 2031 2033 2035 2037 2039
+MW
+                                                                            MW
+
+Source: CEC Staff                                                               13
+Thank You!
+
+                    Mathew Cooper (Mathew.Cooper@energy.ca.gov)
+                    Demand Analysis Branch
+                    Energy Assessments Division
+2025 IEPR: Preliminary
+Hourly Data Center
+Forecast
+
+October 30, 2025
+
+               Jeremy Smith
+               Deputy Director, Energy Assessments Division
+Hourly Methodology
+
+Data Source                        2024                     2025
+Sample Service Territory
+Aggregation Method        AMI data from sample of  AMI data from sample of
+Unique Profiles                50 data centers          50 data centers
+                                      PG&E                     PG&E
+
+                          Weighted-average load    Weighted-average load
+                                 factor profile           factor profile
+                                    Daytype
+                                                      Month and Daytype
+
+                                                   16
+IEPR 2025 vs. 2024 (Weekday)
+
+             100%  Weekday Data Center Hourly Load Factor Profiles
+                                   (IEPR 2025 vs. IEPR 2024)
+
+             95%
+
+Load Factor  90%
+
+             85%
+
+             80%
+
+             75%
+                    1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24
+
+                                                                 Hour Ending
+
+                   IEPR 2024 (Avg)      IEPR 2025 (Avg)
+                   IEPR 2025 Mar (Low)  IEPR 2025 Oct (High)
+
+Source: CEC                                                         17
+IEPR 2025 vs. 2024 (Weekend)
+
+             100%  Weekend Data Center Hourly Load Factor Profiles
+                                    (IEPR 2025 vs. IEPR 2024)
+
+             95%
+
+Load Factor  90%
+
+             85%
+
+             80%
+
+             75%
+                    1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24
+
+                                                                 Hour Ending
+
+                   IEPR 2024 (Avg)      IEPR 2025 (Avg)
+                   IEPR 2025 Mar (Low)  IEPR 2025 Oct (High)
+
+Source: CEC                                                         18
+Historical Weather
+
+Total                                FZ1 Weather Profiles (2023)
+
+       16
+       14
+       12
+       10
+
+        8
+        6
+        4
+        2
+        0
+
+           Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec
+                                                          CDD65
+
+Source: CEC         19
+Next Steps
+
+· Validate methodology and assumptions
+· Develop regression framework to quantify weather sensitivity
+· Explore differences between hyperscale and smaller data center load
+
+  profiles
+· Expand dataset to create a more robust sample
+· Integrate hourly data center profiles into the statewide demand
+
+  forecast
+
+                                                                                                                 20
+Questions
+
+                    Jeremy Smith (Jeremy.Smith@energy.ca.gov)
+                    Deputy Director
+                    Energy Assessments Division
+

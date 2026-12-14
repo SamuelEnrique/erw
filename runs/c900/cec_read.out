@@ -1,0 +1,13 @@
+CEC, Data Center Data Collection and Forecasting (August 2026), slide 'California Data Center Landscape':
+   In December 2025, utilities      Capacity (MW)  25,000    23 ... operating in CAISO reported:
+   total 23,278 MW; the chart's labels, in order: 8,604, 9,587, 5,086
+   labels below them: ['Inquiries', 'Active Applications', 'Signed Agreements']
+   inquiries 8,604 + active applications 9,587 + signed agreements 5,086 = 23,277 MW (the deck prints 23,278)
+   the text: Signed agreements: 5 GW
+   the text: Active applications: 9.6 GW
+   the text: Inquiries: 8.6 GW
+CEC, 2025 IEPR Preliminary Data Center Forecast (November 2025), 'PG&E and SCE Capacity Requests: 2024 and 2025' ('December 2024 compared to summer 2025 data'; 'Does not include inquiries'):
+   PG&E 2024: 5,808 MW
+   PG&E 2025: 10,080 MW
+   SCE 2024: 963 MW
+   SCE 2025: 143 MW

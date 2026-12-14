@@ -1,0 +1,26 @@
+copies: 15 (2019-02-20 to 2026-12-14)
+  2019-02-20: 1536 proposals
+  2020-03-09: 1626 proposals
+  2021-05-21: 1701 proposals
+  2022-02-17: 1746 proposals
+  2023-02-10: 1794 proposals
+  2024-01-20: 1881 proposals
+  2024-06-06: 1892 proposals
+  2024-08-22: 1930 proposals
+  2025-02-26 to 2025-03-05: 1967 proposals
+  2025-09-04: 1995 proposals
+  2026-06-01: 2032 proposals
+  2026-08-09: 2044 proposals
+  2026-08-20: 2062 proposals
+  2026-10-17: 2085 proposals
+  2026-12-14: 2100 proposals
+load proposals: {'load_any': 258, 'one_copy': 8, 'type_differs': 2, 'id_date_differs': 0, 'followed': 248}
+  assessment_complete, measured: 92 proposals; at least, median 0.47 y; at most, median 2.15 y
+  assessment_complete, lower bound: 53 proposals still waiting; waited at least 0.16 to 7.95 y
+  assessment_complete, upper bound: 79 proposals already there in their first copy
+  committed, measured: 69 proposals; at least, median 1.17 y; at most, median 2.67 y
+  committed, upper bound: 4 proposals already there in their first copy
+  committed_flag_cleared, measured: 36 proposals; at least, median 2.63 y; at most, median 4.12 y
+  withdrawn, measured: 24 proposals; at least, median 1.64 y; at most, median 2.79 y
+  withdrawn, upper bound: 7 proposals already there in their first copy
+C:\Users\Shared\Documents\erw\warehouse\output\analysis_internal\ieso_load_waits.csv: 364 rows
