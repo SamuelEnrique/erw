@@ -124,3 +124,23 @@ worktree `erw-w2-c906`.
   (`runs/c906/check_offered.py`): `execute_market` itself, with a stand-in that refuses every call and stops at the first
   research call, gives the same list in all nine. What a run still needs: its writer, the small call, and research. Events
   stores exist for three (LNG, time to connect, curtailment); six have none.
+- 22:28 Part D's titles (`ec8895eca`, `350bcde22`): the own series of five niches the fit check passes (RNG, EV, pellets,
+  uranium, geothermal) titled in the publisher's own words (each row's node, each table's header) in `series.py`'s
+  `TITLE_WORDS`: no more "rins generated, d3" or "price purchased total, United States" in the writer's list. A title
+  also feeds the word match for neighbour series, so the pellet plants are "facilities", EIA's word: "plants" had
+  matched "power plants" and moved a neighbour into time to connect's list.
+  `tests/test_session22108_titles.py`.
+- 22:35 Part D's sentences (`b7e298064`, `881beb389`): each ready chart now carries the sentence a run writes in code
+  from it (run.py `series_sentence`, the series as `sr.pull` gives it). Building them showed "532,547 MMcf in 1
+  September 2026" for every monthly series, "2.734 pct", and "50 in 1 January 2025" for CAISO's yearly queue counts.
+  The catalog gave the queues' snapshot table's yearly rows the table's interval `;P1Y`. Mended: a monthly value is
+  written as its month, a unit code in words, and those rows read as years. 9 tests; 61 thesis test files: 1079
+  passed, 11 skipped. The lists were rebuilt and checked again: all nine the same, no chart value changed (the
+  queue charts' Python files now keep 30 values, a yearly series', where they kept 240; each holds 20).
+- 22:36 Row C906-3 for chain 900 (`wip/c906-thesis-ready` at `881beb389`): 130 files against main, none frozen,
+  none under `site/`, none shared with C906-1 or C906-2. Landing-file tests: OK.
+- For Samuel's read, not mended: D3 RINs (the RNG niche's first chart) read 135,891,289 in August 2026 and
+  16,423,338 in September 2026, the newest month of EPA's file. D6 in the same file falls by about 8%. The table's
+  own header says "the latest year is partial, and EPA's figures change when reports are corrected". A run would draw
+  September and, if the writer did not state it, write that it fell from 114,289,372 in September 2025. Only one EPA
+  file is kept on the data machine, so the ERW's own data cannot show how a month grows after its first report.

@@ -3,7 +3,7 @@
 Short bullets, newest first. Times UTC. Model spend: USD 0 (no model API called). One line a step:
 `docs/state/progress_c906.md`. This window lands nothing; its rows are for chain 900.
 
-## Where it stands (22:22 UTC)
+## Where it stands (22:37 UTC)
 
 - **Part A, the gate's Linux find: closed, waiting on chain 900's gate.** Row C906-1, branch
   `wip/c906-private-ready` (main, plus the private path, plus the mend). It replaces C915-1.
@@ -12,8 +12,9 @@ Short bullets, newest first. Times UTC. Model spend: USD 0 (no model API called)
 - **Part C, the second decision: built, tested, ready for chain 900 (row C906-2).** A large load's own intervals on its
   own contract, set beside the hub's price, the grid's two carbon rates and the waits to connect. Branch
   `wip/c906-large-load`, which lands after C906-1.
-- **Part D, Thesis Builder ready for its writer: the nine niches built (22:21).** Branch `wip/c906-thesis-ready`,
-  documents only: `docs/state/c906/ready/`.
+- **Part D, Thesis Builder ready for its writer: the nine niches built (22:21), three faults mended (22:35).**
+  Row C906-3, branch `wip/c906-thesis-ready`: `docs/state/c906/ready/`, plus two small code mends in the thesis
+  package.
 
 ## Part D: the nine niches, ready for their writer (no model call)
 
@@ -32,6 +33,18 @@ Short bullets, newest first. Times UTC. Model spend: USD 0 (no model API called)
   - the small words call;
   - research.
   - Three niches have their events store already (LNG, time to connect, curtailment). Six have none.
+
+- **Three faults found while building, mended (row C906-3):**
+  - five niches' own series reached the writer as column names, for example "rins generated, d3"; they now carry the
+    publisher's own words;
+  - the sentence the run writes in code said "532,547 MMcf in 1 September 2026" for every monthly series; it now says
+    "September 2026";
+  - CAISO's yearly queue counts read as days ("50 in 1 January 2025"); they now read as years.
+  - Tests: 1079 pass. The lists were checked again: all nine the same.
+- **For your read (not mended):** the RNG niche's first chart, D3 RINs, falls from 135.9 million in August 2026 to
+  16.4 million in September, the newest month of EPA's file. D6 in the same file falls about 8%. The table's own
+  header says its latest year is partial and EPA corrects figures. Should a run draw a publisher's newest month when
+  the table says it may be partial?
 
 ## Part C: a large load's own contract, on its own intervals
 
