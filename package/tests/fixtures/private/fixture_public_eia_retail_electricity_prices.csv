@@ -1,0 +1,15 @@
+# FIXTURE made up for the tests of erw.private (package/tests): invented numbers in the shape of the ERW table eia_retail_electricity_prices. Not EIA's figures, not data.
+entity,variable,ts_utc,value,unit,freq,geo,source,retrieved_at
+eia:retail_price:TX:RES,retail_price,2026-01-01T00:00:00Z,150.0,USD/MWh,P1M,US-TX,fixture:made_up,2026-12-14T00:00:00Z
+eia:retail_price:TX:RES,retail_price,2026-02-01T00:00:00Z,152.0,USD/MWh,P1M,US-TX,fixture:made_up,2026-12-14T00:00:00Z
+eia:retail_price:TX:RES,retail_price,2026-03-01T00:00:00Z,154.0,USD/MWh,P1M,US-TX,fixture:made_up,2026-12-14T00:00:00Z
+eia:retail_price:TX:RES,retail_price,2026-04-01T00:00:00Z,156.0,USD/MWh,P1M,US-TX,fixture:made_up,2026-12-14T00:00:00Z
+eia:retail_price:TX:RES,retail_price,2026-05-01T00:00:00Z,158.0,USD/MWh,P1M,US-TX,fixture:made_up,2026-12-14T00:00:00Z
+eia:retail_price:TX:RES,retail_price,2026-06-01T00:00:00Z,160.0,USD/MWh,P1M,US-TX,fixture:made_up,2026-12-14T00:00:00Z
+eia:retail_price:TX:COM,retail_price,2026-01-01T00:00:00Z,90.0,USD/MWh,P1M,US-TX,fixture:made_up,2026-12-14T00:00:00Z
+eia:retail_price:CA:RES,retail_price,2026-01-01T00:00:00Z,300.0,USD/MWh,P1M,US-CA,fixture:made_up,2026-12-14T00:00:00Z
+eia:retail_price:CA:RES,retail_price,2026-02-01T00:00:00Z,302.0,USD/MWh,P1M,US-CA,fixture:made_up,2026-12-14T00:00:00Z
+eia:retail_price:CA:RES,retail_price,2026-03-01T00:00:00Z,304.0,USD/MWh,P1M,US-CA,fixture:made_up,2026-12-14T00:00:00Z
+eia:retail_price:CA:RES,retail_price,2026-04-01T00:00:00Z,306.0,USD/MWh,P1M,US-CA,fixture:made_up,2026-12-14T00:00:00Z
+eia:retail_price:CA:RES,retail_price,2026-05-01T00:00:00Z,308.0,USD/MWh,P1M,US-CA,fixture:made_up,2026-12-14T00:00:00Z
+eia:retail_price:CA:RES,retail_price,2026-06-01T00:00:00Z,310.0,USD/MWh,P1M,US-CA,fixture:made_up,2026-12-14T00:00:00Z
