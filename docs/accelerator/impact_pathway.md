@@ -141,7 +141,7 @@ copy.
     retrieved 13 December 2026, read 14 December 2026) [E2]. A request is not a built facility.
 - **Large load asking one utility inside ERCOT: Oncor.** Not a table that leaves the data machine: Oncor's quarterly
   earnings releases (SEC Form 8-K, Exhibit 99.1, read today; internal table `oncor_lci_queue`,
-  `runs/c900/oncor_queue.py read`) [E6]. At the end of the third quarter of 2026, "Oncor's active transmission LC&I
+  `runs/c900/oncor_queue.py read`) [E6]. At the end of the third quarter of 2026, "Oncor’s active transmission LC&I
   interconnection queue included 795 requests", which "included approximately 293 gigawatts from data centers and
   approximately 19 gigawatts of load from various other industrial sectors"
   (https://www.sec.gov/Archives/edgar/data/1193311/000119312526448721/d159004dex991.htm). On 31 March 2025 the same
