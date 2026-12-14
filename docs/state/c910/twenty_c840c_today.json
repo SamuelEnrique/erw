@@ -95,7 +95,7 @@
    "subject": "storage",
    "expect": "answer",
    "question": "How much natural gas was in underground storage in the Lower 48 in the latest week reported?",
-   "seconds": 0.7
+   "seconds": 0.9
   },
   {
    "outcome": "answered",
@@ -115,7 +115,7 @@
    "subject": "storage",
    "expect": "answer",
    "question": "How many megawatts of batteries were added in Arizona in 2024?",
-   "seconds": 0.8
+   "seconds": 0.9
   },
   {
    "outcome": "answered",
@@ -194,7 +194,7 @@
    "subject": "storage",
    "expect": "answer",
    "question": "What was the average hourly charging of ERCOT's battery fleet in July 2026?",
-   "seconds": 7.6
+   "seconds": 7.2
   },
   {
    "outcome": "answered",
@@ -241,7 +241,7 @@
    "subject": "storage",
    "expect": "answer",
    "question": "Which states added the most battery storage in 2025?",
-   "seconds": 0.9
+   "seconds": 0.8
   },
   {
    "outcome": "answered",
@@ -261,7 +261,7 @@
    "subject": "storage",
    "expect": "answer",
    "question": "How much battery storage is waiting in the Southwest Power Pool's interconnection queue?",
-   "seconds": 1.2
+   "seconds": 0.9
   },
   {
    "outcome": "answered",
@@ -279,7 +279,7 @@
    "subject": "policy",
    "expect": "answer",
    "question": "How many Flex Alerts did CAISO call in 2020?",
-   "seconds": 0.7
+   "seconds": 0.6
   },
   {
    "outcome": "answered",
@@ -375,7 +375,7 @@
    "subject": "policy",
    "expect": "answer",
    "question": "How many Energy Emergency Alerts did CAISO declare in 2022?",
-   "seconds": 0.8
+   "seconds": 0.6
   },
   {
    "outcome": "for the planner",
@@ -409,7 +409,7 @@
    "subject": "policy",
    "expect": "answer",
    "question": "How many days did CAISO have a grid emergency notice in 2021?",
-   "seconds": 0.7
+   "seconds": 0.6
   },
   {
    "outcome": "answered",

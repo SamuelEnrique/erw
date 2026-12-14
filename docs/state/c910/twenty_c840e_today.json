@@ -20,7 +20,7 @@
    "subject": "power",
    "expect": "answer",
    "question": "What was ERCOT's lowest hourly demand in 2025, in MW?",
-   "seconds": 0.1
+   "seconds": 0.0
   },
   {
    "outcome": "for the planner",
@@ -96,7 +96,7 @@
    "subject": "power",
    "expect": "answer",
    "question": "How much solar did CAISO curtail in April 2025, in MWh?",
-   "seconds": 0.6
+   "seconds": 0.7
   },
   {
    "outcome": "answered",
@@ -143,7 +143,7 @@
    "subject": "gas",
    "expect": "answer",
    "question": "What was the lowest Henry Hub spot price in 2025?",
-   "seconds": 0.8
+   "seconds": 1.0
   },
   {
    "outcome": "for the planner",
@@ -196,7 +196,7 @@
    "subject": "prices",
    "expect": "answer",
    "question": "How many hours of 2025 had a real-time price above USD 100 per MWh at ERCOT's North hub?",
-   "seconds": 13.5
+   "seconds": 14.1
   },
   {
    "outcome": "answered",
@@ -231,7 +231,7 @@
    "subject": "oil",
    "expect": "answer",
    "question": "How much crude oil did the United States import from Mexico in 2025?",
-   "seconds": 0.9
+   "seconds": 1.2
   },
   {
    "outcome": "answered",
@@ -336,7 +336,7 @@
    "subject": "gas",
    "expect": "answer",
    "question": "Which terminal exported the most LNG from the United States in September 2026?",
-   "seconds": 0.7
+   "seconds": 0.6
   },
   {
    "outcome": "refused",
@@ -370,7 +370,7 @@
    "subject": "oil",
    "expect": "answer",
    "question": "How much diesel was in US stocks in the latest week?",
-   "seconds": 0.9
+   "seconds": 0.8
   },
   {
    "outcome": "refused",
