@@ -132,6 +132,8 @@ def compute(in_dir=None, question=None):
     rows.sort(key=lambda x: (order[x["status"]], str(x["queue_date"]), str(x["queue_id"])))
     return rows, {"tables": [table_line(t, in_dir) for t in TABLES], "grid": grid, "words": WORDS[grid], "fuel": fuel, "year": year, "no_year": no_year,
                   "by_mw": bool(BY_MW.search((question or "").lower())),
+                  # chain 910 (session 23019, the second thirty's d05): asked of the projects that ENTERED in a year, not of those that left
+                  "of_entered": year is not None and not re.search(r"\b(left|exited|no longer)\b", (question or "").lower()),
                   "asks": (f"Of the {what}projects{left_words(grid, year)} by the end of 2025 (Berkeley Lab's "
                            "Queued Up file, 2026 edition), what share reached operation and what share withdrew, by count and by MW?")}
 
@@ -153,6 +155,9 @@ def numbers(rows):
             "operating_mw_share_pct": share(op_mw, left_mw), "withdrawn_mw_share_pct": share(wd_mw, left_mw),
             "active": sum(r["status"] == "active" for r in rows), "suspended": sum(r["status"] == "suspended" for r in rows),
             "unknown": sum(r["status"] == "unknown" for r in rows), "still_mw": round(sum(float(r["mw"]) for r in still), 6),
+            # session 23019: the same counts over every request of the rows, those still waiting among them
+            "entered": len(rows), "operating_of_entered_pct": share(len(op), len(rows)), "withdrawn_of_entered_pct": share(len(wd), len(rows)),
+            "still_of_entered_pct": share(len(still), len(rows)),
             "hybrids": sum(int(r["hybrid"]) for r in left), "unsplit": sum(int(r["unsplit"]) for r in left),
             "negative": sum(float(r["mw"]) < 0 for r in left)}
 
@@ -162,6 +167,11 @@ def card(rows, meta, n):
     what = f"{fuel} projects" if fuel else "projects"
     sub = (f"Of the {fmt(n['left'], 0)} {what}{left_words(grid, year)} by the end of 2025, {fmt(n['operating_share_pct'], 1)}% had reached operation and "
            f"{fmt(n['withdrawn_share_pct'], 1)}% had withdrawn (Berkeley Lab's Queued Up file)")
+    if meta.get("of_entered") and not meta.get("by_mw"):      # session 23019 (d05): the shares of all that entered in the year
+        waiting = "still active or suspended" + (" or of unknown status" if n["unknown"] else "")
+        sub = (f"Of the {fmt(n['entered'], 0)} {what} that entered {QUEUE[grid]} in {year}, {fmt(n['operating_of_entered_pct'], 1)}% had reached "
+               f"operation by the end of 2025, {fmt(n['withdrawn_of_entered_pct'], 1)}% had withdrawn and {fmt(n['still_of_entered_pct'], 1)}% were "
+               f"{waiting} (Berkeley Lab's Queued Up file)")
     if meta.get("by_mw") and n["operating_mw_share_pct"] is not None:
         sub = (f"Of the {fmt(n['left_mw'], 0)} MW of {what}{left_words(grid, year)} by the end of 2025, {fmt(n['operating_mw_share_pct'], 1)}% "
                f"had reached operation and {fmt(n['withdrawn_mw_share_pct'], 1)}% had withdrawn, by MW; by count, "
@@ -222,6 +232,10 @@ print("withdrawn_mw=%%.3f" %% wd["mw"].sum())
 if left["mw"].sum() > 0:
     print("operating_mw_share_pct=%%.6f" %% (op["mw"].sum() / left["mw"].sum() * 100))
     print("withdrawn_mw_share_pct=%%.6f" %% (wd["mw"].sum() / left["mw"].sum() * 100))
+print("entered=%%d" %% len(d))
+print("operating_of_entered_pct=%%.6f" %% (len(op) / len(d) * 100))
+print("withdrawn_of_entered_pct=%%.6f" %% (len(wd) / len(d) * 100))
+print("still_of_entered_pct=%%.6f" %% (len(still) / len(d) * 100))
 print("active=%%d" %% (d["status"] == "active").sum())
 print("suspended=%%d" %% (d["status"] == "suspended").sum())
 print("unknown=%%d" %% (d["status"] == "unknown").sum())

@@ -153,3 +153,7 @@ AVOID = tuple(globals().get("AVOID", ())) + ("at the end of each", "end of each 
 
 # chain 840 (window 2's row BW60): the question the refusal offers for this card, answered as typed (ASKS lists its choices)
 EXAMPLE = 'How many MW of solar generators were operating in Texas in the latest month EIA-860M lists?'
+
+
+# chain 910 (session 23019, the second thirty's d08): "which county in Texas has the most" was given the state's total
+AVOID = tuple(globals().get("AVOID", ())) + (" county", " counties", " city ", " cities", " utility ", " utilities", "zip code")
