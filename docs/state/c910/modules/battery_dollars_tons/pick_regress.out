@@ -1,0 +1,64 @@
+read  60 questions in warehouse\analysis\research\sixty_c840.json
+read   0 questions in warehouse\analysis\research\sixty_c840_checks.json
+read  10 questions in warehouse\analysis\research\ten_sides_c910.json
+read  10 questions in warehouse\analysis\research\ten_sides_c910_results.json
+read  30 questions in warehouse\analysis\research\thirty_b_c910.json
+read  30 questions in warehouse\analysis\research\thirty_b_c910_results.json
+read  30 questions in warehouse\analysis\research\thirty_b_c910_results_after.json
+read  30 questions in warehouse\analysis\research\thirty_c910.json
+read  30 questions in warehouse\analysis\research\thirty_c910_results.json
+read  30 questions in warehouse\analysis\research\thirty_c_c910.json
+read  30 questions in warehouse\analysis\research\thirty_c_c910_results.json
+read  30 questions in warehouse\analysis\research\thirty_c_c910_results_after.json
+read  30 questions in warehouse\analysis\research\thirty_d_c910.json
+read  30 questions in warehouse\analysis\research\thirty_d_c910_results.json
+read  30 questions in warehouse\analysis\research\thirty_d_c910_results_after.json
+read  30 questions in warehouse\analysis\research\thirty_e_c910.json
+read  30 questions in warehouse\analysis\research\thirty_e_c910_results.json
+read  30 questions in warehouse\analysis\research\thirty_e_c910_results_after.json
+read  20 questions in warehouse\analysis\research\twenty_b_c910.json
+read  20 questions in warehouse\analysis\research\twenty_b_c910_results.json
+read  20 questions in warehouse\analysis\research\twenty_b_c910_results_after.json
+read  20 questions in warehouse\analysis\research\twenty_c840.json
+read  20 questions in warehouse\analysis\research\twenty_c840_results.json
+read  20 questions in warehouse\analysis\research\twenty_c840b.json
+read  20 questions in warehouse\analysis\research\twenty_c840b_results.json
+read  20 questions in warehouse\analysis\research\twenty_c840c.json
+read  20 questions in warehouse\analysis\research\twenty_c840c_results.json
+read  20 questions in warehouse\analysis\research\twenty_c840d.json
+read  20 questions in warehouse\analysis\research\twenty_c840d_results.json
+read  20 questions in warehouse\analysis\research\twenty_c840e.json
+read  20 questions in warehouse\analysis\research\twenty_c840e_results.json
+read  20 questions in warehouse\analysis\research\twenty_c840f.json
+read  20 questions in warehouse\analysis\research\twenty_c910.json
+read  20 questions in warehouse\analysis\research\twenty_c910_results.json
+read  20 questions in warehouse\analysis\research\twenty_c910_results_after.json
+read  20 questions in warehouse\analysis\research\twenty_c_c910.json
+read  20 questions in warehouse\analysis\research\twenty_c_c910_results.json
+read  20 questions in warehouse\analysis\research\twenty_c_c910_results_after.json
+read  20 questions in warehouse\analysis\research\twenty_d_c910.json
+read  20 questions in warehouse\analysis\research\twenty_d_c910_results.json
+read  20 questions in warehouse\analysis\research\twenty_d_c910_results_after.json
+read  20 questions in warehouse\analysis\research\twenty_e_c910.json
+read  20 questions in warehouse\analysis\research\twenty_e_c910_results.json
+read  20 questions in warehouse\analysis\research\twenty_e_c910_results_after.json
+read  46 questions in site\data\research\answers.json
+read  60 questions in site\data\research\sixty_c840.json
+read  20 questions in site\data\research\twenty_c840.json
+questions (each wording once): 445 | modules now: 54 | picks that differ: 4 | of them taken from another answer: 0 | taken by battery_dollars_tons: 4
+DIFFERS (warehouse\analysis\research\thirty_d_c910.json):
+    before: none (place: ['In which hours of the year does a 2-hour battery in Texas earn half of its revenue?', 'caiso'])
+    now:    battery_dollars_tons
+    What did a modeled 4-hour battery earn per MW in ERCOT against CAISO over the last twelve months, and how many tons of CO2 did it avoid or add at the average rate?
+DIFFERS (warehouse\analysis\research\thirty_d_c910.json):
+    before: none (none: [])
+    now:    battery_dollars_tons
+    At the marginal rate, how many tons of CO2 did a 2-hour battery in CAISO avoid per MW over the last twelve months?
+DIFFERS (warehouse\analysis\research\thirty_d_c910.json):
+    before: none (none: [])
+    now:    battery_dollars_tons
+    Does a 4-hour battery in ERCOT add or avoid CO2 at the grid's average rate, and does the sign change at the marginal rate?
+DIFFERS (warehouse\analysis\research\thirty_d_c910.json):
+    before: none (measure: ['How did the price of a California carbon allowance move at auction over the last year?', '4-hour'])
+    now:    battery_dollars_tons
+    Is the CO2 a 4-hour battery avoids in California larger at the marginal rate than at the average rate?
