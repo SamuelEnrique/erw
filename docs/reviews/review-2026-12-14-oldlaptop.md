@@ -4,7 +4,7 @@ For Samuel. Short bullets. Kept current; the state now is first, then each part 
 
 **Nothing landed. Nothing was sent. No model API was called: USD 0. Everything is on branches** (`wip/c910-notes`, `wip/c910-research`, `wip/c910-research-land`, `wip/c910-extraction`). No page a visitor sees changed and no table was written.
 
-## The state now (16:37 UTC, 08:37 PST)
+## The state now (17:00 UTC, 09:00 PST)
 
 - **Part A is delivered and current.** `docs/accelerator/evidence_2026-12-14.md`, first pushed 11:42 UTC, read cold and corrected, recounted at 14:09 UTC on main as of 13:44 UTC.
 - **Part C in three counts, all with no model:**
@@ -13,7 +13,7 @@ For Samuel. Short bullets. Kept current; the state now is first, then each part 
   - **A third thirty, with nothing built for it: the figure to quote.** At first asking main's engine answers 13 of 24 as asked and gives 1 of its 14 answers to another question; the branch answers 17 of 24 as asked and gives 2 of its 19 to another question or below the first sentence.
   - Five twenties of near neighbours: four, four, four, nine and six answers that were not the question asked. The nine were main's older answers; the six were an hour's new code. Each is mended; the count does not show the answers converging.
 - **The one finding about main: C910-F8.** Asked twenty questions that add a condition (hours of the day, a season, a size of customer, a hub), main's written answers answered 13 and dropped the condition in 8, with no word that they had. The page is internal and no stored card is among them. Mended on the branch.
-- **What chain 900 is asked to land after 22:30 UTC:** `wip/c910-research-land`, thirteen commits, head `c18f0bf39`. Each row can land without the later ones, but for C910-10, which needs C910-12 with it. On its tree: 398 tests passed, 4 skipped; the freeze check 0. One row, C910-8, changes what reaches the planner on the data machine and can be left out.
+- **What chain 900 is asked to land after 22:30 UTC:** `wip/c910-research-land`, fourteen commits, head `242218a04`. Each row can land without the later ones, but for C910-10, which needs C910-12 with it. On its tree: 407 tests passed, 4 skipped; the freeze check 0. One row, C910-8, changes what reaches the planner on the data machine and can be left out.
 - **Five questions for you** are below; none blocks anything.
 - **Not done:** the flat load's tons at EPA AVERT's marginal rate (its table was still in no archive at 14:55 UTC); nine of chain 840's questions whose tables are not on this laptop; no Stata file has ever been run.
 
@@ -97,6 +97,8 @@ For Samuel. Short bullets. Kept current; the state now is first, then each part 
 - **A third thirty (16:18 UTC), for which no answer was built, is the fairest count of the day** (the same review, its own section). First asking, no model: main's engine 13 of 24 as asked, 1 neighbouring; the branch 17 of 24 as asked, 1 neighbouring, 1 with the figure asked below the first sentence, and one false refusal. The three are mended (C910-14); the first asking is what to quote.
   - For your read: ECRS cleared at USD 8.23 per MW per hour on average in ERCOT's day-ahead market in 2024, USD 2.46 in 2025.
   - For your read: a modeled 4-hour battery at ERCOT's hub average earned USD 81,402 per MW over the twelve months to September 2026 (perfect foresight, an upper bound).
+- **One year against another (16:57 UTC).** "In 2025, against 2024" was refused by every answer that reads one year. Six answers are now asked once a year, as side by side asks them once a hub. Nothing else changed in any question set.
+  - For your read: ERCOT's hub average, day-ahead: USD 33.50 per MWh in 2025 against USD 28.09 in 2024. Batteries that began operating in Texas: 5,816 MW in 2025, 4,120 MW in 2024, 2,044 MW in 2023 (those still operating in October 2026).
 - **A fourth twenty, at 14:34 UTC, was aimed at the answers already on main, and it is the finding of this part.** Each question put a condition beside an older answer's own question. Main's engine answered 13 of the 20: 4 as asked, 8 with the condition dropped and the whole period or population given, 1 with two fuels added into one. Every number shown was true of its table; no sentence said the condition was not applied.
   - Three of the eight: SP15's price "during the solar hours" given the whole year's mean; what "the largest industrial customers" paid given all industrial customers; the evening premium "at ERCOT's West hub" given the bus average's (USD 2.98 to 13.65, where the West hub's is 4.88 to 18.64).
   - The page is internal only, and none of the twelve stored cards is among them.
@@ -144,7 +146,8 @@ In `docs/state/landing_request_window1.md` on `wip/c910-notes`, under "Rows from
 - **C910-11, requested with C910-10:** one documents-only commit further (`cb9b2d30b`): the method note's count of the second thirty corrected (24 and 6, not 25 and 5).
 - **C910-12, requested with C910-10:** one commit further (`44d238d5c`): the fifth twenty's mends, three of them to what C910-10 added. 384 tests passed, 4 skipped; the freeze check 0.
 - **C910-13, requested after C910-12:** one commit further (`641ab113b`): a new answer, batteries by county. 390 tests passed, 4 skipped; the freeze check 0.
-- **C910-14, requested after C910-13:** one commit further (`c18f0bf39`): the third thirty's three mends. 398 tests passed, 4 skipped; the freeze check 0. The landing branch's head.
+- **C910-14, requested after C910-13:** one commit further (`c18f0bf39`): the third thirty's three mends. 398 tests passed, 4 skipped; the freeze check 0.
+- **C910-15, requested after C910-14:** one commit further (`242218a04`): one year against another ("in 2025, against 2024"), for six answers that read one year. 407 tests passed, 4 skipped; the freeze check 0. The landing branch's head.
 - **C910-3, not requested:** `wip/c910-extraction`. Landing its policy patch changes `policy_actions` at the next daily run; it waits on question 4 and on a read of the changed rows.
 - **An eighth find, C910-F8:** the written answers on main give a whole-period figure to a question that carries a condition (the fourth twenty, above). Mended on the branch, not on main.
 - **Seven finds for window 1** (C910-F1 to F7), none mended here: the daily PJM request against the letter; 24 policy rows never derived; the stated country lost in `datacenter_facilities`; "three worked records" in three places where the files hold four; `docs/platform-tools.md` behind the tools; the stored Research answers rebuilt by no schedule; `docs/licenses.md` calling 2,062 labelled requests "publishers".
