@@ -8,7 +8,7 @@
   {
    "label": "US 2025",
    "value": 155.47,
-   "display": "$155",
+   "display": "$155.47",
    "tone": "mark",
    "tick": true,
    "name": "US, 2025"
@@ -16,7 +16,7 @@
   {
    "label": "US 2026",
    "value": 167.61,
-   "display": "$168",
+   "display": "$167.61",
    "tone": "ink",
    "tick": true,
    "name": "US, 2026"
@@ -24,7 +24,7 @@
   {
    "label": "Ohio 2025",
    "value": 150.24,
-   "display": "$150",
+   "display": "$150.24",
    "tone": "mark",
    "tick": true,
    "name": "Ohio, 2025"
@@ -32,7 +32,7 @@
   {
    "label": "Ohio 2026",
    "value": 169.7,
-   "display": "$170",
+   "display": "$169.70",
    "tone": "cardinal",
    "tick": true,
    "name": "Ohio, 2026"
@@ -59,7 +59,7 @@
  ],
  "ticker": {
   "prefix": "$",
-  "decimals": 0,
+  "decimals": 2,
   "suffix": "",
   "series": 0,
   "words": "a month, the average household's bill,\nJanuary to September,"

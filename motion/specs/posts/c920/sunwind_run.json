@@ -1,8 +1,8 @@
 {
  "id": "sunwind_run",
  "kind": "run",
- "title": "The sun peaks in summer, the wind in winter and spring: they take turns through the year",
- "titleLines": 3,
+ "title": "US solar plants make most in summer, wind farms in winter and spring. In December the sun gave 47% of its June power",
+ "titleLines": 4,
  "source": "Source: EIA, monthly net generation by state and source, via ERW (state_generation_mix_monthly). US solar plants (rooftop panels not counted) and wind farms, January 2025 to September 2026, the newest month held.",
  "x": [
   "January 2025",
@@ -141,7 +141,7 @@
    "safeTop": 0,
    "safeBottom": 190,
    "scale": 1.1,
-   "titleLines": 3
+   "titleLines": 4
   }
  },
  "facts": {

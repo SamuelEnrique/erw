@@ -1,8 +1,8 @@
 {
  "id": "bill_run",
  "kind": "run",
- "title": "The average US household paid $168 a month for electricity this year, $12 more than in 2025",
- "titleLines": 3,
+ "title": "From January to September the average US household paid $168 a month for electricity, $12 more than in 2025",
+ "titleLines": 4,
  "source": "Source: EIA, monthly retail sales of electricity (Form EIA-861M), via ERW (eia_retail_electricity_prices, eia_retail_sales_monthly). Average home bill: price times use over household accounts, January to September. Dollars of each year.",
  "x": [
   "January 2026",
@@ -66,7 +66,7 @@
   },
   {
    "v": 100,
-   "label": "$100"
+   "label": "$100 a month"
   },
   {
    "v": 150,
@@ -74,7 +74,7 @@
   },
   {
    "v": 200,
-   "label": "$200 a month"
+   "label": "$200"
   }
  ],
  "series": [
