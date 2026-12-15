@@ -17,7 +17,7 @@ Short bullets, newest first. Times UTC. Model spend: USD 0. Progress, one line a
   (`docs/accelerator/evidence_2026-12-14.md`), less the six held files. 0 differences on the live pages.
 - **The data machine's daily run started by hand at 03:28.** AVERT's two tables are now in the archive, so a code
   machine can restore them (window 910's ask).
-- **Next, landing D, after its tests:** window 910's Research rows C910-22 to C910-30 (their method-note lines wait to
+- **Landed 04:38, deployed 04:41 (0 differences on the live pages), landing D:** window 910's Research rows C910-22 to C910-30 (their method-note lines wait to
   20 December, row AF14) and window 906's C906-2 to C906-5 (the large-load run, Thesis Builder's nine ready niches, the
   battery revenue run, the fixed block). Window 906's questions 2, 3, 5 and 6 default to yes only after 24 hours; I
   land them on your word of this morning, "the other windows' rows as they come". The private-data note's new
