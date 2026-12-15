@@ -25,7 +25,8 @@ Short bullets, newest first. Times UTC. Model spend: USD 0. Progress, one line a
 - **Landing E waits for window 910's mend (my decision):** its own new questions, asked at 04:39, found two answers its
   mends made worse: a first-quarter curtailment question given two whole years (row C910-27, landed in D) and an "in how
   many months" battery question given the year's total (row C910-31, in E). Both are internal Research answers; no
-  visitor sees them. E lands with the mends.
+  visitor sees them. E lands with the mends. **The mends came at 04:53;** on E the two are refused by name, and the
+  third wrong answer (the grid's CO2 in curtailment hours) is now answered as asked, and I counted it by hand: the same.
 - **Part E: no large load was energized within two years of asking** (by the year it asked, only years that have had
   two whole years). Of 60 requests of 300 MW and over at Alberta, Bonneville and NYISO: none for certain, one possibly;
   20 withdrawn, 35 still waiting. Of 51 of 100 to 300 MW: none for certain, two possibly.
