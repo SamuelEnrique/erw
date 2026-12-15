@@ -1,4 +1,4 @@
-# Round Y7: nine readers on Part I's candidates (chain 920, session 25001, 15 December 2026, about 20:05 to 20:07 UTC)
+# Round Y7: nine readers on Part I's candidates (chain 920, session 25001, 15 December 2026, about 19:57 to 19:59 UTC)
 
 **Setup.** The round was registered in `preregistered_y7.md` before any reader answered, and the batch is `batch7.md`. Every answer is kept word for word in `answers/y7_d<draw>_<persona>.md`. The persona prompts and their common tail are those of rounds Y1 to Y6, word for word. Every reader was a new subagent that saw nothing of the earlier rounds.
 
