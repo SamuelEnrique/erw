@@ -19,6 +19,9 @@ ASKS = "How much wind and solar did CAISO or the Southwest Power Pool curtail in
 # chain 910 (session 23035, the fifth thirty's ga04): "in which month of 2025 did CAISO curtail the most wind and solar, and in which the
 # least" holds none of the third group's words and was refused against the answer of another question; the months are this answer's own rows
 MATCH = [("curtail",), ("caiso", "california", "spp", "southwest power pool"), ("how much", "mwh", "gwh", "twh", "total", "in 20", "which month", "what month")]
+# chain 910 (session 23059, the seventh thirty's id03): "Is curtailment in California getting worse year over year?" was picked by no
+# answer. A grid's year against the year before is this answer's own figure (with no year named, the latest whole year)
+MATCH[2] = MATCH[2] + ("year over year", "year-over-year", "worse", "than the year before", "than a year before", "than last year")
 # chain 840 (BW33): an hour of the day is not the period's figure. Chain 910 (session 23035, found by the builder of the curtailment hours'
 # price): "what would a battery have paid to charge only in the hours CAISO curtailed solar" was given the year's MWh: a bill is not the MWh
 AVOID = ("rise fastest", "fastest", "price", "forecast", "hour of", "which hour", "share", "percent", "batter", " paid", " pay ", " cost", "dollar") + HOUR_OF_DAY

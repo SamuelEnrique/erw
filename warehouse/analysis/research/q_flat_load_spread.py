@@ -21,6 +21,11 @@ MATCH = [("flat", "same load", "baseload", "round-the-clock", "around the clock"
 # chain 825 (the laptop's row FV7): the places and the measures this answer covers; a question naming another is refused (engine.pick)
 PLACES = {"texas", "ercot", "caiso", "california", "spp", "southwest power pool"}
 COVERS = {"price", "cost", "pay", "load"}
+# chain 910 (session 23059, the seventh thirty's ic04): "Which month of 2025 was cheapest for a flat 100 MW load at day-ahead prices in
+# CAISO?" was picked here by "flat" and "cheapest" and refused for its year. A month of a load's year is the flat-load answer's, by month
+# (q_flat_load_dollars_tons, BY_MONTH); this answer reads one figure a grid over this year
+AVOID = ("which month", "what month", "each month", "by month", "every month", "month by month", "cheapest month", "dearest month",
+         "costliest month", "priciest month", "month of")
 TABLES = ["ercot_all_hub_prices_history", "iso_hub_prices_history", "iso_dam_hub_prices"]
 HUBS = [("ERCOT hub average", "ercot", "ercot_dam", "HB_HUBAVG"), ("CAISO SP15", "caiso", "caiso_dam", "TH_SP15_GEN-APND"),
         ("CAISO NP15", "caiso", "caiso_dam", "TH_NP15_GEN-APND"), ("SPP North hub", "spp", "spp_dam", "SPPNORTH_HUB"),
