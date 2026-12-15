@@ -398,3 +398,15 @@ One slip of the writer, recorded: atlantica.com asks for 10 seconds between requ
 | Rounds from the companies' own pages: Quaise (Series B USD 180 million), Zanskar (Series C USD 115 million), Sage (Series B over USD 97 million, its Form D/A), XGS (USD 13 million, April 2025), Rodatherm (Series A USD 38 million), Mazama (USD 135 million, from TechCrunch; its release refused) | the companies' pages; sec.gov; techcrunch.com | Capital, rows | no rounds pass (C34) |
 | Constellation's purchase of Calpine closed 7 January 2026, its terms; The Geysers (13 plants, 725 MW) | sec.gov Constellation 8-K; calpine.com; geysers.com | twelve months, rows, Timing | no events store |
 | BLM's lease sales of the year (Utah USD 24,706,280, a record per acre; New Mexico, Nevada, California, Idaho) and the Nevada bidders (Ormat Nevada) | doi.gov; blm.gov releases and bidding results PDF | Policy, twelve months | no events store |
+
+## 07 Curtailed wind and solar power and where the surplus goes, try 4 (store of chain 905; Way 2, read 15 December 2026)
+
+| Fact | Page | Used in | Why the store lacked it |
+|---|---|---|---|
+| How the ERW's CAISO curtailment changes source on 1 January 2026, and the share's output side from Today's Outlook | github.com/SamuelEnrique/erw docs/methods/curtailment.md | both trend Facts | the table's header names both inputs but not the day (warehouse gaps, curtailment try 3) |
+| WEIM's avoided curtailment by month (April to September 2026), EDAM's transfers both ways, CAISO's 15-minute WEIM exports by balancing area, EDAM's benefits | westernenergymarkets.com quarterly benefits reports Q2 and Q3 2026 | Timing, risks | the store held the release, not the report's tables |
+| The CAISO Board's guarantee of up to USD 8.5 million for ROWE's start-up debt (30 April 2026); FERC's order ER26-2789 (10 August 2026): ROWE's tariff from 1 January 2028, its funding gap | caiso.com documents | Capital, Policy, risks | no events store passage |
+| Markets+ Phase Two funding entities and its go-live in October 2027 | spp.org/marketsplus | risks | no events store passage |
+| EDAM's joiners of the year: BHE Montana (eighth), NV Energy (ninth), Portland General Electric (began 1 October 2026); Black Hills in WEIM (6 May 2026) | caiso.com news releases | twelve months, companies | the store held some, not each |
+| Arevon's Nighthawk financing (11 March 2026) split into debt, preferred equity and tax credits; Avantus and PG&E (20-year agreements, 800 MW solar, 3,200 MWh storage); WeaveGrid's rounds and programs; Leap's program | arevonenergy.com; finance.yahoo.com; weavegrid.com; leap.energy | Capital, companies | no rounds pass |
+| Statuses not on any page read: Arevon's and MN8's owners, PacifiCorp's, NV Energy's and BHE Montana's parents, Portland General Electric's ticker, Leap's status | (none read; the web search spent) | companies (Not stated, mends asked) | no status pass |
