@@ -287,3 +287,87 @@ Questions in `questions_f.md`, committed before any table was opened for them. A
 **Trade note, no film. F4. Texas's new batteries (q75).** Texas switched on 5.7 of the 13.1 GW of grid batteries built in the US from January to October 2026 (43%); Arizona was second (1.9 GW), California third (1.6 GW). Source: EIA-860M (`eia860m_operating_generators`, October 2026 vintage). Be careful: ten months only, and power, not hours. Six of six professionals passed it on ("California in third place is the surprise").
 
 **Dead in Part F.** q61 (New Year's Day), q66 (a home's use by state), q69 (January gas) and q76 (Texas's share of all new capacity) failed the panel. q80 (California's clean hours) stopped every professional, but the outsider never stopped and only two readers would pass it on. q65 was refused by name.
+
+## Part G: the 20 answers (q81 to q100)
+
+The questions are in `questions_g.md`, committed before any table was opened for them. Route 1 is `answers/build_g.py`. Route 2 is `count_csv_g.py`, which recounted 113 figures with the csv module: 0 differ. The answers were scored, then read in round Y5 (`docs/reviews/yearend-2026-12-15/round_y5.md`).
+
+| Q | Finding, short | Q | C | B | P | O | T | To panel? | Panel (Y5) |
+|---|---|---|---|---|---|---|---|---|---|
+| q81 | ERCOT used 0.3% less in 1 to 13 December 2026 than in the same days of 2025 | y | y | n | y | y | y | no: nothing moved | |
+| q82 | Florida's winter busiest hour came before noon on 21 of 90 days; the biggest, 26.6 GW at 7 am on 2 February | y | y | part | y | y | y | no: "not on most days" is a weak answer | |
+| q83 | Texas's winter sun at its best hour gave 37% of the power, summer's 38% | y | y | y | n | y | y | yes | T7: dead |
+| q84 | Texas above 80 GW for 636 hours in 2026 against 118 in 2025; busiest hour 91.1 GW, 5.5 GW above any year since 2019 | part | y | y | n | y | y | yes | T6: trade (6 of 6 professionals, outsider 0) |
+| q85 | the sun's best hour in Texas: 71.1% at 11 am on 2 May 2026 (2025: 58.1%) | y | y | part | n | y | part | yes | T8: dead |
+| q86 | businesses paid 14.07 cents a kWh, +5.3%, homes +6.1% | y | y | part | part | y | part | no: a smaller rise than q14's | |
+| q87 | factories paid 9.14 cents, +7.0% | y | y | y | part | y | part | no: q86's frame | |
+| q88 | the household price rose 31% from 2020 to 2025 before inflation; DC +74%, Maine +65%, California +53%, Iowa +9%; Ohio +38% | y | y | y | y | y | y | yes | T1: R4 3 of 3 |
+| q89 | gasoline on the West Coast | | | | | | | refused: the fuel price table holds only three US-wide series | |
+| q90 | heating oil $6.13 a gallon in early October 2026, +73%, the dearest October since 2012; propane +9% | y | y | y | y | y | part | yes | T4: R4 3 of 3, no reader would pass it on (October is stale) |
+| q91 | new wind 8.3 GW against 3.9 (+111%); SunZia Wind South 2,561 MW | part | n | part | n | y | part | yes | T12: dead |
+| q92 | 10.8 GW planned to close in 2027, 66% coal; Ormond Beach the largest | part | n | part | n | y | y | yes | T11: dead |
+| q93 | 94.3 GW planned for 2027, 53% under construction | n | n | part | n | y | part | no: plans, and the queue control already fails | |
+| q94 | SunZia the largest new generator of 656 | part | n | part | n | y | part | with q91 | T12: dead |
+| q95 | a new solar plant averages 53 MW, 3.5 times 2020's | part | part | part | n | y | n | no | |
+| q96 | at 7 pm California's batteries gave more power than gas on 198 of 343 days, against 130 of 345 | part | y | y | n | y | y | yes | T3: trade (6 of 6 professionals, outsider 0) |
+| q97 | wind's best month, March 2026, 20% above coal; wind has beaten coal in 6 months | part | y | part | n | y | n | yes | T10: dead |
+| q98 | grid areas' demand growth: California +5.7%, Bonneville +4.9%, ERCOT +4.6%, US48 +2.6% | n | n | part | n | y | n | no: the area names | |
+| q99 | ERCOT real-time above $1,000 on 2 days against 5 | n | n | n | n | y | n | no | |
+| q100 | cleanest day 22 March 2026 (247 kg/MWh), dirtiest 25 January (425) | part | n | n | n | y | n | no | |
+
+## The findings kept from Part G: two, and two trade notes filmed
+
+**G1. The household price since 2020 (q88), for the turn of the year.**
+- **Finding:** Before inflation, US households paid 31% more for each kilowatt-hour in 2025 than in 2020 (17.24 cents against 13.16, 4.1 cents more). The price rose in every state and in DC. The rise was 74% in Washington DC, 65% in Maine and 53% in California, but 9% in Iowa and 12% in Nebraska. Ohio rose 38% (12.29 to 16.90 cents). In 2020 Iowa, DC and the US paid about the same (12.5, 12.6 and 13.2 cents). In 2025 DC paid 21.9 and Iowa 13.6.
+- **The one number:** 31%.
+- **Why now:** the end of five years of it, as households plan the new year's bills.
+- **Source line:** "Source: EIA, monthly retail sales of electricity (Form EIA-861M), via ERW (eia_retail_electricity_prices, eia_retail_sales_monthly). Average household price a kWh, the whole of 2025 against the whole of 2020, weighted by households' use each month. Before inflation: the warehouse holds no price index."
+- **Be careful about:**
+  - Before inflation. The readers' true fault is mended: "before inflation" now comes first.
+  - Whole years, so it says nothing of 2026.
+  - DC is not a state.
+  - Ohio is added because the outsider asked for it.
+- **Readers:** It survives R0 and passes R4 in 3 of 3 draws. Six of nine readers would pass it on, the most of any post in this chain.
+- **Stills and films:**
+  - `since20_map`: each state's rise, as a tile map.
+  - `since20_bars`: Iowa, the US and DC, cents a kWh in 2020 and 2025.
+  - Not filmed: `since20_cents_map` (still only).
+- **The map's measures, proposed:**
+  1. The % rise, 2025 against 2020: drawn.
+  2. The cents a kWh added: drawn as a still. It ranks California first (+10.9 cents) and Hawaii second, where the % map ranks DC first. Samuel may prefer it.
+  3. The 2025 price level: not drawn. It shows what is dear, not what changed, and Part C's map already carries the 2026 price.
+
+**G2. Heating oil (q90), stills only.**
+- **Finding:** In the first three weeks of October 2026, households paid $6.13 a gallon for heating oil with delivery, 73% more than in the same weeks of 2025 ($3.54). It was the dearest October of the 15 held (2012 to 2026), before inflation; the next was 2022 ($5.26). Propane cost $2.64, 9% more.
+- **The one number:** 73%.
+- **Why now:** the heating season. But the table ends on 19 October 2026 (retrieved 22 October), so the post would be two months old.
+- **Source line:** "Source: EIA, Heating Oil and Propane Update, via ERW (eia_heating_fuel_prices_weekly). Average residential price with delivery, dollars a gallon, the weeks of 1 to 21 October of each year, in the 21 states EIA surveys, most of them in the Northeast and Midwest. The latest week held is 19 October 2026. Not adjusted for inflation."
+- **Be careful about:**
+  - the 21 states (CT, DE, IA, IN, KY, MA, MD, ME, MI, MN, NC, NE, NH, NJ, NY, OH, PA, RI, VA, VT, WI);
+  - before inflation;
+  - October only.
+- **Readers:** It passes R4 in 3 of 3 draws, but no reader would pass it on ("October? It's December").
+- **Stills:** `heatoil_run` (every October since 2012), `heatoil_bars`. No film: its staleness is for Samuel's ruling. A fresh pull of the weekly table would make it current.
+
+**G3. California's batteries at 7 pm (q96), a trade note, for LinkedIn and X.**
+- **Finding:** From 7 to 8 pm, California's batteries gave more power than its gas plants on 198 of the 343 days held in 2026, against 130 of 345 in 2025. On average over the hour they gave 7.7 GW against gas's 7.2. In 2025 it was 6.3 against 8.0.
+- **The one number:** 198 days.
+- **Why now:** the year's count is nearly whole.
+- **Source line:** "Source: CAISO, Today's Outlook, supply by fuel, via ERW (caiso_fuel_supply, caiso_fuel_supply_history). The hour from 7 to 8 pm Pacific, CAISO's grid (most of California), 1 January to 13 December of each year: 343 days held in 2026, 345 in 2025. Batteries net of charging; imports not counted as gas."
+- **Be careful about:**
+  - Days held, not every day: of the 347 days from 1 January to 13 December, 4 of 2026 and 2 of 2025 are missing from the table.
+  - CAISO is most of California, not all of it.
+  - Imports are not counted as gas.
+- **Readers:** six of six professionals stopped and would pass it on. The outsider never stopped.
+- **Stills and films:** `cabatt_run` (days added up through the year), `cabatt_bars` (average GW, 2025 and 2026).
+
+**G4. Texas above 80 GW (q84), a trade note, for LinkedIn and X.**
+- **Finding:** ERCOT's demand was above 80 GW for 636 hours of 2026 to 13 December, all of them from June to October, against 118 in all of 2025. Its busiest hour, 91.1 GW at 5 pm Central on 22 July 2026, was 5.5 GW above the busiest hour of any year since 2019 (2024, 85.5 GW). Texas's summer was 2.0 degrees F hotter than 2025's, but 1.0 cooler than 2023's.
+- **The one number:** 636 hours.
+- **Why now:** the year's record is set.
+- **Source line:** "Source: EIA-930 hourly demand of ERCOT's balancing area, via ERW (eia930_ba_demand_hourly), Central time; the hourly record begins in July 2018. 2026 to 13 December. Texas's summer (June to August, NOAA statewide) was 2.0 degrees F hotter than 2025's and 1.0 cooler than 2023's. Drawn from 1 June: 2025's line starts at 1, its one hour above 80 GW before June (20 February 2025)."
+- **Be careful about:** weather. The readers' true fault is mended: NOAA's summer temperatures are added. No cause is in the tables.
+- **Readers:** six of six professionals stopped and would pass it on. The outsider never stopped.
+- **Stills and films:** `tx80_run` (hours added up, June to October), `tx80_bars` (each year's busiest hour, 2019 to 2026).
+
+**Dead in Part G.** q83 (Texas's winter sun), q85 (the sun's best hour), q97 (wind against coal), q92 (closures planned for 2027) and q91 with q94 (new wind, SunZia) failed the panel. q89 was refused by name.

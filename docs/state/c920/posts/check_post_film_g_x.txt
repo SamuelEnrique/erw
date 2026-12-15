@@ -37,7 +37,7 @@ PASS cabatt_run_x.mp4  idle 1.0 s  final hold 1.5 s  empty 20%  front load 13%
      .###########
      ############
      ############
-PASS cabatt_bars_x.mp4  idle 1.0 s  final hold 1.5 s  empty 20%  front load 12%
+PASS cabatt_bars_x.mp4  idle 1.0 s  final hold 1.5 s  empty 20%  front load 29%
      ####........
      ############
      ###########.

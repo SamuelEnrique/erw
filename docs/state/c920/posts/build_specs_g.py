@@ -193,7 +193,7 @@ def ca_batteries():
              {"label": "Batteries 2026", "value": round(mean("bat26"), 4), "display": f"{mean('bat26'):.1f}", "tone": "cardinal", "tick": True, "name": "batteries, 2026"}]
     put({"id": "cabatt_bars", "kind": "bars",
          "title": "From 7 to 8 pm, California's batteries now give more power than its gas plants on an average day",
-         "titleLines": 3, "source": src, "rows": rows_, "yMax": 9.4, "lead": 1,
+         "titleLines": 3, "source": src, "rows": rows_, "yMax": 9.4, "lead": 2,
          "yTicks": [{"v": 0, "label": "0"}],
          "ticker": {"prefix": "", "decimals": 1, "suffix": " GW", "series": 0, "words": "average power from 7 to 8 pm,\n1 January to 13 December,"},
          "shapes": {"ig": dict(REELS["ig"], titleLines=4)},

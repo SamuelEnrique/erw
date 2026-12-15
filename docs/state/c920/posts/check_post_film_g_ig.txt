@@ -61,7 +61,7 @@ PASS cabatt_run_ig.mp4  idle 0.5 s  final hold 1.5 s  empty 25%  front load 11%
      .###########
      ############
      ###########.
-PASS cabatt_bars_ig.mp4  idle 1.0 s  final hold 1.5 s  empty 25%  front load 12%
+PASS cabatt_bars_ig.mp4  idle 1.0 s  final hold 1.5 s  empty 25%  front load 29%
      empty is counted without the top 0% and the bottom 13% (the app's own controls); the whole frame is 30% empty
      ####........
      ##########..
