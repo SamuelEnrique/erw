@@ -1,0 +1,4 @@
+476c476
+< thirty_n_c910.json:pd01	none (none)	In the summer of 2025, what share of CAISO's load did batteries supply in the hour beginning 7 p.m., on average?
+---
+> thirty_n_c910.json:pd01	caiso_battery_year	In the summer of 2025, what share of CAISO's load did batteries supply in the hour beginning 7 p.m., on average?

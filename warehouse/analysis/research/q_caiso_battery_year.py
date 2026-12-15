@@ -174,3 +174,134 @@ def stata(nhead):
 
 
 SOURCE_PATH = os.path.abspath(__file__)
+
+
+# chain 910 (session 23156, the fourteenth thirty's pd01, a storage developer's "In the summer of 2025, what share of CAISO's load did batteries
+# supply in the hour beginning 7 p.m., on average?", given no answer: "supply" was not this answer's word). A share of load at one clock hour
+# is each day's battery output in that hour (Today's Outlook, the hour's mean MW) over CAISO's own load in the same hour (caiso_area_load_hourly,
+# caiso:system, OASIS's actual integrated load), on the wall clock of California (Pacific prevailing time: 7 p.m. in summer is 02:00 UTC);
+# the mean of the daily shares leads, the ratio of the summed MWh beside it. The period is the summer of a year named (June, July and August)
+# or a calendar year named; 99 percent of its days must hold both figures in that hour. Two clock hours (a window), or a share of something
+# other than load, are refused by name. The two figures come from different CAISO sources, and the card says so
+MATCH = MATCH[:2] + [tuple(MATCH[2]) + ("supply", "supplies", "supplied", "share of", "percent of", "met ")]
+CONDITIONS_READ = (r"\bsummers?\b",)
+COVERS = set(COVERS) | {"load"}      # load is read as a share's denominator only; load asked otherwise is refused in compute
+LOAD_TABLE = "caiso_area_load_hourly"
+SHARE_156 = re.compile(r"\b(?:share|percent(?:age)?|proportion|fraction)\b", re.IGNORECASE)
+CLOCK_156 = re.compile(r"\b(?:hour (?:beginning|starting|ending) (?:at )?)?(\d{1,2})(?::00)?\s*(a\.?\s?m\b\.?|p\.?\s?m\b\.?)", re.IGNORECASE)
+TZ_156 = "America/Los_Angeles"
+_compute_156 = compute
+_numbers_156 = numbers
+_card_156 = card
+
+
+def _hour_156(question):
+    found = list(CLOCK_156.finditer(question or ""))
+    if len(found) != 1:
+        raise NoData("the question names " + ("no clock hour" if not found else "more than one clock hour")
+                     + "; this answer reads batteries' share of load in one hour of the day, as \"the hour beginning 7 p.m.\"")
+    m = found[0]
+    h = int(m.group(1)) % 12 + (12 if m.group(2).lower().startswith("p") else 0)
+    if not 1 <= int(m.group(1)) <= 12:
+        raise NoData(f"{m.group(0)} is not a clock hour")
+    if "ending" in m.group(0).lower():
+        h = (h - 1) % 24
+    return h
+
+
+def compute(in_dir=None, question=None):      # noqa: F811
+    q = question or ""
+    loads = re.search(r"\bload\b|\bdemand\b", q, re.IGNORECASE) is not None
+    if loads and not SHARE_156.search(q):
+        raise NoData("the question asks for CAISO's load; this answer gives its batteries' own output, or their share of load in one hour of the day")
+    if not loads:
+        return _compute_156(in_dir, question)
+    h = _hour_156(q)
+    years = sorted(set(re.findall(r"\b((?:19|20)\d\d)\b", q)))
+    if len(years) != 1:
+        raise NoData("the question names " + ("no year" if not years else "more than one year") + "; this answer reads batteries' share of load over "
+                     "the summer of a year named, or a calendar year named")
+    year = years[0]
+    summer = re.search(r"\bsummer\b", q, re.IGNORECASE) is not None
+    first, last = (f"{year}-06-01", f"{year}-08-31") if summer else (f"{year}-01-01", f"{year}-12-31")
+    parts = []
+    for t_ in TABLES:
+        p = read_table(t_, in_dir, usecols=["entity", "variable", "ts_utc", "value", "retrieved_at"],
+                       keep=lambda c: (c["entity"] == "caiso:ISO") & (c["variable"] == "batteries_mw"))
+        parts.append(p.assign(table=t_))
+    b = pd.concat(parts, ignore_index=True).drop_duplicates("ts_utc", keep="last").set_index("ts_utc")
+    ld = read_table(LOAD_TABLE, in_dir, usecols=["entity", "variable", "ts_utc", "value", "retrieved_at"],
+                    keep=lambda c: (c["entity"] == "caiso:system") & (c["variable"] == "load")).drop_duplicates("ts_utc", keep="last").set_index("ts_utc")
+    days = pd.date_range(first, last, freq="D")
+    rows, lacking = [], []
+    for d in days:
+        loc = pd.Timestamp(d.year, d.month, d.day, h).tz_localize(TZ_156, nonexistent="NaT", ambiguous=False)
+        if pd.isna(loc):
+            lacking.append(d.strftime("%Y-%m-%d"))
+            continue
+        ts = loc.tz_convert("UTC").strftime("%Y-%m-%dT%H:%M:%SZ")
+        if ts not in b.index or ts not in ld.index or float(ld.loc[ts, "value"]) <= 0:
+            lacking.append(d.strftime("%Y-%m-%d"))
+            continue
+        bv, lv = float(b.loc[ts, "value"]), float(ld.loc[ts, "value"])
+        rows.append({"day_local": d.strftime("%Y-%m-%d"), "hour_utc": ts, "hour_pst": (pd.Timestamp(ts[:19]) + pd.Timedelta(hours=OFFSET)).strftime("%Y-%m-%d %H:00"),
+                     "batteries_mw": bv, "load_mw": lv, "share_pct": bv / lv * 100, "table": f"{b.loc[ts, 'table']}; {LOAD_TABLE}",
+                     "read": max(str(b.loc[ts, "retrieved_at"]), str(ld.loc[ts, "retrieved_at"]))})
+    when = f"the summer of {year} (June, July and August)" if summer else year
+    if len(rows) < FLOOR * len(days):
+        raise NoData(f"{when} holds both CAISO's battery output and its load in that hour on {len(rows)} of its {len(days)} days, under 99 percent")
+    clock = "midnight" if h == 0 else "noon" if h == 12 else f"{h} a.m." if h < 12 else f"{h - 12} p.m."
+    return rows, {"tables": [table_line(t_, in_dir) for t_ in TABLES + [LOAD_TABLE]], "year": year, "kind": "the period named", "share": True,
+                  "clock": clock, "when": when, "lacking": lacking, "n_days": len(days), "hours_in_year": len(days), "lead": "discharge",
+                  "asks": f"What share of CAISO's load did its batteries supply in the hour beginning {clock} (Pacific prevailing time), on average "
+                          f"over the days of {when}?"}
+
+
+def numbers(rows):      # noqa: F811
+    if rows and "share_pct" in rows[0]:      # the year's discharge and charge figures are not this card's: only the share's are given
+        s = [r["share_pct"] for r in rows]
+        hi = min(rows, key=lambda r: (-r["share_pct"], r["day_local"]))
+        lo = min(rows, key=lambda r: (r["share_pct"], r["day_local"]))
+        out = {}
+        out.update({"days": len(rows), "mean_share_pct": round(sum(s) / len(s), 6),
+                    "ratio_share_pct": round(sum(r["batteries_mw"] for r in rows) / sum(r["load_mw"] for r in rows) * 100, 6),
+                    "batteries_mean_mw": round(sum(r["batteries_mw"] for r in rows) / len(rows), 4), "load_mean_mw": round(sum(r["load_mw"] for r in rows) / len(rows), 4),
+                    "high_share_pct": round(hi["share_pct"], 6), "high_day": hi["day_local"], "low_share_pct": round(lo["share_pct"], 6), "low_day": lo["day_local"],
+                    "charging_days": sum(1 for r in rows if r["batteries_mw"] < 0)})
+        return out
+    return _numbers_156(rows)
+
+
+def card(rows, meta, n):      # noqa: F811
+    if not meta.get("share"):
+        return _card_156(rows, meta, n)
+
+    def day(x):
+        return pd.Timestamp(x).strftime("%d %B").lstrip("0")
+    sub = (f"In {meta['when']}, CAISO's batteries supplied on average {fmt(n['mean_share_pct'], 1)}% of its load in the hour beginning {meta['clock']}, "
+           f"Pacific time: {fmt(n['batteries_mean_mw'], 0)} MW of a {fmt(n['load_mean_mw'], 0)} MW load, the means of {fmt(n['days'], 0)} days "
+           f"({fmt(n['ratio_share_pct'], 1)}% as the ratio of the summed MWh); the share was highest on {day(n['high_day'])}, "
+           f"{fmt(n['high_share_pct'], 1)}%, and lowest on {day(n['low_day'])}, {fmt(n['low_share_pct'], 1)}%")
+    if n["charging_days"]:
+        sub += f"; on {fmt(n['charging_days'], 0)} days the fleet was charging in that hour, a share below zero"
+    gap = (f" Days without both figures in that hour ({len(meta['lacking'])}): {', '.join(meta['lacking'][:10])}." if meta["lacking"] else "")
+    why = (f"Each day's battery output in the hour beginning {meta['clock']} on California's wall clock (Pacific prevailing time; daylight time in "
+           "summer) is CAISO's Today's Outlook, the hour's mean of its twelve 5-minute values, discharge positive (caiso_fuel_supply, "
+           "caiso_fuel_supply_history before June 2025); the load is CAISO's own actual integrated load for the hour (OASIS, caiso_area_load_hourly, "
+           "the CA ISO-TAC total). The two come from different CAISO sources and are set side by side as published. The figure first given is the "
+           f"mean of the daily shares; the ratio divides the summed battery MWh by the summed load MWh.{gap}")
+    chart = {"kind": "line", "x_time": True, "x": [r["day_local"] + "T00:00:00Z" for r in rows], "y_label": "%",
+             "series": [{"name": f"Batteries' share of load, hour beginning {meta['clock']}", "values": [round(r["share_pct"], 2) for r in rows]}]}
+    return {"title": "CAISO'S BATTERIES AS A SHARE OF LOAD IN ONE HOUR", "subtitle": sub, "why": why, "chart": chart,
+            "callouts": [callout(f"Batteries' share of load, {meta['clock']}", meta["when"], f"{fmt(n['mean_share_pct'], 1)}%", "mean MW",
+                                 f"{fmt(n['batteries_mean_mw'], 0)} of {fmt(n['load_mean_mw'], 0)}")]}
+
+
+PY = PY + '''if "share_pct" in d.columns:      # session 23156: batteries' share of load in one hour, each day
+    print("days=%d" % len(d))
+    print("mean_share_pct=%.6f" % (d["batteries_mw"] / d["load_mw"] * 100).mean())
+    print("ratio_share_pct=%.6f" % (d["batteries_mw"].sum() / d["load_mw"].sum() * 100))
+    print("batteries_mean_mw=%.4f" % d["batteries_mw"].mean())
+    print("load_mean_mw=%.4f" % d["load_mw"].mean())
+    print("charging_days=%d" % (d["batteries_mw"] < 0).sum())
+'''
