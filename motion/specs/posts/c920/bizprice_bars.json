@@ -1,0 +1,148 @@
+{
+ "id": "bizprice_bars",
+ "kind": "bars",
+ "title": "From 2021 to 2026 household electricity prices rose 29% where businesses' use grew most, and 49% where it grew least",
+ "titleLines": 4,
+ "source": "Source: EIA, monthly retail sales of electricity (Form EIA-861M), by state, January to September of 2021 and 2026, via ERW (eia_retail_sales_monthly, eia_retail_electricity_prices). Business use: commercial-sector sales. Household price: the residential average price, the mean of the months, before inflation.",
+ "rows": [
+  {
+   "label": "most",
+   "value": 28.983,
+   "display": "+29%",
+   "tone": "ink",
+   "tick": true,
+   "name": "10 states where business use grew most"
+  },
+  {
+   "label": "in between",
+   "value": 29.754,
+   "display": "+30%",
+   "tone": "ink",
+   "tick": true,
+   "name": "31 states in between"
+  },
+  {
+   "label": "least",
+   "value": 49.369,
+   "display": "+49%",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "9 states and DC where it grew least"
+  }
+ ],
+ "yMax": 75,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  }
+ ],
+ "ticker": {
+  "prefix": "",
+  "decimals": 0,
+  "suffix": "%",
+  "series": 0,
+  "words": "rise in the household price, 2021 to 2026,\nJanuary to September, in the"
+ },
+ "notes": [
+  {
+   "i": 0,
+   "text": [
+    "2021 price:",
+    "11.8 cents a kWh"
+   ],
+   "dy": -70,
+   "tone": "ink"
+  },
+  {
+   "i": 2,
+   "text": [
+    "2021 price:",
+    "18.5 cents a kWh"
+   ],
+   "dy": -70,
+   "tone": "cardinal"
+  }
+ ],
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.3,
+   "titleLines": 4,
+   "tickerIn": true
+  }
+ },
+ "facts": {
+  "question": "q219",
+  "groups": {
+   "most": [
+    "NE",
+    "WY",
+    "OR",
+    "ND",
+    "VA",
+    "OH",
+    "OK",
+    "AZ",
+    "GA",
+    "SC"
+   ],
+   "between": [
+    "UT",
+    "TX",
+    "IN",
+    "NV",
+    "WA",
+    "WV",
+    "IA",
+    "SD",
+    "KY",
+    "KS",
+    "ID",
+    "FL",
+    "PA",
+    "MO",
+    "NC",
+    "LA",
+    "NM",
+    "AL",
+    "MN",
+    "MS",
+    "TN",
+    "AR",
+    "VT",
+    "CA",
+    "AK",
+    "NH",
+    "CO",
+    "MT",
+    "WI",
+    "NY",
+    "NJ"
+   ],
+   "least": [
+    "DC",
+    "MA",
+    "ME",
+    "DE",
+    "RI",
+    "MI",
+    "MD",
+    "CT",
+    "HI",
+    "IL"
+   ]
+  },
+  "price_rise": [
+   28.983,
+   29.754,
+   49.369
+  ],
+  "price_2021_cents": [
+   11.801,
+   18.54
+  ]
+ },
+ "frames": 300
+}
