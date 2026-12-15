@@ -529,6 +529,11 @@ class CallBDeals(unittest.TestCase):
         self.assertIn('"A Fact never sets beside its figure another figure of nearly the same size that counts a different thing: that "', self.SRC)
         self.assertIn('"A bill signed into law is named a law, with the day it was signed; its provisions are told from its own text as "', self.SRC)
 
+    def test_rng_try_5_requirement_and_executives(self):
+        # C84 and C85: both readers of RNG try 5 (5 and 6)
+        self.assertIn('"When a cited requirement, mandate or target for the year stands beside a series of the same unit, the Fact sets "', self.SRC)
+        self.assertIn('"Changes of executives take one line together, at most, with their names and dates. "', self.SRC)
+
     def test_a_fund_s_portfolio_company_is_private(self):
         # C71: BerQ RNG, a portfolio company of Lotus Infrastructure Partners, stood "Not stated" (RNG try 4)
         self.assertIn('"a company that investment funds own (a portfolio company of a private equity or infrastructure firm, a company "', self.SRC)
@@ -692,6 +697,30 @@ class YearToDateOfFlows(unittest.TestCase):
     def test_a_price_a_share_a_level_and_a_running_count_are_not(self):
         for unit, title in (("USD/MMBtu", "price in the month"), ("pct", "share curtailed in the month"), ("MW", ""), ("count", "public DC fast ports open")):
             self.assertEqual(R.sr.year_to_date(self.vals(), unit, str, title), [], unit)
+
+
+class CapitalOfTheYear(unittest.TestCase):
+    """C83: the Capital table holds the twelve months' rows; an older row becomes its company's latest round."""
+
+    def test_an_older_row_leaves_the_table_for_the_company_s_cell(self):
+        import datetime as dt
+        rounds = [{"date": "2025-01-27", "company": "BerQ RNG", "kind": "revenue bonds", "amount": "110 million", "currency": "USD", "sources": ["S1"]},
+                  {"date": "2026-03-09", "company": "OPAL Fuels", "kind": "preferred stock facility", "amount": "180 million", "currency": "USD", "sources": ["S2"]},
+                  {"date": "2024-10-18", "company": "GridUnity", "kind": "federal grant", "amount": "49.5 million", "currency": "USD", "sources": ["S3"]}]
+        players = [{"name": "BerQ RNG", "status": "Private", "latest_round": ""},
+                   {"name": "GridUnity", "status": "Private", "latest_round": "Series A, USD 10 million, 2023"}]
+        got = R.capital_of_the_year(rounds, players, dt.date(2026, 12, 15), lambda *_: None)
+        self.assertEqual([x["company"] for x in got], ["OPAL Fuels"])
+        self.assertIn("revenue bonds, 110 million USD", players[0]["latest_round"])
+        self.assertEqual(players[0]["latest_round_sources"], ["S1"])
+        self.assertEqual(players[1]["latest_round"], "Series A, USD 10 million, 2023")      # its own round stands
+
+    def test_a_row_of_the_year_and_an_unread_date_stay(self):
+        import datetime as dt
+        rounds = [{"date": "2025-12-20", "company": "A", "kind": "Series B", "amount": "50 million", "currency": "USD", "sources": []},
+                  {"date": "not stated", "company": "B", "kind": "loan", "amount": "5 million", "currency": "USD", "sources": []},
+                  {"date": "2025", "company": "C", "kind": "grant", "amount": "12 million", "currency": "USD", "sources": []}]
+        self.assertEqual(len(R.capital_of_the_year(rounds, [], dt.date(2026, 12, 15), lambda *_: None)), 3)      # a year alone may fall in the span
 
 
 if __name__ == "__main__":

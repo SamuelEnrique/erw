@@ -1925,6 +1925,9 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         # Management's lease sales, while Fervo Energy's listing of May 2026 and the year's largest rounds stood out)
         "Several acts of one kind by one agency in the span (its lease sales, its auctions) are one event with their "
         "count, their dates and their total, so that the year's listings, rounds and agreements keep their places. "
+        # chain 930 (C85, both readers of RNG try 5 of chain 930: four of the ten lines of the year were executives'
+        # changes, while landfill projects, a fuel partnership and a raised guidance were left out)
+        "Changes of executives take one line together, at most, with their names and dates. "
         # chain 930 (C40, both readers of time to connect try 2 of chain 930: a law of 3 December 2026 given by one section,
         # on AI in interconnection studies, while its cited page set out three more that bear on the niche: a single decision
         # point with withdrawal penalties, dynamic line ratings, grid data for studies)
@@ -2135,6 +2138,7 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
     m2 = dict(m2, incumbents=dict(m2["incumbents"], players=tb.incumbents_checked(m2["incumbents"]["players"], log)))
     m2 = dict(m2, capital=dict(m2["capital"], rounds=[x for x in tb.listed_rounds(m2["capital"]["rounds"], m2["incumbents"]["players"], log)
                                                         if not NOT_A_RECIPIENT.search(f"{x.get('company', '')} | {x.get('kind', '')}")]))
+    m2 = dict(m2, capital=dict(m2["capital"], rounds=capital_of_the_year(m2["capital"]["rounds"], m2["incumbents"]["players"], today, log)))
     r.partial["m2"] = m2
     # the series: the warehouse's first, then the EIA's; one classification call on the entries nearest the niche and its
     # trends (chain 805: the whole catalog is about 19,500 lines), then the pulls in code
@@ -2365,6 +2369,10 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         # while the report's own monthly values already passed it by 0.07 to 0.18 billion)
         "Nor does an open question ask what the material's own figures answer (a requirement set against the year's "
         "values so far): work the sum first. "
+        # chain 930 (C84, both readers of RNG try 5 of chain 930: D3 RINs of January to August 2026 already 73% of EPA's
+        # 1.36 billion for the year, a pace near 1.49 billion, the oversupply behind the falling D3 price, never said)
+        "When a cited requirement, mandate or target for the year stands beside a series of the same unit, the Fact sets "
+        "the year to date against it: the share met so far and the pace of the months held. "
         # chain 930 (C75, both readers of geothermal try 4 of chain 930: "Who will buy new geothermal power other than
         # technology companies?" given two deals with Meta as its evidence, while the report's own timeline named NV Energy
         # as a buyer and CC Power had signed with XGS)
@@ -3587,6 +3595,31 @@ def row_already_listed(row, changed):
                 rf"(?<![\d.,]){re.escape(fig.group(0))}(?![\d,]|\.\d)", x["text"]["text"] or ""):
             return True
     return False
+
+
+def capital_of_the_year(rounds, players, today, log):
+    """Chain 930 (C83, reader b of time to connect try 4 and reader a of RNG try 5 of chain 930: GridUnity's federal
+    grant of October 2024 and BerQ RNG's bonds of January 2025 stood in the Capital table, under a lead about the last
+    twelve months; reader b of EV try 2: four loans of 2024 and 2025 and no round of the year): the Capital table holds
+    the rows of the twelve months. An older row of a company the table of companies names, with no latest round of its
+    own, becomes that company's latest round (a private company's, in the notes' words); otherwise it is left out.
+    A row whose date cannot be read stays."""
+    keep = []
+    for x in rounds or []:
+        d = x.get("date")
+        if not isinstance(d, str) or not re.fullmatch(r"\d{4}(?:-\d{2}(?:-\d{2})?)?", iso_of(d) or "") or in_last_year(d, today) \
+                or (re.fullmatch(r"\d{4}", iso_of(d)) and int(iso_of(d)) >= today.year - 1):      # a year alone may fall in the span
+            keep.append(x)
+            continue
+        p = next((p for p in players or [] if str(p.get("name") or "").lower() == str(x.get("company") or "").lower()), None)
+        if p is not None and str(p.get("status") or "") not in ("Public", "Subsidiary") and not clean(p.get("latest_round") or ""):
+            amt = amount_words(str(x.get("amount") or ""), str(x.get("currency") or ""))
+            p["latest_round"] = ", ".join(t for t in (str(x.get("kind") or "").strip(), amt, iso_in_words(d) if len(d) >= 7 else d) if t)
+            p["latest_round_sources"] = list(x.get("sources") or [])
+            log(f"    capital: {x.get('company')}'s row of {d} is older than the twelve months; it becomes the company's latest round")
+        else:
+            log(f"    capital: {x.get('company')}'s row of {d} is older than the twelve months; not a Capital row")
+    return keep
 
 
 def in_last_year(date, today):
