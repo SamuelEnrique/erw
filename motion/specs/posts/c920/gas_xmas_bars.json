@@ -1,0 +1,67 @@
+{
+ "id": "gas_xmas_bars",
+ "kind": "bars",
+ "title": "Last Christmas a gallon of regular gasoline cost $2.85, against $3.14 the summer before",
+ "titleLines": 3,
+ "source": "Source: EIA, weekly retail price of regular gasoline, US average, via ERW (eia_retail_fuel_prices). Christmas: the weeks dated 15 to 31 December; summer: the weeks of June to August of the same year. Dollars a gallon, not adjusted for inflation.",
+ "rows": [
+  {
+   "label": "summer 2024",
+   "value": 3.4457,
+   "display": "3.45",
+   "tone": "ink",
+   "tick": true,
+   "name": "June to August 2024"
+  },
+  {
+   "label": "Christmas 2024",
+   "value": 3.0153,
+   "display": "3.02",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "15 to 31 December 2024"
+  },
+  {
+   "label": "summer 2025",
+   "value": 3.1369,
+   "display": "3.14",
+   "tone": "ink",
+   "tick": true,
+   "name": "June to August 2025"
+  },
+  {
+   "label": "Christmas 2025",
+   "value": 2.849,
+   "display": "2.85",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "15 to 31 December 2025"
+  }
+ ],
+ "yMax": 4.0,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  }
+ ],
+ "ticker": {
+  "prefix": "$",
+  "decimals": 2,
+  "suffix": "",
+  "series": 0,
+  "words": "a gallon of regular gasoline,\nUS average,"
+ },
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 4
+  }
+ },
+ "facts": {
+  "question": "q123"
+ },
+ "frames": 300
+}

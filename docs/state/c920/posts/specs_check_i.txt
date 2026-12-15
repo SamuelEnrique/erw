@@ -1,0 +1,160 @@
+ok   burden: ami_0_30 share of income: said 16.137246, figure 16.137246
+ok   burden: ami_0_30 dollars: said 1999.033392, figure 1999.033392
+ok   burden: ami_30_60 share of income: said 6.075797, figure 6.075797
+ok   burden: ami_30_60 dollars: said 2196.317336, figure 2196.317336
+ok   burden: ami_60_80 share of income: said 4.099574, figure 4.099574
+ok   burden: ami_60_80 dollars: said 2304.935112, figure 2304.935112
+ok   burden: ami_80_100 share of income: said 3.144928, figure 3.144928
+ok   burden: ami_80_100 dollars: said 2411.091673, figure 2411.091673
+ok   burden: ami_100_150 share of income: said 2.073596, figure 2.073596
+ok   burden: ami_100_150 dollars: said 2675.847562, figure 2675.847562
+ok   burden: ami_150_up share of income: said 1.360594, figure 1.360594
+ok   burden: ami_150_up dollars: said 2813.271491, figure 2813.271491
+ok   burden: each bracket below the one before: said True, figure True
+ok   burden: poorest 16.1%: said 16.1, figure 16.1
+ok   burden: top bracket 1.4%: said 1.4, figure 1.4
+ok   burden: $1,999: said 1999, figure 1999
+ok   burden: $2,813: said 2813, figure 2813
+ok   burden: the top bracket pays 41% more in dollars: said 41, figure 41
+ok   burden map: every tile held: said 51, figure 51
+ok   burden map: ME: said 26.377193, figure 26.377193
+ok   burden map: MS: said 25.185118, figure 25.185118
+ok   burden map: OH: said 18.971189, figure 18.971189
+ok   burden map: WA: said 9.697023, figure 9.697023
+ok   burden map: CA: said 10.982723, figure 10.982723
+ok   burden map: highest: said 'ME', figure 'ME'
+ok   burden map: lowest: said 'WA', figure 'WA'
+ok   christmas: 90 days: said 90, figure 90
+ok   christmas: the quietest day: said '2025-12-25', figure '2025-12-25'
+ok   christmas: the busiest day: said '2026-01-27', figure '2026-01-27'
+ok   christmas: median: said 11938180.0, figure 11938180.0
+ok   christmas: 10.0 million: said 10.0, figure 10.0
+ok   christmas: 11.9 million: said 11.9, figure 11.9
+ok   christmas: 14.5 million: said 14.5, figure 14.5
+ok   christmas: 16% less than the median day: said 16, figure 16
+ok   gasoline: 35 years: said 35, figure 35
+ok   gasoline: from 1991: said 1991, figure 1991
+ok   gasoline: to 2025: said 2025, figure 2025
+ok   gasoline: 1991 Christmas: said 1.063667, figure 1.063667
+ok   gasoline: 1991 summer: said 1.111538, figure 1.111538
+ok   gasoline: 1992 Christmas: said 1.0715, figure 1.0715
+ok   gasoline: 1992 summer: said 1.134214, figure 1.134214
+ok   gasoline: 1993 Christmas: said 1.001, figure 1.001
+ok   gasoline: 1993 summer: said 1.077538, figure 1.077538
+ok   gasoline: 1994 Christmas: said 1.082, figure 1.082
+ok   gasoline: 1994 summer: said 1.116077, figure 1.116077
+ok   gasoline: 1995 Christmas: said 1.08, figure 1.08
+ok   gasoline: 1995 summer: said 1.156, figure 1.156
+ok   gasoline: 1996 Christmas: said 1.231333, figure 1.231333
+ok   gasoline: 1996 summer: said 1.230462, figure 1.230462
+ok   gasoline: 1997 Christmas: said 1.121333, figure 1.121333
+ok   gasoline: 1997 summer: said 1.198385, figure 1.198385
+ok   gasoline: 1998 Christmas: said 0.9405, figure 0.9405
+ok   gasoline: 1998 summer: said 1.048071, figure 1.048071
+ok   gasoline: 1999 Christmas: said 1.271, figure 1.271
+ok   gasoline: 1999 summer: said 1.168538, figure 1.168538
+ok   gasoline: 2000 Christmas: said 1.418, figure 1.418
+ok   gasoline: 2000 summer: said 1.549692, figure 1.549692
+ok   gasoline: 2001 Christmas: said 1.075667, figure 1.075667
+ok   gasoline: 2001 summer: said 1.480846, figure 1.480846
+ok   gasoline: 2002 Christmas: said 1.401667, figure 1.401667
+ok   gasoline: 2002 summer: said 1.392077, figure 1.392077
+ok   gasoline: 2003 Christmas: said 1.476, figure 1.476
+ok   gasoline: 2003 summer: said 1.538077, figure 1.538077
+ok   gasoline: 2004 Christmas: said 1.803, figure 1.803
+ok   gasoline: 2004 summer: said 1.916308, figure 1.916308
+ok   gasoline: 2005 Christmas: said 2.204, figure 2.204
+ok   gasoline: 2005 summer: said 2.324077, figure 2.324077
+ok   gasoline: 2006 Christmas: said 2.3305, figure 2.3305
+ok   gasoline: 2006 summer: said 2.942154, figure 2.942154
+ok   gasoline: 2007 Christmas: said 3.010333, figure 3.010333
+ok   gasoline: 2007 summer: said 2.937692, figure 2.937692
+ok   gasoline: 2008 Christmas: said 1.641667, figure 1.641667
+ok   gasoline: 2008 summer: said 3.971615, figure 3.971615
+ok   gasoline: 2009 Christmas: said 2.598, figure 2.598
+ok   gasoline: 2009 summer: said 2.595786, figure 2.595786
+ok   gasoline: 2010 Christmas: said 3.017, figure 3.017
+ok   gasoline: 2010 summer: said 2.73, figure 2.73
+ok   gasoline: 2011 Christmas: said 3.2435, figure 3.2435
+ok   gasoline: 2011 summer: said 3.655231, figure 3.655231
+ok   gasoline: 2012 Christmas: said 3.269667, figure 3.269667
+ok   gasoline: 2012 summer: said 3.556692, figure 3.556692
+ok   gasoline: 2013 Christmas: said 3.280333, figure 3.280333
+ok   gasoline: 2013 summer: said 3.596462, figure 3.596462
+ok   gasoline: 2014 Christmas: said 2.418667, figure 2.418667
+ok   gasoline: 2014 summer: said 3.603769, figure 3.603769
+ok   gasoline: 2015 Christmas: said 2.03, figure 2.03
+ok   gasoline: 2015 summer: said 2.740214, figure 2.740214
+ok   gasoline: 2016 Christmas: said 2.2865, figure 2.2865
+ok   gasoline: 2016 summer: said 2.254308, figure 2.254308
+ok   gasoline: 2017 Christmas: said 2.461, figure 2.461
+ok   gasoline: 2017 summer: said 2.338923, figure 2.338923
+ok   gasoline: 2018 Christmas: said 2.318667, figure 2.318667
+ok   gasoline: 2018 summer: said 2.857615, figure 2.857615
+ok   gasoline: 2019 Christmas: said 2.546333, figure 2.546333
+ok   gasoline: 2019 summer: said 2.695923, figure 2.695923
+ok   gasoline: 2020 Christmas: said 2.2335, figure 2.2335
+ok   gasoline: 2020 summer: said 2.146857, figure 2.146857
+ok   gasoline: 2021 Christmas: said 3.285, figure 3.285
+ok   gasoline: 2021 summer: said 3.122154, figure 3.122154
+ok   gasoline: 2022 Christmas: said 3.1055, figure 3.1055
+ok   gasoline: 2022 summer: said 4.448308, figure 4.448308
+ok   gasoline: 2023 Christmas: said 3.0845, figure 3.0845
+ok   gasoline: 2023 summer: said 3.663692, figure 3.663692
+ok   gasoline: 2024 Christmas: said 3.015333, figure 3.015333
+ok   gasoline: 2024 summer: said 3.445692, figure 3.445692
+ok   gasoline: 2025 Christmas: said 2.849, figure 2.849
+ok   gasoline: 2025 summer: said 3.136923, figure 3.136923
+ok   gasoline: cheaper at Christmas in 25 years: said 25, figure 25
+ok   gasoline: 25: said 25, figure 25
+ok   gasoline: 2025 Christmas $2.85: said 2.85, figure 2.85
+ok   gasoline: 2025 summer $3.14: said 3.14, figure 3.14
+ok   wind: NH: said 2.490749, figure 2.490749
+ok   wind: MD: said 1.821515, figure 1.821515
+ok   wind: PA: said 1.567766, figure 1.567766
+ok   wind: OH: said 2.029747, figure 2.029747
+ok   wind: VA: said 0.046935, figure 0.046935
+ok   wind: NJ: said 0.033313, figure 0.033313
+ok   wind: WA: said 7.948159, figure 7.948159
+ok   wind: HI: said 6.213233, figure 6.213233
+ok   wind: NY: said 5.398178, figure 5.398178
+ok   wind: ID: said 13.928368, figure 13.928368
+ok   wind: ME: said 19.646193, figure 19.646193
+ok   wind: IL: said 13.090046, figure 13.090046
+ok   wind: MT: said 23.318618, figure 23.318618
+ok   wind: SD: said 58.209507, figure 58.209507
+ok   wind: MI: said 7.87756, figure 7.87756
+ok   wind: CO: said 30.041694, figure 30.041694
+ok   wind: MS: said 0.637742, figure 0.637742
+ok   wind: IN: said 9.529082, figure 9.529082
+ok   wind: NE: said 29.332579, figure 29.332579
+ok   wind: WI: said 2.957992, figure 2.957992
+ok   wind: WY: said 27.920205, figure 27.920205
+ok   wind: KS: said 47.142162, figure 47.142162
+ok   wind: VT: said 18.903554, figure 18.903554
+ok   wind: MO: said 9.064391, figure 9.064391
+ok   wind: ND: said 35.907859, figure 35.907859
+ok   wind: DE: said 0.090669, figure 0.090669
+ok   wind: NC: said 0.695089, figure 0.695089
+ok   wind: OK: said 41.463077, figure 41.463077
+ok   wind: AK: said 1.642563, figure 1.642563
+ok   wind: TX: said 21.653864, figure 21.653864
+ok   wind: NM: said 36.484436, figure 36.484436
+ok   wind: IA: said 58.483507, figure 58.483507
+ok   wind: CA: said 7.359478, figure 7.359478
+ok   wind: MN: said 25.452094, figure 25.452094
+ok   wind: UT: said 2.080812, figure 2.080812
+ok   wind: TN: said 0.0, figure 0.0
+ok   wind: AZ: said 2.70443, figure 2.70443
+ok   wind: OR: said 13.946724, figure 13.946724
+ok   wind: RI: said 1.961861, figure 1.961861
+ok   wind: WV: said 3.729585, figure 3.729585
+ok   wind: MA: said 0.863967, figure 0.863967
+ok   wind: NV: said 0.775867, figure 0.775867
+ok   wind: CT: said 0.027985, figure 0.027985
+ok   wind: US: said 10.431043, figure 10.431043
+ok   wind: Iowa first: said 'IA', figure 'IA'
+ok   wind: South Dakota second: said 'SD', figure 'SD'
+ok   wind: tiles and grey tiles: said 51, figure 51
+ok   wind: the last bar above a quarter: said 1, figure 1
+ok   wind: the next state not above a quarter: said 1, figure 1

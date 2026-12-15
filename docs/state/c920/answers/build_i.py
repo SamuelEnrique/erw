@@ -194,7 +194,7 @@ def main():
     lb = lb[(lb.x_level == "state") & lb.geo.str[3:].isin(STATES)]
     W = lb.pivot_table(index=["entity", "geo", "ts_utc"], columns="variable", values="value", aggfunc="first").reset_index()
     rows = []; spec = []
-    for b in ("ami_0_30", "ami_150_up"):
+    for b in ("ami_0_30", "ami_30_60", "ami_60_80", "ami_80_100", "ami_100_150", "ami_150_up"):
         for _, r in W.iterrows():
             c_, i_, h_ = r.get(f"energy_cost_avg:{b}"), r.get(f"income_avg:{b}"), r.get(f"households:{b}")
             if pd.isna(c_) or pd.isna(i_) or pd.isna(h_):
@@ -203,13 +203,19 @@ def main():
             rows += [row(T, r["entity"], f"energy_cost_avg:{b} x households:{b}", r["ts_utc"], c_ * h_, f"{b}_ch", st),
                      row(T, r["entity"], f"income_avg:{b} x households:{b}", r["ts_utc"], i_ * h_, f"{b}_ih", st),
                      row(T, r["entity"], f"households:{b}", r["ts_utc"], h_, f"{b}_h", st)]
+            if b == "ami_0_30":
+                rows += [row(T, r["entity"], f"energy_cost_avg:{b}", r["ts_utc"], c_, f"{st}_cost0", st), row(T, r["entity"], f"income_avg:{b}", r["ts_utc"], i_, f"{st}_inc0", st)]
+                spec += [["val", f"{st}_cost0", f"{st}_cost0"], ["val", f"{st}_inc0", f"{st}_inc0"], ["share", f"{st}_burden0", f"{st}_cost0", f"{st}_inc0"]]
         spec += [["sum", f"{b}_ch", f"{b}_ch"], ["sum", f"{b}_ih", f"{b}_ih"], ["sum", f"{b}_h", f"{b}_h"], ["ratio", f"{b}_cost", f"{b}_ch", f"{b}_h"],
                  ["ratio", f"{b}_income", f"{b}_ih", f"{b}_h"], ["share", f"{b}_burden", f"{b}_ch", f"{b}_ih"], ["count", f"{b}_states", f"{b}_h"]]
     spec += [["ratio", "rich_over_poor_cost", "ami_150_up_cost", "ami_0_30_cost"], ["diff", "rich_minus_poor_cost", "ami_150_up_cost", "ami_0_30_cost"], ["ratio", "poor_over_rich_burden", "ami_0_30_burden", "ami_150_up_burden"]]
     f = answer("q130", "How many more dollars does the richest group of households spend on home energy than the poorest, and as a share of income?", "", spec, rows, [T],
-               "DOE's Low-Income Energy Affordability Data (LEAD), 2022, state figures summed over the 50 states and DC: households under 30% of their area's median income, and at 150% and over. Average cost and income are each state's average times its households, summed, over the households; the burden is that cost over that income. Energy is electricity, gas and other home fuels.")
+               "DOE's Low-Income Energy Affordability Data (LEAD), 2022, state figures summed over the 50 states and DC, for each of LEAD's six brackets of income as a share of the area's median (under 30%, 30 to 60, 60 to 80, 80 to 100, 100 to 150, 150% and over). Average cost and income are each state's average times its households, summed, over the households; the burden is that cost over that income. Energy is electricity, gas and other home fuels.")
     A["q130"]["sentence"] = (f"Only ${f['rich_minus_poor_cost']:,.0f} more a year: in 2022 households at 150% of their area's median income and over spent ${f['ami_150_up_cost']:,.0f} on home energy, against ${f['ami_0_30_cost']:,.0f} for those under 30%. "
                              f"As a share of income, the poorest paid {f['ami_0_30_burden']:.1f}%, the richest {f['ami_150_up_burden']:.1f}%: {f['poor_over_rich_burden']:.0f} times as much.")
+    bz = {st: f[f"{st}_burden0"] for st in STATES if f"{st}_burden0" in f}
+    od = sorted(bz, key=lambda k: -bz[k]); A["q130"]["order"] = od
+    A["q130"]["figures"].update({"burden0_top": od[0], "burden0_low": od[-1], "n_states_burden0": len(bz)})
 
     # ================= X. The power plants
     # ---------------- q131 and q132: coal and gas generators operating, EIA-860M

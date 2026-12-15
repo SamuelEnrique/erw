@@ -1,5 +1,5 @@
 # Chain 920, q139: Which state makes the most solar power for each person who lives there?
-# Built by docs/state/c920/answers/build_h.py, 2026-12-15T19:53:59Z
+# Built by docs/state/c920/answers/build_h.py, 2026-12-15T20:02:22Z
 # Careful: EIA-923, net generation from solar in 2025 by state, utility-scale (SUN) and EIA's estimate of small-scale rooftop solar (DPV), MWh, shown in kWh; Census Bureau county population estimates (vintage 2025, 1 July 2025) summed to states.
 # eia_state_generation_monthly: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261128T160737Z-github (2026-11-28T16:07:37Z); that run's own header of the table follows
 # eia_state_generation_monthly: Retrieved: 20261128T145031Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2

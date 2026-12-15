@@ -1,0 +1,59 @@
+{
+ "id": "xmas_bars",
+ "kind": "bars",
+ "title": "Americans used 16% less electricity on Christmas Day 2025 than on the median day of the winter",
+ "titleLines": 3,
+ "source": "Source: EIA, Hourly Electric Grid Monitor (EIA-930), daily demand of the lower 48 states, via ERW (eia930_daily_demand). Each day as EIA counts it, 1 December 2025 to 28 February 2026; the median day is the middle of the 90.",
+ "rows": [
+  {
+   "label": "Christmas Day",
+   "value": 9.9926,
+   "display": "10.0",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "Christmas Day 2025"
+  },
+  {
+   "label": "the median day",
+   "value": 11.9382,
+   "display": "11.9",
+   "tone": "ink",
+   "tick": true,
+   "name": "the median day of the winter"
+  },
+  {
+   "label": "27 January",
+   "value": 14.4997,
+   "display": "14.5",
+   "tone": "ink",
+   "tick": true,
+   "name": "27 January 2026, the busiest"
+  }
+ ],
+ "yMax": 16,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  }
+ ],
+ "ticker": {
+  "prefix": "",
+  "decimals": 1,
+  "suffix": "",
+  "series": 0,
+  "words": "million megawatt-hours used in a day,\nlower 48 states,"
+ },
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 4
+  }
+ },
+ "facts": {
+  "question": "q127"
+ },
+ "frames": 300
+}

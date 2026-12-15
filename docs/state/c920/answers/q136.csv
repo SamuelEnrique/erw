@@ -1,5 +1,5 @@
 # Chain 920, q136: Did US power plants put out more CO2 in 2026 than in 2025?
-# Built by docs/state/c920/answers/build_h.py, 2026-12-15T19:53:59Z
+# Built by docs/state/c920/answers/build_h.py, 2026-12-15T20:02:22Z
 # Careful: EIA-930's estimated CO2 emissions of generation, lower 48 (EIA's US48), tonnes, UTC hours of 1 January to 2026-11-17T23 in each year. EIA's estimate from fuel and generation, not measured at the stack.
 # eia930_all_emissions: Retrieved: 20261117T041734Z (UTC) by warehouse/connectors/eia930_emissions.py from the saved workbooks (--from-raw or --from-extract, no request); each row's retrieved_at is its workbook's download time
 # eia930_all_emissions: Source: eia:gridmonitor/knownissues/xls Form EIA-930, Hourly Electric Grid Monitor: per-balancing-authority workbooks, sheet Published Hourly Data (estimated CO2 emissions), https://www.eia.gov/electricity/gridmonitor/about
