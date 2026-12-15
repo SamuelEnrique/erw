@@ -4,7 +4,7 @@ For Samuel. Short bullets. Kept current; the state now is first, then each part 
 
 **Nothing landed. Nothing was sent. No model API was called: USD 0. Everything is on branches** (`wip/c910-notes`, `wip/c910-research`, `wip/c910-research-land`, `wip/c910-extraction`). No page a visitor sees changed and no table was written.
 
-## Since 21:10 UTC (13:10 PST): the second sitting, kept current (last line written 01:08 UTC, 15 December)
+## Since 21:10 UTC (13:10 PST): the second sitting, kept current (last line written 01:14 UTC, 15 December)
 
 The window was not running from 17:22 to 21:10 UTC. Still nothing landed, nothing sent, USD 0.
 
@@ -108,7 +108,15 @@ The window was not running from 17:22 to 21:10 UTC. Still nothing landed, nothin
   - **"A load that ran 12 hours a day" is now refused by name** (same commit): the answer says it needs two clock hours. With them it is read: 100 MW from 9 a.m. to 5 p.m. in ERCOT in 2025, USD 7.5 million over 2,920 hours.
   - **The landing branch again:** `39492021d`, gated at `6345b2b28`: 708 passed, 6 skipped, none failed. Row C910-21.
   - **The three thirties asked a fourth time** (01:03 UTC): no outcome changed. Two first sentences changed, both the difference now given.
-  - **Still not done:** EPA's marginal table is still in no archive (tried 23:43 UTC); no Stata file was run.
+  - **Still not done:** EPA's marginal table is still in no archive (tried again 00:51 UTC); no Stata file was run.
+- **A seventh thirty, with nothing built for it (01:11 UTC 15 December): tonight's third fair count, after the night's mends.** 6 are to be refused, 24 are not.
+  - **The landing branch: 10 of 24 as asked. Main's engine: 2 of 24.**
+  - In part, one half of what was asked: the branch 2, main 1.
+  - **An answer to another question: 1 on the branch, 2 on main.** Both gave the year's total to "on how many days of 2025 did CAISO curtail more than 10,000 MWh". This is the worst kind and is next to be mended.
+  - Refused by name: the branch 4, main 3. No answer at all: the branch 7, main 16.
+  - Of the 6 to refuse: 5 refused by name on each; one (a company's valuation) left with no answer and no name.
+  - The branch's ten, with their figures, and the seven it left: `docs/reviews/research-thirty-2026-12-14.md`, the seventh thirty's section.
+  - Read with the other counts: the branch 17 of 24, 12 of 20, 9 of 22, now 10 of 24. The sets differ in difficulty; this is not a trend. It does say that a new set of plain questions is answered as asked less than half the time.
 - **A sixth thirty, with nothing built for it (23:18 UTC): tonight's second fair count.** 8 are to be refused, 22 are not.
   - **Main's engine: 5 of 22 as asked. 3 of its 8 answers were to another question.**
   - **The branch: 9 of 22 as asked. 1 of its 10 answers dropped a condition** (the hours CAISO curtailed "while the grid was dirtier than 200 kg": it gave every hour). Now refused by name. It refused 6 of the 8 by name.
