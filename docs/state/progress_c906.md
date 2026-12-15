@@ -58,12 +58,12 @@ worktree `erw-w2-c906`.
   no conflict. 43 files against main, 0 of `scripts/scv_freeze.py files` (339 lines), `check` exit 0. On it: the nine
   package files 425 passed on 3.12 and 437 on 3.14 (exit 0 both); the gate's private test and the six method-note
   readers 236 OK; the nine modules that read the landing files 139 OK.
-- 21:45 A mistake caught: a `;` chain went on after a branch switch failed (the doc tests had rewritten ten tracked
+- 21:40 A mistake caught: a `;` chain went on after a branch switch failed (the doc tests had rewritten ten tracked
   bytecode files under `warehouse/thesis`), and a revert started on the private branch. Aborted before any commit;
   the bytecode files put back. Each step is now guarded (`|| exit`).
-- 21:48 Row C906-1 for chain 900 (replaces C915-1) in `docs/state/landing_request_window1.md`, on
+- 21:45 Row C906-1 for chain 900 (replaces C915-1) in `docs/state/landing_request_window1.md`, on
   `wip/c906-private-ready` (pushed, `1a0891896`) and on this branch. It asks for the gate on Linux.
-- 21:50 The review page for Samuel begun: `docs/reviews/review-2026-12-14-window2-private.md`.
+- 21:45 The review page for Samuel begun: `docs/reviews/review-2026-12-14-window2-private.md`.
 - 21:46 Part B, session 22104: the meter run on the real `ercot_all_hub_prices_history`, the note's step 3 word for
   word, reading `C:\Users\Shared\Documents\erw\warehouse\output` read-only, the workspace in the scratch folder.
   The four commands exit 0 in about 10 seconds. The copy holds 140148 rows (from 1 June 2026 to the table's last
@@ -73,7 +73,166 @@ worktree `erw-w2-c906`.
   package, the table read in chunks, the header skipped by count) the run's figures again, largest difference 4e-15;
   `erw.license("ercot_all_hub_prices_history")` says public. No Stata on lab-desktop. The note gains a section for
   window 2.
-- 21:55 `wip/c906-private-ready` brought up to the private branch (docs only; the one conflict, the row both carry, kept
+- 21:49 `wip/c906-private-ready` brought up to the private branch (docs only; the one conflict, the row both carry, kept
   as the ready branch's). Row C906-1 now names its code by `bb28bbaa8` and says that later commits are documents and
-  `runs/c906` only. From here, documents go on `wip/c906-private-ready` alone; `wip/c915-private-data` stays at
-  `b91a445a7`.
+  `runs/c906` only. `wip/c915-private-data` stays at `b91a445a7`. From 21:53 the documents go on
+  `wip/c906-large-load`, which carries the ready branch.
+- 21:53 Part C, session 22105, begun on `wip/c906-large-load` (from `wip/c906-private-ready`). The second decision,
+  as `docs/architecture/three-phases.md` names the decisions ("which site, which battery or which contract",
+  answered in dollars and tons): a large load's own contract on its own intervals. The design: the meter kind for the
+  intervals and the terms kind for the contract, under one label. Five public tables beside them, each `public` by
+  `erw.license`:
+  - the hub's 15-minute price (`ercot_all_hub_prices_history`, as the meter run);
+  - the hour's average rate (`carbon_intensity_hourly`, `eia930:ERCO`, `intensity_demand`);
+  - the marginal rate (`epa_avert_marginal_co2_hourly`, `avert:texas`, by month and local standard hour, as
+    `warehouse/derived/battery_carbon_marginal.py` does);
+  - the waits to connect: Berkeley Lab's request-to-operation durations for ERCOT
+    (`interconnection_durations_summary`), labelled as generators' requests, not loads';
+  - ERCOT's own large load status report (`ercot_large_load_status`).
+
+  `large_load_waits` is internal (the method note: "not measured here" for Texas), so the run does not read it.
+- 22:00 `erw/private/large.py` and `python -m erw.private large`: the large-load run. Per interval: the hub's price
+  (the meter run's rule); the contract by the terms in force at the interval's start (`contract_price` and
+  `contract_share`; `contract_mw` is not read and the answer says so); the CO2 at the hour's average rate and at
+  AVERT's rate for the interval's month and local standard hour. It sums over the intervals that hold each part, and
+  counts the rest by month. Beside these, the waits as written: Berkeley Lab's newest year with a median, and ERCOT's
+  newest report. The answer says that neither is a load's wait. It writes CSV files, `replicate.py` (standard library)
+  and `replicate.do` (Stata; not run, none here). The fixtures are written by
+  `package/tests/fixtures/private/make_fixtures_large.py`.
+- 22:08 `package/tests/test_private_large.py`: 19 tests, against a calculation by hand from the fixtures' rules. The
+  gate's `tests/test_session24003_private.py` runs it, holds `large.py` to the seal and the license mark, and lets the
+  second fixture maker stand in the fixture folder. Two faults fixed on the way: the word "requests" in the module (the
+  seal test forbids the library's name) and the maker's name (the gate's fixture rule). Ten package files: Python
+  3.12.10 444 passed, 66 skipped; Python 3.14.7 456 passed, 54 skipped; the gate's test OK on both.
+- 22:08 Trial on the five real tables, read-only from `C:\Users\Shared\Documents\erw\warehouse\output`, with the
+  made-up load and contract. Every command exits 0; `replicate.py` gives 4085 of 4085. Both rates of all 288 intervals
+  match exactly, against the battery tab's own AVERT reader (`warehouse/derived/battery_carbon_marginal.py`,
+  `profile()`) and the hourly table read apart from the package (`runs/c906/check_large_real.py`). The real AVERT
+  table fills all 288 cells. No figure is written: the load is the fixture.
+- 22:12 The method note (section 5 "The large-load run", sections 7 and 9), the how-to and the package README. The
+  meter run's first run on the real table is now said there too. The doc-reading tests: 236 OK. 62 files against
+  main, none of `scripts/scv_freeze.py files`; `check` exit 0.
+- 22:15 Row C906-2 for chain 900 in `docs/state/landing_request_window1.md` on `wip/c906-large-load` (after C906-1;
+  the branch carries C906-1's commits, and lands after it). The review page: Part C's bullets and question 2.
+- 22:16 Part D begins in `erw-w2`, on a new branch `wip/c906-thesis-ready` from `origin/main` (C905-1 has landed, and
+  main untracks the ten bytecode files chain 900's note named, so the old branch is left as it stands).
+- 22:21 Part D (`f3e2789f5`, `docs/state/c906/ready/`, `runs/c906/ready_series.py`): the nine niches the fit check
+  passes, each with the series a run offers its writer (`series_offered.csv` and the writer's text word for word,
+  `series_offered.txt`) and the charts read again from today's tables (20 ERW charts, each Python file run, all the same
+  values as chain 905's build of 13:00; geothermal's EIA API chart copied, not asked again). The offered list is run.py's
+  own block, with the small call for the series' words replaced by the run's answer when that call fails. Checked apart
+  (`runs/c906/check_offered.py`): `execute_market` itself, with a stand-in that refuses every call and stops at the first
+  research call, gives the same list in all nine. What a run still needs: its writer, the small call, and research. Events
+  stores exist for three (LNG, time to connect, curtailment); six have none.
+- 22:28 Part D's titles (`ec8895eca`, `350bcde22`): the own series of five niches the fit check passes (RNG, EV, pellets,
+  uranium, geothermal) titled in the publisher's own words (each row's node, each table's header) in `series.py`'s
+  `TITLE_WORDS`: no more "rins generated, d3" or "price purchased total, United States" in the writer's list. A title
+  also feeds the word match for neighbour series, so the pellet plants are "facilities", EIA's word: "plants" had
+  matched "power plants" and moved a neighbour into time to connect's list.
+  `tests/test_session22108_titles.py`.
+- 22:35 Part D's sentences (`b7e298064`, `881beb389`): each ready chart now carries the sentence a run writes in code
+  from it (run.py `series_sentence`, the series as `sr.pull` gives it). Building them showed "532,547 MMcf in 1
+  September 2026" for every monthly series, "2.734 pct", and "50 in 1 January 2025" for CAISO's yearly queue counts.
+  The catalog gave the queues' snapshot table's yearly rows the table's interval `;P1Y`. Mended: a monthly value is
+  written as its month, a unit code in words, and those rows read as years. 9 tests; 61 thesis test files: 1079
+  passed, 11 skipped. The lists were rebuilt and checked again: all nine the same, no chart value changed (the
+  queue charts' Python files now keep 30 values, a yearly series', where they kept 240; each holds 20).
+- 22:36 Row C906-3 for chain 900 (`wip/c906-thesis-ready` at `881beb389`): 130 files against main, none frozen,
+  none under `site/`, none shared with C906-1 or C906-2. Landing-file tests: OK.
+- For Samuel's read, not mended: D3 RINs (the RNG niche's first chart) read 135,891,289 in August 2026 and
+  16,423,338 in September 2026, the newest month of EPA's file. D6 in the same file falls by about 8%. The table's
+  own header says "the latest year is partial, and EPA's figures change when reports are corrected". A run would draw
+  September and, if the writer did not state it, write that it fell from 114,289,372 in September 2025. Only one EPA
+  file is kept on the data machine, so the ERW's own data cannot show how a month grows after its first report.
+- 22:41 Part D (`c54b6f83e`, `085284c26`): the ready charts' newest values against the one before and a year earlier
+  (`runs/c906/newest_values.py`): one marked, D3 (question 4). The writer's "What the tables hold" lines were empty in
+  the ready build (no `TABLE_DIR` set; set now as run.py's main sets it, and the build stops on an empty line). With
+  them filled, a fault of the run: a table rebuilt from the ERW archive was described to the writer by the restore's
+  note ("Rebuilt from the ERW archive by warehouse/restore_tables.py ..."), not its own header. 106 of the data
+  machine's 734 tables open so, the LCFS credit price among them. `table_about` now skips the note; test 10 of
+  `tests/test_session22108_titles.py`; 61 thesis test files: 1080 passed. Rebuilt and checked again: nine the same.
+  Row C906-3 brought to `085284c26` (138 files).
+- 22:44 Part D (`bade08641`): for the three ready niches with an events store, `events_offered.txt`, the block of the
+  year's events a run would give its writer today, made by the run's own functions in its order
+  (`runs/c906/ready_events.py`; a researcher made without a client numbers the sources). LNG offers 28 of 28,
+  time to connect 20 of 28 (today's rules leave eight out), curtailment 18 of 18. One event each of LNG and time to
+  connect leaves the year's window by 1 January 2027.
+- 22:44 Part D (`runs/c906/fit_on_day.py`): the fit check on 1 January 2027 on today's tables, with no row added. The
+  nine still fit, each with the same drawable series; the five refused stay refused.
+- 22:47 Part D (`runs/c906/override_effect.py`): the ready charts read three tables from chain 905's corrected copies
+  (`runs/c875/tables`), as its runs did. Of the nine niches only time to connect uses one: Berkeley Lab's median months
+  from request to operation (row 58 of `docs/state/landing_request_window2.md`, a table fix for window 1, not
+  landed). A run started from the site sets no override and reads the warehouse's own table. For 2025 that gives 65.3
+  months, up from 61.4, where Berkeley Lab's own table gives 60.82, down from 62.71: the year's direction reverses.
+  The niche's README says so.
+- 22:51 Part D: each ready chart's own Python file (`chart_N.py`, the table alone, no ERW code), run on its table
+  (the corrected copy where the chart reads one): the 20 ERW charts give their `chart_N.csv` byte for byte. Geothermal's
+  first chart reads EIA's API and needs a key, so it was not run (no request).
+- 22:48 to 23:11 The whole suite on the Part C branch merged with main (`scripts/suite_gate.py` in this folder, no
+  key in its environment): 17 failing of 13371. The same 17 fail on main itself in this folder
+  (`runs/c906/fail_mods_main.out`, the 15 modules alone: 181 tests, 17 failures). They are this folder's site setup
+  (node tests, pages drawn from its own site data), and none reads a file the branch changes. One of them rewrote two
+  tracked files under `replication/problem_sets/` from the local page data, as it is known to; both were put back.
+- 23:14 Part D (`thesis-ready` head): each ready niche's chart values in one long table, `series_values.csv` (chart,
+  series id, title, unit, period, value), checked equal to every `chart_N.csv`. `runs/c906/repro_charts.py` is now on
+  the branch, and the index README names it.
+- 23:16 The three rows' branches combine cleanly (`git merge-tree`, no checkout): C906-1 is inside C906-2, and
+  C906-3 merges with either. The thesis branch at `2bfb41bdb`: 166 files against main, none frozen, none under `site/`.
+  The whole suite on it started at 23:15 (`runs/c906/full_suite_d.out`).
+- 23:38 The whole suite on the thesis branch (`2bfb41bdb`): 17 failing of 13372, the same 17 names as on main in
+  this folder. Row C906-3 updated with it and the branch's file count.
+- 23:41 Part D: `docs/state/c906/ready/run_commands.md` (`runs/c906/run_commands.py`), each ready niche's run command
+  as text: chain 905's run script with the niche and geography of its ready list and its events store where one
+  exists. Nothing run.
+- 23:47 Part A, a sixth relative (`a83fbed8f` on `wip/c906-private-ready`): `_posixshmem.shm_open` and
+  `shm_unlink` (Linux and macOS). `multiprocessing.shared_memory` makes a block by name with them; on Linux the block
+  is a file under `/dev/shm` that outlives the run, and no event of the hook names it. The method note had said
+  memory shared by name makes no file. Now in `PAST_THE_HOOK`, refused while a seal is open. Two tests: a stand-in
+  module, refused and put back on every system (it fails without the mend), and the real call on Linux and macOS
+  (the gate's to run). Python 3.14, 439 passed; 3.12, 427 passed; the note's readers 236 OK.
+- 23:51 Merged into `wip/c906-large-load` (`5b12abe3d`, no conflict): 3.14, 457 passed; 3.12, 445 passed; the
+  note's readers 236 OK in window 2's folder, renderer run included. Rows C906-1 and C906-2 name the new heads.
+- 00:00 (15 December) Part A, a seventh relative (`2483f572a` on `wip/c906-private-ready`), on Windows: a path
+  that names another machine. `runs/c906/probe_unc.py` at `\\127.0.0.1\...` (this machine's own file sharing):
+  a read and a listing went through a seal to it, and judging a write resolved the path, over the network, before
+  refusing. Now refused in `open`, `_winapi.CreateFile`, the path events and the listing events, from the path's
+  text before anything resolves it. Not seen, and said in the note: a stat of one, a folder already mounted.
+  `docs/private_data.md`: keep the workspace on the machine's own disk. Two tests, both failing without the mend.
+  3.14, 441 passed; 3.12, 429 passed; the documents' readers 245 OK.
+- 00:02 Merged into `wip/c906-large-load` (`6d3136274`, no conflict): 3.14, 459 passed; 3.12, 447 passed; the
+  note's readers 236 OK. Rows C906-1 and C906-2 name the new heads.
+- 00:04 On C906-2's head (`fad08e4c2`, C906-1 inside it): the nine repository test modules that touch the private
+  package or its documents (177, 181, 233, 24003, 5162, 5170, 5173, 72, 90), 179 tests OK. The whole suite again,
+  from 00:04, since its last run predates the two seal mends.
+- 00:25 The whole suite on `fad08e4c2` (C906-2 with both seal mends): 18 failing of 13371. Seventeen are this
+  folder's site setup, as on main. The eighteenth, `test_session408` (`/digest/[date]`), fails on main itself since
+  00:00 UTC: the newest Digest (12 November) left `check-values.mjs`'s 33-day window, so the route has no address.
+  Chain 910 found it at 00:08 and mends the test (C910-F10, `ddd464098` on `wip/c910-research-land-no8`). Until
+  that lands, every gate on main fails it.
+- 00:28 The method note's table of tests names the network-path test (`0e5bd3753` on C906-1, merged into C906-2
+  as `11888dd7b`; its readers OK). Rows C906-1 and C906-2 name those heads and the suite's result.
+- 00:30 Part D (`75ef517b1`): the index README points to `run_commands.md` and the events blocks. The ready folders
+  were rebuilt on 15 December: only the build date in headers changed, and every check is the same (series lists 9
+  of 9, charts 20 of 20). Row C906-3's later commits still touch only `docs/state/c906` and `runs/c906`.
+
+## To finish
+
+For chain 900 (this window lands nothing):
+
+1. Row C906-1, `wip/c906-private-ready`: gate on Linux (no WSL or container here). The 27 sweep lines for Linux and
+   macOS have their first run there.
+2. Row C906-2, `wip/c906-large-load`: after C906-1 (it carries C906-1's commits).
+3. Row C906-3, `wip/c906-thesis-ready`: alone or after C906-2 (no file in common).
+
+For Samuel: questions 1 to 4 on `docs/reviews/review-2026-12-14-window2-private.md`.
+
+When the key returns (1 January 2027), a run of a ready niche is the run of `runs/c905/run_local.sh`, one line a
+niche in `docs/state/c906/ready/run_commands.md` (on `wip/c906-thesis-ready`). That means:
+- with `THESIS_TABLE_OVER=C:/Users/Shared/Documents/erw-w2/runs/c875/tables` until row 58 of window 2's landing file
+  lands (only time to connect reads that table);
+- `--niche` and `--geography` as `docs/state/c906/ready/NN_key/series_offered.txt` names them in its first line;
+- for LNG, time to connect and curtailment, `--events-from runs/c905/events/events_<niche>-<geography>.json`;
+- a new spend ledger and cap for the new chain.
+
+The writer's list and the charts are in the niche's folder. The list was built without the small words call; the run
+makes that call itself.
