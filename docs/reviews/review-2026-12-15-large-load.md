@@ -19,9 +19,8 @@ counted again by `runs/c925/review_counts.py` into `docs/state/c925/review_count
   parents, all found again by code.
 - New on each row: `x_load_kind` (data centers, not data centers, or large load, by the figure's own words: Oncor
   states its queue as data centers and "other industrial sectors", two rows) and `x_whose` (another body's figure).
-- Now left out, with the reason in `not_taken.csv`: thresholds ("demand of 25 MW or higher"), changes ("up 4 GW since
-  July 2025"), a filing's own totals ("Total Demand 27 GW"), earlier values it compares with ("(2.9 GW)" after "since
-  February 2025").
+- Now left out, with the reason in `not_taken.csv`: thresholds (a demand "or higher"), changes ("up ... since"), a
+  filing's own totals (a slide's "Total Demand"), and earlier values it compares with (in brackets after "since").
 - Stage words between two figures go by the clause; denied ones ("requests without signed agreements") and future
   ones ("scheduled to come online") are not taken.
 - The work list gained 12 operating companies that file apart from their parent (126 filings): Oncor, Xcel's four,
