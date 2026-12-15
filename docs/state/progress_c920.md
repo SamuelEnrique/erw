@@ -49,11 +49,16 @@ Energy Research Warehouse (ERW). Sessions 25000 to 25999 (25000 checked free: no
 - 13:50 to 14:21: Part G films, square and Reels, for the price since 2020, the batteries and Texas: 12 of 12 pass `check_post_film --strict` after mends (`4eb131123`, `8658a2a9c`). Twelve first-5-second agents (films 33 to 44) all said what each chart measures; mends after them: year names beside their lines, "gave more power than", "demand" said, the point's bars first.
 - 14:12 to 14:15: drive C filled (0 MB free). Three renders failed and were redone. This window deleted nothing of others'; chain 900 freed 6.6 GB and asked that each render delete its own Temp folders. Since 14:22 every render runs through `runs/c920/render_locked.sh`, and my 32 earlier folders (812 MB) were removed.
 - 14:23 to 14:24: Part G scored and kept in `candidates.md`, `film_checks.md` Part G (`5d6b79aea`); the review page ranks Part G in at 2, 10, 13 and 14 (`bf5765744`).
+- About 14:30: row C920-4 on this branch (`2349fcd15`), head 91db6c1e1 with origin/main merged; tree-walking tests 937 pass, 5 fail as on main.
+- 14:29: Part H, twenty more questions (q101 to q120), committed before any table was opened for them (`c0d3f8099`).
+- 14:39: Part H answered, 18 of 20, q109 (homes by heating fuel) and q120 (wood pellet tonnage) refused by name (`7b4fe8f10`). Route 2: 80 figures, 0 differ. Part G's q89 refusal corrected: `eia_regional_retail_fuel_prices` holds regional gasoline (answered as q106).
+- About 14:41 to 14:46: round Y6 (`c3a5aba47` registered, `6b5c44b6e` scored). Valid: Thanksgiving 3/3 (all nine stopped, all nine would pass it on), negative 0, queue 0. Hours without power R4 3/3 with 8 of 9 stops; the US share of the world's oil 3/3 (outsider only); energy jobs 2/3; EIA's 2027 price 3/3 but stale (the December outlook is not held: for Samuel's ruling). No candidate survived R0. q110 and q117 mended with the tables' figures (storms, crude alone); route 2 241 figures, then 293 after each state's solar and coal jobs (`139821d43`).
+- About 14:50 to 19:16: stopped at the weekly limit; Samuel reset it and the chain went on.
 
 ## Where things are
 
-- Questions and answers: `docs/state/c920/questions_40.md`, `questions_20.md`, `questions_f.md`, `questions_g.md`, `docs/state/c920/answers/` (`build.py`, `build20.py`, `build_f.py`, `build_g.py`, `answers.json`, `answers20.json`, `answersF.json`, `answersG.json`).
-- Reader rounds: `docs/reviews/yearend-2026-12-15/` (`round_y1.md` to `round_y5.md`, `answers/`).
+- Questions and answers: `docs/state/c920/questions_40.md`, `questions_20.md`, `questions_f.md`, `questions_g.md`, `questions_h.md`, `docs/state/c920/answers/` (`build.py`, `build20.py`, `build_f.py`, `build_g.py`, `build_h.py`, `answers.json`, `answers20.json`, `answersF.json`, `answersG.json`, `answersH.json`).
+- Reader rounds: `docs/reviews/yearend-2026-12-15/` (`round_y1.md` to `round_y6.md`, `answers/`).
 - Scoring and the findings kept: `docs/state/c920/candidates.md`.
 - Specs and their builder: `motion/specs/posts/c920/`, `docs/state/c920/posts/build_specs.py`, `build_specs20.py`, `build_specs_f.py`, `build_specs_g.py`.
 - Stills, films, frames: `docs/research/motion/posts/c920/`. Film checks: `docs/state/c920/posts/film_checks.md`.
@@ -61,5 +66,6 @@ Energy Research Warehouse (ERW). Sessions 25000 to 25999 (25000 checked free: no
 
 ## Next
 
-- Row C920-4 on this branch, after the tree-walking tests and a merge-tree check against origin/main.
-- Then a further twenty questions (Part H, q101 to q120), the same way: questions committed first, two routes, round Y6, stills, films, checks.
+- Part H specs (`build_specs_h.py`): hours without power (two maps, with and without major storms, and a run of the years), oil (a run since 2005 and bars with crude alone), jobs (bars by source and a state map of solar against coal). Stills, then films for the three, checks, first-5-second agents from film 45.
+- Part H in `candidates.md`, `film_checks.md` and the review page; row C920-5 on this branch.
+- Then Part I (q121 to q140), the same way.
