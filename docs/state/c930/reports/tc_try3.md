@@ -1,7 +1,7 @@
 Written in chain 930 (lab-desktop window 2) by an agent of this session from Thesis Builder's writer packet and primary pages read on 15 December 2026 (Way 2), not by the tool's writer.
 
 # Time to connect new power plants to the grid
-Run c930-tc-try3 | geography United States | built 2026-12-15T13:00:17Z | 37 sources cited
+Run c930-tc-try3 | geography United States | built 2026-12-15T13:00:17Z | 38 sources cited
 
 ## Scope and definitions
 Definition: The time a new power plant takes from its request to connect to the transmission grid until it begins commercial operation, and the processes, rules and tools that set that time. [S121]
@@ -90,7 +90,7 @@ The companies are the grid operators that run interconnection processes (PJM Int
 | Midcontinent Independent System Operator, Inc. (MISO) | | Nonprofit | Grid operator | Runs the Expedited Resource Addition Study, a temporary fast-track generator interconnection process; a member-based non-profit organization | not applicable | 2026-01-22 | S7, S111 |
 | Southwest Power Pool, Inc. (SPP) | | Nonprofit | Grid operator | Regional transmission organization whose board approved the Consolidated Planning Process in August 2025; a nonprofit corporation mandated by FERC as a regional transmission organization | not applicable | 2026-03-16 | S109, S112 |
 | Electric Reliability Council of Texas, Inc. (ERCOT) | | Nonprofit | Grid operator | Studies and approves the connection of generation and large loads to the grid it runs in Texas, under the oversight of the Public Utility Commission of Texas; a membership-based 501(c)(4) nonprofit corporation | not applicable | 2026-12-10 | S10, S105, S113 |
-| California Independent System Operator Corporation (CAISO) | | Not stated | Grid operator | Runs generator interconnection for its region, with GridUnity's software in use, a GridUnity case study of November 2024 says | not applicable | 2026-06-18 | S103, S115 |
+| California Independent System Operator Corporation (CAISO) | | Nonprofit | Grid operator | Runs generator interconnection for its region, with GridUnity's software in use, a GridUnity case study of November 2024 says; a nonprofit public benefit corporation, its 2025 financial statements say | not applicable | 2026-06-18 | S103, S115, S123 |
 | Tapestry | | Subsidiary | Interconnection study software | X's moonshot for the electric grid (X is a division of Google LLC); its HyperQ tool helps PJM review applications to Cycle 1 | not applicable | 2026-11-11 | S114, S22, S107 |
 | GridUnity | | Not stated | Interconnection software | Software that streamlines interconnection; ISO New England selected it in December 2025 and Southwest Power Pool in February 2024 for interconnection work | not disclosed | 2025-12-11 | S115 |
 | Pearl Street Technologies | | Subsidiary | Interconnection study software | Part of Enverus since March 2025; its SUGAR power flow engine and Interconnect product automate parts of interconnection studies for grid operators, utilities and developers | not applicable | 2025-03-13 | S116, S117 |
@@ -156,3 +156,4 @@ The last twelve months:
 - S120 (web, read 15 December 2026): Nira https://www.niraenergy.com/news
 - S121 (web, read 15 December 2026): Queued Up: 2026 Edition, Characteristics of Power Plants Seeking Transmission Interconnection As of the End of 2025 https://eta-publications.lbl.gov/publications/queued-2026-edition-characteristics
 - S122 (web, read 15 December 2026): Electric Power Engineers and SPP Collaborate on First Release of FAST to Advance Transmission Planning at Scale https://www.spp.org/news-list/electric-power-engineers-and-spp-collaborate-on-first-release-of-fast-to-advance-transmission-planning-at-scale/
+- S123 (web, read 15 December 2026): California Independent System Operator Corporation Financial Statements December 31, 2025 and 2024 https://www.caiso.com/documents/audited-financial-report-2025.pdf
