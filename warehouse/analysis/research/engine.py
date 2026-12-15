@@ -187,8 +187,10 @@ def pick(question):
         return None, ("period", [best.ASKS, period[0]])
     # chain 840 (D2): "since 2020" or "over the last five years" asks for a span to now; an answer that reads one year,
     # one month or one day would answer it with the first year alone ("Flex Alerts since 2020" was given 2020's)
+    # session 23086: "over the last five whole years" is a span as "over the last five years" is (it was given one year's figure)
     span = re.search(r"\bsince (?:the (?:start|beginning|end) of )?(?:(?:19|20)\d\d|january|february|march|april|may|june|july|august|september|october|"
-                     r"november|december)\b|\b(?:in|over|during) the (?:last|past) (?:\d+|two|three|four|five|six|seven|eight|nine|ten) years?\b", w)
+                     r"november|december)\b|\b(?:in|over|during) the (?:last|past) (?:\d+|two|three|four|five|six|seven|eight|nine|ten) "
+                     r"(?:whole |full |calendar )?years?\b", w)
     if span and not getattr(best, "SPANS", False):
         return None, ("period", [best.ASKS, span.group(0).strip()])
     # chain 840 (window 2's row BW58): a condition put on a card's own question (a part left out, some days or hours, prices
