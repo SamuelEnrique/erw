@@ -991,3 +991,46 @@ class AmountsInMillions(unittest.TestCase):
     def test_the_assembly_calls_it(self):
         src = open(os.path.join(ROOT, "warehouse", "thesis", "run.py"), encoding="utf-8").read()
         self.assertIn("rounds[:] = amounts_in_millions(rounds, log)", src)
+
+
+class SinceFirstYear(unittest.TestCase):
+    """Chain 930 (C91): a rank said "since" the first year of a series drawn whole is said against its span."""
+    S = {"freq": "P1Y", "cut": False, "points": [[f"{y}-01-01", v] for y, v in zip(range(2004, 2026), range(22))]}
+
+    def test_the_first_year_is_said_as_a_span(self):
+        got = R.since_first_year("It was 21 months in 2025, the highest since 2004.", self.S, lambda *_: None, "t")
+        self.assertEqual(got, "It was 21 months in 2025, the highest of any year from 2004 to 2025.")
+
+    def test_a_month_name_keeps_its_month(self):
+        s = dict(self.S, freq="P1M", points=[[f"{y}-11-01", v] for y, v in zip(range(2017, 2026), range(9))])
+        got = R.since_first_year("November 2025 was the lowest November since 2017.", s, lambda *_: None, "t")
+        self.assertEqual(got, "November 2025 was the lowest November from 2017 to 2025.")
+
+    def test_a_later_year_or_a_cut_series_stays(self):
+        text = "It was the highest since 2010."
+        self.assertEqual(R.since_first_year(text, self.S, lambda *_: None, "t"), text)
+        self.assertEqual(R.since_first_year("the highest since 2004", dict(self.S, cut=True), lambda *_: None, "t"), "the highest since 2004")
+
+
+class AmountFromTitle(unittest.TestCase):
+    """Chain 930 (C95): a Capital row with no amount takes the one USD amount a cited page's title gives for its company."""
+
+    class Run:
+        def __init__(self, sources):
+            self.sources = {s["id"]: s for s in sources}
+
+    def test_the_title_s_amount_is_taken(self):
+        r = self.Run([{"id": "S103", "title": "Delfin Announces $5 Billion Final Investment Decision on Delfin FLNG 1"}])
+        got = R.amount_from_title(r, {"company": "Delfin Midstream", "amount": "not disclosed", "currency": "", "sources": ["S103"]}, lambda *_: None)
+        self.assertEqual((got["amount"], got["currency"]), ("5 billion", "USD"))
+
+    def test_two_amounts_or_another_company_leave_it(self):
+        r = self.Run([{"id": "S1", "title": "Delfin raises $300 million and signs $5 billion agreement"},
+                      {"id": "S2", "title": "Glenfarne closes $500 million"}])
+        x = {"company": "Delfin Midstream", "amount": "not disclosed", "currency": "", "sources": ["S1"]}
+        self.assertEqual(R.amount_from_title(r, x, lambda *_: None), x)
+        y = {"company": "Delfin Midstream", "amount": "not disclosed", "currency": "", "sources": ["S2"]}
+        self.assertEqual(R.amount_from_title(r, y, lambda *_: None), y)
+        z = {"company": "Delfin Midstream", "amount": "200 million", "currency": "USD", "sources": ["S1"]}
+        self.assertEqual(R.amount_from_title(r, z, lambda *_: None), z)
+

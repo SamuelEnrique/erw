@@ -3382,6 +3382,35 @@ def window_edge(text, s, log, where):
     return " ".join(out) if added else text
 
 
+_SINCE_RANK = re.compile(r"\b((?:second |third )?(?:highest|lowest|largest|smallest|most|fewest))"
+                         r"( (?:January|February|March|April|May|June|July|August|September|October|November|December))?"
+                         r" since (\d{4})\b")
+
+
+def since_first_year(text, s, log, where):
+    """Chain 930 (C91, both readers of time to connect try 5 of chain 930: "the highest since 2004" of a series whose first
+    year is 2004, read as if 2004 stood higher): a rank said "since" the first year of a series drawn whole is said
+    against the span, from the first year to the last."""
+    pts = [p for p in s.get("points") or [] if p[1] is not None]
+    if not pts or s.get("cut"):
+        return text
+    first, last = str(pts[0][0])[:4], str(pts[-1][0])[:4]
+    if not (first.isdigit() and last.isdigit()) or first == last:
+        return text
+    monthly = str(s.get("freq", "")).lower() in ("p1m", "monthly", "m")
+
+    def again(m):
+        if m.group(3) != first:
+            return m.group(0)
+        if m.group(2):      # "the lowest November since 2017"
+            return f"{m.group(1)}{m.group(2)} from {first} to {last}"
+        return f"{m.group(1)} of any {'month' if monthly else 'year'} from {first} to {last}"
+    out = _SINCE_RANK.sub(again, text)
+    if out != text:
+        log(f"    {where}: a rank said since {first}, the first year the series holds, is said from {first} to {last}")
+    return out
+
+
 def title_direction(title, s, log=None, where=""):
     """Chain 825 (session 15201; the verdicts of rounds 5 and 6 flagged titles that say rising over figures that fell, and
     run b8277f's "ticks up" stood over a series read again at 94 and 94): a drawn trend's title that says its subject
@@ -3690,6 +3719,33 @@ def row_already_listed(row, changed):
                 rf"(?<![\d.,]){re.escape(fig.group(0))}(?![\d,]|\.\d)", x["text"]["text"] or ""):
             return True
     return False
+
+
+_TITLE_AMOUNT = re.compile(r"(?:US\$|\$|USD ?)(\d[\d,]*(?:\.\d+)?) ?(billion|million|bn|mn)\b", re.I)
+
+
+def amount_from_title(r, x, log):
+    """Chain 930 (C95, both readers of LNG try 5 of chain 930: Delfin's amount "not disclosed" while the cited release is
+    titled "$5 Billion Final Investment Decision"): a Capital row with no amount takes the one amount in US dollars that the
+    title of a cited page naming its company gives; with none, or two different amounts, the row stays as written."""
+    if re.search(r"\d", str(x.get("amount") or "")):
+        return x
+    head = next((w for w in re.findall(r"[A-Za-z][A-Za-z0-9-]{3,}", x.get("company") or "") if w.lower() not in _GENERAL_WORDS), "")
+    if not head:
+        return x
+    found = {}
+    for src in r.sources.values():
+        title = str(src.get("title") or "")
+        if src.get("id") not in (x.get("sources") or []) or not re.search(rf"\b{re.escape(head)}\b", title, re.I):
+            continue
+        for m in _TITLE_AMOUNT.finditer(title):
+            unit = "billion" if m.group(2).lower() in ("billion", "bn") else "million"
+            found.setdefault((m.group(1).replace(",", ""), unit), src.get("id"))
+    if len(found) != 1:
+        return x
+    (n, unit), sid = next(iter(found.items()))
+    log(f"    capital {x.get('company')}: no amount written, while the title of {sid} gives USD {n} {unit}; the row takes it")
+    return dict(x, amount=f"{n} {unit}", currency="USD")
 
 
 def capital_of_the_year(rounds, players, today, log):
@@ -4326,6 +4382,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             said = count_changes(said, s, log, f"trend {n} fact")
             said = relative_span(said, s, log, f"trend {n} fact")
             said = long_span_lead(said, s, log, f"trend {n} fact")
+            said = since_first_year(said, s, log, f"trend {n} fact")      # chain 930 (C91)
             said = window_edge(said, s, log, f"trend {n} fact")
         if s and said:
             said = f"{said} {other_figure(r, s, ids, log, f'trend {n} fact')}".strip()
@@ -4463,6 +4520,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
         if not ids:
             continue
         x = dict(x, sources=ids)
+        x = amount_from_title(r, x, log)      # chain 930 (C95)
         asked_amount, asked_payer = str(x.get("amount") or ""), str(x.get("investors") or "")
         date, investors = tb.capital_checked(r, x, log)
         investors = no_remark_parts(investors)
