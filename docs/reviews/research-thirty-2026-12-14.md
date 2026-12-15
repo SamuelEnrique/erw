@@ -435,7 +435,27 @@ Written and committed before any was asked (`warehouse/analysis/research/thirty_
   - Still refused by name: a load's tons in SPP in 2025 (the rate is held in 7,679 of 8,760 hours, under the 95 percent floor), and Texas's battery MW in 2022 (EIA-860M's latest month only is held; the MW operating in a past year is not).
   - What this count cannot say: whether the mends hold for questions not yet seen. The near neighbours of the earlier thirties found that they often do not; a set written after these mends and asked once is the test.
 
-**Four sets with nothing built for them at first asking, the branch:** the third thirty 17 of 24 as asked; the fifth 12 of 20; the sixth 9 of 22; the seventh 10 of 24. Main: 13, 3, 5 and 2. The sets are not alike in difficulty, so the four are not a trend.
+## An eighth thirty, written after the seventh's mends (04:39 UTC, 15 December)
+
+Written and committed before any was asked (`warehouse/analysis/research/thirty_h_c910.json` on `wip/c910-research`; `5dbcd518d`), to test whether the mends of sessions 23055 to 23066 hold for questions not seen. Checked by word overlap against the 300 earlier questions (seven drafts at 0.65 or more replaced) and against the mends' own trial questions (ten near, named in the file; `docs/state/c910/thirty_h/`). Asked once, 04:39 UTC, no model, on main's engine (`origin/main` at `0c0a2aa62`, which holds rows C910-1 to C910-21, extracted to a temporary folder; `docs/state/c910/thirty_h_main.txt`) and on the landing branch (`1c254978a`; `docs/state/c910/thirty_h_land_first.txt`).
+
+| Of the 24 it need not refuse, at first asking | Main's engine | The landing branch |
+|---|---:|---:|
+| Answered, the question asked | 9 | 13 |
+| Answered with another question's answer, or with a condition dropped | 3 | 3 |
+| Refused by name | 5 | 4 |
+| Taken by no written answer | 7 | 4 |
+| Of the 6 it must refuse: refused by name | 6 | 6 |
+
+- **Two of the branch's three wrong answers are new with the mends; main was the more honest on them.** "How much solar did CAISO curtail in the first quarter of 2025, against the first quarter of 2024?" was given the two whole years (3,482,323 and 3,192,600 MWh): main refused it by name ("more than one year"), and session 23059's year sides took it. "In how many months of 2025 did a 2-hour battery in ERCOT earn less than USD 5,000 per MW?" was given the year's total (USD 64,410): main left it with no answer, and session 23063's answer took it.
+- **The third, on both:** "When CAISO curtailed wind or solar in 2024, how clean was the grid in those hours compared with the rest of the year?" was given the year's curtailment (3,423,377 MWh), not the grid's CO2 rate in those hours. The answer that reads it (`curtailment_hours_price_co2`) did not take "clean".
+- **Main's other two:** SPP's days over 50,000 MWh of wind in 2024 given the year's total; the window from 9 a.m. to 5 p.m. against every hour given the window alone. The branch answers both as asked (117 of 366 days; USD 21.16 against 35.22 per MWh).
+- **The branch's thirteen as asked:** SPP's withdrawn wind (906 projects, 178.9 GW); SPP's days over 50,000 MWh; a 4-hour battery in CAISO in 2024 (USD 116,010 per MW); ERCOT West, real-time against day-ahead in 2024 (USD 27.45 against 28.94); SP15's negative hours in 2024 (1,169 of 8,784); Henry Hub in 2025 (USD 3.52 per MMBtu); the ancillary share of a 2-hour battery in ERCOT in 2024 (64.7 percent); a flat 400 MW load in ERCOT in 2023 at both rates (1,163,502 and 1,925,914 t); a flat 100 MW load in CAISO in 2023 at the marginal rate (375,626 t); the 9-to-5 window in CAISO; Virginia's commercial rate (11.50 cents per kWh, September 2026); CAISO's stated large-load waits (3, none measured); batteries that began operating in the US in 2025 (16,377 MW still operating).
+- **The branch's four refused by name.** Rightly: Arizona's solar wait (under 10 projects in the regions read); states' battery MW at the end of 2025 (EIA-860M's latest month only). Where the tables hold it: CAISO's active queue, solar and storage side by side ("more than one fuel"); CAISO's solar curtailment between 10 a.m. and 2 p.m. in 2024, refused with a reason that does not fit ("names an hour of the day").
+- **The four with no answer, on the branch:** Texas counties by battery MW added in 2025; the hour CAISO's grid was cleanest on average in 2025; how much dirtier ERCOT's grid was at 7 p.m. than at noon; ERCOT's demand growth from 2023 to 2025.
+- **Nothing is mended in this count.** The two answers the mends made worse are mended first.
+
+**Five sets with nothing built for them at first asking, the branch:** the third thirty 17 of 24 as asked; the fifth 12 of 20; the sixth 9 of 22; the seventh 10 of 24; the eighth 13 of 24. Main: 13, 3, 5, 2 and 9 (the eighth on `0c0a2aa62`, which holds rows C910-1 to C910-21; the others on older mains). The sets are not alike in difficulty, so the five are not a trend.
 
 ## Decisions made without you, each undone by leaving its commit off
 
