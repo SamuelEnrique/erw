@@ -149,7 +149,7 @@ def west_texas():
     pct = (cum["west_2026"][-1] / cum["west_2025"][-1] - 1) * 100
     check("west: +70%", round(pct), round(f["west_pct"]))
     src = ("Source: ERCOT, real-time settlement point prices, via ERW (ercot_hub_prices_daily). Hours each day when the real-time price at the hub "
-           "was below zero, counted 1 January to 13 December of each year. Hub average: ERCOT's average of its four trading hubs.")
+           "was below zero, counted 1 January to 13 December of each year. Average: ERCOT's hub average, of its four trading hubs.")
     lab = lambda d: f"{int(d[8:10])} {MON[int(d[5:7]) - 1]}"
     put({"id": "west_run", "kind": "run",
          "title": f"West Texas power cost less than nothing for {cum['west_2026'][-1]:,.0f} hours this year, {pct:.0f}% more than in 2025",
@@ -162,16 +162,16 @@ def west_texas():
          "ticker": {"prefix": "", "decimals": 0, "suffix": "", "series": 0, "words": "hours of real-time power below zero\nat ERCOT's West hub, by"},
          "shapes": {"ig": dict(REELS["ig"], titleLines=4)},
          "facts": {"question": "q64"}})
-    rows_ = [{"label": "Hub average 2025", "value": cum["hubavg_2025"][-1], "display": f"{cum['hubavg_2025'][-1]:,.0f}", "tone": "mark", "tick": True, "name": "hub average, 2025"},
-             {"label": "Hub average 2026", "value": cum["hubavg_2026"][-1], "display": f"{cum['hubavg_2026'][-1]:,.0f}", "tone": "ink", "tick": True, "name": "hub average, 2026"},
+    rows_ = [{"label": "Average 2025", "value": cum["hubavg_2025"][-1], "display": f"{cum['hubavg_2025'][-1]:,.0f}", "tone": "mark", "tick": True, "name": "hub average, 2025"},
+             {"label": "Average 2026", "value": cum["hubavg_2026"][-1], "display": f"{cum['hubavg_2026'][-1]:,.0f}", "tone": "ink", "tick": True, "name": "hub average, 2026"},
              {"label": "West 2025", "value": cum["west_2025"][-1], "display": f"{cum['west_2025'][-1]:,.0f}", "tone": "mark", "tick": True, "name": "West hub, 2025"},
              {"label": "West 2026", "value": cum["west_2026"][-1], "display": f"{cum['west_2026'][-1]:,.0f}", "tone": "cardinal", "tick": True, "name": "West hub, 2026"}]
     put({"id": "west_bars", "kind": "bars",
          "title": f"Below-zero hours rose {pct:.0f}% at ERCOT's West Texas hub this year and fell across the hub average",
-         "titleLines": 3, "source": src, "rows": rows_, "yMax": 1150,
+         "titleLines": 3, "source": src, "rows": rows_, "yMax": 1090,
          "yTicks": [{"v": 0, "label": "0"}, {"v": 500, "label": "500"}, {"v": 1000, "label": "1,000"}],
          "ticker": {"prefix": "", "decimals": 0, "suffix": "", "series": 0, "words": "hours of real-time power below zero,\n1 January to 13 December,"},
-         "shapes": {"ig": dict(REELS["ig"], titleLines=3, tickerIn=True)},
+         "tickerIn": True, "shapes": {"ig": dict(REELS["ig"], titleLines=4, tickerIn=True), "x": {"scale": 1.08}},
          "facts": {"question": "q64"}})
 
 
