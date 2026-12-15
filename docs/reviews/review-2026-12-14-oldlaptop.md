@@ -4,9 +4,16 @@ For Samuel. Short bullets. Kept current; the state now is first, then each part 
 
 **Nothing landed. Nothing was sent. No model API was called: USD 0. Everything is on branches** (`wip/c910-notes`, `wip/c910-research`, `wip/c910-research-land`, `wip/c910-extraction`). No page a visitor sees changed and no table was written.
 
-## Since 10:26 UTC 15 December (02:26 PST): the third sitting, newest first (last line written 21:57 UTC)
+## Since 10:26 UTC 15 December (02:26 PST): the third sitting, newest first (last line written 23:18 UTC)
 
 Started on your word of 02:15 PST. Still nothing landed by this window, nothing sent, USD 0.
+
+- **The fifteenth thirty asked again: 23 of 24 as asked, 0 wrong, 6 of 6 refusals by name** (23:18 UTC, research branch at `24a5c0fc2`, no model). At its first asking: 9 as asked, 2 wrong, 2 partial, 6 held but refused, 4 with no answer, 3 refusals by name.
+  - New answers: the share of a grid's wind or solar curtailed (CAISO's solar, March to May 2025, 11.1%); coal EIA-860M lists as planned to retire in 2026 (4,119 MW in 4 states); state rankings of retail price (New Mexico lowest for industrial, 5.85 cents).
+  - Mended: a load "drawing only" at night, at ERCOT North's real-time price (USD 8.55 million, 94,762 t); entry-year cohorts of the queue; two hubs' gap; a part of a year for Treasury yields; tons as a unit of CO2.
+  - Refusals now say why: picking acquisition targets or the strongest teams is a judgment; how long one connection will take is a forecast (the stated waits named).
+  - The one left: a battery's earnings from arbitrage alone, refused by name as not modeled.
+  - For your eye: qf01's card gives day-ahead first and the real-time cost asked second.
 
 - **A fifteenth thirty, written then asked once: 9 of 24 as asked** (21:57 UTC, research branch, no model). Same six voices; none repeats an earlier question.
   - 2 wrong: "five states" was given three; "hours SP15's real time settled above day-ahead" was given the year's means.
