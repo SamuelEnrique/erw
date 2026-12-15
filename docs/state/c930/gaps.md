@@ -169,6 +169,7 @@ Pages that refused: FHWA's own pages (highways.dot.gov) answered 403 or timed ou
 - Berkeley Lab's yearly count of withdrawn requests as it publishes it: the ERW's sum by withdrawal date drops requests with no date (429,419 MW in 2025 against Berkeley Lab's "more than 750 GW"), so the queue niche has no fair series of the year's withdrawals (queue try 3, both readers).
 - EPA's D3 RIN price (RIN Trades and Price Information): not held; and D3 RINs by fuel (renewable CNG/LNG apart from cellulosic ethanol): the monthly table holds D codes only (RNG try 2, both readers).
 - EIA's densified biomass report runs to September 2026; the ERW table stops at May 2026, retrieved 21 October (pellets try 2's writer; reader b: the newer month reverses trend 1's direction). The table takes no tonnage ("EIA's tonnages are not taken"): export tons by month, the niche's own measure, is not held, so its second chart counts every pellet plant, heating mills included (pellets try 2, reader b).
+- WEIM's and EDAM's avoided curtailment by quarter (CAISO's quarterly benefits reports): the readers of curtailment try 1 asked for a measured outlet beside the curtailment chart, and no ERW table holds it (curtailment try 2's writer quoted the Q2 and Q3 2026 reports).
 - A company's status and parent (a status table): every Way 1 report wrote most companies "Not stated" (curtailment and time to connect try 1, four readers).
 
 ## 06 Time to connect new power plants to the grid, try 2 (store `runs/c905/events/events_time-to-connect-*.json`; Way 2, read 15 December 2026)
@@ -206,3 +207,17 @@ Pages that refused: FHWA's own pages (highways.dot.gov) answered 403 or timed ou
 | Owners of Cove Point (BHE GT&S, 75%), Cameron LNG's five partners, Golden Pass's 70/30, Freeport's owners (JERA, Freeport LNG Investment, Osaka Gas, as DOE Order 4961 of March 2023 states) | bhegts.com; cameronlng.com/about; eia.gov todayinenergy 67564; energy.gov ord4961.pdf | company rows | C29 now asks for every operating asset's owner; the store held no page naming them |
 | EIA's list of each terminal's company and in-service dates | https://www.eia.gov/naturalgas/U.S.liquefactioncapacity.xlsx | company rows, scope | not a page the events stage reads |
 | Sabine Pass's term loan: SMBC administrative agent, Societe Generale trustee, MUFG coordinating lead arranger; lenders not named | https://www.sec.gov/Archives/edgar/data/1383650/000119312526482174/d175087d8k.htm | Capital row | the store's event cites a Yahoo copy |
+
+## 03 Public EV fast charging in the US, try 4 (Way 2, read 15 December 2026)
+
+| Fact | Page | Used in | Why the store lacked it |
+|---|---|---|---|
+| AFDC's 82,021 DC fast ports, data of 15 December 2026 | https://afdc.energy.gov/stations/states | trend 1 Fact | the ERW table is yearly, to the end of 2025 |
+| 30C's end for property placed in service after 30 June 2026 (Public Law 119-21) | irs.gov (credit page and the FAQs on Public Law 119-21) | Policy, timeline, open question | no events store; try 3 missed it (C34 now asks for what ended) |
+| The NEVI judgment of 23 January 2026; Public Law 119-75's transfers of NEVI funds; CRS R48996 | courtlistener.com RECAP copy; govinfo.gov PLAW-119publ75; everycrsreport.com | Policy, timeline, risk | FHWA and the Joint Office give no December status; congress.gov 403 |
+| EVgo: LS Power's proposal (USD 2.00, 62% premium to the 30-day VWAP), the special committee, the third quarter, the DOE guarantee of up to USD 1.248 billion, the SMBC term loan | sec.gov EVgo filings (CIK 1821159) | Capital, timeline, companies | no events store |
+| Electrify America: Volkswagen Group of America's subsidiary; Siemens's USD 450 million (June 2022) and minority seat; the 10-year USD 2 billion commitment through 2026 | Siemens release PDF; utilitydive.com | Capital, company row, risk | its own page names no owner; no status pass |
+| LS Power family and employee-owned; IONNA's eight automaker owners and 180 live sites | lspower.com/about-us; pressroom.toyota.com; ionna.com/news | company rows, timeline | no status pass |
+| Revel's NY Green Bank loan (up to USD 60 million, 27 December 2024); Electric Era's Form D (USD 8,879,990 of USD 15,000,000) | greenbank.ny.gov transaction profile; sec.gov Form D | Capital, companies | no rounds pass; Form D notices are not read by the store |
+| Makers of fast chargers with US plants: Kempower (Durham), BTC Power (Irvine), Alpitronic Americas (Fort Mill, USD 33.94 million, from February 2027) | kempower.com; btcpower.com; sccommerce.com | companies, timeline | no company of the hardware sub-segment in the store |
+| AFDC's 5,689,100 light-duty EVs registered in 2025 | https://afdc.energy.gov/vehicle-registration | trend 2 | the same as the table: checked, not a gap |
