@@ -14,6 +14,12 @@ Energy Research Warehouse (ERW). Sessions 25000 to 25999 (25000 checked free: no
 - 11:11: Part D, six films in two shapes, with thumbnails, all passing `check_post_film --strict` (`6c5b79588`).
 - 11:16: the first-5-seconds test passes for all six films, and two mends were re-rendered (`af3917c03`).
 - 11:20: Part C scoring of all 38 answers and the six findings kept (`906a06e48`).
+- 11:21: the review page and this file with true times (`45f1797d7`).
+- 11:20 to 11:23: the 66 tree-walking test files run on the branch (`OPENBLAS_NUM_THREADS=1`): 937 pass, 32 skipped, 5 fail, none in a file this branch changes (`test_session161`'s `/ask` node fixture; `test_session8410_events_regions` two and `test_session8430_supply_regions` two, pages against pinned copies).
+- 11:23: row C920-1 for chain 900 pushed to main (`fa96fae73`, the landing file only, from a sparse worktree `erw-w3-row`). `freeze.py status` 0. Snapshots of the 29 live pages before (11:23:31) and after the deploy's `success` (11:27:54, taken 11:28:01): 0 differences (`runs/snapshots/c920-before`, `c920-after`, `runs/c920/snap_compare.out`). Expected: a docs push changes no page.
+- 11:24: Part E, twenty more questions, committed before any table was opened for them (`00a20e8fe`, `docs/state/c920/questions_20.md`).
+- 11:36: Part E answered: 18 of 20, 2 refused by name (q56, q58); route 2 recounts 80 figures by the csv module, 0 differ (`f9e126fc9`). A lone faulty hour (Public Service Company of Colorado, 13 February 2026) was found and is now left out by a stated rule.
+- 11:40: round Y3 registered (`a666dcd35`), nine readers running.
 
 ## Where things are
 
@@ -26,5 +32,5 @@ Energy Research Warehouse (ERW). Sessions 25000 to 25999 (25000 checked free: no
 
 ## Next
 
-- Twenty more questions, done the same way (Part E): written and committed before any table is opened, answered by two routes, scored, and sent to the panel where they pass the six tests.
-- Add a landing-request row for the documents in `docs/state/landing_request_window1.md` (chain 900 lands it).
+- Round Y3 scored; Part E's kept findings into `candidates.md` and the review page, with stills for those kept (and films only if one outranks the top three).
+- Row C920-1 names head 45f1797d7; a second row will name the head that carries Part E.
