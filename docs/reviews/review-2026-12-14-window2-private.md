@@ -18,6 +18,9 @@ Short bullets, newest first. Times UTC. Model spend: USD 0 (no model API called)
 - **Part E, the third decision: built, tested, ready for chain 900 (row C906-4).** A battery owner's own statements,
   interval by interval, beside its settlement point's and the hub's prices, the services' prices and the grid's two
   carbon rates. Branch `wip/c906-battery-revenue`, which lands after C906-2.
+- **Part C goes on: a contract as a fixed block (row C906-5).** The large-load run now reads `contract_mw`: the
+  block at the contract's price, the energy above it bought and below it sold at the hub's price. Until now
+  the answer said a block was not modeled. Branch `wip/c906-large-block`, which lands after C906-4.
 
 ## Part E: the third decision, a battery owner's own statements (15 December)
 
@@ -180,3 +183,5 @@ Short bullets, newest first. Times UTC. Model spend: USD 0 (no model API called)
    change (the run draws it as the table holds it, and a reader may fail the report for it).
 5. May the battery revenue run land as row C906-4, after C906-2, under the same terms? Default: yes (the same
    package, its shut method note, no page, no visitor change).
+6. May the fixed block land as row C906-5, after C906-4? Default: yes (the large-load run's own figures gain
+   the block; no page, no visitor change).
