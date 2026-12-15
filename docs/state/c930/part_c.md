@@ -3,6 +3,22 @@
 Each item: what was seen (the try and the words), the change under `warehouse/thesis/`, its test. No model call; every
 test runs with no key. Kept current as the tries go.
 
+## For the run on 1 January 2027 (when the key opens)
+
+- Where the changes are: the two research passes (C34, C46, C49, C78) and the status search (C79); call A's instructions
+  (the year's events, the policy sentence, the open questions: C40, C41, C44, C73, C76, C81, C85); call B's (statuses,
+  rounds, capital rows: C14, C15, C18, C27, C29, C33, C43, C54, C60, C65, C67, C70, C71); call C's (titles and Facts:
+  C16, C17, C26, C30, C31, C35, C39, C42, C47, C48, C50, C51, C58, C61, C63, C66, C68, C69, C74, C75, C77, C80, C84);
+  the assembly in code (C45, C52, C53, C55, C56, C59, C62, C64, C72, C83); `fit.py` (C12, C13, C21, C32, C36, C38);
+  `series.py` (C21, C25, C37, C82); `events.py` (C10, C11, C19); `build.py` (C22, C23, C24); the rest in the table below.
+- Before the run: the 30 test files that load `warehouse/thesis/` and tests 78 and 103, with `OPENBLAS_NUM_THREADS=1`
+  and `RESEARCH_GENERAL=off`; then `runs/c930/packet.py` for a niche (no key: a stand-in researcher) to read the writer's
+  four calls word for word before spending on a model.
+- What no change in the tool can give: the warehouse's missing series, by niche, in `gaps.md` ("In short, by niche").
+  Two niches wait for a table before the tool writes them at all (the queue's withdrawn total, C32; pellet export
+  tonnage, C38).
+- The reports of this window were written by agents of a session, never by the tool's writer; none is the tool's output.
+
 | # | Seen | Change | Test |
 |---|---|---|---|
 | C1 | Queue try 1: "Source: CAISO, ERCOT and SPP, via ERW table iso_queue_snapshot_summary" under requests withdrawn from CAISO's queue (entity `iso_queue:caiso`) | `run.py` `series_line`: a publisher named by any part of the entity after the table's prefix is the one named | `tests/test_session22200_agent_writer.py` |
