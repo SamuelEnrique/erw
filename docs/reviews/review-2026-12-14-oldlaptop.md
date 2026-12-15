@@ -4,7 +4,7 @@ For Samuel. Short bullets. Kept current; the state now is first, then each part 
 
 **Nothing landed. Nothing was sent. No model API was called: USD 0. Everything is on branches** (`wip/c910-notes`, `wip/c910-research`, `wip/c910-research-land`, `wip/c910-extraction`). No page a visitor sees changed and no table was written.
 
-## Since 21:10 UTC (13:10 PST): the second sitting, kept current (last line written 03:34 UTC, 15 December)
+## Since 21:10 UTC (13:10 PST): the second sitting, kept current (last line written 03:51 UTC, 15 December)
 
 The window was not running from 17:22 to 21:10 UTC. Still nothing landed, nothing sent, USD 0.
 
@@ -172,6 +172,12 @@ The window was not running from 17:22 to 21:10 UTC. Still nothing landed, nothin
   - Another year gets 2023's rate for the hour's month and hour of day; the card says so.
   - Refused by name: CAISO's curtailed hours in 2023 (prices held for half the year), a battery in 2023, a count of hours at the marginal rate, SPP.
   - Row C910-30 (files only).
+- **A battery's revenue in one calendar year** (03:46 UTC, `707c20b94`; a new answer; the seventh thirty's ib01 and ib02, refused before).
+  - "What did a 4-hour battery in ERCOT earn per MW in 2025?" Now: USD 87,440 (57,389 from energy, 30,051 from ancillary services). Modeled, perfect foresight, at the hub average.
+  - "How much did a 2-hour battery's revenue fall from 2023 to 2025?" Now: USD 451,462 in 2023 against 64,410 in 2025. Most of 2023's was ancillary services (364,753).
+  - A year with a month not fully modeled is refused by name (CAISO 2025: April short by 3 days).
+  - Four older tests pinned the old refusal; updated with notes. The sixty's i02, expected answered, is answered now.
+  - Landing branch `87e136632`: 788 passed, none failed. Row C910-31.
 - **A sixth thirty, with nothing built for it (23:18 UTC): tonight's second fair count.** 8 are to be refused, 22 are not.
   - **Main's engine: 5 of 22 as asked. 3 of its 8 answers were to another question.**
   - **The branch: 9 of 22 as asked. 1 of its 10 answers dropped a condition** (the hours CAISO curtailed "while the grid was dirtier than 200 kg": it gave every hour). Now refused by name. It refused 6 of the 8 by name.
