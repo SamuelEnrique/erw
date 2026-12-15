@@ -7,6 +7,29 @@ events stage (or the store a niche lacks) should hold before the next run; it is
 Columns: the fact; the page that gives it (address); the day read; where the report used it; why the store lacked it
 (no event of it, a passage cut short, a page read but not made an event, no store at all).
 
+## In short, by niche (kept current; the tables below give each fact with its page)
+
+Across the niches, five kinds of fact were fetched in every try, because the material a run builds does not hold them:
+- the status and owners of each company, read from its own pages, its owner's release or an SEC filing;
+- the year's rounds and financings, read from the companies' own releases and SEC filings (Form D, 8-K, 10-Q);
+- each law, rule or order of the year read whole, with every section that bears on the niche;
+- the latest value a publisher gives after the ERW series' last one (a running count to the day, a quarter, a month);
+- the year's main event abroad when it moves the US market.
+
+Only three niches have an events store (chain 905's: 01, 06, 07); the other six have none.
+
+| Niche | Store | What its tries had to fetch, in short | Warehouse gaps (outside warehouse/thesis/) |
+|---|---|---|---|
+| 01 LNG export terminals | yes | DOE's export orders of the year; the final investment decisions with their project cost, lenders and offtakers; each terminal's owners; first cargoes and commercial operation; the strikes on Qatar's trains (March 2026) and the EU's ban on Russian LNG | none named |
+| 02 Projects that leave the queue | none | Berkeley Lab's 2026 edition read whole; Order No. 2023 and the D.C. Circuit's ruling; CAISO's cluster rules; ERCOT's counts; the credit deadline; the startups' rounds and owners | a queue table by withdrawal (C32: the tool waits for one) |
+| 03 Public EV fast charging | none | AFDC's running port count; NEVI and CFI from the CRS reports, Public Law 119-75 and the court's judgment; the end of 30C; EVgo's filings and LS Power's offer; Voltera and Revel's merger; the owners of Electrify America and IONNA | none named |
+| 04 RNG for transport | none | EPA's rule of 1 April 2026 read whole; 45Z notices; the LCFS; the companies' financings and covenants | the D3 RIN price (EPA shows it only as a chart); D3 volumes by fuel |
+| 05 Geothermal power | none | Ormat's year; the startups' rounds and credit facilities (Fervo, Sage, Zanskar, Mazama, Quaise); Constellation's purchase of Calpine; DOE's EGS awards; BLM's lease sales and exclusion | eia_capacity_factors_monthly stops at 2025-12 while EIA's Electric Power Monthly runs to September 2026 |
+| 06 Time to connect | yes | the law of 3 December 2026 with its sections; FERC's six show-cause orders; PJM's, MISO's, SPP's and ERCOT's processes of the year; Berkeley Lab's 2026 edition; statuses of the operators and software companies | none named |
+| 07 Curtailment, California | yes | WEIM's and EDAM's quarterly benefits; EDAM's joiners and Markets+'s signers; the regional organization's framework; Arevon's financings; H.R. 2347's transmission sections | iso_curtailment_monthly's header does not date CAISO's change of source on 1 January 2026 |
+| 08 Wood pellets for export | none | EIA's densified biomass report of 14 December 2026; Enviva's exit and owners; Drax's plants and contracts; the EU and UK biomass rules | (the tool refuses the niche, C38) |
+| 09 Uranium and enrichment | none | EIA's whole purchases and Russia's part; the quarterly output; Cameco's price indicators; Centrus's year from its 10-Q; DOE's task orders; NRC's GLE licence; Urenco's LEU+; the miners' starts; the import law's waivers | no table of all uranium and enrichment bought beside the foreign-origin parts; no price after 2025 |
+
 ## 02 Projects that leave the interconnection queue (no events store; everything below was fetched, Way 2, try 2, read 15 December 2026)
 
 | Fact | Page | Used in | Why the store lacked it |
@@ -261,3 +284,129 @@ Pages that refused: FHWA's own pages (highways.dot.gov) answered 403 or timed ou
 | Sage Geosystems' ARPA-E selection (3 December 2026): its own page links only to Business Wire, which refuses requests; an aggregator's copy was dropped | sagegeosystems.com | companies, timeline | no primary page with the detail |
 
 One slip of the writer, recorded: atlantica.com asks for 10 seconds between requests, and two of its pages were fetched back to back once.
+
+## Warehouse gaps the readers exposed (geothermal try 3)
+
+| Table | What it lacks | What a reader asked for |
+|---|---|---|
+| eia_capacity_factors_monthly | Built from the Electric Power Annual's tables 4.8.A and 4.8.B, it runs from 2023-01 to 2025-12 (retrieved 23 October 2026), while the Electric Power Monthly gave months of 2026 to September by 24 November 2026 | Both readers of geothermal try 3: a title on September 2026 above a chart ending December 2025; reader a: "EIA's table has 2026 data through September, so the chart could have carried it" |
+| eia_capacity_factors_annual | Its geothermal capacity factor stops at 2025 and starts at 2015; reader b read 76.0% in 2018 against 65.9% in 2025 as the fleet's longer change | Reader b of geothermal try 3 |
+
+## 06 Time to connect new power plants to the grid, try 3 (events store of chain 905; Way 2, read 15 December 2026)
+
+| Fact | Page | Used in | Why the store lacked it |
+|---|---|---|---|
+| The law of 3 December 2026: sections 2106, 2109, 2110 and 2111, the 18-month deadline, operators' mid-November filings | https://www.ashurstperkinscoie.com/en/insights/what-baaja-means-for-pending-rto-iso-large-load-filings/ | Policy, timeline, risk 1, open questions | the store held a page giving section 2110 alone |
+| FERC's six show-cause orders of 18 June 2026 (EL26-67 to EL26-72), what they ask, and the CAISO order's generation path and its order of 14 January 2026 | ferc.gov/sites/default/files/2026-06/ (the presentation and each order's PDF) | Policy, timeline, terms, CAISO row | the store held the PJM order alone |
+| ERCOT's Batch Zero: the PUCT's approval of 18 June 2026, the pause of 3 August 2026 after the governor's letter, its reach, the study date of 9 April 2027, the verification report of 10 December 2026 | ercot.com documents of June, September and December 2026 | terms, timeline, risk 2, ERCOT row | the store held the pause without its cause |
+| PJM's first reformed cycle: its window closed 27 April 2026; accepted projects announced 3 August 2026 (dates only; no PJM figure is written) | pjm.com newsroom releases of 29 April and 3 August 2026 | terms, timeline, stage | no event of the store |
+| SPP's planning process approved 13 March 2026; SPP and Electric Power Engineers' FAST (21 October 2026) | spp.org news | Policy, timeline, SPP and EPE rows | no event of the store |
+| Statuses: PJM a limited liability nonstock company (its 2025 financial report); MISO a nonprofit (Wikipedia, as misoenergy.org is paused and ProPublica and FERC refused); SPP and ERCOT nonprofits (their pages); Tapestry X's, X a division of Google LLC; Pearl Street part of Enverus since 13 March 2025 | the operators' and companies' pages | companies, Capital | no status pass in the store |
+| ThinkLabs AI's Series A (USD 28 million, 31 March 2026, led by Energy Impact Partners) | venturebeat.com | Capital, ThinkLabs row | no rounds pass |
+| Berkeley Lab's 2026 edition: about 8,200 active projects, 549 GW holding agreements, 13% reached operation and 75% withdrawn, the active queue down 10% | https://eta-publications.lbl.gov/publications/queued-2026-edition-characteristics | definition, terms, trends 2 and 3, stage, risk 3 | emp.lbl.gov refuses requests; the same files at eta-publications |
+
+## 07 Curtailed wind and solar power and where the surplus goes, try 3 (events store of chain 905; Way 2, read 15 December 2026)
+
+| Fact | Page | Used in | Why the store lacked it |
+|---|---|---|---|
+| Markets+ signers named as SPP names them, its launch in October 2027 and 1 October 2028 for two later entities | https://spp.org/news-list/more-pacific-northwest-entities-commit-to-join-marketsplus/ | twelve months, risk 1, scope | the store's line named two Pacific Northwest entities |
+| WEIM's avoided curtailment in the second quarter of 2026 (197,404 MWh, against 112,712 a year before), its participants, EDAM's transfers of May and June | https://www.westernenergymarkets.com/documents/western-energy-markets-quarterly-benefits-report-q2-2026.pdf | timing, terms, risk 1, open question 1 | no ERW table holds WEIM or EDAM figures (a warehouse gap) |
+| EDAM's transfers of the third quarter of 2026 (CAISO out 351,947 MWh, in 615,060 MWh) and WEIM's avoided 55,204 MWh | https://www.westernenergymarkets.com/documents/western-energy-markets-quarterly-benefits-report-q3-2026.pdf | timing evidence | the same |
+| Portland General Electric's start in EDAM (1 October 2026) and the utilities committed for 2027 and 2028; CAISO's form | https://www.caiso.com/about/news/news-releases/extended-day-ahead-market-expanded-to-include-portland-general-electric | twelve months, risk 1, companies | the store held PGE's future tense |
+| The ROWE and CAISO governance framework and its 2027 timetable | caiso.com news release | twelve months, Policy | no event of the store |
+| H.R. 2347's transmission sections (2101 to 2106, 2109, 2116, 2214), signed 3 December 2026 as Public Law 119-155; its text never names curtailment or California | govinfo.gov BILLS-119hr2347enr and its bill status | twelve months, Policy | congress.gov's robots file disallows Claude's agents |
+| Statuses and tickers: PacifiCorp among Berkshire Hathaway Energy's utilities; PG&E Corporation (NYSE: PCG) and its utility; Portland General Electric (NYSE: POR); Arevon's owner on no page read | sec.gov 10-Ks; investor.pgecorp.com; arevonenergy.com | companies | no status pass in the store |
+| Arevon's Nighthawk financing of 11 March 2026 (USD 482 million debt, USD 169 million preferred equity, USD 268 million tax credit transfer), its start of operation (12 August 2026), Cormorant's start of construction (24 March 2026) | arevonenergy.com releases | Capital, twelve months | no rounds pass |
+| CAISO's definitions of curtailment and its kinds; the CPUC's report on curtailment terms in contracts; what the CEC's 21,112 MW covers | caiso.com; cpuc.ca.gov 2026 Padilla report; the CEC page (S16) | definition, terms, risk 2, twelve months | the store held them in part |
+| Equity rounds of the year for companies tied to surplus midday power: none found | Arevon's release lists; rondo.com/news | Capital lead | no rounds pass |
+
+## 03 Public EV fast charging in the US, try 5 (no events store; Way 2, read 15 December 2026)
+
+| Fact | Page | Used in | Why the store lacked it |
+|---|---|---|---|
+| 82,021 public DC fast ports on 15 December 2026 (the running count against the ERW's yearly series, C47) | https://afdc.energy.gov/stations/states | trend 1 | the ERW table is yearly and ends with 2025 |
+| The CRS reports on NEVI and CFI: USD 4.2 billion proposed for cancellation in the fiscal year 2027 request (3 April 2026), obligations, the paused CFI money, the court's judgment of 23 January 2026, the US-made rule | congress.gov crs_external_products R48996 and R49341 | Risks, Policy, scope | no events store |
+| Public Law 119-75 (3 February 2026); EPA's rescission of the endangerment finding (18 February 2026); FHWA's notice on the US-made share (12 February 2026); the 30C credit's end (30 June 2026) | govinfo.gov; federalregister.gov API; irs.gov | Policy, risks, twelve months | no events store |
+| EVgo's third quarter (throughput per stall 295 to 283 kWh a day), LS Power's offer of USD 2.00 a share, EVgo's DOE-guaranteed loan and bank facility | sec.gov EVgo exhibits | twelve months, Capital, EVgo row | no rounds or filings pass (C34) |
+| Voltera and Revel's combination (26 May 2026; Revel part of Voltera from 30 June 2026; EQT majority, GIP minority) and Voltera's sites | volterapower.com; gorevel.com | twelve months, rows (C46) | no merger pass |
+| Tesla's Supercharger count (worldwide only; tesla.com refused), ChargePoint, Rivian, Walmart (its 100th site, 21 August 2026; Nasdaq: WMT), Electrify America (Volkswagen's commitment ended), IONNA (over 220 locations), bp pulse, Alpitronic (Bolzano parent), BTC Power | sec.gov filings; the companies' pages; utilitydive.com; esgdive.com | companies, timing | no status pass in the store |
+| Equity rounds of the twelve months for public fast-charging companies: none found (IONNA, Voltera, Electric Era, Francis Energy) | the companies' news pages | Capital lead | no rounds pass |
+
+## Warehouse gaps the readers exposed (curtailment try 3)
+
+| Table | What it lacks | What a reader asked for |
+|---|---|---|
+| iso_curtailment_monthly | Its header names both CAISO inputs (`caiso:daily_renewable_report; caiso:production_curtailments`) but not the day it changes from one to the other. The method (docs/methods/curtailment.md) gives that day: the workbooks to 31 December 2025, the Daily Renewable Report from 1 January 2026. The share's output also moves in 2026 to Today's Outlook, which reads 11 to 20 percent above the report for solar. The writer's packet carries the header, not the method, so a 2026 month set against a 2025 month crosses a change of source the Fact does not name (C31 applies only when the notes say so) | Reader a of curtailment try 3: "CAISO's own page says it stopped publishing its curtailment data on 1 June 2025. The report never says which CAISO product feeds the later values" |
+
+## 09 Uranium and enrichment for US reactors, try 3 (no events store; Way 2, read 15 December 2026)
+
+| Fact | Page | Used in | Why the store lacked it |
+|---|---|---|---|
+| All uranium and enrichment bought (55.9 and 46.9 million lb; 15.2 and 12.7 million SWU), the shares of foreign origin; Russia's 3,043 thousand SWU in 2024 and its 26% of 2025 | eia.gov/uranium/marketing summary tables 1a and 2, table 16, the report's page | trends 1 and 3 (C48) | the ERW table holds the foreign-origin parts; the whole and Russia's part were read from EIA's pages |
+| Third-quarter 2026 output (243,673 lb, 78% below the second quarter), eight facilities | eia.gov/uranium/production/quarterly | Timing | no events store; no quarterly table in the ERW |
+| Cameco's long-term and spot indicators (USD 98.50 and 89.78 a lb, 30 November 2026) | cameco.com/invest/markets/uranium-price | trend 2 (C35) | no price after 2025 in the ERW |
+| Centrus: 96 cascades by 2033 (7 December 2026), HALEU contracts with Oklo, Radiant, X-energy and Antares, Westerman bought (about USD 116 million), the USD 500 million offering, DOE's contract of 1 July 2026, the Piketon lease, the Russian decrees (from its 10-Q) | centrusenergy.com news; sec.gov Centrus 10-Q | twelve months, Capital, risks, Policy | no events store |
+| DOE's USD 2.7 billion of task orders (5 January 2026) and GLE's USD 28 million; NRC's licence for GLE Paducah (30 November 2026); Silex's deck (GLE 51/49, offtake with Cameco, Kentucky USD 98.9 million) | energy.gov; gle-us.com; Silex's ASX deck | Capital, twelve months, risks | no events store |
+| General Matter's NRC application (28 September 2026) and its Export-Import Bank letters of interest; Urenco's first LEU+ cylinder (2 November 2026), its shareholders; Orano's Project IKE | generalmatter.com; urenco.com; orano.group | twelve months, rows, Timing | no events store; no status pass |
+| Miners' year: Energy Fuels' White Mesa campaign, enCore's Upper Spring Creek (1 December 2026), Peninsula's Lance incident and restart notice, Ur-Energy, Uranium Energy Corp, Boss Energy's 30% of Alta Mesa; FluxPoint, ConverDyn and Solstice at Metropolis | the companies' own pages and releases; ASX | twelve months, rows | no events store |
+| The Russian import law's caps and waivers to 1 January 2028; three Federal Register notices (Orano's hearing, the in situ recovery proposed rule, Urenco's assessment) | congress.gov PL 118-62; federalregister.gov API | Policy, risks | no events store |
+
+## 04 Renewable natural gas for transport, try 4 (no events store; Way 2, read 15 December 2026)
+
+| Fact | Page | Used in | Why the store lacked it |
+|---|---|---|---|
+| EPA's final rule for 2026 and 2027 read whole: cellulosic 1.36 and 1.43 billion RINs, the 2025 waiver (1.38 to 1.21 billion), biogas most of the cellulosic; renewable electricity removed; the pathway table (Q is D3); waiver credit prices USD 1.61 and 1.91 | epa.gov; govinfo.gov FR 2026-06275; federalregister.gov | trend 1, scope, Policy, risks | no events store |
+| 45Z: Notice 2026-53 (credit years 2025 to 2029, manure rates), the proposed rules (4 February 2026), the 45ZCF-GREET change logs of June and September 2026 | irs.gov n-26-53; energy.gov change logs | terms, risks, twelve months | no events store |
+| CARB's monthly LCFS report: USD 88 in November 2026, USD 60 for 2025 | ww2.arb.ca.gov monthly credit transfer reports | trend 2 (C35) | the ERW's weekly series ends on 9 November 2026 |
+| Montauk: the late-filing notice (10 November 2026), its facility of up to USD 200 million and the default test, its third quarter, realized RIN prices; OPAL's quarter and Fortistar's 83.4%; Clean Energy's and Aemetis's credit sales; WM's eighteenth plant; Republic's joint venture | sec.gov filings and exhibits | Capital, companies, risks, Timing | no rounds or filings pass (C34) |
+| Archaea under bp and its sale process (August 2026); UGI; TotalEnergies' joint venture; CalBioGas Hilmar and CDFA's grant; Sagepoint (Ares); BerQ's bonds; Novilla's USD 45 million | bp.com; ugies.com; totalenergies; cdfa.ca.gov; wastedive.com; americanbiogascouncil.org; qcintel.com | companies, Capital | no status pass |
+| The D3 RIN price: EPA draws it only as a chart (no figure); the cellulosic waiver credit price for 2026 is not on EPA's table | epa.gov RIN trades page | risks (Not known) | a warehouse gap (see 04, try 2): no ERW table holds a D3 price |
+
+## 09 Uranium and enrichment for US reactors, try 3, its mends (read 15 December 2026)
+
+| Fact | Page | Used in | Why the store lacked it |
+|---|---|---|---|
+| Orano SA's shareholders (the French Republic 90.33%, JNFL and MHI 4.83% each), from its 2025 annual activity report (no web page gives them); Orano Federal Services a business unit of Orano USA | cdn.orano.group annual activity report 2025; orano.group federal services page | Orano row | no status pass |
+| Urenco's shareholders (the UK and Dutch governments a third each, Uranit UK, held by E.ON and RWE, a third) | urenco.com/investors/our-governance | Urenco row | no status pass |
+| Solstice Advanced Materials spun off from Honeywell (30 October 2025), Nasdaq: SOLS | solstice.com history page and third-quarter 2026 release | Solstice row | no status pass |
+| General Matter incubated within Founders Fund, investors Founders Fund and IQT; no SEC filer of the name | generalmatter.com news and careers pages; EDGAR | General Matter row | no status pass |
+| FluxPoint Energy's seed round (10 November 2026, no amount or investors) | prnewswire.com release | FluxPoint row, Capital lead | no rounds pass |
+| Kentucky's incentive package for GLE, preliminary approval of up to USD 98.9 million (26 March 2026) | gle-us.com release PDF | Capital | no events store |
+
+## 01 US LNG export terminals, try 4 (store of chain 905; Way 2, read 15 December 2026)
+
+| Fact | Page | Used in | Why the store lacked it |
+|---|---|---|---|
+| SPL Expansion Phase 1's decision (23 November 2026, announced 30 November) and its USD 3.25 billion term loan; Cheniere's third quarter (Midscale Trains 8 and 9 at 58.6%, Stage 3, QatarEnergy agreements); Cheniere's 2037 notes | sec.gov Cheniere 8-Ks and exhibits | twelve months, Capital, rows | the store dates the decision by its announcement; no filings pass |
+| Plaquemines Phase 1 in commercial operation (31 October 2026), Phase 2 mid-2027, CP2 first LNG mid-2027; CP2 Phase 2's USD 8.6 billion financing (USD 20.7 billion in all) as the release gives it, not a project cost; Venture Global LNG's USD 3.0 billion revolver | sec.gov Venture Global exhibits | twelve months, Capital | the store's passage (Bloomberg) called the financing a project's value |
+| Sempra's sale of 45% of Sempra Infrastructure Partners, closed 12 November 2026, with its deferred sums and the owners after; Port Arthur LNG a subsidiary | sec.gov Sempra 8-K and 10-Q | Capital, rows | no filings pass |
+| Rio Grande Trains 1 to 5 under construction, Train 1 first LNG second quarter 2027; its USD 3.5 billion notes and the holding company's USD 1.0 billion term loan | sec.gov NextDecade filings | Timing, Capital | no filings pass |
+| Louisiana LNG 32% complete, first LNG 2029, partners Stonepeak and Williams | sec.gov Woodside exhibit | Timing, rows | no events store passage |
+| EIA's liquefaction capacity workbook, third quarter 2026: trains under construction and their operators and dates | eia.gov liquefaction capacity workbook 2026 Q3 | scope, Timing, rows | the store held the June 2025 edition |
+| EIA on Hormuz: 20% of global LNG supply cut in March 2026; US exports near maximum; Plaquemines at full capacity; Brent and Hormuz on 8 December | eia.gov Today in Energy 68064; STEO | trends 1 and 2 (C33), risk 1 | the store held DOE's order text, not EIA's account |
+| FERC's proposed rule (RM26-2-001, 20 October 2026); CP2's and Rio Grande Train 6's non-FTA applications (notices of 3 August and 26 June 2026) | federalregister.gov | Policy, open questions | no events store passage |
+| Delfin's first vessel in operation in the first half of 2031 (its April 2026 report to DOE), against 2030 in the store's passage | the packet's own page S24, read again | Timing, risks | a passage cut short |
+
+## 05 Geothermal power in the US, try 4 (no events store; Way 2, read 15 December 2026)
+
+| Fact | Page | Used in | Why the store lacked it |
+|---|---|---|---|
+| EIA's Electric Power Monthly: generation January to September 2026 (12,126 against 11,613 thousand MWh); net summer capacity September 2026 (2,713.9 MW, Utah 70.7 to 100.7 MW); capacity factor September 2026 (70.4% against 63.9%) | eia.gov epm tables 1.01.A, 6.02.B, 6.07.B | trends 1 to 3 (C35) | a warehouse gap: the ERW's tables end in 2025 (see the geothermal try 3 row of the warehouse gaps) |
+| DOE's more than USD 99 million for 21 projects (21 September 2026) and the projects named; ARPA-E SUPERHOT (up to USD 30 million, eight projects) | energy.gov; arpa-e.energy.gov | Capital, risks, scope | no events store |
+| Ormat: the offering of 8 December 2026, the 2031 convertible notes, Coso's purchase (USD 340 million and its contingent terms), the NV Energy agreement for Google, its third quarter | sec.gov Ormat 8-Ks and exhibits | Capital, twelve months, rows | no filings pass |
+| Fervo: its listing (80,500,000 shares, about USD 2.174 billion), its third quarter (1,054 MW under binding PPAs, the Framework Agreement), Cape Station's commercial operation (30 September 2026), its Series E and project debt | sec.gov Fervo 8-K; fervoenergy.com | Capital, twelve months, open questions | no rounds or filings pass |
+| Rounds from the companies' own pages: Quaise (Series B USD 180 million), Zanskar (Series C USD 115 million), Sage (Series B over USD 97 million, its Form D/A), XGS (USD 13 million, April 2025), Rodatherm (Series A USD 38 million), Mazama (USD 135 million, from TechCrunch; its release refused) | the companies' pages; sec.gov; techcrunch.com | Capital, rows | no rounds pass (C34) |
+| Constellation's purchase of Calpine closed 7 January 2026, its terms; The Geysers (13 plants, 725 MW) | sec.gov Constellation 8-K; calpine.com; geysers.com | twelve months, rows, Timing | no events store |
+| BLM's lease sales of the year (Utah USD 24,706,280, a record per acre; New Mexico, Nevada, California, Idaho) and the Nevada bidders (Ormat Nevada) | doi.gov; blm.gov releases and bidding results PDF | Policy, twelve months | no events store |
+
+## 07 Curtailed wind and solar power and where the surplus goes, try 4 (store of chain 905; Way 2, read 15 December 2026)
+
+| Fact | Page | Used in | Why the store lacked it |
+|---|---|---|---|
+| How the ERW's CAISO curtailment changes source on 1 January 2026, and the share's output side from Today's Outlook | github.com/SamuelEnrique/erw docs/methods/curtailment.md | both trend Facts | the table's header names both inputs but not the day (warehouse gaps, curtailment try 3) |
+| WEIM's avoided curtailment by month (April to September 2026), EDAM's transfers both ways, CAISO's 15-minute WEIM exports by balancing area, EDAM's benefits | westernenergymarkets.com quarterly benefits reports Q2 and Q3 2026 | Timing, risks | the store held the release, not the report's tables |
+| The CAISO Board's guarantee of up to USD 8.5 million for ROWE's start-up debt (30 April 2026); FERC's order ER26-2789 (10 August 2026): ROWE's tariff from 1 January 2028, its funding gap | caiso.com documents | Capital, Policy, risks | no events store passage |
+| Markets+ Phase Two funding entities and its go-live in October 2027 | spp.org/marketsplus | risks | no events store passage |
+| EDAM's joiners of the year: BHE Montana (eighth), NV Energy (ninth), Portland General Electric (began 1 October 2026); Black Hills in WEIM (6 May 2026) | caiso.com news releases | twelve months, companies | the store held some, not each |
+| Arevon's Nighthawk financing (11 March 2026) split into debt, preferred equity and tax credits; Avantus and PG&E (20-year agreements, 800 MW solar, 3,200 MWh storage); WeaveGrid's rounds and programs; Leap's program | arevonenergy.com; finance.yahoo.com; weavegrid.com; leap.energy | Capital, companies | no rounds pass |
+| Statuses not on any page read: Arevon's and MN8's owners, PacifiCorp's, NV Energy's and BHE Montana's parents, Portland General Electric's ticker, Leap's status | (none read; the web search spent) | companies (Not stated, mends asked) | no status pass |
