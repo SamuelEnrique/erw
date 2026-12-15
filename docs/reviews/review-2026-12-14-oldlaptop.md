@@ -4,7 +4,7 @@ For Samuel. Short bullets. Kept current; the state now is first, then each part 
 
 **Nothing landed. Nothing was sent. No model API was called: USD 0. Everything is on branches** (`wip/c910-notes`, `wip/c910-research`, `wip/c910-research-land`, `wip/c910-extraction`). No page a visitor sees changed and no table was written.
 
-## Since 21:10 UTC (13:10 PST): the second sitting, kept current (last line written 08:16 UTC, 15 December)
+## Since 21:10 UTC (13:10 PST): the second sitting, kept current (last line written 08:18 UTC, 15 December)
 
 The window was not running from 17:22 to 21:10 UTC. Still nothing landed, nothing sent, USD 0.
 
@@ -19,6 +19,7 @@ The window was not running from 17:22 to 21:10 UTC. Still nothing landed, nothin
   - The 10-year Treasury yield over 2025 (a new answer, the Board's H.15): 4.57% to 4.18%, down 39 basis points.
   - A rate a bank charges on a loan: now refused by name, saying the Treasury yields are held.
   - "A 300 MW data center" with no word for when it draws power: now refused by name, saying to write flat or a window of hours. With "flat": ERCOT USD 85.2 million and 805,512 t of CO2; CAISO USD 89.7 million and 484,366 t (the tons equal the stored csv count; the dollars not checked by hand).
+- **The tenth thirty asked again after the mends (08:18 UTC, research branch): 19 of 24 as asked (was 12), 0 wrong, none with no answer (was 4), 6 of 6 refusals by name.** For your ruling: should "a 300 MW data center" with no word for its draw be read as flat? Today it is refused, saying how to ask.
 - **Found on the research branch only:** its method note linked `battery_carbon.md` (written in session 23031), which test 12213 forbids. Unlinked in 23090. The landing branch's note never had it.
 - **Landings go on: main holds rows C910-1 to C910-40** (chain 900's merge of 06:40 UTC). Rows C910-41 to C910-43 wait, each gated on `wip/c910-research-land-no8` (now `15ffff131`).
 - **Ninth thirty after its mends: 20 of 24 as asked, 0 wrong, 6 of 6 refusals.** Tenth thirty, first asking: 12 of 24 as asked on the branch (9 on main), 0 wrong; 4 held but refused for naming two years, months or hubs; 4 with no answer.

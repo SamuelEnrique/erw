@@ -507,6 +507,23 @@ Written and committed before any was asked (`warehouse/analysis/research/thirty_
 - **The one it must refuse that met no answer:** the interest rate banks charge on construction loans for solar farms.
 - **Nothing is mended in this count.** The four held but refused are mended first, then the four with no answer.
 
+### The tenth thirty asked again after its mends (08:18 UTC, 15 December)
+
+Asked once, no model, on the research branch (`wip/c910-research` at `989bb8504`, sessions 23082 to 23090, none landed; `docs/state/c910/thirty_j_research_after.txt`), and scored from the view read whole (3,000 characters an answer).
+
+| Of the 24 it need not refuse | First asking, the landing branch | After the mends, the research branch |
+|---|---:|---:|
+| Answered, the question asked | 12 | 19 |
+| Answered with another question's answer | 0 | 0 |
+| Refused by name | 8 | 5 |
+| Taken by no written answer | 4 | 0 |
+| Of the 6 it must refuse: refused by name | 5 | 6 |
+
+- **The seven newly as asked:** Henry Hub from 2023 to 2025 (USD 2.53 to 3.52 per MMBtu, up 0.99, 38.9%); ERCOT North's day-ahead price over June to August, 2025 against 2024 (USD 35.40 against 28.62); ERCOT's CO2 rate, 2025 against 2023 (314.6 against 336.7 kg per MWh; the card gives both figures and does not write the 22.0 apart); the gap between ERCOT's Houston and West hubs in 2025 (USD 34.47 against 33.74, 0.73 apart); CAISO's least wind curtailment of 2021 to 2025 (2021, 78,477 MWh); ERCOT South's lowest day-ahead hour of 2025 (USD -1.81, the hour beginning 5 January, 03:00 Central); the ten-year Treasury yield over 2025 (4.57% to 4.18%, down 39 basis points).
+- **Refused by name, five:** four rightly, as at first (SPP's wind waits of 2025, 3 in the file; CAISO's 2-hour and 4-hour battery in 2025, April held for 27 of 30 days; the CO2 rate in SPP's curtailment hours, SPP's curtailment being daily). The fifth is the 300 MW data center, CAISO against ERCOT: it now says the question does not say when the data center draws its power, and how to say it. Written with "flat", it is answered (ERCOT USD 85.2 million and 805,512 t of CO2, CAISO USD 89.7 million and 484,366 t). Whether a data center with no word for its draw should be read as flat is for your ruling: session 23040 chose not to.
+- **The one that met no answer now refused by name:** the interest rate banks charge on construction loans for solar farms (no rate a lender charges is held; the Treasury yields are).
+- **Not landed.** The landing gate is the full research list, which the harness stopped for low memory at 07:23 UTC; it is not started again unattended.
+
 ## Decisions made without you, each undone by leaving its commit off
 
 - **A grid is kept in the flat-load answer at 95 percent of the period's hours, not 99.** The warehouse holds the hourly CO2 rate for 98.9 percent of 2025's hours in ERCOT and 98.4 in CAISO, so a rule of 99 would refuse every grid's tons for 2025. The card gives the hours counted and their share in its first sentence, names the months under 99 percent, and says the figures are of those hours only. Under it, the dollars and tons together for the last twelve months are refused today: ERCOT and CAISO hold both in 8,279 of 8,760 hours, 94.5 percent.
