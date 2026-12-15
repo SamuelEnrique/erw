@@ -840,3 +840,39 @@ SOURCE_PATH = os.path.abspath(__file__)
 
 # chain 910 (session 23018): a condition the engine's list (engine.CONDITION) holds since the fourth twenty, which this answer reads
 CONDITIONS_READ = (r"summers?", r"winters?", r"springs?", r"autumns?")      # refused by name in compute (SPAN_NOT_READ)
+
+
+# chain 910 (session 23127, the thirteenth thirty's of01, a data center developer's "A 50 MW campus at SP15 drawing the same power every hour
+# of 2024: what was its day-ahead energy bill, and its tons of CO2 at CAISO's average rate?", given no answer: "campus" was not a load word
+# and SP15 did not name CAISO). "Campus" and "facility" are load words; SP15 or NP15 names CAISO, and one of the two named alone is the price
+# read (in place of the plain mean of both), said in the first sentence and in the method. The CO2 rate stays CAISO's balancing authority's
+MATCH = [MATCH[0], tuple(MATCH[1]) + (" campus", " campuses", " facility", " facilities")] + list(MATCH[2:])
+NAMED = dict(NAMED, CAISO=tuple(NAMED["CAISO"]) + ("sp15", "np15"))
+_CAISO_HUBS_127 = {"sp15": ("caiso_dam", "TH_SP15_GEN-APND"), "np15": ("caiso_dam", "TH_NP15_GEN-APND")}
+_compute_127 = compute
+_card_127 = card
+
+
+def compute(in_dir=None, question=None, _co2_out=None):      # noqa: F811
+    w = _words(question)
+    named = [h for h in _CAISO_HUBS_127 if f" {h} " in w]
+    if len(named) != 1:
+        return _compute_127(in_dir, question, _co2_out) if _co2_out is not None else _compute_127(in_dir, question)
+    keep = HUBS["CAISO"]
+    HUBS["CAISO"] = [_CAISO_HUBS_127[named[0]]]
+    try:
+        rows, meta = _compute_127(in_dir, question, _co2_out) if _co2_out is not None else _compute_127(in_dir, question)
+    finally:
+        HUBS["CAISO"] = keep
+    meta["caiso_hub"] = named[0].upper()
+    return rows, meta
+
+
+def card(rows, meta, n):      # noqa: F811
+    out = _card_127(rows, meta, n)
+    h = meta.get("caiso_hub")
+    if not h:
+        return out
+    out["subtitle"] = re.sub(r"\bCAISO (USD|\d)", rf"CAISO at its {h} hub \1", out["subtitle"], count=1)
+    out["why"] = out["why"].replace("the plain mean of CAISO's SP15 and NP15", f"CAISO's {h} hub alone, the hub the question names")
+    return out
