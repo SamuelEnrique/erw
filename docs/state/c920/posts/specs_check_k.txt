@@ -1,0 +1,65 @@
+ok   windsun: 26 years: said 26, figure 26
+ok   windsun: first year: said '2001', figure '2001'
+ok   windsun: last year: said '2026', figure '2026'
+ok   windsun: same years for nuclear: said ['2001', '2002', '2003', '2004', '2005', '2006', '2007', '2008', '2009', '2010', '2011', '2012', '2013', '2014', '2015', '2016', '2017', '2018', '2019', '2020', '2021', '2022', '2023', '2024', '2025', '2026'], figure ['2001', '2002', '2003', '2004', '2005', '2006', '2007', '2008', '2009', '2010', '2011', '2012', '2013', '2014', '2015', '2016', '2017', '2018', '2019', '2020', '2021', '2022', '2023', '2024', '2025', '2026']
+ok   windsun: 2001 wind and solar as route 1: said 5548014.0, figure 5548014.0
+ok   windsun: 2001 nuclear as route 1: said 578592752.0, figure 578592752.0
+ok   windsun: 2002 wind and solar as route 1: said 8700176.0, figure 8700176.0
+ok   windsun: 2002 nuclear as route 1: said 589145239.0, figure 589145239.0
+ok   windsun: 2003 wind and solar as route 1: said 8704274.37, figure 8704274.37
+ok   windsun: 2003 nuclear as route 1: said 575504769.0, figure 575504769.0
+ok   windsun: 2004 wind and solar as route 1: said 11529190.96, figure 11529190.96
+ok   windsun: 2004 nuclear as route 1: said 598440545.0, figure 598440545.0
+ok   windsun: 2005 wind and solar as route 1: said 13423934.41, figure 13423934.41
+ok   windsun: 2005 nuclear as route 1: said 586102992.0, figure 586102992.0
+ok   windsun: 2006 wind and solar as route 1: said 19591851.69, figure 19591851.69
+ok   windsun: 2006 nuclear as route 1: said 597827328.0, figure 597827328.0
+ok   windsun: 2007 wind and solar as route 1: said 25020975.86, figure 25020975.86
+ok   windsun: 2007 nuclear as route 1: said 607853207.0, figure 607853207.0
+ok   windsun: 2008 wind and solar as route 1: said 39753691.2, figure 39753691.2
+ok   windsun: 2008 nuclear as route 1: said 607048609.0, figure 607048609.0
+ok   windsun: 2009 wind and solar as route 1: said 54052731.41, figure 54052731.41
+ok   windsun: 2009 nuclear as route 1: said 611054232.0, figure 611054232.0
+ok   windsun: 2010 wind and solar as route 1: said 68917071.15, figure 68917071.15
+ok   windsun: 2010 nuclear as route 1: said 607878957.56, figure 607878957.56
+ok   windsun: 2011 wind and solar as route 1: said 87987654.07, figure 87987654.07
+ok   windsun: 2011 nuclear as route 1: said 590556145.0, figure 590556145.0
+ok   windsun: 2012 wind and solar as route 1: said 105212999.41, figure 105212999.41
+ok   windsun: 2012 nuclear as route 1: said 584291605.0, figure 584291605.0
+ok   windsun: 2013 wind and solar as route 1: said 130808122.33, figure 130808122.33
+ok   windsun: 2013 nuclear as route 1: said 589563906.0, figure 589563906.0
+ok   windsun: 2014 wind and solar as route 1: said 147131896.24, figure 147131896.24
+ok   windsun: 2014 nuclear as route 1: said 596272261.0, figure 596272261.0
+ok   windsun: 2015 wind and solar as route 1: said 154242188.29, figure 154242188.29
+ok   windsun: 2015 nuclear as route 1: said 606709351.0, figure 606709351.0
+ok   windsun: 2016 wind and solar as route 1: said 191778234.55, figure 191778234.55
+ok   windsun: 2016 nuclear as route 1: said 608119400.0, figure 608119400.0
+ok   windsun: 2017 wind and solar as route 1: said 227511883.03, figure 227511883.03
+ok   windsun: 2017 nuclear as route 1: said 598637425.0, figure 598637425.0
+ok   windsun: 2018 wind and solar as route 1: said 257154757.01, figure 257154757.01
+ok   windsun: 2018 nuclear as route 1: said 612075914.0, figure 612075914.0
+ok   windsun: 2019 wind and solar as route 1: said 274456053.08, figure 274456053.08
+ok   windsun: 2019 nuclear as route 1: said 610177640.0, figure 610177640.0
+ok   windsun: 2020 wind and solar as route 1: said 315230924.39, figure 315230924.39
+ok   windsun: 2020 nuclear as route 1: said 598885443.0, figure 598885443.0
+ok   windsun: 2021 wind and solar as route 1: said 362485788.68, figure 362485788.68
+ok   windsun: 2021 nuclear as route 1: said 587774328.0, figure 587774328.0
+ok   windsun: 2022 wind and solar as route 1: said 438345083.45, figure 438345083.45
+ok   windsun: 2022 nuclear as route 1: said 581456359.49, figure 581456359.49
+ok   windsun: 2023 wind and solar as route 1: said 442488749.3, figure 442488749.3
+ok   windsun: 2023 nuclear as route 1: said 582325547.0, figure 582325547.0
+ok   windsun: 2024 wind and solar as route 1: said 506216219.48, figure 506216219.48
+ok   windsun: 2024 nuclear as route 1: said 589987812.0, figure 589987812.0
+ok   windsun: 2025 wind and solar as route 1: said 576739418.17, figure 576739418.17
+ok   windsun: 2025 nuclear as route 1: said 589437167.0, figure 589437167.0
+ok   windsun: 2026 wind and solar as route 1: said 655391592.69, figure 655391592.69
+ok   windsun: 2026 nuclear as route 1: said 595750466.0, figure 595750466.0
+ok   windsun: the only year above: said ['2026'], figure ['2026']
+ok   windsun: the years above as route 1: said '2026', figure '2026'
+ok   windsun: 2026 wind and solar 655 billion kWh: said 655, figure 655
+ok   windsun: 2026 nuclear 596 billion kWh: said 596, figure 596
+ok   windsun: 2026 10% above nuclear: said 10, figure 10
+ok   windsun: 2025 2% short: said -2, figure -2
+ok   windsun: 2026 as route 1 (WS26): said 655391592.69, figure 655391592.69
+ok   windsun: 2016 a third of nuclear: said 32, figure 32
+ok   windsun: 2021 wind and solar below nuclear: said 1, figure 1

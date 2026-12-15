@@ -1,0 +1,190 @@
+{
+ "id": "windsun_run",
+ "kind": "run",
+ "title": "For the first time since at least 2001, US wind and solar farms out-made nuclear plants",
+ "titleLines": 3,
+ "source": "Source: EIA, electricity data (EIA-923), net generation, US, all sectors: wind and utility-scale solar (rooftop solar not counted) against nuclear, January to September of each year 2001 to 2026, via ERW (eia_state_generation_monthly).",
+ "x": [
+  "2001",
+  "2002",
+  "2003",
+  "2004",
+  "2005",
+  "2006",
+  "2007",
+  "2008",
+  "2009",
+  "2010",
+  "2011",
+  "2012",
+  "2013",
+  "2014",
+  "2015",
+  "2016",
+  "2017",
+  "2018",
+  "2019",
+  "2020",
+  "2021",
+  "2022",
+  "2023",
+  "2024",
+  "2025",
+  "2026"
+ ],
+ "xTicks": [
+  {
+   "i": 4,
+   "label": "2005"
+  },
+  {
+   "i": 9,
+   "label": "2010"
+  },
+  {
+   "i": 14,
+   "label": "2015"
+  },
+  {
+   "i": 19,
+   "label": "2020"
+  },
+  {
+   "i": 24,
+   "label": "2025"
+  }
+ ],
+ "runYMin": 0,
+ "yMax": 800,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 200,
+   "label": "200"
+  },
+  {
+   "v": 400,
+   "label": "400"
+  },
+  {
+   "v": 600,
+   "label": "600 billion kWh"
+  }
+ ],
+ "series": [
+  {
+   "name": "",
+   "tone": "cardinal",
+   "values": [
+    5.548,
+    8.7,
+    8.704,
+    11.529,
+    13.424,
+    19.592,
+    25.021,
+    39.754,
+    54.053,
+    68.917,
+    87.988,
+    105.213,
+    130.808,
+    147.132,
+    154.242,
+    191.778,
+    227.512,
+    257.155,
+    274.456,
+    315.231,
+    362.486,
+    438.345,
+    442.489,
+    506.216,
+    576.739,
+    655.392
+   ]
+  },
+  {
+   "name": "",
+   "tone": "mark",
+   "values": [
+    578.593,
+    589.145,
+    575.505,
+    598.441,
+    586.103,
+    597.827,
+    607.853,
+    607.049,
+    611.054,
+    607.879,
+    590.556,
+    584.292,
+    589.564,
+    596.272,
+    606.709,
+    608.119,
+    598.637,
+    612.076,
+    610.178,
+    598.885,
+    587.774,
+    581.456,
+    582.326,
+    589.988,
+    589.437,
+    595.75
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "i": 11,
+   "series": 0,
+   "text": [
+    "wind and solar farms"
+   ],
+   "dy": -75,
+   "tone": "cardinal"
+  },
+  {
+   "i": 7,
+   "series": 1,
+   "text": [
+    "nuclear plants"
+   ],
+   "dy": -30,
+   "tone": "ink"
+  }
+ ],
+ "ticker": {
+  "prefix": "",
+  "decimals": 0,
+  "suffix": "",
+  "series": 0,
+  "words": "billion kWh from wind and solar farms,\nJanuary to September"
+ },
+ "endWords": [
+  "2026: 10% more",
+  "than nuclear"
+ ],
+ "endAt": {
+  "px": 0.7,
+  "py": 0.0
+ },
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.2,
+   "titleLines": 4
+  }
+ },
+ "facts": {
+  "question": "q176"
+ },
+ "frames": 300
+}
