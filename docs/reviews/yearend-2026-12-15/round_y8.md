@@ -21,7 +21,7 @@
 | T11 | q154 the largest plant of 2026 | Y Y Y | Y Y Y | n n n | 0 | O d1 | 0 | dies (O) |
 | T12 | q157 electricity from Canada | Y n Y | Y Y Y | n n n | 1 | none | 0 | dies (O) |
 
-**T1 is the first candidate of the eight rounds to survive R0.**
+**T1 survives R0, the fifth candidate of this chain to do so,** after the map (Y1, Y2), diesel (Y3), and the household price since 2020 and heating oil (Y5). (The commit of this round, c407b1ef0, called it the first: that was wrong.)
 - In draw 1 all three readers stopped and each said correctly what it means.
 - Over the three draws, nine readers of nine stopped.
 - Eight would pass it on: to "our oil and midstream colleagues" (I d1), "a colleague on the fuels and markets side" (E d1), and "to my husband on the drive" (O d1).

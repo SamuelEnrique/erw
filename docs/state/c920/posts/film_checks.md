@@ -193,3 +193,46 @@ Two findings passed round Y4 (the month bills peak, the gas price homes paid). T
    | gas_xmas_bars | gasoline in summer and at Christmas, 2024 and 2025, dollars a gallon | yes | The figure switches with each bar; "Christmas" defined only in the grey date line (film 60). Left: the source line defines it too |
 
 4. **Every figure in words is a row's own value.** `build_specs_i.py` reads only the answer CSVs and checks each figure it says against `answersI.json`: 161 checks, all equal. They include every income group's share and dollars, each state's poorest share and dollars, the 90 winter days, every year's Christmas and summer price from 1991, the 29 cents of 2025, and each state's wind share with the count of states at a quarter or more.
+
+## Part J: the emergency oil reserve (session 25001, 15 December 2026, 20:46 to 20:58 UTC)
+
+**What was filmed.** One finding passed round Y8: the emergency oil reserve at its lowest since EIA's weekly count began. It passed R0 and R4 in 3 of 3 draws, with nine stops of nine and eight pass-ons. No other candidate passed R4, so Part J has one finding filmed, not three: nothing was padded.
+
+**The files.**
+- Two chart types, square and Reels, each with a thumbnail from its last frame, in `docs/research/motion/posts/c920/films/`: `spr_run` and `spr_bars`. The stills, square and 4:5, are in `stills/`.
+- The specs are built by `build_specs_j.py`, with 18 figure checks, all equal (`specs_check_j.txt`).
+- Every render ran through `runs/c920/render_locked.sh`.
+- No change to `motion/src/PostFilm.tsx`.
+- Nothing was posted anywhere.
+
+1. **Motion from the first frame, spread over the 10 seconds, no idle stretch.** `scripts/check_post_film.py --strict --grid` passes all four films (`check_post_film_j_x.txt`, `check_post_film_j_ig.txt`, Reels with `--safe-bottom 0.13`). On the first render three passed. Mended:
+   - **The square bars film.** 26% empty, in the space above the two short bars on the right.
+     - Mend: "148 million barrels drawn out since March" now stands there, the readers' "why?" answered with the when (22%).
+     - It stood first over the last bar and never finished fading in: a bar's note fades in as the film passes i + 0.6 to i + 1.6, beyond the last bar.
+     - It now stands on the March bar, reaching right.
+   - **The square still of the run, first draft.**
+     - The title ran to four lines into the figure. It was shortened to "America's emergency oil reserve is at its lowest since 1982".
+     - The dashed line's label sat on the 1982 start of the line, and a note at the last week never showed: a run note fades in after the head passes it.
+     - The dashed line is now named in a note above it, "dashed: today's level, lower than every week since August 1982", reached at 1995.
+   - **The Reels bars film, found on its contact sheet, not by the check.**
+     - With the figure inside the plot (as Part I's Reels bars), the tall 2010 and 2020 bars ran through the figure's words and the value labels, from 1 s to the end.
+     - The check had passed it (20% empty): it measures space, not overlap.
+     - The figure now stands above the plot, as in the square film (25% empty, a pass at the limit).
+     - Part I's three Reels bar films also put the figure inside the plot:
+       - `gas_xmas_bars_ig`'s sheet was read again and is clean: its top of $5.00 keeps the bars under the figure.
+       - In `burden_bars_ig` and `xmas_bars_ig` the tallest bar stands on the right, away from the figure at the left. Their sheets were not reread here.
+2. **The header and title stand from frame one.** Twelve frames of each film, 0 to 9.95 s, are in `frames/sheet_spr_*`. "ERW Research" and the title are on screen from 0.00 s in all four.
+3. **An agent shown only the first 5 seconds can say what the chart measures.** Two fresh agents (films 62 and 63), each shown six frames of one square film and nothing else. Both said correctly what the chart measures (`first5_j.md`, word for word).
+
+   | Film | "measures" (shortened) | Pass | Fault named, and what was done |
+   |---|---|---|---|
+   | spr_run | million barrels of crude in the emergency reserve, week by week from 1982 | yes | By 5 s the line has reached 2014, so the fall comes after (film 62). Left: the title, the figure's 267 and the dashed line say it from frame one, and the fall fills the second half |
+   | spr_bars | million barrels in the reserve at four dates | yes | The big figure shows a bar's value as that bar starts to grow, so 267 stands over an empty bar for a moment (film 63). Left: the film grammar, already under Samuel's rulings |
+
+4. **Every figure in words is a row's own value.** `build_specs_j.py` reads only `answers/q141.csv` and checks each figure it says against `answersJ.json`: 18 checks, all equal. They include:
+   - the 2,306 weeks, from the first week to the last;
+   - the lowest week being the last, and no other week at or under it;
+   - the first week's 270.5 million;
+   - the fullest week, and the end of 2020;
+   - the most of 2026 in March (415 million);
+   - the 148 million barrels and 36% since then.

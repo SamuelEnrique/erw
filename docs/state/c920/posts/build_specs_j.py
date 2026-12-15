@@ -85,7 +85,8 @@ def reserve():
          # the readers' "why did it fall?" answered with the when, the one thing the table gives (round Y8)
          # on the March bar, reaching right: a note on the last bar never finishes fading in (it fades as the bars pass i + 0.6 to i + 1.6)
          "notes": [{"i": 2, "text": [f"{gone:.0f} million barrels", "drawn out since March"], "anchor": "left", "dx": 40, "dy": -80, "tone": "cardinal"}],
-         "shapes": {"ig": dict(REELS["ig"], titleLines=4, tickerIn=True, yMax=900, scale=1.3)},
+         # Reels: the figure stays above the plot; inside it, the tall 2010 and 2020 bars ran through its words (sheet of the first render)
+         "shapes": {"ig": dict(REELS["ig"], titleLines=4, scale=1.3)},
          "facts": {"question": "q141"}})
 
 
