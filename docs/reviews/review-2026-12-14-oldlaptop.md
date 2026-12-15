@@ -4,7 +4,7 @@ For Samuel. Short bullets. Kept current; the state now is first, then each part 
 
 **Nothing landed. Nothing was sent. No model API was called: USD 0. Everything is on branches** (`wip/c910-notes`, `wip/c910-research`, `wip/c910-research-land`, `wip/c910-extraction`). No page a visitor sees changed and no table was written.
 
-## Since 21:10 UTC (13:10 PST): the second sitting, kept current (last line written 04:22 UTC, 15 December)
+## Since 21:10 UTC (13:10 PST): the second sitting, kept current (last line written 04:36 UTC, 15 December)
 
 The window was not running from 17:22 to 21:10 UTC. Still nothing landed, nothing sent, USD 0.
 
@@ -190,6 +190,11 @@ The window was not running from 17:22 to 21:10 UTC. Still nothing landed, nothin
   - The card leads with the price per MWh: the window always takes fewer MWh, so its total is smaller whatever the prices.
   - CO2 and real-time prices: refused by name. The old load answer now refuses this comparison by name rather than half-answering it.
   - A count with the csv module alone gives the same. Landing branch `c3b1b7f71`: 797 passed, none failed. Row C910-33.
+- **A company's valuation: now refused by name** (04:28 UTC, `7e8622590`; the seventh thirty's id05 had no answer and no name). It gets the trackers' sentence (deals held by license). Row C910-34.
+- **The seventh thirty asked again after its mends (04:35 UTC, landing branch `1c254978a`).**
+  - Of the 24 to answer: **22 as asked** (10 at 01:12), 2 refused by name, none half-answered, none left with no answer.
+  - Of the 6 to refuse: **6 by name** (5 at 01:12).
+  - Not a fair count: each mend was made with these questions in view. A new set, written after the mends and asked once, is the test.
 - **A sixth thirty, with nothing built for it (23:18 UTC): tonight's second fair count.** 8 are to be refused, 22 are not.
   - **Main's engine: 5 of 22 as asked. 3 of its 8 answers were to another question.**
   - **The branch: 9 of 22 as asked. 1 of its 10 answers dropped a condition** (the hours CAISO curtailed "while the grid was dirtier than 200 kg": it gave every hour). Now refused by name. It refused 6 of the 8 by name.
