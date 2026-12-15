@@ -1,0 +1,32 @@
+Q: What was CAISO's largest single day of wind curtailment in 2024, and how many MWh?
+   pick: curtailment_days | ('matched', ['curtail', 'caiso', 'how many days'])
+    curtailment_days | reproduced True
+    CAISO curtailed the most wind in a day of 2024 on 19 May 2024: 9,007 MWh. It curtailed some wind on 299 of the 366 days
+Q: Which was the biggest day of solar curtailment in CAISO in 2025?
+   pick: curtailment_days | ('matched', ['curtail', 'caiso', 'how many days'])
+    curtailment_days | reproduced True
+    CAISO curtailed the most solar in a day of 2025 on 18 May 2025: 70,731 MWh. It curtailed some solar on 364 of the 365 days
+Q: What was the record day of wind curtailment in the Southwest Power Pool in 2024?
+   pick: curtailment_days | ('matched', ['curtail', 'caiso', 'how many days'])
+    curtailment_days | reproduced True
+    The Southwest Power Pool curtailed the most wind in a day of 2024 on 6 April 2024: 225,195 MWh. It curtailed some wind on 365 of the 366 days
+Q: On how many days of 2024 did CAISO curtail wind, and what was its largest day?
+   pick: curtailment_days | ('matched', ['curtail', 'caiso', 'how many days'])
+    curtailment_days | reproduced True
+    On 299 of the 366 days of 2024, CAISO curtailed some wind; on those days it curtailed 230,777 MWh. The most in a day was 9,007 MWh, on 19 May 2024
+Q: How much wind did CAISO curtail in 2024?
+   pick: curtailment_year | ('matched', ['curtail', 'caiso', 'how much'])
+    curtailment_year | reproduced True
+    In 2024, CAISO curtailed 230,777 MWh of wind, up 53.2% from 150,602 MWh in 2023; the most in a month was 57,244 MWh, in 2024-05
+Q: In which month of 2025 did CAISO curtail the most solar, and how many MWh?
+   pick: curtailment_year | ('matched', ['curtail', 'caiso', 'how much'])
+    curtailment_year | reproduced True
+    In each month of 2025, CAISO curtailed solar: from 22,747 MWh in 2025-11 to 857,177 MWh in 2025-03, 3,482,323 MWh over the year
+Q: On which day of 2025 did the Southwest Power Pool curtail the most wind?
+   pick: curtailment_days | ('matched', ['curtail', 'caiso', 'how many days'])
+    curtailment_days | reproduced True
+    The Southwest Power Pool curtailed the most wind in a day of 2025 on 12 April 2025: 225,849 MWh. It curtailed some wind on 365 of the 365 days
+Q: What was ERCOT's largest single day of solar curtailment in 2024?
+   pick: None | ('none', [])
+    research_refusal | reproduced None
+    Not answered from the warehouse

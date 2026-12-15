@@ -1,0 +1,4 @@
+n,host_key,kind,method,url,final_url,at,status,bytes,content_length,content_type,last_modified,sha256,outcome
+1,chelanpud,robots,GET,https://www.chelanpud.org/robots.txt,https://www.chelanpud.org/robots.txt,2026-12-15T06:12:57Z,200,49,166,text/plain,"Thu, 11 Jun 2026 20:39:13 GMT",bf997c26069c3de17f0a2494fda0e2dcd5c6c5145f742da85058577744808656,read
+2,chelanpud,page,GET,https://www.chelanpud.org/about-us/state-legislative-priorities,https://www.chelanpud.org/about-us/state-legislative-priorities,2026-12-15T06:13:17Z,200,96638,,text/html; charset=utf-8,,4edf566fb750f31182f71b245e934fbc781f6a60d4a487bf150b868377a072d1,read
+3,chelanpud,pdf,GET,https://www.chelanpud.org/docs/default-source/commission/2-large-load-framework.pdf,https://www.chelanpud.org/docs/default-source/commission/2-large-load-framework.pdf,2026-12-15T06:13:17Z,200,1469054,1469054,application/pdf,,11a610ba0b4df01da0ee47af5967716826a5b12d64735425d55b40cd0e061a45,read

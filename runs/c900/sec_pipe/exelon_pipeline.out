@@ -1,0 +1,37 @@
+2024-02-21 (Q4 2023) Exelon       more than     6 GW          expected data center growth
+2024-05-02 (Q1 2024)                                          (no pipeline figure in the deck's text)
+2024-08-01 (Q2 2024) Exelon       more than     6 GW          expected data center growth
+2024-08-01 (Q2 2024) ComEd        more than     6 GW          high-density load projects in the engineering queue (over 30 projects, eventual demand)
+2024-10-30 (Q3 2024) Exelon       more than    11 GW          identified potential data center growth
+2025-02-12 (Q4 2024) Exelon       more than    17 GW          anticipated large load customer growth
+2025-05-01 (Q1 2025) Exelon       more than    17 GW          large load pipeline, as of Q4 2024
+2025-05-01 (Q1 2025) Exelon       about        16 GW          additional load undergoing analysis and design
+2025-05-01 (Q1 2025) ComEd        about        12 GW          of which phase 1 load in a cluster study
+2025-05-01 (Q1 2025) Exelon       about         4 GW          of which other phase 1 additions in 2025
+2025-07-31 (Q2 2025) Exelon       about        16 GW          additional load undergoing analysis and design
+2025-07-31 (Q2 2025) ComEd        about        11 GW          of which phase 1 load in a cluster study
+2025-07-31 (Q2 2025) Exelon       about         5 GW          of which other phase 1 additions in 2025
+2025-11-04 (Q3 2025) Exelon       more than    19 GW          large load pipeline
+2025-11-04 (Q3 2025) Exelon       more than    18 GW          data center pipeline, year to date
+2026-02-12 (Q4 2025) Exelon       about        19 GW          committed large load pipeline
+2026-02-12 (Q4 2025) Exelon       about        45 percent     share of the committed pipeline secured with Transmission Security Agreements (percent)
+2026-05-06 (Q1 2026) Exelon       about        18 GW          committed data center pipeline, as of Q4 2025 (excludes other large load projects)
+2026-05-06 (Q1 2026) Exelon       about         1 GW          other large load projects excluded from it
+2026-07-30 (Q2 2026) ComEd        about         9 GW          high probability load: advanced phases of design or backed by FERC-approved TSAs
+2026-07-30 (Q2 2026) ComEd        about        40 percent     share of it with TSAs (percent)
+2026-07-30 (Q2 2026) ComEd        about         1 USD billion collateral backing the TSAs (USD billion)
+2026-07-30 (Q2 2026) Mid-Atlantic about         2 GW          high probability load
+2026-07-30 (Q2 2026) Exelon       about        11 GW          high probability load
+2026-07-30 (Q2 2026) ComEd        about        17 GW          future pipeline: within current or future cluster studies (2026 and 2027 conclusion)
+2026-07-30 (Q2 2026) Mid-Atlantic about         8 GW          future pipeline
+2026-07-30 (Q2 2026) Exelon       about        25 GW          future pipeline
+2026-10-30 (Q3 2026) ComEd        about         9 GW          high probability load: advanced phases of design or backed by FERC-approved TSAs
+2026-10-30 (Q3 2026) ComEd        about        45 percent     share of it with TSAs (percent)
+2026-10-30 (Q3 2026) ComEd        about       1.2 USD billion collateral backing the TSAs (USD billion)
+2026-10-30 (Q3 2026) Mid-Atlantic about         2 GW          high probability load
+2026-10-30 (Q3 2026) Exelon       about        11 GW          high probability load
+2026-10-30 (Q3 2026) ComEd        about        14 GW          future pipeline: within current or future cluster studies (2026 and 2027 conclusion)
+2026-10-30 (Q3 2026) Mid-Atlantic about         9 GW          future pipeline
+2026-10-30 (Q3 2026) Exelon       about        23 GW          future pipeline
+35 rows from 12 decks
+runs/c900/sec_pipe/exelon_pipeline.csv: 35 rows

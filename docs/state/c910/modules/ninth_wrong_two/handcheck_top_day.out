@@ -1,0 +1,7 @@
+daily_rows_2024 366 sum_mwh 15568332.4 top 2024-04-06 225194.923
+ top day curtailed_wind_redispatch_mwh ['186792.232']
+ top day curtailed_wind_manual_mwh ['0.0']
+ top day curtailed_wind_economic_mwh ['38402.691']
+monthly variables ['curtailed_solar_economic_mwh', 'curtailed_solar_manual_mwh', 'curtailed_solar_mwh', 'curtailed_solar_redispatch_mwh', 'curtailed_wind_economic_mwh', 'curtailed_wind_manual_mwh', 'curtailed_wind_mwh', 'curtailed_wind_redispatch_mwh', 'share_curtailed_mwh', 'share_curtailed_pct', 'share_hours_held', 'share_hours_in_month', 'share_output_mwh']
+monthly wind 2024 31136664.7 rows 48 ['curtailed_wind_economic_mwh', 'curtailed_wind_manual_mwh', 'curtailed_wind_mwh', 'curtailed_wind_redispatch_mwh']
+caiso wind 2024 days 366 sum 230776.6 top 2024-05-19 9006.585

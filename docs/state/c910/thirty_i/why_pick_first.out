@@ -1,0 +1,36 @@
+Q: What was CAISO's largest single day of wind curtailment in 2024, and how many MWh?
+   pick: curtailment_year | ('matched', ['curtail', 'caiso', 'how much'])
+    curtailment_year | reproduced True
+    In 2024, CAISO curtailed 230,777 MWh of wind, up 53.2% from 150,602 MWh in 2023; the most in a month was 57,244 MWh, in 2024-05
+Q: On an average day of 2025, how far apart were the highest and the lowest day-ahead hours at ERCOT's North hub?
+   pick: battery_spread_hubs | ('matched', ['ercot', 'hub', 'gap', 'dearest'])
+    battery_spread_hubs | reproduced True
+    In 2025, the average daily gap between the 4 dearest and the 4 cheapest day-ahead hours was USD 47.54 per MWh at ERCOT's North hub; of the four trading hubs it was widest at West (USD 54.46) and narrowest at Houston (USD 44.92)
+Q: For battery projects that came online in ERCOT in 2024, how many months did they spend in the queue, at the median?
+   pick: None | ('measure', ['How long did projects take from interconnection request to commercial operation in CAISO, ERCOT, the Southwest Power Pool, or the non-ISO West or Southeast (a fuel and a year of operation if named, else the five latest years)?', 'spend'])
+    research_refusal | reproduced None
+    Not answered from the warehouse
+Q: Which year since 2021 saw the most wind curtailment in the Southwest Power Pool?
+   pick: None | ('period', ['Where did curtailment of wind and solar rise fastest in the last two years, among the grids held?', '2021'])
+    research_refusal | reproduced None
+    Not answered from the warehouse
+Q: At EPA's marginal rate, how many tons of CO2 would a 50 MW battery charging in CAISO's curtailment hours avoid in a year?
+   pick: None | ('none', [])
+    research_refusal | reproduced None
+    Not answered from the warehouse
+Q: How much cheaper was CAISO's day-ahead power in the hours it curtailed solar in 2025 than in the other hours?
+   pick: None | ('none', [])
+    research_refusal | reproduced None
+    Not answered from the warehouse
+Q: How many MW of battery storage were operating in CAISO's balancing area at the end of 2024?
+   pick: None | ('place', ['How many MW of battery storage were operating in a state or the US in the latest month EIA-860M gives, and how many MWh?', 'caiso'])
+    research_refusal | reproduced None
+    Not answered from the warehouse
+Q: What is the credit rating of the offtaker behind ERCOT's largest battery?
+   pick: None | ('none', [])
+    research_refusal | reproduced None
+    Not answered from the warehouse
+Q: What did a 4-hour battery in ERCOT earn per MW in 2025, and how much of it came from energy arbitrage?
+   pick: None | ('none', ["what a battery would earn from energy arbitrage alone is not modeled: the ERW's battery revenue model sets energy and ancillary services together hour by hour (battery_stack_monthly), and the energy part of that total is not what a battery trading energy alone would earn; held: the modele
+    research_refusal | reproduced None
+    Not answered from the warehouse

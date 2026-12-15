@@ -70,6 +70,34 @@ Approved to energize, MW, 23 dated documents (10 new, 13 already in the public t
 - Observed non-simultaneous monthly peak of the approved loads, as each overview names the month: 3,966 MW (June 2026),
   4,370 (July), 4,316 (August), 4,132 (September), 5,115 (October).
 
+## ERCOT's Batch Zero, utility by utility, as their SEC filings state it (session 21036, 15 December)
+
+Batch Zero is ERCOT's one-time transitional process for large loads, approved by the PUCT on 18 June 2026; AEP's
+10-Q: it "applies primarily to large electric loads of 75 MW or greater and serves as the precursor to ERCOT's future
+recurring batch interconnection framework". Four of the Texas wires utilities file with the SEC. Their 10-Qs since
+July were read once each (19 requests through the SEC connector's client, `runs/c900/sec_pipe/periodic.py`; CenterPoint's
+twelve since 2024), and Oncor's two releases from the files already saved for its queue. Each figure in its own words
+(`runs/c900/sec_pipe/*_batchzero.out`, `cnp_batchzero.out`, Oncor's from `runs/c900/raw_oncor/`).
+
+| Utility (filing, filed) | What it states |
+|---|---|
+| Oncor (release, 6 Aug 2026) | "approximately 44 gigawatts of large-load requests are expected to be eligible as base or studied load", about 27 GW base and 17 GW studied, which "also include approximately 8 gigawatts of existing interconnected large load that is ramping up"; about USD 2 billion of collateral for Batch Zero projects |
+| Oncor (release, 5 Nov 2026) | ERCOT's "conditional classification": "approximately 24 GW of large load has been classified as base load including 10 GW of already energized load, and 21 GW has been classified as studied load", pending an ERCOT audit "expected in December 2026"; a final transmission plan "not expected until fall of 2027" |
+| AEP Texas (AEP's 10-Q, 30 Jul 2026) | Letters of Agreement for about 45 GW of incremental load by 2030, about 40 GW of it seeking Batch Zero; about USD 2 billion of financial security received in July; "ERCOT expects to provide load ramp information to eligible Batch Zero projects in April 2027" |
+| AEP Texas (AEP's 10-Q, 28 Oct 2026) | Letters of Agreement for about 49 GW by 2031; the security is for "the 45 gigawatts of prospective load seeking consideration for participation in the Batch Zero process through 2032"; after the Governor's direction of August 2026, "ERCOT has currently paused Batch Zero classification and study activity and stated it will not authorize large loads to energize until verification is complete" |
+| CenterPoint Houston Electric (10-Q, 28 Jul 2026) | "approximately 14 gigawatts of its potential large-load customers are eligible to be considered part of ERCOT's Batch Zero process"; about USD 900 million of contributions or security |
+| CenterPoint Houston Electric (10-Q, 27 Oct 2026) | "originally submitted approximately 14 gigawatts"; "10 gigawatts of its previously submitted base load demand and approximately two gigawatts of its previously submitted studied load demand remain" |
+| TNMP (TXNM's 10-Qs, 31 Jul and 30 Oct 2026) | no gigawatts: "an increase in transmission interconnection requests"; Batch Zero deposits of USD 29.5 million (30 June), then 51.8 and 52.7 million (30 September) |
+
+- **Not added together:** each counts a different stage (Oncor: ERCOT's classification; AEP Texas: load seeking
+  consideration under its letters; CenterPoint: what remains after its submission). At the three, it is on the order of
+  45, 45 and 12 GW: several times the 9,456 MW ERCOT has approved to energize in three years.
+- **The next dates the filings give:** ERCOT's audit (Oncor, December 2026), load ramp information to eligible
+  projects (AEP, April 2027, written before the pause), a transmission plan (Oncor, fall 2027). A load in Batch Zero
+  that was not already energized waits at least for these; that is the filings' timetable, not a measured wait.
+- **The two accounts of the pause differ in time, not in fact:** AEP's 10-Q of 28 October says classification is
+  paused; Oncor's release of 5 November says it has received a conditional classification. Both stand as written.
+
 ## For the method note (after 20 December: row AF10 of `docs/state/after_freeze.md`)
 
 > ERCOT's approved-to-energize figure is also held from 13 dated documents the connector does not reach: its Monthly
@@ -259,7 +287,35 @@ requests with no request date are left out. Shares only where five or more are c
   searched then). Today's search found nothing newer.
 - **SPP's High Impact Large Load process**: no request-level list found published; SPP's own figures are aggregates.
 - **Douglas County PUD (Washington), session 21036 (15 December):** robots read first (everything allowed, no agent named), then its sitemap index, its page sitemap, the integrated resource planning page and the service policies and rates page (5 requests, `runs/c900/probe_e/`). No page is named for large loads, a queue or data centres, and the two pages name no request and no megawatts; they link only the August 2026 rate schedules and service policies and a 2024 draft resource plan. The sitemap lists no terms page. No list of load requests, so no wait. Its rate schedules are a lead for the large-load rules research, which holds Chelan's (13 November) and not Douglas's; not read here.
+- **Chelan County PUD (Washington), session 21036 (15 December):** robots read first (only `/ScriptResource.axd` disallowed,
+  no agent named), then two pages a search named: its 2026 state legislative priorities page and the commission's "Large Load
+  Power Supply Framework" deck of 4 June 2025 (3 requests, `runs/c900/probe_f/`, bodies kept on the data machine). Neither lists
+  load requests. The priorities page gives one figure: "Our current average annual load is about 228 average megawatts, while
+  our interconnection queue includes requests totaling an additional 1,428 megawatts" (no date on the figure beyond the page's
+  2026 priorities). The deck defines a large load as generally more than 5 average megawatts a year and sets out the supply
+  options put to the board for Microsoft's contract. One statement, not a series, no request date: no wait comes from it, and
+  nothing goes to a table. No license verdict for Chelan PUD is on the record.
+- **PPL (Pennsylvania and Kentucky), session 21036:** its earnings releases (8-K exhibit 99.1, all 12 filed from 16 February
+  2024 to 6 November 2026, 25 requests, `runs/c900/sec_pipe/`) state a pipeline only in the last two. Pennsylvania (PPL
+  Electric Utilities): "31.8 gigawatts (GW) in advanced stages of planning in the second quarter, with over 11 GW under
+  signed electric service agreements and more than 6.5 GW under construction" (7 August 2026); "approximately 35.3 GW in
+  advanced stages of planning, including 11.4 GW under signed electric service agreements and 8.5 GW under construction"
+  (6 November 2026). Kentucky (LG&E and KU): an economic development pipeline of 13.7 GW (11.6 GW data centers, 1.3 GW under
+  signed agreements) in the second quarter and about 14.7 GW through 2032 (12.8 GW data centers, about 2.3 GW under signed
+  reimbursement agreements) in the third. The slides shown on its calls are not filed with the SEC. Two dated statements
+  for each state, no request named or dated: no wait, no table. Ameren's and Evergy's newest releases (Q3 2026) state no
+  pipeline; Evergy's names about 250 MW of incremental load from three amended service agreements.
 
+- **Pinnacle West (APS, Arizona), session 21036:** its quarterly slides (8-K, 11 decks from February 2024, 24 requests)
+  state committed load from November 2025: "4.5GW Committed Load ~20GW Uncommitted Load Opportunity" beside an 8.6 GW 2025
+  system peak (four decks, November 2025 to August 2026), then "Our committed load has increased to 5.8 GW" (about 0.9 GW
+  served, about 4.9 GW not yet; ">90% in different phases of construction"; November 2026), beside a 9.2 GW 2026 peak.
+  Earlier decks state none. Aggregates, no request dated: no wait.
+- **TXNM Energy (TNMP in ERCOT, PNM in New Mexico), DTE, CMS, WEC, NiSource, Alliant (session 21036):** each one's newest
+  earnings exhibit read once (9 requests with FirstEnergy's and Pinnacle West's). TXNM's release states no load pipeline;
+  DTE's, CMS's and WEC's none; NiSource names its data-center investments and its GenCo pipeline in dollars, not load;
+  Alliant's says its two utilities (IPL and WPL) "have 3.4 gigawatts of contracted demand from data centers" (30 October
+  2026). Not followed further.
 ## PG&E (California): the data-center pipeline by stage, quarter by quarter (session 21018)
 
 PG&E's earnings slides, filed each quarter with the SEC in the same Form 8-K as its release (an HTML exhibit,
@@ -452,6 +508,73 @@ words: a request with no such word may still be a data centre. Script `runs/c900
 - **El Paso Electric:** the report cites its process for loads over 20 MW. A search shows its posted queue files
   (`epe-interconnection-queue_active.pdf` and similar names under `epelectric.com/el-paso-electric/uploads/`) as
   generator queues; no list of load requests was found. Not fetched.
+
+## Exelon (PJM): the large-load pipeline as each quarter's slides state it (session 21036, 15 December)
+
+Exelon's earnings slides are filed with the SEC each quarter (Form 8-K Item 2.02, exhibit 99.2). All 12 decks filed from
+21 February 2024 to 30 October 2026 were fetched once each through the SEC connector's client (25 requests,
+`runs/c900/sec_slides.py`; robots of www.sec.gov read on 14 December; license record: public), and
+`runs/c900/sec_pipe/exelon_pipeline.py` takes each figure only by a pattern that holds its own words
+(`runs/c900/sec_pipe/exelon_pipeline.csv`, 35 rows, each with its words). "+" and "~" are the decks' own signs.
+
+| Deck filed (quarter) | Measure, as the deck names it | GW |
+|---|---|---:|
+| 21 Feb 2024 (Q4 2023) | expected data-center growth in Exelon's territory | 6+ |
+| 2 May 2024 (Q1 2024) | no figure (the deck has no GW, data-center or load-growth words) | |
+| 1 Aug 2024 (Q2 2024) | expected data-center growth; ComEd: over 30 high-density load projects in its engineering queue | 6+; over 6 |
+| 30 Oct 2024 (Q3 2024) | identified potential data-center growth | 11+ |
+| 12 Feb 2025 (Q4 2024) | anticipated large-load customer growth ("up from 6+ GW in Q4 2023") | 17+ |
+| 1 May 2025 (Q1 2025) | Q4 pipeline 17+; additional load undergoing analysis and design (12 of it ComEd phase 1 in a cluster study) | 17+; ~16 |
+| 31 Jul 2025 (Q2 2025) | Q4 pipeline 17+; additional load undergoing analysis and design (11 of it ComEd phase 1) | 17+; ~16 |
+| 4 Nov 2025 (Q3 2025) | large-load pipeline | 19+ |
+| 12 Feb 2026 (Q4 2025) | committed large-load pipeline, ~45 percent secured with Transmission Security Agreements | ~19 |
+| 6 May 2026 (Q1 2026) | committed data-center pipeline as of Q4 2025 (excludes 1 GW of other large loads) | ~18 |
+| 30 Jul 2026 (Q2 2026) | high probability load (ComEd ~9, ~40 percent with TSAs; Mid-Atlantic ~2); future pipeline (ComEd ~17, Mid-Atlantic ~8) | ~11; ~25 |
+| 30 Oct 2026 (Q3 2026) | high probability load (ComEd ~9, ~45 percent with TSAs, ~USD 1.2 billion collateral; Mid-Atlantic ~2); future pipeline (ComEd ~14, Mid-Atlantic ~9) | ~11; ~23 |
+
+- **The measure is named five ways in eleven quarters** (expected data-center growth, identified potential data-center
+  growth, anticipated large load or the large-load pipeline, committed, then high probability load beside a future
+  pipeline), so the figures are not one series: 6+ GW of expected
+  data-center growth (Q4 2023) is not the same count as ~19 GW committed (Q4 2025) or ~11 GW of high probability
+  load (Q2 2026). The last deck says Exelon's 2027 PJM load submission "reflects enhanced commitment criteria and
+  aligns with ~11 GW of high probability load". Only the two 2026 decks share one measure: high probability load
+  held at ~11 GW, and the future pipeline went from ~25 to ~23 GW (ComEd ~17 to ~14, Mid-Atlantic ~8 to ~9).
+- **What it is not:** a list of requests. No request is named or dated, so no wait comes from it; it stands beside
+  Oncor's and PG&E's queue stocks. Nothing is written to a table read by a page; the CSV stays under `runs/`.
+
+## FirstEnergy (PJM): contracted and pipeline data-center demand, deck by deck (session 21036, 15 December)
+
+FirstEnergy's quarterly "Strategic & Financial Highlights" deck (8-K exhibit 99.2): the 10 filed from 8 February 2024
+to 27 October 2026 (the 8-Ks of 29 October 2024 and 26 February 2025 carry none), 23 requests through the SEC
+connector's client. `runs/c900/sec_pipe/fe_pipeline.py` reads the deck's state table "Cumulative Data Center Demand
+(MW)" (OH, PA, MD, WV, NJ and FirstEnergy as a whole; contracted, pipeline and total at three horizon years) and the
+figures it states in words, each with its words (`runs/c900/sec_pipe/fe_pipeline.csv`, 236 rows). Every total equals
+contracted plus pipeline except two cells of the April 2026 deck (Ohio and Maryland at 2035F, each 5 MW off). The deck's
+words: "Contracted represents a contract to construct facilities and/or an electric service agreement"; the pipeline
+"includes reputable customers with reasonable level of confidence of construction based on key factors such as
+control of property, permitting, development plans, public disclosure of project" (February 2026).
+
+| Deck filed (quarter) | Contracted by 2026F | Contracted by 2031F | Pipeline by 2031F | Contracted, last year | Pipeline, last year | Load studies over 500 MW, not in the pipeline |
+|---|---:|---:|---:|---:|---:|---:|
+| 17 Feb 2026 (Q4 2025) | 2,130 | 4,085 | 6,540 | 4,085 (2035F) | 12,900 | 65 GW (2025) |
+| 28 Apr 2026 (Q1 2026) | 2,205 | 4,255 | 7,430 | 4,255 (2035F) | 14,865 | 95 GW |
+| 28 Jul 2026 (Q2 2026) | 2,115 | 4,775 | 7,510 | 6,360 (2035F) | 18,425 | 101 GW (trailing 12 months) |
+| 27 Oct 2026 (Q3 2026) | 2,190 | 6,730 | 6,390 | 7,880 (2036F) | 19,070 | 117 GW (trailing 12 months) |
+
+MW, cumulative, FirstEnergy as a whole. By state in the last deck (2036F, contracted plus pipeline): Ohio 2,570 + 6,790,
+Pennsylvania 2,010 + 3,400, Maryland 3,045 + 1,585, West Virginia 175 + 5,870, New Jersey 80 + 1,425.
+
+- **Contracts are signed for later years, not for this one.** In four decks the demand contracted to arrive by 2026
+  stays at 2,115 to 2,205 MW, while contracted demand by 2031 rises from 4,085 to 6,730 MW and by the last year from
+  4,085 to 7,880. That is the deck's own split; it says nothing of any one customer's wait.
+- **Before the table, the same measures in words:** 2.6 GW of "active or contracted demand" in the 2025 to 2029 plan,
+  and large-load studies "representing 80+ GW at 3/31/25 vs. 70+ GW at 12/31/24" (over 100 studies since January
+  2024; April 2025); contracted demand in 2029F of 2,695 MW against 2,190 in February 2025, and pipeline demand beyond
+  2029F of 11,130 MW against 6,115 (July 2025); a long-term pipeline of 11.7 GW, contracted 3.8 GW, and 38 GW of
+  studies received in 2025 (October 2025). The 2024 decks state no figure.
+- **The studies figure changes its window** (since January 2024; calendar 2025; then trailing twelve months), so 65,
+  95, 101 and 117 GW are not one series either. A study is a customer's request for one; it is not dated here, so no
+  wait comes from it.
 
 ## Ontario (Canada) by size class (session 21032)
 
