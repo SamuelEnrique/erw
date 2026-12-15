@@ -1,0 +1,145 @@
+# Chain 920, question q57: Did any grid ask people to save electricity this year, and how often against last year?
+# Rows read by docs/state/c920/answers/build20.py from the ERW tables below (data machine's warehouse/output, read-only, 15 December 2026).
+# grid_all_alerts: Retrieved: 20261214T081236Z (UTC) by warehouse/derived/grid_alerts.py
+# grid_all_alerts: Source: erw:grid_all_alerts ERW derived table, https://github.com/SamuelEnrique/erw/blob/main/docs/methods/grid_alerts.md
+# grid_all_alerts: File holds 5397 rows, 1998-05-30 to 2026-10-15. This run wrote 5397 rows: 0 new, 5397 replacing earlier rows with the same (event_id); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+grid_all_alerts,caiso_awe:2007-07-03:flex_alert:f79ffcc370,conservation request,2007-07-03T00:00:00Z,1.0,caiso_2007,Flex Alert
+grid_all_alerts,caiso_awe:2007-07-04:flex_alert:6b2fa05778,conservation request,2007-07-04T00:00:00Z,1.0,caiso_2007,Flex Alert
+grid_all_alerts,caiso_awe:2007-07-05:flex_alert:5117566d56,conservation request,2007-07-05T00:00:00Z,1.0,caiso_2007,Flex Alert
+grid_all_alerts,caiso_awe:2007-08-29:flex_alert:d45f4dd123,conservation request,2007-08-29T00:00:00Z,1.0,caiso_2007,Flex Alert
+grid_all_alerts,caiso_awe:2007-08-30:flex_alert:2aecef5fb9,conservation request,2007-08-30T00:00:00Z,1.0,caiso_2007,Flex Alert
+grid_all_alerts,caiso_awe:2007-08-31:flex_alert:00695bb5ab,conservation request,2007-08-31T00:00:00Z,1.0,caiso_2007,Flex Alert
+grid_all_alerts,caiso_awe:2008-07-08:flex_alert:282cc42cea,conservation request,2008-07-08T00:00:00Z,1.0,caiso_2008,Flex Alert
+grid_all_alerts,caiso_awe:2008-07-09:flex_alert:8d54c6d534,conservation request,2008-07-09T00:00:00Z,1.0,caiso_2008,Flex Alert
+grid_all_alerts,caiso_awe:2008-07-10:flex_alert:21c0720771,conservation request,2008-07-10T00:00:00Z,1.0,caiso_2008,Flex Alert
+grid_all_alerts,caiso_awe:2011-09-07:flex_alert:d8f97835ec,conservation request,2011-09-07T00:00:00Z,1.0,caiso_2011,Flex Alert
+grid_all_alerts,caiso_awe:2011-09-09:flex_alert:9a843dc601,conservation request,2011-09-09T00:00:00Z,1.0,caiso_2011,Flex Alert
+grid_all_alerts,caiso_awe:2012-08-10:flex_alert:066bc8772c,conservation request,2012-08-10T00:00:00Z,1.0,caiso_2012,Flex Alert
+grid_all_alerts,caiso_awe:2012-08-14:flex_alert:5453ae663d,conservation request,2012-08-14T00:00:00Z,1.0,caiso_2012,Flex Alert
+grid_all_alerts,caiso_awe:2013-04-16:flex_alert:b9b02e6bce,conservation request,2013-04-16T00:00:00Z,1.0,caiso_2013,Flex Alert
+grid_all_alerts,caiso_awe:2013-07-01:flex_alert:c36c27e26d,conservation request,2013-07-01T00:00:00Z,1.0,caiso_2013,Flex Alert
+grid_all_alerts,caiso_awe:2013-07-02:flex_alert:46118e6c59,conservation request,2013-07-02T00:00:00Z,1.0,caiso_2013,Flex Alert
+grid_all_alerts,caiso_awe:2014-02-06:flex_alert:abd1553678,conservation request,2014-02-06T00:00:00Z,1.0,caiso_2014,Flex Alert
+grid_all_alerts,caiso_awe:2015-06-30:flex_alert:8d53d6c32e,conservation request,2015-06-30T00:00:00Z,1.0,caiso_2015,Flex Alert
+grid_all_alerts,caiso_awe:2015-07-01:flex_alert:a2368a00b8,conservation request,2015-07-01T00:00:00Z,1.0,caiso_2015,Flex Alert
+grid_all_alerts,caiso_awe:2016-06-20:flex_alert:c5747a64c0,conservation request,2016-06-20T00:00:00Z,1.0,caiso_2016,Flex Alert
+grid_all_alerts,caiso_awe:2016-07-27:flex_alert:a2753242c8,conservation request,2016-07-27T00:00:00Z,1.0,caiso_2016,Flex Alert
+grid_all_alerts,caiso_awe:2016-07-28:flex_alert:dde5b826dc,conservation request,2016-07-28T00:00:00Z,1.0,caiso_2016,Flex Alert
+grid_all_alerts,caiso_awe:2017-06-20:flex_alert:a4d89302a1,conservation request,2017-06-20T00:00:00Z,1.0,caiso_2017,Flex Alert
+grid_all_alerts,caiso_awe:2017-06-21:flex_alert:7ef407c0e2,conservation request,2017-06-21T00:00:00Z,1.0,caiso_2017,Flex Alert
+grid_all_alerts,caiso_awe:2017-08-29:flex_alert:df65720b7f,conservation request,2017-08-29T00:00:00Z,1.0,caiso_2017,Flex Alert
+grid_all_alerts,caiso_awe:2017-09-01:flex_alert:238d72b97b,conservation request,2017-09-01T00:00:00Z,1.0,caiso_2017,Flex Alert
+grid_all_alerts,caiso_awe:2018-07-24:flex_alert:e881b31453,conservation request,2018-07-24T00:00:00Z,1.0,caiso_2018,Flex Alert
+grid_all_alerts,caiso_awe:2018-07-25:flex_alert:ec75e99f1c,conservation request,2018-07-25T00:00:00Z,1.0,caiso_2018,Flex Alert
+grid_all_alerts,caiso_awe:2019-06-11:flex_alert:affc48ce20,conservation request,2019-06-11T00:00:00Z,1.0,caiso_2019,Flex Alert
+grid_all_alerts,caiso_awe:2020-08-14:flex_alert:bb3e777ee0,conservation request,2020-08-14T00:00:00Z,1.0,caiso_2020,Flex Alert
+grid_all_alerts,caiso_awe:2020-08-16:flex_alert:56bd536f26,conservation request,2020-08-16T00:00:00Z,1.0,caiso_2020,Flex Alert
+grid_all_alerts,caiso_awe:2020-08-16:flex_alert:c113177e27,conservation request,2020-08-16T00:00:00Z,1.0,caiso_2020,Flex Alert
+grid_all_alerts,caiso_awe:2020-08-16:flex_alert:c44f4c5a4d,conservation request,2020-08-16T00:00:00Z,1.0,caiso_2020,Flex Alert
+grid_all_alerts,caiso_awe:2020-08-16:flex_alert:f747042279,conservation request,2020-08-16T00:00:00Z,1.0,caiso_2020,Flex Alert
+grid_all_alerts,caiso_awe:2020-08-17:flex_alert:8440e2b254,conservation request,2020-08-17T00:00:00Z,1.0,caiso_2020,Flex Alert
+grid_all_alerts,caiso_awe:2020-08-17:flex_alert:c1e23e2cf9,conservation request,2020-08-17T00:00:00Z,1.0,caiso_2020,Flex Alert
+grid_all_alerts,caiso_awe:2020-08-17:flex_alert:d55a409d01,conservation request,2020-08-17T00:00:00Z,1.0,caiso_2020,Flex Alert
+grid_all_alerts,caiso_awe:2020-08-17:flex_alert:d602eae8e9,conservation request,2020-08-17T00:00:00Z,1.0,caiso_2020,Flex Alert
+grid_all_alerts,caiso_awe:2020-08-18:flex_alert:acdd99e27b,conservation request,2020-08-18T00:00:00Z,1.0,caiso_2020,Flex Alert
+grid_all_alerts,caiso_awe:2020-08-18:flex_alert:c0c8d96792,conservation request,2020-08-18T00:00:00Z,1.0,caiso_2020,Flex Alert
+grid_all_alerts,caiso_awe:2020-08-18:flex_alert:d0a2c8ee08,conservation request,2020-08-18T00:00:00Z,1.0,caiso_2020,Flex Alert
+grid_all_alerts,caiso_awe:2020-08-18:flex_alert:fb9fcc7b40,conservation request,2020-08-18T00:00:00Z,1.0,caiso_2020,Flex Alert
+grid_all_alerts,caiso_awe:2020-08-19:flex_alert:c6908abab8,conservation request,2020-08-19T00:00:00Z,1.0,caiso_2020,Flex Alert
+grid_all_alerts,caiso_awe:2020-08-19:flex_alert:c726631a1e,conservation request,2020-08-19T00:00:00Z,1.0,caiso_2020,Flex Alert
+grid_all_alerts,caiso_awe:2020-08-19:flex_alert:e96c1cf018,conservation request,2020-08-19T00:00:00Z,1.0,caiso_2020,Flex Alert
+grid_all_alerts,caiso_awe:2020-08-19:flex_alert:f8024044d1,conservation request,2020-08-19T00:00:00Z,1.0,caiso_2020,Flex Alert
+grid_all_alerts,caiso_awe:2020-09-05:flex_alert:20e471ad1d,conservation request,2020-09-05T00:00:00Z,1.0,caiso_2020,Flex Alert
+grid_all_alerts,caiso_awe:2020-09-05:flex_alert:86d3173915,conservation request,2020-09-05T00:00:00Z,1.0,caiso_2020,Flex Alert
+grid_all_alerts,caiso_awe:2020-09-05:flex_alert:b4d65d10a9,conservation request,2020-09-05T00:00:00Z,1.0,caiso_2020,Flex Alert
+grid_all_alerts,caiso_awe:2020-09-06:flex_alert:8f9e20c306,conservation request,2020-09-06T00:00:00Z,1.0,caiso_2020,Flex Alert
+grid_all_alerts,caiso_awe:2020-09-06:flex_alert:97999d80d1,conservation request,2020-09-06T00:00:00Z,1.0,caiso_2020,Flex Alert
+grid_all_alerts,caiso_awe:2020-09-06:flex_alert:b6c33d7b0e,conservation request,2020-09-06T00:00:00Z,1.0,caiso_2020,Flex Alert
+grid_all_alerts,caiso_awe:2020-09-07:flex_alert:0ab92a7c30,conservation request,2020-09-07T00:00:00Z,1.0,caiso_2020,Flex Alert
+grid_all_alerts,caiso_awe:2020-09-07:flex_alert:15063f978e,conservation request,2020-09-07T00:00:00Z,1.0,caiso_2020,Flex Alert
+grid_all_alerts,caiso_awe:2020-09-07:flex_alert:8bf2a20a4e,conservation request,2020-09-07T00:00:00Z,1.0,caiso_2020,Flex Alert
+grid_all_alerts,caiso_awe:2020-10-01:flex_alert:2b8c326d99,conservation request,2020-10-01T00:00:00Z,1.0,caiso_2020,Flex Alert
+grid_all_alerts,caiso_awe:2020-10-15:flex_alert:bb130c45f9,conservation request,2020-10-15T00:00:00Z,1.0,caiso_2020,Flex Alert
+grid_all_alerts,caiso_awe:2021-06-17:flex_alert:8b002378d8,conservation request,2021-06-17T00:00:00Z,1.0,caiso_2021,Flex Alert
+grid_all_alerts,caiso_awe:2021-06-18:flex_alert:f33f2f633b,conservation request,2021-06-18T00:00:00Z,1.0,caiso_2021,Flex Alert
+grid_all_alerts,caiso_awe:2021-07-09:flex_alert:c67b59c468,conservation request,2021-07-09T00:00:00Z,1.0,caiso_2021,Flex Alert
+grid_all_alerts,caiso_awe:2021-07-10:flex_alert:2c6f878d81,conservation request,2021-07-10T00:00:00Z,1.0,caiso_2021,Flex Alert
+grid_all_alerts,caiso_awe:2021-07-12:flex_alert:eb872beea4,conservation request,2021-07-12T00:00:00Z,1.0,caiso_2021,Flex Alert
+grid_all_alerts,caiso_awe:2021-07-28:flex_alert:e47cdd3432,conservation request,2021-07-28T00:00:00Z,1.0,caiso_2021,Flex Alert
+grid_all_alerts,caiso_awe:2021-09-08:flex_alert:69c6dac418,conservation request,2021-09-08T00:00:00Z,1.0,caiso_2021,Flex Alert
+grid_all_alerts,caiso_awe:2021-09-09:flex_alert:e447912f2a,conservation request,2021-09-09T00:00:00Z,1.0,caiso_2021,Flex Alert
+grid_all_alerts,caiso_awe:2022-08-17:flex_alert:b47bbf581d,conservation request,2022-08-17T00:00:00Z,1.0,caiso_2022,Flex Alert
+grid_all_alerts,caiso_awe:2022-08-31:flex_alert:2975b5dec4,conservation request,2022-08-31T00:00:00Z,1.0,caiso_2022,Flex Alert
+grid_all_alerts,caiso_awe:2022-09-01:flex_alert:49ed5032c5,conservation request,2022-09-01T00:00:00Z,1.0,caiso_2022,Flex Alert
+grid_all_alerts,caiso_awe:2022-09-02:flex_alert:9e174e9aa0,conservation request,2022-09-02T00:00:00Z,1.0,caiso_2022,Flex Alert
+grid_all_alerts,caiso_awe:2022-09-03:flex_alert:8158f5c3f5,conservation request,2022-09-03T00:00:00Z,1.0,caiso_2022,Flex Alert
+grid_all_alerts,caiso_awe:2022-09-04:flex_alert:8286fb5ba3,conservation request,2022-09-04T00:00:00Z,1.0,caiso_2022,Flex Alert
+grid_all_alerts,caiso_awe:2022-09-05:flex_alert:709181be15,conservation request,2022-09-05T00:00:00Z,1.0,caiso_2022,Flex Alert
+grid_all_alerts,caiso_awe:2022-09-06:flex_alert:bcd72f85fb,conservation request,2022-09-06T00:00:00Z,1.0,caiso_2022,Flex Alert
+grid_all_alerts,caiso_awe:2022-09-07:flex_alert:78f888caf6,conservation request,2022-09-07T00:00:00Z,1.0,caiso_2022,Flex Alert
+grid_all_alerts,caiso_awe:2022-09-08:flex_alert:76d11c30ad,conservation request,2022-09-08T00:00:00Z,1.0,caiso_2022,Flex Alert
+grid_all_alerts,caiso_awe:2022-09-09:flex_alert:f4c2be5eac,conservation request,2022-09-09T00:00:00Z,1.0,caiso_2022,Flex Alert
+grid_all_alerts,ercot_notice:2011-02-02:rotating_outages:940f126d07,conservation request,2011-02-02T00:00:00Z,1.0,ercot_2011,Power Emergency - Conservation CRITICAL - Rotating Outages Have Begun
+grid_all_alerts,ercot_notice:2011-02-08:power_watch:129e58267d,conservation request,2011-02-08T00:00:00Z,1.0,ercot_2011,Power Watch - Conservation Needed
+grid_all_alerts,ercot_notice:2011-02-10:power_watch:1a96203f84,conservation request,2011-02-10T00:00:00Z,1.0,ercot_2011,Power Watch Continues - Conservation Needed During Morning Hours
+grid_all_alerts,ercot_notice:2011-06-27:power_watch:4810d6ed6a,conservation request,2011-06-27T00:00:00Z,1.0,ercot_2011,Power Watch - Conservation Needed
+grid_all_alerts,ercot_notice:2011-08-02:power_watch:eac961569d,conservation request,2011-08-02T00:00:00Z,1.0,ercot_2011,Power Watch - Conservation Needed
+grid_all_alerts,ercot_notice:2011-08-03:power_watch:dd294e95c0,conservation request,2011-08-03T00:00:00Z,1.0,ercot_2011,Power Watch - Conservation Needed
+grid_all_alerts,ercot_notice:2011-08-04:power_watch:2df6d8e75b,conservation request,2011-08-04T00:00:00Z,1.0,ercot_2011,Power Warning - Conservation Critical
+grid_all_alerts,ercot_notice:2011-08-04:power_watch:4a6ccd6ca3,conservation request,2011-08-04T00:00:00Z,1.0,ercot_2011,Power Watch - Conservation Needed
+grid_all_alerts,ercot_notice:2011-08-05:power_watch:9690f92edb,conservation request,2011-08-05T00:00:00Z,1.0,ercot_2011,Power Watch - Conservation Needed
+grid_all_alerts,ercot_notice:2011-08-23:power_watch:f74b091407,conservation request,2011-08-23T00:00:00Z,1.0,ercot_2011,Power Watch -- Conservation Needed (Updated)
+grid_all_alerts,ercot_notice:2011-08-26:conservation_appeal:363aa64784,conservation request,2011-08-26T00:00:00Z,1.0,ercot_2011,Statement from ERCOT CEO Trip Doggett on the need for conservation this weekend
+grid_all_alerts,ercot_notice:2011-08-28:conservation_appeal:72f3b84efe,conservation request,2011-08-28T00:00:00Z,1.0,ercot_2011,Vital Need for Conservation Today Through Tuesday
+grid_all_alerts,ercot_notice:2011-08-29:conservation_appeal:72f3b84efe,conservation request,2011-08-29T00:00:00Z,1.0,ercot_2011,Vital Need for Conservation Today Through Tuesday
+grid_all_alerts,ercot_notice:2011-08-30:conservation_appeal:72f3b84efe,conservation request,2011-08-30T00:00:00Z,1.0,ercot_2011,Vital Need for Conservation Today Through Tuesday
+grid_all_alerts,ercot_notice:2014-01-06:update:8780ef23fd,conservation request,2014-01-06T00:00:00Z,1.0,ercot_2014,Energy Emergency Alert canceled -- conservation alert remains in effect
+grid_all_alerts,ercot_notice:2014-02-07:update:f7dca9918f,conservation request,2014-02-07T00:00:00Z,1.0,ercot_2014,UPDATE: Conservation Alert canceled throughout ERCOT region
+grid_all_alerts,ercot_notice:2014-03-03:update:9e0d54122e,conservation request,2014-03-03T00:00:00Z,1.0,ercot_2014,Conservation Alert extended through Tuesday morning
+grid_all_alerts,ercot_notice:2015-07-30:conservation_appeal:19dd532144,conservation request,2015-07-30T00:00:00Z,1.0,ercot_2015,July demand records continue; ERCOT requests conservation during today’s peak
+grid_all_alerts,ercot_notice:2015-08-13:conservation_appeal:81298b53ec,conservation request,2015-08-13T00:00:00Z,1.0,ercot_2015,ERCOT reserves drop below 2;500 MW; conservation needed through today’s peak
+grid_all_alerts,ercot_notice:2015-10-13:conservation_appeal:b905193fa2,conservation request,2015-10-13T00:00:00Z,1.0,ercot_2015,Electricity conservation needed in Rio Grande Valley during today’s peak
+grid_all_alerts,ercot_notice:2016-10-05:conservation_appeal:b4ad81417f,conservation request,2016-10-05T00:00:00Z,1.0,ercot_2016,Valley area consumers asked to continue conservation through today’s peak
+grid_all_alerts,ercot_notice:2016-10-07:conservation_appeal:5ff584cbb2,conservation request,2016-10-07T00:00:00Z,1.0,ercot_2016,Energy conservation still needed in Valley through Friday afternoon
+grid_all_alerts,ercot_notice:2016-10-10:conservation_appeal:6df32a93d4,conservation request,2016-10-10T00:00:00Z,1.0,ercot_2016,Energy conservation still needed in Lower Rio Grande Valley
+grid_all_alerts,ercot_notice:2019-08-13:conservation_appeal:b565914724,conservation request,2019-08-13T00:00:00Z,1.0,ercot_2019,Extreme heat across the state results in high usage; need for conservation
+grid_all_alerts,ercot_notice:2021-02-14:conservation_appeal:620fad1705,conservation request,2021-02-14T00:00:00Z,1.0,ercot_2021,Grid operator requests energy conservation for system reliability
+grid_all_alerts,ercot_notice:2021-02-15:conservation_appeal:620fad1705,conservation request,2021-02-15T00:00:00Z,1.0,ercot_2021,Grid operator requests energy conservation for system reliability
+grid_all_alerts,ercot_notice:2021-02-16:conservation_appeal:620fad1705,conservation request,2021-02-16T00:00:00Z,1.0,ercot_2021,Grid operator requests energy conservation for system reliability
+grid_all_alerts,ercot_notice:2021-04-14:statement:e05a2547c0,conservation request,2021-04-14T00:00:00Z,1.0,ercot_2021,Tight grid conditions today; no conservation appeal
+grid_all_alerts,ercot_notice:2022-07-10:conservation_appeal:fbb672f380,conservation request,2022-07-10T00:00:00Z,1.0,ercot_2022,ERCOT Issues Conservation Appeal to Texans and Texas Businesses
+grid_all_alerts,ercot_notice:2022-07-11:conservation_appeal:fbb672f380,conservation request,2022-07-11T00:00:00Z,1.0,ercot_2022,ERCOT Issues Conservation Appeal to Texans and Texas Businesses
+grid_all_alerts,ercot_notice:2022-07-13:conservation_appeal:67d6b7442f,conservation request,2022-07-13T00:00:00Z,1.0,ercot_2022,ERCOT Issues Conservation Appeal to Texans and Businesses
+grid_all_alerts,ercot_notice:2022-07-13:conservation_appeal:8317c25ff3,conservation request,2022-07-13T00:00:00Z,1.0,ercot_2022,REVISED: ERCOT Issues Conservation Appeal to Texans and Businesses
+grid_all_alerts,ercot_notice:2023-06-20:voluntary_conservation:d4690de344,conservation request,2023-06-20T00:00:00Z,1.0,ercot_2023,ERCOT Issues Voluntary Conservation Notice
+grid_all_alerts,ercot_notice:2023-08-17:voluntary_conservation:442d5cd0c9,conservation request,2023-08-17T00:00:00Z,1.0,ercot_2023,ERCOT Issues Voluntary Conservation Notice
+grid_all_alerts,ercot_notice:2023-08-18:voluntary_conservation:442d5cd0c9,conservation request,2023-08-18T00:00:00Z,1.0,ercot_2023,ERCOT Issues Voluntary Conservation Notice
+grid_all_alerts,ercot_notice:2023-08-20:voluntary_conservation:ad71403a31,conservation request,2023-08-20T00:00:00Z,1.0,ercot_2023,ERCOT Issues Voluntary Conservation Notice
+grid_all_alerts,ercot_notice:2023-08-24:conservation_appeal:4d3e0461ae,conservation request,2023-08-24T00:00:00Z,1.0,ercot_2023,ERCOT Expects Tight Grid Conditions Later Today; Requests Conservation
+grid_all_alerts,ercot_notice:2023-08-25:conservation_appeal:6605137053,conservation request,2023-08-25T00:00:00Z,1.0,ercot_2023,ERCOT Expects Tight Grid Conditions; Requests Conservation Today from 3 p.m. to 9 p.m. CT
+grid_all_alerts,ercot_notice:2023-08-26:conservation_appeal:70c11f3289,conservation request,2023-08-26T00:00:00Z,1.0,ercot_2023,ERCOT Expects Tight Grid Conditions; Requests Conservation Today from 3 p.m. to 9 p.m. CT
+grid_all_alerts,ercot_notice:2023-08-27:conservation_appeal:805a1dcbff,conservation request,2023-08-27T00:00:00Z,1.0,ercot_2023,ERCOT Expects Tight Grid Conditions; Requests Conservation Today from 4 p.m. to 9 p.m. CT
+grid_all_alerts,ercot_notice:2023-08-29:conservation_appeal:0cca54a357,conservation request,2023-08-29T00:00:00Z,1.0,ercot_2023,ERCOT Expects Tight Grid Conditions; Requests Conservation Today from 5 p.m. to 9 p.m. CT
+grid_all_alerts,ercot_notice:2023-08-30:conservation_appeal:a732c9a9b7,conservation request,2023-08-30T00:00:00Z,1.0,ercot_2023,ERCOT Expects Tight Grid Conditions; Requests Conservation Today from 6 p.m. to 9 p.m. CT
+grid_all_alerts,ercot_notice:2023-09-06:conservation_appeal:f5b5733cc5,conservation request,2023-09-06T00:00:00Z,1.0,ercot_2023,ERCOT Expects Tight Grid Conditions; Requests Conservation Today from 6 p.m. to 9 p.m. CT
+grid_all_alerts,ercot_notice:2023-09-06:eea2:bdb9f48676,conservation request,2023-09-06T00:00:00Z,1.0,ercot_2023,ERCOT Has Initiated Energy Emergency Alert Level 2 (EEA 2); Conservation is Critical
+grid_all_alerts,ercot_notice:2023-09-07:conservation_appeal:ae2aa511aa,conservation request,2023-09-07T00:00:00Z,1.0,ercot_2023,ERCOT Expects Tight Grid Conditions; Requests Conservation Today from 5 p.m. to 9 p.m. CT
+grid_all_alerts,ercot_notice:2024-01-15:conservation_appeal:459a745749,conservation request,2024-01-15T00:00:00Z,1.0,ercot_2024,ERCOT Expects Tight Grid Conditions; Requests Conservation Monday; January 15; from 6 a.m. to 10 a.m. CT
+grid_all_alerts,ercot_notice:2024-01-16:conservation_appeal:079d3b2699,conservation request,2024-01-16T00:00:00Z,1.0,ercot_2024,ERCOT Expects Tight Grid Conditions; Requests Conservation Tuesday; January 16; from 6 a.m. to 9 a.m. CT
+grid_all_alerts,(none: a zero row so every year has a row),conservation request,2019-01-01T00:00:00Z,0.0,ercot_2019,zero
+grid_all_alerts,(none: a zero row so every year has a row),conservation request,2020-01-01T00:00:00Z,0.0,ercot_2020,zero
+grid_all_alerts,(none: a zero row so every year has a row),conservation request,2021-01-01T00:00:00Z,0.0,ercot_2021,zero
+grid_all_alerts,(none: a zero row so every year has a row),conservation request,2022-01-01T00:00:00Z,0.0,ercot_2022,zero
+grid_all_alerts,(none: a zero row so every year has a row),conservation request,2023-01-01T00:00:00Z,0.0,ercot_2023,zero
+grid_all_alerts,(none: a zero row so every year has a row),conservation request,2024-01-01T00:00:00Z,0.0,ercot_2024,zero
+grid_all_alerts,(none: a zero row so every year has a row),conservation request,2025-01-01T00:00:00Z,0.0,ercot_2025,zero
+grid_all_alerts,(none: a zero row so every year has a row),conservation request,2026-01-01T00:00:00Z,0.0,ercot_2026,zero
+grid_all_alerts,(none: a zero row so every year has a row),conservation request,2019-01-01T00:00:00Z,0.0,caiso_2019,zero
+grid_all_alerts,(none: a zero row so every year has a row),conservation request,2020-01-01T00:00:00Z,0.0,caiso_2020,zero
+grid_all_alerts,(none: a zero row so every year has a row),conservation request,2021-01-01T00:00:00Z,0.0,caiso_2021,zero
+grid_all_alerts,(none: a zero row so every year has a row),conservation request,2022-01-01T00:00:00Z,0.0,caiso_2022,zero
+grid_all_alerts,(none: a zero row so every year has a row),conservation request,2023-01-01T00:00:00Z,0.0,caiso_2023,zero
+grid_all_alerts,(none: a zero row so every year has a row),conservation request,2024-01-01T00:00:00Z,0.0,caiso_2024,zero
+grid_all_alerts,(none: a zero row so every year has a row),conservation request,2025-01-01T00:00:00Z,0.0,caiso_2025,zero
+grid_all_alerts,(none: a zero row so every year has a row),conservation request,2026-01-01T00:00:00Z,0.0,caiso_2026,zero

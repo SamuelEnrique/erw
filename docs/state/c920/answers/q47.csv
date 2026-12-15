@@ -1,0 +1,25 @@
+# Chain 920, question q47: Does the wind make more electricity in winter than in summer?
+# Rows read by docs/state/c920/answers/build20.py from the ERW tables below (data machine's warehouse/output, read-only, 15 December 2026).
+# state_generation_mix_monthly: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261128T160737Z-github (2026-11-28T16:07:37Z); that run's own header of the table follows
+# state_generation_mix_monthly: Retrieved: 20261128T145958Z (UTC) by warehouse/derived/generation_mix.py
+# state_generation_mix_monthly: Source: erw:generation_mix ERW derived table, generation mix method (docs/methods/generation_mix.md), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/generation_mix.md
+table,entity,variable,ts_utc,value,role,label
+state_generation_mix_monthly,eia:US,net_generation_wind_mwh,2026-02-01T00:00:00Z,39566668.88,wind_w,2026-02
+state_generation_mix_monthly,eia:US,net_generation_wind_mwh,2026-01-01T00:00:00Z,44442030.46,wind_w,2026-01
+state_generation_mix_monthly,eia:US,net_generation_wind_mwh,2025-12-01T00:00:00Z,46496862.92,wind_w,2025-12
+state_generation_mix_monthly,eia:US,net_generation_wind_mwh,2026-07-01T00:00:00Z,31888522.7,wind_s,2026-07
+state_generation_mix_monthly,eia:US,net_generation_wind_mwh,2026-08-01T00:00:00Z,33317431.01,wind_s,2026-08
+state_generation_mix_monthly,eia:US,net_generation_solar_mwh,2026-01-01T00:00:00Z,18399766.13,sun_w,2026-01
+state_generation_mix_monthly,eia:US,net_generation_solar_mwh,2026-02-01T00:00:00Z,21686467.73,sun_w,2026-02
+state_generation_mix_monthly,eia:US,net_generation_solar_mwh,2025-12-01T00:00:00Z,15299375.96,sun_w,2025-12
+state_generation_mix_monthly,eia:US,net_generation_solar_mwh,2026-07-01T00:00:00Z,41043996.39,sun_s,2026-07
+state_generation_mix_monthly,eia:US,net_generation_solar_mwh,2026-08-01T00:00:00Z,38818734.19,sun_s,2026-08
+state_generation_mix_monthly,eia:US,net_generation_wind_mwh,2026-07-01T00:00:00Z,31888522.7,wind26,2026-07
+state_generation_mix_monthly,eia:US,net_generation_wind_mwh,2026-08-01T00:00:00Z,33317431.01,wind26,2026-08
+state_generation_mix_monthly,eia:US,net_generation_wind_mwh,2026-05-01T00:00:00Z,41052456.53,wind26,2026-05
+state_generation_mix_monthly,eia:US,net_generation_wind_mwh,2026-09-01T00:00:00Z,33647685.19,wind26,2026-09
+state_generation_mix_monthly,eia:US,net_generation_wind_mwh,2026-04-01T00:00:00Z,49033629.86,wind26,2026-04
+state_generation_mix_monthly,eia:US,net_generation_wind_mwh,2026-02-01T00:00:00Z,39566668.88,wind26,2026-02
+state_generation_mix_monthly,eia:US,net_generation_wind_mwh,2026-03-01T00:00:00Z,52358615.46,wind26,2026-03
+state_generation_mix_monthly,eia:US,net_generation_wind_mwh,2026-01-01T00:00:00Z,44442030.46,wind26,2026-01
+state_generation_mix_monthly,eia:US,net_generation_wind_mwh,2026-06-01T00:00:00Z,41707396.94,wind26,2026-06
