@@ -1,0 +1,35 @@
+====================================================================================================
+pe05 | Where will ERCOT North's August 2026 on-peak forward settle?
+log: research: not answered (none: ["the ERW answers from what was published, not forecasts, and holds no power forward, futures or swap price. Held: the day-ahead and real-time prices the grids settled (ERCOT's hubs among them, by hour); the only futures held are EIA's NYMEX closes of crude oil, heating oil, gasoline and natural gas, a closed history that ends on 5 April 2024"])
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the ERW answers from what was published, not forecasts, and holds no power forward, futures or swap price. Held: the day-ahead and real-time prices the grids settled (ERCOT's hubs among them, by hour); the only futures held are EIA's NYMEX closes of crude oil, heating oil, gasoline and natural gas, a closed history that ends on 5 April 2024.
+seconds: 0.1
+====================================================================================================
+pf05 | Which Texas county will approve a 400 MW campus's permits fastest?
+log: research: not answered (none: ["no table of permits, zoning or local approval times is held, by county or city, and the ERW answers from what was published, not forecasts. Held for Texas: ERCOT's large-load reports, the MW of large load approved to energize and observed running across ERCOT (ercot_large_load_status), not by county"])
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: no table of permits, zoning or local approval times is held, by county or city, and the ERW answers from what was published, not forecasts. Held for Texas: ERCOT's large-load reports, the MW of large load approved to energize and observed running across ERCOT (ercot_large_load_status), not by county.
+seconds: 0.0
+====================================================================================================
+gasfut | What did the front-month NYMEX natural gas futures contract close at on average in 2023?
+log: research: not answered (none: [])
+REFUSED: The warehouse holds no table that answers this question as it is asked.
+seconds: 0.0
+====================================================================================================
+hub | What was the average day-ahead price at ERCOT's North hub in August 2025?
+log: research: ercot_hub_price picked (its words: ercot, hub, price) || research: the Python file printed 15 numbers, all matched; Stata not run here (no Stata on this machine)
+id: ercot_hub_price | answers: What were the mean day-ahead and real-time prices at ERCOT's North hub over August 2025, and the gap between them? (the month named)
+sentence: The day-ahead price at ERCOT's North hub averaged USD 38.47 per MWh over August 2025; the real-time price averaged USD 33.99, so day-ahead ran USD 4.49 above real-time
+why: ERCOT's settlement point prices at the hub (HB_NORTH), as the warehouse holds them: the plain mean of the 744 day-ahead hours and of the 2,976 real-time 15-minute intervals of August 2025 in Central prevailing time (the month named); not weighted by load. The highest real-time interval was USD 326.36, beginning 20 August 2025, 21:00 Central; 0 intervals were below zero.
+numbers: {"dam_hours": 744, "rtm_intervals": 2976, "dam_mean_usd": 38.47103494623656, "rtm_mean_usd": 33.9855376344086, "gap_usd": 4.485497311827956, "rtm_max_usd": 326.36, "rtm_max_interval_utc": "2025-08-21T02:00:00Z", "dam_max_usd": 295.97, "dam_max_hour_utc": "2025-08-20T01:00:00Z", "rtm_min_usd": 2.67, "rtm_min_interval_utc": "2025-08-09T15:30:00Z", "dam_min_usd": 9.62, "dam_min_hour_utc": "2025-08-06T14:00:00Z", "rtm_min_count": 1, "dam_min_count": 1, "rtm_negative_intervals": 0, "rtm_hours_any_negative": 0, "rtm_hours_mean_negative": 0, "dam_hours_negative": 0}
+python all matched: True | 15 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "ercot_all_hub_prices_history", "publisher": "ERCOT", "license": "public", "read": "2026-09-26"}
+seconds: 7.0
+====================================================================================================
+approved | How many MW of large load had ERCOT approved to energize, and how many were observed running, in its latest report held?
+log: research: large_loads_texas_peak_share picked (its words: large load, texas) || research: the Python file printed 11 numbers, all matched; Stata not run here (no Stata on this machine)
+id: large_loads_texas_peak_share | answers: How many MW of large load had ERCOT approved to energize, and how many were observed running, in its latest report held?
+sentence: In ERCOT's report of 2026-06-19, the newest the ERW holds, 8,927 MW of large load was approved to energize and 3,900 MW was observed running (each load's own highest hour, summed); together, at their highest hour, 3,675 MW
+why: ERCOT counted 8,927 MW of large loads with its approval to energize in the report of 2026-06-19; their highest hour drawing together was 3,675 MW. In the report of 2025-05-28 the figures were 6,874 MW and 3,441 MW. The warehouse holds 12 reports with both figures; the last it holds is the one above, and later reports are not in it. This stands in for New York's large-load waits against its rules, which the warehouse cannot answer honestly: NYISO's queue is held under a license the ERW does not have, and no New York rule stating a connection time is among the rules it may show.
+numbers: {"latest_report": "2026-06-19", "approved_latest_mw": 8927.0, "peak_latest_mw": 3675.0, "share_latest_pct": 41.1672, "earlier_report": "2025-05-28", "approved_earlier_mw": 6874.0, "peak_earlier_mw": 3441.0, "share_earlier_pct": 50.0582, "reports": 12, "approved_change_mw": 2053.0, "approved_change_pct": 29.866162, "days_between": 387, "nonsimultaneous_latest_mw": 3900.0, "nonsimultaneous_earlier_mw": 3489.0, "observed_change_mw": 411.0}
+python all matched: True | 11 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "ercot_large_load_status", "publisher": "ERCOT", "license": "public", "read": "2026-10-13"}
+seconds: 0.5

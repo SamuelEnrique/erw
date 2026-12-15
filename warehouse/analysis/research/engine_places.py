@@ -172,3 +172,24 @@ NOT_HELD_RE = NOT_HELD_RE + [
      "running (ercot_large_load_status), asked as \"How many MW of large load had ERCOT approved to energize, and how many were observed "
      "running, in its latest report held?\""),
 ]
+
+# chain 910 (session 23157, the fourteenth thirty's pe05, a trader's "Where will ERCOT North's August 2026 on-peak forward settle?", and pf05, a
+# data center developer's "Which Texas county will approve a 400 MW campus's permits fastest?", each refused naming nothing: the forecast check
+# reads "will" only before a short list of verbs, and neither "settle" nor "approve" is on it). No power forward, futures or swap price is held
+# (checked against the coverage file on 15 December 2026: the only futures held are EIA's NYMEX closes of crude oil, heating oil, gasoline and
+# natural gas, which EIA stopped publishing after 5 April 2024), and no county's permits, zoning or approval times are held (the county tables
+# held are Census population and EIA's county-to-region map). Each reason names what is held instead
+NOT_HELD_RE = NOT_HELD_RE + [
+    (re.compile(r"\b(?:on-? ?peak|off-? ?peak|power|electricity|electric|hub|mwh|ercot|pjm|caiso|spp|miso|nyiso|isone|iso-ne|north|houston|south|west|"
+                r"np15|sp15|zp26|mid-c|palo verde)\b[a-z0-9 %-]{0,40}\b(?:forwards?|futures|swaps?|forward curve)\b|"
+                r"\b(?:forwards?|futures|swaps?)\b[a-z0-9 %-]{0,30}\b(?:on-? ?peak|off-? ?peak|power|electricity|mwh)\b|"
+                r"\bwill\b[a-z0-9 %-]{0,60}\bsettle\b"),
+     "no power forward, futures or swap price is held, and the ERW forecasts none. Held: the day-ahead and real-time "
+     "prices the grids settled (ERCOT's hubs among them, by hour); the only futures held are EIA's NYMEX closes of crude oil, heating oil, "
+     "gasoline and natural gas, a closed history that ends on 5 April 2024"),
+    (re.compile(r"\bpermits?\b|\bpermitting\b|\bzoning\b|\bre-?zon\w*\b|\bsite plan approvals?\b|"
+                r"\b(?:county|counties|city|cities|town|towns|municipalit\w*)\b[a-z0-9 %-]{0,60}\bapprov\w*\b[a-z0-9 %-]{0,60}\b(?:fastest|quickest|soonest|fast)\b"),
+     "no table of permits, zoning or local approval times is held, by county or city, and the ERW forecasts none. "
+     "Held for Texas: ERCOT's large-load reports, the MW of large load approved to energize and observed running across ERCOT "
+     "(ercot_large_load_status), not by county"),
+]
