@@ -1,0 +1,4 @@
+438c438
+< thirty_m_c910.json:ob03	none (period)	By MW, how much of the gas capacity that entered CAISO's interconnection queue in 2016 was eventually built?
+---
+> thirty_m_c910.json:ob03	queue_outcomes	By MW, how much of the gas capacity that entered CAISO's interconnection queue in 2016 was eventually built?

@@ -1,0 +1,95 @@
+20INR0096 Desert Rose Solar suspended ['Solar'] capacity_mw 200.0 read MW 200.0
+20INR0202 Rueter Solar suspended ['Solar'] capacity_mw 200.0 read MW 200.0
+20INR0218 Morrow Lake Solar II withdrawn ['Solar'] capacity_mw 50.0 read MW 50.0
+19INR0186 SP TX-12B Phase II withdrawn ['Solar'] capacity_mw 25.0 read MW 25.0
+20INR0059 Cowboy Newt Solar withdrawn ['Solar'] capacity_mw 45.0 read MW 45.0
+19INR0168 Philosun withdrawn ['Solar'] capacity_mw 127.2 read MW 127.2
+20INR0060 Owen Solar withdrawn ['Solar'] capacity_mw 100.0 read MW 100.0
+20INR0065 Highwire Solar withdrawn ['Solar'] capacity_mw 249.0 read MW 249.0
+22INR0201 M-Bar Solar withdrawn ['Solar'] capacity_mw 200.0 read MW 200.0
+19INR0149 Lapetus Solar withdrawn ['Solar'] capacity_mw 50.0 read MW 50.0
+21INR0009 Callisto withdrawn ['Solar'] capacity_mw 300.0 read MW 300.0
+21INR0217 Spectrum Solar withdrawn ['Solar'] capacity_mw 400.0 read MW 400.0
+19INR0167 Gold Creek Solar withdrawn ['Solar'] capacity_mw 140.0 read MW 140.0
+20INR0102 Atascosa I Solar withdrawn ['Solar'] capacity_mw 126.6 read MW 126.6
+20INR0126 Robles Solar withdrawn ['Solar'] capacity_mw 200.0 read MW 200.0
+20INR0106 Wang Solar SLF active ['Solar', 'Battery'] capacity_mw 144.6 read MW 144.6
+21INR0232 Cowboy Solar withdrawn ['Solar'] capacity_mw 152.49 read MW 152.49
+21INR0206 Elrond withdrawn ['Solar'] capacity_mw 313.2 read MW 313.2
+20INR0134 Half Moon Solar (supsended) withdrawn ['Solar'] capacity_mw 181.4 read MW 181.4
+20INR0118 Merrifield Solar withdrawn ['Solar'] capacity_mw 80.0 read MW 80.0
+20INR0111 Dusky Solar withdrawn ['Solar'] capacity_mw 165.0 read MW 165.0
+20INR0215 Double R Solar withdrawn ['Solar'] capacity_mw 280.0 read MW 280.0
+21INR0024 Cunningham Solar 2 withdrawn ['Solar'] capacity_mw 200.0 read MW 200.0
+22INR0001 Cunningham Solar 3 withdrawn ['Solar'] capacity_mw 200.0 read MW 200.0
+21INR0008 Cunningham Solar 1 withdrawn ['Solar'] capacity_mw 200.0 read MW 200.0
+20INR0133 Thickgrass Solar withdrawn ['Solar'] capacity_mw 148.7 read MW 148.7
+20INR0127 Walleye Solar active ['Solar'] capacity_mw 215.2 read MW 215.2
+20INR0128 EK Tipton Solar withdrawn ['Solar'] capacity_mw 120.0 read MW 120.0
+21INR0214 Prickly Pear withdrawn ['Solar'] capacity_mw 102.5 read MW 102.5
+21INR0204 Lumina Solar withdrawn ['Solar'] capacity_mw 313.2 read MW 313.2
+21INR0227 Equinox Solar 2 withdrawn ['Solar'] capacity_mw 200.0 read MW 200.0
+19INR0171 Concho Valley Solar withdrawn ['Solar'] capacity_mw 150.0 read MW 150.0
+20INR0053 Bravepost Solar withdrawn ['Solar'] capacity_mw 200.0 read MW 200.0
+20INR0061 Pflugerville 2 Solar withdrawn ['Solar'] capacity_mw 120.0 read MW 120.0
+19INR0159 Reiher Solar withdrawn ['Solar'] capacity_mw 120.0 read MW 120.0
+20INR0056 Point Mountain Solar withdrawn ['Solar'] capacity_mw 514.0 read MW 514.0
+19INR0189 SP TX-12B Phase III active ['Solar'] capacity_mw 40.0 read MW 40.0
+21INR0020 El Zorro Solar withdrawn ['Solar'] capacity_mw 253.3 read MW 253.3
+21INR0015 Arroyo Del Bisonte Solar suspended ['Solar'] capacity_mw 300.0 read MW 300.0
+20INR0044 French Goldston Solar withdrawn ['Solar'] capacity_mw 144.0 read MW 144.0
+21INR0229 Prospero Solar II operating ['Solar'] capacity_mw 250.0 read MW 250.0
+19INR0185 Lapetus Solar operating ['Solar'] capacity_mw 100.0 read MW 100.0
+20INR0219 Eunice Solar operating ['Solar'] capacity_mw 426.7 read MW 426.7
+21INR0026 Juno Solar (Phase I) operating ['Solar'] capacity_mw 166.12 read MW 166.12
+20INR0101 Westoria Solar operating ['Solar'] capacity_mw 203.35 read MW 203.35
+20INR0098 Danciger Solar operating ['Solar'] capacity_mw 203.2 read MW 203.2
+21INR0205 Radian Solar operating ['Solar', 'Battery'] capacity_mw 327.42 read MW 327.42
+21INR0213 Vancourt Solar operating ['Solar'] capacity_mw 45.73 read MW 45.73
+20INR0086 Arroyo Solar active ['Solar', 'Battery'] capacity_mw 100.0 read MW 100.0
+20INR0050 Castro Solar active ['Solar'] capacity_mw 224.67 read MW 224.67
+20INR0091 Fagus Solar Park 1 SLF active ['Solar', 'Battery'] capacity_mw 166.42 read MW 166.42
+21INR0022 Red Holly Solar active ['Solar', 'Battery'] capacity_mw 260.0 read MW 260.0
+20INR0214 Noble Solar operating ['Solar'] capacity_mw 279.0 read MW 279.0
+19INR0184 Oxy Solar operating ['Solar'] capacity_mw 16.2 read MW 16.2
+20INR0075 Howle Solar withdrawn ['Solar'] capacity_mw 60.0 read MW 60.0
+20INR0081 Strategic Solar 1 operating ['Solar'] capacity_mw 136.85 read MW 136.85
+20INR0205 Roseland Solar active ['Solar'] capacity_mw 254.0 read MW 254.0
+21INR0031 Indigo Solar active ['Solar', 'Battery'] capacity_mw 150.0 read MW 150.0
+21INR0223 Tulsita Solar active ['Solar'] capacity_mw 256.2 read MW 256.2
+21INR0207 Quantum Solar active ['Solar', 'Battery'] capacity_mw 321.66 read MW 321.66
+20INR0164 BPL Files Solar operating ['Solar'] capacity_mw 148.7 read MW 148.7
+20INR0074 Pitts Dudik Solar operating ['Solar'] capacity_mw 49.6 read MW 49.6
+19INR0169 Sun Valley Solar operating ['Solar'] capacity_mw 252.0 read MW 252.0
+20INR0203 Pine Forest Solar active ['Solar'] capacity_mw 301.51 read MW 301.51
+20INR0210 Hopkins Solar operating ['Solar'] capacity_mw 253.08 read MW 253.08
+20INR0208 Signal Solar operating ['Solar'] capacity_mw 51.79 read MW 51.79
+21INR0019 Zier Solar operating ['Solar'] capacity_mw 162.99 read MW 162.99
+20INR0222 Tyson Nick Solar suspended ['Solar'] capacity_mw 90.0 read MW 90.0
+21INR0221 Samson Solar 1 active ['Solar'] capacity_mw 250.0 read MW 250.0
+22INR0203 Delilah Solar 2 active ['Solar'] capacity_mw 317.58 read MW 317.58
+22INR0202 Delilah Solar 1 active ['Solar'] capacity_mw 300.0 read MW 300.0
+20INR0230 Markum Solar operating ['Solar'] capacity_mw 161.54 read MW 161.54
+21INR0203 Eastbell Milam Solar active ['Solar'] capacity_mw 244.86 read MW 244.86
+20INR0082 Vision Solar 1 operating ['Solar'] capacity_mw 129.24 read MW 129.24
+20INR0054 Taygete Solar operating ['Solar'] capacity_mw 255.07 read MW 255.07
+21INR0233 Taygete II Solar operating ['Solar'] capacity_mw 203.8 read MW 203.8
+20INR0162 Diamondback solar active ['Solar'] capacity_mw 203.8 read MW 203.8
+20INR0216 Starr Solar Ranch active ['Solar', 'Battery'] capacity_mw 136.73 read MW 136.73
+20INR0204 BlueBell Solar II operating ['Solar'] capacity_mw 115.0 read MW 115.0
+20INR0080 Frye Solar operating ['Solar', 'Battery'] capacity_mw 502.0 read MW 502.0
+19INR0203 Angelo Solar operating ['Solar'] capacity_mw 195.41 read MW 195.41
+21INR0016 Danish Fields II Solar withdrawn ['Solar'] capacity_mw 201.0 read MW 201.0
+20INR0069 Danish Fields Solar active ['Solar'] capacity_mw 602.8 read MW 602.8
+20INR0130 Plainview Solar operating ['Solar'] capacity_mw 514.0 read MW 514.0
+21INR0220 Maleza Solar active ['Solar', 'Battery'] capacity_mw 254.94 read MW 254.94
+21INR0017 Danish Fields III Solar withdrawn ['Solar'] capacity_mw 201.0 read MW 201.0
+21INR0210 Adamstown Solar active ['Solar'] capacity_mw 250.88 read MW 250.88
+21INR0228 Cottonwood Bayou Solar II withdrawn ['Solar'] capacity_mw 200.0 read MW 200.0
+21INR0021 Green Holly Solar suspended ['Solar'] capacity_mw 413.6 read MW 413.6
+21INR0226 Equinox Solar 1 withdrawn ['Solar'] capacity_mw 200.0 read MW 200.0
+20INR0226 Timberwolf POI A Solar withdrawn ['Solar'] capacity_mw 152.11 read MW 152.11
+active 21 4995.850
+operating 25 5148.790
+suspended 5 1203.600
+withdrawn 40 7184.700

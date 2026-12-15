@@ -357,3 +357,21 @@ def compute(in_dir=None, question=None):      # noqa: F811
     rows, meta = _compute_117(in_dir, question)
     meta["question_text"] = question or ""
     return rows, meta
+
+
+# chain 910 (session 23136, the thirteenth thirty's ob03, a private credit lender's "By MW, how much of the gas capacity that entered CAISO's
+# interconnection queue in 2016 was eventually built?", given no answer: "how much of" asks a share with no share word). The card already
+# reads the MW that entered in a year (session 23021, e13); only the words are added
+MATCH = MATCH[:2] + [tuple(MATCH[2]) + ("how much of the", "how much of it", "what portion", "what part of the")] + MATCH[3:]
+# a count of one is singular (ob03's cohort is one request, a hybrid): "of 1 project", "1 of the projects that left is a hybrid"
+_card_136 = card
+
+
+def card(rows, meta, n):      # noqa: F811
+    out = _card_136(rows, meta, n)
+    for k in ("subtitle", "why"):
+        out[k] = re.sub(r"\bof 1 projects\b", "of 1 project", out[k])
+        if n.get("hybrids") == 1 and meta.get("fuel"):
+            out[k] = out[k].replace(f"1 of the projects that left are hybrids, counted here because they name {meta['fuel']}: their MW",
+                                    f"1 of the projects that left is a hybrid, counted here because it names {meta['fuel']}: its MW")
+    return out
