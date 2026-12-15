@@ -11,6 +11,13 @@ Review page for Samuel: `docs/reviews/review-2026-12-15-large-load.md`.
 
 ## State, newest first
 
+- 11:22 UTC (sessions 24113 to 24116): the reader tried on all filing text already in the repository (chain 900's
+  printed reads, the research pass's 10-Q quotes): 216 development rows of 16 parents, all found again; many rules
+  mended (stage words by clause, thresholds, changes, totals, earlier values, event dates, number words, bullets).
+  The sentence filter widened before the fetch (C925-1 told how a run from an older head rebuilds with no request).
+  PG&E's slides from chain 900's table on the data machine. Part D made ready (`runs/c925/part_d_states.py`). 22
+  tests pass. Still waiting for `wip/c925-extract`; checked by hand between steps (no background watch: the last was
+  stopped for low memory).
 - 11:10 UTC (sessions 24108 to 24112): the background watch for `wip/c925-extract` was stopped by Claude Code for
   low memory (not a fault of the watch); the branch is checked by hand between steps. Added: each row's sentence sha1
   and `runs/c925/verify_rows.py` (every row found again in the kept text, on the data machine); `x_whose` (another
