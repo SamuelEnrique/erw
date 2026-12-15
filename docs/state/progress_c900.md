@@ -120,7 +120,7 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 - 04:42 **Landing D landed:** merge `d4a2956fb` (run 49461265457, checks passed 04:38: the Linux suite, the 168 modules not reached here among them), Vercel success 04:41:48; after snapshot c900-after-land8, compare with c900-before-land8: 29 pages, 0 differences (expected: no visitor page changes). Rows C910-22 to C910-30 and C906-2 to C906-5 marked landed on landing E (`78ed88b91`). The main checkout is left behind on purpose: the data machine's run works in it and pulls with a rebase at its end.
 - 04:43 **Landing E held (decision):** window 910's eighth thirty (`753409b2f` on `wip/c910-notes`, asked 04:39 with no model) finds two answers its mends made worse. Session 23059's year sides (row C910-27, on main since landing D) give "CAISO's solar curtailed in the first quarter of 2025 against the first quarter of 2024" the two whole years, where main refused it by name; session 23063's year revenue (row C910-31, in landing E) gives "in how many months of 2025 did a 2-hour battery in ERCOT earn less than USD 5,000 per MW" the year's total. Window 910 writes that both are mended first. Landing E (`wip/c900-land9`) waits for that mend instead of landing a known wrong answer; C910-27's fault is in the internal Research answers (no visitor page), and its mend lands with E. Window 910's newer rows C910-33 and C910-34 (`1c254978a`) go in with them.
 
-## To finish (15 December, 04:45 UTC, if this window stops)
+## To finish (15 December, 04:43 UTC, if this window stops)
 
 Done: landings A (`b35346485`), B (`d4daecf48`), C (`0c0a2aa62`) and D (`d4a2956fb`), each 0 differences on the 29 live pages; AVERT's
 two tables archived. Left, in this order:
