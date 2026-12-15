@@ -71,6 +71,9 @@ ONLY_WORDS = (" ran only ", " runs only ", " run only ", " running only ", " ope
 MATCH = [FLAT_WORDS + ONLY_WORDS, (" load", " data center ", " datacenter "), (" mw ", "megawatt"),
          ("paid", " pay", "cost", " tons", "tonnes", "co2", "carbon", "dollar", "emission", " bill", "spend")]
 AVOID = ("batter", "storage", "forecast", "on-site", "onsite", "behind the meter", "gas turbine", "retail", "tariff", "delivered")
+# chain 910 (session 23059, the seventh thirty's ic04): "which month of 2025 was cheapest for a flat 100 MW load" asks what the load paid,
+# in the word of a superlative; the months are read by BY_MONTH below
+MATCH[3] = MATCH[3] + ("cheapest", "dearest", "costliest", "priciest", "most expensive", "least expensive")
 # session 23049: a part of the day named by a word, not by two clock hours, is not applied by this answer. Said here (the engine reads
 # NOT_APPLIED) so that the refusal does not rest on the engine's own list of conditions; the nine are the curtailment answer's of session 23038
 PART_OF_DAY = ("solar hours", "sunlight hours", "daylight hours", "daytime hours", "evening hours", "morning hours", "afternoon hours",

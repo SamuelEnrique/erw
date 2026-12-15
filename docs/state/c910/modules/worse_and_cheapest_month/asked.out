@@ -1,0 +1,86 @@
+====================================================================================================
+w01 | Is curtailment in California getting worse year over year?
+log: research: curtailment_year picked (its words: curtail, caiso, how much) || research: the Python file printed 5 numbers, all matched; Stata not run here (no Stata on this machine)
+id: curtailment_year | answers: How much solar and wind did CAISO curtail in 2025, in MWh, against 2024? (no year was named: the latest whole year held)
+sentence: In 2025, CAISO curtailed 3,765,628 MWh of solar and wind (solar 3,482 GWh, wind 283 GWh), up 10.0% from 3,423,377 MWh in 2024; the most in a month was 919,020 MWh, in 2025-03
+why: The ERW's monthly curtailment table, built from CAISO's own daily records by the curtailment method: the twelve months of 2025 summed (no year was named: the latest whole year held). A month is in that table only when every one of its days is held, so nothing is scaled up or filled.
+numbers: {"mwh": 3765627.878, "months": 12, "mwh_year_before": 3423376.593, "solar_mwh": 3482322.883, "wind_mwh": 283304.995, "change_pct": 9.997477, "top_month": "2025-03", "top_month_mwh": 919019.539, "low_month": "2025-11", "low_month_mwh": 27190.414}
+python all matched: True | 5 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "iso_curtailment_monthly", "publisher": "CAISO; ERCOT; SPP", "license": "public", "read": "2026-09-29"}
+seconds: 0.7
+====================================================================================================
+w02 | Is the Southwest Power Pool's wind curtailment getting worse?
+log: research: curtailment_year picked (its words: curtail, caiso, how much) || research: the Python file printed 5 numbers, all matched; Stata not run here (no Stata on this machine)
+id: curtailment_year | answers: How much wind did the Southwest Power Pool curtail in 2025, in MWh, against 2024? (no year was named: the latest whole year held)
+sentence: In 2025, the Southwest Power Pool curtailed 13,389,378 MWh of wind, down 14.0% from 15,568,332 MWh in 2024; the most in a month was 2,381,248 MWh, in 2025-03
+why: The ERW's monthly curtailment table, built from the Southwest Power Pool's own daily records by the curtailment method: the twelve months of 2025 summed (no year was named: the latest whole year held). A month is in that table only when every one of its days is held, so nothing is scaled up or filled.
+numbers: {"mwh": 13389377.705, "months": 12, "mwh_year_before": 15568332.363, "wind_mwh": 13389377.705, "change_pct": -13.99607, "top_month": "2025-03", "top_month_mwh": 2381248.284, "low_month": "2025-08", "low_month_mwh": 279148.864}
+python all matched: True | 5 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "iso_curtailment_monthly", "publisher": "CAISO; ERCOT; SPP", "license": "public", "read": "2026-09-29"}
+seconds: 0.6
+====================================================================================================
+w03 | Did CAISO curtail more solar in 2025 than the year before?
+log: research: curtailment_year picked (its words: curtail, caiso, how much) || research: the Python file printed 5 numbers, all matched; Stata not run here (no Stata on this machine)
+id: curtailment_year | answers: How much solar did CAISO curtail in 2025, in MWh, against 2024? (the year named)
+sentence: In 2025, CAISO curtailed 3,482,323 MWh of solar, up 9.1% from 3,192,600 MWh in 2024; the most in a month was 857,177 MWh, in 2025-03
+why: The ERW's monthly curtailment table, built from CAISO's own daily records by the curtailment method: the twelve months of 2025 summed (the year named). A month is in that table only when every one of its days is held, so nothing is scaled up or filled.
+numbers: {"mwh": 3482322.883, "months": 12, "mwh_year_before": 3192599.949, "solar_mwh": 3482322.883, "change_pct": 9.074827, "top_month": "2025-03", "top_month_mwh": 857176.847, "low_month": "2025-11", "low_month_mwh": 22747.225}
+python all matched: True | 5 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "iso_curtailment_monthly", "publisher": "CAISO; ERCOT; SPP", "license": "public", "read": "2026-09-29"}
+seconds: 0.6
+====================================================================================================
+w04 | Where is curtailment getting worse fastest?
+log: research: curtailment_rise_grids picked (its words: curtail, rise) || research: the Python file printed 8 numbers, all matched; Stata not run here (no Stata on this machine)
+id: curtailment_rise_grids | answers: Where did curtailment of wind and solar rise fastest in the last two years, among the grids held?
+sentence: Of the grids held, curtailment of wind and solar rose fastest in CAISO: 5.63 million MWh in the twelve months to 2026-11, 64% more than the 3.44 million MWh two years before
+why: Wind and solar output curtailed, added over 2025-12 to 2026-11 against 2023-12 to 2024-11: CAISO 3,435,093 MWh to 5,628,407 MWh (63.9%); SPP 15,623,140 MWh to 13,228,525 MWh (-15.3%). The warehouse holds monthly curtailment for these two grids only; ERCOT's is not among them. A rise in curtailed MWh says how much output was turned away, not why.
+numbers: {"caiso_later_mwh": 5628407.299, "caiso_later_from": "2025-12", "caiso_later_to": "2026-11", "caiso_earlier_mwh": 3435092.969, "caiso_earlier_from": "2023-12", "caiso_earlier_to": "2024-11", "caiso_rise_mwh": 2193314.33, "caiso_rise_pct": 63.850217, "spp_later_mwh": 13228524.618, "spp_later_from": "2025-12", "spp_later_to": "2026-11", "spp_earlier_mwh": 15623139.756, "spp_earlier_from": "2023-12", "spp_earlier_to": "2024-11", "spp_rise_mwh": -2394615.138, "spp_rise_pct": -15.327362, "fastest_grid": "CAISO", "fastest_rise_pct": 63.850217}
+python all matched: True | 8 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "iso_curtailment_monthly", "publisher": "CAISO; SPP", "license": "public", "read": "2026-12-02"}
+seconds: 0.6
+====================================================================================================
+m01 | Which month of 2025 was cheapest for a flat 100 MW load at day-ahead prices in CAISO?
+log: research: flat_load_dollars_tons picked (its words: flat,  load,  mw , paid) || research: the Python file printed 14 numbers, all matched; Stata not run here (no Stata on this machine)
+id: flat_load_dollars_tons | answers: What did a flat 100 MW load pay for day-ahead energy, in 2025, on CAISO? (By month: on each grid the month with the highest and the month with the lowest figure are named, and the file holds every month.)
+sentence: A flat 100 MW load in 2025, at day-ahead prices, by month: on CAISO it cost the most in January 2025 (USD 3.34 million) and the least in April 2025 (USD 1.42 million), of the 12 months ranked
+why: By month, each month's figure is of the hours counted in it, a month ranks on its total (a month with fewer days has fewer hours), and of two months level the earlier is named; the months of one grid are not set against another's. On CAISO it cost the most in January 2025, USD 3.34 million over the 744 hours counted in it (USD 44.84 per MWh), and the least in April 2025, USD 1.42 million over 720 hours (USD 19.75 per MWh). The whole period: CAISO USD 30.9 million, over the 8,760 hours it holds (100.0% of the period's 8,760). A flat load takes 100 MW in every hour: 876,000 MWh over those hours. Per MWh, day-ahead energy: CAISO USD 35.23. The price is the day-ahead hourly price at each grid's main hubs (ERCOT's hub average; the plain mean of CAISO's SP15 and NP15; of SPP's North and South hubs). Energy only: no transmission, capacity, delivery or ancillary charge. The figures are of the hours counted, not of the whole period; no missing hour is filled. NYISO, ISO-NE and MISO are held under a license the ERW does not have; PJM's prices are not in the warehouse.
+numbers: {"mw": 100.0, "grids": 1, "hours": 8760, "hours_period": 8760, "caiso_usd": 30863743.92, "caiso_usd_mwh": 35.2326, "mwh": 876000.0, "months_ranked": 12, "months_not_ranked": 0, "caiso_usd_top_month": "2025-01", "caiso_usd_top_month_value": 3336257.94, "caiso_usd_top_month_hours": 744, "caiso_usd_top_month_per_mwh": 44.8422, "caiso_usd_low_month": "2025-04", "caiso_usd_low_month_value": 1421676.42, "caiso_usd_low_month_hours": 720, "caiso_usd_low_month_per_mwh": 19.7455}
+python all matched: True | 14 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "iso_hub_prices_history", "publisher": "CAISO; SPP", "license": "public for the rows read (CAISO, SPP); the table also holds ISO-NE, MISO, NYISO under a license the ERW does not have, not read here", "read": "2026-10-19"}
+table: {"table": "iso_dam_hub_prices", "publisher": "CAISO; ERCOT; SPP", "license": "public for the rows read (CAISO, ERCOT, SPP); the table also holds MISO under a license the ERW does not have, not read here", "read": "2026-12-13"}
+seconds: 5.0
+====================================================================================================
+m02 | Which month of 2025 was the dearest for a flat 100 MW load in ERCOT?
+log: research: flat_load_dollars_tons picked (its words: flat,  load,  mw , paid) || research: the Python file printed 14 numbers, all matched; Stata not run here (no Stata on this machine)
+id: flat_load_dollars_tons | answers: What did a flat 100 MW load pay for day-ahead energy, in 2025, on ERCOT? (By month: on each grid the month with the highest and the month with the lowest figure are named, and the file holds every month.)
+sentence: A flat 100 MW load in 2025, at day-ahead prices, by month: on ERCOT it cost the most in August 2025 (USD 3.03 million) and the least in February 2025 (USD 2.21 million), of the 12 months ranked
+why: By month, each month's figure is of the hours counted in it, a month ranks on its total (a month with fewer days has fewer hours), and of two months level the earlier is named; the months of one grid are not set against another's. On ERCOT it cost the most in August 2025, USD 3.03 million over the 744 hours counted in it (USD 40.69 per MWh), and the least in February 2025, USD 2.21 million over 672 hours (USD 32.85 per MWh). The whole period: ERCOT USD 29.3 million, over the 8,760 hours it holds (100.0% of the period's 8,760). A flat load takes 100 MW in every hour: 876,000 MWh over those hours. Per MWh, day-ahead energy: ERCOT USD 33.50. The price is the day-ahead hourly price at each grid's main hubs (ERCOT's hub average; the plain mean of CAISO's SP15 and NP15; of SPP's North and South hubs). Energy only: no transmission, capacity, delivery or ancillary charge. The figures are of the hours counted, not of the whole period; no missing hour is filled. NYISO, ISO-NE and MISO are held under a license the ERW does not have; PJM's prices are not in the warehouse.
+numbers: {"mw": 100.0, "grids": 1, "hours": 8760, "hours_period": 8760, "ercot_usd": 29343114.0, "ercot_usd_mwh": 33.4967, "mwh": 876000.0, "months_ranked": 12, "months_not_ranked": 0, "ercot_usd_top_month": "2025-08", "ercot_usd_top_month_value": 3027144.0, "ercot_usd_top_month_hours": 744, "ercot_usd_top_month_per_mwh": 40.6874, "ercot_usd_low_month": "2025-02", "ercot_usd_low_month_value": 2207570.0, "ercot_usd_low_month_hours": 672, "ercot_usd_low_month_per_mwh": 32.8507}
+python all matched: True | 14 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "ercot_all_hub_prices_history", "publisher": "ERCOT", "license": "public", "read": "2026-09-26"}
+table: {"table": "iso_dam_hub_prices", "publisher": "CAISO; ERCOT; SPP", "license": "public for the rows read (CAISO, ERCOT, SPP); the table also holds MISO under a license the ERW does not have, not read here", "read": "2026-12-13"}
+seconds: 6.1
+====================================================================================================
+m03 | For a flat 100 MW load, which grid was cheapest in 2025?
+log: research: flat_load_dollars_tons picked (its words: flat,  load,  mw , paid) || research: the Python file printed 9 numbers, all matched; Stata not run here (no Stata on this machine)
+id: flat_load_dollars_tons | answers: What did a flat 100 MW load pay for day-ahead energy, in 2025, on ERCOT, CAISO, SPP?
+sentence: A flat 100 MW load in 2025, at day-ahead prices: SPP USD 25.2 million; ERCOT USD 29.3 million; CAISO USD 30.9 million, over the same 8,760 hours every grid compared holds (100.0% of the period's 8,760)
+why: A flat load takes 100 MW in every hour: 876,000 MWh over those hours. Per MWh, day-ahead energy: SPP USD 28.72; ERCOT USD 33.50; CAISO USD 35.23. The lowest cost was on SPP and the highest on CAISO, USD 5.71 million apart. The price is the day-ahead hourly price at each grid's main hubs (ERCOT's hub average; the plain mean of CAISO's SP15 and NP15; of SPP's North and South hubs). Energy only: no transmission, capacity, delivery or ancillary charge. The figures are of the hours counted, not of the whole period; no missing hour is filled. NYISO, ISO-NE and MISO are held under a license the ERW does not have; PJM's prices are not in the warehouse.
+numbers: {"mw": 100.0, "grids": 3, "hours": 8760, "hours_period": 8760, "caiso_usd": 30863743.92, "caiso_usd_mwh": 35.2326, "ercot_usd": 29343114.0, "ercot_usd_mwh": 33.4967, "spp_usd": 25154657.96, "spp_usd_mwh": 28.7154, "mwh": 876000.0, "lowest_cost_grid": "SPP", "highest_cost_grid": "CAISO", "usd_apart": 5709085.96}
+python all matched: True | 9 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "ercot_all_hub_prices_history", "publisher": "ERCOT", "license": "public", "read": "2026-09-26"}
+table: {"table": "iso_hub_prices_history", "publisher": "CAISO; SPP", "license": "public for the rows read (CAISO, SPP); the table also holds ISO-NE, MISO, NYISO under a license the ERW does not have, not read here", "read": "2026-11-28"}
+table: {"table": "iso_dam_hub_prices", "publisher": "CAISO; ERCOT; SPP", "license": "public for the rows read (CAISO, ERCOT, SPP); the table also holds MISO under a license the ERW does not have, not read here", "read": "2026-12-13"}
+seconds: 15.4
+====================================================================================================
+m04 | For the same flat load, how far apart are the cheapest and the dearest grid this year?
+log: research: flat_load_spread_grids picked (its words: flat, grid) || research: the Python file printed 7 numbers, all matched; Stata not run here (no Stata on this machine)
+id: flat_load_spread_grids | answers: For the same flat load, how far apart are the cheapest and the dearest public grid, in USD per MWh, this year?
+sentence: For the same flat load bought day-ahead this year, ERCOT cost USD 34.07 per MWh and SPP USD 31.17, USD 2.90 apart, over the same 8,238 hours
+why: Mean day-ahead price over every hour from 2026-01-01T00:00 UTC to 2026-12-14T05:00 UTC that all five hubs hold, each grid the plain mean of its main hubs: SPP USD 31.17; CAISO USD 31.80; ERCOT USD 34.07. By hub: SPP South hub USD 28.17; CAISO SP15 USD 29.53; CAISO NP15 USD 34.06; ERCOT hub average USD 34.07; SPP North hub USD 34.17. Within one grid the hubs can sit further apart than the grids do: SPP North hub and SPP South hub are USD 6.00 apart. Only the grids whose prices the ERW may show are compared: NYISO, ISO-NE and MISO are held under a license the ERW does not have, and PJM's prices are not in the warehouse. Day-ahead energy only: no transmission, capacity or delivery charge.
+numbers: {"hours": 8238, "first_hour_utc": "2026-01-01T00:00:00Z", "last_hour_utc": "2026-12-14T05:00:00Z", "cheapest_grid": "SPP", "cheapest_grid_usd_mwh": 31.17, "dearest_grid": "ERCOT", "dearest_grid_usd_mwh": 34.07, "grid_spread_usd_mwh": 2.9, "cheapest_hub": "SPP South hub", "cheapest_hub_usd_mwh": 28.17, "dearest_hub": "SPP North hub", "dearest_hub_usd_mwh": 34.17, "hub_spread_usd_mwh": 6.0, "ercot_usd_mwh": 34.07, "caiso_usd_mwh": 31.8, "spp_usd_mwh": 31.17}
+python all matched: True | 7 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "ercot_all_hub_prices_history", "publisher": "ERCOT", "license": "public", "read": "2026-12-12"}
+table: {"table": "iso_hub_prices_history", "publisher": "CAISO; SPP", "license": "public for the rows read (CAISO, SPP); the table also holds ISO-NE, MISO, NYISO under a license the ERW does not have, not read here", "read": "2026-12-13"}
+table: {"table": "iso_dam_hub_prices", "publisher": "CAISO; ERCOT; SPP", "license": "public for the rows read (CAISO, ERCOT, SPP); the table also holds MISO under a license the ERW does not have, not read here", "read": "2026-12-13"}
+seconds: 14.7
