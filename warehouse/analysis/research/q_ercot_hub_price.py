@@ -1222,3 +1222,144 @@ def card(rows, meta, n):      # noqa: F811
                    (" On-peak is read as the question defines it, the days and the clock hours it names; the tables hold no definition of "
                     "their own." if meta.get("onpeak") else ""))
     return out
+
+
+# chain 910 (session 23168, the fifteenth thirty's qe01, a trader's "In 2025, in how many hours did the day-ahead price at ERCOT's Houston hub
+# exceed the West hub's by more than $20/MWh?", refused for naming two hubs). Two of the four hubs named with a margin between them ("exceed
+# ... by more than $20", "more than $20 above") are read hour by hour: the day-ahead hours (or, with real-time named, the 15-minute intervals)
+# of the year or month named, Central prevailing time, in which the first hub's price less the second's passed the margin; the hours paired
+# are those both hubs hold, each hub holding 99 percent of the period's. With the hours above at all, the mean gap, each hub's mean and the
+# largest gap. A margin below ("more than $20 below") counts the other way round. "At least" counts a gap equal to the margin
+_HUB_WORD_168 = {"HB_NORTH": "north", "HB_HOUSTON": "houston", "HB_SOUTH": "south", "HB_WEST": "west"}
+_NUM_168 = r"(?:usd\s*|\$\s*)?(\d[\d,]*(?:\.\d+)?)\s*(?:usd|dollars|\$)?(?:\s*(?:/|per|a)\s*mwh)?"
+MARGIN_168 = re.compile(rf"\bby\s+(more than|over|at least|upwards of|no less than)\s+{_NUM_168}|"
+                        rf"\b(more than|over|at least|no less than)\s+{_NUM_168}\s+(above|over|higher than|more than|below|under|lower than|less than)\b",
+                        re.IGNORECASE)
+_compute_168 = compute
+_numbers_168 = numbers
+_card_168 = card
+
+
+def _two_hubs_168(question):
+    """(first hub, second hub, margin USD, at_least, market) when two hubs and a margin between them are named, else None."""
+    q = " " + re.sub(r"\s+", " ", re.sub(r"[^a-z0-9$./ ]+", " ", (question or "").lower())) + " "
+    m = MARGIN_168.search(q)
+    if not m:
+        return None
+    pos = sorted((q.find(f" {w} "), h) for h, w in _HUB_WORD_168.items() if f" {w} " in q)
+    if len(pos) != 2:
+        return None
+    word = (m.group(1) or m.group(3)).lower()
+    value = float((m.group(2) or m.group(4)).replace(",", ""))
+    below = bool(m.group(5)) and m.group(5).lower() in ("below", "under", "lower than", "less than")
+    below = below or bool(re.search(r"\b(?:fell|was|were|ran|traded|sat)\s+below\b|\bbelow\b[^.?]{0,40}\bby\b", q)) and not m.group(5)
+    a, b = pos[0][1], pos[1][1]
+    if below:
+        a, b = b, a
+    market = "rtm" if re.search(r"\breal[- ]?time\b", q) and not re.search(r"\bday[- ]?ahead\b", q) else "dam"
+    if re.search(r"\breal[- ]?time\b", q) and re.search(r"\bday[- ]?ahead\b", q):
+        raise NoData("the question names both markets with two hubs; this answer sets two hubs against each other in one market at a time")
+    return a, b, value, word in ("at least", "no less than"), market
+
+
+def compute(in_dir=None, question=None):      # noqa: F811
+    two = _two_hubs_168(question)
+    if two is None:
+        return _compute_168(in_dir, question)
+    a, b, margin, at_least, market = two
+    q = (question or "").lower()
+    month = named_month(question)
+    years = sorted(set(re.findall(r"\b((?:19|20)\d\d)\b", q)))
+    if month:
+        start = pd.Timestamp(month + "-01", tz=TZ)
+        end, label = start + pd.DateOffset(months=1), start.strftime("%B %Y")
+    elif len(years) == 1:
+        start, end, label = pd.Timestamp(f"{years[0]}-01-01", tz=TZ), pd.Timestamp(f"{int(years[0]) + 1}-01-01", tz=TZ), years[0]
+    else:
+        raise NoData("the question sets two hubs against each other and names no single year or month (with its year); this answer reads one")
+    var = "spp_dam" if market == "dam" else "spp_rtm"
+    step = pd.Timedelta(hours=1) if market == "dam" else pd.Timedelta(minutes=15)
+    ents = {f"ercot:{a}", f"ercot:{b}"}
+    d = read_table(TABLES[0], in_dir, keep=lambda c: c["entity"].isin(ents) & (c["variable"] == var))
+    if d.empty:
+        raise NoData(f"no {var} rows of the two hubs named")
+    d["t"] = pd.to_datetime(d["ts_utc"], utc=True)
+    s_utc, e_utc = start.tz_convert("UTC"), end.tz_convert("UTC")
+    if d["t"].max() < e_utc:
+        raise NoData(f"{label} is not over in the table (its newest {'hour' if market == 'dam' else 'interval'} held is "
+                     f"{d['t'].max().tz_convert(TZ).strftime('%Y-%m-%d %H:%M')} Central)")
+    d = d[(d["t"] >= s_utc) & (d["t"] < e_utc)].drop_duplicates(["entity", "t"])
+    slots = int((e_utc - s_utc) / step)
+    by = {e: g.set_index("t")["value"].astype(float) for e, g in d.groupby("entity")}
+    for h in (a, b):
+        held = len(by.get(f"ercot:{h}", ()))
+        if held < 0.99 * slots:
+            raise NoData(f"{HUBS[h][0]} holds {held:,} of the {slots:,} {'day-ahead hours' if market == 'dam' else 'real-time intervals'} of {label}, "
+                         "under the 99 percent this answer reads")
+    j = pd.concat([by[f"ercot:{a}"].rename("a"), by[f"ercot:{b}"].rename("b")], axis=1, join="inner").sort_index()
+    read = d["retrieved_at"].max()
+    # the columns the single-hub lines of the reproducing script read are kept, the market named so that those lines read no row
+    rows = [{"ts_utc": t.strftime("%Y-%m-%dT%H:%M:%SZ"), "interval_start_utc": t.strftime("%Y-%m-%dT%H:%M:%SZ"), "usd_mwh": va,
+             "time_central": t.tz_convert(TZ).strftime("%Y-%m-%d %H:%M"), "market": "two hubs, " + ("day-ahead" if market == "dam" else "real-time"),
+             "hub_a": a, "hub_b": b, "hub_a_usd": va, "hub_b_usd": vb, "gap_usd": round(va - vb, 6), "margin_usd": margin, "at_least": int(at_least),
+             "slots_period": slots, "table": TABLES[0], "read": read} for t, va, vb in zip(j.index, j["a"], j["b"])]
+    what = "day-ahead hours" if market == "dam" else "real-time intervals"
+    return rows, {"tables": [table_line(TABLES[0], in_dir)], "two_hubs": (a, b), "margin": margin, "at_least": at_least, "market": market,
+                  "label": label, "slots": slots, "what": what,
+                  "asks": f"In how many {what} of {label} was the {'day-ahead' if market == 'dam' else 'real-time'} price at {HUBS[a][0]} "
+                          f"{'at least' if at_least else 'more than'} USD {fmt(margin, 2)} per MWh above {HUBS[b][0]}'s (Central prevailing time)?"}
+
+
+def numbers(rows):      # noqa: F811
+    if not rows or "gap_usd" not in rows[0]:
+        return _numbers_168(rows)
+    m, al = rows[0]["margin_usd"], rows[0]["at_least"]
+    gaps = [r["gap_usd"] for r in rows]
+    top = max(rows, key=lambda r: r["gap_usd"])
+    return {"paired": len(rows), "slots_period": rows[0]["slots_period"],
+            "above_margin": sum(1 for g in gaps if (g >= m if al else g > m)), "above_zero": sum(1 for g in gaps if g > 0),
+            "below_zero": sum(1 for g in gaps if g < 0), "gap_mean_usd": round(sum(gaps) / len(gaps), 6),
+            "hub_a_mean_usd": round(sum(r["hub_a_usd"] for r in rows) / len(rows), 6), "hub_b_mean_usd": round(sum(r["hub_b_usd"] for r in rows) / len(rows), 6),
+            "gap_max_usd": top["gap_usd"], "gap_max_time": top["time_central"]}
+
+
+def card(rows, meta, n):      # noqa: F811
+    if not meta.get("two_hubs"):
+        return _card_168(rows, meta, n)
+    a, b = meta["two_hubs"]
+    an, bn = HUBS[a][0].replace("ERCOT's ", ""), HUBS[b][0].replace("ERCOT's ", "")
+    mk = "day-ahead" if meta["market"] == "dam" else "real-time"
+    unit = "hours" if meta["market"] == "dam" else "intervals"
+    sub = (f"In {meta['label']}, ERCOT's {mk} price at the {an} was {'at least' if meta['at_least'] else 'more than'} ${fmt(meta['margin'], 0 if meta['margin'] == round(meta['margin']) else 2)} per MWh "
+           f"above the {bn}'s in {fmt(n['above_margin'], 0)} of the {fmt(n['paired'], 0)} {unit} both hubs hold ({fmt(n['above_margin'] / n['paired'] * 100, 1)}%; "
+           f"the period has {fmt(n['slots_period'], 0)}). The {an} was above the {bn} at all in {fmt(n['above_zero'], 0)} {unit} and below it in "
+           f"{fmt(n['below_zero'], 0)}; on average it was ${fmt(abs(n['gap_mean_usd']), 2)} {'above' if n['gap_mean_usd'] >= 0 else 'below'} "
+           f"(${fmt(n['hub_a_mean_usd'], 2)} against ${fmt(n['hub_b_mean_usd'], 2)}), and the widest gap was ${fmt(n['gap_max_usd'], 2)}, in the "
+           f"{'hour' if meta['market'] == 'dam' else 'interval'} beginning {n['gap_max_time']} Central")
+    why = (f"ERCOT's settlement point prices at its trading hubs (ercot_all_hub_prices_history, {'spp_dam, each hour' if meta['market'] == 'dam' else 'spp_rtm, each 15-minute interval'}): "
+           f"for each {unit[:-1]} of {meta['label']} in Central prevailing time that both hubs hold, the {an}'s price less the {bn}'s. {'An hour' if unit == 'hours' else 'An interval'} is counted "
+           f"when that gap is {'at least' if meta['at_least'] else 'more than'} the margin asked"
+           + (" (a gap equal to it counts)" if meta["at_least"] else " (a gap equal to it does not)")
+           + f". Each hub holds at least 99 percent of the period's {unit}; none is filled. The gap is between two hubs' prices, not a cost of moving "
+           "power between them.")
+    chart = {"kind": "bars_free", "x": [f"over ${fmt(meta['margin'], 0)}", "above at all", "below"], "x_label": f"{an} against the {bn}, {meta['label']}",
+             "series": [{"name": unit.title(), "type": "bar", "unit": unit, "values": [n["above_margin"], n["above_zero"], n["below_zero"]]}],
+             "y_left_label": unit, "decimals": 0}
+    return {"title": TITLE, "subtitle": sub, "why": why, "chart": chart,
+            "callouts": [callout(f"{an} over the {bn}", f"{unit} paired", fmt(n["paired"], 0), f"{unit} over ${fmt(meta['margin'], 0)}", fmt(n["above_margin"], 0))]}
+
+
+PY = PY + '''if "gap_usd" in d.columns:      # session 23168: two hubs' prices, hour by hour, and the gap counted against a margin
+    m, al = d["margin_usd"].iloc[0], d["at_least"].iloc[0]
+    print("paired=%d" % len(d))
+    print("above_margin=%d" % ((d["gap_usd"] >= m) if al else (d["gap_usd"] > m)).sum())
+    print("above_zero=%d" % (d["gap_usd"] > 0).sum())
+    print("below_zero=%d" % (d["gap_usd"] < 0).sum())
+    print("gap_mean_usd=%.6f" % d["gap_usd"].mean())
+    print("hub_a_mean_usd=%.6f" % d["hub_a_usd"].mean())
+    print("hub_b_mean_usd=%.6f" % d["hub_b_usd"].mean())
+    print("gap_max_usd=%.6f" % d["gap_usd"].max())
+'''
+# session 23168: "at least $25 above the West hub's" (or "by at least $25") is a margin between two hubs this answer now reads (engine: words)
+CONDITIONS_READ = tuple(CONDITIONS_READ) + (r"\bat least \d[\d .]*(?:usd |dollars )?(?:(?:per |a )?mwh )?(?:above|over|higher than|more than|below|under|"
+                                            r"lower than|less than)\b", r"\bby at least \d")
