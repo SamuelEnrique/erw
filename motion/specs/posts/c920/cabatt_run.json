@@ -1120,8 +1120,17 @@
   "ig": {
    "safeTop": 0,
    "safeBottom": 190,
-   "scale": 1.1,
-   "titleLines": 4
+   "scale": 1.2,
+   "titleLines": 4,
+   "endWords": [
+    "average, 7 to 8 pm, 2026:",
+    "batteries 7.7 GW",
+    "gas plants 7.2 GW"
+   ],
+   "endAt": {
+    "px": 0.64,
+    "py": 0.0
+   }
   }
  },
  "facts": {

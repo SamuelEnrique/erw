@@ -3,7 +3,7 @@
  "kind": "bars",
  "title": "Texas's busiest hour this year, 91.1 GW, was 5.5 GW above any year's since 2019",
  "titleLines": 3,
- "source": "Source: EIA-930 hourly demand of ERCOT's balancing area, via ERW (eia930_ba_demand_hourly), Central time; the hourly record begins in July 2018. 2026 to 13 December. Texas's summer (June to August, NOAA statewide) was 2.0 degrees F hotter than 2025's and 1.0 cooler than 2023's.",
+ "source": "Source: EIA-930 hourly demand of ERCOT's balancing area, via ERW (eia930_ba_demand_hourly), Central time; the hourly record begins in July 2018. 2026 to 13 December. Texas's summer (June to August, NOAA statewide) was 2.0 degrees F hotter than 2025's and 1.0 cooler than 2023's. Drawn from 1 June: 2025's line starts at 1, its one hour above 80 GW before June (20 February 2025).",
  "rows": [
   {
    "label": "2019",

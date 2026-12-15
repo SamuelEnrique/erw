@@ -6,63 +6,56 @@
  "source": "Source: EIA, monthly retail sales of electricity (Form EIA-861M), via ERW (eia_retail_electricity_prices, eia_retail_sales_monthly). Average household price a kWh, the whole of 2025 against the whole of 2020, weighted by households' use each month. Before inflation: the warehouse holds no price index.",
  "rows": [
   {
-   "label": "Iowa",
-   "value": 9.367,
-   "display": "+9%",
+   "label": "Iowa 2020",
+   "value": 12.4582,
+   "display": "12.5",
    "tone": "mark",
    "tick": true,
-   "name": "Iowa"
+   "name": "Iowa, 2020"
   },
   {
-   "label": "Nebraska",
-   "value": 11.65,
-   "display": "+12%",
-   "tone": "mark",
-   "tick": true,
-   "name": "Nebraska"
-  },
-  {
-   "label": "US",
-   "value": 31.012,
-   "display": "+31%",
+   "label": "Iowa 2025",
+   "value": 13.6251,
+   "display": "13.6",
    "tone": "ink",
    "tick": true,
-   "name": "US"
+   "name": "Iowa, 2025"
   },
   {
-   "label": "Ohio",
-   "value": 37.569,
-   "display": "+38%",
+   "label": "US 2020",
+   "value": 13.1558,
+   "display": "13.2",
    "tone": "mark",
    "tick": true,
-   "name": "Ohio"
+   "name": "United States, 2020"
   },
   {
-   "label": "California",
-   "value": 53.324,
-   "display": "+53%",
+   "label": "US 2025",
+   "value": 17.2356,
+   "display": "17.2",
+   "tone": "ink",
+   "tick": true,
+   "name": "United States, 2025"
+  },
+  {
+   "label": "DC 2020",
+   "value": 12.6335,
+   "display": "12.6",
    "tone": "mark",
    "tick": true,
-   "name": "California"
+   "name": "Washington DC, 2020"
   },
   {
-   "label": "Maine",
-   "value": 64.738,
-   "display": "+65%",
-   "tone": "mark",
-   "tick": true,
-   "name": "Maine"
-  },
-  {
-   "label": "Washington DC",
-   "value": 73.509,
-   "display": "+74%",
+   "label": "DC 2025",
+   "value": 21.9203,
+   "display": "21.9",
    "tone": "cardinal",
    "tick": true,
-   "name": "Washington DC"
+   "name": "Washington DC, 2025"
   }
  ],
- "yMax": 82,
+ "yMax": 25,
+ "lead": 1,
  "yTicks": [
   {
    "v": 0,
@@ -70,30 +63,37 @@
   }
  ],
  "ticker": {
-  "prefix": "+",
-  "decimals": 0,
-  "suffix": "%",
+  "prefix": "",
+  "decimals": 1,
+  "suffix": "",
   "series": 0,
-  "words": "rise in the price a kWh households paid,\n2025 against 2020, before inflation,"
+  "words": "cents a kWh households paid,\nbefore inflation,"
  },
+ "tickerIn": true,
  "shapes": {
   "ig": {
    "safeTop": 0,
    "safeBottom": 190,
    "scale": 1.1,
-   "titleLines": 4
+   "titleLines": 4,
+   "tickerIn": true
   }
  },
  "facts": {
   "question": "q88",
-  "pct": {
-   "IA": 9.366633840921622,
-   "NE": 11.649754441584026,
-   "US": 31.01218580709959,
-   "OH": 37.5690863719127,
-   "CA": 53.32368250353703,
-   "ME": 64.7383862356233,
-   "DC": 73.5094672527634
+  "cents": {
+   "IA": [
+    12.458228072753858,
+    13.625144679395618
+   ],
+   "US": [
+    13.155760722062478,
+    17.23564968152592
+   ],
+   "DC": [
+    12.633508226027644,
+    21.920332818314602
+   ]
   }
  },
  "frames": 300

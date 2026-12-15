@@ -102,19 +102,24 @@ def since_2020():
          "legend": {"fall": "no state fell", "rise": "cents added: darkest +10 and over"},
          "shapes": {"ig": dict(REELS["ig"], titleLines=5)},
          "facts": {"question": "q88", "us_cents": usc, "most": oc[-1]}})
-    pick = ["IA", "NE", "US", "OH", "CA", "ME", "DC"]
-    allp = dict(pct, US=us)
-    name = lambda s: "US" if s == "US" else GRID[s][2]
-    rows_ = [{"label": name(s), "value": round(allp[s], 3), "display": sgn(round(allp[s]), 0), "tone": "ink" if s == "US" else "cardinal" if s == "DC" else "mark",
-              "tick": True, "name": name(s)} for s in pick]
-    check("since 2020: bars rise left to right", sum(1 for a, b in zip(pick, pick[1:]) if allp[a] > allp[b]), 0)
+    # the second chart: what households paid a kWh in 2020 and in 2025, Iowa, the US and Washington DC (a percent bar of seven places left a wedge of empty frame)
+    c = {st: (p[st][0] / 10, p[st][1] / 10) for st in ("IA", "US", "DC")}
+    check("since 2020: US cents 2020", round(c["US"][0], 2), 13.16); check("since 2020: US cents 2025", round(c["US"][1], 2), 17.24)
+    for st in ("IA", "DC"):
+        check(f"since 2020: {st} rise from its cents", round((c[st][1] / c[st][0] - 1) * 100, 6), round(f[f"{st}_RES_pct"], 6))
+    nm = {"IA": "Iowa", "US": "US", "DC": "DC"}
+    rows_ = []
+    for st in ("IA", "US", "DC"):
+        rows_.append({"label": f"{nm[st]} 2020", "value": round(c[st][0], 4), "display": f"{c[st][0]:.1f}", "tone": "mark", "tick": True, "name": f"{GRID[st][2] if st != 'US' else 'United States'}, 2020"})
+        rows_.append({"label": f"{nm[st]} 2025", "value": round(c[st][1], 4), "display": f"{c[st][1]:.1f}", "tone": "cardinal" if st == "DC" else "ink", "tick": True,
+                      "name": f"{GRID[st][2] if st != 'US' else 'United States'}, 2025"})
     put({"id": "since20_bars", "kind": "bars",
          "title": f"Since 2020 the household price of electricity rose {pct['IA']:.0f}% in Iowa and {pct['DC']:.0f}% in Washington DC",
-         "titleLines": 3, "source": src, "rows": rows_, "yMax": 82,
+         "titleLines": 3, "source": src, "rows": rows_, "yMax": 25, "lead": 1,
          "yTicks": [{"v": 0, "label": "0"}],
-         "ticker": {"prefix": "+", "decimals": 0, "suffix": "%", "series": 0, "words": "rise in the price a kWh households paid,\n2025 against 2020, before inflation,"},
-         "shapes": {"ig": dict(REELS["ig"], titleLines=4)},
-         "facts": {"question": "q88", "pct": {s: allp[s] for s in pick}}})
+         "ticker": {"prefix": "", "decimals": 1, "suffix": "", "series": 0, "words": "cents a kWh households paid,\nbefore inflation,"},
+         "tickerIn": True, "shapes": {"ig": dict(REELS["ig"], titleLines=4, tickerIn=True)},
+         "facts": {"question": "q88", "cents": c}})
 
 
 # ---- heating oil and propane (q90) ----------------------------------------------------------------------------------------
@@ -179,7 +184,8 @@ def ca_batteries():
          "series": [{"name": "2026", "tone": "cardinal", "values": c26, "nameV": 185},
                     {"name": "2025", "tone": "mark", "values": c25, "nameV": 160}],
          "ticker": {"prefix": "", "decimals": 0, "suffix": "", "series": 0, "words": "days batteries beat gas plants from\n7 to 8 pm in California, by"},
-         "shapes": {"ig": dict(REELS["ig"], titleLines=4)},
+         "shapes": {"ig": dict(REELS["ig"], titleLines=4, scale=1.2, endWords=["average, 7 to 8 pm, 2026:", f"batteries {mean('bat26'):.1f} GW", f"gas plants {mean('gas26'):.1f} GW"],
+                               endAt={"px": 0.64, "py": 0.0})},
          "facts": {"question": "q96"}})
     rows_ = [{"label": "Gas 2025", "value": round(mean("gas25"), 4), "display": f"{mean('gas25'):.1f}", "tone": "mark", "tick": True, "name": "gas plants, 2025"},
              {"label": "Batteries 2025", "value": round(mean("bat25"), 4), "display": f"{mean('bat25'):.1f}", "tone": "mark", "tick": True, "name": "batteries, 2025"},
@@ -198,28 +204,34 @@ def ca_batteries():
 # ---- Texas's hours above 80 GW (q84), a trade note ------------------------------------------------------------------------
 def texas_80():
     w = by_role("q84"); f = G["q84"]
-    mds = days_to()
-    h26 = cumulative([r["label"] for r in w["h26"]], mds); h25 = cumulative([r["label"] for r in w["h25"]], mds)
+    mds = [m for m in days_to() if "06-01" <= m <= "10-31"]   # every 2026 hour above 80 GW falls June to October (checked below); a run from January sat flat for half the film
+    h26 = cumulative([r["label"] for r in w["h26"]], mds)
+    early25 = [r["label"] for r in w["h25"] if r["label"][5:10] < "06-01"]
+    same("texas: 2025's one hour before June", early25, ["2025-02-20 07:00"])
+    h25 = [len(early25) + v for v in cumulative([r["label"] for r in w["h25"]], mds)]   # the 2025 line starts at 1: the hour of 20 February 2025
+    check("texas: 2026 hours outside June to October", sum(1 for r in w["h26"] if not "06-01" <= r["label"][5:10] <= "10-31"), 0)
+    check("texas: 2025 hours after October", sum(1 for r in w["h25"] if r["label"][5:10] > "10-31"), 0)
     check("texas: hours 2026", h26[-1], f["hours26"]); check("texas: hours 2025 (whole year)", len(w["h25"]), f["hours25"])
     check("texas: no 2025 hour after 13 December", h25[-1], len(w["h25"]))
     yr = {r["label"]: float(r["value"]) / 1000 for r in w["ymax_before"]}
     yr["2026"] = float(w["max26"][0]["value"]) / 1000
     check("texas: 2026 max", round(yr["2026"] * 1000, 3), round(f["max26_mw"], 3))
+    same("texas: busiest hour said 22 July, 5 pm Central", f["max26_hour"], "2026-07-22 17:00")
     check("texas: max before", round(max(v for k, v in yr.items() if k != "2026") * 1000, 3), round(f["max_2019_2025_mw"], 3))
     src = ("Source: EIA-930 hourly demand of ERCOT's balancing area, via ERW (eia930_ba_demand_hourly), Central time; the hourly record begins in July 2018. "
            f"2026 to 13 December. Texas's summer (June to August, NOAA statewide) was {f['summer26_vs_25_degF']:.1f} degrees F hotter than 2025's and "
-           f"{-f['summer26_vs_23_degF']:.1f} cooler than 2023's.")
+           f"{-f['summer26_vs_23_degF']:.1f} cooler than 2023's. Drawn from 1 June: 2025's line starts at 1, its one hour above 80 GW before June (20 February 2025).")
     lab = lambda m: f"{int(m[3:5])} {MON[int(m[:2]) - 1]}"
     put({"id": "tx80_run", "kind": "run",
-         "title": f"Texas's grid used more than 80 GW for {h26[-1]} hours this year, against {f['hours25']:.0f} in all of 2025",
+         "title": f"Texas's grid used more than 80 GW for {h26[-1]} hours this year, all from June to October, against {f['hours25']:.0f} in 2025",
          "titleLines": 3, "source": src, "x": [lab(m) for m in mds],
-         "xTicks": [{"i": i, "label": MON[int(m[:2]) - 1]} for i, m in enumerate(mds) if m[3:5] == "01" and int(m[:2]) % 2 == 1],
-         "runYMin": 0, "yMax": 760,
+         "xTicks": [{"i": i, "label": MON[int(m[:2]) - 1]} for i, m in enumerate(mds) if m[3:5] == "01"],
+         "runYMin": 0, "yMax": 700,
          "yTicks": [{"v": 0, "label": "0"}, {"v": 200, "label": "200"}, {"v": 400, "label": "400 hours"}, {"v": 600, "label": "600"}],
-         "series": [{"name": "2026", "tone": "cardinal", "values": h26, "nameV": 520},
-                    {"name": "2025", "tone": "mark", "values": h25, "nameV": 440}],
+         "series": [{"name": "2026", "tone": "cardinal", "values": h26, "nameV": 600},
+                    {"name": "2025", "tone": "mark", "values": h25, "nameI": mds.index("10-01")}],
          "ticker": {"prefix": "", "decimals": 0, "suffix": "", "series": 0, "words": "hours ERCOT's demand was above\n80 GW, by"},
-         "shapes": {"ig": dict(REELS["ig"], titleLines=4)},
+         "shapes": {"ig": dict(REELS["ig"], titleLines=4, scale=1.2, yMax=660, endWords=[f"busiest hour: {f['max26_mw'] / 1000:.1f} GW,", "22 July, 5 pm Central"], endAt={"px": 0.5, "py": 0.2})},
          "facts": {"question": "q84"}})
     ys = sorted(yr)
     rows_ = [{"label": y, "value": round(yr[y], 3), "display": f"{yr[y]:.1f}", "tone": "cardinal" if y == "2026" else "mark", "tick": True, "name": y} for y in ys]

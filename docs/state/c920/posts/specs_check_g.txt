@@ -10,7 +10,10 @@ ok   since 2020: least: said 'IA', figure 'IA'
 ok   since 2020: places: said 51, figure 51
 ok   since 2020: none fell: said 0, figure 0
 ok   since 2020: every tile held: said 51, figure 51
-ok   since 2020: bars rise left to right: said 0, figure 0
+ok   since 2020: US cents 2020: said 13.16, figure 13.16
+ok   since 2020: US cents 2025: said 17.24, figure 17.24
+ok   since 2020: IA rise from its cents: said 9.366634, figure 9.366634
+ok   since 2020: DC rise from its cents: said 73.509467, figure 73.509467
 ok   heating oil: October 2012: said 4.005, figure 4.005
 ok   propane: October 2012: said 2.199667, figure 2.199667
 ok   heating oil: October 2013: said 3.836667, figure 3.836667
@@ -53,8 +56,12 @@ ok   batteries: mean gas26: said 7.233974, figure 7.233974
 ok   batteries: mean bat25: said 6.345541, figure 6.345541
 ok   batteries: mean gas25: said 8.033807, figure 8.033807
 ok   batteries: 2026 above gas: said 1, figure 1
+ok   texas: 2025's one hour before June: said ['2025-02-20 07:00'], figure ['2025-02-20 07:00']
+ok   texas: 2026 hours outside June to October: said 0, figure 0
+ok   texas: 2025 hours after October: said 0, figure 0
 ok   texas: hours 2026: said 636, figure 636
 ok   texas: hours 2025 (whole year): said 118, figure 118
 ok   texas: no 2025 hour after 13 December: said 118, figure 118
 ok   texas: 2026 max: said 91075.0, figure 91075.0
+ok   texas: busiest hour said 22 July, 5 pm Central: said '2026-07-22 17:00', figure '2026-07-22 17:00'
 ok   texas: max before: said 85544.0, figure 85544.0
