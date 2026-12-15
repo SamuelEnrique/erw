@@ -1,0 +1,16 @@
+pa01 answered ercot_hub_price
+pa02 answered ercot_as_price_year
+pa03 answered ercot_hub_price
+pa04 answered battery_capacity
+pa05 refused 
+pb01 answered treasury_yield_year
+pb02 answered queue_outcomes
+pb03 answered ercot_hub_price
+pb04 answered flat_load_dollars_tons
+pb05 refused 
+pc01 answered retail_power
+pc02 answered battery_capacity
+pc03 answered capacity_states
+pc04 refused 
+pc05 refused 
+{"answered": 11, "refused": 4, "for the planner": 0, "right_refusals": 3, "usd": 0.0, "questions": 15, "reproduced": 11}

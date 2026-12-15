@@ -4,10 +4,27 @@ For Samuel. Short bullets. Kept current; the state now is first, then each part 
 
 **Nothing landed. Nothing was sent. No model API was called: USD 0. Everything is on branches** (`wip/c910-notes`, `wip/c910-research`, `wip/c910-research-land`, `wip/c910-extraction`). No page a visitor sees changed and no table was written.
 
-## Since 10:26 UTC 15 December (02:26 PST): the third sitting, newest first (last line written 20:05 UTC)
+## Since 10:26 UTC 15 December (02:26 PST): the third sitting, newest first (last line written 21:57 UTC)
 
 Started on your word of 02:15 PST. Still nothing landed by this window, nothing sent, USD 0.
 
+- **A fifteenth thirty, written then asked once: 9 of 24 as asked** (21:57 UTC, research branch, no model). Same six voices; none repeats an earlier question.
+  - 2 wrong: "five states" was given three; "hours SP15's real time settled above day-ahead" was given the year's means.
+  - 2 partial: the hour of West's lowest price without the CO2 rate asked; CAISO's day of most curtailment without the month's daily average.
+  - 6 held but refused, 4 with no answer; 1 refused by name as not held (a battery's arbitrage alone is not modeled).
+  - Of 6 to refuse, 3 by name.
+  - Next: these, then the set asked again.
+- **Row C910-49 written for chain 900** (21:53 UTC): `wip/c910-research-land-no8` at `954387f63`, the fourteenth thirty and its mends. 198 test files in ten batches: 2,184 passed, 1 failed, and that one fails the same on main (a news test, not this row's).
+
+- **The fourteenth thirty asked again: 23 of 24 as asked, 0 wrong, 6 of 6 refusals by name** (21:40 UTC, research branch at `dfaabdac1`, no model). At its first asking it was 7 as asked, 3 wrong, 1 partial, 6 held but refused and 7 with no answer.
+  - The one left is ERCOT's solar share in 2025 against 2023: its tables are not on this laptop, so it is refused here by table name. The code reads it; its figure is for chain 900 on the desktop.
+  - New answers, each checked against the CSV alone:
+    - wind added in 2025: Texas 1,667 MW, Wyoming 980, Oklahoma 818;
+    - CAISO's batteries met 24.6% of load at 7 p.m. on an average summer day of 2025;
+    - NP15 above SP15 by more than $10 in 1,829 hours of 2025;
+    - ERCOT North on-peak Q4 2025, USD 34.47.
+  - The two refusals that named nothing (a power forward, a county's permits) now name what is held instead.
+  - Not landed yet: sessions 23140 to 23157 wait for landing row C910-49.
 - **A fourteenth thirty, written then asked once: 7 of 24 as asked** (14:44 UTC, research branch, no model). Same six voices. Tons of CO2 are asked beside dollars in four questions; none repeats an earlier question.
   - 3 wrong:
     - "days the hub average swung more than $200 within the day" was answered with days that had an interval above $200;
