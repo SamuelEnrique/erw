@@ -104,6 +104,15 @@ CONDITION = re.compile(r"\b(excluding|exclusive of|except|other than|apart from|
                        r"at least \d[\d,]*|\d[\d,]* (?:mw|megawatts?) or (?:more|larger)|because of|due to|caused by|refuel\w*)\b")
 
 
+# chain 910 (session 23090): a data center of a size named, asked in dollars or tons, that does not say when it draws its power (pick)
+SIZED_DATA_CENTER = re.compile(r" \d[\d,.]* ?(?:mw|megawatts?)(?: [a-z]+){0,3}? (?:data ?cent(?:er|re)s?|datacent(?:er|re)s?) ")
+MONEY_OR_TONS = re.compile(r" (?:paid|pay|pays|paying|cost|costs|costing|tons?|tonnes?|co2|carbon|emit\w*|emission\w*|dollars?|bill|spend|spent) ")
+CONNECTION_ASKED = re.compile(r" (?:connect\w*|interconnect\w*|queues?|wait\w*|planned|proposed|approved|energiz\w*) ")
+DRAW_UNSAID = ("the question does not say when the data center draws its power: the warehouse answers for a load that draws the same MW in "
+               "every hour (say flat, or around the clock) or only in a window of clock hours (say from 9 a.m. to 5 p.m.), in ERCOT, CAISO or SPP, "
+               "in dollars at the day-ahead price and in tons of CO2 at the grid's average rate, and at EPA AVERT's marginal rate where it is held")
+
+
 # chain 910 (session 23076): "spend" (or "spent", "spending") followed within three words by a queue or a unit of time is time spent
 SPEND_TIME = re.compile(r" (?:spend|spends|spent|spending)(?= (?:[a-z0-9]+ ){0,3}?(?:in (?:the |an? |its |their )?(?:interconnection )?queues?|"
                         r"waiting|months?|years?|weeks?|days?) )")
@@ -153,6 +162,17 @@ def pick(question):
             nothing = []
     if nothing:
         return None, ("none", nothing)
+    # chain 910 (session 23090, the tenth thirty's lc02, "Would a 300 MW data center have emitted fewer tons of CO2 in CAISO or in ERCOT in
+    # 2025 ... and what would its power have cost in each?", refused as a place of the large-load answer): a data center of a size named,
+    # asked in dollars or tons, is the flat-load answer's when the question says when it draws its power (session 23040 pinned that it
+    # comes there only then). When the question does not say, it is refused by name, with the words that would bring it there
+    # Only a question the flat-load answer could take once the draw is said: none of its AVOID words ("delivered", "retail"), no place it
+    # does not cover (the sixth thirty's g07, "a 100 MW data center ... delivered power in Phoenix", is not given this reason)
+    flat = load("q_flat_load_dollars_tons")
+    if (SIZED_DATA_CENTER.search(w) and MONEY_OR_TONS.search(w) and not CONNECTION_ASKED.search(w)
+            and not any(k in w for k in flat.MATCH[0]) and not any(k in w for k in flat.AVOID)
+            and not {p for p in ep.PLACES_NAMED if f" {p} " in w} - set(flat.PLACES)):
+        return None, ("none", [DRAW_UNSAID])
     best, best_n = None, 0
     for name in MODULES:
         m = load(name)

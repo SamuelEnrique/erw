@@ -1,0 +1,5 @@
+358c358
+< thirty_j_c910.json lc02 none (place) How much of the large load ERCOT has approved to energize was drawing power at its joint peak, in the latest report and a year before? (It stands in for New York's large-load waits, which the warehouse cannot answer honestly.) | caiso
+---
+> thirty_j_c910.json lc02 none (none) the question does not say when the data center draws its power: the warehouse answers for a load that draws the same MW in every hour (say flat, or around the clock) or only in a window of clock hours (say from 9 a.m. to 5 p.m.), in ERCOT, CAISO or SPP, in dollars at the day-ahead price and in tons of CO2 at the grid's average rate, and at EPA AVERT's marginal rate where it is held
+questions read: 590
