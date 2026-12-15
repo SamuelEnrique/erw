@@ -11,6 +11,13 @@ Review page for Samuel: `docs/reviews/review-2026-12-15-large-load.md`.
 
 ## State, newest first
 
+- 11:10 UTC (sessions 24108 to 24112): the background watch for `wip/c925-extract` was stopped by Claude Code for
+  low memory (not a fault of the watch); the branch is checked by hand between steps. Added: each row's sentence sha1
+  and `runs/c925/verify_rows.py` (every row found again in the kept text, on the data machine); `x_whose` (another
+  body's figure); `x_load_kind` (data centers, not data centers, large load); denied stage words ("without signed
+  agreements"); 12 operating companies that file apart from their parent (Oncor, Xcel's four, WEC's two, AES's three;
+  work list 1,197 filings); Oncor's printed reads in the development set (170 rows, all found again); row C925-2 and
+  `runs/c925/write_internal.sh` (validator PASS on the 179 rows of chain 900's readers). 16 tests pass.
 - 11:10 UTC (sessions 24101 to 24107): Part A done (`docs/state/c925/utility_list.csv`, 52 parents; work list
   `runs/c925/filings_worklist.csv`, 1,071 filings). The fetch for the data machine (`runs/c925/sec_fetch.py`), the
   reader (`runs/c925/large_load_rows.py`), the table builder (`runs/c925/build_table.py`), the method note draft
