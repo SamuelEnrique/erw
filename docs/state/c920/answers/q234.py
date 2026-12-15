@@ -1,0 +1,63 @@
+"""Reprint the figures of question q234 of chain 920 from q234.csv alone.
+
+What share of the world's coal does the US mine now, against 2008?
+Expected (route 1, build.py): see EXPECTED below. Uses the csv module only.
+Usage: python q234.py [q234.csv]
+"""
+import csv, os, sys
+
+SPEC = [["val", "us_1980", "us1980"], ["val", "world_1980", "world1980"], ["share", "us_pct_1980", "us_1980", "world_1980"], ["val", "us_1981", "us1981"], ["val", "world_1981", "world1981"], ["share", "us_pct_1981", "us_1981", "world_1981"], ["val", "us_1982", "us1982"], ["val", "world_1982", "world1982"], ["share", "us_pct_1982", "us_1982", "world_1982"], ["val", "us_1983", "us1983"], ["val", "world_1983", "world1983"], ["share", "us_pct_1983", "us_1983", "world_1983"], ["val", "us_1984", "us1984"], ["val", "world_1984", "world1984"], ["share", "us_pct_1984", "us_1984", "world_1984"], ["val", "us_1985", "us1985"], ["val", "world_1985", "world1985"], ["share", "us_pct_1985", "us_1985", "world_1985"], ["val", "us_1986", "us1986"], ["val", "world_1986", "world1986"], ["share", "us_pct_1986", "us_1986", "world_1986"], ["val", "us_1987", "us1987"], ["val", "world_1987", "world1987"], ["share", "us_pct_1987", "us_1987", "world_1987"], ["val", "us_1988", "us1988"], ["val", "world_1988", "world1988"], ["share", "us_pct_1988", "us_1988", "world_1988"], ["val", "us_1989", "us1989"], ["val", "world_1989", "world1989"], ["share", "us_pct_1989", "us_1989", "world_1989"], ["val", "us_1990", "us1990"], ["val", "world_1990", "world1990"], ["share", "us_pct_1990", "us_1990", "world_1990"], ["val", "us_1991", "us1991"], ["val", "world_1991", "world1991"], ["share", "us_pct_1991", "us_1991", "world_1991"], ["val", "us_1992", "us1992"], ["val", "world_1992", "world1992"], ["share", "us_pct_1992", "us_1992", "world_1992"], ["val", "us_1993", "us1993"], ["val", "world_1993", "world1993"], ["share", "us_pct_1993", "us_1993", "world_1993"], ["val", "us_1994", "us1994"], ["val", "world_1994", "world1994"], ["share", "us_pct_1994", "us_1994", "world_1994"], ["val", "us_1995", "us1995"], ["val", "world_1995", "world1995"], ["share", "us_pct_1995", "us_1995", "world_1995"], ["val", "us_1996", "us1996"], ["val", "world_1996", "world1996"], ["share", "us_pct_1996", "us_1996", "world_1996"], ["val", "us_1997", "us1997"], ["val", "world_1997", "world1997"], ["share", "us_pct_1997", "us_1997", "world_1997"], ["val", "us_1998", "us1998"], ["val", "world_1998", "world1998"], ["share", "us_pct_1998", "us_1998", "world_1998"], ["val", "us_1999", "us1999"], ["val", "world_1999", "world1999"], ["share", "us_pct_1999", "us_1999", "world_1999"], ["val", "us_2000", "us2000"], ["val", "world_2000", "world2000"], ["share", "us_pct_2000", "us_2000", "world_2000"], ["val", "us_2001", "us2001"], ["val", "world_2001", "world2001"], ["share", "us_pct_2001", "us_2001", "world_2001"], ["val", "us_2002", "us2002"], ["val", "world_2002", "world2002"], ["share", "us_pct_2002", "us_2002", "world_2002"], ["val", "us_2003", "us2003"], ["val", "world_2003", "world2003"], ["share", "us_pct_2003", "us_2003", "world_2003"], ["val", "us_2004", "us2004"], ["val", "world_2004", "world2004"], ["share", "us_pct_2004", "us_2004", "world_2004"], ["val", "us_2005", "us2005"], ["val", "world_2005", "world2005"], ["share", "us_pct_2005", "us_2005", "world_2005"], ["val", "us_2006", "us2006"], ["val", "world_2006", "world2006"], ["share", "us_pct_2006", "us_2006", "world_2006"], ["val", "us_2007", "us2007"], ["val", "world_2007", "world2007"], ["share", "us_pct_2007", "us_2007", "world_2007"], ["val", "us_2008", "us2008"], ["val", "world_2008", "world2008"], ["share", "us_pct_2008", "us_2008", "world_2008"], ["val", "us_2009", "us2009"], ["val", "world_2009", "world2009"], ["share", "us_pct_2009", "us_2009", "world_2009"], ["val", "us_2010", "us2010"], ["val", "world_2010", "world2010"], ["share", "us_pct_2010", "us_2010", "world_2010"], ["val", "us_2011", "us2011"], ["val", "world_2011", "world2011"], ["share", "us_pct_2011", "us_2011", "world_2011"], ["val", "us_2012", "us2012"], ["val", "world_2012", "world2012"], ["share", "us_pct_2012", "us_2012", "world_2012"], ["val", "us_2013", "us2013"], ["val", "world_2013", "world2013"], ["share", "us_pct_2013", "us_2013", "world_2013"], ["val", "us_2014", "us2014"], ["val", "world_2014", "world2014"], ["share", "us_pct_2014", "us_2014", "world_2014"], ["val", "us_2015", "us2015"], ["val", "world_2015", "world2015"], ["share", "us_pct_2015", "us_2015", "world_2015"], ["val", "us_2016", "us2016"], ["val", "world_2016", "world2016"], ["share", "us_pct_2016", "us_2016", "world_2016"], ["val", "us_2017", "us2017"], ["val", "world_2017", "world2017"], ["share", "us_pct_2017", "us_2017", "world_2017"], ["val", "us_2018", "us2018"], ["val", "world_2018", "world2018"], ["share", "us_pct_2018", "us_2018", "world_2018"], ["val", "us_2019", "us2019"], ["val", "world_2019", "world2019"], ["share", "us_pct_2019", "us_2019", "world_2019"], ["val", "us_2020", "us2020"], ["val", "world_2020", "world2020"], ["share", "us_pct_2020", "us_2020", "world_2020"], ["val", "us_2021", "us2021"], ["val", "world_2021", "world2021"], ["share", "us_pct_2021", "us_2021", "world_2021"], ["val", "us_2022", "us2022"], ["val", "world_2022", "world2022"], ["share", "us_pct_2022", "us_2022", "world_2022"], ["val", "us_2023", "us2023"], ["val", "world_2023", "world2023"], ["share", "us_pct_2023", "us_2023", "world_2023"], ["val", "us_2024", "us2024"], ["val", "world_2024", "world2024"], ["share", "us_pct_2024", "us_2024", "world_2024"], ["val", "china_2008", "china2008"], ["share", "china_pct_2008", "china_2008", "world_2008"], ["val", "india_2008", "india2008"], ["share", "india_pct_2008", "india_2008", "world_2008"], ["val", "china_2024", "china2024"], ["share", "china_pct_2024", "china_2024", "world_2024"], ["val", "india_2024", "india2024"], ["share", "india_pct_2024", "india_2024", "world_2024"], ["argmax", "us_peak_year", "us_all"], ["max", "us_peak", "us_all"]]
+EXPECTED = {"us_1980": 829700000.0, "world_1980": 4152697408.090903, "us_pct_1980": 19.979784666791637, "us_1981": 823775000.0, "world_1981": 4184630521.1619854, "us_pct_1981": 19.68572842534386, "us_1982": 838112000.0, "world_1982": 4352129548.110473, "us_pct_1982": 19.257514987435886, "us_1983": 782091000.0, "world_1983": 4395284980.753051, "us_pct_1983": 17.793863274503835, "us_1984": 895920735.0, "world_1984": 4616385697.135955, "us_pct_1984": 19.407406438241, "us_1985": 883638375.0, "world_1985": 4832914865.900351, "us_pct_1985": 18.283756273769622, "us_1986": 890314951.0, "world_1986": 4952924041.52724, "us_pct_1986": 17.97554219558494, "us_1987": 918761459.0, "world_1987": 5075805777.371704, "us_pct_1987": 18.10080013494414, "us_1988": 950264509.0, "world_1988": 5184929764.610693, "us_pct_1988": 18.3274326199354, "us_1989": 980728996.0, "world_1989": 5267406314.84411, "us_pct_1989": 18.618821814375732, "us_1990": 1029076247.0, "world_1990": 5182782553.376617, "us_pct_1990": 19.85567089496259, "us_1991": 995984080.0, "world_1991": 4999910453.864538, "us_pct_1991": 19.920038352490543, "us_1992": 997544861.0, "world_1992": 4902959625.816872, "us_pct_1992": 20.345769435819108, "us_1993": 945424263.0, "world_1993": 4775148081.072803, "us_pct_1993": 19.79884700848057, "us_1994": 1033504032.0, "world_1994": 4865962413.882505, "us_pct_1994": 21.239457769986696, "us_1995": 1032973772.0, "world_1995": 4952231819.240099, "us_pct_1995": 20.858752370734248, "us_1996": 1063855513.0, "world_1996": 5061719063.42883, "us_pct_1996": 21.01767205308585, "us_1997": 1089931788.0, "world_1997": 5065333120.533793, "us_pct_1997": 21.51747500241684, "us_1998": 1117535167.0, "world_1998": 5039930680.6025305, "us_pct_1998": 22.17362177819472, "us_1999": 1100431448.0, "world_1999": 4974112029.0459, "us_pct_1999": 22.123173776025247, "us_2000": 1073611561.0, "world_2000": 5130962640.469257, "us_pct_2000": 20.92417419944051, "us_2001": 1127688806.0, "world_2001": 5370160979.895001, "us_pct_2001": 20.999162040428235, "us_2002": 1094283061.0, "world_2002": 5426307728.9724245, "us_pct_2002": 20.166255134358614, "us_2003": 1071752573.0, "world_2003": 5820356313.8403, "us_pct_2003": 18.413865323871427, "us_2004": 1112098870.0, "world_2004": 6262150823.292999, "us_pct_2004": 17.75905597583794, "us_2005": 1131498099.0, "world_2005": 6662264723.915186, "us_pct_2005": 16.983685666802163, "us_2006": 1162749659.0, "world_2006": 7028006628.283452, "us_pct_2006": 16.5445156855806, "us_2007": 1146635345.0, "world_2007": 7335483917.407988, "us_pct_2007": 15.631352449412317, "us_2008": 1171808669.0, "world_2008": 7569224124.112475, "us_pct_2008": 15.481225681600485, "us_2009": 1074923392.0, "world_2009": 7670485285.40295, "us_pct_2009": 14.013759912239133, "us_2010": 1084368148.0, "world_2010": 8199351018.347937, "us_pct_2010": 13.225048489489918, "us_2011": 1095627536.0, "world_2011": 8637220219.838684, "us_pct_2011": 12.684955438365133, "us_2012": 1016458418.0, "world_2012": 8874979049.299612, "us_pct_2012": 11.453079633807315, "us_2013": 984841779.0, "world_2013": 8989810598.399162, "us_pct_2013": 10.955089300495088, "us_2014": 1000049043.110059, "world_2014": 8910622447.1676, "us_pct_2014": 11.22311094471231, "us_2015": 896940563.0, "world_2015": 8707681527.464352, "us_pct_2015": 10.300566920953829, "us_2016": 728364497.999996, "world_2016": 8177698313.23452, "us_pct_2016": 8.906717637421702, "us_2017": 774609357.0, "world_2017": 8409327660.069974, "us_pct_2017": 9.2113113950605, "us_2018": 756167095.0, "world_2018": 8733252418.512104, "us_pct_2018": 8.658482072465153, "us_2019": 706307337.12, "world_2019": 8883611697.54269, "us_pct_2019": 7.9506777329694955, "us_2020": 535434000.0, "world_2020": 8473590417.6611, "us_pct_2020": 6.318856277074951, "us_2021": 577431278.0, "world_2021": 8890556006.542093, "us_pct_2021": 6.494883757271183, "us_2022": 594155282.0, "world_2022": 9217738812.962402, "us_pct_2022": 6.445781270830454, "us_2023": 577954017.0, "world_2023": 9588602495.47571, "us_pct_2023": 6.027510445580595, "us_2024": 512540324.0, "world_2024": 9697235845.688477, "us_pct_2024": 5.285427024319332, "china_2008": 3200453026.9360003, "china_pct_2008": 42.28244499645157, "india_2008": 544930808.6800001, "india_pct_2008": 7.199295459412699, "china_2024": 4852926893.36909, "china_pct_2024": 50.04443503894739, "india_2024": 1116581654.7048657, "india_pct_2024": 11.514432282280863, "us_peak_year": "2008", "us_peak": 1171808669.0}
+
+
+def rows(path):
+    with open(path, encoding="utf-8", newline="") as f:
+        lines = [l for l in f if not l.startswith("#")]
+    return list(csv.DictReader(lines))
+
+
+def compute(rows, spec):
+    by = {}
+    for r in rows:
+        by.setdefault(r["role"], []).append(r)
+    f = {}
+    for s in spec:
+        op, name = s[0], s[1]
+        if op in ("sum", "mean", "val", "max", "min", "count", "argmax", "argmin"):
+            vals = [float(r["value"]) for r in by[s[2]]]
+            if op == "sum": f[name] = sum(vals)
+            elif op == "mean": f[name] = sum(vals) / len(vals)
+            elif op == "val":
+                assert len(vals) == 1, (name, len(vals)); f[name] = vals[0]
+            elif op == "max": f[name] = max(vals)
+            elif op == "min": f[name] = min(vals)
+            elif op == "count": f[name] = len(vals)
+            elif op == "argmax":
+                f[name] = max(by[s[2]], key=lambda r: float(r["value"]))["label"]
+            elif op == "argmin":
+                f[name] = min(by[s[2]], key=lambda r: float(r["value"]))["label"]
+        elif op == "pct": f[name] = (f[s[2]] / f[s[3]] - 1) * 100
+        elif op == "share": f[name] = f[s[2]] / f[s[3]] * 100
+        elif op == "diff": f[name] = f[s[2]] - f[s[3]]
+        elif op == "ratio": f[name] = f[s[2]] / f[s[3]]
+        elif op == "scale": f[name] = f[s[2]] * s[3]
+        elif op == "rank":
+            key = [float(r["value"]) for r in by[s[2]] if r["label"] == s[3]]
+            assert len(key) == 1, (name, s[3])
+            f[name] = 1 + sum(1 for r in by[s[2]] if float(r["value"]) < key[0])
+        else:
+            raise ValueError(op)
+    return f
+
+
+if __name__ == "__main__":
+    here = os.path.dirname(os.path.abspath(__file__))
+    path = sys.argv[1] if len(sys.argv) > 1 else os.path.join(here, "q234.csv")
+    got = compute(rows(path), SPEC)
+    bad = 0
+    for k, v in got.items():
+        e = EXPECTED[k]
+        ok = (v == e) if isinstance(v, str) or isinstance(e, str) else abs(v - e) <= 1e-6 * max(1.0, abs(e))
+        bad += (not ok)
+        print(f"{k} = {v}" + ("" if ok else f"   EXPECTED {e}"))
+    sys.exit(1 if bad else 0)

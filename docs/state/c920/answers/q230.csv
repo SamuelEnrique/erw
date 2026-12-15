@@ -1,0 +1,20 @@
+# Chain 920, q230: How much more electricity did the sun make in December 2025 than in December 2020?
+# Built by docs/state/c920/answers/build_n.py, 2026-12-15T23:52:05Z
+# Careful: EIA-923 net generation, US, solar (utility-scale and the larger plants EIA counts monthly; rooftop panels are not in this table), MWh, each December 2015 to 2025 and June 2025; coal in December 2025 beside it. December 2025 is the newest December held.
+# state_generation_mix_monthly: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261128T160737Z-github (2026-11-28T16:07:37Z); that run's own header of the table follows
+# state_generation_mix_monthly: Retrieved: 20261128T145958Z (UTC) by warehouse/derived/generation_mix.py
+# state_generation_mix_monthly: Source: erw:generation_mix ERW derived table, generation mix method (docs/methods/generation_mix.md), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/generation_mix.md
+table,entity,variable,ts_utc,value,role,label
+state_generation_mix_monthly,eia:US,net_generation_solar_mwh,2015-12-01T00:00:00Z,1569894.98,sol_2015-12,2015-12
+state_generation_mix_monthly,eia:US,net_generation_solar_mwh,2016-12-01T00:00:00Z,2423523.44,sol_2016-12,2016-12
+state_generation_mix_monthly,eia:US,net_generation_solar_mwh,2017-12-01T00:00:00Z,3035004.69,sol_2017-12,2017-12
+state_generation_mix_monthly,eia:US,net_generation_solar_mwh,2018-12-01T00:00:00Z,3109639.79,sol_2018-12,2018-12
+state_generation_mix_monthly,eia:US,net_generation_solar_mwh,2019-12-01T00:00:00Z,3453075.27,sol_2019-12,2019-12
+state_generation_mix_monthly,eia:US,net_generation_solar_mwh,2020-12-01T00:00:00Z,5091422.56,sol_2020-12,2020-12
+state_generation_mix_monthly,eia:US,net_generation_solar_mwh,2021-12-01T00:00:00Z,6090865.26,sol_2021-12,2021-12
+state_generation_mix_monthly,eia:US,net_generation_solar_mwh,2022-12-01T00:00:00Z,6777135.75,sol_2022-12,2022-12
+state_generation_mix_monthly,eia:US,net_generation_solar_mwh,2023-12-01T00:00:00Z,9112507.04,sol_2023-12,2023-12
+state_generation_mix_monthly,eia:US,net_generation_solar_mwh,2024-12-01T00:00:00Z,12600947.21,sol_2024-12,2024-12
+state_generation_mix_monthly,eia:US,net_generation_solar_mwh,2025-12-01T00:00:00Z,15299375.96,sol_2025-12,2025-12
+state_generation_mix_monthly,eia:US,net_generation_solar_mwh,2025-06-01T00:00:00Z,32585659.56,sol_2025-06,2025-06
+state_generation_mix_monthly,eia:US,net_generation_coal_mwh,2025-12-01T00:00:00Z,66614585.13,coal_2025-12,2025-12
