@@ -1,0 +1,40 @@
+====================================================================================================
+nb01 | What was the average 10-year Treasury yield over July to September 2025?
+log: research: treasury_yield_year picked (its words: treasury, yield) || research: the Python file printed 11 numbers, all matched; Stata not run here (no Stata on this machine)
+id: treasury_yield_year | answers: What was the 10-year Treasury yield's mean over July to September 2025, and how did it move: its first and last business day, the change, and its highest and lowest day? (the months named, July to September 2025)
+sentence: The 10-year Treasury yield averaged 4.26% over the 64 business days of July to September 2025. It was 4.26% on 1 July 2025, the first, and 4.16% on 30 September, the last: a fall of 0.10 percentage points (10 basis points). Its highest day was 4.50% on 15 July and its lowest 4.01% on 11 September
+why: The Federal Reserve Board's H.15 market yield on US Treasury securities at 10-year constant maturity (series H15/H15/RIFLGFCY10_N.B), quoted on an investment basis in percent a year, as the warehouse holds it (frb_treasury_yields, variable yield): one value a business day; the months named, July to September 2025. A span of months is read only when it is over in the table and holds business days in each of its months; the mean is the plain mean of its business days. How far the yield moved is the last business day's yield less the first's; a basis point is a hundredth of a percentage point. A tie for the highest or lowest day goes to the earliest. Business days the Board lists with no value (market holidays) are not in the table and are not filled. Left out: a Treasury yield is not a rate a lender charges on a loan, and the FRED copy of the series is not read (its terms forbid storing it).
+numbers: {"days": 64, "first_day": "2025-07-01", "first_pct": 4.26, "last_day": "2025-09-30", "last_pct": 4.16, "change_pp": -0.1, "change_bp": -10.0, "mean_pct": 4.26109375, "high_pct": 4.5, "high_day": "2025-07-15", "high_count": 1, "low_pct": 4.01, "low_day": "2025-09-11", "low_count": 1, "range_pp": 0.49}
+python all matched: True | 11 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "frb_treasury_yields", "publisher": "FRB", "license": "public", "read": "2026-10-13"}
+seconds: 0.6
+====================================================================================================
+t2 | How did the two-year Treasury yield move from January to June 2025?
+log: research: treasury_yield_year picked (its words: treasury, yield) || research: the Python file printed 11 numbers, all matched; Stata not run here (no Stata on this machine)
+id: treasury_yield_year | answers: What was the 2-year Treasury yield's mean over January to June 2025, and how did it move: its first and last business day, the change, and its highest and lowest day? (the months named, January to June 2025)
+sentence: The 2-year Treasury yield averaged 4.00% over the 123 business days of January to June 2025. It was 4.25% on 2 January 2025, the first, and 3.72% on 30 June, the last: a fall of 0.53 percentage points (53 basis points). Its highest day was 4.40% on 10 January (the earliest of 2 days at that yield) and its lowest 3.60% on 30 April
+why: The Federal Reserve Board's H.15 market yield on US Treasury securities at 2-year constant maturity (series H15/H15/RIFLGFCY02_N.B), quoted on an investment basis in percent a year, as the warehouse holds it (frb_treasury_yields, variable yield): one value a business day; the months named, January to June 2025. A span of months is read only when it is over in the table and holds business days in each of its months; the mean is the plain mean of its business days. How far the yield moved is the last business day's yield less the first's; a basis point is a hundredth of a percentage point. A tie for the highest or lowest day goes to the earliest. Business days the Board lists with no value (market holidays) are not in the table and are not filled. Left out: a Treasury yield is not a rate a lender charges on a loan, and the FRED copy of the series is not read (its terms forbid storing it).
+numbers: {"days": 123, "first_day": "2025-01-02", "first_pct": 4.25, "last_day": "2025-06-30", "last_pct": 3.72, "change_pp": -0.53, "change_bp": -53.0, "mean_pct": 4.004065040650406, "high_pct": 4.4, "high_day": "2025-01-10", "high_count": 2, "low_pct": 3.6, "low_day": "2025-04-30", "low_count": 1, "range_pp": 0.8}
+python all matched: True | 11 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "frb_treasury_yields", "publisher": "FRB", "license": "public", "read": "2026-10-13"}
+seconds: 0.6
+====================================================================================================
+t3 | What was the average 10-year Treasury yield in July 2025?
+log: research: treasury_yield_year picked (its words: treasury, yield) || research: treasury_yield_year not answered (the question names a month (july); this answer reads a whole calendar year)
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question names a month (july); this answer reads a whole calendar year.
+seconds: 0.0
+====================================================================================================
+t4 | What was the average 30-year Treasury yield over October to December 2026?
+log: research: treasury_yield_year picked (its words: treasury, yield) || research: treasury_yield_year not answered (October to December 2026 is not over in the table (its latest business day held is 2026-11-04))
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: October to December 2026 is not over in the table (its latest business day held is 2026-11-04).
+seconds: 0.0
+====================================================================================================
+t5 | How far did the ten-year Treasury yield move over 2025?
+log: research: treasury_yield_year picked (its words: treasury, yield) || research: the Python file printed 11 numbers, all matched; Stata not run here (no Stata on this machine)
+id: treasury_yield_year | answers: How did the 10-year Treasury yield move over 2025: its first and last business day, the change, its mean, and its highest and lowest day? (the year named, 2025)
+sentence: The 10-year Treasury yield was 4.57% on 2 January 2025, the first business day of 2025, and 4.18% on 31 December, the last: a fall of 0.39 percentage points (39 basis points) over the year. Its highest day was 4.79% on 13 January and its lowest 3.97% on 22 October; it averaged 4.29% over the year's 249 business days
+why: The Federal Reserve Board's H.15 market yield on US Treasury securities at 10-year constant maturity (series H15/H15/RIFLGFCY10_N.B), quoted on an investment basis in percent a year, as the warehouse holds it (frb_treasury_yields, variable yield): one value a business day; the year named, 2025. A year is read only when it is over in the table and holds business days in each of its twelve months. How far the yield moved is the last business day's yield less the first's; a basis point is a hundredth of a percentage point. A tie for the highest or lowest day goes to the earliest. Business days the Board lists with no value (market holidays) are not in the table and are not filled. Left out: a Treasury yield is not a rate a lender charges on a loan, and the FRED copy of the series is not read (its terms forbid storing it).
+numbers: {"days": 249, "first_day": "2025-01-02", "first_pct": 4.57, "last_day": "2025-12-31", "last_pct": 4.18, "change_pp": -0.39, "change_bp": -39.0, "mean_pct": 4.293212851405622, "high_pct": 4.79, "high_day": "2025-01-13", "high_count": 1, "low_pct": 3.97, "low_day": "2025-10-22", "low_count": 1, "range_pp": 0.82}
+python all matched: True | 11 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "frb_treasury_yields", "publisher": "FRB", "license": "public", "read": "2026-10-13"}
+seconds: 0.6

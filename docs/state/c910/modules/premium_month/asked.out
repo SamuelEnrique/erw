@@ -1,0 +1,45 @@
+====================================================================================================
+na04 | Which month of 2025 had the widest evening price premium at ERCOT's West hub?
+log: research: premium_month picked (its words: premium, texas, evening, which month) || research: the Python file printed 4 numbers, all matched; Stata not run here (no Stata on this machine)
+id: premium_month | answers: Which month of 2025 had the widest and the narrowest evening price premium at ERCOT's West hub?
+sentence: In 2025, the evening price premium at ERCOT's West hub was widest in November 2025, USD 27.20 per MWh, and narrowest in July 2025, USD 10.29, of the 12 months ranked
+why: The ERW's ERCOT peak premium by month at ERCOT's West hub: the median real-time price of the evening peak window (16:00 to 21:00 Central) less the median of the midday window (12:00 to 16:00), each month's 15-minute intervals in Central time (docs/methods/ercot_peak_premium.md). A month is ranked only when every one of its intervals is held. Each month: January 2025 USD 22.13; February 2025 USD 18.07; March 2025 USD 22.98; April 2025 USD 16.00; May 2025 USD 19.29; June 2025 USD 10.43; July 2025 USD 10.29; August 2025 USD 19.45; September 2025 USD 25.22; October 2025 USD 24.50; November 2025 USD 27.20; December 2025 USD 24.89.
+numbers: {"months_ranked": 12, "widest_month": "2025-11", "widest_usd": 27.2, "narrowest_month": "2025-07", "narrowest_usd": 10.295, "apart_usd": 16.905}
+python all matched: True | 4 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "ercot_peak_premium_monthly", "publisher": "ERCOT", "license": "public", "read": "2026-09-29"}
+seconds: 0.9
+====================================================================================================
+w2 | In which month of 2024 was the Texas evening premium narrowest?
+log: research: premium_month picked (its words: premium, texas, evening, which month) || research: the Python file printed 4 numbers, all matched; Stata not run here (no Stata on this machine)
+id: premium_month | answers: Which month of 2024 had the widest and the narrowest evening price premium at the bus average (HB_BUSAVG)?
+sentence: In 2024, the evening price premium at the bus average (HB_BUSAVG) was narrowest in June 2024, USD 1.52 per MWh, and widest in November 2024, USD 15.32, of the 12 months ranked
+why: The ERW's ERCOT peak premium by month at the bus average (HB_BUSAVG): the median real-time price of the evening peak window (16:00 to 21:00 Central) less the median of the midday window (12:00 to 16:00), each month's 15-minute intervals in Central time (docs/methods/ercot_peak_premium.md). A month is ranked only when every one of its intervals is held. Each month: January 2024 USD 13.46; February 2024 USD 12.77; March 2024 USD 11.97; April 2024 USD 5.46; May 2024 USD 8.04; June 2024 USD 1.52; July 2024 USD 4.34; August 2024 USD 9.49; September 2024 USD 6.66; October 2024 USD 11.09; November 2024 USD 15.32; December 2024 USD 10.21.
+numbers: {"months_ranked": 12, "widest_month": "2024-11", "widest_usd": 15.32, "narrowest_month": "2024-06", "narrowest_usd": 1.52, "apart_usd": 13.8}
+python all matched: True | 4 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "ercot_peak_premium_monthly", "publisher": "ERCOT", "license": "public", "read": "2026-09-29"}
+seconds: 0.6
+====================================================================================================
+w3 | What was ERCOT's evening peak premium at the Houston hub each month of 2026?
+log: research: premium_month picked (its words: premium, texas, evening, which month) || research: the Python file printed 4 numbers, all matched; Stata not run here (no Stata on this machine)
+id: premium_month | answers: Which month of 2026 had the widest and the narrowest evening price premium at ERCOT's Houston hub?
+sentence: In 2026, the evening price premium at ERCOT's Houston hub was widest in January 2026, USD 17.12 per MWh, and narrowest in June 2026, USD 3.69, of the 8 months ranked; not ranked, short of their 15-minute intervals: September 2026 (2,592)
+why: The ERW's ERCOT peak premium by month at ERCOT's Houston hub: the median real-time price of the evening peak window (16:00 to 21:00 Central) less the median of the midday window (12:00 to 16:00), each month's 15-minute intervals in Central time (docs/methods/ercot_peak_premium.md). A month is ranked only when every one of its intervals is held. Each month: January 2026 USD 17.12; February 2026 USD 14.16; March 2026 USD 11.54; April 2026 USD 16.97; May 2026 USD 8.71; June 2026 USD 3.69; July 2026 USD 7.21; August 2026 USD 8.94; September 2026 USD 11.41.
+numbers: {"months_ranked": 8, "widest_month": "2026-01", "widest_usd": 17.125, "narrowest_month": "2026-06", "narrowest_usd": 3.69, "apart_usd": 13.435}
+python all matched: True | 4 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "ercot_peak_premium_monthly", "publisher": "ERCOT", "license": "public", "read": "2026-09-29"}
+seconds: 0.6
+====================================================================================================
+w4 | How far did the Texas evening price premium move from 2024 to 2025?
+log: research: premium_years picked (its words: premium, texas, evening) || research: the Python file printed 3 numbers, all matched; Stata not run here (no Stata on this machine)
+id: premium_years | answers: How far did the Texas evening price premium move from 2024 to 2025?
+sentence: The Texas evening premium rose from USD 8.29 per MWh in 2024 to USD 13.65 in 2025, USD 5.37 more (+64.8%)
+why: The ERW's ERCOT peak premium at the bus average (HB_BUSAVG): the median real-time price of the evening peak window less the median of the midday window, each year's 15-minute intervals in Central time, all of them held (docs/methods/ercot_peak_premium.md). The bus average is not the hub average.
+numbers: {"year_a": 2024, "premium_a": 8.285, "year_b": 2025, "premium_b": 13.65, "change_usd": 5.365, "change_pct": 64.755582}
+python all matched: True | 3 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "ercot_peak_premium_annual", "publisher": "ERCOT", "license": "public", "read": "2026-09-29"}
+seconds: 0.6
+====================================================================================================
+w5 | Which month had the widest evening premium in ERCOT?
+log: research: premium_month picked (its words: premium, texas, evening, which month) || research: premium_month not answered (the question names no year, or more than one; this answer ranks the months of one year named)
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question names no year, or more than one; this answer ranks the months of one year named.
+seconds: 0.0

@@ -1,0 +1,7 @@
+[
+ {"key": "nd04", "question": "How many MW of large loads were observed running in ERCOT in its latest report, against the report a year before?"},
+ {"key": "l2", "question": "How many MW of large loads had ERCOT approved to energize in its latest report, against a year earlier?"},
+ {"key": "l3", "question": "How many MW of large loads has ERCOT approved to energize, and how many MW were they drawing at their joint peak?"},
+ {"key": "l4", "question": "How much did the MW of large loads ERCOT had cleared to energize grow over the year to its latest report?"},
+ {"key": "l5", "question": "How many MW of large load were observed running in ERCOT's latest report?"}
+]

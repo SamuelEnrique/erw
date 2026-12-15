@@ -1,0 +1,7 @@
+[
+ {"key": "ne05", "question": "How much did Lower 48 working gas in storage change over the last four weeks reported?"},
+ {"key": "g2", "question": "How much gas was withdrawn from storage in the South Central region over the past 3 weeks?"},
+ {"key": "g3", "question": "How much working gas is in US storage in the latest week, against a year before and the five-year average?"},
+ {"key": "g4", "question": "How much did US gas storage change in the latest week?"},
+ {"key": "g5", "question": "How much did working gas in storage change over the last 60 weeks?"}
+]

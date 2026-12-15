@@ -1,0 +1,35 @@
+====================================================================================================
+nf04 | How many MW of firm resources did ERCOT's latest capacity report count against its summer 2026 peak forecast?
+log: research: ercot_reserve_margin picked (its words: reserve margin, ercot) || research: the Python file printed 3 numbers, all matched; Stata not run here (no Stata on this machine)
+id: ercot_reserve_margin | answers: What planning reserve margin does ERCOT's latest Capacity, Demand and Reserves report held give for summer, 2026?
+sentence: ERCOT's Capacity, Demand and Reserves report posted 19 December 2025, the latest the warehouse holds, counts 104,850 MW of capacity for summer 2026 at the peak load hour against a firm peak load of 88,639 MW, a planning reserve margin of 18.3%; the report counts no firm resources apart: its total holds wind, solar and storage at the MW it credits them at that hour
+why: ERCOT's report (CapacityDemandandReservesReport_December2025.xlsx), its Seasonal Summary as the warehouse holds it: the reserve margin is ERCOT's, total capacity less firm peak load, over firm peak load (recomputed from the two rows: 18.3% for summer 2026). The margins of later years are ERCOT's projections in that report, as it prints them; a later report may give others. The peak net load hour is the hour of the highest load less wind and solar.
+numbers: {"seasons": 1, "first_season": "2026-06-01", "first_margin_pct": 18.2887, "first_firm_load_mw": 88639.057, "first_capacity_mw": 104849.985, "last_season": "2026-06-01", "last_margin_pct": 18.2887, "recomputed_first_margin_pct": 18.288696, "first_net_margin_pct": 20.933, "last_net_margin_pct": 20.933}
+python all matched: True | 3 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "ercot_cdr_reserve_margins", "publisher": "ERCOT", "license": "public", "read": "2026-10-23"}
+seconds: 0.6
+====================================================================================================
+r2 | What planning reserve margin does ERCOT's latest Capacity, Demand and Reserves report give for summer 2027?
+log: research: ercot_reserve_margin picked (its words: reserve margin, ercot) || research: the Python file printed 3 numbers, all matched; Stata not run here (no Stata on this machine)
+id: ercot_reserve_margin | answers: What planning reserve margin does ERCOT's latest Capacity, Demand and Reserves report held give for summer, 2027?
+sentence: ERCOT's Capacity, Demand and Reserves report posted 19 December 2025, the latest the warehouse holds, gives a planning reserve margin of 11.4% for summer 2027 at the peak load hour (109,350 MW counted against a firm peak load of 98,135 MW); at the peak net load hour, 10.5%
+why: ERCOT's report (CapacityDemandandReservesReport_December2025.xlsx), its Seasonal Summary as the warehouse holds it: the reserve margin is ERCOT's, total capacity less firm peak load, over firm peak load (recomputed from the two rows: 11.4% for summer 2027). The margins of later years are ERCOT's projections in that report, as it prints them; a later report may give others. The peak net load hour is the hour of the highest load less wind and solar.
+numbers: {"seasons": 1, "first_season": "2027-06-01", "first_margin_pct": 11.4284, "first_firm_load_mw": 98134.645, "first_capacity_mw": 109349.848, "last_season": "2027-06-01", "last_margin_pct": 11.4284, "recomputed_first_margin_pct": 11.428383, "first_net_margin_pct": 10.5148, "last_net_margin_pct": 10.5148}
+python all matched: True | 3 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "ercot_cdr_reserve_margins", "publisher": "ERCOT", "license": "public", "read": "2026-10-23"}
+seconds: 0.5
+====================================================================================================
+r3 | What is ERCOT's load forecast for next summer?
+log: research: not answered (none: ['the ERW answers from what was published, not forecasts'])
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the ERW answers from what was published, not forecasts.
+seconds: 0.0
+====================================================================================================
+r4 | Can you predict ERCOT's reserve margin for summer 2026?
+log: research: not answered (none: ['the ERW answers from what was published, not forecasts'])
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the ERW answers from what was published, not forecasts.
+seconds: 0.0
+====================================================================================================
+r5 | What is the forecast day-ahead price at ERCOT's North hub for 2026?
+log: research: not answered (none: ['the ERW answers from what was published, not forecasts'])
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the ERW answers from what was published, not forecasts.
+seconds: 0.0

@@ -72,7 +72,19 @@ MODULES = [m for m in ("q_premium_batteries", "q_battery_half_revenue", "q_curta
                                    # session 23088 (the tenth thirty's lb07): how a 2-, 10- or 30-year Treasury yield moved over a whole year
                                    "q_treasury_yield_year",
                                    # session 23094 (the eleventh thirty's ma02): the hour of the day when CAISO curtailed most
-                                   "q_curtailment_peak_hour")
+                                   "q_curtailment_peak_hour",
+                                   # session 23103 (the twelfth thirty's na04): the month of a year with the widest Texas evening premium
+                                   "q_premium_month",
+                                   # session 23104 (the twelfth thirty's ne03 and ne01): an ERCOT hub's prices by hour of the day
+                                   "q_ercot_hub_hour",
+                                   # session 23109 (the twelfth thirty's nd02): CAISO's curtailed energy valued at the day-ahead price
+                                   "q_curtailment_value",
+                                   # session 23110 (the twelfth thirty's nf05): ERCOT's load zones ranked by their mean price
+                                   "q_ercot_zone_price",
+                                   # session 23113 (the twelfth thirty's nd01): a CAISO hub's real-time price below zero and its mean
+                                   "q_caiso_hub_rt",
+                                   # session 23114 (the twelfth thirty's nb04): an ERCOT hub's implied heat rate against Henry Hub gas
+                                   "q_implied_heat_rate")
            if os.path.exists(os.path.join(HERE, m + ".py"))]
 import engine_places as ep  # noqa: E402
 # grids whose prices or queues the ERW holds only under a license it does not have (license_status: NYISO, ISO-NE, MISO),
@@ -155,7 +167,10 @@ def pick(question):
         nothing = sorted(set(nothing) | {"the ERW gives figures, not advice, and does not say which option is better; it can give the figures of each"})
     # chain 840 (window 2's row BW32): a year to come is not refused when the only reason is the year and the answer is a
     # figure a report already published for that year (PUBLISHED_AHEAD: ERCOT's planning reserve margin for summer 2027)
-    if ahead and nothing == ["the ERW answers from what was published, not forecasts"] and not re.search(
+    # Session 23108 (the twelfth thirty's nf04, "How many MW of firm resources did ERCOT's latest capacity report count against its summer 2026
+    # peak forecast?"): the word "forecast" is the same reason, and the same exception: a report's own published forecast is what it printed
+    forecast_word = re.search(r"\bforecast\w*\b", question, re.I) is not None and not re.search(r"\bpredict\w*\b", question, re.I)
+    if (ahead or forecast_word) and nothing == ["the ERW answers from what was published, not forecasts"] and not re.search(
             r"\b(will|going to|expected to)\b|\bnext (week|month|summer|winter|spring|fall|autumn|year|quarter)\b", question, re.I):
         m_, _ = _best(w)
         if m_ is not None and getattr(m_, "PUBLISHED_AHEAD", False):

@@ -1,0 +1,8 @@
+[
+ {"key": "nd01", "question": "Over March to May 2025, how often was NP15's real-time price below zero in CAISO?"},
+ {"key": "r2", "question": "What was the average real-time price at CAISO's SP15 hub in 2024?"},
+ {"key": "r3", "question": "How many hours of April 2025 had a negative real-time price at NP15?"},
+ {"key": "r4", "question": "What was the real-time price at CAISO in 2025?"},
+ {"key": "r5", "question": "How often was SP15's real-time price below zero in 2023?"},
+ {"key": "r6", "question": "In how many hours of 2025 was the day-ahead price at CAISO's SP15 hub below zero?"}
+]

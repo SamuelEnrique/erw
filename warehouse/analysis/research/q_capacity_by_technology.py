@@ -203,3 +203,28 @@ AVOID = tuple(globals().get("AVOID", ())) + ("which state", "what state", "which
 # chain 910 (session 23024): this answer reads one year at a time, so a question that sets one year against another ("in 2025, against
 # 2024") is asked once a year and given one card (engine.sides_named, after the entity sides)
 YEAR_SIDES = True
+
+
+# chain 910 (session 23115, the twelfth thirty's nc01, a growth investor's "How many GW of utility-scale solar did the US add in 2025, against
+# 2024?", given no answer): "GW" is a unit of capacity as "gigawatt" is, and "add" asks what began operating as "added" does
+MATCH = [MATCH[0], tuple(MATCH[1]) + (" gw ", " gws ")]
+ADDED = tuple(ADDED) + (" add ", " adds ", " adding ")
+# a question asked in GW is given the nameplate figure in GW beside its MW, to one decimal
+GW_ASKED = re.compile(r"\bgws?\b|\bgigawatts?\b", re.I)
+_compute_115 = compute
+_card_115 = card
+
+
+def compute(in_dir=None, question=None):      # noqa: F811
+    rows, meta = _compute_115(in_dir, question)
+    meta["gw"] = bool(GW_ASKED.search(question or ""))
+    return rows, meta
+
+
+def card(rows, meta, n):      # noqa: F811
+    out = _card_115(rows, meta, n)
+    if meta.get("gw"):
+        mw = f"{fmt(n['nameplate_mw'], 0)} MW"
+        if mw in out["subtitle"]:
+            out["subtitle"] = out["subtitle"].replace(mw, f"{mw} ({fmt(n['nameplate_mw'] / 1000, 1)} GW)", 1)
+    return out

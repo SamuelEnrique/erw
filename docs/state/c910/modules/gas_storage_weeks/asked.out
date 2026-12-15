@@ -1,0 +1,45 @@
+====================================================================================================
+ne05 | How much did Lower 48 working gas in storage change over the last four weeks reported?
+log: research: gas_storage_week picked (its words: gas, storage) || research: the Python file printed 9 numbers, all matched; Stata not run here (no Stata on this machine)
+id: gas_storage_week | answers: How much did working gas in Lower 48 storage change over the 4 report weeks to 2026-12-04?
+sentence: Over the 4 report weeks to 2026-12-04, working gas in Lower 48 storage fell from 3,862 billion cubic feet in the week of 2026-11-06 to 3,811, a net withdrawal of 51 Bcf; in the latest week alone, a net withdrawal of 23 Bcf
+why: EIA's weekly storage report: 3,811 Bcf on 2026-12-04, 3,735 Bcf on 2025-12-05 (76 Bcf), and a five-year average of 3,595 Bcf for the same week of the five years before (216 Bcf). The average is the plain mean of those five weeks as the table holds them; EIA computes its own, which can differ slightly. The week's change is the level less the report week before (3,834 Bcf): a net withdrawal of 23 Bcf.
+numbers: {"latest_week": "2026-12-04", "latest_bcf": 3811.0, "year_before_week": "2025-12-05", "year_before_bcf": 3735.0, "week_before_bcf": 3834.0, "week_change_bcf": -23.0, "vs_year_before_bcf": 76.0, "vs_year_before_pct": 2.034806, "five_year_avg_bcf": 3595.0, "vs_five_year_bcf": 216.0, "vs_five_year_pct": 6.008345, "span_start_week": "2026-11-06", "span_start_bcf": 3862.0, "span_change_bcf": -51.0}
+python all matched: True | 9 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "eia_gas_storage_weekly", "publisher": "EIA", "license": "public", "read": "2026-12-12"}
+seconds: 0.6
+====================================================================================================
+g2 | How much gas was withdrawn from storage in the South Central region over the past 3 weeks?
+log: research: gas_storage_week picked (its words: gas, storage) || research: the Python file printed 9 numbers, all matched; Stata not run here (no Stata on this machine)
+id: gas_storage_week | answers: How much did working gas in storage in EIA's South Central region change over the 3 report weeks to 2026-12-04?
+sentence: Over the 3 report weeks to 2026-12-04, working gas in storage in EIA's South Central region rose from 1,248 billion cubic feet in the week of 2026-11-13 to 1,269, a net injection of 21 Bcf; in the latest week alone, a net injection of 12 Bcf
+why: EIA's weekly storage report: 1,269 Bcf on 2026-12-04, 1,290 Bcf on 2025-12-05 (-21 Bcf), and a five-year average of 1,223 Bcf for the same week of the five years before (46 Bcf). The average is the plain mean of those five weeks as the table holds them; EIA computes its own, which can differ slightly. The week's change is the level less the report week before (1,257 Bcf): a net injection of 12 Bcf. The region is EIA's South Central region, one series of the same report.
+numbers: {"latest_week": "2026-12-04", "latest_bcf": 1269.0, "year_before_week": "2025-12-05", "year_before_bcf": 1290.0, "week_before_bcf": 1257.0, "week_change_bcf": 12.0, "vs_year_before_bcf": -21.0, "vs_year_before_pct": -1.627907, "five_year_avg_bcf": 1223.4, "vs_five_year_bcf": 45.6, "vs_five_year_pct": 3.727317, "span_start_week": "2026-11-13", "span_start_bcf": 1248.0, "span_change_bcf": 21.0}
+python all matched: True | 9 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "eia_gas_storage_weekly", "publisher": "EIA", "license": "public", "read": "2026-12-12"}
+seconds: 0.6
+====================================================================================================
+g3 | How much working gas is in US storage in the latest week, against a year before and the five-year average?
+log: research: gas_storage_week picked (its words: gas, storage) || research: the Python file printed 7 numbers, all matched; Stata not run here (no Stata on this machine)
+id: gas_storage_week | answers: How much working gas is in US storage in the latest week, against a year before and the five-year average?
+sentence: Working gas in Lower 48 storage was 3,811 billion cubic feet in the week of 2026-12-04, 2.0% above a year before and 6.0% above the five-year average
+why: EIA's weekly storage report: 3,811 Bcf on 2026-12-04, 3,735 Bcf on 2025-12-05 (76 Bcf), and a five-year average of 3,595 Bcf for the same week of the five years before (216 Bcf). The average is the plain mean of those five weeks as the table holds them; EIA computes its own, which can differ slightly. The week's change is the level less the report week before (3,834 Bcf): a net withdrawal of 23 Bcf.
+numbers: {"latest_week": "2026-12-04", "latest_bcf": 3811.0, "year_before_week": "2025-12-05", "year_before_bcf": 3735.0, "week_before_bcf": 3834.0, "week_change_bcf": -23.0, "vs_year_before_bcf": 76.0, "vs_year_before_pct": 2.034806, "five_year_avg_bcf": 3595.0, "vs_five_year_bcf": 216.0, "vs_five_year_pct": 6.008345}
+python all matched: True | 7 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "eia_gas_storage_weekly", "publisher": "EIA", "license": "public", "read": "2026-12-12"}
+seconds: 0.6
+====================================================================================================
+g4 | How much did US gas storage change in the latest week?
+log: research: gas_storage_week picked (its words: gas, storage) || research: the Python file printed 7 numbers, all matched; Stata not run here (no Stata on this machine)
+id: gas_storage_week | answers: How much working gas is in Lower 48 storage in the latest week, and how much did it change that week, against a year before and the five-year average?
+sentence: In the week of 2026-12-04, working gas in Lower 48 storage fell from 3,834 to 3,811 billion cubic feet, a net withdrawal of 23 Bcf
+why: EIA's weekly storage report: 3,811 Bcf on 2026-12-04, 3,735 Bcf on 2025-12-05 (76 Bcf), and a five-year average of 3,595 Bcf for the same week of the five years before (216 Bcf). The average is the plain mean of those five weeks as the table holds them; EIA computes its own, which can differ slightly. The week's change is the level less the report week before (3,834 Bcf): a net withdrawal of 23 Bcf.
+numbers: {"latest_week": "2026-12-04", "latest_bcf": 3811.0, "year_before_week": "2025-12-05", "year_before_bcf": 3735.0, "week_before_bcf": 3834.0, "week_change_bcf": -23.0, "vs_year_before_bcf": 76.0, "vs_year_before_pct": 2.034806, "five_year_avg_bcf": 3595.0, "vs_five_year_bcf": 216.0, "vs_five_year_pct": 6.008345}
+python all matched: True | 7 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "eia_gas_storage_weekly", "publisher": "EIA", "license": "public", "read": "2026-12-12"}
+seconds: 0.6
+====================================================================================================
+g5 | How much did working gas in storage change over the last 60 weeks?
+log: research: gas_storage_week picked (its words: gas, storage) || research: gas_storage_week not answered (the question asks for a change over more than 52 report weeks; this answer reads a span of up to a year of weeks)
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question asks for a change over more than 52 report weeks; this answer reads a span of up to a year of weeks.
+seconds: 0.1
