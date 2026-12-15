@@ -1,0 +1,33 @@
+# Chain 925: every figure of docs/reviews/review-2026-12-15-large-load.md, counted again by runs/c925/review_counts.py from the files named in 'how'.
+figure,value,how
+parents in the list,52,rows of docs/state/c925/utility_list.csv
+investor-owned operating companies in EIA-861 2025,144,rows of docs/state/c925/operating_companies.csv
+operating companies with an SEC-filing parent,119,operating_companies.csv rows whose utility number has a slug in runs/c925/parents.csv
+operating companies with no SEC-filing parent known,25,the rest
+their retail MWh 2025,27151411,"sum of mwh of those rows (a count for the list, not a figure of the dataset)"
+parents already read in part by chain 900,33,utility_list.csv rows with chain900_read
+filings in the work list,1071,rows of runs/c925/filings_worklist.csv
+"filings in the work list, form 10-K",141,by form
+"filings in the work list, form 10-Q",423,by form
+"filings in the work list, form 20-F",3,by form
+"filings in the work list, form 40-F",3,by form
+"filings in the work list, form 8-K",501,by form
+parents with no earnings 8-K since 2024,11,parents of the list with no earnings row in the work list
+CIKs whose SEC name differed from the name written (removed),1,"Central Hudson's 17797 named DUKE ENERGY PROGRESS (runs/c925/check_ciks.out of the first run, commit 074773aa4)"
+table rows,179,rows of runs\c925\table_c900only/large_load_utility_filings.csv
+"table rows, status asked",67,by status
+"table rows, status in study",14,by status
+"table rows, status not stated",14,by status
+"table rows, status under agreement",84,by status
+"table rows, reader runs/c900/sec_pipe/exelon_pipeline.py",29,by x_reader's first word
+"table rows, reader runs/c900/sec_pipe/fe_pipeline.py",134,by x_reader's first word
+"table rows, reader runs/c900/sec_pipe/nwe_requests.py's",16,by x_reader's first word
+table rows found again: yes,179,x_found_again == yes
+table rows found again: no,0,x_found_again starts with no
+"parents, coverage state not read",49,coverage.csv by state
+"parents, coverage state rows",3,coverage.csv by state
+figures not taken,78,rows of not_taken.csv
+figures not taken: a total of two stages (the deck's),72,"by reason, the words before the colon"
+figures not taken: not MW (chain 900's reader),6,"by reason, the words before the colon"
+development sentences (chain 900's printed passages),102,lines of runs/c925/dev/*.jsonl
+development parents,10,slugs in runs/c925/dev/

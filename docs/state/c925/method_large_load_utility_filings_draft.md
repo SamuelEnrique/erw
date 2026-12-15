@@ -1,0 +1,94 @@
+# large_load_utility_filings: method (a draft for after the freeze)
+
+Energy Research Warehouse (ERW). Drafted by chain 925 (sessions 24100 on, 15 December 2026) for
+`docs/methods/large_load_utility_filings.md`, which is written after 20 December (row AF-C925 of
+`docs/state/after_freeze.md`). Until then the table is internal: outside coverage, the live set and every release, read
+by no page.
+
+## What it is
+
+No public table says how much data-center load is asking each utility for power, how much is signed, and when. Utility
+holding companies state it, in their own words, in what they file with the SEC: their quarterly and annual reports
+(Forms 10-Q and 10-K) and the earnings releases and slides they file as exhibits 99 of a Form 8-K (Item 2.02).
+`large_load_utility_filings` holds those statements, one row a figure, with the address of the filing it is printed in.
+
+## Which utilities
+
+Every investor-owned electric utility parent that files with the SEC, from EIA-861 (data year 2025, as the warehouse
+holds it: `eia861_utility_sales`), largest retail sales first: 52 parents of 119 of EIA-861's 144 investor-owned
+operating companies (`docs/state/c925/utility_list.csv`). The parent of each operating company is written by hand in
+`runs/c925/parents.csv`; each parent's SEC number (CIK) is checked by code against the name the SEC's submissions list
+gives (one written from memory named another company and was removed). The other 25 operating companies have no
+SEC-filing parent known to the ERW (Duquesne Light, Green Mountain Power, Versant Power and 22 smaller ones, 27.2
+million MWh together). Texas's wires utilities (Oncor, CenterPoint Houston, AEP Texas, TNMP) report no retail sales to
+EIA-861, so their parents rank by their other companies; their statements are read all the same.
+
+## What is read
+
+For each parent, every filing from 1 January 2024: each 10-Q, 10-K (20-F or 40-F for a foreign filer) as its primary
+document, and each Form 8-K with Item 2.02, every exhibit whose file name says exhibit 99, release, earnings,
+presentation or slides. Through the SEC connector's own client (`warehouse/connectors/sec_edgar.py`: its contact
+string, a quarter of a second between requests, a 429 or 503 waited out), once each (`runs/c925/sec_fetch.py`). Each
+document's sha256 is kept; its text stays on the data machine.
+
+## How a figure becomes a row
+
+1. **Sentences.** A document's text is cut into sentences; table cells stay on their row's line. A sentence is kept if
+   it has a figure in MW or GW and names data-center or large load (data center, hyperscale, large load, load request,
+   electric or energy service agreement, load pipeline, LC&I), or if one of the two sentences before it in the same
+   paragraph names it.
+2. **Load, not something else.** A figure is a row only if the words beside it say it is load: a request, a pipeline,
+   demand, a campus, customers. It is not a row when those words say generation, solar, wind, storage, a plant,
+   transmission capacity, a peak or a threshold ("loads of 75 MW or greater", "demanding over 20 MW"), or when it is a
+   change from an earlier figure ("an increase of 1 GW"). A figure with no word of its own that follows a taken figure
+   in the same sentence ("with a pathway to expand to 500 MW by 2032") is taken with it. Every figure not taken is
+   listed with the reason (`not_taken.csv`).
+3. **The figure.** `mw` is the figure as written, GW times 1,000; the figure and unit as written are kept, and words
+   such as "approximately", "over", "up to" and "~" in `x_qualifier`.
+4. **The stage, in the filing's own words.** The stage words that belong to the figure are the closer of the first
+   after it and the last before it, inside its own part of the sentence (up to the next figure); if none, the nearest
+   in the sentence; if none, the last in the sentences before it (said so). They are kept as written in
+   `x_stage_words`, and classed by a fixed list: **asked** (request, seeking, pipeline, potential, interest,
+   application, queue, letter of intent, memorandum of understanding, eligible, submitted), **in study** (study,
+   engineering, evaluation, cluster), **under agreement** (signed or executed agreements, electric or energy service
+   agreements, letters of agreement, transmission security agreements, development, construction or reimbursement
+   agreements, contracted, committed, under construction, not yet served), **in service** (energized, in service,
+   currently served, online, operational), else **not stated**.
+5. **The date stated for service.** The first phrase after the figure, inside its part, that names a year ("beginning
+   in late 2027", "by 2030", "through 2032", a deck's "2031F"), in its words; a phrase that dates an event ("In 2025,
+   we ...") or a report ("as of") is not taken.
+6. **Utility, state, grid.** The operating company named nearest the figure (in the sentence, else the sentences
+   before), else the parent. The state is one the sentence names; else the named company's one state in EIA-861; else
+   the parent's, when it has one; else blank. The grid is an ISO or RTO the sentence names; else the named company's
+   balancing authority in EIA-861; else the parent's, when it has one. Each says which basis it used.
+7. **Found again.** Code finds the figure as written, the stage words and the date words again in the sentence's text
+   (`x_found_again`).
+8. **One sentence once a filing.** A combined filing that prints a sentence once for each company it covers gives one
+   set of rows.
+
+Three parents' slides and releases were read first by chain 900, with patterns written for each: Exelon's slides,
+FirstEnergy's decks (its state table of contracted and pipeline demand by horizon year) and NorthWestern's releases.
+Their rows come from those readers (`x_reader`); their 10-Qs and 10-Ks are read as every other parent's. FirstEnergy's
+"total" cells, its own sum of contracted and pipeline, are left out: a row is one stage.
+
+## A parent that names none
+
+A parent whose documents name no data-center or large load with a figure is one row, status `none named`, dated by its
+newest filing read, with the count of documents read and of sentences that name it without a figure.
+
+## What it is not
+
+- **Not a sum.** No figure is added to another: not across utilities, not across stages, not across quarters (Samuel's
+  ruling of 14 October 2026). A parent's pipeline and its signed load are two rows; the same pipeline stated in four
+  quarters is four rows, and the same sentence in a 10-Q and in the release beside it is two.
+- **Not one measure.** Each company names its own measure (a pipeline, letters of agreement, committed load, high
+  probability load, studies), and one company changes its measure between quarters (Exelon named it five ways in
+  eleven quarters). The class is a reading of words, not a common definition.
+- **Not requests followed.** No request is named or dated by most filings; a wait is not measured from this table
+  (the waits table, `large_load_waits`, follows dated lists).
+- **Not every word.** A figure in a chart, or in a sentence the patterns do not reach, is not read; a figure the
+  patterns take wrongly is possible, and each row keeps the address to check it.
+
+## Sources and license
+
+SEC EDGAR (`sec:edgar`): public, the SEC's Website Dissemination sentence, as the license record reads the publisher.
