@@ -308,3 +308,9 @@ One slip of the writer, recorded: atlantica.com asks for 10 seconds between requ
 | Voltera and Revel's combination (26 May 2026; Revel part of Voltera from 30 June 2026; EQT majority, GIP minority) and Voltera's sites | volterapower.com; gorevel.com | twelve months, rows (C46) | no merger pass |
 | Tesla's Supercharger count (worldwide only; tesla.com refused), ChargePoint, Rivian, Walmart (its 100th site, 21 August 2026; Nasdaq: WMT), Electrify America (Volkswagen's commitment ended), IONNA (over 220 locations), bp pulse, Alpitronic (Bolzano parent), BTC Power | sec.gov filings; the companies' pages; utilitydive.com; esgdive.com | companies, timing | no status pass in the store |
 | Equity rounds of the twelve months for public fast-charging companies: none found (IONNA, Voltera, Electric Era, Francis Energy) | the companies' news pages | Capital lead | no rounds pass |
+
+## Warehouse gaps the readers exposed (curtailment try 3)
+
+| Table | What it lacks | What a reader asked for |
+|---|---|---|
+| iso_curtailment_monthly | Its header names both CAISO inputs (`caiso:daily_renewable_report; caiso:production_curtailments`) but not the day it changes from one to the other. The method (docs/methods/curtailment.md) gives that day: the workbooks to 31 December 2025, the Daily Renewable Report from 1 January 2026. The share's output also moves in 2026 to Today's Outlook, which reads 11 to 20 percent above the report for solar. The writer's packet carries the header, not the method, so a 2026 month set against a 2025 month crosses a change of source the Fact does not name (C31 applies only when the notes say so) | Reader a of curtailment try 3: "CAISO's own page says it stopped publishing its curtailment data on 1 June 2025. The report never says which CAISO product feeds the later values" |
