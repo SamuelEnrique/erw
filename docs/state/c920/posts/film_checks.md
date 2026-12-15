@@ -301,3 +301,31 @@ Two findings passed round Y4 (the month bills peak, the gas price homes paid). T
    | homebill_bars | dollars paid by US homes for electricity, January to July, billions, in 2001, 2017 and 2026 | yes | "22 of the 25 years since" did not say since when: **mended** to "years after 2001", rendered again, sheets read clean. The 2026 bar still growing under "$162" at 4.95 s: the film grammar, under Samuel's rulings (Part J's film 63) |
 
 4. **Every figure in words is a row's own value.** `build_specs_l.py` reads only `answers/q183.csv` and checks each figure it says against `answersL.json`: 29 checks, all equal. They include each year's bill from 2017 to 2026 against route 1, 2026 the most of the 26 years held, the 22 rises in 25 years, the 59% on 2017, 2001's $60 billion, and use (+12%) against the average price (+42%) since 2017. q183's file now holds every input: residential sales and prices for each month from 2001, and the weekly gasoline prices of every year from 2017 (route 2 recounts 137 figures, 0 differ).
+
+## Part M: household price rises against business growth, and homes' gas price (session 25001, 15 December 2026, 23:00 to 23:45 UTC)
+
+**What was filmed.** Round Y11 kept T12 (q219) for the public, mended to three groups and the starting prices: it is M1. T3 (q205), which passed R4 in every draw on the outsider alone, mended to weighted prices and the city gate: it is M2. T4 (propane) and T10 (batteries against pumped storage) go to the trade with no films.
+
+**The files.**
+- Four films, square and Reels, each with a thumbnail from its last frame, in `docs/research/motion/posts/c920/films/`: `bizprice_bars` (the three groups) and `bizprice_map` (each state's household price rise) for M1; `homegas_bars` (power plants, city gate, homes) and `homegas_run` (each month, January to July 2026) for M2. The stills, square and 4:5, are in `stills/`.
+- The specs are built by `build_specs_m.py`, with 53 figure checks, all equal (`specs_check_m.txt`).
+- Every render ran through `runs/c920/render_locked.sh`.
+- No change to `motion/src/PostFilm.tsx`.
+- Nothing was posted anywhere.
+
+1. **Motion from the first frame, spread over the 10 seconds, no idle stretch.** `scripts/check_post_film.py --strict --grid` passes all eight films (`check_post_film_m_x.txt`, `check_post_film_m_ig.txt`, Reels with `--safe-bottom 0.13`): empty 17% to 23%, idle at most 1.0 s, front load 16% to 20%. Mended on the way:
+   - **The stills, first draft.** Every title ran to four lines and into the big figure: four lines were set. On the business-price bars the note over the tall bar touched the figure's words; on the gas line the power plants' line began on the $10 label, which was dropped.
+   - **The bars, first render.** Both bar films failed on empty space (26% to 28%). The bars were raised; the note "2021 price: 18.5 cents a kWh" moved beside the tall bar, then (read on the sheets) off the +30% label and off the 11.8 note in the square film.
+   - **The gas bars, Reels.** With the tall homes bar on the left, the figure inside the plot lay on the title and the bar; outside it, a quarter of the frame stood empty beside two bars. **The city-gate price became the third bar**, weighted like homes' purchases ($5.87; the plain mean, $5.37, would have set an unweighted figure beside weighted ones). The bars run low to high, so the figure stands in the free top-left corner and ends on homes' $16.27, the title's number. The figure's words were narrowed in Reels, where "of gas," ran into the homes bar; the city-gate note was set lower in the square film, where it met the figure's words at 3.6 s.
+   - **The gas line.** Film 71's reader took homes' summer price for a trend ("homes paid more and more"). A checked note was added at July: "in July homes bought 4% of their gas of January to July". Set first across the rising line, it now stands in the fill under it.
+2. **The header and title stand from frame one.** Twelve frames of each film, 0 to 9.95 s, are in `frames/sheet_bizprice_*` and `frames/sheet_homegas_*`. "ERW Research" and the title are on screen from 0.00 s in all eight.
+3. **An agent shown only the first 5 seconds can say what the chart measures.** Four fresh agents (films 68 to 71), each shown six frames of one square film and nothing else. All four said correctly what the chart measures (`first5_m.md`, word for word).
+
+   | Film | "measures" (shortened) | Pass | Fault named, and what was done |
+   |---|---|---|---|
+   | bizprice_bars | the rise in household electricity prices 2021 to 2026, January to September, %, in three groups of states by business growth | yes | The red bar still growing under "49%" at 4.95 s: the film grammar, under Samuel's rulings (Part J's film 63) |
+   | bizprice_map | each state's % rise in the household price, 2021 to 2026, January to September, a tile map | yes | The newest tile pale while it fades in, and the fill order not obvious at first: the grammar of the tile films (Parts H and I). Left |
+   | homegas_bars | what homes, the city gate and power plants paid for gas, January to July 2026, dollars per thousand cubic feet | yes | The homes bar still growing at 4.95 s: the grammar. "City gate" is jargon: the note says "the gas itself, delivered to the town's pipes" |
+   | homegas_run | each month's gas price for homes and power plants, January to July 2026, dollars per thousand cubic feet | yes | Read the summer price as a trend: **mended** with the July note (after 9 s, so the five seconds read are unchanged). The axis stops at $20: the counter gives each month's price |
+
+4. **Every figure in words is a row's own value.** `build_specs_m.py` reads only `answers/q219.csv` and `answers/q205.csv` and checks each figure it says against `answersM.json`: 53 checks, all equal. They include the order of the 51 by business growth, each group's mean rise and 2021 price against route 1, DC among the ten slowest growers, each state's rise for the map, the weighted prices of homes and power plants, the city-gate price both ways, and January's and July's shares of homes' gas. q205's file holds every input: each month's prices and volumes for both buyers and the city-gate price (route 2 recounts 211 figures, 0 differ).

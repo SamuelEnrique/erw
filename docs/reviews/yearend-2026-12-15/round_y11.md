@@ -49,6 +49,7 @@ Yes:
 - Weighted by what each bought each month, January to July 2026: homes $16.27 per thousand cubic feet, power plants $4.66, 3.5 times (unweighted, 4.1). The price at the city gate, before local delivery, averaged $5.37: the gap is mostly the cost of the local pipes to the door.
 - The mended line: "From January to July 2026, American homes paid on average $16.27 for a thousand cubic feet of natural gas. Power plants paid $4.66, and gas reaching the city gates, before the local pipes, $5.37. Most of what a home pays is getting the gas to its door."
 - It takes Part M's second films (M2), since the outsider stopped in every draw.
+- **Mended again while filming (23:20 UTC).** $5.37 is the plain mean of the months, while homes' $16.27 is weighted by their purchases, heaviest in January, when the city-gate price was highest ($6.74). Weighted like homes' purchases, the city-gate price is $5.87 (`q205` figure `gate_w_res_2026`, both routes). That is the fair figure beside $16.27, and the film draws it. The line, mended: "... Power plants paid $4.66, and gas reaching the city gates, before the local pipes, $5.87 for the same months' purchases. Most of what a home pays is getting the gas to its door."
 
 **T4, propane, for the trade.** All six professionals stopped; two would pass it on ("to our midstream team looking at LPG export terminals", I d1; I d3). No outsider stopped. "Used at home" must read "used in the US" (see "Faults").
 
@@ -59,7 +60,7 @@ Yes:
 
 ## Faults named, each checked against the tables
 
-The checks are `runs/c920/faults_y11.py` (csv module only) and its output `runs/c920/faults_y11.out`. The T12 figures used in the mended line are also figures of `answersM.json`, recounted by route 2 (`count_check_m.txt`, 205 figures, 0 differ).
+The checks are `runs/c920/faults_y11.py` (csv module only) and its output `runs/c920/faults_y11.out`. The T12 figures used in the mended line are also figures of `answersM.json`, recounted by route 2 (`count_check_m.txt`, 211 figures, 0 differ, after the city-gate price weighted like homes' purchases was added).
 
 | Post | Fault (who) | Checked | Done |
 |---|---|---|---|

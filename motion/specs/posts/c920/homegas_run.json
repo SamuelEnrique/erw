@@ -101,6 +101,19 @@
    ],
    "dy": -40,
    "tone": "ink"
+  },
+  {
+   "i": 6,
+   "series": 0,
+   "text": [
+    "in July homes bought",
+    "4% of their gas of",
+    "January to July"
+   ],
+   "anchor": "right",
+   "dx": -20,
+   "dy": 330,
+   "tone": "ink"
   }
  ],
  "ticker": {

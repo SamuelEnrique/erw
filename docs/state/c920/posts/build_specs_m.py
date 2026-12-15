@@ -144,7 +144,9 @@ def homegas():
          "runYMin": 0, "yMax": 30,
          "yTicks": [{"v": 0, "label": "0"}, {"v": 20, "label": "$20"}],   # first still: the power plants' line began on the $10 label
          "series": [{"name": "", "tone": "cardinal", "values": [round(x, 3) for x in hv]}, {"name": "", "tone": "mark", "values": [round(x, 3) for x in pv]}],
-         "notes": [{"i": 1, "series": 0, "text": ["homes"], "dy": -40, "tone": "cardinal"}, {"i": 2, "series": 1, "text": ["power plants"], "dy": -40, "tone": "ink"}],
+         # film 71's reader took the summer price for a trend: homes buy little gas in summer, so the note at July says how little (a checked figure)
+         "notes": [{"i": 1, "series": 0, "text": ["homes"], "dy": -40, "tone": "cardinal"}, {"i": 2, "series": 1, "text": ["power plants"], "dy": -40, "tone": "ink"},
+                   {"i": 6, "series": 0, "text": ["in July homes bought", f"{jul:.0f}% of their gas of", "January to July"], "anchor": "right", "dx": -20, "dy": 330, "tone": "ink"}],   # at dy 150 the line crossed it
          "ticker": {"prefix": "$", "decimals": 2, "suffix": "", "series": 0, "words": "paid by homes for a thousand\ncubic feet of natural gas"},
          "shapes": {"ig": dict(REELS["ig"], titleLines=4, scale=1.2)},
          "facts": {"question": "q205", "homes": hv, "power_plants": pv}})
