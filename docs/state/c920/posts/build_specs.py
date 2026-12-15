@@ -172,13 +172,13 @@ def easter():
     mo_first = [i for i, t in enumerate(days) if t.day == 1 and t.month in (1, 3, 5, 7, 9, 11)]
     put({"id": "easter_run", "kind": "run", "title": title, "titleLines": 3, "source": src,
          "x": [lab(t) for t in days], "xTicks": [{"i": i, "label": MON[days[i].month - 1]} for i in mo_first],
-         "runYMin": 8.0, "yMax": 16.0,
-         "yTicks": [{"v": 8, "label": "8"}, {"v": 10, "label": "10"}, {"v": 12, "label": "12"}, {"v": 14, "label": "14 billion kWh"}, {"v": 16, "label": ""}],
+         "runYMin": 9.0, "yMax": 15.5,
+         "yTicks": [{"v": 9, "label": ""}, {"v": 10, "label": "10"}, {"v": 12, "label": "12"}, {"v": 14, "label": "14 billion kWh"}],
          "series": [{"name": "2025", "tone": "cardinal", "values": [round(v, 3) for v in bn]}],
          "ticker": {"prefix": "", "decimals": 2, "suffix": "", "series": 0, "words": "billion kWh drawn from the grid,\nLower 48 states, on"},
          "notes": [{"i": i_e, "series": 0, "text": ["Easter Sunday, 20 Apr:", "the quietest day of 2025"], "tone": "cardinal", "anchor": "left", "dy": 70, "dx": -10},
                    {"i": i_x, "series": 0, "text": ["Christmas:", "23rd quietest"], "tone": "ink", "anchor": "right", "dy": 70, "dx": 4}],
-         "shapes": {"ig": dict(REELS["ig"], titleLines=4)},
+         "shapes": {"ig": dict(REELS["ig"], titleLines=3, tickerScale=1.2)},
          "facts": {"question": "q09, q08", "easter_bn": round(bn[i_e], 3), "christmas_bn": round(bn[i_x], 3), "christmas_rank": order.index(i_x) + 1}})
     # the quietest 25 days of 2025, ranked; the quietest first
     k = 25
@@ -190,7 +190,7 @@ def easter():
                       "display": "", "tone": "cardinal" if i in (i_e, i_x) else "mark", "tick": i in (i_e, i_x), "name": f"{r_}. {name}"})
     put({"id": "easter_bars", "kind": "bars", "title": "The 25 days of 2025 when the US used the least electricity",
          "titleLines": 2, "source": src,
-         "rows": rows_, "barYMin": 9.0, "yMax": 10.4,
+         "rows": rows_, "barYMin": 9.0, "yMax": 10.12,
          "yTicks": [{"v": 9.0, "label": "9.0"}, {"v": 9.5, "label": "9.5"}, {"v": 10.0, "label": "10.0"}],
          "ticker": {"prefix": "", "decimals": 2, "suffix": "", "series": 0, "words": "billion kWh drawn from the grid, Lower 48 states"},
          "notes": [{"i": k - 1 - order[:k].index(i_x), "series": 0, "text": ["Christmas", "23rd"], "tone": "cardinal", "dy": -12}],

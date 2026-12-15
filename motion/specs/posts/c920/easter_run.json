@@ -397,12 +397,12 @@
    "label": "Nov"
   }
  ],
- "runYMin": 8.0,
- "yMax": 16.0,
+ "runYMin": 9.0,
+ "yMax": 15.5,
  "yTicks": [
   {
-   "v": 8,
-   "label": "8"
+   "v": 9,
+   "label": ""
   },
   {
    "v": 10,
@@ -415,10 +415,6 @@
   {
    "v": 14,
    "label": "14 billion kWh"
-  },
-  {
-   "v": 16,
-   "label": ""
   }
  ],
  "series": [
@@ -832,7 +828,8 @@
    "safeTop": 0,
    "safeBottom": 190,
    "scale": 1.1,
-   "titleLines": 4
+   "titleLines": 3,
+   "tickerScale": 1.2
   }
  },
  "facts": {
