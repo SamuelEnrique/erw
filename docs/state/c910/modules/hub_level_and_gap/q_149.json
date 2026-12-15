@@ -1,0 +1,3 @@
+[{"key": "pe02", "question": "In how many hours of 2025 did NP15's day-ahead price exceed SP15's by more than $10/MWh?"},
+ {"key": "rev", "question": "In how many hours of 2025 did SP15's day-ahead price exceed NP15's by more than $10/MWh?"},
+ {"key": "one", "question": "In how many hours of 2025 did NP15's day-ahead price exceed $100/MWh?"}]
