@@ -72,7 +72,9 @@ MODULES = [m for m in ("q_premium_batteries", "q_battery_half_revenue", "q_curta
                                    # session 23088 (the tenth thirty's lb07): how a 2-, 10- or 30-year Treasury yield moved over a whole year
                                    "q_treasury_yield_year",
                                    # session 23094 (the eleventh thirty's ma02): the hour of the day when CAISO curtailed most
-                                   "q_curtailment_peak_hour")
+                                   "q_curtailment_peak_hour",
+                                   # session 23103 (the twelfth thirty's na04): the month of a year with the widest Texas evening premium
+                                   "q_premium_month")
            if os.path.exists(os.path.join(HERE, m + ".py"))]
 import engine_places as ep  # noqa: E402
 # grids whose prices or queues the ERW holds only under a license it does not have (license_status: NYISO, ISO-NE, MISO),
