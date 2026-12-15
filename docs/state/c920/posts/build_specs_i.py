@@ -69,6 +69,7 @@ def burden():
     check("burden: the top bracket pays 41% more in dollars", round((cost["ami_150_up"] / cost["ami_0_30"] - 1) * 100), 41)
     src = ("Source: DOE, Low-Income Energy Affordability Data (LEAD), 2022, the latest year held, via ERW (doe_lead_energy_burden). Home energy: electricity, gas and other "
            "home fuels. Each group's yearly energy cost over its income, the 50 states and DC; a household's group is its income against the median of its area.")
+    SHORT = {"under 30%": "under 30%", "30 to 60%": "30-60%", "60 to 80%": "60-80%", "80 to 100%": "80-100%", "100 to 150%": "100-150%", "150% or more": "150%+"}   # Reels: labels at scale 1.3
     rows_ = [{"label": l, "value": round(bur[b], 4), "display": f"{bur[b]:.1f}", "tone": "cardinal" if b in ("ami_0_30", "ami_150_up") else "ink", "tick": True, "name": nm}
              for b, l, nm in reversed(B)]
     put({"id": "burden_bars", "kind": "bars",
@@ -78,7 +79,9 @@ def burden():
          "ticker": {"prefix": "", "decimals": 1, "suffix": "%", "series": 0, "words": "of income spent on home energy\nin 2022, households with"},
          "tickerIn": True,
          "notes": [{"i": 4, "text": ["in dollars a year:", f"${cost['ami_0_30']:,.0f} against ${cost['ami_150_up']:,.0f}"], "anchor": "right", "dx": 60, "dy": -40, "tone": "cardinal"}],
-         "shapes": {"ig": dict(REELS["ig"], titleLines=4, tickerIn=True)},
+         "shapes": {"ig": dict(REELS["ig"], titleLines=5, tickerIn=True, yMax=16.6, scale=1.3,
+                               rows=[dict(r, label=SHORT[r["label"]], name=r["name"].replace("of the area's median", "of area median")) for r in rows_],
+                               notes=[{"i": 1, "text": ["in dollars a year:", f"${cost['ami_0_30']:,.0f} for the poorest,", f"${cost['ami_150_up']:,.0f} for those", "with the most"], "anchor": "left", "dx": -60, "dy": -330, "tone": "cardinal"}])},
          "facts": {"question": "q130", "burden": bur, "cost": cost}})
     # the maps: the poorest group's share of income, and its dollars, by state
     b0 = {st: t[f"{st}_cost0"] / t[f"{st}_inc0"] * 100 for st in GRID if f"{st}_cost0" in t}
@@ -145,7 +148,7 @@ def christmas():
          "titleLines": 3, "source": src, "rows": rows_, "yMax": 16,
          "yTicks": [{"v": 0, "label": "0"}],
          "ticker": {"prefix": "", "decimals": 1, "suffix": "", "series": 0, "words": "million megawatt-hours used in a day,\nlower 48 states,"},
-         "shapes": {"ig": dict(REELS["ig"], titleLines=4)},
+         "shapes": {"ig": dict(REELS["ig"], titleLines=5, tickerIn=True, yMax=19, scale=1.3)},
          "facts": {"question": "q127"}})
 
 
@@ -161,7 +164,7 @@ def gasoline():
     check("gasoline: cheaper at Christmas in 25 years", cheaper, f["years_cheaper"]); check("gasoline: 25", cheaper, 25)
     src = ("Source: EIA, weekly retail price of regular gasoline, US average, via ERW (eia_retail_fuel_prices). Christmas: the weeks dated 15 to 31 December; "
            "summer: the weeks of June to August of the same year. Dollars a gallon, not adjusted for inflation.")
-    top = math.ceil(max(ss + xs) + 0.4)
+    top = round(max(ss + xs) + 0.2, 1)
     put({"id": "gas_xmas_run", "kind": "run",
          "title": f"In {cheaper} of the {len(yrs)} years from 1991 to 2025, US gasoline cost less at Christmas than in the summer before",
          "titleLines": 4, "source": src, "x": [str(y) for y in yrs],
@@ -172,21 +175,22 @@ def gasoline():
                     {"name": "", "tone": "mark", "values": [round(b, 4) for b in ss]}],
          # both named where they are furthest apart, 2008, as the head passes (a name standing from frame one sat on the other line)
          "notes": [{"i": yrs.index(2008), "series": 0, "text": ["at Christmas"], "dy": 60, "tone": "cardinal"},
-                   {"i": yrs.index(2008), "series": 1, "text": ["in summer"], "dy": -30, "tone": "ink"}],
+                   {"i": yrs.index(2006), "series": 1, "text": ["in summer"], "dy": -30, "tone": "ink"}],
          "ticker": {"prefix": "$", "decimals": 2, "suffix": "", "series": 0, "words": "a gallon of regular gasoline at\nChristmas, US average, in"},
-         "shapes": {"ig": dict(REELS["ig"], titleLines=4)},
+         "endWords": ["cheaper at Christmas", f"in {cheaper} of the {len(yrs)} years"], "endAt": {"px": 0.78, "py": 0.0},
+         "shapes": {"ig": dict(REELS["ig"], titleLines=4, scale=1.2)},
          "facts": {"question": "q123", "cheaper": cheaper}})
     rows_ = []
     for y in (2024, 2025):
         rows_ += [{"label": f"summer {y}", "value": round(m[f's{y}'], 4), "display": f"{m[f's{y}']:.2f}", "tone": "ink", "tick": True, "name": f"June to August {y}"},
                   {"label": f"Christmas {y}", "value": round(m[f'x{y}'], 4), "display": f"{m[f'x{y}']:.2f}", "tone": "cardinal", "tick": True, "name": f"15 to 31 December {y}"}]
-    check("gasoline: 2025 Christmas $2.85", round(m["x2025"], 2), 2.85); check("gasoline: 2025 summer $3.14", round(m["s2025"], 2), 3.14)
+    check("gasoline: 2025 Christmas 29 cents below summer", round((m["s2025"] - m["x2025"]) * 100), 29); check("gasoline: 2025 Christmas $2.85", round(m["x2025"], 2), 2.85); check("gasoline: 2025 summer $3.14", round(m["s2025"], 2), 3.14)
     put({"id": "gas_xmas_bars", "kind": "bars",
          "title": f"Last Christmas a gallon of regular gasoline cost ${m['x2025']:.2f}, against ${m['s2025']:.2f} the summer before",
          "titleLines": 3, "source": src, "rows": rows_, "yMax": 4.0,
          "yTicks": [{"v": 0, "label": "0"}],
          "ticker": {"prefix": "$", "decimals": 2, "suffix": "", "series": 0, "words": "a gallon of regular gasoline,\nUS average,"},
-         "shapes": {"ig": dict(REELS["ig"], titleLines=4)},
+         "shapes": {"ig": dict(REELS["ig"], titleLines=4, tickerIn=True, yMax=5.0)},
          "facts": {"question": "q123"}})
 
 

@@ -165,3 +165,31 @@ Two findings passed round Y4 (the month bills peak, the gas price homes paid). T
    | jobs_map | solar jobs for each coal job, each state and DC, 2025 | yes | The blue coal-led states come last, after 5 s (film 50). Left: the tiles light up from the largest ratio down, and the legend names blue from frame one |
 
 4. **Every figure in words is a row's own value.** `build_specs_h.py` reads only the answer CSVs and checks each figure it says against `answersH.json`: 137 checks, all equal. They include every state's hours with and without major storms, each year's US hours from 2015, each producer's yearly oil from 2005, the five sources' jobs and four states' solar per coal job.
+
+## Part I: home energy as a share of income, Christmas the quietest day, gasoline at Christmas (session 25001, 15 December 2026, 20:07 to 20:31 UTC)
+
+**What was filmed.** Three findings passed round Y7 by R4: home energy as a share of income (3 of 3, 6 of 9 stops, 2 pass-ons), Christmas the quietest day of last winter (3 of 3) and gasoline at Christmas against the summer (3 of 3). Wind's share by state also passed, and is a still only: three candidates take the films.
+
+**The files.**
+- Each finding has two chart types, square and Reels, each with a thumbnail from its last frame. They are in `docs/research/motion/posts/c920/films/`: `burden_bars`, `burden_map`, `xmas_run`, `xmas_bars`, `gas_xmas_run`, `gas_xmas_bars`. Stills only: `burden_cost_map`, `wind_map`, `wind_bars`.
+- The specs are built by `build_specs_i.py`, with 161 figure checks, all equal (`specs_check_i.txt`).
+- Every render ran through `runs/c920/render_locked.sh`: the build lock, then the render's own Temp folders deleted.
+- No change to `motion/src/PostFilm.tsx`.
+- Nothing was posted anywhere.
+
+1. **Motion from the first frame, spread over the 10 seconds, no idle stretch.** `scripts/check_post_film.py --strict --grid` passes all twelve films (`check_post_film_i_x.txt`, `check_post_film_i_ig.txt`, Reels with `--safe-bottom 0.13`). On the first render seven passed. Mended to get the rest there:
+   - **The gasoline run, both shapes.** 30% and 29% empty above the lines. The plot's top came down to the dearest summer plus 20 cents, "cheaper at Christmas in 25 of the 35 years" stands as end words at the top right, and Reels took a larger scale (24% and 22%).
+   - **The three bar films in Reels.** Burden 36%, Christmas 28%, gasoline 27% empty, all in the tall plot above short bars. The ticker moved inside the plot, the scale went up, the burden film's row names were shortened ("30-60%", and "of area median" in the figure's line, which had run into the tall bar), and its dollar note now stands to the left of the tall bar (25%, 24%, 22%).
+2. **The header and title stand from frame one.** Twelve frames of each film, 0 to 9.95 s, are in `frames/sheet_<film>_<shape>.png`. "ERW Research" and the title are on screen from 0.00 s in all twelve.
+3. **An agent shown only the first 5 seconds can say what the chart measures.** Seven fresh agents (films 55 to 61), each shown six frames of one square film and nothing else: six on the first render, then one on the mended gasoline run. All seven said correctly what the chart measures.
+
+   | Film | "measures" (shortened) | Pass | Fault named, and what was done |
+   |---|---|---|---|
+   | burden_bars | share of household income spent on home energy, 2022, six income groups, percent | yes | Two middle bars not up by 5 s (film 55). Left: the poorest and the top group, the point, are up by 4 s; the groups are named in words under the figure |
+   | burden_map | share of income the poorest spend on home energy, each state, 2022 | yes | The figure counts down the states, and the reader took a moment to see it (film 56); Washington, named in the title, lights last. Left: the film grammar, as in Parts E to H |
+   | xmas_run | electricity used each day in the lower 48, million MWh, last winter, against the median day | yes | The figure follows the head and never shows Christmas's own 10.0 by 5 s (film 57). Left: the "quietest" note names the day as the head passes it; the bars film shows 10.0 first |
+   | xmas_bars | electricity used on three days of last winter, million MWh | yes | The figure switches with each bar (film 58): the film grammar. Left |
+   | gas_xmas_run | gasoline at Christmas each year from 1991, against the summer before, dollars a gallon | yes | **True:** the grey line had no name within 5 s; "in summer" stood at 2022 (film 59). **Mended:** "in summer" moved to 2006, reached near 3 s (film 61, which named both lines) |
+   | gas_xmas_bars | gasoline in summer and at Christmas, 2024 and 2025, dollars a gallon | yes | The figure switches with each bar; "Christmas" defined only in the grey date line (film 60). Left: the source line defines it too |
+
+4. **Every figure in words is a row's own value.** `build_specs_i.py` reads only the answer CSVs and checks each figure it says against `answersI.json`: 161 checks, all equal. They include every income group's share and dollars, each state's poorest share and dollars, the 90 winter days, every year's Christmas and summer price from 1991, the 29 cents of 2025, and each state's wind share with the count of states at a quarter or more.

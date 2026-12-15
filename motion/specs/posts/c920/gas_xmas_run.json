@@ -72,7 +72,7 @@
   }
  ],
  "runYMin": 0,
- "yMax": 5,
+ "yMax": 4.6,
  "yTicks": [
   {
    "v": 0,
@@ -182,7 +182,7 @@
    "tone": "cardinal"
   },
   {
-   "i": 17,
+   "i": 15,
    "series": 1,
    "text": [
     "in summer"
@@ -198,11 +198,19 @@
   "series": 0,
   "words": "a gallon of regular gasoline at\nChristmas, US average, in"
  },
+ "endWords": [
+  "cheaper at Christmas",
+  "in 25 of the 35 years"
+ ],
+ "endAt": {
+  "px": 0.78,
+  "py": 0.0
+ },
  "shapes": {
   "ig": {
    "safeTop": 0,
    "safeBottom": 190,
-   "scale": 1.1,
+   "scale": 1.2,
    "titleLines": 4
   }
  },

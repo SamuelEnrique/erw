@@ -107,6 +107,7 @@ ok   gasoline: 2025 Christmas: said 2.849, figure 2.849
 ok   gasoline: 2025 summer: said 3.136923, figure 3.136923
 ok   gasoline: cheaper at Christmas in 25 years: said 25, figure 25
 ok   gasoline: 25: said 25, figure 25
+ok   gasoline: 2025 Christmas 29 cents below summer: said 29, figure 29
 ok   gasoline: 2025 Christmas $2.85: said 2.85, figure 2.85
 ok   gasoline: 2025 summer $3.14: said 3.14, figure 3.14
 ok   wind: NH: said 2.490749, figure 2.490749

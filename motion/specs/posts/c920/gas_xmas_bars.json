@@ -57,7 +57,9 @@
    "safeTop": 0,
    "safeBottom": 190,
    "scale": 1.1,
-   "titleLines": 4
+   "titleLines": 4,
+   "tickerIn": true,
+   "yMax": 5.0
   }
  },
  "facts": {
