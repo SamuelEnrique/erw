@@ -1,0 +1,23 @@
+interconnection_time_grids   |  against                                                               | How many more months did wind projects take from request to operation in the Southwest Power Po
+interconnection_time         | how long                                                               | How many months did wind projects take from request to operation in the Southwest Power Pool?
+interconnection_time_grids   |  against                                                               | How long did wind projects wait to connect in SPP, against ERCOT?
+interconnection_time_grids   |  against                                                               | How much longer is the wait to connect in CAISO than in ERCOT?
+interconnection_time         | how long                                                               | How many years does a solar project wait for interconnection in CAISO?
+interconnection_time         | how long                                                               | How long does it take to connect a solar project to the grid in ERCOT?
+interconnection_time         | how long                                                               | What is the connection wait for a battery project in CAISO?
+interconnection_time_states  | request                                                                | In which states did projects wait longest to connect?
+interconnection_time_states  | request                                                                | How long did projects take from request to operation in Kansas?
+large_load_waits_stated      | connect                                                                | How long do large loads wait in the interconnection queue in ERCOT?
+none (held)                  | NYISO                                                                  | How long did large loads in New York wait to connect, against the time the rules state?
+large_load_waits_stated      | connect                                                                | How long did a data center wait to connect in ERCOT?
+large_load_waits_stated      | connect                                                                | What waits for a grid connection do public filings state for large loads in ERCOT?
+large_load_waits_stated      | connect                                                                | How long does a 300 MW data center wait for a grid connection in Texas?
+interconnection_time         | how long                                                               | How long did projects take from interconnection request to commercial operation in ERCOT?
+interconnection_time_grids   |  against                                                               | How long did solar projects take from interconnection request to operation in ERCOT against CAI
+none (none)                  | no table of interconnection or network-upgrade costs is held           | What does a grid connection cost in ERCOT?
+none (none)                  |                                                                        | How many projects are waiting to connect in SPP?
+flat_load_dollars_tons       | paid                                                                   | What would a 100 MW load that ran 12 hours a day have paid for day-ahead energy in ERCOT in 202
+flat_load_dollars_tons       | paid                                                                   | What would a 100 MW load running 24 hours a day have paid for day-ahead energy in ERCOT in 2025
+none (measure)               | 8 hour                                                                 | What would a 100 MW load that ran 8 hours a day from 9 a.m. to 5 p.m. have paid for day-ahead e
+flat_load_dollars_tons       | paid                                                                   | What would a 100 MW load running half of each day cost in ERCOT in 2025?
+flat_load_dollars_tons       | paid                                                                   | What would a 50 MW data center that operates 16 hours per day have paid for day-ahead energy in

@@ -25,10 +25,11 @@ ASKS = ("How long did projects take from interconnection request to commercial o
         "Power Pool, the non-ISO West or Southeast; a fuel and a year of operation if named, else the five latest years)?")
 EXAMPLE = "How long did solar projects take from interconnection request to operation in ERCOT against CAISO?"
 # three groups, one more than the one-grid answer: a question that sets one grid against another
-MATCH = [("interconnect", "queue"), ("how long", "time", "months", "years", "median", "duration", "wait", "delay"),
+MATCH = [("interconnect", "queue") + one.CONNECT_WORDS,      # session 23052: a developer's plain words for the same wait
+         ("how long", "time", "months", "years", "median", "duration", "wait", "delay"),
          (" against ", " versus ", " vs ", "compared", "compare ", " than in ")]
 AVOID = ("price", "cost", "fee", "withdraw", "how many projects", "number of projects", "capacity in", "forecast", "longest", "shortest", "fastest", "slowest",
-         "maximum", "minimum", "quickest", "rules", "share ")
+         "maximum", "minimum", "quickest", "rules", "share ") + one.LOADS
 PLACES = set(one.PLACES)
 COVERS = set(one.COVERS)
 TAKES_QUESTION = True

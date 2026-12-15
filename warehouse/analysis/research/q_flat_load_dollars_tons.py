@@ -56,11 +56,16 @@ EXAMPLE = "What did a flat 300 MW load pay for day-ahead energy in ERCOT against
 # Four groups: a question that also names ERCOT and day-ahead prices would otherwise go to the hub price answer (three groups), which
 # covers one grid's hub and refuses the others as places it does not cover (the thirty's b01)
 # session 23040 (the sixth thirty's hc02): "a constant 50 MW load" is not the phrase "constant load" and was taken by no answer
-FLAT_WORDS = ("flat", "baseload", "round-the-clock", "around the clock", "24/7", "constant load", " constant ")
+FLAT_WORDS = ("flat", "baseload", "round-the-clock", "around the clock", "24/7", "constant load", " constant ",
+              " 24 hours a day ", " 24 hours per day ", " 24 hours each day ", " 24 hours every day ", " every hour of ")      # session 23052
 # session 23040 (the fifth thirty's gc03): a load that "ran only from 10 a.m. to 4 p.m." is not flat and was taken by no answer. The words
 # that say a load runs part of the time, as engine.words pads them; compute refuses by name one that gives no two clock hours
 ONLY_WORDS = (" ran only ", " runs only ", " run only ", " running only ", " operated only ", " operates only ", " operating only ",
-              " only ran ", " only runs ", " only run ", " only running ", " only operated ", " only operates ", " only operating ")
+              " only ran ", " only runs ", " only run ", " only running ", " only operated ", " only operates ", " only operating ",
+              # session 23052: a count of hours a day says the load is not flat and not which hours ("ran 12 hours a day" was taken by no
+              # answer and refused with no name); with two clock hours beside it the window is read, with none compute refuses by name
+              " hours a day ", " hours per day ", " hours each day ", " hours every day ", " hours daily ", " half of each day ", " half of the day ",
+              " half the day ", " part of the day ", " part of each day ")
 # session 23040 (the sixth thirty's hc01): "a 200 MW data center running around the clock" is a load, and no answer took it. A data
 # center comes here only with a word of the first group beside it (flat, around the clock, constant, or a window's "only")
 MATCH = [FLAT_WORDS + ONLY_WORDS, (" load", " data center ", " datacenter "), (" mw ", "megawatt"),
@@ -86,7 +91,10 @@ BY_MONTH = re.compile(r"\b(each month|by month|every month|month by month|(?:whi
 CLOCK = {"ERCOT": (-6, "Central standard time, UTC-6"), "CAISO": (-8, "Pacific standard time, UTC-8"), "SPP": (-6, "Central standard time, UTC-6")}
 SLOT = "%Y-%m-%dT%H:00:00"      # an hour on a grid's standard time, as the rows of a daily window are counted
 PLACES = {"texas", "ercot", "caiso", "california", "spp", "southwest power pool"}
-COVERS = {"price", "cost", "pay", "load", "emission", "carbon intensit", "bill", "spend"}
+COVERS = {"price", "cost", "pay", "load", "emission", "carbon intensit", "bill", "spend",
+          # session 23052: "8 hours a day" is a count of the load's hours here, not a battery's duration (a battery is kept away by AVOID);
+          # with two clock hours the window is read, with none compute refuses by name
+          "4-hour", "4 hour", "four-hour", "four hour", "8-hour", "8 hour"}
 TAKES_QUESTION = True
 ANY_YEAR = True
 TABLES = ["ercot_all_hub_prices_history", "iso_hub_prices_history", "iso_dam_hub_prices", "carbon_intensity_hourly", rm.TABLE]
@@ -285,7 +293,10 @@ def compute(in_dir=None, question=None):
     # session 23040 (the fifth thirty's gc03): a daily window between two clock hours, read before anything else; beside a window, "each
     # day" and "daily" say how the load runs and name no span
     window = _window(question)
-    span = SPAN_NOT_READ.search(re.sub(r" (?:each day|every day|daily) ", " ", w) if window else w)
+    # session 23052: "16 hours per day" and "half of each day" count the load's hours and name no span either; what they lack is the
+    # two clock hours, and the refusal below says so (they were refused as the span "per day")
+    w_span = re.sub(r" hours (?:a|per|each|every) day | (?:half|part) of (?:each|the) day ", " ", w)
+    span = SPAN_NOT_READ.search(re.sub(r" (?:each day|every day|daily) ", " ", w_span) if window else w_span)
     if span:
         raise NoData(f"the question names a span this answer does not read ({span.group(1)}); it reads a calendar year named, or the last twelve whole months"
                      ", each month of them when asked by month, and a load that runs only between two clock hours every day")
