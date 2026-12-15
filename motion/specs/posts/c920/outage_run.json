@@ -112,8 +112,17 @@
   "ig": {
    "safeTop": 0,
    "safeBottom": 190,
-   "scale": 1.1,
-   "titleLines": 5
+   "scale": 1.2,
+   "titleLines": 5,
+   "yMax": 12,
+   "endWords": [
+    "the worst year held:",
+    "2024, 11.0 hours"
+   ],
+   "endAt": {
+    "px": 0.56,
+    "py": 0.0
+   }
   }
  },
  "facts": {

@@ -1,7 +1,7 @@
 {
  "id": "outage_map",
  "kind": "tiles",
- "title": "In 2025 the average American electricity customer was without power for 4.5 hours, storms included, and 17 in West Virginia",
+ "title": "In 2025 the average American electricity customer was without power for 4.5 hours, storms included, and 16.9 in West Virginia",
  "titleLines": 4,
  "source": "Source: EIA-861, distribution system reliability, via ERW (eia861_utility_reliability). SAIDI (IEEE 1366): minutes without power for each customer in a year, shown in hours, each utility weighted by its customers; only utilities that report IEEE figures. Major storms are IEEE's major event days. 2025 is the latest year.",
  "ticker": {

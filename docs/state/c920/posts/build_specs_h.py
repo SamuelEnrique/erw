@@ -72,7 +72,7 @@ def outages():
            "shown in hours, each utility weighted by its customers; only utilities that report IEEE figures. Major storms are IEEE's major event days. 2025 is the latest year.")
     od = sorted(hrs, key=lambda s: -hrs[s])
     put({"id": "outage_map", "kind": "tiles",
-         "title": f"In 2025 the average American electricity customer was without power for {us:.1f} hours, storms included, and {hrs['WV']:.0f} in West Virginia",
+         "title": f"In 2025 the average American electricity customer was without power for {us:.1f} hours, storms included, and {hrs['WV']:.1f} in West Virginia",
          "titleLines": 4, "source": src,
          "ticker": {"prefix": "", "decimals": 1, "suffix": "", "series": 0, "words": "hours without power for the average\ncustomer in 2025, storms included"},
          "cols": 11, "rowsN": 8, "tileMax": 12.0, "tiles": [tile(s, round(hrs[s], 3), f"{hrs[s]:.1f}") for s in od], "missing": [],
@@ -100,7 +100,7 @@ def outages():
          "series": [{"name": "storms included", "tone": "cardinal", "values": [round(v, 4) for v in w_], "nameI": yrs.index(2020)},
                     {"name": "major storms left out", "tone": "mark", "values": [round(v, 4) for v in o_], "nameI": yrs.index(2022)}],
          "ticker": {"prefix": "", "decimals": 1, "suffix": "", "series": 0, "words": "hours without power for the average\ncustomer, storms included, in"},
-         "shapes": {"ig": dict(REELS["ig"], titleLines=5)},
+         "shapes": {"ig": dict(REELS["ig"], titleLines=5, scale=1.2, yMax=12, endWords=["the worst year held:", f"{yrs[w_.index(max(w_))]}, {max(w_):.1f} hours"], endAt={"px": 0.56, "py": 0.0})},
          "facts": {"question": "q110", "with": w_, "without": o_}})
 
 
@@ -128,7 +128,7 @@ def oil():
          "runYMin": 0, "yMax": 26,
          "yTicks": [{"v": 0, "label": "0"}, {"v": 10, "label": "10"}, {"v": 20, "label": "20 million barrels a day"}],
          "series": [{"name": "United States", "tone": "cardinal", "values": [round(v, 4) for v in ser["us"]], "nameI": yrs.index(2016)},
-                    {"name": "Saudi Arabia", "tone": "ink", "values": [round(v, 4) for v in ser["sa"]], "nameI": yrs.index(2018)},
+                    {"name": "Saudi Arabia", "tone": "ink", "values": [round(v, 4) for v in ser["sa"]], "nameV": 12.6},
                     {"name": "Russia", "tone": "mark", "values": [round(v, 4) for v in ser["ru"]], "nameI": yrs.index(2021)}],
          "ticker": {"prefix": "", "decimals": 1, "suffix": "", "series": 0, "words": "million barrels a day of oil and other\nliquids, United States, in"},
          "shapes": {"ig": dict(REELS["ig"], titleLines=4)},
@@ -139,10 +139,10 @@ def oil():
               "tone": "cardinal" if c == "us" else "ink", "tick": True, "name": nm[c]} for c in ("sa", "ru", "us")]
     put({"id": "oil_bars", "kind": "bars",
          "title": f"Counting crude oil alone, the US produced {m['us_crude'] / m['sa_crude']:.1f} times as much as Saudi Arabia in the first half of 2026",
-         "titleLines": 3, "source": src, "rows": rows_, "yMax": 16, "lead": 1,
+         "titleLines": 3, "source": src, "rows": rows_, "yMax": 14.4, "lead": 1,
          "yTicks": [{"v": 0, "label": "0"}],
          "ticker": {"prefix": "", "decimals": 1, "suffix": "", "series": 0, "words": "million barrels a day of crude oil,\nJanuary to June 2026,"},
-         "shapes": {"ig": dict(REELS["ig"], titleLines=4)},
+         "tickerIn": True, "shapes": {"ig": dict(REELS["ig"], titleLines=4, tickerIn=True)},
          "facts": {"question": "q117"}})
 
 
@@ -157,14 +157,15 @@ def jobs():
            f"solar and wind: power generation. A count of jobs, not of power made; {t['solar_constr'] / t['solar'] * 100:.0f}% of solar's jobs are in construction.")
     order = [("coal", "Coal"), ("wind", "Wind"), ("solar", "Solar"), ("gas", "Gas"), ("oil", "Oil")]
     rows_ = [{"label": l, "value": round(t[k] / 1e3, 3), "display": f"{t[k] / 1e3:.0f}", "tone": "cardinal" if k in ("solar", "wind") else "ink", "tick": True,
-              "name": {"coal": "coal, mines and power plants", "wind": "wind power", "solar": "solar power", "gas": "natural gas, wells to power plants", "oil": "oil, wells to refineries"}[k]}
+              "name": {"coal": "coal", "wind": "wind power", "solar": "solar power", "gas": "natural gas", "oil": "oil"}[k]}
              for k, l in order]
     put({"id": "jobs_bars", "kind": "bars",
          "title": f"Coal, gas and oil employed {t['fossil'] / 1e6:.2f} million Americans in 2025; solar and wind power, {t['sunwind'] / 1e3:.0f},000",
-         "titleLines": 3, "source": src, "rows": rows_, "yMax": 600,
+         "titleLines": 3, "source": src, "rows": rows_, "yMax": 570,
          "yTicks": [{"v": 0, "label": "0"}],
          "ticker": {"prefix": "", "decimals": 0, "suffix": "", "series": 0, "words": "thousand jobs in 2025,"},
-         "shapes": {"ig": dict(REELS["ig"], titleLines=4)},
+         "tickerIn": True, "shapes": {"ig": dict(REELS["ig"], titleLines=4, tickerIn=True, scale=1.3,
+                                                notes=[{"i": 2, "text": ["solar alone:", f"{t['solar'] / t['coal']:.1f} times as many", "jobs as coal"], "anchor": "right", "dx": -215, "dy": 250, "tone": "cardinal"}])},
          "facts": {"question": "q114"}})
     # the map: solar jobs for each coal job, by state
     sj = {st: t[f"{st}_solar"] for st in GRID if f"{st}_solar" in t}
