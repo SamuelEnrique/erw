@@ -253,6 +253,11 @@ class FitPicks(unittest.TestCase):
         self.assertNotIn("ev_locations", [r["variable"] for r in entry["own"]])
         self.assertIn("ev_locations", [r["variable"] for r in entry["near"]])
 
+    def test_pellets_draw_the_plants_before_the_domestic_price(self):
+        """C20, wood pellets try 1 of chain 930 (the agent writer): the plants operating not drawn."""
+        entry = FIT.match("US wood pellet production for export")
+        self.assertEqual([r["variable"] for r in entry["own"]], ["export_price", "facilities", "domestic_price"])
+
 
 class PolicyPick(unittest.TestCase):
     """C9, LNG try 1 of chain 930 (both readers): titles cut mid-word; applications and notices listed, decisions left out."""

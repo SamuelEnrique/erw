@@ -210,8 +210,11 @@ NICHES = [
      "names": ["us wood pellet production for export", "wood pellets", "wood pellet exports", "us wood pellets"],
      "question": "How much wood pellet capacity operates in the US, and what do pellets sell for at home and abroad?",
      "own": [own("eia_wood_pellets_monthly", r"eia_wood_pellets:export:US", r"export_price", "pellet export price", "the price of US wood pellet exports (EIA)"),
-             own("eia_wood_pellets_monthly", r"eia_wood_pellets:sales:US-TOTAL", r"domestic_price", "pellet domestic price", "the price of wood pellets sold in the US (EIA)"),
-             own("eia_wood_pellets_monthly", r"eia_wood_pellets:capacity:US-TOTAL", r"facilities", "pellet plants", "US wood pellet plants operating (EIA)")],
+             # chain 930 (wood pellets try 1 of chain 930, the agent writer: the plants operating, the niche's own production,
+             # not drawn, since at most two charts come from one table and the domestic price stood before it): the plants
+             # come second, the price of pellets sold at home third
+             own("eia_wood_pellets_monthly", r"eia_wood_pellets:capacity:US-TOTAL", r"facilities", "pellet plants", "US wood pellet plants operating (EIA)"),
+             own("eia_wood_pellets_monthly", r"eia_wood_pellets:sales:US-TOTAL", r"domestic_price", "pellet domestic price", "the price of wood pellets sold in the US (EIA)")],
      "near": []},
     {"key": "uranium_fuel", "name": "Uranium and enrichment for US reactors",
      "names": ["uranium and enrichment for us reactors", "uranium supply", "nuclear fuel supply", "uranium enrichment", "haleu"],
