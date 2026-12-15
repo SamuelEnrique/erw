@@ -1,0 +1,67 @@
+rows 28780 vintage ['2026-10' nan] planned date held 505
+['2031-12-01', '2037-12-01', '2028-06-01', '2028-12-01', '2033-12-01']
+technology
+Solar Photovoltaic                        8377
+Conventional Hydroelectric                3993
+Petroleum Liquids                         3906
+Natural Gas Fired Combustion Turbine      2254
+Natural Gas Fired Combined Cycle          1941
+Natural Gas Internal Combustion Engine    1890
+Onshore Wind Turbine                      1581
+Landfill Gas                              1194
+Batteries                                 1167
+Natural Gas Steam Turbine                  549
+Conventional Steam Coal                    444
+Wood/Wood Waste Biomass                    270
+Other Waste Biomass                        199
+Other Natural Gas                          180
+Geothermal                                 164
+Hydroelectric Pumped Storage               150
+Nuclear                                     96
+All Other                                   82
+Municipal Solid Waste                       73
+Other Gases                                 66
+Petroleum Coke                              19
+Solar Thermal without Energy Storage         9
+Flywheels                                    5
+Offshore Wind Turbine                        5
+Solar Thermal with Energy Storage            3
+energy_source
+SUN    8389
+NG     6815
+WAT    4143
+DFO    3761
+WND    1586
+LFG    1194
+MWH    1172
+SUB     230
+BIT     183
+OBG     169
+GEO     164
+WDS     137
+BLQ     128
+NUC      96
+MSW      73
+coal planned 2026 9 4119.2
+       count     sum
+state               
+MI         3  1560.8
+IN         3   950.7
+CO         2   842.4
+MN         1   765.3
+technology
+Conventional Steam Coal    9
+eia_status
+OP    9
+vintage missing 160 [['eia860:2255:2', nan, nan], ['eia860:54350:STM', nan, nan], ['eia860:55534:1299', nan, nan]]
+            entity_id              name state nameplate_mw net_summer_mw planned_retirement_date  vintage
+2766   eia860:6085:17      R M Schahfer    IN        423.5           361              2026-12-01  2026-10
+3906     eia860:470:2     Comanche (CO)    CO          396           335              2026-12-01  2026-10
+8136   eia860:6085:18      R M Schahfer    IN        423.5           361              2026-12-01  2026-10
+15367   eia860:6090:1  Sherburne County    MN        765.3           680              2026-12-01  2026-10
+17934   eia860:1012:2        F B Culley    IN        103.7            90              2026-12-01  2026-10
+18049   eia860:1710:2      J H Campbell    MI        378.8         279.8              2026-11-01  2026-10
+21613   eia860:1710:1      J H Campbell    MI        265.2           260              2026-11-01  2026-10
+21614   eia860:1710:3      J H Campbell    MI        916.8         790.7              2026-11-01  2026-10
+26091   eia860:6021:1        Craig (CO)    CO        446.4           427              2026-12-01  2026-10
+all techs planned 2026 23
