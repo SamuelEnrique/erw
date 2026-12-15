@@ -49,8 +49,8 @@
    "i": 0,
    "text": [
     "it rose in",
-    "22 of the",
-    "25 years since"
+    "22 of the 25",
+    "years after 2001"
    ],
    "dy": -110,
    "tone": "ink"
@@ -73,18 +73,14 @@
    "scale": 1.4,
    "titleLines": 4,
    "tickerIn": true,
-   "notes": [
-    {
-     "i": 0,
-     "text": [
-      "it rose in",
-      "22 of the",
-      "25 years since"
-     ],
-     "dy": -110,
-     "tone": "ink"
-    }
-   ]
+   "ticker": {
+    "prefix": "$",
+    "decimals": 0,
+    "suffix": "",
+    "series": 0,
+    "words": "billion paid by\nUS homes for\nelectricity, Jan.\nto July of"
+   },
+   "notes": []
   }
  },
  "facts": {

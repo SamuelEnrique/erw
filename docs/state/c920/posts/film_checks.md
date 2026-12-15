@@ -275,3 +275,29 @@ Two findings passed round Y4 (the month bills peak, the gas price homes paid). T
    - 2026 the only year above nuclear, from the first year held;
    - the 10% (655 against 596);
    - 2016's third (32%), and 2021 still below nuclear.
+
+## Part L: homes' electricity bill (session 25001, 15 December 2026, 22:12 to 22:35 UTC)
+
+**What was filmed.** Round Y10 kept T8 (q183) for the public, mended: the bill's level and climb, not its race with gasoline, which turns on the start year (see `round_y10.md`). It is L1, and it takes Part L's films. T10 (businesses' electricity by state) and T1 (Texas's batteries by hour) go to the trade with no films.
+
+**The files.**
+- Two chart types, square and Reels, each with a thumbnail from its last frame, in `docs/research/motion/posts/c920/films/`: `homebill_run` (every year 2001 to 2026) and `homebill_bars` (2001, 2017 and 2026). The stills, square and 4:5, are in `stills/`.
+- The specs are built by `build_specs_l.py`, with 29 figure checks, all equal (`specs_check_l.txt`).
+- Every render ran through `runs/c920/render_locked.sh`.
+- No change to `motion/src/PostFilm.tsx`.
+- Nothing was posted anywhere.
+
+1. **Motion from the first frame, spread over the 10 seconds, no idle stretch.** `scripts/check_post_film.py --strict --grid` passes all four films (`check_post_film_l_x.txt`, `check_post_film_l_ig.txt`, Reels with `--safe-bottom 0.13`): the run 21% and 25% empty (Reels at the limit), the bars 24% and 19%. Mended on the way:
+   - **The stills, first draft.** A four-line title ran into the big figure, and " billion" as the figure's suffix wrapped it onto two lines. "billion" moved into the figure's words; the titles were shortened to three lines. The $50 tick sat on the line's start and was dropped.
+   - **The films, first render.** All four failed on empty space (28 to 35%). The spare title line went, the top came to $170 billion, and the empty areas took checked figures: on the run, 2001 ($60 billion) and 2017 ($102 billion); over the short 2001 bar, "it rose in 22 of the 25 years after 2001"; over the 2017 bar (square only), "since 2017: use +12%, average price +42%", the split round Y10's professionals asked for.
+   - **The run's notes, three renders, read on the sheets.** Centred on the first point, the 2001 note was cut at the left edge; raised, it sat under the "$100 billion" tick; lower, the rising line crossed it. Both notes now stand under the line, in the fill, where nothing crosses them.
+   - **The Reels bars.** The figure's words ran onto the tall 2026 bar: narrowed to four short lines, as in Part K. The narrow words then reached the note over 2001: Reels has no note, as in Part K.
+2. **The header and title stand from frame one.** Twelve frames of each film, 0 to 9.95 s, are in `frames/sheet_homebill_*`. "ERW Research" and the title are on screen from 0.00 s in all four.
+3. **An agent shown only the first 5 seconds can say what the chart measures.** Two fresh agents (films 66 and 67), each shown six frames of one square film and nothing else. Both said correctly what the chart measures (`first5_l.md`, word for word).
+
+   | Film | "measures" (shortened) | Pass | Fault named, and what was done |
+   |---|---|---|---|
+   | homebill_run | what US households paid in total for electricity, January to July of each year from 2001, billions of dollars | yes | By 5 s the line has reached 2019; the record year comes after. Left: the title says it from frame one, as in Part K's film 64 |
+   | homebill_bars | dollars paid by US homes for electricity, January to July, billions, in 2001, 2017 and 2026 | yes | "22 of the 25 years since" did not say since when: **mended** to "years after 2001", rendered again, sheets read clean. The 2026 bar still growing under "$162" at 4.95 s: the film grammar, under Samuel's rulings (Part J's film 63) |
+
+4. **Every figure in words is a row's own value.** `build_specs_l.py` reads only `answers/q183.csv` and checks each figure it says against `answersL.json`: 29 checks, all equal. They include each year's bill from 2017 to 2026 against route 1, 2026 the most of the 26 years held, the 22 rises in 25 years, the 59% on 2017, 2001's $60 billion, and use (+12%) against the average price (+42%) since 2017. q183's file now holds every input: residential sales and prices for each month from 2001, and the weekly gasoline prices of every year from 2017 (route 2 recounts 137 figures, 0 differ).

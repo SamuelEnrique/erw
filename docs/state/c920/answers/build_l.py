@@ -105,7 +105,10 @@ def main():
         for k in range(1, lmg + 1):
             m = f"{y}-{k:02d}"
             s_ = sales[sales.m == m].iloc[0]; pr = price[price.m == m].iloc[0]; gq = gas[gas.m == m].iloc[0]
-            yrows += [row(T2, s_.entity, "retail_sales", s_.ts_utc, s_.value, f"kwh_{y}", m), row(T3, gq.entity, "product_supplied", gq.ts_utc, gq.value, f"gal_{y}", m)]
+            yrows += [row(T2, s_.entity, "retail_sales", s_.ts_utc, s_.value, f"kwh_{y}", m), row(T3, gq.entity, "product_supplied", gq.ts_utc, gq.value, f"gal_{y}", m),
+                      row(T4, pr.entity, "retail_price", pr.ts_utc, pr.value, f"price_{y}", m)]
+            if y not in (2017, 2026):   # the weekly gasoline prices of 2017 and 2026 are already in the file (gp17_, gp26_)
+                yrows += [row(T, r.entity, "retail_price", r.ts_utc, r.value, f"gp_{m}", r.ts_utc[:10]) for r in rg_m[rg_m.m == m].itertuples()]
             e_d += s_.value * pr.value
             g_d += gq.value * 1000 * 42 * rg_m[rg_m.m == m].value.mean()
         ysp[y] = (e_d, g_d)

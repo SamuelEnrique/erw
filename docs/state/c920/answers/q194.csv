@@ -1,5 +1,5 @@
 # Chain 920, q194: How much of the crude oil America's refineries run comes from abroad, against ten years ago?
-# Built by docs/state/c920/answers/build_l.py, 2026-12-15T22:11:29Z
+# Built by docs/state/c920/answers/build_l.py, 2026-12-15T22:12:53Z
 # Careful: EIA weekly estimates, thousand barrels a day, the plain mean of the weeks dated in 2016 and in 2026 (to 2026-11-27): imports of crude oil (WCRIMUS2) and net imports (WCRNTUS2) against refiners' net input of crude oil (WCRRIUS2). A share of imports over input, not the share of each barrel run: some imported crude is stored or sent on.
 # eia_petroleum_supply_weekly: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261205T162727Z-github (2026-12-05T16:27:27Z); that run's own header of the table follows
 # eia_petroleum_supply_weekly: Retrieved: 20261205T152804Z (UTC) by warehouse/connectors/eia_supply.py

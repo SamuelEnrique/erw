@@ -1,5 +1,5 @@
 # Chain 920, q197: When the clocks went back on 1 November, did the country's evening peak come an hour earlier?
-# Built by docs/state/c920/answers/build_l.py, 2026-12-15T22:11:29Z
+# Built by docs/state/c920/answers/build_l.py, 2026-12-15T22:12:53Z
 # Careful: EIA-930 hourly net generation, EIA's 13 regions of the lower 48 summed, MW, only hours in which all 13 report; each hour named by its start in Eastern clock time. Net generation stands for use: the table's demand is held for 8 of the 13 regions in these weeks, and power made in the lower 48 differs from power used by its trade with Canada and Mexico. Two weeks before the change (18 to 31 October 2026, 253 hours) and two after (2 to 15 November, 239 hours); 1 November is left out. The mean of each clock hour; the evening peak is the highest mean from 3 pm on. Weather also moved between the two fortnights.
 # eia930_region_hourly: Retrieved: 20261215T180610Z (UTC) by warehouse/connectors/eia930_region_hourly.py
 # eia930_region_hourly: Source: eia:gridmonitor/sixMonthFiles EIA-930 six-month files (Hourly Electric Grid Monitor), https://www.eia.gov/electricity/gridmonitor/about

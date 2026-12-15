@@ -1,5 +1,5 @@
 # Chain 920, q189: Of what the country's plants could make running flat out all year, how much did each kind make?
-# Built by docs/state/c920/answers/build_l.py, 2026-12-15T22:11:29Z
+# Built by docs/state/c920/answers/build_l.py, 2026-12-15T22:12:53Z
 # Careful: Made: EIA-923 net generation, US, all sectors, MWh, 2025 (nuclear NUC, wind WND, utility-scale solar SUN, coal COW, natural gas NG). Could make: EIA-860M of 2026-10, each generator's net summer capacity (MW) times the hours of 2025 it stood, from its first month (or January) to December, or to its retirement month for a unit retired in 2025 (both months counted whole); generators operating (OP) or on standby (SB) are counted, those out of service (OS, OA) not. Net summer capacity is below what a plant gives on a cold day, so a ratio can run a little high. The label of each capacity row gives its months and hours.
 # eia_state_generation_monthly: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261128T160737Z-github (2026-11-28T16:07:37Z); that run's own header of the table follows
 # eia_state_generation_monthly: Retrieved: 20261128T145031Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2

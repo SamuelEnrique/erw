@@ -91,10 +91,12 @@ def homebill():
          "ticker": {"prefix": "$", "decimals": 0, "suffix": "", "series": 0, "words": "billion paid by US homes\nfor electricity, January to July of"},
          # the film check found 35% empty: the space over the short 2001 bar holds the climb, checked above (22 of 25)
          # then 26%: the space over the 2017 bar holds the split readers of round Y10 asked for (use against price), checked above
-         "notes": [{"i": 0, "text": ["it rose in", f"{rose} of the", f"{len(B) - 1} years since"], "dy": -110, "tone": "ink"},
+         "notes": [{"i": 0, "text": ["it rose in", f"{rose} of the {len(B) - 1}", "years after 2001"], "dy": -110, "tone": "ink"},
                    {"i": 1, "text": ["since 2017:", f"use +{use_pct:.0f}%,", f"average price +{price_pct:.0f}%"], "dy": -110, "tone": "ink"}],
+         # Reels: the long words ran onto the tall 2026 bar on the sheet; narrow words, as in Part K
          "shapes": {"ig": dict(REELS["ig"], titleLines=4, scale=1.4, tickerIn=True,
-                               notes=[{"i": 0, "text": ["it rose in", f"{rose} of the", f"{len(B) - 1} years since"], "dy": -110, "tone": "ink"}])},
+                               ticker={"prefix": "$", "decimals": 0, "suffix": "", "series": 0, "words": "billion paid by\nUS homes for\nelectricity, Jan.\nto July of"},
+                               notes=[])},   # the narrow words reach down to the note over 2001 (sheet): no note on Reels, as in Part K
          "facts": {"question": "q183"}})
 
 
