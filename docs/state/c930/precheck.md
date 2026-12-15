@@ -35,3 +35,16 @@ first five lines are the prompt's own; the rest are the faults both readers name
     SPP), no market size or forecast drawn as data, no market-report mill, no pitchbook.com.
 14. **Sources a careful investor trusts**: no utility-audit marketing blog, no unknown entity database, for a figure.
 15. **Neutral**: no winner picked, nothing recommended.
+
+Added after this window's own tries (15 December 2026, from the readers' verdicts; each line also a Part C item):
+
+16. **The year's defining event stands among the twelve months**, not only in Capital (geothermal try 4: Fervo's
+    listing; C72).
+17. **No status "Not stated" a page answers**: the company's own release's About paragraph, its about page and EDGAR read
+    first (C79); a fund's portfolio company is Private (C71); a listed company by today's name and ticker (C78).
+18. **Capital rows of the twelve months**, the lead naming the largest of each kind found, a listing or offering among
+    them (C77, C83); no loan for what the scope rules out.
+19. **A title by the level or the year to date** when the month a year before stands apart or the series is starting up
+    (C58, C69, C74); a requirement for the year set against the year to date (C84).
+20. **No figure of nearly the same size beside a Fact's figure that counts another thing** (C80); a law named a law,
+    from its own text (C81); no "page read" talk (C56).
