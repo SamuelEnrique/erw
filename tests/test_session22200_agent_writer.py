@@ -694,3 +694,38 @@ class PublicOfferingNotPrivate(unittest.TestCase):
     def test_the_assembly_calls_it(self):
         src = open(os.path.join(ROOT, "warehouse", "thesis", "run.py"), encoding="utf-8").read()
         self.assertIn('"capital": {"fact": public_offering_not_private(financings_word(', src)
+
+
+class HeldFigureOutOfTitle(unittest.TestCase):
+    """C55, reader a of time to connect try 3 of chain 930: PJM's counts in two reference titles."""
+
+    def test_a_held_grid_s_count_leaves_the_title(self):
+        lines = []
+        t = R.held_figure_out_of_title("Over 800 New Generation Projects Seek to Connect Under PJM's Reformed Process",
+                                       "https://www.pjm.com/-/media/DotCom/about-pjm/newsroom/2026-releases/20260429-over-800.pdf", lines.append)
+        self.assertEqual(t, "New Generation Projects Seek to Connect Under PJM's Reformed Process")
+        self.assertTrue(lines)
+
+    def test_on_a_held_host_without_the_grid_s_name(self):
+        t = R.held_figure_out_of_title("Over 700 New Generation Projects Accepted into First Cycle of Reformed Interconnection Process",
+                                       "https://www.pjm.com/x.pdf", lambda _: None)
+        self.assertEqual(t, "New Generation Projects Accepted into First Cycle of Reformed Interconnection Process")
+
+    def test_a_number_that_names_a_thing_stays(self):
+        t = R.held_figure_out_of_title("PJM Cycle 1 under Order No. 2023: the 2026 window", "https://www.pjm.com/a", lambda _: None)
+        self.assertEqual(t, "PJM Cycle 1 under Order No. 2023: the 2026 window")
+
+    def test_other_grids_and_hosts_are_untouched(self):
+        t = R.held_figure_out_of_title("ERCOT says 226 GW of large loads seek to connect", "https://www.ercot.com/a", lambda _: None)
+        self.assertEqual(t, "ERCOT says 226 GW of large loads seek to connect")
+        t = R.held_figure_out_of_title("FERC orders 6 grid operators to act", "https://www.ferc.gov/a", lambda _: None)
+        self.assertEqual(t, "FERC orders 6 grid operators to act")
+
+    def test_a_sentence_with_a_held_grid_s_count_is_measured(self):
+        self.assertTrue(R.HELD_GRID.search("PJM accepted over 700 new generation projects in August") and
+                        R.MEASURED.search("PJM accepted over 700 new generation projects in August"))
+
+    def test_the_assembly_calls_it(self):
+        src = open(os.path.join(ROOT, "warehouse", "thesis", "run.py"), encoding="utf-8").read()
+        self.assertIn('held_figure_out_of_title(page_title(clean(s["title"])[:200], s["url"]), s["url"], log)', src)
+        self.assertIn('a_["title"] = held_figure_out_of_title(a_["title"], a_.get("url") or "", log)', src)

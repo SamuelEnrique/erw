@@ -2330,6 +2330,9 @@ HELD_GRID = re.compile(r"\b(PJM|MISO|Midcontinent ISO|Midcontinent Independent S
 HELD_SERIES = re.compile(r"(?:^|[:_|/\s,(])(?:pjm|miso|nyiso|nyis|isone|isne|iso-ne|iso_ne|spp|swpp)(?:[:_|.\-/\s,)]|$)", re.I)
 MEASURED = re.compile(r"\d[\d,.]*\s*-?\s*(?:%|percent|[kMGT]W\b|[kMGT]Wh\b|kV\b|megawatt|gigawatt|terawatt|million|billion|trillion|months?\b|projects\b|requests\b"
                       r"|days?\b|weeks?\b|years?\b|hours?\b)"
+                      # chain 930 (C55, reader a of time to connect try 3 of chain 930: "Over 700 New Generation Projects
+                      # Accepted", a count with words between the figure and what it counts)
+                      r"|\d[\d,.]*\s+(?:[A-Za-z-]+\s+){1,2}(?:projects|requests|plants|units|applications|generators)\b"
                       r"|(?:USD|US\$|\$)\s*\d", re.I)
 # a market size or a forecast of one (the report mills' figure, whoever repeats it) is never written
 PROJECTION = re.compile(r"\bCAGR\b|\bcompound annual\b|\bmarket (?:size|value|is valued|was valued|is worth)\b|\bmarket\b[^.;]{0,60}\b(?:valued at|worth|reach|grow to)\b[^.;]{0,30}\d"
@@ -3572,6 +3575,35 @@ def cited_ids(report):
 
 _NO_TITLE = re.compile(r"^(?:\W*(?:nrc|doe|ferc|pdf|untitled|document|home|news|press release)\W*|(?:January|February|March|April|May|June|July|August|September|October|November|December) \d{4}|"
                        r"This section of the FEDERAL REGISTER.*|\[?\d{4}-\d{2}-P\]?.*|Microsoft Word - .*)$", re.I)
+
+
+HELD_HOSTS = re.compile(r"(?:^|\.)(?:pjm\.com|misoenergy\.org|nyiso\.com|iso-ne\.com|spp\.org)$", re.I)
+_TITLE_FIGURE = re.compile(r"(?:\b(?:over|more than|nearly|about|almost|some|up to)\s+)?(?<![\w./-])(?!(?:19|20)\d\d\b)\d[\d,.]*\+?"
+                           r"(?:\s*(?:%|percent\b|[kMGT]Wh?\b))?\s*", re.I)
+_NAME_NUMBER = {"cycle", "no", "order", "section", "phase", "docket", "part", "title", "tranche", "batch", "stage", "train", "unit",
+                "trains", "units", "rule", "form", "volume", "item", "attachment", "schedule", "appendix", "table", "q"}
+
+
+def held_figure_out_of_title(title, url, log):
+    """Chain 930 (C55, reader a of time to connect try 3 of chain 930: two references titled "Over 800 New Generation
+    Projects Seek to Connect Under PJM's Reformed Process" and "Over 700 New Generation Projects Accepted into First
+    Cycle", a held grid's counts in the References): a title that names a held grid, or a page on a held grid's own
+    host, is written without its figures. A number that names a thing (Cycle 1, Order No. 2023, a year, a docket) stays."""
+    import urllib.parse
+    host = (urllib.parse.urlsplit(url or "").hostname or "")
+    if not title or not (HELD_GRID.search(title) or HELD_HOSTS.search(host)):
+        return title
+
+    def cut(m):
+        before = title[:m.start()].split()
+        if before and before[-1].rstrip(".:#").lower() in _NAME_NUMBER:
+            return m.group(0)
+        return ""
+    out = re.sub(r"\s{2,}", " ", _TITLE_FIGURE.sub(cut, title)).strip(" ,;:-")
+    if out != title:
+        out = out[:1].upper() + out[1:]
+        log(f"    references: a held grid's figure is not written in a title: {title[:100]!r} -> {out[:100]!r}")
+    return out
 
 
 def page_title(title, url):
@@ -4984,6 +5016,9 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
                           "sources": e["text"]["sources"]}
         log(f"    timing: every sentence of its line was cut; the latest event stands in its place: {timing['text']['text'][:100]!r}")
     risks[:], questions[:], trends = figure_floor(risks, questions, trends, by_src, log)
+    for a_ in policy.get("actions") or []:      # chain 930 (C55): a held grid's figure is in no Policy title either
+        if isinstance(a_.get("title"), str):
+            a_["title"] = held_figure_out_of_title(a_["title"], a_.get("url") or "", log)
     report = {"version": REPORT_VERSION, "niche": niche, "stage": stage, "geography": geography, "built": ip.utc_iso(dt.datetime.now(dt.timezone.utc)),
               "sources": [], "scope": scope, "trends": trends,
               "landscape": {"fact": {"text": "", "sources": []}, "rule": "", "companies": []}, "funnel": {"stages": [], "companies": []}, "pipeline": {"companies": []},
@@ -5003,7 +5038,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
     for i in sorted(cited_, key=lambda s: (s[0], int(s[1:]) if s[1:].isdigit() else 0)):
         if i in by_id:
             s = by_id[i]
-            report["sources"].append({"id": i, "kind": "web", "title": page_title(clean(s["title"])[:200], s["url"]), "url": s["url"], "retrieved": s.get("retrieved", "")})
+            report["sources"].append({"id": i, "kind": "web", "title": held_figure_out_of_title(page_title(clean(s["title"])[:200], s["url"]), s["url"], log), "url": s["url"], "retrieved": s.get("retrieved", "")})
         elif i in erw:
             report["sources"].append({"id": i, "kind": "erw", "title": f"ERW table {erw[i]['args'].get('table') or 'query'}", "url": "", "retrieved": dt.date.today().isoformat()})
     return report
