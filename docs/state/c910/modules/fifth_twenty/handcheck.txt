@@ -1,0 +1,2 @@
+e12: 159 battery requests entered ERCOT's queue in 2021: active 118 (74.2%), operating 15 (9.4%), suspended 9 (5.7%), withdrawn 17 (10.7%)
+e13: 153 requests, 64,099 MW, entered CAISO's queue in 2020: active 42 (27.5%), 17,321 MW (27.0%), operating 4 (2.6%), 139 MW (0.2%), withdrawn 107 (69.9%), 46,638 MW (72.8%)

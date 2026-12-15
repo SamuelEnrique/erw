@@ -1,0 +1,283 @@
+caiso_curtailment_intervals: 96,903 rows above zero from 2025-01-01T08:00:00Z to 2026-12-01T08:00:00Z; hours with solar 8,556, with wind 8,320
+iso_hub_prices_history: hours taken for SP15 16,776, for NP15 16,776
+iso_dam_hub_prices: hours taken for SP15 0, for NP15 0
+carbon_intensity_hourly: hours with a rate 16,294
+
+== Q1 (the example): 2025, wind or solar, price and CO2  [the folder itself]
+   question: In the hours CAISO curtailed solar or wind in 2025, what was the day-ahead price and the grid's CO2 rate, against the other hours?
+   figure                                              by hand           the card   as shown: hand / card
+   hours_period                                      8760.0000          8760.0000   8760 / 8760   match
+   hours_with_price                                  8760.0000          8760.0000   8760 / 8760   match
+   hours_with_rate                                   8614.0000          8614.0000   8614 / 8614   match
+   hours_compared                                    8614.0000          8614.0000   8614 / 8614   match
+   curtailment_hours                                 4799.0000          4799.0000   4799 / 4799   match
+   other_hours                                       3815.0000          3815.0000   3815 / 3815   match
+   curtailed_mwh                                  3653024.4867       3653024.4868   3653024 / 3653024   match
+   curtailment_hours_not_compared                      69.0000            69.0000   69 / 69   match
+   curtailed_mwh_not_compared                      112603.3883        112603.3883   112603 / 112603   match
+   share_compared_pct                                  98.3333            98.3333   98.3 / 98.3   match
+   share_curtailment_hours_pct                         55.7116            55.7116   55.7 / 55.7   match
+   price_curtailment_usd_mwh                           27.4678            27.4678   27.47 / 27.47   match
+   price_other_usd_mwh                                 45.0061            45.0061   45.01 / 45.01   match
+   price_all_usd_mwh                                   35.2352            35.2352   35.24 / 35.24   match
+   rate_curtailment_kg_mwh                            171.6088           171.6088   171.6 / 171.6   match
+   rate_other_kg_mwh                                  212.9736           212.9736   213.0 / 213.0   match
+   rate_all_kg_mwh                                    189.9286           189.9286   189.9 / 189.9   match
+   curtailed_mwh_all                              3765627.8750       3765627.8750   3765628 / 3765628   match
+   top_hour_1                                          14.0000            14.0000   14 / 14   match
+   top_hour_2                                          13.0000            13.0000   13 / 13   match
+   top_hour_3                                          12.0000            12.0000   12 / 12   match
+   top_hours_mwh                                  1508201.7810       1508201.7810   1508202 / 1508202   match
+   top_hours_share_pct                                 40.0518            40.0518   40.1 / 40.1   match
+   top_hours_curtailment_hours                       1048.0000          1048.0000   1048 / 1048   match
+   top_hours_price_curtailment_usd_mwh                 17.2776            17.2776   17.28 / 17.28   match
+   top_hours_rate_curtailment_kg_mwh                  167.3040           167.3040   167.3 / 167.3   match
+   price_apart_usd_mwh                                -17.5383           -17.5383   -17.54 / -17.54   match
+   rate_apart_kg_mwh                                  -41.3648           -41.3648   -41.4 / -41.4   match
+
+== Q2: a 50 MW load, 2025  [q2_load]
+   question: What would a 50 MW load that ran only in the hours CAISO curtailed in 2025 have paid for day-ahead energy, and how many tons of CO2 would it have carried, against the same load in every hour?
+   figure                                              by hand           the card   as shown: hand / card
+   hours_period                                      8760.0000          8760.0000   8760 / 8760   match
+   hours_with_price                                  8760.0000          8760.0000   8760 / 8760   match
+   hours_with_rate                                   8614.0000          8614.0000   8614 / 8614   match
+   hours_compared                                    8614.0000          8614.0000   8614 / 8614   match
+   curtailment_hours                                 4799.0000          4799.0000   4799 / 4799   match
+   other_hours                                       3815.0000          3815.0000   3815 / 3815   match
+   curtailed_mwh                                  3653024.4867       3653024.4868   3653024 / 3653024   match
+   curtailment_hours_not_compared                      69.0000            69.0000   69 / 69   match
+   curtailed_mwh_not_compared                      112603.3883        112603.3883   112603 / 112603   match
+   share_compared_pct                                  98.3333            98.3333   98.3 / 98.3   match
+   share_curtailment_hours_pct                         55.7116            55.7116   55.7 / 55.7   match
+   price_curtailment_usd_mwh                           27.4678            27.4678   27.47 / 27.47   match
+   price_other_usd_mwh                                 45.0061            45.0061   45.01 / 45.01   match
+   price_all_usd_mwh                                   35.2352            35.2352   35.24 / 35.24   match
+   rate_curtailment_kg_mwh                            171.6088           171.6088   171.6 / 171.6   match
+   rate_other_kg_mwh                                  212.9736           212.9736   213.0 / 213.0   match
+   rate_all_kg_mwh                                    189.9286           189.9286   189.9 / 189.9   match
+   curtailed_mwh_all                              3765627.8750       3765627.8750   3765628 / 3765628   match
+   top_hour_1                                          14.0000            14.0000   14 / 14   match
+   top_hour_2                                          13.0000            13.0000   13 / 13   match
+   top_hour_3                                          12.0000            12.0000   12 / 12   match
+   top_hours_mwh                                  1508201.7810       1508201.7810   1508202 / 1508202   match
+   top_hours_share_pct                                 40.0518            40.0518   40.1 / 40.1   match
+   top_hours_curtailment_hours                       1048.0000          1048.0000   1048 / 1048   match
+   top_hours_price_curtailment_usd_mwh                 17.2776            17.2776   17.28 / 17.28   match
+   top_hours_rate_curtailment_kg_mwh                  167.3040           167.3040   167.3 / 167.3   match
+   price_apart_usd_mwh                                -17.5383           -17.5383   -17.54 / -17.54   match
+   rate_apart_kg_mwh                                  -41.3648           -41.3648   -41.4 / -41.4   match
+   load_curtailment_mwh                            239950.0000        239950.0000   239950 / 239950   match
+   load_curtailment_usd                           6590893.1277       6590893.1300   6.59 / 6.59   match
+   load_curtailment_t                               41177.5411         41177.5410   41178 / 41178   match
+   load_all_mwh                                    430700.0000        430700.0000   430700 / 430700   match
+   load_all_usd                                  15175810.0285      15175810.0300   15.18 / 15.18   match
+   load_all_t                                       81802.2570         81802.2570   81802 / 81802   match
+   load_curtailment_usd (apart)                       0.002250
+   load_all_usd (apart)                               0.001500
+   load_curtailment_t (apart)                         0.000105
+   load_all_t (apart)                                 0.000010
+
+== Q3: the hours of the day, 2025  [q3_hours_of_day]
+   question: At which hours of the day did CAISO curtail the most wind and solar in 2025, and what was the day-ahead price in those hours?
+   figure                                              by hand           the card   as shown: hand / card
+   hours_period                                      8760.0000          8760.0000   8760 / 8760   match
+   hours_with_price                                  8760.0000          8760.0000   8760 / 8760   match
+   hours_with_rate                                   8614.0000          8614.0000   8614 / 8614   match
+   hours_compared                                    8614.0000          8614.0000   8614 / 8614   match
+   curtailment_hours                                 4799.0000          4799.0000   4799 / 4799   match
+   other_hours                                       3815.0000          3815.0000   3815 / 3815   match
+   curtailed_mwh                                  3653024.4867       3653024.4868   3653024 / 3653024   match
+   curtailment_hours_not_compared                      69.0000            69.0000   69 / 69   match
+   curtailed_mwh_not_compared                      112603.3883        112603.3883   112603 / 112603   match
+   share_compared_pct                                  98.3333            98.3333   98.3 / 98.3   match
+   share_curtailment_hours_pct                         55.7116            55.7116   55.7 / 55.7   match
+   price_curtailment_usd_mwh                           27.4678            27.4678   27.47 / 27.47   match
+   price_other_usd_mwh                                 45.0061            45.0061   45.01 / 45.01   match
+   price_all_usd_mwh                                   35.2352            35.2352   35.24 / 35.24   match
+   rate_curtailment_kg_mwh                            171.6088           171.6088   171.6 / 171.6   match
+   rate_other_kg_mwh                                  212.9736           212.9736   213.0 / 213.0   match
+   rate_all_kg_mwh                                    189.9286           189.9286   189.9 / 189.9   match
+   curtailed_mwh_all                              3765627.8750       3765627.8750   3765628 / 3765628   match
+   top_hour_1                                          14.0000            14.0000   14 / 14   match
+   top_hour_2                                          13.0000            13.0000   13 / 13   match
+   top_hour_3                                          12.0000            12.0000   12 / 12   match
+   top_hours_mwh                                  1508201.7810       1508201.7810   1508202 / 1508202   match
+   top_hours_share_pct                                 40.0518            40.0518   40.1 / 40.1   match
+   top_hours_curtailment_hours                       1048.0000          1048.0000   1048 / 1048   match
+   top_hours_price_curtailment_usd_mwh                 17.2776            17.2776   17.28 / 17.28   match
+   top_hours_rate_curtailment_kg_mwh                  167.3040           167.3040   167.3 / 167.3   match
+   price_apart_usd_mwh                                -17.5383           -17.5383   -17.54 / -17.54   match
+   rate_apart_kg_mwh                                  -41.3648           -41.3648   -41.4 / -41.4   match
+
+== fa04: the price at SP15 alone, 2025  [fa04_sp15]
+   question: In the hours CAISO curtailed wind or solar in 2025, what was the average day-ahead price at SP15?
+   figure                                              by hand           the card   as shown: hand / card
+   hours_period                                      8760.0000          8760.0000   8760 / 8760   match
+   hours_with_price                                  8760.0000          8760.0000   8760 / 8760   match
+   hours_with_rate                                   8614.0000          8614.0000   8614 / 8614   match
+   hours_compared                                    8614.0000          8614.0000   8614 / 8614   match
+   curtailment_hours                                 4799.0000          4799.0000   4799 / 4799   match
+   other_hours                                       3815.0000          3815.0000   3815 / 3815   match
+   curtailed_mwh                                  3653024.4867       3653024.4868   3653024 / 3653024   match
+   curtailment_hours_not_compared                      69.0000            69.0000   69 / 69   match
+   curtailed_mwh_not_compared                      112603.3883        112603.3883   112603 / 112603   match
+   share_compared_pct                                  98.3333            98.3333   98.3 / 98.3   match
+   share_curtailment_hours_pct                         55.7116            55.7116   55.7 / 55.7   match
+   price_curtailment_usd_mwh                           22.6138            22.6138   22.61 / 22.61   match
+   price_other_usd_mwh                                 44.3045            44.3045   44.3 / 44.3   match
+   price_all_usd_mwh                                   32.2203            32.2203   32.22 / 32.22   match
+   rate_curtailment_kg_mwh                            171.6088           171.6088   171.6 / 171.6   match
+   rate_other_kg_mwh                                  212.9736           212.9736   213.0 / 213.0   match
+   rate_all_kg_mwh                                    189.9286           189.9286   189.9 / 189.9   match
+   curtailed_mwh_all                              3765627.8750       3765627.8750   3765628 / 3765628   match
+   top_hour_1                                          14.0000            14.0000   14 / 14   match
+   top_hour_2                                          13.0000            13.0000   13 / 13   match
+   top_hour_3                                          12.0000            12.0000   12 / 12   match
+   top_hours_mwh                                  1508201.7810       1508201.7810   1508202 / 1508202   match
+   top_hours_share_pct                                 40.0518            40.0518   40.1 / 40.1   match
+   top_hours_curtailment_hours                       1048.0000          1048.0000   1048 / 1048   match
+   top_hours_price_curtailment_usd_mwh                 10.6763            10.6763   10.68 / 10.68   match
+   top_hours_rate_curtailment_kg_mwh                  167.3040           167.3040   167.3 / 167.3   match
+   price_apart_usd_mwh                                -21.6907           -21.6907   -21.69 / -21.69   match
+   rate_apart_kg_mwh                                  -41.3648           -41.3648   -41.4 / -41.4   match
+
+== solar alone, 2025  [solar_price]
+   question: What was the day-ahead price when CAISO was curtailing solar in 2025?
+   figure                                              by hand           the card   as shown: hand / card
+   hours_period                                      8760.0000          8760.0000   8760 / 8760   match
+   hours_with_price                                  8760.0000          8760.0000   8760 / 8760   match
+   hours_with_rate                                   8614.0000          8614.0000   8614 / 8614   match
+   hours_compared                                    8614.0000          8614.0000   8614 / 8614   match
+   curtailment_hours                                 4015.0000          4015.0000   4015 / 4015   match
+   other_hours                                       4599.0000          4599.0000   4599 / 4599   match
+   curtailed_mwh                                  3372851.6723       3372851.6723   3372852 / 3372852   match
+   curtailment_hours_not_compared                      67.0000            67.0000   67 / 67   match
+   curtailed_mwh_not_compared                      109471.2023        109471.2023   109471 / 109471   match
+   share_compared_pct                                  98.3333            98.3333   98.3 / 98.3   match
+   share_curtailment_hours_pct                         46.6102            46.6102   46.6 / 46.6   match
+   price_curtailment_usd_mwh                           24.4647            24.4647   24.46 / 24.46   match
+   price_other_usd_mwh                                 44.6380            44.6380   44.64 / 44.64   match
+   price_all_usd_mwh                                   35.2352            35.2352   35.24 / 35.24   match
+   rate_curtailment_kg_mwh                            167.5729           167.5729   167.6 / 167.6   match
+   rate_other_kg_mwh                                  209.4455           209.4455   209.4 / 209.4   match
+   rate_all_kg_mwh                                    189.9286           189.9286   189.9 / 189.9   match
+   curtailed_mwh_all                              3482322.8747       3482322.8747   3482323 / 3482323   match
+   top_hour_1                                          14.0000            14.0000   14 / 14   match
+   top_hour_2                                          13.0000            13.0000   13 / 13   match
+   top_hour_3                                          12.0000            12.0000   12 / 12   match
+   top_hours_mwh                                  1419007.5912       1419007.5912   1419008 / 1419008   match
+   top_hours_share_pct                                 40.7489            40.7489   40.7 / 40.7   match
+   top_hours_curtailment_hours                       1031.0000          1031.0000   1031 / 1031   match
+   top_hours_price_curtailment_usd_mwh                 16.8834            16.8834   16.88 / 16.88   match
+   top_hours_rate_curtailment_kg_mwh                  166.3427           166.3427   166.3 / 166.3   match
+   price_apart_usd_mwh                                -20.1733           -20.1733   -20.17 / -20.17   match
+   rate_apart_kg_mwh                                  -41.8726           -41.8726   -41.9 / -41.9   match
+
+== fc03: a 50 MW load in the solar curtailment hours, 2025  [fc03]
+   question: What would a 50 MW load that ran only in the hours CAISO curtailed solar in 2025 have paid for day-ahead energy, against running in every hour?
+   figure                                              by hand           the card   as shown: hand / card
+   hours_period                                      8760.0000          8760.0000   8760 / 8760   match
+   hours_with_price                                  8760.0000          8760.0000   8760 / 8760   match
+   hours_with_rate                                   8614.0000          8614.0000   8614 / 8614   match
+   hours_compared                                    8614.0000          8614.0000   8614 / 8614   match
+   curtailment_hours                                 4015.0000          4015.0000   4015 / 4015   match
+   other_hours                                       4599.0000          4599.0000   4599 / 4599   match
+   curtailed_mwh                                  3372851.6723       3372851.6723   3372852 / 3372852   match
+   curtailment_hours_not_compared                      67.0000            67.0000   67 / 67   match
+   curtailed_mwh_not_compared                      109471.2023        109471.2023   109471 / 109471   match
+   share_compared_pct                                  98.3333            98.3333   98.3 / 98.3   match
+   share_curtailment_hours_pct                         46.6102            46.6102   46.6 / 46.6   match
+   price_curtailment_usd_mwh                           24.4647            24.4647   24.46 / 24.46   match
+   price_other_usd_mwh                                 44.6380            44.6380   44.64 / 44.64   match
+   price_all_usd_mwh                                   35.2352            35.2352   35.24 / 35.24   match
+   rate_curtailment_kg_mwh                            167.5729           167.5729   167.6 / 167.6   match
+   rate_other_kg_mwh                                  209.4455           209.4455   209.4 / 209.4   match
+   rate_all_kg_mwh                                    189.9286           189.9286   189.9 / 189.9   match
+   curtailed_mwh_all                              3482322.8747       3482322.8747   3482323 / 3482323   match
+   top_hour_1                                          14.0000            14.0000   14 / 14   match
+   top_hour_2                                          13.0000            13.0000   13 / 13   match
+   top_hour_3                                          12.0000            12.0000   12 / 12   match
+   top_hours_mwh                                  1419007.5912       1419007.5912   1419008 / 1419008   match
+   top_hours_share_pct                                 40.7489            40.7489   40.7 / 40.7   match
+   top_hours_curtailment_hours                       1031.0000          1031.0000   1031 / 1031   match
+   top_hours_price_curtailment_usd_mwh                 16.8834            16.8834   16.88 / 16.88   match
+   top_hours_rate_curtailment_kg_mwh                  166.3427           166.3427   166.3 / 166.3   match
+   price_apart_usd_mwh                                -20.1733           -20.1733   -20.17 / -20.17   match
+   rate_apart_kg_mwh                                  -41.8726           -41.8726   -41.9 / -41.9   match
+   load_curtailment_mwh                            200750.0000        200750.0000   200750 / 200750   match
+   load_curtailment_usd                           4911293.4325       4911293.4300   4.91 / 4.91   match
+   load_curtailment_t                               33640.2628         33640.2630   33640 / 33640   match
+   load_all_mwh                                    430700.0000        430700.0000   430700 / 430700   match
+   load_all_usd                                  15175810.0285      15175810.0300   15.18 / 15.18   match
+   load_all_t                                       81802.2570         81802.2570   81802 / 81802   match
+   load_curtailment_usd (apart)                       0.002500
+   load_all_usd (apart)                               0.001500
+   load_curtailment_t (apart)                         0.000190
+   load_all_t (apart)                                 0.000010
+
+== more than 500 MWh, 2025  [threshold]
+   question: In the hours CAISO curtailed more than 500 MWh of wind or solar in 2025, what was the day-ahead price and the grid's CO2 rate, against the other hours?
+   figure                                              by hand           the card   as shown: hand / card
+   hours_period                                      8760.0000          8760.0000   8760 / 8760   match
+   hours_with_price                                  8760.0000          8760.0000   8760 / 8760   match
+   hours_with_rate                                   8614.0000          8614.0000   8614 / 8614   match
+   hours_compared                                    8614.0000          8614.0000   8614 / 8614   match
+   curtailment_hours                                 1503.0000          1503.0000   1503 / 1503   match
+   other_hours                                       7111.0000          7111.0000   7111 / 7111   match
+   curtailed_mwh                                  3193531.7516       3193531.7516   3193532 / 3193532   match
+   curtailment_hours_not_compared                      29.0000            29.0000   29 / 29   match
+   curtailed_mwh_not_compared                      109301.4780        109301.4780   109301 / 109301   match
+   share_compared_pct                                  98.3333            98.3333   98.3 / 98.3   match
+   share_curtailment_hours_pct                         17.4483            17.4483   17.4 / 17.4   match
+   price_curtailment_usd_mwh                            9.4757             9.4757   9.48 / 9.48   match
+   price_other_usd_mwh                                 40.6798            40.6798   40.68 / 40.68   match
+   price_all_usd_mwh                                   35.2352            35.2352   35.24 / 35.24   match
+   rate_curtailment_kg_mwh                            158.6073           158.6073   158.6 / 158.6   match
+   rate_other_kg_mwh                                  196.5488           196.5488   196.5 / 196.5   match
+   rate_all_kg_mwh                                    189.9286           189.9286   189.9 / 189.9   match
+   curtailed_mwh_all                              3302833.2296       3302833.2296   3302833 / 3302833   match
+   top_hour_1                                          14.0000            14.0000   14 / 14   match
+   top_hour_2                                          13.0000            13.0000   13 / 13   match
+   top_hour_3                                          12.0000            12.0000   12 / 12   match
+   top_hours_mwh                                  1400740.2647       1400740.2647   1400740 / 1400740   match
+   top_hours_share_pct                                 42.4103            42.4103   42.4 / 42.4   match
+   top_hours_curtailment_hours                        560.0000           560.0000   560 / 560   match
+   top_hours_price_curtailment_usd_mwh                  8.5176             8.5176   8.52 / 8.52   match
+   top_hours_rate_curtailment_kg_mwh                  159.0544           159.0544   159.1 / 159.1   match
+   price_apart_usd_mwh                                -31.2041           -31.2041   -31.2 / -31.2   match
+   rate_apart_kg_mwh                                  -37.9415           -37.9415   -37.9 / -37.9   match
+   curtailed_mwh_other_hours                       459492.7351        459492.7351   459493 / 459493   match
+
+== the last twelve whole months (December 2025 to November 2026)  [last12]
+   question: In the hours CAISO curtailed wind or solar over the last twelve months, what was the day-ahead price and the grid's CO2 rate, against the other hours?
+   figure                                              by hand           the card   as shown: hand / card
+   hours_period                                      8760.0000          8760.0000   8760 / 8760   match
+   hours_with_price                                  8760.0000          8760.0000   8760 / 8760   match
+   hours_with_rate                                   8423.0000          8423.0000   8423 / 8423   match
+   hours_compared                                    8423.0000          8423.0000   8423 / 8423   match
+   curtailment_hours                                 6613.0000          6613.0000   6613 / 6613   match
+   other_hours                                       1810.0000          1810.0000   1810 / 1810   match
+   curtailed_mwh                                  5327582.8997       5327582.8997   5327583 / 5327583   match
+   curtailment_hours_not_compared                     243.0000           243.0000   243 / 243   match
+   curtailed_mwh_not_compared                      300824.3990        300824.3990   300824 / 300824   match
+   share_compared_pct                                  96.1530            96.1530   96.2 / 96.2   match
+   share_curtailment_hours_pct                         78.5112            78.5112   78.5 / 78.5   match
+   price_curtailment_usd_mwh                           30.7471            30.7471   30.75 / 30.75   match
+   price_other_usd_mwh                                 36.8759            36.8759   36.88 / 36.88   match
+   price_all_usd_mwh                                   32.0641            32.0641   32.06 / 32.06   match
+   rate_curtailment_kg_mwh                            122.7984           122.7984   122.8 / 122.8   match
+   rate_other_kg_mwh                                  173.9668           173.9668   174.0 / 174.0   match
+   rate_all_kg_mwh                                    133.7939           133.7939   133.8 / 133.8   match
+   curtailed_mwh_all                              5628407.2987       5628407.2987   5628407 / 5628407   match
+   top_hour_1                                          14.0000            14.0000   14 / 14   match
+   top_hour_2                                          13.0000            13.0000   13 / 13   match
+   top_hour_3                                          12.0000            12.0000   12 / 12   match
+   top_hours_mwh                                  2007830.7459       2007830.7459   2007831 / 2007831   match
+   top_hours_share_pct                                 35.6732            35.6732   35.7 / 35.7   match
+   top_hours_curtailment_hours                       1042.0000          1042.0000   1042 / 1042   match
+   top_hours_price_curtailment_usd_mwh                 18.4074            18.4074   18.41 / 18.41   match
+   top_hours_rate_curtailment_kg_mwh                   79.3832            79.3832   79.4 / 79.4   match
+   price_apart_usd_mwh                                 -6.1287            -6.1287   -6.13 / -6.13   match
+   rate_apart_kg_mwh                                  -51.1684           -51.1684   -51.2 / -51.2   match
+
+figures that differ from the card as it shows them: 0

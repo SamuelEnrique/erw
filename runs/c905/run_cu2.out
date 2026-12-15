@@ -1,0 +1,8 @@
+site calls since the start: 0 for USD 0.0000, of which this chain's own 0 for USD 0.0000 (the rest: the daily run's Ask evaluation and other windows, not counted)
+chain 905 spend USD 14.0359 of 20 (stop at 18.00): ledger 179 calls USD 14.0359 (thesis 14.0359); thesis_runs 0 USD 0.0000; site_api_calls 0 USD 0.0000
+Mon Dec 14 13:05:48 UTC 2026
+thesis run 20261214T130549Z-c71e2d: 10 calls, 20 searches, USD 0.8417, 3.6 min; trends 3 (3 drawn with a real series); funnel a connector tab; state runs\c905\state\curtailed-wind-and-solar-power-and-where-the-surpl_20261214T130549Z-c71e2d.json
+Mon Dec 14 13:09:27 UTC 2026
+exit=0 secs=219
+site calls since the start: 0 for USD 0.0000, of which this chain's own 0 for USD 0.0000 (the rest: the daily run's Ask evaluation and other windows, not counted)
+chain 905 spend USD 14.8776 of 20 (stop at 18.00): ledger 189 calls USD 14.8776 (thesis 14.8776); thesis_runs 0 USD 0.0000; site_api_calls 0 USD 0.0000

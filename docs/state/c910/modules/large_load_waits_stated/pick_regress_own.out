@@ -1,0 +1,77 @@
+read  60 questions in warehouse\analysis\research\sixty_c840.json
+read   0 questions in warehouse\analysis\research\sixty_c840_checks.json
+read  10 questions in warehouse\analysis\research\ten_sides_c910.json
+read  10 questions in warehouse\analysis\research\ten_sides_c910_results.json
+read  30 questions in warehouse\analysis\research\thirty_b_c910.json
+read  30 questions in warehouse\analysis\research\thirty_b_c910_results.json
+read  30 questions in warehouse\analysis\research\thirty_b_c910_results_after.json
+read  30 questions in warehouse\analysis\research\thirty_c910.json
+read  30 questions in warehouse\analysis\research\thirty_c910_results.json
+read  30 questions in warehouse\analysis\research\thirty_c_c910.json
+read  30 questions in warehouse\analysis\research\thirty_c_c910_results.json
+read  30 questions in warehouse\analysis\research\thirty_c_c910_results_after.json
+read  30 questions in warehouse\analysis\research\thirty_d_c910.json
+read  30 questions in warehouse\analysis\research\thirty_d_c910_results.json
+read  30 questions in warehouse\analysis\research\thirty_d_c910_results_after.json
+read  30 questions in warehouse\analysis\research\thirty_e_c910.json
+read  30 questions in warehouse\analysis\research\thirty_e_c910_results.json
+read  30 questions in warehouse\analysis\research\thirty_e_c910_results_after.json
+read  20 questions in warehouse\analysis\research\twenty_b_c910.json
+read  20 questions in warehouse\analysis\research\twenty_b_c910_results.json
+read  20 questions in warehouse\analysis\research\twenty_b_c910_results_after.json
+read  20 questions in warehouse\analysis\research\twenty_c840.json
+read  20 questions in warehouse\analysis\research\twenty_c840_results.json
+read  20 questions in warehouse\analysis\research\twenty_c840b.json
+read  20 questions in warehouse\analysis\research\twenty_c840b_results.json
+read  20 questions in warehouse\analysis\research\twenty_c840c.json
+read  20 questions in warehouse\analysis\research\twenty_c840c_results.json
+read  20 questions in warehouse\analysis\research\twenty_c840d.json
+read  20 questions in warehouse\analysis\research\twenty_c840d_results.json
+read  20 questions in warehouse\analysis\research\twenty_c840e.json
+read  20 questions in warehouse\analysis\research\twenty_c840e_results.json
+read  20 questions in warehouse\analysis\research\twenty_c840f.json
+read  20 questions in warehouse\analysis\research\twenty_c910.json
+read  20 questions in warehouse\analysis\research\twenty_c910_results.json
+read  20 questions in warehouse\analysis\research\twenty_c910_results_after.json
+read  20 questions in warehouse\analysis\research\twenty_c_c910.json
+read  20 questions in warehouse\analysis\research\twenty_c_c910_results.json
+read  20 questions in warehouse\analysis\research\twenty_c_c910_results_after.json
+read  20 questions in warehouse\analysis\research\twenty_d_c910.json
+read  20 questions in warehouse\analysis\research\twenty_d_c910_results.json
+read  20 questions in warehouse\analysis\research\twenty_d_c910_results_after.json
+read  20 questions in warehouse\analysis\research\twenty_e_c910.json
+read  20 questions in warehouse\analysis\research\twenty_e_c910_results.json
+read  20 questions in warehouse\analysis\research\twenty_e_c910_results_after.json
+read  46 questions in site\data\research\answers.json
+read  60 questions in site\data\research\sixty_c840.json
+read  20 questions in site\data\research\twenty_c840.json
+questions (each wording once): 469 | modules now: 55 | picks that moved: 3 | taken by large_load_waits_stated: 3
+other answers' EXAMPLE questions: 34 | no longer their own answer's: 0
+MOVED (warehouse\analysis\research\thirty_b_c910.json): none (measure) -> large_load_waits_stated: How many MW of large loads were still waiting for ERCOT's approval to energize in its latest report?
+MOVED (warehouse\analysis\research\thirty_d_c910.json): none (none) -> large_load_waits_stated: How long would a 150 MW load wait for a grid connection in Texas?
+MOVED (warehouse\analysis\research\thirty_e_c910.json): none (none) -> large_load_waits_stated: How many large loads are waiting to connect in ERCOT, and how many MW do they add up to?
+LARGE LOAD OR DATA CENTER (warehouse\analysis\research\twenty_c840c.json): none (none) -> none (none): Has Florida passed a law requiring data centers to pay for their own grid upgrades?
+LARGE LOAD OR DATA CENTER (warehouse\analysis\research\twenty_d_c910.json): none (none) -> none (none): How fast did US private spending on data center construction grow in each of the last three years?
+LARGE LOAD OR DATA CENTER (warehouse\analysis\research\thirty_c_c910.json): datacenter_construction_growth -> datacenter_construction_growth: How fast did US private spending on data center construction grow over the last twelve months?
+LARGE LOAD OR DATA CENTER (site\data\research\answers.json): datacenter_construction_growth -> datacenter_construction_growth: How fast is US private spending on data center construction growing?
+LARGE LOAD OR DATA CENTER (site\data\research\answers.json): none (held) -> none (held): How long did large loads in New York wait to connect, against the time the rules state?
+LARGE LOAD OR DATA CENTER (warehouse\analysis\research\thirty_c910.json): none (held) -> none (held): How long does a large load wait to connect in New York?
+LARGE LOAD OR DATA CENTER (warehouse\analysis\research\thirty_e_c910.json): none (none) -> none (none): How many MW of data center projects were announced in Texas in 2026?
+LARGE LOAD OR DATA CENTER (warehouse\analysis\research\twenty_c840d.json): large_loads_texas_peak_share -> large_loads_texas_peak_share: How many MW of large load were observed running in ERCOT in its latest report?
+LARGE LOAD OR DATA CENTER (warehouse\analysis\research\thirty_c_c910.json): large_loads_texas_peak_share -> large_loads_texas_peak_share: How many MW of large loads has ERCOT approved to energize in its latest report?
+LARGE LOAD OR DATA CENTER (warehouse\analysis\research\thirty_c910.json): large_loads_texas_peak_share -> large_loads_texas_peak_share: How many MW of large loads has ERCOT approved to energize, and how many MW were they drawing at their joint peak?
+LARGE LOAD OR DATA CENTER (warehouse\analysis\research\sixty_c840.json): large_loads_texas_peak_share -> large_loads_texas_peak_share: How many MW of large loads has ERCOT approved to energize?
+LARGE LOAD OR DATA CENTER (warehouse\analysis\research\thirty_b_c910.json): none (measure) -> large_load_waits_stated: How many MW of large loads were still waiting for ERCOT's approval to energize in its latest report?
+LARGE LOAD OR DATA CENTER (warehouse\analysis\research\sixty_c840.json): none (none) -> none (none): How many data center projects does the warehouse list in Virginia?
+LARGE LOAD OR DATA CENTER (warehouse\analysis\research\thirty_c910.json): none (none) -> none (none): How many data center projects in the ERW's tracker name on-site gas as their power source, against nuclear?
+LARGE LOAD OR DATA CENTER (warehouse\analysis\research\thirty_c910.json): none (none) -> none (none): How many dollars of energy deals with an AI lab or a data center operator as the buyer were announced in each quarter of 2026?
+LARGE LOAD OR DATA CENTER (warehouse\analysis\research\thirty_c910.json): datacenter_construction_growth -> datacenter_construction_growth: How many dollars went into private data center construction in the last twelve months, against the twelve before?
+LARGE LOAD OR DATA CENTER (warehouse\analysis\research\thirty_b_c910.json): none (none) -> none (none): How many gigawatts of data centers were announced in the United States in 2026?
+LARGE LOAD OR DATA CENTER (warehouse\analysis\research\thirty_e_c910.json): none (none) -> large_load_waits_stated: How many large loads are waiting to connect in ERCOT, and how many MW do they add up to?
+LARGE LOAD OR DATA CENTER (warehouse\analysis\research\sixty_c840.json): none (none) -> none (none): How many policy actions about data centers does the warehouse record?
+LARGE LOAD OR DATA CENTER (warehouse\analysis\research\twenty_d_c910.json): none (none) -> none (none): How much of the large load ERCOT has approved to energize is data centers?
+LARGE LOAD OR DATA CENTER (the EXAMPLE of q_large_loads_texas): large_loads_texas_peak_share -> large_loads_texas_peak_share: How much of the large load ERCOT has approved to energize was drawing power at its joint peak, in the latest report and a year before?
+LARGE LOAD OR DATA CENTER (site\data\research\answers.json): large_loads_texas_peak_share -> large_loads_texas_peak_share: How much of the large load ERCOT has approved to energize was drawing power at its joint peak?
+LARGE LOAD OR DATA CENTER (warehouse\analysis\research\thirty_b_c910.json): none (none) -> none (none): What does a 100 MW data center pay for delivered power in Phoenix?
+LARGE LOAD OR DATA CENTER (warehouse\analysis\research\thirty_c910.json): none (none) -> none (none): What would a 100 MW data center pay for power in Northern Virginia against Dallas?
+LARGE LOAD OR DATA CENTER (warehouse\analysis\research\thirty_d_c910.json): flat_load_dollars_tons -> flat_load_dollars_tons: What would a flat 250 MW data center load have paid for day-ahead energy in ERCOT against CAISO in 2025, and how many tons of CO2 would it have carried at the average rate and at the marginal rate?

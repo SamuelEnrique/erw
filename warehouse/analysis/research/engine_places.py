@@ -5,6 +5,7 @@ and the subjects not held with theirs, and a module is refused when the question
 PLACES and COVERS. Words are matched whole (padded with spaces), on the question in lower case with its punctuation
 removed, so that "ny" is the word, not a part of "any".
 """
+import re
 
 ALL_STATES = {
     "alabama", "alaska", "arizona", "arkansas", "california", "colorado", "connecticut", "delaware", "florida", "georgia", "hawaii",
@@ -31,7 +32,53 @@ NOT_HELD = {"pjm": "PJM's prices and queues are not in the tables the ERW answer
             "net income": "no company's accounts or share prices are held", "ebitda": "no company's accounts or share prices are held",
             "earnings per share": "no company's accounts or share prices are held", "share price": "no company's accounts or share prices are held",
             "stock price": "no company's accounts or share prices are held", "market cap*": "no company's accounts or share prices are held",
-            "dividend*": "no company's accounts or share prices are held"}
+            "dividend*": "no company's accounts or share prices are held",
+            # chain 910 (14 December 2026, the thirty's b07, i04 and i05): three refusals that named nothing. Northern Virginia is a
+            # place a large-load buyer types for PJM; the deal tracker and the data center tracker rest on news outlets' text and are
+            # "license needed" in license_status.csv (energy_deals, deal_counterparties, datacenter_projects, datacenter_facilities)
+            "northern virginia": "Northern Virginia is in PJM, whose prices are not held", "loudoun": "Loudoun County is in PJM, whose prices are not held",
+            "ashburn": "Ashburn is in PJM, whose prices are not held", "dominion": "Dominion's zone is in PJM, whose prices are not held",
+            "energy deals": "the deal tracker rests on news outlets' text and is held until they permit it (license needed); no figure of it is shown",
+            "deal tracker": "the deal tracker rests on news outlets' text and is held until they permit it (license needed); no figure of it is shown",
+            "tracker": "the ERW's trackers of deals and data center projects rest on news outlets' text and are held until they permit it (license needed); "
+                       "no figure of them is shown"}
+
+# chain 910 (session 23035, the fourth and fifth thirty's fa07, ga08, gb07, gc06, gd04, gd05): six questions of people who decide that no
+# written answer took and no refusal named. Each asks a figure no table the answers read holds; a phrase, not one word, says so, so these
+# are patterns on the question's words (engine.words). Read before any module, like NOT_HELD. Each reason was checked against the
+# coverage file on 14 December 2026: no table of interconnection costs, of loans or of contracted carbon-free supply is in it;
+# the deal and data center trackers are "license needed" (above); wind and solar output is held by balancing authority, not by project.
+_TRACKERS = ("the ERW's trackers of deals and data center projects rest on news outlets' text and are held until they permit it (license needed); "
+             "no figure of them is shown")
+NOT_HELD_RE = [
+    (re.compile(r"\b(?:solar|wind|renewable\w*|farm|plant|project|turbines?|panels?)\b[a-z0-9 %-]{0,80}\bdisplac\w*|"
+                r"\bdisplac\w*\b[a-z0-9 %-]{0,80}\b(?:solar|wind|renewable\w*)\b"),
+     "what a wind or solar project displaces is not held: it needs the project's own hourly output and the marginal CO2 rate in those hours, and the "
+     "ERW holds wind and solar output by balancing authority, not by project"),
+    (re.compile(r"\bcosts? (?:of |to |for )?(?:connect\w*|interconnect\w*)|\b(?:interconnection|grid connection|connection|network upgrade)s? (?:costs?|fees?|charges?)\b"),
+     "no table of interconnection or network-upgrade costs is held"),
+    (re.compile(r"\bdefault rates?\b|\bloan loss\w*|\bcost of (?:debt|capital)\b|\bdebt service\b"),
+     "no loan, default or cost-of-capital series is held (Treasury yields are)"),
+    (re.compile(r"\b24 ?7 carbon|\bcarbon[- ]free (?:supply|energy|power|electricity) (?:costs?|prices?)\b|\b(?:cost|price) of (?:a )?(?:24 ?7 |round-the-clock )?carbon[- ]free\b"),
+     "no price of a round-the-clock or carbon-free supply contract is held"),
+    (re.compile(r"\braised the most\b|\b(?:funding|venture|financing) rounds?\b|\bdata cent(?:er|re)s?(?: projects?)?(?: (?:were|was|are|is|have been))? announced\b|"
+                r"\bannounced data cent(?:er|re)s?\b"), _TRACKERS),
+    # chain 910 (session 23044, the sixth thirty's hd04 and hd06): two more figures no table an answer may read holds, each named by a phrase
+    (re.compile(r"\bstart[ -]?ups?\b[a-z0-9 ,%-]{0,60}\brais(?:e|ed|ing)\b|\brais(?:e|ed|ing)\b[a-z0-9 ,%-]{0,60}\bstart[ -]?ups?\b|"
+                r"\bventure (?:capital|funding|money|dollars|investment)\b"), _TRACKERS),
+    (re.compile(r"\bcurtail\w*(?: (?:wind|solar|renewables?|renewable|power|energy|generation|output|and|or|of|the|its|was|were|did|much|more|less))* "
+                r"(?:in|by|on|across|than|than in) (?:ercot|texas)\b|"
+                r"\b(?:ercot|texas)(?: s)?(?: (?:wind|solar|renewable|renewables|and|or))* curtail\w*"),
+     "no curtailment figure is held for ERCOT (ERCOT publishes no figure of the wind or solar it curtailed that the warehouse holds); curtailment "
+     "is held for CAISO and the Southwest Power Pool"),
+    # chain 910 (session 23045, the sixth thirty's hb01; the fifth twenty's e10 kept the monthly battery answer away from it and named nothing)
+    (re.compile(r"\bbatter\w*\b[a-z0-9 ,%-]{0,90}\b(?:arbitrage (?:alone|only)|energy arbitrage|(?:from|on) arbitrage|energy (?:alone|only)|"
+                r"(?:no|without) ancillary)\b|"
+                r"\b(?:arbitrage (?:alone|only)|energy arbitrage|energy[- ]only)\b[a-z0-9 ,%-]{0,90}\bbatter\w*"),
+     "what a battery would earn from energy arbitrage alone is not modeled: the ERW's battery revenue model sets energy and ancillary services "
+     "together hour by hour (battery_stack_monthly), and the energy part of that total is not what a battery trading energy alone would earn; "
+     "held: the modeled total per MW by month, for ERCOT and CAISO"),
+]
 
 # a place a module may not cover: the states, some cities and the grids
 PLACES_NAMED = ALL_STATES | {"houston", "dallas", "austin", "san antonio", "los angeles", "san francisco", "san diego", "phoenix", "atlanta",

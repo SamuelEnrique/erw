@@ -32,7 +32,8 @@ class ThesisRunner(unittest.TestCase):
         self.assertFalse(sr.shares_subject("Projects and wells in development", cap))     # the second geothermal run of 4 December
         self.assertFalse(sr.shares_subject("United States national trends", cap))          # place words alone are no subject
         run = src("warehouse", "thesis", "run.py")
-        self.assertIn("if e is not None and not sr.shares_subject(m1[\"trends\"][n - 1][\"title\"], e):", run)
+        # chain 905: a series the fit check judged the niche's own is not refused for its title's words (test_session22000_fit)
+        self.assertIn("if e is not None and picks[n][\"id\"] not in mine_ids and not sr.shares_subject(m1[\"trends\"][n - 1][\"title\"], e):", run)
         # the house style is asked of every writer prompt that writes the report's own sentences (session 12407)
         self.assertEqual(run.count("+ NEUTRAL + HOUSE"), 3)
         self.assertIn('write \\"datacenter\\" as one word, and money as USD before the figure', run)
@@ -316,7 +317,10 @@ class AskPage(unittest.TestCase):
         self.assertEqual(R.series_line({"source": "ERW", "url": "erw:interconnection_durations_summary", "retrieved": "2026-12-04"}),
                          "Source: Berkeley Lab, via ERW table interconnection_durations_summary, retrieved 4 December 2026.")
         build = src("warehouse", "thesis", "build.py")
-        self.assertIn('"blocked_domains": SEARCH_BLOCKED}]', build)
+        # chain 845: the events stage may give the search a list of allowed hosts in place of the blocked list (the tool
+        # takes one or the other); with none given the blocked list is sent as before, and no blocked host is allowed
+        self.assertIn('{"blocked_domains": SEARCH_BLOCKED})}]', build)
+        self.assertIn('allowed = [d for d in (domains or []) if not blocked_host("https://" + d + "/")]', build)
         self.assertIn("SEARCH_BLOCKED = list(LICENSED_HOSTS) + list(REPORT_MILLS)", build)
         self.assertIn('if bad and pool and "fact" in where and', build)
         self.assertIn('part = part[part["x_projected"].astype(str).str.lower() != "projected"]', src("warehouse", "thesis", "series.py"))

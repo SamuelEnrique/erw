@@ -1,0 +1,7 @@
+caiso_t=37049.087
+caiso_kg_mwh=172.1612
+hours=2152
+mwh=215200.000
+window_start=10
+window_end=16
+window_hours_a_day=6

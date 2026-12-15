@@ -1,0 +1,163 @@
+[
+ {
+  "question": "What did a modeled 4-hour battery earn per MW in ERCOT against CAISO over the last twelve months, and how many tons of CO2 did it avoid or add at the average rate?",
+  "pick": "battery_dollars_tons",
+  "pick_why": [
+   "matched",
+   [
+    "batter",
+    "co2",
+    "ercot",
+    "avoid",
+    "model"
+   ]
+  ],
+  "id": "battery_dollars_tons",
+  "seconds": 24.9,
+  "log": [
+   "research: battery_dollars_tons picked (its words: batter, co2, ercot, avoid, model)",
+   "research: the Python file printed 40 numbers, all matched; Stata not run here (no Stata on this machine)"
+  ],
+  "numbers": {
+   "grids": 2,
+   "months": 12,
+   "first_month": "2025-11",
+   "last_month": "2026-10",
+   "duration_hours": 4,
+   "strategy": "foresight",
+   "caiso_usd_per_mw": 80116.3001,
+   "caiso_usd_energy_per_mw": 43736.8438,
+   "caiso_usd_ancillary_per_mw": 36379.4563,
+   "caiso_days_held": 365,
+   "caiso_days_in_months": 365,
+   "caiso_t_avoided_per_mw": 24.2648,
+   "caiso_t_discharged_per_mw": 180.5327,
+   "caiso_t_charged_per_mw": 156.7731,
+   "caiso_t_left_per_mw": 0.5052,
+   "caiso_days_carbon": 344,
+   "caiso_days_solved": 365,
+   "caiso_days_out": 21,
+   "caiso_mwh_charged_per_mw": 1398.6024,
+   "caiso_mwh_discharged_per_mw": 1196.598,
+   "ercot_usd_per_mw": 80401.6133,
+   "ercot_usd_energy_per_mw": 53510.334,
+   "ercot_usd_ancillary_per_mw": 26891.2794,
+   "ercot_days_held": 364,
+   "ercot_days_in_months": 365,
+   "ercot_t_avoided_per_mw": 47.2056,
+   "ercot_t_discharged_per_mw": 444.4197,
+   "ercot_t_charged_per_mw": 399.3982,
+   "ercot_t_left_per_mw": 2.1842,
+   "ercot_days_carbon": 359,
+   "ercot_days_solved": 364,
+   "ercot_days_out": 5,
+   "ercot_mwh_charged_per_mw": 1528.6246,
+   "ercot_mwh_discharged_per_mw": 1307.7938,
+   "highest_usd_grid": "ERCOT",
+   "lowest_usd_grid": "CAISO",
+   "usd_apart_per_mw": 285.3132,
+   "highest_t_grid": "ERCOT",
+   "lowest_t_grid": "CAISO",
+   "t_apart_per_mw": 22.9408
+  },
+  "subtitle": "A modeled 4-hour battery, per MW of rated power, with perfect foresight, an upper bound, over the twelve months from November 2025 to October 2026: in ERCOT it earned USD 80,402 and its modeled dispatch avoided 47.2 t of CO2 at the grid's average rate; in CAISO it earned USD 80,116 and its modeled dispatch avoided 24.3 t of CO2 at the grid's average rate",
+  "answers": "What did a modeled 4-hour battery earn per MW of rated power at ERCOT's hub average (HB_HUBAVG) and at CAISO's SP15 hub (TH_SP15_GEN-APND), with perfect foresight, an upper bound, over the twelve months from November 2025 to October 2026, and how many tons of CO2 did its modeled dispatch avoid or add at the grid's average rate in each hour? (no strategy was named: perfect foresight, the upper bound) (CAISO's own last twelve months on the battery tab are December 2025 to November 2026; set against another grid it is read over the latest twelve months both hold.)",
+  "why": "Modeled, not measured: the battery tab's own model (battery_stack_monthly; docs/methods/battery_stack.md) and its own CO2 figure (warehouse/derived/battery_carbon.py, called for this one case; docs/methods/battery_carbon.md), per MW of rated power. One price-taking battery at ERCOT's hub average (HB_HUBAVG) and at CAISO's SP15 hub (TH_SP15_GEN-APND), energy and ancillary services co-optimized hour by hour, round trip 86 percent (so charging cost and losses are in it), each local day from empty, at most one full cycle a day, reserves paid their capacity price and never deployed. Perfect foresight: energy at the hourly mean of the real-time price and ancillary services at day-ahead prices, all known in advance. No operator knows them, so the dollars are an upper bound. The dollars are the table's revenue (variable foresight_4h_revenue_total_usd_per_mw), energy and ancillary services as the table gives them, summed over the twelve months: ERCOT USD 80,402 per MW (energy 53,510, ancillary services 26,891); CAISO USD 80,116 per MW (energy 43,737, ancillary services 36,379). The months of the dollars and of the tons are the same twelve, November 2025 to October 2026: the tons are computed on the rows the dollars are read from, and the run is refused unless it reproduces the table's revenue month by month. CAISO's own last twelve months on the battery tab are December 2025 to November 2026; set against another grid it is read here over the latest twelve months both grids hold, so its figures are not the tab's own for that grid. ERCOT: the model solved 364 of the 365 days (October 2026 is held for 30 of its 31 days; a month's revenue is the sum over its solved days and is not scaled up), and the tons run over 359 of the 364 solved days: on 5 days (2025-12-02, 2025-12-03, 2025-12-04, 2025-12-05, 2025-12-06) the battery charges or discharges in an hour for which carbon_intensity_hourly holds no rate, and such a day is left out of the tons whole, its charge and its discharge together; nothing is scaled up for it, so the tons rest on fewer days than the dollars. Over the days counted it charged 1,529 MWh per MW and discharged 1,308 MWh per MW; at the average rate the charging carried 399.4 t and the discharging 444.4 t (2.2 t of charge still stored at a day's end is left out of that day). CAISO: the model solved 365 of the 365 days, and the tons run over 344 of the 365 solved days: on 21 days (2025-11-01, 2025-11-02, 2025-12-02, 2026-01-24, 2026-01-25, 2026-01-29, and 15 more, each named in the CSV) the battery charges or discharges in an hour for which carbon_intensity_hourly holds no rate, and such a day is left out of the tons whole, its charge and its discharge together; nothing is scaled up for it, so the tons rest on fewer days than the dollars. Over the days counted it charged 1,399 MWh per MW and discharged 1,197 MWh per MW; at the average rate the charging carried 156.8 t and the discharging 180.5 t (0.5 t of charge still stored at a day's end is left out of that day). In each hour the tons are the MWh discharged times the rate less the MWh charged times the rate; a positive sum is CO2 avoided and a negative sum is CO2 added, at the rate named and no other. The average rate is EIA-930's CO2 of the electricity consumed over demand in the balancing authority in each hour (carbon_intensity_hourly, intensity_demand; ERCO for ERCOT, CISO for CAISO). An average rate is not what a battery changes on the grid: charging and discharging move the plants at the margin, so these tons are the grid's average MWh in the hours the battery moved, not the change in emissions it causes. Between the grids: the dollars are USD 285 per MW apart (ERCOT the higher); the tons at the average rate are 22.9 t per MW apart (ERCOT the higher). A difference is a difference: neither figure says which grid a battery belongs on. No strategy was named: perfect foresight, the upper bound. Left out: capacity or resource adequacy payments, the battery's capital and operating costs, degradation and outages, the battery's own node (the hub's price is used), the effect of a fleet of batteries on prices and on the grid's emissions, and every step of efficiency and cycles but the default. SPP and NYISO are modeled in a review table that is not public and are not read.",
+  "source_line": "Source: ERCOT; CAISO (prices; the revenue is modeled by the ERW), ERW table battery_stack_monthly, read 2026-11-26; EIA (EIA-930; the battery's hours are modeled by the ERW), ERW table carbon_intensity_hourly, read 2026-12-04; ERCOT, ERW table ercot_as_prices, read 2026-10-30; CAISO, ERW table caiso_as_prices, read 2026-11-05; CAISO; ERCOT, ERW table iso_rtm_hub_prices, read 2026-11-13; ERCOT, ERW table ercot_all_hub_prices_history, read 2026-12-12; CAISO, ERW table iso_hub_prices_history, read 2026-12-13.",
+  "refusal": "",
+  "python_all_matched": true,
+  "python_printed": 40,
+  "stata": "not run here (no Stata on this machine)",
+  "thirty_id": "fb01"
+ },
+ {
+  "question": "At the marginal rate, how many tons of CO2 did a 2-hour battery in CAISO avoid per MW over the last twelve months?",
+  "pick": "battery_dollars_tons",
+  "pick_why": [
+   "matched",
+   [
+    "batter",
+    "co2",
+    "ercot",
+    "avoid",
+    "model"
+   ]
+  ],
+  "id": "research_refusal",
+  "seconds": 0.1,
+  "log": [
+   "research: battery_dollars_tons picked (its words: batter, co2, ercot, avoid, model)",
+   "research: battery_dollars_tons not answered (the marginal rate is read from EPA AVERT's hourly table (epa_avert_marginal_co2_hourly), and that table is not on this machine; the same figure at the grid's average rate can be asked for without it)"
+  ],
+  "numbers": {},
+  "subtitle": "Not answered from the warehouse",
+  "answers": null,
+  "why": "",
+  "source_line": "",
+  "refusal": "The warehouse holds no table that answers this question as it is asked. Not held: the marginal rate is read from EPA AVERT's hourly table (epa_avert_marginal_co2_hourly), and that table is not on this machine; the same figure at the grid's average rate can be asked for without it.",
+  "python_all_matched": null,
+  "python_printed": 0,
+  "stata": null,
+  "thirty_id": "fb02"
+ },
+ {
+  "question": "Does a 4-hour battery in ERCOT add or avoid CO2 at the grid's average rate, and does the sign change at the marginal rate?",
+  "pick": "battery_dollars_tons",
+  "pick_why": [
+   "matched",
+   [
+    "batter",
+    "co2",
+    "ercot",
+    "avoid",
+    "model"
+   ]
+  ],
+  "id": "research_refusal",
+  "seconds": 0.1,
+  "log": [
+   "research: battery_dollars_tons picked (its words: batter, co2, ercot, avoid, model)",
+   "research: battery_dollars_tons not answered (the marginal rate is read from EPA AVERT's hourly table (epa_avert_marginal_co2_hourly), and that table is not on this machine; the same figure at the grid's average rate can be asked for without it)"
+  ],
+  "numbers": {},
+  "subtitle": "Not answered from the warehouse",
+  "answers": null,
+  "why": "",
+  "source_line": "",
+  "refusal": "The warehouse holds no table that answers this question as it is asked. Not held: the marginal rate is read from EPA AVERT's hourly table (epa_avert_marginal_co2_hourly), and that table is not on this machine; the same figure at the grid's average rate can be asked for without it.",
+  "python_all_matched": null,
+  "python_printed": 0,
+  "stata": null,
+  "thirty_id": "fb03"
+ },
+ {
+  "question": "Is the CO2 a 4-hour battery avoids in California larger at the marginal rate than at the average rate?",
+  "pick": "battery_dollars_tons",
+  "pick_why": [
+   "matched",
+   [
+    "batter",
+    "co2",
+    "ercot",
+    "avoid",
+    "model"
+   ]
+  ],
+  "id": "research_refusal",
+  "seconds": 0.1,
+  "log": [
+   "research: battery_dollars_tons picked (its words: batter, co2, ercot, avoid, model)",
+   "research: battery_dollars_tons not answered (the marginal rate is read from EPA AVERT's hourly table (epa_avert_marginal_co2_hourly), and that table is not on this machine; the same figure at the grid's average rate can be asked for without it)"
+  ],
+  "numbers": {},
+  "subtitle": "Not answered from the warehouse",
+  "answers": null,
+  "why": "",
+  "source_line": "",
+  "refusal": "The warehouse holds no table that answers this question as it is asked. Not held: the marginal rate is read from EPA AVERT's hourly table (epa_avert_marginal_co2_hourly), and that table is not on this machine; the same figure at the grid's average rate can be asked for without it.",
+  "python_all_matched": null,
+  "python_printed": 0,
+  "stata": null,
+  "thirty_id": "fd05"
+ }
+]

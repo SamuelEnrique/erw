@@ -1,0 +1,3 @@
+trend 1 Table check (this dump's, not the report's): 141 values drawn, 0 differ from the warehouse table eia_gas_trade_monthly
+trend 2 Table check (this dump's, not the report's): 88 values drawn, 0 differ from the warehouse table eia_lng_exports_monthly
+trend 3 Table check (this dump's, not the report's): 57 values drawn, 0 differ from the warehouse table eia_lng_exports_monthly

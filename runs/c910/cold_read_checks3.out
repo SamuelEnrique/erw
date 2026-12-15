@@ -1,0 +1,17 @@
+rows 2062 | outcome 'read' 665 | begins 'read:' 933 | 'not asked' 3 | other 461
+rows whose address holds 'robots': 982 | of them begin 'read:' 474 | outcome 'read' 154
+publisher labels 2062 | labels with the part after ', current terms', 'robots' or a session cut off: 1820
+labels holding 'current terms': 162 | holding 'robots': 981
+a few rows that begin 'read:':
+    Canada Energy Regulator (CER), its robots file (session 887) | https://www.cer-rec.gc.ca/robots.txt | read: disallows /fracfocus and /bin for every agen
+    Catalyst Cooperative (PUDL), its documentation's robots file | https://catalystcoop-pudl.readthedocs.io/robots.txt | read: hides old versions only
+    Catalyst Cooperative (PUDL), its documentation's front page  | https://catalystcoop-pudl.readthedocs.io/en/latest/ | read: the same license line as read 85 (session 48
+    U.S. Geological Survey (USGS), its robots file (session 888) | https://www.usgs.gov/robots.txt | read: the policy page is allowed
+    FERC, its robots file (session 888) | https://www.ferc.gov/robots.txt | read: answered without a challenge; the policy pag
+    State of Oregon (Oregon Public Utility Commission's site), i | https://www.oregon.gov/robots.txt | read: the terms page is allowed
+    Arizona Corporation Commission, its robots file (session 888 | https://azcc.gov/robots.txt | read: HTTP 404, the host has no robots file
+    Texas-New Mexico Power Company (TNMP), its robots file (sess | https://www.tnmp.com/robots.txt | read: the site's paths are allowed
+a few 'other' outcomes: [('HTTP 404: no robots file', 70), ('not read: HTTP 404', 55), ('answered HTTP 404: no robots file', 25), ('no robots file: HTTP 404', 23), ('not read: HTTP 404, the host has no robo', 12), ('not read: HTTP 403', 11)]
+
+license_verdicts.csv rows 281 | columns ['key', 'read', 'sentence', 'verdict', 'if_commercial', 'contact', 'price', 'note']
+sources.csv distinct publishers 310

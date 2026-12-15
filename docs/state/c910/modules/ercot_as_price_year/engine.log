@@ -1,0 +1,55 @@
+--- wording 1: What did regulation up pay on average in ERCOT in 2025 against 2024, in dollars per MW per hour?
+research: ercot_as_price_year picked (its words: regulation up, ercot, pay, regulation)
+research: the Python file printed 10 numbers, all matched; Stata not run here (no Stata on this machine)
+--- wording 2: ERCOT regulation up clearing price: the 2025 average against the 2024 average, in USD per MW per hour?
+research: ercot_as_price_year picked (its words: regulation up, ercot, pay, regulation)
+research: the Python file printed 10 numbers, all matched; Stata not run here (no Stata on this machine)
+--- wording 3: What was the average day-ahead price of Regulation Up in Texas in 2024 and in 2025?
+research: ercot_as_price_year picked (its words: regulation up, ercot, pay, regulation)
+research: the Python file printed 10 numbers, all matched; Stata not run here (no Stata on this machine)
+--- refusals 1: What did regulation up pay on average in New York in 2025 against 2024?
+research: not answered (held: ['NYISO'])
+--- refusals 2: What did regulation up pay on average in MISO in 2025 against 2024?
+research: not answered (held: ['MISO'])
+--- refusals 3: What did regulation up pay on average in CAISO in 2025 against 2024?
+research: not answered (none: [])
+--- refusals 4: What did regulation up pay on average in SPP in 2025 against 2024?
+research: not answered (none: [])
+--- refusals 5: What did regulation up pay on average in ERCOT in 2026 against 2025?
+research: ercot_as_price_year picked (its words: regulation up, ercot, pay, regulation)
+research: ercot_as_price_year not answered (Regulation Up is not held for every day of 2026: 303 of its 365 days are held, lacking 31 October to 31 December 2026; the table holds Regulation Up from 1 January 2018 to 30 October 2026)
+--- refusals 6: What did ECRS pay on average in ERCOT in 2023 against 2022?
+research: ercot_as_price_year picked (its words: regulation up, ercot, pay, regulation)
+research: ercot_as_price_year not answered (ERCOT Contingency Reserve Service (ECRS) is not held for every day of 2023: 205 of its 365 days are held, lacking 1 January to 9 June 2023; the table holds ERCOT Contingency Reserve Service (ECRS) from 10 June 2023 to 30 October 2026)
+--- refusals 7: What did regulation up pay on average in ERCOT in 2017?
+research: ercot_as_price_year picked (its words: regulation up, ercot, pay, regulation)
+research: ercot_as_price_year not answered (Regulation Up is not held for every day of 2017: 0 of its 365 days are held; the table holds Regulation Up from 1 January 2018 to 30 October 2026)
+--- refusals 8: What did regulation up pay on average in ERCOT's real-time market in 2025 against 2024?
+research: ercot_as_price_year picked (its words: regulation up, ercot, pay, regulation)
+research: ercot_as_price_year not answered (ERCOT's real-time reserve prices are not held; the day-ahead market clearing price for capacity is (ercot_as_prices_daily))
+--- refusals 9: How many MW of regulation up did ERCOT procure in 2025 against 2024?
+research: not answered (none: [])
+--- refusals 10: What was the highest hourly price of regulation up in ERCOT in 2025?
+research: not answered (none: [])
+--- refusals 11: What did regulation up and regulation down pay on average in ERCOT in 2025?
+research: ercot_as_price_year picked (its words: regulation up, ercot, pay, regulation)
+research: ercot_as_price_year not answered (the question names more than one reserve product; this answer reads one)
+--- refusals 12: What did ancillary services pay on average in ERCOT in 2025 against 2024?
+research: ercot_as_price_year picked (its words: regulation up, ercot, pay, regulation)
+research: ercot_as_price_year not answered (the question names no reserve product this answer reads; the table holds Regulation Up, Regulation Down, Responsive Reserve, Non-Spin and ECRS, and this answer reads one)
+--- refusals 13: What did a battery earn from regulation up in ERCOT in 2025?
+research: not answered (none: [])
+--- refusals 14: What did regulation up pay on average in ERCOT in July 2025?
+research: not answered (period: ['What did an ERCOT reserve product (Regulation Up, Regulation Down, Responsive Reserve, Non-Spin or ECRS) clear at on average in the day-ahead market in one year against another, in USD per MW per hour?', 'July'])
+--- also 1: What did ECRS pay on average in ERCOT in 2025 against 2024?
+research: ercot_as_price_year picked (its words: regulation up, ercot, pay, regulation)
+research: the Python file printed 10 numbers, all matched; Stata not run here (no Stata on this machine)
+--- also 2: What did non-spin clear at on average in ERCOT in 2021?
+research: ercot_as_price_year picked (its words: regulation up, ercot, pay, regulation)
+research: the Python file printed 10 numbers, all matched; Stata not run here (no Stata on this machine)
+--- also 3: What does responsive reserve pay on average in ERCOT?
+research: ercot_as_price_year picked (its words: regulation up, ercot, pay, regulation)
+research: the Python file printed 10 numbers, all matched; Stata not run here (no Stata on this machine)
+--- also 4: What did regulation down cost on average in ERCOT in 2019 against 2025?
+research: ercot_as_price_year picked (its words: regulation up, ercot, pay, regulation)
+research: the Python file printed 10 numbers, all matched; Stata not run here (no Stata on this machine)

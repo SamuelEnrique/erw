@@ -21,6 +21,7 @@ later session adds, in the literal list or with PAGES.push, is seen as the scrip
 environment, reads a table or makes a request.
 """
 
+import datetime as dt
 import json
 import os
 import re
@@ -169,12 +170,45 @@ class TheRule(unittest.TestCase):
         self.assertFalse(matches("/cost-of-power/battery", "/cost-of-power/battery/awards"))
 
 
+# Chain 910 (find C910-F10, 15 December 2026). check-values lists a dated Digest for 33 days from its day (the live set keeps its ISO
+# prices 35 days; an older Digest is traced by scripts/check_digest.py against the warehouse's CSVs). The newest Digest was 2026-11-12, so
+# from 00:00 UTC on 15 December the list held no /digest/<day> address and this test failed on main with no change of code. A route whose
+# only addresses are dated files has nothing to be read when no file is that young: it is then not asked for, and is asked for again the
+# day a Digest within the window exists. The window below is the script's own figure (site/scripts/check-values.mjs, "33 * 86_400_000").
+DATED = {"/digest/[date]": (os.path.join(ROOT, "docs", "digest"), re.compile(r"^(\d{4}-\d{2}-\d{2})\.md$"), 33)}
+
+
+def nothing_young(route, now=None):
+    """True when the route's addresses come from dated files and none is within the script's window: nothing of it can be listed."""
+    if route not in DATED:
+        return False
+    folder, pattern, days = DATED[route]
+    now = now or dt.datetime.now(dt.timezone.utc)
+    for name in os.listdir(folder):
+        m = pattern.match(name)
+        if m and now - dt.datetime.fromisoformat(m.group(1) + "T00:00:00+00:00") <= dt.timedelta(days=days):
+            return False
+    return True
+
+
 class EveryRouteIsRead(unittest.TestCase):
     def test_a_route_that_shows_a_figure_is_read_or_exempt(self):
         addresses = listed()
-        missing = [r for r in shows_a_figure() if r not in EXEMPT and not any(matches(r, a) for a in addresses)]
+        missing = [r for r in shows_a_figure() if r not in EXEMPT and not any(matches(r, a) for a in addresses) and not nothing_young(r)]
         self.assertEqual(missing, [], "routes that show a warehouse figure and are not in site/scripts/check-values.mjs "
                                       "(add an address of each to PAGES, or to EXEMPT here with its reason)")
+
+    def test_a_dated_route_is_asked_for_only_while_a_file_is_young(self):
+        # chain 910 (find C910-F10): the rule itself, on the files of this checkout at two times chosen from the newest Digest's own day
+        folder, pattern, days = DATED["/digest/[date]"]
+        newest = max(m.group(1) for m in map(pattern.match, os.listdir(folder)) if m)
+        day = dt.datetime.fromisoformat(newest + "T00:00:00+00:00")
+        self.assertFalse(nothing_young("/digest/[date]", now=day + dt.timedelta(days=days)))                       # the last moment it is listed
+        self.assertTrue(nothing_young("/digest/[date]", now=day + dt.timedelta(days=days, seconds=1)))            # and the first it is not
+        self.assertFalse(nothing_young("/grid"))                                                                    # no other route is let off
+        self.assertFalse(nothing_young("/digest"))
+        # the window is the script's own figure
+        self.assertIn(f"<= {days} * 86_400_000", text(os.path.join(SITE, "scripts", "check-values.mjs")))
 
     def test_each_exemption_still_holds(self):
         addresses = listed()

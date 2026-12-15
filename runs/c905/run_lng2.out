@@ -1,0 +1,8 @@
+site calls since the start: 0 for USD 0.0000, of which this chain's own 0 for USD 0.0000 (the rest: the daily run's Ask evaluation and other windows, not counted)
+chain 905 spend USD 16.4788 of 20 (stop at 18.00): ledger 208 calls USD 16.4788 (thesis 16.4788); thesis_runs 0 USD 0.0000; site_api_calls 0 USD 0.0000
+Mon Dec 14 13:34:23 UTC 2026
+thesis run 20261214T133424Z-08e0a8 FAILED: llm.KeyLimitReached: the key's limit: the Anthropic API key has reached its usage limit; access returns 2027-01-01 at 00:00 UTC; no model call is sent until then (the API's words: You have reached your specified API usage limits. You will regain access on 2027-01-01 at 00:00 UTC.)
+Mon Dec 14 13:36:23 UTC 2026
+exit=0 secs=120
+site calls since the start: 0 for USD 0.0000, of which this chain's own 0 for USD 0.0000 (the rest: the daily run's Ask evaluation and other windows, not counted)
+chain 905 spend USD 16.8815 of 20 (stop at 18.00): ledger 211 calls USD 16.8815 (thesis 16.8815); thesis_runs 0 USD 0.0000; site_api_calls 0 USD 0.0000

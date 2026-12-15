@@ -1,0 +1,110 @@
+stored answers built 2026-12-10T11:10:49Z | asked again on 14 December 2026 on C:\Users\lossa\Documents\erw\runs\c910\in
+
+CARD 0 (premium_batteries_texas): How far has the evening price premium in Texas fallen as batteries were added, year by year?
+  stored sentence: The Texas evening premium rose from USD 0.52 per MWh in 2019 to USD 13.65 in 2025, while ERCOT's battery power in operation grew from 107 MW to 13,909 MW; its highest year was 2022, at USD 13.68
+  today's sentence: The Texas evening premium rose from USD 0.52 per MWh in 2019 to USD 13.65 in 2025, while ERCOT's battery power in operation grew from 114 MW to 13,909 MW; its highest year was 2022, at USD 13.68
+  numbers: 14 stored, 14 today, 2 differ; python all matched today: True
+    battery_first_fleet: stored 107.2 | today 114.2
+    premium_partial: stored 13.97 | today 13.92
+    read day of ercot_peak_premium_annual: stored 2026-12-08 | today 2026-12-12
+    read day of storage_buildout_monthly: stored 2026-11-25 | today 2026-12-13
+
+CARD 1 (battery_half_revenue_texas): In which hours of the year does a 2 hour battery in Texas earn half of its revenue?
+  stored sentence: In 2025, half of a 2-hour Texas battery's discharge revenue came from 178 of its 730 discharge hours (24.4%), on 108 days
+  today's sentence: In 2025, half of a 2-hour Texas battery's discharge revenue came from 178 of its 730 discharge hours (24.4%), on 108 days
+  numbers: 12 stored, 12 today, 2 differ; python all matched today: True
+    half_share_of_discharge_hours_pct: stored 24.38 | today 24.383562
+    half_top_month_share_pct: stored 17.0 | today 16.996119
+
+CARD 2 (curtailment_rise_grids): Where did curtailment of wind and solar rise fastest in the last two years, among the grids held?
+  stored sentence: Of the grids held, curtailment of wind and solar rose fastest in CAISO: 5.63 million MWh in the twelve months to 2026-11, 64% more than the 3.44 million MWh two years before
+  today's sentence: Of the grids held, curtailment of wind and solar rose fastest in CAISO: 5.63 million MWh in the twelve months to 2026-11, 64% more than the 3.44 million MWh two years before
+  numbers: 18 stored, 18 today, 3 differ; python all matched today: True
+    caiso_rise_pct: stored 63.85 | today 63.850217
+    fastest_rise_pct: stored 63.85 | today 63.850217
+    spp_rise_pct: stored -15.33 | today -15.327362
+
+CARD 3 (large_loads_texas_peak_share): How much of the large load ERCOT has approved to energize was drawing power at its joint peak?
+  stored sentence: In ERCOT's report of 2026-06-19, large loads approved to energize drew 41.2% of their approved 8,927 MW at their highest hour together, against 50.1% in the report of 2025-05-28
+  today's sentence: In ERCOT's report of 2026-06-19, the newest the ERW holds, 8,927 MW of large load was approved to energize and 3,900 MW was observed running (each load's own highest hour, summed); together, at their highest hour, 3,675 MW
+  numbers: 9 stored, 10 today, 3 differ; python all matched today: True
+    nonsimultaneous_latest_mw: stored None | today 3900.0
+    share_earlier_pct: stored 50.06 | today 50.0582
+    share_latest_pct: stored 41.17 | today 41.1672
+    read day of ercot_large_load_status: stored 2026-12-08 | today 2026-10-13
+
+CARD 4 (flat_load_spread_grids): For the same flat load, how far apart are the cheapest and the dearest public grid, in USD per MWh, this year?
+  stored sentence: For the same flat load bought day-ahead this year, ERCOT cost USD 34.21 per MWh and SPP USD 31.32, USD 2.89 apart, over the same 8,166 hours
+  today's sentence: For the same flat load bought day-ahead this year, ERCOT cost USD 34.07 per MWh and SPP USD 31.17, USD 2.90 apart, over the same 8,238 hours
+  numbers: 16 stored, 16 today, 11 differ; python all matched today: True
+    caiso_usd_mwh: stored 31.73 | today 31.8
+    cheapest_grid_usd_mwh: stored 31.32 | today 31.17
+    cheapest_hub_usd_mwh: stored 28.33 | today 28.17
+    dearest_grid_usd_mwh: stored 34.21 | today 34.07
+    dearest_hub_usd_mwh: stored 34.32 | today 34.17
+    ercot_usd_mwh: stored 34.21 | today 34.07
+    grid_spread_usd_mwh: stored 2.89 | today 2.9
+    hours: stored 8166 | today 8238
+    hub_spread_usd_mwh: stored 5.99 | today 6.0
+    last_hour_utc: stored 2026-12-11T05:00:00Z | today 2026-12-14T05:00:00Z
+    spp_usd_mwh: stored 31.32 | today 31.17
+    read day of iso_dam_hub_prices: stored 2026-12-10 | today 2026-12-13
+
+CARD 5 (gas_storage_week): How much working gas is in US storage in the latest week, against a year before and the five-year average?
+  stored sentence: Working gas in Lower 48 storage was 3,834 billion cubic feet in the week of 2026-11-27, 2.0% below a year before and 3.4% above the five-year average
+  today's sentence: Working gas in Lower 48 storage was 3,811 billion cubic feet in the week of 2026-12-04, 2.0% above a year before and 6.0% above the five-year average
+  numbers: 9 stored, 11 today, 11 differ; python all matched today: True
+    five_year_avg_bcf: stored 3707.2 | today 3595.0
+    latest_bcf: stored 3834.0 | today 3811.0
+    latest_week: stored 2026-11-27 | today 2026-12-04
+    vs_five_year_bcf: stored 126.8 | today 216.0
+    vs_five_year_pct: stored 3.42 | today 6.008345
+    vs_year_before_bcf: stored -79.0 | today 76.0
+    vs_year_before_pct: stored -2.02 | today 2.034806
+    week_before_bcf: stored None | today 3834.0
+    week_change_bcf: stored None | today -23.0
+    year_before_bcf: stored 3913.0 | today 3735.0
+    year_before_week: stored 2025-11-28 | today 2025-12-05
+    read day of eia_gas_storage_weekly: stored 2026-12-05 | today 2026-12-12
+
+CARD 6 (crude_states_growth): Which state's crude oil production grew most over the last year?
+  stored sentence: Between 2025-07 and 2026-07, crude output grew most in New Mexico: 185 thousand barrels a day more, to 2,420
+  today's sentence: Between 2025-07 and 2026-07, crude output grew most in New Mexico: 185 thousand barrels a day more, to 2,420
+  numbers: 12 stored, 12 today, 0 differ; python all matched today: True
+
+CARD 7 (nuclear_outage_year): How much US nuclear capacity was out of service this year, on average and on the worst day?
+  stored sentence: From 1 January to 2026-10-21, US nuclear capacity out of service averaged 8,406 MW (8.5% of the fleet), against 8,877 MW over the same days of 2025; the worst day was 2026-04-20, 22,175 MW
+  today's sentence: From 1 January to 2026-12-11, US nuclear capacity out of service averaged 9,162 MW (9.3% of the fleet), against 9,266 MW over the same days of 2025; the worst day was 2026-04-20, 22,172 MW
+  numbers: 15 stored, 15 today, 12 differ; python all matched today: True
+    last_day: stored 2026-10-21 | today 2026-12-11
+    prior_avg_outage_mw: stored 8877.116 | today 9265.645128
+    prior_avg_share_pct: stored 9.072 | today 9.438316
+    prior_days: stored 294 | today 345
+    prior_worst_day: stored 2025-10-17 | today 2025-10-23
+    prior_worst_mw: stored 22760.247 | today 22764.946
+    prior_worst_share_pct: stored 22.753 | today 22.752046
+    this_avg_outage_mw: stored 8406.211 | today 9161.889997
+    this_avg_share_pct: stored 8.532 | today 9.276858
+    this_days: stored 294 | today 344
+    this_worst_mw: stored 22174.962 | today 22172.302
+    this_worst_share_pct: stored 22.715 | today 22.712752
+    read day of eia_nuclear_outages_daily: stored 2026-10-21 | today 2026-12-11
+
+CARD 8 (carb_allowance_price): How did the price of a California carbon allowance move at auction over the last year?
+  stored sentence: A current-vintage California allowance settled at USD 32.88 per ton at the 2026-11 auction; it rose 16.1% from USD 28.32 four auctions before
+  today's sentence: A current-vintage California allowance settled at USD 32.88 per ton at the 2026-11 auction; it rose 16.1% from USD 28.32 four auctions before
+  numbers: 13 stored, 13 today, 1 differ; python all matched today: True
+    change_pct: stored 16.1 | today 16.101695
+    read day of carb_auction_allowance_prices: stored 2026-12-08 | today 2026-11-26
+
+CARD 9 (datacenter_construction_growth): How fast is US private spending on data center construction growing?
+  stored sentence: US private spending on data center construction was USD 63.0 billion in the twelve months to 2026-08, 38% more than the USD 45.5 billion of the twelve months before
+  today's sentence: US private spending on data center construction was USD 63.0 billion in the twelve months to 2026-08, 38% more than the USD 45.5 billion of the twelve months before
+  numbers: 11 stored, 11 today, 1 differ; python all matched today: True
+    growth_pct: stored 38.46 | today 38.458666
+
+CARD 10 (research_refusal): How long did large loads in New York wait to connect, against the time the rules state?
+  stored: research_refusal | today: research_refusal | The warehouse cannot answer this honestly: it names NYISO, whose data the ERW holds only under a license it does not have (the publisher's terms ask for written permission, and none is recorded), so no figure of it is shown.
+
+CARD 11 (research_refusal): What will hydrogen cost in Europe in 2030?
+  stored: research_refusal | today: research_refusal | The warehouse holds no table that answers this question as it is asked. Not held: no hydrogen price or volume series; the ERW answers from what was published, not forecasts; the answer modules cover the US only.

@@ -1,0 +1,5 @@
+# Chain 905: leads for the curtailment store, from what both readers of curtailment try 1 (14 December) named missing.
+# Each is a lead, not a fact: it is searched on primary pages, and only an event read on a page joins the store.
+CAISO's record wind and solar curtailment in April and May 2026, from CAISO's monthly key statistics or its curtailment reports | CAISO record curtailment April 2026 key statistics
+Portland General Electric joining the Extended Day-Ahead Market in October 2026 | Portland General Electric joins EDAM October 2026
+DOE's cancellation of the California hydrogen hub (ARCHES) funding in October 2025 | DOE cancels ARCHES hydrogen hub October 2025

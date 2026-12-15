@@ -1,0 +1,235 @@
+
+## ERCOT (no curtailment table)
+
+Q: In the hours ERCOT curtailed wind in 2025, what was the day-ahead price?
+   pick: curtailment_hours_price_co2
+research: curtailment_hours_price_co2 picked (its words: curtail, caiso, hour, price, curtail)
+research: curtailment_hours_price_co2 not answered (the question names ERCOT, and no curtailment table is held for it (ERCOT publishes no figure of the wind or solar it curtailed that the warehouse holds); curtailment is held for CAISO by hour (caiso_curtailment_intervals) and for the Southwest Power Pool by day, by balancing authority area (spp_curtailment_daily); this answer reads CAISO's hours)
+   REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question names ERCOT, and no curtailment table is held for it (ERCOT publishes no figure of the wind or solar it curtailed that the warehouse holds); curtailment is held for CAISO by hour (caiso_curtailment_intervals) and for the Southwest Power Pool by day, by balancing authority area (spp_curtailment_daily); this answer reads CAISO's hours.
+
+## Texas
+
+Q: What was the day-ahead price in the hours Texas curtailed wind or solar in 2025?
+   pick: curtailment_hours_price_co2
+research: curtailment_hours_price_co2 picked (its words: curtail, caiso, hour, price, curtail)
+research: curtailment_hours_price_co2 not answered (the question names ERCOT, and no curtailment table is held for it (ERCOT publishes no figure of the wind or solar it curtailed that the warehouse holds); curtailment is held for CAISO by hour (caiso_curtailment_intervals) and for the Southwest Power Pool by day, by balancing authority area (spp_curtailment_daily); this answer reads CAISO's hours)
+   REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question names ERCOT, and no curtailment table is held for it (ERCOT publishes no figure of the wind or solar it curtailed that the warehouse holds); curtailment is held for CAISO by hour (caiso_curtailment_intervals) and for the Southwest Power Pool by day, by balancing authority area (spp_curtailment_daily); this answer reads CAISO's hours.
+
+## SPP by hour (its table is daily)
+
+Q: In the hours SPP curtailed wind in 2025, what was the day-ahead price and the CO2 rate?
+   pick: curtailment_hours_price_co2
+research: curtailment_hours_price_co2 picked (its words: curtail, caiso, hour, price, curtail)
+research: curtailment_hours_price_co2 not answered (the question names the Southwest Power Pool, whose curtailment table (spp_curtailment_daily) is daily, by balancing authority area: it holds no hour to set beside an hourly price or CO2 rate; this answer reads CAISO's hours, and the Southwest Power Pool's curtailed MWh by year or month are the yearly curtailment answer's ("How much wind and solar did the Southwest Power Pool curtail in 2025, in MWh?"))
+   REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question names the Southwest Power Pool, whose curtailment table (spp_curtailment_daily) is daily, by balancing authority area: it holds no hour to set beside an hourly price or CO2 rate; this answer reads CAISO's hours, and the Southwest Power Pool's curtailed MWh by year or month are the yearly curtailment answer's ("How much wind and solar did the Southwest Power Pool curtail in 2025, in MWh?").
+
+## a county of California
+
+Q: In the hours CAISO curtailed solar in Kern County in 2025, what was the day-ahead price?
+   pick: curtailment_hours_price_co2
+research: curtailment_hours_price_co2 picked (its words: curtail, caiso, hour, price, curtail)
+research: curtailment_hours_price_co2 not answered (the question names a place inside California (county); CAISO's curtailment record is one figure for its whole system (the table holds one entity, caiso:ISO) and does not say where on the grid a curtailment was, so this answer gives CAISO as a whole and no county, zone or node. Its price is the plain mean of SP15 and NP15, or one of the two hubs when the question names one for the price)
+   REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question names a place inside California (county); CAISO's curtailment record is one figure for its whole system (the table holds one entity, caiso:ISO) and does not say where on the grid a curtailment was, so this answer gives CAISO as a whole and no county, zone or node. Its price is the plain mean of SP15 and NP15, or one of the two hubs when the question names one for the price.
+
+## SP15 against NP15
+
+Q: In the hours CAISO curtailed solar in 2025, what was the day-ahead price at SP15 against NP15?
+   pick: curtailment_hours_price_co2
+research: curtailment_hours_price_co2 picked (its words: curtail, caiso, hour, price, curtail)
+research: curtailment_hours_price_co2 not answered (the question names a place inside California (SP15 and NP15, one against the other); CAISO's curtailment record is one figure for its whole system (the table holds one entity, caiso:ISO) and does not say where on the grid a curtailment was, so this answer gives CAISO as a whole and no county, zone or node. Its price is the plain mean of SP15 and NP15, or one of the two hubs when the question names one for the price)
+   REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question names a place inside California (SP15 and NP15, one against the other); CAISO's curtailment record is one figure for its whole system (the table holds one entity, caiso:ISO) and does not say where on the grid a curtailment was, so this answer gives CAISO as a whole and no county, zone or node. Its price is the plain mean of SP15 and NP15, or one of the two hubs when the question names one for the price.
+
+## a zone
+
+Q: In the hours CAISO curtailed solar in the ZP26 zone in 2025, what was the day-ahead price?
+   pick: curtailment_hours_price_co2
+research: curtailment_hours_price_co2 picked (its words: curtail, caiso, hour, price, curtail)
+research: curtailment_hours_price_co2 not answered (the question names a place inside California (zone); CAISO's curtailment record is one figure for its whole system (the table holds one entity, caiso:ISO) and does not say where on the grid a curtailment was, so this answer gives CAISO as a whole and no county, zone or node. Its price is the plain mean of SP15 and NP15, or one of the two hubs when the question names one for the price)
+   REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question names a place inside California (zone); CAISO's curtailment record is one figure for its whole system (the table holds one entity, caiso:ISO) and does not say where on the grid a curtailment was, so this answer gives CAISO as a whole and no county, zone or node. Its price is the plain mean of SP15 and NP15, or one of the two hubs when the question names one for the price.
+
+## Los Angeles
+
+Q: What was the day-ahead price in the hours CAISO curtailed solar near Los Angeles in 2025?
+   pick: curtailment_hours_price_co2
+research: curtailment_hours_price_co2 picked (its words: curtail, caiso, hour, price, curtail)
+research: curtailment_hours_price_co2 not answered (the question names a place inside California (los angeles); CAISO's curtailment record is one figure for its whole system (the table holds one entity, caiso:ISO) and does not say where on the grid a curtailment was, so this answer gives CAISO as a whole and no county, zone or node. Its price is the plain mean of SP15 and NP15, or one of the two hubs when the question names one for the price)
+   REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question names a place inside California (los angeles); CAISO's curtailment record is one figure for its whole system (the table holds one entity, caiso:ISO) and does not say where on the grid a curtailment was, so this answer gives CAISO as a whole and no county, zone or node. Its price is the plain mean of SP15 and NP15, or one of the two hubs when the question names one for the price.
+
+## another grid beside CAISO
+
+Q: In the hours CAISO curtailed solar in 2025, what was the day-ahead price, against the hours ERCOT curtailed?
+   pick: curtailment_hours_price_co2
+research: curtailment_hours_price_co2 picked (its words: curtail, caiso, hour, price, curtail)
+research: curtailment_hours_price_co2 not answered (the question names ERCOT, and no curtailment table is held for it (ERCOT publishes no figure of the wind or solar it curtailed that the warehouse holds); curtailment is held for CAISO by hour (caiso_curtailment_intervals) and for the Southwest Power Pool by day, by balancing authority area (spp_curtailment_daily); this answer reads CAISO's hours)
+   REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question names ERCOT, and no curtailment table is held for it (ERCOT publishes no figure of the wind or solar it curtailed that the warehouse holds); curtailment is held for CAISO by hour (caiso_curtailment_intervals) and for the Southwest Power Pool by day, by balancing authority area (spp_curtailment_daily); this answer reads CAISO's hours.
+
+## a node
+
+Q: What was the day-ahead price at my node in the hours CAISO curtailed solar in 2025?
+   pick: curtailment_hours_price_co2
+research: curtailment_hours_price_co2 picked (its words: curtail, caiso, hour, price, curtail)
+research: curtailment_hours_price_co2 not answered (the question names a place inside California (node); CAISO's curtailment record is one figure for its whole system (the table holds one entity, caiso:ISO) and does not say where on the grid a curtailment was, so this answer gives CAISO as a whole and no county, zone or node. Its price is the plain mean of SP15 and NP15, or one of the two hubs when the question names one for the price)
+   REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question names a place inside California (node); CAISO's curtailment record is one figure for its whole system (the table holds one entity, caiso:ISO) and does not say where on the grid a curtailment was, so this answer gives CAISO as a whole and no county, zone or node. Its price is the plain mean of SP15 and NP15, or one of the two hubs when the question names one for the price.
+
+## real-time prices
+
+Q: In the hours CAISO curtailed solar or wind in 2025, what was the real-time price?
+   pick: curtailment_hours_price_co2
+research: curtailment_hours_price_co2 picked (its words: curtail, caiso, hour, price, curtail)
+research: curtailment_hours_price_co2 not answered (the question asks for real time prices; this answer sets the curtailment hours beside CAISO's day-ahead hourly price and reads no real-time price)
+   REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question asks for real time prices; this answer sets the curtailment hours beside CAISO's day-ahead hourly price and reads no real-time price.
+
+## New York (held)
+
+Q: In the hours New York curtailed wind in 2025, what was the day-ahead price?
+   pick: none (held: ['NYISO'])
+research: not answered (held: ['NYISO'])
+   REFUSED: The warehouse cannot answer this honestly: it names NYISO, whose data the ERW holds only under a license it does not have (the publisher's terms ask for written permission, and none is recorded), so no figure of it is shown.
+
+## New England (held)
+
+Q: In the hours New England curtailed solar in 2025, what was the day-ahead price and the CO2 rate?
+   pick: none (held: ['ISO-NE'])
+research: not answered (held: ['ISO-NE'])
+   REFUSED: The warehouse cannot answer this honestly: it names ISO-NE, whose data the ERW holds only under a license it does not have (the publisher's terms ask for written permission, and none is recorded), so no figure of it is shown.
+
+## MISO (held)
+
+Q: In the hours MISO curtailed wind in 2025, what was the day-ahead price?
+   pick: none (held: ['MISO'])
+research: not answered (held: ['MISO'])
+   REFUSED: The warehouse cannot answer this honestly: it names MISO, whose data the ERW holds only under a license it does not have (the publisher's terms ask for written permission, and none is recorded), so no figure of it is shown.
+
+## PJM (not held)
+
+Q: In the hours PJM curtailed solar in 2025, what was the day-ahead price?
+   pick: none (none: ["PJM's prices and queues are not in the tables the ERW answers from"])
+research: not answered (none: ["PJM's prices and queues are not in the tables the ERW answers from"])
+   REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: PJM's prices and queues are not in the tables the ERW answers from.
+
+## a year not held whole (in progress)
+
+Q: In the hours CAISO curtailed solar or wind in 2026, what was the day-ahead price and the grid's CO2 rate?
+   pick: curtailment_hours_price_co2
+research: curtailment_hours_price_co2 picked (its words: curtail, caiso, hour, price, curtail)
+research: curtailment_hours_price_co2 not answered (CAISO's wind and solar curtailment is not held for every day of 2026: 28 of its days are not in the table (the table holds 2019-01-01 to 2026-12-03; whole years held: 2019 to 2025); this answer reads a calendar year held whole, or, with no year named, the last twelve whole months)
+   REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: CAISO's wind and solar curtailment is not held for every day of 2026: 28 of its days are not in the table (the table holds 2019-01-01 to 2026-12-03; whole years held: 2019 to 2025); this answer reads a calendar year held whole, or, with no year named, the last twelve whole months.
+
+## a year before the prices are held
+
+Q: In the hours CAISO curtailed solar or wind in 2022, what was the day-ahead price and the grid's CO2 rate?
+   pick: curtailment_hours_price_co2
+research: curtailment_hours_price_co2 picked (its words: curtail, caiso, hour, price, curtail)
+research: curtailment_hours_price_co2 not answered (CAISO's day-ahead price at both SP15 and NP15 is held for 0 of the 8,760 hours of 2022, under 99 percent; the period is not answered and no hour is filled)
+   REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: CAISO's day-ahead price at both SP15 and NP15 is held for 0 of the 8,760 hours of 2022, under 99 percent; the period is not answered and no hour is filled.
+
+## a year before the curtailment table
+
+Q: In the hours CAISO curtailed solar or wind in 2018, what was the day-ahead price?
+   pick: curtailment_hours_price_co2
+research: curtailment_hours_price_co2 picked (its words: curtail, caiso, hour, price, curtail)
+research: curtailment_hours_price_co2 not answered (CAISO's wind and solar curtailment is not held for every day of 2018: 365 of its days are not in the table (the table holds 2019-01-01 to 2026-12-03; whole years held: 2019 to 2025); this answer reads a calendar year held whole, or, with no year named, the last twelve whole months)
+   REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: CAISO's wind and solar curtailment is not held for every day of 2018: 365 of its days are not in the table (the table holds 2019-01-01 to 2026-12-03; whole years held: 2019 to 2025); this answer reads a calendar year held whole, or, with no year named, the last twelve whole months.
+
+## a month
+
+Q: In the hours CAISO curtailed solar in June 2025, what was the day-ahead price?
+   pick: none (period: June)
+research: not answered (period: ["In the clock hours in which CAISO curtailed wind or solar, over a year named or the last twelve whole months: what was the day-ahead price and the grid's average CO2 rate against the other hours, what would a load of a stated MW have paid and carried in those hours against the same load in every hour, and at which hours of the day does the curtailment fall?", 'June'])
+   REFUSED: The warehouse cannot answer this as it is asked: it names June, and the nearest answer it holds covers its own span ("In the clock hours in which CAISO curtailed wind or solar, over a year named or the last twelve whole months: what was the day-ahead price and the grid's average CO2 rate against the other hours, what would a load of a stated MW have paid and carried in those hours against the same load in every hour, and at which hours of the day does the curtailment fall?").
+
+## a named hour of the day
+
+Q: What was the day-ahead price at 5 pm in the hours CAISO curtailed solar in 2025?
+   pick: curtailment_hours_price_co2
+research: curtailment_hours_price_co2 picked (its words: curtail, caiso, hour, price, curtail)
+research: curtailment_hours_price_co2 not answered (the question names an hour of the day (5 pm); this answer gives the 24 hours of the day in its file and leads with the hours that hold the most curtailed MWh, and does not answer for one named hour)
+   REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question names an hour of the day (5 pm); this answer gives the 24 hours of the day in its file and leads with the hours that hold the most curtailed MWh, and does not answer for one named hour.
+
+## prices below zero
+
+Q: In the hours CAISO curtailed solar in 2025, how often was the day-ahead price negative?
+   pick: curtailment_hours_price_co2
+research: curtailment_hours_price_co2 picked (its words: curtail, caiso, hour, price, curtail)
+research: curtailment_hours_price_co2 not answered (the question asks about prices below zero; this answer gives the mean day-ahead price and the mean CO2 rate of the curtailment hours beside the other hours, and does not count hours by their price)
+   REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question asks about prices below zero; this answer gives the mean day-ahead price and the mean CO2 rate of the curtailment hours beside the other hours, and does not count hours by their price.
+
+## a reason for the curtailment
+
+Q: In the hours CAISO curtailed solar for system oversupply in 2025, what was the day-ahead price?
+   pick: curtailment_hours_price_co2
+research: curtailment_hours_price_co2 picked (its words: curtail, caiso, hour, price, curtail)
+research: curtailment_hours_price_co2 not answered (the question names a reason for the curtailment; this answer counts every reason together (local and system; economic, self-schedule and operator instruction), and the reasons by month are on the ERW's curtailment page)
+   REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question names a reason for the curtailment; this answer counts every reason together (local and system; economic, self-schedule and operator instruction), and the reasons by month are on the ERW's curtailment page.
+
+## the marginal rate (the table is not on this machine)
+
+Q: In the hours CAISO curtailed solar or wind in 2025, what was the grid's marginal CO2 rate and the day-ahead price, against the other hours?
+   pick: curtailment_hours_price_co2
+research: curtailment_hours_price_co2 picked (its words: curtail, caiso, hour, price, curtail)
+research: curtailment_hours_price_co2 not answered (the marginal rate is read from EPA AVERT's hourly table (epa_avert_marginal_co2_hourly), and that table is not on this machine; the same figure at the grid's average rate can be asked for without it)
+   REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the marginal rate is read from EPA AVERT's hourly table (epa_avert_marginal_co2_hourly), and that table is not on this machine; the same figure at the grid's average rate can be asked for without it.
+
+## a battery (another answer's)
+
+Q: What would a battery have paid to charge only in the hours CAISO curtailed solar in 2025?
+   pick: curtailment_year
+research: curtailment_year picked (its words: curtail, caiso, how much)
+   ANSWERED by curtailment_year
+   answers: How much solar did CAISO curtail in 2025, in MWh, against 2024? (the year named)
+   sentence: In 2025, CAISO curtailed 3,482,323 MWh of solar, up 9.1% from 3,192,600 MWh in 2024; the most in a month was 857,177 MWh, in 2025-03
+   why: The ERW's monthly curtailment table, built from CAISO's own daily records by the curtailment method: the twelve months of 2025 summed (the year named). A month is in that table only when every one of its days is held, so nothing is scaled up or filled.
+   numbers: {"mwh": 3482322.883, "months": 12, "mwh_year_before": 3192599.949, "solar_mwh": 3482322.883, "change_pct": 9.074827, "top_month": "2025-03", "top_month_mwh": 857176.847, "low_month": "2025-11", "low_month_mwh": 22747.225}
+   source: Source: CAISO; ERCOT; SPP, ERW table iso_curtailment_monthly, read 2026-09-29.
+
+## revenue (a neighbouring measure)
+
+Q: What revenue would a 50 MW load have earned in the hours CAISO curtailed solar in 2025?
+   pick: none (measure: earn, load, revenue)
+research: not answered (measure: ['How much wind and solar did CAISO or the Southwest Power Pool curtail in a year, in MWh, against the year before?', 'earn, load, revenue'])
+   REFUSED: The warehouse cannot answer this as it is asked: it asks for earn, load, revenue, which the nearest answer it holds does not give ("How much wind and solar did CAISO or the Southwest Power Pool curtail in a year, in MWh, against the year before?").
+
+## a count with a price (the curtailment-hours answer refuses it, as before)
+
+Q: In how many hours of 2025 was CAISO curtailing solar while prices were negative?
+   pick: none (measure: price)
+research: not answered (measure: ["In how many clock hours of a year (or a month, or a year so far) was CAISO curtailing solar, wind or both, how many MWh did it curtail in those hours, and what share of the period's hours were they (above a threshold in MWh or MW if named)?", 'price'])
+   REFUSED: The warehouse cannot answer this as it is asked: it asks for price, which the nearest answer it holds does not give ("In how many clock hours of a year (or a month, or a year so far) was CAISO curtailing solar, wind or both, how many MWh did it curtail in those hours, and what share of the period's hours were they (above a threshold in MWh or MW if named)?").
+
+## the curtailment-hours answer's own question (it keeps it)
+
+Q: In how many hours of 2025 was CAISO curtailing solar, and how many MWh did it curtail in those hours?
+   pick: caiso_curtailment_hours
+research: caiso_curtailment_hours picked (its words: curtail, caiso, hours, how many hours)
+   ANSWERED by caiso_curtailment_hours
+   answers: In how many clock hours of 2025 (Pacific standard time) was CAISO curtailing solar, how many MWh did it curtail in those hours, and what share of the period's hours were they? (the year named)
+   sentence: CAISO curtailed solar in 4,082 clock hours of 2025 (Pacific standard time), 46.6% of its hours, and 3,482,323 MWh in those hours
+   why: CAISO's own curtailment record as the warehouse holds it (caiso_curtailment_intervals), 2025 (the year named): every five-minute interval CAISO's Production and curtailments workbook lists with a curtailment, in MW, each counted as MW x 5/60 MWh, summed into clock hours of Pacific standard time (UTC-8 all year, no daylight saving shift, so the period has 8,760 hours). An hour counts when its solar curtailment is above zero; CAISO lists only intervals with a curtailment, so an hour with no row had none. An hour counts however little was curtailed in it: 3,896 of the 4,082 hours held more than 1 MWh and 0 held 0.01 MWh or less. The count above zero depends on how small an amount the source lists, and CAISO's source changed on 1 January 2026 (its five-minute workbooks before, its daily report's hourly figures after). The MWh in the hours counted: every reason is counted together, local congestion 2,912,133 MWh and system oversupply 570,190 MWh; economic dispatch, self-schedule cuts and operator instructions are not told apart. Every Pacific day the period touches is held (the table's day rows). The largest hour was 9,382 MWh, the hour from 2025-03-18 15:00. Left out: where on the grid a curtailment was (CAISO publishes one figure for its whole system), what the energy was worth, and output that was never built or bid.
+   numbers: {"hours": 4082, "mwh": 3482322.874656, "share_hours_pct": 46.598174, "hours_in_period": 8760, "threshold_mwh": 0.0, "hours_any": 4082, "mwh_all": 3482322.874656, "share_mwh_pct": 100.0, "hours_over_1_mwh": 3896, "hours_at_most_001_mwh": 0, "local_mwh": 2912133.188199, "system_mwh": 570189.686405, "unspecified_mwh": 0.0, "top_hour_mwh": 9381.924584, "top_hour_pst": "2025-03-18 15:00"}
+   source: Source: CAISO, ERW table caiso_curtailment_intervals, read 2026-10-04.
+
+## the yearly answer's own question (it keeps it)
+
+Q: How much wind and solar did CAISO curtail in 2025, in MWh, against the year before?
+   pick: curtailment_year
+research: curtailment_year picked (its words: curtail, caiso, how much)
+   ANSWERED by curtailment_year
+   answers: How much solar and wind did CAISO curtail in 2025, in MWh, against 2024? (the year named)
+   sentence: In 2025, CAISO curtailed 3,765,628 MWh of solar and wind (solar 3,482 GWh, wind 283 GWh), up 10.0% from 3,423,377 MWh in 2024; the most in a month was 919,020 MWh, in 2025-03
+   why: The ERW's monthly curtailment table, built from CAISO's own daily records by the curtailment method: the twelve months of 2025 summed (the year named). A month is in that table only when every one of its days is held, so nothing is scaled up or filled.
+   numbers: {"mwh": 3765627.878, "months": 12, "mwh_year_before": 3423376.593, "solar_mwh": 3482322.883, "wind_mwh": 283304.995, "change_pct": 9.997477, "top_month": "2025-03", "top_month_mwh": 919019.539, "low_month": "2025-11", "low_month_mwh": 27190.414}
+   source: Source: CAISO; ERCOT; SPP, ERW table iso_curtailment_monthly, read 2026-09-29.
+
+## the rise answer's own question (it keeps it)
+
+Q: Where did curtailment of wind and solar rise fastest in the last two years, among the grids held?
+   pick: curtailment_rise_grids
+research: curtailment_rise_grids picked (its words: curtail, rise)
+   ANSWERED by curtailment_rise_grids
+   answers: Where did curtailment of wind and solar rise fastest in the last two years, among the grids held?
+   sentence: Of the grids held, curtailment of wind and solar rose fastest in CAISO: 5.63 million MWh in the twelve months to 2026-11, 64% more than the 3.44 million MWh two years before
+   why: Wind and solar output curtailed, added over 2025-12 to 2026-11 against 2023-12 to 2024-11: CAISO 3,435,093 MWh to 5,628,407 MWh (63.9%); SPP 15,623,140 MWh to 13,228,525 MWh (-15.3%). The warehouse holds monthly curtailment for these two grids only; ERCOT's is not among them. A rise in curtailed MWh says how much output was turned away, not why.
+   numbers: {"caiso_later_mwh": 5628407.299, "caiso_later_from": "2025-12", "caiso_later_to": "2026-11", "caiso_earlier_mwh": 3435092.969, "caiso_earlier_from": "2023-12", "caiso_earlier_to": "2024-11", "caiso_rise_mwh": 2193314.33, "caiso_rise_pct": 63.850217, "spp_later_mwh": 13228524.618, "spp_later_from": "2025-12", "spp_later_to": "2026-11", "spp_earlier_mwh": 15623139.756, "spp_earlier_from": "2023-12", "spp_earlier_to": "2024-11", "spp_rise_mwh": -2394615.138, "spp_rise_pct": -15.327362, "fastest_grid": "CAISO", "fastest_rise_pct": 63.850217}
+   source: Source: CAISO; SPP, ERW table iso_curtailment_monthly, read 2026-12-02.
+
+refusals: 28 questions; 0 answered by curtailment_hours_price_co2

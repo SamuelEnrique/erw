@@ -1,0 +1,14 @@
+01 ercot_merchant_storage: fits, 4 charts
+02 queue_withdrawals: fits, 4 charts
+03 generator_time_to_connect: fits, 3 charts
+04 curtailment_surplus: fits, 3 charts
+05 lng_exports: fits, 3 charts
+06 ev_fast_charging: fits, 3 charts
+07 rng_transport: fits, 2 charts
+08 geothermal_power: fits, 2 charts
+09 wood_pellets: fits, 2 charts
+10 uranium_fuel: fits, 2 charts
+11 datacenter_time_to_power: refused, 0 charts
+12 gas_beside_datacenters: refused, 0 charts
+13 large_load_waits: refused, 0 charts
+14 nuclear_restarts_uprates: refused, 0 charts

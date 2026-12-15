@@ -1,0 +1,24 @@
+commit=a83c9b8cb81152ccd2afbd217aebff60ea96be21
+docs/reviews/review-2026-12-11-thesis.md
+docs/state/c875/missing_year.md
+docs/state/c875/reports/dc_try6.md
+docs/state/c875/reports/dc_try6_verdict_a.md
+docs/state/c875/reports/dc_try6_verdict_b.md
+docs/state/c875/reports/dc_try7.md
+docs/state/c875/reports/nuc_try7.md
+docs/state/c875/reports/nuc_try7_verdict_a.md
+docs/state/c875/reports/nuc_try7_verdict_b.md
+docs/state/c875/reports/nuc_try8.md
+docs/state/c875/reports/nuc_try8_verdict_a.md
+docs/state/c875/reports/nuc_try8_verdict_b.md
+docs/state/c875/reports/nuc_try9.md
+docs/state/c875/reports/nuc_try9_verdict_a.md
+docs/state/c875/reports/nuc_try9_verdict_b.md
+docs/state/landing_request_window2.md
+docs/state/note_2026-12-11_window2_c875.md
+docs/state/progress_c875.md
+queue/done/875-day-11-december-window2-thesis-year-of-events.md
+queue/next/876-resume-chain-875.md
+To https://github.com/SamuelEnrique/erw.git
+   9c1cb27a8..a83c9b8cb  a83c9b8cb81152ccd2afbd217aebff60ea96be21 -> main
+push=0

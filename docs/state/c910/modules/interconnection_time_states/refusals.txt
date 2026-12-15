@@ -1,0 +1,77 @@
+[another place: a state with no project in the regions read] How long did projects in Virginia take from interconnection request to commercial operation?
+   pick: interconnection_time_states
+   REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: Berkeley Lab's file holds no completed project in Virginia in the regions this answer reads (CAISO, ERCOT, the Southwest Power Pool and Berkeley Lab's non-ISO West and Southeast); a state's projects in PJM, MISO, NYISO or ISO-NE are not read.
+[another place: a state under the floor] How long did projects in Arizona take from interconnection request to commercial operation?
+   pick: interconnection_time_states
+   REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: this answer gives a state's median only with at least 10 projects that reached operation in 2021 to 2025 in the regions it reads (CAISO, ERCOT, the Southwest Power Pool and Berkeley Lab's non-ISO West and Southeast); under that: Arizona 7.
+[another place: a county under the floor] How long did projects in Travis County, Texas take from interconnection request to operation?
+   pick: interconnection_time_states
+   REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: Travis County, Texas: 3 of the projects that reached operation in 2021 to 2025 in the regions read, under the 5 this answer asks before it gives a county's median.
+[another place: a city, not a county] How long did projects in Dallas, in the state of Texas, take from interconnection request to operation?
+   pick: interconnection_time_states
+   REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question names Dallas; this answer reads a state, or a county named with the word county and its state.
+[another place: a region] In which states of the Southeast did projects take longest from interconnection request to operation?
+   pick: interconnection_time_states
+   REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question names a region (southeast); this answer groups the projects by state or by county over all the regions it reads together, and the one-grid answer reads Berkeley Lab's non-ISO West or Southeast as a whole.
+[a held grid: New York] In which states did projects take longest from interconnection request to operation, New York included?
+   pick: none (held)
+   REFUSED: The warehouse cannot answer this honestly: it names NYISO, whose data the ERW holds only under a license it does not have (the publisher's terms ask for written permission, and none is recorded), so no figure of it is shown.
+[a held grid: New England] How long did projects in the state of Massachusetts take from interconnection request to operation?
+   pick: none (held)
+   REFUSED: The warehouse cannot answer this honestly: it names ISO-NE, whose data the ERW holds only under a license it does not have (the publisher's terms ask for written permission, and none is recorded), so no figure of it is shown.
+[a held grid: MISO] How long did projects in Minnesota take from interconnection request to commercial operation?
+   pick: none (held)
+   REFUSED: The warehouse cannot answer this honestly: it names MISO, whose data the ERW holds only under a license it does not have (the publisher's terms ask for written permission, and none is recorded), so no figure of it is shown.
+[PJM] In which PJM states did projects take longest from interconnection request to operation?
+   pick: none (none)
+   REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: PJM's prices and queues are not in the tables the ERW answers from.
+[a year not held] How long did projects in Kansas take from interconnection request to operation in 1990?
+   pick: interconnection_time_states
+   REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the file holds years of operation from 1999 to 2025, not 1990.
+[a year to come] In which states will projects take longest from interconnection request to operation in 2027?
+   pick: none (none)
+   REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the ERW answers from what was published, not forecasts.
+[two years] In which states did projects take longest from interconnection request to operation in 2020 and 2024?
+   pick: interconnection_time_states
+   REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question names more than one year; this answer reads one year of operation, or the five latest.
+[a span to now] In which states did projects take longest from interconnection request to operation since 2015?
+   pick: none (period)
+   REFUSED: The warehouse cannot answer this as it is asked: it names since 2015, and the nearest answer it holds covers its own span ("In which states, or in which counties of one state, did projects take longest or shortest from interconnection request to commercial operation, or how long did they take in one state or county named (their projects in CAISO, ERCOT, the Southwest Power Pool and the non-ISO West and Southeast; a fuel and a year of operation if named, else the five latest years)?").
+[a month] In which states did projects take longest from interconnection request to operation in March 2024?
+   pick: none (period)
+   REFUSED: The warehouse cannot answer this as it is asked: it names March, and the nearest answer it holds covers its own span ("In which states, or in which counties of one state, did projects take longest or shortest from interconnection request to commercial operation, or how long did they take in one state or county named (their projects in CAISO, ERCOT, the Southwest Power Pool and the non-ISO West and Southeast; a fuel and a year of operation if named, else the five latest years)?").
+[a neighbouring measure: the wait of a request made today] In which states do projects wait longest today from interconnection request to operation?
+   pick: interconnection_time_states
+   REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question asks about today; the table holds the projects that finished, to the end of 2025, and how long a request made today waits is not held (ask how long the projects that reached operation took).
+[a neighbouring measure: the longest single project] What was the longest any project in Florida took from interconnection request to operation?
+   pick: interconnection_time_states
+   REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question names one place and asks its longest or shortest; this answer gives a place's median and its rank, or ranks the places, not the longest or shortest a single project took.
+[a neighbouring measure: withdrawn MW] In which states did the most MW withdraw from the interconnection queue?
+   pick: queue_mw
+   REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question names no grid this answer reads (ERCOT, CAISO, the Southwest Power Pool, the West or the Southeast), or more than one.
+[a neighbouring measure: a count of projects] How many projects in Arizona reached operation after an interconnection request?
+   pick: none (none)
+   REFUSED: The warehouse holds no table that answers this question as it is asked.
+[a neighbouring measure: cost] In which states did interconnection cost the most per MW and take longest?
+   pick: none (none)
+   REFUSED: The warehouse holds no table that answers this question as it is asked.
+[a fuel not read] In which states did hydro projects take longest from interconnection request to operation?
+   pick: interconnection_time_states
+   REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question names hydro; this answer reads solar, wind, gas and battery projects, or all.
+[a count beyond ten] Which twenty states had the longest interconnection waits from request to operation?
+   pick: interconnection_time_states
+   REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question asks for twenty states; this answer ranks two to ten.
+[counties with no state] Which counties had the longest wait from interconnection request to operation?
+   pick: interconnection_time_states
+   REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: this answer reads the counties of one state at a time, and the question names no state.
+[a grid's name with no word of a state: stays with the one-grid answer] How long did projects take from interconnection request to commercial operation in Texas?
+   pick: interconnection_time
+   interconnection_time | python_all_matched True (4 of 5 numbers reprinted)
+      The 322 projects that reached commercial operation in 2021 to 2025 in ERCOT took a median 45.5 months (3.8 years) from interconnection request to operation; half took between 29.9 and 56.4 months
+[two grids' names: stays with the grid-against-grid answer] How long did solar projects take from interconnection request to operation in Texas against California?
+   pick: interconnection_time_grids
+   interconnection_time_grids | python_all_matched True (9 of 11 numbers reprinted)
+      Solar projects that reached commercial operation in 2021 to 2025 took a median 54.7 months in ERCOT (88 projects) and 95.5 months in CAISO (10 projects) from interconnection request to operation
+[the country: stays with the one-grid answer, which refuses it] How long did projects in the United States take from interconnection request to commercial operation?
+   pick: interconnection_time
+   REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question names no grid this answer reads (CAISO, ERCOT, the Southwest Power Pool, the West or the Southeast), or more than one.

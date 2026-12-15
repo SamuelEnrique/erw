@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="360" viewBox="0 0 720 360" font-family="Arial, sans-serif">
+<rect width="720" height="360" fill="#ffffff"/>
+<text x="70" y="24" font-size="15" fill="#111">MW of requests entering the interconnection queue in the year, United States, all technologies</text>
+<text x="70" y="42" font-size="12" fill="#555">MW</text>
+<line x1="70" y1="300.0" x2="700" y2="300.0" stroke="#999"/>
+<line x1="70" y1="50" x2="70" y2="300" stroke="#999"/>
+<text x="64" y="54.0" font-size="11" text-anchor="end" fill="#333">861,011</text>
+<text x="64" y="304.0" font-size="11" text-anchor="end" fill="#333">0.00</text>
+<text x="70" y="316" font-size="11" fill="#333">1997-01-01</text>
+<text x="700" y="316" font-size="11" text-anchor="end" fill="#333">2025-01-01</text>
+<path d="M70.0,297.5 L92.5,291.4 L115.0,268.6 L137.5,262.9 L160.0,251.5 L182.5,282.6 L205.0,282.2 L227.5,282.8 L250.0,273.8 L272.5,253.1 L295.0,220.4 L317.5,223.3 L340.0,268.4 L362.5,265.2 L385.0,263.6 L407.5,273.8 L430.0,275.4 L452.5,263.1 L475.0,256.8 L497.5,238.1 L520.0,229.1 L542.5,207.3 L565.0,194.2 L587.5,189.7 L610.0,132.2 L632.5,102.0 L655.0,50.0 L677.5,144.2 L700.0,140.3" fill="none" stroke="#1f5f8b" stroke-width="2"/>
+<text x="70" y="348" font-size="11" fill="#555">Source: ERW table interconnection_queue_summary, retrieved 2026-10-02; series erw:interconnection_queue_summary|queue:us:all|mw_entered</text>
+</svg>

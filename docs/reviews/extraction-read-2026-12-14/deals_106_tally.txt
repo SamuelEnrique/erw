@@ -1,0 +1,84 @@
+The 106 deals of the audit of 6 November 2026, read again in today's table (14 December 2026)
+rows: 106; present today: yes 106
+today's table: 590 rows, 660 evidence rows
+fields_version of the sampled rows: upgraded 106
+sampled rows extracted before 2026-11-06: 106 of 106 (latest extracted_at 2026-11-05T23:43:21Z)
+sampled rows with a stage: 2; with a flag: 3; with a status_history: 3
+
+class | 6 Nov | today | today, the 6 Nov reader's calls kept | stays | went | new | went: rows | new: rows
+Not a deal | 12 | 13 | 12 | 12 | 0 | 1 | - | D085
+A party wrong | 4 | 6 | 4 | 4 | 0 | 2 | - | D038 D039
+A party missed (incomplete) | 1 | 1 | 1 | 1 | 0 | 0 | - | -
+A party a description (unnamed) | 7 | 6 | 7 | 6 | 1 | 0 | D100 | -
+Kind wrong or no word for it | 11 | 9 | 8 | 4 | 7 | 5 | D020 D044 D059 D070 D085 D097 D100 | D001 D013 D024 D045 D080
+MW missed | 3 | 3 | 3 | 3 | 0 | 0 | - | -
+MW wrong | 0 | 0 | 0 | 0 | 0 | 0 | - | -
+MWh missed or wrong | 0 | 0 | 0 | 0 | 0 | 0 | - | -
+USD missed | 2 | 2 | 2 | 2 | 0 | 0 | - | -
+USD wrong (another sum) | 2 | 5 | 2 | 2 | 0 | 3 | - | D001 D045 D053
+Price missed | 0 | 0 | 0 | 0 | 0 | 0 | - | -
+Price wrong (not an energy price) | 1 | 1 | 1 | 1 | 0 | 0 | - | -
+Term missed or wrong | 1 | 1 | 1 | 1 | 0 | 0 | - | -
+Status missed | 14 | 15 | 14 | 14 | 0 | 1 | - | D001
+Status wrong or unsupported | 1 | 1 | 1 | 1 | 0 | 0 | - | -
+AI-power tag wrong | 6 | 6 | 6 | 6 | 0 | 0 | - | -
+Place missed | 17 | 16 | 16 | 16 | 1 | 0 | D002 | -
+Place wrong | 0 | 0 | 0 | 0 | 0 | 0 | - | -
+Confidence too high | 1 | 1 | 1 | 1 | 0 | 0 | - | -
+Confidence too low | 3 | 3 | 3 | 3 | 0 | 0 | - | -
+
+fault marks in all, the 6 Nov reader's calls kept: 82; rows clean on every field so: 48 of 106
+fault marks in all: 6 Nov 86, today 89
+rows with a fault of any class: 6 Nov 61, today 63
+rows clean on every field: 6 Nov 45 of 106, today 43 of 106; clean both times 39
+clean then, not today (6): D001 D013 D038 D039 D045 D053
+not clean then, clean today (4): D002 D020 D044 D097
+
+rows by fault marks today: 0 marks 43 rows, 1 marks 39 rows, 2 marks 22 rows, 3 marks 2 rows
+the rows with two or more marks today:
+  D001: 3 (Kind wrong or no word for it; USD wrong (another sum); Status missed)
+  D103: 3 (A party wrong; Status missed; Place missed)
+  D004: 2 (AI-power tag wrong; Confidence too low)
+  D021: 2 (Kind wrong or no word for it; Status missed)
+  D023: 2 (MW missed; Place missed)
+  D024: 2 (Kind wrong or no word for it; Place missed)
+  D026: 2 (A party missed (incomplete); Status missed)
+  D030: 2 (Kind wrong or no word for it; Status missed)
+  D031: 2 (USD missed; Place missed)
+  D036: 2 (Status missed; Place missed)
+  D037: 2 (AI-power tag wrong; Place missed)
+  D045: 2 (Kind wrong or no word for it; USD wrong (another sum))
+  D054: 2 (A party a description (unnamed); Confidence too high)
+  D055: 2 (Not a deal; Place missed)
+  D057: 2 (AI-power tag wrong; Place missed)
+  D058: 2 (Status missed; Place missed)
+  D066: 2 (Not a deal; MW missed)
+  D069: 2 (USD wrong (another sum); Status missed)
+  D077: 2 (Not a deal; Status wrong or unsupported)
+  D080: 2 (Kind wrong or no word for it; Confidence too low)
+  D088: 2 (A party a description (unnamed); Status missed)
+  D091: 2 (AI-power tag wrong; Place missed)
+  D092: 2 (A party wrong; Status missed)
+  D094: 2 (Not a deal; Price wrong (not an energy price))
+
+the whole table today: 590 rows; fields_version: upgraded 529, 2232 61; extracted on or after 2026-11-06: 61; latest extracted_at 2026-11-13T15:10:15Z
+
+rows whose grade differs on a field: 17
+of them, rows with a reader's call on the same stored value: 8 (D001 D013 D038 D039 D045 D053 D085 D100)
+  D001: kind_ok;usd;status
+  D002: place
+  D013: kind_ok
+  D020: kind_ok
+  D024: kind_ok
+  D038: party
+  D039: party
+  D044: kind_ok
+  D045: kind_ok;usd
+  D053: usd
+  D059: kind_ok
+  D070: kind_ok
+  D075: kind_ok
+  D080: kind_ok
+  D085: not_a_deal;party
+  D097: kind_ok
+  D100: party;kind_ok

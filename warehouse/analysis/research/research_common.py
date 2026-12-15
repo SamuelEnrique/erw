@@ -96,17 +96,31 @@ def may_read(table, reads):
     return False, f"{table} is not a public table ({lic})"
 
 
+# chain 910 (the editor's read of 14 December 2026, cards 1 and 4): the lines by which the hub histories' daily append says
+# it added rows after the table's own retrieval. The same two lines warehouse/metadata/build_coverage.py reads since chain
+# 840 (row FW31, its EXTENDED): without them a card said "read 2026-09-26" of a table whose rows ran to December.
+EXTENDED = (re.compile(r"Appended: (\d{4})(\d{2})(\d{2})T\d{6}Z \(UTC\) by warehouse/connectors/hub_history\.py"),
+            re.compile(r"newest (?:appended )?run (\d{4})(\d{2})(\d{2})T\d{6}Z \(UTC\) by warehouse/connectors/hub_history\.py"))
+
+
 def header_retrieved(table, in_dir=None):
-    """The day of the table's own "Retrieved:" line, as YYYY-MM-DD (its newest retrieval)."""
+    """The day the table was last read, as YYYY-MM-DD: its own "Retrieved:" line, or, where the header says a daily
+    append added rows after that retrieval, the later day (chain 910; build_coverage.last_run's rule)."""
     path = os.path.join(in_dir_of(in_dir), table + ".csv")
+    first, later = "", []
     with open(path, encoding="utf-8", errors="replace") as f:
         for line in f:
             if not line.startswith("#"):
                 break
-            m = re.search(r"Retrieved:\s*(\d{4})-?(\d{2})-?(\d{2})", line)
-            if m:
-                return f"{m.group(1)}-{m.group(2)}-{m.group(3)}"
-    return ""
+            if not first:
+                m = re.search(r"Retrieved:\s*(\d{4})-?(\d{2})-?(\d{2})", line)
+                if m:
+                    first = f"{m.group(1)}-{m.group(2)}-{m.group(3)}"
+            for rx in EXTENDED:
+                later += [f"{m.group(1)}-{m.group(2)}-{m.group(3)}" for m in rx.finditer(line)]
+    if not first:
+        return ""
+    return max([first] + later)
 
 
 def table_line(table, in_dir=None):

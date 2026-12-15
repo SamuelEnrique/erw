@@ -274,3 +274,7 @@ If a license or a fee applies, I would be glad to know its terms.
 Thank you,
 Samuel [surname]
 [email address]
+
+---
+
+A later draft, with the contact as NYISO's own page names it on 14 December 2026 and the counts of that day, is appended to `docs/reviews/nyiso-permission-email.md` ("Draft of 14 December 2026", chain 910). Nothing was sent. This letter stands as written on its date.
