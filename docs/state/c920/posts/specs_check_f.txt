@@ -1,0 +1,99 @@
+ok   bills: AK summer over winter: said -31.671481, figure -31.671481
+ok   bills: AL summer over winter: said 4.067336, figure 4.067336
+ok   bills: AR summer over winter: said 19.847926, figure 19.847926
+ok   bills: AZ summer over winter: said 108.299891, figure 108.299891
+ok   bills: CA summer over winter: said 20.364065, figure 20.364065
+ok   bills: CO summer over winter: said 29.603865, figure 29.603865
+ok   bills: CT summer over winter: said 6.037099, figure 6.037099
+ok   bills: DC summer over winter: said 9.720078, figure 9.720078
+ok   bills: DE summer over winter: said 7.061715, figure 7.061715
+ok   bills: FL summer over winter: said 45.407339, figure 45.407339
+ok   bills: GA summer over winter: said 20.730621, figure 20.730621
+ok   bills: HI summer over winter: said 0.645959, figure 0.645959
+ok   bills: IA summer over winter: said 31.542865, figure 31.542865
+ok   bills: ID summer over winter: said -5.944689, figure -5.944689
+ok   bills: IL summer over winter: said 40.282562, figure 40.282562
+ok   bills: IN summer over winter: said 14.842618, figure 14.842618
+ok   bills: KS summer over winter: said 37.033244, figure 37.033244
+ok   bills: KY summer over winter: said 0.083998, figure 0.083998
+ok   bills: LA summer over winter: said 38.499596, figure 38.499596
+ok   bills: MA summer over winter: said 15.313694, figure 15.313694
+ok   bills: MD summer over winter: said -5.890407, figure -5.890407
+ok   bills: ME summer over winter: said -11.689643, figure -11.689643
+ok   bills: MI summer over winter: said 36.133624, figure 36.133624
+ok   bills: MN summer over winter: said 17.758316, figure 17.758316
+ok   bills: MO summer over winter: said 45.401533, figure 45.401533
+ok   bills: MS summer over winter: said 17.717356, figure 17.717356
+ok   bills: MT summer over winter: said -16.461469, figure -16.461469
+ok   bills: NC summer over winter: said -1.052211, figure -1.052211
+ok   bills: ND summer over winter: said -23.325978, figure -23.325978
+ok   bills: NE summer over winter: said 20.406244, figure 20.406244
+ok   bills: NH summer over winter: said -5.847348, figure -5.847348
+ok   bills: NJ summer over winter: said 79.443309, figure 79.443309
+ok   bills: NM summer over winter: said 38.105473, figure 38.105473
+ok   bills: NV summer over winter: said 78.843561, figure 78.843561
+ok   bills: NY summer over winter: said 27.321831, figure 27.321831
+ok   bills: OH summer over winter: said 18.427862, figure 18.427862
+ok   bills: OK summer over winter: said 37.359927, figure 37.359927
+ok   bills: OR summer over winter: said -18.469527, figure -18.469527
+ok   bills: PA summer over winter: said 1.377606, figure 1.377606
+ok   bills: RI summer over winter: said 2.708623, figure 2.708623
+ok   bills: SC summer over winter: said 8.695806, figure 8.695806
+ok   bills: SD summer over winter: said -3.641487, figure -3.641487
+ok   bills: TN summer over winter: said 8.151816, figure 8.151816
+ok   bills: TX summer over winter: said 33.818517, figure 33.818517
+ok   bills: UT summer over winter: said 55.151262, figure 55.151262
+ok   bills: VA summer over winter: said -4.701555, figure -4.701555
+ok   bills: VT summer over winter: said -15.4434, figure -15.4434
+ok   bills: WA summer over winter: said -26.587175, figure -26.587175
+ok   bills: WI summer over winter: said 14.17255, figure 14.17255
+ok   bills: WV summer over winter: said -21.227549, figure -21.227549
+ok   bills: WY summer over winter: said -17.783851, figure -17.783851
+ok   bills: US summer over winter: said 19.944533, figure 19.944533
+ok   bills: states: said 50, figure 50
+ok   bills: summer peaks: said 35, figure 35
+ok   bills: winter peaks: said 14, figure 14
+ok   bills: other peaks: said 'ME', figure 'ME'
+ok   bills: winter states: said 'AK, ID, MD, MT, NC, ND, NH, OR, SD, VA, VT, WA, WV, WY', figure 'AK, ID, MD, MT, NC, ND, NH, OR, SD, VA, VT, WA, WV, WY'
+ok   bills: summer peaks with summer dearer: said 35, figure 35
+ok   bills: winter peaks with winter dearer: said 14, figure 14
+ok   bills: US July: said 202.101085, figure 202.101085
+ok   bills: US April: said 116.347014, figure 116.347014
+ok   bills: Ohio July: said 210.857363, figure 210.857363
+ok   bills: Montana's dearest month: said '2025-02', figure '2025-02'
+ok   gas: 2001: said 10.272193, figure 10.272193
+ok   gas: 2002: said 7.64677, figure 7.64677
+ok   gas: 2003: said 9.366444, figure 9.366444
+ok   gas: 2004: said 10.321071, figure 10.321071
+ok   gas: 2005: said 11.422966, figure 11.422966
+ok   gas: 2006: said 14.103866, figure 14.103866
+ok   gas: 2007: said 12.94089, figure 12.94089
+ok   gas: 2008: said 13.675554, figure 13.675554
+ok   gas: 2009: said 12.444939, figure 12.444939
+ok   gas: 2010: said 11.377868, figure 11.377868
+ok   gas: 2011: said 10.811716, figure 10.811716
+ok   gas: 2012: said 10.50055, figure 10.50055
+ok   gas: 2013: said 10.082941, figure 10.082941
+ok   gas: 2014: said 10.729285, figure 10.729285
+ok   gas: 2015: said 10.054754, figure 10.054754
+ok   gas: 2016: said 9.433776, figure 9.433776
+ok   gas: 2017: said 10.732525, figure 10.732525
+ok   gas: 2018: said 10.22967, figure 10.22967
+ok   gas: 2019: said 10.296569, figure 10.296569
+ok   gas: 2020: said 10.344876, figure 10.344876
+ok   gas: 2021: said 10.976173, figure 10.976173
+ok   gas: 2022: said 13.6745, figure 13.6745
+ok   gas: 2023: said 15.532272, figure 15.532272
+ok   gas: 2024: said 13.933035, figure 13.933035
+ok   gas: 2025: said 14.660759, figure 14.660759
+ok   gas: 2026: said 16.273838, figure 16.273838
+ok   gas: 2026's rank: said 1, figure 1
+ok   gas: next year: said '2023', figure '2023'
+ok   gas: +11%: said 11.0, figure 11.0
+ok   gas: months 2026 above 2025: said 7, figure 7
+ok   west: west_2026 hours: said 1054.25, figure 1054.25
+ok   west: west_2025 hours: said 618.75, figure 618.75
+ok   west: hubavg_2026 hours: said 173.5, figure 173.5
+ok   west: hubavg_2025 hours: said 209.75, figure 209.75
+ok   west: same days each year: said True, figure True
+ok   west: +70%: said 70, figure 70

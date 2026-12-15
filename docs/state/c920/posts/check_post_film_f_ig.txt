@@ -1,0 +1,106 @@
+PASS peak_map_ig.mp4  idle 1.0 s  final hold 1.5 s  empty 19%  front load 24%
+     empty is counted without the top 0% and the bottom 13% (the app's own controls); the whole frame is 26% empty
+     ####........
+     ###########.
+     ###########.
+     ###########.
+     ######......
+     ######....##
+     ######...###
+     .###########
+     ############
+     ############
+     ###########.
+     ###########.
+     ###########.
+     ###########.
+     ##########..
+     ...#########
+     ##.#########
+     ##.##...##..
+     ##########..
+PASS peak_run_ig.mp4  idle 1.0 s  final hold 1.5 s  empty 20%  front load 21%
+     empty is counted without the top 0% and the bottom 13% (the app's own controls); the whole frame is 25% empty
+     ####........
+     #########...
+     ###########.
+     ###########.
+     ##########..
+     #########...
+     #########...
+     .#..###.....
+     ###...##....
+     ####.####...
+     ##...####.##
+     ############
+     ############
+     ############
+     ############
+     ############
+     ############
+     ############
+     ###########.
+PASS gasprice_run_ig.mp4  idle 1.0 s  final hold 1.5 s  empty 25%  front load 16%
+     empty is counted without the top 0% and the bottom 13% (the app's own controls); the whole frame is 30% empty
+     ####........
+     ###########.
+     ###########.
+     #########...
+     ###########.
+     #########...
+     ............
+     .........###
+     ........####
+     ##.....#####
+     ....########
+     .###########
+     ############
+     ############
+     ############
+     ############
+     ############
+     ############
+     ##########.#
+PASS gasprice_bars_ig.mp4  idle 1.0 s  final hold 1.5 s  empty 16%  front load 2%
+     empty is counted without the top 0% and the bottom 13% (the app's own controls); the whole frame is 22% empty
+     ####........
+     ###########.
+     ##########..
+     ##########..
+     .######.....
+     .######..###
+     ############
+     .###.....###
+     ..###....###
+     ..##########
+     ############
+     ############
+     ############
+     ############
+     ############
+     ############
+     ############
+     ############
+     #########.##
+PASS west_run_ig.mp4  idle 1.0 s  final hold 1.5 s  empty 20%  front load 11%
+     empty is counted without the top 0% and the bottom 13% (the app's own controls); the whole frame is 25% empty
+     ####........
+     ###########.
+     ############
+     ########....
+     ############
+     #########...
+     ...........#
+     #####....###
+     ......######
+     ############
+     ##..########
+     ...#########
+     ############
+     ...#########
+     ############
+     ############
+     .###########
+     ############
+     ############
+5 films read, 5 pass, 0 fail

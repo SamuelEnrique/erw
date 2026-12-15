@@ -1,0 +1,33 @@
+# Chain 920, question q73: Did America's reactors make more or less electricity this year than last?
+# Rows read by docs/state/c920/answers/build_f.py from the ERW tables below (data machine's warehouse/output, read-only, 15 December 2026).
+# state_generation_mix_monthly: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261128T160737Z-github (2026-11-28T16:07:37Z); that run's own header of the table follows
+# state_generation_mix_monthly: Retrieved: 20261128T145958Z (UTC) by warehouse/derived/generation_mix.py
+# state_generation_mix_monthly: Source: erw:generation_mix ERW derived table, generation mix method (docs/methods/generation_mix.md), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/generation_mix.md
+table,entity,variable,ts_utc,value,role,label
+state_generation_mix_monthly,eia:US,net_generation_nuclear_mwh,2026-04-01T00:00:00Z,57373010.0,nuc26,2026-04
+state_generation_mix_monthly,eia:US,net_generation_nuclear_mwh,2025-05-01T00:00:00Z,62144786.0,nuc25,2025-05
+state_generation_mix_monthly,eia:US,net_generation_nuclear_mwh,2025-04-01T00:00:00Z,57892542.0,nuc25,2025-04
+state_generation_mix_monthly,eia:US,net_generation_nuclear_mwh,2026-08-01T00:00:00Z,70661112.0,nuc26,2026-08
+state_generation_mix_monthly,eia:US,net_generation_nuclear_mwh,2024-01-01T00:00:00Z,69079735.0,nuc24,2024-01
+state_generation_mix_monthly,eia:US,net_generation_nuclear_mwh,2024-06-01T00:00:00Z,68192147.0,nuc24,2024-06
+state_generation_mix_monthly,eia:US,net_generation_nuclear_mwh,2024-05-01T00:00:00Z,64972965.0,nuc24,2024-05
+state_generation_mix_monthly,eia:US,net_generation_nuclear_mwh,2025-03-01T00:00:00Z,62456669.0,nuc25,2025-03
+state_generation_mix_monthly,eia:US,net_generation_nuclear_mwh,2025-08-01T00:00:00Z,70705118.0,nuc25,2025-08
+state_generation_mix_monthly,eia:US,net_generation_nuclear_mwh,2024-09-01T00:00:00Z,62660468.0,nuc24,2024-09
+state_generation_mix_monthly,eia:US,net_generation_nuclear_mwh,2026-09-01T00:00:00Z,64719687.0,nuc26,2026-09
+state_generation_mix_monthly,eia:US,net_generation_nuclear_mwh,2024-07-01T00:00:00Z,69850752.0,nuc24,2024-07
+state_generation_mix_monthly,eia:US,net_generation_nuclear_mwh,2025-02-01T00:00:00Z,61828505.0,nuc25,2025-02
+state_generation_mix_monthly,eia:US,net_generation_nuclear_mwh,2024-08-01T00:00:00Z,69760288.0,nuc24,2024-08
+state_generation_mix_monthly,eia:US,net_generation_nuclear_mwh,2025-06-01T00:00:00Z,66222292.0,nuc25,2025-06
+state_generation_mix_monthly,eia:US,net_generation_nuclear_mwh,2026-06-01T00:00:00Z,68786110.0,nuc26,2026-06
+state_generation_mix_monthly,eia:US,net_generation_nuclear_mwh,2026-03-01T00:00:00Z,62124180.0,nuc26,2026-03
+state_generation_mix_monthly,eia:US,net_generation_nuclear_mwh,2024-03-01T00:00:00Z,63345769.0,nuc24,2024-03
+state_generation_mix_monthly,eia:US,net_generation_nuclear_mwh,2024-04-01T00:00:00Z,57541876.0,nuc24,2024-04
+state_generation_mix_monthly,eia:US,net_generation_nuclear_mwh,2026-07-01T00:00:00Z,71171673.0,nuc26,2026-07
+state_generation_mix_monthly,eia:US,net_generation_nuclear_mwh,2026-05-01T00:00:00Z,65135591.0,nuc26,2026-05
+state_generation_mix_monthly,eia:US,net_generation_nuclear_mwh,2024-02-01T00:00:00Z,64583812.0,nuc24,2024-02
+state_generation_mix_monthly,eia:US,net_generation_nuclear_mwh,2025-07-01T00:00:00Z,70784334.0,nuc25,2025-07
+state_generation_mix_monthly,eia:US,net_generation_nuclear_mwh,2026-01-01T00:00:00Z,73356381.0,nuc26,2026-01
+state_generation_mix_monthly,eia:US,net_generation_nuclear_mwh,2025-01-01T00:00:00Z,71945118.0,nuc25,2025-01
+state_generation_mix_monthly,eia:US,net_generation_nuclear_mwh,2025-09-01T00:00:00Z,65457803.0,nuc25,2025-09
+state_generation_mix_monthly,eia:US,net_generation_nuclear_mwh,2026-02-01T00:00:00Z,62422722.0,nuc26,2026-02
