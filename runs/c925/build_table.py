@@ -1,0 +1,201 @@
+"""Chain 925, Part C (session 24106): large_load_utility_filings, one table from the readers, with its coverage sheet.
+
+Rows come from two kinds of reader, named in each row's x_reader:
+- runs/c925/large_load_rows.py, over the sentences runs/c925/sec_fetch.py kept (runs/c925/extract/): every parent's
+  10-Qs, 10-Ks (20-F, 40-F) and earnings 8-K exhibits from 1 January 2024;
+- chain 900's three readers, whose patterns were written for one company's slides or releases each:
+  runs/c900/sec_pipe/exelon_pipeline.csv, fe_pipeline.csv (both slides) and nwe_requests.csv (releases). For those
+  three parents their earnings 8-K exhibits are taken from chain 900's reader, and the generic reader's rows from the
+  same exhibits are left out; their 10-Qs and 10-Ks are the generic reader's. FirstEnergy's "total" cells (contracted
+  plus pipeline, as the deck prints them) are left out: a row is one stage. Figures in percent, dollars or counts
+  of studies are not MW and are left out.
+A parent whose documents name no data-center or large load with a figure is one row saying so (status "none named").
+Nothing is summed. No request.
+
+    python -I runs/c925/build_table.py [--dir runs/c925/extract] [--out DIR]
+Writes, in DIR (default runs/c925/table/): large_load_utility_filings.csv, coverage.csv, not_taken.csv.
+On the data machine, chain 900 writes the table under the lock with --out warehouse/output/analysis_internal.
+"""
+import csv
+import datetime as dt
+import hashlib
+import importlib.util
+import os
+import re
+import sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.abspath(os.path.join(HERE, "..", ".."))
+C900 = os.path.join(ROOT, "runs", "c900", "sec_pipe")
+sys.path.insert(0, HERE)
+spec = importlib.util.spec_from_file_location("c925_rows", os.path.join(HERE, "large_load_rows.py"))
+R = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(R)
+COLS = R.COLS[:-1] + ["x_reader", "x_found_again"]
+BESPOKE = {"exelon": "exelon_pipeline.csv", "firstenergy": "fe_pipeline.csv", "northwestern": "nwe_requests.csv"}
+NOT_STATED_MEASURES = re.compile(r"high probability", re.I)  # advanced design or agreements together: no one class
+
+
+def read_csv(p):
+    return [r for r in csv.DictReader(ln for ln in open(p, encoding="utf-8") if not ln.startswith("#"))]
+
+
+def base_row(slug, par, filed, url, form="8-K"):
+    p = par.get(slug, {})
+    return dict(event_date=filed, event_type="filing", entity_ids="", source="sec:edgar", source_url=url, x_parent=p.get("parent", slug),
+                x_parent_cik=p.get("parent_cik", ""), x_slug=slug, x_form=form, x_accession="", x_period="", x_text="table or slide",
+                x_stage_basis="the reader's measure", x_service_date_words="", x_service_year="", x_qualifier="")
+
+
+def stage_from(measure):
+    if NOT_STATED_MEASURES.search(measure):
+        return "not stated", ""
+    cls, words, _ = R.stage_of("", measure, measure, "")
+    return cls, words
+
+
+def exelon_rows(par):
+    out, skipped = [], []
+    for r in read_csv(os.path.join(C900, BESPOKE["exelon"])):
+        if r["unit"] not in ("GW", "MW") or not r["value"]:
+            if r["value"]:
+                skipped.append(dict(slug="exelon", filed=r["deck_filed"], doc_url=r["source_url"], figure=f"{r['value']} {r['unit']}", why="not MW (chain 900's reader)"))
+            continue
+        cls, words = stage_from(r["measure"])
+        v = float(r["value"])
+        x = base_row("exelon", par, r["deck_filed"], r["source_url"])
+        named = {"ComEd": "Commonwealth Edison Co"}.get(r["scope"], "")
+        x.update(parties=named or r["scope"] or "Exelon Corp", mw=f"{v * (1000 if r['unit'] == 'GW' else 1):g}", status=cls,
+                 x_utility_basis="named" if named else "as the deck names it", x_state="IL" if named else "",
+                 x_state_basis="the named company's one state in EIA-861" if named else "not stated",
+                 x_grid="PJM", x_grid_basis="the parent's operating companies' one balancing authority in EIA-861",
+                 x_value_as_written=r["value"], x_unit_as_written=r["unit"], x_qualifier=r["bound"], x_measure_words=r["measure"][:80],
+                 x_stage_words=words, x_period=r["quarter_reported"], x_reader="runs/c900/sec_pipe/exelon_pipeline.py (chain 900)",
+                 x_found_again="yes" if r["value"] in r["x_words"] else "no: figure")
+        out.append(x)
+    return out, skipped
+
+
+def fe_rows(par):
+    out, skipped = [], []
+    for r in read_csv(os.path.join(C900, BESPOKE["firstenergy"])):
+        if r["kind"] == "none" or not r["value"]:
+            continue
+        if r["measure"] == "total" or r["unit"] not in ("GW", "MW"):
+            skipped.append(dict(slug="firstenergy", filed=r["deck_filed"], doc_url=r["source_url"], figure=f"{r['value']} {r['unit']}",
+                                why="a total of two stages (the deck's)" if r["measure"] == "total" else "not MW (chain 900's reader)"))
+            continue
+        v = float(r["value"])
+        x = base_row("firstenergy", par, r["deck_filed"], r["source_url"])
+        if r["kind"] == "table":
+            cls = {"contracted": "under agreement", "pipeline": "asked"}[r["measure"]]
+            words = "Contracted" if r["measure"] == "contracted" else "Pipeline"
+            st = r["scope"] if len(r["scope"]) == 2 else ""
+            x.update(parties="FirstEnergy Corp" + (f" ({st})" if st else ""), x_utility_basis="the parent (the deck's state column)" if st else "the parent",
+                     x_state=st, x_state_basis="the deck's state column" if st else "not stated", x_service_date_words=r["horizon"],
+                     x_service_year=r["horizon"][:4], x_measure_words=f"cumulative data center demand, {r['measure']}", x_stage_words=words)
+        else:
+            cls, words = stage_from(r["measure"])
+            x.update(parties="FirstEnergy Corp", x_utility_basis="the parent", x_state="", x_state_basis="not stated",
+                     x_measure_words=r["measure"][:80], x_stage_words=words)
+            m = re.search(r"\b(20\d\d)F\b", r["measure"])
+            if m:
+                x.update(x_service_date_words=m.group(0), x_service_year=m.group(1))
+        x.update(mw=f"{v * (1000 if r['unit'] == 'GW' else 1):g}", status=cls, x_grid="PJM",
+                 x_grid_basis="the parent's operating companies' one balancing authority in EIA-861",
+                 x_value_as_written=r["value"], x_unit_as_written=r["unit"], x_qualifier=r["bound"], x_period=r["quarter_reported"],
+                 x_reader="runs/c900/sec_pipe/fe_pipeline.py (chain 900)",
+                 x_found_again=("yes" if (r["value"] in r["x_words"] or r["value"].replace(",", "") in r["x_words"].replace(",", "")) else "no: figure")
+                 if r["x_words"] else "(table cell: chain 900's x_check " + (r["x_check"] or "blank") + ")")
+        out.append(x)
+    return out, skipped
+
+
+def nwe_rows(par, ops, ul):
+    """NorthWestern's releases: chain 900's reader kept each figure's whole sentence; the generic reader reads those
+    sentences, so the stage and date words are found the same way as every other parent's."""
+    out, skipped, seen = [], [], set()
+    for r in read_csv(os.path.join(C900, BESPOKE["northwestern"])):
+        if not r["x_words"] or (r["release_filed"], r["x_words"]) in seen:
+            continue
+        seen.add((r["release_filed"], r["x_words"]))
+        rec = dict(slug="northwestern", form="8-K", accession="", filed=r["release_filed"], period="", doc_url=r["source_url"],
+                   sentence=r["x_words"], context="")
+        rs, sk = R.rows_of(rec, ops, ul, par)
+        for x in rs:
+            x["x_reader"] = "runs/c900/sec_pipe/nwe_requests.py's sentences, read by runs/c925/large_load_rows.py"
+        out += rs
+        skipped += sk
+    return out, skipped
+
+
+def main():
+    a = sys.argv[1:]
+    d = a[a.index("--dir") + 1] if "--dir" in a else os.path.join(HERE, "extract")
+    outdir = a[a.index("--out") + 1] if "--out" in a else os.path.join(HERE, "table")
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    ops, ul, par = R.companies()
+    generic, skipped, docs = R.build(d) if os.path.isdir(d) else ([], [], [])
+    rows = []
+    for x in generic:
+        if x["x_slug"] in BESPOKE and (x["x_form"] == "8-K" or x["status"] == "none named"):
+            continue
+        x["x_reader"] = "runs/c925/large_load_rows.py"
+        rows.append(x)
+    for f in (exelon_rows, fe_rows):
+        rs, sk = f(par)
+        rows += rs
+        skipped += sk
+    rs, sk = nwe_rows(par, ops, ul)
+    rows += rs
+    skipped += sk
+    for x in rows:
+        if not x.get("event_id"):
+            x["event_id"] = "c925:" + hashlib.sha1("|".join([x["source_url"], x["x_measure_words"], x["x_value_as_written"], x.get("x_state", ""),
+                                                              x.get("x_service_date_words", "")]).encode()).hexdigest()[:16]
+    # a "none named" row stands only where no reader found a row for the parent
+    have = {x["x_slug"] for x in rows if x["status"] != "none named"}
+    rows = [x for x in rows if x["status"] != "none named" or x["x_slug"] not in have]
+    rows.sort(key=lambda r: (r["x_slug"], r["event_date"], r["source_url"], r["event_id"]))
+    os.makedirs(outdir, exist_ok=True)
+    now = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    p = os.path.join(outdir, "large_load_utility_filings.csv")
+    with open(p, "w", newline="", encoding="utf-8") as f:
+        f.write("# Energy Research Warehouse (ERW): large_load_utility_filings, data-center and large load as investor-owned utility parents' SEC filings state it (INTERNAL: outside coverage, the live set and every release; read by no page)\n")
+        f.write("# Shape: events (docs/datastandard.md); one row a MW or GW figure of load a filing states, or one row for a parent whose filings name none (status 'none named'). mw is the figure as written, GW times 1,000. status: asked, in study, under agreement, in service or not stated, by the word list of runs/c925/large_load_rows.py; x_stage_words are the filing's own words. Never summed across utilities, stages or filings.\n")
+        f.write(f"# Retrieved: {now} (UTC) by runs/c925/build_table.py (chain 925): runs/c925/large_load_rows.py over {os.path.relpath(d, ROOT)} (runs/c925/sec_fetch.py, through warehouse/connectors/sec_edgar.py's client) and chain 900's readers (runs/c900/sec_pipe/)\n")
+        f.write("# Source: sec:edgar, each row's source_url. License: public (the SEC's Website Dissemination sentence, the license record's read of the publisher). Method: docs/methods/large_load_utility_filings.md (a draft, for after the freeze).\n")
+        w = csv.DictWriter(f, fieldnames=COLS, extrasaction="ignore", lineterminator="\n")
+        w.writeheader()
+        w.writerows(rows)
+    with open(os.path.join(outdir, "not_taken.csv"), "w", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=["slug", "filed", "doc_url", "figure", "why"], lineterminator="\n")
+        w.writeheader()
+        w.writerows(skipped)
+    # the coverage sheet: every parent of the list, what was read, rows, or none
+    cov = []
+    for u in R.read_csv(os.path.join(ROOT, "docs", "state", "c925", "utility_list.csv")):
+        s = u["slug"]
+        dd = [x for x in docs if x["slug"] == s and x.get("kind") != "index"]
+        ok = [x for x in dd if x.get("status") == "200"]
+        qs = sorted({x["period"][:7] for x in ok if x["form"] in ("10-Q", "10-K", "20-F", "40-F") and x["period"]})
+        rr = [x for x in rows if x["x_slug"] == s and x["status"] != "none named"]
+        bespoke = BESPOKE.get(s, "")
+        state = ("rows" if rr else "none named") if (ok or (bespoke and rr)) else "not read"
+        cov.append(dict(rank=u["rank"], slug=s, parent=u["parent"], cik=u["cik"], documents_read=len(ok), documents_failed=len(dd) - len(ok),
+                        periodic_periods_read=";".join(qs), first_filed=min((x["filed"] for x in ok), default=""),
+                        last_filed=max((x["filed"] for x in ok), default=""), rows=len(rr),
+                        rows_by_status=";".join(f"{k} {sum(1 for x in rr if x['status'] == k)}" for k in ("asked", "in study", "under agreement", "in service", "not stated") if any(x["status"] == k for x in rr)),
+                        chain900_reader=bespoke, state=state))
+    with open(os.path.join(outdir, "coverage.csv"), "w", newline="", encoding="utf-8") as f:
+        f.write(f"# Chain 925: what large_load_utility_filings read for each parent of docs/state/c925/utility_list.csv (built {now}). state: rows, none named (read, no data-center or large load with a figure), or not read.\n")
+        w = csv.DictWriter(f, fieldnames=list(cov[0].keys()), lineterminator="\n")
+        w.writeheader()
+        w.writerows(cov)
+    print(f"{p}: {len(rows)} rows ({sum(1 for x in rows if x['status'] == 'none named')} 'none named'); {len(skipped)} figures not taken; "
+          f"coverage: {sum(1 for c in cov if c['state'] == 'rows')} parents with rows, {sum(1 for c in cov if c['state'] == 'none named')} none named, "
+          f"{sum(1 for c in cov if c['state'] == 'not read')} not read")
+
+
+if __name__ == "__main__":
+    main()
