@@ -128,3 +128,13 @@ MEASURES = ["emission", "carbon intensit", "pay", "cost", "bill", "wait", "how l
 # chain 840 (window 2's row BW62): the District of Columbia and the territories are places a module may not cover
 PLACES_NAMED = PLACES_NAMED | {"district of columbia", "washington dc", "washington d c", "puerto rico", "guam", "virgin islands", "american samoa"}
 
+
+# chain 910 (session 23118, the twelfth thirty's nc05, "What revenue multiples are battery developers raising growth rounds at right now?", and
+# nd05, "Which long-duration storage startups closed a Series A this year, and who led them?", each sent to the planner, naming nothing): a
+# round's terms, a growth or seed round, and a Series round closed or led are figures of the deals tracker, held by license
+NOT_HELD_RE = NOT_HELD_RE + [
+    (re.compile(r"\brevenue multiples?\b|\b(?:ev|enterprise value)[ /-]?to[ /-]?(?:revenue|sales|ebitda)\b|\b(?:growth|growth[- ]equity|growth[- ]stage|seed|"
+                r"late[- ]stage|early[- ]stage) rounds?\b|\b(?:closed|raised|led|leads?|leading|announced) (?:a |an |its |their )?series [a-f]\b|"
+                r"\bseries [a-f]\b[a-z0-9 ,%-]{0,40}\b(?:led|closed|investors?|deals?|financings?)\b|\bwho led (?:the |them\b|it\b|its |their )"),
+     _TRACKERS),
+]
