@@ -123,6 +123,22 @@ def fields(schema, depth=0):
     return out
 
 
+def _shown(rows):
+    """The first six values, the last thirteen, and between them the same month of each earlier year (a Fact's year-on-year
+    comparisons; RNG try 2's reader a could not check August 2021 and August 2025 in the elided part). Gaps marked '...'."""
+    head, tail = rows[:6], rows[-13:]
+    month = str(rows[-1][0])[5:7]
+    mid = [x for x in rows[6:-13] if str(x[0])[5:7] == month and str(x[0])[8:10] == "01"]
+    out, prev = [], None
+    for i, x in enumerate(head + mid + tail):
+        j = rows.index(x)
+        if prev is not None and j != prev + 1:
+            out.append(["...", "..."])
+        out.append(x)
+        prev = j
+    return out
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--niche", required=True)
@@ -198,7 +214,7 @@ def main():
         for n, sid in ids:
             s = rn.sr.pull(cat[sid], rn.sr.Count(None), rn.TABLE_DIR, lambda *x, **y: None)
             rows = [[p, rn.plain_num(v)] for p, v in s["points"]]
-            shown = rows if len(rows) <= 30 else rows[:6] + [["...", "..."]] + rows[-12:]
+            shown = rows if len(rows) <= 30 else _shown(rows)
             out.append(f"Trend {n}:")
             out.append(f"Chart: {rn.clean(s['title'])} ({rn.clean(s['unit'])}), {len(rows)} values, {rows[0][0][:10]} to {rows[-1][0][:10]}; series id {sid}")
             out.append(rn.series_line(s))
