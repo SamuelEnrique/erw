@@ -246,3 +246,18 @@ Pages that refused: FHWA's own pages (highways.dot.gov) answered 403 or timed ou
 | California Bioenergy: private, its Brookfield partnership (up to USD 500 million, December 2022), CalBioGas Hilmar with Chevron, MBL Bioenergy with UGI, South Dakota Biogas interest (August 2026) | calbioenergy.com documents | Capital, companies | no status or rounds pass |
 | Kinder Morgan's 6.9 Bcf a year of RNG capacity; Republic Services' RNG joint venture interest; Ameresco's 10 RNG plants | sec.gov 10-Q and 10-K | companies | no events store |
 | EPA's D3 price shown only as a chart on its RIN Trades page: no figure a writer can quote, and no ERW table holds it | https://www.epa.gov/fuels-registration-reporting-and-compliance-help/rin-trades-and-price-information | not used | a warehouse gap (gaps.md, warehouse gaps) |
+
+## 05 Geothermal power in the US, try 3 (no events store; Way 2, read 15 December 2026)
+
+| Fact | Page | Used in | Why the store lacked it |
+|---|---|---|---|
+| Fervo's listing (14 May 2026; 80,500,000 shares at USD 27.00; Nasdaq: FRVO), its Series E of 10 December 2025, the Google agreement of 1 September 2026, Cape Station's commercial operation of 30 September 2026 and its third-quarter figures | sec.gov Fervo 424B4, 8-Ks and exhibits; fervoenergy.com | Capital, companies, timeline, risks | no events store |
+| Ormat's offering of 8 December 2026 and its convertible notes of March 2026; its EGS pilots and acreage | sec.gov Ormat 8-Ks and exhibits | Capital, companies, open questions | no events store |
+| Calpine taken over by Constellation (7 January 2026); BHE Renewables' and NV Energy's parents; Atlantica's owners | sec.gov; bherenewables.com; atlantica.com | companies, Capital | no status pass in the store |
+| Zanskar's Series C (21 January 2026), its USD 40 million facility (16 April 2026) and its 100 MW agreement with NV Energy (8 May 2026); Quaise's Series B and Google agreement; XGS's agreements; Rodatherm's Series A | the companies' own pages | Capital, companies, timeline | no rounds pass |
+| DOE's USD 99 million for 21 projects (21 September 2026) and its list of leads; the University of Utah's two selections; ARPA-E's SUPERHOT selections (12 November 2026) | energy.gov; attheu.utah.edu; arpa-e.energy.gov | Capital, timeline, scope | no events store |
+| EIA's Electric Power Monthly of 24 November 2026: generation January to September 2026, capacity and the capacity factor of September 2026 | eia.gov/electricity/monthly table grapher | trend Facts and titles (C35) | the ERW tables end in 2025 |
+| BLM's categorical exclusion for geothermal exploration (28 April 2026); IRS section 45 factors for 2026 | federalregister.gov | Policy | none of the 40 policy candidates names geothermal |
+| Sage Geosystems' ARPA-E selection (3 December 2026): its own page links only to Business Wire, which refuses requests; an aggregator's copy was dropped | sagegeosystems.com | companies, timeline | no primary page with the detail |
+
+One slip of the writer, recorded: atlantica.com asks for 10 seconds between requests, and two of its pages were fetched back to back once.
