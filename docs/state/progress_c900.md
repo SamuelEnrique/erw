@@ -152,16 +152,16 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 - 07:25 Window 910's notes (`21572e70d`): its full list was stopped for low memory at 07:23 and not restarted. My Research test run of landing I (07:15 to 07:19, 731 tests) may have overlapped it; at 07:25 6.4 GB were free, the data machine's run the largest python (about 300 MB). From here a landing's tests run only once each, not while window 910's list is known to run. Its notes copied to landing J (`9e3d5e7e1`).
 - 07:32 The data machine's run is in its forecast step (`dm_predict`, `warehouse/predict/run.py`, started 06:52:40; about 3 hours on 13 December), so its commit and push come after about 10:00. Landing J holds window 910's notes to `ff7d0c63a` (`84b97f68a`).
 - 07:33 `runs/c900/sec_pipe/write_internal.sh` written: the Exelon, FirstEnergy and NorthWestern tables to `warehouse/output/analysis_internal/` (exelon_large_load_pipeline, firstenergy_data_center_pipeline, northwestern_data_center_requests; internal, beside oncor_lci_queue and pge_data_center_pipeline), only through the data lock after the data machine's run. Dry run to a temporary folder: all three exit 0.
+- 08:00 **Landing I landed:** merge `a525e5422` (run 49487435751, checks passed 07:56), Vercel success 07:59; after snapshot c900-after-land13, compare with c900-before-land13: 29 pages, 0 differences (expected). Rows C910-42 and C910-43 marked landed on landing J (erw-land3, `task/c900-land-14`, saved `wip/c900-land14`), which holds window 910's notes to `aed24a487` and no new row yet.
 
-## To finish (15 December, 07:21 UTC, if this window stops)
+## To finish (15 December, 08:00 UTC, if this window stops)
 
-Done: landings A (`b35346485`), B (`d4daecf48`), C (`0c0a2aa62`), D (`d4a2956fb`), E (`51ca0892b`), F (`64d821eff`), G (`09b953623`) and H (`14b58e9c8`),
+Done: landings A (`b35346485`), B (`d4daecf48`), C (`0c0a2aa62`), D (`d4a2956fb`), E (`51ca0892b`), F (`64d821eff`), G (`09b953623`), H (`14b58e9c8`) and I (`a525e5422`),
 each 0 differences on the 29 live pages; AVERT's two tables archived. Left, in this order:
 
-1. **Landing I**, `task/c900-land-13` at `482f5a086` (in `erw-c900c`, saved `wip/c900-land13`), pushed 07:22: rows C910-42 and C910-43 and window 910's notes
-   to `b7ee8c3b2`, tests passed (731). Merge origin/main and these notes, `scv_freeze.py check`, `freeze.py status`, the em dash
-   count and before snapshot done. Watch with `bash runs/c900/watch_land.sh 482f5a086ddca587877f4ab10e3350cf5a427465 task/c900-land-13`;
-   after snapshot `c900-after-land13`, compare, then mark C910-42 and C910-43 on the next landing branch.
+1. **Landing J**, `task/c900-land-14` in `erw-land3` (saved `wip/c900-land14`), cut from I's head: the marks of C910-42 and C910-43,
+   window 910's notes to `aed24a487`. Push it when window 910 writes its next row (C910-44), or with these notes alone: merge
+   origin/main and `wip/c900-notes2`, the checks as before, before snapshot `c900-before-land14`, push, watch, after, compare.
 2. **The data machine's daily run**, started by hand at 03:28 (`Start-ScheduledTask -TaskName 'ERW data machine daily'`; log
    `runs/data_machine_daily.out`, step rows in Supabase `erw_health`, workflow `local:SU-4QC3QR3`). At 06:10 it was at EIA-930's region
    rebuild; its forecast step began at 06:52:40 (about 3 hours on 13 December). It works in the main checkout: do not pull or change that checkout
