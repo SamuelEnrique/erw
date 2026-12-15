@@ -340,3 +340,18 @@ PY = PY + '''if "vs_da" in d.columns:      # session 23160: each clock hour's re
     print("paired_intervals=%d" % len(q))
     print("rt_less_da_mean_usd=%.6f" % (p["mean"] - p["da"]).mean())
 '''
+
+
+# chain 910 (session 23161, found while mending qe02): the engine's words drop "$", so this answer's AVOID words "above $", "over $", "more than
+# $", "below $" and "under $" never meet a question, and "how often was SP15's real-time price above $100?" was given the means and the
+# intervals below zero. A price level in dollars is refused here by name, whatever the question's other words; the day-ahead hub answer
+# (hub_price_year) counts a day-ahead hub's hours past a level
+LEVEL_161 = re.compile(r"(?:\$|\busd\s*)\s*-?\d|\b\d[\d,.]*\s*(?:dollars?|usd)\b", re.IGNORECASE)
+_compute_161 = compute
+
+
+def compute(in_dir=None, question=None):      # noqa: F811
+    if LEVEL_161.search(question or "") and not VS_DA_160.search(question or ""):
+        raise NoData("the question names a price level in dollars; this answer counts a CAISO hub's real-time intervals below zero and gives its "
+                     "mean, and no count of real-time intervals past another level")
+    return _compute_161(in_dir, question)
