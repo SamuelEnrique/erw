@@ -179,18 +179,27 @@ def main():
     last = min(pr.index.max(), cr.index.max())
     mm = int(last[5:7])
     rows = []
-    for y in ("2025", "2026"):
+    # every year the table holds whole for these months (round Y4: is 2026 the dearest?), 2025 and 2026 first as before
+    yrs = [str(y) for y in range(int(pr.index.min()[:4]), 2027) if all(f"{y}-{m:02d}-01T00:00:00Z" in pr.index and f"{y}-{m:02d}-01T00:00:00Z" in cr.index for m in range(1, mm + 1))]
+    for y in ["2025", "2026"] + [x for x in yrs if x not in ("2025", "2026")]:
         for m in range(1, mm + 1):
             t = f"{y}-{m:02d}-01T00:00:00Z"
             rows.append(row("eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly", "NUS", "price_residential x consumption_residential (USD thousand)", t, pr[t] * cr[t], f"usd{y[2:]}", t[:7]))
             rows.append(row("eia_gas_consumption_state_monthly", "eia_gas_consumption:VRS:NUS", "consumption_residential", t, cr[t], f"mmcf{y[2:]}", t[:7]))
     spec = [["sum", "usd26", "usd26"], ["sum", "mmcf26", "mmcf26"], ["sum", "usd25", "usd25"], ["sum", "mmcf25", "mmcf25"],
             ["ratio", "price26_usd_mcf", "usd26", "mmcf26"], ["ratio", "price25_usd_mcf", "usd25", "mmcf25"], ["pct", "price_pct", "price26_usd_mcf", "price25_usd_mcf"]]
+    for y in yrs:
+        if y not in ("2025", "2026"):
+            spec += [["sum", f"usd{y[2:]}", f"usd{y[2:]}"], ["sum", f"mmcf{y[2:]}", f"mmcf{y[2:]}"], ["ratio", f"price{y[2:]}_usd_mcf", f"usd{y[2:]}", f"mmcf{y[2:]}"]]
     f = answer("q68", "What did a home pay for natural gas this year against last?", "", spec, rows, ["eia_gas_prices_state_monthly", "eia_gas_consumption_state_monthly"],
                f"The US residential price of natural gas, USD per thousand cubic feet, January to {B.MONTHS[mm - 1] if hasattr(B, 'MONTHS') else mm} of each year, weighted by what homes burned each month. The price includes delivery. Dollars of each year.")
     A["q68"]["figures"]["last_month"] = last[:7]
+    py = {y: f[f"price{y[2:]}_usd_mcf"] for y in yrs}
+    ry = sorted(py, key=lambda y: -py[y])
+    A["q68"]["figures"].update({"first_year": yrs[0], "n_years": len(yrs), "rank_2026": ry.index("2026") + 1, "second_year": ry[1], "second_usd_mcf": py[ry[1]],
+                                "months_2026_above_2025": int(sum(1 for m in range(1, mm + 1) if pr[f"2026-{m:02d}-01T00:00:00Z"] > pr[f"2025-{m:02d}-01T00:00:00Z"]))})
     A["q68"]["sentence"] = (f"USD {f['price26_usd_mcf']:.2f} per thousand cubic feet from January to {pd.Timestamp(last):%B} 2026, against USD {f['price25_usd_mcf']:.2f} in the same months of 2025 ({f['price_pct']:+.1f}%), "
-                            f"weighted by what homes burned.")
+                            f"weighted by what homes burned; the highest of the {len(yrs)} years from {yrs[0]} (next {ry[1]}, USD {py[ry[1]]:.2f}), in dollars of each year.")
 
     rows = []
     for t in sorted(cr.index):
@@ -208,8 +217,13 @@ def main():
     ok25 = [x for x in STATES if x in P.columns and all(t in P.index and pd.notna(P.loc[t, x]) and pd.notna(S.loc[t, x]) and pd.notna(C.loc[t, x]) for t in m25)]
     for s in ok25 + ["US"]:
         for t in m25:
-            rows.append(row("eia_retail_electricity_prices x eia_retail_sales_monthly", s, "bill (USD a home: price x sales / customers)", t, P.loc[t, s] * S.loc[t, s] / C.loc[t, s], f"{s}_bill", t[:7]))
-        spec += [["argmax", f"{s}_peak_month", f"{s}_bill"], ["max", f"{s}_peak_usd", f"{s}_bill"], ["argmin", f"{s}_low_month", f"{s}_bill"], ["min", f"{s}_low_usd", f"{s}_bill"]]
+            b = P.loc[t, s] * S.loc[t, s] / C.loc[t, s]
+            rows.append(row("eia_retail_electricity_prices x eia_retail_sales_monthly", s, "bill (USD a home: price x sales / customers)", t, b, f"{s}_bill", t[:7]))
+            sea = "sum" if t[5:7] in ("06", "07", "08", "09") else "win" if t[5:7] in ("01", "02", "12") else None
+            if sea:   # the same bill again, by season, for the map's measure (round Y4)
+                rows.append(row("eia_retail_electricity_prices x eia_retail_sales_monthly", s, "bill (USD a home: price x sales / customers)", t, b, f"{s}_{sea}", t[:7]))
+        spec += [["argmax", f"{s}_peak_month", f"{s}_bill"], ["max", f"{s}_peak_usd", f"{s}_bill"], ["argmin", f"{s}_low_month", f"{s}_bill"], ["min", f"{s}_low_usd", f"{s}_bill"],
+                 ["max", f"{s}_summer_max_usd", f"{s}_sum"], ["max", f"{s}_winter_max_usd", f"{s}_win"], ["pct", f"{s}_summer_over_winter_pct", f"{s}_summer_max_usd", f"{s}_winter_max_usd"]]
     f = answer("q70", "In which month of the year does a household's electricity bill peak, and is that the same in the North and the South?", "", spec, rows,
                ["eia_retail_electricity_prices", "eia_retail_sales_monthly"],
                "2025, the last whole year: each month's average home bill, EIA's price times the electricity homes bought, over the household accounts (as in q48). A month's sales follow meter readings, which lag the weather by up to a month.")

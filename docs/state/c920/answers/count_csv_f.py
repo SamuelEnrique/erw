@@ -103,6 +103,9 @@ def main():
     put("q70", "n_summer_peak", sum(1 for s in st50 if pk[s] in ("06", "07", "08", "09")))
     put("q70", "n_other_peak", sum(1 for s in st50 if pk[s] not in ("12", "01", "02", "06", "07", "08", "09")))
     put("q70", "n_states", len(st50))
+    for s_ in bills:
+        sm = max(v for m, v in bills[s_].items() if m[5:7] in ("06", "07", "08", "09")); wm = max(v for m, v in bills[s_].items() if m[5:7] in ("12", "01", "02"))
+        put("q70", f"{s_}_summer_over_winter_pct", (sm / wm - 1) * 100)
     put("q70", "OH_peak_usd", max(bills["OH"].values())); put("q70", "OH_low_usd", min(bills["OH"].values()))
 
     # q68, q69: gas for homes
@@ -112,6 +115,13 @@ def main():
     for y in ("2025", "2026"):
         ms = [f"{y}-{m:02d}" for m in range(1, mm + 1)]
         put("q68", f"price{y[2:]}_usd_mcf", sum(gp[m] * gc[m] for m in ms) / sum(gc[m] for m in ms))
+    for y in range(2001, 2027):
+        ms = [f"{y}-{m:02d}" for m in range(1, mm + 1)]
+        if all(m in gp and m in gc for m in ms):
+            put("q68", f"price{str(y)[2:]}_usd_mcf", sum(gp[m] * gc[m] for m in ms) / sum(gc[m] for m in ms))
+    pys = {k: v for k, v in R2["q68"].items() if k.startswith("price") and k.endswith("_usd_mcf")}
+    put("q68", "rank_2026", sorted(pys.values(), reverse=True).index(pys["price26_usd_mcf"]) + 1); put("q68", "n_years", len(pys))
+    put("q68", "months_2026_above_2025", sum(1 for m in range(1, mm + 1) if gp[f"2026-{m:02d}"] > gp[f"2025-{m:02d}"]))
     put("q69", "jan26", gc["2026-01"]); put("q69", "jul26", gc["2026-07"])
 
     # q71, q72, q73: the national mix

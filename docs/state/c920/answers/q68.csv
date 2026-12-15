@@ -35,3 +35,339 @@ eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_resid
 eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2026-06-01T00:00:00Z,126292.0,mmcf26,2026-06
 eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2026-07-01T00:00:00Z,2930607.1,usd26,2026-07
 eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2026-07-01T00:00:00Z,110798.0,mmcf26,2026-07
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2001-01-01T00:00:00Z,9883971.239999998,usd01,2001-01
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2001-01-01T00:00:00Z,976677.0,mmcf01,2001-01
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2001-02-01T00:00:00Z,8007745.32,usd01,2001-02
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2001-02-01T00:00:00Z,780482.0,mmcf01,2001-02
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2001-03-01T00:00:00Z,6716557.399999999,usd01,2001-03
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2001-03-01T00:00:00Z,681884.0,mmcf01,2001-03
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2001-04-01T00:00:00Z,4071396.48,usd01,2001-04
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2001-04-01T00:00:00Z,400728.0,mmcf01,2001-04
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2001-05-01T00:00:00Z,2331902.7800000003,usd01,2001-05
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2001-05-01T00:00:00Z,209327.0,mmcf01,2001-05
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2001-06-01T00:00:00Z,1700372.46,usd01,2001-06
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2001-06-01T00:00:00Z,146837.0,mmcf01,2001-06
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2001-07-01T00:00:00Z,1388777.9400000002,usd01,2001-07
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2001-07-01T00:00:00Z,123777.0,mmcf01,2001-07
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2002-01-01T00:00:00Z,6016375.26,usd02,2002-01
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2002-01-01T00:00:00Z,815227.0,mmcf02,2002-01
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2002-02-01T00:00:00Z,5153999.49,usd02,2002-02
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2002-02-01T00:00:00Z,712863.0,mmcf02,2002-02
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2002-03-01T00:00:00Z,4689053.0,usd02,2002-03
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2002-03-01T00:00:00Z,660430.0,mmcf02,2002-03
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2002-04-01T00:00:00Z,3180401.36,usd02,2002-04
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2002-04-01T00:00:00Z,415196.0,mmcf02,2002-04
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2002-05-01T00:00:00Z,2178408.82,usd02,2002-05
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2002-05-01T00:00:00Z,255083.0,mmcf02,2002-05
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2002-06-01T00:00:00Z,1532541.34,usd02,2002-06
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2002-06-01T00:00:00Z,159973.0,mmcf02,2002-06
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2002-07-01T00:00:00Z,1289420.1500000001,usd02,2002-07
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2002-07-01T00:00:00Z,125065.0,mmcf02,2002-07
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2003-01-01T00:00:00Z,7738075.5,usd03,2003-01
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2003-01-01T00:00:00Z,945975.0,mmcf03,2003-01
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2003-02-01T00:00:00Z,7586762.04,usd03,2003-02
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2003-02-01T00:00:00Z,884238.0,mmcf03,2003-02
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2003-03-01T00:00:00Z,6590666.14,usd03,2003-03
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2003-03-01T00:00:00Z,674582.0,mmcf03,2003-03
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2003-04-01T00:00:00Z,4219559.1,usd03,2003-04
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2003-04-01T00:00:00Z,414495.0,mmcf03,2003-04
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2003-05-01T00:00:00Z,2672607.4699999997,usd03,2003-05
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2003-05-01T00:00:00Z,247693.0,mmcf03,2003-05
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2003-06-01T00:00:00Z,1902044.32,usd03,2003-06
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2003-06-01T00:00:00Z,157454.0,mmcf03,2003-06
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2003-07-01T00:00:00Z,1614456.0,usd03,2003-07
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2003-07-01T00:00:00Z,126624.0,mmcf03,2003-07
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2004-01-01T00:00:00Z,9349856.100000001,usd04,2004-01
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2004-01-01T00:00:00Z,962910.0,mmcf04,2004-01
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2004-02-01T00:00:00Z,8445882.5,usd04,2004-02
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2004-02-01T00:00:00Z,857450.0,mmcf04,2004-02
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2004-03-01T00:00:00Z,5932022.84,usd04,2004-03
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2004-03-01T00:00:00Z,591428.0,mmcf04,2004-03
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2004-04-01T00:00:00Z,4001426.6799999997,usd04,2004-04
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2004-04-01T00:00:00Z,379642.0,mmcf04,2004-04
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2004-05-01T00:00:00Z,2484691.35,usd04,2004-05
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2004-05-01T00:00:00Z,213645.0,mmcf04,2004-05
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2004-06-01T00:00:00Z,1895095.8,usd04,2004-06
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2004-06-01T00:00:00Z,144885.0,mmcf04,2004-06
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2004-07-01T00:00:00Z,1690902.2799999998,usd04,2004-07
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2004-07-01T00:00:00Z,124882.0,mmcf04,2004-07
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2005-01-01T00:00:00Z,9726560.5,usd05,2005-01
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2005-01-01T00:00:00Z,892345.0,mmcf05,2005-01
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2005-02-01T00:00:00Z,8251699.619999999,usd05,2005-02
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2005-02-01T00:00:00Z,759126.0,mmcf05,2005-02
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2005-03-01T00:00:00Z,7349725.96,usd05,2005-03
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2005-03-01T00:00:00Z,678019.0,mmcf05,2005-03
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2005-04-01T00:00:00Z,4563856.44,usd05,2005-04
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2005-04-01T00:00:00Z,384163.0,mmcf05,2005-04
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2005-05-01T00:00:00Z,3153468.5,usd05,2005-05
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2005-05-01T00:00:00Z,247525.0,mmcf05,2005-05
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2005-06-01T00:00:00Z,2096355.7999999998,usd05,2005-06
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2005-06-01T00:00:00Z,152020.0,mmcf05,2005-06
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2005-07-01T00:00:00Z,1817110.52,usd05,2005-07
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2005-07-01T00:00:00Z,122282.0,mmcf05,2005-07
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2006-01-01T00:00:00Z,10648374.16,usd06,2006-01
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2006-01-01T00:00:00Z,713698.0,mmcf06,2006-01
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2006-02-01T00:00:00Z,9817874.4,usd06,2006-02
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2006-02-01T00:00:00Z,702280.0,mmcf06,2006-02
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2006-03-01T00:00:00Z,8243432.25,usd06,2006-03
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2006-03-01T00:00:00Z,625925.0,mmcf06,2006-03
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2006-04-01T00:00:00Z,4717431.92,usd06,2006-04
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2006-04-01T00:00:00Z,355496.0,mmcf06,2006-04
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2006-05-01T00:00:00Z,2932607.92,usd06,2006-05
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2006-05-01T00:00:00Z,203512.0,mmcf06,2006-05
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2006-06-01T00:00:00Z,2127235.99,usd06,2006-06
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2006-06-01T00:00:00Z,141157.0,mmcf06,2006-06
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2006-07-01T00:00:00Z,1817011.9200000002,usd06,2006-07
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2006-07-01T00:00:00Z,115586.0,mmcf06,2006-07
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2007-01-01T00:00:00Z,9773422.75,usd07,2007-01
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2007-01-01T00:00:00Z,803075.0,mmcf07,2007-01
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2007-02-01T00:00:00Z,10910461.930000002,usd07,2007-02
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2007-02-01T00:00:00Z,899461.0,mmcf07,2007-02
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2007-03-01T00:00:00Z,7897762.11,usd07,2007-03
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2007-03-01T00:00:00Z,616531.0,mmcf07,2007-03
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2007-04-01T00:00:00Z,5426593.48,usd07,2007-04
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2007-04-01T00:00:00Z,407708.0,mmcf07,2007-04
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2007-05-01T00:00:00Z,3168985.56,usd07,2007-05
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2007-05-01T00:00:00Z,215724.0,mmcf07,2007-05
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2007-06-01T00:00:00Z,2233111.3200000003,usd07,2007-06
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2007-06-01T00:00:00Z,137169.0,mmcf07,2007-06
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2007-07-01T00:00:00Z,1965363.36,usd07,2007-07
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2007-07-01T00:00:00Z,117616.0,mmcf07,2007-07
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2008-01-01T00:00:00Z,10815790.32,usd08,2008-01
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2008-01-01T00:00:00Z,883643.0,mmcf08,2008-01
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2008-02-01T00:00:00Z,10293861.76,usd08,2008-02
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2008-02-01T00:00:00Z,818272.0,mmcf08,2008-02
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2008-03-01T00:00:00Z,8616720.06,usd08,2008-03
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2008-03-01T00:00:00Z,656262.0,mmcf08,2008-03
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2008-04-01T00:00:00Z,5628770.91,usd08,2008-04
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2008-04-01T00:00:00Z,388459.0,mmcf08,2008-04
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2008-05-01T00:00:00Z,3759639.57,usd08,2008-05
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2008-05-01T00:00:00Z,230229.0,mmcf08,2008-05
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2008-06-01T00:00:00Z,2728958.83,usd08,2008-06
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2008-06-01T00:00:00Z,144313.0,mmcf08,2008-06
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2008-07-01T00:00:00Z,2459500.32,usd08,2008-07
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2008-07-01T00:00:00Z,118416.0,mmcf08,2008-07
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2009-01-01T00:00:00Z,11837272.6,usd09,2009-01
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2009-01-01T00:00:00Z,947740.0,mmcf09,2009-01
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2009-02-01T00:00:00Z,9272740.66,usd09,2009-02
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2009-02-01T00:00:00Z,756341.0,mmcf09,2009-02
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2009-03-01T00:00:00Z,7191929.44,usd09,2009-03
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2009-03-01T00:00:00Z,600328.0,mmcf09,2009-03
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2009-04-01T00:00:00Z,4559217.92,usd09,2009-04
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2009-04-01T00:00:00Z,390344.0,mmcf09,2009-04
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2009-05-01T00:00:00Z,2590608.42,usd09,2009-05
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2009-05-01T00:00:00Z,201447.0,mmcf09,2009-05
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2009-06-01T00:00:00Z,2012385.46,usd09,2009-06
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2009-06-01T00:00:00Z,141121.0,mmcf09,2009-06
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2009-07-01T00:00:00Z,1811388.48,usd09,2009-07
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2009-07-01T00:00:00Z,118624.0,mmcf09,2009-07
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2010-01-01T00:00:00Z,9848308.8,usd10,2010-01
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2010-01-01T00:00:00Z,932605.0,mmcf10,2010-01
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2010-02-01T00:00:00Z,8496187.51,usd10,2010-02
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2010-02-01T00:00:00Z,794779.0,mmcf10,2010-02
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2010-03-01T00:00:00Z,6365880.57,usd10,2010-03
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2010-03-01T00:00:00Z,579243.0,mmcf10,2010-03
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2010-04-01T00:00:00Z,3748656.87,usd10,2010-04
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2010-04-01T00:00:00Z,313171.0,mmcf10,2010-04
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2010-05-01T00:00:00Z,2591370.56,usd10,2010-05
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2010-05-01T00:00:00Z,197513.0,mmcf10,2010-05
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2010-06-01T00:00:00Z,1991804.68,usd10,2010-06
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2010-06-01T00:00:00Z,134038.0,mmcf10,2010-06
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2010-07-01T00:00:00Z,1804286.4700000002,usd10,2010-07
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2010-07-01T00:00:00Z,111307.0,mmcf10,2010-07
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2011-01-01T00:00:00Z,9600772.5,usd11,2011-01
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2011-01-01T00:00:00Z,969775.0,mmcf11,2011-01
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2011-02-01T00:00:00Z,7787459.16,usd11,2011-02
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2011-02-01T00:00:00Z,767994.0,mmcf11,2011-02
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2011-03-01T00:00:00Z,6205109.47,usd11,2011-03
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2011-03-01T00:00:00Z,594929.0,mmcf11,2011-03
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2011-04-01T00:00:00Z,3838021.04,usd11,2011-04
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2011-04-01T00:00:00Z,340552.0,mmcf11,2011-04
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2011-05-01T00:00:00Z,2567487.5,usd11,2011-05
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2011-05-01T00:00:00Z,205399.0,mmcf11,2011-05
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2011-06-01T00:00:00Z,1950278.4,usd11,2011-06
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2011-06-01T00:00:00Z,132672.0,mmcf11,2011-06
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2011-07-01T00:00:00Z,1842978.1800000002,usd11,2011-07
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2011-07-01T00:00:00Z,114187.0,mmcf11,2011-07
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2012-01-01T00:00:00Z,7641820.159999999,usd12,2012-01
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2012-01-01T00:00:00Z,794368.0,mmcf12,2012-01
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2012-02-01T00:00:00Z,6269670.32,usd12,2012-02
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2012-02-01T00:00:00Z,662056.0,mmcf12,2012-02
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2012-03-01T00:00:00Z,4196791.5,usd12,2012-03
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2012-03-01T00:00:00Z,403150.0,mmcf12,2012-03
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2012-04-01T00:00:00Z,3054568.34,usd12,2012-04
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2012-04-01T00:00:00Z,279211.0,mmcf12,2012-04
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2012-05-01T00:00:00Z,2056476.63,usd12,2012-05
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2012-05-01T00:00:00Z,163083.0,mmcf12,2012-05
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2012-06-01T00:00:00Z,1748904.48,usd12,2012-06
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2012-06-01T00:00:00Z,123336.0,mmcf12,2012-06
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2012-07-01T00:00:00Z,1626732.2100000002,usd12,2012-07
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2012-07-01T00:00:00Z,107517.0,mmcf12,2012-07
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2013-01-01T00:00:00Z,7981462.65,usd13,2013-01
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2013-01-01T00:00:00Z,872291.0,mmcf13,2013-01
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2013-02-01T00:00:00Z,6923256.86,usd13,2013-02
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2013-02-01T00:00:00Z,750082.0,mmcf13,2013-02
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2013-03-01T00:00:00Z,6192149.7,usd13,2013-03
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2013-03-01T00:00:00Z,662262.0,mmcf13,2013-03
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2013-04-01T00:00:00Z,3821760.6,usd13,2013-04
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2013-04-01T00:00:00Z,366420.0,mmcf13,2013-04
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2013-05-01T00:00:00Z,2436529.42,usd13,2013-05
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2013-05-01T00:00:00Z,193222.0,mmcf13,2013-05
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2013-06-01T00:00:00Z,1917438.18,usd13,2013-06
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2013-06-01T00:00:00Z,127659.0,mmcf13,2013-06
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2013-07-01T00:00:00Z,1817596.7000000002,usd13,2013-07
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2013-07-01T00:00:00Z,111509.0,mmcf13,2013-07
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2014-01-01T00:00:00Z,9604444.22,usd14,2014-01
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2014-01-01T00:00:00Z,1037197.0,mmcf14,2014-01
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2014-02-01T00:00:00Z,8333096.79,usd14,2014-02
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2014-02-01T00:00:00Z,852927.0,mmcf14,2014-02
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2014-03-01T00:00:00Z,7489154.699999999,usd14,2014-03
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2014-03-01T00:00:00Z,699921.0,mmcf14,2014-03
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2014-04-01T00:00:00Z,4188229.92,usd14,2014-04
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2014-04-01T00:00:00Z,356142.0,mmcf14,2014-04
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2014-05-01T00:00:00Z,2767001.6,usd14,2014-05
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2014-05-01T00:00:00Z,203456.0,mmcf14,2014-05
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2014-06-01T00:00:00Z,2025863.48,usd14,2014-06
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2014-06-01T00:00:00Z,125596.0,mmcf14,2014-06
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2014-07-01T00:00:00Z,1943285.55,usd14,2014-07
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2014-07-01T00:00:00Z,112785.0,mmcf14,2014-07
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2015-01-01T00:00:00Z,8910563.0,usd15,2015-01
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2015-01-01T00:00:00Z,937954.0,mmcf15,2015-01
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2015-02-01T00:00:00Z,8193465.12,usd15,2015-02
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2015-02-01T00:00:00Z,902364.0,mmcf15,2015-02
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2015-03-01T00:00:00Z,5874991.68,usd15,2015-03
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2015-03-01T00:00:00Z,633081.0,mmcf15,2015-03
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2015-04-01T00:00:00Z,3330142.55,usd15,2015-04
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2015-04-01T00:00:00Z,319285.0,mmcf15,2015-04
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2015-05-01T00:00:00Z,2260466.1,usd15,2015-05
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2015-05-01T00:00:00Z,177570.0,mmcf15,2015-05
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2015-06-01T00:00:00Z,1869674.62,usd15,2015-06
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2015-06-01T00:00:00Z,124066.0,mmcf15,2015-06
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2015-07-01T00:00:00Z,1760844.8,usd15,2015-07
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2015-07-01T00:00:00Z,108160.0,mmcf15,2015-07
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2016-01-01T00:00:00Z,7277590.079999999,usd16,2016-01
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2016-01-01T00:00:00Z,878936.0,mmcf16,2016-01
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2016-02-01T00:00:00Z,5769043.72,usd16,2016-02
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2016-02-01T00:00:00Z,690077.0,mmcf16,2016-02
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2016-03-01T00:00:00Z,4181459.19,usd16,2016-03
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2016-03-01T00:00:00Z,455001.0,mmcf16,2016-03
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2016-04-01T00:00:00Z,3165769.35,usd16,2016-04
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2016-04-01T00:00:00Z,328059.0,mmcf16,2016-04
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2016-05-01T00:00:00Z,2253373.6399999997,usd16,2016-05
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2016-05-01T00:00:00Z,193922.0,mmcf16,2016-05
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2016-06-01T00:00:00Z,1769695.2,usd16,2016-06
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2016-06-01T00:00:00Z,122640.0,mmcf16,2016-06
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2016-07-01T00:00:00Z,1762315.2,usd16,2016-07
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2016-07-01T00:00:00Z,106420.0,mmcf16,2016-07
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2017-01-01T00:00:00Z,7744146.44,usd17,2017-01
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2017-01-01T00:00:00Z,830917.0,mmcf17,2017-01
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2017-02-01T00:00:00Z,5800374.58,usd17,2017-02
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2017-02-01T00:00:00Z,579458.0,mmcf17,2017-02
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2017-03-01T00:00:00Z,5718218.26,usd17,2017-03
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2017-03-01T00:00:00Z,579941.0,mmcf17,2017-03
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2017-04-01T00:00:00Z,3163542.48,usd17,2017-04
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2017-04-01T00:00:00Z,278972.0,mmcf17,2017-04
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2017-05-01T00:00:00Z,2643189.5,usd17,2017-05
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2017-05-01T00:00:00Z,199486.0,mmcf17,2017-05
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2017-06-01T00:00:00Z,1992355.42,usd17,2017-06
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2017-06-01T00:00:00Z,124057.0,mmcf17,2017-06
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2017-07-01T00:00:00Z,1918931.98,usd17,2017-07
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2017-07-01T00:00:00Z,107443.0,mmcf17,2017-07
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2018-01-01T00:00:00Z,8733356.4,usd18,2018-01
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2018-01-01T00:00:00Z,981276.0,mmcf18,2018-01
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2018-02-01T00:00:00Z,6643611.8100000005,usd18,2018-02
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2018-02-01T00:00:00Z,689887.0,mmcf18,2018-02
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2018-03-01T00:00:00Z,6435636.64,usd18,2018-03
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2018-03-01T00:00:00Z,659389.0,mmcf18,2018-03
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2018-04-01T00:00:00Z,4430522.4,usd18,2018-04
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2018-04-01T00:00:00Z,440848.0,mmcf18,2018-04
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2018-05-01T00:00:00Z,2285136.88,usd18,2018-05
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2018-05-01T00:00:00Z,169019.0,mmcf18,2018-05
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2018-06-01T00:00:00Z,1963948.68,usd18,2018-06
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2018-06-01T00:00:00Z,119244.0,mmcf18,2018-06
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2018-07-01T00:00:00Z,1890636.3,usd18,2018-07
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2018-07-01T00:00:00Z,105918.0,mmcf18,2018-07
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2019-01-01T00:00:00Z,8927446.32,usd19,2019-01
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2019-01-01T00:00:00Z,953787.0,mmcf19,2019-01
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2019-02-01T00:00:00Z,7605840.800000001,usd19,2019-02
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2019-02-01T00:00:00Z,809132.0,mmcf19,2019-02
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2019-03-01T00:00:00Z,6485830.14,usd19,2019-03
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2019-03-01T00:00:00Z,688517.0,mmcf19,2019-03
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2019-04-01T00:00:00Z,3565103.85,usd19,2019-04
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2019-04-01T00:00:00Z,328581.0,mmcf19,2019-04
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2019-05-01T00:00:00Z,2710326.08,usd19,2019-05
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2019-05-01T00:00:00Z,212408.0,mmcf19,2019-05
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2019-06-01T00:00:00Z,2015738.4,usd19,2019-06
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2019-06-01T00:00:00Z,129214.0,mmcf19,2019-06
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2019-07-01T00:00:00Z,1982640.14,usd19,2019-07
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2019-07-01T00:00:00Z,111761.0,mmcf19,2019-07
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2020-01-01T00:00:00Z,7778665.55,usd20,2020-01
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2020-01-01T00:00:00Z,824885.0,mmcf20,2020-01
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2020-02-01T00:00:00Z,6774408.5,usd20,2020-02
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2020-02-01T00:00:00Z,737150.0,mmcf20,2020-02
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2020-03-01T00:00:00Z,5163051.600000001,usd20,2020-03
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2020-03-01T00:00:00Z,526842.0,mmcf20,2020-03
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2020-04-01T00:00:00Z,3939468.56,usd20,2020-04
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2020-04-01T00:00:00Z,378068.0,mmcf20,2020-04
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2020-05-01T00:00:00Z,2789407.8899999997,usd20,2020-05
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2020-05-01T00:00:00Z,236591.0,mmcf20,2020-05
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2020-06-01T00:00:00Z,2086826.91,usd20,2020-06
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2020-06-01T00:00:00Z,136127.0,mmcf20,2020-06
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2020-07-01T00:00:00Z,2066286.0899999999,usd20,2020-07
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2020-07-01T00:00:00Z,118141.0,mmcf20,2020-07
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2021-01-01T00:00:00Z,8612449.299999999,usd21,2021-01
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2021-01-01T00:00:00Z,895265.0,mmcf21,2021-01
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2021-02-01T00:00:00Z,8127795.199999999,usd21,2021-02
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2021-02-01T00:00:00Z,875840.0,mmcf21,2021-02
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2021-03-01T00:00:00Z,6011497.08,usd21,2021-03
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2021-03-01T00:00:00Z,574164.0,mmcf21,2021-03
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2021-04-01T00:00:00Z,4197652.89,usd21,2021-04
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2021-04-01T00:00:00Z,342107.0,mmcf21,2021-04
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2021-05-01T00:00:00Z,3066345.45,usd21,2021-05
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2021-05-01T00:00:00Z,217935.0,mmcf21,2021-05
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2021-06-01T00:00:00Z,2298341.1799999997,usd21,2021-06
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2021-06-01T00:00:00Z,129557.0,mmcf21,2021-06
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2021-07-01T00:00:00Z,2236132.9899999998,usd21,2021-07
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2021-07-01T00:00:00Z,112879.0,mmcf21,2021-07
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2022-01-01T00:00:00Z,11528841.799999999,usd22,2022-01
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2022-01-01T00:00:00Z,957545.0,mmcf22,2022-01
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2022-02-01T00:00:00Z,9613165.05,usd22,2022-02
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2022-02-01T00:00:00Z,791207.0,mmcf22,2022-02
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2022-03-01T00:00:00Z,7615837.0,usd22,2022-03
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2022-03-01T00:00:00Z,588550.0,mmcf22,2022-03
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2022-04-01T00:00:00Z,5372247.32,usd22,2022-04
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2022-04-01T00:00:00Z,384556.0,mmcf22,2022-04
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2022-05-01T00:00:00Z,3558435.92,usd22,2022-05
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2022-05-01T00:00:00Z,201269.0,mmcf22,2022-05
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2022-06-01T00:00:00Z,2777517.81,usd22,2022-06
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2022-06-01T00:00:00Z,123941.0,mmcf22,2022-06
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2022-07-01T00:00:00Z,2708523.09,usd22,2022-07
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2022-07-01T00:00:00Z,110237.0,mmcf22,2022-07
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2023-01-01T00:00:00Z,12569025.68,usd23,2023-01
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2023-01-01T00:00:00Z,807778.0,mmcf23,2023-01
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2023-02-01T00:00:00Z,10458938.85,usd23,2023-02
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2023-02-01T00:00:00Z,690359.0,mmcf23,2023-02
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2023-03-01T00:00:00Z,8848500.0,usd23,2023-03
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2023-03-01T00:00:00Z,637500.0,mmcf23,2023-03
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2023-04-01T00:00:00Z,4954388.68,usd23,2023-04
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2023-04-01T00:00:00Z,340742.0,mmcf23,2023-04
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2023-05-01T00:00:00Z,3349795.38,usd23,2023-05
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2023-05-01T00:00:00Z,198683.0,mmcf23,2023-05
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2023-06-01T00:00:00Z,2638979.8499999996,usd23,2023-06
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2023-06-01T00:00:00Z,129935.0,mmcf23,2023-06
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2023-07-01T00:00:00Z,2496846.96,usd23,2023-07
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2023-07-01T00:00:00Z,112572.0,mmcf23,2023-07
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2024-01-01T00:00:00Z,11101300.63,usd24,2024-01
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2024-01-01T00:00:00Z,933667.0,mmcf24,2024-01
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2024-02-01T00:00:00Z,8460280.98,usd24,2024-02
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2024-02-01T00:00:00Z,643857.0,mmcf24,2024-02
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2024-03-01T00:00:00Z,6953595.68,usd24,2024-03
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2024-03-01T00:00:00Z,509048.0,mmcf24,2024-03
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2024-04-01T00:00:00Z,4550180.0,usd24,2024-04
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2024-04-01T00:00:00Z,317750.0,mmcf24,2024-04
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2024-05-01T00:00:00Z,3047385.87,usd24,2024-05
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2024-05-01T00:00:00Z,172461.0,mmcf24,2024-05
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2024-06-01T00:00:00Z,2562193.76,usd24,2024-06
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2024-06-01T00:00:00Z,123658.0,mmcf24,2024-06
+eia_gas_prices_state_monthly x eia_gas_consumption_state_monthly,NUS,price_residential x consumption_residential (USD thousand),2024-07-01T00:00:00Z,2447187.06,usd24,2024-07
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2024-07-01T00:00:00Z,107427.0,mmcf24,2024-07
