@@ -1,0 +1,31 @@
+# Chain 920, q150: Does a household pay more for each kilowatt-hour in winter or in summer?
+# Built by docs/state/c920/answers/build_j.py, 2026-12-15T20:39:06Z
+# Careful: EIA-861M, US average residential retail price, cents a kWh (held in dollars a MWh), each month of 2024 and 2025; winter: January, February and December of the same year; summer: June to August; a plain mean of the months' prices. A month's price is its revenue over its sales, so fixed charges spread over fewer kWh raise it in mild months.
+# eia_retail_electricity_prices: Rebuilt from the ERW archive by warehouse/archive/restore.py, as of run 20261210T065912Z-github (2026-12-10T06:59:12Z); that run's own header of the table follows
+# eia_retail_electricity_prices: Retrieved: 20261210T054300Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2
+# eia_retail_electricity_prices: Source: eia:electricity/retail-sales Electric Power Monthly: average retail price of electricity (retail-sales), https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a
+table,entity,variable,ts_utc,value,role,label
+eia_retail_electricity_prices,eia:retail_price:US:RES,retail_price / 10 (USD/MWh to cents/kWh),2024-01-01T00:00:00Z,15.41,win24,2024-01
+eia_retail_electricity_prices,eia:retail_price:US:RES,retail_price / 10 (USD/MWh to cents/kWh),2024-02-01T00:00:00Z,16.1,win24,2024-02
+eia_retail_electricity_prices,eia:retail_price:US:RES,retail_price / 10 (USD/MWh to cents/kWh),2024-06-01T00:00:00Z,16.380000000000003,sum24,2024-06
+eia_retail_electricity_prices,eia:retail_price:US:RES,retail_price / 10 (USD/MWh to cents/kWh),2024-07-01T00:00:00Z,16.619999999999997,sum24,2024-07
+eia_retail_electricity_prices,eia:retail_price:US:RES,retail_price / 10 (USD/MWh to cents/kWh),2024-08-01T00:00:00Z,16.6,sum24,2024-08
+eia_retail_electricity_prices,eia:retail_price:US:RES,retail_price / 10 (USD/MWh to cents/kWh),2024-12-01T00:00:00Z,16.27,win24,2024-12
+eia_retail_electricity_prices,eia:retail_price:US:RES,retail_price / 10 (USD/MWh to cents/kWh),2025-01-01T00:00:00Z,15.919999999999998,m25,2025-01
+eia_retail_electricity_prices,eia:retail_price:US:RES,retail_price / 10 (USD/MWh to cents/kWh),2025-01-01T00:00:00Z,15.919999999999998,win25,2025-01
+eia_retail_electricity_prices,eia:retail_price:US:RES,retail_price / 10 (USD/MWh to cents/kWh),2025-02-01T00:00:00Z,16.4,m25,2025-02
+eia_retail_electricity_prices,eia:retail_price:US:RES,retail_price / 10 (USD/MWh to cents/kWh),2025-02-01T00:00:00Z,16.4,win25,2025-02
+eia_retail_electricity_prices,eia:retail_price:US:RES,retail_price / 10 (USD/MWh to cents/kWh),2025-03-01T00:00:00Z,17.03,m25,2025-03
+eia_retail_electricity_prices,eia:retail_price:US:RES,retail_price / 10 (USD/MWh to cents/kWh),2025-04-01T00:00:00Z,17.2,m25,2025-04
+eia_retail_electricity_prices,eia:retail_price:US:RES,retail_price / 10 (USD/MWh to cents/kWh),2025-05-01T00:00:00Z,17.330000000000002,m25,2025-05
+eia_retail_electricity_prices,eia:retail_price:US:RES,retail_price / 10 (USD/MWh to cents/kWh),2025-06-01T00:00:00Z,17.44,m25,2025-06
+eia_retail_electricity_prices,eia:retail_price:US:RES,retail_price / 10 (USD/MWh to cents/kWh),2025-06-01T00:00:00Z,17.44,sum25,2025-06
+eia_retail_electricity_prices,eia:retail_price:US:RES,retail_price / 10 (USD/MWh to cents/kWh),2025-07-01T00:00:00Z,17.39,m25,2025-07
+eia_retail_electricity_prices,eia:retail_price:US:RES,retail_price / 10 (USD/MWh to cents/kWh),2025-07-01T00:00:00Z,17.39,sum25,2025-07
+eia_retail_electricity_prices,eia:retail_price:US:RES,retail_price / 10 (USD/MWh to cents/kWh),2025-08-01T00:00:00Z,17.57,m25,2025-08
+eia_retail_electricity_prices,eia:retail_price:US:RES,retail_price / 10 (USD/MWh to cents/kWh),2025-08-01T00:00:00Z,17.57,sum25,2025-08
+eia_retail_electricity_prices,eia:retail_price:US:RES,retail_price / 10 (USD/MWh to cents/kWh),2025-09-01T00:00:00Z,18.05,m25,2025-09
+eia_retail_electricity_prices,eia:retail_price:US:RES,retail_price / 10 (USD/MWh to cents/kWh),2025-10-01T00:00:00Z,17.95,m25,2025-10
+eia_retail_electricity_prices,eia:retail_price:US:RES,retail_price / 10 (USD/MWh to cents/kWh),2025-11-01T00:00:00Z,17.77,m25,2025-11
+eia_retail_electricity_prices,eia:retail_price:US:RES,retail_price / 10 (USD/MWh to cents/kWh),2025-12-01T00:00:00Z,17.11,m25,2025-12
+eia_retail_electricity_prices,eia:retail_price:US:RES,retail_price / 10 (USD/MWh to cents/kWh),2025-12-01T00:00:00Z,17.11,win25,2025-12

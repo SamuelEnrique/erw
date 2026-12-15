@@ -531,3 +531,60 @@ The questions are in `questions_i.md`, committed before any table was opened for
 - Failed the panel: q121 (oil), q122 (Henry Hub), q131 and q132 (coal), q135 (hours over a third), q137 (net exporter).
 - Refused by name: q138 and q140.
 - Not sent to the panel, for the reasons in the table: the other answers.
+
+# Part J: the next twenty (q141 to q160), scored and kept (session 25001, 15 December 2026)
+
+## Part J: the 20 answers (q141 to q160)
+
+The questions are in `questions_j.md`, committed before any table was opened for them. Route 1 is `answers/build_j.py`. Route 2 is `count_csv_j.py`, which recounted 62 figures with the csv module: 0 differ. Eighteen were answered and two refused by name. The nine for the panel were chosen before the round (`batch8.md`, registered in `preregistered_y8.md`); as in Part I, the six tests below were written into this table after it. The answers were read in round Y8 (`docs/reviews/yearend-2026-12-15/round_y8.md`).
+
+| Q | Finding, short | Q | C | B | P | O | T | To panel? | Panel (Y8) |
+|---|---|---|---|---|---|---|---|---|---|
+| q141 | the emergency oil reserve 267 million barrels in the week to 4 December 2026, the least of any week since EIA's weekly count began (20 August 1982); 638 million at the end of 2020, 727 million at its fullest (1 January 2010) | y | part | y | n | y | y | yes | T1: **R0 survives**, R4 3 of 3, 9 of 9 stops, 8 pass-ons |
+| q142 | crude stocks outside the reserve 425 million barrels, 0.8% under the five-year average | part | n | n | n | y | part | no: a small move | |
+| q143 | distillate stocks 112.7 million barrels, 5.4% under the five-year average and under each of the five years | part | part | part | n | y | y | yes | T3: dead, no reader stopped |
+| q144 | refineries ran 91.0% full in December against 92.0% in summer, 2011 to 2025 | n | n | part | n | part | part | no: a trade figure | |
+| q145 | ethanol made January to July 2026 1,096 thousand barrels a day, +3.0%, the most from 2011 | n | n | part | n | y | n | no: a trade figure | |
+| q146 | Gulf Coast jet fuel $3.53 a gallon wholesale, +65.8% on the same days of 2025; diesel +68.0% | part | part | part | n | y | part | yes | T4: dead (the outsider never stopped); every professional stopped |
+| q147 | weekly gasoline sold over Thanksgiving | | | | | | | refused: no table holds weekly product supplied | |
+| q148 | the lower 48's quietest day of 2026, 3 May (405 GW on average), its busiest 2 July (637 GW) | y | y | part | y | part | n | no: no reason now; Christmas holds the season (q127) | |
+| q149 | electricity bought January to September 2026 +10.8% on 2016; businesses +14.0%, homes +10.0%, factories +7.7% | y | part | part | n | y | part | yes | T6: dead, no reader stopped |
+| q150 | the household price in 2025: summer 17.47 cents a kWh against winter 16.48 | y | y | part | y | y | n | no: q124 and item 2 hold the price | |
+| q151 | Virginia's business electricity +3.7% against the US's +4.0%; 5.7% of the country's | part | n | y | part | y | part | yes | T7: dead (the outsider never stopped); every professional stopped, six pass-ons |
+| q152 | coal mined January to August 2026 -2.2% on 2025, -55% on 2008, energy content; only 2024 lower in 54 years | part | part | part | n | y | n | yes | T8: dead, no reader stopped |
+| q153 | geothermal in 7 states; California 70% of it (5.3% of its power), Nevada 24% (8.3%); the US 0.35% | y | part | y | n | part | n | yes | T10: dead, no reader stopped |
+| q154 | the largest plant switched on in 2026, SunZia Wind South (New Mexico) 2,561 MW | part | n | y | n | y | y | yes | T11: dead (the outsider never stopped) |
+| q155 | batteries switched on in 2026 hold 2.7 hours, against 2.9 in 2021; 4.2 times the power | n | n | part | n | part | n | no: a trade figure | |
+| q156 | wind farms still running are about 10 years old, weighted by size; the oldest from 1981 | y | part | y | n | y | n | no: no reason now | |
+| q157 | Canada sent the US a net 20.6 million MWh, January to November 2026, against 7.1 million in 2025 | part | n | part | n | y | n | yes | T12: dead (the outsider never stopped) |
+| q158 | gas to Mexico by pipeline 1.90 Tcf, LNG 4.73 Tcf; since 2016 the pipeline 1.9 times, LNG 43 times | n | n | part | n | part | n | no: a trade figure | |
+| q159 | heating degree days last winter 2,362, 2.2% under the winter before | y | y | n | y | y | part | no: nothing moved | |
+| q160 | households helped with heating bills (LIHEAP) | | | | | | | refused: no table holds energy assistance | |
+
+## The finding kept from Part J: one, filmed
+
+**J1. The emergency oil reserve at its lowest since EIA's weekly count began (q141).**
+- **Finding:** In the week to 4 December 2026 the Strategic Petroleum Reserve held 267 million barrels of crude oil. That is less than in any week since EIA's weekly count began, on 20 August 1982, when it held 270.5 million. In March 2026 it held 415 million, so 148 million barrels (36%) were drawn out in under nine months. At the end of 2020 it held 638 million; at its fullest, the week of 1 January 2010, 727 million (now 37% of that).
+- **The one number:** 267 million barrels.
+- **Why now:** winter, and the year's end. The fall is this year's: it began in the week to 27 March.
+- **Source line:** "Source: EIA, Weekly Petroleum Status Report, crude oil in the Strategic Petroleum Reserve at the end of each week, 20 August 1982 (the first week EIA reports) to 4 December 2026, via ERW (eia_petroleum_stocks_weekly)."
+- **Be careful about:**
+  - The table gives no cause, and the post names none. Eight readers of nine asked why; the honest answer is when (since March), not why.
+  - "Since 1982" means since EIA's weekly count began. The table holds no week before 20 August 1982, so the post says nothing of the years before.
+  - The table ends with the week to 4 December (retrieved 10 December). EIA's reports of 16 and 23 December will add two weeks before a post on 21 December. The figures need that refresh, which needs Samuel's word (this chain runs no connector).
+- **Readers:** R0 (all three readers in draw 1 stopped and said it correctly) and R4 in 3 of 3 draws. Nine stops of nine and eight pass-ons: "to my husband on the drive" (O d1), "to our oil and midstream colleagues" (I d1).
+- **Stills and films:**
+  - `spr_run`: every week from 1982, with today's level dashed and "lower than every week since August 1982".
+  - `spr_bars`: four bars, at its fullest (January 2010), the end of 2020, March 2026 and 4 December 2026, with "148 million barrels drawn out since March".
+- **The map: none.** The table holds the reserve as one US figure, and no public table holds how much oil sits at each of its sites. Measures proposed, none drawable:
+  1. barrels at each site;
+  2. barrels drawn by site this year;
+  3. each site's share of the whole.
+
+**Dead in Part J.**
+- **Failed the panel:**
+  - q143 (distillate), q149 (use against 2016), q152 (coal) and q153 (geothermal): no reader stopped.
+  - q146 (jet fuel), q151 (Virginia), q154 (SunZia) and q157 (Canada): professionals only.
+- **For the trade:** q151 and q146 are offered on the review page. Every professional stopped for both in every draw.
+- **Refused by name:** q147 and q160.
+- **Not sent to the panel:** the other answers, for the reasons in the table.

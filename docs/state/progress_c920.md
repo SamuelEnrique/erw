@@ -61,17 +61,22 @@ Energy Research Warehouse (ERW). Sessions 25000 to 25999 (25000 checked free: no
 - About 19:56 to 19:59: round Y7 (`88fa8e32c` registered, `b7b8cffd3` scored). Valid: Thanksgiving 3/3, negative 0, queue 0. Energy burden R4 3/3 with 6 of 9 stops and 2 pass-ons; Christmas the quietest day, gasoline at Christmas and Iowa's wind 3/3 (outsider only). No candidate survived R0. Faults checked: 23 January was a Friday (Henry Hub); 32 of 211 coal plants are factory or campus plants.
 - 20:06 to 20:31: Part I specs (`build_specs_i.py`, 161 checks equal), eighteen stills, twelve films (12 of 12 pass `check_post_film --strict` after mends: the gasoline run, three Reels bar films), first-5-second agents for films 55 to 61 (all seven said what the chart measures; the grey summer line is now named by 3 s), answers word for word in `posts/first5_i.md` (`563f0835d`, `c925570d7`).
 - About 20:35: Part I in `candidates.md` (I1 burden, I2 Christmas, I3 gasoline filmed; I4 wind a still), `film_checks.md` and the review page, ranked 6, 14, 15 and 16, with two rulings (Christmas beside Easter, gasoline twice) (`7ec99ca8b`). q130's 16.1% is all the poorest's cost over all their income; Part H's q108 18% is the plain mean of states: both right, the page says which.
+- About 20:37: row C920-6 on this branch (`8ea66c1f2`), head 21c048f76 with origin/main 190f8c3d1 merged; tree-walking tests 937 pass, 5 fail as on main. Chain 900 told.
+- 20:30: Part J, twenty more questions (q141 to q160), committed before any table was opened for them (`81db04b08`).
+- About 20:39: Part J answered, 18 of 20, q147 (weekly gasoline sold) and q160 (heating assistance) refused by name (`daca00b62`). Route 2: 62 figures, 0 differ. Days of `eia930_daily_demand` are EIA's Eastern day (8 March has 23 hours), so q148 compares mean MW; Y7's words table said "local day", corrected in `preregistered_y8.md` (Part I's figures stand).
+- About 20:36 to 20:45: round Y8 (`d03468a1f` registered, `c407b1ef0` scored). Valid: Thanksgiving 3/3, negative 0, queue 0. The emergency oil reserve survived R0 and passed R4 3/3, with nine stops of nine and eight pass-ons. Every other candidate died; Virginia and jet fuel stopped every professional. The commit message of `c407b1ef0` calls the reserve the first to survive R0: wrong, it is the fifth (the map, diesel, the price since 2020, heating oil); `round_y8.md` is corrected. Faults checked: Canada's net in 2019 to 2022 was 42 to 53 million MWh; Virginia's industrial sales fell 1.7%; the reserve's fall began in the week to 27 March.
+- 20:46 to 20:57: Part J specs (`build_specs_j.py`, 18 checks equal), four stills, four films (4 of 4 pass `check_post_film --strict` after mends: the square bars film's empty space, a note that never faded in, the Reels bars film's figure run through by the tall bars, found on its sheet), first-5-second agents for films 62 and 63 (both said what the chart measures), answers word for word in `posts/first5_j.md`. Part J in `candidates.md` (J1, the reserve), `film_checks.md` and the review page: the reserve is item 1, Virginia and jet fuel 28 and 29 for the trade, one ruling (the table ends on 4 December) (`610222b20` and the next commit).
 
 ## Where things are
 
-- Questions and answers: `docs/state/c920/questions_40.md`, `questions_20.md`, `questions_f.md`, `questions_g.md`, `questions_h.md`, `questions_i.md`, `docs/state/c920/answers/` (`build.py`, `build20.py`, `build_f.py`, `build_g.py`, `build_h.py`, `answers.json`, `answers20.json`, `answersF.json`, `answersG.json`, `answersH.json`, `answersI.json`).
-- Reader rounds: `docs/reviews/yearend-2026-12-15/` (`round_y1.md` to `round_y7.md`, `answers/`).
+- Questions and answers: `docs/state/c920/questions_40.md`, `questions_20.md`, `questions_f.md`, `questions_g.md`, `questions_h.md`, `questions_i.md`, `questions_j.md`, `docs/state/c920/answers/` (`build.py`, `build20.py`, `build_f.py`, `build_g.py`, `build_h.py`, `answers.json`, `answers20.json`, `answersF.json`, `answersG.json`, `answersH.json`, `answersI.json`, `answersJ.json`).
+- Reader rounds: `docs/reviews/yearend-2026-12-15/` (`round_y1.md` to `round_y8.md`, `answers/`).
 - Scoring and the findings kept: `docs/state/c920/candidates.md`.
-- Specs and their builder: `motion/specs/posts/c920/`, `docs/state/c920/posts/build_specs.py`, `build_specs20.py`, `build_specs_f.py`, `build_specs_g.py`, `build_specs_h.py`, `build_specs_i.py`.
+- Specs and their builder: `motion/specs/posts/c920/`, `docs/state/c920/posts/build_specs.py`, `build_specs20.py`, `build_specs_f.py`, `build_specs_g.py`, `build_specs_h.py`, `build_specs_i.py`, `build_specs_j.py`.
 - Stills, films, frames: `docs/research/motion/posts/c920/`. Film checks: `docs/state/c920/posts/film_checks.md`.
 - Review page: `docs/reviews/review-2026-12-15-yearend-findings.md`.
 
 ## Next
 
-- Row C920-6 on this branch (Part I), then tell chain 900.
-- Then Part J (q141 to q160), the same way; first-5-second films from 62.
+- Row C920-7 on this branch (Part J), then tell chain 900.
+- Then Part K (q161 to q180), the same way; first-5-second films from 64.

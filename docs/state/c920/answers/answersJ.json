@@ -1,0 +1,2188 @@
+{
+ "built": "2026-12-15T20:39:06Z",
+ "tables": {
+  "eia_petroleum_stocks_weekly": [
+   "# Rebuilt from the ERW archive by warehouse/archive/restore.py, as of run 20261210T065912Z-github (2026-12-10T06:59:12Z); that run's own header of the table follows",
+   "# Retrieved: 20261210T054300Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2",
+   "# Source: eia:petroleum/stoc/wstk Weekly Petroleum Status Report: stocks, https://www.eia.gov/petroleum/supply/weekly/",
+   "# File holds 16887 rows, 1982-08-20T00:00:00Z to 2026-12-04T00:00:00Z. This run wrote 16887 rows: 16887 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "eia_petroleum_supply_weekly": [
+   "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261205T162727Z-github (2026-12-05T16:27:27Z); that run's own header of the table follows",
+   "# Retrieved: 20261205T152804Z (UTC) by warehouse/connectors/eia_supply.py",
+   "# Source: eia:petroleum/stoc/wstk:supply EIA, Weekly Petroleum Status Report: stocks, https://www.eia.gov/petroleum/supply/weekly/",
+   "# Source: eia:petroleum/sum/sndw EIA, Weekly Petroleum Status Report: supply and disposition, https://www.eia.gov/petroleum/supply/weekly/",
+   "# Source: eia:petroleum/move/wkly:supply EIA, Weekly Petroleum Status Report: imports and exports, https://www.eia.gov/petroleum/supply/weekly/",
+   "# File holds 26358 rows, 2010-01-01T00:00:00Z to 2026-11-27T00:00:00Z. This run wrote 26358 rows: 26358 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "eia_oxygenate_production_monthly": [
+   "# Retrieved: 20261022T050700Z (UTC) by warehouse/connectors/eia_oxygenate_production.py; 0 requests of 7",
+   "# Source: eia:petroleum/pnp/oxy U.S. Energy Information Administration, Petroleum Supply Monthly, oxygenate plant production (API v2, route petroleum/pnp/oxy), https://www.eia.gov/dnav/pet/pet_pnp_oxy_dc_nus_mbbl_m.htm",
+   "# File holds 6006 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia_product_spot_prices": [
+   "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261211T161326Z-github (2026-12-11T16:13:26Z); that run's own header of the table follows",
+   "# Retrieved: 20261211T145221Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2",
+   "# Source: eia:petroleum/pri/spt Spot Prices for Crude Oil and Petroleum Products, https://www.eia.gov/dnav/pet/pet_pri_spt_s1_d.htm",
+   "# File holds 72394 rows, 1986-06-02T00:00:00Z to 2026-12-08T00:00:00Z. This run wrote 72394 rows: 72394 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "eia_product_supplied_monthly": [
+   "# Retrieved: 20261021T230416Z (UTC) by warehouse/connectors/eia_product_supplied.py; 0 requests of 19",
+   "# Source: eia:petroleum/cons/psup U.S. Energy Information Administration, Petroleum Supply Monthly, product supplied (API v2, route petroleum/cons/psup), https://www.eia.gov/petroleum/supply/monthly/",
+   "# File holds 71938 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia930_daily_demand": [
+   "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261214T170853Z-github (2026-12-14T17:08:53Z); that run's own header of the table follows",
+   "# Retrieved: 20261214T162116Z (UTC) by warehouse/connectors/eia930_daily_demand.py --days 5 (330 rows pulled this run and merged; the earlier days as the earlier runs wrote them)",
+   "# Source: eia930:daily_demand U.S. Energy Information Administration, Form EIA-930, daily demand by balancing authority (API route electricity/rto/daily-region-data, type D), https://www.eia.gov/electricity/gridmonitor/",
+   "# File holds 195051 rows, 2019-01-01T00:00:00Z to 2026-12-13T00:00:00Z. This run wrote 330 rows: 67 new, 263 replacing earlier rows with the same (entity, variable, ts_utc); 194721 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "eia930_all_demand": [
+   "# Rebuilt from the ERW archive by warehouse/archive/restore.py through the session 29 map (warehouse/metadata/table_migrations.csv), as of run 20261214T170853Z-github (2026-12-14T17:08:53Z); that run's own header of the table follows",
+   "# Retrieved: 20261214T150530Z (UTC), the newest retrieval of its members (eia930_us48_demand); each member's own header follows below, and per row, source, source_url and retrieved_at say where it came from.",
+   "# Source: eia:electricity/rto/region-data Form EIA-930, Hourly Electric Grid Monitor: hourly demand, day-ahead demand forecast, net generation and interchange by balancing authority, https://www.eia.gov/electricity/gridmonitor/",
+   "# File holds 41280 rows, the sum of its members' rows. Columns: entity, variable, ts_utc, value, unit, freq, geo, market, node, source, source_url, retrieved_at, vintage, ba. Written by warehouse/consolidate.py build from the members the connectors write."
+  ],
+  "eia_retail_sales_monthly": [
+   "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261128T160737Z-github (2026-11-28T16:07:37Z); that run's own header of the table follows",
+   "# Retrieved: 20261128T145031Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2",
+   "# Source: eia:electricity/retail-sales Electric Power Monthly: retail sales of electricity and number of customers by state and sector (Form EIA-861M), https://www.eia.gov/electricity/data/eia861m/",
+   "# File holds 229691 rows, 2001-01-01T00:00:00Z to 2026-09-01T00:00:00Z. This run wrote 229691 rows: 229691 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "eia_retail_electricity_prices": [
+   "# Rebuilt from the ERW archive by warehouse/archive/restore.py, as of run 20261210T065912Z-github (2026-12-10T06:59:12Z); that run's own header of the table follows",
+   "# Retrieved: 20261210T054300Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2",
+   "# Source: eia:electricity/retail-sales Electric Power Monthly: average retail price of electricity (retail-sales), https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
+   "# File holds 114946 rows, 2001-01-01T00:00:00Z to 2026-09-01T00:00:00Z. This run wrote 114946 rows: 114946 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "eia_primary_energy_monthly": [
+   "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261125T160125Z-github (2026-11-25T16:01:25Z); that run's own header of the table follows",
+   "# Retrieved: 20261125T145028Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2",
+   "# Source: eia:total-energy Monthly Energy Review, tables 1.1 to 1.3 (primary energy: eia_primary_energy_monthly) and 2.3 and 2.4 (commercial and industrial energy consumption: eia_sector_energy_consumption_monthly), https://www.eia.gov/totalenergy/data/monthly/",
+   "# File holds 15204 rows, 1973-01-01T00:00:00Z to 2026-08-01T00:00:00Z. This run wrote 15204 rows: 15204 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "eia_state_generation_monthly": [
+   "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261128T160737Z-github (2026-11-28T16:07:37Z); that run's own header of the table follows",
+   "# Retrieved: 20261128T145031Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2",
+   "# Source: eia:electricity/electric-power-operational-data Electric Power Operational Data: net generation by state, sector and energy source (Form EIA-923, Electric Power Monthly), https://www.eia.gov/electricity/data/browser/",
+   "# File holds 201776 rows, 2001-01-01T00:00:00Z to 2026-09-01T00:00:00Z. This run wrote 201776 rows: 201776 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "eia860m_operating_generators": [
+   "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261214T170853Z-github (2026-12-14T17:08:53Z); that run's own header of the table follows",
+   "# Retrieved: 20261214T153241Z (UTC) by warehouse/connectors/eia860.py",
+   "# Source: eia:860m EIA-860M Monthly Update to the Annual Electric Generator Report, sheets Operating, Operating_PR (Inventory of Operating Generators as of October 2026; Inventory of Operating Generators as of October 2026 - Puerto Rico), https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "# File holds 28780 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia930_region_pair_hourly": [
+   "# Source: erw:eia930_ba_interchange_hourly the ERW's eia930_ba_interchange_hourly, summed by region pair, https://github.com/SamuelEnrique/erw/blob/main/docs/methods/eia930_region_hourly.md",
+   "# Retrieved: 20261215T181134Z (UTC) by warehouse/connectors/eia930_ba_interchange_hourly.py",
+   "# File holds 1836863 rows, 2018-07-01T04:00:00Z to 2026-12-14T07:00:00Z. Rebuilt whole by this run from the files above. Per row, source and x_file say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "eia_gas_trade_monthly": [
+   "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261205T162727Z-github (2026-12-05T16:27:27Z); that run's own header of the table follows",
+   "# Retrieved: 20261205T152804Z (UTC) by warehouse/connectors/eia_supply.py",
+   "# Source: eia:natural-gas/move/poe2:supply EIA, U.S. Natural Gas Exports and Re-Exports by Point of Exit, https://www.eia.gov/dnav/ng/ng_move_poe2_a_EPG0_ENP_Mmcf_m.htm",
+   "# Source: eia:natural-gas/move/poe1:supply EIA, U.S. Natural Gas Imports by Point of Entry, https://www.eia.gov/dnav/ng/ng_move_poe1_a_EPG0_IRP_Mmcf_m.htm",
+   "# File holds 2021 rows, 2015-01-01T00:00:00Z to 2026-09-01T00:00:00Z. This run wrote 2021 rows: 2021 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "noaa_cpc_degree_days_daily": [
+   "# Retrieved: 20261023T163023Z (UTC) by warehouse/connectors/noaa_cpc_degree_days.py; the latest file retrieved 2026-10-23T15:22:04Z",
+   "# Source: noaa:cpc_degree_days NOAA Climate Prediction Center, Degree Days Statistics, https://ftp.cpc.ncep.noaa.gov/htdocs/degree_days/weighted/daily_data/",
+   "# File holds 118900 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "doe_lead_energy_burden": [
+   "# Retrieved: 20261024T002203Z (UTC) by warehouse/connectors/doe_lead.py --write, from the zips in warehouse/raw/doe_lead/files/ (manifest.csv: each zip's address, retrieval time and sha256)",
+   "# Source: doe:lead_2022 DOE, LEAD Tool 2022 Update, https://data.openei.org/submissions/6219",
+   "# File holds 160419 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ]
+ },
+ "answers": [
+  {
+   "id": "q141",
+   "question": "How much oil is in the country's emergency reserve now, against five years ago and against its fullest?",
+   "status": "answered",
+   "sentence": "In the week to 2026-12-04 the reserve held 267 million barrels, -58% on the end of 2020 (638 million) and 37% of its fullest (727 million, week of 2010-01-01). It has not held less in any week since the first held, 1982-08-20.",
+   "figures": {
+    "now": 267072.0,
+    "end20": 638085.0,
+    "pct20": -58.14476127788617,
+    "peak": 726617.0,
+    "peak_week": "2010-01-01",
+    "now_of_peak": 36.75553971349418,
+    "low": 267072.0,
+    "low_week": "2026-12-04",
+    "since_low": 0.0,
+    "last_as_low_week": ""
+   },
+   "spec": [
+    [
+     "val",
+     "now",
+     "now"
+    ],
+    [
+     "val",
+     "end20",
+     "end20"
+    ],
+    [
+     "pct",
+     "pct20",
+     "now",
+     "end20"
+    ],
+    [
+     "max",
+     "peak",
+     "all"
+    ],
+    [
+     "argmax",
+     "peak_week",
+     "all"
+    ],
+    [
+     "share",
+     "now_of_peak",
+     "now",
+     "peak"
+    ],
+    [
+     "min",
+     "low",
+     "since21"
+    ],
+    [
+     "argmin",
+     "low_week",
+     "since21"
+    ],
+    [
+     "pct",
+     "since_low",
+     "now",
+     "low"
+    ]
+   ],
+   "tables": [
+    "eia_petroleum_stocks_weekly"
+   ],
+   "careful": "EIA Weekly Petroleum Status Report, US crude oil in the Strategic Petroleum Reserve, thousand barrels at the end of each week, 1982-08-20 to 2026-12-04. A stock, not a flow: what is drawn and what is bought back both move it.",
+   "note": ""
+  },
+  {
+   "id": "q142",
+   "question": "Is there more or less crude oil in the country's tanks than usual for December?",
+   "status": "answered",
+   "sentence": "Less: in the week to 2026-12-04 commercial tanks held 425 million barrels of crude, -0.8% on the same week's average of the five years before (428 million; from 422 to 441) and -0.3% on a year before.",
+   "figures": {
+    "now": 424555.0,
+    "avg5": 428165.8,
+    "pct5": -0.8433181725396977,
+    "min5": 421950.0,
+    "max5": 440773.0,
+    "y1": 425691.0,
+    "pct1": -0.2668602343014026
+   },
+   "spec": [
+    [
+     "val",
+     "now",
+     "now"
+    ],
+    [
+     "mean",
+     "avg5",
+     "five"
+    ],
+    [
+     "pct",
+     "pct5",
+     "now",
+     "avg5"
+    ],
+    [
+     "min",
+     "min5",
+     "five"
+    ],
+    [
+     "max",
+     "max5",
+     "five"
+    ],
+    [
+     "val",
+     "y1",
+     "y1"
+    ],
+    [
+     "pct",
+     "pct1",
+     "now",
+     "y1"
+    ]
+   ],
+   "tables": [
+    "eia_petroleum_stocks_weekly"
+   ],
+   "careful": "EIA Weekly Petroleum Status Report, US crude oil stocks excluding the Strategic Petroleum Reserve, thousand barrels at the end of the week; the week to 2026-12-04 against the same week of each of the five years before (2025-12-05, 2024-12-06, 2023-12-08, 2022-12-09, 2021-12-10: the week 364 days back each time). A stock, not a measure of use.",
+   "note": ""
+  },
+  {
+   "id": "q143",
+   "question": "Going into this winter, does the country hold more or less diesel and heating oil than usual?",
+   "status": "answered",
+   "sentence": "Less: in the week to 2026-12-04 the US held 113 million barrels of distillate (diesel and heating oil), -5.4% on the same week's average of the five years before (119 million; from 114 to 124) and -3.5% on a year before.",
+   "figures": {
+    "now": 112703.0,
+    "avg5": 119118.2,
+    "pct5": -5.3855750002938185,
+    "min5": 113539.0,
+    "max5": 123758.0,
+    "y1": 116788.0,
+    "pct1": -3.497790868924888
+   },
+   "spec": [
+    [
+     "val",
+     "now",
+     "now"
+    ],
+    [
+     "mean",
+     "avg5",
+     "five"
+    ],
+    [
+     "pct",
+     "pct5",
+     "now",
+     "avg5"
+    ],
+    [
+     "min",
+     "min5",
+     "five"
+    ],
+    [
+     "max",
+     "max5",
+     "five"
+    ],
+    [
+     "val",
+     "y1",
+     "y1"
+    ],
+    [
+     "pct",
+     "pct1",
+     "now",
+     "y1"
+    ]
+   ],
+   "tables": [
+    "eia_petroleum_stocks_weekly"
+   ],
+   "careful": "EIA Weekly Petroleum Status Report, US distillate fuel oil stocks (diesel and heating oil), thousand barrels at the end of the week; the week to 2026-12-04 against the same week of each of the five years before (2025-12-05, 2024-12-06, 2023-12-08, 2022-12-09, 2021-12-10: the week 364 days back each time). A stock, not a measure of use.",
+   "note": ""
+  },
+  {
+   "id": "q144",
+   "question": "Are the refineries running harder in December than in summer?",
+   "status": "answered",
+   "sentence": "No, a little less hard: from 2011 to 2025 US refineries ran at 91.0% of capacity in the December weeks against 92.0% in summer (-1.0 points); December was the higher in 4 of the 15 years. In summer 2026 they ran at 96.6%, and 97.8% in the week to 2026-11-27.",
+   "figures": {
+    "d2011": 85.38,
+    "s2011": 88.73076923076923,
+    "d2012": 90.65,
+    "s2012": 91.64999999999999,
+    "d2013": 92.3,
+    "s2013": 90.93846153846154,
+    "d2014": 94.2,
+    "s2014": 91.67692307692307,
+    "d2015": 92.225,
+    "s2015": 94.76153846153845,
+    "d2016": 91.08,
+    "s2016": 92.3153846153846,
+    "d2017": 94.74,
+    "s2017": 94.70769230769231,
+    "d2018": 95.7,
+    "s2018": 96.35714285714286,
+    "d2019": 92.25,
+    "s2019": 94.44615384615385,
+    "d2020": 79.1,
+    "s2020": 77.70769230769231,
+    "d2021": 89.74,
+    "s2021": 91.88461538461539,
+    "d2022": 90.03999999999999,
+    "s2022": 93.65384615384616,
+    "d2023": 91.97999999999999,
+    "s2023": 93.56153846153846,
+    "d2024": 92.35,
+    "s2024": 92.76153846153846,
+    "d2025": 94.65,
+    "s2025": 95.03076923076924,
+    "dall": 91.03787878787878,
+    "sall": 92.03248730964468,
+    "gap": -0.9946085217658975,
+    "s2026": 96.56153846153846,
+    "now": 97.8,
+    "years_dec_higher": 4,
+    "years": 15
+   },
+   "spec": [
+    [
+     "mean",
+     "d2011",
+     "d2011"
+    ],
+    [
+     "mean",
+     "s2011",
+     "s2011"
+    ],
+    [
+     "mean",
+     "d2012",
+     "d2012"
+    ],
+    [
+     "mean",
+     "s2012",
+     "s2012"
+    ],
+    [
+     "mean",
+     "d2013",
+     "d2013"
+    ],
+    [
+     "mean",
+     "s2013",
+     "s2013"
+    ],
+    [
+     "mean",
+     "d2014",
+     "d2014"
+    ],
+    [
+     "mean",
+     "s2014",
+     "s2014"
+    ],
+    [
+     "mean",
+     "d2015",
+     "d2015"
+    ],
+    [
+     "mean",
+     "s2015",
+     "s2015"
+    ],
+    [
+     "mean",
+     "d2016",
+     "d2016"
+    ],
+    [
+     "mean",
+     "s2016",
+     "s2016"
+    ],
+    [
+     "mean",
+     "d2017",
+     "d2017"
+    ],
+    [
+     "mean",
+     "s2017",
+     "s2017"
+    ],
+    [
+     "mean",
+     "d2018",
+     "d2018"
+    ],
+    [
+     "mean",
+     "s2018",
+     "s2018"
+    ],
+    [
+     "mean",
+     "d2019",
+     "d2019"
+    ],
+    [
+     "mean",
+     "s2019",
+     "s2019"
+    ],
+    [
+     "mean",
+     "d2020",
+     "d2020"
+    ],
+    [
+     "mean",
+     "s2020",
+     "s2020"
+    ],
+    [
+     "mean",
+     "d2021",
+     "d2021"
+    ],
+    [
+     "mean",
+     "s2021",
+     "s2021"
+    ],
+    [
+     "mean",
+     "d2022",
+     "d2022"
+    ],
+    [
+     "mean",
+     "s2022",
+     "s2022"
+    ],
+    [
+     "mean",
+     "d2023",
+     "d2023"
+    ],
+    [
+     "mean",
+     "s2023",
+     "s2023"
+    ],
+    [
+     "mean",
+     "d2024",
+     "d2024"
+    ],
+    [
+     "mean",
+     "s2024",
+     "s2024"
+    ],
+    [
+     "mean",
+     "d2025",
+     "d2025"
+    ],
+    [
+     "mean",
+     "s2025",
+     "s2025"
+    ],
+    [
+     "mean",
+     "dall",
+     "dall"
+    ],
+    [
+     "mean",
+     "sall",
+     "sall"
+    ],
+    [
+     "diff",
+     "gap",
+     "dall",
+     "sall"
+    ],
+    [
+     "mean",
+     "s2026",
+     "s2026"
+    ],
+    [
+     "val",
+     "now",
+     "now"
+    ]
+   ],
+   "tables": [
+    "eia_petroleum_supply_weekly"
+   ],
+   "careful": "EIA Weekly Petroleum Status Report, percent utilization of US refinery operable capacity, weekly; the weeks dated in December against those dated June to August, 2011 to 2025, and 2026's summer and latest week (2026-11-27). Maintenance and storms move single years. Percent of capacity, not barrels.",
+   "note": "",
+   "order": [
+    2013,
+    2014,
+    2017,
+    2020
+   ]
+  },
+  {
+   "id": "q145",
+   "question": "Did the country make more ethanol for gasoline this year than last?",
+   "status": "answered",
+   "sentence": "More: from January to July 2026 US plants made 1,096 thousand barrels of fuel ethanol a day, +3.0% on the same months of 2025 (1,064). The most for those months of any year from 2011.",
+   "figures": {
+    "e2011": 900.7142857142857,
+    "e2012": 887.4285714285714,
+    "e2013": 845.2857142857143,
+    "e2014": 925.2857142857143,
+    "e2015": 960.1428571428571,
+    "e2016": 989.0,
+    "e2017": 1029.5714285714287,
+    "e2018": 1052.2857142857142,
+    "e2019": 1032.7142857142858,
+    "e2020": 873.8571428571429,
+    "e2021": 953.5714285714286,
+    "e2022": 1014.2857142857143,
+    "e2023": 1003.2857142857143,
+    "e2024": 1039.857142857143,
+    "e2025": 1064.0,
+    "e2026": 1096.142857142857,
+    "pct25": 3.0209452201933384,
+    "best_year": 2026
+   },
+   "spec": [
+    [
+     "mean",
+     "e2011",
+     "e2011"
+    ],
+    [
+     "mean",
+     "e2012",
+     "e2012"
+    ],
+    [
+     "mean",
+     "e2013",
+     "e2013"
+    ],
+    [
+     "mean",
+     "e2014",
+     "e2014"
+    ],
+    [
+     "mean",
+     "e2015",
+     "e2015"
+    ],
+    [
+     "mean",
+     "e2016",
+     "e2016"
+    ],
+    [
+     "mean",
+     "e2017",
+     "e2017"
+    ],
+    [
+     "mean",
+     "e2018",
+     "e2018"
+    ],
+    [
+     "mean",
+     "e2019",
+     "e2019"
+    ],
+    [
+     "mean",
+     "e2020",
+     "e2020"
+    ],
+    [
+     "mean",
+     "e2021",
+     "e2021"
+    ],
+    [
+     "mean",
+     "e2022",
+     "e2022"
+    ],
+    [
+     "mean",
+     "e2023",
+     "e2023"
+    ],
+    [
+     "mean",
+     "e2024",
+     "e2024"
+    ],
+    [
+     "mean",
+     "e2025",
+     "e2025"
+    ],
+    [
+     "mean",
+     "e2026",
+     "e2026"
+    ],
+    [
+     "pct",
+     "pct25",
+     "e2026",
+     "e2025"
+    ]
+   ],
+   "tables": [
+    "eia_oxygenate_production_monthly"
+   ],
+   "careful": "EIA, US oxygenate plant production of fuel ethanol, thousand barrels a day, the mean of January to July of each year from 2011; 2026-07 is the latest month held.",
+   "note": "",
+   "order": [
+    2026,
+    2025,
+    2018,
+    2024,
+    2019,
+    2017,
+    2022,
+    2023,
+    2016,
+    2015,
+    2021,
+    2014,
+    2011,
+    2012,
+    2020,
+    2013
+   ]
+  },
+  {
+   "id": "q146",
+   "question": "Did jet fuel cost more this year than last?",
+   "status": "answered",
+   "sentence": "More: from January to 2026-12-08 jet fuel on the Gulf Coast averaged $3.53 a gallon wholesale, +65.8% on the same days of 2025 ($2.13); diesel +68.0% ($3.76). Jet fuel's dearest day was 2026-09-15 ($4.71).",
+   "figures": {
+    "jet26": 3.526285106382979,
+    "jet25": 2.1266594827586207,
+    "jet_pct": 65.81333941665252,
+    "dsl26": 3.755387234042553,
+    "dsl25": 2.2353146551724135,
+    "dsl_pct": 68.00262215222197,
+    "jet_max": 4.705,
+    "jet_max_day": "2026-09-15"
+   },
+   "spec": [
+    [
+     "mean",
+     "jet26",
+     "jet26"
+    ],
+    [
+     "mean",
+     "jet25",
+     "jet25"
+    ],
+    [
+     "pct",
+     "jet_pct",
+     "jet26",
+     "jet25"
+    ],
+    [
+     "mean",
+     "dsl26",
+     "dsl26"
+    ],
+    [
+     "mean",
+     "dsl25",
+     "dsl25"
+    ],
+    [
+     "pct",
+     "dsl_pct",
+     "dsl26",
+     "dsl25"
+    ],
+    [
+     "max",
+     "jet_max",
+     "jet26"
+    ],
+    [
+     "argmax",
+     "jet_max_day",
+     "jet26"
+    ]
+   ],
+   "tables": [
+    "eia_product_spot_prices"
+   ],
+   "careful": "EIA daily spot prices, US Gulf Coast kerosene-type jet fuel and ultra-low-sulfur diesel, dollars a gallon, trading days of 1 January to 2026-12-08 in 2026 and the same span of 2025. Wholesale prices at the coast, not what an airline pays under contract, and not a fare.",
+   "note": ""
+  },
+  {
+   "id": "q147",
+   "question": "Did Americans buy more gasoline in Thanksgiving week than in an ordinary week?",
+   "status": "refused",
+   "sentence": "Refused: no table of the warehouse holds weekly gasoline sold (EIA's weekly product supplied). eia_petroleum_supply_weekly holds weekly stocks, trade, production, refinery inputs and utilization; gasoline used is held by month only (eia_product_supplied_monthly), which cannot single out a week.",
+   "figures": {},
+   "spec": [],
+   "tables": [
+    "eia_petroleum_supply_weekly",
+    "eia_product_supplied_monthly"
+   ],
+   "careful": "",
+   "note": ""
+  },
+  {
+   "id": "q148",
+   "question": "What was the quietest hour of 2026 on the grid of the lower 48, and how little did it use?",
+   "status": "answered",
+   "sentence": "Of the days of 2026 to 2026-12-12, the lower 48 used least on 2026-05-03, 405 GW on average over the day, and most on 2026-07-02, 637 GW, 1.57 times as much. Hour by hour, held only from 2026-08-26: the quietest hour was 2026-11-01T09 UTC (2026-11-01 04:00 Eastern), 370 GW; the busiest 2026-09-01T21 UTC (2026-09-01 17:00 Eastern), 735 GW.",
+   "figures": {
+    "dmin": 404560.5,
+    "dmin_day": "2026-05-03",
+    "dmax": 637053.8333333334,
+    "dmax_day": "2026-07-02",
+    "dratio": 1.5746812487460673,
+    "days": 343,
+    "hmin": 370103.0,
+    "hmin_at": "2026-11-01T09 UTC (2026-11-01 04:00 Eastern)",
+    "hmax": 735139.0,
+    "hmax_at": "2026-09-01T21 UTC (2026-09-01 17:00 Eastern)",
+    "hratio": 1.9863092166234806,
+    "hours": 2640
+   },
+   "spec": [
+    [
+     "min",
+     "dmin",
+     "d26"
+    ],
+    [
+     "argmin",
+     "dmin_day",
+     "d26"
+    ],
+    [
+     "max",
+     "dmax",
+     "d26"
+    ],
+    [
+     "argmax",
+     "dmax_day",
+     "d26"
+    ],
+    [
+     "ratio",
+     "dratio",
+     "dmax",
+     "dmin"
+    ],
+    [
+     "count",
+     "days",
+     "d26"
+    ],
+    [
+     "min",
+     "hmin",
+     "h"
+    ],
+    [
+     "argmin",
+     "hmin_at",
+     "h"
+    ],
+    [
+     "max",
+     "hmax",
+     "h"
+    ],
+    [
+     "argmax",
+     "hmax_at",
+     "h"
+    ],
+    [
+     "ratio",
+     "hratio",
+     "hmax",
+     "hmin"
+    ],
+    [
+     "count",
+     "hours",
+     "h"
+    ]
+   ],
+   "tables": [
+    "eia930_daily_demand",
+    "eia930_all_demand"
+   ],
+   "careful": "EIA-930, demand of the lower 48 (EIA's US48): each Eastern day's MWh, 1 January to 2026-12-12, divided by the day's hours (23 on 8 March, 25 on 1 November, when the clocks change), so an average MW; and hourly MW from 2026-08-26T00 to 2026-12-13T23 UTC, the only span the warehouse holds the US48 hour by hour in 2026 (eia930_all_demand). The quietest hour of the whole year is not held: the regional hourly table lacks demand for five regions in 2026.",
+   "note": ""
+  },
+  {
+   "id": "q149",
+   "question": "Does the country use more electricity than ten years ago?",
+   "status": "answered",
+   "sentence": "Yes: from January to September 2026 Americans bought 3,189 billion kWh of electricity, +10.8% on the same months of 2016 (2,878) and +2.4% on 2025. Against 2016, businesses bought +14.0%, homes +10.0%, industry +7.7%.",
+   "figures": {
+    "u2016": 2877741753.13,
+    "u2025": 3114844003.21,
+    "u2026": 3189191158.9700003,
+    "pct16": 10.822701707032945,
+    "pct25": 2.386866105762664,
+    "res2016": 1095025240.41,
+    "res2026": 1204880777.0,
+    "res_pct": 10.032237845847991,
+    "com2016": 1038996621.01,
+    "com2026": 1184249966.17,
+    "com_pct": 13.98015568316291,
+    "ind2016": 738080144.41,
+    "ind2026": 794629421.12,
+    "ind_pct": 7.661671586519092
+   },
+   "spec": [
+    [
+     "sum",
+     "u2016",
+     "u2016"
+    ],
+    [
+     "sum",
+     "u2025",
+     "u2025"
+    ],
+    [
+     "sum",
+     "u2026",
+     "u2026"
+    ],
+    [
+     "pct",
+     "pct16",
+     "u2026",
+     "u2016"
+    ],
+    [
+     "pct",
+     "pct25",
+     "u2026",
+     "u2025"
+    ],
+    [
+     "sum",
+     "res2016",
+     "res2016"
+    ],
+    [
+     "sum",
+     "res2026",
+     "res2026"
+    ],
+    [
+     "pct",
+     "res_pct",
+     "res2026",
+     "res2016"
+    ],
+    [
+     "sum",
+     "com2016",
+     "com2016"
+    ],
+    [
+     "sum",
+     "com2026",
+     "com2026"
+    ],
+    [
+     "pct",
+     "com_pct",
+     "com2026",
+     "com2016"
+    ],
+    [
+     "sum",
+     "ind2016",
+     "ind2016"
+    ],
+    [
+     "sum",
+     "ind2026",
+     "ind2026"
+    ],
+    [
+     "pct",
+     "ind_pct",
+     "ind2026",
+     "ind2016"
+    ]
+   ],
+   "tables": [
+    "eia_retail_sales_monthly"
+   ],
+   "careful": "EIA-861M, US retail sales of electricity, MWh (shown as billion kWh), January to September of 2016, 2025 and 2026, all sectors and by sector. What utilities sell to customers: power a home or a business makes and uses itself (rooftop solar) is not in it.",
+   "note": ""
+  },
+  {
+   "id": "q150",
+   "question": "Does a household pay more for each kilowatt-hour in winter or in summer?",
+   "status": "answered",
+   "sentence": "In summer, a little: in 2025 a household paid 17.47 cents a kWh in June to August against 16.48 in January, February and December (+6.0%); in 2024 16.53 against 15.93 (+3.8%). The dearest month of 2025 was September (18.05), the cheapest January (15.92).",
+   "figures": {
+    "win25": 16.476666666666663,
+    "sum25": 17.46666666666667,
+    "pct25": 6.0084968642525105,
+    "win24": 15.926666666666668,
+    "sum24": 16.533333333333335,
+    "pct24": 3.8091251569694506,
+    "mmax": 18.05,
+    "mmax_m": "2025-09",
+    "mmin": 15.919999999999998,
+    "mmin_m": "2025-01"
+   },
+   "spec": [
+    [
+     "mean",
+     "win25",
+     "win25"
+    ],
+    [
+     "mean",
+     "sum25",
+     "sum25"
+    ],
+    [
+     "pct",
+     "pct25",
+     "sum25",
+     "win25"
+    ],
+    [
+     "mean",
+     "win24",
+     "win24"
+    ],
+    [
+     "mean",
+     "sum24",
+     "sum24"
+    ],
+    [
+     "pct",
+     "pct24",
+     "sum24",
+     "win24"
+    ],
+    [
+     "max",
+     "mmax",
+     "m25"
+    ],
+    [
+     "argmax",
+     "mmax_m",
+     "m25"
+    ],
+    [
+     "min",
+     "mmin",
+     "m25"
+    ],
+    [
+     "argmin",
+     "mmin_m",
+     "m25"
+    ]
+   ],
+   "tables": [
+    "eia_retail_electricity_prices"
+   ],
+   "careful": "EIA-861M, US average residential retail price, cents a kWh (held in dollars a MWh), each month of 2024 and 2025; winter: January, February and December of the same year; summer: June to August; a plain mean of the months' prices. A month's price is its revenue over its sales, so fixed charges spread over fewer kWh raise it in mild months.",
+   "note": ""
+  },
+  {
+   "id": "q151",
+   "question": "Did Virginia's businesses (data centers among them) buy more electricity this year than last, against the country's?",
+   "status": "answered",
+   "sentence": "From January to September 2026 Virginia's commercial customers bought 67.9 billion kWh, +3.7% on 2025, against +4.0% for the US's. Virginia made 5.7% of the country's commercial sales and 5% of their growth; businesses bought 59% of Virginia's electricity (homes +2.6%).",
+   "figures": {
+    "va26": 67870712.75999999,
+    "va25": 65441740.03,
+    "va_pct": 3.7116567024142233,
+    "us26": 1184249966.17,
+    "us25": 1138238511.93,
+    "us_pct": 4.0423385571432435,
+    "vr26": 36987917.48,
+    "vr25": 36057042.410000004,
+    "vr_pct": 2.5816733924405977,
+    "vall26": 115115315.53999999,
+    "vall25": 111943551.5,
+    "vall_pct": 2.8333602047635464,
+    "va_share_us": 5.731113759665254,
+    "com_share_va": 58.95889043227827,
+    "va_add": 2428972.7299999893,
+    "us_add": 46011454.24000001,
+    "va_of_us_add": 5.2790609862714675
+   },
+   "spec": [
+    [
+     "sum",
+     "va26",
+     "va2026"
+    ],
+    [
+     "sum",
+     "va25",
+     "va2025"
+    ],
+    [
+     "pct",
+     "va_pct",
+     "va26",
+     "va25"
+    ],
+    [
+     "sum",
+     "us26",
+     "us2026"
+    ],
+    [
+     "sum",
+     "us25",
+     "us2025"
+    ],
+    [
+     "pct",
+     "us_pct",
+     "us26",
+     "us25"
+    ],
+    [
+     "sum",
+     "vr26",
+     "vr2026"
+    ],
+    [
+     "sum",
+     "vr25",
+     "vr2025"
+    ],
+    [
+     "pct",
+     "vr_pct",
+     "vr26",
+     "vr25"
+    ],
+    [
+     "sum",
+     "vall26",
+     "vall2026"
+    ],
+    [
+     "sum",
+     "vall25",
+     "vall2025"
+    ],
+    [
+     "pct",
+     "vall_pct",
+     "vall26",
+     "vall25"
+    ],
+    [
+     "share",
+     "va_share_us",
+     "va26",
+     "us26"
+    ],
+    [
+     "share",
+     "com_share_va",
+     "va26",
+     "vall26"
+    ],
+    [
+     "diff",
+     "va_add",
+     "va26",
+     "va25"
+    ],
+    [
+     "diff",
+     "us_add",
+     "us26",
+     "us25"
+    ],
+    [
+     "share",
+     "va_of_us_add",
+     "va_add",
+     "us_add"
+    ]
+   ],
+   "tables": [
+    "eia_retail_sales_monthly"
+   ],
+   "careful": "EIA-861M, commercial retail sales of electricity (EIA counts most data centers as commercial customers), Virginia and the US, MWh, January to September of 2025 and 2026. The table does not single out data centers; a large one may buy as an industrial customer or from a supplier EIA counts elsewhere.",
+   "note": ""
+  },
+  {
+   "id": "q152",
+   "question": "Did the country mine more coal this year than last, and against its peak?",
+   "status": "answered",
+   "sentence": "Less than last year, far less than at its peak: from January to August 2026 US mines produced 7,104 trillion Btu of coal, -2.2% on 2025 and -55% on 2008. The most for those months was in 1998 (15,908); of the 54 years from 1973, 2026 ranks 2 from the lowest, above only 2024 (6,999).",
+   "figures": {
+    "c1973": 9236.067000000001,
+    "c1974": 9704.012999999999,
+    "c1975": 9780.202,
+    "c1976": 10198.199,
+    "c1977": 10348.251,
+    "c1978": 9056.516,
+    "c1979": 11422.642,
+    "c1980": 12279.296,
+    "c1981": 11240.489,
+    "c1982": 12723.309000000001,
+    "c1983": 11194.213,
+    "c1984": 13623.064,
+    "c1985": 12908.712,
+    "c1986": 12969.523,
+    "c1987": 12966.921,
+    "c1988": 13564.323,
+    "c1989": 14029.461,
+    "c1990": 15079.986,
+    "c1991": 14364.345,
+    "c1992": 14442.378,
+    "c1993": 13427.99,
+    "c1994": 14700.255000000001,
+    "c1995": 14681.372,
+    "c1996": 15156.101,
+    "c1997": 15465.091,
+    "c1998": 15908.18,
+    "c1999": 15484.894,
+    "c2000": 15182.792,
+    "c2001": 15722.32,
+    "c2002": 15116.416,
+    "c2003": 14653.293,
+    "c2004": 15146.298999999999,
+    "c2005": 15455.743,
+    "c2006": 15901.346,
+    "c2007": 15678.374,
+    "c2008": 15732.601999999999,
+    "c2009": 14620.573,
+    "c2010": 14530.850999999999,
+    "c2011": 14579.463,
+    "c2012": 13934.689,
+    "c2013": 13464.122,
+    "c2014": 13451.351,
+    "c2015": 12245.324,
+    "c2016": 9353.314,
+    "c2017": 10446.994999999999,
+    "c2018": 10177.337,
+    "c2019": 9741.122,
+    "c2020": 7118.339,
+    "c2021": 7657.763,
+    "c2022": 8044.681,
+    "c2023": 7898.812,
+    "c2024": 6998.9310000000005,
+    "c2025": 7260.941,
+    "c2026": 7104.068,
+    "pct25": -2.160505091557685,
+    "pct08": -54.84492647815027,
+    "best_year": 1998,
+    "rank_from_low": 2,
+    "years": 54,
+    "low_year": 2024
+   },
+   "spec": [
+    [
+     "sum",
+     "c1973",
+     "c1973"
+    ],
+    [
+     "sum",
+     "c1974",
+     "c1974"
+    ],
+    [
+     "sum",
+     "c1975",
+     "c1975"
+    ],
+    [
+     "sum",
+     "c1976",
+     "c1976"
+    ],
+    [
+     "sum",
+     "c1977",
+     "c1977"
+    ],
+    [
+     "sum",
+     "c1978",
+     "c1978"
+    ],
+    [
+     "sum",
+     "c1979",
+     "c1979"
+    ],
+    [
+     "sum",
+     "c1980",
+     "c1980"
+    ],
+    [
+     "sum",
+     "c1981",
+     "c1981"
+    ],
+    [
+     "sum",
+     "c1982",
+     "c1982"
+    ],
+    [
+     "sum",
+     "c1983",
+     "c1983"
+    ],
+    [
+     "sum",
+     "c1984",
+     "c1984"
+    ],
+    [
+     "sum",
+     "c1985",
+     "c1985"
+    ],
+    [
+     "sum",
+     "c1986",
+     "c1986"
+    ],
+    [
+     "sum",
+     "c1987",
+     "c1987"
+    ],
+    [
+     "sum",
+     "c1988",
+     "c1988"
+    ],
+    [
+     "sum",
+     "c1989",
+     "c1989"
+    ],
+    [
+     "sum",
+     "c1990",
+     "c1990"
+    ],
+    [
+     "sum",
+     "c1991",
+     "c1991"
+    ],
+    [
+     "sum",
+     "c1992",
+     "c1992"
+    ],
+    [
+     "sum",
+     "c1993",
+     "c1993"
+    ],
+    [
+     "sum",
+     "c1994",
+     "c1994"
+    ],
+    [
+     "sum",
+     "c1995",
+     "c1995"
+    ],
+    [
+     "sum",
+     "c1996",
+     "c1996"
+    ],
+    [
+     "sum",
+     "c1997",
+     "c1997"
+    ],
+    [
+     "sum",
+     "c1998",
+     "c1998"
+    ],
+    [
+     "sum",
+     "c1999",
+     "c1999"
+    ],
+    [
+     "sum",
+     "c2000",
+     "c2000"
+    ],
+    [
+     "sum",
+     "c2001",
+     "c2001"
+    ],
+    [
+     "sum",
+     "c2002",
+     "c2002"
+    ],
+    [
+     "sum",
+     "c2003",
+     "c2003"
+    ],
+    [
+     "sum",
+     "c2004",
+     "c2004"
+    ],
+    [
+     "sum",
+     "c2005",
+     "c2005"
+    ],
+    [
+     "sum",
+     "c2006",
+     "c2006"
+    ],
+    [
+     "sum",
+     "c2007",
+     "c2007"
+    ],
+    [
+     "sum",
+     "c2008",
+     "c2008"
+    ],
+    [
+     "sum",
+     "c2009",
+     "c2009"
+    ],
+    [
+     "sum",
+     "c2010",
+     "c2010"
+    ],
+    [
+     "sum",
+     "c2011",
+     "c2011"
+    ],
+    [
+     "sum",
+     "c2012",
+     "c2012"
+    ],
+    [
+     "sum",
+     "c2013",
+     "c2013"
+    ],
+    [
+     "sum",
+     "c2014",
+     "c2014"
+    ],
+    [
+     "sum",
+     "c2015",
+     "c2015"
+    ],
+    [
+     "sum",
+     "c2016",
+     "c2016"
+    ],
+    [
+     "sum",
+     "c2017",
+     "c2017"
+    ],
+    [
+     "sum",
+     "c2018",
+     "c2018"
+    ],
+    [
+     "sum",
+     "c2019",
+     "c2019"
+    ],
+    [
+     "sum",
+     "c2020",
+     "c2020"
+    ],
+    [
+     "sum",
+     "c2021",
+     "c2021"
+    ],
+    [
+     "sum",
+     "c2022",
+     "c2022"
+    ],
+    [
+     "sum",
+     "c2023",
+     "c2023"
+    ],
+    [
+     "sum",
+     "c2024",
+     "c2024"
+    ],
+    [
+     "sum",
+     "c2025",
+     "c2025"
+    ],
+    [
+     "sum",
+     "c2026",
+     "c2026"
+    ],
+    [
+     "pct",
+     "pct25",
+     "c2026",
+     "c2025"
+    ],
+    [
+     "pct",
+     "pct08",
+     "c2026",
+     "c2008"
+    ]
+   ],
+   "tables": [
+    "eia_primary_energy_monthly"
+   ],
+   "careful": "EIA Monthly Energy Review, US coal production, trillion Btu (energy content, not tons), January to August of each year from 1973; 2026-08 is the latest month held.",
+   "note": ""
+  },
+  {
+   "id": "q153",
+   "question": "Which states make electricity from the heat of the earth, and how much?",
+   "status": "answered",
+   "sentence": "7 states: in 2025 geothermal plants made 15.6 million MWh, 0.4% of US electricity. CA made 70% of it (5.3% of CA's power), NV 24% (8.3% of its power); then UT, HI, OR, ID, NM.",
+   "figures": {
+    "CA_g": 10898667.0,
+    "CA_a": 205105814.24,
+    "CA_sh": 5.313680180342019,
+    "HI_g": 207927.0,
+    "HI_a": 9323134.87,
+    "HI_sh": 2.230226237196974,
+    "ID_g": 88141.0,
+    "ID_a": 20285349.3,
+    "ID_sh": 0.4345057050607455,
+    "NM_g": 58113.0,
+    "NM_a": 39439512.81,
+    "NM_sh": 0.14734715481897454,
+    "NV_g": 3752707.0,
+    "NV_a": 45192785.01,
+    "NV_sh": 8.303774594041112,
+    "OR_g": 152267.0,
+    "OR_a": 64282545.17,
+    "OR_sh": 0.23687145491411163,
+    "UT_g": 469680.0,
+    "UT_a": 38144054.78,
+    "UT_sh": 1.2313321242561408,
+    "US_g": 15627502.0,
+    "US_a": 4425028525.98,
+    "US_sh": 0.35316161033196997,
+    "CA_of_us": 69.74030142501341,
+    "HI_of_us": 1.3305197465340268,
+    "ID_of_us": 0.5640120858727133,
+    "NM_of_us": 0.3718636542167776,
+    "NV_of_us": 24.013479569543488,
+    "OR_of_us": 0.9743527788382302,
+    "UT_of_us": 3.0054707399813485,
+    "states": 7
+   },
+   "spec": [
+    [
+     "sum",
+     "CA_g",
+     "CA_g"
+    ],
+    [
+     "sum",
+     "CA_a",
+     "CA_a"
+    ],
+    [
+     "share",
+     "CA_sh",
+     "CA_g",
+     "CA_a"
+    ],
+    [
+     "sum",
+     "HI_g",
+     "HI_g"
+    ],
+    [
+     "sum",
+     "HI_a",
+     "HI_a"
+    ],
+    [
+     "share",
+     "HI_sh",
+     "HI_g",
+     "HI_a"
+    ],
+    [
+     "sum",
+     "ID_g",
+     "ID_g"
+    ],
+    [
+     "sum",
+     "ID_a",
+     "ID_a"
+    ],
+    [
+     "share",
+     "ID_sh",
+     "ID_g",
+     "ID_a"
+    ],
+    [
+     "sum",
+     "NM_g",
+     "NM_g"
+    ],
+    [
+     "sum",
+     "NM_a",
+     "NM_a"
+    ],
+    [
+     "share",
+     "NM_sh",
+     "NM_g",
+     "NM_a"
+    ],
+    [
+     "sum",
+     "NV_g",
+     "NV_g"
+    ],
+    [
+     "sum",
+     "NV_a",
+     "NV_a"
+    ],
+    [
+     "share",
+     "NV_sh",
+     "NV_g",
+     "NV_a"
+    ],
+    [
+     "sum",
+     "OR_g",
+     "OR_g"
+    ],
+    [
+     "sum",
+     "OR_a",
+     "OR_a"
+    ],
+    [
+     "share",
+     "OR_sh",
+     "OR_g",
+     "OR_a"
+    ],
+    [
+     "sum",
+     "UT_g",
+     "UT_g"
+    ],
+    [
+     "sum",
+     "UT_a",
+     "UT_a"
+    ],
+    [
+     "share",
+     "UT_sh",
+     "UT_g",
+     "UT_a"
+    ],
+    [
+     "sum",
+     "US_g",
+     "US_g"
+    ],
+    [
+     "sum",
+     "US_a",
+     "US_a"
+    ],
+    [
+     "share",
+     "US_sh",
+     "US_g",
+     "US_a"
+    ],
+    [
+     "share",
+     "CA_of_us",
+     "CA_g",
+     "US_g"
+    ],
+    [
+     "share",
+     "HI_of_us",
+     "HI_g",
+     "US_g"
+    ],
+    [
+     "share",
+     "ID_of_us",
+     "ID_g",
+     "US_g"
+    ],
+    [
+     "share",
+     "NM_of_us",
+     "NM_g",
+     "US_g"
+    ],
+    [
+     "share",
+     "NV_of_us",
+     "NV_g",
+     "US_g"
+    ],
+    [
+     "share",
+     "OR_of_us",
+     "OR_g",
+     "US_g"
+    ],
+    [
+     "share",
+     "UT_of_us",
+     "UT_g",
+     "US_g"
+    ]
+   ],
+   "tables": [
+    "eia_state_generation_monthly"
+   ],
+   "careful": "EIA-923, net generation by state, all sectors, 2025, geothermal against all sources, MWh; only states with geothermal generation reported in 2025. A month EIA withholds for a state has no row.",
+   "note": "",
+   "order": [
+    "CA",
+    "NV",
+    "UT",
+    "HI",
+    "OR",
+    "ID",
+    "NM"
+   ]
+  },
+  {
+   "id": "q154",
+   "question": "What was the largest power plant switched on in 2026, and what did it burn?",
+   "status": "answered",
+   "sentence": "SunZia Wind South (NM), Onshore Wind Turbine: 2,561 MW switched on in 2026. Next: Orange County Advanced Power Station (TX, Natural Gas Fired Combined Cycle, 1,306 MW) and SunZia Wind North (NM, Onshore Wind Turbine, 1,089 MW). In 2025 the largest was Intermountain Power Project (UT, Natural Gas Fired Combined Cycle, 1,093 MW).",
+   "figures": {
+    "p2026_0": 2561.2,
+    "p2026_1": 1306.0,
+    "p2026_2": 1089.0,
+    "p2025_0": 1093.2,
+    "p2026_0_name": "SunZia Wind South",
+    "p2026_0_state": "NM",
+    "p2026_0_tech": "Onshore Wind Turbine",
+    "p2026_0_units": 1,
+    "p2026_1_name": "Orange County Advanced Power Station",
+    "p2026_1_state": "TX",
+    "p2026_1_tech": "Natural Gas Fired Combined Cycle",
+    "p2026_1_units": 3,
+    "p2026_2_name": "SunZia Wind North",
+    "p2026_2_state": "NM",
+    "p2026_2_tech": "Onshore Wind Turbine",
+    "p2026_2_units": 1,
+    "p2025_0_name": "Intermountain Power Project",
+    "p2025_0_state": "UT",
+    "p2025_0_tech": "Natural Gas Fired Combined Cycle",
+    "p2025_0_units": 2
+   },
+   "spec": [
+    [
+     "sum",
+     "p2026_0",
+     "p2026_0"
+    ],
+    [
+     "sum",
+     "p2026_1",
+     "p2026_1"
+    ],
+    [
+     "sum",
+     "p2026_2",
+     "p2026_2"
+    ],
+    [
+     "sum",
+     "p2025_0",
+     "p2025_0"
+    ]
+   ],
+   "tables": [
+    "eia860m_operating_generators"
+   ],
+   "careful": "EIA-860M of 2026-10, operating generators, nameplate MW of the units whose first operating year is 2026 (and 2025), summed by plant; a plant's older units are not counted. Months to October 2026 only. A plant is EIA's plant id.",
+   "note": ""
+  },
+  {
+   "id": "q155",
+   "question": "For how many hours can the batteries built this year run, against those built five years ago?",
+   "status": "answered",
+   "sentence": "About 2.7 hours at full power, against 2.9 for those of 2021: the 156 battery units switched on in 2026 hold 35.5 GWh for 13.1 GW; those of 2021, 9.0 GWh for 3.1 GW. This year's are 4.2 times as much power.",
+   "figures": {
+    "mw2026": 13099.0,
+    "mwh2026": 35520.7,
+    "h2026": 2.7117108176196654,
+    "n2026": 156,
+    "mw2021": 3131.8,
+    "mwh2021": 9031.6,
+    "h2021": 2.8838367711858997,
+    "n2021": 128,
+    "grow_mw": 4.182578708729804
+   },
+   "spec": [
+    [
+     "sum",
+     "mw2026",
+     "mw2026"
+    ],
+    [
+     "sum",
+     "mwh2026",
+     "mwh2026"
+    ],
+    [
+     "ratio",
+     "h2026",
+     "mwh2026",
+     "mw2026"
+    ],
+    [
+     "count",
+     "n2026",
+     "mw2026"
+    ],
+    [
+     "sum",
+     "mw2021",
+     "mw2021"
+    ],
+    [
+     "sum",
+     "mwh2021",
+     "mwh2021"
+    ],
+    [
+     "ratio",
+     "h2021",
+     "mwh2021",
+     "mw2021"
+    ],
+    [
+     "count",
+     "n2021",
+     "mw2021"
+    ],
+    [
+     "ratio",
+     "grow_mw",
+     "mw2026",
+     "mw2021"
+    ]
+   ],
+   "tables": [
+    "eia860m_operating_generators"
+   ],
+   "careful": "EIA-860M of 2026-10, operating battery units with an energy capacity reported, first operating year 2026 (to October) and 2021; hours = MWh of energy capacity over MW of nameplate power, summed over the units. Units of 2021 that have since retired are not in the table.",
+   "note": ""
+  },
+  {
+   "id": "q156",
+   "question": "How old is the average wind farm still running?",
+   "status": "answered",
+   "sentence": "About 10 years, weighted by size, against about 46 for coal (q132): 6% of the onshore wind capacity running in 2026 began 2006 or earlier, 29% in 2021 or later. The oldest still running dates from 1981 (Victory Garden (Tehachapi); CA).",
+   "figures": {
+    "am": 1672296.3,
+    "mw": 166461.3,
+    "age": 10.046156674254016,
+    "old": 9877.4,
+    "old_sh": 5.933751568682932,
+    "new": 48035.0,
+    "new_sh": 28.856557049596514,
+    "oldest": 1981.0,
+    "oldest_at": "Victory Garden (Tehachapi); CA",
+    "units": 1582
+   },
+   "spec": [
+    [
+     "sum",
+     "am",
+     "am"
+    ],
+    [
+     "sum",
+     "mw",
+     "mw"
+    ],
+    [
+     "ratio",
+     "age",
+     "am",
+     "mw"
+    ],
+    [
+     "sum",
+     "old",
+     "old"
+    ],
+    [
+     "share",
+     "old_sh",
+     "old",
+     "mw"
+    ],
+    [
+     "sum",
+     "new",
+     "new"
+    ],
+    [
+     "share",
+     "new_sh",
+     "new",
+     "mw"
+    ],
+    [
+     "min",
+     "oldest",
+     "year"
+    ],
+    [
+     "argmin",
+     "oldest_at",
+     "year"
+    ],
+    [
+     "count",
+     "units",
+     "mw"
+    ]
+   ],
+   "tables": [
+    "eia860m_operating_generators"
+   ],
+   "careful": "EIA-860M of 2026-10, operating onshore wind generators: age = 2026 less the first operating year, weighted by nameplate MW. EIA counts a wind farm as one or a few generators; a farm whose turbines were replaced keeps its first year unless EIA records a new unit.",
+   "note": ""
+  },
+  {
+   "id": "q157",
+   "question": "Does the US buy electricity from Canada, and how much against what it sells back?",
+   "status": "answered",
+   "sentence": "Yes, much more than it sells: from January to November 2026 Canada sent the US 25.7 million MWh and took back 5.1 million, a net 20.6 million to the US (+192% on the same months of 2025, 7.1 million).",
+   "figures": {
+    "s2026": 25729103.0,
+    "n2026": 5121385.0,
+    "net2026": 20607718.0,
+    "ratio2026": 5.0238564372723395,
+    "s2025": 15991014.0,
+    "n2025": 8921542.0,
+    "net2025": 7069472.0,
+    "net_pct": 191.5029297803287
+   },
+   "spec": [
+    [
+     "sum",
+     "s2026",
+     "s2026"
+    ],
+    [
+     "sum",
+     "n2026",
+     "n2026"
+    ],
+    [
+     "diff",
+     "net2026",
+     "s2026",
+     "n2026"
+    ],
+    [
+     "ratio",
+     "ratio2026",
+     "s2026",
+     "n2026"
+    ],
+    [
+     "sum",
+     "s2025",
+     "s2025"
+    ],
+    [
+     "sum",
+     "n2025",
+     "n2025"
+    ],
+    [
+     "diff",
+     "net2025",
+     "s2025",
+     "n2025"
+    ],
+    [
+     "pct",
+     "net_pct",
+     "net2026",
+     "net2025"
+    ]
+   ],
+   "tables": [
+    "eia930_region_pair_hourly"
+   ],
+   "careful": "EIA-930, hourly interchange between Canada and the five US regions that touch it (Central, Midwest, New England, New York, Northwest), as the US balancing authorities report it, MWh, January to November of 2025 and 2026, hours where Canada sent power south and hours where it took power north summed apart. Mexico is not in it.",
+   "note": ""
+  },
+  {
+   "id": "q158",
+   "question": "How much natural gas does the US send to Mexico by pipeline, against what it ships by sea?",
+   "status": "answered",
+   "sentence": "From January to September 2026 the US piped 1.90 trillion cubic feet of gas to Mexico (+3.2% on 2025) and shipped 4.73 trillion as LNG, 2.5 times as much. Since the same months of 2016 the pipeline flow to Mexico grew 1.9 times, LNG 43 times.",
+   "figures": {
+    "mx26": 1904581.0,
+    "mx25": 1846149.0,
+    "mx16": 1015128.0,
+    "mx_pct": 3.16507497498848,
+    "lng26": 4733467.0,
+    "lng25": 3911153.0,
+    "lng16": 109039.0,
+    "lng_pct": 21.024848682728603,
+    "cn26": 825008.0,
+    "cn25": 737188.0,
+    "cn16": 555899.0,
+    "cn_pct": 11.912836345681166,
+    "lng_over_mx": 2.4853062169579556,
+    "mx_grow16": 1.8761978784941407,
+    "lng_grow16": 43.410770458276396
+   },
+   "spec": [
+    [
+     "sum",
+     "mx26",
+     "mx2026"
+    ],
+    [
+     "sum",
+     "mx25",
+     "mx2025"
+    ],
+    [
+     "sum",
+     "mx16",
+     "mx2016"
+    ],
+    [
+     "pct",
+     "mx_pct",
+     "mx26",
+     "mx25"
+    ],
+    [
+     "sum",
+     "lng26",
+     "lng2026"
+    ],
+    [
+     "sum",
+     "lng25",
+     "lng2025"
+    ],
+    [
+     "sum",
+     "lng16",
+     "lng2016"
+    ],
+    [
+     "pct",
+     "lng_pct",
+     "lng26",
+     "lng25"
+    ],
+    [
+     "sum",
+     "cn26",
+     "cn2026"
+    ],
+    [
+     "sum",
+     "cn25",
+     "cn2025"
+    ],
+    [
+     "sum",
+     "cn16",
+     "cn2016"
+    ],
+    [
+     "pct",
+     "cn_pct",
+     "cn26",
+     "cn25"
+    ],
+    [
+     "ratio",
+     "lng_over_mx",
+     "lng26",
+     "mx26"
+    ],
+    [
+     "ratio",
+     "mx_grow16",
+     "mx26",
+     "mx16"
+    ],
+    [
+     "ratio",
+     "lng_grow16",
+     "lng26",
+     "lng16"
+    ]
+   ],
+   "tables": [
+    "eia_gas_trade_monthly"
+   ],
+   "careful": "EIA, US natural gas exports: by pipeline to Mexico and to Canada, and as LNG to all countries, million cubic feet, January to September of 2016, 2025 and 2026.",
+   "note": ""
+  },
+  {
+   "id": "q159",
+   "question": "Was last winter colder than the one before, counted in heating degree days?",
+   "status": "answered",
+   "sentence": "Milder: December 2025 to February 2026 counted 2,362 heating degree days across the contiguous US, -2.2% on the winter before (2,415). Its coldest day was 2026-01-24 (41); the winter before, 2025-01-21 (44). The table begins in 2024, so the decade's average cannot be counted.",
+   "figures": {
+    "w25": 2415.0,
+    "w26": 2362.0,
+    "pct": -2.194616977225672,
+    "d25": 90,
+    "d26": 90,
+    "cold26": 41.0,
+    "cold26_day": "2026-01-24",
+    "cold25": 44.0,
+    "cold25_day": "2025-01-21"
+   },
+   "spec": [
+    [
+     "sum",
+     "w25",
+     "w25"
+    ],
+    [
+     "sum",
+     "w26",
+     "w26"
+    ],
+    [
+     "pct",
+     "pct",
+     "w26",
+     "w25"
+    ],
+    [
+     "count",
+     "d25",
+     "w25"
+    ],
+    [
+     "count",
+     "d26",
+     "w26"
+    ],
+    [
+     "max",
+     "cold26",
+     "w26"
+    ],
+    [
+     "argmax",
+     "cold26_day",
+     "w26"
+    ],
+    [
+     "max",
+     "cold25",
+     "w25"
+    ],
+    [
+     "argmax",
+     "cold25_day",
+     "w25"
+    ]
+   ],
+   "tables": [
+    "noaa_cpc_degree_days_daily"
+   ],
+   "careful": "NOAA Climate Prediction Center, population-weighted heating degree days of the contiguous US, daily, December to February of 2024-25 and 2025-26. The table begins in January 2024, so no decade's average can be counted.",
+   "note": ""
+  },
+  {
+   "id": "q160",
+   "question": "How many households got help with their heating bills last year?",
+   "status": "refused",
+   "sentence": "Refused: no table of the warehouse holds the Low Income Home Energy Assistance Program (LIHEAP) or any other count of households helped with energy bills; doe_lead_energy_burden holds energy costs and incomes by income group, not assistance.",
+   "figures": {},
+   "spec": [],
+   "tables": [
+    "doe_lead_energy_burden"
+   ],
+   "careful": "",
+   "note": ""
+  }
+ ]
+}
