@@ -1,0 +1,108 @@
+{
+ "id": "calls_bars",
+ "kind": "bars",
+ "title": "Days Texas or California asked people to save electricity: none in 2025 or 2026",
+ "titleLines": 3,
+ "source": "Source: ERCOT's and CAISO's own grid notices, via ERW (grid_all_alerts). Days with at least one call to save power: ERCOT's conservation appeals and requests, CAISO's Flex Alerts. Counted to 15 October 2026.",
+ "rows": [
+  {
+   "label": "2019",
+   "value": 2,
+   "display": "2",
+   "tone": "mark",
+   "tick": true,
+   "name": "2019"
+  },
+  {
+   "label": "2020",
+   "value": 10,
+   "display": "10",
+   "tone": "mark",
+   "tick": true,
+   "name": "2020"
+  },
+  {
+   "label": "2021",
+   "value": 12,
+   "display": "12",
+   "tone": "mark",
+   "tick": true,
+   "name": "2021"
+  },
+  {
+   "label": "2022",
+   "value": 14,
+   "display": "14",
+   "tone": "mark",
+   "tick": true,
+   "name": "2022"
+  },
+  {
+   "label": "2023",
+   "value": 12,
+   "display": "12",
+   "tone": "mark",
+   "tick": true,
+   "name": "2023"
+  },
+  {
+   "label": "2024",
+   "value": 2,
+   "display": "2",
+   "tone": "mark",
+   "tick": true,
+   "name": "2024"
+  },
+  {
+   "label": "2025",
+   "value": 0,
+   "display": "0",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "2025"
+  },
+  {
+   "label": "2026",
+   "value": 0,
+   "display": "0",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "2026"
+  }
+ ],
+ "yMax": 20,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 10,
+   "label": "10"
+  },
+  {
+   "v": 20,
+   "label": "20 days"
+  }
+ ],
+ "ticker": {
+  "prefix": "",
+  "decimals": 0,
+  "suffix": "",
+  "series": 0,
+  "words": "days with a call to save power,\nTexas and California, in"
+ },
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 3,
+   "tickerIn": true
+  }
+ },
+ "facts": {
+  "question": "q57"
+ },
+ "frames": 300
+}

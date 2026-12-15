@@ -396,6 +396,8 @@ TITLE_WORDS.update({
         "average price of the enrichment services US reactor owners and operators bought in the year (EIA)",
     ("eia_capacity_factors_monthly", "eia_epa_cf:geothermal:all", "capacity_factor"): "US geothermal capacity factor in the month (EIA)",
     ("eia_capacity_factors_monthly", "eia_epa_cf:geothermal:all", "time_adjusted_capacity"): "US geothermal capacity in operation in the month (EIA)",
+    # chain 930 (C12): drawn when the monthly capacity stands level
+    ("eia_capacity_factors_annual", "eia_epa_cf:geothermal:all", "time_adjusted_capacity"): "US geothermal capacity in operation (the year's monthly average, EIA)",
 })
 # chain 825 (both verdicts on nuclear try 2, 6 and 6 of 10: "none of the charts measures the niche ... such as the NRC's
 # approved uprates by year"): series computed from an events table of the warehouse, each from its rows as they stand.
@@ -579,8 +581,9 @@ def measure_key(e):
     return ("id", e.get("id"))
 
 
-def one_chart_a_measure(picks, by_id, log=None):
-    """{trend: pick} without a pick whose series measures what a lower trend's pick measures, each refusal logged."""
+def one_chart_a_measure(picks, by_id, log=None, per_table=2):
+    """{trend: pick} without a pick whose series measures what a lower trend's pick measures, each refusal logged.
+    per_table (chain 930): the charts one table may give, two unless the niche's fit rule says more."""
     out, seen, tables = {}, {}, {}
     for n in sorted(picks):
         e = by_id.get(picks[n]["id"]) or {"id": picks[n]["id"]}
@@ -595,20 +598,20 @@ def one_chart_a_measure(picks, by_id, log=None):
         # chain 845 (both readers of storage try 5: "Texas is named and not measured"; the table's national total and
         # California had taken its two charts, and ERCOT's own series was refused as the third): a place's series takes
         # the chart of the national total of the same variable, which is the sum the places make
-        if t and tables.get(t, 0) >= 2 and not str(e.get("entity", "")).startswith("us:"):
+        if t and tables.get(t, 0) >= per_table and not str(e.get("entity", "")).startswith("us:"):
             tot = next((m for m in out if (by_id.get(out[m]["id"]) or {}).get("table") == t
                         and str((by_id.get(out[m]["id"]) or {}).get("entity", "")).startswith("us:")
                         and (by_id.get(out[m]["id"]) or {}).get("variable") == e.get("variable")), None)
             if tot is not None:
                 if log:
                     log(f"  trend {tot}: {out[tot]['id']} is the national total of what trend {n}'s series ({picks[n]['id']}) measures in one place, "
-                        f"and the table {t} has two charts; the place is drawn and the total is not")
+                        f"and the table {t} has {per_table} charts; the place is drawn and the total is not")
                 seen = {k_: v for k_, v in seen.items() if v[0] != tot}
                 del out[tot]
                 tables[t] -= 1
-        if t and tables.get(t, 0) >= 2:
+        if t and tables.get(t, 0) >= per_table:
             if log:
-                log(f"  trend {n}: {picks[n]['id']} would be the third chart from the table {t}; the trend is not drawn")
+                log(f"  trend {n}: {picks[n]['id']} would be chart {per_table + 1} from the table {t}; the trend is not drawn")
             continue
         if t:
             tables[t] = tables.get(t, 0) + 1
@@ -629,7 +632,16 @@ def title_of(table, entity, variable):
     where = str(entity).split(":", 1)[1] if ":" in str(entity) else str(entity)
     where = where.replace(":", ", ").replace("_", " ")
     where = {"us": "United States", "US": "United States", "us, all": "United States, all technologies", "nus": "United States"}.get(where, where)
+    # chain 930 (C37, the time to connect packet of chain 930: "... that began operating in the year (Berkeley Lab), ercot"):
+    # a grid's code is written as the grid writes its name
+    head, _, rest = where.partition(", ")
+    head = GRID_NAMES.get(head.lower(), head)
+    where = f"{head}, {rest}" if rest else head
     return f"{what}, {where}"
+
+
+GRID_NAMES = {"ercot": "ERCOT", "caiso": "CAISO", "pjm": "PJM", "miso": "MISO", "nyiso": "NYISO", "nyis": "NYISO",
+              "isone": "ISO-NE", "iso-ne": "ISO-NE", "isne": "ISO-NE", "spp": "SPP"}
 
 
 def part_months(df, table, entity):
@@ -868,6 +880,29 @@ def _num(v):
     return x if x == x and abs(x) != float("inf") else None
 
 
+# Chain 930 (C25, RNG try 2 of chain 930: "16,423,338 cellulosic biofuel (D3) RINs generated in September 2026, 85.6%
+# fewer than ... September 2025", from EPA's file of 14 October 2026, against 135,891,289 in August; D4, D5 and D6 held
+# their run that month). A table whose header says its latest figures are partial or change when reports are corrected
+# may end on a month still being reported: its last month is not drawn when it is below a third of the median of the
+# three months before it. Every other table, and any last value within that bound, is drawn as it is.
+STILL_REPORTED_WORDS = re.compile(r"\b(?:latest (?:year|month)s? (?:is|are) partial|figures change|still being reported|preliminary)\b", re.I)
+STILL_REPORTED_SHARE = 1 / 3
+
+
+def still_reported(entry, pts, head, log=None):
+    """The points without a last month still being reported (see STILL_REPORTED_WORDS); pts unchanged otherwise."""
+    if (len(pts) < 4 or str(entry.get("freq", "")).upper() not in ("P1M", "MONTHLY") or not STILL_REPORTED_WORDS.search(head or "")
+            or any(v is None for _, v in pts[-4:])):
+        return pts
+    before = sorted(v for _, v in pts[-4:-1])[1]
+    if before > 0 and pts[-1][1] < before * STILL_REPORTED_SHARE:
+        if log:
+            log(f"    {entry['id']}: {str(pts[-1][0])[:7]} is {pts[-1][1]:,.0f}, below a third of the three months before it "
+                f"(median {before:,.0f}), and the table says its latest figures are partial or change; not drawn")
+        return pts[:-1]
+    return pts
+
+
 def pull(entry, count, table_dir=None, log=None, raw_dir=None):
     """{id, source, title, unit, freq, url, retrieved, points: [[period, value]], cut, note}. Raises on a failure."""
     now = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d")
@@ -928,6 +963,7 @@ def pull(entry, count, table_dir=None, log=None, raw_dir=None):
             if log:
                 log(f"    {entry['id']}: {str(pts[-1][0])[:7]} had not ended when the table was retrieved ({retrieved}); not drawn")
             pts = pts[:-1]
+        pts = still_reported(entry, pts, head, log)
         url, note = f"erw:{entry['table']}", f"ERW table {entry['table']}"
     elif src == "EIA":
         key = os.environ.get("EIA_API_KEY") or _env_key("EIA_API_KEY")

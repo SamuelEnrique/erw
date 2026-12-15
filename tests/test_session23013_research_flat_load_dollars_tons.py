@@ -177,7 +177,13 @@ class TheNumbers(General):
     def test_no_grid_with_enough_hours_is_a_refusal_that_gives_the_counts(self):
         with tempfile.TemporaryDirectory() as d:
             tables(d, ciso_lacks=1000, erco_rate_hours=7000)
+            # session 23101 (the eleventh thirty's mc01): with dollars and CO2 asked and every grid holding its price, the dollars are given
+            # and the CO2 is named as not held with its counts; asked for the CO2 alone, the refusal gives the counts as before
             card = engine.answer(f"What did a flat 100 MW load pay in ERCOT against CAISO in {YEAR}, and the CO2?", in_dir=d, log=lambda *a: None)
+            self.assertEqual(card["id"], "flat_load_dollars_tons")
+            self.assertIn("Its CO2 is not given: ERCOT's hourly CO2 rate is held in 7,000 of the period's 8,760 hours, CAISO's in 7,760, under the "
+                          "95 percent", card["subtitle"])
+            card = engine.answer(f"How many tons of CO2 did a flat 100 MW load carry in ERCOT against CAISO in {YEAR}?", in_dir=d, log=lambda *a: None)
             self.assertEqual(card["id"], "research_refusal")
             self.assertIn("95 percent", card["refusal"])
             self.assertIn("7,000 of 8,760", card["refusal"])

@@ -130,11 +130,16 @@ NICHES = [
      # cut 541 requests to 177 before they reached the queue report the series counts, and its completions stood flat):
      # the nation's flows of one publisher, Berkeley Lab: MW withdrawn, MW entering, and the projects that reached operation
      # (its own sample's count; the durations' MW is not offered, series.DERIVED_OK)
-     "own": [own("lbnl_interconnection_queue", r"lbnl_withdrawn:US", r"withdrawn_mw", "US requests withdrawn", "MW withdrawn from US queues in the year (Berkeley Lab, by withdrawal date; requests with no date in no year)"),
-             own("lbnl_interconnection_queue", r"lbnl_withdrawn:US", r"withdrawn_count", "US requests withdrawn", "requests withdrawn from US queues in the year (Berkeley Lab, by withdrawal date)"),
-             own("interconnection_queue_summary", r"queue:us:all", r"mw_entered", "US MW entering", "MW of requests entering US queues in the year (Berkeley Lab)"),
-             own("interconnection_durations_summary", r"lbnl_durations:us", r"projects", "US projects reaching operation", "projects that began operating in the year in Berkeley Lab's sample, US")],
-     "near": [own("iso_queue_snapshot_summary", r"iso_queue:caiso", r"withdrawn_count", "CAISO requests withdrawn", "requests withdrawn from CAISO's queue in the year, by its own dates"),
+     # chain 930 (C32, both readers of queue try 3 of chain 930, 5 and 5: the lead chart's 429,419 MW withdrawn in 2025,
+     # summed by withdrawal date, stood beside Berkeley Lab's own "more than 750 GW"; the public file dates no withdrawal of
+     # many requests, so a sum by date leaves them out of every year, and the readers' arithmetic (the active queue's fall
+     # plus the MW entering) agrees with the publisher. Until a table holds Berkeley Lab's yearly withdrawn total, the dated
+     # sums are near, not the niche's own; the sample of projects that reached operation is a sample's size, near too)
+     "own": [own("interconnection_queue_summary", r"queue:us:all", r"mw_entered", "US MW entering", "MW of requests entering US queues in the year (Berkeley Lab)")],
+     "near": [own("lbnl_interconnection_queue", r"lbnl_withdrawn:US", r"withdrawn_mw", "US requests withdrawn (dated only)", "MW withdrawn from US queues in the year, requests with a withdrawal date only (Berkeley Lab's file dates many withdrawals not at all)"),
+              own("lbnl_interconnection_queue", r"lbnl_withdrawn:US", r"withdrawn_count", "US requests withdrawn (dated only)", "requests withdrawn from US queues in the year, requests with a withdrawal date only"),
+              own("interconnection_durations_summary", r"lbnl_durations:us", r"projects", "projects in Berkeley Lab's sample", "projects that began operating in the year in Berkeley Lab's sample, US (a sample's size)"),
+              own("iso_queue_snapshot_summary", r"iso_queue:caiso", r"withdrawn_count", "CAISO requests withdrawn", "requests withdrawn from CAISO's queue in the year, by its own dates"),
               own("interconnection_durations_summary", r"lbnl_durations:us", r"median_months", "median months to operation", "median months from request to operation, US")]},
     {"key": "generator_time_to_connect", "name": "Time to connect new power plants to the grid",
      "names": ["time to connect new power plants", "time to connect new power plants to the grid", "generator interconnection delays",
@@ -144,7 +149,11 @@ NICHES = [
      # months stood beside the nation's 61 unnamed); and not Berkeley Lab's withdrawals by withdrawal date, which count
      # only the requests that carry one (429 GW in 2025, where Berkeley Lab's report says more than 750)
      "own": [own("interconnection_durations_summary", r"lbnl_durations:us", r"median_months", "median months to operation", "median months from interconnection request to operation, US, by the year projects began operating (Berkeley Lab)"),
-             own("interconnection_queue_summary", r"queue:us:all", r"mw_entered", "MW entering the queue", "MW of requests entering US interconnection queues in the year")],
+             own("interconnection_queue_summary", r"queue:us:all", r"mw_entered", "MW entering the queue", "MW of requests entering US interconnection queues in the year"),
+             # chain 930 (C36, both readers of time to connect try 1 of chain 930: "the wait by region, ERCOT and CAISO at
+             # least", "ERCOT and CAISO durations against the national median"): ERCOT's own median, named as ERCOT's, after
+             # the nation's (ERCOT's figures may be shown; the grids held for a license are never drawn)
+             own("interconnection_durations_summary", r"lbnl_durations:ercot", r"median_months", "ERCOT median months to operation", "median months from interconnection request to operation, ERCOT, by the year projects began operating (Berkeley Lab)")],
      # chain 905 (both readers of time to connect try 2: "875 MW in 2015" of agreements for the whole country): the
      # agreements by year count the requests whose agreement date Berkeley Lab's file records, few in the early years;
      # not the nation's agreements, and not drawn as such
@@ -201,17 +210,27 @@ NICHES = [
      "names": ["public ev fast charging in the us", "public ev fast charging", "ev fast charging", "electric vehicle fast charging", "ev charging networks"],
      "question": "How many public fast-charging ports does the US have each year, and how many electric vehicles do they serve?",
      "own": [own("afdc_station_counts_annual", r"afdc_st:US", r"ev_ports_dc_fast", "US DC fast ports", "public DC fast charging ports in the US near each year's end (DOE AFDC)"),
-             own("afdc_station_counts_annual", r"afdc_st:US", r"ev_locations", "US charging locations", "public EV charging locations in the US near each year's end"),
              own("afdc_vehicle_registrations_annual", r"afdc_reg:US", r"registrations_ev", "US EV registrations", "battery electric vehicles registered in the US (DOE AFDC)")],
-     "near": [own("afdc_station_counts_annual", r"afdc_st:US", r"ev_ports_level2", "US Level 2 ports", "public Level 2 ports")]},
+     # chain 930 (both readers of EV try 2 of chain 930: trend 2 counted every public charging location, mostly Level 2,
+     # which the report's own scope leaves out; AFDC's table gives no count of fast charging locations): near, not drawn
+     "near": [own("afdc_station_counts_annual", r"afdc_st:US", r"ev_ports_level2", "US Level 2 ports", "public Level 2 ports"),
+              own("afdc_station_counts_annual", r"afdc_st:US", r"ev_locations", "US charging locations", "public EV charging locations in the US, Level 2 among them")]},
     {"key": "wood_pellets", "name": "US wood pellet production for export",
      "names": ["us wood pellet production for export", "wood pellets", "wood pellet exports", "us wood pellets"],
      "question": "How much wood pellet capacity operates in the US, and what do pellets sell for at home and abroad?",
      "own": [own("eia_wood_pellets_monthly", r"eia_wood_pellets:export:US", r"export_price", "pellet export price", "the price of US wood pellet exports (EIA)"),
-             own("eia_wood_pellets_monthly", r"eia_wood_pellets:sales:US-TOTAL", r"domestic_price", "pellet domestic price", "the price of wood pellets sold in the US (EIA)"),
-             own("eia_wood_pellets_monthly", r"eia_wood_pellets:capacity:US-TOTAL", r"facilities", "pellet plants", "US wood pellet plants operating (EIA)")],
-     "near": []},
-    {"key": "uranium_fuel", "name": "Uranium and enrichment for US reactors",
+             ],
+     # chain 930 (wood pellets try 1 of chain 930, the agent writer: the plants operating, the niche's own production, not
+     # drawn, since at most two charts come from one table and the domestic price stood before it: C20 put the plants
+     # second); C38 (both readers of wood pellets try 2 of chain 930, 5 and 4: "Trend 2 is off the niche", the plants
+     # counted are every US pellet plant, mostly mills of heating pellets for the home market, and export tonnage, the
+     # niche's measure, is not a series the warehouse holds): the plants and the price at home are near, not drawn
+     "near": [own("eia_wood_pellets_monthly", r"eia_wood_pellets:capacity:US-TOTAL", r"facilities", "pellet plants", "US wood pellet plants operating, every plant (EIA)"),
+              own("eia_wood_pellets_monthly", r"eia_wood_pellets:sales:US-TOTAL", r"domestic_price", "pellet domestic price", "the price of wood pellets sold in the US (EIA)")]},
+    # chain 930 (uranium try 1 of chain 930, the agent writer: enrichment, half the niche, never drawn: its two series sit
+    # in the one table that holds the uranium series, and at most two charts came from one table): every series of this
+    # niche's own is in EIA's one Uranium Marketing Annual table, so three charts may come from it
+    {"key": "uranium_fuel", "name": "Uranium and enrichment for US reactors", "per_table": 3,
      "names": ["uranium and enrichment for us reactors", "uranium supply", "nuclear fuel supply", "uranium enrichment", "haleu"],
      "question": "Where does the uranium and enrichment US reactors buy come from, and at what price?",
      "own": [own("eia_uranium_marketing_annual", r"eia_uranium:us", r"purchased_foreign_origin", "uranium of foreign origin bought", "uranium of foreign origin bought by US reactor owners and operators (EIA)"),
@@ -224,6 +243,12 @@ NICHES = [
      "question": "How much geothermal power does the US generate and have in operation, and is it growing?",
      "own": [outside("eia:generation:GEO", "US geothermal generation", "US net generation from geothermal, all sectors (EIA)"),
              own("eia_capacity_factors_monthly", r"eia_epa_cf:geothermal:all", r"time_adjusted_capacity", "US geothermal capacity", "US geothermal capacity in operation, monthly (EIA)"),
+             # chain 930 (geothermal try 1 of chain 930, the agent writer: "call A asks for three trends where the list allows;
+             # the list holds the capacity in operation, but the packet gives no values for it"): the monthly capacity stands
+             # level from May to December 2025 (2,683.9 MW) and is not drawn, while EIA's yearly figure of the same measure
+             # moves (2,523.0 MW in 2015, 2,681.2 MW in 2025); one measure counts once, so the yearly series is drawn only
+             # when the monthly one is not
+             own("eia_capacity_factors_annual", r"eia_epa_cf:geothermal:all", r"time_adjusted_capacity", "US geothermal capacity", "US geothermal capacity in operation, yearly (EIA)"),
              own("eia_capacity_factors_monthly", r"eia_epa_cf:geothermal:all", r"capacity_factor", "US geothermal capacity factor", "US geothermal capacity factor, monthly (EIA)")],
      "near": []},
 ]
@@ -304,12 +329,12 @@ def offered(cat):
     return [e for e in cat if not HELD.search(f"{e['id']} {e.get('title', '')}")]
 
 
-def _count(fits):
-    """The fits a run can draw: one a measure, at most PER_TABLE from one table, in the order given."""
+def _count(fits, per_table=PER_TABLE):
+    """The fits a run can draw: one a measure, at most per_table from one table, in the order given."""
     out, measures, tables = [], set(), {}
     for f in fits:
         t = f.get("table") or f["id"]
-        if f["measure"] in measures or tables.get(t, 0) >= PER_TABLE:
+        if f["measure"] in measures or tables.get(t, 0) >= per_table:
             continue
         measures.add(f["measure"])
         tables[t] = tables.get(t, 0) + 1
@@ -368,7 +393,8 @@ def check(niche, cat, today=None, table_dir=None):
                     fits.append({"id": e["id"], "title": e.get("title", ""), "measure": sr.measure_key(e), "what": "shares the words " + ", ".join(sorted(hit)),
                                  "table": e.get("table"), "span": e.get("span", ""), "n": e.get("n", 0)})
         how, question = "words", ""
-    drawable = _count(fits)
+    per_table = (entry or {}).get("per_table", PER_TABLE)      # chain 930 (C21)
+    drawable = _count(fits, per_table)
     if len(near) < 3:      # then the catalog's nearest by the niche's words, not already named, from a US publisher's table
         named = {x["id"] for x in fits + near} | {u.get("id") for u in unfit}
         want = sr._words(niche) - sr.PLACE_WORDS
@@ -391,7 +417,7 @@ def check(niche, cat, today=None, table_dir=None):
             refusal = (f"Thesis Builder does not write \"{name}\": it is not among the niches whose own question is written down, and "
                        f"{len(drawable)} current series of the warehouse share two of its words. Held nearest: {held}.")
     return {"niche": niche, "key": entry["key"] if entry else None, "name": entry["name"] if entry else niche, "how": how, "question": question,
-            "fits": fits, "drawable": drawable, "unfit": unfit, "near": near, "ok": ok, "refusal": refusal}
+            "fits": fits, "drawable": drawable, "unfit": unfit, "near": near, "ok": ok, "refusal": refusal, "per_table": per_table}
 
 
 def own_ids(niche):

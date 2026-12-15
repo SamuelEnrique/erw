@@ -1,0 +1,142 @@
+{
+ "id": "calls_run",
+ "kind": "run",
+ "title": "Texas last asked people to save power in January 2024, California in 2022",
+ "titleLines": 3,
+ "source": "Source: ERCOT's and CAISO's own grid notices, via ERW (grid_all_alerts). Days with at least one call to save power: ERCOT's conservation appeals and requests, CAISO's Flex Alerts. Counted to 15 October 2026.",
+ "x": [
+  "2019",
+  "2020",
+  "2021",
+  "2022",
+  "2023",
+  "2024",
+  "2025",
+  "2026"
+ ],
+ "xTicks": [
+  {
+   "i": 0,
+   "label": "2019"
+  },
+  {
+   "i": 1,
+   "label": "2020"
+  },
+  {
+   "i": 2,
+   "label": "2021"
+  },
+  {
+   "i": 3,
+   "label": "2022"
+  },
+  {
+   "i": 4,
+   "label": "2023"
+  },
+  {
+   "i": 5,
+   "label": "2024"
+  },
+  {
+   "i": 6,
+   "label": "2025"
+  },
+  {
+   "i": 7,
+   "label": "2026"
+  }
+ ],
+ "yMax": 14,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 5,
+   "label": "5"
+  },
+  {
+   "v": 10,
+   "label": "10 days"
+  },
+  {
+   "v": 14,
+   "label": ""
+  }
+ ],
+ "series": [
+  {
+   "name": "Texas",
+   "tone": "cardinal",
+   "values": [
+    1,
+    0,
+    4,
+    3,
+    12,
+    2,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "California",
+   "tone": "ink",
+   "values": [
+    1,
+    10,
+    8,
+    11,
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "noBand": true,
+ "ticker": {
+  "prefix": "",
+  "decimals": 0,
+  "suffix": "",
+  "series": 0,
+  "words": "days Texas's grid asked people\nto save power, in"
+ },
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 3
+  }
+ },
+ "facts": {
+  "question": "q57",
+  "days": {
+   "ercot": [
+    1,
+    0,
+    4,
+    3,
+    12,
+    2,
+    0,
+    0
+   ],
+   "caiso": [
+    1,
+    10,
+    8,
+    11,
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ "frames": 300
+}

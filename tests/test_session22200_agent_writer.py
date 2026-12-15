@@ -78,6 +78,9 @@ class WhoPays(unittest.TestCase):
         self.assertIn("led by BlackRock's Global Infrastructure Partners", got)
         self.assertNotIn("**", got)
         self.assertEqual(EV.payer_passage("The project reached a final investment decision. Lenders were pleased."), "")
+        # the curtailment packet of chain 930: a research group led by a professor is no one who pays
+        self.assertEqual(EV.payer_passage("The research group led by Professor Martin Green has published Version 69 of the solar cell efficiency tables"), "")
+        self.assertTrue(EV.payer_passage("The Series B round was led by Breakthrough Energy Ventures with participation from others"))
         self.assertEqual(EV.payer_passage(""), "")
 
     def test_money_events_only(self):
@@ -112,9 +115,6 @@ class WhoPays(unittest.TestCase):
         self.assertEqual(offered[0]["payers"], "")
         self.assertNotIn("Who pays", EV.notes_block(offered, store))
 
-
-if __name__ == "__main__":
-    unittest.main()
 
 
 class PeakEvents(unittest.TestCase):
@@ -227,8 +227,87 @@ class FitPicks(unittest.TestCase):
         entry = FIT.match("Projects that leave the interconnection queue")
         tables = [r["table"] for r in entry["own"]]
         self.assertNotIn("iso_queue_snapshot_summary", tables)
-        self.assertEqual([r["measure"] for r in entry["own"]],
-                         ["US requests withdrawn", "US requests withdrawn", "US MW entering", "US projects reaching operation"])
+        # C32 (queue try 3 of chain 930) took the dated withdrawal sums and the sample's size out of the niche's own series
+        self.assertEqual([r["measure"] for r in entry["own"]], ["US MW entering"])
+
+    def test_geothermal_draws_the_yearly_capacity_when_the_monthly_stands_level(self):
+        """C12, geothermal try 1 of chain 930 (the agent writer): two trends, the capacity in operation listed with no values."""
+        cat = [{"id": "erw:eia_capacity_factors_monthly|eia_epa_cf:geothermal:all|time_adjusted_capacity", "source": "ERW",
+                "table": "eia_capacity_factors_monthly", "entity": "eia_epa_cf:geothermal:all", "variable": "time_adjusted_capacity", "freq": "P1M"},
+               {"id": "erw:eia_capacity_factors_annual|eia_epa_cf:geothermal:all|time_adjusted_capacity", "source": "ERW",
+                "table": "eia_capacity_factors_annual", "entity": "eia_epa_cf:geothermal:all", "variable": "time_adjusted_capacity", "freq": "P1Y"}]
+        months = [f"{2024 + (m // 12)}-{m % 12 + 1:02d}-01" for m in range(24)]
+        pts = {"eia_capacity_factors_monthly": [[d, 2695.5 if i < 16 else 2683.9] for i, d in enumerate(months)],
+               "eia_capacity_factors_annual": [[f"{y}-01-01", v] for y, v in zip(range(2015, 2026),
+                                               [2523.0, 2516.6, 2460.4, 2391.5, 2535.2, 2561.5, 2588.5, 2616.0, 2670.6, 2690.2, 2681.2])]}
+        import datetime as dt
+        from unittest import mock
+        with mock.patch.object(FIT, "_points", lambda e, table_dir: pts[e["table"]]):
+            got = FIT.check("Geothermal power in the US", cat, dt.date(2026, 12, 15), "tables")
+        self.assertEqual([d["table"] for d in got["drawable"]], ["eia_capacity_factors_annual"])
+        self.assertIn("level since", [u for u in got["unfit"] if u.get("table") == "eia_capacity_factors_monthly"][0]["why"])
+
+    def test_ev_draws_no_count_of_every_charging_location(self):
+        """C13, EV try 2 of chain 930 (both readers): trend 2 counted every public location, mostly Level 2."""
+        entry = FIT.match("Public EV fast charging in the US")
+        self.assertNotIn("ev_locations", [r["variable"] for r in entry["own"]])
+        self.assertIn("ev_locations", [r["variable"] for r in entry["near"]])
+
+    def test_pellets_draw_the_plants_before_the_domestic_price(self):
+        """C20, wood pellets try 1 of chain 930 (the agent writer): the plants operating not drawn."""
+        entry = FIT.match("US wood pellet production for export")
+        # C38 (both readers of wood pellets try 2): the plants and the price at home are near; the export price alone is drawn
+        self.assertEqual([r["variable"] for r in entry["own"]], ["export_price"])
+        self.assertEqual([r["variable"] for r in entry["near"]], ["facilities", "domestic_price"])
+
+    def test_the_queue_does_not_lead_with_a_dated_sum(self):
+        """C32, both readers of queue try 3 of chain 930: 429,419 MW by withdrawal date against Berkeley Lab's >750 GW."""
+        e = FIT.match("Projects that leave the interconnection queue")
+        own_vars = [r["variable"] for r in e["own"]]
+        near_vars = [r["variable"] for r in e["near"]]
+        self.assertNotIn("withdrawn_mw", own_vars)
+        self.assertNotIn("withdrawn_count", own_vars)
+        self.assertIn("withdrawn_mw", near_vars)
+        self.assertEqual(own_vars, ["mw_entered"])
+
+    def test_time_to_connect_draws_ercot_s_wait_named_as_ercot_s(self):
+        """C36 and C37, both readers of time to connect try 1 of chain 930: the wait in ERCOT against the nation's."""
+        e = FIT.match("Time to connect new power plants to the grid")
+        self.assertIn(("interconnection_durations_summary", "lbnl_durations:ercot", "median_months"),
+                      [(r["table"], r["entity"], r["variable"]) for r in e["own"]])
+        S = R.sr
+        t = S.title_of("interconnection_durations_summary", "lbnl_durations:ercot", "median_months")
+        self.assertTrue(t.endswith(", ERCOT"), t)
+        self.assertTrue(S.title_of("interconnection_queue_summary", "queue:ercot:all", "mw_entered").endswith("ERCOT, all"))
+
+    def test_uranium_draws_three_charts_from_its_one_table(self):
+        """C21, uranium try 1 of chain 930 (the agent writer): enrichment never drawn, two charts a table."""
+        self.assertEqual(FIT.match("Uranium and enrichment for US reactors").get("per_table"), 3)
+        fits = [{"id": f"u{i}", "table": "eia_uranium_marketing_annual", "measure": m} for i, m in enumerate(["a", "b", "c", "d"])]
+        self.assertEqual([f["id"] for f in FIT._count(fits, 3)], ["u0", "u1", "u2"])
+        self.assertEqual([f["id"] for f in FIT._count(fits)], ["u0", "u1"])
+
+    def test_a_month_still_being_reported_is_not_drawn(self):
+        """C25, RNG try 2 of chain 930: D3 RINs of September 2026, 16.4 million against 135.9 million in August."""
+        sr = FIT.sr
+        head = "# The file runs through 2026-09; the latest year is partial, and EPA's figures change when reports are corrected."
+        e = {"id": "erw:epa_rfs_rins_monthly|epa_rfs:d3|rins_generated", "freq": "P1M"}
+        pts = [("2026-06-01", 130226112.0), ("2026-07-01", 133743623.0), ("2026-08-01", 135891289.0), ("2026-09-01", 16423338.0)]
+        seen = []
+        self.assertEqual(sr.still_reported(e, pts, head, seen.append)[-1][0], "2026-08-01")
+        self.assertIn("not drawn", seen[0])
+        self.assertEqual(sr.still_reported(e, pts, "# A table that says nothing of revisions.", None), pts)      # only when the table says so
+        d6 = pts[:3] + [("2026-09-01", 119270730.0)]
+        self.assertEqual(sr.still_reported(e, d6, head, None), d6)      # a fall within the bound is drawn
+        self.assertEqual(sr.still_reported(dict(e, freq="P1Y"), pts, head, None), pts)
+
+    def test_the_assembly_keeps_a_niche_s_cap(self):
+        sr = FIT.sr
+        by_id = {f"u{i}": {"id": f"u{i}", "source": "ERW", "table": "eia_uranium_marketing_annual", "entity": "eia_uranium:us", "variable": v}
+                 for i, v in enumerate(["purchased_foreign_origin", "price_purchased_total", "enrichment_foreign_origin"])}
+        picks = {n + 1: {"id": f"u{n}"} for n in range(3)}
+        self.assertEqual(sorted(sr.one_chart_a_measure(picks, by_id, None, per_table=3)), [1, 2, 3])
+        self.assertEqual(sorted(sr.one_chart_a_measure(picks, by_id, None)), [1, 2])
 
 
 class PolicyPick(unittest.TestCase):
@@ -246,3 +325,308 @@ class PolicyPick(unittest.TestCase):
         with open(os.path.join(ROOT, "warehouse", "thesis", "run.py"), encoding="utf-8") as f:
             text = f.read()
         self.assertIn("is picked before an application, a notice", text)
+
+
+class WhoOwns(unittest.TestCase):
+    """C10, LNG try 1 of chain 930 (both readers, 4 and 4): ten company rows "Not stated" while the store's pages named
+    the owners (Golden Pass's joint venture, Southern LNG's parent, XRG's)."""
+
+    def test_the_line_that_names_who_owns_a_party(self):
+        text = ("Golden Pass LNG shipped its first cargo in April. Golden Pass LNG was developed by a joint venture of QatarEnergy "
+                "(70% ownership) and ExxonMobil (30% ownership), bearing the same name")
+        got = EV.owner_passage(text, ["Golden Pass LNG"])
+        self.assertTrue(got.startswith("Golden Pass LNG was developed by a joint venture of QatarEnergy"), got)
+        slng = "SLNG states that it is a wholly owned indirect subsidiary of Kinder Morgan, Inc. Southern LNG Company filed in 2025."
+        self.assertIn("Kinder Morgan", EV.owner_passage(slng + " Southern LNG is the applicant, a subsidiary of Kinder Morgan, Inc.", ["Southern LNG Company"]))
+
+    def test_a_line_about_another_company_or_no_owner_is_none(self):
+        self.assertEqual(EV.owner_passage("Cheniere Partners is a subsidiary of Cheniere Energy, Inc. and runs Sabine Pass.", ["Golden Pass LNG"]), "")
+        self.assertEqual(EV.owner_passage("Golden Pass LNG shipped its first cargo on 22 April 2026 from Sabine Pass, Texas.", ["Golden Pass LNG"]), "")
+
+    def test_register_carries_the_owners_to_the_notes(self):
+        url = "https://www.eia.gov/todayinenergy/detail.php?id=67564"
+        store = {"events": [{"date": "2026-04-22", "rank": 1, "kind": "construction, first operation or restart step", "parties": "Golden Pass LNG",
+                             "what": "Golden Pass LNG shipped its first cargo.",
+                             "sources": [{"url": url, "title": "Golden Pass ships first cargo", "passages": ["Golden Pass LNG shipped its first cargo"]}]}]}
+        page = "Golden Pass LNG was developed by a joint venture of QatarEnergy (70% ownership) and ExxonMobil (30% ownership), bearing the same name"
+        import datetime as dt
+        r = Stand()
+        offered = EV.register(r, store, dt.date(2026, 12, 15), pages={url: page})
+        self.assertTrue(offered[0]["owners"].startswith("Golden Pass LNG was developed by a joint venture"))
+        self.assertEqual(r.sources[url]["cited"][0], offered[0]["owners"])      # read first: a source shows three passages
+        self.assertIn("Who owns, in its page's words: \"Golden Pass LNG was developed by a joint venture of QatarEnergy", EV.notes_block(offered, store))
+
+
+class JointVentures(unittest.TestCase):
+    """C28, both readers of LNG try 2 of chain 930: Cameron LNG and Golden Pass, joint ventures, written Subsidiary."""
+
+    def stand(self, passage):
+        r = Stand()
+        r.source("https://www.eia.gov/x", cited=passage)
+        return r
+
+    def test_a_company_a_passage_calls_a_joint_venture(self):
+        r = self.stand("Golden Pass LNG was developed by a joint venture of QatarEnergy and ExxonMobil, which own 70% and 30%.")
+        self.assertTrue(R.joint_venture("Golden Pass LNG", r))
+        r = self.stand("Cameron LNG, a joint venture of Sempra Infrastructure, TotalEnergies, Mitsui and Japan LNG Investment, operates three trains.")
+        self.assertTrue(R.joint_venture("Cameron LNG", r))
+
+    def test_a_company_that_formed_one_is_not(self):
+        r = self.stand("Sempra Infrastructure formed a joint venture with TotalEnergies for the expansion.")
+        self.assertEqual(R.joint_venture("Sempra Infrastructure", r), "")
+        r = self.stand("Kinder Morgan is a joint venture partner in Elba Liquefaction.")
+        self.assertEqual(R.joint_venture("Kinder Morgan", r), "")
+
+    def test_the_assembly_reads_it(self):
+        src = open(os.path.join(ROOT, "warehouse", "thesis", "run.py"), encoding="utf-8").read()
+        self.assertIn('jv = joint_venture(name, r) if status == "Subsidiary" else ""', src)
+
+
+class WhatAnOrderDecides(unittest.TestCase):
+    """C11, LNG try 1 of chain 930 (both readers): "Trains 4 and 5, authorized at 515 Bcf/yr" for DOE's order of 30 April
+    2026, which vacated Train 5 and cut the volume to 350 Bcf/yr; the passages shown were the order's opening."""
+
+    ORDER = ("ORDER ........................................ 17 I. INTRODUCTION AND BACKGROUND On May 29, 2025, Cameron LNG filed a request. "
+             "Cameron LNG asks DOE to amend Order No. 3846 as follows: (1) To extend Cameron LNG's existing deadline to commence non-FTA "
+             "exports from May 5, 2026, to March 16, 2033; (2) To vacate 165 Bcf/yr of the 515 Bcf/yr authorized export volume, so that "
+             "Cameron LNG is authorized to export LNG in a volume equivalent to 350 Bcf/yr of natural gas. Previously the Expansion "
+             "Project was authorized for Trains 4 and 5 at 515 Bcf/yr.")
+
+    def test_the_order_s_parts_are_read(self):
+        got = EV.decision_passage(self.ORDER)
+        self.assertIn("as follows: (1) To extend Cameron LNG's existing deadline", got)
+        self.assertNotIn("ORDER ....", got)      # the table of contents is not read
+        self.assertIn("(2) To vacate 165 Bcf/yr", got)
+
+    def test_an_agency_s_grant_is_read_and_a_page_with_none_gives_none(self):
+        self.assertIn("DOE grants the requested FTA authorization",
+                      EV.decision_passage("Plaquemines Expansion seeks the FTA authorization for 20 years. The FTA portion falls within "
+                                          "section 3(c), and therefore, DOE grants the requested FTA authorization without modification or delay."))
+        self.assertEqual(EV.decision_passage("Golden Pass LNG shipped its first cargo on 22 April 2026, the ninth US terminal to do so."), "")
+
+    def test_register_reads_the_decision_first(self):
+        url = "https://www.energy.gov/sites/default/files/2026-04/ord3846-C.pdf"
+        store = {"events": [{"date": "2026-04-30", "rank": 2, "kind": "order or decision of a regulator, a commission, a governor or a court",
+                             "parties": "Cameron LNG", "what": "The Department of Energy granted Cameron LNG an extension of its export commencement deadline.",
+                             "sources": [{"url": url, "title": "Order 3846-C", "passages": ["Previously the Expansion Project was authorized for Trains 4 and 5."]}]}]}
+        import datetime as dt
+        r = Stand()
+        EV.register(r, store, dt.date(2026, 12, 15), pages={url: self.ORDER})
+        self.assertIn("(2) To vacate 165 Bcf/yr", r.sources[url]["cited"][0])
+
+
+
+class CallBDeals(unittest.TestCase):
+    """C14 and C15, EV try 2 of chain 930 (both readers, 5 and 5): no deal of the year in Capital; IONNA, a joint venture,
+    written "Subsidiary"; lenders a release names written "not named". C16: three titles "rose every year"."""
+
+    SRC = open(os.path.join(ROOT, "warehouse", "thesis", "run.py"), encoding="utf-8").read()
+
+    def test_a_sale_is_its_whole_price_and_a_decision_is_no_round(self):
+        """C27, both readers of LNG try 2 of chain 930: Sempra's cash at closing alone; Delfin's project cost as a round."""
+        self.assertIn("A sale's or a merger's amount is its whole price as the cited filing gives it", self.SRC)
+        self.assertIn("decision (project cost)", self.SRC)
+
+    def test_every_operating_asset_s_owner_is_a_company(self):
+        """C29, both readers of LNG try 2 of chain 930: Freeport LNG and Cove Point had no row."""
+        self.assertIn("the owner of every operating asset of the niche the notes or the series name", self.SRC)
+
+    def test_no_event_joined_to_a_value_by_time_words(self):
+        """C26, both readers of LNG try 2 of chain 930: the March export high "came after" the Strait of Hormuz closed."""
+        self.assertIn("A series' value is never joined to an event by words of time", self.SRC)
+
+    def test_the_second_pass_reads_filings_and_what_ended(self):
+        """C34, RNG try 2 (Montauk's facility in its 10-Q) and EV try 3 (the 30C credit's end): the second research pass."""
+        text = R.MARKET_RESEARCH_2.format(today="15 December 2026", since="15 December 2025", notes="(notes)")
+        self.assertIn("read its own filings of the twelve months", text)
+        self.assertIn("that ended, expired or was repealed from 15 December 2025 to today", text)
+
+    def test_a_sale_of_tax_credits_is_not_a_round(self):
+        """C33, RNG try 2 (Aemetis's 45Z sale as a round) and EV try 3 (two small grants to Tesla as capital rows)."""
+        self.assertIn("kind \\\"sale of tax credits\\\", never a round", self.SRC)
+        self.assertIn("a grant program's award to a listed company is a fact of the last twelve months or of ", self.SRC)
+
+    def test_a_law_is_given_by_every_section_that_bears_on_the_niche(self):
+        """C40 and C41, both readers of time to connect try 2 of chain 930: one section of four; six orders as PJM's."""
+        self.assertIn("event names each of them in a clause, not the first alone", self.SRC)
+        self.assertIn("the event says so and names how many, never one party's order alone", self.SRC)
+
+    def test_a_seasonal_series_is_titled_against_the_same_month(self):
+        """C42, C43 and C44, both readers of curtailment try 2 of chain 930: a spring peak as a trend; a start of
+        construction as a round; two of the parties to Markets+ named."""
+        self.assertIn("never by a fall from or a rise to the same year's seasonal peak", self.SRC)
+        self.assertIn("start of construction (project cost)", self.SRC)
+        self.assertIn("gives how many there are and names them as the passage does", self.SRC)
+
+    def test_a_merger_in_the_year_and_the_pace_so_far(self):
+        """C46 and C47, both readers of EV try 4 of chain 930: Revel's merger into Voltera missed; 2026's ports added so far
+        not set against 2025's."""
+        self.assertIn("a company merged or bought is written as part of its new owner from that date", self.SRC)
+        self.assertIn("year's gain so far against the whole gain of the year before", self.SRC)
+        self.assertIn("a company merged or bought", R.MARKET_RESEARCH_2)
+
+    def test_a_part_of_a_whole_is_titled_by_its_share(self):
+        """C48 and C49, both readers of uranium try 2 of chain 930: a part that fell as the whole fell titled a fall,
+        Russia's rising share hidden; the year's last releases missing."""
+        self.assertIn("a part that fell only as the whole fell is never titled as a fall", self.SRC)
+        self.assertIn("whose share moved the other way, the Fact says so with both shares", self.SRC)
+        self.assertIn("news releases of the last sixty days", R.MARKET_RESEARCH_2)
+
+    def test_the_first_value_drawn_is_no_high_and_a_condition_is_whole(self):
+        """C50 and C51, both readers of RNG try 3 of chain 930: the window's first week as its high; one part of a
+        two-part covenant."""
+        self.assertIn("is the first value drawn, the Fact never names it as a high or a", self.SRC)
+        self.assertIn("gives every part, never one alone", self.SRC)
+
+    def test_a_change_under_one_percent_is_little_changed(self):
+        """C39, both readers of geothermal try 2 of chain 930: 9.0 MW (0.3%) written as a fall after years of rises."""
+        self.assertIn("written as little changed, never as a ", self.SRC)
+        s = {"points": [["2024-01-01", 2695.5], ["2025-01-01", 2686.5]], "freq": "P1Y", "title": "geothermal capacity, United States"}
+        self.assertEqual(R.title_direction("Geothermal capacity in operation was little changed in 2025", s),
+                         "Geothermal capacity in operation was little changed in 2025")
+
+    def test_a_later_month_on_a_cited_page_sets_the_direction(self):
+        """C35, reader b of wood pellets try 2 of chain 930: May 2026 up on the year, September 2026 on EIA's page down."""
+        self.assertIn("the title's direction is the one the later value shows", self.SRC)
+
+    def test_no_longer_change_across_a_counting_rule(self):
+        """C31, reader b of RNG try 2 of chain 930: August 2021 against August 2026 across EPA's 2025 counting rule."""
+        self.assertIn("its longer change is taken from that ", self.SRC)
+
+    def test_not_known_is_never_what_a_passage_answers(self):
+        """C30, reader b of curtailment try 1 of chain 930: the plan's drivers and EDAM's next members asked as unknown."""
+        self.assertIn("never ask what a cited passage answers", self.SRC)
+
+    def test_the_year_s_offers_and_mergers_are_capital_rows(self):
+        self.assertIn("An offer to buy a company that works in the niche or to take it private, and a merger of two such companies", self.SRC)
+        self.assertIn("The capital rows of that span come before older ones.", self.SRC)
+        self.assertIn('never \\"not named\\" when a passage names them', self.SRC)
+
+    def test_a_joint_venture_is_private_with_its_owners(self):
+        self.assertIn("a joint venture that several companies own \"\n        \"together is Private, never Subsidiary", self.SRC)
+
+    def test_a_month_s_total_is_set_against_a_month_of_its_length(self):
+        """C17, LNG try 1 of chain 930 (reader a): a 30-day September set 7.1% below a 31-day March."""
+        self.assertIn("is set against the same month of another year or a month \"\n        \"of the same number of days", self.SRC)
+
+    def test_refinancing_is_not_new_money(self):
+        """C18, LNG try 1 of chain 930 (both readers): notes that repaid bank debt read as money for new capacity."""
+        self.assertIn("A bond or a loan whose cited passage says it repays, refinances or redeems earlier debt says so in kind", self.SRC)
+        self.assertIn("a row whose kind says it refinances earlier debt is named as a refinancing and not counted as new money", self.SRC)
+
+    def test_titles_do_not_repeat_and_a_yearly_series_hears_of_this_year(self):
+        self.assertIn("No two titles say the same thing in the same words", self.SRC)
+        self.assertIn("A yearly series whose last value is for a year before this one says", self.SRC)
+
+
+
+class PageTitles(unittest.TestCase):
+    """C19, LNG try 2 of chain 930: references titled "UNITED STATES OF AMERICA DEPARTMENT OF ENERGY", "RECEIVED" and
+    "555 Eleventh Street, N.W., Suite 1000"."""
+
+    def test_an_order_is_titled_by_its_number(self):
+        text = "UNITED STATES OF AMERICA DEPARTMENT OF ENERGY OFFICE OF FOSSIL ENERGY CAMERON LNG, LLC ORDER NO. 3846-C APRIL 30, 2026"
+        self.assertEqual(EV.page_title("UNITED STATES OF AMERICA DEPARTMENT OF ENERGY", text, "x"), "Department of Energy, Order No. 3846-C")
+
+    def test_a_stamp_or_an_address_gives_the_event(self):
+        self.assertEqual(EV.page_title("RECEIVED", "RECEIVED By DOE/FECM ... under Order No. 3147", "Golden Pass LNG began commissioning."),
+                         "Golden Pass LNG began commissioning.")
+        self.assertTrue(EV.page_title("555 Eleventh Street, N.W., Suite 1000 Washington, D.C. 20004-1304", "", "Delfin's pipeline ruptured "
+                                      "about 650 feet north of the shoreline during testing, causing a fire and a release of gas.").endswith(" ..."))
+
+    def test_a_long_title_is_cut_at_a_word(self):
+        """C22, LNG try 2 of chain 930: "... U.S. Energy Information Administrat" in the writer's source list."""
+        import importlib.util as iu
+        spec = iu.spec_from_file_location("c930_build", os.path.join(ROOT, "warehouse", "thesis", "build.py"))
+        src = open(spec.origin, encoding="utf-8").read()
+        self.assertIn("{title_cut(s['title'], 120)}", src)
+        ns = {}
+        exec(src[src.index("def title_cut("):src.index("def blocked_host(")], ns)
+        t = "The 9th U.S. liquefied natural gas export terminal, Golden Pass, ships first cargo - U.S. Energy Information Administration (EIA)"
+        self.assertEqual(ns["title_cut"](t, 120), "The 9th U.S. liquefied natural gas export terminal, Golden Pass, ships first cargo - U.S. Energy Information ...")
+        self.assertEqual(ns["title_cut"]("Short", 120), "Short")
+
+    def test_a_state_suffix_is_not_part_of_the_name(self):
+        """C23, curtailment try 1 of chain 930: Portland General Electric (POR on NYSE) stood as Not stated."""
+        src = open(os.path.join(ROOT, "warehouse", "thesis", "build.py"), encoding="utf-8").read()
+        ns = {"re": __import__("re")}
+        exec(src[src.index("CORP_WORDS = "):src.index("_SEC = {}")], ns)
+        exec(src[src.index("def corp_keys("):src.index("def sec_dir(")], ns)
+        self.assertEqual(ns["corp_keys"]("PORTLAND GENERAL ELECTRIC CO /OR/"), ns["corp_keys"]("Portland General Electric"))
+        self.assertEqual(ns["corp_keys"]("VALERO ENERGY CORP/TX"), {"valero energy"})
+        self.assertEqual(ns["corp_keys"]("COSTCO WHOLESALE CORP /NEW"), {"costco wholesale"})
+        self.assertEqual(ns["corp_keys"]("Solar/PV Partners"), {"solar pv partners"})      # inside a name, kept
+
+    def test_an_issuer_listed_only_by_preferred_shares_is_not_listed(self):
+        """C24, geothermal try 2 of chain 930: Southern California Edison is on the SEC list only as SCE-PG and others."""
+        import json
+        import tempfile
+        tb = R.tb
+        with tempfile.TemporaryDirectory() as d:
+            data = {"fields": ["cik", "name", "ticker", "exchange"],
+                    "data": [[827052, "SOUTHERN CALIFORNIA EDISON Co", "SCE-PG", "NYSE"], [827052, "SOUTHERN CALIFORNIA EDISON Co", "SCE-PL", "NYSE"],
+                             [1004980, "PG&E Corp", "PCG", "NYSE"], [1004980, "PG&E Corp", "PCG-PX", "NYSE"],
+                             [784977, "PORTLAND GENERAL ELECTRIC CO /OR/", "POR", "NYSE"]]}
+            with open(os.path.join(d, "company_tickers_exchange_20261214.json"), "w", encoding="utf-8") as f:
+                json.dump(data, f)
+            old_dir, old_cache = tb.sec_dir, dict(tb._SEC)
+            try:
+                tb.sec_dir = lambda: d
+                tb._SEC.clear()
+                sec = tb.sec_listed()
+            finally:
+                tb.sec_dir = old_dir
+                tb._SEC.clear()
+                tb._SEC.update(old_cache)
+        self.assertNotIn("southern california edison", sec)
+        self.assertTrue(sec["pg and e"].startswith("PCG on NYSE"))
+        self.assertTrue(sec["portland general electric"].startswith("POR on NYSE"))
+
+    def test_a_title_of_its_own_is_kept(self):
+        self.assertEqual(EV.page_title("CATURUS ANNOUNCES FINAL INVESTMENT DECISION", "", "x"), "CATURUS ANNOUNCES FINAL INVESTMENT DECISION")
+
+
+if __name__ == "__main__":
+    unittest.main()
+
+
+class ProjectCostsApart(unittest.TestCase):
+    """C45, both readers of LNG try 3 of chain 930: project costs among the money raised in the Capital table."""
+
+    def _rows(self):
+        return [
+            {"date": "2026-10-14", "company": "Woodside Louisiana LNG", "kind": "final investment decision (project cost)",
+             "amount": "USD 13 billion", "investors": "Williams", "sources": ["S5"]},
+            {"date": "2026-09-30", "company": "Cheniere Energy Partners", "kind": "term loan", "amount": "USD 3.25 billion",
+             "investors": "MUFG Bank (agent)", "sources": ["S9"]},
+            {"date": "2026-07-02", "company": "Commonwealth LNG", "kind": "final investment decision (project cost)",
+             "amount": "USD 21.25 billion", "investors": "not disclosed", "sources": ["S3"]},
+            {"date": "2026-05-12", "company": "Arevon", "kind": "start of construction (project cost)",
+             "amount": "USD 600 million", "investors": "", "sources": ["S7"]},
+        ]
+
+    def test_a_project_cost_leaves_the_capital_table(self):
+        events = [{"date": "2026-07-02", "text": {"text": "Commonwealth LNG took its final investment decision on its Cameron Parish terminal.", "sources": ["S3"]}}]
+        lines = []
+        rows, out = R.project_costs_apart(self._rows(), events, lines.append)
+        self.assertEqual([x["company"] for x in rows], ["Cheniere Energy Partners"])
+        # Commonwealth's decision was already an event of its month: not told twice
+        self.assertEqual(sum("Commonwealth" in e["text"]["text"] for e in out), 1)
+        woodside = [e for e in out if e["text"]["text"].startswith("Woodside")]
+        self.assertEqual(woodside[0]["text"]["text"],
+                         "Woodside Louisiana LNG took its final investment decision, at a project cost of USD 13 billion; investors: Williams.")
+        self.assertEqual(woodside[0]["text"]["sources"], ["S5"])
+        arevon = [e for e in out if e["text"]["text"].startswith("Arevon")]
+        self.assertEqual(arevon[0]["text"]["text"], "Arevon started construction, at a project cost of USD 600 million.")
+        self.assertEqual([e["date"] for e in out], sorted([e["date"] for e in out], reverse=True))
+        self.assertTrue(any("not money raised" in x for x in lines))
+
+    def test_money_raised_stays(self):
+        rows, out = R.project_costs_apart([self._rows()[1]], [], lambda _: None)
+        self.assertEqual(len(rows), 1)
+        self.assertEqual(out, [])
+
+    def test_the_assembly_calls_it_and_the_writer_is_told(self):
+        src = open(os.path.join(ROOT, "warehouse", "thesis", "run.py"), encoding="utf-8").read()
+        self.assertIn("rounds[:], changed[:] = project_costs_apart(rounds, changed, log)", src)
+        self.assertIn("the capital lead never names a project's cost as money raised", src)

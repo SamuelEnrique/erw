@@ -22,7 +22,11 @@ NAME = "ercot_hub_price"
 TITLE = "AN ERCOT HUB'S DAY-AHEAD AND REAL-TIME PRICES"
 ASKS = ("What was the mean day-ahead and real-time price at an ERCOT trading hub (North, Houston, South, West or the hub average) "
         "over a month or a year, and the gap between them?")
-MATCH = [("ercot", "texas"), ("hub", "real-time", "real time", "day-ahead", "day ahead"), ("price", "usd", "$", "mwh", "gap", "spread")]
+MATCH = [("ercot", "texas"), ("hub", "real-time", "real time", "day-ahead", "day ahead"), ("price", "usd", "$", "mwh", "gap", "spread",
+         # chain 910 (session 23100, the eleventh thirty's mb04, "How much higher or lower was Houston hub real-time power in ERCOT in 2025 than
+         # in 2023, in percent?", taken by no answer): a trader's "hub power" is the hub's price; only with the hub named, so that "real-time
+         # power" alone (a load) is not read as a price
+         "hub real-time power", "hub real time power", "hub day-ahead power", "hub day ahead power", "hub power")]
 AVOID = ("forecast", "future", "henry hub", "gas", "premium", "batter", "earn", "carbon", "node", "basis", "retail", "pump", "crude") + HOUR_OF_DAY + ("highest", "lowest", "maximum", "minimum", " peak", "spike", "which month", "what month", "which day", "what day", "storm", " uri ",
                                                     "below usd", "under usd", "less than usd")      # chain 840 (the sixth twenty's h01): a price above a threshold is now counted      # chain 840 (BW30): it gives a period's means, not an hour of the day, an extreme or which month
 PLACES = {"ercot", "texas", "houston", "north", "south", "west"}
@@ -377,6 +381,11 @@ EXAMPLE = "What was the mean day-ahead and real-time price at ERCOT's North hub 
 # it: ERCOT's real-time price is one of 15-minute intervals, and of the card's three counts the hour's mean is the one that
 # is a price of an hour), the day-ahead mean, the real-time mean or the gap when it names one; and no card when it names none
 SIDES = ("north", "houston", "south", "west")
+
+
+def SIDE_PLACE(meta):      # noqa: N802
+    """Chain 910 (session 23100): the hub, named beside the figure when the sides are years (engine.side_by_side)."""
+    return HUBS[meta["hub"]][0]
 
 
 def SIDE_NUMBER(question, meta, n):      # noqa: N802

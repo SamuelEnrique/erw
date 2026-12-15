@@ -1,0 +1,17 @@
+30 new questions against 1050 earlier
+nc02 0.90 twenty_c_c910.json:k18
+   new: How many MW of battery storage began operating in Arizona in 2025, against California?
+   old: How many MW of battery storage began operating in Texas in 2025, against California and against Arizona?
+nd02 0.64 thirty_d_c910.json:fa04
+   new: How much wind and solar did CAISO curtail in 2025, and what was that energy worth at the day-ahead price in the hours it was curtailed?
+   old: In the hours CAISO curtailed wind or solar in 2025, what was the average day-ahead price at SP15?
+ne03 0.82 twenty_c840d.json:f01
+   new: How did August 2025's average real-time price at ERCOT's hub average compare with August 2024's?
+   old: How did the average real-time price at ERCOT's North hub in 2025 compare with 2024?
+ne05 0.64 thirty_c_c910.json:y06
+   new: Where did Lower 48 working gas in storage stand in the latest week, against the five-year average?
+   old: How much working gas is in US storage in the latest week, against the five-year average?
+nf05 0.60 twenty_e_c910.json:e20
+   new: How many MW of battery storage operate in Harris County, Texas?
+   old: How many MW of battery storage were operating in Harris County, Texas, in the latest month?
+flagged at 0.6: 5
