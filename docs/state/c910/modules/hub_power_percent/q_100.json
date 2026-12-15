@@ -1,0 +1,5 @@
+[
+ {"key": "mb04", "question": "How much higher or lower was Houston hub real-time power in ERCOT in 2025 than in 2023, in percent?"},
+ {"key": "w2", "question": "How much higher was the Houston hub real-time price in ERCOT in 2025 than in 2023?"},
+ {"key": "w3", "question": "What was ERCOT North hub day-ahead power in 2025, against 2024?"}
+]
