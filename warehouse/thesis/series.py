@@ -1080,12 +1080,22 @@ def _env_key(name):
         return None
 
 
-def year_to_date(vals, unit, plain=str):
+_FLOW_UNIT = re.compile(r"Wh\b|\b(?:M{0,2}cf|Bcf|bbl|barrels?|tons?|tonnes|gallons|M{0,2}Btu)\b")
+
+
+def year_to_date(vals, unit, plain=str, title=""):
     """Chain 845 (a reader of storage try 4: one month's curtailment set against the same month a year before, "747%
     more" off a low month, while the report never gave the year's total its own values show): for a monthly series of
     energy (a unit in Wh), the sum of the latest year's months to date and of the same months a year earlier, with the
-    change between them, when every one of those months is held in both years. Else nothing."""
-    if not re.search(r"Wh\b", unit or "") or not vals or not re.fullmatch(r"\d{4}-\d{2}-01", str(vals[-1][0])[:10]):
+    change between them, when every one of those months is held in both years. Else nothing.
+    Chain 930 (C82, RNG try 5 of chain 930: the writer titled D3 RINs by January to August and had no sum of 2025's
+    months, which the writer's values left out): any monthly flow is summed as well, a volume (cubic feet, barrels,
+    tons, gallons, Btu) or a count whose title says it is the month's ("RINs generated in the month"); never a price,
+    a share, a rate or a level (a unit with "/", "per" or "%", MW, a running count)."""
+    unit = unit or ""
+    flow = bool(re.search(r"Wh\b", unit)) or (not re.search(r"/|\bper\b|%|\bpct\b|USD", unit) and (
+        bool(_FLOW_UNIT.search(unit)) or bool(re.search(r"\bin the month\b", title or "", re.I))))
+    if not flow or not vals or not re.fullmatch(r"\d{4}-\d{2}-01", str(vals[-1][0])[:10]):
         return []
     by = {str(p)[:7]: float(v) for p, v in vals}
     year, last_m = int(str(vals[-1][0])[:4]), int(str(vals[-1][0])[5:7])
@@ -1146,7 +1156,7 @@ def describe(s, for_writer=False):
                 if then is not None and then[0] != first[0]:
                     change(then, last, words)
                     recent = True
-        extra += year_to_date(vals, s.get("unit") or "", plain) if not annual else []
+        extra += year_to_date(vals, s.get("unit") or "", plain, s.get("title") or "") if not annual else []
         hi, lo = max(vals, key=lambda p: p[1]), min(vals, key=lambda p: p[1])
         extra.append(f"highest value {plain(hi[1])} in {hi[0]}; lowest value {plain(lo[1])} in {lo[0]}")
         if hi[0] not in (first[0], last[0]):
