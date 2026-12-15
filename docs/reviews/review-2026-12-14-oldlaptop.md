@@ -4,9 +4,17 @@ For Samuel. Short bullets. Kept current; the state now is first, then each part 
 
 **Nothing landed. Nothing was sent. No model API was called: USD 0. Everything is on branches** (`wip/c910-notes`, `wip/c910-research`, `wip/c910-research-land`, `wip/c910-extraction`). No page a visitor sees changed and no table was written.
 
-## Since 10:26 UTC 15 December (02:26 PST): the third sitting, newest first (last line written 12:04 UTC)
+## Since 10:26 UTC 15 December (02:26 PST): the third sitting, newest first (last line written 12:22 UTC)
 
 Started on your word of 02:15 PST. Still nothing landed by this window, nothing sent, USD 0.
+
+- **The twelfth thirty's three held but refused, answered** (sessions 23107 to 23109, research branch). Each figure equals a count with the csv module alone.
+  - "On average over 2025, how much higher was Brent than WTI?" Was: refused for two prices. Now: Brent USD 69.14, WTI 65.39, Brent higher by 3.75 a barrel.
+  - "How many MW of firm resources did ERCOT's latest capacity report count against its summer 2026 peak forecast?" Was: refused as a forecast. Now: ERCOT's report of 19 December 2025 counts 104,850 MW against a firm peak load of 88,639 MW (18.3%). It says the report counts no firm resources apart.
+    - The rule changed: a "forecast" is answered only when the answer reads a report that printed it. A forecast hub price stays refused.
+  - "What was CAISO's 2025 curtailed wind and solar worth at the day-ahead price?" Was: refused. Now: 3,765,628 MWh, worth USD 11.4 million, USD 3.02 per MWh. Nearly half the MWh (48.1%) fell in hours priced below zero.
+    - The card says this is a value at the hub's price, not what the plants lost or were paid.
+- **Not meant:** at 12:14 a second stray command started a Python waiting on input; stopped, nothing written.
 
 - **The twelfth thirty's three wrong and its partial, mended** (sessions 23103 to 23106, research branch, not yet on the landing branch). Each figure equals a count with the csv module alone.
   - "Which month of 2025 had the widest evening price premium at ERCOT's West hub?" Was: the year's change. Now: November, USD 27.20 per MWh; narrowest July, 10.30.
