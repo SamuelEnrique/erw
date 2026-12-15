@@ -37,7 +37,7 @@ Every other interval or day is counted, named and left out of those sums. Nothin
 One place on 15 December 2026: Texas (NODES below). For another place the run is refused with the reason.
 
 The run states and compares. It gives no advice. Sealed: no connection, no other program, no write outside the
-workspace (erw/private/seal.py). The method: docs/methods/private_data.md, section 5, "The battery revenue run".
+workspace (erw/private/seal.py). The method: docs/methods/private_data_battery.md, section 6.
 """
 
 from __future__ import annotations
@@ -444,7 +444,7 @@ def _run_revenue(ws: Workspace, label: str, node: Optional[str], hub: Optional[s
         "marginal": {k: mc[k] for k in ("table", "entity", "variable", "unit", "standard_utc", "what")},
         "statement_lines": given, "statement_minutes": step, "months": [m["month"] for m in months],
         "days_left_out": out_days, "tables": facts,
-        "method": "docs/methods/private_data.md, section 5, \"The battery revenue run\"",
+        "method": "docs/methods/private_data_battery.md, section 6",
         "sealed": True,
     }
     with open(folder / "run.json", "w", encoding="utf-8", newline="\n") as fh:
@@ -610,7 +610,7 @@ the interval's UTC start.
 
 Exit 0 when every figure is within one part in a million of the run's (and within 0.000001 for a figure below 1),
 1 when one is not, 2 when a file cannot be read. Standard library only. It opens no connection and writes nothing.
-Method: docs/methods/private_data.md, section 5, in the ERW repository (github.com/SamuelEnrique/erw).
+Method: docs/methods/private_data_battery.md, section 6, in the ERW repository (github.com/SamuelEnrique/erw).
 """
 import csv
 import json
@@ -858,7 +858,7 @@ REVENUE_DO = r'''
 *
 * It reads inputs_private_statements.csv, inputs_public.csv, revenue_intervals.csv and revenue_months.csv beside it,
 * and nothing else. Run it from this folder:  do replicate.do
-* Method: docs/methods/private_data.md, section 5, in the ERW repository.
+* Method: docs/methods/private_data_battery.md, section 6, in the ERW repository.
 
 clear all
 version 16

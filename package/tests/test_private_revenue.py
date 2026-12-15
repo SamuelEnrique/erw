@@ -411,6 +411,7 @@ def test_the_replication_file_reproduces_every_figure_and_reads_only_the_files_b
 
 def test_no_figure_of_the_fixtures_answer_is_written_in_a_document(tmp_path):
     docs = [ROOT / "docs" / "private_data.md", ROOT / "docs" / "methods" / "private_data.md",
+            ROOT / "docs" / "methods" / "private_data_battery.md",
             ROOT / "docs" / "reviews" / "review-2026-12-14-window2-private.md", ROOT / "package" / "README.md",
             ROOT / "docs" / "state" / "progress_c906.md"]
     docs = [d for d in docs if d.is_file()]

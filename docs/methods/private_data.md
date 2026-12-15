@@ -6,7 +6,7 @@ Energy Research Warehouse (ERW). Written by session 24004 (chain 915, 14 Decembe
 
 **It is not a page.** Nothing here is on the site. It is code a reader runs on their own machine: `python -m erw.private`, or `from erw.private import ...`.
 
-This note covers the workspace, the typing, the public side, the bills run, the load run, the meter run and the seal. The package's fourth run, on a rate plan's terms and a meter's peak, has a note of its own.
+This note covers the workspace, the typing, the public side, the bills run, the load run, the meter run, the large-load run and the seal. The package's fourth run, on a rate plan's terms and a meter's peak, has a note of its own; the fifth kind of file below and the sixth run, which reads it, are in that note too (chain 906).
 
 ## 1. Three steps, kept apart
 
@@ -40,7 +40,7 @@ The second list is a list of names. A sync program under another name, a network
 
 ## 3. Typing a file
 
-`add` reads one file and writes one table in a standard shape ([`docs/datastandard.md`](../datastandard.md)). Four kinds.
+`add` reads one file and writes one table in a standard shape ([`docs/datastandard.md`](../datastandard.md)). Five kinds.
 
 **`bills`**: one row a bill, the columns `period_start`, `period_end`, `kwh`, `amount_usd`, and `demand_kw` if the bill has one.
 
@@ -70,6 +70,8 @@ The second list is a list of names. A sync program under another name, a network
 | A term is one of a fixed list (`erw.private.TERMS`): energy rates, the demand charge, the fixed charge, the peak's hours and days, a contract's price, share and power, and the terms the fourth run reads | a free-text term could not be read by a run, and could hold anything |
 | Each term is written in a unit of its list and converted exactly: cents per kWh and USD per MWh to USD per kWh; kW and kWh to MW and MWh; USD a month as USD; days as a count | the standard's closed list of units |
 | `ts_utc` is the date the term holds from. A later value takes a later date; the same term twice from one date is refused | a run reads the terms in force on a day |
+
+**`statements`** (chain 906): one row an interval of an owner's own statements: the energy delivered to the grid and drawn from it, the amounts paid, and the megawatts held in each ancillary service. Its time is read by the `meter` kind's rules, with the same code; its other rules are in the note of the run that reads it.
 
 **`standard`**: a file already in one of the three shapes (`series`, `entities`, `events`). It is checked (section 4), its columns are kept as written, `retrieved_at` is filled where empty and `x_license` is set.
 
