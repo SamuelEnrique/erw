@@ -366,7 +366,9 @@ def main():
     CLEAN = ["solar_mw", "wind_mw", "geothermal_mw", "large_hydro_mw", "small_hydro_mw", "nuclear_mw"]
     INAREA = [c for c in pv.columns if c not in ("imports_mw", "batteries_mw")]
     pv["clean"] = pv[CLEAN].sum(axis=1); pv["gen"] = pv[INAREA].sum(axis=1); pv["use"] = pv[[c for c in pv.columns if c.endswith("_mw")]].sum(axis=1)
-    pv["gshare"] = pv.clean / pv.gen * 100; pv["ushare"] = pv.clean / pv.use * 100
+    pv["gshare"] = pv.clean / pv.gen * 100
+    # "at least as much": clean >= use, with a millionth of a MW for the order of float additions (15 May 2026 00:00 UTC ties exactly)
+    pv["ushare"] = (pv.clean - pv.use >= -1e-6).map({True: 100.0, False: 0.0})
     pv["pt"] = pd.to_datetime(pv.index, utc=True).tz_convert("America/Los_Angeles")
     tab = dict(zip(cf.ts_utc, cf.table))
     rows = []; spec = []
