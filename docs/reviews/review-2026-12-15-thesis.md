@@ -10,7 +10,7 @@ Internal. For Samuel. Short bullets; each line says where the detail is. Updated
   - Way 1, the tool's material alone: 3 read, the best 4 and 4 (LNG 1). Where no events store exists the material holds no company, round or event of the year, so a Way 1 report cannot meet bar lines 3 and 4.
   - Way 2, with primary pages read today: 29 read. One cleared (uranium 3, 7 and 7). One more reader gave 7 (LNG 2, the other 6). Most others scored 5 or 6.
   - What blocked most, as the verdicts give it: a company's status or latest round stale, missing or of the wrong kind (a credit facility, a bridge, a merger of the year); the year's main event missing or told only to its start (Hormuz after March, Fervo after its listing, a law of 3 December); a comparison whose base the reader distrusted (a year apart, the first year of a series, a picked month); a line read as filler (the stage, a Policy item that restates the year). Each became a change of the tool (C1 to C109, `docs/state/c930/part_c.md`); none has been tried with the tool's own writer, which needs the key.
-- The window stood from 14:52 to 19:15 UTC at the session's weekly limit, which Samuel reset; geothermal try 5's writer stopped mid-task and finished after it.
+- The window stood from about 14:50 to 19:15 UTC at the session's weekly limit, which Samuel reset; geothermal try 5's writer stopped mid-task and finished after it.
 - Two fresh readers each try, the brief of 6 December unchanged, the date line the only thing beside it. The reader reads the report without its first line (the line that says an agent wrote it); the copy kept here has it.
 
 ## Each try, its two scores, which way, what blocked
