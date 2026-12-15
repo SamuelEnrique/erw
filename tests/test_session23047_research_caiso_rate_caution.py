@@ -72,6 +72,11 @@ class TheSide(unittest.TestCase):
             self.assertIn("16 December 2025", c)
             self.assertIn("counted on 14 December 2026", c)
             self.assertIn("is not settled", c)
+            self.assertIn("The cause is not known", c)
+            # session 23051: what the count beside CAISO's own gas generation showed, with its counts and its day
+            self.assertIn("the rows from 12 December 2023 to 15 December 2025 that stand apart", c)
+            self.assertIn("722 of those 723 days", c)
+            self.assertIn("counted on 15 December 2026", c)
             self.assertIn(words, c)
             self.assertTrue(c.endswith(". "), c)
             self.assertNotIn(chr(0x2014), c)
