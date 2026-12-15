@@ -71,7 +71,7 @@ counted again by `runs/c925/review_counts.py` into `docs/state/c925/review_count
 - One row a MW or GW figure of load, with the filing's address. No quoted text; stage and date in a few of the
   filing's own words.
 - Stage classes: asked, in study, under agreement, in service, or not stated.
-- Not taken: generation, transmission, a peak, a threshold ("75 MW or greater"), a change ("an increase of 1 GW").
+- Not taken: generation, transmission, a peak, a threshold ("or greater"), a change ("an increase of").
 - Never summed across utilities, stages or quarters.
 - Developed on 102 real filing sentences of 10 parents that chain 900 had printed; its NorthWestern rows match chain
   900's hand-read table.
