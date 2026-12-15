@@ -1,0 +1,85 @@
+PASS bizprice_bars_ig.mp4  idle 1.0 s  final hold 1.5 s  empty 17%  front load 19%
+     empty is counted without the top 0% and the bottom 13% (the app's own controls); the whole frame is 20% empty
+     ####........
+     ########....
+     ############
+     ############
+     ##########..
+     ########....
+     .####...###.
+     .###########
+     .###########
+     .###....####
+     .###.##.####
+     .###########
+     .###########
+     .###########
+     .###########
+     .###########
+     .###########
+     ############
+     ############
+PASS bizprice_map_ig.mp4  idle 1.0 s  final hold 1.5 s  empty 18%  front load 20%
+     empty is counted without the top 0% and the bottom 13% (the app's own controls); the whole frame is 25% empty
+     ####........
+     ##########..
+     ############
+     ##########..
+     ######....##
+     ######....##
+     ########.###
+     ############
+     ############
+     ############
+     ###########.
+     ###########.
+     ###########.
+     .#########..
+     .###########
+     ...#########
+     ##.#######..
+     ##.##...##..
+     ###########.
+PASS homegas_bars_ig.mp4  idle 1.0 s  final hold 1.5 s  empty 22%  front load 16%
+     empty is counted without the top 0% and the bottom 13% (the app's own controls); the whole frame is 30% empty
+     ####........
+     ###########.
+     #########...
+     ###########.
+     ############
+     ##########..
+     .#######....
+     .######.###.
+     .#####..####
+     .####...####
+     .######.####
+     ....########
+     ....########
+     .....##.####
+     .###########
+     .###########
+     .###########
+     ############
+     ############
+PASS homegas_run_ig.mp4  idle 1.0 s  final hold 1.5 s  empty 23%  front load 16%
+     empty is counted without the top 0% and the bottom 13% (the app's own controls); the whole frame is 32% empty
+     ####........
+     ###########.
+     ##########..
+     ##########..
+     ##########..
+     ###########.
+     .#######....
+     ...........#
+     .........###
+     ##......####
+     ##....######
+     ..##########
+     ############
+     ############
+     ############
+     ############
+     ############
+     ############
+     ############
+4 films read, 4 pass, 0 fail

@@ -706,3 +706,78 @@ The questions are in `questions_l.md`, committed before any table was opened for
   - q189 (capacity factors), q192 (rooftops), q194 (imported crude) and q191 (nuclear by state): no reader stopped.
   - q199 (no reactor being built) and q200 (Henry Hub): professionals only, and each with a fault the tables bear out or cannot settle.
 - **Not sent to the panel:** q181 (the negative control's own fact; plainly worded it would read "Regular gasoline has fallen 11 weeks in a row, from $4.48 to $3.46 a gallon": offered to Samuel as a line, not filmed, since a run of 11 weeks or more has happened 15 times since 1990), q198 (no temperature held), and the others for the reasons in the table.
+
+## Part M: the 20 answers (q201 to q220)
+
+The questions are in `questions_m.md`, committed before any table was opened for them. Route 1 is `answers/build_m.py`. Route 2 is `count_csv_m.py`, which recounted 200 figures with the csv module before the round, 210 after it and 211 after the city-gate price weighted like homes' purchases was added for the films (0 differ each time). All twenty were answered; none was refused. Before the round, route 1's notes were cleared of words no table gives: "data centers" as a kind of business (q203, q204, q219) and "plains states with cheap land" (q220). The nine for the panel were chosen before the round (`batch11.md`, registered in `preregistered_y11.md`). The answers were read in round Y11 (`docs/reviews/yearend-2026-12-15/round_y11.md`).
+
+| Q | Finding, short | Q | C | B | P | O | T | To panel? | Panel (Y11) |
+|---|---|---|---|---|---|---|---|---|---|
+| q201 | homes used more electricity in December than November in all 25 years from 2001; 2025 +29% | y | y | part | y | y | y | no: the table cannot tell lights from heat and longer nights, so it cannot answer its own question | |
+| q202 | Thanksgiving 2026 in Texas: real-time $26.42 against $27.81 on the four Thursdays around it (-5%), day-ahead $33.35 against $28.88; cheaper in 8 of 12 years | y | part | n | part | y | y | no: small, and the two markets disagree | |
+| q203 | January to September 2026: homes 37.8% of electricity sold, businesses 37.1%, industry 24.9% (2001: 36.1, 31.7, 29.0) | part | n | part | n | y | n | no: a slow drift | |
+| q204 | electricity sold per resident, 2025: North Dakota 37.9 MWh, California 6.2, 6.1 times; the US 11.9 | y | y | part | y | y | n | yes | T1: dead, no reader stopped |
+| q205 | homes paid 4.1 times the power plants' gas price, January to July 2026 (unweighted); weighted $16.27 against $4.66, 3.5 times; city gate $5.37, $5.87 weighted like homes | y | y | y | y | y | part | yes | T3: **R4 3 of 3 on the outsider alone**, no professional stopped; mended to weighted prices and the city gate |
+| q206 | power plants 39% of US gas use in 2025, homes 14% | part | n | part | n | y | n | no: a share, nothing moved | |
+| q207 | propane exports 411 million barrels in 2025 against 170 million used in the US, 2.4 times (2017: 192 against 170) | part | part | y | n | y | part | yes | T4: dead for the public (no outsider stopped); **all six professionals stopped, two pass-ons: for the trade** |
+| q208 | homes paid $47.0 billion for gas January to July 2026, the most of 26 years (before inflation); volume -7.3% on 2025, price +11% | y | y | part | y | y | part | yes | T6: dead (one stop, O d1) |
+| q209 | WTI $86.92 against Brent $96.65 in 2026, a $9.74 gap, 4th widest of 39 years | n | n | n | n | y | n | no: a trade spread | |
+| q210 | jet fuel used in 2026 0.5% above 2019 | y | part | part | y | y | y | no: flat, a null result | |
+| q211 | Texas 41.9% of US crude in 2026 (2001: 20.2%); Alaska 3.0% (16.6%) | part | n | part | n | y | n | yes | T7: dead (one stop, E d1) |
+| q212 | imported crude cost $107 billion in 2026 against $133 billion in 2022, at $81 a barrel against $99, about the same barrels | part | part | part | n | part | n | yes | T8: dead (one stop, I d2); every professional: the US is a net exporter of petroleum |
+| q213 | offshore wind 1,687 MW at 5 farms, 1.0% of onshore; 4,374 MW planned | part | n | part | n | y | part | no: small, and its news is policy, which no table holds | |
+| q214 | grid batteries 56,264 MW against pumped storage 21,931 MW, 2.6 times; batteries passed it in 2024 | part | n | y | n | y | part | yes | T10: dead for the public (the outsider wrote "cannot say" every draw); **five of six professionals stopped, one pass-on: for the trade, weaker** |
+| q215 | batteries' best hour in the lower 48, 2026: 16.0 GW of 603 at 19:00 Central on 12 September, 2.6% (2025: 1.5%) | part | n | part | n | part | n | no: a share too small to carry a post | |
+| q216 | net flow over demand by region, 2026: California -16.1%, New York -11.5%, the Southwest +12.0% | n | n | part | n | part | n | no: a trade measure | |
+| q217 | 21.1% of US coal mined in 2024 was exported, the most since 2001 (4.3%); metallurgical 52% of exports | part | n | y | n | y | n | yes | T11: dead (one stop, E d2); 2024 is stale, and the share rose because mining fell |
+| q218 | the US sold Mexico 0.91 million MWh net in 2026 and bought 20.1 million from Canada | part | n | part | n | y | n | no: q157 told Canada's side | |
+| q219 | household price rise 2021 to 2026 (January to September): 29% in the ten states whose business use grew most, 30% in the 31 between, 49% in the ten where it grew least; rank correlation -0.37 | y | part | y | part | part | part | yes | T12: **R0 survives**, R4 2 of 3, 8 of 9 stops, six pass-ons; mended to three groups and the starting prices |
+| q220 | the ten states with most wind pay $139 a MWh for household electricity, the 17 under 1% wind $172; rank correlation -0.16 | y | part | y | n | part | n | no: loose (-0.16), and q219 asks the sharper question | |
+
+## The findings kept from Part M: two, filmed, and two for the trade
+
+**M1. Household price rises against business growth, by state (q219, mended).**
+- **Finding:** Did household electricity get dearer faster where businesses used much more of it? Not on the record of 2021 to 2026. In the ten states where business use grew most, the household price rose 29%; in the 31 states in between, 30%; in the nine states and DC where business use grew least, 49%. Those ten were already the dearest: 18.5 cents a kWh in 2021, against 11.8. Virginia, where business use rose 54%, saw its household price rise 42%, above the US 34%.
+- **The one number:** 49% against 29%.
+- **Why now:** the year's end, and the year's argument over who pays for the growth in electricity use; January to September 2026 are the newest months held.
+- **Source line:** "Source: EIA, monthly retail sales of electricity (Form EIA-861M), by state, January to September of 2021 and 2026, via ERW (eia_retail_sales_monthly, eia_retail_electricity_prices). Business use: commercial-sector sales. Household price: the residential average price, the mean of the months, before inflation."
+- **Be careful about:**
+  - A correlation across states, not a cause: prices also follow fuel costs, storms, wires and state rules. It must not say "business growth lowers prices".
+  - "Businesses" is EIA's commercial sector. The tables do not single out data centers, so the post must not name them, though readers will bring them.
+  - The slow growers started far dearer (rank correlation of business growth with the 2021 price, -0.61): the line says so.
+  - Without New England, DC, Hawaii, Alaska and California the rank correlation weakens from -0.37 to -0.27.
+  - Virginia, the case everyone watches, rose more than the US: kept in the line.
+- **Readers:** round Y11, T12 survives R0 (all three draw-1 readers stopped; the investor and the engineer said correctly what it means), R4 2 of 3, 8 of 9 stops, six pass-ons, all professionals ("to colleagues on the rates side who are arguing about data center cost shifts", E d1).
+- **Stills and films:**
+  - `bizprice_bars`: the three groups, +29%, +30% and +49%, with the 2021 starting prices over the first and last.
+  - `bizprice_map`: each state's household price rise, filled from the lowest (Iowa, +13%) to the highest (DC, +93%), ending on the US, +34%.
+- **The map.** Measures proposed:
+  1. each state's household price rise, 2021 to 2026;
+  2. each state's business-use growth, 2021 to 2026;
+  3. each state's household price in 2021.
+
+  Measure 1 is drawn: it is the post's own number for each state, and it shows where the dearest rises were. Measures 2 and 3 are not drawn for this part: the toolkit has no film that sets two maps side by side, and either alone would carry a claim the post does not make. They are candidates for a later part.
+
+**M2. What homes pay for natural gas against power plants (q205, mended).**
+- **Finding:** From January to July 2026, American homes paid on average $16.27 for a thousand cubic feet of natural gas, weighted by what they bought each month. Power plants paid $4.66: homes paid 3.5 times as much. The same gas reaching the city gates, before the local pipes, cost $5.87, weighted like homes' purchases. Most of what a home pays is getting the gas to its door.
+- **The one number:** $16.27 against $5.87.
+- **Why now:** the heating season; homes buy a third of their gas of these months in January.
+- **Source line:** "Source: EIA, natural gas prices and consumption by sector, US, January to July 2026, via ERW (eia_gas_prices_state_monthly, eia_gas_consumption_state_monthly). Dollars per thousand cubic feet; months weighted by homes' purchases (power plants: their own)."
+- **Be careful about:**
+  - Weighted, not the plain mean of the months: unweighted, homes paid 4.1 times; month by month, from 1.3 times (January) to 7.6 (July). The monthly line shows summer prices high on very little gas, so it carries the note "in July homes bought 4% of their gas of January to July". The bars are the post.
+  - The city-gate price was $5.37 as a plain mean; $5.87 is weighted like homes' purchases, the fair figure beside $16.27 (round Y11 gave $5.37 and was mended while filming).
+  - July 2026 is the newest month held: stale by late December, said in the source line.
+  - The tables give prices and volumes, not the parts of a bill: "getting the gas to its door" is the difference between two prices, not a measured charge.
+- **Readers:** round Y11, T3 passes R4 in all three draws on the outsider alone ("families pay about four times as much for natural gas as power plants and factories do", O d3); no professional stopped, and none would pass it on. For Samuel: a public post that will be read but not shared.
+- **Stills and films:**
+  - `homegas_bars`: power plants $4.66, the city gate $5.87 and homes $16.27, low to high.
+  - `homegas_run`: each month's price, homes and power plants, January to July 2026, with July's 4% note.
+- **The map: none.** The finding is a national gap between two buyers; a state map of homes' prices would lose the power plants beside them.
+
+**M3 (for the trade). Propane shipped abroad against propane used in the US (q207).** In 2025 the US exported 411 million barrels of propane and used 170 million, 2.4 times (2017: 192 against 170). All six professionals stopped, two pass-ons. **Be careful about:** product supplied is all US use, petrochemical plants included: "used in the US", never "used at home". No films.
+
+**M4 (for the trade, weaker). Grid batteries against pumped storage (q214).** Grid batteries reached 56,264 MW in 1,146 units, 2.6 times pumped storage's 21,931 MW (145 units, built 1927 to 2002); batteries passed it in 2024. Five of six professionals stopped, one pass-on. **Be careful about:** power, not energy. The batteries hold 155,104 MWh over 1,144 units (2.8 hours on average); the tables hold no energy figure for pumped storage, so whether it still stores more cannot be said. No films.
+
+**Dead in Part M.**
+- **Failed the panel:** q204 (per resident), q208 (homes' gas dollars), q211 (Texas's crude), q212 (the imported crude bill) and q217 (coal exported): at most one reader stopped in any draw, none would pass any on.
+- **Not sent to the panel:** q201 (the table cannot tell lights from heat), q202 (small, and the markets disagree), and the others for the reasons in the table.
