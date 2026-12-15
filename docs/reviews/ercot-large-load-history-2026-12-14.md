@@ -365,7 +365,9 @@ other two stages equals it. Where two decks print the same quarter alike, one ro
   from 3,600 MW (December 2025) to 650 MW (March 2026), then the rise to 8,200 MW (June 2026), comes beside the
   decks' "2026 Cluster Study" words; the decks do not say how many MW left and how many came.
 - **CenterPoint (Houston):** its releases of 2023 to 2026 name no queue figure (`runs/c900/centerpoint.out`); its
-  slides were not read.
+  slides were not read. Its twelve 10-Qs and 10-Ks of 2024 to 2026 (saved for Batch Zero, read again on 15 December
+  with no request, `runs/c900/sec_pipe/cnp_queue_read.out`, `cnp_peak_read.out`) state no load queue or peak-load figure
+  either; their only queue is MISO's, for a solar project in Indiana. Batch Zero's figures (above) are its only ones.
 
 ## The queues already followed, brought current (session 21023)
 
