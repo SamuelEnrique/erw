@@ -2,6 +2,22 @@
 
 Short bullets, newest first. Times UTC. Model spend: USD 0. Progress, one line a step: `docs/state/progress_c900.md`.
 
+## Where each part stands (Tuesday 15 December, 08:00 UTC)
+
+- **Landed today:** nine landings, A to I, each with 0 differences on the 29 live pages: Part C; window 910's Research
+  rows C910-1 to C910-43 (without C910-8, which would call the model) and its documents (less six held files); window
+  906's C906-1 to C906-5; these notes. Next: landing J, when window 910 writes its next row.
+- **The data machine's daily run** (started by hand at 03:28): every step so far ok, or skipped for a reason already
+  known. Its forecast step has run since 06:52 (about 3 hours on 13 December); it commits and pushes the page files
+  last, and I take snapshots around that push. Its two live-set steps were skipped by the loader's guard, because
+  Supabase's `sources` still holds the old extra IEA row; removing it is your command (`load.py --prune`).
+- **Part E, large-load waits:** no list of requests found beyond those already followed. Bounds and context from the
+  utilities' own filings (Texas's Batch Zero, FirstEnergy, Exelon, PPL, APS, NorthWestern, Avista, AEP's Piketon
+  campus) are in `docs/reviews/ercot-large-load-history-2026-12-14.md`; the waits note's text for after 20 December
+  (rows AF10, AF11, AF13, AF15) is drafted and its tests pass on it.
+- **For your read:** ERCOT's audit report says "234" loads qualified where its table says 344 (below); the six held
+  files of window 910 (below).
+
 ## Tuesday 15 December (resumed 01:20 UTC, after the showing)
 
 - **Landed 02:26, deployed 02:30: Part C and window 910's Research rows C910-1 to C910-21** (C910-8 stays out: it would
@@ -62,7 +78,7 @@ Short bullets, newest first. Times UTC. Model spend: USD 0. Progress, one line a
   same ids are held too. Everything else of window 910's lands. The six stay on its branch; the landing file tells it
   how to make them landable (ids out).
 - **Window 906's C906-2 and C906-3 are also requested** (the large-load run on the private path; Thesis Builder's
-  nine ready niches). They follow the data machine's run.
+  nine ready niches). They landed with D at 04:38, above: D touched none of the run's files.
 
 ## Where each part stands (14:26 UTC)
 
