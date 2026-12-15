@@ -20,8 +20,18 @@ NAME = "interconnection_time"
 TITLE = "FROM INTERCONNECTION REQUEST TO OPERATION"
 ASKS = ("How long did projects take from interconnection request to commercial operation in CAISO, ERCOT, the Southwest Power Pool, "
         "or the non-ISO West or Southeast (a fuel and a year of operation if named, else the five latest years)?")
-MATCH = [("interconnect", "queue"), ("how long", "time", "months", "years", "median", "duration", "wait", "delay")]
-AVOID = ("price", "cost", "fee", "withdraw", "how many", "capacity in", "forecast")
+# session 23052 (chain 910): a developer's plain words for the same wait reached no answer ("how long did wind projects wait to connect",
+# "from request to operation", "the connection wait"), and "how many months did projects take" was kept out by "how many", which was
+# there for the questions that count projects. The count's own words stay out; a question about a load's wait is another answer's
+# (q_large_load_waits_stated), so a load or a data center named keeps a question from the three answers that read generation projects
+CONNECT_WORDS = ("request to operation", "request to commercial operation", " to connect ", "connection wait", "connection time", " to get connected ",
+                 "grid connection")
+HOW_MANY = tuple(f"how many {x}" for x in ("projects", "requests", "applications", "generators", "plants", "mw", "megawatts", "gw", "gigawatts", "wind",
+                                           "solar", "battery", "batteries", "storage", "gas", "nuclear", "hybrid", "interconnection", "queued", "active",
+                                           "new", "are", "were", "have", "of")) + ("number of projects", "number of requests")
+LOADS = ("large load", " load ", " loads ", "data center", "datacenter", "data centre", "data-center")
+MATCH = [("interconnect", "queue") + CONNECT_WORDS, ("how long", "time", "months", "years", "median", "duration", "wait", "delay")]
+AVOID = ("price", "cost", "fee", "withdraw", "capacity in", "forecast") + HOW_MANY + LOADS
 PLACES = {"caiso", "california", "ercot", "texas", "spp", "southwest power pool", "west", "southeast"}
 COVERS = {"delay", "how long", "wait"}
 TAKES_QUESTION = True

@@ -52,7 +52,7 @@ _BEFORE = ("which", "what", "the", "by", "each", "every", "per", "all", "across"
 # "the state of Texas", "Texas counties"; not "the United States", and not "the state of the queue"), or the name of a state that is no
 # grid's name. The fourth is a word of the figure itself (request, operation, wait, take, time): "the longest interconnection queues" may
 # mean the most projects or MW, and is not taken
-MATCH = [("interconnect", "queue"),
+MATCH = [("interconnect", "queue") + one.CONNECT_WORDS,      # session 23052: a developer's plain words for the same wait
          ("how long", "time", "months", "how many years", "years did", "years to", "years from", "median", "duration", "wait", "delay", " long", " short",
           " slow", " fast", " quick"),
          tuple(f" {b} state" for b in _BEFORE if b not in ("the", "a"))
@@ -63,7 +63,7 @@ MATCH = [("interconnect", "queue"),
 # a question that names a grid (ERCOT, CAISO, the Southwest Power Pool) stays with the grid answers, whatever else it says
 AVOID = ("price", " cost ", " costs ", " fee ", " fees ", "withdr", "how many projects", "number of projects", "how many states", "how many counties",
          "capacity in", "forecast", "entered", "stay in the queue", "stayed in the queue", "still waiting", "cancel", "rules", "share ", "percent", " mw",
-         "megawatt", "gigawatt", " gw ", "maximum", "minimum", " pay ", " pays ", " paid ", " paying ", "ercot", "caiso", " spp ", "southwest power pool")
+         "megawatt", "gigawatt", " gw ", "maximum", "minimum", " pay ", " pays ", " paid ", " paying ", "ercot", "caiso", " spp ", "southwest power pool") + one.LOADS
 # "cost" and "pay" are covered only so that the engine does not read Contra Costa County or Payette County as a measure; a question that asks
 # a cost or what was paid is kept away by AVOID
 COVERS = set(one.COVERS) | {"cost", "pay"}
