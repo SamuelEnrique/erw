@@ -1,0 +1,4 @@
+473c473
+< thirty_n_c910.json:pc03	none (none)	Which three states added the most wind capacity in 2025, and how many MW each?
+---
+> thirty_n_c910.json:pc03	capacity_states	Which three states added the most wind capacity in 2025, and how many MW each?
