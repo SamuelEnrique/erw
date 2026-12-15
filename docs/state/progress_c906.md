@@ -192,6 +192,15 @@ worktree `erw-w2-c906`.
   (the gate's to run). Python 3.14, 439 passed; 3.12, 427 passed; the note's readers 236 OK.
 - 23:51 Merged into `wip/c906-large-load` (`5b12abe3d`, no conflict): 3.14, 457 passed; 3.12, 445 passed; the
   note's readers 236 OK in window 2's folder, renderer run included. Rows C906-1 and C906-2 name the new heads.
+- 00:00 (15 December) Part A, a seventh relative (`2483f572a` on `wip/c906-private-ready`), on Windows: a path
+  that names another machine. `runs/c906/probe_unc.py` at `\\127.0.0.1\...` (this machine's own file sharing):
+  a read and a listing went through a seal to it, and judging a write resolved the path, over the network, before
+  refusing. Now refused in `open`, `_winapi.CreateFile`, the path events and the listing events, from the path's
+  text before anything resolves it. Not seen, and said in the note: a stat of one, a folder already mounted.
+  `docs/private_data.md`: keep the workspace on the machine's own disk. Two tests, both failing without the mend.
+  3.14, 441 passed; 3.12, 429 passed; the documents' readers 245 OK.
+- 00:02 Merged into `wip/c906-large-load` (`6d3136274`, no conflict): 3.14, 459 passed; 3.12, 447 passed; the
+  note's readers 236 OK. Rows C906-1 and C906-2 name the new heads.
 
 ## To finish
 

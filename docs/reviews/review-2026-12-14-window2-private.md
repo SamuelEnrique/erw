@@ -3,7 +3,7 @@
 Short bullets, newest first. Times UTC. Model spend: USD 0 (no model API called). One line a step:
 `docs/state/progress_c906.md`. This window lands nothing; its rows are for chain 900.
 
-## Where it stands (23:52 UTC)
+## Where it stands (00:02 UTC, 15 December)
 
 - **Part A, the gate's Linux find: closed, waiting on chain 900's gate.** Row C906-1, branch
   `wip/c906-private-ready` (main, plus the private path, plus the mend). It replaces C915-1.
@@ -117,13 +117,19 @@ Short bullets, newest first. Times UTC. Model spend: USD 0 (no model API called)
   - `fcntl.ioctl`;
   - (23:47) shared memory made by name on Linux and macOS. On Linux it is a file under `/dev/shm` that stays after
     the run. The method note had said such memory makes no file; it now says this, and the seal refuses it.
+  - (00:00) on Windows, a path that names another machine (`\\host\share`). Reading or listing one went
+    through the seal and reached the machine's file sharing (here only this machine's own, at 127.0.0.1).
+    Judging a write to one reached it before refusing. Now refused from the path's text, before anything
+    touches it.
 - **Tests:** the write sweep 93 to 129 ways, the network sweep 41 to 45. On Windows: Python 3.12, 425 passed;
-  Python 3.14, 437 passed; none failed. After the shared memory mend: 427 and 439 passed, none failed.
+  Python 3.14, 437 passed; none failed. After the shared memory mend: 427 and 439 passed; after the network path
+  mend: 429 and 441; none failed.
 - **Not run: Linux.** This machine has no WSL and no container. The gate's Linux run is the first for 27 sweep lines
   that exist only on Linux and macOS. The row asks chain 900 to gate it there.
 - **Still not stopped, as the method note says:** a connection or file opened before the seal; memory shared by name
-  with another program; a C extension; on 3.12 and 3.13, a ctypes class written by hand inside a seal on a
-  reference taken before it.
+  with another program (on Windows); a C extension; on 3.12 and 3.13, a ctypes class written by hand inside a
+  seal on a reference taken before it; on Windows, a stat of a path of another machine (no event), and a folder
+  of another machine already mounted.
 
 ## Questions (yes or no; the default holds after 24 hours)
 
