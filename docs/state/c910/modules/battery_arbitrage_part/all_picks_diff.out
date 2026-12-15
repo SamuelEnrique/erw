@@ -1,0 +1,5 @@
+319c319
+< thirty_i_c910.json:kb01	none (none)	What did a 4-hour battery in ERCOT earn per MW in 2025, and how much of it came from energy arbitrage?
+---
+> thirty_i_c910.json:kb01	battery_year_revenue	What did a 4-hour battery in ERCOT earn per MW in 2025, and how much of it came from energy arbitrage?
+questions read: 560
