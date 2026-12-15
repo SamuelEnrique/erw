@@ -1,0 +1,22 @@
+01_lng_exports/chart_1.py: eia_gas_trade_monthly: the same
+01_lng_exports/chart_2.py: eia_lng_exports_monthly: the same
+01_lng_exports/chart_3.py: eia_lng_exports_monthly: the same
+02_queue_withdrawals/chart_1.py: lbnl_interconnection_queue: the same
+02_queue_withdrawals/chart_2.py: iso_queue_snapshot_summary: the same
+02_queue_withdrawals/chart_3.py: iso_queue_snapshot_summary: the same
+03_ev_fast_charging/chart_1.py: afdc_station_counts_annual: the same
+03_ev_fast_charging/chart_2.py: afdc_station_counts_annual: the same
+03_ev_fast_charging/chart_3.py: afdc_vehicle_registrations_annual: the same
+04_rng_transport/chart_1.py: epa_rfs_rins_monthly: the same
+04_rng_transport/chart_2.py: carb_lcfs_credit_prices: the same
+05_geothermal_power/chart_1.py: reads no ERW table (outside API), not run
+05_geothermal_power/chart_2.py: eia_capacity_factors_monthly: the same
+06_generator_time_to_connect/chart_1.py: interconnection_durations_summary (corrected copy): the same
+06_generator_time_to_connect/chart_2.py: interconnection_queue_summary: the same
+07_curtailment_surplus/chart_1.py: iso_curtailment_monthly: the same
+07_curtailment_surplus/chart_2.py: iso_curtailment_monthly: the same
+08_wood_pellets/chart_1.py: eia_wood_pellets_monthly: the same
+08_wood_pellets/chart_2.py: eia_wood_pellets_monthly: the same
+09_uranium_fuel/chart_1.py: eia_uranium_marketing_annual: the same
+09_uranium_fuel/chart_2.py: eia_uranium_marketing_annual: the same
+20 run, 0 differ

@@ -7,15 +7,17 @@
     add(ws, "plan.csv", label="home", kind="terms")
     add(ws, "my_plants.csv", label="fleet", kind="standard")  # a file already in a standard shape
 
-Four kinds. Three are plain files a person can type from paper, each turned into the standard's `series` shape by
-rules this module states and docs/methods/private_data.md repeats:
+Five kinds. Four are plain files a person can type from paper or a statement, each turned into the standard's
+`series` shape by rules this module states and docs/methods/private_data.md repeats:
 
 bills     period_start, period_end, kwh, amount_usd [, demand_kw]      one row a bill
 meter     start, kwh (or kw)                                           one row an interval; or a utility's export in
                                                                        the Green Button layout (DATE, START TIME, USAGE)
 terms     term, value, unit [, from]                                   one row a term of a contract or a rate plan
+statements start, discharged_mwh, charged_mwh, energy_usd [, as_usd,    one row an interval of a battery's
+          regup_mw, regdn_mw, rrs_mw, ecrs_mw, nonspin_mw]                statements (chain 906)
 
-The fourth, `standard`, is a file already in one of the standard's three shapes (series, entities, events): it is
+The fifth, `standard`, is a file already in one of the standard's three shapes (series, entities, events): it is
 checked by erw.private.check and stamped.
 
 Every typed row carries `source` (private:<label>_<kind>), `retrieved_at` (when the file was read, UTC) and
@@ -45,7 +47,7 @@ from .workspace import LICENSE, MADE_UP_LINE, MADE_UP_WORDS, Workspace, now_utc
 
 __all__ = ["add", "PrivateFileRefused", "KINDS", "TERMS"]
 
-KINDS = ("bills", "meter", "terms", "standard")
+KINDS = ("bills", "meter", "terms", "statements", "standard")
 LABEL_RE = re.compile(r"^[a-z0-9]+(_[a-z0-9]+)*$")
 LABEL_MAX = 20
 NUMBER_RE = re.compile(r"^-?\d+(\.\d+)?$")
@@ -56,6 +58,22 @@ SERIES_ORDER = REQUIRED + RESERVED
 BILL_COLUMNS = ["period_start", "period_end", "kwh", "amount_usd", "demand_kw"]
 BILL_REQUIRED = ["period_start", "period_end", "kwh", "amount_usd"]
 METER_STEPS = {15: "PT15M", 30: "PT30M", 60: "PT1H"}
+# a battery's statement lines, one row an interval (chain 906, session 22112): column: (variable, unit, what it is).
+# The first four are required; an empty optional cell is a line the statement does not give for that interval.
+STATEMENT_LINES = {
+    "discharged_mwh": ("discharged", "MWh", "the energy the battery delivered to the grid in the interval"),
+    "charged_mwh": ("charged", "MWh", "the energy the battery drew from the grid in the interval"),
+    "energy_usd": ("energy_amount", "USD",
+                   "the statement's energy amount for the interval: paid to the owner is positive, paid by the owner "
+                   "(charging) negative"),
+    "as_usd": ("as_amount", "USD", "the statement's ancillary service amount for the interval"),
+    "regup_mw": ("held_regup", "MW", "Regulation Up held"),
+    "regdn_mw": ("held_regdn", "MW", "Regulation Down held"),
+    "rrs_mw": ("held_rrs", "MW", "Responsive Reserve held"),
+    "ecrs_mw": ("held_ecrs", "MW", "ERCOT Contingency Reserve Service held"),
+    "nonspin_mw": ("held_nonspin", "MW", "Non-Spinning Reserve held"),
+}
+STATEMENT_REQUIRED = ["start", "discharged_mwh", "charged_mwh", "energy_usd"]
 
 _RATE = {"USD/kWh": ("USD/kWh", "1"), "cents/kWh": ("USD/kWh", "0.01"), "USD/MWh": ("USD/kWh", "0.001")}
 # term: (the variable it is typed as, {unit as written: (unit of the standard, factor)}, what it is)
@@ -266,41 +284,11 @@ def _meter_rows(path: str):
         "kw), or a utility's export with DATE, START TIME and USAGE.")
 
 
-def _meter(path: str, label: str, geo: str, read_at: str, tz: Optional[str], ambiguous: str):
-    cols, data, skipped = _meter_rows(path)
-    if not data:
-        raise PrivateFileRefused("the meter file holds no rows under its header.")
-    export = "start" not in cols
-    idx = {c: cols.index(c) for c in cols}
-    quantity, unit, variable, scale = "kwh", "MWh", "energy_use", Decimal(1000)
-    if export:
-        usage = next(c for c in cols if c.startswith("usage"))
-        if "units" not in cols and "kwh" not in usage:
-            raise PrivateFileRefused("the export's USAGE column names no unit and there is no UNITS column: this kind "
-                                     "reads kWh only.")
-        quantity = usage
-    elif "kwh" not in cols:
-        quantity, unit, variable = "kw", "MW", "load"
-    starts, values, other = [], [], 0
-    for line, r in data:
-        r = list(r) + [""] * (len(cols) - len(r))
-        if export:
-            if "type" in idx and r[idx["type"]].strip() and "electric" not in r[idx["type"]].lower():
-                other += 1
-                continue
-            if "units" in idx and r[idx["units"]].strip().lower() != "kwh":
-                raise PrivateFileRefused(f"line {line}: UNITS is {r[idx['units']]!r}; this kind reads kWh only.")
-            d = r[idx["date"]].strip()
-            m = US_DATE_RE.match(d)
-            if m:
-                d = f"{m.group(3)}-{int(m.group(1)):02d}-{int(m.group(2)):02d}"
-            text = f"{d} {r[idx['start_time']].strip()}"
-        else:
-            text = r[idx["start"]].strip()
-        starts.append((line, text))
-        values.append(_number(r[idx[quantity]], quantity, line))
-    if not starts:
-        raise PrivateFileRefused("the file holds no electricity rows.")
+def _interval_times(starts, tz: Optional[str], ambiguous: str, twice: str):
+    """(UTC times, how they were read, the step in minutes, the times in order, the gaps) of a file's interval
+    starts [(line, text)]: UTC as written on every row, or local time on the clock tz. The rows lie on one grid
+    of 15, 30 or 60 minutes; a start given twice is refused with twice (what to do when a file holds two). Shared
+    by the meter and the statements kinds."""
     texts = pd.Series([t for _, t in starts])
     utc = texts.str.match(r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z$")
     if utc.all():
@@ -338,7 +326,7 @@ def _meter(path: str, label: str, geo: str, read_at: str, tz: Optional[str], amb
     if ts.duplicated().any():
         line, text = starts[int(ts.duplicated().idxmax())]
         raise PrivateFileRefused(f"line {line}: the interval starting {text} appears twice. One row for each "
-                                 "interval; if the file holds two meters, type each from its own file.")
+                                 f"interval; {twice}")
     order = ts.sort_values()
     steps = order.diff().dropna().dt.total_seconds().div(60)
     step = int(steps.mode().iloc[0]) if len(steps) else 60
@@ -351,6 +339,46 @@ def _meter(path: str, label: str, geo: str, read_at: str, tz: Optional[str], amb
         line, text = starts[int(off.idxmax())]
         raise PrivateFileRefused(f"line {line}: {text} does not start on the {step}-minute grid of the other rows.")
     gaps = int((steps > step).sum())
+    return ts, how, step, order, gaps
+
+
+def _meter(path: str, label: str, geo: str, read_at: str, tz: Optional[str], ambiguous: str):
+    cols, data, skipped = _meter_rows(path)
+    if not data:
+        raise PrivateFileRefused("the meter file holds no rows under its header.")
+    export = "start" not in cols
+    idx = {c: cols.index(c) for c in cols}
+    quantity, unit, variable, scale = "kwh", "MWh", "energy_use", Decimal(1000)
+    if export:
+        usage = next(c for c in cols if c.startswith("usage"))
+        if "units" not in cols and "kwh" not in usage:
+            raise PrivateFileRefused("the export's USAGE column names no unit and there is no UNITS column: this kind "
+                                     "reads kWh only.")
+        quantity = usage
+    elif "kwh" not in cols:
+        quantity, unit, variable = "kw", "MW", "load"
+    starts, values, other = [], [], 0
+    for line, r in data:
+        r = list(r) + [""] * (len(cols) - len(r))
+        if export:
+            if "type" in idx and r[idx["type"]].strip() and "electric" not in r[idx["type"]].lower():
+                other += 1
+                continue
+            if "units" in idx and r[idx["units"]].strip().lower() != "kwh":
+                raise PrivateFileRefused(f"line {line}: UNITS is {r[idx['units']]!r}; this kind reads kWh only.")
+            d = r[idx["date"]].strip()
+            m = US_DATE_RE.match(d)
+            if m:
+                d = f"{m.group(3)}-{int(m.group(1)):02d}-{int(m.group(2)):02d}"
+            text = f"{d} {r[idx['start_time']].strip()}"
+        else:
+            text = r[idx["start"]].strip()
+        starts.append((line, text))
+        values.append(_number(r[idx[quantity]], quantity, line))
+    if not starts:
+        raise PrivateFileRefused("the file holds no electricity rows.")
+    ts, how, step, order, gaps = _interval_times(starts, tz, ambiguous,
+                                                 "if the file holds two meters, type each from its own file.")
     out = pd.DataFrame({
         "entity": f"private:{label}", "variable": variable, "ts_utc": ts.dt.strftime(TS_FMT),
         "value": [_plain(v / scale) for v in values], "unit": unit, "freq": METER_STEPS[step], "geo": geo,
@@ -362,6 +390,39 @@ def _meter(path: str, label: str, geo: str, read_at: str, tz: Optional[str], amb
              "and are not kept. A missing interval is an omitted row: "
              f"{gaps} gap(s) between the first row and the last."]
     return out, rules, f"{len(out)} intervals of {step} minutes, {order.iloc[0]:%Y-%m-%d} to {order.iloc[-1]:%Y-%m-%d} UTC"
+
+
+# ------------------------------------------------------------------------------------------------------- statements
+
+def _statements(path: str, label: str, geo: str, read_at: str, tz: Optional[str], ambiguous: str):
+    """A battery's statement lines, one row an interval (chain 906, session 22112)."""
+    df, lines = _template(path, ["start"] + list(STATEMENT_LINES), STATEMENT_REQUIRED, "statements")
+    starts = [(line, r["start"].strip()) for line, r in zip(lines, df.to_dict("records"))]
+    ts, how, step, order, gaps = _interval_times(starts, tz, ambiguous,
+                                                 "if the file holds two batteries, type each from its own file.")
+    rows = []
+    for (line, _text), t, r in zip(starts, ts.dt.strftime(TS_FMT), df.to_dict("records")):
+        for column, (variable, unit, _what) in STATEMENT_LINES.items():
+            text = r.get(column, "")
+            if column not in STATEMENT_REQUIRED and not text.strip():
+                continue
+            value = _number(text, column, line)
+            if unit != "USD" and value < 0:
+                raise PrivateFileRefused(f"line {line}: {column} is {text}. Energy and megawatts held are written as "
+                                         "zero or more: charging goes in charged_mwh, not as a negative discharge.")
+            rows.append({"entity": f"private:{label}", "variable": variable, "ts_utc": t, "value": _plain(value),
+                         "unit": unit, "freq": METER_STEPS[step], "geo": geo, "source": f"private:{label}_statements",
+                         "retrieved_at": read_at, "x_license": LICENSE})
+    out = pd.DataFrame(rows).sort_values(["ts_utc", "variable"]).reset_index(drop=True)
+    given = [c for c in STATEMENT_LINES if c in df.columns]
+    rules = [f"Rule: one interval is up to {len(STATEMENT_LINES)} rows, one a statement line: "
+             + "; ".join(f"{c} as {STATEMENT_LINES[c][0]} ({STATEMENT_LINES[c][1]})" for c in given)
+             + f". ts_utc is the interval's start in UTC ({how}); freq {METER_STEPS[step]}.",
+             "Rule: an empty cell of an optional column is a line the statement does not give for that interval, and "
+             f"no row is written for it. A missing interval is an omitted row: {gaps} gap(s) between the first row "
+             "and the last."]
+    return out, rules, (f"{len(df)} intervals of {step} minutes, {order.iloc[0]:%Y-%m-%d} to {order.iloc[-1]:%Y-%m-%d} "
+                        f"UTC, lines: {', '.join(given)}")
 
 
 # ------------------------------------------------------------------------------------------------------------ terms
@@ -434,10 +495,10 @@ def add(ws: Workspace, path, label: str, kind: str, state: Optional[str] = None,
 
     label: the reader's short name for the site or the set (home, site1): lowercase letters, digits, underscores. It
     is written into every row, so it names nothing a stranger could use: not a street, a person or an account.
-    kind: bills, meter, terms or standard (the module's words say what each reads).
+    kind: bills, meter, terms, statements or standard (the module's words say what each reads).
     state: the US state of the site, two letters (written to `geo` as US-XX); the bills comparison needs it.
-    tz: for a meter file in local time, the zone's name (America/Los_Angeles). start: the date a terms file holds
-    from, when it has no `from` column. replace: type the table again when the workspace already holds it.
+    tz: for a meter or statements file in local time, the zone's name (America/Los_Angeles). start: the date a terms
+    file holds from, when it has no `from` column. replace: type the table again when the workspace already holds it.
 
     Returns {table, shape, rows, path, summary, report}. Raises PrivateFileRefused, with what to change, when the
     file cannot be typed; nothing is added then. The file is read on this machine and nothing is sent.
@@ -464,6 +525,9 @@ def add(ws: Workspace, path, label: str, kind: str, state: Optional[str] = None,
             shape = "series"
         elif kind == "terms":
             df, rules, summary = _terms(path, label, geo, read_at, start)
+            shape = "series"
+        elif kind == "statements":
+            df, rules, summary = _statements(path, label, geo, read_at, tz, ambiguous)
             shape = "series"
         else:
             df, shape, rules, summary = _standard(path, read_at)

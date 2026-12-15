@@ -39,7 +39,7 @@ __all__ = [
     "Workspace", "default_folder", "PrivateWorkspaceRefused", "LICENSE",
     "add", "check", "KINDS", "TERMS", "PrivateFileRefused",
     "sealed", "is_sealed", "PrivateRunLeak",
-    "pull", "run_bills", "run_battery", "run_load", "run_meter",
+    "pull", "run_bills", "run_battery", "run_load", "run_meter", "run_large", "run_revenue",
 ]
 
 
@@ -73,4 +73,19 @@ def run_meter(*args, **kwargs):
     """The reader's meter intervals at a hub's interval price, beside the same energy spread evenly
     (erw/private/meter.py)."""
     from .meter import run_meter as _run
+    return _run(*args, **kwargs)
+
+
+def run_large(*args, **kwargs):
+    """A large load's own intervals on its own contract, beside the hub's interval price, the grid's average and
+    marginal carbon rates and the waits to connect (erw/private/large.py, chain 906)."""
+    from .large import run_large as _run
+    return _run(*args, **kwargs)
+
+
+def run_revenue(*args, **kwargs):
+    """A battery owner's own statement lines beside its settlement point's and the hub's real-time prices, the
+    ancillary services' clearing prices and the grid's average and marginal carbon rates (erw/private/revenue.py,
+    chain 906)."""
+    from .revenue import run_revenue as _run
     return _run(*args, **kwargs)

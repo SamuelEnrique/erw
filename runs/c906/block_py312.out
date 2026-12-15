@@ -1,0 +1,26 @@
+........................................................................ [ 13%]
+........................................................................ [ 27%]
+......................................s.......s....s.ss.s............... [ 40%]
+...................s.............s.s.................................... [ 54%]
+..........................s..s...sss..ss..................s.......ss.... [ 67%]
+.........sssssss.s.sss...s.ss.ss..s..sss...s..s.ss.s.s............s..... [ 81%]
+.............s...ss..ss................................ss.s.ss.s.s..s..s [ 94%]
+sss..ss...........s.........s                                            [100%]
+============================== warnings summary ===============================
+tests/test_private_seal_sweep.py::test_inside_a_seal_this_way_of_writing_outside_is_stopped[wave]
+  C:\Users\Shared\AppData\Local\Temp\claude\s\330655488949\scratchpad\venv312\Lib\site-packages\_pytest\unraisableexception.py:63: PytestUnraisableExceptionWarning: Exception ignored in: <function Wave_write.__del__ at 0x000001A31FF177E0>
+  
+  Traceback (most recent call last):
+    File "C:\Users\Shared\AppData\Local\Temp\claude\s\330655488949\scratchpad\py312\tools\Lib\wave.py", line 465, in __del__
+      self.close()
+    File "C:\Users\Shared\AppData\Local\Temp\claude\s\330655488949\scratchpad\py312\tools\Lib\wave.py", line 582, in close
+      if self._file:
+         ^^^^^^^^^^
+  AttributeError: 'Wave_write' object has no attribute '_file'
+  
+  Enable tracemalloc to get traceback where the object was allocated.
+  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+    warnings.warn(pytest.PytestUnraisableExceptionWarning(msg))
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+466 passed, 67 skipped, 1 warning in 41.40s

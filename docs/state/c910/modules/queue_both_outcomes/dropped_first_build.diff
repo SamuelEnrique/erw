@@ -1,0 +1,226 @@
+diff --git a/warehouse/analysis/research/q_queue_mw.py b/warehouse/analysis/research/q_queue_mw.py
+index d6d7f95ef..3328fb34a 100644
+--- a/warehouse/analysis/research/q_queue_mw.py
++++ b/warehouse/analysis/research/q_queue_mw.py
+@@ -21,7 +21,8 @@ from research_common import NoData, callout, do_file, fmt, read_table, table_lin
+ NAME = "queue_mw"
+ TITLE = "WHAT STANDS IN A GRID'S INTERCONNECTION QUEUE"
+ ASKS = ("How many projects, and how many MW, are active (or withdrawn, or completed) in the interconnection queue of ERCOT, CAISO, "
+-        "the Southwest Power Pool, or the non-ISO West or Southeast, all fuels or one?")
++        "the Southwest Power Pool, or the non-ISO West or Southeast, all fuels or one? Or, of the projects that left a queue, how many were "
++        "completed and how many withdrawn, and the share of the MW completed?")
+ MATCH = [("queue",), ("interconnection", "active", "withdrawn", "withdraw", "pending", "projects", "requests", "completed"),
+          ("mw", "megawatt", "gw", "gigawatt", "capacity", "how many", "how much")]
+ AVOID = ("how long", "median", "months", "duration", "wait time", "waiting time", " the wait", "delay", "price", "cost", "fee", "forecast", "data center", "large load")
+@@ -61,10 +62,14 @@ def read_question(question):
+         raise NoData(f"the question names {other[0].strip()}; this answer reads battery, solar, wind, gas and nuclear projects, or all")
+     if len(fuels) > 1:
+         raise NoData("the question names more than one fuel; this answer reads one, or all")
++    # chain 910 (session 23058, the seventh thirty's ia04): "of the solar capacity that has left CAISO's queue, how much was built and how
++    # much was withdrawn" was given the withdrawn alone. Built (completed) and withdrawn named together, or what left the queue, read both
++    status = _status(q)
+     # chain 910 (session 23013; found by the side-by-side build): "what share of the MW in ERCOT's queue is battery storage" was
+-    # given the projects and the MW, not a share. A share is refused by name; the answer does not divide one figure by another
++    # given the projects and the MW, not a share. A share is refused by name; the answer does not divide one figure by another, but for
++    # the one share session 23058 gives: of what left a queue, the part completed
+     part = re.search(r"\b(share|percent|percentage|proportion|fraction|ratio)\b", q)
+-    if part:
++    if part and status != "left":
+         raise NoData(f"the question asks for a {part.group(1)}; this answer gives the projects and the MW of one fuel, or of all fuels, in one queue, "
+                      "and does not divide one by the other")
+     # chain 910 (session 23017, the third twenty's k04): "compared with a year ago" was given the report as it stands, with no comparison
+@@ -72,12 +77,23 @@ def read_question(question):
+     if then:
+         raise NoData(f"the question says \"{then.group(1)}\"; the queue is read as its report stands on one day, and this answer does not compare "
+                      "it with an earlier day")
+-    status = "withdrawn" if " withdr" in q else "completed" if any(w in q for w in (" completed ", " operating ", " operational ", " in service ")) else "active"
+     if re.search(r"\b(19|20)\d\d\b", q):
+         raise NoData("the queue is read as its report stands, not as of a year named")
+     return grids[0], (fuels[0] if fuels else None), status
+ 
+ 
++BUILT = (" completed ", " operating ", " operational ", " in service ", " built ", " came online ", " commercial operation ")      # session 23058: built
++LEFT = re.compile(r" (?:has|have|had|that|which|projects|capacity|mw|requests) (?:left|exited|dropped out of|come out of|came out of) ")
++
++
++def _status(q):
++    """Session 23058: active, withdrawn, completed, or "left" (completed and withdrawn together) from the question's words."""
++    out, built = " withdr" in q, any(w in q for w in BUILT)
++    if (out and built) or LEFT.search(q):
++        return "left"
++    return "withdrawn" if out else "completed" if built else "active"
++
++
+ def poss(words):
+     """The possessive: "ERCOT's", "the West outside the ISOs'" (chain 840)."""
+     return words + ("'" if words.endswith("s") else "'s")
+@@ -92,18 +108,23 @@ def has(text, fuel):
+ 
+ def compute(in_dir=None, question=None):
+     grid, fuel, status = read_question(question)
++    wanted = ("completed", "withdrawn") if status == "left" else (status,)      # session 23058: both, from one table
+     table = GRIDS[grid][1]
+     d = read_table(table, in_dir)
+     switched = None
+-    if table != "lbnl_interconnection_queue" and status not in set(d["status"]):
+-        # chain 840 (D2, the third twenty's t06): ERCOT's report as held carries no withdrawn projects at all; that is not zero
+-        switched = f"{grid}'s own queue report as held lists no {status} projects at all, so Berkeley Lab's file is read instead"
++    missing = [s for s in wanted if s not in set(d["status"])] if table != "lbnl_interconnection_queue" else []
++    if missing:
++        # chain 840 (D2, the third twenty's t06): ERCOT's report as held carries no withdrawn projects at all; that is not zero.
++        # Session 23058: what left a queue is read from one table, so the completed come from Berkeley Lab's file too
++        switched = (f"{grid}'s own queue report as held lists no {' or '.join(missing)} projects at all, so Berkeley Lab's file is read instead"
++                    + (", for the completed and the withdrawn alike" if status == "left" else ""))
+         table = "lbnl_interconnection_queue"
+         d = read_table(table, in_dir)
+     rows = []
+     if table == "lbnl_interconnection_queue":
+         d = d[d["region"] == grid]
+-        want = {"active": ("active",), "withdrawn": ("withdrawn",), "completed": ("operating",)}[status]
++        to_file = {"active": "active", "withdrawn": "withdrawn", "completed": "operating"}
++        want = tuple(to_file[s] for s in wanted)
+         d = d[d["status"].isin(want)]
+         for _, r in d.iterrows():
+             parts = [(str(r.get(f"type_{k}") or ""), r.get(f"mw_{k}")) for k in (1, 2, 3)]
+@@ -116,12 +137,14 @@ def compute(in_dir=None, question=None):
+             if fuel and not any(has(t, fuel) for t in types):
+                 continue
+             mw = (float(r["capacity_mw"] or 0) if (unsplit or not fuel) else sum(m for t, m in parts if has(t, fuel)))
+-            rows.append({"grid": grid, "queue_id": r["q_id"], "name": r["name"], "status": status, "technology": r["type_clean"], "mw": round(mw, 3),
++            rows.append({"grid": grid, "queue_id": r["q_id"], "name": r["name"],
++                         "status": ("completed" if r["status"] == "operating" else r["status"]) if status == "left" else status,
++                         "technology": r["type_clean"], "mw": round(mw, 3),
+                          "hybrid": int(len(types) > 1), "unsplit": unsplit, "queue_date": r["q_date"], "report": r["vintage"], "table": table,
+-                         "read": r["retrieved_at"]})
++                         "read": r["retrieved_at"], **({"left": 1} if status == "left" else {})})
+         report = "Berkeley Lab's Queued Up data file, 2026 edition (the queues at the end of 2025)"
+     else:
+-        d = d[d["status"] == status]
++        d = d[d["status"].isin(wanted)]
+         steam = d[d["fuel_technology"].fillna("").str.lower().str.contains("steam turbine")
+                   & ~d["fuel_technology"].fillna("").str.lower().str.contains("gas|nuclear|coal|fuel oil|water|hydrogen")]
+         steam_left = (len(steam), round(float(pd.to_numeric(steam["capacity_mw"], errors="coerce").fillna(0).sum()), 3)) if fuel == "gas" and len(steam) else None
+@@ -129,26 +152,71 @@ def compute(in_dir=None, question=None):
+             tech = str(r["fuel_technology"] or "")
+             if fuel and not has(tech, fuel):
+                 continue
+-            rows.append({"grid": grid, "queue_id": r["queue_id"], "name": r["name"], "status": status, "technology": tech,
+-                         "mw": round(float(r["capacity_mw"] or 0), 3), "hybrid": int("+" in tech), "queue_date": r["queue_date"],
+-                         "report": r["vintage"], "table": table, "read": r["retrieved_at"]})
++            rows.append({"grid": grid, "queue_id": r["queue_id"], "name": r["name"], "status": r["status"] if status == "left" else status,
++                         "technology": tech, "mw": round(float(r["capacity_mw"] or 0), 3), "hybrid": int("+" in tech), "queue_date": r["queue_date"],
++                         "report": r["vintage"], "table": table, "read": r["retrieved_at"],
++                         # session 23058: the date the report gives a completed or withdrawn row (in service, or withdrawn)
++                         **({"status_date": "" if pd.isna(r.get("status_date")) else str(r.get("status_date")), "left": 1} if status == "left" else {})})
+         report = f"{grid}'s own queue report, the latest read"      # chain 840 (BW71): the day read is in the sentence, not in the line typed back
+     if not rows:
+-        raise NoData(f"no {status} {fuel + ' ' if fuel else ''}projects are listed in {poss(WORDS[grid])} queue")
++        raise NoData(f"no {' or '.join(wanted)} {fuel + ' ' if fuel else ''}projects are listed in {poss(WORDS[grid])} queue")
+     what = f"{fuel} " if fuel else ""
++    asks = (f"Of the {what}projects that have left {poss(WORDS[grid])} interconnection queue ({report}), how many, and how many MW, are listed as "
++            "completed and how many as withdrawn, and what share of the MW that left was completed?" if status == "left"
++            else f"How many {what}projects, and how many MW, are {status} in {poss(WORDS[grid])} interconnection queue ({report})?")
+     return rows, {"tables": [table_line(table, in_dir)], "grid": grid, "words": WORDS[grid], "fuel": fuel, "status": status, "report": report,
+                   "lbnl": table == "lbnl_interconnection_queue", "switched": switched,
+-                  "steam_left": steam_left if table != "lbnl_interconnection_queue" else None,
+-                  "asks": f"How many {what}projects, and how many MW, are {status} in {poss(WORDS[grid])} interconnection queue ({report})?"}
++                  "steam_left": steam_left if table != "lbnl_interconnection_queue" else None, "asks": asks}
+ 
+ 
+ def numbers(rows):
+-    return {"projects": len(rows), "mw": round(sum(r["mw"] for r in rows), 6), "hybrids": sum(r["hybrid"] for r in rows),
+-            "unsplit": sum(r.get("unsplit") or 0 for r in rows), "mw_unsplit": round(sum(r["mw"] for r in rows if r.get("unsplit")), 6),
+-            "mw_single": round(sum(r["mw"] for r in rows if not r["hybrid"]), 6), "largest_mw": max(r["mw"] for r in rows)}
++    n = {"projects": len(rows), "mw": round(sum(r["mw"] for r in rows), 6), "hybrids": sum(r["hybrid"] for r in rows),
++         "unsplit": sum(r.get("unsplit") or 0 for r in rows), "mw_unsplit": round(sum(r["mw"] for r in rows if r.get("unsplit")), 6),
++         "mw_single": round(sum(r["mw"] for r in rows if not r["hybrid"]), 6), "largest_mw": max(r["mw"] for r in rows)}
++    if rows[0].get("left"):      # session 23058: what left the queue, completed and withdrawn
++        for s in ("completed", "withdrawn"):
++            n[f"{s}_projects"] = sum(1 for r in rows if r["status"] == s)
++            n[f"{s}_mw"] = round(sum(r["mw"] for r in rows if r["status"] == s), 6)
++        n["completed_share_mw_pct"] = round(n["completed_mw"] / n["mw"] * 100, 4) if n["mw"] else 0.0
++        n["completed_share_projects_pct"] = round(n["completed_projects"] / n["projects"] * 100, 4)
++    return n
++
++
++def _card_left(rows, meta, n):
++    """Session 23058: the projects that left a queue, completed and withdrawn, and the share of the MW that left that was completed."""
++    what = f"{meta['fuel']} projects" if meta["fuel"] else "projects"
++    where = (f"{poss(meta['words'])} interconnection queue" + (" by the end of 2025, as Berkeley Lab's data file gives it" if meta["lbnl"]
++             else f", as {meta['grid']}'s queue report read on {rows[0]['report']} lists them"))
++    sub = (f"Of the {fmt(n['projects'], 0)} {what} that have left {where}, {fmt(n['completed_projects'], 0)} ({fmt(n['completed_mw'] / 1000, 1)} GW) "
++           f"are listed as completed and {fmt(n['withdrawn_projects'], 0)} ({fmt(n['withdrawn_mw'] / 1000, 1)} GW) as withdrawn: "
++           f"{fmt(n['completed_share_mw_pct'], 1)}% of the MW that left was completed ({fmt(n['completed_share_projects_pct'], 1)}% of the projects)")
++    dated = [r for r in rows if r["status"] == "completed" and r.get("status_date")]
++    why = (f"{meta['report']}: the requests listed as completed or withdrawn" + (f" whose technology names {meta['fuel']}" if meta["fuel"] else "")
++           + ", their capacity summed as the report gives it. Completed is the report's own word"
++           + (" (Berkeley Lab's \"operational\")" if meta["lbnl"] else
++              f"; the report gives an in-service date on {fmt(len(dated), 0)} of the {fmt(n['completed_projects'], 0)} completed rows")
++           + ". The share is of the MW, and of the requests, that left the queue, not of all that ever entered it: the "
++           + "requests still active are not in it. ")
++    if meta["fuel"] and n["hybrids"]:
++        why += (f"{fmt(n['hybrids'], 0)} of the {what} are hybrids" + (", whose MW here is the {0} part only, as Berkeley Lab gives it. ".format(meta["fuel"])
++                if meta["lbnl"] and not n.get("unsplit") else ", counted with the whole project's MW as the report gives it. "))
++    why += (f"{meta['switched'][0].upper() + meta['switched'][1:]}. " if meta.get("switched") else "")
++    why += "A request is not a plant: these are the queue's own records of requests, not a count of plants built."
++    by = {}
++    for r in rows:
++        y = str(r["queue_date"])[:4] if str(r["queue_date"])[:2] in ("19", "20") else "date not given"
++        by.setdefault(y, {"completed": 0.0, "withdrawn": 0.0})[r["status"]] += r["mw"]
++    ys = sorted(by)
++    chart = {"kind": "bars_free", "x": ys, "x_label": f"Year the request entered the queue, {meta['words']}", "y_left_label": "MW", "decimals": 0,
++             "series": [{"name": f"MW {s}", "type": "bar", "unit": "MW", "values": [round(by[y][s], 0) for y in ys]} for s in ("completed", "withdrawn")]}
++    return {"title": TITLE, "subtitle": sub, "why": why, "chart": chart,
++            "callouts": [callout(f"{meta['words'][0].upper() + meta['words'][1:]}, left the queue", "completed GW", fmt(n["completed_mw"] / 1000, 1),
++                                 "withdrawn GW", fmt(n["withdrawn_mw"] / 1000, 1), f"{fmt(n['completed_share_mw_pct'], 1)}% of the MW completed")]}
+ 
+ 
+ def card(rows, meta, n):
++    if meta["status"] == "left":      # session 23058
++        return _card_left(rows, meta, n)
+     what = f"{meta['fuel']} projects" if meta["fuel"] else "projects"
+     verb = {"active": "were active in", "withdrawn": "had withdrawn from", "completed": "had completed"}[meta["status"]]
+     sub = (f"{fmt(n['projects'], 0)} {what}, {fmt(n['mw'] / 1000, 1)} GW in all, {verb} {poss(meta['words'])} interconnection queue"
+@@ -189,6 +257,12 @@ print("projects=%%d" %% len(d))
+ print("mw=%%.3f" %% d["mw"].sum())
+ print("hybrids=%%d" %% d["hybrid"].sum())
+ print("mw_single=%%.3f" %% d.loc[d["hybrid"] == 0, "mw"].sum())
++if "left" in d.columns:      # what left the queue: completed and withdrawn, and the share of the MW that left that was completed
++    for s in ("completed", "withdrawn"):
++        print("%%s_projects=%%d" %% (s, (d["status"] == s).sum()))
++        print("%%s_mw=%%.3f" %% (s, d.loc[d["status"] == s, "mw"].sum()))
++    print("completed_share_mw_pct=%%.4f" %% (d.loc[d["status"] == "completed", "mw"].sum() / d["mw"].sum() * 100))
++    print("completed_share_projects_pct=%%.4f" %% ((d["status"] == "completed").sum() / len(d) * 100))
+ ''' % CSV_NAME
+ 
+ 
+@@ -201,6 +275,19 @@ def stata(nhead):
+         'display "projects=" _N',
+         "egen t = total(mw)",
+         'display "mw=" %14.3f t[1]',
++        "* session 23058: what left the queue (a column left): the completed and the withdrawn, and the share of the MW that left that was completed",
++        "capture confirm variable left",
++        ["if _rc == 0 {",
++         '    egen double c_mw = total(mw * (status == "completed"))',
++         '    egen double w_mw = total(mw * (status == "withdrawn"))',
++         '    count if status == "completed"',
++         '    display "completed_projects=" r(N)',
++         '    count if status == "withdrawn"',
++         '    display "withdrawn_projects=" r(N)',
++         '    display "completed_mw=" %14.3f c_mw[1]',
++         '    display "withdrawn_mw=" %14.3f w_mw[1]',
++         '    display "completed_share_mw_pct=" %12.4f c_mw[1] / t[1] * 100',
++         "}"],
+     ])
+ 
+ 
+@@ -229,6 +316,9 @@ def SIDE_NUMBER(question, meta, n):      # noqa: N802
+     count = bool(re.search(r" (projects?|requests?) ", q))
+     if mw and count:
+         raise NoData("the question asks for both the projects and their MW; side by side sets one figure against the other")
++    if meta["status"] == "left":      # session 23058
++        raise NoData("the question sets one fuel against another among the projects that left a queue; this answer gives what left the queue for "
++                     "one fuel, or for all, with the share completed: ask for one fuel at a time")
+     where = ({"active": "active in", "withdrawn": "withdrawn from", "completed": "listed as completed in"}[meta["status"]]
+              + f" {poss(meta['words'])} interconnection queue ({meta['report']})")
+     return ("projects", f"Projects {where}", "projects", 0) if count else ("mw", f"MW {where}", "MW", 0)

@@ -1,0 +1,81 @@
+w,series_id,title,table_or_source,unit,span_or_freq,own_series,measure,trend_told,values_held
+W1,erw:eia_uranium_marketing_annual|eia_uranium:us|purchased_foreign_origin,foreign-origin uranium bought by US reactor owners and operators in the year (EIA),eia_uranium_marketing_annual,lb,2003-01-01 to 2025-01-01,yes,uranium of foreign origin bought,1,20
+W2,erw:eia_uranium_marketing_annual|eia_uranium:us|price_purchased_total,weighted-average price of the uranium US reactor owners and operators bought in the year (EIA),eia_uranium_marketing_annual,USD/lb,2003-01-01 to 2025-01-01,yes,uranium price paid,2,23
+W3,erw:eia_uranium_marketing_annual|eia_uranium:us|enrichment_foreign_origin,foreign-origin enrichment services bought by US reactor owners and operators in the year (EIA),eia_uranium_marketing_annual,SWU,2003-01-01 to 2025-01-01,yes,enrichment of foreign origin,,23
+W4,erw:eia_uranium_marketing_annual|eia_uranium:us|enrichment_price,average price of the enrichment services US reactor owners and operators bought in the year (EIA),eia_uranium_marketing_annual,USD/SWU,2006-01-01 to 2025-01-01,yes,enrichment price,,20
+W5,erw:eia_uranium_marketing_annual|eia_uranium:us|enrichment_total,"enrichment total, United States",eia_uranium_marketing_annual,SWU,2003-01-01 to 2025-01-01,,,,23
+W6,erw:eia_uranium_marketing_annual|eia_uranium:us|enrichment_us_origin,"enrichment us origin, United States",eia_uranium_marketing_annual,SWU,2003-01-01 to 2025-01-01,,,,23
+W7,erw:eia_uranium_marketing_annual|eia_uranium:us|feed_deliveries,"feed deliveries, United States",eia_uranium_marketing_annual,lb,2003-01-01 to 2025-01-01,,,,23
+W8,erw:eia_uranium_marketing_annual|eia_uranium:us|foreign_purchases_owners,"foreign purchases owners, United States",eia_uranium_marketing_annual,lb,2003-01-01 to 2025-01-01,,,,23
+W9,erw:eia_uranium_marketing_annual|eia_uranium:us|foreign_purchases_total,"foreign purchases total, United States",eia_uranium_marketing_annual,lb,2003-01-01 to 2025-01-01,,,,23
+W10,erw:eia_uranium_marketing_annual|eia_uranium:us|foreign_purchases_us_suppliers,"foreign purchases us suppliers, United States",eia_uranium_marketing_annual,lb,2003-01-01 to 2025-01-01,,,,23
+W11,erw:eia_uranium_marketing_annual|eia_uranium:us|foreign_sales,"foreign sales, United States",eia_uranium_marketing_annual,lb,2003-01-01 to 2025-01-01,,,,23
+W12,erw:eia_uranium_marketing_annual|eia_uranium:us|inventories_owners,"inventories owners, United States",eia_uranium_marketing_annual,lb,2003-01-01 to 2025-01-01,,,,23
+W13,erw:eia_uranium_marketing_annual|eia_uranium:us|inventories_total,"inventories total, United States",eia_uranium_marketing_annual,lb,2003-01-01 to 2025-01-01,,,,23
+W14,erw:eia_uranium_marketing_annual|eia_uranium:us|inventories_us_suppliers,"inventories us suppliers, United States",eia_uranium_marketing_annual,lb,2003-01-01 to 2025-01-01,,,,23
+W15,erw:eia_uranium_marketing_annual|eia_uranium:us|price_foreign_purchases_owners,"price foreign purchases owners, United States",eia_uranium_marketing_annual,USD/lb,2003-01-01 to 2025-01-01,,,,23
+W16,erw:eia_uranium_marketing_annual|eia_uranium:us|price_foreign_purchases_total,"price foreign purchases total, United States",eia_uranium_marketing_annual,USD/lb,2003-01-01 to 2025-01-01,,,,23
+W17,erw:eia_uranium_marketing_annual|eia_uranium:us|price_foreign_purchases_us_suppliers,"price foreign purchases us suppliers, United States",eia_uranium_marketing_annual,USD/lb,2003-01-01 to 2025-01-01,,,,23
+W18,erw:eia_uranium_marketing_annual|eia_uranium:us|price_foreign_sales,"price foreign sales, United States",eia_uranium_marketing_annual,USD/lb,2003-01-01 to 2025-01-01,,,,23
+W19,erw:eia_uranium_marketing_annual|eia_uranium:us|price_purchased_from_foreign_suppliers,"price purchased from foreign suppliers, United States",eia_uranium_marketing_annual,USD/lb,2003-01-01 to 2025-01-01,,,,23
+W20,erw:eia_uranium_marketing_annual|eia_uranium:us|price_purchased_long_term,"price purchased long term, United States",eia_uranium_marketing_annual,USD/lb,2003-01-01 to 2025-01-01,,,,23
+W21,erw:eia_uranium_marketing_annual|eia_uranium:us|price_purchased_spot,"price purchased spot, United States",eia_uranium_marketing_annual,USD/lb,2003-01-01 to 2025-01-01,,,,23
+W22,erw:eia_uranium_marketing_annual|eia_uranium:us|purchased_from_foreign_suppliers,"purchased from foreign suppliers, United States",eia_uranium_marketing_annual,lb,2003-01-01 to 2025-01-01,,,,23
+W23,erw:eia_uranium_marketing_annual|eia_uranium:us|purchased_long_term,"purchased long term, United States",eia_uranium_marketing_annual,lb,2003-01-01 to 2025-01-01,,,,23
+W24,erw:eia_uranium_marketing_annual|eia_uranium:us|purchased_spot,"purchased spot, United States",eia_uranium_marketing_annual,lb,2003-01-01 to 2025-01-01,,,,23
+W25,erw:eia_uranium_marketing_annual|eia_uranium:us|purchased_total,"purchased total, United States",eia_uranium_marketing_annual,lb,2003-01-01 to 2025-01-01,,,,23
+W26,erw:eia_uranium_marketing_annual|eia_uranium:us|uranium_loaded,"uranium loaded, United States",eia_uranium_marketing_annual,lb,2003-01-01 to 2025-01-01,,,,23
+W27,erw:eia_uranium_marketing_annual|eia_uranium:us|broker_purchases_from_foreign,"broker purchases from foreign, United States",eia_uranium_marketing_annual,lb,2003-01-01 to 2025-01-01,,,,21
+W28,erw:eia_uranium_marketing_annual|eia_uranium:us|price_broker_purchases_from_foreign,"price broker purchases from foreign, United States",eia_uranium_marketing_annual,USD/lb,2003-01-01 to 2025-01-01,,,,21
+W29,erw:eia_uranium_marketing_annual|eia_uranium:us|price_purchased_foreign_origin,"price purchased foreign origin, United States",eia_uranium_marketing_annual,USD/lb,2003-01-01 to 2025-01-01,,,,20
+W30,erw:eia_uranium_marketing_annual|eia_uranium:us|price_purchased_us_origin,"price purchased us origin, United States",eia_uranium_marketing_annual,USD/lb,2003-01-01 to 2025-01-01,,,,20
+W31,erw:eia_uranium_marketing_annual|eia_uranium:us|purchased_us_origin,"purchased us origin, United States",eia_uranium_marketing_annual,lb,2003-01-01 to 2025-01-01,,,,20
+W32,erw:eia_uranium_marketing_annual|eia_uranium:us|purchased_from_us_brokers_traders,"purchased from us brokers traders, United States",eia_uranium_marketing_annual,lb,2003-01-01 to 2021-01-01,,,,19
+W33,erw:eia_uranium_marketing_annual|eia_uranium:us|price_purchased_from_us_brokers_traders,"price purchased from us brokers traders, United States",eia_uranium_marketing_annual,USD/lb,2003-01-01 to 2020-01-01,,,,18
+W34,erw:eia_uranium_marketing_annual|eia_uranium:us|purchased_from_other_owners_suppliers,"purchased from other owners suppliers, United States",eia_uranium_marketing_annual,lb,2003-01-01 to 2022-01-01,,,,9
+W35,erw:eia_uranium_marketing_annual|eia_uranium:us|price_purchased_from_us_producers,"price purchased from us producers, United States",eia_uranium_marketing_annual,USD/lb,2003-01-01 to 2018-01-01,,,,8
+W36,erw:eia_uranium_marketing_annual|eia_uranium:us|purchased_from_us_producers,"purchased from us producers, United States",eia_uranium_marketing_annual,lb,2003-01-01 to 2021-01-01,,,,8
+W37,erw:nuclear_fleet_status|nuclear_fleet:US|capacity_mw,"nuclear capacity in EIA's daily nuclear outage data (each reactor's highest day), United States",nuclear_fleet_status,MW,2007-01-01 to 2026-01-01,,,,20
+W38,erw:nuclear_fleet_status|nuclear_fleet:US|reactors,"reactors operating at the year's end, United States",nuclear_fleet_status,count,2007-01-01 to 2026-01-01,,,,20
+W39,erw:nuclear_fleet_status|nuclear_fleet:1729:2|capacity_mw,"nuclear capacity in EIA's daily nuclear outage data (each reactor's highest day), 1729, 2",nuclear_fleet_status,MW,2007-01-01 to 2026-01-01,,,,20
+W40,erw:nuclear_fleet_status|nuclear_fleet:1922:1|capacity_mw,"nuclear capacity in EIA's daily nuclear outage data (each reactor's highest day), 1922, 1",nuclear_fleet_status,MW,2007-01-01 to 2026-01-01,,,,20
+W41,erw:nuclear_fleet_status|nuclear_fleet:1925:1|capacity_mw,"nuclear capacity in EIA's daily nuclear outage data (each reactor's highest day), 1925, 1",nuclear_fleet_status,MW,2007-01-01 to 2026-01-01,,,,20
+W42,erw:nuclear_fleet_status|nuclear_fleet:1925:2|capacity_mw,"nuclear capacity in EIA's daily nuclear outage data (each reactor's highest day), 1925, 2",nuclear_fleet_status,MW,2007-01-01 to 2026-01-01,,,,20
+W43,erw:nuclear_fleet_status|nuclear_fleet:204:1|capacity_mw,"nuclear capacity in EIA's daily nuclear outage data (each reactor's highest day), 204, 1",nuclear_fleet_status,MW,2007-01-01 to 2026-01-01,,,,20
+W44,erw:nuclear_fleet_status|nuclear_fleet:210:1|capacity_mw,"nuclear capacity in EIA's daily nuclear outage data (each reactor's highest day), 210, 1",nuclear_fleet_status,MW,2007-01-01 to 2026-01-01,,,,20
+W45,erw:nuclear_fleet_status|nuclear_fleet:2410:1|capacity_mw,"nuclear capacity in EIA's daily nuclear outage data (each reactor's highest day), 2410, 1",nuclear_fleet_status,MW,2007-01-01 to 2026-01-01,,,,20
+W46,erw:nuclear_fleet_status|nuclear_fleet:2410:2|capacity_mw,"nuclear capacity in EIA's daily nuclear outage data (each reactor's highest day), 2410, 2",nuclear_fleet_status,MW,2007-01-01 to 2026-01-01,,,,20
+W47,erw:nuclear_fleet_status|nuclear_fleet:2589:1|capacity_mw,"nuclear capacity in EIA's daily nuclear outage data (each reactor's highest day), 2589, 1",nuclear_fleet_status,MW,2007-01-01 to 2026-01-01,,,,20
+W48,erw:nuclear_fleet_status|nuclear_fleet:2589:2|capacity_mw,"nuclear capacity in EIA's daily nuclear outage data (each reactor's highest day), 2589, 2",nuclear_fleet_status,MW,2007-01-01 to 2026-01-01,,,,20
+W49,erw:nuclear_fleet_status|nuclear_fleet:3166:2|capacity_mw,"nuclear capacity in EIA's daily nuclear outage data (each reactor's highest day), 3166, 2",nuclear_fleet_status,MW,2007-01-01 to 2026-01-01,,,,20
+W50,erw:nuclear_fleet_status|nuclear_fleet:3166:3|capacity_mw,"nuclear capacity in EIA's daily nuclear outage data (each reactor's highest day), 3166, 3",nuclear_fleet_status,MW,2007-01-01 to 2026-01-01,,,,20
+W51,erw:nuclear_fleet_status|nuclear_fleet:3251:2|capacity_mw,"nuclear capacity in EIA's daily nuclear outage data (each reactor's highest day), 3251, 2",nuclear_fleet_status,MW,2007-01-01 to 2026-01-01,,,,20
+W52,erw:nuclear_fleet_status|nuclear_fleet:3265:1|capacity_mw,"nuclear capacity in EIA's daily nuclear outage data (each reactor's highest day), 3265, 1",nuclear_fleet_status,MW,2007-01-01 to 2026-01-01,,,,20
+W53,erw:nuclear_fleet_status|nuclear_fleet:3265:2|capacity_mw,"nuclear capacity in EIA's daily nuclear outage data (each reactor's highest day), 3265, 2",nuclear_fleet_status,MW,2007-01-01 to 2026-01-01,,,,20
+W54,erw:nuclear_fleet_status|nuclear_fleet:3265:3|capacity_mw,"nuclear capacity in EIA's daily nuclear outage data (each reactor's highest day), 3265, 3",nuclear_fleet_status,MW,2007-01-01 to 2026-01-01,,,,20
+W55,erw:nuclear_fleet_status|nuclear_fleet:371:2|capacity_mw,"nuclear capacity in EIA's daily nuclear outage data (each reactor's highest day), 371, 2",nuclear_fleet_status,MW,2007-01-01 to 2026-01-01,,,,20
+W56,erw:nuclear_fleet_status|nuclear_fleet:3806:1|capacity_mw,"nuclear capacity in EIA's daily nuclear outage data (each reactor's highest day), 3806, 1",nuclear_fleet_status,MW,2007-01-01 to 2026-01-01,,,,20
+W57,erw:nuclear_fleet_status|nuclear_fleet:3806:2|capacity_mw,"nuclear capacity in EIA's daily nuclear outage data (each reactor's highest day), 3806, 2",nuclear_fleet_status,MW,2007-01-01 to 2026-01-01,,,,20
+W58,erw:nuclear_fleet_status|nuclear_fleet:4046:1|capacity_mw,"nuclear capacity in EIA's daily nuclear outage data (each reactor's highest day), 4046, 1",nuclear_fleet_status,MW,2007-01-01 to 2026-01-01,,,,20
+W59,erw:nuclear_fleet_status|nuclear_fleet:4046:2|capacity_mw,"nuclear capacity in EIA's daily nuclear outage data (each reactor's highest day), 4046, 2",nuclear_fleet_status,MW,2007-01-01 to 2026-01-01,,,,20
+W60,erw:nuclear_fleet_status|nuclear_fleet:4270:3|capacity_mw,"nuclear capacity in EIA's daily nuclear outage data (each reactor's highest day), 4270, 3",nuclear_fleet_status,MW,2007-01-01 to 2026-01-01,,,,20
+W61,eia:generation:GEO,"US net generation, geothermal, all sectors",EIA,thousand MWh,annual,,,,
+W62,eia:generation:SUN,"US net generation, solar, all sectors",EIA,thousand MWh,annual,,,,
+W63,eia:generation:WND,"US net generation, wind, all sectors",EIA,thousand MWh,annual,,,,
+W64,eia:generation:NUC,"US net generation, nuclear, all sectors",EIA,thousand MWh,annual,,,,
+W65,eia:generation:NG,"US net generation, natural gas, all sectors",EIA,thousand MWh,annual,,,,
+W66,eia:generation:COL,"US net generation, coal, all sectors",EIA,thousand MWh,annual,,,,
+W67,eia:generation:HYC,"US net generation, conventional hydroelectric, all sectors",EIA,thousand MWh,annual,,,,
+W68,eia:generation:ALL,"US net generation, all fuels, all sectors",EIA,thousand MWh,annual,,,,
+W69,eia:N9010US2,US natural gas gross withdrawals,EIA,million cubic feet,annual,,,,
+W70,eia:N9040US2,US natural gas vented and flared,EIA,million cubic feet,annual,,,,
+W71,eia:N9050US2,US natural gas marketed production,EIA,million cubic feet,annual,,,,
+W72,eia:MCRFPUS2,US field production of crude oil,EIA,thousand barrels per day,annual,,,,
+W73,eia:N9140US2,US natural gas total consumption,EIA,million cubic feet,annual,,,,
+W74,eia:mer:GETCBUS,"Geothermal energy consumption, US",EIA,trillion Btu,annual,,,,
+W75,eia:mer:SOTCBUS,"Solar energy consumption, US",EIA,trillion Btu,annual,,,,
+W76,eia:mer:WYTCBUS,"Wind energy consumption, US",EIA,trillion Btu,annual,,,,
+W77,eia:mer:REPRBUS,"Total renewable energy production, US",EIA,trillion Btu,annual,,,,
+W78,eia:mer:TETCBUS,"Total primary energy consumption, US",EIA,trillion Btu,annual,,,,
+W79,eia:retail-price:IND,"US average retail price of electricity, industrial",EIA,cents per kWh,annual,,,,
+W80,eia:retail-sales:COM,"US retail sales of electricity, commercial sector",EIA,million kWh,annual,,,,

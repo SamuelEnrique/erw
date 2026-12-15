@@ -1,0 +1,81 @@
+w,series_id,title,table_or_source,unit,span_or_freq,own_series,measure,trend_told,values_held
+W1,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh,CAISO solar output curtailed in the month,iso_curtailment_monthly,MWh,2014-06-01 to 2026-11-01,yes,CAISO solar curtailed,1,150
+W2,erw:iso_curtailment_monthly|caiso:ISO|share_curtailed_pct,share of CAISO's wind and solar output curtailed in the month,iso_curtailment_monthly,pct,2014-05-01 to 2026-10-01,yes,CAISO share curtailed,2,150
+W3,erw:iso_curtailment_monthly|caiso:ISO|curtailed_wind_mwh,CAISO wind output curtailed in the month,iso_curtailment_monthly,MWh,2014-06-01 to 2026-11-01,yes,CAISO wind curtailed,,150
+W4,erw:statfi_finland_electricity_monthly|statfi:fi|solar_power,"solar power, fi",statfi_finland_electricity_monthly,MWh,1992-01-01 to 2026-06-01,,,,414
+W5,erw:statfi_finland_electricity_monthly|statfi:fi|wind_power,"wind power, fi",statfi_finland_electricity_monthly,MWh,1992-01-01 to 2026-06-01,,,,414
+W6,erw:ssb_norway_electricity_monthly|ssb:norway|wind_power_generation,"wind power generation, norway",ssb_norway_electricity_monthly,MWh,1999-01-01 to 2026-09-01,,,,333
+W7,erw:scb_sweden_electricity_monthly|scb:se|solar_power,"solar power, se",scb_sweden_electricity_monthly,MWh,2019-01-01 to 2026-08-01,,,,92
+W8,erw:ssb_norway_electricity_monthly|ssb:norway|solar_power_generation,"solar power generation, norway",ssb_norway_electricity_monthly,MWh,2020-01-01 to 2026-09-01,,,,81
+W9,erw:dst_dk_electricity_supply_annual|dst_ene:dk|solar_power_supply,"solar power supply, dk",dst_dk_electricity_supply_annual,MWh,1966-01-01 to 2025-01-01,,,,60
+W10,erw:dst_dk_electricity_supply_annual|dst_ene:dk|wind_power_supply,"wind power supply, dk",dst_dk_electricity_supply_annual,MWh,1966-01-01 to 2025-01-01,,,,60
+W11,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_local_mwh,"curtailed solar local mwh, ISO",iso_curtailment_monthly,MWh,2022-01-01 to 2026-11-01,,,,59
+W12,erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_system_mwh,"curtailed solar system mwh, ISO",iso_curtailment_monthly,MWh,2022-01-01 to 2026-11-01,,,,59
+W13,erw:iso_curtailment_monthly|caiso:ISO|curtailed_wind_local_mwh,"curtailed wind local mwh, ISO",iso_curtailment_monthly,MWh,2022-01-01 to 2026-11-01,,,,59
+W14,erw:iso_curtailment_monthly|caiso:ISO|curtailed_wind_system_mwh,"curtailed wind system mwh, ISO",iso_curtailment_monthly,MWh,2022-01-01 to 2026-11-01,,,,59
+W15,erw:desnz_uk_fuel_used_generation_annual|desnz_fuel:all:wind_wave_and_solar_photovoltaics|fuel_used,"fuel used, all, wind wave and solar photovoltaics",desnz_uk_fuel_used_generation_annual,MWh,1996-01-01 to 2025-01-01,,,,30
+W16,erw:desnz_uk_fuel_used_generation_annual|desnz_fuel:other_industrial:wind_wave_and_solar_photovoltaics|fuel_used,"fuel used, other industrial, wind wave and solar photovoltaics",desnz_uk_fuel_used_generation_annual,MWh,1996-01-01 to 2025-01-01,,,,30
+W17,erw:nrc_license_actions|nrc_uprates:US|approved_count_cumulative,"power uprates the NRC has approved in total, United States",nrc_license_actions,count,from the table's first event to the last ended year,,,,0
+W18,erw:nrc_license_actions|nrc_uprates:US|approved_mwt_cumulative,"megawatts thermal of power uprates the NRC has approved in total, United States",nrc_license_actions,MWt,from the table's first event to the last ended year,,,,0
+W19,erw:state_generation_mix_monthly|eia:US|net_generation_solar_mwh,"net generation solar mwh, United States",state_generation_mix_monthly,MWh,2001-01-01 to 2026-09-01,,,,309
+W20,erw:state_generation_mix_monthly|eia:US|net_generation_wind_mwh,"net generation wind mwh, United States",state_generation_mix_monthly,MWh,2001-01-01 to 2026-09-01,,,,309
+W21,erw:interconnection_durations_summary|lbnl_durations:us|median_months,"median months from interconnection request to operation, generation projects (power plants, not loads) that began operating in the year (Berkeley Lab), United States",interconnection_durations_summary,month,1999-01-01 to 2025-01-01,,,,27
+W22,erw:lbnl_wind_costs|lbnl_wind_cost:capex:us|capex,"capex, capex, us",lbnl_wind_costs,USD/kW,1983-01-01 to 2025-01-01,,,,31
+W23,erw:lbnl_wind_costs|lbnl_wind_cost:lcoe:us|lcoe,"lcoe, lcoe, us",lbnl_wind_costs,USD/MWh,1998-01-01 to 2025-01-01,,,,28
+W24,erw:noaa_uscrn_solar_monthly|uscrn:03047|solar_radiation,"solar radiation, 03047",noaa_uscrn_solar_monthly,MJ/m2-day,2003-06-01 to 2026-09-01,,,,278
+W25,erw:noaa_uscrn_solar_monthly|uscrn:04222|solar_radiation,"solar radiation, 04222",noaa_uscrn_solar_monthly,MJ/m2-day,2003-04-01 to 2026-09-01,,,,278
+W26,erw:noaa_uscrn_solar_monthly|uscrn:53139|solar_radiation,"solar radiation, 53139",noaa_uscrn_solar_monthly,MJ/m2-day,2004-06-01 to 2026-09-01,,,,266
+W27,erw:noaa_uscrn_solar_monthly|uscrn:12987|solar_radiation,"solar radiation, 12987",noaa_uscrn_solar_monthly,MJ/m2-day,2004-03-01 to 2026-06-01,,,,265
+W28,erw:noaa_uscrn_solar_monthly|uscrn:93243|solar_radiation,"solar radiation, 93243",noaa_uscrn_solar_monthly,MJ/m2-day,2004-04-01 to 2026-09-01,,,,257
+W29,erw:noaa_uscrn_solar_monthly|uscrn:03072|solar_radiation,"solar radiation, 03072",noaa_uscrn_solar_monthly,MJ/m2-day,2007-01-01 to 2026-09-01,,,,236
+W30,erw:noaa_uscrn_solar_monthly|uscrn:23907|solar_radiation,"solar radiation, 23907",noaa_uscrn_solar_monthly,MJ/m2-day,2008-02-01 to 2026-09-01,,,,224
+W31,erw:noaa_uscrn_solar_monthly|uscrn:53151|solar_radiation,"solar radiation, 53151",noaa_uscrn_solar_monthly,MJ/m2-day,2008-05-01 to 2026-09-01,,,,221
+W32,erw:eia_capacity_factors_monthly|eia_epa_cf:solar:photovoltaic|capacity_factor,"capacity factor, solar, photovoltaic",eia_capacity_factors_monthly,ratio,2023-01-01 to 2025-12-01,,,,36
+W33,erw:eia_capacity_factors_monthly|eia_epa_cf:solar:photovoltaic|time_adjusted_capacity,"time adjusted capacity, solar, photovoltaic",eia_capacity_factors_monthly,MW,2023-01-01 to 2025-12-01,,,,36
+W34,erw:eia_capacity_factors_monthly|eia_epa_cf:solar:thermal|capacity_factor,"capacity factor, solar, thermal",eia_capacity_factors_monthly,ratio,2023-01-01 to 2025-12-01,,,,36
+W35,erw:eia_capacity_factors_monthly|eia_epa_cf:solar:thermal|time_adjusted_capacity,"time adjusted capacity, solar, thermal",eia_capacity_factors_monthly,MW,2023-01-01 to 2025-12-01,,,,36
+W36,erw:eia_capacity_factors_monthly|eia_epa_cf:wind:all|capacity_factor,"capacity factor, wind, all",eia_capacity_factors_monthly,ratio,2023-01-01 to 2025-12-01,,,,36
+W37,erw:eia_capacity_factors_monthly|eia_epa_cf:wind:all|time_adjusted_capacity,"time adjusted capacity, wind, all",eia_capacity_factors_monthly,MW,2023-01-01 to 2025-12-01,,,,36
+W38,erw:epa_ghg_inventory_annual|epa_ghgi:electric_power_industry|direct:co2_from_fossil_fuel_combustion,"direct:co2 from fossil fuel combustion, electric power industry",epa_ghg_inventory_annual,tCO2e,1990-01-01 to 2022-01-01,,,,33
+W39,erw:epa_ghg_inventory_annual|epa_ghgi:electric_power_industry|direct:electrical_equipment,"direct:electrical equipment, electric power industry",epa_ghg_inventory_annual,tCO2e,1990-01-01 to 2022-01-01,,,,33
+W40,erw:epa_ghg_inventory_annual|epa_ghgi:electric_power_industry|direct:incineration_of_waste,"direct:incineration of waste, electric power industry",epa_ghg_inventory_annual,tCO2e,1990-01-01 to 2022-01-01,,,,33
+W41,erw:epa_ghg_inventory_annual|epa_ghgi:electric_power_industry|direct:other_process_uses_of_carbonates,"direct:other process uses of carbonates, electric power industry",epa_ghg_inventory_annual,tCO2e,1990-01-01 to 2022-01-01,,,,33
+W42,erw:epa_ghg_inventory_annual|epa_ghgi:electric_power_industry|direct:stationary_combustion,"direct:stationary combustion, electric power industry",epa_ghg_inventory_annual,tCO2e,1990-01-01 to 2022-01-01,,,,33
+W43,erw:epa_ghg_inventory_annual|epa_ghgi:electric_power_industry|direct:total,"direct:total, electric power industry",epa_ghg_inventory_annual,tCO2e,1990-01-01 to 2022-01-01,,,,33
+W44,erw:epa_ghg_inventory_annual|epa_ghgi:electric_power_industry|power:cf4,"power:cf4, electric power industry",epa_ghg_inventory_annual,tCO2e,1990-01-01 to 2022-01-01,,,,33
+W45,erw:epa_ghg_inventory_annual|epa_ghgi:electric_power_industry|power:cf4:electrical_equipment,"power:cf4:electrical equipment, electric power industry",epa_ghg_inventory_annual,tCO2e,1990-01-01 to 2022-01-01,,,,33
+W46,erw:epa_ghg_inventory_annual|epa_ghgi:electric_power_industry|power:ch4,"power:ch4, electric power industry",epa_ghg_inventory_annual,tCO2e,1990-01-01 to 2022-01-01,,,,33
+W47,erw:epa_ghg_inventory_annual|epa_ghgi:electric_power_industry|power:ch4:incineration_of_waste,"power:ch4:incineration of waste, electric power industry",epa_ghg_inventory_annual,tCO2e,1990-01-01 to 2022-01-01,,,,33
+W48,erw:epa_ghg_inventory_annual|epa_ghgi:electric_power_industry|power:ch4:stationary_sourcesa,"power:ch4:stationary sourcesa, electric power industry",epa_ghg_inventory_annual,tCO2e,1990-01-01 to 2022-01-01,,,,33
+W49,erw:epa_ghg_inventory_annual|epa_ghgi:electric_power_industry|power:co2,"power:co2, electric power industry",epa_ghg_inventory_annual,tCO2e,1990-01-01 to 2022-01-01,,,,33
+W50,erw:epa_ghg_inventory_annual|epa_ghgi:electric_power_industry|power:co2:coal,"power:co2:coal, electric power industry",epa_ghg_inventory_annual,tCO2e,1990-01-01 to 2022-01-01,,,,33
+W51,erw:epa_ghg_inventory_annual|epa_ghgi:electric_power_industry|power:co2:fossil_fuel_combustion,"power:co2:fossil fuel combustion, electric power industry",epa_ghg_inventory_annual,tCO2e,1990-01-01 to 2022-01-01,,,,33
+W52,erw:epa_ghg_inventory_annual|epa_ghgi:electric_power_industry|power:co2:geothermal,"power:co2:geothermal, electric power industry",epa_ghg_inventory_annual,tCO2e,1990-01-01 to 2022-01-01,,,,33
+W53,erw:epa_ghg_inventory_annual|epa_ghgi:electric_power_industry|power:co2:incineration_of_waste,"power:co2:incineration of waste, electric power industry",epa_ghg_inventory_annual,tCO2e,1990-01-01 to 2022-01-01,,,,33
+W54,erw:epa_ghg_inventory_annual|epa_ghgi:electric_power_industry|power:co2:natural_gas,"power:co2:natural gas, electric power industry",epa_ghg_inventory_annual,tCO2e,1990-01-01 to 2022-01-01,,,,33
+W55,erw:epa_ghg_inventory_annual|epa_ghgi:electric_power_industry|power:co2:other_process_uses_of_carbonates,"power:co2:other process uses of carbonates, electric power industry",epa_ghg_inventory_annual,tCO2e,1990-01-01 to 2022-01-01,,,,33
+W56,erw:epa_ghg_inventory_annual|epa_ghgi:electric_power_industry|power:co2:petroleum,"power:co2:petroleum, electric power industry",epa_ghg_inventory_annual,tCO2e,1990-01-01 to 2022-01-01,,,,33
+W57,erw:epa_ghg_inventory_annual|epa_ghgi:electric_power_industry|power:n2o,"power:n2o, electric power industry",epa_ghg_inventory_annual,tCO2e,1990-01-01 to 2022-01-01,,,,33
+W58,erw:epa_ghg_inventory_annual|epa_ghgi:electric_power_industry|power:n2o:incineration_of_waste,"power:n2o:incineration of waste, electric power industry",epa_ghg_inventory_annual,tCO2e,1990-01-01 to 2022-01-01,,,,33
+W59,erw:epa_ghg_inventory_annual|epa_ghgi:electric_power_industry|power:n2o:stationary_sourcesa,"power:n2o:stationary sourcesa, electric power industry",epa_ghg_inventory_annual,tCO2e,1990-01-01 to 2022-01-01,,,,33
+W60,erw:epa_ghg_inventory_annual|epa_ghgi:electric_power_industry|power:sf6,"power:sf6, electric power industry",epa_ghg_inventory_annual,tCO2e,1990-01-01 to 2022-01-01,,,,33
+W61,eia:generation:GEO,"US net generation, geothermal, all sectors",EIA,thousand MWh,annual,,,,
+W62,eia:generation:SUN,"US net generation, solar, all sectors",EIA,thousand MWh,annual,,,,
+W63,eia:generation:WND,"US net generation, wind, all sectors",EIA,thousand MWh,annual,,,,
+W64,eia:generation:NUC,"US net generation, nuclear, all sectors",EIA,thousand MWh,annual,,,,
+W65,eia:generation:NG,"US net generation, natural gas, all sectors",EIA,thousand MWh,annual,,,,
+W66,eia:generation:COL,"US net generation, coal, all sectors",EIA,thousand MWh,annual,,,,
+W67,eia:generation:HYC,"US net generation, conventional hydroelectric, all sectors",EIA,thousand MWh,annual,,,,
+W68,eia:generation:ALL,"US net generation, all fuels, all sectors",EIA,thousand MWh,annual,,,,
+W69,eia:N9010US2,US natural gas gross withdrawals,EIA,million cubic feet,annual,,,,
+W70,eia:N9040US2,US natural gas vented and flared,EIA,million cubic feet,annual,,,,
+W71,eia:N9050US2,US natural gas marketed production,EIA,million cubic feet,annual,,,,
+W72,eia:MCRFPUS2,US field production of crude oil,EIA,thousand barrels per day,annual,,,,
+W73,eia:N9140US2,US natural gas total consumption,EIA,million cubic feet,annual,,,,
+W74,eia:mer:GETCBUS,"Geothermal energy consumption, US",EIA,trillion Btu,annual,,,,
+W75,eia:mer:SOTCBUS,"Solar energy consumption, US",EIA,trillion Btu,annual,,,,
+W76,eia:mer:WYTCBUS,"Wind energy consumption, US",EIA,trillion Btu,annual,,,,
+W77,eia:mer:REPRBUS,"Total renewable energy production, US",EIA,trillion Btu,annual,,,,
+W78,eia:mer:TETCBUS,"Total primary energy consumption, US",EIA,trillion Btu,annual,,,,
+W79,eia:retail-price:IND,"US average retail price of electricity, industrial",EIA,cents per kWh,annual,,,,
+W80,eia:retail-sales:COM,"US retail sales of electricity, commercial sector",EIA,million kWh,annual,,,,

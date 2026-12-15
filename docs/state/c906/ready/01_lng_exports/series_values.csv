@@ -1,0 +1,362 @@
+chart,series_id,title,unit,period,value
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2015-01-01,2832
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2015-02-01,2748
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2015-03-01,23
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2015-04-01,24
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2015-05-01,2769
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2015-06-01,2774
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2015-07-01,2771
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2015-08-01,2763
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2015-09-01,2767
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2015-10-01,2769
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2015-11-01,2969
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2015-12-01,3172
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2016-01-01,26
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2016-02-01,3309
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2016-03-01,10078
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2016-04-01,10036
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2016-05-01,9874
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2016-06-01,16445
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2016-07-01,15739
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2016-08-01,26768
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2016-09-01,16764
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2016-10-01,3000
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2016-11-01,32976
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2016-12-01,41825
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2017-01-01,51342
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2017-02-01,52042
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2017-03-01,43553
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2017-04-01,50669
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2017-05-01,60782
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2017-06-01,52462
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2017-07-01,53592
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2017-08-01,45468
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2017-09-01,54733
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2017-10-01,80195
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2017-11-01,80100
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2017-12-01,82604
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2018-01-01,72463
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2018-02-01,73684
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2018-03-01,91542
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2018-04-01,85684
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2018-05-01,94797
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2018-06-01,73535
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2018-07-01,98240
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2018-08-01,91526
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2018-09-01,81381
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2018-10-01,89886
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2018-11-01,107585
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2018-12-01,122795
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2019-01-01,126957
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2019-02-01,102866
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2019-03-01,130814
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2019-04-01,127102
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2019-05-01,144913
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2019-06-01,141956
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2019-07-01,156865
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2019-08-01,138578
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2019-09-01,160274
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2019-10-01,177966
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2019-11-01,190610
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2019-12-01,220646
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2020-01-01,250305
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2020-02-01,225786
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2020-03-01,244269
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2020-04-01,210466
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2020-05-01,182438
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2020-06-01,109002
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2020-07-01,96200
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2020-08-01,112462
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2020-09-01,151128
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2020-10-01,222963
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2020-11-01,280682
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2020-12-01,304263
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2021-01-01,305196
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2021-02-01,208394
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2021-03-01,321023
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2021-04-01,306818
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2021-05-01,314922
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2021-06-01,271368
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2021-07-01,300143
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2021-08-01,298262
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2021-09-01,284813
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2021-10-01,298119
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2021-11-01,306397
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2021-12-01,345363
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2022-01-01,353791
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2022-02-01,316766
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2022-03-01,364116
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2022-04-01,330463
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2022-05-01,351448
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2022-06-01,300659
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2022-07-01,300415
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2022-08-01,300215
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2022-09-01,295379
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2022-10-01,309823
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2022-11-01,302608
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2022-12-01,339960
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2023-01-01,337155
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2023-02-01,326275
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2023-03-01,366552
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2023-04-01,375843
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2023-05-01,366774
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2023-06-01,327872
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2023-07-01,349292
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2023-08-01,353059
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2023-09-01,346604
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2023-10-01,384403
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2023-11-01,386262
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2023-12-01,422935
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2024-01-01,396260
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2024-02-01,359563
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2024-03-01,369898
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2024-04-01,303776
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2024-05-01,367723
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2024-06-01,356423
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2024-07-01,323873
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2024-08-01,363574
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2024-09-01,363030
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2024-10-01,376200
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2024-11-01,376065
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2024-12-01,410786
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2025-01-01,414951
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2025-02-01,409232
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2025-03-01,457660
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2025-04-01,448242
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2025-05-01,435298
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2025-06-01,406036
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2025-07-01,436840
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2025-08-01,451139
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2025-09-01,451755
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2025-10-01,503475
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2025-11-01,525089
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2025-12-01,569267
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2026-01-01,539203
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2026-02-01,493596
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2026-03-01,573089
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2026-04-01,537936
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2026-05-01,502812
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2026-06-01,521059
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2026-07-01,518608
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2026-08-01,514617
+1,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",MMcf,2026-09-01,532547
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2016-02-01,4574
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2016-03-01,10598
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2016-04-01,10010
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2016-05-01,9840
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2016-06-01,16421
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2016-07-01,15703
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2016-08-01,27481
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2016-09-01,16715
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2016-10-01,2942
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2016-11-01,32910
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2016-12-01,41761
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2017-01-01,51235
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2017-02-01,51982
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2017-03-01,43469
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2017-04-01,50584
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2017-05-01,60741
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2017-06-01,52427
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2017-07-01,53539
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2017-08-01,45419
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2017-09-01,54665
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2017-10-01,80535
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2017-11-01,79993
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2017-12-01,82479
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2018-01-01,72334
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2018-02-01,73581
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2018-03-01,88460
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2018-04-01,76723
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2018-05-01,72857
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2018-06-01,60915
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2018-07-01,79002
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2018-08-01,72239
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2018-09-01,68988
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2018-10-01,83401
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2018-11-01,88140
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2018-12-01,95562
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2019-01-01,95748
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2019-02-01,75564
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2019-03-01,93602
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2019-04-01,84065
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2019-05-01,107005
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2019-06-01,97739
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2019-07-01,95194
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2019-08-01,76669
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2019-09-01,95250
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2019-10-01,107359
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2019-11-01,106014
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2019-12-01,108451
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2020-01-01,114283
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2020-02-01,98008
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2020-03-01,98021
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2020-04-01,91733
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2020-05-01,77635
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2020-06-01,26910
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2020-07-01,30230
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2020-08-01,29316
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2020-09-01,61674
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2020-10-01,88331
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2020-11-01,101396
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2020-12-01,109365
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2021-01-01,111069
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2021-02-01,83808
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2021-03-01,114128
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2021-04-01,108858
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2021-05-01,108224
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2021-06-01,85813
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2021-07-01,96748
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2021-08-01,99325
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2021-09-01,99615
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2021-10-01,101288
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2021-11-01,112754
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2021-12-01,119053
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2022-01-01,130131
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2022-02-01,110916
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2022-03-01,130486
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2022-04-01,124560
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2022-05-01,130733
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2022-06-01,105690
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2022-07-01,118542
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2022-08-01,118672
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2022-09-01,115637
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2022-10-01,130421
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2022-11-01,120073
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2022-12-01,139166
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2023-01-01,139242
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2023-02-01,119455
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2023-03-01,130970
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2023-04-01,136989
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2023-05-01,126154
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2023-06-01,83744
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2023-07-01,113328
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2023-08-01,118486
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2023-09-01,115400
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2023-10-01,132427
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2023-11-01,130427
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2023-12-01,141519
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2024-01-01,137771
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2024-02-01,128285
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2024-03-01,138259
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2024-04-01,119718
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2024-05-01,131501
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2024-06-01,108544
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2024-07-01,119812
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2024-08-01,118420
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2024-09-01,121139
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2024-10-01,128921
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2024-11-01,126862
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2024-12-01,133012
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2025-01-01,138008
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2025-02-01,117492
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2025-03-01,137017
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2025-04-01,127445
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2025-05-01,124842
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2025-06-01,84885
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2025-07-01,114769
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2025-08-01,118174
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2025-09-01,116188
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2025-10-01,127669
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2025-11-01,135587
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2025-12-01,134388
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2026-01-01,132215
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2026-02-01,122177
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2026-03-01,139879
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2026-04-01,130592
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2026-05-01,122686
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2026-06-01,122086
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2026-07-01,120445
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2026-08-01,118889
+2,erw:eia_lng_exports_monthly|eia:NGM_EPG0_ENG_YSPL-Z00_MMCF|export_volume,"LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",MMcf,2026-09-01,123156
+3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",USD/Mcf,2016-02-01,3.54
+3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",USD/Mcf,2016-03-01,4
+3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",USD/Mcf,2016-04-01,3.95
+3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",USD/Mcf,2016-05-01,4.19
+3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",USD/Mcf,2016-06-01,4.71
+3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",USD/Mcf,2016-07-01,5.62
+3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",USD/Mcf,2016-08-01,5.1
+3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",USD/Mcf,2016-09-01,5.09
+3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",USD/Mcf,2016-10-01,3.52
+3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",USD/Mcf,2016-11-01,4.57
+3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",USD/Mcf,2016-12-01,4.67
+3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",USD/Mcf,2017-01-01,6.43
+3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",USD/Mcf,2017-02-01,5.98
+3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",USD/Mcf,2017-03-01,4.46
+3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",USD/Mcf,2017-04-01,5.15
+3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",USD/Mcf,2017-05-01,4.8
+3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",USD/Mcf,2017-06-01,4.6
+3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",USD/Mcf,2017-07-01,4.25
+3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",USD/Mcf,2017-08-01,3.87
+3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",USD/Mcf,2017-09-01,3.87
+3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",USD/Mcf,2017-10-01,4.02
+3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",USD/Mcf,2017-11-01,4.46
+3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",USD/Mcf,2017-12-01,4.73
+3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",USD/Mcf,2018-01-01,4.33
+3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",USD/Mcf,2018-02-01,5.62
+3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",USD/Mcf,2018-03-01,4.41
+3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",USD/Mcf,2018-04-01,4.26
+3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",USD/Mcf,2018-05-01,4.39
+3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",USD/Mcf,2018-06-01,4.07
+3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",USD/Mcf,2018-07-01,4.73
+3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",USD/Mcf,2018-08-01,4.71
+3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",USD/Mcf,2018-09-01,4.32
+3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",USD/Mcf,2018-10-01,4.72
+3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",USD/Mcf,2018-11-01,5.18
+3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",USD/Mcf,2018-12-01,6.36
+3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",USD/Mcf,2022-01-01,8.72
+3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",USD/Mcf,2022-02-01,10.2
+3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",USD/Mcf,2022-03-01,8.23
+3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",USD/Mcf,2022-04-01,9.14
+3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",USD/Mcf,2022-05-01,11.35
+3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",USD/Mcf,2022-06-01,13.4
+3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",USD/Mcf,2022-07-01,10.91
+3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",USD/Mcf,2022-08-01,13.21
+3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",USD/Mcf,2022-09-01,14.24
+3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",USD/Mcf,2022-10-01,11.27
+3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",USD/Mcf,2022-11-01,9.63
+3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",USD/Mcf,2022-12-01,10.84
+3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",USD/Mcf,2023-01-01,9.01
+3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",USD/Mcf,2023-02-01,6.99
+3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",USD/Mcf,2023-03-01,6.09
+3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",USD/Mcf,2023-04-01,5.66
+3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",USD/Mcf,2023-05-01,5.47
+3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",USD/Mcf,2023-06-01,5.56
+3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",USD/Mcf,2023-07-01,6.1
+3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",USD/Mcf,2023-08-01,5.93
+3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",USD/Mcf,2023-09-01,5.85
+3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",USD/Mcf,2023-10-01,6.51
+3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",USD/Mcf,2023-11-01,6.82
+3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",USD/Mcf,2023-12-01,6.38
+3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",USD/Mcf,2024-01-01,5.93
+3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",USD/Mcf,2024-02-01,5.89
+3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",USD/Mcf,2024-03-01,4.88
+3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",USD/Mcf,2024-04-01,4.78
+3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",USD/Mcf,2024-05-01,4.88
+3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",USD/Mcf,2024-06-01,5.95
+3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",USD/Mcf,2024-07-01,6.1
+3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",USD/Mcf,2024-08-01,5.25
+3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",USD/Mcf,2024-09-01,5.27
+3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",USD/Mcf,2024-10-01,6.04
+3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",USD/Mcf,2024-11-01,5.82
+3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",USD/Mcf,2024-12-01,6.78
+3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",USD/Mcf,2025-01-01,7.27
+3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",USD/Mcf,2025-02-01,7.28
+3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",USD/Mcf,2025-03-01,7.6
+3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",USD/Mcf,2025-04-01,7.52
+3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",USD/Mcf,2025-05-01,6.75
+3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",USD/Mcf,2025-06-01,6.91
+3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",USD/Mcf,2025-07-01,6.68
+3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",USD/Mcf,2025-08-01,6.55
+3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",USD/Mcf,2025-09-01,6.33
+3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",USD/Mcf,2025-10-01,6.28
+3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",USD/Mcf,2025-11-01,6.82
+3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",USD/Mcf,2025-12-01,8.07
+3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",USD/Mcf,2026-01-01,8.38
+3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",USD/Mcf,2026-02-01,11.52
+3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",USD/Mcf,2026-03-01,6.88
+3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",USD/Mcf,2026-04-01,6.9
+3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",USD/Mcf,2026-05-01,6.24
+3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",USD/Mcf,2026-06-01,6.78
+3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",USD/Mcf,2026-07-01,7.05
+3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",USD/Mcf,2026-08-01,6.69
+3,erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price,"price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit)",USD/Mcf,2026-09-01,6.95

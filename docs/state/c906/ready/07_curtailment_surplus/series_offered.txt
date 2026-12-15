@@ -1,0 +1,102 @@
+# Curtailed wind and solar power and where the surplus goes, geography California, United States: what a run's writer reads below its fixed instructions (warehouse/thesis/run.py,
+# execute_market), built 2026-12-15 with no model call by runs/c906/ready_series.py. The small call for the series'
+# words is not made: a paid run may offer more series after the niche's own. Below the line, word for word.
+# ----
+The series marked "the niche's own series" measure this niche's own question (How much wind and solar output do the grids curtail, and what takes up the surplus (batteries charging, exports, flexible load)?): Write trend 1 on [W1], trend 2 on [W2]: each is a different measure of the niche's own question, and a run can draw it; write each of these trends even where the notes say little of it, about what its series shows over the years it holds (its rise or fall, its highest and lowest), and never on another series in its place. Write the trends on them, one trend a series and each on a different measure (the words after "the niche's own series:"; two series of one measure are one measure, and the second is not drawn), before any other series; a trend is written on an unmarked series only when every marked one has a trend. At most two trends are drawn from one table (the name in brackets after each series): a third trend on the same table is not drawn, so choose the marked series of the other tables before a third of one table. 
+
+The series:
+[W1] CAISO solar output curtailed in the month (iso_curtailment_monthly, MWh, 2014-06-01 to 2026-11-01) (the niche's own series: CAISO solar curtailed)
+[W2] share of CAISO's wind and solar output curtailed in the month (iso_curtailment_monthly, pct, 2014-05-01 to 2026-10-01) (the niche's own series: CAISO share curtailed)
+[W3] CAISO wind output curtailed in the month (iso_curtailment_monthly, MWh, 2014-06-01 to 2026-11-01) (the niche's own series: CAISO wind curtailed)
+[W4] solar power, fi (statfi_finland_electricity_monthly, MWh, 1992-01-01 to 2026-06-01)
+[W5] wind power, fi (statfi_finland_electricity_monthly, MWh, 1992-01-01 to 2026-06-01)
+[W6] wind power generation, norway (ssb_norway_electricity_monthly, MWh, 1999-01-01 to 2026-09-01)
+[W7] solar power, se (scb_sweden_electricity_monthly, MWh, 2019-01-01 to 2026-08-01)
+[W8] solar power generation, norway (ssb_norway_electricity_monthly, MWh, 2020-01-01 to 2026-09-01)
+[W9] solar power supply, dk (dst_dk_electricity_supply_annual, MWh, 1966-01-01 to 2025-01-01)
+[W10] wind power supply, dk (dst_dk_electricity_supply_annual, MWh, 1966-01-01 to 2025-01-01)
+[W11] curtailed solar local mwh, ISO (iso_curtailment_monthly, MWh, 2022-01-01 to 2026-11-01)
+[W12] curtailed solar system mwh, ISO (iso_curtailment_monthly, MWh, 2022-01-01 to 2026-11-01)
+[W13] curtailed wind local mwh, ISO (iso_curtailment_monthly, MWh, 2022-01-01 to 2026-11-01)
+[W14] curtailed wind system mwh, ISO (iso_curtailment_monthly, MWh, 2022-01-01 to 2026-11-01)
+[W15] fuel used, all, wind wave and solar photovoltaics (desnz_uk_fuel_used_generation_annual, MWh, 1996-01-01 to 2025-01-01)
+[W16] fuel used, other industrial, wind wave and solar photovoltaics (desnz_uk_fuel_used_generation_annual, MWh, 1996-01-01 to 2025-01-01)
+[W17] power uprates the NRC has approved in total, United States (nrc_license_actions, count, from the table's first event to the last ended year)
+[W18] megawatts thermal of power uprates the NRC has approved in total, United States (nrc_license_actions, MWt, from the table's first event to the last ended year)
+[W19] net generation solar mwh, United States (state_generation_mix_monthly, MWh, 2001-01-01 to 2026-09-01)
+[W20] net generation wind mwh, United States (state_generation_mix_monthly, MWh, 2001-01-01 to 2026-09-01)
+[W21] median months from interconnection request to operation, generation projects (power plants, not loads) that began operating in the year (Berkeley Lab), United States (interconnection_durations_summary, month, 1999-01-01 to 2025-01-01)
+[W22] capex, capex, us (lbnl_wind_costs, USD/kW, 1983-01-01 to 2025-01-01)
+[W23] lcoe, lcoe, us (lbnl_wind_costs, USD/MWh, 1998-01-01 to 2025-01-01)
+[W24] solar radiation, 03047 (noaa_uscrn_solar_monthly, MJ/m2-day, 2003-06-01 to 2026-09-01)
+[W25] solar radiation, 04222 (noaa_uscrn_solar_monthly, MJ/m2-day, 2003-04-01 to 2026-09-01)
+[W26] solar radiation, 53139 (noaa_uscrn_solar_monthly, MJ/m2-day, 2004-06-01 to 2026-09-01)
+[W27] solar radiation, 12987 (noaa_uscrn_solar_monthly, MJ/m2-day, 2004-03-01 to 2026-06-01)
+[W28] solar radiation, 93243 (noaa_uscrn_solar_monthly, MJ/m2-day, 2004-04-01 to 2026-09-01)
+[W29] solar radiation, 03072 (noaa_uscrn_solar_monthly, MJ/m2-day, 2007-01-01 to 2026-09-01)
+[W30] solar radiation, 23907 (noaa_uscrn_solar_monthly, MJ/m2-day, 2008-02-01 to 2026-09-01)
+[W31] solar radiation, 53151 (noaa_uscrn_solar_monthly, MJ/m2-day, 2008-05-01 to 2026-09-01)
+[W32] capacity factor, solar, photovoltaic (eia_capacity_factors_monthly, ratio, 2023-01-01 to 2025-12-01)
+[W33] time adjusted capacity, solar, photovoltaic (eia_capacity_factors_monthly, MW, 2023-01-01 to 2025-12-01)
+[W34] capacity factor, solar, thermal (eia_capacity_factors_monthly, ratio, 2023-01-01 to 2025-12-01)
+[W35] time adjusted capacity, solar, thermal (eia_capacity_factors_monthly, MW, 2023-01-01 to 2025-12-01)
+[W36] capacity factor, wind, all (eia_capacity_factors_monthly, ratio, 2023-01-01 to 2025-12-01)
+[W37] time adjusted capacity, wind, all (eia_capacity_factors_monthly, MW, 2023-01-01 to 2025-12-01)
+[W38] direct:co2 from fossil fuel combustion, electric power industry (epa_ghg_inventory_annual, tCO2e, 1990-01-01 to 2022-01-01)
+[W39] direct:electrical equipment, electric power industry (epa_ghg_inventory_annual, tCO2e, 1990-01-01 to 2022-01-01)
+[W40] direct:incineration of waste, electric power industry (epa_ghg_inventory_annual, tCO2e, 1990-01-01 to 2022-01-01)
+[W41] direct:other process uses of carbonates, electric power industry (epa_ghg_inventory_annual, tCO2e, 1990-01-01 to 2022-01-01)
+[W42] direct:stationary combustion, electric power industry (epa_ghg_inventory_annual, tCO2e, 1990-01-01 to 2022-01-01)
+[W43] direct:total, electric power industry (epa_ghg_inventory_annual, tCO2e, 1990-01-01 to 2022-01-01)
+[W44] power:cf4, electric power industry (epa_ghg_inventory_annual, tCO2e, 1990-01-01 to 2022-01-01)
+[W45] power:cf4:electrical equipment, electric power industry (epa_ghg_inventory_annual, tCO2e, 1990-01-01 to 2022-01-01)
+[W46] power:ch4, electric power industry (epa_ghg_inventory_annual, tCO2e, 1990-01-01 to 2022-01-01)
+[W47] power:ch4:incineration of waste, electric power industry (epa_ghg_inventory_annual, tCO2e, 1990-01-01 to 2022-01-01)
+[W48] power:ch4:stationary sourcesa, electric power industry (epa_ghg_inventory_annual, tCO2e, 1990-01-01 to 2022-01-01)
+[W49] power:co2, electric power industry (epa_ghg_inventory_annual, tCO2e, 1990-01-01 to 2022-01-01)
+[W50] power:co2:coal, electric power industry (epa_ghg_inventory_annual, tCO2e, 1990-01-01 to 2022-01-01)
+[W51] power:co2:fossil fuel combustion, electric power industry (epa_ghg_inventory_annual, tCO2e, 1990-01-01 to 2022-01-01)
+[W52] power:co2:geothermal, electric power industry (epa_ghg_inventory_annual, tCO2e, 1990-01-01 to 2022-01-01)
+[W53] power:co2:incineration of waste, electric power industry (epa_ghg_inventory_annual, tCO2e, 1990-01-01 to 2022-01-01)
+[W54] power:co2:natural gas, electric power industry (epa_ghg_inventory_annual, tCO2e, 1990-01-01 to 2022-01-01)
+[W55] power:co2:other process uses of carbonates, electric power industry (epa_ghg_inventory_annual, tCO2e, 1990-01-01 to 2022-01-01)
+[W56] power:co2:petroleum, electric power industry (epa_ghg_inventory_annual, tCO2e, 1990-01-01 to 2022-01-01)
+[W57] power:n2o, electric power industry (epa_ghg_inventory_annual, tCO2e, 1990-01-01 to 2022-01-01)
+[W58] power:n2o:incineration of waste, electric power industry (epa_ghg_inventory_annual, tCO2e, 1990-01-01 to 2022-01-01)
+[W59] power:n2o:stationary sourcesa, electric power industry (epa_ghg_inventory_annual, tCO2e, 1990-01-01 to 2022-01-01)
+[W60] power:sf6, electric power industry (epa_ghg_inventory_annual, tCO2e, 1990-01-01 to 2022-01-01)
+[W61] US net generation, geothermal, all sectors (EIA, thousand MWh, annual)
+[W62] US net generation, solar, all sectors (EIA, thousand MWh, annual)
+[W63] US net generation, wind, all sectors (EIA, thousand MWh, annual)
+[W64] US net generation, nuclear, all sectors (EIA, thousand MWh, annual)
+[W65] US net generation, natural gas, all sectors (EIA, thousand MWh, annual)
+[W66] US net generation, coal, all sectors (EIA, thousand MWh, annual)
+[W67] US net generation, conventional hydroelectric, all sectors (EIA, thousand MWh, annual)
+[W68] US net generation, all fuels, all sectors (EIA, thousand MWh, annual)
+[W69] US natural gas gross withdrawals (EIA, million cubic feet, annual)
+[W70] US natural gas vented and flared (EIA, million cubic feet, annual)
+[W71] US natural gas marketed production (EIA, million cubic feet, annual)
+[W72] US field production of crude oil (EIA, thousand barrels per day, annual)
+[W73] US natural gas total consumption (EIA, million cubic feet, annual)
+[W74] Geothermal energy consumption, US (EIA, trillion Btu, annual)
+[W75] Solar energy consumption, US (EIA, trillion Btu, annual)
+[W76] Wind energy consumption, US (EIA, trillion Btu, annual)
+[W77] Total renewable energy production, US (EIA, trillion Btu, annual)
+[W78] Total primary energy consumption, US (EIA, trillion Btu, annual)
+[W79] US average retail price of electricity, industrial (EIA, cents per kWh, annual)
+[W80] US retail sales of electricity, commercial sector (EIA, million kWh, annual)
+
+What the tables hold:
+iso_curtailment_monthly: Wind and solar curtailment by ISO, monthly, MWh (derived from the daily curtailment tables; platform tool 22). freq P1M: ts_utc is the first of the month, 00:00:00Z; the month is the daily tables' local operating days. Method and meaning: docs/methods/curtailment.md.
+statfi_finland_electricity_monthly: Statistics Finland, StatFin table 12su, Supplies and total consumption of electricity, a month, 1992-01 to 2026-06. entity statfi:fi; variable the line in snake case (total_electricity_consumption, total_electricity_generation and its sources, net_imports_of_electricity and its countries); unit MWh (the table's GWh times 1,000); ts_utc the month's first day; freq P1M; geo FI; node the line as Statistics Finland writes it; x_code its code.
+ssb_norway_electricity_monthly: Statistics Norway (SSB), table 14091, Electricity balance (MWh), by production and consumption, a month, 1993-01 to 2026-09. entity ssb:norway; variable the line's English name in snake case (generation by source, import, export, gross and net consumption, losses, consumption by industry and households); unit MWh as SSB gives it; ts_utc the month's first day; freq P1M; geo NO; node the name as SSB writes it; x_code SSB's code for the line.
+scb_sweden_electricity_monthly: Statistics Sweden (SCB), table TAB1011, Electricity supply in Sweden by type of production (the Swedish Energy Agency's statistics), a month, 1974-01 to 2026-08. entity scb:se; variable the type of production in snake case (sum_of_supply, hydro_power, wind, nuclear_power, solar_power, conventional_thermal_power and its kinds, import); unit MWh (the table's GWh times 1,000); ts_utc the month's first day; freq P1M; geo SE; node SCB's label; x_code SCB's code.
+dst_dk_electricity_supply_annual: Statistics Denmark, StatBank ENE1HT, Energy Account in specific units: Denmark's electricity supply, production and imports, and its wind, hydro and solar power, 1966 to 2025. entity dst_ene:dk; variable electricity_total_supply, electricity_imports, electricity_production, wind_power_supply, hydro_power_supply or solar_power_supply; unit MWh (GWh times 1,000); ts_utc the year's first day; freq P1Y; geo DK; node the StatBank codes and texts.
+desnz_uk_fuel_used_generation_annual: DESNZ, Digest of UK Energy Statistics (DUKES) 2026, table 5.3: the fuel used in UK electricity generation by kind of company and fuel, and the major power producers' by plant type, 1996 to 2025. entity desnz_fuel:<group>:<fuel>; variable fuel_used (5.3.B) or fuel_used_by_plant (5.3.C); unit MWh, the sheet's million tonnes of oil equivalent times 11,630,000 (DESNZ's 1 ktoe = 11.63 GWh); ts_utc the year's first day; freq P1Y; geo GB; node the sheet's labels.
+nrc_license_actions: U.S. Nuclear Regulatory Commission, renewed reactor licenses and approved power uprates. # Shape: events (docs/datastandard.md v0). event_id nrc:renewal:<plant>:<received> or nrc:uprate:<NRC's number>; event_date the renewed license's issue date or the uprate's approval date; event_type license_renewal (initial renewals) or power_uprate; parties NRC; status issued, withdrawn or approved; x_plant as the NRC writes it; x_uprate_mwt in MW thermal (mw empty); x_uprate_type MU, S, E or E(1).
+state_generation_mix_monthly: Net generation mix by state, grouped energy sources, monthly, MWh (derived from EIA Form EIA-923; platform tool 21). freq P1M: ts_utc is the first of the month, 00:00:00Z. entity eia:<state> (US for the nation); variable net_generation_<group>_mwh.
+interconnection_durations_summary: interconnection request to operation by grid and year of operation, 2026 edition (through 2025). entity lbnl_durations:<grid> (the seven ISOs, west, southeast, us); variables median_months, p25_months, p75_months (unit month: 30.4375 days), projects (count), mw (MW), median_months_5y and projects_5y (the five years ending ts_utc's year); ts_utc 1 January of the year the projects began operating; freq P1Y.
+lbnl_wind_costs: Berkeley Lab, wind turbine prices, installed project costs and levelized costs by commercial operation year, real 2025 dollars (Land-Based Wind Energy Technology Data Update, 2026 Edition). entity lbnl_wind_cost:<turbine_price|capex|lcoe>:<vestas|sgre|nordex|lbnl|us>; turbine_price (USD/kW: the makers' global averages at LBNL's mid-year dates, geo empty; LBNL's average a year, geo US); capex (USD/kW, capacity-weighted, the projects of the COD year); lcoe (USD/MWh, generation-weighted); freq P1Y; x_sample the projects, x_sample_mw the LCOE sample's MW.
+noaa_uscrn_solar_monthly: NOAA, U.S. Climate Reference Network (USCRN) monthly01, the month's average daily total global solar radiation at 8 stations near CAISO's and ERCOT's solar fleets, 2003-04 to 2026-09. entity uscrn:<WBAN>; variable solar_radiation (MJ/m2-day: MJ per square meter a day, NOAA's SOLRAD_MONTHLY_AVG); freq P1M; ts_utc the month's first day (NOAA's months are local standard time); geo US-<state>; ba ciso or erco; node the station; x_station, x_lat, x_lon (WGS-84), x_logger (the datalogger program's version).
+eia_capacity_factors_monthly: EIA, Electric Power Annual, Tables 4.8.A and 4.8.B: capacity factors and time adjusted capacity of U.S. utility-scale generators by energy source and technology, a month. entity eia_epa_cf:<energy source>:<technology> ('all' where EIA gives none); variables capacity_factor (ratio) and time_adjusted_capacity (MW: summer capacity in operation the whole month; a year's, the months' time weighted average); freq P1M; geo US.
+epa_ghg_inventory_annual: EPA, Inventory of U.S. Greenhouse Gas Emissions and Sinks: 1990-2022 (April 2024), Chapter 2 Tables 2-10, 2-11 and 2-12: emissions by economic sector and source, the electric power industry's by gas and fuel, each sector's by gas with electricity distributed. entity epa_ghgi:<sector> or epa_ghgi:us; variable direct:<line> (Table 2-10), power:<gas>[:<line>] (Table 2-11), distributed:<basis>[:<gas>] (Table 2-12); unit tCO2e (the Inventory's MMT CO2 Eq. times 1,000,000, weighted by the Inventory's own global warming potentials, which its tables do not name); ts_utc 1 January of the year; freq P1Y; geo US; x_table, x_sector, x_group, x_line as published.

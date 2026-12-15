@@ -1,0 +1,9 @@
+[
+ {"id": "y01", "question": "How much wind did the Southwest Power Pool curtail in 2024, against 2025?"},
+ {"id": "y02", "question": "How much solar did CAISO curtail in 2025, against 2024?"},
+ {"id": "y03", "question": "By how much did CAISO's solar curtailment change from 2023 to 2025?"},
+ {"id": "y04", "question": "On how many days of 2025 did CAISO curtail more than 10,000 MWh of wind and solar, against 2024?"},
+ {"id": "y05", "question": "How much wind and solar did CAISO curtail in 2025?"},
+ {"id": "y06", "question": "How much wind did SPP curtail in 2025, against CAISO?"},
+ {"id": "y07", "question": "How much wind and solar did CAISO curtail from 2021 to 2025?"}
+]

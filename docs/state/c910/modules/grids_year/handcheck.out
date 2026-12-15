@@ -1,0 +1,4 @@
+hubs 5; hours all hold 8760
+CAISO: mean USD per MWh 35.2326 (hubs caiso:TH_SP15_GEN-APND 32.2275, caiso:TH_NP15_GEN-APND 38.2377)
+ERCOT: mean USD per MWh 33.4967 (hubs ercot:HB_HUBAVG 33.4967)
+SPP: mean USD per MWh 28.7154 (hubs spp:SPPNORTH_HUB 28.0899, spp:SPPSOUTH_HUB 29.3408)

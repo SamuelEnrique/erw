@@ -19,9 +19,16 @@ ASKS = "How much wind and solar did CAISO or the Southwest Power Pool curtail in
 # chain 910 (session 23035, the fifth thirty's ga04): "in which month of 2025 did CAISO curtail the most wind and solar, and in which the
 # least" holds none of the third group's words and was refused against the answer of another question; the months are this answer's own rows
 MATCH = [("curtail",), ("caiso", "california", "spp", "southwest power pool"), ("how much", "mwh", "gwh", "twh", "total", "in 20", "which month", "what month")]
+# chain 910 (session 23059, the seventh thirty's id03): "Is curtailment in California getting worse year over year?" was picked by no
+# answer. A grid's year against the year before is this answer's own figure (with no year named, the latest whole year)
+MATCH[2] = MATCH[2] + ("year over year", "year-over-year", "worse", "than the year before", "than a year before", "than last year")
 # chain 840 (BW33): an hour of the day is not the period's figure. Chain 910 (session 23035, found by the builder of the curtailment hours'
 # price): "what would a battery have paid to charge only in the hours CAISO curtailed solar" was given the year's MWh: a bill is not the MWh
 AVOID = ("rise fastest", "fastest", "price", "forecast", "hour of", "which hour", "share", "percent", "batter", " paid", " pay ", " cost", "dollar") + HOUR_OF_DAY
+# session 23055 (the seventh thirty's ia03): "on how many days of 2025 did CAISO curtail more than 10,000 MWh" was given the year's MWh;
+# a count of days, or one day, is the days answer's (q_curtailment_days)
+AVOID = AVOID + ("how many days", "number of days", "count of days", "which day", "what day", "on how many", "days did", "days was", "days were",
+                 "days saw", "days had", "days with", "days when", "days on which")
 PLACES = {"caiso", "california", "spp", "southwest power pool"}
 COVERS = set()
 TAKES_QUESTION = True
@@ -201,6 +208,9 @@ EXAMPLE = 'How much wind and solar did CAISO curtail in 2025, in MWh, against th
 # each by either of its names; the one number the grids are compared on is the MWh curtailed in the year or month read
 # (of the fuel named, or of wind and solar together)
 SIDES = (("spp", "southwest power pool"), ("caiso", "california"))
+# chain 910 (session 23059, the seventh thirty's ia07, "How much wind did the Southwest Power Pool curtail in 2024, against 2025?", refused
+# as more than one year): this answer reads one year at a time, so one year set against another is asked once a year (engine.sides_named)
+YEAR_SIDES = True
 
 
 def SIDE_NUMBER(question, meta, n):      # noqa: N802

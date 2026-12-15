@@ -369,6 +369,30 @@ TITLE_WORDS[("eia_gas_trade_monthly", "eia:N9133US2", "export_volume")] = "US LN
 for _c, _n in _LNG_EXIT.items():
     TITLE_WORDS[("eia_lng_exports_monthly", f"eia:NGM_EPG0_ENG_{_c}-Z00_MMCF", "export_volume")] = f"LNG exports from {_n} in the month (EIA, point of exit)"
     TITLE_WORDS[("eia_lng_exports_monthly", f"eia:NGM_EPG0_PNG_{_c}-Z00_DMCF", "export_price")] = f"price of LNG exported from {_n} in the month (EIA, point of exit)"
+# chain 906 (Part D, the niches that fit made ready for their writer: "rins generated, d3", "registrations ev, United
+# States" and "price purchased total, United States" stood in the writer's list): the own series of five niches the fit
+# check passes, in the publisher's own words (each row's node: "Cellulosic Biofuel", "Electric (EV)", "Foreign-origin
+# uranium", "Total purchased (weighted-average price)", ...; each table's header for the rest)
+TITLE_WORDS.update({
+    ("epa_rfs_rins_monthly", "epa_rfs:d3", "rins_generated"): "cellulosic biofuel (D3) RINs generated in the month, United States (EPA)",
+    ("carb_lcfs_credit_prices", "carb:lcfs_credit", "credit_price_weekly_avg"):
+        "California's Low Carbon Fuel Standard credit price, the week's volume-weighted average of credit transfers (CARB)",
+    ("afdc_vehicle_registrations_annual", "afdc_reg:US", "registrations_ev"):
+        "light-duty electric vehicles (EV, not plug-in hybrids) registered in the United States (DOE AFDC)",
+    ("eia_wood_pellets_monthly", "eia_wood_pellets:export:US", "export_price"): "price of US wood pellet exports in the month (EIA)",
+    ("eia_wood_pellets_monthly", "eia_wood_pellets:sales:US-TOTAL", "domestic_price"): "price of wood pellets sold in the US in the month (EIA)",
+    ("eia_wood_pellets_monthly", "eia_wood_pellets:capacity:US-TOTAL", "facilities"): "wood pellet facilities in the US in the month (EIA)",
+    ("eia_uranium_marketing_annual", "eia_uranium:us", "purchased_foreign_origin"):
+        "foreign-origin uranium bought by US reactor owners and operators in the year (EIA)",
+    ("eia_uranium_marketing_annual", "eia_uranium:us", "price_purchased_total"):
+        "weighted-average price of the uranium US reactor owners and operators bought in the year (EIA)",
+    ("eia_uranium_marketing_annual", "eia_uranium:us", "enrichment_foreign_origin"):
+        "foreign-origin enrichment services bought by US reactor owners and operators in the year (EIA)",
+    ("eia_uranium_marketing_annual", "eia_uranium:us", "enrichment_price"):
+        "average price of the enrichment services US reactor owners and operators bought in the year (EIA)",
+    ("eia_capacity_factors_monthly", "eia_epa_cf:geothermal:all", "capacity_factor"): "US geothermal capacity factor in the month (EIA)",
+    ("eia_capacity_factors_monthly", "eia_epa_cf:geothermal:all", "time_adjusted_capacity"): "US geothermal capacity in operation in the month (EIA)",
+})
 # chain 825 (both verdicts on nuclear try 2, 6 and 6 of 10: "none of the charts measures the niche ... such as the NRC's
 # approved uprates by year"): series computed from an events table of the warehouse, each from its rows as they stand.
 # The NRC's list of approved power uprates (nrc_license_actions, read 23 October 2026) holds every approval to date; the
@@ -660,7 +684,10 @@ def warehouse_catalog(table_dir, log=None):
             if c["table"] in ENTITY_ONLY and ent not in ENTITY_ONLY[c["table"]]:
                 continue
             out.append({"id": f"erw:{c['table']}|{ent}|{var}", "source": "ERW", "table": c["table"], "entity": ent, "variable": var,
-                        "unit": key[2] if unit else "", "freq": c["interval"], "title": title_of(c["table"], ent, var),
+                        # chain 906: a table kept for its yearly rows alone (interval ";P1Y") gives its series the yearly
+                        # interval, so that a run reads them as years ("50 in 1 January 2025" was written of one)
+                        "unit": key[2] if unit else "", "freq": "P1Y" if c["table"] in YEARLY_ROWS_ONLY else c["interval"],
+                        "title": title_of(c["table"], ent, var),
                         "span": f"{part['ts_utc'].min()[:10]} to {part['ts_utc'].max()[:10]}", "n": int(len(part))})
     for e in EVENT_SERIES:      # chain 825: series computed from an events table, when the table is on this machine
         if os.path.exists(os.path.join(table_dir, e["table"] + ".csv")):

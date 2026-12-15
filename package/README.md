@@ -183,6 +183,8 @@ python -m erw.private pull eia_retail_electricity_prices           # the one ste
 python -m erw.private bills --label home                           # sealed: no connection, no write outside the folder
 python -m erw.private load --label site1                           # a flat load at the hub beside your contract; sealed
 python -m erw.private meter --label home                           # your meter's intervals at the hub's 15-minute price; sealed
+python -m erw.private large --label site1                          # a large load's intervals on its contract, CO2 at two rates, waits; sealed
+python -m erw.private revenue --label bess1 --node ADL_RN          # a battery's statements beside its point's prices, services, CO2; sealed
 ```
 
 Three steps are kept apart: `add` reads your file and opens no connection; `pull` copies a public table and never
