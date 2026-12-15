@@ -101,6 +101,14 @@ class TheCard(unittest.TestCase):
         card = self.ask("On which day of 2024 did CAISO curtail the most solar?", "which")
         self.assertTrue(card["subtitle"].startswith("CAISO curtailed the most solar in a day of 2024 on 31 January 2024: 31,000 MWh"), card["subtitle"])
 
+    def test_two_grids_side_by_side_on_the_days_counted(self):
+        card = self.ask("On how many days of 2024 did CAISO curtail at least 5,000 MWh of wind and solar, against SPP?", "sides")
+        self.assertEqual(card["sides"], ["CAISO", "SPP"])
+        # CAISO: every day from the 5th of each month on (366 days less the 1st to the 4th of twelve months, 48: 318); SPP: every day
+        self.assertTrue(card["subtitle"].startswith("Days of 2024 with at least 5,000 MWh of wind and solar curtailed: CAISO 318 days; SPP 366 days"),
+                        card["subtitle"])
+        self.assertTrue(card["reproduced"]["python_all_matched"], card["reproduced"]["python"])
+
     def test_spp_at_least_and_more_than_the_same_amount(self):
         self.assertEqual(self.ask("On how many days of 2024 did the Southwest Power Pool curtail at least 5,000 MWh of wind?", "spp1")["numbers"]["days"], 366)
         card = self.ask("On how many days of 2024 did the Southwest Power Pool curtail more than 5,000 MWh of wind?", "spp2")
