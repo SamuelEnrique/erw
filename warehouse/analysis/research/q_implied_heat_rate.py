@@ -198,3 +198,85 @@ def stata(nhead):
 
 
 SOURCE_PATH = os.path.abspath(__file__)
+
+
+# chain 910 (session 23153, the fourteenth thirty's pe03, a trader's "Over 2025, how closely did daily Henry Hub settles track the daily average
+# day-ahead price at ERCOT's North hub?", taken by the spot price answer and refused for naming ERCOT). How closely the two moved together is
+# the Pearson correlation of the hub's day-ahead daily mean and Henry Hub's spot price on the same day, over the Henry Hub trading days of
+# the period whose operating day is whole (a day carried from an earlier trading day is not a pair), and the correlation of their changes
+# from one such day to the next. Henry Hub is EIA's daily spot price, not the NYMEX futures settlement, which the ERW does not hold: the
+# card says so. The implied heat rate's own figures follow. The period is read as this answer reads it (99 percent of the days)
+MATCH = [tuple(MATCH[0]) + ("track", "tracked", "tracking", "correlat", "move together", "moved together", "in step", "in lockstep", "co-move")] + list(MATCH[1:])
+TRACK = re.compile(r"\btrack(?:ed|s|ing)?\b|\bcorrelat\w*|\bmove[ds]? together\b|\bmoving together\b|\bin (?:lock)?step\b|\bco-?mov\w*",
+                   re.IGNORECASE)
+AVOID = tuple(a for a in AVOID if a not in ("each day",))
+_compute_153 = compute
+_numbers_153 = numbers
+_card_153 = card
+
+
+def _corr_153(xs, ys):
+    n = len(xs)
+    mx, my = sum(xs) / n, sum(ys) / n
+    sxy = sum((x - mx) * (y - my) for x, y in zip(xs, ys))
+    sxx = sum((x - mx) ** 2 for x in xs)
+    syy = sum((y - my) ** 2 for y in ys)
+    return sxy / (sxx * syy) ** 0.5
+
+
+def compute(in_dir=None, question=None):      # noqa: F811
+    track = TRACK.search(question or "") is not None
+    if track and not re.search(r"\bhenry hub\b|\bgas\b", (question or "").lower()):
+        raise NoData("the question asks how closely two prices moved and names no gas price; this answer sets an ERCOT hub's day-ahead price "
+                     "beside Henry Hub's")
+    rows, meta = _compute_153(in_dir, question)
+    if track:
+        pairs = [r for r in rows if r["kind"] == "day" and r["gas_day"] == r["day"]]
+        if len(pairs) < 20:
+            raise NoData(f"{meta['words']} holds {len(pairs)} Henry Hub trading days with a whole operating day at the hub; this answer sets the two "
+                         "side by side over at least 20")
+        for r in rows:
+            r["pair"] = int(r["kind"] == "day" and r["gas_day"] == r["day"])
+        meta["track"] = True
+    return rows, meta
+
+
+def numbers(rows):      # noqa: F811
+    out = _numbers_153(rows)
+    pairs = sorted((r for r in rows if r.get("pair")), key=lambda r: r["day"])
+    if pairs:
+        p = [r["dam_mean_usd"] for r in pairs]
+        g = [r["gas_usd_mmbtu"] for r in pairs]
+        dp = [b - a for a, b in zip(p, p[1:])]
+        dg = [b - a for a, b in zip(g, g[1:])]
+        out.update({"pair_days": len(pairs), "corr_levels": round(_corr_153(p, g), 6), "corr_changes": round(_corr_153(dp, dg), 6)})
+    return out
+
+
+def card(rows, meta, n):      # noqa: F811
+    out = _card_153(rows, meta, n)
+    if not meta.get("track"):
+        return out
+    r, c = n["corr_levels"], n["corr_changes"]
+
+    def how(x):
+        a = abs(x)
+        word = "closely" if a >= 0.7 else "loosely" if a >= 0.4 else "weakly" if a >= 0.2 else "hardly at all"
+        return word + (" and in opposite directions" if x < 0 and a >= 0.2 else "")
+    lead = (f"Over {meta['words']}, the daily day-ahead average at {meta['label']} and Henry Hub's daily spot price moved together {how(r)}: "
+            f"their correlation was {fmt(r, 2)} over the {fmt(n['pair_days'], 0)} Henry Hub trading days with a whole operating day at the hub "
+            f"(1 is in lockstep, 0 unrelated), and that of their changes from one such day to the next {fmt(c, 2)}. ")
+    out["subtitle"] = lead + out["subtitle"]
+    out["why"] = (f"How closely they moved is the Pearson correlation of the hub's day-ahead daily mean and Henry Hub's price of the same day, over "
+                  "the trading days only (a weekend or holiday that carries Friday's gas price is not a pair), and of the two series' changes from "
+                  "one trading day to the next, which a shared trend over the year does not lift. Henry Hub here is EIA's daily spot price "
+                  "(eia_fuel_spot_prices), not the NYMEX futures settlement, which the ERW does not hold. " + out["why"])
+    return out
+
+
+PY = PY + '''if "pair" in d.columns:      # session 23153: the same-day pairs, their correlation and that of their changes
+    p = d[(d["kind"] == "day") & (d["pair"] == 1)].sort_values("day")
+    print("pair_days=%d" % len(p))
+    print("corr_levels=%.6f" % p["dam_mean_usd"].corr(p["gas_usd_mmbtu"]))
+    print("corr_changes=%.6f" % p["dam_mean_usd"].diff().corr(p["gas_usd_mmbtu"].diff()))
+'''

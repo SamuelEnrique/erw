@@ -1,0 +1,4 @@
+[{"key": "pa01", "question": "On how many days of 2025 did the real-time price at ERCOT's hub average swing more than $200/MWh between the day's highest and lowest 15-minute interval?"},
+ {"key": "dam", "question": "On how many days of 2024 did the day-ahead price at ERCOT's North hub swing more than $50/MWh within the day?"},
+ {"key": "nolevel", "question": "On how many days of 2025 did the real-time price at ERCOT's West hub swing within the day?"},
+ {"key": "level", "question": "On how many days of 2025 did the day-ahead price at ERCOT's South hub go above $250/MWh in at least one hour?"}]

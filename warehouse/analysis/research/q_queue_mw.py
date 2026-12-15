@@ -246,3 +246,38 @@ def SIDE_NUMBER(question, meta, n):      # noqa: N802
     where = ({"active": "active in", "withdrawn": "withdrawn from", "completed": "listed as completed in"}[meta["status"]]
              + f" {poss(meta['words'])} interconnection queue ({meta['report']})")
     return ("projects", f"Projects {where}", "projects", 0) if count else ("mw", f"MW {where}", "MW", 0)
+
+
+# chain 910 (session 23151, the fourteenth thirty's pd03, a storage developer's "How many battery storage requests were still active in SPP's
+# interconnection queue at the end of 2025, and how many MW?", refused for naming 2025). Berkeley Lab's file, which this answer reads for SPP,
+# the West and the Southeast, gives the queues as they stood at the end of a year (its vintage says which: "through 2025"). "At the end of"
+# that year (by, as of, year-end, 31 December) is the file's own day, and is read; any other year's end is refused, saying which year the
+# file gives. ERCOT's and CAISO's own reports stand on the day they were read, and a year's end is refused for them by name. Any other year
+# named stays refused as before
+ANY_YEAR = True
+YEAR_END = re.compile(r"(?:\b(?:at|by|as of|as at|on|until|through|to)\s+)?(?:the\s+)?\b(?:end|close) of (?:the year )?((?:19|20)\d\d)\b|"
+                      r"(?:\b(?:at|by|as of|on)\s+)?\byear[- ]end(?: of)? ((?:19|20)\d\d)\b|\b((?:19|20)\d\d) year[- ]end\b|"
+                      r"(?:\b(?:on|as of|at|by)\s+)?\b(?:31 december|december 31,?) ((?:19|20)\d\d)\b", re.IGNORECASE)
+_compute_151 = compute
+
+
+def compute(in_dir=None, question=None):      # noqa: F811
+    m = YEAR_END.search(question or "")
+    if not m:
+        return _compute_151(in_dir, question)
+    year = next(g for g in m.groups() if g)
+    rest = YEAR_END.sub(" ", question, count=1)
+    grid, _fuel, status = read_question(rest)
+    if GRIDS[grid][1] != "lbnl_interconnection_queue" and status != "withdrawn":      # withdrawn may be read from Berkeley Lab's file (BW, t06)
+        raise NoData(f"the question asks for the queue at the end of {year}; {poss(WORDS[grid])} queue is read from its own report as it stands on "
+                     f"the day read, and the queue as it stood at the end of {year} is not held")
+    rows, meta = _compute_151(in_dir, rest)
+    if not meta["lbnl"]:
+        raise NoData(f"the question asks for the queue at the end of {year}; {poss(meta['words'])} queue is read from its own report as it stands on "
+                     f"the day read ({rows[0]['report']}), and the queue as it stood at the end of {year} is not held")
+    held = sorted({mm.group(1) for r in rows for mm in [re.search(r"through ((?:19|20)\d\d)", str(r["report"]))] if mm})
+    if held != [year]:
+        raise NoData(f"the question asks for the queue at the end of {year}; Berkeley Lab's file as held gives the queues at the end of "
+                     f"{' and '.join(held) or 'a year it does not name'}")
+    meta["year_end"] = year
+    return rows, meta

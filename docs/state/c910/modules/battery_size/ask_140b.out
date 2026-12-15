@@ -1,0 +1,10 @@
+====================================================================================================
+g05 | How many battery generators of 100 MW or more were operating in California in the latest month of EIA-860M?
+log: research: battery_capacity picked (its words: batter, mw) || research: the Python file printed 6 numbers, all matched; Stata not run here (no Stata on this machine)
+id: battery_capacity | answers: How many MW of battery storage were operating in California in October 2026 (EIA-860M's latest month held), and how many MWh?
+sentence: In California, 67 battery generators of 100 MW or more were operating in October 2026, 10,983 MW in all (39,122 MWh), at 61 sites (EIA-860M); of all 313 battery generators listed, 16,508 MW
+why: EIA's Preliminary Monthly Electric Generator Inventory (EIA-860M), the operating generators of its latest month held, technology "Batteries": nameplate MW summed, and the energy capacity EIA lists for each. Flywheels and other storage are not in it. The size is each battery generator's nameplate MW as EIA-860M lists it; a site built as several smaller batteries is not counted by its whole size (asked for sites of a size, each site's batteries are summed).
+numbers: {"month": "2026-10", "generators": 67, "nameplate_mw": 10983.1, "energy_mwh": 39122.4, "with_energy": 67, "hours": 3.562054, "largest_mw": 500.0, "plants": 61, "all_generators": 313, "all_nameplate_mw": 16507.6}
+python all matched: True | 6 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "eia860m_operating_generators", "publisher": "EIA", "license": "public", "read": "2026-11-25"}
+seconds: 0.7

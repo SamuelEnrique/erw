@@ -1,0 +1,45 @@
+====================================================================================================
+pc01 | How many million MWh did US industrial customers buy from utilities in 2025, against 2023?
+log: research: not answered (none: [])
+REFUSED: The warehouse holds no table that answers this question as it is asked.
+seconds: 0.1
+====================================================================================================
+pc03 | Which three states added the most wind capacity in 2025, and how many MW each?
+log: research: not answered (none: [])
+REFUSED: The warehouse holds no table that answers this question as it is asked.
+seconds: 0.0
+====================================================================================================
+pd01 | In the summer of 2025, what share of CAISO's load did batteries supply in the hour beginning 7 p.m., on average?
+log: research: not answered (none: [])
+REFUSED: The warehouse holds no table that answers this question as it is asked.
+seconds: 0.0
+====================================================================================================
+pd03 | How many battery storage requests were still active in SPP's interconnection queue at the end of 2025, and how many MW?
+log: research: not answered (period: ['How many projects, and how many MW, are active (or withdrawn, or completed) in the interconnection queue of ERCOT, CAISO, the Southwest Power Pool, or the non-ISO West or Southeast, all fuels or one?', '2025'])
+REFUSED: The warehouse cannot answer this as it is asked: it names 2025, and the nearest answer it holds covers its own span ("How many projects, and how many MW, are active (or withdrawn, or completed) in the interconnection queue of ERCOT, CAISO, the Southwest Power Pool, or the non-ISO West or Southeast, all fuels or one?").
+seconds: 0.0
+====================================================================================================
+pe01 | What was ERCOT North's average day-ahead on-peak price, weekdays from 7 a.m. to 10 p.m. Central, in the fourth quarter of 2025?
+log: research: not answered (measure: ['What was the mean day-ahead and real-time price at an ERCOT trading hub (North, Houston, South, West or the hub average) over a month or a year, and the gap between them?', 'a condition the answer does not apply (on-peak)'])
+REFUSED: The warehouse cannot answer this as it is asked: it asks for a condition the answer does not apply (on-peak), which the nearest answer it holds does not give ("What was the mean day-ahead and real-time price at an ERCOT trading hub (North, Houston, South, West or the hub average) over a month or a year, and the gap between them?").
+seconds: 0.0
+====================================================================================================
+pe03 | Over 2025, how closely did daily Henry Hub settles track the daily average day-ahead price at ERCOT's North hub?
+log: research: not answered (place: ['What was the spot price of WTI crude, Brent crude or Henry Hub natural gas on the latest trading day held, against a year before?', 'ercot'])
+REFUSED: The warehouse cannot answer this as it is asked: it names ercot, and the nearest answer it holds covers other places ("What was the spot price of WTI crude, Brent crude or Henry Hub natural gas on the latest trading day held, against a year before?"). A card about another place would be right and still not the answer.
+seconds: 0.0
+====================================================================================================
+pf04 | Between ERCOT's large-load reports of mid-2025 and mid-2026, how many MW were newly approved to energize?
+log: research: not answered (period: ["How much of the large load ERCOT has approved to energize was drawing power at its joint peak, in the latest report and a year before? (It stands in for New York's large-load waits, which the warehouse cannot answer honestly.)", '2025'])
+REFUSED: The warehouse cannot answer this as it is asked: it names 2025, and the nearest answer it holds covers its own span ("How much of the large load ERCOT has approved to energize was drawing power at its joint peak, in the latest report and a year before? (It stands in for New York's large-load waits, which the warehouse cannot answer honestly.)").
+seconds: 0.0
+====================================================================================================
+pe05 | Where will ERCOT North's August 2026 on-peak forward settle?
+log: research: not answered (none: [])
+REFUSED: The warehouse holds no table that answers this question as it is asked.
+seconds: 0.0
+====================================================================================================
+pf05 | Which Texas county will approve a 400 MW campus's permits fastest?
+log: research: not answered (none: [])
+REFUSED: The warehouse holds no table that answers this question as it is asked.
+seconds: 0.0

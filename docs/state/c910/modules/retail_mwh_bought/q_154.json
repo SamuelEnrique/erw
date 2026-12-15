@@ -1,0 +1,4 @@
+[{"key": "pc01", "question": "How many million MWh did US industrial customers buy from utilities in 2025, against 2023?"},
+ {"key": "one", "question": "How many MWh did industrial customers in Texas buy in 2025?"},
+ {"key": "price", "question": "What did US industrial customers pay for electricity in 2025?"},
+ {"key": "cust", "question": "How many residential customers did Texas have in 2025?"}]

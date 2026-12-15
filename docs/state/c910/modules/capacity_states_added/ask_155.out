@@ -1,0 +1,40 @@
+====================================================================================================
+pc03 | Which three states added the most wind capacity in 2025, and how many MW each?
+log: research: capacity_states picked (its words: solar, which state, mw) || research: the Python file printed 14 numbers, all matched; Stata not run here (no Stata on this machine)
+id: capacity_states | answers: Which 3 states added the most wind generating capacity in 2025 (the generators EIA-860M lists as operating in October 2026 whose operating year is 2025)?
+sentence: Of the wind generating capacity that began operating in 2025, the most was added in Texas, 1,667 MW in 8 generators; then Wyoming (980 MW), Oklahoma (818 MW); the country added 6,272 MW in 14 states, 55% of it in these 3 (EIA-860M, October 2026)
+why: EIA's Preliminary Monthly Electric Generator Inventory (EIA-860M) of October 2026, its operating generators of EIA's technologies Onshore Wind Turbine, Offshore Wind Turbine whose operating year is 2025 (31 generators): nameplate MW summed by the state EIA lists for each, the largest first. It is read from the latest inventory, so a generator that began operating in the year and retired before it is not counted, and each generator's MW is as EIA lists it now. Generators under 1 MW are not in EIA-860M.
+numbers: {"month": "2026-10", "us_mw": 6272.2, "us_generators": 31, "states": 14, "top_n": 3, "top_1_state": "TX", "top_1_mw": 1667.1, "top_1_generators": 8, "top_2_state": "WY", "top_2_mw": 980.4, "top_2_generators": 3, "top_3_state": "OK", "top_3_mw": 818.4, "top_3_generators": 2, "top_share_pct": 55.258123}
+python all matched: True | 14 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "eia860m_operating_generators", "publisher": "EIA", "license": "public", "read": "2026-11-25"}
+seconds: 1.0
+====================================================================================================
+solar | Which five states added the most solar capacity in 2024?
+log: research: capacity_states picked (its words: solar, which state, mw) || research: the Python file printed 20 numbers, all matched; Stata not run here (no Stata on this machine)
+id: capacity_states | answers: Which 5 states added the most solar generating capacity in 2024 (the generators EIA-860M lists as operating in October 2026 whose operating year is 2024)?
+sentence: Of the solar generating capacity that began operating in 2024, the most was added in Texas, 7,398 MW in 35 generators; then Florida (3,154 MW), California (2,608 MW), Illinois (1,791 MW), Ohio (1,447 MW); the country added 31,173 MW in 47 states, 53% of it in these 5 (EIA-860M, October 2026)
+why: EIA's Preliminary Monthly Electric Generator Inventory (EIA-860M) of October 2026, its operating generators of EIA's technologies Solar Photovoltaic, Solar Thermal without Energy Storage, Solar Thermal with Energy Storage whose operating year is 2024 (777 generators): nameplate MW summed by the state EIA lists for each, the largest first. It is read from the latest inventory, so a generator that began operating in the year and retired before it is not counted, and each generator's MW is as EIA lists it now. Generators under 1 MW are not in EIA-860M.
+numbers: {"month": "2026-10", "us_mw": 31172.9, "us_generators": 777, "states": 47, "top_n": 5, "top_1_state": "TX", "top_1_mw": 7398.3, "top_1_generators": 35, "top_2_state": "FL", "top_2_mw": 3154.0, "top_2_generators": 43, "top_3_state": "CA", "top_3_mw": 2607.6, "top_3_generators": 65, "top_4_state": "IL", "top_4_mw": 1791.0, "top_4_generators": 103, "top_5_state": "OH", "top_5_mw": 1446.7, "top_5_generators": 12, "top_share_pct": 52.6021}
+python all matched: True | 20 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "eia860m_operating_generators", "publisher": "EIA", "license": "public", "read": "2026-11-25"}
+seconds: 1.1
+====================================================================================================
+now | Which three states have the most wind generating capacity operating?
+log: research: capacity_states picked (its words: solar, which state, mw) || research: the Python file printed 14 numbers, all matched; Stata not run here (no Stata on this machine)
+id: capacity_states | answers: Which 3 states had the most wind generating capacity operating in October 2026 (EIA-860M's latest month held)?
+sentence: In October 2026, the most wind generating capacity (nameplate) operating was in Texas, 44,706 MW in 246 generators EIA-860M lists; then Oklahoma (13,742 MW), Iowa (13,411 MW); the country's 168,148 MW stand in 44 states and territories, 43% of it in these 3
+why: EIA's Preliminary Monthly Electric Generator Inventory (EIA-860M), the operating generators of its latest month held, EIA's technologies Onshore Wind Turbine, Offshore Wind Turbine: nameplate MW summed by the state EIA lists for each (1,587 generators in all). The three largest: Texas 44,706 MW (246); Oklahoma 13,742 MW (75); Iowa 13,411 MW (158). Generators under 1 MW (most rooftop solar among them) are not in EIA-860M. A state's MW is where the plants stand, in the table's month: not what was added, is planned or stands in a queue, and not where the power is used.
+numbers: {"month": "2026-10", "us_mw": 168148.3, "us_generators": 1587, "states": 44, "top_n": 3, "top_1_state": "TX", "top_1_mw": 44706.4, "top_1_generators": 246, "top_2_state": "OK", "top_2_mw": 13741.9, "top_2_generators": 75, "top_3_state": "IA", "top_3_mw": 13411.1, "top_3_generators": 158, "top_share_pct": 42.735728}
+python all matched: True | 14 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "eia860m_operating_generators", "publisher": "EIA", "license": "public", "read": "2026-11-25"}
+seconds: 0.7
+====================================================================================================
+y2026 | Which three states added the most wind capacity in 2026?
+log: research: capacity_states picked (its words: solar, which state, mw) || research: capacity_states not answered (2026 is not over in EIA-860M's latest month held (October 2026); this answer ranks a whole year's additions)
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: 2026 is not over in EIA-860M's latest month held (October 2026); this answer ranks a whole year's additions.
+seconds: 0.3
+====================================================================================================
+noyear | Which three states added the most wind capacity?
+log: research: capacity_states picked (its words: solar, which state, mw) || research: capacity_states not answered (the question asks what was added and names no year; this answer ranks the states by the capacity that began operating in one year named)
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question asks what was added and names no year; this answer ranks the states by the capacity that began operating in one year named.
+seconds: 0.0

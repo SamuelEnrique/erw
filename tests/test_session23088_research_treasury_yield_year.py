@@ -101,7 +101,7 @@ class TheCard(unittest.TestCase):
 
     def test_what_is_refused_by_name(self):
         for q, words in (("How did the 5-year Treasury yield move in 2018?", "a maturity not held (5 year)"),
-                         ("What was the spread between the 2-year and 10-year Treasury yields in 2018?", "more than one maturity"),
+                         ("What were the 2-year and 10-year Treasury yields in 2018?", "more than one maturity"),      # session 23145: a spread is answered
                          ("How far did the ten-year Treasury yield move over 2019?", "2019 is not over in the table"),
                          ("How far did the ten-year Treasury yield move over 2017?", "2017 is not held"),
                          ("How did the ten-year Treasury yield move between 2018 and 2019?", "more than one year")):

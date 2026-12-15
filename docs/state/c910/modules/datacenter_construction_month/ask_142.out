@@ -1,0 +1,45 @@
+====================================================================================================
+pd04 | In which month of 2025 did US data center construction spending peak, at its seasonally adjusted annual rate?
+log: research: datacenter_construction_growth picked (its words: data center, construction) || research: the Python file printed 10 numbers, all matched; Stata not run here (no Stata on this machine)
+id: datacenter_construction_growth | answers: In which month of 2025 was US private spending on data center construction highest, and lowest, at its seasonally adjusted annual rate?
+sentence: In 2025, US private spending on data center construction peaked in December, at a seasonally adjusted annual rate of USD 55.5 billion; its lowest month was January, USD 45.3 billion (12 months held). Over the whole year it was USD 49.7 billion
+why: The months are ranked at the seasonally adjusted annual rate the Census Bureau publishes (what a month's pace would come to over a year, with the seasons taken out); a month's own spending is about a twelfth of it. Census Bureau, construction spending (C30), private data centers, value put in place, not seasonally adjusted: the calendar year 2025 (2025-01 to 2025-12) USD 49.74 billion against 2024-01 to 2024-12 USD 34.80 billion. Whole years: USD 1.80 billion in 2014, USD 49.74 billion in 2025. Spending put in place is not capacity built; the Census Bureau revises recent months.
+numbers: {"later_usd": 49737000000.0, "later_from": "2025-01", "later_to": "2025-12", "earlier_usd": 34797000000.0, "earlier_from": "2024-01", "earlier_to": "2024-12", "growth_pct": 42.934736, "first_year": 2014, "first_year_usd": 1797000000.0, "last_full_year": 2025, "last_full_year_usd": 49737000000.0, "rank_months": 12, "peak_month": "2025-12", "peak_usd": 55461000000.0, "low_month": "2025-01", "low_usd": 45341000000.0}
+python all matched: True | 10 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "census_c30_construction_monthly", "publisher": "Census Bureau", "license": "public", "read": "2026-10-24"}
+seconds: 1.1
+====================================================================================================
+nsa | Which month of 2024 had the most US data center construction spending?
+log: research: datacenter_construction_growth picked (its words: data center, construction) || research: the Python file printed 10 numbers, all matched; Stata not run here (no Stata on this machine)
+id: datacenter_construction_growth | answers: In which month of 2024 was US private spending on data center construction highest, and lowest, as put in place in the month?
+sentence: In 2024, US private spending on data center construction peaked in December, USD 3.6 billion put in place in the month (not seasonally adjusted); its lowest month was January, USD 2.1 billion (12 months held). Over the whole year it was USD 34.8 billion
+why: The months are ranked by the value put in place in each month, not seasonally adjusted, so the seasons are in it; ask for the seasonally adjusted annual rate to take them out. Census Bureau, construction spending (C30), private data centers, value put in place, not seasonally adjusted: the calendar year 2024 (2024-01 to 2024-12) USD 34.80 billion against 2023-01 to 2023-12 USD 20.00 billion. Whole years: USD 1.80 billion in 2014, USD 49.74 billion in 2025. Spending put in place is not capacity built; the Census Bureau revises recent months.
+numbers: {"later_usd": 34797000000.0, "later_from": "2024-01", "later_to": "2024-12", "earlier_usd": 19995000000.0, "earlier_from": "2023-01", "earlier_to": "2023-12", "growth_pct": 74.028507, "first_year": 2014, "first_year_usd": 1797000000.0, "last_full_year": 2025, "last_full_year_usd": 49737000000.0, "rank_months": 12, "peak_month": "2024-12", "peak_usd": 3622000000.0, "low_month": "2024-01", "low_usd": 2104000000.0}
+python all matched: True | 10 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "census_c30_construction_monthly", "publisher": "Census Bureau", "license": "public", "read": "2026-10-24"}
+seconds: 0.7
+====================================================================================================
+low | In which month of 2025 was US data center construction spending lowest, seasonally adjusted?
+log: research: datacenter_construction_growth picked (its words: data center, construction) || research: the Python file printed 10 numbers, all matched; Stata not run here (no Stata on this machine)
+id: datacenter_construction_growth | answers: In which month of 2025 was US private spending on data center construction highest, and lowest, at its seasonally adjusted annual rate?
+sentence: In 2025, US private spending on data center construction was lowest in January, at a seasonally adjusted annual rate of USD 45.3 billion; highest in December, USD 55.5 billion (12 months held). Over the whole year it was USD 49.7 billion
+why: The months are ranked at the seasonally adjusted annual rate the Census Bureau publishes (what a month's pace would come to over a year, with the seasons taken out); a month's own spending is about a twelfth of it. Census Bureau, construction spending (C30), private data centers, value put in place, not seasonally adjusted: the calendar year 2025 (2025-01 to 2025-12) USD 49.74 billion against 2024-01 to 2024-12 USD 34.80 billion. Whole years: USD 1.80 billion in 2014, USD 49.74 billion in 2025. Spending put in place is not capacity built; the Census Bureau revises recent months.
+numbers: {"later_usd": 49737000000.0, "later_from": "2025-01", "later_to": "2025-12", "earlier_usd": 34797000000.0, "earlier_from": "2024-01", "earlier_to": "2024-12", "growth_pct": 42.934736, "first_year": 2014, "first_year_usd": 1797000000.0, "last_full_year": 2025, "last_full_year_usd": 49737000000.0, "rank_months": 12, "peak_month": "2025-12", "peak_usd": 55461000000.0, "low_month": "2025-01", "low_usd": 45341000000.0}
+python all matched: True | 10 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "census_c30_construction_monthly", "publisher": "Census Bureau", "license": "public", "read": "2026-10-24"}
+seconds: 0.9
+====================================================================================================
+open | In which month of 2026 did US data center construction spending peak, at its seasonally adjusted annual rate?
+log: research: datacenter_construction_growth picked (its words: data center, construction) || research: datacenter_construction_growth not answered (the table holds 8 of 2026's twelve months (it runs from 2014-01 to 2026-08); this answer ranks the months of a whole year)
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the table holds 8 of 2026's twelve months (it runs from 2014-01 to 2026-08); this answer ranks the months of a whole year.
+seconds: 0.2
+====================================================================================================
+year | How much did US data center construction spending grow in 2025?
+log: research: datacenter_construction_growth picked (its words: data center, construction) || research: the Python file printed 5 numbers, all matched; Stata not run here (no Stata on this machine)
+id: datacenter_construction_growth | answers: How much did US private spending on data center construction change from 2024 to 2025, in dollars and percent?
+sentence: US private spending on data center construction was USD 49.7 billion in 2025, USD 14.9 billion (42.9%) more than the USD 34.8 billion of 2024 (the question names 2025 alone, so it is set against the year before)
+why: Census Bureau, construction spending (C30), private data centers, value put in place, not seasonally adjusted: the calendar year 2025 (2025-01 to 2025-12) USD 49.74 billion against 2024-01 to 2024-12 USD 34.80 billion. Whole years: USD 1.80 billion in 2014, USD 49.74 billion in 2025. Spending put in place is not capacity built; the Census Bureau revises recent months.
+numbers: {"later_usd": 49737000000.0, "later_from": "2025-01", "later_to": "2025-12", "earlier_usd": 34797000000.0, "earlier_from": "2024-01", "earlier_to": "2024-12", "growth_pct": 42.934736, "first_year": 2014, "first_year_usd": 1797000000.0, "last_full_year": 2025, "last_full_year_usd": 49737000000.0}
+python all matched: True | 5 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "census_c30_construction_monthly", "publisher": "Census Bureau", "license": "public", "read": "2026-10-24"}
+seconds: 0.7

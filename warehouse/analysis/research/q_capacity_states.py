@@ -182,3 +182,67 @@ def stata(nhead):
 
 
 SOURCE_PATH = os.path.abspath(__file__)
+
+
+# chain 910 (session 23155, the fourteenth thirty's pc03, a developer's "Which three states added the most wind capacity in 2025, and how many
+# MW each?", given no answer: "added" was this answer's AVOID). EIA-860M lists each operating generator's operating year: the capacity a
+# state added in a year is the nameplate MW of the generators of that technology whose operating year it is, among those operating in the
+# table's month, ranked as before. So a generator that began in the year and retired before the table's month is not in it, and a
+# generator's MW is as EIA lists it now; the card says so. A year not over in the table's month is refused, and so is "added" with no year
+AVOID = tuple(a for a in AVOID if a not in ("added", "began operating", "came online", " new "))
+ANY_YEAR = True
+ADDED = re.compile(r"\b(?:add|adds|added|adding|built|build|brought (?:online|on line)|came (?:online|on line)|began operating|went into service|"
+                   r"entered service|installed in|new)\b", re.IGNORECASE)
+_compute_155 = compute
+_card_155 = card
+
+
+def compute(in_dir=None, question=None):      # noqa: F811
+    q = question or ""
+    years = sorted(set(re.findall(r"\b((?:19|20)\d\d)\b", q)))
+    added = ADDED.search(q) is not None
+    if not added:
+        return _compute_155(in_dir, question)
+    if len(years) != 1:
+        raise NoData("the question asks what was added and names " + ("no year" if not years else "more than one year")
+                     + "; this answer ranks the states by the capacity that began operating in one year named")
+    year = years[0]
+    rows, meta = _compute_155(in_dir, re.sub(rf"\b{year}\b", " ", q))
+    month = str(rows[0]["month"])[:7] if rows else ""
+    if month and int(year) >= int(month[:4]):
+        raise NoData(f"{year} is not over in EIA-860M's latest month held ({pd.Period(month, 'M').strftime('%B %Y')}); this answer ranks a whole year's "
+                     "additions")
+    d = read_table("eia860m_operating_generators", in_dir, usecols=["entity_id", "technology", "operating_year"],
+                   keep=lambda c: c["technology"].isin(meta["eia"]))
+    oy = {e: str(y).split(".")[0] for e, y in zip(d["entity_id"], d["operating_year"])}
+    rows = [dict(r, operating_year=oy.get(r["entity"], "")) for r in rows if oy.get(r["entity"], "") == year]
+    if not rows:
+        raise NoData(f"no {meta['word']} generator operating in {meta['label']} lists {year} as its operating year")
+    meta.update({"added_year": year, "asks": f"Which {meta['k']} states added the most {meta['word']} generating capacity in {year} (the generators "
+                                             f"EIA-860M lists as operating in {meta['label']} whose operating year is {year})?"})
+    return rows, meta
+
+
+def card(rows, meta, n):      # noqa: F811
+    out = _card_155(rows, meta, n)
+    y = meta.get("added_year")
+    if not y:
+        return out
+    word, label = meta["word"], meta["label"]
+    tops = [(n[f"top_{i}_state"], n[f"top_{i}_mw"], n[f"top_{i}_generators"]) for i in range(1, n["top_n"] + 1) if f"top_{i}_state" in n]
+    name = lambda code: NAMES.get(code, code)      # noqa: E731
+    first = tops[0]
+    rest = "; then " + ", ".join(f"{name(s)} ({fmt(mw, 0)} MW)" for s, mw, _ in tops[1:]) if len(tops) > 1 else ""
+    share = f", {fmt(n['top_share_pct'], 0)}% of it in these {len(tops)}" if n["top_share_pct"] is not None and len(tops) > 1 else ""
+    out["subtitle"] = (f"Of the {word} generating capacity that began operating in {y}, the most was added in {name(first[0])}, {fmt(first[1], 0)} MW "
+                       f"in {fmt(first[2], 0)} generator{'s' if first[2] != 1 else ''}{rest}; the country added {fmt(n['us_mw'], 0)} MW in "
+                       f"{fmt(n['states'], 0)} states{share} (EIA-860M, {label})")
+    out["why"] = (f"EIA's Preliminary Monthly Electric Generator Inventory (EIA-860M) of {label}, its operating generators of EIA's technologies "
+                  f"{', '.join(meta['eia'])} whose operating year is {y} ({fmt(n['us_generators'], 0)} generators): nameplate MW summed by the state "
+                  "EIA lists for each, the largest first. It is read from the latest inventory, so a generator that began operating in the year and "
+                  "retired before it is not counted, and each generator's MW is as EIA lists it now. Generators under 1 MW are not in EIA-860M.")
+    out["chart"]["x_label"] = f"State, {word} capacity that began operating in {y}"
+    out["chart"]["series"][0]["name"] = f"Nameplate MW, operating year {y}"
+    out["callouts"] = [callout(f"{word.capitalize()} capacity added in {y}", "largest state", f"{name(first[0])}: {fmt(first[1], 0)} MW",
+                               "the country", f"{fmt(n['us_mw'], 0)} MW")]
+    return out
