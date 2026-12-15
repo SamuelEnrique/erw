@@ -4,7 +4,7 @@ For Samuel. Short bullets. Kept current; the state now is first, then each part 
 
 **Nothing landed. Nothing was sent. No model API was called: USD 0. Everything is on branches** (`wip/c910-notes`, `wip/c910-research`, `wip/c910-research-land`, `wip/c910-extraction`). No page a visitor sees changed and no table was written.
 
-## Since 21:10 UTC (13:10 PST): the second sitting, kept current (last line written 04:06 UTC, 15 December)
+## Since 21:10 UTC (13:10 PST): the second sitting, kept current (last line written 04:23 UTC, 15 December)
 
 The window was not running from 17:22 to 21:10 UTC. Still nothing landed, nothing sent, USD 0.
 
@@ -184,6 +184,12 @@ The window was not running from 17:22 to 21:10 UTC. Still nothing landed, nothin
   - Refused by name: both markets in one question; "the highest and lowest price" with no day named (it may mean the year's own highest and lowest hour).
   - A count with the csv module alone gives the same for every hub.
   - Landing branch `24c086734`: 792 passed, none failed. Row C910-32.
+- **A load that runs only part of the day, against the same load in every hour** (04:17 UTC, `f35c0beb4`; a new answer; the seventh thirty's ic03 had been answered with the window alone, the comparison dropped).
+  - ERCOT 2025, 100 MW from 10 p.m. to 6 a.m.: USD 28.89 per MWh against 33.50 in every hour. USD 4.61 (13.8 percent) cheaper.
+  - CAISO 2025, 50 MW from 10 a.m. to 4 p.m.: USD 18.71 against 35.22. 46.9 percent cheaper.
+  - The card leads with the price per MWh: the window always takes fewer MWh, so its total is smaller whatever the prices.
+  - CO2 and real-time prices: refused by name. The old load answer now refuses this comparison by name rather than half-answering it.
+  - A count with the csv module alone gives the same. Landing branch `c3b1b7f71`: 797 passed, none failed. Row C910-33.
 - **A sixth thirty, with nothing built for it (23:18 UTC): tonight's second fair count.** 8 are to be refused, 22 are not.
   - **Main's engine: 5 of 22 as asked. 3 of its 8 answers were to another question.**
   - **The branch: 9 of 22 as asked. 1 of its 10 answers dropped a condition** (the hours CAISO curtailed "while the grid was dirtier than 200 kg": it gave every hour). Now refused by name. It refused 6 of the 8 by name.
