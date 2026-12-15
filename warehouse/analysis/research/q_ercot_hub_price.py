@@ -1142,3 +1142,83 @@ PY = PY + '''if "weight_mw" in d.columns:      # session 23146: the price weight
             print("%s_weighted_plain_usd=%.6f" % (tag, p["usd_mwh"].mean()))
             print("%s_weighted_count=%d" % (tag, len(p)))
 '''
+
+
+# chain 910 (session 23150, the fourteenth thirty's pe01, a trader's "What was ERCOT North's average day-ahead on-peak price, weekdays from
+# 7 a.m. to 10 p.m. Central, in the fourth quarter of 2025?", refused for asking on-peak). Weekdays (Monday to Friday) or weekends (Saturday
+# and Sunday), named, keep the day-ahead hours and real-time intervals of those days on Central prevailing time, with the clock window, if
+# one is named, read as before (session 23126); the days kept must hold 99 percent of their hours. On-peak is read only as the question
+# defines it, with its days and its clock hours both named; on-peak with either missing, and off-peak, are refused by name, because the
+# tables hold no definition of their own. A weekday holiday is a weekday here, and the card says so
+DOW_WORDS = re.compile(r"\b(?:on |only on |on the )?(?:weekdays?|weekends?|week-?days?|week-?ends?|business days|working days|"
+                       r"mondays? (?:to|through|thru|-) fridays?|saturdays? and sundays?)(?: only)?\b,?", re.IGNORECASE)
+ONPEAK = re.compile(r"\bon[- ]?peak\b", re.IGNORECASE)
+OFFPEAK = re.compile(r"\boff[- ]?peak\b", re.IGNORECASE)
+# on-peak passes the engine's list only beside weekdays or weekends named (test 15806 keeps "on-peak hours" alone refused there)
+CONDITIONS_READ = tuple(CONDITIONS_READ) + (r"\bweekdays?\b", r"\bweekends?\b", r"\bbusiness days\b",
+                                            r"\bon[- ]peak\b(?=.*\b(?:weekdays?|weekends?)\b)|\b(?:weekdays?|weekends?)\b.*\bon[- ]peak\b")
+_compute_150 = compute
+_card_150 = card
+
+
+def _days_150(question):
+    m = DOW_WORDS.search(question or "")
+    if not m:
+        return None
+    t = m.group(0).lower()
+    return "weekends" if ("weekend" in t or "week-end" in t or "saturday" in t) else "weekdays"
+
+
+def compute(in_dir=None, question=None):      # noqa: F811
+    q = question or ""
+    if OFFPEAK.search(q):
+        raise NoData("the question asks for off-peak hours; the tables hold no definition of ERCOT's off-peak, and this answer reads the days and "
+                     "clock hours a question names (as \"weekdays from 7 a.m. to 10 p.m. Central\")")
+    days = _days_150(q)
+    onpeak = bool(ONPEAK.search(q))
+    if onpeak and not (days and _window_126(q)):
+        raise NoData("the question asks for on-peak and does not name both its days and its clock hours; the tables hold no definition of ERCOT's "
+                     "on-peak, and this answer reads on-peak as the question defines it (as \"weekdays from 7 a.m. to 10 p.m. Central\")")
+    if not days:
+        return _compute_150(in_dir, question)
+    q2 = ONPEAK.sub(" ", DOW_WORDS.sub(" ", q, count=1))
+    rows, meta = _compute_150(in_dir, q2)
+    if meta.get("days") or meta.get("month_rank") or meta.get("day_swing"):
+        raise NoData(f"the question names {days} and a figure of days or months; this answer reads {days} for a period's mean prices and counts")
+    keep = (0, 1, 2, 3, 4) if days == "weekdays" else (5, 6)
+    local = {r["interval_start_utc"]: pd.Timestamp(r["interval_start_utc"]).tz_convert(TZ) for r in rows}
+    alld = sorted({local[r["interval_start_utc"]].date() for r in rows if r["market"] == "day-ahead"})
+    if not alld:
+        raise NoData(f"no day-ahead hour is held for {meta['label']}")
+    span = pd.date_range(alld[0], alld[-1], freq="D")
+    kept = [d for d in span if d.weekday() in keep]
+    rows = [r for r in rows if local[r["interval_start_utc"]].weekday() in keep]
+    per = meta.get("window_hours") or 24
+    nd = sum(1 for r in rows if r["market"] == "day-ahead")
+    nr = sum(1 for r in rows if r["market"] == "real-time")
+    need = len(kept) * per      # a change of clock falls on a Sunday: a weekday has its 24 hours
+    if not kept or nd < 0.99 * need or nr < 0.99 * need * 4:
+        raise NoData(f"{meta['label']} holds {nd:,} day-ahead hours and {nr:,} real-time intervals on its {len(kept)} {days}, of {need:,} hours, under "
+                     "99 percent")
+    words = "weekdays (Monday to Friday)" if days == "weekdays" else "weekends (Saturday and Sunday)"
+    meta.update({"dow": days, "dow_words": words, "dow_days": len(kept), "onpeak": onpeak,
+                 "asks": meta["asks"].replace(f"over {meta['label']}", f"on {words}, over {meta['label']}", 1)})
+    return rows, meta
+
+
+def card(rows, meta, n):      # noqa: F811
+    out = _card_150(rows, meta, n)
+    if not meta.get("dow"):
+        return out
+    words, lab = meta["dow_words"], meta["label"]
+    if meta.get("window") and f" {meta['window']} each day," in out["subtitle"]:
+        out["subtitle"] = out["subtitle"].replace(f" {meta['window']} each day,", f" {meta['window']} on {words},", 1)
+    else:
+        out["subtitle"] = out["subtitle"].replace(f" over {lab}", f" on {words} over {lab}", 1)
+    if meta.get("onpeak"):
+        out["subtitle"] = out["subtitle"].replace(" day-ahead price at ", " on-peak day-ahead price at ", 1)
+    out["why"] += (f" Only {words} on Central prevailing time are read: {fmt(meta['dow_days'], 0)} days of {lab}; a holiday that falls on a "
+                   f"{'weekday is a weekday here' if meta['dow'] == 'weekdays' else 'weekday is not read'}." +
+                   (" On-peak is read as the question defines it, the days and the clock hours it names; the tables hold no definition of "
+                    "their own." if meta.get("onpeak") else ""))
+    return out

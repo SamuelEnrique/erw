@@ -1,0 +1,4 @@
+HB_NORTH 2025-10-01 2025-12-31 weekdays 7 22 ercot_dam count 990 mean 34.470313
+HB_NORTH 2025-10-01 2025-12-31 weekdays 7 22 ercot_rtm count 3960 mean 34.025369
+HB_NORTH 2025-10-01 2025-12-31 weekends 0 24 ercot_dam count 625 mean 30.35512
+HB_NORTH 2025-10-01 2025-12-31 weekends 0 24 ercot_rtm count 2500 mean 31.595004
