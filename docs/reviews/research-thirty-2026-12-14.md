@@ -507,6 +507,46 @@ Written and committed before any was asked (`warehouse/analysis/research/thirty_
 - **The one it must refuse that met no answer:** the interest rate banks charge on construction loans for solar farms.
 - **Nothing is mended in this count.** The four held but refused are mended first, then the four with no answer.
 
+### The tenth thirty asked again after its mends (08:18 UTC, 15 December)
+
+Asked once, no model, on the research branch (`wip/c910-research` at `989bb8504`, sessions 23082 to 23090, none landed; `docs/state/c910/thirty_j_research_after.txt`), and scored from the view read whole (3,000 characters an answer).
+
+| Of the 24 it need not refuse | First asking, the landing branch | After the mends, the research branch |
+|---|---:|---:|
+| Answered, the question asked | 12 | 19 |
+| Answered with another question's answer | 0 | 0 |
+| Refused by name | 8 | 5 |
+| Taken by no written answer | 4 | 0 |
+| Of the 6 it must refuse: refused by name | 5 | 6 |
+
+- **The seven newly as asked:** Henry Hub from 2023 to 2025 (USD 2.53 to 3.52 per MMBtu, up 0.99, 38.9%); ERCOT North's day-ahead price over June to August, 2025 against 2024 (USD 35.40 against 28.62); ERCOT's CO2 rate, 2025 against 2023 (314.6 against 336.7 kg per MWh; the card gives both figures and does not write the 22.0 apart); the gap between ERCOT's Houston and West hubs in 2025 (USD 34.47 against 33.74, 0.73 apart); CAISO's least wind curtailment of 2021 to 2025 (2021, 78,477 MWh); ERCOT South's lowest day-ahead hour of 2025 (USD -1.81, the hour beginning 5 January, 03:00 Central); the ten-year Treasury yield over 2025 (4.57% to 4.18%, down 39 basis points).
+- **Refused by name, five:** four rightly, as at first (SPP's wind waits of 2025, 3 in the file; CAISO's 2-hour and 4-hour battery in 2025, April held for 27 of 30 days; the CO2 rate in SPP's curtailment hours, SPP's curtailment being daily). The fifth is the 300 MW data center, CAISO against ERCOT: it now says the question does not say when the data center draws its power, and how to say it. Written with "flat", it is answered (ERCOT USD 85.2 million and 805,512 t of CO2, CAISO USD 89.7 million and 484,366 t). Whether a data center with no word for its draw should be read as flat is for your ruling: session 23040 chose not to.
+- **The one that met no answer now refused by name:** the interest rate banks charge on construction loans for solar farms (no rate a lender charges is held; the Treasury yields are).
+- **Not landed.** The landing gate is the full research list, which the harness stopped for low memory at 07:23 UTC; it is not started again unattended.
+
+## An eleventh thirty, written after the tenth's mends (08:23 UTC, 15 December)
+
+Written and committed before any was asked (`warehouse/analysis/research/thirty_k_c910.json` on `wip/c910-research`; `b975eb224`, 08:20 UTC). Six drafts at 0.65 or more word overlap with 1,780 earlier questions were replaced, and two near repeats under it (`docs/state/c910/thirty_k/`). Asked once, 08:21 to 08:23 UTC, no model, on the research branch (`b975eb224`, sessions to 23090, not landed; `docs/state/c910/thirty_k_research_first.txt`) and on main's engine (`origin/main` at `a525e5422`, rows C910-1 to C910-43; its research code is the landing branch's `15ffff131`, where it was asked; `docs/state/c910/thirty_k_main.txt`). Scored from the views read whole.
+
+| Of the 24 it need not refuse, at first asking | Main's engine | The research branch |
+|---|---:|---:|
+| Answered, the question asked | 10 | 11 |
+| Answered with both figures, the difference asked not written | 2 | 2 |
+| Answered in part, the rest refused by name | 1 | 1 |
+| Answered with another question's answer | 4 | 4 |
+| Refused by name, though held | 3 | 3 |
+| Taken by no written answer | 4 | 3 |
+| Of the 6 it must refuse: refused by name | 5 | 5 |
+
+- **As asked on the branch, eleven** (figures as the cards give them): ERCOT solar projects online in 2024 (25, a median 54.7 months from request to operation); Houston's highest real-time price of 2024 (USD 4,981.41, the interval beginning 8 May, 20:00 Central); ERCOT's battery queue (815 projects, 152.4 GW); West's day-ahead hours below zero in 2025 (341 of 8,760; the card leads with real-time, and the figure asked ends its sentence); the two-year Treasury yield over 2024 (4.33% to 4.25%, 8 basis points down; not on main); a 4-hour ERCOT battery in 2024 (USD 147,675 per MW, USD 84,978 from ancillary services); South's day-ahead against real-time in 2024 (USD 28.10 against 27.07); a 100 MW data center around the clock in ERCOT in 2025 (272,597 t at the average rate, 482,903 t at the marginal); a 150 MW load from 8 p.m. to 6 a.m. in ERCOT (USD 17.5 million over 3,650 hours, against 44.0 million all day); ERCOT's dirtiest hour of 2024 (from 19:00, 378.0 kg per MWh); North's real-time intervals above USD 1,000 in 2025 (12 of 35,040).
+- **Both figures, the difference asked not written, two:** the tons a flat 50 MW load avoids in CAISO against ERCOT in 2025 (80,728 and 134,252 t; the 53,524 asked is left to the reader); the US battery fleet's growth from the end of 2023 to the end of 2025 (16,601 and 43,683 MW; the 27,082 asked is left to the reader).
+- **In part:** SPP against ERCOT, the lower CO2 rate in 2024: ERCOT's 321.3 kg is given, and SPP is left out by name (an hourly rate in 8,183 of 8,784 hours, under the 95 percent the answer asks).
+- **Another question's answer, four (wrong):** CAISO's solar curtailment by hour of a typical day of 2024 (given the year and its largest month); CAISO's solar curtailed over March to May 2025 (given May alone, against May 2024); SP15's cheapest month of 2025 (given the year's hours below zero, highest and lowest hour, and mean; no month named); how much the large loads ERCOT approved to energize grew over a year (given the share drawn at their joint peak, 41.2% of 8,927 MW against 50.1%; the year-ago MW not given).
+- **Refused by name, though held, three:** batteries' connection waits, CAISO against ERCOT, and wind curtailment, SPP against CAISO (both "more than one grid"); Henry Hub over December to February against a year before (read as two months, not a span).
+- **No answer, three on the branch:** Houston's real-time price, 2025 against 2023 in percent; a 250 MW load "drawing the same power every hour" in SPP; which grid added more battery MW in 2025. Main adds the Treasury yield.
+- **To refuse:** five by name (MISO's Indiana hub by license; Dominion's tariff as PJM's; the startups' rounds as the trackers'; the advice; the network upgrades, refused as a forecast, from "will", where la06's reason, no table of upgrade costs, is the better one). Tax equity yields met no answer.
+- **Nothing is mended in this count.** The four wrong are mended first, then the three held but refused, the three with no answer, the two differences and the tax equity refusal.
+
 ## Decisions made without you, each undone by leaving its commit off
 
 - **A grid is kept in the flat-load answer at 95 percent of the period's hours, not 99.** The warehouse holds the hourly CO2 rate for 98.9 percent of 2025's hours in ERCOT and 98.4 in CAISO, so a rule of 99 would refuse every grid's tons for 2025. The card gives the hours counted and their share in its first sentence, names the months under 99 percent, and says the figures are of those hours only. Under it, the dollars and tons together for the last twelve months are refused today: ERCOT and CAISO hold both in 8,279 of 8,760 hours, 94.5 percent.
