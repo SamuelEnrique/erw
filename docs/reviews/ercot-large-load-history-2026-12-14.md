@@ -259,6 +259,14 @@ requests with no request date are left out. Shares only where five or more are c
   searched then). Today's search found nothing newer.
 - **SPP's High Impact Large Load process**: no request-level list found published; SPP's own figures are aggregates.
 - **Douglas County PUD (Washington), session 21036 (15 December):** robots read first (everything allowed, no agent named), then its sitemap index, its page sitemap, the integrated resource planning page and the service policies and rates page (5 requests, `runs/c900/probe_e/`). No page is named for large loads, a queue or data centres, and the two pages name no request and no megawatts; they link only the August 2026 rate schedules and service policies and a 2024 draft resource plan. The sitemap lists no terms page. No list of load requests, so no wait. Its rate schedules are a lead for the large-load rules research, which holds Chelan's (13 November) and not Douglas's; not read here.
+- **Chelan County PUD (Washington), session 21036 (15 December):** robots read first (only `/ScriptResource.axd` disallowed,
+  no agent named), then two pages a search named: its 2026 state legislative priorities page and the commission's "Large Load
+  Power Supply Framework" deck of 4 June 2025 (3 requests, `runs/c900/probe_f/`, bodies kept on the data machine). Neither lists
+  load requests. The priorities page gives one figure: "Our current average annual load is about 228 average megawatts, while
+  our interconnection queue includes requests totaling an additional 1,428 megawatts" (no date on the figure beyond the page's
+  2026 priorities). The deck defines a large load as generally more than 5 average megawatts a year and sets out the supply
+  options put to the board for Microsoft's contract. One statement, not a series, no request date: no wait comes from it, and
+  nothing goes to a table. No license verdict for Chelan PUD is on the record.
 
 ## PG&E (California): the data-center pipeline by stage, quarter by quarter (session 21018)
 
