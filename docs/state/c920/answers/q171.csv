@@ -1,0 +1,269 @@
+# Chain 920, q171: How many of the country's nuclear reactors are older than 50 years?
+# Built by docs/state/c920/answers/build_k.py, 2026-12-15T21:07:38Z
+# Careful: EIA-860M of 2026-10, operating generators whose technology is Nuclear; age = 2026 less the first operating year (50 years or more: first operating in 1976 or before). EIA counts each reactor's generator; a reactor's licence and upgrades are not in the table.
+# eia860m_operating_generators: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261214T170853Z-github (2026-12-14T17:08:53Z); that run's own header of the table follows
+# eia860m_operating_generators: Retrieved: 20261214T153241Z (UTC) by warehouse/connectors/eia860.py
+# eia860m_operating_generators: Source: eia:860m EIA-860M Monthly Update to the Annual Electric Generator Report, sheets Operating, Operating_PR (Inventory of Operating Generators as of October 2026; Inventory of Operating Generators as of October 2026 - Puerto Rico), https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx
+table,entity,variable,ts_utc,value,role,label
+eia860m_operating_generators,eia860:3806:1,operating_year,2026-10,1972.0,yr,Surry; VA
+eia860m_operating_generators,eia860:46:3,operating_year,2026-10,1977.0,yr,Browns Ferry; AL
+eia860m_operating_generators,eia860:6040:2,operating_year,2026-10,1987.0,yr,Beaver Valley; PA
+eia860m_operating_generators,eia860:6045:1,operating_year,2026-10,1976.0,yr,St Lucie; FL
+eia860m_operating_generators,eia860:6115:1,operating_year,2026-10,1990.0,yr,Seabrook; NH
+eia860m_operating_generators,eia860:204:1,operating_year,2026-10,1987.0,yr,Clinton Power Station; IL
+eia860m_operating_generators,eia860:6000:1,operating_year,2026-10,1975.0,yr,Donald C Cook; MI
+eia860m_operating_generators,eia860:6008:2,operating_year,2026-10,1986.0,yr,Palo Verde; AZ
+eia860m_operating_generators,eia860:6020:1,operating_year,2026-10,1987.0,yr,Perry; OH
+eia860m_operating_generators,eia860:8036:1,operating_year,2026-10,1974.0,yr,Cooper Nuclear Station; NE
+eia860m_operating_generators,eia860:869:3,operating_year,2026-10,1971.0,yr,Dresden Generating Station; IL
+eia860m_operating_generators,eia860:880:2,operating_year,2026-10,1972.0,yr,Quad Cities Generating Station; IL
+eia860m_operating_generators,eia860:869:2,operating_year,2026-10,1970.0,yr,Dresden Generating Station; IL
+eia860m_operating_generators,eia860:3265:2,operating_year,2026-10,1974.0,yr,Oconee; SC
+eia860m_operating_generators,eia860:6103:1,operating_year,2026-10,1983.0,yr,TalenEnergy Susquehanna; PA
+eia860m_operating_generators,eia860:6040:1,operating_year,2026-10,1976.0,yr,Beaver Valley; PA
+eia860m_operating_generators,eia860:6145:1,operating_year,2026-10,1990.0,yr,Comanche Peak; TX
+eia860m_operating_generators,eia860:6145:2,operating_year,2026-10,1993.0,yr,Comanche Peak; TX
+eia860m_operating_generators,eia860:6168:2,operating_year,2026-10,1980.0,yr,North Anna; VA
+eia860m_operating_generators,eia860:621:3,operating_year,2026-10,1972.0,yr,Turkey Point; FL
+eia860m_operating_generators,eia860:6251:1,operating_year,2026-10,1988.0,yr,South Texas Project; TX
+eia860m_operating_generators,eia860:7722:1,operating_year,2026-10,1996.0,yr,Watts Bar Nuclear Plant; TN
+eia860m_operating_generators,eia860:6011:2,operating_year,2026-10,1977.0,yr,Calvert Cliffs Nuclear Power Plant; MD
+eia860m_operating_generators,eia860:6023:1,operating_year,2026-10,1985.0,yr,Byron Generating Station; IL
+eia860m_operating_generators,eia860:6023:2,operating_year,2026-10,1987.0,yr,Byron Generating Station; IL
+eia860m_operating_generators,eia860:6045:2,operating_year,2026-10,1983.0,yr,St Lucie; FL
+eia860m_operating_generators,eia860:6105:1,operating_year,2026-10,1986.0,yr,Limerick; PA
+eia860m_operating_generators,eia860:210:1,operating_year,2026-10,1985.0,yr,Wolf Creek Generating Station; KS
+eia860m_operating_generators,eia860:2410:2,operating_year,2026-10,1981.0,yr,PSEG Salem Generating Station; NJ
+eia860m_operating_generators,eia860:566:2,operating_year,2026-10,1975.0,yr,Millstone; CT
+eia860m_operating_generators,eia860:6008:3,operating_year,2026-10,1988.0,yr,Palo Verde; AZ
+eia860m_operating_generators,eia860:6014:2,operating_year,2026-10,1975.0,yr,Brunswick Nuclear; NC
+eia860m_operating_generators,eia860:6099:1,operating_year,2026-10,1985.0,yr,Diablo Canyon; CA
+eia860m_operating_generators,eia860:2589:1,operating_year,2026-10,1969.0,yr,Nine Mile Point Nuclear Station; NY
+eia860m_operating_generators,eia860:3265:3,operating_year,2026-10,1974.0,yr,Oconee; SC
+eia860m_operating_generators,eia860:46:2,operating_year,2026-10,1975.0,yr,Browns Ferry; AL
+eia860m_operating_generators,eia860:6022:1,operating_year,2026-10,1988.0,yr,Braidwood Generation Station; IL
+eia860m_operating_generators,eia860:6038:1,operating_year,2026-10,1981.0,yr,McGuire; NC
+eia860m_operating_generators,eia860:6038:2,operating_year,2026-10,1984.0,yr,McGuire; NC
+eia860m_operating_generators,eia860:6051:2,operating_year,2026-10,1979.0,yr,Edwin I Hatch; GA
+eia860m_operating_generators,eia860:6072:1,operating_year,2026-10,1985.0,yr,Grand Gulf; MS
+eia860m_operating_generators,eia860:6103:2,operating_year,2026-10,1985.0,yr,TalenEnergy Susquehanna; PA
+eia860m_operating_generators,eia860:6251:2,operating_year,2026-10,1989.0,yr,South Texas Project; TX
+eia860m_operating_generators,eia860:1729:2,operating_year,2026-10,1988.0,yr,Fermi; MI
+eia860m_operating_generators,eia860:4270:3,operating_year,2026-10,1985.0,yr,Waterford 3; LA
+eia860m_operating_generators,eia860:6011:1,operating_year,2026-10,1975.0,yr,Calvert Cliffs Nuclear Power Plant; MD
+eia860m_operating_generators,eia860:6036:2,operating_year,2026-10,1986.0,yr,Catawba; SC
+eia860m_operating_generators,eia860:1925:2,operating_year,2026-10,1974.0,yr,Prairie Island; MN
+eia860m_operating_generators,eia860:2410:1,operating_year,2026-10,1977.0,yr,PSEG Salem Generating Station; NJ
+eia860m_operating_generators,eia860:4046:2,operating_year,2026-10,1972.0,yr,Point Beach Nuclear Plant; WI
+eia860m_operating_generators,eia860:6099:2,operating_year,2026-10,1986.0,yr,Diablo Canyon; CA
+eia860m_operating_generators,eia860:880:1,operating_year,2026-10,1972.0,yr,Quad Cities Generating Station; IL
+eia860m_operating_generators,eia860:1922:1,operating_year,2026-10,1971.0,yr,Monticello Nuclear Facility; MN
+eia860m_operating_generators,eia860:2589:2,operating_year,2026-10,1987.0,yr,Nine Mile Point Nuclear Station; NY
+eia860m_operating_generators,eia860:3251:2,operating_year,2026-10,1971.0,yr,H B Robinson; SC
+eia860m_operating_generators,eia860:3806:2,operating_year,2026-10,1973.0,yr,Surry; VA
+eia860m_operating_generators,eia860:4046:1,operating_year,2026-10,1970.0,yr,Point Beach Nuclear Plant; WI
+eia860m_operating_generators,eia860:6015:1,operating_year,2026-10,1987.0,yr,Harris (NC); NC
+eia860m_operating_generators,eia860:6026:2,operating_year,2026-10,1984.0,yr,LaSalle Generating Station; IL
+eia860m_operating_generators,eia860:6122:1,operating_year,2026-10,1970.0,yr,R E Ginna Nuclear Power Plant; NY
+eia860m_operating_generators,eia860:649:1,operating_year,2026-10,1987.0,yr,Vogtle; GA
+eia860m_operating_generators,eia860:649:4,operating_year,2026-10,2024.0,yr,Vogtle; GA
+eia860m_operating_generators,eia860:8055:1,operating_year,2026-10,1974.0,yr,Arkansas Nuclear One; AR
+eia860m_operating_generators,eia860:1715:1,operating_year,2026-10,1972.0,yr,Palisades; MI
+eia860m_operating_generators,eia860:6000:2,operating_year,2026-10,1978.0,yr,Donald C Cook; MI
+eia860m_operating_generators,eia860:6026:1,operating_year,2026-10,1984.0,yr,LaSalle Generating Station; IL
+eia860m_operating_generators,eia860:6051:1,operating_year,2026-10,1975.0,yr,Edwin I Hatch; GA
+eia860m_operating_generators,eia860:6105:2,operating_year,2026-10,1990.0,yr,Limerick; PA
+eia860m_operating_generators,eia860:6118:1,operating_year,2026-10,1986.0,yr,PSEG Hope Creek Generating Station; NJ
+eia860m_operating_generators,eia860:6153:1,operating_year,2026-10,1984.0,yr,Callaway; MO
+eia860m_operating_generators,eia860:6462:1,operating_year,2026-10,1986.0,yr,River Bend; LA
+eia860m_operating_generators,eia860:649:2,operating_year,2026-10,1989.0,yr,Vogtle; GA
+eia860m_operating_generators,eia860:649:3,operating_year,2026-10,2023.0,yr,Vogtle; GA
+eia860m_operating_generators,eia860:3166:2,operating_year,2026-10,1974.0,yr,Peach Bottom; PA
+eia860m_operating_generators,eia860:3166:3,operating_year,2026-10,1974.0,yr,Peach Bottom; PA
+eia860m_operating_generators,eia860:6168:1,operating_year,2026-10,1978.0,yr,North Anna; VA
+eia860m_operating_generators,eia860:621:4,operating_year,2026-10,1973.0,yr,Turkey Point; FL
+eia860m_operating_generators,eia860:8011:1,operating_year,2026-10,1974.0,yr,Crane Clean Energy Center; PA
+eia860m_operating_generators,eia860:371:2,operating_year,2026-10,1984.0,yr,Columbia Generating Station; WA
+eia860m_operating_generators,eia860:46:1,operating_year,2026-10,1974.0,yr,Browns Ferry; AL
+eia860m_operating_generators,eia860:6008:1,operating_year,2026-10,1986.0,yr,Palo Verde; AZ
+eia860m_operating_generators,eia860:6022:2,operating_year,2026-10,1988.0,yr,Braidwood Generation Station; IL
+eia860m_operating_generators,eia860:6110:1,operating_year,2026-10,1976.0,yr,James A Fitzpatrick; NY
+eia860m_operating_generators,eia860:6127:1,operating_year,2026-10,1984.0,yr,V C Summer; SC
+eia860m_operating_generators,eia860:1925:1,operating_year,2026-10,1974.0,yr,Prairie Island; MN
+eia860m_operating_generators,eia860:3265:1,operating_year,2026-10,1973.0,yr,Oconee; SC
+eia860m_operating_generators,eia860:566:3,operating_year,2026-10,1986.0,yr,Millstone; CT
+eia860m_operating_generators,eia860:6001:2,operating_year,2026-10,1981.0,yr,Joseph M Farley; AL
+eia860m_operating_generators,eia860:6014:1,operating_year,2026-10,1977.0,yr,Brunswick Nuclear; NC
+eia860m_operating_generators,eia860:6149:1,operating_year,2026-10,1977.0,yr,Davis Besse; OH
+eia860m_operating_generators,eia860:6152:1,operating_year,2026-10,1981.0,yr,Sequoyah; TN
+eia860m_operating_generators,eia860:6001:1,operating_year,2026-10,1977.0,yr,Joseph M Farley; AL
+eia860m_operating_generators,eia860:6036:1,operating_year,2026-10,1985.0,yr,Catawba; SC
+eia860m_operating_generators,eia860:6152:2,operating_year,2026-10,1982.0,yr,Sequoyah; TN
+eia860m_operating_generators,eia860:7722:2,operating_year,2026-10,2016.0,yr,Watts Bar Nuclear Plant; TN
+eia860m_operating_generators,eia860:8055:2,operating_year,2026-10,1980.0,yr,Arkansas Nuclear One; AR
+eia860m_operating_generators,eia860:3806:1,operating_year,2026-10,1972.0,old,Surry; VA
+eia860m_operating_generators,eia860:6045:1,operating_year,2026-10,1976.0,old,St Lucie; FL
+eia860m_operating_generators,eia860:6000:1,operating_year,2026-10,1975.0,old,Donald C Cook; MI
+eia860m_operating_generators,eia860:8036:1,operating_year,2026-10,1974.0,old,Cooper Nuclear Station; NE
+eia860m_operating_generators,eia860:869:3,operating_year,2026-10,1971.0,old,Dresden Generating Station; IL
+eia860m_operating_generators,eia860:880:2,operating_year,2026-10,1972.0,old,Quad Cities Generating Station; IL
+eia860m_operating_generators,eia860:869:2,operating_year,2026-10,1970.0,old,Dresden Generating Station; IL
+eia860m_operating_generators,eia860:3265:2,operating_year,2026-10,1974.0,old,Oconee; SC
+eia860m_operating_generators,eia860:6040:1,operating_year,2026-10,1976.0,old,Beaver Valley; PA
+eia860m_operating_generators,eia860:621:3,operating_year,2026-10,1972.0,old,Turkey Point; FL
+eia860m_operating_generators,eia860:566:2,operating_year,2026-10,1975.0,old,Millstone; CT
+eia860m_operating_generators,eia860:6014:2,operating_year,2026-10,1975.0,old,Brunswick Nuclear; NC
+eia860m_operating_generators,eia860:2589:1,operating_year,2026-10,1969.0,old,Nine Mile Point Nuclear Station; NY
+eia860m_operating_generators,eia860:3265:3,operating_year,2026-10,1974.0,old,Oconee; SC
+eia860m_operating_generators,eia860:46:2,operating_year,2026-10,1975.0,old,Browns Ferry; AL
+eia860m_operating_generators,eia860:6011:1,operating_year,2026-10,1975.0,old,Calvert Cliffs Nuclear Power Plant; MD
+eia860m_operating_generators,eia860:1925:2,operating_year,2026-10,1974.0,old,Prairie Island; MN
+eia860m_operating_generators,eia860:4046:2,operating_year,2026-10,1972.0,old,Point Beach Nuclear Plant; WI
+eia860m_operating_generators,eia860:880:1,operating_year,2026-10,1972.0,old,Quad Cities Generating Station; IL
+eia860m_operating_generators,eia860:1922:1,operating_year,2026-10,1971.0,old,Monticello Nuclear Facility; MN
+eia860m_operating_generators,eia860:3251:2,operating_year,2026-10,1971.0,old,H B Robinson; SC
+eia860m_operating_generators,eia860:3806:2,operating_year,2026-10,1973.0,old,Surry; VA
+eia860m_operating_generators,eia860:4046:1,operating_year,2026-10,1970.0,old,Point Beach Nuclear Plant; WI
+eia860m_operating_generators,eia860:6122:1,operating_year,2026-10,1970.0,old,R E Ginna Nuclear Power Plant; NY
+eia860m_operating_generators,eia860:8055:1,operating_year,2026-10,1974.0,old,Arkansas Nuclear One; AR
+eia860m_operating_generators,eia860:1715:1,operating_year,2026-10,1972.0,old,Palisades; MI
+eia860m_operating_generators,eia860:6051:1,operating_year,2026-10,1975.0,old,Edwin I Hatch; GA
+eia860m_operating_generators,eia860:3166:2,operating_year,2026-10,1974.0,old,Peach Bottom; PA
+eia860m_operating_generators,eia860:3166:3,operating_year,2026-10,1974.0,old,Peach Bottom; PA
+eia860m_operating_generators,eia860:621:4,operating_year,2026-10,1973.0,old,Turkey Point; FL
+eia860m_operating_generators,eia860:8011:1,operating_year,2026-10,1974.0,old,Crane Clean Energy Center; PA
+eia860m_operating_generators,eia860:46:1,operating_year,2026-10,1974.0,old,Browns Ferry; AL
+eia860m_operating_generators,eia860:6110:1,operating_year,2026-10,1976.0,old,James A Fitzpatrick; NY
+eia860m_operating_generators,eia860:1925:1,operating_year,2026-10,1974.0,old,Prairie Island; MN
+eia860m_operating_generators,eia860:3265:1,operating_year,2026-10,1973.0,old,Oconee; SC
+eia860m_operating_generators,eia860:3806:1,nameplate_mw,2026-10,847.5,mw,Surry; VA
+eia860m_operating_generators,eia860:46:3,nameplate_mw,2026-10,1292.0,mw,Browns Ferry; AL
+eia860m_operating_generators,eia860:6040:2,nameplate_mw,2026-10,923.4,mw,Beaver Valley; PA
+eia860m_operating_generators,eia860:6045:1,nameplate_mw,2026-10,1080.0,mw,St Lucie; FL
+eia860m_operating_generators,eia860:6115:1,nameplate_mw,2026-10,1242.0,mw,Seabrook; NH
+eia860m_operating_generators,eia860:204:1,nameplate_mw,2026-10,1138.3,mw,Clinton Power Station; IL
+eia860m_operating_generators,eia860:6000:1,nameplate_mw,2026-10,1152.0,mw,Donald C Cook; MI
+eia860m_operating_generators,eia860:6008:2,nameplate_mw,2026-10,1403.2,mw,Palo Verde; AZ
+eia860m_operating_generators,eia860:6020:1,nameplate_mw,2026-10,1311.6,mw,Perry; OH
+eia860m_operating_generators,eia860:8036:1,nameplate_mw,2026-10,801.0,mw,Cooper Nuclear Station; NE
+eia860m_operating_generators,eia860:869:3,nameplate_mw,2026-10,1009.3,mw,Dresden Generating Station; IL
+eia860m_operating_generators,eia860:880:2,nameplate_mw,2026-10,1009.3,mw,Quad Cities Generating Station; IL
+eia860m_operating_generators,eia860:869:2,nameplate_mw,2026-10,1009.3,mw,Dresden Generating Station; IL
+eia860m_operating_generators,eia860:3265:2,nameplate_mw,2026-10,886.7,mw,Oconee; SC
+eia860m_operating_generators,eia860:6103:1,nameplate_mw,2026-10,1266.0,mw,TalenEnergy Susquehanna; PA
+eia860m_operating_generators,eia860:6040:1,nameplate_mw,2026-10,923.4,mw,Beaver Valley; PA
+eia860m_operating_generators,eia860:6145:1,nameplate_mw,2026-10,1215.0,mw,Comanche Peak; TX
+eia860m_operating_generators,eia860:6145:2,nameplate_mw,2026-10,1215.0,mw,Comanche Peak; TX
+eia860m_operating_generators,eia860:6168:2,nameplate_mw,2026-10,979.7,mw,North Anna; VA
+eia860m_operating_generators,eia860:621:3,nameplate_mw,2026-10,877.2,mw,Turkey Point; FL
+eia860m_operating_generators,eia860:6251:1,nameplate_mw,2026-10,1354.3,mw,South Texas Project; TX
+eia860m_operating_generators,eia860:7722:1,nameplate_mw,2026-10,1269.9,mw,Watts Bar Nuclear Plant; TN
+eia860m_operating_generators,eia860:6011:2,nameplate_mw,2026-10,932.4,mw,Calvert Cliffs Nuclear Power Plant; MD
+eia860m_operating_generators,eia860:6023:1,nameplate_mw,2026-10,1224.9,mw,Byron Generating Station; IL
+eia860m_operating_generators,eia860:6023:2,nameplate_mw,2026-10,1224.9,mw,Byron Generating Station; IL
+eia860m_operating_generators,eia860:6045:2,nameplate_mw,2026-10,1080.0,mw,St Lucie; FL
+eia860m_operating_generators,eia860:6105:1,nameplate_mw,2026-10,1138.5,mw,Limerick; PA
+eia860m_operating_generators,eia860:210:1,nameplate_mw,2026-10,1296.3,mw,Wolf Creek Generating Station; KS
+eia860m_operating_generators,eia860:2410:2,nameplate_mw,2026-10,1170.0,mw,PSEG Salem Generating Station; NJ
+eia860m_operating_generators,eia860:566:2,nameplate_mw,2026-10,909.9,mw,Millstone; CT
+eia860m_operating_generators,eia860:6008:3,nameplate_mw,2026-10,1403.2,mw,Palo Verde; AZ
+eia860m_operating_generators,eia860:6014:2,nameplate_mw,2026-10,1001.6,mw,Brunswick Nuclear; NC
+eia860m_operating_generators,eia860:6099:1,nameplate_mw,2026-10,1159.0,mw,Diablo Canyon; CA
+eia860m_operating_generators,eia860:2589:1,nameplate_mw,2026-10,641.8,mw,Nine Mile Point Nuclear Station; NY
+eia860m_operating_generators,eia860:3265:3,nameplate_mw,2026-10,893.3,mw,Oconee; SC
+eia860m_operating_generators,eia860:46:2,nameplate_mw,2026-10,1281.0,mw,Browns Ferry; AL
+eia860m_operating_generators,eia860:6022:1,nameplate_mw,2026-10,1224.9,mw,Braidwood Generation Station; IL
+eia860m_operating_generators,eia860:6038:1,nameplate_mw,2026-10,1220.3,mw,McGuire; NC
+eia860m_operating_generators,eia860:6038:2,nameplate_mw,2026-10,1220.3,mw,McGuire; NC
+eia860m_operating_generators,eia860:6051:2,nameplate_mw,2026-10,924.0,mw,Edwin I Hatch; GA
+eia860m_operating_generators,eia860:6072:1,nameplate_mw,2026-10,1440.0,mw,Grand Gulf; MS
+eia860m_operating_generators,eia860:6103:2,nameplate_mw,2026-10,1266.0,mw,TalenEnergy Susquehanna; PA
+eia860m_operating_generators,eia860:6251:2,nameplate_mw,2026-10,1354.3,mw,South Texas Project; TX
+eia860m_operating_generators,eia860:1729:2,nameplate_mw,2026-10,1217.0,mw,Fermi; MI
+eia860m_operating_generators,eia860:4270:3,nameplate_mw,2026-10,1199.8,mw,Waterford 3; LA
+eia860m_operating_generators,eia860:6011:1,nameplate_mw,2026-10,918.0,mw,Calvert Cliffs Nuclear Power Plant; MD
+eia860m_operating_generators,eia860:6036:2,nameplate_mw,2026-10,1205.1,mw,Catawba; SC
+eia860m_operating_generators,eia860:1925:2,nameplate_mw,2026-10,593.1,mw,Prairie Island; MN
+eia860m_operating_generators,eia860:2410:1,nameplate_mw,2026-10,1170.0,mw,PSEG Salem Generating Station; NJ
+eia860m_operating_generators,eia860:4046:2,nameplate_mw,2026-10,643.0,mw,Point Beach Nuclear Plant; WI
+eia860m_operating_generators,eia860:6099:2,nameplate_mw,2026-10,1164.0,mw,Diablo Canyon; CA
+eia860m_operating_generators,eia860:880:1,nameplate_mw,2026-10,1009.3,mw,Quad Cities Generating Station; IL
+eia860m_operating_generators,eia860:1922:1,nameplate_mw,2026-10,685.0,mw,Monticello Nuclear Facility; MN
+eia860m_operating_generators,eia860:2589:2,nameplate_mw,2026-10,1259.3,mw,Nine Mile Point Nuclear Station; NY
+eia860m_operating_generators,eia860:3251:2,nameplate_mw,2026-10,768.6,mw,H B Robinson; SC
+eia860m_operating_generators,eia860:3806:2,nameplate_mw,2026-10,847.5,mw,Surry; VA
+eia860m_operating_generators,eia860:4046:1,nameplate_mw,2026-10,643.0,mw,Point Beach Nuclear Plant; WI
+eia860m_operating_generators,eia860:6015:1,nameplate_mw,2026-10,950.9,mw,Harris (NC); NC
+eia860m_operating_generators,eia860:6026:2,nameplate_mw,2026-10,1170.0,mw,LaSalle Generating Station; IL
+eia860m_operating_generators,eia860:6122:1,nameplate_mw,2026-10,614.0,mw,R E Ginna Nuclear Power Plant; NY
+eia860m_operating_generators,eia860:649:1,nameplate_mw,2026-10,1215.0,mw,Vogtle; GA
+eia860m_operating_generators,eia860:649:4,nameplate_mw,2026-10,1114.0,mw,Vogtle; GA
+eia860m_operating_generators,eia860:8055:1,nameplate_mw,2026-10,902.5,mw,Arkansas Nuclear One; AR
+eia860m_operating_generators,eia860:1715:1,nameplate_mw,2026-10,811.8,mw,Palisades; MI
+eia860m_operating_generators,eia860:6000:2,nameplate_mw,2026-10,1133.3,mw,Donald C Cook; MI
+eia860m_operating_generators,eia860:6026:1,nameplate_mw,2026-10,1170.0,mw,LaSalle Generating Station; IL
+eia860m_operating_generators,eia860:6051:1,nameplate_mw,2026-10,924.0,mw,Edwin I Hatch; GA
+eia860m_operating_generators,eia860:6105:2,nameplate_mw,2026-10,1138.5,mw,Limerick; PA
+eia860m_operating_generators,eia860:6118:1,nameplate_mw,2026-10,1290.7,mw,PSEG Hope Creek Generating Station; NJ
+eia860m_operating_generators,eia860:6153:1,nameplate_mw,2026-10,1235.8,mw,Callaway; MO
+eia860m_operating_generators,eia860:6462:1,nameplate_mw,2026-10,1035.9,mw,River Bend; LA
+eia860m_operating_generators,eia860:649:2,nameplate_mw,2026-10,1215.0,mw,Vogtle; GA
+eia860m_operating_generators,eia860:649:3,nameplate_mw,2026-10,1114.0,mw,Vogtle; GA
+eia860m_operating_generators,eia860:3166:2,nameplate_mw,2026-10,1499.4,mw,Peach Bottom; PA
+eia860m_operating_generators,eia860:3166:3,nameplate_mw,2026-10,1377.0,mw,Peach Bottom; PA
+eia860m_operating_generators,eia860:6168:1,nameplate_mw,2026-10,979.7,mw,North Anna; VA
+eia860m_operating_generators,eia860:621:4,nameplate_mw,2026-10,877.2,mw,Turkey Point; FL
+eia860m_operating_generators,eia860:8011:1,nameplate_mw,2026-10,980.8,mw,Crane Clean Energy Center; PA
+eia860m_operating_generators,eia860:371:2,nameplate_mw,2026-10,1200.0,mw,Columbia Generating Station; WA
+eia860m_operating_generators,eia860:46:1,nameplate_mw,2026-10,1281.0,mw,Browns Ferry; AL
+eia860m_operating_generators,eia860:6008:1,nameplate_mw,2026-10,1403.2,mw,Palo Verde; AZ
+eia860m_operating_generators,eia860:6022:2,nameplate_mw,2026-10,1224.9,mw,Braidwood Generation Station; IL
+eia860m_operating_generators,eia860:6110:1,nameplate_mw,2026-10,883.3,mw,James A Fitzpatrick; NY
+eia860m_operating_generators,eia860:6127:1,nameplate_mw,2026-10,1029.6,mw,V C Summer; SC
+eia860m_operating_generators,eia860:1925:1,nameplate_mw,2026-10,593.1,mw,Prairie Island; MN
+eia860m_operating_generators,eia860:3265:1,nameplate_mw,2026-10,886.7,mw,Oconee; SC
+eia860m_operating_generators,eia860:566:3,nameplate_mw,2026-10,1350.0,mw,Millstone; CT
+eia860m_operating_generators,eia860:6001:2,nameplate_mw,2026-10,888.2,mw,Joseph M Farley; AL
+eia860m_operating_generators,eia860:6014:1,nameplate_mw,2026-10,1001.6,mw,Brunswick Nuclear; NC
+eia860m_operating_generators,eia860:6149:1,nameplate_mw,2026-10,925.2,mw,Davis Besse; OH
+eia860m_operating_generators,eia860:6152:1,nameplate_mw,2026-10,1220.5,mw,Sequoyah; TN
+eia860m_operating_generators,eia860:6001:1,nameplate_mw,2026-10,888.2,mw,Joseph M Farley; AL
+eia860m_operating_generators,eia860:6036:1,nameplate_mw,2026-10,1205.1,mw,Catawba; SC
+eia860m_operating_generators,eia860:6152:2,nameplate_mw,2026-10,1220.5,mw,Sequoyah; TN
+eia860m_operating_generators,eia860:7722:2,nameplate_mw,2026-10,1269.9,mw,Watts Bar Nuclear Plant; TN
+eia860m_operating_generators,eia860:8055:2,nameplate_mw,2026-10,942.5,mw,Arkansas Nuclear One; AR
+eia860m_operating_generators,eia860:3806:1,nameplate_mw,2026-10,847.5,mw_old,Surry; VA
+eia860m_operating_generators,eia860:6045:1,nameplate_mw,2026-10,1080.0,mw_old,St Lucie; FL
+eia860m_operating_generators,eia860:6000:1,nameplate_mw,2026-10,1152.0,mw_old,Donald C Cook; MI
+eia860m_operating_generators,eia860:8036:1,nameplate_mw,2026-10,801.0,mw_old,Cooper Nuclear Station; NE
+eia860m_operating_generators,eia860:869:3,nameplate_mw,2026-10,1009.3,mw_old,Dresden Generating Station; IL
+eia860m_operating_generators,eia860:880:2,nameplate_mw,2026-10,1009.3,mw_old,Quad Cities Generating Station; IL
+eia860m_operating_generators,eia860:869:2,nameplate_mw,2026-10,1009.3,mw_old,Dresden Generating Station; IL
+eia860m_operating_generators,eia860:3265:2,nameplate_mw,2026-10,886.7,mw_old,Oconee; SC
+eia860m_operating_generators,eia860:6040:1,nameplate_mw,2026-10,923.4,mw_old,Beaver Valley; PA
+eia860m_operating_generators,eia860:621:3,nameplate_mw,2026-10,877.2,mw_old,Turkey Point; FL
+eia860m_operating_generators,eia860:566:2,nameplate_mw,2026-10,909.9,mw_old,Millstone; CT
+eia860m_operating_generators,eia860:6014:2,nameplate_mw,2026-10,1001.6,mw_old,Brunswick Nuclear; NC
+eia860m_operating_generators,eia860:2589:1,nameplate_mw,2026-10,641.8,mw_old,Nine Mile Point Nuclear Station; NY
+eia860m_operating_generators,eia860:3265:3,nameplate_mw,2026-10,893.3,mw_old,Oconee; SC
+eia860m_operating_generators,eia860:46:2,nameplate_mw,2026-10,1281.0,mw_old,Browns Ferry; AL
+eia860m_operating_generators,eia860:6011:1,nameplate_mw,2026-10,918.0,mw_old,Calvert Cliffs Nuclear Power Plant; MD
+eia860m_operating_generators,eia860:1925:2,nameplate_mw,2026-10,593.1,mw_old,Prairie Island; MN
+eia860m_operating_generators,eia860:4046:2,nameplate_mw,2026-10,643.0,mw_old,Point Beach Nuclear Plant; WI
+eia860m_operating_generators,eia860:880:1,nameplate_mw,2026-10,1009.3,mw_old,Quad Cities Generating Station; IL
+eia860m_operating_generators,eia860:1922:1,nameplate_mw,2026-10,685.0,mw_old,Monticello Nuclear Facility; MN
+eia860m_operating_generators,eia860:3251:2,nameplate_mw,2026-10,768.6,mw_old,H B Robinson; SC
+eia860m_operating_generators,eia860:3806:2,nameplate_mw,2026-10,847.5,mw_old,Surry; VA
+eia860m_operating_generators,eia860:4046:1,nameplate_mw,2026-10,643.0,mw_old,Point Beach Nuclear Plant; WI
+eia860m_operating_generators,eia860:6122:1,nameplate_mw,2026-10,614.0,mw_old,R E Ginna Nuclear Power Plant; NY
+eia860m_operating_generators,eia860:8055:1,nameplate_mw,2026-10,902.5,mw_old,Arkansas Nuclear One; AR
+eia860m_operating_generators,eia860:1715:1,nameplate_mw,2026-10,811.8,mw_old,Palisades; MI
+eia860m_operating_generators,eia860:6051:1,nameplate_mw,2026-10,924.0,mw_old,Edwin I Hatch; GA
+eia860m_operating_generators,eia860:3166:2,nameplate_mw,2026-10,1499.4,mw_old,Peach Bottom; PA
+eia860m_operating_generators,eia860:3166:3,nameplate_mw,2026-10,1377.0,mw_old,Peach Bottom; PA
+eia860m_operating_generators,eia860:621:4,nameplate_mw,2026-10,877.2,mw_old,Turkey Point; FL
+eia860m_operating_generators,eia860:8011:1,nameplate_mw,2026-10,980.8,mw_old,Crane Clean Energy Center; PA
+eia860m_operating_generators,eia860:46:1,nameplate_mw,2026-10,1281.0,mw_old,Browns Ferry; AL
+eia860m_operating_generators,eia860:6110:1,nameplate_mw,2026-10,883.3,mw_old,James A Fitzpatrick; NY
+eia860m_operating_generators,eia860:1925:1,nameplate_mw,2026-10,593.1,mw_old,Prairie Island; MN
+eia860m_operating_generators,eia860:3265:1,nameplate_mw,2026-10,886.7,mw_old,Oconee; SC

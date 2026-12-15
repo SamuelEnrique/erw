@@ -1,0 +1,82 @@
+# Chain 920, q172: What share of the country's power plant capacity is more than 50 years old?
+# Built by docs/state/c920/answers/build_k.py, 2026-12-15T21:07:38Z
+# Careful: EIA-860M of 2026-10, operating generators, nameplate MW, by technology; old = first operating in 1976 or before. A unit rebuilt in place keeps its first year unless EIA records a new unit.
+# eia860m_operating_generators: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261214T170853Z-github (2026-12-14T17:08:53Z); that run's own header of the table follows
+# eia860m_operating_generators: Retrieved: 20261214T153241Z (UTC) by warehouse/connectors/eia860.py
+# eia860m_operating_generators: Source: eia:860m EIA-860M Monthly Update to the Annual Electric Generator Report, sheets Operating, Operating_PR (Inventory of Operating Generators as of October 2026; Inventory of Operating Generators as of October 2026 - Puerto Rico), https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx
+table,entity,variable,ts_utc,value,role,label
+eia860m_operating_generators,eia860m:Natural Gas Fired Combined Cycle,nameplate_mw summed over its 1951 generators,2026-10,330169.3,all,Natural Gas Fired Combined Cycle
+eia860m_operating_generators,eia860m:Natural Gas Fired Combined Cycle,nameplate_mw summed over its 81 generators first operating in 1976 or before,2026-10,8442.0,old,Natural Gas Fired Combined Cycle
+eia860m_operating_generators,eia860m:Natural Gas Fired Combined Cycle,nameplate_mw summed over its 81 generators first operating in 1976 or before,2026-10,8442.0,old_Natural Gas Fired Combined Cycle,Natural Gas Fired Combined Cycle
+eia860m_operating_generators,eia860m:Natural Gas Fired Combined Cycle,nameplate_mw summed over its 1951 generators,2026-10,330169.3,all_Natural Gas Fired Combined Cycle,Natural Gas Fired Combined Cycle
+eia860m_operating_generators,eia860m:Conventional Steam Coal,nameplate_mw summed over its 447 generators,2026-10,181826.5,all,Conventional Steam Coal
+eia860m_operating_generators,eia860m:Conventional Steam Coal,nameplate_mw summed over its 208 generators first operating in 1976 or before,2026-10,71342.0,old,Conventional Steam Coal
+eia860m_operating_generators,eia860m:Conventional Steam Coal,nameplate_mw summed over its 208 generators first operating in 1976 or before,2026-10,71342.0,old_Conventional Steam Coal,Conventional Steam Coal
+eia860m_operating_generators,eia860m:Conventional Steam Coal,nameplate_mw summed over its 447 generators,2026-10,181826.5,all_Conventional Steam Coal,Conventional Steam Coal
+eia860m_operating_generators,eia860m:Solar Photovoltaic,nameplate_mw summed over its 8424 generators,2026-10,173669.7,all,Solar Photovoltaic
+eia860m_operating_generators,eia860m:Onshore Wind Turbine,nameplate_mw summed over its 1582 generators,2026-10,166461.3,all,Onshore Wind Turbine
+eia860m_operating_generators,eia860m:Natural Gas Fired Combustion Turbine,nameplate_mw summed over its 2262 generators,2026-10,161833.90000000002,all,Natural Gas Fired Combustion Turbine
+eia860m_operating_generators,eia860m:Natural Gas Fired Combustion Turbine,nameplate_mw summed over its 272 generators first operating in 1976 or before,2026-10,10135.6,old,Natural Gas Fired Combustion Turbine
+eia860m_operating_generators,eia860m:Natural Gas Fired Combustion Turbine,nameplate_mw summed over its 272 generators first operating in 1976 or before,2026-10,10135.6,old_Natural Gas Fired Combustion Turbine,Natural Gas Fired Combustion Turbine
+eia860m_operating_generators,eia860m:Natural Gas Fired Combustion Turbine,nameplate_mw summed over its 2262 generators,2026-10,161833.90000000002,all_Natural Gas Fired Combustion Turbine,Natural Gas Fired Combustion Turbine
+eia860m_operating_generators,eia860m:Nuclear,nameplate_mw summed over its 96 generators,2026-10,103698.4,all,Nuclear
+eia860m_operating_generators,eia860m:Nuclear,nameplate_mw summed over its 35 generators first operating in 1976 or before,2026-10,32061.6,old,Nuclear
+eia860m_operating_generators,eia860m:Nuclear,nameplate_mw summed over its 35 generators first operating in 1976 or before,2026-10,32061.6,old_Nuclear,Nuclear
+eia860m_operating_generators,eia860m:Nuclear,nameplate_mw summed over its 96 generators,2026-10,103698.4,all_Nuclear,Nuclear
+eia860m_operating_generators,eia860m:Natural Gas Steam Turbine,nameplate_mw summed over its 549 generators,2026-10,83397.0,all,Natural Gas Steam Turbine
+eia860m_operating_generators,eia860m:Natural Gas Steam Turbine,nameplate_mw summed over its 377 generators first operating in 1976 or before,2026-10,68238.8,old,Natural Gas Steam Turbine
+eia860m_operating_generators,eia860m:Natural Gas Steam Turbine,nameplate_mw summed over its 377 generators first operating in 1976 or before,2026-10,68238.8,old_Natural Gas Steam Turbine,Natural Gas Steam Turbine
+eia860m_operating_generators,eia860m:Natural Gas Steam Turbine,nameplate_mw summed over its 549 generators,2026-10,83397.0,all_Natural Gas Steam Turbine,Natural Gas Steam Turbine
+eia860m_operating_generators,eia860m:Conventional Hydroelectric,nameplate_mw summed over its 4001 generators,2026-10,80158.4,all,Conventional Hydroelectric
+eia860m_operating_generators,eia860m:Conventional Hydroelectric,nameplate_mw summed over its 2753 generators first operating in 1976 or before,2026-10,63924.0,old,Conventional Hydroelectric
+eia860m_operating_generators,eia860m:Conventional Hydroelectric,nameplate_mw summed over its 2753 generators first operating in 1976 or before,2026-10,63924.0,old_Conventional Hydroelectric,Conventional Hydroelectric
+eia860m_operating_generators,eia860m:Conventional Hydroelectric,nameplate_mw summed over its 4001 generators,2026-10,80158.4,all_Conventional Hydroelectric,Conventional Hydroelectric
+eia860m_operating_generators,eia860m:Batteries,nameplate_mw summed over its 1168 generators,2026-10,56772.2,all,Batteries
+eia860m_operating_generators,eia860m:Petroleum Liquids,nameplate_mw summed over its 3959 generators,2026-10,34576.2,all,Petroleum Liquids
+eia860m_operating_generators,eia860m:Petroleum Liquids,nameplate_mw summed over its 1030 generators first operating in 1976 or before,2026-10,19750.0,old,Petroleum Liquids
+eia860m_operating_generators,eia860m:Petroleum Liquids,nameplate_mw summed over its 1030 generators first operating in 1976 or before,2026-10,19750.0,old_Petroleum Liquids,Petroleum Liquids
+eia860m_operating_generators,eia860m:Petroleum Liquids,nameplate_mw summed over its 3959 generators,2026-10,34576.2,all_Petroleum Liquids,Petroleum Liquids
+eia860m_operating_generators,eia860m:Hydroelectric Pumped Storage,nameplate_mw summed over its 150 generators,2026-10,22224.1,all,Hydroelectric Pumped Storage
+eia860m_operating_generators,eia860m:Hydroelectric Pumped Storage,nameplate_mw summed over its 90 generators first operating in 1976 or before,2026-10,10919.2,old,Hydroelectric Pumped Storage
+eia860m_operating_generators,eia860m:Hydroelectric Pumped Storage,nameplate_mw summed over its 90 generators first operating in 1976 or before,2026-10,10919.2,old_Hydroelectric Pumped Storage,Hydroelectric Pumped Storage
+eia860m_operating_generators,eia860m:Hydroelectric Pumped Storage,nameplate_mw summed over its 150 generators,2026-10,22224.1,all_Hydroelectric Pumped Storage,Hydroelectric Pumped Storage
+eia860m_operating_generators,eia860m:Wood/Wood Waste Biomass,nameplate_mw summed over its 270 generators,2026-10,8006.1,all,Wood/Wood Waste Biomass
+eia860m_operating_generators,eia860m:Wood/Wood Waste Biomass,nameplate_mw summed over its 86 generators first operating in 1976 or before,2026-10,1930.3,old,Wood/Wood Waste Biomass
+eia860m_operating_generators,eia860m:Wood/Wood Waste Biomass,nameplate_mw summed over its 86 generators first operating in 1976 or before,2026-10,1930.3,old_Wood/Wood Waste Biomass,Wood/Wood Waste Biomass
+eia860m_operating_generators,eia860m:Wood/Wood Waste Biomass,nameplate_mw summed over its 270 generators,2026-10,8006.1,all_Wood/Wood Waste Biomass,Wood/Wood Waste Biomass
+eia860m_operating_generators,eia860m:Natural Gas Internal Combustion Engine,nameplate_mw summed over its 1905 generators,2026-10,7651.9,all,Natural Gas Internal Combustion Engine
+eia860m_operating_generators,eia860m:Natural Gas Internal Combustion Engine,nameplate_mw summed over its 252 generators first operating in 1976 or before,2026-10,657.3000000000001,old,Natural Gas Internal Combustion Engine
+eia860m_operating_generators,eia860m:Natural Gas Internal Combustion Engine,nameplate_mw summed over its 252 generators first operating in 1976 or before,2026-10,657.3000000000001,old_Natural Gas Internal Combustion Engine,Natural Gas Internal Combustion Engine
+eia860m_operating_generators,eia860m:Natural Gas Internal Combustion Engine,nameplate_mw summed over its 1905 generators,2026-10,7651.9,all_Natural Gas Internal Combustion Engine,Natural Gas Internal Combustion Engine
+eia860m_operating_generators,eia860m:Geothermal,nameplate_mw summed over its 164 generators,2026-10,4092.2,all,Geothermal
+eia860m_operating_generators,eia860m:Geothermal,nameplate_mw summed over its 5 generators first operating in 1976 or before,2026-10,356.4,old,Geothermal
+eia860m_operating_generators,eia860m:Geothermal,nameplate_mw summed over its 5 generators first operating in 1976 or before,2026-10,356.4,old_Geothermal,Geothermal
+eia860m_operating_generators,eia860m:Geothermal,nameplate_mw summed over its 164 generators,2026-10,4092.2,all_Geothermal,Geothermal
+eia860m_operating_generators,eia860m:Municipal Solid Waste,nameplate_mw summed over its 73 generators,2026-10,2264.8,all,Municipal Solid Waste
+eia860m_operating_generators,eia860m:Municipal Solid Waste,nameplate_mw summed over its 6 generators first operating in 1976 or before,2026-10,78.4,old,Municipal Solid Waste
+eia860m_operating_generators,eia860m:Municipal Solid Waste,nameplate_mw summed over its 6 generators first operating in 1976 or before,2026-10,78.4,old_Municipal Solid Waste,Municipal Solid Waste
+eia860m_operating_generators,eia860m:Municipal Solid Waste,nameplate_mw summed over its 73 generators,2026-10,2264.8,all_Municipal Solid Waste,Municipal Solid Waste
+eia860m_operating_generators,eia860m:Other Gases,nameplate_mw summed over its 66 generators,2026-10,1946.1000000000001,all,Other Gases
+eia860m_operating_generators,eia860m:Other Gases,nameplate_mw summed over its 30 generators first operating in 1976 or before,2026-10,715.0999999999999,old,Other Gases
+eia860m_operating_generators,eia860m:Other Gases,nameplate_mw summed over its 30 generators first operating in 1976 or before,2026-10,715.0999999999999,old_Other Gases,Other Gases
+eia860m_operating_generators,eia860m:Other Gases,nameplate_mw summed over its 66 generators,2026-10,1946.1000000000001,all_Other Gases,Other Gases
+eia860m_operating_generators,eia860m:Offshore Wind Turbine,nameplate_mw summed over its 5 generators,2026-10,1687.0,all,Offshore Wind Turbine
+eia860m_operating_generators,eia860m:All Other,nameplate_mw summed over its 82 generators,2026-10,1650.0,all,All Other
+eia860m_operating_generators,eia860m:All Other,nameplate_mw summed over its 19 generators first operating in 1976 or before,2026-10,306.3,old,All Other
+eia860m_operating_generators,eia860m:All Other,nameplate_mw summed over its 19 generators first operating in 1976 or before,2026-10,306.3,old_All Other,All Other
+eia860m_operating_generators,eia860m:All Other,nameplate_mw summed over its 82 generators,2026-10,1650.0,all_All Other,All Other
+eia860m_operating_generators,eia860m:Landfill Gas,nameplate_mw summed over its 1200 generators,2026-10,1568.9,all,Landfill Gas
+eia860m_operating_generators,eia860m:Landfill Gas,nameplate_mw summed over its 1 generators first operating in 1976 or before,2026-10,10.5,old,Landfill Gas
+eia860m_operating_generators,eia860m:Landfill Gas,nameplate_mw summed over its 1 generators first operating in 1976 or before,2026-10,10.5,old_Landfill Gas,Landfill Gas
+eia860m_operating_generators,eia860m:Landfill Gas,nameplate_mw summed over its 1200 generators,2026-10,1568.9,all_Landfill Gas,Landfill Gas
+eia860m_operating_generators,eia860m:Petroleum Coke,nameplate_mw summed over its 19 generators,2026-10,1490.9,all,Petroleum Coke
+eia860m_operating_generators,eia860m:Petroleum Coke,nameplate_mw summed over its 5 generators first operating in 1976 or before,2026-10,420.2,old,Petroleum Coke
+eia860m_operating_generators,eia860m:Petroleum Coke,nameplate_mw summed over its 5 generators first operating in 1976 or before,2026-10,420.2,old_Petroleum Coke,Petroleum Coke
+eia860m_operating_generators,eia860m:Petroleum Coke,nameplate_mw summed over its 19 generators,2026-10,1490.9,all_Petroleum Coke,Petroleum Coke
+eia860m_operating_generators,eia860m:Solar Thermal without Energy Storage,nameplate_mw summed over its 9 generators,2026-10,1000.0,all,Solar Thermal without Energy Storage
+eia860m_operating_generators,eia860m:Other Waste Biomass,nameplate_mw summed over its 207 generators,2026-10,668.0999999999999,all,Other Waste Biomass
+eia860m_operating_generators,eia860m:Solar Thermal with Energy Storage,nameplate_mw summed over its 3 generators,2026-10,405.0,all,Solar Thermal with Energy Storage
+eia860m_operating_generators,eia860m:Other Natural Gas,nameplate_mw summed over its 180 generators,2026-10,350.40000000000003,all,Other Natural Gas
+eia860m_operating_generators,eia860m:Coal Integrated Gasification Combined Cycle,nameplate_mw summed over its 1 generators,2026-10,331.5,all,Coal Integrated Gasification Combined Cycle
+eia860m_operating_generators,eia860m:Natural Gas with Compressed Air Storage,nameplate_mw summed over its 1 generators,2026-10,110.0,all,Natural Gas with Compressed Air Storage
+eia860m_operating_generators,eia860m:Flywheels,nameplate_mw summed over its 5 generators,2026-10,47.0,all,Flywheels
