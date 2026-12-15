@@ -1,0 +1,4 @@
+437c437
+< thirty_m_c910.json:ob02	none (none)	How many solar generators of 100 MW or more began operating in Arizona in 2025, and how many MW do they total?
+---
+> thirty_m_c910.json:ob02	capacity_by_technology	How many solar generators of 100 MW or more began operating in Arizona in 2025, and how many MW do they total?
