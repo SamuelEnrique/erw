@@ -1,7 +1,7 @@
 Written in chain 930 (lab-desktop window 2) by an agent of this session from Thesis Builder's writer packet and primary pages read on 15 December 2026 (Way 2), not by the tool's writer.
 
 # Uranium and enrichment for US reactors
-Run c930-uranium-try2 | geography United States | built BUILT_TIME | 43 sources cited
+Run c930-uranium-try2 | geography United States | built 2026-12-15T12:32:21Z | 43 sources cited
 
 ## Scope and definitions
 Definition: Owners and operators of US civilian nuclear power reactors buy uranium concentrate, its conversion to uranium hexafluoride and enrichment services from foreign suppliers and from the US mines, mills and plants that produce them. [S101, S104, S129]
