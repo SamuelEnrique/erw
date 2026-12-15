@@ -1,0 +1,7 @@
+[
+ {"key": "nd02", "question": "How much wind and solar did CAISO curtail in 2025, and what was that energy worth at the day-ahead price in the hours it was curtailed?"},
+ {"key": "v2", "question": "What was the solar CAISO curtailed in April 2025 worth at SP15's day-ahead price?"},
+ {"key": "v3", "question": "What was the value of CAISO's curtailed wind and solar in 2025 at the real-time price?"},
+ {"key": "v4", "question": "In the hours CAISO curtailed wind or solar in 2025, what was the average day-ahead price at SP15?"},
+ {"key": "v5", "question": "What was the wind SPP curtailed in 2025 worth?"}
+]
