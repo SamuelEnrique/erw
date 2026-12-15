@@ -1,0 +1,18 @@
+Q: How many MW of battery storage were operating in CAISO's balancing area at the end of 2024?
+   battery_fleet_years | Battery storage operating in CAISO's balancing area was 11,746 MW at the end of 2024
+Q: How much battery storage capacity was operating in the United States at the end of 2025?
+   battery_fleet_years | Battery storage operating in the United States was 43,683 MW at the end of 2025; in October 2026, the latest month held, it was 56,772 MW
+Q: How much battery storage was operating in Texas at the end of 2025, against California?
+   research_refusal | The warehouse cannot answer this as it is asked: it names california, texas, and the nearest answer it holds covers other places ("How many MW of battery storage were operating in the United States (or in ERCOT's, CAISO's or SPP's balancing area) at the end of each of the last five years?"). A card about another place would be right and still not the answer.
+Q: Which states had the most battery storage MW operating at the end of 2025?
+   research_refusal | The warehouse holds no table that answers this question as it is asked. Not held: the storage build-out table holds the United States and grids' balancing areas, not states; the MW operating in a state is held for EIA-860M's latest month only.
+Q: How many MW of battery storage were operating in the United States at the end of each of the last five years?
+   battery_fleet_years | Battery storage operating in the United States rose from 5,116 MW at the end of 2021 to 43,683 MW at the end of 2025; in October 2026, the latest month held, it was 56,772 MW
+Q: How many MW of battery storage were operating in Texas?
+   battery_capacity | In October 2026, 19,805 MW of battery storage was operating in Texas (271 battery generators EIA-860M lists), 33,221 MWh of energy, 1.68 hours at full power
+Q: How many MW of battery storage were operating in ERCOT at the end of 2026?
+   research_refusal | The warehouse holds no table that answers this question as it is asked. Not held: December 2026 is not held for ERCOT's balancing area, so that year-end is not given; the table holds the year-ends of 2015 to 2025, and its latest month is October 2026.
+Q: What is the credit rating of the offtaker behind ERCOT's largest battery?
+   research_refusal | The warehouse holds no table that answers this question as it is asked. Not held: no credit rating of a company, and no buyer or contract of a project, is held: EIA-860M names each generator's operator, not who buys its output; the parties to deals are in the ERW's deal tracker, which rests on news outlets' text and is held until they permit it (license needed).
+Q: At EPA's marginal rate, how many tons of CO2 would a 50 MW battery charging in CAISO's curtailment hours avoid in a year?
+   research_refusal | The warehouse holds no table that answers this question as it is asked. Not held: a battery charging from curtailed power, or in the curtailment hours, is not modeled: the ERW's battery revenue model sets its charging and discharging by prices, hour by hour, not by curtailment, and what a battery avoids depends on the hours it discharges as well; held: the CO2 the modeled battery's own dispatch avoided or added at the grid's average rate and at EPA AVERT's marginal rate, for ERCOT and CAISO, and the hours CAISO curtailed, with their price and CO2 rate.

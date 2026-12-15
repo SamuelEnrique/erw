@@ -1,0 +1,10 @@
+# session 23080: the ninth thirty's kd03, kb08, kc03, the sixty's i10, and neighbours
+How many MW of battery storage were operating in CAISO's balancing area at the end of 2024?
+How much battery storage capacity was operating in the United States at the end of 2025?
+How much battery storage was operating in Texas at the end of 2025, against California?
+Which states had the most battery storage MW operating at the end of 2025?
+How many MW of battery storage were operating in the United States at the end of each of the last five years?
+How many MW of battery storage were operating in Texas?
+How many MW of battery storage were operating in ERCOT at the end of 2026?
+What is the credit rating of the offtaker behind ERCOT's largest battery?
+At EPA's marginal rate, how many tons of CO2 would a 50 MW battery charging in CAISO's curtailment hours avoid in a year?

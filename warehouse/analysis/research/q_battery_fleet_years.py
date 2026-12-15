@@ -28,7 +28,10 @@ EXAMPLE = "How many MW of battery storage were operating in the United States at
 MATCH = [("batter", "battery storage", "energy storage"),
          ("mw", "megawatt", "gigawatt", " gw ", "capacity", "operating", "installed", "how much", "how many", "fleet", "in operation"),
          ("end of each", "each year", "each of the last", "each of the past", "year by year", "year-by-year", "end of every", "every year", "by year",
-          "at the end of the last", "at the end of the past", "each december", "year-ends", "year ends")]
+          "at the end of the last", "at the end of the past", "each december", "year-ends", "year ends",
+          # session 23080 (the ninth thirty's kd03, and the sixty's i10): one year-end named is read here too; the latest-month answer
+          # refuses it and says that the year-ends are held
+          " end of 19", " end of 20", " year-end 19", " year-end 20", " year end 19", " year end 20")]
 AVOID = ("earn", "revenue", "premium", "spread", "price", "evening", " peak", "carbon", "co2", "queue", "planned", "forecast", "discharg", "cost",
          " or more", " or larger", "at least ", "larger than", "bigger than", "greater than", "smaller than", "less than")
 PLACES = {"ercot", "caiso", "spp", "southwest power pool"}

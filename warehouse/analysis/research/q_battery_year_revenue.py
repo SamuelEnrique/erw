@@ -17,6 +17,7 @@ import calendar
 import os
 import re
 
+import engine_places as ep
 import q_battery_month_revenue as bm
 from research_common import HOUR_OF_DAY, NoData, callout, do_file, fmt, read_table, refuse_part_of_year, table_line
 
@@ -31,7 +32,9 @@ MATCH = [("batter",), ("ercot", "texas", "caiso", "california"), ("earn", "reven
          ("hour", "per mw", " mw ", "megawatt")]
 # the answer by month's words, but ancillary services are this answer's own figure; energy alone, from a model that sets energy and
 # ancillary services together, is not (session 23045)
-AVOID = (" half ", "50%", "which hour", "what hour", " share of revenue", "concentrat", "premium", "arbitrage", "capacity payment", "resource adequacy",
+# session 23079 (the ninth thirty's kb01): "arbitrage" is no longer avoided; read_question takes "how much of it came from arbitrage" (the energy
+# part of the modeled total, said as set together with ancillary services) and refuses arbitrage asked any other way, by name
+AVOID = (" half ", "50%", "which hour", "what hour", " share of revenue", "concentrat", "premium", "capacity payment", "resource adequacy",
          "carbon", "co2", "forecast", "developer", "owner", "fleet", "queue", "discharg", "debt", "profit", "actual", "really", "stress", "storm",
          " uri ", "median", "percentile", "energy alone", "energy only", "energy-only", "energy market alone", "ancillary alone",
          "without ancillary", "no ancillary", "regulation alone") + HOUR_OF_DAY
@@ -60,6 +63,9 @@ def read_question(question):
     # chain 910 (session 23068, the eighth thirty's jb02 and jd05): "in how many months of 2025 did a 2-hour battery earn less than USD 5,000
     # per MW" was given the year's sum; a count of months against an amount, and a part of a year, are refused by name
     refuse_part_of_year(question)
+    low = " " + re.sub(r"[^a-z0-9%,-]+", " ", (question or "").lower()) + " "
+    if "arbitrage" in low and not re.search(ep.ARBITRAGE_PART, low):
+        raise NoData(ep._ARBITRAGE)
     against = THRESHOLD.search(question or "")
     if against:
         raise NoData(f"the question asks for the months against an amount ({against.group(0).strip()}); this answer gives the year's sum, its "
@@ -113,6 +119,7 @@ def compute(in_dir=None, question=None):
         x["publisher"] = f"{grid_name} (prices; the revenue is modeled by the ERW)"
     said = (" (" + "; ".join(unsaid) + ")") if unsaid else ""
     return rows, {"tables": lines, "grid": grid_name, "hub_words": hub_words, "strategy": strat, "duration": dur, "year": year, "unsaid": unsaid,
+                  "arbitrage": "arbitrage" in (question or "").lower(),
                   "asks": (f"What did a modeled {dur}-hour battery at {hub_words} earn per MW of rated power in {year}, {bm.STRATEGIES[strat][0]}, "
                            f"from energy and from ancillary services?{said}")}
 
@@ -137,7 +144,11 @@ def numbers(rows):
 def card(rows, meta, n):
     rs = sorted(rows, key=lambda r: r["month"])
     dur, strat, year = meta["duration"], meta["strategy"], meta["year"]
-    split = (f": USD {fmt(n['energy_usd_per_mw'], 0)} from energy and USD {fmt(n['ancillary_usd_per_mw'], 0)} from ancillary services"
+    # session 23079: asked what part came from arbitrage, the energy part is said for what it is, charging and discharging in a schedule set
+    # together with ancillary services
+    energy = (" from energy, the charging and discharging of a schedule set together with ancillary services (not what arbitrage alone would "
+              "earn)," if meta.get("arbitrage") else " from energy")
+    split = (f": USD {fmt(n['energy_usd_per_mw'], 0)}{energy} and USD {fmt(n['ancillary_usd_per_mw'], 0)} from ancillary services"
              + (f" ({fmt(n['ancillary_share_pct'], 1)} percent of the total)" if "ancillary_share_pct" in n else "")) if "energy_usd_per_mw" in n else ""
     sub = (f"A modeled {dur}-hour battery at {meta['hub_words']} earned USD {fmt(n['total_usd_per_mw'], 0)} per MW of rated power in {year}, "
            f"{bm.STRATEGIES[strat][0]}{split}")
