@@ -585,3 +585,82 @@ PY = PY + '''if "joint_dam_above_usd" in d.columns and d["joint_dam_above_usd"].
     print("joint_hours_mean_negative=%d" % sum(1 for k in up if m.get(k, 0) < 0))
     print("joint_hours_any_negative=%d" % len(set(rt.loc[rt["usd_mwh"] < 0, "h"]) & up))
 '''
+
+
+# chain 910 (session 23125, the thirteenth thirty's oe03, a bank power trader's "How did the Houston hub's average day-ahead price in the
+# third quarter of 2025 compare with the third quarter of 2024?", given no answer: the Houston hub was not one of this answer's words without
+# "ERCOT", and a quarter was not a period it read). "Houston hub" and the hubs' own codes are this answer's words. A quarter or a half of a
+# year named with its year (q_spot_price.PART_RE), or a span of months named with its year (research_common.month_span; June to August is the
+# summer, read as before), is read as the year is, cut to its months in Central prevailing time; the span must hold 99 percent of its
+# day-ahead hours and real-time intervals. One quarter set against another is two such periods side by side (YEAR_SIDES)
+from q_spot_price import PART_RE as _PART_RE_125, PARTS as _PARTS_125
+from research_common import MONTH_SPAN as _MONTH_SPAN_125, month_span
+
+MATCH = [tuple(MATCH[0]) + ("houston hub", "hb_houston", "hb_north", "hb_south", "hb_west", "hb_busavg", "hb_hubavg")] + list(MATCH[1:])
+_compute_125 = compute
+_PART_WORDS_125 = {"h1": "first half", "h2": "second half", "q1": "first quarter", "q2": "second quarter", "q3": "third quarter", "q4": "fourth quarter"}
+
+
+def _span_125(question):
+    """(question for the whole year, [months 'YYYY-MM'], words) for a part of a year or a span of months named, or None."""
+    low = (question or "").lower()
+    if summer_span(question) != question or re.search(r"\bsummers?\b", low):
+        return None
+    clean = re.sub(r"[^a-z0-9 ]+", " ", low)
+    parts = list(_PART_RE_125.finditer(clean))
+    years = sorted(set(re.findall(r"\b((?:19|20)\d\d)\b", clean)))
+    if parts:
+        if len(parts) > 1:
+            raise NoData("the question names more than one part of a year; this answer reads one period")
+        m = parts[0]
+        y = m.group(2) or (years[0] if len(years) == 1 else None)
+        if not y:
+            raise NoData(f"the question names the {m.group(1)} without one year it belongs to; this answer reads a part of a year it can date")
+        a, b = _PARTS_125[m.group(1)]
+        words = f"the {_PART_WORDS_125.get(m.group(1), m.group(1))} of {y}"
+        rest = re.sub(r"\b(?:" + "|".join(sorted(_PARTS_125, key=len, reverse=True)) + r")\b(?: of(?: the year)?)?(?: (?:19|20)\d\d)?",
+                      f" in {y} ", question, count=1, flags=re.IGNORECASE)
+        return rest, [f"{y}-{k:02d}" for k in range(a, b + 1)], words
+    span = month_span(question)
+    if span:
+        first, last, months, words = span
+        if first[:4] != last[:4]:
+            raise NoData(f"the question names a span of months across two years ({words}); this answer reads months of one year")
+        rest = _MONTH_SPAN_125.sub(f" in {first[:4]} ", question, count=1)
+        return rest, list(months), words
+    return None
+
+
+def compute(in_dir=None, question=None):      # noqa: F811
+    sp = _span_125(question)
+    if sp is None:
+        return _compute_125(in_dir, question)
+    rest, months, words = sp
+    try:
+        rows, meta = _compute_125(in_dir, rest)
+    except NoData:
+        # the year is not over or not whole in the table: each month of the span is read alone (one read of the table a month), its rows
+        # joined; a month not over or not whole is refused by name as a month is
+        rows, meta = [], None
+        y = months[0][:4]
+        for m in months:
+            mrows, mmeta = _compute_125(in_dir, re.sub(rf"\bin {y}\b", f"in {pd.Timestamp(m + '-01').strftime('%B')} {y}", rest, count=1))
+            rows += mrows
+            meta = meta or mmeta
+    a = pd.Timestamp(months[0] + "-01").tz_localize(TZ)
+    b = pd.Timestamp((pd.Period(months[-1], "M") + 1).start_time).tz_localize(TZ)
+    hours = int((b - a) / pd.Timedelta(hours=1))
+
+    def local(u):
+        return pd.Timestamp(u).tz_convert(TZ)
+    rows = [r for r in rows if a <= local(r["interval_start_utc"]) < b]
+    nd = sum(1 for r in rows if r["market"] == "day-ahead")
+    nr = sum(1 for r in rows if r["market"] == "real-time")
+    if nd < 0.99 * hours or nr < 0.99 * hours * 4:
+        raise NoData(f"the table holds {nd:,} day-ahead hours and {nr:,} real-time intervals of the {hours:,} hours of {words}, under 99 percent")
+    names = [pd.Timestamp(m + "-01").strftime("%B") for m in months]
+    said = names[0] if len(names) == 1 else ", ".join(names[:-1]) + " and " + names[-1]
+    label = words if words.startswith("the ") else words
+    meta.update({"label": label, "kind": f"the months named, {said} {months[0][:4]}", "is_month": False,
+                 "asks": meta["asks"].replace(f"over {meta['label']}", f"over {label}")})
+    return rows, meta

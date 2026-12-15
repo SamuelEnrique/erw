@@ -1,0 +1,24 @@
+..........sss.......ssssssssssssssssssss.............s.................. [ 14%]
+........................................................................ [ 28%]
+........................................................................ [ 42%]
+s....................................................................... [ 56%]
+........................................................................ [ 70%]
+..............................................F......................... [ 84%]
+........................................................................ [ 98%]
+.......                                                                  [100%]
+================================== FAILURES ===================================
+_____________ TheCard.test_other_months_are_still_refused_by_name _____________
+
+self = <test_session23085_research_summer_months_compared.TheCard testMethod=test_other_months_are_still_refused_by_name>
+
+    def test_other_months_are_still_refused_by_name(self):
+        card = self.ask("What was ERCOT North's average day-ahead price over June to September 2018?")
+>       self.assertEqual(card["id"], "research_refusal")
+E       AssertionError: 'ercot_hub_price' != 'research_refusal'
+E       - ercot_hub_price
+E       + research_refusal
+
+tests\test_session23085_research_summer_months_compared.py:83: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_session23085_research_summer_months_compared.py::TheCard::test_other_months_are_still_refused_by_name
+1 failed, 485 passed, 25 skipped in 156.47s (0:02:36)

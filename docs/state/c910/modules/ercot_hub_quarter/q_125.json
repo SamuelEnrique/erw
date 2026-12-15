@@ -1,0 +1,5 @@
+[{"key": "oe03", "question": "How did the Houston hub's average day-ahead price in the third quarter of 2025 compare with the third quarter of 2024?"},
+ {"key": "q3", "question": "What was the average day-ahead price at ERCOT's Houston hub in the third quarter of 2025?"},
+ {"key": "span", "question": "What was the mean real-time price at ERCOT's North hub over March to May 2025?"},
+ {"key": "summer", "question": "What was the average day-ahead price at ERCOT's North hub in the summer of 2025?"},
+ {"key": "year", "question": "What was the mean day-ahead price at ERCOT's West hub in 2025?"}]
