@@ -68,7 +68,9 @@ class ThePick(General):
     def test_the_neighbours_keep_their_own_answers_or_none(self):
         self.assertEqual(self.name("How many MW of battery storage were operating in Texas in the latest month?"), "battery_capacity")
         self.assertEqual(self.name("Which states have the most battery storage operating?"), "battery_states")
-        for q in ("Which county in Texas added the most battery storage in 2025?", "Which county in Texas has the least battery storage operating?",
+        # chain 910 (session 23072): "Which county in Texas added the most battery storage in 2025?" is now this answer's, read as the
+        # batteries of EIA-860M's latest month whose operating year is 2025 (test_session23072); it was pinned here as not taken
+        for q in ("Which county in Texas has the least battery storage operating?",
                   "Which county in Texas has the most battery storage planned?", "How many counties in Texas have battery storage operating?",
                   "Which county in Texas has the most battery storage operating per capita?", "Which county in Texas has the most solar generators operating?"):
             self.assertNotEqual(self.name(q), "battery_counties", q)
