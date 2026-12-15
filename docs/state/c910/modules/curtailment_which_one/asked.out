@@ -1,0 +1,10 @@
+Q: Over the last five whole years, in which one did CAISO curtail the least wind?
+   curtailment_years | Of the whole years 2021 to 2025, CAISO curtailed the least wind in 2021: 78,477 MWh; the most in 2025, 283,305 MWh
+Q: Of the last three whole years, which one saw SPP curtail the most wind and solar?
+   curtailment_years | Of the whole years 2023 to 2025, the Southwest Power Pool curtailed the most wind and solar in 2024: 15,652,192 MWh; the least in 2023, 11,461,315 MWh
+Q: From 2021 to 2025, which of those years did CAISO curtail the most solar?
+   curtailment_years | Of the whole years 2021 to 2025, CAISO curtailed the most solar in 2025: 3,482,323 MWh; the least in 2021, 1,426,326 MWh
+Q: Which one curtailed more wind in 2025, CAISO or SPP?
+   research_refusal | The warehouse holds no table that answers this question as it is asked. Not held: the question names no grid this answer reads (CAISO or the Southwest Power Pool), or more than one.
+Q: Over the last five whole years, how much wind did CAISO curtail in total?
+   research_refusal | The warehouse cannot answer this as it is asked: it names over the last five whole years, and the nearest answer it holds covers its own span ("How much wind and solar did CAISO or the Southwest Power Pool curtail in a year, in MWh, against the year before?").
