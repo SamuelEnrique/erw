@@ -93,6 +93,9 @@ BY_MONTH = re.compile(r"\b(each month|by month|every month|month by month|(?:whi
 # q_curtailment_hours_price_co2.py (Pacific standard time, UTC-8) and of research_marginal.STANDARD_UTC
 CLOCK = {"ERCOT": (-6, "Central standard time, UTC-6"), "CAISO": (-8, "Pacific standard time, UTC-8"), "SPP": (-6, "Central standard time, UTC-6")}
 SLOT = "%Y-%m-%dT%H:00:00"      # an hour on a grid's standard time, as the rows of a daily window are counted
+# session 23065: the words of a load in every hour beside a window, as engine.words pads them (window_against_flat's AGAINST group)
+AGAINST_EVERY_HOUR = (" every hour ", " each hour ", " all hours ", " all the hours ", " flat ", "around the clock", "round-the-clock", " 24 7 ",
+                      " baseload ", " 24 hours a day ", " 24 hours per day ", " all day ")
 PLACES = {"texas", "ercot", "caiso", "california", "spp", "southwest power pool"}
 COVERS = {"price", "cost", "pay", "load", "emission", "carbon intensit", "bill", "spend",
           # session 23052: "8 hours a day" is a count of the load's hours here, not a battery's duration (a battery is kept away by AVOID);
@@ -304,6 +307,12 @@ def compute(in_dir=None, question=None):
         raise NoData(f"the question names a span this answer does not read ({span.group(1)}); it reads a calendar year named, or the last twelve whole months"
                      ", each month of them when asked by month, and a load that runs only between two clock hours every day")
     as_engine = " " + re.sub(r"[^a-z0-9%-]+", " ", (question or "").lower()) + " "      # the words as engine.pick matched them
+    # chain 910 (session 23065, the seventh thirty's ic03): a window set "against a load in every hour" was given the window alone. The
+    # dollars of the two are read by window_against_flat; a question this answer gets with both (its tons, or no word of dollars) is
+    # refused by name, and not answered with the window alone
+    if window is not None and any(k in as_engine for k in AGAINST_EVERY_HOUR):
+        raise NoData("the question sets a load in a daily window against the same load in every hour; this answer reads one of the two, and "
+                     "the window's day-ahead dollars against every hour's are read by window_against_flat (it gives no CO2)")
     if window is None and any(k in as_engine for k in ONLY_WORDS) and not any(k in as_engine for k in FLAT_WORDS):
         raise NoData(f"the question asks for a load that runs only part of the time, and names no two clock hours; {WINDOW_READS}, and a load "
                      "in every hour")
