@@ -372,3 +372,17 @@ One slip of the writer, recorded: atlantica.com asks for 10 seconds between requ
 | General Matter incubated within Founders Fund, investors Founders Fund and IQT; no SEC filer of the name | generalmatter.com news and careers pages; EDGAR | General Matter row | no status pass |
 | FluxPoint Energy's seed round (10 November 2026, no amount or investors) | prnewswire.com release | FluxPoint row, Capital lead | no rounds pass |
 | Kentucky's incentive package for GLE, preliminary approval of up to USD 98.9 million (26 March 2026) | gle-us.com release PDF | Capital | no events store |
+
+## 01 US LNG export terminals, try 4 (store of chain 905; Way 2, read 15 December 2026)
+
+| Fact | Page | Used in | Why the store lacked it |
+|---|---|---|---|
+| SPL Expansion Phase 1's decision (23 November 2026, announced 30 November) and its USD 3.25 billion term loan; Cheniere's third quarter (Midscale Trains 8 and 9 at 58.6%, Stage 3, QatarEnergy agreements); Cheniere's 2037 notes | sec.gov Cheniere 8-Ks and exhibits | twelve months, Capital, rows | the store dates the decision by its announcement; no filings pass |
+| Plaquemines Phase 1 in commercial operation (31 October 2026), Phase 2 mid-2027, CP2 first LNG mid-2027; CP2 Phase 2's USD 8.6 billion financing (USD 20.7 billion in all) as the release gives it, not a project cost; Venture Global LNG's USD 3.0 billion revolver | sec.gov Venture Global exhibits | twelve months, Capital | the store's passage (Bloomberg) called the financing a project's value |
+| Sempra's sale of 45% of Sempra Infrastructure Partners, closed 12 November 2026, with its deferred sums and the owners after; Port Arthur LNG a subsidiary | sec.gov Sempra 8-K and 10-Q | Capital, rows | no filings pass |
+| Rio Grande Trains 1 to 5 under construction, Train 1 first LNG second quarter 2027; its USD 3.5 billion notes and the holding company's USD 1.0 billion term loan | sec.gov NextDecade filings | Timing, Capital | no filings pass |
+| Louisiana LNG 32% complete, first LNG 2029, partners Stonepeak and Williams | sec.gov Woodside exhibit | Timing, rows | no events store passage |
+| EIA's liquefaction capacity workbook, third quarter 2026: trains under construction and their operators and dates | eia.gov liquefaction capacity workbook 2026 Q3 | scope, Timing, rows | the store held the June 2025 edition |
+| EIA on Hormuz: 20% of global LNG supply cut in March 2026; US exports near maximum; Plaquemines at full capacity; Brent and Hormuz on 8 December | eia.gov Today in Energy 68064; STEO | trends 1 and 2 (C33), risk 1 | the store held DOE's order text, not EIA's account |
+| FERC's proposed rule (RM26-2-001, 20 October 2026); CP2's and Rio Grande Train 6's non-FTA applications (notices of 3 August and 26 June 2026) | federalregister.gov | Policy, open questions | no events store passage |
+| Delfin's first vessel in operation in the first half of 2031 (its April 2026 report to DOE), against 2030 in the store's passage | the packet's own page S24, read again | Timing, risks | a passage cut short |
