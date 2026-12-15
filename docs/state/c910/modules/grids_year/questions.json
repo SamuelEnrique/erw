@@ -1,0 +1,10 @@
+[
+ {"id": "g01", "question": "Which grid had the lowest average day-ahead price in 2025: ERCOT, CAISO or SPP?"},
+ {"id": "g02", "question": "Which grid had the highest mean day-ahead price in 2024: ERCOT, CAISO or SPP?"},
+ {"id": "g03", "question": "For the same flat load, how far apart are the cheapest and the dearest grid this year?"},
+ {"id": "g04", "question": "For the same flat load, how far apart were the cheapest and the dearest grid in 2025?"},
+ {"id": "g05", "question": "Which grid had the lowest average day-ahead price in 2024 and 2025: ERCOT, CAISO or SPP?"},
+ {"id": "g06", "question": "Which grid had the lowest average day-ahead price in 2027?"},
+ {"id": "g07", "question": "What was the average day-ahead price at CAISO's SP15 hub in 2025?"},
+ {"id": "g08", "question": "What was the average day-ahead price at ERCOT's North hub in 2025?"}
+]
