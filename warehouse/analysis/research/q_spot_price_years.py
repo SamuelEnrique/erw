@@ -27,7 +27,11 @@ MATCH = [("wti", "brent", "henry hub", "crude", "natural gas", "west texas") + P
          # a benchmark named is a spot price, as the one-day card reads it; a product by year is taken, and refused by name (read_question)
          ("spot", "henry hub", "wti", "brent", "west texas", "mont belvieu", "gulf coast", "harbor"),
          ("each of the last", "each of the past", "each of the latest", "each of the years", "by year", "year by year", "each year", "every year",
-          "each whole year", "each full year", "each calendar year", "one year to the next", "since 19", "since 20")]
+          "each whole year", "each full year", "each calendar year", "one year to the next", "since 19", "since 20")
+         # session 23082 (the tenth thirty's lb04, "by what percent did Henry Hub gas prices rise or fall from 2023 to 2025?", refused by the
+         # one-day card as two years not one apart): a span of years named is this answer's too
+         + tuple(f"{y} to 20" for y in range(1986, 2031)) + tuple(f"{y} through 20" for y in range(1986, 2031))
+         + tuple(f"between {y} and 20" for y in range(1986, 2031))]
 AVOID = ("forecast", "future", "storage", "stock", "import", "export", "median", "percentile", "quartile", "volatil", "deviation", "retail", "pump",
          " month", " week", " quarter", " daily ", "day by day", " each day")
 PLACES = {"west texas", "oklahoma", "louisiana", "los angeles", "new york"}      # West Texas Intermediate, Cushing, Henry Hub; the product markets
@@ -87,6 +91,10 @@ def read_question(question):
     return ent, ("default", 5)
 
 
+SPAN_CHANGE = re.compile(r"\b(?:change[ds]?|r[io]se|risen|f[ae]ll|fallen|increase[ds]?|decrease[ds]?|grow|grew|grown|drop(?:ped|s)?|move[ds]?|"
+                         r"went up|went down|percent|per cent|differ\w*|difference)\b")
+
+
 # chain 910 (the second twenty, m04): "each of the last five winters" was given calendar years. A season, a quarter or a month is not a year
 NOT_A_YEAR = re.compile(r"\b(winters?|summers?|springs?|autumns?|heating seasons?|injection seasons?|quarters?|q[1-4]|months?|weeks?|january|february|march|april|"
                         r"june|july|august|september|october|november|december)\b")
@@ -138,7 +146,10 @@ def compute(in_dir=None, question=None):
     rows = [{"year": int(r["day"][:4]), "day": r["day"], "usd": float(r["value"]), "series": WHICH[ent][2], "table": TABLES[0], "read": r["retrieved_at"]}
             for _, r in g.iterrows()]
     after = sorted(y for y in months if y > years[-1])
-    return rows, {"tables": [table_line(t, in_dir) for t in TABLES], "entity": ent, "kind": kind, "last_day": last_day,
+    # session 23082: a span with a word of change ("rise or fall from 2023 to 2025") leads with its first year against its last
+    span_change = how[0] == "span" and bool(SPAN_CHANGE.search(" " + (question or "").lower() + " "))
+    return rows, {"tables": [table_line(t, in_dir) for t in TABLES], "entity": ent, "kind": kind, "last_day": last_day, "span_change": span_change,
+                  "span": how[0] == "span",
                   "not_in": [y for y in after if last_day <= f"{y}-12-31"],
                   "asks": (f"What did {name} average in each whole year from {years[0]} to {years[-1]}, and what was the largest change from one "
                            f"year to the next? ({kind})")}
@@ -177,6 +188,19 @@ def card(rows, meta, n):
     sub = (f"{name} averaged USD {fmt(n['mean_last_usd'], 2)} {u} in {n['last_year']}, the latest of the whole years {n['first_year']} to {n['last_year']}; "
            f"the largest change from one year to the next was {moved(n['largest_change_usd'], n['largest_change_pct'])} from {n['largest_change_from']} "
            f"to {n['largest_change_to']}")
+    if meta.get("span_change"):
+        # session 23082: the first year of the span against its last, taken between the unrounded means as every change of this card is
+        a, b = n["first_year"], n["last_year"]
+        ma, mb = n[f"mean_{a}"], n[f"mean_{b}"]
+        sub = (f"{name} averaged USD {fmt(ma, 2)} {u} in {a} and USD {fmt(mb, 2)} in {b}: {moved(mb - ma, (mb - ma) / ma * 100 if ma > 0 else None)} "
+               f"from {a} to {b}"
+               + (f"; the largest change from one year to the next was {moved(n['largest_change_usd'], n['largest_change_pct'])} from "
+                  f"{n['largest_change_from']} to {n['largest_change_to']}" if b - a > 1 else ""))
+    elif meta.get("span"):
+        # session 23082: a span named with no word of change ("Brent's average price from 2021 to 2025") leads with each of its years
+        sub = (f"{name} averaged, by whole year from {n['first_year']} to {n['last_year']}, " + "; ".join(f"{y} USD {fmt(n[f'mean_{y}'], 2)}" for y in ys)
+               + f" {u}; the largest change from one year to the next was {moved(n['largest_change_usd'], n['largest_change_pct'])} from "
+               f"{n['largest_change_from']} to {n['largest_change_to']}")
     other = ""
     if "largest_pct_from" in n and (n["largest_pct_from"], n["largest_pct_to"]) != (n["largest_change_from"], n["largest_change_to"]):
         other = (f" In percent the largest change was another: {moved(n['largest_pct_change_usd'], n['largest_pct_change_pct'])} from "
