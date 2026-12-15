@@ -1,5 +1,5 @@
 {
- "built": "2026-12-15T13:41:30Z",
+ "built": "2026-12-15T13:45:34Z",
  "tables": {
   "eia930_daily_demand": [
    "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261214T170853Z-github (2026-12-14T17:08:53Z); that run's own header of the table follows",
@@ -3133,7 +3133,7 @@
    "id": "q90",
    "question": "Did heating oil and propane get dearer this winter than last?",
    "status": "answered",
-   "sentence": "Heating oil yes, propane a little: in the first three weeks of October 2026 heating oil cost $6.13 a gallon, +73.0% on the same weeks of 2025, and propane $2.64, +8.7%. Last winter's average (October to March): heating oil $4.01, propane $2.55. EIA's survey after 19 October is not in the warehouse.",
+   "sentence": "Heating oil yes, propane a little: in the first three weeks of October 2026 heating oil cost $6.13 a gallon, +73.0% on the same weeks of 2025, and propane $2.64, +8.7%. Of the Octobers from 2012, heating oil's 2026 ranks 1 (next 2022, $5.26). Last winter's average (October to March): heating oil $4.01, propane $2.55. EIA's survey after 19 October is not in the warehouse.",
    "figures": {
     "oil26": 6.126,
     "oil25": 3.5413333333333337,
@@ -3141,12 +3141,41 @@
     "oil26_weeks": 3,
     "oil_winter": 4.011269230769231,
     "oil_winter_weeks": 26,
+    "oil12": 4.005,
+    "oil13": 3.8366666666666664,
+    "oil14": 3.502,
+    "oil15": 2.4303333333333335,
+    "oil16": 2.349,
+    "oil17": 2.659333333333333,
+    "oil18": 3.3346666666666667,
+    "oil19": 2.957333333333333,
+    "oil20": 2.1373333333333333,
+    "oil21": 3.275,
+    "oil22": 5.257333333333333,
+    "oil23": 4.329,
+    "oil24": 3.4979999999999998,
     "propane26": 2.6359999999999997,
     "propane25": 2.425,
     "propane_pct": 8.701030927835053,
     "propane26_weeks": 3,
     "propane_winter": 2.5526153846153843,
-    "propane_winter_weeks": 26
+    "propane_winter_weeks": 26,
+    "propane12": 2.199666666666667,
+    "propane13": 2.3573333333333335,
+    "propane14": 2.3815,
+    "propane15": 1.9223333333333332,
+    "propane16": 2.018333333333333,
+    "propane17": 2.299,
+    "propane18": 2.387,
+    "propane19": 1.8419999999999999,
+    "propane20": 1.7796666666666667,
+    "propane21": 2.646,
+    "propane22": 2.6633333333333336,
+    "propane23": 2.3863333333333334,
+    "propane24": 2.416,
+    "oil_oct_rank_2026": 1,
+    "oil_oct_next_year": "2022",
+    "oil_oct_years": 15
    },
    "spec": [
     [
@@ -3182,6 +3211,71 @@
     ],
     [
      "mean",
+     "oil12",
+     "oil12"
+    ],
+    [
+     "mean",
+     "oil13",
+     "oil13"
+    ],
+    [
+     "mean",
+     "oil14",
+     "oil14"
+    ],
+    [
+     "mean",
+     "oil15",
+     "oil15"
+    ],
+    [
+     "mean",
+     "oil16",
+     "oil16"
+    ],
+    [
+     "mean",
+     "oil17",
+     "oil17"
+    ],
+    [
+     "mean",
+     "oil18",
+     "oil18"
+    ],
+    [
+     "mean",
+     "oil19",
+     "oil19"
+    ],
+    [
+     "mean",
+     "oil20",
+     "oil20"
+    ],
+    [
+     "mean",
+     "oil21",
+     "oil21"
+    ],
+    [
+     "mean",
+     "oil22",
+     "oil22"
+    ],
+    [
+     "mean",
+     "oil23",
+     "oil23"
+    ],
+    [
+     "mean",
+     "oil24",
+     "oil24"
+    ],
+    [
+     "mean",
      "propane26",
      "propane26"
     ],
@@ -3210,6 +3304,71 @@
      "count",
      "propane_winter_weeks",
      "propane_w"
+    ],
+    [
+     "mean",
+     "propane12",
+     "propane12"
+    ],
+    [
+     "mean",
+     "propane13",
+     "propane13"
+    ],
+    [
+     "mean",
+     "propane14",
+     "propane14"
+    ],
+    [
+     "mean",
+     "propane15",
+     "propane15"
+    ],
+    [
+     "mean",
+     "propane16",
+     "propane16"
+    ],
+    [
+     "mean",
+     "propane17",
+     "propane17"
+    ],
+    [
+     "mean",
+     "propane18",
+     "propane18"
+    ],
+    [
+     "mean",
+     "propane19",
+     "propane19"
+    ],
+    [
+     "mean",
+     "propane20",
+     "propane20"
+    ],
+    [
+     "mean",
+     "propane21",
+     "propane21"
+    ],
+    [
+     "mean",
+     "propane22",
+     "propane22"
+    ],
+    [
+     "mean",
+     "propane23",
+     "propane23"
+    ],
+    [
+     "mean",
+     "propane24",
+     "propane24"
     ]
    ],
    "tables": [

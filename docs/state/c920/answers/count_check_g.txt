@@ -37,9 +37,37 @@ q88 US_RES_pct: route 2 31.012185807099545  route 1 31.012185807099545  equal
 q88 least: route 2 'IA'  route 1 'IA'  equal
 q88 most: route 2 'DC'  route 1 'DC'  equal
 q88 n_places: route 2 51  route 1 51  equal
+q90 oil12: route 2 4.005  route 1 4.005  equal
+q90 oil13: route 2 3.8366666666666664  route 1 3.8366666666666664  equal
+q90 oil14: route 2 3.502  route 1 3.502  equal
+q90 oil15: route 2 2.4303333333333335  route 1 2.4303333333333335  equal
+q90 oil16: route 2 2.349  route 1 2.349  equal
+q90 oil17: route 2 2.659333333333333  route 1 2.659333333333333  equal
+q90 oil18: route 2 3.3346666666666667  route 1 3.3346666666666667  equal
+q90 oil19: route 2 2.957333333333333  route 1 2.957333333333333  equal
+q90 oil20: route 2 2.1373333333333333  route 1 2.1373333333333333  equal
+q90 oil21: route 2 3.275  route 1 3.275  equal
+q90 oil22: route 2 5.257333333333333  route 1 5.257333333333333  equal
+q90 oil23: route 2 4.329  route 1 4.329  equal
+q90 oil24: route 2 3.4979999999999998  route 1 3.4979999999999998  equal
 q90 oil26: route 2 6.126  route 1 6.126  equal
+q90 oil_oct_next_year: route 2 '2022'  route 1 '2022'  equal
+q90 oil_oct_rank_2026: route 2 1  route 1 1  equal
 q90 oil_pct: route 2 72.98569277108433  route 1 72.98569277108433  equal
 q90 oil_winter: route 2 4.011269230769231  route 1 4.011269230769231  equal
+q90 propane12: route 2 2.199666666666667  route 1 2.199666666666667  equal
+q90 propane13: route 2 2.3573333333333335  route 1 2.3573333333333335  equal
+q90 propane14: route 2 2.3815  route 1 2.3815  equal
+q90 propane15: route 2 1.9223333333333332  route 1 1.9223333333333332  equal
+q90 propane16: route 2 2.018333333333333  route 1 2.018333333333333  equal
+q90 propane17: route 2 2.299  route 1 2.299  equal
+q90 propane18: route 2 2.387  route 1 2.387  equal
+q90 propane19: route 2 1.8419999999999999  route 1 1.8419999999999999  equal
+q90 propane20: route 2 1.7796666666666667  route 1 1.7796666666666667  equal
+q90 propane21: route 2 2.646  route 1 2.646  equal
+q90 propane22: route 2 2.6633333333333336  route 1 2.6633333333333336  equal
+q90 propane23: route 2 2.3863333333333334  route 1 2.3863333333333334  equal
+q90 propane24: route 2 2.416  route 1 2.416  equal
 q90 propane26: route 2 2.6359999999999997  route 1 2.6359999999999997  equal
 q90 propane_pct: route 2 8.701030927835053  route 1 8.701030927835053  equal
 q90 propane_winter: route 2 2.5526153846153843  route 1 2.5526153846153843  equal
@@ -83,4 +111,4 @@ q100 max26_day: route 2 '2026-01-25'  route 1 '2026-01-25'  equal
 q100 mean_pct: route 2 -4.161046861567952  route 1 -4.161046861567952  equal
 q100 min26: route 2 246.9406  route 1 246.9406  equal
 q100 min26_day: route 2 '2026-03-22'  route 1 '2026-03-22'  equal
-85 figures recounted, 0 differ
+113 figures recounted, 0 differ

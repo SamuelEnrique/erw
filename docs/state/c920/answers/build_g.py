@@ -229,12 +229,19 @@ def main():
                     rows.append(row(T, r.entity, r.variable, r.ts_utc, r.value, f"{nm}{y[2:]}", d))
             if "2025-10-01" <= d <= "2026-03-31":
                 rows.append(row(T, r.entity, r.variable, r.ts_utc, r.value, f"{nm}_w", d))
+            if d[5:7] == "10" and d[8:10] <= "21" and "2012" <= d[:4] <= "2024":
+                rows.append(row(T, r.entity, r.variable, r.ts_utc, r.value, f"{nm}{d[2:4]}", d))
         spec += [["mean", f"{nm}26", f"{nm}26"], ["mean", f"{nm}25", f"{nm}25"], ["pct", f"{nm}_pct", f"{nm}26", f"{nm}25"], ["count", f"{nm}26_weeks", f"{nm}26"],
                  ["mean", f"{nm}_winter", f"{nm}_w"], ["count", f"{nm}_winter_weeks", f"{nm}_w"]]
+        spec += [["mean", f"{nm}{y:02d}", f"{nm}{y:02d}"] for y in range(12, 25)]
     f = answer("q90", "Did heating oil and propane get dearer this winter than last?", "", spec, rows, [T],
                "EIA's State Heating Oil and Propane Program, US residential price with delivery, dollars a gallon. EIA surveys it from October to March only; the table's last week is 19 October 2026, so 'this winter' is its first three weeks (5, 12 and 19 October 2026) against the same weeks of 2025 (6, 13 and 20 October). Last winter is October 2025 to March 2026.")
+    octs = {y: f[f"oil{y % 100:02d}"] for y in range(2012, 2027)}
+    od = sorted(octs, key=lambda y: -octs[y])
+    A["q90"]["figures"].update({"oil_oct_rank_2026": od.index(2026) + 1, "oil_oct_next_year": str(od[1] if od[0] == 2026 else od[0]), "oil_oct_years": len(octs)})
     A["q90"]["sentence"] = (f"Heating oil yes, propane a little: in the first three weeks of October 2026 heating oil cost ${f['oil26']:.2f} a gallon, {f['oil_pct']:+.1f}% on the same weeks of 2025, "
-                            f"and propane ${f['propane26']:.2f}, {f['propane_pct']:+.1f}%. Last winter's average (October to March): heating oil ${f['oil_winter']:.2f}, propane ${f['propane_winter']:.2f}. EIA's survey after 19 October is not in the warehouse.")
+                            f"and propane ${f['propane26']:.2f}, {f['propane_pct']:+.1f}%. Of the Octobers from 2012, heating oil's 2026 ranks {od.index(2026) + 1} (next {od[1] if od[0] == 2026 else od[0]}, ${octs[od[1] if od[0] == 2026 else od[0]]:.2f}). "
+                            f"Last winter's average (October to March): heating oil ${f['oil_winter']:.2f}, propane ${f['propane_winter']:.2f}. EIA's survey after 19 October is not in the warehouse.")
 
     # ================= M. Building and closing
     T = "eia860m_operating_generators"

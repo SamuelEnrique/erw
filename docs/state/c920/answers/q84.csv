@@ -1,5 +1,5 @@
 # Chain 920, q84: How many hours of 2026 did Texas's demand pass 80 GW, against 2025?
-# Built by docs/state/c920/answers/build_g.py, 2026-12-15T13:41:30Z
+# Built by docs/state/c920/answers/build_g.py, 2026-12-15T13:45:33Z
 # Careful: ERCOT's balancing area in EIA-930, hourly demand, Central time; 2026 to 13 December, 2025 the whole year. The table's hours begin in July 2018; each year's busiest hour from 2019 to 2025 is set beside 2026's. Temperature: NOAA's statewide average for Texas, June to August; weather is not separated from growth.
 # eia930_ba_demand_hourly: Retrieved: 20261215T061040Z (UTC) by warehouse/connectors/eia930_region_hourly.py
 # eia930_ba_demand_hourly: Source: eia:gridmonitor/sixMonthFiles EIA-930 six-month files (Hourly Electric Grid Monitor), https://www.eia.gov/electricity/gridmonitor/about

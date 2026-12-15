@@ -168,6 +168,12 @@ def main():
         a = mean([v for d, v in x.items() if "2025-10-01" <= d <= "2025-10-21"]); b = mean([v for d, v in x.items() if "2026-10-01" <= d <= "2026-10-21"])
         put("q90", f"{nm}26", b); put("q90", f"{nm}_pct", (b / a - 1) * 100)
         put("q90", f"{nm}_winter", mean([v for d, v in x.items() if "2025-10-01" <= d <= "2026-03-31"]))
+        octs = {y: mean([v for d, v in x.items() if d[:4] == str(y) and d[5:7] == "10" and d[8:10] <= "21"]) for y in range(2012, 2027)}
+        for y in range(2012, 2025):
+            put("q90", f"{nm}{y % 100:02d}", octs[y])
+        if nm == "oil":
+            od = sorted(octs, key=lambda y: -octs[y])
+            put("q90", "oil_oct_rank_2026", od.index(2026) + 1); put("q90", "oil_oct_next_year", str(od[1] if od[0] == 2026 else od[0]))
 
     # q91 to q95: EIA-860M
     op = list(rows("eia860m_operating_generators"))

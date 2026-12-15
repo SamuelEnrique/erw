@@ -1,5 +1,5 @@
 # Chain 920, q86: Did businesses' electricity get dearer this year, as homes' did?
-# Built by docs/state/c920/answers/build_g.py, 2026-12-15T13:41:30Z
+# Built by docs/state/c920/answers/build_g.py, 2026-12-15T13:45:33Z
 # Careful: US average price by sector (the table holds USD/MWh; a tenth of it is cents a kWh), January to September of each year, each month weighted by the sector's sales that month; dollars of each year, not adjusted for inflation. Commercial: shops, offices, schools; industrial: factories and mines.
 # eia_retail_electricity_prices: Rebuilt from the ERW archive by warehouse/archive/restore.py, as of run 20261210T065912Z-github (2026-12-10T06:59:12Z); that run's own header of the table follows
 # eia_retail_electricity_prices: Retrieved: 20261210T054300Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2
