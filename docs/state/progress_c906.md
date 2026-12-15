@@ -201,6 +201,9 @@ worktree `erw-w2-c906`.
   3.14, 441 passed; 3.12, 429 passed; the documents' readers 245 OK.
 - 00:02 Merged into `wip/c906-large-load` (`6d3136274`, no conflict): 3.14, 459 passed; 3.12, 447 passed; the
   note's readers 236 OK. Rows C906-1 and C906-2 name the new heads.
+- 00:04 On C906-2's head (`fad08e4c2`, C906-1 inside it): the nine repository test modules that touch the private
+  package or its documents (177, 181, 233, 24003, 5162, 5170, 5173, 72, 90), 179 tests OK. The whole suite again,
+  from 00:04, since its last run predates the two seal mends.
 
 ## To finish
 
