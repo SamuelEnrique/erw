@@ -34,6 +34,12 @@ Energy Research Warehouse (ERW). Sessions 25000 to 25999 (25000 checked free: no
 - 12:39: route 2 recounts 103 figures by the csv module, 0 differ, after one tie mended in route 1: at 00:00 UTC on 15 May 2026 CAISO's clean output exactly equalled use (`4faeacc92`).
 - 12:41: round Y4 registered (`b31d8d023`), nine readers running.
 - 12:46: round Y4 scored (`feafe5f77`): the month bills peak and the gas price homes paid pass R4 3/3, and no reader would pass either on; Texas's batteries and West Texas below zero are trade notes, each passed on by 6 of 6 professionals; controls hold (Thanksgiving 3, negative 0). One true fault was found and mended: q70's count of states (CO and NM had been dropped by a 2026 filter, and Maine peaks in March). Route 2 now recounts 106 figures, 0 differ.
+- 12:48: q68 reads every year from 2001 (2026 the dearest January to July, in dollars of each year), q70 summer and winter peaks for every state; route 2 now 185 figures, 0 differ (`386ff8c33`).
+- 12:50 to 12:52: Part F specs (`build_specs_f.py`, 99 figure checks, all equal) and twelve stills (`3ad73670c`, `99714f549`). PostFilm gains `nameI` and `nameV`: a series named beside a chosen point, or at a chosen height.
+- 13:04: Part F films, both chart types, square and Reels: 11 pass `check_post_film --strict` (`2869e7fd5`). West Texas bars in Reels is not offered: still 27% empty after three mends.
+- 13:00 to 13:18: first-5-seconds check, fifteen agents (films 18 to 32): all say what each chart measures. Two rounds of mends (`3a272da95`, `6f706fce7`, `fb17e68cc`). The map names Maine and lights winter states within five seconds; the West names stand as a legend clear of the lines; the West bars carry their values without ticks the bars pass; the ticker says "the real-time price".
+- 13:19: Part F scored and kept in `candidates.md` (`d95729df2`). 13:20: the review page ranks Part F in, at 6, 7, 10 and 13; for the ruling, the gas table ends in July (retrieved 21 October) and Maine's tile (`154ae17f2`).
+- Chain 900's request of 15 December: from C920-3 on, landing rows go on this branch (`docs/state/landing_request_window1.md` here, not on main), and this window takes no snapshots. Chain 900 reads them by `git diff origin/main...origin/wip/c920-yearend`.
 
 ## Where things are
 
@@ -46,5 +52,5 @@ Energy Research Warehouse (ERW). Sessions 25000 to 25999 (25000 checked free: no
 
 ## Next
 
-- Part F, C and D: specs and stills for the bill's peak month and the gas price, and for the trade note West Texas below zero; films for the three; checks and first-5-seconds agents; `candidates.md`, `film_checks.md` and the review page; then row C920-3 with snapshots.
-- Then a further twenty questions (Part G), the same way.
+- Row C920-3 on this branch, after the tree-walking tests and a merge-tree check against origin/main.
+- Then a further twenty questions (Part G, q81 to q100), the same way: questions committed first, two routes, round Y5, stills, films, checks.
