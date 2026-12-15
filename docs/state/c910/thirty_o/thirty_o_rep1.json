@@ -1,0 +1,9 @@
+{"qa01": {"subject": "price spikes", "question": "What was the highest 15-minute real-time price at ERCOT's Houston hub in August 2025, and on which day and at what time did it come?"},
+ "qb03": {"subject": "retail prices", "question": "How did the average commercial electricity price in California change from 2023 to 2025, in cents per kWh?"},
+ "qb05": {"subject": "forecast", "question": "How much tax equity will flow into Texas storage projects next year?"},
+ "qc01": {"subject": "retirements", "question": "How many MW of coal generating capacity does EIA's latest monthly inventory list as planned to retire in 2026, and in which states?"},
+ "qd01": {"subject": "curtailment", "question": "What share of CAISO's solar output was curtailed from March to May 2025?"},
+ "qd02": {"subject": "curtailment", "question": "On which single day of 2025 did CAISO curtail the most wind and solar, and how many MWh?"},
+ "qe01": {"subject": "hub spread", "question": "In 2025, in how many hours did the day-ahead price at ERCOT's Houston hub exceed the West hub's by more than $20/MWh?"},
+ "qf01": {"subject": "load cost and emissions", "question": "A 75 MW load in ERCOT drawing only from 8 p.m. to 6 a.m. Central through 2025: what did its real-time energy cost at the North hub, and its tons of CO2 at the grid's average rate?"},
+ "qf02": {"subject": "retail rates", "question": "Which state had the lowest average industrial electricity price in 2025, and what was it in cents per kWh?"}}
