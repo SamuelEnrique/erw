@@ -66,11 +66,15 @@ Energy Research Warehouse (ERW). Sessions 25000 to 25999 (25000 checked free: no
 - About 20:39: Part J answered, 18 of 20, q147 (weekly gasoline sold) and q160 (heating assistance) refused by name (`daca00b62`). Route 2: 62 figures, 0 differ. Days of `eia930_daily_demand` are EIA's Eastern day (8 March has 23 hours), so q148 compares mean MW; Y7's words table said "local day", corrected in `preregistered_y8.md` (Part I's figures stand).
 - About 20:36 to 20:45: round Y8 (`d03468a1f` registered, `c407b1ef0` scored). Valid: Thanksgiving 3/3, negative 0, queue 0. The emergency oil reserve survived R0 and passed R4 3/3, with nine stops of nine and eight pass-ons. Every other candidate died; Virginia and jet fuel stopped every professional. The commit message of `c407b1ef0` calls the reserve the first to survive R0: wrong, it is the fifth (the map, diesel, the price since 2020, heating oil); `round_y8.md` is corrected. Faults checked: Canada's net in 2019 to 2022 was 42 to 53 million MWh; Virginia's industrial sales fell 1.7%; the reserve's fall began in the week to 27 March.
 - 20:46 to 20:57: Part J specs (`build_specs_j.py`, 18 checks equal), four stills, four films (4 of 4 pass `check_post_film --strict` after mends: the square bars film's empty space, a note that never faded in, the Reels bars film's figure run through by the tall bars, found on its sheet), first-5-second agents for films 62 and 63 (both said what the chart measures), answers word for word in `posts/first5_j.md`. Part J in `candidates.md` (J1, the reserve), `film_checks.md` and the review page: the reserve is item 1, Virginia and jet fuel 28 and 29 for the trade, one ruling (the table ends on 4 December) (`610222b20` and the next commit).
+- About 21:00: row C920-7 on this branch (`d6c5abc21`), head 734cb6418 (origin/main 190f8c3d1 already merged); tree-walking tests 937 pass, 5 fail as on main. Chain 900 told.
+- 20:58: Part K, twenty more questions (q161 to q180), committed before any table was opened for them (`734cb6418`).
+- About 21:08 to 21:10: Part K answered, all twenty (`7f0585d26`, `e153f902f`). Route 2: 85 figures, 0 differ. q176 now compares every year from 2001: 2026 is the only year in which wind and utility solar made more than nuclear from January to September (1.100; 2025 0.978). Nuclear made more than coal in 2020 and every year from 2023, so q175 is not new.
+- 21:11: round Y9 registered before any reader (`3e3d2f68c`): nine Part K candidates, controls word for word; nine readers launched.
 
 ## Where things are
 
-- Questions and answers: `docs/state/c920/questions_40.md`, `questions_20.md`, `questions_f.md`, `questions_g.md`, `questions_h.md`, `questions_i.md`, `questions_j.md`, `docs/state/c920/answers/` (`build.py`, `build20.py`, `build_f.py`, `build_g.py`, `build_h.py`, `answers.json`, `answers20.json`, `answersF.json`, `answersG.json`, `answersH.json`, `answersI.json`, `answersJ.json`).
-- Reader rounds: `docs/reviews/yearend-2026-12-15/` (`round_y1.md` to `round_y8.md`, `answers/`).
+- Questions and answers: `docs/state/c920/questions_40.md`, `questions_20.md`, `questions_f.md`, `questions_g.md`, `questions_h.md`, `questions_i.md`, `questions_j.md`, `questions_k.md`, `docs/state/c920/answers/` (`build.py`, `build20.py`, `build_f.py`, `build_g.py`, `build_h.py`, `answers.json`, `answers20.json`, `answersF.json`, `answersG.json`, `answersH.json`, `answersI.json`, `answersJ.json`, `answersK.json`).
+- Reader rounds: `docs/reviews/yearend-2026-12-15/` (`round_y1.md` to `round_y8.md`, `answers/`; round Y9 under way).
 - Scoring and the findings kept: `docs/state/c920/candidates.md`.
 - Specs and their builder: `motion/specs/posts/c920/`, `docs/state/c920/posts/build_specs.py`, `build_specs20.py`, `build_specs_f.py`, `build_specs_g.py`, `build_specs_h.py`, `build_specs_i.py`, `build_specs_j.py`.
 - Stills, films, frames: `docs/research/motion/posts/c920/`. Film checks: `docs/state/c920/posts/film_checks.md`.
@@ -78,5 +82,5 @@ Energy Research Warehouse (ERW). Sessions 25000 to 25999 (25000 checked free: no
 
 ## Next
 
-- Row C920-7 on this branch (Part J), then tell chain 900.
-- Then Part K (q161 to q180), the same way; first-5-second films from 64.
+- Score round Y9 (`round_y9.md`), then Part K's specs, stills and films; first-5-second films from 64.
+- Then row C920-8, and Part L (q181 to q200).
