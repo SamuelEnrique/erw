@@ -1,0 +1,2 @@
+HB_NORTH 2025-01-01 2026-01-01 days 365 mean_hr 9.613715 dam 32.942895 gas_days 247 gas_mean 3.518623 ratio 9.362438 high (32.00419463087248, datetime.date(2025, 7, 30)) low (1.4254563894523327, datetime.date(2025, 1, 18)) hours_per_day [23, 24, 25]
+HB_WEST 2025-08-01 2025-09-01 days 31 mean_hr 14.465527 dam 42.105833 gas_days 21 gas_mean 2.912857 ratio 14.455166 high (31.610046457607435, datetime.date(2025, 8, 19)) low (8.303256070640177, datetime.date(2025, 8, 6)) hours_per_day [24]

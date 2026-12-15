@@ -1,0 +1,48 @@
+====================================================================================================
+nb04 | What implied heat rate did ERCOT's North hub day-ahead price and Henry Hub gas give over 2025?
+log: research: implied_heat_rate picked (its words: heat rate, ercot, implied) || research: the Python file printed 8 numbers, all matched; Stata not run here (no Stata on this machine)
+id: implied_heat_rate | answers: What implied heat rate did ERCOT's North hub's day-ahead price give against Henry Hub gas over 2025? (the period named, 2025)
+sentence: Over 2025, ERCOT's North hub's day-ahead price gave an implied heat rate of 9.61 MMBtu per MWh against Henry Hub gas, the mean of 365 daily values; as a ratio of the means, USD 32.94 per MWh over USD 3.52 per MMBtu, it is 9.36. Its highest day was 32.00 on 30 July 2025 and its lowest 1.43 on 18 January 2025
+why: The warehouse's own rule (the trader view's implied heat rate): each operating day's day-ahead daily mean at the hub (ercot_all_hub_prices_history, hourly, Central prevailing time, read only when every hour is held) over Henry Hub's spot price (eia_fuel_spot_prices, EIA) of that day, else of the newest trading day up to 4 days before. The period named, 2025. The figure first given is the mean of the daily values; the ratio of the means divides the mean of the daily day-ahead means by the mean of the 247 Henry Hub trading days in the period, so a weekend does not repeat Friday's gas price. Left out: it is not any plant's heat rate, and it ignores the basis between Henry Hub, in Louisiana, and the gas a Texas plant burns, which the ERW does not hold.
+numbers: {"days": 365, "mean_heat_rate": 9.61371525603944, "dam_mean_usd": 32.94289472702005, "gas_trading_days": 247, "gas_mean_usd": 3.5186234817813764, "ratio_of_means": 9.362438151621163, "high_heat_rate": 32.00419463087248, "high_day": "2025-07-30", "low_heat_rate": 1.4254563894523327, "low_day": "2025-01-18"}
+python all matched: True | 8 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "ercot_all_hub_prices_history", "publisher": "ERCOT", "license": "public", "read": "2026-09-26"}
+table: {"table": "eia_fuel_spot_prices", "publisher": "EIA", "license": "public", "read": "2026-12-13"}
+seconds: 7.3
+====================================================================================================
+h2 | What was the implied heat rate at ERCOT's West hub in August 2025?
+log: research: implied_heat_rate picked (its words: heat rate, ercot, implied) || research: the Python file printed 8 numbers, all matched; Stata not run here (no Stata on this machine)
+id: implied_heat_rate | answers: What implied heat rate did ERCOT's West hub's day-ahead price give against Henry Hub gas over August 2025? (the period named, August 2025)
+sentence: Over August 2025, ERCOT's West hub's day-ahead price gave an implied heat rate of 14.47 MMBtu per MWh against Henry Hub gas, the mean of 31 daily values; as a ratio of the means, USD 42.11 per MWh over USD 2.91 per MMBtu, it is 14.46. Its highest day was 31.61 on 19 August 2025 and its lowest 8.30 on 6 August 2025
+why: The warehouse's own rule (the trader view's implied heat rate): each operating day's day-ahead daily mean at the hub (ercot_all_hub_prices_history, hourly, Central prevailing time, read only when every hour is held) over Henry Hub's spot price (eia_fuel_spot_prices, EIA) of that day, else of the newest trading day up to 4 days before. The period named, August 2025. The figure first given is the mean of the daily values; the ratio of the means divides the mean of the daily day-ahead means by the mean of the 21 Henry Hub trading days in the period, so a weekend does not repeat Friday's gas price. Left out: it is not any plant's heat rate, and it ignores the basis between Henry Hub, in Louisiana, and the gas a Texas plant burns, which the ERW does not hold.
+numbers: {"days": 31, "mean_heat_rate": 14.465526638091431, "dam_mean_usd": 42.10583333333333, "gas_trading_days": 21, "gas_mean_usd": 2.912857142857143, "ratio_of_means": 14.455165931011933, "high_heat_rate": 31.610046457607435, "high_day": "2025-08-19", "low_heat_rate": 8.303256070640177, "low_day": "2025-08-06"}
+python all matched: True | 8 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "ercot_all_hub_prices_history", "publisher": "ERCOT", "license": "public", "read": "2026-09-26"}
+table: {"table": "eia_fuel_spot_prices", "publisher": "EIA", "license": "public", "read": "2026-12-13"}
+seconds: 5.8
+====================================================================================================
+h3 | What was ERCOT's implied heat rate over June to August 2024?
+log: research: implied_heat_rate picked (its words: heat rate, ercot, implied) || research: the Python file printed 8 numbers, all matched; Stata not run here (no Stata on this machine)
+id: implied_heat_rate | answers: What implied heat rate did ERCOT's hub average's day-ahead price give against Henry Hub gas over June to August 2024? (the period named, June to August 2024)
+sentence: Over June to August 2024, ERCOT's hub average (the question names no hub, so the hub average is read)'s day-ahead price gave an implied heat rate of 13.93 MMBtu per MWh against Henry Hub gas, the mean of 92 daily values; as a ratio of the means, USD 29.76 per MWh over USD 2.18 per MMBtu, it is 13.62. Its highest day was 51.43 on 6 August 2024 and its lowest 7.29 on 8 June 2024
+why: The warehouse's own rule (the trader view's implied heat rate): each operating day's day-ahead daily mean at the hub (ercot_all_hub_prices_history, hourly, Central prevailing time, read only when every hour is held) over Henry Hub's spot price (eia_fuel_spot_prices, EIA) of that day, else of the newest trading day up to 4 days before. The period named, June to August 2024. The figure first given is the mean of the daily values; the ratio of the means divides the mean of the daily day-ahead means by the mean of the 63 Henry Hub trading days in the period, so a weekend does not repeat Friday's gas price. Left out: it is not any plant's heat rate, and it ignores the basis between Henry Hub, in Louisiana, and the gas a Texas plant burns, which the ERW does not hold.
+numbers: {"days": 92, "mean_heat_rate": 13.929689893897203, "dam_mean_usd": 29.76032608695652, "gas_trading_days": 63, "gas_mean_usd": 2.1846031746031747, "ratio_of_means": 13.622760615260196, "high_heat_rate": 51.43214936247723, "high_day": "2024-08-06", "low_heat_rate": 7.2864159891598925, "low_day": "2024-06-08"}
+python all matched: True | 8 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "ercot_all_hub_prices_history", "publisher": "ERCOT", "license": "public", "read": "2026-09-26"}
+table: {"table": "eia_fuel_spot_prices", "publisher": "EIA", "license": "public", "read": "2026-12-13"}
+seconds: 6.0
+====================================================================================================
+h4 | What is the heat rate of ERCOT's combined-cycle plants?
+log: research: not answered (none: [])
+REFUSED: The warehouse holds no table that answers this question as it is asked.
+seconds: 0.0
+====================================================================================================
+h5 | What was the Henry Hub spot price over 2025?
+log: research: spot_price_day picked (its words: wti, spot) || research: the Python file printed 6 numbers, all matched; Stata not run here (no Stata on this machine)
+id: spot_price_day | answers: What was the mean spot price of Henry Hub natural gas over 2025, how did it move, and against 2024?
+sentence: Henry Hub natural gas averaged USD 3.52 per MMBtu over the 247 trading days of 2025, up 60.6% from USD 2.19 in 2024; it rose from USD 3.65 on 2025-01-02 to USD 4.00 on 2025-12-31, its highest USD 9.86 on 2025-01-17 and its lowest USD 2.65 on 2025-06-13
+why: EIA's daily spot price, series RNGWHHD, USD per MMBtu, as the warehouse holds it: the plain mean of the trading days of 2025, and of 2024 (251 trading days). Days without a published value are not in the table and are not filled.
+numbers: {"days": 247, "mean_usd": 3.5186234817813764, "first_day": "2025-01-02", "first_usd": 3.65, "last_day": "2025-12-31", "last_usd": 4.0, "move_usd": 0.35, "high_usd": 9.86, "high_day": "2025-01-17", "low_usd": 2.65, "low_day": "2025-06-13", "days_before": 251, "mean_before_usd": 2.190478087649402, "mean_change_pct": 60.632672}
+python all matched: True | 6 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "eia_fuel_spot_prices", "publisher": "EIA", "license": "public", "read": "2026-09-29"}
+seconds: 0.7
