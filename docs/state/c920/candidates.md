@@ -450,3 +450,84 @@ The questions are in `questions_h.md`, committed before any table was opened for
 - Failed the panel: q101 (Christmas and the wind), q105 (electric cars), q106 (gasoline by coast), q113 (smart meters), q119 (the cleanest hour).
 - Refused by name: q109 and q120.
 - Not sent to the panel, for the reasons in the table: the other answers.
+
+## Part I: the 20 answers (q121 to q140)
+
+The questions are in `questions_i.md`, committed before any table was opened for them. Route 1 is `answers/build_i.py`. Route 2 is `count_csv_i.py`, which recounted 78 figures with the csv module: 0 differ. Eighteen were answered and two refused by name (the commit of the answers says 17 and 3; `progress_c920.md` records the correction). The nine for the panel were chosen before the round (`batch7.md`); the six tests below were written into this table after it. The answers were read in round Y7 (`docs/reviews/yearend-2026-12-15/round_y7.md`).
+
+| Q | Finding, short | Q | C | B | P | O | T | To panel? | Panel (Y7) |
+|---|---|---|---|---|---|---|---|---|---|
+| q121 | WTI from January to 8 December 2026 $87.13 a barrel, +32.1% on 2025; dearest day 7 April ($114.58) | y | part | part | n | y | y | yes | T3: dead |
+| q122 | Henry Hub 2026 $3.39, -3.0%; its dearest day 23 January ($30.72) | part | n | y | n | y | part | yes | T4: dead, the outsider "cannot say" |
+| q123 | gasoline cheaper at Christmas than in the summer before in 25 of 35 years; 2025 $2.85 against $3.14 | y | y | y | y | y | y | yes | T6: R4 3 of 3, outsider only |
+| q124 | the household kWh from January to September 2026: HI 46.6 cents, ND 12.6, the US 18.2 | y | y | n | y | y | n | no: a known ranking | |
+| q125 | gasoline use 2026 -1.7% on 2025, -5.9% on 2019 | y | part | part | y | y | n | no: nothing moved | |
+| q126 | propane in winter 1.7 times summer, 2017 to 2021 | y | y | n | y | y | n | no: the series ends in 2021 | |
+| q127 | last winter's quietest day was Christmas, 10.0 million MWh, 16% below the median day; busiest 27 January, 14.5 | y | y | part | y | y | y | yes | T1: R4 3 of 3, outsider only |
+| q128 | the average home used 1,162 kWh in July, 893 in December | y | y | part | y | y | part | no: q127 holds the season | |
+| q129 | homes spent 1.9 times as much heating as cooling (RECS 2020) | y | y | y | y | y | n | no: 2020 data | |
+| q130 | the poorest households spent 16.1% of income on home energy in 2022, those at 150% of area median or more 1.4%; $1,999 against $2,813 | y | y | y | y | y | part | yes | T7: R4 3 of 3, 6 of 9 stops, 2 pass-ons |
+| q131 | 211 coal plants, 181.8 GW, still running in 40 states | part | n | part | n | y | part | yes, with q132 | T8: dead |
+| q132 | coal units 46 years old on average, gas 26 | y | y | part | n | y | n | with q131 | T8: dead |
+| q133 | dams made 6.3% less than the decade's average, January to September 2026 | y | n | n | n | y | n | no: nothing moved | |
+| q134 | wind made 58.5% of the electricity made in Iowa in 2025, 10.4% across the US; ten states a quarter or more | y | y | y | n | y | part | yes | T10: R4 3 of 3, outsider only |
+| q135 | wind and sun made over a third of the lower 48's power in 137 hours of 2026, 28 in the same hours of 2025 | part | n | part | n | part | y | yes | T11: dead, the outsider "cannot say" |
+| q136 | power plants' CO2 2026 -1.5% | y | n | n | n | y | y | no: a small move | |
+| q137 | the US a net exporter of oil and fuels, 4,228 thousand barrels a day, January to July 2026 | y | part | part | n | y | n | yes | T12: dead |
+| q138 | PJM's energy prices | | | | | | | refused: no public table holds them; pjm_rpm_capacity_prices is internal | |
+| q139 | Nevada's solar made 4,931 kWh for each resident in 2025; the US 1,151 | part | part | part | n | y | n | no: q134 carries the states | |
+| q140 | electricity use per person, China against India | | | | | | | refused: no table holds either country's population | |
+
+## The findings kept from Part I: three filmed, one a still
+
+**I1. Home energy as a share of income (q130).**
+- **Finding:** In 2022 the poorest American households, those under 30% of their area's median income, spent 16.1% of their income on home energy. Households at 150% of their area's median income or more spent 1.4%. In dollars the gap is small: $1,999 a year against $2,813. By state, the poorest spent from 26.4% in Maine to 9.7% in Washington, and from $1,325 a year (Washington) to $3,292 (Alaska).
+- **The one number:** 16.1%, against 1.4%.
+- **Why now:** winter bills, and help with heating paid in the cold months.
+- **Source line:** "Source: DOE, Low-Income Energy Affordability Data (LEAD), 2022, the latest year held, via ERW (doe_lead_energy_burden). Home energy: electricity, gas and other home fuels. Each group's yearly energy cost over its income, the 50 states and DC; a household's group is its income against the median of its area."
+- **Be careful about:**
+  - 2022 is the newest year LEAD holds; the post says it;
+  - the top group is 150% of area median and over (35.0 million households), not "the rich";
+  - each share is the group's summed cost over its summed income, not a mean of shares.
+- **Readers:** R4 in 3 of 3 draws, with 6 of 9 stops, the most in Part I, and the only candidate two readers would pass on (both outsiders, "to the school social worker", O d2 and O d3).
+- **Stills and films:** `burden_bars` (six income groups), `burden_map` (the poorest's share, each state). Still only: `burden_cost_map`.
+- **The map's measures, proposed:**
+  1. The poorest's share of income: drawn and filmed.
+  2. The poorest's dollars a year: drawn as a still. It shows why the share differs: Alaska pays the most dollars, Maine the largest share.
+  3. The gap between the poorest's share and the top group's, each state: not drawn. Part I counted only the poorest group state by state.
+
+**I2. Christmas, the quietest day of last winter (q127).**
+- **Finding:** From 1 December 2025 to 28 February 2026, the lower 48 states used the least electricity on Christmas Day: 10.0 million MWh, 16% less than the median winter day (11.9 million). The busiest day was 27 January 2026, 14.5 million, 21% above the median.
+- **The one number:** 16% less on Christmas Day.
+- **Why now:** Christmas.
+- **Source line:** "Source: EIA, Hourly Electric Grid Monitor (EIA-930), daily demand of the lower 48 states, via ERW (eia930_daily_demand). Each day as EIA counts it, 1 December 2025 to 28 February 2026; the median day is the middle of the 90."
+- **Be careful about:** one winter; a day as EIA counts it, not a calendar day in every time zone; "the median winter day", not "typical".
+- **Readers:** R4 in 3 of 3 draws, the outsider only; no professional stopped ("a holiday is quiet").
+- **Stills and films:** `xmas_run` (the 90 days, with the median day dashed), `xmas_bars` (Christmas, the median day, 27 January).
+
+**I3. Gasoline at Christmas against the summer (q123).**
+- **Finding:** In 25 of the 35 years from 1991 to 2025, regular gasoline cost less in the second half of December than in the summer months (June to August) before. The median gap was 6.4%. In 2025: $2.85 at Christmas against $3.14 in summer, 29 cents (9.2%) less.
+- **The one number:** 25 of 35 years.
+- **Why now:** the drive home for Christmas.
+- **Source line:** "Source: EIA, weekly retail price of regular gasoline, US average, via ERW (eia_retail_fuel_prices). Christmas: the weeks dated 15 to 31 December; summer: the weeks of June to August of the same year. Dollars a gallon, not adjusted for inflation."
+- **Be careful about:** a seasonal pattern (summer blends, driving season), not a forecast; dearer at Christmas in 10 years, 2020 and 2021 among them.
+- **Readers:** R4 in 3 of 3 draws, the outsider only.
+- **Stills and films:** `gas_xmas_run` (every year from 1991, both prices), `gas_xmas_bars` (summer and Christmas 2024 and 2025).
+
+**I4. Wind's share by state (q134), a still.**
+- **Finding:** In 2025 wind made 58.5% of the electricity made in Iowa, then South Dakota (58.2%), Kansas (47%) and Oklahoma (41%). Ten states made a quarter or more of their electricity from wind; across the US, 10.4%.
+- **The one number:** 58.5%.
+- **Why now:** the year's end; 2025 is the newest whole year.
+- **Source line:** "Source: EIA-923, net generation by state, all sectors, 2025, via ERW (eia_state_generation_monthly). Wind's share of the electricity made in each state, not of what it uses. Grey: no wind generation reported in every month of 2025."
+- **Be careful about:** made, not used (EIA-923 counts what the plants in a state make); California is left out of the words (its renewables are mostly solar).
+- **Readers:** R4 in 3 of 3 draws, the outsider only ("huh, really?", O d1).
+- **Stills:** `wind_map` (44 states with wind held all year, 7 grey), `wind_bars` (the US, then the ten states at a quarter or more). No film: three candidates take the films.
+- **The map's measures, proposed:**
+  1. Wind's share of the electricity made in the state: drawn.
+  2. Wind's share by bars, the ten states over a quarter and the US: drawn as the second still. Not a map, but it names the ten.
+  3. Wind's MWh for each resident: proposed, not drawn. It needs a join to the Census population that this chain has not checked state by state.
+
+**Dead in Part I.**
+- Failed the panel: q121 (oil), q122 (Henry Hub), q131 and q132 (coal), q135 (hours over a third), q137 (net exporter).
+- Refused by name: q138 and q140.
+- Not sent to the panel, for the reasons in the table: the other answers.

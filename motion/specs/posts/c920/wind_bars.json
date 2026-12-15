@@ -1,0 +1,126 @@
+{
+ "id": "wind_bars",
+ "kind": "bars",
+ "title": "In ten states wind made a quarter or more of the electricity made there in 2025; across the US, 10%",
+ "titleLines": 3,
+ "source": "Source: EIA-923, net generation by state, all sectors, 2025, via ERW (eia_state_generation_monthly). Wind's share of the electricity made in each state, not of what it uses. Grey: no wind generation reported in every month of 2025.",
+ "rows": [
+  {
+   "label": "US",
+   "value": 10.431,
+   "display": "10",
+   "tone": "mark",
+   "tick": true,
+   "name": "the United States"
+  },
+  {
+   "label": "MN",
+   "value": 25.4521,
+   "display": "25",
+   "tone": "ink",
+   "tick": true,
+   "name": "Minnesota"
+  },
+  {
+   "label": "WY",
+   "value": 27.9202,
+   "display": "28",
+   "tone": "ink",
+   "tick": true,
+   "name": "Wyoming"
+  },
+  {
+   "label": "NE",
+   "value": 29.3326,
+   "display": "29",
+   "tone": "ink",
+   "tick": true,
+   "name": "Nebraska"
+  },
+  {
+   "label": "CO",
+   "value": 30.0417,
+   "display": "30",
+   "tone": "ink",
+   "tick": true,
+   "name": "Colorado"
+  },
+  {
+   "label": "ND",
+   "value": 35.9079,
+   "display": "36",
+   "tone": "ink",
+   "tick": true,
+   "name": "North Dakota"
+  },
+  {
+   "label": "NM",
+   "value": 36.4844,
+   "display": "36",
+   "tone": "ink",
+   "tick": true,
+   "name": "New Mexico"
+  },
+  {
+   "label": "OK",
+   "value": 41.4631,
+   "display": "41",
+   "tone": "ink",
+   "tick": true,
+   "name": "Oklahoma"
+  },
+  {
+   "label": "KS",
+   "value": 47.1422,
+   "display": "47",
+   "tone": "ink",
+   "tick": true,
+   "name": "Kansas"
+  },
+  {
+   "label": "SD",
+   "value": 58.2095,
+   "display": "58",
+   "tone": "ink",
+   "tick": true,
+   "name": "South Dakota"
+  },
+  {
+   "label": "IA",
+   "value": 58.4835,
+   "display": "58",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "Iowa"
+  }
+ ],
+ "yMax": 64,
+ "lead": 1,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  }
+ ],
+ "ticker": {
+  "prefix": "",
+  "decimals": 0,
+  "suffix": "%",
+  "series": 0,
+  "words": "of the electricity made in 2025\ncame from wind,"
+ },
+ "tickerIn": true,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 4,
+   "tickerIn": true
+  }
+ },
+ "facts": {
+  "question": "q134"
+ },
+ "frames": 300
+}
