@@ -514,6 +514,14 @@ class CallBDeals(unittest.TestCase):
         self.assertIn("(Urenco) is Private, its owners and their shares in value", self.SRC)
         self.assertNotIn("Urenco's state shareholders", self.SRC)
 
+    def test_geothermal_try_4_policy_outlier_questions_events_offerings(self):
+        # C73 to C77: both readers of geothermal try 4 (6 and 6)
+        self.assertIn('"deadline); never the agency\'s own account of why it acted (that it follows an order or meets the nation\'s needs). "', self.SRC)
+        self.assertIn('"A change is never measured from a year or a month that stands apart from those beside it (the series\' high with "', self.SRC)
+        self.assertIn('"An open question\'s evidence bears on what it asks: a question on who else buys gives the buyers the notes name "', self.SRC)
+        self.assertIn('"Several acts of one kind by one agency in the span (its lease sales, its auctions) are one event with their "', self.SRC)
+        self.assertIn('"when the rows hold a listing or a listed company\'s offering of shares or notes, a third sentence on the largest of "', self.SRC)
+
     def test_a_fund_s_portfolio_company_is_private(self):
         # C71: BerQ RNG, a portfolio company of Lotus Infrastructure Partners, stood "Not stated" (RNG try 4)
         self.assertIn('"a company that investment funds own (a portfolio company of a private equity or infrastructure firm, a company "', self.SRC)
@@ -632,6 +640,31 @@ class PageTitles(unittest.TestCase):
 
     def test_a_title_of_its_own_is_kept(self):
         self.assertEqual(EV.page_title("CATURUS ANNOUNCES FINAL INVESTMENT DECISION", "", "x"), "CATURUS ANNOUNCES FINAL INVESTMENT DECISION")
+
+class RowAlreadyListed(unittest.TestCase):
+    """C72: a Capital row is listed among the twelve months unless one line already tells it."""
+
+    def setUp(self):
+        self.R = R
+
+    def ev(self, date, text):
+        return {"date": date, "text": {"text": text, "sources": ["S1"]}}
+
+    def test_a_line_naming_the_company_for_another_act_does_not_hold_its_offering(self):
+        row = {"date": "2026-05-14", "company": "Fervo Energy", "kind": "initial public offering", "amount": "2.174 billion USD"}
+        changed = [self.ev("2026-11-17", "Fervo Energy and Google agreed a framework for up to 3 GW of geothermal power.")]
+        self.assertFalse(self.R.row_already_listed(row, changed))
+
+    def test_a_line_telling_the_offering_holds_it(self):
+        row = {"date": "2026-05-14", "company": "Fervo Energy", "kind": "initial public offering", "amount": "2.174 billion USD"}
+        changed = [self.ev("2026-05-13", "Fervo Energy priced its initial public offering at USD 27 a share on the Nasdaq.")]
+        self.assertTrue(self.R.row_already_listed(row, changed))
+
+    def test_what_the_row_is_for_or_its_amount_in_its_month_holds_it(self):
+        row = {"date": "2026-01-20", "company": "NextEra Energy", "kind": "federal loan for the Duane Arnold restart", "amount": "1,200 million USD"}
+        self.assertTrue(self.R.row_already_listed(row, [self.ev("2026-01-20", "The Duane Arnold Energy Center won a loan for its restart.")]))
+        self.assertTrue(self.R.row_already_listed(row, [self.ev("2026-01", "A loan of USD 1,200 million closed for an Iowa plant.")]))
+        self.assertFalse(self.R.row_already_listed(row, [self.ev("2026-03", "A loan of USD 1,200 million closed for an Iowa plant.")]))
 
 
 if __name__ == "__main__":
@@ -863,4 +896,3 @@ class AmountsInMillions(unittest.TestCase):
     def test_the_assembly_calls_it(self):
         src = open(os.path.join(ROOT, "warehouse", "thesis", "run.py"), encoding="utf-8").read()
         self.assertIn("rounds[:] = amounts_in_millions(rounds, log)", src)
-
