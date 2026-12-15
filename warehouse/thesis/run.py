@@ -1121,6 +1121,12 @@ MARKET_RESEARCH_2 = (
     "or a filing to list (and whether that listing completed, was postponed or was withdrawn, with the date), a round or a "
     "loan, a construction start, a first operation, a supply or offtake agreement with a buyer (a technology company's "
     "power purchase agreement names the plant, the MW and the month). "
+    # chain 930 (C34, reader a of RNG try 2 of chain 930: Montauk Renewables' credit facility of up to USD 200 million of
+    # March 2026, in its own 10-Q, missing while a risk named the facility; the writer of the window read each listed
+    # company's 8-Ks and 10-Qs and found the year's financings there)
+    "For a listed company, read its own filings of the twelve months (a current report, a quarterly report) for its credit "
+    "facilities, notes, preferred stock and sales of tax credits, each with its size, its lender or buyer and its date as "
+    "the filing gives them. "
     # chain 825 (the verdicts on run 1a6cba: "32 uprates expected through 2026" was the regulator's 32 applications expected
     # through 2032; the uprate suppliers, where venture money enters, were absent)
     "Where the niche's projects pass through a regulator or an agency with its own published list or count (applications "
@@ -1130,7 +1136,11 @@ MARKET_RESEARCH_2 = (
     "(3) The open questions the sources themselves raise about this market: what is not yet known or not yet decided. "
     "(4) The law as it stands today: the federal and state laws, tax credits, loan authorities and rules in force that bear "
     "on the niche, each with the date it was enacted or last changed, so that no question a law has since answered is "
-    "written as open. "
+    "written as open; "
+    # chain 930 (C34, both readers of EV try 3 of chain 930: the charger credit (30C), ended for property placed in service
+    # after 30 June 2026, was missing from Policy, Risks and the twelve months)
+    "and every credit, grant program or rule bearing on the niche that ended, expired or was repealed from {since} to "
+    "today, with the date it ended as the law or the agency gives it. "
     + NEUTRAL + " " + GOOD_SOURCES + " Write notes: one fact per sentence, each cited, numbers and dates exactly as the source gives them.\n\n"
     "The first pass's notes:\n{notes}")
 

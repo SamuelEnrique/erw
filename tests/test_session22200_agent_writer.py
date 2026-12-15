@@ -423,6 +423,12 @@ class CallBDeals(unittest.TestCase):
         """C26, both readers of LNG try 2 of chain 930: the March export high "came after" the Strait of Hormuz closed."""
         self.assertIn("A series' value is never joined to an event by words of time", self.SRC)
 
+    def test_the_second_pass_reads_filings_and_what_ended(self):
+        """C34, RNG try 2 (Montauk's facility in its 10-Q) and EV try 3 (the 30C credit's end): the second research pass."""
+        text = R.MARKET_RESEARCH_2.format(today="15 December 2026", since="15 December 2025", notes="(notes)")
+        self.assertIn("read its own filings of the twelve months", text)
+        self.assertIn("that ended, expired or was repealed from 15 December 2025 to today", text)
+
     def test_a_sale_of_tax_credits_is_not_a_round(self):
         """C33, RNG try 2 (Aemetis's 45Z sale as a round) and EV try 3 (two small grants to Tesla as capital rows)."""
         self.assertIn("kind \\\"sale of tax credits\\\", never a round", self.SRC)
