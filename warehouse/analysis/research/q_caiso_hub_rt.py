@@ -200,3 +200,45 @@ def stata(nhead):
 
 
 SOURCE_PATH = os.path.abspath(__file__)
+
+
+# chain 910 (session 23122, the thirteenth thirty's oe01, a bank power trader's "What was the average real-time price at SP15 from 6 p.m. to
+# 9 p.m. Pacific across July 2025?", given the whole month). A daily window between two whole clock hours (read as the flat-load answer reads
+# one, q_flat_load_dollars_tons._window) keeps the quarter hours and the day-ahead hours that start inside it, on California's standard time,
+# UTC-8 all year, said so in the sentence; the window must hold 99 percent of its quarter hours over the period
+from q_flat_load_dollars_tons import _window as _window_122
+_compute_122 = compute
+_card_122 = card
+
+
+def compute(in_dir=None, question=None):      # noqa: F811
+    w = _window_122(question)
+    rows, meta = _compute_122(in_dir, question)
+    if not w:
+        return rows, meta
+
+    def local(utc):
+        return pd.Timestamp(utc[:19]) - LOCAL
+    rows = [r for r in rows if local(r["interval_start_utc"]).hour in w["hours"]]
+    p = _period(question)
+    n_days = int((p[1] - p[0]) / pd.Timedelta(days=1)) if p else len({local(r["interval_start_utc"]).date() for r in rows})
+    need = n_days * len(w["hours"]) * 4
+    have = sum(1 for r in rows if r["market"] == "real-time")
+    if have < FLOOR * need:
+        raise NoData(f"{meta['words']} holds {have:,} of the {need:,} real-time quarter hours {w['words']} at {meta['hub']}, under 99 percent; it is not read")
+    if not any(r["market"] == "day-ahead" for r in rows):
+        raise NoData(f"no day-ahead hours of {meta['hub']} {w['words']} are held for {meta['words']}")
+    meta.update({"need": need, "window": w["words"], "window_hours": len(w["hours"]),
+                 "asks": meta["asks"].replace(f" over {meta['words']},", f" over {meta['words']}, {w['words']} each day,")})
+    return rows, meta
+
+
+def card(rows, meta, n):      # noqa: F811
+    out = _card_122(rows, meta, n)
+    if not meta.get("window"):
+        return out
+    said = f"Over {meta['words']}, "
+    out["subtitle"] = out["subtitle"].replace(said, f"Over {meta['words']}, {meta['window']} each day on Pacific standard time (UTC-8 all year), ", 1)
+    out["why"] += (f" Only the quarter hours and day-ahead hours that start {meta['window']} on Pacific standard time are read, "
+                   f"{fmt(meta['window_hours'], 0)} hours a day; on days of daylight saving time the clocks on the wall read an hour later.")
+    return out
