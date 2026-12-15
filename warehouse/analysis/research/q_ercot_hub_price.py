@@ -520,3 +520,68 @@ def card(rows, meta, n):      # noqa: F811
                        f"{it} in {fmt(ri, 0)} of its {fmt(n['rtm_intervals'], 0)} 15-minute intervals: {fmt(rh, 0)} clock hours held at least one such "
                        f"interval, and in {fmt(rm, 0)} the hour's mean was {it}")
     return out
+
+
+# chain 910 (session 23123, the thirteenth thirty's oa02, a battery operator's "In 2025, how many hours at ERCOT's South hub had a real-time
+# price below zero while the day-ahead price for that hour was above $20/MWh?", given the year's hours below zero with the day-ahead
+# condition left out). Real time below zero joined to the same hour's day-ahead price above a level ("while", "when", "and", "with", "as",
+# "but", "yet", in either order) is counted as joined: the clock hours whose day-ahead price was above the level and whose real-time mean was
+# below zero, and those holding at least one 15-minute interval below zero. The count leads; the period's sentence follows
+JOINT = re.compile(r"real[- ]?time[^.?]{0,60}?(?:below zero|negative|under zero|less than zero)[^.?]{0,30}?\b(?:while|when|whereas|and|with|as|but|yet)\b"
+                   r"[^.?]{0,40}?day[- ]?ahead[^.?]{0,40}?\b(?:above|over|more than|higher than|exceed\w*)\s+(?:usd\s*|\$\s*)?(\d[\d,]*(?:\.\d+)?)|"
+                   r"day[- ]?ahead[^.?]{0,40}?\b(?:above|over|more than|higher than|exceed\w*)\s+(?:usd\s*|\$\s*)?(\d[\d,]*(?:\.\d+)?)[^.?]{0,40}?"
+                   r"\b(?:while|when|whereas|and|with|as|but|yet)\b[^.?]{0,40}?real[- ]?time[^.?]{0,60}?(?:below zero|negative|under zero|less than zero)")
+_compute_123 = compute
+_numbers_123 = numbers
+_card_123 = card
+
+
+def compute(in_dir=None, question=None):      # noqa: F811
+    rows, meta = _compute_123(in_dir, question)
+    m = JOINT.search((question or "").lower())
+    if m:
+        x = float((m.group(1) or m.group(2)).replace(",", ""))
+        for r in rows:
+            r["joint_dam_above_usd"] = x
+        meta["joint"] = x
+    return rows, meta
+
+
+def numbers(rows):      # noqa: F811
+    out = _numbers_123(rows)
+    if rows and rows[0].get("joint_dam_above_usd") is not None:
+        x = rows[0]["joint_dam_above_usd"]
+        dam_above = {r["interval_start_utc"][:13] for r in rows if r["market"] == "day-ahead" and r["usd_mwh"] > x}
+        r_ = [r for r in rows if r["market"] == "real-time"]
+        means = hour_means(r_)
+        out.update({"joint_dam_above_usd": x, "joint_dam_hours_above": len(dam_above),
+                    "joint_hours_mean_negative": sum(1 for h in dam_above if means.get(h, 0) < 0),
+                    "joint_hours_any_negative": len({r["interval_start_utc"][:13] for r in r_ if r["usd_mwh"] < 0} & dam_above)})
+    return out
+
+
+def card(rows, meta, n):      # noqa: F811
+    out = _card_123(rows, meta, n)
+    if meta.get("joint") is None or "joint_hours_mean_negative" not in n:
+        return out
+    x = fmt(n["joint_dam_above_usd"], 2)
+    lead = (f"In {meta['label']}, at {meta['words']}, the real-time price averaged below zero in {fmt(n['joint_hours_mean_negative'], 0)} clock "
+            f"hour{'' if n['joint_hours_mean_negative'] == 1 else 's'} whose day-ahead price was above USD {x} per MWh, and fell below zero in at "
+            f"least one 15-minute interval in {fmt(n['joint_hours_any_negative'], 0)}, of the {fmt(n['joint_dam_hours_above'], 0)} hours priced "
+            f"above USD {x} day-ahead. ")
+    out["subtitle"] = lead + out["subtitle"][0].upper() + out["subtitle"][1:]
+    out["why"] += (" Joined hours: an hour counts when its day-ahead price, for the hour beginning at that time, was above the level named and "
+                   "its four 15-minute real-time prices averaged below zero (or, the second count, one of them was below zero).")
+    return out
+
+
+PY = PY + '''if "joint_dam_above_usd" in d.columns and d["joint_dam_above_usd"].notna().any():      # session 23123: hours joined across the markets
+    x = float(d["joint_dam_above_usd"].dropna().iloc[0])
+    h = d["interval_start_utc"].str[:13]
+    up = set(h[(d["market"] == "day-ahead") & (d["usd_mwh"] > x)])
+    rt = d[d["market"] == "real-time"].assign(h=h)
+    m = rt.groupby("h")["usd_mwh"].mean()
+    print("joint_dam_hours_above=%d" % len(up))
+    print("joint_hours_mean_negative=%d" % sum(1 for k in up if m.get(k, 0) < 0))
+    print("joint_hours_any_negative=%d" % len(set(rt.loc[rt["usd_mwh"] < 0, "h"]) & up))
+'''
