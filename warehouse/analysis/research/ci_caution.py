@@ -2,7 +2,7 @@
 
 Found on 14 December 2026, counted with the csv module from carbon_intensity_hourly as held that day (entity eia930:CISO, variable
 intensity_demand; the evidence is docs/state/c910/modules/caiso_rate_caution/find_f9_ciso_rate_break.txt): the hourly rate changes on
-16 December 2025. From that day it dips in the daylight hours of every day, and the months after it are far lower than the same months
+the day of caiso_join.JOIN. From that day it dips in the daylight hours of every day, and the months after it are far lower than the same months
 a year before (April 146.8 kg per MWh in 2025, 73.7 in 2026). The night hours of that day show no jump, the rows on both sides were
 read on the same day, and ERCOT's rows show no such change. The table's header places the join of CAISO's own series at 08:00 UTC of
 that day and says this variable is EIA-930's on both sides. Whether the earlier or the later rows are right was not settled: nothing
@@ -23,8 +23,16 @@ EIA's own gas generation is held (26 August to 4 November 2026) it equals CAISO'
 December 2023 to 15 December 2025 that stand apart from CAISO's own; why is not known (EIA's gas generation for those months is not
 held on the machine that counted). The evidence: docs/state/c910/modules/caiso_rate_caution/find_f9_gas_ratio.txt.
 """
+import os
+import sys
+
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "derived"))
+import caiso_join as cj  # noqa: E402  (chain 900, session 21035: the join's date is one constant, test_session78)
+
 GRID = "CAISO"
-STEP_DAY = "2025-12-16"      # the UTC day the change falls on
+STEP_DAY = cj.JOIN_DAY      # the UTC day the change falls on: the day of the join of CAISO's own series
+MONTHS = ("January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December")
+STEP_WORDS = f"{int(STEP_DAY[8:10])} {MONTHS[int(STEP_DAY[5:7]) - 1]} {STEP_DAY[:4]}"
 COUNTED = "14 December 2026"
 SHORT = "CAISO's CO2 rate carries a caution, given below"
 APART_COUNTED = "15 December 2026"
@@ -67,7 +75,7 @@ def applies(grids):
 
 def caution(first, last):
     """The paragraph's sentences, ending in a full stop and a space, for a card whose CAISO hours run from first to last."""
-    return ("A caution on CAISO's rate: in the table held, CAISO's hourly rate changes on 16 December 2025. From that day it dips in the daylight "
+    return (f"A caution on CAISO's rate: in the table held, CAISO's hourly rate changes on {STEP_WORDS}. From that day it dips in the daylight "
             "hours of every day, and the months after it are far lower than the same months a year before (April: 146.8 kg per MWh in 2025 and "
             f"73.7 in 2026, counted on {COUNTED}); ERCOT's rows show no such change. {APART} The cause is not known, and which rows are right is not "
             f"settled. {SIDES[side(first, last)]}; a CAISO figure from one side of it is not comparable with one from the other. ")
