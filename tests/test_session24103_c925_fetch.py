@@ -150,5 +150,28 @@ class TestFetch(unittest.TestCase):
         self.assertEqual(len(lines), 2)
 
 
+    def test_five_refusals_stop_the_run(self):
+        # session 24118: a run whose every answer is refused stops after five, with what it has written kept
+        base = "https://www.sec.gov/Archives/edgar/data/1/0000000000990001"
+        self.wl = [dict(slug="testco", cik="1", sec_name="TEST CO", form="10-Q", kind="periodic", accession=f"0000000000-99-0001{i:02d}",
+                        filed=f"2099-0{1 + i % 9}-01", period="", primary_doc="q.htm", items="", url=f"{base}{i:02d}/q.htm") for i in range(8)]
+        self.fc = FakeClient({})
+        with self.assertRaises(SystemExit):
+            self.run_main()
+        self.assertEqual(self.fc.n, 5)
+        rows = list(csv.DictReader(open(os.path.join(self.f.EXTRACT, "manifest.csv"), encoding="utf-8")))
+        self.assertEqual(len(rows), 5)
+
+    def test_an_unreadable_pdf_is_listed(self):
+        base = "https://www.sec.gov/Archives/edgar/data/1/000000000099000004"
+        self.wl = [dict(slug="testco", cik="1", sec_name="TEST CO", form="8-K", kind="earnings", accession="0000000000-99-000004",
+                        filed="2099-08-04", period="", primary_doc="k.htm", items="2.02", url=base + "/k.htm")]
+        idx = json.dumps({"directory": {"item": [{"name": "k.htm"}, {"name": "ex99-slides.pdf"}]}}).encode()
+        self.fc = FakeClient({base + "/index.json": idx, base + "/ex99-slides.pdf": b"not a pdf"})
+        self.run_main()
+        rows = {r["doc_url"]: r for r in csv.DictReader(open(os.path.join(self.f.EXTRACT, "manifest.csv"), encoding="utf-8"))}
+        self.assertEqual(rows[base + "/ex99-slides.pdf"]["status"], "unreadable")
+
+
 if __name__ == "__main__":
     unittest.main()

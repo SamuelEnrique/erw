@@ -4,6 +4,13 @@ Portable laptop, one window, sessions 24100 on, branch `wip/c925-large-load`. In
 20 December is honoured (no page, no landing, no table written from here). Model spend USD 0. Every figure below is
 counted again by `runs/c925/review_counts.py` into `docs/state/c925/review_counts.csv`. Newest first.
 
+## 11:29 UTC: the fetch made safer for the data machine
+
+- Five refusals in a row stop the fetch with what it has kept (if the SEC refused the data machine's agent too, it
+  would stop at once, not fill the manifest with refusals); a PDF the parser cannot read is listed and the run goes on.
+- Main merged into the branch (another window's rows in the landing file kept whole, this chain's section after them).
+  26 tests pass.
+
 ## 11:25 UTC: an interim table for your read; investor-day slides added to the list
 
 - **For your read, interim:** `runs/c925/table_interim/` (203 rows) adds 24 rows of 10 parents to chain 900's three.
@@ -25,7 +32,7 @@ counted again by `runs/c925/review_counts.py` into `docs/state/c925/review_count
   license record's verdict and any pause. Of the ten commissions with a docket source, Virginia's is paused and the
   verdict for Texas, Georgia and Indiana is "needs written permission".
 - In slide text, whose bullets run together, a company counts only inside the figure's own bullet (one row moved from
-  Toledo Edison to FirstEnergy). 24 tests pass.
+  Toledo Edison to FirstEnergy).
 
 ## 11:19 UTC: PG&E's slides
 

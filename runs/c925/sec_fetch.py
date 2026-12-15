@@ -86,6 +86,13 @@ def main():
             if fn.endswith(".jsonl") and (not slugs or fn[:-6] in slugs):
                 os.remove(os.path.join(EXTRACT, fn))
     c = None if from_raw else client()
+    refused = [0]
+
+    def write_manifest():
+        with open(mpath, "w", newline="", encoding="utf-8") as f:
+            w = csv.DictWriter(f, fieldnames=cols, extrasaction="ignore", lineterminator="\n")
+            w.writeheader()
+            w.writerows(sorted(done.values(), key=lambda r: (r["slug"], r["filed"], r["doc_url"])))
     t0 = time.time()
     for x in worklist(slugs):
         base = x["url"].rsplit("/", 1)[0]
@@ -99,6 +106,10 @@ def main():
             elif not from_raw:
                 ix = c.get(key)
                 names = [i["name"] for i in ix.json().get("directory", {}).get("item", [])] if ix.status_code == 200 else []
+                refused[0] = 0 if ix.status_code == 200 else refused[0] + 1
+                if refused[0] >= 5:
+                    write_manifest()
+                    raise SystemExit(f"five answers in a row were not 200 (the last {ix.status_code} for {key}); stopped")
                 docs = [f"{base}/{n}" for n in names if n.lower().endswith((".htm", ".html", ".pdf")) and (
                     EXHIBIT.search(n) if x["kind"] == "earnings" else  # an Item 7.01 filing names its slides as it likes
                     (n != x.get("primary_doc") and not re.search(r"-index|R\d+\.htm$|FilingSummary", n, re.I)))]
@@ -122,9 +133,19 @@ def main():
                 if r.status_code != 200:
                     print(f"{x['slug']} {x['filed']} {u}: HTTP {r.status_code}")
                     done[u] = dict(x, doc_url=u, sha256="", n_named="", n_with_figure="", **row)
+                    refused[0] += 1
+                    if refused[0] >= 5:  # session 24118: five refusals in a row stop the run; nothing more is asked
+                        write_manifest()
+                        raise SystemExit(f"five answers in a row were not 200 (the last {r.status_code} for {u}); stopped")
                     continue
+                refused[0] = 0
                 # a PDF's text goes through the same cleaning, escaped first so that no "<" in it is taken for a tag
-                text = textutil.text_of(html.escape(pdf_text(r.content))) if u.lower().endswith(".pdf") else textutil.text_of(r.content)
+                try:
+                    text = textutil.text_of(html.escape(pdf_text(r.content))) if u.lower().endswith(".pdf") else textutil.text_of(r.content)
+                except Exception as e:  # a PDF the parser cannot read is listed, and the run goes on
+                    print(f"{x['slug']} {x['filed']} {u}: unreadable ({type(e).__name__})")
+                    done[u] = dict(x, doc_url=u, sha256="", n_named="", n_with_figure="", **dict(row, status="unreadable"))
+                    continue
                 row["sha256"] = keep(x["slug"], name, r.content, text)
             figs, named = textutil.large_load_sentences(text)
             done[u] = dict(slug=x["slug"], form=x["form"], kind=x["kind"], accession=x["accession"], filed=x["filed"], period=x["period"],
@@ -135,10 +156,7 @@ def main():
                     f.write(json.dumps(dict(slug=x["slug"], form=x["form"], accession=x["accession"], filed=x["filed"],
                                             period=x["period"], doc_url=u, **s), ensure_ascii=False) + "\n")
             print(f"{x['slug']:<14} {x['filed']} {x['form']:<5} {u.rsplit('/', 1)[-1]:<40} named {named:>4}, with a figure {len(figs):>3}")
-        with open(mpath, "w", newline="", encoding="utf-8") as f:  # after each filing, so a stopped run loses nothing
-            w = csv.DictWriter(f, fieldnames=cols, extrasaction="ignore", lineterminator="\n")
-            w.writeheader()
-            w.writerows(sorted(done.values(), key=lambda r: (r["slug"], r["filed"], r["doc_url"])))
+        write_manifest()  # after each filing, so a stopped run loses nothing
     print(f"documents in the manifest: {len(done)}; requests this run: {c.n if c else 0}; {time.time() - t0:.0f} s")
 
 
