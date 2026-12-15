@@ -1,0 +1,38 @@
+# Chain 920, q200: Is natural gas at the main trading hub dearer this December than last?
+# Built by docs/state/c920/answers/build_l.py, 2026-12-15T21:59:37Z
+# Careful: EIA daily Henry Hub natural gas spot price, USD per million Btu, the trading days of 1 to 7 December 2026 and of the same span of 2025 (and all of December 2025). A wholesale price at one hub in Louisiana; homes pay a delivered price that follows it months later and in part.
+# eia_fuel_spot_prices: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261211T161326Z-github (2026-12-11T16:13:26Z); that run's own header of the table follows
+# eia_fuel_spot_prices: Retrieved: 20261211T145155Z (UTC) by warehouse/connectors/eia_fuels.py via the EIA API v2
+# eia_fuel_spot_prices: Source: eia:natural-gas/pri/fut Natural Gas Spot and Futures Prices (NYMEX), daily, https://www.eia.gov/dnav/ng/ng_pri_fut_s1_d.htm
+table,entity,variable,ts_utc,value,role,label
+eia_fuel_spot_prices,eia:henry_hub,spot_price,2026-12-02T00:00:00Z,3.1,d26,2026-12-02
+eia_fuel_spot_prices,eia:henry_hub,spot_price,2026-12-03T00:00:00Z,2.84,d26,2026-12-03
+eia_fuel_spot_prices,eia:henry_hub,spot_price,2026-12-04T00:00:00Z,2.54,d26,2026-12-04
+eia_fuel_spot_prices,eia:henry_hub,spot_price,2026-12-07T00:00:00Z,2.54,d26,2026-12-07
+eia_fuel_spot_prices,eia:henry_hub,spot_price,2026-12-01T00:00:00Z,3.14,d26,2026-12-01
+eia_fuel_spot_prices,eia:henry_hub,spot_price,2025-12-01T00:00:00Z,5.08,d25,2025-12-01
+eia_fuel_spot_prices,eia:henry_hub,spot_price,2025-12-05T00:00:00Z,5.19,d25,2025-12-05
+eia_fuel_spot_prices,eia:henry_hub,spot_price,2025-12-04T00:00:00Z,4.89,d25,2025-12-04
+eia_fuel_spot_prices,eia:henry_hub,spot_price,2025-12-02T00:00:00Z,4.83,d25,2025-12-02
+eia_fuel_spot_prices,eia:henry_hub,spot_price,2025-12-03T00:00:00Z,4.86,d25,2025-12-03
+eia_fuel_spot_prices,eia:henry_hub,spot_price,2025-12-09T00:00:00Z,4.76,m25,2025-12-09
+eia_fuel_spot_prices,eia:henry_hub,spot_price,2025-12-12T00:00:00Z,4.07,m25,2025-12-12
+eia_fuel_spot_prices,eia:henry_hub,spot_price,2025-12-29T00:00:00Z,4.35,m25,2025-12-29
+eia_fuel_spot_prices,eia:henry_hub,spot_price,2025-12-01T00:00:00Z,5.08,m25,2025-12-01
+eia_fuel_spot_prices,eia:henry_hub,spot_price,2025-12-05T00:00:00Z,5.19,m25,2025-12-05
+eia_fuel_spot_prices,eia:henry_hub,spot_price,2025-12-18T00:00:00Z,3.87,m25,2025-12-18
+eia_fuel_spot_prices,eia:henry_hub,spot_price,2025-12-30T00:00:00Z,4.4,m25,2025-12-30
+eia_fuel_spot_prices,eia:henry_hub,spot_price,2025-12-08T00:00:00Z,5.19,m25,2025-12-08
+eia_fuel_spot_prices,eia:henry_hub,spot_price,2025-12-11T00:00:00Z,4.35,m25,2025-12-11
+eia_fuel_spot_prices,eia:henry_hub,spot_price,2025-12-31T00:00:00Z,4.0,m25,2025-12-31
+eia_fuel_spot_prices,eia:henry_hub,spot_price,2025-12-10T00:00:00Z,4.62,m25,2025-12-10
+eia_fuel_spot_prices,eia:henry_hub,spot_price,2025-12-15T00:00:00Z,3.9,m25,2025-12-15
+eia_fuel_spot_prices,eia:henry_hub,spot_price,2025-12-22T00:00:00Z,3.67,m25,2025-12-22
+eia_fuel_spot_prices,eia:henry_hub,spot_price,2025-12-23T00:00:00Z,3.38,m25,2025-12-23
+eia_fuel_spot_prices,eia:henry_hub,spot_price,2025-12-16T00:00:00Z,3.58,m25,2025-12-16
+eia_fuel_spot_prices,eia:henry_hub,spot_price,2025-12-17T00:00:00Z,3.66,m25,2025-12-17
+eia_fuel_spot_prices,eia:henry_hub,spot_price,2025-12-04T00:00:00Z,4.89,m25,2025-12-04
+eia_fuel_spot_prices,eia:henry_hub,spot_price,2025-12-19T00:00:00Z,3.58,m25,2025-12-19
+eia_fuel_spot_prices,eia:henry_hub,spot_price,2025-12-02T00:00:00Z,4.83,m25,2025-12-02
+eia_fuel_spot_prices,eia:henry_hub,spot_price,2025-12-24T00:00:00Z,3.31,m25,2025-12-24
+eia_fuel_spot_prices,eia:henry_hub,spot_price,2025-12-03T00:00:00Z,4.86,m25,2025-12-03
