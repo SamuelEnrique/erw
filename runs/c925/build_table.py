@@ -229,6 +229,8 @@ def main():
         w.writerows(skipped)
     # the coverage sheet: every parent of the list, what was read, rows, or none
     cov = []
+    wlp = os.path.join(HERE, "filings_worklist.csv")
+    wl = R.read_csv(wlp) if os.path.exists(wlp) else []
     for u in R.read_csv(os.path.join(ROOT, "docs", "state", "c925", "utility_list.csv")):
         s = u["slug"]
         dd = [x for x in docs if x["slug"] == s and x.get("kind") != "index"]
@@ -240,7 +242,8 @@ def main():
         held = BESPOKE.get(s) or (s == "pge" and pge_held)  # a reader of chain 900's whose rows are here
         state = ("rows" if rr else "none named") if (ok or (held and rr)) else ("rows from passages; documents not read" if rr else "not read")
         cov.append(dict(rank=u["rank"], slug=s, parent=u["parent"], cik=u["cik"], documents_read=len(ok), documents_failed=len(dd) - len(ok),
-                        periodic_periods_read=";".join(qs), first_filed=min((x["filed"] for x in ok), default=""),
+                        periodic_periods_listed=";".join(listed := sorted({x["period"][:7] for x in wl if x["slug"] == s and x["kind"] == "periodic" and x["period"]})),
+                        periodic_periods_read=";".join(qs), periodic_periods_not_read=";".join(q for q in listed if q not in qs), first_filed=min((x["filed"] for x in ok), default=""),
                         last_filed=max((x["filed"] for x in ok), default=""), rows=len(rr),
                         rows_by_status=";".join(f"{k} {sum(1 for x in rr if x['status'] == k)}" for k in ("asked", "in study", "under agreement", "in service", "not stated") if any(x["status"] == k for x in rr)),
                         chain900_reader=bespoke, state=state))

@@ -9,7 +9,8 @@ by no page.
 
 No public table says how much data-center load is asking each utility for power, how much is signed, and when. Utility
 holding companies state it, in their own words, in what they file with the SEC: their quarterly and annual reports
-(Forms 10-Q and 10-K) and the earnings releases and slides they file as exhibits 99 of a Form 8-K (Item 2.02).
+(Forms 10-Q and 10-K) and the earnings releases and slides they file as exhibits of a Form 8-K (Items 2.02 and
+7.01).
 `large_load_utility_filings` holds those statements, one row a figure, with the address of the filing it is printed in.
 
 ## Which utilities
@@ -105,6 +106,13 @@ before and the quarter, and both columns are rows. FirstEnergy's
 
 A parent whose documents name no data-center or large load with a figure is one row, status `none named`, dated by its
 newest filing read, with the count of documents read and of sentences that name it without a figure.
+
+## The coverage sheet
+
+Beside the table, `coverage.csv` gives one line for each parent of the list: the documents read and failed, the
+quarters its 10-Qs and 10-Ks cover in the work list, those read and those not read, its rows by stage, any reader of
+its own, and its state: `rows`, `none named`, or `not read`. A gap in what was read is a line of this sheet, not a
+silence.
 
 ## What it is not
 
