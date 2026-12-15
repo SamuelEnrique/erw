@@ -1,0 +1,8 @@
+copies read: 100, last 2026-12-01; Data Load projects ever listed: 67
+  ever filed Recently Energized: 0
+  ever filed Recently Cancelled: 10
+  left the list with no end filed: 2
+in the stages on 2026-12-01: 55, of which with an applied-on date: 55
+  days from applied-on to 2026-12-01 (lower bounds): min 29, quartiles 124 / 559 / 712, max 967
+  in months of 30.4375 days: median 18.37, max 31.77
+  by stage on the last copy: {'Stage 1': 29, 'Stage 2': 24, 'Stage 3': 2}

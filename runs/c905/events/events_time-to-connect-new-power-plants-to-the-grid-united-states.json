@@ -1,0 +1,1250 @@
+{
+ "version": 1,
+ "niche": "Time to connect new power plants to the grid",
+ "geography": "United States",
+ "events": [
+  {
+   "date": "2025-12-10",
+   "what": "Blue Valley Grid, LLC entered into a Generator Interconnection Agreement with Southwest Power Pool and City of Independence, Missouri as transmission owner.",
+   "kind": "agreement with a buyer or a supplier",
+   "rank": 3,
+   "parties": "Blue Valley Grid, LLC; Southwest Power Pool; City of Independence, Missouri",
+   "sources": [
+    {
+     "url": "https://www.spp.org/documents/75625/20260107_4575%20blue%20valley%20grid%20gia_er26-960.pdf",
+     "title": "January 7, 2026 The Honorable Debbie-Anne A. Reese Secretary",
+     "page_age": "341 days ago",
+     "passages": [
+      "1 - \u00b7 **GENERATOR INTERCONNECTION AGREEMENT** \u00b7 THIS GENERATOR INTERCONNECTION AGREEMENT (\u201cAgreement\u201d) is made and entered into this 10th **day of Dec...",
+      "\u00a7 35.13, Southwest Power Pool, Inc. (\u201cSPP\u201d) submits an executed Generator\n\nInterconnection Agreement (\u201cGIA\u201d) among SPP as Transmission Provider, Blue ...",
+      "Reese Secretary Federal Energy Regulatory Commission 888 First Street NE Washington, DC 20426 RE: Southwest Power Pool, Inc., Docket No. Pursuant to section 205 of the Federal Power Act, 16 U.S.C. \u00a7 824d, and section 35.13 of the Federal Energy Regulatory Commission\u2019s (\u201cCommission\u201d) regulations, 18 C.F.R. \u00a7 35.13, Southwest Power Pool, Inc. (\u201cSPP\u201d) submits an executed Generator Interconnection Agreement (\u201cGIA\u201d) among SPP as Transmission Provider, Blue Valley Grid, LLC (\u201cBlue Valley\u201d) as Interconnection Customer and City of Independence, Missouri (\u201cIndependence\u201d), through its Power and Light Department (\u201cIPL\u201d), as Transmission Owner (\u201cBlue Valley GIA\u201d).1 SPP is submitting the Blue Valley GIA for filing because it includes provisions that do not conform to the pro forma GIA in SPP\u2019s Open Access Transmission Tariff (\u201cSPP Tariff\u201d).2 1 The Blue Valley GIA is designated as Original Service Agreement No. In addition, SPP and Independence are collectively \u201cthe Parties.\u201d 2 See SPP Tariff Sixth Revised Volume No. Background Blue Valley plans to construct a generating facility (\u201cFacility\u201d) which will consist of thirty-four (34) 2.992298 MW Power Electronics FP3510M inverters for a total generating nameplate of 101.74 MW."
+     ],
+     "read": "the page, fetched by the run",
+     "retrieved": "2026-12-14",
+     "primary": "grid operator"
+    }
+   ],
+   "found_by": "search",
+   "lead": "",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2025-12-18",
+   "what": "The Federal Energy Regulatory Commission issued an order on a show cause proceeding on co-location arrangements in PJM, directing compliance filings, establishing a paper hearing and granting in part and denying in part a complaint.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 1,
+   "parties": "Federal Energy Regulatory Commission; PJM Interconnection",
+   "sources": [
+    {
+     "url": "https://www.ferc.gov/sites/default/files/2025-12/E-1%20EL25-49-000.pdf",
+     "title": "193 FERC \u00b6 61,217 UNITED STATES OF AMERICA",
+     "page_age": "378 days ago",
+     "passages": [
+      "ORDER ON SHOW CAUSE PROCEEDING, DIRECTING COMPLIANCE FILINGS,\n\nESTABLISHING PAPER HEARING, AND GRANTING IN PART AND DENYING\n\nIN PART COMPLAINT\n\n(Issue...",
+      "PJM Interconnection, L.L.C. PJM Interconnection, L.L.C. ORDER ON SHOW CAUSE PROCEEDING, DIRECTING COMPLIANCE FILINGS, ESTABLISHING PAPER HEARING, AND GRANTING IN PART AND DENYING IN PART COMPLAINT (Issued December 18, 2025) On March 24, 2025, PJM Interconnection, L.L.C. EL25-49-000, to comply with the Commission\u2019s February 20, 2025 order establishing a show cause proceeding, under section 206 of the Federal Power Act (FPA).1 The Show Cause Order directed PJM and the transmission owners to either: (1) show cause as to why the Open Access Transmission Tariff (OATT), the Amended and Restated Operating Agreement of PJM, and the Reliability Assurance Agreement Among Load Serving Entities in the PJM Region (the Tariff) remains just and reasonable and not unduly discriminatory or preferential without 1 PJM Interconnection, L.L.C., 190 FERC \u00b6 61,115 (2025) (Show Caus We direct PJM to file, within 60 days of the date of issuance of this order, a compliance filing to revise its Tariff to set forth specific terms and conditions that an Interconnection Customer5 in PJM seeking to serve 2 The Show Cause Order defined Co-Location Arrangements as referring to both the Co-Located Load and the associated generator."
+     ],
+     "read": "the page, fetched by the run",
+     "retrieved": "2026-12-14",
+     "primary": "agency or regulator"
+    }
+   ],
+   "found_by": "search",
+   "lead": "",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-01",
+   "what": "The Federal Energy Regulatory Commission approved the Southwest Power Pool's High Impact Large Load initiative, establishing protocols intended to accelerate interconnection of large loads and associated new generating resources.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 2,
+   "parties": "Federal Energy Regulatory Commission; Southwest Power Pool",
+   "sources": [
+    {
+     "url": "https://www.ferc.gov/news-events/news/ferc-act-large-load-interconnection-docket-june-2026",
+     "title": "FERC to Act on Large Load Interconnection Docket by June 2026",
+     "page_age": "242 days ago",
+     "passages": [
+      "- Approving the Southwest Power Pool\u2019s High Impact Large Load (HILL) initiative in January 2026, establishing new protocols intended to accelerate the..."
+     ],
+     "read": "the passage the search cited",
+     "retrieved": "2026-12-14",
+     "primary": "agency or regulator"
+    }
+   ],
+   "found_by": "search",
+   "lead": "",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-01",
+   "what": "Avangrid began operations scheduled on the New England Clean Energy Connect transmission line, a 1,200 MW HVDC line connecting Qu\u00e9bec to New England.",
+   "kind": "construction, first operation or restart step",
+   "rank": 2,
+   "parties": "Avangrid; New England Clean Energy Connect",
+   "sources": [
+    {
+     "url": "https://www.canarymedia.com/articles/transmission/new-england-clean-energy-connect-come-online",
+     "title": "Finally, New England\u2019s clean-energy transmission line\u2026",
+     "page_age": "336 days ago",
+     "passages": [
+      "Avangrid, the developer of the transmission line, told Maine utility regulators earlier this month that **operations are scheduled to begin on Jan. 16...",
+      "12 January 2026\n\nAs soon as this Friday, the New England Clean Energy Connect transmission line could begin commercial operations.\n\n"
+     ],
+     "read": "the page, fetched by the run",
+     "retrieved": "2026-12-14",
+     "primary": "trade or business press"
+    },
+    {
+     "url": "https://www.energy.gov/documents/national-transmission-needs-study-draft-july-2026",
+     "title": "National Transmission Needs Study Draft for Consultation and Public Comment July 2026",
+     "page_age": "159 days ago",
+     "passages": [
+      "Part of the investment portfolio includes the **New England Clean Energy Connect project, a 1,200 MW high-voltage direct current (HVDC) line connectin..."
+     ],
+     "read": "the passage the search cited",
+     "retrieved": "2026-12-14",
+     "primary": "agency or regulator"
+    }
+   ],
+   "found_by": "search",
+   "lead": "",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-01",
+   "what": "A judge granted the Empire Wind project a preliminary injunction allowing construction to resume off New York's coast.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 2,
+   "parties": "Empire Wind",
+   "sources": [
+    {
+     "url": "https://www.axios.com/2026/01/15/trump-offshore-wind-court",
+     "title": "Trump's plan to stall offshore wind projects hits more legal snags",
+     "page_age": "332 days ago",
+     "passages": [
+      "A judge on Thursday handed the Trump administration another setback in its quest to thwart offshore wind projects, **granting the Empire Wind project ..."
+     ],
+     "read": "the passage the search cited",
+     "retrieved": "2026-12-14",
+     "primary": "trade or business press"
+    }
+   ],
+   "found_by": "blind lead",
+   "lead": "Interior Department review requirements for wind and solar permitting and court rulings on stop-work orders for offshore wind projects (Revolution Wind, Empire Wind) and their grid connection status in 2026",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-01-13",
+   "what": "A federal judge ruled that \u00d8rsted can resume construction of its nearly complete, 704-megawatt Revolution Wind project off the coast of Rhode Island.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 2,
+   "parties": "\u00d8rsted; Revolution Wind",
+   "sources": [
+    {
+     "url": "https://www.canarymedia.com/articles/offshore-wind/judge-blocks-trump-revolution-orsted-order",
+     "title": "Judge blocks Trump\u2019s latest pause on a major offshore\u2026",
+     "page_age": "335 days ago",
+     "passages": [
+      "(\u00d8rsted)\n\nA federal judge has ruled that \u00d8rsted can resume the construction of its nearly complete, 704-megawatt Revolution Wind project off the coast...",
+      "A federal judge has ruled that \u00d8rsted can resume the construction of its nearly complete, 704-megawatt Revolution Wind project off the coast of Rhode Island."
+     ],
+     "read": "the page, fetched by the run",
+     "retrieved": "2026-12-14",
+     "primary": "trade or business press"
+    }
+   ],
+   "found_by": "blind lead",
+   "lead": "Interior Department review requirements for wind and solar permitting and court rulings on stop-work orders for offshore wind projects (Revolution Wind, Empire Wind) and their grid connection status in 2026",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-01-22",
+   "what": "The Federal Energy Regulatory Commission upheld its decisions approving temporary fast-track generator interconnection processes for the Midcontinent Independent System Operator and the Southwest Power Pool.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 2,
+   "parties": "Federal Energy Regulatory Commission; Midcontinent Independent System Operator; Southwest Power Pool",
+   "sources": [
+    {
+     "url": "https://www.utilitydive.com/news/ferc-miso-spp-fast-track-generator-eras/810343/",
+     "title": "FERC upholds MISO, SPP fast-track generator reviews",
+     "page_age": "325 days ago",
+     "passages": [
+      "Among various decisions, the Federal Energy Regulatory Commission on Jan. 22, 2026, upheld its decisions approving temporary fast-track **generator in...",
+      "Among various decisions, the Federal Energy Regulatory Commission on Jan. 22, 2026, upheld its decisions approving temporary fast-track generator inte..."
+     ],
+     "read": "the passage the search cited",
+     "retrieved": "2026-12-14",
+     "primary": "trade or business press"
+    }
+   ],
+   "found_by": "lead",
+   "lead": "CAISO Cluster 15 and Cluster 14 results, and the outcome of its zonal approach to interconnection; plus MISO ERAS and SPP ERAS expedited resource adequacy study approvals and first projects",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-02-12",
+   "what": "The PJM Interconnection's board approved a transmission expansion plan.",
+   "kind": "market design or grid operator's rule",
+   "rank": 2,
+   "parties": "PJM Interconnection; Dominion Energy",
+   "sources": [
+    {
+     "url": "https://www.utilitydive.com/news/pjm-rtep-transmission-expansion-plan-dominion-nextera-exelon/812311/",
+     "title": "PJM board approves $11.8B transmission expansion plan",
+     "page_age": "300 days ago",
+     "passages": [
+      "The PJM Interconnection\u2019s board on Feb. 12, 2026, approved a transmission expansion plan that includes Dominion Energy\u2019s Virginia utility building **r...",
+      "The PJM Interconnection\u2019s board on Feb. 12, 2026, approved a transmission expansion plan that includes Dominion Energy\u2019s Virginia utility building rou..."
+     ],
+     "read": "the passage the search cited",
+     "retrieved": "2026-12-14",
+     "primary": "trade or business press"
+    }
+   ],
+   "found_by": "search",
+   "lead": "",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-03-05",
+   "what": "Umpire Grid, LLC entered into a Generator Interconnection Agreement with Southwest Power Pool for a 200 MW battery at Tulsa North 138 kV in northeast Oklahoma.",
+   "kind": "agreement with a buyer or a supplier",
+   "rank": 3,
+   "parties": "Umpire Grid, LLC; Southwest Power Pool",
+   "sources": [
+    {
+     "url": "https://spp.org/documents/76383/20260402_4253r1%20umpire%20grid%20gia_er26-2007.pdf",
+     "title": "April 2, 2026 The Honorable Debbie-Anne A. Reese Secretary",
+     "page_age": "",
+     "passages": [
+      "4253**\n\nAMENDED AND RESTATED\n\nGENERATOR INTERCONNECTION AGREEMENT (GIA)\n\nentered into by the\n\nSouthwest Power Pool, Inc.,\n\nAEP Oklahoma Transmission C...",
+      "Transmission Owner Interconnection Facilities (TOIF) Facilities Charge Cost Support Service Agreement No.: SPP 4253 SPP Project Identifier #: GEN-2018-028 Project Developer: Umpire Grid, LLC Location: 200MW Battery; Tulsa North 138; NE OK Transmission Owner: OKT FERC Docket No.: ER26-____-000 Com'l Oper. \u2022 34.5 kV underground cable collection circuits; \u2022 34.5 kV to 138kV transformation substation with associated 34.5 kV and 138kV switchgear; \u2022 One 138/34.5 kV 144/192/240 MVA (ONAN/ONAF/ONAF) step-up transformer to be owned and maintained by the Interconnection Customer at the Interconnection Customer\u2019s substation; \u2022 Approximately 0.7 mile overhead 138 kV line to connect the Interconnection Customer\u2019s substation to the Point of Change of Ownership (\u201cPCO\u201d) at Transmission Owner\u2019s dead-end structure outside Transmission Owner\u2019s existing Tulsa North 138kV Substation; \u2022 Interconnection Customer\u2019s 1 Allocated Description Cost Estimate Transmission Owner's Tulsa North 138kV Substation (UID156221): \u2022 Construct one (1) 138 kV line terminal, line switches, dead end structure, line relaying, communications, revenue metering, line arrestor, and all associated equipment and facilities necessary to accept transmission line from Interconnection Customer\u2019s Generating Facility. Figure A-1: One-line Diagram of Point of Interconnection FIGURE A-1 UMPIRE GRID INTERCONNECTION To To To To To Barnsdall 345 NE Power Owasso Owasso Tap Station Station 109th 88th POI M Tulsa North (Transmission Owner) To To To To Wekiwa Denver Mohawk American Airlines ~ 138 kV PCO - Ownership changes PCO where Interconnection ~0.7 miles Customer's span connects to GEN-2018-028 Transmission owners's (Interconnection dead-end structure."
+     ],
+     "read": "the page, fetched by the run",
+     "retrieved": "2026-12-14",
+     "primary": "grid operator"
+    }
+   ],
+   "found_by": "search",
+   "lead": "",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-03-05",
+   "what": "Umpire Grid, LLC, Southwest Power Pool, Inc. and AEP Oklahoma Transmission Company, Inc. entered into a generator interconnection agreement, with energization of interconnection facilities listed for 06/01/2028.",
+   "kind": "agreement with a buyer or a supplier",
+   "rank": 3,
+   "parties": "Umpire Grid, LLC; Southwest Power Pool, Inc.; AEP Oklahoma Transmission Company, Inc.",
+   "sources": [
+    {
+     "url": "https://spp.org/documents/76383/20260402_4253r1%20umpire%20grid%20gia_er26-2007.pdf",
+     "title": "spp.org: 20260402 4253r1%20umpire%20grid%20gia er26 2007",
+     "page_age": "",
+     "passages": [
+      "Reese April 2, 2026 Page 3 Monthly Charge applies to interconnection service provided under the First Revised Umpire GIA and shall continue for the life of the First Revised Umpire GIA. Date (Actual): TBD Effective Billing Service Month: TBD Prepared: 3/28/2026 SPP GIA Input or Description Appendix Calculated Value A.1(c) Line 1 $2,688,848 COST OF TOIF** (Transmission Owner Interconnection Facilities) Line 2 $1,396,039,434 NET PLANT IN SERVICE* (Transmission) Line 3 $1,673,302,875 GROSS PLANT IN SERVICE* (Transmission) Line 4 2.49% NET PLANT CARRYING CHARGE (w/o intra-AEP charges, credits, depreciation, return, income taxes, or ROE incentives) Line 5 $55,858 ANNUAL CHARGE = Line 1 x [Line 2 / Line 3] x Line 4 Line 6 $4,655 MONTHLY CHARGE = ANNUAL CHARGE / 12 *Based on True-Up GENERATOR INTERCONNECTION AGREEMENT THIS GENERATOR INTERCONNECTION AGREEMENT (\u201cAgreement\u201d) is made and entered into this _5th_ day of _____March_____ 2026, by and among Umpire Grid, LLC, a limited liability company organized and existing under the laws of the State of Delaware (\u201cInterconnection Customer\u201d with a Generating Facility), Southwest Power Pool, Inc., a corporation organized and existing under the laws of the State of Arkansas (\u201cTransmission Provider\u201d) and AEP Oklahoma Transmission Company, Inc., a corporation organized and existing under the laws of the State of Oklahoma (\u201cTransmissi 13.6 Interconnection Customer Authority. Transmission Owner Customer\u2019s Interconnection Facilities Energization of Interconnection Interconnection 26 06/01/2028 Customer\u2019s Interconnection Facilities. GENERATOR INTERCONNECTION AGREEMENT THIS GENERATOR INTERCONNECTION AGREEMENT (\u201cAgreement\u201d) is made and entered into this _5th_ day of _____March_____ 2026, by and among Umpire Grid, LLC, a limited liability company organized and existing under the laws of the State of Delaware (\u201cInterconnection Customer\u201d with a Generating Facility), Southwest Power Pool, Inc., a corporation organized and existing under the laws of the State of Arkansas (\u201cTransmission Provider\u201d) and AEP Oklahoma Transmission Company, Inc., a corporation organized and existing under the laws of the State of Oklahoma (\u201cTransmissi",
+      "Date (Planned): 11/30/2028 Com'l Oper. Transmission Owner Customer\u2019s Interconnection Facilities Energization of Interconnection Interconnection 26 06/01/2028 Customer\u2019s Interconnection Facilities. 07/17/2028 Customer Interconnection Begin trial operation & testing per Article 32 Customer and 08/01/2028 6.1. Commercial Operation Date for full 11/30/2028 Interconnection Service is achievable Interconnection (must be no earlier than 35 after completion of Appendix A Item(s) Customer completion of all 1.(b), 1.(c), 2.(b), 2.(c), 2.(d), 2.(e), and required upgrades) 2.(f) upgrades (if applicable). Note 3 - The original May 31, 2028 Commercial Operation Date controls for purposes of 1) the termination provision in Section 2.3.2 and 2) the performance obligation in Section 11.2."
+     ],
+     "read": "the page, fetched by the run",
+     "retrieved": "2026-12-14",
+     "primary": "grid operator"
+    }
+   ],
+   "found_by": "page held",
+   "lead": "",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-04-14",
+   "what": "Neosho Grid, LLC entered into a Surplus Interconnection Service Generator Interconnection Agreement with Southwest Power Pool and Grand River Dam Authority for a facility of 100.76 MW total capacity from thirty-one Cummins C3250 D6e diesel engines.",
+   "kind": "agreement with a buyer or a supplier",
+   "rank": 3,
+   "parties": "Neosho Grid, LLC; Southwest Power Pool; Grand River Dam Authority",
+   "sources": [
+    {
+     "url": "https://www.spp.org/documents/76656/20260507_4842%20neosho%20grid%20surplus%20gia_er26-2478.pdf",
+     "title": "May 7, 2026 The Honorable Debbie-Anne A. Reese Secretary",
+     "page_age": "221 days ago",
+     "passages": [
+      "4842**\n\n**SURPLUS INTERCONNECTION SERVICE GENERATOR**\n\n**INTERCONNECTION AGREEMENT (GIA)**\n\nentered into by the\n\nSouthwest Power Pool, Inc.,\n\nGrand Ri...",
+      "As an RTO, SPP: (1) administers, across the facilities of SPP\u2019s Transmission Owners, open access transmission service over approximately 85,000 miles of transmission lines in the Eastern and Western Interconnections covering portions of Arizona, Arkansas, Colorado, Iowa, Kansas, Louisiana, Minnesota, Missouri, Montana, 1 A copy of the Neosho Surplus GIA, designated as Original Service Agreement No. Neosho as Surplus Interconnection Service Customer plans to construct a generating facility (\u201cGenerating Facility\u201d) which will consist of thirty-one (31) x Cummins C3250 D6e diesel engines, for a total capacity of 100.76 MW. First, the \u201cWhereas\u201d clauses in the Neosho Surplus GIA delineate the relationship between the Parties, as well as the circumstances that necessitate the Neosho Surplus GIA.6 Second, Article 1 contains the definitions of terms used throughout the Neosho Surplus GIA. ER19-19548 and found in Section 1 of Attachment V of the Tariff.9 6 See Neosho Surplus GIA at Recitals. Finally, the Neosho Surplus GIA contains the following provisions that are consistent with, or similar to, the pro forma GIA: (1) Article 5 (Interconnection Facilities Engineering, Procurement, and Construction); (2) Article 6 (Testing and Inspection); (3) Article 7 (Metering); (4) Article 8 (Communications); (5) Article 9 (Operations); (6) 16 See id. at Appendix C."
+     ],
+     "read": "the page, fetched by the run",
+     "retrieved": "2026-12-14",
+     "primary": "grid operator"
+    },
+    {
+     "url": "https://spp.org/documents/76714/20260514_4872%20colt%20grid%20surplus%20gia_er26-2525.pdf",
+     "title": "May 14, 2026 The Honorable Debbie-Anne A. Reese Secretary",
+     "page_age": "214 days ago",
+     "passages": [
+      "4872**\n\n**SURPLUS INTERCONNECTION SERVICE GENERATOR**\n\n**INTERCONNECTION AGREEMENT (GIA)**\n\nentered into by the\n\nSouthwest Power Pool, Inc.,\n\nOklahoma...",
+      "|  |  | INTERCONNECTION FACILITIES ENGINEERING,  |\n\nAppendix G \u2013 Requirements of Inverter-Based Resource Plants\n\nAppendix H \u2013 Operating Assumptions fo...",
+      "As an RTO, SPP: (1) administers, across the facilities of SPP\u2019s Transmission Owners, open access transmission service over approximately 85,000 miles of transmission lines in the Eastern and Western Interconnections covering portions of Arizona, Arkansas, Colorado, Iowa, Kansas, Louisiana, Minnesota, Missouri, Montana, 1 A copy of the Colt Surplus GIA, designated as Original Service Agreement No. Colt as Surplus Interconnection Service Customer plans to construct a generating facility (\u201cGenerating Facility\u201d) which will consist of thirty-one (31) x Cummins C3250 D6e diesel engines, for a total capacity of 125.95 MVA. First, the \u201cWhereas\u201d clauses in the Colt Surplus GIA delineate the relationship between the Parties, as well as the circumstances that necessitate the Colt Surplus GIA.6 Second, Article 1 contains the definitions of terms used throughout the Colt Surplus GIA. ER19-19548 and found in Section 1 of Attachment V of the Tariff.9 6 See Colt Surplus GIA at Recitals. Finally, the Colt Surplus GIA contains the following provisions that are consistent with, or similar to, the pro forma GIA: (1) Article 5 (Interconnection Facilities Engineering, Procurement, and Construction); (2) Article 6 (Testing and Inspection); (3) Article 7 (Metering); (4) Article 8 (Communications); (5) Article 9 (Operations); (6) Article 10 (Maintenance); (7) Article 11 (Performance Obligation); (8) Article 12 (Invoice); (9) Article 13 (Emergencies); (10) Article 14 (Regulatory Requirements and Governing Law); (11) Article 15 (Notices); (12) Article 16 (Force Majeure); (13) Article 17"
+     ],
+     "read": "the page, fetched by the run",
+     "retrieved": "2026-12-14",
+     "primary": "grid operator"
+    }
+   ],
+   "found_by": "search",
+   "lead": "",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-04-16",
+   "what": "The Federal Energy Regulatory Commission accepted in part PJM Interconnection's compliance filing on clarifying that aspects of its generator interconnection process apply to interconnection customers seeking to serve co-located load.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 2,
+   "parties": "Federal Energy Regulatory Commission; PJM Interconnection",
+   "sources": [
+    {
+     "url": "https://www.ferc.gov/sites/default/files/2026-06/EL26-67-000.pdf",
+     "title": "195 FERC \u00b6 61,211 UNITED STATES OF AMERICA",
+     "page_age": "",
+     "passages": [
+      "apply to interconnection customers seeking to serve co-located load was **accepted in part** on **April 16, 2026**. ",
+      "PJM Interconnection, L.L.C. Interconnection Customers Serving Electrically Proximate Large Load and Co- Located Load ................................................................................................................ In particular, stakeholders have expressed concerns that large loads are not efficiently and appropriately integrated onto the transmission system; have identified a 1 See, e.g., PJM Interconnection, L.L.C., 190 FERC \u00b6 61,115 (2025) (PJM Show Cause Order); PJM Interconnection, L.L.C., 193 FERC \u00b6 61,217 (2025) (PJM Co-Location Order); Sw. 2 As explained below, it appears that it would be reasonable to define a large load as (1) a new commercial or industrial customer, (2) located at a single site behind one or more points of interconnection, (3) that has a peak load of 50 MW or greater, (4) interconnects to the transmission system at a voltage level of greater than 69 kV, and (5) is not part of a co-location arrangement. 3 The PJM Co-Location Order defined co-located load as \u201cconfiguration [that] refers to end-use customer load that is physically connected to the facilities of an existing or planned Customer Facility on the Interconnection Customer\u2019s side of the Point of Interconnection to the PJM Transmission System.\u201d PJM Co-Location Order, 193 FERC \u00b6 61,217 at P 164 (alterations in original)."
+     ],
+     "read": "the page, fetched by the run",
+     "retrieved": "2026-12-14",
+     "primary": "agency or regulator"
+    }
+   ],
+   "found_by": "lead",
+   "lead": "Outcome of the FERC paper hearing and PJM compliance on co-location (new transmission services) after the December 2025 order, including PJM filings and acceptance",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-04-29",
+   "what": "Southwest Power Pool, Inc., Oklahoma Gas and Electric Company and Colt Grid, LLC entered into a surplus interconnection service generator interconnection agreement, designated GEN-2025-SR23, limiting combined output to 100 MW.",
+   "kind": "agreement with a buyer or a supplier",
+   "rank": 3,
+   "parties": "Southwest Power Pool, Inc.; Oklahoma Gas and Electric Company; Colt Grid, LLC",
+   "sources": [
+    {
+     "url": "https://spp.org/documents/76714/20260514_4872%20colt%20grid%20surplus%20gia_er26-2525.pdf",
+     "title": "spp.org: 20260514 4872%20colt%20grid%20surplus%20gia er26 2525",
+     "page_age": "",
+     "passages": [
+      "(\u201cSPP\u201d) submits an executed Surplus Interconnection Service Generator Interconnection Agreement (\u201cSurplus GIA\u201d) among SPP as Transmission Provider, Colt Grid, LLC (\u201cColt\u201d) as both Surplus Interconnection Service Customer and Existing Interconnection Customer, and Oklahoma Gas and Electric Company (\u201cOG&E\u201d) as Transmission Owner (\u201cColt Surplus GIA\u201d).1 SPP requests an effective date of July 14, 2026, for the Colt Surplus GIA. Reese May 14, 2026 Page 3 Generating Facility, some of the pro forma GIA provisions, in particular those regarding the type of Interconnection Service, the Option to Build Transmission Owner Interconnection Facilities and Stand Alone Network Upgrades, Equipment Procurement and Construction Commencement, Network Upgrades and Distribution Upgrades, Transmission Credits, and the Surplus Interconnection Service Customer\u2019s Initial Payment are inapplicable and therefore were not included in the Colt Surplus GIA. 4872 SURPLUS INTERCONNECTION SERVICE GENERATOR INTERCONNECTION AGREEMENT (GIA) entered into by the Southwest Power Pool, Inc., Oklahoma Gas and Electric Company, (as Transmission Owner), Colt Grid, LLC (as Surplus Interconnection Service Customer), and Colt Grid, LLC (as Existing Interconnection Customer) entered into on the 29th day of April, 2026 GEN-2025-SR23 i SURPLUS INTERCONNECTION SERVICE GENERATOR INTERCONNECTION AGREEMENT This Surplus Interconnection Service Generator Interconnection Agreement (\u201cAgreement\u201d or \u201cSurplus Interconnection Service GIA\u201d) is made and entered into this _29th_ day of __April__ 2026, by and among Colt Grid, LLC, a limited liability company organized and existing under the laws of the State of Delaware (\u201cSurplus Interconnection Service Customer\u201d with a Generating Facility), Colt Grid, LLC, a limited liability company organized and existing under the laws of the State of Delaware (\u201cExisting Interconnection Customer\u201d), South 13.6 Surplus Interconnection Service Customer Authority. The sum of the output from the combined generation of GEN-2018-026 and GEN-2025-SR23 are limited at the Point of Interconnection by the power plant controller (PPC) to 100 MW Interconnection Service, as listed in Appendix A.",
+      "The Parties used SPP\u2019s pro forma GIA, effective November 26, 2025, in the Tariff5 as guidance in developing the Colt Surplus GIA. 4872 SURPLUS INTERCONNECTION SERVICE GENERATOR INTERCONNECTION AGREEMENT (GIA) entered into by the Southwest Power Pool, Inc., Oklahoma Gas and Electric Company, (as Transmission Owner), Colt Grid, LLC (as Surplus Interconnection Service Customer), and Colt Grid, LLC (as Existing Interconnection Customer) entered into on the 29th day of April, 2026 GEN-2025-SR23 i Existing Generating Facility Name: Colt Grid, LLC Queue Number \u2013 GEN-2018-026 Interconnection Service Limit: 100 MW Limited Operation Interconnection Service: NA Interconnection Service Type (ERIS, NRIS, or NA): ERIS Description of periods of time when and conditions under which Surplus Interconnection Service is to be made available by the Existing Interconnection Customer: At any time the existing generating facility is not injecting at maximum capacity, as long as the total injection does not exceed 100 MW. The sum of the output from the combined generation of GEN-2018-026 and GEN-2025-SR23 are limited at the Point of Interconnection by the power plant controller (PPC) to 100 MW Interconnection Service, as listed in Appendix A. 200 Burlingame, CA 94010 Phone: (650) 744-2100 Email: contracts@eolianenergy.com Re: Colt Grid, LLC \u2013 GEN-2025-SR23 Generating Facility Dear Ms."
+     ],
+     "read": "the page, fetched by the run",
+     "retrieved": "2026-12-14",
+     "primary": "grid operator"
+    }
+   ],
+   "found_by": "page held",
+   "lead": "",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-05",
+   "what": "ERCOT reported tracking 438 GW of Large Load Interconnection requests and 452 GW of Generation Interconnection requests.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "ERCOT",
+   "sources": [
+    {
+     "url": "https://www.ercot.com/files/docs/2026/05/24/8-Interconnection-and-Grid-Analysis-Update.pdf",
+     "title": "PUBLIC Item 8: Interconnection and Grid Analysis Update Jeff Billo Vice",
+     "page_age": "204 days ago",
+     "passages": [
+      "Item 8: Interconnection and Grid Analysis Update\n\nBoard of Directors Meeting\n\nJune 1-2, 2026\n\n\u2022 ERCOT is tracking ~438 GW of Large Load Interconnectio...",
+      "Item 8: Interconnection and Key Takeaways Grid Analysis Update \u2022 ERCOT is tracking ~438 GW of Large Load Interconnection requests and ~452 GW of Jeff Billo Generation Interconnection requests. Large Load Interconnection Requests PUBLIC ERCOT is tracking 438 GW of Large Load Interconnection Requests through the current PGRR115-based process."
+     ],
+     "read": "the page, fetched by the run",
+     "retrieved": "2026-12-14",
+     "primary": "grid operator"
+    }
+   ],
+   "found_by": "search",
+   "lead": "",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-05-12",
+   "what": "The California ISO found the need for 38 transmission projects, an estimated billion of investment at full buildout over the next years, in its revised draft 2025-2026 transmission plan.",
+   "kind": "market design or grid operator's rule",
+   "rank": 2,
+   "parties": "California ISO",
+   "sources": [
+    {
+     "url": "https://www.caiso.com/documents/revised-draft-2025-2026-transmission-plan-may-2026.pdf",
+     "title": "revised-draft-2025-2026-transmission-plan-may- ...",
+     "page_age": "216 days ago",
+     "passages": [
+      "The ISO is not\n\n**REVISED DRAFT 2025-2026 ISO TRANSMISSION PLAN MAY 12, 2026**\n\nTo achieve these outcomes, the ISO has found the need for 38 transmiss..."
+     ],
+     "read": "the passage the search cited",
+     "retrieved": "2026-12-14",
+     "primary": "grid operator"
+    }
+   ],
+   "found_by": "search",
+   "lead": "",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-06",
+   "what": "The Public Utility Commission of Texas approved ERCOT Planning Guide Revision Request 145, which establishes the Batch Zero interconnection process for large loads of 75 MW or more.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 1,
+   "parties": "Public Utility Commission of Texas; ERCOT",
+   "sources": [
+    {
+     "url": "https://interchange.puc.texas.gov/Documents/58317_18_1666954.PDF",
+     "title": "~* TEX>~ PUBL~ 4 Filing Receipt Filed Date - 2026-07-20 11:38:56 AM",
+     "page_age": "147 days ago",
+     "passages": [
+      "**In June 2026, the PUCT approved ERCOT Planning Guide Revision Request (PGRR) 145**, \u00b7 In February 2026, the PUCT initiated a rulemaking under Projec...",
+      "Electric generation that was\n\nIn June 2026, the PUCT approved ERCOT Planning Guide Revision Request (PGRR) 145,\n\nwhich establishes the \"Batch Zero\" in...",
+      "Enhanced ERCOT's transmission planning processes In June 2026, the PUCT approved ERCOT Planning Guide Revision Request (PGRR) 145, which establishes the \"Batch Zero\" interconnection process for large loads-i.e., loads that are 75 MW or more in size."
+     ],
+     "read": "the page, fetched by the run",
+     "retrieved": "2026-12-14",
+     "primary": "agency or regulator"
+    }
+   ],
+   "found_by": "lead",
+   "lead": "Outcome of ERCOT's batch study process for generation and large-load interconnection (Texas SB6 rules, PUCT adoption of large load interconnection standards)",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-06",
+   "what": "The Federal Energy Regulatory Commission issued an order on rehearing, clarification, compliance filing and paper hearing regarding co-located load and eligible customers taking transmission service on behalf of co-located load in PJM.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 2,
+   "parties": "Federal Energy Regulatory Commission; PJM Interconnection",
+   "sources": [
+    {
+     "url": "https://www.ferc.gov/sites/default/files/2026-06/EL25-49-002_0.pdf",
+     "title": "195 FERC \u00b6 61,209 UNITED STATES OF AMERICA",
+     "page_age": "179 days ago",
+     "passages": [
+      "ER26-1479-000\n\nAD24-11-001\n\nEL25-20-001\n\n(consolidated)\n\nORDER ON REHEARING, CLARIFICATION, COMPLIANCE FILING, AND PAPER\n\nHEARING\n\n(Issued June 18, 20...",
+      "- 3 -\n\nCo-Located Load and Eligible Customers taking transmission service on behalf of\n\nCo-Located Load.^**2**\n\nThe Commission directed PJM to file, w..."
+     ],
+     "read": "the passage the search cited",
+     "retrieved": "2026-12-14",
+     "primary": "agency or regulator"
+    }
+   ],
+   "found_by": "search",
+   "lead": "",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-06-05",
+   "what": "Pattern Energy's SunZia wind and transmission projects, combined the largest clean energy infrastructure project in U.S. history, are delivering power to California customers.",
+   "kind": "construction, first operation or restart step",
+   "rank": 2,
+   "parties": "Pattern Energy; SunZia",
+   "sources": [
+    {
+     "url": "https://www.rtoinsider.com/133829-massive-sunzia-wind-project-starts-commercial-operation/",
+     "title": "Massive SunZia Wind Project Starts Commercial Operation - RTO Insider",
+     "page_age": "47 days ago",
+     "passages": [
+      "Jun 5, 2026 | Elaine Goodman Pattern Energy\u2019s SunZia wind and transmission projects \u2014 which combined are the largest clean energy infrastructure proje...",
+      "Pattern Energy\u2019s massive SunZia wind and transmission projects are now delivering power to California customers. Pattern Energy\u2019s massive SunZia wind and transmission projects are now delivering power to California customers. Massive SunZia Wind Project Starts Commercial Operation Pattern Energy\u2019s massive SunZia wind and transmission projects are now delivering power to California customers. Massive SunZia Wind Project Starts Commercial Operation"
+     ],
+     "read": "the page, fetched by the run",
+     "retrieved": "2026-12-14",
+     "primary": "trade or business press"
+    }
+   ],
+   "found_by": "lead",
+   "lead": "Grid operator or utility records of new generation reaching commercial operation or surplus/provisional interconnection use, and the outcome of the transmission line plans, including SunZia or Grain Belt Express status",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-06-09",
+   "what": "The Federal Energy Regulatory Commission approved PJM Interconnection's proposed expedited interconnection track.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 1,
+   "parties": "Federal Energy Regulatory Commission; PJM Interconnection",
+   "sources": [
+    {
+     "url": "https://www.utilitydive.com/news/ferc-pjm-fast-track-expedited-interconnection-eit/822479/",
+     "title": "FERC approves PJM fast-track review for \u2018shovel-ready\u2019 power projects",
+     "page_age": "186 days ago",
+     "passages": [
+      "**The Federal Energy Regulatory Commission on June 9, 2026, approved the PJM Interconnection\u2019s proposal for an \u201cexpedited interconnection track\u201d proce...",
+      "Published June 10, 2026\n\nThe Federal Energy Regulatory Commission on June 9, 2026, approved the PJM Interconnection\u2019s proposal for an \u201cexpedited inter...",
+      "- Under the process, PJM will consider up to 10 interconnection requests a year on a fast-track basis for new or uprated capacity resources of at leas..."
+     ],
+     "read": "the passage the search cited",
+     "retrieved": "2026-12-14",
+     "primary": "trade or business press"
+    }
+   ],
+   "found_by": "search",
+   "lead": "",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-06-30",
+   "what": "The U.S. Department of Energy completed an environmental review of a proposed federal loan guarantee to Interstate Power and Light Company for the Bobcat Energy Center in Marshall County, Iowa.",
+   "kind": "loan, guarantee, award or programme",
+   "rank": 3,
+   "parties": "U.S. Department of Energy; Interstate Power and Light Company; Bobcat Energy Center",
+   "sources": [
+    {
+     "url": "https://www.energy.gov/documents/ipl-bobcat-energy-center-environmental-review-completion-letter",
+     "title": "1 Department of Energy Washington, DC 20585 June 30, 2026",
+     "page_age": "167 days ago",
+     "passages": [
+      "Initiation of Environmental Review for a Proposed **Federal Loan** Guarantee to Interstate Power and Light Company for the Bobcat Energy \u00b7 Center in M...",
+      "Department of Energy, Office of Energy Dominance Financing Completion of Environmental Review for a Proposed Federal Loan Guarantee to Interstate Power and Light Company for the Bobcat Energy Center in Marshall County, Iowa Dear Mr. As provided in the letter dated April 16, 2026, the United States Department of Energy (DOE), Office of Energy Dominance Financing (EDF), is considering whether to provide Federal financial assistance (i.e., a loan or loan guarantee) to Interstate Power and Light Company (IPL) for the Bobcat Energy Center (the Project) pursuant to its authority under Title XVII of the Energy Policy Act of 2005 (\u2018\u2018Title XVII\u2019\u2019) Public Law 109\u201358, title XVII (2005), as amended; 42 U.S.C. In its application for Federal financial assistance, IPL has identified the Bobcat Energy Center (the Project) located in Marshall County, Iowa for inclusion in the loan facility. Department of Energy, Office of Energy Dominance Financing Initiation of Environmental Review for a Proposed Federal Loan Guarantee to Interstate Power and Light Company for the Bobcat Energy Center in Marshall County, Iowa Dear Mr. DOE is considering whether to issue Federal financial assistance to Interstate Power and Light Company (IPL) pursuant to its authority."
+     ],
+     "read": "the page, fetched by the run",
+     "retrieved": "2026-12-14",
+     "primary": "agency or regulator"
+    }
+   ],
+   "found_by": "search",
+   "lead": "",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-07-01",
+   "what": "Leeward Renewable Energy Development, LLC entered into a Generator Interconnection Agreement with Southwest Power Pool and Western Farmers Electric Cooperative as transmission owner.",
+   "kind": "agreement with a buyer or a supplier",
+   "rank": 3,
+   "parties": "Leeward Renewable Energy Development, LLC; Southwest Power Pool; Western Farmers Electric Cooperative",
+   "sources": [
+    {
+     "url": "https://spp.org/documents/77291/20260724_4705r1%20leeward%20renewable%20energy%20development%20gia_er26-3255.pdf",
+     "title": "July 24, 2026 The Honorable Debbie-Anne A. Reese Secretary",
+     "page_age": "",
+     "passages": [
+      "4705**\n\nAMENDED AND RESTATED\n\nGENERATOR INTERCONNECTION AGREEMENT (GIA)\n\nentered into by the\n\nSouthwest Power Pool, Inc.,\n\nWestern Farmers Electric Co...",
+      "Reese Secretary Federal Energy Regulatory Commission 888 First Street NE Washington, DC 20426 RE: Southwest Power Pool, Inc., Docket No. Pursuant to section 205 of the Federal Power Act, 16 U.S.C. \u00a7 824d, and section 35.13 of the Federal Energy Regulatory Commission\u2019s (\u201cCommission\u201d) regulations, 18 C.F.R. \u00a7 35.13, Southwest Power Pool, Inc. (\u201cSPP\u201d) submits an executed Generator Interconnection Agreement (\u201cGIA\u201d) among SPP as Transmission Provider, Leeward Renewable Energy Development, LLC (\u201cLeeward\u201d) as Interconnection Customer and Western Farmers Electric Cooperative (\u201cWFEC\u201d) as Transmission Owner (\u201cFirst Revised Leeward GIA\u201d).1 The First Revised Leeward GIA modifies and supersedes the GIA among the Parties accepted by the Commission on May 7, 2026, in Docket No. ER26-1862-000.2 SPP is submitting the First Revised Leeward GIA for filing because it includes provisions that do not conform to the pro forma GIA in SPP\u2019s Open Access Transmission Tariff (\u201cSPP Tariff\u201d).3 1 The First Revised Leeward GIA is designated as First Revised Service Agreement No. In addition, SPP, Leeward and WFEC are collectively \u201cthe Parties.\u201d 2 See Sw."
+     ],
+     "read": "the page, fetched by the run",
+     "retrieved": "2026-12-14",
+     "primary": "grid operator"
+    }
+   ],
+   "found_by": "search",
+   "lead": "",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-07-08",
+   "what": "The Department of Energy closed a USD 3.26 billion loan to AEP Texas to help fund nearly 100 transmission projects like reconductoring existing lines and building new infrastructure.",
+   "kind": "loan, guarantee, award or programme",
+   "rank": 2,
+   "parties": "Department of Energy; AEP Texas",
+   "sources": [
+    {
+     "url": "https://www.latitudemedia.com/news/doe-3-26-billion-transmission-loan-aep-texas/",
+     "title": "DOE closes $3.26 billion transmission loan to AEP Texas",
+     "page_age": "158 days ago",
+     "passages": [
+      "July 8, 2026\n\nThe Department of Energy said today that it closed a $3.26 billion loan to AEP Texas to help fund nearly 100 transmission projects like ...",
+      "DOE closes $3.26 billion transmission loan to AEP Texas DOE closes $3.26 billion transmission loan to AEP Texas The Department of Energy said today that it closed a $3.26 billion loan to AEP Texas to help fund nearly 100 transmission projects like reconductoring existing lines and building new infrastructure. The 100-project portfolio reflects the full scope of its long-term planning, but many projects are in early development."
+     ],
+     "read": "the page, fetched by the run",
+     "retrieved": "2026-12-14",
+     "primary": "trade or business press"
+    }
+   ],
+   "found_by": "blind lead",
+   "lead": "DOE actions on speeding interconnection and the grid: Speed to Power initiative, loans from Loan Programs Office to utilities for transmission and reconductoring (e.g., AEP, $1.6B guarantee) and new awards in 2026",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-07-14",
+   "what": "PJM Interconnection announced the results of its 2028/2029 Base Residual Auction, which secured 138,318 MW of unforced capacity generation (UCAP) and demand response.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "PJM Interconnection",
+   "sources": [
+    {
+     "url": "https://insidelines.pjm.com/pjm-capacity-auction-procures-138318-mw-of-generation-resources-as-work-continues-to-address-growing-electricity-demand/",
+     "title": "PJM Capacity Auction Procures 138,318 MW of Generation Resources as Work Continues To Address Growing Electricity Demand",
+     "page_age": "153 days ago",
+     "passages": [
+      "(Valley Forge, PA \u2013 July 14, 2026) \u2013 **PJM Interconnection today announced the results of its 2028/2029 Base Residual Auction, which secured 138,318 M..."
+     ],
+     "read": "the passage the search cited",
+     "retrieved": "2026-12-14",
+     "primary": "grid operator"
+    },
+    {
+     "url": "https://www.pjm.com/-/media/DotCom/about-pjm/newsroom/2026-releases/20260714-pjm-capacity-auction-procures-138318-mw-of-generation-resources.pdf",
+     "title": "Contact: PJMNews@pjm.com or (866) PJM-NEWS",
+     "page_age": "153 days ago",
+     "passages": [
+      "PJM plans to\n\nseek FERC approval to hold a special \u201cBackstop Procurement\u201d in September to help address the near-term shortfall\n\nin electricity supply....",
+      "NEWS RELEASE FOR IMMEDIATE RELEASE PJM Capacity Auction Procures 138,318 MW of Generation Resources as Work Continues To Address Growing Electricity Demand Price Comes in at FERC-Approved Cap, Down 2.5%; Total Capacity Cleared Is 6,831 MW Short of Reliability Requirement (Valley Forge, PA \u2013 July 14, 2026) \u2013 PJM Interconnection today announced the results of its 2028/2029 Base Residual Auction, which secured 138,318 MW of unforced capacity generation (UCAP) and demand response to meet projected electricity needs for more than 67 million people across 13 states and the District of Columbia. \u2022 Clearing the generation interconnection queue backlog and implementing our new streamlined cycle process, including a collaboration with Google\u2019s Tapestry to leverage AI to reduce study timelines \u2022 Planning a Reliability Backstop Procurement to address near-term reliability needs and allocate the costs consistent with state preferences \u2022 Developing \u201cConnect and Manage\u201d frameworks that allow large new loads, such as data centers, to connect to the system but operate flexibly when needed to limit disruptions to other consumers \u2022 Creating a FERC-approved, temporary Expedited Interconnection Tra PJM Capacity Auction Procures 138,318 MW of Generation Resources / Page 4 of 4 PJM remains focused on maintaining a transparent market framework that accurately reflects supply/demand conditions; streamlining interconnection processes; and working collaboratively with states, developers and industry to support solutions that can bring needed capacity online. 2028/2029 Capacity Prices PJM Interconnection, founded in 1927, ensures the reliability of the high-voltage electric power system serving 67 million people in all or parts of Delaware, Illinois, Indiana, Kentucky, Maryland, Michigan, New Jersey, North Carolina, Ohio, Pennsylvania, Tennessee, Virginia, West Virginia and the District of Columbia."
+     ],
+     "read": "the page, fetched by the run",
+     "retrieved": "2026-12-14",
+     "primary": "grid operator"
+    }
+   ],
+   "found_by": "blind lead",
+   "lead": "PJM Capacity auction for 2028/29 and the White House/governors push for an emergency backstop procurement for data centers, with the auction and results dates",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-08-03",
+   "what": "PJM Interconnection announced that new generation projects qualified to be studied in the first Cycle of its reformed interconnection process.",
+   "kind": "market design or grid operator's rule",
+   "rank": 1,
+   "parties": "PJM Interconnection",
+   "sources": [
+    {
+     "url": "https://insidelines.pjm.com/over-700-new-generation-projects-accepted-into-first-cycle-of-reformed-interconnection-process/",
+     "title": "Over 700 New Generation Projects Accepted Into First Cycle of Reformed Interconnection Process",
+     "page_age": "133 days ago",
+     "passages": [
+      "# Over 700 New Generation Projects Accepted Into First Cycle of Reformed Interconnection Process\n(Valley Forge, PA \u2013 Aug. 3, 2026) \u2013 PJM Interconnecti..."
+     ],
+     "read": "the passage the search cited",
+     "retrieved": "2026-12-14",
+     "primary": "grid operator"
+    }
+   ],
+   "found_by": "lead",
+   "lead": "PJM first cycle results under the new Cycle 1 application process, plus the outcome of PJM Reliability Resource Initiative projects (about 51 projects, 9.3 GW) and their agreements",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-11-17",
+   "what": "The U.S. Department of Energy's Office of Energy Dominance Financing offered a conditional commitment of up to USD 2.8 billion for Wyoming Intertie, a 106-mile transmission project in southeastern Wyoming under development by Grid United.",
+   "kind": "loan, guarantee, award or programme",
+   "rank": 2,
+   "parties": "U.S. Department of Energy; Office of Energy Dominance Financing; Grid United",
+   "sources": [
+    {
+     "url": "https://www.powermag.com/doe-offers-2-8b-conditional-loan-for-1-8-gw-wyoming-link-between-eastern-and-western-grids/",
+     "title": "DOE Offers $2.8B Conditional Loan for 1.8-GW Wyoming Link Between Eastern and Western Grids",
+     "page_age": "24 days ago",
+     "passages": [
+      "**DOE** Offers $2.8B Conditional **Loan** for 1.8-GW Wyoming Link Between Eastern and Western Grids\n\n# DOE Offers $2.8B Conditional Loan for 1.8-GW Wy...",
+      "The DOE\u2019s Office of Energy Dominance Financing (EDF) announced the conditional commitment on Nov. 17 for the up-to-1,800-MW project, under development...",
+      "Department of Energy (DOE) has offered up to $2.8 billion in conditional financing for Wyoming Intertie, a proposed 106-mile transmission project Department of Energy (DOE) has offered up to $2.8 billion in conditional financing for Wyoming Intertie, a proposed 106-mile transmission project DOE Offers $2.8B Conditional Loan for 1.8-GW Wyoming Link Between Eastern and Western Grids Department of Energy (DOE) has offered up to $2.8 billion in conditional financing for Wyoming Intertie, a proposed 106-mile transmission project Department of Energy (DOE) has offered up to $2.8 billion in conditional financing for Wyoming Intertie, a proposed 106-mile transmission project in southeastern Wyoming that could more than double existing power transfer capacity between the Eastern and Western Interconnections, the nation\u2019s two largest synchronous grids."
+     ],
+     "read": "the page, fetched by the run",
+     "retrieved": "2026-12-14",
+     "primary": "trade or business press"
+    }
+   ],
+   "found_by": "search",
+   "lead": "",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-11-20",
+   "what": "The Federal Energy Regulatory Commission approved the Midcontinent Independent System Operator's plan for clearing its legacy interconnection queue, including a chance for developers to withdraw nonviable projects without penalty.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 1,
+   "parties": "Federal Energy Regulatory Commission; Midcontinent Independent System Operator",
+   "sources": [
+    {
+     "url": "https://www.utilitydive.com/news/ferc-miso-interconnection-queue-study/875449/",
+     "title": "FERC approves MISO plan to speed legacy interconnection study process",
+     "page_age": "21 days ago",
+     "passages": [
+      "The Federal Energy Regulatory Commission on Nov. 20, 2026, **approved the Midcontinent Independent System Operator\u2019s plan for clearing out its legacy ...",
+      "The Federal Energy Regulatory Commission on Nov. 20, 2026, approved the Midcontinent Independent System Operator\u2019s plan for clearing out its legacy in..."
+     ],
+     "read": "the passage the search cited",
+     "retrieved": "2026-12-14",
+     "primary": "trade or business press"
+    }
+   ],
+   "found_by": "search",
+   "lead": "",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-12",
+   "what": "President Donald Trump signed the Bipartisan American Affordability and Jobs Act into law, which includes Section 2110 directing FERC to start a rulemaking requiring utilities to use computing technologies such as artificial intelligence to expedite interconnection studies.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 1,
+   "parties": "Bipartisan American Affordability and Jobs Act; FERC; President of the United States",
+   "sources": [
+    {
+     "url": "https://www.energy-storage.news/trump-signs-baaja-into-law-bess-renewables-oil-and-gas-industries-all-claim-victory/",
+     "title": "Trump signs BAAJA into law: BESS, renewables, oil, and gas industries all claim victory",
+     "page_age": "9 days ago",
+     "passages": [
+      "**BAAJA signed into law by Trump** Signed by the President on 3 December, the bill was passed by the Senate on 19 November and by the House of Represe..."
+     ],
+     "read": "the passage the search cited",
+     "retrieved": "2026-12-14",
+     "primary": "trade or business press"
+    },
+    {
+     "url": "https://www.congress.gov/crs-product/R49506",
+     "title": "Bipartisan American Affordability and Jobs Act (BAAJA) of 2026: Summary of All Sections",
+     "page_age": "13 days ago",
+     "passages": [
+      "** Section 2110 would direct FERC to initiate a rulemaking within one year after enactment of BAAJA to require utilities to share and employ, as appro...",
+      "Section 2111 would direct FERC and DOE to publish a reference specification identifying data needed to fully automate interconnection studies, includi..."
+     ],
+     "read": "the passage the search cited",
+     "retrieved": "2026-12-14",
+     "primary": "agency or regulator"
+    }
+   ],
+   "found_by": "written lead",
+   "lead": "The Bipartisan American Affordability and Jobs Act (BAAJA), signed 3 December 2026: its interconnection provisions, deadlines set for FERC and a requirement that grid operators automate interconnection studies with software",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-11-11",
+   "what": "Tapestry completed the first deployment of its HyperQ AI platform for PJM Interconnection's Cycle 1 interconnection review.",
+   "kind": "construction, first operation or restart step",
+   "rank": 2,
+   "parties": "Tapestry; PJM Interconnection",
+   "sources": [
+    {
+     "url": "https://www.datacenterdynamics.com/en/news/google-backed-tapestry-completes-deployment-of-hyperq-ai-platform-for-pjms-cycle-1-interconnection-review/",
+     "title": "Google-backed Tapestry completes deployment of HyperQ AI platform for PJM's Cycle 1 interconnection review - DCD",
+     "page_age": "6 days ago",
+     "passages": [
+      "Google-backed energy software company Tapestry has completed the first deployment of its HyperQ AI platform for **PJM Interconnection\u2019s Cycle 1** wind...",
+      "According to the company, its platform successfully reviewed site control documentation for 220GW of proposed generation in less than a day. Tapestry ...",
+      "Google-backed Tapestry completes deployment of HyperQ AI platform for PJM's Cycle 1 interconnection review Google-backed energy software company Tapestry has completed the first deployment of its HyperQ AI platform for PJM Interconnection\u2019s Cycle 1 window, the grid operator's reformed interconnection queue cycle. According to the company, its platform successfully reviewed site control documentation for 220GW of proposed generation in less than a day. The company said 202GW of the screened capacity advanced into Phase 1 of the study process. Cycle 1 is the first application window under PJM\u2019s reformed interconnection process, which handles new generation requests in large, concurrent batches."
+     ],
+     "read": "the page, fetched by the run",
+     "retrieved": "2026-12-14",
+     "primary": "trade or business press"
+    }
+   ],
+   "found_by": "written lead",
+   "lead": "Tapestry (Alphabet) and PJM: the interconnection study tool in use at PJM in 2026",
+   "day": "2026-12-14"
+  }
+ ],
+ "leads": [
+  {
+   "expect": "FERC Order No. 2023 follow-through: compliance filings and FERC orders on RTO/ISO cluster-study transition tariffs (CAISO, SPP, ISO-NE, NYISO, MISO) and the status of the first-ready, first-served cluster studies",
+   "why": "The core rule on interconnection time is missing; the list holds only individual RTO orders.",
+   "search": "FERC order 2023 compliance filing order 2026 interconnection cluster study",
+   "found": false,
+   "day": "2026-12-14"
+  },
+  {
+   "expect": "FERC action on DOE's directive/ANOPR on large-load interconnection to the transmission system (final rule or order) and any rehearing or court challenge",
+   "why": "A federal rule on large load and co-located generation interconnection would set national timelines and had to be decided by 2026.",
+   "search": "FERC large load interconnection final rule 2026 DOE directive Section 403",
+   "found": false,
+   "day": "2026-12-14"
+  },
+  {
+   "expect": "PJM first cycle results under the new Cycle 1 application process, plus the outcome of PJM Reliability Resource Initiative projects (about 51 projects, 9.3 GW) and their agreements",
+   "why": "The expedited track is listed, but the queue reform results and resulting agreements are not.",
+   "search": "PJM Reliability Resource Initiative selected projects 2026 Cycle 1 interconnection applications",
+   "found": true,
+   "day": "2026-12-14"
+  },
+  {
+   "expect": "Berkeley Lab 'Queued Up' 2026 edition with the count of GW in US interconnection queues and median time from request to commercial operation",
+   "why": "The key published record for time to connect is absent.",
+   "search": "Berkeley Lab Queued Up 2026 edition interconnection queue capacity median time",
+   "found": false,
+   "day": "2026-12-14"
+  },
+  {
+   "expect": "Outcome of ERCOT's batch study process for generation and large-load interconnection (Texas SB6 rules, PUCT adoption of large load interconnection standards)",
+   "why": "ERCOT counts appear, but not the PUCT rule or the market design going live.",
+   "search": "PUCT SB 6 large load interconnection rule adopted 2026 ERCOT batch study",
+   "found": true,
+   "day": "2026-12-14"
+  },
+  {
+   "expect": "CAISO Cluster 15 and Cluster 14 results, and the outcome of its zonal approach to interconnection; plus MISO ERAS and SPP ERAS expedited resource adequacy study approvals and first projects",
+   "why": "Expedited study tracks for dispatchable generation were big 2025-2026 events and only the MISO legacy queue is listed.",
+   "search": "MISO ERAS expedited resource addition study FERC approval projects 2026 SPP ERAS",
+   "found": true,
+   "day": "2026-12-14"
+  },
+  {
+   "expect": "Outcome of the FERC paper hearing and PJM compliance on co-location (new transmission services) after the December 2025 order, including PJM filings and acceptance",
+   "why": "The December order directed compliance filings; their outcome is not shown.",
+   "search": "PJM co-location compliance filing FERC accepted 2026 network integration transmission service interim",
+   "found": true,
+   "day": "2026-12-14"
+  },
+  {
+   "expect": "Final DOE loan closings for the conditional commitments (Wyoming Intertie, Vistra, Constellation, Bobcat Energy Center) and any other large DOE EDF loans such as AEP transmission or Palisades",
+   "why": "The list holds conditional commitments and a review without outcomes.",
+   "search": "Energy Dominance Financing loan closed 2026 Grid United Vistra Constellation Interstate Power and Light",
+   "found": false,
+   "day": "2026-12-14"
+  },
+  {
+   "expect": "Federal permitting and tax law moves affecting new plant timing: the OBBBA wind and solar begin-construction deadlines, Treasury guidance on beginning of construction and FEOC rules, and permitting reform legislation such as SPEED Act",
+   "why": "These laws set interconnection urgency and had decisions by mid-2026.",
+   "search": "Treasury beginning of construction guidance wind solar 2026 placed in service deadline permitting reform SPEED Act Senate",
+   "found": false,
+   "day": "2026-12-14"
+  },
+  {
+   "expect": "Large gas turbine and behind-the-meter power deals for data centers with named buyers (e.g., hyperscaler offtake, onsite generation to bypass interconnection), such as xAI, Crusoe, Meta, Google",
+   "why": "Developers avoiding queues is the main commercial response and no supply or offtake agreement appears.",
+   "search": "data center onsite gas generation bypass grid interconnection deal 2026 gigawatt announced",
+   "found": true,
+   "day": "2026-12-14"
+  },
+  {
+   "expect": "Largest financings of interconnection-ready storage, solar and gas projects and transmission developers, and any acquisitions of queue-position project portfolios or interconnection software firms",
+   "why": "No private round, project financing or acquisition appears.",
+   "search": "2026 financing closed gigawatt solar storage project interconnection approved acquisition developer portfolio",
+   "found": false,
+   "day": "2026-12-14"
+  },
+  {
+   "expect": "Grid operator or utility records of new generation reaching commercial operation or surplus/provisional interconnection use, and the outcome of the transmission line plans, including SunZia or Grain Belt Express status",
+   "why": "First operations and failures of major transmission and generation are absent aside from NECEC.",
+   "search": "SunZia transmission commercial operation 2026 Grain Belt Express loan guarantee status",
+   "found": true,
+   "day": "2026-12-14"
+  },
+  {
+   "expect": "FERC final action on large-load/data center co-location and interconnection rulemaking directed by DOE Secretary Wright (ANOPR RM26-4), with a final rule due around April 2026 and any rehearing or court challenges",
+   "why": "Federal rule directly reshaping how large loads and generation connect to the transmission grid",
+   "search": "FERC large load interconnection final rule RM26-4 2026",
+   "found": false,
+   "day": "2026-12-14",
+   "blind": true
+  },
+  {
+   "expect": "FERC order on PJM co-location of large loads with generating plants (EL25-49) and PJM compliance filings, with implementation dates in 2026",
+   "why": "Sets terms for data center and generator co-location in the largest interconnection queue",
+   "search": "FERC PJM co-location order EL25-49 compliance filing 2026",
+   "found": true,
+   "day": "2026-12-14",
+   "blind": true
+  },
+  {
+   "expect": "PJM Reliability Resource Initiative: FERC approval of fast-track interconnection for about 51 projects, selection results, and the first projects reaching service in 2026",
+   "why": "Fast-track queue for dispatchable generation, a key time-to-connect speed-up",
+   "search": "PJM Reliability Resource Initiative projects selected FERC approval 2026",
+   "found": true,
+   "day": "2026-12-14",
+   "blind": true
+  },
+  {
+   "expect": "PJM Transition Cycle 2 and Cycle 1 study results and the first new cycle application window opening in 2026 under Order 2023 rules",
+   "why": "Queue reform milestones determine connection timelines in the largest US market",
+   "search": "PJM Transition Cycle 2 results first new cycle application window 2026",
+   "found": true,
+   "day": "2026-12-14",
+   "blind": true
+  },
+  {
+   "expect": "PJM Capacity auction for 2028/29 and the White House/governors push for an emergency backstop procurement for data centers, with the auction and results dates",
+   "why": "Capacity price signals and new-build commitments tied to interconnection",
+   "search": "PJM 2028/2029 base residual auction results backstop procurement 2026",
+   "found": true,
+   "day": "2026-12-14",
+   "blind": true
+  },
+  {
+   "expect": "ERCOT large-load interconnection reform (SB6 implementation by PUCT and ERCOT batch study process) and the large-load queue figure published in 2026",
+   "why": "Texas queue of hundreds of GW of large loads and new rules for connecting them",
+   "search": "PUCT SB 6 large load interconnection rule ERCOT batch study 2026",
+   "found": true,
+   "day": "2026-12-14",
+   "blind": true
+  },
+  {
+   "expect": "SPP and MISO expedited resource adequacy study (ERAS) approvals by FERC and first projects cleared, with MISO's first ERAS cycle results in 2026",
+   "why": "Fast-track generator interconnection processes in MISO and SPP",
+   "search": "MISO ERAS FERC approval projects results 2026 SPP ERAS",
+   "found": true,
+   "day": "2026-12-14",
+   "blind": true
+  },
+  {
+   "expect": "Lawrence Berkeley National Lab Queued Up 2026 edition or equivalent publication reporting interconnection queue capacity and median time from request to operation",
+   "why": "The principal dataset behind a report on time to connect",
+   "search": "Berkeley Lab Queued Up 2026 interconnection queue edition median time",
+   "found": false,
+   "day": "2026-12-14",
+   "blind": true
+  },
+  {
+   "expect": "CAISO Cluster 15 and Cluster 16 study results and related interconnection process enhancements, with FERC orders in 2026",
+   "why": "West Coast interconnection queue reform and timing",
+   "search": "CAISO Cluster 15 study results interconnection 2026 FERC",
+   "found": false,
+   "day": "2026-12-14",
+   "blind": true
+  },
+  {
+   "expect": "DOE actions on speeding interconnection and the grid: Speed to Power initiative, loans from Loan Programs Office to utilities for transmission and reconductoring (e.g., AEP, $1.6B guarantee) and new awards in 2026",
+   "why": "Federal financing tied to grid capacity and connection",
+   "search": "DOE Loan Programs Office loan guarantee transmission utility 2026 Speed to Power",
+   "found": true,
+   "day": "2026-12-14",
+   "blind": true
+  },
+  {
+   "expect": "Treasury/IRS guidance on beginning-of-construction and foreign entity of concern rules under the One Big Beautiful Bill Act, with the July 4 2026 construction-start deadline for wind and solar to avoid the placed-in-service deadline",
+   "why": "Tax deadlines drive developers' rush to connect or start construction",
+   "search": "Treasury beginning of construction guidance wind solar July 4 2026 deadline",
+   "found": false,
+   "day": "2026-12-14",
+   "blind": true
+  },
+  {
+   "expect": "Interior Department review requirements for wind and solar permitting and court rulings on stop-work orders for offshore wind projects (Revolution Wind, Empire Wind) and their grid connection status in 2026",
+   "why": "Federal actions affecting whether large projects can proceed to connect",
+   "search": "offshore wind stop work order court ruling 2026 Revolution Wind Empire Wind",
+   "found": true,
+   "day": "2026-12-14",
+   "blind": true
+  }
+ ],
+ "left_out": [
+  {
+   "date": "2025-12-04",
+   "what": "PJM Interconnection awarded interconnection agreements to 23 battery energy storage system resources, totalling 2.2 GW, in its first transition cycle of the reformed interconnection process.",
+   "reason": "no primary page among www.energy-storage.news",
+   "pages": [
+    "https://www.energy-storage.news/tag/interconnection/"
+   ],
+   "found_by": "search",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2025-10-23",
+   "what": "The Secretary of Energy issued an advance notice of proposed rulemaking under section 403 of the Department of Energy Organization Act directing the Federal Energy Regulatory Commission to consider reforms for timely interconnection of large loads to the transmission system.",
+   "reason": "its date 2025-10-23 is outside the twelve months",
+   "pages": [
+    "https://www.ferc.gov/sites/default/files/2026-07/RD26-7-000.pdf",
+    "https://www.energy.gov/sites/default/files/2025-12/NPC_Permitting_report_2025-12-3.pdf"
+   ],
+   "found_by": "lead",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2025-07-23",
+   "what": "The Department of Energy terminated its conditional commitment for the Grain Belt Express Phase 1 Transmission Project, determining that conditions precedent for a loan guarantee could not be met.",
+   "reason": "its date 2025-07-23 is outside the twelve months",
+   "pages": [
+    "https://www.energy.gov/edf/eis-0554-grain-belt-express-transmission-line"
+   ],
+   "found_by": "lead",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-12-14",
+   "what": "Pattern Energy's SunZia wind and transmission projects started commercial operation and are delivering power to California customers.",
+   "reason": "the same page as the event of 5 June 2026, dated the day it was read; one event, once",
+   "pages": [
+    "https://www.rtoinsider.com/133829-massive-sunzia-wind-project-starts-commercial-operation/"
+   ],
+   "found_by": "a reader's verdict, checked (chain 905)",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-03",
+   "what": "xAI received approval to install 41 natural gas turbines capable of generating 1.2 GW to support its Colossus data centers.",
+   "reason": "a data center's own turbines, a large load's power, which the niche's scope leaves out",
+   "pages": [
+    "https://www.datacenterfrontier.com/energy/article/55368331/byop-moves-to-the-center-of-data-center-strategy"
+   ],
+   "found_by": "a reader's verdict, checked (chain 905)",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-10-05",
+   "what": "The U.S. Department of Energy's Office of Energy Dominance Financing announced a conditional loan commitment of up to USD 4.2 billion for nuclear uprates and modernization across Vistra's nuclear fleet in Pennsylvania and Ohio.",
+   "reason": "a loan for nuclear uprates, not the time a new plant waits to connect",
+   "pages": [
+    "https://www.energy.gov/articles/energy-department-announces-42-billion-investment-boost-nuclear-power-and-help-lower"
+   ],
+   "found_by": "a reader's verdict, checked (chain 905)",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-10-27",
+   "what": "The U.S. Department of Energy announced up to USD 5 billion in conditional loan commitments to finance nuclear uprates and modernization across Constellation's nuclear fleet in Illinois, Maryland, and Pennsylvania.",
+   "reason": "a loan for nuclear uprates, not the time a new plant waits to connect",
+   "pages": [
+    "https://www.utilitydive.com/news/doe-loans-constellation-alliant-nuclear-gas/873011/"
+   ],
+   "found_by": "a reader's verdict, checked (chain 905)",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-11-19",
+   "what": "Department of Energy offered up to USD 2.8 billion in conditional financing for Wyoming Intertie, a proposed 106-mile transmission project in southeastern Wyoming providing up to 1,800 MW of bidirectional transfer capacity.",
+   "reason": "the same loan as the event of 17 November 2026, once",
+   "pages": [
+    "https://www.powermag.com/doe-offers-2-8b-conditional-loan-for-1-8-gw-wyoming-link-between-eastern-and-western-grids/"
+   ],
+   "found_by": "a reader's verdict, checked (chain 905)",
+   "day": "2026-12-14"
+  }
+ ],
+ "passes": [
+  {
+   "day": "2026-12-14",
+   "new": 23,
+   "left_out": 3,
+   "leads": 12,
+   "leads_found": 6,
+   "usd": 0.6312,
+   "searches": 20,
+   "calls": 7,
+   "search": true
+  },
+  {
+   "day": "2026-12-14",
+   "new": 4,
+   "left_out": 0,
+   "leads": 0,
+   "leads_found": 0,
+   "pages": 17,
+   "headlines": false,
+   "usd": 0.0582,
+   "searches": 0,
+   "calls": 1,
+   "search": false
+  },
+  {
+   "day": "2026-12-14",
+   "new": 3,
+   "left_out": 0,
+   "leads": 12,
+   "leads_found": 8,
+   "blind": true,
+   "usd": 0.2144,
+   "searches": 7,
+   "calls": 4,
+   "search": true
+  },
+  {
+   "day": "2026-12-14",
+   "new": 0,
+   "left_out": 0,
+   "leads": 0,
+   "leads_found": 0,
+   "tidied": 0,
+   "usd": 0.0,
+   "searches": 0,
+   "calls": 0,
+   "search": false
+  },
+  {
+   "day": "2026-12-14",
+   "new": 2,
+   "left_out": 0,
+   "leads": 5,
+   "leads_found": 2,
+   "written_leads": "leads_tc1.txt",
+   "usd": 0.2003,
+   "searches": 8,
+   "calls": 2,
+   "search": true
+  }
+ ],
+ "checks": [
+  {
+   "day": "2026-12-14",
+   "kind": "blind",
+   "leads": [
+    {
+     "expect": "FERC final action on large-load/data center co-location and interconnection rulemaking directed by DOE Secretary Wright (ANOPR RM26-4), with a final rule due around April 2026 and any rehearing or court challenges",
+     "why": "Federal rule directly reshaping how large loads and generation connect to the transmission grid",
+     "search": "FERC large load interconnection final rule RM26-4 2026",
+     "state": "not found",
+     "events": []
+    },
+    {
+     "expect": "FERC order on PJM co-location of large loads with generating plants (EL25-49) and PJM compliance filings, with implementation dates in 2026",
+     "why": "Sets terms for data center and generator co-location in the largest interconnection queue",
+     "search": "FERC PJM co-location order EL25-49 compliance filing 2026",
+     "state": "held",
+     "events": [
+      {
+       "date": "2025-12-18",
+       "what": "The Federal Energy Regulatory Commission issued an order on a show cause proceeding on co-location arrangements in PJM, directing compliance filings, establishing a paper hearing and granting in part and denying in part a complaint.",
+       "url": "https://www.ferc.gov/sites/default/files/2025-12/E-1%20EL25-49-000.pdf"
+      },
+      {
+       "date": "2026-06",
+       "what": "The Federal Energy Regulatory Commission issued an order on rehearing, clarification, compliance filing and paper hearing regarding co-located load and eligible customers taking transmission service on behalf of co-located load in PJM.",
+       "url": "https://www.ferc.gov/sites/default/files/2026-06/EL25-49-002_0.pdf"
+      },
+      {
+       "date": "2026-04-16",
+       "what": "The Federal Energy Regulatory Commission accepted in part PJM Interconnection's compliance filing on clarifying that aspects of its generator interconnection process apply to interconnection customers seeking to serve co-located load.",
+       "url": "https://www.ferc.gov/sites/default/files/2026-06/EL26-67-000.pdf"
+      }
+     ]
+    },
+    {
+     "expect": "PJM Reliability Resource Initiative: FERC approval of fast-track interconnection for about 51 projects, selection results, and the first projects reaching service in 2026",
+     "why": "Fast-track queue for dispatchable generation, a key time-to-connect speed-up",
+     "search": "PJM Reliability Resource Initiative projects selected FERC approval 2026",
+     "state": "held",
+     "events": [
+      {
+       "date": "2026-06-09",
+       "what": "The Federal Energy Regulatory Commission approved PJM Interconnection's proposed expedited interconnection track, under which PJM will consider up to interconnection requests a year for resources of at least that can come online within years.",
+       "url": "https://www.utilitydive.com/news/ferc-pjm-fast-track-expedited-interconnection-eit/822479/"
+      }
+     ]
+    },
+    {
+     "expect": "PJM Transition Cycle 2 and Cycle 1 study results and the first new cycle application window opening in 2026 under Order 2023 rules",
+     "why": "Queue reform milestones determine connection timelines in the largest US market",
+     "search": "PJM Transition Cycle 2 results first new cycle application window 2026",
+     "state": "held",
+     "events": [
+      {
+       "date": "2026-08-03",
+       "what": "PJM Interconnection announced that new generation projects, capable of generating, qualified to be studied in the first Cycle of its reformed interconnection process.",
+       "url": "https://insidelines.pjm.com/over-700-new-generation-projects-accepted-into-first-cycle-of-reformed-interconnection-process/"
+      }
+     ]
+    },
+    {
+     "expect": "PJM Capacity auction for 2028/29 and the White House/governors push for an emergency backstop procurement for data centers, with the auction and results dates",
+     "why": "Capacity price signals and new-build commitments tied to interconnection",
+     "search": "PJM 2028/2029 base residual auction results backstop procurement 2026",
+     "state": "found",
+     "events": [
+      {
+       "date": "2026-07-14",
+       "what": "PJM Interconnection announced the results of its 2028/2029 Base Residual Auction, which secured 138,318 MW of unforced capacity generation (UCAP) and demand response.",
+       "url": "https://insidelines.pjm.com/pjm-capacity-auction-procures-138318-mw-of-generation-resources-as-work-continues-to-address-growing-electricity-demand/"
+      },
+      {
+       "date": "2026-07-14",
+       "what": "PJM Interconnection said it plans to seek FERC approval to hold a special Backstop Procurement in September to help address the near-term shortfall in electricity supply.",
+       "url": "https://www.pjm.com/-/media/DotCom/about-pjm/newsroom/2026-releases/20260714-pjm-capacity-auction-procures-138318-mw-of-generation-resources.pdf"
+      }
+     ]
+    },
+    {
+     "expect": "ERCOT large-load interconnection reform (SB6 implementation by PUCT and ERCOT batch study process) and the large-load queue figure published in 2026",
+     "why": "Texas queue of hundreds of GW of large loads and new rules for connecting them",
+     "search": "PUCT SB 6 large load interconnection rule ERCOT batch study 2026",
+     "state": "held",
+     "events": [
+      {
+       "date": "2026-06",
+       "what": "The Public Utility Commission of Texas approved ERCOT Planning Guide Revision Request 145, which establishes the Batch Zero interconnection process for large loads of 75 MW or more.",
+       "url": "https://interchange.puc.texas.gov/Documents/58317_18_1666954.PDF"
+      },
+      {
+       "date": "2026-05",
+       "what": "ERCOT reported tracking 438 GW of Large Load Interconnection requests and 452 GW of Generation Interconnection requests.",
+       "url": "https://www.ercot.com/files/docs/2026/05/24/8-Interconnection-and-Grid-Analysis-Update.pdf"
+      }
+     ]
+    },
+    {
+     "expect": "SPP and MISO expedited resource adequacy study (ERAS) approvals by FERC and first projects cleared, with MISO's first ERAS cycle results in 2026",
+     "why": "Fast-track generator interconnection processes in MISO and SPP",
+     "search": "MISO ERAS FERC approval projects results 2026 SPP ERAS",
+     "state": "held",
+     "events": [
+      {
+       "date": "2026-01-22",
+       "what": "The Federal Energy Regulatory Commission upheld its decisions approving temporary fast-track generator interconnection processes for the Midcontinent Independent System Operator and the Southwest Power Pool.",
+       "url": "https://www.utilitydive.com/news/ferc-miso-spp-fast-track-generator-eras/810343/"
+      }
+     ]
+    },
+    {
+     "expect": "Lawrence Berkeley National Lab Queued Up 2026 edition or equivalent publication reporting interconnection queue capacity and median time from request to operation",
+     "why": "The principal dataset behind a report on time to connect",
+     "search": "Berkeley Lab Queued Up 2026 interconnection queue edition median time",
+     "state": "not found",
+     "events": []
+    },
+    {
+     "expect": "CAISO Cluster 15 and Cluster 16 study results and related interconnection process enhancements, with FERC orders in 2026",
+     "why": "West Coast interconnection queue reform and timing",
+     "search": "CAISO Cluster 15 study results interconnection 2026 FERC",
+     "state": "not found",
+     "events": []
+    },
+    {
+     "expect": "DOE actions on speeding interconnection and the grid: Speed to Power initiative, loans from Loan Programs Office to utilities for transmission and reconductoring (e.g., AEP, $1.6B guarantee) and new awards in 2026",
+     "why": "Federal financing tied to grid capacity and connection",
+     "search": "DOE Loan Programs Office loan guarantee transmission utility 2026 Speed to Power",
+     "state": "found",
+     "events": [
+      {
+       "date": "2026-07-08",
+       "what": "The Department of Energy closed a USD 3.26 billion loan to AEP Texas to help fund nearly 100 transmission projects like reconductoring existing lines and building new infrastructure.",
+       "url": "https://www.latitudemedia.com/news/doe-3-26-billion-transmission-loan-aep-texas/"
+      }
+     ]
+    },
+    {
+     "expect": "Treasury/IRS guidance on beginning-of-construction and foreign entity of concern rules under the One Big Beautiful Bill Act, with the July 4 2026 construction-start deadline for wind and solar to avoid the placed-in-service deadline",
+     "why": "Tax deadlines drive developers' rush to connect or start construction",
+     "search": "Treasury beginning of construction guidance wind solar July 4 2026 deadline",
+     "state": "not found",
+     "events": []
+    },
+    {
+     "expect": "Interior Department review requirements for wind and solar permitting and court rulings on stop-work orders for offshore wind projects (Revolution Wind, Empire Wind) and their grid connection status in 2026",
+     "why": "Federal actions affecting whether large projects can proceed to connect",
+     "search": "offshore wind stop work order court ruling 2026 Revolution Wind Empire Wind",
+     "state": "found",
+     "events": [
+      {
+       "date": "2026-01-13",
+       "what": "A federal judge ruled that \u00d8rsted can resume construction of its nearly complete, 704-megawatt Revolution Wind project off the coast of Rhode Island.",
+       "url": "https://www.canarymedia.com/articles/offshore-wind/judge-blocks-trump-revolution-orsted-order"
+      },
+      {
+       "date": "2026-01",
+       "what": "A judge granted the Empire Wind project a preliminary injunction allowing construction to resume off New York's coast.",
+       "url": "https://www.axios.com/2026/01/15/trump-offshore-wind-court"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": "2026-12-14",
+   "kind": "leads",
+   "who": "leads_tc1.txt",
+   "leads": [
+    {
+     "expect": "The Bipartisan American Affordability and Jobs Act (BAAJA), signed 3 December 2026: its interconnection provisions, deadlines set for FERC and a requirement that grid operators automate interconnection studies with software",
+     "search": "BAAJA interconnection FERC automation software provision December 2026",
+     "state": "found"
+    },
+    {
+     "expect": "Enverus's acquisition of Pearl Street Technologies (SUGAR interconnection study software)",
+     "search": "Enverus acquires Pearl Street Technologies interconnection",
+     "state": "not found"
+    },
+    {
+     "expect": "Tapestry (Alphabet) and PJM: the interconnection study tool in use at PJM in 2026",
+     "search": "Tapestry PJM interconnection study tool 2026",
+     "state": "found"
+    },
+    {
+     "expect": "Nira Energy's funding round or product news on interconnection queue data, 2026",
+     "search": "Nira Energy funding 2026 interconnection",
+     "state": "not found"
+    },
+    {
+     "expect": "Berkeley Lab's Queued Up 2026 edition: capacity withdrawn from US queues in 2025 and the median time from request to operation",
+     "search": "Berkeley Lab Queued Up 2026 withdrawn 2025 median time to operation",
+     "state": "not found"
+    }
+   ]
+  }
+ ]
+}

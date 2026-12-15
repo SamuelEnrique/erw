@@ -1,0 +1,44 @@
+approved_to_energize_mw: 23 dated documents
+  2023-05-31    2,620 (internal)
+  2023-09-06    3,055 (internal)  change +435 MW over 98 days
+  2023-10-23    3,077 (internal)  change +22 MW over 47 days
+  2023-12-11    3,188 (internal)  change +111 MW over 49 days
+  2024-05-06    4,479 (internal)  change +1,291 MW over 147 days
+  2024-09-06    5,496 (internal)  change +1,017 MW over 123 days
+  2025-05-28    6,874 (public)  change +1,378 MW over 264 days
+  2025-07-30    7,150 (public)  change +276 MW over 63 days
+  2025-08-27    7,502 (public)  change +352 MW over 28 days
+  2025-10-17    7,502 (public)  change +0 MW over 51 days
+  2025-11-19    7,502 (public)  change +0 MW over 33 days
+  2026-01-21    8,786 (public)  change +1,284 MW over 63 days
+  2026-02-25    8,876 (public)  change +90 MW over 35 days
+  2026-03-13    9,042 (public)  change +166 MW over 16 days
+  2026-03-26    9,042 (public)  change +0 MW over 13 days
+  2026-04-24    9,042 (public)  change +0 MW over 29 days
+  2026-05-21    9,062 (public)  change +20 MW over 27 days
+  2026-06-19    8,927 (public)  change -135 MW over 29 days
+  2026-07-16    8,926 (internal)  change -1 MW over 27 days
+  2026-08-17    9,456 (internal)  change +530 MW over 32 days
+  2026-09-16    9,456 (internal)  change +0 MW over 30 days
+  2026-10-16    9,456 (internal)  change +0 MW over 30 days
+  2026-11-17    9,456 (internal)  change +0 MW over 32 days
+  first to last: +6,836 MW over 1266 days, 1,972 MW a year
+  unchanged at 9,456 MW from 2026-08-17 to 2026-11-17 (4 documents)
+observed_nonsimultaneous_peak_mw: 17 dated documents
+  2025-05-28    3,489 (public)
+  2025-07-30    3,820 (public)  change +331 MW over 63 days
+  2025-08-27    3,694 (public)  change -126 MW over 28 days
+  2025-10-17    4,126 (public)  change +432 MW over 51 days
+  2025-11-19    4,185 (public)  change +59 MW over 33 days
+  2026-01-21    3,977 (public)  change -208 MW over 63 days
+  2026-02-25    3,998 (public)  change +21 MW over 35 days
+  2026-03-13    3,883 (public)  change -115 MW over 16 days
+  2026-03-26    4,004 (public)  change +121 MW over 13 days
+  2026-04-24    4,008 (public)  change +4 MW over 29 days
+  2026-05-21    3,900 (public)  change -108 MW over 27 days
+  2026-06-19    3,900 (public)  change +0 MW over 29 days
+  2026-07-16    3,966 (internal)  change +66 MW over 27 days
+  2026-08-17    4,370 (internal)  change +404 MW over 32 days
+  2026-09-16    4,316 (internal)  change -54 MW over 30 days
+  2026-10-16    4,132 (internal)  change -184 MW over 30 days
+  2026-11-17    5,115 (internal)  change +983 MW over 32 days

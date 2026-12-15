@@ -1,0 +1,1616 @@
+{
+ "version": 1,
+ "niche": "Merchant battery storage in ERCOT",
+ "geography": "Texas, United States",
+ "events": [
+  {
+   "date": "2025-12",
+   "what": "The Electric Reliability Council of Texas announced the successful first operating day of Real-Time Co-optimization Plus Batteries in the ERCOT market, the most substantial enhancement to the Real-Time Nodal market design since 2010.",
+   "kind": "market design or grid operator's rule",
+   "rank": 1,
+   "parties": "Electric Reliability Council of Texas",
+   "sources": [
+    {
+     "url": "https://www.ercot.com/news/release/12052025-ercot-goes-live",
+     "title": "ERCOT Goes Live with Real-Time Co-optimization Plus Batteries (RTC+B)",
+     "page_age": "374 days ago",
+     "passages": [
+      "# ERCOT Goes Live with Real-Time Co-optimization Plus Batteries (RTC+B)\n***Key market design change to*** ***provide operational and reliability benef...",
+      "\u201cReal-Time Co-optimization Plus Batteries represents the most substantial enhancement to the Real-Time Nodal market design since its inception in 2010..."
+     ],
+     "read": "the passage the search cited",
+     "retrieved": "2026-12-14",
+     "primary": "grid operator"
+    }
+   ],
+   "found_by": "search",
+   "lead": "",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2025-12",
+   "what": "GridStor executed a tolling agreement for the 150 MW / 300 MWh Gunnar Reliability Project in Hidalgo County, Texas, with construction underway and commercial operation expected by year-end 2026.",
+   "kind": "agreement with a buyer or a supplier",
+   "rank": 2,
+   "parties": "GridStor; Gunnar Reliability Project",
+   "sources": [
+    {
+     "url": "https://www.powermag.com/companies-announce-major-energy-storage-projects-in-texas/",
+     "title": "Companies Announce Major Energy Storage Projects in Texas",
+     "page_age": "360 days ago",
+     "passages": [
+      "GridStor, meanwhile, a Portland, Oregon-based developer and operator of grid-scale battery energy storage systems (BESS), on December 16 said it has e...",
+      "GridStor, meanwhile, a Portland, Oregon-based developer and operator of grid-scale battery energy storage systems (BESS), on December 16 said it has executed a tolling agreement for the 150-MW/300-MWh Gunnar Reliability Project in Hidalgo County, Texas. The company said construction of the project is underway, with commercial operation expected by year-end 2026. It is Peregrine\u2019s second utility-scale deployment using W\u00e4rtsil\u00e4 technology; the company also is building the 150-MW/300-MWh Wizard Energy Storage Project in League City, Texas, southeast of Houston. Sonal Patel on Data Center POWER eXchange 2026 Tops 300 GW of Solar Power Capacity; Industry Adds 10.4 GW in Q3"
+     ],
+     "read": "the page, fetched by the run",
+     "retrieved": "2026-12-14",
+     "primary": "trade or business press"
+    },
+    {
+     "url": "https://www.businesswire.com/news/home/20251216309306/en/GridStor-Announces-Tolling-Agreement-and-Start-of-Construction-for-Texas-Battery-Energy-Storage-Project",
+     "title": "GridStor Announces Tolling Agreement and Start of Construction for Texas Battery Energy Storage Project",
+     "page_age": "362 days ago",
+     "passages": [
+      "# GridStor Announces Tolling Agreement and Start of Construction for Texas Battery Energy Storage Project\n*150 MW Hidalgo County facility expected to ..."
+     ],
+     "read": "the passage the search cited",
+     "retrieved": "2026-12-14",
+     "primary": "company release"
+    },
+    {
+     "url": "https://uk.finance.yahoo.com/news/companies-announce-major-energy-storage-154514169.html",
+     "title": "uk.finance.yahoo.com: companies announce major energy storage 154514169",
+     "page_age": "",
+     "passages": [
+      "A Colorado-based company focused on utility-scale battery energy storage has partnered with global technology group W\u00e4rtsil\u00e4 and others for construction of a 500-MWh project near the Dallas-Fort Worth area in Texas.Peregrine Energy Solutions, headquartered in Boulder, along with W\u00e4rtsil\u00e4 and WHC Energy Services on December 17 said the companies are advancing work on the Mallard Energy Storage installation, sited about 30 miles northeast of Dallas. Peregrine said the 250-MW/500-MWh project is part of its buildout of power grid infrastructure across the Electric Reliability Council of Texas (ERCOT) system.GridStor, meanwhile, a Portland, Oregon-based developer and operator of grid-scale battery energy storage systems (BESS), on December 16 said it has executed a tolling agreement for the 150-MW/300-MWh Gunnar Reliability Project in Hidalgo County, Texas. The company said construction of the project is underway, with commercial operation expected by year-end 2026.The Texas Comptroller's office, an executive branch of the state's government, has said the state is second only to California in the amount of battery energy storage deployed. \"By partnering with W\u00e4rtsil\u00e4 for technology, and WHC for construction services, we are delivering cutting-edge technology with top safety and security track records and best-in-class execution.\"Tamara de Gruyter, president of W\u00e4rtsil\u00e4 Energy Storage, said, \"Peregrine's vision and the dedication of its team have been instrumental in bringing the Mallard project to life. Hidalgo County also is home to the 200-MW/400-MWh Anemoi battery energy storage project developed and operated by Plus Power, an installation that came online last year.The Gunnar Reliability Project once complete will be Gridstor's second operational BESS in Texas. The company earlier this year brought online the Hidden Lakes Reliability Project, a 220-MW/440-MWh BESS in Galveston County.\"At a time of rapidly increasing power demand, battery energy storage helps ensure affordable, reliable power to households and Lower Rio Grande Valley businesses,\" said Chris Taylor, CEO of GridStor and a former Google executive.",
+      "Peregrine said the 250-MW/500-MWh project is part of its buildout of power grid infrastructure across the Electric Reliability Council of Texas (ERCOT) system.GridStor, meanwhile, a Portland, Oregon-based developer and operator of grid-scale battery energy storage systems (BESS), on December 16 said it has executed a tolling agreement for the 150-MW/300-MWh Gunnar Reliability Project in Hidalgo County, Texas. It is Peregrine's second utility-scale deployment using W\u00e4rtsil\u00e4 technology; the company also is building the 150-MW/300-MWh Wizard Energy Storage Project in League City, Texas, southeast of Houston.WHC Energy Services is headquartered in Broussard, Louisiana, and has offices in The Woodlands and Midland, Texas."
+     ],
+     "read": "the page, fetched by the run",
+     "retrieved": "2026-12-14",
+     "primary": "trade or business press"
+    }
+   ],
+   "found_by": "search",
+   "lead": "",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2025-12",
+   "what": "Peregrine Energy Solutions said Mallard Energy Storage, a 250 MW / 500 MWh project northeast of Dallas, entered a tolling agreement with an unnamed Fortune 500 company.",
+   "kind": "agreement with a buyer or a supplier",
+   "rank": 2,
+   "parties": "Peregrine Energy Solutions; Mallard Energy Storage; W\u00e4rtsil\u00e4; WHC Energy Services",
+   "sources": [
+    {
+     "url": "https://uk.finance.yahoo.com/news/companies-announce-major-energy-storage-154514169.html",
+     "title": "Companies Announce Major Energy Storage Projects in Texas",
+     "page_age": "360 days ago",
+     "passages": [
+      "## Tolling Agreement\nPeregrine said Mallard Energy Storage has entered into a tolling agreement with a Fortune 500 company, which was not named. ",
+      "# Companies Announce Major Energy Storage Projects in Texas\nPeregrine Energy Solutions, headquartered in Boulder, along with W\u00e4rtsil\u00e4 and WHC Energy S...",
+      "A Colorado-based company focused on utility-scale battery energy storage has partnered with global technology group W\u00e4rtsil\u00e4 and others for construction of a 500-MWh project near the Dallas-Fort Worth area in Texas, the latest of several major battery energy storage installations being built in the state. A Colorado-based company focused on utility-scale battery energy storage has partnered with global technology group W\u00e4rtsil\u00e4 and others for construction of a 500-MWh project near the Dallas-Fort Worth area in Texas, the latest of several major battery energy storage installations being built in the state. A Colorado-based company focused on utility-scale battery energy storage has partnered with global technology group W\u00e4rtsil\u00e4 and others for construction of a 500-MWh project near the Dallas-Fort Worth area in Texas.Peregrine Energy Solutions, headquartered in Boulder, along with W\u00e4rtsil\u00e4 and WHC Energy Services on December 17 said the companies are advancing work on the Mallard Energy Storage installation, sited about 30 miles northeast of Dallas. Peregrine said the 250-MW/500-MWh project is part of its buildout of power grid infrastructure across the Electric Reliability Council of Texas (ERCOT) system.GridStor, meanwhile, a Portland, Oregon-based developer and operator of grid-scale battery energy storage systems (BESS), on December 16 said it has executed a tolling agreement for the 150-MW/300-MWh Gunnar Reliability Project in Hidalgo County, Texas. Peregrine said Mallard Energy Storage has entered into a tolling agreement with a Fortune 500 company, which was not named."
+     ],
+     "read": "the page, fetched by the run",
+     "retrieved": "2026-12-14",
+     "primary": "trade or business press"
+    }
+   ],
+   "found_by": "search",
+   "lead": "",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2025-12",
+   "what": "Peregrine Energy Solutions, W\u00e4rtsil\u00e4 and WHC Energy Services said they are advancing work on the Mallard Energy Storage installation, a 250-MW/500-MWh project about 30 miles northeast of Dallas in Texas.",
+   "kind": "construction, first operation or restart step",
+   "rank": 3,
+   "parties": "Peregrine Energy Solutions; W\u00e4rtsil\u00e4; WHC Energy Services; Mallard Energy Storage",
+   "sources": [
+    {
+     "url": "https://www.powermag.com/companies-announce-major-energy-storage-projects-in-texas/",
+     "title": "powermag.com: companies announce major energy storage projects in texas",
+     "page_age": "",
+     "passages": [
+      "A Colorado-based company focused on utility-scale battery energy storage has partnered with global technology group W\u00e4rtsil\u00e4 and others for construction of a 500-MWh project near the Dallas-Fort Worth area in Texas, the latest of several major battery energy storage installations being built in the state. A Colorado-based company focused on utility-scale battery energy storage has partnered with global technology group W\u00e4rtsil\u00e4 and others for construction of a 500-MWh project near the Dallas-Fort Worth area in Texas, the latest of several major battery energy storage installations being built in the state. A Colorado-based company focused on utility-scale battery energy storage has partnered with global technology group W\u00e4rtsil\u00e4 and others for construction of a 500-MWh project near the Dallas-Fort Worth area in Texas, the latest of several major battery energy storage installations being built in the state. A Colorado-based company focused on utility-scale battery energy storage has partnered with global technology group W\u00e4rtsil\u00e4 and others for construction of a 500-MWh project near the Dallas-Fort Worth area in Texas. Peregrine Energy Solutions, headquartered in Boulder, along with W\u00e4rtsil\u00e4 and WHC Energy Services on December 17 said the companies are advancing work on the Mallard Energy Storage installation, sited about 30 miles northeast of Dallas. GridStor, meanwhile, a Portland, Oregon-based developer and operator of grid-scale battery energy storage systems (BESS), on December 16 said it has executed a tolling agreement for the 150-MW/300-MWh Gunnar Reliability Project in Hidalgo County, Texas. \u201cMallard represents our commitment to deploying innovative energy storage solutions that strengthen the grid and support a more resilient future,\u201d said Hagen Lee, CEO of Peregrine Energy Solutions. \u201cBy partnering with W\u00e4rtsil\u00e4 for technology, and WHC for construction services, we are delivering cutting-edge technology with top safety and security track records and best-in-class execution.\u201d Tamara de Gruyter, president of W\u00e4rtsil\u00e4 Energy Storage, said, \u201cPeregrine\u2019s vision and the dedication of its team have been instrumental in bringing the Mallard project to life.",
+      "A Colorado-based company focused on utility-scale battery energy storage has partnered with global technology group W\u00e4rtsil\u00e4 and others for construction of a 500-MWh project near the Dallas-Fort Worth area in Texas, the latest of several major battery energy storage installations being built in the state. A Colorado-based company focused on utility-scale battery energy storage has partnered with global technology group W\u00e4rtsil\u00e4 and others for construction of a 500-MWh project near the Dallas-Fort Worth area in Texas, the latest of several major battery energy storage installations being built in the state. Peregrine Energy Solutions, headquartered in Boulder, along with W\u00e4rtsil\u00e4 and WHC Energy Services on December 17 said the companies are advancing work on the Mallard Energy Storage installation, sited about 30 miles northeast of Dallas. Peregrine said the 250-MW/500-MWh project is part of its buildout of power grid infrastructure across the Electric Reliability Council of Texas (ERCOT) system. Peregrine said Mallard Energy Storage has entered into a tolling agreement with a Fortune 500 company, which was not named."
+     ],
+     "read": "the page, fetched by the run",
+     "retrieved": "2026-12-14",
+     "primary": "trade or business press"
+    },
+    {
+     "url": "https://uk.finance.yahoo.com/news/companies-announce-major-energy-storage-154514169.html",
+     "title": "uk.finance.yahoo.com: companies announce major energy storage 154514169",
+     "page_age": "",
+     "passages": [
+      "A Colorado-based company focused on utility-scale battery energy storage has partnered with global technology group W\u00e4rtsil\u00e4 and others for construction of a 500-MWh project near the Dallas-Fort Worth area in Texas.Peregrine Energy Solutions, headquartered in Boulder, along with W\u00e4rtsil\u00e4 and WHC Energy Services on December 17 said the companies are advancing work on the Mallard Energy Storage installation, sited about 30 miles northeast of Dallas. Peregrine said the 250-MW/500-MWh project is part of its buildout of power grid infrastructure across the Electric Reliability Council of Texas (ERCOT) system.GridStor, meanwhile, a Portland, Oregon-based developer and operator of grid-scale battery energy storage systems (BESS), on December 16 said it has executed a tolling agreement for the 150-MW/300-MWh Gunnar Reliability Project in Hidalgo County, Texas. The company said construction of the project is underway, with commercial operation expected by year-end 2026.The Texas Comptroller's office, an executive branch of the state's government, has said the state is second only to California in the amount of battery energy storage deployed. \"By partnering with W\u00e4rtsil\u00e4 for technology, and WHC for construction services, we are delivering cutting-edge technology with top safety and security track records and best-in-class execution.\"Tamara de Gruyter, president of W\u00e4rtsil\u00e4 Energy Storage, said, \"Peregrine's vision and the dedication of its team have been instrumental in bringing the Mallard project to life. Hidalgo County also is home to the 200-MW/400-MWh Anemoi battery energy storage project developed and operated by Plus Power, an installation that came online last year.The Gunnar Reliability Project once complete will be Gridstor's second operational BESS in Texas. The company earlier this year brought online the Hidden Lakes Reliability Project, a 220-MW/440-MWh BESS in Galveston County.\"At a time of rapidly increasing power demand, battery energy storage helps ensure affordable, reliable power to households and Lower Rio Grande Valley businesses,\" said Chris Taylor, CEO of GridStor and a former Google executive.",
+      "A Colorado-based company focused on utility-scale battery energy storage has partnered with global technology group W\u00e4rtsil\u00e4 and others for construction of a 500-MWh project near the Dallas-Fort Worth area in Texas, the latest of several major battery energy storage installations being built in the state. A Colorado-based company focused on utility-scale battery energy storage has partnered with global technology group W\u00e4rtsil\u00e4 and others for construction of a 500-MWh project near the Dallas-Fort Worth area in Texas, the latest of several major battery energy storage installations being built in the state. A Colorado-based company focused on utility-scale battery energy storage has partnered with global technology group W\u00e4rtsil\u00e4 and others for construction of a 500-MWh project near the Dallas-Fort Worth area in Texas.Peregrine Energy Solutions, headquartered in Boulder, along with W\u00e4rtsil\u00e4 and WHC Energy Services on December 17 said the companies are advancing work on the Mallard Energy Storage installation, sited about 30 miles northeast of Dallas. Peregrine said the 250-MW/500-MWh project is part of its buildout of power grid infrastructure across the Electric Reliability Council of Texas (ERCOT) system.GridStor, meanwhile, a Portland, Oregon-based developer and operator of grid-scale battery energy storage systems (BESS), on December 16 said it has executed a tolling agreement for the 150-MW/300-MWh Gunnar Reliability Project in Hidalgo County, Texas. Peregrine said Mallard Energy Storage has entered into a tolling agreement with a Fortune 500 company, which was not named."
+     ],
+     "read": "the page, fetched by the run",
+     "retrieved": "2026-12-14",
+     "primary": "trade or business press"
+    }
+   ],
+   "found_by": "page held",
+   "lead": "",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-01",
+   "what": "Section 301 tariff increase to 25% on Chinese-origin battery energy storage systems went into effect, per the notes' account of the scheduled increase.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 2,
+   "parties": "United States",
+   "sources": [
+    {
+     "url": "https://www.energy-storage.news/ev-slowdown-creates-potential-lifeline-for-us-energy-storage-amid-feoc-tariffs/",
+     "title": "EV slowdown as lifeline for US energy storage amid FEOC, tariffs - Energy-Storage.News",
+     "page_age": "325 days ago",
+     "passages": [
+      "Foreign entity of concern (FEOC) restrictions and the **scheduled Section 301 tariff increase to 25% on Chinese-origin battery energy storage systems ..."
+     ],
+     "read": "the passage the search cited",
+     "retrieved": "2026-12-14",
+     "primary": "trade or business press"
+    }
+   ],
+   "found_by": "blind lead",
+   "lead": "Tariff actions on Chinese lithium-ion batteries (Section 301 increase to 25% on non-EV batteries effective Jan 1 2026, AD/CVD on anode graphite, Section 232 or IEEPA rulings including Supreme Court decision)",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-01",
+   "what": "During Winter Storm Fern, ERCOT reported the Texas grid remained stable with sufficient generation and reserves; grid scale batteries kept adequate state of charge, and day-ahead ancillary services prices topped over $100 per megawatt per hour at the storm's midpoint.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "ERCOT",
+   "sources": [
+    {
+     "url": "https://www.ercot.com/files/docs/2026/02/13/ERCOT-Monthly-January-2026-FINAL.pdf",
+     "title": "ERCOT MONTHLY January 2026 A RECAP OF KEY INFORMATION FROM THE PREVIOUS MONTH,",
+     "page_age": "377 days ago",
+     "passages": [
+      "as **grid scale batteries**, maintained adequate state of charge and were prepared to support\n\n**ERCOT**\n\n**MONTHLY**\n\nJanuary 2026\n\nWinter Storm Fern..."
+     ],
+     "read": "the passage the search cited",
+     "retrieved": "2026-12-14",
+     "primary": "grid operator"
+    },
+    {
+     "url": "https://www.ess-news.com/2026/02/20/winter-storm-fern-bess-faces-first-scarcity-test-in-ercots-redesigned-market/",
+     "title": "Winter Storm Fern: BESS faces first major scarcity test in ERCOT\u2019s redesigned market - Energy Storage",
+     "page_age": "296 days ago",
+     "passages": [
+      "Energy prices surged, with average day-ahead ancillary services (AS) prices topping out over $100 per megawatt per hour at the storm\u2019s midpoint.\n\n",
+      "Energy prices surged, with average day-ahead ancillary services (AS) prices topping out over $100 per megawatt per hour at the storm\u2019s midpoint. The facility will expand to 15 GWh of annual capacity and support energy storage deployment under Indonesia's 100 GW solar program."
+     ],
+     "read": "the page, fetched by the run",
+     "retrieved": "2026-12-14",
+     "primary": "trade or business press"
+    }
+   ],
+   "found_by": "written lead",
+   "lead": "Winter Storm Fern in Texas, January 2026: ERCOT's operations, prices and battery output during the storm",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-01",
+   "what": "For a brief period on a Monday morning during the winter storm, batteries supplied 9.5% of power to the Texas grid, generating more than 7,000 megawatts of electricity.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "ERCOT",
+   "sources": [
+    {
+     "url": "https://www.texastribune.org/2026/01/29/texas-winter-storm-uri-anniversary-power-grid-ercot/",
+     "title": "Texas grid weathers weekend storm thanks to new generation",
+     "page_age": "318 days ago",
+     "passages": [
+      "For a brief period Monday morning, 9.5% of the power supplied to the grid came from these batteries, which generated more than 7,000 megawatts of elec...",
+      "For a brief period Monday morning, 9.5% of the power supplied to the grid came from these batteries, which generated more than 7,000 megawatts of electricity."
+     ],
+     "read": "the page, fetched by the run",
+     "retrieved": "2026-12-14",
+     "primary": "trade or business press"
+    }
+   ],
+   "found_by": "written lead",
+   "lead": "Winter Storm Fern in Texas, January 2026: ERCOT's operations, prices and battery output during the storm",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-02",
+   "what": "The US Treasury released interim FEOC guidance clarifying provisions relating to foreign entity of concern rules that were expanded under the One, Big, Beautiful Bill Act.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 2,
+   "parties": "US Treasury",
+   "sources": [
+    {
+     "url": "https://www.energy-storage.news/interim-feoc-guidance-from-us-treasury-refers-back-to-existing-safe-harbour-guidelines/",
+     "title": "US Treasury FEOC guidance applies existing safe harbour rules - Energy-Storage.News",
+     "page_age": "298 days ago",
+     "passages": [
+      "# Interim FEOC guidance from US Treasury refers back to existing safe harbour guidelines\nFebruary 18, 2026\n\nUS FEOC guidance\n\n*The guidance, released ...",
+      "The guidance, released 12 February by the Treasury, clarifies some of the provisions relating to FEOC that were expanded under the One, Big, Beautiful..."
+     ],
+     "read": "the passage the search cited",
+     "retrieved": "2026-12-14",
+     "primary": "trade or business press"
+    }
+   ],
+   "found_by": "lead",
+   "lead": "Federal tax rules affecting storage: Treasury/IRS FEOC and prohibited foreign entity guidance for the Section 48E storage credit under the 2025 reconciliation law, and any tariffs on Chinese battery cells",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-02-20",
+   "what": "The Supreme Court issued its decision in Learning Resources and V.O.S. Selections, holding that IEEPA does not give the President authority to impose tariffs.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 2,
+   "parties": "Supreme Court of the United States; Learning Resources; V.O.S. Selections",
+   "sources": [
+    {
+     "url": "https://www.congress.gov/crs-product/LSB11398",
+     "title": "Supreme Court Rules Against Tariffs Imposed Under the International Emergency Economic Powers Act (IEEPA)",
+     "page_age": "294 days ago",
+     "passages": [
+      "**On February 20, 2026**, the Supreme Court issued its decision in Learning Resources and V.O.S. ",
+      "In an opinion authored by Chief Justice Roberts, the Court held that IEEPA does not give the President authority to impose tariffs.\n\n"
+     ],
+     "read": "the passage the search cited",
+     "retrieved": "2026-12-14",
+     "primary": "agency or regulator"
+    }
+   ],
+   "found_by": "blind lead",
+   "lead": "Tariff actions on Chinese lithium-ion batteries (Section 301 increase to 25% on non-EV batteries effective Jan 1 2026, AD/CVD on anode graphite, Section 232 or IEEPA rulings including Supreme Court decision)",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-02-24",
+   "what": "Hunt Energy Network, L.L.C announced it recently closed on its acquisition of the 100-megawatt (MW) Fort Duncan battery energy storage system facility from Recurrent Energy.",
+   "kind": "acquisition or merger",
+   "rank": 2,
+   "parties": "Hunt Energy Network, L.L.C; Recurrent Energy; Fort Duncan",
+   "sources": [
+    {
+     "url": "https://www.morningstar.com/news/pr-newswire/20260224da93996/hunt-energy-network-acquires-100mw-battery-from-recurrent-energy",
+     "title": "HUNT ENERGY NETWORK ACQUIRES 100MW BATTERY FROM RECURRENT ENERGY",
+     "page_age": "292 days ago",
+     "passages": [
+      "DALLAS, Feb. 24, 2026 /PRNewswire/ -- **Hunt Energy Network, L.L.C, today announced it recently closed on its acquisition of the 100-megawatt (MW) For..."
+     ],
+     "read": "the passage the search cited",
+     "retrieved": "2026-12-14",
+     "primary": "trade or business press"
+    }
+   ],
+   "found_by": "written lead",
+   "lead": "Hunt Energy Network's purchase of the 100 MW / 200 MWh Fort Duncan battery from Recurrent Energy, February 2026",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-03",
+   "what": "Energy Vault announced the acquisition of the McMurtre Battery Energy Storage System, a 175 MW project near Dallas, Texas, from Belltown Power.",
+   "kind": "acquisition or merger",
+   "rank": 2,
+   "parties": "Energy Vault; Belltown Power; McMurtre BESS",
+   "sources": [
+    {
+     "url": "https://www.businesswire.com/news/home/20260324489830/en/Energy-Vault-Announces-Acquisition-of-175-MW-Battery-Energy-Storage-System-Project-in-Texas",
+     "title": "Energy Vault Announces Acquisition of 175 MW Battery Energy Storage System Project in Texas",
+     "page_age": "264 days ago",
+     "passages": [
+      "**McMurtre BESS Project acquired from Belltown Power**, advancing Energy Vault's 1,500 MW BESS deployment roadmap and strengthening its three-asset-cl..."
+     ],
+     "read": "the passage the search cited",
+     "retrieved": "2026-12-14",
+     "primary": "company release"
+    }
+   ],
+   "found_by": "search",
+   "lead": "",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-03-09",
+   "what": "GridStor closed a USD 120 million financing package with NORD/LB and Siemens Financial Services for its Gunnar battery project.",
+   "kind": "private round or project finance",
+   "rank": 2,
+   "parties": "GridStor; NORD/LB; Siemens Financial Services; Gunnar",
+   "sources": [
+    {
+     "url": "https://finance.yahoo.com/news/nord-lb-siemens-financial-services-130000469.html",
+     "title": "NORD/LB, Siemens Financial Services, and GridStor Announce Close of $120 Million Financing Agreement",
+     "page_age": "279 days ago",
+     "passages": [
+      "PORTLAND, Ore., March 09, **2026--GridStor has closed a $120 million financing package with NORD/LB and Siemens Financial Services** for its BESS proj...",
+      "PORTLAND, Ore., March 09, 2026--GridStor has closed a $120 million financing package with NORD/LB and Siemens Financial Services for its BESS project in Hidalgo County, Texas. PORTLAND, Ore., March 09, 2026--GridStor has closed a $120 million financing package with NORD/LB and Siemens Financial Services for its BESS project in Hidalgo County, Texas. NORD/LB, Siemens Financial Services, and GridStor Announce Close of $120 Million Financing Agreement PORTLAND, Ore., March 09, 2026--GridStor has closed a $120 million financing package with NORD/LB and Siemens Financial Services for its BESS project in Hida... NORD/LB, Siemens Financial Services, and GridStor Announce Close of $120 Million Financing Agreement"
+     ],
+     "read": "the page, fetched by the run",
+     "retrieved": "2026-12-14",
+     "primary": "trade or business press"
+    }
+   ],
+   "found_by": "written lead",
+   "lead": "GridStor's USD 120 million financing for the Gunnar project from NORD/LB and Siemens Financial Services, March 2026",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-03-25",
+   "what": "esVolta secured USD 139.6 million in project financing from MUFG Bank for its 150 MW / 300 MWh Boxcar Energy Storage project in Wylie, Texas.",
+   "kind": "private round or project finance",
+   "rank": 1,
+   "parties": "esVolta; MUFG Bank; Boxcar Energy Storage",
+   "sources": [
+    {
+     "url": "https://www.ess-news.com/2026/03/25/1-billion-in-texas-project-financing-esvolta-and-doral-renewables-secure-funds-for-ercot-solar-storage/",
+     "title": "$1 billion in Texas project financing: esVolta and Doral Renewables secure funds for ERCOT solar, storage - Energy Storage",
+     "page_age": "263 days ago",
+     "passages": [
+      "esVolta secured its $139.6 million in project financing from MUFG Bank for its 150 MW / 300 MWh Boxcar Energy Storage project in Wylie, Texas, northea...",
+      "Everything's bigger in Texas, including two major financing packages, with MUFG Bank backing esVolta\u2019s 300 MWh Boxcar battery system and Doral Renewables' 430 MW Cold Creek solar-plus-storage complex. Everything's bigger in Texas, including two major financing packages, with MUFG Bank backing esVolta\u2019s 300 MWh Boxcar battery system and Doral Renewables' 430 MW Cold Creek solar-plus-storage complex. Everything\u2019s bigger in Texas, including two major financing packages, with MUFG Bank backing esVolta\u2019s 300 MWh Boxcar battery system and Doral Renewables\u2019 430 MW Cold Creek solar-plus-storage complex. esVolta secured its $139.6 million in project financing from MUFG Bank for its 150 MW / 300 MWh Boxcar Energy Storage project in Wylie, Texas, northeast of Dallas and part of the wider suburbs of the city, with the financing package consists of a construction loan, a tax equity bridge loan, letters of credit, and term loan facilities."
+     ],
+     "read": "the page, fetched by the run",
+     "retrieved": "2026-12-14",
+     "primary": "trade or business press"
+    }
+   ],
+   "found_by": "search",
+   "lead": "",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-05",
+   "what": "Spearmint Energy closed approximately USD 450 million of financing for Red Egret, a 300 MW / 600 MWh standalone battery storage system in Texas City, Texas, and construction began.",
+   "kind": "private round or project finance",
+   "rank": 1,
+   "parties": "Spearmint Energy; Red Egret; First Citizens Bank; Investec; Nuveen Energy Infrastructure Credit; M.A. Mortenson Company",
+   "sources": [
+    {
+     "url": "https://www.businesswire.com/news/home/20260521541432/en/Spearmint-Energy-Secures-Approximately-%24450-Million-in-Project-Financings-for-600-MWh-Battery-Energy-Storage-in-ERCOT",
+     "title": "Spearmint Energy Secures Approximately $450 Million in Project Financings for 600 MWh Battery Energy Storage in ERCOT",
+     "page_age": "206 days ago",
+     "passages": [
+      "\u2026to the power grid through large-scale battery storage, has successfully **closed approximately $450 million of financing to support Red Egret, a 300 ...",
+      "The Construction Facility comprises financing to construct the project totaling $225 million and is provided by a consortium of banks led by First Cit..."
+     ],
+     "read": "the passage the search cited",
+     "retrieved": "2026-12-14",
+     "primary": "company release"
+    }
+   ],
+   "found_by": "search",
+   "lead": "",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-05",
+   "what": "Spearmint Energy secured a construction facility totaling USD 225 million for its Red Egret project from banks led by First Citizens Bank and Investec, with Nord/LB and East West Bank.",
+   "kind": "private round or project finance",
+   "rank": 1,
+   "parties": "Spearmint Energy; First Citizens Bank; Investec; Nord/LB; East West Bank; Red Egret",
+   "sources": [
+    {
+     "url": "https://www.businesswire.com/news/home/20260521541432/en/Spearmint-Energy-Secures-Approximately-%24450-Million-in-Project-Financings-for-600-MWh-Battery-Energy-Storage-in-ERCOT",
+     "title": "Spearmint Energy Secures Approximately $450 Million in Project Financings for 600 MWh Battery Energy Storage in ERCOT",
+     "page_age": "206 days ago",
+     "passages": [
+      "The Construction Facility comprises financing to construct the project totaling $225 million and is provided by a consortium of banks led by First Cit..."
+     ],
+     "read": "the passage the search cited",
+     "retrieved": "2026-12-14",
+     "primary": "company release"
+    }
+   ],
+   "found_by": "written lead",
+   "lead": "The lenders and equity investors of Spearmint Energy's Red Egret financing (May 2026) and of its USD 325 million facility (June 2026)",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-05",
+   "what": "Spearmint Energy achieved commercial operation for the Tierra Seca and Seven Flags standalone BESS projects in Texas, each 100 MW / 200 MWh, after they began operations in late December 2025.",
+   "kind": "construction, first operation or restart step",
+   "rank": 2,
+   "parties": "Spearmint Energy; Tierra Seca; Seven Flags",
+   "sources": [
+    {
+     "url": "https://pv-magazine-usa.com/2026/05/13/spearmint-energy-brings-400-mwh-of-new-battery-storage-online-in-texas/",
+     "title": "Spearmint Energy brings 400 MWh of new battery storage online in Texas",
+     "page_age": "214 days ago",
+     "passages": [
+      "US-based renewable energy company Spearmint Energy has **achieved commercial operation for two standalone battery energy storage system (BESS) project...",
+      "US-based renewable energy company Spearmint Energy has achieved commercial operation for two standalone battery energy storage system (BESS) projects in Texas, adding a combined 200 MW / 400 MWh of capacity to the ERCOT power market. Both projects, the Tierra Seca and Seven Flags, each have 100 MW / 200 MWh batteries, located in Del Rio and Laredo, respectively. Spearmint Energy confirmed that they began operations in late December 2025, approaching the six-month anniversary of successful operations. \u201cWe are pleased to achieve commercial operation for Tierra Seca and Seven Flags. Mortenson\u2019s vice president and general manager for energy storage, Kevin Boyce, said: \u201cMortenson is proud to partner with Spearmint Energy as Tierra Seca and Seven Flags reach commercial operation."
+     ],
+     "read": "the page, fetched by the run",
+     "retrieved": "2026-12-14",
+     "primary": "trade or business press"
+    },
+    {
+     "url": "https://www.businesswire.com/news/home/20260512212003/en/Spearmint-Energy-Achieves-Commercial-Operation-for-400-MWh-of-Battery-Energy-Storage-Across-Two-Projects-in-ERCOT",
+     "title": "Spearmint Energy Achieves Commercial Operation for 400 MWh of Battery Energy Storage Across Two Projects in ERCOT",
+     "page_age": "215 days ago",
+     "passages": [
+      "\u2026Q2 2025 from Manulife, East West Bank, Investec, and Sugar Creek Capital, and the subsequent **close of an investment from Kyuden International Corpo..."
+     ],
+     "read": "the passage the search cited",
+     "retrieved": "2026-12-14",
+     "primary": "company release"
+    }
+   ],
+   "found_by": "search",
+   "lead": "",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-05",
+   "what": "Frontier Power USA acquired a 480 MWh BESS portfolio of Texas projects from developer-operator Bimergen Energy.",
+   "kind": "acquisition or merger",
+   "rank": 2,
+   "parties": "Frontier Power USA; Bimergen Energy",
+   "sources": [
+    {
+     "url": "https://www.energy-storage.news/ldes-investor-frontier-power-acquires-480mwh-texas-bess-portfolio-from-bimergen/",
+     "title": "Frontier Power acquires 480MWh Texas BESS portfolio - Energy-Storage.News",
+     "page_age": "205 days ago",
+     "passages": [
+      "LDES development and investment company **Frontier Power USA has acquired a 480MWh BESS portfolio from developer-operator Bimergen Energy**.\n\n",
+      "# LDES investor Frontier Power acquires 480MWh Texas BESS portfolio from Bimergen\nBy April Bonner\n\nMay 22, 2026\n\nUS & Canada, Americas\n\nGrid Scale\n\nBu..."
+     ],
+     "read": "the passage the search cited",
+     "retrieved": "2026-12-14",
+     "primary": "trade or business press"
+    }
+   ],
+   "found_by": "search",
+   "lead": "",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-05",
+   "what": "A small Texas county outside Dallas, Hill County, approved a one-year moratorium on new data center and energy storage developments.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 3,
+   "parties": "Hill County, Texas",
+   "sources": [
+    {
+     "url": "https://www.bloomberg.com/news/articles/2026-05-13/dallas-exurb-hits-pause-on-data-centers-in-a-rare-texas-rebuke",
+     "title": "AI Data Center Growth in Texas Faces Setback With Hill County\u2019s One-Year Ban - Bloomberg",
+     "page_age": "214 days ago",
+     "passages": [
+      "**A small Texas county outside Dallas approved a one-year moratorium on new data center and energy storage developments**, pushing back against the gr..."
+     ],
+     "read": "the passage the search cited",
+     "retrieved": "2026-12-14",
+     "primary": "trade or business press"
+    }
+   ],
+   "found_by": "lead",
+   "lead": "Battery fires, outages or failures at Texas storage sites, and any interconnection or local moratoria on BESS (county or city actions in Texas)",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-06",
+   "what": "The ERCOT Board of Directors adopted NOGRR283 and NPRR1309, creating the Dispatchable Reliability Reserve Service, a new standing ancillary service reserve product with a four-hour duration; storage resources may participate.",
+   "kind": "market design or grid operator's rule",
+   "rank": 1,
+   "parties": "ERCOT Board of Directors; ERCOT",
+   "sources": [
+    {
+     "url": "https://www.ercot.com/files/docs/2026/07/10/ERCOT-Monthly-June-2026-FINAL.pdf",
+     "title": "ERCOT Monthly",
+     "page_age": "199 days ago",
+     "passages": [
+      "Dispatchable Reliability Reserve Service (DRRS) Adopted by Board and PUCT\n\nOn June 2, the ERCOT Board of Directors adopted NOGRR283 and NPRR1309, impl..."
+     ],
+     "read": "the passage the search cited",
+     "retrieved": "2026-12-14",
+     "primary": "grid operator"
+    },
+    {
+     "url": "https://www.ercot.com/files/docs/2026/05/24/15.1.2.3-ERCOT-Comments-on-NPRR1309.pdf",
+     "title": "PUBLIC Item 15.1.2.3: ERCOT Comments on NPRR1309 Keith Collins",
+     "page_age": "229 days ago",
+     "passages": [
+      "Duration requirements for DRRS and Non-Spin**\n\n**6**\n\n| Non-Spin duration  |  | DRRS duration = 4  |  |\n| --- | --- | --- | --- |\n|  | = 2 hours |  | ..."
+     ],
+     "read": "the passage the search cited",
+     "retrieved": "2026-12-14",
+     "primary": "grid operator"
+    },
+    {
+     "url": "https://interchange.puc.texas.gov/Documents/38533_88_1651270.PDF",
+     "title": "~* TEX>~ PUBL~ 4 Filing Receipt Filed Date - 2026-06-01 04:39:57 PM Control",
+     "page_age": "196 days ago",
+     "passages": [
+      "Storage Resources (ESRs) may participate in DRRS. ",
+      "Reserve Service (DRRS); (4) implementation of Ancillary Services Study findings; 3 and (5) improving processes and timelines for the interconnection ofLarge Loads into the ERCOT Region. Attachment A ERCOT 2026 Second Quarter Performance Measures Report (Status as of June 1, 2026) 4 ERCOT is working on a Revision Request regarding Large Load curtailments, including any curtailments pursuant to PUC Senate Bill 6: Section 4, Net Metering orders requiring curtailments of Large Loads co-located with Arrangements In Progress existing generation resources. Senate Bill 6: Section 4, Curtailment Not Started Capability for Transmission-Voltage Following Commission guidance, ERCOT will develop and Customers implement requirements for utilities to develop a protocol that ensures transmission-voltage customers may be curtailed during firm load shed. Following adoption, ERCOT will develop and implement a reliability service to competitively procure demand reductions Senate Bill 6: Section 4, Large Load from Large Load customers with a demand of at least 75 MW Demand Management Service to be deployed in the event of an EEA, the deployment ofwhich In Progress is included as a price adjustment calculation."
+     ],
+     "read": "the page, fetched by the run",
+     "retrieved": "2026-12-14",
+     "primary": "agency or regulator"
+    }
+   ],
+   "found_by": "written lead",
+   "lead": "ERCOT's Dispatchable Reliability Reserve Service (DRRS): adopted by ERCOT's Board on 2 June 2026 (NPRR1309, NOGRR283) and approved by the PUCT on 9 July 2026, with a four-hour duration; whether batteries may provide it",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-06-03",
+   "what": "esVolta closed an expanded corporate credit facility providing up to $450 million of capital, upsizing its existing $200 million facility originally closed in March 2024 by Nomura.",
+   "kind": "loan, guarantee, award or programme",
+   "rank": 2,
+   "parties": "esVolta; Nomura",
+   "sources": [
+    {
+     "url": "https://www.prnewswire.com/news-releases/esvolta-secures-upsized-corporate-credit-facility-to-support-expansion-of-energy-storage-portfolio-302790260.html",
+     "title": "esVolta Secures Upsized Corporate Credit Facility to Support Expansion of Energy Storage Portfolio",
+     "page_age": "193 days ago",
+     "passages": [
+      "# esVolta Secures Upsized Corporate Credit Facility to Support Expansion of Energy Storage Portfolio\n\n## News provided by\n\n**esVolta**\n\nJun 03, 2026, ...",
+      "Led by Nomura, the refinancing increases total facility capacity up to $450 million NEWPORT BEACH, Calif., June 3, 2026 /PRNewswire/ -- esVolta, LP (esVolta), a leading developer, owner, and operator of utility-scale battery energy storage projects across North America, announced today that it closed an expanded corporate credit facility providing up to $450 million of capital to drive new utility-scale energy storage projects in existing and new markets. (Nomura), a leading global investment bank in the energy and infrastructure sectors, the transaction extends and upsizes esVolta's existing $200 million facility originally closed in March 2024 by Nomura, to a size of up to $450 million. Nomura has served as lead lender on esVolta's corporate credit facility since 2024 and continues to play a central role in supporting the company's expanding development and construction pipeline."
+     ],
+     "read": "the page, fetched by the run",
+     "retrieved": "2026-12-14",
+     "primary": "company release"
+    }
+   ],
+   "found_by": "written lead",
+   "lead": "esVolta's financing of up to USD 450 million in June 2026 and its USD 181.2 million financing in November 2026",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-06-05",
+   "what": "Hill County Commissioners in Texas voted unanimously to end the moratorium on data center developments and adopted a checklist for data center developers, about two weeks after first imposing the pause.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 3,
+   "parties": "Hill County Commissioners",
+   "sources": [
+    {
+     "url": "https://www.texastribune.org/2026/06/05/texas-hill-county-moratorium-rescinded-data-centers/",
+     "title": "Texas county rescinds data center moratorium after lawsuit",
+     "page_age": "191 days ago",
+     "passages": [
+      "The Hill County **Commissioners on Thursday voted unanimously to end the moratorium** and adopt a checklist it will require of data center developers,...",
+      "The Hill County Commissioners on Thursday voted unanimously to end the moratorium and adopt a checklist it will require of data center developers, jus...",
+      "June 5, 2026, 2:04 p.m. The Hill County Commissioners on Thursday voted unanimously to end the moratorium and adopt a checklist it will require of data center developers, just two weeks after initially instating the temporary pause of up to one year. June 2, 2026"
+     ],
+     "read": "the page, fetched by the run",
+     "retrieved": "2026-12-14",
+     "primary": "trade or business press"
+    }
+   ],
+   "found_by": "written lead",
+   "lead": "What became of the Hill County, Texas moratorium on new data center and energy storage developments of May 2026 (rescinded in June 2026?)",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-06-18",
+   "what": "The Public Utility Commission of Texas approved the large-load batch connection rules, and implementation of the Batch Zero framework began immediately after.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 2,
+   "parties": "Public Utility Commission of Texas",
+   "sources": [
+    {
+     "url": "https://www.ercot.com/files/docs/2026/06/18/ERCOT-Trending-Topic-New-Batch-Connection-Process-for-Large-Electricity-Users.pdf",
+     "title": "ERCOT-Trending-Topic-New-Batch-Connection-Process- ...",
+     "page_age": "179 days ago",
+     "passages": [
+      "The rules became final when the **Public Utility Commission of Texas approved them on June 18, 2026**. Implementation of the Batch Zero framework bega..."
+     ],
+     "read": "the passage the search cited",
+     "retrieved": "2026-12-14",
+     "primary": "grid operator"
+    }
+   ],
+   "found_by": "lead",
+   "lead": "Texas legislative and PUCT actions on storage and large loads: SB 6 rulemaking, PUCT rules on interconnection, reliability standard changes and any battery-specific legislation or rules",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-06-23",
+   "what": "Spearmint Energy secured a USD 325 million expanded debt facility with Nuveen Energy Infrastructure Credit, Elda River Capital Management, Harrison Street Asset Management and Aiga Capital Partners.",
+   "kind": "private round or project finance",
+   "rank": 1,
+   "parties": "Spearmint Energy; Nuveen Energy Infrastructure Credit; Elda River Capital Management; Harrison Street Asset Management; Aiga Capital Partners",
+   "sources": [
+    {
+     "url": "https://finance.yahoo.com/energy/articles/spearmint-energy-secures-325-million-130000332.html",
+     "title": "Spearmint Energy Secures $325 Million Debt Facility to Accelerate Next Generation Energy Storage",
+     "page_age": "173 days ago",
+     "passages": [
+      "\"We are pleased to secure this debt financing from **Nuveen EIC**, Elda River, Harrison Street, and Aiga as we accelerate the deployment and optimizat...",
+      "MIAMI, June 23, 2026--Spearmint Energy (\"Spearmint\" or the \"Company\") a next-generation energy company bringing stable, secure and cost-effective energy solutions to the power grid with large-scale battery storage, has secured a $325 million expanded debt facility in partnership with Nuveen Energy Infrastructure Credit (\"Nuveen EIC\"), Elda River Capital Management (\"Elda River\"), Harrison Street Asset Management (\"Harrison Street\"), and Aiga Capital Partners (\"Aiga\"). MIAMI, June 23, 2026--Spearmint Energy (\"Spearmint\" or the \"Company\") a next-generation energy company bringing stable, secure and cost-effective energy solutions to the power grid with large-scale battery storage, has secured a $325 million expanded debt facility in partnership with Nuveen Energy Infrastructure Credit (\"Nuveen EIC\"), Elda River Capital Management (\"Elda River\"), Harrison Street Asset Management (\"Harrison Street\"), and Aiga Capital Partners (\"Aiga\"). Spearmint Energy Secures $325 Million Debt Facility to Accelerate Next Generation Energy Storage Spearmint Energy Secures $325 Million Debt Facility to Accelerate Next Generation Energy Storage MIAMI, June 23, 2026--(BUSINESS WIRE)--Spearmint Energy (\"Spearmint\" or the \"Company\") a next-generation energy company bringing stable, secure and cost-effective energy solutions to the power grid with large-scale battery storage, has secured a $325 million expanded debt facility in partnership with Nuveen Energy Infrastructure Credit (\"Nuveen EIC\"), Elda River Capital Management (\"Elda River\"), Harrison Street Asset Management (\"Harrison Street\"), and Aiga Capital Partners (\"Aiga\")."
+     ],
+     "read": "the page, fetched by the run",
+     "retrieved": "2026-12-14",
+     "primary": "trade or business press"
+    }
+   ],
+   "found_by": "written lead",
+   "lead": "The lenders and equity investors of Spearmint Energy's Red Egret financing (May 2026) and of its USD 325 million facility (June 2026)",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-07",
+   "what": "Jupiter Power closed a $536 million senior secured facility of construction term loan, tax equity bridge loan and letter of credit facilities for three Texas projects, with HSBC Bank USA and SMBC as lenders.",
+   "kind": "private round or project finance",
+   "rank": 1,
+   "parties": "Jupiter Power; HSBC Bank USA; SMBC; Tidwell Prairie II; Bee Branch; Barton Branch",
+   "sources": [
+    {
+     "url": "https://pv-magazine-usa.com/2026/09/16/jupiter-power-secures-1-4-billion-in-financing-for-1-5-gw-energy-storage-portfolio/",
+     "title": "Jupiter Power secures $1.4 billion in financing for 1.5 GW energy storage portfolio - pv magazine USA",
+     "page_age": "88 days ago",
+     "passages": [
+      "In July 2026, Jupiter Power closed a $536 million senior secured facility consisting of a construction term loan, tax equity bridge loan, and letter o...",
+      "In May 2026, the company secured a $294 million financing package from ING Capital and Societe Generale to construct the Grand Basin and Voyager I pro...",
+      "Prior to that in June 2026, the company closed a $281 million private placement rated BBB- by KBRA, collateralized by three operational projects\u00a0compr...",
+      "The financing package supports ten utility-scale battery energy storage projects across Texas and Michigan, bringing the developer's total raised capital past $3 billion. The financing package supports ten utility-scale battery energy storage projects across Texas and Michigan, bringing the developer's total raised capital past $3 billion. The financing package supports ten utility-scale battery energy storage projects across Texas and Michigan, bringing the developer\u2019s total raised capital past $3 billion. In July 2026, Jupiter Power closed a $536 million senior secured facility consisting of a construction term loan, tax equity bridge loan, and letter of credit facilities to fund the construction of three Texas projects, including Tidwell Prairie II, Bee Branch, and Barton Branch, with HSBC Bank USA and SMBC serving as lenders. Prior to that in June 2026, the company closed a $281 million private placement rated BBB- by KBRA, collateralized by three operational projects comprising Tidwell Prairie I and St."
+     ],
+     "read": "the page, fetched by the run",
+     "retrieved": "2026-12-14",
+     "primary": "trade or business press"
+    }
+   ],
+   "found_by": "written lead",
+   "lead": "The lenders of Jupiter Power's USD 1.4 billion financing of September 2026 (HSBC, SMBC, ING, Societe Generale, MUFG?)",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-07",
+   "what": "ERCOT set a record of 11,980 MW of energy being discharged from batteries on the Texas grid.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "ERCOT",
+   "sources": [
+    {
+     "url": "https://www.texastribune.org/2026/07/29/texas-ercot-power-grid-record-data-center/",
+     "title": "ERCOT forecasts energy demand to double in six years",
+     "page_age": "137 days ago",
+     "passages": [
+      "And on July 22, the grid set a **record of 11,980 megawatts of energy being discharged from batteries**.\n\n",
+      "And on July 22, the grid set a record of 11,980 megawatts of energy being discharged from batteries."
+     ],
+     "read": "the page, fetched by the run",
+     "retrieved": "2026-12-14",
+     "primary": "trade or business press"
+    }
+   ],
+   "found_by": "lead",
+   "lead": "ERCOT records for battery discharge, e.g. new all-time peak battery discharge MW and battery share of peak demand during summer 2026",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-07-22",
+   "what": "ERCOT set the all-time demand record at 91,134 MW during HE19.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "ERCOT",
+   "sources": [
+    {
+     "url": "https://www.ercot.com/files/docs/2026/09/07/15-Summer-2026-Operational-and-Market-Review.pdf",
+     "title": "PUBLIC Item 15: Summer 2026 Operational and Market Review Dan Woodfin",
+     "page_age": "",
+     "passages": [
+      "Key Takeaway: **On 7/22/2026, ERCOT set the all-time demand record at 91,134 MW during HE19**. ",
+      "**4**\n\n55,000\n\n60,000\n\n65,000\n\n70,000\n\n75,000\n\n80,000\n\n85,000\n\n90,000\n\n95,000\n\n**Increasing solar and storage resources continue to impact summer**\n\n*..."
+     ],
+     "read": "the passage the search cited",
+     "retrieved": "2026-12-14",
+     "primary": "grid operator"
+    }
+   ],
+   "found_by": "blind lead",
+   "lead": "ERCOT 2026 summer operations and any scarcity or EEA events, plus ancillary service price collapse reports and operator Board approvals on ancillary service methodology (ASDCs)",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-07-22",
+   "what": "Brookfield announced an agreement to acquire Aypa Power from funds managed by Blackstone Energy Transition Partners at approximately enterprise value, or an equity value.",
+   "kind": "acquisition or merger",
+   "rank": 3,
+   "parties": "Brookfield; Aypa Power; Blackstone Energy Transition Partners",
+   "sources": [
+    {
+     "url": "https://www.globenewswire.com/news-release/2026/07/22/3331786/0/en/brookfield-to-acquire-aypa-power-the-leading-north-american-battery-storage-platform-from-blackstone-energy-transition-partners.html",
+     "title": "Brookfield to Acquire Aypa Power, the Leading North American Battery Storage Platform, from Blackstone Energy Transition Partners",
+     "page_age": "144 days ago",
+     "passages": [
+      "NEW YORK, July 22, 2026 (GLOBE NEWSWIRE) -- **Brookfield today announced that it has entered into an agreement to acquire Aypa Power (\"Aypa\")** from f..."
+     ],
+     "read": "the passage the search cited",
+     "retrieved": "2026-12-14",
+     "primary": "company release"
+    }
+   ],
+   "found_by": "written lead",
+   "lead": "Brookfield's agreement to buy Aypa Power (about USD 7 billion), July 2026",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-08",
+   "what": "\u00d8rsted announced the start of commercial operations at its Old 300 Storage project, a 250 MW / 500 MWh battery energy storage system in Needville, Texas.",
+   "kind": "construction, first operation or restart step",
+   "rank": 2,
+   "parties": "\u00d8rsted; Old 300 Storage",
+   "sources": [
+    {
+     "url": "https://pv-magazine-usa.com/2026/08/06/orsted-energizes-250-mw-battery-storage-system-in-texas/",
+     "title": "\u00d8rsted energizes 250 MW battery storage system in Texas - pv magazine USA",
+     "page_age": "129 days ago",
+     "passages": [
+      "Global renewable energy developer \u00d8rsted has announced the **start of commercial operations at its Old 300 Storage project, a 250 MW/500 MWh battery e...",
+      "Aug 06 2026\n\n- Applications & Installations\n- Batteries\n- Energy Storage\n- Utility-scale\n\nGlobal renewable energy developer \u00d8rsted has announced the s...",
+      "The 250 MW/500 MWh Old 300 Storage project in Fort Bend County is fully integrated into the ERCOT grid, adding stability alongside an existing 430 MW solar array. \u00d8rsted energizes 250 MW battery storage system in Texas The 250 MW/500 MWh Old 300 Storage project in Fort Bend County is fully integrated into the ERCOT grid, adding stability alongside an existing 430 MW solar array. The 250 MW/500 MWh Old 300 Storage project in Fort Bend County is fully integrated into the ERCOT grid, adding stability alongside an existing 430 MW solar array. Global renewable energy developer \u00d8rsted has announced the start of commercial operations at its Old 300 Storage project, a 250 MW/500 MWh battery energy storage system in Needville, Texas."
+     ],
+     "read": "the page, fetched by the run",
+     "retrieved": "2026-12-14",
+     "primary": "trade or business press"
+    }
+   ],
+   "found_by": "search",
+   "lead": "",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-08-20",
+   "what": "The Public Utility Commission of Texas determined at its Open Meeting that ASDCs need not remain derived from the AORDC.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 1,
+   "parties": "Public Utility Commission of Texas; ERCOT",
+   "sources": [
+    {
+     "url": "https://www.ercot.com/files/docs/2026/11/11/ERCOT-2026-Biennial-Report-on-ORDC-and-ASDC-2026.11.04-.pdf",
+     "title": "2026 Biennial Report on ORDC and ASDC",
+     "page_age": "33 days ago",
+     "passages": [
+      "The PUCT determined at its August 20, 2026 Open Meeting that ASDCs need not remain derived from the AORDC.5 ERCOT is analyzing ASDC performance as par..."
+     ],
+     "read": "the passage the search cited",
+     "retrieved": "2026-12-14",
+     "primary": "grid operator"
+    }
+   ],
+   "found_by": "blind lead",
+   "lead": "ERCOT 2026 summer operations and any scarcity or EEA events, plus ancillary service price collapse reports and operator Board approvals on ancillary service methodology (ASDCs)",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-09",
+   "what": "B2U Storage Solutions announced that its Bexar Martinez battery energy storage project entered commercial operation in Texas.",
+   "kind": "construction, first operation or restart step",
+   "rank": 3,
+   "parties": "B2U Storage Solutions; Bexar Martinez",
+   "sources": [
+    {
+     "url": "https://www.globenewswire.com/news-release/2026/09/09/3358695/0/en/b2u-begins-commercial-operations-of-its-second-repurposed-battery-storage-project-in-texas.html",
+     "title": "B2U Begins Commercial Operations of Its Second Repurposed Battery Storage Project in Texas",
+     "page_age": "95 days ago",
+     "passages": [
+      "SAN ANTONIO, Texas, Sept. 09, 2026 (GLOBE NEWSWIRE) -- B2U Storage Solutions today announced that its **Bexar Martinez battery energy storage system (..."
+     ],
+     "read": "the passage the search cited",
+     "retrieved": "2026-12-14",
+     "primary": "company release"
+    }
+   ],
+   "found_by": "search",
+   "lead": "",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-09-04",
+   "what": "East Point Energy, an Equinor company, announced completion of Citrus Flatts, a 100-megawatt (MW) / 200-megawatt-hour (MWh) energy storage facility in Harlingen, Texas, participating on a merchant basis in ERCOT.",
+   "kind": "construction, first operation or restart step",
+   "rank": 2,
+   "parties": "East Point Energy; Equinor; Citrus Flatts",
+   "sources": [
+    {
+     "url": "https://finance.yahoo.com/energy/articles/equinor-starts-operations-100mw-citrus-134005286.html",
+     "title": "Equinor starts operations at 100MW Citrus Flatts facility in Texas",
+     "page_age": "101 days ago",
+     "passages": [
+      "Both projects participate on a merchant basis in the Electric Reliability Council of Texas market.\n\n",
+      "Equinor starts operations at 100MW Citrus Flatts facility in Texas Equinor starts operations at 100MW Citrus Flatts facility in Texas The 100MW/200MW-hour (MWh) battery facility was completed by East Point Energy, a company wholly owned by Equinor. \"Equinor starts operations at 100MW Citrus Flatts facility in Texas\" was originally created and published by Power Technology, a GlobalData owned brand."
+     ],
+     "read": "the page, fetched by the run",
+     "retrieved": "2026-12-14",
+     "primary": "trade or business press"
+    },
+    {
+     "url": "https://finance.yahoo.com/energy/articles/east-point-energy-completes-citrus-170000675.html",
+     "title": "East Point Energy Completes Citrus Flatts Energy Storage Project in Texas",
+     "page_age": "100 days ago",
+     "passages": [
+      "# East Point Energy Completes Citrus Flatts Energy Storage Project in Texas\nRibbon cutting at Citrus Flatts energy storage facility in Harlingen, TX\n\n...",
+      "CHARLOTTESVILLE, Va., September 04, 2026--East Point Energy, an Equinor company, has announced completion of Citrus Flatts, a 100\u2011megawatt (MW) / 200\u2011megawatt\u2011hour (MWh) energy storage facility located in Harlingen, Texas. CHARLOTTESVILLE, Va., September 04, 2026--East Point Energy, an Equinor company, has announced completion of Citrus Flatts, a 100\u2011megawatt (MW) / 200\u2011megawatt\u2011hour (MWh) energy storage facility located in Harlingen, Texas. CHARLOTTESVILLE, Va., September 04, 2026--East Point Energy, an Equinor company, has announced completion of Citrus Flatts, a 100\u2011megawatt (MW) / 200\u2011megawat... CHARLOTTESVILLE, Va., September 04, 2026--(BUSINESS WIRE)--East Point Energy, an Equinor company, has announced completion of Citrus Flatts, a 100\u2011megawatt (MW) / 200\u2011megawatt\u2011hour (MWh) energy storage facility located in Harlingen, Texas. Equinor starts operations at 100MW Citrus Flatts facility in Texas"
+     ],
+     "read": "the page, fetched by the run",
+     "retrieved": "2026-12-14",
+     "primary": "trade or business press"
+    }
+   ],
+   "found_by": "written lead",
+   "lead": "Equinor's East Point Energy Citrus Flatts battery entering operation on a fully merchant basis, September 2026",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-09-16",
+   "what": "Jupiter Power LLC announced the closing of USD 1.4 billion in financing across transactions, supporting ten utility-scale battery energy storage projects in Texas and Michigan.",
+   "kind": "private round or project finance",
+   "rank": 1,
+   "parties": "Jupiter Power LLC",
+   "sources": [
+    {
+     "url": "https://www.morningstar.com/news/pr-newswire/20260916da49261/jupiter-power-secures-14-billion-in-project-financing-for-ten-utility-scale-battery-energy-storage-projects",
+     "title": "Jupiter Power Secures $1.4 Billion in Project Financing for Ten Utility-Scale Battery Energy Storage Projects",
+     "page_age": "88 days ago",
+     "passages": [
+      "**Jupiter Power Secures $1.4 Billion in Project Financing** for Ten Utility-Scale Battery Energy Storage Projects Provided by PR Newswire Sep 16, 2026..."
+     ],
+     "read": "the passage the search cited",
+     "retrieved": "2026-12-14",
+     "primary": "trade or business press"
+    }
+   ],
+   "found_by": "written lead",
+   "lead": "Jupiter Power's financing of about USD 1.4 billion for ten battery projects, announced in September 2026, and its ownership by a BlackRock fund",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-09-18",
+   "what": "EVE Energy signed a five-year framework agreement with Fluence that includes 16 GWh of committed deliveries for 2027 and 190 GWh of reserved capacity thereafter.",
+   "kind": "agreement with a buyer or a supplier",
+   "rank": 3,
+   "parties": "EVE Energy; Fluence",
+   "sources": [
+    {
+     "url": "https://www.ess-news.com/2026/09/18/eve-energy-signs-206-gwh-battery-framework-with-us-storage-supplier-fluence/",
+     "title": "EVE Energy signs 206 GWh battery framework with US storage supplier Fluence - Energy Storage",
+     "page_age": "79 days ago",
+     "passages": [
+      "The five-year **agreement** includes 16 GWh of committed deliveries for 2027 and 190 GWh of reserved capacity thereafter.\n\n# EVE Energy signs 206 GWh ...",
+      "The five-year agreement includes 16 GWh of committed deliveries for 2027 and 190 GWh of reserved capacity thereafter. The five-year agreement includes 16 GWh of committed deliveries for 2027 and 190 GWh of reserved capacity thereafter. The five-year agreement includes 16 GWh of committed deliveries for 2027 and 190 GWh of reserved capacity thereafter. Chinese battery manufacturer EVE Energy has signed a framework agreement with U.S.-based energy storage supplier Fluence covering up to 206 GWh of battery deliveries between 2027 and 2031. The parties agreed on a committed delivery volume of 16 GWh for 2027, with a further 190 GWh of capacity reserved for 2028 through 2031."
+     ],
+     "read": "the page, fetched by the run",
+     "retrieved": "2026-12-14",
+     "primary": "trade or business press"
+    }
+   ],
+   "found_by": "lead",
+   "lead": "Equipment supply agreements for Texas projects, e.g. Tesla Megapack, Fluence, Wartsila, Sungrow or non-Chinese cell supply orders with named developers",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-09-22",
+   "what": "Energy Vault announced the portfolio acquisition of Goshe Energy Storage, adding more than 2.3 GW of U.S. BESS projects to its Asset Vault platform.",
+   "kind": "acquisition or merger",
+   "rank": 2,
+   "parties": "Energy Vault; Goshe Energy Storage",
+   "sources": [
+    {
+     "url": "https://www.morningstar.com/news/business-wire/20260922488318/energy-vault-expands-asset-vault-platform-with-portfolio-acquisition-of-goshe-energy-storage-adding-more-than-23-gw-of-us-bess-projects-including-350-mw-ready-to-build",
+     "title": "Energy Vault Expands Asset Vault Platform with Portfolio Acquisition of Goshe Energy Storage, Adding More Than 2.3 GW of U.S. BESS Projects, Including 350 MW Ready to Build",
+     "page_age": "82 days ago",
+     "passages": [
+      "Provided by Business Wire Sep 22, 2026, 1:00:00 PM **Energy Vault Expands Asset Vault Platform with Portfolio Acquisition of Goshe Energy Storage**, A..."
+     ],
+     "read": "the passage the search cited",
+     "retrieved": "2026-12-14",
+     "primary": "trade or business press"
+    }
+   ],
+   "found_by": "written lead",
+   "lead": "Energy Vault's purchase of Goshe Energy Storage's development pipeline (Development Vault), September 2026",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-10",
+   "what": "Linea Energy closed project debt financing and a preferred equity commitment for the Mesa View battery energy storage system, a 250 MW / 500 MWh standalone facility in Upton County, Texas.",
+   "kind": "private round or project finance",
+   "rank": 1,
+   "parties": "Linea Energy; Mesa View BESS",
+   "sources": [
+    {
+     "url": "http://pv-magazine-usa.com/2026/10/05/linea-energy-closes-debt-financing-and-preferred-equity-for-250-mw-500-mwh-texas-battery-project/",
+     "title": "Linea Energy closes debt financing and preferred equity for 250 MW / 500 MWh Texas battery project - pv magazine USA",
+     "page_age": "69 days ago",
+     "passages": [
+      "Oct 05 2026\n\n- Applications & Installations\n- Energy Storage\n- Utility-scale\n\nRenewable energy developer and independent power producer Linea Energy h...",
+      "The Mesa View BESS is scheduled to reach commercial operation in 2027. ",
+      "Linea Energy closes debt financing and preferred equity for 250 MW / 500 MWh Texas battery project Linea Energy closes debt financing and preferred equity for 250 MW / 500 MWh Texas battery project Renewable energy developer and independent power producer Linea Energy has closed project debt financing and a preferred equity commitment for the Mesa View battery energy storage system (BESS), a 250 MW / 500 MWh standalone facility in Upton County, Texas. Once operational, the facility will deliver 250 MW of dispatchable capacity into the Electric Reliability Council of Texas (ERCOT) grid, where rapid growth in intermittent solar and wind capacity has accelerated demand for multi-hour storage infrastructure."
+     ],
+     "read": "the page, fetched by the run",
+     "retrieved": "2026-12-14",
+     "primary": "trade or business press"
+    }
+   ],
+   "found_by": "lead",
+   "lead": "Other large ERCOT storage project financings and refinancings beyond the two listed, e.g. Jupiter Power, Plus Power, Key Capital, Eolian, Hexagon, Excelsior, Engie",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-11-17",
+   "what": "esVolta closed a $126.1 million project financing facility with MUFG Bank, Ltd. and a $55.1 million tax equity financing with East West Bank for ERCOT storage projects including City Breeze and Boxcar.",
+   "kind": "private round or project finance",
+   "rank": 2,
+   "parties": "esVolta; MUFG Bank, Ltd.; East West Bank; City Breeze; Boxcar",
+   "sources": [
+    {
+     "url": "https://finance.yahoo.com/energy/articles/esvolta-closes-over-180-million-134100040.html",
+     "title": "esVolta Closes Over $180 Million in Financing for 290 MW of ERCOT Energy Storage Projects",
+     "page_age": "26 days ago",
+     "passages": [
+      "In addition, **esVolta closed a $55.1 million tax equity financing with East West Bank to support both its City Breeze and Boxcar projects**. ",
+      "esVolta, LP (esVolta), a leading developer, owner, and operator of utility-scale battery energy storage projects across North America, announced today that it has closed a $126.1 million project financing facility with MUFG Bank, Ltd. to support its City Breeze energy storage project in Bay City, Texas. esVolta, LP (esVolta), a leading developer, owner, and operator of utility-scale battery energy storage projects across North America, announced today that it has closed a $126.1 million project financing facility with MUFG Bank, Ltd. to support its City Breeze energy storage project in Bay City, Texas. 17, 2026 /PRNewswire/ -- esVolta, LP (esVolta), a leading developer, owner, and operator of utility-scale battery energy storage projects across North America, announced today that it has closed a $126.1 million project financing facility with MUFG Bank, Ltd. to support its City Breeze energy storage project in Bay City, Texas. In addition, esVolta closed a $55.1 million tax equity financing with East West Bank to support both its City Breeze and Boxcar projects."
+     ],
+     "read": "the page, fetched by the run",
+     "retrieved": "2026-12-14",
+     "primary": "trade or business press"
+    },
+    {
+     "url": "https://www.prnewswire.com/news-releases/esvolta-closes-over-180-million-in-financing-for-290-mw-of-ercot-energy-storage-projects-302941884.html",
+     "title": "esVolta Closes Over $180 Million in Financing for 290 MW of ERCOT Energy Storage Projects",
+     "page_age": "26 days ago",
+     "passages": [
+      "\u2026-- esVolta, LP (esVolta), a leading developer, owner, and operator of utility-scale battery energy storage projects across North America, announced t...",
+      "17, 2026 /PRNewswire/ -- esVolta, LP (esVolta), a leading developer, owner, and operator of utility-scale battery energy storage projects across North America, announced today that it has closed a $126.1 million project financing facility with MUFG Bank, Ltd. to support its City Breeze energy storage project in Bay City, Texas. In addition, esVolta closed a $55.1 million tax equity financing with East West Bank to support both its City Breeze and Boxcar projects."
+     ],
+     "read": "the page, fetched by the run",
+     "retrieved": "2026-12-14",
+     "primary": "company release"
+    }
+   ],
+   "found_by": "written lead",
+   "lead": "esVolta's financing of up to USD 450 million in June 2026 and its USD 181.2 million financing in November 2026",
+   "day": "2026-12-14"
+  }
+ ],
+ "leads": [
+  {
+   "expect": "ERCOT records for battery discharge, e.g. new all-time peak battery discharge MW and battery share of peak demand during summer 2026",
+   "why": "Operator-published records are standard in a merchant storage report and none appear in the list.",
+   "search": "ERCOT battery discharge record MW 2026",
+   "found": true,
+   "day": "2026-12-14"
+  },
+  {
+   "expect": "Federal tax rules affecting storage: Treasury/IRS FEOC and prohibited foreign entity guidance for the Section 48E storage credit under the 2025 reconciliation law, and any tariffs on Chinese battery cells",
+   "why": "These rules set storage economics and sourcing for Texas projects, and the list has no law, tax guidance or tariff entry.",
+   "search": "Treasury FEOC guidance energy storage 48E 2026 prohibited foreign entity battery tariffs",
+   "found": true,
+   "day": "2026-12-14"
+  },
+  {
+   "expect": "Large named-buyer offtake or tolling agreements in ERCOT, such as hedges or tolls with utilities, retailers or hyperscalers (e.g. Vistra, NRG, Engie, Shell)",
+   "why": "The list has only two tolls, one with an unnamed buyer; larger named-buyer deals are likely.",
+   "search": "ERCOT battery storage tolling agreement 2026 announced",
+   "found": true,
+   "day": "2026-12-14"
+  },
+  {
+   "expect": "Other large ERCOT storage project financings and refinancings beyond the two listed, e.g. Jupiter Power, Plus Power, Key Capital, Eolian, Hexagon, Excelsior, Engie",
+   "why": "Financing is the most active deal category, and two deals look like an incomplete sample.",
+   "search": "Texas battery storage project financing closes 2026 ERCOT MW",
+   "found": true,
+   "day": "2026-12-14"
+  },
+  {
+   "expect": "Tax equity or credit-transfer deals for Texas BESS, and any DOE Loan Programs Office loan or guarantee involving Texas storage",
+   "why": "The list has no federal loans or awards, and the largest ones matter for the niche.",
+   "search": "Texas battery storage tax credit transfer 2026 DOE loan",
+   "found": false,
+   "day": "2026-12-14"
+  },
+  {
+   "expect": "Large ERCOT BESS commissioning or first-operation milestones from Jupiter, Plus Power, Vistra (Moss Landing is in California, but its Texas assets), NRG, Engie, Key Capital, Eolian, and the Gunnar project reaching COD by year end 2026",
+   "why": "Only a few operations are listed, and the Gunnar COD is a plan due now.",
+   "search": "GridStor Gunnar Reliability Project commercial operation Texas",
+   "found": false,
+   "day": "2026-12-14"
+  },
+  {
+   "expect": "Texas legislative and PUCT actions on storage and large loads: SB 6 rulemaking, PUCT rules on interconnection, reliability standard changes and any battery-specific legislation or rules",
+   "why": "Regulator rules shape merchant revenue and are absent from the list.",
+   "search": "PUCT rulemaking 2026 ERCOT batteries Senate Bill 6 large load interconnection",
+   "found": true,
+   "day": "2026-12-14"
+  },
+  {
+   "expect": "ERCOT market-design steps after RTC+B: ancillary service demand curve changes, the DRRS (dispatchable reliability reserve service) implementation timeline, and any NPRR or PUCT decisions on firming requirements",
+   "why": "RTC+B is listed but follow-on rules that drive ancillary revenue are missing.",
+   "search": "ERCOT DRRS dispatchable reliability reserve service 2026 PUCT approval",
+   "found": false,
+   "day": "2026-12-14"
+  },
+  {
+   "expect": "Further ERCOT BESS acquisitions or portfolio sales by major buyers, such as utilities, IPPs and infrastructure funds, and the closing of Energy Vault's McMurtre deal",
+   "why": "The listed acquisitions are small, and the McMurtre announcement should have reached a close.",
+   "search": "Energy Vault McMurtre acquisition closing Belltown Power",
+   "found": true,
+   "day": "2026-12-14"
+  },
+  {
+   "expect": "Battery fires, outages or failures at Texas storage sites, and any interconnection or local moratoria on BESS (county or city actions in Texas)",
+   "why": "The list has no failures or closures, and safety and local opposition are recurring events in the niche.",
+   "search": "Texas battery storage fire OR moratorium 2026 county BESS",
+   "found": true,
+   "day": "2026-12-14"
+  },
+  {
+   "expect": "Equipment supply agreements for Texas projects, e.g. Tesla Megapack, Fluence, Wartsila, Sungrow or non-Chinese cell supply orders with named developers",
+   "why": "Supplier agreements are a listed category and none with a named supplier appear.",
+   "search": "Fluence OR Tesla OR Wartsila battery supply agreement Texas project 2026 MWh",
+   "found": true,
+   "day": "2026-12-14"
+  },
+  {
+   "expect": "Public listings or IPOs and funding rounds of ERCOT storage developers, for example Jupiter Power, Plus Power, or Fluence/Eos results",
+   "why": "Filings to list and their outcomes are expected, and none appear.",
+   "search": "battery storage developer IPO filing 2026 Texas ERCOT funding round",
+   "found": false,
+   "day": "2026-12-14"
+  },
+  {
+   "expect": "ERCOT Real-Time Co-optimization plus Batteries (RTC+B) go-live on Dec 5 2025 and first full months of operation in the span; early battery revenue and ancillary price effects reported in Dec 2025-2026",
+   "why": "Largest market design change for merchant batteries; shifts ancillary service revenue and dispatch",
+   "search": "ERCOT RTC+B go-live December 2025 battery revenues ancillary service prices",
+   "found": true,
+   "day": "2026-12-14",
+   "blind": true
+  },
+  {
+   "expect": "ERCOT records for battery discharge and installed capacity in 2026 (new peak discharge record above 8-9 GW, spring and summer 2026) and the operating battery fleet passing 15 GW",
+   "why": "Operator-published records are the standard datapoints in market reports",
+   "search": "ERCOT battery discharge record 2026 GW new record energy storage",
+   "found": true,
+   "day": "2026-12-14",
+   "blind": true
+  },
+  {
+   "expect": "Texas PUC and ERCOT rulemaking and legislation implementation of SB 6 (large load) and SB 1699/HB 3809-type storage rules, plus PUCT rule adoptions in 2026 on large loads and firming requirements",
+   "why": "State rules shape co-location, load interconnection and storage economics",
+   "search": "PUCT SB 6 rulemaking adopted 2026 large load interconnection ERCOT batteries",
+   "found": true,
+   "day": "2026-12-14",
+   "blind": true
+  },
+  {
+   "expect": "Federal tax guidance and law effects from the One Big Beautiful Bill Act: Treasury FEOC/prohibited foreign entity guidance and beginning-of-construction rules affecting storage ITC (Section 48E) in 2026",
+   "why": "Determines tax credit eligibility and Chinese cell supply for Texas projects",
+   "search": "Treasury FEOC guidance 2026 energy storage ITC 48E prohibited foreign entity material assistance notice",
+   "found": true,
+   "day": "2026-12-14",
+   "blind": true
+  },
+  {
+   "expect": "Tariff actions on Chinese lithium-ion batteries (Section 301 increase to 25% on non-EV batteries effective Jan 1 2026, AD/CVD on anode graphite, Section 232 or IEEPA rulings including Supreme Court decision)",
+   "why": "Tariffs change imported battery system costs for Texas merchant developers",
+   "search": "tariffs Chinese lithium-ion batteries energy storage January 2026 Section 301 IEEPA Supreme Court ruling",
+   "found": true,
+   "day": "2026-12-14",
+   "blind": true
+  },
+  {
+   "expect": "Large project financings for Texas merchant BESS in 2026 (e.g., Jupiter Power, Plus Power, Key Capture Energy, Eolian, Spearmint, Hunt, Engie, Vistra) with named lenders and amounts",
+   "why": "Largest project debt and tax equity deals indicate bankability of merchant revenue",
+   "search": "Texas battery storage project financing closes 2026 ERCOT merchant construction loan tax equity",
+   "found": true,
+   "day": "2026-12-14",
+   "blind": true
+  },
+  {
+   "expect": "Acquisitions of ERCOT battery portfolios or developers in 2026 (e.g., by Vistra, NRG, Calpine, Constellation, private equity or infrastructure funds)",
+   "why": "M&A shows valuations of merchant storage assets",
+   "search": "acquires ERCOT battery storage portfolio 2026 acquisition Texas BESS developer",
+   "found": true,
+   "day": "2026-12-14",
+   "blind": true
+  },
+  {
+   "expect": "Battery fires or outages in Texas, e.g., follow-up on Moss Landing-type incidents, Texas fire code or local county moratorium and Texas legislation or Railroad Commission/fire marshal actions in 2026",
+   "why": "Safety events trigger regulatory and local permitting changes",
+   "search": "Texas battery storage fire 2026 BESS fire county moratorium",
+   "found": true,
+   "day": "2026-12-14",
+   "blind": true
+  },
+  {
+   "expect": "Supply agreements for Texas storage: Tesla Megapack, Fluence, W\u00e4rtsil\u00e4, Powin successors, or domestic cell suppliers (LG, Samsung SDI, AESC) with named Texas developers in 2026",
+   "why": "Largest supply deals reveal procurement and domestic content strategy",
+   "search": "battery supply agreement Texas ERCOT GWh 2026 Fluence Tesla Megapack LG Energy Solution order",
+   "found": true,
+   "day": "2026-12-14",
+   "blind": true
+  },
+  {
+   "expect": "Texas Energy Fund and Texas Energy Fund-like programme actions and ERCOT DRRS (Dispatchable Reliability Reserve Service) design approval and implementation timeline in 2026",
+   "why": "New reserve service could create a revenue stream or competition for batteries",
+   "search": "ERCOT DRRS dispatchable reliability reserve service PUCT approval 2026",
+   "found": false,
+   "day": "2026-12-14",
+   "blind": true
+  },
+  {
+   "expect": "ERCOT 2026 summer operations and any scarcity or EEA events, plus ancillary service price collapse reports and operator Board approvals on ancillary service methodology (ASDCs)",
+   "why": "Revenue compression and scarcity events drive merchant storage returns",
+   "search": "ERCOT summer 2026 batteries peak demand scarcity ancillary service prices storage revenue",
+   "found": true,
+   "day": "2026-12-14",
+   "blind": true
+  },
+  {
+   "expect": "Bankruptcies, restructurings or project cancellations among storage companies or suppliers with Texas exposure in 2026, and Powin follow-on asset sales",
+   "why": "Failures show stress in merchant storage and supply chain",
+   "search": "battery storage developer bankruptcy 2026 Texas Powin asset sale restructuring",
+   "found": false,
+   "day": "2026-12-14",
+   "blind": true
+  }
+ ],
+ "left_out": [
+  {
+   "date": "2026-06-02",
+   "what": "The ERCOT Board of Directors adopted NOGRR283 and NPRR1309, implementing the Dispatchable Reliability Reserve Service, a new standing Ancillary Service reserve product.",
+   "reason": "its date '2026-06-02' is written on no primary page it cites",
+   "pages": [
+    "https://www.ercot.com/files/docs/2026/07/10/ERCOT-Monthly-June-2026-FINAL.pdf"
+   ],
+   "found_by": "lead",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-07-09",
+   "what": "The Public Utility Commission of Texas approved NOGRR283 and NPRR1309, the Dispatchable Reliability Reserve Service revision requests, at its Open Meeting.",
+   "reason": "its date '2026-07-09' is written on no primary page it cites",
+   "pages": [
+    "https://www.ercot.com/files/docs/2026/07/10/ERCOT-Monthly-June-2026-FINAL.pdf"
+   ],
+   "found_by": "lead",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-06-02",
+   "what": "The ERCOT Board of Directors adopted NOGRR283 and NPRR1309, implementing the Dispatchable Reliability Reserve Service (DRRS).",
+   "reason": "its date '2026-06-02' is written on no primary page it cites",
+   "pages": [
+    "https://www.ercot.com/files/docs/2026/07/10/ERCOT-Monthly-June-2026-FINAL.pdf"
+   ],
+   "found_by": "blind lead",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-07-09",
+   "what": "The Public Utility Commission of Texas approved NOGRR283 and NPRR1309, implementing the Dispatchable Reliability Reserve Service, at its Open Meeting following ERCOT Board adoption.",
+   "reason": "its date '2026-07-09' is written on no primary page it cites",
+   "pages": [
+    "https://www.ercot.com/files/docs/2026/07/10/ERCOT-Monthly-June-2026-FINAL.pdf"
+   ],
+   "found_by": "blind lead",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-09-09",
+   "what": "ERCOT reported it set 20 new demand records this summer, two of them all-time peak demand records.",
+   "reason": "its date '2026-09-09' is written on no primary page it cites",
+   "pages": [
+    "https://www.ercot.com/files/docs/2026/09/11/13-CEO-Update.pdf"
+   ],
+   "found_by": "blind lead",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-01-26",
+   "what": "During Winter Storm Fern, average day-ahead MCPC reached $107/MW/h for the day, with an hourly price of $1000/MW/h at 8 am for ERCOT Contingency Reserve Service.",
+   "reason": "its date '2026-01-26' is written on no primary page it cites",
+   "pages": [
+    "https://www.ess-news.com/2026/02/20/winter-storm-fern-bess-faces-first-scarcity-test-in-ercots-redesigned-market/"
+   ],
+   "found_by": "written lead",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-06-10",
+   "what": "The ERCOT Protocol Revision Subcommittee deferred and tabled NPRR1333, which proposes an incentive program for advanced grid support (one-time payment of US$1,500/MW for grid-forming technology).",
+   "reason": "its date '2026-06-10' is written on no primary page it cites",
+   "pages": [
+    "https://www.ercot.com/mktrules/issues/NPRR1333",
+    "https://www.energy-storage.news/ercot-incentivises-grid-forming-bess-with-us25-million-programme/"
+   ],
+   "found_by": "written lead",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-07-09",
+   "what": "The Public Utility Commission of Texas approved NOGRR283 and NPRR1309 at its Open Meeting, following ERCOT Board adoption of the Dispatchable Reliability Reserve Service.",
+   "reason": "its date '2026-07-09' is written on no primary page it cites",
+   "pages": [
+    "https://www.ercot.com/files/docs/2026/07/10/ERCOT-Monthly-June-2026-FINAL.pdf"
+   ],
+   "found_by": "written lead",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-01-07",
+   "what": "Spearmint Energy closed an equity investment from Kyuden International Corporation in Tierra Seca and Seven Flags, two battery storage projects in Del Rio and Laredo, Texas, adding of storage capacity.",
+   "reason": "a figure no cited passage holds: 7",
+   "pages": [
+    "https://www.businesswire.com/news/home/20260107482724/en/Spearmint-Energy-Secures-Investment-from-Kyuden-International-Corporation-for-400-MWh-Battery-Energy-Storage-Across-Two-Projects-in-ERCOT"
+   ],
+   "found_by": "written lead",
+   "day": "2026-12-14"
+  },
+  {
+   "date": "2026-05",
+   "what": "ERCOT added a one-time incentive of $1,500/MW, capped at $25 million, for existing batteries that upgrade to grid-forming.",
+   "reason": "a trade article's word 'added': ERCOT's own pages hold NPRR1333 as a proposal, tabled at PRS in June 2026 (reader a of storage try 2); no Board or PUCT approval found",
+   "pages": [
+    "https://pv-magazine-usa.com/2026/10/15/grid-inertia-is-the-new-reliability/"
+   ],
+   "found_by": "a reader's verdict, checked (chain 905)",
+   "day": "2026-12-14"
+  }
+ ],
+ "passes": [
+  {
+   "day": "2026-12-14",
+   "new": 17,
+   "left_out": 2,
+   "leads": 12,
+   "leads_found": 8,
+   "usd": 0.6025,
+   "searches": 21,
+   "calls": 7,
+   "search": true
+  },
+  {
+   "day": "2026-12-14",
+   "new": 1,
+   "left_out": 0,
+   "leads": 0,
+   "leads_found": 0,
+   "pages": 9,
+   "headlines": false,
+   "usd": 0.0332,
+   "searches": 0,
+   "calls": 1,
+   "search": false
+  },
+  {
+   "day": "2026-12-14",
+   "new": 2,
+   "left_out": 0,
+   "leads": 12,
+   "leads_found": 10,
+   "blind": true,
+   "usd": 0.2168,
+   "searches": 7,
+   "calls": 4,
+   "search": true
+  },
+  {
+   "day": "2026-12-14",
+   "new": 0,
+   "left_out": 0,
+   "leads": 0,
+   "leads_found": 0,
+   "tidied": 0,
+   "usd": 0.0,
+   "searches": 0,
+   "calls": 0,
+   "search": false
+  },
+  {
+   "day": "2026-12-14",
+   "new": 8,
+   "left_out": 1,
+   "leads": 10,
+   "leads_found": 9,
+   "written_leads": "leads_st1.txt",
+   "usd": 0.2935,
+   "searches": 11,
+   "calls": 3,
+   "search": true
+  },
+  {
+   "day": "2026-12-14",
+   "new": 7,
+   "left_out": 3,
+   "leads": 7,
+   "leads_found": 7,
+   "written_leads": "leads_st2.txt",
+   "usd": 0.2495,
+   "searches": 10,
+   "calls": 3,
+   "search": true
+  },
+  {
+   "day": "2026-12-14",
+   "new": 0,
+   "left_out": 0,
+   "leads": 0,
+   "leads_found": 0,
+   "tidied": 0,
+   "usd": 0.0,
+   "searches": 0,
+   "calls": 0,
+   "search": false
+  }
+ ],
+ "checks": [
+  {
+   "day": "2026-12-14",
+   "kind": "blind",
+   "leads": [
+    {
+     "expect": "ERCOT Real-Time Co-optimization plus Batteries (RTC+B) go-live on Dec 5 2025 and first full months of operation in the span; early battery revenue and ancillary price effects reported in Dec 2025-2026",
+     "why": "Largest market design change for merchant batteries; shifts ancillary service revenue and dispatch",
+     "search": "ERCOT RTC+B go-live December 2025 battery revenues ancillary service prices",
+     "state": "held",
+     "events": [
+      {
+       "date": "2025-12",
+       "what": "The Electric Reliability Council of Texas announced the successful first operating day of Real-Time Co-optimization Plus Batteries in the ERCOT market, the most substantial enhancement to the Real-Time Nodal market design since 2010.",
+       "url": "https://www.ercot.com/news/release/12052025-ercot-goes-live"
+      }
+     ]
+    },
+    {
+     "expect": "ERCOT records for battery discharge and installed capacity in 2026 (new peak discharge record above 8-9 GW, spring and summer 2026) and the operating battery fleet passing 15 GW",
+     "why": "Operator-published records are the standard datapoints in market reports",
+     "search": "ERCOT battery discharge record 2026 GW new record energy storage",
+     "state": "held",
+     "events": [
+      {
+       "date": "2026-07",
+       "what": "ERCOT set a record of 11,980 MW of energy being discharged from batteries on the Texas grid.",
+       "url": "https://www.texastribune.org/2026/07/29/texas-ercot-power-grid-record-data-center/"
+      }
+     ]
+    },
+    {
+     "expect": "Texas PUC and ERCOT rulemaking and legislation implementation of SB 6 (large load) and SB 1699/HB 3809-type storage rules, plus PUCT rule adoptions in 2026 on large loads and firming requirements",
+     "why": "State rules shape co-location, load interconnection and storage economics",
+     "search": "PUCT SB 6 rulemaking adopted 2026 large load interconnection ERCOT batteries",
+     "state": "held",
+     "events": [
+      {
+       "date": "2026-06-18",
+       "what": "The Public Utility Commission of Texas approved the large-load batch connection rules, and implementation of the Batch Zero framework began immediately after.",
+       "url": "https://www.ercot.com/files/docs/2026/06/18/ERCOT-Trending-Topic-New-Batch-Connection-Process-for-Large-Electricity-Users.pdf"
+      }
+     ]
+    },
+    {
+     "expect": "Federal tax guidance and law effects from the One Big Beautiful Bill Act: Treasury FEOC/prohibited foreign entity guidance and beginning-of-construction rules affecting storage ITC (Section 48E) in 2026",
+     "why": "Determines tax credit eligibility and Chinese cell supply for Texas projects",
+     "search": "Treasury FEOC guidance 2026 energy storage ITC 48E prohibited foreign entity material assistance notice",
+     "state": "held",
+     "events": [
+      {
+       "date": "2026-02",
+       "what": "The US Treasury released interim FEOC guidance clarifying provisions relating to foreign entity of concern rules that were expanded under the One, Big, Beautiful Bill Act.",
+       "url": "https://www.energy-storage.news/interim-feoc-guidance-from-us-treasury-refers-back-to-existing-safe-harbour-guidelines/"
+      }
+     ]
+    },
+    {
+     "expect": "Tariff actions on Chinese lithium-ion batteries (Section 301 increase to 25% on non-EV batteries effective Jan 1 2026, AD/CVD on anode graphite, Section 232 or IEEPA rulings including Supreme Court decision)",
+     "why": "Tariffs change imported battery system costs for Texas merchant developers",
+     "search": "tariffs Chinese lithium-ion batteries energy storage January 2026 Section 301 IEEPA Supreme Court ruling",
+     "state": "found",
+     "events": [
+      {
+       "date": "2026-01",
+       "what": "Section 301 tariff increase to 25% on Chinese-origin battery energy storage systems went into effect, per the notes' account of the scheduled increase.",
+       "url": "https://www.energy-storage.news/ev-slowdown-creates-potential-lifeline-for-us-energy-storage-amid-feoc-tariffs/"
+      },
+      {
+       "date": "2026-02-20",
+       "what": "The Supreme Court issued its decision in Learning Resources and V.O.S. Selections, holding that IEEPA does not give the President authority to impose tariffs.",
+       "url": "https://www.congress.gov/crs-product/LSB11398"
+      }
+     ]
+    },
+    {
+     "expect": "Large project financings for Texas merchant BESS in 2026 (e.g., Jupiter Power, Plus Power, Key Capture Energy, Eolian, Spearmint, Hunt, Engie, Vistra) with named lenders and amounts",
+     "why": "Largest project debt and tax equity deals indicate bankability of merchant revenue",
+     "search": "Texas battery storage project financing closes 2026 ERCOT merchant construction loan tax equity",
+     "state": "held",
+     "events": [
+      {
+       "date": "2026-03-25",
+       "what": "esVolta secured USD 139.6 million in project financing from MUFG Bank for its 150 MW / 300 MWh Boxcar Energy Storage project in Wylie, Texas.",
+       "url": "https://www.ess-news.com/2026/03/25/1-billion-in-texas-project-financing-esvolta-and-doral-renewables-secure-funds-for-ercot-solar-storage/"
+      },
+      {
+       "date": "2026-05",
+       "what": "Spearmint Energy closed approximately USD 450 million of financing for Red Egret, a 300 MW / 600 MWh standalone battery storage system in Texas City, Texas, and construction began.",
+       "url": "https://www.businesswire.com/news/home/20260521541432/en/Spearmint-Energy-Secures-Approximately-%24450-Million-in-Project-Financings-for-600-MWh-Battery-Energy-Storage-in-ERCOT"
+      },
+      {
+       "date": "2026-10",
+       "what": "Linea Energy closed project debt financing and a preferred equity commitment for the Mesa View battery energy storage system, a 250 MW / 500 MWh standalone facility in Upton County, Texas.",
+       "url": "http://pv-magazine-usa.com/2026/10/05/linea-energy-closes-debt-financing-and-preferred-equity-for-250-mw-500-mwh-texas-battery-project/"
+      }
+     ]
+    },
+    {
+     "expect": "Acquisitions of ERCOT battery portfolios or developers in 2026 (e.g., by Vistra, NRG, Calpine, Constellation, private equity or infrastructure funds)",
+     "why": "M&A shows valuations of merchant storage assets",
+     "search": "acquires ERCOT battery storage portfolio 2026 acquisition Texas BESS developer",
+     "state": "held",
+     "events": [
+      {
+       "date": "2026-03",
+       "what": "Energy Vault announced the acquisition of the McMurtre Battery Energy Storage System, a 175 MW project near Dallas, Texas, from Belltown Power.",
+       "url": "https://www.businesswire.com/news/home/20260324489830/en/Energy-Vault-Announces-Acquisition-of-175-MW-Battery-Energy-Storage-System-Project-in-Texas"
+      },
+      {
+       "date": "2026-05",
+       "what": "Frontier Power USA acquired a 480 MWh BESS portfolio of Texas projects from developer-operator Bimergen Energy.",
+       "url": "https://www.energy-storage.news/ldes-investor-frontier-power-acquires-480mwh-texas-bess-portfolio-from-bimergen/"
+      }
+     ]
+    },
+    {
+     "expect": "Battery fires or outages in Texas, e.g., follow-up on Moss Landing-type incidents, Texas fire code or local county moratorium and Texas legislation or Railroad Commission/fire marshal actions in 2026",
+     "why": "Safety events trigger regulatory and local permitting changes",
+     "search": "Texas battery storage fire 2026 BESS fire county moratorium",
+     "state": "held",
+     "events": [
+      {
+       "date": "2026-05",
+       "what": "A small Texas county outside Dallas, Hill County, approved a one-year moratorium on new data center and energy storage developments.",
+       "url": "https://www.bloomberg.com/news/articles/2026-05-13/dallas-exurb-hits-pause-on-data-centers-in-a-rare-texas-rebuke"
+      }
+     ]
+    },
+    {
+     "expect": "Supply agreements for Texas storage: Tesla Megapack, Fluence, W\u00e4rtsil\u00e4, Powin successors, or domestic cell suppliers (LG, Samsung SDI, AESC) with named Texas developers in 2026",
+     "why": "Largest supply deals reveal procurement and domestic content strategy",
+     "search": "battery supply agreement Texas ERCOT GWh 2026 Fluence Tesla Megapack LG Energy Solution order",
+     "state": "held",
+     "events": [
+      {
+       "date": "2026-09-18",
+       "what": "EVE Energy signed a five-year framework agreement with Fluence that includes 16 GWh of committed deliveries for 2027 and 190 GWh of reserved capacity thereafter.",
+       "url": "https://www.ess-news.com/2026/09/18/eve-energy-signs-206-gwh-battery-framework-with-us-storage-supplier-fluence/"
+      }
+     ]
+    },
+    {
+     "expect": "Texas Energy Fund and Texas Energy Fund-like programme actions and ERCOT DRRS (Dispatchable Reliability Reserve Service) design approval and implementation timeline in 2026",
+     "why": "New reserve service could create a revenue stream or competition for batteries",
+     "search": "ERCOT DRRS dispatchable reliability reserve service PUCT approval 2026",
+     "state": "not found",
+     "events": []
+    },
+    {
+     "expect": "ERCOT 2026 summer operations and any scarcity or EEA events, plus ancillary service price collapse reports and operator Board approvals on ancillary service methodology (ASDCs)",
+     "why": "Revenue compression and scarcity events drive merchant storage returns",
+     "search": "ERCOT summer 2026 batteries peak demand scarcity ancillary service prices storage revenue",
+     "state": "found",
+     "events": [
+      {
+       "date": "2026-07-22",
+       "what": "ERCOT set the all-time demand record at 91,134 MW during HE19.",
+       "url": "https://www.ercot.com/files/docs/2026/09/07/15-Summer-2026-Operational-and-Market-Review.pdf"
+      },
+      {
+       "date": "2026-08-20",
+       "what": "The Public Utility Commission of Texas determined at its Open Meeting that ASDCs need not remain derived from the AORDC.",
+       "url": "https://www.ercot.com/files/docs/2026/11/11/ERCOT-2026-Biennial-Report-on-ORDC-and-ASDC-2026.11.04-.pdf"
+      }
+     ]
+    },
+    {
+     "expect": "Bankruptcies, restructurings or project cancellations among storage companies or suppliers with Texas exposure in 2026, and Powin follow-on asset sales",
+     "why": "Failures show stress in merchant storage and supply chain",
+     "search": "battery storage developer bankruptcy 2026 Texas Powin asset sale restructuring",
+     "state": "not found",
+     "events": []
+    }
+   ]
+  },
+  {
+   "day": "2026-12-14",
+   "kind": "leads",
+   "who": "leads_st1.txt",
+   "leads": [
+    {
+     "expect": "What became of the Hill County, Texas moratorium on new data center and energy storage developments of May 2026 (rescinded in June 2026?)",
+     "search": "Hill County commissioners rescind moratorium data center battery storage June 2026",
+     "state": "found"
+    },
+    {
+     "expect": "The latest ERCOT record for battery discharge in summer 2026 (above 11,980 MW, perhaps 13,255 MW in August 2026)",
+     "search": "ERCOT battery discharge record August 2026 MW",
+     "state": "found"
+    },
+    {
+     "expect": "Winter Storm Fern in January 2026 and the scarcity prices and battery revenue it brought in ERCOT",
+     "search": "Winter Storm Fern January 2026 ERCOT prices batteries",
+     "state": "not found"
+    },
+    {
+     "expect": "Jupiter Power's financing of about USD 1.4 billion for ten battery projects, announced in September 2026, and its ownership by a BlackRock fund",
+     "search": "Jupiter Power 1.4 billion financing September 2026",
+     "state": "found"
+    },
+    {
+     "expect": "GridStor's USD 120 million financing for the Gunnar project from NORD/LB and Siemens Financial Services, March 2026",
+     "search": "GridStor NORD/LB Siemens Financial Services 120 million Gunnar",
+     "state": "found"
+    },
+    {
+     "expect": "Hunt Energy Network's purchase of the 100 MW / 200 MWh Fort Duncan battery from Recurrent Energy, February 2026",
+     "search": "Hunt Energy Network Fort Duncan Recurrent Energy battery acquisition",
+     "state": "found"
+    },
+    {
+     "expect": "Energy Vault's purchase of Goshe Energy Storage's development pipeline (Development Vault), September 2026",
+     "search": "Energy Vault Goshe Development Vault acquisition September 2026",
+     "state": "found"
+    },
+    {
+     "expect": "The lenders and equity investors of Spearmint Energy's Red Egret financing (May 2026) and of its USD 325 million facility (June 2026)",
+     "search": "Spearmint Energy Red Egret financing First Citizens Investec Nuveen",
+     "state": "found"
+    },
+    {
+     "expect": "Equinor's East Point Energy Citrus Flatts battery entering operation on a fully merchant basis, September 2026",
+     "search": "East Point Energy Citrus Flatts operation September 2026",
+     "state": "found"
+    },
+    {
+     "expect": "The Texas Legislature's 2025 law on battery energy storage siting and fire safety, and the PUCT's rule implementing it in 2026",
+     "search": "Texas battery energy storage fire safety law 2025 PUCT rule 2026",
+     "state": "not found"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-14",
+   "kind": "leads",
+   "who": "leads_st2.txt",
+   "leads": [
+    {
+     "expect": "ERCOT's Dispatchable Reliability Reserve Service (DRRS): adopted by ERCOT's Board on 2 June 2026 (NPRR1309, NOGRR283) and approved by the PUCT on 9 July 2026, with a four-hour duration; whether batteries may provide it",
+     "search": "ERCOT DRRS NPRR1309 board approval June 2026 PUCT July 2026",
+     "state": "found"
+    },
+    {
+     "expect": "The status of NPRR1333, ERCOT's proposed one-time incentive of USD 1,500 per MW for existing batteries that upgrade to grid-forming (tabled by PRS in June 2026?)",
+     "search": "ERCOT NPRR1333 grid forming incentive PRS tabled 2026",
+     "state": "not found"
+    },
+    {
+     "expect": "Brookfield's agreement to buy Aypa Power (about USD 7 billion), July 2026",
+     "search": "Brookfield Aypa Power acquisition July 2026",
+     "state": "found"
+    },
+    {
+     "expect": "esVolta's financing of up to USD 450 million in June 2026 and its USD 181.2 million financing in November 2026",
+     "search": "esVolta financing June 2026 450 million facility",
+     "state": "found"
+    },
+    {
+     "expect": "Kyuden's equity investment in Spearmint Energy, January 2026",
+     "search": "Kyuden Spearmint Energy investment January 2026",
+     "state": "not found"
+    },
+    {
+     "expect": "The lenders of Jupiter Power's USD 1.4 billion financing of September 2026 (HSBC, SMBC, ING, Societe Generale, MUFG?)",
+     "search": "Jupiter Power 1.4 billion financing lenders HSBC SMBC Societe Generale MUFG",
+     "state": "found"
+    },
+    {
+     "expect": "Winter Storm Fern in Texas, January 2026: ERCOT's operations, prices and battery output during the storm",
+     "search": "ERCOT Winter Storm Fern January 2026 batteries",
+     "state": "found"
+    }
+   ]
+  }
+ ]
+}

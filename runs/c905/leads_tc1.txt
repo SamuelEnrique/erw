@@ -1,0 +1,7 @@
+# Chain 905: leads for the time-to-connect store, from what both readers of time to connect try 1 (14 December) named missing.
+# Each is a lead, not a fact: it is searched on primary pages, and only an event read on a page joins the store.
+The Bipartisan American Affordability and Jobs Act (BAAJA), signed 3 December 2026: its interconnection provisions, deadlines set for FERC and a requirement that grid operators automate interconnection studies with software | BAAJA interconnection FERC automation software provision December 2026
+Enverus's acquisition of Pearl Street Technologies (SUGAR interconnection study software) | Enverus acquires Pearl Street Technologies interconnection
+Tapestry (Alphabet) and PJM: the interconnection study tool in use at PJM in 2026 | Tapestry PJM interconnection study tool 2026
+Nira Energy's funding round or product news on interconnection queue data, 2026 | Nira Energy funding 2026 interconnection
+Berkeley Lab's Queued Up 2026 edition: capacity withdrawn from US queues in 2025 and the median time from request to operation | Berkeley Lab Queued Up 2026 withdrawn 2025 median time to operation

@@ -1,0 +1,143 @@
+==================== afdc_station_counts_annual
+  # Energy Research Warehouse (ERW): U.S. Department of Energy, Alternative Fuels Data Center, historical alternative fueling station counts by state and fuel type, near the end of each December, 2007 to 2025 (session 2141
+  # Shape: series (docs/datastandard.md v0). entity afdc_st:<state> or afdc_st:US (the sheet's Total row); variable stations_<fuel>, ev_locations, ev_ports and, from 2014, ev_ports_level1, _level2, _dc_fast and the hydroge
+  # 13520 rows, 52 places, 19 years. The United States at the end of 2025: 271,488 charging ports at 85,692 locations (68,599 DC fast). AFDC's note: public and private (non-residential) stations; the Electric column counts
+  # Retrieved: 20261024T001741Z (UTC) by warehouse/connectors/afdc_stations.py; the workbook retrieved 2026-10-24T00:06:25Z
+  # Run log: warehouse/output/logs/afdc_stations_20261024T001741Z.log
+  # Raw files: warehouse/raw/afdc_stations/ (not in git)
+  columns: entity, variable, ts_utc, value, unit, freq, geo, market, node, source, source_url, retrieved_at, vintage, x_layout | rows 13520
+   ('ev_locations', 'count') | 52 entities (e.g. afdc_st:AK) | 2007-01-01 to 2025-01-01 | 832
+   ('ev_ports', 'count') | 52 entities (e.g. afdc_st:AK) | 2011-01-01 to 2025-01-01 | 780
+   ('ev_ports_dc_fast', 'count') | 52 entities (e.g. afdc_st:AK) | 2014-01-01 to 2025-01-01 | 624
+   ('ev_ports_level1', 'count') | 52 entities (e.g. afdc_st:AK) | 2014-01-01 to 2025-01-01 | 624
+   ('ev_ports_level2', 'count') | 52 entities (e.g. afdc_st:AK) | 2014-01-01 to 2025-01-01 | 624
+   ('stations_biodiesel', 'count') | 52 entities (e.g. afdc_st:AK) | 2007-01-01 to 2025-01-01 | 988
+   ('stations_cng', 'count') | 52 entities (e.g. afdc_st:AK) | 2007-01-01 to 2025-01-01 | 988
+   ('stations_e85', 'count') | 52 entities (e.g. afdc_st:AK) | 2007-01-01 to 2025-01-01 | 988
+   ('stations_hydrogen', 'count') | 52 entities (e.g. afdc_st:AK) | 2007-01-01 to 2025-01-01 | 988
+   ('stations_hydrogen_non_retail', 'count') | 52 entities (e.g. afdc_st:AK) | 2014-01-01 to 2025-01-01 | 624
+   ('stations_hydrogen_retail', 'count') | 52 entities (e.g. afdc_st:AK) | 2014-01-01 to 2025-01-01 | 624
+   ('stations_lng', 'count') | 52 entities (e.g. afdc_st:AK) | 2007-01-01 to 2025-01-01 | 988
+   ('stations_propane', 'count') | 52 entities (e.g. afdc_st:AK) | 2007-01-01 to 2025-01-01 | 988
+   ('stations_propane_primary', 'count') | 52 entities (e.g. afdc_st:AK) | 2014-01-01 to 2025-01-01 | 624
+   ('stations_propane_secondary', 'count') | 52 entities (e.g. afdc_st:AK) | 2014-01-01 to 2025-01-01 | 624
+   ('stations_renewable_diesel', 'count') | 52 entities (e.g. afdc_st:AK) | 2014-01-01 to 2025-01-01 | 624
+   ('stations_total', 'count') | 52 entities (e.g. afdc_st:AK) | 2007-01-01 to 2025-01-01 | 988
+==================== epa_rfs_fuel_annual
+  # Energy Research Warehouse (ERW): U.S. EPA, Renewable Fuel Standard, RIN generation and renewable fuel volume production by fuel type, a RIN year by D code and fuel category, 2010 to 2026 (session 2030)
+  # Shape: series (docs/datastandard.md v0). entity epa_rfs:d<code>:<EPA's fuel category code>; variables rins_generated (count) and batch_volume (gal, Decision 59); ts_utc the RIN year's first day; freq P1Y; geo US; node 
+  # 568 rows, 32 fuels. The file runs through 2026-09; the latest year is partial. A year and fuel EPA does not list has no row; nothing is filled.
+  # Retrieved: 20261023T184631Z (UTC) by warehouse/connectors/epa_rfs_rins.py
+  # Run log: warehouse/output/logs/epa_rfs_rins_20261023T184631Z.log
+  # Raw files: warehouse/raw/epa_rfs_rins/ (not in git)
+  columns: entity, variable, ts_utc, value, unit, freq, geo, market, node, source, source_url, retrieved_at, vintage, x_fuel_category, x_d_code_name | rows 568
+   ('batch_volume', 'gal') | 32 entities (e.g. epa_rfs:d3:171) | 2010-01-01 to 2026-01-01 | 284
+   ('rins_generated', 'count') | 32 entities (e.g. epa_rfs:d3:171) | 2010-01-01 to 2026-01-01 | 284
+==================== caiso_curtailment_profile
+  # Energy Research Warehouse (ERW): CAISO wind and solar curtailment by hour of the day, by month and by reason, against battery charging (session 98)
+  # Shape: series (docs/datastandard.md v0). Entity caiso:ISO; freq P1M; ts_utc the first day of the Pacific month. curtailed_<fuel>_mwh; by CAISO's reason (_local_, _system_, _unspecified_); from 2026 by its category (_ec
+  # Window: 2019-01 to 2026-11. A month is written when at least 90% of its days are covered; sums are over the covered days. One figure for the whole system: the data does not locate a curtailment.
+  # Retrieved: 20261207T184922Z (UTC) by warehouse/derived/curtailment_profile.py
+  # Run log: warehouse/output/logs/curtailment_profile_20261207T184922Z.log
+  # Derived from: caiso_curtailment_intervals; caiso_battery_storage
+  columns: entity, variable, ts_utc, value, unit, freq, geo, market, node, source, source_url, retrieved_at, vintage | rows 6356
+   ('avg_battery_charging_mw_h00', 'MW') | 1 entities (e.g. caiso:ISO) | 2025-09-01 to 2026-11-01 | 15
+   ('avg_battery_charging_mw_h01', 'MW') | 1 entities (e.g. caiso:ISO) | 2025-09-01 to 2026-11-01 | 15
+   ('avg_battery_charging_mw_h02', 'MW') | 1 entities (e.g. caiso:ISO) | 2025-09-01 to 2026-11-01 | 15
+   ('avg_battery_charging_mw_h03', 'MW') | 1 entities (e.g. caiso:ISO) | 2025-09-01 to 2026-11-01 | 15
+   ('avg_battery_charging_mw_h04', 'MW') | 1 entities (e.g. caiso:ISO) | 2025-09-01 to 2026-11-01 | 15
+   ('avg_battery_charging_mw_h05', 'MW') | 1 entities (e.g. caiso:ISO) | 2025-09-01 to 2026-11-01 | 15
+   ('avg_battery_charging_mw_h06', 'MW') | 1 entities (e.g. caiso:ISO) | 2025-09-01 to 2026-11-01 | 15
+   ('avg_battery_charging_mw_h07', 'MW') | 1 entities (e.g. caiso:ISO) | 2025-09-01 to 2026-11-01 | 15
+   ('avg_battery_charging_mw_h08', 'MW') | 1 entities (e.g. caiso:ISO) | 2025-09-01 to 2026-11-01 | 15
+   ('avg_battery_charging_mw_h09', 'MW') | 1 entities (e.g. caiso:ISO) | 2025-09-01 to 2026-11-01 | 15
+   ('avg_battery_charging_mw_h10', 'MW') | 1 entities (e.g. caiso:ISO) | 2025-09-01 to 2026-11-01 | 15
+   ('avg_battery_charging_mw_h11', 'MW') | 1 entities (e.g. caiso:ISO) | 2025-09-01 to 2026-11-01 | 15
+   ('avg_battery_charging_mw_h12', 'MW') | 1 entities (e.g. caiso:ISO) | 2025-09-01 to 2026-11-01 | 15
+   ('avg_battery_charging_mw_h13', 'MW') | 1 entities (e.g. caiso:ISO) | 2025-09-01 to 2026-11-01 | 15
+   ('avg_battery_charging_mw_h14', 'MW') | 1 entities (e.g. caiso:ISO) | 2025-09-01 to 2026-11-01 | 15
+   ('avg_battery_charging_mw_h15', 'MW') | 1 entities (e.g. caiso:ISO) | 2025-09-01 to 2026-11-01 | 15
+   ('avg_battery_charging_mw_h16', 'MW') | 1 entities (e.g. caiso:ISO) | 2025-09-01 to 2026-11-01 | 15
+   ('avg_battery_charging_mw_h17', 'MW') | 1 entities (e.g. caiso:ISO) | 2025-09-01 to 2026-11-01 | 15
+   ('avg_battery_charging_mw_h18', 'MW') | 1 entities (e.g. caiso:ISO) | 2025-09-01 to 2026-11-01 | 15
+   ('avg_battery_charging_mw_h19', 'MW') | 1 entities (e.g. caiso:ISO) | 2025-09-01 to 2026-11-01 | 15
+   ('avg_battery_charging_mw_h20', 'MW') | 1 entities (e.g. caiso:ISO) | 2025-09-01 to 2026-11-01 | 15
+   ('avg_battery_charging_mw_h21', 'MW') | 1 entities (e.g. caiso:ISO) | 2025-09-01 to 2026-11-01 | 15
+   ('avg_battery_charging_mw_h22', 'MW') | 1 entities (e.g. caiso:ISO) | 2025-09-01 to 2026-11-01 | 15
+   ('avg_battery_charging_mw_h23', 'MW') | 1 entities (e.g. caiso:ISO) | 2025-09-01 to 2026-11-01 | 15
+   ('avg_curtailed_mw_h00', 'MW') | 1 entities (e.g. caiso:ISO) | 2025-09-01 to 2026-11-01 | 15
+   ('avg_curtailed_mw_h01', 'MW') | 1 entities (e.g. caiso:ISO) | 2025-09-01 to 2026-11-01 | 15
+   ('avg_curtailed_mw_h02', 'MW') | 1 entities (e.g. caiso:ISO) | 2025-09-01 to 2026-11-01 | 15
+   ('avg_curtailed_mw_h03', 'MW') | 1 entities (e.g. caiso:ISO) | 2025-09-01 to 2026-11-01 | 15
+   ('avg_curtailed_mw_h04', 'MW') | 1 entities (e.g. caiso:ISO) | 2025-09-01 to 2026-11-01 | 15
+   ('avg_curtailed_mw_h05', 'MW') | 1 entities (e.g. caiso:ISO) | 2025-09-01 to 2026-11-01 | 15
+   ('avg_curtailed_mw_h06', 'MW') | 1 entities (e.g. caiso:ISO) | 2025-09-01 to 2026-11-01 | 15
+   ('avg_curtailed_mw_h07', 'MW') | 1 entities (e.g. caiso:ISO) | 2025-09-01 to 2026-11-01 | 15
+   ('avg_curtailed_mw_h08', 'MW') | 1 entities (e.g. caiso:ISO) | 2025-09-01 to 2026-11-01 | 15
+   ('avg_curtailed_mw_h09', 'MW') | 1 entities (e.g. caiso:ISO) | 2025-09-01 to 2026-11-01 | 15
+   ('avg_curtailed_mw_h10', 'MW') | 1 entities (e.g. caiso:ISO) | 2025-09-01 to 2026-11-01 | 15
+   ('avg_curtailed_mw_h11', 'MW') | 1 entities (e.g. caiso:ISO) | 2025-09-01 to 2026-11-01 | 15
+   ('avg_curtailed_mw_h12', 'MW') | 1 entities (e.g. caiso:ISO) | 2025-09-01 to 2026-11-01 | 15
+   ('avg_curtailed_mw_h13', 'MW') | 1 entities (e.g. caiso:ISO) | 2025-09-01 to 2026-11-01 | 15
+   ('avg_curtailed_mw_h14', 'MW') | 1 entities (e.g. caiso:ISO) | 2025-09-01 to 2026-11-01 | 15
+   ('avg_curtailed_mw_h15', 'MW') | 1 entities (e.g. caiso:ISO) | 2025-09-01 to 2026-11-01 | 15
+   ('avg_curtailed_mw_h16', 'MW') | 1 entities (e.g. caiso:ISO) | 2025-09-01 to 2026-11-01 | 15
+   ('avg_curtailed_mw_h17', 'MW') | 1 entities (e.g. caiso:ISO) | 2025-09-01 to 2026-11-01 | 15
+   ('avg_curtailed_mw_h18', 'MW') | 1 entities (e.g. caiso:ISO) | 2025-09-01 to 2026-11-01 | 15
+   ('avg_curtailed_mw_h19', 'MW') | 1 entities (e.g. caiso:ISO) | 2025-09-01 to 2026-11-01 | 15
+   ('avg_curtailed_mw_h20', 'MW') | 1 entities (e.g. caiso:ISO) | 2025-09-01 to 2026-11-01 | 15
+   ('avg_curtailed_mw_h21', 'MW') | 1 entities (e.g. caiso:ISO) | 2025-09-01 to 2026-11-01 | 15
+   ('avg_curtailed_mw_h22', 'MW') | 1 entities (e.g. caiso:ISO) | 2025-09-01 to 2026-11-01 | 15
+   ('avg_curtailed_mw_h23', 'MW') | 1 entities (e.g. caiso:ISO) | 2025-09-01 to 2026-11-01 | 15
+   ('battery_charging_mwh', 'MWh') | 1 entities (e.g. caiso:ISO) | 2025-09-01 to 2026-11-01 | 15
+   ('battery_days_held', 'count') | 1 entities (e.g. caiso:ISO) | 2025-09-01 to 2026-11-01 | 15
+   ('curtailed_mwh_battery_days', 'MWh') | 1 entities (e.g. caiso:ISO) | 2025-09-01 to 2026-11-01 | 15
+   ('curtailed_solar_econ_mwh', 'MWh') | 1 entities (e.g. caiso:ISO) | 2026-01-01 to 2026-11-01 | 11
+   ('curtailed_solar_local_mwh', 'MWh') | 1 entities (e.g. caiso:ISO) | 2019-01-01 to 2026-11-01 | 95
+   ('curtailed_solar_mwh', 'MWh') | 1 entities (e.g. caiso:ISO) | 2019-01-01 to 2026-11-01 | 95
+   ('curtailed_solar_mwh_h00', 'MWh') | 1 entities (e.g. caiso:ISO) | 2019-01-01 to 2026-11-01 | 95
+   ('curtailed_solar_mwh_h01', 'MWh') | 1 entities (e.g. caiso:ISO) | 2019-01-01 to 2026-11-01 | 95
+   ('curtailed_solar_mwh_h02', 'MWh') | 1 entities (e.g. caiso:ISO) | 2019-01-01 to 2026-11-01 | 95
+   ('curtailed_solar_mwh_h03', 'MWh') | 1 entities (e.g. caiso:ISO) | 2019-01-01 to 2026-11-01 | 95
+   ('curtailed_solar_mwh_h04', 'MWh') | 1 entities (e.g. caiso:ISO) | 2019-01-01 to 2026-11-01 | 95
+   ('curtailed_solar_mwh_h05', 'MWh') | 1 entities (e.g. caiso:ISO) | 2019-01-01 to 2026-11-01 | 95
+==================== eia_gas_trade_monthly
+  # Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261205T162727Z-github (2026-12-05T16:27:27Z); that run's own header of the table follows
+  # Energy Research Warehouse (ERW): EIA monthly natural gas trade: pipeline flows with Mexico and Canada, LNG exports in all and by terminal, LNG imports, from 2015 (session 134)
+  # Shape: series (docs/datastandard.md v0). freq P1M; ts_utc is EIA's date at 00:00:00Z (a weekly value's is the date the report week ends, a monthly value's the first day of the month). node is EIA's name of the series. 
+  # Retrieved: 20261205T152804Z (UTC) by warehouse/connectors/eia_supply.py
+  # Run log: warehouse/output/logs/eia_supply_20261205T152804Z.log
+  # Raw files: warehouse/raw/eia_supply/ (not in git; each run's manifest.csv lists each answer and its address, without the key)
+  columns: entity, variable, ts_utc, value, unit, freq, geo, market, node, source, source_url, retrieved_at, vintage | rows 2021
+   ('export_volume', 'MMcf') | 35 entities (e.g. eia:N9132CN2) | 2015-01-01 to 2026-09-01 | 1598
+   ('import_volume', 'MMcf') | 3 entities (e.g. eia:N9102CN2) | 2015-01-01 to 2026-09-01 | 423
+==================== lbnl_tracking_the_sun
+  # Energy Research Warehouse (ERW): Berkeley Lab, Tracking the Sun, installed distributed solar systems summarised by state, customer segment and year of installation, the 2024 public data file (session 2015)
+  # Shape: series (docs/datastandard.md v0). entity tts:<st>_<segment>; variables systems, systems_priced, systems_battery (count), capacity_dc (MW DC) and price_median (USD/kW: the median of total installed price over DC 
+  # A summary: the file holds one row a system (3,426,466 systems in 27 states: AR AZ CA CO CT DC DE FL IL MA MD ME MN NH NJ NM NY OH OR PA RI TX UT VA VT WA WI), too large to hold whole. 19,162 systems have no installatio
+  # Retrieved: 20261023T185321Z (UTC) by warehouse/connectors/lbnl_tracking_the_sun.py; the latest file retrieved 2026-10-23T18:50:50Z
+  # Run log: warehouse/output/logs/lbnl_tracking_the_sun_20261023T185321Z.log
+  # Raw files: warehouse/raw/lbnl_tracking_the_sun/ (not in git)
+  columns: entity, variable, ts_utc, value, unit, freq, geo, market, node, source, source_url, retrieved_at, vintage, x_segment | rows 8762
+   ('capacity_dc', 'MW') | 135 entities (e.g. tts:ar_com) | 1983-01-01 to 2024-01-01 | 1872
+   ('price_median', 'USD/kW') | 103 entities (e.g. tts:ar_com) | 1983-01-01 to 2024-01-01 | 1217
+   ('systems', 'count') | 135 entities (e.g. tts:ar_com) | 1983-01-01 to 2024-01-01 | 1891
+   ('systems_battery', 'count') | 135 entities (e.g. tts:ar_com) | 1983-01-01 to 2024-01-01 | 1891
+   ('systems_priced', 'count') | 135 entities (e.g. tts:ar_com) | 1983-01-01 to 2024-01-01 | 1891
+==================== state_generation_mix_monthly
+  # Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261128T160737Z-github (2026-11-28T16:07:37Z); that run's own header of the table follows
+  # Energy Research Warehouse (ERW): Net generation mix by state, grouped energy sources, monthly, MWh (derived from EIA Form EIA-923; platform tool 21)
+  # Shape: series (docs/datastandard.md v0). freq P1M: ts_utc is the first of the month, 00:00:00Z. entity eia:<state> (US for the nation); variable net_generation_<group>_mwh.
+  # Retrieved: 20261128T145958Z (UTC) by warehouse/derived/generation_mix.py
+  # Run log: warehouse/output/logs/generation_mix_20261128T145958Z.log
+  # Source: erw:generation_mix ERW derived table, generation mix method (docs/methods/generation_mix.md), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/generation_mix.md
+  columns: entity, variable, ts_utc, value, unit, freq, geo, market, node, source, source_url, retrieved_at, vintage | rows 108520
+   ('net_generation_coal_mwh', 'MWh') | 51 entities (e.g. eia:AK) | 2001-01-01 to 2026-09-01 | 15307
+   ('net_generation_hydro_mwh', 'MWh') | 50 entities (e.g. eia:AK) | 2001-01-01 to 2026-09-01 | 15218
+   ('net_generation_natural_gas_mwh', 'MWh') | 53 entities (e.g. eia:AK) | 2001-01-01 to 2026-09-01 | 15768
+   ('net_generation_not_itemized_mwh', 'MWh') | 52 entities (e.g. eia:AL) | 2001-01-01 to 2026-09-01 | 1103
+   ('net_generation_nuclear_mwh', 'MWh') | 32 entities (e.g. eia:AL) | 2001-01-01 to 2026-09-01 | 9589
+   ('net_generation_oil_and_other_mwh', 'MWh') | 53 entities (e.g. eia:AK) | 2001-01-01 to 2026-09-01 | 16156
+   ('net_generation_other_renewables_mwh', 'MWh') | 52 entities (e.g. eia:AK) | 2001-01-01 to 2026-09-01 | 15356
+   ('net_generation_solar_mwh', 'MWh') | 52 entities (e.g. eia:AK) | 2001-01-01 to 2026-09-01 | 8699
+   ('net_generation_wind_mwh', 'MWh') | 46 entities (e.g. eia:AK) | 2001-01-01 to 2026-09-01 | 11324

@@ -1,0 +1,9 @@
+# Chain 905: leads for the ERCOT storage store, from what both readers of storage try 2 (14 December) named missing or wrong.
+# Each is a lead, not a fact: it is searched on primary pages, and only an event read on a page joins the store.
+ERCOT's Dispatchable Reliability Reserve Service (DRRS): adopted by ERCOT's Board on 2 June 2026 (NPRR1309, NOGRR283) and approved by the PUCT on 9 July 2026, with a four-hour duration; whether batteries may provide it | ERCOT DRRS NPRR1309 board approval June 2026 PUCT July 2026
+The status of NPRR1333, ERCOT's proposed one-time incentive of USD 1,500 per MW for existing batteries that upgrade to grid-forming (tabled by PRS in June 2026?) | ERCOT NPRR1333 grid forming incentive PRS tabled 2026
+Brookfield's agreement to buy Aypa Power (about USD 7 billion), July 2026 | Brookfield Aypa Power acquisition July 2026
+esVolta's financing of up to USD 450 million in June 2026 and its USD 181.2 million financing in November 2026 | esVolta financing June 2026 450 million facility
+Kyuden's equity investment in Spearmint Energy, January 2026 | Kyuden Spearmint Energy investment January 2026
+The lenders of Jupiter Power's USD 1.4 billion financing of September 2026 (HSBC, SMBC, ING, Societe Generale, MUFG?) | Jupiter Power 1.4 billion financing lenders HSBC SMBC Societe Generale MUFG
+Winter Storm Fern in Texas, January 2026: ERCOT's operations, prices and battery output during the storm | ERCOT Winter Storm Fern January 2026 batteries

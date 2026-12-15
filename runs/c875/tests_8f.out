@@ -1,0 +1,100 @@
+.C:\Users\Shared\Documents\erw-w2\warehouse\chat\tools.py:164: ResourceWarning: unclosed file <_io.TextIOWrapper name='C:\\Users\\Shared\\Documents\\erw-w2\\docs\\grids\\grids.json' mode='r' encoding='utf-8'>
+  GRIDS = {g["slug"]: g for g in json.load(open(os.path.join(ROOT, "docs", "grids", "grids.json"), encoding="utf-8"))["grids"]}
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+C:\Users\Shared\Documents\erw-w2\warehouse\chat\tools.py:170: ResourceWarning: unclosed file <_io.TextIOWrapper name='C:\\Users\\Shared\\Documents\\erw-w2\\docs\\grids\\grid_tables.json' mode='r' encoding='utf-8'>
+  GRID_TABLES = json.load(open(GRID_TABLES_PATH, encoding="utf-8"))["grids"] if os.path.exists(GRID_TABLES_PATH) else {}
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+C:\Users\Shared\Documents\erw-w2\warehouse/chat\ask.py:66: ResourceWarning: unclosed file <_io.TextIOWrapper name='C:\\Users\\Shared\\Documents\\erw-w2\\package\\llms.txt' mode='r' encoding='utf-8'>
+  BRIEFING = open(os.path.join(ROOT, "package", "llms.txt"), encoding="utf-8").read().strip()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+...........................................................C:\Users\Shared\Documents\erw-w2\warehouse/news\score.py:53: ResourceWarning: unclosed file <_io.TextIOWrapper name='C:\\Users\\Shared\\Documents\\erw-w2\\warehouse\\news\\rubric.md' mode='r' encoding='utf-8'>
+  RUBRIC = open(os.path.join(HERE, "rubric.md"), encoding="utf-8").read().strip()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+thesis run 20261204T000000Z-000000 FAILED: RuntimeError: ANTHROPIC_API_KEY is empty
+thesis run 20261204T000000Z-000000 FAILED: RuntimeError: ANTHROPIC_API_KEY is empty
+.............C:\Users\Shared\Documents\erw-w2\tests\test_session13501_thesis_block.py:71: ResourceWarning: unclosed file <_io.TextIOWrapper name='C:\\Users\\Shared\\Documents\\erw-w2\\warehouse\\thesis\\build.py' mode='r' encoding='utf-8'>
+  src = open(os.path.join(THESIS, "build.py"), encoding="utf-8").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+..C:\Users\Shared\Documents\erw-w2\tests\test_session13501_thesis_block.py:94: ResourceWarning: unclosed file <_io.TextIOWrapper name='C:\\Users\\Shared\\Documents\\erw-w2\\site\\lib\\thesis\\showcase.ts' mode='r' encoding='utf-8'>
+  ts = open(os.path.join(ROOT, "site", "lib", "thesis", "showcase.ts"), encoding="utf-8").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+C:\Users\Shared\Documents\erw-w2\tests\test_session13501_thesis_block.py:96: ResourceWarning: unclosed file <_io.TextIOWrapper name='C:\\Users\\Shared\\Documents\\erw-w2\\site\\app\\thesis\\page.tsx' mode='r' encoding='utf-8'>
+  page = open(os.path.join(ROOT, "site", "app", "thesis", "page.tsx"), encoding="utf-8").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+..........................C:\Users\Shared\Documents\erw-w2\warehouse\thesis\run.py:1615: ResourceWarning: unclosed file <_io.TextIOWrapper name='C:\\Users\\Shared\\AppData\\Local\\Temp\\tmpfh6tppm0\\20261206T100000Z-aaaaaa.json' mode='r' encoding='utf-8'>
+  states = sorted((json.load(open(p, encoding="utf-8")) for p in paths), key=lambda st: st.get("run_id", ""), reverse=True)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+C:\Users\Shared\Documents\erw-w2\warehouse\thesis\run.py:1615: ResourceWarning: unclosed file <_io.TextIOWrapper name='C:\\Users\\Shared\\AppData\\Local\\Temp\\tmpfh6tppm0\\20261206T220000Z-bbbbbb.json' mode='r' encoding='utf-8'>
+  states = sorted((json.load(open(p, encoding="utf-8")) for p in paths), key=lambda st: st.get("run_id", ""), reverse=True)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+........................................................................C:\Users\Shared\Documents\erw-w2\warehouse\thesis\events.py:473: ResourceWarning: unclosed file <_io.TextIOWrapper name='C:\\Users\\Shared\\AppData\\Local\\Temp\\tmpq4u01rvk\\events_x.json.tmp' mode='w' encoding='utf-8'>
+  json.dump(store, open(tmp, "w", encoding="utf-8"), indent=1, default=str)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+C:\Users\Shared\Documents\erw-w2\warehouse\thesis\events.py:457: ResourceWarning: unclosed file <_io.TextIOWrapper name='C:\\Users\\Shared\\AppData\\Local\\Temp\\tmpq4u01rvk\\events_x.json' mode='r' encoding='utf-8'>
+  st = json.load(open(path, encoding="utf-8"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+............C:\Users\Shared\Documents\erw-w2\warehouse\thesis\events.py:473: ResourceWarning: unclosed file <_io.TextIOWrapper name='C:\\Users\\Shared\\AppData\\Local\\Temp\\tmpw2kqzael\\events_nuclear-restarts-and-uprates-us.json.tmp' mode='w' encoding='utf-8'>
+  json.dump(store, open(tmp, "w", encoding="utf-8"), indent=1, default=str)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+C:\Users\Shared\Documents\erw-w2\warehouse\thesis\events.py:457: ResourceWarning: unclosed file <_io.TextIOWrapper name='C:\\Users\\Shared\\AppData\\Local\\Temp\\tmpw2kqzael\\events_nuclear-restarts-and-uprates-us.json' mode='r' encoding='utf-8'>
+  st = json.load(open(path, encoding="utf-8"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+.....C:\Users\Shared\Documents\erw-w2\tests\test_session16000_events.py:561: ResourceWarning: unclosed file <_io.TextIOWrapper name='C:\\Users\\Shared\\Documents\\erw-w2\\warehouse\\thesis\\events.py' mode='r' encoding='utf-8'>
+  src = open(os.path.join(ROOT, "warehouse", "thesis", "events.py"), encoding="utf-8").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+.C:\Users\Shared\Documents\erw-w2\tests\test_session16000_events.py:545: ResourceWarning: unclosed file <_io.TextIOWrapper name='C:\\Users\\Shared\\Documents\\erw-w2\\warehouse\\thesis\\run.py' mode='r' encoding='utf-8'>
+  src = open(os.path.join(ROOT, "warehouse", "thesis", "run.py"), encoding="utf-8").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+....C:\Users\Shared\Documents\erw-w2\tests\test_session16002_thesis.py:60: ResourceWarning: unclosed file <_io.TextIOWrapper name='C:\\Users\\Shared\\Documents\\erw-w2\\warehouse\\thesis\\run.py' mode='r' encoding='utf-8'>
+  src = open(os.path.join(ROOT, "warehouse", "thesis", "run.py"), encoding="utf-8").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+........C:\Users\Shared\Documents\erw-w2\tests\test_session16002_thesis.py:172: ResourceWarning: unclosed file <_io.TextIOWrapper name='C:\\Users\\Shared\\Documents\\erw-w2\\warehouse\\thesis\\run.py' mode='r' encoding='utf-8'>
+  src = open(os.path.join(ROOT, "warehouse", "thesis", "run.py"), encoding="utf-8").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+.C:\Users\Shared\Documents\erw-w2\tests\test_session16002_thesis.py:135: ResourceWarning: unclosed file <_io.TextIOWrapper name='C:\\Users\\Shared\\Documents\\erw-w2\\warehouse\\thesis\\run.py' mode='r' encoding='utf-8'>
+  src = open(os.path.join(ROOT, "warehouse", "thesis", "run.py"), encoding="utf-8").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+........C:\Users\Shared\Documents\erw-w2\tests\test_session16002_thesis.py:91: ResourceWarning: unclosed file <_io.TextIOWrapper name='C:\\Users\\Shared\\Documents\\erw-w2\\warehouse\\thesis\\run.py' mode='r' encoding='utf-8'>
+  src = open(os.path.join(ROOT, "warehouse", "thesis", "run.py"), encoding="utf-8").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+..C:\Users\Shared\Documents\erw-w2\tests\test_session16002_thesis.py:84: ResourceWarning: unclosed file <_io.TextIOWrapper name='C:\\Users\\Shared\\Documents\\erw-w2\\warehouse\\thesis\\run.py' mode='r' encoding='utf-8'>
+  src = open(os.path.join(ROOT, "warehouse", "thesis", "run.py"), encoding="utf-8").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+..........C:\Users\Shared\Documents\erw-w2\tests\test_session16002_thesis.py:251: ResourceWarning: unclosed file <_io.TextIOWrapper name='C:\\Users\\Shared\\Documents\\erw-w2\\warehouse\\thesis\\run.py' mode='r' encoding='utf-8'>
+  src = open(os.path.join(ROOT, "warehouse", "thesis", "run.py"), encoding="utf-8").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+.....C:\Users\Shared\Documents\erw-w2\tests\test_session16002_thesis.py:110: ResourceWarning: unclosed file <_io.TextIOWrapper name='C:\\Users\\Shared\\Documents\\erw-w2\\warehouse\\thesis\\run.py' mode='r' encoding='utf-8'>
+  src = open(os.path.join(ROOT, "warehouse", "thesis", "run.py"), encoding="utf-8").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+.....C:\Users\Shared\Documents\erw-w2\tests\test_session16002_thesis.py:320: ResourceWarning: unclosed file <_io.TextIOWrapper name='C:\\Users\\Shared\\Documents\\erw-w2\\warehouse\\thesis\\run.py' mode='r' encoding='utf-8'>
+  code = open(os.path.join(ROOT, "warehouse", "thesis", "run.py"), encoding="utf-8").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+................C:\Users\Shared\Documents\erw-w2\tests\test_session17200_events.py:312: ResourceWarning: unclosed file <_io.TextIOWrapper name='C:\\Users\\Shared\\Documents\\erw-w2\\warehouse\\thesis\\run.py' mode='r' encoding='utf-8'>
+  src = open(os.path.join(ROOT, "warehouse", "thesis", "run.py"), encoding="utf-8").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+.......C:\Users\Shared\Documents\erw-w2\tests\test_session17200_events.py:332: ResourceWarning: unclosed file <_io.TextIOWrapper name='C:\\Users\\Shared\\Documents\\erw-w2\\warehouse\\thesis\\run.py' mode='r' encoding='utf-8'>
+  src = open(os.path.join(ROOT, "warehouse", "thesis", "run.py"), encoding="utf-8").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+...............C:\Users\Shared\Documents\erw-w2\tests\test_session17200_events.py:520: ResourceWarning: unclosed file <_io.TextIOWrapper name='C:\\Users\\Shared\\Documents\\erw-w2\\warehouse\\thesis\\run.py' mode='r' encoding='utf-8'>
+  src = open(os.path.join(ROOT, "warehouse", "thesis", "run.py"), encoding="utf-8").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+.....C:\Users\Shared\Documents\erw-w2\tests\test_session17200_events.py:595: ResourceWarning: unclosed file <_io.TextIOWrapper name='C:\\Users\\Shared\\Documents\\erw-w2\\warehouse\\thesis\\run.py' mode='r' encoding='utf-8'>
+  src = open(os.path.join(ROOT, "warehouse", "thesis", "run.py"), encoding="utf-8").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+.....C:\Users\Shared\Documents\erw-w2\tests\test_session17200_events.py:559: ResourceWarning: unclosed file <_io.TextIOWrapper name='C:\\Users\\Shared\\Documents\\erw-w2\\warehouse\\thesis\\run.py' mode='r' encoding='utf-8'>
+  src = open(os.path.join(ROOT, "warehouse", "thesis", "run.py"), encoding="utf-8").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+...C:\Users\Shared\Documents\erw-w2\tests\test_session17200_events.py:611: ResourceWarning: unclosed file <_io.TextIOWrapper name='C:\\Users\\Shared\\Documents\\erw-w2\\warehouse\\thesis\\run.py' mode='r' encoding='utf-8'>
+  src = open(os.path.join(ROOT, "warehouse", "thesis", "run.py"), encoding="utf-8").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+.C:\Users\Shared\Documents\erw-w2\tests\test_session17200_events.py:680: ResourceWarning: unclosed file <_io.TextIOWrapper name='C:\\Users\\Shared\\Documents\\erw-w2\\warehouse\\thesis\\run.py' mode='r' encoding='utf-8'>
+  src = open(os.path.join(ROOT, "warehouse", "thesis", "run.py"), encoding="utf-8").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+..C:\Users\Shared\Documents\erw-w2\tests\test_session17200_events.py:685: ResourceWarning: unclosed file <_io.TextIOWrapper name='C:\\Users\\Shared\\Documents\\erw-w2\\warehouse\\thesis\\run.py' mode='r' encoding='utf-8'>
+  src = open(os.path.join(ROOT, "warehouse", "thesis", "run.py"), encoding="utf-8").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+....
+----------------------------------------------------------------------
+Ran 292 tests in 5.236s
+
+OK

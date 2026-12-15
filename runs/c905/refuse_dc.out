@@ -1,0 +1,8 @@
+site calls since the start: 0 for USD 0.0000, of which this chain's own 0 for USD 0.0000 (the rest: the daily run's Ask evaluation and other windows, not counted)
+chain 905 spend USD 0.0000 of 20 (stop at 18.00): ledger 0 calls USD 0.0000 (none); thesis_runs 0 USD 0.0000; site_api_calls 0 USD 0.0000
+Mon Dec 14 10:54:08 UTC 2026
+thesis run 20261214T105409Z-09a534 REFUSED: Thesis Builder does not write "Datacenter time to power": the warehouse holds 0 current series that measure its own question (How many months does a data center wait from its request for power to its connection?), and a report needs 2. Held nearest: large loads with ERCOT's approval to energize (2025-05-28 to 2026-06-19); median months from interconnection request to operation, generation projects (power plants, not loads) that began operating in the year (Berkeley Lab), United States (1999-01-01 to 2025-01-01).
+Mon Dec 14 10:54:14 UTC 2026
+exit=0 secs=6
+site calls since the start: 0 for USD 0.0000, of which this chain's own 0 for USD 0.0000 (the rest: the daily run's Ask evaluation and other windows, not counted)
+chain 905 spend USD 0.0000 of 20 (stop at 18.00): ledger 0 calls USD 0.0000 (none); thesis_runs 0 USD 0.0000; site_api_calls 0 USD 0.0000
