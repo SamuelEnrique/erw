@@ -415,3 +415,108 @@ def card(rows, meta, n):      # noqa: F811
 PY = PY + '''if "gap" in d.columns:      # session 23145: each day's gap, the longer maturity less the shorter
     print("inverted_days=%d" % (d["pct"] < 0).sum())
 '''
+
+
+# chain 910 (session 23164, the fifteenth thirty's qb01, a private credit lender's "What did the 30-year Treasury yield average in the first half
+# of 2025, against the second half?", refused as a part of a year). A half or a quarter of a year named ("the first half of 2025", "Q3 2025") is
+# read as its span of months (session 23112's reading: its business days, the mean first). Two parts named are set against each other: each
+# part's mean over its business days, and the second less the first in percentage points and basis points; a part with no year of its own
+# takes the one year the question names. Each part is read only when it is over in the table and holds business days in each of its months
+from q_spot_price import PART_RE as _PART_RE_164, PARTS as _PARTS_164
+_MONTH_NAMES_164 = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
+_PART_WORDS_164 = {"h1": "first half", "h2": "second half", "q1": "first quarter", "q2": "second quarter", "q3": "third quarter", "q4": "fourth quarter"}
+_compute_164 = compute
+_numbers_164 = numbers
+_card_164 = card
+
+
+def _parts_164(question):
+    """[(part words, months words such as "January to June 2025")] for the parts of a year the question names, in order."""
+    low = re.sub(r"\s+", " ", re.sub(r"[^a-z0-9 ]+", " ", (question or "").lower()))
+    found = list(_PART_RE_164.finditer(low))
+    years = sorted(set(re.findall(r"\b((?:19|20)\d\d)\b", low)))
+    out = []
+    for m in found:
+        y = m.group(2) or (years[0] if len(years) == 1 else None)
+        if not y:
+            raise NoData(f"the question names the {m.group(1)} without one year it belongs to; this answer reads a part of a year it can date")
+        a, b = _PARTS_164[m.group(1)]
+        out.append((f"the {_PART_WORDS_164.get(m.group(1), m.group(1))} of {y}", f"{_MONTH_NAMES_164[a - 1]} to {_MONTH_NAMES_164[b - 1]} {y}"))
+    return out
+
+
+def _without_parts_164(question):
+    q = re.sub(r"\b(?:" + "|".join(sorted(_PARTS_164, key=len, reverse=True)) + r")\b(?: of(?: the year)?)?(?: (?:19|20)\d\d)?", " ", question or "",
+               flags=re.IGNORECASE)
+    return re.sub(r"\s+", " ", re.sub(r"\b(?:19|20)\d\d\b", " ", q))
+
+
+def compute(in_dir=None, question=None):      # noqa: F811
+    parts = _parts_164(question)
+    if not parts:
+        return _compute_164(in_dir, question)
+    if len(parts) > 2:
+        raise NoData("the question names more than two parts of a year; this answer reads one, or sets two against each other")
+    base = _without_parts_164(question)
+    read = []
+    for words, months in parts:
+        rows, meta = _compute_164(in_dir, f"{base} over {months}")
+        meta.update({"span": words, "year": words, "kind": f"the part of a year named, {words} ({months})"})
+        read.append((words, rows, meta))
+    if len(read) == 1:
+        words, rows, meta = read[0]
+        meta["asks"] = meta["asks"].replace(f"over {parts[0][1]}", f"over {words}")
+        return rows, meta
+    read.sort(key=lambda x: min(r["day"] for r in x[1]))      # the earlier part first: the difference is the later less the earlier
+    (wa, ra, ma), (wb, rb, mb) = read
+    if wa == wb:
+        raise NoData(f"the question names {wa} twice; this answer sets two different parts of a year against each other")
+    rows = [dict(r, period="a", period_words=wa) for r in ra] + [dict(r, period="b", period_words=wb) for r in rb]
+    name = MATURITY[ma["entity"]][0]
+    ma.update({"parts": (wa, wb), "kind": f"two parts of a year named, {wa} and {wb}",
+               "asks": f"What did {name} average over {wa}, against {wb}?"})
+    return rows, ma
+
+
+def numbers(rows):      # noqa: F811
+    if not rows or "period" not in rows[0]:
+        return _numbers_164(rows)
+    out = {}
+    for p in ("a", "b"):
+        v = [r["pct"] for r in rows if r["period"] == p]
+        out[f"days_{p}"], out[f"mean_pct_{p}"] = len(v), sum(v) / len(v)
+    out["mean_change_pp"] = round(out["mean_pct_b"] - out["mean_pct_a"], 6)
+    out["mean_change_bp"] = round(out["mean_change_pp"] * 100, 4)
+    return out
+
+
+def card(rows, meta, n):      # noqa: F811
+    if not meta.get("parts"):
+        out = _card_164(rows, meta, n)
+        if meta.get("kind", "").startswith("the part of a year named"):
+            out["why"] += f" The part of a year is read as its months: {meta['kind'][len('the part of a year named, '):]}."
+        return out
+    wa, wb = meta["parts"]
+    name, short, _ = MATURITY[meta["entity"]]
+    ch = n["mean_change_pp"]
+    bp = abs(n['mean_change_bp'])
+    moved = (f"{fmt(bp, 1)} basis point{'' if round(bp, 1) == 1 else 's'} {'higher' if ch > 0 else 'lower'} in {wb} than in {wa} ({fmt(abs(ch), 3)} percentage points)" if ch else f"the same in both")
+    sub = (f"{name[0].upper() + name[1:]} averaged {fmt(n['mean_pct_a'], 2)}% over the {fmt(n['days_a'], 0)} business days of {wa}, and "
+           f"{fmt(n['mean_pct_b'], 2)}% over the {fmt(n['days_b'], 0)} of {wb}: {moved}")
+    why = (f"The Federal Reserve Board's H.15 daily Treasury constant-maturity yields ({short}, frb_treasury_yields), each part of the year read "
+           f"as its months ({meta['kind'][len('two parts of a year named, '):]}): the plain mean of its business days. Each part is read only when it "
+           "is over in the table and holds business days in each of its months; no day is filled. The difference is the second part's mean less "
+           "the first's.")
+    chart = {"kind": "bars_free", "x": [wa, wb], "x_label": f"{short} Treasury yield", "y_left_label": "percent", "decimals": 2,
+             "series": [{"name": "Mean yield, percent", "type": "bar", "unit": "%", "values": [round(n["mean_pct_a"], 4), round(n["mean_pct_b"], 4)]}]}
+    return {"title": TITLE, "subtitle": sub, "why": why, "chart": chart,
+            "callouts": [callout(f"{short} Treasury yield", wa, f"{fmt(n['mean_pct_a'], 2)}%", wb, f"{fmt(n['mean_pct_b'], 2)}%")]}
+
+
+PY = PY + '''if "period" in d.columns:      # session 23164: two parts of a year, each part's mean
+    for p in ("a", "b"):
+        v = d.loc[d["period"] == p, "pct"]
+        print("days_%s=%d" % (p, len(v)))
+        print("mean_pct_%s=%.6f" % (p, v.mean()))
+    print("mean_change_pp=%.6f" % (d.loc[d["period"] == "b", "pct"].mean() - d.loc[d["period"] == "a", "pct"].mean()))
+'''
