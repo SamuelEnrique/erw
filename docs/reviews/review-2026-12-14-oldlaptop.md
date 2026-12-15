@@ -4,7 +4,18 @@ For Samuel. Short bullets. Kept current; the state now is first, then each part 
 
 **Nothing landed. Nothing was sent. No model API was called: USD 0. Everything is on branches** (`wip/c910-notes`, `wip/c910-research`, `wip/c910-research-land`, `wip/c910-extraction`). No page a visitor sees changed and no table was written.
 
-## Since 21:10 UTC (13:10 PST): the second sitting, kept current (last line written 08:25 UTC, 15 December)
+## Since 10:26 UTC 15 December (02:26 PST): the third sitting, newest first (last line written 10:38 UTC)
+
+Started on your word of 02:15 PST. Still nothing landed by this window, nothing sent, USD 0.
+
+- **Your three rulings, as taken.**
+  - (1) The full test list is not run on this machine again: single test files and their neighbours only, one builder at a time. Done below: sessions 23082 to 23092 are on the landing branch, with row C910-44 saying the full list was not run here.
+  - (2) "A data center of N MW" with no word for its draw is answered as flat in every hour, the first sentence saying so and how to ask for another draw. To do next, replacing session 23090's refusal.
+  - (3) Questions 1 to 5 under "For your ruling" (below): the defaults hold. Nothing is changed by them.
+- **Sessions 23082 to 23092 on the landing branch** (`wip/c910-research-land-no8` at `2d77b2972`, 10:31 UTC; row C910-44). Ten cherry-picks; the question sets of 23081 and 23091 stay off it, as before. 186 tests passed in the ten new files and their neighbours; the full list was not run here, so chain 900 runs it on the desktop before it lands. The ten method paragraphs wait in `docs/state/c910/af14_held_c910_22_on.md`.
+- **The eleventh thirty's mb08 mended** (session 23092, `c708363ff`). "Which month of 2025 had the lowest average day-ahead price at CAISO's SP15 hub?" Was: the year's figures, no month. Now: April 2025, USD 17.81 per MWh; the highest, January, USD 41.35. Equal to a count with the csv module alone. Of 620 stored questions no pick moved.
+
+## Since 21:10 UTC (13:10 PST): the second sitting (last line written 08:25 UTC, 15 December)
 
 The window was not running from 17:22 to 21:10 UTC. Still nothing landed, nothing sent, USD 0.
 
