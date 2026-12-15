@@ -478,6 +478,12 @@ class CallBDeals(unittest.TestCase):
         self.assertIn("is the first value drawn, the Fact never names it as a high or a", self.SRC)
         self.assertIn("gives every part, never one alone", self.SRC)
 
+    def test_the_latest_round_is_equity_and_a_form_d_is_private(self):
+        """C54, both readers of geothermal try 3 of chain 930: Zanskar's credit facility as its latest round; Sage "Not
+        stated" beside its Form D filings."""
+        self.assertIn("credit facility, a loan or a grant is a capital row, never the latest round", self.SRC)
+        self.assertIn("is Private unless the notes say it is listed or owned by another", self.SRC)
+
     def test_a_change_under_one_percent_is_little_changed(self):
         """C39, both readers of geothermal try 2 of chain 930: 9.0 MW (0.3%) written as a fall after years of rises."""
         self.assertIn("written as little changed, never as a ", self.SRC)
@@ -487,7 +493,9 @@ class CallBDeals(unittest.TestCase):
 
     def test_a_later_month_on_a_cited_page_sets_the_direction(self):
         """C35, reader b of wood pellets try 2 of chain 930: May 2026 up on the year, September 2026 on EIA's page down."""
-        self.assertIn("the title's direction is the one the later value shows", self.SRC)
+        # amended by both readers of geothermal try 3 of chain 930: a title of a month past the chart's end
+        self.assertIn("The title is of the chart's own values; when the later value runs the other way", self.SRC)
+        self.assertNotIn("the title's direction is the one the later value shows", self.SRC)
 
     def test_no_longer_change_across_a_counting_rule(self):
         """C31, reader b of RNG try 2 of chain 930: August 2021 against August 2026 across EPA's 2025 counting rule."""

@@ -2029,7 +2029,14 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         "\"Not stated\" when the notes do not say: never guess a status. latest_round, for a company that is not listed: its "
         "latest announced funding round exactly as the notes give it, in the form \"Series B, USD 60 million, March 2026, led "
         "by <investor>\" with only the parts the notes give, and latest_round_sources the sources that give it; empty for a "
-        "listed company and when the notes give no round. In a capital row, amount holds one figure and its scale and nothing else (2.7 billion, up to 1.9 billion); what "
+        "listed company and when the notes give no round. "
+        # chain 930 (C54, both readers of geothermal try 3 of chain 930: Zanskar's latest round written as its USD 40
+        # million credit facility of April 2026, while its Series C of USD 115 million in January 2026 was its latest
+        # equity; Sage Geosystems "Not stated" while its SEC Form D filings record its sales of shares)
+        "latest_round is a round of equity (a seed, a Series, a growth round, a convertible note sold to investors); a "
+        "credit facility, a loan or a grant is a capital row, never the latest round; a company that filed an SEC Form D "
+        "is Private unless the notes say it is listed or owned by another, and the Form D's total sold is a round only "
+        "with its date. In a capital row, amount holds one figure and its scale and nothing else (2.7 billion, up to 1.9 billion); what "
         "it is for goes in kind, and a row is one award or round to one recipient. A company a state owns (Orano, Urenco's state shareholders) is "
         "State-owned, never Public; a company listed outside the United States is Public with its exchange in ticker "
         "(\"LSE: GTC\"). The round's name is the source's own (\"Series B\", \"growth equity\", \"financing\"): never a remark "
@@ -2199,7 +2206,12 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         # chain 930 (C35, reader b of wood pellets try 2 of chain 930: "edged up over the year" from the table's May 2026,
         # while the cited EIA page gave September 2026's export price, 4.4% below September 2025's)
         "When a cited passage gives the same measure for a month later than the series' last value, the Fact gives that "
-        "month's value with its date beside the series' own, and the title's direction is the one the later value shows. "
+        "month's value with its date beside the series' own. "
+        # chain 930 (C35, amended: both readers of geothermal try 3 of chain 930 read a title about September 2026 above a
+        # chart that ends in December 2025 as a title its chart does not show)
+        "The title is of the chart's own values; when the later value runs the other way, the title ends with that "
+        "month's direction in words (\", before a fall in September 2026\"), so no title's direction is one the later "
+        "value contradicts. "
         # chain 930 (C47, both readers of EV try 4 of chain 930: "rose most in the latest year" for fast ports, while the
         # cited count to 15 December 2026 gave 13,422 ports added in 2026 against 17,206 in 2025)
         "When a cited page gives a running count for the current year (a stock or a total to a day), the Fact sets the "
