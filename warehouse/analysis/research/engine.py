@@ -462,6 +462,10 @@ TRAIL_OWN = re.compile(r"(?<![a-z0-9])(?:(?:solar|sunlight|daylight|daytime|even
 SIDE_FILL = {"the", "its", "their", "and", "or", "that", "those", "of", "s"}      # small words a later side may come with ("against its North hub")
 MAX_SIDES = 3
 SUBTITLE_MAX = 420
+# session 23050: words that ask for the difference between the sides, not for each side's figure (with CHANGE, below, for one year against another)
+DIFFERENCE = re.compile(r"(?<![a-z0-9])(?:how much (?:cheaper|dearer|costlier|pricier|higher|lower|more|less|longer|shorter|faster|slower|cleaner|dirtier)|"
+                        r"how many (?:more|fewer)|by how much|by how many|how far apart|what (?:is|was) the (?:difference|gap)|the difference between|"
+                        r"the gap between)(?![a-z0-9])")
 
 
 def _side_groups(mod):
@@ -799,6 +803,17 @@ def side_by_side(typed, mod, named, notes, in_dir, out_dir, checks, log):
     sub = "; ".join(c["subtitle"] for c in cards)
     if len(sub) > SUBTITLE_MAX:
         sub = f"{label}: " + "; ".join(f"{lab} {s}" for lab, s in zip(labels, said))
+    # chain 910 (session 23050): a question that asks for the difference itself ("how much cheaper", "by how much", a change from one year
+    # to another) is given it in the first sentence. Until then the first sentence gave each side's figure and only the paragraph their
+    # difference (the fifth thirty's ga01 and the sixth's hb02). The figure is sides_apart, the one the Python file prints
+    if DIFFERENCE.search(typed.lower()) or CHANGE.search(typed.lower()):
+        most, least = ("larger", "smaller") if len(cards) == 2 else ("largest", "smallest")
+        diff = f"the {most} less the {least}: {_said(apart, unit, dec)} ({labels[hi]} the {most})" if apart else "the sides are level"
+        short = f"{label}: " + "; ".join(f"{lab} {s}" for lab, s in zip(labels, said))
+        if sub == short or len(sub) + 4 + len(label) + len(diff) > SUBTITLE_MAX:      # the short sentence names the figure already
+            sub = short + ". " + diff[0].upper() + diff[1:]
+        else:
+            sub += f". {label}, {diff}" if apart else f". {label}: {diff}"
     if apart:
         first = (f"{label}: the largest, {labels[hi]} ({said[hi]}), less the smallest, {labels[lo]} ({said[lo]}), is {_said(apart, unit, dec)}"
                  + ("".join(f"; {lab} gives {s}" for i, (lab, s) in enumerate(zip(labels, said)) if i not in (hi, lo)) + "."))
