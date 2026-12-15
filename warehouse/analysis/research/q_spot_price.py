@@ -24,7 +24,7 @@ import re
 
 import pandas as pd
 
-from research_common import NoData, callout, do_file, fmt, read_table, table_line, pct_of
+from research_common import NoData, callout, do_file, fmt, month_span, read_table, table_line, pct_of
 
 NAME = "spot_price_day"
 TITLE = "THE SPOT PRICE, THE LATEST DAY HELD"
@@ -96,6 +96,12 @@ def period_of(question):
             return "day", pd.Timestamp(year=c, month=b, day=a).strftime("%Y-%m-%d")
         except ValueError:
             raise NoData("the question names a day that does not exist")
+    # chain 910 (session 23098, the eleventh thirty's mb06, "How did Henry Hub's average price over December 2024 to February 2025 compare
+    # with the same months a year earlier?", refused as two months not a year apart): a span of whole months as written
+    # (research_common.month_span) is read as one period, its mean against the same months a year before
+    span = month_span(question)
+    if span:
+        return "span", span
     months = sorted({(int(y), MONTHS.index(m) + 1) for m, y in re.findall(rf"\b({mon}) ((?:19|20)\d\d)\b", q)})
     bare = [m for m in re.findall(rf"\b({mon})\b", q) if m != "may"] + re.findall(r"\b(?:in|of|during) may\b(?! (?:19|20)\d\d)", q)
     if months:
@@ -131,7 +137,7 @@ def compute(in_dir=None, question=None):
         if not over:
             raise NoData(f"no calendar year of {WHICH[ent][0]} is over in the table")
         per = ("year", over[-1])
-    if per and per[0] in ("month", "year"):
+    if per and per[0] in ("month", "year", "span"):
         return compute_period(d, ent, per, in_dir, tbl)
     last = d["day"].iloc[-1]
     if per:      # a day named: it must be a trading day held
@@ -158,21 +164,31 @@ def compute(in_dir=None, question=None):
 
 def compute_period(d, ent, per, in_dir, tbl="eia_fuel_spot_prices"):
     kind, key = per
-    p = pd.Period(key, "M" if kind == "month" else "Y")
-    label = p.strftime("%B %Y") if kind == "month" else key
-    start, end = p.start_time.strftime("%Y-%m-%d"), p.end_time.strftime("%Y-%m-%d")
+    if kind == "span":      # session 23098: the months of a span, from the first day of its first month to the last day of its last
+        first, last, months, label = key
+        p0, p1 = pd.Period(first, "M"), pd.Period(last, "M")
+        start, end = p0.start_time.strftime("%Y-%m-%d"), p1.end_time.strftime("%Y-%m-%d")
+        b0, b1 = p0 - 12, p1 - 12
+        before_span = (b0.start_time.strftime("%Y-%m-%d"), b1.end_time.strftime("%Y-%m-%d"))
+        before = (f"{b0.strftime('%B')} to {b1.strftime('%B %Y')}" if b0.year == b1.year else f"{b0.strftime('%B %Y')} to {b1.strftime('%B %Y')}")
+        need = set(months)
+    else:
+        p = pd.Period(key, "M" if kind == "month" else "Y")
+        label = p.strftime("%B %Y") if kind == "month" else key
+        start, end = p.start_time.strftime("%Y-%m-%d"), p.end_time.strftime("%Y-%m-%d")
+        pb = p - 1 if kind == "year" else p - 12
+        before_span = (pb.start_time.strftime("%Y-%m-%d"), pb.end_time.strftime("%Y-%m-%d"))
+        before = str(pb) if kind == "year" else pb.strftime("%B %Y")
+        need = {f"{key}-{k:02d}" for k in range(1, 13)} if kind == "year" else {key}
     if d["day"].iloc[-1] <= end:
         raise NoData(f"{label} is not over in the table (its latest trading day held is {d['day'].iloc[-1]})")
     rows = []
-    for role, (a, b) in (("period", (start, end)), ("period_before", ((p - 1 if kind == "year" else p - 12).start_time.strftime("%Y-%m-%d"),
-                                                                       (p - 1 if kind == "year" else p - 12).end_time.strftime("%Y-%m-%d")))):
+    for role, (a, b) in (("period", (start, end)), ("period_before", before_span)):
         g = d[(d["day"] >= a) & (d["day"] <= b)]
         rows += [{"role": role, "day": r["day"], "usd": float(r["value"]), "table": tbl, "read": r["retrieved_at"]} for _, r in g.iterrows()]
     held = {r["day"][:7] for r in rows if r["role"] == "period"}
-    need = {f"{key}-{k:02d}" for k in range(1, 13)} if kind == "year" else {key}
     if not need <= held:
         raise NoData(f"the table holds no trading day of {WHICH[ent][0]} in {', '.join(sorted(need - held))}")
-    before = str(p - 1) if kind == "year" else (p - 12).strftime("%B %Y")
     return rows, {"tables": [table_line(tbl, in_dir)], "entity": ent, "label": label, "before": before,
                   "asks": f"What was the mean spot price of {WHICH[ent][0]} over {label}, how did it move, and against {before}?"}
 
