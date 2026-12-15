@@ -500,10 +500,12 @@ def sides_named(question, mod):
     the last side ("in 2025, on average") are every side's: they are put after each one-side question, unless they could be the last
     side's own (a period where the part before the comparison word already holds one, or any condition)."""
     groups = _side_groups(mod)
-    if not groups or getattr(mod, "SIDE_NUMBER", None) is None:
+    # session 23083 (the tenth thirty's lc08): an answer may set one year against another without entity sides of its own (the grid CO2
+    # answer compares grids in one card, so its grids are not sides); every answer with SIDES is read as before
+    if (not groups and not getattr(mod, "YEAR_SIDES", False)) or getattr(mod, "SIDE_NUMBER", None) is None:
         return None
-    named = _sides_from(question, groups)
-    if named is None:
+    named = _sides_from(question, groups) if groups else None
+    if named is None and groups:
         named = _sides_listed(question, groups)
     if named is None and getattr(mod, "YEAR_SIDES", False):
         # chain 910 (session 23024): one year set against another, for an answer that reads one year at a time. Tried only when the

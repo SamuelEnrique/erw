@@ -87,6 +87,26 @@ COVERS = {"emission", "carbon intensit"}
 TAKES_QUESTION = True
 ANY_YEAR = True
 ANY_MONTH = True      # session 23056: a month named with its year (_period)
+# session 23083 (the tenth thirty's lc08, "was ERCOT's grid cleaner or dirtier in 2025 than in 2023?", refused as naming more than one
+# year): one year set against another is asked once a year (engine.sides_named) for one grid. The grids are not sides: this answer sets
+# grids against each other in one card of its own
+YEAR_SIDES = True
+
+
+def SIDE_NUMBER(question, meta, n):      # noqa: N802
+    if meta.get("by_hour"):
+        raise NoData("one year set against another is read for a grid's average rate over the year, not by hour of the day")
+    if meta.get("cut"):
+        raise NoData("one year set against another is read for a grid's average rate, not for a count of hours above or below a rate")
+    grids = sorted(k[:-len("_kg_mwh")] for k in n if k.endswith("_kg_mwh"))
+    if len(grids) != 1:
+        raise NoData("one year set against another is read for one grid; the question names more than one")
+    g = grids[0]
+    if re.search(r"\bmarginal\b", (question or "").lower()) and f"{g}_kg_mwh_marginal" in n:
+        return (f"{g}_kg_mwh_marginal", f"EPA AVERT's marginal CO2 rate for {g.upper()}, {meta['words']}", "{} kg of CO2 per MWh", 1)
+    return (f"{g}_kg_mwh", f"Average CO2 rate of {g.upper()}'s grid, {meta['words']}", "{} kg of CO2 per MWh", 1)
+
+
 TABLES = [flat.CI_TABLE, rm.TABLE]
 CSV_NAME = "erw_2026_research_grid_co2_rate.csv"
 FLOOR = flat.FLOOR
