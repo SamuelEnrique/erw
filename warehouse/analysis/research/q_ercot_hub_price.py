@@ -16,7 +16,7 @@ import re
 
 import pandas as pd
 
-from research_common import HOUR_OF_DAY, NoData, callout, do_file, fmt, named_month, read_table, table_line
+from research_common import HOUR_OF_DAY, NoData, callout, do_file, fmt, named_month, read_table, summer_span, table_line
 
 NAME = "ercot_hub_price"
 TITLE = "AN ERCOT HUB'S DAY-AHEAD AND REAL-TIME PRICES"
@@ -108,6 +108,7 @@ def summer_asked(question):
 
 
 def compute(in_dir=None, question=None):
+    question = summer_span(question)      # session 23085: "June to August 2025" is the summer of 2025
     _not_read(question)
     summer = summer_asked(question)
     hub, named, month, year, lead = read_question(question)

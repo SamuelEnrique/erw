@@ -1,0 +1,9 @@
+278c278
+< thirty_j_c910.json lb05 ercot_hub_price -
+---
+> thirty_j_c910.json lb05 ercot_hub_price 2025|2024
+368c368
+< twenty_c840d.json f01 ercot_hub_price -
+---
+> twenty_c840d.json f01 ercot_hub_price 2025|2024
+questions read: 590
