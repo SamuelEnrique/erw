@@ -1,0 +1,57 @@
+====================================================================================================
+ne04 | On average over 2025, how much higher was Brent than WTI, in dollars per barrel?
+log: research: spot_price_day picked (its words: wti, spot) || research: side by side, Brent against WTI: spot_price_day is asked once a side || research: the Python file printed 13 numbers, all matched; Stata not run here (no Stata on this machine)
+id: spot_price_day | answers: Side by side, Brent against WTI: (Brent) What was the mean spot price of Brent crude over 2025, how did it move, and against 2024?; (WTI) What was the mean spot price of WTI crude at Cushing over 2025, how did it move, and against 2024?
+sentence: Mean spot price over the trading days of 2025: Brent USD 69.14 per barrel; WTI USD 65.39 per barrel. The larger less the smaller: USD 3.75 per barrel (Brent the larger)
+why: Mean spot price over the trading days of 2025: the largest, Brent (USD 69.14 per barrel), less the smallest, WTI (USD 65.39 per barrel), is USD 3.75 per barrel. Each side is its own answer, asked alone and computed over its own rows: the sides are not cut to the same hours or rows, and only this one figure is set against the others.
+
+Brent: Brent crude averaged USD 69.14 per barrel over the 253 trading days of 2025, down 14.1% from USD 80.45 in 2024; it fell from USD 76.14 on 2025-01-02 to USD 61.35 on 2025-12-31, its highest USD 83.48 on 2025-01-15 and its lowest USD 59.93 on 2025-12-16. EIA's daily spot price, series RBRTE, USD per barrel, as the warehouse holds it: the plain mean of the trading days of 2025, and of 2024 (253 trading days). Days without a published value are not in the table and are not filled.
+
+WTI: WTI crude at Cushing averaged USD 65.39 per barrel over the 248 trading days of 2025, down 14.6% from USD 76.58 in 2024; it fell from USD 73.79 on 2025-01-02 to USD 57.26 on 2025-12-31, its highest USD 80.73 on 2025-01-15 and its lowest USD 55.44 on 2025-12-16. EIA's daily spot price, series RWTC, USD per barrel, as the warehouse holds it: the plain mean of the trading days of 2025, and of 2024 (250 trading days). Days without a published value are not in the table and are not filled.
+numbers: {"brent_days": 253, "brent_mean_usd": 69.14264822134388, "brent_first_day": "2025-01-02", "brent_first_usd": 76.14, "brent_last_day": "2025-12-31", "brent_last_usd": 61.35, "brent_move_usd": -14.79, "brent_high_usd": 83.48, "brent_high_day": "2025-01-15", "brent_low_usd": 59.93, "brent_low_day": "2025-12-16", "brent_days_before": 253, "brent_mean_before_usd": 80.45177865612648, "brent_mean_change_pct": -14.05703, "wti_days": 248, "wti_mean_usd": 65.38810483870968, "wti_first_day": "2025-01-02", "wti_first_usd": 73.79, "wti_last_day": "2025-12-31", "wti_last_usd": 57.26, "wti_move_usd": -16.53, "wti_high_usd": 80.73, "wti_high_day": "2025-01-15", "wti_low_usd": 55.44, "wti_low_day": "2025-12-16", "wti_days_before": 250, "wti_mean_before_usd": 76.57952, "wti_mean_change_pct": -14.61411, "sides_apart": 3.754543}
+python all matched: True | 13 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "eia_fuel_spot_prices", "publisher": "EIA", "license": "public", "read": "2026-09-29"}
+seconds: 1.5
+====================================================================================================
+s2 | What was the average spot price of Brent against WTI in 2024?
+log: research: spot_price_day picked (its words: wti, spot) || research: side by side, Brent against WTI: spot_price_day is asked once a side || research: the Python file printed 13 numbers, all matched; Stata not run here (no Stata on this machine)
+id: spot_price_day | answers: Side by side, Brent against WTI: (Brent) What was the mean spot price of Brent crude over 2024, how did it move, and against 2023?; (WTI) What was the mean spot price of WTI crude at Cushing over 2024, how did it move, and against 2023?
+sentence: Mean spot price over the trading days of 2024: Brent USD 80.45 per barrel; WTI USD 76.58 per barrel
+why: Mean spot price over the trading days of 2024: the largest, Brent (USD 80.45 per barrel), less the smallest, WTI (USD 76.58 per barrel), is USD 3.87 per barrel. Each side is its own answer, asked alone and computed over its own rows: the sides are not cut to the same hours or rows, and only this one figure is set against the others.
+
+Brent: Brent crude averaged USD 80.45 per barrel over the 253 trading days of 2024, down 2.5% from USD 82.49 in 2023; it fell from USD 76.24 on 2024-01-02 to USD 74.58 on 2024-12-31, its highest USD 93.12 on 2024-04-12 and its lowest USD 70.31 on 2024-09-11. EIA's daily spot price, series RBRTE, USD per barrel, as the warehouse holds it: the plain mean of the trading days of 2024, and of 2023 (250 trading days). Days without a published value are not in the table and are not filled.
+
+WTI: WTI crude at Cushing averaged USD 76.58 per barrel over the 250 trading days of 2024, down 1.3% from USD 77.58 in 2023; it rose from USD 70.62 on 2024-01-02 to USD 72.44 on 2024-12-31, its highest USD 87.69 on 2024-04-05 and its lowest USD 66.73 on 2024-09-10. EIA's daily spot price, series RWTC, USD per barrel, as the warehouse holds it: the plain mean of the trading days of 2024, and of 2023 (247 trading days). Days without a published value are not in the table and are not filled.
+numbers: {"brent_days": 253, "brent_mean_usd": 80.45177865612648, "brent_first_day": "2024-01-02", "brent_first_usd": 76.24, "brent_last_day": "2024-12-31", "brent_last_usd": 74.58, "brent_move_usd": -1.66, "brent_high_usd": 93.12, "brent_high_day": "2024-04-12", "brent_low_usd": 70.31, "brent_low_day": "2024-09-11", "brent_days_before": 250, "brent_mean_before_usd": 82.49172, "brent_mean_change_pct": -2.472904, "wti_days": 250, "wti_mean_usd": 76.57952, "wti_first_day": "2024-01-02", "wti_first_usd": 70.62, "wti_last_day": "2024-12-31", "wti_last_usd": 72.44, "wti_move_usd": 1.82, "wti_high_usd": 87.69, "wti_high_day": "2024-04-05", "wti_low_usd": 66.73, "wti_low_day": "2024-09-10", "wti_days_before": 247, "wti_mean_before_usd": 77.57704453441295, "wti_mean_change_pct": -1.28585, "sides_apart": 3.872259}
+python all matched: True | 13 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "eia_fuel_spot_prices", "publisher": "EIA", "license": "public", "read": "2026-09-29"}
+seconds: 1.3
+====================================================================================================
+s3 | Which was dearer in March 2025, Brent or WTI?
+log: research: spot_price_day picked (its words: wti, spot) || research: side by side, Brent against WTI: spot_price_day is asked once a side || research: the Python file printed 13 numbers, all matched; Stata not run here (no Stata on this machine)
+id: spot_price_day | answers: Side by side, Brent against WTI: (Brent) What was the mean spot price of Brent crude over March 2025, how did it move, and against March 2024?; (WTI) What was the mean spot price of WTI crude at Cushing over March 2025, how did it move, and against March 2024?
+sentence: Mean spot price over the trading days of March 2025: Brent USD 72.73 per barrel; WTI USD 68.24 per barrel. The larger less the smaller: USD 4.49 per barrel (Brent the larger)
+why: Mean spot price over the trading days of March 2025: the largest, Brent (USD 72.73 per barrel), less the smallest, WTI (USD 68.24 per barrel), is USD 4.49 per barrel. Each side is its own answer, asked alone and computed over its own rows: the sides are not cut to the same hours or rows, and only this one figure is set against the others.
+
+Brent: Brent crude averaged USD 72.73 per barrel over the 21 trading days of March 2025, down 14.8% from USD 85.41 in March 2024; it rose from USD 72.85 on 2025-03-03 to USD 77.23 on 2025-03-31, its highest USD 77.23 on 2025-03-31 and its lowest USD 70.82 on 2025-03-13. EIA's daily spot price, series RBRTE, USD per barrel, as the warehouse holds it: the plain mean of the trading days of March 2025, and of March 2024 (20 trading days). Days without a published value are not in the table and are not filled.
+
+WTI: WTI crude at Cushing averaged USD 68.24 per barrel over the 21 trading days of March 2025, down 16.0% from USD 81.28 in March 2024; it rose from USD 68.63 on 2025-03-03 to USD 71.87 on 2025-03-31, its highest USD 71.87 on 2025-03-31 and its lowest USD 66.31 on 2025-03-10. EIA's daily spot price, series RWTC, USD per barrel, as the warehouse holds it: the plain mean of the trading days of March 2025, and of March 2024 (20 trading days). Days without a published value are not in the table and are not filled.
+numbers: {"brent_days": 21, "brent_mean_usd": 72.73285714285714, "brent_first_day": "2025-03-03", "brent_first_usd": 72.85, "brent_last_day": "2025-03-31", "brent_last_usd": 77.23, "brent_move_usd": 4.38, "brent_high_usd": 77.23, "brent_high_day": "2025-03-31", "brent_low_usd": 70.82, "brent_low_day": "2025-03-13", "brent_days_before": 20, "brent_mean_before_usd": 85.4085, "brent_mean_change_pct": -14.841196, "wti_days": 21, "wti_mean_usd": 68.23904761904762, "wti_first_day": "2025-03-03", "wti_first_usd": 68.63, "wti_last_day": "2025-03-31", "wti_last_usd": 71.87, "wti_move_usd": 3.24, "wti_high_usd": 71.87, "wti_high_day": "2025-03-31", "wti_low_usd": 66.31, "wti_low_day": "2025-03-10", "wti_days_before": 20, "wti_mean_before_usd": 81.27799999999999, "wti_mean_change_pct": -16.042413, "sides_apart": 4.49381}
+python all matched: True | 13 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "eia_fuel_spot_prices", "publisher": "EIA", "license": "public", "read": "2026-09-29"}
+seconds: 1.3
+====================================================================================================
+s4 | What was the spot price of WTI crude on the latest trading day held, against a year before?
+log: research: spot_price_day picked (its words: wti, spot) || research: the Python file printed 4 numbers, all matched; Stata not run here (no Stata on this machine)
+id: spot_price_day | answers: What was the spot price of WTI crude at Cushing on the latest trading day held, against a year before?
+sentence: WTI crude at Cushing was USD 84.21 per barrel on 2026-12-08, up 42.6% from USD 59.04 on 2025-12-08; its mean over the 21 trading days of the last 30 days held was USD 86.64
+why: EIA's daily spot price, series RWTC, USD per barrel, as the warehouse holds it. The day a year before is the latest trading day held on or before the same date a year earlier. Days without a published value are not in the table and are not filled.
+numbers: {"latest_day": "2026-12-08", "latest_usd": 84.21, "days_30": 21, "mean_30_usd": 86.64285714285714, "year_before_day": "2025-12-08", "year_before_usd": 59.04, "change_usd": 25.17, "change_pct": 42.632114}
+python all matched: True | 4 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "eia_fuel_spot_prices", "publisher": "EIA", "license": "public", "read": "2026-12-10"}
+seconds: 0.6
+====================================================================================================
+s5 | How did Brent compare with Henry Hub gas in 2025?
+log: research: spot_price_day picked (its words: wti, spot) || research: spot_price_day not answered (the question names more than one spot price; this answer reads one)
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question names more than one spot price; this answer reads one.
+seconds: 0.0

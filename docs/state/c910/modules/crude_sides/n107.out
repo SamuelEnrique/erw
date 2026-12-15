@@ -1,0 +1,42 @@
+sss..s.ssssss........................................................... [ 18%]
+.....................................................................F.. [ 37%]
+........................................................................ [ 56%]
+........................................................................ [ 75%]
+.........................ssssssss................s...................... [ 94%]
+sssssssssss.........                                                     [100%]
+================================== FAILURES ===================================
+______________ Split.test_only_the_checked_answers_declare_sides ______________
+
+self = <test_session23014_research_sides.Split testMethod=test_only_the_checked_answers_declare_sides>
+
+    def test_only_the_checked_answers_declare_sides(self):
+        declared = sorted(m for m in engine.MODULES if getattr(engine.load(m), "SIDES", None))
+>       self.assertEqual(declared, ["q_battery_capacity", "q_battery_fleet_years", "q_battery_year_revenue", "q_capacity_by_technology", "q_curtailment_days", "q_curtailment_year", "q_ercot_hub_price", "q_hub_price_year", "q_queue_mw", "q_retail_power",
+                                    "q_spp_hub_year"])      # sessions 23019 and 23020 added three; session 23055 the days answer, session 23063 the battery's year (each checked in its own test)
+E       AssertionError: Lists differ: ['q_b[184 chars]_queue_mw', 'q_retail_power', 'q_spot_price', 'q_spp_hub_year'] != ['q_b[184 chars]_queue_mw', 'q_retail_power', 'q_spp_hub_year']
+E       
+E       First differing element 10:
+E       'q_spot_price'
+E       'q_spp_hub_year'
+E       
+E       First list contains 1 additional elements.
+E       First extra element 11:
+E       'q_spp_hub_year'
+E       
+E         ['q_battery_capacity',
+E          'q_battery_fleet_years',
+E          'q_battery_year_revenue',
+E          'q_capacity_by_technology',
+E          'q_curtailment_days',
+E          'q_curtailment_year',
+E          'q_ercot_hub_price',
+E          'q_hub_price_year',
+E          'q_queue_mw',
+E          'q_retail_power',
+E       -  'q_spot_price',
+E          'q_spp_hub_year']
+
+tests\test_session23014_research_sides.py:132: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_session23014_research_sides.py::Split::test_only_the_checked_answers_declare_sides
+1 failed, 349 passed, 30 skipped in 95.72s (0:01:35)
