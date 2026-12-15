@@ -143,6 +143,7 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 - 06:53 Part E: the 10-Qs of IDACORP, Avista, Puget Sound Energy, Otter Tail (and ALLETE's list, none filed), 13 requests: Avista paused the processing of large data-center applications in September 2026 for at least 12 months (one MOU named, 125 MW from 2029 to 500 MW by 2032, negotiations paused in June); the others name no list of requests. Recorded under NorthWestern's section.
 - 06:54 Part E: Tucson Electric Power's 10-Qs (one ~300 MW data-center agreement: 2025, approved December 2025, operational as early as 2027) and El Paso Electric's list (no filing from July 2026), 6 requests. No list of requests in either.
 - 06:56 Row AF15's paragraph added to the waits note's after-freeze draft (`runs/c900/large_load_waits_c900_proposed.md`, after the held-documents paragraph; no internal path in it): the tests that read the note pass on the draft (test 147 and the twelve naming large_load_waits, without 705: 237 passed, 21 skipped; tried in erw-c900c, main's note restored). Window 910 wrote row C910-42 (`6c5e3b025`, three held questions) and its notes to `d54baaab7`: landing I is cut from H's head in erw-c900c (`task/c900-land-13`).
+- 07:00 **Landing I prepared:** `task/c900-land-13` in erw-c900c (saved `wip/c900-land13` at `ccacf7f1d`), cut from H's `bcfc1aaa3`: C910-42 merged (`6c5e3b025`, its three commits on C910-41's `a372e5492`; 30 files, 1,001 lines), window 910's three changed documents copied from `d54baaab7` (each equal to its `e0eac298d` copy here first; none of the six held files) and the landing file's delta applied cleanly (49 rows, last C910-42, each once, no marker). Research tests with 15804, 78 and 103: 720 passed, 7 skipped. Waits for H to land: then mark C910-41, merge main and these notes, checks, snapshot, push.
 
 ## To finish (15 December, 06:47 UTC, if this window stops)
 
@@ -153,6 +154,9 @@ each 0 differences on the 29 live pages; AVERT's two tables archived. Left, in t
    row C910-41 and Part E's notes. Watch it with `bash runs/c900/watch_land.sh bcfc1aaa362d51ae0c7ec7564dcbf8b0d99e92df task/c900-land-12`;
    at the merge's Vercel success, `take c900-after-land12` and `compare c900-before-land12 c900-after-land12`, then mark C910-41
    landed (`runs/c900/mark_rows.py`) on the next landing branch.
+   Then **landing I**, `task/c900-land-13` in `erw-c900c` (saved `wip/c900-land13`): C910-42 and window 910's notes to `d54baaab7`, tests
+   passed (720). Mark C910-41 on it, merge origin/main and these notes, `scv_freeze.py check`, `freeze.py status`, the em dash count,
+   before snapshot `c900-before-land13`, push, watch, after snapshot, compare, then mark C910-42.
 2. **The data machine's daily run**, started by hand at 03:28 (`Start-ScheduledTask -TaskName 'ERW data machine daily'`; log
    `runs/data_machine_daily.out`, step rows in Supabase `erw_health`, workflow `local:SU-4QC3QR3`). At 06:10 it was at EIA-930's region
    rebuild; the forecast step took about 3 hours on 13 December. It works in the main checkout: do not pull or change that checkout
