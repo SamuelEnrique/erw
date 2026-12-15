@@ -201,9 +201,11 @@ NICHES = [
      "names": ["public ev fast charging in the us", "public ev fast charging", "ev fast charging", "electric vehicle fast charging", "ev charging networks"],
      "question": "How many public fast-charging ports does the US have each year, and how many electric vehicles do they serve?",
      "own": [own("afdc_station_counts_annual", r"afdc_st:US", r"ev_ports_dc_fast", "US DC fast ports", "public DC fast charging ports in the US near each year's end (DOE AFDC)"),
-             own("afdc_station_counts_annual", r"afdc_st:US", r"ev_locations", "US charging locations", "public EV charging locations in the US near each year's end"),
              own("afdc_vehicle_registrations_annual", r"afdc_reg:US", r"registrations_ev", "US EV registrations", "battery electric vehicles registered in the US (DOE AFDC)")],
-     "near": [own("afdc_station_counts_annual", r"afdc_st:US", r"ev_ports_level2", "US Level 2 ports", "public Level 2 ports")]},
+     # chain 930 (both readers of EV try 2 of chain 930: trend 2 counted every public charging location, mostly Level 2,
+     # which the report's own scope leaves out; AFDC's table gives no count of fast charging locations): near, not drawn
+     "near": [own("afdc_station_counts_annual", r"afdc_st:US", r"ev_ports_level2", "US Level 2 ports", "public Level 2 ports"),
+              own("afdc_station_counts_annual", r"afdc_st:US", r"ev_locations", "US charging locations", "public EV charging locations in the US, Level 2 among them")]},
     {"key": "wood_pellets", "name": "US wood pellet production for export",
      "names": ["us wood pellet production for export", "wood pellets", "wood pellet exports", "us wood pellets"],
      "question": "How much wood pellet capacity operates in the US, and what do pellets sell for at home and abroad?",

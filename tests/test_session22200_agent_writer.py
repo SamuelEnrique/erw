@@ -247,6 +247,12 @@ class FitPicks(unittest.TestCase):
         self.assertEqual([d["table"] for d in got["drawable"]], ["eia_capacity_factors_annual"])
         self.assertIn("level since", [u for u in got["unfit"] if u.get("table") == "eia_capacity_factors_monthly"][0]["why"])
 
+    def test_ev_draws_no_count_of_every_charging_location(self):
+        """C13, EV try 2 of chain 930 (both readers): trend 2 counted every public location, mostly Level 2."""
+        entry = FIT.match("Public EV fast charging in the US")
+        self.assertNotIn("ev_locations", [r["variable"] for r in entry["own"]])
+        self.assertIn("ev_locations", [r["variable"] for r in entry["near"]])
+
 
 class PolicyPick(unittest.TestCase):
     """C9, LNG try 1 of chain 930 (both readers): titles cut mid-word; applications and notices listed, decisions left out."""
@@ -326,6 +332,26 @@ class WhatAnOrderDecides(unittest.TestCase):
         r = Stand()
         EV.register(r, store, dt.date(2026, 12, 15), pages={url: self.ORDER})
         self.assertIn("(2) To vacate 165 Bcf/yr", r.sources[url]["cited"][0])
+
+
+
+class CallBDeals(unittest.TestCase):
+    """C14 and C15, EV try 2 of chain 930 (both readers, 5 and 5): no deal of the year in Capital; IONNA, a joint venture,
+    written "Subsidiary"; lenders a release names written "not named". C16: three titles "rose every year"."""
+
+    SRC = open(os.path.join(ROOT, "warehouse", "thesis", "run.py"), encoding="utf-8").read()
+
+    def test_the_year_s_offers_and_mergers_are_capital_rows(self):
+        self.assertIn("An offer to buy a company that works in the niche or to take it private, and a merger of two such companies", self.SRC)
+        self.assertIn("The capital rows of that span come before older ones.", self.SRC)
+        self.assertIn('never \\"not named\\" when a passage names them', self.SRC)
+
+    def test_a_joint_venture_is_private_with_its_owners(self):
+        self.assertIn("a joint venture that several companies own \"\n        \"together is Private, never Subsidiary", self.SRC)
+
+    def test_titles_do_not_repeat_and_a_yearly_series_hears_of_this_year(self):
+        self.assertIn("No two titles say the same thing in the same words", self.SRC)
+        self.assertIn("A yearly series whose last value is for a year before this one says", self.SRC)
 
 
 if __name__ == "__main__":

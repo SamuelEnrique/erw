@@ -1935,6 +1935,13 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         "or round that one named recipient received: never a program, an appropriation, a funding opportunity or a group "
         "of applicants; investors names who pays (for a federal award, the agency); and each award of a set is its own "
         "row. A company's latest round and its capital row say the same thing (the same date, amount and lead investors). "
+        # chain 930 (both readers of EV try 2 of chain 930, 5 and 5: four loans of 2024 and 2025 and no deal of the year in
+        # Capital, while LS Power's offer to take EVgo private and Revel's combination with Voltera stood elsewhere or not at
+        # all; "other lenders not named" for a loan whose release names BMO, RBC, ING and Investec)
+        f"An offer to buy a company that works in the niche or to take it private, and a merger of two such companies, made from "
+        f"{day_words(since.isoformat())} on, is a capital row too: kind says which, as its source states it, and amount is the "
+        "price or the value the source gives. The capital rows of that span come before older ones. A loan's lenders are "
+        "named as its cited passage names them, never \"not named\" when a passage names them. "
         + ("Every loan, guarantee, award, round or project financing among the lines of \"The year's events\" that heads the "
            "notes, to one named recipient in scope, is a capital row with that line's date, amount and sources; and a company "
            "such a line names as acting in the niche has a row among the companies. " if block else "") + ONE_STATE +
@@ -1952,7 +1959,10 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         # session 14500: the company's status and its latest round, only as the notes state them
         "status is Public when the notes say the company is listed on an exchange (then ticker is its ticker, else empty), "
         "Private when the notes say it is privately held or give it a venture round and no listing, or when a listing it filed "
-        "or launched was postponed or withdrawn (say so in value, with the month), Subsidiary when the notes "
+        # chain 930 (both readers of EV try 2: IONNA, a joint venture of eight automakers, written "Subsidiary")
+        "or launched was postponed or withdrawn (say so in value, with the month); a joint venture that several companies own "
+        "together is Private, never Subsidiary, and value names its owners as the notes give them; "
+        "Subsidiary when the notes "
         "say another company owns it (name the owner in value), State-owned, Government or Nonprofit as the notes say, and "
         "\"Not stated\" when the notes do not say: never guess a status. latest_round, for a company that is not listed: its "
         "latest announced funding round exactly as the notes give it, in the form \"Series B, USD 60 million, March 2026, led "
@@ -2103,6 +2113,12 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         "(datacenters over a series of generation projects, new reactors over a count of the operating fleet): name what "
         "is counted. For a trend with no series, title is empty. A yearly value is the value for that year (\"in 2025\"), "
         "never for its first day. "
+        # chain 930 (both readers of EV try 2 of chain 930: three titles saying "rose every year" over yearly series that
+        # end in 2025, while the year's own news was fewer new fast ports and fewer EVs sold)
+        "No two titles say the same thing in the same words: each says how its own series moved (by how much in words, "
+        "faster or slower than before, from when). A yearly series whose last value is for a year before this one says, in "
+        "its Fact's second sentence, what a cited passage gives of this year's change in the same subject, with its date, "
+        "when one does. "
         "A passage's count \"since\" a year or \"so far\" is as of the passage's own date: write it with that date, or "
         "leave it out; never as today's. Say what kind of thing a series counts (power plants, reactors, utilities' "
         "purchases), so that no reader takes a neighbouring measure for the niche's own. "
