@@ -106,6 +106,11 @@ CONDITION = re.compile(r"\b(excluding|exclusive of|except|other than|apart from|
                        r"financial security|security deposit|site control)\b")
 
 
+# chain 910 (session 23076): "spend" (or "spent", "spending") followed within three words by a queue or a unit of time is time spent
+SPEND_TIME = re.compile(r" (?:spend|spends|spent|spending)(?= (?:[a-z0-9]+ ){0,3}?(?:in (?:the |an? |its |their )?(?:interconnection )?queues?|"
+                        r"waiting|months?|years?|weeks?|days?) )")
+
+
 def pick(question):
     """(module or None, why): the module whose every MATCH group the question holds; the most groups wins. Chain 825
     (the laptop's rows FV7 and FV8): a held grid's place, PJM's and the subjects not held are read first, before any
@@ -163,7 +168,10 @@ def pick(question):
                    - set(best.PLACES))
     if named:
         return None, ("place", [best.ASKS, ", ".join(named)])
-    asked = sorted({m for m in ep.MEASURES if f" {m}" in w} - set(best.COVERS))
+    # chain 910 (session 23076, the ninth thirty's ka01): "how many months did they spend in the queue" spends time, not money; "how
+    # much did they spend" with no time named is still money
+    wm = w if (" how much " in w and " how much time " not in w) else SPEND_TIME.sub(" ", w)
+    asked = sorted({m for m in ep.MEASURES if f" {m}" in wm} - set(best.COVERS))
     if asked:
         return None, ("measure", [best.ASKS, ", ".join(asked)])
     # chain 840 (the sixty questions, i02, i08, s09): a written answer covers its own span ("this year", "the latest

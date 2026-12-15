@@ -1,0 +1,7 @@
+# session 23076: ka01 and neighbours ("spend" as time)
+For battery projects that came online in ERCOT in 2024, how many months did they spend in the queue, at the median?
+How many years did solar projects in CAISO spend waiting in the interconnection queue before operating in 2023?
+How much time did wind projects in the Southwest Power Pool spend in the queue, at the median?
+How much did developers spend on interconnection in ERCOT?
+How long did battery projects in ERCOT take to connect in 2024?
+What did US businesses spend on data center construction last year?
