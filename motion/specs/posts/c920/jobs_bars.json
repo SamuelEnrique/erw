@@ -1,0 +1,75 @@
+{
+ "id": "jobs_bars",
+ "kind": "bars",
+ "title": "Coal, gas and oil employed 1.04 million Americans in 2025; solar and wind power, 490,000",
+ "titleLines": 3,
+ "source": "Source: DOE, US Energy and Employment Report 2026 (jobs in 2025), via ERW (doe_useer_employment). Coal, gas and oil: their fuels and their power plants; solar and wind: power generation. A count of jobs, not of power made; 48% of solar's jobs are in construction.",
+ "rows": [
+  {
+   "label": "Coal",
+   "value": 125.384,
+   "display": "125",
+   "tone": "ink",
+   "tick": true,
+   "name": "coal, mines and power plants"
+  },
+  {
+   "label": "Wind",
+   "value": 130.287,
+   "display": "130",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "wind power"
+  },
+  {
+   "label": "Solar",
+   "value": 359.373,
+   "display": "359",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "solar power"
+  },
+  {
+   "label": "Gas",
+   "value": 369.593,
+   "display": "370",
+   "tone": "ink",
+   "tick": true,
+   "name": "natural gas, wells to power plants"
+  },
+  {
+   "label": "Oil",
+   "value": 544.855,
+   "display": "545",
+   "tone": "ink",
+   "tick": true,
+   "name": "oil, wells to refineries"
+  }
+ ],
+ "yMax": 600,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  }
+ ],
+ "ticker": {
+  "prefix": "",
+  "decimals": 0,
+  "suffix": "",
+  "series": 0,
+  "words": "thousand jobs in 2025,"
+ },
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 4
+  }
+ },
+ "facts": {
+  "question": "q114"
+ },
+ "frames": 300
+}

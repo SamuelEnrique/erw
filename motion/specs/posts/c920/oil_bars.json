@@ -1,0 +1,60 @@
+{
+ "id": "oil_bars",
+ "kind": "bars",
+ "title": "Counting crude oil alone, the US produced 1.7 times as much as Saudi Arabia in the first half of 2026",
+ "titleLines": 3,
+ "source": "Source: EIA, International Energy Statistics, via ERW (eia_world_oil_monthly). Oil and other liquids: crude oil and condensate, natural gas plant liquids, biofuels and refinery gain. Million barrels a day, the mean of each year's months; 2026 is January to June, the latest month held.",
+ "rows": [
+  {
+   "label": "Saudi Arabia",
+   "value": 8.1483,
+   "display": "8.1",
+   "tone": "ink",
+   "tick": true,
+   "name": "Saudi Arabia"
+  },
+  {
+   "label": "Russia",
+   "value": 9.8508,
+   "display": "9.9",
+   "tone": "ink",
+   "tick": true,
+   "name": "Russia"
+  },
+  {
+   "label": "United States",
+   "value": 13.7116,
+   "display": "13.7",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "United States"
+  }
+ ],
+ "yMax": 16,
+ "lead": 1,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  }
+ ],
+ "ticker": {
+  "prefix": "",
+  "decimals": 1,
+  "suffix": "",
+  "series": 0,
+  "words": "million barrels a day of crude oil,\nJanuary to June 2026,"
+ },
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 4
+  }
+ },
+ "facts": {
+  "question": "q117"
+ },
+ "frames": 300
+}

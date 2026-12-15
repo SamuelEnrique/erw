@@ -1,0 +1,174 @@
+{
+ "id": "oil_run",
+ "kind": "run",
+ "title": "In 2005 the US produced less oil than Saudi Arabia or Russia; in 2025, more than twice as much as either",
+ "titleLines": 3,
+ "source": "Source: EIA, International Energy Statistics, via ERW (eia_world_oil_monthly). Oil and other liquids: crude oil and condensate, natural gas plant liquids, biofuels and refinery gain. Million barrels a day, the mean of each year's months; 2026 is January to June, the latest month held.",
+ "x": [
+  "2005",
+  "2006",
+  "2007",
+  "2008",
+  "2009",
+  "2010",
+  "2011",
+  "2012",
+  "2013",
+  "2014",
+  "2015",
+  "2016",
+  "2017",
+  "2018",
+  "2019",
+  "2020",
+  "2021",
+  "2022",
+  "2023",
+  "2024",
+  "2025"
+ ],
+ "xTicks": [
+  {
+   "i": 0,
+   "label": "2005"
+  },
+  {
+   "i": 5,
+   "label": "2010"
+  },
+  {
+   "i": 10,
+   "label": "2015"
+  },
+  {
+   "i": 15,
+   "label": "2020"
+  },
+  {
+   "i": 20,
+   "label": "2025"
+  }
+ ],
+ "runYMin": 0,
+ "yMax": 26,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 10,
+   "label": "10"
+  },
+  {
+   "v": 20,
+   "label": "20 million barrels a day"
+  }
+ ],
+ "series": [
+  {
+   "name": "United States",
+   "tone": "cardinal",
+   "values": [
+    8.3291,
+    8.3135,
+    8.4653,
+    8.5616,
+    9.1351,
+    9.6982,
+    10.1463,
+    11.1419,
+    12.3919,
+    14.1519,
+    15.154,
+    14.8492,
+    15.671,
+    17.9034,
+    19.4675,
+    18.6142,
+    19.0302,
+    20.4117,
+    22.0053,
+    22.8761,
+    23.7253
+   ],
+   "nameI": 11
+  },
+  {
+   "name": "Saudi Arabia",
+   "tone": "ink",
+   "values": [
+    10.9332,
+    10.7756,
+    10.3032,
+    11.4276,
+    10.3129,
+    9.7482,
+    11.0167,
+    11.4913,
+    11.269,
+    11.3346,
+    11.7607,
+    12.1693,
+    12.1086,
+    12.4157,
+    11.7599,
+    11.1174,
+    10.9561,
+    12.3467,
+    11.4186,
+    10.8715,
+    11.212
+   ],
+   "nameI": 13
+  },
+  {
+   "name": "Russia",
+   "tone": "mark",
+   "values": [
+    9.6464,
+    9.7331,
+    10.0377,
+    9.8742,
+    10.0466,
+    10.288,
+    10.4079,
+    10.5961,
+    10.7651,
+    10.8533,
+    11.0339,
+    11.2452,
+    11.2301,
+    11.3832,
+    11.4742,
+    10.5004,
+    10.7746,
+    10.9797,
+    10.9095,
+    10.534,
+    10.5342
+   ],
+   "nameI": 16
+  }
+ ],
+ "ticker": {
+  "prefix": "",
+  "decimals": 1,
+  "suffix": "",
+  "series": 0,
+  "words": "million barrels a day of oil and other\nliquids, United States, in"
+ },
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 4
+  }
+ },
+ "facts": {
+  "question": "q117",
+  "us_first_above_both": 2013
+ },
+ "frames": 300
+}
