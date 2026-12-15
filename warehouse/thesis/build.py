@@ -175,6 +175,16 @@ def established(url):
     return bool(host) and (host.endswith(".gov") or any(host == h or host.endswith("." + h) for h in ESTABLISHED))
 
 
+def title_cut(title, n):
+    """Chain 930 (LNG try 2 of chain 930: "... ships first cargo - U.S. Energy Information Administrat" in the writer's
+    source list, copied into the report's references): a title longer than n characters is cut at a word, with " ...";
+    a shorter one is whole."""
+    title = str(title or "")
+    if len(title) <= n:
+        return title
+    return title[:n].rsplit(" ", 1)[0].rstrip(" ,;:-") + " ..."
+
+
 def blocked_host(url):
     """The blocked host an address belongs to (a licensed database or a report mill, with any subdomain), or "".
     The search tool is told the list, and a cited address on it is dropped here as well, so that no source of a
@@ -402,7 +412,7 @@ class Researcher:
         out = []
         for s in self.sources.values():
             cited = " | ".join(c[:SPAN_CHARS] for c in s["cited"][:MAX_SPANS])  # session 30 (B5): capped
-            out.append(f"{s['id']} | {s['title'][:120]} | {s['url']}" + (f" | cited: {cited}" if cited else ""))
+            out.append(f"{s['id']} | {title_cut(s['title'], 120)} | {s['url']}" + (f" | cited: {cited}" if cited else ""))
         return "\n".join(out)
 
     def erw_list(self):
@@ -1368,7 +1378,7 @@ def write_sources(book, r):
     book.bar(ws, "Every source, its retrieval date and the cells it supports")
     rows = []
     for s in r.sources.values():
-        rows.append([s["id"], s["title"][:150], s["url"], s["retrieved"], s["page_age"],
+        rows.append([s["id"], title_cut(s["title"], 150), s["url"], s["retrieved"], s["page_age"],
                      "; ".join(dict.fromkeys(book.cells.get(s["id"], []))) or "searched, not cited in a cell"])
     for e in r.erw:
         rows.append([e["id"], f"ERW {e['tool']} {e['args'].get('table', '')}".strip(),

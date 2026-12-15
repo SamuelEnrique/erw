@@ -581,8 +581,9 @@ def measure_key(e):
     return ("id", e.get("id"))
 
 
-def one_chart_a_measure(picks, by_id, log=None):
-    """{trend: pick} without a pick whose series measures what a lower trend's pick measures, each refusal logged."""
+def one_chart_a_measure(picks, by_id, log=None, per_table=2):
+    """{trend: pick} without a pick whose series measures what a lower trend's pick measures, each refusal logged.
+    per_table (chain 930): the charts one table may give, two unless the niche's fit rule says more."""
     out, seen, tables = {}, {}, {}
     for n in sorted(picks):
         e = by_id.get(picks[n]["id"]) or {"id": picks[n]["id"]}
@@ -597,20 +598,20 @@ def one_chart_a_measure(picks, by_id, log=None):
         # chain 845 (both readers of storage try 5: "Texas is named and not measured"; the table's national total and
         # California had taken its two charts, and ERCOT's own series was refused as the third): a place's series takes
         # the chart of the national total of the same variable, which is the sum the places make
-        if t and tables.get(t, 0) >= 2 and not str(e.get("entity", "")).startswith("us:"):
+        if t and tables.get(t, 0) >= per_table and not str(e.get("entity", "")).startswith("us:"):
             tot = next((m for m in out if (by_id.get(out[m]["id"]) or {}).get("table") == t
                         and str((by_id.get(out[m]["id"]) or {}).get("entity", "")).startswith("us:")
                         and (by_id.get(out[m]["id"]) or {}).get("variable") == e.get("variable")), None)
             if tot is not None:
                 if log:
                     log(f"  trend {tot}: {out[tot]['id']} is the national total of what trend {n}'s series ({picks[n]['id']}) measures in one place, "
-                        f"and the table {t} has two charts; the place is drawn and the total is not")
+                        f"and the table {t} has {per_table} charts; the place is drawn and the total is not")
                 seen = {k_: v for k_, v in seen.items() if v[0] != tot}
                 del out[tot]
                 tables[t] -= 1
-        if t and tables.get(t, 0) >= 2:
+        if t and tables.get(t, 0) >= per_table:
             if log:
-                log(f"  trend {n}: {picks[n]['id']} would be the third chart from the table {t}; the trend is not drawn")
+                log(f"  trend {n}: {picks[n]['id']} would be chart {per_table + 1} from the table {t}; the trend is not drawn")
             continue
         if t:
             tables[t] = tables.get(t, 0) + 1

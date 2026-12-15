@@ -1781,9 +1781,12 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
     own_rule = (f"The series marked \"the niche's own series\" measure this niche's own question ({fit['question']}):{order_words}Write the trends on "
                 "them, one trend a series and each on a different measure (the words after \"the niche's own series:\"; two series of one "
                 "measure are one measure, and the second is not drawn), before any other series; a trend is written on an unmarked "
-                "series only when every marked one has a trend. At most two trends are drawn from one table (the name in brackets after "
-                "each series): a third trend on the same table is not drawn, so choose the marked series of the other tables before a "
-                "third of one table. " if own_first else "")
+                "series only when every marked one has a trend. "
+                + ("At most two trends are drawn from one table (the name in brackets after each series): a third trend on the same "
+                   "table is not drawn, so choose the marked series of the other tables before a third of one table. "
+                   if fit.get("per_table", 2) == 2 else
+                   f"At most {fit['per_table']} trends are drawn from one table (the name in brackets after each series). ")   # chain 930 (C21)
+                if own_first else "")
     today = dt.date.today()
     since = today - dt.timedelta(days=365)
     # chain 845 (the eighteen verdicts of 10 December: the events of the year a principal opens the report for were
@@ -2030,7 +2033,8 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         if e is not None and picks[n]["id"] not in mine_ids and not sr.shares_subject(m1["trends"][n - 1]["title"], e):
             log(f"  trend {n}: {picks[n]['id']} does not name the trend's subject ({m1['trends'][n - 1]['title']!r}); the trend is not drawn")
             del picks[n]
-    picks = sr.one_chart_a_measure(picks, by_id, log)      # session 12410 (T10): one chart a measure
+    picks = sr.one_chart_a_measure(picks, by_id, log) if fit.get("per_table", 2) == 2 else \
+        sr.one_chart_a_measure(picks, by_id, log, per_table=fit["per_table"])      # session 12410 (T10): one chart a measure; chain 930 (C21): a niche's own cap
     count = series_count or sr.Count(None)
     series, pulls = {}, []
     for n, p in sorted(picks.items()):

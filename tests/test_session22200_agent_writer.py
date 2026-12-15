@@ -258,6 +258,21 @@ class FitPicks(unittest.TestCase):
         entry = FIT.match("US wood pellet production for export")
         self.assertEqual([r["variable"] for r in entry["own"]], ["export_price", "facilities", "domestic_price"])
 
+    def test_uranium_draws_three_charts_from_its_one_table(self):
+        """C21, uranium try 1 of chain 930 (the agent writer): enrichment never drawn, two charts a table."""
+        self.assertEqual(FIT.match("Uranium and enrichment for US reactors").get("per_table"), 3)
+        fits = [{"id": f"u{i}", "table": "eia_uranium_marketing_annual", "measure": m} for i, m in enumerate(["a", "b", "c", "d"])]
+        self.assertEqual([f["id"] for f in FIT._count(fits, 3)], ["u0", "u1", "u2"])
+        self.assertEqual([f["id"] for f in FIT._count(fits)], ["u0", "u1"])
+
+    def test_the_assembly_keeps_a_niche_s_cap(self):
+        sr = FIT.sr
+        by_id = {f"u{i}": {"id": f"u{i}", "source": "ERW", "table": "eia_uranium_marketing_annual", "entity": "eia_uranium:us", "variable": v}
+                 for i, v in enumerate(["purchased_foreign_origin", "price_purchased_total", "enrichment_foreign_origin"])}
+        picks = {n + 1: {"id": f"u{n}"} for n in range(3)}
+        self.assertEqual(sorted(sr.one_chart_a_measure(picks, by_id, None, per_table=3)), [1, 2, 3])
+        self.assertEqual(sorted(sr.one_chart_a_measure(picks, by_id, None)), [1, 2])
+
 
 class PolicyPick(unittest.TestCase):
     """C9, LNG try 1 of chain 930 (both readers): titles cut mid-word; applications and notices listed, decisions left out."""
@@ -382,6 +397,18 @@ class PageTitles(unittest.TestCase):
                          "Golden Pass LNG began commissioning.")
         self.assertTrue(EV.page_title("555 Eleventh Street, N.W., Suite 1000 Washington, D.C. 20004-1304", "", "Delfin's pipeline ruptured "
                                       "about 650 feet north of the shoreline during testing, causing a fire and a release of gas.").endswith(" ..."))
+
+    def test_a_long_title_is_cut_at_a_word(self):
+        """C22, LNG try 2 of chain 930: "... U.S. Energy Information Administrat" in the writer's source list."""
+        import importlib.util as iu
+        spec = iu.spec_from_file_location("c930_build", os.path.join(ROOT, "warehouse", "thesis", "build.py"))
+        src = open(spec.origin, encoding="utf-8").read()
+        self.assertIn("{title_cut(s['title'], 120)}", src)
+        ns = {}
+        exec(src[src.index("def title_cut("):src.index("def blocked_host(")], ns)
+        t = "The 9th U.S. liquefied natural gas export terminal, Golden Pass, ships first cargo - U.S. Energy Information Administration (EIA)"
+        self.assertEqual(ns["title_cut"](t, 120), "The 9th U.S. liquefied natural gas export terminal, Golden Pass, ships first cargo - U.S. Energy Information ...")
+        self.assertEqual(ns["title_cut"]("Short", 120), "Short")
 
     def test_a_title_of_its_own_is_kept(self):
         self.assertEqual(EV.page_title("CATURUS ANNOUNCES FINAL INVESTMENT DECISION", "", "x"), "CATURUS ANNOUNCES FINAL INVESTMENT DECISION")

@@ -216,7 +216,10 @@ NICHES = [
              own("eia_wood_pellets_monthly", r"eia_wood_pellets:capacity:US-TOTAL", r"facilities", "pellet plants", "US wood pellet plants operating (EIA)"),
              own("eia_wood_pellets_monthly", r"eia_wood_pellets:sales:US-TOTAL", r"domestic_price", "pellet domestic price", "the price of wood pellets sold in the US (EIA)")],
      "near": []},
-    {"key": "uranium_fuel", "name": "Uranium and enrichment for US reactors",
+    # chain 930 (uranium try 1 of chain 930, the agent writer: enrichment, half the niche, never drawn: its two series sit
+    # in the one table that holds the uranium series, and at most two charts came from one table): every series of this
+    # niche's own is in EIA's one Uranium Marketing Annual table, so three charts may come from it
+    {"key": "uranium_fuel", "name": "Uranium and enrichment for US reactors", "per_table": 3,
      "names": ["uranium and enrichment for us reactors", "uranium supply", "nuclear fuel supply", "uranium enrichment", "haleu"],
      "question": "Where does the uranium and enrichment US reactors buy come from, and at what price?",
      "own": [own("eia_uranium_marketing_annual", r"eia_uranium:us", r"purchased_foreign_origin", "uranium of foreign origin bought", "uranium of foreign origin bought by US reactor owners and operators (EIA)"),
@@ -315,12 +318,12 @@ def offered(cat):
     return [e for e in cat if not HELD.search(f"{e['id']} {e.get('title', '')}")]
 
 
-def _count(fits):
-    """The fits a run can draw: one a measure, at most PER_TABLE from one table, in the order given."""
+def _count(fits, per_table=PER_TABLE):
+    """The fits a run can draw: one a measure, at most per_table from one table, in the order given."""
     out, measures, tables = [], set(), {}
     for f in fits:
         t = f.get("table") or f["id"]
-        if f["measure"] in measures or tables.get(t, 0) >= PER_TABLE:
+        if f["measure"] in measures or tables.get(t, 0) >= per_table:
             continue
         measures.add(f["measure"])
         tables[t] = tables.get(t, 0) + 1
@@ -379,7 +382,8 @@ def check(niche, cat, today=None, table_dir=None):
                     fits.append({"id": e["id"], "title": e.get("title", ""), "measure": sr.measure_key(e), "what": "shares the words " + ", ".join(sorted(hit)),
                                  "table": e.get("table"), "span": e.get("span", ""), "n": e.get("n", 0)})
         how, question = "words", ""
-    drawable = _count(fits)
+    per_table = (entry or {}).get("per_table", PER_TABLE)      # chain 930 (C21)
+    drawable = _count(fits, per_table)
     if len(near) < 3:      # then the catalog's nearest by the niche's words, not already named, from a US publisher's table
         named = {x["id"] for x in fits + near} | {u.get("id") for u in unfit}
         want = sr._words(niche) - sr.PLACE_WORDS
@@ -402,7 +406,7 @@ def check(niche, cat, today=None, table_dir=None):
             refusal = (f"Thesis Builder does not write \"{name}\": it is not among the niches whose own question is written down, and "
                        f"{len(drawable)} current series of the warehouse share two of its words. Held nearest: {held}.")
     return {"niche": niche, "key": entry["key"] if entry else None, "name": entry["name"] if entry else niche, "how": how, "question": question,
-            "fits": fits, "drawable": drawable, "unfit": unfit, "near": near, "ok": ok, "refusal": refusal}
+            "fits": fits, "drawable": drawable, "unfit": unfit, "near": near, "ok": ok, "refusal": refusal, "per_table": per_table}
 
 
 def own_ids(niche):
