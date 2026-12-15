@@ -150,13 +150,15 @@ class TheHighestPriceAtAnErcotHub(General):
         card = self.ask_here("What was the highest day-ahead price at ERCOT's North hub in June 2025?")
         self.assertTrue(card["subtitle"].startswith("In June 2025, the highest day-ahead price at ERCOT's North hub was USD 500.00 per MWh"), card["subtitle"])
 
-    def test_the_means_are_as_before_and_the_lowest_is_not_taken(self):
+    def test_the_means_are_as_before_and_the_lowest_is_taken_since_23087(self):
         card = self.ask_here("What was the mean day-ahead and real-time price at ERCOT's North hub over June 2025, and the gap between them?")
         self.assertTrue(card["subtitle"].startswith("Over June 2025, the day-ahead price at ERCOT's North hub averaged USD"), card["subtitle"])
+        # chain 910 (session 23087, the tenth thirty's la05): the lowest price and its time are read now, as the highest are; this test pinned
+        # them as not taken until then (tests/test_session23087_research_hub_lowest_price.py holds the card)
         for q in ("What was the lowest real-time price at ERCOT's North hub in June 2025?",
                   "On which day of June 2025 was the real-time price at ERCOT's North hub lowest?"):
             m, _ = engine.pick(q)
-            self.assertTrue(m is None or m.NAME != "ercot_hub_price", q)
+            self.assertEqual(getattr(m, "NAME", None), "ercot_hub_price", q)
 
     def test_a_day_asked_without_the_highest_is_refused_by_name(self):
         import q_ercot_hub_price as hubp

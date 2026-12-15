@@ -1,0 +1,30 @@
+ok   map: US change: said 6.1, figure 6.1
+ok   map: DC change: said 16.4, figure 16.4
+ok   map: CT change: said -9.2, figure -9.2
+ok   map: OH change: said 12.7, figure 12.7
+ok   map: HI change: said 15.6, figure 15.6
+ok   map: NH change: said 14.1, figure 14.1
+ok   map: states that fell: said 1, figure 1
+ok   map: states held (50 less CO and NM): said 48, figure 48
+ok   map lines: cents 2026 (Jan to Sep): said 18.19, figure 18.19
+ok   map lines: cents 2025 (Jan to Sep): said 17.14, figure 17.14
+ok   easter: Easter's rank in 2025: said 1, figure 1
+ok   easter: Christmas's rank in 2025: said 23, figure 23
+ok   easter: years Easter Sunday was the quietest: said 5, figure 5
+ok   gasoline: mean 2022: said 4.0003, figure 4.0003
+ok   gasoline: mean 2023: said 3.5442, figure 3.5442
+ok   gasoline: mean 2024: said 3.3276, figure 3.3276
+ok   gasoline: mean 2025: said 3.1127, figure 3.1127
+ok   gasoline: mean 2026: said 3.8544, figure 3.8544
+ok   gasoline: weeks a year (2025 and 2026): said 49, figure 49
+ok   gasoline: cents more: said 74, figure 74
+ok   coal: MW switched on: said 47033.2, figure 47033.2
+ok   coal: MW closed: said 2233.8, figure 2233.8
+ok   coal: coal MW closed: said 0.0, figure 0.0
+ok   texas: solar 2025 from rows: said 51385739, figure 51385739
+ok   texas: coal 2025 from rows: said 52513570, figure 52513570
+ok   texas: solar 2026 from rows: said 64844654, figure 64844654
+ok   texas: coal 2026 from rows: said 50219722, figure 50219722
+ok   batteries: best hour 2026: said 11928.0, figure 11928.0
+ok   batteries: best hour 2025: said 8664.0, figure 8664.0
+ok   batteries: 2025 smaller by: said 27, figure 27

@@ -1,0 +1,9 @@
+Would a 300 MW data center have emitted fewer tons of CO2 in CAISO or in ERCOT in 2025 at the average rate, and what would its power have cost in each?
+What did a 200 MW data center pay for day-ahead energy in ERCOT in 2025?
+How many tons of CO2 did a 200 MW data center carry in CAISO in 2025?
+How many MW of data center load are planned in Texas, and what will it cost?
+Would a flat 300 MW data center have emitted fewer tons of CO2 in CAISO or in ERCOT in 2025 at the average rate, and what would its power have cost in each?
+For a 200 MW data center running around the clock, which was cheaper for day-ahead energy in 2025, ERCOT or CAISO, and which carried less CO2?
+What would a 50 MW data center that operates 16 hours per day have paid for day-ahead energy in CAISO in 2025?
+How long does a 300 MW data center wait for a grid connection in Texas?
+How much would a 300 MW data center that ran only from 9 a.m. to 5 p.m. have paid in ERCOT in 2025?

@@ -63,8 +63,15 @@ NOT_HELD_RE = [
      "ERW holds wind and solar output by balancing authority, not by project"),
     (re.compile(r"\bcosts? (?:of |to |for )?(?:connect\w*|interconnect\w*)|\b(?:interconnection|grid connection|connection|network upgrade)s? (?:costs?|fees?|charges?)\b"),
      "no table of interconnection or network-upgrade costs is held"),
-    (re.compile(r"\bdefault rates?\b|\bloan loss\w*|\bcost of (?:debt|capital)\b|\bdebt service\b"),
-     "no loan, default or cost-of-capital series is held (Treasury yields are)"),
+    # session 23089 (the tenth thirty's lb06, "What interest rate do banks charge on construction loans for solar farms?", given no answer
+    # where a refusal by name was expected): a rate a lender charges is refused here too, and the reason names the Treasury yields held.
+    # Checked against the coverage file and the source list on 15 December 2026: neither names a loan, a lending rate, SOFR, a cost of debt
+    (re.compile(r"\bdefault rates?\b|\bloan loss\w*|\bcost of (?:debt|capital)\b|\bdebt service\b|"
+                r"\b(?:interest )?rates?\b[a-z0-9 ,%-]{0,40}\bloans?\b|\bloans?\b[a-z0-9 ,%-]{0,30}\b(?:interest )?rates?\b|"
+                r"\b(?:lending|borrowing|mortgage|prime) rates?\b|\bborrowing costs?\b|\bdebt (?:costs?|pricing)\b|\b(?:loan|credit) spreads?\b|"
+                r"\bsofr\b|\blibor\b"),
+     "no loan, default or cost-of-capital series is held, and no rate a lender charges on a loan; held: the market yields on US Treasury "
+     "securities at 2, 10 and 30 years (the Federal Reserve Board's H.15), each business day"),
     (re.compile(r"\b24 ?7 carbon|\bcarbon[- ]free (?:supply|energy|power|electricity) (?:costs?|prices?)\b|\b(?:cost|price) of (?:a )?(?:24 ?7 |round-the-clock )?carbon[- ]free\b"),
      "no price of a round-the-clock or carbon-free supply contract is held"),
     (re.compile(r"\braised the most\b|\b(?:funding|venture|financing) rounds?\b|\bdata cent(?:er|re)s?(?: projects?)?(?: (?:were|was|are|is|have been))? announced\b|"

@@ -1,0 +1,12 @@
+Q: How wide was the gap between the average day-ahead prices at ERCOT's Houston and West hubs in 2025?
+   ercot_hub_price | Mean day-ahead price over 2025: Houston USD 34.47 per MWh; West USD 33.74 per MWh. The larger less the smaller: USD 0.73 per MWh (Houston the larger)
+Q: What was the difference between the average real-time prices at ERCOT's North and South hubs in 2024?
+   ercot_hub_price | The real-time price at ERCOT's North hub averaged USD 25.89 per MWh over 2024; the day-ahead price averaged USD 27.06, so day-ahead ran USD 1.17 above real-time; The real-time price at ERCOT's South hub averaged USD 27.07 per MWh over 2024; the day-ahead price averaged USD 28.10, so day-ahead ran USD 1.02 above real-time. Mean real-time price over 2024, the larger less the smaller: USD 1.18 per MWh (South the larger)
+Q: What was the gap between day-ahead and real-time prices at ERCOT's North hub in 2025?
+   ercot_hub_price | Over 2025, the day-ahead price at ERCOT's North hub averaged USD 32.94 per MWh and the real-time price USD 32.02, so day-ahead ran USD 0.93 above real-time
+Q: What was the difference between CAISO and ERCOT battery capacity at the end of 2025?
+   battery_fleet_years | Battery storage operating in CAISO's balancing area was 15,777 MW at the end of 2025; in October 2026, the latest month held, it was 17,266 MW; Battery storage operating in ERCOT's balancing area was 13,909 MW at the end of 2025; in October 2026, the latest month held, it was 19,605 MW. Battery storage operating at the end of 2025, the larger less the smaller: 1,868 MW (CAISO the larger)
+Q: What was the spread between the average day-ahead prices at ERCOT's North hub and its West hub in 2025?
+   ercot_hub_price | The day-ahead price at ERCOT's North hub averaged USD 32.94 per MWh over 2025; the real-time price averaged USD 32.02, so day-ahead ran USD 0.93 above real-time; The day-ahead price at ERCOT's West hub averaged USD 33.74 per MWh over 2025; the real-time price averaged USD 32.88, so day-ahead ran USD 0.86 above real-time
+Q: How wide was the gap between the average day-ahead prices at ERCOT's Houston hub in 2025?
+   ercot_hub_price | Over 2025, the day-ahead price at ERCOT's Houston hub averaged USD 34.47 per MWh and the real-time price USD 33.05, so day-ahead ran USD 1.42 above real-time

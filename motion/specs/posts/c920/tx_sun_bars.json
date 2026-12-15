@@ -1,0 +1,159 @@
+{
+ "id": "tx_sun_bars",
+ "kind": "bars",
+ "title": "Texas's power from the sun, as a share of its power from coal",
+ "titleLines": 2,
+ "source": "Source: EIA, net generation by state (monthly), via ERW (state_generation_mix_monthly). Texas, the whole state, January to September of each year. Solar first beat coal in a single month in March 2025.",
+ "rows": [
+  {
+   "label": "2015",
+   "value": 0.308,
+   "display": "0%",
+   "tone": "mark",
+   "tick": true,
+   "name": "January to September 2015"
+  },
+  {
+   "label": "2016",
+   "value": 0.597,
+   "display": "1%",
+   "tone": "mark",
+   "tick": false,
+   "name": "January to September 2016"
+  },
+  {
+   "label": "2017",
+   "value": 1.661,
+   "display": "2%",
+   "tone": "mark",
+   "tick": true,
+   "name": "January to September 2017"
+  },
+  {
+   "label": "2018",
+   "value": 3.062,
+   "display": "3%",
+   "tone": "mark",
+   "tick": false,
+   "name": "January to September 2018"
+  },
+  {
+   "label": "2019",
+   "value": 4.769,
+   "display": "5%",
+   "tone": "mark",
+   "tick": true,
+   "name": "January to September 2019"
+  },
+  {
+   "label": "2020",
+   "value": 11.461,
+   "display": "11%",
+   "tone": "mark",
+   "tick": false,
+   "name": "January to September 2020"
+  },
+  {
+   "label": "2021",
+   "value": 16.282,
+   "display": "16%",
+   "tone": "mark",
+   "tick": true,
+   "name": "January to September 2021"
+  },
+  {
+   "label": "2022",
+   "value": 27.361,
+   "display": "27%",
+   "tone": "mark",
+   "tick": false,
+   "name": "January to September 2022"
+  },
+  {
+   "label": "2023",
+   "value": 40.37,
+   "display": "40%",
+   "tone": "mark",
+   "tick": true,
+   "name": "January to September 2023"
+  },
+  {
+   "label": "2024",
+   "value": 63.185,
+   "display": "63%",
+   "tone": "mark",
+   "tick": false,
+   "name": "January to September 2024"
+  },
+  {
+   "label": "2025",
+   "value": 97.852,
+   "display": "98%",
+   "tone": "mark",
+   "tick": true,
+   "name": "January to September 2025"
+  },
+  {
+   "label": "2026",
+   "value": 129.122,
+   "display": "129%",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "January to September 2026"
+  }
+ ],
+ "lead": 1,
+ "yMax": 140.0,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 50,
+   "label": "50%"
+  },
+  {
+   "v": 100,
+   "label": "100%"
+  }
+ ],
+ "ref": {
+  "v": 100,
+  "label": "as much as coal"
+ },
+ "ticker": {
+  "prefix": "",
+  "decimals": 0,
+  "suffix": "%",
+  "series": 0,
+  "words": "of coal's power came from the sun,"
+ },
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 3,
+   "tickerIn": true
+  }
+ },
+ "facts": {
+  "question": "q16",
+  "ratio": [
+   0.30834144142070874,
+   0.5969529306680851,
+   1.6607527917135423,
+   3.06191394348598,
+   4.768641418227386,
+   11.460906063128853,
+   16.282082897951394,
+   27.36068412563814,
+   40.37010050737854,
+   63.18506266152476,
+   97.8523050546809,
+   129.12189011341448
+  ]
+ },
+ "frames": 300
+}

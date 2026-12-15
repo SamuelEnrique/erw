@@ -172,6 +172,10 @@ Short bullets, newest first. Times UTC. Model spend: USD 0 (no model API called)
 
 ## Questions (yes or no; the default holds after 24 hours)
 
+**Samuel's answers, 15 December 02:15 PST (written by chain 900, session 21037):** questions 1, 2, 3, 5 and 6: yes, now,
+not after 24 hours; question 4: no change. Rows C906-1 to C906-5 had already landed in their order, each after the
+gate passed on Linux (C906-1 merged 02:53 UTC as `d4daecf48`; C906-2 to C906-5 merged 04:38 UTC as `d4a2956fb`).
+
 1. May the private path land before the freeze ends on 20 December, if the gate passes on Linux? Default: yes (it
    changes nothing a visitor sees; the laptop's question 1, unchanged).
 2. May the large-load run land with it, as row C906-2, under the same terms? Default: yes (the same internal note,

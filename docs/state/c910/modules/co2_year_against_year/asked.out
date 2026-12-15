@@ -1,0 +1,12 @@
+Q: Was ERCOT's grid cleaner or dirtier in 2025 than in 2023, by average kilograms of CO2 per MWh?
+   grid_co2_rate | On average in 2025, a MWh carried 314.6 kg of CO2 on ERCOT, over the 8,664 hours it holds (98.9% of the period's 8,760); On average in 2023, a MWh carried 336.7 kg of CO2 on ERCOT, over the 8,640 hours it holds (98.6% of the period's 8,760)
+Q: What was CAISO's average CO2 intensity in 2024, against 2022?
+   grid_co2_rate | On average in 2024, a MWh carried 198.8 kg of CO2 on CAISO, over the 8,640 hours it holds (98.4% of the period's 8,784). CAISO's CO2 rate carries a caution, given below; On average in 2022, a MWh carried 205.5 kg of CO2 on CAISO, over the 8,688 hours it holds (99.2% of the period's 8,760). CAISO's CO2 rate carries a caution, given below
+Q: How much did ERCOT's grid CO2 rate change from 2023 to 2025?
+   grid_co2_rate | On average in 2023, a MWh carried 336.7 kg of CO2 on ERCOT, over the 8,640 hours it holds (98.6% of the period's 8,760); On average in 2025, a MWh carried 314.6 kg of CO2 on ERCOT, over the 8,664 hours it holds (98.9% of the period's 8,760). Average CO2 rate of ERCOT's grid, in the year, the larger less the smaller: 22.03 kg of CO2 per MWh (2023 the larger)
+Q: What was the average CO2 intensity of ERCOT's grid in 2024, in kilograms per MWh?
+   grid_co2_rate | On average in 2024, a MWh carried 321.3 kg of CO2 on ERCOT, over the 8,760 hours it holds (99.7% of the period's 8,784)
+Q: Would a flat 100 MW load have emitted more CO2 in ERCOT or in CAISO in 2025, at the grid's average rate?
+   flat_load_dollars_tons | A flat 100 MW load in 2025: CAISO 161,455 t of CO2; ERCOT 268,504 t of CO2, over the same 8,518 hours every grid compared holds (97.2% of the period's 8,760). CAISO's CO2 rate carries a caution, given below
+Q: Which grid was cleaner in 2025, ERCOT or CAISO, by average CO2 per MWh?
+   grid_co2_rate | On average in 2025, a MWh carried 189.5 kg of CO2 on CAISO and 315.2 kg of CO2 on ERCOT, 125.7 kg apart, over the same 8,518 hours every grid compared holds (97.2% of the period's 8,760). CAISO's CO2 rate carries a caution, given below

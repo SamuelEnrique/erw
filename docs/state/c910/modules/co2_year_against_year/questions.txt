@@ -1,0 +1,7 @@
+# session 23083: lc08 and neighbours (one year against another for the grid CO2 answer)
+Was ERCOT's grid cleaner or dirtier in 2025 than in 2023, by average kilograms of CO2 per MWh?
+What was CAISO's average CO2 intensity in 2024, against 2022?
+How much did ERCOT's grid CO2 rate change from 2023 to 2025?
+What was the average CO2 intensity of ERCOT's grid in 2024, in kilograms per MWh?
+Would a flat 100 MW load have emitted more CO2 in ERCOT or in CAISO in 2025, at the grid's average rate?
+Which grid was cleaner in 2025, ERCOT or CAISO, by average CO2 per MWh?
