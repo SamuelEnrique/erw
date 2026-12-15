@@ -923,7 +923,7 @@ def execute(r, run_id, niche, stage, geography, log, searches=8, landscape_from=
         keys.append("policy")
         extra += (" For the policy sheet, pick from these candidate policy actions (the ERW table policy_actions) only those "
                   "that bear on the niche, by event_id.\n\nCandidate policy actions:\n" +
-                  "\n".join(f"{x['event_id']} | {x['agency']} {x['action_type']} {x['event_date']} | {x['title'][:200]} | significance {x['significance']}" for x in pol.to_dict("records")))
+                  "\n".join(f"{x['event_id']} | {x['agency']} {x['action_type']} {x['event_date']} | {cut_words(x['title'], 200)} | significance {x['significance']}" for x in pol.to_dict("records")))
     if landscape_only:
         rest = {}          # the landscape's run: capital, incumbents, risks and policy are not researched
     elif landscape_from:
@@ -2142,7 +2142,12 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         # listed 22, seven of them notices of one docket, each with a line of judgment words)
         chosen = ask_json(r, "classify: policy actions", "You pick, from a list of policy actions, those that bear directly on a niche, by event_id. "
                           "Pick at most ten, the ones that bear on it most directly, and never two notices of the same docket or project "
-                          "(keep the newest). why_it_matters is at most sixteen words that say what the action does and to whom (the plant, the company or the rule it names), taken from its title, and never the title's own words in the same order: "
+                          "(keep the newest). "
+                          # chain 930 (both readers of LNG try 1 of chain 930: the Policy section listed applications and notices
+                          # of comment, left out the decisions, and its why lines restated the titles)
+                          "An order, a final rule, an authorization or a court's decision is picked before an application, a notice "
+                          "of intent or a request for comments on the same subject; a notice is picked only when nothing decided bears on it. "
+                          "why_it_matters is at most sixteen words that say what the action does and to whom (the plant, the company or the rule it names), taken from its title, and never the title's own words in the same order: "
                           "a plain statement, with no word of judgment (signals, demonstrates, momentum, validates, major). Leave fact empty. "
                           "An action bears directly only when it names the niche's own subject: its technology, its product or the rule "
                           "that governs it. An action about a neighbouring technology, another fuel, a single project elsewhere or the "
@@ -2151,7 +2156,7 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
                           "An action that keeps things as they are (a licence renewed, ownership transferred in a merger, a plant's "
                           "continued operation) is not picked unless the niche itself names renewals, ownership or that plant's restart. " + NEUTRAL,
                           f"Niche: {niche}\n\nCandidate policy actions (the ERW table policy_actions):\n" + "\n".join(
-                              f"{x['event_id']} | {x['agency']} {x['action_type']} {x['event_date']} | {x['title'][:200]}" for x in pol.to_dict("records")),
+                              f"{x['event_id']} | {x['agency']} {x['action_type']} {x['event_date']} | {cut_words(x['title'], 200)}" for x in pol.to_dict("records")),
                           SCHEMA_POLICY, max_tokens=2000)      # session 14500: on the run's model (the small one picked reactor permits for a datacenter niche)
     report = market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts, w, chosen, pol, log)
     key = secrets.token_urlsafe(32)
@@ -2510,6 +2515,16 @@ def unsized_dispute(risk):
     if not _DISPUTE.search(text) or re.search(r"(?:USD|US\$|\$|EUR|GBP)\s?\d", risk.get("how") or ""):
         return False
     return bool(re.search(r"\b(?:size|amount|how much|scale|value) of\b|\bhow (?:much|large)\b|\bdamages\b", risk.get("not_known") or "", re.I))
+
+
+def cut_words(text, n):
+    """Chain 930 (both readers of LNG try 1 of chain 930: Policy titles "Notice of Public Scopi", "Non-Free Trade Agre"):
+    text up to n characters, cut at the last whole word with an ellipsis when longer."""
+    text = str(text or "")
+    if len(text) <= n:
+        return text
+    cut = text[:n].rsplit(" ", 1)[0].rstrip(" ,;:")
+    return cut + " ..."
 
 
 def procedural_question(q):

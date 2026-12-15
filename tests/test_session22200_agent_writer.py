@@ -229,3 +229,20 @@ class FitPicks(unittest.TestCase):
         self.assertNotIn("iso_queue_snapshot_summary", tables)
         self.assertEqual([r["measure"] for r in entry["own"]],
                          ["US requests withdrawn", "US requests withdrawn", "US MW entering", "US projects reaching operation"])
+
+
+class PolicyPick(unittest.TestCase):
+    """C9, LNG try 1 of chain 930 (both readers): titles cut mid-word; applications and notices listed, decisions left out."""
+
+    def test_a_title_is_cut_at_a_word(self):
+        title = ("Venture Global CP2 LNG, LLC, Venture Global CP Express, LLC; Notice of Scoping Period Requesting Comments on "
+                 "Environmental Issues for the Proposed CP2 LNG Expansion Project, and Notice of Public Scoping Sessions")
+        got = R.cut_words(title, 200)
+        self.assertTrue(got.endswith("and Notice of Public ..."), got)
+        self.assertLessEqual(len(got), 204)
+        self.assertEqual(R.cut_words("A short title", 200), "A short title")
+
+    def test_the_pick_puts_decisions_before_notices(self):
+        with open(os.path.join(ROOT, "warehouse", "thesis", "run.py"), encoding="utf-8") as f:
+            text = f.read()
+        self.assertIn("is picked before an application, a notice", text)
