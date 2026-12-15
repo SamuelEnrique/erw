@@ -238,6 +238,12 @@ def is_load(words, before, after):
         return False, "a threshold, not load"
     if re.search(r"\btotal\b[^.]{0,40}\+[^.]{0,60}$", before, re.I):  # "Total (pipeline + contracted) data center demand of"
         return False, "a total of two stages (the filing's)"
+    if re.search(r"\bTotal\b(?! of)[\w :&]{0,25}[:~+]?\s*$", before):  # a slide's "Total Demand 24.8 GW", "OH Total +1,550 MW"
+        return False, "a total (the filing's own, of what it lists)"
+    if re.search(r"(?:\bsince\b[^().]{0,30}\(\s*~?|\bvs\.?\s*~?|\bversus\s+~?|\bcompared (?:with|to)\s+~?|"
+                 r"\b(?:increased|grew|rose|up|decreased|fell|down) from\s+(?:approximately |about |~)?)$", before, re.I) and \
+            not re.match(r"\s*(?:vs\.?|versus)\s", after):  # "(11,130 MW vs. 6,115 MW)": the first is the newer
+        return False, "an earlier value the filing compares with"  # "has increased over 30% since February 2025 (2.9 GW)"
     if CHANGE_BEFORE.search(before) or (re.search(r"\b(?:up|down)\s+(?:approximately|about|over|more than|nearly|~)?\s*$", before)
                                         and re.match(r"\s*(?:\(\s*(?:MW|GW)s?\s*\)\s*)?(?:since|from|over|compared|versus|vs\b|year)", after)):
         return False, "a change from an earlier figure"
@@ -359,6 +365,9 @@ def rows_of(rec, ops, ul, par):
                 continue  # "In 2025, we ..." dates an event, not a service
             if re.search(r"\bas of\s*$", after[max(0, dm.start() - 8):dm.start()], re.I):
                 continue
+            if re.search(r"\b(?:approved|established|filed|announced|signed|executed|entered|adopted|issued|enacted|ordered|"
+                         r"received|submitted|launched|completed)\b[^.,;]{0,30}$", after[:dm.start()], re.I):
+                continue  # "approved by the PUCT in 2026" dates an event, not a service
             date_words, year = dm.group(0), dm.group(3)
             break
         if not date_words:

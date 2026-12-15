@@ -38,13 +38,16 @@ document's sha256 is kept; its text stays on the data machine.
 
 1. **Sentences.** A document's text is cut into sentences; table cells stay on their row's line. A sentence is kept if
    it has a figure in MW or GW and names data-center or large load (data center, hyperscale, large load, load request,
-   electric or energy service agreement, load pipeline, LC&I), or if one of the two sentences before it in the same
+   electric or energy service agreement, load pipeline, LC&I, HPC, crypto-mining, contracted demand, load additions,
+   new or incremental load, load growth, large customers), or if one of the two sentences before it in the same
    paragraph names it.
 2. **Load, not something else.** A figure is a row only if the words beside it say it is load: a request, a pipeline,
    demand, a campus, customers. It is not a row when those words say generation, solar, wind, storage, a plant,
    transmission capacity, a peak or a threshold ("loads of 75 MW or greater", "demanding over 20 MW", "demand of 25
    MW or higher"), when it is a change from an earlier figure ("an increase of 1 GW", "up 4 GW since July 2025"), or
-   when it is the filing's own total of two stages ("Total (pipeline + contracted) data center demand of 24.8 GW").
+   when it is the filing's own total of two stages ("Total (pipeline + contracted) data center demand of 24.8 GW", a
+   slide's "Total Demand 27 GW"), or when it is an earlier value the filing compares with ("increased over 30% since
+   February 2025 (2.9 GW)", "11,130 MW vs. 6,115 MW", "up from 6+ GW").
    A figure with no word of its own that follows a taken figure in the same sentence ("with a pathway to expand to
    500 MW by 2032") is taken with it. Every figure not taken is
    listed with the reason (`not_taken.csv`).
@@ -70,7 +73,7 @@ document's sha256 is kept; its text stays on the data machine.
    that column is used and the row says so.
 5. **The date stated for service.** The first phrase after the figure, inside its part, that names a year ("beginning
    in late 2027", "by 2030", "through 2032", a deck's "2031F"), in its words; a phrase that dates an event ("In 2025,
-   we ...") or a report ("as of") is not taken.
+   we ...", "approved by the PUCT in 2026") or a report ("as of") is not taken.
 6. **Utility, state, grid.** The operating company named nearest the figure (in the sentence, else the sentences
    before), else the parent. The state is one the sentence names; else the named company's one state in EIA-861; else
    the parent's, when it has one; else blank. The grid is an ISO or RTO the sentence names; else the named company's

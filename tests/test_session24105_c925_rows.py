@@ -123,6 +123,25 @@ class TestRows(unittest.TestCase):
         r, sk = rows("firstenergy", "Total (pipeline + contracted) data center demand of 24.8 GW, ~30% increase since 1Q26")
         self.assertEqual((r, sk.get("24.8 GW")), ({}, "a total of two stages (the filing's)"))
 
+    def test_totals_earlier_values_and_event_dates(self):
+        # FirstEnergy's decks and AEP's release (chain 900's reads), session 24114
+        r, sk = rows("firstenergy", "Potential Additions (Not in Pipeline) Load Studies (1) 101 GW OH PA MD WV NJ Total Demand 24.8 GW +30% vs. "
+                     "1Q26 Contracted Demand 6.4 GW +50% vs. 1Q26")
+        self.assertEqual((r["101"]["status"], sk.get("24.8 GW"), r["6.4"]["status"]), ("in study", "a total (the filing's own, of what it lists)", "under agreement"))
+        r, sk = rows("firstenergy", "FE's long-term Contracted demand of 3.8 GWs has increased over 30% since February 2025 (2.9 GW)")
+        self.assertEqual((r["3.8"]["status"], sk.get("2.9 GW")), ("under agreement", "an earlier value the filing compares with"))
+        r, sk = rows("firstenergy", "Long-term pipeline demand (beyond 2029F) increased by 80%+ since February 2025 (11,130 MW vs. 6,115 MW)")
+        self.assertEqual((r["11,130"]["status"], sk.get("6,115 MW")), ("asked", "an earlier value the filing compares with"))
+        r, _ = rows("aep", "AEP Texas has executed Letters of Agreement for approximately 45 gigawatts of incremental load by 2030, including "
+                    "approximately 40 gigawatts of prospective load seeking consideration under ERCOT's Batch Zero process, a one-time "
+                    "transitional interconnection process established by ERCOT and approved by the PUCT in 2026.")
+        self.assertEqual((r["45"]["status"], r["45"]["x_service_date_words"], r["45"]["x_state"]), ("under agreement", "by 2030", "TX"))
+        self.assertEqual((r["40"]["status"], r["40"]["x_service_date_words"]), ("asked", ""))
+        r, _ = rows("mdu", "A total of 280 MW of Applied Digital's data center load is currently online.")
+        self.assertEqual(r["280"]["status"], "in service")
+        r, _ = rows("aep", "In October 2026, KPCo entered into an amended agreement with TeraWulf Inc., for 1 GW of contracted demand.")
+        self.assertEqual((r["1"]["status"], r["1"]["x_state"], r["1"]["parties"]), ("under agreement", "KY", "Kentucky Power Co"))
+
     def test_another_bodys_figure_is_flagged(self):
         r, _ = rows("exelon", "PJM forecasts 32 GW of new data center load across its region by 2030.")
         self.assertTrue(r["32"]["x_whose"].startswith("another body's"))
