@@ -120,25 +120,23 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 - 04:42 **Landing D landed:** merge `d4a2956fb` (run 49461265457, checks passed 04:38: the Linux suite, the 168 modules not reached here among them), Vercel success 04:41:48; after snapshot c900-after-land8, compare with c900-before-land8: 29 pages, 0 differences (expected: no visitor page changes). Rows C910-22 to C910-30 and C906-2 to C906-5 marked landed on landing E (`78ed88b91`). The main checkout is left behind on purpose: the data machine's run works in it and pulls with a rebase at its end.
 - 04:43 **Landing E held (decision):** window 910's eighth thirty (`753409b2f` on `wip/c910-notes`, asked 04:39 with no model) finds two answers its mends made worse. Session 23059's year sides (row C910-27, on main since landing D) give "CAISO's solar curtailed in the first quarter of 2025 against the first quarter of 2024" the two whole years, where main refused it by name; session 23063's year revenue (row C910-31, in landing E) gives "in how many months of 2025 did a 2-hour battery in ERCOT earn less than USD 5,000 per MW" the year's total. Window 910 writes that both are mended first. Landing E (`wip/c900-land9`) waits for that mend instead of landing a known wrong answer; C910-27's fault is in the internal Research answers (no visitor page), and its mend lands with E. Window 910's newer rows C910-33 and C910-34 (`1c254978a`) go in with them.
 
-## To finish (15 December, if this window stops)
+## To finish (15 December, 04:45 UTC, if this window stops)
 
-From the data machine's main checkout, in this order. Each landing: before snapshot, push, watch with
-`bash runs/c900/watch_land.sh <head sha> <branch>` (gate, merge, Vercel), after snapshot at Vercel's success, compare.
+Done: landings A (`b35346485`), B (`d4daecf48`), C (`0c0a2aa62`) and D (`d4a2956fb`), each 0 differences on the 29 live pages; AVERT's
+two tables archived. Left, in this order:
 
-1. **Landing A**, `task/c900-land-5` at `d4aa23a4e` (pushed 01:31): Part C, window 910's rows from `wip/c910-research-land-no8`
-   at `39492021d`, the method note held (AF14), the waits metadata. After its deploy:
-   `node site/scripts/snapshot-live.mjs take c900-after-land5 && node site/scripts/snapshot-live.mjs compare c900-before-land5 c900-after-land5`
-   (expected 0 differences). Then, on the data machine, `RESEARCH_GENERAL=off` and
-   `.venv/Scripts/python.exe warehouse/analysis/research/run_twenty.py --questions warehouse/analysis/research/thirty_c910.json`.
-2. **Landing B**, `task/c900-land-6` in `erw-land3` (main, then `wip/c906-private-ready` at `a174f504d`, row C906-1): `git merge --no-edit origin/main`
-   after A lands, `scripts/scv_freeze.py check`, a build and `check-reviewer-links.mjs --port 4954` (it adds `/data/methods/private_data`),
-   before snapshot `c900-before-land6`, push to `task/c900-land-6`. If the gate's Linux fails a seal test again, take the row out and say so in its row.
-3. **Landing C**, window 910's documents: a branch from main with `wip/c910-notes` at its newest head merged in (`docs/accelerator/evidence_2026-12-14.md`
-   among them), the landing file's marks for Part C, C910-1 to -21 (C910-8 and C910-3 not) and C906-1, and this branch's notes since `0850d15cd`.
-   `held_public.py --only docs/state/c910,docs/reviews,docs/accelerator` with `--tables` this machine's `warehouse/output` before the push.
-4. **The data machine's daily run, by hand**, after C's after snapshot: before snapshot `c900-before-dm`,
-   `Start-ScheduledTask -TaskName 'ERW data machine daily'`, read `runs/data_machine_daily.out` and its health rows; after snapshot at its end and compare
-   (its loads move live figures: list each difference). Its archive step archives `epa_avert_*` (never archived; window 910's ask of 21:31).
+1. **The data machine's daily run**, started by hand at 03:28 (`Start-ScheduledTask -TaskName 'ERW data machine daily'`; log
+   `runs/data_machine_daily.out`, step rows in Supabase `erw_health`, workflow `local:SU-4QC3QR3`). It works in the main checkout:
+   do not pull or change that checkout until it ends. Its last step commits the page files, `git pull --rebase` (it takes landing D),
+   runs the push guard and pushes to main, which deploys. At Vercel's success for that sha: `node site/scripts/snapshot-live.mjs take
+   c900-after-dm` and `compare c900-after-land8 c900-after-dm`; list every difference (its page files may move live figures).
+   If its push is refused, its commit is on `wip/red-dm-2026-12-15`: read the failing names in `runs/suite_gate/<sha>.out`.
+2. **Landing E**, `wip/c900-land9` (in `erw-c900c`, branch `task/c900-land-9`): rows C910-31 and C910-32, main after D, the marks of D's
+   13 rows and a note for window 910. It waits for window 910's mend of two answers (C910-27's quarter sides, C910-31's months):
+   merge its newer `wip/c910-research-land-no8` head, copy its `wip/c910-notes` documents as before (never the six held files), run
+   every Research test with 78 and 103 (`RESEARCH_GENERAL=off`), `scv_freeze.py check`, the em dash count, then before snapshot
+   `c900-before-land9`, push to `task/c900-land-9`, and the watcher. Not while the data machine's run is between its commit and its push.
+3. **Part E** goes on: leads in `docs/reviews/ercot-large-load-history-2026-12-14.md` ("Leads not read, and why").
 
 ## To finish (written 14 December; superseded by the section above)
 
