@@ -542,6 +542,8 @@ def sides_named(question, mod):
         named = _sides_listed(question, groups)
     if named is None and groups:
         named = _sides_between(question, groups)
+    if named is None and groups:
+        named = _sides_or(question, groups)      # session 23097
     if named is None and getattr(mod, "YEAR_SIDES", False):
         # chain 910 (session 23024): one year set against another, for an answer that reads one year at a time. Tried only when the
         # answer's own entities give no sides, so an entity card is never turned into a year card
@@ -637,6 +639,41 @@ def _sides_between(question, groups):
         return None
     words, rest = q[m.end():a1], q[b2:].rstrip(" ?.")
     return [(q[a:b], "What was the " + words + q[a:b] + rest + "?") for a, b in ((a1, b1), (a2, b2))]
+
+
+# chain 910 (session 23097, the eleventh thirty's md06, "Which curtailed more wind in 2025, SPP or CAISO, and by how many MWh?", refused as
+# naming more than one grid): two or three sides named next to each other and joined by "or" ("SPP or CAISO", "in CAISO or in ERCOT",
+# "ERCOT, CAISO or SPP") are set against each other, when the question asks which, or holds a comparative (more, less, longer, cheaper).
+# Read only when the sides are of different groups, nothing but "or", commas and small words (SIDE_FILL, "in", "at", "on") stands between
+# them, the last joint holds "or", and no other side is named. Each side's question is the question with the joined sides replaced by that
+# one side
+WHICH = re.compile(r"(?<![a-z0-9])which(?![a-z0-9])")
+OR_FILL = SIDE_FILL | {"in", "at", "on", "for"}
+
+
+def _sides_or(question, groups):
+    """[(the side as typed, the one-side question)] for "... A or B ...", or None."""
+    q = re.sub(r"\s+", " ", question or "").strip()
+    low = q.lower()
+    if len(low) != len(q) or COMPARE.search(low) or THAN.search(low) or not (WHICH.search(low) or COMPARATIVE.search(low)):
+        return None
+    phrases = sorted(((p, i) for i, g in enumerate(groups) for p in g), key=lambda x: -len(x[0]))
+    hits = []
+    for p, i in phrases:
+        for h in re.finditer(r"(?<![a-z0-9])" + re.escape(p) + r"(?![a-z0-9])", low):
+            if not any(h.start() < b and a < h.end() for a, b, _ in hits):
+                hits.append((h.start(), h.end(), i))
+    hits.sort()
+    if not 2 <= len(hits) <= MAX_SIDES or len({i for *_, i in hits}) != len(hits):
+        return None
+    joints = [low[hits[k][1]:hits[k + 1][0]] for k in range(len(hits) - 1)]
+    for j in joints:
+        if any(w not in OR_FILL for w in re.findall(r"[a-z0-9]+", j)) or not ("or" in re.findall(r"[a-z0-9]+", j) or j.strip() == ","):
+            return None
+    if "or" not in re.findall(r"[a-z0-9]+", joints[-1]):
+        return None
+    a0, z = hits[0][0], hits[-1][1]
+    return [(q[a:b], q[:a0] + q[a:b] + q[z:]) for a, b, _ in hits]
 
 
 def _sides_from(question, groups):

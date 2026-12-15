@@ -1,0 +1,13 @@
+card answers: How long did battery projects that reached operation in 2025 take from interconnection request to operation in CAISO against ERCOT? (the year named)
+grids ['CAISO', 'ERCOT'] | fuel Battery | years of operation 2025 to 2025
+projects whose months differ from their own two dates by more than the table's rounding: 0
+caiso_projects: by hand 6.000000 | card 6.000000 | MATCH
+caiso_median_months: by hand 84.100000 | card 84.100000 | MATCH
+caiso_p25_months: by hand 78.475000 | card 78.475000 | MATCH
+caiso_p75_months: by hand 105.850000 | card 105.850000 | MATCH
+ercot_projects: by hand 37.000000 | card 37.000000 | MATCH
+ercot_median_months: by hand 47.300000 | card 47.300000 | MATCH
+ercot_p25_months: by hand 25.400000 | card 25.400000 | MATCH
+ercot_p75_months: by hand 56.300000 | card 56.300000 | MATCH
+medians_apart_months: by hand 36.800000 | card 36.800000 | MATCH
+ALL MATCH
