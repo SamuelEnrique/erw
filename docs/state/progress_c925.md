@@ -11,6 +11,11 @@ Review page for Samuel: `docs/reviews/review-2026-12-15-large-load.md`.
 
 ## State, newest first
 
+- 11:28 UTC (sessions 24117 to 24118): 8-Ks under Item 7.01 (investor-day and EEI slides) added to the work list
+  and the fetch (1,575 filings; C925-1 told, about 700 requests more); an interim table for review from the research
+  pass's verified SEC passages (`runs/c925/table_interim/`, 203 rows: chain 900's 179 and 24 of 10 parents); the
+  filer as utility when no company is named; `runs/c925/check_review_figures.py` (every figure of the review page
+  counted, exit 0). 24 tests pass. `wip/c925-extract` not yet pushed.
 - 11:22 UTC (sessions 24113 to 24116): the reader tried on all filing text already in the repository (chain 900's
   printed reads, the research pass's 10-Q quotes): 216 development rows of 16 parents, all found again; many rules
   mended (stage words by clause, thresholds, changes, totals, earlier values, event dates, number words, bullets).
