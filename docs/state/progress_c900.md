@@ -174,7 +174,15 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 - 12:08 Gate K (run 49532247071): tests passed on Linux, site build and check-routes running. `dm_predict_ahead` still running (1 h 44 min).
 - 12:17 **Landing K landed:** merge `d97b685b5` (run 49532247071, checks passed 12:13), Vercel success 12:17:32; after snapshot c900-after-land15, compare with c900-before-land15: 29 pages, 0 differences (expected: documents, Research and thesis code, film tools; no visitor page). Rows C910-44, C910-45, C930-1 and C920-1 marked landed on landing L (`task/c900-land-16` in `erw-land3`, saved `wip/c900-land16`). `dm_predict_ahead` still running.
 
-## To finish (15 December, 09:04 UTC, if this window stops)
+## To finish (15 December, 12:20 UTC, if this window stops)
+
+Done since 09:04: landing K (`d97b685b5`: C910-44, C910-45, C930-1, C920-1), 0 differences; the three Part E internal tables written. Left, in this order:
+
+1. **The data machine's run, resumed at 10:24 UTC** (`runs/c900/dm_resume.sh` under the lock, log `runs/data_machine_daily.out`, status `runs/data_machine_status.txt`). Its last step commits the page files, pulls with a rebase, runs the push guard (a whole suite: no full list beside it) and pushes to main, which deploys. At Vercel's success for its sha: `take c900-after-dm2`, compare with `c900-after-land15` (the newest after snapshot), list every difference. If it dies again with the lock released: read the status file's last row and resume from the next step the same way (`build_dm_resume.py`, change its start line). GitHub's daily run at 14:00 UTC waits 60 minutes for the lock.
+2. **Landing L**, `task/c900-land-16` in `erw-land3` (saved `wip/c900-land16`), cut from `d97b685b5`: the marks of K's four rows; next rows of windows 910, 2 (chain 930), 3 (chain 920) and chain 925 (`wip/c925-large-load`) as they come. At each landing: window 910's full list here (`pytest tests -k research`, RESEARCH_GENERAL=off, OPENBLAS_NUM_THREADS=1), never beside `dm_predict` or another full list; the tree-walking tests (66 files: five fail on main here, 161, 8410 twice, 8430 twice); `held_public --tables <main>/warehouse/output --only <changed folders>`; scv_freeze; em dashes; snapshots. No landing merged between GitHub's daily run's checkout (14:00) and its push.
+3. **Chain 925's internal tables** under the lock when it asks.
+
+## To finish (15 December, 09:04 UTC; superseded by the section above)
 
 Done: landings A (`b35346485`), B (`d4daecf48`), C (`0c0a2aa62`), D (`d4a2956fb`), E (`51ca0892b`), F (`64d821eff`), G (`09b953623`), H (`14b58e9c8`), I (`a525e5422`) and J (`9587fa216`),
 each 0 differences on the 29 live pages; AVERT's two tables archived. Left, in this order:
