@@ -1,0 +1,6 @@
+# FIXTURE made up for the tests of erw.private (package/tests): invented numbers, not data, not a real contract.
+term,value,unit,from
+contract_price,40,USD/MWh,2026-07-01
+contract_share,50,pct,2026-07-01
+contract_mw,60,MW,2026-07-01
+contract_price,60,USD/MWh,2026-07-03

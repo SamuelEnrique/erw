@@ -1,0 +1,9 @@
+# FIXTURE made up for the tests of erw.private (package/tests): invented numbers in the shape of the ERW table ercot_large_load_status. Not its rows, not data.
+entity,variable,ts_utc,value,unit,freq,geo,market,node,source,source_url,retrieved_at,vintage,x_month_as_written,x_document
+ercot:large_load,approved_to_energize_mw,2026-05-21T00:00:00Z,7000.0,MW,P1M,US-TX,,,fixture:made_up,,2026-12-14T00:00:00Z,,2026-05,fixture.pdf
+ercot:large_load,observed_simultaneous_peak_mw,2026-05-21T00:00:00Z,3500.0,MW,P1M,US-TX,,,fixture:made_up,,2026-12-14T00:00:00Z,,2026-05,fixture.pdf
+ercot:large_load,approved_to_energize_mw,2026-06-19T00:00:00Z,7500.0,MW,P1M,US-TX,,,fixture:made_up,,2026-12-14T00:00:00Z,,2026-06,fixture.pdf
+ercot:large_load,observed_nonsimultaneous_peak_mw,2026-06-19T00:00:00Z,5000.0,MW,P1M,US-TX,,,fixture:made_up,,2026-12-14T00:00:00Z,,2026-06,fixture.pdf
+ercot:large_load,observed_simultaneous_peak_mw,2026-06-19T00:00:00Z,3600.0,MW,P1M,US-TX,,,fixture:made_up,,2026-12-14T00:00:00Z,,2026-06,fixture.pdf
+ercot:large_load,new_submissions_count,2026-06-19T00:00:00Z,40.0,count,P1M,US-TX,,,fixture:made_up,,2026-12-14T00:00:00Z,,2026-06,fixture.pdf
+ercot:large_load,not_read_by_the_run_mw,2026-06-19T00:00:00Z,9999.0,MW,P1M,US-TX,,,fixture:made_up,,2026-12-14T00:00:00Z,,2026-06,fixture.pdf

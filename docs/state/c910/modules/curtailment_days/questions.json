@@ -1,0 +1,14 @@
+[
+ {"key": "y1", "question": "On how many days of 2025 did CAISO curtail more than 10,000 MWh of wind and solar?"},
+ {"key": "y2", "question": "On how many days of 2025 did CAISO curtail wind or solar?"},
+ {"key": "y3", "question": "How many days in 2025 saw more than 20,000 MWh curtailed in CAISO?"},
+ {"key": "y4", "question": "On how many days of 2024 did the Southwest Power Pool curtail at least 5,000 MWh of wind?"},
+ {"key": "y5", "question": "On how many days of April 2025 did CAISO curtail solar?"},
+ {"key": "y6", "question": "On which day of 2025 did CAISO curtail the most solar?"},
+ {"key": "y7", "question": "On how many days of 2025 did CAISO curtail more than 10,000 MWh of wind and solar, against SPP?"},
+ {"key": "y8", "question": "On how many days did CAISO curtail more than 500 MW of solar in 2025?"},
+ {"key": "y9", "question": "How many days in a row did CAISO curtail solar in 2025?"},
+ {"key": "y10", "question": "How much wind and solar did CAISO curtail in 2025?"},
+ {"key": "y11", "question": "On how many days of 2026 so far did CAISO curtail more than 10,000 MWh of wind and solar?"},
+ {"key": "y12", "question": "On how many days of 2025 did ERCOT curtail wind?"}
+]

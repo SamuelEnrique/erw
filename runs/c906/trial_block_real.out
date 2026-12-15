@@ -1,0 +1,27 @@
+The private workspace is C:\Users\Shared\AppData\Local\Temp\claude\s\855435595288\scratchpad\trial_block\ws. Nothing in it is sent anywhere by the erw package.
+init=0
+Typed as series: private/private_try_meter.csv, 288 rows (288 intervals of 15 minutes, 2026-07-01 to 2026-07-04 UTC). Every row carries source, retrieved_at and x_license private.
+Nothing was sent: the check read the file on this machine and opened no connection.
+add meter=0
+Typed as series: private/private_try_terms.csv, 4 rows (4 terms: contract_power, contract_price, contract_share). Every row carries source, retrieved_at and x_license private.
+Nothing was sent: the check read the file on this machine and opened no connection.
+add terms=0
+Copied: public/ercot_all_hub_prices_history.csv, 140148 rows. ERW ercot_all_hub_prices_history: a copy from a file on this machine, placed 2026-12-15T01:53:26Z; 140148 rows
+pull ercot_all_hub_prices_history=0
+Copied: public/carbon_intensity_hourly.csv, 68650 rows. ERW carbon_intensity_hourly: a copy from a file on this machine, placed 2026-12-15T01:53:30Z; 68650 rows
+pull carbon_intensity_hourly=0
+Copied: public/epa_avert_marginal_co2_hourly.csv, 17520 rows. ERW epa_avert_marginal_co2_hourly: a copy from a file on this machine, placed 2026-12-15T01:53:31Z; 17520 rows
+pull epa_avert_marginal_co2_hourly=0
+Copied: public/interconnection_durations_summary.csv, 1365 rows. ERW interconnection_durations_summary: a copy from a file on this machine, placed 2026-12-15T01:53:32Z; 1365 rows
+pull interconnection_durations_summary=0
+Copied: public/ercot_large_load_status.csv, 38 rows. ERW ercot_large_load_status: a copy from a file on this machine, placed 2026-12-15T01:53:32Z; 38 rows
+pull ercot_large_load_status=0
+large=0
+replicate=0
+4971 of 4971 figures inside the tolerance
+block: 288 intervals made again, 0 empty in both; largest difference 0 USD an interval; 9 sums, largest relative difference 7.17e-16
+check=0
+marginal: 288 intervals against the battery tab's profile (288 cells, 28 to 31 hours a cell); largest difference 0 kg/MWh
+average: 288 intervals against the table read in chunks, 0 hours not in it; largest difference 0 kg/MWh
+check_rates=0
+2

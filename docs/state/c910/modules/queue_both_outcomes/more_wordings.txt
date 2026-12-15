@@ -1,0 +1,4 @@
+How many solar projects in CAISO's queue were withdrawn, and how many built?
+How many projects are completed and active in ERCOT's interconnection queue?
+How many battery projects in ERCOT's interconnection queue were completed?
+How many projects are waiting in SPP's interconnection queue?

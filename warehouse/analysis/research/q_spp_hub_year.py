@@ -144,6 +144,8 @@ SOURCE_PATH = os.path.abspath(__file__)
 
 # chain 840 (the sixth twenty): a median, or a size threshold, is not the card's figure
 AVOID = tuple(globals().get("AVOID", ())) + ("median", "percentile", "quartile")
+# chain 910 (session 23061, the seventh thirty's id06): "which grid" sets grids against each other; this answer reads SPP's hubs alone
+AVOID = AVOID + ("which grid", "what grid", "which market", "what market")
 
 
 # chain 840 (window 2's row BW60): the question the refusal offers for this card, answered as typed (ASKS lists its choices)

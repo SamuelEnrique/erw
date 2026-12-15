@@ -217,7 +217,9 @@ class TheQuestion(General):
 
     def test_what_it_does_not_give_is_refused_by_name(self):
         load = "What would a 50 MW load have paid in the hours CAISO curtailed solar in 2025 while prices were negative?"
-        for q, word in ((FD06.replace("day-ahead", "real-time"), "reads no real-time price"),
+        # session 23053: the first line pinned "reads no real-time price"; the real-time price is read since then, and a count of hours
+        # with a real-time price below zero is refused in its own words
+        for q, word in ((FD06.replace("day-ahead", "real-time"), "counts hours by their price only at the day-ahead price"),
                         ("How many hours of 2025 had a negative day-ahead price at SPP's South hub, and in how many of them was SPP curtailing wind?",
                          "spp_curtailment_daily) is daily"),
                         ("How many hours of 2025 had a negative day-ahead price at ERCOT's West hub, and in how many of them was ERCOT curtailing wind?",

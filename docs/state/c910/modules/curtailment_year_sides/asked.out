@@ -1,0 +1,85 @@
+====================================================================================================
+y01 | How much wind did the Southwest Power Pool curtail in 2024, against 2025?
+log: research: curtailment_year picked (its words: curtail, caiso, how much) || research: side by side, 2024 against 2025: curtailment_year is asked once a side || research: the Python file printed 11 numbers, all matched; Stata not run here (no Stata on this machine)
+id: curtailment_year | answers: Side by side, 2024 against 2025: (2024) How much wind did the Southwest Power Pool curtail in 2024, in MWh, against 2023? (the year named); (2025) How much wind did the Southwest Power Pool curtail in 2025, in MWh, against 2024? (the year named)
+sentence: In 2024, the Southwest Power Pool curtailed 15,568,332 MWh of wind, up 36.3% from 11,423,441 MWh in 2023; the most in a month was 2,559,933 MWh, in 2024-04; In 2025, the Southwest Power Pool curtailed 13,389,378 MWh of wind, down 14.0% from 15,568,332 MWh in 2024; the most in a month was 2,381,248 MWh, in 2025-03
+why: Wind curtailed in the year: the largest, 2024 (15,568,332.4 MWh), less the smallest, 2025 (13,389,377.7 MWh), is 2,178,954.7 MWh. Each side is its own answer, asked alone and computed over its own rows: the sides are not cut to the same hours or rows, and only this one figure is set against the others.
+
+2024: In 2024, the Southwest Power Pool curtailed 15,568,332 MWh of wind, up 36.3% from 11,423,441 MWh in 2023; the most in a month was 2,559,933 MWh, in 2024-04. The ERW's monthly curtailment table, built from the Southwest Power Pool's own daily records by the curtailment method: the twelve months of 2024 summed (the year named). A month is in that table only when every one of its days is held, so nothing is scaled up or filled.
+
+2025: In 2025, the Southwest Power Pool curtailed 13,389,378 MWh of wind, down 14.0% from 15,568,332 MWh in 2024; the most in a month was 2,381,248 MWh, in 2025-03. The ERW's monthly curtailment table, built from the Southwest Power Pool's own daily records by the curtailment method: the twelve months of 2025 summed (the year named). A month is in that table only when every one of its days is held, so nothing is scaled up or filled.
+numbers: {"y2024_mwh": 15568332.363, "y2024_months": 12, "y2024_mwh_year_before": 11423441.235, "y2024_wind_mwh": 15568332.363, "y2024_change_pct": 36.284085, "y2024_top_month": "2024-04", "y2024_top_month_mwh": 2559933.32, "y2024_low_month": "2024-08", "y2024_low_month_mwh": 337118.851, "y2025_mwh": 13389377.705, "y2025_months": 12, "y2025_mwh_year_before": 15568332.363, "y2025_wind_mwh": 13389377.705, "y2025_change_pct": -13.99607, "y2025_top_month": "2025-03", "y2025_top_month_mwh": 2381248.284, "y2025_low_month": "2025-08", "y2025_low_month_mwh": 279148.864, "sides_apart": 2178954.658}
+python all matched: True | 11 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "iso_curtailment_monthly", "publisher": "CAISO; ERCOT; SPP", "license": "public", "read": "2026-09-29"}
+seconds: 1.3
+====================================================================================================
+y02 | How much solar did CAISO curtail in 2025, against 2024?
+log: research: curtailment_year picked (its words: curtail, caiso, how much) || research: side by side, 2025 against 2024: curtailment_year is asked once a side || research: the Python file printed 11 numbers, all matched; Stata not run here (no Stata on this machine)
+id: curtailment_year | answers: Side by side, 2025 against 2024: (2025) How much solar did CAISO curtail in 2025, in MWh, against 2024? (the year named); (2024) How much solar did CAISO curtail in 2024, in MWh, against 2023? (the year named)
+sentence: In 2025, CAISO curtailed 3,482,323 MWh of solar, up 9.1% from 3,192,600 MWh in 2024; the most in a month was 857,177 MWh, in 2025-03; In 2024, CAISO curtailed 3,192,600 MWh of solar, up 27.2% from 2,508,923 MWh in 2023; the most in a month was 797,802 MWh, in 2024-04
+why: Solar curtailed in the year: the largest, 2025 (3,482,323 MWh), less the smallest, 2024 (3,192,600 MWh), is 289,723 MWh. Each side is its own answer, asked alone and computed over its own rows: the sides are not cut to the same hours or rows, and only this one figure is set against the others.
+
+2025: In 2025, CAISO curtailed 3,482,323 MWh of solar, up 9.1% from 3,192,600 MWh in 2024; the most in a month was 857,177 MWh, in 2025-03. The ERW's monthly curtailment table, built from CAISO's own daily records by the curtailment method: the twelve months of 2025 summed (the year named). A month is in that table only when every one of its days is held, so nothing is scaled up or filled.
+
+2024: In 2024, CAISO curtailed 3,192,600 MWh of solar, up 27.2% from 2,508,923 MWh in 2023; the most in a month was 797,802 MWh, in 2024-04. The ERW's monthly curtailment table, built from CAISO's own daily records by the curtailment method: the twelve months of 2024 summed (the year named). A month is in that table only when every one of its days is held, so nothing is scaled up or filled.
+numbers: {"y2025_mwh": 3482322.883, "y2025_months": 12, "y2025_mwh_year_before": 3192599.949, "y2025_solar_mwh": 3482322.883, "y2025_change_pct": 9.074827, "y2025_top_month": "2025-03", "y2025_top_month_mwh": 857176.847, "y2025_low_month": "2025-11", "y2025_low_month_mwh": 22747.225, "y2024_mwh": 3192599.949, "y2024_months": 12, "y2024_mwh_year_before": 2508923.397, "y2024_solar_mwh": 3192599.949, "y2024_change_pct": 27.249798, "y2024_top_month": "2024-04", "y2024_top_month_mwh": 797801.562, "y2024_low_month": "2024-12", "y2024_low_month_mwh": 16565.548, "sides_apart": 289722.934}
+python all matched: True | 11 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "iso_curtailment_monthly", "publisher": "CAISO; ERCOT; SPP", "license": "public", "read": "2026-09-29"}
+seconds: 1.2
+====================================================================================================
+y03 | By how much did CAISO's solar curtailment change from 2023 to 2025?
+log: research: curtailment_year picked (its words: curtail, caiso, how much) || research: side by side, 2023 against 2025: curtailment_year is asked once a side || research: the Python file printed 11 numbers, all matched; Stata not run here (no Stata on this machine)
+id: curtailment_year | answers: Side by side, 2023 against 2025: (2023) How much solar did CAISO curtail in 2023, in MWh, against 2022? (the year named); (2025) How much solar did CAISO curtail in 2025, in MWh, against 2024? (the year named)
+sentence: In 2023, CAISO curtailed 2,508,923 MWh of solar, up 8.1% from 2,320,258 MWh in 2022; the most in a month was 672,010 MWh, in 2023-04; In 2025, CAISO curtailed 3,482,323 MWh of solar, up 9.1% from 3,192,600 MWh in 2024; the most in a month was 857,177 MWh, in 2025-03. Solar curtailed in the year, the larger less the smaller: 973,399.5 MWh (2025 the larger)
+why: Solar curtailed in the year: the largest, 2025 (3,482,322.9 MWh), less the smallest, 2023 (2,508,923.4 MWh), is 973,399.5 MWh. Each side is its own answer, asked alone and computed over its own rows: the sides are not cut to the same hours or rows, and only this one figure is set against the others.
+
+2023: In 2023, CAISO curtailed 2,508,923 MWh of solar, up 8.1% from 2,320,258 MWh in 2022; the most in a month was 672,010 MWh, in 2023-04. The ERW's monthly curtailment table, built from CAISO's own daily records by the curtailment method: the twelve months of 2023 summed (the year named). A month is in that table only when every one of its days is held, so nothing is scaled up or filled.
+
+2025: In 2025, CAISO curtailed 3,482,323 MWh of solar, up 9.1% from 3,192,600 MWh in 2024; the most in a month was 857,177 MWh, in 2025-03. The ERW's monthly curtailment table, built from CAISO's own daily records by the curtailment method: the twelve months of 2025 summed (the year named). A month is in that table only when every one of its days is held, so nothing is scaled up or filled.
+numbers: {"y2023_mwh": 2508923.397, "y2023_months": 12, "y2023_mwh_year_before": 2320258.422, "y2023_solar_mwh": 2508923.397, "y2023_change_pct": 8.131205, "y2023_top_month": "2023-04", "y2023_top_month_mwh": 672010.281, "y2023_low_month": "2023-12", "y2023_low_month_mwh": 31256.031, "y2025_mwh": 3482322.883, "y2025_months": 12, "y2025_mwh_year_before": 3192599.949, "y2025_solar_mwh": 3482322.883, "y2025_change_pct": 9.074827, "y2025_top_month": "2025-03", "y2025_top_month_mwh": 857176.847, "y2025_low_month": "2025-11", "y2025_low_month_mwh": 22747.225, "sides_apart": 973399.486}
+python all matched: True | 11 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "iso_curtailment_monthly", "publisher": "CAISO; ERCOT; SPP", "license": "public", "read": "2026-09-29"}
+seconds: 1.2
+====================================================================================================
+y04 | On how many days of 2025 did CAISO curtail more than 10,000 MWh of wind and solar, against 2024?
+log: research: curtailment_days picked (its words: curtail, caiso, how many days) || research: side by side, 2025 against 2024: curtailment_days is asked once a side || research: the Python file printed 13 numbers, all matched; Stata not run here (no Stata on this machine)
+id: curtailment_days | answers: Side by side, 2025 against 2024: (2025) On how many days of 2025 did CAISO curtail more than 10,000 MWh of wind and solar? (the year named); (2024) On how many days of 2024 did CAISO curtail more than 10,000 MWh of wind and solar? (the year named)
+sentence: Days of the year with more than 10,000 MWh of wind and solar curtailed: 2025 107 days; 2024 111 days
+why: Days of the year with more than 10,000 MWh of wind and solar curtailed: the largest, 2024 (111 days), less the smallest, 2025 (107 days), is 4 days. Each side is its own answer, asked alone and computed over its own rows: the sides are not cut to the same hours or rows, and only this one figure is set against the others.
+
+2025: On 107 of the 365 days of 2025, CAISO curtailed more than 10,000 MWh of wind and solar; on those days it curtailed 2,881,844 MWh, 76.5% of the 3,765,628 MWh of the period. The most in a day was 77,897 MWh, on 18 May 2025. CAISO's own daily curtailment figures, as the ERW holds them (caiso_curtailment_daily): each day is CAISO's operating day (Pacific), and its wind and solar curtailed is the sum of the day's figures for each fuel. A day is counted when that sum is more than 10,000 MWh (a day equal to it does not count). The period is 2025 (the year named), and every one of its days is held: no day is filled or scaled. Curtailment here is every reason together (local and system); ERCOT's is not in these tables.
+
+2024: On 111 of the 366 days of 2024, CAISO curtailed more than 10,000 MWh of wind and solar; on those days it curtailed 2,706,510 MWh, 79.1% of the 3,423,377 MWh of the period. The most in a day was 62,694 MWh, on 6 April 2024. CAISO's own daily curtailment figures, as the ERW holds them (caiso_curtailment_daily): each day is CAISO's operating day (Pacific), and its wind and solar curtailed is the sum of the day's figures for each fuel. A day is counted when that sum is more than 10,000 MWh (a day equal to it does not count). The period is 2024 (the year named), and every one of its days is held: no day is filled or scaled. Curtailment here is every reason together (local and system); ERCOT's is not in these tables.
+numbers: {"y2025_days": 107, "y2025_days_period": 365, "y2025_mwh_on_days": 2881844.329, "y2025_mwh_period": 3765627.878, "y2025_top_day": "2025-05-18", "y2025_top_day_mwh": 77896.872, "y2025_days_share_pct": 29.315068, "y2024_days": 111, "y2024_days_period": 366, "y2024_mwh_on_days": 2706510.386, "y2024_mwh_period": 3423376.593, "y2024_top_day": "2024-04-06", "y2024_top_day_mwh": 62693.585, "y2024_days_share_pct": 30.327869, "sides_apart": 4}
+python all matched: True | 13 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "caiso_curtailment_daily", "publisher": "CAISO", "license": "public", "read": "2026-09-27"}
+seconds: 2.0
+====================================================================================================
+y05 | How much wind and solar did CAISO curtail in 2025?
+log: research: curtailment_year picked (its words: curtail, caiso, how much) || research: the Python file printed 5 numbers, all matched; Stata not run here (no Stata on this machine)
+id: curtailment_year | answers: How much solar and wind did CAISO curtail in 2025, in MWh, against 2024? (the year named)
+sentence: In 2025, CAISO curtailed 3,765,628 MWh of solar and wind (solar 3,482 GWh, wind 283 GWh), up 10.0% from 3,423,377 MWh in 2024; the most in a month was 919,020 MWh, in 2025-03
+why: The ERW's monthly curtailment table, built from CAISO's own daily records by the curtailment method: the twelve months of 2025 summed (the year named). A month is in that table only when every one of its days is held, so nothing is scaled up or filled.
+numbers: {"mwh": 3765627.878, "months": 12, "mwh_year_before": 3423376.593, "solar_mwh": 3482322.883, "wind_mwh": 283304.995, "change_pct": 9.997477, "top_month": "2025-03", "top_month_mwh": 919019.539, "low_month": "2025-11", "low_month_mwh": 27190.414}
+python all matched: True | 5 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "iso_curtailment_monthly", "publisher": "CAISO; ERCOT; SPP", "license": "public", "read": "2026-09-29"}
+seconds: 0.6
+====================================================================================================
+y06 | How much wind did SPP curtail in 2025, against CAISO?
+log: research: curtailment_year picked (its words: curtail, caiso, how much) || research: side by side, SPP against CAISO: curtailment_year is asked once a side || research: the Python file printed 11 numbers, all matched; Stata not run here (no Stata on this machine)
+id: curtailment_year | answers: Side by side, SPP against CAISO: (SPP) How much wind did the Southwest Power Pool curtail in 2025, in MWh, against 2024? (the year named); (CAISO) How much wind did CAISO curtail in 2025, in MWh, against 2024? (the year named)
+sentence: In 2025, the Southwest Power Pool curtailed 13,389,378 MWh of wind, down 14.0% from 15,568,332 MWh in 2024; the most in a month was 2,381,248 MWh, in 2025-03; In 2025, CAISO curtailed 283,305 MWh of wind, up 22.8% from 230,777 MWh in 2024; the most in a month was 68,841 MWh, in 2025-05
+why: Wind curtailed in 2025: the largest, SPP (13,389,378 MWh), less the smallest, CAISO (283,305 MWh), is 13,106,073 MWh. Each side is its own answer, asked alone and computed over its own rows: the sides are not cut to the same hours or rows, and only this one figure is set against the others.
+
+SPP: In 2025, the Southwest Power Pool curtailed 13,389,378 MWh of wind, down 14.0% from 15,568,332 MWh in 2024; the most in a month was 2,381,248 MWh, in 2025-03. The ERW's monthly curtailment table, built from the Southwest Power Pool's own daily records by the curtailment method: the twelve months of 2025 summed (the year named). A month is in that table only when every one of its days is held, so nothing is scaled up or filled.
+
+CAISO: In 2025, CAISO curtailed 283,305 MWh of wind, up 22.8% from 230,777 MWh in 2024; the most in a month was 68,841 MWh, in 2025-05. The ERW's monthly curtailment table, built from CAISO's own daily records by the curtailment method: the twelve months of 2025 summed (the year named). A month is in that table only when every one of its days is held, so nothing is scaled up or filled.
+numbers: {"spp_mwh": 13389377.705, "spp_months": 12, "spp_mwh_year_before": 15568332.363, "spp_wind_mwh": 13389377.705, "spp_change_pct": -13.99607, "spp_top_month": "2025-03", "spp_top_month_mwh": 2381248.284, "spp_low_month": "2025-08", "spp_low_month_mwh": 279148.864, "caiso_mwh": 283304.995, "caiso_months": 12, "caiso_mwh_year_before": 230776.644, "caiso_wind_mwh": 283304.995, "caiso_change_pct": 22.761554, "caiso_top_month": "2025-05", "caiso_top_month_mwh": 68840.885, "caiso_low_month": "2025-11", "caiso_low_month_mwh": 4443.189, "sides_apart": 13106072.71}
+python all matched: True | 11 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "iso_curtailment_monthly", "publisher": "CAISO; ERCOT; SPP", "license": "public", "read": "2026-09-29"}
+seconds: 1.2
+====================================================================================================
+y07 | How much wind and solar did CAISO curtail from 2021 to 2025?
+log: research: curtailment_year picked (its words: curtail, caiso, how much) || research: curtailment_year not answered (the question names more than one year; this answer reads one, against the year before)
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question names more than one year; this answer reads one, against the year before.
+seconds: 0.0

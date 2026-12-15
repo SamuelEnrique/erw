@@ -1,0 +1,10 @@
+[
+ {"id": "w01", "question": "Is curtailment in California getting worse year over year?"},
+ {"id": "w02", "question": "Is the Southwest Power Pool's wind curtailment getting worse?"},
+ {"id": "w03", "question": "Did CAISO curtail more solar in 2025 than the year before?"},
+ {"id": "w04", "question": "Where is curtailment getting worse fastest?"},
+ {"id": "m01", "question": "Which month of 2025 was cheapest for a flat 100 MW load at day-ahead prices in CAISO?"},
+ {"id": "m02", "question": "Which month of 2025 was the dearest for a flat 100 MW load in ERCOT?"},
+ {"id": "m03", "question": "For a flat 100 MW load, which grid was cheapest in 2025?"},
+ {"id": "m04", "question": "For the same flat load, how far apart are the cheapest and the dearest grid this year?"}
+]

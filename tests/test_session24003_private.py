@@ -23,7 +23,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PRIVATE = os.path.join(ROOT, "package", "src", "erw", "private")
 FILES = ["test_private_intake.py", "test_private_seal.py", "test_private_run.py", "test_private_load.py",
          "test_private_meter.py", "test_private_madeup.py", "test_private_pull.py", "test_private_seal_sweep.py",
-         "test_private_seal_network.py"]
+         "test_private_seal_network.py", "test_private_large.py",   # since chain 906 (the large-load run)
+         "test_private_revenue.py"]                                  # since chain 906 (the battery revenue run)
 
 
 def src(*parts):
@@ -93,6 +94,10 @@ class TheSource(unittest.TestCase):
         self.assertIn("with sealed(ws.root):", load.split("def run_load(", 1)[1].split("\ndef ", 1)[0])
         meter = src("package", "src", "erw", "private", "meter.py")
         self.assertIn("with sealed(ws.root):", meter.split("def run_meter(", 1)[1].split("\ndef ", 1)[0])
+        large = src("package", "src", "erw", "private", "large.py")
+        self.assertIn("with sealed(ws.root):", large.split("def run_large(", 1)[1].split("\ndef ", 1)[0])
+        revenue = src("package", "src", "erw", "private", "revenue.py")
+        self.assertIn("with sealed(ws.root):", revenue.split("def run_revenue(", 1)[1].split("\ndef ", 1)[0])
         public = src("package", "src", "erw", "private", "public.py")
         head = public.split("def pull(", 1)[1].split("import erw", 1)[0]
         self.assertIn("if is_sealed():", head)
@@ -166,7 +171,7 @@ class NothingPrivateInTheRepository(unittest.TestCase):
         self.assertIn('LICENSE = "private"', src("package", "src", "erw", "private", "workspace.py"))
         run = src("package", "src", "erw", "private", "run.py")
         self.assertIn('PRIVATE_LINE = "PRIVATE. This folder holds the reader\'s own figures.', run)
-        for name in ("run.py", "load.py", "meter.py"):
+        for name in ("run.py", "load.py", "meter.py", "large.py", "revenue.py"):
             self.assertIn('"license": LICENSE', src("package", "src", "erw", "private", name), name)
         # a clone made here, holding the forms a workspace's files take: every one is found, and a plain file is not.
         # The rows are made up by this test: invented numbers, not data.
@@ -208,7 +213,8 @@ class NothingPrivateInTheRepository(unittest.TestCase):
         for name in names:
             if os.path.isdir(os.path.join(folder, name)):
                 continue
-            self.assertTrue(name.startswith("fixture_") or name == "make_fixtures.py", name)
+            self.assertTrue(name.startswith("fixture_") or name in ("make_fixtures.py", "make_fixtures_large.py",
+                                                                    "make_fixtures_revenue.py"), name)
             text = src("package", "tests", "fixtures", "private", name)
             self.assertIn("FIXTURE", text.splitlines()[0] if name.endswith(".csv") else text, name)
 

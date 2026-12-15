@@ -24,7 +24,14 @@ ASKS = ("Of the projects that have left the interconnection queue of ERCOT, CAIS
         "what share reached operation and what share withdrew, by count and by MW (a fuel and a year of entry if named)?")
 EXAMPLE = "Of the projects that have left ERCOT's interconnection queue, what share reached operation and what share withdrew?"
 MATCH = [("queue",), ("interconnect", "project", "request"),
-         ("share", "percent", "fraction", "proportion", " rate", "what part", "how many of"),
+         ("share", "percent", "fraction", "proportion", " rate", "what part", "how many of",
+          # chain 910 (session 23058, the seventh thirty's ia04): "how much was built and how much was withdrawn" asks for both outcomes with no
+          # share word, and the queue card gave the withdrawn alone; the words of both outcomes asked together
+          "and how much was withdrawn", "and how much withdrew",
+          "and how many were withdrawn", "and how many withdrew", "and how much was built", "and how many were built", " built against ",
+          " completed against ", " built versus ", " completed versus ", " built or withdrawn", " completed or withdrawn", " built or withdrew",
+          " withdrawn and how much was built", " withdrawn and how many were built", "and how many built", "and how much built",
+          "and how many completed", "and how much completed", "and how many withdrawn"),
          ("left", "exited", "still active", "still waiting", "still in the queue", "remain", "no longer active", "no longer in", "withdr", "reached operation", "operational", "operating", "built", "completed",
           "in service", "came online", "dropped out", "cancel")]
 AVOID = ("how long", "median", "months", "duration", "wait time", "waiting time", " the wait", "delay", "price", "cost", "fee", "forecast",

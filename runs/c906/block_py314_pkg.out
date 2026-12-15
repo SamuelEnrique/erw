@@ -1,0 +1,201 @@
+ssssssssssssssssssssssssssssssssssssssss................s...........s... [ 10%]
+ss.....s.sssssssssssss........sssssssss.sss............................. [ 20%]
+..................ssssssssss............................................ [ 30%]
+........................................................................ [ 40%]
+..................................................................s..... [ 50%]
+..s......ss.s..................................s.............s.s........ [ 60%]
+........................................................................ [ 70%]
+..............s.......ss.............sssssss.s.sss...s.ss.ss..s..sss...s [ 81%]
+..s.ss.s.s............s..................s.............................. [ 91%]
+...........ss.s.ss.s.s..s..ssss..ss...........s.........sssss.           [100%]
+============================== warnings summary ===============================
+tests/test_erw.py::test_fetch_row_count_matches_coverage_md[datacenter_facilities]
+  C:\Users\Shared\Documents\erw-w2-c906\package\tests\test_erw.py:137: ERWLicenseWarning: datacenter_facilities is not public (unsettled): Amazon Web Services; Bloomberg; Data Center Dynamics; Data Center Frontier; Data Center Knowledge; Digital Realty; Energy-Storage.news; Equinix; Financial Times; Google; Hart Energy; Heatmap News; ISO-NE; Latitude Media; MISO; Meta; Microsoft; NYISO; Natural Gas Intelligence; OilPrice.com; Oracle; POWER Magazine; Reuters; Switch; Utility Dive; Vantage Data Centers; WSJ's terms ask for written permission, which the ERW has not recorded (license needed since 2026-10-21). Read from local files in C:\Users\Shared\Documents\erw-w2-c906\warehouse\output, the reader's own copy under its own license.
+    df = erw.fetch(name)
+
+tests/test_erw.py::test_fetch_row_count_matches_coverage_md[datacenter_operator_sites]
+  C:\Users\Shared\Documents\erw-w2-c906\package\tests\test_erw.py:137: ERWLicenseWarning: datacenter_operator_sites is not public (unsettled): Amazon Web Services; Digital Realty; Equinix; Google; Meta; Microsoft; Oracle; Switch; Vantage Data Centers's terms ask for written permission, which the ERW has not recorded (license needed since 2026-10-21). Read from local files in C:\Users\Shared\Documents\erw-w2-c906\warehouse\output, the reader's own copy under its own license.
+    df = erw.fetch(name)
+
+tests/test_erw.py::test_fetch_row_count_matches_coverage_md[datacenter_projects]
+  C:\Users\Shared\Documents\erw-w2-c906\package\tests\test_erw.py:137: ERWLicenseWarning: datacenter_projects is not public (unsettled): Bloomberg; Data Center Dynamics; Data Center Frontier; Data Center Knowledge; Energy-Storage.news; Financial Times; Hart Energy; Heatmap News; Latitude Media; Natural Gas Intelligence; OilPrice.com; POWER Magazine; Reuters; Utility Dive; WSJ's terms ask for written permission, which the ERW has not recorded (license needed since 2026-10-21). Read from local files in C:\Users\Shared\Documents\erw-w2-c906\warehouse\output, the reader's own copy under its own license.
+    df = erw.fetch(name)
+
+tests/test_erw.py::test_fetch_row_count_matches_coverage_md[datacenter_projects_evidence]
+  C:\Users\Shared\Documents\erw-w2-c906\package\tests\test_erw.py:137: ERWLicenseWarning: datacenter_projects_evidence is not public (internal): The ERW holds it for its own use only (needs written permission); it is never redistributed. Read from local files in C:\Users\Shared\Documents\erw-w2-c906\warehouse\output, the reader's own copy under its own license.
+    df = erw.fetch(name)
+
+tests/test_erw.py::test_fetch_row_count_matches_coverage_md[datacenter_queue_positions]
+  C:\Users\Shared\Documents\erw-w2-c906\package\tests\test_erw.py:137: ERWLicenseWarning: datacenter_queue_positions is not public (unsettled): ISO-NE; MISO; NYISO's terms ask for written permission, which the ERW has not recorded (license needed since 2026-10-21). Read from local files in C:\Users\Shared\Documents\erw-w2-c906\warehouse\output, the reader's own copy under its own license.
+    df = erw.fetch(name)
+
+tests/test_erw.py::test_fetch_row_count_matches_coverage_md[news_index]
+  C:\Users\Shared\Documents\erw-w2-c906\package\tests\test_erw.py:137: ERWLicenseWarning: news_index is not public (unsettled): ANS Nuclear Newswire; Bloomberg; Canary Media; CivicPlus; Data Center Dynamics; Data Center Frontier; Data Center Knowledge; Electrek; Energy-Storage.news; Financial Times; Hart Energy; Heatmap News; Hydrogen Insight; ISO-NE; JPT; LNG Prime; Latitude Media; MISO; NYISO; Natural Gas Intelligence; OilPrice.com; POWER Magazine; Public Utility Commission of Texas; Reuters; Rigzone; T&D World; Utility Dive; WSJ; pv magazine USA's terms ask for written permission, which the ERW has not recorded (license needed since 2026-10-21). Read from local files in C:\Users\Shared\Documents\erw-w2-c906\warehouse\output, the reader's own copy under its own license.
+    df = erw.fetch(name)
+
+tests/test_erw.py::test_fetch_row_count_matches_coverage_md[news_stories]
+  C:\Users\Shared\Documents\erw-w2-c906\package\tests\test_erw.py:137: ERWLicenseWarning: news_stories is not public (internal): The ERW holds it for its own use only (needs written permission); it is never redistributed. Read from local files in C:\Users\Shared\Documents\erw-w2-c906\warehouse\output, the reader's own copy under its own license.
+    df = erw.fetch(name)
+
+tests/test_erw.py::test_fetch_list_returns_dict
+  C:\Users\Shared\Documents\erw-w2-c906\package\tests\test_erw.py:160: ERWLicenseWarning: datacenter_facilities is not public (unsettled): Amazon Web Services; Bloomberg; Data Center Dynamics; Data Center Frontier; Data Center Knowledge; Digital Realty; Energy-Storage.news; Equinix; Financial Times; Google; Hart Energy; Heatmap News; ISO-NE; Latitude Media; MISO; Meta; Microsoft; NYISO; Natural Gas Intelligence; OilPrice.com; Oracle; POWER Magazine; Reuters; Switch; Utility Dive; Vantage Data Centers; WSJ's terms ask for written permission, which the ERW has not recorded (license needed since 2026-10-21). Read from local files in C:\Users\Shared\Documents\erw-w2-c906\warehouse\output, the reader's own copy under its own license.
+    got = erw.fetch(names)
+
+tests/test_erw.py::test_fetch_list_returns_dict
+  C:\Users\Shared\Documents\erw-w2-c906\package\tests\test_erw.py:160: ERWLicenseWarning: datacenter_operator_sites is not public (unsettled): Amazon Web Services; Digital Realty; Equinix; Google; Meta; Microsoft; Oracle; Switch; Vantage Data Centers's terms ask for written permission, which the ERW has not recorded (license needed since 2026-10-21). Read from local files in C:\Users\Shared\Documents\erw-w2-c906\warehouse\output, the reader's own copy under its own license.
+    got = erw.fetch(names)
+
+tests/test_erw.py::test_fetch_list_returns_dict
+  C:\Users\Shared\Documents\erw-w2-c906\package\tests\test_erw.py:160: ERWLicenseWarning: datacenter_projects is not public (unsettled): Bloomberg; Data Center Dynamics; Data Center Frontier; Data Center Knowledge; Energy-Storage.news; Financial Times; Hart Energy; Heatmap News; Latitude Media; Natural Gas Intelligence; OilPrice.com; POWER Magazine; Reuters; Utility Dive; WSJ's terms ask for written permission, which the ERW has not recorded (license needed since 2026-10-21). Read from local files in C:\Users\Shared\Documents\erw-w2-c906\warehouse\output, the reader's own copy under its own license.
+    got = erw.fetch(names)
+
+tests/test_erw.py::test_sources_names_reports_and_every_row_url[datacenter_facilities]
+  C:\Users\Shared\Documents\erw-w2-c906\package\tests\test_erw.py:239: ERWLicenseWarning: datacenter_facilities is not public (unsettled): Amazon Web Services; Bloomberg; Data Center Dynamics; Data Center Frontier; Data Center Knowledge; Digital Realty; Energy-Storage.news; Equinix; Financial Times; Google; Hart Energy; Heatmap News; ISO-NE; Latitude Media; MISO; Meta; Microsoft; NYISO; Natural Gas Intelligence; OilPrice.com; Oracle; POWER Magazine; Reuters; Switch; Utility Dive; Vantage Data Centers; WSJ's terms ask for written permission, which the ERW has not recorded (license needed since 2026-10-21). Read from local files in C:\Users\Shared\Documents\erw-w2-c906\warehouse\output, the reader's own copy under its own license.
+    df = erw.fetch(name)
+
+tests/test_erw.py::test_sources_names_reports_and_every_row_url[datacenter_operator_sites]
+  C:\Users\Shared\Documents\erw-w2-c906\package\tests\test_erw.py:239: ERWLicenseWarning: datacenter_operator_sites is not public (unsettled): Amazon Web Services; Digital Realty; Equinix; Google; Meta; Microsoft; Oracle; Switch; Vantage Data Centers's terms ask for written permission, which the ERW has not recorded (license needed since 2026-10-21). Read from local files in C:\Users\Shared\Documents\erw-w2-c906\warehouse\output, the reader's own copy under its own license.
+    df = erw.fetch(name)
+
+tests/test_erw.py::test_sources_names_reports_and_every_row_url[datacenter_projects]
+  C:\Users\Shared\Documents\erw-w2-c906\package\tests\test_erw.py:239: ERWLicenseWarning: datacenter_projects is not public (unsettled): Bloomberg; Data Center Dynamics; Data Center Frontier; Data Center Knowledge; Energy-Storage.news; Financial Times; Hart Energy; Heatmap News; Latitude Media; Natural Gas Intelligence; OilPrice.com; POWER Magazine; Reuters; Utility Dive; WSJ's terms ask for written permission, which the ERW has not recorded (license needed since 2026-10-21). Read from local files in C:\Users\Shared\Documents\erw-w2-c906\warehouse\output, the reader's own copy under its own license.
+    df = erw.fetch(name)
+
+tests/test_erw.py::test_sources_names_reports_and_every_row_url[datacenter_projects_evidence]
+  C:\Users\Shared\Documents\erw-w2-c906\package\tests\test_erw.py:239: ERWLicenseWarning: datacenter_projects_evidence is not public (internal): The ERW holds it for its own use only (needs written permission); it is never redistributed. Read from local files in C:\Users\Shared\Documents\erw-w2-c906\warehouse\output, the reader's own copy under its own license.
+    df = erw.fetch(name)
+
+tests/test_erw.py::test_sources_names_reports_and_every_row_url[datacenter_queue_positions]
+  C:\Users\Shared\Documents\erw-w2-c906\package\tests\test_erw.py:239: ERWLicenseWarning: datacenter_queue_positions is not public (unsettled): ISO-NE; MISO; NYISO's terms ask for written permission, which the ERW has not recorded (license needed since 2026-10-21). Read from local files in C:\Users\Shared\Documents\erw-w2-c906\warehouse\output, the reader's own copy under its own license.
+    df = erw.fetch(name)
+
+tests/test_erw.py::test_sources_names_reports_and_every_row_url[news_index]
+  C:\Users\Shared\Documents\erw-w2-c906\package\tests\test_erw.py:239: ERWLicenseWarning: news_index is not public (unsettled): ANS Nuclear Newswire; Bloomberg; Canary Media; CivicPlus; Data Center Dynamics; Data Center Frontier; Data Center Knowledge; Electrek; Energy-Storage.news; Financial Times; Hart Energy; Heatmap News; Hydrogen Insight; ISO-NE; JPT; LNG Prime; Latitude Media; MISO; NYISO; Natural Gas Intelligence; OilPrice.com; POWER Magazine; Public Utility Commission of Texas; Reuters; Rigzone; T&D World; Utility Dive; WSJ; pv magazine USA's terms ask for written permission, which the ERW has not recorded (license needed since 2026-10-21). Read from local files in C:\Users\Shared\Documents\erw-w2-c906\warehouse\output, the reader's own copy under its own license.
+    df = erw.fetch(name)
+
+tests/test_erw.py::test_sources_names_reports_and_every_row_url[news_stories]
+  C:\Users\Shared\Documents\erw-w2-c906\package\tests\test_erw.py:239: ERWLicenseWarning: news_stories is not public (internal): The ERW holds it for its own use only (needs written permission); it is never redistributed. Read from local files in C:\Users\Shared\Documents\erw-w2-c906\warehouse\output, the reader's own copy under its own license.
+    df = erw.fetch(name)
+
+tests/test_erw.py::test_info_summary_and_table
+tests/test_erw.py::test_entities_table_types_provenance_and_rules[datacenter_facilities]
+  C:\Users\Shared\Documents\erw-w2-c906\package\src\erw\api.py:1018: ERWLicenseWarning: datacenter_facilities is not public (unsettled): Amazon Web Services; Bloomberg; Data Center Dynamics; Data Center Frontier; Data Center Knowledge; Digital Realty; Energy-Storage.news; Equinix; Financial Times; Google; Hart Energy; Heatmap News; ISO-NE; Latitude Media; MISO; Meta; Microsoft; NYISO; Natural Gas Intelligence; OilPrice.com; Oracle; POWER Magazine; Reuters; Switch; Utility Dive; Vantage Data Centers; WSJ's terms ask for written permission, which the ERW has not recorded (license needed since 2026-10-21). Read from local files in C:\Users\Shared\Documents\erw-w2-c906\warehouse\output, the reader's own copy under its own license.
+    df = fetch(name)
+
+tests/test_erw.py::test_license_column_and_filter
+tests/test_erw.py::test_source_registry_covers_every_source_in_every_table
+  C:\Users\Shared\Documents\erw-w2-c906\package\tests\test_erw.py:761: ERWLicenseWarning: datacenter_facilities is not public (unsettled): Amazon Web Services; Bloomberg; Data Center Dynamics; Data Center Frontier; Data Center Knowledge; Digital Realty; Energy-Storage.news; Equinix; Financial Times; Google; Hart Energy; Heatmap News; ISO-NE; Latitude Media; MISO; Meta; Microsoft; NYISO; Natural Gas Intelligence; OilPrice.com; Oracle; POWER Magazine; Reuters; Switch; Utility Dive; Vantage Data Centers; WSJ's terms ask for written permission, which the ERW has not recorded (license needed since 2026-10-21). Read from local files in C:\Users\Shared\Documents\erw-w2-c906\warehouse\output, the reader's own copy under its own license.
+    df = erw.fetch(name)
+
+tests/test_erw.py::test_license_column_and_filter
+tests/test_erw.py::test_source_registry_covers_every_source_in_every_table
+  C:\Users\Shared\Documents\erw-w2-c906\package\tests\test_erw.py:761: ERWLicenseWarning: datacenter_operator_sites is not public (unsettled): Amazon Web Services; Digital Realty; Equinix; Google; Meta; Microsoft; Oracle; Switch; Vantage Data Centers's terms ask for written permission, which the ERW has not recorded (license needed since 2026-10-21). Read from local files in C:\Users\Shared\Documents\erw-w2-c906\warehouse\output, the reader's own copy under its own license.
+    df = erw.fetch(name)
+
+tests/test_erw.py::test_license_column_and_filter
+tests/test_erw.py::test_source_registry_covers_every_source_in_every_table
+  C:\Users\Shared\Documents\erw-w2-c906\package\tests\test_erw.py:761: ERWLicenseWarning: datacenter_projects is not public (unsettled): Bloomberg; Data Center Dynamics; Data Center Frontier; Data Center Knowledge; Energy-Storage.news; Financial Times; Hart Energy; Heatmap News; Latitude Media; Natural Gas Intelligence; OilPrice.com; POWER Magazine; Reuters; Utility Dive; WSJ's terms ask for written permission, which the ERW has not recorded (license needed since 2026-10-21). Read from local files in C:\Users\Shared\Documents\erw-w2-c906\warehouse\output, the reader's own copy under its own license.
+    df = erw.fetch(name)
+
+tests/test_erw.py::test_license_column_and_filter
+tests/test_erw.py::test_source_registry_covers_every_source_in_every_table
+  C:\Users\Shared\Documents\erw-w2-c906\package\tests\test_erw.py:761: ERWLicenseWarning: datacenter_projects_evidence is not public (internal): The ERW holds it for its own use only (needs written permission); it is never redistributed. Read from local files in C:\Users\Shared\Documents\erw-w2-c906\warehouse\output, the reader's own copy under its own license.
+    df = erw.fetch(name)
+
+tests/test_erw.py::test_license_column_and_filter
+tests/test_erw.py::test_source_registry_covers_every_source_in_every_table
+  C:\Users\Shared\Documents\erw-w2-c906\package\tests\test_erw.py:761: ERWLicenseWarning: datacenter_queue_positions is not public (unsettled): ISO-NE; MISO; NYISO's terms ask for written permission, which the ERW has not recorded (license needed since 2026-10-21). Read from local files in C:\Users\Shared\Documents\erw-w2-c906\warehouse\output, the reader's own copy under its own license.
+    df = erw.fetch(name)
+
+tests/test_erw.py::test_license_column_and_filter
+tests/test_erw.py::test_source_registry_covers_every_source_in_every_table
+  C:\Users\Shared\Documents\erw-w2-c906\package\tests\test_erw.py:761: ERWLicenseWarning: news_index is not public (unsettled): ANS Nuclear Newswire; Bloomberg; Canary Media; CivicPlus; Data Center Dynamics; Data Center Frontier; Data Center Knowledge; Electrek; Energy-Storage.news; Financial Times; Hart Energy; Heatmap News; Hydrogen Insight; ISO-NE; JPT; LNG Prime; Latitude Media; MISO; NYISO; Natural Gas Intelligence; OilPrice.com; POWER Magazine; Public Utility Commission of Texas; Reuters; Rigzone; T&D World; Utility Dive; WSJ; pv magazine USA's terms ask for written permission, which the ERW has not recorded (license needed since 2026-10-21). Read from local files in C:\Users\Shared\Documents\erw-w2-c906\warehouse\output, the reader's own copy under its own license.
+    df = erw.fetch(name)
+
+tests/test_erw.py::test_license_column_and_filter
+tests/test_erw.py::test_source_registry_covers_every_source_in_every_table
+  C:\Users\Shared\Documents\erw-w2-c906\package\tests\test_erw.py:761: ERWLicenseWarning: news_stories is not public (internal): The ERW holds it for its own use only (needs written permission); it is never redistributed. Read from local files in C:\Users\Shared\Documents\erw-w2-c906\warehouse\output, the reader's own copy under its own license.
+    df = erw.fetch(name)
+
+tests/test_erw.py::test_events_table_types_subset_and_provenance[datacenter_projects_evidence]
+  C:\Users\Shared\Documents\erw-w2-c906\package\tests\test_erw.py:416: ERWLicenseWarning: datacenter_projects_evidence is not public (internal): The ERW holds it for its own use only (needs written permission); it is never redistributed. Read from local files in C:\Users\Shared\Documents\erw-w2-c906\warehouse\output, the reader's own copy under its own license.
+    df = erw.fetch(name)
+
+tests/test_erw.py::test_events_table_types_subset_and_provenance[datacenter_projects_evidence]
+  C:\Users\Shared\Documents\erw-w2-c906\package\tests\test_erw.py:425: ERWLicenseWarning: datacenter_projects_evidence is not public (internal): The ERW holds it for its own use only (needs written permission); it is never redistributed. Read from local files in C:\Users\Shared\Documents\erw-w2-c906\warehouse\output, the reader's own copy under its own license.
+    sub = erw.fetch(name, start=t0, end=t1 + pd.Timedelta(seconds=1))
+
+tests/test_erw.py::test_events_table_types_subset_and_provenance[datacenter_projects_evidence]
+  C:\Users\Shared\Documents\erw-w2-c906\package\tests\test_erw.py:428: ERWLicenseWarning: datacenter_projects_evidence is not public (internal): The ERW holds it for its own use only (needs written permission); it is never redistributed. Read from local files in C:\Users\Shared\Documents\erw-w2-c906\warehouse\output, the reader's own copy under its own license.
+    assert set(erw.fetch(name, node=outlet)["source"]) == {outlet}
+
+tests/test_erw.py::test_events_table_types_subset_and_provenance[news_index]
+  C:\Users\Shared\Documents\erw-w2-c906\package\tests\test_erw.py:416: ERWLicenseWarning: news_index is not public (unsettled): ANS Nuclear Newswire; Bloomberg; Canary Media; CivicPlus; Data Center Dynamics; Data Center Frontier; Data Center Knowledge; Electrek; Energy-Storage.news; Financial Times; Hart Energy; Heatmap News; Hydrogen Insight; ISO-NE; JPT; LNG Prime; Latitude Media; MISO; NYISO; Natural Gas Intelligence; OilPrice.com; POWER Magazine; Public Utility Commission of Texas; Reuters; Rigzone; T&D World; Utility Dive; WSJ; pv magazine USA's terms ask for written permission, which the ERW has not recorded (license needed since 2026-10-21). Read from local files in C:\Users\Shared\Documents\erw-w2-c906\warehouse\output, the reader's own copy under its own license.
+    df = erw.fetch(name)
+
+tests/test_erw.py::test_events_table_types_subset_and_provenance[news_index]
+  C:\Users\Shared\Documents\erw-w2-c906\package\tests\test_erw.py:425: ERWLicenseWarning: news_index is not public (unsettled): ANS Nuclear Newswire; Bloomberg; Canary Media; CivicPlus; Data Center Dynamics; Data Center Frontier; Data Center Knowledge; Electrek; Energy-Storage.news; Financial Times; Hart Energy; Heatmap News; Hydrogen Insight; ISO-NE; JPT; LNG Prime; Latitude Media; MISO; NYISO; Natural Gas Intelligence; OilPrice.com; POWER Magazine; Public Utility Commission of Texas; Reuters; Rigzone; T&D World; Utility Dive; WSJ; pv magazine USA's terms ask for written permission, which the ERW has not recorded (license needed since 2026-10-21). Read from local files in C:\Users\Shared\Documents\erw-w2-c906\warehouse\output, the reader's own copy under its own license.
+    sub = erw.fetch(name, start=t0, end=t1 + pd.Timedelta(seconds=1))
+
+tests/test_erw.py::test_events_table_types_subset_and_provenance[news_index]
+  C:\Users\Shared\Documents\erw-w2-c906\package\tests\test_erw.py:428: ERWLicenseWarning: news_index is not public (unsettled): ANS Nuclear Newswire; Bloomberg; Canary Media; CivicPlus; Data Center Dynamics; Data Center Frontier; Data Center Knowledge; Electrek; Energy-Storage.news; Financial Times; Hart Energy; Heatmap News; Hydrogen Insight; ISO-NE; JPT; LNG Prime; Latitude Media; MISO; NYISO; Natural Gas Intelligence; OilPrice.com; POWER Magazine; Public Utility Commission of Texas; Reuters; Rigzone; T&D World; Utility Dive; WSJ; pv magazine USA's terms ask for written permission, which the ERW has not recorded (license needed since 2026-10-21). Read from local files in C:\Users\Shared\Documents\erw-w2-c906\warehouse\output, the reader's own copy under its own license.
+    assert set(erw.fetch(name, node=outlet)["source"]) == {outlet}
+
+tests/test_erw.py::test_events_table_types_subset_and_provenance[news_stories]
+  C:\Users\Shared\Documents\erw-w2-c906\package\tests\test_erw.py:416: ERWLicenseWarning: news_stories is not public (internal): The ERW holds it for its own use only (needs written permission); it is never redistributed. Read from local files in C:\Users\Shared\Documents\erw-w2-c906\warehouse\output, the reader's own copy under its own license.
+    df = erw.fetch(name)
+
+tests/test_erw.py::test_events_table_types_subset_and_provenance[news_stories]
+  C:\Users\Shared\Documents\erw-w2-c906\package\tests\test_erw.py:425: ERWLicenseWarning: news_stories is not public (internal): The ERW holds it for its own use only (needs written permission); it is never redistributed. Read from local files in C:\Users\Shared\Documents\erw-w2-c906\warehouse\output, the reader's own copy under its own license.
+    sub = erw.fetch(name, start=t0, end=t1 + pd.Timedelta(seconds=1))
+
+tests/test_erw.py::test_events_table_types_subset_and_provenance[news_stories]
+  C:\Users\Shared\Documents\erw-w2-c906\package\tests\test_erw.py:428: ERWLicenseWarning: news_stories is not public (internal): The ERW holds it for its own use only (needs written permission); it is never redistributed. Read from local files in C:\Users\Shared\Documents\erw-w2-c906\warehouse\output, the reader's own copy under its own license.
+    assert set(erw.fetch(name, node=outlet)["source"]) == {outlet}
+
+tests/test_erw.py::test_entities_table_types_provenance_and_rules[datacenter_facilities]
+  C:\Users\Shared\Documents\erw-w2-c906\package\tests\test_erw.py:554: ERWLicenseWarning: datacenter_facilities is not public (unsettled): Amazon Web Services; Bloomberg; Data Center Dynamics; Data Center Frontier; Data Center Knowledge; Digital Realty; Energy-Storage.news; Equinix; Financial Times; Google; Hart Energy; Heatmap News; ISO-NE; Latitude Media; MISO; Meta; Microsoft; NYISO; Natural Gas Intelligence; OilPrice.com; Oracle; POWER Magazine; Reuters; Switch; Utility Dive; Vantage Data Centers; WSJ's terms ask for written permission, which the ERW has not recorded (license needed since 2026-10-21). Read from local files in C:\Users\Shared\Documents\erw-w2-c906\warehouse\output, the reader's own copy under its own license.
+    df = erw.fetch(name)
+
+tests/test_erw.py::test_entities_table_types_provenance_and_rules[datacenter_facilities]
+  C:\Users\Shared\Documents\erw-w2-c906\package\tests\test_erw.py:571: ERWLicenseWarning: datacenter_facilities is not public (unsettled): Amazon Web Services; Bloomberg; Data Center Dynamics; Data Center Frontier; Data Center Knowledge; Digital Realty; Energy-Storage.news; Equinix; Financial Times; Google; Hart Energy; Heatmap News; ISO-NE; Latitude Media; MISO; Meta; Microsoft; NYISO; Natural Gas Intelligence; OilPrice.com; Oracle; POWER Magazine; Reuters; Switch; Utility Dive; Vantage Data Centers; WSJ's terms ask for written permission, which the ERW has not recorded (license needed since 2026-10-21). Read from local files in C:\Users\Shared\Documents\erw-w2-c906\warehouse\output, the reader's own copy under its own license.
+    assert erw.fetch(name, node=one)["entity_id"].tolist() == [one]
+
+tests/test_erw.py::test_entities_table_types_provenance_and_rules[datacenter_operator_sites]
+  C:\Users\Shared\Documents\erw-w2-c906\package\tests\test_erw.py:554: ERWLicenseWarning: datacenter_operator_sites is not public (unsettled): Amazon Web Services; Digital Realty; Equinix; Google; Meta; Microsoft; Oracle; Switch; Vantage Data Centers's terms ask for written permission, which the ERW has not recorded (license needed since 2026-10-21). Read from local files in C:\Users\Shared\Documents\erw-w2-c906\warehouse\output, the reader's own copy under its own license.
+    df = erw.fetch(name)
+
+tests/test_erw.py::test_entities_table_types_provenance_and_rules[datacenter_operator_sites]
+  C:\Users\Shared\Documents\erw-w2-c906\package\tests\test_erw.py:571: ERWLicenseWarning: datacenter_operator_sites is not public (unsettled): Amazon Web Services; Digital Realty; Equinix; Google; Meta; Microsoft; Oracle; Switch; Vantage Data Centers's terms ask for written permission, which the ERW has not recorded (license needed since 2026-10-21). Read from local files in C:\Users\Shared\Documents\erw-w2-c906\warehouse\output, the reader's own copy under its own license.
+    assert erw.fetch(name, node=one)["entity_id"].tolist() == [one]
+
+tests/test_erw.py::test_entities_table_types_provenance_and_rules[datacenter_operator_sites]
+  C:\Users\Shared\Documents\erw-w2-c906\package\src\erw\api.py:1018: ERWLicenseWarning: datacenter_operator_sites is not public (unsettled): Amazon Web Services; Digital Realty; Equinix; Google; Meta; Microsoft; Oracle; Switch; Vantage Data Centers's terms ask for written permission, which the ERW has not recorded (license needed since 2026-10-21). Read from local files in C:\Users\Shared\Documents\erw-w2-c906\warehouse\output, the reader's own copy under its own license.
+    df = fetch(name)
+
+tests/test_erw.py::test_entities_table_types_provenance_and_rules[datacenter_projects]
+  C:\Users\Shared\Documents\erw-w2-c906\package\tests\test_erw.py:554: ERWLicenseWarning: datacenter_projects is not public (unsettled): Bloomberg; Data Center Dynamics; Data Center Frontier; Data Center Knowledge; Energy-Storage.news; Financial Times; Hart Energy; Heatmap News; Latitude Media; Natural Gas Intelligence; OilPrice.com; POWER Magazine; Reuters; Utility Dive; WSJ's terms ask for written permission, which the ERW has not recorded (license needed since 2026-10-21). Read from local files in C:\Users\Shared\Documents\erw-w2-c906\warehouse\output, the reader's own copy under its own license.
+    df = erw.fetch(name)
+
+tests/test_erw.py::test_entities_table_types_provenance_and_rules[datacenter_projects]
+  C:\Users\Shared\Documents\erw-w2-c906\package\tests\test_erw.py:571: ERWLicenseWarning: datacenter_projects is not public (unsettled): Bloomberg; Data Center Dynamics; Data Center Frontier; Data Center Knowledge; Energy-Storage.news; Financial Times; Hart Energy; Heatmap News; Latitude Media; Natural Gas Intelligence; OilPrice.com; POWER Magazine; Reuters; Utility Dive; WSJ's terms ask for written permission, which the ERW has not recorded (license needed since 2026-10-21). Read from local files in C:\Users\Shared\Documents\erw-w2-c906\warehouse\output, the reader's own copy under its own license.
+    assert erw.fetch(name, node=one)["entity_id"].tolist() == [one]
+
+tests/test_erw.py::test_entities_table_types_provenance_and_rules[datacenter_projects]
+  C:\Users\Shared\Documents\erw-w2-c906\package\src\erw\api.py:1018: ERWLicenseWarning: datacenter_projects is not public (unsettled): Bloomberg; Data Center Dynamics; Data Center Frontier; Data Center Knowledge; Energy-Storage.news; Financial Times; Hart Energy; Heatmap News; Latitude Media; Natural Gas Intelligence; OilPrice.com; POWER Magazine; Reuters; Utility Dive; WSJ's terms ask for written permission, which the ERW has not recorded (license needed since 2026-10-21). Read from local files in C:\Users\Shared\Documents\erw-w2-c906\warehouse\output, the reader's own copy under its own license.
+    df = fetch(name)
+
+tests/test_erw.py::test_entities_table_types_provenance_and_rules[datacenter_queue_positions]
+  C:\Users\Shared\Documents\erw-w2-c906\package\tests\test_erw.py:554: ERWLicenseWarning: datacenter_queue_positions is not public (unsettled): ISO-NE; MISO; NYISO's terms ask for written permission, which the ERW has not recorded (license needed since 2026-10-21). Read from local files in C:\Users\Shared\Documents\erw-w2-c906\warehouse\output, the reader's own copy under its own license.
+    df = erw.fetch(name)
+
+tests/test_erw.py::test_entities_table_types_provenance_and_rules[datacenter_queue_positions]
+  C:\Users\Shared\Documents\erw-w2-c906\package\tests\test_erw.py:571: ERWLicenseWarning: datacenter_queue_positions is not public (unsettled): ISO-NE; MISO; NYISO's terms ask for written permission, which the ERW has not recorded (license needed since 2026-10-21). Read from local files in C:\Users\Shared\Documents\erw-w2-c906\warehouse\output, the reader's own copy under its own license.
+    assert erw.fetch(name, node=one)["entity_id"].tolist() == [one]
+
+tests/test_erw.py::test_entities_table_types_provenance_and_rules[datacenter_queue_positions]
+  C:\Users\Shared\Documents\erw-w2-c906\package\src\erw\api.py:1018: ERWLicenseWarning: datacenter_queue_positions is not public (unsettled): ISO-NE; MISO; NYISO's terms ask for written permission, which the ERW has not recorded (license needed since 2026-10-21). Read from local files in C:\Users\Shared\Documents\erw-w2-c906\warehouse\output, the reader's own copy under its own license.
+    df = fetch(name)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+571 passed, 139 skipped, 53 warnings in 62.28s (0:01:02)

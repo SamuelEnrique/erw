@@ -1,0 +1,30 @@
+SAME   answered | In the hours CAISO curtailed solar or wind in 2021, what was the day-ahead price and the grid's CO2 rate, against the other hours?
+SAME   answered | When CAISO was curtailing wind or solar in 2021, what did day-ahead power cost and how much CO2 did the grid emit per MWh, compared with the rest of the hours?
+SAME   answered | For California's grid operator CAISO in 2021: the average day-ahead price and the carbon intensity of the grid in the hours with solar or wind curtailment, against the hours without.
+SAME   answered | What would a 50 MW load that ran only in the hours CAISO curtailed in 2021 have paid for day-ahead energy, and how many tons of CO2 would it have carried, against the same load in every hour?
+SAME   answered | At which hours of the day did CAISO curtail the most wind and solar in 2021, and what was the day-ahead price in those hours?
+SAME   answered | At which hours of the day did CAISO curtail the most solar in 2021?
+SAME   answered | In the hours CAISO curtailed more than 5 MWh of wind or solar in 2021, what was the day-ahead price?
+SAME   answered | What was the day-ahead price when CAISO was curtailing solar in 2021?
+SAME   answered | In the hours CAISO curtailed wind or solar in 2021, what was the average day-ahead price at SP15?
+SAME   answered | In the hours CAISO curtailed solar in 2021, what was the grid's CO2 rate?
+SAME   answered | What would a 50 MW load that ran only in the hours CAISO curtailed in 2021 have paid, and how many tons of CO2 at the average and the marginal rate?
+SAME   refused | In the hours CAISO curtailed solar in 2021, what was the median day-ahead price?
+SAME   refused | In the hours CAISO curtailed solar in 2021, what was the highest day-ahead price?
+SAME   refused | In the hours CAISO curtailed solar in June 2021, what was the day-ahead price?
+SAME   refused | In the hours CAISO curtailed solar in 2021, how often was the day-ahead price negative?
+SAME   refused | In the hours ERCOT curtailed solar in 2021, what was the day-ahead price?
+SAME   refused | How many hours of 2021 had a day-ahead price at or below zero at SP15 while CAISO was curtailing solar?
+SAME   answered | How many hours of 2021 had a negative day-ahead price at CAISO's SP15, and in how many of them was CAISO curtailing solar?
+SAME   answered | How many hours of 2021 had a day-ahead price below zero at SP15, and how many of those were hours in which CAISO curtailed solar?
+SAME   answered | Of the hours in 2021 with a negative day-ahead price at SP15, how many were hours in which CAISO curtailed solar?
+SAME   answered | How many hours of 2021 had a day-ahead price below zero while CAISO was curtailing wind or solar?
+SAME   answered | How many hours of 2021 had a negative day-ahead price at SP15, and in how many of them was CAISO curtailing wind?
+SAME   answered | How many hours of 2021 had a negative day-ahead price at SP15, and in how many of them was CAISO curtailing more than 15 MWh of solar?
+SAME   answered | How many hours of 2021 had a negative day-ahead price at NP15, and in how many of them was CAISO curtailing solar?
+SAME   answered | In the hours CAISO curtailed solar or wind in 2021, what was the day-ahead price and the grid's CO2 rate, against the other hours?
+SAME   answered | In the hours CAISO curtailed wind or solar over the last twelve months, what was the day-ahead price and the grid's CO2 rate?
+same: 26 | differ: 0
+PY the same but for added lines: True | lines added to PY: 3
+do file the same but for added lines: True | lines added: 12
+TITLE the same: True | EXAMPLE the same: True | ASKS the same: False | MATCH, AVOID the same: True | TABLES the same: True

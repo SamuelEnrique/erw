@@ -110,8 +110,10 @@ class Split(unittest.TestCase):
         for q, mod, why in (
                 ("How many MWh of wind and solar did SPP curtail in 2025?", q_curtailment_year, "no comparison word"),
                 ("How much wind and solar did CAISO curtail in 2025, in MWh, against the year before?", q_curtailment_year, "no second side"),
-                ("How much wind and solar did CAISO curtail in 2025, against 2024?", q_curtailment_year, "a year is not a side"),
-                ("How many MWh of wind and solar did SPP and CAISO curtail in 2025, against 2024?", q_curtailment_year, "two entities before the comparison word"),
+                # session 23059: "in 2025, against 2024" is now split by year for the yearly curtailment answer (YEAR_SIDES); pinned in that
+                # session's test, and taken out of this list
+                # session 23059: "SPP and CAISO ... in 2025, against 2024" is split by year now (each year side names both grids, and the
+                # answer refuses two grids by name when asked); taken out of this list
                 ("How many MWh did SPP and California curtail in 2025, against CAISO?", q_curtailment_year, "two entities before the comparison word"),
                 ("How many MW of batteries were operating in Texas, against California and against Arizona and against Nevada?", q_battery_capacity, "four sides"),
                 ("What was the average day-ahead price at SPP's South hub in 2025, against its North hub in 2024?", q_spp_hub_year, "a later side with a year of its own"),
@@ -127,9 +129,9 @@ class Split(unittest.TestCase):
 
     def test_only_the_checked_answers_declare_sides(self):
         declared = sorted(m for m in engine.MODULES if getattr(engine.load(m), "SIDES", None))
-        self.assertEqual(declared, ["q_battery_capacity", "q_battery_fleet_years", "q_capacity_by_technology", "q_curtailment_year", "q_ercot_hub_price", "q_hub_price_year", "q_queue_mw", "q_retail_power",
-                                    "q_spp_hub_year"])      # sessions 23019 and 23020 added three
-        self.assertEqual(len(declared), 9)
+        self.assertEqual(declared, ["q_battery_capacity", "q_battery_fleet_years", "q_capacity_by_technology", "q_curtailment_days", "q_curtailment_year", "q_ercot_hub_price", "q_hub_price_year", "q_queue_mw", "q_retail_power",
+                                    "q_spp_hub_year"])      # sessions 23019 and 23020 added three; session 23055 the days answer (checked in its own test)
+        self.assertEqual(len(declared), 10)
         for m in declared:
             self.assertTrue(hasattr(engine.load(m), "SIDE_NUMBER"), m)
 

@@ -229,6 +229,7 @@ Script `runs/c900/ieso_waits.py` (its docstring is the method in full), output `
   rows duke-01 to duke-05: "not published"; its semiannual large-load reports to the North Carolina commission were
   searched then). Today's search found nothing newer.
 - **SPP's High Impact Large Load process**: no request-level list found published; SPP's own figures are aggregates.
+- **Douglas County PUD (Washington), session 21036 (15 December):** robots read first (everything allowed, no agent named), then its sitemap index, its page sitemap, the integrated resource planning page and the service policies and rates page (5 requests, `runs/c900/probe_e/`). No page is named for large loads, a queue or data centres, and the two pages name no request and no megawatts; they link only the August 2026 rate schedules and service policies and a 2024 draft resource plan. The sitemap lists no terms page. No list of load requests, so no wait. Its rate schedules are a lead for the large-load rules research, which holds Chelan's (13 November) and not Douglas's; not read here.
 
 ## PG&E (California): the data-center pipeline by stage, quarter by quarter (session 21018)
 

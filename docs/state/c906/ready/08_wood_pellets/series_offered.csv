@@ -1,0 +1,81 @@
+w,series_id,title,table_or_source,unit,span_or_freq,own_series,measure,trend_told,values_held
+W1,erw:eia_wood_pellets_monthly|eia_wood_pellets:export:US|export_price,price of US wood pellet exports in the month (EIA),eia_wood_pellets_monthly,USD/short_ton,2016-01-01 to 2026-05-01,yes,pellet export price,1,113
+W2,erw:eia_wood_pellets_monthly|eia_wood_pellets:sales:US-TOTAL|domestic_price,price of wood pellets sold in the US in the month (EIA),eia_wood_pellets_monthly,USD/short_ton,2016-01-01 to 2026-05-01,yes,pellet domestic price,2,125
+W3,erw:eia_wood_pellets_monthly|eia_wood_pellets:capacity:US-TOTAL|facilities,wood pellet facilities in the US in the month (EIA),eia_wood_pellets_monthly,count,2016-01-01 to 2026-05-01,yes,pellet plants,,125
+W4,erw:eia_wood_pellets_monthly|eia_wood_pellets:capacity:US-TOTAL|fte_employees,"fte employees, capacity, US-TOTAL",eia_wood_pellets_monthly,count,2016-01-01 to 2026-05-01,,,,125
+W5,erw:eia_wood_pellets_monthly|eia_wood_pellets:capacity:EAST|facilities,"facilities, capacity, EAST",eia_wood_pellets_monthly,count,2016-01-01 to 2026-05-01,,,,125
+W6,erw:eia_wood_pellets_monthly|eia_wood_pellets:capacity:EAST|fte_employees,"fte employees, capacity, EAST",eia_wood_pellets_monthly,count,2016-01-01 to 2026-05-01,,,,125
+W7,erw:eia_wood_pellets_monthly|eia_wood_pellets:capacity:SOUTH|facilities,"facilities, capacity, SOUTH",eia_wood_pellets_monthly,count,2016-01-01 to 2026-05-01,,,,125
+W8,erw:eia_wood_pellets_monthly|eia_wood_pellets:capacity:SOUTH|fte_employees,"fte employees, capacity, SOUTH",eia_wood_pellets_monthly,count,2016-01-01 to 2026-05-01,,,,125
+W9,erw:eia_wood_pellets_monthly|eia_wood_pellets:capacity:WEST|facilities,"facilities, capacity, WEST",eia_wood_pellets_monthly,count,2016-01-01 to 2026-05-01,,,,125
+W10,erw:eia_wood_pellets_monthly|eia_wood_pellets:capacity:WEST|fte_employees,"fte employees, capacity, WEST",eia_wood_pellets_monthly,count,2016-01-01 to 2026-05-01,,,,125
+W11,erw:eia_wood_pellets_monthly|eia_wood_pellets:sales:EAST|domestic_price,"domestic price, sales, EAST",eia_wood_pellets_monthly,USD/short_ton,2016-01-01 to 2026-05-01,,,,125
+W12,erw:eia_wood_pellets_monthly|eia_wood_pellets:sales:SOUTH|domestic_price,"domestic price, sales, SOUTH",eia_wood_pellets_monthly,USD/short_ton,2016-01-01 to 2026-05-01,,,,125
+W13,erw:eia_wood_pellets_monthly|eia_wood_pellets:sales:WEST|domestic_price,"domestic price, sales, WEST",eia_wood_pellets_monthly,USD/short_ton,2016-01-01 to 2026-05-01,,,,125
+W14,erw:eia_wood_pellets_monthly|eia_wood_pellets:feedstocks:RP|feedstock_cost,"feedstock cost, feedstocks, RP",eia_wood_pellets_monthly,USD/short_ton,2016-01-01 to 2026-05-01,,,,124
+W15,erw:eia_wood_pellets_monthly|eia_wood_pellets:feedstocks:SR|feedstock_cost,"feedstock cost, feedstocks, SR",eia_wood_pellets_monthly,USD/short_ton,2016-01-01 to 2026-05-01,,,,124
+W16,erw:eia_wood_pellets_monthly|eia_wood_pellets:feedstocks:WPMR|feedstock_cost,"feedstock cost, feedstocks, WPMR",eia_wood_pellets_monthly,USD/short_ton,2016-01-01 to 2026-05-01,,,,124
+W17,erw:eia_wood_pellets_monthly|eia_wood_pellets:feedstocks:OR|feedstock_cost,"feedstock cost, feedstocks, OR",eia_wood_pellets_monthly,USD/short_ton,2016-01-01 to 2026-02-01,,,,105
+W18,erw:eia_oxygenate_production_monthly|eia_oxygenate_production:M_EPOOXE_YOP_NUS_1|oxygenate_plant_production,"oxygenate plant production, M EPOOXE YOP NUS 1",eia_oxygenate_production_monthly,kbbl,1981-01-01 to 2026-07-01,,,,547
+W19,erw:eia_oxygenate_production_monthly|eia_oxygenate_production:M_EPOOXE_YOP_NUS_2|oxygenate_plant_production_per_day,"oxygenate plant production per day, M EPOOXE YOP NUS 2",eia_oxygenate_production_monthly,kbbl/d,1981-01-01 to 2026-07-01,,,,547
+W20,erw:eia_oxygenate_production_monthly|eia_oxygenate_production:M_EPOOXT_YOP_NUS_1|oxygenate_plant_production,"oxygenate plant production, M EPOOXT YOP NUS 1",eia_oxygenate_production_monthly,kbbl,2005-01-01 to 2025-12-01,,,,204
+W21,erw:eia_oxygenate_production_monthly|eia_oxygenate_production:M_EPOOXT_YOP_NUS_2|oxygenate_plant_production_per_day,"oxygenate plant production per day, M EPOOXT YOP NUS 2",eia_oxygenate_production_monthly,kbbl/d,2005-01-01 to 2025-12-01,,,,204
+W22,erw:eia_oxygenate_production_monthly|eia_oxygenate_production:M_EPOOXXFE_YOP_NUS_MBBLD|oxygenate_plant_production_per_day,"oxygenate plant production per day, M EPOOXXFE YOP NUS MBBLD",eia_oxygenate_production_monthly,kbbl/d,2010-01-01 to 2026-07-01,,,,199
+W23,erw:eia_oxygenate_production_monthly|eia_oxygenate_production:M_EPOOXXFE_YOP_NUS_MBBL|oxygenate_plant_production,"oxygenate plant production, M EPOOXXFE YOP NUS MBBL",eia_oxygenate_production_monthly,kbbl,2010-01-01 to 2026-07-01,,,,199
+W24,erw:eia_oxygenate_production_monthly|eia_oxygenate_production:M_EPOOXO_YNP_NUS_MBBLD|biofuels_plant_net_production_per_day,"biofuels plant net production per day, M EPOOXO YNP NUS MBBLD",eia_oxygenate_production_monthly,kbbl/d,2010-01-01 to 2025-12-01,,,,143
+W25,erw:eia_oxygenate_production_monthly|eia_oxygenate_production:M_EPOOXO_YNP_NUS_MBBL|biofuels_plant_net_production,"biofuels plant net production, M EPOOXO YNP NUS MBBL",eia_oxygenate_production_monthly,kbbl,2010-01-01 to 2025-12-01,,,,143
+W26,erw:eia_gas_trade_monthly|eia:N9133US2|export_volume,"US LNG exports in the month, all terminals (EIA)",eia_gas_trade_monthly,MMcf,2015-01-01 to 2026-09-01,,,,141
+W27,erw:frb_utility_output_monthly|frb_g17:B50001|production,"production, B50001",frb_utility_output_monthly,index,1919-01-01 to 2026-09-01,,,,1293
+W28,erw:frb_utility_output_monthly|frb_g17:G2211A2|production,"production, G2211A2",frb_utility_output_monthly,index,1939-01-01 to 2026-09-01,,,,1053
+W29,erw:eia_petroleum_supply_weekly|eia:WCRFPUS2|production,"production, WCRFPUS2",eia_petroleum_supply_weekly,kbbl/d,2010-01-01 to 2026-11-27,,,,883
+W30,erw:eia_petroleum_supply_weekly|eia:W_EPC0_FPF_R48_MBBLD|production,"production, W EPC0 FPF R48 MBBLD",eia_petroleum_supply_weekly,kbbl/d,2010-01-01 to 2026-11-27,,,,883
+W31,erw:eia_petroleum_supply_weekly|eia:W_EPC0_FPF_SAK_MBBLD|production,"production, W EPC0 FPF SAK MBBLD",eia_petroleum_supply_weekly,kbbl/d,2010-01-01 to 2026-11-27,,,,883
+W32,erw:frb_utility_output_monthly|frb_g17:B50089|production,"production, B50089",frb_utility_output_monthly,index,1967-01-01 to 2026-09-01,,,,717
+W33,erw:frb_utility_output_monthly|frb_g17:G22111|production,"production, G22111",frb_utility_output_monthly,index,1972-01-01 to 2026-09-01,,,,657
+W34,erw:frb_utility_output_monthly|frb_g17:G22112|production,"production, G22112",frb_utility_output_monthly,index,1972-01-01 to 2026-09-01,,,,657
+W35,erw:frb_utility_output_monthly|frb_g17:G2211|production,"production, G2211",frb_utility_output_monthly,index,1972-01-01 to 2026-09-01,,,,657
+W36,erw:frb_utility_output_monthly|frb_g17:G2212|production,"production, G2212",frb_utility_output_monthly,index,1972-01-01 to 2026-09-01,,,,657
+W37,erw:frb_utility_output_monthly|frb_g17:N221111|production,"production, N221111",frb_utility_output_monthly,index,1972-01-01 to 2026-07-01,,,,655
+W38,erw:frb_utility_output_monthly|frb_g17:N221113|production,"production, N221113",frb_utility_output_monthly,index,1972-01-01 to 2026-07-01,,,,655
+W39,erw:frb_utility_output_monthly|frb_g17:N22112C|production,"production, N22112C",frb_utility_output_monthly,index,1972-01-01 to 2026-07-01,,,,655
+W40,erw:frb_utility_output_monthly|frb_g17:N22112M|production,"production, N22112M",frb_utility_output_monthly,index,1972-01-01 to 2026-07-01,,,,655
+W41,erw:frb_utility_output_monthly|frb_g17:N22112R|production,"production, N22112R",frb_utility_output_monthly,index,1972-01-01 to 2026-07-01,,,,655
+W42,erw:frb_utility_output_monthly|frb_g17:N2212C|production,"production, N2212C",frb_utility_output_monthly,index,1972-01-01 to 2026-07-01,,,,655
+W43,erw:frb_utility_output_monthly|frb_g17:N2212M|production,"production, N2212M",frb_utility_output_monthly,index,1972-01-01 to 2026-07-01,,,,655
+W44,erw:frb_utility_output_monthly|frb_g17:N2212R|production,"production, N2212R",frb_utility_output_monthly,index,1972-01-01 to 2026-07-01,,,,655
+W45,erw:frb_utility_output_monthly|frb_g17:N2212T|production,"production, N2212T",frb_utility_output_monthly,index,1972-01-01 to 2026-07-01,,,,655
+W46,erw:eia_primary_energy_monthly|eia:BMPRBUS|production,"production, BMPRBUS",eia_primary_energy_monthly,TBtu,1973-01-01 to 2026-08-01,,,,644
+W47,erw:eia_primary_energy_monthly|eia:CLPRBUS|production,"production, CLPRBUS",eia_primary_energy_monthly,TBtu,1973-01-01 to 2026-08-01,,,,644
+W48,erw:eia_primary_energy_monthly|eia:FFPRBUS|production,"production, FFPRBUS",eia_primary_energy_monthly,TBtu,1973-01-01 to 2026-08-01,,,,644
+W49,erw:eia_primary_energy_monthly|eia:GETCBUS|consumption_production,"consumption production, GETCBUS",eia_primary_energy_monthly,TBtu,1973-01-01 to 2026-08-01,,,,644
+W50,erw:eia_primary_energy_monthly|eia:HVTCBUS|consumption_production,"consumption production, HVTCBUS",eia_primary_energy_monthly,TBtu,1973-01-01 to 2026-08-01,,,,644
+W51,erw:eia_primary_energy_monthly|eia:NGPRBUS|production,"production, NGPRBUS",eia_primary_energy_monthly,TBtu,1973-01-01 to 2026-08-01,,,,644
+W52,erw:eia_primary_energy_monthly|eia:NLPRBUS|production,"production, NLPRBUS",eia_primary_energy_monthly,TBtu,1973-01-01 to 2026-08-01,,,,644
+W53,erw:eia_primary_energy_monthly|eia:NUETBUS|consumption_production,"consumption production, NUETBUS",eia_primary_energy_monthly,TBtu,1973-01-01 to 2026-08-01,,,,644
+W54,erw:eia_primary_energy_monthly|eia:PAPRBUS|production,"production, PAPRBUS",eia_primary_energy_monthly,TBtu,1973-01-01 to 2026-08-01,,,,644
+W55,erw:eia_primary_energy_monthly|eia:REPRBUS|production,"production, REPRBUS",eia_primary_energy_monthly,TBtu,1973-01-01 to 2026-08-01,,,,644
+W56,erw:eia_primary_energy_monthly|eia:TEEXBUS|exports,"exports, TEEXBUS",eia_primary_energy_monthly,TBtu,1973-01-01 to 2026-08-01,,,,644
+W57,erw:eia_primary_energy_monthly|eia:TEPRBUS|production,"production, TEPRBUS",eia_primary_energy_monthly,TBtu,1973-01-01 to 2026-08-01,,,,644
+W58,erw:eia_primary_energy_monthly|eia:WYTCBUS|consumption_production,"consumption production, WYTCBUS",eia_primary_energy_monthly,TBtu,1983-01-01 to 2026-08-01,,,,524
+W59,erw:eia_primary_energy_monthly|eia:SOTCBUS|consumption_production,"consumption production, SOTCBUS",eia_primary_energy_monthly,TBtu,1984-01-01 to 2026-08-01,,,,512
+W60,erw:frb_utility_output_monthly|frb_g17:N221112|production,"production, N221112",frb_utility_output_monthly,index,2001-01-01 to 2026-07-01,,,,307
+W61,eia:generation:GEO,"US net generation, geothermal, all sectors",EIA,thousand MWh,annual,,,,
+W62,eia:generation:SUN,"US net generation, solar, all sectors",EIA,thousand MWh,annual,,,,
+W63,eia:generation:WND,"US net generation, wind, all sectors",EIA,thousand MWh,annual,,,,
+W64,eia:generation:NUC,"US net generation, nuclear, all sectors",EIA,thousand MWh,annual,,,,
+W65,eia:generation:NG,"US net generation, natural gas, all sectors",EIA,thousand MWh,annual,,,,
+W66,eia:generation:COL,"US net generation, coal, all sectors",EIA,thousand MWh,annual,,,,
+W67,eia:generation:HYC,"US net generation, conventional hydroelectric, all sectors",EIA,thousand MWh,annual,,,,
+W68,eia:generation:ALL,"US net generation, all fuels, all sectors",EIA,thousand MWh,annual,,,,
+W69,eia:N9010US2,US natural gas gross withdrawals,EIA,million cubic feet,annual,,,,
+W70,eia:N9040US2,US natural gas vented and flared,EIA,million cubic feet,annual,,,,
+W71,eia:N9050US2,US natural gas marketed production,EIA,million cubic feet,annual,,,,
+W72,eia:MCRFPUS2,US field production of crude oil,EIA,thousand barrels per day,annual,,,,
+W73,eia:N9140US2,US natural gas total consumption,EIA,million cubic feet,annual,,,,
+W74,eia:mer:GETCBUS,"Geothermal energy consumption, US",EIA,trillion Btu,annual,,,,
+W75,eia:mer:SOTCBUS,"Solar energy consumption, US",EIA,trillion Btu,annual,,,,
+W76,eia:mer:WYTCBUS,"Wind energy consumption, US",EIA,trillion Btu,annual,,,,
+W77,eia:mer:REPRBUS,"Total renewable energy production, US",EIA,trillion Btu,annual,,,,
+W78,eia:mer:TETCBUS,"Total primary energy consumption, US",EIA,trillion Btu,annual,,,,
+W79,eia:retail-price:IND,"US average retail price of electricity, industrial",EIA,cents per kWh,annual,,,,
+W80,eia:retail-sales:COM,"US retail sales of electricity, commercial sector",EIA,million kWh,annual,,,,

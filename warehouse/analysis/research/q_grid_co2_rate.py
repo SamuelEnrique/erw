@@ -40,12 +40,13 @@ import pandas as pd
 import ci_caution as cc
 import q_flat_load_dollars_tons as flat
 import research_marginal as rm
-from research_common import NoData, callout, do_file, fmt, table_line
+from research_common import NoData, callout, do_file, fmt, named_month, table_line
 
 NAME = "grid_co2_rate"
 TITLE = "CO2 PER MWH ON EACH GRID"
 ASKS = ("How many kilograms of CO2 did a MWh carry on average on ERCOT, CAISO and SPP (the grid's average hourly rate, EIA-930), one grid against "
-        "another, over a year named or the last twelve whole months (and at EPA AVERT's marginal rate on ERCOT and CAISO when that is asked for)? "
+        "another, over a year named, a month named with its year, or the last twelve whole months (and at EPA AVERT's marginal rate on ERCOT and "
+        "CAISO when that is asked for)? Or how many of those hours the average rate was above or below a rate named in kg per MWh. "
         "Or, asked by hour of the day: the mean in each of the 24 hours of the day, the cleanest and the dirtiest hour, and the difference.")
 EXAMPLE = "How many kilograms of CO2 per MWh did ERCOT's grid emit on average in 2025, against CAISO's?"
 # three groups; the flat-load answer has four and keeps every question that names a flat load and a size
@@ -63,7 +64,13 @@ AVOID = ("flat", " load", "batter", "storage", "allowance", "curtail", "plant", 
 MATCH = [MATCH[0] + ("how clean", "how dirty", "cleanest", "dirtiest"),
          MATCH[1] + ("lowest-carbon", "lowest carbon", "lower-carbon", "lower carbon", "highest-carbon", "highest carbon", "higher-carbon",
                      "higher carbon", "how low-carbon", "how low carbon", "low-carbon grid", "low carbon grid", "carbon-intensive", "carbon intensive",
-                     "cleanest grid", "dirtiest grid", "cleanest electricity", "dirtiest electricity", "cleanest power", "dirtiest power"),
+                     "cleanest grid", "dirtiest grid", "cleanest electricity", "dirtiest electricity", "cleanest power", "dirtiest power",
+                     # session 23056: "the cleanest hour of the day on ERCOT's grid in 2025" held the first and third groups and no word of this
+                     # one, and was picked by no answer; the hours of the day are this answer's since session 23041
+                     "cleanest hour", "dirtiest hour", "greenest hour",
+                     # session 23057: "cleaner than 100 g of CO2 per kWh" was picked by no answer and refused with no name; here the count
+                     # refuses a rate per kWh by name, and the mean is given in kg per MWh, which is the same number as g per kWh
+                     "per kwh", "per kilowatt hour", "per kilowatt-hour"),
          MATCH[2]]
 AVOID = AVOID + ("credit", "fuel standard", "auction", "cap-and-trade", "cap and trade", "queue", "capacity")
 NOT_APPLIED = flat.PART_OF_DAY      # session 23049: a part of the day named by a word is refused at the pick whatever the engine's own list holds
@@ -71,6 +78,7 @@ PLACES = set(flat.PLACES)
 COVERS = {"emission", "carbon intensit"}
 TAKES_QUESTION = True
 ANY_YEAR = True
+ANY_MONTH = True      # session 23056: a month named with its year (_period)
 TABLES = [flat.CI_TABLE, rm.TABLE]
 CSV_NAME = "erw_2026_research_grid_co2_rate.csv"
 FLOOR = flat.FLOOR
@@ -114,10 +122,65 @@ SPAN_KEPT = re.compile(r"\b(summer|winter|spring|autumn|last fall|this fall|in t
 # session 23041 (the sixth thirty's hd03): "low-carbon" is now a word of this answer, and "what share of ERCOT's electricity was low-carbon"
 # is not its figure. "By what percent" a grid's rate is above another's stays answered (the ratio is in the paragraph)
 SHARE = re.compile(r"\b(shares?|fraction|proportion|portion|percent(?:age)? of)\b")
+# session 23057 (the seventh thirty's id04, "In how many hours of 2025 was CAISO's grid cleaner than 100 kg of CO2 per MWh?", refused as
+# "one hour by its date" for its "hours of 2025"): a count of the hours whose rate was above or below a rate named in kilograms per MWh.
+# COUNT is matched against flat._words(question); the rate is read from the question as written, so that "1,000" and "0.5" stay whole
+COUNT = re.compile(r"\b(how many (?:of (?:the|its) )?hours|number of hours|count of hours|(?:share|percent(?:age)?|fraction|proportion) of "
+                   r"(?:the |its |all )?hours|how often)\b")
+CUT = re.compile(r"\b(cleaner than|dirtier than|at or below|at or above|at most|at least|no more than|no less than|not above|not below|below|"
+                 r"under|less than|lower than|above|over|more than|higher than|greater than)\s+(?:a rate of\s+)?(\d[\d,]*(?:\.\d+)?)\s*"
+                 r"(kg|kgs|kilograms?|kilos?|g|grams?|metric tons?|tonnes?|tons?|t|lbs?|pounds?)\b")
+CUT_OP = {"cleaner than": "<", "below": "<", "under": "<", "less than": "<", "lower than": "<",
+          "at or below": "<=", "at most": "<=", "no more than": "<=", "not above": "<=",
+          "dirtier than": ">", "above": ">", "over": ">", "more than": ">", "higher than": ">", "greater than": ">",
+          "at or above": ">=", "at least": ">=", "no less than": ">=", "not below": ">="}
+CUT_SAID = {"<": "below", "<=": "at or below", ">": "above", ">=": "at or above"}
+KG = ("kg", "kgs", "kilogram", "kilograms", "kilo", "kilos")
+PER_KWH = re.compile(r"\bkwh\b|kilowatt")
+KWH_SAME = "A rate in grams of CO2 per kWh is the same number as in kilograms per MWh. "
+
+
+def _cut(question):
+    """Session 23057: (op, value, words) of the one rate a count of hours is made against, or NoData by name."""
+    q = (question or "").lower()
+    found = CUT.findall(q)
+    if not found:
+        raise NoData("the question counts hours and names no rate in kilograms of CO2 per MWh to count them against (such as \"below 300 kg of "
+                     "CO2 per MWh\")")
+    if len(found) > 1:
+        raise NoData("the question names more than one rate to count hours against; this answer counts against one")
+    word, num, unit = found[0]
+    kwh = PER_KWH.search(q) is not None
+    grams_kwh = unit in ("g", "gram", "grams") and kwh      # grams per kWh is the same number as kilograms per MWh
+    if not grams_kwh and (unit not in KG or kwh):
+        raise NoData(f"the question names a rate in {unit}{' per kWh' if kwh else ''}; this answer counts hours against a rate in kilograms "
+                     "of CO2 per MWh, the unit EIA-930's rate is held in (or in grams per kWh, the same number)")
+    op = CUT_OP[word]
+    value = float(num.replace(",", ""))
+    places = len(num.split(".")[1]) if "." in num else 0      # the rate printed as the question wrote it
+    return {"op": op, "value": value, "words": f"{CUT_SAID[op]} {fmt(value, places)} kg of CO2 per MWh", "grams_kwh": grams_kwh}
+
+
+def _meets(series, cut):
+    v = cut["value"]
+    return {"<": series < v, "<=": series <= v, ">": series > v, ">=": series >= v}[cut["op"]]
 
 
 def _clock(k):
     return f"{int(k):02d}:00"
+
+
+def _period(question, in_dir, grids):
+    """Session 23056 (the seventh thirty's ic05, "the average carbon intensity of ERCOT's grid in July 2025", refused as a period): a month
+    named with its year is read as that month, cut on the UTC clock as the year is; else the flat-load answer's reader (a year named, or
+    the last twelve whole months). A month without its year, more than one month, or a month with more than one year is refused by name."""
+    month = named_month(question)
+    if month is None:
+        return flat._period(question, in_dir, grids, ["co2"])
+    if len(set(re.findall(r"\b(?:19|20)\d\d\b", question or ""))) > 1:
+        raise NoData("the question names a month and more than one year; this answer reads one month, one year, or the last twelve whole months")
+    a = pd.Timestamp(month + "-01", tz="UTC")
+    return a, a + pd.DateOffset(months=1), "in " + a.strftime("%B %Y")
 
 
 def _under_floor(question, in_dir, w):
@@ -129,7 +192,7 @@ def _under_floor(question, in_dir, w):
     try:
         if not grids:
             return ""
-        a, b, words = flat._period(question, in_dir, grids, ["co2"])
+        a, b, words = _period(question, in_dir, grids)
         total = int((b - a) / pd.Timedelta(hours=1))
         for g in grids:
             rate, _read = flat._rates(g, in_dir, a, b)
@@ -148,11 +211,19 @@ def compute(in_dir=None, question=None):
     if moved:
         raise NoData(f"the question asks what is {moved.group(1)}; a grid's average rate is what its average MWh carried, not what one more MWh of "
                      "generation or one less of load takes off the grid, and the ERW holds no table of displaced CO2 by fuel or project")
-    share = SHARE.search(w)
+    # session 23057: a count of the hours above or below a rate. "the hours of 2025" and "the share of the hours" are then the count's words,
+    # not one hour by its date and not a share of the grid's electricity; a rate named beside the hours of the day is not applied by them
+    count = COUNT.search(w)
+    cut = _cut(question) if count else None
+    if by_hour and (count or CUT.search((question or "").lower())):
+        raise NoData("the question asks for the hours of the day and a rate to count them against; asked by hour of the day this answer gives "
+                     "the mean of each hour of the day, and asked how many hours of a period were above or below a rate it counts the hours of "
+                     "the period, not both at once")
+    share = None if count else SHARE.search(w)
     if share:
         raise NoData(f"the question asks for a share ({share.group(1)}); this answer gives kilograms of CO2 per MWh, a grid's average rate, and not "
                      "the share of a grid's electricity that came from one kind of source")
-    one = ONE_HOUR.search(w)
+    one = None if count else ONE_HOUR.search(w)
     if one:
         raise NoData(f"the question asks for one hour or one day of the period by its date ({one.group(1)}); this answer gives the mean of every hour "
                      "of the period, or, asked by hour of the day, the mean in each of the 24 hours of the day, and names no single hour or day")
@@ -165,9 +236,14 @@ def compute(in_dir=None, question=None):
                      "the rate of one part of the day or of the week" + _under_floor(question, in_dir, w))
     span = SPAN_KEPT.search(rest) or flat.SPAN_NOT_READ.search(rest)
     if span:
-        raise NoData(f"the question names a span this answer does not read ({span.group(1)}); it reads a calendar year named, or the last twelve whole months")
+        raise NoData(f"the question names a span this answer does not read ({span.group(1)}); it reads a calendar year named, a month named with its "
+                     "year, or the last twelve whole months")
     grids = flat._grids(question)
     marginal = rm.asked(question)
+    if cut and marginal:      # session 23057: before the marginal table is opened, so the refusal names the count on any machine
+        raise NoData(f"the question counts the hours {cut['words']} at the marginal rate; this answer counts hours at each grid's average hourly "
+                     f"rate only ({flat.CI_TABLE}, {flat.CI_VARIABLE}), and gives EPA AVERT's marginal rate ({rm.TABLE}) only as the mean of a "
+                     "period")
     average = not marginal or any(k in w for k in flat.AVERAGE_WORDS)
     no_marginal = []
     if marginal:
@@ -181,7 +257,7 @@ def compute(in_dir=None, question=None):
             raise NoData(f"the question asks for the marginal rate by hour of the day; this answer gives the hours of the day at the grid's average "
                          f"rate only ({flat.CI_TABLE}, {flat.CI_VARIABLE}), and EPA AVERT's marginal rate ({rm.TABLE}) only as the mean of a year "
                          "or of the last twelve whole months, asked without the hours of the day")
-    a, b, words = flat._period(question, in_dir, grids, ["co2"])
+    a, b, words = _period(question, in_dir, grids)
     total = int((b - a) / pd.Timedelta(hours=1))
     every = pd.Index(pd.date_range(a, b - pd.Timedelta(hours=1), freq="h").strftime("%Y-%m-%dT%H:%M:%SZ"))
     held, left = {}, []
@@ -213,7 +289,9 @@ def compute(in_dir=None, question=None):
             if rate is not None:
                 rows.append({"grid": g, "measure": "average", "month": m, "hours": len(hrs), "hours_in_month": in_month,
                              "sum": round(float(rate.loc[hrs].sum()), 4), "unit": "kg CO2 per MWh summed over the hours", "table": flat.CI_TABLE,
-                             "tables": f"{flat.CI_TABLE} {flat.BA[g]} {flat.CI_VARIABLE}", "read": read})
+                             "tables": f"{flat.CI_TABLE} {flat.BA[g]} {flat.CI_VARIABLE}", "read": read,
+                             # session 23057: the month's hours whose rate meets the condition asked
+                             **({"hours_meeting": int(_meets(rate.loc[hrs], cut).sum()), "condition": cut["words"]} if cut else {})})
             if mrate is not None:
                 rows.append({"grid": g, "measure": "marginal", "month": m, "hours": len(hrs), "hours_in_month": in_month,
                              "sum": round(float(mrate.loc[hrs].sum()), 4), "unit": "kg CO2 per MWh summed over the hours (the marginal rate)",
@@ -227,12 +305,14 @@ def compute(in_dir=None, question=None):
                      "table": rm.TABLE, "tables": "", "read": ""})
     rate_words = ("at each grid's average hourly rate and at EPA AVERT's marginal rate" if average and marginal
                   else "at EPA AVERT's marginal rate" if marginal else "at each grid's average hourly rate")
-    asks = (f"How many kilograms of CO2 did a MWh carry on average, {rate_words}, {words}, on {', '.join(held)}?"
+    asks = ((f"In how many of the hours {words} was the CO2 rate {cut['words']}, at each grid's average hourly rate, on {', '.join(held)}?"
+             if cut else f"How many kilograms of CO2 did a MWh carry on average, {rate_words}, {words}, on {', '.join(held)}?")
             + "".join(f" ({x['grid']} was named and is left out: it holds an hourly CO2 rate in under 95 percent of the hours.)" for x in left)
             + "".join(f" ({g} was named and is left out: no marginal rate is held for it.)" for g in no_marginal))
     used = [t for t in TABLES if (t == flat.CI_TABLE and average) or (t == rm.TABLE and marginal)]
     return rows, {"tables": [table_line(t, in_dir) for t in used], "asks": asks, "words": words, "first": joint[0], "last": joint[-1],
-                  "hours_period": total, "left": left, "no_marginal": no_marginal}
+                  "hours_period": total, "left": left, "no_marginal": no_marginal, "one_month": total <= 744, "cut": cut,
+                  "kwh": PER_KWH.search((question or "").lower()) is not None}
 
 
 def _hours_of_day(in_dir, held, left, joint, total, words):
@@ -317,6 +397,10 @@ def numbers(rows):
         n["hours_period"] = sum(int(r["hours_in_month"]) for r in (a or m))
         if a:
             avg[g] = n[f"{k}_kg_mwh"] = round(sum(float(r["sum"]) for r in a) / h, 4)
+            if a[0].get("hours_meeting") not in (None, ""):      # session 23057: a count of the hours above or below a rate
+                meet = sum(int(float(r["hours_meeting"])) for r in a)
+                n[f"{k}_hours_meeting"] = meet
+                n[f"{k}_share_meeting_pct"] = round(meet / h * 100, 4)
         if m:
             mar[g] = n[f"{k}_kg_mwh_marginal"] = round(sum(float(r["sum"]) for r in m) / h, 4)
         if a and m:
@@ -429,6 +513,27 @@ def card(rows, meta, n):
     out_first += "".join(f". {g} was named and is left out: no marginal rate is held for it" for g in meta.get("no_marginal", []))
     sub = f"On average {meta['words']}, " + ", ".join(parts) + f", {over}" + out_first
     why = "The figure is the plain mean of the hours counted: each hour once, which is what a load taking the same MW in every hour carries per MWh. "
+    cut = meta.get("cut")
+    if cut:      # session 23057: the count of the hours above or below a rate leads; the mean follows it
+        said = meta["words"][0].upper() + meta["words"][1:]
+        if len(kept) == 1:
+            g, k = kept[0], kept[0].lower()
+            sub = (f"{said}, {g}'s grid rate was {cut['words']} in {fmt(n[k + '_hours_meeting'], 0)} of the {fmt(n['hours'], 0)} hours it holds "
+                   f"({fmt(n[k + '_share_meeting_pct'], 1)}%); the period has {fmt(meta['hours_period'], 0)} hours, and the rate's mean over the hours "
+                   f"held was {fmt(n[k + '_kg_mwh'], 1)} kg" + out_first)
+        else:
+            sub = (f"{said}, the grid rate was {cut['words']} in "
+                   + flat._list([f"{fmt(n[g.lower() + '_hours_meeting'], 0)} hours on {g} ({fmt(n[g.lower() + '_share_meeting_pct'], 1)}%)" for g in kept])
+                   + f", of the same {fmt(n['hours'], 0)} hours every grid compared holds ({fmt(share, 1)}% of the period's "
+                   f"{fmt(meta['hours_period'], 0)})" + out_first)
+        why = (f"An hour is counted when the grid's average rate in it, as EIA-930 gives it, was {cut['words']}; an hour with no rate held is "
+               "counted neither way, and none is filled. The share is of the hours held, not of the period. The mean is the plain mean of the hours "
+               "held, each hour once. ")
+    if meta.get("kwh"):      # session 23057: the question named a rate per kWh
+        why += KWH_SAME
+    if meta.get("one_month"):      # session 23056
+        why += (f"The month is cut on the UTC clock, as a year is: from its first day at 00:00 UTC, {meta['hours_period']:,} hours, so its first "
+                "hours on the grid's own clock fall in the month before. ")
     if has_a and len(kept) > 1:
         why += (f"The highest average rate was on {n['highest_grid']} and the lowest on {n['lowest_grid']}: {fmt(n['highest_over_lowest'], 2)} times as much "
                 "CO2 per MWh. ")
@@ -466,6 +571,13 @@ def card(rows, meta, n):
     chart = {"kind": "bars_free", "x": kept, "x_label": "Grid", "series": series, "y_left_label": "kg CO2 per MWh", "decimals": 1}
     lo, hi = kept[0], kept[-1]
     outs = []
+    if cut:      # session 23057: the hours that met the rate, month by month (UTC months), one bar for each grid
+        months = sorted({r["month"] for r in rows if r["measure"] == "average"})
+        chart = {"kind": "bars_free", "x": months, "x_label": "Month (UTC)", "y_left_label": "Hours", "decimals": 0,
+                 "series": [{"name": f"Hours {cut['words']} on {g}", "type": "bar", "unit": "hours",
+                             "values": [sum(int(r["hours_meeting"]) for r in rows if r["measure"] == "average" and r["grid"] == g and r["month"] == mo)
+                                        for mo in months]} for g in kept]}
+        outs.append(callout(f"Hours {cut['words']}", lo, fmt(n[lo.lower() + "_hours_meeting"], 0), hi, fmt(n[hi.lower() + "_hours_meeting"], 0), ""))
     if has_a:
         outs.append(callout("CO2 per MWh at the average hourly rate", lo, f"{fmt(n[lo.lower() + '_kg_mwh'], 1)} kg", hi, f"{fmt(n[hi.lower() + '_kg_mwh'], 1)} kg", ""))
     if has_m:
@@ -518,6 +630,10 @@ for g, x in d.groupby("grid"):
     if len(a):
         avg[g] = a["sum"].astype(float).sum() / h
         print("%%s_kg_mwh=%%.4f" %% (k, avg[g]))
+        if "hours_meeting" in a.columns and a["hours_meeting"].notna().any():      # a count of the hours above or below a rate
+            meet = int(a["hours_meeting"].astype(float).sum())
+            print("%%s_hours_meeting=%%d" %% (k, meet))
+            print("%%s_share_meeting_pct=%%.4f" %% (k, meet / h * 100))      # of the hours held
     if len(m):
         mar[g] = m["sum"].astype(float).sum() / h
         print("%%s_kg_mwh_marginal=%%.4f" %% (k, mar[g]))
@@ -565,6 +681,19 @@ def stata(nhead):
          "}"],
         'keep if measure == "average" | measure == "marginal"',
         "destring hours sum, replace force",
+        "* session 23057: a count of the hours above or below a rate (the column condition says which): the hours that met it, by grid,",
+        "* and their share of the hours held",
+        "capture confirm variable hours_meeting",
+        ["if _rc == 0 {",
+         "    preserve",
+         '    keep if measure == "average"',
+         "    destring hours_meeting, replace force",
+         "    collapse (sum) hours_meeting hours, by(grid)",
+         "    gen double share_meeting_pct = hours_meeting / hours * 100",
+         "    format share_meeting_pct %12.4f",
+         "    list grid hours_meeting hours share_meeting_pct, noobs",
+         "    restore",
+         "}"],
         'gen double s_avg = sum if measure == "average"',
         'gen double s_mar = sum if measure == "marginal"',
         "bysort grid measure: egen double h = total(hours)",
