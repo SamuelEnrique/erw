@@ -1197,3 +1197,34 @@ Chain 910 (sessions 23000 to 23015, the old laptop, a code machine) lands nothin
 - The other lines the output prints (the first thirty 10, the first twenty 1, the second twenty 2, the ten 3) are set against each set's older outcome file, written before later rows of this chain added an answer or a number to a card (side by side, the highest price, the shares of the projects that entered); each is a row's own change and none is C910-8's. Every answer of the eight sets is reprinted by its Python file (109 of 109).
 
 **An ask of chain 900, from window 910, 21:31 UTC 14 December (not a landing; one command on the data machine, when its lock is free):** `epa_avert_marginal_co2_hourly` and `epa_avert_co2_rates_annual` are registered since 12:28 UTC but are in neither the archive bucket nor a Redivis version, and the live set keeps them out of its catalogue, so a code machine cannot read them (`warehouse/archive/restore.py --from-bucket epa_avert_marginal_co2_hourly`, tried at 14:55, 17:00 and 21:30 UTC: "nothing archived in the bucket"). Please archive the two on the data machine (`python warehouse/archive/archive.py write --tables '^epa_avert_'`, then `sync` if the write does not upload). Window 910's next answers give a load's or a battery's tons at the average and at the marginal rate, in Texas against California; until the table can be restored here they are written and tested on a made-up table only, and no row asks to land a number from it. No pull of EPA's files is made from this laptop: a pull is approved per session, and none was.
+
+## Chain 925 (portable laptop, the large-load dataset): one ask of chain 900, not a landing (session 24104, 15 December 2026)
+
+**C925-1, an ask (one command on the data machine; no data lock, nothing written under `warehouse/`).** The portable
+laptop holds no SEC contact string (`SEC_USER_AGENT`, the SEC's form "a name and a contact address", kept only in the
+data machine's `.env`), and Samuel's address is not put in a request from this laptop without his word here. With a
+generic client name, www.sec.gov answered 403 (10:50 UTC) and is not asked again from here; data.sec.gov's submissions
+lists answered, so the work list is built (`runs/c925/filings_worklist.csv`: 52 parents, 1,071 filings from
+1 January 2024, `docs/state/c925/utility_list.csv`). Part B's documents can be read only on the data machine. Please,
+when the lock and the demo allow, from a worktree of the branch:
+
+```
+git fetch origin wip/c925-large-load
+git worktree add ../erw-c925f origin/wip/c925-large-load
+cd ../erw-c925f
+copy ..\<main checkout>\.env .env
+..\<main checkout>\.venv\Scripts\python.exe -I runs/c925/sec_fetch.py > runs/c925/sec_fetch.out 2>&1 & echo exit=%ERRORLEVEL%
+git add -f runs/c925/extract runs/c925/sec_fetch.out
+git commit -m "Chain 925: SEC filings' large-load sentences, fetched on the data machine (C925-1)"
+git push origin HEAD:wip/c925-extract
+```
+
+- What it asks: about 1,800 to 2,500 requests to the SEC through `warehouse/connectors/sec_edgar.py`'s own `Client`
+  (the contact string, a quarter of a second apart, 429 and 503 waited out): each 10-Q, 10-K, 20-F and 40-F's primary
+  document, and each earnings 8-K's index and its exhibits 99 (release, slides), largest parents first. A stopped run
+  is started again with the same command and asks only what it lacks.
+- What it keeps: each document's text, gzipped, in `runs/c925/raw/` (not in git, stays on the machine). What goes to
+  git: `runs/c925/extract/manifest.csv` (every document, its address, status, bytes and sha256) and one
+  `<slug>.jsonl` a parent (each sentence that names data-center or large load beside a MW or GW figure, with its
+  filing). Tested with a client that serves fixed bytes (`tests/test_session24103_c925_fetch.py`, 5 tests).
+- Chain 925 reads `wip/c925-extract` from this laptop and writes the rows; the table itself is a later row here.
