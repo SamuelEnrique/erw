@@ -1,0 +1,14 @@
+[
+ {"key": "np15_solar_2025", "question": "What was the average real-time price at NP15 during the hours CAISO curtailed solar in 2025?"},
+ {"key": "sp15_solar_2025", "question": "What was the average real-time price at SP15 during the hours CAISO curtailed solar in 2025?"},
+ {"key": "nohub_solar_2025", "question": "What was the average real-time price during the hours CAISO curtailed solar in 2025?"},
+ {"key": "np15_solar_2024", "question": "What was the average real-time price at NP15 during the hours CAISO curtailed solar in 2024?"},
+ {"key": "np15_wind_2025", "question": "What was the average real-time price at NP15 during the hours CAISO curtailed wind in 2025?"},
+ {"key": "np15_solar_last12", "question": "What was the average real-time price at NP15 during the hours CAISO curtailed solar over the last twelve months?"},
+ {"key": "load_rt_2025", "question": "What would a 50 MW load have paid at real-time prices at NP15 in the hours CAISO curtailed solar in 2025?"},
+ {"key": "both_markets", "question": "What were the average day-ahead and real-time prices at NP15 during the hours CAISO curtailed solar in 2025?"},
+ {"key": "five_minute", "question": "What was the average 5-minute price at NP15 during the hours CAISO curtailed solar in 2025?"},
+ {"key": "fifteen_minute", "question": "What was the average 15-minute market price at NP15 during the hours CAISO curtailed solar in 2025?"},
+ {"key": "rt_below_zero", "question": "How many hours of 2025 had a negative real-time price at NP15, and in how many of them was CAISO curtailing solar?"},
+ {"key": "np15_dayahead_2025", "question": "What was the average day-ahead price at NP15 during the hours CAISO curtailed solar in 2025?"}
+]
