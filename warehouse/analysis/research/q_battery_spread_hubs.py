@@ -54,6 +54,12 @@ def _n_hours(question):
     if re.search(r"\b(?:highest|dearest|most expensive)\b(?:(?!\bhours\b)[^?.])*\b(?:lowest|cheapest|least expensive)\b(?:(?!\bhours\b)[^?.])*\bhour\b(?!s)", q) \
             and not re.search(r"\b(\d|" + "|".join(WORDS) + r")\s*[- ]?\s*(?:dearest|cheapest|highest|lowest|hours?)\b", q):
         return 1, True
+    # chain 910 (session 23075, the ninth thirty's kb02): "how far apart were the highest and the lowest day-ahead hours" is one hour at
+    # each end too: "the highest and the lowest" with no number is the day's one highest hour and its one lowest, plural or not ("the
+    # dearest and the cheapest hours" with no number stays four at each end, as this answer has always read it)
+    if re.search(r"\bhighest\s+and\s+(?:the\s+)?lowest\b|\blowest\s+and\s+(?:the\s+)?highest\b", q) \
+            and not re.search(r"\b(\d|" + "|".join(WORDS) + r")\s*[- ]?\s*(?:dearest|cheapest|highest|lowest|hours?)\b", q):
+        return 1, True
     num = r"(\d|" + "|".join(WORDS) + r")"
     m = (re.search(num + r"\s+(?:dearest|cheapest|most expensive|least expensive|highest|lowest|top|bottom)", q)
          or re.search(num + r"[- ]hours?\b(?! of)", q))

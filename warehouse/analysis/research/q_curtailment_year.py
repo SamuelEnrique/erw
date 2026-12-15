@@ -32,6 +32,9 @@ AVOID = AVOID + ("how many days", "number of days", "count of days", "which day"
 # session 23068 (the eighth thirty's ja07): "how clean was the grid in those hours" asks for the CO2 rate in the curtailment hours, the
 # curtailment-hours answer's figure, and was given the year's curtailment
 AVOID = AVOID + (" how clean ", " how dirty ", " cleaner than ", " dirtier than ", " cleanest ", " dirtiest ", "in those hours", "in the hours")
+# chain 910 (session 23075, the ninth thirty's ka07): the largest single day is the daily answer's (q_curtailment_days), not a year's
+AVOID = AVOID + ("single day", "largest day", "biggest day", "worst day", "record day", "highest day", "heaviest day", "peak day",
+                 "most in a day", "most in one day", "day with the most", "day of the most")
 PLACES = {"caiso", "california", "spp", "southwest power pool"}
 COVERS = set()
 TAKES_QUESTION = True

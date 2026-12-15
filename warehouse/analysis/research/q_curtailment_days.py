@@ -28,6 +28,11 @@ EXAMPLE = "On how many days of 2025 did CAISO curtail more than 10,000 MWh of wi
 DAY_WORDS = ("how many days", "number of days", "count of days", "which day", "what day", "how many of the days", "share of days",
              "share of the days", "percent of days", "percent of the days", "days of 20", "days in 20", "days did", "days was", "days were",
              "days saw", "days had", "days with", "days when", "days on which", "on how many")
+# chain 910 (session 23075, the ninth thirty's ka07): "What was CAISO's largest single day of wind curtailment in 2024?" was given the
+# year and its largest month by the yearly answer; the day is this answer's, and the card leads with it as for "which day"
+TOP_DAY_WORDS = ("single day", "largest day", "biggest day", "worst day", "record day", "highest day", "heaviest day", "peak day",
+                 "most in a day", "most in one day", "day with the most", "day of the most")
+DAY_WORDS = DAY_WORDS + TOP_DAY_WORDS
 MATCH = [("curtail",), ("caiso", "california", "spp", "southwest power pool"), DAY_WORDS]
 # an hour is the hours answer's; a price, a battery or a CO2 rate is another answer's; a forecast is refused by the engine
 AVOID = ("hours", " hour ", "price", "batter", " paid", " pay ", " cost", "dollar", "co2", "carbon", "emission", "forecast", "rise fastest")
@@ -165,6 +170,9 @@ def compute(in_dir=None, question=None):
     cond = f"{thr['words']} of {what}" if thr else f"any {either}"
     low = (question or "").lower()
     which = bool(re.search(r"\b(?:which|what) day\b", low)) and not re.search(r"\bhow many\b|\bnumber of\b", low)
+    # session 23075: the largest day named leads too, and "how many MWh" asks the day's amount, not a count of days
+    if any(w in " ".join(re.sub(r"[^a-z0-9 ]+", " ", low).split()) for w in TOP_DAY_WORDS):
+        which = not re.search(r"\b(?:how many|number of|count of|share of|percent of)(?: the)? days\b|\bon how many\b", low)
     return rows, {"tables": [table_line(table, in_dir)], "name": name, "label": label, "said": said, "what": what, "either": either, "clock": clock,
                   "thr": thr, "first": a, "last": b, "year": label, "which": which,
                   "asks": (f"On which day of {label} did {name} curtail the most {what}, and on how many days did it curtail {cond}? ({said})" if which
