@@ -1,0 +1,10 @@
+[
+ {"key": "n1", "question": "What would a 100 MW load that ran only overnight have paid for day-ahead energy in CAISO in 2025?"},
+ {"key": "n2", "question": "What would a 100 MW load that ran only at night have paid for day-ahead energy in CAISO in 2025?"},
+ {"key": "n3", "question": "What would a 100 MW load that ran only off-peak have paid for day-ahead energy in ERCOT in 2025?"},
+ {"key": "n4", "question": "What would a 100 MW load that ran only on weekends have paid for day-ahead energy in ERCOT in 2025?"},
+ {"key": "n5", "question": "What would a 100 MW load that ran only when the sun was up have paid for day-ahead energy in CAISO in 2025?"},
+ {"key": "n6", "question": "What would a 100 MW load that ran only during the day have paid for day-ahead energy in CAISO in 2025?"},
+ {"key": "n7", "question": "What would a 100 MW load that ran 12 hours a day have paid for day-ahead energy in ERCOT in 2025?"},
+ {"key": "n8", "question": "What would a 100 MW load that ran only in the cheapest 6 hours of each day have paid for day-ahead energy in ERCOT in 2025?"}
+]

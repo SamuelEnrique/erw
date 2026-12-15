@@ -1,0 +1,43 @@
+--- wording 1: Of the projects that have left ERCOT's interconnection queue, what share reached operation and what share withdrew?
+research: queue_outcomes picked (its words: queue, interconnect, share, left)
+research: the Python file printed 17 numbers, all matched; Stata not run here (no Stata on this machine)
+--- wording 2: What percent of the projects no longer active in ERCOT's interconnection queue are operating, and what percent withdrew?
+research: queue_outcomes picked (its words: queue, interconnect, share, left)
+research: the Python file printed 17 numbers, all matched; Stata not run here (no Stata on this machine)
+--- wording 3: In Texas, what fraction of the interconnection queue requests that exited the queue were built, and what fraction were withdrawn?
+research: queue_outcomes picked (its words: queue, interconnect, share, left)
+research: the Python file printed 17 numbers, all matched; Stata not run here (no Stata on this machine)
+--- refusal: Of the projects that have left NYISO's interconnection queue, what share reached operation and what share withdrew?
+--- refusal: Of the projects that have left MISO's interconnection queue, what share reached operation and what share withdrew?
+--- refusal: Of the projects that have left New England's interconnection queue, what share reached operation and what share withdrew?
+--- refusal: Of the projects that have left PJM's interconnection queue, what share reached operation and what share withdrew?
+--- refusal: Of the projects that have left Florida's interconnection queue, what share reached operation and what share withdrew?
+--- refusal: Of the projects that left ERCOT's interconnection queue in 2023, what share reached operation and what share withdrew?
+research: queue_outcomes picked (its words: queue, interconnect, share, left)
+research: queue_outcomes not answered (the question names 2023 without saying the projects entered the queue in it; this answer reads the file as it stands (the queues at the end of 2025), for every year of entry or for one ("that entered the queue in 2023"), not the year a project left and not the queue as of a year)
+--- refusal: Of the hydro projects that have left ERCOT's interconnection queue, what share reached operation and what share withdrew?
+research: queue_outcomes picked (its words: queue, interconnect, share, left)
+research: queue_outcomes not answered (the question names hydro; this answer reads battery, solar, wind, gas and nuclear projects, or all)
+--- refusal: Of the projects that have left ERCOT's and CAISO's interconnection queues, what share reached operation and what share withdrew?
+research: queue_outcomes picked (its words: queue, interconnect, share, left)
+research: queue_outcomes not answered (the question names no grid this answer reads (ERCOT, CAISO, the Southwest Power Pool, the West or the Southeast), or more than one)
+--- refusal: What is the chance that a project in ERCOT's interconnection queue gets built, as a share?
+--- refusal: Of the projects that have left ERCOT's interconnection queue, what share reached operation, and how long did they wait?
+--- refusal: How many projects, and how many MW, are active in ERCOT's interconnection queue?
+--- refusal: How many MW of solar projects have withdrawn from CAISO's interconnection queue?
+--- refusal: How long did projects take from interconnection request to commercial operation in ERCOT?
+--- also: Of the solar projects that have left ERCOT's interconnection queue, what share reached operation and what share withdrew?
+research: queue_outcomes picked (its words: queue, interconnect, share, left)
+research: the Python file printed 17 numbers, all matched; Stata not run here (no Stata on this machine)
+--- also: Of the battery projects that have left CAISO's interconnection queue, what share reached operation and what share withdrew?
+research: queue_outcomes picked (its words: queue, interconnect, share, left)
+research: the Python file printed 17 numbers, all matched; Stata not run here (no Stata on this machine)
+--- also: Of the projects that entered ERCOT's interconnection queue in 2018, what share reached operation and what share withdrew?
+research: queue_outcomes picked (its words: queue, interconnect, share, left)
+research: the Python file printed 17 numbers, all matched; Stata not run here (no Stata on this machine)
+--- also: Of the projects that have left the Southwest Power Pool's interconnection queue, what share reached operation and what share withdrew?
+research: queue_outcomes picked (its words: queue, interconnect, share, left)
+research: the Python file printed 17 numbers, all matched; Stata not run here (no Stata on this machine)
+--- also: Of the projects that have left the interconnection queues of the West, what share reached operation and what share withdrew?
+research: queue_outcomes picked (its words: queue, interconnect, share, left)
+research: the Python file printed 17 numbers, all matched; Stata not run here (no Stata on this machine)

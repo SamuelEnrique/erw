@@ -1,0 +1,9 @@
+{"questions": [
+ {"id": "ga01", "question": "How much cheaper was day-ahead power at ERCOT's West hub than at its North hub in 2025, on average?"},
+ {"id": "t02", "question": "What was the average day-ahead price at ERCOT's West hub against the North hub in 2025?"},
+ {"id": "t03", "question": "Was real-time power dearer at ERCOT's Houston hub than at the South hub in 2025?"},
+ {"id": "t04", "question": "Did CAISO curtail more wind and solar than SPP in 2025?"},
+ {"id": "t05", "question": "Are more MW of solar than of battery storage active in ERCOT's interconnection queue?"},
+ {"id": "t06", "question": "In how many hours of 2025 was the real-time price at ERCOT's West hub higher than USD 100 per MWh?"},
+ {"id": "gb06", "question": "How much battery storage was operating in Texas at the end of 2025, against California?"}
+]}

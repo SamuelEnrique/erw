@@ -1,0 +1,74 @@
+== caiso_curtailment_hours: the three wordings
+wording 1: In how many hours of 2025 was CAISO curtailing solar, and how many MWh did it curtail in those hours?
+   picked by: caiso_curtailment_hours | python_all_matched: True (14 numbers printed) | Stata: not run here (no Stata on this machine)
+   answers: In how many clock hours of 2025 (Pacific standard time) was CAISO curtailing solar, how many MWh did it curtail in those hours, and what share of the period's hours were they? (the year named)
+   subtitle: CAISO curtailed solar in 4,082 clock hours of 2025 (Pacific standard time), 46.6% of its hours, and 3,482,323 MWh in those hours
+wording 2: How many hours in 2025 did CAISO curtail solar, and how much energy was curtailed in those hours?
+   picked by: caiso_curtailment_hours | python_all_matched: True (14 numbers printed) | Stata: not run here (no Stata on this machine)
+   answers: In how many clock hours of 2025 (Pacific standard time) was CAISO curtailing solar, how many MWh did it curtail in those hours, and what share of the period's hours were they? (the year named)
+   subtitle: CAISO curtailed solar in 4,082 clock hours of 2025 (Pacific standard time), 46.6% of its hours, and 3,482,323 MWh in those hours
+wording 3: Count the hours of 2025 with solar curtailment in California, and the MWh curtailed in them.
+   picked by: caiso_curtailment_hours | python_all_matched: True (14 numbers printed) | Stata: not run here (no Stata on this machine)
+   answers: In how many clock hours of 2025 (Pacific standard time) was CAISO curtailing solar, how many MWh did it curtail in those hours, and what share of the period's hours were they? (the year named)
+   subtitle: CAISO curtailed solar in 4,082 clock hours of 2025 (Pacific standard time), 46.6% of its hours, and 3,482,323 MWh in those hours
+three wordings: all picked by caiso_curtailment_hours: True; numbers equal: True; every Python file matched: True; RESULT PASS
+numbers of the card that are figures and that the Python file did not print: []
+
+== the question of the thirty, b06 (expected: unsure): In how many hours of 2025 was CAISO curtailing solar, and how many MWh did it curtail in those hours?
+   it is wording 1 as typed: True; EXAMPLE is the same: True
+   why: CAISO's own curtailment record as the warehouse holds it (caiso_curtailment_intervals), 2025 (the year named): every five-minute interval CAISO's Production and curtailments workbook lists with a curtailment, in MW, each counted as MW x 5/60 MWh, summed into clock hours of Pacific standard time (UTC-8 all year, no daylight saving shift, so the period has 8,760 hours). An hour counts when its solar curtailment is above zero; CAISO lists only intervals with a curtailment, so an hour with no row had none. An hour counts however little was curtailed in it: 3,896 of the 4,082 hours held more than 1 MWh and 0 held 0.01 MWh or less. The count above zero depends on how small an amount the source lists, and CAISO's source changed on 1 January 2026 (its five-minute workbooks before, its daily report's hourly figures after). The MWh in the hours counted: every reason is counted together, local congestion 2,912,133 MWh and system oversupply 570,190 MWh; economic dispatch, self-schedule cuts and operator instructions are not told apart. Every Pacific day the period touches is held (the table's day rows). The largest hour was 9,382 MWh, the hour from 2025-03-18 15:00. Left out: where on the grid a curtailment was (CAISO publishes one figure for its whole system), what the energy was worth, and output that was never built or bid.
+   source: Source: CAISO, ERW table caiso_curtailment_intervals, read 2026-10-04.
+   chart: {"kind": "bars_free", "x": ["2025-01", "2025-02", "2025-03", "2025-04", "2025-05", "2025-06", "2025-07", "2025-08", "2025-09", "2025-10", "2025-11", "2025-12"], "x_label": "Month of 2025, Pacific standard time", "series": [{"name": "Clock hours with solar curtailment", "type": "bar", "unit": "hours", "values": [254, 277, 329, 358, 417, 439, 445, 422, 360, 327, 212, 242]}], "y_left_label": "hours", "decimals": 0}
+   callouts: [{"label": "CAISO, solar curtailed, 2025", "before": {"period": "clock hours", "text": "4,082"}, "after": {"period": "in those hours", "text": "3,482,323 MWh"}, "unit": ""}]
+   numbers: {"hours": 4082, "mwh": 3482322.874656, "share_hours_pct": 46.598174, "hours_in_period": 8760, "threshold_mwh": 0.0, "hours_any": 4082, "mwh_all": 3482322.874656, "share_mwh_pct": 100.0, "hours_over_1_mwh": 3896, "hours_at_most_001_mwh": 0, "local_mwh": 2912133.188199, "system_mwh": 570189.686405, "unspecified_mwh": 0.0, "top_hour_mwh": 9381.924584, "top_hour_pst": "2025-03-18 15:00"}
+
+== questions it must not answer
+REFUSED by caiso_curtailment_hours: In how many hours of 2025 was SPP curtailing wind, and how many MWh did it curtail in those hours?
+      The warehouse holds no table that answers this question as it is asked. Not held: the Southwest Power Pool's curtailment is held by day, not by hour, in the tables an answer may read (its hourly table is internal until it is matched against SPP's market monitor); this answer counts CAISO's hours.
+REFUSED by the engine before any module (none: no module matches): In how many hours of 2025 was ERCOT curtailing solar, and how many MWh did it curtail in those hours?
+REFUSED by the engine before any module (held: ['NYISO']): In how many hours of 2025 was New York curtailing wind, and how many MWh did it curtail in those hours?
+REFUSED by the engine before any module (held: ['MISO']): In how many hours of 2025 was MISO curtailing wind, and how many MWh did it curtail in those hours?
+REFUSED by caiso_curtailment_hours: In how many hours of 2026 was CAISO curtailing solar, and how many MWh did it curtail in those hours?
+      The warehouse holds no table that answers this question as it is asked. Not held: CAISO's solar curtailment is not held for every day of 2026: 28 of its days are not in the table (the table holds 2019-01-01 to 2026-12-03; whole years held: 2019 to 2025); of 2026, January to November 2026 is whole, and "2026 so far" is answered.
+REFUSED by caiso_curtailment_hours: In how many hours of 2018 was CAISO curtailing solar, and how many MWh did it curtail in those hours?
+      The warehouse holds no table that answers this question as it is asked. Not held: CAISO's solar curtailment is not held for every day of 2018: 365 of its days are not in the table (the table holds 2019-01-01 to 2026-12-03; whole years held: 2019 to 2025).
+REFUSED by caiso_curtailment_hours: In how many hours of December 2026 was CAISO curtailing solar?
+      The warehouse holds no table that answers this question as it is asked. Not held: CAISO's solar curtailment is not held for every day of December 2026: 28 of the days it touches are not in the table (the table holds 2019-01-01 to 2026-12-03; whole years held: 2019 to 2025).
+REFUSED by caiso_curtailment_hours: In how many hours of 2025 was CAISO curtailing solar for local congestion?
+      The warehouse holds no table that answers this question as it is asked. Not held: the question names a reason for the curtailment; this answer counts every reason together (local and system; economic, self-schedule and operator instruction), and the reasons by month are on the ERW's curtailment page.
+REFUSED by caiso_curtailment_hours: In how many hours of 2025 was CAISO curtailing less than 100 MWh of solar?
+      The warehouse holds no table that answers this question as it is asked. Not held: the question asks for the hours below a threshold; this answer counts the hours above zero, or above a threshold in MWh or MW.
+REFUSED by the engine before any module (measure: ["In how many clock hours of a year (or a month, or a year so far) was CAISO curtailing solar, wind or both, how many MWh did it curtail in those hours, and what share of the period's hours were they (above a threshold in MWh or MW if named)?", 'price']): In how many hours of 2025 was CAISO curtailing solar while prices were negative?
+REFUSED by caiso_curtailment_hours: In how many hours of 2025 was CAISO curtailing solar, and what was the longest run of consecutive hours?
+      The warehouse holds no table that answers this question as it is asked. Not held: the question asks for a run of hours or for hours a day; this answer counts the clock hours of a year, a month or a year so far.
+REFUSED by caiso_curtailment_hours: In how many hours of 2024 and 2025 was CAISO curtailing solar?
+      The warehouse holds no table that answers this question as it is asked. Not held: the question names more than one year; this answer reads one year, one month or a year so far.
+LEFT to curtailment_year: How much wind and solar did CAISO curtail in 2025, in MWh, against the year before?
+
+== what else it reads from a question
+caiso_curtailment_hours | matched True: In how many hours of 2025 was CAISO curtailing wind, and how many MWh did it curtail in those hours?
+      CAISO curtailed wind in 2,918 clock hours of 2025 (Pacific standard time), 33.3% of its hours, and 283,305 MWh in those hours
+      answers: In how many clock hours of 2025 (Pacific standard time) was CAISO curtailing wind, how many MWh did it curtail in those hours, and what share of the period's hours were they? (the year named)
+caiso_curtailment_hours | matched True: In how many hours of 2025 was CAISO curtailing wind or solar, and how many MWh did it curtail in those hours?
+      CAISO curtailed wind and solar in 4,868 clock hours of 2025 (Pacific standard time), 55.6% of its hours, and 3,765,628 MWh in those hours
+      answers: In how many clock hours of 2025 (Pacific standard time) was CAISO curtailing wind and solar, how many MWh did it curtail in those hours, and what share of the period's hours were they? (the year named)
+caiso_curtailment_hours | matched True: In how many hours of 2025 was CAISO curtailing more than 1,000 MWh of solar, and how many MWh did it curtail in those hours?
+      CAISO curtailed more than 1,000 MWh of solar in 907 clock hours of 2025 (Pacific standard time), and 2,687,222 MWh in those hours
+      answers: In how many clock hours of 2025 (Pacific standard time) was CAISO curtailing more than 1,000 MWh of solar, how many MWh did it curtail in those hours, and what share of the period's hours were they? (the year named)
+caiso_curtailment_hours | matched True: In how many hours of 2025 was CAISO curtailing at least 2,000 MW of solar?
+      CAISO curtailed at least 2,000 MWh of solar in 513 clock hours of 2025 (Pacific standard time), and 2,121,920 MWh in those hours
+      answers: In how many clock hours of 2025 (Pacific standard time) was CAISO curtailing at least 2,000 MWh of solar, how many MWh did it curtail in those hours, and what share of the period's hours were they? (the year named)
+caiso_curtailment_hours | matched True: In how many hours of 2026 so far was CAISO curtailing solar, and how many MWh did it curtail in those hours?
+      CAISO curtailed solar in 4,474 clock hours of January to November 2026 (Pacific standard time), 55.8% of its hours, and 5,137,255 MWh in those hours
+      answers: In how many clock hours of January to November 2026 (Pacific standard time) was CAISO curtailing solar, how many MWh did it curtail in those hours, and what share of the period's hours were they? (2026 so far: January to its latest whole month held, November 2026)
+caiso_curtailment_hours | matched True: In how many hours of November 2026 was CAISO curtailing solar, and how many MWh did it curtail in those hours?
+      CAISO curtailed solar in 330 clock hours of November 2026 (Pacific standard time), 45.8% of its hours, and 192,592 MWh in those hours
+      answers: In how many clock hours of November 2026 (Pacific standard time) was CAISO curtailing solar, how many MWh did it curtail in those hours, and what share of the period's hours were they? (the month named)
+caiso_curtailment_hours | matched True: In how many hours of June 2025 was CAISO curtailing solar, and how many MWh did it curtail in those hours?
+      CAISO curtailed solar in 439 clock hours of June 2025 (Pacific standard time), 61.0% of its hours, and 246,336 MWh in those hours
+      answers: In how many clock hours of June 2025 (Pacific standard time) was CAISO curtailing solar, how many MWh did it curtail in those hours, and what share of the period's hours were they? (the month named)
+caiso_curtailment_hours | matched True: In how many hours was CAISO curtailing solar, and how many MWh did it curtail in those hours?
+      CAISO curtailed solar in 4,082 clock hours of 2025 (Pacific standard time), 46.6% of its hours, and 3,482,323 MWh in those hours
+      answers: In how many clock hours of 2025 (Pacific standard time) was CAISO curtailing solar, how many MWh did it curtail in those hours, and what share of the period's hours were they? (no period was named: the latest whole year held)
+
+== the stored files of the EXAMPLE question: ['caiso_curtailment_hours.do', 'caiso_curtailment_hours.json', 'caiso_curtailment_hours.py', 'engine_log.txt', 'erw_2026_research_caiso_curtailment_hours.csv', 'handcheck.out', 'prove.out', 'three_wordings.json']

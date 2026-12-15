@@ -47,14 +47,31 @@ CSV_NAME = "erw_2026_research_queue_mw.csv"
 def read_question(question):
     q = " " + re.sub(r"\s+", " ", re.sub(r"[^a-z0-9 ]+", " ", (question or "").lower())) + " "
     grids = [g for g, (words, _) in GRIDS.items() if any(w in q for w in words)]
-    if len(grids) != 1:
-        raise NoData("the question names no grid this answer reads (ERCOT, CAISO, the Southwest Power Pool, the West or the Southeast), or more than one")
+    if len(grids) > 1:
+        # chain 910 (session 23042, the fifth thirty's gd03): two grids named were told "no grid this answer reads, or more than one".
+        # The refusal now says which, and why the queues are not set or added together (session 23014's reason, in the reader's words)
+        raise NoData(f"the question names more than one grid ({', '.join(WORDS[g] for g in grids)}); each grid's queue is read from a different "
+                     "report of a different day (ERCOT's and CAISO's own reports, Berkeley Lab's yearly file for the others), so this answer "
+                     "does not add them or set one against another: ask for one grid at a time")
+    if not grids:
+        raise NoData("the question names no grid this answer reads (ERCOT, CAISO, the Southwest Power Pool, the West or the Southeast)")
     fuels = [f for f, words in ASKED_FUEL.items() if any(w in q for w in words)]
     other = [w for w in ("hydro", "geothermal", "coal", "biomass", "hydrogen", " oil ", "offshore", "pumped") if w in q]
     if other:      # chain 840 (window 2's row BW62): a fuel the card does not read is not answered with every fuel's projects
         raise NoData(f"the question names {other[0].strip()}; this answer reads battery, solar, wind, gas and nuclear projects, or all")
     if len(fuels) > 1:
         raise NoData("the question names more than one fuel; this answer reads one, or all")
+    # chain 910 (session 23013; found by the side-by-side build): "what share of the MW in ERCOT's queue is battery storage" was
+    # given the projects and the MW, not a share. A share is refused by name; the answer does not divide one figure by another
+    part = re.search(r"\b(share|percent|percentage|proportion|fraction|ratio)\b", q)
+    if part:
+        raise NoData(f"the question asks for a {part.group(1)}; this answer gives the projects and the MW of one fuel, or of all fuels, in one queue, "
+                     "and does not divide one by the other")
+    # chain 910 (session 23017, the third twenty's k04): "compared with a year ago" was given the report as it stands, with no comparison
+    then = re.search(r" (a year ago|year ago|a year earlier|year earlier|the year before|last year|years ago|a month ago|changed|change|grown|growth|grew|risen|rose|fallen|fell|trend|over time|since|than it was|than before) ", q)
+    if then:
+        raise NoData(f"the question says \"{then.group(1)}\"; the queue is read as its report stands on one day, and this answer does not compare "
+                     "it with an earlier day")
     status = "withdrawn" if " withdr" in q else "completed" if any(w in q for w in (" completed ", " operating ", " operational ", " in service ")) else "active"
     if re.search(r"\b(19|20)\d\d\b", q):
         raise NoData("the queue is read as its report stands, not as of a year named")
@@ -196,3 +213,22 @@ AVOID = tuple(globals().get("AVOID", ())) + ("signed", "agreement", " ia ", "sgi
 
 # chain 840 (window 2's row BW60): the question the refusal offers for this card, answered as typed (ASKS lists its choices)
 EXAMPLE = "How many projects, and how many MW, are active in ERCOT's interconnection queue?"
+
+
+# chain 910 (session 23014): side by side (engine.side_by_side). The fuels are this answer's interchangeable entities, each
+# by the words ASKED_FUEL reads; the grids are not (their queues come from different reports of different days). The one
+# number the fuels are compared on is the MW when the question asks for MW or capacity, the count of projects when it asks
+# for projects alone, and no card when it asks for both. A project that names two technologies is counted under each fuel
+# it names, as in the single answer, so the sides of a grid with hybrids overlap: each side's own paragraph says how many
+SIDES = (("battery storage", "batteries", "battery", "storage"), ("solar",), ("wind",), ("gas", "natural gas"), ("nuclear",))
+
+
+def SIDE_NUMBER(question, meta, n):      # noqa: N802
+    q = " " + re.sub(r"\s+", " ", re.sub(r"[^a-z0-9 ]+", " ", (question or "").lower())) + " "
+    mw = bool(re.search(r" (mw|megawatts?|gw|gigawatts?|capacity|how much) ", q))
+    count = bool(re.search(r" (projects?|requests?) ", q))
+    if mw and count:
+        raise NoData("the question asks for both the projects and their MW; side by side sets one figure against the other")
+    where = ({"active": "active in", "withdrawn": "withdrawn from", "completed": "listed as completed in"}[meta["status"]]
+             + f" {poss(meta['words'])} interconnection queue ({meta['report']})")
+    return ("projects", f"Projects {where}", "projects", 0) if count else ("mw", f"MW {where}", "MW", 0)

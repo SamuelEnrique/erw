@@ -71,7 +71,11 @@ def compute(in_dir=None, question=None):
         raise NoData("the question names more than one year; this answer reads the batteries added in one")
     if years and not any(w in q for w in ADDED):
         raise NoData(f"the MW operating at a time in {years[0]} is not held (this table is EIA-860M's latest month only); "
-                     "the batteries that began operating in a year are")
+                     "the batteries that began operating in a year are"
+                     # session 23036 (the fifth thirty's gb06): the neighbour that holds a year-end is named, with what it does not hold
+                     + ("; the MW operating at each year's end is held for the United States and for the balancing areas of ERCOT, CAISO and "
+                        "the Southwest Power Pool, not by state (storage_buildout_monthly)" if place != "US" else
+                        "; the MW operating at each year's end is held (storage_buildout_monthly): ask for the end of each year"))
     d = read_table("eia860m_operating_generators", in_dir, keep=lambda c: (c["technology"] == "Batteries") & ((c["state"] == place) | (place == "US")))
     if years:
         d = d[d["operating_year"].astype(str).str[:4] == years[0]]
@@ -164,3 +168,32 @@ AVOID = tuple(globals().get("AVOID", ())) + (" or more", " or larger", "at least
 # chain 840 (window 2's row BW41): a ranking of states is battery_states', not one total
 AVOID = tuple(globals().get("AVOID", ())) + ("rank the states", "states ranked", "ranking of states", "the states by ", "each state", "every state", "state by state")
 
+
+# chain 910 (session 23014): side by side (engine.side_by_side). The states are this answer's interchangeable entities
+# (Washington is left out: the word is also the District's, which this answer reads from two words). The one number the
+# states are compared on is the nameplate MW; the MWh only when the question asks for MWh and not MW, and then only when
+# EIA lists an energy capacity for every battery counted (a partial MWh is not set against another)
+SIDES = tuple(sorted(ALL_STATES - {"washington"}))
+
+
+def SIDE_NUMBER(question, meta, n):      # noqa: N802
+    q = (question or "").lower()
+    what = (f"Battery storage that began operating in {meta['added']} and was still operating in {meta['label']}" if meta.get("added")
+            else f"Battery storage operating in {meta['label']}")
+    if re.search(r"\bmwh\b|megawatt[- ]hours|energy capacity", q) and not re.search(r"\bmw\b|megawatts?\b(?![- ]hours)", q):
+        if n["with_energy"] != n["generators"]:
+            raise NoData("EIA-860M lists no energy capacity for some of the batteries counted, so a side's MWh is not whole and is not set against another's")
+        return ("energy_mwh", what + ", energy capacity", "MWh", 0)
+    return ("nameplate_mw", what, "MW", 0)
+
+
+# chain 910 (session 23019, the second thirty's d08): "which county in Texas has the most" was given the state's total
+AVOID = tuple(globals().get("AVOID", ())) + (" county", " counties", " city ", " cities", " utility ", " utilities", "zip code")
+# chain 910 (session 23035, the fourth thirty's fb04): "the median wait from interconnection request to operation for battery projects ... that
+# began operating in 2024" came here for "batter" and "operating" and was refused for its wait; it is the interconnection-time answer's question
+AVOID = AVOID + ("interconnection request", "request to operation", "request to commercial", " wait", "how long")
+
+
+# chain 910 (session 23024): this answer reads one year at a time, so a question that sets one year against another ("in 2025, against
+# 2024") is asked once a year and given one card (engine.sides_named, after the entity sides)
+YEAR_SIDES = True

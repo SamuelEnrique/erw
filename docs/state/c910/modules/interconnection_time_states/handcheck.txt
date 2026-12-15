@@ -1,0 +1,525 @@
+== c1.json (exit 0)
+card answers: In which counties of Texas did projects that reached operation in 2021 to 2025 take longest from interconnection request to operation (the five longest, of the counties with at least 5 such projects)? (their projects in CAISO, ERCOT, the Southwest Power Pool and Berkeley Lab's non-ISO West and Southeast; no year was named: the five latest years of operation among the rows read)
+read from that line: counties of TX | named none (a ranking) | fuel None | years of operation 2021 to 2025 | order longest | floor 5
+projects whose months differ from their own two dates by more than the table's rounding: 0
+all_median_months: by hand 46.900000 | card 46.900000 | MATCH
+floor: by hand 5.000000 | card 5.000000 | MATCH
+mw: by hand 47698.740000 | card 47698.740000 | MATCH
+no_place_projects: by hand 0.000000 | card 0.000000 | MATCH
+places: by hand 111.000000 | card 111.000000 | MATCH
+places_ranked: by hand 17.000000 | card 17.000000 | MATCH
+projects: by hand 311.000000 | card 311.000000 | MATCH
+rank_10_median_months: by hand 45.600000 | card 45.600000 | MATCH
+rank_10_mw: by hand 582.990000 | card 582.990000 | MATCH
+rank_10_place: by hand Eastland | card Eastland | MATCH
+rank_10_projects: by hand 7.000000 | card 7.000000 | MATCH
+rank_11_median_months: by hand 45.500000 | card 45.500000 | MATCH
+rank_11_mw: by hand 990.430000 | card 990.430000 | MATCH
+rank_11_place: by hand Hopkins | card Hopkins | MATCH
+rank_11_projects: by hand 5.000000 | card 5.000000 | MATCH
+rank_12_median_months: by hand 42.200000 | card 42.200000 | MATCH
+rank_12_mw: by hand 902.850000 | card 902.850000 | MATCH
+rank_12_place: by hand Fort Bend | card Fort Bend | MATCH
+rank_12_projects: by hand 7.000000 | card 7.000000 | MATCH
+rank_13_median_months: by hand 41.000000 | card 41.000000 | MATCH
+rank_13_mw: by hand 1275.380000 | card 1275.380000 | MATCH
+rank_13_place: by hand Crockett | card Crockett | MATCH
+rank_13_projects: by hand 6.000000 | card 6.000000 | MATCH
+rank_14_median_months: by hand 41.000000 | card 41.000000 | MATCH
+rank_14_mw: by hand 1013.540000 | card 1013.540000 | MATCH
+rank_14_place: by hand Haskell | card Haskell | MATCH
+rank_14_projects: by hand 5.000000 | card 5.000000 | MATCH
+rank_15_median_months: by hand 35.100000 | card 35.100000 | MATCH
+rank_15_mw: by hand 1432.070000 | card 1432.070000 | MATCH
+rank_15_place: by hand Harris | card Harris | MATCH
+rank_15_projects: by hand 12.000000 | card 12.000000 | MATCH
+rank_16_median_months: by hand 29.300000 | card 29.300000 | MATCH
+rank_16_mw: by hand 1115.740000 | card 1115.740000 | MATCH
+rank_16_place: by hand Hidalgo | card Hidalgo | MATCH
+rank_16_projects: by hand 9.000000 | card 9.000000 | MATCH
+rank_17_median_months: by hand 25.900000 | card 25.900000 | MATCH
+rank_17_mw: by hand 265.600000 | card 265.600000 | MATCH
+rank_17_place: by hand Ector | card Ector | MATCH
+rank_17_projects: by hand 5.000000 | card 5.000000 | MATCH
+rank_1_median_months: by hand 56.500000 | card 56.500000 | MATCH
+rank_1_mw: by hand 1683.660000 | card 1683.660000 | MATCH
+rank_1_place: by hand Hill | card Hill | MATCH
+rank_1_projects: by hand 9.000000 | card 9.000000 | MATCH
+rank_2_median_months: by hand 51.050000 | card 51.050000 | MATCH
+rank_2_mw: by hand 1363.370000 | card 1363.370000 | MATCH
+rank_2_place: by hand Bell | card Bell | MATCH
+rank_2_projects: by hand 6.000000 | card 6.000000 | MATCH
+rank_3_median_months: by hand 50.800000 | card 50.800000 | MATCH
+rank_3_mw: by hand 1004.280000 | card 1004.280000 | MATCH
+rank_3_place: by hand Concho | card Concho | MATCH
+rank_3_projects: by hand 5.000000 | card 5.000000 | MATCH
+rank_4_median_months: by hand 50.600000 | card 50.600000 | MATCH
+rank_4_mw: by hand 400.380000 | card 400.380000 | MATCH
+rank_4_place: by hand Cameron | card Cameron | MATCH
+rank_4_projects: by hand 5.000000 | card 5.000000 | MATCH
+rank_5_median_months: by hand 50.200000 | card 50.200000 | MATCH
+rank_5_mw: by hand 1774.220000 | card 1774.220000 | MATCH
+rank_5_place: by hand Wharton | card Wharton | MATCH
+rank_5_projects: by hand 9.000000 | card 9.000000 | MATCH
+rank_6_median_months: by hand 49.400000 | card 49.400000 | MATCH
+rank_6_mw: by hand 2036.410000 | card 2036.410000 | MATCH
+rank_6_place: by hand Pecos | card Pecos | MATCH
+rank_6_projects: by hand 12.000000 | card 12.000000 | MATCH
+rank_7_median_months: by hand 48.400000 | card 48.400000 | MATCH
+rank_7_mw: by hand 2360.430000 | card 2360.430000 | MATCH
+rank_7_place: by hand Brazoria | card Brazoria | MATCH
+rank_7_projects: by hand 17.000000 | card 17.000000 | MATCH
+rank_8_median_months: by hand 46.900000 | card 46.900000 | MATCH
+rank_8_mw: by hand 928.560000 | card 928.560000 | MATCH
+rank_8_place: by hand Falls | card Falls | MATCH
+rank_8_projects: by hand 7.000000 | card 7.000000 | MATCH
+rank_9_median_months: by hand 46.500000 | card 46.500000 | MATCH
+rank_9_mw: by hand 753.630000 | card 753.630000 | MATCH
+rank_9_place: by hand Denton | card Denton | MATCH
+rank_9_projects: by hand 5.000000 | card 5.000000 | MATCH
+under_floor_places: by hand 94.000000 | card 94.000000 | MATCH
+under_floor_projects: by hand 180.000000 | card 180.000000 | MATCH
+the card's sentence: Of the 17 counties of Texas with at least 5 projects that reached commercial operation in 2021 to 2025 in the regions read, they took longest from interconnection request to operation in Hill County, a median 56.5 months (9 projects); then Bell 51.05 months (6), Concho 50.8 months (5), Cameron 50.6 months (5), Wharton 50.2 months (9)
+ALL MATCH
+
+== c2.json (exit 0)
+card answers: How long did projects in Kern County, California, that reached operation in 2021 to 2025 take from interconnection request to operation, and where does the county stand among the state's counties with at least 5 such projects? (their projects in CAISO, ERCOT, the Southwest Power Pool and Berkeley Lab's non-ISO West and Southeast; no year was named: the five latest years of operation among the rows read)
+read from that line: counties of CA | named Kern | fuel None | years of operation 2021 to 2025 | order longest | floor 5
+projects whose months differ from their own two dates by more than the table's rounding: 0
+all_median_months: by hand 95.450000 | card 95.450000 | MATCH
+county_median_months: by hand 107.950000 | card 107.950000 | MATCH
+county_mw: by hand 4664.026000 | card 4664.026000 | MATCH
+county_p25_months: by hand 90.325000 | card 90.325000 | MATCH
+county_p75_months: by hand 132.100000 | card 132.100000 | MATCH
+county_projects: by hand 22.000000 | card 22.000000 | MATCH
+county_rank: by hand 1.000000 | card 1.000000 | MATCH
+floor: by hand 5.000000 | card 5.000000 | MATCH
+mw: by hand 16115.636000 | card 16115.636000 | MATCH
+no_place_caiso_projects: by hand 1.000000 | card 1.000000 | MATCH
+no_place_projects: by hand 1.000000 | card 1.000000 | MATCH
+places: by hand 14.000000 | card 14.000000 | MATCH
+places_ranked: by hand 5.000000 | card 5.000000 | MATCH
+projects: by hand 74.000000 | card 74.000000 | MATCH
+rank_1_median_months: by hand 107.950000 | card 107.950000 | MATCH
+rank_1_mw: by hand 4664.026000 | card 4664.026000 | MATCH
+rank_1_place: by hand Kern | card Kern | MATCH
+rank_1_projects: by hand 22.000000 | card 22.000000 | MATCH
+rank_2_median_months: by hand 106.900000 | card 106.900000 | MATCH
+rank_2_mw: by hand 4079.750000 | card 4079.750000 | MATCH
+rank_2_place: by hand Riverside | card Riverside | MATCH
+rank_2_projects: by hand 11.000000 | card 11.000000 | MATCH
+rank_3_median_months: by hand 103.500000 | card 103.500000 | MATCH
+rank_3_mw: by hand 1839.620000 | card 1839.620000 | MATCH
+rank_3_place: by hand Kings | card Kings | MATCH
+rank_3_projects: by hand 7.000000 | card 7.000000 | MATCH
+rank_4_median_months: by hand 74.600000 | card 74.600000 | MATCH
+rank_4_mw: by hand 756.800000 | card 756.800000 | MATCH
+rank_4_place: by hand San Diego | card San Diego | MATCH
+rank_4_projects: by hand 8.000000 | card 8.000000 | MATCH
+rank_5_median_months: by hand 65.200000 | card 65.200000 | MATCH
+rank_5_mw: by hand 764.480000 | card 764.480000 | MATCH
+rank_5_place: by hand San Bernardino | card San Bernardino | MATCH
+rank_5_projects: by hand 5.000000 | card 5.000000 | MATCH
+under_floor_places: by hand 9.000000 | card 9.000000 | MATCH
+under_floor_projects: by hand 20.000000 | card 20.000000 | MATCH
+the card's sentence: The 22 projects in Kern County, California, that reached commercial operation in 2021 to 2025 in the regions read took a median 107.95 months (9.0 years) from interconnection request to operation, the longest of the 5 counties of California with at least 5 such projects
+ALL MATCH
+
+== c3.json (exit 0)
+card answers: In which counties of Florida did projects that reached operation in 2021 to 2025 take shortest from interconnection request to operation (the three shortest, of the counties with at least 5 such projects)? (their projects in CAISO, ERCOT, the Southwest Power Pool and Berkeley Lab's non-ISO West and Southeast; no year was named: the five latest years of operation among the rows read)
+read from that line: counties of FL | named none (a ranking) | fuel None | years of operation 2021 to 2025 | order shortest | floor 5
+projects whose months differ from their own two dates by more than the table's rounding: 0
+all_median_months: by hand 54.400000 | card 54.400000 | MATCH
+floor: by hand 5.000000 | card 5.000000 | MATCH
+mw: by hand 11010.400000 | card 11010.400000 | MATCH
+no_place_projects: by hand 0.000000 | card 0.000000 | MATCH
+places: by hand 40.000000 | card 40.000000 | MATCH
+places_ranked: by hand 5.000000 | card 5.000000 | MATCH
+projects: by hand 115.000000 | card 115.000000 | MATCH
+rank_1_median_months: by hand 44.700000 | card 44.700000 | MATCH
+rank_1_mw: by hand 856.000000 | card 856.000000 | MATCH
+rank_1_place: by hand Manatee | card Manatee | MATCH
+rank_1_projects: by hand 7.000000 | card 7.000000 | MATCH
+rank_2_median_months: by hand 49.800000 | card 49.800000 | MATCH
+rank_2_mw: by hand 1258.000000 | card 1258.000000 | MATCH
+rank_2_place: by hand Escambia | card Escambia | MATCH
+rank_2_projects: by hand 5.000000 | card 5.000000 | MATCH
+rank_3_median_months: by hand 52.300000 | card 52.300000 | MATCH
+rank_3_mw: by hand 372.500000 | card 372.500000 | MATCH
+rank_3_place: by hand Desoto | card Desoto | MATCH
+rank_3_projects: by hand 5.000000 | card 5.000000 | MATCH
+rank_4_median_months: by hand 52.300000 | card 52.300000 | MATCH
+rank_4_mw: by hand 670.500000 | card 670.500000 | MATCH
+rank_4_place: by hand St. Lucie | card St. Lucie | MATCH
+rank_4_projects: by hand 9.000000 | card 9.000000 | MATCH
+rank_5_median_months: by hand 74.750000 | card 74.750000 | MATCH
+rank_5_mw: by hand 447.000000 | card 447.000000 | MATCH
+rank_5_place: by hand Hendry | card Hendry | MATCH
+rank_5_projects: by hand 6.000000 | card 6.000000 | MATCH
+under_floor_places: by hand 35.000000 | card 35.000000 | MATCH
+under_floor_projects: by hand 83.000000 | card 83.000000 | MATCH
+the card's sentence: Of the 5 counties of Florida with at least 5 projects that reached commercial operation in 2021 to 2025 in the regions read, they took shortest from interconnection request to operation in Manatee County, a median 44.7 months (7 projects); then Escambia 49.8 months (5), Desoto 52.3 months (5)
+ALL MATCH
+
+== example.json (exit 0)
+card answers: In which states did projects that reached operation in 2021 to 2025 take longest from interconnection request to operation (the five longest, of the states with at least 10 such projects)? (their projects in CAISO, ERCOT, the Southwest Power Pool and Berkeley Lab's non-ISO West and Southeast; no year was named: the five latest years of operation among the rows read)
+read from that line: states | named none (a ranking) | fuel None | years of operation 2021 to 2025 | order longest | floor 10
+projects whose months differ from their own two dates by more than the table's rounding: 0
+all_median_months: by hand 52.300000 | card 52.300000 | MATCH
+floor: by hand 10.000000 | card 10.000000 | MATCH
+mw: by hand 96871.734000 | card 96871.734000 | MATCH
+no_place_caiso_projects: by hand 1.000000 | card 1.000000 | MATCH
+no_place_ercot_projects: by hand 16.000000 | card 16.000000 | MATCH
+no_place_projects: by hand 25.000000 | card 25.000000 | MATCH
+no_place_southeast_projects: by hand 3.000000 | card 3.000000 | MATCH
+no_place_west_projects: by hand 5.000000 | card 5.000000 | MATCH
+places: by hand 19.000000 | card 19.000000 | MATCH
+places_ranked: by hand 7.000000 | card 7.000000 | MATCH
+projects: by hand 641.000000 | card 641.000000 | MATCH
+rank_1_median_months: by hand 95.450000 | card 95.450000 | MATCH
+rank_1_mw: by hand 16115.636000 | card 16115.636000 | MATCH
+rank_1_place: by hand CA | card CA | MATCH
+rank_1_projects: by hand 74.000000 | card 74.000000 | MATCH
+rank_2_median_months: by hand 84.200000 | card 84.200000 | MATCH
+rank_2_mw: by hand 2646.360000 | card 2646.360000 | MATCH
+rank_2_place: by hand KS | card KS | MATCH
+rank_2_projects: by hand 11.000000 | card 11.000000 | MATCH
+rank_3_median_months: by hand 71.600000 | card 71.600000 | MATCH
+rank_3_mw: by hand 3629.700000 | card 3629.700000 | MATCH
+rank_3_place: by hand OK | card OK | MATCH
+rank_3_projects: by hand 19.000000 | card 19.000000 | MATCH
+rank_4_median_months: by hand 64.050000 | card 64.050000 | MATCH
+rank_4_mw: by hand 2900.000000 | card 2900.000000 | MATCH
+rank_4_place: by hand GA | card GA | MATCH
+rank_4_projects: by hand 12.000000 | card 12.000000 | MATCH
+rank_5_median_months: by hand 54.400000 | card 54.400000 | MATCH
+rank_5_mw: by hand 11010.400000 | card 11010.400000 | MATCH
+rank_5_place: by hand FL | card FL | MATCH
+rank_5_projects: by hand 115.000000 | card 115.000000 | MATCH
+rank_6_median_months: by hand 53.000000 | card 53.000000 | MATCH
+rank_6_mw: by hand 812.250000 | card 812.250000 | MATCH
+rank_6_place: by hand ID | card ID | MATCH
+rank_6_projects: by hand 18.000000 | card 18.000000 | MATCH
+rank_7_median_months: by hand 46.900000 | card 46.900000 | MATCH
+rank_7_mw: by hand 47698.740000 | card 47698.740000 | MATCH
+rank_7_place: by hand TX | card TX | MATCH
+rank_7_projects: by hand 311.000000 | card 311.000000 | MATCH
+under_al_projects: by hand 2.000000 | card 2.000000 | MATCH
+under_az_projects: by hand 7.000000 | card 7.000000 | MATCH
+under_co_projects: by hand 5.000000 | card 5.000000 | MATCH
+under_floor_places: by hand 12.000000 | card 12.000000 | MATCH
+under_floor_projects: by hand 56.000000 | card 56.000000 | MATCH
+under_mo_projects: by hand 3.000000 | card 3.000000 | MATCH
+under_mt_projects: by hand 9.000000 | card 9.000000 | MATCH
+under_nc_projects: by hand 6.000000 | card 6.000000 | MATCH
+under_nd_projects: by hand 4.000000 | card 4.000000 | MATCH
+under_ne_projects: by hand 9.000000 | card 9.000000 | MATCH
+under_nm_projects: by hand 3.000000 | card 3.000000 | MATCH
+under_or_projects: by hand 1.000000 | card 1.000000 | MATCH
+under_sc_projects: by hand 1.000000 | card 1.000000 | MATCH
+under_sd_projects: by hand 6.000000 | card 6.000000 | MATCH
+the card's sentence: Of the 7 states with at least 10 projects that reached commercial operation in 2021 to 2025 in the regions read, they took longest from interconnection request to operation in California, a median 95.45 months (74 projects); then Kansas 84.2 months (11), Oklahoma 71.6 months (19), Georgia 64.05 months (12), Florida 54.4 months (115)
+ALL MATCH
+
+== fa02.json (exit 0)
+card answers: In which states did battery projects that reached operation in 2021 to 2025 take longest from interconnection request to operation (the five longest, of the states with at least 10 such projects)? (their projects in CAISO, ERCOT, the Southwest Power Pool and Berkeley Lab's non-ISO West and Southeast; no year was named: the five latest years of operation among the rows read)
+read from that line: states | named none (a ranking) | fuel Battery | years of operation 2021 to 2025 | order longest | floor 10
+projects whose months differ from their own two dates by more than the table's rounding: 0
+all_median_months: by hand 49.450000 | card 49.450000 | MATCH
+floor: by hand 10.000000 | card 10.000000 | MATCH
+mw: by hand 8716.128000 | card 8716.128000 | MATCH
+no_place_ercot_projects: by hand 7.000000 | card 7.000000 | MATCH
+no_place_projects: by hand 9.000000 | card 9.000000 | MATCH
+no_place_southeast_projects: by hand 1.000000 | card 1.000000 | MATCH
+no_place_west_projects: by hand 1.000000 | card 1.000000 | MATCH
+places: by hand 9.000000 | card 9.000000 | MATCH
+places_ranked: by hand 2.000000 | card 2.000000 | MATCH
+projects: by hand 74.000000 | card 74.000000 | MATCH
+rank_1_median_months: by hand 84.550000 | card 84.550000 | MATCH
+rank_1_mw: by hand 3795.230000 | card 3795.230000 | MATCH
+rank_1_place: by hand CA | card CA | MATCH
+rank_1_projects: by hand 22.000000 | card 22.000000 | MATCH
+rank_2_median_months: by hand 47.350000 | card 47.350000 | MATCH
+rank_2_mw: by hand 2861.930000 | card 2861.930000 | MATCH
+rank_2_place: by hand TX | card TX | MATCH
+rank_2_projects: by hand 30.000000 | card 30.000000 | MATCH
+under_az_projects: by hand 1.000000 | card 1.000000 | MATCH
+under_fl_projects: by hand 4.000000 | card 4.000000 | MATCH
+under_floor_places: by hand 7.000000 | card 7.000000 | MATCH
+under_floor_projects: by hand 13.000000 | card 13.000000 | MATCH
+under_ga_projects: by hand 1.000000 | card 1.000000 | MATCH
+under_id_projects: by hand 3.000000 | card 3.000000 | MATCH
+under_mt_projects: by hand 1.000000 | card 1.000000 | MATCH
+under_nc_projects: by hand 1.000000 | card 1.000000 | MATCH
+under_ok_projects: by hand 2.000000 | card 2.000000 | MATCH
+the card's sentence: Of the 2 states with at least 10 battery projects that reached commercial operation in 2021 to 2025 in the regions read, they took longest from interconnection request to operation in California, a median 84.55 months (22 projects); then Texas 47.35 months (30); five were asked and 2 reach the floor of 10 projects
+ALL MATCH
+
+== fd02.json (exit 0)
+card answers: In which states did solar projects that reached operation in 2021 to 2025 take shortest from interconnection request to operation (the five shortest, of the states with at least 10 such projects)? (their projects in CAISO, ERCOT, the Southwest Power Pool and Berkeley Lab's non-ISO West and Southeast; no year was named: the five latest years of operation among the rows read)
+read from that line: states | named none (a ranking) | fuel Solar | years of operation 2021 to 2025 | order shortest | floor 10
+projects whose months differ from their own two dates by more than the table's rounding: 0
+all_median_months: by hand 55.900000 | card 55.900000 | MATCH
+floor: by hand 10.000000 | card 10.000000 | MATCH
+mw: by hand 28922.380000 | card 28922.380000 | MATCH
+no_place_projects: by hand 4.000000 | card 4.000000 | MATCH
+no_place_southeast_projects: by hand 1.000000 | card 1.000000 | MATCH
+no_place_west_projects: by hand 3.000000 | card 3.000000 | MATCH
+places: by hand 16.000000 | card 16.000000 | MATCH
+places_ranked: by hand 3.000000 | card 3.000000 | MATCH
+projects: by hand 238.000000 | card 238.000000 | MATCH
+rank_1_median_months: by hand 54.700000 | card 54.700000 | MATCH
+rank_1_mw: by hand 17251.230000 | card 17251.230000 | MATCH
+rank_1_place: by hand TX | card TX | MATCH
+rank_1_projects: by hand 88.000000 | card 88.000000 | MATCH
+rank_2_median_months: by hand 55.200000 | card 55.200000 | MATCH
+rank_2_mw: by hand 7808.400000 | card 7808.400000 | MATCH
+rank_2_place: by hand FL | card FL | MATCH
+rank_2_projects: by hand 103.000000 | card 103.000000 | MATCH
+rank_3_median_months: by hand 104.300000 | card 104.300000 | MATCH
+rank_3_mw: by hand 923.820000 | card 923.820000 | MATCH
+rank_3_place: by hand CA | card CA | MATCH
+rank_3_projects: by hand 10.000000 | card 10.000000 | MATCH
+under_al_projects: by hand 1.000000 | card 1.000000 | MATCH
+under_az_projects: by hand 2.000000 | card 2.000000 | MATCH
+under_co_projects: by hand 3.000000 | card 3.000000 | MATCH
+under_floor_places: by hand 13.000000 | card 13.000000 | MATCH
+under_floor_projects: by hand 33.000000 | card 33.000000 | MATCH
+under_ga_projects: by hand 8.000000 | card 8.000000 | MATCH
+under_id_projects: by hand 7.000000 | card 7.000000 | MATCH
+under_mo_projects: by hand 1.000000 | card 1.000000 | MATCH
+under_mt_projects: by hand 2.000000 | card 2.000000 | MATCH
+under_ne_projects: by hand 1.000000 | card 1.000000 | MATCH
+under_nm_projects: by hand 2.000000 | card 2.000000 | MATCH
+under_ok_projects: by hand 2.000000 | card 2.000000 | MATCH
+under_or_projects: by hand 1.000000 | card 1.000000 | MATCH
+under_sc_projects: by hand 1.000000 | card 1.000000 | MATCH
+under_sd_projects: by hand 2.000000 | card 2.000000 | MATCH
+the card's sentence: Of the 3 states with at least 10 solar projects that reached commercial operation in 2021 to 2025 in the regions read, they took shortest from interconnection request to operation in Texas, a median 54.7 months (88 projects); then Florida 55.2 months (103), California 104.3 months (10); five were asked and 3 reach the floor of 10 projects
+ALL MATCH
+
+== p1.json (exit 0)
+card answers: In which states did solar projects that reached operation in 2021 to 2025 take longest from interconnection request to operation (the five longest, of the states with at least 10 such projects)? (their projects in CAISO, ERCOT, the Southwest Power Pool and Berkeley Lab's non-ISO West and Southeast; no year was named: the five latest years of operation among the rows read)
+read from that line: states | named none (a ranking) | fuel Solar | years of operation 2021 to 2025 | order longest | floor 10
+projects whose months differ from their own two dates by more than the table's rounding: 0
+all_median_months: by hand 55.900000 | card 55.900000 | MATCH
+floor: by hand 10.000000 | card 10.000000 | MATCH
+mw: by hand 28922.380000 | card 28922.380000 | MATCH
+no_place_projects: by hand 4.000000 | card 4.000000 | MATCH
+no_place_southeast_projects: by hand 1.000000 | card 1.000000 | MATCH
+no_place_west_projects: by hand 3.000000 | card 3.000000 | MATCH
+places: by hand 16.000000 | card 16.000000 | MATCH
+places_ranked: by hand 3.000000 | card 3.000000 | MATCH
+projects: by hand 238.000000 | card 238.000000 | MATCH
+rank_1_median_months: by hand 104.300000 | card 104.300000 | MATCH
+rank_1_mw: by hand 923.820000 | card 923.820000 | MATCH
+rank_1_place: by hand CA | card CA | MATCH
+rank_1_projects: by hand 10.000000 | card 10.000000 | MATCH
+rank_2_median_months: by hand 55.200000 | card 55.200000 | MATCH
+rank_2_mw: by hand 7808.400000 | card 7808.400000 | MATCH
+rank_2_place: by hand FL | card FL | MATCH
+rank_2_projects: by hand 103.000000 | card 103.000000 | MATCH
+rank_3_median_months: by hand 54.700000 | card 54.700000 | MATCH
+rank_3_mw: by hand 17251.230000 | card 17251.230000 | MATCH
+rank_3_place: by hand TX | card TX | MATCH
+rank_3_projects: by hand 88.000000 | card 88.000000 | MATCH
+under_al_projects: by hand 1.000000 | card 1.000000 | MATCH
+under_az_projects: by hand 2.000000 | card 2.000000 | MATCH
+under_co_projects: by hand 3.000000 | card 3.000000 | MATCH
+under_floor_places: by hand 13.000000 | card 13.000000 | MATCH
+under_floor_projects: by hand 33.000000 | card 33.000000 | MATCH
+under_ga_projects: by hand 8.000000 | card 8.000000 | MATCH
+under_id_projects: by hand 7.000000 | card 7.000000 | MATCH
+under_mo_projects: by hand 1.000000 | card 1.000000 | MATCH
+under_mt_projects: by hand 2.000000 | card 2.000000 | MATCH
+under_ne_projects: by hand 1.000000 | card 1.000000 | MATCH
+under_nm_projects: by hand 2.000000 | card 2.000000 | MATCH
+under_ok_projects: by hand 2.000000 | card 2.000000 | MATCH
+under_or_projects: by hand 1.000000 | card 1.000000 | MATCH
+under_sc_projects: by hand 1.000000 | card 1.000000 | MATCH
+under_sd_projects: by hand 2.000000 | card 2.000000 | MATCH
+the card's sentence: Of the 3 states with at least 10 solar projects that reached commercial operation in 2021 to 2025 in the regions read, they took longest from interconnection request to operation in California, a median 104.3 months (10 projects); then Florida 55.2 months (103), Texas 54.7 months (88); five were asked and 3 reach the floor of 10 projects
+ALL MATCH
+
+== s1.json (exit 0)
+card answers: How long did projects that reached operation in 2021 to 2025 take from interconnection request to operation in Georgia against Florida against Oklahoma, and where do they stand among the states with at least 10 such projects? (their projects in CAISO, ERCOT, the Southwest Power Pool and Berkeley Lab's non-ISO West and Southeast; no year was named: the five latest years of operation among the rows read)
+read from that line: states | named ['GA', 'FL', 'OK'] | fuel None | years of operation 2021 to 2025 | order longest | floor 10
+projects whose months differ from their own two dates by more than the table's rounding: 0
+all_median_months: by hand 52.300000 | card 52.300000 | MATCH
+fl_median_months: by hand 54.400000 | card 54.400000 | MATCH
+fl_mw: by hand 11010.400000 | card 11010.400000 | MATCH
+fl_p25_months: by hand 42.850000 | card 42.850000 | MATCH
+fl_p75_months: by hand 66.650000 | card 66.650000 | MATCH
+fl_projects: by hand 115.000000 | card 115.000000 | MATCH
+fl_rank: by hand 5.000000 | card 5.000000 | MATCH
+floor: by hand 10.000000 | card 10.000000 | MATCH
+ga_median_months: by hand 64.050000 | card 64.050000 | MATCH
+ga_mw: by hand 2900.000000 | card 2900.000000 | MATCH
+ga_p25_months: by hand 53.700000 | card 53.700000 | MATCH
+ga_p75_months: by hand 74.775000 | card 74.775000 | MATCH
+ga_projects: by hand 12.000000 | card 12.000000 | MATCH
+ga_rank: by hand 4.000000 | card 4.000000 | MATCH
+longest_median_place: by hand OK | card OK | MATCH
+medians_apart_months: by hand 17.200000 | card 17.200000 | MATCH
+mw: by hand 96871.734000 | card 96871.734000 | MATCH
+no_place_caiso_projects: by hand 1.000000 | card 1.000000 | MATCH
+no_place_ercot_projects: by hand 16.000000 | card 16.000000 | MATCH
+no_place_projects: by hand 25.000000 | card 25.000000 | MATCH
+no_place_southeast_projects: by hand 3.000000 | card 3.000000 | MATCH
+no_place_west_projects: by hand 5.000000 | card 5.000000 | MATCH
+ok_median_months: by hand 71.600000 | card 71.600000 | MATCH
+ok_mw: by hand 3629.700000 | card 3629.700000 | MATCH
+ok_p25_months: by hand 58.050000 | card 58.050000 | MATCH
+ok_p75_months: by hand 88.850000 | card 88.850000 | MATCH
+ok_projects: by hand 19.000000 | card 19.000000 | MATCH
+ok_rank: by hand 3.000000 | card 3.000000 | MATCH
+places: by hand 19.000000 | card 19.000000 | MATCH
+places_ranked: by hand 7.000000 | card 7.000000 | MATCH
+projects: by hand 641.000000 | card 641.000000 | MATCH
+rank_1_median_months: by hand 95.450000 | card 95.450000 | MATCH
+rank_1_mw: by hand 16115.636000 | card 16115.636000 | MATCH
+rank_1_place: by hand CA | card CA | MATCH
+rank_1_projects: by hand 74.000000 | card 74.000000 | MATCH
+rank_2_median_months: by hand 84.200000 | card 84.200000 | MATCH
+rank_2_mw: by hand 2646.360000 | card 2646.360000 | MATCH
+rank_2_place: by hand KS | card KS | MATCH
+rank_2_projects: by hand 11.000000 | card 11.000000 | MATCH
+rank_3_median_months: by hand 71.600000 | card 71.600000 | MATCH
+rank_3_mw: by hand 3629.700000 | card 3629.700000 | MATCH
+rank_3_place: by hand OK | card OK | MATCH
+rank_3_projects: by hand 19.000000 | card 19.000000 | MATCH
+rank_4_median_months: by hand 64.050000 | card 64.050000 | MATCH
+rank_4_mw: by hand 2900.000000 | card 2900.000000 | MATCH
+rank_4_place: by hand GA | card GA | MATCH
+rank_4_projects: by hand 12.000000 | card 12.000000 | MATCH
+rank_5_median_months: by hand 54.400000 | card 54.400000 | MATCH
+rank_5_mw: by hand 11010.400000 | card 11010.400000 | MATCH
+rank_5_place: by hand FL | card FL | MATCH
+rank_5_projects: by hand 115.000000 | card 115.000000 | MATCH
+rank_6_median_months: by hand 53.000000 | card 53.000000 | MATCH
+rank_6_mw: by hand 812.250000 | card 812.250000 | MATCH
+rank_6_place: by hand ID | card ID | MATCH
+rank_6_projects: by hand 18.000000 | card 18.000000 | MATCH
+rank_7_median_months: by hand 46.900000 | card 46.900000 | MATCH
+rank_7_mw: by hand 47698.740000 | card 47698.740000 | MATCH
+rank_7_place: by hand TX | card TX | MATCH
+rank_7_projects: by hand 311.000000 | card 311.000000 | MATCH
+shortest_median_place: by hand FL | card FL | MATCH
+under_al_projects: by hand 2.000000 | card 2.000000 | MATCH
+under_az_projects: by hand 7.000000 | card 7.000000 | MATCH
+under_co_projects: by hand 5.000000 | card 5.000000 | MATCH
+under_floor_places: by hand 12.000000 | card 12.000000 | MATCH
+under_floor_projects: by hand 56.000000 | card 56.000000 | MATCH
+under_mo_projects: by hand 3.000000 | card 3.000000 | MATCH
+under_mt_projects: by hand 9.000000 | card 9.000000 | MATCH
+under_nc_projects: by hand 6.000000 | card 6.000000 | MATCH
+under_nd_projects: by hand 4.000000 | card 4.000000 | MATCH
+under_ne_projects: by hand 9.000000 | card 9.000000 | MATCH
+under_nm_projects: by hand 3.000000 | card 3.000000 | MATCH
+under_or_projects: by hand 1.000000 | card 1.000000 | MATCH
+under_sc_projects: by hand 1.000000 | card 1.000000 | MATCH
+under_sd_projects: by hand 6.000000 | card 6.000000 | MATCH
+the card's sentence: Projects that reached commercial operation in 2021 to 2025 in the regions read took a median 64.05 months in Georgia (12 projects), 54.4 months in Florida (115 projects) and 71.6 months in Oklahoma (19 projects) from interconnection request to operation, the 4th, 5th and 3rd longest of the 7 states with at least 10 such projects
+ALL MATCH
+
+== s2.json (exit 0)
+card answers: How long did projects that reached operation in 2021 to 2025 take from interconnection request to operation in Florida, and where does it stand among the states with at least 10 such projects? (their projects in CAISO, ERCOT, the Southwest Power Pool and Berkeley Lab's non-ISO West and Southeast; no year was named: the five latest years of operation among the rows read)
+read from that line: states | named ['FL'] | fuel None | years of operation 2021 to 2025 | order longest | floor 10
+projects whose months differ from their own two dates by more than the table's rounding: 0
+all_median_months: by hand 52.300000 | card 52.300000 | MATCH
+fl_median_months: by hand 54.400000 | card 54.400000 | MATCH
+fl_mw: by hand 11010.400000 | card 11010.400000 | MATCH
+fl_p25_months: by hand 42.850000 | card 42.850000 | MATCH
+fl_p75_months: by hand 66.650000 | card 66.650000 | MATCH
+fl_projects: by hand 115.000000 | card 115.000000 | MATCH
+fl_rank: by hand 5.000000 | card 5.000000 | MATCH
+floor: by hand 10.000000 | card 10.000000 | MATCH
+mw: by hand 96871.734000 | card 96871.734000 | MATCH
+no_place_caiso_projects: by hand 1.000000 | card 1.000000 | MATCH
+no_place_ercot_projects: by hand 16.000000 | card 16.000000 | MATCH
+no_place_projects: by hand 25.000000 | card 25.000000 | MATCH
+no_place_southeast_projects: by hand 3.000000 | card 3.000000 | MATCH
+no_place_west_projects: by hand 5.000000 | card 5.000000 | MATCH
+places: by hand 19.000000 | card 19.000000 | MATCH
+places_ranked: by hand 7.000000 | card 7.000000 | MATCH
+projects: by hand 641.000000 | card 641.000000 | MATCH
+rank_1_median_months: by hand 95.450000 | card 95.450000 | MATCH
+rank_1_mw: by hand 16115.636000 | card 16115.636000 | MATCH
+rank_1_place: by hand CA | card CA | MATCH
+rank_1_projects: by hand 74.000000 | card 74.000000 | MATCH
+rank_2_median_months: by hand 84.200000 | card 84.200000 | MATCH
+rank_2_mw: by hand 2646.360000 | card 2646.360000 | MATCH
+rank_2_place: by hand KS | card KS | MATCH
+rank_2_projects: by hand 11.000000 | card 11.000000 | MATCH
+rank_3_median_months: by hand 71.600000 | card 71.600000 | MATCH
+rank_3_mw: by hand 3629.700000 | card 3629.700000 | MATCH
+rank_3_place: by hand OK | card OK | MATCH
+rank_3_projects: by hand 19.000000 | card 19.000000 | MATCH
+rank_4_median_months: by hand 64.050000 | card 64.050000 | MATCH
+rank_4_mw: by hand 2900.000000 | card 2900.000000 | MATCH
+rank_4_place: by hand GA | card GA | MATCH
+rank_4_projects: by hand 12.000000 | card 12.000000 | MATCH
+rank_5_median_months: by hand 54.400000 | card 54.400000 | MATCH
+rank_5_mw: by hand 11010.400000 | card 11010.400000 | MATCH
+rank_5_place: by hand FL | card FL | MATCH
+rank_5_projects: by hand 115.000000 | card 115.000000 | MATCH
+rank_6_median_months: by hand 53.000000 | card 53.000000 | MATCH
+rank_6_mw: by hand 812.250000 | card 812.250000 | MATCH
+rank_6_place: by hand ID | card ID | MATCH
+rank_6_projects: by hand 18.000000 | card 18.000000 | MATCH
+rank_7_median_months: by hand 46.900000 | card 46.900000 | MATCH
+rank_7_mw: by hand 47698.740000 | card 47698.740000 | MATCH
+rank_7_place: by hand TX | card TX | MATCH
+rank_7_projects: by hand 311.000000 | card 311.000000 | MATCH
+under_al_projects: by hand 2.000000 | card 2.000000 | MATCH
+under_az_projects: by hand 7.000000 | card 7.000000 | MATCH
+under_co_projects: by hand 5.000000 | card 5.000000 | MATCH
+under_floor_places: by hand 12.000000 | card 12.000000 | MATCH
+under_floor_projects: by hand 56.000000 | card 56.000000 | MATCH
+under_mo_projects: by hand 3.000000 | card 3.000000 | MATCH
+under_mt_projects: by hand 9.000000 | card 9.000000 | MATCH
+under_nc_projects: by hand 6.000000 | card 6.000000 | MATCH
+under_nd_projects: by hand 4.000000 | card 4.000000 | MATCH
+under_ne_projects: by hand 9.000000 | card 9.000000 | MATCH
+under_nm_projects: by hand 3.000000 | card 3.000000 | MATCH
+under_or_projects: by hand 1.000000 | card 1.000000 | MATCH
+under_sc_projects: by hand 1.000000 | card 1.000000 | MATCH
+under_sd_projects: by hand 6.000000 | card 6.000000 | MATCH
+the card's sentence: The 115 projects in Florida that reached commercial operation in 2021 to 2025 in the regions read took a median 54.4 months (4.5 years) from interconnection request to operation, the 5th longest of the 7 states with at least 10 such projects
+ALL MATCH
+
+== y1.json (exit 0)
+card answers: In which states did projects that reached operation in 2025 take shortest from interconnection request to operation (the two shortest, of the states with at least 10 such projects)? (their projects in CAISO, ERCOT, the Southwest Power Pool and Berkeley Lab's non-ISO West and Southeast; the year named)
+read from that line: states | named none (a ranking) | fuel None | years of operation 2025 to 2025 | order shortest | floor 10
+projects whose months differ from their own two dates by more than the table's rounding: 0
+all_median_months: by hand 54.400000 | card 54.400000 | MATCH
+floor: by hand 10.000000 | card 10.000000 | MATCH
+mw: by hand 16814.930000 | card 16814.930000 | MATCH
+no_place_ercot_projects: by hand 16.000000 | card 16.000000 | MATCH
+no_place_projects: by hand 16.000000 | card 16.000000 | MATCH
+places: by hand 10.000000 | card 10.000000 | MATCH
+places_ranked: by hand 3.000000 | card 3.000000 | MATCH
+projects: by hand 116.000000 | card 116.000000 | MATCH
+rank_1_median_months: by hand 51.200000 | card 51.200000 | MATCH
+rank_1_mw: by hand 7177.050000 | card 7177.050000 | MATCH
+rank_1_place: by hand TX | card TX | MATCH
+rank_1_projects: by hand 53.000000 | card 53.000000 | MATCH
+rank_2_median_months: by hand 57.100000 | card 57.100000 | MATCH
+rank_2_mw: by hand 1257.300000 | card 1257.300000 | MATCH
+rank_2_place: by hand FL | card FL | MATCH
+rank_2_projects: by hand 18.000000 | card 18.000000 | MATCH
+rank_3_median_months: by hand 108.200000 | card 108.200000 | MATCH
+rank_3_mw: by hand 2666.700000 | card 2666.700000 | MATCH
+rank_3_place: by hand CA | card CA | MATCH
+rank_3_projects: by hand 13.000000 | card 13.000000 | MATCH
+under_al_projects: by hand 1.000000 | card 1.000000 | MATCH
+under_az_projects: by hand 1.000000 | card 1.000000 | MATCH
+under_floor_places: by hand 7.000000 | card 7.000000 | MATCH
+under_floor_projects: by hand 16.000000 | card 16.000000 | MATCH
+under_id_projects: by hand 3.000000 | card 3.000000 | MATCH
+under_ks_projects: by hand 2.000000 | card 2.000000 | MATCH
+under_nd_projects: by hand 1.000000 | card 1.000000 | MATCH
+under_ne_projects: by hand 5.000000 | card 5.000000 | MATCH
+under_ok_projects: by hand 3.000000 | card 3.000000 | MATCH
+the card's sentence: Of the 3 states with at least 10 projects that reached commercial operation in 2025 in the regions read, they took shortest from interconnection request to operation in Texas, a median 51.2 months (53 projects); then Florida 57.1 months (18)
+ALL MATCH

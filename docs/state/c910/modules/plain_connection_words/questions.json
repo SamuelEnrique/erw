@@ -1,0 +1,19 @@
+[
+ {"key": "w1", "question": "How many more months did wind projects take from request to operation in the Southwest Power Pool than in ERCOT?"},
+ {"key": "w2", "question": "How many months did wind projects take from request to operation in the Southwest Power Pool?"},
+ {"key": "w3", "question": "How long did wind projects wait to connect in SPP, against ERCOT?"},
+ {"key": "w4", "question": "How much longer is the wait to connect in CAISO than in ERCOT?"},
+ {"key": "w5", "question": "How many years does a solar project wait for interconnection in CAISO?"},
+ {"key": "w6", "question": "How long does it take to connect a solar project to the grid in ERCOT?"},
+ {"key": "w7", "question": "What is the connection wait for a battery project in CAISO?"},
+ {"key": "w8", "question": "In which states did projects wait longest to connect?"},
+ {"key": "w9", "question": "How long did projects take from request to operation in Kansas?"},
+ {"key": "w10", "question": "How long did a data center wait to connect in ERCOT?"},
+ {"key": "w11", "question": "How many projects are waiting to connect in SPP?"},
+ {"key": "h1", "question": "What would a 100 MW load that ran 12 hours a day have paid for day-ahead energy in ERCOT in 2025?"},
+ {"key": "h2", "question": "What would a 100 MW load running 24 hours a day have paid for day-ahead energy in ERCOT in 2025?"},
+ {"key": "h3", "question": "What would a 100 MW load that ran 8 hours a day from 9 a.m. to 5 p.m. have paid for day-ahead energy in ERCOT in 2025?"},
+ {"key": "h4", "question": "What would a 100 MW load running half of each day cost in ERCOT in 2025?"},
+ {"key": "h5", "question": "What would a 50 MW data center that operates 16 hours per day have paid for day-ahead energy in CAISO in 2025?"},
+ {"key": "h6", "question": "What would a 100 MW load that ran from 9 a.m. to 5 p.m., 8 hours each day, have paid for day-ahead energy in ERCOT in 2025?"}
+]

@@ -1,0 +1,12 @@
+columns: ['entity_id', 'entity_type', 'name', 'geo', 'lat', 'lon', 'capacity_mw', 'status', 'status_date', 'operator', 'source', 'source_url', 'retrieved_at', 'vintage', 'queue_id', 'grid', 'state', 'county', 'utility', 'transmission_provider', 'fuel', 'request_date', 'operation_date', 'months_to_operation', 'request_year', 'operation_year']
+projects: 641 | with no state: 24
+all fuels: CA median 95.45 months, 74 projects
+all fuels: KS median 84.20 months, 11 projects
+all fuels: OK median 71.60 months, 19 projects
+all fuels: GA median 64.05 months, 12 projects
+all fuels: FL median 54.40 months, 115 projects
+all fuels: ID median 53.00 months, 18 projects
+all fuels: TX median 46.90 months, 311 projects
+solar: CA median 104.30 months, 10 projects
+solar: FL median 55.20 months, 103 projects
+solar: TX median 54.70 months, 88 projects

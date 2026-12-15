@@ -1,0 +1,233 @@
+{
+ "id": "large_load_waits_stated",
+ "card_id": "large_load_waits_stated",
+ "kind": "visual",
+ "params": {
+  "question": "What waits for a grid connection do public filings state for large loads in the Southwest Power Pool?"
+ },
+ "inputs_words": {
+  "question": "What waits for a grid connection do public filings state for large loads in the Southwest Power Pool?"
+ },
+ "numbers": {
+  "statements": 3,
+  "measured": 0,
+  "expected": 3,
+  "general_statement": 0,
+  "no_duration_written": 0,
+  "documents": 1,
+  "entities": 3,
+  "oldest_document": "2026-08-21",
+  "newest_document": "2026-08-21"
+ },
+ "tables": [
+  "large_load_public"
+ ],
+ "computed_at": "2026-12-14T23:00:23Z",
+ "method": "https://github.com/SamuelEnrique/erw/blob/main/docs/methods/research_typed_questions.md",
+ "question": "What waits for a grid connection do public filings state for large loads in the Southwest Power Pool?",
+ "source_line": "Source: Nebraska Power Association (statewide: NPPD, OPPD, LES and others); Nebraska Public Power District; Omaha Public Power District (each row's own document, at its link; only the rows of the Southwest Power Pool's grid are read), ERW table large_load_public, read 2026-10-13.",
+ "footnote": "Rows behind it: large_load_public (Nebraska Power Association (statewide: NPPD, OPPD, LES and others); Nebraska Public Power District; Omaha Public Power District (each row's own document, at its link; only the rows of the Southwest Power Pool's grid are read); license public; read 2026-10-13). 3 rows in the CSV. Chain 910 (session 23037, 14 December 2026: the fourth thirty's fc08 and the fifth's gc07). The ERW's table of large-load statements whose source document is public (large_load_public, docs/methods/large_load_public.md: facts with a link and no quoted text, public by the owner's ruling of 14 October 2026). Read: the rows of one grid, ERCOT, CAISO or the Southwest Power Pool, that state a duration (row_kind wait), that the table marks as a load's wait (wait_counted yes) and that are about large loads, not every distribution project (load_scope). Each statement is listed as its document writes it (duration_as_stated) with who stated it, the document's date, the ERW's reading of it (wait_basis: measured, expected, a general statement, or what happened with no duration written) and the ERW's stage class; the card counts the statements, their documents and their entities, and combines no durations: no sum, no mean, no median, no range and no ranking, because the entities count differently and a document often states a total and its parts (the table's header).",
+ "csv_header": [
+  "Energy Research Warehouse (ERW): Research, THE WAITS FOR A GRID CONNECTION THAT PUBLIC DOCUMENTS STATE FOR A LARGE LOAD",
+  "The question as typed: What waits for a grid connection do public filings state for large loads in the Southwest Power Pool?",
+  "Computed 2026-12-14T23:00:23Z by warehouse/analysis/research/q_large_load_waits_stated.py; method /data/methods/research_typed_questions on the ERW site",
+  "Table large_load_public: publisher Nebraska Power Association (statewide: NPPD, OPPD, LES and others); Nebraska Public Power District; Omaha Public Power District (each row's own document, at its link; only the rows of the Southwest Power Pool's grid are read); license public; read 2026-10-13",
+  "Each row names its table and the day its figures were read (the retrieved_at of the rows behind it)."
+ ],
+ "csv_sha256": "ba791e68caeedbc51f69ea368717823eb237ccdd0786b03f5d578a9160f49cfe",
+ "title": "THE WAITS FOR A GRID CONNECTION THAT PUBLIC DOCUMENTS STATE FOR A LARGE LOAD",
+ "subtitle": "Public documents state 3 waits for a large load on the Southwest Power Pool's grid (all expected), in 1 document of 3 entities, dated 21 August 2026. None is measured. As written, stage class under construction or energized, expected: at least two years (Nebraska Power Association (statewide: NPPD, OPPD, LES and others), load forecast report of 21 August 2026); up to 5 years (Nebraska Public Power District, load forecast report of 21 August 2026); 1-5 years (Omaha Public Power District, load forecast report of 21 August 2026)",
+ "why": "These are figures as public documents state them, not waits the ERW measured: the rows of large_load_public (docs/methods/large_load_public.md) that state a duration (row_kind wait), that the table marks as a load's wait (wait_counted yes) and that are about large loads, not every distribution project (load_scope), on the Southwest Power Pool's grid. The figure is each document's own (duration_as_stated); the basis (measured, expected, a general statement, or what happened with no duration written) and the stage class are the ERW's reading of the document, not its words. The statements are not added, averaged or ranked, and are listed by stage class and document date, not by length: the entities count differently and a document often states a total and its parts. A study step's weeks and a wait that ends with a load energized are different waits: the stage class says which kind a statement is, and the document, at the link and page in each row of the CSV, says from when to when. None of them says how long a load asked about today would wait, and none is tied to a load's size. This answer counts statements, not loads waiting. The rows of the grids held for a license are never read, and the rows the table places on more than one grid or on none of the seven are not read here. A document later than the table's own read is not in it.",
+ "chart": {
+  "kind": "bars_free",
+  "x": [
+   "expected"
+  ],
+  "x_label": "The ERW's reading of each statement, the Southwest Power Pool's grid",
+  "series": [
+   {
+    "name": "Statements of a large load's wait",
+    "type": "bar",
+    "unit": "statements",
+    "values": [
+     3
+    ]
+   }
+  ],
+  "y_left_label": "statements",
+  "decimals": 0
+ },
+ "callouts": [
+  {
+   "label": "Statements, by the ERW's reading",
+   "before": {
+    "period": "measured",
+    "text": "0"
+   },
+   "after": {
+    "period": "expected",
+    "text": "3"
+   },
+   "unit": "statements"
+  },
+  {
+   "label": "Behind them",
+   "before": {
+    "period": "documents",
+    "text": "1"
+   },
+   "after": {
+    "period": "entities",
+    "text": "3"
+   },
+   "unit": ""
+  }
+ ],
+ "answers": "What waits for a grid connection do public documents state for a large load on the Southwest Power Pool's grid (each statement as written, counted and not combined)?",
+ "table_lines": [
+  {
+   "table": "large_load_public",
+   "publisher": "Nebraska Power Association (statewide: NPPD, OPPD, LES and others); Nebraska Public Power District; Omaha Public Power District (each row's own document, at its link; only the rows of the Southwest Power Pool's grid are read)",
+   "license": "public",
+   "read": "2026-10-13"
+  }
+ ],
+ "rows": [
+  {
+   "grid": "spp",
+   "parties": "Nebraska Power Association (statewide: NPPD, OPPD, LES and others)",
+   "entity_type": "association of utilities",
+   "stage_class": "5 under construction or energized",
+   "wait_basis": "expected",
+   "duration_as_stated": "at least two years",
+   "event_date": "2026-08-21",
+   "document_type": "load forecast report",
+   "document_title": "Nebraska Power Association 2026 Load and Capability Report, August 21, 2026, with the addendum 'Large Load Integration' (as held by the Nebraska Power Review Board)",
+   "page": "90",
+   "source_url": "https://powerreview.nebraska.gov/sites/default/files/doc/2026%20Load%20and%20Capability%20Report.pdf",
+   "public_basis": "public regulatory filing",
+   "regulator": "Nebraska Power Review Board",
+   "state": "NE",
+   "source_flag": "",
+   "wait_counted": "yes",
+   "load_scope": "large loads (or every load at transmission voltage: the notes say which)",
+   "event_id": "llpub:f4d62d74935ec1b2",
+   "table": "large_load_public",
+   "read": "2026-10-13T19:18:20Z"
+  },
+  {
+   "grid": "spp",
+   "parties": "Nebraska Public Power District",
+   "entity_type": "public power district",
+   "stage_class": "5 under construction or energized",
+   "wait_basis": "expected",
+   "duration_as_stated": "up to 5 years",
+   "event_date": "2026-08-21",
+   "document_type": "load forecast report",
+   "document_title": "Nebraska Power Association 2026 Load and Capability Report, August 21, 2026, with the addendum 'Large Load Integration' (as held by the Nebraska Power Review Board)",
+   "page": "91",
+   "source_url": "https://powerreview.nebraska.gov/sites/default/files/doc/2026%20Load%20and%20Capability%20Report.pdf",
+   "public_basis": "public regulatory filing",
+   "regulator": "Nebraska Power Review Board",
+   "state": "NE",
+   "source_flag": "",
+   "wait_counted": "yes",
+   "load_scope": "large loads (or every load at transmission voltage: the notes say which)",
+   "event_id": "llpub:5e2ee273cffcbcaf",
+   "table": "large_load_public",
+   "read": "2026-10-13T19:18:20Z"
+  },
+  {
+   "grid": "spp",
+   "parties": "Omaha Public Power District",
+   "entity_type": "public power district",
+   "stage_class": "5 under construction or energized",
+   "wait_basis": "expected",
+   "duration_as_stated": "1-5 years",
+   "event_date": "2026-08-21",
+   "document_type": "load forecast report",
+   "document_title": "Nebraska Power Association 2026 Load and Capability Report, August 21, 2026, with the addendum 'Large Load Integration' (as held by the Nebraska Power Review Board)",
+   "page": "93",
+   "source_url": "https://powerreview.nebraska.gov/sites/default/files/doc/2026%20Load%20and%20Capability%20Report.pdf",
+   "public_basis": "public regulatory filing",
+   "regulator": "Nebraska Power Review Board",
+   "state": "NE",
+   "source_flag": "",
+   "wait_counted": "yes",
+   "load_scope": "large loads (or every load at transmission voltage: the notes say which)",
+   "event_id": "llpub:cd68fccebbbb05d8",
+   "table": "large_load_public",
+   "read": "2026-10-13T19:18:20Z"
+  }
+ ],
+ "rows_count": 3,
+ "csv_name": "erw_2026_research_large_load_waits_stated.csv",
+ "csv_text": "# Energy Research Warehouse (ERW): Research, THE WAITS FOR A GRID CONNECTION THAT PUBLIC DOCUMENTS STATE FOR A LARGE LOAD\n# The question as typed: What waits for a grid connection do public filings state for large loads in the Southwest Power Pool?\n# Computed 2026-12-14T23:00:23Z by warehouse/analysis/research/q_large_load_waits_stated.py; method /data/methods/research_typed_questions on the ERW site\n# Table large_load_public: publisher Nebraska Power Association (statewide: NPPD, OPPD, LES and others); Nebraska Public Power District; Omaha Public Power District (each row's own document, at its link; only the rows of the Southwest Power Pool's grid are read); license public; read 2026-10-13\n# Each row names its table and the day its figures were read (the retrieved_at of the rows behind it).\ngrid,parties,entity_type,stage_class,wait_basis,duration_as_stated,event_date,document_type,document_title,page,source_url,public_basis,regulator,state,source_flag,wait_counted,load_scope,event_id,table,read\nspp,\"Nebraska Power Association (statewide: NPPD, OPPD, LES and others)\",association of utilities,5 under construction or energized,expected,at least two years,2026-08-21,load forecast report,\"Nebraska Power Association 2026 Load and Capability Report, August 21, 2026, with the addendum 'Large Load Integration' (as held by the Nebraska Power Review Board)\",90,https://powerreview.nebraska.gov/sites/default/files/doc/2026%20Load%20and%20Capability%20Report.pdf,public regulatory filing,Nebraska Power Review Board,NE,,yes,large loads (or every load at transmission voltage: the notes say which),llpub:f4d62d74935ec1b2,large_load_public,2026-10-13T19:18:20Z\nspp,Nebraska Public Power District,public power district,5 under construction or energized,expected,up to 5 years,2026-08-21,load forecast report,\"Nebraska Power Association 2026 Load and Capability Report, August 21, 2026, with the addendum 'Large Load Integration' (as held by the Nebraska Power Review Board)\",91,https://powerreview.nebraska.gov/sites/default/files/doc/2026%20Load%20and%20Capability%20Report.pdf,public regulatory filing,Nebraska Power Review Board,NE,,yes,large loads (or every load at transmission voltage: the notes say which),llpub:5e2ee273cffcbcaf,large_load_public,2026-10-13T19:18:20Z\nspp,Omaha Public Power District,public power district,5 under construction or energized,expected,1-5 years,2026-08-21,load forecast report,\"Nebraska Power Association 2026 Load and Capability Report, August 21, 2026, with the addendum 'Large Load Integration' (as held by the Nebraska Power Review Board)\",93,https://powerreview.nebraska.gov/sites/default/files/doc/2026%20Load%20and%20Capability%20Report.pdf,public regulatory filing,Nebraska Power Review Board,NE,,yes,large loads (or every load at transmission voltage: the notes say which),llpub:cd68fccebbbb05d8,large_load_public,2026-10-13T19:18:20Z\n",
+ "downloads": {
+  "csv": "erw_2026_research_large_load_waits_stated.csv",
+  "python": "large_load_waits_stated.py",
+  "stata": "large_load_waits_stated.do"
+ },
+ "python_file": "\"\"\"Reproduces the card's numbers from its CSV (ERW Research, large_load_waits_stated). Python 3, pandas.\n\nEach row is one statement of a wait, as a public document writes it (duration_as_stated), with who stated it, the\ndocument's date, its title, page and link. The numbers are counts only: no duration is added, averaged or ranked.\n\"\"\"\nimport sys\nimport pandas as pd\n\npath = sys.argv[1] if len(sys.argv) > 1 else \"erw_2026_research_large_load_waits_stated.csv\"\nskip = sum(1 for line in open(path, encoding=\"utf-8\") if line.startswith(\"#\"))\nd = pd.read_csv(path, skiprows=skip, keep_default_na=False, dtype=str)\nknown = {\"measured\": \"measured\", \"expected\": \"expected\", \"general statement\": \"general_statement\",\n         \"what happened, no duration written\": \"no_duration_written\"}\nprint(\"statements=%d\" % len(d))\nfor value, key in known.items():\n    print(\"%s=%d\" % (key, (d[\"wait_basis\"] == value).sum()))\nother = int((~d[\"wait_basis\"].isin(list(known))).sum())\nif other:\n    print(\"other_basis=%d\" % other)\nprint(\"documents=%d\" % d[\"source_url\"].nunique())\nprint(\"entities=%d\" % d[\"parties\"].nunique())\ndays = sorted(x for x in d[\"event_date\"] if x.strip())\nprint(\"oldest_document=%s\" % (days[0] if days else \"\"))\nprint(\"newest_document=%s\" % (days[-1] if days else \"\"))\n",
+ "do_file": "* ERW Research, large_load_waits_stated: reproduces the card's counts from its CSV\n\n* Counts only: the statements are not added, averaged or ranked\n\nclear all\n\nimport delimited \"erw_2026_research_large_load_waits_stated.csv\", varnames(6) rowrange(7) stringcols(_all) bindquote(strict) clear\n\ndestring page, replace force\n\ndisplay \"statements=\" _N\n\ncount if wait_basis == \"measured\"\n\ndisplay \"measured=\" r(N)\n\ncount if wait_basis == \"expected\"\n\ndisplay \"expected=\" r(N)\n\ncount if wait_basis == \"general statement\"\n\ndisplay \"general_statement=\" r(N)\n\ncount if wait_basis == \"what happened, no duration written\"\n\ndisplay \"no_duration_written=\" r(N)\n\negen long document = group(source_url)\n\nquietly summarize document\n\ndisplay \"documents=\" r(max)\n\negen long entity = group(parties)\n\nquietly summarize entity\n\ndisplay \"entities=\" r(max)\n\ngen double day = date(event_date, \"YMD\")\n\nquietly summarize day\n\ndisplay \"oldest_document=\" %tdCCYY-NN-DD r(min)\n\ndisplay \"newest_document=\" %tdCCYY-NN-DD r(max)\n\nlist stage_class wait_basis duration_as_stated parties event_date, noobs\n",
+ "reproduced": {
+  "python": [
+   {
+    "key": "statements",
+    "card": 3,
+    "file": "3",
+    "matched": true
+   },
+   {
+    "key": "measured",
+    "card": 0,
+    "file": "0",
+    "matched": true
+   },
+   {
+    "key": "expected",
+    "card": 3,
+    "file": "3",
+    "matched": true
+   },
+   {
+    "key": "general_statement",
+    "card": 0,
+    "file": "0",
+    "matched": true
+   },
+   {
+    "key": "no_duration_written",
+    "card": 0,
+    "file": "0",
+    "matched": true
+   },
+   {
+    "key": "documents",
+    "card": 1,
+    "file": "1",
+    "matched": true
+   },
+   {
+    "key": "entities",
+    "card": 3,
+    "file": "3",
+    "matched": true
+   },
+   {
+    "key": "oldest_document",
+    "card": "2026-08-21",
+    "file": "2026-08-21",
+    "matched": true
+   },
+   {
+    "key": "newest_document",
+    "card": "2026-08-21",
+    "file": "2026-08-21",
+    "matched": true
+   }
+  ],
+  "python_all_matched": true,
+  "stata": "not run here (no Stata on this machine)"
+ }
+}

@@ -1,0 +1,22 @@
+ERCOT's queue report held: 2026-12-07
+active requests by the report's own fuel_technology value:
+      1 requests         132.0 MW  Fuel Oil - Other  ->  (no side of the question)
+     50 requests      49616.41 MW  Gas - Combined-Cycle  ->  gas
+     54 requests      24043.07 MW  Gas - Combustion (gas) Turbine, but not part of a Combined-Cycle  ->  gas
+     32 requests      12708.69 MW  Gas - Internal Combustion Engine, eg. Reciprocating  ->  gas
+      3 requests        1810.0 MW  Gas - Steam Turbine other than Combined-Cycle  ->  gas
+      1 requests         79.63 MW  Hydrogen - Other  ->  (no side of the question)
+      2 requests       2656.52 MW  Nuclear - Steam Turbine other than Combined-Cycle  ->  (no side of the question)
+    815 requests     152388.89 MW  Other - Battery Energy Storage  ->  battery_storage
+      4 requests         200.0 MW  Other - Other  ->  (no side of the question)
+    555 requests     140923.05 MW  Solar - Photovoltaic Solar  ->  solar
+      1 requests        1232.0 MW  Water - Other  ->  (no side of the question)
+    121 requests      44442.39 MW  Wind - Wind Turbine  ->  (no side of the question)
+
+battery_storage: by hand 815 requests, 152388.89 MW | card 815 requests, 152388.89 MW | match
+solar: by hand 555 requests, 140923.05 MW | card 555 requests, 140923.05 MW | match
+gas: by hand 139 requests, 88178.17 MW | card 139 requests, 88178.17 MW | match
+largest less smallest: by hand 64210.72 MW (battery_storage less gas) | card sides_apart 64210.72 MW | match
+the card's sentence: 815 battery projects, 152.4 GW in all, were active in ERCOT's interconnection queue, in ERCOT's queue report read on 2026-12-07; 555 solar projects, 140.9 GW in all, were active in ERCOT's interconnection queue, in ERCOT's queue report read on 2026-12-07; 139 gas projects, 88.2 GW in all, were active in ERCOT's interconnection queue, in ERCOT's queue report read on 2026-12-07
+the card's paragraph begins: MW active in ERCOT's interconnection queue (ERCOT's own queue report, the latest read): the largest, battery storage (152,389 MW), less the smallest, gas (88,178 MW), is 64,211 MW; solar gives 140,923 MW. Each side is its own answer, asked alone and computed over its own rows: the sides are not cut to the same hours or rows, and only this one figure is set against the others.
+RESULT: every figure matches

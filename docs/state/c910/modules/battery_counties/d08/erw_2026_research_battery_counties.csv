@@ -1,0 +1,277 @@
+# Energy Research Warehouse (ERW): Research, BATTERY STORAGE OPERATING, BY COUNTY
+# The question as typed: Which county in Texas has the most battery storage operating?
+# Computed 2026-12-14T16:14:41Z by warehouse/analysis/research/q_battery_counties.py; method /data/methods/research_typed_questions on the ERW site
+# Table eia860m_operating_generators: publisher EIA; license public; read 2026-11-25
+# Each row names its table and the day its figures were read (the retrieved_at of the rows behind it).
+entity,name,state,county,nameplate_mw,operating_year,asked_county,month,table,read
+eia860:63255:2WPBA,2W Permian Solar Project Hybrid,TX,Andrews,40.0,2021,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:66789:LUFKS,Lufkin South BESS,TX,Angelina,9.9,2024,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:66794:DIBOL,Diboll BESS,TX,Angelina,9.9,2024,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:67949:POTEB,Poteet,TX,Atascosa,9.9,2026,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:69045:WAL,Sealy BESS,TX,Austin,200.0,2025,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:69341:MEDLA,Regis Medina Lake,TX,Bandera,9.9,2026,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:69343:UTOP,Regis Utopia,TX,Bandera,9.9,2026,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:64202:BGSTB,"Big Star Solar, LLC (Hybrid)",TX,Bastrop,80.0,2026,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:67963:TYNNB,Tynan,TX,Bee,9.9,2025,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:66420:FWBAT,Five Wells Solar Center - Hybrid,TX,Bell,262.5,2024,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:68842:CHILB,Chillingham Storage,TX,Bell,150.0,2025,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:68852:HSBE1,Hermes Storage BESS,TX,Bell,100.4,2026,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:62609:BA1,Commerce ESS,TX,Bexar,10.0,2019,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:64319:RANCH,Ranchtown,TX,Bexar,9.9,2021,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:66400:OCBEX,Bexar ESS,TX,Bexar,100.0,2026,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:68912:12341,Padua 1,TX,Bexar,50.0,2025,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:68913:12342,Padua 2,TX,Bexar,150.0,2026,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:68914:12343,Padua 3,TX,Bexar,200.0,2026,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:68915:1,Ferdinand Energy Center,TX,Bexar,200.0,2026,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:69607:CORR1,Bexar Corrilla BESS,TX,Bexar,9.9,2026,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:69334:JCBAT,Johnson City BESS,TX,Blanco,2.3,2020,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:66804:1,Borden County BESS,TX,Borden,150.0,2024,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:62753:BESS,Prospect Storage,TX,Brazoria,9.9,2020,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:64293:ALVIN,Alvin,TX,Brazoria,9.9,2020,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:64295:ANGLE,Angleton,TX,Brazoria,9.9,2020,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:64296:BRAZ,Brazoria,TX,Brazoria,9.9,2020,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:64321:SWNY,Sweeny,TX,Brazoria,9.9,2021,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:64528:1,Gambit Energy Storage - Angleton Storage,TX,Brazoria,100.0,2021,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:65259:P1,Byrd Ranch Storage,TX,Brazoria,50.0,2022,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:65493:TORTO,Tortolas,TX,Brazoria,50.0,2024,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:65701:TX23,TX23 Roughneck Storage,TX,Brazoria,50.0,2022,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:65876:DESNA,Desna,TX,Brazoria,200.0,2026,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:66913:MYRST,Myrtle Storage,TX,Brazoria,150.0,2026,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:67083:LBBES,"Longbow BESS, LLC",TX,Brazoria,174.0,2024,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:67737:SMTIR,SMT Ironman Battery Storage Plant,TX,Brazoria,304.0,2025,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:68879:BCNV1,Bocanova Energy Storage,TX,Brazoria,150.0,2025,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:69200:SOHO1,SAHARA BESS (SOHO BESS),TX,Brazoria,204.4,2026,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:69200:SOHO2,SAHARA BESS (SOHO BESS),TX,Brazoria,204.3,2026,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:69251:CTWST,Cottonwood Bayou Storage,TX,Brazoria,150.0,2026,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:69423:BCNV2,Bocanova Energy Storage II,TX,Brazoria,150.0,2026,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:69456:MABA1,Maverick Clean Energy Center (BESS),TX,Brazoria,12.0,2025,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:69460:WIBA1,Winmil Clean Energy Center (BESS),TX,Brazoria,12.0,2025,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:69323:HWY6,Highway 6 BESS,TX,Brazos,9.9,2026,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:66006:BA,House Mountain,TX,Brewster,73.2,2024,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:66792:FALFU,Falfurrias BESS,TX,Brooks,9.9,2024,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:69349:FALFU,Regis Falfurrias,TX,Brooks,9.9,2024,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:64859:RADBA,"IP Radian, LLC",TX,Brown,160.0,2026,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:64425:TX2,TX2 Port Lavaca,TX,Calhoun,9.9,2020,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:64545:BA,Ranchland Wind Storage,TX,Callahan,73.0,2023,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:59118:SABAL,Cameron Wind 1 LLC,TX,Cameron,16.4,2024,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:66928:SMTSR,SMT Santa Rosa LLC,TX,Cameron,10.0,2023,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:66932:SMTLF,SMT Los Fresnos LLC,TX,Cameron,10.0,2023,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:66933:SMTH2,SMT Harlingen II LLC,TX,Cameron,10.0,2023,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:69296:LFBA1,BESS La Feria,TX,Cameron,10.0,2026,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:69337:LAURE,Regis Laureles,TX,Cameron,9.9,2026,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:69352:CFBA1,"Citrus Flatts Energy Center, LLC",TX,Cameron,100.0,2023,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:69417:PC5,Aggreko MSR Grid PC5,TX,Cameron,10.0,2026,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:69418:PC7,Aggreko MSR Grid PC7,TX,Cameron,10.0,2026,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:69457:MEBA1,Mesquite Clean Energy Center (BESS),TX,Cameron,10.1,2026,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:65812:FRMVL,Farmersville (TX),TX,Collin,9.9,2024,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:67739:WIDWH,Wigeon Whistle Battery Storage Plant,TX,Collin,120.0,2024,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:67843:FARM,Farmersville West,TX,Collin,9.9,2025,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:67237:EBON1,Ebony Energy Storage,TX,Comal,207.9,2024,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:69347:MUENS,Regis Muenster,TX,Cooke,9.9,2024,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:66009:BA,Crossett Power Management LLC,TX,Crane,203.0,2022,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:66170:1,Revolution,TX,Crane,150.0,2023,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:68581:MTB,Mendoza Trail BESS,TX,Crane,200.0,2026,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:66540:SES,Shamrock Wind,TX,Crockett,100.0,2025,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:65835:SCRWB,Screwbean,TX,Culberson,9.9,2023,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:67740:AES,Anole Energy Storage,TX,Dallas,240.0,2025,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:69365:SMTD1,SMT Dallas BESS,TX,Dallas,10.0,2025,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:69367:SMTD3,SMT Dallas III BESS,TX,Dallas,10.0,2026,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:67721:ALPTR,Al Pastor Battery Storage Plant,TX,Dawson,100.3,2024,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:66872:BESS,"Estonian Solar Project, LLC",TX,Delta,100.0,2025,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:65271:NBSTG,Noble Solar,TX,Denton,125.0,2022,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:65693:TX10,TX10 Hummingbird Storage,TX,Denton,100.0,2024,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:65489:DIKNS,Dickens,TX,Dickens,200.0,2024,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:67968:BES,Burksol Energy Storage,TX,Dickens,100.0,2025,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:65809:CATER,Caterina,TX,Dimmit,9.9,2022,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:69331:CARRI,Regis Carrizo Springs,TX,Dimmit,9.9,2025,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:66795:CISCO,CISCO BESS,TX,Eastland,9.9,2024,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:68460:7137,Roadrunner Crossing Energy Storage,TX,Eastland,150.0,2025,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:68878:LONGH,Longhorn Storage,TX,Eastland,165.0,2024,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:56961:BATT,Notrees Windpower Hybrid,TX,Ector,36.0,2012,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:64294:ODSA,Odessa,TX,Ector,9.9,2020,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:66790:JUDKS,Judkins BESS,TX,Ector,9.9,2024,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:69415:3007,Westover BESS,TX,Ector,10.0,2021,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:69576:BS004,Non-PLD US-El Paso - BSSAT004,TX,Ector,9.9,2025,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:67598:DWES,Desert Willow Energy Storage,TX,Ellis,150.0,2025,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:65028:ROSEB,"Roseland Solar Project, LLC",TX,Falls,51.8,2023,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:69414:BSBES,Blevins Solar & Storage,TX,Falls,180.0,2025,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:69044:PLAT,Platinum Storage,TX,Fannin,348.0,2026,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:56981:PYRBT,Pyron Wind Farm LLC Hybrid,TX,Fisher,9.9,2018,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:66690:BEND,"Brazos Bend BESS, LLC",TX,Fort Bend,100.0,2024,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:67761:1,Bypass BESS,TX,Fort Bend,200.0,2026,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:68365:8681,Old 300 Storage Center,TX,Fort Bend,250.0,2026,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:68499:CWHBA,"Crowned Heron 1 - Storage, LLC",TX,Fort Bend,150.0,2026,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:68500:CWH2,"Crowned Heron 2 - Storage, LLC",TX,Fort Bend,150.0,2026,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:69353:SUNRI,"Sunset Ridge Energy Center, LLC",TX,Frio,9.9,2023,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:64297:H8S,Heights,TX,Galveston,9.9,2020,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:64298:MANGO,Magnolia TX,TX,Galveston,9.9,2020,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:64314:DIKN,Dickinson,TX,Galveston,9.9,2021,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:67494:MLNDB,Mainland,TX,Galveston,9.9,2024,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:68809:HL001,Hidden Lakes Reliability Project,TX,Galveston,220.0,2025,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:69152:WZRD,Wizard Energy Storage,TX,Galveston,150.0,2026,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:69255:VESP1,Vertus Energy Storage Plant,TX,Galveston,200.0,2026,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:66791:GRDNE,Garden City East BESS,TX,Glasscock,9.9,2024,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:64672:BLUEJ,"Blue Jay Solar I, LLC",TX,Grimes,51.6,2023,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:65698:TX15,TX15 Limousin Oak Storage,TX,Grimes,100.0,2024,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:65861:CACHI,Cachi,TX,Guadalupe,200.0,2025,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:68895:LIBR,Libra Storage,TX,Guadalupe,236.3,2023,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:65491:PALEO,Paleo,TX,Hale,200.0,2024,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:66338:CALL1,Callisto I Energy Center,TX,Harris,223.4,2024,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:67654:DESTS,Destiny Storage,TX,Harris,200.0,2026,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:67738:CITDL,Citadel Battery Storage Plant,TX,Harris,204.0,2024,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:67867:LIB2,Liberty Hybrid Solar and Storage Project,TX,Harris,65.0,2026,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:68683:HO241,Crockett BESS,TX,Harris,10.0,2024,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:69335:HIDD,Regis Hidden Valley,TX,Harris,9.9,2026,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:69336:GEARS,Regis Gears Harris,TX,Harris,9.9,2026,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:69454:CRBA1,Crosby Clean Energy Center (BESS),TX,Harris,12.0,2025,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:69459:SPBA1,Spencer Clean Energy Center (BESS),TX,Harris,12.0,2025,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:69574:BSOU2,BESS TX Top Gear - BSHOU002,TX,Harris,10.0,2025,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:69575:BSOU4,BESS TX Panda - BSHOU004,TX,Harris,10.0,2025,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:69975:TELV1,Telview ESS,TX,Harris,10.0,2025,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:63905:ASKYB,Azure Sky Solar,TX,Haskell,91.2,2022,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:68874:IES,Inertia Energy Storage,TX,Haskell,13.0,2025,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:69324:BUDA,Buda BESS,TX,Hays,9.9,2026,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:66784:PAULN,Pauline BESS,TX,Henderson,9.9,2024,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:69026:TANZ,Tanzanite Storage,TX,Henderson,283.2,2025,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:63757:MAD01,Madero Grid,TX,Hidalgo,100.0,2023,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:64089:IGN01,Ignacio Grid Energy Storage System,TX,Hidalgo,100.0,2023,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:65837:VALVR,Val Verde,TX,Hidalgo,9.9,2024,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:66926:SMTNM,SMT Mercedes LLC,TX,Hidalgo,10.0,2023,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:66927:SMTMB,SMT Mission LLC,TX,Hidalgo,10.0,2023,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:66929:SMTAL,SMT Alamo LLC,TX,Hidalgo,10.0,2023,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:66931:SMTEL,SMT Elsa LLC,TX,Hidalgo,10.0,2023,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:67236:ANEM1,Anemoi Energy Storage,TX,Hidalgo,200.0,2024,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:68189:GKDBS,Great Kiskadee Storage,TX,Hidalgo,100.0,2025,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:68496:LOWR1,Lower Rio Energy Storage,TX,Hidalgo,60.0,2025,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:68686:MCC01,Citrus City BESS,TX,Hidalgo,9.9,2025,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:69168:CRBLA,Carambola BESS,TX,Hidalgo,98.4,2026,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:69346:MONTE,Regis Monte Cristo LLC,TX,Hidalgo,9.9,2024,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:69366:SMTM2,SME Mission II BESS,TX,Hidalgo,10.0,2025,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:69511:PALMV,Palmview BESS,TX,Hidalgo,9.9,2026,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:69512:SEEDI,SE Edinburg BESS,TX,Hidalgo,9.9,2026,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:66897:MIDBA,"Midpoint Solar, LLC",TX,Hill,50.0,2026,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:68896:SUNVB,Sun Valley Storage,TX,Hill,123.3,2024,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:8063:BESS,DeCordova Steam Electric Station,TX,Hood,269.1,2022,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:66688:BASS1,"Bright Arrow Solar, LLC",TX,Hopkins,103.6,2025,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:67762:STMPB,Stampede Solar Hybrid,TX,Hopkins,72.2,2024,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:68513:CWHBA,"Cartwheel 1 - Storage, LLC",TX,Hopkins,300.0,2025,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:68906:PFBA,Pine Forest Solar I,TX,Hopkins,200.0,2025,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:65410:SPUT,Cunningham Storage,TX,Hunt,190.0,2023,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:67284:GBA,Ganado Solar,TX,Jackson,70.5,2024,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:69297:STBA1,BESS Stadium,TX,Jim Wells,10.0,2026,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:69339:LYSSY,Regis Lyssy,TX,Karnes,9.9,2026,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:69342:MILT,Regis Milton,TX,Karnes,9.9,2026,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:63892:LILYB,Lily Solar Hybrid,TX,Kaufman,55.2,2021,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:66905:BESS,Ables Springs Solar & Storage,TX,Kaufman,100.0,2025,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:65830:JUNCT,Junction (TX),TX,Kimble,9.9,2023,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:67845:JUTX5,Junction BESS,TX,Kimble,9.9,2025,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:66137:11023,Zier Solar,TX,Kinney,40.4,2024,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:65829:HOLCO,Holcomb (TX),TX,La Salle,9.9,2023,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:69510:COTUL,Cotulla BESS 1,TX,La Salle,9.9,2026,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:64312:BC,Bat Cave,TX,Mason,100.0,2021,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:69345:MASON,Regis Mason,TX,Mason,9.9,2024,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:66930:SMTBC,SMT Bay City LLC,TX,Matagorda,10.0,2023,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:67493:PAVLV,Pavlov,TX,Matagorda,9.9,2024,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:69302:PALAC,Regis Palacios,TX,Matagorda,9.9,2024,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:64318:PBL1,Pueblo BA,TX,Maverick,9.9,2022,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:64318:PBL2,Pueblo BA,TX,Maverick,9.9,2022,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:67752:FTDUN,Fort Duncan BESS,TX,Maverick,102.6,2025,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:69332:ESCON,Regis Escondido,TX,Maverick,9.9,2026,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:67019:CHSTG,"Copperhead Solar, LLC",TX,McLennan,100.0,2024,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:69298:ESR1,PP Jaguar BESS LLC,TX,McLennan,150.0,2025,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:69298:ESR2,PP Jaguar BESS LLC,TX,McLennan,150.0,2025,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:66342:GAIAB,Gaia Hybrid,TX,Navarro,76.8,2026,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:66801:FNCBE,"Fence Post Solar Hybrid Project, LLC",TX,Navarro,72.0,2024,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:56984:INABT,Inadale Wind Farm LLC Hybrid,TX,Nolan,9.9,2018,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:69413:3006,Sweetwater BESS,TX,Nolan,10.0,2021,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:65589:CARNA,Carina,TX,Nueces,150.0,2025,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:66783:WEILT,Weil Tract BESS,TX,Nueces,9.9,2024,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:69286:LYNX,Project Lynx,TX,Nueces,125.0,2026,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:69344:HEARN,Regis Hearn,TX,Nueces,9.9,2024,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:69416:PC2,Aggreko MSR Grid PC2,TX,Nueces,10.0,2026,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:66788:MNWLE,Mineral Wells East BESS,TX,Palo Pinto,9.9,2024,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:64424:TX8,TX8 Worsham,TX,Pecos,9.9,2020,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:64917:TRBT1,Triple Butte I,TX,Pecos,7.5,2021,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:65490:HYDRA,Hydra,TX,Pecos,200.0,2024,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:65492:PAVO,Pavo,TX,Pecos,175.0,2024,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:65814:GOMEZ,Gomez,TX,Pecos,9.9,2023,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:65860:AVILA,Avila,TX,Pecos,160.0,2025,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:66336:SGES1,St. Gall Energy Storage I,TX,Pecos,102.6,2024,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:68423:SGES2,St Gall Energy Storage II,TX,Pecos,100.0,2025,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:68580:MHB,Headcamp BESS,TX,Pecos,150.0,2026,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:69407:3008,Dogfish BESS,TX,Pecos,75.0,2025,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:69453:ALBA1,Alamo Clean Energy Center (BESS),TX,Pecos,10.1,2026,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:69455:FSBA1,Fort Stockton Clean Energy Center (BESS),TX,Pecos,10.1,2026,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:67495:RUSSK,Russek,TX,Reagan,9.9,2025,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:69338:LEAKY,Regis Leakey,TX,Real,9.9,2026,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:64423:TX7,TX7 Flat Top,TX,Reeves,9.9,2020,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:64915:FLRV1,Flower Valley I,TX,Reeves,9.9,2021,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:65810:CDRVL,Cedarville (TX),TX,Reeves,9.9,2022,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:65811:CYTSP,Coyote Springs (TX),TX,Reeves,9.9,2022,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:65813:FAULK,Faulkner,TX,Reeves,9.9,2022,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:65834:SDLBK,Saddleback BESS2,TX,Reeves,9.9,2022,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:65836:TOYAH,Toyah Power Station,TX,Reeves,10.4,2021,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:66007:BA,Flower Valley II,TX,Reeves,101.0,2022,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:67175:RODE1,Rodeo Ranch Energy Storage,TX,Reeves,300.0,2023,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:67496:SDLKB,Sandlake,TX,Reeves,9.9,2024,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:69322:ELMST,Elm Street BESS,TX,Reeves,9.9,2026,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:69350:MPS23,Matta Power Station,TX,Reeves,10.0,2023,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:69422:CTRD,County Road BESS,TX,Reeves,9.9,2026,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:69458:NPBA1,North Pecos Clean Energy Center (BESS),TX,Reeves,10.1,2026,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:65694:TX11,TX11 Republic Road Storage,TX,Robertson,50.0,2022,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:66337:SGES1,Tidwell Prairie Storage 1,TX,Robertson,200.0,2025,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:69329:SMITH,TE Smith Storage,TX,Rockwall,125.0,2026,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:68582:PPB,Pintail BESS,TX,San Patricio,200.0,2026,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:69301:GREG,Regis Gregory,TX,San Patricio,9.9,2024,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:69348:PIRAT,Regis Pirate,TX,San Patricio,9.9,2024,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:65644:LU2BA,Lumina II Solar Project,TX,Scurry,160.0,2025,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:65645:LU1BA,Lumina Solar Project,TX,Scurry,160.0,2025,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:65696:TX13,TX13 Endurance Park Storage,TX,Scurry,50.0,2022,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:69244:ESR1,Cross Trails Energy Storage Project,TX,Scurry,58.3,2025,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:69411:3005,Snyder BESS,TX,Scurry,10.0,2021,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:66934:SMTR1,SMT Rio Grande I LLC,TX,Starr,10.0,2023,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:66935:SMTR2,SMT Rio Grande II LLC,TX,Starr,10.0,2023,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:68687:RGC01,Rio Grande City BESS 2,TX,Starr,9.9,2025,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:69300:CONT,Regis Continental,TX,Starr,9.9,2024,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:69333:GOODW,Regis Goodwin LLC,TX,Starr,9.9,2025,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:63737:CHS01,Chisholm Grid Energy Storage System,TX,Tarrant,100.0,2021,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:68684:DL805,Century BESS,TX,Tarrant,10.0,2024,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:68685:DL745,Liggett Switch,TX,Tarrant,10.0,2024,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:69234:MPBA1,Meadow Park Energy Center,TX,Tarrant,9.9,2026,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:69361:FPBAT,DGS Five Points,TX,Taylor,9.9,2026,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:69362:PSBAT,Plaza Street,TX,Taylor,9.9,2026,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:64164:ASWBE,"Azure Sky Wind Project, LLC Hybrid",TX,Throckmorton,120.0,2023,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:68146:ANGBA,Angelo Storage,TX,Tom Green,100.0,2025,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:61741:KBESS,Kingsberry Energy Storage System,TX,Travis,1.5,2018,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:65695:TX12,TX12 Silicon Hill Storage,TX,Travis,100.0,2022,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:67860:GFTX,GFTX BESS,TX,Travis,125.0,2024,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:60123:BAT1,Castle Gap Solar Hybrid,TX,Upton,9.9,2019,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:62561:BA,"Roadrunner, LLC Hybrid",TX,Upton,63.3,2023,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:62562:BA,"High Lonesome Wind Power, LLC Hybrid",TX,Upton,63.3,2023,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:64811:UPT1,Upton County BESS,TX,Upton,24.8,2023,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:65588:ANTLA,Antlia,TX,Val Verde,70.0,2025,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:66782:HAMIL,Hamilton BESS,TX,Val Verde,9.9,2024,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:68748:TS,Tierra Seca,TX,Val Verde,100.0,2026,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:64315:LOOP,Loop 463,TX,Victoria,9.9,2021,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:64916:SWOO1,Swoose I,TX,Ward,9.9,2021,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:65831:LNSTR,Lonestar,TX,Ward,9.9,2022,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:65833:RTLSK,Rattlesnake (TX),TX,Ward,9.9,2022,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:66008:BA,Swoose II,TX,Ward,101.0,2022,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:66616:1,Wolf Tank Storage,TX,Webb,150.0,2023,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:66689:7FLAG,Seven Flags BESS LLC,TX,Webb,100.0,2026,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:68613:GUAJ1,Guajillo Energy Storage,TX,Webb,228.7,2025,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:66871:BESS,"GulfStar Power, LLC",TX,Wharton,300.0,2025,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:66916:DANST,Danish Fields Storage,TX,Wharton,150.0,2026,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:68149:RAVEB,Raven Storage,TX,Wharton,100.0,2026,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:69976:IEYE1,I-Eye ESS,TX,Wharton,10.0,2025,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:60690:WBSS,"Blue Summit Storage, LLC",TX,Wilbarger,30.0,2017,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:68456:BSIIS,Blue Summit II Storage,TX,Wilbarger,150.0,2026,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:60649:1,Rabbit Hill Energy Storage Project,TX,Williamson,9.9,2020,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:64317:NF,North Fork TX,TX,Williamson,100.0,2021,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:65699:TX19,TX19 River Valley Storage 1,TX,Williamson,50.0,2023,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:65700:TX21,TX21 River Valley Storage 2,TX,Williamson,50.0,2023,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:67861:CNLY,Connolly BESS,TX,Wise,125.0,2024,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:65832:OLNEY,Olney,TX,Young,9.9,2023,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:64316:LOPE,Lopeno,TX,Zapata,9.9,2022,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:64322:ZPT1,Zapata,TX,Zapata,9.9,2022,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z
+eia860:64322:ZPT2,Zapata,TX,Zapata,9.9,2022,,2026-10,eia860m_operating_generators,2026-11-25T15:07:17Z

@@ -1,0 +1,195 @@
+the card: What did a modeled 4-hour battery earn per MW in ERCOT against CAISO over the last twelve months, and how many tons of CO2 did it avoid or add at the average rate?
+its sentence: A modeled 4-hour battery, per MW of rated power, with perfect foresight, an upper bound, over the twelve months from November 2025 to October 2026: in ERCOT it earned USD 80,402 and its modeled dispatch avoided 47.2 t of CO2 at the grid's average rate; in CAISO it earned USD 80,116 and its modeled dispatch avoided 24.3 t of CO2 at the grid's average rate
+
+A. THE DOLLARS, from battery_stack_monthly.csv on this machine
+  rows of the two hubs read; a month's figure found twice: 0
+  ERCOT's own last twelve months, 4 hours, perfect foresight: 2025-11 to 2026-10
+    months of it held short of every day (month, days held, days in the month): [('2026-10', 30, 31)]
+  CAISO's own last twelve months, 4 hours, perfect foresight: 2025-12 to 2026-11
+    months of it held short of every day (month, days held, days in the month): [('2026-11', 29, 30)]
+  the twelve months both hold, ending at the earlier last month: 2025-11 to 2026-10
+  first month                                                    here       2025-11 | card       2025-11 | agrees
+  last month                                                     here       2026-10 | card       2026-10 | agrees
+  ERCOT USD per MW, the twelve months                            here   80,401.6133 | card   80,401.6133 | apart +0.0000 | tol 0.0002 | agrees
+  ERCOT USD per MW, energy                                       here   53,510.3340 | card   53,510.3340 | apart +0.0000 | tol 0.0002 | agrees
+  ERCOT USD per MW, ancillary services                           here   26,891.2794 | card   26,891.2794 | apart +0.0000 | tol 0.0002 | agrees
+  ERCOT days held of the days in the months                      here    (364, 365) | card    (364, 365) | agrees
+  CAISO USD per MW, the twelve months                            here   80,116.3001 | card   80,116.3001 | apart +0.0000 | tol 0.0002 | agrees
+  CAISO USD per MW, energy                                       here   43,736.8438 | card   43,736.8438 | apart +0.0000 | tol 0.0002 | agrees
+  CAISO USD per MW, ancillary services                           here   36,379.4563 | card   36,379.4563 | apart +0.0000 | tol 0.0002 | agrees
+  CAISO days held of the days in the months                      here    (365, 365) | card    (365, 365) | agrees
+  USD per MW apart                                               here      285.3132 | card      285.3132 | apart +0.0000 | tol 0.0002 | agrees
+  the grid with the higher dollars                               here         ERCOT | card         ERCOT | agrees
+  ERCOT alone, the other cells (each over ERCOT's own window of that cell):
+  ERCOT, 2 hours, perfect foresight: window                      here ('2025-11', '2026-10') | card ('2025-11', '2026-10') | agrees
+  ERCOT, 2 hours, perfect foresight: USD per MW                  here   57,895.6843 | card   57,895.6843 | apart +0.0000 | tol 0.0002 | agrees
+  ERCOT, 2 hours, perfect foresight: days held of days           here    (364, 365) | card    (364, 365) | agrees
+  ERCOT, 4 hours, perfect foresight: window                      here ('2025-11', '2026-10') | card ('2025-11', '2026-10') | agrees
+  ERCOT, 4 hours, perfect foresight: USD per MW                  here   80,401.6133 | card   80,401.6133 | apart +0.0000 | tol 0.0002 | agrees
+  ERCOT, 4 hours, perfect foresight: days held of days           here    (364, 365) | card    (364, 365) | agrees
+  ERCOT, 8 hours, perfect foresight: window                      here ('2025-11', '2026-10') | card ('2025-11', '2026-10') | agrees
+  ERCOT, 8 hours, perfect foresight: USD per MW                  here   97,785.1240 | card   97,785.1240 | apart +0.0000 | tol 0.0002 | agrees
+  ERCOT, 8 hours, perfect foresight: days held of days           here    (364, 365) | card    (364, 365) | agrees
+  ERCOT, 4 hours, the day-ahead schedule: window                 here ('2025-11', '2026-10') | card ('2025-11', '2026-10') | agrees
+  ERCOT, 4 hours, the day-ahead schedule: USD per MW             here   72,587.7314 | card   72,587.7314 | apart +0.0000 | tol 0.0002 | agrees
+  ERCOT, 4 hours, the day-ahead schedule: days held of days      here    (364, 365) | card    (364, 365) | agrees
+
+B. ERCOT'S TONS, 4 hours with perfect foresight: the tab's published hours times each hour's rate
+  hours in the tab's file: 8736, 2025-11-01T05:00:00Z to 2026-10-31T04:00:00Z; local days: 364
+  hours of eia930:ERCO intensity_demand on this machine in that span: 8640; an hour found twice: 0
+  hours whose rate differs between the tab's file and this machine's table: 0; held by the file only: 0; by this machine only: 0
+  with the rate printed in the tab's file:
+  ERCOT t CO2 avoided per MW, the twelve months                  here       47.2056 | card       47.2056 | apart -0.0000 | tol 0.002 | agrees
+  the same against the card of ERCOT asked alone                 here       47.2056 | card       47.2056 | apart -0.0000 | tol 0.002 | agrees
+  t discharged                                                   here      444.4196 | card      444.4197 | apart -0.0001 | tol 0.002 | agrees
+  t charged                                                      here      399.3982 | card      399.3982 | apart +0.0000 | tol 0.002 | agrees
+  t of the charge left stored at a day's end                     here        2.1842 | card        2.1842 | apart +0.0000 | tol 0.002 | agrees
+  MWh charged per MW on the days kept                            here    1,528.6246 | card    1,528.6246 | apart -0.0000 | tol 0.01 | agrees
+  MWh discharged per MW on the days kept                         here    1,307.7937 | card    1,307.7938 | apart -0.0001 | tol 0.01 | agrees
+  days kept, days solved                                         here    (359, 364) | card    (359, 364) | agrees
+    days left out whole: ['2025-12-02', '2025-12-03', '2025-12-04', '2025-12-05', '2025-12-06']
+  2025-11 t avoided (30 of 30 days here, 30 of 30 on the card)   here        4.8791 | card        4.8791 | apart -0.0000 | tol 0.0005 | agrees
+  2025-12 t avoided (26 of 31 days here, 26 of 31 on the card)   here        3.7331 | card        3.7331 | apart +0.0000 | tol 0.0005 | agrees
+  2026-01 t avoided (31 of 31 days here, 31 of 31 on the card)   here        7.7129 | card        7.7129 | apart +0.0000 | tol 0.0005 | agrees
+  2026-02 t avoided (28 of 28 days here, 28 of 28 on the card)   here        9.6494 | card        9.6494 | apart +0.0000 | tol 0.0005 | agrees
+  2026-03 t avoided (31 of 31 days here, 31 of 31 on the card)   here        6.9050 | card        6.9050 | apart +0.0000 | tol 0.0005 | agrees
+  2026-04 t avoided (30 of 30 days here, 30 of 30 on the card)   here        3.5283 | card        3.5283 | apart +0.0000 | tol 0.0005 | agrees
+  2026-05 t avoided (31 of 31 days here, 31 of 31 on the card)   here        3.2126 | card        3.2125 | apart +0.0000 | tol 0.0005 | agrees
+  2026-06 t avoided (30 of 30 days here, 30 of 30 on the card)   here        1.5078 | card        1.5078 | apart +0.0000 | tol 0.0005 | agrees
+  2026-07 t avoided (31 of 31 days here, 31 of 31 on the card)   here        2.8630 | card        2.8630 | apart +0.0000 | tol 0.0005 | agrees
+  2026-08 t avoided (31 of 31 days here, 31 of 31 on the card)   here        1.4143 | card        1.4143 | apart +0.0000 | tol 0.0005 | agrees
+  2026-09 t avoided (30 of 30 days here, 30 of 30 on the card)   here       -2.0892 | card       -2.0892 | apart +0.0000 | tol 0.0005 | agrees
+  2026-10 t avoided (30 of 30 days here, 30 of 30 on the card)   here        3.8894 | card        3.8894 | apart +0.0000 | tol 0.0005 | agrees
+  with the rate read from this machine's table:
+  ERCOT t CO2 avoided per MW, the twelve months                  here       47.2056 | card       47.2056 | apart -0.0000 | tol 0.002 | agrees
+  the same against the card of ERCOT asked alone                 here       47.2056 | card       47.2056 | apart -0.0000 | tol 0.002 | agrees
+  t discharged                                                   here      444.4196 | card      444.4197 | apart -0.0001 | tol 0.002 | agrees
+  t charged                                                      here      399.3982 | card      399.3982 | apart +0.0000 | tol 0.002 | agrees
+  t of the charge left stored at a day's end                     here        2.1842 | card        2.1842 | apart +0.0000 | tol 0.002 | agrees
+  MWh charged per MW on the days kept                            here    1,528.6246 | card    1,528.6246 | apart -0.0000 | tol 0.01 | agrees
+  MWh discharged per MW on the days kept                         here    1,307.7937 | card    1,307.7938 | apart -0.0001 | tol 0.01 | agrees
+  days kept, days solved                                         here    (359, 364) | card    (359, 364) | agrees
+    days left out whole: ['2025-12-02', '2025-12-03', '2025-12-04', '2025-12-05', '2025-12-06']
+  2025-11 t avoided (30 of 30 days here, 30 of 30 on the card)   here        4.8791 | card        4.8791 | apart -0.0000 | tol 0.0005 | agrees
+  2025-12 t avoided (26 of 31 days here, 26 of 31 on the card)   here        3.7331 | card        3.7331 | apart +0.0000 | tol 0.0005 | agrees
+  2026-01 t avoided (31 of 31 days here, 31 of 31 on the card)   here        7.7129 | card        7.7129 | apart +0.0000 | tol 0.0005 | agrees
+  2026-02 t avoided (28 of 28 days here, 28 of 28 on the card)   here        9.6494 | card        9.6494 | apart +0.0000 | tol 0.0005 | agrees
+  2026-03 t avoided (31 of 31 days here, 31 of 31 on the card)   here        6.9050 | card        6.9050 | apart +0.0000 | tol 0.0005 | agrees
+  2026-04 t avoided (30 of 30 days here, 30 of 30 on the card)   here        3.5283 | card        3.5283 | apart +0.0000 | tol 0.0005 | agrees
+  2026-05 t avoided (31 of 31 days here, 31 of 31 on the card)   here        3.2126 | card        3.2125 | apart +0.0000 | tol 0.0005 | agrees
+  2026-06 t avoided (30 of 30 days here, 30 of 30 on the card)   here        1.5078 | card        1.5078 | apart +0.0000 | tol 0.0005 | agrees
+  2026-07 t avoided (31 of 31 days here, 31 of 31 on the card)   here        2.8630 | card        2.8630 | apart +0.0000 | tol 0.0005 | agrees
+  2026-08 t avoided (31 of 31 days here, 31 of 31 on the card)   here        1.4143 | card        1.4143 | apart +0.0000 | tol 0.0005 | agrees
+  2026-09 t avoided (30 of 30 days here, 30 of 30 on the card)   here       -2.0892 | card       -2.0892 | apart +0.0000 | tol 0.0005 | agrees
+  2026-10 t avoided (30 of 30 days here, 30 of 30 on the card)   here        3.8894 | card        3.8894 | apart +0.0000 | tol 0.0005 | agrees
+
+C. THE BUILDER'S OWN FIGURES
+  the builder at every cell (12 cells a duration) on this machine's tables, as it printed:
+  ERCOT 2 h, perfect foresight: t avoided per MW                 here       21.5344 | card       21.5344 | apart +0.0000 | tol 5e-05 | agrees
+  ERCOT 2 h: days kept of days solved, window                    here (360, 364, '2025-11', '2026-10') | card (360, 364, '2025-11', '2026-10') | agrees
+  ERCOT 4 h, perfect foresight: t avoided per MW                 here       47.2056 | card       47.2056 | apart +0.0000 | tol 5e-05 | agrees
+  ERCOT 4 h: days kept of days solved, window                    here (359, 364, '2025-11', '2026-10') | card (359, 364, '2025-11', '2026-10') | agrees
+  ERCOT 8 h, perfect foresight: t avoided per MW                 here       48.3897 | card       48.3897 | apart +0.0000 | tol 5e-05 | agrees
+  ERCOT 8 h: days kept of days solved, window                    here (359, 364, '2025-11', '2026-10') | card (359, 364, '2025-11', '2026-10') | agrees
+  CAISO 4 h over the common window: t avoided per MW             here       24.2648 | card       24.2648 | apart +0.0000 | tol 5e-05 | agrees
+  CAISO 4 h: days kept of days solved, window                    here (344, 365, '2025-11', '2026-10') | card (344, 365, '2025-11', '2026-10') | agrees
+  (on the lines above 'here' is the card and 'card' the builder's printed figure)
+  CAISO month by month, the builder's JSON over the common window (card beside the builder):
+  CAISO 2025-11 USD per MW (the builder's copy of the table)     here    4,948.8729 | card    4,948.8729 | apart +0.0000 | tol 0.0001 | agrees
+  CAISO 2025-12 USD per MW (the builder's copy of the table)     here    3,489.2248 | card    3,489.2248 | apart +0.0000 | tol 0.0001 | agrees
+  CAISO 2026-01 USD per MW (the builder's copy of the table)     here    4,573.1682 | card    4,573.1682 | apart +0.0000 | tol 0.0001 | agrees
+  CAISO 2026-02 USD per MW (the builder's copy of the table)     here    4,502.6973 | card    4,502.6973 | apart +0.0000 | tol 0.0001 | agrees
+  CAISO 2026-03 USD per MW (the builder's copy of the table)     here   10,196.7461 | card   10,196.7461 | apart +0.0000 | tol 0.0001 | agrees
+  CAISO 2026-04 USD per MW (the builder's copy of the table)     here    6,393.4836 | card    6,393.4836 | apart +0.0000 | tol 0.0001 | agrees
+  CAISO 2026-05 USD per MW (the builder's copy of the table)     here    7,495.0766 | card    7,495.0766 | apart +0.0000 | tol 0.0001 | agrees
+  CAISO 2026-06 USD per MW (the builder's copy of the table)     here    5,732.7195 | card    5,732.7195 | apart +0.0000 | tol 0.0001 | agrees
+  CAISO 2026-07 USD per MW (the builder's copy of the table)     here    7,023.7812 | card    7,023.7812 | apart +0.0000 | tol 0.0001 | agrees
+  CAISO 2026-08 USD per MW (the builder's copy of the table)     here   10,872.6388 | card   10,872.6388 | apart +0.0000 | tol 0.0001 | agrees
+  CAISO 2026-09 USD per MW (the builder's copy of the table)     here    6,835.0532 | card    6,835.0532 | apart +0.0000 | tol 0.0001 | agrees
+  CAISO 2026-10 USD per MW (the builder's copy of the table)     here    8,052.8379 | card    8,052.8379 | apart +0.0000 | tol 0.0001 | agrees
+  CAISO 2025-11 t avoided (28 of 30 days on the card, 28 kept by the builder) here       -3.7536 | card       -3.7536 | apart +0.0000 | tol 0.0002 | agrees
+  CAISO 2025-12 t avoided (30 of 31 days on the card, 30 kept by the builder) here       -2.4953 | card       -2.4953 | apart +0.0000 | tol 0.0002 | agrees
+  CAISO 2026-01 t avoided (26 of 31 days on the card, 26 kept by the builder) here        1.0599 | card        1.0599 | apart +0.0000 | tol 0.0002 | agrees
+  CAISO 2026-02 t avoided (24 of 28 days on the card, 24 kept by the builder) here        3.7986 | card        3.7986 | apart +0.0000 | tol 0.0002 | agrees
+  CAISO 2026-03 t avoided (27 of 31 days on the card, 27 kept by the builder) here        3.7023 | card        3.7023 | apart +0.0000 | tol 0.0002 | agrees
+  CAISO 2026-04 t avoided (28 of 30 days on the card, 28 kept by the builder) here        2.2172 | card        2.2172 | apart -0.0000 | tol 0.0002 | agrees
+  CAISO 2026-05 t avoided (31 of 31 days on the card, 31 kept by the builder) here        1.9914 | card        1.9914 | apart +0.0000 | tol 0.0002 | agrees
+  CAISO 2026-06 t avoided (30 of 30 days on the card, 30 kept by the builder) here        2.8082 | card        2.8082 | apart +0.0000 | tol 0.0002 | agrees
+  CAISO 2026-07 t avoided (31 of 31 days on the card, 31 kept by the builder) here        2.8782 | card        2.8782 | apart -0.0000 | tol 0.0002 | agrees
+  CAISO 2026-08 t avoided (31 of 31 days on the card, 31 kept by the builder) here        2.4693 | card        2.4693 | apart +0.0000 | tol 0.0002 | agrees
+  CAISO 2026-09 t avoided (30 of 30 days on the card, 30 kept by the builder) here        5.0443 | card        5.0443 | apart -0.0000 | tol 0.0002 | agrees
+  CAISO 2026-10 t avoided (28 of 31 days on the card, 28 kept by the builder) here        4.5444 | card        4.5444 | apart -0.0000 | tol 0.0002 | agrees
+  the site's file site/data/battery_carbon.json (the battery tab's figures; not this machine's run):
+    built 2026-12-10T10:27:25Z; tables read: {"battery_stack_monthly": "20261208T041252Z", "carbon_intensity_hourly": "20261210T054113Z", "caiso_as_prices": "20261210T060829Z", "ercot_as_prices": "20261030T150344Z", "iso_dam_hub_prices": "20261210T052525Z", "iso_rtm_hub_prices": "20261210T052525Z"}
+  ERCOT, 2 hours, perfect foresight: t avoided per MW            here       21.5344 | card       21.5344 | apart +0.0000 | tol 5e-05 | agrees
+  ERCOT, 2 hours, perfect foresight: USD per MW                  here   57,895.6843 | card   57,895.6843 | apart +0.0000 | tol 0.0002 | agrees
+  ERCOT, 2 hours, perfect foresight: days kept, days solved, window here (360, 364, '2025-11', '2026-10') | card (360, 364, '2025-11', '2026-10') | agrees
+  ERCOT, 4 hours, perfect foresight: t avoided per MW            here       47.2056 | card       47.2056 | apart +0.0000 | tol 5e-05 | agrees
+  ERCOT, 4 hours, perfect foresight: USD per MW                  here   80,401.6133 | card   80,401.6133 | apart +0.0000 | tol 0.0002 | agrees
+  ERCOT, 4 hours, perfect foresight: days kept, days solved, window here (359, 364, '2025-11', '2026-10') | card (359, 364, '2025-11', '2026-10') | agrees
+  ERCOT, 8 hours, perfect foresight: t avoided per MW            here       48.3897 | card       48.3897 | apart +0.0000 | tol 5e-05 | agrees
+  ERCOT, 8 hours, perfect foresight: USD per MW                  here   97,785.1240 | card   97,785.1240 | apart +0.0000 | tol 0.0002 | agrees
+  ERCOT, 8 hours, perfect foresight: days kept, days solved, window here (359, 364, '2025-11', '2026-10') | card (359, 364, '2025-11', '2026-10') | agrees
+  ERCOT, 4 hours, the day-ahead schedule: t avoided per MW       here       42.7361 | card       42.7361 | apart +0.0000 | tol 5e-05 | agrees
+  ERCOT, 4 hours, the day-ahead schedule: USD per MW             here   72,587.7314 | card   72,587.7314 | apart +0.0000 | tol 0.0002 | agrees
+  ERCOT, 4 hours, the day-ahead schedule: days kept, days solved, window here (359, 364, '2025-11', '2026-10') | card (359, 364, '2025-11', '2026-10') | agrees
+    CAISO 4 h on the site: window 2025-12 to 2026-11, 34.3723 t over 340 of 364 days, USD 81,178.4744. Another window than the card's (2025-11 to 2026-10), so the totals are not the same thing;
+    the eleven months the two share, month by month (the note: the site's rates and prices were read on 10 December, this machine's on other days):
+  CAISO 2025-12 USD per MW                                       here    3,489.2248 | card    3,489.2248 | apart +0.0000 | tol 0.0001 | agrees
+  CAISO 2026-01 USD per MW                                       here    4,573.1682 | card    4,573.1682 | apart +0.0000 | tol 0.0001 | agrees
+  CAISO 2026-02 USD per MW                                       here    4,502.6973 | card    4,502.6973 | apart +0.0000 | tol 0.0001 | agrees
+  CAISO 2026-03 USD per MW                                       here   10,196.7461 | card   10,196.7461 | apart +0.0000 | tol 0.0001 | agrees
+  CAISO 2026-04 USD per MW                                       here    6,393.4836 | card    6,393.4836 | apart +0.0000 | tol 0.0001 | agrees
+  CAISO 2026-05 USD per MW                                       here    7,495.0766 | card    7,495.0766 | apart +0.0000 | tol 0.0001 | agrees
+  CAISO 2026-06 USD per MW                                       here    5,732.7195 | card    5,732.7195 | apart +0.0000 | tol 0.0001 | agrees
+  CAISO 2026-07 USD per MW                                       here    7,023.7812 | card    7,023.7812 | apart +0.0000 | tol 0.0001 | agrees
+  CAISO 2026-08 USD per MW                                       here   10,872.6388 | card   10,872.6388 | apart +0.0000 | tol 0.0001 | agrees
+  CAISO 2026-09 USD per MW                                       here    6,835.0532 | card    6,835.0532 | apart +0.0000 | tol 0.0001 | agrees
+  CAISO 2026-10 USD per MW                                       here    8,052.8379 | card    8,052.8379 | apart +0.0000 | tol 0.0001 | agrees
+  CAISO 2025-12 t avoided (30 days on the card, 30 on the site)  here       -2.4953 | card       -2.4953 | apart +0.0000 | tol 0.0002 | agrees
+  CAISO 2026-01 t avoided (26 days on the card, 26 on the site)  here        1.0599 | card        1.0599 | apart +0.0000 | tol 0.0002 | agrees
+  CAISO 2026-02 t avoided (24 days on the card, 24 on the site)  here        3.7986 | card        3.7986 | apart +0.0000 | tol 0.0002 | agrees
+  CAISO 2026-03 t avoided (27 days on the card, 27 on the site)  here        3.7023 | card        3.7023 | apart +0.0000 | tol 0.0002 | agrees
+  CAISO 2026-04 t avoided (28 days on the card, 28 on the site)  here        2.2172 | card        2.2172 | apart -0.0000 | tol 0.0002 | agrees
+  CAISO 2026-05 t avoided (31 days on the card, 31 on the site)  here        1.9914 | card        1.9914 | apart +0.0000 | tol 0.0002 | agrees
+  CAISO 2026-06 t avoided (30 days on the card, 30 on the site)  here        2.8082 | card        2.8082 | apart +0.0000 | tol 0.0002 | agrees
+  CAISO 2026-07 t avoided (31 days on the card, 31 on the site)  here        2.8782 | card        2.8782 | apart -0.0000 | tol 0.0002 | agrees
+  CAISO 2026-08 t avoided (31 days on the card, 31 on the site)  here        2.4693 | card        2.4693 | apart +0.0000 | tol 0.0002 | agrees
+  CAISO 2026-09 t avoided (30 days on the card, 30 on the site)  here        5.0443 | card        5.0443 | apart -0.0000 | tol 0.0002 | agrees
+  CAISO 2026-10 t avoided (28 days on the card, 28 on the site)  here        4.5444 | card        4.5444 | apart -0.0000 | tol 0.0002 | agrees
+  CAISO, the eleven shared months together, t avoided            here       28.0184 | card       28.0184 | apart +0.0000 | tol 0.0002 | agrees
+    the months they do not share: November 2025 on the card -3.7536 t; November 2026 on the site 6.3538 t
+    card 24.2648 = shared 28.0184 + -3.7536; site 34.3723 = shared 28.0184 + 6.3538
+
+D. TWO GRIDS AT THE OTHER CELLS (runs/c910/bdt_prove_more.py)
+  two grids, 2 hours, perfect foresight:
+  window                                                         here ('2025-11', '2026-10') | card ('2025-11', '2026-10') | agrees
+  ERCOT USD per MW, from the table                               here   57,895.6843 | card   57,895.6843 | apart +0.0000 | tol 0.0002 | agrees
+  ERCOT days held of days                                        here    (364, 365) | card    (364, 365) | agrees
+  CAISO USD per MW, from the table                               here   62,746.4350 | card   62,746.4350 | apart +0.0000 | tol 0.0002 | agrees
+  CAISO days held of days                                        here    (365, 365) | card    (365, 365) | agrees
+  ERCOT t avoided per MW: the card beside the builder's printed figure here       21.5344 | card       21.5344 | apart +0.0000 | tol 5e-05 | agrees
+  ERCOT days kept of days solved, window                         here (360, 364, '2025-11', '2026-10') | card (360, 364, '2025-11', '2026-10') | agrees
+  CAISO t avoided per MW: the card beside the builder's printed figure here        5.4836 | card        5.4836 | apart +0.0000 | tol 5e-05 | agrees
+  CAISO days kept of days solved, window                         here (344, 365, '2025-11', '2026-10') | card (344, 365, '2025-11', '2026-10') | agrees
+  two grids, 8 hours, perfect foresight:
+  window                                                         here ('2025-11', '2026-10') | card ('2025-11', '2026-10') | agrees
+  ERCOT USD per MW, from the table                               here   97,785.1240 | card   97,785.1240 | apart +0.0000 | tol 0.0002 | agrees
+  ERCOT days held of days                                        here    (364, 365) | card    (364, 365) | agrees
+  CAISO USD per MW, from the table                               here   97,461.6099 | card   97,461.6099 | apart +0.0000 | tol 0.0002 | agrees
+  CAISO days held of days                                        here    (365, 365) | card    (365, 365) | agrees
+  ERCOT t avoided per MW: the card beside the builder's printed figure here       48.3897 | card       48.3897 | apart +0.0000 | tol 5e-05 | agrees
+  ERCOT days kept of days solved, window                         here (359, 364, '2025-11', '2026-10') | card (359, 364, '2025-11', '2026-10') | agrees
+  CAISO t avoided per MW: the card beside the builder's printed figure here       47.2549 | card       47.2549 | apart +0.0000 | tol 5e-05 | agrees
+  CAISO days kept of days solved, window                         here (344, 365, '2025-11', '2026-10') | card (344, 365, '2025-11', '2026-10') | agrees
+  two grids, 4 hours, the day-ahead schedule:
+  window                                                         here ('2025-11', '2026-10') | card ('2025-11', '2026-10') | agrees
+  ERCOT USD per MW, from the table                               here   72,587.7314 | card   72,587.7314 | apart +0.0000 | tol 0.0002 | agrees
+  ERCOT days held of days                                        here    (364, 365) | card    (364, 365) | agrees
+  CAISO USD per MW, from the table                               here   65,961.8701 | card   65,961.8701 | apart +0.0000 | tol 0.0002 | agrees
+  CAISO days held of days                                        here    (365, 365) | card    (365, 365) | agrees
+  ERCOT t avoided per MW: the card beside the site's file        here       42.7361 | card       42.7361 | apart +0.0000 | tol 5e-05 | agrees
+  CAISO t avoided, the 11 months the card shares with the site's file here       33.9719 | card       33.9719 | apart -0.0000 | tol 0.0002 | agrees
+    CAISO on the card, the twelve months: 29.5783 t over 345 of 365 days; no builder run of this cell over the card's window was made, so the month the site does not hold has no second figure
+
+EVERY LINE THAT MUST AGREE AGREES

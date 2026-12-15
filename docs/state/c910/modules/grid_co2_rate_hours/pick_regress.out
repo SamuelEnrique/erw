@@ -1,0 +1,37 @@
+questions: 482 | modules now: 55 | picks that moved: 2
+MOVED thirty_f_c910:hc05: none (none) -> grid_co2_rate
+       How clean is the Southwest Power Pool's grid at night compared with the daytime?
+MOVED thirty_f_c910:hd03: none (place) -> grid_co2_rate
+       Which grid had the lowest-carbon electricity in 2025: ERCOT, CAISO or SPP?
+questions not in the record: []
+to grid_co2_rate now: ['sixty_c840:c05', 'thirty_d_c910:fb05', 'thirty_d_c910:fd01', 'thirty_e_c910:gb03', 'thirty_e_c910:gd02', 'thirty_f_c910:hc05', 'thirty_f_c910:hd03']
+PROBES
+  grid_co2_rate | On an average day in CAISO in 2025, how many kilograms of CO2 per MWh separated the cleanest hour of the day from the dirtiest?
+  grid_co2_rate | By hour of the day, how many kilograms of CO2 per MWh did CAISO's grid emit in 2025?
+  grid_co2_rate | Which hour of the day was the cleanest on ERCOT's grid in 2025, in kg of CO2 per MWh?
+  grid_co2_rate | What was the daily shape of the CO2 rate per MWh on the ERCOT grid in 2025?
+  grid_co2_rate | Hour by hour, how many kilograms of CO2 did a MWh carry on the California grid over the last twelve months?
+  grid_co2_rate | On an average day in 2025, how many kg of CO2 per MWh separated the cleanest hour from the dirtiest hour on ERCOT's grid against CAISO's?
+  none (measure: ["How many kilograms of CO2 did a MWh carry on average on ERCOT, CAISO and SPP (the grid's average hourly rate, EIA-930), one grid against another, over a year named or the last twelve whole months (and at EPA AVERT | How many kilograms of CO2 per MWh did CAISO's grid emit in the solar hours of 2025?
+  none (measure: ["How many kilograms of CO2 did a MWh carry on average on ERCOT, CAISO and SPP (the grid's average hourly rate, EIA-930), one grid against another, over a year named or the last twelve whole months (and at EPA AVERT | How many kilograms of CO2 per MWh did ERCOT's grid emit in peak hours in 2025?
+  grid_co2_rate | How many kilograms of CO2 per MWh did ERCOT's grid emit overnight in 2025?
+  grid_co2_rate | How many kilograms of CO2 per MWh did ERCOT's grid emit in the evening in 2025?
+  grid_co2_rate | Which hour of the day was the cleanest on CAISO's grid in the summer of 2025, in kg of CO2 per MWh?
+  grid_co2_rate | What was the marginal CO2 rate per MWh by hour of the day on the ERCOT grid in 2025?
+  none (held: ['NYISO']) | Which hour of the day was the cleanest on New York's grid in 2025, in kg of CO2 per MWh?
+  none (none: ["PJM's prices and queues are not in the tables the ERW answers from"]) | Which hour of the day was the cleanest on PJM's grid in 2025, in kg of CO2 per MWh?
+  grid_co2_rate | How many kilograms of CO2 per MWh did ERCOT's grid emit on average in 2025, against CAISO's?
+  grid_co2_rate | Which grid had the lowest-carbon electricity in 2025: ERCOT, CAISO or SPP?
+  grid_co2_rate | How clean is the Southwest Power Pool's grid at night compared with the daytime?
+  grid_co2_rate | Which is the cleanest grid, ERCOT or CAISO, in 2025?
+  grid_co2_rate | Which grid is the most carbon-intensive, ERCOT or CAISO?
+  none (place: ['How did the price of a California carbon allowance move at auction over the last year?', 'caiso, ercot']) | Is ERCOT's electricity low-carbon compared with CAISO's in 2025?
+  none (period: ['How did the price of a California carbon allowance move at auction over the last year?', '2025']) | What did a California carbon allowance cost per ton of CO2 in 2025?
+  carb_allowance_price | What was the carbon price at California's latest auction?
+  carb_allowance_price | What is the price of carbon in California?
+  none (period: ['How did the price of a California carbon allowance move at auction over the last year?', '2025']) | How much did a low-carbon fuel standard credit cost in California in 2025?
+  none (place: ['How did the price of a California carbon allowance move at auction over the last year?', 'ercot']) | What share of ERCOT's electricity was low-carbon in 2025?
+  none (place: ['How did the price of a California carbon allowance move at auction over the last year?', 'ercot']) | How much low-carbon generation capacity is in the ERCOT queue?
+  none (place: ["How many kilograms of CO2 did a MWh carry on average on ERCOT, CAISO and SPP (the grid's average hourly rate, EIA-930), one grid against another, over a year named or the last twelve whole months (and at EPA AVERT's | How clean is the grid in Arizona?
+  flat_load_dollars_tons | How many tons of CO2 would a flat 100 MW load have carried in CAISO over the last twelve months at the grid's average rate, against ERCOT?
+  battery_dollars_tons | How many tons of CO2 per MW did a 4-hour battery in ERCOT avoid at the grid's average rate?

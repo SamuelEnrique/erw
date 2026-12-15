@@ -1,0 +1,40 @@
+====================================================================================================
+n1 | What would a 100 MW load that ran only overnight have paid for day-ahead energy in CAISO in 2025?
+log: research: flat_load_dollars_tons picked (its words: flat,  load,  mw , paid) || research: flat_load_dollars_tons not answered (the question names a span this answer does not read (overnight); it reads a calendar year named, or the last twelve whole months, each month of them when asked by month, and a load that runs only between two clock hours every day)
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question names a span this answer does not read (overnight); it reads a calendar year named, or the last twelve whole months, each month of them when asked by month, and a load that runs only between two clock hours every day.
+seconds: 0.1
+====================================================================================================
+n2 | What would a 100 MW load that ran only at night have paid for day-ahead energy in CAISO in 2025?
+log: research: flat_load_dollars_tons picked (its words: flat,  load,  mw , paid) || research: flat_load_dollars_tons not answered (the question names a span this answer does not read (at night); it reads a calendar year named, or the last twelve whole months, each month of them when asked by month, and a load that runs only between two clock hours every day)
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question names a span this answer does not read (at night); it reads a calendar year named, or the last twelve whole months, each month of them when asked by month, and a load that runs only between two clock hours every day.
+seconds: 0.0
+====================================================================================================
+n3 | What would a 100 MW load that ran only off-peak have paid for day-ahead energy in ERCOT in 2025?
+log: research: not answered (measure: ["What did a flat load of a stated size pay for day-ahead energy, and how much CO2 did it carry at the grid's average hourly rate, on ERCOT, CAISO and SPP, over a year named or the last twelve whole months (and, when the marginal rate is asked for, at EPA AVERT's marginal rate on ERCOT and CAISO)?", 'a condition the answer does not apply (off-peak)'])
+REFUSED: The warehouse cannot answer this as it is asked: it asks for a condition the answer does not apply (off-peak), which the nearest answer it holds does not give ("What did a flat load of a stated size pay for day-ahead energy, and how much CO2 did it carry at the grid's average hourly rate, on ERCOT, CAISO and SPP, over a year named or the last twelve whole months (and, when the marginal rate is asked for, at EPA AVERT's marginal rate on ERCOT and CAISO)?").
+seconds: 0.0
+====================================================================================================
+n4 | What would a 100 MW load that ran only on weekends have paid for day-ahead energy in ERCOT in 2025?
+log: research: not answered (measure: ["What did a flat load of a stated size pay for day-ahead energy, and how much CO2 did it carry at the grid's average hourly rate, on ERCOT, CAISO and SPP, over a year named or the last twelve whole months (and, when the marginal rate is asked for, at EPA AVERT's marginal rate on ERCOT and CAISO)?", 'a condition the answer does not apply (weekends)'])
+REFUSED: The warehouse cannot answer this as it is asked: it asks for a condition the answer does not apply (weekends), which the nearest answer it holds does not give ("What did a flat load of a stated size pay for day-ahead energy, and how much CO2 did it carry at the grid's average hourly rate, on ERCOT, CAISO and SPP, over a year named or the last twelve whole months (and, when the marginal rate is asked for, at EPA AVERT's marginal rate on ERCOT and CAISO)?").
+seconds: 0.0
+====================================================================================================
+n5 | What would a 100 MW load that ran only when the sun was up have paid for day-ahead energy in CAISO in 2025?
+log: research: flat_load_dollars_tons picked (its words: flat,  load,  mw , paid) || research: flat_load_dollars_tons not answered (the question asks for a load that runs only part of the time, and names no two clock hours; it reads a daily window between two whole clock hours, each with a.m. or p.m. or written as 16:00, such as "from 10 a.m. to 4 p.m.", and a load in every hour)
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question asks for a load that runs only part of the time, and names no two clock hours; it reads a daily window between two whole clock hours, each with a.m. or p.m. or written as 16:00, such as "from 10 a.m. to 4 p.m.", and a load in every hour.
+seconds: 0.0
+====================================================================================================
+n6 | What would a 100 MW load that ran only during the day have paid for day-ahead energy in CAISO in 2025?
+log: research: flat_load_dollars_tons picked (its words: flat,  load,  mw , paid) || research: flat_load_dollars_tons not answered (the question asks for a load that runs only part of the time, and names no two clock hours; it reads a daily window between two whole clock hours, each with a.m. or p.m. or written as 16:00, such as "from 10 a.m. to 4 p.m.", and a load in every hour)
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question asks for a load that runs only part of the time, and names no two clock hours; it reads a daily window between two whole clock hours, each with a.m. or p.m. or written as 16:00, such as "from 10 a.m. to 4 p.m.", and a load in every hour.
+seconds: 0.0
+====================================================================================================
+n7 | What would a 100 MW load that ran 12 hours a day have paid for day-ahead energy in ERCOT in 2025?
+log: research: not answered (none: [])
+REFUSED: The warehouse holds no table that answers this question as it is asked.
+seconds: 0.0
+====================================================================================================
+n8 | What would a 100 MW load that ran only in the cheapest 6 hours of each day have paid for day-ahead energy in ERCOT in 2025?
+log: research: flat_load_dollars_tons picked (its words: flat,  load,  mw , paid) || research: flat_load_dollars_tons not answered (the question names a span this answer does not read (each day); it reads a calendar year named, or the last twelve whole months, each month of them when asked by month, and a load that runs only between two clock hours every day)
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question names a span this answer does not read (each day); it reads a calendar year named, or the last twelve whole months, each month of them when asked by month, and a load that runs only between two clock hours every day.
+seconds: 0.0

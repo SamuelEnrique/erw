@@ -1,0 +1,14 @@
+ercot_usd=29343114.00
+ercot_usd_mwh=33.4967
+hours=8760
+mwh=876000.000
+months_ranked=12
+months_not_ranked=0
+ercot_usd_top_month=2025-08
+ercot_usd_top_month_value=3027144.00
+ercot_usd_top_month_hours=744
+ercot_usd_top_month_per_mwh=40.6874
+ercot_usd_low_month=2025-02
+ercot_usd_low_month_value=2207570.00
+ercot_usd_low_month_hours=672
+ercot_usd_low_month_per_mwh=32.8507

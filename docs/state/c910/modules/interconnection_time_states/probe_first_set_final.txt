@@ -1,0 +1,180 @@
+# Chain 910 (session 23028): probe questions for interconnection_time_states, written before the answer was first run
+# the three it was written for, as typed
+Q01: In which five states did solar projects take longest from interconnection request to operation?
+   pick: interconnection_time_states | matched | ['interconnect', 'how long', ' which state', 'request']
+   card: interconnection_time_states | python_all_matched True | numbers reprinted 37 of 37 | rows 238
+   sentence: Of the 3 states with at least 10 solar projects that reached commercial operation in 2021 to 2025 in the regions read, they took longest from interconnection request to operation in California, a median 104.3 months (10 projects); then Florida 55.2 months (103), Texas 54.7 months (88); five were asked and 3 reach the floor of 10 projects
+Q02: How long did projects in Arizona take from interconnection request to commercial operation, against Nevada?
+   pick: interconnection_time_states | matched | ['interconnect', 'how long', ' which state', 'request']
+   REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: this answer gives a state's median only with at least 10 projects that reached operation in 2021 to 2025 in the regions it reads (CAISO, ERCOT, the Southwest Power Pool and Berkeley Lab's non-ISO West and Southeast); under that: Arizona 7, Nevada 0.
+Q03: In which Texas counties did wind projects wait longest between interconnection request and operation?
+   pick: interconnection_time_states | matched | ['interconnect', 'how long', ' which state', 'request']
+   REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: of the 39 counties of Texas with a wind project that reached operation in 2021 to 2025 in the regions read (58 projects), 1 has at least 5, the fewest this answer gives a median for: Crockett (5), and a ranking needs two; with no fuel named, 17 counties of Texas do.
+# its own question, three wordings
+Q04: In which states did projects take longest from interconnection request to commercial operation?
+   pick: interconnection_time_states | matched | ['interconnect', 'how long', ' which state', 'request']
+   card: interconnection_time_states | python_all_matched True | numbers reprinted 54 of 54 | rows 641
+   sentence: Of the 7 states with at least 10 projects that reached commercial operation in 2021 to 2025 in the regions read, they took longest from interconnection request to operation in California, a median 95.45 months (74 projects); then Kansas 84.2 months (11), Oklahoma 71.6 months (19), Georgia 64.05 months (12), Florida 54.4 months (115)
+Q05: Which states had the longest median time from interconnection request to operation?
+   pick: interconnection_time_states | matched | ['interconnect', 'how long', ' which state', 'request']
+   card: interconnection_time_states | python_all_matched True | numbers reprinted 54 of 54 | rows 641
+   sentence: Of the 7 states with at least 10 projects that reached commercial operation in 2021 to 2025 in the regions read, they took longest from interconnection request to operation in California, a median 95.45 months (74 projects); then Kansas 84.2 months (11), Oklahoma 71.6 months (19), Georgia 64.05 months (12), Florida 54.4 months (115)
+Q06: By state, where did projects wait longest between their interconnection request and commercial operation?
+   pick: interconnection_time_states | matched | ['interconnect', 'how long', ' which state', 'request']
+   card: interconnection_time_states | python_all_matched True | numbers reprinted 54 of 54 | rows 641
+   sentence: Of the 7 states with at least 10 projects that reached commercial operation in 2021 to 2025 in the regions read, they took longest from interconnection request to operation in California, a median 95.45 months (74 projects); then Kansas 84.2 months (11), Oklahoma 71.6 months (19), Georgia 64.05 months (12), Florida 54.4 months (115)
+# rankings: a count, the other end, a fuel, a year
+Q07: In which three states did projects take shortest from interconnection request to operation?
+   pick: interconnection_time_states | matched | ['interconnect', 'how long', ' which state', 'request']
+   card: interconnection_time_states | python_all_matched True | numbers reprinted 54 of 54 | rows 641
+   sentence: Of the 7 states with at least 10 projects that reached commercial operation in 2021 to 2025 in the regions read, they took shortest from interconnection request to operation in Texas, a median 46.9 months (311 projects); then Idaho 53.0 months (18), Florida 54.4 months (115)
+Q08: Which two states had the fastest projects from interconnection request to operation in 2025?
+   pick: interconnection_time_states | matched | ['interconnect', 'how long', ' which state', 'request']
+   card: interconnection_time_states | python_all_matched True | numbers reprinted 30 of 30 | rows 116
+   sentence: Of the 3 states with at least 10 projects that reached commercial operation in 2025 in the regions read, they took shortest from interconnection request to operation in Texas, a median 51.2 months (53 projects); then Florida 57.1 months (18)
+Q09: In which states did wind projects take longest from interconnection request to operation?
+   pick: interconnection_time_states | matched | ['interconnect', 'how long', ' which state', 'request']
+   card: interconnection_time_states | python_all_matched True | numbers reprinted 31 of 31 | rows 105
+   sentence: Of the 3 states with at least 10 wind projects that reached commercial operation in 2021 to 2025 in the regions read, they took longest from interconnection request to operation in Kansas, a median 84.2 months (10 projects); then Oklahoma 71.6 months (15), Texas 53.15 months (58); five were asked and 3 reach the floor of 10 projects
+Q10: In which states did battery projects take longest from interconnection request to operation?
+   pick: interconnection_time_states | matched | ['interconnect', 'how long', ' which state', 'request']
+   card: interconnection_time_states | python_all_matched True | numbers reprinted 28 of 28 | rows 74
+   sentence: Of the 2 states with at least 10 battery projects that reached commercial operation in 2021 to 2025 in the regions read, they took longest from interconnection request to operation in California, a median 84.55 months (22 projects); then Texas 47.35 months (30); five were asked and 2 reach the floor of 10 projects
+Q11: In which states did gas projects take longest from interconnection request to operation?
+   pick: interconnection_time_states | matched | ['interconnect', 'how long', ' which state', 'request']
+   REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: of the 11 states with a gas project that reached operation in 2021 to 2025 in the regions read (58 projects), 1 has at least 10, the fewest this answer gives a median for: Texas (25), and a ranking needs two; with no fuel named, 7 states do.
+Q12: Which twenty states had the longest interconnection waits from request to operation?
+   pick: interconnection_time_states | matched | ['interconnect', 'how long', ' which state', 'request']
+   REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question asks for twenty states; this answer ranks two to ten.
+# a state named, and two or three
+Q13: How long did projects in Florida take from interconnection request to commercial operation?
+   pick: interconnection_time_states | matched | ['interconnect', 'how long', ' which state', 'request']
+   card: interconnection_time_states | python_all_matched True | numbers reprinted 60 of 60 | rows 641
+   sentence: The 115 projects in Florida that reached commercial operation in 2021 to 2025 in the regions read took a median 54.4 months (4.5 years) from interconnection request to operation, the 5th longest of the 7 states with at least 10 such projects
+Q14: How long did projects in the state of Texas take from interconnection request to operation?
+   pick: interconnection_time_states | matched | ['interconnect', 'how long', ' which state', 'request']
+   card: interconnection_time_states | python_all_matched True | numbers reprinted 60 of 60 | rows 641
+   sentence: The 311 projects in Texas that reached commercial operation in 2021 to 2025 in the regions read took a median 46.9 months (3.9 years) from interconnection request to operation, the shortest of the 7 states with at least 10 such projects
+Q15: How long did projects in Georgia take from interconnection request to operation, against Florida and Oklahoma?
+   pick: interconnection_time_states | matched | ['interconnect', 'how long', ' which state', 'request']
+   card: interconnection_time_states | python_all_matched True | numbers reprinted 75 of 75 | rows 641
+   sentence: Projects that reached commercial operation in 2021 to 2025 in the regions read took a median 64.05 months in Georgia (12 projects), 54.4 months in Florida (115 projects) and 71.6 months in Oklahoma (19 projects) from interconnection request to operation, the 4th, 5th and 3rd longest of the 7 states with at least 10 such projects
+Q16: How long did solar projects in Florida take from interconnection request to operation compared with Texas, by state?
+   pick: interconnection_time_states | matched | ['interconnect', 'how long', ' which state', 'request']
+   card: interconnection_time_states | python_all_matched True | numbers reprinted 52 of 52 | rows 238
+   sentence: Solar projects that reached commercial operation in 2021 to 2025 in the regions read took a median 55.2 months in Florida (103 projects) and 54.7 months in Texas (88 projects) from interconnection request to operation, the 2nd and 3rd longest of the 3 states with at least 10 such projects
+Q17: How long did projects in Arizona take from interconnection request to commercial operation?
+   pick: interconnection_time_states | matched | ['interconnect', 'how long', ' which state', 'request']
+   REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: this answer gives a state's median only with at least 10 projects that reached operation in 2021 to 2025 in the regions it reads (CAISO, ERCOT, the Southwest Power Pool and Berkeley Lab's non-ISO West and Southeast); under that: Arizona 7.
+Q18: How long did projects in Virginia take from interconnection request to commercial operation?
+   pick: interconnection_time_states | matched | ['interconnect', 'how long', ' which state', 'request']
+   REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: Berkeley Lab's file holds no completed project in Virginia in the regions this answer reads (CAISO, ERCOT, the Southwest Power Pool and Berkeley Lab's non-ISO West and Southeast); a state's projects in PJM, MISO, NYISO or ISO-NE are not read.
+Q19: How long did projects in Idaho take from interconnection request to operation in 2012?
+   pick: interconnection_time_states | matched | ['interconnect', 'how long', ' which state', 'request']
+   card: interconnection_time_states | python_all_matched True | numbers reprinted 38 of 38 | rows 69
+   sentence: The 16 projects in Idaho that reached commercial operation in 2012 in the regions read took a median 23.4 months (1.9 years) from interconnection request to operation, the shortest of the 2 states with at least 10 such projects
+Q20: How long did projects in Kansas take from interconnection request to operation in 1990?
+   pick: interconnection_time_states | matched | ['interconnect', 'how long', ' which state', 'request']
+   REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the file holds years of operation from 1999 to 2025, not 1990.
+# counties
+Q21: In which Texas counties did projects wait longest between interconnection request and operation?
+   pick: interconnection_time_states | matched | ['interconnect', 'how long', ' which state', 'request']
+   card: interconnection_time_states | python_all_matched True | numbers reprinted 78 of 78 | rows 311
+   sentence: Of the 17 counties of Texas with at least 5 projects that reached commercial operation in 2021 to 2025 in the regions read, they took longest from interconnection request to operation in Hill County, a median 56.5 months (9 projects); then Bell 51.05 months (6), Concho 50.8 months (5), Cameron 50.6 months (5), Wharton 50.2 months (9)
+Q22: In which California counties did projects take longest from interconnection request to operation?
+   pick: interconnection_time_states | matched | ['interconnect', 'how long', ' which state', 'request']
+   card: interconnection_time_states | python_all_matched True | numbers reprinted 31 of 31 | rows 74
+   sentence: Of the 5 counties of California with at least 5 projects that reached commercial operation in 2021 to 2025 in the regions read, they took longest from interconnection request to operation in Kern County, a median 107.95 months (22 projects); then Riverside 106.9 months (11), Kings 103.5 months (7), San Diego 74.6 months (8), San Bernardino 65.2 months (5)
+Q23: Which three counties of Texas had the shortest time from interconnection request to operation?
+   pick: interconnection_time_states | matched | ['interconnect', 'how long', ' which state', 'request']
+   card: interconnection_time_states | python_all_matched True | numbers reprinted 78 of 78 | rows 311
+   sentence: Of the 17 counties of Texas with at least 5 projects that reached commercial operation in 2021 to 2025 in the regions read, they took shortest from interconnection request to operation in Ector County, a median 25.9 months (5 projects); then Hidalgo 29.3 months (9), Harris 35.1 months (12)
+Q24: How long did projects in Kern County, California take from interconnection request to operation?
+   pick: interconnection_time_states | matched | ['interconnect', 'how long', ' which state', 'request']
+   card: interconnection_time_states | python_all_matched True | numbers reprinted 37 of 37 | rows 74
+   sentence: The 22 projects in Kern County, California, that reached commercial operation in 2021 to 2025 in the regions read took a median 107.95 months (9.0 years) from interconnection request to operation, the longest of the 5 counties of California with at least 5 such projects
+Q25: How long did projects in Hill County, Texas take from interconnection request to operation?
+   pick: interconnection_time_states | matched | ['interconnect', 'how long', ' which state', 'request']
+   card: interconnection_time_states | python_all_matched True | numbers reprinted 84 of 84 | rows 311
+   sentence: The 9 projects in Hill County, Texas, that reached commercial operation in 2021 to 2025 in the regions read took a median 56.5 months (4.7 years) from interconnection request to operation, the longest of the 17 counties of Texas with at least 5 such projects
+Q26: How long did projects in Travis County, Texas take from interconnection request to operation?
+   pick: interconnection_time_states | matched | ['interconnect', 'how long', ' which state', 'request']
+   REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: Travis County, Texas: 3 of the projects that reached operation in 2021 to 2025 in the regions read, under the 5 this answer asks before it gives a county's median.
+Q27: How long did projects in Contra Costa County, California take from interconnection request to operation?
+   pick: interconnection_time_states | matched | ['interconnect', 'how long', ' which state', 'request']
+   REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: Contra Costa County, California: 1 of the projects that reached operation in 2021 to 2025 in the regions read, under the 5 this answer asks before it gives a county's median.
+Q28: Which counties had the longest wait from interconnection request to operation?
+   pick: interconnection_time_states | matched | ['interconnect', 'how long', ' which state', 'request']
+   REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: this answer reads the counties of one state at a time, and the question names no state.
+Q29: In which counties of Texas and Oklahoma did projects take longest from interconnection request to operation?
+   pick: interconnection_time_states | matched | ['interconnect', 'how long', ' which state', 'request']
+   REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: this answer reads the counties of one state at a time, and the question names 2 states.
+# must stay where they were: a grid's names with no word of a state or county
+Q30: How long did projects take in Texas?
+   pick: None | none | []
+   REFUSED: The warehouse holds no table that answers this question as it is asked.
+Q31: How long did projects take from interconnection request to commercial operation in Texas?
+   pick: interconnection_time | matched | ['interconnect', 'how long']
+   card: interconnection_time | python_all_matched True | numbers reprinted 4 of 5 | rows 322
+   sentence: The 322 projects that reached commercial operation in 2021 to 2025 in ERCOT took a median 45.5 months (3.8 years) from interconnection request to operation; half took between 29.9 and 56.4 months
+Q32: How long did projects take from interconnection request to commercial operation in ERCOT?
+   pick: interconnection_time | matched | ['interconnect', 'how long']
+   card: interconnection_time | python_all_matched True | numbers reprinted 4 of 5 | rows 322
+   sentence: The 322 projects that reached commercial operation in 2021 to 2025 in ERCOT took a median 45.5 months (3.8 years) from interconnection request to operation; half took between 29.9 and 56.4 months
+Q33: How long did solar projects take from interconnection request to operation in ERCOT against CAISO?
+   pick: interconnection_time_grids | matched | ['interconnect', 'how long', ' against ']
+   card: interconnection_time_grids | python_all_matched True | numbers reprinted 9 of 11 | rows 98
+   sentence: Solar projects that reached commercial operation in 2021 to 2025 took a median 54.7 months in ERCOT (88 projects) and 95.5 months in CAISO (10 projects) from interconnection request to operation
+Q34: How long did solar projects take from interconnection request to operation in Texas against California?
+   pick: interconnection_time_grids | matched | ['interconnect', 'how long', ' against ']
+   card: interconnection_time_grids | python_all_matched True | numbers reprinted 9 of 11 | rows 98
+   sentence: Solar projects that reached commercial operation in 2021 to 2025 took a median 54.7 months in ERCOT (88 projects) and 95.5 months in CAISO (10 projects) from interconnection request to operation
+Q35: How long did projects in the United States take from interconnection request to commercial operation?
+   pick: interconnection_time | matched | ['interconnect', 'how long']
+   REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question names no grid this answer reads (CAISO, ERCOT, the Southwest Power Pool, the West or the Southeast), or more than one.
+# must be refused or left to another: a held grid, PJM, another measure, a period, a region, now
+Q36: In which states did projects take longest from interconnection request to operation, New York included?
+   pick: None | held | ['NYISO']
+   REFUSED: The warehouse cannot answer this honestly: it names NYISO, whose data the ERW holds only under a license it does not have (the publisher's terms ask for written permission, and none is recorded), so no figure of it is shown.
+Q37: How long did projects in Minnesota take from interconnection request to commercial operation?
+   pick: None | held | ['MISO']
+   REFUSED: The warehouse cannot answer this honestly: it names MISO, whose data the ERW holds only under a license it does not have (the publisher's terms ask for written permission, and none is recorded), so no figure of it is shown.
+Q38: How long did projects in PJM states take from interconnection request to operation?
+   pick: None | none | ["PJM's prices and queues are not in the tables the ERW answers from"]
+   REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: PJM's prices and queues are not in the tables the ERW answers from.
+Q39: In which states did the most MW withdraw from the interconnection queue?
+   pick: queue_mw | matched | ['queue', 'interconnection', 'mw']
+   REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question names no grid this answer reads (ERCOT, CAISO, the Southwest Power Pool, the West or the Southeast), or more than one.
+Q40: How many projects in Arizona reached operation after an interconnection request?
+   pick: None | none | []
+   REFUSED: The warehouse holds no table that answers this question as it is asked.
+Q41: In which states did interconnection cost the most per MW and take longest?
+   pick: None | none | []
+   REFUSED: The warehouse holds no table that answers this question as it is asked.
+Q42: In which states did projects take longest from interconnection request to operation in March 2024?
+   pick: None | period | ['In which states, or in which counties of one state, did projects take longest or shortest from interconnection request to commercial operation, or how long di
+   REFUSED: The warehouse cannot answer this as it is asked: it names March, and the nearest answer it holds covers its own span ("In which states, or in which counties of one state, did projects take longest or shortest from interconnection request to commercial operation, or how long did they take in one state or county named (their projects in CAISO, ERCOT, the Southwest Power Pool and the non-ISO West and Southeast; a fuel and a year of operation if named, else the five latest years)?").
+Q43: In which states did projects take longest from interconnection request to operation since 2015?
+   pick: None | period | ['In which states, or in which counties of one state, did projects take longest or shortest from interconnection request to commercial operation, or how long di
+   REFUSED: The warehouse cannot answer this as it is asked: it names since 2015, and the nearest answer it holds covers its own span ("In which states, or in which counties of one state, did projects take longest or shortest from interconnection request to commercial operation, or how long did they take in one state or county named (their projects in CAISO, ERCOT, the Southwest Power Pool and the non-ISO West and Southeast; a fuel and a year of operation if named, else the five latest years)?").
+Q44: In which states of the Southeast did projects take longest from interconnection request to operation?
+   pick: interconnection_time_states | matched | ['interconnect', 'how long', ' which state', 'request']
+   REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question names a region (southeast); this answer groups the projects by state or by county over all the regions it reads together, and the one-grid answer reads Berkeley Lab's non-ISO West or Southeast as a whole.
+Q45: In which states do projects wait longest today from interconnection request to operation?
+   pick: interconnection_time_states | matched | ['interconnect', 'how long', ' which state', 'request']
+   REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question asks about today; the table holds the projects that finished, to the end of 2025, and how long a request made today waits is not held (ask how long the projects that reached operation took).
+Q46: In which states did projects take longest from interconnection request to operation in 2020 and 2024?
+   pick: interconnection_time_states | matched | ['interconnect', 'how long', ' which state', 'request']
+   REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question names more than one year; this answer reads one year of operation, or the five latest.
+Q47: What was the longest any project in Florida took from interconnection request to operation?
+   pick: interconnection_time_states | matched | ['interconnect', 'how long', ' which state', 'request']
+   REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question names one place and asks its longest or shortest; this answer gives a place's median and its rank, or ranks the places, not the longest or shortest a single project took.
+Q48: Which state has the most solar capacity in its interconnection queue?
+   pick: queue_mw | matched | ['queue', 'interconnection', 'mw']
+   REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question names no grid this answer reads (ERCOT, CAISO, the Southwest Power Pool, the West or the Southeast), or more than one.
+Q49: In which states did hydro projects take longest from interconnection request to operation?
+   pick: interconnection_time_states | matched | ['interconnect', 'how long', ' which state', 'request']
+   REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question names hydro; this answer reads solar, wind, gas and battery projects, or all.
+Q50: How long did projects in AZ take from interconnection request to commercial operation?
+   pick: interconnection_time_states | matched | ['interconnect', 'how long', ' which state', 'request']
+   REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: this answer gives a state's median only with at least 10 projects that reached operation in 2021 to 2025 in the regions it reads (CAISO, ERCOT, the Southwest Power Pool and Berkeley Lab's non-ISO West and Southeast); under that: Arizona 7.

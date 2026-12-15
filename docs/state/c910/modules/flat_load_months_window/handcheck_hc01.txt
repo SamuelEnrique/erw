@@ -1,0 +1,14 @@
+card: For a 200 MW data center running around the clock, which was cheaper for day-ahead energy in 2025, ERCOT or CAISO, and which carried less CO2?
+grids kept by the card: ['CAISO', 'ERCOT'] | window 2025-01-01T00:00:00Z to 2026-01-01T00:00:00Z | MW 200.0 | dollars True | tons True
+hours: by hand 8518 | card 8518 | MATCH
+caiso_usd: by hand 59,767,691.0610 | card 59,767,691.0400 | MATCH
+caiso_usd_mwh: by hand 35.0832 | card 35.0832 | MATCH
+caiso_t: by hand 322,910.8480 | card 322,910.8480 | MATCH
+caiso_kg_mwh: by hand 189.5462 | card 189.5462 | MATCH
+ercot_usd: by hand 56,817,372.0000 | card 56,817,372.0000 | MATCH
+ercot_usd_mwh: by hand 33.3514 | card 33.3514 | MATCH
+ercot_t: by hand 537,007.8761 | card 537,007.8760 | MATCH
+ercot_kg_mwh: by hand 315.2195 | card 315.2195 | MATCH
+usd_apart: by hand 2,950,319.0610 | card 2,950,319.0400 | MATCH
+t_apart: by hand 214,097.0282 | card 214,097.0280 | MATCH
+11 figures; ALL MATCH

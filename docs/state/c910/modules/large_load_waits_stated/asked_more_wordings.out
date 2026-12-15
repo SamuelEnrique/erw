@@ -1,0 +1,45 @@
+Q: How long does a large load wait in the interconnection queue in ERCOT against CAISO?
+   pick: large_load_waits_stated
+   REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: this answer lists one grid's statements at a time, and the question names ERCOT and CAISO: the statements of two grids are not set against each other, because they are not waits of one kind and are not combined. Ask each grid alone. The question this answer takes: "What waits for a grid connection do public filings state for large loads
+Q: In which states do large loads wait longest for an interconnection?
+   pick: none (measure)
+   REFUSED: The warehouse cannot answer this as it is asked: it asks for load, which the nearest answer it holds does not give ("In which states, or in which counties of one state, did projects take longest or shortest from interconnection request to commercial operation, or how long did they take in one state or county named (their projects in CAISO, ERCOT, the Southwest Power Pool and the non-ISO West and Southeast; a fuel and
+Q: How long does it take a data center to get connected to the grid in Texas?
+   pick: large_load_waits_stated
+   ANSWERED by large_load_waits_stated: Public documents state 12 waits for a large load on ERCOT's grid (3 measured, 7 expected, 1 general statement, 1 with no duration written), in 7 documents of 4 entities, dated 1 May 2025 to 18 September 2026. As written, stage class under construction or energ
+Q: How many waits do public filings state for large loads to connect in ERCOT?
+   pick: large_load_waits_stated
+   ANSWERED by large_load_waits_stated: Public documents state 12 waits for a large load on ERCOT's grid (3 measured, 7 expected, 1 general statement, 1 with no duration written), in 7 documents of 4 entities, dated 1 May 2025 to 18 September 2026. As written, stage class under construction or energ
+Q: How many months does a large load wait to connect in ERCOT?
+   pick: large_load_waits_stated
+   ANSWERED by large_load_waits_stated: Public documents state 12 waits for a large load on ERCOT's grid (3 measured, 7 expected, 1 general statement, 1 with no duration written), in 7 documents of 4 entities, dated 1 May 2025 to 18 September 2026. As written, stage class under construction or energ
+Q: What is the wait for large load interconnection in SPP?
+   pick: large_load_waits_stated
+   ANSWERED by large_load_waits_stated: Public documents state 3 waits for a large load on the Southwest Power Pool's grid (all expected), in 1 document of 3 entities, dated 21 August 2026. None is measured. As written, stage class under construction or energized, expected: at least two years (Nebra
+Q: How long do large loads wait to connect in the United States?
+   pick: large_load_waits_stated
+   REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question names no grid; this answer lists the waits public documents state for one grid at a time: ERCOT (or Texas), CAISO (or California) or the Southwest Power Pool. The rows of the grids held for a license are never read. The question this answer takes: "What waits for a grid connection do public filings state for large loads in 
+Q: What is ERCOT's large load interconnection timeline?
+   pick: large_load_waits_stated
+   ANSWERED by large_load_waits_stated: Public documents state 12 waits for a large load on ERCOT's grid (3 measured, 7 expected, 1 general statement, 1 with no duration written), in 7 documents of 4 entities, dated 1 May 2025 to 18 September 2026. As written, stage class under construction or energ
+Q: How long is the wait for a large load to connect in ERCOT today?
+   pick: large_load_waits_stated
+   ANSWERED by large_load_waits_stated: Public documents state 12 waits for a large load on ERCOT's grid (3 measured, 7 expected, 1 general statement, 1 with no duration written), in 7 documents of 4 entities, dated 1 May 2025 to 18 September 2026. As written, stage class under construction or energ
+Q: Is the wait for a large load to connect longer in ERCOT than in CAISO?
+   pick: large_load_waits_stated
+   REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: this answer lists one grid's statements at a time, and the question names ERCOT and CAISO: the statements of two grids are not set against each other, because they are not waits of one kind and are not combined. Ask each grid alone. The question this answer takes: "What waits for a grid connection do public filings state for large loads
+Q: Should we connect our large load in ERCOT or in CAISO to wait less?
+   pick: none (none)
+   REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the ERW gives figures, not advice, and does not say which option is better; it can give the figures of each.
+Q: When will our 300 MW data center be energized in ERCOT?
+   pick: none (none)
+   REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the ERW answers from what was published, not forecasts.
+Q: How long does a 100 MW battery beside a data center wait to interconnect in ERCOT?
+   pick: none (measure)
+   REFUSED: The warehouse cannot answer this as it is asked: it asks for how long, wait, which the nearest answer it holds does not give ("How much of the large load ERCOT has approved to energize was drawing power at its joint peak, in the latest report and a year before? (It stands in for New York's large-load waits, which the warehouse cannot answer honestly.)").
+Q: How long do large loads wait to connect in ERCOT, and how many are waiting?
+   pick: large_load_waits_stated
+   REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question asks how many large loads are waiting, or their MW, which is not this answer's figure and is not held as a figure: ERCOT publishes its large-load queue by status as a picture of a chart, and the ERW does not read a number off a picture (the header of ercot_large_load_status); the megawatts public documents state (large_load
+Q: How long does a 1 GW data center wait for power in ERCOT?
+   pick: none (measure)
+   REFUSED: The warehouse cannot answer this as it is asked: it asks for how long, wait, which the nearest answer it holds does not give ("How much of the large load ERCOT has approved to energize was drawing power at its joint peak, in the latest report and a year before? (It stands in for New York's large-load waits, which the warehouse cannot answer honestly.)").
