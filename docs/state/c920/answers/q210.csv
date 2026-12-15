@@ -1,0 +1,77 @@
+# Chain 920, q210: Did Americans burn more jet fuel this year than in 2019, before the pandemic?
+# Built by docs/state/c920/answers/build_m.py, 2026-12-15T22:48:22Z
+# Careful: EIA product supplied of kerosene-type jet fuel, US, thousand barrels, January to July of each year 2017 to 2026. Product supplied is fuel taken for use in the US, including fuel loaded on flights that leave the country; military and cargo flights burn it too.
+# eia_product_supplied_monthly: Retrieved: 20261021T230416Z (UTC) by warehouse/connectors/eia_product_supplied.py; 0 requests of 19
+# eia_product_supplied_monthly: Source: eia:petroleum/cons/psup U.S. Energy Information Administration, Petroleum Supply Monthly, product supplied (API v2, route petroleum/cons/psup), https://www.eia.gov/petroleum/supply/monthly/
+# eia_product_supplied_monthly: File holds 71938 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_product_supplied_monthly,eia_product_supplied:MKJUPUS1,product_supplied,2017-01-01T00:00:00Z,49239.0,j2017,2017-01
+eia_product_supplied_monthly,eia_product_supplied:MKJUPUS1,product_supplied,2017-02-01T00:00:00Z,42478.0,j2017,2017-02
+eia_product_supplied_monthly,eia_product_supplied:MKJUPUS1,product_supplied,2017-03-01T00:00:00Z,51952.0,j2017,2017-03
+eia_product_supplied_monthly,eia_product_supplied:MKJUPUS1,product_supplied,2017-04-01T00:00:00Z,49306.0,j2017,2017-04
+eia_product_supplied_monthly,eia_product_supplied:MKJUPUS1,product_supplied,2017-05-01T00:00:00Z,51736.0,j2017,2017-05
+eia_product_supplied_monthly,eia_product_supplied:MKJUPUS1,product_supplied,2017-06-01T00:00:00Z,52853.0,j2017,2017-06
+eia_product_supplied_monthly,eia_product_supplied:MKJUPUS1,product_supplied,2017-07-01T00:00:00Z,53743.0,j2017,2017-07
+eia_product_supplied_monthly,eia_product_supplied:MKJUPUS1,product_supplied,2018-01-01T00:00:00Z,48609.0,j2018,2018-01
+eia_product_supplied_monthly,eia_product_supplied:MKJUPUS1,product_supplied,2018-02-01T00:00:00Z,44512.0,j2018,2018-02
+eia_product_supplied_monthly,eia_product_supplied:MKJUPUS1,product_supplied,2018-03-01T00:00:00Z,52884.0,j2018,2018-03
+eia_product_supplied_monthly,eia_product_supplied:MKJUPUS1,product_supplied,2018-04-01T00:00:00Z,48889.0,j2018,2018-04
+eia_product_supplied_monthly,eia_product_supplied:MKJUPUS1,product_supplied,2018-05-01T00:00:00Z,52221.0,j2018,2018-05
+eia_product_supplied_monthly,eia_product_supplied:MKJUPUS1,product_supplied,2018-06-01T00:00:00Z,55708.0,j2018,2018-06
+eia_product_supplied_monthly,eia_product_supplied:MKJUPUS1,product_supplied,2018-07-01T00:00:00Z,54967.0,j2018,2018-07
+eia_product_supplied_monthly,eia_product_supplied:MKJUPUS1,product_supplied,2019-01-01T00:00:00Z,50252.0,j2019,2019-01
+eia_product_supplied_monthly,eia_product_supplied:MKJUPUS1,product_supplied,2019-02-01T00:00:00Z,44987.0,j2019,2019-02
+eia_product_supplied_monthly,eia_product_supplied:MKJUPUS1,product_supplied,2019-03-01T00:00:00Z,53051.0,j2019,2019-03
+eia_product_supplied_monthly,eia_product_supplied:MKJUPUS1,product_supplied,2019-04-01T00:00:00Z,52670.0,j2019,2019-04
+eia_product_supplied_monthly,eia_product_supplied:MKJUPUS1,product_supplied,2019-05-01T00:00:00Z,54965.0,j2019,2019-05
+eia_product_supplied_monthly,eia_product_supplied:MKJUPUS1,product_supplied,2019-06-01T00:00:00Z,54051.0,j2019,2019-06
+eia_product_supplied_monthly,eia_product_supplied:MKJUPUS1,product_supplied,2019-07-01T00:00:00Z,57256.0,j2019,2019-07
+eia_product_supplied_monthly,eia_product_supplied:MKJUPUS1,product_supplied,2020-01-01T00:00:00Z,51854.0,j2020,2020-01
+eia_product_supplied_monthly,eia_product_supplied:MKJUPUS1,product_supplied,2020-02-01T00:00:00Z,46951.0,j2020,2020-02
+eia_product_supplied_monthly,eia_product_supplied:MKJUPUS1,product_supplied,2020-03-01T00:00:00Z,43020.0,j2020,2020-03
+eia_product_supplied_monthly,eia_product_supplied:MKJUPUS1,product_supplied,2020-04-01T00:00:00Z,20340.0,j2020,2020-04
+eia_product_supplied_monthly,eia_product_supplied:MKJUPUS1,product_supplied,2020-05-01T00:00:00Z,18509.0,j2020,2020-05
+eia_product_supplied_monthly,eia_product_supplied:MKJUPUS1,product_supplied,2020-06-01T00:00:00Z,23523.0,j2020,2020-06
+eia_product_supplied_monthly,eia_product_supplied:MKJUPUS1,product_supplied,2020-07-01T00:00:00Z,29995.0,j2020,2020-07
+eia_product_supplied_monthly,eia_product_supplied:MKJUPUS1,product_supplied,2021-01-01T00:00:00Z,35063.0,j2021,2021-01
+eia_product_supplied_monthly,eia_product_supplied:MKJUPUS1,product_supplied,2021-02-01T00:00:00Z,30430.0,j2021,2021-02
+eia_product_supplied_monthly,eia_product_supplied:MKJUPUS1,product_supplied,2021-03-01T00:00:00Z,35652.0,j2021,2021-03
+eia_product_supplied_monthly,eia_product_supplied:MKJUPUS1,product_supplied,2021-04-01T00:00:00Z,38762.0,j2021,2021-04
+eia_product_supplied_monthly,eia_product_supplied:MKJUPUS1,product_supplied,2021-05-01T00:00:00Z,40043.0,j2021,2021-05
+eia_product_supplied_monthly,eia_product_supplied:MKJUPUS1,product_supplied,2021-06-01T00:00:00Z,42782.0,j2021,2021-06
+eia_product_supplied_monthly,eia_product_supplied:MKJUPUS1,product_supplied,2021-07-01T00:00:00Z,46543.0,j2021,2021-07
+eia_product_supplied_monthly,eia_product_supplied:MKJUPUS1,product_supplied,2022-01-01T00:00:00Z,43968.0,j2022,2022-01
+eia_product_supplied_monthly,eia_product_supplied:MKJUPUS1,product_supplied,2022-02-01T00:00:00Z,39706.0,j2022,2022-02
+eia_product_supplied_monthly,eia_product_supplied:MKJUPUS1,product_supplied,2022-03-01T00:00:00Z,47122.0,j2022,2022-03
+eia_product_supplied_monthly,eia_product_supplied:MKJUPUS1,product_supplied,2022-04-01T00:00:00Z,46411.0,j2022,2022-04
+eia_product_supplied_monthly,eia_product_supplied:MKJUPUS1,product_supplied,2022-05-01T00:00:00Z,49327.0,j2022,2022-05
+eia_product_supplied_monthly,eia_product_supplied:MKJUPUS1,product_supplied,2022-06-01T00:00:00Z,50572.0,j2022,2022-06
+eia_product_supplied_monthly,eia_product_supplied:MKJUPUS1,product_supplied,2022-07-01T00:00:00Z,49679.0,j2022,2022-07
+eia_product_supplied_monthly,eia_product_supplied:MKJUPUS1,product_supplied,2023-01-01T00:00:00Z,47357.0,j2023,2023-01
+eia_product_supplied_monthly,eia_product_supplied:MKJUPUS1,product_supplied,2023-02-01T00:00:00Z,42442.0,j2023,2023-02
+eia_product_supplied_monthly,eia_product_supplied:MKJUPUS1,product_supplied,2023-03-01T00:00:00Z,50003.0,j2023,2023-03
+eia_product_supplied_monthly,eia_product_supplied:MKJUPUS1,product_supplied,2023-04-01T00:00:00Z,48173.0,j2023,2023-04
+eia_product_supplied_monthly,eia_product_supplied:MKJUPUS1,product_supplied,2023-05-01T00:00:00Z,51760.0,j2023,2023-05
+eia_product_supplied_monthly,eia_product_supplied:MKJUPUS1,product_supplied,2023-06-01T00:00:00Z,52663.0,j2023,2023-06
+eia_product_supplied_monthly,eia_product_supplied:MKJUPUS1,product_supplied,2023-07-01T00:00:00Z,54343.0,j2023,2023-07
+eia_product_supplied_monthly,eia_product_supplied:MKJUPUS1,product_supplied,2024-01-01T00:00:00Z,47496.0,j2024,2024-01
+eia_product_supplied_monthly,eia_product_supplied:MKJUPUS1,product_supplied,2024-02-01T00:00:00Z,45006.0,j2024,2024-02
+eia_product_supplied_monthly,eia_product_supplied:MKJUPUS1,product_supplied,2024-03-01T00:00:00Z,51181.0,j2024,2024-03
+eia_product_supplied_monthly,eia_product_supplied:MKJUPUS1,product_supplied,2024-04-01T00:00:00Z,50343.0,j2024,2024-04
+eia_product_supplied_monthly,eia_product_supplied:MKJUPUS1,product_supplied,2024-05-01T00:00:00Z,53990.0,j2024,2024-05
+eia_product_supplied_monthly,eia_product_supplied:MKJUPUS1,product_supplied,2024-06-01T00:00:00Z,53175.0,j2024,2024-06
+eia_product_supplied_monthly,eia_product_supplied:MKJUPUS1,product_supplied,2024-07-01T00:00:00Z,55873.0,j2024,2024-07
+eia_product_supplied_monthly,eia_product_supplied:MKJUPUS1,product_supplied,2025-01-01T00:00:00Z,50919.0,j2025,2025-01
+eia_product_supplied_monthly,eia_product_supplied:MKJUPUS1,product_supplied,2025-02-01T00:00:00Z,43458.0,j2025,2025-02
+eia_product_supplied_monthly,eia_product_supplied:MKJUPUS1,product_supplied,2025-03-01T00:00:00Z,51297.0,j2025,2025-03
+eia_product_supplied_monthly,eia_product_supplied:MKJUPUS1,product_supplied,2025-04-01T00:00:00Z,53652.0,j2025,2025-04
+eia_product_supplied_monthly,eia_product_supplied:MKJUPUS1,product_supplied,2025-05-01T00:00:00Z,55180.0,j2025,2025-05
+eia_product_supplied_monthly,eia_product_supplied:MKJUPUS1,product_supplied,2025-06-01T00:00:00Z,55389.0,j2025,2025-06
+eia_product_supplied_monthly,eia_product_supplied:MKJUPUS1,product_supplied,2025-07-01T00:00:00Z,57871.0,j2025,2025-07
+eia_product_supplied_monthly,eia_product_supplied:MKJUPUS1,product_supplied,2026-01-01T00:00:00Z,51017.0,j2026,2026-01
+eia_product_supplied_monthly,eia_product_supplied:MKJUPUS1,product_supplied,2026-02-01T00:00:00Z,45475.0,j2026,2026-02
+eia_product_supplied_monthly,eia_product_supplied:MKJUPUS1,product_supplied,2026-03-01T00:00:00Z,52136.0,j2026,2026-03
+eia_product_supplied_monthly,eia_product_supplied:MKJUPUS1,product_supplied,2026-04-01T00:00:00Z,54409.0,j2026,2026-04
+eia_product_supplied_monthly,eia_product_supplied:MKJUPUS1,product_supplied,2026-05-01T00:00:00Z,52884.0,j2026,2026-05
+eia_product_supplied_monthly,eia_product_supplied:MKJUPUS1,product_supplied,2026-06-01T00:00:00Z,54509.0,j2026,2026-06
+eia_product_supplied_monthly,eia_product_supplied:MKJUPUS1,product_supplied,2026-07-01T00:00:00Z,58593.0,j2026,2026-07

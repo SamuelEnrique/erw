@@ -1,0 +1,77 @@
+# Chain 920, q202: In Texas, was wholesale power on Thanksgiving Day 2026 cheaper than on the Thursdays around it?
+# Built by docs/state/c920/answers/build_m.py, 2026-12-15T22:48:22Z
+# Careful: ERCOT's bus average hub (HB_BUSAVG), the day's mean real-time price (and, for 2026, day-ahead), USD per MWh, as the warehouse's daily ERCOT hub table gives it: Thanksgiving (the fourth Thursday of November) against the mean of the two Thursdays before and the two after, each year held (2015 to 2026). A wholesale price: a home on a plan that follows it pays it plus delivery and fees. One day's price moves with the weather and the wind, not only with the holiday.
+# ercot_hub_prices_daily: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261214T170853Z-github (2026-12-14T17:08:53Z); that run's own header of the table follows
+# ercot_hub_prices_daily: Retrieved: 20261214T160035Z (UTC) by warehouse/derived/ercot_hub_prices_daily.py
+# ercot_hub_prices_daily: Source: erw:ercot_hub_prices_daily ERW derived daily summary of ERCOT hub prices (docs/methods/ercot_hub_prices_daily.md), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/ercot_hub_prices_daily.md
+table,entity,variable,ts_utc,value,role,label
+ercot_hub_prices_daily,ercot:HB_BUSAVG,rt_mean,2015-11-26T00:00:00Z,15.9724,t2015,2015-11-26
+ercot_hub_prices_daily,ercot:HB_BUSAVG,rt_mean,2015-11-12T00:00:00Z,21.2082,a2015,2015-11-12
+ercot_hub_prices_daily,ercot:HB_BUSAVG,rt_mean,2015-11-19T00:00:00Z,21.255,a2015,2015-11-19
+ercot_hub_prices_daily,ercot:HB_BUSAVG,rt_mean,2015-12-03T00:00:00Z,17.6896,a2015,2015-12-03
+ercot_hub_prices_daily,ercot:HB_BUSAVG,rt_mean,2015-12-10T00:00:00Z,16.819,a2015,2015-12-10
+ercot_hub_prices_daily,ercot:HB_BUSAVG,rt_mean,2016-11-24T00:00:00Z,18.1522,t2016,2016-11-24
+ercot_hub_prices_daily,ercot:HB_BUSAVG,rt_mean,2016-11-10T00:00:00Z,17.4652,a2016,2016-11-10
+ercot_hub_prices_daily,ercot:HB_BUSAVG,rt_mean,2016-11-17T00:00:00Z,12.8328,a2016,2016-11-17
+ercot_hub_prices_daily,ercot:HB_BUSAVG,rt_mean,2016-12-01T00:00:00Z,20.5396,a2016,2016-12-01
+ercot_hub_prices_daily,ercot:HB_BUSAVG,rt_mean,2016-12-08T00:00:00Z,22.3179,a2016,2016-12-08
+ercot_hub_prices_daily,ercot:HB_BUSAVG,rt_mean,2017-11-23T00:00:00Z,19.0719,t2017,2017-11-23
+ercot_hub_prices_daily,ercot:HB_BUSAVG,rt_mean,2017-11-09T00:00:00Z,23.8857,a2017,2017-11-09
+ercot_hub_prices_daily,ercot:HB_BUSAVG,rt_mean,2017-11-16T00:00:00Z,19.8559,a2017,2017-11-16
+ercot_hub_prices_daily,ercot:HB_BUSAVG,rt_mean,2017-11-30T00:00:00Z,22.3274,a2017,2017-11-30
+ercot_hub_prices_daily,ercot:HB_BUSAVG,rt_mean,2017-12-07T00:00:00Z,63.7723,a2017,2017-12-07
+ercot_hub_prices_daily,ercot:HB_BUSAVG,rt_mean,2018-11-22T00:00:00Z,24.7427,t2018,2018-11-22
+ercot_hub_prices_daily,ercot:HB_BUSAVG,rt_mean,2018-11-08T00:00:00Z,29.5375,a2018,2018-11-08
+ercot_hub_prices_daily,ercot:HB_BUSAVG,rt_mean,2018-11-15T00:00:00Z,30.2847,a2018,2018-11-15
+ercot_hub_prices_daily,ercot:HB_BUSAVG,rt_mean,2018-11-29T00:00:00Z,53.1666,a2018,2018-11-29
+ercot_hub_prices_daily,ercot:HB_BUSAVG,rt_mean,2018-12-06T00:00:00Z,30.3655,a2018,2018-12-06
+ercot_hub_prices_daily,ercot:HB_BUSAVG,rt_mean,2019-11-28T00:00:00Z,38.737,t2019,2019-11-28
+ercot_hub_prices_daily,ercot:HB_BUSAVG,rt_mean,2019-11-14T00:00:00Z,21.775,a2019,2019-11-14
+ercot_hub_prices_daily,ercot:HB_BUSAVG,rt_mean,2019-11-21T00:00:00Z,19.3034,a2019,2019-11-21
+ercot_hub_prices_daily,ercot:HB_BUSAVG,rt_mean,2019-12-05T00:00:00Z,25.4155,a2019,2019-12-05
+ercot_hub_prices_daily,ercot:HB_BUSAVG,rt_mean,2019-12-12T00:00:00Z,18.5158,a2019,2019-12-12
+ercot_hub_prices_daily,ercot:HB_BUSAVG,rt_mean,2020-11-26T00:00:00Z,46.7682,t2020,2020-11-26
+ercot_hub_prices_daily,ercot:HB_BUSAVG,rt_mean,2020-11-12T00:00:00Z,22.6413,a2020,2020-11-12
+ercot_hub_prices_daily,ercot:HB_BUSAVG,rt_mean,2020-11-19T00:00:00Z,10.4421,a2020,2020-11-19
+ercot_hub_prices_daily,ercot:HB_BUSAVG,rt_mean,2020-12-03T00:00:00Z,20.9809,a2020,2020-12-03
+ercot_hub_prices_daily,ercot:HB_BUSAVG,rt_mean,2020-12-10T00:00:00Z,17.1448,a2020,2020-12-10
+ercot_hub_prices_daily,ercot:HB_BUSAVG,rt_mean,2021-11-25T00:00:00Z,24.4792,t2021,2021-11-25
+ercot_hub_prices_daily,ercot:HB_BUSAVG,rt_mean,2021-11-11T00:00:00Z,38.9114,a2021,2021-11-11
+ercot_hub_prices_daily,ercot:HB_BUSAVG,rt_mean,2021-11-18T00:00:00Z,29.0399,a2021,2021-11-18
+ercot_hub_prices_daily,ercot:HB_BUSAVG,rt_mean,2021-12-02T00:00:00Z,33.1048,a2021,2021-12-02
+ercot_hub_prices_daily,ercot:HB_BUSAVG,rt_mean,2021-12-09T00:00:00Z,42.9151,a2021,2021-12-09
+ercot_hub_prices_daily,ercot:HB_BUSAVG,rt_mean,2022-11-24T00:00:00Z,53.0922,t2022,2022-11-24
+ercot_hub_prices_daily,ercot:HB_BUSAVG,rt_mean,2022-11-10T00:00:00Z,39.0307,a2022,2022-11-10
+ercot_hub_prices_daily,ercot:HB_BUSAVG,rt_mean,2022-11-17T00:00:00Z,42.7447,a2022,2022-11-17
+ercot_hub_prices_daily,ercot:HB_BUSAVG,rt_mean,2022-12-01T00:00:00Z,57.5548,a2022,2022-12-01
+ercot_hub_prices_daily,ercot:HB_BUSAVG,rt_mean,2022-12-08T00:00:00Z,37.6145,a2022,2022-12-08
+ercot_hub_prices_daily,ercot:HB_BUSAVG,rt_mean,2023-11-23T00:00:00Z,18.9888,t2023,2023-11-23
+ercot_hub_prices_daily,ercot:HB_BUSAVG,rt_mean,2023-11-09T00:00:00Z,26.3441,a2023,2023-11-09
+ercot_hub_prices_daily,ercot:HB_BUSAVG,rt_mean,2023-11-16T00:00:00Z,20.4086,a2023,2023-11-16
+ercot_hub_prices_daily,ercot:HB_BUSAVG,rt_mean,2023-11-30T00:00:00Z,28.1011,a2023,2023-11-30
+ercot_hub_prices_daily,ercot:HB_BUSAVG,rt_mean,2023-12-07T00:00:00Z,13.63,a2023,2023-12-07
+ercot_hub_prices_daily,ercot:HB_BUSAVG,rt_mean,2024-11-28T00:00:00Z,28.8936,t2024,2024-11-28
+ercot_hub_prices_daily,ercot:HB_BUSAVG,rt_mean,2024-11-14T00:00:00Z,22.8433,a2024,2024-11-14
+ercot_hub_prices_daily,ercot:HB_BUSAVG,rt_mean,2024-11-21T00:00:00Z,34.9269,a2024,2024-11-21
+ercot_hub_prices_daily,ercot:HB_BUSAVG,rt_mean,2024-12-05T00:00:00Z,22.3855,a2024,2024-12-05
+ercot_hub_prices_daily,ercot:HB_BUSAVG,rt_mean,2024-12-12T00:00:00Z,16.477,a2024,2024-12-12
+ercot_hub_prices_daily,ercot:HB_BUSAVG,rt_mean,2025-11-27T00:00:00Z,30.2031,t2025,2025-11-27
+ercot_hub_prices_daily,ercot:HB_BUSAVG,rt_mean,2025-11-13T00:00:00Z,26.7335,a2025,2025-11-13
+ercot_hub_prices_daily,ercot:HB_BUSAVG,rt_mean,2025-11-20T00:00:00Z,35.3036,a2025,2025-11-20
+ercot_hub_prices_daily,ercot:HB_BUSAVG,rt_mean,2025-12-04T00:00:00Z,53.861,a2025,2025-12-04
+ercot_hub_prices_daily,ercot:HB_BUSAVG,rt_mean,2025-12-11T00:00:00Z,31.1389,a2025,2025-12-11
+ercot_hub_prices_daily,ercot:HB_BUSAVG,rt_mean,2026-11-26T00:00:00Z,26.4154,t2026,2026-11-26
+ercot_hub_prices_daily,ercot:HB_BUSAVG,rt_mean,2026-11-12T00:00:00Z,44.5408,a2026,2026-11-12
+ercot_hub_prices_daily,ercot:HB_BUSAVG,rt_mean,2026-11-19T00:00:00Z,24.6061,a2026,2026-11-19
+ercot_hub_prices_daily,ercot:HB_BUSAVG,rt_mean,2026-12-03T00:00:00Z,21.8523,a2026,2026-12-03
+ercot_hub_prices_daily,ercot:HB_BUSAVG,rt_mean,2026-12-10T00:00:00Z,20.2548,a2026,2026-12-10
+ercot_hub_prices_daily,ercot:HB_BUSAVG,rt_mean,2026-11-12T00:00:00Z,44.5408,th26,2026-11-12
+ercot_hub_prices_daily,ercot:HB_BUSAVG,da_mean,2026-11-12T00:00:00Z,41.9871,ada,2026-11-12
+ercot_hub_prices_daily,ercot:HB_BUSAVG,rt_mean,2026-11-19T00:00:00Z,24.6061,th26,2026-11-19
+ercot_hub_prices_daily,ercot:HB_BUSAVG,da_mean,2026-11-19T00:00:00Z,27.5304,ada,2026-11-19
+ercot_hub_prices_daily,ercot:HB_BUSAVG,rt_mean,2026-11-26T00:00:00Z,26.4154,th26,2026-11-26
+ercot_hub_prices_daily,ercot:HB_BUSAVG,da_mean,2026-11-26T00:00:00Z,33.3513,tda,2026-11-26
+ercot_hub_prices_daily,ercot:HB_BUSAVG,rt_mean,2026-12-03T00:00:00Z,21.8523,th26,2026-12-03
+ercot_hub_prices_daily,ercot:HB_BUSAVG,da_mean,2026-12-03T00:00:00Z,23.9888,ada,2026-12-03
+ercot_hub_prices_daily,ercot:HB_BUSAVG,rt_mean,2026-12-10T00:00:00Z,20.2548,th26,2026-12-10
+ercot_hub_prices_daily,ercot:HB_BUSAVG,da_mean,2026-12-10T00:00:00Z,21.9971,ada,2026-12-10
