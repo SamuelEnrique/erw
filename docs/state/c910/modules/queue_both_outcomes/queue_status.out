@@ -1,0 +1,17 @@
+caiso_interconnection_queue  | reports: 2026-12-07
+   active: 258 projects 73,699.7 MW | solar-named 139 projects 42,592.4 MW
+   completed: 254 projects 35,710.4 MW | solar-named 135 projects 16,025.3 MW
+   withdrawn: 1766 projects 382,786.7 MW | solar-named 867 projects 139,565.7 MW
+ercot_interconnection_queue  | reports: 2026-12-07
+   active: 1639 projects 430,232.6 MW | solar-named 555 projects 140,923.1 MW
+   completed: 108 projects 19,434.2 MW | solar-named 51 projects 11,965.4 MW
+lbnl_interconnection_queue SPP | reports: 2026 edition (through 2025)
+   active: 683 projects 151,152.0 MW | solar-named 269 projects 54,945.8 MW
+   operating: 299 projects 45,090.3 MW | solar-named 10 projects 654.0 MW
+   suspended: 9 projects 1,207.8 MW | solar-named 4 projects 638.0 MW
+   withdrawn: 1846 projects 382,862.9 MW | solar-named 533 projects 99,359.2 MW
+lbnl_interconnection_queue CAISO | reports: 2026 edition (through 2025)
+   active: 432 projects 190,717.1 MW | solar-named 221 projects 129,040.8 MW
+   operating: 235 projects 37,806.2 MW | solar-named 132 projects 20,893.1 MW
+   suspended: 1 projects 58.8 MW | solar-named 0 projects 0.0 MW
+   withdrawn: 2200 projects 626,874.4 MW | solar-named 1145 projects 300,977.5 MW

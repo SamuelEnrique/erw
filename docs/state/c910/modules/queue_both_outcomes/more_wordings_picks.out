@@ -1,0 +1,16 @@
+Q: How many solar projects in CAISO's queue were withdrawn, and how many built?
+   pick: queue_outcomes | ('matched', ['queue', 'interconnect', 'share', 'left'])
+    queue_outcomes | reproduced True
+    Of the 1,277 solar projects that had left CAISO's interconnection queue by the end of 2025, 10.3% had reached operation and 89.7% had withdrawn (Berkeley Lab's Queued Up file)
+Q: How many projects are completed and active in ERCOT's interconnection queue?
+   pick: queue_mw | ('matched', ['queue', 'interconnection', 'mw'])
+    queue_mw | reproduced True
+    108 projects, 19.4 GW in all, were listed as completed in ERCOT's interconnection queue, in ERCOT's queue report read on 2026-12-07
+Q: How many battery projects in ERCOT's interconnection queue were completed?
+   pick: queue_mw | ('matched', ['queue', 'interconnection', 'mw'])
+    queue_mw | reproduced True
+    16 battery projects, 2.6 GW in all, were listed as completed in ERCOT's interconnection queue, in ERCOT's queue report read on 2026-12-07
+Q: How many projects are waiting in SPP's interconnection queue?
+   pick: queue_mw | ('matched', ['queue', 'interconnection', 'mw'])
+    queue_mw | reproduced True
+    683 projects, 151.2 GW in all, were active in the Southwest Power Pool's interconnection queue by the end of 2025, as Berkeley Lab's data file gives it
