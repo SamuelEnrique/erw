@@ -211,6 +211,9 @@ worktree `erw-w2-c906`.
   that lands, every gate on main fails it.
 - 00:28 The method note's table of tests names the network-path test (`0e5bd3753` on C906-1, merged into C906-2
   as `11888dd7b`; its readers OK). Rows C906-1 and C906-2 name those heads and the suite's result.
+- 00:30 Part D (`75ef517b1`): the index README points to `run_commands.md` and the events blocks. The ready folders
+  were rebuilt on 15 December: only the build date in headers changed, and every check is the same (series lists 9
+  of 9, charts 20 of 20). Row C906-3's later commits still touch only `docs/state/c906` and `runs/c906`.
 
 ## To finish
 
