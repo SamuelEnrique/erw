@@ -197,7 +197,9 @@ class TheQuestion(General):
                         ("What was the day-ahead price at my node in the hours CAISO curtailed solar in 2025?", "a place inside California (node)"),
                         ("In the hours CAISO curtailed solar in the ZP26 zone in 2025, what was the day-ahead price?", "does not say where on the grid"),
                         ("What was the day-ahead price in the hours CAISO curtailed solar near Los Angeles in 2025?", "a place inside California"),
-                        ("In the hours CAISO curtailed solar or wind in 2025, what was the real-time price?", "reads no real-time price"),
+                        # session 23053: a real-time price is read since then (this line pinned "reads no real-time price"); a five-minute
+                        # price is what stays refused by name
+                        ("In the hours CAISO curtailed solar or wind in 2025, what was the five-minute price?", "gives no five-minute figure"),
                         ("In the hours CAISO curtailed solar in 2025, how often was the day-ahead price negative?", "prices below zero"),
                         ("What was the day-ahead price at 5 pm in the hours CAISO curtailed solar in 2025?", "names an hour of the day"),
                         ("In the hours CAISO curtailed solar for system oversupply in 2025, what was the day-ahead price?", "names a reason"),

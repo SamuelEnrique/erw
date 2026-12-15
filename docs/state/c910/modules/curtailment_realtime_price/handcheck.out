@@ -1,0 +1,13 @@
+hours of 2025 (Pacific standard time): 8760
+hours with a real-time price at NP15 (all four 15-minute values): 8760
+hours with some of the four values and not all: 0
+hours with a CO2 rate: 8614
+hours compared (a price and a rate): 8614
+solar curtailment hours of 2025, all: 4082 | MWh in them: 3482322.875
+solar curtailment hours compared: 4015
+solar curtailment hours not compared (no price or no rate): 67
+other hours compared: 4599
+mean real-time price, curtailment hours compared, USD per MWh: 29.3994
+mean real-time price, other hours compared, USD per MWh: 44.2311
+mean real-time price, every hour compared, USD per MWh: 37.3180
+apart, every hour with a price whatever the rate: curtailment hours 4082 mean 29.1541 | other hours 4678 mean 44.3395
