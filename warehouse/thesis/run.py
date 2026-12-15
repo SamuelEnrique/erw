@@ -1905,6 +1905,14 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         "When the niche's parts stand at different stages (one done many times before and not now, one at its first projects), "
         "the stage is that its parts stand at different stages, and the timing sentence says where each part stands. A sub-segment is "
         "defined by what it is, never by one plant's or one company's history. "
+        # chain 930 (C93, reader a of time to connect try 5 of chain 930: permits put out of scope while the charted wait,
+        # from request to operation, counts permitting and building)
+        "What is out of scope never takes out a step that a trend's measure counts (a wait from request to operation counts "
+        "the permits and the building). "
+        # chain 930 (C97, both readers of time to connect try 5 of chain 930: "Generation projects have reached operation
+        # through interconnection queues in every year from 2004 to 2025.", read as a filler sentence)
+        "The timing sentence never says that a thing happened in every year a series runs: it says what stands now and "
+        "what is new. "
         # chain 845 (both readers of nuclear try 5: "launched under Executive Order 14300", an order one page gives and a
         # programme another page gives, joined by the writer; the programme's own page names another order)
         "That policy sentence states what one page of the notes states: it does not join an order, a law or a rule to a "
@@ -2118,7 +2126,11 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         # one third each by the UK government, the Dutch government, and E.ON and RWE")
         "(Urenco) is Private, its owners and their shares in value; a company listed outside the United States is Public with its exchange in ticker "
         "(\"LSE: GTC\"). The round's name is the source's own (\"Series B\", \"growth equity\", \"financing\"): never a remark "
-        "of yours about it. value says what the company makes or does in the niche, never that a page names or lists it; "
+        "of yours about it. "
+        # chain 930 (C95, both readers of LNG try 5 of chain 930: Delfin's amount "not disclosed", while the cited release
+        # is titled "$5 Billion Final Investment Decision")
+        "An amount is \"not disclosed\" only when no cited page gives it, the page's title included. "
+        "value says what the company makes or does in the niche, never that a page names or lists it; "
         "a company of which the notes say nothing more than its name is left out. as_of is the date of the newest fact in the row. "
         "At most eighteen companies (when the notes name more, those the notes say most about, with every private "
         "venture-backed one that has a round) and at most twelve capital rows (the largest and the latest, private rounds "
@@ -2127,7 +2139,22 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         f"Risks: what could go wrong for the market as it stands on {day_words(today.isoformat())}, each cited: a risk that a "
         "later law, ruling or event in the notes has settled is not a risk (where the notes say a credit was kept to 2033, "
         "never ask whether it will be extended); not_known names the one thing still open today that a reader could look "
-        "up. Write a lender's or an agency's name in full the first time. " + NEUTRAL + HOUSE), notes, SCHEMA_M2, model=None)      # session 14500: the run's writer model
+        "up. "
+        # chain 930 (C92, both readers of time to connect try 5 of chain 930: "Automated review so far covers the intake of
+        # applications, not the studies", from one grid operator's tool, while the report's own company rows run studies)
+        "A risk never says a practice or a technology does not yet do what a company row of these notes says it does: it "
+        "names whose practice it holds for. "
+        # chain 930 (C94, reader a of time to connect try 5 of chain 930: a 452 GW queue set against one quarter's 4.0 GW of
+        # new plants, while the operator's own page puts 37.8% of the queue in another kind)
+        "A risk never sets a stock (a queue, a total in place) against one period's flow (a quarter's new plants) as if one "
+        "measured the other, and a total that its cited page splits by kind is given with the split when a kind is outside "
+        "the niche. "
+        # chain 930 (C96, both readers of LNG try 5 of chain 930: "whether any Chinese tariff on US LNG still applies" read
+        # from a fact sheet that suspends only the measures announced since 4 March 2025, while the tariff dates from
+        # 4 February 2025)
+        "A page that suspends, lifts or keeps measures by their dates (those announced since a day) covers only the measures "
+        "of those dates: one dated before that day is not said lifted, and not said open, from that page. "
+        "Write a lender's or an agency's name in full the first time. " + NEUTRAL + HOUSE), notes, SCHEMA_M2, model=None)      # session 14500: the run's writer model
     # chain 845: what the companies the structure call left without a status are, looked up once (status_pass)
     r.status_found = {}
     lacking = no_status_names(m2)

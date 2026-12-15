@@ -546,6 +546,15 @@ class CallBDeals(unittest.TestCase):
         self.assertIn('"A high or a low is named against the span it is drawn from (\\"the highest of any year from 2004 to 2025\\"), "', self.SRC)
         self.assertIn("of any year from {str(pts[0][0])[:4]} to {year}", self.SRC)
 
+    def test_time_to_connect_and_lng_try_5_risks_amounts_scope(self):
+        # C92 to C97: the readers of time to connect try 5 and LNG try 5 (6, 6, 6, 6)
+        self.assertIn('"A risk never says a practice or a technology does not yet do what a company row of these notes says it does: it "', self.SRC)
+        self.assertIn('"What is out of scope never takes out a step that a trend\'s measure counts (a wait from request to operation counts "', self.SRC)
+        self.assertIn('"A risk never sets a stock (a queue, a total in place) against one period\'s flow (a quarter\'s new plants) as if one "', self.SRC)
+        self.assertIn('"An amount is \\"not disclosed\\" only when no cited page gives it, the page\'s title included. "', self.SRC)
+        self.assertIn('"A page that suspends, lifts or keeps measures by their dates (those announced since a day) covers only the measures "', self.SRC)
+        self.assertIn('"The timing sentence never says that a thing happened in every year a series runs: it says what stands now and "', self.SRC)
+
     def test_a_fund_s_portfolio_company_is_private(self):
         # C71: BerQ RNG, a portfolio company of Lotus Infrastructure Partners, stood "Not stated" (RNG try 4)
         self.assertIn('"a company that investment funds own (a portfolio company of a private equity or infrastructure firm, a company "', self.SRC)
