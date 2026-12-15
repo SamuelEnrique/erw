@@ -370,6 +370,8 @@ def SIDE_NUMBER(question, meta, n):      # noqa: N802
 
 # chain 910 (session 23021, the fifth twenty's e07): a price cap is not a level this answer reads
 AVOID = tuple(globals().get("AVOID", ())) + ("price cap", "offer cap", " the cap", "ceiling", "scarcity", "ordc")
+# chain 910 (session 23061, the seventh thirty's id06): "which grid" sets grids against each other; this answer reads ERCOT's hubs alone
+AVOID = AVOID + ("which grid", "what grid", "which market", "what market")
 
 
 # chain 910 (session 23024): this answer reads one year at a time, so a question that sets one year against another ("in 2025, against

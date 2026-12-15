@@ -1,0 +1,5 @@
+Q: Which grid had the lowest average day-ahead price in 2025: ERCOT, CAISO or SPP?
+   q_flat_load_spread groups=2
+   q_hub_price_year groups=3
+   q_ercot_hub_price groups=3 AVOID ['lowest']
+   q_spp_hub_year groups=3
