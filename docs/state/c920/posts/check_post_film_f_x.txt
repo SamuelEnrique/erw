@@ -2,14 +2,14 @@ PASS peak_map_x.mp4  idle 1.0 s  final hold 1.5 s  empty 19%  front load 23%
      ####........
      ##########..
      ##########..
-     #######...##
+     ######....##
      #######..###
      ############
-     ###########.
-     ###########.
      ############
+     ###########.
+     ###########.
      ##.#########
-     ##.##...##..
+     ##.##...###.
      ###########.
 PASS peak_run_x.mp4  idle 1.0 s  final hold 1.5 s  empty 19%  front load 21%
      ####........
@@ -50,27 +50,27 @@ PASS gasprice_bars_x.mp4  idle 1.0 s  final hold 1.5 s  empty 20%  front load 2%
      .###########
      .###########
      ###########.
-PASS west_run_x.mp4  idle 1.0 s  final hold 1.5 s  empty 15%  front load 12%
+PASS west_run_x.mp4  idle 1.0 s  final hold 1.5 s  empty 12%  front load 13%
      ####........
      ###########.
      ###########.
      ###########.
      ########....
-     ##....######
-     ##..########
+     ####..######
+     ############
      ############
      ############
      .###########
      ############
      ############
-PASS west_bars_x.mp4  idle 1.0 s  final hold 1.5 s  empty 16%  front load 10%
+PASS west_bars_x.mp4  idle 1.0 s  final hold 1.5 s  empty 17%  front load 10%
      ####........
      ##########..
      ############
      ############
      .#####..####
      .###########
-     #####.######
+     .####.######
      ......######
      #####.######
      ############

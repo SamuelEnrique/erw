@@ -2,14 +2,14 @@
  "id": "peak_map",
  "kind": "tiles",
  "title": "In 35 of the 50 states the home electricity bill was highest in summer, in 14 in winter, and in Maine in March",
- "titleLines": 3,
+ "titleLines": 4,
  "source": "Source: EIA, monthly retail sales of electricity (Form EIA-861M), via ERW (eia_retail_electricity_prices, eia_retail_sales_monthly). Average home bill each month of 2025: price times use over household accounts. Summer June to September, winter December to February. Maine's bill was highest in March. Dollars of 2025.",
  "ticker": {
   "prefix": "",
   "decimals": 0,
   "suffix": "",
   "series": 0,
-  "words": "the average home's bill, dearest summer\nmonth against dearest winter month, 2025"
+  "words": "average home bill, summer peak against winter peak, 2025"
  },
  "cols": 11,
  "rowsN": 8,
@@ -438,7 +438,7 @@
    "safeTop": 0,
    "safeBottom": 190,
    "scale": 1.1,
-   "titleLines": 4
+   "titleLines": 5
   }
  },
  "facts": {

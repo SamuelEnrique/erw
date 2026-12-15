@@ -71,13 +71,13 @@ def bill_peak():
              for s in sorted([x for x in bill if x in GRID], key=lambda s: -sw[s])]
     put({"id": "peak_map", "kind": "tiles",
          "title": f"In {len(summer)} of the 50 states the home electricity bill was highest in summer, in {len(winter)} in winter, and in Maine in March",
-         "titleLines": 3, "source": src,
+         "titleLines": 4, "source": src,
          "ticker": {"prefix": "", "decimals": 0, "suffix": "", "series": 0,
-                    "words": "the average home's bill, dearest summer\nmonth against dearest winter month, 2025"},
+                    "words": "average home bill, summer peak against winter peak, 2025"},
          "cols": 11, "rowsN": 8, "tileMax": 40.0, "tiles": tiles, "missing": [],
          "summary": {"display": sgn(round(sw["US"]), 0), "name": "United States"},
          "legend": {"fall": "winter's bill was higher", "rise": "summer's was higher: darkest +40% and over"},
-         "shapes": {"ig": dict(REELS["ig"], titleLines=4)},
+         "shapes": {"ig": dict(REELS["ig"], titleLines=5)},
          "facts": {"question": "q70", "summer": summer, "winter": winter, "other": other, "us_pct": sw["US"]}})
     wa = bill["MT"]   # Montana: its January ($130) starts well clear of the US line ($168), so the two names never cross a line
     put({"id": "peak_run", "kind": "run",
@@ -85,7 +85,7 @@ def bill_peak():
          "titleLines": 4, "source": src, "x": [f"{MONTH[int(m[5:7]) - 1]} 2025" for m in months],
          "xTicks": [{"i": i, "label": MON[int(m[5:7]) - 1]} for i, m in enumerate(months) if i % 2 == 0],
          "runYMin": 0, "yMax": 218,
-         "yTicks": [{"v": 0, "label": "0"}, {"v": 50, "label": "$50"}, {"v": 100, "label": "$100"}, {"v": 200, "label": "$200 a month"}],
+         "yTicks": [{"v": 0, "label": "0"}, {"v": 100, "label": "$100"}, {"v": 200, "label": "$200 a month"}],
          "series": [{"name": "US average", "tone": "cardinal", "values": [round(v, 2) for v in us]},
                     {"name": "Montana", "tone": "mark", "values": [round(v, 2) for v in wa]}],
          "ticker": {"prefix": "$", "decimals": 0, "suffix": "", "series": 0, "words": "a home's electricity bill,\nUS average, in"},
@@ -157,8 +157,8 @@ def west_texas():
          "xTicks": [{"i": i, "label": MON[int(d[5:7]) - 1]} for i, d in enumerate(days) if d[8:10] == "01" and int(d[5:7]) % 2 == 1],
          "runYMin": 0, "yMax": 1150,
          "yTicks": [{"v": 0, "label": "0"}, {"v": 250, "label": "250"}, {"v": 500, "label": "500 hours"}, {"v": 750, "label": "750"}, {"v": 1000, "label": "1,000"}],
-         "series": [{"name": "West hub, 2026", "tone": "cardinal", "values": cum["west_2026"], "nameV": 330},
-                    {"name": "West hub, 2025", "tone": "mark", "values": cum["west_2025"], "nameV": 300}],
+         "series": [{"name": "West hub, 2026", "tone": "cardinal", "values": cum["west_2026"], "nameV": 930},
+                    {"name": "West hub, 2025", "tone": "mark", "values": cum["west_2025"], "nameV": 900}],
          "ticker": {"prefix": "", "decimals": 0, "suffix": "", "series": 0, "words": "hours the real-time price was below zero\nat ERCOT's West hub, by"},
          "shapes": {"ig": dict(REELS["ig"], titleLines=4)},
          "facts": {"question": "q64"}})
@@ -169,7 +169,7 @@ def west_texas():
     put({"id": "west_bars", "kind": "bars",
          "title": f"Below-zero hours rose {pct:.0f}% at ERCOT's West Texas hub this year and fell across the hub average",
          "titleLines": 3, "source": src, "rows": rows_, "yMax": 1090,
-         "yTicks": [{"v": 0, "label": "0"}, {"v": 250, "label": "250"}, {"v": 500, "label": "500"}],   # 1,000 would sit under the figure (first-5-seconds, film 23)
+         "yTicks": [{"v": 0, "label": "0"}],   # every bar carries its value; a tick under the figure (film 23) or one the bars pass (film 27) misleads
          "ticker": {"prefix": "", "decimals": 0, "suffix": "", "series": 0, "words": "hours the real-time price was below\nzero, 1 January to 13 December,"},
          "tickerIn": True, "shapes": {"ig": dict(REELS["ig"], titleLines=4, tickerIn=True), "x": {"scale": 1.08}},
          "facts": {"question": "q64"}})
