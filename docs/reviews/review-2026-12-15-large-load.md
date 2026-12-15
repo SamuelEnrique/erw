@@ -38,7 +38,7 @@ counted again by `runs/c925/review_counts.py` into `docs/state/c925/review_count
 
 - Still waiting for the fetch (C925-1). Meanwhile the reader was tried on every filing passage already in the
   repository: chain 900's printed reads (Oncor, AEP, Dominion, Southern, Entergy added) and the 10-Q passages the
-  November research pass quoted (14 utilities). Development set: 153 sentences of 20 parents give 216 rows of 16
+  November research pass quoted (14 utilities). Development set: 155 sentences of 20 parents give 219 rows of 16
   parents, all found again by code.
 - New on each row: `x_load_kind` (data centers, not data centers, or large load, by the figure's own words: Oncor
   states its queue as data centers and "other industrial sectors", two rows) and `x_whose` (another body's figure).
@@ -67,7 +67,7 @@ counted again by `runs/c925/review_counts.py` into `docs/state/c925/review_count
 - `docs/state/c925/utility_list.csv`: **52 parents** that file with the SEC, largest retail sales first (EIA-861,
   data year 2025, as held).
 - They own 119 of EIA-861's 144 investor-owned operating companies. The other 25 have no SEC-filing parent known to
-  the ERW (Duquesne Light, Green Mountain Power, Versant Power and 22 small ones).
+  the ERW (Duquesne Light, Green Mountain Power, Versant Power and smaller ones).
 - Top ten: Duke, Exelon, Southern, AEP, FirstEnergy, NextEra, Entergy, Berkshire Hathaway Energy, Dominion, Xcel.
 - 33 parents were read in part by chain 900 (marked in the list); most only their newest release.
 - Each parent's SEC number checked by code against the SEC's own name: one written from memory (Central Hudson's)
@@ -85,7 +85,7 @@ counted again by `runs/c925/review_counts.py` into `docs/state/c925/review_count
 ## Part C so far: the table from chain 900's three readers
 
 - `runs/c925/table_c900only/`: **179 rows** from Exelon's slides, FirstEnergy's decks and NorthWestern's releases.
-- By stage: 67 asked, 14 in study, 84 under agreement, 14 not stated.
+- By stage: 71 asked, 12 in study, 84 under agreement, 12 not stated.
 - 179 of 179 found again by code in their own words.
 - Left out: FirstEnergy's 72 "total" cells (its own sum of two stages) and 6 figures in percent or dollars.
 - The rest of the table waits for C925-1.
@@ -97,7 +97,7 @@ counted again by `runs/c925/review_counts.py` into `docs/state/c925/review_count
 - Stage classes: asked, in study, under agreement, in service, or not stated.
 - Not taken: generation, transmission, a peak, a threshold ("or greater"), a change ("an increase of").
 - Never summed across utilities, stages or quarters.
-- Developed on 102 real filing sentences of 10 parents that chain 900 had printed; its NorthWestern rows match chain
+- Developed on the real filing sentences already in the repository (see 11:16 UTC); its NorthWestern rows match chain
   900's hand-read table.
 
 ## Decisions made without you
