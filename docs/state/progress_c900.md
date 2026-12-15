@@ -155,15 +155,16 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 - 08:00 **Landing I landed:** merge `a525e5422` (run 49487435751, checks passed 07:56), Vercel success 07:59; after snapshot c900-after-land13, compare with c900-before-land13: 29 pages, 0 differences (expected). Rows C910-42 and C910-43 marked landed on landing J (erw-land3, `task/c900-land-14`, saved `wip/c900-land14`), which holds window 910's notes to `aed24a487` and no new row yet.
 - 08:02 Waiting: the data machine's forecast step (since 06:52; its log `runs/daily_dm_predict.out` stays empty until it ends) and window 910's next landing row (its sessions 23082 to 23087 are pushed to `wip/c910-research`, not yet on its landing branch). Landing J holds window 910's notes to `696cbf9b6` (`2149d1247`). The review page's "Where each part stands" written for 15 December.
 - 08:19 Window 910's notes to `bb0166008` copied to landing J (`cffa37a1b`): nine of its tenth thirty mended on `wip/c910-research` (07:24 to 08:15), none on its landing branch yet, so no row to land. The data machine's forecast step still runs.
+- 08:33 **Landing J pushed (documents only, my decision):** `task/c900-land-14` at `34ffbcb07`: window 910's notes to `d81ba5ea0` (the eleventh thirty's first asking scored; its mends not yet on its landing branch), the marks of C910-42 and C910-43, these notes to 08:19. Pushed now so that a later row does not fall between the data machine's commit and its push (after about 10:00). 22 files, 735 added lines, no em dash, no code; held_public on docs/state/c910 and runs/c900/sec_pipe: nothing new; scv_freeze 0; freeze status 0; 50 rows, each once. Before snapshot c900-before-land14 (29 pages, 0 failed).
 
-## To finish (15 December, 08:00 UTC, if this window stops)
+## To finish (15 December, 08:33 UTC, if this window stops)
 
 Done: landings A (`b35346485`), B (`d4daecf48`), C (`0c0a2aa62`), D (`d4a2956fb`), E (`51ca0892b`), F (`64d821eff`), G (`09b953623`), H (`14b58e9c8`) and I (`a525e5422`),
 each 0 differences on the 29 live pages; AVERT's two tables archived. Left, in this order:
 
-1. **Landing J**, `task/c900-land-14` in `erw-land3` (saved `wip/c900-land14`), cut from I's head: the marks of C910-42 and C910-43,
-   window 910's notes to `aed24a487`. Push it when window 910 writes its next row (C910-44), or with these notes alone: merge
-   origin/main and `wip/c900-notes2`, the checks as before, before snapshot `c900-before-land14`, push, watch, after, compare.
+1. **Landing J**, `task/c900-land-14` at `34ffbcb07` (in `erw-land3`, saved `wip/c900-land14`), pushed 08:33, documents only.
+   Watch with `bash runs/c900/watch_land.sh 34ffbcb07a94a986442038ef9df171bddee59bc3 task/c900-land-14`; after snapshot
+   `c900-after-land14`, compare. Window 910's next row goes on a landing K cut from J's head.
 2. **The data machine's daily run**, started by hand at 03:28 (`Start-ScheduledTask -TaskName 'ERW data machine daily'`; log
    `runs/data_machine_daily.out`, step rows in Supabase `erw_health`, workflow `local:SU-4QC3QR3`). At 06:10 it was at EIA-930's region
    rebuild; its forecast step began at 06:52:40 (about 3 hours on 13 December). It works in the main checkout: do not pull or change that checkout
