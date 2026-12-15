@@ -362,8 +362,12 @@ TITLE_WORDS = {
 }
 # chain 905 (LNG run a50a44: "one US LNG terminal (series code YCAM-Z00)"): EIA's points of exit for LNG, named as EIA's
 # own series names them (the table's header, eia:natural-gas/move/poe2)
-_LNG_EXIT = {"YSPL": "Sabine Pass, LA (Cheniere's terminal)", "YCRP": "Corpus Christi, TX", "YCAM": "Cameron, LA", "YFPT": "Freeport, TX",
-             "YCCPL": "Cameron (Calcasieu Pass), LA", "YPLAQ": "Plaquemines, LA", "YCPT": "Cove Point, MD",
+# chain 930 (both readers of LNG try 1 of chain 930: the owners of the terminals not named): the owner where a page of
+# the niche's store names it (DOE Order 5418 of May 2026: the Plaquemines LNG Terminal, "constructed and operated by its
+# affiliate Venture Global Plaquemines LNG, LLC"; Cheniere's release of its SPL Expansion decision: "Cheniere is
+# developing an expansion at Corpus Christi")
+_LNG_EXIT = {"YSPL": "Sabine Pass, LA (Cheniere's terminal)", "YCRP": "Corpus Christi, TX (Cheniere's terminal)", "YCAM": "Cameron, LA", "YFPT": "Freeport, TX",
+             "YCCPL": "Cameron (Calcasieu Pass), LA", "YPLAQ": "Plaquemines, LA (Venture Global's terminal)", "YCPT": "Cove Point, MD",
              "YELBA": "Elba Island, GA", "YGPT": "Golden Pass, TX"}
 TITLE_WORDS[("eia_gas_trade_monthly", "eia:N9133US2", "export_volume")] = "US LNG exports in the month, all terminals (EIA)"
 for _c, _n in _LNG_EXIT.items():

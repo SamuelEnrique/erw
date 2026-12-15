@@ -192,3 +192,40 @@ class SizedRisks(unittest.TestCase):
         court = {"risk": "Court challenges to federal approvals", "how": "Environmental groups challenged FERC's authorization of CP2.",
                  "not_known": "The outcome of the appeal that Delfin's progress report records"}
         self.assertFalse(R.unsized_dispute(court))
+
+
+def _fit():
+    spec = importlib.util.spec_from_file_location("thesis_fit_22200", os.path.join(ROOT, "warehouse", "thesis", "fit.py"))
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
+
+
+FIT = _fit()
+
+
+class FitPicks(unittest.TestCase):
+    """C6 and C8: the series a niche's run draws."""
+
+    def test_the_terminal_that_grew_most_comes_first(self):
+        """C6, LNG try 1 of chain 930: Sabine Pass twice, flat, while Plaquemines grew."""
+        months = [f"{2025 + (m // 12)}-{m % 12 + 1:02d}-01" for m in range(21)]
+        flat = {"id": "sabine", "pts": [[d, 120000.0] for d in months]}
+        rose = {"id": "plaquemines", "pts": [[d, 70000.0 + 2000 * i] for i, d in enumerate(months)]}
+        short = {"id": "golden", "pts": [[d, 5000.0] for d in months[-5:]]}
+        got = FIT.grew_most([flat, short, rose], lambda e: e["pts"])
+        self.assertEqual([e["id"] for e in got], ["plaquemines", "sabine", "golden"])
+
+    def test_lng_draws_no_two_trends_on_one_terminal(self):
+        entry = FIT.match("US LNG export terminals")
+        rules = entry["own"]
+        self.assertEqual(rules[1].get("order"), "grew_most")
+        self.assertTrue(FIT.rule_matches(rules[1], {"source": "ERW", "table": "eia_lng_exports_monthly", "entity": "eia:NGM_EPG0_ENG_YPLAQ-Z00_MMCF", "variable": "export_volume"}))
+
+    def test_the_queue_draws_the_nation_s_flows_not_caiso_s_counts(self):
+        """C8, queue try 2 of chain 930 (all four readers): CAISO's withdrawn count fell while its screening cut requests."""
+        entry = FIT.match("Projects that leave the interconnection queue")
+        tables = [r["table"] for r in entry["own"]]
+        self.assertNotIn("iso_queue_snapshot_summary", tables)
+        self.assertEqual([r["measure"] for r in entry["own"]],
+                         ["US requests withdrawn", "US requests withdrawn", "US MW entering", "US projects reaching operation"])
