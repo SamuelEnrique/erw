@@ -205,6 +205,9 @@ EXAMPLE = 'How much wind and solar did CAISO curtail in 2025, in MWh, against th
 # each by either of its names; the one number the grids are compared on is the MWh curtailed in the year or month read
 # (of the fuel named, or of wind and solar together)
 SIDES = (("spp", "southwest power pool"), ("caiso", "california"))
+# chain 910 (session 23059, the seventh thirty's ia07, "How much wind did the Southwest Power Pool curtail in 2024, against 2025?", refused
+# as more than one year): this answer reads one year at a time, so one year set against another is asked once a year (engine.sides_named)
+YEAR_SIDES = True
 
 
 def SIDE_NUMBER(question, meta, n):      # noqa: N802
