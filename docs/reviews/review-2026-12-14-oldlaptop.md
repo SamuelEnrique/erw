@@ -4,7 +4,7 @@ For Samuel. Short bullets. Kept current; the state now is first, then each part 
 
 **Nothing landed. Nothing was sent. No model API was called: USD 0. Everything is on branches** (`wip/c910-notes`, `wip/c910-research`, `wip/c910-research-land`, `wip/c910-extraction`). No page a visitor sees changed and no table was written.
 
-## Since 21:10 UTC (13:10 PST): the second sitting, kept current (last line written 04:36 UTC, 15 December)
+## Since 21:10 UTC (13:10 PST): the second sitting, kept current (last line written 04:53 UTC, 15 December)
 
 The window was not running from 17:22 to 21:10 UTC. Still nothing landed, nothing sent, USD 0.
 
@@ -195,6 +195,12 @@ The window was not running from 17:22 to 21:10 UTC. Still nothing landed, nothin
   - Of the 24 to answer: **22 as asked** (10 at 01:12), 2 refused by name, none half-answered, none left with no answer.
   - Of the 6 to refuse: **6 by name** (5 at 01:12).
   - Not a fair count: each mend was made with these questions in view. A new set, written after the mends and asked once, is the test.
+- **An eighth thirty, written after those mends, asked once (04:39 UTC).** The fair test.
+  - Of 24 to answer: main 9 as asked, the landing branch 13. Of 6 to refuse: 6 by name on each.
+  - **The branch gave 3 answers to another question; 2 of them were new with the night's mends, where main had refused or said nothing.** A quarter of two years got two whole years; months under USD 5,000 got the year's total.
+  - Mended at 04:48 (`7766a0e75`): both are now refused by name. The third, the grid's cleanness in curtailment hours, is answered: 168.4 kg of CO2 per MWh in the curtailed hours of 2024 against 226.1.
+  - After the mends: 14 as asked, none wrong, 6 refused by name, 4 with no answer. Row C910-35.
+  - Main now holds rows C910-1 to C910-30 (chain 900, 04:37 UTC); C910-31 to C910-35 wait.
 - **A sixth thirty, with nothing built for it (23:18 UTC): tonight's second fair count.** 8 are to be refused, 22 are not.
   - **Main's engine: 5 of 22 as asked. 3 of its 8 answers were to another question.**
   - **The branch: 9 of 22 as asked. 1 of its 10 answers dropped a condition** (the hours CAISO curtailed "while the grid was dirtier than 200 kg": it gave every hour). Now refused by name. It refused 6 of the 8 by name.
