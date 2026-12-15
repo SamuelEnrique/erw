@@ -759,7 +759,7 @@ The questions are in `questions_m.md`, committed before any table was opened for
   Measure 1 is drawn: it is the post's own number for each state, and it shows where the dearest rises were. Measures 2 and 3 are not drawn for this part: the toolkit has no film that sets two maps side by side, and either alone would carry a claim the post does not make. They are candidates for a later part.
 
 **M2. What homes pay for natural gas against power plants (q205, mended).**
-- **Finding:** From January to July 2026, American homes paid on average $16.27 for a thousand cubic feet of natural gas, weighted by what they bought each month. Power plants paid $4.66, 3.5 times less. The same gas reaching the city gates, before the local pipes, cost $5.87, weighted like homes' purchases. Most of what a home pays is getting the gas to its door.
+- **Finding:** From January to July 2026, American homes paid on average $16.27 for a thousand cubic feet of natural gas, weighted by what they bought each month. Power plants paid $4.66: homes paid 3.5 times as much. The same gas reaching the city gates, before the local pipes, cost $5.87, weighted like homes' purchases. Most of what a home pays is getting the gas to its door.
 - **The one number:** $16.27 against $5.87.
 - **Why now:** the heating season; homes buy a third of their gas of these months in January.
 - **Source line:** "Source: EIA, natural gas prices and consumption by sector, US, January to July 2026, via ERW (eia_gas_prices_state_monthly, eia_gas_consumption_state_monthly). Dollars per thousand cubic feet; months weighted by homes' purchases (power plants: their own)."

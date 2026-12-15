@@ -141,7 +141,7 @@ Ranked, the best first, across all ten batches of questions. Each finding has it
 
    - Films: `gasprice_run_*`, `gasprice_bars_*`.
 
-   - A second line, from round Y11: power plants paid $4.66 for the same gas (weighted by their own purchases), 3.5 times less, and gas reaching the city gates, before the local pipes, cost $5.87 (weighted like homes' purchases). "Most of what a home pays is getting the gas to its door." The outsider stopped in all three draws and said what it means; no professional stopped, and no reader would pass it on. Careful: the gap is the difference of two prices, not a measured delivery charge; unweighted, homes paid 4.1 times; the summer months are dear on very little gas (July 4% of homes' gas of these months).
+   - A second line, from round Y11: power plants paid $4.66 for the same gas (weighted by their own purchases), so homes paid 3.5 times as much, and gas reaching the city gates, before the local pipes, cost $5.87 (weighted like homes' purchases). "Most of what a home pays is getting the gas to its door." The outsider stopped in all three draws and said what it means; no professional stopped, and no reader would pass it on. Careful: the gap is the difference of two prices, not a measured delivery charge; unweighted, homes paid 4.1 times; the summer months are dear on very little gas (July 4% of homes' gas of these months).
 
    ![power plants, city gate, homes](../research/motion/posts/c920/stills/homegas_bars_sq.png)
    ![each month, homes and power plants](../research/motion/posts/c920/stills/homegas_run_sq.png)
