@@ -1,5 +1,5 @@
 # Chain 920, q171: How many of the country's nuclear reactors are older than 50 years?
-# Built by docs/state/c920/answers/build_k.py, 2026-12-15T21:07:38Z
+# Built by docs/state/c920/answers/build_k.py, 2026-12-15T21:09:32Z
 # Careful: EIA-860M of 2026-10, operating generators whose technology is Nuclear; age = 2026 less the first operating year (50 years or more: first operating in 1976 or before). EIA counts each reactor's generator; a reactor's licence and upgrades are not in the table.
 # eia860m_operating_generators: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261214T170853Z-github (2026-12-14T17:08:53Z); that run's own header of the table follows
 # eia860m_operating_generators: Retrieved: 20261214T153241Z (UTC) by warehouse/connectors/eia860.py

@@ -354,8 +354,22 @@ def main():
     spec = [s for s in spec if s[0] != "pct"] + [["sum", "WS25", "WS25"], ["sum", "WS26", "WS26"], ["sum", "WSD25", "WSD25"], ["sum", "WSD26", "WSD26"]] + [s for s in spec if s[0] == "pct"]
     f = answer("q176", "Did wind and sun together make more electricity than nuclear this year?", "", spec, rows2, [T5],
                f"EIA-923 net generation, US, MWh, January to {MON[lm - 1]} of 2025 and 2026: wind, utility-scale solar (SUN) and small-scale solar on roofs (DPV, EIA's estimate) against nuclear.")
+    yrows = []; yspec = []
+    allus = gn[(gn.st == "US") & gn.src.isin(["NUC", "WND", "SUN"]) & (gn.mm.astype(int) <= lm)]
+    yrs_ = sorted(allus.y.unique())
+    for r in allus.itertuples():
+        yrows.append(row(T5, r.entity, "net_generation", r.ts_utc, r.value, f"{'n' if r.src == 'NUC' else 'ws'}_{r.y}", r.ts_utc[:7]))
+    for y in yrs_:
+        yspec += [["sum", f"ws_{y}", f"ws_{y}"], ["sum", f"n_{y}", f"n_{y}"], ["ratio", f"r_{y}", f"ws_{y}", f"n_{y}"]]
+    f2 = B.compute(yrows, yspec)
+    above = [y for y in yrs_ if f2[f"r_{y}"] > 1]
+    CSVROWS["q176"] = CSVROWS["q176"] + yrows
+    A["q176"]["spec"] = A["q176"]["spec"] + yspec
+    A["q176"]["figures"].update(f2)
+    A["q176"]["figures"].update({"first_year": yrs_[0], "years_above": ",".join(above)})
     A["q176"]["sentence"] = (f"{'Yes' if f['WS26'] > f['NUC26'] else 'No'}: January to {MON[lm - 1]} 2026 wind and utility solar made {f['WS26'] / 1e6:,.0f} million MWh against nuclear's {f['NUC26'] / 1e6:,.0f} "
-                             f"({f['ws_over_nuc26']:+.0f}%; 2025 {f['ws_over_nuc25']:+.0f}%). With rooftop solar: {f['WSD26'] / 1e6:,.0f} million ({f['wsd_over_nuc26']:+.0f}%).")
+                             f"({f['ws_over_nuc26']:+.0f}%; 2025 {f['ws_over_nuc25']:+.0f}%). With rooftop solar: {f['WSD26'] / 1e6:,.0f} million ({f['wsd_over_nuc26']:+.0f}%). "
+                             f"Of the years from {yrs_[0]}, January to {MON[lm - 1]}, wind and utility solar made more than nuclear in: {', '.join(above) or 'none'}.")
 
     # ================= AK. Texas by the hour
     T9 = "ercot_all_hub_prices_history"

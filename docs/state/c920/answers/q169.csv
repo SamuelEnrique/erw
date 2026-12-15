@@ -1,5 +1,5 @@
 # Chain 920, q169: Which states make more electricity than they use, and which use more than they make?
-# Built by docs/state/c920/answers/build_k.py, 2026-12-15T21:07:38Z
+# Built by docs/state/c920/answers/build_k.py, 2026-12-15T21:09:32Z
 # Careful: Made: EIA-923 net generation, all sources and sectors, by state, 2025. Used: EIA-861M retail sales, all sectors, 2025. Ratio = made over sold. Retail sales leave out losses on the wires and power used where it is made, so a state near 1.1 makes about what it uses; the ratio is not a flow measured at the border.
 # eia_state_generation_monthly: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261128T160737Z-github (2026-11-28T16:07:37Z); that run's own header of the table follows
 # eia_state_generation_monthly: Retrieved: 20261128T145031Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2

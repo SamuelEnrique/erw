@@ -126,6 +126,14 @@ def main():
     put("q175", "nuc_over_coal25", (g("US", "NUC", m25) / g("US", "COW", m25) - 1) * 100)
     put("q176", "WS26", g("US", "WND", m26) + g("US", "SUN", m26)); put("q176", "NUC26", g("US", "NUC", m26))
     put("q176", "ws_over_nuc25", ((g("US", "WND", m25) + g("US", "SUN", m25)) / g("US", "NUC", m25) - 1) * 100)
+    above = []
+    for y in sorted({m[:4] for (s_, src, m) in gen if s_ == "US" and src == "NUC"}):
+        ms = [f"{y}-{m:02d}" for m in range(1, lm + 1)]
+        r_ = (g("US", "WND", ms) + g("US", "SUN", ms)) / g("US", "NUC", ms)
+        put("q176", f"r_{y}", r_)
+        if r_ > 1:
+            above.append(y)
+    put("q176", "years_above", ",".join(above))
     pet = {st: g(st, "PET", y25) / g(st, "ALL", y25) * 100 for st in STATES if any((st, "PET", m) in gen for m in y25)}
     put("q179", "HI_sh", pet["HI"]); put("q179", "n_over_1pct", sum(1 for v in pet.values() if v >= 1)); put("q179", "n_with", len(pet))
     hyc = {st: g(st, "HYC", y25) / g(st, "ALL", y25) * 100 for st in STATES if any((st, "HYC", m) in gen for m in y25)}

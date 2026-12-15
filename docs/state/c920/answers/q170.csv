@@ -1,5 +1,5 @@
 # Chain 920, q170: On a December evening, how much more of the country's power comes from gas and coal than at noon?
-# Built by docs/state/c920/answers/build_k.py, 2026-12-15T21:07:38Z
+# Built by docs/state/c920/answers/build_k.py, 2026-12-15T21:09:32Z
 # Careful: EIA-930 hourly net generation by source, EIA's 13 regions of the lower 48 summed, December 2025 (Central time days), each hour named by its start in Central time; 649 of the month's 744 hours have all 13 regions and are used. Share = gas and coal over all sources (storage counted as a source, by its sign).
 # eia930_region_fuel_hourly: Retrieved: 20261215T180856Z (UTC) by warehouse/connectors/eia930_region_fuel_hourly.py, from the copies warehouse/connectors/eia930_region_hourly.py saved (no request)
 # eia930_region_fuel_hourly: Source: eia:gridmonitor/sixMonthFiles EIA-930 six-month files (Hourly Electric Grid Monitor), https://www.eia.gov/electricity/gridmonitor/about

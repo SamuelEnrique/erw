@@ -1,5 +1,5 @@
 # Chain 920, q172: What share of the country's power plant capacity is more than 50 years old?
-# Built by docs/state/c920/answers/build_k.py, 2026-12-15T21:07:38Z
+# Built by docs/state/c920/answers/build_k.py, 2026-12-15T21:09:32Z
 # Careful: EIA-860M of 2026-10, operating generators, nameplate MW, by technology; old = first operating in 1976 or before. A unit rebuilt in place keeps its first year unless EIA records a new unit.
 # eia860m_operating_generators: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261214T170853Z-github (2026-12-14T17:08:53Z); that run's own header of the table follows
 # eia860m_operating_generators: Retrieved: 20261214T153241Z (UTC) by warehouse/connectors/eia860.py

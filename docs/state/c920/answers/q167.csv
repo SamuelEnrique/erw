@@ -1,5 +1,5 @@
 # Chain 920, q167: How many days of the country's oil use would the emergency reserve cover now, against its fullest?
-# Built by docs/state/c920/answers/build_k.py, 2026-12-15T21:07:38Z
+# Built by docs/state/c920/answers/build_k.py, 2026-12-15T21:09:32Z
 # Careful: Reserve: EIA weekly, crude oil in the Strategic Petroleum Reserve, thousand barrels, the week to 2026-12-04, the end of 2020 and its fullest week (2010-01-01). Use: EIA product supplied of crude oil and petroleum products, thousand barrels a day, the mean of 2025-08 to 2026-07 and of 2020 (a year of the pandemic). The table of use begins in 2017, so the fullest week is set against today's use. Days of all oil use, not of imports; the reserve cannot be drawn all at once.
 # eia_petroleum_stocks_weekly: Rebuilt from the ERW archive by warehouse/archive/restore.py, as of run 20261210T065912Z-github (2026-12-10T06:59:12Z); that run's own header of the table follows
 # eia_petroleum_stocks_weekly: Retrieved: 20261210T054300Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2

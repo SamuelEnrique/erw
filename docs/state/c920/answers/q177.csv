@@ -1,5 +1,5 @@
 # Chain 920, q177: If you could run a dishwasher at any hour in Texas, when is power cheapest in December?
-# Built by docs/state/c920/answers/build_k.py, 2026-12-15T21:07:38Z
+# Built by docs/state/c920/answers/build_k.py, 2026-12-15T21:09:32Z
 # Careful: ERCOT day-ahead settlement point prices at the hub average (HB_HUBAVG), USD/MWh, each hour named by its start in Central time; December 2025 (31 days) and 1 to 14 December 2026. Wholesale prices, not what a retail plan charges; a time-of-use plan follows them only in part.
 # ercot_all_hub_prices_history: Retrieved: 20260926T000958Z (UTC), the newest retrieval of its members (ercot_rtm_hub_prices_2026); each member's own header follows below, and per row, source, source_url and retrieved_at say where it came from.
 # ercot_all_hub_prices_history: Source: ERCOT NP4-180-ER Historical DAM Load Zone and Hub Prices, https://www.ercot.com/mp/data-products/data-product-details?id=NP4-180-ER
