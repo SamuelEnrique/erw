@@ -1,0 +1,75 @@
+====================================================================================================
+jd04 | How fast did electricity demand grow in ERCOT from 2023 to 2025?
+log: research: demand_growth_years picked (its words: demand, grow, ercot) || research: the Python file printed 9 numbers, all matched; Stata not run here (no Stata on this machine)
+id: demand_growth_years | answers: How much did the average hourly demand of ERCOT change from 2023 to 2025, in MW, in percent and per year compounded? (2023 against 2025; EIA-930's hourly demand as the ERW's demand-growth table reads it, weather not removed)
+sentence: ERCOT's average hourly demand grew from 51,007 MW in 2023 to 55,717 MW in 2025, 9.2% up, 4.52% a year compounded
+why: EIA's Hourly Electric Grid Monitor (Form EIA-930) as the ERW's demand-growth table reads it (eia930_demand_growth, docs/methods/demand_growth.md): EIA's adjusted hourly demand of the balancing authority (the Lower 48's demand), an hour used when it is held, above zero and within 25 percent of the median of the four hours around it, nothing filled, and each whole local year the mean MW of its used hours (2023 against 2025). The mean is the like figure from year to year: a leap year's extra day and the hours not used do not move it. ERCOT used 8,736 of 2025's 8,760 hours. Weather is not removed: a hot summer or a cold winter is in the year it fell in. Demand is what the grid served, not what was used behind the meter (rooftop solar lowers it at midday), and not who used it.
+numbers: {"first_year": 2023, "last_year": 2025, "years_apart": 2, "ercot_2023_mw": 51007.2, "ercot_2024_mw": 52779.8, "ercot_2025_mw": 55717.2, "ercot_change_mw": 4710.0, "ercot_change_pct": 9.234, "ercot_per_year_pct": 4.5151}
+python all matched: True | 9 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "eia930_demand_growth", "publisher": "EIA", "license": "public", "read": "2026-10-04"}
+seconds: 0.6
+====================================================================================================
+d01 | How much did CAISO's electricity demand grow in 2025?
+log: research: demand_growth_years picked (its words: demand, grow, ercot) || research: the Python file printed 8 numbers, all matched; Stata not run here (no Stata on this machine)
+id: demand_growth_years | answers: How much did the average hourly demand of CAISO change from 2024 to 2025, in MW, in percent and per year compounded? (2025 against the year before; EIA-930's hourly demand as the ERW's demand-growth table reads it, weather not removed)
+sentence: CAISO's average hourly demand grew from 25,505 MW in 2024 to 25,565 MW in 2025, 0.2% up
+why: EIA's Hourly Electric Grid Monitor (Form EIA-930) as the ERW's demand-growth table reads it (eia930_demand_growth, docs/methods/demand_growth.md): EIA's adjusted hourly demand of the balancing authority (the Lower 48's demand), an hour used when it is held, above zero and within 25 percent of the median of the four hours around it, nothing filled, and each whole local year the mean MW of its used hours (2025 against the year before). The mean is the like figure from year to year: a leap year's extra day and the hours not used do not move it. CAISO used 8,760 of 2024's 8,784 hours. CAISO used 8,758 of 2025's 8,760 hours. Weather is not removed: a hot summer or a cold winter is in the year it fell in. Demand is what the grid served, not what was used behind the meter (rooftop solar lowers it at midday), and not who used it.
+numbers: {"first_year": 2024, "last_year": 2025, "years_apart": 1, "caiso_2024_mw": 25505.1, "caiso_2025_mw": 25565.1, "caiso_change_mw": 60.0, "caiso_change_pct": 0.2352, "caiso_per_year_pct": 0.2352}
+python all matched: True | 8 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "eia930_demand_growth", "publisher": "EIA", "license": "public", "read": "2026-10-04"}
+seconds: 0.6
+====================================================================================================
+d02 | How has demand in the Southwest Power Pool changed since 2019?
+log: research: demand_growth_years picked (its words: demand, grow, ercot) || research: the Python file printed 13 numbers, all matched; Stata not run here (no Stata on this machine)
+id: demand_growth_years | answers: How much did the average hourly demand of SPP change from 2019 to 2025, in MW, in percent and per year compounded? (since 2019: 2019 to the latest whole year held, 2025; EIA-930's hourly demand as the ERW's demand-growth table reads it, weather not removed)
+sentence: SPP's average hourly demand grew from 30,764 MW in 2019 to 34,191 MW in 2025, 11.1% up, 1.78% a year compounded
+why: EIA's Hourly Electric Grid Monitor (Form EIA-930) as the ERW's demand-growth table reads it (eia930_demand_growth, docs/methods/demand_growth.md): EIA's adjusted hourly demand of the balancing authority (the Lower 48's demand), an hour used when it is held, above zero and within 25 percent of the median of the four hours around it, nothing filled, and each whole local year the mean MW of its used hours (since 2019: 2019 to the latest whole year held, 2025). The mean is the like figure from year to year: a leap year's extra day and the hours not used do not move it. SPP used 8,783 of 2024's 8,784 hours. SPP used 8,759 of 2025's 8,760 hours. Weather is not removed: a hot summer or a cold winter is in the year it fell in. Demand is what the grid served, not what was used behind the meter (rooftop solar lowers it at midday), and not who used it.
+numbers: {"first_year": 2019, "last_year": 2025, "years_apart": 6, "spp_2019_mw": 30763.9, "spp_2020_mw": 29835.1, "spp_2021_mw": 30541.6, "spp_2022_mw": 32248.4, "spp_2023_mw": 32032.6, "spp_2024_mw": 33019.9, "spp_2025_mw": 34190.8, "spp_change_mw": 3426.9, "spp_change_pct": 11.1394, "spp_per_year_pct": 1.7758}
+python all matched: True | 13 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "eia930_demand_growth", "publisher": "EIA", "license": "public", "read": "2026-10-04"}
+seconds: 0.6
+====================================================================================================
+d03 | How much did electricity demand in the United States grow over the last five years?
+log: research: demand_growth_years picked (its words: demand, grow, ercot) || research: the Python file printed 12 numbers, all matched; Stata not run here (no Stata on this machine)
+id: demand_growth_years | answers: How much did the average hourly demand of the Lower 48 change from 2020 to 2025, in MW, in percent and per year compounded? (the last 5 years: 2025 against 2020; EIA-930's hourly demand as the ERW's demand-growth table reads it, weather not removed)
+sentence: The Lower 48's average hourly demand grew from 443,460 MW in 2020 to 490,819 MW in 2025, 10.7% up, 2.05% a year compounded
+why: EIA's Hourly Electric Grid Monitor (Form EIA-930) as the ERW's demand-growth table reads it (eia930_demand_growth, docs/methods/demand_growth.md): EIA's adjusted hourly demand of the balancing authority (the Lower 48's demand), an hour used when it is held, above zero and within 25 percent of the median of the four hours around it, nothing filled, and each whole local year the mean MW of its used hours (the last 5 years: 2025 against 2020). The mean is the like figure from year to year: a leap year's extra day and the hours not used do not move it. the Lower 48 used 8,783 of 2020's 8,784 hours. Weather is not removed: a hot summer or a cold winter is in the year it fell in. Demand is what the grid served, not what was used behind the meter (rooftop solar lowers it at midday), and not who used it.
+numbers: {"first_year": 2020, "last_year": 2025, "years_apart": 5, "us48_2020_mw": 443460.0, "us48_2021_mw": 457916.0, "us48_2022_mw": 472830.7, "us48_2023_mw": 465583.3, "us48_2024_mw": 477769.7, "us48_2025_mw": 490819.4, "us48_change_mw": 47359.4, "us48_change_pct": 10.6795, "us48_per_year_pct": 2.0501}
+python all matched: True | 12 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "eia930_demand_growth", "publisher": "EIA", "license": "public", "read": "2026-10-04"}
+seconds: 0.6
+====================================================================================================
+d04 | Did demand grow faster in ERCOT or in CAISO from 2021 to 2025?
+log: research: demand_growth_years picked (its words: demand, grow, ercot) || research: the Python file printed 19 numbers, all matched; Stata not run here (no Stata on this machine)
+id: demand_growth_years | answers: How much did the average hourly demand of ERCOT and CAISO change from 2021 to 2025, in MW, in percent and per year compounded? (2021 against 2025; EIA-930's hourly demand as the ERW's demand-growth table reads it, weather not removed)
+sentence: ERCOT's average hourly demand grew from 44,808 MW in 2021 to 55,717 MW in 2025, 24.3% up, 5.60% a year compounded; CAISO's average hourly demand grew from 25,021 MW in 2021 to 25,565 MW in 2025, 2.2% up, 0.54% a year compounded
+why: EIA's Hourly Electric Grid Monitor (Form EIA-930) as the ERW's demand-growth table reads it (eia930_demand_growth, docs/methods/demand_growth.md): EIA's adjusted hourly demand of the balancing authority (the Lower 48's demand), an hour used when it is held, above zero and within 25 percent of the median of the four hours around it, nothing filled, and each whole local year the mean MW of its used hours (2021 against 2025). The mean is the like figure from year to year: a leap year's extra day and the hours not used do not move it. ERCOT used 8,736 of 2025's 8,760 hours. CAISO used 8,760 of 2024's 8,784 hours. CAISO used 8,758 of 2025's 8,760 hours. Weather is not removed: a hot summer or a cold winter is in the year it fell in. Demand is what the grid served, not what was used behind the meter (rooftop solar lowers it at midday), and not who used it.
+numbers: {"first_year": 2021, "last_year": 2025, "years_apart": 4, "ercot_2021_mw": 44808.2, "ercot_2022_mw": 49156.2, "ercot_2023_mw": 51007.2, "ercot_2024_mw": 52779.8, "ercot_2025_mw": 55717.2, "ercot_change_mw": 10909.0, "ercot_change_pct": 24.346, "ercot_per_year_pct": 5.5985, "caiso_2021_mw": 25021.2, "caiso_2022_mw": 25532.2, "caiso_2023_mw": 24905.8, "caiso_2024_mw": 25505.1, "caiso_2025_mw": 25565.1, "caiso_change_mw": 543.9, "caiso_change_pct": 2.1738, "caiso_per_year_pct": 0.5391}
+python all matched: True | 19 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "eia930_demand_growth", "publisher": "EIA", "license": "public", "read": "2026-10-04"}
+seconds: 0.6
+====================================================================================================
+d05 | How much did ERCOT's peak demand grow from 2023 to 2025?
+log: research: demand_growth_years picked (its words: demand, grow, ercot) || research: demand_growth_years not answered (the question asks for the peak; this answer gives the mean demand of whole years, and a year's highest hour is the peak-demand answer's, asked for one year)
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question asks for the peak; this answer gives the mean demand of whole years, and a year's highest hour is the peak-demand answer's, asked for one year.
+seconds: 0.0
+====================================================================================================
+d06 | How much has ERCOT's demand grown so far this year?
+log: research: demand_growth_years picked (its words: demand, grow, ercot) || research: demand_growth_years not answered (the question names a part of a year (so far); this answer reads whole years, and gives no figure for a part of one)
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question names a part of a year (so far); this answer reads whole years, and gives no figure for a part of one.
+seconds: 0.0
+====================================================================================================
+d07 | How fast will electricity demand grow in ERCOT through 2030?
+log: research: not answered (none: ['the ERW answers from what was published, not forecasts'])
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the ERW answers from what was published, not forecasts.
+seconds: 0.0
+====================================================================================================
+d08 | What was the highest hourly demand on ERCOT in 2025, and on which day?
+log: research: peak_demand_year picked (its words: demand, highest) || research: peak_demand_year not answered (table eia930_ba_demand_hourly is not in C:\Users\lossa\Documents\erw\runs\c910\in)
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: table eia930_ba_demand_hourly is not in C:\Users\lossa\Documents\erw\runs\c910\in.
+seconds: 0.0
+====================================================================================================
+d09 | How much did demand in PJM grow from 2023 to 2025?
+log: research: not answered (none: ["PJM's prices and queues are not in the tables the ERW answers from"])
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: PJM's prices and queues are not in the tables the ERW answers from.
+seconds: 0.0
