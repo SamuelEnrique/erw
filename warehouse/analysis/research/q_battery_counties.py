@@ -28,11 +28,18 @@ ASKS = ("Which counties of a state have the most battery storage operating in th
 EXAMPLE = "Which county in Texas has the most battery storage operating?"
 MATCH = [("batter", "battery storage", "energy storage"), (" county", " counties")]
 AVOID = ("earn", "revenue", "premium", "spread", "price", "charge", "carbon", "co2", "hour", "planned", "retire", "queue", " gas", "forecast",
-         "how many counties", "number of counties", "least", "fewest", "smallest", "lowest", "added", "began operating", "came online", "new ")
+         "how many counties", "number of counties", "least", "fewest", "smallest", "lowest")
+# chain 910 (session 23072, the eighth thirty's ja05, "Which Texas counties added the most battery MW in 2025?", picked by no answer: "added",
+# "began operating", "came online" and "new" were in AVOID). They are read now: with one year, the generators of EIA-860M's latest month
+# whose operating year is that year; without a year, refused by name
+ADDED = re.compile(r"\b(added|adding|adds|add|began operating|begun operating|started operating|came online|came on line|come online|"
+                   r"entered service|went into service|placed in service|installed|newly built|built|new)\b")
+SPAN_WORDS = re.compile(r"\b(since|between|from (?:19|20)\d\d|through|last (?:\w+ )?years?|past (?:\w+ )?years?|each year|per year|by year|a year)\b")
 PLACES = set(ALL_STATES)
 COVERS = {"capacity"}
 TAKES_QUESTION = True
 ANY_MONTH = True      # EIA-860M's own latest month, named, is read; any other month is refused (latest_month_check)
+ANY_YEAR = True      # session 23072: a year is read only as the year batteries were added; any other year is refused in compute, by name
 TABLES = ["eia860m_operating_generators"]
 CSV_NAME = "erw_2026_research_battery_counties.csv"
 TOP = 5
@@ -66,8 +73,17 @@ def county_asked(q, known):
 def compute(in_dir=None, question=None):
     question, month_named = month_taken_out(question)
     place, q = read_state(question)
-    if re.search(r"\b(19|20)\d\d\b", q):
-        raise NoData("EIA-860M is held for its latest month only; this answer does not read the counties as of a year named")
+    years = sorted(set(re.findall(r"\b((?:19|20)\d\d)\b", q)))
+    added = ADDED.search(q)
+    if years and not added:
+        raise NoData("EIA-860M is held for its latest month only; this answer does not read the counties as of a year named (asked what was "
+                     "added in a year, it gives the batteries of the latest month that began operating in that year)")
+    if added and not years:
+        raise NoData(f"the question asks what was {added.group(1)} and names no year; this answer gives the batteries of EIA-860M's latest month "
+                     "that began operating in one year named, or all the batteries operating")
+    if len(years) > 1 or (added and SPAN_WORDS.search(q)):
+        raise NoData("the question names more than one year, or a span of years; this answer gives the batteries that began operating in one year")
+    year = int(years[0]) if years else None
     d = read_table("eia860m_operating_generators", in_dir, keep=lambda c: (c["technology"] == "Batteries") & (c["state"] == place))
     where = place_name(place)
     if d.empty:
@@ -76,16 +92,27 @@ def compute(in_dir=None, question=None):
     if len(vint) != 1:
         raise NoData(f"the table holds more than one month ({', '.join(vint)})")
     latest_month_check(month_named, str(vint[0])[:7])
+    held_year = int(str(vint[0])[:4])
+    if year is not None:      # session 23072: the batteries of the latest month that began operating in the year named
+        if year > held_year:
+            raise NoData(f"EIA-860M's latest month held is {pd.Period(vint[0], 'M').strftime('%B %Y')}; {year} is after it")
+        d = d[pd.to_numeric(d["operating_year"], errors="coerce") == year]
+        if d.empty:
+            raise NoData(f"no battery operating in {where} in {pd.Period(vint[0], 'M').strftime('%B %Y')} began operating in {year}, as EIA-860M lists them")
     d = d.assign(county=d["county"].fillna("").astype(str).str.strip())
     asked = county_asked(q, {c for c in d["county"].unique() if c})
     rows = [{"entity": r["entity_id"], "name": r["name"], "state": r["state"], "county": r["county"], "nameplate_mw": float(r["nameplate_mw"]),
-             "operating_year": r["operating_year"], "asked_county": asked or "", "month": vint[0], "table": TABLES[0], "read": r["retrieved_at"]}
+             "operating_year": r["operating_year"], "asked_county": asked or "", "month": vint[0], "added_year": year or "", "table": TABLES[0],
+             "read": r["retrieved_at"]}
             for _, r in d.sort_values(["county", "entity_id"]).iterrows()]
     label = pd.Period(vint[0], "M").strftime("%B %Y")
-    return rows, {"tables": [table_line(t_, in_dir) for t_ in TABLES], "where": where, "label": label, "asked": asked,
-                  "asks": (f"How many MW of battery storage were operating in {asked} County, {where}, in {label} (EIA-860M's latest month held), and where "
-                           "does it stand among the state's counties?" if asked else
-                           f"Which counties of {where} had the most battery storage operating in {label} (EIA-860M's latest month held)?")}
+    began = ""
+    if year is not None:
+        began = f" that began operating in {year}" + (f" (to {label}, the latest month held)" if year == held_year else "")
+    return rows, {"tables": [table_line(t_, in_dir) for t_ in TABLES], "where": where, "label": label, "asked": asked, "year": year, "began": began,
+                  "asks": (f"How many MW of battery storage{began} were operating in {asked} County, {where}, in {label} (EIA-860M's latest month held), "
+                           "and where does it stand among the state's counties?" if asked else
+                           f"Which counties of {where} had the most battery storage{began} operating in {label} (EIA-860M's latest month held)?")}
 
 
 def ranking(rows):
@@ -133,18 +160,33 @@ def card(rows, meta, n):
         rest = "; then " + ", ".join(f"{c2} ({fmt(mw2, 0)} MW)" for c2, mw2, _ in tops[1:]) if len(tops) > 1 else ""
         sub = (f"In {label}, the most battery storage operating in {where} was in {c} County, {fmt(mw, 0)} MW in {gens(k)} EIA-860M lists{rest}; the "
                f"state's {fmt(n['state_mw'], 0)} MW stand in {fmt(n['counties'], 0)} counties")
+    if meta.get("year") is not None:      # session 23072: the batteries that began operating in the year named
+        began = meta["began"]
+        if meta.get("asked"):
+            sub = (f"Of the battery storage operating in {where} in {label}, {fmt(n['county_mw'], 0)} MW{began} stands in {meta['asked']} County "
+                   f"({gens(n['county_generators'])} EIA-860M lists), {fmt(n['county_share_pct'], 1)}% of the state's {fmt(n['state_mw'], 0)} MW{began}; "
+                   f"it is {ordinal(n['county_rank'])} of the {fmt(n['counties'], 0)} counties with such a battery")
+        else:
+            sub = (f"Of the battery storage operating in {where} in {label}, the most{began} stands in {c} County, {fmt(mw, 0)} MW in {gens(k)} "
+                   f"EIA-860M lists{rest}; the state's {fmt(n['state_mw'], 0)} MW{began} stand in {fmt(n['counties'], 0)} counties")
     why = (f"EIA's Preliminary Monthly Electric Generator Inventory (EIA-860M), the operating generators of its latest month held whose technology is "
            f"Batteries, in {where}: nameplate MW summed by the county EIA lists for each generator's plant ({fmt(n['state_generators'], 0)} generators, "
            f"{fmt(n['state_mw'], 0)} MW in the state). "
            + (f"{fmt(n['no_county_generators'], 0)} of them carry no county and are in the state's total and in no county. " if n["no_county_generators"] else "")
            + "The five largest: " + "; ".join(f"{c} {fmt(mw, 0)} MW ({k})" for c, mw, k in tops)
            + ". A county's MW is where the plants stand: not where their power is used, the load zone or node they settle at, or what is planned. "
-           "Generators under 1 MW are not in EIA-860M.")
+           "Generators under 1 MW are not in EIA-860M."
+           + (f" Added in {meta['year']} is read as EIA-860M's operating year: the generators operating in {label} whose operating year is "
+              f"{meta['year']}. A battery that began operating in {meta['year']} and has retired since is not in the latest month's operating list "
+              "and is not counted; a battery's MW is its present nameplate, not what it had when it began."
+              if meta.get("year") is not None else ""))
     chart = {"kind": "bars_free", "x": [c for c, _, _ in tops], "x_label": f"County, {where}, {label}",
-             "series": [{"name": "Battery storage operating, nameplate MW", "type": "bar", "unit": "MW", "values": [round(mw, 1) for _, mw, _ in tops]}],
+             "series": [{"name": "Battery storage operating" + (meta.get("began") or "") + ", nameplate MW", "type": "bar", "unit": "MW",
+                         "values": [round(mw, 1) for _, mw, _ in tops]}],
              "y_left_label": "MW", "decimals": 0}
     return {"title": TITLE, "subtitle": sub, "why": why, "chart": chart,
-            "callouts": [callout(f"Battery storage operating, {where}", "largest county", f"{tops[0][0]}: {fmt(tops[0][1], 0)} MW",
+            "callouts": [callout(f"Battery storage operating, {where}" + (f", began operating in {meta['year']}" if meta.get("year") is not None else ""),
+                                 "largest county", f"{tops[0][0]}: {fmt(tops[0][1], 0)} MW",
                                  "the state", f"{fmt(n['state_mw'], 0)} MW")]}
 
 

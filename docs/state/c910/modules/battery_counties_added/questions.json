@@ -1,0 +1,10 @@
+[
+ {"id": "ja05", "question": "Which Texas counties added the most battery MW in 2025?"},
+ {"id": "b01", "question": "Which county in Texas has the most battery storage operating?"},
+ {"id": "b02", "question": "How many MW of batteries came online in Harris County, Texas in 2025?"},
+ {"id": "b03", "question": "Which California counties added the most battery storage in 2024?"},
+ {"id": "b04", "question": "Which Texas counties added the most battery MW?"},
+ {"id": "b05", "question": "Which Texas counties added the most battery MW since 2023?"},
+ {"id": "b06", "question": "Which Texas counties added the most battery MW in 2026?"},
+ {"id": "b07", "question": "Which counties in Arizona had the most new battery storage in 2025?"}
+]
