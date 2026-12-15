@@ -1,7 +1,7 @@
 * Reprint the figures of question q167 of chain 920 from q167.csv (Stata; not run here).
 * How many days of the country's oil use would the emergency reserve cover now, against its fullest?
-* The csv's first 9 lines are its provenance comment; its header is line 10.
-import delimited using "q167.csv", clear varnames(10) rowrange(11) stringcols(1 2 3 4 6 7) asdouble encoding(utf-8)
+* The csv's first 12 lines are its provenance comment; its header is line 13.
+import delimited using "q167.csv", clear varnames(13) rowrange(14) stringcols(1 2 3 4 6 7) asdouble encoding(utf-8)
 destring value, replace force
 * f1 = now; expected 267072.0
 quietly summarize value if role == "now"
@@ -35,3 +35,22 @@ display "peak = " %20.6f f7
 * f8 = days_peak_at_today_use; expected 35.04372324819645
 scalar f8 = f7/f2
 display "days_peak_at_today_use = " %20.6f f8
+* f9 = net_all26; expected -4047.0208333333335
+quietly summarize value if role == "net_all26"
+scalar f9 = r(mean)
+display "net_all26 = " %20.6f f9
+* f10 = net_all26_weeks; expected 48.0
+quietly summarize value if role == "net_all26"
+scalar f10 = r(N)
+display "net_all26_weeks = " %20.6f f10
+* f11 = net_all26_max; expected -2241.0
+quietly summarize value if role == "net_all26"
+scalar f11 = r(max)
+display "net_all26_max = " %20.6f f11
+* f12 = net_crude26; expected 1964.2083333333333
+quietly summarize value if role == "net_crude26"
+scalar f12 = r(mean)
+display "net_crude26 = " %20.6f f12
+* f13 = days_net_crude; expected 135.96928363844637
+scalar f13 = f1/f12
+display "days_net_crude = " %20.6f f13

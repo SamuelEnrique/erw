@@ -6,8 +6,8 @@ Usage: python q167.py [q167.csv]
 """
 import csv, os, sys
 
-SPEC = [["val", "now", "now"], ["mean", "use12", "use12"], ["ratio", "days_now", "now", "use12"], ["val", "end20", "end20"], ["mean", "use20", "use20"], ["ratio", "days_20", "end20", "use20"], ["val", "peak", "peak"], ["ratio", "days_peak_at_today_use", "peak", "use12"]]
-EXPECTED = {"now": 267072.0, "use12": 20734.583333333332, "days_now": 12.88050961557784, "end20": 638085.0, "use20": 18187.166666666668, "days_20": 35.084354352427994, "peak": 726617.0, "days_peak_at_today_use": 35.04372324819645}
+SPEC = [["val", "now", "now"], ["mean", "use12", "use12"], ["ratio", "days_now", "now", "use12"], ["val", "end20", "end20"], ["mean", "use20", "use20"], ["ratio", "days_20", "end20", "use20"], ["val", "peak", "peak"], ["ratio", "days_peak_at_today_use", "peak", "use12"], ["mean", "net_all26", "net_all26"], ["count", "net_all26_weeks", "net_all26"], ["max", "net_all26_max", "net_all26"], ["mean", "net_crude26", "net_crude26"], ["ratio", "days_net_crude", "now", "net_crude26"]]
+EXPECTED = {"now": 267072.0, "use12": 20734.583333333332, "days_now": 12.88050961557784, "end20": 638085.0, "use20": 18187.166666666668, "days_20": 35.084354352427994, "peak": 726617.0, "days_peak_at_today_use": 35.04372324819645, "net_all26": -4047.0208333333335, "net_all26_weeks": 48.0, "net_all26_max": -2241.0, "net_crude26": 1964.2083333333333, "days_net_crude": 135.96928363844637}
 
 
 def rows(path):

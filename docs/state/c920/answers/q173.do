@@ -19,7 +19,7 @@ display "oldest_nh = " %20.6f f3
 quietly summarize value if role == "first_nh"
 levelsof label if role == "first_nh" & value == r(min), local(f4) clean
 display "oldest_nh_at = `f4'"
-* f5 = n_pre1940; expected 1582.0
+* f5 = n_pre1940; expected 1438.0
 quietly summarize value if role == "pre1940"
 scalar f5 = r(N)
 display "n_pre1940 = " %20.6f f5

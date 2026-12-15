@@ -170,8 +170,22 @@ def main():
                f"Reserve: EIA weekly, crude oil in the Strategic Petroleum Reserve, thousand barrels, the week to {N.ts_utc[:10]}, the end of 2020 and its fullest week ({pk.ts_utc[:10]}). "
                f"Use: EIA product supplied of crude oil and petroleum products, thousand barrels a day, the mean of {tm12[0]} to {tm12[-1]} and of 2020 (a year of the pandemic). "
                "The table of use begins in 2017, so the fullest week is set against today's use. Days of all oil use, not of imports; the reserve cannot be drawn all at once.")
+    T10 = "eia_petroleum_supply_weekly"
+    su = read(T10, usecols=["entity", "variable", "ts_utc", "value"])
+    nrows = [row(T10, r.entity, r.variable, r.ts_utc, r.value, "net_all26" if r.entity == "eia:WTTNTUS2" else "net_crude26", r.ts_utc[:10])
+             for r in su.itertuples() if r.entity in ("eia:WTTNTUS2", "eia:WCRNTUS2") and r.ts_utc[:4] == "2026"]
+    nspec = [["mean", "net_all26", "net_all26"], ["count", "net_all26_weeks", "net_all26"], ["max", "net_all26_max", "net_all26"],
+             ["mean", "net_crude26", "net_crude26"], ["ratio", "days_net_crude", "now", "net_crude26"]]
+    CSVROWS["q167"] = CSVROWS["q167"] + nrows
+    A["q167"]["spec"] = A["q167"]["spec"] + nspec
+    A["q167"]["tables"] = A["q167"]["tables"] + [T10]
+    A["q167"]["figures"].update(B.compute(CSVROWS["q167"], A["q167"]["spec"]))
+    A["q167"]["careful"] += (" Added after round Y9: net imports from EIA's weekly supply estimates (eia:WTTNTUS2 crude oil and petroleum products, eia:WCRNTUS2 crude oil), thousand barrels a day, "
+                             "the weeks dated in 2026; a negative figure is a net export.")
     A["q167"]["sentence"] = (f"About {f['days_now']:.0f} days: {f['now'] / 1000:,.0f} million barrels against {f['use12'] / 1000:.1f} million barrels a day used ({tm12[0]} to {tm12[-1]}). "
-                             f"At the end of 2020 it held {f['days_20']:.0f} days of that year's use; at its fullest ({f['peak'] / 1000:,.0f} million) it would hold {f['days_peak_at_today_use']:.0f} days of today's.")
+                             f"At the end of 2020 it held {f['days_20']:.0f} days of that year's use; at its fullest ({f['peak'] / 1000:,.0f} million) it would hold {f['days_peak_at_today_use']:.0f} days of today's. "
+                             f"In 2026 the US exported more oil than it imported, {-A['q167']['figures']['net_all26'] / 1000:.1f} million barrels a day net, but imported {A['q167']['figures']['net_crude26'] / 1000:.1f} million of crude net: "
+                             f"the reserve holds {A['q167']['figures']['days_net_crude']:.0f} days of that.")
 
     # ================= AJ. Who makes the power, and who uses it
     # ---------------- q168: a record month in 2026, by state (all sectors)
@@ -254,8 +268,10 @@ def main():
 
     # ---------------- q171 to q173: EIA-860M, reactors, old capacity, the oldest plant
     T7 = "eia860m_operating_generators"
-    og = read(T7, usecols=["entity_id", "plant_id", "state", "name", "technology", "nameplate_mw", "operating_year", "operating_month", "vintage"])
+    og = read(T7, usecols=["entity_id", "plant_id", "state", "name", "technology", "nameplate_mw", "operating_year", "operating_month", "vintage", "eia_status"])
     vint = og.vintage.iloc[0]
+    st_counts = og.eia_status.value_counts().to_dict()
+    og = og[og.eia_status == "OP"]
     REF = 2026
     nu = og[og.technology == "Nuclear"]
     rows = [row(T7, r.entity_id, "operating_year", vint, r.operating_year, "yr", f"{r.name}; {r.state}") for r in nu.itertuples()]
@@ -265,7 +281,8 @@ def main():
     spec = [["count", "n", "yr"], ["count", "n_old", "old"], ["share", "old_share", "n_old", "n"], ["mean", "mean_year", "yr"], ["min", "oldest", "yr"], ["argmin", "oldest_at", "yr"],
             ["max", "newest", "yr"], ["argmax", "newest_at", "yr"], ["sum", "mw", "mw"], ["sum", "mw_old", "mw_old"], ["share", "mw_old_share", "mw_old", "mw"]]
     f = answer("q171", "How many of the country's nuclear reactors are older than 50 years?", "", spec, rows, [T7],
-               f"EIA-860M of {vint}, operating generators whose technology is Nuclear; age = {REF} less the first operating year (50 years or more: first operating in {REF - 50} or before). "
+               f"EIA-860M of {vint}, generators whose technology is Nuclear and whose EIA status is OP (operating); the table's standby and out-of-service units are left out "
+               f"(its statuses: {st_counts}). Age = {REF} less the first operating year (50 years or more: first operating in {REF - 50} or before). "
                "EIA counts each reactor's generator; a reactor's licence and upgrades are not in the table.")
     A["q171"]["sentence"] = (f"{f['n_old']:.0f} of the {f['n']:.0f} nuclear generating units running ({f['old_share']:.0f}%) first ran in {REF - 50} or before, {f['mw_old_share']:.0f}% of the nuclear capacity. "
                              f"The average first ran in {f['mean_year']:.0f}; the oldest in {f['oldest']:.0f} ({f['oldest_at']}), the newest in {f['newest']:.0f} ({f['newest_at']}).")
@@ -285,7 +302,7 @@ def main():
             spec += [["val", f"old_{tech}", f"old_{tech}"], ["val", f"all_{tech}", f"all_{tech}"], ["share", f"sh_{tech}", f"old_{tech}", f"all_{tech}"]]
     spec = [["sum", "all", "all"], ["sum", "old", "old"], ["share", "old_share", "old", "all"]] + spec
     f = answer("q172", "What share of the country's power plant capacity is more than 50 years old?", "", spec, rows, [T7],
-               f"EIA-860M of {vint}, operating generators, nameplate MW, by technology; old = first operating in {REF - 50} or before. A unit rebuilt in place keeps its first year unless EIA records a new unit.")
+               f"EIA-860M of {vint}, generators with EIA status OP (operating), nameplate MW, by technology; old = first operating in {REF - 50} or before. A unit rebuilt in place keeps its first year unless EIA records a new unit.")
     olds = sorted([t_ for t_ in techs.index if f"old_{t_}" in f], key=lambda t_: -f[f"old_{t_}"])
     A["q172"]["figures"].update({"old_order": olds})
     A["q172"]["sentence"] = (f"{f['old_share']:.0f}%: {f['old'] / 1000:,.0f} GW of the {f['all'] / 1000:,.0f} GW running first ran in {REF - 50} or before. Most of it: " +
@@ -301,7 +318,7 @@ def main():
     rows += [row(T7, r.entity_id, "operating_year", vint, r.operating_year, "pre1940", f"{r.name}; {r.state}; {r.technology}") for r in og.itertuples() if r.operating_year < 1940]
     spec = [["min", "oldest", "first"], ["argmin", "oldest_at", "first"], ["min", "oldest_nh", "first_nh"], ["argmin", "oldest_nh_at", "first_nh"], ["count", "n_pre1940", "pre1940"]]
     f = answer("q173", "What is the oldest power plant still running in the US, and what does it burn?", "", spec, rows, [T7],
-               f"EIA-860M of {vint}, operating generators, the first operating year EIA records for each generator; the oldest, the oldest that is not water power, and the count first operating before 1940. "
+               f"EIA-860M of {vint}, generators with EIA status OP (operating), the first operating year EIA records for each generator; the oldest, the oldest that is not water power, and the count first operating before 1940. "
                "A plant's oldest generator is not the plant's whole: many old plants have newer units too.")
     A["q173"]["sentence"] = (f"The oldest generator still running first ran in {f['oldest']:.0f}: {f['oldest_at']}. Not counting water power, the oldest first ran in {f['oldest_nh']:.0f}: {f['oldest_nh_at']}. "
                              f"{f['n_pre1940']:.0f} generators still running first ran before 1940.")

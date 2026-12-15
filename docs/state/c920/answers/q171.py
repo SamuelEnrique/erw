@@ -7,7 +7,7 @@ Usage: python q171.py [q171.csv]
 import csv, os, sys
 
 SPEC = [["count", "n", "yr"], ["count", "n_old", "old"], ["share", "old_share", "n_old", "n"], ["mean", "mean_year", "yr"], ["min", "oldest", "yr"], ["argmin", "oldest_at", "yr"], ["max", "newest", "yr"], ["argmax", "newest_at", "yr"], ["sum", "mw", "mw"], ["sum", "mw_old", "mw_old"], ["share", "mw_old_share", "mw_old", "mw"]]
-EXPECTED = {"n": 96.0, "n_old": 35.0, "old_share": 36.45833333333333, "mean_year": 1981.5208333333333, "oldest": 1969.0, "oldest_at": "Nine Mile Point Nuclear Station; NY", "newest": 2024.0, "newest_at": "Vogtle; GA", "mw": 103698.4, "mw_old": 32061.6, "mw_old_share": 30.918124098346745}
+EXPECTED = {"n": 94.0, "n_old": 33.0, "old_share": 35.1063829787234, "mean_year": 1981.7021276595744, "oldest": 1969.0, "oldest_at": "Nine Mile Point Nuclear Station; NY", "newest": 2024.0, "newest_at": "Vogtle; GA", "mw": 101905.8, "mw_old": 30269.0, "mw_old_share": 29.702921717900253}
 
 
 def rows(path):

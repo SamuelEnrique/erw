@@ -1,6 +1,6 @@
 # Chain 920, q173: What is the oldest power plant still running in the US, and what does it burn?
-# Built by docs/state/c920/answers/build_k.py, 2026-12-15T21:09:32Z
-# Careful: EIA-860M of 2026-10, operating generators, the first operating year EIA records for each generator; the oldest, the oldest that is not water power, and the count first operating before 1940. A plant's oldest generator is not the plant's whole: many old plants have newer units too.
+# Built by docs/state/c920/answers/build_k.py, 2026-12-15T21:14:39Z
+# Careful: EIA-860M of 2026-10, generators with EIA status OP (operating), the first operating year EIA records for each generator; the oldest, the oldest that is not water power, and the count first operating before 1940. A plant's oldest generator is not the plant's whole: many old plants have newer units too.
 # eia860m_operating_generators: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261214T170853Z-github (2026-12-14T17:08:53Z); that run's own header of the table follows
 # eia860m_operating_generators: Retrieved: 20261214T153241Z (UTC) by warehouse/connectors/eia860.py
 # eia860m_operating_generators: Source: eia:860m EIA-860M Monthly Update to the Annual Electric Generator Report, sheets Operating, Operating_PR (Inventory of Operating Generators as of October 2026; Inventory of Operating Generators as of October 2026 - Puerto Rico), https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx
@@ -36,7 +36,6 @@ eia860m_operating_generators,eia860:1977:2,operating_year,2026-10,1932.0,pre1940
 eia860m_operating_generators,eia860:2185:HAU3,operating_year,2026-10,1911.0,pre1940,Hauser; MT; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2556:3,operating_year,2026-10,1928.0,pre1940,Eel Weir; NY; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2557:1,operating_year,2026-10,1902.0,pre1940,Effley; NY; Conventional Hydroelectric
-eia860m_operating_generators,eia860:2574:1,operating_year,2026-10,1928.0,pre1940,High Dam; NY; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2586:3,operating_year,2026-10,1915.0,pre1940,Minetto; NY; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2591:1,operating_year,2026-10,1928.0,pre1940,Norwood; NY; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2595:1,operating_year,2026-10,1914.0,pre1940,Oswego Falls East; NY; Conventional Hydroelectric
@@ -45,11 +44,9 @@ eia860m_operating_generators,eia860:2605:3,operating_year,2026-10,1915.0,pre1940
 eia860m_operating_generators,eia860:2621:3,operating_year,2026-10,1926.0,pre1940,Varick; NY; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2685:2,operating_year,2026-10,1924.0,pre1940,Crescent; NY; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2714:2,operating_year,2026-10,1928.0,pre1940,Tillery; NC; Conventional Hydroelectric
-eia860m_operating_generators,eia860:2736:2,operating_year,2026-10,1920.0,pre1940,Tuxedo; NC; Conventional Hydroelectric
 eia860m_operating_generators,eia860:3124:3,operating_year,2026-10,1928.0,pre1940,Piney; PA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:3145:HW10,operating_year,2026-10,1924.0,pre1940,Holtwood; PA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:318:4,operating_year,2026-10,1914.0,pre1940,Big Creek 2; CA; Conventional Hydroelectric
-eia860m_operating_generators,eia860:321:2,operating_year,2026-10,1929.0,pre1940,Big Creek 8; CA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:3289:3,operating_year,2026-10,1905.0,pre1940,Neal Shoals; SC; Conventional Hydroelectric
 eia860m_operating_generators,eia860:3293:3,operating_year,2026-10,1930.0,pre1940,Saluda Lexington; SC; Conventional Hydroelectric
 eia860m_operating_generators,eia860:3411:2,operating_year,2026-10,1936.0,pre1940,Norris Dam; TN; Conventional Hydroelectric
@@ -75,7 +72,6 @@ eia860m_operating_generators,eia860:398:1,operating_year,2026-10,1927.0,pre1940,
 eia860m_operating_generators,eia860:4000:2,operating_year,2026-10,1928.0,pre1940,Chippewa Falls; WI; Conventional Hydroelectric
 eia860m_operating_generators,eia860:4002:4,operating_year,2026-10,1924.0,pre1940,Dells; WI; Conventional Hydroelectric
 eia860m_operating_generators,eia860:403:1,operating_year,2026-10,1922.0,pre1940,San Fernando; CA; Conventional Hydroelectric
-eia860m_operating_generators,eia860:403:2,operating_year,2026-10,1922.0,pre1940,San Fernando; CA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:4068:1,operating_year,2026-10,1917.0,pre1940,Merrill; WI; Conventional Hydroelectric
 eia860m_operating_generators,eia860:4074:1,operating_year,2026-10,1925.0,pre1940,Sandstone Rapids; WI; Conventional Hydroelectric
 eia860m_operating_generators,eia860:474:2,operating_year,2026-10,1908.0,pre1940,Salida; CO; Conventional Hydroelectric
@@ -85,7 +81,6 @@ eia860m_operating_generators,eia860:50082:GEN1,operating_year,2026-10,1910.0,pre
 eia860m_operating_generators,eia860:50476:GEN5,operating_year,2026-10,1920.0,pre1940,Packaging of America Tomahawk Mill; WI; Conventional Hydroelectric
 eia860m_operating_generators,eia860:50479:BHG1,operating_year,2026-10,1920.0,pre1940,Georgia-Pacific Big Island; VA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:50614:HYD1,operating_year,2026-10,1924.0,pre1940,Mosinee Mill; WI; Conventional Hydroelectric
-eia860m_operating_generators,eia860:50636:4,operating_year,2026-10,1936.0,pre1940,Brainerd Public Utilities; MN; Conventional Hydroelectric
 eia860m_operating_generators,eia860:541:6,operating_year,2026-10,1903.0,pre1940,Bulls Bridge; CT; Conventional Hydroelectric
 eia860m_operating_generators,eia860:54639:XP4,operating_year,2026-10,1921.0,pre1940,Berlin Gorham; NH; Conventional Hydroelectric
 eia860m_operating_generators,eia860:54969:3,operating_year,2026-10,1925.0,pre1940,Dixon Hydroelectric Dam; IL; Conventional Hydroelectric
@@ -106,7 +101,6 @@ eia860m_operating_generators,eia860:712:4,operating_year,2026-10,1911.0,pre1940,
 eia860m_operating_generators,eia860:717:4,operating_year,2026-10,1903.0,pre1940,Morgan Falls; GA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:718:2,operating_year,2026-10,1926.0,pre1940,Nacoochee; GA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:736:6,operating_year,2026-10,1925.0,pre1940,Stevens Creek; GA; Conventional Hydroelectric
-eia860m_operating_generators,eia860:7436:JH5,operating_year,2026-10,1933.0,pre1940,Vernon; CA; Petroleum Liquids
 eia860m_operating_generators,eia860:998:2,operating_year,2026-10,1923.0,pre1940,Norway (IN); IN; Conventional Hydroelectric
 eia860m_operating_generators,eia860:10493:GEN2,operating_year,2026-10,1918.0,pre1940,Rumford Falls Hydro Facility; ME; Conventional Hydroelectric
 eia860m_operating_generators,eia860:1067:2,operating_year,2026-10,1924.0,pre1940,Iowa Hydro LLC; IA; Conventional Hydroelectric
@@ -135,10 +129,7 @@ eia860m_operating_generators,eia860:2260:1,operating_year,2026-10,1936.0,pre1940
 eia860m_operating_generators,eia860:2352:10,operating_year,2026-10,1921.0,pre1940,Vernon Dam; VT; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2354:1,operating_year,2026-10,1924.0,pre1940,Amoskeag; NH; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2543:1,operating_year,2026-10,1924.0,pre1940,Beardslee; NY; Conventional Hydroelectric
-eia860m_operating_generators,eia860:2544:1,operating_year,2026-10,1903.0,pre1940,Belfort; NY; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2546:2,operating_year,2026-10,1920.0,pre1940,Black River; NY; Conventional Hydroelectric
-eia860m_operating_generators,eia860:2560:2,operating_year,2026-10,1911.0,pre1940,Ephratah; NY; Conventional Hydroelectric
-eia860m_operating_generators,eia860:2580:2,operating_year,2026-10,1909.0,pre1940,Johnsonville Dam; NY; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2581:2,operating_year,2026-10,1921.0,pre1940,Kamargo; NY; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2606:3,operating_year,2026-10,1908.0,pre1940,Schaghticoke; NY; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2607:1,operating_year,2026-10,1919.0,pre1940,Schuylerville; NY; Conventional Hydroelectric
@@ -148,7 +139,6 @@ eia860m_operating_generators,eia860:2610:2,operating_year,2026-10,1925.0,pre1940
 eia860m_operating_generators,eia860:2623:1,operating_year,2026-10,1921.0,pre1940,Waterport; NY; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2685:1,operating_year,2026-10,1924.0,pre1940,Crescent; NY; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2746:1,operating_year,2026-10,1924.0,pre1940,Mission; NC; Conventional Hydroelectric
-eia860m_operating_generators,eia860:277:3,operating_year,2026-10,1923.0,pre1940,San Joaquin 3; CA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:3049:3,operating_year,2026-10,1912.0,pre1940,River Mill; OR; Conventional Hydroelectric
 eia860m_operating_generators,eia860:3145:HW3,operating_year,2026-10,1911.0,pre1940,Holtwood; PA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:3145:HW8,operating_year,2026-10,1914.0,pre1940,Holtwood; PA; Conventional Hydroelectric
@@ -157,10 +147,8 @@ eia860m_operating_generators,eia860:3259:6,operating_year,2026-10,1907.0,pre1940
 eia860m_operating_generators,eia860:3275:HY4,operating_year,2026-10,1921.0,pre1940,Lockhart; SC; Conventional Hydroelectric
 eia860m_operating_generators,eia860:3290:1,operating_year,2026-10,1914.0,pre1940,Parr Hydro; SC; Conventional Hydroelectric
 eia860m_operating_generators,eia860:3290:6,operating_year,2026-10,1921.0,pre1940,Parr Hydro; SC; Conventional Hydroelectric
-eia860m_operating_generators,eia860:338:2,operating_year,2026-10,1913.0,pre1940,Kaweah 3; CA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:3415:2,operating_year,2026-10,1938.0,pre1940,Pickwick Landing Dam; TN; Conventional Hydroelectric
 eia860m_operating_generators,eia860:3656:2,operating_year,2026-10,1910.0,pre1940,Pioneer; UT; Conventional Hydroelectric
-eia860m_operating_generators,eia860:365:2,operating_year,2026-10,1909.0,pre1940,Lower Tule River; CA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:3714:2,operating_year,2026-10,1920.0,pre1940,Glen; VT; Conventional Hydroelectric
 eia860m_operating_generators,eia860:3746:GEN1,operating_year,2026-10,1924.0,pre1940,Harriman; VT; Conventional Hydroelectric
 eia860m_operating_generators,eia860:3825:3,operating_year,2026-10,1938.0,pre1940,Pinnacles; VA; Conventional Hydroelectric
@@ -172,7 +160,6 @@ eia860m_operating_generators,eia860:3974:5,operating_year,2026-10,1903.0,pre1940
 eia860m_operating_generators,eia860:4053:HC1,operating_year,2026-10,1926.0,pre1940,Kilbourn; WI; Conventional Hydroelectric
 eia860m_operating_generators,eia860:4064:1,operating_year,2026-10,1923.0,pre1940,Hat Rapids; WI; Conventional Hydroelectric
 eia860m_operating_generators,eia860:4065:1,operating_year,2026-10,1910.0,pre1940,High Falls (WI); WI; Conventional Hydroelectric
-eia860m_operating_generators,eia860:4100:4,operating_year,2026-10,1930.0,pre1940,Arcadia Electric; WI; Petroleum Liquids
 eia860m_operating_generators,eia860:50010:GEN7,operating_year,2026-10,1917.0,pre1940,Glen Ferris Hydro; WV; Conventional Hydroelectric
 eia860m_operating_generators,eia860:50011:GEN2,operating_year,2026-10,1936.0,pre1940,Hawks Nest Hydro; WV; Conventional Hydroelectric
 eia860m_operating_generators,eia860:50047:GEN5,operating_year,2026-10,1912.0,pre1940,International Paper Jay Hydro; ME; Conventional Hydroelectric
@@ -181,10 +168,8 @@ eia860m_operating_generators,eia860:50639:HGN6,operating_year,2026-10,1929.0,pre
 eia860m_operating_generators,eia860:54134:MIH3,operating_year,2026-10,1917.0,pre1940,Great Lakes Hydro America - ME; ME; Conventional Hydroelectric
 eia860m_operating_generators,eia860:54895:YF3,operating_year,2026-10,1919.0,pre1940,Falls Hydro; NC; Conventional Hydroelectric
 eia860m_operating_generators,eia860:54900:1,operating_year,2026-10,1930.0,pre1940,Calderwood; TN; Conventional Hydroelectric
-eia860m_operating_generators,eia860:55864:KAH3,operating_year,2026-10,1925.0,pre1940,Kaheka Hydro; HI; Conventional Hydroelectric
 eia860m_operating_generators,eia860:57069:2,operating_year,2026-10,1924.0,pre1940,Twin Cities Hydro LLC; MN; Conventional Hydroelectric
 eia860m_operating_generators,eia860:6047:GEN1,operating_year,2026-10,1913.0,pre1940,Deerfield 2; MA; Conventional Hydroelectric
-eia860m_operating_generators,eia860:6200:B-2,operating_year,2026-10,1931.0,pre1940,Rock Island; WA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:6206:2,operating_year,2026-10,1905.0,pre1940,Tacoma; CO; Conventional Hydroelectric
 eia860m_operating_generators,eia860:6231:4,operating_year,2026-10,1901.0,pre1940,Apple River; WI; Conventional Hydroelectric
 eia860m_operating_generators,eia860:6398:6,operating_year,2026-10,1927.0,pre1940,Minidoka; ID; Conventional Hydroelectric
@@ -201,7 +186,6 @@ eia860m_operating_generators,eia860:6543:1,operating_year,2026-10,1909.0,pre1940
 eia860m_operating_generators,eia860:6618:2,operating_year,2026-10,1923.0,pre1940,Highgate Falls; VT; Conventional Hydroelectric
 eia860m_operating_generators,eia860:6636:4,operating_year,2026-10,1926.0,pre1940,Lake Lynn Hydro Station; PA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:66:2,operating_year,2026-10,1909.0,pre1940,Skagway; AK; Conventional Hydroelectric
-eia860m_operating_generators,eia860:674:1,operating_year,2026-10,1925.0,pre1940,Pilot Butte; WY; Conventional Hydroelectric
 eia860m_operating_generators,eia860:706:2,operating_year,2026-10,1921.0,pre1940,Flint River; GA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:707:4,operating_year,2026-10,1920.0,pre1940,Goat Rock; AL; Conventional Hydroelectric
 eia860m_operating_generators,eia860:712:6,operating_year,2026-10,1917.0,pre1940,Lloyd Shoals; GA; Conventional Hydroelectric
@@ -211,7 +195,6 @@ eia860m_operating_generators,eia860:818:3,operating_year,2026-10,1921.0,pre1940,
 eia860m_operating_generators,eia860:9864:2,operating_year,2026-10,1938.0,pre1940,Cabot Holyoke; MA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:986:2,operating_year,2026-10,1921.0,pre1940,Elkhart; IN; Conventional Hydroelectric
 eia860m_operating_generators,eia860:10279:6,operating_year,2026-10,1925.0,pre1940,Kansas River Project; KS; Conventional Hydroelectric
-eia860m_operating_generators,eia860:10613:HG2,operating_year,2026-10,1912.0,pre1940,"Woodland Pulp, LLC; ME; Conventional Hydroelectric"
 eia860m_operating_generators,eia860:10656:3,operating_year,2026-10,1930.0,pre1940,French Paper Hydro; MI; Conventional Hydroelectric
 eia860m_operating_generators,eia860:1365:1,operating_year,2026-10,1928.0,pre1940,Ohio Falls; KY; Conventional Hydroelectric
 eia860m_operating_generators,eia860:1365:6,operating_year,2026-10,1928.0,pre1940,Ohio Falls; KY; Conventional Hydroelectric
@@ -233,14 +216,12 @@ eia860m_operating_generators,eia860:1895:3,operating_year,2026-10,1922.0,pre1940
 eia860m_operating_generators,eia860:2137:5,operating_year,2026-10,1936.0,pre1940,Jackson (MO); MO; Petroleum Liquids
 eia860m_operating_generators,eia860:214:1,operating_year,2026-10,1902.0,pre1940,Alta Powerhouse; CA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2191:MOR2,operating_year,2026-10,1930.0,pre1940,Morony; MT; Conventional Hydroelectric
-eia860m_operating_generators,eia860:224:2,operating_year,2026-10,1900.0,pre1940,Centerville PH; CA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2274:1,operating_year,2026-10,1935.0,pre1940,North Platte; NE; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2349:GEN2,operating_year,2026-10,1930.0,pre1940,Comerford; NH; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2352:4,operating_year,2026-10,1909.0,pre1940,Vernon Dam; VT; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2551:2,operating_year,2026-10,1918.0,pre1940,Colton; NY; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2551:3,operating_year,2026-10,1928.0,pre1940,Colton; NY; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2573:1,operating_year,2026-10,1924.0,pre1940,Heuvelton; NY; Conventional Hydroelectric
-eia860m_operating_generators,eia860:2575:3,operating_year,2026-10,1925.0,pre1940,High Falls - Croghan NY; NY; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2579:2,operating_year,2026-10,1912.0,pre1940,Inghams; NY; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2598:3,operating_year,2026-10,1924.0,pre1940,Piercefield; NY; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2621:4,operating_year,2026-10,1926.0,pre1940,Varick; NY; Conventional Hydroelectric
@@ -254,7 +235,6 @@ eia860m_operating_generators,eia860:3145:HW6,operating_year,2026-10,1911.0,pre19
 eia860m_operating_generators,eia860:3175:41,operating_year,2026-10,1931.0,pre1940,Safe Harbor; PA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:3175:6,operating_year,2026-10,1932.0,pre1940,Safe Harbor; PA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:318:5,operating_year,2026-10,1921.0,pre1940,Big Creek 2; CA; Conventional Hydroelectric
-eia860m_operating_generators,eia860:3289:2,operating_year,2026-10,1905.0,pre1940,Neal Shoals; SC; Conventional Hydroelectric
 eia860m_operating_generators,eia860:3290:2,operating_year,2026-10,1914.0,pre1940,Parr Hydro; SC; Conventional Hydroelectric
 eia860m_operating_generators,eia860:3404:1,operating_year,2026-10,1916.0,pre1940,Great Falls (TN); TN; Conventional Hydroelectric
 eia860m_operating_generators,eia860:340:3,operating_year,2026-10,1907.0,pre1940,Kern River 1; CA; Conventional Hydroelectric
@@ -283,7 +263,6 @@ eia860m_operating_generators,eia860:50166:GEN2A,operating_year,2026-10,1916.0,pr
 eia860m_operating_generators,eia860:50380:GEN3,operating_year,2026-10,1936.0,pre1940,Upriver Dam Hydro Plant; WA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:50395:HY3,operating_year,2026-10,1923.0,pre1940,Georgia-Pacific Corp - Nekoosa Mill; WI; Conventional Hydroelectric
 eia860m_operating_generators,eia860:50408:2,operating_year,2026-10,1922.0,pre1940,Park Mill; WI; Conventional Hydroelectric
-eia860m_operating_generators,eia860:54134:DOH4,operating_year,2026-10,1925.0,pre1940,Great Lakes Hydro America - ME; ME; Conventional Hydroelectric
 eia860m_operating_generators,eia860:54134:DOH8,operating_year,2026-10,1930.0,pre1940,Great Lakes Hydro America - ME; ME; Conventional Hydroelectric
 eia860m_operating_generators,eia860:54134:MIH5,operating_year,2026-10,1921.0,pre1940,Great Lakes Hydro America - ME; ME; Conventional Hydroelectric
 eia860m_operating_generators,eia860:54969:1,operating_year,2026-10,1925.0,pre1940,Dixon Hydroelectric Dam; IL; Conventional Hydroelectric
@@ -303,7 +282,6 @@ eia860m_operating_generators,eia860:6531:1,operating_year,2026-10,1911.0,pre1940
 eia860m_operating_generators,eia860:725:2,operating_year,2026-10,1923.0,pre1940,Tugalo; GA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:774:1,operating_year,2026-10,1921.0,pre1940,Waiau Hydro; HI; Conventional Hydroelectric
 eia860m_operating_generators,eia860:7810:3,operating_year,2026-10,1929.0,pre1940,Argyle; WI; Conventional Hydroelectric
-eia860m_operating_generators,eia860:7911:1,operating_year,2026-10,1921.0,pre1940,Kern Canyon; CA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:825:2,operating_year,2026-10,1925.0,pre1940,Ashton; ID; Conventional Hydroelectric
 eia860m_operating_generators,eia860:829:1,operating_year,2026-10,1915.0,pre1940,Oneida; ID; Conventional Hydroelectric
 eia860m_operating_generators,eia860:8902:A8,operating_year,2026-10,1937.0,pre1940,Hoover Dam (AZ); AZ; Conventional Hydroelectric
@@ -331,7 +309,6 @@ eia860m_operating_generators,eia860:1751:65,operating_year,2026-10,1916.0,pre194
 eia860m_operating_generators,eia860:1776:3,operating_year,2026-10,1927.0,pre1940,Chalk Hill; MI; Conventional Hydroelectric
 eia860m_operating_generators,eia860:1871:T1,operating_year,2026-10,1925.0,pre1940,Kleber; MI; Conventional Hydroelectric
 eia860m_operating_generators,eia860:1895:1,operating_year,2026-10,1922.0,pre1940,Knife Falls; MN; Conventional Hydroelectric
-eia860m_operating_generators,eia860:1899:2,operating_year,2026-10,1923.0,pre1940,Scanlon; MN; Conventional Hydroelectric
 eia860m_operating_generators,eia860:1901:5,operating_year,2026-10,1919.0,pre1940,Thomson; MN; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2106:3,operating_year,2026-10,1931.0,pre1940,Osage Dam; MO; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2349:GEN4,operating_year,2026-10,1930.0,pre1940,Comerford; NH; Conventional Hydroelectric
@@ -353,8 +330,6 @@ eia860m_operating_generators,eia860:2617:3,operating_year,2026-10,1913.0,pre1940
 eia860m_operating_generators,eia860:2729:2,operating_year,2026-10,1928.0,pre1940,Oxford Dam; NC; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2730:3,operating_year,2026-10,1925.0,pre1940,Rhodhiss; NC; Conventional Hydroelectric
 eia860m_operating_generators,eia860:292:1,operating_year,2026-10,1917.0,pre1940,Wise; CA; Conventional Hydroelectric
-eia860m_operating_generators,eia860:3075:1,operating_year,2026-10,1938.0,pre1940,Bonneville; OR; Conventional Hydroelectric
-eia860m_operating_generators,eia860:3075:2,operating_year,2026-10,1938.0,pre1940,Bonneville; OR; Conventional Hydroelectric
 eia860m_operating_generators,eia860:3259:2,operating_year,2026-10,1907.0,pre1940,Great Falls (SC); SC; Conventional Hydroelectric
 eia860m_operating_generators,eia860:326:2,operating_year,2026-10,1919.0,pre1940,Bishop Creek 5; CA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:3270:3,operating_year,2026-10,1919.0,pre1940,Wateree Hydro; SC; Conventional Hydroelectric
@@ -366,8 +341,6 @@ eia860m_operating_generators,eia860:3412:3,operating_year,2026-10,1912.0,pre1940
 eia860m_operating_generators,eia860:3412:5,operating_year,2026-10,1914.0,pre1940,Ocoee 1; TN; Conventional Hydroelectric
 eia860m_operating_generators,eia860:3437:2,operating_year,2026-10,1932.0,pre1940,Eagle Pass; TX; Conventional Hydroelectric
 eia860m_operating_generators,eia860:357:2,operating_year,2026-10,1917.0,pre1940,Rush Creek; CA; Conventional Hydroelectric
-eia860m_operating_generators,eia860:3581:1,operating_year,2026-10,1927.0,pre1940,Abbott TP 3; TX; Conventional Hydroelectric
-eia860m_operating_generators,eia860:3584:1,operating_year,2026-10,1931.0,pre1940,H 5; TX; Conventional Hydroelectric
 eia860m_operating_generators,eia860:3646:1,operating_year,2026-10,1927.0,pre1940,Cutler Hydro; UT; Conventional Hydroelectric
 eia860m_operating_generators,eia860:3716:3,operating_year,2026-10,1917.0,pre1940,Lower Middlebury; VT; Conventional Hydroelectric
 eia860m_operating_generators,eia860:3743:1,operating_year,2026-10,1917.0,pre1940,West Danville 15; VT; Conventional Hydroelectric
@@ -383,7 +356,6 @@ eia860m_operating_generators,eia860:398:2,operating_year,2026-10,1927.0,pre1940,
 eia860m_operating_generators,eia860:4011:6,operating_year,2026-10,1910.0,pre1940,St Croix Falls; WI; Conventional Hydroelectric
 eia860m_operating_generators,eia860:4015:2,operating_year,2026-10,1917.0,pre1940,Wissota; WI; Conventional Hydroelectric
 eia860m_operating_generators,eia860:4056:1,operating_year,2026-10,1915.0,pre1940,Prairie Du Sac; WI; Conventional Hydroelectric
-eia860m_operating_generators,eia860:4065:4,operating_year,2026-10,1910.0,pre1940,High Falls (WI); WI; Conventional Hydroelectric
 eia860m_operating_generators,eia860:4067:2,operating_year,2026-10,1923.0,pre1940,Johnson Falls; WI; Conventional Hydroelectric
 eia860m_operating_generators,eia860:4071:3,operating_year,2026-10,1921.0,pre1940,Potato Rapids; WI; Conventional Hydroelectric
 eia860m_operating_generators,eia860:4122:4,operating_year,2026-10,1926.0,pre1940,Rapide Croche; WI; Conventional Hydroelectric
@@ -391,18 +363,15 @@ eia860m_operating_generators,eia860:4178:2,operating_year,2026-10,1928.0,pre1940
 eia860m_operating_generators,eia860:50010:GEN6,operating_year,2026-10,1912.0,pre1940,Glen Ferris Hydro; WV; Conventional Hydroelectric
 eia860m_operating_generators,eia860:50082:GEN2,operating_year,2026-10,1910.0,pre1940,International Paper Livermore Hydro; ME; Conventional Hydroelectric
 eia860m_operating_generators,eia860:50082:GEN4,operating_year,2026-10,1910.0,pre1940,International Paper Livermore Hydro; ME; Conventional Hydroelectric
-eia860m_operating_generators,eia860:50311:GEN2,operating_year,2026-10,1935.0,pre1940,Passaic Valley Water Commission; NJ; Conventional Hydroelectric
 eia860m_operating_generators,eia860:50380:GEN1,operating_year,2026-10,1936.0,pre1940,Upriver Dam Hydro Plant; WA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:50395:HY2,operating_year,2026-10,1917.0,pre1940,Georgia-Pacific Corp - Nekoosa Mill; WI; Conventional Hydroelectric
 eia860m_operating_generators,eia860:50395:HY4,operating_year,2026-10,1912.0,pre1940,Georgia-Pacific Corp - Nekoosa Mill; WI; Conventional Hydroelectric
 eia860m_operating_generators,eia860:50447:GEN3,operating_year,2026-10,1903.0,pre1940,S D Warren Westbrook; ME; Conventional Hydroelectric
-eia860m_operating_generators,eia860:50933:HYD3,operating_year,2026-10,1926.0,pre1940,Rhinelander Mill; WI; Conventional Hydroelectric
 eia860m_operating_generators,eia860:539:1,operating_year,2026-10,1929.0,pre1940,Rocky River (CT); CT; Hydroelectric Pumped Storage
 eia860m_operating_generators,eia860:539:2,operating_year,2026-10,1928.0,pre1940,Rocky River (CT); CT; Hydroelectric Pumped Storage
 eia860m_operating_generators,eia860:539:3,operating_year,2026-10,1928.0,pre1940,Rocky River (CT); CT; Hydroelectric Pumped Storage
 eia860m_operating_generators,eia860:54103:HG5,operating_year,2026-10,1926.0,pre1940,Port Edwards Mill; WI; Conventional Hydroelectric
 eia860m_operating_generators,eia860:54103:HG6,operating_year,2026-10,1926.0,pre1940,Port Edwards Mill; WI; Conventional Hydroelectric
-eia860m_operating_generators,eia860:54134:DOH3,operating_year,2026-10,1925.0,pre1940,Great Lakes Hydro America - ME; ME; Conventional Hydroelectric
 eia860m_operating_generators,eia860:54134:MIH4,operating_year,2026-10,1917.0,pre1940,Great Lakes Hydro America - ME; ME; Conventional Hydroelectric
 eia860m_operating_generators,eia860:54639:XP5,operating_year,2026-10,1924.0,pre1940,Berlin Gorham; NH; Conventional Hydroelectric
 eia860m_operating_generators,eia860:54896:HR1,operating_year,2026-10,1927.0,pre1940,High Rock Hydro; NC; Conventional Hydroelectric
@@ -419,7 +388,6 @@ eia860m_operating_generators,eia860:6459:1,operating_year,2026-10,1927.0,pre1940
 eia860m_operating_generators,eia860:6459:2,operating_year,2026-10,1928.0,pre1940,Big Fork; MT; Conventional Hydroelectric
 eia860m_operating_generators,eia860:6483:GEN3,operating_year,2026-10,1931.0,pre1940,Mcindoes; VT; Conventional Hydroelectric
 eia860m_operating_generators,eia860:6529:GEN1,operating_year,2026-10,1922.0,pre1940,Searsburg; VT; Conventional Hydroelectric
-eia860m_operating_generators,eia860:7147:4,operating_year,2026-10,1904.0,pre1940,Mill Creek 3; CA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:718:1,operating_year,2026-10,1926.0,pre1940,Nacoochee; GA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:725:3,operating_year,2026-10,1924.0,pre1940,Tugalo; GA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:814:1,operating_year,2026-10,1937.0,pre1940,Clear Lake; ID; Conventional Hydroelectric
@@ -428,7 +396,6 @@ eia860m_operating_generators,eia860:999:1,operating_year,2026-10,1925.0,pre1940,
 eia860m_operating_generators,eia860:10530:2,operating_year,2026-10,1924.0,pre1940,Feeder Dam Hydro Plant; NY; Conventional Hydroelectric
 eia860m_operating_generators,eia860:10531:2,operating_year,2026-10,1931.0,pre1940,Beebee Island Hydro Plant; NY; Conventional Hydroelectric
 eia860m_operating_generators,eia860:10538:GEN2,operating_year,2026-10,1931.0,pre1940,Dexter Plant; NY; Conventional Hydroelectric
-eia860m_operating_generators,eia860:10613:HG6,operating_year,2026-10,1906.0,pre1940,"Woodland Pulp, LLC; ME; Conventional Hydroelectric"
 eia860m_operating_generators,eia860:10656:2,operating_year,2026-10,1927.0,pre1940,French Paper Hydro; MI; Conventional Hydroelectric
 eia860m_operating_generators,eia860:1109:14,operating_year,2026-10,1913.0,pre1940,Keokuk; IA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:1109:2,operating_year,2026-10,1913.0,pre1940,Keokuk; IA; Conventional Hydroelectric
@@ -455,7 +422,6 @@ eia860m_operating_generators,eia860:243:1,operating_year,2026-10,1921.0,pre1940,
 eia860m_operating_generators,eia860:2550:2,operating_year,2026-10,1913.0,pre1940,Chasm; NY; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2586:2,operating_year,2026-10,1915.0,pre1940,Minetto; NY; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2588:1,operating_year,2026-10,1929.0,pre1940,Moshier; NY; Conventional Hydroelectric
-eia860m_operating_generators,eia860:2596:5,operating_year,2026-10,1914.0,pre1940,Oswego Falls West; NY; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2597:1,operating_year,2026-10,1925.0,pre1940,Parishville; NY; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2605:4,operating_year,2026-10,1922.0,pre1940,School Street; NY; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2606:1,operating_year,2026-10,1908.0,pre1940,Schaghticoke; NY; Conventional Hydroelectric
@@ -471,8 +437,6 @@ eia860m_operating_generators,eia860:323:1,operating_year,2026-10,1908.0,pre1940,
 eia860m_operating_generators,eia860:3293:1,operating_year,2026-10,1930.0,pre1940,Saluda Lexington; SC; Conventional Hydroelectric
 eia860m_operating_generators,eia860:336:2,operating_year,2026-10,1929.0,pre1940,Kaweah 2; CA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:342:2,operating_year,2026-10,1912.0,pre1940,Lundy; CA; Conventional Hydroelectric
-eia860m_operating_generators,eia860:3581:2,operating_year,2026-10,1927.0,pre1940,Abbott TP 3; TX; Conventional Hydroelectric
-eia860m_operating_generators,eia860:3585:1,operating_year,2026-10,1927.0,pre1940,Nolte; TX; Conventional Hydroelectric
 eia860m_operating_generators,eia860:3666:1,operating_year,2026-10,1921.0,pre1940,Brigham City; UT; Conventional Hydroelectric
 eia860m_operating_generators,eia860:3737:H2,operating_year,2026-10,1917.0,pre1940,Essex Junction 19; VT; Conventional Hydroelectric
 eia860m_operating_generators,eia860:3740:1,operating_year,2026-10,1928.0,pre1940,Middlesex 2; VT; Conventional Hydroelectric
@@ -487,7 +451,6 @@ eia860m_operating_generators,eia860:4065:5,operating_year,2026-10,1910.0,pre1940
 eia860m_operating_generators,eia860:4182:3,operating_year,2026-10,1939.0,pre1940,Seminoe; WY; Conventional Hydroelectric
 eia860m_operating_generators,eia860:50010:GEN1,operating_year,2026-10,1912.0,pre1940,Glen Ferris Hydro; WV; Conventional Hydroelectric
 eia860m_operating_generators,eia860:50082:GEN5,operating_year,2026-10,1910.0,pre1940,International Paper Livermore Hydro; ME; Conventional Hydroelectric
-eia860m_operating_generators,eia860:50311:GEN3,operating_year,2026-10,1935.0,pre1940,Passaic Valley Water Commission; NJ; Conventional Hydroelectric
 eia860m_operating_generators,eia860:50447:GEN4,operating_year,2026-10,1913.0,pre1940,S D Warren Westbrook; ME; Conventional Hydroelectric
 eia860m_operating_generators,eia860:50933:HYD2,operating_year,2026-10,1917.0,pre1940,Rhinelander Mill; WI; Conventional Hydroelectric
 eia860m_operating_generators,eia860:54374:NO2,operating_year,2026-10,1925.0,pre1940,Sinclair Oil Refinery; WY; Other Gases
@@ -518,7 +481,6 @@ eia860m_operating_generators,eia860:10520:1,operating_year,2026-10,1925.0,pre194
 eia860m_operating_generators,eia860:10694:8281,operating_year,2026-10,1920.0,pre1940,Pepperell Hydro Power Plant; MA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:1109:4,operating_year,2026-10,1913.0,pre1940,Keokuk; IA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:145:HM2,operating_year,2026-10,1927.0,pre1940,Horse Mesa; AZ; Conventional Hydroelectric
-eia860m_operating_generators,eia860:145:HM3,operating_year,2026-10,1927.0,pre1940,Horse Mesa; AZ; Conventional Hydroelectric
 eia860m_operating_generators,eia860:1478:SW01,operating_year,2026-10,1913.0,pre1940,Stillwater Hydro Station; ME; Conventional Hydroelectric
 eia860m_operating_generators,eia860:1504:SH5,operating_year,2026-10,1913.0,pre1940,Shawmut; ME; Conventional Hydroelectric
 eia860m_operating_generators,eia860:1574:2,operating_year,2026-10,1928.0,pre1940,Conowingo; MD; Conventional Hydroelectric
@@ -537,7 +499,6 @@ eia860m_operating_generators,eia860:19:3,operating_year,2026-10,1931.0,pre1940,T
 eia860m_operating_generators,eia860:2181:BLA3,operating_year,2026-10,1927.0,pre1940,Black Eagle; MT; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2355:2,operating_year,2026-10,1925.0,pre1940,Ayers Island; NH; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2522:1,operating_year,2026-10,1921.0,pre1940,Cadyville; NY; Conventional Hydroelectric
-eia860m_operating_generators,eia860:2532:1,operating_year,2026-10,1928.0,pre1940,Kent Falls; NY; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2543:2,operating_year,2026-10,1924.0,pre1940,Beardslee; NY; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2550:3,operating_year,2026-10,1926.0,pre1940,Chasm; NY; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2564:1,operating_year,2026-10,1911.0,pre1940,Franklin (NY); NY; Conventional Hydroelectric
@@ -553,7 +514,6 @@ eia860m_operating_generators,eia860:318:3,operating_year,2026-10,1913.0,pre1940,
 eia860m_operating_generators,eia860:319:1,operating_year,2026-10,1923.0,pre1940,Big Creek 3; CA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:3256:3,operating_year,2026-10,1923.0,pre1940,Dearborn; SC; Conventional Hydroelectric
 eia860m_operating_generators,eia860:3271:2,operating_year,2026-10,1925.0,pre1940,Wylie; SC; Conventional Hydroelectric
-eia860m_operating_generators,eia860:3289:1,operating_year,2026-10,1905.0,pre1940,Neal Shoals; SC; Conventional Hydroelectric
 eia860m_operating_generators,eia860:340:1,operating_year,2026-10,1907.0,pre1940,Kern River 1; CA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:3595:1,operating_year,2026-10,1938.0,pre1940,Buchanan Dam (TX); TX; Conventional Hydroelectric
 eia860m_operating_generators,eia860:3651:1,operating_year,2026-10,1896.0,pre1940,Granite; UT; Conventional Hydroelectric
@@ -580,8 +540,6 @@ eia860m_operating_generators,eia860:50178:GEN2,operating_year,2026-10,1915.0,pre
 eia860m_operating_generators,eia860:50190:HG7,operating_year,2026-10,1910.0,pre1940,Domtar Paper Company Rothschild; WI; Conventional Hydroelectric
 eia860m_operating_generators,eia860:50267:RED1,operating_year,2026-10,1931.0,pre1940,Redlands Water & Power; CO; Conventional Hydroelectric
 eia860m_operating_generators,eia860:50409:5,operating_year,2026-10,1924.0,pre1940,Menominee Mill Marinette; MI; Conventional Hydroelectric
-eia860m_operating_generators,eia860:54202:3,operating_year,2026-10,1920.0,pre1940,Upper Androscoggin; ME; Conventional Hydroelectric
-eia860m_operating_generators,eia860:54675:HG1,operating_year,2026-10,1926.0,pre1940,Spartanburg Water System; SC; Conventional Hydroelectric
 eia860m_operating_generators,eia860:54885:1H,operating_year,2026-10,1926.0,pre1940,Kimberly Mill; WI; Conventional Hydroelectric
 eia860m_operating_generators,eia860:55288:MW05,operating_year,2026-10,1925.0,pre1940,Medway Hydro; ME; Conventional Hydroelectric
 eia860m_operating_generators,eia860:56703:1,operating_year,2026-10,1923.0,pre1940,Lyons Falls Hydroelectric; NY; Conventional Hydroelectric
@@ -589,7 +547,6 @@ eia860m_operating_generators,eia860:57190:UNIT4,operating_year,2026-10,1900.0,pr
 eia860m_operating_generators,eia860:58438:TURB2,operating_year,2026-10,1912.0,pre1940,Spearfish Hydro; SD; Conventional Hydroelectric
 eia860m_operating_generators,eia860:61207:UNIT3,operating_year,2026-10,1922.0,pre1940,Green Island Hydroelectric Station; NY; Conventional Hydroelectric
 eia860m_operating_generators,eia860:61641:23,operating_year,2026-10,1917.0,pre1940,Seneca Falls Hydroelectric Project; NY; Conventional Hydroelectric
-eia860m_operating_generators,eia860:6200:B-1,operating_year,2026-10,1931.0,pre1940,Rock Island; WA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:6280:6,operating_year,2026-10,1931.0,pre1940,Ozark Beach; MO; Conventional Hydroelectric
 eia860m_operating_generators,eia860:62:5,operating_year,2026-10,1915.0,pre1940,Annex Creek; AK; Conventional Hydroelectric
 eia860m_operating_generators,eia860:6378:DW3,operating_year,2026-10,1920.0,pre1940,Dwight; MA; Conventional Hydroelectric
@@ -598,8 +555,6 @@ eia860m_operating_generators,eia860:6440:6,operating_year,2026-10,1925.0,pre1940
 eia860m_operating_generators,eia860:6450:2,operating_year,2026-10,1905.0,pre1940,Proctor; VT; Conventional Hydroelectric
 eia860m_operating_generators,eia860:6456:2,operating_year,2026-10,1922.0,pre1940,Carver Falls; NY; Conventional Hydroelectric
 eia860m_operating_generators,eia860:6480:3,operating_year,2026-10,1932.0,pre1940,San Francisquito 2; CA; Conventional Hydroelectric
-eia860m_operating_generators,eia860:6526:1,operating_year,2026-10,1926.0,pre1940,Rainbow Falls Auscble; NY; Conventional Hydroelectric
-eia860m_operating_generators,eia860:6526:2,operating_year,2026-10,1927.0,pre1940,Rainbow Falls Auscble; NY; Conventional Hydroelectric
 eia860m_operating_generators,eia860:6561:1,operating_year,2026-10,1935.0,pre1940,Marmet; WV; Conventional Hydroelectric
 eia860m_operating_generators,eia860:6636:1,operating_year,2026-10,1926.0,pre1940,Lake Lynn Hydro Station; PA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:712:1,operating_year,2026-10,1911.0,pre1940,Lloyd Shoals; GA; Conventional Hydroelectric
@@ -633,17 +588,12 @@ eia860m_operating_generators,eia860:1901:2,operating_year,2026-10,1907.0,pre1940
 eia860m_operating_generators,eia860:1902:2,operating_year,2026-10,1923.0,pre1940,Winton; MN; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2237:1,operating_year,2026-10,1930.0,pre1940,Falls City; NE; Petroleum Liquids
 eia860m_operating_generators,eia860:2273:2,operating_year,2026-10,1936.0,pre1940,Monroe (NE); NE; Conventional Hydroelectric
-eia860m_operating_generators,eia860:242:1,operating_year,2026-10,1921.0,pre1940,Hamilton Branch; CA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2556:2,operating_year,2026-10,1928.0,pre1940,Eel Weir; NY; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2559:2,operating_year,2026-10,1916.0,pre1940,Elmer; NY; Conventional Hydroelectric
-eia860m_operating_generators,eia860:2596:4,operating_year,2026-10,1914.0,pre1940,Oswego Falls West; NY; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2707:2,operating_year,2026-10,1912.0,pre1940,Blewett; NC; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2707:3,operating_year,2026-10,1912.0,pre1940,Blewett; NC; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2715:3,operating_year,2026-10,1930.0,pre1940,Walters; NC; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2728:3,operating_year,2026-10,1923.0,pre1940,Mountain Island; NC; Conventional Hydroelectric
-eia860m_operating_generators,eia860:2811:1,operating_year,2026-10,1937.0,pre1940,Grafton; ND; Petroleum Liquids
-eia860m_operating_generators,eia860:293:2,operating_year,2026-10,1910.0,pre1940,A G Wishon; CA; Conventional Hydroelectric
-eia860m_operating_generators,eia860:293:3,operating_year,2026-10,1910.0,pre1940,A G Wishon; CA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:296:3,operating_year,2026-10,1910.0,pre1940,Fall Creek; CA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:3145:HW5,operating_year,2026-10,1911.0,pre1940,Holtwood; PA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:3175:2,operating_year,2026-10,1934.0,pre1940,Safe Harbor; PA; Conventional Hydroelectric
@@ -652,18 +602,14 @@ eia860m_operating_generators,eia860:318:6,operating_year,2026-10,1925.0,pre1940,
 eia860m_operating_generators,eia860:319:3,operating_year,2026-10,1923.0,pre1940,Big Creek 3; CA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:3258:4,operating_year,2026-10,1908.0,pre1940,Gaston Shoals; SC; Conventional Hydroelectric
 eia860m_operating_generators,eia860:325:5,operating_year,2026-10,1909.0,pre1940,Bishop Creek 4; CA; Conventional Hydroelectric
-eia860m_operating_generators,eia860:3283:7,operating_year,2026-10,1927.0,pre1940,Columbia Canal Hydro; SC; Conventional Hydroelectric
-eia860m_operating_generators,eia860:332:2,operating_year,2026-10,1917.0,pre1940,Fontana; CA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:340:2,operating_year,2026-10,1907.0,pre1940,Kern River 1; CA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:3413:1,operating_year,2026-10,1913.0,pre1940,Ocoee 2; TN; Conventional Hydroelectric
 eia860m_operating_generators,eia860:3421:1,operating_year,2026-10,1912.0,pre1940,Wilbur; TN; Conventional Hydroelectric
 eia860m_operating_generators,eia860:3437:3,operating_year,2026-10,1932.0,pre1940,Eagle Pass; TX; Conventional Hydroelectric
 eia860m_operating_generators,eia860:3598:1,operating_year,2026-10,1938.0,pre1940,Inks; TX; Conventional Hydroelectric
 eia860m_operating_generators,eia860:3646:2,operating_year,2026-10,1927.0,pre1940,Cutler Hydro; UT; Conventional Hydroelectric
-eia860m_operating_generators,eia860:365:1,operating_year,2026-10,1909.0,pre1940,Lower Tule River; CA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:3869:2,operating_year,2026-10,1908.0,pre1940,Nine Mile; WA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:3878:2,operating_year,2026-10,1930.0,pre1940,Yelm; WA; Conventional Hydroelectric
-eia860m_operating_generators,eia860:3971:5,operating_year,2026-10,1896.0,pre1940,Biron; WI; Conventional Hydroelectric
 eia860m_operating_generators,eia860:3973:1,operating_year,2026-10,1918.0,pre1940,Stevens Point; WI; Conventional Hydroelectric
 eia860m_operating_generators,eia860:3975:8,operating_year,2026-10,1891.0,pre1940,Whiting; WI; Conventional Hydroelectric
 eia860m_operating_generators,eia860:3998:3,operating_year,2026-10,1910.0,pre1940,Cedar Falls (WI); WI; Conventional Hydroelectric
@@ -690,9 +636,7 @@ eia860m_operating_generators,eia860:6424:A-1,operating_year,2026-10,1927.0,pre19
 eia860m_operating_generators,eia860:6431:21,operating_year,2026-10,1924.0,pre1940,Gorge; WA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:6546:3,operating_year,2026-10,1938.0,pre1940,Millville Hydro Station; WV; Conventional Hydroelectric
 eia860m_operating_generators,eia860:6561:2,operating_year,2026-10,1935.0,pre1940,Marmet; WV; Conventional Hydroelectric
-eia860m_operating_generators,eia860:7147:5,operating_year,2026-10,1904.0,pre1940,Mill Creek 3; CA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:717:5,operating_year,2026-10,1903.0,pre1940,Morgan Falls; GA; Conventional Hydroelectric
-eia860m_operating_generators,eia860:7436:JH3,operating_year,2026-10,1933.0,pre1940,Vernon; CA; Petroleum Liquids
 eia860m_operating_generators,eia860:7821:4,operating_year,2026-10,1914.0,pre1940,Big Quinnesec 61; MI; Conventional Hydroelectric
 eia860m_operating_generators,eia860:903:2,operating_year,2026-10,1929.0,pre1940,Rockton; IL; Conventional Hydroelectric
 eia860m_operating_generators,eia860:9864:4,operating_year,2026-10,1907.0,pre1940,Cabot Holyoke; MA; Conventional Hydroelectric
@@ -726,19 +670,14 @@ eia860m_operating_generators,eia860:19:1,operating_year,2026-10,1931.0,pre1940,T
 eia860m_operating_generators,eia860:2106:6,operating_year,2026-10,1931.0,pre1940,Osage Dam; MO; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2181:BLA1,operating_year,2026-10,1927.0,pre1940,Black Eagle; MT; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2181:BLA2,operating_year,2026-10,1927.0,pre1940,Black Eagle; MT; Conventional Hydroelectric
-eia860m_operating_generators,eia860:2186:HOL4,operating_year,2026-10,1918.0,pre1940,Holter; MT; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2188:KER1,operating_year,2026-10,1938.0,pre1940,Selis Ksanka Qlispe; MT; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2195:TF2,operating_year,2026-10,1917.0,pre1940,Thompson Falls; MT; Conventional Hydroelectric
-eia860m_operating_generators,eia860:220:H2,operating_year,2026-10,1928.0,pre1940,Bucks Creek; CA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2349:GEN1,operating_year,2026-10,1930.0,pre1940,Comerford; NH; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2544:3,operating_year,2026-10,1918.0,pre1940,Belfort; NY; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2552:3,operating_year,2026-10,1925.0,pre1940,Deferiet; NY; Conventional Hydroelectric
-eia860m_operating_generators,eia860:2612:8,operating_year,2026-10,1924.0,pre1940,Spier Falls; NY; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2630:GEN2,operating_year,2026-10,1923.0,pre1940,Mongaup Falls; NY; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2715:2,operating_year,2026-10,1930.0,pre1940,Walters; NC; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2719:2,operating_year,2026-10,1919.0,pre1940,Bridgewater; NC; Conventional Hydroelectric
-eia860m_operating_generators,eia860:282:1,operating_year,2026-10,1928.0,pre1940,Spaulding 2; CA; Conventional Hydroelectric
-eia860m_operating_generators,eia860:293:1,operating_year,2026-10,1910.0,pre1940,A G Wishon; CA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2975:5,operating_year,2026-10,1936.0,pre1940,Cushing; OK; Natural Gas Internal Combustion Engine
 eia860m_operating_generators,eia860:3034:1,operating_year,2026-10,1932.0,pre1940,Prospect 3; OR; Conventional Hydroelectric
 eia860m_operating_generators,eia860:3145:HW9,operating_year,2026-10,1914.0,pre1940,Holtwood; PA; Conventional Hydroelectric
@@ -746,10 +685,6 @@ eia860m_operating_generators,eia860:3175:7,operating_year,2026-10,1933.0,pre1940
 eia860m_operating_generators,eia860:3255:2,operating_year,2026-10,1926.0,pre1940,Cedar Creek (SC); SC; Conventional Hydroelectric
 eia860m_operating_generators,eia860:3271:3,operating_year,2026-10,1925.0,pre1940,Wylie; SC; Conventional Hydroelectric
 eia860m_operating_generators,eia860:3275:2,operating_year,2026-10,1921.0,pre1940,Lockhart; SC; Conventional Hydroelectric
-eia860m_operating_generators,eia860:3283:3,operating_year,2026-10,1929.0,pre1940,Columbia Canal Hydro; SC; Conventional Hydroelectric
-eia860m_operating_generators,eia860:3583:1,operating_year,2026-10,1931.0,pre1940,H 4; TX; Conventional Hydroelectric
-eia860m_operating_generators,eia860:361:2,operating_year,2026-10,1899.0,pre1940,Santa Ana 1; CA; Conventional Hydroelectric
-eia860m_operating_generators,eia860:361:4,operating_year,2026-10,1899.0,pre1940,Santa Ana 1; CA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:3716:2,operating_year,2026-10,1917.0,pre1940,Lower Middlebury; VT; Conventional Hydroelectric
 eia860m_operating_generators,eia860:3717:1,operating_year,2026-10,1929.0,pre1940,Milton; VT; Conventional Hydroelectric
 eia860m_operating_generators,eia860:3722:2,operating_year,2026-10,1914.0,pre1940,Pittsford; VT; Conventional Hydroelectric
@@ -766,10 +701,8 @@ eia860m_operating_generators,eia860:4053:2,operating_year,2026-10,1939.0,pre1940
 eia860m_operating_generators,eia860:4053:HC5,operating_year,2026-10,1935.0,pre1940,Kilbourn; WI; Conventional Hydroelectric
 eia860m_operating_generators,eia860:4068:2,operating_year,2026-10,1917.0,pre1940,Merrill; WI; Conventional Hydroelectric
 eia860m_operating_generators,eia860:4075:2,operating_year,2026-10,1938.0,pre1940,Tomahawk; WI; Conventional Hydroelectric
-eia860m_operating_generators,eia860:50049:GEN3,operating_year,2026-10,1938.0,pre1940,Humboldt Sawmill Company; CA; Wood/Wood Waste Biomass
 eia860m_operating_generators,eia860:50614:HYD2,operating_year,2026-10,1916.0,pre1940,Mosinee Mill; WI; Conventional Hydroelectric
 eia860m_operating_generators,eia860:50933:HYD1,operating_year,2026-10,1917.0,pre1940,Rhinelander Mill; WI; Conventional Hydroelectric
-eia860m_operating_generators,eia860:54134:MIH2,operating_year,2026-10,1917.0,pre1940,Great Lakes Hydro America - ME; ME; Conventional Hydroelectric
 eia860m_operating_generators,eia860:54134:MIH7,operating_year,2026-10,1921.0,pre1940,Great Lakes Hydro America - ME; ME; Conventional Hydroelectric
 eia860m_operating_generators,eia860:54969:2,operating_year,2026-10,1925.0,pre1940,Dixon Hydroelectric Dam; IL; Conventional Hydroelectric
 eia860m_operating_generators,eia860:553:3,operating_year,2026-10,1919.0,pre1940,Stevenson; CT; Conventional Hydroelectric
@@ -781,7 +714,6 @@ eia860m_operating_generators,eia860:6440:8,operating_year,2026-10,1925.0,pre1940
 eia860m_operating_generators,eia860:6451:2,operating_year,2026-10,1913.0,pre1940,Beldens; VT; Conventional Hydroelectric
 eia860m_operating_generators,eia860:6527:1,operating_year,2026-10,1930.0,pre1940,E J West; NY; Conventional Hydroelectric
 eia860m_operating_generators,eia860:6562:1,operating_year,2026-10,1938.0,pre1940,Winfield; WV; Conventional Hydroelectric
-eia860m_operating_generators,eia860:674:2,operating_year,2026-10,1929.0,pre1940,Pilot Butte; WY; Conventional Hydroelectric
 eia860m_operating_generators,eia860:717:2,operating_year,2026-10,1903.0,pre1940,Morgan Falls; GA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:725:4,operating_year,2026-10,1924.0,pre1940,Tugalo; GA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:10279:3,operating_year,2026-10,1922.0,pre1940,Kansas River Project; KS; Conventional Hydroelectric
@@ -796,7 +728,6 @@ eia860m_operating_generators,eia860:10798:GEN1,operating_year,2026-10,1933.0,pre
 eia860m_operating_generators,eia860:1109:10,operating_year,2026-10,1913.0,pre1940,Keokuk; IA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:1109:3,operating_year,2026-10,1913.0,pre1940,Keokuk; IA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:1109:6,operating_year,2026-10,1913.0,pre1940,Keokuk; IA; Conventional Hydroelectric
-eia860m_operating_generators,eia860:1160:1,operating_year,2026-10,1928.0,pre1940,Manning; IA; Petroleum Liquids
 eia860m_operating_generators,eia860:13:3,operating_year,2026-10,1929.0,pre1940,Jordan Dam; AL; Conventional Hydroelectric
 eia860m_operating_generators,eia860:1469:EL01,operating_year,2026-10,1924.0,pre1940,Ellsworth Hydro Station; ME; Conventional Hydroelectric
 eia860m_operating_generators,eia860:1469:EL02,operating_year,2026-10,1938.0,pre1940,Ellsworth Hydro Station; ME; Conventional Hydroelectric
@@ -808,7 +739,6 @@ eia860m_operating_generators,eia860:1509:WE3,operating_year,2026-10,1921.0,pre19
 eia860m_operating_generators,eia860:1603:2,operating_year,2026-10,1924.0,pre1940,Boatlock; MA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:1607:7,operating_year,2026-10,1922.0,pre1940,Riverside Holyoke; MA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:1634:GF3,operating_year,2026-10,1914.0,pre1940,Gardners Falls; MA; Conventional Hydroelectric
-eia860m_operating_generators,eia860:1638:RB3,operating_year,2026-10,1934.0,pre1940,Redbridge; MA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:166:1,operating_year,2026-10,1932.0,pre1940,Carpenter; AR; Conventional Hydroelectric
 eia860m_operating_generators,eia860:1751:73,operating_year,2026-10,1916.0,pre1940,Edison Sault; MI; Conventional Hydroelectric
 eia860m_operating_generators,eia860:1751:78,operating_year,2026-10,1916.0,pre1940,Edison Sault; MI; Conventional Hydroelectric
@@ -828,7 +758,6 @@ eia860m_operating_generators,eia860:238:1,operating_year,2026-10,1924.0,pre1940,
 eia860m_operating_generators,eia860:2545:2,operating_year,2026-10,1932.0,pre1940,Bennetts Bridge; NY; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2552:2,operating_year,2026-10,1925.0,pre1940,Deferiet; NY; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2556:1,operating_year,2026-10,1928.0,pre1940,Eel Weir; NY; Conventional Hydroelectric
-eia860m_operating_generators,eia860:2560:3,operating_year,2026-10,1911.0,pre1940,Ephratah; NY; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2564:2,operating_year,2026-10,1926.0,pre1940,Franklin (NY); NY; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2598:2,operating_year,2026-10,1924.0,pre1940,Piercefield; NY; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2605:1,operating_year,2026-10,1915.0,pre1940,School Street; NY; Conventional Hydroelectric
@@ -846,10 +775,8 @@ eia860m_operating_generators,eia860:3257:1,operating_year,2026-10,1916.0,pre1940
 eia860m_operating_generators,eia860:3258:5,operating_year,2026-10,1908.0,pre1940,Gaston Shoals; SC; Conventional Hydroelectric
 eia860m_operating_generators,eia860:325:4,operating_year,2026-10,1907.0,pre1940,Bishop Creek 4; CA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:3272:3,operating_year,2026-10,1910.0,pre1940,99 Islands; SC; Conventional Hydroelectric
-eia860m_operating_generators,eia860:3283:1,operating_year,2026-10,1929.0,pre1940,Columbia Canal Hydro; SC; Conventional Hydroelectric
 eia860m_operating_generators,eia860:3290:5,operating_year,2026-10,1914.0,pre1940,Parr Hydro; SC; Conventional Hydroelectric
 eia860m_operating_generators,eia860:3293:4,operating_year,2026-10,1930.0,pre1940,Saluda Lexington; SC; Conventional Hydroelectric
-eia860m_operating_generators,eia860:337:1,operating_year,2026-10,1929.0,pre1940,Kaweah 1; CA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:340:4,operating_year,2026-10,1907.0,pre1940,Kern River 1; CA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:3437:1,operating_year,2026-10,1932.0,pre1940,Eagle Pass; TX; Conventional Hydroelectric
 eia860m_operating_generators,eia860:3582:2,operating_year,2026-10,1927.0,pre1940,Dunlap TP 1; TX; Conventional Hydroelectric
@@ -873,21 +800,15 @@ eia860m_operating_generators,eia860:4063:2,operating_year,2026-10,1938.0,pre1940
 eia860m_operating_generators,eia860:4071:2,operating_year,2026-10,1921.0,pre1940,Potato Rapids; WI; Conventional Hydroelectric
 eia860m_operating_generators,eia860:4107:3,operating_year,2026-10,1932.0,pre1940,Cashton; WI; Petroleum Liquids
 eia860m_operating_generators,eia860:50047:GEN1,operating_year,2026-10,1912.0,pre1940,International Paper Jay Hydro; ME; Conventional Hydroelectric
-eia860m_operating_generators,eia860:50636:3,operating_year,2026-10,1936.0,pre1940,Brainerd Public Utilities; MN; Conventional Hydroelectric
 eia860m_operating_generators,eia860:54103:HG2,operating_year,2026-10,1913.0,pre1940,Port Edwards Mill; WI; Conventional Hydroelectric
-eia860m_operating_generators,eia860:54134:DOH2,operating_year,2026-10,1925.0,pre1940,Great Lakes Hydro America - ME; ME; Conventional Hydroelectric
 eia860m_operating_generators,eia860:541:5,operating_year,2026-10,1903.0,pre1940,Bulls Bridge; CT; Conventional Hydroelectric
-eia860m_operating_generators,eia860:54202:2,operating_year,2026-10,1920.0,pre1940,Upper Androscoggin; ME; Conventional Hydroelectric
-eia860m_operating_generators,eia860:54207:GEN1,operating_year,2026-10,1934.0,pre1940,Clevelandcliffs Warren; OH; Other Gases
 eia860m_operating_generators,eia860:54639:CAS1,operating_year,2026-10,1914.0,pre1940,Berlin Gorham; NH; Conventional Hydroelectric
 eia860m_operating_generators,eia860:54639:GOR3,operating_year,2026-10,1920.0,pre1940,Berlin Gorham; NH; Conventional Hydroelectric
-eia860m_operating_generators,eia860:54867:M387,operating_year,2026-10,1930.0,pre1940,Neenah Paper Munising Mill; MI; Conventional Steam Coal
 eia860m_operating_generators,eia860:54900:3,operating_year,2026-10,1938.0,pre1940,Calderwood; TN; Conventional Hydroelectric
 eia860m_operating_generators,eia860:58679:3,operating_year,2026-10,1927.0,pre1940,Upper Newton Falls; NY; Conventional Hydroelectric
 eia860m_operating_generators,eia860:61231:4,operating_year,2026-10,1937.0,pre1940,Toro Negro; PR; Conventional Hydroelectric
 eia860m_operating_generators,eia860:6388:1,operating_year,2026-10,1913.0,pre1940,Turners Falls; MA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:6450:3,operating_year,2026-10,1905.0,pre1940,Proctor; VT; Conventional Hydroelectric
-eia860m_operating_generators,eia860:6508:1,operating_year,2026-10,1932.0,pre1940,Drop 3 (WA); WA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:6521:1,operating_year,2026-10,1911.0,pre1940,Lahontan; NV; Conventional Hydroelectric
 eia860m_operating_generators,eia860:6527:2,operating_year,2026-10,1930.0,pre1940,E J West; NY; Conventional Hydroelectric
 eia860m_operating_generators,eia860:706:3,operating_year,2026-10,1925.0,pre1940,Flint River; GA; Conventional Hydroelectric
@@ -909,7 +830,6 @@ eia860m_operating_generators,eia860:154:N5,operating_year,2026-10,1938.0,pre1940
 eia860m_operating_generators,eia860:1567:2,operating_year,2026-10,1925.0,pre1940,Deep Creek; MD; Conventional Hydroelectric
 eia860m_operating_generators,eia860:1574:1,operating_year,2026-10,1928.0,pre1940,Conowingo; MD; Conventional Hydroelectric
 eia860m_operating_generators,eia860:1629:3,operating_year,2026-10,1916.0,pre1940,Cabot; MA; Conventional Hydroelectric
-eia860m_operating_generators,eia860:1638:RB4,operating_year,2026-10,1926.0,pre1940,Redbridge; MA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:1751:70,operating_year,2026-10,1916.0,pre1940,Edison Sault; MI; Conventional Hydroelectric
 eia860m_operating_generators,eia860:1754:1,operating_year,2026-10,1919.0,pre1940,Buchanan (MI); MI; Conventional Hydroelectric
 eia860m_operating_generators,eia860:1754:10,operating_year,2026-10,1927.0,pre1940,Buchanan (MI); MI; Conventional Hydroelectric
@@ -932,10 +852,8 @@ eia860m_operating_generators,eia860:2352:1,operating_year,2026-10,1909.0,pre1940
 eia860m_operating_generators,eia860:2352:3,operating_year,2026-10,1909.0,pre1940,Vernon Dam; VT; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2358:3,operating_year,2026-10,1923.0,pre1940,Gorham; NH; Conventional Hydroelectric
 eia860m_operating_generators,eia860:235:3,operating_year,2026-10,1922.0,pre1940,Drum 1; CA; Conventional Hydroelectric
-eia860m_operating_generators,eia860:242:2,operating_year,2026-10,1921.0,pre1940,Hamilton Branch; CA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2486:H3,operating_year,2026-10,1924.0,pre1940,Sturgeon; NY; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2545:1,operating_year,2026-10,1932.0,pre1940,Bennetts Bridge; NY; Conventional Hydroelectric
-eia860m_operating_generators,eia860:2560:4,operating_year,2026-10,1911.0,pre1940,Ephratah; NY; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2580:1,operating_year,2026-10,1909.0,pre1940,Johnsonville Dam; NY; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2581:3,operating_year,2026-10,1921.0,pre1940,Kamargo; NY; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2582:1,operating_year,2026-10,1930.0,pre1940,Lighthouse Hill; NY; Conventional Hydroelectric
@@ -948,7 +866,6 @@ eia860m_operating_generators,eia860:265:H2,operating_year,2026-10,1922.0,pre1940
 eia860m_operating_generators,eia860:266:H1,operating_year,2026-10,1925.0,pre1940,Pit 3; CA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2686:1,operating_year,2026-10,1924.0,pre1940,Vischer Ferry; NY; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2726:2,operating_year,2026-10,1915.0,pre1940,Lookout Shoals; NC; Conventional Hydroelectric
-eia860m_operating_generators,eia860:276:1,operating_year,2026-10,1917.0,pre1940,San Joaquin 2; CA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:3032:1,operating_year,2026-10,1912.0,pre1940,Prospect 1; OR; Conventional Hydroelectric
 eia860m_operating_generators,eia860:317:4,operating_year,2026-10,1925.0,pre1940,Big Creek 1; CA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:322:1,operating_year,2026-10,1928.0,pre1940,Big Creek 2A; CA; Conventional Hydroelectric
@@ -977,8 +894,6 @@ eia860m_operating_generators,eia860:54462:2,operating_year,2026-10,1921.0,pre194
 eia860m_operating_generators,eia860:54639:XP1,operating_year,2026-10,1921.0,pre1940,Berlin Gorham; NH; Conventional Hydroelectric
 eia860m_operating_generators,eia860:54969:4,operating_year,2026-10,1925.0,pre1940,Dixon Hydroelectric Dam; IL; Conventional Hydroelectric
 eia860m_operating_generators,eia860:55288:MW01,operating_year,2026-10,1923.0,pre1940,Medway Hydro; ME; Conventional Hydroelectric
-eia860m_operating_generators,eia860:55864:KAH2,operating_year,2026-10,1925.0,pre1940,Kaheka Hydro; HI; Conventional Hydroelectric
-eia860m_operating_generators,eia860:56314:HG1,operating_year,2026-10,1920.0,pre1940,Holcomb Rock; VA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:57069:3,operating_year,2026-10,1924.0,pre1940,Twin Cities Hydro LLC; MN; Conventional Hydroelectric
 eia860m_operating_generators,eia860:57190:UNIT6,operating_year,2026-10,1916.0,pre1940,Little Quinnesec Falls Hydro Project; WI; Conventional Hydroelectric
 eia860m_operating_generators,eia860:58679:4,operating_year,2026-10,1927.0,pre1940,Upper Newton Falls; NY; Conventional Hydroelectric
@@ -987,7 +902,6 @@ eia860m_operating_generators,eia860:6083:GEN3,operating_year,2026-10,1912.0,pre1
 eia860m_operating_generators,eia860:61207:UNIT1,operating_year,2026-10,1922.0,pre1940,Green Island Hydroelectric Station; NY; Conventional Hydroelectric
 eia860m_operating_generators,eia860:6450:1,operating_year,2026-10,1927.0,pre1940,Proctor; VT; Conventional Hydroelectric
 eia860m_operating_generators,eia860:6475:1,operating_year,2026-10,1928.0,pre1940,Gorge 18; VT; Conventional Hydroelectric
-eia860m_operating_generators,eia860:6505:2,operating_year,2026-10,1931.0,pre1940,Oak Grove; OR; Conventional Hydroelectric
 eia860m_operating_generators,eia860:6561:3,operating_year,2026-10,1935.0,pre1940,Marmet; WV; Conventional Hydroelectric
 eia860m_operating_generators,eia860:6562:3,operating_year,2026-10,1938.0,pre1940,Winfield; WV; Conventional Hydroelectric
 eia860m_operating_generators,eia860:717:1,operating_year,2026-10,1903.0,pre1940,Morgan Falls; GA; Conventional Hydroelectric
@@ -995,7 +909,6 @@ eia860m_operating_generators,eia860:717:7,operating_year,2026-10,1903.0,pre1940,
 eia860m_operating_generators,eia860:736:3,operating_year,2026-10,1914.0,pre1940,Stevens Creek; GA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:736:4,operating_year,2026-10,1914.0,pre1940,Stevens Creek; GA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:736:7,operating_year,2026-10,1926.0,pre1940,Stevens Creek; GA; Conventional Hydroelectric
-eia860m_operating_generators,eia860:7436:JH4,operating_year,2026-10,1933.0,pre1940,Vernon; CA; Petroleum Liquids
 eia860m_operating_generators,eia860:752:2,operating_year,2026-10,1930.0,pre1940,Lake Blackshear Project; GA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:821:1,operating_year,2026-10,1935.0,pre1940,Twin Falls (ID); ID; Conventional Hydroelectric
 eia860m_operating_generators,eia860:825:3,operating_year,2026-10,1925.0,pre1940,Ashton; ID; Conventional Hydroelectric
@@ -1004,7 +917,6 @@ eia860m_operating_generators,eia860:10538:GEN1,operating_year,2026-10,1931.0,pre
 eia860m_operating_generators,eia860:10656:1,operating_year,2026-10,1922.0,pre1940,French Paper Hydro; MI; Conventional Hydroelectric
 eia860m_operating_generators,eia860:10656:4,operating_year,2026-10,1921.0,pre1940,French Paper Hydro; MI; Conventional Hydroelectric
 eia860m_operating_generators,eia860:1173:2,operating_year,2026-10,1931.0,pre1940,Ottumwa City of; IA; Conventional Hydroelectric
-eia860m_operating_generators,eia860:1261:2,operating_year,2026-10,1929.0,pre1940,Augusta Electric Plant No 1; KS; Petroleum Liquids
 eia860m_operating_generators,eia860:1504:SH4,operating_year,2026-10,1913.0,pre1940,Shawmut; ME; Conventional Hydroelectric
 eia860m_operating_generators,eia860:1700:2,operating_year,2026-10,1911.0,pre1940,Cooke; MI; Conventional Hydroelectric
 eia860m_operating_generators,eia860:1751:42,operating_year,2026-10,1901.0,pre1940,Edison Sault; MI; Conventional Hydroelectric
@@ -1020,8 +932,6 @@ eia860m_operating_generators,eia860:1898:1,operating_year,2026-10,1917.0,pre1940
 eia860m_operating_generators,eia860:2192:MYS1,operating_year,2026-10,1925.0,pre1940,Mystic; MT; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2195:TF7,operating_year,2026-10,1915.0,pre1940,Thompson Falls; MT; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2359:1,operating_year,2026-10,1927.0,pre1940,Hooksett; NH; Conventional Hydroelectric
-eia860m_operating_generators,eia860:250:H1,operating_year,2026-10,1920.0,pre1940,Kerckhoff; CA; Conventional Hydroelectric
-eia860m_operating_generators,eia860:2532:2,operating_year,2026-10,1928.0,pre1940,Kent Falls; NY; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2546:1,operating_year,2026-10,1920.0,pre1940,Black River; NY; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2548:2,operating_year,2026-10,1923.0,pre1940,Browns Falls; NY; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2550:1,operating_year,2026-10,1913.0,pre1940,Chasm; NY; Conventional Hydroelectric
@@ -1032,7 +942,6 @@ eia860m_operating_generators,eia860:2595:2,operating_year,2026-10,1914.0,pre1940
 eia860m_operating_generators,eia860:2623:2,operating_year,2026-10,1921.0,pre1940,Waterport; NY; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2726:3,operating_year,2026-10,1915.0,pre1940,Lookout Shoals; NC; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2728:4,operating_year,2026-10,1923.0,pre1940,Mountain Island; NC; Conventional Hydroelectric
-eia860m_operating_generators,eia860:274:1,operating_year,2026-10,1939.0,pre1940,Potter Valley; CA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:279:1,operating_year,2026-10,1931.0,pre1940,Salt Springs; CA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:283:1,operating_year,2026-10,1929.0,pre1940,Spaulding 3; CA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:287:H1,operating_year,2026-10,1931.0,pre1940,Tiger Creek; CA; Conventional Hydroelectric
@@ -1041,10 +950,7 @@ eia860m_operating_generators,eia860:3145:HW1,operating_year,2026-10,1910.0,pre19
 eia860m_operating_generators,eia860:325:1,operating_year,2026-10,1905.0,pre1940,Bishop Creek 4; CA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:325:3,operating_year,2026-10,1906.0,pre1940,Bishop Creek 4; CA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:3272:4,operating_year,2026-10,1910.0,pre1940,99 Islands; SC; Conventional Hydroelectric
-eia860m_operating_generators,eia860:332:1,operating_year,2026-10,1917.0,pre1940,Fontana; CA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:3582:1,operating_year,2026-10,1927.0,pre1940,Dunlap TP 1; TX; Conventional Hydroelectric
-eia860m_operating_generators,eia860:3585:2,operating_year,2026-10,1927.0,pre1940,Nolte; TX; Conventional Hydroelectric
-eia860m_operating_generators,eia860:3586:1,operating_year,2026-10,1932.0,pre1940,TP 4; TX; Conventional Hydroelectric
 eia860m_operating_generators,eia860:3711:1,operating_year,2026-10,1937.0,pre1940,Clark Falls; VT; Conventional Hydroelectric
 eia860m_operating_generators,eia860:376:2,operating_year,2026-10,1930.0,pre1940,Pardee; CA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:3774:3,operating_year,2026-10,1939.0,pre1940,Claytor; VA; Conventional Hydroelectric
@@ -1069,7 +975,6 @@ eia860m_operating_generators,eia860:54639:GOR4,operating_year,2026-10,1920.0,pre
 eia860m_operating_generators,eia860:54894:YN1,operating_year,2026-10,1917.0,pre1940,Narrows (NC); NC; Conventional Hydroelectric
 eia860m_operating_generators,eia860:55288:MW04,operating_year,2026-10,1925.0,pre1940,Medway Hydro; ME; Conventional Hydroelectric
 eia860m_operating_generators,eia860:6396:1,operating_year,2026-10,1925.0,pre1940,Black Canyon; ID; Conventional Hydroelectric
-eia860m_operating_generators,eia860:6508:2,operating_year,2026-10,1932.0,pre1940,Drop 3 (WA); WA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:6513:1,operating_year,2026-10,1914.0,pre1940,Fleish; NV; Conventional Hydroelectric
 eia860m_operating_generators,eia860:65294:1,operating_year,2026-10,1909.0,pre1940,Indian River Hydro; MA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:65294:2,operating_year,2026-10,1909.0,pre1940,Indian River Hydro; MA; Conventional Hydroelectric
@@ -1081,11 +986,8 @@ eia860m_operating_generators,eia860:827:5,operating_year,2026-10,1923.0,pre1940,
 eia860m_operating_generators,eia860:829:2,operating_year,2026-10,1916.0,pre1940,Oneida; ID; Conventional Hydroelectric
 eia860m_operating_generators,eia860:835:3,operating_year,2026-10,1906.0,pre1940,Post Falls; ID; Conventional Hydroelectric
 eia860m_operating_generators,eia860:998:3,operating_year,2026-10,1923.0,pre1940,Norway (IN); IN; Conventional Hydroelectric
-eia860m_operating_generators,eia860:10613:HG5,operating_year,2026-10,1906.0,pre1940,"Woodland Pulp, LLC; ME; Conventional Hydroelectric"
 eia860m_operating_generators,eia860:10798:GEN2,operating_year,2026-10,1933.0,pre1940,Fries Hydroelectric Project; VA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:1123:2,operating_year,2026-10,1939.0,pre1940,Anita; IA; Petroleum Liquids
-eia860m_operating_generators,eia860:1160:2,operating_year,2026-10,1928.0,pre1940,Manning; IA; Petroleum Liquids
-eia860m_operating_generators,eia860:1261:4,operating_year,2026-10,1939.0,pre1940,Augusta Electric Plant No 1; KS; Petroleum Liquids
 eia860m_operating_generators,eia860:1469:EL04,operating_year,2026-10,1924.0,pre1940,Ellsworth Hydro Station; ME; Conventional Hydroelectric
 eia860m_operating_generators,eia860:1488:DR6,operating_year,2026-10,1919.0,pre1940,Deer Rips; ME; Conventional Hydroelectric
 eia860m_operating_generators,eia860:154:N4,operating_year,2026-10,1936.0,pre1940,Hoover Dam (NV); NV; Conventional Hydroelectric
@@ -1101,7 +1003,6 @@ eia860m_operating_generators,eia860:2186:HOL1,operating_year,2026-10,1918.0,pre1
 eia860m_operating_generators,eia860:2186:HOL2,operating_year,2026-10,1918.0,pre1940,Holter; MT; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2194:RYA4,operating_year,2026-10,1915.0,pre1940,Ryan; MT; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2195:TF4,operating_year,2026-10,1916.0,pre1940,Thompson Falls; MT; Conventional Hydroelectric
-eia860m_operating_generators,eia860:2221:1,operating_year,2026-10,1936.0,pre1940,Broken Bow; NE; Petroleum Liquids
 eia860m_operating_generators,eia860:2273:3,operating_year,2026-10,1936.0,pre1940,Monroe (NE); NE; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2311:2,operating_year,2026-10,1915.0,pre1940,Wakefield; NE; Petroleum Liquids
 eia860m_operating_generators,eia860:233:1,operating_year,2026-10,1908.0,pre1940,Deer Creek PH; CA; Conventional Hydroelectric
@@ -1112,10 +1013,7 @@ eia860m_operating_generators,eia860:2582:2,operating_year,2026-10,1930.0,pre1940
 eia860m_operating_generators,eia860:2586:5,operating_year,2026-10,1915.0,pre1940,Minetto; NY; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2605:5,operating_year,2026-10,1924.0,pre1940,School Street; NY; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2617:2,operating_year,2026-10,1913.0,pre1940,Taylorville; NY; Conventional Hydroelectric
-eia860m_operating_generators,eia860:2641:2,operating_year,2026-10,1918.0,pre1940,Rochester 5; NY; Conventional Hydroelectric
-eia860m_operating_generators,eia860:274:3,operating_year,2026-10,1917.0,pre1940,Potter Valley; CA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:287:H2,operating_year,2026-10,1931.0,pre1940,Tiger Creek; CA; Conventional Hydroelectric
-eia860m_operating_generators,eia860:293:4,operating_year,2026-10,1910.0,pre1940,A G Wishon; CA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:3049:2,operating_year,2026-10,1911.0,pre1940,River Mill; OR; Conventional Hydroelectric
 eia860m_operating_generators,eia860:319:2,operating_year,2026-10,1923.0,pre1940,Big Creek 3; CA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:3255:1,operating_year,2026-10,1926.0,pre1940,Cedar Creek (SC); SC; Conventional Hydroelectric
@@ -1123,7 +1021,6 @@ eia860m_operating_generators,eia860:3257:5,operating_year,2026-10,1916.0,pre1940
 eia860m_operating_generators,eia860:3270:1,operating_year,2026-10,1919.0,pre1940,Wateree Hydro; SC; Conventional Hydroelectric
 eia860m_operating_generators,eia860:3271:1,operating_year,2026-10,1925.0,pre1940,Wylie; SC; Conventional Hydroelectric
 eia860m_operating_generators,eia860:3272:2,operating_year,2026-10,1910.0,pre1940,99 Islands; SC; Conventional Hydroelectric
-eia860m_operating_generators,eia860:3283:6,operating_year,2026-10,1928.0,pre1940,Columbia Canal Hydro; SC; Conventional Hydroelectric
 eia860m_operating_generators,eia860:3293:2,operating_year,2026-10,1930.0,pre1940,Saluda Lexington; SC; Conventional Hydroelectric
 eia860m_operating_generators,eia860:3404:2,operating_year,2026-10,1924.0,pre1940,Great Falls (TN); TN; Conventional Hydroelectric
 eia860m_operating_generators,eia860:3411:1,operating_year,2026-10,1936.0,pre1940,Norris Dam; TN; Conventional Hydroelectric
@@ -1169,7 +1066,6 @@ eia860m_operating_generators,eia860:61641:24,operating_year,2026-10,1917.0,pre19
 eia860m_operating_generators,eia860:63:3,operating_year,2026-10,1914.0,pre1940,Gold Creek; AK; Conventional Hydroelectric
 eia860m_operating_generators,eia860:6432:32,operating_year,2026-10,1936.0,pre1940,Diablo; WA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:6459:3,operating_year,2026-10,1910.0,pre1940,Big Fork; MT; Conventional Hydroelectric
-eia860m_operating_generators,eia860:6505:1,operating_year,2026-10,1924.0,pre1940,Oak Grove; OR; Conventional Hydroelectric
 eia860m_operating_generators,eia860:6544:1,operating_year,2026-10,1919.0,pre1940,Dam No. 5 Hydro Station; WV; Conventional Hydroelectric
 eia860m_operating_generators,eia860:6560:1,operating_year,2026-10,1935.0,pre1940,London; WV; Conventional Hydroelectric
 eia860m_operating_generators,eia860:6618:1,operating_year,2026-10,1930.0,pre1940,Highgate Falls; VT; Conventional Hydroelectric
@@ -1177,7 +1073,6 @@ eia860m_operating_generators,eia860:704:2,operating_year,2026-10,1927.0,pre1940,
 eia860m_operating_generators,eia860:712:3,operating_year,2026-10,1911.0,pre1940,Lloyd Shoals; GA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:723:3,operating_year,2026-10,1914.0,pre1940,Tallulah Falls; GA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:723:5,operating_year,2026-10,1913.0,pre1940,Tallulah Falls; GA; Conventional Hydroelectric
-eia860m_operating_generators,eia860:835:1,operating_year,2026-10,1907.0,pre1940,Post Falls; ID; Conventional Hydroelectric
 eia860m_operating_generators,eia860:84:4,operating_year,2026-10,1938.0,pre1940,Ketchikan; AK; Conventional Hydroelectric
 eia860m_operating_generators,eia860:10487:GEN6,operating_year,2026-10,1924.0,pre1940,International Falls Power; MN; Conventional Hydroelectric
 eia860m_operating_generators,eia860:10798:GEN3,operating_year,2026-10,1933.0,pre1940,Fries Hydroelectric Project; VA; Conventional Hydroelectric
@@ -1201,10 +1096,8 @@ eia860m_operating_generators,eia860:1901:3,operating_year,2026-10,1907.0,pre1940
 eia860m_operating_generators,eia860:2014:HY1,operating_year,2026-10,1927.0,pre1940,Thief River Falls; MN; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2164:3,operating_year,2026-10,1935.0,pre1940,Unionville City of; MO; Petroleum Liquids
 eia860m_operating_generators,eia860:2194:RYA5,operating_year,2026-10,1916.0,pre1940,Ryan; MT; Conventional Hydroelectric
-eia860m_operating_generators,eia860:2195:TF6,operating_year,2026-10,1915.0,pre1940,Thompson Falls; MT; Conventional Hydroelectric
 eia860m_operating_generators,eia860:220:H1,operating_year,2026-10,1928.0,pre1940,Bucks Creek; CA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:222:3,operating_year,2026-10,1924.0,pre1940,Caribou 1; CA; Conventional Hydroelectric
-eia860m_operating_generators,eia860:224:1,operating_year,2026-10,1900.0,pre1940,Centerville PH; CA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2274:2,operating_year,2026-10,1935.0,pre1940,North Platte; NE; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2355:3,operating_year,2026-10,1925.0,pre1940,Ayers Island; NH; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2356:1,operating_year,2026-10,1937.0,pre1940,Eastman Falls; NH; Conventional Hydroelectric
@@ -1213,7 +1106,6 @@ eia860m_operating_generators,eia860:2358:4,operating_year,2026-10,1923.0,pre1940
 eia860m_operating_generators,eia860:235:1,operating_year,2026-10,1913.0,pre1940,Drum 1; CA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:235:4,operating_year,2026-10,1928.0,pre1940,Drum 1; CA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:241:1,operating_year,2026-10,1916.0,pre1940,Halsey; CA; Conventional Hydroelectric
-eia860m_operating_generators,eia860:2563:2,operating_year,2026-10,1924.0,pre1940,Flat Rock; NY; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2586:1,operating_year,2026-10,1915.0,pre1940,Minetto; NY; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2586:4,operating_year,2026-10,1915.0,pre1940,Minetto; NY; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2604:2,operating_year,2026-10,1912.0,pre1940,South Edwards; NY; Conventional Hydroelectric
@@ -1237,7 +1129,6 @@ eia860m_operating_generators,eia860:3643:1,operating_year,2026-10,1907.0,pre1940
 eia860m_operating_generators,eia860:3658:2,operating_year,2026-10,1910.0,pre1940,Snake Creek; UT; Conventional Hydroelectric
 eia860m_operating_generators,eia860:3659:3,operating_year,2026-10,1912.0,pre1940,Stairs; UT; Conventional Hydroelectric
 eia860m_operating_generators,eia860:3712:1,operating_year,2026-10,1919.0,pre1940,Fairfax Falls; VT; Conventional Hydroelectric
-eia860m_operating_generators,eia860:3779:4,operating_year,2026-10,1903.0,pre1940,Reusens; VA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:3789:3,operating_year,2026-10,1927.0,pre1940,Luray Hydro Station; VA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:3847:1,operating_year,2026-10,1932.0,pre1940,Merwin; WA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:3975:9,operating_year,2026-10,1891.0,pre1940,Whiting; WI; Conventional Hydroelectric
@@ -1254,22 +1145,17 @@ eia860m_operating_generators,eia860:50010:GEN5,operating_year,2026-10,1912.0,pre
 eia860m_operating_generators,eia860:50476:GEN3,operating_year,2026-10,1920.0,pre1940,Packaging of America Tomahawk Mill; WI; Conventional Hydroelectric
 eia860m_operating_generators,eia860:50639:HGN5,operating_year,2026-10,1929.0,pre1940,Sappi Cloquet Mill; MN; Conventional Hydroelectric
 eia860m_operating_generators,eia860:541:2,operating_year,2026-10,1903.0,pre1940,Bulls Bridge; CT; Conventional Hydroelectric
-eia860m_operating_generators,eia860:54202:1,operating_year,2026-10,1920.0,pre1940,Upper Androscoggin; ME; Conventional Hydroelectric
 eia860m_operating_generators,eia860:54639:CAS2,operating_year,2026-10,1916.0,pre1940,Berlin Gorham; NH; Conventional Hydroelectric
 eia860m_operating_generators,eia860:54639:CAS3,operating_year,2026-10,1918.0,pre1940,Berlin Gorham; NH; Conventional Hydroelectric
-eia860m_operating_generators,eia860:54675:HG2,operating_year,2026-10,1926.0,pre1940,Spartanburg Water System; SC; Conventional Hydroelectric
 eia860m_operating_generators,eia860:54894:YN3,operating_year,2026-10,1917.0,pre1940,Narrows (NC); NC; Conventional Hydroelectric
 eia860m_operating_generators,eia860:54896:HR2,operating_year,2026-10,1927.0,pre1940,High Rock Hydro; NC; Conventional Hydroelectric
 eia860m_operating_generators,eia860:55288:MW02,operating_year,2026-10,1923.0,pre1940,Medway Hydro; ME; Conventional Hydroelectric
-eia860m_operating_generators,eia860:58277:PAH1,operating_year,2026-10,1912.0,pre1940,Paia Hydroelectric Plant; HI; Conventional Hydroelectric
 eia860m_operating_generators,eia860:6083:GEN1,operating_year,2026-10,1912.0,pre1940,Deerfield 3; MA; Conventional Hydroelectric
-eia860m_operating_generators,eia860:61231:1,operating_year,2026-10,1937.0,pre1940,Toro Negro; PR; Conventional Hydroelectric
 eia860m_operating_generators,eia860:6200:B-3,operating_year,2026-10,1932.0,pre1940,Rock Island; WA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:62:6,operating_year,2026-10,1915.0,pre1940,Annex Creek; AK; Conventional Hydroelectric
 eia860m_operating_generators,eia860:6431:23,operating_year,2026-10,1929.0,pre1940,Gorge; WA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:6484:2,operating_year,2026-10,1916.0,pre1940,Bend; OR; Conventional Hydroelectric
 eia860m_operating_generators,eia860:6521:2,operating_year,2026-10,1911.0,pre1940,Lahontan; NV; Conventional Hydroelectric
-eia860m_operating_generators,eia860:7147:3,operating_year,2026-10,1903.0,pre1940,Mill Creek 3; CA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:724:2,operating_year,2026-10,1925.0,pre1940,Terrora; GA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:729:2,operating_year,2026-10,1925.0,pre1940,Yonah; GA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:827:3,operating_year,2026-10,1923.0,pre1940,Grace; ID; Conventional Hydroelectric
@@ -1277,13 +1163,10 @@ eia860m_operating_generators,eia860:8902:A0,operating_year,2026-10,1936.0,pre194
 eia860m_operating_generators,eia860:8902:A6,operating_year,2026-10,1939.0,pre1940,Hoover Dam (AZ); AZ; Conventional Hydroelectric
 eia860m_operating_generators,eia860:9096:1,operating_year,2026-10,1922.0,pre1940,Upper Falls; WA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:9864:1,operating_year,2026-10,1893.0,pre1940,Cabot Holyoke; MA; Conventional Hydroelectric
-eia860m_operating_generators,eia860:10430:GEN4,operating_year,2026-10,1939.0,pre1940,Anheuser-Busch St Louis; MO; Natural Gas Steam Turbine
 eia860m_operating_generators,eia860:10519:2,operating_year,2026-10,1914.0,pre1940,Milton Hydro; NH; Conventional Hydroelectric
 eia860m_operating_generators,eia860:10520:3,operating_year,2026-10,1925.0,pre1940,Dayton Hydro; IL; Conventional Hydroelectric
-eia860m_operating_generators,eia860:10613:HG4,operating_year,2026-10,1906.0,pre1940,"Woodland Pulp, LLC; ME; Conventional Hydroelectric"
 eia860m_operating_generators,eia860:1067:1,operating_year,2026-10,1924.0,pre1940,Iowa Hydro LLC; IA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:1354:2,operating_year,2026-10,1925.0,pre1940,Dix Dam; KY; Conventional Hydroelectric
-eia860m_operating_generators,eia860:143:CC5,operating_year,2026-10,1939.0,pre1940,Crosscut; AZ; Conventional Hydroelectric
 eia860m_operating_generators,eia860:1508:WB4,operating_year,2026-10,1907.0,pre1940,West Buxton; ME; Conventional Hydroelectric
 eia860m_operating_generators,eia860:1509:WE1,operating_year,2026-10,1921.0,pre1940,Weston Hydro; ME; Conventional Hydroelectric
 eia860m_operating_generators,eia860:154:N1,operating_year,2026-10,1936.0,pre1940,Hoover Dam (NV); NV; Conventional Hydroelectric
@@ -1311,7 +1194,6 @@ eia860m_operating_generators,eia860:2195:TF5,operating_year,2026-10,1915.0,pre19
 eia860m_operating_generators,eia860:21:2,operating_year,2026-10,1928.0,pre1940,Yates Dam; AL; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2354:3,operating_year,2026-10,1922.0,pre1940,Amoskeag; NH; Conventional Hydroelectric
 eia860m_operating_generators,eia860:244:1,operating_year,2026-10,1921.0,pre1940,Hat Creek 2; CA; Conventional Hydroelectric
-eia860m_operating_generators,eia860:2522:2,operating_year,2026-10,1921.0,pre1940,Cadyville; NY; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2540:1,operating_year,2026-10,1927.0,pre1940,Allens Falls; NY; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2548:1,operating_year,2026-10,1923.0,pre1940,Browns Falls; NY; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2555:2,operating_year,2026-10,1915.0,pre1940,Eagle; NY; Conventional Hydroelectric
@@ -1321,23 +1203,18 @@ eia860m_operating_generators,eia860:2573:2,operating_year,2026-10,1924.0,pre1940
 eia860m_operating_generators,eia860:2686:2,operating_year,2026-10,1924.0,pre1940,Vischer Ferry; NY; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2707:6,operating_year,2026-10,1912.0,pre1940,Blewett; NC; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2728:2,operating_year,2026-10,1923.0,pre1940,Mountain Island; NC; Conventional Hydroelectric
-eia860m_operating_generators,eia860:2736:1,operating_year,2026-10,1920.0,pre1940,Tuxedo; NC; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2745:1,operating_year,2026-10,1925.0,pre1940,Franklin (NC); NC; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2773:2,operating_year,2026-10,1927.0,pre1940,Lake Lure; NC; Conventional Hydroelectric
 eia860m_operating_generators,eia860:3053:9,operating_year,2026-10,1924.0,pre1940,Sullivan; OR; Conventional Hydroelectric
 eia860m_operating_generators,eia860:3145:HW7,operating_year,2026-10,1913.0,pre1940,Holtwood; PA; Conventional Hydroelectric
-eia860m_operating_generators,eia860:322:2,operating_year,2026-10,1928.0,pre1940,Big Creek 2A; CA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:324:2,operating_year,2026-10,1913.0,pre1940,Bishop Creek 3; CA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:324:3,operating_year,2026-10,1913.0,pre1940,Bishop Creek 3; CA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:3257:3,operating_year,2026-10,1916.0,pre1940,Fishing Creek; SC; Conventional Hydroelectric
 eia860m_operating_generators,eia860:3270:2,operating_year,2026-10,1919.0,pre1940,Wateree Hydro; SC; Conventional Hydroelectric
 eia860m_operating_generators,eia860:3271:4,operating_year,2026-10,1925.0,pre1940,Wylie; SC; Conventional Hydroelectric
 eia860m_operating_generators,eia860:3275:HY1,operating_year,2026-10,1921.0,pre1940,Lockhart; SC; Conventional Hydroelectric
-eia860m_operating_generators,eia860:3283:2,operating_year,2026-10,1929.0,pre1940,Columbia Canal Hydro; SC; Conventional Hydroelectric
-eia860m_operating_generators,eia860:338:1,operating_year,2026-10,1913.0,pre1940,Kaweah 3; CA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:339:2,operating_year,2026-10,1921.0,pre1940,Kern River 3; CA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:3412:1,operating_year,2026-10,1912.0,pre1940,Ocoee 1; TN; Conventional Hydroelectric
-eia860m_operating_generators,eia860:361:3,operating_year,2026-10,1899.0,pre1940,Santa Ana 1; CA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:3675:HY1,operating_year,2026-10,1925.0,pre1940,Hydro III; UT; Conventional Hydroelectric
 eia860m_operating_generators,eia860:3712:2,operating_year,2026-10,1919.0,pre1940,Fairfax Falls; VT; Conventional Hydroelectric
 eia860m_operating_generators,eia860:3714:1,operating_year,2026-10,1920.0,pre1940,Glen; VT; Conventional Hydroelectric
@@ -1358,7 +1235,6 @@ eia860m_operating_generators,eia860:4122:2,operating_year,2026-10,1926.0,pre1940
 eia860m_operating_generators,eia860:4183:1,operating_year,2026-10,1922.0,pre1940,Shoshone (WY); WY; Conventional Hydroelectric
 eia860m_operating_generators,eia860:50010:GEN2,operating_year,2026-10,1912.0,pre1940,Glen Ferris Hydro; WV; Conventional Hydroelectric
 eia860m_operating_generators,eia860:50166:GEN2,operating_year,2026-10,1913.0,pre1940,International Paper Woronoco Mill; MA; Conventional Hydroelectric
-eia860m_operating_generators,eia860:50311:GEN4,operating_year,2026-10,1935.0,pre1940,Passaic Valley Water Commission; NJ; Conventional Hydroelectric
 eia860m_operating_generators,eia860:50395:HY1,operating_year,2026-10,1917.0,pre1940,Georgia-Pacific Corp - Nekoosa Mill; WI; Conventional Hydroelectric
 eia860m_operating_generators,eia860:50481:TGO8,operating_year,2026-10,1939.0,pre1940,Tennessee Eastman Operations; TN; Conventional Steam Coal
 eia860m_operating_generators,eia860:541:1,operating_year,2026-10,1903.0,pre1940,Bulls Bridge; CT; Conventional Hydroelectric
@@ -1367,9 +1243,7 @@ eia860m_operating_generators,eia860:54639:XP2,operating_year,2026-10,1921.0,pre1
 eia860m_operating_generators,eia860:54896:HR3,operating_year,2026-10,1927.0,pre1940,High Rock Hydro; NC; Conventional Hydroelectric
 eia860m_operating_generators,eia860:554:1,operating_year,2026-10,1926.0,pre1940,Taftville; CT; Conventional Hydroelectric
 eia860m_operating_generators,eia860:55684:GEN1,operating_year,2026-10,1930.0,pre1940,Flambeau Crowley Rapids Project; WI; Conventional Hydroelectric
-eia860m_operating_generators,eia860:55864:KAH1,operating_year,2026-10,1925.0,pre1940,Kaheka Hydro; HI; Conventional Hydroelectric
 eia860m_operating_generators,eia860:560:3,operating_year,2026-10,1914.0,pre1940,Falls Village; CT; Conventional Hydroelectric
-eia860m_operating_generators,eia860:56314:HG3,operating_year,2026-10,1920.0,pre1940,Holcomb Rock; VA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:57190:UNIT5,operating_year,2026-10,1900.0,pre1940,Little Quinnesec Falls Hydro Project; WI; Conventional Hydroelectric
 eia860m_operating_generators,eia860:58679:2,operating_year,2026-10,1927.0,pre1940,Upper Newton Falls; NY; Conventional Hydroelectric
 eia860m_operating_generators,eia860:6119:GEN1,operating_year,2026-10,1912.0,pre1940,Deerfield 4; MA; Conventional Hydroelectric
@@ -1381,7 +1255,6 @@ eia860m_operating_generators,eia860:6544:2,operating_year,2026-10,1919.0,pre1940
 eia860m_operating_generators,eia860:707:3,operating_year,2026-10,1915.0,pre1940,Goat Rock; AL; Conventional Hydroelectric
 eia860m_operating_generators,eia860:729:1,operating_year,2026-10,1925.0,pre1940,Yonah; GA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:736:8,operating_year,2026-10,1926.0,pre1940,Stevens Creek; GA; Conventional Hydroelectric
-eia860m_operating_generators,eia860:7436:JH1,operating_year,2026-10,1933.0,pre1940,Vernon; CA; Petroleum Liquids
 eia860m_operating_generators,eia860:7821:5,operating_year,2026-10,1914.0,pre1940,Big Quinnesec 61; MI; Conventional Hydroelectric
 eia860m_operating_generators,eia860:827:4,operating_year,2026-10,1923.0,pre1940,Grace; ID; Conventional Hydroelectric
 eia860m_operating_generators,eia860:10279:5,operating_year,2026-10,1922.0,pre1940,Kansas River Project; KS; Conventional Hydroelectric
@@ -1404,10 +1277,8 @@ eia860m_operating_generators,eia860:1704:1,operating_year,2026-10,1912.0,pre1940
 eia860m_operating_generators,eia860:1708:2,operating_year,2026-10,1925.0,pre1940,Hodenpyl; MI; Conventional Hydroelectric
 eia860m_operating_generators,eia860:1751:66,operating_year,2026-10,1916.0,pre1940,Edison Sault; MI; Conventional Hydroelectric
 eia860m_operating_generators,eia860:1751:79,operating_year,2026-10,1916.0,pre1940,Edison Sault; MI; Conventional Hydroelectric
-eia860m_operating_generators,eia860:1775:3,operating_year,2026-10,1921.0,pre1940,Brule; WI; Conventional Hydroelectric
 eia860m_operating_generators,eia860:1786:2,operating_year,2026-10,1927.0,pre1940,White Rapids; MI; Conventional Hydroelectric
 eia860m_operating_generators,eia860:1852:6,operating_year,2026-10,1919.0,pre1940,St Louis; MI; Conventional Hydroelectric
-eia860m_operating_generators,eia860:1898:2,operating_year,2026-10,1917.0,pre1940,Pillager; MN; Conventional Hydroelectric
 eia860m_operating_generators,eia860:1901:4,operating_year,2026-10,1914.0,pre1940,Thomson; MN; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2014:HY2,operating_year,2026-10,1927.0,pre1940,Thief River Falls; MN; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2195:TF3,operating_year,2026-10,1916.0,pre1940,Thompson Falls; MT; Conventional Hydroelectric
@@ -1415,17 +1286,12 @@ eia860m_operating_generators,eia860:2273:1,operating_year,2026-10,1936.0,pre1940
 eia860m_operating_generators,eia860:2357:4,operating_year,2026-10,1925.0,pre1940,Garvins Falls; NH; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2486:H2,operating_year,2026-10,1924.0,pre1940,Sturgeon; NY; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2544:2,operating_year,2026-10,1915.0,pre1940,Belfort; NY; Conventional Hydroelectric
-eia860m_operating_generators,eia860:2557:2,operating_year,2026-10,1907.0,pre1940,Effley; NY; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2572:1,operating_year,2026-10,1924.0,pre1940,Herrings; NY; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2572:2,operating_year,2026-10,1924.0,pre1940,Herrings; NY; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2575:2,operating_year,2026-10,1925.0,pre1940,High Falls - Croghan NY; NY; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2612:9,operating_year,2026-10,1930.0,pre1940,Spier Falls; NY; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2619:5,operating_year,2026-10,1919.0,pre1940,Trenton Falls; NY; Conventional Hydroelectric
-eia860m_operating_generators,eia860:2641:HY1,operating_year,2026-10,1918.0,pre1940,Rochester 5; NY; Conventional Hydroelectric
-eia860m_operating_generators,eia860:2641:HY3,operating_year,2026-10,1927.0,pre1940,Rochester 5; NY; Conventional Hydroelectric
 eia860m_operating_generators,eia860:265:H1,operating_year,2026-10,1922.0,pre1940,Pit 1; CA; Conventional Hydroelectric
-eia860m_operating_generators,eia860:289:1,operating_year,2026-10,1914.0,pre1940,Tule River; CA; Conventional Hydroelectric
-eia860m_operating_generators,eia860:289:2,operating_year,2026-10,1914.0,pre1940,Tule River; CA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2975:4,operating_year,2026-10,1936.0,pre1940,Cushing; OK; Natural Gas Internal Combustion Engine
 eia860m_operating_generators,eia860:2975:6,operating_year,2026-10,1939.0,pre1940,Cushing; OK; Natural Gas Internal Combustion Engine
 eia860m_operating_generators,eia860:3025:1,operating_year,2026-10,1924.0,pre1940,East Side; OR; Conventional Hydroelectric
@@ -1453,7 +1319,6 @@ eia860m_operating_generators,eia860:3878:1,operating_year,2026-10,1930.0,pre1940
 eia860m_operating_generators,eia860:3973:5,operating_year,2026-10,1918.0,pre1940,Stevens Point; WI; Conventional Hydroelectric
 eia860m_operating_generators,eia860:3975:10,operating_year,2026-10,1891.0,pre1940,Whiting; WI; Conventional Hydroelectric
 eia860m_operating_generators,eia860:3975:6,operating_year,2026-10,1891.0,pre1940,Whiting; WI; Conventional Hydroelectric
-eia860m_operating_generators,eia860:397:1,operating_year,2026-10,1921.0,pre1940,Franklin (CA); CA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:3998:1,operating_year,2026-10,1915.0,pre1940,Cedar Falls (WI); WI; Conventional Hydroelectric
 eia860m_operating_generators,eia860:4002:1,operating_year,2026-10,1923.0,pre1940,Dells; WI; Conventional Hydroelectric
 eia860m_operating_generators,eia860:4002:3,operating_year,2026-10,1924.0,pre1940,Dells; WI; Conventional Hydroelectric
@@ -1469,7 +1334,6 @@ eia860m_operating_generators,eia860:4178:1,operating_year,2026-10,1927.0,pre1940
 eia860m_operating_generators,eia860:476:B,operating_year,2026-10,1909.0,pre1940,Shoshone (CO); CO; Conventional Hydroelectric
 eia860m_operating_generators,eia860:50011:GEN1,operating_year,2026-10,1936.0,pre1940,Hawks Nest Hydro; WV; Conventional Hydroelectric
 eia860m_operating_generators,eia860:50011:GEN3,operating_year,2026-10,1936.0,pre1940,Hawks Nest Hydro; WV; Conventional Hydroelectric
-eia860m_operating_generators,eia860:50311:GEN1,operating_year,2026-10,1935.0,pre1940,Passaic Valley Water Commission; NJ; Conventional Hydroelectric
 eia860m_operating_generators,eia860:50636:1,operating_year,2026-10,1917.0,pre1940,Brainerd Public Utilities; MN; Conventional Hydroelectric
 eia860m_operating_generators,eia860:54103:HG1,operating_year,2026-10,1913.0,pre1940,Port Edwards Mill; WI; Conventional Hydroelectric
 eia860m_operating_generators,eia860:54639:GOR1,operating_year,2026-10,1920.0,pre1940,Berlin Gorham; NH; Conventional Hydroelectric
@@ -1479,7 +1343,6 @@ eia860m_operating_generators,eia860:54639:XP3,operating_year,2026-10,1921.0,pre1
 eia860m_operating_generators,eia860:54894:YN4,operating_year,2026-10,1924.0,pre1940,Narrows (NC); NC; Conventional Hydroelectric
 eia860m_operating_generators,eia860:54895:YF1,operating_year,2026-10,1922.0,pre1940,Falls Hydro; NC; Conventional Hydroelectric
 eia860m_operating_generators,eia860:54900:2,operating_year,2026-10,1930.0,pre1940,Calderwood; TN; Conventional Hydroelectric
-eia860m_operating_generators,eia860:56314:HG2,operating_year,2026-10,1920.0,pre1940,Holcomb Rock; VA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:6047:GEN3,operating_year,2026-10,1913.0,pre1940,Deerfield 2; MA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:61642:12,operating_year,2026-10,1915.0,pre1940,Waterloo Hydroelectric Project; NY; Conventional Hydroelectric
 eia860m_operating_generators,eia860:6200:B-4,operating_year,2026-10,1932.0,pre1940,Rock Island; WA; Conventional Hydroelectric
@@ -1488,7 +1351,6 @@ eia860m_operating_generators,eia860:6432:31,operating_year,2026-10,1937.0,pre194
 eia860m_operating_generators,eia860:6440:2,operating_year,2026-10,1925.0,pre1940,Wilson Dam; AL; Conventional Hydroelectric
 eia860m_operating_generators,eia860:6440:5,operating_year,2026-10,1925.0,pre1940,Wilson Dam; AL; Conventional Hydroelectric
 eia860m_operating_generators,eia860:6451:1,operating_year,2026-10,1913.0,pre1940,Beldens; VT; Conventional Hydroelectric
-eia860m_operating_generators,eia860:6480:1,operating_year,2026-10,1920.0,pre1940,San Francisquito 2; CA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:6519:1,operating_year,2026-10,1912.0,pre1940,Vergennes 9; VT; Conventional Hydroelectric
 eia860m_operating_generators,eia860:6546:1,operating_year,2026-10,1913.0,pre1940,Millville Hydro Station; WV; Conventional Hydroelectric
 eia860m_operating_generators,eia860:6562:2,operating_year,2026-10,1938.0,pre1940,Winfield; WV; Conventional Hydroelectric
@@ -1497,11 +1359,9 @@ eia860m_operating_generators,eia860:723:4,operating_year,2026-10,1913.0,pre1940,
 eia860m_operating_generators,eia860:723:6,operating_year,2026-10,1920.0,pre1940,Tallulah Falls; GA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:729:3,operating_year,2026-10,1925.0,pre1940,Yonah; GA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:736:5,operating_year,2026-10,1914.0,pre1940,Stevens Creek; GA; Conventional Hydroelectric
-eia860m_operating_generators,eia860:7436:JH2,operating_year,2026-10,1933.0,pre1940,Vernon; CA; Petroleum Liquids
 eia860m_operating_generators,eia860:829:3,operating_year,2026-10,1920.0,pre1940,Oneida; ID; Conventional Hydroelectric
 eia860m_operating_generators,eia860:831:1,operating_year,2026-10,1924.0,pre1940,Soda; ID; Conventional Hydroelectric
 eia860m_operating_generators,eia860:10279:2,operating_year,2026-10,1922.0,pre1940,Kansas River Project; KS; Conventional Hydroelectric
-eia860m_operating_generators,eia860:1173:1,operating_year,2026-10,1931.0,pre1940,Ottumwa City of; IA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:1504:SH6,operating_year,2026-10,1921.0,pre1940,Shawmut; ME; Conventional Hydroelectric
 eia860m_operating_generators,eia860:1510:WI1,operating_year,2026-10,1939.0,pre1940,Williams Hydro; ME; Conventional Hydroelectric
 eia860m_operating_generators,eia860:1607:4,operating_year,2026-10,1906.0,pre1940,Riverside Holyoke; MA; Conventional Hydroelectric
@@ -1526,7 +1386,6 @@ eia860m_operating_generators,eia860:2360:1,operating_year,2026-10,1926.0,pre1940
 eia860m_operating_generators,eia860:238:2,operating_year,2026-10,1924.0,pre1940,El Dorado; CA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2481:1,operating_year,2026-10,1920.0,pre1940,Dashville; NY; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2481:2,operating_year,2026-10,1920.0,pre1940,Dashville; NY; Conventional Hydroelectric
-eia860m_operating_generators,eia860:250:H3,operating_year,2026-10,1920.0,pre1940,Kerckhoff; CA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2555:1,operating_year,2026-10,1914.0,pre1940,Eagle; NY; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2557:4,operating_year,2026-10,1923.0,pre1940,Effley; NY; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2559:1,operating_year,2026-10,1916.0,pre1940,Elmer; NY; Conventional Hydroelectric
@@ -1539,7 +1398,6 @@ eia860m_operating_generators,eia860:2590:1,operating_year,2026-10,1928.0,pre1940
 eia860m_operating_generators,eia860:2605:2,operating_year,2026-10,1915.0,pre1940,School Street; NY; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2610:1,operating_year,2026-10,1925.0,pre1940,Soft Maple; NY; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2617:1,operating_year,2026-10,1913.0,pre1940,Taylorville; NY; Conventional Hydroelectric
-eia860m_operating_generators,eia860:2617:4,operating_year,2026-10,1927.0,pre1940,Taylorville; NY; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2630:GEN3,operating_year,2026-10,1923.0,pre1940,Mongaup Falls; NY; Conventional Hydroelectric
 eia860m_operating_generators,eia860:266:H2,operating_year,2026-10,1925.0,pre1940,Pit 3; CA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:266:H3,operating_year,2026-10,1925.0,pre1940,Pit 3; CA; Conventional Hydroelectric
@@ -1547,7 +1405,6 @@ eia860m_operating_generators,eia860:2700:1,operating_year,2026-10,1924.0,pre1940
 eia860m_operating_generators,eia860:2715:1,operating_year,2026-10,1930.0,pre1940,Walters; NC; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2726:1,operating_year,2026-10,1915.0,pre1940,Lookout Shoals; NC; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2729:1,operating_year,2026-10,1928.0,pre1940,Oxford Dam; NC; Conventional Hydroelectric
-eia860m_operating_generators,eia860:274:2,operating_year,2026-10,1910.0,pre1940,Potter Valley; CA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:2773:1,operating_year,2026-10,1927.0,pre1940,Lake Lure; NC; Conventional Hydroelectric
 eia860m_operating_generators,eia860:296:1,operating_year,2026-10,1903.0,pre1940,Fall Creek; CA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:3033:2,operating_year,2026-10,1928.0,pre1940,Prospect 2; OR; Conventional Hydroelectric
@@ -1558,7 +1415,6 @@ eia860m_operating_generators,eia860:339:1,operating_year,2026-10,1921.0,pre1940,
 eia860m_operating_generators,eia860:3413:2,operating_year,2026-10,1913.0,pre1940,Ocoee 2; TN; Conventional Hydroelectric
 eia860m_operating_generators,eia860:3421:2,operating_year,2026-10,1912.0,pre1940,Wilbur; TN; Conventional Hydroelectric
 eia860m_operating_generators,eia860:3421:3,operating_year,2026-10,1926.0,pre1940,Wilbur; TN; Conventional Hydroelectric
-eia860m_operating_generators,eia860:361:1,operating_year,2026-10,1899.0,pre1940,Santa Ana 1; CA; Conventional Hydroelectric
 eia860m_operating_generators,eia860:3710:3,operating_year,2026-10,1907.0,pre1940,Cavendish; VT; Conventional Hydroelectric
 eia860m_operating_generators,eia860:3740:2,operating_year,2026-10,1928.0,pre1940,Middlesex 2; VT; Conventional Hydroelectric
 eia860m_operating_generators,eia860:3762:2,operating_year,2026-10,1915.0,pre1940,Great Falls (VT); VT; Conventional Hydroelectric

@@ -7,7 +7,7 @@ Usage: python q173.py [q173.csv]
 import csv, os, sys
 
 SPEC = [["min", "oldest", "first"], ["argmin", "oldest_at", "first"], ["min", "oldest_nh", "first_nh"], ["argmin", "oldest_nh_at", "first_nh"], ["count", "n_pre1940", "pre1940"]]
-EXPECTED = {"oldest": 1891.0, "oldest_at": "Whiting; WI; Conventional Hydroelectric; 0.5 MW", "oldest_nh": 1915.0, "oldest_nh_at": "Wakefield; NE; Petroleum Liquids; 0.6 MW", "n_pre1940": 1582.0}
+EXPECTED = {"oldest": 1891.0, "oldest_at": "Whiting; WI; Conventional Hydroelectric; 0.5 MW", "oldest_nh": 1915.0, "oldest_nh_at": "Wakefield; NE; Petroleum Liquids; 0.6 MW", "n_pre1940": 1438.0}
 
 
 def rows(path):

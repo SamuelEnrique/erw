@@ -74,6 +74,12 @@ def main():
     tu = use["eia_product_supplied:MTTUPUS2"]; t12 = sorted(tu)[-12:]
     u12 = mean([tu[m] for m in t12])
     put("q167", "days_now", sp[sl] / u12); put("q167", "days_peak_at_today_use", max(sp.values()) / u12)
+    net = {}
+    for r in rows("eia_petroleum_supply_weekly"):
+        if r["entity"] in ("eia:WTTNTUS2", "eia:WCRNTUS2") and r["ts_utc"][:4] == "2026" and r["value"] != "":
+            net.setdefault(r["entity"], []).append(float(r["value"]))
+    put("q167", "net_all26", mean(net["eia:WTTNTUS2"])); put("q167", "net_all26_max", max(net["eia:WTTNTUS2"]))
+    put("q167", "days_net_crude", sp[sl] / mean(net["eia:WCRNTUS2"]))
     e20 = max(d for d in sp if d <= "2020-12-31")
     put("q167", "days_20", sp[e20] / mean([tu[m] for m in tu if m[:4] == "2020"]))
 
@@ -165,7 +171,7 @@ def main():
     put("q178", "highest_hour", max(wm, key=wm.get)); put("q178", "lowest_hour", min(wm, key=wm.get))
 
     # q171 to q173: EIA-860M
-    gens = list(rows("eia860m_operating_generators"))
+    gens = [r for r in rows("eia860m_operating_generators") if r["eia_status"] == "OP"]
     nu = [r for r in gens if r["technology"] == "Nuclear"]
     put("q171", "n", len(nu)); put("q171", "n_old", sum(1 for r in nu if float(r["operating_year"]) <= 1976))
     tot = sum(float(r["nameplate_mw"]) for r in gens if r["technology"] and r["nameplate_mw"] != "")
