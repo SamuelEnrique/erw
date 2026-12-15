@@ -871,6 +871,29 @@ def _num(v):
     return x if x == x and abs(x) != float("inf") else None
 
 
+# Chain 930 (C25, RNG try 2 of chain 930: "16,423,338 cellulosic biofuel (D3) RINs generated in September 2026, 85.6%
+# fewer than ... September 2025", from EPA's file of 14 October 2026, against 135,891,289 in August; D4, D5 and D6 held
+# their run that month). A table whose header says its latest figures are partial or change when reports are corrected
+# may end on a month still being reported: its last month is not drawn when it is below a third of the median of the
+# three months before it. Every other table, and any last value within that bound, is drawn as it is.
+STILL_REPORTED_WORDS = re.compile(r"\b(?:latest (?:year|month)s? (?:is|are) partial|figures change|still being reported|preliminary)\b", re.I)
+STILL_REPORTED_SHARE = 1 / 3
+
+
+def still_reported(entry, pts, head, log=None):
+    """The points without a last month still being reported (see STILL_REPORTED_WORDS); pts unchanged otherwise."""
+    if (len(pts) < 4 or str(entry.get("freq", "")).upper() not in ("P1M", "MONTHLY") or not STILL_REPORTED_WORDS.search(head or "")
+            or any(v is None for _, v in pts[-4:])):
+        return pts
+    before = sorted(v for _, v in pts[-4:-1])[1]
+    if before > 0 and pts[-1][1] < before * STILL_REPORTED_SHARE:
+        if log:
+            log(f"    {entry['id']}: {str(pts[-1][0])[:7]} is {pts[-1][1]:,.0f}, below a third of the three months before it "
+                f"(median {before:,.0f}), and the table says its latest figures are partial or change; not drawn")
+        return pts[:-1]
+    return pts
+
+
 def pull(entry, count, table_dir=None, log=None, raw_dir=None):
     """{id, source, title, unit, freq, url, retrieved, points: [[period, value]], cut, note}. Raises on a failure."""
     now = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d")
@@ -931,6 +954,7 @@ def pull(entry, count, table_dir=None, log=None, raw_dir=None):
             if log:
                 log(f"    {entry['id']}: {str(pts[-1][0])[:7]} had not ended when the table was retrieved ({retrieved}); not drawn")
             pts = pts[:-1]
+        pts = still_reported(entry, pts, head, log)
         url, note = f"erw:{entry['table']}", f"ERW table {entry['table']}"
     elif src == "EIA":
         key = os.environ.get("EIA_API_KEY") or _env_key("EIA_API_KEY")

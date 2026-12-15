@@ -1,7 +1,7 @@
 Written in chain 930 (lab-desktop window 2) by an agent of this session from Thesis Builder's writer packet and primary pages read on 15 December 2026 (Way 2), not by the tool's writer.
 
 # Renewable natural gas for transport (D3 RINs)
-Run c930-rng-try2 | geography United States | built 2026-12-15T11:47:25Z | 22 sources cited
+Run c930-rng-try2 | geography United States | built 2026-12-15T11:53:31Z | 22 sources cited
 
 ## Scope and definitions
 Definition: Renewable natural gas for transport is biogas from landfills, livestock farms and other digesters, upgraded for use in place of fossil natural gas and used as compressed or liquefied natural gas (CNG or LNG) vehicle fuel, on which it earns cellulosic biofuel (D3) Renewable Identification Numbers (RINs) under the Environmental Protection Agency's (EPA) Renewable Fuel Standard. [S105, S102]
@@ -30,11 +30,11 @@ Terms:
 
 ## Trends
 
-### 1. Monthly cellulosic RIN generation in September fell from a year earlier
-Fact: EPA counted 16,423,338 cellulosic biofuel (D3) RINs generated in the United States in September 2026, in its data as retrieved on 23 October 2026, 85.6% fewer than the 114,289,372 of September 2025 and 90.9% below the highest month, December 2024, at 179,601,582. Since 1 January 2025 these RINs are generated for renewable CNG/LNG when the RNG is injected into a commercial pipeline, before the gas is used as transportation fuel, EPA's final rule of 1 April 2026 explains. [E1, S102]
-Chart: cellulosic biofuel (D3) RINs generated in the month, United States (EPA) (count), 158 values, 2012-04-01 to 2026-09-01; series id erw:epa_rfs_rins_monthly|epa_rfs:d3|rins_generated
+### 1. Monthly cellulosic RIN generation in August rose from a year earlier
+Fact: EPA counted 135,891,289 cellulosic biofuel (D3) RINs generated in the United States in August 2026, 13.4% more than the 119,789,483 of August 2025 and against 47,640,804 in August 2021; from January to August 2026 the count was 992,713,577, against 833,683,180 in the same months of 2025. Since 1 January 2025 these RINs are generated for renewable CNG/LNG when the RNG is injected into a commercial pipeline, before the gas is used as transportation fuel, EPA's final rule of 1 April 2026 explains. [E1, S102]
+Chart: cellulosic biofuel (D3) RINs generated in the month, United States (EPA) (count), 157 values, 2012-04-01 to 2026-08-01; series id erw:epa_rfs_rins_monthly|epa_rfs:d3|rins_generated
 Source: EPA, via ERW table epa_rfs_rins_monthly, retrieved 23 October 2026.
-Values (period: value): 2012-04-01: 20069; 2013-06-01: 84580; 2013-07-01: 56460; 2013-09-01: 109142; 2013-10-01: 44372; 2013-11-01: 59119; ...: ...; 2025-10-01: 114927535; 2025-11-01: 112747052; 2025-12-01: 115329465; 2026-01-01: 112099239; 2026-02-01: 108607883; 2026-03-01: 118185086; 2026-04-01: 123531225; 2026-05-01: 130429120; 2026-06-01: 130226112; 2026-07-01: 133743623; 2026-08-01: 135891289; 2026-09-01: 16423338
+Values (period: value): 2012-04-01: 20069; 2013-06-01: 84580; 2013-07-01: 56460; 2013-09-01: 109142; 2013-10-01: 44372; 2013-11-01: 59119; ...: ...; 2025-09-01: 114289372; 2025-10-01: 114927535; 2025-11-01: 112747052; 2025-12-01: 115329465; 2026-01-01: 112099239; 2026-02-01: 108607883; 2026-03-01: 118185086; 2026-04-01: 123531225; 2026-05-01: 130429120; 2026-06-01: 130226112; 2026-07-01: 133743623; 2026-08-01: 135891289
 
 ### 2. Low Carbon Fuel Standard credit price rose from a year earlier
 Fact: The Air Resources Board's volume-weighted average price of the week's non-zero LCFS credit transfers was USD 87.27 per credit, one metric ton of CO2 equivalent, in the week of 9 November 2026, against USD 57.64 in the week of 10 November 2025, and stood 46.4% below USD 162.71 in the week of 11 April 2022, the highest weekly value from that week on. EPA's final rule of 1 April 2026 reads the Board's LCFS data as showing that RNG supplied approximately 97 percent of transportation CNG/LNG demand in California over the past several years. [E2, S102]

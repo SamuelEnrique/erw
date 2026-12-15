@@ -1,7 +1,7 @@
 Written in chain 930 (lab-desktop window 2) by an agent of this session from Thesis Builder's writer packet and primary pages read on 15 December 2026 (Way 2), not by the tool's writer.
 
 # Geothermal power in the US
-Run c930-geo-try2 | geography United States | built 2026-12-15T11:42:55Z | 29 sources cited
+Run c930-geo-try2 | geography United States | built 2026-12-15T11:49:26Z | 31 sources cited
 
 ## Scope and definitions
 Definition: Geothermal power is electricity made from the earth's heat: conventional plants use hot water or steam pumped from naturally occurring hydrothermal reservoirs, and enhanced geothermal systems (EGS) use drilling technologies developed for oil and natural gas to create reservoirs where none exist. [S124]
@@ -106,7 +106,7 @@ The companies are two listed geothermal developers and operators (Fervo Energy a
 | Google | | Subsidiary | Power buyer (datacenter operator) | Owned by Alphabet Inc.; buys 396 MW from Fervo Energy's Cape Station under a 15-year take-or-pay agreement and 50 MW from Quaise Energy's Project Obsidian, and its Nevada operations are what Ormat's NV Energy PPA serves | not applicable | 2026-11-17 | S104, S111, S107 |
 | Meta Platforms | Nasdaq: META | Public | Power buyer (datacenter operator) | Contracted up to 150 MW from Sage Geosystems east of the Rocky Mountains and 150 MW from XGS Energy in New Mexico for its datacenters | not applicable | 2026-02-19 | S113, S117, S124 |
 | NV Energy | | Not stated | Utility buyer | Counterparty to Ormat Technologies' portfolio PPA under its Clean Transition Tariff, and party with Google to a 115 MW Fervo Energy PPA of June 2024 | not disclosed | 2026-02-17 | S107, S102 |
-| Southern California Edison | | Not stated | Utility buyer | Signed two power purchase agreements with Fervo Energy totaling 320 MW | not disclosed | 2026-02-19 | S124 |
+| Southern California Edison | | Subsidiary | Utility buyer | A subsidiary of Edison International; signed two power purchase agreements with Fervo Energy totaling 320 MW | not applicable | 2026-02-19 | S124, S128 |
 
 ## Timing
 Stage: not clear from the sources. Conventional plants are an established fleet: the Energy Information Administration counted 2.7 GW of conventional geothermal summer capacity, 0.2% of US summer generating capacity, in February 2026. Enhanced geothermal is at its first projects: Fervo Energy's Cape Station in Utah is, in Fervo's words, the first greenfield enhanced geothermal development in the world to reach contractual commercial operation, and its GeoBlocks 2 and 3 were due to follow by 1 January 2027. [S124, S103, S104]
@@ -128,7 +128,8 @@ The last twelve months:
 
 ## References
 - E1 (erw): ERW series eia:generation:GEO (EIA, US net generation, geothermal, all sectors, thousand MWh, annual)
-- E2 (erw): ERW table eia_capacity_factors_monthly (eia_epa_cf:geothermal:all, capacity_factor)
+- E2 (erw): ERW table eia_capacity_factors_annual (eia_epa_cf:geothermal:all, time_adjusted_capacity)
+- E3 (erw): ERW table eia_capacity_factors_monthly (eia_epa_cf:geothermal:all, capacity_factor)
 - S101 (web, read 15 December 2026): Fervo Energy Co, Form 8-K of 15 May 2026 (completion of initial public offering) https://www.sec.gov/Archives/edgar/data/1853868/000162828026035311/fervo-8xkmay2026.htm
 - S102 (web, read 15 December 2026): Fervo Energy and Google Sign 396 MW PPA (Fervo Energy release, Form 8-K exhibit 99.1, 1 September 2026) https://www.sec.gov/Archives/edgar/data/1853868/000162828026059707/exhibit991pressrelease9126.htm
 - S103 (web, read 15 December 2026): Fervo Energy Declares Commercial Operation at Cape Station Ahead of Schedule (Fervo Energy release, Form 8-K exhibit 99.1, 1 October 2026) https://www.sec.gov/Archives/edgar/data/1853868/000162828026064103/exhibit991pressrelease10126.htm
@@ -156,3 +157,4 @@ The last twelve months:
 - S125 (web, read 15 December 2026): Geothermal explained: Use of geothermal energy (U.S. Energy Information Administration) https://www.eia.gov/energyexplained/geothermal/use-of-geothermal-energy.php
 - S126 (web, read 15 December 2026): 26 U.S. Code § 45Y, Clean electricity production credit (Legal Information Institute, Cornell Law School) https://www.law.cornell.edu/uscode/text/26/45Y
 - S127 (web, read 15 December 2026): Nevada Geothermal Energy (Bureau of Land Management) https://www.blm.gov/programs/energy-and-minerals/geothermal-energy/regional-info/nevada
+- S128 (web, read 15 December 2026): About SCE (Southern California Edison) https://www.sce.com/about-us/who-we-are

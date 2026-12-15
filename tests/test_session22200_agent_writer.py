@@ -265,6 +265,20 @@ class FitPicks(unittest.TestCase):
         self.assertEqual([f["id"] for f in FIT._count(fits, 3)], ["u0", "u1", "u2"])
         self.assertEqual([f["id"] for f in FIT._count(fits)], ["u0", "u1"])
 
+    def test_a_month_still_being_reported_is_not_drawn(self):
+        """C25, RNG try 2 of chain 930: D3 RINs of September 2026, 16.4 million against 135.9 million in August."""
+        sr = FIT.sr
+        head = "# The file runs through 2026-09; the latest year is partial, and EPA's figures change when reports are corrected."
+        e = {"id": "erw:epa_rfs_rins_monthly|epa_rfs:d3|rins_generated", "freq": "P1M"}
+        pts = [("2026-06-01", 130226112.0), ("2026-07-01", 133743623.0), ("2026-08-01", 135891289.0), ("2026-09-01", 16423338.0)]
+        seen = []
+        self.assertEqual(sr.still_reported(e, pts, head, seen.append)[-1][0], "2026-08-01")
+        self.assertIn("not drawn", seen[0])
+        self.assertEqual(sr.still_reported(e, pts, "# A table that says nothing of revisions.", None), pts)      # only when the table says so
+        d6 = pts[:3] + [("2026-09-01", 119270730.0)]
+        self.assertEqual(sr.still_reported(e, d6, head, None), d6)      # a fall within the bound is drawn
+        self.assertEqual(sr.still_reported(dict(e, freq="P1Y"), pts, head, None), pts)
+
     def test_the_assembly_keeps_a_niche_s_cap(self):
         sr = FIT.sr
         by_id = {f"u{i}": {"id": f"u{i}", "source": "ERW", "table": "eia_uranium_marketing_annual", "entity": "eia_uranium:us", "variable": v}
