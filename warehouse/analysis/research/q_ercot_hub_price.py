@@ -424,3 +424,7 @@ YEAR_SIDES = True
 # chain 910 (session 23036, the fifth thirty's ga01): "how much cheaper was day-ahead power at the West hub than at the North hub" names a price
 # by its comparative; the engine sets the two hubs side by side on the mean the question names (engine.THAN)
 MATCH = MATCH[:2] + [tuple(MATCH[2]) + ("cheaper", "dearer", "more expensive", "less expensive", "costlier", "pricier")]
+
+
+# chain 910 (session 23110, the twelfth thirty's nf05): a load zone is the zone price answer's (q_ercot_zone_price); this answer reads hubs
+AVOID = tuple(AVOID) + ("load zone", "load-zone", " zones ")
