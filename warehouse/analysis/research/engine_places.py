@@ -91,6 +91,21 @@ NOT_HELD_RE = [
     # ancillary services. "Energy arbitrage" is refused as before when the question does not ask what part of a total it was
     (re.compile(r"^(?!.*" + ARBITRAGE_PART + r")(?:.*\bbatter\w*\b[a-z0-9 ,%-]{0,90}\b(?:energy arbitrage|(?:from|on) arbitrage)\b|"
                 r".*\benergy arbitrage\b[a-z0-9 ,%-]{0,90}\bbatter\w*)"), _ARBITRAGE),
+    # session 23080 (the ninth thirty's kb08, "what is the credit rating of the offtaker behind ERCOT's largest battery?", and kc03, a battery
+    # charging in CAISO's curtailment hours): two figures no table an answer reads holds, each named by a phrase. Checked against the
+    # coverage file on 15 December 2026: no credit rating is in it; deal_counterparties is the deal tracker's
+    (re.compile(r"\bcredit (?:ratings?|quality|worthiness|risk|scores?)\b|\bcreditworth\w*|\bofftakers?\b|\bofftake (?:contracts?|agreements?|partners?|part(?:y|ies))\b|"
+                r"\b(?:moody s|fitch ratings|standard and poor s)\b|\binvestment[- ]grade\b"),
+     "no credit rating of a company, and no buyer or contract of a project, is held: EIA-860M names each generator's operator, not who buys its "
+     "output; the parties to deals are in the ERW's deal tracker, which rests on news outlets' text and is held until they permit it (license needed)"),
+    (re.compile(r"\bbatter\w*\b[a-z0-9 ,%-]{0,80}\bcharg\w*\b[a-z0-9 ,%-]{0,60}\bcurtail\w*|"
+                r"\bcurtail\w*\b[a-z0-9 ,%-]{0,80}\bbatter\w*\b[a-z0-9 ,%-]{0,60}\bcharg\w*|"
+                r"\bbatter\w*\b[a-z0-9 ,%-]{0,40}\b(?:soak\w*|absorb\w*|captur\w*|stor(?:e|ed|ing))\b[a-z0-9 ,%-]{0,40}\bcurtail\w*|"
+                r"\bcurtail\w*\b[a-z0-9 ,%-]{0,60}\bbatter\w*\b[a-z0-9 ,%-]{0,40}\b(?:soak\w*|absorb\w*|captur\w*|stor(?:e|ed|ing))\b"),
+     "a battery charging from curtailed power, or in the curtailment hours, is not modeled: the ERW's battery revenue model sets its charging and "
+     "discharging by prices, hour by hour, not by curtailment, and what a battery avoids depends on the hours it discharges as well; held: the "
+     "hours CAISO curtailed, with the day-ahead price and the CO2 rate of those hours, at the grid's average rate and at EPA AVERT's marginal "
+     "rate, against the other hours"),
 ]
 
 # a place a module may not cover: the states, some cities and the grids
