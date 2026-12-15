@@ -93,7 +93,27 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 - 01:27 Row C910-17's read-first done: one marginal answer counted by hand on the data machine, which holds `epa_avert_marginal_co2_hourly`. The engine (RESEARCH_GENERAL=off) on "a flat 100 MW load in 2025 in ERCOT and CAISO at the average and the marginal rate": 8,520 common hours; ERCOT 268,555.918 t average, 475,222.234 t marginal; CAISO 161,521.727 t and 365,356.894 t. `runs/c900/marg_hand.py` (plain pandas, no import of the research code, 2023's month by local standard hour profile, 288 cells a region) gives the same four figures to the thousandth of a ton and the same 8,520 hours. The marginal path holds on real rows.
 - 01:31 Landing A pushed: `task/c900-land-5` at `d4aa23a4e`. Before it: local build exit 0; check-reviewer-links --port 4953, 599 pages, 1,867 links, 0 faults; tests with RESEARCH_GENERAL=off (every research test, 152, 408, 15804, 15806, 16422, 17090, the c900 tests, the landing-file tests, 378, 410, 275, 3298, 2718, 1008, 505): 802 passed, 4 skipped, exit 0 (`runs/c900/l5_tests.out`); the only test that reads the held method note (15210) passes on main's text; freeze.py status 0; before snapshot c900-before-land5 (29 pages, 0 failed). Landing B (C906-1) prepared meanwhile as `task/c900-land-6` in `erw-land3`: main fast-forwarded to `a174f504d` (61 files, no site/ or warehouse/ file), scv_freeze 0, no em dash; the nine package files on this machine's Python 3.14.7 with the branch's package first: 441 passed, 54 skipped, exit 0, window 906's own figure. Python 3.12 is the gate's first run of it.
 
-## To finish (if this window stops before Part C lands)
+## To finish (15 December, if this window stops)
+
+From the data machine's main checkout, in this order. Each landing: before snapshot, push, watch with
+`bash runs/c900/watch_land.sh <head sha> <branch>` (gate, merge, Vercel), after snapshot at Vercel's success, compare.
+
+1. **Landing A**, `task/c900-land-5` at `d4aa23a4e` (pushed 01:31): Part C, window 910's rows from `wip/c910-research-land-no8`
+   at `39492021d`, the method note held (AF14), the waits metadata. After its deploy:
+   `node site/scripts/snapshot-live.mjs take c900-after-land5 && node site/scripts/snapshot-live.mjs compare c900-before-land5 c900-after-land5`
+   (expected 0 differences). Then, on the data machine, `RESEARCH_GENERAL=off` and
+   `.venv/Scripts/python.exe warehouse/analysis/research/run_twenty.py --questions warehouse/analysis/research/thirty_c910.json`.
+2. **Landing B**, `task/c900-land-6` in `erw-land3` (main, then `wip/c906-private-ready` at `a174f504d`, row C906-1): `git merge --no-edit origin/main`
+   after A lands, `scripts/scv_freeze.py check`, a build and `check-reviewer-links.mjs --port 4954` (it adds `/data/methods/private_data`),
+   before snapshot `c900-before-land6`, push to `task/c900-land-6`. If the gate's Linux fails a seal test again, take the row out and say so in its row.
+3. **Landing C**, window 910's documents: a branch from main with `wip/c910-notes` at its newest head merged in (`docs/accelerator/evidence_2026-12-14.md`
+   among them), the landing file's marks for Part C, C910-1 to -21 (C910-8 and C910-3 not) and C906-1, and this branch's notes since `0850d15cd`.
+   `held_public.py --only docs/state/c910,docs/reviews,docs/accelerator` with `--tables` this machine's `warehouse/output` before the push.
+4. **The data machine's daily run, by hand**, after C's after snapshot: before snapshot `c900-before-dm`,
+   `Start-ScheduledTask -TaskName 'ERW data machine daily'`, read `runs/data_machine_daily.out` and its health rows; after snapshot at its end and compare
+   (its loads move live figures: list each difference). Its archive step archives `epa_avert_*` (never archived; window 910's ask of 21:31).
+
+## To finish (written 14 December; superseded by the section above)
 
 Part C (`wip/c900-C`, head `5497c5364`, merged with main 6173ffb67 at 13:38 UTC; scv_freeze check exit 0) lands only after 22:30 UTC on 14 December (after
 the demo window of 21:00 to 22:30 UTC, and outside 14:00 to 16:15 UTC). From the data machine's main checkout:
