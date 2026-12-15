@@ -32,6 +32,7 @@ import time
 
 import pandas as pd
 
+import ci_caution as cc
 import research_marginal as rm
 from research_common import HOUR_OF_DAY, ROOT, NoData, callout, do_file, fmt, header_retrieved, in_dir_of, read_table, table_line
 
@@ -529,6 +530,9 @@ def card(rows, meta, n):
                 + ", ".join(f"{GRIDS[g.lower()][3].split(':')[1]} for {g}" for g in grids) + "). An average rate is not what a battery changes on the "
                 "grid: charging and discharging move the plants at the margin, so these tons are the grid's average MWh in the hours the battery "
                 "moved, not the change in emissions it causes. ")
+        if cc.applies(grids):      # session 23047 (find C910-F9): CAISO's tons at the average rate are read from a rate under a caution
+            sub += ". " + cc.SHORT
+            why += cc.caution(months[0], months[-1])
     if "marginal" in rates:
         why += (f"The marginal rate of an hour is {rm.WORDS}, given to the same dispatch over the same days (warehouse/derived/battery_carbon_marginal.py). "
                 f"{rm.CAVEAT} ")

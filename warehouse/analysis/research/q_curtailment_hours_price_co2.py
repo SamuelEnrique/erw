@@ -40,6 +40,7 @@ import re
 
 import pandas as pd
 
+import ci_caution as cc
 import q_caiso_curtailment_hours as hours_answer
 import q_flat_load_dollars_tons as flat_load
 import research_marginal
@@ -539,7 +540,8 @@ def compute(in_dir=None, question=None):
                 f"hours that hold the price, the grid's CO2 rate and the curtailment record. A price of exactly zero is not below zero. ({said})")
     return rows, {"tables": lines, "asks": asks, "what": what, "label": label, "said": said, "thr": thr, "asked": rq["asked"],
                   "by_hour": rq["by_hour"], "floor_used": floor_used, "basis": sorted({b_ for r in crows for b_ in str(r["basis"]).split("+")}),
-                  "price_tables": ptables, "hub": rq["hub"], "hub_words": hub_words, "below_zero": rq["below_zero"]}
+                  "price_tables": ptables, "hub": rq["hub"], "hub_words": hub_words, "below_zero": rq["below_zero"],
+                  "first": joint[0], "last": joint[-1]}      # session 23047: the first and last hour compared, for the caution on CAISO's rate
 
 
 def _num(x):
@@ -720,6 +722,11 @@ def card(rows, meta, n):
         why += f" (the others include hours with curtailment at or under the threshold, {fmt(n['curtailed_mwh_other_hours'], 0)} MWh in all)"
     why += (f"; {fmt(n['curtailment_hours_not_compared'], 0)} more curtailment hours ({fmt(n['curtailed_mwh_not_compared'], 0)} MWh) lack a price or a "
             "rate and are in neither mean. No hour is filled. ")
+    # session 23047 (find C910-F9): the rate decides which hours are compared on every card of this answer, so the paragraph says the caution on
+    # every one; the first sentence points to it when it gives a CO2 figure
+    why += cc.caution(meta.get("first"), meta.get("last"))
+    if "CO2" in sub:
+        sub += ". " + cc.SHORT
     if below:
         why += _below_words(n, what, of, hub)
     why += (f"Day-ahead price: USD {fmt(n['price_curtailment_usd_mwh'], 2)} per MWh in the curtailment hours and USD {fmt(n['price_other_usd_mwh'], 2)} in "

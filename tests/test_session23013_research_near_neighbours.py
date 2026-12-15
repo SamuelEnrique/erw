@@ -43,12 +43,19 @@ class ASpanTheFlatLoadAnswerDoesNotRead(General):
                                ("What did a flat 100 MW load pay for day-ahead energy in CAISO in the third quarter?", "quarter"),
                                ("What did a flat 100 MW load pay for day-ahead energy in SPP last week?", "week"),
                                ("What has a flat 100 MW load paid for day-ahead energy in ERCOT so far this year?", "so far"),
-                               ("What did a flat 100 MW load pay each month in ERCOT for day-ahead energy?", "each month")):
+                               # session 23040: "each month" stood here as a span refused by name; the months are now read (flat.BY_MONTH), so its
+                               # place is taken by "per month", a mean of the months, which the answer still does not give
+                               ("What did a flat 100 MW load pay per month in ERCOT for day-ahead energy?", "per month")):
             self.assertEqual(engine.pick(question)[0].NAME, "flat_load_dollars_tons", question)
             with self.assertRaises(NoData) as e:
                 flat.compute("a folder that does not exist", question)      # the refusal comes before the first read
             self.assertIn("a span this answer does not read", str(e.exception), question)
             self.assertIn(word, str(e.exception), question)
+        # session 23040: the question that was refused for "each month" is still this answer's, and is read as asking for the months
+        each = "What did a flat 100 MW load pay each month in ERCOT for day-ahead energy?"
+        self.assertEqual(engine.pick(each)[0].NAME, "flat_load_dollars_tons")
+        self.assertIsNone(flat.SPAN_NOT_READ.search(flat._words(each)))
+        self.assertIsNotNone(flat.BY_MONTH.search(flat._words(each)))
 
     def test_the_marginal_rate_is_refused_by_name(self):
         question = "How many tons of CO2 did a flat 200 MW load carry in CAISO in 2024 at the marginal rate?"
