@@ -129,3 +129,51 @@ SOURCE_PATH = os.path.abspath(__file__)
 
 # chain 910 (session 23018, the fourth twenty's p17): "in each of the last three years" was given the latest twelve months
 AVOID = tuple(globals().get("AVOID", ())) + ("each of the last", "each year", "every year", "year by year", "by year")
+
+
+# chain 910 (session 23116, the twelfth thirty's nc03, a growth investor's "How much did US data center construction spending grow from 2024
+# to 2025, in dollars and percent?", refused for naming 2024): calendar years are read. Two years named are set one against the other (the
+# later against the earlier); one year named is set against the year before it. Each year is read only when the table holds its twelve
+# months; the dollars and the percent are both given. With no year named the answer reads the latest twelve months, as before
+import re  # noqa: E402
+
+TAKES_QUESTION = True
+ANY_YEAR = True
+_compute_latest = compute
+_card_latest = card
+
+
+def compute(in_dir=None, question=None):      # noqa: F811
+    years = sorted({int(y) for y in re.findall(r"\b((?:19|20)\d\d)\b", question or "")})
+    if not years:
+        return _compute_latest(in_dir)
+    if len(years) > 2:
+        raise NoData("the question names more than two years; this answer sets one calendar year against another")
+    a, b = (years[0] - 1, years[0]) if len(years) == 1 else (years[0], years[1])
+    d = read_table("census_c30_construction_monthly", in_dir, keep=lambda c: (c["entity"] == ENTITY) & (c["variable"] == "value_put_in_place"))
+    if d.empty:
+        raise NoData("no data center construction rows")
+    held = {r["ts_utc"][:7]: (float(r["value"]), r["retrieved_at"]) for _, r in d.iterrows()}
+    for y in (a, b):
+        got = sum(1 for m in held if m[:4] == str(y))
+        if got < 12:
+            raise NoData(f"the table holds {got} of {y}'s twelve months (it runs from {min(held)} to {max(held)}); this answer sets whole years "
+                         "one against the other")
+    rows = [{"month": m, "window": "later" if m[:4] == str(b) else "earlier" if m[:4] == str(a) else "", "usd": v, "table": TABLES[0], "read": r}
+            for m, (v, r) in sorted(held.items())]
+    return rows, {"tables": [table_line(t, in_dir) for t in TABLES], "years": (a, b), "one_year": len(years) == 1,
+                  "asks": f"How much did US private spending on data center construction change from {a} to {b}, in dollars and percent?"}
+
+
+def card(rows, meta, n):      # noqa: F811
+    out = _card_latest(rows, meta, n)
+    if not meta.get("years"):
+        return out
+    a, b = meta["years"]
+    ch = n["later_usd"] - n["earlier_usd"]
+    way = "more" if ch > 0 else "less"
+    out["subtitle"] = (f"US private spending on data center construction was USD {fmt(n['later_usd'] / 1e9, 1)} billion in {b}, USD "
+                       f"{fmt(abs(ch) / 1e9, 1)} billion ({fmt(abs(n['growth_pct']), 1)}%) {way} than the USD {fmt(n['earlier_usd'] / 1e9, 1)} billion of {a}"
+                       + (f" (the question names {b} alone, so it is set against the year before)" if meta["one_year"] else ""))
+    out["why"] = out["why"].replace(f"{n['later_from']} to {n['later_to']} USD", f"the calendar year {b} ({n['later_from']} to {n['later_to']}) USD", 1)
+    return out
