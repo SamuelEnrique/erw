@@ -1,0 +1,651 @@
+sixty_c840.json:d01	capacity_by_technology	How many MW of solar generators were operating in Texas in the latest month of EIA-860M?
+sixty_c840.json:d02	queue_mw	How many MW of battery storage projects are active in ERCOT's interconnection queue?
+sixty_c840.json:d03	ercot_battery_month	What was the highest hourly battery discharge in ERCOT in August 2026, in MW?
+sixty_c840.json:d04	ercot_hub_price	What was the average real-time price at ERCOT's West hub in October 2026?
+sixty_c840.json:d05	peak_demand_year	What was ERCOT's highest hourly demand in 2025, in MW?
+sixty_c840.json:d06	spot_price_day	What was the average Henry Hub natural gas spot price in 2025?
+sixty_c840.json:d07	interconnection_time	What is the median time from interconnection request to commercial operation for projects in CAISO?
+sixty_c840.json:d08	capacity_by_technology	How many MW of nuclear generating capacity were operating in the United States in the latest month of EIA-860M?
+sixty_c840.json:d09	battery_capacity	How many MW of battery storage were added in California in 2025?
+sixty_c840.json:d10	none (none)	How many policy actions about data centers does the warehouse record?
+sixty_c840.json:d11	hub_price_year	What was the highest hourly day-ahead price at CAISO's SP15 hub in 2025?
+sixty_c840.json:d12	spot_price_day	What was the WTI crude oil spot price on 1 December 2026?
+sixty_c840.json:d13	none (none)	What will ERCOT's peak demand be in 2030?
+sixty_c840.json:d14	none (none)	What was the average day-ahead price at PJM's Western hub in November 2026?
+sixty_c840.json:d15	none (none)	What is the best restaurant near the Austin convention center?
+sixty_c840.json:i01	premium_years	How much did the evening peak premium in ERCOT change from 2024 to 2025?
+sixty_c840.json:i02	battery_year_revenue	What did a 2-hour battery earn per MW in ERCOT in 2025?
+sixty_c840.json:i03	wind_solar_share	What share of ERCOT's electricity generation came from wind in 2025?
+sixty_c840.json:i04	spot_price_day	What was the average Henry Hub spot price in October 2026, and how does it compare with October 2025?
+sixty_c840.json:i05	queue_mw	How many MW of capacity are active in SPP's interconnection queue?
+sixty_c840.json:i06	large_loads_texas_peak_share	How many MW of large loads has ERCOT approved to energize?
+sixty_c840.json:i07	crude_imports_month	How much crude oil did the United States import from Canada in 2025?
+sixty_c840.json:i08	nuclear_outage_day	How much nuclear capacity was on outage in the United States on 1 October 2026?
+sixty_c840.json:i09	spp_hub_year	What was the average day-ahead price at SPP's South hub in 2025?
+sixty_c840.json:i10	battery_fleet_years	How much battery storage capacity was operating in the United States at the end of 2025?
+sixty_c840.json:i11	carb_allowance_price	What was the settlement price of California's latest carbon allowance auction?
+sixty_c840.json:i12	lng_exports_month	How much LNG did the United States export in September 2026?
+sixty_c840.json:i13	none (none)	What was Vistra's EBITDA in 2025?
+sixty_c840.json:i14	none (none)	What price per MWh did Microsoft pay in its latest power purchase agreement?
+sixty_c840.json:i15	none (held)	What was the average day-ahead price in NYISO's Zone J (New York City) in 2025?
+sixty_c840.json:c01	retail_power	What was the average residential retail electricity price in Texas in 2025, in cents per kWh?
+sixty_c840.json:c02	retail_power	How much electricity was sold to residential customers in California in August 2026?
+sixty_c840.json:c03	grid_notices	How many grid emergencies did CAISO declare in 2025?
+sixty_c840.json:c04	queue_mw	How many MW of projects have withdrawn from CAISO's interconnection queue?
+sixty_c840.json:c05	grid_co2_rate	What was the average carbon intensity of CAISO's electricity in 2025, in kg of CO2 per MWh?
+sixty_c840.json:c06	curtailment_year	How much solar and wind did CAISO curtail in 2025, in MWh?
+sixty_c840.json:c07	ercot_hub_price	What was the average real-time price at ERCOT's Houston hub in August 2026?
+sixty_c840.json:c08	retail_fuel_week	What was the average US retail price of regular gasoline in November 2026?
+sixty_c840.json:c09	generation_mix	How much electricity did nuclear plants generate in Illinois in 2025?
+sixty_c840.json:c10	grid_notices	How many grid notices did ERCOT issue in October 2026?
+sixty_c840.json:c11	ercot_reserve_margin	What planning reserve margin did ERCOT's latest reserve margin report give?
+sixty_c840.json:c12	crude_stocks_week	What were US commercial crude oil stocks in the latest week reported?
+sixty_c840.json:c13	none (none)	What return on equity did the Texas commission allow Oncor in its last rate case?
+sixty_c840.json:c14	none (held)	What was the average real-time price at MISO's Illinois hub in 2025?
+sixty_c840.json:c15	peak_demand_year	What was CAISO's highest hourly demand in 2025, in MW?
+sixty_c840.json:s01	generation_mix	Which fuel generated the most electricity in the United States in 2025?
+sixty_c840.json:s02	spot_price_day	How much did the Henry Hub gas price change over 2025?
+sixty_c840.json:s03	ercot_hub_price	What was the average gap between day-ahead and real-time prices at ERCOT's North hub in October 2026?
+sixty_c840.json:s04	battery_capacity	How much battery storage capacity does California have?
+sixty_c840.json:s05	generation_mix	What share of US electricity generation came from nuclear power in 2025?
+sixty_c840.json:s06	spot_price_day	What was the average Brent crude oil spot price in 2025?
+sixty_c840.json:s07	interchange_year	How much electricity did ERCOT exchange with neighbouring grids in 2025?
+sixty_c840.json:s08	none (none)	How many data center projects does the warehouse list in Virginia?
+sixty_c840.json:s09	carb_allowance_price	What was the price of a California carbon allowance at the November 2025 auction?
+sixty_c840.json:s10	hub_price_year	In how many hours of 2025 was the day-ahead price at CAISO's SP15 hub negative?
+sixty_c840.json:s11	generation_mix	How much electricity did US coal plants generate in 2025?
+sixty_c840.json:s12	spot_price_day	What was the average propane spot price at Mont Belvieu in October 2026?
+sixty_c840.json:s13	none (none)	What is the capital of Texas?
+sixty_c840.json:s14	wind_solar_month	What was ERCOT's average hourly wind generation in March 2026, in MW?
+sixty_c840.json:s15	none (none)	How much hydrogen did the United States produce in 2025?
+ten_sides_c910.json:s01	ercot_hub_price	In how many hours of 2025 was the real-time price at ERCOT's Houston hub below zero, against the South hub and against the West hub?
+ten_sides_c910.json:s02	spp_hub_year	What was the average day-ahead price at SPP's North hub in 2025 against 2024?
+ten_sides_c910.json:s03	curtailment_year	How many MWh of solar did CAISO curtail in 2025, against wind?
+ten_sides_c910.json:s04	battery_capacity	How many MW of battery storage were operating in Texas against California against Arizona against Nevada?
+ten_sides_c910.json:s05	retail_power	What did commercial customers pay per kWh for electricity in California in 2025, against Arizona?
+ten_sides_c910.json:s06	queue_mw	How many MW of wind are active in ERCOT's interconnection queue, against CAISO's?
+ten_sides_c910.json:s07	queue_mw	How many MW of solar are active in ERCOT's interconnection queue, against battery storage, against gas and against wind?
+ten_sides_c910.json:s08	ercot_hub_price	Was the real-time price at ERCOT's West hub below zero more often than at the North hub in 2025?
+ten_sides_c910.json:s09	none (none)	What was the average day-ahead price at ERCOT's North hub in 2025 versus PJM's Western hub?
+ten_sides_c910.json:s10	curtailment_year	How many MWh of wind and solar did SPP curtail in 2024, compared with CAISO?
+thirty_b_c910.json:d01	none (measure)	What was the average real-time price at ERCOT's South hub in the solar hours of 2025, against the evening hours?
+thirty_b_c910.json:d02	capacity_by_technology	How many MW of solar began operating in Texas in 2025, against wind?
+thirty_b_c910.json:d03	queue_mw	How many MW of solar are active in the Southwest Power Pool's interconnection queue, against wind and against battery storage?
+thirty_b_c910.json:d04	interconnection_time_grids	How long did wind projects that reached operation in the Southwest Power Pool take from interconnection request to operation, against ERCOT?
+thirty_b_c910.json:d05	queue_outcomes	What share of the solar projects that entered CAISO's interconnection queue in 2019 have reached operation?
+thirty_b_c910.json:d06	curtailment_year	How many MWh of solar did CAISO curtail in each month of 2025?
+thirty_b_c910.json:d07	battery_month_revenue	What did a 4-hour battery at CAISO's SP15 hub earn per MW in each of the last twelve months?
+thirty_b_c910.json:d08	battery_counties	Which county in Texas has the most battery storage operating?
+thirty_b_c910.json:n01	battery_month_revenue	In how many of the last twelve months did a 2-hour battery in ERCOT earn less than 3,000 dollars per MW?
+thirty_b_c910.json:n02	ercot_hub_price	What was the highest real-time price at ERCOT's hub average in 2025, and on what day?
+thirty_b_c910.json:n03	ercot_as_price_year	What did responsive reserve pay on average in ERCOT in 2025 against 2023, in dollars per MW per hour?
+thirty_b_c910.json:n04	premium_years	How far did the Texas evening price premium move from 2023 to 2025?
+thirty_b_c910.json:n05	hub_price_year	What was the average day-ahead price at CAISO's NP15 hub in 2025, against SP15?
+thirty_b_c910.json:n06	spot_price_day	What did natural gas at Henry Hub cost on the latest trading day, against a year before?
+thirty_b_c910.json:n07	none (none)	What did capacity clear at in ERCOT in 2025?
+thirty_b_c910.json:n08	none (held)	What did ISO New England's forward capacity auction clear at for 2027?
+thirty_b_c910.json:g01	flat_load_dollars_tons	What would a flat 500 MW load have paid for day-ahead energy in SPP in 2025, and how many tons of CO2 did it carry?
+thirty_b_c910.json:g02	retail_power	What did commercial customers pay per kWh for electricity in Georgia in 2025, against North Carolina and against Tennessee?
+thirty_b_c910.json:g03	grid_notices	How many Energy Emergency Alerts did ERCOT issue in 2025?
+thirty_b_c910.json:g04	generation_mix	What share of the electricity generated in Texas came from wind and solar in 2025?
+thirty_b_c910.json:g05	generation_mix	How much electricity did Arizona generate from natural gas in 2025, against nuclear?
+thirty_b_c910.json:g06	large_load_waits_stated	How many MW of large loads were still waiting for ERCOT's approval to energize in its latest report?
+thirty_b_c910.json:g07	none (none)	What does a 100 MW data center pay for delivered power in Phoenix?
+thirty_b_c910.json:g08	none (held)	How far short of its reserve requirement was MISO in its last capacity auction?
+thirty_b_c910.json:w01	battery_states	Which states added the most battery storage in 2025?
+thirty_b_c910.json:w02	lng_exports_month	How much liquefied natural gas did the United States export in 2025, against 2024?
+thirty_b_c910.json:w03	queue_mw	How many MW of nuclear projects are active in ERCOT's interconnection queue, against the Southeast's?
+thirty_b_c910.json:w04	carb_allowance_price	What did a California carbon allowance cost at the latest auction, against a year before?
+thirty_b_c910.json:w05	none (none)	How many gigawatts of data centers were announced in the United States in 2026?
+thirty_b_c910.json:w06	battery_fleet_years	How many MW of battery storage were operating in ERCOT at the end of each of the last three years, against CAISO?
+thirty_c910.json:v01	battery_spread_hubs	Over the last twelve months, which ERCOT hub had the widest average daily gap between its four dearest and its four cheapest real-time hours, and how wide was it?
+thirty_c910.json:v02	queue_mw	How many MW of battery storage are active in ERCOT's interconnection queue, against solar and against gas?
+thirty_c910.json:v03	interconnection_time_grids	For solar projects that reached operation in ERCOT, how many months did it take from interconnection request to operation, against CAISO?
+thirty_c910.json:v04	ercot_hub_price	In how many hours of 2025 was the real-time price at ERCOT's West hub below zero, against the North hub?
+thirty_c910.json:v05	curtailment_year	How many MWh of wind and solar did SPP curtail in 2025, against CAISO?
+thirty_c910.json:v06	battery_capacity	How many MW of battery storage began operating in Texas in 2025, against California?
+thirty_c910.json:v07	spp_hub_year	What was the average day-ahead price at SPP's South hub in 2025, against its North hub?
+thirty_c910.json:v08	none (none)	Should I build my next 200 MW solar farm in West Texas or in the Panhandle?
+thirty_c910.json:l01	battery_month_revenue	What did a 2-hour battery in ERCOT earn per MW in each of the last twelve months, and how far was the lowest month below the highest?
+thirty_c910.json:l02	premium_years_count	In how many of the last five whole years was the Texas evening premium above 10 dollars per MWh?
+thirty_c910.json:l03	ercot_hub_price	What was the average gap between day-ahead and real-time prices at ERCOT's North hub in 2025?
+thirty_c910.json:l04	spot_price_years	What did Henry Hub average in each of the last five whole years, and what was the largest change from one year to the next?
+thirty_c910.json:l05	ercot_as_price_year	What did regulation up pay on average in ERCOT in 2025 against 2024, in dollars per MW per hour?
+thirty_c910.json:l06	queue_outcomes	Of the projects that have left ERCOT's interconnection queue, what share reached operation and what share withdrew?
+thirty_c910.json:l07	none (none)	What did capacity clear at in PJM's latest auction for the Dominion zone?
+thirty_c910.json:l08	ercot_reserve_margin	What is ERCOT's planning reserve margin for the summer of 2027 in its latest report?
+thirty_c910.json:b01	flat_load_dollars_tons	What would a flat 100 MW load have paid for energy at day-ahead prices over the last twelve months in ERCOT, against SPP and against CAISO?
+thirty_c910.json:b02	flat_load_dollars_tons	How many tons of CO2 would a flat 300 MW load have caused in 2025 at ERCOT's average hourly rate, against SPP's and CAISO's?
+thirty_c910.json:b03	large_loads_texas_peak_share	How many MW of large loads has ERCOT approved to energize, and how many MW were they drawing at their joint peak?
+thirty_c910.json:b04	retail_power	What did industrial customers pay per kWh for electricity in Texas over the last twelve months, against Arizona and against Ohio?
+thirty_c910.json:b05	ercot_hub_price	In how many hours of 2025 was ERCOT's real-time price at the hub average above 1,000 dollars per MWh?
+thirty_c910.json:b06	caiso_curtailment_hours	In how many hours of 2025 was CAISO curtailing solar, and how many MWh did it curtail in those hours?
+thirty_c910.json:b07	none (none)	What would a 100 MW data center pay for power in Northern Virginia against Dallas?
+thirty_c910.json:b08	none (held)	How long does a large load wait to connect in New York?
+thirty_c910.json:i01	battery_fleet_years	How many MW of battery storage were operating in the United States at the end of each of the last five years?
+thirty_c910.json:i02	datacenter_construction_growth	How many dollars went into private data center construction in the last twelve months, against the twelve before?
+thirty_c910.json:i03	queue_fuel_shares	What share of the MW in ERCOT's and CAISO's interconnection queues is battery storage, against solar and against gas?
+thirty_c910.json:i04	none (none)	How many data center projects in the ERW's tracker name on-site gas as their power source, against nuclear?
+thirty_c910.json:i05	none (none)	How many dollars of energy deals with an AI lab or a data center operator as the buyer were announced in each quarter of 2026?
+thirty_c910.json:i06	nuclear_outage_year	How many MW of US nuclear capacity were out of service on average this year, against the same days of last year?
+thirty_c_c910.json:x01	capacity_by_technology	How many MW of wind generators were operating in Oklahoma in the latest month, against Kansas?
+thirty_c_c910.json:x02	battery_capacity	How many MW of battery storage began operating in Arizona in 2025?
+thirty_c_c910.json:x03	queue_outcomes	What share of the gas projects that entered ERCOT's interconnection queue in 2022 have withdrawn?
+thirty_c_c910.json:x04	interconnection_time	How long did battery projects take from interconnection request to commercial operation in the Southwest Power Pool?
+thirty_c_c910.json:x05	spp_hub_year	In how many hours of 2025 was the day-ahead price at the Southwest Power Pool's North hub below zero?
+thirty_c_c910.json:x06	none (none)	How many MWh of wind did ERCOT curtail in 2025?
+thirty_c_c910.json:x07	capacity_states	Which three states have the most solar generating capacity operating?
+thirty_c_c910.json:x08	ercot_hub_price	What was the average real-time price at ERCOT's West hub in March 2026?
+thirty_c_c910.json:y01	battery_month_revenue	What did a 4-hour battery in ERCOT earn per MW in total over the last twelve months?
+thirty_c_c910.json:y02	ercot_hub_price	What was the average day-ahead price at ERCOT's hub average in 2025, against 2024?
+thirty_c_c910.json:y03	ercot_as_price_year	What did ECRS pay on average in ERCOT's day-ahead market in 2024, in dollars per MW per hour?
+thirty_c_c910.json:y04	premium_years_count	In how many of the last ten years was the Texas evening premium below 5 dollars per MWh?
+thirty_c_c910.json:y05	spot_price_day	What was the spot price of WTI crude on the latest trading day, against a year before?
+thirty_c_c910.json:y06	gas_storage_week	How much working gas is in US storage in the latest week, against the five-year average?
+thirty_c_c910.json:y07	none (none)	What is the forward price of power at ERCOT's North hub for 2027?
+thirty_c_c910.json:y08	none (held)	What did NYISO's Zone J average in the day-ahead market in 2025?
+thirty_c_c910.json:z01	retail_power	What did industrial customers pay per kWh for electricity in Virginia in 2025, against Georgia?
+thirty_c_c910.json:z02	flat_load_dollars_tons	What would a flat 200 MW load have paid for day-ahead energy in CAISO over the last twelve months?
+thirty_c_c910.json:z03	flat_load_dollars_tons	How many tons of CO2 would a flat 200 MW load have carried in ERCOT in 2025 at the marginal rate?
+thirty_c_c910.json:z04	generation_mix	How much of the electricity generated in Texas in 2025 came from natural gas?
+thirty_c_c910.json:z05	ercot_reserve_margin	What planning reserve margin does ERCOT's latest Capacity, Demand and Reserves report give for summer 2028?
+thirty_c_c910.json:z06	grid_notices	How many grid emergency notices did CAISO issue in 2025?
+thirty_c_c910.json:z07	large_loads_texas_peak_share	How many MW of large loads has ERCOT approved to energize in its latest report?
+thirty_c_c910.json:z08	none (place)	How long does a 100 MW load wait for an interconnection in Georgia?
+thirty_c_c910.json:u01	datacenter_construction_growth	How fast did US private spending on data center construction grow over the last twelve months?
+thirty_c_c910.json:u02	crude_imports_month	Which countries sent the most crude oil to the United States in 2025?
+thirty_c_c910.json:u03	capacity_by_technology	How many MW of nuclear generators were operating in the United States in the latest month?
+thirty_c_c910.json:u04	queue_mw	How many MW of battery storage are active in all US interconnection queues?
+thirty_c_c910.json:u05	none (none)	How many US nuclear reactors are being restarted?
+thirty_c_c910.json:u06	lng_exports_month	How much liquefied natural gas did the Sabine Pass terminal export in the latest month?
+thirty_d_c910.json:fa01	interconnection_time_states	How long did solar projects in Arizona take from interconnection request to commercial operation, against Nevada?
+thirty_d_c910.json:fa02	interconnection_time_states	In which five states did battery projects wait longest between interconnection request and operation?
+thirty_d_c910.json:fa03	curtailment_hours_price_co2	At which hours of the day did CAISO curtail the most solar in 2025?
+thirty_d_c910.json:fa04	curtailment_hours_price_co2	In the hours CAISO curtailed wind or solar in 2025, what was the average day-ahead price at SP15?
+thirty_d_c910.json:fa05	none (none)	How many MWh of solar did ERCOT curtail in each hour of the day in 2025?
+thirty_d_c910.json:fa06	interconnection_time_states	Which Texas counties saw wind projects wait longest from interconnection request to operation?
+thirty_d_c910.json:fa07	none (none)	How many tons of CO2 would a 100 MW solar farm in West Texas have displaced in 2025 at the marginal rate?
+thirty_d_c910.json:fa08	curtailment_hours_price_co2	How much wind did the Southwest Power Pool curtail between midnight and 6 a.m. in 2025?
+thirty_d_c910.json:fb01	battery_dollars_tons	What did a modeled 4-hour battery earn per MW in ERCOT against CAISO over the last twelve months, and how many tons of CO2 did it avoid or add at the average rate?
+thirty_d_c910.json:fb02	battery_dollars_tons	At the marginal rate, how many tons of CO2 did a 2-hour battery in CAISO avoid per MW over the last twelve months?
+thirty_d_c910.json:fb03	battery_dollars_tons	Does a 4-hour battery in ERCOT add or avoid CO2 at the grid's average rate, and does the sign change at the marginal rate?
+thirty_d_c910.json:fb04	interconnection_time	What was the median wait from interconnection request to operation for battery projects in California that began operating in 2024?
+thirty_d_c910.json:fb05	grid_co2_rate	How many kilograms of CO2 per MWh did ERCOT's grid emit on average in 2025, against CAISO's?
+thirty_d_c910.json:fb06	caiso_curtailment_hours	In how many hours of 2025 did CAISO curtail more than 1,000 MWh of solar?
+thirty_d_c910.json:fb07	none (none)	What would a 200 MW flat load in PJM have paid for day-ahead energy in 2025, and how much CO2 would it have carried?
+thirty_d_c910.json:fb08	queue_outcomes	What share of the battery projects that entered CAISO's interconnection queue in 2021 had reached operation by the end of 2025?
+thirty_d_c910.json:fc01	flat_load_dollars_tons	What would a flat 250 MW data center load have paid for day-ahead energy in ERCOT against CAISO in 2025, and how many tons of CO2 would it have carried at the average rate and at the marginal rate?
+thirty_d_c910.json:fc02	flat_load_dollars_tons	How many tons of CO2 would a flat 100 MW load have carried in 2025 in ERCOT, CAISO and SPP at the marginal rate?
+thirty_d_c910.json:fc03	curtailment_hours_price_co2	What would a 50 MW load that ran only in the hours CAISO curtailed solar in 2025 have paid for day-ahead energy, against running in every hour?
+thirty_d_c910.json:fc04	flat_load_dollars_tons	How many tons of CO2 would a flat 100 MW load have carried in CAISO over the last twelve months at the grid's average rate, against ERCOT?
+thirty_d_c910.json:fc05	none (none)	What would a flat 300 MW load in Northern Virginia have paid for energy in 2025, and how much CO2 would it have carried?
+thirty_d_c910.json:fc06	flat_load_dollars_tons	Which grid had the lower day-ahead cost for a flat 100 MW load in 2025, ERCOT or SPP, and which carried less CO2?
+thirty_d_c910.json:fc07	none (none)	Should we put our 200 MW load in Texas or in California to keep both cost and emissions down?
+thirty_d_c910.json:fc08	large_load_waits_stated	How long would a 150 MW load wait for a grid connection in Texas?
+thirty_d_c910.json:fd01	grid_co2_rate	How many more kilograms of CO2 does a MWh used in Texas carry than a MWh used in California, on average over the last twelve months?
+thirty_d_c910.json:fd02	interconnection_time_states	In which states do solar projects reach operation fastest after their interconnection request?
+thirty_d_c910.json:fd03	caiso_curtailment_hours	How much solar and wind did CAISO curtail in 2025, and in how many hours?
+thirty_d_c910.json:fd04	none (none)	What will a 4-hour battery in ERCOT earn per MW in 2027?
+thirty_d_c910.json:fd05	battery_dollars_tons	Is the CO2 a 4-hour battery avoids in California larger at the marginal rate than at the average rate?
+thirty_d_c910.json:fd06	curtailment_hours_price_co2	How many hours of 2025 had a negative day-ahead price at CAISO's SP15, and in how many of them was CAISO curtailing solar?
+thirty_e_c910.json:ga01	ercot_hub_price	How much cheaper was day-ahead power at ERCOT's West hub than at its North hub in 2025, on average?
+thirty_e_c910.json:ga02	queue_mw	How many MW of solar are waiting in the Southwest Power Pool's interconnection queue, against wind?
+thirty_e_c910.json:ga03	queue_outcomes	What share of the solar projects that entered ERCOT's interconnection queue in 2020 are operating today?
+thirty_e_c910.json:ga04	curtailment_year	In which month of 2025 did CAISO curtail the most wind and solar, and in which the least?
+thirty_e_c910.json:ga05	none (none)	How many tons of CO2 does a MWh of new solar displace in ERCOT, against one in CAISO?
+thirty_e_c910.json:ga06	ercot_hub_price	In how many hours of 2025 was the real-time price at ERCOT's West hub below zero?
+thirty_e_c910.json:ga07	interconnection_time_grids	How long did wind projects in the Southwest Power Pool take from interconnection request to operation, against ERCOT?
+thirty_e_c910.json:ga08	none (none)	What does it cost to connect a 100 MW solar project to the grid in Texas?
+thirty_e_c910.json:gb01	battery_month_revenue	What was the lowest month and the highest month for a modeled 2-hour battery's revenue per MW in CAISO over the last twelve months?
+thirty_e_c910.json:gb02	premium_years	How did the evening premium at ERCOT's hub average change from 2023 to 2025?
+thirty_e_c910.json:gb03	grid_co2_rate	How many kilograms of CO2 per MWh did the Southwest Power Pool's grid carry on average in 2024?
+thirty_e_c910.json:gb04	hub_price_year	What was the average day-ahead price at SP15 in the summer of 2025, against the summer of 2024?
+thirty_e_c910.json:gb05	ercot_hub_price	In how many hours of 2025 did the real-time price at ERCOT's Houston hub clear above 1,000 dollars per MWh?
+thirty_e_c910.json:gb06	none (place)	How much battery storage was operating in Texas at the end of 2025, against California?
+thirty_e_c910.json:gb07	none (none)	What is the default rate on loans to battery storage projects in ERCOT?
+thirty_e_c910.json:gb08	queue_outcomes	Of the gas projects that left the Southwest Power Pool's interconnection queue, what share withdrew, by MW?
+thirty_e_c910.json:gc01	flat_load_dollars_tons	What would a flat 100 MW load have paid for day-ahead energy in the Southwest Power Pool in 2025?
+thirty_e_c910.json:gc02	flat_load_dollars_tons	Which month of 2025 cost a flat 100 MW load the most at day-ahead prices in ERCOT?
+thirty_e_c910.json:gc03	flat_load_dollars_tons	How many tons of CO2 would a 100 MW load that ran only from 10 a.m. to 4 p.m. have carried in CAISO in 2025?
+thirty_e_c910.json:gc04	retail_power	What did industrial customers pay per kWh for electricity in Texas in 2025, against Virginia?
+thirty_e_c910.json:gc05	wind_solar_share	What share of ERCOT's electricity came from wind and solar in 2025?
+thirty_e_c910.json:gc06	none (none)	What would a 24/7 carbon-free supply cost per MWh for a 100 MW load in ERCOT?
+thirty_e_c910.json:gc07	large_load_waits_stated	How many large loads are waiting to connect in ERCOT, and how many MW do they add up to?
+thirty_e_c910.json:gc08	spot_price_day	What did natural gas cost at Henry Hub on average in 2025, against 2024?
+thirty_e_c910.json:gd01	battery_fleet_years	How many MW of battery storage were operating in the United States at the end of each of the last five years?
+thirty_e_c910.json:gd02	grid_co2_rate	On an average day in CAISO in 2025, how many kilograms of CO2 per MWh separated the cleanest hour of the day from the dirtiest?
+thirty_e_c910.json:gd03	queue_mw	How many MW of nuclear projects are in the interconnection queues of ERCOT and the Southwest Power Pool?
+thirty_e_c910.json:gd04	none (none)	Which company raised the most money for long-duration storage in 2026?
+thirty_e_c910.json:gd05	none (none)	How many MW of data center projects were announced in Texas in 2026?
+thirty_e_c910.json:gd06	none (none)	Will battery revenues in ERCOT keep falling next year?
+thirty_f_c910.json:ha01	interconnection_time	How long did wind projects that came online in 2024 take to get through the Southwest Power Pool's interconnection queue?
+thirty_f_c910.json:ha02	curtailment_hours_price_co2	In which hours of the day did CAISO curtail the most solar in 2025?
+thirty_f_c910.json:ha03	curtailment_hours_price_co2	What was the average real-time price at NP15 during the hours CAISO curtailed solar in 2025?
+thirty_f_c910.json:ha04	battery_dollars_tons	What would a 2-hour battery have earned per MW in ERCOT over the last twelve months, and how many tons of CO2 would it have avoided?
+thirty_f_c910.json:ha05	interconnection_time_states	Which Texas counties saw solar projects reach operation fastest after their interconnection request, among projects finished since 2021?
+thirty_f_c910.json:ha06	queue_mw	How many MW of wind have withdrawn from the Southwest Power Pool's queue?
+thirty_f_c910.json:ha07	none (held)	How many hours did NYISO curtail wind in 2025?
+thirty_f_c910.json:ha08	spp_hub_year	How often was the day-ahead price at the Southwest Power Pool's North hub below zero in 2025?
+thirty_f_c910.json:hb01	none (none)	What did a 4-hour battery in CAISO earn per MW from energy arbitrage alone over the last twelve months?
+thirty_f_c910.json:hb02	ercot_hub_price	By how much did the average day-ahead price at ERCOT's North hub change from 2024 to 2025?
+thirty_f_c910.json:hb03	queue_outcomes	What share of the battery projects that entered CAISO's queue in 2020 are operating today?
+thirty_f_c910.json:hb04	battery_dollars_tons	How many tons of CO2 per MW did a 4-hour battery avoid in ERCOT last year at the marginal emissions rate?
+thirty_f_c910.json:hb05	none (none)	What is the default rate on loans to merchant battery projects in Texas?
+thirty_f_c910.json:hb06	ercot_hub_price	In how many hours of 2025 was the real-time price at ERCOT's West hub above USD 500 per MWh?
+thirty_f_c910.json:hb07	none (none)	What will the average day-ahead price at SP15 be in 2028?
+thirty_f_c910.json:hb08	curtailment_year	How much wind and solar did the Southwest Power Pool curtail in each month of 2025?
+thirty_f_c910.json:hc01	flat_load_dollars_tons	For a 200 MW data center running around the clock, which was cheaper for day-ahead energy in 2025, ERCOT or CAISO, and which carried less CO2?
+thirty_f_c910.json:hc02	flat_load_dollars_tons	How many tons of CO2 would a constant 50 MW load have added in ERCOT in 2025 at the marginal rate, compared with the average rate?
+thirty_f_c910.json:hc03	retail_power	What did commercial customers pay per kWh in Texas compared with California in 2025?
+thirty_f_c910.json:hc04	large_load_waits_stated	How long does it take to get a 300 MW load connected in Oncor's territory?
+thirty_f_c910.json:hc05	grid_co2_rate	How clean is the Southwest Power Pool's grid at night compared with the daytime?
+thirty_f_c910.json:hc06	none (none)	What does power cost a data center in Northern Virginia?
+thirty_f_c910.json:hc07	large_loads_texas_peak_share	How many MW of large loads has ERCOT approved to energize?
+thirty_f_c910.json:hc08	none (none)	Should we site our next campus in Texas or Arizona?
+thirty_f_c910.json:hd01	battery_fleet_years	How much battery storage came online in the United States in each of the last three years?
+thirty_f_c910.json:hd02	caiso_curtailment_hours	In how many hours of 2025 did CAISO curtail renewables while its grid was dirtier than 200 kg of CO2 per MWh?
+thirty_f_c910.json:hd03	grid_co2_rate	Which grid had the lowest-carbon electricity in 2025: ERCOT, CAISO or SPP?
+thirty_f_c910.json:hd04	none (none)	How much money did grid-storage startups raise in 2025?
+thirty_f_c910.json:hd05	none (none)	How many MW of data center projects were announced in Texas in 2026?
+thirty_f_c910.json:hd06	none (none)	How much solar was curtailed in ERCOT last year?
+thirty_g_c910.json:ia01	interconnection_time	How many months did solar projects that came online in 2024 take to get from interconnection request to operation in ERCOT?
+thirty_g_c910.json:ia02	interconnection_time_states	Which California counties had the longest waits from interconnection request to operation?
+thirty_g_c910.json:ia03	curtailment_days	On how many days of 2025 did CAISO curtail more than 10,000 MWh of wind and solar?
+thirty_g_c910.json:ia04	queue_outcomes	Of the solar capacity that has left CAISO's interconnection queue, how much was built and how much was withdrawn?
+thirty_g_c910.json:ia05	none (none)	How long is the wait to connect a new solar farm in PJM?
+thirty_g_c910.json:ia06	curtailment_hours_price_co2	Was the day-ahead price at NP15 lower in the hours CAISO curtailed wind in 2024 than in the other hours?
+thirty_g_c910.json:ia07	curtailment_year	How much wind did the Southwest Power Pool curtail in 2024, against 2025?
+thirty_g_c910.json:ia08	none (none)	Will CAISO curtail more solar in 2027 than in 2026?
+thirty_g_c910.json:ib01	battery_year_revenue	What did a 4-hour battery in ERCOT earn per MW in 2025 from energy and ancillary services together?
+thirty_g_c910.json:ib02	battery_year_revenue	How much did a 2-hour battery's revenue per MW in ERCOT fall from 2023 to 2025?
+thirty_g_c910.json:ib03	battery_spread_hubs	What was the spread between the highest and the lowest day-ahead hour at ERCOT's West hub on an average day in 2025?
+thirty_g_c910.json:ib04	ercot_hub_price	What was the highest real-time price at ERCOT's North hub in 2025, and on which day?
+thirty_g_c910.json:ib05	interconnection_time_grids	What is the median time from interconnection request to operation for battery projects in ERCOT, against CAISO?
+thirty_g_c910.json:ib06	none (none)	Should we lend against a merchant battery in ERCOT or in CAISO?
+thirty_g_c910.json:ib07	spp_hub_year	What was the average day-ahead price at the Southwest Power Pool's South hub in 2025?
+thirty_g_c910.json:ib08	none (none)	What did capacity clear at in PJM's last auction?
+thirty_g_c910.json:ic01	flat_load_dollars_tons	What would a 150 MW data center running around the clock have paid for day-ahead energy in ERCOT, CAISO and SPP in 2025?
+thirty_g_c910.json:ic02	flat_load_dollars_tons	How many tons of CO2 would a constant 80 MW load have carried in the Southwest Power Pool in 2025 at the grid's average rate?
+thirty_g_c910.json:ic03	window_against_flat	What would a 100 MW load that ran only from 10 p.m. to 6 a.m. have paid for day-ahead energy in ERCOT in 2025, against a load in every hour?
+thirty_g_c910.json:ic04	flat_load_dollars_tons	Which month of 2025 was cheapest for a flat 100 MW load at day-ahead prices in CAISO?
+thirty_g_c910.json:ic05	grid_co2_rate	What was the average carbon intensity of ERCOT's grid in July 2025?
+thirty_g_c910.json:ic06	large_load_waits_stated	What do ERCOT's own filings say about how long a large load waits to be energized?
+thirty_g_c910.json:ic07	retail_power	What does a large industrial customer pay per kWh in Texas, against California?
+thirty_g_c910.json:ic08	none (none)	What will a 100 MW load pay for energy in ERCOT next summer?
+thirty_g_c910.json:id01	battery_capacity	How fast did battery storage capacity grow in Texas between 2022 and 2025?
+thirty_g_c910.json:id02	queue_mw	How many MW of batteries are waiting in ERCOT's interconnection queue?
+thirty_g_c910.json:id03	curtailment_year	Is curtailment in California getting worse year over year?
+thirty_g_c910.json:id04	grid_co2_rate	In how many hours of 2025 was CAISO's grid cleaner than 100 kg of CO2 per MWh?
+thirty_g_c910.json:id05	none (none)	What valuation did the largest grid-battery developer raise at in 2026?
+thirty_g_c910.json:id06	flat_load_spread_grids	Which grid had the lowest average day-ahead price in 2025: ERCOT, CAISO or SPP?
+thirty_h_c910.json:ja01	interconnection_time_states	What was the median wait from interconnection request to operation for solar projects in Arizona?
+thirty_h_c910.json:ja02	curtailment_window	In 2024, how much of CAISO's solar curtailment fell between 10 a.m. and 2 p.m.?
+thirty_h_c910.json:ja03	queue_mw	How many MW of solar and how many MW of storage are active in CAISO's interconnection queue?
+thirty_h_c910.json:ja04	queue_mw	How many GW of wind withdrew from the Southwest Power Pool's interconnection queue?
+thirty_h_c910.json:ja05	battery_counties	Which Texas counties added the most battery MW in 2025?
+thirty_h_c910.json:ja06	none (held)	How long does MISO take to study a new solar interconnection request?
+thirty_h_c910.json:ja07	curtailment_hours_price_co2	When CAISO curtailed wind or solar in 2024, how clean was the grid in those hours compared with the rest of the year?
+thirty_h_c910.json:ja08	curtailment_days	On how many days of 2024 did the Southwest Power Pool curtail more than 50,000 MWh of wind?
+thirty_h_c910.json:jb01	battery_year_revenue	What was a 4-hour battery's modeled revenue per MW in CAISO in 2024?
+thirty_h_c910.json:jb02	battery_year_revenue	In how many months of 2025 did a 2-hour battery in ERCOT earn less than USD 5,000 per MW?
+thirty_h_c910.json:jb03	ercot_hub_price	How did the average real-time price at ERCOT's West hub compare with its day-ahead price in 2024?
+thirty_h_c910.json:jb04	none (none)	What debt service coverage ratio do lenders require for a merchant battery in Texas?
+thirty_h_c910.json:jb05	hub_price_year	In how many hours of 2024 was CAISO's SP15 day-ahead price negative?
+thirty_h_c910.json:jb06	spot_price_day	What was the average Henry Hub natural gas spot price in 2025?
+thirty_h_c910.json:jb07	battery_year_revenue	What share of a 2-hour battery's 2024 revenue in ERCOT came from ancillary services?
+thirty_h_c910.json:jb08	none (none)	What will ERCOT's day-ahead price average in 2027?
+thirty_h_c910.json:jc01	flat_load_dollars_tons	For a 400 MW data center running flat in ERCOT in 2023, how many tons of CO2 at the grid's average rate, and how many at EPA's marginal rate?
+thirty_h_c910.json:jc02	flat_load_dollars_tons	At EPA's marginal emission rate, how many tons of CO2 would a flat 100 MW load in CAISO have caused in 2023?
+thirty_h_c910.json:jc03	window_against_flat	What would a 50 MW load running only from 9 a.m. to 5 p.m. have paid per MWh in CAISO in 2025, against running around the clock?
+thirty_h_c910.json:jc04	grid_co2_rate	At which hour of the day was CAISO's grid cleanest on average in 2025?
+thirty_h_c910.json:jc05	retail_power	What do commercial customers pay per kWh for electricity in Virginia?
+thirty_h_c910.json:jc06	none (none)	What tariff would Dominion charge a 300 MW data center in Virginia?
+thirty_h_c910.json:jc07	grid_co2_rate	How much dirtier was ERCOT's grid at 7 p.m. than at noon on average in 2025?
+thirty_h_c910.json:jc08	large_load_waits_stated	What do public filings say about how long a large load waits to be connected in CAISO?
+thirty_h_c910.json:jd01	battery_capacity	How many MW of batteries began operating in the United States in 2025?
+thirty_h_c910.json:jd02	battery_fleet_years	Which states had the most battery storage MW operating at the end of 2025?
+thirty_h_c910.json:jd03	none (none)	Which climate tech startups raised the most money for grid batteries this year?
+thirty_h_c910.json:jd04	demand_growth_years	How fast did electricity demand grow in ERCOT from 2023 to 2025?
+thirty_h_c910.json:jd05	curtailment_year	How much solar did CAISO curtail in the first quarter of 2025, against the first quarter of 2024?
+thirty_h_c910.json:jd06	none (none)	What internal rate of return should we expect from a standalone battery in CAISO?
+thirty_i_c910.json:ka01	interconnection_time	For battery projects that came online in ERCOT in 2024, how many months did they spend in the queue, at the median?
+thirty_i_c910.json:ka02	curtailment_year	Which month of 2025 had the most solar curtailment in CAISO?
+thirty_i_c910.json:ka03	queue_mw	How many active battery projects are in ERCOT's interconnection queue, and how many GW do they total?
+thirty_i_c910.json:ka04	curtailment_window	In 2025, what share of CAISO's wind curtailment happened overnight, between 10 p.m. and 6 a.m.?
+thirty_i_c910.json:ka05	battery_counties	How many MW of batteries operate in Kern County, California?
+thirty_i_c910.json:ka06	none (none)	How long does a solar project wait for an interconnection agreement in PJM's queue?
+thirty_i_c910.json:ka07	curtailment_days	What was CAISO's largest single day of wind curtailment in 2024, and how many MWh?
+thirty_i_c910.json:ka08	curtailment_years	Which year since 2021 saw the most wind curtailment in the Southwest Power Pool?
+thirty_i_c910.json:kb01	battery_year_revenue	What did a 4-hour battery in ERCOT earn per MW in 2025, and how much of it came from energy arbitrage?
+thirty_i_c910.json:kb02	battery_spread_hubs	On an average day of 2025, how far apart were the highest and the lowest day-ahead hours at ERCOT's North hub?
+thirty_i_c910.json:kb03	hub_price_year	How much did NP15's average day-ahead price rise or fall between 2023 and 2025?
+thirty_i_c910.json:kb04	ercot_hub_price	How many hours of 2024 had a negative real-time price at ERCOT's West hub?
+thirty_i_c910.json:kb05	battery_year_revenue	Which month of 2025 was best for a 2-hour battery's revenue in CAISO, and how much did it earn per MW?
+thirty_i_c910.json:kb06	none (none)	What capacity factor should we assume for a new solar farm in West Texas?
+thirty_i_c910.json:kb07	spot_price_day	What was the highest daily Henry Hub spot price in 2025, and on which day?
+thirty_i_c910.json:kb08	none (none)	What is the credit rating of the offtaker behind ERCOT's largest battery?
+thirty_i_c910.json:kc01	flat_load_dollars_tons	For a 200 MW data center running around the clock in CAISO in 2025, what would day-ahead energy have cost, and how many tons of CO2 at the average rate?
+thirty_i_c910.json:kc02	flat_load_dollars_tons	Would a flat 100 MW load have emitted more CO2 in ERCOT or in CAISO in 2025, at the grid's average rate?
+thirty_i_c910.json:kc03	none (none)	At EPA's marginal rate, how many tons of CO2 would a 50 MW battery charging in CAISO's curtailment hours avoid in a year?
+thirty_i_c910.json:kc04	grid_co2_rate	What was the average CO2 intensity of ERCOT's grid in 2024, in kilograms per MWh?
+thirty_i_c910.json:kc05	curtailment_hours_price_co2	How much cheaper was CAISO's day-ahead power in the hours it curtailed solar in 2025 than in the other hours?
+thirty_i_c910.json:kc06	none (held)	What would energy in NYISO's Zone J have cost a 100 MW data center in 2025?
+thirty_i_c910.json:kc07	flat_load_dollars_tons	How many tons of CO2 would a 100 MW load running only from 10 a.m. to 3 p.m. in CAISO have been responsible for in 2025?
+thirty_i_c910.json:kc08	grid_co2_rate	In how many hours of 2025 was ERCOT's grid cleaner than 250 kg of CO2 per MWh?
+thirty_i_c910.json:kd01	queue_mw	How many GW of solar have withdrawn from ERCOT's interconnection queue?
+thirty_i_c910.json:kd02	demand_growth_years	Which grid's electricity demand grew fastest from 2020 to 2025: ERCOT, CAISO or SPP?
+thirty_i_c910.json:kd03	battery_fleet_years	How many MW of battery storage were operating in CAISO's balancing area at the end of 2024?
+thirty_i_c910.json:kd04	none (none)	Which energy storage companies are planning to go public next year?
+thirty_i_c910.json:kd05	curtailment_year	By how much did CAISO's wind and solar curtailment grow from 2022 to 2025?
+thirty_i_c910.json:kd06	none (none)	Should we back long-duration storage or lithium-ion batteries for ERCOT?
+thirty_j_c910.json:la01	interconnection_time	How long did wind projects in SPP that reached operation in 2025 wait in the queue, at the median?
+thirty_j_c910.json:la02	curtailment_years	Over the last five whole years, in which one did CAISO curtail the least wind?
+thirty_j_c910.json:la03	curtailment_hours_price_co2	In the hours CAISO curtailed wind in 2024, was day-ahead power dearer or cheaper than in the rest of the year, and by how much?
+thirty_j_c910.json:la04	battery_fleet_years	How many MW of battery storage were operating in SPP's balancing area at the end of 2023?
+thirty_j_c910.json:la05	ercot_hub_price	What was the lowest single-hour day-ahead price at ERCOT's South hub in 2025, and when did it fall?
+thirty_j_c910.json:la06	none (none)	What does it cost to connect a 200 MW solar farm to the grid in ERCOT?
+thirty_j_c910.json:la07	curtailment_year	Which month of 2024 had the heaviest wind curtailment in the Southwest Power Pool?
+thirty_j_c910.json:la08	ercot_hub_price	What was the average real-time price at ERCOT's West hub in 2025, set against its day-ahead average?
+thirty_j_c910.json:lb01	battery_year_revenue	What share of a 2-hour battery's modeled revenue in CAISO in 2025 came from ancillary services?
+thirty_j_c910.json:lb02	battery_year_revenue	What did a 4-hour battery at ERCOT's hub average earn per MW in 2023, against 2025?
+thirty_j_c910.json:lb03	battery_year_revenue	In which month of 2025 did a modeled 4-hour battery in CAISO earn the least per MW, and how little?
+thirty_j_c910.json:lb04	spot_price_years	By what percent did Henry Hub gas prices rise or fall from 2023 to 2025?
+thirty_j_c910.json:lb05	ercot_hub_price	How did ERCOT North's average day-ahead price over June to August 2025 compare with the same months of 2024?
+thirty_j_c910.json:lb06	none (none)	What interest rate do banks charge on construction loans for solar farms?
+thirty_j_c910.json:lb07	treasury_yield_year	How far did the ten-year Treasury yield move over 2025?
+thirty_j_c910.json:lb08	none (none)	Where will SP15 day-ahead prices sit next summer?
+thirty_j_c910.json:lc01	flat_load_dollars_tons	A 100 MW load running flat in ERCOT through 2024: what would day-ahead energy have cost, and how many tons of CO2 at EPA's marginal rate?
+thirty_j_c910.json:lc02	flat_load_dollars_tons	Would a 300 MW data center have emitted fewer tons of CO2 in CAISO or in ERCOT in 2025 at the average rate, and what would its power have cost in each?
+thirty_j_c910.json:lc03	grid_co2_rate	Which hours of the day had the cleanest power on CAISO's grid in 2025, by average CO2 intensity?
+thirty_j_c910.json:lc04	window_against_flat	If a 50 MW load ran only from 10:00 to 16:00 in CAISO in 2025, what would it have paid for day-ahead energy against running around the clock?
+thirty_j_c910.json:lc05	curtailment_hours_price_co2	What was the grid's average CO2 rate in the hours the Southwest Power Pool curtailed wind in 2024?
+thirty_j_c910.json:lc06	none (none)	What does a 24/7 carbon-free power contract cost in CAISO today?
+thirty_j_c910.json:lc07	demand_growth_years	By what percent did electricity demand in CAISO's area change between 2022 and 2025?
+thirty_j_c910.json:lc08	grid_co2_rate	Was ERCOT's grid cleaner or dirtier in 2025 than in 2023, by average kilograms of CO2 per MWh?
+thirty_j_c910.json:ld01	battery_fleet_years	How many MW of battery storage were operating across the United States at the end of 2022?
+thirty_j_c910.json:ld02	curtailment_year	By how much did SPP's wind curtailment change between 2023 and 2025?
+thirty_j_c910.json:ld03	queue_mw	How many MW of solar were waiting in CAISO's interconnection queue at the latest count?
+thirty_j_c910.json:ld04	none (none)	Which battery startups raised the most money in 2025?
+thirty_j_c910.json:ld05	ercot_hub_price	How wide was the gap between the average day-ahead prices at ERCOT's Houston and West hubs in 2025?
+thirty_j_c910.json:ld06	none (none)	Is it better to build batteries in ERCOT or in CAISO?
+thirty_k_c910.json:ma01	interconnection_time	What was the median wait from queue entry to operation for solar projects in ERCOT that came online in 2024?
+thirty_k_c910.json:ma02	curtailment_peak_hour	On a typical day of 2024, when did CAISO's solar curtailment peak, and how many MWh fell in that hour across the year?
+thirty_k_c910.json:ma03	curtailment_year	How much solar did CAISO curtail over March through May 2025, in MWh?
+thirty_k_c910.json:ma04	ercot_hub_price	What was the highest real-time price at ERCOT's Houston hub in 2024, and when did it occur?
+thirty_k_c910.json:ma05	queue_mw	How many MW of battery storage sat in ERCOT's interconnection queue at the latest count?
+thirty_k_c910.json:ma06	interconnection_time_grids	Did battery projects that reached operation in 2025 wait longer to connect in CAISO or in ERCOT?
+thirty_k_c910.json:ma07	none (none)	What will the network upgrades for a 250 MW solar site in West Texas cost us?
+thirty_k_c910.json:ma08	ercot_hub_price	In how many hours of 2025 did the day-ahead price at ERCOT's West hub go below zero?
+thirty_k_c910.json:mb01	treasury_yield_year	How far did the two-year Treasury yield move over 2024?
+thirty_k_c910.json:mb02	none (held)	What did day-ahead power average at MISO's Indiana hub over 2025?
+thirty_k_c910.json:mb03	battery_year_revenue	What did a 4-hour battery at ERCOT's hub average earn per MW in 2024, and how much of it came from ancillary services?
+thirty_k_c910.json:mb04	ercot_hub_price	How much higher or lower was Houston hub real-time power in ERCOT in 2025 than in 2023, in percent?
+thirty_k_c910.json:mb05	none (none)	What tax equity yields are investors earning on Texas solar deals this year?
+thirty_k_c910.json:mb06	spot_price_day	How did Henry Hub's average price over December 2024 to February 2025 compare with the same months a year earlier?
+thirty_k_c910.json:mb07	ercot_hub_price	How far apart were the average day-ahead and real-time prices at ERCOT's South hub over 2024?
+thirty_k_c910.json:mb08	hub_price_year	Which month of 2025 had the lowest average day-ahead price at CAISO's SP15 hub?
+thirty_k_c910.json:mc01	flat_load_dollars_tons	A 250 MW load drawing the same power every hour in SPP during 2025: what was its day-ahead energy bill, and its CO2 in tons at the average rate?
+thirty_k_c910.json:mc02	flat_load_dollars_tons	For a 100 MW data center running around the clock in ERCOT in 2025, how many tons of CO2 at the marginal rate, against the average rate?
+thirty_k_c910.json:mc03	window_against_flat	If a 150 MW load ran only from 8 p.m. to 6 a.m. in ERCOT in 2025, what would it have paid at day-ahead prices against running all day?
+thirty_k_c910.json:mc04	grid_co2_rate	Which grid had the lower average CO2 rate in 2024, SPP or ERCOT?
+thirty_k_c910.json:mc05	large_loads_texas_peak_share	How much did the MW of large loads ERCOT had cleared to energize grow over the year to its latest report?
+thirty_k_c910.json:mc06	flat_load_dollars_tons	How many tons of CO2 would a flat 50 MW load have avoided in 2025 by sitting in CAISO instead of ERCOT, at the average rate?
+thirty_k_c910.json:mc07	none (none)	What retail tariff would a 100 MW data center pay in Dominion's territory in Virginia?
+thirty_k_c910.json:mc08	grid_co2_rate	Which hour of the day had the dirtiest power on ERCOT's grid in 2024, on average?
+thirty_k_c910.json:md01	battery_fleet_years	By how many MW did operating battery storage in the United States grow from the end of 2023 to the end of 2025?
+thirty_k_c910.json:md02	battery_capacity	Which grid added more battery MW during 2025, ERCOT or CAISO?
+thirty_k_c910.json:md03	ercot_hub_price	How many 15-minute intervals of 2025 saw ERCOT North's real-time price above USD 1,000 per MWh?
+thirty_k_c910.json:md04	none (none)	How many venture rounds did long-duration storage startups close in 2025, and for how much in all?
+thirty_k_c910.json:md05	none (none)	Should we back a battery developer in ERCOT or a solar developer in CAISO?
+thirty_k_c910.json:md06	curtailment_year	Which curtailed more wind in 2025, SPP or CAISO, and by how many MWh?
+thirty_l_c910.json:na01	battery_dollars_tons	What would a 10 MW, two-hour battery at ERCOT's South hub have earned from day-ahead arbitrage in 2025, and how many tons of CO2 did its charging and discharging move at the grid's average rate?
+thirty_l_c910.json:na02	none (measure)	On how many days of 2025 did the day-ahead price at ERCOT's South hub go above $250/MWh in at least one hour?
+thirty_l_c910.json:na03	ercot_as_price_year	What did ERCOT's ECRS clear at on average in 2025, against 2024, in $/MW-hr?
+thirty_l_c910.json:na04	premium_month	Which month of 2025 had the widest evening price premium at ERCOT's West hub?
+thirty_l_c910.json:na05	none (none)	Will ERCOT's evening real-time prices be high enough next summer to pay back a 10 MW battery we build this winter?
+thirty_l_c910.json:nb01	none (period)	What was the average 10-year Treasury yield over July to September 2025?
+thirty_l_c910.json:nb02	flat_load_dollars_tons	Over the last twelve months, what did a flat 100 MW load in CAISO pay for day-ahead energy, and how many tons of CO2 did it carry at the average rate?
+thirty_l_c910.json:nb03	none (period)	Of the projects that entered SPP's interconnection queue in 2018, how many withdrew and how many reached operation?
+thirty_l_c910.json:nb04	none (place)	What implied heat rate did ERCOT's North hub day-ahead price and Henry Hub gas give over 2025?
+thirty_l_c910.json:nb05	none (none)	What default rates are lenders seeing on solar construction loans this year?
+thirty_l_c910.json:nc01	none (none)	How many GW of utility-scale solar did the US add in 2025, against 2024?
+thirty_l_c910.json:nc02	battery_states	Which three states had the most battery storage MWh operating at the latest count?
+thirty_l_c910.json:nc03	none (period)	How much did US data center construction spending grow from 2024 to 2025, in dollars and percent?
+thirty_l_c910.json:nc04	queue_mw	How many GW of wind are waiting in SPP's interconnection queue today?
+thirty_l_c910.json:nc05	none (none)	What revenue multiples are battery developers raising growth rounds at right now?
+thirty_l_c910.json:nd01	none (none)	Over March to May 2025, how often was NP15's real-time price below zero in CAISO?
+thirty_l_c910.json:nd02	curtailment_value	How much wind and solar did CAISO curtail in 2025, and what was that energy worth at the day-ahead price in the hours it was curtailed?
+thirty_l_c910.json:nd03	retail_power	How much did Georgia's industrial electricity price change from 2024 to 2025, in cents per kWh?
+thirty_l_c910.json:nd04	large_loads_texas_peak_share	How many MW of large loads were observed running in ERCOT in its latest report, against the report a year before?
+thirty_l_c910.json:nd05	none (none)	Which long-duration storage startups closed a Series A this year, and who led them?
+thirty_l_c910.json:ne01	ercot_hub_hour	What was the average day-ahead minus real-time spread at ERCOT's West hub in July 2025, by hour of the day?
+thirty_l_c910.json:ne02	hub_price_year	How did SP15's average day-ahead price over June to August 2025 compare with NP15's?
+thirty_l_c910.json:ne03	ercot_hub_hour	On an average summer 2025 day, which hour carried the highest day-ahead price at ERCOT's North hub?
+thirty_l_c910.json:ne04	spot_price_day	On average over 2025, how much higher was Brent than WTI, in dollars per barrel?
+thirty_l_c910.json:ne05	gas_storage_week	How much did Lower 48 working gas in storage change over the last four weeks reported?
+thirty_l_c910.json:nf01	flat_load_dollars_tons	If we had run a 200 MW data center flat in ERCOT through 2025, what would day-ahead energy have cost, and how many tons of CO2 at the grid's average rate?
+thirty_l_c910.json:nf02	flat_load_dollars_tons	A 100 MW load in CAISO running only from 8 a.m. to 8 p.m. every day of 2025: what did its day-ahead energy cost, and its CO2 in tons?
+thirty_l_c910.json:nf03	large_load_waits_stated	How long are large loads in ERCOT waiting to be connected, by its latest report?
+thirty_l_c910.json:nf04	ercot_reserve_margin	How many MW of firm resources did ERCOT's latest capacity report count against its summer 2026 peak forecast?
+thirty_l_c910.json:nf05	ercot_zone_price	Which ERCOT load zone had the highest average day-ahead price in 2025?
+twenty_b_c910.json:m01	premium_years_count	In how many of the last four years was the Texas evening premium at least 8 dollars per MWh?
+twenty_b_c910.json:m02	premium_years_count	In how many of the last five years was the evening premium at ERCOT's West hub above 10 dollars per MWh?
+twenty_b_c910.json:m03	spot_price_years	What did Brent crude average in each of the last four whole years?
+twenty_b_c910.json:m04	spot_price_years	What did Henry Hub average in each of the last five winters?
+twenty_b_c910.json:m05	spot_price_years	What did WTI crude average in each year since 2019, and what was the largest change from one year to the next?
+twenty_b_c910.json:m06	ercot_as_price_year	What did ECRS pay on average in ERCOT in 2025 against 2024, in dollars per MW per hour?
+twenty_b_c910.json:m07	none (period)	What did regulation up pay on average in ERCOT in July 2025, in dollars per MW per hour?
+twenty_b_c910.json:m08	ercot_as_price_year	What did regulation up and regulation down pay on average in ERCOT in 2025?
+twenty_b_c910.json:m09	battery_fleet_years	How many MW of battery storage were operating in CAISO at the end of each of the last four years?
+twenty_b_c910.json:m10	none (place)	How many MW of battery storage were operating in Texas at the end of each of the last five years?
+twenty_b_c910.json:m11	none (none)	How many MW of solar were operating in the United States at the end of each of the last five years?
+twenty_b_c910.json:m12	queue_outcomes	Of the battery projects that have left ERCOT's interconnection queue, what share reached operation and what share withdrew?
+twenty_b_c910.json:m13	none (none)	Of the projects that have left PJM's interconnection queue, what share withdrew?
+twenty_b_c910.json:m14	queue_outcomes	Of the projects that have left the Southwest Power Pool's interconnection queue, what share of the MW reached operation?
+twenty_b_c910.json:m15	interconnection_time_grids	How long did battery projects take from interconnection request to operation in CAISO versus ERCOT?
+twenty_b_c910.json:m16	interconnection_time_grids	How long did gas projects take from interconnection request to operation in ERCOT compared with the Southeast?
+twenty_b_c910.json:m17	battery_month_revenue	What did an 8-hour battery in ERCOT earn per MW in each of the last six months?
+twenty_b_c910.json:m18	battery_month_revenue	What did a 2-hour battery in ERCOT earn per MW in each of the last twelve months on the day-ahead schedule?
+twenty_b_c910.json:m19	battery_year_revenue	What did a 2-hour battery in ERCOT earn per MW in 2025?
+twenty_b_c910.json:m20	battery_capacity	How many MW of battery storage were operating in Arizona, against Nevada?
+twenty_c840.json:o01	crude_stocks_week	What were US commercial crude oil stocks, excluding the Strategic Petroleum Reserve, in the latest week reported?
+twenty_c840.json:o02	crude_imports_month	How much crude oil did the United States import from Canada in the latest month held?
+twenty_c840.json:o03	retail_fuel_week	What was the average US retail price of regular gasoline in the latest week reported?
+twenty_c840.json:o04	lng_exports_month	How much liquefied natural gas did the United States export in the latest month held?
+twenty_c840.json:o05	crude_stocks_week	How did US commercial crude oil stocks in the latest week compare with the same week a year before?
+twenty_c840.json:o06	crude_imports_month	Which countries sent the most crude oil to the United States in the latest month held?
+twenty_c840.json:o07	spot_price_day	What was the WTI crude oil spot price on the latest day held?
+twenty_c840.json:o08	retail_fuel_week	What was the average US retail price of diesel in the latest week reported?
+twenty_c840.json:o09	crude_states_growth	Which state's crude oil production grew most over the last year?
+twenty_c840.json:o10	none (none)	What will the price of Brent crude be in December 2027?
+twenty_c840.json:p01	generation_mix	How much electricity did US wind turbines generate in 2025?
+twenty_c840.json:p02	generation_mix	What share of US electricity generation came from natural gas in 2025?
+twenty_c840.json:p03	retail_power	What was the average US residential retail price of electricity in the latest month held?
+twenty_c840.json:p04	generation_mix	How much electricity did Texas generate from solar in the latest month held?
+twenty_c840.json:p05	battery_capacity	How many MW of battery storage were operating in Texas in the latest month held?
+twenty_c840.json:p06	retail_power	How much electricity was sold to commercial customers in Texas in the latest month held?
+twenty_c840.json:p07	peak_demand_year	What was CAISO's highest hourly demand in 2025, in MW?
+twenty_c840.json:p08	generation_mix	Which fuel generated the most electricity in California in 2025?
+twenty_c840.json:p09	generation_mix	How much electricity did US nuclear plants generate in 2025?
+twenty_c840.json:p10	none (none)	What was NextEra Energy's net income in 2025?
+twenty_c840b.json:t01	queue_mw	How many gigawatts of solar are waiting in ERCOT's interconnection queue right now?
+twenty_c840b.json:t02	interconnection_time	How long does it typically take a wind project in the Southwest Power Pool to go from interconnection request to commercial operation?
+twenty_c840b.json:t03	interchange_year	How much power did CAISO import from its neighbours in 2025?
+twenty_c840b.json:t04	queue_mw	How many MW of gas projects are active in CAISO's queue?
+twenty_c840b.json:t05	none (none)	What transmission charge per kW does Oncor bill under its current tariff?
+twenty_c840b.json:t06	queue_mw	How many projects have withdrawn from ERCOT's interconnection queue?
+twenty_c840b.json:t07	interconnection_time	What was the median time to interconnect a solar project in CAISO for projects that came online in 2024?
+twenty_c840b.json:t08	interchange_year	How much electricity did the Southwest Power Pool send to its neighbouring grids in 2024?
+twenty_c840b.json:t09	queue_mw	How many MW of battery storage are active in the interconnection queue of the Southeast?
+twenty_c840b.json:t10	interchange_year	Which neighbouring grid did ERCOT exchange the most electricity with in 2025?
+twenty_c840b.json:q01	ercot_hub_price	What was the average real-time price at ERCOT's South hub in 2025?
+twenty_c840b.json:q02	hub_price_year	How many hours did the SP15 day-ahead price go negative in 2024?
+twenty_c840b.json:q03	spot_price_day	How did Brent crude's average price in September 2026 compare with September 2025?
+twenty_c840b.json:q04	spp_hub_year	What was the highest day-ahead price at SPP's North hub in 2025?
+twenty_c840b.json:q05	none (none)	Where will ERCOT North hub prices be next summer?
+twenty_c840b.json:q06	retail_power	What did commercial customers in New Mexico pay for electricity in 2025, in cents per kWh?
+twenty_c840b.json:q07	ercot_hub_price	Was ERCOT's day-ahead price at the Houston hub above or below real-time on average in July 2026?
+twenty_c840b.json:q08	retail_fuel_week	What did a gallon of diesel cost in the US in October 2026?
+twenty_c840b.json:q09	spot_price_day	What was the Henry Hub gas price on 2 November 2026?
+twenty_c840b.json:q10	premium_years	How much did the Texas evening price premium change between 2021 and 2022?
+twenty_c840c.json:b01	battery_capacity	How much battery storage capacity came online in Texas in 2025?
+twenty_c840c.json:b02	ercot_battery_month	What was the most ERCOT's batteries discharged in a single hour in July 2026?
+twenty_c840c.json:b03	queue_mw	How many MW of battery projects are active in CAISO's interconnection queue?
+twenty_c840c.json:b04	gas_storage_week	How much natural gas was in underground storage in the Lower 48 in the latest week reported?
+twenty_c840c.json:b05	battery_capacity	How many megawatts of batteries were added in Arizona in 2024?
+twenty_c840c.json:b06	gas_storage_week	How did US working gas in storage compare with the five-year average in the latest week?
+twenty_c840c.json:b07	none (none)	How much battery capacity will ERCOT have by 2028?
+twenty_c840c.json:b08	battery_capacity	How much battery capacity was added in California in 2023?
+twenty_c840c.json:b09	ercot_battery_month	What was the average hourly charging of ERCOT's battery fleet in July 2026?
+twenty_c840c.json:b10	interconnection_time	How long does it take a battery project in ERCOT to go from interconnection request to operation?
+twenty_c840c.json:b11	battery_states	Which states added the most battery storage in 2025?
+twenty_c840c.json:b12	queue_mw	How much battery storage is waiting in the Southwest Power Pool's interconnection queue?
+twenty_c840c.json:y01	grid_notices	How many Flex Alerts did CAISO call in 2020?
+twenty_c840c.json:y02	grid_notices	How many grid emergency notices did ERCOT issue in 2023?
+twenty_c840c.json:y03	carb_allowance_price	What was the settlement price at California's cap-and-trade auction in August 2025?
+twenty_c840c.json:y04	carb_allowance_price	How did California's carbon allowance auction price change between November 2024 and November 2025?
+twenty_c840c.json:y05	grid_notices	How many Energy Emergency Alerts did CAISO declare in 2022?
+twenty_c840c.json:y06	none (none)	Has Florida passed a law requiring data centers to pay for their own grid upgrades?
+twenty_c840c.json:y07	grid_notices	How many days did CAISO have a grid emergency notice in 2021?
+twenty_c840c.json:y08	grid_notices	How many conservation appeals did ERCOT make in 2022?
+twenty_c840d.json:e01	capacity_by_technology	How many MW of wind generators were operating in Oklahoma in the latest month of EIA-860M?
+twenty_c840d.json:e02	queue_mw	How many MW of solar projects are active in SPP's interconnection queue?
+twenty_c840d.json:e03	ercot_hub_price	What was the average day-ahead price at ERCOT's Houston hub in September 2026?
+twenty_c840d.json:e04	ercot_hub_price	In how many hours of 2025 was the real-time price at ERCOT's West hub below zero?
+twenty_c840d.json:e05	peak_demand_year	What was CAISO's highest hourly demand in 2025, in MW?
+twenty_c840d.json:e06	curtailment_year	How much wind and solar did SPP curtail in 2025?
+twenty_c840d.json:e07	retail_power	What was the average retail price of electricity for industrial customers in Texas in 2025?
+twenty_c840d.json:e08	battery_capacity	How many MW of battery storage were operating in Arizona in the latest month of EIA-860M?
+twenty_c840d.json:e09	spot_price_day	What was the average Henry Hub spot price in November 2026?
+twenty_c840d.json:e10	none (none)	What will battery storage cost per kWh in 2028?
+twenty_c840d.json:f01	ercot_hub_price	How did the average real-time price at ERCOT's North hub in 2025 compare with 2024?
+twenty_c840d.json:f02	wind_solar_share	What share of CAISO's electricity generation came from solar in 2025?
+twenty_c840d.json:f03	crude_states_year	How much crude oil did Texas produce per day in 2025?
+twenty_c840d.json:f04	spot_price_day	What was the average WTI crude oil spot price in October 2026?
+twenty_c840d.json:f05	gas_storage_week	How much working gas was in Lower 48 storage in the latest week, compared with a year before?
+twenty_c840d.json:f06	nuclear_reactors_day	How many US nuclear reactors were out of service on 1 November 2026?
+twenty_c840d.json:f07	carb_allowance_price	What was the settlement price at California's carbon allowance auction in August 2026?
+twenty_c840d.json:f08	lng_exports_month	How much LNG did the United States export in 2025?
+twenty_c840d.json:f09	large_loads_texas_peak_share	How many MW of large load were observed running in ERCOT in its latest report?
+twenty_c840d.json:f10	none (none)	What was NextEra Energy's net income in 2025?
+twenty_c840e.json:g01	peak_demand_year	What was ERCOT's lowest hourly demand in 2025, in MW?
+twenty_c840e.json:g02	none (none)	How many MW of wind generators were retired in Texas, as listed in the latest month of EIA-860M?
+twenty_c840e.json:g03	queue_mw	How many wind projects are active in ERCOT's interconnection queue?
+twenty_c840e.json:g04	none (none)	What was the median real-time price at ERCOT's West hub in October 2026?
+twenty_c840e.json:g05	none (none)	How many battery generators of 100 MW or more were operating in California in the latest month of EIA-860M?
+twenty_c840e.json:g06	curtailment_year	How much solar did CAISO curtail in April 2025, in MWh?
+twenty_c840e.json:g07	retail_power	What was the average retail price of electricity for residential customers in Arizona in the latest month held?
+twenty_c840e.json:g08	spot_price_day	What was the lowest Henry Hub spot price in 2025?
+twenty_c840e.json:g09	none (none)	What share of ERCOT's electricity generation came from natural gas in 2025?
+twenty_c840e.json:g10	none (none)	Which battery developer earned the most in ERCOT in 2025?
+twenty_c840e.json:h01	ercot_hub_price	How many hours of 2025 had a real-time price above USD 100 per MWh at ERCOT's North hub?
+twenty_c840e.json:h02	crude_imports_month	How much crude oil did the United States import from Mexico in 2025?
+twenty_c840e.json:h03	spot_price_day	What was the average Brent crude spot price in October 2026?
+twenty_c840e.json:h04	gas_storage_week	How much working gas was in storage in the Pacific region in the latest week?
+twenty_c840e.json:h05	nuclear_reactors_day	How many US nuclear reactors were running with no outage on 1 November 2026?
+twenty_c840e.json:h06	none (period)	What was the lowest settlement price at California's carbon allowance auctions over the last two years?
+twenty_c840e.json:h07	lng_exports_month	Which terminal exported the most LNG from the United States in September 2026?
+twenty_c840e.json:h08	wind_solar_month	How much electricity did ERCOT's wind farms generate on average in July 2026, in MW?
+twenty_c840e.json:h09	crude_stocks_week	How much diesel was in US stocks in the latest week?
+twenty_c840e.json:h10	none (none)	What will ERCOT's real-time price average next summer?
+twenty_c840f.json:j01	battery_capacity	How many MW of battery storage were operating in Puerto Rico in the latest month of EIA-860M?
+twenty_c840f.json:j02	queue_mw	How many solar projects are active in the Southwest Power Pool's interconnection queue?
+twenty_c840f.json:j03	peak_demand_year	What was the highest hourly demand on the Southwest Power Pool in 2024, and on which day?
+twenty_c840f.json:j04	curtailment_year	How much wind did the Southwest Power Pool curtail in 2025, in MWh?
+twenty_c840f.json:j05	interconnection_time	How long did battery projects take from interconnection request to commercial operation in CAISO?
+twenty_c840f.json:j06	hub_price_year	How many hours was the day-ahead price at CAISO's NP15 hub below zero in 2025?
+twenty_c840f.json:j07	capacity_by_technology	How many MW of geothermal generators were operating in Nevada in the latest month of EIA-860M?
+twenty_c840f.json:j08	grid_notices	How many grid emergency notices did ERCOT issue in 2008?
+twenty_c840f.json:j09	generation_mix	What share of the electricity generated in New Mexico came from wind in 2025?
+twenty_c840f.json:j10	none (none)	Which site in Texas should I pick for a 200 MW battery?
+twenty_c840f.json:k01	spp_hub_year	What was the mean day-ahead price at the Southwest Power Pool's South hub in 2024?
+twenty_c840f.json:k02	premium_years	How far did the Texas evening price premium move from 2022 to 2025?
+twenty_c840f.json:k03	spot_price_day	What was the WTI spot price on the latest trading day held, against a year before?
+twenty_c840f.json:k04	lng_exports_month	How much LNG did the United States export in August 2026, in Bcf a day?
+twenty_c840f.json:k05	crude_stocks_week	What were US propane stocks in the latest week?
+twenty_c840f.json:k06	retail_power	What did commercial customers in the District of Columbia pay for electricity in 2025?
+twenty_c840f.json:k07	nuclear_outage_day	How much US nuclear capacity was out of service on 15 October 2026, against the same day a year before?
+twenty_c840f.json:k08	carb_allowance_price	What was the settlement price for current vintage allowances at the latest California carbon allowance auction?
+twenty_c840f.json:k09	none (held)	What did NYISO's Zone J day-ahead price average in 2025?
+twenty_c840f.json:k10	none (none)	Will Henry Hub natural gas be above USD 4 next winter?
+twenty_c910.json:n01	flat_load_dollars_tons	What did a flat 50 MW load pay for day-ahead energy in SPP in 2024?
+twenty_c910.json:n02	flat_load_dollars_tons	What would a flat 100 MW load have paid for day-ahead energy in ERCOT last summer?
+twenty_c910.json:n03	flat_load_dollars_tons	How many tons of CO2 did a flat 200 MW load carry in CAISO in 2024 at the marginal rate?
+twenty_c910.json:n04	battery_spread_hubs	In 2024, which ERCOT hub had the widest average daily gap between its one dearest and its one cheapest real-time hour?
+twenty_c910.json:n05	none (period)	In July 2025, which ERCOT hub had the widest average daily gap between its four dearest and its four cheapest real-time hours?
+twenty_c910.json:n06	premium_years_count	In how many of the last three years was the Texas evening premium below 6 dollars per MWh?
+twenty_c910.json:n07	interconnection_time_grids	How long did wind projects take from interconnection request to operation in SPP compared with ERCOT?
+twenty_c910.json:n08	interconnection_time_grids	How long do projects wait in the interconnection queue in ERCOT against CAISO today?
+twenty_c910.json:n09	battery_month_revenue	What did a 4-hour battery in CAISO earn per MW in each of the last twelve months?
+twenty_c910.json:n10	battery_month_revenue	What did a 2-hour battery at ERCOT's West hub earn per MW in each of the last twelve months?
+twenty_c910.json:n11	ercot_as_price_year	What did non-spin reserve pay on average in ERCOT in 2024 against 2023, in dollars per MW per hour?
+twenty_c910.json:n12	none (none)	What did regulation up pay on average in CAISO in 2025, in dollars per MW per hour?
+twenty_c910.json:n13	battery_fleet_years	How many MW of battery storage were operating in ERCOT at the end of each of the last three years?
+twenty_c910.json:n14	battery_fleet_years	How many MWh of battery storage were operating in the United States at the end of each of the last five years?
+twenty_c910.json:n15	queue_outcomes	Of the solar projects that have left CAISO's interconnection queue, what share reached operation and what share withdrew?
+twenty_c910.json:n16	queue_outcomes	Of the projects that entered ERCOT's interconnection queue in 2026, what share have withdrawn?
+twenty_c910.json:n17	caiso_curtailment_hours	In how many hours of 2025 was CAISO curtailing wind, and how many MWh did it curtail in those hours?
+twenty_c910.json:n18	none (none)	In how many hours of 2025 was ERCOT curtailing solar?
+twenty_c910.json:n19	spot_price_years	What did WTI crude average in each of the last three whole years, and what was the largest change from one year to the next?
+twenty_c910.json:n20	none (none)	What did Henry Hub average in each month of 2025?
+twenty_c_c910.json:k01	queue_fuel_shares	What share of the MW in ERCOT's interconnection queue is in solar projects paired with storage?
+twenty_c_c910.json:k02	queue_fuel_shares	What share of the MW active in the interconnection queues of the West and the Southeast is gas?
+twenty_c_c910.json:k03	none (measure)	What share of the MW in CAISO's interconnection queue is battery storage, excluding hybrids?
+twenty_c_c910.json:k04	queue_fuel_shares	What share of the MW in ERCOT's interconnection queue is wind, compared with a year ago?
+twenty_c_c910.json:k05	queue_fuel_shares	What percentage of the projects active in the Southwest Power Pool's interconnection queue are battery storage projects?
+twenty_c_c910.json:k06	retail_power	What did industrial customers pay per kWh for electricity in the United States over the last twelve months?
+twenty_c_c910.json:k07	retail_power	What did commercial customers pay per kWh for electricity in Arizona over the last three months, against the same months a year earlier?
+twenty_c_c910.json:k08	none (measure)	What did industrial customers pay per kWh for electricity in Texas over the last twelve months in real terms?
+twenty_c_c910.json:k09	flat_load_dollars_tons	What did a 300 MW load running only from 9 am to 5 pm pay for day-ahead energy in ERCOT in 2025?
+twenty_c_c910.json:k10	flat_load_dollars_tons	What did a flat 300 MW load pay for real-time energy in ERCOT in 2025?
+twenty_c_c910.json:k11	flat_load_dollars_tons	What did a flat 100 MW load pay for day-ahead energy in CAISO in 2025?
+twenty_c_c910.json:k12	battery_spread_hubs	Over the last twelve months, what was the average daily gap between the two dearest and the two cheapest real-time hours at ERCOT's North hub, against the South hub?
+twenty_c_c910.json:k13	none (none)	Over the last twelve months, what was the average daily gap between the four dearest and the four cheapest day-ahead hours at CAISO's SP15 hub?
+twenty_c_c910.json:k14	none (none)	In how many hours of 2025 did ERCOT curtail wind or solar?
+twenty_c_c910.json:k15	caiso_curtailment_hours	In how many hours of March 2026 did CAISO curtail wind or solar?
+twenty_c_c910.json:k16	premium_years_count	In how many of the last five years was the evening premium at ERCOT's Houston hub at most 5 dollars per MWh?
+twenty_c_c910.json:k17	premium_years_count	In how many of the last five years was the evening premium at ERCOT's North hub above 10 dollars per MWh, against the West hub?
+twenty_c_c910.json:k18	battery_capacity	How many MW of battery storage began operating in Texas in 2025, against California and against Arizona?
+twenty_c_c910.json:k19	none (place)	What was the average day-ahead price at SPP's South hub in 2025, against ERCOT's North hub?
+twenty_c_c910.json:k20	ercot_as_price_year	What did non-spinning reserve pay on average in ERCOT in 2025, in dollars per MW per hour?
+twenty_d_c910.json:p01	none (measure)	What was the average day-ahead price at CAISO's SP15 hub in 2025 during the solar hours?
+twenty_d_c910.json:p02	none (none)	What was the median real-time price at ERCOT's North hub in 2025?
+twenty_d_c910.json:p03	ercot_hub_price	What was the average day-ahead price at ERCOT's West hub in the summer of 2025?
+twenty_d_c910.json:p04	none (none)	How many MW of battery storage are planned in Texas?
+twenty_d_c910.json:p05	none (none)	How many MW of battery storage with a duration of four hours or more were operating in California in the latest month?
+twenty_d_c910.json:p06	none (measure)	Which state added the most battery storage in 2025 per capita?
+twenty_d_c910.json:p07	none (none)	How long did the slowest tenth of solar projects take from interconnection request to commercial operation in ERCOT?
+twenty_d_c910.json:p08	ercot_reserve_margin	What planning reserve margin does ERCOT's latest Capacity, Demand and Reserves report give for the winter?
+twenty_d_c910.json:p09	none (none)	For how many hours was ERCOT under an Energy Emergency Alert in 2025?
+twenty_d_c910.json:p10	none (none)	What share of its wind and solar generation did CAISO curtail in 2025?
+twenty_d_c910.json:p11	lng_exports_month	How much liquefied natural gas did the United States export in 2025?
+twenty_d_c910.json:p12	generation_mix	How much electricity did Texas generate from solar in 2025, against wind?
+twenty_d_c910.json:p13	ercot_hub_price	What was the gap between the mean day-ahead and the mean real-time price at ERCOT's Houston hub in August 2025?
+twenty_d_c910.json:p14	none (measure)	On how many days of 2025 was the day-ahead price at the Southwest Power Pool's North hub above 100 dollars per MWh in any hour?
+twenty_d_c910.json:p15	none (measure)	What did the largest industrial customers pay per kWh for electricity in Texas in 2025?
+twenty_d_c910.json:p16	none (measure)	How many MW of gas projects active in ERCOT's interconnection queue have posted financial security?
+twenty_d_c910.json:p17	none (none)	How fast did US private spending on data center construction grow in each of the last three years?
+twenty_d_c910.json:p18	none (none)	How much of the large load ERCOT has approved to energize is data centers?
+twenty_d_c910.json:p19	gas_storage_week	How much working gas was in storage in the South Central region in the latest week, against the five-year average?
+twenty_d_c910.json:p20	premium_years	How far did the evening price premium at ERCOT's West hub move from 2021 to 2025?
+twenty_e_c910.json:e01	none (period)	How many MW of solar have begun operating in Texas since 2023?
+twenty_e_c910.json:e02	none (none)	How many MW of natural gas generators began operating in Texas in 2025, against the MW that retired?
+twenty_e_c910.json:e03	capacity_by_technology	How many MW of wind began operating in the United States in 2025, against 2024?
+twenty_e_c910.json:e04	none (none)	How many solar generators began operating in California in 2025, and how large was the largest?
+twenty_e_c910.json:e05	ercot_hub_price	What was the highest real-time price at ERCOT's Houston hub in each month of 2025?
+twenty_e_c910.json:e06	ercot_hub_price	What was the second-highest real-time price at ERCOT's hub average in 2025?
+twenty_e_c910.json:e07	none (none)	How many times did the real-time price at ERCOT's hub average reach the price cap in 2025?
+twenty_e_c910.json:e08	none (place)	What was the highest day-ahead price at the Southwest Power Pool's South hub in 2025, against CAISO's SP15 hub?
+twenty_e_c910.json:e09	battery_month_revenue	In how many of the last twelve months did a 4-hour battery in ERCOT earn more than a 2-hour battery?
+twenty_e_c910.json:e10	none (none)	In how many of the last twelve months did a 2-hour battery in ERCOT earn less than 3,000 dollars per MW from energy alone?
+twenty_e_c910.json:e11	battery_month_revenue	In how many of the last 24 months did a 2-hour battery in CAISO earn at least 4,000 dollars per MW?
+twenty_e_c910.json:e12	queue_outcomes	What share of the battery projects that entered ERCOT's interconnection queue in 2021 are still active?
+twenty_e_c910.json:e13	queue_outcomes	What share of the MW that entered CAISO's interconnection queue in 2020 has reached operation?
+twenty_e_c910.json:e14	none (none)	How long did the solar projects that entered CAISO's interconnection queue in 2019 and withdrew stay in the queue?
+twenty_e_c910.json:e15	curtailment_year	How many MWh of wind did the Southwest Power Pool curtail in each month of 2025, against CAISO?
+twenty_e_c910.json:e16	curtailment_year	In which month of 2025 did CAISO curtail the most solar, and how many MWh?
+twenty_e_c910.json:e17	hub_price_year	What was the average day-ahead price at CAISO's SP15 hub in 2025, against 2024?
+twenty_e_c910.json:e18	none (none)	What was the average real-time price at CAISO's NP15 hub in 2025?
+twenty_e_c910.json:e19	battery_capacity	How many MW of battery storage were added in ERCOT in 2025, against CAISO?
+twenty_e_c910.json:e20	battery_counties	How many MW of battery storage were operating in Harris County, Texas, in the latest month?
+questions read: 650
