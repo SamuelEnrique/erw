@@ -1,0 +1,11 @@
+card: What would a flat 100 MW load have paid for energy at day-ahead prices over the last twelve months in ERCOT, against SPP and against CAISO?
+grids kept by the card: ['CAISO', 'ERCOT', 'SPP'] | window 2025-12-01T00:00:00Z to 2026-12-01T00:00:00Z | MW 100.0 | dollars True | tons False
+hours: by hand 8664 | card 8664 | MATCH
+caiso_usd: by hand 27,736,715.6860 | card 27,736,715.7000 | MATCH
+caiso_usd_mwh: by hand 32.0138 | card 32.0138 | MATCH
+ercot_usd: by hand 29,812,020.0000 | card 29,812,020.0000 | MATCH
+ercot_usd_mwh: by hand 34.4091 | card 34.4091 | MATCH
+spp_usd: by hand 27,082,429.1600 | card 27,082,429.1400 | MATCH
+spp_usd_mwh: by hand 31.2586 | card 31.2586 | MATCH
+usd_apart: by hand 2,729,590.8400 | card 2,729,590.8600 | MATCH
+8 figures; ALL MATCH

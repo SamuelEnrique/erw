@@ -1,0 +1,353 @@
+# Energy Research Warehouse (ERW): Research, WHAT BECAME OF THE PROJECTS THAT LEFT A GRID'S INTERCONNECTION QUEUE
+# The question as typed: What share of the battery projects that entered CAISO's interconnection queue in 2021 had reached operation by the end of 2025?
+# Computed 2026-12-14T22:04:26Z by warehouse/analysis/research/q_queue_outcomes.py; method /data/methods/research_typed_questions on the ERW site
+# Table lbnl_interconnection_queue: publisher Berkeley Lab; license public; read 2026-10-02
+# Each row names its table and the day its figures were read (the retrieved_at of the rows behind it).
+grid,queue_id,name,status,technology,mw,hybrid,unsplit,queue_date,queue_year,ended_date,report,table,read
+CAISO,1835,CASCADE ENERGY STORAGE EXPANSION,operating,Battery,20.25,0,0,2021-05-03,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1831,MIDLAND ES,withdrawn,Battery,405.4,0,0,2021-02-26,2021,2025-09-24,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1833,BLYTHE BESS,withdrawn,Battery,510.21,0,0,2021-03-23,2021,2021-08-25,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2070,COLIMA HYBRID SOLAR,withdrawn,Solar+Battery,606.048,1,0,2021-04-05,2021,2022-12-01,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1832,GOAL LINE RELIABILITY,withdrawn,Battery,51.375,0,0,2021-04-15,2021,2024-07-08,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1837,TAMALPAIS ENERGY STORAGE,withdrawn,Battery,313.793,0,0,2021-04-15,2021,2025-08-18,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1838,BOREALIS ENERGY STORAGE,withdrawn,Battery,313.793,0,0,2021-04-15,2021,2025-08-18,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1839,NEWTON,withdrawn,Battery,61.85,0,0,2021-04-15,2021,2021-09-01,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1840,GENOA ENERGY STORAGE,withdrawn,Battery,252.0,0,0,2021-04-15,2021,2025-09-24,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1841,SCENIC ENERGY STORAGE,withdrawn,Battery,40.4,0,0,2021-04-15,2021,2022-11-23,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1844,KANOA SOLAR,withdrawn,Solar+Battery,159.418,1,0,2021-04-15,2021,2024-11-26,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1845,NORTH BAY ENERGY STORAGE 2,withdrawn,Battery,102.211,0,0,2021-04-15,2021,2024-11-01,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1847,JUGLANS ENERGY STORAGE,withdrawn,Battery,710.6,0,0,2021-04-15,2021,2025-08-06,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1848,MYRTLE,withdrawn,Solar+Battery,189.302,1,0,2021-04-15,2021,2022-12-14,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1849,SUNRIDGE STORAGE,withdrawn,Battery,213.845,0,0,2021-04-15,2021,2022-12-16,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1851,BLUE BIRD,withdrawn,Solar+Battery,120.62,1,0,2021-04-15,2021,2022-12-09,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1852,BULL RUN,withdrawn,Solar+Battery,225.0,1,0,2021-04-15,2021,2024-07-24,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1853,BULL RUN 2 ES,withdrawn,Battery,205.1,0,0,2021-04-15,2021,2024-07-24,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1855,TRES RIOS ENERGY CENTER,withdrawn,Solar+Battery,90.304,1,0,2021-04-15,2021,2022-12-16,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1857,BLITZ ENERGY STORAGE,withdrawn,Battery,213.55,0,0,2021-04-15,2021,2024-12-05,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1860,MEADOW RIDGE SOLAR AND BATTERY,withdrawn,Solar+Battery,19.992,1,0,2021-04-15,2021,2024-05-03,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1861,OSITO ENERGY,withdrawn,Solar+Battery,306.55,1,0,2021-04-15,2021,2022-11-29,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1863,STONY CREEK STORAGE,withdrawn,Battery,251.9,0,0,2021-04-15,2021,2025-08-28,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1867,VELAS,withdrawn,Battery,462.57,0,0,2021-04-15,2021,2025-08-01,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1868,COPERNICUS,withdrawn,Solar+Battery,152.8,1,0,2021-04-15,2021,2022-11-08,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1869,FIFE,withdrawn,Battery,101.623,0,0,2021-04-15,2021,2022-11-11,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1870,BALSAM,withdrawn,Solar+Battery,150.0,1,0,2021-04-15,2021,2022-11-11,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1871,STAGELINE ENERGY STORAGE,withdrawn,Battery,213.55,0,0,2021-04-15,2021,2026-01-14,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1873,BEOWULF ENERGY STORAGE,withdrawn,Battery,95.8,0,0,2021-04-15,2021,2024-07-02,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1874,COMMANDER ENERGY STORAGE,withdrawn,Battery,504.0,0,0,2021-04-15,2021,2025-08-04,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1877,JAGUAR ENERGY STORAGE,withdrawn,Battery,252.0,0,0,2021-04-15,2021,2025-08-04,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1878,LANYARD ENERGY STORAGE,withdrawn,Battery,201.6,0,0,2021-04-15,2021,2023-01-06,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1879,MOONSTONE ENERGY STORAGE,withdrawn,Battery,504.0,0,0,2021-04-15,2021,2023-01-06,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1882,LACUNA ENERGY STORAGE,withdrawn,Battery,226.8,0,0,2021-04-15,2021,2022-12-02,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1883,BLUE OAK STORAGE,withdrawn,Battery,615.6,0,0,2021-04-15,2021,2023-01-06,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1884,ZIETZ STORAGE,withdrawn,Battery,105.788,0,0,2021-04-15,2021,2022-12-09,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1885,LENNY STORAGE,withdrawn,Battery,159.23,0,0,2021-04-15,2021,2021-09-28,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1886,HADSELVILLE,withdrawn,Solar+Battery,407.42,1,0,2021-04-15,2021,2022-12-18,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1888,DOLORES,withdrawn,Battery,509.8,0,0,2021-04-15,2021,2022-12-18,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1890,HALIFAX,withdrawn,Solar+Battery,50.8,1,0,2021-04-15,2021,2022-11-04,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1891,HARMONY STORAGE 1,withdrawn,Battery,165.048,0,0,2021-04-15,2021,2022-12-14,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1893,HEMMINGS STORAGE,withdrawn,Battery,105.835,0,0,2021-04-15,2021,2022-12-09,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1894,ADA ENERGY STORAGE,withdrawn,Battery,505.2,0,0,2021-04-15,2021,2024-07-02,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1897,SODIS STORAGE,withdrawn,Battery,112.4,0,0,2021-04-15,2021,2022-11-18,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1898,NIGHTSHADE,withdrawn,Gas+Battery,27.0,1,0,2021-04-15,2021,2024-04-09,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1899,STONEMAN,withdrawn,Battery,224.986,0,0,2021-04-15,2021,2022-12-12,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1901,TIMBER ENERGY STORAGE,withdrawn,Battery,213.55,0,0,2021-04-15,2021,2022-12-17,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1902,TOLEDO STORAGE,withdrawn,Battery,213.149,0,0,2021-04-15,2021,2022-12-09,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1905,ADRIAN STORAGE,withdrawn,Battery,55.5,0,0,2021-04-15,2021,2024-07-02,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1906,ALVISO ENERGY STORAGE,withdrawn,Battery,256.29,0,0,2021-04-15,2021,2024-06-28,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1907,CROW CREEK BATTERY 1,withdrawn,Battery,21.829,0,0,2021-04-15,2021,2022-12-02,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1908,RUBY ENERGY STORAGE,withdrawn,Battery,151.2,0,0,2021-04-15,2021,2023-01-12,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1909,STOMPER STORAGE,withdrawn,Battery,151.2,0,0,2021-04-15,2021,2022-12-09,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1910,STARBURST STORAGE,withdrawn,Battery,40.36,0,0,2021-04-15,2021,2022-12-01,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1913,OVERLAKE STORAGE,withdrawn,Battery,62.6,0,0,2021-04-15,2021,2024-07-02,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1916,STIRLING BRIDGE,withdrawn,Solar+Battery,250.0,1,0,2021-04-15,2021,2024-03-27,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1917,STIRLING BRIDGE 2 ES,withdrawn,Battery,102.6,0,0,2021-04-15,2021,2024-03-27,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1923,EMPEROR STORAGE,withdrawn,Battery,152.2,0,0,2021-04-15,2021,2023-01-04,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1924,EPPS STORAGE,withdrawn,Battery,305.0,0,0,2021-04-15,2021,2024-03-25,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1925,ESTANISLAU SOLAR STORAGE,withdrawn,Solar+Battery,407.85,1,0,2021-04-15,2021,2022-11-29,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1926,VALLEY GREEN,withdrawn,Battery,204.07,0,0,2021-04-15,2021,2023-01-10,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1927,BOA VISTA STORAGE,withdrawn,Battery,108.7,0,0,2021-04-15,2021,2022-11-18,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1929,CAZADORES STORAGE,withdrawn,Battery,151.3,0,0,2021-04-15,2021,2025-08-04,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1931,BULLDOG STORAGE,withdrawn,Battery,178.192,0,0,2021-04-15,2021,2022-12-19,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1936,THREE ROCKS,withdrawn,Solar+Battery,439.084,1,0,2021-04-15,2021,2022-11-15,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1937,MARNIER,withdrawn,Solar+Battery,154.362,1,0,2021-04-15,2021,2022-12-12,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1938,BOBCAT,withdrawn,Battery,178.881,0,0,2021-04-15,2021,2021-08-17,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1939,MUSCAT,withdrawn,Battery,772.245,0,0,2021-04-15,2021,2022-11-15,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1940,WHITE RABBIT,withdrawn,Battery,150.0,0,0,2021-04-15,2021,2025-04-09,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1941,DAHLIA SOLAR,withdrawn,Solar+Battery,204.8,1,0,2021-04-15,2021,2022-11-23,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1942,NORTHLINE,withdrawn,Solar+Battery,105.735,1,0,2021-04-15,2021,2022-11-15,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1944,WINGTIP SOLAR 2,withdrawn,Solar+Battery,561.5,1,0,2021-04-15,2021,2023-01-30,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1945,MENILLES,withdrawn,Solar+Battery,255.5,1,0,2021-04-15,2021,2022-11-15,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1946,ELBRUS ENERGY STORAGE,withdrawn,Battery,101.1,0,0,2021-04-15,2021,2022-12-30,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1947,HEKLA ENERGY STORAGE,withdrawn,Battery,100.93,0,0,2021-04-15,2021,2022-12-13,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1948,TRIVOR ENERGY STORAGE,withdrawn,Battery,151.42,0,0,2021-04-15,2021,2022-12-13,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1950,EE K BATTERY 1,withdrawn,Battery,20.4,0,0,2021-04-15,2021,2022-12-02,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1951,EXCELSIOR BATTERY 1,withdrawn,Battery,62.37,0,0,2021-04-15,2021,2022-12-02,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1957,SOLITUDE HYBRID,withdrawn,Solar+Battery,115.745,1,0,2021-04-15,2021,2022-11-23,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1960,LAS CAMAS 4,withdrawn,Battery,100.0,0,0,2021-04-15,2021,2025-09-04,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1961,OLIVOS,withdrawn,Battery,360.198,0,0,2021-04-15,2021,2022-11-15,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1964,ALBACORE ESS,withdrawn,Battery,70.88,0,0,2021-04-15,2021,2022-11-23,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1965,NORMANDY,withdrawn,Solar+Battery,60.0,1,0,2021-04-15,2021,2022-12-28,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1967,NORTE VISTA,withdrawn,Solar+Battery,192.73,1,0,2021-04-15,2021,2022-12-28,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1969,YORKTOWN,withdrawn,Solar+Battery,87.5,1,0,2021-04-15,2021,2024-07-24,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1971,STORYBOOK,withdrawn,Battery,204.07,0,0,2021-04-15,2021,2023-01-18,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1972,KRATOS BESS,withdrawn,Battery,213.55,0,0,2021-04-15,2021,2022-11-21,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1974,SWEETBRIER HYBRID SOLAR,withdrawn,Solar+Battery,30.22,1,0,2021-04-15,2021,2023-08-29,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1976,TAVA FLATS,withdrawn,Solar+Battery,202.5,1,0,2021-04-15,2021,2023-01-18,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1978,ESTRADA STORAGE,withdrawn,Battery,101.9,0,0,2021-04-15,2021,2022-12-19,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1979,APPELLATION,withdrawn,Battery,514.83,0,0,2021-04-15,2021,2022-12-07,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1981,AIRFIELD,withdrawn,Solar+Battery,101.791,1,0,2021-04-15,2021,2022-12-02,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1982,RESPIRE,withdrawn,Solar+Battery,101.763,1,0,2021-04-15,2021,2022-12-02,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1984,HOG ISLAND,withdrawn,Solar+Battery,153.54,1,0,2021-04-15,2021,2022-12-02,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1985,FINKE RIVER,withdrawn,Solar+Battery,150.0,1,0,2021-04-15,2021,2022-12-02,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1986,ROWAN,withdrawn,Solar+Battery,101.781,1,0,2021-04-15,2021,2022-12-02,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1988,THUNDER,withdrawn,Solar+Battery,101.781,1,0,2021-04-15,2021,2023-01-17,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1989,ROSEBOWL,withdrawn,Battery,151.6,0,0,2021-04-15,2021,2022-12-16,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1990,SHEATH STORAGE,withdrawn,Battery,101.0,0,0,2021-04-15,2021,2022-12-16,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1991,SALIX,withdrawn,Solar+Battery,100.0,1,0,2021-04-15,2021,2022-12-16,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1992,CALLINAN SOLAR AND STORAGE,withdrawn,Solar+Battery,159.401,1,0,2021-04-15,2021,2025-08-01,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1993,AURUM MINE,withdrawn,Battery,101.629,0,0,2021-04-15,2021,2022-12-16,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1996,BRECKENRIDGE,withdrawn,Battery,76.5,0,0,2021-04-15,2021,2023-01-17,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1997,HIGH PLAINS STORAGE,withdrawn,Battery,406.142,0,0,2021-04-15,2021,2022-12-18,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1998,ISLAY,withdrawn,Wind+Battery,756.054,1,0,2021-04-15,2021,2025-08-18,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1999,LEGACY,withdrawn,Solar+Battery,52.9,1,0,2021-04-15,2021,2022-11-07,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2000,FLYWAY SOLAR,withdrawn,Solar+Battery,113.325,1,0,2021-04-15,2021,2022-12-14,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2002,FOUNTAIN HYBRID,withdrawn,Solar+Battery,196.56,1,0,2021-04-15,2021,2023-01-05,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2003,BUCKAROO SOLAR STORAGE,withdrawn,Solar+Battery,102.281,1,0,2021-04-15,2021,2022-11-29,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2005,EUROPA ENERGY CENTER,withdrawn,Solar+Battery,300.0,1,0,2021-04-15,2021,2022-11-07,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2006,CALLOWAY BESS,withdrawn,Battery,92.07,0,0,2021-04-15,2021,2024-12-13,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2008,SALINAN ENERGY,withdrawn,Wind+Battery,319.35,1,0,2021-04-15,2021,2025-05-13,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2009,SHOVELNOSE ENERGY STORAGE,withdrawn,Battery,75.0,0,0,2021-04-15,2021,2022-11-28,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2010,CANNAE,withdrawn,Solar+Battery,115.0,1,0,2021-04-15,2021,2025-03-27,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2013,ANDROMEDA,withdrawn,Solar+Battery,172.835,1,0,2021-04-15,2021,2025-09-24,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2016,CHERRYBLOSSOM HYBRID SOLAR,withdrawn,Solar+Battery,65.46,1,0,2021-04-15,2021,2023-01-10,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2019,SUR VISTA,withdrawn,Solar+Battery,358.875,1,0,2021-04-15,2021,2022-12-28,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2021,LA PAZ 2,withdrawn,Solar+Battery,516.764,1,0,2021-04-15,2021,2022-12-09,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2026,ADOBE FLATS,withdrawn,Solar+Battery,515.08,1,0,2021-04-15,2021,2022-12-07,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2028,PRIMROSE HYBRID,withdrawn,Solar+Battery,452.918,1,0,2021-04-15,2021,2021-08-12,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2030,EMPIRE,withdrawn,Battery,1646.568,0,0,2021-04-15,2021,2022-11-28,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2031,MARLEY,withdrawn,Battery,206.091,0,0,2021-04-15,2021,2025-10-31,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2034,HUB CITY ENERGY STORAGE,withdrawn,Battery,261.0,0,0,2021-04-15,2021,2025-11-13,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2035,PELAGIC ENERGY STORAGE,withdrawn,Battery,404.1,0,0,2021-04-15,2021,2023-01-13,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2037,SARGASSO STORAGE,withdrawn,Battery,202.8,0,0,2021-04-15,2021,2025-11-07,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2038,RED ARCH HYBRID SOLAR,withdrawn,Solar+Battery,303.856,1,0,2021-04-15,2021,2021-08-10,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2040,GARGANTUA STORAGE,withdrawn,Battery,253.2,0,0,2021-04-15,2021,2021-08-16,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2043,PICADOR ENERGY STORAGE,withdrawn,Battery,252.0,0,0,2021-04-15,2021,2025-10-13,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2044,NATURA,withdrawn,Solar+Wind+Battery,207.92,1,0,2021-04-15,2021,2022-11-03,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2046,ASHANTI HYBRID SOLAR,withdrawn,Solar+Battery,325.1,1,0,2021-04-15,2021,2022-11-02,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2047,LONGMEADOW HYBRID SOLAR,withdrawn,Solar+Battery,227.899,1,0,2021-04-15,2021,2022-11-02,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2049,ARDILLA,withdrawn,Battery,410.76,0,0,2021-04-15,2021,2025-10-02,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2050,ETERNAL 2,withdrawn,Battery+Other Storage,1434.4,1,0,2021-04-15,2021,2025-08-14,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2051,SALVADOR,withdrawn,Solar+Battery,404.8,1,0,2021-04-15,2021,2025-10-21,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2053,GOODALL STORAGE,withdrawn,Battery,510.0,0,0,2021-04-15,2021,2021-09-13,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2054,GOLDENSTAR ENERGY STORAGE,withdrawn,Battery,213.55,0,0,2021-04-15,2021,2022-10-31,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2056,QUERCUS,withdrawn,Battery,405.663,0,0,2021-04-15,2021,2024-12-12,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2057,RESONATE,withdrawn,Solar+Battery,307.7,1,0,2021-04-15,2021,2022-12-02,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2058,FOUR CREEKS ENERGY STORAGE,withdrawn,Battery,261.0,0,0,2021-04-15,2021,2025-09-09,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2063,GILMORE SOLAR,withdrawn,Solar+Battery,214.993,1,0,2021-04-15,2021,2021-09-28,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2065,BELLEFIELD SOLAR 4,withdrawn,Solar+Battery,508.67,1,0,2021-04-15,2021,2023-01-30,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2067,WINOKA HYBRID SOLAR,withdrawn,Solar+Battery,253.88,1,0,2021-04-15,2021,2021-08-10,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2069,ADASTRA HYBRID SOLAR,withdrawn,Solar+Battery,354.6,1,0,2021-04-15,2021,2022-11-30,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2071,CONLOUGE SOLAR,withdrawn,Solar+Battery,213.755,1,0,2021-04-15,2021,2022-11-04,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2072,DUPONT STORAGE,withdrawn,Battery,159.259,0,0,2021-04-15,2021,2022-11-04,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2073,ALPINE STORAGE,withdrawn,Battery,79.474,0,0,2021-04-15,2021,2022-12-20,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2074,ALTA 1 STORAGE,withdrawn,Battery,150.79,0,0,2021-04-15,2021,2021-09-10,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2075,FAIRMONT SOLAR I,withdrawn,Solar+Battery,12.0,1,0,2021-04-15,2021,2024-04-08,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2076,MICHELANGELO,withdrawn,Battery,204.518,0,0,2021-04-15,2021,2022-11-15,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2077,HUXLEY SOLAR,withdrawn,Solar+Battery,335.7,1,0,2021-04-15,2021,2021-10-12,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2079,SLATE MOUNTAIN SOLAR,withdrawn,Solar+Battery,82.8,1,0,2021-04-15,2021,2022-11-11,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2080,RANGELAND SOLAR,withdrawn,Solar+Battery,102.672,1,0,2021-04-15,2021,2025-08-29,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2083,QUAIL LAKE STORAGE,withdrawn,Battery,151.2,0,0,2021-04-15,2021,2022-11-21,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2084,SOLAR FARM ENERGY CENTER,withdrawn,Solar+Battery,410.76,1,0,2021-04-15,2021,2022-10-31,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2087,EDISON DRIVE ENERGY STORAGE,withdrawn,Battery,672.0,0,0,2021-04-15,2021,2022-08-26,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2088,AMARYLLIS SOLAR,withdrawn,Solar+Battery,214.098,1,0,2021-04-15,2021,2021-09-15,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2090,GWENT STORAGE 2,withdrawn,Battery,473.0,0,0,2021-04-15,2021,2025-10-28,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2091,MAATHAI,withdrawn,Battery,256.0,0,0,2021-04-15,2021,2025-11-18,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2093,YEAGER MUSTANG,withdrawn,Solar+Battery,407.63,1,0,2021-04-15,2021,2023-01-24,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2094,FITZGIBBONS SOLAR,withdrawn,Solar+Battery,200.0,1,0,2021-04-15,2021,2021-08-09,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2095,LAKEY SOLAR,withdrawn,Solar+Battery,200.0,1,0,2021-04-15,2021,2022-11-10,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2100,SOUZA SOLAR,withdrawn,Solar+Battery,213.818,1,0,2021-04-15,2021,2021-09-28,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2102,ALTILIUM ENERGY STORAGE,withdrawn,Battery,404.25,0,0,2021-04-15,2021,2021-09-09,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2107,SUMMIT HYBRID,withdrawn,Solar+Battery,206.091,1,0,2021-04-15,2021,2022-11-23,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2108,RED DIAMOND SOLAR,withdrawn,Solar+Battery,61.9,1,0,2021-04-15,2021,2023-01-03,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2109,ADAGIO,withdrawn,Battery,405.663,0,0,2021-04-15,2021,2025-11-19,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2110,FLEA FLICKER ENERGY STORAGE,withdrawn,Battery,213.55,0,0,2021-04-15,2021,2024-07-31,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2112,MAGNOLIA,withdrawn,Battery,405.657,0,0,2021-04-15,2021,2022-12-07,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2118,SPROUT,withdrawn,Battery,405.751,0,0,2021-04-15,2021,2023-01-17,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2119,RISU,withdrawn,Battery,252.6,0,0,2021-04-15,2021,2022-12-16,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2120,VOLTRON,withdrawn,Solar+Battery,306.0,1,0,2021-04-15,2021,2022-12-02,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2122,JACIVA ENERGY STORAGE,withdrawn,Battery,403.5,0,0,2021-04-15,2021,2023-01-13,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2123,SPINDLE ENERGY STORAGE,withdrawn,Battery,504.2,0,0,2021-04-15,2021,2023-01-13,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2126,FUERTE ENERGY STORAGE,withdrawn,Battery,554.4,0,0,2021-04-15,2021,2022-11-18,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2127,OTROS ALAMITOS ENERGY STORAGE,withdrawn,Battery,241.5,0,0,2021-04-15,2021,2025-09-16,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2128,MANUEL STORAGE,withdrawn,Battery,150.0,0,0,2021-04-15,2021,2022-12-13,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2130,LAS PILAS,withdrawn,Battery,204.518,0,0,2021-04-15,2021,2023-01-13,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2132,RANGER,withdrawn,Battery,102.26,0,0,2021-04-15,2021,2022-11-15,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2133,LIVE OAK STORAGE,withdrawn,Battery,358.441,0,0,2021-04-15,2021,2021-09-23,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2134,LOPEZ BESS,withdrawn,Battery,171.738,0,0,2021-04-15,2021,2024-12-13,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2135,CATHODE,withdrawn,Battery,300.0,0,0,2021-04-15,2021,2022-11-08,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2137,MT BALDY ENERGY STORAGE,withdrawn,Battery,512.58,0,0,2021-04-15,2021,2024-07-01,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2138,SEPARATOR UNIT 2,withdrawn,Battery,300.0,0,0,2021-04-15,2021,2024-05-22,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2151,LAVA RIDGE WIND,withdrawn,Wind+Battery,510.178,1,0,2021-04-15,2021,2023-01-13,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2152,SALMON FALLS WIND,withdrawn,Wind+Battery,520.0,1,0,2021-04-15,2021,2023-01-13,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2155,AMBER RAY,withdrawn,Battery,303.753,0,0,2021-04-15,2021,2023-01-17,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2156,SCIURUS,withdrawn,Battery,304.193,0,0,2021-04-15,2021,2023-01-17,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2158,PALADIN,withdrawn,Battery,304.123,0,0,2021-04-15,2021,2022-11-11,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2159,BERNARDO ENERGY STORAGE,withdrawn,Battery,157.0,0,0,2021-04-15,2021,2022-11-23,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2160,OLD STEEL BRIDGE BESS,withdrawn,Battery,157.0,0,0,2021-04-15,2021,2022-11-23,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2163,PAVION,withdrawn,Battery,400.0,0,0,2021-04-15,2021,2022-12-18,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2164,PETREL STORAGE,withdrawn,Battery,51.099,0,0,2021-04-15,2021,2022-11-16,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2165,TOWER 1 ENERGY STORAGE,withdrawn,Battery,105.0,0,0,2021-04-15,2021,2025-09-08,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2168,LAGO DOMINGO SOLAR,withdrawn,Solar+Battery,82.35,1,0,2021-04-15,2021,2022-12-14,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2169,SPANISH TABLE,withdrawn,Battery,100.8,0,0,2021-04-15,2021,2023-01-13,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2170,JAPATUL VALLEY STORAGE,withdrawn,Battery,308.209,0,0,2021-04-15,2021,2022-12-09,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2171,WEST HILLS ENERGY STORAGE,withdrawn,Battery,261.0,0,0,2021-04-15,2021,2022-11-23,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2172,HYDER,withdrawn,Solar+Battery,823.85,1,0,2021-04-15,2021,2024-12-13,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2174,CHARGER STORAGE,withdrawn,Battery,615.756,0,0,2021-04-15,2021,2022-12-29,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2175,WINGED DOVE STORAGE,withdrawn,Battery,408.5,0,0,2021-04-15,2021,2023-01-13,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2179,BIERSTADT ENERGY STORAGE,withdrawn,Battery,100.365,0,0,2021-04-15,2021,2022-11-09,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2181,PINSCHER ENERGY STORAGE,withdrawn,Battery,150.521,0,0,2021-04-15,2021,2024-07-17,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2182,TAYLOR STORAGE,withdrawn,Battery,101.9,0,0,2021-04-15,2021,2025-07-17,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2183,HELIX STORAGE,withdrawn,Battery,81.6,0,0,2021-04-15,2021,2021-08-20,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2184,AMBERJACK ENERGY STORAGE,withdrawn,Battery,100.65,0,0,2021-04-15,2021,2025-09-03,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2189,LA FUENTE ENERGY STORAGE,withdrawn,Battery,105.983,0,0,2021-04-15,2021,2022-12-18,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2190,HERMES ENERGY STORAGE,withdrawn,Battery,154.6,0,0,2021-04-15,2021,2021-09-03,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2191,FREIGHT ENERGY STORAGE,withdrawn,Battery,51.75,0,0,2021-04-15,2021,2022-11-03,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1836,BRIX ENERGY STORAGE,withdrawn,Battery,213.55,0,0,2021-04-19,2021,2024-05-31,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1842,TOLENAS,active,Battery,417.349,0,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1843,BRUSHY,active,Battery,400.0,0,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1846,WILDHORSE ENERGY CENTER,active,Battery,121.55,0,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1850,HIGH WINDS STORAGE,active,Battery,120.62,0,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1854,CORBY 2,active,Battery,475.96,0,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1856,ARGES BESS,active,Battery,102.15,0,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1862,VERBENA ENERGY STORAGE,active,Battery,50.5,0,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1864,TOWNSHIP POWER BANK,active,Battery,50.5,0,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1865,SEAHAWK STORAGE,active,Battery,203.699,0,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1866,TOKAY STORAGE,active,Battery,101.888,0,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1872,ALLEGHENY ENERGY STORAGE,active,Battery,353.2,0,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1875,DELILAH ENERGY STORAGE,active,Battery,504.0,0,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1876,DOUBLE SPRINGS ENERGY STORAGE,active,Battery,101.0,0,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1880,PALMETTO ENERGY STORAGE,active,Battery,75.6,0,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1881,SPECTRUM ENERGY STORAGE,active,Battery,504.0,0,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1887,PRESIDIO,active,Solar+Battery,356.592,1,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1889,HOLMAN,active,Wind+Battery,756.813,1,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1892,HARMONY STORAGE 2,active,Battery,307.878,0,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1895,OAKDALE STORAGE,active,Battery,102.672,0,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1896,PATHFINDER STORAGE,active,Battery,268.065,0,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1900,BAYLANDS BATTERY,active,Battery,250.0,0,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1903,GOLDEN FLATS,active,Battery,365.12,0,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1904,NORTHEAST CENTRAL VALLEY,active,Battery,365.12,0,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1911,ZORIN STORAGE,active,Battery,252.0,0,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1912,ESPRESSO,active,Battery,365.12,0,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1914,BLACK DIAMOND ES2,active,Battery,179.4,0,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1915,SHERMAN ENERGY STORAGE,active,Battery,256.29,0,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1918,KIFER BESS 1,active,Battery,50.0,0,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1919,SUNBEAM STORAGE,active,Battery,100.9,0,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1920,ZEUS BESS,active,Battery,213.55,0,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1921,ALLIUM HYBRID,active,Solar+Battery,112.386,1,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1922,ALTA CASA STORAGE,active,Battery,515.418,0,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1928,EL REY POWER BANK,active,Battery,124.3,0,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1930,APACHE STORAGE,active,Battery,203.699,0,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1932,COUGAR STORAGE,active,Battery,203.699,0,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1933,PUMA STORAGE,active,Battery,203.699,0,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1934,LOTUS SOLAR 2,active,Solar+Battery,203.2,1,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1935,ELYSIAN,active,Solar+Battery,206.091,1,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1943,WINGTIP SOLAR 1,active,Solar+Battery,1176.1,1,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1949,DARDEN,active,Solar+Battery,1182.384,1,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1952,AUSTRALIS,active,Solar+Battery,307.0,1,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1953,FLORES STORAGE,active,Battery,151.742,0,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1954,HUASO HYBRID,active,Solar+Battery,101.83,1,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1955,CIERVO MOUNTAIN HYBRID,active,Solar+Battery,127.37,1,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1956,CLARKSON,active,Solar+Battery,203.659,1,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1958,SPIKES PEAK SOLAR,active,Solar+Battery,158.568,1,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1959,CORNUCOPIA HYBRID,active,Solar+Battery,300.951,1,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1962,LOCK STORAGE,active,Battery,508.0,0,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1963,ALMANDE ENERGY STORAGE,active,Battery,256.29,0,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1966,ORLEANS,active,Solar+Battery,25.54,1,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1968,PLUM,active,Solar+Battery,520.0,1,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1970,BUTTERCUP HYBRID SOLAR,active,Solar+Battery,65.47,1,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1973,PEACEFUL HOLLOW BESS,active,Battery,100.0,0,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1975,TARRAGON HYBRID,active,Solar+Battery,35.951,1,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1977,VALETUDO ENERGY STORAGE,active,Battery,79.587,0,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1980,ARTEMIS,active,Solar+Battery,412.336,1,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1983,PHAENON,active,Solar+Battery,101.764,1,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1987,BUTTONBUSH SOLAR 2,active,Solar+Battery,358.2,1,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1994,EIGER ENERGY STORAGE,active,Battery,100.9,0,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,1995,EVEREST ENERGY STORAGE,active,Battery,201.8,0,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2001,SERENA STORAGE,active,Battery,114.264,0,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2004,VALLEY SUNLIGHT REFINERY,active,Solar+Battery,411.302,1,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2015,CHERRY LANE HYBRID,active,Solar+Battery,310.63,1,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2017,ARIELLA SOLAR,active,Solar+Battery,163.268,1,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2018,HIDDEN KNOLLS BESS,active,Battery,30.8,0,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2022,SOCORRO PEAK SOLAR,active,Solar+Battery,376.04,1,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2023,JOVE SOLAR,active,Solar+Battery,2090.2,1,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2025,RANEGRAS PVS,active,Solar+Battery,718.81,1,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2027,HARQUAHALA FLATS 2,active,Solar+Battery,410.76,1,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2029,HARQUAHALA SUNRISE 2,active,Solar+Battery,160.98,1,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2032,TROLLEY,active,Battery,405.663,0,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2033,CARMINE,active,Battery,291.891,0,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2036,REDONDA,active,Solar+Battery,268.714,1,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2039,SANDRIFT STORAGE 1,active,Battery,254.77,0,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2041,SANDRIFT STORAGE 2,active,Battery,254.77,0,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2042,EASLEY,active,Solar+Battery,650.0,1,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2045,INVICTUS,active,Solar+Battery,430.192,1,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2048,TWIN PALMS SOLAR,active,Solar+Battery,288.144,1,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2052,BOUSE SOLAR AND STORAGE PLANT,active,Solar+Battery,1010.88,1,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2055,EUISMOD,active,Solar+Battery,623.48,1,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2059,J90 ENERGY STORAGE,active,Battery,261.0,0,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2060,SAGEBRUSH ENERGY STORAGE,active,Battery,528.0,0,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2061,JUNIPER STORAGE,active,Solar+Battery,153.5,1,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2062,DORIAN STORAGE,active,Battery,213.593,0,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2064,ELION ENERGY STORAGE,active,Battery,302.4,0,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2066,DRIFTER ENERGY STORAGE,active,Battery,504.8,0,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2068,BOBOR STORAGE,active,Battery,152.1,0,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2078,SOLEIL CANTIL,active,Solar+Battery,225.0,1,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2081,MINERAL KING SOLAR,active,Solar+Battery,214.098,1,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2082,ELECTRON,active,Battery,300.0,0,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2085,SOLSKEN,active,Solar+Battery,345.0,1,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2089,GREASEWOOD ENERGY STORAGE,active,Battery,513.2,0,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2092,ROSA STORAGE,active,Battery,511.725,0,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2096,HIDALGO ENERGY STORAGE,active,Battery,408.12,0,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2097,SIENNA SOLAR 2,active,Solar+Battery,56.0,1,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2101,WESTON STORAGE,active,Battery,213.596,0,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2103,CADY SOLAR,active,Solar+Battery,312.96,1,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2104,DOS PALMAS,active,Battery,410.76,0,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2105,CONDUIT ENERGY STORAGE,active,Battery,512.58,0,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2111,FLEETWOOD,active,Battery,405.515,0,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2113,GABRIEL STORAGE,active,Battery,405.751,0,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2114,DIRAC,active,Battery,403.4,0,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2115,SIMON,active,Battery,405.751,0,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2116,MARICI,active,Battery,405.515,0,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2117,CORAL REEF,active,Battery,405.663,0,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2121,GREENWOOD ENERGY STORAGE,active,Battery,252.0,0,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2124,TABLA ENERGY STORAGE,active,Battery,302.4,0,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2125,TYRELL ENERGY STORAGE,active,Battery,302.4,0,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2129,LOS NIETOS,active,Battery,102.26,0,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2131,MERLIN STORAGE,active,Battery,200.0,0,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2136,HAVEN STORAGE,active,Battery,312.96,0,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2139,COMMERCE ENERGY STORAGE 3,active,Battery,256.29,0,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2140,STERLING,active,Solar+Battery,250.0,1,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2141,DELAMAR ENERGY STORAGE 2,active,Battery,256.29,0,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2142,SILVER STAR SOLAR,active,Solar+Battery,516.764,1,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2144,ROCK VALLEY ENERGY CENTER,active,Solar+Battery,515.08,1,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2145,DANDELION HYBRID SOLAR,active,Solar+Battery,110.87,1,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2146,WATER ROCK SOLAR 2,active,Solar+Battery,516.764,1,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2147,KAWICH,active,Solar+Battery,350.0,1,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2148,MOSEY,active,Solar+Battery,537.007,1,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2149,SUNBAKED SOLAR,active,Solar+Battery,515.08,1,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2150,LARREA SOLAR,active,Solar+Battery,307.0,1,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2153,FRIGATEBIRD STORAGE,active,Battery,213.549,0,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2154,REMY,active,Solar+Battery,308.47,1,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2157,GNARLY OSAGE,active,Battery,304.4,0,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2161,ALISA SOLAR ENERGY COMPLEX,active,Solar+Battery,208.494,1,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2162,SOLAR DE MEXICALI,active,Solar+Battery,286.13,1,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2166,UMBRIEL,active,Solar+Battery,1182.38,1,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2167,HAMMERHEAD STORAGE,active,Battery,71.3,0,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2173,DESERT JEWEL STORAGE,active,Battery,206.31,0,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2176,YUHA DESERT BATTERY STORAGE,active,Battery,633.1,0,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2177,BOULDER BRUSH HYBRID,active,Wind+Battery,313.919,1,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2178,BELL BLUFF STORAGE,active,Battery,312.96,0,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2180,CARGO STORAGE,active,Battery,312.96,0,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2185,GATEWAY ENERGY STORAGE 2,active,Battery,256.29,0,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2186,SANDBAR ENERGY STORAGE,active,Battery,256.0,0,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2188,GERANIUM ENERGY STORAGE,active,Battery,51.4,0,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z
+CAISO,2192,PAJARO VALLEY STORAGE,active,Battery,102.04,0,0,2021-04-15,2021,,2026 edition (through 2025),lbnl_interconnection_queue,2026-10-02T09:16:25Z

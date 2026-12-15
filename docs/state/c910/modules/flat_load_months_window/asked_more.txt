@@ -1,0 +1,26 @@
+== k09 (7.7 s): What did a 300 MW load running only from 9 am to 5 pm pay for day-ahead energy in ERCOT in 2025?
+   id: flat_load_dollars_tons
+   answers: What did a 300 MW load running only from 9 a.m. to 5 p.m. each day (Central standard time, UTC-6 all year) pay for day-ahead energy, in 2025, on ERCOT?
+   subtitle: A 300 MW load running only from 9 a.m. to 5 p.m. each day, on Central standard time, UTC-6 all year, in 2025, at day-ahead prices: ERCOT USD 22.6 million, over the 2,920 hours of that window it holds (100.0% of the window's 2,920 hours in the period)
+   why: The load takes 300 MW in the 8 hours of each day from 9 a.m. to 5 p.m. and none in the others: 876,000 MWh over the hours counted. The hours of the day are on Central standard time, UTC-6 all year, with no daylight saving shift, as the ERW's curtailment answers count theirs: while daylight time is in force the same hours read from 10 a.m. to 6 p.m. on a clock set to it. The period's days and months are on that standard clock too, and the share of hours held is of the window's own hours. Per MWh, day-ahead energy: ERCOT USD 25.76. The price is the day-ahead hourly price at each grid's main hubs (ERCOT's hub average; the plain mean of CAISO's SP15 and NP15; of SPP's North and South hubs). Energy only: no transmission, capacity, delivery or ancillary charge. The figures are of the hours counted, not of the whole period; no missing hour is filled. NYISO, ISO-NE and MISO are held under a license the ERW does not have; PJM's prices are not in the warehouse.
+   numbers: {"mw": 300.0, "grids": 1, "hours": 2920, "hours_period": 2920, "ercot_usd": 22563657.0, "ercot_usd_mwh": 25.7576, "mwh": 876000.0, "window_start": 9, "window_end": 17, "window_hours_a_day": 8}
+   python_all_matched: True | numbers reprinted: 7 | stata: not run here (no Stata on this machine)
+   chart x: ['ERCOT'] | callouts: 2
+== r_2022_price (7.0 s): What did a 100 MW load that ran only from 10 a.m. to 4 p.m. pay for day-ahead energy in CAISO in 2022?
+   id: research_refusal
+   refusal: The warehouse holds no table that answers this question as it is asked. Not held: no grid named holds a day-ahead price in at least 95 percent of the window's hours in 2022: CAISO 0 of 2,190 hours.
+== r_2014_months (7.3 s): Which month of 2014 cost a flat 100 MW load the most at day-ahead prices in ERCOT?
+   id: research_refusal
+   refusal: The warehouse holds no table that answers this question as it is asked. Not held: no grid named holds a day-ahead price in at least 95 percent of the hours in 2014: ERCOT 0 of 8,760 hours.
+== r_spp_co2 (3.4 s): How many tons of CO2 would a 100 MW load that ran only from 10 a.m. to 4 p.m. have carried in SPP in 2025?
+   id: research_refusal
+   refusal: The warehouse holds no table that answers this question as it is asked. Not held: no grid named holds an hourly CO2 rate in at least 95 percent of the window's hours in 2025: SPP 1,920 of 2,190 hours.
+-- the engine's log
+   research: flat_load_dollars_tons picked (its words: flat,  load,  mw , paid)
+   research: the Python file printed 7 numbers, all matched; Stata not run here (no Stata on this machine)
+   research: flat_load_dollars_tons picked (its words: flat,  load,  mw , paid)
+   research: flat_load_dollars_tons not answered (no grid named holds a day-ahead price in at least 95 percent of the window's hours in 2022: CAISO 0 of 2,190 hours)
+   research: flat_load_dollars_tons picked (its words: flat,  load,  mw , paid)
+   research: flat_load_dollars_tons not answered (no grid named holds a day-ahead price in at least 95 percent of the hours in 2014: ERCOT 0 of 8,760 hours)
+   research: flat_load_dollars_tons picked (its words: flat,  load,  mw , paid)
+   research: flat_load_dollars_tons not answered (no grid named holds an hourly CO2 rate in at least 95 percent of the window's hours in 2025: SPP 1,920 of 2,190 hours)

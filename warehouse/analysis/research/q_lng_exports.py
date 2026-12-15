@@ -73,6 +73,10 @@ def compute(in_dir=None, question=None):
             raise NoData("no whole year of US LNG exports is held")
         years = [whole_[-1]]
     if not asked and years:
+        if len(years) == 2 and int(years[1]) - int(years[0]) == 1:
+            # chain 910 (session 23019, the second thirty's w02): "in 2025, against 2024" is the later year against the year before,
+            # which is what this answer gives; it was refused as two years
+            years = [years[1]]
         if len(years) > 1:
             raise NoData("the question names more than one year; this answer reads one, against the year before")
         y = int(years[0])

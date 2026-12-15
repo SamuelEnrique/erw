@@ -1,0 +1,811 @@
+{
+ "id": "grid_co2_rate",
+ "card_id": "grid_co2_rate",
+ "kind": "visual",
+ "params": {
+  "question": "On an average day in CAISO in 2025, how many kilograms of CO2 per MWh separated the cleanest hour of the day from the dirtiest?"
+ },
+ "inputs_words": {
+  "question": "On an average day in CAISO in 2025, how many kilograms of CO2 per MWh separated the cleanest hour of the day from the dirtiest?"
+ },
+ "numbers": {
+  "grids": 1,
+  "hours": 8614,
+  "hours_period": 8760,
+  "days_period": 365,
+  "caiso_kg_mwh": 189.9517,
+  "caiso_h00_kg_mwh": 221.5621,
+  "caiso_h01_kg_mwh": 225.0244,
+  "caiso_h02_kg_mwh": 226.8084,
+  "caiso_h03_kg_mwh": 223.8227,
+  "caiso_h04_kg_mwh": 212.9071,
+  "caiso_h05_kg_mwh": 196.3733,
+  "caiso_h06_kg_mwh": 179.1926,
+  "caiso_h07_kg_mwh": 171.3685,
+  "caiso_h08_kg_mwh": 174.02,
+  "caiso_h09_kg_mwh": 179.942,
+  "caiso_h10_kg_mwh": 184.3978,
+  "caiso_h11_kg_mwh": 183.8211,
+  "caiso_h12_kg_mwh": 178.0648,
+  "caiso_h13_kg_mwh": 168.4139,
+  "caiso_h14_kg_mwh": 159.3205,
+  "caiso_h15_kg_mwh": 158.9459,
+  "caiso_h16_kg_mwh": 166.7216,
+  "caiso_h17_kg_mwh": 169.6076,
+  "caiso_h18_kg_mwh": 174.4734,
+  "caiso_h19_kg_mwh": 180.5893,
+  "caiso_h20_kg_mwh": 192.3354,
+  "caiso_h21_kg_mwh": 201.0851,
+  "caiso_h22_kg_mwh": 211.6863,
+  "caiso_h23_kg_mwh": 218.2554,
+  "caiso_hours_of_day_ranked": 24,
+  "caiso_cleanest_hour": 15,
+  "caiso_cleanest_kg_mwh": 158.9459,
+  "caiso_dirtiest_hour": 2,
+  "caiso_dirtiest_kg_mwh": 226.8084,
+  "caiso_cleanest_dirtiest_kg_apart": 67.8625,
+  "caiso_dirtiest_over_cleanest": 1.427
+ },
+ "tables": [
+  "carbon_intensity_hourly",
+  "epa_avert_marginal_co2_hourly"
+ ],
+ "computed_at": "2026-12-14T23:34:29Z",
+ "method": "https://github.com/SamuelEnrique/erw/blob/main/docs/methods/research_typed_questions.md",
+ "question": "On an average day in CAISO in 2025, how many kilograms of CO2 per MWh separated the cleanest hour of the day from the dirtiest?",
+ "source_line": "Source: EIA, ERW table carbon_intensity_hourly, read 2026-12-04.",
+ "footnote": "Rows behind it: carbon_intensity_hourly (EIA; license public; read 2026-12-04). 24 rows in the CSV. Chain 910 (session 23031, the fourth thirty's fb05 and fd01). The first thing a buyer or an investor asks before any dollar figure: how many kilograms of CO2 a MWh carries on ERCOT against CAISO (or SPP). The rate is the one the flat-load answer reads and the decision record uses: carbon_intensity_hourly, intensity_demand (EIA-930's CO2 of the electricity consumed over demand, kg per MWh, by balancing authority: ERCO, CISO, SWPP). The figure is the plain mean of the hours: each hour counted once, which is what a load that takes the same MW in every hour carries per MWh; a mean weighted by the grid's own demand would differ and is not given. The period is a calendar year named, or the twelve whole months to the latest whole month the series hold, on the UTC clock. As in the flat-load answer, a grid is in the answer only when it holds a rate in at least 95 percent of the period's hours (the series is held for 98.9 percent of 2025 in ERCOT and 98.4 in CAISO, so a 99 percent rule would refuse every grid's 2025), the grids kept are compared over the same hours, those every kept grid holds, the count is on the card, and no missing hour is filled.",
+ "csv_header": [
+  "Energy Research Warehouse (ERW): Research, CO2 PER MWH ON EACH GRID",
+  "The question as typed: On an average day in CAISO in 2025, how many kilograms of CO2 per MWh separated the cleanest hour of the day from the dirtiest?",
+  "Computed 2026-12-14T23:34:29Z by warehouse/analysis/research/q_grid_co2_rate.py; method /data/methods/research_typed_questions on the ERW site",
+  "Table carbon_intensity_hourly: publisher EIA; license public; read 2026-12-04",
+  "Each row names its table and the day its figures were read (the retrieved_at of the rows behind it)."
+ ],
+ "csv_sha256": "b1a6bdb9faae8bba62202cc70ef5e2c7cf547988bc5556be1c87f3aad9b6265e",
+ "title": "CO2 PER MWH ON EACH GRID, BY HOUR OF THE DAY",
+ "subtitle": "On an average day in 2025 on CAISO, the cleanest hour of the day began at 15:00 with 158.9 kg of CO2 per MWh and the dirtiest at 02:00 with 226.8 kg, 67.9 kg apart (Pacific standard time), over the 8,614 hours it holds (98.3% of the period's 8,760)",
+ "why": "Each of the 24 hours of the day is the plain mean of the hourly rates held in that clock hour over the period: each hour held counted once, not weighted by the grid's demand, as this answer's figure for the whole period is. The cleanest hour is the one with the lowest mean and the dirtiest the one with the highest; a tie goes to the earlier hour; the difference is between those two means. The clock is local standard time all year, with no daylight saving shift: Pacific standard time (UTC-8) for CAISO, the same convention the curtailment-hours answer uses for CAISO's hours of the day. An hour is named by its start (12:00 is the hour from 12:00 to 13:00), and in the months of daylight saving time the wall clock reads one hour later than the hour named. The period is cut on the UTC clock, as this answer's figure for a year is: its first hour is 16:00 of the day before on Pacific standard time. An hour of the day is ranked only when it is held on at least 95 percent of the period's 365 days. CAISO: 24 of the 24 hours of the day are ranked; the mean of every hour counted was 190.0 kg of CO2 per MWh, and the dirtiest hour carried 1.43 times the cleanest. The rate is EIA-930's CO2 of the electricity consumed over demand, by balancing authority (carbon_intensity_hourly, intensity_demand: ERCO, CISO, SWPP). It is what the grid's average MWh carried in the hour, not what one more MWh of load would add: no marginal rate is given by hour of the day. Every season and every day of the week is in each hour's mean: the hours of one season, of weekdays or of one part of the day are not given apart. The figures are of the hours counted, not of the whole period; no missing hour is filled. The file holds one row for each grid and hour of the day.",
+ "chart": {
+  "kind": "lines",
+  "x": [
+   "00:00",
+   "01:00",
+   "02:00",
+   "03:00",
+   "04:00",
+   "05:00",
+   "06:00",
+   "07:00",
+   "08:00",
+   "09:00",
+   "10:00",
+   "11:00",
+   "12:00",
+   "13:00",
+   "14:00",
+   "15:00",
+   "16:00",
+   "17:00",
+   "18:00",
+   "19:00",
+   "20:00",
+   "21:00",
+   "22:00",
+   "23:00"
+  ],
+  "x_label": "Hour of the day beginning, Pacific standard time (UTC-8), in 2025",
+  "series": [
+   {
+    "name": "CAISO, Pacific standard time",
+    "type": "line",
+    "unit": "kg/MWh",
+    "values": [
+     221.6,
+     225.0,
+     226.8,
+     223.8,
+     212.9,
+     196.4,
+     179.2,
+     171.4,
+     174.0,
+     179.9,
+     184.4,
+     183.8,
+     178.1,
+     168.4,
+     159.3,
+     158.9,
+     166.7,
+     169.6,
+     174.5,
+     180.6,
+     192.3,
+     201.1,
+     211.7,
+     218.3
+    ]
+   }
+  ],
+  "y_left_label": "kg CO2 per MWh",
+  "decimals": 1
+ },
+ "callouts": [
+  {
+   "label": "CAISO: CO2 per MWh by hour of the day",
+   "before": {
+    "period": "cleanest, from 15:00",
+    "text": "158.9 kg"
+   },
+   "after": {
+    "period": "dirtiest, from 02:00",
+    "text": "226.8 kg"
+   },
+   "unit": ""
+  },
+  {
+   "label": "Hours counted",
+   "before": {
+    "period": "of the period",
+    "text": "8,760"
+   },
+   "after": {
+    "period": "counted",
+    "text": "8,614"
+   },
+   "unit": ""
+  }
+ ],
+ "answers": "On an average day in 2025, at the grid's average hourly rate: how many kilograms of CO2 a MWh carried in each of the 24 hours of the day on CAISO, which hour of the day was the cleanest and which the dirtiest, and the difference between the two. The hours of the day are local standard time all year (Pacific standard time, UTC-8, for CAISO); the period is cut on the UTC clock.",
+ "table_lines": [
+  {
+   "table": "carbon_intensity_hourly",
+   "publisher": "EIA",
+   "license": "public",
+   "read": "2026-12-04"
+  }
+ ],
+ "rows": [
+  {
+   "grid": "CAISO",
+   "measure": "hour of the day",
+   "hour_of_day": 0,
+   "clock": "00:00",
+   "zone": "Pacific standard time (UTC-8)",
+   "hours": 359,
+   "days_in_period": 365,
+   "sum": 79540.7932,
+   "mean": 221.5621,
+   "ranked": 1,
+   "hours_in_period": 8760,
+   "unit": "kg CO2 per MWh: the sum over the hours held in this hour of the day, and their plain mean",
+   "table": "carbon_intensity_hourly",
+   "tables": "carbon_intensity_hourly eia930:CISO intensity_demand",
+   "read": "2026-12-04T14:53:22Z"
+  },
+  {
+   "grid": "CAISO",
+   "measure": "hour of the day",
+   "hour_of_day": 1,
+   "clock": "01:00",
+   "zone": "Pacific standard time (UTC-8)",
+   "hours": 359,
+   "days_in_period": 365,
+   "sum": 80783.7702,
+   "mean": 225.0244,
+   "ranked": 1,
+   "hours_in_period": 8760,
+   "unit": "kg CO2 per MWh: the sum over the hours held in this hour of the day, and their plain mean",
+   "table": "carbon_intensity_hourly",
+   "tables": "carbon_intensity_hourly eia930:CISO intensity_demand",
+   "read": "2026-12-04T14:53:22Z"
+  },
+  {
+   "grid": "CAISO",
+   "measure": "hour of the day",
+   "hour_of_day": 2,
+   "clock": "02:00",
+   "zone": "Pacific standard time (UTC-8)",
+   "hours": 359,
+   "days_in_period": 365,
+   "sum": 81424.2212,
+   "mean": 226.8084,
+   "ranked": 1,
+   "hours_in_period": 8760,
+   "unit": "kg CO2 per MWh: the sum over the hours held in this hour of the day, and their plain mean",
+   "table": "carbon_intensity_hourly",
+   "tables": "carbon_intensity_hourly eia930:CISO intensity_demand",
+   "read": "2026-12-04T14:53:22Z"
+  },
+  {
+   "grid": "CAISO",
+   "measure": "hour of the day",
+   "hour_of_day": 3,
+   "clock": "03:00",
+   "zone": "Pacific standard time (UTC-8)",
+   "hours": 359,
+   "days_in_period": 365,
+   "sum": 80352.3408,
+   "mean": 223.8227,
+   "ranked": 1,
+   "hours_in_period": 8760,
+   "unit": "kg CO2 per MWh: the sum over the hours held in this hour of the day, and their plain mean",
+   "table": "carbon_intensity_hourly",
+   "tables": "carbon_intensity_hourly eia930:CISO intensity_demand",
+   "read": "2026-12-04T14:53:22Z"
+  },
+  {
+   "grid": "CAISO",
+   "measure": "hour of the day",
+   "hour_of_day": 4,
+   "clock": "04:00",
+   "zone": "Pacific standard time (UTC-8)",
+   "hours": 359,
+   "days_in_period": 365,
+   "sum": 76433.6658,
+   "mean": 212.9071,
+   "ranked": 1,
+   "hours_in_period": 8760,
+   "unit": "kg CO2 per MWh: the sum over the hours held in this hour of the day, and their plain mean",
+   "table": "carbon_intensity_hourly",
+   "tables": "carbon_intensity_hourly eia930:CISO intensity_demand",
+   "read": "2026-12-04T14:53:22Z"
+  },
+  {
+   "grid": "CAISO",
+   "measure": "hour of the day",
+   "hour_of_day": 5,
+   "clock": "05:00",
+   "zone": "Pacific standard time (UTC-8)",
+   "hours": 359,
+   "days_in_period": 365,
+   "sum": 70497.9994,
+   "mean": 196.3733,
+   "ranked": 1,
+   "hours_in_period": 8760,
+   "unit": "kg CO2 per MWh: the sum over the hours held in this hour of the day, and their plain mean",
+   "table": "carbon_intensity_hourly",
+   "tables": "carbon_intensity_hourly eia930:CISO intensity_demand",
+   "read": "2026-12-04T14:53:22Z"
+  },
+  {
+   "grid": "CAISO",
+   "measure": "hour of the day",
+   "hour_of_day": 6,
+   "clock": "06:00",
+   "zone": "Pacific standard time (UTC-8)",
+   "hours": 359,
+   "days_in_period": 365,
+   "sum": 64330.126,
+   "mean": 179.1926,
+   "ranked": 1,
+   "hours_in_period": 8760,
+   "unit": "kg CO2 per MWh: the sum over the hours held in this hour of the day, and their plain mean",
+   "table": "carbon_intensity_hourly",
+   "tables": "carbon_intensity_hourly eia930:CISO intensity_demand",
+   "read": "2026-12-04T14:53:22Z"
+  },
+  {
+   "grid": "CAISO",
+   "measure": "hour of the day",
+   "hour_of_day": 7,
+   "clock": "07:00",
+   "zone": "Pacific standard time (UTC-8)",
+   "hours": 359,
+   "days_in_period": 365,
+   "sum": 61521.2791,
+   "mean": 171.3685,
+   "ranked": 1,
+   "hours_in_period": 8760,
+   "unit": "kg CO2 per MWh: the sum over the hours held in this hour of the day, and their plain mean",
+   "table": "carbon_intensity_hourly",
+   "tables": "carbon_intensity_hourly eia930:CISO intensity_demand",
+   "read": "2026-12-04T14:53:22Z"
+  },
+  {
+   "grid": "CAISO",
+   "measure": "hour of the day",
+   "hour_of_day": 8,
+   "clock": "08:00",
+   "zone": "Pacific standard time (UTC-8)",
+   "hours": 359,
+   "days_in_period": 365,
+   "sum": 62473.1694,
+   "mean": 174.02,
+   "ranked": 1,
+   "hours_in_period": 8760,
+   "unit": "kg CO2 per MWh: the sum over the hours held in this hour of the day, and their plain mean",
+   "table": "carbon_intensity_hourly",
+   "tables": "carbon_intensity_hourly eia930:CISO intensity_demand",
+   "read": "2026-12-04T14:53:22Z"
+  },
+  {
+   "grid": "CAISO",
+   "measure": "hour of the day",
+   "hour_of_day": 9,
+   "clock": "09:00",
+   "zone": "Pacific standard time (UTC-8)",
+   "hours": 359,
+   "days_in_period": 365,
+   "sum": 64599.161,
+   "mean": 179.942,
+   "ranked": 1,
+   "hours_in_period": 8760,
+   "unit": "kg CO2 per MWh: the sum over the hours held in this hour of the day, and their plain mean",
+   "table": "carbon_intensity_hourly",
+   "tables": "carbon_intensity_hourly eia930:CISO intensity_demand",
+   "read": "2026-12-04T14:53:22Z"
+  },
+  {
+   "grid": "CAISO",
+   "measure": "hour of the day",
+   "hour_of_day": 10,
+   "clock": "10:00",
+   "zone": "Pacific standard time (UTC-8)",
+   "hours": 359,
+   "days_in_period": 365,
+   "sum": 66198.8065,
+   "mean": 184.3978,
+   "ranked": 1,
+   "hours_in_period": 8760,
+   "unit": "kg CO2 per MWh: the sum over the hours held in this hour of the day, and their plain mean",
+   "table": "carbon_intensity_hourly",
+   "tables": "carbon_intensity_hourly eia930:CISO intensity_demand",
+   "read": "2026-12-04T14:53:22Z"
+  },
+  {
+   "grid": "CAISO",
+   "measure": "hour of the day",
+   "hour_of_day": 11,
+   "clock": "11:00",
+   "zone": "Pacific standard time (UTC-8)",
+   "hours": 358,
+   "days_in_period": 365,
+   "sum": 65807.9428,
+   "mean": 183.8211,
+   "ranked": 1,
+   "hours_in_period": 8760,
+   "unit": "kg CO2 per MWh: the sum over the hours held in this hour of the day, and their plain mean",
+   "table": "carbon_intensity_hourly",
+   "tables": "carbon_intensity_hourly eia930:CISO intensity_demand",
+   "read": "2026-12-04T14:53:22Z"
+  },
+  {
+   "grid": "CAISO",
+   "measure": "hour of the day",
+   "hour_of_day": 12,
+   "clock": "12:00",
+   "zone": "Pacific standard time (UTC-8)",
+   "hours": 359,
+   "days_in_period": 365,
+   "sum": 63925.2469,
+   "mean": 178.0648,
+   "ranked": 1,
+   "hours_in_period": 8760,
+   "unit": "kg CO2 per MWh: the sum over the hours held in this hour of the day, and their plain mean",
+   "table": "carbon_intensity_hourly",
+   "tables": "carbon_intensity_hourly eia930:CISO intensity_demand",
+   "read": "2026-12-04T14:53:22Z"
+  },
+  {
+   "grid": "CAISO",
+   "measure": "hour of the day",
+   "hour_of_day": 13,
+   "clock": "13:00",
+   "zone": "Pacific standard time (UTC-8)",
+   "hours": 359,
+   "days_in_period": 365,
+   "sum": 60460.5782,
+   "mean": 168.4139,
+   "ranked": 1,
+   "hours_in_period": 8760,
+   "unit": "kg CO2 per MWh: the sum over the hours held in this hour of the day, and their plain mean",
+   "table": "carbon_intensity_hourly",
+   "tables": "carbon_intensity_hourly eia930:CISO intensity_demand",
+   "read": "2026-12-04T14:53:22Z"
+  },
+  {
+   "grid": "CAISO",
+   "measure": "hour of the day",
+   "hour_of_day": 14,
+   "clock": "14:00",
+   "zone": "Pacific standard time (UTC-8)",
+   "hours": 358,
+   "days_in_period": 365,
+   "sum": 57036.7299,
+   "mean": 159.3205,
+   "ranked": 1,
+   "hours_in_period": 8760,
+   "unit": "kg CO2 per MWh: the sum over the hours held in this hour of the day, and their plain mean",
+   "table": "carbon_intensity_hourly",
+   "tables": "carbon_intensity_hourly eia930:CISO intensity_demand",
+   "read": "2026-12-04T14:53:22Z"
+  },
+  {
+   "grid": "CAISO",
+   "measure": "hour of the day",
+   "hour_of_day": 15,
+   "clock": "15:00",
+   "zone": "Pacific standard time (UTC-8)",
+   "hours": 359,
+   "days_in_period": 365,
+   "sum": 57061.5676,
+   "mean": 158.9459,
+   "ranked": 1,
+   "hours_in_period": 8760,
+   "unit": "kg CO2 per MWh: the sum over the hours held in this hour of the day, and their plain mean",
+   "table": "carbon_intensity_hourly",
+   "tables": "carbon_intensity_hourly eia930:CISO intensity_demand",
+   "read": "2026-12-04T14:53:22Z"
+  },
+  {
+   "grid": "CAISO",
+   "measure": "hour of the day",
+   "hour_of_day": 16,
+   "clock": "16:00",
+   "zone": "Pacific standard time (UTC-8)",
+   "hours": 359,
+   "days_in_period": 365,
+   "sum": 59853.05,
+   "mean": 166.7216,
+   "ranked": 1,
+   "hours_in_period": 8760,
+   "unit": "kg CO2 per MWh: the sum over the hours held in this hour of the day, and their plain mean",
+   "table": "carbon_intensity_hourly",
+   "tables": "carbon_intensity_hourly eia930:CISO intensity_demand",
+   "read": "2026-12-04T14:53:22Z"
+  },
+  {
+   "grid": "CAISO",
+   "measure": "hour of the day",
+   "hour_of_day": 17,
+   "clock": "17:00",
+   "zone": "Pacific standard time (UTC-8)",
+   "hours": 359,
+   "days_in_period": 365,
+   "sum": 60889.1324,
+   "mean": 169.6076,
+   "ranked": 1,
+   "hours_in_period": 8760,
+   "unit": "kg CO2 per MWh: the sum over the hours held in this hour of the day, and their plain mean",
+   "table": "carbon_intensity_hourly",
+   "tables": "carbon_intensity_hourly eia930:CISO intensity_demand",
+   "read": "2026-12-04T14:53:22Z"
+  },
+  {
+   "grid": "CAISO",
+   "measure": "hour of the day",
+   "hour_of_day": 18,
+   "clock": "18:00",
+   "zone": "Pacific standard time (UTC-8)",
+   "hours": 359,
+   "days_in_period": 365,
+   "sum": 62635.9545,
+   "mean": 174.4734,
+   "ranked": 1,
+   "hours_in_period": 8760,
+   "unit": "kg CO2 per MWh: the sum over the hours held in this hour of the day, and their plain mean",
+   "table": "carbon_intensity_hourly",
+   "tables": "carbon_intensity_hourly eia930:CISO intensity_demand",
+   "read": "2026-12-04T14:53:22Z"
+  },
+  {
+   "grid": "CAISO",
+   "measure": "hour of the day",
+   "hour_of_day": 19,
+   "clock": "19:00",
+   "zone": "Pacific standard time (UTC-8)",
+   "hours": 359,
+   "days_in_period": 365,
+   "sum": 64831.5467,
+   "mean": 180.5893,
+   "ranked": 1,
+   "hours_in_period": 8760,
+   "unit": "kg CO2 per MWh: the sum over the hours held in this hour of the day, and their plain mean",
+   "table": "carbon_intensity_hourly",
+   "tables": "carbon_intensity_hourly eia930:CISO intensity_demand",
+   "read": "2026-12-04T14:53:22Z"
+  },
+  {
+   "grid": "CAISO",
+   "measure": "hour of the day",
+   "hour_of_day": 20,
+   "clock": "20:00",
+   "zone": "Pacific standard time (UTC-8)",
+   "hours": 359,
+   "days_in_period": 365,
+   "sum": 69048.4203,
+   "mean": 192.3354,
+   "ranked": 1,
+   "hours_in_period": 8760,
+   "unit": "kg CO2 per MWh: the sum over the hours held in this hour of the day, and their plain mean",
+   "table": "carbon_intensity_hourly",
+   "tables": "carbon_intensity_hourly eia930:CISO intensity_demand",
+   "read": "2026-12-04T14:53:22Z"
+  },
+  {
+   "grid": "CAISO",
+   "measure": "hour of the day",
+   "hour_of_day": 21,
+   "clock": "21:00",
+   "zone": "Pacific standard time (UTC-8)",
+   "hours": 359,
+   "days_in_period": 365,
+   "sum": 72189.5459,
+   "mean": 201.0851,
+   "ranked": 1,
+   "hours_in_period": 8760,
+   "unit": "kg CO2 per MWh: the sum over the hours held in this hour of the day, and their plain mean",
+   "table": "carbon_intensity_hourly",
+   "tables": "carbon_intensity_hourly eia930:CISO intensity_demand",
+   "read": "2026-12-04T14:53:22Z"
+  },
+  {
+   "grid": "CAISO",
+   "measure": "hour of the day",
+   "hour_of_day": 22,
+   "clock": "22:00",
+   "zone": "Pacific standard time (UTC-8)",
+   "hours": 359,
+   "days_in_period": 365,
+   "sum": 75995.382,
+   "mean": 211.6863,
+   "ranked": 1,
+   "hours_in_period": 8760,
+   "unit": "kg CO2 per MWh: the sum over the hours held in this hour of the day, and their plain mean",
+   "table": "carbon_intensity_hourly",
+   "tables": "carbon_intensity_hourly eia930:CISO intensity_demand",
+   "read": "2026-12-04T14:53:22Z"
+  },
+  {
+   "grid": "CAISO",
+   "measure": "hour of the day",
+   "hour_of_day": 23,
+   "clock": "23:00",
+   "zone": "Pacific standard time (UTC-8)",
+   "hours": 359,
+   "days_in_period": 365,
+   "sum": 78353.7025,
+   "mean": 218.2554,
+   "ranked": 1,
+   "hours_in_period": 8760,
+   "unit": "kg CO2 per MWh: the sum over the hours held in this hour of the day, and their plain mean",
+   "table": "carbon_intensity_hourly",
+   "tables": "carbon_intensity_hourly eia930:CISO intensity_demand",
+   "read": "2026-12-04T14:53:22Z"
+  }
+ ],
+ "rows_count": 24,
+ "csv_name": "erw_2026_research_grid_co2_rate.csv",
+ "csv_text": "# Energy Research Warehouse (ERW): Research, CO2 PER MWH ON EACH GRID\n# The question as typed: On an average day in CAISO in 2025, how many kilograms of CO2 per MWh separated the cleanest hour of the day from the dirtiest?\n# Computed 2026-12-14T23:34:29Z by warehouse/analysis/research/q_grid_co2_rate.py; method /data/methods/research_typed_questions on the ERW site\n# Table carbon_intensity_hourly: publisher EIA; license public; read 2026-12-04\n# Each row names its table and the day its figures were read (the retrieved_at of the rows behind it).\ngrid,measure,hour_of_day,clock,zone,hours,days_in_period,sum,mean,ranked,hours_in_period,unit,table,tables,read\nCAISO,hour of the day,0,00:00,Pacific standard time (UTC-8),359,365,79540.7932,221.5621,1,8760,\"kg CO2 per MWh: the sum over the hours held in this hour of the day, and their plain mean\",carbon_intensity_hourly,carbon_intensity_hourly eia930:CISO intensity_demand,2026-12-04T14:53:22Z\nCAISO,hour of the day,1,01:00,Pacific standard time (UTC-8),359,365,80783.7702,225.0244,1,8760,\"kg CO2 per MWh: the sum over the hours held in this hour of the day, and their plain mean\",carbon_intensity_hourly,carbon_intensity_hourly eia930:CISO intensity_demand,2026-12-04T14:53:22Z\nCAISO,hour of the day,2,02:00,Pacific standard time (UTC-8),359,365,81424.2212,226.8084,1,8760,\"kg CO2 per MWh: the sum over the hours held in this hour of the day, and their plain mean\",carbon_intensity_hourly,carbon_intensity_hourly eia930:CISO intensity_demand,2026-12-04T14:53:22Z\nCAISO,hour of the day,3,03:00,Pacific standard time (UTC-8),359,365,80352.3408,223.8227,1,8760,\"kg CO2 per MWh: the sum over the hours held in this hour of the day, and their plain mean\",carbon_intensity_hourly,carbon_intensity_hourly eia930:CISO intensity_demand,2026-12-04T14:53:22Z\nCAISO,hour of the day,4,04:00,Pacific standard time (UTC-8),359,365,76433.6658,212.9071,1,8760,\"kg CO2 per MWh: the sum over the hours held in this hour of the day, and their plain mean\",carbon_intensity_hourly,carbon_intensity_hourly eia930:CISO intensity_demand,2026-12-04T14:53:22Z\nCAISO,hour of the day,5,05:00,Pacific standard time (UTC-8),359,365,70497.9994,196.3733,1,8760,\"kg CO2 per MWh: the sum over the hours held in this hour of the day, and their plain mean\",carbon_intensity_hourly,carbon_intensity_hourly eia930:CISO intensity_demand,2026-12-04T14:53:22Z\nCAISO,hour of the day,6,06:00,Pacific standard time (UTC-8),359,365,64330.126,179.1926,1,8760,\"kg CO2 per MWh: the sum over the hours held in this hour of the day, and their plain mean\",carbon_intensity_hourly,carbon_intensity_hourly eia930:CISO intensity_demand,2026-12-04T14:53:22Z\nCAISO,hour of the day,7,07:00,Pacific standard time (UTC-8),359,365,61521.2791,171.3685,1,8760,\"kg CO2 per MWh: the sum over the hours held in this hour of the day, and their plain mean\",carbon_intensity_hourly,carbon_intensity_hourly eia930:CISO intensity_demand,2026-12-04T14:53:22Z\nCAISO,hour of the day,8,08:00,Pacific standard time (UTC-8),359,365,62473.1694,174.02,1,8760,\"kg CO2 per MWh: the sum over the hours held in this hour of the day, and their plain mean\",carbon_intensity_hourly,carbon_intensity_hourly eia930:CISO intensity_demand,2026-12-04T14:53:22Z\nCAISO,hour of the day,9,09:00,Pacific standard time (UTC-8),359,365,64599.161,179.942,1,8760,\"kg CO2 per MWh: the sum over the hours held in this hour of the day, and their plain mean\",carbon_intensity_hourly,carbon_intensity_hourly eia930:CISO intensity_demand,2026-12-04T14:53:22Z\nCAISO,hour of the day,10,10:00,Pacific standard time (UTC-8),359,365,66198.8065,184.3978,1,8760,\"kg CO2 per MWh: the sum over the hours held in this hour of the day, and their plain mean\",carbon_intensity_hourly,carbon_intensity_hourly eia930:CISO intensity_demand,2026-12-04T14:53:22Z\nCAISO,hour of the day,11,11:00,Pacific standard time (UTC-8),358,365,65807.9428,183.8211,1,8760,\"kg CO2 per MWh: the sum over the hours held in this hour of the day, and their plain mean\",carbon_intensity_hourly,carbon_intensity_hourly eia930:CISO intensity_demand,2026-12-04T14:53:22Z\nCAISO,hour of the day,12,12:00,Pacific standard time (UTC-8),359,365,63925.2469,178.0648,1,8760,\"kg CO2 per MWh: the sum over the hours held in this hour of the day, and their plain mean\",carbon_intensity_hourly,carbon_intensity_hourly eia930:CISO intensity_demand,2026-12-04T14:53:22Z\nCAISO,hour of the day,13,13:00,Pacific standard time (UTC-8),359,365,60460.5782,168.4139,1,8760,\"kg CO2 per MWh: the sum over the hours held in this hour of the day, and their plain mean\",carbon_intensity_hourly,carbon_intensity_hourly eia930:CISO intensity_demand,2026-12-04T14:53:22Z\nCAISO,hour of the day,14,14:00,Pacific standard time (UTC-8),358,365,57036.7299,159.3205,1,8760,\"kg CO2 per MWh: the sum over the hours held in this hour of the day, and their plain mean\",carbon_intensity_hourly,carbon_intensity_hourly eia930:CISO intensity_demand,2026-12-04T14:53:22Z\nCAISO,hour of the day,15,15:00,Pacific standard time (UTC-8),359,365,57061.5676,158.9459,1,8760,\"kg CO2 per MWh: the sum over the hours held in this hour of the day, and their plain mean\",carbon_intensity_hourly,carbon_intensity_hourly eia930:CISO intensity_demand,2026-12-04T14:53:22Z\nCAISO,hour of the day,16,16:00,Pacific standard time (UTC-8),359,365,59853.05,166.7216,1,8760,\"kg CO2 per MWh: the sum over the hours held in this hour of the day, and their plain mean\",carbon_intensity_hourly,carbon_intensity_hourly eia930:CISO intensity_demand,2026-12-04T14:53:22Z\nCAISO,hour of the day,17,17:00,Pacific standard time (UTC-8),359,365,60889.1324,169.6076,1,8760,\"kg CO2 per MWh: the sum over the hours held in this hour of the day, and their plain mean\",carbon_intensity_hourly,carbon_intensity_hourly eia930:CISO intensity_demand,2026-12-04T14:53:22Z\nCAISO,hour of the day,18,18:00,Pacific standard time (UTC-8),359,365,62635.9545,174.4734,1,8760,\"kg CO2 per MWh: the sum over the hours held in this hour of the day, and their plain mean\",carbon_intensity_hourly,carbon_intensity_hourly eia930:CISO intensity_demand,2026-12-04T14:53:22Z\nCAISO,hour of the day,19,19:00,Pacific standard time (UTC-8),359,365,64831.5467,180.5893,1,8760,\"kg CO2 per MWh: the sum over the hours held in this hour of the day, and their plain mean\",carbon_intensity_hourly,carbon_intensity_hourly eia930:CISO intensity_demand,2026-12-04T14:53:22Z\nCAISO,hour of the day,20,20:00,Pacific standard time (UTC-8),359,365,69048.4203,192.3354,1,8760,\"kg CO2 per MWh: the sum over the hours held in this hour of the day, and their plain mean\",carbon_intensity_hourly,carbon_intensity_hourly eia930:CISO intensity_demand,2026-12-04T14:53:22Z\nCAISO,hour of the day,21,21:00,Pacific standard time (UTC-8),359,365,72189.5459,201.0851,1,8760,\"kg CO2 per MWh: the sum over the hours held in this hour of the day, and their plain mean\",carbon_intensity_hourly,carbon_intensity_hourly eia930:CISO intensity_demand,2026-12-04T14:53:22Z\nCAISO,hour of the day,22,22:00,Pacific standard time (UTC-8),359,365,75995.382,211.6863,1,8760,\"kg CO2 per MWh: the sum over the hours held in this hour of the day, and their plain mean\",carbon_intensity_hourly,carbon_intensity_hourly eia930:CISO intensity_demand,2026-12-04T14:53:22Z\nCAISO,hour of the day,23,23:00,Pacific standard time (UTC-8),359,365,78353.7025,218.2554,1,8760,\"kg CO2 per MWh: the sum over the hours held in this hour of the day, and their plain mean\",carbon_intensity_hourly,carbon_intensity_hourly eia930:CISO intensity_demand,2026-12-04T14:53:22Z\n",
+ "downloads": {
+  "csv": "erw_2026_research_grid_co2_rate.csv",
+  "python": "grid_co2_rate.py",
+  "stata": "grid_co2_rate.do"
+ },
+ "python_file": "\"\"\"Reproduces the card's numbers from its CSV (ERW Research, grid_co2_rate). Python 3, pandas.\"\"\"\nimport sys\nimport pandas as pd\n\npath = sys.argv[1] if len(sys.argv) > 1 else \"erw_2026_research_grid_co2_rate.csv\"\nskip = sum(1 for line in open(path, encoding=\"utf-8\") if line.startswith(\"#\"))\nd = pd.read_csv(path, skiprows=skip)\nhod = d[d[\"measure\"] == \"hour of the day\"]      # a question asked by hour of the day: one row for each grid and hour of its local standard time\nfor g, x in hod.groupby(\"grid\"):\n    k = g.lower()\n    hours, sums = [int(v) for v in x[\"hours\"]], [float(v) for v in x[\"sum\"]]\n    print(\"%s_kg_mwh=%.4f\" % (k, sum(sums) / sum(hours)))      # the plain mean of every hour counted\n    means = {}\n    for hr, c, s, ranked in zip(x[\"hour_of_day\"], hours, sums, x[\"ranked\"]):\n        if c:\n            m = round(s / c, 4)      # the hour of the day's mean, as printed to four decimals\n            print(\"%s_h%02d_kg_mwh=%.4f\" % (k, int(hr), m))\n            if int(ranked):      # held on at least 95 percent of the period's days\n                means[int(hr)] = m\n    lo, hi = min(means, key=lambda v: (means[v], v)), max(means, key=lambda v: (means[v], -v))      # a tie goes to the earlier hour\n    print(\"%s_hours_of_day_ranked=%d\" % (k, len(means)))\n    print(\"%s_cleanest_hour=%d\" % (k, lo))\n    print(\"%s_cleanest_kg_mwh=%.4f\" % (k, means[lo]))\n    print(\"%s_dirtiest_hour=%d\" % (k, hi))\n    print(\"%s_dirtiest_kg_mwh=%.4f\" % (k, means[hi]))\n    print(\"%s_cleanest_dirtiest_kg_apart=%.4f\" % (k, means[hi] - means[lo]))\n    if means[lo] > 0:\n        print(\"%s_dirtiest_over_cleanest=%.4f\" % (k, means[hi] / means[lo]))\nif len(hod):\n    print(\"grids=%d\" % hod[\"grid\"].nunique())\n    print(\"hours=%d\" % sum(int(v) for v in x[\"hours\"]))      # the same hours for every grid compared\n    print(\"hours_period=%d\" % int(hod[\"hours_in_period\"].iloc[0]))\n    print(\"days_period=%d\" % int(hod[\"days_in_period\"].iloc[0]))\n    sys.exit(0)\nd = d[d[\"measure\"].isin([\"average\", \"marginal\"])]\navg, mar = {}, {}\nfor g, x in d.groupby(\"grid\"):\n    a, m = x[x[\"measure\"] == \"average\"], x[x[\"measure\"] == \"marginal\"]\n    h = int((a if len(a) else m)[\"hours\"].sum())\n    k = g.lower()\n    if len(a):\n        avg[g] = a[\"sum\"].astype(float).sum() / h\n        print(\"%s_kg_mwh=%.4f\" % (k, avg[g]))\n    if len(m):\n        mar[g] = m[\"sum\"].astype(float).sum() / h\n        print(\"%s_kg_mwh_marginal=%.4f\" % (k, mar[g]))\n    if len(a) and len(m):\n        print(\"%s_marginal_over_average=%.4f\" % (k, m[\"sum\"].astype(float).sum() / a[\"sum\"].astype(float).sum()))\nprint(\"hours=%d\" % h)\nif len(avg) > 1:\n    print(\"kg_apart=%.4f\" % (round(max(avg.values()), 4) - round(min(avg.values()), 4)))\n    print(\"highest_over_lowest=%.4f\" % (round(max(avg.values()), 4) / round(min(avg.values()), 4)))\nif len(mar) > 1:\n    print(\"kg_apart_marginal=%.4f\" % (round(max(mar.values()), 4) - round(min(mar.values()), 4)))\n",
+ "do_file": "* ERW Research, grid_co2_rate: reproduces the card's numbers from its CSV\n\n* a rate the question did not ask for has no rows: its column then prints as missing\n\nclear all\n\nimport delimited \"erw_2026_research_grid_co2_rate.csv\", varnames(6) rowrange(7) stringcols(_all) clear\n\n* session 23041: a question asked by hour of the day. The file then holds one row for each grid and hour of the day, in a column\n\n* hour_of_day; the block below prints those numbers and ends the do-file. A tie between two hours goes to the earlier one on the card\n\ncapture confirm variable hour_of_day\n\nif _rc == 0 {\n    keep if measure == \"hour of the day\"\n    destring hour_of_day hours sum ranked hours_in_period days_in_period, replace force\n    gen double kg_mwh_hour = round(sum / hours, 0.0001) if hours > 0\n    bysort grid: egen double h = total(hours)\n    bysort grid: egen double s = total(sum)\n    gen double kg_mwh = s / h\n    bysort grid: egen double cleanest_kg_mwh = min(kg_mwh_hour) if ranked == 1\n    bysort grid: egen double dirtiest_kg_mwh = max(kg_mwh_hour) if ranked == 1\n    bysort grid: egen double hours_of_day_ranked = total(ranked)\n    gen double cleanest_dirtiest_kg_apart = dirtiest_kg_mwh - cleanest_kg_mwh\n    gen double dirtiest_over_cleanest = dirtiest_kg_mwh / cleanest_kg_mwh if cleanest_kg_mwh > 0\n    format kg_mwh_hour kg_mwh cleanest_kg_mwh dirtiest_kg_mwh cleanest_dirtiest_kg_apart dirtiest_over_cleanest %12.4f\n    sort grid hour_of_day\n    list grid hour_of_day hours ranked kg_mwh_hour, noobs sepby(grid)\n    list grid hour_of_day cleanest_kg_mwh kg_mwh hours_of_day_ranked if ranked == 1 & kg_mwh_hour == cleanest_kg_mwh, noobs\n    list grid hour_of_day dirtiest_kg_mwh cleanest_dirtiest_kg_apart dirtiest_over_cleanest if ranked == 1 & kg_mwh_hour == dirtiest_kg_mwh, noobs\n    display \"hours=\" h[1]\n    display \"hours_period=\" hours_in_period[1]\n    display \"days_period=\" days_in_period[1]\n    exit\n}\n\nkeep if measure == \"average\" | measure == \"marginal\"\n\ndestring hours sum, replace force\n\ngen double s_avg = sum if measure == \"average\"\n\ngen double s_mar = sum if measure == \"marginal\"\n\nbysort grid measure: egen double h = total(hours)\n\ncollapse (sum) s_avg s_mar (max) h (count) n_avg = s_avg n_mar = s_mar, by(grid)\n\ngen double kg_mwh = s_avg / h if n_avg > 0\n\ngen double kg_mwh_marginal = s_mar / h if n_mar > 0\n\ngen double marginal_over_average = s_mar / s_avg if n_avg > 0 & n_mar > 0\n\nformat kg_mwh kg_mwh_marginal marginal_over_average %12.4f\n\nlist grid kg_mwh kg_mwh_marginal marginal_over_average h, noobs\n\nquietly summarize kg_mwh\n\ndisplay \"kg_apart=\" %12.4f r(max) - r(min)\n\ndisplay \"highest_over_lowest=\" %12.4f r(max) / r(min)\n\nquietly summarize kg_mwh_marginal\n\ndisplay \"kg_apart_marginal=\" %12.4f r(max) - r(min)\n\ndisplay \"hours=\" h[1]\n",
+ "reproduced": {
+  "python": [
+   {
+    "key": "caiso_kg_mwh",
+    "card": 189.9517,
+    "file": "189.9517",
+    "matched": true
+   },
+   {
+    "key": "caiso_h00_kg_mwh",
+    "card": 221.5621,
+    "file": "221.5621",
+    "matched": true
+   },
+   {
+    "key": "caiso_h01_kg_mwh",
+    "card": 225.0244,
+    "file": "225.0244",
+    "matched": true
+   },
+   {
+    "key": "caiso_h02_kg_mwh",
+    "card": 226.8084,
+    "file": "226.8084",
+    "matched": true
+   },
+   {
+    "key": "caiso_h03_kg_mwh",
+    "card": 223.8227,
+    "file": "223.8227",
+    "matched": true
+   },
+   {
+    "key": "caiso_h04_kg_mwh",
+    "card": 212.9071,
+    "file": "212.9071",
+    "matched": true
+   },
+   {
+    "key": "caiso_h05_kg_mwh",
+    "card": 196.3733,
+    "file": "196.3733",
+    "matched": true
+   },
+   {
+    "key": "caiso_h06_kg_mwh",
+    "card": 179.1926,
+    "file": "179.1926",
+    "matched": true
+   },
+   {
+    "key": "caiso_h07_kg_mwh",
+    "card": 171.3685,
+    "file": "171.3685",
+    "matched": true
+   },
+   {
+    "key": "caiso_h08_kg_mwh",
+    "card": 174.02,
+    "file": "174.0200",
+    "matched": true
+   },
+   {
+    "key": "caiso_h09_kg_mwh",
+    "card": 179.942,
+    "file": "179.9420",
+    "matched": true
+   },
+   {
+    "key": "caiso_h10_kg_mwh",
+    "card": 184.3978,
+    "file": "184.3978",
+    "matched": true
+   },
+   {
+    "key": "caiso_h11_kg_mwh",
+    "card": 183.8211,
+    "file": "183.8211",
+    "matched": true
+   },
+   {
+    "key": "caiso_h12_kg_mwh",
+    "card": 178.0648,
+    "file": "178.0648",
+    "matched": true
+   },
+   {
+    "key": "caiso_h13_kg_mwh",
+    "card": 168.4139,
+    "file": "168.4139",
+    "matched": true
+   },
+   {
+    "key": "caiso_h14_kg_mwh",
+    "card": 159.3205,
+    "file": "159.3205",
+    "matched": true
+   },
+   {
+    "key": "caiso_h15_kg_mwh",
+    "card": 158.9459,
+    "file": "158.9459",
+    "matched": true
+   },
+   {
+    "key": "caiso_h16_kg_mwh",
+    "card": 166.7216,
+    "file": "166.7216",
+    "matched": true
+   },
+   {
+    "key": "caiso_h17_kg_mwh",
+    "card": 169.6076,
+    "file": "169.6076",
+    "matched": true
+   },
+   {
+    "key": "caiso_h18_kg_mwh",
+    "card": 174.4734,
+    "file": "174.4734",
+    "matched": true
+   },
+   {
+    "key": "caiso_h19_kg_mwh",
+    "card": 180.5893,
+    "file": "180.5893",
+    "matched": true
+   },
+   {
+    "key": "caiso_h20_kg_mwh",
+    "card": 192.3354,
+    "file": "192.3354",
+    "matched": true
+   },
+   {
+    "key": "caiso_h21_kg_mwh",
+    "card": 201.0851,
+    "file": "201.0851",
+    "matched": true
+   },
+   {
+    "key": "caiso_h22_kg_mwh",
+    "card": 211.6863,
+    "file": "211.6863",
+    "matched": true
+   },
+   {
+    "key": "caiso_h23_kg_mwh",
+    "card": 218.2554,
+    "file": "218.2554",
+    "matched": true
+   },
+   {
+    "key": "caiso_hours_of_day_ranked",
+    "card": 24,
+    "file": "24",
+    "matched": true
+   },
+   {
+    "key": "caiso_cleanest_hour",
+    "card": 15,
+    "file": "15",
+    "matched": true
+   },
+   {
+    "key": "caiso_cleanest_kg_mwh",
+    "card": 158.9459,
+    "file": "158.9459",
+    "matched": true
+   },
+   {
+    "key": "caiso_dirtiest_hour",
+    "card": 2,
+    "file": "2",
+    "matched": true
+   },
+   {
+    "key": "caiso_dirtiest_kg_mwh",
+    "card": 226.8084,
+    "file": "226.8084",
+    "matched": true
+   },
+   {
+    "key": "caiso_cleanest_dirtiest_kg_apart",
+    "card": 67.8625,
+    "file": "67.8625",
+    "matched": true
+   },
+   {
+    "key": "caiso_dirtiest_over_cleanest",
+    "card": 1.427,
+    "file": "1.4270",
+    "matched": true
+   },
+   {
+    "key": "grids",
+    "card": 1,
+    "file": "1",
+    "matched": true
+   },
+   {
+    "key": "hours",
+    "card": 8614,
+    "file": "8614",
+    "matched": true
+   },
+   {
+    "key": "hours_period",
+    "card": 8760,
+    "file": "8760",
+    "matched": true
+   },
+   {
+    "key": "days_period",
+    "card": 365,
+    "file": "365",
+    "matched": true
+   }
+  ],
+  "python_all_matched": true,
+  "stata": "not run here (no Stata on this machine)"
+ }
+}

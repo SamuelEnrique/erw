@@ -1,0 +1,44 @@
+--- wording 1: What did Henry Hub average in each of the last five whole years, and what was the largest change from one year to the next?
+research: spot_price_years picked (its words: wti, spot, each of the last)
+research: the Python file printed 26 numbers, all matched; Stata not run here (no Stata on this machine)
+--- wording 2: Henry Hub natural gas spot price by year for the past five years: what was each year's average, and the biggest move between two years running?
+research: spot_price_years picked (its words: wti, spot, each of the last)
+research: the Python file printed 26 numbers, all matched; Stata not run here (no Stata on this machine)
+--- wording 3: Year by year, what was the average Henry Hub spot price in each of the last 5 whole years, and which change from one year to the next was largest?
+research: spot_price_years picked (its words: wti, spot, each of the last)
+research: the Python file printed 26 numbers, all matched; Stata not run here (no Stata on this machine)
+--- refusal: What did propane at Mont Belvieu average in each of the last five whole years?
+research: spot_price_years picked (its words: wti, spot, each of the last)
+research: spot_price_years not answered (the question names propane; this answer reads the years of WTI crude, Brent crude and Henry Hub natural gas, and a refined product's spot price is held for a day, a month or one year (the one-day spot card))
+--- refusal: What did Henry Hub average in each of the last five whole years in real terms?
+--- refusal: What did Henry Hub average in each of the last twelve whole years?
+research: spot_price_years picked (its words: wti, spot, each of the last)
+research: spot_price_years not answered (the question asks for the last twelve years; this answer reads a number of whole years from two to ten, or the whole years since a year named)
+--- refusal: What did Henry Hub average each year since 1990?
+research: spot_price_years picked (its words: wti, spot, each of the last)
+research: spot_price_years not answered (not every year from 1990 to 2025 is whole in the table: 1990 is not held (the table's trading days run from 1997-01-07 to 2026-12-08); the whole years held run from 1997 to 2025)
+--- refusal: What did Henry Hub and WTI average in each of the last five whole years?
+research: spot_price_years picked (its words: wti, spot, each of the last)
+research: spot_price_years not answered (the question names more than one spot price; this answer reads one)
+--- refusal: What will Henry Hub average in each of the next five years?
+--- refusal: What did the day-ahead price in New York average in each of the last five whole years?
+--- refusal: What did Henry Hub average in each month of the last five years?
+--- refusal: What was the median Henry Hub spot price in each of the last five whole years?
+--- refusal: What was the spot price of Henry Hub natural gas on the latest trading day held, against a year before?
+--- refusal: What did Henry Hub average in 2025?
+--- refusal: What did WTI average over 2025 against 2024?
+--- also: What did WTI average each year since 2019, and what was the largest change from one year to the next?
+research: spot_price_years picked (its words: wti, spot, each of the last)
+research: the Python file printed 30 numbers, all matched; Stata not run here (no Stata on this machine)
+--- also: What did Brent average in each of the last ten whole years?
+research: spot_price_years picked (its words: wti, spot, each of the last)
+research: the Python file printed 36 numbers, all matched; Stata not run here (no Stata on this machine)
+--- also: What did Henry Hub average by year from 2015 to 2020?
+research: spot_price_years picked (its words: wti, spot, each of the last)
+research: the Python file printed 28 numbers, all matched; Stata not run here (no Stata on this machine)
+--- also: What did West Texas Intermediate average year by year?
+research: spot_price_years picked (its words: wti, spot, each of the last)
+research: the Python file printed 26 numbers, all matched; Stata not run here (no Stata on this machine)
+--- also: What did Henry Hub average in each of the last two whole years?
+research: spot_price_years picked (its words: wti, spot, each of the last)
+research: the Python file printed 20 numbers, all matched; Stata not run here (no Stata on this machine)

@@ -1,0 +1,209 @@
+
+Q: In the hours CAISO curtailed solar or wind in 2025, what was the day-ahead price and the grid's CO2 rate, against the other hours?
+   numbers before: 30 | after: 30 | of the numbers before, equal after: 30 | differ: [] | new keys: []
+      hours_period: 8760 | 8760 | equal
+      hours_compared: 8614 | 8614 | equal
+      hours_with_price: 8760 | 8760 | equal
+      hours_with_rate: 8614 | 8614 | equal
+      threshold_mwh: 0.0 | 0.0 | equal
+      curtailment_hours: 4799 | 4799 | equal
+      other_hours: 3815 | 3815 | equal
+      curtailed_mwh: 3653024.486756 | 3653024.486756 | equal
+      curtailment_hours_not_compared: 69 | 69 | equal
+      curtailed_mwh_not_compared: 112603.388262 | 112603.388262 | equal
+      curtailed_mwh_other_hours: 0.0 | 0.0 | equal
+      share_compared_pct: 98.333333 | 98.333333 | equal
+      share_curtailment_hours_pct: 55.711632 | 55.711632 | equal
+      price_curtailment_usd_mwh: 27.4678 | 27.4678 | equal
+      price_other_usd_mwh: 45.0061 | 45.0061 | equal
+      price_apart_usd_mwh: -17.5383 | -17.5383 | equal
+      price_all_usd_mwh: 35.2352 | 35.2352 | equal
+      rate_curtailment_kg_mwh: 171.6088 | 171.6088 | equal
+      rate_other_kg_mwh: 212.9736 | 212.9736 | equal
+      rate_apart_kg_mwh: -41.3648 | -41.3648 | equal
+      rate_all_kg_mwh: 189.9286 | 189.9286 | equal
+      curtailed_mwh_all: 3765627.875018 | 3765627.875018 | equal
+      top_hour_1: 14 | 14 | equal
+      top_hour_2: 13 | 13 | equal
+      top_hour_3: 12 | 12 | equal
+      top_hours_mwh: 1508201.781022 | 1508201.781022 | equal
+      top_hours_share_pct: 40.051801 | 40.051801 | equal
+      top_hours_curtailment_hours: 1048 | 1048 | equal
+      top_hours_price_curtailment_usd_mwh: 17.2776 | 17.2776 | equal
+      top_hours_rate_curtailment_kg_mwh: 167.304 | 167.304 | equal
+   subtitle: equal
+   why: equal
+   answers: equal
+   chart: equal
+   callouts: equal
+   rows: equal
+   rows_count: equal
+   csv_name: equal
+   source_line: equal
+   table_lines: equal
+   tables: equal
+   footnote: equal
+   the CSV's text, its 'Computed' line aside: equal (34 lines)
+   python_all_matched before: True (30 numbers reprinted)
+   python_all_matched after: True (30 numbers reprinted)
+   the Python file's text: changed (the new figures are printed when the file holds their columns)
+   the do-file's text: changed (the same)
+
+Q: At which hours of the day did CAISO curtail the most solar in 2025?
+   numbers before: 30 | after: 30 | of the numbers before, equal after: 30 | differ: [] | new keys: []
+      hours_period: 8760 | 8760 | equal
+      hours_compared: 8614 | 8614 | equal
+      hours_with_price: 8760 | 8760 | equal
+      hours_with_rate: 8614 | 8614 | equal
+      threshold_mwh: 0.0 | 0.0 | equal
+      curtailment_hours: 4015 | 4015 | equal
+      other_hours: 4599 | 4599 | equal
+      curtailed_mwh: 3372851.672323 | 3372851.672323 | equal
+      curtailment_hours_not_compared: 67 | 67 | equal
+      curtailed_mwh_not_compared: 109471.202333 | 109471.202333 | equal
+      curtailed_mwh_other_hours: 0.0 | 0.0 | equal
+      share_compared_pct: 98.333333 | 98.333333 | equal
+      share_curtailment_hours_pct: 46.610169 | 46.610169 | equal
+      price_curtailment_usd_mwh: 24.4647 | 24.4647 | equal
+      price_other_usd_mwh: 44.638 | 44.638 | equal
+      price_apart_usd_mwh: -20.1733 | -20.1733 | equal
+      price_all_usd_mwh: 35.2352 | 35.2352 | equal
+      rate_curtailment_kg_mwh: 167.5729 | 167.5729 | equal
+      rate_other_kg_mwh: 209.4455 | 209.4455 | equal
+      rate_apart_kg_mwh: -41.8726 | -41.8726 | equal
+      rate_all_kg_mwh: 189.9286 | 189.9286 | equal
+      curtailed_mwh_all: 3482322.874656 | 3482322.874656 | equal
+      top_hour_1: 14 | 14 | equal
+      top_hour_2: 13 | 13 | equal
+      top_hour_3: 12 | 12 | equal
+      top_hours_mwh: 1419007.591199 | 1419007.591199 | equal
+      top_hours_share_pct: 40.748881 | 40.748881 | equal
+      top_hours_curtailment_hours: 1031 | 1031 | equal
+      top_hours_price_curtailment_usd_mwh: 16.8834 | 16.8834 | equal
+      top_hours_rate_curtailment_kg_mwh: 166.3427 | 166.3427 | equal
+   subtitle: equal
+   why: equal
+   answers: equal
+   chart: equal
+   callouts: equal
+   rows: equal
+   rows_count: equal
+   csv_name: equal
+   source_line: equal
+   table_lines: equal
+   tables: equal
+   footnote: equal
+   the CSV's text, its 'Computed' line aside: equal (34 lines)
+   python_all_matched before: True (30 numbers reprinted)
+   python_all_matched after: True (30 numbers reprinted)
+   the Python file's text: changed (the new figures are printed when the file holds their columns)
+   the do-file's text: changed (the same)
+
+Q: In the hours CAISO curtailed wind or solar in 2025, what was the average day-ahead price at SP15?
+   numbers before: 30 | after: 30 | of the numbers before, equal after: 30 | differ: [] | new keys: []
+      hours_period: 8760 | 8760 | equal
+      hours_compared: 8614 | 8614 | equal
+      hours_with_price: 8760 | 8760 | equal
+      hours_with_rate: 8614 | 8614 | equal
+      threshold_mwh: 0.0 | 0.0 | equal
+      curtailment_hours: 4799 | 4799 | equal
+      other_hours: 3815 | 3815 | equal
+      curtailed_mwh: 3653024.486756 | 3653024.486756 | equal
+      curtailment_hours_not_compared: 69 | 69 | equal
+      curtailed_mwh_not_compared: 112603.388262 | 112603.388262 | equal
+      curtailed_mwh_other_hours: 0.0 | 0.0 | equal
+      share_compared_pct: 98.333333 | 98.333333 | equal
+      share_curtailment_hours_pct: 55.711632 | 55.711632 | equal
+      price_curtailment_usd_mwh: 22.6138 | 22.6138 | equal
+      price_other_usd_mwh: 44.3045 | 44.3045 | equal
+      price_apart_usd_mwh: -21.6907 | -21.6907 | equal
+      price_all_usd_mwh: 32.2203 | 32.2203 | equal
+      rate_curtailment_kg_mwh: 171.6088 | 171.6088 | equal
+      rate_other_kg_mwh: 212.9736 | 212.9736 | equal
+      rate_apart_kg_mwh: -41.3648 | -41.3648 | equal
+      rate_all_kg_mwh: 189.9286 | 189.9286 | equal
+      curtailed_mwh_all: 3765627.875018 | 3765627.875018 | equal
+      top_hour_1: 14 | 14 | equal
+      top_hour_2: 13 | 13 | equal
+      top_hour_3: 12 | 12 | equal
+      top_hours_mwh: 1508201.781022 | 1508201.781022 | equal
+      top_hours_share_pct: 40.051801 | 40.051801 | equal
+      top_hours_curtailment_hours: 1048 | 1048 | equal
+      top_hours_price_curtailment_usd_mwh: 10.6763 | 10.6763 | equal
+      top_hours_rate_curtailment_kg_mwh: 167.304 | 167.304 | equal
+   subtitle: equal
+   why: equal
+   answers: equal
+   chart: equal
+   callouts: equal
+   rows: equal
+   rows_count: equal
+   csv_name: equal
+   source_line: equal
+   table_lines: equal
+   tables: equal
+   footnote: equal
+   the CSV's text, its 'Computed' line aside: equal (34 lines)
+   python_all_matched before: True (30 numbers reprinted)
+   python_all_matched after: True (30 numbers reprinted)
+   the Python file's text: changed (the new figures are printed when the file holds their columns)
+   the do-file's text: changed (the same)
+
+Q: What would a 50 MW load that ran only in the hours CAISO curtailed solar in 2025 have paid for day-ahead energy, against running in every hour?
+   numbers before: 37 | after: 37 | of the numbers before, equal after: 37 | differ: [] | new keys: []
+      hours_period: 8760 | 8760 | equal
+      hours_compared: 8614 | 8614 | equal
+      hours_with_price: 8760 | 8760 | equal
+      hours_with_rate: 8614 | 8614 | equal
+      threshold_mwh: 0.0 | 0.0 | equal
+      curtailment_hours: 4015 | 4015 | equal
+      other_hours: 4599 | 4599 | equal
+      curtailed_mwh: 3372851.672323 | 3372851.672323 | equal
+      curtailment_hours_not_compared: 67 | 67 | equal
+      curtailed_mwh_not_compared: 109471.202333 | 109471.202333 | equal
+      curtailed_mwh_other_hours: 0.0 | 0.0 | equal
+      share_compared_pct: 98.333333 | 98.333333 | equal
+      share_curtailment_hours_pct: 46.610169 | 46.610169 | equal
+      price_curtailment_usd_mwh: 24.4647 | 24.4647 | equal
+      price_other_usd_mwh: 44.638 | 44.638 | equal
+      price_apart_usd_mwh: -20.1733 | -20.1733 | equal
+      price_all_usd_mwh: 35.2352 | 35.2352 | equal
+      rate_curtailment_kg_mwh: 167.5729 | 167.5729 | equal
+      rate_other_kg_mwh: 209.4455 | 209.4455 | equal
+      rate_apart_kg_mwh: -41.8726 | -41.8726 | equal
+      rate_all_kg_mwh: 189.9286 | 189.9286 | equal
+      curtailed_mwh_all: 3482322.874656 | 3482322.874656 | equal
+      top_hour_1: 14 | 14 | equal
+      top_hour_2: 13 | 13 | equal
+      top_hour_3: 12 | 12 | equal
+      top_hours_mwh: 1419007.591199 | 1419007.591199 | equal
+      top_hours_share_pct: 40.748881 | 40.748881 | equal
+      top_hours_curtailment_hours: 1031 | 1031 | equal
+      top_hours_price_curtailment_usd_mwh: 16.8834 | 16.8834 | equal
+      top_hours_rate_curtailment_kg_mwh: 166.3427 | 166.3427 | equal
+      mw: 50.0 | 50.0 | equal
+      load_curtailment_mwh: 200750.0 | 200750.0 | equal
+      load_curtailment_usd: 4911293.43 | 4911293.43 | equal
+      load_curtailment_t: 33640.263 | 33640.263 | equal
+      load_all_mwh: 430700.0 | 430700.0 | equal
+      load_all_usd: 15175810.03 | 15175810.03 | equal
+      load_all_t: 81802.257 | 81802.257 | equal
+   subtitle: equal
+   why: equal
+   answers: equal
+   chart: equal
+   callouts: equal
+   rows: equal
+   rows_count: equal
+   csv_name: equal
+   source_line: equal
+   table_lines: equal
+   tables: equal
+   footnote: equal
+   the CSV's text, its 'Computed' line aside: equal (34 lines)
+   python_all_matched before: True (37 numbers reprinted)
+   python_all_matched after: True (37 numbers reprinted)
+   the Python file's text: changed (the new figures are printed when the file holds their columns)
+   the do-file's text: changed (the same)
+
+differences in the four existing answers (numbers, words, chart, rows, CSV): 0

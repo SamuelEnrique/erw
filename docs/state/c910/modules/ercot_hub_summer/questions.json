@@ -1,0 +1,10 @@
+[
+ {"key": "e1", "question": "What was the average day-ahead price at ERCOT's North hub in the summer of 2025?"},
+ {"key": "e2", "question": "What was the average day-ahead price at ERCOT's North hub in the summer of 2025, against the summer of 2024?"},
+ {"key": "e3", "question": "In how many hours of the summer of 2025 was the real-time price at ERCOT's West hub above USD 100 per MWh?"},
+ {"key": "e4", "question": "What was the average real-time price at ERCOT's Houston hub last summer?"},
+ {"key": "e5", "question": "What was the average day-ahead price at ERCOT's North hub in the winter of 2025?"},
+ {"key": "e6", "question": "What was the average day-ahead price at ERCOT's North hub in 2025?"},
+ {"key": "e7", "question": "What was the average day-ahead price at ERCOT's North hub in July 2025?"},
+ {"key": "e8", "question": "What was the average day-ahead price at ERCOT's North hub in the summer of 2027?"}
+]

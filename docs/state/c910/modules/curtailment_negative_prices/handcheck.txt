@@ -1,0 +1,223 @@
+caiso_curtailment_intervals: clock hours with a solar row 12,357, with a wind row 10,543 (2024-01-01T08 to 2026-12-01T08, UTC)
+iso_hub_prices_history: hours taken for SP15 25,560, for NP15 25,560
+iso_dam_hub_prices: hours taken for SP15 0, for NP15 0
+
+== Part 1: two tables only, 2025 (Pacific standard time), day-ahead price at SP15, solar curtailment above zero
+   the card's question: How many hours of 2025 had a negative day-ahead price at CAISO's SP15, and in how many of them was CAISO curtailing solar?
+   hours of 2025 with a day-ahead price at SP15         by hand  8,760 | the card (hours_with_price)   8760 | match
+   of them, below zero                                  by hand    976 | the card (price_below_zero_hours_with_price)    976 | match
+   of those, with solar curtailment above zero          by hand    976 | the card (price_below_zero_curtailment_hours_with_price)    976 | match
+   (hours at exactly zero among them: 2; the lowest price USD -40.35, the price nearest zero from below USD -0.01374)
+
+carbon_intensity_hourly: CAISO hours with a rate 24,934
+
+== Part 2: every figure the extension adds, each stored card, with the rate table (the hours compared hold a price and a rate)
+
+-- fd06 as typed: SP15, solar, 2025  [the folder itself]
+   question: How many hours of 2025 had a negative day-ahead price at CAISO's SP15, and in how many of them was CAISO curtailing solar?
+   hours_period                                              8760.0000      8760.0000   8760 / 8760   match
+   hours_with_price                                          8760.0000      8760.0000   8760 / 8760   match
+   hours_compared                                            8614.0000      8614.0000   8614 / 8614   match
+   curtailment_hours                                         4015.0000      4015.0000   4015 / 4015   match
+   other_hours                                               4599.0000      4599.0000   4599 / 4599   match
+   price_below_zero_hours                                     951.0000       951.0000   951 / 951   match
+   price_below_zero_curtailment_hours                         951.0000       951.0000   951 / 951   match
+   price_below_zero_other_hours                                 0.0000         0.0000   0 / 0   match
+   price_below_zero_share_pct                                  11.0402        11.0402   11.0 / 11.0   match
+   price_below_zero_share_of_curtailment_hours_pct             23.6862        23.6862   23.7 / 23.7   match
+   price_below_zero_share_of_other_hours_pct                    0.0000         0.0000   0.0 / 0.0   match
+   price_zero_hours                                             2.0000         2.0000   2 / 2   match
+   price_zero_curtailment_hours                                 2.0000         2.0000   2 / 2   match
+   hours_with_price_not_compared                              146.0000       146.0000   146 / 146   match
+   price_below_zero_hours_not_compared                         25.0000        25.0000   25 / 25   match
+   price_below_zero_curtailment_hours_not_compared             25.0000        25.0000   25 / 25   match
+   price_below_zero_hours_with_price                          976.0000       976.0000   976 / 976   match
+   price_below_zero_curtailment_hours_with_price              976.0000       976.0000   976 / 976   match
+   curtailment_share_of_price_below_zero_pct                  100.0000       100.0000   100.0 / 100.0   match
+   the card's 24 rows against the hand count by hour of the day: match (the most hours below zero begin at 13:00, 12:00, 14:00 Pacific standard time)
+
+-- fd06, second wording  [wording_2]
+   question: How many hours of 2025 had a day-ahead price below zero at SP15, and how many of those were hours in which CAISO curtailed solar?
+   hours_period                                              8760.0000      8760.0000   8760 / 8760   match
+   hours_with_price                                          8760.0000      8760.0000   8760 / 8760   match
+   hours_compared                                            8614.0000      8614.0000   8614 / 8614   match
+   curtailment_hours                                         4015.0000      4015.0000   4015 / 4015   match
+   other_hours                                               4599.0000      4599.0000   4599 / 4599   match
+   price_below_zero_hours                                     951.0000       951.0000   951 / 951   match
+   price_below_zero_curtailment_hours                         951.0000       951.0000   951 / 951   match
+   price_below_zero_other_hours                                 0.0000         0.0000   0 / 0   match
+   price_below_zero_share_pct                                  11.0402        11.0402   11.0 / 11.0   match
+   price_below_zero_share_of_curtailment_hours_pct             23.6862        23.6862   23.7 / 23.7   match
+   price_below_zero_share_of_other_hours_pct                    0.0000         0.0000   0.0 / 0.0   match
+   price_zero_hours                                             2.0000         2.0000   2 / 2   match
+   price_zero_curtailment_hours                                 2.0000         2.0000   2 / 2   match
+   hours_with_price_not_compared                              146.0000       146.0000   146 / 146   match
+   price_below_zero_hours_not_compared                         25.0000        25.0000   25 / 25   match
+   price_below_zero_curtailment_hours_not_compared             25.0000        25.0000   25 / 25   match
+   price_below_zero_hours_with_price                          976.0000       976.0000   976 / 976   match
+   price_below_zero_curtailment_hours_with_price              976.0000       976.0000   976 / 976   match
+   curtailment_share_of_price_below_zero_pct                  100.0000       100.0000   100.0 / 100.0   match
+   the card's 24 rows against the hand count by hour of the day: match (the most hours below zero begin at 13:00, 12:00, 14:00 Pacific standard time)
+
+-- fd06, third wording  [wording_3]
+   question: Of the hours in 2025 with a negative day-ahead price at SP15, how many were hours in which CAISO curtailed solar?
+   hours_period                                              8760.0000      8760.0000   8760 / 8760   match
+   hours_with_price                                          8760.0000      8760.0000   8760 / 8760   match
+   hours_compared                                            8614.0000      8614.0000   8614 / 8614   match
+   curtailment_hours                                         4015.0000      4015.0000   4015 / 4015   match
+   other_hours                                               4599.0000      4599.0000   4599 / 4599   match
+   price_below_zero_hours                                     951.0000       951.0000   951 / 951   match
+   price_below_zero_curtailment_hours                         951.0000       951.0000   951 / 951   match
+   price_below_zero_other_hours                                 0.0000         0.0000   0 / 0   match
+   price_below_zero_share_pct                                  11.0402        11.0402   11.0 / 11.0   match
+   price_below_zero_share_of_curtailment_hours_pct             23.6862        23.6862   23.7 / 23.7   match
+   price_below_zero_share_of_other_hours_pct                    0.0000         0.0000   0.0 / 0.0   match
+   price_zero_hours                                             2.0000         2.0000   2 / 2   match
+   price_zero_curtailment_hours                                 2.0000         2.0000   2 / 2   match
+   hours_with_price_not_compared                              146.0000       146.0000   146 / 146   match
+   price_below_zero_hours_not_compared                         25.0000        25.0000   25 / 25   match
+   price_below_zero_curtailment_hours_not_compared             25.0000        25.0000   25 / 25   match
+   price_below_zero_hours_with_price                          976.0000       976.0000   976 / 976   match
+   price_below_zero_curtailment_hours_with_price              976.0000       976.0000   976 / 976   match
+   curtailment_share_of_price_below_zero_pct                  100.0000       100.0000   100.0 / 100.0   match
+   the card's 24 rows against the hand count by hour of the day: match (the most hours below zero begin at 13:00, 12:00, 14:00 Pacific standard time)
+
+-- no hub named (the mean of SP15 and NP15), solar, 2025  [no_hub]
+   question: How many hours of 2025 had a negative day-ahead price in CAISO, and in how many of them was CAISO curtailing solar?
+   hours_period                                              8760.0000      8760.0000   8760 / 8760   match
+   hours_with_price                                          8760.0000      8760.0000   8760 / 8760   match
+   hours_compared                                            8614.0000      8614.0000   8614 / 8614   match
+   curtailment_hours                                         4015.0000      4015.0000   4015 / 4015   match
+   other_hours                                               4599.0000      4599.0000   4599 / 4599   match
+   price_below_zero_hours                                     482.0000       482.0000   482 / 482   match
+   price_below_zero_curtailment_hours                         482.0000       482.0000   482 / 482   match
+   price_below_zero_other_hours                                 0.0000         0.0000   0 / 0   match
+   price_below_zero_share_pct                                   5.5955         5.5955   5.6 / 5.6   match
+   price_below_zero_share_of_curtailment_hours_pct             12.0050        12.0050   12.0 / 12.0   match
+   price_below_zero_share_of_other_hours_pct                    0.0000         0.0000   0.0 / 0.0   match
+   price_zero_hours                                             0.0000         0.0000   0 / 0   match
+   price_zero_curtailment_hours                                 0.0000         0.0000   0 / 0   match
+   hours_with_price_not_compared                              146.0000       146.0000   146 / 146   match
+   price_below_zero_hours_not_compared                         20.0000        20.0000   20 / 20   match
+   price_below_zero_curtailment_hours_not_compared             20.0000        20.0000   20 / 20   match
+   price_below_zero_hours_with_price                          502.0000       502.0000   502 / 502   match
+   price_below_zero_curtailment_hours_with_price              502.0000       502.0000   502 / 502   match
+   curtailment_share_of_price_below_zero_pct                  100.0000       100.0000   100.0 / 100.0   match
+   the card's 24 rows against the hand count by hour of the day: match (the most hours below zero begin at 12:00, 13:00, 14:00 Pacific standard time)
+
+-- wind or solar, no hub, 2025  [wind_or_solar]
+   question: How many hours of 2025 had a day-ahead price below zero while CAISO was curtailing wind or solar?
+   hours_period                                              8760.0000      8760.0000   8760 / 8760   match
+   hours_with_price                                          8760.0000      8760.0000   8760 / 8760   match
+   hours_compared                                            8614.0000      8614.0000   8614 / 8614   match
+   curtailment_hours                                         4799.0000      4799.0000   4799 / 4799   match
+   other_hours                                               3815.0000      3815.0000   3815 / 3815   match
+   price_below_zero_hours                                     482.0000       482.0000   482 / 482   match
+   price_below_zero_curtailment_hours                         482.0000       482.0000   482 / 482   match
+   price_below_zero_other_hours                                 0.0000         0.0000   0 / 0   match
+   price_below_zero_share_pct                                   5.5955         5.5955   5.6 / 5.6   match
+   price_below_zero_share_of_curtailment_hours_pct             10.0438        10.0438   10.0 / 10.0   match
+   price_below_zero_share_of_other_hours_pct                    0.0000         0.0000   0.0 / 0.0   match
+   price_zero_hours                                             0.0000         0.0000   0 / 0   match
+   price_zero_curtailment_hours                                 0.0000         0.0000   0 / 0   match
+   hours_with_price_not_compared                              146.0000       146.0000   146 / 146   match
+   price_below_zero_hours_not_compared                         20.0000        20.0000   20 / 20   match
+   price_below_zero_curtailment_hours_not_compared             20.0000        20.0000   20 / 20   match
+   price_below_zero_hours_with_price                          502.0000       502.0000   502 / 502   match
+   price_below_zero_curtailment_hours_with_price              502.0000       502.0000   502 / 502   match
+   curtailment_share_of_price_below_zero_pct                  100.0000       100.0000   100.0 / 100.0   match
+   the card's 24 rows against the hand count by hour of the day: match (the most hours below zero begin at 12:00, 13:00, 14:00 Pacific standard time)
+
+-- wind, at NP15, 2025  [wind_np15]
+   question: How many hours of 2025 had a day-ahead price under zero at NP15 while CAISO was curtailing wind?
+   hours_period                                              8760.0000      8760.0000   8760 / 8760   match
+   hours_with_price                                          8760.0000      8760.0000   8760 / 8760   match
+   hours_compared                                            8614.0000      8614.0000   8614 / 8614   match
+   curtailment_hours                                         2883.0000      2883.0000   2883 / 2883   match
+   other_hours                                               5731.0000      5731.0000   5731 / 5731   match
+   price_below_zero_hours                                     269.0000       269.0000   269 / 269   match
+   price_below_zero_curtailment_hours                         264.0000       264.0000   264 / 264   match
+   price_below_zero_other_hours                                 5.0000         5.0000   5 / 5   match
+   price_below_zero_share_pct                                   3.1228         3.1228   3.1 / 3.1   match
+   price_below_zero_share_of_curtailment_hours_pct              9.1571         9.1571   9.2 / 9.2   match
+   price_below_zero_share_of_other_hours_pct                    0.0872         0.0872   0.1 / 0.1   match
+   price_zero_hours                                             3.0000         3.0000   3 / 3   match
+   price_zero_curtailment_hours                                 2.0000         2.0000   2 / 2   match
+   hours_with_price_not_compared                              146.0000       146.0000   146 / 146   match
+   price_below_zero_hours_not_compared                         19.0000        19.0000   19 / 19   match
+   price_below_zero_curtailment_hours_not_compared             18.0000        18.0000   18 / 18   match
+   price_below_zero_hours_with_price                          288.0000       288.0000   288 / 288   match
+   price_below_zero_curtailment_hours_with_price              282.0000       282.0000   282 / 282   match
+   curtailment_share_of_price_below_zero_pct                   98.1413        98.1413   98.1 / 98.1   match
+   the card's 24 rows against the hand count by hour of the day: match (the most hours below zero begin at 13:00, 12:00, 11:00 Pacific standard time)
+
+-- more than 500 MWh of solar, SP15, 2025  [threshold]
+   question: How many hours of 2025 had a negative day-ahead price at SP15, and in how many of them was CAISO curtailing more than 500 MWh of solar?
+   hours_period                                              8760.0000      8760.0000   8760 / 8760   match
+   hours_with_price                                          8760.0000      8760.0000   8760 / 8760   match
+   hours_compared                                            8614.0000      8614.0000   8614 / 8614   match
+   curtailment_hours                                         1438.0000      1438.0000   1438 / 1438   match
+   other_hours                                               7176.0000      7176.0000   7176 / 7176   match
+   price_below_zero_hours                                     951.0000       951.0000   951 / 951   match
+   price_below_zero_curtailment_hours                         814.0000       814.0000   814 / 814   match
+   price_below_zero_other_hours                               137.0000       137.0000   137 / 137   match
+   price_below_zero_share_pct                                  11.0402        11.0402   11.0 / 11.0   match
+   price_below_zero_share_of_curtailment_hours_pct             56.6064        56.6064   56.6 / 56.6   match
+   price_below_zero_share_of_other_hours_pct                    1.9091         1.9091   1.9 / 1.9   match
+   price_zero_hours                                             2.0000         2.0000   2 / 2   match
+   price_zero_curtailment_hours                                 0.0000         0.0000   0 / 0   match
+   hours_with_price_not_compared                              146.0000       146.0000   146 / 146   match
+   price_below_zero_hours_not_compared                         25.0000        25.0000   25 / 25   match
+   price_below_zero_curtailment_hours_not_compared             22.0000        22.0000   22 / 22   match
+   price_below_zero_hours_with_price                          976.0000       976.0000   976 / 976   match
+   price_below_zero_curtailment_hours_with_price              836.0000       836.0000   836 / 836   match
+   curtailment_share_of_price_below_zero_pct                   85.5941        85.5941   85.6 / 85.6   match
+   the card's 24 rows against the hand count by hour of the day: match (the most hours below zero begin at 13:00, 12:00, 14:00 Pacific standard time)
+
+-- the last twelve whole months, no hub, solar  [last12]
+   question: How many hours of the last twelve months had a negative day-ahead price in CAISO, and in how many of them was CAISO curtailing solar?
+   hours_period                                              8760.0000      8760.0000   8760 / 8760   match
+   hours_with_price                                          8760.0000      8760.0000   8760 / 8760   match
+   hours_compared                                            8423.0000      8423.0000   8423 / 8423   match
+   curtailment_hours                                         4549.0000      4549.0000   4549 / 4549   match
+   other_hours                                               3874.0000      3874.0000   3874 / 3874   match
+   price_below_zero_hours                                     593.0000       593.0000   593 / 593   match
+   price_below_zero_curtailment_hours                         593.0000       593.0000   593 / 593   match
+   price_below_zero_other_hours                                 0.0000         0.0000   0 / 0   match
+   price_below_zero_share_pct                                   7.0402         7.0402   7.0 / 7.0   match
+   price_below_zero_share_of_curtailment_hours_pct             13.0358        13.0358   13.0 / 13.0   match
+   price_below_zero_share_of_other_hours_pct                    0.0000         0.0000   0.0 / 0.0   match
+   price_zero_hours                                             0.0000         0.0000   0 / 0   match
+   price_zero_curtailment_hours                                 0.0000         0.0000   0 / 0   match
+   hours_with_price_not_compared                              337.0000       337.0000   337 / 337   match
+   price_below_zero_hours_not_compared                         36.0000        36.0000   36 / 36   match
+   price_below_zero_curtailment_hours_not_compared             36.0000        36.0000   36 / 36   match
+   price_below_zero_hours_with_price                          629.0000       629.0000   629 / 629   match
+   price_below_zero_curtailment_hours_with_price              629.0000       629.0000   629 / 629   match
+   curtailment_share_of_price_below_zero_pct                  100.0000       100.0000   100.0 / 100.0   match
+   the card's 24 rows against the hand count by hour of the day: match (the most hours below zero begin at 13:00, 12:00, 11:00 Pacific standard time)
+
+-- SP15, solar, 2024  [y2024]
+   question: How many hours of 2024 had a negative day-ahead price at CAISO's SP15, and in how many of them was CAISO curtailing solar?
+   hours_period                                              8784.0000      8784.0000   8784 / 8784   match
+   hours_with_price                                          8784.0000      8784.0000   8784 / 8784   match
+   hours_compared                                            8640.0000      8640.0000   8640 / 8640   match
+   curtailment_hours                                         3734.0000      3734.0000   3734 / 3734   match
+   other_hours                                               4906.0000      4906.0000   4906 / 4906   match
+   price_below_zero_hours                                    1134.0000      1134.0000   1134 / 1134   match
+   price_below_zero_curtailment_hours                        1130.0000      1130.0000   1130 / 1130   match
+   price_below_zero_other_hours                                 4.0000         4.0000   4 / 4   match
+   price_below_zero_share_pct                                  13.1250        13.1250   13.1 / 13.1   match
+   price_below_zero_share_of_curtailment_hours_pct             30.2625        30.2625   30.3 / 30.3   match
+   price_below_zero_share_of_other_hours_pct                    0.0815         0.0815   0.1 / 0.1   match
+   price_zero_hours                                             3.0000         3.0000   3 / 3   match
+   price_zero_curtailment_hours                                 3.0000         3.0000   3 / 3   match
+   hours_with_price_not_compared                              144.0000       144.0000   144 / 144   match
+   price_below_zero_hours_not_compared                         35.0000        35.0000   35 / 35   match
+   price_below_zero_curtailment_hours_not_compared             35.0000        35.0000   35 / 35   match
+   price_below_zero_hours_with_price                         1169.0000      1169.0000   1169 / 1169   match
+   price_below_zero_curtailment_hours_with_price             1165.0000      1165.0000   1165 / 1165   match
+   curtailment_share_of_price_below_zero_pct                   99.6473        99.6473   99.6 / 99.6   match
+   the card's 24 rows against the hand count by hour of the day: match (the most hours below zero begin at 13:00, 12:00, 11:00 Pacific standard time)
+
+figures that differ from the card: 0

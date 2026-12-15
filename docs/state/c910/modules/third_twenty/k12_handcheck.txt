@@ -1,0 +1,15 @@
+card: Over the last twelve months, what was the average daily gap between the two dearest and the two cheapest real-time hours at ERCOT's North hub, against the South hub?
+months 2025-12 to 2026-11 | hours at each end: 2
+days: by hand 365.0000 | card 365.0000 | MATCH
+houston_gap_usd_mwh: by hand 53.8780 | card 53.8780 | MATCH
+north_gap_usd_mwh: by hand 67.4702 | card 67.4702 | MATCH
+south_gap_usd_mwh: by hand 57.5337 | card 57.5337 | MATCH
+west_gap_usd_mwh: by hand 73.5501 | card 73.5501 | MATCH
+widest_gap_usd_mwh: by hand 73.5501 | card 73.5501 | MATCH
+narrowest_gap_usd_mwh: by hand 53.8780 | card 53.8780 | MATCH
+hubs_apart_usd_mwh: by hand 19.6721 | card 19.6721 | MATCH
+widest_hub_widest_day_gap_usd_mwh: by hand 968.0362 | card 968.0362 | MATCH
+widest_hub: by hand West | card West | MATCH
+narrowest_hub: by hand Houston | card Houston | MATCH
+widest_hub_widest_day: by hand 2026-01-28 | card 2026-01-28 | MATCH
+12 figures; ALL MATCH

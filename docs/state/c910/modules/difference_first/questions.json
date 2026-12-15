@@ -1,0 +1,9 @@
+[
+ {"key": "d1", "question": "How much cheaper was day-ahead power at ERCOT's West hub than at its North hub in 2025, on average?"},
+ {"key": "d2", "question": "By how much did the average day-ahead price at ERCOT's North hub change from 2024 to 2025?"},
+ {"key": "d3", "question": "What was the average day-ahead price at ERCOT's West hub in 2025, against its North hub?"},
+ {"key": "d4", "question": "What did commercial customers pay per kWh in Texas compared with California in 2025?"},
+ {"key": "d5", "question": "How much more did commercial customers pay per kWh in California than in Texas in 2025?"},
+ {"key": "d6", "question": "What was the average day-ahead price at SP15 in the summer of 2025, against the summer of 2024?"},
+ {"key": "d7", "question": "How many more months did wind projects take from request to operation in the Southwest Power Pool than in ERCOT?"}
+]

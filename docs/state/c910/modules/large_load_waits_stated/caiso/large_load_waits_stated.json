@@ -1,0 +1,233 @@
+{
+ "id": "large_load_waits_stated",
+ "card_id": "large_load_waits_stated",
+ "kind": "visual",
+ "params": {
+  "question": "What waits for a grid connection do public filings state for large loads in CAISO?"
+ },
+ "inputs_words": {
+  "question": "What waits for a grid connection do public filings state for large loads in CAISO?"
+ },
+ "numbers": {
+  "statements": 3,
+  "measured": 0,
+  "expected": 3,
+  "general_statement": 0,
+  "no_duration_written": 0,
+  "documents": 3,
+  "entities": 3,
+  "oldest_document": "2025-02-18",
+  "newest_document": "2026-09-24"
+ },
+ "tables": [
+  "large_load_public"
+ ],
+ "computed_at": "2026-12-14T23:00:21Z",
+ "method": "https://github.com/SamuelEnrique/erw/blob/main/docs/methods/research_typed_questions.md",
+ "question": "What waits for a grid connection do public filings state for large loads in CAISO?",
+ "source_line": "Source: California Energy Commission (the data center forecast California ISO relies on); California ISO; Pacific Gas and Electric (each row's own document, at its link; only the rows of CAISO's grid are read), ERW table large_load_public, read 2026-10-13.",
+ "footnote": "Rows behind it: large_load_public (California Energy Commission (the data center forecast California ISO relies on); California ISO; Pacific Gas and Electric (each row's own document, at its link; only the rows of CAISO's grid are read); license public; read 2026-10-13). 3 rows in the CSV. Chain 910 (session 23037, 14 December 2026: the fourth thirty's fc08 and the fifth's gc07). The ERW's table of large-load statements whose source document is public (large_load_public, docs/methods/large_load_public.md: facts with a link and no quoted text, public by the owner's ruling of 14 October 2026). Read: the rows of one grid, ERCOT, CAISO or the Southwest Power Pool, that state a duration (row_kind wait), that the table marks as a load's wait (wait_counted yes) and that are about large loads, not every distribution project (load_scope). Each statement is listed as its document writes it (duration_as_stated) with who stated it, the document's date, the ERW's reading of it (wait_basis: measured, expected, a general statement, or what happened with no duration written) and the ERW's stage class; the card counts the statements, their documents and their entities, and combines no durations: no sum, no mean, no median, no range and no ranking, because the entities count differently and a document often states a total and its parts (the table's header).",
+ "csv_header": [
+  "Energy Research Warehouse (ERW): Research, THE WAITS FOR A GRID CONNECTION THAT PUBLIC DOCUMENTS STATE FOR A LARGE LOAD",
+  "The question as typed: What waits for a grid connection do public filings state for large loads in CAISO?",
+  "Computed 2026-12-14T23:00:21Z by warehouse/analysis/research/q_large_load_waits_stated.py; method /data/methods/research_typed_questions on the ERW site",
+  "Table large_load_public: publisher California Energy Commission (the data center forecast California ISO relies on); California ISO; Pacific Gas and Electric (each row's own document, at its link; only the rows of CAISO's grid are read); license public; read 2026-10-13",
+  "Each row names its table and the day its figures were read (the retrieved_at of the rows behind it)."
+ ],
+ "csv_sha256": "aa22eb03f523a48e4e207d8d19aca31b33ddfef133ea9ff04f66f4086d268c0b",
+ "title": "THE WAITS FOR A GRID CONNECTION THAT PUBLIC DOCUMENTS STATE FOR A LARGE LOAD",
+ "subtitle": "Public documents state 3 waits for a large load on CAISO's grid (all expected), in 3 documents of 3 entities, dated 18 February 2025 to 24 September 2026. None is measured. As written, stage class study or engineering, expected: 60 to 90 days (California ISO, operator report of 24 September 2026). Stage class signed service agreement, expected: 6-9 months (Pacific Gas and Electric, large load tariff filing of 18 February 2025). Stage class not classed, expected: 3-5 years (California Energy Commission (the data center forecast California ISO relies on), load forecast report of 15 April 2026)",
+ "why": "These are figures as public documents state them, not waits the ERW measured: the rows of large_load_public (docs/methods/large_load_public.md) that state a duration (row_kind wait), that the table marks as a load's wait (wait_counted yes) and that are about large loads, not every distribution project (load_scope), on CAISO's grid. California is read as CAISO's grid: a statement by a California utility that is not on CAISO's grid is not counted here. The figure is each document's own (duration_as_stated); the basis (measured, expected, a general statement, or what happened with no duration written) and the stage class are the ERW's reading of the document, not its words. The statements are not added, averaged or ranked, and are listed by stage class and document date, not by length: the entities count differently and a document often states a total and its parts. A study step's weeks and a wait that ends with a load energized are different waits: the stage class says which kind a statement is, and the document, at the link and page in each row of the CSV, says from when to when. None of them says how long a load asked about today would wait, and none is tied to a load's size. This answer counts statements, not loads waiting. The rows of the grids held for a license are never read, and the rows the table places on more than one grid or on none of the seven are not read here. A document later than the table's own read is not in it.",
+ "chart": {
+  "kind": "bars_free",
+  "x": [
+   "expected"
+  ],
+  "x_label": "The ERW's reading of each statement, CAISO's grid",
+  "series": [
+   {
+    "name": "Statements of a large load's wait",
+    "type": "bar",
+    "unit": "statements",
+    "values": [
+     3
+    ]
+   }
+  ],
+  "y_left_label": "statements",
+  "decimals": 0
+ },
+ "callouts": [
+  {
+   "label": "Statements, by the ERW's reading",
+   "before": {
+    "period": "measured",
+    "text": "0"
+   },
+   "after": {
+    "period": "expected",
+    "text": "3"
+   },
+   "unit": "statements"
+  },
+  {
+   "label": "Behind them",
+   "before": {
+    "period": "documents",
+    "text": "3"
+   },
+   "after": {
+    "period": "entities",
+    "text": "3"
+   },
+   "unit": ""
+  }
+ ],
+ "answers": "What waits for a grid connection do public documents state for a large load on CAISO's grid (each statement as written, counted and not combined)?",
+ "table_lines": [
+  {
+   "table": "large_load_public",
+   "publisher": "California Energy Commission (the data center forecast California ISO relies on); California ISO; Pacific Gas and Electric (each row's own document, at its link; only the rows of CAISO's grid are read)",
+   "license": "public",
+   "read": "2026-10-13"
+  }
+ ],
+ "rows": [
+  {
+   "grid": "caiso",
+   "parties": "California ISO",
+   "entity_type": "grid operator",
+   "stage_class": "2 study or engineering",
+   "wait_basis": "expected",
+   "duration_as_stated": "60 to 90 days",
+   "event_date": "2026-09-24",
+   "document_type": "operator report",
+   "document_title": "California ISO, Large Load Enhancements Draft Final Proposal (September 24, 2026)",
+   "page": "25",
+   "source_url": "https://stakeholdercenter.caiso.com/InitiativeDocuments/Draft-Final-Proposal-Large-Load-Enhancements-Sep-24-26.pdf",
+   "public_basis": "publisher's terms read in session 205",
+   "regulator": "",
+   "state": "CA",
+   "source_flag": "",
+   "wait_counted": "yes",
+   "load_scope": "large loads (or every load at transmission voltage: the notes say which)",
+   "event_id": "llpub:40faf2f0bc000527",
+   "table": "large_load_public",
+   "read": "2026-10-13T19:18:20Z"
+  },
+  {
+   "grid": "caiso",
+   "parties": "Pacific Gas and Electric",
+   "entity_type": "utility",
+   "stage_class": "4 signed service agreement",
+   "wait_basis": "expected",
+   "duration_as_stated": "6-9 months",
+   "event_date": "2025-02-18",
+   "document_type": "large load tariff filing",
+   "document_title": "Pacific Gas and Electric Company's reply to responses regarding motion for interim implementation of Electric Rule No. 30 (Application 24-11-007)",
+   "page": "10",
+   "source_url": "https://docs.cpuc.ca.gov/PublishedDocs/Efile/G000/M556/K897/556897173.PDF",
+   "public_basis": "public regulatory filing",
+   "regulator": "California Public Utilities Commission",
+   "state": "CA",
+   "source_flag": "",
+   "wait_counted": "yes",
+   "load_scope": "large loads (or every load at transmission voltage: the notes say which)",
+   "event_id": "llpub:d902ab09d6e4b99a",
+   "table": "large_load_public",
+   "read": "2026-10-13T19:18:20Z"
+  },
+  {
+   "grid": "caiso",
+   "parties": "California Energy Commission (the data center forecast California ISO relies on)",
+   "entity_type": "state agency",
+   "stage_class": "none",
+   "wait_basis": "expected",
+   "duration_as_stated": "3-5 years",
+   "event_date": "2026-04-15",
+   "document_type": "load forecast report",
+   "document_title": "California Energy Commission, Data Center Methodology Memo: Supporting Document for the 2025 IEPR Forecast (April 15, 2026)",
+   "page": "8",
+   "source_url": "https://www.energy.ca.gov/sites/default/files/2026-04/Data_Center_Methodology_Memo_ada.pdf",
+   "public_basis": "public regulatory filing",
+   "regulator": "California Energy Commission",
+   "state": "CA",
+   "source_flag": "",
+   "wait_counted": "yes",
+   "load_scope": "large loads (or every load at transmission voltage: the notes say which)",
+   "event_id": "llpub:9c05bcc9e204f4a0",
+   "table": "large_load_public",
+   "read": "2026-10-13T19:18:20Z"
+  }
+ ],
+ "rows_count": 3,
+ "csv_name": "erw_2026_research_large_load_waits_stated.csv",
+ "csv_text": "# Energy Research Warehouse (ERW): Research, THE WAITS FOR A GRID CONNECTION THAT PUBLIC DOCUMENTS STATE FOR A LARGE LOAD\n# The question as typed: What waits for a grid connection do public filings state for large loads in CAISO?\n# Computed 2026-12-14T23:00:21Z by warehouse/analysis/research/q_large_load_waits_stated.py; method /data/methods/research_typed_questions on the ERW site\n# Table large_load_public: publisher California Energy Commission (the data center forecast California ISO relies on); California ISO; Pacific Gas and Electric (each row's own document, at its link; only the rows of CAISO's grid are read); license public; read 2026-10-13\n# Each row names its table and the day its figures were read (the retrieved_at of the rows behind it).\ngrid,parties,entity_type,stage_class,wait_basis,duration_as_stated,event_date,document_type,document_title,page,source_url,public_basis,regulator,state,source_flag,wait_counted,load_scope,event_id,table,read\ncaiso,California ISO,grid operator,2 study or engineering,expected,60 to 90 days,2026-09-24,operator report,\"California ISO, Large Load Enhancements Draft Final Proposal (September 24, 2026)\",25,https://stakeholdercenter.caiso.com/InitiativeDocuments/Draft-Final-Proposal-Large-Load-Enhancements-Sep-24-26.pdf,publisher's terms read in session 205,,CA,,yes,large loads (or every load at transmission voltage: the notes say which),llpub:40faf2f0bc000527,large_load_public,2026-10-13T19:18:20Z\ncaiso,Pacific Gas and Electric,utility,4 signed service agreement,expected,6-9 months,2025-02-18,large load tariff filing,Pacific Gas and Electric Company's reply to responses regarding motion for interim implementation of Electric Rule No. 30 (Application 24-11-007),10,https://docs.cpuc.ca.gov/PublishedDocs/Efile/G000/M556/K897/556897173.PDF,public regulatory filing,California Public Utilities Commission,CA,,yes,large loads (or every load at transmission voltage: the notes say which),llpub:d902ab09d6e4b99a,large_load_public,2026-10-13T19:18:20Z\ncaiso,California Energy Commission (the data center forecast California ISO relies on),state agency,none,expected,3-5 years,2026-04-15,load forecast report,\"California Energy Commission, Data Center Methodology Memo: Supporting Document for the 2025 IEPR Forecast (April 15, 2026)\",8,https://www.energy.ca.gov/sites/default/files/2026-04/Data_Center_Methodology_Memo_ada.pdf,public regulatory filing,California Energy Commission,CA,,yes,large loads (or every load at transmission voltage: the notes say which),llpub:9c05bcc9e204f4a0,large_load_public,2026-10-13T19:18:20Z\n",
+ "downloads": {
+  "csv": "erw_2026_research_large_load_waits_stated.csv",
+  "python": "large_load_waits_stated.py",
+  "stata": "large_load_waits_stated.do"
+ },
+ "python_file": "\"\"\"Reproduces the card's numbers from its CSV (ERW Research, large_load_waits_stated). Python 3, pandas.\n\nEach row is one statement of a wait, as a public document writes it (duration_as_stated), with who stated it, the\ndocument's date, its title, page and link. The numbers are counts only: no duration is added, averaged or ranked.\n\"\"\"\nimport sys\nimport pandas as pd\n\npath = sys.argv[1] if len(sys.argv) > 1 else \"erw_2026_research_large_load_waits_stated.csv\"\nskip = sum(1 for line in open(path, encoding=\"utf-8\") if line.startswith(\"#\"))\nd = pd.read_csv(path, skiprows=skip, keep_default_na=False, dtype=str)\nknown = {\"measured\": \"measured\", \"expected\": \"expected\", \"general statement\": \"general_statement\",\n         \"what happened, no duration written\": \"no_duration_written\"}\nprint(\"statements=%d\" % len(d))\nfor value, key in known.items():\n    print(\"%s=%d\" % (key, (d[\"wait_basis\"] == value).sum()))\nother = int((~d[\"wait_basis\"].isin(list(known))).sum())\nif other:\n    print(\"other_basis=%d\" % other)\nprint(\"documents=%d\" % d[\"source_url\"].nunique())\nprint(\"entities=%d\" % d[\"parties\"].nunique())\ndays = sorted(x for x in d[\"event_date\"] if x.strip())\nprint(\"oldest_document=%s\" % (days[0] if days else \"\"))\nprint(\"newest_document=%s\" % (days[-1] if days else \"\"))\n",
+ "do_file": "* ERW Research, large_load_waits_stated: reproduces the card's counts from its CSV\n\n* Counts only: the statements are not added, averaged or ranked\n\nclear all\n\nimport delimited \"erw_2026_research_large_load_waits_stated.csv\", varnames(6) rowrange(7) stringcols(_all) bindquote(strict) clear\n\ndestring page, replace force\n\ndisplay \"statements=\" _N\n\ncount if wait_basis == \"measured\"\n\ndisplay \"measured=\" r(N)\n\ncount if wait_basis == \"expected\"\n\ndisplay \"expected=\" r(N)\n\ncount if wait_basis == \"general statement\"\n\ndisplay \"general_statement=\" r(N)\n\ncount if wait_basis == \"what happened, no duration written\"\n\ndisplay \"no_duration_written=\" r(N)\n\negen long document = group(source_url)\n\nquietly summarize document\n\ndisplay \"documents=\" r(max)\n\negen long entity = group(parties)\n\nquietly summarize entity\n\ndisplay \"entities=\" r(max)\n\ngen double day = date(event_date, \"YMD\")\n\nquietly summarize day\n\ndisplay \"oldest_document=\" %tdCCYY-NN-DD r(min)\n\ndisplay \"newest_document=\" %tdCCYY-NN-DD r(max)\n\nlist stage_class wait_basis duration_as_stated parties event_date, noobs\n",
+ "reproduced": {
+  "python": [
+   {
+    "key": "statements",
+    "card": 3,
+    "file": "3",
+    "matched": true
+   },
+   {
+    "key": "measured",
+    "card": 0,
+    "file": "0",
+    "matched": true
+   },
+   {
+    "key": "expected",
+    "card": 3,
+    "file": "3",
+    "matched": true
+   },
+   {
+    "key": "general_statement",
+    "card": 0,
+    "file": "0",
+    "matched": true
+   },
+   {
+    "key": "no_duration_written",
+    "card": 0,
+    "file": "0",
+    "matched": true
+   },
+   {
+    "key": "documents",
+    "card": 3,
+    "file": "3",
+    "matched": true
+   },
+   {
+    "key": "entities",
+    "card": 3,
+    "file": "3",
+    "matched": true
+   },
+   {
+    "key": "oldest_document",
+    "card": "2025-02-18",
+    "file": "2025-02-18",
+    "matched": true
+   },
+   {
+    "key": "newest_document",
+    "card": "2026-09-24",
+    "file": "2026-09-24",
+    "matched": true
+   }
+  ],
+  "python_all_matched": true,
+  "stata": "not run here (no Stata on this machine)"
+ }
+}

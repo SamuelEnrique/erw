@@ -1,0 +1,2 @@
+y01: 12 months from 2025-10 to 2026-09: sum USD 81,402 per MW; lowest 2026-06 3,597; highest 2026-01 14,627
+y03: ECRS 2024: 366 days, mean of the daily means USD 8.2325 per MW per hour; 2023: 205 days held, from 2023-06-10 to 2023-12-31

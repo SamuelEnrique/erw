@@ -67,8 +67,54 @@ def read_question(question):
     return (hubs[0] if hubs else "HB_HUBAVG"), bool(hubs), month, (years[0] if years and not month else None), lead
 
 
+def _not_read(question):
+    """NoData for what the question asks and this answer does not give, read from the question alone, before any table."""
+    ql = (question or "").lower()
+    # chain 910 (session 23021, the fifth twenty's e05 to e07): one period's figures are not a figure for each month, the second-highest
+    # price is not the highest, and a count of how often something happened needs a level in USD per MWh
+    each = re.search(r"\b(?:each|every) (?:month|day|week|hour|quarter)\b|\bmonth by month\b|\bby month\b|\bmonthly\b|\bdaily\b|\bday by day\b", ql)
+    if each:
+        raise NoData(f"the question asks for \"{each.group(0)}\"; this answer gives one period's figures (a month or a year), not a figure for each "
+                     "part of it")
+    rank = re.search(r"\b(second|third|fourth|fifth|\d+(?:st|nd|rd|th))[- ](?:highest|largest|dearest)\b|\btop (?:\d+|two|three|five|ten)\b", ql)
+    if rank:
+        raise NoData(f"the question asks for \"{rank.group(0)}\"; this answer holds a period's highest price and its time, and no other rank")
+    if re.search(r"\b(how often|how many times)\b", ql) and threshold_of(question) is None and not re.search(
+            r"below zero|negative|under zero|less than zero", ql):
+        raise NoData("the question counts how often something happened to the price and names no level in USD per MWh; this answer counts the "
+                     "intervals and hours above a level named in dollars, or below zero")
+
+
+# chain 910 (session 23046): "the summer of 2025" is read as June, July and August of that year, whole, in Central prevailing time, as the
+# CAISO hub answer reads it since session 23039, and the card says so each time. One season only: a winter straddles two years and the
+# question does not say which, so winter, spring and autumn are refused by name here (and by the engine's list of conditions, where it is)
+SUMMER_MONTHS = (6, 7, 8)
+SUMMER_WORDS = "June, July and August"
+CONDITIONS_READ = (r"\bsummers?\b",)
+
+
+def summer_asked(question):
+    q = " " + re.sub(r"\s+", " ", re.sub(r"[^a-z0-9 ]+", " ", (question or "").lower())) + " "
+    other = re.search(r" (winter|spring|autumn)s? ", q)
+    if other:
+        raise NoData(f"the question names a season this answer does not read ({other.group(1)}); it reads a whole month or year, or the summer of a "
+                     f"year named, as {SUMMER_WORDS} of that year")
+    if not re.search(r" summers? ", q):
+        return False
+    if re.search(r" (?:last|this|next|past|each|every) summers? | summers (?:of|since|from) | summer (?:peak|months? of (?!june)) ", q):
+        raise NoData("the question names a summer this answer does not read (last, this, each summer, or a part of one); it reads the summer of a year "
+                     f"named, as {SUMMER_WORDS} of that year")
+    return True
+
+
 def compute(in_dir=None, question=None):
+    _not_read(question)
+    summer = summer_asked(question)
     hub, named, month, year, lead = read_question(question)
+    if summer and month:
+        raise NoData(f"the question names a summer and a month; this answer reads one month, one year, or the summer of a year as {SUMMER_WORDS}")
+    if summer and not year:
+        raise NoData(f"the question names a summer and no year; this answer reads the summer of a year named, as {SUMMER_WORDS} of that year")
     d = read_table("ercot_all_hub_prices_history", in_dir, usecols=["entity", "variable", "ts_utc", "value", "retrieved_at"],
                    keep=lambda c: c["entity"] == f"ercot:{hub}")
     if d.empty:
@@ -82,15 +128,29 @@ def compute(in_dir=None, question=None):
         b = pd.Timestamp((p + 1).start_time).tz_localize(TZ)
         return a, b
 
-    def whole(p):
-        a, b = span(p)
+    def whole_between(a, b):
         hours = (b - a) / pd.Timedelta(hours=1)
         nd = ((dam["local"] >= a) & (dam["local"] < b)).sum()
         nr = ((rtm["local"] >= a) & (rtm["local"] < b)).sum()
         return nd >= 0.99 * hours and nr >= 0.99 * hours * 4, int(nd), int(nr), int(hours)
 
+    def whole(p):
+        return whole_between(*span(p))
+
     newest = min(dam["local"].max(), rtm["local"].max())
-    if month or year:
+    per = None
+    if summer:      # session 23046: the season's own hours are what must be held
+        a = pd.Timestamp(f"{year}-{SUMMER_MONTHS[0]:02d}-01", tz=TZ)
+        b = pd.Timestamp(f"{year}-{SUMMER_MONTHS[-1] + 1:02d}-01", tz=TZ)
+        if b > newest:
+            raise NoData(f"the summer of {year} ({SUMMER_WORDS}) is not over in the table (its newest interval held is "
+                         f"{newest.strftime('%Y-%m-%d %H:%M')} Central)")
+        ok, nd, nr, hours = whole_between(a, b)
+        if not ok:
+            raise NoData(f"the table holds {nd:,} day-ahead hours and {nr:,} real-time intervals of the {hours:,} hours of {SUMMER_WORDS} {year}, "
+                         "under 99 percent")
+        kind = f"the summer of the year named, read as {SUMMER_WORDS}"
+    elif month or year:
         per = pd.Period(month, "M") if month else pd.Period(year, "Y")
         if span(per)[1] > newest:
             raise NoData(f"{per.strftime('%B %Y') if month else year} is not over in the table (its newest interval held is {newest.strftime('%Y-%m-%d %H:%M')} Central)")
@@ -105,15 +165,24 @@ def compute(in_dir=None, question=None):
             if per.year < 2015:
                 raise NoData("the table holds no whole month")
         kind = "no period was named: the latest whole month held"
-    a, b = span(per)
-    is_month = per.freqstr.startswith("M")
-    label = per.strftime("%B %Y") if is_month else str(per.year)
+    if summer:
+        is_month, label = False, f"the summer of {year} ({SUMMER_WORDS})"
+    else:
+        a, b = span(per)
+        is_month = per.freqstr.startswith("M")
+        label = per.strftime("%B %Y") if is_month else str(per.year)
     rows = []
     for var, g in (("dam", dam), ("rtm", rtm)):
         g = g[(g["local"] >= a) & (g["local"] < b)].sort_values("t")
         rows += [{"hub": hub, "market": "day-ahead" if var == "dam" else "real-time", "interval_start_utc": r["ts_utc"], "usd_mwh": float(r["value"]),
                   "table": TABLES[0], "read": r["retrieved_at"]} for _, r in g.iterrows()]
     words = HUBS[hub][0] + ("" if named else " (no hub was named)")
+    # chain 910 (session 23020, the second thirty's n02): the period's highest price, asked for, leads the card. A day asked for any
+    # other reason ("on which day was it lowest") is not found by this answer, and is refused by name
+    ql = (question or "").lower()
+    highest = bool(re.search(r"\b(highest|maximum|max)\b", ql))
+    if re.search(r"\b(which|what) day\b", ql) and not highest:
+        raise NoData("the question asks for a day; this answer gives a period's mean prices and the time of its highest price, and finds no other day")
     negative = bool(re.search(r"below zero|negative|under zero|less than zero", (question or "").lower()))
     above = threshold_of(question)
     if above is None and ABOVE_WORDS.search((question or "").lower()) and re.search(r"\b(hours?|intervals?|how often|how many times)\b", (question or "").lower()):
@@ -121,7 +190,7 @@ def compute(in_dir=None, question=None):
     for r in rows:
         r["threshold_usd"] = above
     return rows, {"tables": [table_line(t_, in_dir) for t_ in TABLES], "hub": hub, "words": words, "label": label, "kind": kind, "lead": lead, "is_month": is_month,
-                  "negative": negative, "above": above,
+                  "negative": negative, "above": above, "highest": highest,
                   "asks": f"What were the mean day-ahead and real-time prices at {words} over {label}, and the gap between them? ({kind})"}
 
 
@@ -131,9 +200,11 @@ def numbers(rows):
     md = sum(x["usd_mwh"] for x in d) / len(d)
     mr = sum(x["usd_mwh"] for x in r_) / len(r_)
     hi = max(r_, key=lambda x: x["usd_mwh"])
+    hd = max(d, key=lambda x: x["usd_mwh"])      # session 23020: the highest day-ahead hour, beside the highest real-time interval
     # chain 840 (window 2's row BW54, the same fault here): the means and their gap unrounded, each printed once
     return {"dam_hours": len(d), "rtm_intervals": len(r_), "dam_mean_usd": md, "rtm_mean_usd": mr,
             "gap_usd": md - mr, "rtm_max_usd": hi["usd_mwh"], "rtm_max_interval_utc": hi["interval_start_utc"],
+            "dam_max_usd": hd["usd_mwh"], "dam_max_hour_utc": hd["interval_start_utc"],
             "rtm_negative_intervals": sum(1 for x in r_ if x["usd_mwh"] < 0),
             # chain 840 (D2, window 2's row BW23): hours below zero said three ways, never as intervals added as fractions of an hour
             "rtm_hours_any_negative": len({x["interval_start_utc"][:13] for x in r_ if x["usd_mwh"] < 0}),
@@ -186,6 +257,12 @@ def card(rows, meta, n):
     if not meta.get("negative") and meta.get("above") is None:
         sub += (f", so day-ahead ran USD {fmt(abs(n['gap_usd']), 2)} {way} real-time" if n["gap_usd"] else ", level with each other")
     max_local = pd.Timestamp(n["rtm_max_interval_utc"]).tz_convert(TZ).strftime("%d %B %Y, %H:%M").lstrip("0")
+    if meta.get("highest") and not meta.get("negative") and meta.get("above") is None:      # session 23020 (n02): the highest price asked for
+        dam_local = pd.Timestamp(n["dam_max_hour_utc"]).tz_convert(TZ).strftime("%d %B %Y, %H:%M").lstrip("0")
+        rt = f"the highest real-time price at {w} was USD {fmt(n['rtm_max_usd'], 2)} per MWh, in the 15-minute interval beginning {max_local} Central"
+        da = f"the highest day-ahead price at {w} was USD {fmt(n['dam_max_usd'], 2)} per MWh, in the hour beginning {dam_local} Central"
+        first, second = (da, rt) if meta["lead"] == "dam" else (rt, da)
+        sub = f"In {lab}, {first}; {second.replace(' at ' + w, '', 1)}"
     why = (f"ERCOT's settlement point prices at the hub ({meta['hub']}), as the warehouse holds them: the plain mean of the {fmt(n['dam_hours'], 0)} day-ahead "
            f"hours and of the {fmt(n['rtm_intervals'], 0)} real-time 15-minute intervals of {lab} in Central prevailing time ({meta['kind']}); not weighted "
            f"by load. The highest real-time interval was USD {fmt(n['rtm_max_usd'], 2)}, beginning {max_local} Central; "
@@ -219,6 +296,7 @@ print("dam_mean_usd=%%.3f" %% da.mean())
 print("rtm_mean_usd=%%.3f" %% rt.mean())
 print("gap_usd=%%.3f" %% (da.mean() - rt.mean()))
 print("rtm_max_usd=%%.3f" %% rt.max())
+print("dam_max_usd=%%.3f" %% da.max())
 print("rtm_negative_intervals=%%d" %% (rt < 0).sum())
 r = d[d["market"] == "real-time"].assign(h=lambda x: x["interval_start_utc"].str[:13])
 print("rtm_hours_any_negative=%%d" %% r.loc[r["usd_mwh"] < 0, "h"].nunique())
@@ -254,7 +332,51 @@ SOURCE_PATH = os.path.abspath(__file__)
 
 # chain 840 (the sixth twenty): a median, or a size threshold, is not the card's figure
 AVOID = tuple(globals().get("AVOID", ())) + ("median", "percentile", "quartile")
+# chain 910 (session 23020): the highest price and its day are read (compute, card); the lowest, a peak and a spike stay not taken
+AVOID = tuple(a for a in AVOID if a not in ("highest", "maximum", "which day", "what day"))
 
 
 # chain 840 (window 2's row BW60): the question the refusal offers for this card, answered as typed (ASKS lists its choices)
 EXAMPLE = "What was the mean day-ahead and real-time price at ERCOT's North hub over 2025, and the gap between them?"
+
+
+# chain 910 (session 23014): side by side (engine.side_by_side). The four hubs a question names by one word are this answer's
+# interchangeable entities (the hub average and the bus average are not: they are read from two words). The one number the
+# hubs are compared on depends on the question: the count below zero or above its threshold when it counts hours (the
+# day-ahead hours when it names day-ahead alone; else the clock hours whose mean real-time price was below zero or above
+# it: ERCOT's real-time price is one of 15-minute intervals, and of the card's three counts the hour's mean is the one that
+# is a price of an hour), the day-ahead mean, the real-time mean or the gap when it names one; and no card when it names none
+SIDES = ("north", "houston", "south", "west")
+
+
+def SIDE_NUMBER(question, meta, n):      # noqa: N802
+    lab, dam = meta["label"], meta["lead"] == "dam"
+    if meta.get("negative"):
+        return (("dam_hours_negative", f"Hours of {lab} with a day-ahead price below zero", "hours", 0) if dam else
+                ("rtm_hours_mean_negative", f"Clock hours of {lab} whose mean real-time price was below zero", "hours", 0))
+    if meta.get("above") is not None:
+        x = fmt(meta["above"], 0 if float(meta["above"]).is_integer() else 2)
+        return (("dam_hours_above", f"Hours of {lab} with a day-ahead price above USD {x} per MWh", "hours", 0) if dam else
+                ("rtm_hours_mean_above", f"Clock hours of {lab} whose mean real-time price was above USD {x} per MWh", "hours", 0))
+    if meta.get("highest"):      # session 23020: the highest price of the period, the day-ahead hour when day-ahead alone is named
+        return (("dam_max_usd", f"Highest hourly day-ahead price of {lab}", "USD {} per MWh", 2) if dam else
+                ("rtm_max_usd", f"Highest 15-minute real-time price of {lab}", "USD {} per MWh", 2))
+    if meta["lead"] == "both":
+        raise NoData("the question does not say which figure to set side by side: the day-ahead mean, the real-time mean or the gap between them")
+    return {"dam": ("dam_mean_usd", f"Mean day-ahead price over {lab}", "USD {} per MWh", 2),
+            "rtm": ("rtm_mean_usd", f"Mean real-time price over {lab}", "USD {} per MWh", 2),
+            "gap": ("gap_usd", f"Day-ahead mean less real-time mean over {lab}", "USD {} per MWh", 2)}[meta["lead"]]
+
+
+# chain 910 (session 23021, the fifth twenty's e07): a price cap is not a level this answer reads
+AVOID = tuple(globals().get("AVOID", ())) + ("price cap", "offer cap", " the cap", "ceiling", "scarcity", "ordc")
+
+
+# chain 910 (session 23024): this answer reads one year at a time, so a question that sets one year against another ("in 2025, against
+# 2024") is asked once a year and given one card (engine.sides_named, after the entity sides)
+YEAR_SIDES = True
+
+
+# chain 910 (session 23036, the fifth thirty's ga01): "how much cheaper was day-ahead power at the West hub than at the North hub" names a price
+# by its comparative; the engine sets the two hubs side by side on the mean the question names (engine.THAN)
+MATCH = MATCH[:2] + [tuple(MATCH[2]) + ("cheaper", "dearer", "more expensive", "less expensive", "costlier", "pricier")]
