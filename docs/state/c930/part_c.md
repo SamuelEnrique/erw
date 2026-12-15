@@ -17,6 +17,8 @@ test runs with no key. Kept current as the tries go.
   and `RESEARCH_GENERAL=off`; then `runs/c930/packet.py` for a niche (no key: a stand-in researcher) to read the writer's
   four calls word for word before spending on a model. At about 19:25 UTC on 15 December a packet for time to connect built
   so from the branch with every change to C97 (`exit=0`, calls A to D, the new words in place, nothing else moved).
+- The writer's packet of every niche from the final code: `docs/state/c930/packets/final/` (its README gives each niche's calls and
+  sources; `runs/c930/final_packets.sh 1`, `2`, `3` builds them again). Read a niche's packet before its paid run.
 - What no change in the tool can give: the warehouse's missing series, by niche, in `gaps.md` ("In short, by niche").
   Two niches wait for a table before the tool writes them at all (the queue's withdrawn total, C32; pellet export
   tonnage, C38).
