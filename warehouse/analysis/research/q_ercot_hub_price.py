@@ -664,3 +664,52 @@ def compute(in_dir=None, question=None):      # noqa: F811
     meta.update({"label": label, "kind": f"the months named, {said} {months[0][:4]}", "is_month": False,
                  "asks": meta["asks"].replace(f"over {meta['label']}", f"over {label}")})
     return rows, meta
+
+
+# chain 910 (session 23126, the thirteenth thirty's of04, a data center developer's "Across July and August 2025, what was the average
+# day-ahead price at ERCOT's West hub between 2 p.m. and 7 p.m. Central?", given no answer: clock words were in AVOID). A daily window
+# between two whole clock hours, read as the flat-load answer reads one (q_flat_load_dollars_tons._window), keeps the day-ahead hours and
+# real-time intervals that start inside it, in Central prevailing time (the clock ERCOT keeps); the window must hold 99 percent of its hours
+# over the period. Its words are taken out of the question before the period is read. Clock words with no window of two clock hours are
+# refused by name (_window); "hour of the day" questions stay the hour answer's (q_ercot_hub_hour)
+from q_flat_load_dollars_tons import _window as _window_126, _CLOCK as _CLOCK_126
+
+AVOID = tuple(a for a in AVOID if a not in (" am ", " pm ", "pm ", " a m ", " p m ", "noon", "midnight"))
+_C126 = _CLOCK_126.pattern.replace("(?<![a-z0-9:.])", "(?<![A-Za-z0-9:.])")
+WINDOW_WORDS = re.compile(rf"(?:\b(?:between|from)\s+)?(?:{_C126})\s*(?:to|until|till|through|and|-)\s*(?:{_C126})"
+                          r"(?:\s+(?:central|ct|cpt|cst|cdt)(?: prevailing)?(?: time)?)?(?:,?\s+(?:each|every) day)?", re.IGNORECASE)
+_compute_126 = compute
+_card_126 = card
+
+
+def compute(in_dir=None, question=None):      # noqa: F811
+    w = _window_126(question)
+    if not w:
+        return _compute_126(in_dir, question)
+    rest = WINDOW_WORDS.sub(" ", question, count=1)
+    rows, meta = _compute_126(in_dir, rest)
+    rows = [r for r in rows if pd.Timestamp(r["interval_start_utc"]).tz_convert(TZ).hour in w["hours"]]
+    days = {pd.Timestamp(r["interval_start_utc"]).tz_convert(TZ).date() for r in rows if r["market"] == "day-ahead"}
+    nd = sum(1 for r in rows if r["market"] == "day-ahead")
+    nr = sum(1 for r in rows if r["market"] == "real-time")
+    if not days:
+        raise NoData(f"no day-ahead hour {w['words']} is held for {meta['label']}")
+    first, last = min(days), max(days)
+    need = ((last - first).days + 1) * len(w["hours"])
+    if nd < 0.99 * need or nr < 0.99 * need * 4:
+        raise NoData(f"{meta['label']} holds {nd:,} day-ahead hours and {nr:,} real-time intervals {w['words']}, of {need:,} hours, under 99 "
+                     "percent")
+    meta.update({"window": w["words"], "window_hours": len(w["hours"]),
+                 "asks": meta["asks"].replace(f"over {meta['label']}", f"{w['words']} Central each day, over {meta['label']}")})
+    return rows, meta
+
+
+def card(rows, meta, n):      # noqa: F811
+    out = _card_126(rows, meta, n)
+    if not meta.get("window"):
+        return out
+    lab = meta["label"]
+    out["subtitle"] = out["subtitle"].replace(f" over {lab}", f" {meta['window']} each day, Central prevailing time, over {lab}", 1)
+    out["why"] += (f" Only the day-ahead hours and real-time intervals that start {meta['window']}, Central prevailing time, are read: "
+                   f"{fmt(meta['window_hours'], 0)} hours a day.")
+    return out
