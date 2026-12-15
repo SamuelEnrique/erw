@@ -1,0 +1,12 @@
+# Energy Research Warehouse (ERW): Research, BATTERY STORAGE OPERATING AT EACH YEAR'S END
+# The question as typed: How many MW of battery storage were operating in the United States at the end of each of the last five years?
+# Computed 2026-12-14T12:02:33Z by warehouse/analysis/research/q_battery_fleet_years.py; method /data/methods/research_typed_questions on the ERW site
+# Table storage_buildout_monthly: publisher EIA; license public; read 2026-12-04
+# Each row names its table and the day its figures were read (the retrieved_at of the rows behind it).
+year,month,kind,area,entity,battery_operating_mw,table,read
+2021,2021-12,year-end,the United States,us:total,5116.3,storage_buildout_monthly,2026-12-04T15:12:12Z
+2022,2022-12,year-end,the United States,us:total,9368.7,storage_buildout_monthly,2026-12-04T15:12:12Z
+2023,2023-12,year-end,the United States,us:total,16601.3,storage_buildout_monthly,2026-12-04T15:12:12Z
+2024,2024-12,year-end,the United States,us:total,27634.3,storage_buildout_monthly,2026-10-03T08:00:34Z
+2025,2025-12,year-end,the United States,us:total,43683.2,storage_buildout_monthly,2026-11-25T15:07:41Z
+2026,2026-10,latest month held,the United States,us:total,56772.2,storage_buildout_monthly,2026-11-25T15:07:41Z

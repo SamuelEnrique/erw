@@ -1,0 +1,15 @@
+card: Over the last twelve months, which ERCOT hub had the widest average daily gap between its four dearest and its four cheapest real-time hours, and how wide was it?
+months 2025-12 to 2026-11 | hours at each end: 4
+days: by hand 365.0000 | card 365.0000 | MATCH
+houston_gap_usd_mwh: by hand 43.4943 | card 43.4943 | MATCH
+north_gap_usd_mwh: by hand 54.8425 | card 54.8425 | MATCH
+south_gap_usd_mwh: by hand 47.2934 | card 47.2934 | MATCH
+west_gap_usd_mwh: by hand 60.8470 | card 60.8470 | MATCH
+widest_gap_usd_mwh: by hand 60.8470 | card 60.8470 | MATCH
+narrowest_gap_usd_mwh: by hand 43.4943 | card 43.4943 | MATCH
+hubs_apart_usd_mwh: by hand 17.3527 | card 17.3527 | MATCH
+widest_hub_widest_day_gap_usd_mwh: by hand 879.8575 | card 879.8575 | MATCH
+widest_hub: by hand West | card West | MATCH
+narrowest_hub: by hand Houston | card Houston | MATCH
+widest_hub_widest_day: by hand 2026-01-25 | card 2026-01-25 | MATCH
+12 figures; ALL MATCH

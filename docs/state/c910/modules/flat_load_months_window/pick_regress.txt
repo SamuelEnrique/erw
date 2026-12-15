@@ -1,0 +1,74 @@
+questions: 482 | files and stored answers read | picks moved by this change: 4
+MOVED thirty_e_c910:gc03: none (none) -> flat_load_dollars_tons
+       How many tons of CO2 would a 100 MW load that ran only from 10 a.m. to 4 p.m. have carried in CAISO in 2025?
+MOVED thirty_f_c910:hc01: none (place) -> flat_load_dollars_tons
+       For a 200 MW data center running around the clock, which was cheaper for day-ahead energy in 2025, ERCOT or CAISO, and which carried less CO2?
+MOVED thirty_f_c910:hc02: none (none) -> flat_load_dollars_tons
+       How many tons of CO2 would a constant 50 MW load have added in ERCOT in 2025 at the marginal rate, compared with the average rate?
+MOVED twenty_c_c910:k09: none (none) -> flat_load_dollars_tons
+       What did a 300 MW load running only from 9 am to 5 pm pay for day-ahead energy in ERCOT in 2025?
+
+questions that name a data center: 18 | moved: 1
+  sixty_c840:d10: none (none) -> none (none)
+       How many policy actions about data centers does the warehouse record?
+  sixty_c840:s08: none (none) -> none (none)
+       How many data center projects does the warehouse list in Virginia?
+  thirty_b_c910:g07: none (none) -> none (none)
+       What does a 100 MW data center pay for delivered power in Phoenix?
+  thirty_b_c910:w05: none (none) -> none (none)
+       How many gigawatts of data centers were announced in the United States in 2026?
+  thirty_c910:b07: none (none) -> none (none)
+       What would a 100 MW data center pay for power in Northern Virginia against Dallas?
+  thirty_c910:i02: datacenter_construction_growth -> datacenter_construction_growth
+       How many dollars went into private data center construction in the last twelve months, against the twelve before?
+  thirty_c910:i04: none (none) -> none (none)
+       How many data center projects in the ERW's tracker name on-site gas as their power source, against nuclear?
+  thirty_c910:i05: none (none) -> none (none)
+       How many dollars of energy deals with an AI lab or a data center operator as the buyer were announced in each quarter of 2026?
+  thirty_c_c910:u01: datacenter_construction_growth -> datacenter_construction_growth
+       How fast did US private spending on data center construction grow over the last twelve months?
+  thirty_d_c910:fc01: flat_load_dollars_tons -> flat_load_dollars_tons
+       What would a flat 250 MW data center load have paid for day-ahead energy in ERCOT against CAISO in 2025, and how many tons of CO2 would it have carried at the average rate and at the marginal rate?
+  thirty_e_c910:gd05: none (none) -> none (none)
+       How many MW of data center projects were announced in Texas in 2026?
+  thirty_f_c910:hc01: none (place) -> flat_load_dollars_tons   MOVED
+       For a 200 MW data center running around the clock, which was cheaper for day-ahead energy in 2025, ERCOT or CAISO, and which carried less CO2?
+  thirty_f_c910:hc06: none (none) -> none (none)
+       What does power cost a data center in Northern Virginia?
+  thirty_f_c910:hd05: none (none) -> none (none)
+       How many MW of data center projects were announced in Texas in 2026?
+  twenty_c840c:y06: none (none) -> none (none)
+       Has Florida passed a law requiring data centers to pay for their own grid upgrades?
+  twenty_d_c910:p17: none (none) -> none (none)
+       How fast did US private spending on data center construction grow in each of the last three years?
+  twenty_d_c910:p18: none (none) -> none (none)
+       How much of the large load ERCOT has approved to energize is data centers?
+  stored_questions:9: datacenter_construction_growth -> datacenter_construction_growth
+       How fast is US private spending on data center construction growing?
+
+questions the flat-load answer takes now: 20
+  thirty_b_c910:g01: as before (the whole period)
+  thirty_c910:b01: as before (the whole period)
+  thirty_c910:b02: as before (the whole period)
+  thirty_c_c910:z02: as before (the whole period)
+  thirty_c_c910:z03: as before (the whole period)
+  thirty_d_c910:fc01: as before (the whole period)
+  thirty_d_c910:fc02: as before (the whole period)
+  thirty_d_c910:fc04: as before (the whole period)
+  thirty_d_c910:fc06: as before (the whole period)
+  thirty_e_c910:gc01: as before (the whole period)
+  thirty_e_c910:gc02: CHANGED read: refused: span (which month) -> by month
+       Which month of 2025 cost a flat 100 MW load the most at day-ahead prices in ERCOT?
+  thirty_e_c910:gc03: CHANGED read: not this answer's (none (none)) -> a daily window from 10 a.m. to 4 p.m.
+       How many tons of CO2 would a 100 MW load that ran only from 10 a.m. to 4 p.m. have carried in CAISO in 2025?
+  thirty_f_c910:hc01: CHANGED read: not this answer's (none (place)) -> the whole period
+       For a 200 MW data center running around the clock, which was cheaper for day-ahead energy in 2025, ERCOT or CAISO, and which carried less CO2?
+  thirty_f_c910:hc02: CHANGED read: not this answer's (none (none)) -> the whole period
+       How many tons of CO2 would a constant 50 MW load have added in ERCOT in 2025 at the marginal rate, compared with the average rate?
+  twenty_c910:n01: as before (the whole period)
+  twenty_c910:n02: as before (refused: span (summer))
+  twenty_c910:n03: as before (the whole period)
+  twenty_c_c910:k09: CHANGED read: not this answer's (none (none)) -> a daily window from 9 a.m. to 5 p.m.
+       What did a 300 MW load running only from 9 am to 5 pm pay for day-ahead energy in ERCOT in 2025?
+  twenty_c_c910:k10: as before (refused: real-time prices)
+  twenty_c_c910:k11: as before (the whole period)

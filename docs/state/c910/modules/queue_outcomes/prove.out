@@ -1,0 +1,60 @@
+== queue_outcomes: the three wordings
+wording 1: Of the projects that have left ERCOT's interconnection queue, what share reached operation and what share withdrew?
+   picked by: queue_outcomes | python_all_matched: True (17 numbers printed) | Stata: not run here (no Stata on this machine)
+   answers: Of the projects that had left ERCOT's interconnection queue by the end of 2025 (Berkeley Lab's Queued Up file, 2026 edition), what share reached operation and what share withdrew, by count and by MW?
+   subtitle: Of the 1,771 projects that had left ERCOT's interconnection queue by the end of 2025, 34.6% had reached operation and 65.4% had withdrawn (Berkeley Lab's Queued Up file)
+wording 2: What percent of the projects no longer active in ERCOT's interconnection queue are operating, and what percent withdrew?
+   picked by: queue_outcomes | python_all_matched: True (17 numbers printed) | Stata: not run here (no Stata on this machine)
+   answers: Of the projects that had left ERCOT's interconnection queue by the end of 2025 (Berkeley Lab's Queued Up file, 2026 edition), what share reached operation and what share withdrew, by count and by MW?
+   subtitle: Of the 1,771 projects that had left ERCOT's interconnection queue by the end of 2025, 34.6% had reached operation and 65.4% had withdrawn (Berkeley Lab's Queued Up file)
+wording 3: In Texas, what fraction of the interconnection queue requests that exited the queue were built, and what fraction were withdrawn?
+   picked by: queue_outcomes | python_all_matched: True (17 numbers printed) | Stata: not run here (no Stata on this machine)
+   answers: Of the projects that had left ERCOT's interconnection queue by the end of 2025 (Berkeley Lab's Queued Up file, 2026 edition), what share reached operation and what share withdrew, by count and by MW?
+   subtitle: Of the 1,771 projects that had left ERCOT's interconnection queue by the end of 2025, 34.6% had reached operation and 65.4% had withdrawn (Berkeley Lab's Queued Up file)
+three wordings: all picked by queue_outcomes: True; numbers equal: True; every Python file matched: True; RESULT PASS
+numbers of the card that are figures and that the Python file did not print: []
+
+== the question of the thirty, l06 (expected: unsure): Of the projects that have left ERCOT's interconnection queue, what share reached operation and what share withdrew?
+   it is wording 1 as typed: True; EXAMPLE is the same: True
+   why: Berkeley Lab's Queued Up data file, 2026 edition (lbnl_interconnection_queue: the queues as they stood at the end of 2025, not today's), its region ERCOT: the requests whose status is operating (Berkeley Lab's "operational") or withdrawn have left the queue. By count, 613 operating and 1,158 withdrawn; by MW, 95,296 MW operating (26.7%) and 261,975 MW withdrawn (73.3%), capacity_mw summed as the file gives it. The 1,796 still active and 190 suspended (447,325 MW together) are in neither share: they have not left. 1 of the requests that left carries a negative capacity in the file, summed as given. A share of the projects that left is not the chance that a project entering the queue today is built: the requests still waiting may end otherwise, and earlier requests met other rules, costs and study queues. Left out: how long each took, what each cost, and why a request withdrew.
+   source: Source: Berkeley Lab, ERW table lbnl_interconnection_queue, read 2026-10-02.
+   chart: {"kind": "bars_free", "x": ["Reached operation", "Withdrew", "Still active", "Suspended"], "x_label": "Status at the end of 2025, projects of ERCOT's interconnection queue", "series": [{"name": "Projects", "type": "bar", "unit": "projects", "values": [613, 1158, 1796, 190]}], "y_left_label": "projects", "decimals": 0}
+   callouts: [{"label": "ERCOT, projects that left the queue, by count", "before": {"period": "reached operation", "text": "613 (34.6%)"}, "after": {"period": "withdrew", "text": "1,158 (65.4%)"}, "unit": ""}, {"label": "ERCOT, projects that left the queue, by MW", "before": {"period": "reached operation", "text": "95.3 GW (26.7%)"}, "after": {"period": "withdrew", "text": "262.0 GW (73.3%)"}, "unit": ""}]
+   numbers: {"left": 1771, "operating": 613, "withdrawn": 1158, "operating_share_pct": 34.613213, "withdrawn_share_pct": 65.386787, "left_mw": 357271.06, "operating_mw": 95296.18, "withdrawn_mw": 261974.88, "operating_mw_share_pct": 26.673356, "withdrawn_mw_share_pct": 73.326644, "active": 1796, "suspended": 190, "unknown": 0, "still_mw": 447324.94, "hybrids": 19, "unsplit": 19, "negative": 1}
+
+== questions it must not answer
+REFUSED by the engine before any module (held: ['NYISO']): Of the projects that have left NYISO's interconnection queue, what share reached operation and what share withdrew?
+REFUSED by the engine before any module (held: ['MISO']): Of the projects that have left MISO's interconnection queue, what share reached operation and what share withdrew?
+REFUSED by the engine before any module (held: ['ISO-NE']): Of the projects that have left New England's interconnection queue, what share reached operation and what share withdrew?
+REFUSED by the engine before any module (none: ["PJM's prices and queues are not in the tables the ERW answers from"]): Of the projects that have left PJM's interconnection queue, what share reached operation and what share withdrew?
+REFUSED by the engine before any module (place: ['Of the projects that have left the interconnection queue of ERCOT, CAISO, the Southwest Power Pool, or the non-ISO West or Southeast, what share reached operation and what share withdrew, by count and by MW (a fuel and a year of entry if named)?', 'florida']): Of the projects that have left Florida's interconnection queue, what share reached operation and what share w
+REFUSED by queue_outcomes: Of the projects that left ERCOT's interconnection queue in 2023, what share reached operation and what share withdrew?
+      The warehouse holds no table that answers this question as it is asked. Not held: the question names 2023 without saying the projects entered the queue in it; this answer reads the file as it stands (the queues at the end of 2025), for every year of entry or for one ("that entered the queue in 2023"), not the year a project left and not the queue as of a year.
+REFUSED by queue_outcomes: Of the hydro projects that have left ERCOT's interconnection queue, what share reached operation and what share withdrew?
+      The warehouse holds no table that answers this question as it is asked. Not held: the question names hydro; this answer reads battery, solar, wind, gas and nuclear projects, or all.
+REFUSED by queue_outcomes: Of the projects that have left ERCOT's and CAISO's interconnection queues, what share reached operation and what share withdrew?
+      The warehouse holds no table that answers this question as it is asked. Not held: the question names no grid this answer reads (ERCOT, CAISO, the Southwest Power Pool, the West or the Southeast), or more than one.
+REFUSED by the engine before any module (none: no module matches): What is the chance that a project in ERCOT's interconnection queue gets built, as a share?
+LEFT to interconnection_time: Of the projects that have left ERCOT's interconnection queue, what share reached operation, and how long did they wait?
+LEFT to queue_mw: How many projects, and how many MW, are active in ERCOT's interconnection queue?
+LEFT to queue_mw: How many MW of solar projects have withdrawn from CAISO's interconnection queue?
+LEFT to interconnection_time: How long did projects take from interconnection request to commercial operation in ERCOT?
+
+== what else it reads from a question
+queue_outcomes | matched True: Of the solar projects that have left ERCOT's interconnection queue, what share reached operation and what share withdrew?
+      Of the 549 solar projects that had left ERCOT's interconnection queue by the end of 2025, 23.5% had reached operation and 76.5% had withdrawn (Berkeley Lab's Queued Up file)
+      answers: Of the solar projects that had left ERCOT's interconnection queue by the end of 2025 (Berkeley Lab's Queued Up file, 2026 edition), what share reached operation and what share withdrew, by count and by MW?
+queue_outcomes | matched True: Of the battery projects that have left CAISO's interconnection queue, what share reached operation and what share withdrew?
+      Of the 1,102 battery projects that had left CAISO's interconnection queue by the end of 2025, 6.1% had reached operation and 93.9% had withdrawn (Berkeley Lab's Queued Up file)
+      answers: Of the battery projects that had left CAISO's interconnection queue by the end of 2025 (Berkeley Lab's Queued Up file, 2026 edition), what share reached operation and what share withdrew, by count and by MW?
+queue_outcomes | matched True: Of the projects that entered ERCOT's interconnection queue in 2018, what share reached operation and what share withdrew?
+      Of the 122 projects that entered ERCOT's interconnection queue in 2018 and had left by the end of 2025, 36.9% had reached operation and 63.1% had withdrawn (Berkeley Lab's Queued Up file)
+      answers: Of the projects that entered ERCOT's interconnection queue in 2018 and had left by the end of 2025 (Berkeley Lab's Queued Up file, 2026 edition), what share reached operation and what share withdrew, by count and by MW?
+queue_outcomes | matched True: Of the projects that have left the Southwest Power Pool's interconnection queue, what share reached operation and what share withdrew?
+      Of the 2,145 projects that had left the Southwest Power Pool's interconnection queue by the end of 2025, 13.9% had reached operation and 86.1% had withdrawn (Berkeley Lab's Queued Up file)
+      answers: Of the projects that had left the Southwest Power Pool's interconnection queue by the end of 2025 (Berkeley Lab's Queued Up file, 2026 edition), what share reached operation and what share withdrew, by count and by MW?
+queue_outcomes | matched True: Of the projects that have left the interconnection queues of the West, what share reached operation and what share withdrew?
+      Of the 6,240 projects that had left the interconnection queues of the West outside the ISOs by the end of 2025, 15.4% had reached operation and 84.6% had withdrawn (Berkeley Lab's Queued Up file)
+      answers: Of the projects that had left the interconnection queues of the West outside the ISOs by the end of 2025 (Berkeley Lab's Queued Up file, 2026 edition), what share reached operation and what share withdrew, by count and by MW?
+
+== the stored files of the EXAMPLE question: ['engine_log.txt', 'erw_2026_research_queue_outcomes.csv', 'handcheck.out', 'prove.out', 'queue_outcomes.do', 'queue_outcomes.json', 'queue_outcomes.py', 'three_wordings.json']

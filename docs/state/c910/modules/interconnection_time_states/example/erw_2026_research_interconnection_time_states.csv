@@ -1,0 +1,647 @@
+# Energy Research Warehouse (ERW): Research, FROM INTERCONNECTION REQUEST TO OPERATION, BY STATE OR COUNTY
+# The question as typed: In which states did projects take longest from interconnection request to commercial operation?
+# Computed 2026-12-14T22:10:25Z by warehouse/analysis/research/q_interconnection_time_states.py; method /data/methods/research_typed_questions on the ERW site
+# Table interconnection_durations: publisher Berkeley Lab; license public; read 2026-10-02
+# Each row names its table and the day its figures were read (the retrieved_at of the rows behind it).
+entity,name,grid,state,county,place,fuel,mw,request_date,operation_date,operation_year,months,mode,asked,top_n,order,floor,table,read
+lbnl:SOCO:IC-1114,Central Alabama Generating Station,Southeast,AL,Autauga,AL,Gas,951.0,2023-01-10,2025-02-25,2025,25.5,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:SOCO:IC-733,Black Bear Solar,Southeast,AL,Montgomery,AL,Solar,100.0,2018-09-04,2023-11-08,2023,62.1,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:CAISO:1171,MCFARLAND SOLAR,CAISO,AZ,Yuma,AZ,Solar+Battery,935.0,2015-04-30,2025-04-09,2025,119.3,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:CAISO:1189,SUN STREAMS SOLAR 2,CAISO,AZ,Maricopa,AZ,Solar,150.0,2015-04-30,2021-06-25,2021,73.9,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:CAISO:1291,MESQUITE SOLAR 4,CAISO,AZ,Maricopa,AZ,Solar+Battery,62.5,2016-05-02,2024-01-26,2024,92.8,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:SRP:Q46,Q46,West,AZ,Maricopa,AZ,Battery,25.0,2018-08-17,2021-05-31,2021,33.4,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:SRP:Q55,Q55,West,AZ,Pinal,AZ,Solar+Battery,250.0,2019-01-13,2023-06-30,2023,53.5,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:SRP_ANPP:Q21,Q21,West,AZ,Maricopa,AZ,Solar,150.0,2016-01-28,2021-12-31,2021,71.1,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:SRP_ANPP:Q23,Q23,West,AZ,Maricopa,AZ,Solar+Battery,182.5,2016-06-14,2023-09-30,2023,87.5,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:CAISO:1010,DYER SUMMIT WIND REPOWER,CAISO,CA,San Joaquin,CA,Wind,46.1,2014-04-30,2022-04-05,2022,95.2,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:CAISO:1027,BLACKBRIAR,CAISO,CA,Fresno,CA,Battery,20.0,2014-04-30,2023-09-15,2023,112.5,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:CAISO:1097,BEAR CANYON ENERGY STORAGE,CAISO,CA,Lake,CA,Battery,13.25,2015-04-30,2024-07-24,2024,110.8,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:CAISO:1103,CENTRAL 40,CAISO,CA,Stanislaus,CA,Solar,40.0,2015-04-30,2021-02-23,2021,69.8,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:CAISO:1109,NORTH CENTRAL VALLEY,CAISO,CA,San Joaquin,CA,Battery,132.0,2015-04-30,2023-08-30,2023,100.0,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:CAISO:1111,BLACK DIAMOND ENERGY STORAGE,CAISO,CA,Contra Costa,CA,Battery,200.0,2015-04-30,2022-03-17,2022,82.6,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:CAISO:1117,AQUAMARINE WESTSIDE,CAISO,CA,Kings,CA,Solar,250.0,2015-04-30,2021-12-08,2021,79.3,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:CAISO:1120,CHESTNUT WESTSIDE,CAISO,CA,Kings,CA,Solar+Battery,287.0,2015-04-30,2023-12-14,2023,103.5,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:CAISO:1136,WESTLANDS ALMOND,CAISO,CA,Kings,CA,Solar,19.88,2015-04-30,2023-09-26,2023,100.9,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:CAISO:1139,WESTLANDS SOLAR BLUE,CAISO,CA,Kings,CA,Solar+Battery,477.03999999999996,2015-04-30,2023-12-13,2023,103.5,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:CAISO:1158,SLATE,CAISO,CA,Kings,CA,Solar+Battery,617.2,2015-04-30,2022-03-15,2022,82.5,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:CAISO:1170,GATEWAY ENERGY STORAGE,CAISO,CA,San Diego,CA,Battery,250.0,2015-04-30,2025-04-22,2025,119.8,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:CAISO:119,VOYAGER WIND 2,CAISO,CA,Kern,CA,Wind,500.0,2006-08-08,2021-04-26,2021,176.6,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:CAISO:1191,VALLEY CENTER ENERGY STORAGE,CAISO,CA,San Diego,CA,Battery,119.0,2015-04-30,2021-12-16,2021,79.6,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:CAISO:1192,CRIMSON,CAISO,CA,Riverside,CA,Battery,350.0,2015-04-30,2022-10-28,2022,90.0,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:CAISO:1196,ARLINGTON,CAISO,CA,Riverside,CA,Solar+Battery,651.9,2015-04-30,2023-10-20,2023,101.7,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:CAISO:1198,QUARTZITE SOLAR 8,CAISO,CA,Riverside,CA,Solar+Battery,225.0,2015-04-30,2024-12-17,2024,115.6,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:CAISO:1200,VICTORY PASS SOLAR,CAISO,CA,Riverside,CA,Solar+Battery,250.0,2015-04-30,2024-03-26,2024,106.9,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:CAISO:1211,ROSAMOND SOUTH EAST,CAISO,CA,Kern,CA,Solar+Battery,192.0,2015-04-30,2025-08-12,2025,123.4,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:CAISO:1215,ANTELOPE VALLEY COMPLEX,CAISO,CA,Kern,CA,Solar+Battery,170.0,2015-04-30,2025-05-08,2025,120.3,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:CAISO:1244,PROXIMA SOLAR,CAISO,CA,Stanislaus,CA,Solar+Battery,352.0,2016-05-02,2024-06-11,2024,97.3,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:CAISO:1259,NORTHERN ORCHARD SOLAR 2,CAISO,CA,Kern,CA,Solar,50.0,2016-05-02,2025-04-22,2025,107.7,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:CAISO:1272,CASCADE ENERGY STORAGE,CAISO,CA,San Joaquin,CA,Battery,25.2,2016-05-02,2023-12-14,2023,91.4,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:CAISO:1295,MARVEL,CAISO,CA,Riverside,CA,Battery,405.85,2016-05-02,2024-04-24,2024,95.7,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:CAISO:1302,SOL CATCHER BESS,CAISO,CA,Riverside,CA,Solar+Battery,334.5,2016-05-02,2024-04-02,2024,95.0,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:CAISO:1312,DAGGETT SOLAR 1,CAISO,CA,San Bernardino,CA,Battery,113.5,2016-05-02,2025-09-09,2025,112.3,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:CAISO:1313,DAGGETT SOLAR 2,CAISO,CA,San Bernardino,CA,Solar+Battery,300.0,2016-05-02,2023-11-22,2023,90.7,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:CAISO:1319,WILLY 9,CAISO,CA,Kern,CA,Solar+Battery,338.0,2016-05-02,2025-05-08,2025,108.2,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:CAISO:1324,EDSAN 1,CAISO,CA,Kern,CA,Solar+Battery,384.0,2016-05-02,2023-11-23,2023,90.7,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:CAISO:1325,SAGEBRUSH SOLAR 2,CAISO,CA,Kern,CA,Battery,179.0,2016-05-02,2024-09-16,2024,100.5,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:CAISO:1327,CYCLONE SOLAR,CAISO,CA,Kern,CA,Solar+Battery,65.0,2016-05-02,2025-08-01,2025,111.0,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:CAISO:1329,TROPICO SOLAR,CAISO,CA,Kern,CA,Solar+Battery,152.26600000000002,2016-05-02,2022-12-27,2022,79.8,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:CAISO:1350,PAULSELL SOLAR ENERGY CENTER,CAISO,CA,Stanislaus,CA,Solar+Battery,35.0,2017-05-01,2024-06-20,2024,85.7,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:CAISO:1367,WEST FORD FLAT ENERGY STORAGE,CAISO,CA,Lake,CA,Battery,26.25,2017-05-01,2024-07-25,2024,86.8,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:CAISO:1374,ELKHORN ENERGY STORAGE,CAISO,CA,Monterey,CA,Battery,189.0,2017-05-01,2022-04-07,2022,59.2,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:CAISO:1398,SANDRINI SOL 2,CAISO,CA,Kern,CA,Solar,200.0,2017-05-01,2024-11-05,2024,90.2,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:CAISO:1414,HIGH 5 SOLAR,CAISO,CA,San Bernardino,CA,Solar+Battery,150.0,2017-05-01,2021-12-08,2021,55.3,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:CAISO:1424,EDSAN 2,CAISO,CA,Kern,CA,Solar+Battery,553.0,2017-05-01,2023-11-10,2023,78.3,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:CAISO:1434,TOP GUN ENERGY STORAGE,CAISO,CA,San Diego,CA,Battery,30.0,2017-05-01,2021-06-30,2021,50.0,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:CAISO:1439,WIND WALL MONOLITH 1,CAISO,CA,,CA,Wind,4.96,2018-04-17,2021-03-30,2021,35.4,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:CAISO:1440,WIND WALL MONOLITH 2,CAISO,CA,Kern,CA,Wind,3.7,2018-04-17,2021-03-30,2021,35.4,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:CAISO:1470,CABALLERO STORAGE,CAISO,CA,San Luis Obispo,CA,Battery,106.2,2018-04-16,2025-02-05,2025,81.7,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:CAISO:1472,DALLAS ENERGY STORAGE,CAISO,CA,Monterey,CA,Battery,500.0,2018-04-18,2021-07-28,2021,39.3,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:CAISO:1484,PANOCHE ENERGY CENTER C11,CAISO,CA,Fresno,CA,Gas,427.0,2018-04-16,2024-09-04,2024,76.6,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:CAISO:1516,REXFORD SOLAR FARM,CAISO,CA,Tulare,CA,Solar+Battery,540.0,2018-04-16,2025-11-15,2025,91.0,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:CAISO:1526,QUARTZITE SOLAR 11,CAISO,CA,Riverside,CA,Solar+Battery,225.0,2018-04-16,2024-12-17,2024,80.1,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:CAISO:1531,BATERIA DEL SUR,CAISO,CA,Imperial,CA,Battery,350.0,2018-04-16,2025-07-01,2025,86.5,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:CAISO:1540,PLANO STORAGE,CAISO,CA,Monterey,CA,Battery,365.0,2019-05-07,2023-06-02,2023,48.9,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:CAISO:1641,RAMPA,CAISO,CA,San Bernardino,CA,Battery,100.98,2019-04-15,2024-09-20,2024,65.2,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:CAISO:1669,POME BESS,CAISO,CA,San Diego,CA,Battery,100.0,2019-04-15,2025-09-26,2025,77.4,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:CAISO:1670,PEREGRINE STORAGE,CAISO,CA,San Diego,CA,Battery,200.0,2019-04-15,2025-04-09,2025,71.8,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:CAISO:1675,RESAVA ENERGY STORAGE,CAISO,CA,San Diego,CA,Battery,20.0,2019-04-15,2021-12-16,2021,32.1,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:CAISO:1679,POINT WIND FAST TRACK,CAISO,CA,Kern,CA,Wind,1.62,2020-04-14,2021-03-30,2021,11.5,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:CAISO:1680,RE GARLAND,CAISO,CA,Kern,CA,Solar,5.0,2020-05-13,2021-08-19,2021,15.2,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:CAISO:1829,HIGH DESERT POWER PLANT UPDATE,CAISO,CA,San Bernardino,CA,Gas,100.0,2020-12-14,2021-08-09,2021,7.8,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:CAISO:1834,CHULA VISTA ENERGY CENTER EXPANSION,CAISO,CA,San Diego,CA,Gas,2.8,2021-03-02,2022-05-14,2022,14.4,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:CAISO:193,GENESIS MCCOY,CAISO,CA,Riverside,CA,Solar+Battery,730.0,2007-04-04,2021-06-30,2021,170.9,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:CAISO:365,ALMASOL,CAISO,CA,Riverside,CA,Solar+Battery,507.0,2008-05-12,2022-06-27,2022,169.5,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:CAISO:421,SLOTH,CAISO,CA,Riverside,CA,Solar+Battery,64.5,2008-05-30,2024-03-26,2024,189.9,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:CAISO:576,BLYTHE MESA SOLAR,CAISO,CA,Riverside,CA,Solar+Battery,336.0,2010-02-01,2022-12-22,2022,154.6,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:CAISO:602,CATALINA SOLAR,CAISO,CA,Kern,CA,Solar,145.44,2010-02-01,2022-12-29,2022,154.9,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:CAISO:643W,RE MUSTANG,CAISO,CA,Kings,CA,Solar+Battery,175.0,2010-07-31,2021-10-29,2021,135.0,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:CAISO:643X,RE TRANQUILLITY,CAISO,CA,Fresno,CA,Solar+Battery,272.0,2010-07-31,2022-03-16,2022,139.5,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:CAISO:838,BLUE HORNET SOLAR,CAISO,CA,Imperial,CA,Solar,100.0,2011-03-31,2022-11-04,2022,139.2,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:CAISO:93,VOYAGER WIND,CAISO,CA,Kern,CA,Wind,220.0,2006-03-01,2021-04-26,2021,181.8,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:CAISO:946,NORTHERN ORCHARD SOLAR,CAISO,CA,Kern,CA,Solar+Battery,192.0,2013-04-30,2025-04-22,2025,143.7,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:CAISO:954,FIFTH STANDARD SOLAR,CAISO,CA,Fresno,CA,Solar+Battery,267.0,2013-04-30,2023-09-30,2023,125.0,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:CAISO:965,JAVA SOLAR,CAISO,CA,Kings,CA,Solar,13.5,2013-04-30,2022-11-18,2022,114.6,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:CAISO:968,PALOMAR ENERGY CENTER 2,CAISO,CA,San Diego,CA,Gas,35.0,2013-04-30,2021-07-30,2021,99.0,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:CAISO:971,GARLAND,CAISO,CA,Kern,CA,Solar+Battery,288.0,2013-04-30,2021-08-19,2021,99.6,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:LADWP:Q40,Q40,West,CA,Kern,CA,Solar,100.0,2012-11-29,2024-08-01,2024,140.1,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:LADWP:Q42,Q42,West,CA,Kern,CA,Solar+Battery,225.0,2013-04-02,2024-07-01,2024,135.0,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:LADWP:Q47,Q47,West,CA,Kern,CA,Solar+Battery,350.0,2015-07-30,2024-11-19,2024,111.7,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:LADWP:Q48,Q48,West,CA,Kern,CA,Solar+Battery,350.0,2015-07-30,2023-07-01,2023,95.0,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:TSGT:GI-TC-2021-04,GI-TC-2021-04,West,CO,Las Animas,CO,Solar,40.0,2021-03-15,2024-09-01,2024,41.6,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:TSGT:GI-TC-2021-06,GI-TC-2021-06,West,CO,Logan,CO,Wind,200.0,2021-03-15,2021-10-29,2021,7.5,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:TSGT:GI-TC-2021-07,GI-TC-2021-07,West,CO,Delta,CO,Solar,80.0,2021-03-15,2024-05-01,2024,37.6,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:TSGT:TI-18-0809,TI-18-0809,West,CO,Las Animas,CO,Solar,100.0,2018-08-09,2024-06-01,2024,69.7,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:TSGT:TI-18-0827,TI-18-0827,West,CO,Weld,CO,Wind,145.0,2018-08-27,2022-06-24,2022,45.9,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:Duke:152,152,Southeast,FL,Columbia,FL,Solar,74.9,2016-07-28,2021-02-09,2021,54.4,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:Duke:154,154,Southeast,FL,Gilchrist,FL,Solar,74.5,2016-08-26,2023-09-16,2023,84.7,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:Duke:158,158,Southeast,FL,Hamilton,FL,Solar,74.9,2016-09-27,2021-03-08,2021,53.3,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:Duke:169,169,Southeast,FL,Columbia,FL,Solar,74.5,2016-12-21,2024-04-11,2024,87.7,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:Duke:173,173,Southeast,FL,Levy,FL,Solar,74.5,2016-12-21,2025-09-16,2025,104.8,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:Duke:174,174,Southeast,FL,Gilchrist,FL,Solar,74.5,2016-12-21,2024-04-02,2024,87.4,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:Duke:190A,190A,Southeast,FL,Alachua,FL,Solar,74.9,2017-06-27,2023-04-06,2023,69.3,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:Duke:194,194,Southeast,FL,Manatee,FL,Solar,74.5,2017-08-23,2021-10-26,2021,50.1,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:Duke:195,195,Southeast,FL,Suwannee,FL,Solar,74.9,2017-09-22,2024-06-27,2024,81.1,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:Duke:199,199,Southeast,FL,Citrus,FL,Solar,74.9,2017-09-26,2022-09-16,2022,59.7,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:Duke:210,210,Southeast,FL,Suwannee,FL,Solar,74.9,2017-12-22,2023-04-03,2023,63.3,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:Duke:235,235,Southeast,FL,Gadsden,FL,Solar,74.5,2018-07-17,2024-11-27,2024,76.4,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:Duke:240,240,Southeast,FL,Levy,FL,Solar,74.9,2018-10-12,2023-04-26,2023,54.4,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:Duke:242,242,Southeast,FL,Hernando,FL,Solar,74.9,2018-11-14,2022-06-01,2022,42.5,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:Duke:243,243,Southeast,FL,Hardee,FL,Solar,74.9,2018-11-15,2022-04-29,2022,41.4,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:Duke:253,253,Southeast,FL,Hardee,FL,Solar,74.9,2019-05-01,2022-08-16,2022,39.5,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:Duke:277,277,Southeast,FL,Alachua,FL,Solar,74.9,2020-03-09,2022-12-31,2022,33.7,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:Duke:281,281,Southeast,FL,Bay,FL,Solar,74.9,2020-04-20,2023-04-29,2023,36.3,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:Duke:282,282,Southeast,FL,Bay,FL,Solar,74.9,2020-04-20,2022-05-10,2022,24.6,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:Duke:285,285,Southeast,FL,Gulf,FL,Solar,74.9,2020-04-29,2024-03-26,2024,46.9,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:Duke:288,288,Southeast,FL,Madison,FL,Solar,74.9,2020-10-07,2024-03-21,2024,41.4,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:Duke:295,295,Southeast,FL,Gilchrist,FL,Solar,74.9,2021-09-09,2024-08-28,2024,35.6,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:Duke:306,306,Southeast,FL,Madison,FL,Solar,74.9,2022-04-08,2025-07-12,2025,39.1,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:Duke:318,318,Southeast,FL,Suwannee,FL,Battery,5.0,2022-12-05,2024-12-31,2024,24.9,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:Duke:321,321,Southeast,FL,Sumter,FL,Solar,74.9,2022-12-16,2025-12-01,2025,35.5,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:Duke:330,330,Southeast,FL,Polk,FL,Gas,115.0,2023-07-13,2024-07-25,2024,12.4,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:Duke:334,334,Southeast,FL,Polk,FL,Gas,72.0,2023-07-25,2024-07-26,2024,12.1,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:Duke:345,345,Southeast,FL,Polk,FL,Gas,40.0,2024-01-12,2025-09-01,2025,19.6,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:FPL:203,203,Southeast,FL,Brevard,FL,Solar,74.5,2016-09-27,2021-05-30,2021,56.0,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:FPL:206,206,Southeast,FL,Hendry,FL,Solar,74.5,2016-09-28,2022-01-31,2022,64.1,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:FPL:243,243,Southeast,FL,Broward,FL,Gas,1191.0,2017-03-20,2022-06-01,2022,62.4,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:FPL:248A,248A,Southeast,FL,Jackson,FL,Solar,74.5,2017-04-14,2021-12-31,2021,56.6,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:FPL:253A,253A,Southeast,FL,Escambia,FL,Solar,74.5,2017-05-30,2021-12-31,2021,55.1,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:FPL:255,255,Southeast,FL,Collier,FL,Solar,74.5,2017-06-27,2022-01-31,2022,55.2,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:FPL:262,262,Southeast,FL,Union,FL,Solar,74.5,2017-06-27,2021-02-28,2021,44.1,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:FPL:263,263,Southeast,FL,Palm Beach,FL,Solar,74.5,2017-06-27,2025-01-31,2025,91.2,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:FPL:264,264,Southeast,FL,Miami-Dade,FL,Solar,74.5,2017-06-27,2023-01-31,2023,67.2,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:FPL:265,265,Southeast,FL,Putnam,FL,Solar,74.5,2017-06-27,2024-11-15,2024,88.6,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:FPL:267,267,Southeast,FL,Martin,FL,Solar,74.5,2017-06-27,2024-01-31,2024,79.1,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:FPL:269,269,Southeast,FL,Palm Beach,FL,Solar,74.5,2017-06-27,2021-04-30,2021,46.1,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:FPL:270,270,Southeast,FL,Martin,FL,Solar,74.5,2017-06-27,2024-01-31,2024,79.1,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:FPL:273,273,Southeast,FL,Miami-Dade,FL,Solar,50.0,2017-06-27,2025-01-31,2025,91.2,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:FPL:275,275,Southeast,FL,St. Lucie,FL,Solar,74.5,2017-06-27,2023-01-31,2023,67.2,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:FPL:277,277,Southeast,FL,Hendry,FL,Solar,74.5,2017-06-27,2022-01-31,2022,55.2,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:FPL:278,278,Southeast,FL,Hendry,FL,Solar,74.5,2017-06-27,2024-03-31,2024,81.1,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:FPL:279,279,Southeast,FL,Hendry,FL,Solar,74.5,2017-06-27,2024-01-31,2024,79.1,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:FPL:281,281,Southeast,FL,Okeechobee,FL,Solar,74.5,2017-06-27,2021-06-30,2021,48.1,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:FPL:282,282,Southeast,FL,Okeechobee,FL,Solar,74.5,2017-06-27,2023-01-31,2023,67.2,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:FPL:285,285,Southeast,FL,Indian River,FL,Solar,74.5,2017-06-27,2022-01-31,2022,55.2,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:FPL:286,286,Southeast,FL,Indian River,FL,Solar,74.5,2017-06-27,2021-05-30,2021,47.1,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:FPL:288,288,Southeast,FL,Clay,FL,Solar,74.5,2017-06-27,2021-03-29,2021,45.0,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:FPL:291,291,Southeast,FL,Desoto,FL,Solar,74.5,2017-06-27,2021-03-30,2021,45.1,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:FPL:292,292,Southeast,FL,St. Lucie,FL,Solar,74.5,2017-06-27,2021-02-28,2021,44.1,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:FPL:293,293,Southeast,FL,Nassau,FL,Solar,74.5,2017-06-27,2025-01-31,2025,91.2,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:FPL:294,294,Southeast,FL,Palm Beach,FL,Solar,74.5,2017-06-27,2024-01-31,2024,79.1,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:FPL:297,297,Southeast,FL,Indian River,FL,Solar,74.5,2017-06-27,2024-01-31,2024,79.1,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:FPL:302,302,Southeast,FL,Brevard,FL,Solar,74.5,2017-06-27,2021-03-31,2021,45.1,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:FPL:303,303,Southeast,FL,Martin,FL,Solar,74.5,2017-06-27,2025-01-31,2025,91.2,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:FPL:315,315,Southeast,FL,Clay,FL,Solar,74.5,2017-08-09,2023-01-31,2023,65.7,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:FPL:316,316,Southeast,FL,Clay,FL,Solar,74.5,2017-08-09,2024-01-31,2024,77.7,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:FPL:328A,328A,Southeast,FL,Okaloosa,FL,Solar,74.9,2017-10-31,2024-01-31,2024,75.0,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:FPL:328B,328B,Southeast,FL,Bay,FL,Solar,50.0,2017-12-12,2023-04-30,2023,64.6,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:FPL:334,334,Southeast,FL,St. Lucie,FL,Solar,74.5,2018-02-13,2023-01-31,2023,59.6,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:FPL:336A,336A,Southeast,FL,Santa Rosa,FL,Solar,74.9,2018-03-19,2024-03-31,2024,72.4,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:FPL:337,337,Southeast,FL,Hendry,FL,Solar,74.5,2018-03-21,2024-01-31,2024,70.4,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:FPL:338,338,Southeast,FL,Hendry,FL,Solar,74.5,2018-03-21,2024-11-30,2024,80.4,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:FPL:348A,348A,Southeast,FL,Calhoun,FL,Solar,350.0,2018-06-07,2023-01-31,2023,55.8,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:FPL:348B,348B,Southeast,FL,Gadsden,FL,Solar,74.5,2018-06-11,2023-02-28,2023,56.6,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:FPL:350,350,Southeast,FL,Putnam,FL,Solar,74.5,2018-06-27,2023-06-30,2023,60.1,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:FPL:351,351,Southeast,FL,Putnam,FL,Solar,74.5,2018-06-27,2024-11-30,2024,77.1,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:FPL:352,352,Southeast,FL,St Lucie,FL,Solar,74.5,2018-06-27,2022-01-31,2022,43.2,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:FPL:355,355,Southeast,FL,Brevard,FL,Solar,74.5,2018-07-30,2024-01-31,2024,66.1,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:FPL:356,356,Southeast,FL,Brevard,FL,Solar,74.5,2018-07-30,2025-01-31,2025,78.1,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:FPL:360A,360A,Southeast,FL,Calhoun,FL,Solar,74.5,2018-10-23,2023-01-31,2023,51.3,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:FPL:361,361,Southeast,FL,Manatee,FL,Solar,74.5,2018-12-04,2022-01-31,2022,37.9,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:FPL:362,362,Southeast,FL,Manatee,FL,Solar,74.5,2018-12-04,2024-03-31,2024,63.9,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:FPL:364,364,Southeast,FL,Manatee,FL,Solar,74.5,2018-12-06,2021-05-28,2021,29.7,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:FPL:365,365,Southeast,FL,Manatee,FL,Solar,74.5,2018-12-06,2024-03-31,2024,63.8,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:FPL:366,366,Southeast,FL,Broward,FL,Gas,209.0,2019-02-13,2022-06-01,2022,39.6,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:FPL:366A,366A,Southeast,FL,Calhoun,FL,Solar,74.5,2019-02-21,2025-01-31,2025,71.3,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:FPL:366B,366B,Southeast,FL,Walton,FL,Solar,74.5,2019-02-21,2023-02-28,2023,48.2,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:FPL:366E,366E,Southeast,FL,Escambia,FL,Solar,74.5,2019-05-20,2023-01-31,2023,44.4,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:FPL:367A,367A,Southeast,FL,Calhoun,FL,Solar,74.5,2019-06-20,2023-02-28,2023,44.3,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:FPL:369,369,Southeast,FL,St Lucie,FL,Solar,74.5,2019-06-27,2024-01-31,2024,55.2,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:FPL:369B,369B,Southeast,FL,Escambia,FL,Gas,960.0,2019-07-15,2021-12-01,2021,28.6,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:FPL:369C,369C,Southeast,FL,Walton,FL,Solar,74.5,2019-09-12,2024-03-31,2024,54.6,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:FPL:370,370,Southeast,FL,Putnam,FL,Solar,74.9,2019-09-13,2024-12-04,2024,62.7,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:FPL:371,371,Southeast,FL,Manatee,FL,Battery,409.0,2019-10-18,2021-11-30,2021,25.4,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:FPL:374,374,Southeast,FL,Baker,FL,Solar,74.5,2019-11-22,2024-03-31,2024,52.3,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:FPL:375,375,Southeast,FL,Baker,FL,Solar,74.5,2019-11-22,2024-11-30,2024,60.3,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:FPL:377,377,Southeast,FL,Desoto,FL,Solar,74.5,2019-11-22,2024-03-31,2024,52.3,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:FPL:378,378,Southeast,FL,Desoto,FL,Solar,74.5,2019-11-22,2025-01-31,2025,62.3,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:FPL:378A,378A,Southeast,FL,Santa Rosa,FL,Solar,74.5,2019-12-19,2023-01-31,2023,37.4,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:FPL:378B,378B,Southeast,FL,Jackson,FL,Solar,74.5,2020-02-04,2023-01-31,2023,35.9,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:FPL:378D,378D,Southeast,FL,Escambia,FL,Solar,74.5,2020-02-04,2024-03-31,2024,49.8,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:FPL:378G,378G,Southeast,FL,Walton,FL,Solar,74.5,2020-02-05,2024-03-31,2024,49.8,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:FPL:379,379,Southeast,FL,Columbia,FL,Battery,30.0,2020-02-06,2021-11-30,2021,21.8,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:FPL:380,380,Southeast,FL,Suwannee,FL,Battery,30.0,2020-02-06,2021-11-30,2021,21.8,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:FPL:380A,380A,Southeast,FL,Walton,FL,Solar,74.5,2020-02-06,2025-01-31,2025,59.8,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:FPL:380B,380B,Southeast,FL,Escambia,FL,Solar,74.5,2020-02-06,2024-11-30,2024,57.8,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:FPL:380C,380C,Southeast,FL,Washington,FL,Solar,74.5,2020-02-06,2023-04-30,2023,38.7,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:FPL:381,381,Southeast,FL,Desoto,FL,Solar,74.5,2020-04-18,2024-01-31,2024,45.4,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:FPL:399,399,Southeast,FL,St. Lucie,FL,Solar,74.5,2020-07-21,2024-01-31,2024,42.3,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:FPL:400,400,Southeast,FL,Okeechobee,FL,Solar,74.5,2020-07-21,2025-01-31,2025,54.4,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:FPL:401,401,Southeast,FL,St. Lucie,FL,Solar,74.5,2020-07-21,2024-11-30,2024,52.3,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:FPL:402,402,Southeast,FL,St. Lucie,FL,Solar,74.5,2020-07-21,2024-11-30,2024,52.3,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:FPL:403,403,Southeast,FL,St. Lucie,FL,Solar,74.5,2020-07-21,2025-01-31,2025,54.4,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:FPL:409,409,Southeast,FL,Desoto,FL,Solar,74.5,2020-07-21,2025-01-31,2025,54.4,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:FPL:416,416,Southeast,FL,Lee,FL,Gas,42.0,2020-09-18,2024-05-01,2024,43.4,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:FPL:418,418,Southeast,FL,Miami-Dade,FL,Gas,99.0,2020-09-18,2025-03-01,2025,53.4,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:FPL:419A,419A,Southeast,FL,Bay,FL,Solar,24.5,2021-01-13,2023-04-30,2023,27.5,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:FPL:422,422,Southeast,FL,Manatee,FL,Solar,74.5,2021-05-11,2025-01-31,2025,44.7,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:FPL:424C,424C,Southeast,FL,Madison,FL,Solar,74.5,2021-08-05,2024-12-31,2024,40.9,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:FPL:426,426,Southeast,FL,Miami-Dade,FL,Solar,24.5,2022-02-25,2025-01-31,2025,35.2,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:FPL:467,467,Southeast,FL,Okaloosa,FL,Solar,74.5,2022-05-13,2024-12-31,2024,31.6,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:SOCO:IC-1177,BC Smith,Southeast,GA,Effingham,GA,Gas,547.0,2023-09-27,2024-06-01,2024,8.1,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:SOCO:IC-236,Vogtle Unit 3,Southeast,GA,Burke,GA,Nuclear,1158.0,2010-03-25,2024-04-30,2024,169.2,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:SOCO:IC-469,Wadley Solar,Southeast,GA,Jefferson,GA,Solar,170.0,2016-07-07,2024-11-20,2024,100.5,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:SOCO:IC-730,Washington County Solar,Southeast,GA,Washington,GA,Solar,150.0,2018-08-21,2024-11-20,2024,75.0,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:SOCO:IC-732,Decatur Solar,Southeast,GA,Decatur,GA,Solar,200.0,2018-08-31,2024-11-20,2024,74.7,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:SOCO:IC-742,Blackwater Solar,Southeast,GA,Ware,GA,Solar,80.0,2018-10-22,2024-11-20,2024,73.0,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:SOCO:IC-743,Sonny Solar,Southeast,GA,Elbert,GA,Solar,40.0,2018-10-22,2024-03-30,2024,65.2,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:SOCO:IC-760,Bull Dog Solar,Southeast,GA,Warren,GA,Solar,80.0,2018-12-06,2024-03-02,2024,62.9,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:SOCO:IC-803,Hobnail Solar,Southeast,GA,Burke,GA,Solar,70.0,2019-08-27,2024-05-24,2024,56.9,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:SOCO:IC-859,GPC Mossy Branch Battery Storage Station,Southeast,GA,Talbot,GA,Battery,65.0,2020-04-07,2024-10-17,2024,54.3,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:SOCO:IC-882,CPV Stagecoach Solar,Southeast,GA,Macon,GA,Solar,80.0,2020-07-13,2024-05-07,2024,45.8,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:SOCO:IC-892,Wadley Solar,Southeast,GA,Jefferson,GA,Other,260.0,2020-07-24,2024-11-20,2024,51.9,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:IP:502,502,West,ID,Twin Falls,ID,Solar,20.0,2015-08-26,2022-12-01,2022,87.2,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:IP:503,503,West,ID,Twin Falls,ID,Solar,20.0,2015-08-26,2022-12-01,2022,87.2,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:IP:513,513,West,ID,Twin Falls,ID,Solar,20.0,2016-03-18,2022-12-01,2022,80.5,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:IP:514,514,West,ID,Twin Falls,ID,Solar,20.0,2016-03-18,2022-12-01,2022,80.5,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:IP:517,517,West,ID,Twin Falls,ID,Solar,20.0,2016-07-21,2022-12-01,2022,76.4,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:IP:523,523,West,ID,Twin Falls,ID,Solar,20.0,2017-05-10,2022-12-01,2022,66.7,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:IP:548,548,West,ID,Lemhi,ID,Hydro,0.75,2019-02-22,2023-10-28,2023,56.1,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:IP:549,549,West,ID,Twin Falls,ID,Solar+Battery,100.0,2019-03-08,2024-05-31,2024,62.8,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:IP:557,557,West,ID,Elmore,ID,Solar+Battery,40.0,2019-04-03,2023-06-01,2023,49.9,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:IP:567,567,West,ID,Ada,ID,Solar,200.0,2019-09-13,2025-03-03,2025,65.6,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:IP:576,576,West,ID,Gooding,ID,Other,3.2,2020-01-09,2024-01-19,2024,48.3,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:IP:610,610,West,ID,Payette,ID,Gas,20.0,2021-06-29,2022-11-15,2022,16.6,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:IP:619,619,West,ID,Owyhee,ID,Battery,80.0,2021-10-15,2023-07-16,2023,21.0,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:IP:621,621,West,ID,Elmore,ID,Gas,7.0,2021-10-18,2023-11-30,2023,25.4,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:IP:629,629,West,ID,Owyhee,ID,Battery,85.0,2021-12-30,2025-03-18,2025,38.6,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:IP:651,651,West,ID,Ada,ID,Hydro,1.5,2022-04-05,2022-07-01,2022,2.9,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:IP:657,657,West,ID,Ada,ID,Battery,150.0,2022-05-16,2025-06-01,2025,36.5,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:IP:702,702,West,ID,Canyon,ID,Gas,4.8,2023-02-10,2023-06-14,2023,4.1,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:SPP:GEN-2010-005,GEN-2010-005,SPP,KS,Harper,KS,Wind,299.2,2010-03-15,2021-12-31,2021,141.6,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:SPP:GEN-2014-001,GEN-2014-001,SPP,KS,Marion,KS,Wind,200.6,2014-01-15,2023-08-11,2023,114.8,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:SPP:GEN-2015-052,GEN-2015-052,SPP,KS,Sumner,KS,Wind,300.0,2015-10-05,2025-02-07,2025,112.1,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:SPP:GEN-2016-046,GEN-2016-046,SPP,KS,Ford,KS,Wind,299.0,2016-03-31,2021-12-23,2021,68.8,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:SPP:GEN-2016-149,GEN-2016-149,SPP,KS,Washington,KS,Wind,302.0,2016-11-30,2023-12-07,2023,84.2,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:SPP:GEN-2016-150,GEN-2016-150,SPP,KS,Nemaha,KS,Wind,302.0,2016-11-30,2023-12-07,2023,84.2,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:SPP:GEN-2016-153,GEN-2016-153,SPP,KS,Harper,KS,Wind,134.0,2016-11-30,2025-06-05,2025,102.1,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:SPP:GEN-2016-176,GEN-2016-176,SPP,KS,Nemaha,KS,Wind,302.0,2016-12-15,2021-12-06,2021,59.7,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:SPP:GEN-2017-005,GEN-2017-005,SPP,KS,Bourbon,KS,Wind,190.0,2017-04-14,2021-12-13,2021,56.0,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:SPP:GEN-2017-009,GEN-2017-009,SPP,KS,Neosho,KS,Wind,302.0,2017-04-14,2021-05-01,2021,48.6,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:SPP:GEN-2019-018,GEN-2019-018,SPP,KS,Rice,KS,Gas,15.56,2019-04-24,2021-06-10,2021,25.6,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:SPP:GEN-2016-115,GEN-2016-115,SPP,MO,Atchison,MO,Wind,300.0,2016-11-30,2021-03-02,2021,51.0,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:SPP:GEN-2017-060,GEN-2017-060,SPP,MO,Barton,MO,Wind,149.4,2017-05-30,2021-04-21,2021,46.7,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:SPP:GEN-2021-SR9,GEN-2021-SR9,SPP,MO,Jackson,MO,Solar,10.0,2021-08-24,2023-01-11,2023,16.6,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:NWMT:234,234,West,MT,Rosebud,MT,Wind,750.0,2015-12-29,2022-09-01,2022,80.1,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:NWMT:303,303,West,MT,Yellowstone,MT,Solar,80.0,2016-11-04,2021-12-31,2021,61.9,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:NWMT:363,363,West,MT,Madison,MT,Hydro,3.8,2019-05-10,2021-03-31,2021,22.7,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:NWMT:371,371,West,MT,Cascade,MT,Hydro,4.0,2019-12-13,2021-12-31,2021,24.6,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:NWMT:398,398,West,MT,Cascade,MT,Hydro,2.0,2020-11-16,2021-04-02,2021,4.5,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:NWMT:402,402,West,MT,Lewis And Clark,MT,Hydro,21.6,2021-01-22,2021-10-15,2021,8.7,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:NWMT:410,410,West,MT,Cascade,MT,Wind,0.72,2021-05-03,2021-08-01,2021,3.0,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:NWMT:443,443,West,MT,Chouteau,MT,Battery,2.448,2023-07-06,2024-08-05,2024,13.0,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:NWMT:444,444,West,MT,Gallatin,MT,Solar,2.0,2023-07-07,2024-01-02,2024,5.9,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:Duke:18124,18124,Southeast,NC,Onslow,NC,Battery,11.0,2017-10-26,2023-03-01,2023,64.1,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:Duke:63790,63790,Southeast,NC,Richmond,NC,Gas,18.0,2020-01-20,2022-12-30,2022,35.3,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:Duke:64646,64646,Southeast,NC,Richmond,NC,Gas,22.0,2020-01-20,2022-12-30,2022,35.3,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:Duke:64734,64734,Southeast,NC,Richmond,NC,Gas,20.0,2020-01-20,2023-12-31,2023,47.3,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:Duke:64750,64750,Southeast,NC,Richmond,NC,Gas,21.0,2020-01-20,2023-12-31,2023,47.3,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:Duke:64758,64758,Southeast,NC,Richmond,NC,Gas,20.0,2020-01-20,2023-12-31,2023,47.3,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:SPP:GEN-2015-046,GEN-2015-046,SPP,ND,Williams,ND,Wind,300.0,2015-10-05,2021-05-27,2021,67.7,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:SPP:GEN-2016-130,GEN-2016-130,SPP,ND,Mercer,ND,Wind,202.0,2016-11-30,2024-12-27,2024,96.9,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:SPP:GEN-2017-010,GEN-2017-010,SPP,ND,Bowman,ND,Wind,200.1,2017-04-14,2025-12-18,2025,104.1,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:SPP:GEN-2020-014,GEN-2020-014,SPP,ND,Mckenzie,ND,Gas,45.0,2020-04-20,2021-10-19,2021,18.0,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:SPP:GEN-2015-023,GEN-2015-023,SPP,NE,Antelope,NE,Wind,300.7,2015-03-31,2022-11-16,2022,91.6,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:SPP:GEN-2016-021,GEN-2016-021,SPP,NE,Dixon,NE,Wind,298.47,2016-03-31,2022-03-09,2022,71.3,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:SPP:GEN-2016-050,GEN-2016-050,SPP,NE,Webster,NE,Wind,250.7,2016-03-30,2021-12-09,2021,68.3,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:SPP:GEN-2020-002,GEN-2020-002,SPP,NE,Saunders,NE,Solar,81.0,2020-04-06,2024-05-02,2024,48.9,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:SPP:GEN-2020-025,GEN-2020-025,SPP,NE,Sarpy,NE,Gas,255.0,2020-04-29,2025-06-17,2025,61.6,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:SPP:GEN-2020-028,GEN-2020-028,SPP,NE,Sarpy,NE,Gas,255.0,2020-04-29,2025-06-17,2025,61.6,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:SPP:GEN-2020-043,GEN-2020-043,SPP,NE,Douglas,NE,Gas,56.52,2020-04-29,2025-11-11,2025,66.4,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:SPP:GEN-2020-044,GEN-2020-044,SPP,NE,Douglas,NE,Gas,56.52,2020-04-29,2025-11-11,2025,66.4,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:SPP:GEN-2020-045,GEN-2020-045,SPP,NE,Douglas,NE,Gas,56.52,2020-04-29,2025-11-11,2025,66.4,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:SPP:GEN-2014-035,GEN-2014-035,SPP,NM,Chaves,NM,Solar,30.0,2014-09-29,2023-04-24,2023,102.8,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:SPP:GEN-2023-GR3,GEN-2023-GR3,SPP,NM,Quay,NM,Wind,80.0,2023-06-30,2024-12-27,2024,17.9,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:TSGT:GI-TC-2021-05,GI-TC-2021-05,West,NM,Mckinley,NM,Solar,200.0,2021-03-15,2023-11-01,2023,31.6,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:SPP:GEN-2015-013,GEN-2015-013,SPP,OK,Kiowa,OK,Solar,120.0,2015-03-31,2024-05-23,2024,109.8,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:SPP:GEN-2015-048,GEN-2015-048,SPP,OK,Major,OK,Wind,200.0,2015-10-05,2021-04-14,2021,66.3,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:SPP:GEN-2015-062,GEN-2015-062,SPP,OK,Garfield,OK,Wind,4.5,2015-10-06,2024-08-27,2024,106.7,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:SPP:GEN-2016-003,GEN-2016-003,SPP,OK,Ellis,OK,Wind,248.4,2016-03-15,2022-12-21,2022,81.2,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:SPP:GEN-2016-032,GEN-2016-032,SPP,OK,Kingfisher,OK,Wind,200.0,2016-03-30,2024-04-11,2024,96.4,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:SPP:GEN-2016-037,GEN-2016-037,SPP,OK,Washita,OK,Wind,300.0,2016-03-31,2023-03-21,2023,83.6,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:SPP:GEN-2016-045,GEN-2016-045,SPP,OK,Cimarron,OK,Wind,499.1,2016-03-31,2022-03-18,2022,71.6,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:SPP:GEN-2016-057,GEN-2016-057,SPP,OK,Cimarron,OK,Wind,499.1,2016-03-31,2022-03-18,2022,71.6,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:SPP:GEN-2016-091,GEN-2016-091,SPP,OK,Caddo,OK,Wind,303.6,2016-10-03,2022-01-08,2022,63.2,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:SPP:GEN-2016-095,GEN-2016-095,SPP,OK,Caddo,OK,Wind,200.0,2020-12-01,2024-04-22,2024,40.7,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:SPP:GEN-2016-097,GEN-2016-097,SPP,OK,Caddo,OK,Wind,100.0,2016-10-19,2024-01-01,2024,86.4,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:SPP:GEN-2016-118,GEN-2016-118,SPP,OK,Kingfisher,OK,Wind,288.0,2016-11-30,2021-09-10,2021,57.3,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:SPP:GEN-2016-126,GEN-2016-126,SPP,OK,Murray,OK,Wind,172.5,2016-11-30,2021-11-24,2021,59.8,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:SPP:GEN-2016-131,GEN-2016-131,SPP,OK,Grady,OK,Wind,2.5,2016-11-30,2021-10-25,2021,58.8,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:SPP:GEN-2017-027,GEN-2017-027,SPP,OK,Carter,OK,Wind,140.0,2017-05-31,2021-12-21,2021,54.7,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:SPP:GEN-2017-036,GEN-2017-036,SPP,OK,Kiowa,OK,Solar,100.0,2017-05-31,2025-02-22,2025,92.8,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:SPP:GEN-2017-047,GEN-2017-047,SPP,OK,Beaver,OK,Wind,102.0,2017-05-18,2024-12-27,2024,91.3,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:SPP:GEN-2023-SR13,GEN-2023-SR13,SPP,OK,Garfield,OK,Battery,70.0,2023-01-26,2025-04-15,2025,26.6,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:SPP:GEN-2023-SR18,GEN-2023-SR18,SPP,OK,Grady,OK,Battery,80.0,2023-06-20,2025-04-15,2025,21.8,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:IP:532,532,West,OR,Malheur,OR,Solar,2.95,2018-05-03,2023-11-15,2023,66.4,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:Duke:16227,16227,Southeast,SC,Darlington,SC,Solar,1.98,2017-08-03,2023-12-04,2023,76.0,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:NWMT:364,364,West,SD,Beadle,SD,Gas,57.78,2019-05-23,2021-12-01,2021,30.3,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:NWMT:411,411,West,SD,Spink,SD,Solar,15.0,2021-05-13,2021-12-31,2021,7.6,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:NWMT:414,414,West,SD,Beadle,SD,Gas,2.22,2021-08-20,2021-12-01,2021,3.4,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:SPP:GEN-2016-094,GEN-2016-094,SPP,SD,Hyde,SD,Wind,200.0,2016-10-31,2024-01-24,2024,86.8,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:SPP:GEN-2017-094,GEN-2017-094,SPP,SD,Hand,SD,Wind,200.0,2017-05-24,2023-11-01,2023,77.3,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:SPP:GEN-2017-097,GEN-2017-097,SPP,SD,Pennington,SD,Solar,128.0,2017-05-31,2024-06-29,2024,85.0,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:11INR0062,Shaffer Wind,ERCOT,TX,Nueces,TX,Wind,226.0,2009-04-22,2021-06-08,2021,145.5,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:14INR0009,WKN Amadeus Wind,ERCOT,TX,Fisher,TX,Wind,250.12,2011-01-23,2021-04-05,2021,122.4,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:14INR0033,Goodnight Wind,ERCOT,TX,Armstrong,TX,Wind,258.1,2012-07-23,2024-04-08,2024,140.5,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:15INR0034,El Algodon Alto W,ERCOT,TX,San Patricio,TX,Wind,201.0,2013-02-03,2022-05-11,2022,111.2,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:15INR0044,Corazon Solar,ERCOT,TX,Webb,TX,Solar,202.64,2013-09-05,2021-10-11,2021,97.2,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:15INR0059,Emerald Grove Solar,ERCOT,TX,Pecos,TX,Solar,108.0,2013-11-12,2023-03-10,2023,111.9,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:15INR0090,East Blackland Solar,ERCOT,TX,Travis,TX,Solar+Battery,144.0,2015-04-27,2021-08-12,2021,75.5,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:16INR0054,NASA,ERCOT,TX,Harris,TX,Gas,12.0,2015-03-09,2022-10-14,2022,91.2,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:16INR0086,Cactus Flats Wind,ERCOT,TX,Concho,TX,Wind,148.4,2015-02-01,2022-06-13,2022,88.3,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:16INR0111,Venado Wind,ERCOT,TX,Starr,TX,Wind,201.6,2015-05-17,2021-12-06,2021,78.7,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:17INR0020a,RE Maplewood 2a Solar,ERCOT,TX,Pecos,TX,Solar,222.0,2014-10-16,2021-10-11,2021,83.8,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:17INR0020b,RE Maplewood 2b Solar,ERCOT,TX,Pecos,TX,Solar,28.0,2014-10-16,2021-10-11,2021,83.8,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:17INR0025,Reloj Del Sol Wind,ERCOT,TX,Zapata,TX,Wind,209.4,2015-03-23,2022-08-03,2022,88.4,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:17INR0031,Espiritu Wind,ERCOT,TX,Cameron,TX,Wind,25.2,2015-05-18,2021-06-10,2021,72.8,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:17INR0035,Las Majadas Wind,ERCOT,TX,Willacy,TX,Wind,272.6,2015-10-29,2023-07-13,2023,92.5,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:17INR0061,Capricorn IV repower,ERCOT,TX,Sterling,TX,Wind,9.0,2017-08-22,2025-12-04,2025,99.4,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:18INR0016,RTS 2 Wind,ERCOT,TX,Mcculloch,TX,Wind,179.91,2015-11-01,2021-05-14,2021,66.4,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:18INR0033,Oveja Wind,ERCOT,TX,Irion,TX,Wind,300.0,2016-07-11,2021-10-20,2021,63.3,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:18INR0038,Barrow Ranch Wind,ERCOT,TX,Andrews,TX,Wind,160.0,2016-10-01,2021-09-07,2021,59.2,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:18INR0043,Lacy Creek wind,ERCOT,TX,Glasscock,TX,Wind+Battery,301.3,2016-10-25,2024-04-02,2024,89.2,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:18INR0045,Misae Solar,ERCOT,TX,Childress,TX,Solar,240.8,2016-10-19,2021-12-20,2021,62.0,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:18INR0050,Mustang Creek Solar,ERCOT,TX,Jackson,TX,Solar,150.5,2016-11-15,2023-10-09,2023,82.8,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:18INR0053,Tavener Solar,ERCOT,TX,Fort Bend,TX,Solar,143.61,2016-12-18,2023-10-06,2023,81.6,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:18INR0055,Long Draw Solar,ERCOT,TX,Borden,TX,Solar,226.73,2016-12-14,2021-12-14,2021,60.0,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:18INR0059,East Raymond Wind (El Rayo),ERCOT,TX,Willacy,TX,Wind,201.6,2017-01-26,2021-06-11,2021,52.5,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:18INR0060,Brightside Solar,ERCOT,TX,Bee,TX,Solar,50.0,2017-02-16,2022-05-16,2022,62.9,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:18INR0062,Wagyu Solar,ERCOT,TX,Brazoria,TX,Solar,120.0,2017-02-21,2021-10-04,2021,55.4,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:18INR0076,Wolf Hollow 2 repower,ERCOT,TX,Hood,TX,Gas,44.0,2018-04-23,2022-08-25,2022,52.1,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:18INR0077,Colorado Bend 2 repower,ERCOT,TX,Wharton,TX,Gas,45.0,2018-04-23,2022-06-30,2022,50.2,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:19INR0001,Texas Solar Nova,ERCOT,TX,Kent,TX,Solar,253.51,2015-11-16,2024-04-30,2024,101.5,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:19INR0014,Formosa Increase,ERCOT,TX,Calhoun,TX,Gas,240.0,2016-09-11,2023-01-18,2023,76.2,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:19INR0034,Greasewood Solar,ERCOT,TX,Pecos,TX,Solar,255.0,2017-02-21,2021-02-09,2021,47.6,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:19INR0038,High Lonesome Wind,ERCOT,TX,Crockett,TX,Wind,449.5,2017-03-09,2021-07-01,2021,51.7,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:19INR0044,Lily Solar,ERCOT,TX,Kaufman,TX,Solar,147.63,2017-03-27,2021-10-08,2021,54.4,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:19INR0045,Nebula Solar,ERCOT,TX,Cameron,TX,Solar,137.45,2017-03-27,2022-10-25,2022,67.0,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:19INR0051,Vera Wind,ERCOT,TX,Knox,TX,Wind,208.8,2017-04-03,2021-05-26,2021,49.7,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:19INR0052,TG East Wind,ERCOT,TX,Knox,TX,Wind,336.0,2017-04-03,2022-12-08,2022,68.2,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:19INR0053,Hidalgo II Wind,ERCOT,TX,Hidalgo,TX,Wind,51.0,2017-04-04,2021-07-30,2021,51.8,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:19INR0056,LIGNIN (SJRR),ERCOT,TX,Harris,TX,Gas,100.0,2017-04-23,2022-06-20,2022,61.9,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:19INR0057,Old Bloomington Road,ERCOT,TX,Victoria,TX,Gas,100.0,2017-04-17,2022-01-12,2022,56.9,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:19INR0073,McLean (Shakes) Solar,ERCOT,TX,Zavala,TX,Solar,206.0,2017-05-02,2023-09-01,2023,76.0,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:19INR0081,Anson Solar 1,ERCOT,TX,Jones,TX,Solar,201.53,2017-06-22,2022-01-20,2022,55.0,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:19INR0088,Aragorn Solar,ERCOT,TX,Culberson,TX,Solar,187.2,2017-05-29,2021-12-22,2021,54.8,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:19INR0091,Phoenix Solar,ERCOT,TX,Fannin,TX,Solar,82.3,2017-06-22,2021-09-01,2021,50.3,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:19INR0112,Cranel Wind,ERCOT,TX,Refugio,TX,Wind,220.0,2017-09-11,2022-01-27,2022,52.5,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:19INR0117,Roadrunner Crossing Wind SLF,ERCOT,TX,Eastland,TX,Wind+Battery,128.0,2017-09-07,2024-04-18,2024,79.3,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:19INR0121,Galloway Solar,ERCOT,TX,Concho,TX,Solar,250.0,2017-08-24,2021-10-27,2021,50.1,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:19INR0128,White Mesa Wind,ERCOT,TX,Crockett,TX,Wind,152.3,2017-09-07,2022-09-01,2022,59.8,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:19INR0131,Rowland Solar I,ERCOT,TX,Fort Bend,TX,Solar,101.75,2017-09-20,2023-07-10,2023,69.6,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:19INR0145,Aquilla Lake Wind,ERCOT,TX,Hill,TX,Wind,202.0,2018-07-17,2023-01-31,2023,54.5,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:19INR0151,Impact Solar,ERCOT,TX,Lamar,TX,Solar,198.55,2017-12-17,2021-08-20,2021,44.1,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:19INR0155,Morrow Lake Solar,ERCOT,TX,Frio,TX,Solar+Battery,201.1,2017-12-04,2025-12-31,2025,96.9,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:19INR0156,Aviator Wind,ERCOT,TX,Coke,TX,Wind,525.0,2017-12-05,2021-06-22,2021,42.5,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:19INR0163,Sage Draw Wind,ERCOT,TX,Lynn,TX,Wind,338.0,2016-03-13,2022-05-04,2022,73.7,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:19INR0169,Sun Valley Solar,ERCOT,TX,Hill,TX,Solar,252.0,2018-03-01,2024-04-19,2024,73.6,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:19INR0176,Roughneck Storage,ERCOT,TX,Brazoria,TX,Other,50.0,2018-05-08,2022-09-30,2022,52.8,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:19INR0177,Crawfish,ERCOT,TX,Wharton,TX,Wind,163.2,2018-05-08,2024-03-07,2024,70.0,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:19INR0184,Oxy Solar,ERCOT,TX,Ector,TX,Solar,16.2,2018-07-17,2021-02-24,2021,31.3,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:19INR0203,Angelo Solar,ERCOT,TX,Tom Green,TX,Solar,195.41,2018-11-19,2024-03-25,2024,64.2,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:20INR0026,Longbow Solar,ERCOT,TX,Brazoria,TX,Solar,78.15,2017-08-15,2024-04-17,2024,80.1,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:20INR0032,Titan Solar,ERCOT,TX,Culberson,TX,Solar,270.0,2017-10-11,2021-11-22,2021,49.4,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:20INR0037,Coniglio Solar,ERCOT,TX,Fannin,TX,Solar,125.68,2017-11-27,2021-08-09,2021,44.4,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:20INR0040,Montgomery Ranch Wind,ERCOT,TX,Foard,TX,Wind,200.2,2017-12-17,2024-12-13,2024,83.9,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:20INR0042,Chalupa Wind,ERCOT,TX,Cameron,TX,Wind,174.0,2017-12-21,2021-06-10,2021,41.6,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:20INR0045,Maverick Creek I Wind,ERCOT,TX,Concho,TX,Wind,373.2,2018-01-04,2022-03-29,2022,50.8,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:20INR0046,Maverick Creek II Wind,ERCOT,TX,Concho,TX,Wind,118.8,2018-01-04,2022-03-29,2022,50.8,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:20INR0052,Griffin Trail Wind,ERCOT,TX,Knox,TX,Wind,225.6,2018-03-04,2021-10-28,2021,43.8,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:20INR0054,Taygete Solar,ERCOT,TX,Pecos,TX,Solar,255.07,2018-02-25,2021-06-14,2021,39.6,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:20INR0068,Blackjack Creek Wind,ERCOT,TX,Bee,TX,Wind,240.5,2018-04-01,2023-05-12,2023,61.3,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:20INR0074,Pitts Dudik Solar,ERCOT,TX,Hill,TX,Solar,49.6,2018-04-11,2023-11-03,2023,66.8,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:20INR0080,Frye Solar,ERCOT,TX,Swisher,TX,Solar+Battery,502.0,2018-05-16,2024-07-03,2024,73.6,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:20INR0081,Strategic Solar 1,ERCOT,TX,Ellis,TX,Solar,136.85,2018-04-25,2022-12-29,2022,56.1,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:20INR0082,Vision Solar 1,ERCOT,TX,Navarro,TX,Solar,129.24,2018-04-25,2022-12-29,2022,56.1,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:20INR0088,West Raymond (Trueno) Wind,ERCOT,TX,Willacy,TX,Wind,239.8,2018-05-13,2021-10-26,2021,41.5,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:20INR0089,Chisholm Grid,ERCOT,TX,Tarrant,TX,Other,101.7,2018-05-13,2021-10-01,2021,40.6,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:20INR0098,Danciger Solar,ERCOT,TX,Brazoria,TX,Solar,203.2,2018-06-05,2023-01-18,2023,55.5,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:20INR0101,Westoria Solar,ERCOT,TX,Brazoria,TX,Solar,203.35,2018-06-06,2022-11-01,2022,52.9,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:20INR0120,Vortex Wind,ERCOT,TX,Throckmorton,TX,Wind,350.0,2018-06-28,2024-04-15,2024,69.6,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:20INR0130,Plainview Solar,ERCOT,TX,Wharton,TX,Solar,514.0,2018-10-09,2025-07-22,2025,81.4,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:20INR0142,Ajax Wind,ERCOT,TX,Wilbarger,TX,Wind,366.6,2018-08-13,2022-01-26,2022,41.5,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:20INR0164,BPL Files Solar,ERCOT,TX,Hill,TX,Solar,148.7,2018-08-28,2023-08-29,2023,60.0,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:20INR0204,BlueBell Solar II,ERCOT,TX,Sterling,TX,Solar,115.0,2018-10-22,2021-04-28,2021,30.2,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:20INR0206,PES1,ERCOT,TX,Harris,TX,Gas,306.0,2018-10-22,2021-03-30,2021,29.2,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:20INR0208,Signal Solar,ERCOT,TX,Hunt,TX,Solar,51.79,2018-11-06,2025-07-31,2025,80.8,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:20INR0210,Hopkins Solar,ERCOT,TX,Hopkins,TX,Solar,253.08,2018-11-19,2024-05-02,2024,65.4,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:20INR0214,Noble Solar,ERCOT,TX,Denton,TX,Solar,279.0,2018-11-05,2022-09-19,2022,46.5,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:20INR0219,Eunice Solar,ERCOT,TX,Andrews,TX,Solar,426.7,2018-12-05,2021-09-24,2021,33.6,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:20INR0220,Eunice Storage,ERCOT,TX,Andrews,TX,Other,40.26,2018-12-05,2021-07-14,2021,31.3,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:20INR0221,Rabbs Power Station,ERCOT,TX,Fort Bend,TX,Gas,153.0,2018-12-05,2022-05-02,2022,40.9,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:20INR0230,Markum Solar,ERCOT,TX,Mclennan,TX,Solar,161.54,2018-12-17,2024-07-23,2024,67.2,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:20INR0231,Topaz Power Plant,ERCOT,TX,Galveston,TX,Gas,510.0,2019-01-31,2021-10-14,2021,32.4,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:20INR0249,Appaloosa Run Wind,ERCOT,TX,Upton,TX,Wind,175.0,2019-01-16,2024-03-06,2024,61.6,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:20INR0250,Aguayo Wind,ERCOT,TX,Mills,TX,Wind,196.0,2019-02-04,2023-10-17,2023,56.4,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:20INR0256,Aquilla Lake 2 Wind,ERCOT,TX,Hill,TX,Wind,100.0,2019-05-22,2023-01-31,2023,44.4,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:20INR0262,High Lonesome Wind Phase II,ERCOT,TX,Crockett,TX,Wind,50.6,2019-03-24,2021-07-01,2021,27.3,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:20INR0268,Pyron BESS II,ERCOT,TX,Nolan,TX,Other,30.2,2019-06-02,2023-07-07,2023,49.1,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:20INR0269,Texas Solar Nova 2,ERCOT,TX,Kent,TX,Solar,201.14,2019-06-23,2023-11-13,2023,52.7,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:20INR0276,North Fork Energy Storage,ERCOT,TX,Williamson,TX,Other,100.49,2019-05-16,2021-10-22,2021,29.2,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:20INR0280,High Lonesome BESS,ERCOT,TX,Crockett,TX,Other,51.06,2019-06-10,2023-06-27,2023,48.6,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:20INR0281,Queen BESS,ERCOT,TX,Upton,TX,Other,51.06,2019-06-10,2023-07-31,2023,49.7,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:20INR0282,Odessa-Ector Unit 2 (Block 2) Uprate Repower,ERCOT,TX,Ector,TX,Gas,83.0,2019-06-17,2022-10-26,2022,40.3,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:20INR0287,STP Unit 1 repower,ERCOT,TX,Matagorda,TX,Nuclear,13.0,2019-07-24,2021-04-15,2021,20.7,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:20INR0290,River Valley Storage 1,ERCOT,TX,Williamson,TX,Other,51.5,2019-10-14,2023-07-31,2023,45.5,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:20INR0291,Silicon Hill Storage,ERCOT,TX,Travis,TX,Other,104.62,2019-10-14,2023-04-03,2023,41.6,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:20INR0293,River Valley Storage 2,ERCOT,TX,Williamson,TX,Other,51.5,2019-10-14,2023-07-31,2023,45.5,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:20INR0294,Lily Storage,ERCOT,TX,Kaufman,TX,Other,51.74,2019-09-22,2021-10-08,2021,24.5,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:20INR0296,Sand Bluff Wind Repower,ERCOT,TX,Glasscock,TX,Wind,89.5,2019-11-26,2022-11-01,2022,35.2,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:20INR0305,Vera Wind V110,ERCOT,TX,Knox,TX,Wind,34.0,2020-03-18,2021-05-26,2021,14.3,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:21INR0019,Zier Solar,ERCOT,TX,Kinney,TX,Solar,162.99,2018-05-23,2024-04-26,2024,71.1,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:21INR0026,Juno Solar (Phase I),ERCOT,TX,Borden,TX,Solar,166.12,2018-08-13,2021-05-26,2021,33.4,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:21INR0027,Zier Storage,ERCOT,TX,Kinney,TX,Other,40.41,2018-05-23,2024-04-26,2024,71.1,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:21INR0205,Radian Solar,ERCOT,TX,Brown,TX,Solar+Battery,327.42,2018-09-26,2023-05-16,2023,55.6,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:21INR0213,Vancourt Solar,ERCOT,TX,Cameron,TX,Solar,45.73,2018-11-06,2023-01-25,2023,50.6,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:21INR0229,Prospero Solar II,ERCOT,TX,Andrews,TX,Solar,250.0,2018-11-28,2021-09-23,2021,33.8,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:21INR0233,Taygete II Solar,ERCOT,TX,Pecos,TX,Solar,203.8,2018-12-16,2023-07-17,2023,55.0,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:21INR0244,Madero Grid,ERCOT,TX,Hidalgo,TX,Other,101.52,2018-12-19,2023-03-17,2023,50.9,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:21INR0257,Mercury Solar,ERCOT,TX,Hill,TX,Solar+Battery,206.11,2019-02-13,2023-10-31,2023,56.5,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:21INR0261,Horizon Solar,ERCOT,TX,Frio,TX,Solar,203.5,2019-03-04,2024-03-05,2024,60.1,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:21INR0276,Elara Solar,ERCOT,TX,Frio,TX,Solar,132.4,2019-03-25,2022-03-17,2022,35.7,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:21INR0281,Byrd Ranch Energy Storage Plant,ERCOT,TX,Brazoria,TX,Other,50.6,2019-04-07,2022-10-21,2022,42.5,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:21INR0302,Aureola Solar,ERCOT,TX,Milam,TX,Solar,203.0,2019-12-18,2024-08-12,2024,55.8,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:21INR0303,Mandorla Solar,ERCOT,TX,Milam,TX,Solar,254.0,2020-01-21,2024-05-10,2024,51.6,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:21INR0304,Halo Solar,ERCOT,TX,Bell,TX,Solar,254.0,2020-01-21,2024-08-12,2024,54.7,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:21INR0323,Spanish Crown,ERCOT,TX,Falls,TX,Solar,103.1,2019-05-12,2024-01-05,2024,55.8,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:21INR0325,Sheep Creek Wind,ERCOT,TX,Callahan,TX,Wind,153.0,2019-05-29,2023-11-17,2023,53.7,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:21INR0328,RIO NOGALES UPGRADE CT2 repower,ERCOT,TX,Guadalupe,TX,Gas,13.0,2019-05-09,2021-05-06,2021,23.9,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:21INR0351,7V Solar,ERCOT,TX,Fayette,TX,Solar,240.63,2019-04-15,2025-01-30,2025,69.6,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:21INR0353,Big Elm Solar,ERCOT,TX,Bell,TX,Solar+Battery,201.02,2019-06-26,2025-04-30,2025,70.1,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:21INR0357,SP TX-12B BESS,ERCOT,TX,Upton,TX,Other,25.12,2019-06-16,2023-05-31,2023,47.5,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:21INR0364,Gambit Batt,ERCOT,TX,Brazoria,TX,Other,102.4,2019-06-02,2021-06-14,2021,24.4,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:21INR0365,Bat Cave Energy Storage,ERCOT,TX,Mason,TX,Other,100.49,2019-05-30,2021-10-22,2021,28.8,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:21INR0375,Grizzly Ridge Solar,ERCOT,TX,Hamilton,TX,Solar+Battery,101.68,2019-07-07,2023-10-20,2023,51.4,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:21INR0379,Ash Creek Solar,ERCOT,TX,Hill,TX,Solar,417.74,2019-07-28,2025-01-03,2025,65.2,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:21INR0384,Ratliff (Concho Valley) Solar,ERCOT,TX,Tom Green,TX,Solar,159.8,2019-07-07,2023-05-25,2023,46.6,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:21INR0387,Anchor Wind,ERCOT,TX,Eastland,TX,Wind,98.9,2019-08-25,2024-04-15,2024,55.7,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:21INR0389,Hollywood Solar,ERCOT,TX,Wharton,TX,Solar,353.41,2019-07-07,2023-11-10,2023,52.1,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:21INR0393,Orange Grove Solar,ERCOT,TX,Jim Wells,TX,Solar+Battery,130.6,2019-07-11,2025-04-21,2025,69.4,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:21INR0395,SunRay,ERCOT,TX,Uvalde,TX,Solar,203.5,2019-07-16,2024-08-20,2024,61.2,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:21INR0401,Young Wind,ERCOT,TX,Young,TX,Wind,499.14,2019-07-28,2022-12-08,2022,40.4,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:21INR0424,Tierra Bonita Solar,ERCOT,TX,Pecos,TX,Solar,306.9,2019-10-14,2024-12-31,2024,62.6,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:21INR0431,Galloway 2 Solar,ERCOT,TX,Concho,TX,Solar,113.88,2019-08-27,2024-01-04,2024,52.3,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:21INR0434,Golinda Solar,ERCOT,TX,Falls,TX,Solar,103.1,2019-09-22,2024-02-27,2024,53.2,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:21INR0442,Myrtle Storage,ERCOT,TX,Brazoria,TX,Battery,151.2,2019-11-03,2025-02-28,2025,63.9,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:21INR0443,Cottonwood Bayou Storage,ERCOT,TX,Brazoria,TX,Battery,153.03,2019-10-30,2025-12-11,2025,73.4,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:21INR0449,Panther Creek III Repower,ERCOT,TX,Howard,TX,Wind,15.96,2019-11-26,2022-01-05,2022,25.3,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:21INR0450,Danish Fields Storage,ERCOT,TX,Wharton,TX,Battery,152.43,2019-10-30,2025-04-30,2025,66.0,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:21INR0458,Porter Solar,ERCOT,TX,Denton,TX,Solar,245.83,2020-01-29,2025-01-21,2025,59.8,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:21INR0459,DeCordova BESS addition,ERCOT,TX,Hood,TX,Other,263.08,2019-11-17,2022-07-12,2022,31.8,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:21INR0460,Republic Road Storage,ERCOT,TX,Robertson,TX,Other,51.75,2019-12-05,2022-06-15,2022,30.3,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:21INR0467,Apogee Wind,ERCOT,TX,Haskell,TX,Wind,393.24,2019-12-02,2024-04-19,2024,52.6,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:21INR0473,Vortex BESS,ERCOT,TX,Throckmorton,TX,Other,121.83,2019-12-02,2023-09-29,2023,45.9,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:21INR0474,Anchor BESS,ERCOT,TX,Eastland,TX,Other,71.45,2019-12-02,2023-10-27,2023,46.8,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:21INR0476,Azure Sky BESS,ERCOT,TX,Haskell,TX,Other,77.6,2019-12-11,2022-05-12,2022,29.0,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:21INR0477,Azure Sky Solar,ERCOT,TX,Haskell,TX,Solar,228.4,2019-12-11,2021-11-15,2021,23.2,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:21INR0479,Endurance Park Storage,ERCOT,TX,Scurry,TX,Other,51.5,2019-11-26,2022-12-28,2022,37.1,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:21INR0484,Mustang Creek Storage,ERCOT,TX,Jackson,TX,Other,70.5,2020-01-01,2024-03-08,2024,50.2,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:21INR0493,Ellis Solar,ERCOT,TX,Ellis,TX,Solar,81.0,2020-01-29,2023-10-24,2023,44.8,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:21INR0496,Flower Valley II Batt,ERCOT,TX,Reeves,TX,Other,100.98,2020-03-25,2022-03-28,2022,24.1,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:21INR0497,Swoose II,ERCOT,TX,Ward,TX,Other,100.98,2020-03-25,2022-08-15,2022,28.7,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:21INR0501,Juno Solar (Phase II),ERCOT,TX,Borden,TX,Solar,147.09,2020-03-22,2021-08-09,2021,16.6,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:21INR0510,Crossett Power Batt,ERCOT,TX,Crane,TX,Other,203.0,2020-06-02,2022-05-26,2022,23.8,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:21INR0511,Wolf Ridge Repower,ERCOT,TX,Cooke,TX,Wind,9.0,2020-06-25,2023-10-10,2023,39.5,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:21INR0512,Colorado Bend I Expansion,ERCOT,TX,Wharton,TX,Gas,78.0,2020-09-10,2023-05-31,2023,32.6,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:21INR0515,Roadrunner Crossing Wind II SLF,ERCOT,TX,Eastland,TX,Wind,126.72,2020-07-01,2024-04-18,2024,45.6,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:21INR0517,Tidwell Prairie Storage 1,ERCOT,TX,Robertson,TX,Battery,204.0,2020-07-23,2025-07-23,2025,60.0,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:21INR0521,White Mesa 2 Wind,ERCOT,TX,Crockett,TX,Wind,348.0,2020-09-10,2022-09-13,2022,24.1,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:21INR0522,Madero Unit2,ERCOT,TX,Hidalgo,TX,Other,101.52,2020-10-06,2023-03-17,2023,29.3,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:21INR0539,Anchor Wind II,ERCOT,TX,Eastland,TX,Wind,128.7,2021-04-12,2024-04-15,2024,36.1,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:21INR0541,Bastrop Energy Center AGP repower Phase I,ERCOT,TX,Bastrop,TX,Gas,21.0,2021-04-12,2022-08-02,2022,15.7,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:22INR0223,Eiffel Solar,ERCOT,TX,Lamar,TX,Solar,241.0,2019-07-10,2023-11-30,2023,52.7,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:22INR0242,Bright Arrow Solar,ERCOT,TX,Hopkins,TX,Solar,305.07,2020-02-11,2023-11-27,2023,45.5,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:22INR0254,Pisgah Ridge Solar,ERCOT,TX,Navarro,TX,Solar,253.85,2019-10-31,2024-04-17,2024,53.6,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:22INR0260,Eliza Storage,ERCOT,TX,Kaufman,TX,Other,100.4,2019-12-02,2024-08-13,2024,56.4,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:22INR0280,Roseland Storage,ERCOT,TX,Falls,TX,Other,51.63,2019-12-25,2023-07-06,2023,42.3,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:22INR0283,Peregrine Solar,ERCOT,TX,Goliad,TX,Solar+Battery,301.3,2020-01-06,2024-11-21,2024,58.5,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:22INR0295,Coral Solar,ERCOT,TX,Falls,TX,Solar,151.6,2020-06-02,2023-11-27,2023,41.8,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:22INR0302,Bright Arrow Storage,ERCOT,TX,Hopkins,TX,Other,103.56,2020-03-05,2023-11-13,2023,44.3,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:22INR0322,Paleo BESS,ERCOT,TX,Hale,TX,Other,200.8,2020-04-12,2024-07-02,2024,50.7,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:22INR0325,Dickens BESS,ERCOT,TX,Dickens,TX,Other,200.8,2020-04-21,2024-05-21,2024,49.0,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:22INR0326,Inertia Wind,ERCOT,TX,Haskell,TX,Wind,301.3,2020-06-02,2023-11-01,2023,41.0,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:22INR0327,Hummingbird Storage,ERCOT,TX,Denton,TX,Other,103.8,2020-05-19,2024-06-24,2024,49.2,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:22INR0328,Inertia BESS,ERCOT,TX,Haskell,TX,Other,13.0,2020-06-02,2024-05-08,2024,47.2,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:22INR0335,Estonian Solar,ERCOT,TX,Delta,TX,Solar,202.5,2020-04-21,2025-07-02,2025,62.4,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:22INR0336,Estonian Storage,ERCOT,TX,Delta,TX,Other,101.6,2020-04-21,2024-12-31,2024,56.3,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:22INR0338,Limousin Oak Storage,ERCOT,TX,Grimes,TX,Other,104.62,2020-05-19,2024-05-31,2024,48.4,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:22INR0349,Antlia BESS,ERCOT,TX,Val Verde,TX,Battery,72.38,2020-06-02,2025-02-28,2025,56.9,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:22INR0352,Sparta Solar,ERCOT,TX,Bee,TX,Solar,252.35,2020-05-19,2024-04-24,2024,47.2,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:22INR0353,Carina BESS,ERCOT,TX,Nueces,TX,Battery,154.11,2020-06-25,2025-04-03,2025,57.3,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:22INR0354,XE Murat [Adlong] Solar,ERCOT,TX,Harris,TX,Solar,60.36,2020-08-03,2025-07-03,2025,59.0,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:22INR0356,Jungmann Solar,ERCOT,TX,Milam,TX,Solar,40.21,2020-06-02,2024-12-23,2024,54.7,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:22INR0359,Dileo Solar,ERCOT,TX,Bosque,TX,Solar,71.4,2020-06-18,2023-11-14,2023,40.9,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:22INR0360,Jade Solar,ERCOT,TX,Scurry,TX,Solar,326.6,2020-06-25,2024-01-02,2024,42.3,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:22INR0366,LIBRA BESS,ERCOT,TX,Guadalupe,TX,Other,206.21,2020-06-25,2024-04-09,2024,45.5,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:22INR0368,Padua Grid BESS,ERCOT,TX,Bexar,TX,Battery,51.1,2020-07-09,2025-07-28,2025,60.6,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:22INR0369,Beachwood Power Station (Mark One),ERCOT,TX,Brazoria,TX,Gas,153.0,2020-07-09,2022-11-09,2022,28.0,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:22INR0371,PES 2 Power Station,ERCOT,TX,Harris,TX,Gas,102.0,2020-07-23,2021-11-11,2021,15.6,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:22INR0372,Hydra BESS,ERCOT,TX,Pecos,TX,Other,200.8,2020-07-23,2024-05-17,2024,45.8,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:22INR0384,Pavo BESS,ERCOT,TX,Pecos,TX,Other,175.8,2020-07-23,2024-03-07,2024,43.5,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:22INR0388,Cachi BESS,ERCOT,TX,Guadalupe,TX,Battery,205.46,2020-08-20,2025-04-30,2025,56.3,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:22INR0398,Cameron Storage,ERCOT,TX,Cameron,TX,Other,18.0,2020-09-10,2024-03-26,2024,42.5,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:22INR0404,Fence Post Solar,ERCOT,TX,Navarro,TX,Solar,237.31,2020-11-04,2025-02-13,2025,51.3,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:22INR0405,Fence Post BESS,ERCOT,TX,Navarro,TX,Other,72.23,2020-11-04,2023-12-05,2023,37.0,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:22INR0409,Stampede Solar,ERCOT,TX,Hopkins,TX,Solar,256.34,2020-11-04,2025-11-20,2025,60.5,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:22INR0410,Stampede BESS,ERCOT,TX,Hopkins,TX,Other,72.38,2020-11-04,2023-12-22,2023,37.6,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:22INR0412,Andromeda Solar,ERCOT,TX,Scurry,TX,Solar,326.6,2020-09-10,2024-01-03,2024,39.8,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:22INR0429,Sun Valley BESS,ERCOT,TX,Hill,TX,Other,101.4,2020-10-06,2023-12-28,2023,38.7,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:22INR0436,Noble Storage,ERCOT,TX,Denton,TX,Other,62.5,2020-10-22,2022-10-11,2022,23.6,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:22INR0482,Rowland Solar II,ERCOT,TX,Fort Bend,TX,Solar,202.81,2020-12-22,2024-06-28,2024,42.2,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:22INR0485,House Mountain,ERCOT,TX,Brewster,TX,Other,63.0,2021-01-25,2023-12-21,2023,34.8,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:22INR0490,Callisto I Energy Center,ERCOT,TX,Harris,TX,Other,206.4,2021-03-15,2024-08-15,2024,41.0,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:22INR0495,TIMBERWOLF BESS 2,ERCOT,TX,Crane,TX,Other,150.0,2021-03-31,2023-12-21,2023,32.7,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:22INR0502,Shamrock,ERCOT,TX,Crockett,TX,Wind,223.92,2021-02-28,2023-12-13,2023,33.4,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:22INR0509,Turquoise Storage,ERCOT,TX,Hunt,TX,Other,196.21,2021-03-17,2023-07-26,2023,28.3,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:22INR0511,Gransolar Texas One,ERCOT,TX,Milam,TX,Solar,50.8,2021-03-15,2024-12-23,2024,45.3,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:22INR0524,St. Gall I Energy Storage,ERCOT,TX,Pecos,TX,Other,102.6,2021-04-12,2024-03-26,2024,35.4,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:22INR0525,St. Gall II Energy Storage,ERCOT,TX,Pecos,TX,Battery,100.24,2021-04-12,2025-07-18,2025,51.2,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:22INR0535,Bastrop Energy Center AGP repower Phase II,ERCOT,TX,Bastrop,TX,Gas,21.0,2021-04-25,2022-08-02,2022,15.2,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:22INR0549,Tanzanite Storage,ERCOT,TX,Henderson,TX,Battery,265.8,2021-08-31,2025-11-12,2025,50.4,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:22INR0550,BLUE SUMMIT I REPOWER,ERCOT,TX,Wilbarger,TX,Wind+Battery,135.4,2021-10-31,2024-04-19,2024,29.6,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:22INR0551,Wolf Tank Storage,ERCOT,TX,Webb,TX,Other,155.48,2021-07-27,2023-07-18,2023,23.7,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:22INR0562,Anchor Wind IV,ERCOT,TX,Eastland,TX,Wind,19.32,2021-12-02,2024-04-15,2024,28.4,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:22INR0598,Noble Storage (BESS1),ERCOT,TX,Denton,TX,Other,62.5,2022-04-14,2022-10-27,2022,6.4,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:22INR0601,RABBS U7 U8 Power Station,ERCOT,TX,Fort Bend,TX,Gas,102.0,2022-05-11,2022-06-23,2022,1.4,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:22INR0602,Regis Palacios BESS,ERCOT,TX,Matagorda,TX,Other,9.9,2023-04-07,2024-11-19,2024,19.4,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:22INR0607,Beachwood Power Station Phase 2 (Mark One),ERCOT,TX,Brazoria,TX,Gas,153.0,2020-07-09,2023-01-06,2023,29.9,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:22INR0608,Wharton BESS,ERCOT,TX,Wharton,TX,Battery,9.96,2022-11-08,2025-12-18,2025,37.3,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:23INR0019,Blue Jay BESS,ERCOT,TX,Grimes,TX,Other,51.63,2020-01-05,2023-06-30,2023,41.8,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:23INR0021,Hornet Solar,ERCOT,TX,Swisher,TX,Solar,602.37,2020-02-03,2024-08-21,2024,54.6,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:23INR0044,Parliament Solar,ERCOT,TX,Waller,TX,Solar,484.56,2020-06-18,2025-11-26,2025,65.3,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:23INR0072,Tortolas BESS,ERCOT,TX,Brazoria,TX,Other,50.3,2020-08-03,2025-01-06,2025,53.1,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:23INR0079,Chillingham Storage,ERCOT,TX,Bell,TX,Battery,153.93,2020-09-10,2025-07-23,2025,58.4,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:23INR0095,Brotman Power Station,ERCOT,TX,Brazoria,TX,Gas,199.0,2020-10-22,2023-06-29,2023,32.2,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:23INR0103,Burksol BESS,ERCOT,TX,Dickens,TX,Other,103.27,2020-10-22,2024-12-20,2024,49.9,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:23INR0114,True North Solar,ERCOT,TX,Falls,TX,Solar,238.8,2021-01-24,2024-12-20,2024,46.9,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:23INR0119,Blevins Storage,ERCOT,TX,Falls,TX,Battery,181.33,2021-02-03,2025-11-26,2025,57.7,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:23INR0124,Coral Storage,ERCOT,TX,Falls,TX,Other,99.0,2021-02-28,2023-12-11,2023,33.4,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:23INR0153,Mercury II Solar,ERCOT,TX,Hill,TX,Solar+Battery,206.11,2021-01-25,2023-10-31,2023,33.1,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:23INR0154,Ebony Energy Storage,ERCOT,TX,Comal,TX,Other,203.5,2021-02-03,2024-06-12,2024,40.2,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:23INR0159,Five Wells BESS,ERCOT,TX,Bell,TX,Other,220.8,2021-02-03,2024-06-04,2024,40.0,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:23INR0166,Great Kiskadee Storage,ERCOT,TX,Hidalgo,TX,Battery,103.05,2021-01-25,2025-02-14,2025,48.7,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:23INR0195,Desert Willow BESS,ERCOT,TX,Ellis,TX,Battery,154.4,2021-02-03,2025-01-17,2025,47.4,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:23INR0219,Dogfish BESS,ERCOT,TX,Pecos,TX,Battery,78.2,2021-03-15,2025-02-19,2025,47.2,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:23INR0239,Giga Texas Energy Storage,ERCOT,TX,Travis,TX,Other,131.05,2021-04-19,2024-08-09,2024,39.7,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:23INR0299,Anole BESS,ERCOT,TX,Dallas,TX,Battery,247.1,2021-06-30,2025-07-22,2025,48.7,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:23INR0339,Remy Jade Power Station,ERCOT,TX,Harris,TX,Gas,306.0,2021-08-23,2024-05-14,2024,32.7,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:23INR0343,Corazon Storage,ERCOT,TX,Webb,TX,Solar+Battery,204.8,2021-08-08,2025-12-24,2025,52.5,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:23INR0363,River Bend,ERCOT,TX,Fort Bend,TX,Other,101.64,2021-08-23,2024-04-16,2024,31.8,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:23INR0369,Anemoi Energy Storage,ERCOT,TX,Hidalgo,TX,Other,205.0,2021-09-02,2024-06-11,2024,33.3,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:23INR0371,Rodeo Ranch Energy Storage,ERCOT,TX,Reeves,TX,Other,300.64,2021-09-06,2023-12-27,2023,27.7,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:23INR0372,Cross Trails Storage,ERCOT,TX,Scurry,TX,Battery,58.29,2021-11-02,2025-04-03,2025,41.0,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:23INR0387,Pioneer DJ Wind,ERCOT,TX,Midland,TX,Wind,140.32,2021-10-10,2025-02-28,2025,40.6,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:23INR0403,Connolly Storage,ERCOT,TX,Wise,TX,Other,125.36,2021-10-26,2024-11-01,2024,36.2,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:23INR0408,TECO GTG2,ERCOT,TX,Harris,TX,Gas,50.0,2021-11-03,2024-04-17,2024,29.4,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:23INR0418,Angelo Storage,ERCOT,TX,Tom Green,TX,Other,102.97,2021-11-21,2024-03-25,2024,28.1,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:23INR0460,PHOTON STORAGE,ERCOT,TX,Wharton,TX,Other,305.48,2022-06-01,2024-05-17,2024,23.5,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:23INR0470,BoCo BESS,ERCOT,TX,Borden,TX,Other,155.48,2022-05-09,2024-08-12,2024,27.1,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:23INR0472,Frontera Energy Center,ERCOT,TX,Hidalgo,TX,Gas,524.0,2022-03-31,2023-08-23,2023,16.8,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:23INR0498,Moore Field BESS 2,ERCOT,TX,Hidalgo,TX,Other,9.8,2023-07-14,2024-06-18,2024,11.2,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:23INR0500,Fort Mason BESS,ERCOT,TX,Mason,TX,Other,9.8,2023-08-18,2024-11-07,2024,14.7,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:23INR0506,Beachwood II Power Station,ERCOT,TX,Brazoria,TX,Gas,102.0,2020-12-02,2024-12-13,2024,48.4,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:23INR0525,Pyron Wind Repower,ERCOT,TX,Nolan,TX,Wind,19.92,2022-08-15,2024-06-27,2024,22.4,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:23INR0528,TAVENER 2,ERCOT,TX,Fort Bend,TX,Solar,98.04,2016-12-18,2023-10-06,2023,81.6,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:23INR0539,Gregory BESS,ERCOT,TX,San Patricio,TX,Other,9.9,2023-07-12,2024-11-07,2024,15.9,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:23INR0543,Continental BESS,ERCOT,TX,Starr,TX,Other,9.8,2023-05-24,2024-07-31,2024,14.3,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:23INR0555,Farmersville West BESS 1,ERCOT,TX,Collin,TX,Other,9.9,2022-11-09,2024-06-18,2024,19.3,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:23INR0565,Garden City East BESS,ERCOT,TX,Glasscock,TX,Other,9.95,2023-01-23,2024-02-29,2024,13.2,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:23INR0569,Weil Tract BESS,ERCOT,TX,Nueces,TX,Other,9.9,2023-01-24,2024-07-02,2024,17.2,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:23INR0570,Mineral Wells East BESS,ERCOT,TX,Palo Pinto,TX,Other,9.95,2023-01-24,2024-02-16,2024,12.7,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:23INR0613,Brotman U1 U2 Power Station,ERCOT,TX,Brazoria,TX,Gas,102.0,2023-03-26,2023-06-19,2023,2.8,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:23INR0618,Farmersville West BESS 2,ERCOT,TX,Collin,TX,Battery,9.9,2023-06-14,2025-02-20,2025,20.3,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:23INR0688,Midway1 BESS,ERCOT,TX,Ector,TX,Other,9.95,2023-05-23,2023-12-01,2023,6.3,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:23INR0807,Mayberry II BESS,ERCOT,TX,Hidalgo,TX,Battery,9.95,2024-01-25,2025-01-21,2025,11.9,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:24INR0015,Five Wells Solar,ERCOT,TX,Bell,TX,Solar,322.82,2021-02-03,2023-10-11,2023,32.2,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:24INR0100,Sheep Creek Storage,ERCOT,TX,Callahan,TX,Other,142.1,2021-07-25,2024-07-10,2024,35.5,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:24INR0116,Hart Wind,ERCOT,TX,Castro,TX,Wind,163.4,2021-10-20,2025-11-12,2025,48.8,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:24INR0147,Holy ESS,ERCOT,TX,Harris,TX,Other,209.32,2021-11-14,2024-12-30,2024,37.5,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:24INR0166,Stillhouse Solar,ERCOT,TX,Bell,TX,Solar,210.8,2021-11-23,2025-11-04,2025,47.4,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:24INR0265,Jarvis BESS,ERCOT,TX,Brazoria,TX,Other,308.4,2022-03-13,2024-11-12,2024,32.0,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:24INR0273,Al Pastor BESS,ERCOT,TX,Dawson,TX,Other,103.1,2022-03-06,2024-11-01,2024,31.9,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:24INR0295,Lucky Bluff BESS SLF,ERCOT,TX,Erath,TX,Battery,100.8,2022-03-29,2025-12-24,2025,44.9,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:24INR0312,Wigeon Whistle BESS,ERCOT,TX,Collin,TX,Other,122.9,2022-04-17,2024-12-20,2024,32.1,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:24INR0315,Black Springs BESS,ERCOT,TX,Palo Pinto,TX,Battery,120.68,2022-04-17,2025-12-23,2025,44.2,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:24INR0329,XE Murat [Adlong] Storage,ERCOT,TX,Harris,TX,Battery,60.14,2022-06-01,2025-12-30,2025,43.0,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:24INR0421,Swift Air Solar,ERCOT,TX,Ector,TX,Solar,146.5,2022-11-06,2025-01-02,2025,25.9,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:24INR0546,Crosby BESS,ERCOT,TX,Harris,TX,Battery,9.9,2023-03-09,2025-01-21,2025,22.5,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:24INR0580,Texas Bluebonnet Solar,ERCOT,TX,Mclennan,TX,Solar,9.72,2023-05-26,2025-04-15,2025,22.7,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:24INR0585,Pauline BESS,ERCOT,TX,Henderson,TX,Other,9.95,2023-06-12,2024-02-22,2024,8.4,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:24INR0586,Judkins BESS,ERCOT,TX,Ector,TX,Other,9.95,2023-06-12,2024-02-22,2024,8.4,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:24INR0587,Lufkin South BESS,ERCOT,TX,Angelina,TX,Other,9.95,2023-06-12,2024-02-21,2024,8.3,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:24INR0588,Cisco BESS,ERCOT,TX,Eastland,TX,Other,9.9,2023-06-12,2024-05-21,2024,11.3,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:24INR0591,Citrus City BESS,ERCOT,TX,Hidalgo,TX,Battery,9.9,2023-06-30,2025-07-16,2025,24.5,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:24INR0593,Falfur BESS,ERCOT,TX,Brooks,TX,Battery,9.8,2023-06-27,2025-02-03,2025,19.3,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:24INR0609,Rodeo Ranch Energy Storage Repowering,ERCOT,TX,Reeves,TX,Battery,10.0,2023-08-21,2025-04-18,2025,19.9,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:24INR0610,Century BESS,ERCOT,TX,Tarrant,TX,Other,9.88,2023-08-01,2024-12-18,2024,16.6,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:24INR0614,Russek Street BESS,ERCOT,TX,Reagan,TX,Other,9.9,2023-08-04,2024-12-20,2024,16.6,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:24INR0615,Pavlov BESS,ERCOT,TX,Matagorda,TX,Other,9.9,2023-08-04,2024-05-22,2024,9.6,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:24INR0624,Mainland BESS,ERCOT,TX,Galveston,TX,Other,9.9,2023-08-29,2024-06-21,2024,9.8,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:24INR0635,Ebony Energy Storage Repowering,ERCOT,TX,Comal,TX,Battery,5.0,2021-02-03,2025-01-13,2025,47.3,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:24INR0660,Liggett Switch BESS,ERCOT,TX,Dallas,TX,Other,9.88,2024-03-12,2024-12-19,2024,9.3,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:24INR0662,Prairie Creek BESS,ERCOT,TX,Dallas,TX,Battery,9.95,2024-01-25,2025-07-07,2025,17.4,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:24INR0759,Tynan BESS1,ERCOT,TX,Bee,TX,Battery,9.9,2024-05-21,2025-02-21,2025,9.1,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:25INR0328,Longbow BESS,ERCOT,TX,Brazoria,TX,Other,180.8,2023-01-22,2024-08-29,2024,19.2,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:25INR0642,Crockett BESS1,ERCOT,TX,Harris,TX,Other,9.95,2024-03-13,2024-12-13,2024,9.0,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:25INR0691,PHOTON BESS2 SLF,ERCOT,TX,Wharton,TX,Other,152.74,2022-06-01,2024-11-26,2024,29.9,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:26INR0683,Z0 BECK ROAD DGR,ERCOT,TX,Bexar,TX,Oil,60.0,2025-06-05,2025-11-06,2025,5.1,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:26INR0694,V2 Brooks Field DGR,ERCOT,TX,Bexar,TX,Oil,76.5,2025-06-05,2025-11-24,2025,5.7,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:SPP:GEN-2006-044,GEN-2006-044,SPP,TX,Hansford,TX,Wind,370.0,2006-12-04,2022-12-31,2022,192.9,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:SPP:GEN-2010-014,GEN-2010-014,SPP,TX,Hansford,TX,Wind,358.8,2010-03-31,2022-12-31,2022,153.0,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:SPP:GEN-2011-022,GEN-2011-022,SPP,TX,Hansford,TX,Wind,299.0,2011-03-31,2022-09-08,2022,137.3,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:SPP:GEN-2016-177,GEN-2016-177,SPP,TX,Gaines,TX,Gas,17.0,2017-01-23,2021-07-28,2021,54.1,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:SPP:GEN-2017-033,GEN-2017-033,SPP,TX,Baylor,TX,Wind,200.0,2017-05-31,2024-12-23,2024,90.8,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:CAISO:159A,ENERGIA SIERRA JUAREZ WIND,CAISO,MX,Baja California,,Wind,256.0,2006-12-22,2022-01-13,2022,180.7,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:CSU:CSU-2020-2,CSU-2020-2,West,,,,Gas,178.0,2020-07-08,2023-06-07,2023,35.0,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:22INR0468,Lower Rio BESS,ERCOT,,,,Battery,60.37,2021-02-09,2025-08-12,2025,54.0,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:22INR0540,Walstrom BESS,ERCOT,,,,Battery,205.31,2021-07-08,2025-10-06,2025,51.0,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:23INR0007,Outpost Solar,ERCOT,,,,Solar+Battery,517.3,2019-12-06,2025-08-20,2025,68.5,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:23INR0287,Avila BESS,ERCOT,,,,Battery,164.28,2021-05-31,2025-09-09,2025,51.3,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:23INR0619,Junction North BESS,ERCOT,,,,Battery,9.9,2023-06-14,2025-03-03,2025,20.6,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:24INR0460,Evelyn Battery Energy Storage System,ERCOT,,,,Battery,221.3,2023-01-03,2025-09-22,2025,32.6,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:24INR0596,Hearn Road BESS,ERCOT,,,,Battery,9.9,2023-06-27,2025-08-08,2025,25.4,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:25INR0223,TImmerman Power Plant,ERCOT,,,,Gas,188.4,2022-09-27,2025-08-14,2025,34.6,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:25INR0467,Bocanova Power,ERCOT,,,,Battery,150.46,2023-06-07,2025-08-28,2025,26.7,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:25INR0777,V4 Palo Alto DGR,ERCOT,,,,Other,33.0,2025-06-06,2025-10-21,2025,4.5,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:26INR0666,P2 HIGHLAND HILLS DGR,ERCOT,,,,Other,66.0,2025-06-06,2025-09-30,2025,3.8,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:26INR0674,X1 MEDINA BASE DGR,ERCOT,,,,Other,29.0,2025-06-06,2025-09-04,2025,3.0,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:26INR0675,A4 Pearsall DGR,ERCOT,,,,Other,58.0,2025-06-06,2025-10-10,2025,4.1,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:26INR0676,Q1 Valley Road DGR,ERCOT,,,,Other,29.0,2025-06-06,2025-10-15,2025,4.3,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:26INR0681,K2 Nacogdoches DGR,ERCOT,,,,Other,58.0,2025-06-06,2025-10-30,2025,4.8,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:ERCOT:26INR0684,Z5 Southton DGR,ERCOT,,,,Other,29.0,2025-06-06,2025-09-19,2025,3.4,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:SOCO:IC-237,Vogtle Unit 4,Southeast,,,,Nuclear,1158.0,2010-03-25,2024-04-30,2024,169.2,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:SRP:Q44a,Q44a,West,,,,Battery,100.0,2018-04-26,2023-12-31,2023,68.2,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:SRP_ANPP:Q30b,Q30b,West,,,,Solar,150.0,2021-07-29,2023-08-15,2023,24.5,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:SRP_PV-PC:Q07b,Q07b,West,,,,Solar,100.0,2017-06-15,2022-04-01,2022,57.5,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:SRP_PV-PC:Q07c,Q07c,West,,,,Solar,100.0,2017-06-15,2022-12-09,2022,65.8,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:TEC:61,61,Southeast,,,,Battery,95.0,2019-08-13,2021-12-31,2021,28.6,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z
+lbnl:TEC:77,77,Southeast,,,,Solar,8.0,2021-06-02,2022-12-01,2022,18.0,states,,5,longest,10,interconnection_durations,2026-10-02T09:16:25Z

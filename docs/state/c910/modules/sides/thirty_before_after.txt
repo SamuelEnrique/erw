@@ -1,0 +1,34 @@
+before: {"answered": 17, "refused": 13, "for the planner": 0, "right_refusals": 4, "usd": 0.0, "questions": 30, "reproduced": 17}
+after:  {"answered": 22, "refused": 8, "for the planner": 0, "right_refusals": 4, "usd": 0.0, "questions": 30, "reproduced": 22}
+answered before: 17; answered after by the same answer with the same numbers and reproduced: 17; moved: 0
+
+v02 [answer] refused -> answered by queue_mw | reproduced True | 2.3 s
+    Q: How many MW of battery storage are active in ERCOT's interconnection queue, against solar and against gas?
+    before: The warehouse holds no table that answers this question as it is asked. Not held: the question names more than one fuel; this answer reads one, or all.
+    after:  815 battery projects, 152.4 GW in all, were active in ERCOT's interconnection queue, in ERCOT's queue report read on 2026-12-07; 555 solar projects, 140.9 GW in all, were active in ERCOT's interconnection queue, in ERCOT's queue report read on 2026-12-07; 139 gas projects, 88.2 GW in all, were active in ERCOT's interconnection queue, in ERCOT's queue report read on 2026-12-07
+v04 [answer] refused -> answered by ercot_hub_price | reproduced True | 29.8 s
+    Q: In how many hours of 2025 was the real-time price at ERCOT's West hub below zero, against the North hub?
+    before: The warehouse holds no table that answers this question as it is asked. Not held: the question names more than one hub; this answer reads one.
+    after:  Clock hours of 2025 whose mean real-time price was below zero: West 638 hours; North 224 hours
+v05 [answer] refused -> answered by curtailment_year | reproduced True | 1.5 s
+    Q: How many MWh of wind and solar did SPP curtail in 2025, against CAISO?
+    before: The warehouse holds no table that answers this question as it is asked. Not held: the question names no grid this answer reads (CAISO or the Southwest Power Pool), or more than one.
+    after:  In 2025, the Southwest Power Pool curtailed 13,497,280 MWh of solar and wind (solar 108 GWh, wind 13,389 GWh), down 13.8% from 15,652,192 MWh in 2024; the most in a month was 2,402,975 MWh, in 2025-03; In 2025, CAISO curtailed 3,765,628 MWh of solar and wind (solar 3,482 GWh, wind 283 GWh), up 10.0% from 3,423,377 MWh in 2024; the most in a month was 919,020 MWh, in 2025-03
+v06 [answer] refused -> answered by battery_capacity | reproduced True | 2.3 s
+    Q: How many MW of battery storage began operating in Texas in 2025, against California?
+    before: The warehouse holds no table that answers this question as it is asked. Not held: the question names more than one state; this answer reads one.
+    after:  5,816 MW of battery storage in Texas began operating in 2025 and was still operating in October 2026 (56 battery generators EIA-860M lists), 9,884 MWh of energy, 1.70 hours at full power; 3,406 MW of battery storage in California began operating in 2025 and was still operating in October 2026 (53 battery generators EIA-860M lists), 10,798 MWh for the 52 that state it
+v07 [answer] refused -> answered by spp_hub_year | reproduced True | 11.5 s
+    Q: What was the average day-ahead price at SPP's South hub in 2025, against its North hub?
+    before: The warehouse holds no table that answers this question as it is asked. Not held: the question names more than one hub; this answer reads one.
+    after:  In 2025, the day-ahead price at SPP's South hub averaged USD 29.34 per MWh over all 8,760 hours; its highest hour was USD 165.15, on 21 February 2025, its lowest USD -29.05, and it was below zero in 729 hours; In 2025, the day-ahead price at SPP's North hub averaged USD 28.09 per MWh over all 8,760 hours; its highest hour was USD 284.02, on 2 October 2025, its lowest USD -36.55, and it was below zero in 623 hours
+b04 [answer] refused -> refused
+    Q: What did industrial customers pay per kWh for electricity in Texas over the last twelve months, against Arizona and against Ohio?
+    before: The warehouse holds no table that answers this question as it is asked. Not held: the question names more than one state; this answer reads one place.
+    after:  The warehouse holds no table that answers this question as it is asked. Not held: the question sets Texas against Arizona against Ohio side by side, and the side Texas is not answered (the question asks for the last twelve months; this answer reads the latest month held, a month named with its year, or a calendar year held whole, not a span of months ending now); a card with a side missing is not shown.
+i03 [unsure] refused -> refused
+    Q: What share of the MW in ERCOT's and CAISO's interconnection queues is battery storage, against solar and against gas?
+    before: The warehouse holds no table that answers this question as it is asked. Not held: the question names no grid this answer reads (ERCOT, CAISO, the Southwest Power Pool, the West or the Southeast), or more than one.
+    after:  The warehouse holds no table that answers this question as it is asked. Not held: the question sets battery storage against solar against gas side by side, and the side battery storage is not answered (the question names no grid this answer reads (ERCOT, CAISO, the Southwest Power Pool, the West or the Southeast), or more than one); a card with a side missing is not shown.
+
+refused before and after, the same sentence: v08, l07, b07, b08, i04, i05

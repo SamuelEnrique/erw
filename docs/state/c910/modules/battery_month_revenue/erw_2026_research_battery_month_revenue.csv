@@ -1,0 +1,18 @@
+# Energy Research Warehouse (ERW): Research, WHAT A MODELED BATTERY EARNED, MONTH BY MONTH
+# The question as typed: What did a 2-hour battery in ERCOT earn per MW in each of the last twelve months, and how far was the lowest month below the highest?
+# Computed 2026-12-14T12:06:45Z by warehouse/analysis/research/q_battery_month_revenue.py; method /data/methods/research_typed_questions on the ERW site
+# Table battery_stack_monthly: publisher ERCOT (prices; the revenue is modeled by the ERW); license public; read 2026-10-02
+# Each row names its table and the day its figures were read (the retrieved_at of the rows behind it).
+month,grid,hub,strategy,duration_hours,revenue_total_usd_per_mw,revenue_energy_usd_per_mw,revenue_ancillary_usd_per_mw,days_held,days_in_month,table,read
+2025-10,ERCOT,HB_HUBAVG,foresight,2,5064.0782,3186.1117,1877.9665,31,31,battery_stack_monthly,2026-10-02T21:00:50Z
+2025-11,ERCOT,HB_HUBAVG,foresight,2,5038.3143,2225.2705,2813.0438,30,30,battery_stack_monthly,2026-10-02T21:00:50Z
+2025-12,ERCOT,HB_HUBAVG,foresight,2,5154.563,2188.0674,2966.4956,31,31,battery_stack_monthly,2026-10-02T21:00:50Z
+2026-01,ERCOT,HB_HUBAVG,foresight,2,11334.0013,4393.9107,6940.0906,31,31,battery_stack_monthly,2026-10-02T21:00:50Z
+2026-02,ERCOT,HB_HUBAVG,foresight,2,2765.878,1749.4128,1016.4652,28,28,battery_stack_monthly,2026-10-02T21:00:50Z
+2026-03,ERCOT,HB_HUBAVG,foresight,2,3980.0092,2912.7455,1067.2637,31,31,battery_stack_monthly,2026-10-02T21:00:50Z
+2026-04,ERCOT,HB_HUBAVG,foresight,2,6327.9747,4219.2582,2108.7165,30,30,battery_stack_monthly,2026-10-02T21:00:50Z
+2026-05,ERCOT,HB_HUBAVG,foresight,2,3669.1363,1327.9089,2341.2274,31,31,battery_stack_monthly,2026-10-02T21:00:50Z
+2026-06,ERCOT,HB_HUBAVG,foresight,2,2558.3953,1234.772,1323.6233,30,30,battery_stack_monthly,2026-10-02T21:00:50Z
+2026-07,ERCOT,HB_HUBAVG,foresight,2,2688.6509,1640.1195,1048.5314,31,31,battery_stack_monthly,2026-10-02T21:00:50Z
+2026-08,ERCOT,HB_HUBAVG,foresight,2,5164.3412,3774.793,1389.5482,31,31,battery_stack_monthly,2026-10-02T21:00:50Z
+2026-09,ERCOT,HB_HUBAVG,foresight,2,4889.0649,2651.4203,2237.6446,30,30,battery_stack_monthly,2026-10-02T21:00:50Z

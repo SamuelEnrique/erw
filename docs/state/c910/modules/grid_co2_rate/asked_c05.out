@@ -1,0 +1,20 @@
+====================================================================================================
+c05 | What was the average carbon intensity of CAISO's electricity in 2025, in kg of CO2 per MWh?
+log: research: grid_co2_rate picked (its words: co2, per mwh, grid) || research: the Python file printed 2 numbers, all matched; Stata not run here (no Stata on this machine)
+id: grid_co2_rate | answers: How many kilograms of CO2 did a MWh carry on average, at each grid's average hourly rate, in 2025, on CAISO?
+sentence: On average in 2025, a MWh carried 190.0 kg of CO2 on CAISO, over the 8,614 hours it holds (98.3% of the period's 8,760)
+why: The figure is the plain mean of the hours counted: each hour once, which is what a load taking the same MW in every hour carries per MWh. Months with under 99 percent of their hours in the comparison: 2025-03, 2025-10, 2025-11. The average rate is EIA-930's CO2 of the electricity consumed over demand, by balancing authority (carbon_intensity_hourly, intensity_demand: ERCO, CISO, SWPP). It is what the grid's average MWh carried in the hour, not what one more MWh of load would add, and a mean weighted by the grid's own demand would differ from this one. The figures are of the hours counted, not of the whole period; no missing hour is filled. The comparison is of ERCOT, CAISO and SPP, the three grids whose prices the ERW publishes.
+numbers: {"grids": 1, "hours": 8614, "hours_period": 8760, "caiso_kg_mwh": 189.9517}
+python all matched: True | 2 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "carbon_intensity_hourly", "publisher": "EIA", "license": "public", "read": "2026-12-04"}
+seconds: 3.2
+====================================================================================================
+w6 | How clean was the Texas grid in 2025, in kg of CO2 per MWh?
+log: research: grid_co2_rate picked (its words: co2, per mwh, grid) || research: the Python file printed 2 numbers, all matched; Stata not run here (no Stata on this machine)
+id: grid_co2_rate | answers: How many kilograms of CO2 did a MWh carry on average, at each grid's average hourly rate, in 2025, on ERCOT?
+sentence: On average in 2025, a MWh carried 314.6 kg of CO2 on ERCOT, over the 8,664 hours it holds (98.9% of the period's 8,760)
+why: The figure is the plain mean of the hours counted: each hour once, which is what a load taking the same MW in every hour carries per MWh. Months with under 99 percent of their hours in the comparison: 2025-12. The average rate is EIA-930's CO2 of the electricity consumed over demand, by balancing authority (carbon_intensity_hourly, intensity_demand: ERCO, CISO, SWPP). It is what the grid's average MWh carried in the hour, not what one more MWh of load would add, and a mean weighted by the grid's own demand would differ from this one. The figures are of the hours counted, not of the whole period; no missing hour is filled. The comparison is of ERCOT, CAISO and SPP, the three grids whose prices the ERW publishes.
+numbers: {"grids": 1, "hours": 8664, "hours_period": 8760, "ercot_kg_mwh": 314.6318}
+python all matched: True | 2 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "carbon_intensity_hourly", "publisher": "EIA", "license": "public", "read": "2026-09-30"}
+seconds: 4.1

@@ -20,8 +20,18 @@ NAME = "interconnection_time"
 TITLE = "FROM INTERCONNECTION REQUEST TO OPERATION"
 ASKS = ("How long did projects take from interconnection request to commercial operation in CAISO, ERCOT, the Southwest Power Pool, "
         "or the non-ISO West or Southeast (a fuel and a year of operation if named, else the five latest years)?")
-MATCH = [("interconnect", "queue"), ("how long", "time", "months", "years", "median", "duration", "wait", "delay")]
-AVOID = ("price", "cost", "fee", "withdraw", "how many", "capacity in", "forecast")
+# session 23052 (chain 910): a developer's plain words for the same wait reached no answer ("how long did wind projects wait to connect",
+# "from request to operation", "the connection wait"), and "how many months did projects take" was kept out by "how many", which was
+# there for the questions that count projects. The count's own words stay out; a question about a load's wait is another answer's
+# (q_large_load_waits_stated), so a load or a data center named keeps a question from the three answers that read generation projects
+CONNECT_WORDS = ("request to operation", "request to commercial operation", " to connect ", "connection wait", "connection time", " to get connected ",
+                 "grid connection")
+HOW_MANY = tuple(f"how many {x}" for x in ("projects", "requests", "applications", "generators", "plants", "mw", "megawatts", "gw", "gigawatts", "wind",
+                                           "solar", "battery", "batteries", "storage", "gas", "nuclear", "hybrid", "interconnection", "queued", "active",
+                                           "new", "are", "were", "have", "of")) + ("number of projects", "number of requests")
+LOADS = ("large load", " load ", " loads ", "data center", "datacenter", "data centre", "data-center")
+MATCH = [("interconnect", "queue") + CONNECT_WORDS, ("how long", "time", "months", "years", "median", "duration", "wait", "delay")]
+AVOID = ("price", "cost", "fee", "withdraw", "capacity in", "forecast") + HOW_MANY + LOADS
 PLACES = {"caiso", "california", "ercot", "texas", "spp", "southwest power pool", "west", "southeast"}
 COVERS = {"delay", "how long", "wait"}
 TAKES_QUESTION = True
@@ -67,7 +77,12 @@ def compute(in_dir=None, question=None):
     if year and not (int(d["operation_year"].astype(int).min()) <= year <= last):
         raise NoData(f"the file holds years of operation from {d['operation_year'].astype(int).min()} to {last}, not {year}")
     g = d[(d["grid"] == grid) & d["operation_year"].astype(int).between(*span)]
+    hybrids = {}
     if fuel:
+        # chain 910 (session 23035, the fourth thirty's fb04): "battery projects" is read as Berkeley Lab's fuel Battery alone; the projects that
+        # name the fuel beside another (Solar+Battery) are not in the figure, and the card did not say so. They are counted and said
+        mixed = g[(g["fuel"] != fuel) & g["fuel"].astype(str).str.split("+").apply(lambda parts: fuel in [p.strip() for p in parts])]
+        hybrids = {str(k): int(v) for k, v in mixed["fuel"].value_counts().sort_index().items()}
         g = g[g["fuel"] == fuel]
     if len(g) < 5:
         raise NoData(f"fewer than five {fuel.lower() + ' ' if fuel else ''}projects in {grid} reached operation in {span[0]}" + (f" to {span[1]}" if span[0] != span[1] else ""))
@@ -78,6 +93,7 @@ def compute(in_dir=None, question=None):
     kind = "the year named" if year else "no year was named: the five latest years of operation in the file"
     words = {"CAISO": "CAISO", "ERCOT": "ERCOT", "SPP": "the Southwest Power Pool", "West": "the West outside the ISOs", "Southeast": "the Southeast"}[grid]
     return rows, {"tables": [table_line(t_, in_dir) for t_ in TABLES], "grid": grid, "words": words, "fuel": fuel, "when": when, "kind": kind,
+                  "hybrids": hybrids,
                   "asks": f"How long did {fuel.lower() + ' ' if fuel else ''}projects that reached operation {when} in {words} take from interconnection request to operation? ({kind})"}
 
 
@@ -97,6 +113,11 @@ def card(rows, meta, n):
            f"{meta['when']} ({meta['kind']}){', fuel ' + meta['fuel'] if meta['fuel'] else ''}: the months from request to operation of each, their "
            f"median and quartiles, not weighted by MW ({fmt(n['mw'], 0)} MW in all). Projects that withdrew or still wait are not counted, so this "
            "is the time the finished projects took, not the wait of a request made today.")
+    if meta.get("hybrids"):      # session 23035: the projects that name the fuel beside another are not in the figure
+        k = sum(meta["hybrids"].values())
+        why += (f" Not counted: {fmt(k, 0)} more project{'s' if k != 1 else ''} that reached operation {meta['when']} in {meta['words']} and name "
+                f"{meta['fuel'].lower()} beside another technology (" + ", ".join(f"{name} {v}" for name, v in meta["hybrids"].items())
+                + f"); the figure is of Berkeley Lab's fuel {meta['fuel']} alone.")
     by = {}
     for r in rows:
         by.setdefault(r["operation_year"], []).append(r["months"])
@@ -146,3 +167,8 @@ AVOID = tuple(globals().get("AVOID", ())) + ("longest", "shortest", "fastest", "
 
 # chain 840 (window 2's row BW60): the question the refusal offers for this card, answered as typed (ASKS lists its choices)
 EXAMPLE = 'How long did projects take from interconnection request to commercial operation in ERCOT?'
+
+
+# chain 910 (session 23021, the fifth twenty's e14): "the projects that entered the queue in 2019 and withdrew" were given the projects
+# that reached operation in 2019. The year this answer reads is the year of operation, and it reads only projects that reached it
+AVOID = tuple(globals().get("AVOID", ())) + ("withdr", "entered", "stay in the queue", "stayed in the queue", "still waiting", "cancel")

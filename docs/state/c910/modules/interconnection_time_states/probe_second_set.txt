@@ -1,0 +1,31 @@
+# Chain 910 (session 23028): a second set of near neighbours for interconnection_time_states, written before any of them was asked
+Which state had the shortest interconnection wait from request to operation for solar?
+Rank the states by how long projects took from interconnection request to commercial operation.
+How many months did battery projects in California counties take from interconnection request to operation?
+Compare the time from interconnection request to operation in Oklahoma and Kansas.
+How long did wind projects take from interconnection request to operation in Oklahoma versus Kansas in 2023?
+What is the median duration from interconnection request to commercial operation by state for gas projects?
+Top 3 states by longest time from queue entry to commercial operation?
+In which county did projects take longest from interconnection request to operation in Florida?
+How long did projects in Maricopa County, Arizona take from interconnection request to operation?
+How long did it take projects in New Mexico to go from interconnection request to operation?
+How long does it take to get through the interconnection queue in Oklahoma?
+Did projects in Florida take longer than projects in Georgia from interconnection request to operation?
+Which states have the longest interconnection queues?
+How long did solar projects in west Texas counties take from interconnection request to operation?
+How long did projects in TX take from interconnection request to operation by county?
+In which states did interconnection take the longest for projects over 100 MW?
+Which state's projects waited longest between interconnection request and operation?
+How long did projects in North Carolina take from interconnection request to operation?
+How long did projects in Nebraska and South Dakota take from interconnection request to operation in 2021 to 2025?
+What is the average time from interconnection request to operation in Florida?
+What was the mean time from interconnection request to operation in Florida?
+How long did projects in Washington County, Florida take from interconnection request to operation?
+How long did projects in St. Lucie County, Florida take from interconnection request to operation?
+In which Florida counties did solar projects take longest from interconnection request to operation in 2024?
+Which state is best for a fast interconnection, by the time from request to operation?
+Should we build in the state with the shortest wait from interconnection request to operation?
+How long did projects in California take from interconnection request to operation, by county?
+How long did projects in Texas and California take from interconnection request to commercial operation, state by state?
+What is the state of the interconnection queue in ERCOT and how long do projects wait?
+How long did battery storage projects in the state of California take from interconnection request to operation in 2025?

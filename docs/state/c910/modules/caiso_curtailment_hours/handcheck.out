@@ -1,0 +1,16 @@
+question: In how many hours of 2025 was CAISO curtailing solar, and how many MWh did it curtail in those hours?
+card: CAISO curtailed solar in 4,082 clock hours of 2025 (Pacific standard time), 46.6% of its hours, and 3,482,323 MWh in those hours
+rows of 2025 (Pacific standard time) that are not five-minute MW rows: 0
+hours: card 4,082 | by hand 4,082 | match
+mwh: card 3,482,323 | by hand 3,482,323 | match
+share_hours_pct: card 46.6 | by hand 46.6 | match
+hours_in_period: card 8,760 | by hand 8,760 | match
+hours_over_1_mwh: card 3,896 | by hand 3,896 | match
+hours_at_most_001_mwh: card 0 | by hand 0 | match
+local_mwh: card 2,912,133 | by hand 2,912,133 | match
+system_mwh: card 570,190 | by hand 570,190 | match
+top_hour_mwh: card 9,382 | by hand 9,382 | match
+top_hour_pst: card 2025-03-18 15:00 | by hand 2025-03-18 15:00 | match
+route two, the table's day rows of 2025: 365 days (the year has 365), 3,482,322.883 MWh | card 3,482,322.875 MWh | match to the MWh
+the hours counted, by hour of the Pacific standard clock (hour: count): 04: 35, 05: 100, 06: 203, 07: 307, 08: 336, 09: 331, 10: 343, 11: 341, 12: 346, 13: 349, 14: 355, 15: 348, 16: 325, 17: 213, 18: 138, 19: 12
+11 of 11 match to the card's rounding

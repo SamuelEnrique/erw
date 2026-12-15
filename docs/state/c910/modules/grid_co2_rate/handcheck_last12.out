@@ -1,0 +1,6 @@
+period 2025-12-01T00:00:00Z to 2026-12-01T00:00:00Z
+ERCOT: own hours 8664, own mean 307.0726
+CAISO: own hours 8423, own mean 133.8008
+SPP: own hours 5832, own mean 405.9121
+over the 8327 hours ERCOT, CAISO all hold: ERCOT 305.3669; CAISO 132.7386
+over the 5712 hours ERCOT, CAISO, SPP all hold: ERCOT 308.1282; CAISO 134.0492; SPP 405.1633

@@ -1,0 +1,11 @@
+card: In how many of the last five whole years was the Texas evening premium above 10 dollars per MWh?
+years [2021, 2022, 2023, 2024, 2025] | every 15-minute interval held: True
+premiums by hand: {2021: 2.975, 2022: 13.68, 2023: 5.685, 2024: 8.285, 2025: 13.65}
+years: by hand 5 | card 5 | MATCH
+years_counted: by hand 2 | card 2 | MATCH
+highest_usd_mwh: by hand 13.68 | card 13.68 | MATCH
+lowest_usd_mwh: by hand 2.975 | card 2.975 | MATCH
+latest_usd_mwh: by hand 13.65 | card 13.65 | MATCH
+years counted by hand: [2022, 2025]
+the year after the last, is it whole (it must not be, or the card is not the latest): 2026 33120
+ALL MATCH

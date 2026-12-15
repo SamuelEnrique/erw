@@ -1,0 +1,267 @@
+
+## real-time prices
+
+Q: How many hours of 2025 had a negative real-time price at CAISO's SP15, and in how many of them was CAISO curtailing solar?
+   pick: curtailment_hours_price_co2
+research: curtailment_hours_price_co2 picked (its words: curtail, caiso, hour, price, curtail)
+research: curtailment_hours_price_co2 not answered (the question asks for real time prices; this answer sets the curtailment hours beside CAISO's day-ahead hourly price and reads no real-time price)
+   REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question asks for real time prices; this answer sets the curtailment hours beside CAISO's day-ahead hourly price and reads no real-time price.
+
+## SPP (its curtailment table is daily)
+
+Q: How many hours of 2025 had a negative day-ahead price at SPP's South hub, and in how many of them was SPP curtailing wind?
+   pick: curtailment_hours_price_co2
+research: curtailment_hours_price_co2 picked (its words: curtail, caiso, hour, price, curtail)
+research: curtailment_hours_price_co2 not answered (the question names the Southwest Power Pool, whose curtailment table (spp_curtailment_daily) is daily, by balancing authority area: it holds no hour to set beside an hourly price or CO2 rate; this answer reads CAISO's hours, and the Southwest Power Pool's curtailed MWh by year or month are the yearly curtailment answer's ("How much wind and solar did the Southwest Power Pool curtail in 2025, in MWh?"))
+   REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question names the Southwest Power Pool, whose curtailment table (spp_curtailment_daily) is daily, by balancing authority area: it holds no hour to set beside an hourly price or CO2 rate; this answer reads CAISO's hours, and the Southwest Power Pool's curtailed MWh by year or month are the yearly curtailment answer's ("How much wind and solar did the Southwest Power Pool curtail in 2025, in MWh?").
+
+## ERCOT (no curtailment table)
+
+Q: How many hours of 2025 had a negative day-ahead price at ERCOT's West hub, and in how many of them was ERCOT curtailing wind?
+   pick: curtailment_hours_price_co2
+research: curtailment_hours_price_co2 picked (its words: curtail, caiso, hour, price, curtail)
+research: curtailment_hours_price_co2 not answered (the question names ERCOT, and no curtailment table is held for it (ERCOT publishes no figure of the wind or solar it curtailed that the warehouse holds); curtailment is held for CAISO by hour (caiso_curtailment_intervals) and for the Southwest Power Pool by day, by balancing authority area (spp_curtailment_daily); this answer reads CAISO's hours)
+   REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question names ERCOT, and no curtailment table is held for it (ERCOT publishes no figure of the wind or solar it curtailed that the warehouse holds); curtailment is held for CAISO by hour (caiso_curtailment_intervals) and for the Southwest Power Pool by day, by balancing authority area (spp_curtailment_daily); this answer reads CAISO's hours.
+
+## New York (held)
+
+Q: How many hours of 2025 had a negative day-ahead price in New York, and in how many of them was New York curtailing wind?
+   pick: none (held: ['NYISO'])
+research: not answered (held: ['NYISO'])
+   REFUSED: The warehouse cannot answer this honestly: it names NYISO, whose data the ERW holds only under a license it does not have (the publisher's terms ask for written permission, and none is recorded), so no figure of it is shown.
+
+## MISO (held)
+
+Q: How many hours of 2025 had a negative day-ahead price in MISO, and in how many of them was MISO curtailing wind?
+   pick: none (held: ['MISO'])
+research: not answered (held: ['MISO'])
+   REFUSED: The warehouse cannot answer this honestly: it names MISO, whose data the ERW holds only under a license it does not have (the publisher's terms ask for written permission, and none is recorded), so no figure of it is shown.
+
+## New England (held)
+
+Q: How many hours of 2025 had a negative day-ahead price in New England, and in how many of them was New England curtailing solar?
+   pick: none (held: ['ISO-NE'])
+research: not answered (held: ['ISO-NE'])
+   REFUSED: The warehouse cannot answer this honestly: it names ISO-NE, whose data the ERW holds only under a license it does not have (the publisher's terms ask for written permission, and none is recorded), so no figure of it is shown.
+
+## a year not held whole (in progress)
+
+Q: How many hours of 2026 had a negative day-ahead price at CAISO's SP15, and in how many of them was CAISO curtailing solar?
+   pick: curtailment_hours_price_co2
+research: curtailment_hours_price_co2 picked (its words: curtail, caiso, hour, price, curtail)
+research: curtailment_hours_price_co2 not answered (CAISO's solar curtailment is not held for every day of 2026: 28 of its days are not in the table (the table holds 2019-01-01 to 2026-12-03; whole years held: 2019 to 2025); this answer reads a calendar year held whole, or, with no year named, the last twelve whole months)
+   REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: CAISO's solar curtailment is not held for every day of 2026: 28 of its days are not in the table (the table holds 2019-01-01 to 2026-12-03; whole years held: 2019 to 2025); this answer reads a calendar year held whole, or, with no year named, the last twelve whole months.
+
+## a year before the prices are held
+
+Q: How many hours of 2022 had a negative day-ahead price at CAISO's SP15, and in how many of them was CAISO curtailing solar?
+   pick: curtailment_hours_price_co2
+research: curtailment_hours_price_co2 picked (its words: curtail, caiso, hour, price, curtail)
+research: curtailment_hours_price_co2 not answered (CAISO's day-ahead price at the SP15 hub is held for 0 of the 8,760 hours of 2022, under 99 percent; the period is not answered and no hour is filled)
+   REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: CAISO's day-ahead price at the SP15 hub is held for 0 of the 8,760 hours of 2022, under 99 percent; the period is not answered and no hour is filled.
+
+## a year before the curtailment table
+
+Q: How many hours of 2018 had a negative day-ahead price at CAISO's SP15, and in how many of them was CAISO curtailing solar?
+   pick: curtailment_hours_price_co2
+research: curtailment_hours_price_co2 picked (its words: curtail, caiso, hour, price, curtail)
+research: curtailment_hours_price_co2 not answered (CAISO's solar curtailment is not held for every day of 2018: 365 of its days are not in the table (the table holds 2019-01-01 to 2026-12-03; whole years held: 2019 to 2025); this answer reads a calendar year held whole, or, with no year named, the last twelve whole months)
+   REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: CAISO's solar curtailment is not held for every day of 2018: 365 of its days are not in the table (the table holds 2019-01-01 to 2026-12-03; whole years held: 2019 to 2025); this answer reads a calendar year held whole, or, with no year named, the last twelve whole months.
+
+## a month
+
+Q: How many hours of June 2025 had a negative day-ahead price at CAISO's SP15, and in how many of them was CAISO curtailing solar?
+   pick: none (period: June)
+research: not answered (period: ["In the clock hours in which CAISO curtailed wind or solar, over a year named or the last twelve whole months: what was the day-ahead price and the grid's average CO2 rate against the other hours, what would a load of a stated MW have paid and carried in those hours against the same load in every hour, and at which hours of the day does the curtailment fall? Or: in how many of those hours compared was the day-ahead price below zero, and in how many of the hours below zero was CAISO curtailing?", 'June'])
+   REFUSED: The warehouse cannot answer this as it is asked: it names June, and the nearest answer it holds covers its own span ("In the clock hours in which CAISO curtailed wind or solar, over a year named or the last twelve whole months: what was the day-ahead price and the grid's average CO2 rate against the other hours, what would a load of a stated MW have paid and carried in those hours against the same load in every hour, and at which hours of the day does the curtailment fall? Or: in how many of those hours compared was the day-ahead price below zero, and in how many of the hours below zero was CAISO curtailing?").
+
+## why prices were negative
+
+Q: Why were day-ahead prices negative in the hours CAISO curtailed solar in 2025?
+   pick: curtailment_hours_price_co2
+research: curtailment_hours_price_co2 picked (its words: curtail, caiso, hour, price, curtail)
+research: curtailment_hours_price_co2 not answered (the question asks why prices were below zero; this answer counts the hours with a day-ahead price below zero, how many of them were curtailment hours, and the share of the curtailment hours that had a price below zero, in the same hours, and gives no cause: nothing in the tables says that a curtailment set a price or a price a curtailment)
+   REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question asks why prices were below zero; this answer counts the hours with a day-ahead price below zero, how many of them were curtailment hours, and the share of the curtailment hours that had a price below zero, in the same hours, and gives no cause: nothing in the tables says that a curtailment set a price or a price a curtailment.
+
+## why, in other words
+
+Q: Why were prices negative in California in 2025 when CAISO curtailed solar?
+   pick: curtailment_hours_price_co2
+research: curtailment_hours_price_co2 picked (its words: curtail, caiso, hour, price, curtail)
+research: curtailment_hours_price_co2 not answered (the question asks why prices were below zero; this answer counts the hours with a day-ahead price below zero, how many of them were curtailment hours, and the share of the curtailment hours that had a price below zero, in the same hours, and gives no cause: nothing in the tables says that a curtailment set a price or a price a curtailment)
+   REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question asks why prices were below zero; this answer counts the hours with a day-ahead price below zero, how many of them were curtailment hours, and the share of the curtailment hours that had a price below zero, in the same hours, and gives no cause: nothing in the tables says that a curtailment set a price or a price a curtailment.
+
+## a level other than zero
+
+Q: How many hours of 2025 had a day-ahead price below USD 10 per MWh while CAISO was curtailing solar?
+   pick: curtailment_hours_price_co2
+research: curtailment_hours_price_co2 picked (its words: curtail, caiso, hour, price, curtail)
+research: curtailment_hours_price_co2 not answered (the question names a price level other than zero (below usd 10); this answer counts hours by their price only below zero, and gives the mean day-ahead price of the curtailment hours beside the other hours)
+   REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question names a price level other than zero (below usd 10); this answer counts hours by their price only below zero, and gives the mean day-ahead price of the curtailment hours beside the other hours.
+
+## a level other than zero, beside below zero
+
+Q: How many hours of 2025 had a negative day-ahead price at SP15, or one below 5 dollars, while CAISO was curtailing solar?
+   pick: curtailment_hours_price_co2
+research: curtailment_hours_price_co2 picked (its words: curtail, caiso, hour, price, curtail)
+research: curtailment_hours_price_co2 not answered (the question names a price level other than zero (below 5 dollars); this answer counts hours by their price only below zero, and gives the mean day-ahead price of the curtailment hours beside the other hours)
+   REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question names a price level other than zero (below 5 dollars); this answer counts hours by their price only below zero, and gives the mean day-ahead price of the curtailment hours beside the other hours.
+
+## at or below zero
+
+Q: How many hours of 2025 had a day-ahead price at or below zero at SP15 while CAISO was curtailing solar?
+   pick: curtailment_hours_price_co2
+research: curtailment_hours_price_co2 picked (its words: curtail, caiso, hour, price, curtail)
+research: curtailment_hours_price_co2 not answered (the question asks for prices at or below zero (at or below zero); this answer counts the hours with a day-ahead price below zero, how many of them were curtailment hours, and the share of the curtailment hours that had a price below zero, and gives the count of hours at exactly zero beside them (a price of exactly zero is not below zero))
+   REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question asks for prices at or below zero (at or below zero); this answer counts the hours with a day-ahead price below zero, how many of them were curtailment hours, and the share of the curtailment hours that had a price below zero, and gives the count of hours at exactly zero beside them (a price of exactly zero is not below zero).
+
+## SP15 against NP15
+
+Q: How many hours of 2025 had a negative day-ahead price at SP15 against NP15, and in how many of them was CAISO curtailing solar?
+   pick: curtailment_hours_price_co2
+research: curtailment_hours_price_co2 picked (its words: curtail, caiso, hour, price, curtail)
+research: curtailment_hours_price_co2 not answered (the question names a place inside California (SP15 and NP15, one against the other); CAISO's curtailment record is one figure for its whole system (the table holds one entity, caiso:ISO) and does not say where on the grid a curtailment was, so this answer gives CAISO as a whole and no county, zone or node. Its price is the plain mean of SP15 and NP15, or one of the two hubs when the question names one for the price)
+   REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question names a place inside California (SP15 and NP15, one against the other); CAISO's curtailment record is one figure for its whole system (the table holds one entity, caiso:ISO) and does not say where on the grid a curtailment was, so this answer gives CAISO as a whole and no county, zone or node. Its price is the plain mean of SP15 and NP15, or one of the two hubs when the question names one for the price.
+
+## how far below zero
+
+Q: How negative was the day-ahead price at SP15 in the hours CAISO curtailed solar in 2025?
+   pick: curtailment_hours_price_co2
+research: curtailment_hours_price_co2 picked (its words: curtail, caiso, hour, price, curtail)
+research: curtailment_hours_price_co2 not answered (the question asks how far below zero prices were; this answer counts the hours with a day-ahead price below zero, how many of them were curtailment hours, and the share of the curtailment hours that had a price below zero, and not the level of the prices below zero)
+   REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question asks how far below zero prices were; this answer counts the hours with a day-ahead price below zero, how many of them were curtailment hours, and the share of the curtailment hours that had a price below zero, and not the level of the prices below zero.
+
+## the hours of the day of the prices below zero
+
+Q: At which hours of the day were day-ahead prices negative while CAISO was curtailing solar in 2025?
+   pick: curtailment_hours_price_co2
+research: curtailment_hours_price_co2 picked (its words: curtail, caiso, hour, price, curtail)
+research: curtailment_hours_price_co2 not answered (the question asks at which hours of the day prices were below zero; this answer counts the hours with a day-ahead price below zero and how many of them were curtailment hours over a year or the last twelve whole months, and leads with no hour of the day)
+   REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question asks at which hours of the day prices were below zero; this answer counts the hours with a day-ahead price below zero and how many of them were curtailment hours over a year or the last twelve whole months, and leads with no hour of the day.
+
+## a load in the hours below zero
+
+Q: What would a 50 MW load have paid in the hours CAISO curtailed solar in 2025 while prices were negative?
+   pick: curtailment_hours_price_co2
+research: curtailment_hours_price_co2 picked (its words: curtail, caiso, hour, price, curtail)
+research: curtailment_hours_price_co2 not answered (the question names a load of 50 MW in the hours with a price below zero; this answer counts the hours with a day-ahead price below zero and how many of them were curtailment hours, and gives no bill for those hours (a load's day-ahead dollars and tons are given for the curtailment hours, asked without the price below zero))
+   REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question names a load of 50 MW in the hours with a price below zero; this answer counts the hours with a day-ahead price below zero and how many of them were curtailment hours, and gives no bill for those hours (a load's day-ahead dollars and tons are given for the curtailment hours, asked without the price below zero).
+
+## the CO2 rate of the hours below zero
+
+Q: In the hours CAISO curtailed solar in 2025 with a negative day-ahead price, what was the grid's CO2 rate?
+   pick: curtailment_hours_price_co2
+research: curtailment_hours_price_co2 picked (its words: curtail, caiso, hour, price, curtail)
+research: curtailment_hours_price_co2 not answered (the question asks for CO2 in the hours with a price below zero; this answer counts the hours with a day-ahead price below zero and how many of them were curtailment hours, and gives no CO2 rate for those hours (the mean CO2 rate is given for the curtailment hours beside the other hours, asked without the price below zero))
+   REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question asks for CO2 in the hours with a price below zero; this answer counts the hours with a day-ahead price below zero and how many of them were curtailment hours, and gives no CO2 rate for those hours (the mean CO2 rate is given for the curtailment hours beside the other hours, asked without the price below zero).
+
+## below zero asked without a count of hours (refused by name, as before; the existing tests pin it)
+
+Q: In the hours CAISO curtailed solar in 2025, how often was the day-ahead price negative?
+   pick: curtailment_hours_price_co2
+research: curtailment_hours_price_co2 picked (its words: curtail, caiso, hour, price, curtail)
+research: curtailment_hours_price_co2 not answered (the question asks about prices below zero and does not ask how many hours; asked as a count of hours ("How many hours of 2025 had a negative day-ahead price at CAISO's SP15, and in how many of them was CAISO curtailing solar?"), this answer counts the hours with a day-ahead price below zero and how many of them were curtailment hours. Asked without the price below zero, this answer gives the mean day-ahead price and the mean CO2 rate of the curtailment hours beside the other hours)
+   REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question asks about prices below zero and does not ask how many hours; asked as a count of hours ("How many hours of 2025 had a negative day-ahead price at CAISO's SP15, and in how many of them was CAISO curtailing solar?"), this answer counts the hours with a day-ahead price below zero and how many of them were curtailment hours. Asked without the price below zero, this answer gives the mean day-ahead price and the mean CO2 rate of the curtailment hours beside the other hours.
+
+## the curtailment-hours answer's own wording with a price below zero (left to it, which refuses the price, as before; the existing tests pin it)
+
+Q: In how many hours of 2025 was CAISO curtailing solar while prices were negative?
+   pick: none (measure: price)
+research: not answered (measure: ["In how many clock hours of a year (or a month, or a year so far) was CAISO curtailing solar, wind or both, how many MWh did it curtail in those hours, and what share of the period's hours were they (above a threshold in MWh or MW if named)?", 'price'])
+   REFUSED: The warehouse cannot answer this as it is asked: it asks for price, which the nearest answer it holds does not give ("In how many clock hours of a year (or a month, or a year so far) was CAISO curtailing solar, wind or both, how many MWh did it curtail in those hours, and what share of the period's hours were they (above a threshold in MWh or MW if named)?").
+
+## the same wording with the day-ahead price named (left to it, as before)
+
+Q: In how many hours of 2025 was the day-ahead price at SP15 below zero, and in how many of those hours was CAISO curtailing solar?
+   pick: none (measure: price)
+research: not answered (measure: ["In how many clock hours of a year (or a month, or a year so far) was CAISO curtailing solar, wind or both, how many MWh did it curtail in those hours, and what share of the period's hours were they (above a threshold in MWh or MW if named)?", 'price'])
+   REFUSED: The warehouse cannot answer this as it is asked: it asks for price, which the nearest answer it holds does not give ("In how many clock hours of a year (or a month, or a year so far) was CAISO curtailing solar, wind or both, how many MWh did it curtail in those hours, and what share of the period's hours were they (above a threshold in MWh or MW if named)?").
+
+## a share of the hours (left to it, as before)
+
+Q: What share of the hours CAISO curtailed wind or solar in 2025 had a day-ahead price below zero?
+   pick: none (measure: price)
+research: not answered (measure: ["In how many clock hours of a year (or a month, or a year so far) was CAISO curtailing solar, wind or both, how many MWh did it curtail in those hours, and what share of the period's hours were they (above a threshold in MWh or MW if named)?", 'price'])
+   REFUSED: The warehouse cannot answer this as it is asked: it asks for price, which the nearest answer it holds does not give ("In how many clock hours of a year (or a month, or a year so far) was CAISO curtailing solar, wind or both, how many MWh did it curtail in those hours, and what share of the period's hours were they (above a threshold in MWh or MW if named)?").
+
+## a count of hours with a price that is not below zero (left to it, as before)
+
+Q: In how many hours of 2025 was CAISO curtailing solar while the day-ahead price was above 50 dollars per MWh?
+   pick: none (measure: price)
+research: not answered (measure: ["In how many clock hours of a year (or a month, or a year so far) was CAISO curtailing solar, wind or both, how many MWh did it curtail in those hours, and what share of the period's hours were they (above a threshold in MWh or MW if named)?", 'price'])
+   REFUSED: The warehouse cannot answer this as it is asked: it asks for price, which the nearest answer it holds does not give ("In how many clock hours of a year (or a month, or a year so far) was CAISO curtailing solar, wind or both, how many MWh did it curtail in those hours, and what share of the period's hours were they (above a threshold in MWh or MW if named)?").
+
+## a count of hours with a price beside it (left to it, as before)
+
+Q: In how many hours of 2025 was CAISO curtailing solar, and what was the day-ahead price in those hours?
+   pick: none (measure: price)
+research: not answered (measure: ["In how many clock hours of a year (or a month, or a year so far) was CAISO curtailing solar, wind or both, how many MWh did it curtail in those hours, and what share of the period's hours were they (above a threshold in MWh or MW if named)?", 'price'])
+   REFUSED: The warehouse cannot answer this as it is asked: it asks for price, which the nearest answer it holds does not give ("In how many clock hours of a year (or a month, or a year so far) was CAISO curtailing solar, wind or both, how many MWh did it curtail in those hours, and what share of the period's hours were they (above a threshold in MWh or MW if named)?").
+
+## a count that reaches this answer with no price below zero: tons of CO2 beside it (the curtailment-hours answer gave the count alone before)
+
+Q: How many hours of 2025 was CAISO curtailing solar, and how many tons of CO2 did the grid emit in those hours?
+   pick: curtailment_hours_price_co2
+research: curtailment_hours_price_co2 picked (its words: curtail, caiso, hour, price, curtail)
+research: curtailment_hours_price_co2 not answered (the question asks for a count of hours and names no price below zero; the count of the hours with curtailment is the curtailment-hours answer's ("In how many hours of 2025 was CAISO curtailing solar, and how many MWh did it curtail in those hours?"), and this answer counts hours by their price only below zero ("How many hours of 2025 had a negative day-ahead price at CAISO's SP15, and in how many of them was CAISO curtailing solar?"); asked without a count, it gives the mean day-ahead price and the mean CO2 rate of the curtailment hours beside the other hours)
+   REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question asks for a count of hours and names no price below zero; the count of the hours with curtailment is the curtailment-hours answer's ("In how many hours of 2025 was CAISO curtailing solar, and how many MWh did it curtail in those hours?"), and this answer counts hours by their price only below zero ("How many hours of 2025 had a negative day-ahead price at CAISO's SP15, and in how many of them was CAISO curtailing solar?"); asked without a count, it gives the mean day-ahead price and the mean CO2 rate of the curtailment hours beside the other hours.
+
+## a count that reaches this answer with no price below zero: a part of the day (the curtailment-hours answer gave the year's count before)
+
+Q: How many hours of 2025 had solar curtailment in CAISO overnight?
+   pick: curtailment_hours_price_co2
+research: curtailment_hours_price_co2 picked (its words: curtail, caiso, hour, price, curtail)
+research: curtailment_hours_price_co2 not answered (the question asks for a count of hours by the time of day (overnight); the curtailment-hours answer counts the hours of a year, a month or a year so far and applies no part of the day, and this answer gives the 24 hours of the day in its file and leads with those that hold the most curtailed MWh ("At which hours of the day did CAISO curtail the most solar in 2025?"); neither counts the hours of one part of the day)
+   REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question asks for a count of hours by the time of day (overnight); the curtailment-hours answer counts the hours of a year, a month or a year so far and applies no part of the day, and this answer gives the 24 hours of the day in its file and leads with those that hold the most curtailed MWh ("At which hours of the day did CAISO curtail the most solar in 2025?"); neither counts the hours of one part of the day.
+
+## a count of hours with tons of CO2 beside it, in the curtailment-hours answer's wording (kept by it, as before)
+
+Q: In how many hours of 2025 was CAISO curtailing solar, and how many tons of CO2 did the grid emit in those hours?
+   pick: caiso_curtailment_hours
+
+## a count of hours at night, in its wording (kept by it, as before)
+
+Q: How many hours did CAISO curtail wind at night in 2025?
+   pick: caiso_curtailment_hours
+
+## a part of the day (the main session's words in AVOID)
+
+Q: In the solar hours of 2025, what was the day-ahead price when CAISO curtailed?
+   pick: none (measure: price)
+
+## a plain count of curtailment hours (the curtailment-hours answer keeps it)
+
+Q: In how many hours of 2025 was CAISO curtailing solar, and how many MWh did it curtail in those hours?
+   pick: caiso_curtailment_hours
+
+## the same, with a threshold (kept)
+
+Q: In how many hours of 2025 did CAISO curtail more than 1,000 MWh of solar?
+   pick: caiso_curtailment_hours
+
+## the fourth thirty's fd03 (kept)
+
+Q: How much solar and wind did CAISO curtail in 2025, and in how many hours?
+   pick: caiso_curtailment_hours
+
+## a plain count of hours below zero, no curtailment word (the CAISO hub price answer keeps it)
+
+Q: How many hours of 2025 had a negative day-ahead price at CAISO's SP15?
+   pick: hub_price_year
+
+## the sixty's s10 (kept)
+
+Q: In how many hours of 2025 was the day-ahead price at CAISO's SP15 hub negative?
+   pick: hub_price_year
+
+## SPP's hub, no curtailment word (kept)
+
+Q: In how many hours of 2025 was the day-ahead price at SPP's South hub below zero?
+   pick: spp_hub_year
+
+## ERCOT's hub, no curtailment word (kept)
+
+Q: In how many hours of 2025 was the real-time price at ERCOT's West hub below zero?
+   pick: ercot_hub_price
+
+refusals and kept questions: 38 | answered or picked by curtailment_hours_price_co2: 0

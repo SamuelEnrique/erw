@@ -1,0 +1,53 @@
+--- wording 1: What did a 2-hour battery in ERCOT earn per MW in each of the last twelve months, and how far was the lowest month below the highest?
+research: battery_month_revenue picked (its words: batter, ercot, earn, month, each)
+research: the Python file printed 24 numbers, all matched; Stata not run here (no Stata on this machine)
+--- wording 2: Month by month over the past twelve months, what revenue per MW did a two-hour battery make in Texas, and what was the gap between the top and the bottom month?
+research: battery_month_revenue picked (its words: batter, ercot, earn, month, each)
+research: the Python file printed 24 numbers, all matched; Stata not run here (no Stata on this machine)
+--- wording 3: ERCOT 2-hour battery revenue by month for the last 12 months: which month was highest, which lowest, and the difference per MW?
+research: battery_month_revenue picked (its words: batter, ercot, earn, month, each)
+research: the Python file printed 24 numbers, all matched; Stata not run here (no Stata on this machine)
+--- refusals 1: What did a 2-hour battery in New York earn per MW in each of the last twelve months?
+research: not answered (held: ['NYISO'])
+--- refusals 2: What did a 2-hour battery in MISO earn per MW in each of the last twelve months?
+research: not answered (held: ['MISO'])
+--- refusals 3: What did a 2-hour battery in SPP earn per MW in each of the last twelve months?
+research: not answered (none: [])
+--- refusals 4: What did a 6-hour battery in ERCOT earn per MW in each of the last twelve months?
+research: battery_month_revenue picked (its words: batter, ercot, earn, month, each)
+research: battery_month_revenue not answered (a 6-hour battery is not modeled; the table holds 2, 4 and 8 hours)
+--- refusals 5: What did a 2-hour battery in ERCOT earn per kW in each of the last twelve months?
+research: battery_month_revenue picked (its words: batter, ercot, earn, month, each)
+research: battery_month_revenue not answered (the model's revenue is held in USD per MW of rated power in a month; it is not given here per kW, per kWh or per MWh)
+--- refusals 6: What did a 2-hour battery in ERCOT earn per MW in each month of 2021?
+research: not answered (period: ["What did a modeled 2-, 4- or 8-hour battery in ERCOT or CAISO earn per MW in each of the last twelve whole months (the ERW's battery revenue model), and how far was the lowest month below the highest?", '2021'])
+--- refusals 7: What did a 2-hour battery in CAISO earn per MW in each of the last 36 months?
+research: battery_month_revenue picked (its words: batter, ercot, earn, month, each)
+research: battery_month_revenue not answered (the 36 months ending with October 2026, the latest whole month held, are not all whole: April 2025 is held for 27 of its 30 days; a month's revenue is the sum over its held days and is not scaled up)
+--- refusals 8: What did a 2-hour battery in ERCOT earn per MW in each of the last twenty months?
+research: battery_month_revenue picked (its words: batter, ercot, earn, month, each)
+research: battery_month_revenue not answered ("the last twenty months" is not a count of months this answer reads; it reads a number from 2 to 36)
+--- refusals 9: What profit did a 2-hour battery in ERCOT make in each of the last twelve months?
+research: not answered (none: [])
+--- refusals 10: What did ERCOT's battery fleet earn in each of the last twelve months?
+research: not answered (none: [])
+--- refusals 11: What did a 2-hour battery in ERCOT earn from ancillary services in each of the last twelve months?
+research: not answered (measure: ['In which hours of the year does a 2-hour battery in Texas earn half of its revenue?', 'a figure other than the one it gives'])
+--- refusals 12: What did a 2-hour battery in ERCOT earn per MW last month?
+research: battery_month_revenue picked (its words: batter, ercot, earn, month, each)
+research: battery_month_revenue not answered (one month alone is not what this answer gives; it reads the twelve whole months ending with the latest whole month held, or the number of months named)
+--- refusals 13: What did a 2-hour battery in ERCOT and in CAISO earn per MW in each of the last twelve months?
+research: battery_month_revenue picked (its words: batter, ercot, earn, month, each)
+research: battery_month_revenue not answered (the question names more than one grid; this answer reads one, ERCOT or CAISO)
+--- also 1: What did a 4-hour battery in ERCOT earn per MW on the day-ahead schedule in each of the last twelve months?
+research: battery_month_revenue picked (its words: batter, ercot, earn, month, each)
+research: the Python file printed 24 numbers, all matched; Stata not run here (no Stata on this machine)
+--- also 2: What did a 2-hour battery in CAISO earn per MW in each of the last twelve months, and how far was the lowest month below the highest?
+research: battery_month_revenue picked (its words: batter, ercot, earn, month, each)
+research: the Python file printed 24 numbers, all matched; Stata not run here (no Stata on this machine)
+--- also 3: What did an 8-hour battery in California earn per MW with perfect foresight in each of the last six months?
+research: battery_month_revenue picked (its words: batter, ercot, earn, month, each)
+research: the Python file printed 18 numbers, all matched; Stata not run here (no Stata on this machine)
+--- also 4: What did a 2-hour battery in ERCOT earn per MW in each of the last 36 months?
+research: battery_month_revenue picked (its words: batter, ercot, earn, month, each)
+research: the Python file printed 48 numbers, all matched; Stata not run here (no Stata on this machine)

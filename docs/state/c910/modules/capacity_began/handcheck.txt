@@ -1,0 +1,6 @@
+the table's month(s): 2026-10
+TX, solar, began operating in 2025 and still operating: 50 generators, 8,280 MW nameplate
+TX, wind, began operating in 2025 and still operating: 8 generators, 1,667 MW nameplate
+US, natural gas, began operating in 2025 and still operating: 108 generators, 5,258 MW nameplate
+US, solar, began operating in 2025 and still operating: 733 generators, 29,709 MW nameplate
+US, wind, began operating in 2025 and still operating: 31 generators, 6,272 MW nameplate

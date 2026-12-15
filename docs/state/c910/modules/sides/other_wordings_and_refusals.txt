@@ -1,0 +1,206 @@
+Q1: How many MWh of wind and solar did SPP curtail in 2025 compared with CAISO?
+   log: research: curtailment_year picked (its words: curtail, caiso, how much)
+   log: research: side by side, SPP against CAISO: curtailment_year is asked once a side
+   log: research: the Python file printed 9 numbers, all matched; Stata not run here (no Stata on this machine)
+   id: curtailment_year | sides: ['SPP', 'CAISO']
+   title: WIND AND SOLAR CURTAILED IN A YEAR, SIDE BY SIDE
+   answers: Side by side, SPP against CAISO: (SPP) How much solar and wind did the Southwest Power Pool curtail in 2025, in MWh, against 2024? (the year named); (CAISO) How much solar and wind did CAISO curtail in 2025, in MWh, against 2024? (the year named)
+   sentence: In 2025, the Southwest Power Pool curtailed 13,497,280 MWh of solar and wind (solar 108 GWh, wind 13,389 GWh), down 13.8% from 15,652,192 MWh in 2024; the most in a month was 2,402,975 MWh, in 2025-03; In 2025, CAISO curtailed 3,765,628 MWh of solar and wind (solar 3,482 GWh, wind 283 GWh), up 10.0% from 3,423,377 MWh in 2024; the most in a month was 919,020 MWh, in 2025-03
+   why: Solar and wind curtailed in 2025: the largest, SPP (13,497,280 MWh), less the smallest, CAISO (3,765,628 MWh), is 9,731,652 MWh. Each side is its own answer, asked alone and computed over its own rows: the sides are not cut to the same hours or rows, and only this one figure is set against the others.
+
+SPP: In 2025, the Southwest Power Pool curtailed 13,497,280 MWh of solar and wind (solar 108 GWh, wind 13,389 GWh), down 13.8% from 15,652,192 MWh in 2024; the most in a month was 2,402,975 MWh, in 2025-03. The ERW's monthly curtailment table, built from the Southwest Power Pool's own daily records by the curtailment method: the twelve months of 2025 summed (the year named). A month is in that table only when every one of its days is held, so nothing is scaled up or filled.
+
+CAISO: In 2025, CAISO curtailed 3,765,628 MWh of solar and wind (solar 3,482 GWh, wind 283 GWh), up 10.0% from 3,423,377 MWh in 2024; the most in a month was 919,020 MWh, in 2025-03. The ERW's monthly curtailment table, built from CAISO's own daily records by the curtailment method: the twelve months of 2025 summed (the year named). A month is in that table only when every one of its days is held, so nothing is scaled up or filled.
+   numbers: {"spp_mwh": 13497280.057, "spp_months": 12, "spp_mwh_year_before": 15652191.913, "spp_solar_mwh": 107902.352, "spp_wind_mwh": 13389377.705, "spp_change_pct": -13.767477, "spp_top_month": "2025-03", "spp_top_month_mwh": 2402975.043, "caiso_mwh": 3765627.878, "caiso_months": 12, "caiso_mwh_year_before": 3423376.593, "caiso_solar_mwh": 3482322.883, "caiso_wind_mwh": 283304.995, "caiso_change_pct": 9.997477, "caiso_top_month": "2025-03", "caiso_top_month_mwh": 919019.539, "sides_apart": 9731652.179}
+   reproduced: True | printed 9 | stata: not run here (no Stata on this machine)
+   rows: 96 | csv: erw_2026_research_curtailment_year.csv | chart x: ['SPP', 'CAISO']
+   seconds: 1.8
+
+Q2: How much wind and solar did the Southwest Power Pool curtail in 2025, in MWh, versus California?
+   log: research: curtailment_year picked (its words: curtail, caiso, how much)
+   log: research: side by side, Southwest Power Pool against California: curtailment_year is asked once a side
+   log: research: the Python file printed 9 numbers, all matched; Stata not run here (no Stata on this machine)
+   id: curtailment_year | sides: ['Southwest Power Pool', 'California']
+   title: WIND AND SOLAR CURTAILED IN A YEAR, SIDE BY SIDE
+   answers: Side by side, Southwest Power Pool against California: (Southwest Power Pool) How much solar and wind did the Southwest Power Pool curtail in 2025, in MWh, against 2024? (the year named); (California) How much solar and wind did CAISO curtail in 2025, in MWh, against 2024? (the year named)
+   sentence: In 2025, the Southwest Power Pool curtailed 13,497,280 MWh of solar and wind (solar 108 GWh, wind 13,389 GWh), down 13.8% from 15,652,192 MWh in 2024; the most in a month was 2,402,975 MWh, in 2025-03; In 2025, CAISO curtailed 3,765,628 MWh of solar and wind (solar 3,482 GWh, wind 283 GWh), up 10.0% from 3,423,377 MWh in 2024; the most in a month was 919,020 MWh, in 2025-03
+   why: Solar and wind curtailed in 2025: the largest, Southwest Power Pool (13,497,280 MWh), less the smallest, California (3,765,628 MWh), is 9,731,652 MWh. Each side is its own answer, asked alone and computed over its own rows: the sides are not cut to the same hours or rows, and only this one figure is set against the others.
+
+Southwest Power Pool: In 2025, the Southwest Power Pool curtailed 13,497,280 MWh of solar and wind (solar 108 GWh, wind 13,389 GWh), down 13.8% from 15,652,192 MWh in 2024; the most in a month was 2,402,975 MWh, in 2025-03. The ERW's monthly curtailment table, built from the Southwest Power Pool's own daily records by the curtailment method: the twelve months of 2025 summed (the year named). A month is in that table only when every one of its days is held, so nothing is scaled up or filled.
+
+California: In 2025, CAISO curtailed 3,765,628 MWh of solar and wind (solar 3,482 GWh, wind 283 GWh), up 10.0% from 3,423,377 MWh in 2024; the most in a month was 919,020 MWh, in 2025-03. The ERW's monthly curtailment table, built from CAISO's own daily records by the curtailment method: the twelve months of 2025 summed (the year named). A month is in that table only when every one of its days is held, so nothing is scaled up or filled.
+   numbers: {"spp_mwh": 13497280.057, "spp_months": 12, "spp_mwh_year_before": 15652191.913, "spp_solar_mwh": 107902.352, "spp_wind_mwh": 13389377.705, "spp_change_pct": -13.767477, "spp_top_month": "2025-03", "spp_top_month_mwh": 2402975.043, "caiso_mwh": 3765627.878, "caiso_months": 12, "caiso_mwh_year_before": 3423376.593, "caiso_solar_mwh": 3482322.883, "caiso_wind_mwh": 283304.995, "caiso_change_pct": 9.997477, "caiso_top_month": "2025-03", "caiso_top_month_mwh": 919019.539, "sides_apart": 9731652.179}
+   reproduced: True | printed 9 | stata: not run here (no Stata on this machine)
+   rows: 96 | csv: erw_2026_research_curtailment_year.csv | chart x: ['Southwest Power Pool', 'California']
+   seconds: 1.6
+
+Q3: In 2025, how many MW of battery storage began operating in Texas vs. California?
+   log: research: battery_capacity picked (its words: batter, mw)
+   log: research: side by side, Texas against California: battery_capacity is asked once a side
+   log: research: the Python file printed 7 numbers, all matched; Stata not run here (no Stata on this machine)
+   id: battery_capacity | sides: ['Texas', 'California']
+   title: BATTERY STORAGE OPERATING, SIDE BY SIDE
+   answers: Side by side, Texas against California: (Texas) How many MW of battery storage that began operating in 2025 were operating in Texas in October 2026 (EIA-860M's latest month held)?; (California) How many MW of battery storage that began operating in 2025 were operating in California in October 2026 (EIA-860M's latest month held)?
+   sentence: 5,816 MW of battery storage in Texas began operating in 2025 and was still operating in October 2026 (56 battery generators EIA-860M lists), 9,884 MWh of energy, 1.70 hours at full power; 3,406 MW of battery storage in California began operating in 2025 and was still operating in October 2026 (53 battery generators EIA-860M lists), 10,798 MWh for the 52 that state it
+   why: Battery storage that began operating in 2025 and was still operating in October 2026: the largest, Texas (5,815.5 MW), less the smallest, California (3,406.5 MW), is 2,409.0 MW. Each side is its own answer, asked alone and computed over its own rows: the sides are not cut to the same hours or rows, and only this one figure is set against the others.
+
+Texas: 5,816 MW of battery storage in Texas began operating in 2025 and was still operating in October 2026 (56 battery generators EIA-860M lists), 9,884 MWh of energy, 1.70 hours at full power. EIA's Preliminary Monthly Electric Generator Inventory (EIA-860M), the operating generators of its latest month held, technology "Batteries": nameplate MW summed, and the energy capacity EIA lists for each. Flywheels and other storage are not in it. Only those whose operating year is 2025: a battery that began operating that year and has retired since is not in this month's list, so the figure is what was added and still runs.
+
+California: 3,406 MW of battery storage in California began operating in 2025 and was still operating in October 2026 (53 battery generators EIA-860M lists), 10,798 MWh for the 52 that state it. EIA's Preliminary Monthly Electric Generator Inventory (EIA-860M), the operating generators of its latest month held, technology "Batteries": nameplate MW summed, and the energy capacity EIA lists for each. Flywheels and other storage are not in it. Only those whose operating year is 2025: a battery that began operating that year and has retired since is not in this month's list, so the figure is what was added and still runs.
+   numbers: {"texas_month": "2026-10", "texas_generators": 56, "texas_nameplate_mw": 5815.5, "texas_energy_mwh": 9884.2, "texas_with_energy": 56, "texas_hours": 1.69963, "texas_largest_mw": 304.0, "california_month": "2026-10", "california_generators": 53, "california_nameplate_mw": 3406.5, "california_energy_mwh": 10798.0, "california_with_energy": 52, "california_hours": null, "california_largest_mw": 500.0, "sides_apart": 2409.0}
+   reproduced: True | printed 7 | stata: not run here (no Stata on this machine)
+   rows: 109 | csv: erw_2026_research_battery_capacity.csv | chart x: ['Texas', 'California']
+   seconds: 1.7
+
+Q4: How many MW of battery storage began operating in Texas in 2025 compared to California?
+   log: research: battery_capacity picked (its words: batter, mw)
+   log: research: side by side, Texas against California: battery_capacity is asked once a side
+   log: research: the Python file printed 7 numbers, all matched; Stata not run here (no Stata on this machine)
+   id: battery_capacity | sides: ['Texas', 'California']
+   title: BATTERY STORAGE OPERATING, SIDE BY SIDE
+   answers: Side by side, Texas against California: (Texas) How many MW of battery storage that began operating in 2025 were operating in Texas in October 2026 (EIA-860M's latest month held)?; (California) How many MW of battery storage that began operating in 2025 were operating in California in October 2026 (EIA-860M's latest month held)?
+   sentence: 5,816 MW of battery storage in Texas began operating in 2025 and was still operating in October 2026 (56 battery generators EIA-860M lists), 9,884 MWh of energy, 1.70 hours at full power; 3,406 MW of battery storage in California began operating in 2025 and was still operating in October 2026 (53 battery generators EIA-860M lists), 10,798 MWh for the 52 that state it
+   why: Battery storage that began operating in 2025 and was still operating in October 2026: the largest, Texas (5,815.5 MW), less the smallest, California (3,406.5 MW), is 2,409.0 MW. Each side is its own answer, asked alone and computed over its own rows: the sides are not cut to the same hours or rows, and only this one figure is set against the others.
+
+Texas: 5,816 MW of battery storage in Texas began operating in 2025 and was still operating in October 2026 (56 battery generators EIA-860M lists), 9,884 MWh of energy, 1.70 hours at full power. EIA's Preliminary Monthly Electric Generator Inventory (EIA-860M), the operating generators of its latest month held, technology "Batteries": nameplate MW summed, and the energy capacity EIA lists for each. Flywheels and other storage are not in it. Only those whose operating year is 2025: a battery that began operating that year and has retired since is not in this month's list, so the figure is what was added and still runs.
+
+California: 3,406 MW of battery storage in California began operating in 2025 and was still operating in October 2026 (53 battery generators EIA-860M lists), 10,798 MWh for the 52 that state it. EIA's Preliminary Monthly Electric Generator Inventory (EIA-860M), the operating generators of its latest month held, technology "Batteries": nameplate MW summed, and the energy capacity EIA lists for each. Flywheels and other storage are not in it. Only those whose operating year is 2025: a battery that began operating that year and has retired since is not in this month's list, so the figure is what was added and still runs.
+   numbers: {"texas_month": "2026-10", "texas_generators": 56, "texas_nameplate_mw": 5815.5, "texas_energy_mwh": 9884.2, "texas_with_energy": 56, "texas_hours": 1.69963, "texas_largest_mw": 304.0, "california_month": "2026-10", "california_generators": 53, "california_nameplate_mw": 3406.5, "california_energy_mwh": 10798.0, "california_with_energy": 52, "california_hours": null, "california_largest_mw": 500.0, "sides_apart": 2409.0}
+   reproduced: True | printed 7 | stata: not run here (no Stata on this machine)
+   rows: 109 | csv: erw_2026_research_battery_capacity.csv | chart x: ['Texas', 'California']
+   seconds: 1.8
+
+Q5: What was the average day-ahead price at SPP's South hub in 2025 versus the North hub?
+   log: research: spp_hub_year picked (its words: spp, price, day ahead)
+   log: research: side by side, South against North: spp_hub_year is asked once a side
+   log: research: the Python file printed 11 numbers, all matched; Stata not run here (no Stata on this machine)
+   id: spp_hub_year | sides: ['South', 'North']
+   title: AN SPP HUB'S DAY-AHEAD PRICE OVER A YEAR, SIDE BY SIDE
+   answers: Side by side, South against North: (South) What was the day-ahead price at SPP's South hub in 2025: its mean, its highest and lowest hour, its hours below zero? (the year named); (North) What was the day-ahead price at SPP's North hub in 2025: its mean, its highest and lowest hour, its hours below zero? (the year named)
+   sentence: In 2025, the day-ahead price at SPP's South hub averaged USD 29.34 per MWh over all 8,760 hours; its highest hour was USD 165.15, on 21 February 2025, its lowest USD -29.05, and it was below zero in 729 hours; In 2025, the day-ahead price at SPP's North hub averaged USD 28.09 per MWh over all 8,760 hours; its highest hour was USD 284.02, on 2 October 2025, its lowest USD -36.55, and it was below zero in 623 hours
+   why: Mean day-ahead price over 2025: the largest, South (USD 29.34 per MWh), less the smallest, North (USD 28.09 per MWh), is USD 1.25 per MWh. Each side is its own answer, asked alone and computed over its own rows: the sides are not cut to the same hours or rows, and only this one figure is set against the others.
+
+South: In 2025, the day-ahead price at SPP's South hub averaged USD 29.34 per MWh over all 8,760 hours; its highest hour was USD 165.15, on 21 February 2025, its lowest USD -29.05, and it was below zero in 729 hours. SPP's day-ahead locational marginal price at SPP's South hub, each hour of 2025 in SPP's local standard time, UTC-6 (the year named). The highest hour is the one beginning 2025-02-21 12:00 UTC. The mean is of the hours, not weighted by load. Only SPP's rows of the table are read.
+
+North: In 2025, the day-ahead price at SPP's North hub averaged USD 28.09 per MWh over all 8,760 hours; its highest hour was USD 284.02, on 2 October 2025, its lowest USD -36.55, and it was below zero in 623 hours. SPP's day-ahead locational marginal price at SPP's North hub, each hour of 2025 in SPP's local standard time, UTC-6 (the year named). The highest hour is the one beginning 2025-10-02 22:00 UTC. The mean is of the hours, not weighted by load. Only SPP's rows of the table are read.
+   numbers: {"south_hours": 8760, "south_mean_usd": 29.3353, "south_max_usd": 165.1465, "south_max_hour_utc": "2025-02-21T12:00:00Z", "south_min_usd": -29.0512, "south_min_hour_utc": "2025-03-28T06:00:00Z", "south_negative_hours": 729, "south_zero_or_below_hours": 730, "north_hours": 8760, "north_mean_usd": 28.0902, "north_max_usd": 284.0169, "north_max_hour_utc": "2025-10-02T22:00:00Z", "north_min_usd": -36.546, "north_min_hour_utc": "2025-10-12T04:00:00Z", "north_negative_hours": 623, "north_zero_or_below_hours": 625, "sides_apart": 1.2451}
+   reproduced: True | printed 11 | stata: not run here (no Stata on this machine)
+   rows: 17520 | csv: erw_2026_research_spp_hub_year.csv | chart x: ['South', 'North']
+   seconds: 11.9
+
+Q6: SPP's South hub against its North hub: what was the average day-ahead price in 2025?
+   log: research: spp_hub_year picked (its words: spp, price, day ahead)
+   log: research: spp_hub_year not answered (the question names more than one hub; this answer reads one)
+   REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question names more than one hub; this answer reads one.
+   seconds: 0.0
+
+Q7: What was the average day-ahead price at SPP's South hub in 2024, against its North hub?
+   log: research: spp_hub_year picked (its words: spp, price, day ahead)
+   log: research: side by side, South against North: spp_hub_year is asked once a side
+   log: research: spp_hub_year not answered (the table holds 2,929 of the hours of 2024 at SPP's North hub, under 99 percent)
+   log: research: side by side not answered (the question sets South against North side by side, and the side North is not answered (the table holds 2,929 of the hours of 2024 at SPP's North hub, under 99 percent); a card with a side missing is not shown)
+   REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question sets South against North side by side, and the side North is not answered (the table holds 2,929 of the hours of 2024 at SPP's North hub, under 99 percent); a card with a side missing is not shown.
+   seconds: 9.2
+
+Q8: What was the average day-ahead price at SPP's South hub in 2025, against its North hub in 2024?
+   log: research: spp_hub_year picked (its words: spp, price, day ahead)
+   log: research: spp_hub_year not answered (the question names more than one hub; this answer reads one)
+   REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question names more than one hub; this answer reads one.
+   seconds: 0.0
+
+Q9: What was the price at ERCOT's West hub in 2025, against the North hub?
+   log: research: ercot_hub_price picked (its words: ercot, hub, price)
+   log: research: side by side, West against North: ercot_hub_price is asked once a side
+   log: research: side by side not answered (the question sets West against North side by side, and the question does not say which figure to set side by side: the day-ahead mean, the real-time mean or the gap between them)
+   REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question sets West against North side by side, and the question does not say which figure to set side by side: the day-ahead mean, the real-time mean or the gap between them.
+   seconds: 25.7
+
+Q10: What was the highest and the lowest day-ahead price at SPP's South hub in 2025, against its North hub?
+   log: research: spp_hub_year picked (its words: spp, price, day ahead)
+   log: research: side by side, South against North: spp_hub_year is asked once a side
+   log: research: side by side not answered (the question sets South against North side by side, and the question asks for more than one figure of the hub's year (its mean, its highest hour, its lowest hour, its hours below zero); side by side sets one figure against the other)
+   REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question sets South against North side by side, and the question asks for more than one figure of the hub's year (its mean, its highest hour, its lowest hour, its hours below zero); side by side sets one figure against the other.
+   seconds: 9.3
+
+Q11: How many MWh of battery storage began operating in Texas in 2025, against California?
+   log: research: battery_capacity picked (its words: batter, mw)
+   log: research: side by side, Texas against California: battery_capacity is asked once a side
+   log: research: side by side not answered (the question sets Texas against California side by side, and EIA-860M lists no energy capacity for some of the batteries counted, so a side's MWh is not whole and is not set against another's)
+   REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question sets Texas against California side by side, and EIA-860M lists no energy capacity for some of the batteries counted, so a side's MWh is not whole and is not set against another's.
+   seconds: 0.5
+
+Q12: How many MW of battery storage were operating in Texas, against California and against Arizona and against Nevada?
+   log: research: battery_capacity picked (its words: batter, mw)
+   log: research: battery_capacity not answered (the question names more than one state; this answer reads one)
+   REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question names more than one state; this answer reads one.
+   seconds: 0.0
+
+Q13: How many MW of battery storage began operating in Texas in 2025, against New York?
+   log: research: battery_capacity picked (its words: batter, mw)
+   log: research: side by side, Texas against New York: battery_capacity is asked once a side
+   log: research: the Python file printed 7 numbers, all matched; Stata not run here (no Stata on this machine)
+   id: battery_capacity | sides: ['Texas', 'New York']
+   title: BATTERY STORAGE OPERATING, SIDE BY SIDE
+   answers: Side by side, Texas against New York: (Texas) How many MW of battery storage that began operating in 2025 were operating in Texas in October 2026 (EIA-860M's latest month held)?; (New York) How many MW of battery storage that began operating in 2025 were operating in New York in October 2026 (EIA-860M's latest month held)?
+   sentence: 5,816 MW of battery storage in Texas began operating in 2025 and was still operating in October 2026 (56 battery generators EIA-860M lists), 9,884 MWh of energy, 1.70 hours at full power; 34 MW of battery storage in New York began operating in 2025 and was still operating in October 2026 (8 battery generators EIA-860M lists), 135 MWh of energy, 4.01 hours at full power
+   why: Battery storage that began operating in 2025 and was still operating in October 2026: the largest, Texas (5,816 MW), less the smallest, New York (34 MW), is 5,782 MW. Each side is its own answer, asked alone and computed over its own rows: the sides are not cut to the same hours or rows, and only this one figure is set against the others.
+
+Texas: 5,816 MW of battery storage in Texas began operating in 2025 and was still operating in October 2026 (56 battery generators EIA-860M lists), 9,884 MWh of energy, 1.70 hours at full power. EIA's Preliminary Monthly Electric Generator Inventory (EIA-860M), the operating generators of its latest month held, technology "Batteries": nameplate MW summed, and the energy capacity EIA lists for each. Flywheels and other storage are not in it. Only those whose operating year is 2025: a battery that began operating that year and has retired since is not in this month's list, so the figure is what was added and still runs.
+
+New York: 34 MW of battery storage in New York began operating in 2025 and was still operating in October 2026 (8 battery generators EIA-860M lists), 135 MWh of energy, 4.01 hours at full power. EIA's Preliminary Monthly Electric Generator Inventory (EIA-860M), the operating generators of its latest month held, technology "Batteries": nameplate MW summed, and the energy capacity EIA lists for each. Flywheels and other storage are not in it. Only those whose operating year is 2025: a battery that began operating that year and has retired since is not in this month's list, so the figure is what was added and still runs.
+   numbers: {"texas_month": "2026-10", "texas_generators": 56, "texas_nameplate_mw": 5815.5, "texas_energy_mwh": 9884.2, "texas_with_energy": 56, "texas_hours": 1.69963, "texas_largest_mw": 304.0, "new_york_month": "2026-10", "new_york_generators": 8, "new_york_nameplate_mw": 33.7, "new_york_energy_mwh": 135.3, "new_york_with_energy": 8, "new_york_hours": 4.014837, "new_york_largest_mw": 5.6, "sides_apart": 5781.8}
+   reproduced: True | printed 7 | stata: not run here (no Stata on this machine)
+   rows: 64 | csv: erw_2026_research_battery_capacity.csv | chart x: ['Texas', 'New York']
+   seconds: 2.6
+
+Q14: How many solar projects, and how many MW, are active in ERCOT's interconnection queue, against wind?
+   log: research: queue_mw picked (its words: queue, interconnection, mw)
+   log: research: side by side, solar against wind: queue_mw is asked once a side
+   log: research: side by side not answered (the question sets solar against wind side by side, and the question asks for both the projects and their MW; side by side sets one figure against the other)
+   REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question sets solar against wind side by side, and the question asks for both the projects and their MW; side by side sets one figure against the other.
+   seconds: 0.2
+
+Q15: How many solar projects are active in ERCOT's interconnection queue, against wind?
+   log: research: queue_mw picked (its words: queue, interconnection, mw)
+   log: research: side by side, solar against wind: queue_mw is asked once a side
+   log: research: the Python file printed 9 numbers, all matched; Stata not run here (no Stata on this machine)
+   id: queue_mw | sides: ['solar', 'wind']
+   title: WHAT STANDS IN A GRID'S INTERCONNECTION QUEUE, SIDE BY SIDE
+   answers: Side by side, solar against wind: (solar) How many solar projects, and how many MW, are active in ERCOT's interconnection queue (ERCOT's own queue report, the latest read)?; (wind) How many wind projects, and how many MW, are active in ERCOT's interconnection queue (ERCOT's own queue report, the latest read)?
+   sentence: 555 solar projects, 140.9 GW in all, were active in ERCOT's interconnection queue, in ERCOT's queue report read on 2026-12-07; 121 wind projects, 44.4 GW in all, were active in ERCOT's interconnection queue, in ERCOT's queue report read on 2026-12-07
+   why: Projects active in ERCOT's interconnection queue (ERCOT's own queue report, the latest read): the largest, solar (555 projects), less the smallest, wind (121 projects), is 434 projects. Each side is its own answer, asked alone and computed over its own rows: the sides are not cut to the same hours or rows, and only this one figure is set against the others.
+
+solar: 555 solar projects, 140.9 GW in all, were active in ERCOT's interconnection queue, in ERCOT's queue report read on 2026-12-07. ERCOT's own queue report, the latest read: the requests listed as active whose technology names solar, their capacity summed as the report gives it. A request in the queue is not a plant: many withdraw before they are built.
+
+wind: 121 wind projects, 44.4 GW in all, were active in ERCOT's interconnection queue, in ERCOT's queue report read on 2026-12-07. ERCOT's own queue report, the latest read: the requests listed as active whose technology names wind, their capacity summed as the report gives it. A request in the queue is not a plant: many withdraw before they are built.
+   numbers: {"solar_projects": 555, "solar_mw": 140923.05, "solar_hybrids": 0, "solar_unsplit": 0, "solar_mw_unsplit": 0, "solar_mw_single": 140923.05, "solar_largest_mw": 1200.0, "wind_projects": 121, "wind_mw": 44442.39, "wind_hybrids": 0, "wind_unsplit": 0, "wind_mw_unsplit": 0, "wind_mw_single": 44442.39, "wind_largest_mw": 1542.0, "sides_apart": 434}
+   reproduced: True | printed 9 | stata: not run here (no Stata on this machine)
+   rows: 676 | csv: erw_2026_research_queue_mw.csv | chart x: ['solar', 'wind']
+   seconds: 1.8
+
+Q16: What did industrial customers pay per kWh for electricity in Texas in 2025, against Arizona and against Ohio?
+   log: research: retail_power picked (its words: electricity, retail)
+   log: research: side by side, Texas against Arizona against Ohio: retail_power is asked once a side
+   log: research: the Python file printed 13 numbers, all matched; Stata not run here (no Stata on this machine)
+   id: retail_power | sides: ['Texas', 'Arizona', 'Ohio']
+   title: WHAT ELECTRICITY COST RETAIL CUSTOMERS, SIDE BY SIDE
+   answers: Side by side, Texas against Arizona against Ohio: (Texas) What did electricity cost industrial customers in Texas, how much was sold and to how many, in 2025? (the year named); (Arizona) What did electricity cost industrial customers in Arizona, how much was sold and to how many, in 2025? (the year named); (Ohio) What did electricity cost industrial customers in Ohio, how much was sold and to how many, in 2025? (the year named)
+   sentence: Average retail price paid by industrial customers in 2025: Texas 6.35 cents per kWh; Arizona 8.05 cents per kWh; Ohio 8.39 cents per kWh
+   why: Average retail price paid by industrial customers in 2025: the largest, Ohio (8.39 cents per kWh), less the smallest, Texas (6.35 cents per kWh), is 2.04 cents per kWh; Arizona gives 8.05 cents per kWh. Each side is its own answer, asked alone and computed over its own rows: the sides are not cut to the same hours or rows, and only this one figure is set against the others.
+
+Texas: In 2025, industrial customers in Texas paid an average 6.35 cents per kWh (USD 63.5 per MWh), on 188.11 million MWh sold to 398,647 customer accounts on average. EIA's retail sales data (Form EIA-861M), industrial, Texas: 12 months, 2025-01 to 2025-12 (the year named). The year's price is the monthly prices weighted by each month's sales, which is the year's revenue over its sales; customers are the monthly mean. The price is EIA's average revenue per unit sold, taxes as EIA reports them; it is not a tariff.
+
+Arizona: In 2025, industrial customers in Arizona paid an average 8.05 cents per kWh (USD 80.5 per MWh), on 14.86 million MWh sold to 7,446 customer accounts on average. EIA's retail sales data (Form EIA-861M), industrial, Arizona: 12 months, 2025-01 to 2025-12 (the year named). The year's price is the monthly prices weighted by each month's sales, which is the year's revenue over its sales; customers are the monthly mean. The price is EIA's average revenue per unit sold, taxes as EIA reports them; it is not a tariff.
+
+Ohio: In 2025, industrial customers in Ohio paid an average 8.39 cents per kWh (USD 83.9 per MWh), on 50.13 million MWh sold to 17,623 customer accounts on average. EIA's retail sales data (Form EIA-861M), industrial, Ohio: 12 months, 2025-01 to 2025-12 (the year named). The year's price is the monthly prices weighted by each month's sales, which is the year's revenue over its sales; customers are the monthly mean. The price is EIA's average revenue per unit sold, taxes as EIA reports them; it is not a tariff.
+   numbers: {"texas_months": 12, "texas_first_month": "2025-01", "texas_last_month": "2025-12", "texas_price_usd_mwh": 63.539966, "texas_price_cents_kwh": 6.353997, "texas_sales_mwh": 188107900.99, "texas_customers": 398647.1, "arizona_months": 12, "arizona_first_month": "2025-01", "arizona_last_month": "2025-12", "arizona_price_usd_mwh": 80.47269, "arizona_price_cents_kwh": 8.047269, "arizona_sales_mwh": 14858120.02, "arizona_customers": 7445.5, "ohio_months": 12, "ohio_first_month": "2025-01", "ohio_last_month": "2025-12", "ohio_price_usd_mwh": 83.946785, "ohio_price_cents_kwh": 8.394678, "ohio_sales_mwh": 50134187.02, "ohio_customers": 17623.2, "sides_apart": 2.040681}
+   reproduced: True | printed 13 | stata: not run here (no Stata on this machine)
+   rows: 108 | csv: erw_2026_research_retail_power.csv | chart x: ['Texas', 'Arizona', 'Ohio']
+   seconds: 6.8
+
+Q17: What did industrial customers pay per kWh for electricity in Texas over the last twelve months?
+   log: research: retail_power picked (its words: electricity, retail)
+   log: research: retail_power not answered (the question asks for the last twelve months; this answer reads the latest month held, a month named with its year, or a calendar year held whole, not a span of months ending now)
+   REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question asks for the last twelve months; this answer reads the latest month held, a month named with its year, or a calendar year held whole, not a span of months ending now.
+   seconds: 0.0
+

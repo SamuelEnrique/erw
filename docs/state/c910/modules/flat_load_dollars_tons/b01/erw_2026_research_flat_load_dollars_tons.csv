@@ -1,0 +1,46 @@
+# Energy Research Warehouse (ERW): Research, A FLAT LOAD ON EACH GRID: DOLLARS AND TONS OF CO2
+# The question as typed: What would a flat 100 MW load have paid for energy at day-ahead prices over the last twelve months in ERCOT, against SPP and against CAISO?
+# Computed 2026-12-14T12:08:25Z by warehouse/analysis/research/q_flat_load_dollars_tons.py; method /data/methods/research_typed_questions on the ERW site
+# Table ercot_all_hub_prices_history: publisher ERCOT; license public; read 2026-11-30
+# Table iso_hub_prices_history: publisher CAISO; SPP; license public for the rows read (CAISO, SPP); the table also holds ISO-NE, MISO, NYISO under a license the ERW does not have, not read here; read 2026-11-30
+# Table iso_dam_hub_prices: publisher CAISO; ERCOT; SPP; license public for the rows read (CAISO, ERCOT, SPP); the table also holds MISO under a license the ERW does not have, not read here; read 2026-12-13
+# Rows read: iso_hub_prices_history: only the rows of CAISO, SPP are read; ISO-NE, MISO, NYISO are held and not read
+# Rows read: iso_dam_hub_prices: only the rows of CAISO, ERCOT, SPP are read; MISO are held and not read
+# Each row names its table and the day its figures were read (the retrieved_at of the rows behind it).
+grid,measure,month,mw,hours,hours_in_month,sum,unit,table,tables,read
+ERCOT,price,2025-12,100.0,744,744,25050.61,USD per MWh summed over the hours,ercot_all_hub_prices_history,ercot_all_hub_prices_history 8712 hub-hours,2026-11-30T14:32:44Z
+ERCOT,price,2026-01,100.0,744,744,55398.81,USD per MWh summed over the hours,ercot_all_hub_prices_history,ercot_all_hub_prices_history 8712 hub-hours,2026-11-30T14:32:44Z
+ERCOT,price,2026-02,100.0,672,672,13148.5,USD per MWh summed over the hours,ercot_all_hub_prices_history,ercot_all_hub_prices_history 8712 hub-hours,2026-11-30T14:32:44Z
+ERCOT,price,2026-03,100.0,744,744,16372.7,USD per MWh summed over the hours,ercot_all_hub_prices_history,ercot_all_hub_prices_history 8712 hub-hours,2026-11-30T14:32:44Z
+ERCOT,price,2026-04,100.0,720,720,23735.11,USD per MWh summed over the hours,ercot_all_hub_prices_history,ercot_all_hub_prices_history 8712 hub-hours,2026-11-30T14:32:44Z
+ERCOT,price,2026-05,100.0,744,744,20445.89,USD per MWh summed over the hours,ercot_all_hub_prices_history,ercot_all_hub_prices_history 8712 hub-hours,2026-11-30T14:32:44Z
+ERCOT,price,2026-06,100.0,696,720,19738.88,USD per MWh summed over the hours,ercot_all_hub_prices_history,ercot_all_hub_prices_history 8712 hub-hours,2026-11-30T14:32:44Z
+ERCOT,price,2026-07,100.0,744,744,23191.8,USD per MWh summed over the hours,ercot_all_hub_prices_history,ercot_all_hub_prices_history 8712 hub-hours,2026-11-30T14:32:44Z
+ERCOT,price,2026-08,100.0,744,744,24680.79,USD per MWh summed over the hours,ercot_all_hub_prices_history,ercot_all_hub_prices_history 8712 hub-hours,2026-11-30T14:32:44Z
+ERCOT,price,2026-09,100.0,720,720,27887.76,USD per MWh summed over the hours,ercot_all_hub_prices_history,ercot_all_hub_prices_history 8712 hub-hours,2026-11-30T14:32:44Z
+ERCOT,price,2026-10,100.0,720,744,26316.13,USD per MWh summed over the hours,ercot_all_hub_prices_history,ercot_all_hub_prices_history 8712 hub-hours,2026-11-30T14:32:44Z
+ERCOT,price,2026-11,100.0,672,720,22153.22,USD per MWh summed over the hours,ercot_all_hub_prices_history,ercot_all_hub_prices_history 8712 hub-hours,2026-11-30T14:32:44Z
+CAISO,price,2025-12,100.0,744,744,28762.9683,USD per MWh summed over the hours,iso_hub_prices_history,iso_hub_prices_history 17520 hub-hours,2026-11-30T14:35:03Z
+CAISO,price,2026-01,100.0,744,744,25827.2034,USD per MWh summed over the hours,iso_hub_prices_history,iso_hub_prices_history 17520 hub-hours,2026-11-30T14:35:03Z
+CAISO,price,2026-02,100.0,672,672,18162.4633,USD per MWh summed over the hours,iso_hub_prices_history,iso_hub_prices_history 17520 hub-hours,2026-11-30T14:35:03Z
+CAISO,price,2026-03,100.0,744,744,14505.4406,USD per MWh summed over the hours,iso_hub_prices_history,iso_hub_prices_history 17520 hub-hours,2026-11-30T14:35:03Z
+CAISO,price,2026-04,100.0,720,720,8559.748,USD per MWh summed over the hours,iso_hub_prices_history,iso_hub_prices_history 17520 hub-hours,2026-11-30T14:35:03Z
+CAISO,price,2026-05,100.0,744,744,9501.0886,USD per MWh summed over the hours,iso_hub_prices_history,iso_hub_prices_history 17520 hub-hours,2026-11-30T14:35:03Z
+CAISO,price,2026-06,100.0,696,720,12895.8105,USD per MWh summed over the hours,iso_hub_prices_history,iso_hub_prices_history 17520 hub-hours,2026-11-30T14:35:03Z
+CAISO,price,2026-07,100.0,744,744,27404.9258,USD per MWh summed over the hours,iso_hub_prices_history,iso_hub_prices_history 17520 hub-hours,2026-11-30T14:35:03Z
+CAISO,price,2026-08,100.0,744,744,36493.2884,USD per MWh summed over the hours,iso_hub_prices_history,iso_hub_prices_history 17520 hub-hours,2026-11-30T14:35:03Z
+CAISO,price,2026-09,100.0,720,720,30926.765,USD per MWh summed over the hours,iso_hub_prices_history,iso_hub_prices_history 17520 hub-hours,2026-11-30T14:35:03Z
+CAISO,price,2026-10,100.0,720,744,35232.8989,USD per MWh summed over the hours,iso_hub_prices_history,iso_hub_prices_history 17520 hub-hours,2026-11-30T14:35:03Z
+CAISO,price,2026-11,100.0,672,720,29094.5562,USD per MWh summed over the hours,iso_hub_prices_history,iso_hub_prices_history 17520 hub-hours,2026-11-30T14:35:03Z
+SPP,price,2025-12,100.0,744,744,20619.4195,USD per MWh summed over the hours,iso_hub_prices_history,iso_hub_prices_history 17448 hub-hours,2026-11-30T14:35:50Z
+SPP,price,2026-01,100.0,744,744,50023.8805,USD per MWh summed over the hours,iso_hub_prices_history,iso_hub_prices_history 17448 hub-hours,2026-11-30T14:35:50Z
+SPP,price,2026-02,100.0,672,672,15329.9087,USD per MWh summed over the hours,iso_hub_prices_history,iso_hub_prices_history 17448 hub-hours,2026-11-30T14:35:50Z
+SPP,price,2026-03,100.0,744,744,10602.2221,USD per MWh summed over the hours,iso_hub_prices_history,iso_hub_prices_history 17448 hub-hours,2026-11-30T14:35:50Z
+SPP,price,2026-04,100.0,720,720,11096.2385,USD per MWh summed over the hours,iso_hub_prices_history,iso_hub_prices_history 17448 hub-hours,2026-11-30T14:35:50Z
+SPP,price,2026-05,100.0,744,744,17336.2002,USD per MWh summed over the hours,iso_hub_prices_history,iso_hub_prices_history 17448 hub-hours,2026-11-30T14:35:50Z
+SPP,price,2026-06,100.0,696,720,18915.2381,USD per MWh summed over the hours,iso_hub_prices_history,iso_hub_prices_history 17448 hub-hours,2026-11-30T14:35:50Z
+SPP,price,2026-07,100.0,744,744,32029.8273,USD per MWh summed over the hours,iso_hub_prices_history,iso_hub_prices_history 17448 hub-hours,2026-11-30T14:35:50Z
+SPP,price,2026-08,100.0,744,744,31364.4414,USD per MWh summed over the hours,iso_hub_prices_history,iso_hub_prices_history 17448 hub-hours,2026-11-30T14:35:50Z
+SPP,price,2026-09,100.0,720,720,27059.9233,USD per MWh summed over the hours,iso_hub_prices_history,iso_hub_prices_history 17448 hub-hours,2026-11-30T14:35:50Z
+SPP,price,2026-10,100.0,720,744,20477.0481,USD per MWh summed over the hours,iso_hub_prices_history,iso_hub_prices_history 17448 hub-hours,2026-11-30T14:35:50Z
+SPP,price,2026-11,100.0,672,720,15969.9437,USD per MWh summed over the hours,iso_hub_prices_history,iso_hub_prices_history 17448 hub-hours,2026-11-30T14:35:50Z
