@@ -1,0 +1,4 @@
+448c448
+< thirty_m_c910.json:od03	none (none)	How many million tons of CO2 did the power plants on ERCOT's grid emit in all during 2025?
+---
+> thirty_m_c910.json:od03	grid_co2_tons	How many million tons of CO2 did the power plants on ERCOT's grid emit in all during 2025?
