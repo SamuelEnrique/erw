@@ -32,7 +32,8 @@ Short bullets, newest first. Times UTC. Model spend: USD 0. Progress, one line a
   20 withdrawn, 35 still waiting. Of 51 of 100 to 300 MW: none for certain, two possibly.
 - **Part E, one more lead:** Douglas County PUD (Washington), 5 requests: no list of load requests, so no wait.
 - **Landed 06:04, deployed 06:08 (0 differences), landing F:** window 910's rows C910-36 and C910-37. **Landing G** (C910-38
-  to C910-40) landed 06:40, deployed 06:44 (0 differences). **Landing H** (C910-41, the ninth thirty's two mends) follows.
+  to C910-40) landed 06:40, deployed 06:44 (0 differences). **Landing H** (C910-41, the ninth thirty's two mends) landed 07:17, deployed 07:20 (0 differences).
+  **Landing I** (C910-42 and C910-43) follows.
 - **Part E, three more utilities, none with a list of requests:** Chelan County PUD (Washington) states 1,428 MW of
   requests in its queue against about 228 average MW of load. Exelon's slides state a pipeline in 11 of 12 quarters,
   but name it five ways (6+ GW of expected data-center growth at the end of 2023; ~11 GW of "high probability" load
@@ -48,6 +49,13 @@ Short bullets, newest first. Times UTC. Model spend: USD 0. Progress, one line a
   CenterPoint: about 10 GW of base load and 2 GW studied remain of 14 GW submitted. ERCOT has approved 9,456 MW to
   energize in three years, and none since its pause of 3 August. The next dates the filings give: ERCOT's audit in
   December 2026, ramp information in April 2027, a transmission plan in fall 2027.
+  ERCOT's own count (its audit report of 10 December): 344 loads with 180 GW qualified for Batch Zero, 73 GW of it
+  base load. **One thing for your read:** that report's sentence says "234" loads qualified where its table, twice,
+  says 344. The waits table uses the table's 344.
+- **Part E, Montana:** NorthWestern names its three data-center requests quarter by quarter. None has a service agreement
+  (Atlas: 686 days from its announcement to the release of 5 November); one (Sabey) was terminated; the first start date moved from early 2026 to late 2027.
+- **Part E, a pause outside Texas:** Avista (Washington and Idaho) "paused the processing of large data center applications"
+  in September 2026, for at least 12 months (its 10-Q of 4 November). It gives no count of the applications held.
 - **Six of window 910's files held off main (my decision, 01:37):** its hand read of the extracted deals, facilities and
   policy rows keeps each sample row's id, and those rows are held (license needed). On main they would stop the daily
   run at its held-data check, as on 12 and 13 December. The repository is public, so three of its run files with the

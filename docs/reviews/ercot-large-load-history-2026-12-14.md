@@ -89,6 +89,13 @@ twelve since 2024), and Oncor's two releases from the files already saved for it
 | CenterPoint Houston Electric (10-Q, 27 Oct 2026) | "originally submitted approximately 14 gigawatts"; "10 gigawatts of its previously submitted base load demand and approximately two gigawatts of its previously submitted studied load demand remain" |
 | TNMP (TXNM's 10-Qs, 31 Jul and 30 Oct 2026) | no gigawatts: "an increase in transmission interconnection requests"; Batch Zero deposits of USD 29.5 million (30 June), then 51.8 and 52.7 million (30 September) |
 
+- **ERCOT's own count, beside them** (its Batch Zero Eligibility Verification and Audit Report, 10 December 2026, read
+  from the copy the waits table already saved, `warehouse/raw/large_load_statements/S870/`; no request). On 3 September
+  ERCOT conditionally included 362 loads of 194.3 GW (204 as base load, 66.4 GW; 158 studied, 127.9 GW) and excluded
+  373 of 302.2 GW (Table 2, PDF page 13). On 10 December, 344 qualified with 180,072 MW (208 base loads, 72,776 MW;
+  136 studied, 107,296 MW) and 18 were disqualified with 11,237 MW (Table 1, PDF page 7). The report's own sentence in
+  section 4.1 (PDF page 17) says "234 Large Loads ... are qualified" where both copies of its table total 344; the
+  waits table takes the table's 344. Against these: 9,456 MW approved to energize in three years.
 - **Not added together:** each counts a different stage (Oncor: ERCOT's classification; AEP Texas: load seeking
   consideration under its letters; CenterPoint: what remains after its submission). At the three, it is on the order of
   45, 45 and 12 GW: several times the 9,456 MW ERCOT has approved to energize in three years.
@@ -316,6 +323,11 @@ requests with no request date are left out. Shares only where five or more are c
   DTE's, CMS's and WEC's none; NiSource names its data-center investments and its GenCo pipeline in dollars, not load;
   Alliant's says its two utilities (IPL and WPL) "have 3.4 gigawatts of contracted demand from data centers" (30 October
   2026). Not followed further.
+- **Duke, NextEra, Xcel, Southern (session 21036):** the newest earnings release of each read once (12 requests with the
+  exhibit lists). None states a load-request pipeline. Duke's names a generation build of 16 GW by 2031; Xcel's names one
+  data-center service agreement (Google, Minnesota) and leaves "investments to serve future large load customers" out of
+  its plan; Southern's has no such figure; NextEra's large-load figures are its own generation projects for large loads
+  ("three federal hub projects ... totaling approximately 16.5 GW"), not requests to a wires utility.
 ## PG&E (California): the data-center pipeline by stage, quarter by quarter (session 21018)
 
 PG&E's earnings slides, filed each quarter with the SEC in the same Form 8-K as its release (an HTML exhibit,
@@ -575,6 +587,53 @@ Pennsylvania 2,010 + 3,400, Maryland 3,045 + 1,585, West Virginia 175 + 5,870, N
 - **The studies figure changes its window** (since January 2024; calendar 2025; then trailing twelve months), so 65,
   95, 101 and 117 GW are not one series either. A study is a customer's request for one; it is not dated here, so no
   wait comes from it.
+
+## NorthWestern Energy (Montana): three data-center requests followed through twelve quarterly releases (session 21036, 15 December)
+
+NorthWestern Energy Group's earnings releases (8-K exhibit 99.1, all 12 filed from 15 February 2024 to 5 November 2026; 25
+SEC requests through `runs/c900/sec_slides.py`, the words in `runs/c900/sec_pipe/nwe_read2.out`) and its slides of 5 November
+2026 (exhibit 99.2) name each data-center counterparty and the combined requirement, quarter by quarter. Every figure below
+is the release's own sentence:
+
+| Release | Counterparties named, and the stage | Combined requirement: first year, then by 2030 |
+|---|---|---|
+| 13 Feb 2025 | two nonbinding letters of intent, announced December 2024 (not named) | 75 MW "beginning in early 2026", "up to 400 megawatts or more by 2030" |
+| 31 Jul 2025 | the two, and Quantica Infrastructure (letter of intent, July 2025: "Phase 1 need of 5 megawatts in 2026 with growth up to 500 megawatts by 2030") | the December two as before |
+| 30 Oct 2025 | the three; a development agreement with Sabey | 175 MW "beginning in late 2027, or earlier", up to 1,100 MW or more by 2030 |
+| 12 Feb 2026 | Sabey Data Centers and Atlas Power Holdings named as the December two; development agreements with both | 175 MW, late 2027 or earlier, up to 1,100 MW |
+| 30 Apr 2026 | a development agreement with Quantica, April 2026 | 150 MW "beginning in late 2027", up to "approximately 1,500 megawatts or more by 2030" |
+| 30 Jul 2026 | as before | 150 MW, late 2027, up to about 1,500 MW |
+| 5 Nov 2026 | "Our previously disclosed development agreement with Sabey Data Centers has been terminated"; Atlas and Quantica remain | 75 MW, late 2027, up to about 1,250 MW |
+
+- **No electric service agreement is signed** in any release: the last says "We are working with Atlas and Quantica to execute
+  electric service agreements." The slides of 5 November give each: Atlas, announced 19 December 2024, study load 75 MW
+  ramping to 150 MW, targeted start late 2027; Quantica, announced 30 July 2025, 25 MW ramping to 1,100 MW, early 2029.
+- **What can be said of a wait:** the first start date moved from "early 2026" (February 2025) to "late 2027" (October
+  2025). Atlas had waited at least 686 days, from its announcement (19 December 2024) to the release of 5 November 2026,
+  without an electric service agreement: a lower bound, and not to energization. One of three requests (Sabey) ended
+  without service. Three requests are too few for any median.
+- **The 2030 figure is a requirement the company states, not a sum of the named loads:** the slides' two ranges reach 150
+  and 1,100 MW, the release's combined figure about 1,250 MW.
+- **Others read the same morning (12 requests), no list of requests:** Black Hills (Wyoming) names one contracted data
+  center (Google, Cheyenne, "contracted to be served through 2.7 GW of resources", agreements signed 30 September 2026) and
+  Wyoming Electric's peak of 439 MW on 20 July 2026 against 379 MW on 20 June 2025; Portland General Electric states industrial
+  demand 9% up "driven by continued growth from high-tech and data center customers", no figure of requests; IDACORP's and
+  OGE's releases name no data-center or large-load figure.
+- **Four Western utilities' 10-Qs of July to November 2026 (session 21036, 13 requests, `runs/c900/sec_pipe/<name>_periodic_*.out`):**
+  Avista (Washington and Idaho) names one request and then a pause. "In May 2026, we entered into a non-binding memorandum
+  of understanding (MOU) with a data center developer ... The developer is seeking an initial load demand of 125 MW starting
+  in 2029, with a pathway to expand to 500 MW by 2032." In June 2026 it "paused negotiations" on that MOU after
+  community concern, and "In September 2026, we paused the processing of large data center applications. The pause applies
+  to projects that require significant new transmission or generation infrastructure. The pause is expected to last at
+  least 12 months" (10-Q of 4 November 2026). Avista states no count of the applications held. IDACORP (Idaho Power)
+  defines a large contract customer as one "demanding over 20 MW" and names its new generation, no list of requests;
+  Puget Sound Energy names data centers among its risks only; Otter Tail's 10-Qs have no such passage; ALLETE filed no
+  10-Q or 10-K from July 2026.
+- **Tucson Electric Power (6 requests with El Paso Electric's list, which has no filing from July 2026):** one data-center
+  agreement, "a data center campus ... requiring potential power demand of approximately 300 MW": reached in 2025, approved
+  by the Arizona commission in December 2025, its contingencies met in April 2026, "projected to be operational as early as
+  2027, with a ramp schedule through 2029" (10-Q of 3 November 2026). Of other requests it says it "cannot predict the
+  quantity or timing". No list.
 
 ## Ontario (Canada) by size class (session 21032)
 
