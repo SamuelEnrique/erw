@@ -97,8 +97,8 @@ counted again by `runs/c925/review_counts.py` into `docs/state/c925/review_count
 - Stage classes: asked, in study, under agreement, in service, or not stated.
 - Not taken: generation, transmission, a peak, a threshold ("or greater"), a change ("an increase of").
 - Never summed across utilities, stages or quarters.
-- Developed on the real filing sentences already in the repository (see 11:16 UTC); its NorthWestern rows match chain
-  900's hand-read table.
+- Developed on the real filing sentences already in the repository (see 11:16 UTC); its NorthWestern rows match
+  chain 900's hand-read table.
 
 ## Decisions made without you
 
