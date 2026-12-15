@@ -16,6 +16,7 @@ sec = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(sec)
 c = None
 phrase = sys.argv[1]
+sys.stdout.reconfigure(encoding="utf-8", errors="replace")  # -I ignores PYTHONIOENCODING
 for url in sys.argv[2:]:
     p = os.path.join(RAW, re.sub(r"[^A-Za-z0-9.]+", "_", url.split("/data/")[-1]))
     if not os.path.exists(p):

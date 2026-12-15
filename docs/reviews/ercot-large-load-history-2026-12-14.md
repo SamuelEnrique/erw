@@ -278,6 +278,15 @@ requests with no request date are left out. Shares only where five or more are c
   for each state, no request named or dated: no wait, no table. Ameren's and Evergy's newest releases (Q3 2026) state no
   pipeline; Evergy's names about 250 MW of incremental load from three amended service agreements.
 
+- **Pinnacle West (APS, Arizona), session 21036:** its quarterly slides (8-K, 11 decks from February 2024, 24 requests)
+  state committed load from November 2025: "4.5GW Committed Load ~20GW Uncommitted Load Opportunity" beside an 8.6 GW 2025
+  system peak (four decks, November 2025 to August 2026), then "Our committed load has increased to 5.8 GW" (about 0.9 GW
+  served, about 4.9 GW not yet; ">90% in different phases of construction"; November 2026), beside a 9.2 GW 2026 peak.
+  Earlier decks state none. Aggregates, no request dated: no wait.
+- **TXNM Energy (TNMP in ERCOT, PNM in New Mexico), DTE, CMS, WEC, NiSource, Alliant (session 21036):** each one's newest
+  earnings exhibit read once (9 requests with FirstEnergy's and Pinnacle West's). TXNM's release states no load pipeline;
+  DTE's, CMS's and WEC's none; NiSource names its data-center investments and its GenCo pipeline in dollars, not load;
+  Alliant's names "4 gigawatts of contracted demand from data centers". Not followed further.
 ## PG&E (California): the data-center pipeline by stage, quarter by quarter (session 21018)
 
 PG&E's earnings slides, filed each quarter with the SEC in the same Form 8-K as its release (an HTML exhibit,
@@ -503,6 +512,39 @@ Exelon's earnings slides are filed with the SEC each quarter (Form 8-K Item 2.02
   held at ~11 GW, and the future pipeline went from ~25 to ~23 GW (ComEd ~17 to ~14, Mid-Atlantic ~8 to ~9).
 - **What it is not:** a list of requests. No request is named or dated, so no wait comes from it; it stands beside
   Oncor's and PG&E's queue stocks. Nothing is written to a table read by a page; the CSV stays under `runs/`.
+
+## FirstEnergy (PJM): contracted and pipeline data-center demand, deck by deck (session 21036, 15 December)
+
+FirstEnergy's quarterly "Strategic & Financial Highlights" deck (8-K exhibit 99.2): the 10 filed from 8 February 2024
+to 27 October 2026 (the 8-Ks of 29 October 2024 and 26 February 2025 carry none), 23 requests through the SEC
+connector's client. `runs/c900/sec_pipe/fe_pipeline.py` reads the deck's state table "Cumulative Data Center Demand
+(MW)" (OH, PA, MD, WV, NJ and FirstEnergy as a whole; contracted, pipeline and total at three horizon years) and the
+figures it states in words, each with its words (`runs/c900/sec_pipe/fe_pipeline.csv`, 236 rows). Every total equals
+contracted plus pipeline except two cells of the April 2026 deck (Ohio and Maryland at 2035F, each 5 MW off). The deck's
+words: "Contracted represents a contract to construct facilities and/or an electric service agreement"; the pipeline
+"includes reputable customers with reasonable level of certainty".
+
+| Deck filed (quarter) | Contracted by 2026F | Contracted by 2031F | Pipeline by 2031F | Contracted, last year | Pipeline, last year | Load studies over 500 MW, not in the pipeline |
+|---|---:|---:|---:|---:|---:|---:|
+| 17 Feb 2026 (Q4 2025) | 2,130 | 4,085 | 6,540 | 4,085 (2035F) | 12,900 | 65 GW (2025) |
+| 28 Apr 2026 (Q1 2026) | 2,205 | 4,255 | 7,430 | 4,255 (2035F) | 14,865 | 95 GW |
+| 28 Jul 2026 (Q2 2026) | 2,115 | 4,775 | 7,510 | 6,360 (2035F) | 18,425 | 101 GW (trailing 12 months) |
+| 27 Oct 2026 (Q3 2026) | 2,190 | 6,730 | 6,390 | 7,880 (2036F) | 19,070 | 117 GW (trailing 12 months) |
+
+MW, cumulative, FirstEnergy as a whole. By state in the last deck (2036F, contracted plus pipeline): Ohio 2,570 + 6,790,
+Pennsylvania 2,010 + 3,400, Maryland 3,045 + 1,585, West Virginia 175 + 5,870, New Jersey 80 + 1,425.
+
+- **Contracts are signed for later years, not for this one.** In four decks the demand contracted to arrive by 2026
+  stays at 2,115 to 2,205 MW, while contracted demand by 2031 rises from 4,085 to 6,730 MW and by the last year from
+  4,085 to 7,880. That is the deck's own split; it says nothing of any one customer's wait.
+- **Before the table, the same measures in words:** 2.6 GW of "active or contracted demand" in the 2025 to 2029 plan,
+  and large-load studies "representing 80+ GW at 3/31/25 vs. 70+ GW at 12/31/24" (over 100 studies since January
+  2024; April 2025); contracted demand in 2029F of 2,695 MW against 2,190 in February 2025, and pipeline demand beyond
+  2029F of 11,130 MW against 6,115 (July 2025); a long-term pipeline of 11.7 GW, contracted 3.8 GW, and 38 GW of
+  studies received in 2025 (October 2025). The 2024 decks state no figure.
+- **The studies figure changes its window** (since January 2024; calendar 2025; then trailing twelve months), so 65,
+  95, 101 and 117 GW are not one series either. A study is a customer's request for one; it is not dated here, so no
+  wait comes from it.
 
 ## Ontario (Canada) by size class (session 21032)
 
