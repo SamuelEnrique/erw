@@ -120,6 +120,14 @@
    "display": "+34%"
   },
   {
+   "code": "AK",
+   "name": "Alaska",
+   "col": 0,
+   "row": 0,
+   "value": -31.671,
+   "display": "-32%"
+  },
+  {
    "code": "IA",
    "name": "Iowa",
    "col": 4,
@@ -142,6 +150,30 @@
    "row": 2,
    "value": 27.322,
    "display": "+27%"
+  },
+  {
+   "code": "WA",
+   "name": "Washington",
+   "col": 0,
+   "row": 2,
+   "value": -26.587,
+   "display": "-27%"
+  },
+  {
+   "code": "ND",
+   "name": "North Dakota",
+   "col": 3,
+   "row": 2,
+   "value": -23.326,
+   "display": "-23%"
+  },
+  {
+   "code": "WV",
+   "name": "West Virginia",
+   "col": 6,
+   "row": 4,
+   "value": -21.228,
+   "display": "-21%"
   },
   {
    "code": "GA",
@@ -176,12 +208,28 @@
    "display": "+20%"
   },
   {
+   "code": "OR",
+   "name": "Oregon",
+   "col": 0,
+   "row": 3,
+   "value": -18.47,
+   "display": "-18%"
+  },
+  {
    "code": "OH",
    "name": "Ohio",
    "col": 6,
    "row": 3,
    "value": 18.428,
    "display": "+18%"
+  },
+  {
+   "code": "WY",
+   "name": "Wyoming",
+   "col": 2,
+   "row": 3,
+   "value": -17.784,
+   "display": "-18%"
   },
   {
    "code": "MN",
@@ -198,6 +246,22 @@
    "row": 6,
    "value": 17.717,
    "display": "+18%"
+  },
+  {
+   "code": "MT",
+   "name": "Montana",
+   "col": 2,
+   "row": 2,
+   "value": -16.461,
+   "display": "-16%"
+  },
+  {
+   "code": "VT",
+   "name": "Vermont",
+   "col": 9,
+   "row": 1,
+   "value": -15.443,
+   "display": "-15%"
   },
   {
    "code": "MA",
@@ -222,6 +286,14 @@
    "row": 2,
    "value": 14.173,
    "display": "+14%"
+  },
+  {
+   "code": "ME",
+   "name": "Maine",
+   "col": 10,
+   "row": 0,
+   "value": -11.69,
+   "display": "-12%"
   },
   {
    "code": "DC",
@@ -264,12 +336,52 @@
    "display": "+6%"
   },
   {
+   "code": "ID",
+   "name": "Idaho",
+   "col": 1,
+   "row": 2,
+   "value": -5.945,
+   "display": "-6%"
+  },
+  {
+   "code": "MD",
+   "name": "Maryland",
+   "col": 8,
+   "row": 4,
+   "value": -5.89,
+   "display": "-6%"
+  },
+  {
+   "code": "NH",
+   "name": "New Hampshire",
+   "col": 10,
+   "row": 1,
+   "value": -5.847,
+   "display": "-6%"
+  },
+  {
+   "code": "VA",
+   "name": "Virginia",
+   "col": 7,
+   "row": 4,
+   "value": -4.702,
+   "display": "-5%"
+  },
+  {
    "code": "AL",
    "name": "Alabama",
    "col": 6,
    "row": 6,
    "value": 4.067,
    "display": "+4%"
+  },
+  {
+   "code": "SD",
+   "name": "South Dakota",
+   "col": 3,
+   "row": 3,
+   "value": -3.641,
+   "display": "-4%"
   },
   {
    "code": "RI",
@@ -288,6 +400,14 @@
    "display": "+1%"
   },
   {
+   "code": "NC",
+   "name": "North Carolina",
+   "col": 6,
+   "row": 5,
+   "value": -1.052,
+   "display": "-1%"
+  },
+  {
    "code": "HI",
    "name": "Hawaii",
    "col": 0,
@@ -302,126 +422,6 @@
    "row": 4,
    "value": 0.084,
    "display": "0%"
-  },
-  {
-   "code": "NC",
-   "name": "North Carolina",
-   "col": 6,
-   "row": 5,
-   "value": -1.052,
-   "display": "-1%"
-  },
-  {
-   "code": "SD",
-   "name": "South Dakota",
-   "col": 3,
-   "row": 3,
-   "value": -3.641,
-   "display": "-4%"
-  },
-  {
-   "code": "VA",
-   "name": "Virginia",
-   "col": 7,
-   "row": 4,
-   "value": -4.702,
-   "display": "-5%"
-  },
-  {
-   "code": "NH",
-   "name": "New Hampshire",
-   "col": 10,
-   "row": 1,
-   "value": -5.847,
-   "display": "-6%"
-  },
-  {
-   "code": "MD",
-   "name": "Maryland",
-   "col": 8,
-   "row": 4,
-   "value": -5.89,
-   "display": "-6%"
-  },
-  {
-   "code": "ID",
-   "name": "Idaho",
-   "col": 1,
-   "row": 2,
-   "value": -5.945,
-   "display": "-6%"
-  },
-  {
-   "code": "ME",
-   "name": "Maine",
-   "col": 10,
-   "row": 0,
-   "value": -11.69,
-   "display": "-12%"
-  },
-  {
-   "code": "VT",
-   "name": "Vermont",
-   "col": 9,
-   "row": 1,
-   "value": -15.443,
-   "display": "-15%"
-  },
-  {
-   "code": "MT",
-   "name": "Montana",
-   "col": 2,
-   "row": 2,
-   "value": -16.461,
-   "display": "-16%"
-  },
-  {
-   "code": "WY",
-   "name": "Wyoming",
-   "col": 2,
-   "row": 3,
-   "value": -17.784,
-   "display": "-18%"
-  },
-  {
-   "code": "OR",
-   "name": "Oregon",
-   "col": 0,
-   "row": 3,
-   "value": -18.47,
-   "display": "-18%"
-  },
-  {
-   "code": "WV",
-   "name": "West Virginia",
-   "col": 6,
-   "row": 4,
-   "value": -21.228,
-   "display": "-21%"
-  },
-  {
-   "code": "ND",
-   "name": "North Dakota",
-   "col": 3,
-   "row": 2,
-   "value": -23.326,
-   "display": "-23%"
-  },
-  {
-   "code": "WA",
-   "name": "Washington",
-   "col": 0,
-   "row": 2,
-   "value": -26.587,
-   "display": "-27%"
-  },
-  {
-   "code": "AK",
-   "name": "Alaska",
-   "col": 0,
-   "row": 0,
-   "value": -31.671,
-   "display": "-32%"
   }
  ],
  "missing": [],

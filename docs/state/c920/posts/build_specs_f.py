@@ -68,7 +68,7 @@ def bill_peak():
            "Average home bill each month of 2025: price times use over household accounts. Summer June to September, winter December to February. "
            f"Maine's bill was highest in March. Dollars of 2025.")
     tiles = [{"code": s, "name": GRID[s][2], "col": GRID[s][0], "row": GRID[s][1], "value": round(sw[s], 3), "display": sgn(round(sw[s]), 0)}
-             for s in sorted([x for x in bill if x in GRID], key=lambda s: -sw[s])]
+             for s in sorted([x for x in bill if x in GRID], key=lambda s: -abs(sw[s]))]   # by size, either sign: winter states light up within five seconds (films 18, 24, 28)
     put({"id": "peak_map", "kind": "tiles",
          "title": f"In {len(summer)} of the 50 states the home electricity bill was highest in summer, in {len(winter)} in winter, and in Maine in March",
          "titleLines": 4, "source": src,
