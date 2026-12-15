@@ -122,7 +122,10 @@ class WhereThreeQuestionsGo(General):
             self.assertEqual(card["id"], "research_refusal")
             self.assertIn("spp_curtailment_daily", card["refusal"])
             self.assertIn("daily", card["refusal"])
-            card = engine.answer("How much solar did CAISO curtail between 10 a.m. and 2 p.m. in 2025?", in_dir=d, out_dir=out, checks=True, log=lambda *a: None)
+            # chain 910 (session 23071): CAISO's curtailment in a daily window is now answered by curtailment_window (the window's MWh
+            # against the period's); until then it was refused here by name. A single named hour is still refused by name
+            self.assertEqual(self.name("How much solar did CAISO curtail between 10 a.m. and 2 p.m. in 2025?"), "curtailment_window")
+            card = engine.answer("How much of CAISO's solar curtailment fell at 11 a.m. in 2025?", in_dir=d, out_dir=out, checks=True, log=lambda *a: None)
             self.assertEqual(card["id"], "research_refusal")
             self.assertIn("does not answer for one named hour", card["refusal"])
 

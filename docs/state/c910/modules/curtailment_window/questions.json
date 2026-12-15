@@ -1,0 +1,10 @@
+[
+ {"id": "ja02", "question": "In 2024, how much of CAISO's solar curtailment fell between 10 a.m. and 2 p.m.?"},
+ {"id": "w01", "question": "What share of CAISO's wind and solar curtailment in 2025 fell from 8 a.m. to 4 p.m.?"},
+ {"id": "w02", "question": "How much of CAISO's wind curtailment in 2025 fell between 6 p.m. and 6 a.m.?"},
+ {"id": "w03", "question": "In 2024, what was the day-ahead price in the hours CAISO curtailed solar between 10 a.m. and 2 p.m.?"},
+ {"id": "w04", "question": "How much of CAISO's solar curtailment in March 2025 fell from 9 a.m. to 3 p.m.?"},
+ {"id": "w05", "question": "How much of CAISO's solar curtailment fell at 11 a.m. in 2024?"},
+ {"id": "w06", "question": "How much of SPP's wind curtailment in 2024 fell between 10 p.m. and 6 a.m.?"},
+ {"id": "w07", "question": "In how many hours did CAISO curtail more than 100 MWh of solar between 10 a.m. and 2 p.m. in 2024?"}
+]
