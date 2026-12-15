@@ -4,7 +4,7 @@ For Samuel. Short bullets. Kept current; the state now is first, then each part 
 
 **Nothing landed. Nothing was sent. No model API was called: USD 0. Everything is on branches** (`wip/c910-notes`, `wip/c910-research`, `wip/c910-research-land`, `wip/c910-extraction`). No page a visitor sees changed and no table was written.
 
-## Since 21:10 UTC (13:10 PST): the second sitting, kept current (last line written 05:22 UTC, 15 December)
+## Since 21:10 UTC (13:10 PST): the second sitting, kept current (last line written 05:38 UTC, 15 December)
 
 The window was not running from 17:22 to 21:10 UTC. Still nothing landed, nothing sent, USD 0.
 
@@ -211,6 +211,12 @@ The window was not running from 17:22 to 21:10 UTC. Still nothing landed, nothin
   - Each side is the same answer as the fuel asked alone. Of 530 stored questions, only ja03 takes this new split.
   - "Solar and storage" in one breath (it may mean hybrids) stays refused; the refusal now says how to ask.
   - Landing branch `2e6063175`: 816 passed, none failed. Row C910-37.
+- **How much of CAISO's curtailment falls in a daily window** (05:34 UTC, `846659a03`; the eighth thirty's ja02 was refused).
+  - "In 2024, how much of CAISO's solar curtailment fell between 10 a.m. and 2 p.m.?" Now: 1,498,372 MWh, 46.9% of 3,192,600 MWh, in 4 of 24 hours.
+  - In 2025, 89.0% of its wind and solar curtailment fell from 8 a.m. to 4 p.m.; 17.8% of its wind fell from 6 p.m. to 6 a.m.
+  - Pacific standard time all year: in summer the window on the wall clock is an hour later. The card says so.
+  - Every figure equals a count with the csv module alone. Landing branch `d022b8ee3`: 821 passed, none failed. Row C910-38.
+- **Main now holds rows C910-1 to C910-35** (chain 900's merge of 05:26 UTC). C910-36 to C910-38 wait.
 - **A sixth thirty, with nothing built for it (23:18 UTC): tonight's second fair count.** 8 are to be refused, 22 are not.
   - **Main's engine: 5 of 22 as asked. 3 of its 8 answers were to another question.**
   - **The branch: 9 of 22 as asked. 1 of its 10 answers dropped a condition** (the hours CAISO curtailed "while the grid was dirtier than 200 kg": it gave every hour). Now refused by name. It refused 6 of the 8 by name.
