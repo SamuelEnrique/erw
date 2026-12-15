@@ -629,6 +629,11 @@ is the release's own sentence:
   defines a large contract customer as one "demanding over 20 MW" and names its new generation, no list of requests;
   Puget Sound Energy names data centers among its risks only; Otter Tail's 10-Qs have no such passage; ALLETE filed no
   10-Q or 10-K from July 2026.
+- **Tucson Electric Power (6 requests with El Paso Electric's list, which has no filing from July 2026):** one data-center
+  agreement, "a data center campus ... requiring potential power demand of approximately 300 MW": reached in 2025, approved
+  by the Arizona commission in December 2025, its contingencies met in April 2026, "projected to be operational as early as
+  2027, with a ramp schedule through 2029" (10-Q of 3 November 2026). Of other requests it says it "cannot predict the
+  quantity or timing". No list.
 
 ## Ontario (Canada) by size class (session 21032)
 
