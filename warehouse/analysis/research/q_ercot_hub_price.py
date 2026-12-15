@@ -713,3 +713,163 @@ def card(rows, meta, n):      # noqa: F811
     out["why"] += (f" Only the day-ahead hours and real-time intervals that start {meta['window']}, Central prevailing time, are read: "
                    f"{fmt(meta['window_hours'], 0)} hours a day.")
     return out
+
+
+# chain 910 (session 23134, the thirteenth thirty's oa04, a battery operator's "In which month of 2025 did the Houston hub's daily average
+# real-time price swing most between its highest and lowest day?", given no answer: "which month" was this answer's AVOID, and "daily" its
+# refusal). The months of the period asked are ranked: by the swing between their highest and lowest daily mean (the widest leads, or the
+# narrowest when that is asked), or by their mean (the highest and the lowest). A day's mean is the plain mean of its intervals (real-time
+# 15-minute, day-ahead hourly) over ERCOT's operating day on Central prevailing time, counted when 99 percent of its intervals are held; a
+# month is ranked when every one of its days is; a tie goes to the earlier month. The market asked leads and the other follows. The words
+# of the month asked are taken out of the question the earlier reads see, so "daily" does not refuse it; a year (or a summer) must be named
+import calendar  # noqa: E402
+
+MONTH_ASKED = re.compile(r"\b(?:in )?(?:which|what) months?\b|\b(?:dearest|cheapest|costliest|priciest|highest|lowest|most expensive|"
+                         r"least expensive|most volatile|calmest|widest|narrowest) months?\b")
+SWING = re.compile(r"\bswing\w*\b|\bswung\b|\bvolatil\w*\b|\brange\b|\b(?:gap|spread|difference) between (?:its |the )?(?:highest|dearest|top) "
+                   r"and (?:its |the )?(?:lowest|cheapest|bottom) days?\b|\bbetween (?:its |the )?(?:highest|dearest) and (?:its |the )?"
+                   r"(?:lowest|cheapest) days?\b")
+NARROW = re.compile(r"\b(?:least|narrowest|smallest|calmest|fewest)\b")
+LOW_134 = re.compile(r"\b(?:lowest|cheapest|least expensive|least)\b")
+AVOID = tuple(a for a in AVOID if a not in ("which month", "what month"))
+_compute_134 = compute
+_numbers_134 = numbers
+_card_134 = card
+
+
+def _strip_134(question):
+    q = question or ""
+    for p in (MONTH_ASKED.pattern, SWING.pattern, r"\bdaily\b"):
+        q = re.sub(p, " ", q, flags=re.I)
+    return re.sub(r"\s+", " ", q).strip()
+
+
+def compute(in_dir=None, question=None):      # noqa: F811
+    ql = (question or "").lower()
+    if not MONTH_ASKED.search(ql):
+        return _compute_134(in_dir, question)
+    if named_month(question):
+        raise NoData("the question names a month and asks which month; this answer ranks the months of a year named")
+    swing = bool(SWING.search(ql))
+    rows, meta = _compute_134(in_dir, _strip_134(question))
+    if meta.get("is_month"):
+        raise NoData("the question asks which month and names no year; this answer ranks the months of a year named (or of a summer)")
+    for r in rows:
+        r["day_local"] = pd.Timestamp(r["interval_start_utc"]).tz_convert(TZ).strftime("%Y-%m-%d")
+    meta["month_rank"] = {"measure": "swing" if swing else "mean",
+                          "end": ("min" if NARROW.search(SWING.sub(" ", ql)) else "max") if swing else ("min" if LOW_134.search(ql) and not
+                                                                                       re.search(r"\b(?:highest|dearest|costliest|priciest|most expensive)\b", ql)
+                                                                                       else "max")}
+    return rows, meta
+
+
+def _hours_134(day):
+    a = pd.Timestamp(day).tz_localize(TZ)
+    return (pd.Timestamp(day) + pd.Timedelta(days=1)).tz_localize(TZ).tz_convert("UTC") - a.tz_convert("UTC")
+
+
+def numbers(rows):      # noqa: F811
+    out = _numbers_134(rows)
+    if not rows or "day_local" not in rows[0]:
+        return out
+    for mk, tag, per in (("day-ahead", "dam", 1), ("real-time", "rtm", 4)):
+        by, msum = {}, {}
+        for r in rows:
+            if r["market"] != mk:
+                continue
+            s, c = by.get(r["day_local"], (0.0, 0))
+            by[r["day_local"]] = (s + r["usd_mwh"], c + 1)
+            s, c = msum.get(r["day_local"][:7], (0.0, 0))
+            msum[r["day_local"][:7]] = (s + r["usd_mwh"], c + 1)
+        held = {d: s / c for d, (s, c) in by.items() if c >= 0.99 * _hours_134(d) / pd.Timedelta(hours=1) * per}
+        months = {}
+        for d, v in held.items():
+            months.setdefault(d[:7], {})[d] = v
+        ranked = sorted(m for m in months if len(months[m]) == calendar.monthrange(int(m[:4]), int(m[5:]))[1])
+        if not ranked:
+            continue
+        swing = {m: max(months[m].values()) - min(months[m].values()) for m in ranked}
+        mean = {m: msum[m][0] / msum[m][1] for m in ranked}
+        out[f"{tag}_months_ranked"] = len(ranked)
+        for end, key in (("widest", lambda m: (-round(swing[m], 6), m)), ("narrowest", lambda m: (round(swing[m], 6), m))):
+            m = min(ranked, key=key)
+            hi = min(months[m], key=lambda d: (-months[m][d], d))
+            lo = min(months[m], key=lambda d: (months[m][d], d))
+            out.update({f"{tag}_swing_{end}_month": m, f"{tag}_swing_{end}_usd": round(swing[m], 6), f"{tag}_swing_{end}_high_day": hi,
+                        f"{tag}_swing_{end}_high_usd": round(months[m][hi], 6), f"{tag}_swing_{end}_low_day": lo,
+                        f"{tag}_swing_{end}_low_usd": round(months[m][lo], 6)})
+        hi_m = min(ranked, key=lambda m: (-round(mean[m], 6), m))
+        lo_m = min(ranked, key=lambda m: (round(mean[m], 6), m))
+        out.update({f"{tag}_month_mean_max": hi_m, f"{tag}_month_mean_max_usd": round(mean[hi_m], 6),
+                    f"{tag}_month_mean_min": lo_m, f"{tag}_month_mean_min_usd": round(mean[lo_m], 6)})
+    return out
+
+
+def card(rows, meta, n):      # noqa: F811
+    out = _card_134(rows, meta, n)
+    mr = meta.get("month_rank")
+    if not mr:
+        return out
+    first = ["rtm", "dam"] if meta.get("lead") == "rtm" else ["dam", "rtm"]
+    names = {"rtm": "real-time", "dam": "day-ahead"}
+
+    def mon(m):
+        return pd.Timestamp(m + "-01").strftime("%B %Y")
+
+    def day(d):
+        return pd.Timestamp(d).strftime("%d %B").lstrip("0")
+    parts = []
+    for i, tag in enumerate(first):
+        if f"{tag}_months_ranked" not in n:
+            parts.append(f"no month of the {names[tag]} price has every day held")
+            continue
+        if mr["measure"] == "swing":
+            end = "widest" if mr["end"] == "max" else "narrowest"
+            k = f"{tag}_swing_{end}"
+            if i == 0:
+                parts.append(f"In {meta['label']}, the month in which the daily mean {names[tag]} price at {meta['words']} swung "
+                             f"{'most' if end == 'widest' else 'least'} between its highest and lowest day was {mon(n[k + '_month'])}: from "
+                             f"USD {fmt(n[k + '_low_usd'], 2)} per MWh on {day(n[k + '_low_day'])} to USD {fmt(n[k + '_high_usd'], 2)} on "
+                             f"{day(n[k + '_high_day'])}, USD {fmt(n[k + '_usd'], 2)} apart ({fmt(n[tag + '_months_ranked'], 0)} months ranked)")
+            else:
+                parts.append(f"the {names[tag]} price's {end} month was {mon(n[k + '_month'])}, USD {fmt(n[k + '_usd'], 2)} apart")
+        else:
+            a, b = ("max", "min") if mr["end"] == "max" else ("min", "max")
+            w = {"max": "highest", "min": "lowest"}
+            if i == 0:
+                parts.append(f"In {meta['label']}, the month with the {w[a]} mean {names[tag]} price at {meta['words']} was "
+                             f"{mon(n[f'{tag}_month_mean_{a}'])}, USD {fmt(n[f'{tag}_month_mean_{a}_usd'], 2)} per MWh, and the {w[b]} "
+                             f"{mon(n[f'{tag}_month_mean_{b}'])}, USD {fmt(n[f'{tag}_month_mean_{b}_usd'], 2)} ({fmt(n[tag + '_months_ranked'], 0)} "
+                             "months ranked)")
+            else:
+                parts.append(f"for the {names[tag]} price, {mon(n[f'{tag}_month_mean_{a}'])} ({w[a]}, USD "
+                             f"{fmt(n[f'{tag}_month_mean_{a}_usd'], 2)}) and {mon(n[f'{tag}_month_mean_{b}'])} ({w[b]}, USD "
+                             f"{fmt(n[f'{tag}_month_mean_{b}_usd'], 2)})")
+    out["subtitle"] = "; ".join(parts) + ". " + out["subtitle"]
+    out["why"] += (" A day's mean is the plain mean of its intervals (real-time 15-minute, day-ahead hourly) over ERCOT's operating day on Central "
+                   "prevailing time, counted when 99 percent of its intervals are held; a month is ranked when every one of its days is, and a "
+                   "month's mean is of its intervals; a tie goes to the earlier month.")
+    return out
+
+
+PY = PY + '''if "day_local" in d.columns:      # session 23134: the months ranked by the swing of their daily means, and by their mean
+    import calendar
+    for mk, tag, per in (("day-ahead", "dam", 1), ("real-time", "rtm", 4)):
+        p = d[d["market"] == mk]
+        g = p.groupby("day_local")["usd_mwh"].agg(["mean", "count"])
+        need = pd.Series([((pd.Timestamp(x) + pd.Timedelta(days=1)).tz_localize("America/Chicago") - pd.Timestamp(x).tz_localize("America/Chicago"))
+                          / pd.Timedelta(hours=1) * per for x in g.index], index=g.index)
+        g = g[g["count"] >= 0.99 * need]
+        g["month"] = g.index.str[:7]
+        full = g.groupby("month")["mean"].agg(["max", "min", "count"])
+        full = full[[c == calendar.monthrange(int(m[:4]), int(m[5:]))[1] for m, c in zip(full.index, full["count"])]]
+        if not len(full):
+            continue
+        sw = full["max"] - full["min"]
+        mm = p.assign(month=p["day_local"].str[:7]).groupby("month")["usd_mwh"].mean().loc[full.index]
+        print("%s_months_ranked=%d" % (tag, len(full)))
+        print("%s_swing_widest_usd=%.6f" % (tag, sw.max()))
+        print("%s_swing_narrowest_usd=%.6f" % (tag, sw.min()))
+        print("%s_month_mean_max_usd=%.6f" % (tag, mm.max()))
+        print("%s_month_mean_min_usd=%.6f" % (tag, mm.min()))
+'''
