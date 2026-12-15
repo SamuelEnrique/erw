@@ -310,3 +310,108 @@ PY = PY + '''if "month" in d.columns:      # session 23121: each month's mean of
     print("month_low_pct=%.6f" % m.min())
     print("month_high_pct=%.6f" % m.max())
 '''
+
+
+# chain 910 (session 23145, the fourteenth thirty's pb01, a lender's "Over 2025, what was the average gap between the 10-year and the 2-year
+# Treasury yield, in basis points?", refused for naming two maturities). Two maturities named with a word of the gap between them (gap,
+# spread, difference, curve, less, minus, over, above, below) are read on the business days both are held, each day the longer maturity's
+# yield less the shorter's, in percentage points and basis points; the period is read as for one yield (a whole year, a span of months, or
+# the latest whole year), each maturity's own floor applied. The gap's mean leads, then its widest and narrowest day, the days it was below
+# zero (the curve inverted), and its first and last day. A day one series holds and the other does not is left out, said, and not filled
+GAP_WORDS = re.compile(r"\b(?:gap|spread|difference|differential|curve|less|minus|over|above|below|between)\b")
+_compute_145 = compute
+_numbers_145 = numbers
+_card_145 = card
+_ORDER = ["frb:tcm_2y", "frb:tcm_10y", "frb:tcm_30y"]
+
+
+def _two_maturities(question):
+    q = " " + re.sub(r"\s+", " ", re.sub(r"[^a-z0-9 ]+", " ", (question or "").lower())) + " "
+    named = [e for e, (_, _, words) in MATURITY.items() if any(w in q for w in words)]
+    if len(named) != 2 or not GAP_WORDS.search(q):
+        return None
+    return q, sorted(named, key=_ORDER.index)
+
+
+def compute(in_dir=None, question=None):      # noqa: F811
+    two = _two_maturities(question)
+    if two is None:
+        return _compute_145(in_dir, question)
+    q, (short_e, long_e) = two
+    got = {}
+    for keep, drop in ((short_e, long_e), (long_e, short_e)):
+        qq = q
+        for w in MATURITY[drop][2]:
+            qq = qq.replace(w, " ")
+        rows, meta = _compute_145(in_dir, qq)
+        got[keep] = ({r["day"]: r for r in rows}, meta)
+    s_rows, meta = got[short_e]
+    l_rows, lmeta = got[long_e]
+    if meta["year"] != lmeta["year"]:
+        raise NoData(f"the two yields are read over different periods ({lmeta['year']} and {meta['year']}); this answer sets them on the same days")
+    days = sorted(set(s_rows) & set(l_rows))
+    if not days:
+        raise NoData(f"no business day of {meta['year']} holds both yields")
+    one = sorted(set(s_rows) ^ set(l_rows))
+    rows = [{"day": x, "pct": round(l_rows[x]["pct"] - s_rows[x]["pct"], 6), "long_pct": l_rows[x]["pct"], "short_pct": s_rows[x]["pct"],
+             "maturity": f"{MATURITY[long_e][1]} less {MATURITY[short_e][1]}", "series": f"{l_rows[x]['series']} less {s_rows[x]['series']}",
+             "gap": True, "table": TABLES[0], "read": max(l_rows[x]["read"], s_rows[x]["read"])} for x in days]
+    ln, sn = MATURITY[long_e][0], MATURITY[short_e][0]
+    return rows, {"tables": meta["tables"], "entity": long_e, "short_entity": short_e, "year": meta["year"], "kind": meta["kind"],
+                  "span": meta.get("span"), "gap": True, "one_only": one,
+                  "asks": f"What was the gap between {ln} and {sn} over {meta['year']}, on average and at its widest and narrowest, in basis points?"}
+
+
+def numbers(rows):      # noqa: F811
+    out = _numbers_145(rows)
+    if rows and rows[0].get("gap"):
+        out["inverted_days"] = sum(1 for r in rows if r["pct"] < 0)
+    return out
+
+
+def card(rows, meta, n):      # noqa: F811
+    if not meta.get("gap"):
+        return _card_145(rows, meta, n)
+    ln, ls = MATURITY[meta["entity"]][0], MATURITY[meta["entity"]][1]
+    sn, ss = MATURITY[meta["short_entity"]][0], MATURITY[meta["short_entity"]][1]
+    per = meta["year"]
+
+    def bp(v):
+        return f"{fmt(abs(v) * 100, 0)} basis point{'' if round(abs(v) * 100) == 1 else 's'}"
+
+    def side(v):
+        return "above" if v > 0 else "below" if v < 0 else "level with"
+    m = n["mean_pct"]
+    inv = n["inverted_days"]
+    sub = (f"Over {per}, {ln} was on average {bp(m)} ({fmt(abs(m), 2)} percentage points) {side(m)} {sn}, the plain mean of the daily gap on "
+           f"the {fmt(n['days'], 0)} business days both are held. The {ls} stood highest against the {ss} on {_day(n['high_day'])}, "
+           f"{bp(n['high_pct'])} {side(n['high_pct'])}, and lowest on {_day(n['low_day'])}, {bp(n['low_pct'])} {side(n['low_pct'])}; "
+           + (f"the {ls} was below the {ss} (the curve inverted) on {fmt(inv, 0)} day{'' if inv == 1 else 's'}" if inv else
+              f"the {ls} was below the {ss} (the curve inverted) on no day")
+           + f". It was {bp(n['first_pct'])} {side(n['first_pct'])} on the first business day and "
+           f"{bp(n['last_pct'])} {side(n['last_pct'])} on the last")
+    one = meta.get("one_only") or []
+    why = (f"The Federal Reserve Board's H.15 market yields on US Treasury securities at {ls} and {ss} constant maturity, investment basis, percent "
+           f"a year (frb_treasury_yields, variable yield); {meta['kind']}. Each business day's gap is the {ls} yield less the {ss}, the longer "
+           "maturity less the shorter whatever order the question names them in; a basis point is a hundredth of a percentage point. The mean is "
+           "the plain mean of the daily gaps; a tie for the highest or lowest day goes to the earliest. "
+           + (f"{fmt(len(one), 0)} business day{'' if len(one) == 1 else 's'} held for one yield only {'is' if len(one) == 1 else 'are'} left out. "
+              if one else "Every business day is held for both yields. ")
+           + "Days the Board lists with no value (market holidays) are not in the table and are not filled. Left out: a Treasury yield is not a "
+           "rate a lender charges on a loan.")
+    by = {}
+    for r in rows:
+        s_, c = by.get(r["day"][:7], (0.0, 0))
+        by[r["day"][:7]] = (s_ + r["pct"] * 100, c + 1)
+    ks = sorted(by)
+    chart = {"kind": "bars_free", "x": ks, "x_label": "Month",
+             "series": [{"name": f"{ls} less {ss} Treasury yield, mean of the month's business days, basis points", "type": "line", "unit": "bp",
+                         "values": [round(by[k][0] / by[k][1], 2) for k in ks]}],
+             "y_left_label": "Basis points", "decimals": 0}
+    return {"title": "THE GAP BETWEEN TWO TREASURY YIELDS", "subtitle": sub, "why": why, "chart": chart,
+            "callouts": [callout(f"{ls} less {ss}, {per}", "mean", f"{fmt(m * 100, 0)} bp", "inverted days", fmt(inv, 0), "basis points")]}
+
+
+PY = PY + '''if "gap" in d.columns:      # session 23145: each day's gap, the longer maturity less the shorter
+    print("inverted_days=%d" % (d["pct"] < 0).sum())
+'''
