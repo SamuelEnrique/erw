@@ -4,7 +4,7 @@ For Samuel. Short bullets. Kept current; the state now is first, then each part 
 
 **Nothing landed. Nothing was sent. No model API was called: USD 0. Everything is on branches** (`wip/c910-notes`, `wip/c910-research`, `wip/c910-research-land`, `wip/c910-extraction`). No page a visitor sees changed and no table was written.
 
-## Since 21:10 UTC (13:10 PST): the second sitting, kept current (last line written 00:12 UTC, 15 December)
+## Since 21:10 UTC (13:10 PST): the second sitting, kept current (last line written 00:20 UTC, 15 December)
 
 The window was not running from 17:22 to 21:10 UTC. Still nothing landed, nothing sent, USD 0.
 
@@ -81,7 +81,13 @@ The window was not running from 17:22 to 21:10 UTC. Still nothing landed, nothin
   - **Every card with a CAISO figure at the average CO2 rate now says the caution** (`2bc1b3871`): in the paragraph, with the side of 16 December 2025 its hours lie on, and at the end of the first sentence. Four answers. No figure changed.
   - **The landing branch failed its own gate at 00:03 UTC and was mended before it was pushed.** Two of the builders' tests needed a list the landing branch does not hold (row C910-8's): there "a load that ran only in solar hours" was given the whole year. The two answers now name those words themselves (`77490784a`). Pushed at `e7de4367f`: 697 passed, 6 skipped, none failed. Row C910-18.
   - **One thing a builder left for your eye:** "a 300 MW load running only from 9 am to 5 pm" was written on 14 December as a question to refuse. It is now answered as a daily window (USD 22.6 million over 2,920 hours). I did not change the stored expectation.
-  - **Still not done:** the thirties are not asked again on the new head; EPA's marginal table is still in no archive (tried 23:43 UTC); no Stata file was run.
+  - **The fourth, fifth and sixth thirties asked again on the new head** (00:13 to 00:17 UTC, no model; scored in `docs/reviews/research-thirty-2026-12-14.md`). No question of the ninety is left with no answer.
+    - Fourth (built for): 15 of 22 answered as asked, 2 refused with their counts, 5 refused naming EPA's marginal table; the 7 to refuse refused by name.
+    - Fifth: 18 of 20 answered as asked, 2 refused by name; the 8 to refuse refused by name. First asking, the fair count: 12 of 20.
+    - Sixth: 13 of 22 answered as asked, 9 refused by name; the 8 to refuse refused by name. First asking, the fair count: 9 of 22 on the branch, 5 of 22 on main.
+    - **The counts after building are not rates to quote:** the answers were built for these questions after their first scoring. Eight of the new or changed answers give a CAISO figure under the caution of C910-F9 (four in the fourth thirty, two in the fifth, two in the sixth).
+    - A weakness the count shows: asked "how much cheaper" or "by how much did it change", the side-by-side card's first sentence gives the two means and not their difference.
+  - **Still not done:** EPA's marginal table is still in no archive (tried 23:43 UTC); no Stata file was run.
 - **A sixth thirty, with nothing built for it (23:18 UTC): tonight's second fair count.** 8 are to be refused, 22 are not.
   - **Main's engine: 5 of 22 as asked. 3 of its 8 answers were to another question.**
   - **The branch: 9 of 22 as asked. 1 of its 10 answers dropped a condition** (the hours CAISO curtailed "while the grid was dirtier than 200 kg": it gave every hour). Now refused by name. It refused 6 of the 8 by name.
