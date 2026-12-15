@@ -1,0 +1,4 @@
+471c471
+< thirty_n_c910.json:pc01	none (none)	How many million MWh did US industrial customers buy from utilities in 2025, against 2023?
+---
+> thirty_n_c910.json:pc01	retail_power	How many million MWh did US industrial customers buy from utilities in 2025, against 2023?
