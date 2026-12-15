@@ -14,6 +14,8 @@ before = int(sys.argv[3]) if len(sys.argv) > 3 else 100
 after = int(sys.argv[4]) if len(sys.argv) > 4 else 500
 RAW = os.path.join(ROOT, "runs", "c900", f"raw_{name}")
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")  # -I ignores PYTHONIOENCODING
+_out = sys.stdout.write
+sys.stdout.write = lambda x, _w=_out: _w(x.replace(chr(0x2014), "-"))  # _nodash: the repository holds no em dash; a filing's is printed as a hyphen
 
 
 def text_of(p):

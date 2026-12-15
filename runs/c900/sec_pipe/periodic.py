@@ -14,6 +14,8 @@ import sys
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", ".."))
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")  # -I ignores PYTHONIOENCODING
+_out = sys.stdout.write
+sys.stdout.write = lambda x, _w=_out: _w(x.replace(chr(0x2014), "-"))  # _nodash: the repository holds no em dash; a filing's is printed as a hyphen
 name, cik, since, cmd = sys.argv[1], sys.argv[2], sys.argv[3], sys.argv[4]
 RAW = os.path.join(os.path.dirname(os.path.abspath(__file__)), "raw_periodic", name)
 os.makedirs(RAW, exist_ok=True)
