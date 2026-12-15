@@ -254,6 +254,12 @@ requests with no request date are left out. Shares only where five or more are c
   190 GW of load requests at various stages of development"; on 12 February 2026, "signed agreements for an additional
   28 gigawatts (GW) of load since last October, bringing the incremental demand to 56 GW of new load by 2030"
   (`runs/c900/aep_read.out`). Two dated statements, not a series; nothing written to a table.
+  AEP's 10-Qs of July and October 2026 (saved for Batch Zero, read again with no request, `runs/c900/sec_pipe/aep_*_read.out`)
+  add one load named with its dates, in Ohio: "In August 2026, OHTCo, OPCo and an unaffiliated customer executed definitive
+  agreements related to the construction of three 765 kV transmission lines by OHTCo to support the development of a
+  proposed 10.4 GW data center campus in Piketon, Ohio"; each line "approximately 3.2 GWs of incremental transmission
+  capacity", with "targeted in-service date goals of December 31, 2028, 2029 and 2030"; "The initial 800 MWs of load is
+  expected to be served utilizing existing transmission capacity" (10-Q of 28 October 2026). A target, not a wait.
 - **Berkeley Lab's large-load reviews (session 21022):** three of them read on eta-publications.lbl.gov (robots read
   first; `/sites/default/files/` is allowed): `wip_lbnl_lllreview_oct_update_2025.pdf` (Last-Modified 7 November
   2025, 66 pages), `lbnl_lllreview_september_2026.pdf` (27 August 2026, 62 pages) and `lbnl_lllreview_112026_vs2.pdf`
