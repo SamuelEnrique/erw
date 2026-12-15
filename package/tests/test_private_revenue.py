@@ -144,7 +144,8 @@ def test_the_revenue_run_against_the_calculation_by_hand(tmp_path):
         "discharged_all_mwh": b["d_all"], "charged_all_mwh": b["c_all"], "round_trip_pct": 86.0,
         "peak_discharge_mw": 8.6, "peak_charge_mw": 10.0, "energy_amount_all_usd": b["amount_all"],
         "as_amount_all_usd": b["as_all"], "discharged_mwh": b["d"], "charged_mwh": b["c"],
-        "energy_amount_usd": b["amount"], "at_node_usd": b["at_node"], "energy_less_node_usd": b["amount"] - b["at_node"],
+        "energy_amount_usd": b["amount"], "at_node_usd": b["at_node"],
+        "energy_less_node_usd": b["amount"] - b["at_node"],
         "discharge_node_usd_per_mwh": d_rate, "charge_node_usd_per_mwh": c_rate,
         "node_spread_usd_per_mwh": d_rate - c_rate, "node_mean_usd_per_mwh": sum(b["nodes"]) / len(b["nodes"]),
         "at_hub_usd": b["at_hub"], "node_less_hub_usd": b["at_node"] - b["at_hub"],
@@ -234,7 +235,8 @@ def test_the_statements_kind(tmp_path):
         assert not (ws.private / "private_try_statements.csv").exists()
 
     refused("start,discharged_mwh,charged_mwh\n2026-07-01 00:00,0,1\n", "needs the column")
-    refused("start,discharged_mwh,charged_mwh,energy_usd,account\n2026-07-01 00:00,0,1,-20,12345\n", "also holds account")
+    refused("start,discharged_mwh,charged_mwh,energy_usd,account\n2026-07-01 00:00,0,1,-20,12345\n",
+            "also holds account")
     refused("start,discharged_mwh,charged_mwh,energy_usd\n2026-07-01 00:00,-1,0,-20\n", "charging goes in charged_mwh")
     refused("start,discharged_mwh,charged_mwh,energy_usd,regup_mw\n2026-07-01 00:00,0,1,-20,-5\n", "zero or more")
     refused("start,discharged_mwh,charged_mwh,energy_usd\n2026-07-01 00:00,0,1,$20\n", "not a plain number")
@@ -359,7 +361,8 @@ def test_the_replication_file_reproduces_every_figure_and_reads_only_the_files_b
     done = replicate()
     assert done.returncode == 0, done.stdout + done.stderr
     # 288 intervals x 28 (27 figures and the local start) and the days left out; 52 figures for the month and 52 for all
-    assert "8065 interval figures made again" in done.stdout and "8169 of 8169 figures inside the tolerance" in done.stdout
+    assert "8065 interval figures made again" in done.stdout
+    assert "8169 of 8169 figures inside the tolerance" in done.stdout
 
     def changed(name, change, said):
         path = alone / name

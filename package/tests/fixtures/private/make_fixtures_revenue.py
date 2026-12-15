@@ -16,8 +16,8 @@ fixture_statements.csv      start, discharged_mwh, charged_mwh, energy_usd, as_u
                             Regulation Up from 10:00 to 13:45, and as_usd is 5 MW at the rule's clearing price for a
                             quarter of an hour, plus 0.1; as_usd is empty in every other interval.
 fixture_public_ercot_rtm_node_prices.csv
-                            spp_rtm by 15-minute interval of the three local days: ercot:FIX_RN 20 + 2 x the local hour +
-                            the quarter (0 to 3), ercot:HB_HUBAVG 25 + 2 x the local hour. FIX_RN's 19:30 of day 3 is
+                            spp_rtm by 15-minute interval of the three local days: ercot:FIX_RN 20 + 2 x the
+                            local hour + the quarter (0 to 3), ercot:HB_HUBAVG 25 + 2 x the local hour. FIX_RN's 19:30 of day 3 is
                             left out. Rows of ercot:OTHER_RN and ercot:HB_NORTH, all 9999, are there to be passed over.
 fixture_public_ercot_as_prices.csv
                             mcpc_dam by hour of the three local days: ercot:REGUP 10 + the local hour, with 12:00 of day
