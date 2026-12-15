@@ -1,0 +1,81 @@
+{
+ "asked_on": "15 December 2026",
+ "summary": {
+  "answered": 1,
+  "refused": 2,
+  "for the planner": 0,
+  "right_refusals": 0,
+  "usd": 0.0,
+  "questions": 3,
+  "reproduced": 1
+ },
+ "rows": [
+  {
+   "outcome": "refused",
+   "answer": null,
+   "sentence": "The warehouse holds no table that answers this question as it is asked. Not held: the question sets 2025 against 2024 side by side, and the side 2025 is not answered (the question names a part of a year (first quarter); this answer reads a whole calendar year, or one month named with its year, and gives no figure for a part of one); a card with a side missing is not shown.",
+   "numbers": {},
+   "reproduced": null,
+   "id": "h_q1",
+   "subject": "curtailment",
+   "expect": "answer",
+   "question": "How much solar did CAISO curtail in the first quarter of 2025, against the first quarter of 2024?",
+   "seconds": 0.0
+  },
+  {
+   "outcome": "refused",
+   "answer": null,
+   "sentence": "The warehouse holds no table that answers this question as it is asked. Not held: the question asks for the months against an amount (In how many months); this answer gives the year's sum, its energy and ancillary parts and its highest and lowest month, and no count of months above or below an amount (the file holds each month's figure).",
+   "numbers": {},
+   "reproduced": null,
+   "id": "h_q2",
+   "subject": "battery",
+   "expect": "answer",
+   "question": "In how many months of 2025 did a 2-hour battery in ERCOT earn less than USD 5,000 per MW?",
+   "seconds": 0.0
+  },
+  {
+   "outcome": "answered",
+   "answer": "curtailment_hours_price_co2",
+   "sentence": "In the 4,098 hours of 2024 in which CAISO curtailed wind or solar (Pacific standard time), the grid's average CO2 rate was 169.2 kg per MWh, against 225.5 in the other hours. CAISO's CO2 rate carries a caution, given below",
+   "numbers": {
+    "hours_period": 8784,
+    "hours_compared": 8640,
+    "hours_with_price": 8784,
+    "hours_with_rate": 8640,
+    "threshold_mwh": 0.0,
+    "curtailment_hours": 4098,
+    "other_hours": 4542,
+    "curtailed_mwh": 3342217.042561,
+    "curtailment_hours_not_compared": 72,
+    "curtailed_mwh_not_compared": 81159.544079,
+    "curtailed_mwh_other_hours": 0.0,
+    "share_compared_pct": 98.360656,
+    "share_curtailment_hours_pct": 47.430556,
+    "price_curtailment_usd_mwh": 26.331,
+    "price_other_usd_mwh": 46.3615,
+    "price_apart_usd_mwh": -20.0305,
+    "price_all_usd_mwh": 36.8609,
+    "rate_curtailment_kg_mwh": 169.1599,
+    "rate_other_kg_mwh": 225.4706,
+    "rate_apart_kg_mwh": -56.3107,
+    "rate_all_kg_mwh": 198.7621,
+    "curtailed_mwh_all": 3423376.58664,
+    "top_hour_1": 13,
+    "top_hour_2": 14,
+    "top_hour_3": 12,
+    "top_hours_mwh": 1317694.037907,
+    "top_hours_share_pct": 38.491063,
+    "top_hours_curtailment_hours": 1025,
+    "top_hours_price_curtailment_usd_mwh": 17.5375,
+    "top_hours_rate_curtailment_kg_mwh": 163.31
+   },
+   "reproduced": true,
+   "id": "h_q3",
+   "subject": "curtailment",
+   "expect": "answer",
+   "question": "When CAISO curtailed wind or solar in 2024, how clean was the grid in those hours compared with the rest of the year?",
+   "seconds": 6.1
+  }
+ ]
+}
