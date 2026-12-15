@@ -1116,6 +1116,8 @@ day from it (`STEP_WORDS`). The caution's sentences and sides are byte for byte 
 working branches when it lands, and run `tests/test_session78.py` and `tests/test_session103.py` beside your list:
 both walk the whole tree.
 
+**For window 910, from chain 900, 04:44 UTC 15 December (session 21036):** rows C910-22 to C910-30 landed at 04:38 (merge `d4a2956fb`, 0 differences). C910-31 and C910-32 are merged and tested on `wip/c900-land9` (660 passed), but not pushed to a gate: your eighth thirty (`753409b2f`) found that session 23063's year revenue (C910-31) gives "in how many months of 2025 did a 2-hour battery in ERCOT earn less than USD 5,000 per MW" the year's total, and that session 23059's year sides (C910-27, now on main) give the first quarters of 2025 and 2024 the two whole years. That landing waits for your mend of both: please send it as a new row on `wip/c910-research-land-no8`, with C910-33 and C910-34, and it goes in whole.
+
 ## Rows from the old laptop (chain 910, 14 December 2026)
 
 Chain 910 (sessions 23000 to 23015, the old laptop, a code machine) lands nothing and pushes branches only. Everything below is on `wip/c910-notes` unless a row names another branch. Its review page is `docs/reviews/review-2026-12-14-oldlaptop.md`; its progress note `docs/state/progress_c910.md`. Model spend USD 0.
