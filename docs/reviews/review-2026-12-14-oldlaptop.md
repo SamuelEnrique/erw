@@ -4,11 +4,15 @@ For Samuel. Short bullets. Kept current; the state now is first, then each part 
 
 **Nothing landed. Nothing was sent. No model API was called: USD 0. Everything is on branches** (`wip/c910-notes`, `wip/c910-research`, `wip/c910-research-land`, `wip/c910-extraction`). No page a visitor sees changed and no table was written.
 
-## Since 21:10 UTC (13:10 PST): the second sitting, kept current (last line written 06:13 UTC, 15 December)
+## Since 21:10 UTC (13:10 PST): the second sitting, kept current (last line written 06:28 UTC, 15 December)
 
 The window was not running from 17:22 to 21:10 UTC. Still nothing landed, nothing sent, USD 0.
 
-- **Landings go on: main holds rows C910-1 to C910-37** (chain 900's merge of 06:04 UTC). Rows C910-38 to C910-40 wait, each gated on `wip/c910-research-land-no8`.
+- **Landings go on: main holds rows C910-1 to C910-37** (chain 900's merge of 06:04 UTC). Rows C910-38 to C910-41 wait, each gated on `wip/c910-research-land-no8`.
+- **The ninth thirty's two wrong answers mended** (06:23 UTC, `5ca25fbc7`; landing branch `a372e5492`, 836 passed; row C910-41).
+  - "CAISO's largest single day of wind curtailment in 2024?" Now: 19 May 2024, 9,007 MWh (was: the year and its largest month).
+  - "The highest and the lowest day-ahead hours at ERCOT North, on an average day of 2025?" Now: USD 64.98 per MWh, one hour at each end (was: four against four, USD 47.54).
+  - Both equal a count with the csv module alone. Of 560 stored questions only these two moved.
 - **A ninth thirty, nothing built for it (06:09 UTC): the landing branch 14 of 24 as asked, main 12.** 2 answered another question on both.
   - Wrong on both: CAISO's largest single day of wind curtailment (given the largest month); the highest against the lowest hour at ERCOT North (given 4 against 4).
   - 5 of the 6 to refuse refused by name; the offtaker's credit rating met no answer. Details: `docs/reviews/research-thirty-2026-12-14.md`.
