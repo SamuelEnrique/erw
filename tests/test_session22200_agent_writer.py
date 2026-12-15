@@ -434,6 +434,10 @@ class CallBDeals(unittest.TestCase):
         self.assertIn("kind \\\"sale of tax credits\\\", never a round", self.SRC)
         self.assertIn("a grant program's award to a listed company is a fact of the last twelve months or of ", self.SRC)
 
+    def test_a_later_month_on_a_cited_page_sets_the_direction(self):
+        """C35, reader b of wood pellets try 2 of chain 930: May 2026 up on the year, September 2026 on EIA's page down."""
+        self.assertIn("the title's direction is the one the later value shows", self.SRC)
+
     def test_no_longer_change_across_a_counting_rule(self):
         """C31, reader b of RNG try 2 of chain 930: August 2021 against August 2026 across EPA's 2025 counting rule."""
         self.assertIn("its longer change is taken from that ", self.SRC)

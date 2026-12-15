@@ -168,5 +168,5 @@ Pages that refused: FHWA's own pages (highways.dot.gov) answered 403 or timed ou
 
 - Berkeley Lab's yearly count of withdrawn requests as it publishes it: the ERW's sum by withdrawal date drops requests with no date (429,419 MW in 2025 against Berkeley Lab's "more than 750 GW"), so the queue niche has no fair series of the year's withdrawals (queue try 3, both readers).
 - EPA's D3 RIN price (RIN Trades and Price Information): not held; and D3 RINs by fuel (renewable CNG/LNG apart from cellulosic ethanol): the monthly table holds D codes only (RNG try 2, both readers).
-- EIA's densified biomass report runs to September 2026; the ERW table stops at May 2026 (pellets try 2's writer).
+- EIA's densified biomass report runs to September 2026; the ERW table stops at May 2026, retrieved 21 October (pellets try 2's writer; reader b: the newer month reverses trend 1's direction). The table takes no tonnage ("EIA's tonnages are not taken"): export tons by month, the niche's own measure, is not held, so its second chart counts every pellet plant, heating mills included (pellets try 2, reader b).
 - A company's status and parent (a status table): every Way 1 report wrote most companies "Not stated" (curtailment and time to connect try 1, four readers).

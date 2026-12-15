@@ -2162,6 +2162,10 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         "A series' value is never joined to an event by words of time (\"after\", \"following\", \"since\", \"as\") unless a "
         "cited passage says the event moved that measure; when the series stood near the same level before the event, the "
         "Fact says so with that earlier value. "
+        # chain 930 (C35, reader b of wood pellets try 2 of chain 930: "edged up over the year" from the table's May 2026,
+        # while the cited EIA page gave September 2026's export price, 4.4% below September 2025's)
+        "When a cited passage gives the same measure for a month later than the series' last value, the Fact gives that "
+        "month's value with its date beside the series' own, and the title's direction is the one the later value shows. "
         # chain 930 (C31, reader b of RNG try 2 of chain 930: August 2026's D3 RINs set against August 2021's across EPA's
         # rule of 2025 that counts renewable natural gas's RINs at pipeline injection)
         "When the notes say a series' counting rule or definition changed in a year, its longer change is taken from that "
