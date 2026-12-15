@@ -1,0 +1,14 @@
+[
+ {"id": "c01", "question": "In how many hours of 2025 was CAISO's grid cleaner than 100 kg of CO2 per MWh?"},
+ {"id": "c02", "question": "In how many hours of 2025 was ERCOT's CO2 rate below 300 kg per MWh?"},
+ {"id": "c03", "question": "How many hours of 2025 was ERCOT's grid cleaner than 250 kg of CO2 per MWh, against CAISO's?"},
+ {"id": "c04", "question": "What share of the hours of 2025 was CAISO's grid at or below 150 kg of CO2 per MWh?"},
+ {"id": "c05", "question": "In how many hours of July 2025 was ERCOT's grid dirtier than 400 kg of CO2 per MWh?"},
+ {"id": "c06", "question": "How many hours of 2025 was SPP's grid above 500 kg of CO2 per MWh?"},
+ {"id": "c07", "question": "In how many hours of 2025 was CAISO's grid cleaner than 0.1 tons of CO2 per MWh?"},
+ {"id": "c08", "question": "In how many hours of 2025 was CAISO's grid cleaner than 100 g of CO2 per kWh?"},
+ {"id": "c09", "question": "In how many hours of 2025 was CAISO's grid clean?"},
+ {"id": "c10", "question": "In how many hours of 2025 was ERCOT's marginal CO2 rate below 500 kg per MWh?"},
+ {"id": "c11", "question": "Which hours of the day was CAISO's grid below 100 kg of CO2 per MWh in 2025?"},
+ {"id": "c12", "question": "What was the average carbon intensity of CAISO's grid in 2025?"}
+]
