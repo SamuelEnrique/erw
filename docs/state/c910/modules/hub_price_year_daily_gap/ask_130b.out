@@ -1,0 +1,5 @@
+====================================================================================================
+k13 | Over the last twelve months, what was the average daily gap between the four dearest and the four cheapest day-ahead hours at CAISO's SP15 hub?
+log: research: hub_price_year picked (its words: sp15, price, day ahead) || research: hub_price_year not answered (the question asks for the last twelve months; this answer reads a calendar year named, or the summer of one)
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question asks for the last twelve months; this answer reads a calendar year named, or the summer of one.
+seconds: 0.1
