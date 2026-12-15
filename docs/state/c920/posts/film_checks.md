@@ -136,3 +136,142 @@ Two findings passed round Y4 (the month bills peak, the gas price homes paid). T
    | tx80_bars | ERCOT's demand in its busiest hour of each year, 2019 to 2026, GW | yes | **True:** "demand" was not said (film 38). **Mended:** "ERCOT's demand in the busiest hour of the year" (film 43). Left: the earlier record (2024, 85.5 GW) rises after 5 s |
 
 4. **Every figure in words is a row's own value.** `build_specs_g.py` reads only the answer CSVs and checks each figure it says against `answersG.json`: 67 checks, all equal. They include every state's rise, each October's heating oil and propane price from 2012, each year's busiest Texas hour, and the days and means of the battery hour.
+
+## Part H: hours without power, the US share of the world's oil, energy jobs (session 25001, 15 December 2026, 19:19 to 19:45 UTC)
+
+**What was filmed.** Three findings passed round Y6 by R4: hours without power (3 of 3, 8 of 9 stops), the US share of the world's oil (3 of 3) and energy jobs (2 of 3). EIA's 2027 price also passed but is stale, so it is for Samuel's ruling and has no film.
+
+**The files.**
+- Each finding has two chart types, square and Reels, each with a thumbnail from its last frame. They are in `docs/research/motion/posts/c920/films/`: `outage_map`, `outage_run`, `oil_run`, `oil_bars`, `jobs_bars`, `jobs_map`. `outage_wo_map` is a still only.
+- The specs are built by `build_specs_h.py`, with 137 figure checks, all equal (`specs_check_h.txt`).
+- Every render ran through `runs/c920/render_locked.sh`: the build lock, then the render's own Temp folders deleted.
+- One change to `motion/src/PostFilm.tsx`: a tile map's blue "fell" square is not drawn when its words are empty. Hours without power cannot fall below zero.
+- Nothing was posted anywhere.
+
+1. **Motion from the first frame, spread over the 10 seconds, no idle stretch.** `scripts/check_post_film.py --strict --grid` passes all twelve films (`check_post_film_h_x.txt`, `check_post_film_h_ig.txt`, Reels with `--safe-bottom 0.13`). Mended to get there:
+   - **The oil bars.** Six bars, crude and all liquids for three producers, crowded their labels and left 27 to 33% empty. They became crude oil alone for the three, with the figure inside the plot. All liquids are in the run.
+   - **The jobs bars.** 32 to 39% empty above coal and wind. The figure moved inside the plot (square 20%). In Reels it took a larger scale and a note above coal and wind: "solar alone: 2.9 times as many jobs as coal", a checked figure (22%).
+   - **The outage run in Reels.** 26% empty. It took a larger scale and end words naming the worst year held, "2024, 11.0 hours", a checked figure (22%).
+2. **The header and title stand from frame one.** Twelve frames of each film, 0 to 9.95 s, are in `frames/sheet_<film>_<shape>.png`. "ERW Research" and the title are on screen from 0.00 s in all twelve.
+3. **An agent shown only the first 5 seconds can say what the chart measures.** Ten fresh agents (films 45 to 54), each shown six frames of one square film and nothing else: six on the first render, then four on mended films. All ten said correctly what the chart measures.
+
+   | Film | "measures" (shortened) | Pass | Fault named, and what was done |
+   |---|---|---|---|
+   | outage_map | hours without power for the average customer in each state, 2025, storms included | yes | **True:** the title said 17 and the tile 16.9 (film 45). **Mended:** the title says 16.9 (film 51). Left: tiles still blank at 5 s, since they light up from the most hours down |
+   | outage_run | average hours without power a year from 2015, storms included and left out | yes | The figure leads the head by part of a year (film 46): the film grammar, as in Parts E to G. Left: 2024's 11.0 comes after 5 s |
+   | oil_run | yearly oil and other liquids, the US, Saudi Arabia and Russia, from 2005, million barrels a day | yes | **True:** Saudi Arabia's and Russia's names stood before their lines were drawn (films 47, 52). **Mended:** each is named by a note as the line passes 2009 and 2014 (film 54). Left: "Russia" sits low in the grey fill; the doubling is reached after 5 s |
+   | oil_bars | crude oil alone, January to June 2026, Saudi Arabia, Russia, the US, million barrels a day | yes | Russia's bar is not up by 5 s (film 48). Left: the US and Saudi Arabia, the point, are up by 4 s |
+   | jobs_bars | US jobs in 2025, thousands, coal, wind, solar, gas and oil | yes | **True:** the gas caption ran into its bar's label (film 49). **Mended:** short row names (film 53). Left: the figure leads its bar (film grammar) |
+   | jobs_map | solar jobs for each coal job, each state and DC, 2025 | yes | The blue coal-led states come last, after 5 s (film 50). Left: the tiles light up from the largest ratio down, and the legend names blue from frame one |
+
+4. **Every figure in words is a row's own value.** `build_specs_h.py` reads only the answer CSVs and checks each figure it says against `answersH.json`: 137 checks, all equal. They include every state's hours with and without major storms, each year's US hours from 2015, each producer's yearly oil from 2005, the five sources' jobs and four states' solar per coal job.
+
+## Part I: home energy as a share of income, Christmas the quietest day, gasoline at Christmas (session 25001, 15 December 2026, 20:07 to 20:31 UTC)
+
+**What was filmed.** Three findings passed round Y7 by R4: home energy as a share of income (3 of 3, 6 of 9 stops, 2 pass-ons), Christmas the quietest day of last winter (3 of 3) and gasoline at Christmas against the summer (3 of 3). Wind's share by state also passed, and is a still only: three candidates take the films.
+
+**The files.**
+- Each finding has two chart types, square and Reels, each with a thumbnail from its last frame. They are in `docs/research/motion/posts/c920/films/`: `burden_bars`, `burden_map`, `xmas_run`, `xmas_bars`, `gas_xmas_run`, `gas_xmas_bars`. Stills only: `burden_cost_map`, `wind_map`, `wind_bars`.
+- The specs are built by `build_specs_i.py`, with 161 figure checks, all equal (`specs_check_i.txt`).
+- Every render ran through `runs/c920/render_locked.sh`: the build lock, then the render's own Temp folders deleted.
+- No change to `motion/src/PostFilm.tsx`.
+- Nothing was posted anywhere.
+
+1. **Motion from the first frame, spread over the 10 seconds, no idle stretch.** `scripts/check_post_film.py --strict --grid` passes all twelve films (`check_post_film_i_x.txt`, `check_post_film_i_ig.txt`, Reels with `--safe-bottom 0.13`). On the first render seven passed. Mended to get the rest there:
+   - **The gasoline run, both shapes.** 30% and 29% empty above the lines. The plot's top came down to the dearest summer plus 20 cents, "cheaper at Christmas in 25 of the 35 years" stands as end words at the top right, and Reels took a larger scale (24% and 22%).
+   - **The three bar films in Reels.** Burden 36%, Christmas 28%, gasoline 27% empty, all in the tall plot above short bars. The ticker moved inside the plot, the scale went up, the burden film's row names were shortened ("30-60%", and "of area median" in the figure's line, which had run into the tall bar), and its dollar note now stands to the left of the tall bar (25%, 24%, 22%).
+2. **The header and title stand from frame one.** Twelve frames of each film, 0 to 9.95 s, are in `frames/sheet_<film>_<shape>.png`. "ERW Research" and the title are on screen from 0.00 s in all twelve.
+3. **An agent shown only the first 5 seconds can say what the chart measures.** Seven fresh agents (films 55 to 61), each shown six frames of one square film and nothing else: six on the first render, then one on the mended gasoline run. All seven said correctly what the chart measures.
+
+   | Film | "measures" (shortened) | Pass | Fault named, and what was done |
+   |---|---|---|---|
+   | burden_bars | share of household income spent on home energy, 2022, six income groups, percent | yes | Two middle bars not up by 5 s (film 55). Left: the poorest and the top group, the point, are up by 4 s; the groups are named in words under the figure |
+   | burden_map | share of income the poorest spend on home energy, each state, 2022 | yes | The figure counts down the states, and the reader took a moment to see it (film 56); Washington, named in the title, lights last. Left: the film grammar, as in Parts E to H |
+   | xmas_run | electricity used each day in the lower 48, million MWh, last winter, against the median day | yes | The figure follows the head and never shows Christmas's own 10.0 by 5 s (film 57). Left: the "quietest" note names the day as the head passes it; the bars film shows 10.0 first |
+   | xmas_bars | electricity used on three days of last winter, million MWh | yes | The figure switches with each bar (film 58): the film grammar. Left |
+   | gas_xmas_run | gasoline at Christmas each year from 1991, against the summer before, dollars a gallon | yes | **True:** the grey line had no name within 5 s; "in summer" stood at 2022 (film 59). **Mended:** "in summer" moved to 2006, reached near 3 s (film 61, which named both lines) |
+   | gas_xmas_bars | gasoline in summer and at Christmas, 2024 and 2025, dollars a gallon | yes | The figure switches with each bar; "Christmas" defined only in the grey date line (film 60). Left: the source line defines it too |
+
+4. **Every figure in words is a row's own value.** `build_specs_i.py` reads only the answer CSVs and checks each figure it says against `answersI.json`: 161 checks, all equal. They include every income group's share and dollars, each state's poorest share and dollars, the 90 winter days, every year's Christmas and summer price from 1991, the 29 cents of 2025, and each state's wind share with the count of states at a quarter or more.
+
+## Part J: the emergency oil reserve (session 25001, 15 December 2026, 20:46 to 20:58 UTC)
+
+**What was filmed.** One finding passed round Y8: the emergency oil reserve at its lowest since EIA's weekly count began. It passed R0 and R4 in 3 of 3 draws, with nine stops of nine and eight pass-ons. No other candidate passed R4, so Part J has one finding filmed, not three: nothing was padded.
+
+**The files.**
+- Two chart types, square and Reels, each with a thumbnail from its last frame, in `docs/research/motion/posts/c920/films/`: `spr_run` and `spr_bars`. The stills, square and 4:5, are in `stills/`.
+- The specs are built by `build_specs_j.py`, with 18 figure checks, all equal (`specs_check_j.txt`).
+- Every render ran through `runs/c920/render_locked.sh`.
+- No change to `motion/src/PostFilm.tsx`.
+- Nothing was posted anywhere.
+
+1. **Motion from the first frame, spread over the 10 seconds, no idle stretch.** `scripts/check_post_film.py --strict --grid` passes all four films (`check_post_film_j_x.txt`, `check_post_film_j_ig.txt`, Reels with `--safe-bottom 0.13`). On the first render three passed. Mended:
+   - **The square bars film.** 26% empty, in the space above the two short bars on the right.
+     - Mend: "148 million barrels drawn out since March" now stands there, the readers' "why?" answered with the when (22%).
+     - It stood first over the last bar and never finished fading in: a bar's note fades in as the film passes i + 0.6 to i + 1.6, beyond the last bar.
+     - It now stands on the March bar, reaching right.
+   - **The square still of the run, first draft.**
+     - The title ran to four lines into the figure. It was shortened to "America's emergency oil reserve is at its lowest since 1982".
+     - The dashed line's label sat on the 1982 start of the line, and a note at the last week never showed: a run note fades in after the head passes it.
+     - The dashed line is now named in a note above it, "dashed: today's level, lower than every week since August 1982", reached at 1995.
+   - **The Reels bars film, found on its contact sheet, not by the check.**
+     - With the figure inside the plot (as Part I's Reels bars), the tall 2010 and 2020 bars ran through the figure's words and the value labels, from 1 s to the end.
+     - The check had passed it (20% empty): it measures space, not overlap.
+     - The figure now stands above the plot, as in the square film (25% empty, a pass at the limit).
+     - Part I's three Reels bar films also put the figure inside the plot:
+       - `gas_xmas_bars_ig`'s sheet was read again and is clean: its top of $5.00 keeps the bars under the figure.
+       - In `burden_bars_ig` and `xmas_bars_ig` the tallest bar stands on the right, away from the figure at the left. Their sheets were not reread here.
+2. **The header and title stand from frame one.** Twelve frames of each film, 0 to 9.95 s, are in `frames/sheet_spr_*`. "ERW Research" and the title are on screen from 0.00 s in all four.
+3. **An agent shown only the first 5 seconds can say what the chart measures.** Two fresh agents (films 62 and 63), each shown six frames of one square film and nothing else. Both said correctly what the chart measures (`first5_j.md`, word for word).
+
+   | Film | "measures" (shortened) | Pass | Fault named, and what was done |
+   |---|---|---|---|
+   | spr_run | million barrels of crude in the emergency reserve, week by week from 1982 | yes | By 5 s the line has reached 2014, so the fall comes after (film 62). Left: the title, the figure's 267 and the dashed line say it from frame one, and the fall fills the second half |
+   | spr_bars | million barrels in the reserve at four dates | yes | The big figure shows a bar's value as that bar starts to grow, so 267 stands over an empty bar for a moment (film 63). Left: the film grammar, already under Samuel's rulings |
+
+4. **Every figure in words is a row's own value.** `build_specs_j.py` reads only `answers/q141.csv` and checks each figure it says against `answersJ.json`: 18 checks, all equal. They include:
+   - the 2,306 weeks, from the first week to the last;
+   - the lowest week being the last, and no other week at or under it;
+   - the first week's 270.5 million;
+   - the fullest week, and the end of 2020;
+   - the most of 2026 in March (415 million);
+   - the 148 million barrels and 36% since then.
+
+## Part K: wind and solar farms against nuclear plants (session 25001, 15 December 2026, 21:16 to 22:00 UTC)
+
+**What was filmed.** No Part K finding passed round Y9 for the public except T3, which goes forward as J1's second line with no films of its own. K1 (q176, wind and solar farms out-made nuclear plants) is offered for the trade: every professional stopped in every draw. It is filmed so that Samuel has it ready, as Part I's and Part J's trade items were not. That is a choice: one trade item filmed when no public finding needed films. Nothing was padded.
+
+**The files.**
+- Two chart types, square and Reels, each with a thumbnail from its last frame, in `docs/research/motion/posts/c920/films/`: `windsun_run` and `windsun_bars`. The stills, square and 4:5, are in `stills/`.
+- The specs are built by `build_specs_k.py`, with 65 figure checks, all equal (`specs_check_k.txt`).
+- Every render ran through `runs/c920/render_locked.sh`.
+- No change to `motion/src/PostFilm.tsx`.
+- Nothing was posted anywhere.
+
+1. **Motion from the first frame, spread over the 10 seconds, no idle stretch.** `scripts/check_post_film.py --strict --grid` passes all four films (`check_post_film_k_x.txt`, `check_post_film_k_ig.txt`, Reels with `--safe-bottom 0.13`): the run 15% and 16% empty, the bars 24% and 19%. Mended on the way:
+   - **The stills, first draft.**
+     - Both titles wrapped to four lines over the figure: the run's title was shortened.
+     - The bars' labels crowded: a 2021 bar was dropped and the labels shortened.
+     - The "wind and solar farms" note touched its line: raised (dy -75).
+   - **The square bars film.** 28% empty above the short 2016 bar. "In 2016, about a third of nuclear's" now stands there (checked: 32%), and the top was brought to 700 (24%).
+   - **The Reels bars film: seventeen renders.**
+     - With three bars and the figure above the plot, it stayed 26 to 28% empty.
+     - Mends that passed the check made overlaps, found on the contact sheets, not by the check:
+       - a larger scale ran the title to five or six lines into the figure;
+       - the figure inside the plot, over the tall nuclear bar, ran its words through the bar.
+     - Bars for every year (2001 to 2026), or every five years, with nuclear dashed, were emptier (26 to 33%): a rising series leaves its upper left bare.
+     - What passes and reads clean (19%): the figure inside the plot, narrow ("billion kWh / made Jan. / to Sept. by" and the short names "wind, sun" and "nuclear"), over the short 2016 bar moved to the first slot. On the fifteenth render "September by" and "wind, solar" touched the nuclear bar; on the sixteenth, the full stop of "made in Jan.".
+   - **The run, after film 64's reader.** The "600 billion kWh" tick label sat on the nuclear line, which stands near 600 in every year. The unit moved to the 400 tick and the 600 tick was dropped; stills and films were rendered again and the sheet read clean.
+2. **The header and title stand from frame one.** Twelve frames of each film, 0 to 9.95 s, are in `frames/sheet_windsun_*`. "ERW Research" and the title are on screen from 0.00 s in all four.
+3. **An agent shown only the first 5 seconds can say what the chart measures.** Two fresh agents (films 64 and 65), each shown six frames of one square film and nothing else. Both said correctly what the chart measures (`first5_k.md`, word for word).
+
+   | Film | "measures" (shortened) | Pass | Fault named, and what was done |
+   |---|---|---|---|
+   | windsun_run | US electricity from wind and solar farms and from nuclear plants, January to September of each year from 2001, billion kWh | yes | By 5 s the line has reached 2019, so the crossing comes after; the "600 billion kWh" tick sat on the nuclear line (film 64). The tick was mended; the crossing is left: the title says it from frame one, and the crossing fills the second half, as in Part J's film 62 |
+   | windsun_bars | nuclear 2026 against wind and solar farms 2016 and 2026, January to September, billion kWh | yes | The big figure shows a bar's value as that bar starts to grow, so 655 stands over a short red bar at 4.95 s (film 65). Left: the film grammar, already under Samuel's rulings (Part J's film 63) |
+
+4. **Every figure in words is a row's own value.** `build_specs_k.py` reads only `answers/q176.csv` and checks each figure it says against `answersK.json`: 65 checks, all equal. They include:
+   - each year's wind and solar and nuclear figure, 2001 to 2026;
+   - 2026 the only year above nuclear, from the first year held;
+   - the 10% (655 against 596);
+   - 2016's third (32%), and 2021 still below nuclear.

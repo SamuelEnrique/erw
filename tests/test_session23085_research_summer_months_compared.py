@@ -78,10 +78,15 @@ class TheCard(unittest.TestCase):
         self.assertEqual(card["id"], "ercot_hub_price")
         self.assertIn("averaged USD 50.00 per MWh over the summer of 2018 (June, July and August)", card["subtitle"])
 
-    def test_other_months_are_still_refused_by_name(self):
+    def test_other_months_are_read_since_session_23125(self):
+        # session 23125 (the thirteenth thirty's oe03): a span of months other than the summer is read as the year is, cut to its months;
+        # until then it was refused as naming more than one month. A span the table does not hold whole is still refused by name
         card = self.ask("What was ERCOT North's average day-ahead price over June to September 2018?")
+        self.assertEqual(card["id"], "ercot_hub_price", card.get("refusal"))
+        self.assertIn("over June to September 2018", card["subtitle"])
+        card = self.ask("What was ERCOT North's average day-ahead price over June to September 2017?")
         self.assertEqual(card["id"], "research_refusal")
-        self.assertIn("more than one month", card["refusal"])
+        self.assertIn("under 99 percent", card["refusal"])
 
 
 if __name__ == "__main__":

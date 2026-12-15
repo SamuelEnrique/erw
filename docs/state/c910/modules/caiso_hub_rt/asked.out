@@ -1,0 +1,55 @@
+====================================================================================================
+nd01 | Over March to May 2025, how often was NP15's real-time price below zero in CAISO?
+log: research: caiso_hub_rt picked (its words: sp15, real-time, price) || research: the Python file printed 10 numbers, all matched; Stata not run here (no Stata on this machine)
+id: caiso_hub_rt | answers: How often was the real-time price at CAISO's NP15 hub below zero over March to May 2025, and what was its mean? (the months named, March to May 2025)
+sentence: Over March to May 2025, the real-time price at CAISO's NP15 hub was below zero in 1,221 of its 8,832 15-minute intervals (13.8%): 412 clock hours held at least one such interval, and in 292 the hour's mean was below zero; the day-ahead price was below zero in 271 of 2,208 hours. It averaged USD 26.42 per MWh in real time
+why: CAISO's real-time prices at NP15 (iso_hub_prices_history, lmp_rtm_15m_mean: each the mean of the three 5-minute real-time dispatch prices of a quarter hour, OASIS PRC_INTVL_LMP) and its day-ahead hourly prices (lmp_dam), over the months named, March to May 2025, on California's local standard time (UTC-8). A period is read only when it is over in the table and 99 percent of its quarter hours are held (8,832 of 8,832 here); a quarter hour not held is not filled. Its highest interval was USD 1,229.15 on 25 April 2025, 09:15 and its lowest USD -63.63 on 5 April 2025, 13:15 (a tie: the earliest). The mean is of the intervals, not weighted by load.
+numbers: {"rtm_intervals": 8832, "rtm_negative_intervals": 1221, "rtm_hours_any_negative": 412, "rtm_hours_mean_negative": 292, "rtm_mean_usd": 26.419687579257246, "rtm_max_usd": 1229.1481, "rtm_max_interval_utc": "2025-04-25T17:15:00Z", "rtm_min_usd": -63.6259, "rtm_min_interval_utc": "2025-04-05T21:15:00Z", "dam_hours": 2208, "dam_hours_negative": 271, "dam_mean_usd": 26.607491231884058}
+python all matched: True | 10 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "iso_hub_prices_history", "publisher": "CAISO", "license": "public for the rows read (CAISO); the table also holds ISO-NE, MISO, NYISO under a license the ERW does not have, not read here", "read": "2026-10-02"}
+seconds: 3.1
+====================================================================================================
+r2 | What was the average real-time price at CAISO's SP15 hub in 2024?
+log: research: caiso_hub_rt picked (its words: sp15, real-time, price) || research: the Python file printed 10 numbers, all matched; Stata not run here (no Stata on this machine)
+id: caiso_hub_rt | answers: How often was the real-time price at CAISO's SP15 hub below zero over 2024, and what was its mean? (the year named, 2024)
+sentence: Over 2024, the real-time price at CAISO's SP15 hub averaged USD 29.34 per MWh, against USD 32.68 day-ahead; it was below zero in 5,017 of its 35,136 15-minute intervals
+why: CAISO's real-time prices at SP15 (iso_hub_prices_history, lmp_rtm_15m_mean: each the mean of the three 5-minute real-time dispatch prices of a quarter hour, OASIS PRC_INTVL_LMP) and its day-ahead hourly prices (lmp_dam), over the year named, 2024, on California's local standard time (UTC-8). A period is read only when it is over in the table and 99 percent of its quarter hours are held (35,136 of 35,136 here); a quarter hour not held is not filled. Its highest interval was USD 967.76 on 23 March 2024, 08:15 and its lowest USD -103.13 on 7 April 2024, 13:30 (a tie: the earliest). The mean is of the intervals, not weighted by load.
+numbers: {"rtm_intervals": 35136, "rtm_negative_intervals": 5017, "rtm_hours_any_negative": 1480, "rtm_hours_mean_negative": 1238, "rtm_mean_usd": 29.339058279257742, "rtm_max_usd": 967.7612, "rtm_max_interval_utc": "2024-03-23T16:15:00Z", "rtm_min_usd": -103.1274, "rtm_min_interval_utc": "2024-04-07T21:30:00Z", "dam_hours": 8784, "dam_hours_negative": 1169, "dam_mean_usd": 32.67624609517304}
+python all matched: True | 10 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "iso_hub_prices_history", "publisher": "CAISO", "license": "public for the rows read (CAISO); the table also holds ISO-NE, MISO, NYISO under a license the ERW does not have, not read here", "read": "2026-10-19"}
+seconds: 3.3
+====================================================================================================
+r3 | How many hours of April 2025 had a negative real-time price at NP15?
+log: research: caiso_hub_rt picked (its words: sp15, real-time, price) || research: the Python file printed 10 numbers, all matched; Stata not run here (no Stata on this machine)
+id: caiso_hub_rt | answers: How often was the real-time price at CAISO's NP15 hub below zero over April 2025, and what was its mean? (the month named, April 2025)
+sentence: Over April 2025, the real-time price at CAISO's NP15 hub was below zero in 527 of its 2,880 15-minute intervals (18.3%): 171 clock hours held at least one such interval, and in 122 the hour's mean was below zero; the day-ahead price was below zero in 119 of 720 hours. It averaged USD 23.46 per MWh in real time
+why: CAISO's real-time prices at NP15 (iso_hub_prices_history, lmp_rtm_15m_mean: each the mean of the three 5-minute real-time dispatch prices of a quarter hour, OASIS PRC_INTVL_LMP) and its day-ahead hourly prices (lmp_dam), over the month named, April 2025, on California's local standard time (UTC-8). A period is read only when it is over in the table and 99 percent of its quarter hours are held (2,880 of 2,880 here); a quarter hour not held is not filled. Its highest interval was USD 1,229.15 on 25 April 2025, 09:15 and its lowest USD -63.63 on 5 April 2025, 13:15 (a tie: the earliest). The mean is of the intervals, not weighted by load.
+numbers: {"rtm_intervals": 2880, "rtm_negative_intervals": 527, "rtm_hours_any_negative": 171, "rtm_hours_mean_negative": 122, "rtm_mean_usd": 23.46181253472222, "rtm_max_usd": 1229.1481, "rtm_max_interval_utc": "2025-04-25T17:15:00Z", "rtm_min_usd": -63.6259, "rtm_min_interval_utc": "2025-04-05T21:15:00Z", "dam_hours": 720, "dam_hours_negative": 119, "dam_mean_usd": 21.951284319444444}
+python all matched: True | 10 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "iso_hub_prices_history", "publisher": "CAISO", "license": "public for the rows read (CAISO); the table also holds ISO-NE, MISO, NYISO under a license the ERW does not have, not read here", "read": "2026-10-02"}
+seconds: 3.0
+====================================================================================================
+r4 | What was the real-time price at CAISO in 2025?
+log: research: caiso_hub_rt picked (its words: sp15, real-time, price) || research: the Python file printed 10 numbers, all matched; Stata not run here (no Stata on this machine)
+id: caiso_hub_rt | answers: How often was the real-time price at CAISO's SP15 hub below zero over 2025, and what was its mean? (the year named, 2025)
+sentence: Over 2025, the real-time price at CAISO's SP15 hub averaged USD 31.19 per MWh, against USD 32.22 day-ahead; it was below zero in 4,032 of its 35,040 15-minute intervals; the question names no hub, so SP15 is read
+why: CAISO's real-time prices at SP15 (iso_hub_prices_history, lmp_rtm_15m_mean: each the mean of the three 5-minute real-time dispatch prices of a quarter hour, OASIS PRC_INTVL_LMP) and its day-ahead hourly prices (lmp_dam), over the year named, 2025, on California's local standard time (UTC-8). A period is read only when it is over in the table and 99 percent of its quarter hours are held (35,040 of 35,040 here); a quarter hour not held is not filled. Its highest interval was USD 988.52 on 2 April 2025, 05:45 and its lowest USD -65.57 on 15 March 2025, 15:15 (a tie: the earliest). The mean is of the intervals, not weighted by load.
+numbers: {"rtm_intervals": 35040, "rtm_negative_intervals": 4032, "rtm_hours_any_negative": 1240, "rtm_hours_mean_negative": 964, "rtm_mean_usd": 31.18987730022831, "rtm_max_usd": 988.5157, "rtm_max_interval_utc": "2025-04-02T13:45:00Z", "rtm_min_usd": -65.5675, "rtm_min_interval_utc": "2025-03-15T23:15:00Z", "dam_hours": 8760, "dam_hours_negative": 976, "dam_mean_usd": 32.218255819634706}
+python all matched: True | 10 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "iso_hub_prices_history", "publisher": "CAISO", "license": "public for the rows read (CAISO); the table also holds ISO-NE, MISO, NYISO under a license the ERW does not have, not read here", "read": "2026-10-19"}
+seconds: 3.3
+====================================================================================================
+r5 | How often was SP15's real-time price below zero in 2023?
+log: research: caiso_hub_rt picked (its words: sp15, real-time, price) || research: caiso_hub_rt not answered (2023 is not held whole: the table's real-time prices of SP15 start 2023-07-05 (California standard time))
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: 2023 is not held whole: the table's real-time prices of SP15 start 2023-07-05 (California standard time).
+seconds: 3.0
+====================================================================================================
+r6 | In how many hours of 2025 was the day-ahead price at CAISO's SP15 hub below zero?
+log: research: hub_price_year picked (its words: sp15, price, day ahead) || research: the Python file printed 9 numbers, all matched; Stata not run here (no Stata on this machine)
+id: hub_price_year | answers: What was the day-ahead price at CAISO's SP15 hub in 2025: its highest and lowest hour, its hours below zero, and its mean? (the year named)
+sentence: In 2025, the day-ahead price at CAISO's SP15 hub was below zero in 976 of all 8,760 hours; its highest hour was USD 112.59 per MWh, on 22 August 2025, its lowest USD -40.35, and its mean USD 32.22
+why: CAISO's day-ahead locational marginal price (OASIS PRC_LMP) at CAISO's SP15 hub, each hour of 2025 in California's local standard time (the year named). The highest hour is the one beginning 2025-08-23 02:00 UTC; the lowest the one beginning 2025-03-15 22:00 UTC. The mean is of the hours, not weighted by load; 978 hours were at zero or below.
+numbers: {"hours": 8760, "mean_usd": 32.2183, "max_usd": 112.58687, "max_hour_utc": "2025-08-23T02:00:00Z", "min_usd": -40.35326, "min_hour_utc": "2025-03-15T22:00:00Z", "negative_hours": 976, "zero_or_below_hours": 978, "months_ranked": 12, "month_min": "2025-04", "month_min_usd": 17.8135, "month_min_count": 1, "month_max": "2025-01", "month_max_usd": 41.347, "month_max_count": 1, "month_most_negative": "2025-04", "month_most_negative_hours": 245, "month_most_negative_count": 1}
+python all matched: True | 9 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "iso_hub_prices_history", "publisher": "CAISO", "license": "public for the rows read (CAISO); the table also holds ISO-NE, MISO, NYISO under a license the ERW does not have, not read here", "read": "2026-10-19"}
+seconds: 3.7

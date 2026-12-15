@@ -1,0 +1,158 @@
+{
+ "id": "outage_run",
+ "kind": "run",
+ "title": "Without major storms, the average American customer has lost about 2 hours of power a year since 2015; with them, from 3.5 to 11 hours",
+ "titleLines": 4,
+ "source": "Source: EIA-861, distribution system reliability, via ERW (eia861_utility_reliability). SAIDI (IEEE 1366): minutes without power for each customer in a year, shown in hours, each utility weighted by its customers; only utilities that report IEEE figures. Major storms are IEEE's major event days. 2025 is the latest year.",
+ "x": [
+  "2015",
+  "2016",
+  "2017",
+  "2018",
+  "2019",
+  "2020",
+  "2021",
+  "2022",
+  "2023",
+  "2024",
+  "2025"
+ ],
+ "xTicks": [
+  {
+   "i": 0,
+   "label": "2015"
+  },
+  {
+   "i": 2,
+   "label": "2017"
+  },
+  {
+   "i": 4,
+   "label": "2019"
+  },
+  {
+   "i": 6,
+   "label": "2021"
+  },
+  {
+   "i": 8,
+   "label": "2023"
+  },
+  {
+   "i": 10,
+   "label": "2025"
+  }
+ ],
+ "runYMin": 0,
+ "yMax": 12.5,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 4,
+   "label": "4"
+  },
+  {
+   "v": 8,
+   "label": "8 hours"
+  },
+  {
+   "v": 12,
+   "label": "12"
+  }
+ ],
+ "series": [
+  {
+   "name": "storms included",
+   "tone": "cardinal",
+   "values": [
+    3.4829,
+    4.474,
+    8.4312,
+    5.82,
+    4.9257,
+    7.6015,
+    7.9404,
+    5.5505,
+    6.1092,
+    11.0433,
+    4.486
+   ],
+   "nameI": 5
+  },
+  {
+   "name": "major storms left out",
+   "tone": "mark",
+   "values": [
+    1.9508,
+    1.996,
+    1.9493,
+    2.0229,
+    2.0375,
+    1.9327,
+    2.0942,
+    2.1844,
+    2.0658,
+    2.1939,
+    2.088
+   ],
+   "nameI": 7
+  }
+ ],
+ "ticker": {
+  "prefix": "",
+  "decimals": 1,
+  "suffix": "",
+  "series": 0,
+  "words": "hours without power for the average\ncustomer, storms included, in"
+ },
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.2,
+   "titleLines": 5,
+   "yMax": 12,
+   "endWords": [
+    "the worst year held:",
+    "2024, 11.0 hours"
+   ],
+   "endAt": {
+    "px": 0.56,
+    "py": 0.0
+   }
+  }
+ },
+ "facts": {
+  "question": "q110",
+  "with": [
+   3.4829464513711654,
+   4.474005973427526,
+   8.431173152631953,
+   5.820029631105727,
+   4.9256693730038705,
+   7.601495772754806,
+   7.940449708003018,
+   5.550492242682749,
+   6.109187402898982,
+   11.043338001449285,
+   4.485977642873168
+  ],
+  "without": [
+   1.9508111892603495,
+   1.9960487011846546,
+   1.9492871676282348,
+   2.0228626835466916,
+   2.03745152372456,
+   1.93270268169212,
+   2.094239263608957,
+   2.1844279325809257,
+   2.06575031602192,
+   2.193903093751371,
+   2.088031354127456
+  ]
+ },
+ "frames": 300
+}

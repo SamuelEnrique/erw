@@ -1,20 +1,20 @@
 Written in chain 930 (lab-desktop window 2) by an agent of this session from Thesis Builder's writer packet and primary pages read on 15 December 2026 (Way 2), not by the tool's writer.
 
 # Time to connect new power plants to the grid
-Run c930-tc-try4 | geography United States | built 2026-12-15T13:42:31Z | 40 sources cited
+Run c930-tc-try4 | geography United States | built 2026-12-15T13:53:53Z | 42 sources cited
 
 ## Scope and definitions
 Definition: The time a new power plant takes from its request to connect to the transmission grid until it begins operating, and the studies, agreements, transmission upgrades and rules that set that time. [S102, S101]
 In scope:
 - Requests by generating facilities to connect to the transmission system, the queues and cluster or cycle studies they pass through, and the interconnection agreements that follow [S102, S101, S107]
-- The rules that govern those studies: the Federal Energy Regulatory Commission's (FERC) Order No. 2023, the grid operators' cluster, cycle and fast-track processes, and the interconnection sections of the law signed on 3 December 2026 [S102, S105, S107, S15, S21]
+- The rules that govern those studies: the Federal Energy Regulatory Commission's (FERC) Order No. 2023, the grid operators' cluster, cycle and fast-track processes, and the interconnection sections of the law signed on 3 December 2026 [S102, S105, S107, S15, S20, S21]
 - Software and engineering services that run, screen or speed interconnection studies [S22, S112, S113, S115, S116, S110]
 - Transmission lines and network upgrades that plants need in order to connect and deliver power [S102, S11, S17, S18]
 - Plants that serve co-located or nearby large loads, for the study paths set for them [S1, S103, S2]
 Out of scope:
 - Connection of large loads such as datacenters by themselves: it is a separate request and study process for demand, and appears here only where a rule sets terms for plants or allocates the grid's transmission capacity.
-- Distribution-level connection of small generators: it follows each utility's own procedures, not the transmission-level queues measured here.
-- Building, permitting and court cases over the plants themselves (the 2026 offshore wind stop-work cases among them): they set when a plant is built, not the grid connection process.
+- Distribution-level connection of small generators: the queues, studies and series here cover requests to connect to the transmission system.
+- Building, permitting and court cases over the plants themselves (the 2026 offshore wind court cases among them): they set when a plant is built, not the grid connection process.
 - Wholesale power prices and capacity markets: they set what a plant earns, not how long it waits to connect.
 Sub-segments:
 - Interconnection studies and queues: transmission providers' studies of connection requests, now run in clusters or cycles, from request to agreement [S102, S105, S107]
@@ -24,36 +24,36 @@ Sub-segments:
 Terms:
 - Interconnection queue: the list of proposed power plants in the impact studies a transmission system operator requires before they can connect [S101]
 - Cluster study: a study of interconnection requests in batches rather than one by one; Order No. 2023 made it the required study method [S102]
-- First-ready, first-served: a process in which requests advance on readiness (deposits and site control) rather than on their date of entry, replacing serial first-come, first-served queues [S102, S105]
+- First-ready, first-served: a cluster process that admits and advances only projects meeting financial readiness and site control requirements, replacing serial first-come, first-served studies [S102, S105]
 - Site control: evidence of the right to develop the land where the plant will be built; Order No. 2023 requires 90% at the request and 100% when the facilities study agreement is signed [S102]
 - Withdrawal penalty: a charge on a customer whose withdrawal materially affects the cost or timing of requests with an equal or lower queue position [S102]
 - Network upgrades: transmission upgrades needed to accommodate the new generating facilities studied, with costs shared within a cluster by a proportional impact method [S102]
 - Generator interconnection agreement: the contract a project signs with the transmission owner and the grid operator after its studies, before it connects [S102, S107]
 - Commercial operation date: the date a plant reaches commercial operation; Lawrence Berkeley National Laboratory (Berkeley Lab) measures the time in queue from the interconnection request to it [S101]
-- Co-located load: end-use load physically connected to a generating facility on the generator's side of its point of interconnection [S1]
+- Co-located load: end-use customer load physically connected to the facilities of an existing or planned generating facility on the interconnection customer's side of the point of interconnection, as FERC defined it for PJM [S1]
 
 ## Trends
 
-### 1. Median request-to-operation time for US plants fell in 2025 from 2024 peak
+### 1. US plants' median time from request to operation eased from its peak
 Fact: Generation projects (power plants, not loads) that began operating in the United States in 2025 took a median 60.8 months from interconnection request to operation, 1.9 months (3.0%) less than the 62.7 months of 2024, the highest year held, and 14.8 months (32.0%) more than the 46.1 months of 2020. Berkeley Lab, the source of these figures, says FERC Order No. 2023 and other reforms are being implemented but that it is too early to measure and assess their full impact. [E1, S101]
 Chart: median months from interconnection request to operation, generation projects (power plants, not loads) that began operating in the year (Berkeley Lab), United States (month), 22 values, 2004 to 2025; series id erw:interconnection_durations_summary|lbnl_durations:us|median_months
 Source: Berkeley Lab, via ERW table interconnection_durations_summary, retrieved 10 December 2026.
 Values (period: value): 2004: 30.12; 2005: 17.67; 2006: 22.52; 2007: 25.56; 2008: 21.76; 2009: 31.08; 2010: 33.51; 2011: 35.35; 2012: 31.47; 2013: 35.79; 2014: 45.71; 2015: 37.81; 2016: 43.99; 2017: 39.88; 2018: 41.87; 2019: 46.48; 2020: 46.06; 2021: 49.97; 2022: 55.16; 2023: 55.75; 2024: 62.71; 2025: 60.82
 
-### 2. Capacity entering US interconnection queues rose slightly in 2025, below 2023's high
+### 2. Capacity entering US interconnection queues rose slightly, still below its peak
 Fact: Requests entering US interconnection queues in 2025 came to 549,988 MW across all technologies, storage requests counted with generation, 13,256 MW (2.5%) more than the 536,732 MW of 2024 and 169,978 MW (44.7%) more than the 380,010 MW of 2020, but 311,023 MW (36.1%) below the 2023 high of 861,011 MW. That is capacity entering in one year; Berkeley Lab counts a different stock in its data through 2025, 549 GW of capacity that already held a draft or executed interconnection agreement but had not reached commercial operation. [E2, S101]
 Chart: MW of requests entering the interconnection queue in the year, United States, all technologies (MW), 29 values, 1997 to 2025; series id erw:interconnection_queue_summary|queue:us:all|mw_entered
 Source: Berkeley Lab, via ERW table interconnection_queue_summary, retrieved 2 October 2026.
 Values (period: value): 1997: 8749; 1998: 29495; 1999: 107994; 2000: 127609.6; 2001: 167088.3; 2002: 59975.2; 2003: 61268.1; 2004: 59250.3; 2005: 90219; 2006: 161426.8; 2007: 274075.7; 2008: 264242.7; 2009: 108776.4; 2010: 120003.5; 2011: 125510; 2012: 90313.8; 2013: 84706.7; 2014: 126945.1; 2015: 148623; 2016: 213252.5; 2017: 244175.8; 2018: 319132.3; 2019: 364265; 2020: 380010.3; 2021: 577744.2; 2022: 681952.5; 2023: 861011.3; 2024: 536732.3; 2025: 549988.1
 
-### 3. ERCOT plants' median time to operation rose in 2025, under 2018's high
+### 3. ERCOT plants' median time from request to operation rose, below its peak
 Fact: Generation projects (power plants, not loads) in the Electric Reliability Council of Texas (ERCOT) that began operating in 2025 took a median 48.1 months from interconnection request to operation, 4.6 months (10.6%) more than the 43.5 months of 2024 and 10.3 months (27.2%) more than the 37.8 months of 2020, though below the 2018 high of 52.4 months. ERCOT told its board, for the meeting of 1 and 2 June 2026, that it was tracking about 452 GW of generation interconnection requests. [E3, S10]
 Chart: median months from interconnection request to operation, generation projects (power plants, not loads) that began operating in the year (Berkeley Lab), ERCOT (month), 14 values, 2012 to 2025; series id erw:interconnection_durations_summary|lbnl_durations:ercot|median_months
 Source: Berkeley Lab, via ERW table interconnection_durations_summary, retrieved 10 December 2026.
 Values (period: value): 2012: 39.91; 2013: 32.82; 2014: 38.95; 2015: 42.9; 2016: 46.22; 2017: 40.41; 2018: 52.41; 2019: 37.76; 2020: 37.78; 2021: 44.4; 2022: 46.45; 2023: 45.53; 2024: 43.46; 2025: 48.05
 
 ## Capital
-The largest public money is a USD 3.26 billion loan the Department of Energy closed with AEP Texas in July 2026 for nearly 100 transmission projects, beside a conditional commitment of up to USD 2.8 billion that the department's Office of Energy Dominance Financing offered Grid United in November 2026 for the Wyoming Intertie, and a USD 49.5 million federal grant to GridUnity's DIGITAL project in October 2024. The largest private round is ThinkLabs AI's USD 28 million Series A of March 2026, led by Energy Impact Partners; the growth investments led by Energize Capital in Nira Energy (May 2025) and by Berkshire Partners in Electric Power Engineers (January 2025) were announced without an amount. [S17, S18, S114, S115, S117, S109]
+The largest public money found is a USD 3.26 billion loan the Department of Energy closed with AEP Texas in July 2026 for nearly 100 transmission projects, beside a conditional commitment of up to USD 2.8 billion that the department's Office of Energy Dominance Financing offered Grid United in November 2026 for the Wyoming Intertie, and USD 49.5 million of federal funding for GridUnity's DIGITAL project in October 2024 from the Department of Energy's Grid Resilience and Innovation Partnerships (GRIP) Program. The largest private round is ThinkLabs AI's USD 28 million Series A of March 2026, led by Energy Impact Partners; the growth investments led by Energize Capital in Nira Energy (May 2025) and by Berkshire Partners in Electric Power Engineers (January 2025) were announced without an amount. [S17, S18, S114, S115, S117, S109]
 | Date | Company | Round | Amount | Investors | Sources |
 |---|---|---|---|---|---|
 | 2026-11-17 | Grid United | conditional commitment of a federal loan, Wyoming Intertie transmission line | up to 2.8 billion USD | U.S. Department of Energy, Office of Energy Dominance Financing | S18 |
@@ -61,16 +61,16 @@ The largest public money is a USD 3.26 billion loan the Department of Energy clo
 | 2026-03-31 | ThinkLabs AI | Series A | 28 million USD | Energy Impact Partners (lead); Nvidia among the investors | S115 |
 | 2025-05-29 | Nira Energy | strategic growth investment | not disclosed | Energize Capital (lead) | S117 |
 | 2025-01-07 | Electric Power Engineers | strategic growth investment | not disclosed | Berkshire Partners | S109 |
-| 2024-10-18 | GridUnity | federal grant, Grid Resilience and Innovation Partnerships program (DIGITAL project) | 49.5 million USD | U.S. Department of Energy, Grid Deployment Office | S114 |
+| 2024-10-18 | GridUnity | federal funding, second round of the Grid Resilience and Innovation Partnerships (GRIP) Program (DIGITAL project) | 49.5 million USD | U.S. Department of Energy | S114 |
 
 ## Policy
 The national rule for connecting plants is FERC's Order No. 2023, issued on 28 July 2023 and in effect from 6 November 2023: it moved transmission providers from serial first-come, first-served studies to first-ready, first-served cluster studies, with study deposits, commercial readiness deposits, site control and withdrawal penalties for interconnection customers, and penalties for providers that miss study deadlines. [S102]
 - 2026-12-03 Congress: Bipartisan American Affordability and Jobs Act of 2026 | why: directs FERC rules on computer-aided interconnection studies, grid data and consolidated interconnection planning | https://www.congress.gov/crs-product/R49506
 - 2026-11-20 FERC: Order approving the Midcontinent Independent System Operator's (MISO) plan to clear its legacy interconnection queue | why: lets developers in MISO's older queue withdraw nonviable projects without a penalty | https://www.utilitydive.com/news/ferc-miso-interconnection-queue-study/875449/
-- 2026-06-18 FERC: Show cause orders to the six regional grid operators (PJM Interconnection (PJM), MISO, the Southwest Power Pool (SPP), the California Independent System Operator (CAISO), ISO New England and the New York Independent System Operator (NYISO)) on large load integration | why: each operator must defend its tariff or add study rules for plants serving co-located loads | https://www.ferc.gov/news-events/news/ferc-launches-aggressive-targeted-action-speed-large-load-integration
-- 2026-06-09 FERC: Order approving PJM's expedited interconnection track | why: gives some new or uprated capacity resources in PJM a fast-track review | https://www.utilitydive.com/news/ferc-pjm-fast-track-expedited-interconnection-eit/822479/
+- 2026-06-18 FERC: Show cause orders to the six regional grid operators (PJM Interconnection (PJM), MISO, the Southwest Power Pool (SPP), the California Independent System Operator (CAISO), ISO New England and the New York Independent System Operator (NYISO)) on large load integration | why: each operator must justify its tariff or add study rules for plants serving co-located loads | https://www.ferc.gov/news-events/news/ferc-launches-aggressive-targeted-action-speed-large-load-integration
+- 2026-06-09 FERC: Order approving PJM's expedited interconnection track | why: gives some large new or uprated generating projects in PJM a fast-track review | https://www.utilitydive.com/news/ferc-pjm-fast-track-expedited-interconnection-eit/822479/
 - 2026-01-22 FERC: Orders upholding MISO's and SPP's temporary expedited generator interconnection processes | why: leaves in place the temporary fast-track study paths for generators in MISO and SPP | https://www.utilitydive.com/news/ferc-miso-spp-fast-track-generator-eras/810343/
-- 2026-01 FERC: Approval of SPP's High Impact Large Load initiative | why: sets SPP study processes for large loads and the generation located near them | https://www.ferc.gov/news-events/news/ferc-act-large-load-interconnection-docket-june-2026
+- 2026-01 FERC: Approval of SPP's High Impact Large Load initiative | why: sets SPP protocols to speed connection of large loads and their associated new generating resources | https://www.ferc.gov/news-events/news/ferc-act-large-load-interconnection-docket-june-2026
 - 2025-12-18 FERC: Order on PJM's co-location show cause proceeding (Docket No. EL25-49-000) | why: requires PJM tariff terms for generators that serve co-located load | https://www.ferc.gov/sites/default/files/2025-12/E-1%20EL25-49-000.pdf
 
 ## Risks
@@ -82,24 +82,24 @@ The national rule for connecting plants is FERC's Order No. 2023, issued on 28 J
 | Federal financing for the Wyoming Intertie is conditional | The commitment of up to USD 2.8 billion, which Grid United's fact sheet puts at 80% of construction costs, becomes definitive only after technical, legal, environmental and financial conditions are met, and Grid United has not publicly named capacity customers | Whether Grid United signs the commercial capacity contracts its fact sheet lists as a condition of financial close | S18 |
 
 Open questions:
-- Will faster interconnection studies shorten the time from request to operation? Order No. 2023 sets a 150-day cluster study followed by a facilities study before an interconnection agreement, but the median time to operation counts every step from request to operation, network upgrades and construction included. [S102, E1]
 - How much of the capacity that already holds interconnection agreements will reach operation? An agreement follows the studies but is not operation: Berkeley Lab counts capacity with an agreement that has not reached commercial operation as a stock of its own. [S101, S102]
 - What will plants pay to connect under the new law's interconnection fee? The law moved interconnection fees from a zonal fee to an upfront, fixed, subregional, per megawatt fee, and no source gives the fee's level. [S20]
 - Will plants that serve large loads reach the grid on different terms from plants that sell into the market? FERC asked each of the six operators to set out a process to study generating facilities that serve co-located and nearby large loads, and CAISO filed its proposed tariff amendment in November 2026. [S103, S108]
+- Will faster interconnection studies shorten the time from request to operation? Order No. 2023 sets a 150-day cluster study followed by a facilities study before an interconnection agreement, but the median time to operation counts every step from request to operation, network upgrades and construction included. [S102, E1]
 
 ## Companies
-The companies are software and engineering firms that run or speed interconnection studies (GridUnity, Nira Energy, Tapestry, ThinkLabs AI, Enverus and Electric Power Engineers), developers and owners of transmission (Grid United, AEP Texas) and the developer of a wind and transmission project that began delivering power in 2026 (Pattern Energy). [S113, S116, S118, S115, S112, S110, S119, S120, S14]
+The companies are software and engineering firms that run or speed interconnection studies (GridUnity, Nira Energy, Tapestry, ThinkLabs AI, Enverus and Electric Power Engineers), developers and owners of transmission (Grid United, AEP Texas) and the developer of a wind and transmission project that began delivering power in 2026 (Pattern Energy). [S113, S116, S118, S115, S124, S112, S110, S119, S120, S14]
 | Company | Ticker | Status | Kind | Role in the niche | Latest round | As of | Sources |
 |---|---|---|---|---|---|---|---|
 | GridUnity |  | Not stated | Interconnection software maker | Interconnection life cycle management software that puts grid operators, transmission owners and developers on one platform from application review through study and construction | not disclosed | 2024-10-18 | S113, S114 |
-| Nira Energy |  | Private | Interconnection study software maker | Founded in 2021 by transmission planning experts; its tools replicate grid operators' injection study processes so developers can screen sites and model projects in the queue | strategic growth investment, May 2025, led by Energize Capital | 2025-05-29 | S116, S117 |
-| Tapestry |  | Subsidiary | AI grid planning and review tools | X's moonshot for the electric grid (X is a division of Google LLC); its HyperQ platform reviews the site control documents of interconnection applications for grid operators | not disclosed | 2026-11-11 | S118, S22 |
-| ThinkLabs AI |  | Private | Grid simulation software maker | A spin-off from GE Vernova building artificial intelligence models that simulate the grid's behaviour, used to automate large-scale power flow analysis | Series A, USD 28 million, March 2026, led by Energy Impact Partners | 2026-03-31 | S115 |
-| Enverus |  | Subsidiary | Energy data and software company | Owns Pearl Street Technologies, acquired in March 2025, whose SUGAR and Interconnect software automate interconnection studies; private equity funds affiliated with Blackstone agreed on 6 August 2025 to acquire Enverus from Hellman & Friedman and Genstar Capital, with closing expected by the end of 2025 | not disclosed | 2025-08-06 | S111, S112 |
+| Nira Energy |  | Private | Interconnection study software maker | Founded in 2021 by transmission experts; its injection studies replicate the study processes grid operators use, for interconnection screening before a project enters the queue | strategic growth investment, May 2025, led by Energize Capital | 2025-05-29 | S116, S117 |
+| Tapestry |  | Subsidiary | AI grid planning and review tools | X's moonshot for the electric grid (X is a division of Google LLC); its HyperQ platform reviews the site control documents of interconnection applications for grid operators | not applicable (a subsidiary) | 2026-11-11 | S118, S22 |
+| ThinkLabs AI |  | Private | Grid simulation software maker | A spin-off from GE Vernova building artificial intelligence models that simulate the behavior of the electric grid, used to automate large-scale power flow analytics | Series A, USD 28 million, March 2026, led by Energy Impact Partners | 2026-03-31 | S115 |
+| Enverus |  | Private | Energy data and software company | Backed by funds affiliated with Blackstone (agreement of 6 August 2025), which agreed to acquire it from Hellman & Friedman and Genstar Capital; owns Pearl Street Technologies, acquired in March 2025, whose SUGAR and Interconnect software automate interconnection studies | not disclosed | 2025-08-06 | S124, S111, S112 |
 | Electric Power Engineers |  | Private | Power systems engineering consultancy | Engineering and consulting firm founded in 1968 whose services include grid analysis and interconnection; its management remain significant investors | strategic growth investment, January 2025, from Berkshire Partners | 2025-01-07 | S109, S110 |
 | Grid United |  | Not stated | Independent transmission developer | Develops interregional transmission lines, among them the proposed 106-mile Wyoming Intertie between the Eastern and Western Interconnections | not disclosed | 2026-11-17 | S119, S18 |
-| AEP Texas |  | Subsidiary | Transmission and distribution utility | A unit of American Electric Power delivering electricity in south and west Texas, with a portfolio of nearly 100 transmission projects | not disclosed | 2026-07-08 | S120, S17 |
-| Pattern Energy |  | Not stated | Wind and transmission developer | Its SunZia wind and transmission projects carry New Mexico wind energy to Arizona and the CAISO grid | not disclosed | 2026-06-05 | S121, S14, S108 |
+| AEP Texas |  | Subsidiary | Transmission and distribution utility | A unit of American Electric Power delivering electricity in south and west Texas, with a portfolio of nearly 100 transmission projects | not applicable (a subsidiary) | 2026-07-08 | S120, S17 |
+| Pattern Energy |  | Private | Wind and transmission developer | Owned by Canada Pension Plan Investment Board, which acquired all of its common shares on 16 March 2020; its SunZia wind and transmission projects carry New Mexico wind energy to Arizona and the CAISO grid | not disclosed | 2026-06-05 | S125, S121, S14, S108 |
 
 ## Timing
 Stage: deploying. Cluster studies under Order No. 2023 now run in set windows: CAISO applies the order's tariff revisions from Cluster 15 on and took Cluster 16 applications from 1 to 15 October 2026. Plants keep reaching the grid while the reforms run: CAISO added 8,684 MW of capacity in 2026 as of 1 November. [S107, S108]
@@ -113,14 +113,14 @@ The last twelve months:
 - 2026-11-20: FERC approved MISO's plan for clearing its legacy interconnection queue, which gives developers a chance to withdraw nonviable projects without penalty. [S19]
 - 2026-11-17: The Office of Energy Dominance Financing offered a conditional commitment of up to USD 2.8 billion for the Wyoming Intertie, a proposed 106-mile line between the Eastern and Western Interconnections under development by Grid United. [S18]
 - 2026-11-11: Tapestry completed the first deployment of its HyperQ AI platform in PJM's Cycle 1, reviewing site control documents in the first application window under PJM's reformed process. [S22]
-- 2026-07-08: The Department of Energy closed a USD 3.26 billion loan to AEP Texas to help fund nearly 100 transmission projects, from reconductoring existing lines to building new ones. [S17]
+- 2026-07-08: The Department of Energy closed a USD 3.26 billion loan to AEP Texas to help fund nearly 100 transmission projects, such as reconductoring existing lines and building new infrastructure. [S17]
 - 2026-06-18: FERC issued tailored show cause orders under section 206 of the Federal Power Act to each of the six regional grid operators under its jurisdiction (PJM, MISO, SPP, CAISO, ISO New England and NYISO), directing them to justify or reform how large energy users connect; for plants, the orders take up co-location agreements and behind-the-meter generation, and a process to study generating facilities that serve electrically proximate and co-located large loads. [S103, S104]
-- 2026-06-18: The Public Utility Commission of Texas approved ERCOT's Planning Guide Revision Request 145, the Batch Zero process for large loads of 75 MW or more, with most sections effective 11 July 2026, which studies those loads together and allocates available transmission capacity among them by location and year. [S12, S122, S123]
-- 2026-06-09: FERC approved PJM's proposal for an expedited interconnection track, a fast-track review for new or uprated capacity resources. [S15]
+- 2026-06-18: The Public Utility Commission of Texas approved ERCOT's Planning Guide Revision Request 145, the Batch Zero interconnection process for large loads of 75 MW or more, which allocates available transmission capacity to those loads and identifies the transmission upgrades they need through 2032; for plants, the commission's rule of March 2026 keeps generation that was available before 1 September 2025 available even when it will primarily serve new large loads. [S12, S122, S123]
+- 2026-06-09: FERC approved PJM Interconnection's proposal for an expedited interconnection track, a fast-track review of large new or uprated generating projects. [S15]
 - 2026-06-05: Pattern Energy's SunZia wind and transmission projects began delivering power to California customers; CAISO says the 550-mile SunZia line, energized in June, is designed to deliver up to 3,650 MW of New Mexico wind energy. [S14, S108]
-- 2026-05-12: The California ISO's revised draft 2025-2026 transmission plan found the need for 38 transmission projects. [S11]
+- 2026-05-12: The California ISO's revised draft 2025-2026 transmission plan found the need for 38 transmission projects, to maintain the reliability of its system and unlock access to renewable generation resources. [S11]
 - 2026-01-22: FERC upheld its decisions approving temporary fast-track generator interconnection processes for MISO and SPP. [S7]
-- 2025-12-18: FERC found PJM's tariff unjust and unreasonable for lacking clear terms for generators serving co-located load, directed PJM to set those terms, and directed it to clarify how interconnection customers can use provisional interconnection service, interconnection service below nameplate capacity, a faster interconnection process in certain circumstances and surplus interconnection service to connect new generating facilities. [S1]
+- 2025-12-18: FERC found PJM's tariff unjust and unreasonable for lacking clear terms for generators serving co-located load, directed PJM to set those terms, and directed it to clarify how interconnection customers can use provisional interconnection service, interconnection service below nameplate capacity, a faster interconnection process in certain circumstances and surplus interconnection service to connect new generating facilities seeking to serve co-located load. [S1]
 
 ## References
 - E1 (erw): ERW table interconnection_durations_summary
@@ -163,3 +163,5 @@ The last twelve months:
 - S121 (web, read 15 December 2026): Pattern Energy :: About https://patternenergy.com/about/
 - S122 (web, read 15 December 2026): PUCT Approves New ERCOT Process to Manage Electricity Requests from Data Centers, Large Power Users https://ftp.puc.texas.gov/public/puct-info/agency/resources/pubs/news/2026/PUCT-Approves-New-ERCOT-Process-to-Manage-Electricity-Requests-from-Data-Centers-Large-Power-Users.pdf
 - S123 (web, read 15 December 2026): Issues https://www.ercot.com/mktrules/issues/PGRR145
+- S124 (web, read 15 December 2026): About Enverus | Enverus https://www.enverus.com/about-enverus/
+- S125 (web, read 15 December 2026): Pattern Energy and Canada Pension Plan Investment Board Complete Transaction - Pattern Energy https://patternenergy.com/pattern-energy-and-canada-pension-plan-investment-board-complete-transaction/

@@ -128,3 +128,47 @@ MEASURES = ["emission", "carbon intensit", "pay", "cost", "bill", "wait", "how l
 # chain 840 (window 2's row BW62): the District of Columbia and the territories are places a module may not cover
 PLACES_NAMED = PLACES_NAMED | {"district of columbia", "washington dc", "washington d c", "puerto rico", "guam", "virgin islands", "american samoa"}
 
+
+# chain 910 (session 23118, the twelfth thirty's nc05, "What revenue multiples are battery developers raising growth rounds at right now?", and
+# nd05, "Which long-duration storage startups closed a Series A this year, and who led them?", each sent to the planner, naming nothing): a
+# round's terms, a growth or seed round, and a Series round closed or led are figures of the deals tracker, held by license
+NOT_HELD_RE = NOT_HELD_RE + [
+    (re.compile(r"\brevenue multiples?\b|\b(?:ev|enterprise value)[ /-]?to[ /-]?(?:revenue|sales|ebitda)\b|\b(?:growth|growth[- ]equity|growth[- ]stage|seed|"
+                r"late[- ]stage|early[- ]stage) rounds?\b|\b(?:closed|raised|led|leads?|leading|announced) (?:a |an |its |their )?series [a-f]\b|"
+                r"\bseries [a-f]\b[a-z0-9 ,%-]{0,40}\b(?:led|closed|investors?|deals?|financings?)\b|\bwho led (?:the |them\b|it\b|its |their )"),
+     _TRACKERS),
+]
+
+
+
+# chain 910 (session 23129, the thirteenth thirty's oc05, a growth investor's "Which listed independent power producers stand to gain most from
+# data center demand over the next three years?", and od05, an early-stage investor's "Which climate funds have the most dry powder left for
+# grid software startups?", each sent to the planner, naming nothing). Which company stands to gain is a forecast and a judgment, which
+# no table holds; a fund's capital left to invest, its size or what it raised is held in no table (checked
+# against the coverage file on 15 December 2026: no fund, investor or limited-partner table; companies' filed statement lines are held
+# (equity_fundamentals_quarterly, SEC EDGAR) and no share price)
+NOT_HELD_RE = NOT_HELD_RE + [
+    (re.compile(r"\bstands? to (?:gain|benefit|win|lose|profit)\b|\b(?:best|well|better)[- ]positioned\b|\bbiggest (?:winners?|losers?)\b|"
+                r"\blisted (?:companies|firms|ipps?|independent power producers|utilities|developers)\b|\bwhich (?:stocks?|shares|equities|tickers)\b"),
+     "the ERW answers from what was published, not forecasts, and gives figures, not advice; which company stands to gain is neither. Held: the statement lines companies filed with the SEC (revenue, net income, capital spending, debt; equity_fundamentals_quarterly), which no written answer reads yet; no share prices"),
+    (re.compile(r"\bdry powder\b|\bfund ?raising\b|\bfund sizes?\b|\b(?:limited partners|lps)\b|"
+                r"\b(?:climate|venture|vc|growth|infrastructure|private equity|pe|impact) funds?\b[a-z0-9 ,-]{0,40}\b(?:left|raise|raises|raised|raising|size|sizes|"
+                r"deploy\w*|commit\w*|capital|most|biggest|largest)\b"),
+     "no figure of investment funds is held (their size, the capital they raised or have left to invest); the ERW's deals tracker rests on news "
+     "outlets' text and is held until they permit it (license needed)"),
+]
+
+# chain 910 (session 23131, the thirteenth thirty's od04, a data center developer's "How many large-load projects does ERCOT's latest report
+# list, and how many MW do they request in all?", given no answer: the large-load answer leaves a count of projects aside). ERCOT's Large Load
+# Interconnection Status Update shows its queue by status (the count of requests and the MW they ask for) only as a picture of a chart, and
+# the ERW reads no number off a picture (the header of ercot_large_load_status says so); what each report states in words is held, and the
+# reason names it, without figures, so that it stays true as reports are added
+NOT_HELD_RE = NOT_HELD_RE + [
+    (re.compile(r"^(?=.*\b(?:ercot|texas)\b)(?=.*\blarge[- ]loads?\b)(?:.*\b(?:how many|number of|count of)\b[a-z0-9 ,'-]{0,40}"
+                r"\b(?:projects|requests|applications|submissions|customers|sites)\b|.*\bmw (?:do|did|does) (?:they|those|these|the projects|the requests) "
+                r"(?:request|ask|seek)|.*\b(?:requested|request in all|in the queue)\b)"),
+     "ERCOT's large-load reports show their queue (the count of requests and the MW they ask for) only as a picture of a chart, and the ERW "
+     "reads no number off a picture. Held, from each monthly report's own words: the MW of large load approved to energize and the MW observed "
+     "running (ercot_large_load_status), asked as \"How many MW of large load had ERCOT approved to energize, and how many were observed "
+     "running, in its latest report held?\""),
+]

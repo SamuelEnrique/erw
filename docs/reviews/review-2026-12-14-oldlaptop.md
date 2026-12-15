@@ -4,9 +4,72 @@ For Samuel. Short bullets. Kept current; the state now is first, then each part 
 
 **Nothing landed. Nothing was sent. No model API was called: USD 0. Everything is on branches** (`wip/c910-notes`, `wip/c910-research`, `wip/c910-research-land`, `wip/c910-extraction`). No page a visitor sees changed and no table was written.
 
-## Since 10:26 UTC 15 December (02:26 PST): the third sitting, newest first (last line written 12:22 UTC)
+## Since 10:26 UTC 15 December (02:26 PST): the third sitting, newest first (last line written 20:05 UTC)
 
 Started on your word of 02:15 PST. Still nothing landed by this window, nothing sent, USD 0.
+
+- **A fourteenth thirty, written then asked once: 7 of 24 as asked** (14:44 UTC, research branch, no model). Same six voices. Tons of CO2 are asked beside dollars in four questions; none repeats an earlier question.
+  - 3 wrong:
+    - "days the hub average swung more than $200 within the day" was answered with days that had an interval above $200;
+    - "battery sites of 20 MW or smaller" was answered with all of Texas's 2025 batteries;
+    - "the month data center spending peaked" was answered with the year.
+  - 1 partial: an evening price was given without the CO2 rate asked beside it.
+  - 6 held but refused, among them the 10-year less 2-year Treasury spread and hours NP15 ran more than $10 over SP15.
+  - 7 with no answer.
+  - Of 6 to refuse, 4 by name.
+  - Next: these, then the set asked again.
+- **Row C910-48 written for chain 900** (20:05 UTC, a fresh window): `wip/c910-research-land-no8` at `af125c3d6`, the thirteenth thirty and its mends.
+  - Its 127 test files run in seven batches of about 20, nothing else running: 954 passed, 0 failed.
+  - The first run on the landing branch had caught a fault only that branch can show (the size answer leaned on a C910-8 name); mended on both branches, no figure changed.
+  - Freeze check 0, no em dash, trial merge with main clean.
+
+- **The thirteenth thirty asked again: 20 of 24 as asked, 6 of 6 refusals by name** (14:34 UTC, research branch, no model). At its first asking (13:13 UTC) it was 5 as asked, 5 wrong and 12 with no answer, and 4 refusals by name. The 4 others are refused by name as not held:
+  - the battery model at ERCOT's West hub;
+  - two past summers of ERCOT's reserve report;
+  - ERCOT's large-load queue count;
+  - ERCOT transmission miles (not on this machine).
+  - Your ruling (2) holds: "a 300 MW data center in ERCOT" opens "read as flat, the same 300 MW in every hour (for another draw, name its hours ...)", then USD 73.8 million and 844,475 t of CO2 for 2024.
+  - All read whole in `docs/state/c910/thirty_m_research_second.txt`.
+- **The thirteenth thirty's mends** (sessions 23120 to 23137, research branch; on the landing branch as row C910-48). Each figure equals a count with the csv module alone; each session's picks of the 680 stored questions compared before and after.
+  - Wrong at the first asking, now as asked:
+    - "WTI over the second half of 2025 against the first": USD 62.75 against 68.12. "Trading days Henry Hub closed above $4 in 2025": 46 of 247.
+    - "Which month of 2025 had the 2-year Treasury's lowest average?" December, 3.50%.
+    - "SP15's real-time price between 6 and 9 p.m. in July 2025": USD 41.68, on Pacific standard time, said so.
+    - "Hours at ERCOT's South hub of 2025 with real time below zero while day-ahead was above $20": 3 by the hour's mean, 17 with an interval below zero.
+  - Held but refused: "two summers of ERCOT's reserve report" is **not held**, a correction to my first scoring: the one report held (19 December 2025) covers 2026 to 2030. The refusal now says so; two summers it covers are compared (2027 11.4% against 2026 18.3%).
+  - No answer at the first asking, now answered:
+    - Houston day-ahead Q3 2025 against Q2: USD 35.88 against 27.18.
+    - ERCOT West hub, 2 to 7 p.m. in July and August 2025: USD 40.45.
+    - "A 50 MW campus at SP15, flat all of 2024": USD 14.2 million and 85,878 t of CO2 at CAISO's average rate.
+    - Regulation Up in August 2025 against August 2024: USD 3.07 per MW-hour against 8.09.
+    - SP15's daily gap between its dearest and cheapest day-ahead hours, 2025: USD 44.84 on average (widest 19 March, 104.71); four hours each way 40.53.
+    - ERCOT's power plants' CO2 in 2025: 152.2 million metric tons over 8,664 of 8,760 hours (gas 82.7, coal 68.7).
+    - CAISO's battery fleet in 2025: 10,707 MW at its highest hour (6 p.m. PST, 6 August); 12.21 million MWh discharged.
+    - The month of 2025 whose daily Houston real-time prices swung most: May, USD 117.57 (5 May 20.32 to 16 May 137.89).
+    - Arizona's 2025 additions of 100 MW or more: 6 generators, 1,455 MW at 6 plants.
+    - CAISO's 2016 gas queue cohort, by MW: one request of 300 MW, withdrawn, so 0% built.
+  - Refused by name now (they met nothing before): which listed company stands to gain; a fund's capital left to invest; ERCOT's large-load queue count (ERCOT shows it only as a picture of a chart; the refusal offers the held question, 8,927 MW approved to energize).
+  - **Not on this machine:** miles of new ERCOT transmission line energized in 2025. The table (ERCOT's project tracker) is in the warehouse but not here, so the new answer refuses here naming it. **Its figure is unchecked: chain 900 should check it on the desktop.**
+- **For your ruling:** an older refusal says "no company's accounts or share prices are held". The SEC statement lines are held (revenue, net income, debt), so the reason is out of date. I left it as it is.
+
+- **The twelfth thirty asked again: 25 of 26 as asked, 4 of 4 refusals by name** (13:10 UTC, research branch, no model). It was 9 and 2 at its first asking. The one left, "what would a 10 MW two-hour battery at ERCOT's South hub have earned", is refused by name: the battery model is held at the hub average and SP15 only. All read whole in `docs/state/c910/thirty_l_research_second.txt`.
+- **Row C910-47 for chain 900** (13:08 UTC): `wip/c910-research-land-no8` at `51fd05056`, sessions 23102 to 23118. 531 passed in 57 files; the full list not run here.
+  - The first run on that branch caught a fault the research branch could not show: the new "widest premium month" answer used a function only C910-8 holds, and refused every question there. Mended on both branches; no figure changed.
+- **A thirteenth thirty is written and committed** (13:00 UTC), the same six voices, nothing built for it and nothing asked of it yet. One question tests your ruling (2): "a 300 MW data center in ERCOT" with no word for its draw.
+
+- **The twelfth thirty's eight with no answer, answered, and its two to refuse, refused by name** (sessions 23110 to 23118, research branch, not yet on the landing branch). Each figure equals a count with the csv module alone.
+  - "Which ERCOT load zone had the highest average day-ahead price in 2025?" Now: West, USD 42.72 per MWh; lowest South, 33.33. A new answer reads the eight load zones.
+  - "On how many days of 2025 did the South hub's day-ahead price go above $250 in at least one hour?" Now: 4 of 365 days (10 hours in all); by the real-time price, 22 days.
+    - Same answer, eleventh thirty's ma08: a count of day-ahead hours below zero now leads with the day-ahead count (341 of 8,760 at the West hub in 2025).
+  - "Average 10-year Treasury yield over July to September 2025?" Now: 4.26% over 64 business days; it fell from 4.26% to 4.16%.
+  - "Over March to May 2025, how often was NP15's real-time price below zero?" Now: 1,221 of 8,832 15-minute intervals (13.8%); 271 of 2,208 day-ahead hours. A new answer reads CAISO's real-time hub prices.
+    - Also now answered: an earlier set's "average real-time price at NP15 in 2025", written to be refused because no answer read it: USD 37.26 against 38.23 day-ahead.
+  - "Implied heat rate of ERCOT North day-ahead against Henry Hub over 2025?" Now: 9.61 MMBtu per MWh (the mean of 365 daily values, the trader view's rule); 9.36 as the ratio of the year's means. The card says it is not a plant's heat rate.
+  - "How many GW of utility-scale solar did the US add in 2025, against 2024?" Now: 29.7 GW (29,709 MW) began operating in 2025 and still runs; 31.2 GW in 2024.
+  - "How much did US data center construction spending grow from 2024 to 2025?" Now: USD 49.7 billion in 2025, 14.9 billion (42.9%) more than 2024.
+  - "Of the projects that entered SPP's queue in 2018, how many withdrew and how many reached operation?" Now: of 135, 92 withdrew, 1 reached operation, 42 still waiting.
+  - "Revenue multiples of growth rounds" and "Series A rounds this year, and who led them": now refused, naming the deal tracker held by license.
+- **Not meant:** a new helper script overwrote a tracked script of the same name in the research tree; seen before any commit and restored from git.
 
 - **The twelfth thirty's three held but refused, answered** (sessions 23107 to 23109, research branch). Each figure equals a count with the csv module alone.
   - "On average over 2025, how much higher was Brent than WTI?" Was: refused for two prices. Now: Brent USD 69.14, WTI 65.39, Brent higher by 3.75 a barrel.

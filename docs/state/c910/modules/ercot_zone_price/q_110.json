@@ -1,0 +1,7 @@
+[
+ {"key": "nf05", "question": "Which ERCOT load zone had the highest average day-ahead price in 2025?"},
+ {"key": "z2", "question": "Which ERCOT load zone was cheapest in real-time in 2024?"},
+ {"key": "z3", "question": "What was the mean day-ahead price across ERCOT's load zones in 2026?"},
+ {"key": "z4", "question": "Which ERCOT load zone had the highest day-ahead price in July 2025?"},
+ {"key": "z5", "question": "What was the mean day-ahead and real-time price at ERCOT's North hub over 2025, and the gap between them?"}
+]

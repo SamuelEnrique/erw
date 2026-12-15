@@ -1,0 +1,55 @@
+====================================================================================================
+ob02 | How many solar generators of 100 MW or more began operating in Arizona in 2025, and how many MW do they total?
+log: research: capacity_by_technology picked (its words: solar, mw) || research: the Python file printed 6 numbers, all matched; Stata not run here (no Stata on this machine)
+id: capacity_by_technology | answers: How many MW of solar generators that began operating in 2025 were operating in Arizona in October 2026 (EIA-860M's latest month held)?
+sentence: In Arizona, 6 solar generators of 100 MW or more began operating in 2025 and were still operating in October 2026, 1,455 MW of nameplate capacity in all, at 6 plants (EIA-860M); of all 9 solar generators that began operating in 2025, 1,532 MW
+why: EIA's Preliminary Monthly Electric Generator Inventory (EIA-860M), the operating generators of its latest month held, EIA's technologies Solar Photovoltaic, Solar Thermal without Energy Storage, Solar Thermal with Energy Storage: nameplate MW summed, and the net summer capacity EIA lists for each. Generators under 1 MW (most rooftop solar among them) are not in EIA-860M. Only those whose operating year is 2025: a generator that began operating that year and has retired since is not in this month's list, so the figure is what was added and still runs; a unit added at an older plant carries its own year. The size is each generator's nameplate MW as EIA-860M lists it; a plant built as several smaller generators is not counted by a generator's size (asked for plants of a size, each plant's generators are summed).
+numbers: {"month": "2026-10", "generators": 6, "nameplate_mw": 1455.0, "net_summer_mw": 1455.0, "with_net_summer": 6, "largest_mw": 300.0, "plants": 6, "all_generators": 9, "all_nameplate_mw": 1532.3}
+python all matched: True | 6 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "eia860m_operating_generators", "publisher": "EIA", "license": "public", "read": "2026-11-25"}
+seconds: 0.8
+====================================================================================================
+plants | How many solar farms of at least 200 MW began operating in Texas in 2025?
+log: research: capacity_by_technology picked (its words: solar, mw) || research: the Python file printed 6 numbers, all matched; Stata not run here (no Stata on this machine)
+id: capacity_by_technology | answers: How many MW of solar generators that began operating in 2025 were operating in Texas in October 2026 (EIA-860M's latest month held)?
+sentence: In Texas, 21 solar plants of 200 MW or more (each plant's generators read, summed) began operating in 2025 and were still operating in October 2026, 6,442 MW of nameplate capacity in all, in 22 generators (EIA-860M); of all 50 solar generators that began operating in 2025, 8,280 MW
+why: EIA's Preliminary Monthly Electric Generator Inventory (EIA-860M), the operating generators of its latest month held, EIA's technologies Solar Photovoltaic, Solar Thermal without Energy Storage, Solar Thermal with Energy Storage: nameplate MW summed, and the net summer capacity EIA lists for each. Generators under 1 MW (most rooftop solar among them) are not in EIA-860M. Only those whose operating year is 2025: a generator that began operating that year and has retired since is not in this month's list, so the figure is what was added and still runs; a unit added at an older plant carries its own year. The size is each plant (its generators of the rows read, summed)'s nameplate MW as EIA-860M lists it.
+numbers: {"month": "2026-10", "generators": 22, "nameplate_mw": 6442.3, "net_summer_mw": 6442.3, "with_net_summer": 22, "largest_mw": 600.0, "plants": 21, "all_generators": 50, "all_nameplate_mw": 8280.5}
+python all matched: True | 6 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "eia860m_operating_generators", "publisher": "EIA", "license": "public", "read": "2026-11-25"}
+seconds: 0.7
+====================================================================================================
+under | How many MW of solar generators under 5 MW began operating in Arizona in 2025?
+log: research: capacity_by_technology picked (its words: solar, mw) || research: the Python file printed 6 numbers, all matched; Stata not run here (no Stata on this machine)
+id: capacity_by_technology | answers: How many MW of solar generators that began operating in 2025 were operating in Arizona in October 2026 (EIA-860M's latest month held)?
+sentence: In Arizona, 1 solar generator under 5 MW began operating in 2025 and was still operating in October 2026, 0.1 MW of nameplate capacity in all, at 1 plant (EIA-860M); of all 9 solar generators that began operating in 2025, 1,532 MW
+why: EIA's Preliminary Monthly Electric Generator Inventory (EIA-860M), the operating generators of its latest month held, EIA's technologies Solar Photovoltaic, Solar Thermal without Energy Storage, Solar Thermal with Energy Storage: nameplate MW summed, and the net summer capacity EIA lists for each. Generators under 1 MW (most rooftop solar among them) are not in EIA-860M. Only those whose operating year is 2025: a generator that began operating that year and has retired since is not in this month's list, so the figure is what was added and still runs; a unit added at an older plant carries its own year. The size is each generator's nameplate MW as EIA-860M lists it; a plant built as several smaller generators is not counted by a generator's size (asked for plants of a size, each plant's generators are summed).
+numbers: {"month": "2026-10", "generators": 1, "nameplate_mw": 0.1, "net_summer_mw": 0.1, "with_net_summer": 1, "largest_mw": 0.1, "plants": 1, "all_generators": 9, "all_nameplate_mw": 1532.3}
+python all matched: True | 6 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "eia860m_operating_generators", "publisher": "EIA", "license": "public", "read": "2026-11-25"}
+seconds: 0.6
+====================================================================================================
+noop | How many solar generators of 100 MW began operating in Arizona in 2025?
+log: research: capacity_by_technology picked (its words: solar, mw) || research: capacity_by_technology not answered (the question names 100 MW with no "or more" or "or less"; this answer reads a size as a floor or a ceiling)
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question names 100 MW with no "or more" or "or less"; this answer reads a size as a floor or a ceiling.
+seconds: 0.0
+====================================================================================================
+plain | How many MW of solar generators began operating in Arizona in 2025?
+log: research: capacity_by_technology picked (its words: solar, mw) || research: the Python file printed 3 numbers, all matched; Stata not run here (no Stata on this machine)
+id: capacity_by_technology | answers: How many MW of solar generators that began operating in 2025 were operating in Arizona in October 2026 (EIA-860M's latest month held)?
+sentence: 1,532 MW of solar generating capacity (nameplate) in Arizona began operating in 2025 and was still operating in October 2026, 9 generators EIA-860M lists; 1,532 MW net in summer
+why: EIA's Preliminary Monthly Electric Generator Inventory (EIA-860M), the operating generators of its latest month held, EIA's technologies Solar Photovoltaic, Solar Thermal without Energy Storage, Solar Thermal with Energy Storage: nameplate MW summed, and the net summer capacity EIA lists for each. Generators under 1 MW (most rooftop solar among them) are not in EIA-860M. Only those whose operating year is 2025: a generator that began operating that year and has retired since is not in this month's list, so the figure is what was added and still runs; a unit added at an older plant carries its own year.
+numbers: {"month": "2026-10", "generators": 9, "nameplate_mw": 1532.3, "net_summer_mw": 1532.3, "with_net_summer": 9, "largest_mw": 300.0}
+python all matched: True | 3 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "eia860m_operating_generators", "publisher": "EIA", "license": "public", "read": "2026-11-25"}
+seconds: 0.7
+====================================================================================================
+gw | How many GW of utility-scale solar did the US add in 2025?
+log: research: capacity_by_technology picked (its words: solar, mw) || research: the Python file printed 3 numbers, all matched; Stata not run here (no Stata on this machine)
+id: capacity_by_technology | answers: How many MW of solar generators that began operating in 2025 were operating in the US in October 2026 (EIA-860M's latest month held)?
+sentence: 29,709 MW (29.7 GW) of solar generating capacity (nameplate) in the US began operating in 2025 and was still operating in October 2026, 733 generators EIA-860M lists; 29,523 MW net in summer
+why: EIA's Preliminary Monthly Electric Generator Inventory (EIA-860M), the operating generators of its latest month held, EIA's technologies Solar Photovoltaic, Solar Thermal without Energy Storage, Solar Thermal with Energy Storage: nameplate MW summed, and the net summer capacity EIA lists for each. Generators under 1 MW (most rooftop solar among them) are not in EIA-860M. Only those whose operating year is 2025: a generator that began operating that year and has retired since is not in this month's list, so the figure is what was added and still runs; a unit added at an older plant carries its own year.
+numbers: {"month": "2026-10", "generators": 733, "nameplate_mw": 29709.2, "net_summer_mw": 29522.6, "with_net_summer": 733, "largest_mw": 600.0}
+python all matched: True | 3 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "eia860m_operating_generators", "publisher": "EIA", "license": "public", "read": "2026-11-25"}
+seconds: 0.7

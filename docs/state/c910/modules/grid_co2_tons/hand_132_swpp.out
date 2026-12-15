@@ -1,0 +1,17 @@
+eia930:SWPP 2024 hours in the year 8784
+utc	co2_emissions_coal	hours 8184	sum_t 72820786.8013	million_t 72.820787
+utc	co2_emissions_consumed	hours 8184	sum_t 109602997.1834	million_t 109.602997
+utc	co2_emissions_exported	hours 8184	sum_t 2770087.4089	million_t 2.770087
+utc	co2_emissions_generated	hours 8184	sum_t 110280753.8187	million_t 110.280754
+utc	co2_emissions_imported	hours 8184	sum_t 2092330.7737	million_t 2.092331
+utc	co2_emissions_natural_gas	hours 8184	sum_t 36889985.6029	million_t 36.889986
+utc	co2_emissions_oil	hours 8184	sum_t 90837.4104	million_t 0.090837
+utc	co2_emissions_other	hours 8184	sum_t 479144.0041	million_t 0.479144
+local UTC-6	co2_emissions_coal	hours 8184	sum_t 72817024.9896	million_t 72.817025
+local UTC-6	co2_emissions_consumed	hours 8184	sum_t 109597686.0261	million_t 109.597686
+local UTC-6	co2_emissions_exported	hours 8184	sum_t 2770097.2628	million_t 2.770097
+local UTC-6	co2_emissions_generated	hours 8184	sum_t 110273253.9289	million_t 110.273254
+local UTC-6	co2_emissions_imported	hours 8184	sum_t 2094529.3600	million_t 2.094529
+local UTC-6	co2_emissions_natural_gas	hours 8184	sum_t 36886206.0254	million_t 36.886206
+local UTC-6	co2_emissions_oil	hours 8184	sum_t 90837.4104	million_t 0.090837
+local UTC-6	co2_emissions_other	hours 8184	sum_t 479185.5035	million_t 0.479186

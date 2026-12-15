@@ -329,3 +329,135 @@ AVOID = tuple(globals().get("AVOID", ())) + ("each month", "every month", "by mo
 
 # chain 840 (window 2's row BW60): the question the refusal offers for this card, answered as typed (ASKS lists its choices)
 EXAMPLE = 'What was the spot price of Henry Hub natural gas on the latest trading day held, against a year before?'
+
+
+# chain 910 (session 23107, the twelfth thirty's ne04, a bank power trader's "On average over 2025, how much higher was Brent than WTI, in
+# dollars per barrel?", refused for naming two spot prices): the two crudes are sides (engine.sides_named), each read alone, set side by
+# side on the period's mean, or the latest day's price when no period is named, in the same unit. Henry Hub and the products are not sides:
+# their units differ from a barrel's
+SIDES = (("brent",), ("wti", "west texas intermediate", "west texas"))
+
+
+def SIDE_NUMBER(question, meta, n):      # noqa: N802
+    unit = "USD {} " + WHICH[meta["entity"]][1][4:]
+    if "mean_usd" in n:
+        return ("mean_usd", f"Mean spot price over the trading days of {meta['label']}", unit, 2)
+    return ("latest_usd", "Spot price on the latest trading day held", unit, 2)
+
+
+# chain 910 (session 23120, the thirteenth thirty's oe04, a bank power trader's "What did WTI average in the first half of 2025, against the
+# second half?", and oe02, "On how many trading days of 2025 did Henry Hub settle above $4 per MMBtu?", each given the year's mean). A half or a
+# quarter of a year is read as a span of its months: two parts of one year named are set the later against the earlier; one part named is set
+# against the same part a year before, as a span of months is. A count of trading days asked against a level in dollars ("how many ... days
+# ... above $4") is given first, for the period and the period it is set against; the mean follows
+PARTS = {"first half": (1, 6), "second half": (7, 12), "h1": (1, 6), "h2": (7, 12), "first quarter": (1, 3), "second quarter": (4, 6),
+         "third quarter": (7, 9), "fourth quarter": (10, 12), "q1": (1, 3), "q2": (4, 6), "q3": (7, 9), "q4": (10, 12)}
+PART_RE = re.compile(r"\b(" + "|".join(sorted(PARTS, key=len, reverse=True)) + r")\b(?: of(?: the year)?)?(?: ((?:19|20)\d\d))?")
+LEVEL_RE = re.compile(r"\b(above|over|more than|higher than|exceed\w*|below|under|less than|lower than)\s+(?:usd\s*|\$\s*)(\d+(?:\.\d+)?)")
+COUNT_DAYS = re.compile(r"\bhow many (?:\w+ )?(?:trading )?(?:days|sessions)\b|\bnumber of (?:trading )?days\b")
+_period_of_one = period_of
+_compute_period_one = compute_period
+_numbers_one = numbers
+_card_period_one = card_period
+
+
+def _part_span(year, a, b, words):
+    months = [f"{year}-{k:02d}" for k in range(a, b + 1)]
+    return (months[0], months[-1], months, f"the {words} of {year}")
+
+
+def period_of(question):      # noqa: F811
+    q = re.sub(r"[^a-z0-9 ]+", " ", (question or "").lower())
+    found = [(m.group(1), m.group(2)) for m in PART_RE.finditer(q)]
+    if not found:
+        return _period_of_one(question)
+    years = sorted({int(y) for y in re.findall(r"\b((?:19|20)\d\d)\b", q)})
+    named = []
+    for part, y in found:
+        if y:
+            named.append((part, int(y)))
+        elif len(years) == 1:
+            named.append((part, years[0]))
+        else:
+            raise NoData(f"the question names the {part} without one year it belongs to; this answer reads a part of a year it can date")
+    words = {"h1": "first half", "h2": "second half", "q1": "first quarter", "q2": "second quarter", "q3": "third quarter", "q4": "fourth quarter"}
+    named = sorted({(y, PARTS[p], words.get(p, p)) for p, y in named})
+    if len(named) > 2:
+        raise NoData("the question names more than two parts of a year; this answer sets one against another")
+    y, (a, b), w = named[-1]
+    span = _part_span(y, a, b, w)
+    if len(named) == 1:
+        return "span", span
+    y0, (a0, b0), w0 = named[0]
+    return "span", span + (_part_span(y0, a0, b0, w0),)
+
+
+def compute_period(d, ent, per, in_dir, tbl="eia_fuel_spot_prices"):      # noqa: F811
+    kind, key = per
+    if kind == "span" and len(key) == 5:      # two parts named: the earlier is what the later is set against
+        first, last, months, label, other = key
+        rows, meta = _compute_period_one(d, ent, ("span", (first, last, months, label)), in_dir, tbl)
+        p0, p1 = pd.Period(other[0], "M"), pd.Period(other[1], "M")
+        a, b = p0.start_time.strftime("%Y-%m-%d"), p1.end_time.strftime("%Y-%m-%d")
+        g = d[(d["day"] >= a) & (d["day"] <= b)]
+        rows = [r for r in rows if r["role"] == "period"] + [{"role": "period_before", "day": r["day"], "usd": float(r["value"]), "table": tbl,
+                                                               "read": r["retrieved_at"]} for _, r in g.iterrows()]
+        held = {r["day"][:7] for r in rows if r["role"] == "period_before"}
+        if not set(other[2]) <= held:
+            raise NoData(f"the table holds no trading day of {WHICH[ent][0]} in {', '.join(sorted(set(other[2]) - held))}")
+        meta["before"] = other[3]
+        meta["asks"] = f"What was the mean spot price of {WHICH[ent][0]} over {label}, how did it move, and against {other[3]}?"
+    else:
+        rows, meta = _compute_period_one(d, ent, per, in_dir, tbl)
+    return rows, meta
+
+
+_compute_120 = compute
+
+
+def compute(in_dir=None, question=None):      # noqa: F811
+    rows, meta = _compute_120(in_dir, question)
+    q = (question or "").lower()
+    lv = LEVEL_RE.search(q)
+    if "label" in meta and COUNT_DAYS.search(q):
+        if not lv:
+            raise NoData("the question counts days and names no level in dollars; this answer counts the trading days above or below a level named")
+        way = "below" if lv.group(1) in ("below", "under", "less than", "lower than") else "above"
+        for r in rows:
+            r["level_usd"], r["level_way"] = float(lv.group(2)), way
+        meta["level"] = (way, float(lv.group(2)))
+    return rows, meta
+
+
+def numbers(rows):      # noqa: F811
+    out = _numbers_one(rows)
+    if rows and "level_usd" in rows[0] and "days" in out:
+        x, way = rows[0]["level_usd"], rows[0]["level_way"]
+
+        def past(v):
+            return v > x if way == "above" else v < x
+        out["days_past"] = sum(1 for r in rows if r["role"] == "period" and past(r["usd"]))
+        out["days_past_before"] = sum(1 for r in rows if r["role"] == "period_before" and past(r["usd"]))
+    return out
+
+
+def card_period(rows, meta, n):      # noqa: F811
+    out = _card_period_one(rows, meta, n)
+    if meta.get("level"):
+        name, unit, _ = WHICH[meta["entity"]]
+        way, x = meta["level"]
+        lead = (f"{name} settled {way} USD {fmt(x, 2)} {unit[4:]} on {fmt(n['days_past'], 0)} of the {fmt(n['days'], 0)} trading days of {meta['label']}"
+                + (f", against {fmt(n['days_past_before'], 0)} of {fmt(n['days_before'], 0)} in {meta['before']}" if n["days_before"] else ""))
+        rest = out["subtitle"].split(" averaged ", 1)
+        out["subtitle"] = lead + ("; it averaged " + rest[1] if len(rest) == 2 else "")
+    return out
+
+
+PY = PY.replace('''    sys.exit(0)
+''', '''    if "level_usd" in d.columns and d["level_usd"].notna().any():      # session 23120: the trading days past a level named
+        x, way = float(d["level_usd"].dropna().iloc[0]), d["level_way"].dropna().iloc[0]
+        past = (d["usd"] > x) if way == "above" else (d["usd"] < x)
+        print("days_past=%d" % (past & (d["role"] == "period")).sum())
+        print("days_past_before=%d" % (past & (d["role"] == "period_before")).sum())
+    sys.exit(0)
+''', 1)

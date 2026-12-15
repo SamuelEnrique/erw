@@ -422,7 +422,7 @@ const Tiles: React.FC<{ spec: FilmSpec }> = ({ spec }) => {
           <div style={{ position: "absolute", left: 8 * g.K, top: (tall ? 10 : 6) * g.K, fontSize: (tall ? 31 : 25) * g.K, fontWeight: 500, lineHeight: 1, color: P.captions }}>{t.code}</div>
         </div>
       ))}
-      {spec.legend ? (
+      {spec.legend && spec.legend.fall ? (
         <div style={{ position: "absolute", left: x0 + 6, top: gridTop + 5 * h + 10 * g.K, width: w - 10, fontSize: 19 * g.K, lineHeight: 1.2, color: P.ink }}>
           <div style={{ width: 26 * g.K, height: 26 * g.K, background: BLUE, marginBottom: 6 * g.K }} />
           {spec.legend.fall}

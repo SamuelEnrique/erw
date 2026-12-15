@@ -371,3 +371,278 @@ The questions are in `questions_g.md`, committed before any table was opened for
 - **Stills and films:** `tx80_run` (hours added up, June to October), `tx80_bars` (each year's busiest hour, 2019 to 2026).
 
 **Dead in Part G.** q83 (Texas's winter sun), q85 (the sun's best hour), q97 (wind against coal), q92 (closures planned for 2027) and q91 with q94 (new wind, SunZia) failed the panel. q89 was refused by name.
+
+## Part H: the 20 answers (q101 to q120)
+
+The questions are in `questions_h.md`, committed before any table was opened for them. Route 1 is `answers/build_h.py`. Route 2 is `count_csv_h.py`, which recounted 293 figures with the csv module: 0 differ. The answers were scored, then read in round Y6 (`docs/reviews/yearend-2026-12-15/round_y6.md`).
+
+| Q | Finding, short | Q | C | B | P | O | T | To panel? | Panel (Y6) |
+|---|---|---|---|---|---|---|---|---|---|
+| q101 | Christmas Day 2025: wind made 16.4% of the lower 48's power, against 13.6% on other December Thursdays; its energy -1% | y | y | part | y | y | y | yes | T12: dead |
+| q102 | working gas, week of 27 November 2026: 3,834 bcf, +2.3% on the five-year average | part | n | part | n | y | y | no: a trade figure | |
+| q103 | nuclear offline at Christmas 2025, 2.3% of the fleet, against 1.7% in summer 2025 | part | n | n | n | y | y | no: nothing moved | |
+| q104 | 271,488 public charging ports at the end of 2025, +18%; California 27% | y | part | part | n | y | n | no: q105 carries the cars | |
+| q105 | 16.6 battery electric cars per 1,000 people in 2025; California 46.8, ND and MS 2.4 | y | y | part | y | y | n | yes | T7: dead |
+| q106 | regular gasoline in 2026: West Coast $4.99, Gulf Coast $3.40; California $2.01 above Texas | y | y | n | y | y | y | yes | T1: dead |
+| q107 | December jet fuel 0.9% above the other months, 2022 to 2025 | y | y | n | y | y | y | no: nothing moved | |
+| q108 | households under 30% of area median income spend 18% of income on home energy (WA 10%, ME 26%), 2022 | y | y | y | y | part | n | no: LEAD's 2022 figures are old for a year-end post | |
+| q109 | homes heating with electricity | | | | | | | refused: RECS table HC6.1 is not held | |
+| q110 | 4.5 hours without power in 2025, storms included; WV 16.9; about 2 hours a year without major storms since 2015 | y | y | y | y | y | y | yes | T11: R4 3 of 3, 8 of 9 stops |
+| q111 | 426 emergency reports to DOE in 2025 against 622 in 2024 | y | n | part | n | y | part | no: a count of forms | |
+| q112 | 5.18 million homes net metering in 2024, +124% on 2019 | y | part | part | y | y | n | no: 2024 data | |
+| q113 | 87% of household meters smart in 2025, 43% in 2015 | y | part | n | y | y | n | yes | T10: dead |
+| q114 | fossil 1.04 million jobs, solar and wind 490,000; solar 2.9 times coal | y | y | y | y | part | part | yes | T8: R4 2 of 3 |
+| q115 | private power construction $89.7 billion, January to August 2026, +6.1% | part | n | part | n | y | part | no: the trade knows | |
+| q116 | China made 2.3 times the US's electricity in 2024, 0.36 times in 2000 | y | y | part | n | y | n | no: a known story, 2024 data | |
+| q117 | the US 24% of the world's oil and other liquids, 2.6 times Saudi Arabia; crude alone 1.7 times | y | y | y | n | y | part | yes | T3: R4 3 of 3, outsider only |
+| q118 | EIA's November outlook: 18.7 cents a kWh in 2027, +2.8% | y | y | part | y | y | y | yes | T6: R4 3 of 3, stale |
+| q119 | the lower 48's cleanest hour 12 to 1 pm Eastern (300 kg/MWh), dirtiest 6 to 7 am (350) | y | part | y | n | y | n | yes | T4: dead |
+| q120 | wood pellet tonnage | | | | | | | refused: the table holds prices, facilities, employees and feedstock only | |
+
+## The findings kept from Part H: three filmed, one for Samuel's ruling
+
+**H1. Hours without power (q110).**
+- **Finding:** In 2025 the average customer of a utility reporting IEEE figures was without power for 4.5 hours, storms included: 16.9 in West Virginia, 12.7 in Virginia, 10.1 in Michigan, 3.4 in Ohio, 1.1 in Arizona and 0.8 in DC. Leave out the major storms (IEEE's major event days) and the average was 2.1 hours, and between 1.9 and 2.2 in every year from 2015. With them it ran from 3.5 hours (2015) to 11.0 (2024). 2025 was the calmest year since 2016.
+- **The one number:** 4.5 hours, against about 2 without storms.
+- **Why now:** winter storms and the holidays; the year's figure is the newest EIA holds.
+- **Source line:** "Source: EIA-861, distribution system reliability, via ERW (eia861_utility_reliability). SAIDI (IEEE 1366): minutes without power for each customer in a year, shown in hours, each utility weighted by its customers; only utilities that report IEEE figures. Major storms are IEEE's major event days. 2025 is the latest year."
+- **Be careful about:**
+  - a mean, not a typical customer;
+  - one year with storms is weather: the post says both figures;
+  - only utilities that report IEEE figures;
+  - terrain and trees are not in the tables.
+- **Readers:** R4 in 3 of 3 draws, with 8 of 9 stops, the most of any candidate in Part H. One reader would pass it on ("to a colleague working on utility or grid-hardening deals", I d2). The outsider asked for Ohio every draw: it is in the map and the finding.
+- **Stills and films:** `outage_map` (2025, storms included), `outage_run` (every year from 2015, with and without major storms). Still only: `outage_wo_map`.
+- **The map's measures, proposed:**
+  1. Hours without power, storms included: drawn and filmed.
+  2. Hours without power, major storms left out: drawn as a still. West Virginia still leads (8.3), then Mississippi (5.3) and Virginia (4.2). It answers the engineer's "weather, not utilities".
+  3. The change from 2024: not drawn. 2024 was the worst year held (11.0 hours for the US), so a change from it measures two years of weather, not the grid.
+
+**H2. The US share of the world's oil (q117).**
+- **Finding:** From January to June 2026 the United States produced 24.1 million barrels a day of oil and other liquids, 24% of the world's, 2.6 times Saudi Arabia (9.4) and more than Russia (10.5). Crude oil alone: 13.7 million, 17% of the world's crude and 1.7 times Saudi Arabia's 8.1. In 2005 the US produced less than either (8.3, against 10.9 and 9.6); it passed both in 2013, and in 2025 produced more than twice as much as either.
+- **The one number:** a quarter of the world's oil.
+- **Why now:** the year's end; the outsider "would have bet on Saudi Arabia".
+- **Source line:** "Source: EIA, International Energy Statistics, via ERW (eia_world_oil_monthly). Oil and other liquids: crude oil and condensate, natural gas plant liquids, biofuels and refinery gain. Million barrels a day, the mean of each year's months; 2026 is January to June, the latest month held."
+- **Be careful about:** "other liquids". Every professional named it, and the crude figure now answers them. The table ends in June 2026.
+- **Readers:** R4 in 3 of 3 draws, the outsider only; no professional stopped ("old news").
+- **Stills and films:** `oil_run` (2005 to 2025, three producers), `oil_bars` (crude alone, January to June 2026).
+
+**H3. Energy jobs (q114).**
+- **Finding:** In 2025 coal, gas and oil (their fuels and their power plants) employed 1.04 million Americans: oil 545,000, gas 370,000, coal 125,000. Solar and wind power employed 490,000: solar 359,000, wind 130,000. Solar alone employed 2.9 times as many as coal. More people worked in solar than in coal in 38 states and DC; coal led in 12 (AK, AL, IA, IN, KS, KY, MT, ND, OH, PA, WV, WY). 48% of solar's jobs are in construction.
+- **The one number:** 1.04 million against 490,000.
+- **Why now:** the new year's jobs talk; DOE's report of 2026 is the newest.
+- **Source line:** "Source: DOE, US Energy and Employment Report 2026 (jobs in 2025), via ERW (doe_useer_employment). Coal, gas and oil: their fuels and their power plants; solar and wind: power generation. A count of jobs, not of power made; 48% of solar's jobs are in construction."
+- **Be careful about:**
+  - a count of jobs, not of output;
+  - a worker counts in the technology where most of their time goes;
+  - "other fossil fuel" (fuels) is not counted;
+  - the state tables name coal as `coal_electricity` and `coal_fuels`, the US table as `coal`.
+- **Readers:** R4 in 2 of 3 draws, the outsider only. The order of its sentences read as taking a side, so fossil's lead now goes first.
+- **Stills and films:** `jobs_bars` (five sources), `jobs_map` (solar jobs for each coal job, by state).
+- **The map's measures, proposed:**
+  1. Solar jobs for each coal job: drawn and filmed.
+  2. Fossil jobs per 1,000 people: proposed, not drawn. It needs a join to the Census population this chain has not checked state by state.
+  3. Solar jobs added from 2024 to 2025: not drawn. The state tables hold 2025 only.
+
+**For Samuel's ruling: EIA's 2027 household price (q118).** It passed R4 in 3 of 3 draws, the outsider every draw. But the warehouse's newest Short-Term Energy Outlook is that of 10 November 2026, and EIA's December edition is out. A fresh pull of `eia_steo_forecasts` (a connector run, which this chain does not do) would make it current. No still or film.
+
+**Dead in Part H.**
+- Failed the panel: q101 (Christmas and the wind), q105 (electric cars), q106 (gasoline by coast), q113 (smart meters), q119 (the cleanest hour).
+- Refused by name: q109 and q120.
+- Not sent to the panel, for the reasons in the table: the other answers.
+
+## Part I: the 20 answers (q121 to q140)
+
+The questions are in `questions_i.md`, committed before any table was opened for them. Route 1 is `answers/build_i.py`. Route 2 is `count_csv_i.py`, which recounted 78 figures with the csv module: 0 differ. Eighteen were answered and two refused by name (the commit of the answers says 17 and 3; `progress_c920.md` records the correction). The nine for the panel were chosen before the round (`batch7.md`); the six tests below were written into this table after it. The answers were read in round Y7 (`docs/reviews/yearend-2026-12-15/round_y7.md`).
+
+| Q | Finding, short | Q | C | B | P | O | T | To panel? | Panel (Y7) |
+|---|---|---|---|---|---|---|---|---|---|
+| q121 | WTI from January to 8 December 2026 $87.13 a barrel, +32.1% on 2025; dearest day 7 April ($114.58) | y | part | part | n | y | y | yes | T3: dead |
+| q122 | Henry Hub 2026 $3.39, -3.0%; its dearest day 23 January ($30.72) | part | n | y | n | y | part | yes | T4: dead, the outsider "cannot say" |
+| q123 | gasoline cheaper at Christmas than in the summer before in 25 of 35 years; 2025 $2.85 against $3.14 | y | y | y | y | y | y | yes | T6: R4 3 of 3, outsider only |
+| q124 | the household kWh from January to September 2026: HI 46.6 cents, ND 12.6, the US 18.2 | y | y | n | y | y | n | no: a known ranking | |
+| q125 | gasoline use 2026 -1.7% on 2025, -5.9% on 2019 | y | part | part | y | y | n | no: nothing moved | |
+| q126 | propane in winter 1.7 times summer, 2017 to 2021 | y | y | n | y | y | n | no: the series ends in 2021 | |
+| q127 | last winter's quietest day was Christmas, 10.0 million MWh, 16% below the median day; busiest 27 January, 14.5 | y | y | part | y | y | y | yes | T1: R4 3 of 3, outsider only |
+| q128 | the average home used 1,162 kWh in July, 893 in December | y | y | part | y | y | part | no: q127 holds the season | |
+| q129 | homes spent 1.9 times as much heating as cooling (RECS 2020) | y | y | y | y | y | n | no: 2020 data | |
+| q130 | the poorest households spent 16.1% of income on home energy in 2022, those at 150% of area median or more 1.4%; $1,999 against $2,813 | y | y | y | y | y | part | yes | T7: R4 3 of 3, 6 of 9 stops, 2 pass-ons |
+| q131 | 211 coal plants, 181.8 GW, still running in 40 states | part | n | part | n | y | part | yes, with q132 | T8: dead |
+| q132 | coal units 46 years old on average, gas 26 | y | y | part | n | y | n | with q131 | T8: dead |
+| q133 | dams made 6.3% less than the decade's average, January to September 2026 | y | n | n | n | y | n | no: nothing moved | |
+| q134 | wind made 58.5% of the electricity made in Iowa in 2025, 10.4% across the US; ten states a quarter or more | y | y | y | n | y | part | yes | T10: R4 3 of 3, outsider only |
+| q135 | wind and sun made over a third of the lower 48's power in 137 hours of 2026, 28 in the same hours of 2025 | part | n | part | n | part | y | yes | T11: dead, the outsider "cannot say" |
+| q136 | power plants' CO2 2026 -1.5% | y | n | n | n | y | y | no: a small move | |
+| q137 | the US a net exporter of oil and fuels, 4,228 thousand barrels a day, January to July 2026 | y | part | part | n | y | n | yes | T12: dead |
+| q138 | PJM's energy prices | | | | | | | refused: no public table holds them; pjm_rpm_capacity_prices is internal | |
+| q139 | Nevada's solar made 4,931 kWh for each resident in 2025; the US 1,151 | part | part | part | n | y | n | no: q134 carries the states | |
+| q140 | electricity use per person, China against India | | | | | | | refused: no table holds either country's population | |
+
+## The findings kept from Part I: three filmed, one a still
+
+**I1. Home energy as a share of income (q130).**
+- **Finding:** In 2022 the poorest American households, those under 30% of their area's median income, spent 16.1% of their income on home energy. Households at 150% of their area's median income or more spent 1.4%. In dollars the gap is small: $1,999 a year against $2,813. By state, the poorest spent from 26.4% in Maine to 9.7% in Washington, and from $1,325 a year (Washington) to $3,292 (Alaska).
+- **The one number:** 16.1%, against 1.4%.
+- **Why now:** winter bills, and help with heating paid in the cold months.
+- **Source line:** "Source: DOE, Low-Income Energy Affordability Data (LEAD), 2022, the latest year held, via ERW (doe_lead_energy_burden). Home energy: electricity, gas and other home fuels. Each group's yearly energy cost over its income, the 50 states and DC; a household's group is its income against the median of its area."
+- **Be careful about:**
+  - 2022 is the newest year LEAD holds; the post says it;
+  - the top group is 150% of area median and over (35.0 million households), not "the rich";
+  - each share is the group's summed cost over its summed income, not a mean of shares.
+- **Readers:** R4 in 3 of 3 draws, with 6 of 9 stops, the most in Part I, and the only candidate two readers would pass on (both outsiders, "to the school social worker", O d2 and O d3).
+- **Stills and films:** `burden_bars` (six income groups), `burden_map` (the poorest's share, each state). Still only: `burden_cost_map`.
+- **The map's measures, proposed:**
+  1. The poorest's share of income: drawn and filmed.
+  2. The poorest's dollars a year: drawn as a still. It shows why the share differs: Alaska pays the most dollars, Maine the largest share.
+  3. The gap between the poorest's share and the top group's, each state: not drawn. Part I counted only the poorest group state by state.
+
+**I2. Christmas, the quietest day of last winter (q127).**
+- **Finding:** From 1 December 2025 to 28 February 2026, the lower 48 states used the least electricity on Christmas Day: 10.0 million MWh, 16% less than the median winter day (11.9 million). The busiest day was 27 January 2026, 14.5 million, 21% above the median.
+- **The one number:** 16% less on Christmas Day.
+- **Why now:** Christmas.
+- **Source line:** "Source: EIA, Hourly Electric Grid Monitor (EIA-930), daily demand of the lower 48 states, via ERW (eia930_daily_demand). Each day as EIA counts it, 1 December 2025 to 28 February 2026; the median day is the middle of the 90."
+- **Be careful about:** one winter; a day as EIA counts it, not a calendar day in every time zone; "the median winter day", not "typical".
+- **Readers:** R4 in 3 of 3 draws, the outsider only; no professional stopped ("a holiday is quiet").
+- **Stills and films:** `xmas_run` (the 90 days, with the median day dashed), `xmas_bars` (Christmas, the median day, 27 January).
+
+**I3. Gasoline at Christmas against the summer (q123).**
+- **Finding:** In 25 of the 35 years from 1991 to 2025, regular gasoline cost less in the second half of December than in the summer months (June to August) before. The median gap was 6.4%. In 2025: $2.85 at Christmas against $3.14 in summer, 29 cents (9.2%) less.
+- **The one number:** 25 of 35 years.
+- **Why now:** the drive home for Christmas.
+- **Source line:** "Source: EIA, weekly retail price of regular gasoline, US average, via ERW (eia_retail_fuel_prices). Christmas: the weeks dated 15 to 31 December; summer: the weeks of June to August of the same year. Dollars a gallon, not adjusted for inflation."
+- **Be careful about:** a seasonal pattern (summer blends, driving season), not a forecast; dearer at Christmas in 10 years, 2020 and 2021 among them.
+- **Readers:** R4 in 3 of 3 draws, the outsider only.
+- **Stills and films:** `gas_xmas_run` (every year from 1991, both prices), `gas_xmas_bars` (summer and Christmas 2024 and 2025).
+
+**I4. Wind's share by state (q134), a still.**
+- **Finding:** In 2025 wind made 58.5% of the electricity made in Iowa, then South Dakota (58.2%), Kansas (47%) and Oklahoma (41%). Ten states made a quarter or more of their electricity from wind; across the US, 10.4%.
+- **The one number:** 58.5%.
+- **Why now:** the year's end; 2025 is the newest whole year.
+- **Source line:** "Source: EIA-923, net generation by state, all sectors, 2025, via ERW (eia_state_generation_monthly). Wind's share of the electricity made in each state, not of what it uses. Grey: no wind generation reported in every month of 2025."
+- **Be careful about:** made, not used (EIA-923 counts what the plants in a state make); California is left out of the words (its renewables are mostly solar).
+- **Readers:** R4 in 3 of 3 draws, the outsider only ("huh, really?", O d1).
+- **Stills:** `wind_map` (44 states with wind held all year, 7 grey), `wind_bars` (the US, then the ten states at a quarter or more). No film: three candidates take the films.
+- **The map's measures, proposed:**
+  1. Wind's share of the electricity made in the state: drawn.
+  2. Wind's share by bars, the ten states over a quarter and the US: drawn as the second still. Not a map, but it names the ten.
+  3. Wind's MWh for each resident: proposed, not drawn. It needs a join to the Census population that this chain has not checked state by state.
+
+**Dead in Part I.**
+- Failed the panel: q121 (oil), q122 (Henry Hub), q131 and q132 (coal), q135 (hours over a third), q137 (net exporter).
+- Refused by name: q138 and q140.
+- Not sent to the panel, for the reasons in the table: the other answers.
+
+# Part J: the next twenty (q141 to q160), scored and kept (session 25001, 15 December 2026)
+
+## Part J: the 20 answers (q141 to q160)
+
+The questions are in `questions_j.md`, committed before any table was opened for them. Route 1 is `answers/build_j.py`. Route 2 is `count_csv_j.py`, which recounted 62 figures with the csv module: 0 differ. Eighteen were answered and two refused by name. The nine for the panel were chosen before the round (`batch8.md`, registered in `preregistered_y8.md`); as in Part I, the six tests below were written into this table after it. The answers were read in round Y8 (`docs/reviews/yearend-2026-12-15/round_y8.md`).
+
+| Q | Finding, short | Q | C | B | P | O | T | To panel? | Panel (Y8) |
+|---|---|---|---|---|---|---|---|---|---|
+| q141 | the emergency oil reserve 267 million barrels in the week to 4 December 2026, the least of any week since EIA's weekly count began (20 August 1982); 638 million at the end of 2020, 727 million at its fullest (1 January 2010) | y | part | y | n | y | y | yes | T1: **R0 survives**, R4 3 of 3, 9 of 9 stops, 8 pass-ons |
+| q142 | crude stocks outside the reserve 425 million barrels, 0.8% under the five-year average | part | n | n | n | y | part | no: a small move | |
+| q143 | distillate stocks 112.7 million barrels, 5.4% under the five-year average and under each of the five years | part | part | part | n | y | y | yes | T3: dead, no reader stopped |
+| q144 | refineries ran 91.0% full in December against 92.0% in summer, 2011 to 2025 | n | n | part | n | part | part | no: a trade figure | |
+| q145 | ethanol made January to July 2026 1,096 thousand barrels a day, +3.0%, the most from 2011 | n | n | part | n | y | n | no: a trade figure | |
+| q146 | Gulf Coast jet fuel $3.53 a gallon wholesale, +65.8% on the same days of 2025; diesel +68.0% | part | part | part | n | y | part | yes | T4: dead (the outsider never stopped); every professional stopped |
+| q147 | weekly gasoline sold over Thanksgiving | | | | | | | refused: no table holds weekly product supplied | |
+| q148 | the lower 48's quietest day of 2026, 3 May (405 GW on average), its busiest 2 July (637 GW) | y | y | part | y | part | n | no: no reason now; Christmas holds the season (q127) | |
+| q149 | electricity bought January to September 2026 +10.8% on 2016; businesses +14.0%, homes +10.0%, factories +7.7% | y | part | part | n | y | part | yes | T6: dead, no reader stopped |
+| q150 | the household price in 2025: summer 17.47 cents a kWh against winter 16.48 | y | y | part | y | y | n | no: q124 and item 2 hold the price | |
+| q151 | Virginia's business electricity +3.7% against the US's +4.0%; 5.7% of the country's | part | n | y | part | y | part | yes | T7: dead (the outsider never stopped); every professional stopped, six pass-ons |
+| q152 | coal mined January to August 2026 -2.2% on 2025, -55% on 2008, energy content; only 2024 lower in 54 years | part | part | part | n | y | n | yes | T8: dead, no reader stopped |
+| q153 | geothermal in 7 states; California 70% of it (5.3% of its power), Nevada 24% (8.3%); the US 0.35% | y | part | y | n | part | n | yes | T10: dead, no reader stopped |
+| q154 | the largest plant switched on in 2026, SunZia Wind South (New Mexico) 2,561 MW | part | n | y | n | y | y | yes | T11: dead (the outsider never stopped) |
+| q155 | batteries switched on in 2026 hold 2.7 hours, against 2.9 in 2021; 4.2 times the power | n | n | part | n | part | n | no: a trade figure | |
+| q156 | wind farms still running are about 10 years old, weighted by size; the oldest from 1981 | y | part | y | n | y | n | no: no reason now | |
+| q157 | Canada sent the US a net 20.6 million MWh, January to November 2026, against 7.1 million in 2025 | part | n | part | n | y | n | yes | T12: dead (the outsider never stopped) |
+| q158 | gas to Mexico by pipeline 1.90 Tcf, LNG 4.73 Tcf; since 2016 the pipeline 1.9 times, LNG 43 times | n | n | part | n | part | n | no: a trade figure | |
+| q159 | heating degree days last winter 2,362, 2.2% under the winter before | y | y | n | y | y | part | no: nothing moved | |
+| q160 | households helped with heating bills (LIHEAP) | | | | | | | refused: no table holds energy assistance | |
+
+## The finding kept from Part J: one, filmed
+
+**J1. The emergency oil reserve at its lowest since EIA's weekly count began (q141).**
+- **Finding:** In the week to 4 December 2026 the Strategic Petroleum Reserve held 267 million barrels of crude oil. That is less than in any week since EIA's weekly count began, on 20 August 1982, when it held 270.5 million. In March 2026 it held 415 million, so 148 million barrels (36%) were drawn out in under nine months. At the end of 2020 it held 638 million; at its fullest, the week of 1 January 2010, 727 million (now 37% of that).
+- **The one number:** 267 million barrels.
+- **Why now:** winter, and the year's end. The fall is this year's: it began in the week to 27 March.
+- **Source line:** "Source: EIA, Weekly Petroleum Status Report, crude oil in the Strategic Petroleum Reserve at the end of each week, 20 August 1982 (the first week EIA reports) to 4 December 2026, via ERW (eia_petroleum_stocks_weekly)."
+- **Be careful about:**
+  - The table gives no cause, and the post names none. Eight readers of nine asked why; the honest answer is when (since March), not why.
+  - "Since 1982" means since EIA's weekly count began. The table holds no week before 20 August 1982, so the post says nothing of the years before.
+  - The table ends with the week to 4 December (retrieved 10 December). EIA's reports of 16 and 23 December will add two weeks before a post on 21 December. The figures need that refresh, which needs Samuel's word (this chain runs no connector).
+- **Readers:** R0 (all three readers in draw 1 stopped and said it correctly) and R4 in 3 of 3 draws. Nine stops of nine and eight pass-ons: "to my husband on the drive" (O d1), "to our oil and midstream colleagues" (I d1).
+- **Stills and films:**
+  - `spr_run`: every week from 1982, with today's level dashed and "lower than every week since August 1982".
+  - `spr_bars`: four bars, at its fullest (January 2010), the end of 2020, March 2026 and 4 December 2026, with "148 million barrels drawn out since March".
+- **The map: none.** The table holds the reserve as one US figure, and no public table holds how much oil sits at each of its sites. Measures proposed, none drawable:
+  1. barrels at each site;
+  2. barrels drawn by site this year;
+  3. each site's share of the whole.
+
+**Dead in Part J.**
+- **Failed the panel:**
+  - q143 (distillate), q149 (use against 2016), q152 (coal) and q153 (geothermal): no reader stopped.
+  - q146 (jet fuel), q151 (Virginia), q154 (SunZia) and q157 (Canada): professionals only.
+- **For the trade:** q151 and q146 are offered on the review page. Every professional stopped for both in every draw.
+- **Refused by name:** q147 and q160.
+- **Not sent to the panel:** the other answers, for the reasons in the table.
+
+## Part K: the 20 answers (q161 to q180)
+
+The questions are in `questions_k.md`, committed before any table was opened for them. Route 1 is `answers/build_k.py`. Route 2 is `count_csv_k.py`, which recounted 88 figures with the csv module: 0 differ. All twenty were answered; none was refused. The nine for the panel were chosen before the round (`batch9.md`, registered in `preregistered_y9.md`). The answers were read in round Y9 (`docs/reviews/yearend-2026-12-15/round_y9.md`).
+
+| Q | Finding, short | Q | C | B | P | O | T | To panel? | Panel (Y9) |
+|---|---|---|---|---|---|---|---|---|---|
+| q161 | regular gasoline in 2026: $2.78 (week of 12 January) to $4.50 (week of 11 May), 62% apart; in 2025, 15% | y | y | part | y | y | n | no: q129 and Part I hold the gallon | |
+| q162 | diesel last cheaper than regular in the week of 24 August 2015; in 322 of 1,708 weeks since 1994; in the week of 7 December 2026, $5.29 against $3.46 | y | part | y | part | y | part | yes | T8: dead (professionals only, the engineer) |
+| q163 | gasoline stocks about 25 days of use, as in the same week of 2019 | part | part | n | n | y | n | no: nothing moved | |
+| q164 | from 2016 to 2026 (January to September) the household kWh +45%, the gallon of regular +81% | y | y | y | y | y | n | yes | T10: dead (outsiders only); the start year decides it: from 2001 to 2025, the gallon rose more from 12, the kilowatt-hour from 13 |
+| q165 | in 22 of 51 a home used more in winter than in summer; ND +70%; the US -11% | y | part | y | y | part | y | yes | T6: dead (the engineer only) |
+| q166 | in 39 of 51 a home used less in 2025 than in 2015; the US -3.0% (10,491 against 10,816 kWh) | y | part | y | y | y | n | yes | T7: dead, no reader stopped |
+| q167 | the emergency oil reserve about 13 days of total use; 136 days of the crude oil the US imports net (the US a net exporter in all 48 weeks of 2026) | y | y | y | n | y | y | yes | T3: **R0 survives**, R4 3 of 3, 9 of 9 stops; "days of total use" faulted by every professional, mended |
+| q168 | 23 states set a record month of electricity made in 2026 | part | n | part | n | part | part | no: a list | |
+| q169 | made over sold, 2025: WY 2.6 times, DC 0.02; the US 1.08 | part | part | part | n | part | n | no: no reason now | |
+| q170 | gas and coal 52% of the lower 48's power at noon against 58% at 7 pm Central, December 2025 | part | n | part | n | part | part | no: a trade figure | |
+| q171 | 33 of the 94 nuclear units running first ran in 1976 or before; oldest Nine Mile Point (1969), newest Vogtle (2024) | y | part | part | n | y | n | yes (asked as 96, mended to 94) | T11: dead |
+| q172 | 20% of the 1,401 GW running first ran in 1976 or before | part | n | part | n | y | n | no: q171 holds the age | |
+| q173 | the oldest generator running: Whiting, Wisconsin, water power, 1891; not water, Wakefield, Nebraska, 1915 | y | n | part | n | y | n | no: a curiosity, no reason now | |
+| q174 | dry gas produced January to August 2026 a record of 54 years, +4.7% on 2025 | part | n | part | n | y | part | yes | T12: dead, no reader stopped |
+| q175 | nuclear 596 against coal 523 million MWh, January to September 2026 (+14%) | y | n | part | n | y | part | no: q176 holds the year's turn | |
+| q176 | wind and utility solar 655 against nuclear 596 billion kWh, January to September 2026 (+10%): the first such year since 2001 | y | part | y | n | y | y | yes | T1: dead for the public (no outsider stopped); **every professional stopped in every draw, six pass-ons: for the trade** |
+| q177 | ERCOT day-ahead by Central hour, December 2025: cheapest 14:00 ($18), dearest 17:00 ($51) | part | part | part | n | part | y | yes | T4: dead ("Cannot say for sure", O d1) |
+| q178 | Texas's wind farms 16.0 GW at night against 10.5 GW by day (+52%) in 2026 | y | n | y | n | y | n | no: no reason now | |
+| q179 | oil made 74.9% of Hawaii's power; 7 states over 1%; Hawaii 36% of the country's oil power | y | n | part | n | y | n | no: no reason now | |
+| q180 | water power: WA 63.6% the only state at half or more; the US 5.5% | y | n | part | n | y | n | no: no reason now | |
+
+## The findings kept from Part K: one for the trade, filmed, and J1's second line
+
+**K1 (for the trade). Wind and solar farms out-made nuclear plants (q176).**
+- **Finding:** From January to September 2026, US wind farms and utility-scale solar farms made 655 billion kWh, and nuclear plants 596 billion: 10% more. In no other year from 2001 did they make more over those months; in 2025 they made 2% less. In 2016 they made 192 billion, about a third of nuclear's.
+- **The one number:** 655 billion kWh (against 596).
+- **Why now:** the year's end; the first nine months of 2026 are the newest EIA gives by state, and the turn is this year's.
+- **Source line:** "Source: EIA, electricity data (EIA-923), net generation, US, all sectors: wind and utility-scale solar (rooftop solar not counted) against nuclear, January to September of each year 2001 to 2026, via ERW (eia_state_generation_monthly)."
+- **Be careful about:**
+  - "First" holds only for farms. With rooftop solar counted, wind and solar made 651 billion in January to September 2025 against nuclear's 589, so they were already ahead then. The title and the films say "farms" for that reason; a post must not say "wind and solar" alone.
+  - "Since at least 2001": the table holds no year before 2001.
+  - January to September only: October to December are not yet in the table, and nuclear's autumn refuelling and solar's short days both fall then. The post says nothing of the whole year.
+  - Net generation, all sectors: the EIA-923 state totals, not capacity.
+- **Readers:** dead for the public in round Y9 (no outsider stopped in any draw). Every professional (investor and engineer) stopped in every draw, with six pass-ons. Offered for the trade, as Part I's and Part J's trade items were.
+- **Stills and films:**
+  - `windsun_run`: every year from 2001, wind and solar farms against nuclear, with "2026: 10% more than nuclear" where the lines cross.
+  - `windsun_bars`: three bars, nuclear 2026, wind and solar farms 2016 and 2026, with "in 2016, about a third of nuclear's".
+- **The map: none.** Measures proposed:
+  1. each state's wind and solar farms against its nuclear plants, January to September 2026;
+  2. the change in each state's wind and solar share since 2016;
+  3. the states with no nuclear plant.
+  None is drawn. The finding is a national total, and a state map would say something else: most states have no nuclear plant, so measure 1 is empty or infinite in most tiles.
+
+**J1's second line (q167, from round Y9's T3).** The reserve's 267 million barrels hold about 13 days of all the oil the US uses. Every professional faulted "days of total use": the US exported more oil than it imported in all 48 weeks of 2026 (4.0 million barrels a day net). What the reserve stands against is lost imports. Of crude oil alone the US imported a net 2.0 million barrels a day, and 267 million barrels hold about 136 days of that. The second line for J1 is "about 136 days of the crude oil the US imports, net of what it exports"; the 13 days are not offered. It has no films of its own: J1's films carry the level.
+
+**Dead in Part K.**
+- **Failed the panel:**
+  - q166 (homes use less) and q174 (gas record): no reader stopped.
+  - q165 (winter homes), q162 (diesel), q171 (nuclear units) and q177 (Texas by hour): one reader, or professionals only.
+  - q164 (the gallon against the kWh): outsiders stopped, but whether the gallon or the kilowatt-hour rose more depends on the start year (from 2001 to 2025, the gallon rose more from 12 start years, the kilowatt-hour from 13), so it is not offered.
+- **Not sent to the panel:** the other answers, for the reasons in the table.

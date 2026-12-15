@@ -1,5 +1,5 @@
 # Chain 920, q81: Did Texas use more electricity in the first two weeks of this December than in the same days of last December?
-# Built by docs/state/c920/answers/build_g.py, 2026-12-15T13:45:33Z
+# Built by docs/state/c920/answers/build_g.py, 2026-12-15T14:38:10Z
 # Careful: ERCOT's balancing area in EIA-930, EIA's daily totals, 1 to 13 December of each year (the table's last day is 2026-12-13). The weather does most of any two weeks.
 # eia930_daily_demand: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261214T170853Z-github (2026-12-14T17:08:53Z); that run's own header of the table follows
 # eia930_daily_demand: Retrieved: 20261214T162116Z (UTC) by warehouse/connectors/eia930_daily_demand.py --days 5 (330 rows pulled this run and merged; the earlier days as the earlier runs wrote them)

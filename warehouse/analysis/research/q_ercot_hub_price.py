@@ -424,3 +424,452 @@ YEAR_SIDES = True
 # chain 910 (session 23036, the fifth thirty's ga01): "how much cheaper was day-ahead power at the West hub than at the North hub" names a price
 # by its comparative; the engine sets the two hubs side by side on the mean the question names (engine.THAN)
 MATCH = MATCH[:2] + [tuple(MATCH[2]) + ("cheaper", "dearer", "more expensive", "less expensive", "costlier", "pricier")]
+
+
+# chain 910 (session 23110, the twelfth thirty's nf05): a load zone is the zone price answer's (q_ercot_zone_price); this answer reads hubs
+AVOID = tuple(AVOID) + ("load zone", "load-zone", " zones ")
+
+
+# chain 910 (session 23111, the twelfth thirty's na02, a battery operator's "On how many days of 2025 did the day-ahead price at ERCOT's South
+# hub go above $250/MWh in at least one hour?", refused at the pick for "how many days"): the days are counted when the question names a
+# level in dollars, or below zero. A day is a Central prevailing day (the operating day) holding at least one day-ahead hour, or one
+# real-time 15-minute interval, past the level; the days of the period held are counted beside. A count of days with no level is refused
+CONDITIONS_READ = tuple(CONDITIONS_READ) + (r"how many days", r"number of days")
+DAYS_ASKED = re.compile(r"\b(?:on )?how many (?:separate |calendar |operating )?days\b|\bnumber of days\b|\bhow many of the days\b")
+_compute_one = compute
+_numbers_one = numbers
+_card_one = card
+
+
+def _day(utc):
+    return pd.Timestamp(utc).tz_convert(TZ).strftime("%Y-%m-%d")
+
+
+def compute(in_dir=None, question=None):      # noqa: F811
+    rows, meta = _compute_one(in_dir, question)
+    meta["days"] = bool(DAYS_ASKED.search((question or "").lower()))
+    if meta["days"] and meta.get("above") is None and not meta.get("negative"):
+        raise NoData("the question counts days and names no level in USD per MWh; this answer counts the days with a price above a level named in "
+                     "dollars, or below zero")
+    if meta["days"]:
+        for r in rows:
+            r["day_central"] = _day(r["interval_start_utc"])
+    return rows, meta
+
+
+def numbers(rows):      # noqa: F811
+    out = _numbers_one(rows)
+    if rows and "day_central" in rows[0]:
+        x = rows[0].get("threshold_usd")
+
+        def past(v):
+            return v > x if x is not None else v < 0
+        d = [r for r in rows if r["market"] == "day-ahead"]
+        r_ = [r for r in rows if r["market"] == "real-time"]
+        out.update({"days_held": len({r["day_central"] for r in d}),
+                    "dam_days_past": len({r["day_central"] for r in d if past(r["usd_mwh"])}),
+                    "rtm_days_past": len({r["day_central"] for r in r_ if past(r["usd_mwh"])})})
+    return out
+
+
+def card(rows, meta, n):      # noqa: F811
+    out = _card_one(rows, meta, n)
+    if meta.get("days"):
+        lvl = (f"above USD {fmt(meta['above'], 0 if float(meta['above']).is_integer() else 2)} per MWh" if meta.get("above") is not None else "below zero")
+        hours = n["dam_hours_above"] if meta.get("above") is not None else n["dam_hours_negative"]
+        first = (f"In {meta['label']}, the day-ahead price at {meta['words']} was {lvl} in at least one hour on {fmt(n['dam_days_past'], 0)} of the "
+                 f"{fmt(n['days_held'], 0)} days held ({fmt(hours, 0)} hours in all), and the real-time price in at least one 15-minute interval on "
+                 f"{fmt(n['rtm_days_past'], 0)} day{'' if n['rtm_days_past'] == 1 else 's'}")
+        if meta.get("lead") == "rtm":
+            first = (f"In {meta['label']}, the real-time price at {meta['words']} was {lvl} in at least one 15-minute interval on "
+                     f"{fmt(n['rtm_days_past'], 0)} of the {fmt(n['days_held'], 0)} days held, and the day-ahead price in at least one hour on "
+                     f"{fmt(n['dam_days_past'], 0)} day{'' if n['dam_days_past'] == 1 else 's'}")
+        out["subtitle"] = first
+        out["why"] = ("A day is ERCOT's operating day on Central prevailing time; it is counted when it holds at least one price past the level. "
+                      + out["why"])
+    return out
+
+
+PY = PY + '''if "day_central" in d.columns:
+    x = float(d["threshold_usd"].dropna().iloc[0]) if "threshold_usd" in d.columns and d["threshold_usd"].notna().any() else None
+    past = (d["usd_mwh"] > x) if x is not None else (d["usd_mwh"] < 0)
+    print("days_held=%d" % d.loc[d["market"] == "day-ahead", "day_central"].nunique())
+    print("dam_days_past=%d" % d.loc[past & (d["market"] == "day-ahead"), "day_central"].nunique())
+    print("rtm_days_past=%d" % d.loc[past & (d["market"] == "real-time"), "day_central"].nunique())
+'''
+
+
+# chain 910 (session 23111, the eleventh thirty's ma08 and the same question of na02 in hours): a count of hours below zero or above a level,
+# asked of the day-ahead price alone, led with the real-time counts and gave the day-ahead count last. It now leads with the day-ahead count
+_card_two = card
+
+
+def card(rows, meta, n):      # noqa: F811
+    out = _card_two(rows, meta, n)
+    if meta.get("days") or meta.get("lead") != "dam" or not (meta.get("negative") or meta.get("above") is not None):
+        return out
+    w, lab = meta["words"], meta["label"]
+    if meta.get("negative"):
+        lvl, dh, ri, rh, rm = ("below zero", n["dam_hours_negative"], n["rtm_negative_intervals"], n["rtm_hours_any_negative"], n["rtm_hours_mean_negative"])
+        it = "below zero"
+    else:
+        x = fmt(meta["above"], 0 if float(meta["above"]).is_integer() else 2)
+        lvl, dh, ri, rh, rm = (f"above USD {x} per MWh", n["dam_hours_above"], n["rtm_intervals_above"], n["rtm_hours_any_above"], n["rtm_hours_mean_above"])
+        it = "above it"
+    out["subtitle"] = (f"In {lab}, the day-ahead price at {w} was {lvl} in {fmt(dh, 0)} of its {fmt(n['dam_hours'], 0)} hours; the real-time price was "
+                       f"{it} in {fmt(ri, 0)} of its {fmt(n['rtm_intervals'], 0)} 15-minute intervals: {fmt(rh, 0)} clock hours held at least one such "
+                       f"interval, and in {fmt(rm, 0)} the hour's mean was {it}")
+    return out
+
+
+# chain 910 (session 23123, the thirteenth thirty's oa02, a battery operator's "In 2025, how many hours at ERCOT's South hub had a real-time
+# price below zero while the day-ahead price for that hour was above $20/MWh?", given the year's hours below zero with the day-ahead
+# condition left out). Real time below zero joined to the same hour's day-ahead price above a level ("while", "when", "and", "with", "as",
+# "but", "yet", in either order) is counted as joined: the clock hours whose day-ahead price was above the level and whose real-time mean was
+# below zero, and those holding at least one 15-minute interval below zero. The count leads; the period's sentence follows
+JOINT = re.compile(r"real[- ]?time[^.?]{0,60}?(?:below zero|negative|under zero|less than zero)[^.?]{0,30}?\b(?:while|when|whereas|and|with|as|but|yet)\b"
+                   r"[^.?]{0,40}?day[- ]?ahead[^.?]{0,40}?\b(?:above|over|more than|higher than|exceed\w*)\s+(?:usd\s*|\$\s*)?(\d[\d,]*(?:\.\d+)?)|"
+                   r"day[- ]?ahead[^.?]{0,40}?\b(?:above|over|more than|higher than|exceed\w*)\s+(?:usd\s*|\$\s*)?(\d[\d,]*(?:\.\d+)?)[^.?]{0,40}?"
+                   r"\b(?:while|when|whereas|and|with|as|but|yet)\b[^.?]{0,40}?real[- ]?time[^.?]{0,60}?(?:below zero|negative|under zero|less than zero)")
+_compute_123 = compute
+_numbers_123 = numbers
+_card_123 = card
+
+
+def compute(in_dir=None, question=None):      # noqa: F811
+    rows, meta = _compute_123(in_dir, question)
+    m = JOINT.search((question or "").lower())
+    if m:
+        x = float((m.group(1) or m.group(2)).replace(",", ""))
+        for r in rows:
+            r["joint_dam_above_usd"] = x
+        meta["joint"] = x
+    return rows, meta
+
+
+def numbers(rows):      # noqa: F811
+    out = _numbers_123(rows)
+    if rows and rows[0].get("joint_dam_above_usd") is not None:
+        x = rows[0]["joint_dam_above_usd"]
+        dam_above = {r["interval_start_utc"][:13] for r in rows if r["market"] == "day-ahead" and r["usd_mwh"] > x}
+        r_ = [r for r in rows if r["market"] == "real-time"]
+        means = hour_means(r_)
+        out.update({"joint_dam_above_usd": x, "joint_dam_hours_above": len(dam_above),
+                    "joint_hours_mean_negative": sum(1 for h in dam_above if means.get(h, 0) < 0),
+                    "joint_hours_any_negative": len({r["interval_start_utc"][:13] for r in r_ if r["usd_mwh"] < 0} & dam_above)})
+    return out
+
+
+def card(rows, meta, n):      # noqa: F811
+    out = _card_123(rows, meta, n)
+    if meta.get("joint") is None or "joint_hours_mean_negative" not in n:
+        return out
+    x = fmt(n["joint_dam_above_usd"], 2)
+    lead = (f"In {meta['label']}, at {meta['words']}, the real-time price averaged below zero in {fmt(n['joint_hours_mean_negative'], 0)} clock "
+            f"hour{'' if n['joint_hours_mean_negative'] == 1 else 's'} whose day-ahead price was above USD {x} per MWh, and fell below zero in at "
+            f"least one 15-minute interval in {fmt(n['joint_hours_any_negative'], 0)}, of the {fmt(n['joint_dam_hours_above'], 0)} hours priced "
+            f"above USD {x} day-ahead. ")
+    out["subtitle"] = lead + out["subtitle"][0].upper() + out["subtitle"][1:]
+    out["why"] += (" Joined hours: an hour counts when its day-ahead price, for the hour beginning at that time, was above the level named and "
+                   "its four 15-minute real-time prices averaged below zero (or, the second count, one of them was below zero).")
+    return out
+
+
+PY = PY + '''if "joint_dam_above_usd" in d.columns and d["joint_dam_above_usd"].notna().any():      # session 23123: hours joined across the markets
+    x = float(d["joint_dam_above_usd"].dropna().iloc[0])
+    h = d["interval_start_utc"].str[:13]
+    up = set(h[(d["market"] == "day-ahead") & (d["usd_mwh"] > x)])
+    rt = d[d["market"] == "real-time"].assign(h=h)
+    m = rt.groupby("h")["usd_mwh"].mean()
+    print("joint_dam_hours_above=%d" % len(up))
+    print("joint_hours_mean_negative=%d" % sum(1 for k in up if m.get(k, 0) < 0))
+    print("joint_hours_any_negative=%d" % len(set(rt.loc[rt["usd_mwh"] < 0, "h"]) & up))
+'''
+
+
+# chain 910 (session 23125, the thirteenth thirty's oe03, a bank power trader's "How did the Houston hub's average day-ahead price in the
+# third quarter of 2025 compare with the third quarter of 2024?", given no answer: the Houston hub was not one of this answer's words without
+# "ERCOT", and a quarter was not a period it read). "Houston hub" and the hubs' own codes are this answer's words. A quarter or a half of a
+# year named with its year (q_spot_price.PART_RE), or a span of months named with its year (research_common.month_span; June to August is the
+# summer, read as before), is read as the year is, cut to its months in Central prevailing time; the span must hold 99 percent of its
+# day-ahead hours and real-time intervals. One quarter set against another is two such periods side by side (YEAR_SIDES)
+from q_spot_price import PART_RE as _PART_RE_125, PARTS as _PARTS_125
+from research_common import MONTH_SPAN as _MONTH_SPAN_125, month_span
+
+MATCH = [tuple(MATCH[0]) + ("houston hub", "hb_houston", "hb_north", "hb_south", "hb_west", "hb_busavg", "hb_hubavg")] + list(MATCH[1:])
+_compute_125 = compute
+_PART_WORDS_125 = {"h1": "first half", "h2": "second half", "q1": "first quarter", "q2": "second quarter", "q3": "third quarter", "q4": "fourth quarter"}
+
+
+def _span_125(question):
+    """(question for the whole year, [months 'YYYY-MM'], words) for a part of a year or a span of months named, or None."""
+    low = (question or "").lower()
+    if summer_span(question) != question or re.search(r"\bsummers?\b", low):
+        return None
+    clean = re.sub(r"[^a-z0-9 ]+", " ", low)
+    parts = list(_PART_RE_125.finditer(clean))
+    years = sorted(set(re.findall(r"\b((?:19|20)\d\d)\b", clean)))
+    if parts:
+        if len(parts) > 1:
+            raise NoData("the question names more than one part of a year; this answer reads one period")
+        m = parts[0]
+        y = m.group(2) or (years[0] if len(years) == 1 else None)
+        if not y:
+            raise NoData(f"the question names the {m.group(1)} without one year it belongs to; this answer reads a part of a year it can date")
+        a, b = _PARTS_125[m.group(1)]
+        words = f"the {_PART_WORDS_125.get(m.group(1), m.group(1))} of {y}"
+        rest = re.sub(r"\b(?:" + "|".join(sorted(_PARTS_125, key=len, reverse=True)) + r")\b(?: of(?: the year)?)?(?: (?:19|20)\d\d)?",
+                      f" in {y} ", question, count=1, flags=re.IGNORECASE)
+        return rest, [f"{y}-{k:02d}" for k in range(a, b + 1)], words
+    span = month_span(question)
+    if span:
+        first, last, months, words = span
+        if first[:4] != last[:4]:
+            raise NoData(f"the question names a span of months across two years ({words}); this answer reads months of one year")
+        rest = _MONTH_SPAN_125.sub(f" in {first[:4]} ", question, count=1)
+        return rest, list(months), words
+    return None
+
+
+def compute(in_dir=None, question=None):      # noqa: F811
+    sp = _span_125(question)
+    if sp is None:
+        return _compute_125(in_dir, question)
+    rest, months, words = sp
+    try:
+        rows, meta = _compute_125(in_dir, rest)
+    except NoData:
+        # the year is not over or not whole in the table: each month of the span is read alone (one read of the table a month), its rows
+        # joined; a month not over or not whole is refused by name as a month is
+        rows, meta = [], None
+        y = months[0][:4]
+        for m in months:
+            mrows, mmeta = _compute_125(in_dir, re.sub(rf"\bin {y}\b", f"in {pd.Timestamp(m + '-01').strftime('%B')} {y}", rest, count=1))
+            rows += mrows
+            meta = meta or mmeta
+    a = pd.Timestamp(months[0] + "-01").tz_localize(TZ)
+    b = pd.Timestamp((pd.Period(months[-1], "M") + 1).start_time).tz_localize(TZ)
+    hours = int((b - a) / pd.Timedelta(hours=1))
+
+    def local(u):
+        return pd.Timestamp(u).tz_convert(TZ)
+    rows = [r for r in rows if a <= local(r["interval_start_utc"]) < b]
+    nd = sum(1 for r in rows if r["market"] == "day-ahead")
+    nr = sum(1 for r in rows if r["market"] == "real-time")
+    if nd < 0.99 * hours or nr < 0.99 * hours * 4:
+        raise NoData(f"the table holds {nd:,} day-ahead hours and {nr:,} real-time intervals of the {hours:,} hours of {words}, under 99 percent")
+    names = [pd.Timestamp(m + "-01").strftime("%B") for m in months]
+    said = names[0] if len(names) == 1 else ", ".join(names[:-1]) + " and " + names[-1]
+    label = words if words.startswith("the ") else words
+    meta.update({"label": label, "kind": f"the months named, {said} {months[0][:4]}", "is_month": False,
+                 "asks": meta["asks"].replace(f"over {meta['label']}", f"over {label}")})
+    return rows, meta
+
+
+# chain 910 (session 23126, the thirteenth thirty's of04, a data center developer's "Across July and August 2025, what was the average
+# day-ahead price at ERCOT's West hub between 2 p.m. and 7 p.m. Central?", given no answer: clock words were in AVOID). A daily window
+# between two whole clock hours, read as the flat-load answer reads one (q_flat_load_dollars_tons._window), keeps the day-ahead hours and
+# real-time intervals that start inside it, in Central prevailing time (the clock ERCOT keeps); the window must hold 99 percent of its hours
+# over the period. Its words are taken out of the question before the period is read. Clock words with no window of two clock hours are
+# refused by name (_window); "hour of the day" questions stay the hour answer's (q_ercot_hub_hour)
+from q_flat_load_dollars_tons import _window as _window_126, _CLOCK as _CLOCK_126
+
+AVOID = tuple(a for a in AVOID if a not in (" am ", " pm ", "pm ", " a m ", " p m ", "noon", "midnight"))
+_C126 = _CLOCK_126.pattern.replace("(?<![a-z0-9:.])", "(?<![A-Za-z0-9:.])")
+WINDOW_WORDS = re.compile(rf"(?:\b(?:between|from)\s+)?(?:{_C126})\s*(?:to|until|till|through|and|-)\s*(?:{_C126})"
+                          r"(?:\s+(?:central|ct|cpt|cst|cdt)(?: prevailing)?(?: time)?)?(?:,?\s+(?:each|every) day)?", re.IGNORECASE)
+_compute_126 = compute
+_card_126 = card
+
+
+def compute(in_dir=None, question=None):      # noqa: F811
+    w = _window_126(question)
+    if not w:
+        return _compute_126(in_dir, question)
+    rest = WINDOW_WORDS.sub(" ", question, count=1)
+    rows, meta = _compute_126(in_dir, rest)
+    rows = [r for r in rows if pd.Timestamp(r["interval_start_utc"]).tz_convert(TZ).hour in w["hours"]]
+    days = {pd.Timestamp(r["interval_start_utc"]).tz_convert(TZ).date() for r in rows if r["market"] == "day-ahead"}
+    nd = sum(1 for r in rows if r["market"] == "day-ahead")
+    nr = sum(1 for r in rows if r["market"] == "real-time")
+    if not days:
+        raise NoData(f"no day-ahead hour {w['words']} is held for {meta['label']}")
+    first, last = min(days), max(days)
+    need = ((last - first).days + 1) * len(w["hours"])
+    if nd < 0.99 * need or nr < 0.99 * need * 4:
+        raise NoData(f"{meta['label']} holds {nd:,} day-ahead hours and {nr:,} real-time intervals {w['words']}, of {need:,} hours, under 99 "
+                     "percent")
+    meta.update({"window": w["words"], "window_hours": len(w["hours"]),
+                 "asks": meta["asks"].replace(f"over {meta['label']}", f"{w['words']} Central each day, over {meta['label']}")})
+    return rows, meta
+
+
+def card(rows, meta, n):      # noqa: F811
+    out = _card_126(rows, meta, n)
+    if not meta.get("window"):
+        return out
+    lab = meta["label"]
+    out["subtitle"] = out["subtitle"].replace(f" over {lab}", f" {meta['window']} each day, Central prevailing time, over {lab}", 1)
+    out["why"] += (f" Only the day-ahead hours and real-time intervals that start {meta['window']}, Central prevailing time, are read: "
+                   f"{fmt(meta['window_hours'], 0)} hours a day.")
+    return out
+
+
+# chain 910 (session 23134, the thirteenth thirty's oa04, a battery operator's "In which month of 2025 did the Houston hub's daily average
+# real-time price swing most between its highest and lowest day?", given no answer: "which month" was this answer's AVOID, and "daily" its
+# refusal). The months of the period asked are ranked: by the swing between their highest and lowest daily mean (the widest leads, or the
+# narrowest when that is asked), or by their mean (the highest and the lowest). A day's mean is the plain mean of its intervals (real-time
+# 15-minute, day-ahead hourly) over ERCOT's operating day on Central prevailing time, counted when 99 percent of its intervals are held; a
+# month is ranked when every one of its days is; a tie goes to the earlier month. The market asked leads and the other follows. The words
+# of the month asked are taken out of the question the earlier reads see, so "daily" does not refuse it; a year (or a summer) must be named
+import calendar  # noqa: E402
+
+MONTH_ASKED = re.compile(r"\b(?:in )?(?:which|what) months?\b|\b(?:dearest|cheapest|costliest|priciest|highest|lowest|most expensive|"
+                         r"least expensive|most volatile|calmest|widest|narrowest) months?\b")
+SWING = re.compile(r"\bswing\w*\b|\bswung\b|\bvolatil\w*\b|\brange\b|\b(?:gap|spread|difference) between (?:its |the )?(?:highest|dearest|top) "
+                   r"and (?:its |the )?(?:lowest|cheapest|bottom) days?\b|\bbetween (?:its |the )?(?:highest|dearest) and (?:its |the )?"
+                   r"(?:lowest|cheapest) days?\b")
+NARROW = re.compile(r"\b(?:least|narrowest|smallest|calmest|fewest)\b")
+LOW_134 = re.compile(r"\b(?:lowest|cheapest|least expensive|least)\b")
+AVOID = tuple(a for a in AVOID if a not in ("which month", "what month"))
+_compute_134 = compute
+_numbers_134 = numbers
+_card_134 = card
+
+
+def _strip_134(question):
+    q = question or ""
+    for p in (MONTH_ASKED.pattern, SWING.pattern, r"\bdaily\b"):
+        q = re.sub(p, " ", q, flags=re.I)
+    return re.sub(r"\s+", " ", q).strip()
+
+
+def compute(in_dir=None, question=None):      # noqa: F811
+    ql = (question or "").lower()
+    if not MONTH_ASKED.search(ql):
+        return _compute_134(in_dir, question)
+    if named_month(question):
+        raise NoData("the question names a month and asks which month; this answer ranks the months of a year named")
+    swing = bool(SWING.search(ql))
+    rows, meta = _compute_134(in_dir, _strip_134(question))
+    if meta.get("is_month"):
+        raise NoData("the question asks which month and names no year; this answer ranks the months of a year named (or of a summer)")
+    for r in rows:
+        r["day_local"] = pd.Timestamp(r["interval_start_utc"]).tz_convert(TZ).strftime("%Y-%m-%d")
+    meta["month_rank"] = {"measure": "swing" if swing else "mean",
+                          "end": ("min" if NARROW.search(SWING.sub(" ", ql)) else "max") if swing else ("min" if LOW_134.search(ql) and not
+                                                                                       re.search(r"\b(?:highest|dearest|costliest|priciest|most expensive)\b", ql)
+                                                                                       else "max")}
+    return rows, meta
+
+
+def _hours_134(day):
+    a = pd.Timestamp(day).tz_localize(TZ)
+    return (pd.Timestamp(day) + pd.Timedelta(days=1)).tz_localize(TZ).tz_convert("UTC") - a.tz_convert("UTC")
+
+
+def numbers(rows):      # noqa: F811
+    out = _numbers_134(rows)
+    if not rows or "day_local" not in rows[0]:
+        return out
+    for mk, tag, per in (("day-ahead", "dam", 1), ("real-time", "rtm", 4)):
+        by, msum = {}, {}
+        for r in rows:
+            if r["market"] != mk:
+                continue
+            s, c = by.get(r["day_local"], (0.0, 0))
+            by[r["day_local"]] = (s + r["usd_mwh"], c + 1)
+            s, c = msum.get(r["day_local"][:7], (0.0, 0))
+            msum[r["day_local"][:7]] = (s + r["usd_mwh"], c + 1)
+        held = {d: s / c for d, (s, c) in by.items() if c >= 0.99 * _hours_134(d) / pd.Timedelta(hours=1) * per}
+        months = {}
+        for d, v in held.items():
+            months.setdefault(d[:7], {})[d] = v
+        ranked = sorted(m for m in months if len(months[m]) == calendar.monthrange(int(m[:4]), int(m[5:]))[1])
+        if not ranked:
+            continue
+        swing = {m: max(months[m].values()) - min(months[m].values()) for m in ranked}
+        mean = {m: msum[m][0] / msum[m][1] for m in ranked}
+        out[f"{tag}_months_ranked"] = len(ranked)
+        for end, key in (("widest", lambda m: (-round(swing[m], 6), m)), ("narrowest", lambda m: (round(swing[m], 6), m))):
+            m = min(ranked, key=key)
+            hi = min(months[m], key=lambda d: (-months[m][d], d))
+            lo = min(months[m], key=lambda d: (months[m][d], d))
+            out.update({f"{tag}_swing_{end}_month": m, f"{tag}_swing_{end}_usd": round(swing[m], 6), f"{tag}_swing_{end}_high_day": hi,
+                        f"{tag}_swing_{end}_high_usd": round(months[m][hi], 6), f"{tag}_swing_{end}_low_day": lo,
+                        f"{tag}_swing_{end}_low_usd": round(months[m][lo], 6)})
+        hi_m = min(ranked, key=lambda m: (-round(mean[m], 6), m))
+        lo_m = min(ranked, key=lambda m: (round(mean[m], 6), m))
+        out.update({f"{tag}_month_mean_max": hi_m, f"{tag}_month_mean_max_usd": round(mean[hi_m], 6),
+                    f"{tag}_month_mean_min": lo_m, f"{tag}_month_mean_min_usd": round(mean[lo_m], 6)})
+    return out
+
+
+def card(rows, meta, n):      # noqa: F811
+    out = _card_134(rows, meta, n)
+    mr = meta.get("month_rank")
+    if not mr:
+        return out
+    first = ["rtm", "dam"] if meta.get("lead") == "rtm" else ["dam", "rtm"]
+    names = {"rtm": "real-time", "dam": "day-ahead"}
+
+    def mon(m):
+        return pd.Timestamp(m + "-01").strftime("%B %Y")
+
+    def day(d):
+        return pd.Timestamp(d).strftime("%d %B").lstrip("0")
+    parts = []
+    for i, tag in enumerate(first):
+        if f"{tag}_months_ranked" not in n:
+            parts.append(f"no month of the {names[tag]} price has every day held")
+            continue
+        if mr["measure"] == "swing":
+            end = "widest" if mr["end"] == "max" else "narrowest"
+            k = f"{tag}_swing_{end}"
+            if i == 0:
+                parts.append(f"In {meta['label']}, the month in which the daily mean {names[tag]} price at {meta['words']} swung "
+                             f"{'most' if end == 'widest' else 'least'} between its highest and lowest day was {mon(n[k + '_month'])}: from "
+                             f"USD {fmt(n[k + '_low_usd'], 2)} per MWh on {day(n[k + '_low_day'])} to USD {fmt(n[k + '_high_usd'], 2)} on "
+                             f"{day(n[k + '_high_day'])}, USD {fmt(n[k + '_usd'], 2)} apart ({fmt(n[tag + '_months_ranked'], 0)} months ranked)")
+            else:
+                parts.append(f"the {names[tag]} price's {end} month was {mon(n[k + '_month'])}, USD {fmt(n[k + '_usd'], 2)} apart")
+        else:
+            a, b = ("max", "min") if mr["end"] == "max" else ("min", "max")
+            w = {"max": "highest", "min": "lowest"}
+            if i == 0:
+                parts.append(f"In {meta['label']}, the month with the {w[a]} mean {names[tag]} price at {meta['words']} was "
+                             f"{mon(n[f'{tag}_month_mean_{a}'])}, USD {fmt(n[f'{tag}_month_mean_{a}_usd'], 2)} per MWh, and the {w[b]} "
+                             f"{mon(n[f'{tag}_month_mean_{b}'])}, USD {fmt(n[f'{tag}_month_mean_{b}_usd'], 2)} ({fmt(n[tag + '_months_ranked'], 0)} "
+                             "months ranked)")
+            else:
+                parts.append(f"for the {names[tag]} price, {mon(n[f'{tag}_month_mean_{a}'])} ({w[a]}, USD "
+                             f"{fmt(n[f'{tag}_month_mean_{a}_usd'], 2)}) and {mon(n[f'{tag}_month_mean_{b}'])} ({w[b]}, USD "
+                             f"{fmt(n[f'{tag}_month_mean_{b}_usd'], 2)})")
+    out["subtitle"] = "; ".join(parts) + ". " + out["subtitle"]
+    out["why"] += (" A day's mean is the plain mean of its intervals (real-time 15-minute, day-ahead hourly) over ERCOT's operating day on Central "
+                   "prevailing time, counted when 99 percent of its intervals are held; a month is ranked when every one of its days is, and a "
+                   "month's mean is of its intervals; a tie goes to the earlier month.")
+    return out
+
+
+PY = PY + '''if "day_local" in d.columns:      # session 23134: the months ranked by the swing of their daily means, and by their mean
+    import calendar
+    for mk, tag, per in (("day-ahead", "dam", 1), ("real-time", "rtm", 4)):
+        p = d[d["market"] == mk]
+        g = p.groupby("day_local")["usd_mwh"].agg(["mean", "count"])
+        need = pd.Series([((pd.Timestamp(x) + pd.Timedelta(days=1)).tz_localize("America/Chicago") - pd.Timestamp(x).tz_localize("America/Chicago"))
+                          / pd.Timedelta(hours=1) * per for x in g.index], index=g.index)
+        g = g[g["count"] >= 0.99 * need]
+        g["month"] = g.index.str[:7]
+        full = g.groupby("month")["mean"].agg(["max", "min", "count"])
+        full = full[[c == calendar.monthrange(int(m[:4]), int(m[5:]))[1] for m, c in zip(full.index, full["count"])]]
+        if not len(full):
+            continue
+        sw = full["max"] - full["min"]
+        mm = p.assign(month=p["day_local"].str[:7]).groupby("month")["usd_mwh"].mean().loc[full.index]
+        print("%s_months_ranked=%d" % (tag, len(full)))
+        print("%s_swing_widest_usd=%.6f" % (tag, sw.max()))
+        print("%s_swing_narrowest_usd=%.6f" % (tag, sw.min()))
+        print("%s_month_mean_max_usd=%.6f" % (tag, mm.max()))
+        print("%s_month_mean_min_usd=%.6f" % (tag, mm.min()))
+'''

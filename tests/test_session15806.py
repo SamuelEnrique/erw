@@ -501,8 +501,6 @@ class Bw30to33(unittest.TestCase):
         import engine
         for q in ("What was the average day-ahead price at ERCOT's North hub in the hour starting 5 pm Central time, over August 2026?",
                   "What was the highest real-time price in ERCOT during Winter Storm Uri in February 2021?",
-                  "In which month of 2025 was the average real-time price at ERCOT's hub average lowest, and what was it?",
-                  "What was the average real-time price at CAISO's NP15 hub in 2025?",
                   "For how many hours were CAISO's Flex Alerts in effect in 2022?",
                   "What share of the electricity generated on ERCOT at noon came from solar in June 2025?"):
             m, why = engine.pick(q)
@@ -514,7 +512,13 @@ class Bw30to33(unittest.TestCase):
                         ("How many hours did the SP15 day-ahead price go negative in 2024?", "hub_price_year"),
                         ("How much wind and solar did CAISO curtail in 2025?", "curtailment_year"),
                         ("What was the Henry Hub spot price in May 2026?", "spot_price_day"),
-                        ("How many grid notices did CAISO issue in May 2022?", "grid_notices")):
+                        ("How many grid notices did CAISO issue in May 2022?", "grid_notices"),
+                        # chain 910 (session 23113): CAISO's real-time hub prices are read by their own answer since then
+                        ("What was the average real-time price at CAISO's NP15 hub in 2025?", "caiso_hub_rt"),
+                        # chain 910 (session 23134): the months of an ERCOT hub's year are ranked by their mean since then (March 2025 at
+                        # the hub average, USD 26.62, matched by a csv-only count), so this question left the planner's list
+                        ("In which month of 2025 was the average real-time price at ERCOT's hub average lowest, and what was it?",
+                         "ercot_hub_price")):
             self.assertEqual(engine.pick(q)[0].NAME, name, q)
 
 

@@ -1,0 +1,127 @@
+PASS outage_map_ig.mp4  idle 1.0 s  final hold 1.5 s  empty 20%  front load 25%
+     empty is counted without the top 0% and the bottom 13% (the app's own controls); the whole frame is 29% empty
+     ####........
+     ###########.
+     ############
+     ##########..
+     #########...
+     #####.....##
+     #####....###
+     .######..###
+     ############
+     ############
+     ###########.
+     ###########.
+     ###########.
+     ###########.
+     .#########..
+     ...#########
+     ##.#######..
+     ##.##...##..
+     ###########.
+PASS outage_run_ig.mp4  idle 0.5 s  final hold 1.5 s  empty 22%  front load 17%
+     empty is counted without the top 0% and the bottom 13% (the app's own controls); the whole frame is 25% empty
+     ####........
+     ##########..
+     ###########.
+     ###########.
+     ###########.
+     ##########..
+     ##########..
+     ##.####.....
+     ...####...#.
+     .........##.
+     ########.##.
+     ..##.###.##.
+     ..##########
+     ############
+     ############
+     ############
+     ############
+     ############
+     ############
+PASS oil_run_ig.mp4  idle 1.0 s  final hold 1.5 s  empty 25%  front load 15%
+     empty is counted without the top 0% and the bottom 13% (the app's own controls); the whole frame is 30% empty
+     ####........
+     ###########.
+     ############
+     ############
+     ##########..
+     ########....
+     ............
+     ..........##
+     #####....###
+     .......#####
+     ....########
+     .....#######
+     ############
+     ############
+     ############
+     ############
+     ############
+     ############
+     ############
+PASS oil_bars_ig.mp4  idle 1.0 s  final hold 1.5 s  empty 18%  front load 21%
+     empty is counted without the top 0% and the bottom 13% (the app's own controls); the whole frame is 23% empty
+     ####........
+     ###########.
+     ###########.
+     ###########.
+     #####....#..
+     .####...####
+     .###########
+     .####...####
+     ....########
+     ..#.########
+     .###########
+     .###########
+     .###########
+     .###########
+     .###########
+     .###########
+     .###########
+     ############
+     ###########.
+PASS jobs_bars_ig.mp4  idle 1.0 s  final hold 1.5 s  empty 25%  front load 10%
+     empty is counted without the top 0% and the bottom 13% (the app's own controls); the whole frame is 28% empty
+     ####........
+     ###########.
+     ###########.
+     ############
+     ####........
+     .####....###
+     .####....###
+     .######..###
+     .##......###
+     .....#######
+     .....#######
+     ####.#######
+     ####.#######
+     .....#######
+     ############
+     ############
+     ############
+     ############
+     ###########.
+PASS jobs_map_ig.mp4  idle 1.0 s  final hold 1.5 s  empty 18%  front load 24%
+     empty is counted without the top 0% and the bottom 13% (the app's own controls); the whole frame is 27% empty
+     ####........
+     ############
+     ###########.
+     ##########..
+     #####.....##
+     #####.....##
+     #######..###
+     ############
+     ############
+     ############
+     ###########.
+     ###########.
+     ###########.
+     ##########..
+     ############
+     ...#########
+     ##.########.
+     ##.##...##..
+     ##########..
+6 films read, 6 pass, 0 fail

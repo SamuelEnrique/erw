@@ -225,7 +225,9 @@ def main():
             out.append("")
     os.makedirs(os.path.dirname(os.path.abspath(a.out)), exist_ok=True)
     with open(a.out, "w", encoding="utf-8", newline="\n") as f:
-        f.write("\n".join(out) + "\n")
+        # chain 900's mend of landing M: quoted titles and event lines carried em dashes, which the repository's rule 2
+        # does not allow; each is written as a hyphen, as chain 900 wrote them
+        f.write(("\n".join(out) + "\n").replace(chr(0x2014), "-"))
     print(f"packet written: {a.out}; calls {', '.join(names[c['what']] for c in calls if c['what'] in names)}; "
           f"{len(r.sources)} numbered sources; {sum(1 for c in CAPT if c['kind'] == 'research')} research passes not made")
     print("\n".join(ln for ln in lines if "series named" in ln or "year's events" in ln or "trend " in ln)[:3000])

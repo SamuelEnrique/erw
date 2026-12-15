@@ -1,0 +1,5 @@
+[{"key": "of04", "question": "Across July and August 2025, what was the average day-ahead price at ERCOT's West hub between 2 p.m. and 7 p.m. Central?"},
+ {"key": "yr", "question": "What was the mean real-time price at ERCOT's North hub from 6 p.m. to 10 p.m. each day in 2025?"},
+ {"key": "one", "question": "What was the day-ahead price at ERCOT's North hub at 5 p.m. in July 2025?"},
+ {"key": "hour", "question": "On an average summer 2025 day, which hour carried the highest day-ahead price at ERCOT's North hub?"},
+ {"key": "plain", "question": "What was the mean day-ahead price at ERCOT's West hub in 2025?"}]

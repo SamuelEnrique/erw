@@ -129,9 +129,9 @@ class Split(unittest.TestCase):
 
     def test_only_the_checked_answers_declare_sides(self):
         declared = sorted(m for m in engine.MODULES if getattr(engine.load(m), "SIDES", None))
-        self.assertEqual(declared, ["q_battery_capacity", "q_battery_fleet_years", "q_battery_year_revenue", "q_capacity_by_technology", "q_curtailment_days", "q_curtailment_year", "q_ercot_hub_price", "q_hub_price_year", "q_queue_mw", "q_retail_power",
-                                    "q_spp_hub_year"])      # sessions 23019 and 23020 added three; session 23055 the days answer, session 23063 the battery's year (each checked in its own test)
-        self.assertEqual(len(declared), 11)      # session 23063: the battery's year
+        self.assertEqual(declared, ["q_battery_capacity", "q_battery_fleet_years", "q_battery_year_revenue", "q_capacity_by_technology", "q_curtailment_days", "q_curtailment_year", "q_ercot_hub_price", "q_hub_price_year", "q_queue_mw", "q_retail_power", "q_spot_price",
+                                    "q_spp_hub_year"])      # sessions 23019 and 23020 added three; session 23055 the days answer, session 23063 the battery's year, session 23107 the two crudes (each checked in its own test)
+        self.assertEqual(len(declared), 12)      # session 23063: the battery's year; session 23107: the crudes
         for m in declared:
             self.assertTrue(hasattr(engine.load(m), "SIDE_NUMBER"), m)
 
