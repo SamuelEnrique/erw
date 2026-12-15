@@ -4,7 +4,7 @@ For Samuel. Short bullets. Kept current; the state now is first, then each part 
 
 **Nothing landed. Nothing was sent. No model API was called: USD 0. Everything is on branches** (`wip/c910-notes`, `wip/c910-research`, `wip/c910-research-land`, `wip/c910-extraction`). No page a visitor sees changed and no table was written.
 
-## Since 21:10 UTC (13:10 PST): the second sitting, kept current (last line written 01:44 UTC, 15 December)
+## Since 21:10 UTC (13:10 PST): the second sitting, kept current (last line written 01:57 UTC, 15 December)
 
 The window was not running from 17:22 to 21:10 UTC. Still nothing landed, nothing sent, USD 0.
 
@@ -129,6 +129,12 @@ The window was not running from 17:22 to 21:10 UTC. Still nothing landed, nothin
   - **One sentence taken out:** the builder wrote that the hub's price is "not what CAISO's settlement charged any load" and why. True in general, but no table holds it, so it is not on the card.
   - Day-ahead cards: the same figures and words as before.
   - On the landing branch: `8afea9330`, 726 passed, 6 skipped, none failed. Row C910-23.
+- **The CO2 rate of one month, now answered** (01:52 UTC, `8641ee97e`; the seventh thirty's ic05, "the average carbon intensity of ERCOT's grid in July 2025", which got no answer).
+  - ERCOT, July 2025: 335.0 kg of CO2 per MWh, every one of the 744 hours held. April 2025: CAISO 146.8, ERCOT 262.2.
+  - The month is cut on the UTC clock, as a year already was; the card now says so.
+  - "The cleanest hour of the day on ERCOT's grid" got no answer either; it does now. July 2025: cleanest at 10:00, dirtiest at 05:00, Central standard time.
+  - A month without its year, two years, or a month not held is refused by name. SPP holds no rate for January or February 2026, and the card says 0 of 744 hours.
+  - On the landing branch: `3e57ff1cf`, 732 passed, 6 skipped, none failed. Row C910-24.
 - **A sixth thirty, with nothing built for it (23:18 UTC): tonight's second fair count.** 8 are to be refused, 22 are not.
   - **Main's engine: 5 of 22 as asked. 3 of its 8 answers were to another question.**
   - **The branch: 9 of 22 as asked. 1 of its 10 answers dropped a condition** (the hours CAISO curtailed "while the grid was dirtier than 200 kg": it gave every hour). Now refused by name. It refused 6 of the 8 by name.
