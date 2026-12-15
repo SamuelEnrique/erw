@@ -82,10 +82,9 @@ class Pick(unittest.TestCase):
 
     def test_a_named_period_or_another_figure_goes_to_the_planner(self):
         import engine
-        for q in ("What did a 2-hour battery earn per MW in ERCOT in 2025?",):
-            m, why = engine.pick(q)
-            self.assertIsNone(m, q)
-            self.assertEqual(why[0], "period", q)
+        # chain 910 (session 23063): a calendar year of the battery revenue model is read by its own written answer now
+        # (q_battery_year_revenue, the seventh thirty's ib01); this question was refused here for its period until then
+        self.assertEqual(engine.pick("What did a 2-hour battery earn per MW in ERCOT in 2025?")[0].NAME, "battery_year_revenue")
         # chain 840 (part D2): the allowance answer now reads an auction named by its month and year (the sixty's s09)
         self.assertEqual(engine.pick("What was the price of a California carbon allowance at the November 2025 auction?")[0].NAME, "carb_allowance_price")
         # and a day of nuclear outages is read by its own written answer (the sixty's i08)
