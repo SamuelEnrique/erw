@@ -1,0 +1,8 @@
+# session 23079: kb01 and neighbours (a part of a battery's modeled total from arbitrage)
+What did a 4-hour battery in ERCOT earn per MW in 2025, and how much of it came from energy arbitrage?
+What share of a 2-hour battery's revenue in CAISO in 2024 came from arbitrage?
+What did a 4-hour battery in ERCOT earn per MW in 2025 from energy and ancillary services together?
+What did a 4-hour battery in CAISO earn per MW from energy arbitrage alone over the last twelve months?
+How much does energy arbitrage earn a 2-hour battery in ERCOT?
+What did a 4-hour battery in ERCOT earn per MW in 2025 in arbitrage?
+What did a 2-hour battery in ERCOT earn from energy alone in 2025?
