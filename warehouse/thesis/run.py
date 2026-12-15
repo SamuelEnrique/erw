@@ -1886,6 +1886,10 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         # one to each grid operator it regulates, written as one to PJM)
         "When an agency acts on one day toward several parties in the same matter (an order to each grid operator, a grant "
         "to each state), the event says so and names how many, never one party's order alone as if it were the whole act. "
+        # chain 930 (C44, both readers of curtailment try 2 of chain 930: "two Pacific Northwest entities have committed" to
+        # Markets+, while the cited release named the utilities of the Desert Southwest that signed for its launch)
+        "When a cited passage names the parties that signed, joined or committed to a market, a program or a deal, the event "
+        "gives how many there are and names them as the passage does, never fewer and never by one region alone. "
         # chain 845: the stage before the writer found the year's events on primary pages and ranked them
         + ("The notes open with \"The year's events\": take timing's changed from that list first, every line of rank 1, then "
            "the lines of rank 2, each as the line's own sentence with its date and its sources as the list gives them, before "
@@ -1969,7 +1973,10 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         "A sale's or a merger's amount is its whole price as the cited filing gives it, cash and notes and debt taken on "
         "together (\"USD 4.56 billion in cash at closing and USD 5.34 billion of promissory notes\"), never the cash at closing "
         "alone when the passage gives more; a project's cost at its final investment decision is kind \"final investment "
-        "decision (project cost)\", never a round or a financing, and the financing of it is a row of its own when a passage "
+        "decision (project cost)\", and its cost at the start of construction kind \"start of construction (project cost)\" "
+        # chain 930 (C43, both readers of curtailment try 2 of chain 930: Arevon's USD 600 million Cormorant start of
+        # construction written as a round)
+        "(chain 930), never a round or a financing, and the financing of it is a row of its own when a passage "
         "gives one. "
         # chain 930 (C33, both readers of RNG try 2 of chain 930: Aemetis's USD 22.4 million sale of 45Z credits filed as a
         # round, while Clean Energy's larger sale of credits stood only in the timeline; both readers of EV try 3: two state
@@ -2166,6 +2173,10 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         "A month's total (a volume, an output, a count of the month) is set against the same month of another year or a month "
         "of the same number of days, and never ranked as the highest or lowest among months of other lengths: a total of 30 "
         "days below one of 31 says nothing of the rate. "
+        # chain 930 (C42, both readers of curtailment try 2 of chain 930: "fell from April's high", the spring peak of a
+        # share that peaks each spring, titled as a trend, while October against October a year before was the year's change)
+        "A monthly series that peaks in the same season each year (a share, a total, a price) is titled by its latest month "
+        "against the same month a year before, never by a fall from or a rise to the same year's seasonal peak. "
         # chain 930 (C26, both readers of LNG try 2 of chain 930: "the March high came after the Strait of Hormuz closed",
         # while March was 0.7% a day above December 2025, before the closure)
         "A series' value is never joined to an event by words of time (\"after\", \"following\", \"since\", \"as\") unless a "

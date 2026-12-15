@@ -451,6 +451,13 @@ class CallBDeals(unittest.TestCase):
         self.assertIn("event names each of them in a clause, not the first alone", self.SRC)
         self.assertIn("the event says so and names how many, never one party's order alone", self.SRC)
 
+    def test_a_seasonal_series_is_titled_against_the_same_month(self):
+        """C42, C43 and C44, both readers of curtailment try 2 of chain 930: a spring peak as a trend; a start of
+        construction as a round; two of the parties to Markets+ named."""
+        self.assertIn("never by a fall from or a rise to the same year's seasonal peak", self.SRC)
+        self.assertIn("start of construction (project cost)", self.SRC)
+        self.assertIn("gives how many there are and names them as the passage does", self.SRC)
+
     def test_a_change_under_one_percent_is_little_changed(self):
         """C39, both readers of geothermal try 2 of chain 930: 9.0 MW (0.3%) written as a fall after years of rises."""
         self.assertIn("written as little changed, never as a ", self.SRC)
