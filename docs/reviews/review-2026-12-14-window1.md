@@ -22,7 +22,7 @@ Short bullets, newest first. Times UTC. Model spend: USD 0. Progress, one line a
   battery revenue run, the fixed block). Window 906's questions 2, 3, 5 and 6 default to yes only after 24 hours; I
   land them on your word of this morning, "the other windows' rows as they come". The private-data note's new
   sections name no battery or storage word; its battery note stays shut to reviewers. The data machine's run takes hours and pushes last; D touches none of its files, so it lands before.
-- **Landing E waits for window 910's mend (my decision):** its own new questions, asked at 04:39, found two answers its
+- **Landed 05:26, deployed 05:30 (0 differences), landing E, after window 910's mend (my decision to wait for it):** its own new questions, asked at 04:39, found two answers its
   mends made worse: a first-quarter curtailment question given two whole years (row C910-27, landed in D) and an "in how
   many months" battery question given the year's total (row C910-31, in E). Both are internal Research answers; no
   visitor sees them. E lands with the mends. **The mends came at 04:53;** on E the two are refused by name, and the
