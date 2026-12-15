@@ -11,6 +11,13 @@ Short bullets, newest first. Times UTC. Model spend: USD 0. Progress, one line a
   365,357 t in CAISO at EPA AVERT's marginal rate. A plain count gives the same figures to the thousandth of a ton.
 - **Next:** window 906's private data path (C906-1, the Python 3.12 seal fault closed), then window 910's documents, then
   the data machine's daily run, started by hand.
+- **Six of window 910's files held off main (my decision, 01:37):** its hand read of the extracted deals, facilities and
+  policy rows keeps each sample row's id, and those rows are held (license needed). On main they would stop the daily
+  run at its held-data check, as on 12 and 13 December. The repository is public, so three of its run files with the
+  same ids are held too. Everything else of window 910's lands. The six stay on its branch; the landing file tells it
+  how to make them landable (ids out).
+- **Window 906's C906-2 and C906-3 are also requested** (the large-load run on the private path; Thesis Builder's
+  nine ready niches). They follow the data machine's run.
 
 ## Where each part stands (14:26 UTC)
 
