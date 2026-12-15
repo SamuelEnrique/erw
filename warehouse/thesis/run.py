@@ -2060,6 +2060,8 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         # in the release the report cited, missing while USD 9.4 million of OPAL's tax-credit sales stood as its row)
         "Every financing of the twelve months the notes give for a company of the table (a round, notes, a credit facility, "
         "preferred stock) is a capital row; a company's larger raise is never left out while a smaller one stands. "
+        # chain 930 (C70, reader a of LNG try 4 of chain 930: Wilmington Trust, the term loan's agent, written as its investor)
+        "An agent, a trustee or an arranger of a loan is named as such, never as its investor or lender. "
         # chain 930 (C60, reader b of EV try 5 of chain 930: EVgo's 5,530 stalls written as its own public stalls while
         # its release splits them into 4,020 public, 1,390 run for partners and 120 for robotaxis; the rows counted in
         # six units, stations, stalls, chargers, locations, sites and stores, while the series' own publisher counts
@@ -2250,6 +2252,11 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         "When the month a year before is the lowest of that month in five years or more, the Fact also gives the change "
         "against the same month two years before and the year to date against the same months of the year before, and the "
         "title follows the year to date. "
+        # chain 930 (C69, both readers of LNG try 4 of chain 930: "Plaquemines LNG exports up more than a third on the
+        # year" against September 2025, while the terminal was ramping up and its exports have been flat since October 2025)
+        "When the series begins less than two years before its latest value (a plant or a program starting up), the change "
+        "from a year before measures the start-up: the Fact says so and gives the level of the last twelve months (flat "
+        "since a month, or still rising), and the title follows that level. "
         # chain 930 (C61, reader a of EV try 5 of chain 930: EVgo's quarter told by its use per stall falling from 295
         # to 283 kWh a day and its revenue, while the same release gave charging revenue up 29% and use per stall up 7%
         # without the automakers' charging programs)

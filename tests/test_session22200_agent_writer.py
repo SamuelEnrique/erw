@@ -514,6 +514,11 @@ class CallBDeals(unittest.TestCase):
         self.assertIn("(Urenco) is Private, its owners and their shares in value", self.SRC)
         self.assertNotIn("Urenco's state shareholders", self.SRC)
 
+    def test_a_start_up_is_no_trend_and_an_agent_no_investor(self):
+        """C69 and C70, the readers of LNG try 4 of chain 930."""
+        self.assertIn("from a year before measures the start-up: the Fact says so", self.SRC)
+        self.assertIn("An agent, a trustee or an arranger of a loan is named as such, never as its investor or lender", self.SRC)
+
     def test_a_change_under_one_percent_is_little_changed(self):
         """C39, both readers of geothermal try 2 of chain 930: 9.0 MW (0.3%) written as a fall after years of rises."""
         self.assertIn("written as little changed, never as a ", self.SRC)

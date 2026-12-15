@@ -1,7 +1,7 @@
 Written in chain 930 (lab-desktop window 2) by an agent of this session from Thesis Builder's writer packet and primary pages read on 15 December 2026 (Way 2), not by the tool's writer.
 
 # Time to connect new power plants to the grid
-Run c930-tc-try4 | geography United States | built BUILT_TIME | N_SOURCES sources cited
+Run c930-tc-try4 | geography United States | built 2026-12-15T13:42:31Z | 40 sources cited
 
 ## Scope and definitions
 Definition: The time a new power plant takes from its request to connect to the transmission grid until it begins operating, and the studies, agreements, transmission upgrades and rules that set that time. [S102, S101]
@@ -10,7 +10,7 @@ In scope:
 - The rules that govern those studies: the Federal Energy Regulatory Commission's (FERC) Order No. 2023, the grid operators' cluster, cycle and fast-track processes, and the interconnection sections of the law signed on 3 December 2026 [S102, S105, S107, S15, S21]
 - Software and engineering services that run, screen or speed interconnection studies [S22, S112, S113, S115, S116, S110]
 - Transmission lines and network upgrades that plants need in order to connect and deliver power [S102, S11, S17, S18]
-- Plants that serve co-located or nearby large loads, for the study paths set for them [S1, S103]
+- Plants that serve co-located or nearby large loads, for the study paths set for them [S1, S103, S2]
 Out of scope:
 - Connection of large loads such as datacenters by themselves: it is a separate request and study process for demand, and appears here only where a rule sets terms for plants or allocates the grid's transmission capacity.
 - Distribution-level connection of small generators: it follows each utility's own procedures, not the transmission-level queues measured here.
