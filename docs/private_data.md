@@ -28,7 +28,7 @@ It prints the folder. To use another folder, name it (`init D:\private\erw`) and
 
 ## 2. Write your files
 
-Keep them anywhere outside the repository. Three plain forms.
+Keep them anywhere outside the repository. Four plain forms.
 
 **Bills**, one row a bill. `period_end` is the last day the bill covers, that day included.
 
@@ -65,7 +65,15 @@ term,value,unit,from
 
 `from` is the date the term holds from. When a rate changed, write the term twice with its two dates.
 
-A fourth kind, `standard`, takes a file already in one of the ERW's shapes (`series`, `entities`, `events`): see [`docs/datastandard.md`](datastandard.md).
+**A battery's statements**, one row an interval (15, 30 or 60 minutes), the lines you copy from your statements:
+
+```
+start,discharged_mwh,charged_mwh,energy_usd,as_usd,regup_mw,regdn_mw,rrs_mw,ecrs_mw,nonspin_mw
+```
+
+The first four columns are needed: `start` as for a meter, the energy delivered to the grid and the energy drawn from it in MWh (both zero or more), and the interval's energy amount in USD (paid to you positive, paid by you negative). The others are optional: the interval's ancillary service amount in USD and the megawatts held in each service. Leave a cell empty when the statement gives no such line for that interval. **No other column**: not the resource's name, not the account.
+
+A fifth kind, `standard`, takes a file already in one of the ERW's shapes (`series`, `entities`, `events`): see [`docs/datastandard.md`](datastandard.md).
 
 ## 3. Check and type them
 
@@ -82,6 +90,7 @@ python -m erw.private add bills.csv --label home --kind bills --state TX
 python -m erw.private add usage.csv --label home --kind meter --tz America/Chicago --state TX
 python -m erw.private add plan.csv  --label home --kind terms
 python -m erw.private add contract.csv --label site1 --kind terms --state TX
+python -m erw.private add statements.csv --label bess1 --kind statements --tz America/Chicago --state TX
 ```
 
 `--state` is your state's two letters. `--tz` is your clock's zone name (`America/Los_Angeles`, `America/New_York`). Each command says what it typed and how many rows. A file that does not fit is refused with what to change, and nothing is added. To type a corrected file over the old table, add `--replace`.
@@ -111,6 +120,15 @@ python -m erw.private pull ercot_large_load_status
 
 Name the first day of your load's intervals with `--start` for the first; copy the other three whole.
 
+The battery revenue run reads the carbon rates' two tables above and two more, each public and each for Texas: ERCOT's real-time prices at every storage resource's settlement point, the hubs and the load zones by 15-minute interval, and the day-ahead clearing prices of the ancillary services by hour:
+
+```
+python -m erw.private pull ercot_rtm_node_prices --start 2026-10-01
+python -m erw.private pull ercot_as_prices --start 2026-10-01
+```
+
+Name the first day of your statements with `--start` for both. The first is a long table: ERCOT lists seven days of these prices, and the ERW keeps what it read from 28 September 2026 on, so statements of an earlier day cannot be priced. The second is needed only when your statements hold a service.
+
 What this step tells the other side: that your machine asked for a named public table. It takes a table's name (and a first and a last date, if you type `--start` or `--end`) and nothing else, and it never opens your `private` folder. It copies only a table whose license is public.
 
 ## 5. Run
@@ -121,9 +139,10 @@ python -m erw.private battery --label home --battery-kw 5 --battery-kwh 13.5
 python -m erw.private load --label site1
 python -m erw.private meter --label home
 python -m erw.private large --label site1
+python -m erw.private revenue --label bess1 --node ADL_RN
 ```
 
-`bills` sets each bill beside the state's average retail price for the sector (`--sector RES`, `COM`, `IND` or `ALL`) and, in Texas, beside the wholesale price at ERCOT's hub average (`--hub ercot:HB_NORTH` for another hub). `battery` runs the ERW's customer battery arithmetic with your terms and your meter's peak in place of the fields a visitor types; the two sizes in the example line are placeholders for the battery you are asking about, and you can write them in the terms file instead. `load` takes a contract for energy (the terms `contract_price`, `contract_share` and `contract_mw`, typed with `--state TX`) and sets a flat load's last twelve whole months at ERCOT's hub price beside the same months with that share of the energy at the contract's price; `--mw`, `--price` and `--share`, typed for a run, take the place of the file's terms for that run. `meter` prices each interval of your meter at ERCOT's hub price for that interval and sets the sum beside the same energy spread evenly over the same intervals; the meter must be typed with `--state TX`, and an interval the price table does not hold whole is counted and left out. `large` takes a large load's own intervals (a meter file typed with `--kind meter --state TX`) and its contract (a terms file under the same label, with `contract_price` and `contract_share`). In each interval it sets the energy at ERCOT's hub price beside the same energy on the contract, by the terms in force at the interval's start. It gives the CO2 of the same energy at the grid's average rate of the hour and at AVERT's marginal rate, and beside them what the public record holds of the wait to connect in Texas, which is not a load's own wait.
+`bills` sets each bill beside the state's average retail price for the sector (`--sector RES`, `COM`, `IND` or `ALL`) and, in Texas, beside the wholesale price at ERCOT's hub average (`--hub ercot:HB_NORTH` for another hub). `battery` runs the ERW's customer battery arithmetic with your terms and your meter's peak in place of the fields a visitor types; the two sizes in the example line are placeholders for the battery you are asking about, and you can write them in the terms file instead. `load` takes a contract for energy (the terms `contract_price`, `contract_share` and `contract_mw`, typed with `--state TX`) and sets a flat load's last twelve whole months at ERCOT's hub price beside the same months with that share of the energy at the contract's price; `--mw`, `--price` and `--share`, typed for a run, take the place of the file's terms for that run. `meter` prices each interval of your meter at ERCOT's hub price for that interval and sets the sum beside the same energy spread evenly over the same intervals; the meter must be typed with `--state TX`, and an interval the price table does not hold whole is counted and left out. `large` takes a large load's own intervals (a meter file typed with `--kind meter --state TX`) and its contract (a terms file under the same label, with `contract_price` and `contract_share`, and `contract_mw` if the contract is a fixed block). In each interval it sets the energy at ERCOT's hub price beside the same energy on the contract, by the terms in force at the interval's start; with `contract_mw`, also the block at the contract's price and the energy above or below it at the hub's price. It gives the CO2 of the same energy at the grid's average rate of the hour and at AVERT's marginal rate, and beside them what the public record holds of the wait to connect in Texas, which is not a load's own wait. `revenue` takes a battery's statements (typed with `--kind statements --state TX`) and its settlement point as ERCOT writes it (`--node`; the name stays on your machine). In each interval it sets the statement's energy amount beside the same net energy at the point's real-time price and at the hub's, the megawatts held in each service beside the day-ahead clearing price of the hour, and the CO2 the battery moved at the grid's average rate of the hour and at AVERT's marginal rate. The difference between your statements and the point's price is what the real-time price does not explain (the day-ahead settlement, charges, adjustments): the run states it and does not split it. A day with a charge or a discharge in an hour without the average rate is left out of the CO2 sums whole, and named.
 
 Each run prints its answer and writes a folder under `runs` in the workspace:
 
@@ -166,4 +185,4 @@ If a file does get added by mistake: the gate's test (`tests/test_session24003_p
 - **A real utility download.** The Green Button reader is tested on a fixture made for the tests, not yet on a real utility's file. If yours is refused, the two-column form always works.
 - Bills with energy sent back to the grid, bills split across several rates, gas, and PDFs.
 - A large load that turns off or moves its energy in answer to the price. The load run is a flat load's, and Texas only; the large-load run prices the shape its own intervals hold and models no other.
-- **A real meter or contract.** The meter run and the large-load run have been made on the real public tables on 14 December 2026 (chain 906), with the example meter and contract only, so their answers said they were made up. Interval prices, both carbon rates and the waits outside Texas are not under a public license together.
+- **A real meter, contract or statement.** The meter run and the large-load run have been made on the real public tables on 14 December 2026 (chain 906), with the example meter and contract only, so their answers said they were made up. The battery revenue run was made on them on 15 December 2026 with made-up statements only. Its columns are its own, not a settlement statement's layout: you type your statement's lines into them. Interval prices, both carbon rates and the waits outside Texas are not under a public license together.

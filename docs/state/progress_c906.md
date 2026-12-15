@@ -214,6 +214,64 @@ worktree `erw-w2-c906`.
 - 00:30 Part D (`75ef517b1`): the index README points to `run_commands.md` and the events blocks. The ready folders
   were rebuilt on 15 December: only the build date in headers changed, and every check is the same (series lists 9
   of 9, charts 20 of 20). Row C906-3's later commits still touch only `docs/state/c906` and `runs/c906`.
+- 01:20 Session 22112 (sessions 22112 to 22129 checked free on every branch's commit messages and main's files).
+  Resumed from the line above on `origin/wip/c906-large-load` (`78783719f`). Parts C and D stand as rows C906-2 and
+  C906-3; what is left of them needs Linux (C906-1's gate) or the key (1 January 2027). The third private decision
+  begins on a new branch, `wip/c906-battery-revenue`, from C906-2's head; the documents go on it from here.
+- 01:27 (`76e78b913`) A fifth kind, `statements`: a battery's statement lines, one row an interval (`start`,
+  `discharged_mwh`, `charged_mwh`, `energy_usd`; optional `as_usd` and the MW held in each of five services). The
+  meter kind's time reading is now one function both kinds call (`_interval_times`); `read_public_rows` takes several
+  entities in one pass. The meter, intake and large-load tests: 106 passed.
+- 01:31 (`6d5d123a9`) `erw/private/revenue.py`, `python -m erw.private revenue --label L --node POINT`: the owner's
+  statements beside the real-time price of the battery's own settlement point and of the hub
+  (`ercot_rtm_node_prices`, both `public`), the held MW at the day-ahead clearing price of each service
+  (`ercot_as_prices`, `public`), and the CO2 moved at the hour's average rate and AVERT's marginal rate (the
+  large-load run's two tables), with the battery tab's sign (avoided positive) and its rule for days: a local day
+  with a charge or discharge in an hour without the average rate is left out whole and named. The statements less the
+  point's price is stated and not split. CSV files, `replicate.py` (standard library) and `replicate.do` (Stata, not
+  run: none here).
+- 01:33 (`454839656`) The fixtures (`make_fixtures_revenue.py`): a made-up battery over three July days, a made-up
+  point's and hub's prices with one quarter left out, made-up Regulation Up prices with one hour left out; the day
+  with the average rate's missing hour is a charging day. A smoke run: the replication matches every figure.
+- 01:34 (`c7a007a27`) `package/tests/test_private_revenue.py`, 17 tests against a calculation by hand from the
+  fixtures' rules: each sum, what each interval and day is left out of, the statements kind's typing and its seven
+  refusals, the run's refusals (no state, another place, a node not written as ERCOT writes it, an unknown hub, the
+  hub as the node, a node the copy lacks, a profile held in part, each missing copy), a leak stopped, the path under
+  the test's own watch, and the replication failing when a sum, an interval's CO2 or ancillary figure, or a day left
+  out is changed by hand. Python 3.14: the package's tests 569 passed (exit 0). Python 3.12.10: the eleven private
+  files 464 passed (exit 0); the whole package folder on 3.12 fails only `test_codebook_api.py`'s three tests, for
+  want of `yaml` in that scratch venv.
+- 01:38 (`dd18932d3`) The gate's `tests/test_session24003_private.py` runs the new file, holds `revenue.py` to the
+  seal and the license mark, admits the third fixture maker: OK (9 tests).
+- 01:39 (`ca45c6589`) On the real tables, read-only from the data machine's copies, at a storage resource's real
+  settlement point (`ADL_RN`) with a made-up battery's statements for 1 to 3 October 2026
+  (`runs/c906/trial_revenue_real.sh`): every command exits 0; `replicate.py` matches every figure;
+  `runs/c906/check_revenue_real.py` (pandas and the battery tab's own AVERT profile, no `erw.private`) gives the same
+  point and hub prices, Regulation Up prices and both rates for all 288 intervals (largest difference 1.1e-13 kg).
+  No figure is written: the statements are made up.
+- 01:44 (`9c9535e4a`) The method. A first draft in the open note `docs/methods/private_data.md` failed two tests:
+  that note may name no battery or storage word (the ruling of 4 December: a reviewer may not open such a page).
+  The run's method is now `docs/methods/private_data_battery.md`, section 6 (shut by its name, as the customer
+  battery run's note is); the open note names the fifth kind in neutral words and points there. The how-to
+  (`docs/private_data.md`) and the package README. The 14 modules that read the method notes and the private
+  documents: 378 OK (`test_session177` left out: it reads an archive report this sparse worktree lacks).
+- 01:45 The whole suite on the branch at `9c9535e4a` (a fast-forward of main `0850d15cd`), in window 2's folder on a
+  local branch `wip/c906-rev-suite` (`scripts/suite_gate.py`, `runs/c906/full_suite_e.out`).
+- 01:47 Session 22114, Part C goes on, on `wip/c906-large-block` (from the battery branch's head `e4f128083`, so it
+  carries C906-4). The large-load run's answer said "a block of fixed megawatts is not modeled" and did not read
+  `contract_mw`. Now it reads it as a fixed block: the block's energy at the contract's price, the load's energy
+  above it bought and below it sold at the hub's price in the same interval (`0c1f95e61`). Each interval gains three
+  figures, the sums eleven, the month table two columns; `replicate.py` and `replicate.do` make them again. Terms
+  without `contract_mw` leave the block empty, and the answer says so. `test_private_large.py`: 21 tests, the
+  fixture's 60 MW block against its 50 MW load worked by hand.
+- 01:52 (`1032e29e3`) The open note's large-load section and the how-to, in neutral words: 378 OK.
+- 01:53 (`e09c04868`) On the real hub table with the made-up fixture load: every command exits 0, `replicate.py`
+  4971 of 4971, and `runs/c906/check_block_real.py` (pandas, no `erw.private`) gives each interval's block figure
+  and the nine sums again, largest difference 0 USD. No figure is written.
+- 01:56 Python 3.12: the eleven private files 466 passed; 3.14: the package's tests 571 passed; 24003 OK.
+- 02:07 The whole suite on C906-4 (`9c9535e4a`): 18 failing of 13371, the same 18 names as on C906-2's head (the
+  folder's 17 and main's own `test_session408`; `runs/c906/full_suite_e_names.txt`). Rows C906-4 and C906-5 for
+  chain 900 (`a376e5703`); the landing file's nine readers, 139 OK.
 
 ## To finish
 
@@ -223,8 +281,11 @@ For chain 900 (this window lands nothing):
    macOS have their first run there.
 2. Row C906-2, `wip/c906-large-load`: after C906-1 (it carries C906-1's commits).
 3. Row C906-3, `wip/c906-thesis-ready`: alone or after C906-2 (no file in common).
+4. Row C906-4, `wip/c906-battery-revenue`: after C906-2 (it carries C906-1's and C906-2's commits).
+5. Row C906-5, `wip/c906-large-block`: after C906-4 (it carries it). Rows C906-4 and C906-5, this file's newest
+   lines and the review page's Part E are on `wip/c906-large-block`, the newest branch of this window.
 
-For Samuel: questions 1 to 4 on `docs/reviews/review-2026-12-14-window2-private.md`.
+For Samuel: questions 1 to 6 on `docs/reviews/review-2026-12-14-window2-private.md`.
 
 When the key returns (1 January 2027), a run of a ready niche is the run of `runs/c905/run_local.sh`, one line a
 niche in `docs/state/c906/ready/run_commands.md` (on `wip/c906-thesis-ready`). That means:

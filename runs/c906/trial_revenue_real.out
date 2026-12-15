@@ -1,0 +1,24 @@
+The private workspace is C:\Users\Shared\AppData\Local\Temp\claude\s\855435595288\scratchpad\trial_rev\ws. Nothing in it is sent anywhere by the erw package.
+init=0
+Typed as series: private/private_bess1_statements.csv, 960 rows (288 intervals of 15 minutes, 2026-10-01 to 2026-10-04 UTC, lines: discharged_mwh, charged_mwh, energy_usd, as_usd, regup_mw). Every row carries source, retrieved_at and x_license private.
+Nothing was sent: the check read the file on this machine and opened no connection.
+add=0
+Copied: public/ercot_rtm_node_prices.csv, 119808 rows. ERW ercot_rtm_node_prices: a copy from a file on this machine, placed 2026-12-15T01:39:32Z; 119808 rows
+pull ercot_rtm_node_prices=0
+Copied: public/ercot_as_prices.csv, 480 rows. ERW ercot_as_prices: a copy from a file on this machine, placed 2026-12-15T01:39:34Z; 480 rows
+pull ercot_as_prices=0
+Copied: public/carbon_intensity_hourly.csv, 1536 rows. ERW carbon_intensity_hourly: a copy from a file on this machine, placed 2026-12-15T01:39:36Z; 1536 rows
+pull carbon_intensity_hourly=0
+Copied: public/epa_avert_marginal_co2_hourly.csv, 17520 rows. ERW epa_avert_marginal_co2_hourly: a copy from a file on this machine, placed 2026-12-15T01:39:37Z; 17520 rows
+pull avert=0
+revenue=0
+replicate=0
+8169 of 8169 figures inside the tolerance
+288 intervals; priced 288, Regulation Up priced 48, average rate held 288; the battery tab's profile 288 cells, 28 to 31 hours a cell
+largest difference, node: 0
+largest difference, at_node: 0
+largest difference, hub: 0
+largest difference, regup: 0
+largest difference, average: 0
+largest difference, marginal: 1.14e-13
+check=0

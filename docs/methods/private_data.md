@@ -6,7 +6,7 @@ Energy Research Warehouse (ERW). Written by session 24004 (chain 915, 14 Decembe
 
 **It is not a page.** Nothing here is on the site. It is code a reader runs on their own machine: `python -m erw.private`, or `from erw.private import ...`.
 
-This note covers the workspace, the typing, the public side, the bills run, the load run, the meter run and the seal. The package's fourth run, on a rate plan's terms and a meter's peak, has a note of its own.
+This note covers the workspace, the typing, the public side, the bills run, the load run, the meter run, the large-load run and the seal. The package's fourth run, on a rate plan's terms and a meter's peak, has a note of its own; the fifth kind of file below and the sixth run, which reads it, are in that note too (chain 906).
 
 ## 1. Three steps, kept apart
 
@@ -40,7 +40,7 @@ The second list is a list of names. A sync program under another name, a network
 
 ## 3. Typing a file
 
-`add` reads one file and writes one table in a standard shape ([`docs/datastandard.md`](../datastandard.md)). Four kinds.
+`add` reads one file and writes one table in a standard shape ([`docs/datastandard.md`](../datastandard.md)). Five kinds.
 
 **`bills`**: one row a bill, the columns `period_start`, `period_end`, `kwh`, `amount_usd`, and `demand_kw` if the bill has one.
 
@@ -70,6 +70,8 @@ The second list is a list of names. A sync program under another name, a network
 | A term is one of a fixed list (`erw.private.TERMS`): energy rates, the demand charge, the fixed charge, the peak's hours and days, a contract's price, share and power, and the terms the fourth run reads | a free-text term could not be read by a run, and could hold anything |
 | Each term is written in a unit of its list and converted exactly: cents per kWh and USD per MWh to USD per kWh; kW and kWh to MW and MWh; USD a month as USD; days as a count | the standard's closed list of units |
 | `ts_utc` is the date the term holds from. A later value takes a later date; the same term twice from one date is refused | a run reads the terms in force on a day |
+
+**`statements`** (chain 906): one row an interval of an owner's own statements: the energy delivered to the grid and drawn from it, the amounts paid, and the megawatts held in each ancillary service. Its time is read by the `meter` kind's rules, with the same code; its other rules are in the note of the run that reads it.
 
 **`standard`**: a file already in one of the three shapes (`series`, `entities`, `events`). It is checked (section 4), its columns are kept as written, `retrieved_at` is filled where empty and `x_license` is set.
 
@@ -219,12 +221,14 @@ The run's folder holds `answer.txt`, `meter_intervals.csv` (each interval with i
 | At the hub | the interval's energy times that price |
 | The terms | for each of `contract_price` and `contract_share`, the newest value on or before the interval's start. A term that changes inside the span is followed interval by interval |
 | On the contract | the share `s` of the interval's energy at the contract's price, and the rest, `1 - s`, at the hub's price in the same interval: the Datacenters page's contract arithmetic ([`datacenter_cost.md`](datacenter_cost.md), "The contract"), taken interval by interval |
+| On a fixed block (since session 22114) | when the terms hold `contract_mw`, the newest value on or before the interval's start: the block's energy, `contract_mw` for the interval's length, at the contract's price, and the load's energy above the block bought, or below it sold, at the hub's price in the same interval. It is the same as the load bought at the hub plus the block times the contract's price less the hub's: a fixed volume settled against the hub |
 | CO2 at the average rate | the energy times the grid's average rate of the hour the interval starts in, in tonnes |
 | CO2 at the marginal rate | the energy times AVERT's rate for the interval's month and local standard hour (UTC-6): the mean of 2023's hours of that month and hour, the profile the ERW's other uses of the table read ([`avert_marginal.md`](avert_marginal.md), section 3) |
 
 | Sum | Over |
 |---|---|
 | The energy at the hub and on the contract, and their difference, each also per MWh; the hub's plain mean; the count of intervals in which the contract's price was above the hub's | the compared intervals: those with every hub price inside them and both terms in force at their start |
+| On the block, its difference from the hub, each also per MWh of the load; the block's energy; the energy bought above it and sold below it; the count of intervals in which the load was below the block | the intervals with every hub price inside them and `contract_mw` and the contract's price in force at their start |
 | The tonnes at each rate, the load's energy-weighted rate and the plain mean of each, and the marginal tonnes less the average | the intervals with both rates |
 | The count of intervals, their energy and the highest interval's power | every interval |
 
@@ -232,14 +236,14 @@ The run's folder holds `answer.txt`, `meter_intervals.csv` (each interval with i
 |---|---|
 | An interval without a price or without the terms is counted, named by month and left out of the money sums; one without the hour's average rate is left out of the carbon sums. Nothing is estimated | as in the meter run |
 | The marginal profile is used only whole, 288 of 288 months and hours; with fewer the run is refused | a month and hour without a rate would leave some intervals with none |
-| `contract_mw` is not read, and the answer says so | the load's own intervals give its size |
+| `contract_mw` is read only as the block. Terms without it leave the block's figures empty, and the answer says so; the share's arithmetic needs no size | the load's own intervals give its energy (session 22114: until then `contract_mw` was not read) |
 | The meter and the terms are typed for one place. Terms typed for another are refused | one grid a run |
 | The waits are public rows as written, never combined with the reader's figures: of Berkeley Lab's durations for ERCOT, every figure of the newest year that holds a median (the median and quartile months from request to operation, the count of projects, and the same over five years); of ERCOT's status reports, every figure of the newest report | no public table holds a large load's measured wait in Texas: ERCOT's reports name no request ([`datacenter_cost.md`](datacenter_cost.md), "How long a large load waits"). The durations are of projects that asked to connect to supply the grid, not of loads, and the report's figures are the whole system's totals. The answer says both |
 | Texas only (`erw.private.large.PLACES`); another place is refused with the reason | no other grid has the five tables under a public license on this date |
 
-What the answer says the figures are not: the wholesale energy at a hub and nothing else; the page's arithmetic taken interval by interval, not a real contract (no shape, settlement point, collateral or term; a block of fixed megawatts is not modeled); a trading hub's price, not a load zone's; at the average rate, the grid's mix in the hour, not the energy the load bought; at the marginal rate, 2023's fossil fleet, a short-run rate by month and hour of the day, which can run in the opposite direction to the average; the waits, the grid's and not the load's; and intervals that have passed.
+What the answer says the figures are not: the wholesale energy at a hub and nothing else; the page's arithmetic taken interval by interval, not a real contract (no shape, settlement point, collateral or term); the block, a fixed volume with no shape by hour, no delivery point and no cap on the energy sold back; a trading hub's price, not a load zone's; at the average rate, the grid's mix in the hour, not the energy the load bought; at the marginal rate, 2023's fossil fleet, a short-run rate by month and hour of the day, which can run in the opposite direction to the average; the waits, the grid's and not the load's; and intervals that have passed.
 
-The run's folder holds `answer.txt`, `large_intervals.csv`, `large_months.csv`, `large_figures.csv`, `large_waits.csv`, the reader's meter and terms rows and the public rows used, `run.json`, `replicate.py` and `replicate.do`. The replication makes every interval's figures again (the hub's price, the terms in force, both rates), sums again, chooses the waits' rows again, and compares each with the run's.
+The run's folder holds `answer.txt`, `large_intervals.csv`, `large_months.csv`, `large_figures.csv`, `large_waits.csv`, the reader's meter and terms rows and the public rows used, `run.json`, `replicate.py` and `replicate.do`. The replication makes every interval's figures again (the hub's price, the terms in force, the block, both rates), sums again, chooses the waits' rows again, and compares each with the run's.
 
 **Made on the five tables themselves** (chain 906, 14 December 2026), on the data machine's own copies, with a made-up load and contract: every command exits 0, the replication reproduces every figure, and both rates of every interval match the ERW's own AVERT profile builder and the hourly table read apart from the package. The answer says it is made up, so no figure of it is written here.
 

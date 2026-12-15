@@ -3,7 +3,7 @@
 Short bullets, newest first. Times UTC. Model spend: USD 0 (no model API called). One line a step:
 `docs/state/progress_c906.md`. This window lands nothing; its rows are for chain 900.
 
-## Where it stands (00:28 UTC, 15 December)
+## Where it stands (01:50 UTC, 15 December)
 
 - **Part A, the gate's Linux find: closed, waiting on chain 900's gate.** Row C906-1, branch
   `wip/c906-private-ready` (main, plus the private path, plus the mend). It replaces C915-1.
@@ -15,6 +15,43 @@ Short bullets, newest first. Times UTC. Model spend: USD 0 (no model API called)
 - **Part D, Thesis Builder ready for its writer: the nine niches built (22:21), four faults mended (22:41).**
   Row C906-3, branch `wip/c906-thesis-ready`: `docs/state/c906/ready/`, plus two small code mends in the thesis
   package.
+- **Part E, the third decision: built, tested, ready for chain 900 (row C906-4).** A battery owner's own statements,
+  interval by interval, beside its settlement point's and the hub's prices, the services' prices and the grid's two
+  carbon rates. Branch `wip/c906-battery-revenue`, which lands after C906-2.
+- **Part C goes on: a contract as a fixed block (row C906-5).** The large-load run now reads `contract_mw`: the
+  block at the contract's price, the energy above it bought and below it sold at the hub's price. Until now
+  the answer said a block was not modeled. Branch `wip/c906-large-block`, which lands after C906-4.
+
+## Part E: the third decision, a battery owner's own statements (15 December)
+
+- **What it is:** `python -m erw.private revenue --label bess1 --node ADL_RN`. The owner types the statements' lines,
+  one row an interval: energy delivered and drawn, the energy amount, and, if they have them, the ancillary amount
+  and the megawatts held in each service. The answer stays on the owner's machine, with CSV, Python and Stata files.
+- **Per interval, beside the statements:**
+  - the same net energy at the real-time price of the battery's own settlement point, and at the hub's;
+  - the megawatts held in each service, at that hour's day-ahead clearing price;
+  - the CO2 the battery moved, at the grid's average rate of the hour and at AVERT's marginal rate.
+- **What it says and does not split:** the statements less the point's real-time price. That difference holds the
+  day-ahead settlement, charges and adjustments together; no public price separates them.
+- **Its rules, taken from the battery tab:**
+  - CO2 avoided is positive, added negative;
+  - a day with a charge or a discharge in an hour without the average rate is left out of the CO2 sums whole, and
+    named, so no day counts a charge without its discharge.
+- **Proof:**
+  - 17 tests against a calculation by hand;
+  - the gate's private test now runs them;
+  - Python 3.14: the package's tests 569 passed. Python 3.12: the private files 464 passed.
+- **On the real tables** (a made-up battery at a real storage point, `ADL_RN`, 1 to 3 October 2026, so no figure
+  is written):
+  - every step exits 0, and the replication matches every figure;
+  - a separate script, without the package, gives the same prices and both rates for all 288 intervals.
+- **Its method is in the shut note** (`docs/methods/private_data_battery.md`, section 6). The open note may not use
+  the words battery or storage (your ruling of 4 December), and two tests failed on my first draft there.
+- **Limits:**
+  - ERCOT lists seven days of point prices; the ERW keeps what it read from 28 September 2026 on;
+  - the services' prices are day-ahead only, and the ERW's table of them ends 30 October 2026;
+  - the statements' columns are the run's own, not ERCOT's statement layout: the owner types the lines into them;
+  - no real statement has been read, and Stata has not been run.
 
 ## Part D: the nine niches, ready for their writer (no model call)
 
@@ -144,3 +181,7 @@ Short bullets, newest first. Times UTC. Model spend: USD 0 (no model API called)
 4. Should a Thesis Builder run leave out a publisher's newest month when the table's own header says the latest year
    is partial (EPA's RIN file: D3 at 16.4 million in September 2026 against 135.9 million in August)? Default: no
    change (the run draws it as the table holds it, and a reader may fail the report for it).
+5. May the battery revenue run land as row C906-4, after C906-2, under the same terms? Default: yes (the same
+   package, its shut method note, no page, no visitor change).
+6. May the fixed block land as row C906-5, after C906-4? Default: yes (the large-load run's own figures gain
+   the block; no page, no visitor change).

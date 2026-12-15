@@ -1,0 +1,18 @@
+== 20261215T013938Z_revenue_bess1
+inputs_private_statements.csv: 10 columns; names after it neither a column nor made: ['as_amount', 'ecrs', 'held_ecrs', 'held_nonspin', 'held_regdn', 'held_regup', 'held_rrs', 'line', 'nonspin', 'regdn', 'regup', 'reshape', 'rrs', 's_charged', 's_discharged', 's_held_', 'wide']
+inputs_public.csv: 11 columns; names after it neither a column nor made: ['my_']
+inputs_public.csv: 11 columns; names after it neither a column nor made: ['reshape', 'subinstr', 'wide']
+inputs_public.csv: 11 columns; names after it neither a column nor made: none
+inputs_public.csv: 11 columns; names after it neither a column nor made: none
+revenue_intervals.csv: 31 columns; names after it neither a column nor made: none
+revenue_months.csv: 53 columns; names after it neither a column nor made: none
+exit=0
+== 20261215T015333Z_large_try
+inputs_private_meter.csv: 10 columns; names after it neither a column nor made: none
+inputs_public.csv: 11 columns; names after it neither a column nor made: none
+inputs_private_terms.csv: 9 columns; names after it neither a column nor made: ['term']
+inputs_public.csv: 11 columns; names after it neither a column nor made: none
+inputs_public.csv: 11 columns; names after it neither a column nor made: none
+large_intervals.csv: 19 columns; names after it neither a column nor made: none
+large_months.csv: 38 columns; names after it neither a column nor made: none
+exit=0
