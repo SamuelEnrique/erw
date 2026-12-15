@@ -146,9 +146,9 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 - 07:00 **Landing I prepared:** `task/c900-land-13` in erw-c900c (saved `wip/c900-land13` at `ccacf7f1d`), cut from H's `bcfc1aaa3`: C910-42 merged (`6c5e3b025`, its three commits on C910-41's `a372e5492`; 30 files, 1,001 lines), window 910's three changed documents copied from `d54baaab7` (each equal to its `e0eac298d` copy here first; none of the six held files) and the landing file's delta applied cleanly (49 rows, last C910-42, each once, no marker). Research tests with 15804, 78 and 103: 720 passed, 7 skipped. Waits for H to land: then mark C910-41, merge main and these notes, checks, snapshot, push.
 - 07:21 **Landing H landed:** merge `14b58e9c8` (run 49482217528, checks passed, merged 07:17), Vercel success 07:20; after snapshot c900-after-land12, compare with c900-before-land12: 29 pages, 0 differences (expected). Row C910-41 marked landed on landing I. Landing I since: row C910-43 merged (`15ffff131`, sessions 23079 and 23080), window 910's notes copied to `b7ee8c3b2` (the tenth thirty's files); tests again 731 passed, 7 skipped.
 
-## To finish (15 December, 06:47 UTC, if this window stops)
+## To finish (15 December, 07:21 UTC, if this window stops)
 
-Done: landings A (`b35346485`), B (`d4daecf48`), C (`0c0a2aa62`), D (`d4a2956fb`), E (`51ca0892b`), F (`64d821eff`) G (`09b953623`) and H (`14b58e9c8`),
+Done: landings A (`b35346485`), B (`d4daecf48`), C (`0c0a2aa62`), D (`d4a2956fb`), E (`51ca0892b`), F (`64d821eff`), G (`09b953623`) and H (`14b58e9c8`),
 each 0 differences on the 29 live pages; AVERT's two tables archived. Left, in this order:
 
 1. **Landing I**, `task/c900-land-13` in `erw-c900c` (saved `wip/c900-land13`): rows C910-42 and C910-43 and window 910's notes
