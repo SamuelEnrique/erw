@@ -534,6 +534,13 @@ class CallBDeals(unittest.TestCase):
         self.assertIn('"When a cited requirement, mandate or target for the year stands beside a series of the same unit, the Fact sets "', self.SRC)
         self.assertIn('"Changes of executives take one line together, at most, with their names and dates. "', self.SRC)
 
+    def test_lng_try_5_high_prices_running_events_and_owners(self):
+        # C86 to C89: both readers of LNG try 5 (6 and 6)
+        self.assertIn('"When the series\' highest value falls inside the twelve months, the Fact names it as the highest, with its month, "', self.SRC)
+        self.assertIn('"Two prices are compared only in one unit and at one point of sale: a price at the plant or the terminal and a "', self.SRC)
+        self.assertIn('"An event that runs on (a closure, a force majeure, an outage, a suspension) is told to its latest state a dated "', self.SRC)
+        self.assertIn('"so has the owner of every asset a cited passage names as under construction or decided on in the twelve months; "', self.SRC)
+
     def test_a_fund_s_portfolio_company_is_private(self):
         # C71: BerQ RNG, a portfolio company of Lotus Infrastructure Partners, stood "Not stated" (RNG try 4)
         self.assertIn('"a company that investment funds own (a portfolio company of a private equity or infrastructure firm, a company "', self.SRC)

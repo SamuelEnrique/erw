@@ -1928,6 +1928,10 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         # chain 930 (C85, both readers of RNG try 5 of chain 930: four of the ten lines of the year were executives'
         # changes, while landfill projects, a fuel partnership and a raised guidance were left out)
         "Changes of executives take one line together, at most, with their names and dates. "
+        # chain 930 (C87, both readers of LNG try 5 of chain 930: the Strait of Hormuz told up to 18 March, while
+        # Qatar's first cargo went back through it on 10 May and QatarEnergy extended its force majeure through September)
+        "An event that runs on (a closure, a force majeure, an outage, a suspension) is told to its latest state a dated "
+        "page gives, with that date, never only its start. "
         # chain 930 (C40, both readers of time to connect try 2 of chain 930: a law of 3 December 2026 given by one section,
         # on AI in interconnection studies, while its cited page set out three more that bear on the niche: a single decision
         # point with withdrawal penalties, dynamic line ratings, grid data for studies)
@@ -2062,6 +2066,9 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         # terminals, had no row while the notes named them)
         "the owner of every operating asset of the niche the notes or the series name (each terminal, plant, mine or "
         "network) has a row, with the asset named in value; "
+        # chain 930 (C89, both readers of LNG try 5 of chain 930: Sempra and Port Arthur LNG had no row, while a cited
+        # page named Port Arthur Phase 2 among the year's decisions to build)
+        "so has the owner of every asset a cited passage names as under construction or decided on in the twelve months; "
         "kind is what the company is in the niche (for example \"Reactor "
         "developer\"); metric is \"Role in the niche\" and value is one line from the sources on what it does there, in "
         "words: a figure is written in it only when the figure is the point of the line and a cited passage gives it. "
@@ -2296,6 +2303,15 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         "A change is never measured from a year or a month that stands apart from those beside it (the series' high with "
         "the years after it level below): the Fact, or the risk, measures from the level that follows and names the year "
         "apart as such. "
+        # chain 930 (C86, both readers of LNG try 5 of chain 930: "US LNG exports rose on a year to their highest
+        # September", while March 2026, 573,089 MMcf, was the highest month the chart draws and the Fact called it "close
+        # to" December 2025)
+        "When the series' highest value falls inside the twelve months, the Fact names it as the highest, with its month, "
+        "and no title calls a lower month a high. "
+        # chain 930 (C88, both readers of LNG try 5 of chain 930: Sabine Pass's export price in USD per Mcf at the
+        # terminal set beside Europe's and Asia's benchmark averages in USD per MMBtu where the gas arrives)
+        "Two prices are compared only in one unit and at one point of sale: a price at the plant or the terminal and a "
+        "price where the buyer takes delivery are said to be at different points, and their units are never mixed. "
         # chain 930 (C61, reader a of EV try 5 of chain 930: EVgo's quarter told by its use per stall falling from 295
         # to 283 kWh a day and its revenue, while the same release gave charging revenue up 29% and use per stall up 7%
         # without the automakers' charging programs)
