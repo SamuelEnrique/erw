@@ -4,7 +4,7 @@ For Samuel. Short bullets. Kept current; the state now is first, then each part 
 
 **Nothing landed. Nothing was sent. No model API was called: USD 0. Everything is on branches** (`wip/c910-notes`, `wip/c910-research`, `wip/c910-research-land`, `wip/c910-extraction`). No page a visitor sees changed and no table was written.
 
-## Since 21:10 UTC (13:10 PST): the second sitting, kept current (last line written 08:18 UTC, 15 December)
+## Since 21:10 UTC (13:10 PST): the second sitting, kept current (last line written 08:25 UTC, 15 December)
 
 The window was not running from 17:22 to 21:10 UTC. Still nothing landed, nothing sent, USD 0.
 
@@ -13,15 +13,19 @@ The window was not running from 17:22 to 21:10 UTC. Still nothing landed, nothin
   - Henry Hub 2023 against 2025: USD 2.53 against 3.52 per MMBtu, up 0.99 (38.9%).
   - ERCOT's grid CO2 rate, 2025 against 2023: 314.6 against 336.7 kg per MWh.
   - The gap between ERCOT's Houston and West hubs in 2025: USD 34.47 against 33.74 per MWh, 0.73 apart.
-  - "June to August 2025 against the same months of 2024", at North: USD 35.40 against 28.62 (day-ahead); 32.02 against 25.89 (real-time).
+  - "June to August 2025 against the same months of 2024", at North: USD 35.40 against 28.62 (day-ahead). An older question now answered too: North's real-time price, the whole of 2025 against 2024, USD 32.02 against 25.89. (Corrected at 08:25 UTC: the line written at 08:16 put the whole years' real-time figures under June to August; the summers' real-time means are 32.07 and 28.01.)
   - CAISO's least wind curtailment of 2021 to 2025: 2021, 78,477 MWh. SPP's most of the last three whole years: 2024.
   - An ERCOT hub's lowest price: South 2025 day-ahead USD -1.81 (5 January, 03:00 Central), real-time USD -86.84 (23 September).
   - The 10-year Treasury yield over 2025 (a new answer, the Board's H.15): 4.57% to 4.18%, down 39 basis points.
   - A rate a bank charges on a loan: now refused by name, saying the Treasury yields are held.
   - "A 300 MW data center" with no word for when it draws power: now refused by name, saying to write flat or a window of hours. With "flat": ERCOT USD 85.2 million and 805,512 t of CO2; CAISO USD 89.7 million and 484,366 t (the tons equal the stored csv count; the dollars not checked by hand).
 - **The tenth thirty asked again after the mends (08:18 UTC, research branch): 19 of 24 as asked (was 12), 0 wrong, none with no answer (was 4), 6 of 6 refusals by name.** For your ruling: should "a 300 MW data center" with no word for its draw be read as flat? Today it is refused, saying how to ask.
+- **An eleventh thirty, written before it was asked (08:20 UTC), first asking: 11 of 24 as asked on the research branch (10 on main), 4 wrong, 5 of 6 refusals.**
+  - Wrong: CAISO's solar curtailment by hour of the day, and over March to May (each given another span); SP15's cheapest month (no month named); the growth of ERCOT's approved large loads (given their peak share).
+  - Two give both figures and not the difference asked (tons avoided by CAISO against ERCOT; the US battery fleet's growth). Three held are refused for naming two grids or a span of winter months; three met no answer; tax equity yields met no refusal.
+  - Nothing mended yet. Details: `docs/reviews/research-thirty-2026-12-14.md`.
 - **Found on the research branch only:** its method note linked `battery_carbon.md` (written in session 23031), which test 12213 forbids. Unlinked in 23090. The landing branch's note never had it.
-- **Landings go on: main holds rows C910-1 to C910-40** (chain 900's merge of 06:40 UTC). Rows C910-41 to C910-43 wait, each gated on `wip/c910-research-land-no8` (now `15ffff131`).
+- **Landings go on: main holds rows C910-1 to C910-43** (chain 900's merges of 07:17 and 07:55 UTC, `a525e5422`). No row waits; sessions 23082 to 23090 wait for the full list.
 - **Ninth thirty after its mends: 20 of 24 as asked, 0 wrong, 6 of 6 refusals.** Tenth thirty, first asking: 12 of 24 as asked on the branch (9 on main), 0 wrong; 4 held but refused for naming two years, months or hubs; 4 with no answer.
 - **Three more of the ninth thirty answered or refused by name** (06:34 to 06:47 UTC; landing branch `6c5e3b025`, 852 passed; row C910-42).
   - "How many months did ERCOT batteries that came online in 2024 spend in the queue?" Was: no answer ("spend" read as money). Now refused by name: the file holds none for 2024, 37 for 2025.

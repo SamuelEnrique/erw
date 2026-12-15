@@ -1,0 +1,14 @@
+30 new questions against 1780 earlier
+ma08 0.62 thirty_e_c910.json:ga06
+   new: In how many hours of 2025 did the day-ahead price at ERCOT's West hub go below zero?
+   old: In how many hours of 2025 was the real-time price at ERCOT's West hub below zero?
+mb01 0.60 thirty_j_c910.json:lb07
+   new: How far did the two-year Treasury yield move over 2024?
+   old: How far did the ten-year Treasury yield move over 2025?
+mb08 0.62 thirty_b_c910.json:n05
+   new: Which month of 2025 had the lowest average day-ahead price at CAISO's SP15 hub?
+   old: What was the average day-ahead price at CAISO's NP15 hub in 2025, against SP15?
+md01 0.64 sixty_c840.json:i10
+   new: By how many MW did operating battery storage in the United States grow from the end of 2023 to the end of 2025?
+   old: How much battery storage capacity was operating in the United States at the end of 2025?
+flagged at 0.6: 4
