@@ -1,5 +1,5 @@
 # Chain 920, q85: What was the largest share of Texas's power the sun supplied in a single hour this year, and when?
-# Built by docs/state/c920/answers/build_g.py, 2026-12-15T13:32:01Z
+# Built by docs/state/c920/answers/build_g.py, 2026-12-15T13:41:30Z
 # Careful: ERCOT's balancing area in EIA-930: solar generation over all net generation in the same hour, Central time; 2026 to 13 December. Generation, not demand: power sent to or from neighbours is left out.
 # eia930_ba_wind_solar_hourly: Retrieved: 20261215T061447Z (UTC) by warehouse/connectors/eia930_ba_wind_solar_hourly.py, from the saved six-month files:
 # eia930_ba_wind_solar_hourly: Source: eia:gridmonitor/sixMonthFiles EIA-930 six-month files (Hourly Electric Grid Monitor), https://www.eia.gov/electricity/gridmonitor/about

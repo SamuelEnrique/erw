@@ -1,5 +1,5 @@
 # Chain 920, q100: What was the cleanest day of 2026 on the whole US grid, in CO2 for each unit of power, and the dirtiest?
-# Built by docs/state/c920/answers/build_g.py, 2026-12-15T13:32:01Z
+# Built by docs/state/c920/answers/build_g.py, 2026-12-15T13:41:30Z
 # Careful: Lower 48, kg of CO2 for each MWh generated, each day, as the ERW's carbon intensity method computes it from EIA-930 generation by fuel; 2026 to 2026-11-29, the newest day held. The year's mean is set against the same days of 2025.
 # carbon_intensity_daily: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261202T151003Z-github (2026-12-02T15:10:03Z); that run's own header of the table follows
 # carbon_intensity_daily: Retrieved: 20261202T131906Z (UTC) by warehouse/derived/carbon_intensity.py

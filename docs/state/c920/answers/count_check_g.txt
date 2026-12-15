@@ -17,6 +17,11 @@ q84 hours25: route 2 118  route 1 118  equal
 q84 hours26: route 2 636  route 1 636  equal
 q84 max25_mw: route 2 83597.0  route 1 83597.0  equal
 q84 max26_mw: route 2 91075.0  route 1 91075.0  equal
+q84 max_2019_2025_mw: route 2 85544.0  route 1 85544.0  equal
+q84 max_2019_2025_year: route 2 '2024'  route 1 '2024'  equal
+q84 summer26_degF: route 2 84.36666666666667  route 1 84.36666666666667  equal
+q84 summer26_vs_23_degF: route 2 -1.0  route 1 -1.0  equal
+q84 summer26_vs_25_degF: route 2 2.0333333333333456  route 1 2.0333333333333456  equal
 q85 hour25: route 2 '2025-11-02 09:00'  route 1 '2025-11-02 09:00'  equal
 q85 hour26: route 2 '2026-05-02 11:00'  route 1 '2026-05-02 11:00'  equal
 q85 share25_pct: route 2 58.127778655412875  route 1 58.127778655412875  equal
@@ -78,4 +83,4 @@ q100 max26_day: route 2 '2026-01-25'  route 1 '2026-01-25'  equal
 q100 mean_pct: route 2 -4.161046861567952  route 1 -4.161046861567952  equal
 q100 min26: route 2 246.9406  route 1 246.9406  equal
 q100 min26_day: route 2 '2026-03-22'  route 1 '2026-03-22'  equal
-80 figures recounted, 0 differ
+85 figures recounted, 0 differ

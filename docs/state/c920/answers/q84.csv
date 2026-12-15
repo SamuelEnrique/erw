@@ -1,9 +1,12 @@
 # Chain 920, q84: How many hours of 2026 did Texas's demand pass 80 GW, against 2025?
-# Built by docs/state/c920/answers/build_g.py, 2026-12-15T13:32:01Z
-# Careful: ERCOT's balancing area in EIA-930, hourly demand, Central time; 2026 to 13 December, 2025 the whole year.
+# Built by docs/state/c920/answers/build_g.py, 2026-12-15T13:41:30Z
+# Careful: ERCOT's balancing area in EIA-930, hourly demand, Central time; 2026 to 13 December, 2025 the whole year. The table's hours begin in July 2018; each year's busiest hour from 2019 to 2025 is set beside 2026's. Temperature: NOAA's statewide average for Texas, June to August; weather is not separated from growth.
 # eia930_ba_demand_hourly: Retrieved: 20261215T061040Z (UTC) by warehouse/connectors/eia930_region_hourly.py
 # eia930_ba_demand_hourly: Source: eia:gridmonitor/sixMonthFiles EIA-930 six-month files (Hourly Electric Grid Monitor), https://www.eia.gov/electricity/gridmonitor/about
 # eia930_ba_demand_hourly: File holds 7897558 rows, 2018-07-01T04:00:00Z to 2026-12-15T07:00:00Z. Rebuilt whole by this run from the files above. Per row, source and x_file say where it came from; earlier run logs are in warehouse/output/logs/.
+# noaa_climdiv_state_monthly: Retrieved: 20261023T185222Z (UTC) by warehouse/connectors/noaa_climdiv_states.py; the files: climdiv-norm-pcpnst-v1.0.0-20261006, climdiv-norm-tmpcst-v1.0.0-20261006, climdiv-pcpnst-v1.0.0-20261006, climdiv-tmpcst-v1.0.0-20261006
+# noaa_climdiv_state_monthly: Source: noaa:climdiv NOAA National Centers for Environmental Information, nClimDiv (Vose et al. 2014), statewide files, https://www.ncei.noaa.gov/pub/data/cirs/climdiv/
+# noaa_climdiv_state_monthly: File holds 31458 rows, 2000-01-01T00:00:00Z to 2026-09-01T00:00:00Z. This run wrote 31458 rows: 31458 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
 table,entity,variable,ts_utc,value,role,label
 eia930_ba_demand_hourly,eia930:ERCO,demand_mw,2025-02-20T13:00:00Z,80150.0,h25,2025-02-20 07:00
 eia930_ba_demand_hourly,eia930:ERCO,demand_mw,2025-07-23T20:00:00Z,80177.0,h25,2025-07-23 15:00
@@ -761,3 +764,19 @@ eia930_ba_demand_hourly,eia930:ERCO,demand_mw,2026-10-13T20:00:00Z,80629.0,h26,2
 eia930_ba_demand_hourly,eia930:ERCO,demand_mw,2026-10-13T21:00:00Z,81154.0,h26,2026-10-13 16:00
 eia930_ba_demand_hourly,eia930:ERCO,demand_mw,2025-08-18T22:00:00Z,83597.0,max25,2025-08-18 17:00
 eia930_ba_demand_hourly,eia930:ERCO,demand_mw,2026-07-22T22:00:00Z,91075.0,max26,2026-07-22 17:00
+eia930_ba_demand_hourly,eia930:ERCO,demand_mw (the year's busiest hour),2019-08-12T21:00:00Z,74533.0,ymax_before,2019
+eia930_ba_demand_hourly,eia930:ERCO,demand_mw (the year's busiest hour),2020-08-13T21:00:00Z,74166.0,ymax_before,2020
+eia930_ba_demand_hourly,eia930:ERCO,demand_mw (the year's busiest hour),2021-08-31T21:00:00Z,73476.0,ymax_before,2021
+eia930_ba_demand_hourly,eia930:ERCO,demand_mw (the year's busiest hour),2022-07-20T21:00:00Z,79830.0,ymax_before,2022
+eia930_ba_demand_hourly,eia930:ERCO,demand_mw (the year's busiest hour),2023-08-10T22:00:00Z,85432.0,ymax_before,2023
+eia930_ba_demand_hourly,eia930:ERCO,demand_mw (the year's busiest hour),2024-08-20T22:00:00Z,85544.0,ymax_before,2024
+eia930_ba_demand_hourly,eia930:ERCO,demand_mw (the year's busiest hour),2025-08-18T22:00:00Z,83597.0,ymax_before,2025
+noaa_climdiv_state_monthly,noaa_climdiv:041,"temp_avg (degF, Texas statewide)",2023-06-01T00:00:00Z,82.3,t23,2023-06
+noaa_climdiv_state_monthly,noaa_climdiv:041,"temp_avg (degF, Texas statewide)",2023-07-01T00:00:00Z,86.3,t23,2023-07
+noaa_climdiv_state_monthly,noaa_climdiv:041,"temp_avg (degF, Texas statewide)",2023-08-01T00:00:00Z,87.5,t23,2023-08
+noaa_climdiv_state_monthly,noaa_climdiv:041,"temp_avg (degF, Texas statewide)",2025-06-01T00:00:00Z,81.4,t25,2025-06
+noaa_climdiv_state_monthly,noaa_climdiv:041,"temp_avg (degF, Texas statewide)",2025-07-01T00:00:00Z,82.2,t25,2025-07
+noaa_climdiv_state_monthly,noaa_climdiv:041,"temp_avg (degF, Texas statewide)",2025-08-01T00:00:00Z,83.4,t25,2025-08
+noaa_climdiv_state_monthly,noaa_climdiv:041,"temp_avg (degF, Texas statewide)",2026-06-01T00:00:00Z,82.4,t26,2026-06
+noaa_climdiv_state_monthly,noaa_climdiv:041,"temp_avg (degF, Texas statewide)",2026-07-01T00:00:00Z,84.0,t26,2026-07
+noaa_climdiv_state_monthly,noaa_climdiv:041,"temp_avg (degF, Texas statewide)",2026-08-01T00:00:00Z,86.7,t26,2026-08

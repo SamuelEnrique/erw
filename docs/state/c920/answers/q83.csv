@@ -1,5 +1,5 @@
 # Chain 920, q83: On a winter day in Texas, how much of the power does the sun give at its best hour, against a summer day?
-# Built by docs/state/c920/answers/build_g.py, 2026-12-15T13:32:01Z
+# Built by docs/state/c920/answers/build_g.py, 2026-12-15T13:41:30Z
 # Careful: ERCOT's balancing area in EIA-930: solar generation and demand each hour, Central time. Winter: 1 December 2025 to 28 February 2026; summer: June to August 2026. The best hour is the hour of the day with the most solar on average over the season; its share is the season's average solar at that hour over the average demand at that hour.
 # eia930_ba_wind_solar_hourly: Retrieved: 20261215T061447Z (UTC) by warehouse/connectors/eia930_ba_wind_solar_hourly.py, from the saved six-month files:
 # eia930_ba_wind_solar_hourly: Source: eia:gridmonitor/sixMonthFiles EIA-930 six-month files (Hourly Electric Grid Monitor), https://www.eia.gov/electricity/gridmonitor/about

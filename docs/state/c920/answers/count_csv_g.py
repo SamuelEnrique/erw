@@ -92,6 +92,18 @@ def main():
         y = local(t, CH).year
         if y in n80:
             n80[y] += v > 80000; top[y] = max(top[y], v)
+    ymax = {}
+    for r in rows("eia930_ba_demand_hourly"):
+        if r["entity"] == "eia930:ERCO" and r["variable"] == "demand_mw" and r["value"] != "":
+            y = local(r["ts_utc"], CH).year
+            if 2019 <= y <= 2025:
+                ymax[y] = max(ymax.get(y, 0), float(r["value"]))
+    put("q84", "max_2019_2025_mw", max(ymax.values())); put("q84", "max_2019_2025_year", str(max(ymax, key=ymax.get)))
+    tx = {}
+    for r in rows("noaa_climdiv_state_monthly"):
+        if r["entity"] == "noaa_climdiv:041" and r["variable"] == "temp_avg" and r["ts_utc"][5:7] in ("06", "07", "08"):
+            tx.setdefault(r["ts_utc"][:4], []).append(float(r["value"]))
+    put("q84", "summer26_degF", mean(tx["2026"])); put("q84", "summer26_vs_25_degF", mean(tx["2026"]) - mean(tx["2025"])); put("q84", "summer26_vs_23_degF", mean(tx["2026"]) - mean(tx["2023"]))
     put("q84", "hours26", n80[2026]); put("q84", "hours25", n80[2025]); put("q84", "max26_mw", top[2026]); put("q84", "max25_mw", top[2025])
     # q83, q85
     sol, gen = {}, {}

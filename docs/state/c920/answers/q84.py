@@ -6,8 +6,8 @@ Usage: python q84.py [q84.csv]
 """
 import csv, os, sys
 
-SPEC = [["count", "hours26", "h26"], ["count", "hours25", "h25"], ["val", "max26_mw", "max26"], ["argmax", "max26_hour", "max26"], ["val", "max25_mw", "max25"], ["argmax", "max25_hour", "max25"]]
-EXPECTED = {"hours26": 636.0, "hours25": 118.0, "max26_mw": 91075.0, "max26_hour": "2026-07-22 17:00", "max25_mw": 83597.0, "max25_hour": "2025-08-18 17:00"}
+SPEC = [["count", "hours26", "h26"], ["count", "hours25", "h25"], ["val", "max26_mw", "max26"], ["argmax", "max26_hour", "max26"], ["val", "max25_mw", "max25"], ["argmax", "max25_hour", "max25"], ["max", "max_2019_2025_mw", "ymax_before"], ["argmax", "max_2019_2025_year", "ymax_before"], ["diff", "above_old_max_mw", "max26_mw", "max_2019_2025_mw"], ["mean", "summer26_degF", "t26"], ["mean", "summer25_degF", "t25"], ["mean", "summer23_degF", "t23"], ["diff", "summer26_vs_25_degF", "summer26_degF", "summer25_degF"], ["diff", "summer26_vs_23_degF", "summer26_degF", "summer23_degF"]]
+EXPECTED = {"hours26": 636.0, "hours25": 118.0, "max26_mw": 91075.0, "max26_hour": "2026-07-22 17:00", "max25_mw": 83597.0, "max25_hour": "2025-08-18 17:00", "max_2019_2025_mw": 85544.0, "max_2019_2025_year": "2024", "above_old_max_mw": 5531.0, "summer26_degF": 84.36666666666667, "summer25_degF": 82.33333333333333, "summer23_degF": 85.36666666666667, "summer26_vs_25_degF": 2.0333333333333456, "summer26_vs_23_degF": -1.0}
 
 
 def rows(path):

@@ -1,5 +1,5 @@
 # Chain 920, q96: On how many days of 2026 did California's batteries give more power than its gas plants at the evening peak?
-# Built by docs/state/c920/answers/build_g.py, 2026-12-15T13:32:01Z
+# Built by docs/state/c920/answers/build_g.py, 2026-12-15T13:41:30Z
 # Careful: CAISO's supply by fuel, the hour from 7 pm to 8 pm Pacific each day (the hour of the evening ramp after sunset), hourly averages of the five-minute figures; 1 January to 13 December of each year. Batteries' output is net of charging. Gas plants are those inside CAISO; imports are not counted as gas.
 # caiso_fuel_supply_history: Retrieved: 20261006T091710Z (UTC) by warehouse/connectors/caiso_fuel_supply_history.py
 # caiso_fuel_supply_history: Source: caiso:todays_outlook_fuelsource_history California ISO, Today's Outlook, supply by fuel source history files (https://www.caiso.com/outlook/history/YYYYMMDD/fuelsource.csv)

@@ -93,11 +93,26 @@ def main():
         x = ec[ec.y == y]
         m = x.loc[x.value.idxmax()]
         rows.append(row(T, "eia930:ERCO", "demand_mw", m.ts_utc, m.value, f"max{str(y)[2:]}", m["loc"].strftime("%Y-%m-%d %H:00")))
-    spec = [["count", "hours26", "h26"], ["count", "hours25", "h25"], ["val", "max26_mw", "max26"], ["argmax", "max26_hour", "max26"], ["val", "max25_mw", "max25"], ["argmax", "max25_hour", "max25"]]
-    f = answer("q84", "How many hours of 2026 did Texas's demand pass 80 GW, against 2025?", "", spec, rows, [T],
-               f"ERCOT's balancing area in EIA-930, hourly demand, Central time; 2026 to {ec.t.max().tz_convert(CT).strftime('%d %B')}, 2025 the whole year.")
+    eh = hourly(T, ["eia930:ERCO"], ["demand_mw"], since="2018-01-01")
+    eh["y"] = pd.to_datetime(eh.ts_utc, utc=True).dt.tz_convert(CT).dt.year
+    for y, x in eh[(eh.y >= 2019) & (eh.y <= 2025)].groupby("y"):
+        m = x.loc[x.value.idxmax()]
+        rows.append(row(T, "eia930:ERCO", "demand_mw (the year's busiest hour)", m.ts_utc, m.value, "ymax_before", str(y)))
+    TN = "noaa_climdiv_state_monthly"
+    nt = read(TN, usecols=["entity", "variable", "ts_utc", "value"])
+    nt = nt[(nt.entity == "noaa_climdiv:041") & (nt.variable == "temp_avg") & nt.ts_utc.str[5:7].isin(["06", "07", "08"])]
+    for r in nt.itertuples():
+        if r.ts_utc[:4] in ("2023", "2025", "2026"):
+            rows.append(row(TN, r.entity, "temp_avg (degF, Texas statewide)", r.ts_utc, r.value, f"t{r.ts_utc[2:4]}", r.ts_utc[:7]))
+    spec = [["count", "hours26", "h26"], ["count", "hours25", "h25"], ["val", "max26_mw", "max26"], ["argmax", "max26_hour", "max26"], ["val", "max25_mw", "max25"], ["argmax", "max25_hour", "max25"],
+            ["max", "max_2019_2025_mw", "ymax_before"], ["argmax", "max_2019_2025_year", "ymax_before"], ["diff", "above_old_max_mw", "max26_mw", "max_2019_2025_mw"],
+            ["mean", "summer26_degF", "t26"], ["mean", "summer25_degF", "t25"], ["mean", "summer23_degF", "t23"],
+            ["diff", "summer26_vs_25_degF", "summer26_degF", "summer25_degF"], ["diff", "summer26_vs_23_degF", "summer26_degF", "summer23_degF"]]
+    f = answer("q84", "How many hours of 2026 did Texas's demand pass 80 GW, against 2025?", "", spec, rows, [T, TN],
+               f"ERCOT's balancing area in EIA-930, hourly demand, Central time; 2026 to {ec.t.max().tz_convert(CT).strftime('%d %B')}, 2025 the whole year. The table's hours begin in July 2018; each year's busiest hour from 2019 to 2025 is set beside 2026's. Temperature: NOAA's statewide average for Texas, June to August; weather is not separated from growth.")
     A["q84"]["sentence"] = (f"{int(f['hours26'])} hours in 2026, against {int(f['hours25'])} in 2025. The year's busiest hour: {f['max26_mw']/1e3:.1f} GW at {f['max26_hour']} Central "
-                            f"(2025: {f['max25_mw']/1e3:.1f} GW at {f['max25_hour']}).")
+                            f"(2025: {f['max25_mw']/1e3:.1f} GW at {f['max25_hour']}), {f['above_old_max_mw']/1e3:.1f} GW above the busiest hour of any year from 2019 ({f['max_2019_2025_year']}, {f['max_2019_2025_mw']/1e3:.1f} GW). "
+                            f"Texas's summer (June to August) averaged {f['summer26_degF']:.1f} degrees F, {f['summer26_vs_25_degF']:+.1f} on 2025 but {f['summer26_vs_23_degF']:+.1f} on 2023.")
 
     # ---------------- q83 and q85: the sun in Texas
     TS, TG = "eia930_ba_wind_solar_hourly", "eia930_ba_supply_hourly"

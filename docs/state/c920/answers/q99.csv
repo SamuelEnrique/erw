@@ -1,5 +1,5 @@
 # Chain 920, q99: How often this year did Texas's real-time price pass $1,000, against 2025?
-# Built by docs/state/c920/answers/build_g.py, 2026-12-15T13:32:01Z
+# Built by docs/state/c920/answers/build_g.py, 2026-12-15T13:41:30Z
 # Careful: ERCOT's hub average (of its four trading hubs), the day's highest real-time price (a 15-minute interval) and highest day-ahead hour, USD/MWh, 1 January to 13 December of each year. Counted by day: a day with any interval over $1,000.
 # ercot_hub_prices_daily: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261214T170853Z-github (2026-12-14T17:08:53Z); that run's own header of the table follows
 # ercot_hub_prices_daily: Retrieved: 20261214T160035Z (UTC) by warehouse/derived/ercot_hub_prices_daily.py

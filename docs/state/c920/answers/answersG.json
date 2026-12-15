@@ -1,5 +1,5 @@
 {
- "built": "2026-12-15T13:32:01Z",
+ "built": "2026-12-15T13:41:30Z",
  "tables": {
   "eia930_daily_demand": [
    "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261214T170853Z-github (2026-12-14T17:08:53Z); that run's own header of the table follows",
@@ -16,6 +16,11 @@
    "# Retrieved: 20261215T061447Z (UTC) by warehouse/connectors/eia930_ba_wind_solar_hourly.py, from the saved six-month files:",
    "# Source: eia:gridmonitor/sixMonthFiles EIA-930 six-month files (Hourly Electric Grid Monitor), https://www.eia.gov/electricity/gridmonitor/about",
    "# File holds 5092403 rows, one snapshot; the previous file held 5090771 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "noaa_climdiv_state_monthly": [
+   "# Retrieved: 20261023T185222Z (UTC) by warehouse/connectors/noaa_climdiv_states.py; the files: climdiv-norm-pcpnst-v1.0.0-20261006, climdiv-norm-tmpcst-v1.0.0-20261006, climdiv-pcpnst-v1.0.0-20261006, climdiv-tmpcst-v1.0.0-20261006",
+   "# Source: noaa:climdiv NOAA National Centers for Environmental Information, nClimDiv (Vose et al. 2014), statewide files, https://www.ncei.noaa.gov/pub/data/cirs/climdiv/",
+   "# File holds 31458 rows, 2000-01-01T00:00:00Z to 2026-09-01T00:00:00Z. This run wrote 31458 rows: 31458 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
   ],
   "eia930_ba_supply_hourly": [
    "# Retrieved: 20261215T061040Z (UTC) by warehouse/connectors/eia930_region_hourly.py",
@@ -326,14 +331,22 @@
    "id": "q84",
    "question": "How many hours of 2026 did Texas's demand pass 80 GW, against 2025?",
    "status": "answered",
-   "sentence": "636 hours in 2026, against 118 in 2025. The year's busiest hour: 91.1 GW at 2026-07-22 17:00 Central (2025: 83.6 GW at 2025-08-18 17:00).",
+   "sentence": "636 hours in 2026, against 118 in 2025. The year's busiest hour: 91.1 GW at 2026-07-22 17:00 Central (2025: 83.6 GW at 2025-08-18 17:00), 5.5 GW above the busiest hour of any year from 2019 (2024, 85.5 GW). Texas's summer (June to August) averaged 84.4 degrees F, +2.0 on 2025 but -1.0 on 2023.",
    "figures": {
     "hours26": 636,
     "hours25": 118,
     "max26_mw": 91075.0,
     "max26_hour": "2026-07-22 17:00",
     "max25_mw": 83597.0,
-    "max25_hour": "2025-08-18 17:00"
+    "max25_hour": "2025-08-18 17:00",
+    "max_2019_2025_mw": 85544.0,
+    "max_2019_2025_year": "2024",
+    "above_old_max_mw": 5531.0,
+    "summer26_degF": 84.36666666666667,
+    "summer25_degF": 82.33333333333333,
+    "summer23_degF": 85.36666666666667,
+    "summer26_vs_25_degF": 2.0333333333333456,
+    "summer26_vs_23_degF": -1.0
    },
    "spec": [
     [
@@ -365,12 +378,56 @@
      "argmax",
      "max25_hour",
      "max25"
+    ],
+    [
+     "max",
+     "max_2019_2025_mw",
+     "ymax_before"
+    ],
+    [
+     "argmax",
+     "max_2019_2025_year",
+     "ymax_before"
+    ],
+    [
+     "diff",
+     "above_old_max_mw",
+     "max26_mw",
+     "max_2019_2025_mw"
+    ],
+    [
+     "mean",
+     "summer26_degF",
+     "t26"
+    ],
+    [
+     "mean",
+     "summer25_degF",
+     "t25"
+    ],
+    [
+     "mean",
+     "summer23_degF",
+     "t23"
+    ],
+    [
+     "diff",
+     "summer26_vs_25_degF",
+     "summer26_degF",
+     "summer25_degF"
+    ],
+    [
+     "diff",
+     "summer26_vs_23_degF",
+     "summer26_degF",
+     "summer23_degF"
     ]
    ],
    "tables": [
-    "eia930_ba_demand_hourly"
+    "eia930_ba_demand_hourly",
+    "noaa_climdiv_state_monthly"
    ],
-   "careful": "ERCOT's balancing area in EIA-930, hourly demand, Central time; 2026 to 13 December, 2025 the whole year.",
+   "careful": "ERCOT's balancing area in EIA-930, hourly demand, Central time; 2026 to 13 December, 2025 the whole year. The table's hours begin in July 2018; each year's busiest hour from 2019 to 2025 is set beside 2026's. Temperature: NOAA's statewide average for Texas, June to August; weather is not separated from growth.",
    "note": ""
   },
   {

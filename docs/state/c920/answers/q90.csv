@@ -1,5 +1,5 @@
 # Chain 920, q90: Did heating oil and propane get dearer this winter than last?
-# Built by docs/state/c920/answers/build_g.py, 2026-12-15T13:32:01Z
+# Built by docs/state/c920/answers/build_g.py, 2026-12-15T13:41:30Z
 # Careful: EIA's State Heating Oil and Propane Program, US residential price with delivery, dollars a gallon. EIA surveys it from October to March only; the table's last week is 19 October 2026, so 'this winter' is its first three weeks (5, 12 and 19 October 2026) against the same weeks of 2025 (6, 13 and 20 October). Last winter is October 2025 to March 2026.
 # eia_heating_fuel_prices_weekly: Retrieved: 20261022T005142Z (UTC) by warehouse/connectors/eia_heating_fuel_prices.py; 0 requests of 13
 # eia_heating_fuel_prices_weekly: Source: eia:petroleum/pri/wfr U.S. Energy Information Administration, Heating Oil and Propane Update (API v2, route petroleum/pri/wfr), https://www.eia.gov/petroleum/heatingoilpropane/
