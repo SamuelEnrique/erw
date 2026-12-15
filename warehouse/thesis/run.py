@@ -1127,6 +1127,10 @@ MARKET_RESEARCH_2 = (
     "For a listed company, read its own filings of the twelve months (a current report, a quarterly report) for its credit "
     "facilities, notes, preferred stock and sales of tax credits, each with its size, its lender or buyer and its date as "
     "the filing gives them. "
+    # chain 930 (C78, both readers of curtailment try 4 of chain 930: "Black Hills Corp., NYSE: BKH", while it had
+    # completed its merger with NorthWestern on 16 November 2026 and traded as Bright Horizon Energy, NYSE: HZN)
+    "Read them too for a merger, a new name or a new ticker that took effect in the year, with its date: the company is "
+    "written by its name and ticker of today, its former name beside it. "
     # chain 930 (C46, both readers of EV try 4 of chain 930: Revel written as independent "as of" February 2025, while it
     # had agreed on 26 May 2026 to combine with Voltera and was part of Voltera from 30 June 2026)
     "For a private company, read its own news of the twelve months for a merger, an acquisition or a new owner, with the "
@@ -1343,7 +1347,14 @@ STATUS_SEARCH = (
     "the established press, that says it: listed on an exchange (which exchange, its ticker), privately held (and who "
     "owns or backs it, where the page says), a subsidiary or unit of another company (which), or owned by a state. One "
     "search can serve a company; search by its name. For each company write its name and quote that sentence word for "
-    "word, with its citation. Never guess and never answer from memory: a company for which no page says it is written "
+    "word, with its citation. "
+    # chain 930 (C79, both readers of time to connect try 4 and of curtailment try 4 of chain 930: GridUnity, Grid United,
+    # Arevon, MN8 Energy and BHE Montana "Not stated"; the readers found each private, or its parent, on the company's
+    # own releases and in the SEC's records)
+    "Read also the closing paragraph of the company's own latest release (its \"About\" paragraph), which names its owner "
+    "or its backers, and the SEC's EDGAR record of its filings (a Form D is a private company's sale of shares; a filer "
+    "with no ticker is not listed). "
+    "Never guess and never answer from memory: a company for which no page says it is written "
     "as \"no page found\".\n\nThe companies:\n{names}")
 SCHEMA_STATUS = tb.obj({"companies": {"type": "array", "items": tb.obj({
     "name": tb.S_STR, "status": {"type": "string", "enum": ["Public", "Private", "Subsidiary", "State-owned", "no page found"]},
@@ -1919,6 +1930,11 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         # point with withdrawal penalties, dynamic line ratings, grid data for studies)
         "When a cited passage sets out several sections or provisions of one law, rule or order that bear on the niche, the "
         "event names each of them in a clause, not the first alone. "
+        # chain 930 (C81, both readers of time to connect try 4 and reader a of curtailment try 4 of chain 930: the law
+        # signed on 3 December 2026 written as an "enrolled bill", and its fee told as "moved from a zonal fee", a change
+        # from a draft of the bill taken from a trade article)
+        "A bill signed into law is named a law, with the day it was signed; its provisions are told from its own text as "
+        "enacted, never as changes from a draft of the bill. "
         # chain 930 (C41, both readers of time to connect try 2 of chain 930: FERC's six show-cause orders of 18 June 2026,
         # one to each grid operator it regulates, written as one to PJM)
         "When an agency acts on one day toward several parties in the same matter (an order to each grid operator, a grant "
@@ -2281,6 +2297,10 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         # without the automakers' charging programs)
         "When a cited passage gives a company's or a market's figure two ways (in total and without one part, reported "
         "and adjusted), the sentence gives both, never only the one that falls or only the one that rises. "
+        # chain 930 (C80, both readers of time to connect try 4 of chain 930: 549,988 MW entering the queues in 2025
+        # beside 549 GW holding interconnection agreements in one Fact, "a copy error" to a reader)
+        "A Fact never sets beside its figure another figure of nearly the same size that counts a different thing: that "
+        "figure goes where its own subject is told, or is left out. "
         # chain 930 (C26, both readers of LNG try 2 of chain 930: "the March high came after the Strait of Hormuz closed",
         # while March was 0.7% a day above December 2025, before the closure)
         "A series' value is never joined to an event by words of time (\"after\", \"following\", \"since\", \"as\") unless a "

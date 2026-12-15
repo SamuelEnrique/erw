@@ -522,6 +522,13 @@ class CallBDeals(unittest.TestCase):
         self.assertIn('"Several acts of one kind by one agency in the span (its lease sales, its auctions) are one event with their "', self.SRC)
         self.assertIn('"when the rows hold a listing or a listed company\'s offering of shares or notes, a third sentence on the largest of "', self.SRC)
 
+    def test_curtailment_and_time_to_connect_try_4(self):
+        # C78 to C81: both readers of curtailment try 4 (5 and 5) and of time to connect try 4 (6 and 6)
+        self.assertIn('"Read them too for a merger, a new name or a new ticker that took effect in the year, with its date: the company is "', self.SRC)
+        self.assertIn('"Read also the closing paragraph of the company\'s own latest release (its \\"About\\" paragraph), which names its owner "', self.SRC)
+        self.assertIn('"A Fact never sets beside its figure another figure of nearly the same size that counts a different thing: that "', self.SRC)
+        self.assertIn('"A bill signed into law is named a law, with the day it was signed; its provisions are told from its own text as "', self.SRC)
+
     def test_a_fund_s_portfolio_company_is_private(self):
         # C71: BerQ RNG, a portfolio company of Lotus Infrastructure Partners, stood "Not stated" (RNG try 4)
         self.assertIn('"a company that investment funds own (a portfolio company of a private equity or infrastructure firm, a company "', self.SRC)
