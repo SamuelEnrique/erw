@@ -1,8 +1,8 @@
 {
  "id": "sunwind_run",
  "kind": "run",
- "title": "The sun and the wind take turns through the year",
- "titleLines": 2,
+ "title": "The sun peaks in summer, the wind in winter and spring: they take turns through the year",
+ "titleLines": 3,
  "source": "Source: EIA, monthly net generation by state and source, via ERW (state_generation_mix_monthly). US solar plants (rooftop panels not counted) and wind farms, January 2025 to September 2026, the newest month held.",
  "x": [
   "January 2025",
@@ -57,7 +57,7 @@
    "label": "Jul"
   }
  ],
- "yMax": 60,
+ "yMax": 54,
  "yTicks": [
   {
    "v": 0,
@@ -134,7 +134,7 @@
   "decimals": 1,
   "suffix": "",
   "series": 1,
-  "words": "million MWh from US solar plants\nin"
+  "words": "million MWh from US solar plants,\nmonth of"
  },
  "shapes": {
   "ig": {

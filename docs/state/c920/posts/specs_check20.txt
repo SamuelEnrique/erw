@@ -15,6 +15,8 @@ ok   sun: Dec share of Jun: said 47, figure 47
 ok   wind: winter month: said 43501854.087, figure 43501854.087
 ok   wind: summer month: said 32602976.855, figure 32602976.855
 ok   wind: a third more: said 33, figure 33
+ok   title: the sun's three best months fall in June to August: said 3, figure 3
+ok   title: the wind's three best months fall in December to April: said 3, figure 3
 ok   calls: ercot 2019 days: said 1, figure 1
 ok   calls: ercot 2020 days: said 0, figure 0
 ok   calls: ercot 2021 days: said 4, figure 4

@@ -53,9 +53,17 @@
    "label": "Sep"
   }
  ],
- "runYMin": 100,
- "yMax": 220,
+ "runYMin": 0,
+ "yMax": 218,
  "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 50,
+   "label": "$50"
+  },
   {
    "v": 100,
    "label": "$100"
@@ -67,10 +75,6 @@
   {
    "v": 200,
    "label": "$200 a month"
-  },
-  {
-   "v": 220,
-   "label": ""
   }
  ],
  "series": [
@@ -110,13 +114,13 @@
   "decimals": 0,
   "suffix": "",
   "series": 0,
-  "words": "the average household's electricity bill,\nUS, in"
+  "words": "a household's electricity bill,\nUS average, in"
  },
  "shapes": {
   "ig": {
    "safeTop": 0,
    "safeBottom": 190,
-   "scale": 1.1,
+   "scale": 1.22,
    "titleLines": 4
   }
  },

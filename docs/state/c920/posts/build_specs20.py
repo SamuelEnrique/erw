@@ -60,8 +60,8 @@ def diesel():
               "tone": "cardinal" if y == 2026 else "ink" if y == 2022 else "mark", "tick": (y % 5 == 0 and y not in (2020, 2025)) or y == 2026, "name": f"{y}"} for y in years]
     put({"id": "diesel_bars", "kind": "bars",
          "title": f"Diesel cost ${mean[2026]:.2f} a gallon this year: more, in dollars of the day, than in any year from 1995 on",
-         "titleLines": 3, "source": src, "rows": rows_, "lead": 1, "yMax": 6.0,
-         "yTicks": [{"v": 0, "label": "0"}, {"v": 2, "label": "$2"}, {"v": 4, "label": "$4"}, {"v": 6, "label": "$6"}],
+         "titleLines": 3, "source": src, "rows": rows_, "lead": 1, "yMax": 5.4,
+         "yTicks": [{"v": 0, "label": "0"}, {"v": 2, "label": "$2"}, {"v": 4, "label": "$4 a gallon"}],
          "ticker": {"prefix": "$", "decimals": 2, "suffix": "", "series": 0, "words": "a gallon of diesel, US average,\n5 January to early December of"},
          "shapes": {"ig": dict(REELS["ig"], titleLines=4, tickerIn=True)},
          "facts": {"question": "q50", "means": {y: mean[y] for y in years}}})
@@ -86,12 +86,12 @@ def bill():
          "title": f"The average US household paid ${b26:.0f} a month for electricity this year, ${b26 - b25:.0f} more than in 2025",
          "titleLines": 3, "source": src, "x": [f"{MONTH[int(m[5:7]) - 1]} 2026" for m in months],
          "xTicks": [{"i": i, "label": MON[int(m[5:7]) - 1]} for i, m in enumerate(months)],
-         "runYMin": 100, "yMax": 220,
-         "yTicks": [{"v": 100, "label": "$100"}, {"v": 150, "label": "$150"}, {"v": 200, "label": "$200 a month"}, {"v": 220, "label": ""}],
+         "runYMin": 0, "yMax": 218,
+         "yTicks": [{"v": 0, "label": "0"}, {"v": 50, "label": "$50"}, {"v": 100, "label": "$100"}, {"v": 150, "label": "$150"}, {"v": 200, "label": "$200 a month"}],
          "series": [{"name": "2026", "tone": "cardinal", "values": [round(v, 2) for v in m26]},
                     {"name": "2025", "tone": "mark", "values": [round(v, 2) for v in m25]}],
-         "ticker": {"prefix": "$", "decimals": 0, "suffix": "", "series": 0, "words": "the average household's electricity bill,\nUS, in"},
-         "shapes": {"ig": dict(REELS["ig"], titleLines=4)},
+         "ticker": {"prefix": "$", "decimals": 0, "suffix": "", "series": 0, "words": "a household's electricity bill,\nUS average, in"},
+         "shapes": {"ig": dict(REELS["ig"], titleLines=4, scale=1.22)},
          "facts": {"question": "q48", "bill26": b26, "bill25": b25, "monthly26": m26, "monthly25": m25}})
     rows_ = [{"label": "US 2025", "value": round(b25, 2), "display": f"${b25:.0f}", "tone": "mark", "tick": True, "name": "US, 2025"},
              {"label": "US 2026", "value": round(b26, 2), "display": f"${b26:.0f}", "tone": "ink", "tick": True, "name": "US, 2026"},
@@ -126,14 +126,14 @@ def solstice():
            "(rooftop panels not counted) and wind farms, January 2025 to September 2026, the newest month held.")
     lab = lambda m: f"{MONTH[int(m[5:7]) - 1]} {m[:4]}"
     put({"id": "sunwind_run", "kind": "run",
-         "title": "The sun and the wind take turns through the year",
-         "titleLines": 2, "source": src, "x": [lab(m) for m, _ in sun],
+         "title": "The sun peaks in summer, the wind in winter and spring: they take turns through the year",
+         "titleLines": 3, "source": src, "x": [lab(m) for m, _ in sun],
          "xTicks": [{"i": i, "label": f"{MON[int(m[5:7]) - 1]} {m[2:4]}" if m[5:7] == "01" else MON[int(m[5:7]) - 1]} for i, (m, _) in enumerate(sun) if int(m[5:7]) in (1, 4, 7, 10)],
-         "yMax": 60, "yTicks": [{"v": 0, "label": "0"}, {"v": 20, "label": "20 million MWh"}, {"v": 40, "label": "40"}],
+         "yMax": 54, "yTicks": [{"v": 0, "label": "0"}, {"v": 20, "label": "20 million MWh"}, {"v": 40, "label": "40"}],
          "series": [{"name": "Wind", "tone": "ink", "values": [round(v, 2) for _, v in wind]},
                     {"name": "Sun", "tone": "cardinal", "values": [round(v, 2) for _, v in sun]}],
          "noBand": True,
-         "ticker": {"prefix": "", "decimals": 1, "suffix": "", "series": 1, "words": "million MWh from US solar plants\nin"},
+         "ticker": {"prefix": "", "decimals": 1, "suffix": "", "series": 1, "words": "million MWh from US solar plants,\nmonth of"},
          "shapes": {"ig": dict(REELS["ig"], titleLines=3)},
          "facts": {"questions": ["q46", "q47"]}})
     rows_ = [{"label": "Sun, June", "value": round(d["2025-06"], 2), "display": f"{d['2025-06']:.1f}", "tone": "mark", "tick": True, "name": "Sun, June 2025"},
@@ -148,6 +148,9 @@ def solstice():
          "shapes": {"ig": dict(REELS["ig"], titleLines=4, tickerIn=True)},
          "facts": {"questions": ["q46", "q47"]}})
     check("wind: a third more", round((ww / ws - 1) * 100), round(f47["wind_w_vs_s_pct"]))
+    top_sun = sorted(sun, key=lambda x: -x[1])[:3]; top_wind = sorted(wind, key=lambda x: -x[1])[:3]
+    check("title: the sun's three best months fall in June to August", sum(1 for m, _ in top_sun if m[5:7] in ("06", "07", "08")), 3)
+    check("title: the wind's three best months fall in December to April", sum(1 for m, _ in top_wind if m[5:7] in ("12", "01", "02", "03", "04")), 3)
 
 
 # ---- trade: calls to save power (q57) -----------------------------------------------------------------------------------
