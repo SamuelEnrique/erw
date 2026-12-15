@@ -22,6 +22,10 @@ MATCH = [("curtail",), ("caiso", "california", "spp", "southwest power pool"), (
 # chain 840 (BW33): an hour of the day is not the period's figure. Chain 910 (session 23035, found by the builder of the curtailment hours'
 # price): "what would a battery have paid to charge only in the hours CAISO curtailed solar" was given the year's MWh: a bill is not the MWh
 AVOID = ("rise fastest", "fastest", "price", "forecast", "hour of", "which hour", "share", "percent", "batter", " paid", " pay ", " cost", "dollar") + HOUR_OF_DAY
+# session 23055 (the seventh thirty's ia03): "on how many days of 2025 did CAISO curtail more than 10,000 MWh" was given the year's MWh;
+# a count of days, or one day, is the days answer's (q_curtailment_days)
+AVOID = AVOID + ("how many days", "number of days", "count of days", "which day", "what day", "on how many", "days did", "days was", "days were",
+                 "days saw", "days had", "days with", "days when", "days on which")
 PLACES = {"caiso", "california", "spp", "southwest power pool"}
 COVERS = set()
 TAKES_QUESTION = True

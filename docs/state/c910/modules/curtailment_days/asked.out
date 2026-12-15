@@ -1,0 +1,110 @@
+====================================================================================================
+y1 | On how many days of 2025 did CAISO curtail more than 10,000 MWh of wind and solar?
+log: research: curtailment_days picked (its words: curtail, caiso, how many days) || research: the Python file printed 6 numbers, all matched; Stata not run here (no Stata on this machine)
+id: curtailment_days | answers: On how many days of 2025 did CAISO curtail more than 10,000 MWh of wind and solar? (the year named)
+sentence: On 107 of the 365 days of 2025, CAISO curtailed more than 10,000 MWh of wind and solar; on those days it curtailed 2,881,844 MWh, 76.5% of the 3,765,628 MWh of the period. The most in a day was 77,897 MWh, on 18 May 2025
+why: CAISO's own daily curtailment figures, as the ERW holds them (caiso_curtailment_daily): each day is CAISO's operating day (Pacific), and its wind and solar curtailed is the sum of the day's figures for each fuel. A day is counted when that sum is more than 10,000 MWh (a day equal to it does not count). The period is 2025 (the year named), and every one of its days is held: no day is filled or scaled. Curtailment here is every reason together (local and system); ERCOT's is not in these tables.
+numbers: {"days": 107, "days_period": 365, "mwh_on_days": 2881844.329, "mwh_period": 3765627.878, "top_day": "2025-05-18", "top_day_mwh": 77896.872, "days_share_pct": 29.315068}
+python all matched: True | 6 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "caiso_curtailment_daily", "publisher": "CAISO", "license": "public", "read": "2026-09-27"}
+seconds: 1.0
+====================================================================================================
+y2 | On how many days of 2025 did CAISO curtail wind or solar?
+log: research: curtailment_days picked (its words: curtail, caiso, how many days) || research: the Python file printed 6 numbers, all matched; Stata not run here (no Stata on this machine)
+id: curtailment_days | answers: On how many days of 2025 did CAISO curtail any wind or solar? (the year named)
+sentence: On 364 of the 365 days of 2025, CAISO curtailed some wind or solar; on those days it curtailed 3,765,628 MWh. The most in a day was 77,897 MWh, on 18 May 2025
+why: CAISO's own daily curtailment figures, as the ERW holds them (caiso_curtailment_daily): each day is CAISO's operating day (Pacific), and its wind and solar curtailed is the sum of the day's figures for each fuel. A day is counted when it is above zero. The period is 2025 (the year named), and every one of its days is held: no day is filled or scaled. Curtailment here is every reason together (local and system); ERCOT's is not in these tables.
+numbers: {"days": 364, "days_period": 365, "mwh_on_days": 3765627.878, "mwh_period": 3765627.878, "top_day": "2025-05-18", "top_day_mwh": 77896.872, "days_share_pct": 99.726027}
+python all matched: True | 6 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "caiso_curtailment_daily", "publisher": "CAISO", "license": "public", "read": "2026-09-27"}
+seconds: 1.0
+====================================================================================================
+y3 | How many days in 2025 saw more than 20,000 MWh curtailed in CAISO?
+log: research: curtailment_days picked (its words: curtail, caiso, how many days) || research: the Python file printed 6 numbers, all matched; Stata not run here (no Stata on this machine)
+id: curtailment_days | answers: On how many days of 2025 did CAISO curtail more than 20,000 MWh of wind and solar? (the year named)
+sentence: On 56 of the 365 days of 2025, CAISO curtailed more than 20,000 MWh of wind and solar; on those days it curtailed 2,183,840 MWh, 58.0% of the 3,765,628 MWh of the period. The most in a day was 77,897 MWh, on 18 May 2025
+why: CAISO's own daily curtailment figures, as the ERW holds them (caiso_curtailment_daily): each day is CAISO's operating day (Pacific), and its wind and solar curtailed is the sum of the day's figures for each fuel. A day is counted when that sum is more than 20,000 MWh (a day equal to it does not count). The period is 2025 (the year named), and every one of its days is held: no day is filled or scaled. Curtailment here is every reason together (local and system); ERCOT's is not in these tables.
+numbers: {"days": 56, "days_period": 365, "mwh_on_days": 2183840.361, "mwh_period": 3765627.878, "top_day": "2025-05-18", "top_day_mwh": 77896.872, "days_share_pct": 15.342466}
+python all matched: True | 6 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "caiso_curtailment_daily", "publisher": "CAISO", "license": "public", "read": "2026-09-27"}
+seconds: 1.0
+====================================================================================================
+y4 | On how many days of 2024 did the Southwest Power Pool curtail at least 5,000 MWh of wind?
+log: research: curtailment_days picked (its words: curtail, caiso, how many days) || research: the Python file printed 6 numbers, all matched; Stata not run here (no Stata on this machine)
+id: curtailment_days | answers: On how many days of 2024 did the Southwest Power Pool curtail at least 5,000 MWh of wind? (the year named)
+sentence: On 291 of the 366 days of 2024, the Southwest Power Pool curtailed at least 5,000 MWh of wind; on those days it curtailed 15,454,756 MWh, 99.3% of the 15,568,332 MWh of the period. The most in a day was 225,195 MWh, on 6 April 2024
+why: The Southwest Power Pool's own daily curtailment figures, as the ERW holds them (spp_curtailment_daily): each day is the Central day, and its wind curtailed is the sum of the day's figures for that fuel. A day is counted when that sum is at least 5,000 MWh (a day equal to it counts). The period is 2024 (the year named), and every one of its days is held: no day is filled or scaled. Curtailment here is every reason together (local and system); ERCOT's is not in these tables.
+numbers: {"days": 291, "days_period": 366, "mwh_on_days": 15454755.909, "mwh_period": 15568332.363, "top_day": "2024-04-06", "top_day_mwh": 225194.923, "days_share_pct": 79.508197}
+python all matched: True | 6 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "spp_curtailment_daily", "publisher": "SPP", "license": "public", "read": "2026-09-27"}
+seconds: 0.9
+====================================================================================================
+y5 | On how many days of April 2025 did CAISO curtail solar?
+log: research: curtailment_days picked (its words: curtail, caiso, how many days) || research: the Python file printed 6 numbers, all matched; Stata not run here (no Stata on this machine)
+id: curtailment_days | answers: On how many days of April 2025 did CAISO curtail any solar? (the month named)
+sentence: On 30 of the 30 days of April 2025, CAISO curtailed some solar; on those days it curtailed 686,708 MWh. The most in a day was 62,511 MWh, on 5 April 2025
+why: CAISO's own daily curtailment figures, as the ERW holds them (caiso_curtailment_daily): each day is CAISO's operating day (Pacific), and its solar curtailed is the sum of the day's figures for that fuel. A day is counted when it is above zero. The period is April 2025 (the month named), and every one of its days is held: no day is filled or scaled. Curtailment here is every reason together (local and system); ERCOT's is not in these tables.
+numbers: {"days": 30, "days_period": 30, "mwh_on_days": 686707.684, "mwh_period": 686707.684, "top_day": "2025-04-05", "top_day_mwh": 62510.918, "days_share_pct": 100.0}
+python all matched: True | 6 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "caiso_curtailment_daily", "publisher": "CAISO", "license": "public", "read": "2026-09-27"}
+seconds: 0.8
+====================================================================================================
+y6 | On which day of 2025 did CAISO curtail the most solar?
+log: research: curtailment_days picked (its words: curtail, caiso, how many days) || research: the Python file printed 6 numbers, all matched; Stata not run here (no Stata on this machine)
+id: curtailment_days | answers: On which day of 2025 did CAISO curtail the most solar, and on how many days did it curtail any solar? (the year named)
+sentence: CAISO curtailed the most solar in a day of 2025 on 18 May 2025: 70,731 MWh. It curtailed some solar on 364 of the 365 days
+why: CAISO's own daily curtailment figures, as the ERW holds them (caiso_curtailment_daily): each day is CAISO's operating day (Pacific), and its solar curtailed is the sum of the day's figures for that fuel. A day is counted when it is above zero. The period is 2025 (the year named), and every one of its days is held: no day is filled or scaled. Curtailment here is every reason together (local and system); ERCOT's is not in these tables.
+numbers: {"days": 364, "days_period": 365, "mwh_on_days": 3482322.883, "mwh_period": 3482322.883, "top_day": "2025-05-18", "top_day_mwh": 70731.196, "days_share_pct": 99.726027}
+python all matched: True | 6 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "caiso_curtailment_daily", "publisher": "CAISO", "license": "public", "read": "2026-09-27"}
+seconds: 0.8
+====================================================================================================
+y7 | On how many days of 2025 did CAISO curtail more than 10,000 MWh of wind and solar, against SPP?
+log: research: curtailment_days picked (its words: curtail, caiso, how many days) || research: side by side, CAISO against SPP: curtailment_days is asked once a side || research: the Python file printed 13 numbers, all matched; Stata not run here (no Stata on this machine)
+id: curtailment_days | answers: Side by side, CAISO against SPP: (CAISO) On how many days of 2025 did CAISO curtail more than 10,000 MWh of wind and solar? (the year named); (SPP) On how many days of 2025 did the Southwest Power Pool curtail more than 10,000 MWh of wind and solar? (the year named)
+sentence: Days of 2025 with more than 10,000 MWh of wind and solar curtailed: CAISO 107 days; SPP 220 days
+why: Days of 2025 with more than 10,000 MWh of wind and solar curtailed: the largest, SPP (220 days), less the smallest, CAISO (107 days), is 113 days. Each side is its own answer, asked alone and computed over its own rows: the sides are not cut to the same hours or rows, and only this one figure is set against the others.
+
+CAISO: On 107 of the 365 days of 2025, CAISO curtailed more than 10,000 MWh of wind and solar; on those days it curtailed 2,881,844 MWh, 76.5% of the 3,765,628 MWh of the period. The most in a day was 77,897 MWh, on 18 May 2025. CAISO's own daily curtailment figures, as the ERW holds them (caiso_curtailment_daily): each day is CAISO's operating day (Pacific), and its wind and solar curtailed is the sum of the day's figures for each fuel. A day is counted when that sum is more than 10,000 MWh (a day equal to it does not count). The period is 2025 (the year named), and every one of its days is held: no day is filled or scaled. Curtailment here is every reason together (local and system); ERCOT's is not in these tables.
+
+SPP: On 220 of the 365 days of 2025, the Southwest Power Pool curtailed more than 10,000 MWh of wind and solar; on those days it curtailed 13,037,399 MWh, 96.6% of the 13,497,280 MWh of the period. The most in a day was 227,550 MWh, on 12 April 2025. The Southwest Power Pool's own daily curtailment figures, as the ERW holds them (spp_curtailment_daily): each day is the Central day, and its wind and solar curtailed is the sum of the day's figures for each fuel. A day is counted when that sum is more than 10,000 MWh (a day equal to it does not count). The period is 2025 (the year named), and every one of its days is held: no day is filled or scaled. Curtailment here is every reason together (local and system); ERCOT's is not in these tables.
+numbers: {"caiso_days": 107, "caiso_days_period": 365, "caiso_mwh_on_days": 2881844.329, "caiso_mwh_period": 3765627.878, "caiso_top_day": "2025-05-18", "caiso_top_day_mwh": 77896.872, "caiso_days_share_pct": 29.315068, "spp_days": 220, "spp_days_period": 365, "spp_mwh_on_days": 13037399.274, "spp_mwh_period": 13497280.057, "spp_top_day": "2025-04-12", "spp_top_day_mwh": 227549.645, "spp_days_share_pct": 60.273973, "sides_apart": 113}
+python all matched: True | 13 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "caiso_curtailment_daily", "publisher": "CAISO", "license": "public", "read": "2026-09-27"}
+table: {"table": "spp_curtailment_daily", "publisher": "SPP", "license": "public", "read": "2026-09-27"}
+seconds: 2.2
+====================================================================================================
+y8 | On how many days did CAISO curtail more than 500 MW of solar in 2025?
+log: research: curtailment_days picked (its words: curtail, caiso, how many days) || research: curtailment_days not answered (the question names an amount in MW; a day's curtailment is held in MWh, and the MW of an hour are the hours answer's ("In how many hours of 2025 did CAISO curtail more than 1,000 MWh of solar?"))
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question names an amount in MW; a day's curtailment is held in MWh, and the MW of an hour are the hours answer's ("In how many hours of 2025 did CAISO curtail more than 1,000 MWh of solar?").
+seconds: 0.0
+====================================================================================================
+y9 | How many days in a row did CAISO curtail solar in 2025?
+log: research: curtailment_days picked (its words: curtail, caiso, how many days) || research: curtailment_days not answered (the question asks for a run of days in a row; this answer counts the days of a period, not runs of them)
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question asks for a run of days in a row; this answer counts the days of a period, not runs of them.
+seconds: 0.0
+====================================================================================================
+y10 | How much wind and solar did CAISO curtail in 2025?
+log: research: curtailment_year picked (its words: curtail, caiso, how much) || research: the Python file printed 5 numbers, all matched; Stata not run here (no Stata on this machine)
+id: curtailment_year | answers: How much solar and wind did CAISO curtail in 2025, in MWh, against 2024? (the year named)
+sentence: In 2025, CAISO curtailed 3,765,628 MWh of solar and wind (solar 3,482 GWh, wind 283 GWh), up 10.0% from 3,423,377 MWh in 2024; the most in a month was 919,020 MWh, in 2025-03
+why: The ERW's monthly curtailment table, built from CAISO's own daily records by the curtailment method: the twelve months of 2025 summed (the year named). A month is in that table only when every one of its days is held, so nothing is scaled up or filled.
+numbers: {"mwh": 3765627.878, "months": 12, "mwh_year_before": 3423376.593, "solar_mwh": 3482322.883, "wind_mwh": 283304.995, "change_pct": 9.997477, "top_month": "2025-03", "top_month_mwh": 919019.539, "low_month": "2025-11", "low_month_mwh": 27190.414}
+python all matched: True | 5 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "iso_curtailment_monthly", "publisher": "CAISO; ERCOT; SPP", "license": "public", "read": "2026-09-29"}
+seconds: 0.7
+====================================================================================================
+y11 | On how many days of 2026 so far did CAISO curtail more than 10,000 MWh of wind and solar?
+log: research: curtailment_days picked (its words: curtail, caiso, how many days) || research: the Python file printed 6 numbers, all matched; Stata not run here (no Stata on this machine)
+id: curtailment_days | answers: On how many days of 1 January to 4 November 2026 did CAISO curtail more than 10,000 MWh of wind and solar? (the year so far, to the latest day held)
+sentence: On 126 of the 308 days of 1 January to 4 November 2026, CAISO curtailed more than 10,000 MWh of wind and solar; on those days it curtailed 4,652,570 MWh, 87.3% of the 5,331,959 MWh of the period. The most in a day was 112,882 MWh, on 17 May 2026
+why: CAISO's own daily curtailment figures, as the ERW holds them (caiso_curtailment_daily): each day is CAISO's operating day (Pacific), and its wind and solar curtailed is the sum of the day's figures for each fuel. A day is counted when that sum is more than 10,000 MWh (a day equal to it does not count). The period is 1 January to 4 November 2026 (the year so far, to the latest day held), and every one of its days is held: no day is filled or scaled. Curtailment here is every reason together (local and system); ERCOT's is not in these tables.
+numbers: {"days": 126, "days_period": 308, "mwh_on_days": 4652569.777, "mwh_period": 5331959.275, "top_day": "2026-05-17", "top_day_mwh": 112882.332, "days_share_pct": 40.909091}
+python all matched: True | 6 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "caiso_curtailment_daily", "publisher": "CAISO", "license": "public", "read": "2026-11-05"}
+seconds: 1.1
+====================================================================================================
+y12 | On how many days of 2025 did ERCOT curtail wind?
+log: research: not answered (none: ['no curtailment figure is held for ERCOT (ERCOT publishes no figure of the wind or solar it curtailed that the warehouse holds); curtailment is held for CAISO and the Southwest Power Pool'])
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: no curtailment figure is held for ERCOT (ERCOT publishes no figure of the wind or solar it curtailed that the warehouse holds); curtailment is held for CAISO and the Southwest Power Pool.
+seconds: 0.0
