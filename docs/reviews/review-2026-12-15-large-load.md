@@ -4,6 +4,15 @@ Portable laptop, one window, sessions 24100 on, branch `wip/c925-large-load`. In
 20 December is honoured (no page, no landing, no table written from here). Model spend USD 0. Every figure below is
 counted again by `runs/c925/review_counts.py` into `docs/state/c925/review_counts.csv`. Newest first.
 
+## 11:31 UTC: FirstEnergy's company-wide column is not a state
+
+- FirstEnergy's deck has a company-wide column headed "FE"; its rows had carried "FE" as their state. They now carry
+  no state, and Part D ranks only the two-letter codes of US states.
+- For your read, interim: were the list to end on the interim rows, Part D would read Texas, Pennsylvania, Illinois,
+  Ohio and West Virginia, in that order (`runs/c925/part_d_interim.csv`). The ERW holds a docket source for the first
+  four; the license record's verdict for Texas is "needs written permission", and it has none for the other three.
+  The order comes from the fetch's table when there is one.
+
 ## 11:29 UTC: the fetch made safer for the data machine
 
 - Five refusals in a row stop the fetch with what it has kept (if the SEC refused the data machine's agent too, it

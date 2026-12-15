@@ -96,7 +96,7 @@ def fe_rows(par):
         if r["kind"] == "table":
             cls = {"contracted": "under agreement", "pipeline": "asked"}[r["measure"]]
             words = "Contracted" if r["measure"] == "contracted" else "Pipeline"
-            st = r["scope"] if len(r["scope"]) == 2 else ""
+            st = r["scope"] if r["scope"] in R.STATES.values() else ""  # "FE" is the deck's company-wide column, not a state
             x.update(parties="FirstEnergy Corp" + (f" ({st})" if st else ""), x_utility_basis="the parent (the deck's state column)" if st else "the parent",
                      x_state=st, x_state_basis="the deck's state column" if st else "not stated", x_service_date_words=r["horizon"],
                      x_service_year=r["horizon"][:4], x_measure_words=f"cumulative data center demand, {r['measure']}", x_stage_words=words)

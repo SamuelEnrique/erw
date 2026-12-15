@@ -101,6 +101,9 @@ class TestTable(unittest.TestCase):
         # no column of the table is a sum: every mw is a figure some filing printed
         self.assertTrue(all(r["x_value_as_written"] for r in t if r["status"] != "none named"))
         self.assertEqual(len({r["event_id"] for r in t}), len(t))
+        # session 24119: FirstEnergy's company-wide column ("FE") is not a state
+        self.assertEqual({r["x_state"] for r in by("firstenergy")} - {""}, {"OH", "PA", "MD", "WV", "NJ"})
+        self.assertIn("FirstEnergy Corp", {r["parties"] for r in by("firstenergy")})
 
     def test_without_pge_table(self):
         t, cov, nt = self.run_main("--pge", os.path.join(self.tmp, "absent.csv"))
@@ -116,10 +119,10 @@ class TestPartD(unittest.TestCase):
         d = importlib.util.module_from_spec(spec)
         spec.loader.exec_module(d)
         row = lambda st, mw, **k: dict(dict(status="asked", mw=mw, x_state=st, x_whose="the company's", x_load_kind="data centers"), **k)
-        ranked = d.rank([row("AA", "600"), row("AA", "600"), row("BB", "1000"), row("CC", "5000", x_load_kind="not data centers (x)"),
-                         row("DD", "9000", x_whose="another body's, by the sentence: PJM forecasts"), row("EE", "", status="none named"),
-                         row("", "7000")])
-        self.assertEqual([(st, r["mw"]) for st, r in ranked], [("BB", "1000"), ("AA", "600")])  # 600 twice is not 1,200
+        ranked = d.rank([row("OH", "600"), row("OH", "600"), row("PA", "1000"), row("TX", "5000", x_load_kind="not data centers (x)"),
+                         row("VA", "9000", x_whose="another body's, by the sentence: PJM forecasts"), row("GA", "", status="none named"),
+                         row("", "7000"), row("FE", "19070")])  # "FE": FirstEnergy's deck's company-wide column, not a state
+        self.assertEqual([(st, r["mw"]) for st, r in ranked], [("PA", "1000"), ("OH", "600")])  # 600 twice is not 1,200
 
 
 if __name__ == "__main__":

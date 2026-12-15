@@ -31,11 +31,15 @@ def read(p):
     return [r for r in csv.DictReader(ln for ln in open(p, encoding="utf-8") if not ln.startswith("#"))] if os.path.exists(p) else []
 
 
+US = set("AL AK AZ AR CA CO CT DE DC FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK "
+         "OR PA RI SC SD TN TX UT VT VA WA WV WI WY".split())  # a state column holding anything else (a deck's "FE") is not ranked
+
+
 def rank(rows):
     """{state: the row with the largest single mw}, ranked; never a sum."""
     best = {}
     for r in rows:
-        if r.get("status") == "none named" or not r.get("mw") or not r.get("x_state"):
+        if r.get("status") == "none named" or not r.get("mw") or r.get("x_state") not in US:
             continue
         if not r.get("x_whose", "the company's").startswith("the company's") or r.get("x_load_kind", "").startswith("not data centers"):
             continue
@@ -63,7 +67,8 @@ def main():
         p = next((x for x in paused if com and com.split(" (")[0] in x["publisher"]), None)
         sheet.append(dict(rank=i, state=st, largest_single_mw=r["mw"], its_status=r["status"], its_utility=r["parties"], its_filed=r["event_date"],
                           its_address=r["source_url"], commission=com or "(no docket source held)", docket_source=s.get("source", ""),
-                          source_license=s.get("license", ""), license_verdict=v.get("verdict", "(not read)"),
+                          source_license=s.get("license", ""), license_verdict=v.get("verdict", "(no verdict in the license record)"),
+                          how_last_read=s.get("report", ""),
                           paused=("paused since " + p["paused_on"]) if p else "no"))
     with open(out, "w", newline="", encoding="utf-8") as f:
         f.write(f"# Chain 925, Part D: the five states read next, by the largest single figure one filing states for each (no sum), from {os.path.relpath(src, ROOT)}; "

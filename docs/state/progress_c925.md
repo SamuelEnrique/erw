@@ -11,6 +11,9 @@ Review page for Samuel: `docs/reviews/review-2026-12-15-large-load.md`.
 
 ## State, newest first
 
+- 11:31 UTC (session 24119): FirstEnergy's company-wide deck column ("FE") no longer taken for a state; Part D ranks
+  US state codes only, and its sheet names how the ERW last read each commission. Part D tried on the interim rows
+  (`runs/c925/part_d_interim.csv`, for review). 26 tests pass. `wip/c925-extract` not yet pushed.
 - 11:28 UTC (sessions 24117 to 24118): 8-Ks under Item 7.01 (investor-day and EEI slides) added to the work list
   and the fetch (1,575 filings; C925-1 told, about 700 requests more); an interim table for review from the research
   pass's verified SEC passages (`runs/c925/table_interim/`, 203 rows: chain 900's 179 and 24 of 10 parents); the
