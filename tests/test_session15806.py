@@ -658,8 +658,14 @@ class Bw37to39(unittest.TestCase):
 
     def test_turned_words_leave_the_card(self):
         import engine
+        # chain 910 (session 23169): the states ranked by their retail price are an answer of their own now (q_retail_price_states, test
+        # 23169); BW39's point stands, that the one-place retail card is not given a ranking
+        ranked = "Which state had the cheapest residential electricity in 2025?"
         for q in self.TURNED:
             m, why = engine.pick(q)
+            if q == ranked:
+                self.assertEqual(getattr(m, "NAME", None), "retail_price_states", q)
+                continue
             self.assertIsNone(m, q)
 
     def test_gasoline_stocks(self):

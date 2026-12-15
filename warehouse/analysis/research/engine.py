@@ -90,7 +90,9 @@ MODULES = [m for m in ("q_premium_batteries", "q_battery_half_revenue", "q_curta
                                    # session 23133 (the thirteenth thirty's oc01): CAISO's battery fleet's highest hour over a year
                                    "q_caiso_battery_year",
                                    # session 23137 (the thirteenth thirty's of03): the transmission circuit miles ERCOT put into service in a year
-                                   "q_ercot_transmission_miles")
+                                   "q_ercot_transmission_miles",
+                                   # session 23169 (the fifteenth thirty's qf02): the states ranked by their retail electricity price
+                                   "q_retail_price_states")
            if os.path.exists(os.path.join(HERE, m + ".py"))]
 import engine_places as ep  # noqa: E402
 # grids whose prices or queues the ERW holds only under a license it does not have (license_status: NYISO, ISO-NE, MISO),
