@@ -3928,6 +3928,27 @@ def no_search_talk(o, log, key=""):
     return o
 
 
+_COUNT_NOUNS = {"sum": "sums", "round": "rounds", "loan": "loans", "grant": "grants", "financing": "financings",
+                "investment": "investments", "award": "awards", "deal": "deals", "facility": "facilities",
+                "commitment": "commitments", "raise": "raises", "offering": "offerings", "bond": "bonds", "transaction": "transactions"}
+
+
+def among_found(m):
+    """Chain 930 (C62, the window's own check of LNG try 4, RNG try 4, EV try 5 and uranium try 3: "Among the sum of the
+    last twelve months found are Montauk's facility", "Among the public money found are DOE's USD 2.7 billion"): "The
+    largest X (of the year) is Y" is written "Among the Xs found (in the year) is Y", the verb agreeing with Y as the
+    sentence's own verb did, a singular count noun made plural, a time phrase put after "found"."""
+    what, verb = m.group(1).strip(), m.group(2).lower()
+    when = ""
+    t = re.search(r"\s+(?:of|in|during) (the year|the last twelve months|the twelve months|the past year|\d{4})$", what)
+    if t:
+        what, when = what[:t.start()], f" in {t.group(1)}"
+    words = what.split()
+    if words and words[-1].lower() in _COUNT_NOUNS:
+        words[-1] = _COUNT_NOUNS[words[-1].lower()]
+    return f"Among the {' '.join(words)} found{when} {'is' if verb in ('is', 'was') else 'are'} "
+
+
 def found_not_largest(fact, log):
     """Chain 825 (both readers of datacenter try 2: "the largest private rounds are Emerald AI's USD 150 million" while
     VoltaGrid raised USD 1 billion in May): the Capital rows are what the run found, not the whole market. "The largest X
@@ -3936,8 +3957,8 @@ def found_not_largest(fact, log):
     for sent in sentences(fact.get("text", "")):
         if re.search(r"\blargest\b", sent, re.I):
             # chain 930 (C52, geothermal try 3 of chain 930: "The largest public money in these rows is ...")
-            again = re.sub(r"^The largest ([^,.;]{3,60}?) in (?:the|these) (?:Capital )?rows (?:is|was|are|were) ", lambda m: f"Among the {m.group(1)} found are ", sent)
-            again = re.sub(r"^The largest ([^,.;]{3,60}?) (?:is|was|are|were) ", lambda m: f"Among the {m.group(1)} found are ", again)
+            again = re.sub(r"^The largest ([^,.;]{3,60}?) in (?:the|these) (?:Capital )?rows (is|was|are|were) ", among_found, sent)
+            again = re.sub(r"^The largest ([^,.;]{3,60}?) (is|was|are|were) ", among_found, again)
             # chain 845: one thing found "is" among them ("Among the public money found are a conditional loan commitment")
             again = re.sub(r"^(Among the [^,.;]{3,60}? found) are (?=(?:a|an|one)\b)(?![^.]*\band (?:a|an|the|one)\b)", r"\1 is ", again)
             if re.search(r"\blargest\b", again, re.I):

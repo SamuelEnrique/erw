@@ -794,3 +794,25 @@ class WholeOfAPart(unittest.TestCase):
         src = open(os.path.join(ROOT, "warehouse", "thesis", "run.py"), encoding="utf-8").read()
         self.assertIn("The whole the series is a part of, from the same table", src)
         self.assertIn("wid = whole_of(picks[n][\"id\"], by_id)", src)
+
+
+class AmongFound(unittest.TestCase):
+    """C62: "Among the sum of the last twelve months found are", "Among the public money found are"."""
+
+    def go(self, t):
+        return R.found_not_largest({"text": t, "sources": []}, lambda _: None)["text"]
+
+    def test_the_verb_agrees_and_the_noun_is_plural(self):
+        self.assertEqual(self.go("The largest sum of the last twelve months is Montauk's facility of up to USD 200 million."),
+                         "Among the sums found in the last twelve months is Montauk's facility of up to USD 200 million.")
+        self.assertEqual(self.go("The largest public money was DOE's USD 2.7 billion of task orders."),
+                         "Among the public money found is DOE's USD 2.7 billion of task orders.")
+        self.assertEqual(self.go("The largest private financing is EVgo's USD 225 million facility."),
+                         "Among the private financings found is EVgo's USD 225 million facility.")
+        self.assertEqual(self.go("The largest financings of the year were the USD 9.75 billion financing of Commonwealth LNG and the USD 8.6 billion of CP2."),
+                         "Among the financings found in the year are the USD 9.75 billion financing of Commonwealth LNG and the USD 8.6 billion of CP2.")
+
+    def test_rows_talk_still_goes(self):
+        self.assertEqual(self.go("The largest public money in these rows is the Department of Energy's selection of up to USD 25 million."),
+                         "Among the public money found is the Department of Energy's selection of up to USD 25 million.")
+
