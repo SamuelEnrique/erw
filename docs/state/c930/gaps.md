@@ -350,3 +350,14 @@ One slip of the writer, recorded: atlantica.com asks for 10 seconds between requ
 | General Matter's NRC application (28 September 2026) and its Export-Import Bank letters of interest; Urenco's first LEU+ cylinder (2 November 2026), its shareholders; Orano's Project IKE | generalmatter.com; urenco.com; orano.group | twelve months, rows, Timing | no events store; no status pass |
 | Miners' year: Energy Fuels' White Mesa campaign, enCore's Upper Spring Creek (1 December 2026), Peninsula's Lance incident and restart notice, Ur-Energy, Uranium Energy Corp, Boss Energy's 30% of Alta Mesa; FluxPoint, ConverDyn and Solstice at Metropolis | the companies' own pages and releases; ASX | twelve months, rows | no events store |
 | The Russian import law's caps and waivers to 1 January 2028; three Federal Register notices (Orano's hearing, the in situ recovery proposed rule, Urenco's assessment) | congress.gov PL 118-62; federalregister.gov API | Policy, risks | no events store |
+
+## 04 Renewable natural gas for transport, try 4 (no events store; Way 2, read 15 December 2026)
+
+| Fact | Page | Used in | Why the store lacked it |
+|---|---|---|---|
+| EPA's final rule for 2026 and 2027 read whole: cellulosic 1.36 and 1.43 billion RINs, the 2025 waiver (1.38 to 1.21 billion), biogas most of the cellulosic; renewable electricity removed; the pathway table (Q is D3); waiver credit prices USD 1.61 and 1.91 | epa.gov; govinfo.gov FR 2026-06275; federalregister.gov | trend 1, scope, Policy, risks | no events store |
+| 45Z: Notice 2026-53 (credit years 2025 to 2029, manure rates), the proposed rules (4 February 2026), the 45ZCF-GREET change logs of June and September 2026 | irs.gov n-26-53; energy.gov change logs | terms, risks, twelve months | no events store |
+| CARB's monthly LCFS report: USD 88 in November 2026, USD 60 for 2025 | ww2.arb.ca.gov monthly credit transfer reports | trend 2 (C35) | the ERW's weekly series ends on 9 November 2026 |
+| Montauk: the late-filing notice (10 November 2026), its facility of up to USD 200 million and the default test, its third quarter, realized RIN prices; OPAL's quarter and Fortistar's 83.4%; Clean Energy's and Aemetis's credit sales; WM's eighteenth plant; Republic's joint venture | sec.gov filings and exhibits | Capital, companies, risks, Timing | no rounds or filings pass (C34) |
+| Archaea under bp and its sale process (August 2026); UGI; TotalEnergies' joint venture; CalBioGas Hilmar and CDFA's grant; Sagepoint (Ares); BerQ's bonds; Novilla's USD 45 million | bp.com; ugies.com; totalenergies; cdfa.ca.gov; wastedive.com; americanbiogascouncil.org; qcintel.com | companies, Capital | no status pass |
+| The D3 RIN price: EPA draws it only as a chart (no figure); the cellulosic waiver credit price for 2026 is not on EPA's table | epa.gov RIN trades page | risks (Not known) | a warehouse gap (see 04, try 2): no ERW table holds a D3 price |
