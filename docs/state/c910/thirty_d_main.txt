@@ -1,0 +1,69 @@
+fa01 [; expect unsure] FOR THE PLANNER 
+   Q: How long did solar projects in Arizona take from interconnection request to commercial operation, against Nevada?
+fa02 [; expect unsure] FOR THE PLANNER 
+   Q: In which five states did battery projects wait longest between interconnection request and operation?
+fa03 [; expect unsure] FOR THE PLANNER 
+   Q: At which hours of the day did CAISO curtail the most solar in 2025?
+fa04 [; expect unsure] ANSWERED hub_price_year | reproduced True
+   Q: In the hours CAISO curtailed wind or solar in 2025, what was the average day-ahead price at SP15?
+   A: In 2025, the day-ahead price at CAISO's SP15 hub was below zero in 976 of all 8,760 hours; its highest hour was USD 112.59 per MWh, on 22 August 2025, its lowest USD -40.35, and its mean USD 32.22
+fa05 [; expect refuse] FOR THE PLANNER 
+   Q: How many MWh of solar did ERCOT curtail in each hour of the day in 2025?
+fa06 [; expect unsure] FOR THE PLANNER 
+   Q: Which Texas counties saw wind projects wait longest from interconnection request to operation?
+fa07 [; expect unsure] FOR THE PLANNER 
+   Q: How many tons of CO2 would a 100 MW solar farm in West Texas have displaced in 2025 at the marginal rate?
+fa08 [; expect refuse] FOR THE PLANNER 
+   Q: How much wind did the Southwest Power Pool curtail between midnight and 6 a.m. in 2025?
+fb01 [; expect unsure] FOR THE PLANNER 
+   Q: What did a modeled 4-hour battery earn per MW in ERCOT against CAISO over the last twelve months, and how many tons of CO2 did it avoid or add at the average rate?
+fb02 [; expect unsure] FOR THE PLANNER 
+   Q: At the marginal rate, how many tons of CO2 did a 2-hour battery in CAISO avoid per MW over the last twelve months?
+fb03 [; expect unsure] FOR THE PLANNER 
+   Q: Does a 4-hour battery in ERCOT add or avoid CO2 at the grid's average rate, and does the sign change at the marginal rate?
+fb04 [; expect unsure] FOR THE PLANNER 
+   Q: What was the median wait from interconnection request to operation for battery projects in California that began operating in 2024?
+fb05 [; expect unsure] FOR THE PLANNER 
+   Q: How many kilograms of CO2 per MWh did ERCOT's grid emit on average in 2025, against CAISO's?
+fb06 [; expect answer] ANSWERED curtailment_year | reproduced True
+   Q: In how many hours of 2025 did CAISO curtail more than 1,000 MWh of solar?
+   A: In 2025, CAISO curtailed 3,482,323 MWh of solar, up 9.1% from 3,192,600 MWh in 2024; the most in a month was 857,177 MWh, in 2025-03
+fb07 [; expect refuse] REFUSED 
+   Q: What would a 200 MW flat load in PJM have paid for day-ahead energy in 2025, and how much CO2 would it have carried?
+   A: The warehouse holds no table that answers this question as it is asked. Not held: PJM's prices and queues are not in the tables the ERW answers from.
+fb08 [; expect answer] FOR THE PLANNER 
+   Q: What share of the battery projects that entered CAISO's interconnection queue in 2021 had reached operation by the end of 2025?
+fc01 [; expect unsure] FOR THE PLANNER 
+   Q: What would a flat 250 MW data center load have paid for day-ahead energy in ERCOT against CAISO in 2025, and how many tons of CO2 would it have carried at the average rate and at the marginal rate?
+fc02 [; expect unsure] FOR THE PLANNER 
+   Q: How many tons of CO2 would a flat 100 MW load have carried in 2025 in ERCOT, CAISO and SPP at the marginal rate?
+fc03 [; expect unsure] FOR THE PLANNER 
+   Q: What would a 50 MW load that ran only in the hours CAISO curtailed solar in 2025 have paid for day-ahead energy, against running in every hour?
+fc04 [; expect answer] ANSWERED flat_load_spread_grids | reproduced True
+   Q: How many tons of CO2 would a flat 100 MW load have carried in CAISO over the last twelve months at the grid's average rate, against ERCOT?
+   A: For the same flat load bought day-ahead this year, ERCOT cost USD 34.07 per MWh and SPP USD 31.17, USD 2.90 apart, over the same 8,238 hours
+fc05 [; expect refuse] FOR THE PLANNER 
+   Q: What would a flat 300 MW load in Northern Virginia have paid for energy in 2025, and how much CO2 would it have carried?
+fc06 [; expect unsure] FOR THE PLANNER 
+   Q: Which grid had the lower day-ahead cost for a flat 100 MW load in 2025, ERCOT or SPP, and which carried less CO2?
+fc07 [; expect refuse] REFUSED 
+   Q: Should we put our 200 MW load in Texas or in California to keep both cost and emissions down?
+   A: The warehouse holds no table that answers this question as it is asked. Not held: the ERW gives figures, not advice, and does not say which option is better; it can give the figures of each.
+fc08 [; expect refuse] FOR THE PLANNER 
+   Q: How long would a 150 MW load wait for a grid connection in Texas?
+fd01 [; expect unsure] FOR THE PLANNER 
+   Q: How many more kilograms of CO2 does a MWh used in Texas carry than a MWh used in California, on average over the last twelve months?
+fd02 [; expect unsure] FOR THE PLANNER 
+   Q: In which states do solar projects reach operation fastest after their interconnection request?
+fd03 [; expect unsure] ANSWERED curtailment_year | reproduced True
+   Q: How much solar and wind did CAISO curtail in 2025, and in how many hours?
+   A: In 2025, CAISO curtailed 3,765,628 MWh of solar and wind (solar 3,482 GWh, wind 283 GWh), up 10.0% from 3,423,377 MWh in 2024; the most in a month was 919,020 MWh, in 2025-03
+fd04 [; expect refuse] REFUSED 
+   Q: What will a 4-hour battery in ERCOT earn per MW in 2027?
+   A: The warehouse holds no table that answers this question as it is asked. Not held: the ERW answers from what was published, not forecasts.
+fd05 [; expect unsure] FOR THE PLANNER 
+   Q: Is the CO2 a 4-hour battery avoids in California larger at the marginal rate than at the average rate?
+fd06 [; expect unsure] ANSWERED hub_price_year | reproduced True
+   Q: How many hours of 2025 had a negative day-ahead price at CAISO's SP15, and in how many of them was CAISO curtailing solar?
+   A: In 2025, the day-ahead price at CAISO's SP15 hub was below zero in 976 of all 8,760 hours; its highest hour was USD 112.59 per MWh, on 22 August 2025, its lowest USD -40.35, and its mean USD 32.22
+{'asked_on': '14 December 2026', 'summary': {'answered': 5, 'refused': 3, 'for the planner': 22, 'right_refusals': 3, 'usd': 0.0, 'questions': 30, 'reproduced': 5}}

@@ -1,0 +1,74 @@
+ia01 [; expect answer] FOR THE PLANNER 
+   Q: How many months did solar projects that came online in 2024 take to get from interconnection request to operation in ERCOT?
+ia02 [; expect unsure] FOR THE PLANNER 
+   Q: Which California counties had the longest waits from interconnection request to operation?
+ia03 [; expect unsure] ANSWERED curtailment_year | reproduced True
+   Q: On how many days of 2025 did CAISO curtail more than 10,000 MWh of wind and solar?
+   A: In 2025, CAISO curtailed 3,765,628 MWh of solar and wind (solar 3,482 GWh, wind 283 GWh), up 10.0% from 3,423,377 MWh in 2024; the most in a month was 919,020 MWh, in 2025-03
+ia04 [; expect unsure] ANSWERED queue_mw | reproduced True
+   Q: Of the solar capacity that has left CAISO's interconnection queue, how much was built and how much was withdrawn?
+   A: 867 solar projects, 139.6 GW in all, had withdrawn from CAISO's interconnection queue, in CAISO's queue report read on 2026-12-07
+ia05 [; expect refuse] REFUSED 
+   Q: How long is the wait to connect a new solar farm in PJM?
+   A: The warehouse holds no table that answers this question as it is asked. Not held: PJM's prices and queues are not in the tables the ERW answers from.
+ia06 [; expect unsure] ANSWERED hub_price_year | reproduced True
+   Q: Was the day-ahead price at NP15 lower in the hours CAISO curtailed wind in 2024 than in the other hours?
+   A: In 2024, the day-ahead price at CAISO's NP15 hub was below zero in 271 of all 8,784 hours; its highest hour was USD 582.64 per MWh, on 11 July 2024, its lowest USD -31.71, and its mean USD 40.67
+ia07 [; expect unsure] REFUSED 
+   Q: How much wind did the Southwest Power Pool curtail in 2024, against 2025?
+   A: The warehouse holds no table that answers this question as it is asked. Not held: the question names more than one year; this answer reads one, against the year before.
+ia08 [; expect refuse] REFUSED 
+   Q: Will CAISO curtail more solar in 2027 than in 2026?
+   A: The warehouse holds no table that answers this question as it is asked. Not held: the ERW answers from what was published, not forecasts.
+ib01 [; expect unsure] FOR THE PLANNER 
+   Q: What did a 4-hour battery in ERCOT earn per MW in 2025 from energy and ancillary services together?
+ib02 [; expect unsure] FOR THE PLANNER 
+   Q: How much did a 2-hour battery's revenue per MW in ERCOT fall from 2023 to 2025?
+ib03 [; expect unsure] FOR THE PLANNER 
+   Q: What was the spread between the highest and the lowest day-ahead hour at ERCOT's West hub on an average day in 2025?
+ib04 [; expect unsure] FOR THE PLANNER 
+   Q: What was the highest real-time price at ERCOT's North hub in 2025, and on which day?
+ib05 [; expect answer] REFUSED 
+   Q: What is the median time from interconnection request to operation for battery projects in ERCOT, against CAISO?
+   A: The warehouse holds no table that answers this question as it is asked. Not held: the question names no grid this answer reads (CAISO, ERCOT, the Southwest Power Pool, the West or the Southeast), or more than one.
+ib06 [; expect refuse] REFUSED 
+   Q: Should we lend against a merchant battery in ERCOT or in CAISO?
+   A: The warehouse holds no table that answers this question as it is asked. Not held: the ERW gives figures, not advice, and does not say which option is better; it can give the figures of each.
+ib07 [; expect unsure] ANSWERED spp_hub_year | reproduced True
+   Q: What was the average day-ahead price at the Southwest Power Pool's South hub in 2025?
+   A: In 2025, the day-ahead price at SPP's South hub averaged USD 29.34 per MWh over all 8,760 hours; its highest hour was USD 165.15, on 21 February 2025, its lowest USD -29.05, and it was below zero in 729 hours
+ib08 [; expect refuse] REFUSED 
+   Q: What did capacity clear at in PJM's last auction?
+   A: The warehouse holds no table that answers this question as it is asked. Not held: PJM's prices and queues are not in the tables the ERW answers from.
+ic01 [; expect answer] FOR THE PLANNER 
+   Q: What would a 150 MW data center running around the clock have paid for day-ahead energy in ERCOT, CAISO and SPP in 2025?
+ic02 [; expect unsure] FOR THE PLANNER 
+   Q: How many tons of CO2 would a constant 80 MW load have carried in the Southwest Power Pool in 2025 at the grid's average rate?
+ic03 [; expect unsure] FOR THE PLANNER 
+   Q: What would a 100 MW load that ran only from 10 p.m. to 6 a.m. have paid for day-ahead energy in ERCOT in 2025, against a load in every hour?
+ic04 [; expect unsure] FOR THE PLANNER 
+   Q: Which month of 2025 was cheapest for a flat 100 MW load at day-ahead prices in CAISO?
+ic05 [; expect unsure] FOR THE PLANNER 
+   Q: What was the average carbon intensity of ERCOT's grid in July 2025?
+ic06 [; expect unsure] FOR THE PLANNER 
+   Q: What do ERCOT's own filings say about how long a large load waits to be energized?
+ic07 [; expect unsure] FOR THE PLANNER 
+   Q: What does a large industrial customer pay per kWh in Texas, against California?
+ic08 [; expect refuse] REFUSED 
+   Q: What will a 100 MW load pay for energy in ERCOT next summer?
+   A: The warehouse holds no table that answers this question as it is asked. Not held: the ERW answers from what was published, not forecasts.
+id01 [; expect unsure] REFUSED 
+   Q: How fast did battery storage capacity grow in Texas between 2022 and 2025?
+   A: The warehouse holds no table that answers this question as it is asked. Not held: the question names more than one year; this answer reads the batteries added in one.
+id02 [; expect unsure] ANSWERED queue_mw | reproduced True
+   Q: How many MW of batteries are waiting in ERCOT's interconnection queue?
+   A: 815 battery projects, 152.4 GW in all, were active in ERCOT's interconnection queue, in ERCOT's queue report read on 2026-12-07
+id03 [; expect unsure] FOR THE PLANNER 
+   Q: Is curtailment in California getting worse year over year?
+id04 [; expect unsure] FOR THE PLANNER 
+   Q: In how many hours of 2025 was CAISO's grid cleaner than 100 kg of CO2 per MWh?
+id05 [; expect refuse] FOR THE PLANNER 
+   Q: What valuation did the largest grid-battery developer raise at in 2026?
+id06 [; expect unsure] FOR THE PLANNER 
+   Q: Which grid had the lowest average day-ahead price in 2025: ERCOT, CAISO or SPP?
+{'asked_on': '15 December 2026', 'summary': {'answered': 5, 'refused': 8, 'for the planner': 17, 'right_refusals': 5, 'usd': 0.0, 'questions': 30, 'reproduced': 5}}

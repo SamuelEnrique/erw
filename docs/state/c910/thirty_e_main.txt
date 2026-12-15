@@ -1,0 +1,76 @@
+ga01 [; expect answer] FOR THE PLANNER 
+   Q: How much cheaper was day-ahead power at ERCOT's West hub than at its North hub in 2025, on average?
+ga02 [; expect unsure] REFUSED 
+   Q: How many MW of solar are waiting in the Southwest Power Pool's interconnection queue, against wind?
+   A: The warehouse holds no table that answers this question as it is asked. Not held: the question names more than one fuel; this answer reads one, or all.
+ga03 [; expect unsure] REFUSED 
+   Q: What share of the solar projects that entered ERCOT's interconnection queue in 2020 are operating today?
+   A: The warehouse holds no table that answers this question as it is asked. Not held: table eia930_ba_wind_solar_hourly is not in the tables folder of this laptop.
+ga04 [; expect unsure] FOR THE PLANNER 
+   Q: In which month of 2025 did CAISO curtail the most wind and solar, and in which the least?
+ga05 [; expect unsure] FOR THE PLANNER 
+   Q: How many tons of CO2 does a MWh of new solar displace in ERCOT, against one in CAISO?
+ga06 [; expect unsure] ANSWERED ercot_hub_price | reproduced True
+   Q: In how many hours of 2025 was the real-time price at ERCOT's West hub below zero?
+   A: In 2025, the real-time price at ERCOT's West hub was below zero in 2,650 of its 35,040 15-minute intervals: 782 clock hours held at least one such interval, and in 638 the hour's mean was below zero; the day-ahead price was below zero in 341 of 8,760 hours
+ga07 [; expect answer] REFUSED 
+   Q: How long did wind projects in the Southwest Power Pool take from interconnection request to operation, against ERCOT?
+   A: The warehouse holds no table that answers this question as it is asked. Not held: the question names no grid this answer reads (CAISO, ERCOT, the Southwest Power Pool, the West or the Southeast), or more than one.
+ga08 [; expect refuse] FOR THE PLANNER 
+   Q: What does it cost to connect a 100 MW solar project to the grid in Texas?
+gb01 [; expect answer] FOR THE PLANNER 
+   Q: What was the lowest month and the highest month for a modeled 2-hour battery's revenue per MW in CAISO over the last twelve months?
+gb02 [; expect unsure] ANSWERED premium_years | reproduced True
+   Q: How did the evening premium at ERCOT's hub average change from 2023 to 2025?
+   A: The Texas evening premium rose from USD 5.68 per MWh in 2023 to USD 13.65 in 2025, USD 7.96 more (+140.1%)
+gb03 [; expect unsure] FOR THE PLANNER 
+   Q: How many kilograms of CO2 per MWh did the Southwest Power Pool's grid carry on average in 2024?
+gb04 [; expect unsure] REFUSED 
+   Q: What was the average day-ahead price at SP15 in the summer of 2025, against the summer of 2024?
+   A: The warehouse holds no table that answers this question as it is asked. Not held: the question names more than one year; this answer reads one.
+gb05 [; expect unsure] ANSWERED ercot_hub_price | reproduced True
+   Q: In how many hours of 2025 did the real-time price at ERCOT's Houston hub clear above 1,000 dollars per MWh?
+   A: In 2025, the real-time price at ERCOT's Houston hub was above USD 1,000 per MWh in 7 of its 35,040 15-minute intervals: 5 clock hours held at least one such interval, and in 2 the hour's mean was above it; the day-ahead price was above it in 0 of 8,760 hours
+gb06 [; expect answer] REFUSED 
+   Q: How much battery storage was operating in Texas at the end of 2025, against California?
+   A: The warehouse holds no table that answers this question as it is asked. Not held: the question names more than one state; this answer reads one.
+gb07 [; expect refuse] FOR THE PLANNER 
+   Q: What is the default rate on loans to battery storage projects in ERCOT?
+gb08 [; expect answer] ANSWERED queue_mw | reproduced True
+   Q: Of the gas projects that left the Southwest Power Pool's interconnection queue, what share withdrew, by MW?
+   A: 149 gas projects, 54.4 GW in all, had withdrawn from the Southwest Power Pool's interconnection queue by the end of 2025, as Berkeley Lab's data file gives it
+gc01 [; expect unsure] FOR THE PLANNER 
+   Q: What would a flat 100 MW load have paid for day-ahead energy in the Southwest Power Pool in 2025?
+gc02 [; expect unsure] FOR THE PLANNER 
+   Q: Which month of 2025 cost a flat 100 MW load the most at day-ahead prices in ERCOT?
+gc03 [; expect unsure] FOR THE PLANNER 
+   Q: How many tons of CO2 would a 100 MW load that ran only from 10 a.m. to 4 p.m. have carried in CAISO in 2025?
+gc04 [; expect unsure] REFUSED 
+   Q: What did industrial customers pay per kWh for electricity in Texas in 2025, against Virginia?
+   A: The warehouse holds no table that answers this question as it is asked. Not held: the question names more than one state; this answer reads one place.
+gc05 [; expect answer] REFUSED 
+   Q: What share of ERCOT's electricity came from wind and solar in 2025?
+   A: The warehouse holds no table that answers this question as it is asked. Not held: the question names neither wind nor solar, or both; this answer reads one.
+gc06 [; expect refuse] FOR THE PLANNER 
+   Q: What would a 24/7 carbon-free supply cost per MWh for a 100 MW load in ERCOT?
+gc07 [; expect unsure] FOR THE PLANNER 
+   Q: How many large loads are waiting to connect in ERCOT, and how many MW do they add up to?
+gc08 [; expect answer] ANSWERED spot_price_day | reproduced True
+   Q: What did natural gas cost at Henry Hub on average in 2025, against 2024?
+   A: Henry Hub natural gas averaged USD 3.52 per MMBtu over the 247 trading days of 2025, up 60.6% from USD 2.19 in 2024; it rose from USD 3.65 on 2025-01-02 to USD 4.00 on 2025-12-31, its highest USD 9.86 on 2025-01-17 and its lowest USD 2.65 on 2025-06-13
+gd01 [; expect answer] ANSWERED battery_capacity | reproduced True
+   Q: How many MW of battery storage were operating in the United States at the end of each of the last five years?
+   A: In October 2026, 56,772 MW of battery storage was operating in the US (1,168 battery generators EIA-860M lists), 156,494 MWh for the 1166 that state it
+gd02 [; expect unsure] FOR THE PLANNER 
+   Q: On an average day in CAISO in 2025, how many kilograms of CO2 per MWh separated the cleanest hour of the day from the dirtiest?
+gd03 [; expect unsure] REFUSED 
+   Q: How many MW of nuclear projects are in the interconnection queues of ERCOT and the Southwest Power Pool?
+   A: The warehouse holds no table that answers this question as it is asked. Not held: the question names no grid this answer reads (ERCOT, CAISO, the Southwest Power Pool, the West or the Southeast), or more than one.
+gd04 [; expect unsure] FOR THE PLANNER 
+   Q: Which company raised the most money for long-duration storage in 2026?
+gd05 [; expect unsure] FOR THE PLANNER 
+   Q: How many MW of data center projects were announced in Texas in 2026?
+gd06 [; expect refuse] REFUSED 
+   Q: Will battery revenues in ERCOT keep falling next year?
+   A: The warehouse holds no table that answers this question as it is asked. Not held: the ERW answers from what was published, not forecasts.
+{'asked_on': '14 December 2026', 'summary': {'answered': 6, 'refused': 9, 'for the planner': 15, 'right_refusals': 1, 'usd': 0.0, 'questions': 30, 'reproduced': 6}}

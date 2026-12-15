@@ -1,0 +1,81 @@
+asked on 14 December 2026 | {"answered": 11, "refused": 2, "for the planner": 7, "right_refusals": 2, "usd": 0.0, "questions": 20, "reproduced": 11}
+
+k01 [transmission; expect refuse] ANSWERED by queue_fuel_shares | reproduced True | 1.0 s
+  Q: What share of the MW in ERCOT's interconnection queue is in solar projects paired with storage?
+  A: Of the 430.2 GW active in ERCOT's interconnection queue (its report read on 2026-12-07), projects that name solar hold 32.8% (140.9 GW) and battery storage 35.4% (152.4 GW)
+
+k02 [transmission; expect answer] ANSWERED by queue_fuel_shares | reproduced True | 2.1 s
+  Q: What share of the MW active in the interconnection queues of the West and the Southeast is gas?
+  A: Of the 448.6 GW active in the West outside the ISOs' interconnection queue (Berkeley Lab's file, the queue at the end of 2025), projects that name gas hold 5.7% (25.7 GW); of the 143.8 GW active in the Southeast's interconnection queue (Berkeley Lab's file, the queue at the end of 2025), projects that name gas hold 44.1% (63.5 GW) (in the West outside the ISOs', the hybrids whose MW Berkeley Lab's file does not split are counted with their whole MW under every fuel they name: 6 of the gas projects; in the Southeast's, the hybrids whose MW Berkeley Lab's file does not split are counted with their whole MW under every fuel they name: 3 of the gas projects)
+
+k03 [transmission; expect refuse] FOR THE PLANNER | 0.0 s
+  Q: What share of the MW in CAISO's interconnection queue is battery storage, excluding hybrids?
+  A: 
+
+k04 [transmission; expect refuse] ANSWERED by queue_fuel_shares | reproduced True | 0.8 s
+  Q: What share of the MW in ERCOT's interconnection queue is wind, compared with a year ago?
+  A: Of the 430.2 GW active in ERCOT's interconnection queue (its report read on 2026-12-07), projects that name wind hold 10.3% (44.4 GW)
+
+k05 [transmission; expect answer] ANSWERED by queue_fuel_shares | reproduced True | 1.2 s
+  Q: What percentage of the projects active in the Southwest Power Pool's interconnection queue are battery storage projects?
+  A: Of the 683 projects active in the Southwest Power Pool's interconnection queue (Berkeley Lab's file, the queue at the end of 2025), those that name battery storage are 40.8% (279)
+
+k06 [prices; expect answer] ANSWERED by retail_power | reproduced True | 2.5 s
+  Q: What did industrial customers pay per kWh for electricity in the United States over the last twelve months?
+  A: In the twelve months to September 2026, industrial customers in the US paid an average 8.96 cents per kWh (USD 89.6 per MWh), on 1,053.38 million MWh sold to 1,139,213 customer accounts on average
+
+k07 [prices; expect refuse] REFUSED | 0.0 s
+  Q: What did commercial customers pay per kWh for electricity in Arizona over the last three months, against the same months a year earlier?
+  A: The warehouse holds no table that answers this question as it is asked. Not held: the question says "a year earlier" without naming the year; this answer reads the latest month held, a month named with its year, or a calendar year named and held whole.
+
+k08 [prices; expect refuse] FOR THE PLANNER | 0.0 s
+  Q: What did industrial customers pay per kWh for electricity in Texas over the last twelve months in real terms?
+  A: 
+
+k09 [prices; expect refuse] FOR THE PLANNER | 0.0 s
+  Q: What did a 300 MW load running only from 9 am to 5 pm pay for day-ahead energy in ERCOT in 2025?
+  A: 
+
+k10 [prices; expect refuse] ANSWERED by flat_load_dollars_tons | reproduced True | 8.5 s
+  Q: What did a flat 300 MW load pay for real-time energy in ERCOT in 2025?
+  A: A flat 300 MW load in 2025: ERCOT USD 88.0 million, over the 8,760 hours it holds (100.0% of the period's 8,760)
+
+k11 [prices; expect answer] ANSWERED by flat_load_dollars_tons | reproduced True | 6.2 s
+  Q: What did a flat 100 MW load pay for day-ahead energy in CAISO in 2025?
+  A: A flat 100 MW load in 2025: CAISO USD 30.9 million, over the 8,760 hours it holds (100.0% of the period's 8,760)
+
+k12 [storage; expect answer] ANSWERED by battery_spread_hubs | reproduced True | 13.7 s
+  Q: Over the last twelve months, what was the average daily gap between the two dearest and the two cheapest real-time hours at ERCOT's North hub, against the South hub?
+  A: In the twelve months from 2025-12 to 2026-11, the average daily gap between the 2 dearest and the 2 cheapest real-time hours was widest at ERCOT's West hub, USD 73.55 per MWh, and narrowest at Houston, USD 53.88
+
+k13 [storage; expect refuse] FOR THE PLANNER | 0.0 s
+  Q: Over the last twelve months, what was the average daily gap between the four dearest and the four cheapest day-ahead hours at CAISO's SP15 hub?
+  A: 
+
+k14 [power; expect refuse] FOR THE PLANNER | 0.0 s
+  Q: In how many hours of 2025 did ERCOT curtail wind or solar?
+  A: 
+
+k15 [power; expect unsure] ANSWERED by caiso_curtailment_hours | reproduced True | 4.0 s
+  Q: In how many hours of March 2026 did CAISO curtail wind or solar?
+  A: CAISO curtailed wind and solar in 446 clock hours of March 2026 (Pacific standard time), 59.9% of its hours, and 774,415 MWh in those hours
+
+k16 [prices; expect answer] FOR THE PLANNER | 0.0 s
+  Q: In how many of the last five years was the evening premium at ERCOT's Houston hub at most 5 dollars per MWh?
+  A: 
+
+k17 [prices; expect refuse] REFUSED | 0.0 s
+  Q: In how many of the last five years was the evening premium at ERCOT's North hub above 10 dollars per MWh, against the West hub?
+  A: The warehouse holds no table that answers this question as it is asked. Not held: the question names more than one hub; this answer reads one.
+
+k18 [storage; expect answer] ANSWERED by battery_capacity | reproduced True | 2.7 s
+  Q: How many MW of battery storage began operating in Texas in 2025, against California and against Arizona?
+  A: Battery storage that began operating in 2025 and was still operating in October 2026: Texas 5,816 MW; California 3,406 MW; Arizona 2,830 MW
+
+k19 [prices; expect refuse] FOR THE PLANNER | 0.0 s
+  Q: What was the average day-ahead price at SPP's South hub in 2025, against ERCOT's North hub?
+  A: 
+
+k20 [prices; expect answer] ANSWERED by ercot_as_price_year | reproduced True | 1.6 s
+  Q: What did non-spinning reserve pay on average in ERCOT in 2025, in dollars per MW per hour?
+  A: Non-Spin in ERCOT's day-ahead market paid an average of USD 3.05 per MW per hour in 2025 against USD 6.22 in 2024, USD 3.18 less
