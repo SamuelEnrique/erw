@@ -1,5 +1,5 @@
 # Chain 920, q200: Is natural gas at the main trading hub dearer this December than last?
-# Built by docs/state/c920/answers/build_l.py, 2026-12-15T22:07:58Z
+# Built by docs/state/c920/answers/build_l.py, 2026-12-15T22:11:29Z
 # Careful: EIA daily Henry Hub natural gas spot price, USD per million Btu, the trading days of 1 to 8 December 2026 and of the same span of 2025 (and all of December 2025). A wholesale price at one hub in Louisiana; homes pay a delivered price that follows it months later and in part.
 # eia_fuel_spot_prices: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261211T161326Z-github (2026-12-11T16:13:26Z); that run's own header of the table follows
 # eia_fuel_spot_prices: Retrieved: 20261211T145155Z (UTC) by warehouse/connectors/eia_fuels.py via the EIA API v2

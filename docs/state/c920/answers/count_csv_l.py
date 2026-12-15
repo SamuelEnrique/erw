@@ -84,6 +84,14 @@ def main():
     put("q183", "kwh_pct", (ye[2026][2] / ye[2017][2] - 1) * 100); put("q183", "gal_pct", (ye[2026][3] / ye[2017][3] - 1) * 100)
     put("q183", "elec_price_pct", (ye[2026][0] / ye[2026][2] / (ye[2017][0] / ye[2017][2]) - 1) * 100)
     put("q183", "gas_price_pct", (ye[2026][1] / ye[2026][3] / (ye[2017][1] / ye[2017][3]) - 1) * 100)
+    eb = {}
+    for y in sorted({m[:4] for m in sales}):
+        ms = [f"{y}-{k:02d}" for k in range(1, lmg + 1)]
+        if all(m in sales and m in price for m in ms):
+            eb[int(y)] = sum(sales[m] * price[m] for m in ms)
+    put("q183", "elec_first_year", min(eb)); put("q183", "elec_years_held", len(eb))
+    put("q183", "elec_rank_2026", 1 + sum(1 for v in eb.values() if v > eb[2026]))
+    put("q183", "elec_rose_years_all", sum(1 for y in eb if y - 1 in eb and eb[y] > eb[y - 1]))
     put("q183", "n_elec_faster_from", sum(1 for y in range(2017, 2026) if ye[2026][0] / ye[y][0] > ye[2026][1] / ye[y][1]))
 
     # q184: businesses' electricity by state, 2021 against 2026

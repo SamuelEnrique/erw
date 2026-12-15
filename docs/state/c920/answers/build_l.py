@@ -120,12 +120,27 @@ def main():
     g["elec_most_year"] = max(range(2017, 2027), key=lambda y: ysp[y][0]); g["gas_most_year"] = max(range(2017, 2027), key=lambda y: ysp[y][1])
     g["elec_faster_from"] = [y for y in range(2017, 2026) if ysp[2026][0] / ysp[y][0] > ysp[2026][1] / ysp[y][1]]
     g["n_elec_faster_from"] = len(g["elec_faster_from"])
+    # homes' bill alone, every year the two electricity tables hold whole for these months (the gasoline table begins in 2017)
+    ebill = {}; erows = []
+    for y in sorted({m[:4] for m in sales.m}):
+        ms = [f"{y}-{k:02d}" for k in range(1, lmg + 1)]
+        ss = sales[sales.m.isin(ms)]; pp = price[price.m.isin(ms)]
+        if len(ss) != lmg or len(pp) != lmg:
+            continue
+        ebill[int(y)] = sum(ss.set_index("m").value[m] * pp.set_index("m").value[m] for m in ms)
+        if int(y) < 2017:
+            erows += [row(T2, r.entity, "retail_sales", r.ts_utc, r.value, f"kwh_{y}", r.m) for r in ss.itertuples()]
+            erows += [row(T4, r.entity, r.variable, r.ts_utc, r.value, f"price_{y}", r.m) for r in pp.itertuples()]
+    CSVROWS["q183"] = CSVROWS["q183"] + erows
+    g["elec_first_year"] = min(ebill); g["elec_years_held"] = len(ebill)
+    g["elec_rank_2026"] = 1 + sum(1 for v in ebill.values() if v > ebill[2026])
+    g["elec_rose_years_all"] = sum(1 for y in ebill if y - 1 in ebill and ebill[y] > ebill[y - 1])
     g["kwh_pct"] = (g["kwh_2026"] / g["kwh_2017"] - 1) * 100; g["gal_pct"] = (g["gal_2026"] / g["gal_2017"] - 1) * 100
     g["elec_price_pct"] = (ysp[2026][0] / g["kwh_2026"] / (ysp[2017][0] / g["kwh_2017"]) - 1) * 100
     g["gas_price_pct"] = (ysp[2026][1] / g["gal_2026"] / (ysp[2017][1] / g["gal_2017"]) - 1) * 100
     A["q183"]["careful"] += (" Extended after round Y10: the two sums for every year from 2017, and each split into volume (MWh; thousand barrels) and the average price paid "
                              "(the sum over the volume). Whether electricity or gasoline rose more depends on the start year: electricity from the years listed in elec_faster_from.")
-    A["q183"]["sentence"] += (f" Homes' bill rose in {g['elec_rose_years']} of the 9 years from 2018 and is the most of any year held ({g['elec_most_year']}); gasoline's peaked in {g['gas_most_year']} "
+    A["q183"]["sentence"] += (f" Homes' bill rose in {g['elec_rose_years']} of the 9 years from 2018; 2026 ranks {g['elec_rank_2026']} of the {g['elec_years_held']} years held from {g['elec_first_year']}, and it rose in {g['elec_rose_years_all']} of the {g['elec_years_held'] - 1} years since. Gasoline's bill peaked in {g['gas_most_year']} "
                               f"(${ysp[g['gas_most_year']][1] / 1e9:,.0f} billion). Since 2017 homes used {g['kwh_pct']:.0f}% more electricity, at an average price {g['elec_price_pct']:.0f}% higher; "
                               f"the country used {abs(g['gal_pct']):.0f}% {'less' if g['gal_pct'] < 0 else 'more'} gasoline, at a price {g['gas_price_pct']:.0f}% higher. "
                               f"Electricity rose more from {len(g['elec_faster_from'])} of the 9 start years 2017 to 2025 (not from " + " or ".join(str(y) for y in range(2017, 2026) if y not in g['elec_faster_from']) + ").")
