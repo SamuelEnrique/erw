@@ -1,5 +1,5 @@
 """Reproduces chart_2.csv from the ERW table interconnection_queue_summary alone (no ERW code): entity queue:us:all, variable mw_entered.
-Written by runs/c905/ready.py on 2026-12-14. Usage: python chart_2.py [path/to/interconnection_queue_summary.csv] > chart_2.csv
+Written by runs/c905/ready.py on 2026-12-15. Usage: python chart_2.py [path/to/interconnection_queue_summary.csv] > chart_2.csv
 """
 import csv
 import sys

@@ -1,5 +1,5 @@
 """Reproduces chart_3.csv from the ERW table afdc_vehicle_registrations_annual alone (no ERW code): entity afdc_reg:US, variable registrations_ev.
-Written by runs/c905/ready.py on 2026-12-14. Usage: python chart_3.py [path/to/afdc_vehicle_registrations_annual.csv] > chart_3.csv
+Written by runs/c905/ready.py on 2026-12-15. Usage: python chart_3.py [path/to/afdc_vehicle_registrations_annual.csv] > chart_3.csv
 """
 import csv
 import sys

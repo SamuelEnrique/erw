@@ -1,5 +1,5 @@
 """Reproduces chart_1.csv from the ERW table afdc_station_counts_annual alone (no ERW code): entity afdc_st:US, variable ev_ports_dc_fast.
-Written by runs/c905/ready.py on 2026-12-14. Usage: python chart_1.py [path/to/afdc_station_counts_annual.csv] > chart_1.csv
+Written by runs/c905/ready.py on 2026-12-15. Usage: python chart_1.py [path/to/afdc_station_counts_annual.csv] > chart_1.csv
 """
 import csv
 import sys

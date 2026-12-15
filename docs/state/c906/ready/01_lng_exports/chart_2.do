@@ -1,5 +1,5 @@
 * Reproduces chart_2.csv from the ERW table eia_lng_exports_monthly: entity eia:NGM_EPG0_ENG_YSPL-Z00_MMCF, variable export_volume.
-* Written by runs/c905/ready.py on 2026-12-14. Run from the repository's folder: do chart_2.do
+* Written by runs/c905/ready.py on 2026-12-15. Run from the repository's folder: do chart_2.do
 clear
 local path "warehouse/output/eia_lng_exports_monthly.csv"
 * the provenance header's lines begin with #: they are counted and skipped, never read as rows

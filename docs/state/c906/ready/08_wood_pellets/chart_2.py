@@ -1,5 +1,5 @@
 """Reproduces chart_2.csv from the ERW table eia_wood_pellets_monthly alone (no ERW code): entity eia_wood_pellets:sales:US-TOTAL, variable domestic_price.
-Written by runs/c905/ready.py on 2026-12-14. Usage: python chart_2.py [path/to/eia_wood_pellets_monthly.csv] > chart_2.csv
+Written by runs/c905/ready.py on 2026-12-15. Usage: python chart_2.py [path/to/eia_wood_pellets_monthly.csv] > chart_2.csv
 """
 import csv
 import sys

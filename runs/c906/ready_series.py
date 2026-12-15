@@ -249,7 +249,10 @@ def main():
             "What a run still needs when the key returns: its writer (the two structure calls and the checks that call the model), "
             "the small call for the series' words (it may add series after the niche's own), and its research. "
             f"{sum(1 for x in index if '| yes |' in x)} of the niches have an events store from chain 905; the rest have none, and "
-            "building one is paid calls too."]
+            "building one is paid calls too.", "",
+            "The command that runs each niche, written out and not run: `run_commands.md` (by `runs/c906/run_commands.py`). "
+            "The events block a run would give its writer today, for the niches with a store: `NN_key/events_offered.txt` "
+            "(by `runs/c906/ready_events.py`)."]
     with open(os.path.join(a.out, "README.md"), "w", encoding="utf-8", newline="\n") as fh:
         fh.write("\n".join(head + index + tail) + "\n")
     print(f"{len(fits)} niches fit; {len(refused)} refused")

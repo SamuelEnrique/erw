@@ -1,5 +1,5 @@
 """Reproduces chart_1.csv from the ERW table epa_rfs_rins_monthly alone (no ERW code): entity epa_rfs:d3, variable rins_generated.
-Written by runs/c905/ready.py on 2026-12-14. Usage: python chart_1.py [path/to/epa_rfs_rins_monthly.csv] > chart_1.csv
+Written by runs/c905/ready.py on 2026-12-15. Usage: python chart_1.py [path/to/epa_rfs_rins_monthly.csv] > chart_1.csv
 """
 import csv
 import sys

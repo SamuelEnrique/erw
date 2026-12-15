@@ -1,4 +1,4 @@
-# Part D: the niches that fit, ready for their writer (chain 906, 2026-12-14)
+# Part D: the niches that fit, ready for their writer (chain 906, 2026-12-15)
 
 Written by `runs/c906/ready_series.py` with no model call, on the tables of the data machine read in place and the corrected copies of `runs/c875/tables` (as chain 905's runs read them). For each niche the fit check passes: the series a run offers its writer, in its order and word for word, and each chart a run can draw, read again and compared with chain 905's build (`docs/state/c905/ready/`).
 
@@ -23,3 +23,5 @@ Checked apart by `runs/c906/check_offered.py` (its output beside it, `runs/c906/
 Each chart's own Python file (`chart_N.py`: the table alone, no ERW code) is run on its table by `runs/c906/repro_charts.py` (output `runs/c906/repro_charts.out`) and must give its `chart_N.csv` byte for byte; a chart read from an outside API needs that API's key and is not run.
 
 What a run still needs when the key returns: its writer (the two structure calls and the checks that call the model), the small call for the series' words (it may add series after the niche's own), and its research. 3 of the niches have an events store from chain 905; the rest have none, and building one is paid calls too.
+
+The command that runs each niche, written out and not run: `run_commands.md` (by `runs/c906/run_commands.py`). The events block a run would give its writer today, for the niches with a store: `NN_key/events_offered.txt` (by `runs/c906/ready_events.py`).

@@ -1,5 +1,5 @@
 * Reproduces chart_1.csv from the ERW table iso_curtailment_monthly: entity caiso:ISO, variable curtailed_solar_mwh.
-* Written by runs/c905/ready.py on 2026-12-14. Run from the repository's folder: do chart_1.do
+* Written by runs/c905/ready.py on 2026-12-15. Run from the repository's folder: do chart_1.do
 clear
 local path "warehouse/output/iso_curtailment_monthly.csv"
 * the provenance header's lines begin with #: they are counted and skipped, never read as rows

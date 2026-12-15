@@ -1,5 +1,5 @@
 """Reproduces chart_1.csv from the ERW table eia_uranium_marketing_annual alone (no ERW code): entity eia_uranium:us, variable purchased_foreign_origin.
-Written by runs/c905/ready.py on 2026-12-14. Usage: python chart_1.py [path/to/eia_uranium_marketing_annual.csv] > chart_1.csv
+Written by runs/c905/ready.py on 2026-12-15. Usage: python chart_1.py [path/to/eia_uranium_marketing_annual.csv] > chart_1.csv
 """
 import csv
 import sys

@@ -1,5 +1,5 @@
 """Reproduces chart_3.csv from the ERW table eia_lng_exports_monthly alone (no ERW code): entity eia:NGM_EPG0_PNG_YSPL-Z00_DMCF, variable export_price.
-Written by runs/c905/ready.py on 2026-12-14. Usage: python chart_3.py [path/to/eia_lng_exports_monthly.csv] > chart_3.csv
+Written by runs/c905/ready.py on 2026-12-15. Usage: python chart_3.py [path/to/eia_lng_exports_monthly.csv] > chart_3.csv
 """
 import csv
 import sys

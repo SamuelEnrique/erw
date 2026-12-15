@@ -1,5 +1,5 @@
 * Reproduces chart_2.csv from the ERW table interconnection_queue_summary: entity queue:us:all, variable mw_entered.
-* Written by runs/c905/ready.py on 2026-12-14. Run from the repository's folder: do chart_2.do
+* Written by runs/c905/ready.py on 2026-12-15. Run from the repository's folder: do chart_2.do
 clear
 local path "warehouse/output/interconnection_queue_summary.csv"
 * the provenance header's lines begin with #: they are counted and skipped, never read as rows

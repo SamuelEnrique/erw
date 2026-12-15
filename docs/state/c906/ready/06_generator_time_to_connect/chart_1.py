@@ -1,5 +1,5 @@
 """Reproduces chart_1.csv from the ERW table interconnection_durations_summary alone (no ERW code): entity lbnl_durations:us, variable median_months.
-Written by runs/c905/ready.py on 2026-12-14. Usage: python chart_1.py [path/to/interconnection_durations_summary.csv] > chart_1.csv
+Written by runs/c905/ready.py on 2026-12-15. Usage: python chart_1.py [path/to/interconnection_durations_summary.csv] > chart_1.csv
 """
 import csv
 import sys

@@ -1,5 +1,5 @@
 """Reproduces chart_1.csv from the ERW table eia_gas_trade_monthly alone (no ERW code): entity eia:N9133US2, variable export_volume.
-Written by runs/c905/ready.py on 2026-12-14. Usage: python chart_1.py [path/to/eia_gas_trade_monthly.csv] > chart_1.csv
+Written by runs/c905/ready.py on 2026-12-15. Usage: python chart_1.py [path/to/eia_gas_trade_monthly.csv] > chart_1.csv
 """
 import csv
 import sys

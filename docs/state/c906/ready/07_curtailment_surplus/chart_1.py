@@ -1,5 +1,5 @@
 """Reproduces chart_1.csv from the ERW table iso_curtailment_monthly alone (no ERW code): entity caiso:ISO, variable curtailed_solar_mwh.
-Written by runs/c905/ready.py on 2026-12-14. Usage: python chart_1.py [path/to/iso_curtailment_monthly.csv] > chart_1.csv
+Written by runs/c905/ready.py on 2026-12-15. Usage: python chart_1.py [path/to/iso_curtailment_monthly.csv] > chart_1.csv
 """
 import csv
 import sys

@@ -1,4 +1,4 @@
-# US LNG export terminals: the year's events a run would give its writer on 2026-12-14, from runs/c905/events/events_us-lng-export-terminals-united-states.json (built by chain 905's
+# US LNG export terminals: the year's events a run would give its writer on 2026-12-15, from runs/c905/events/events_us-lng-export-terminals-united-states.json (built by chain 905's
 # paid calls), made by the run's own functions with no model call (runs/c906/ready_events.py). The store holds
 # 28 events; 28 fall in the twelve months to today; 28 are offered (an event left with
 # no primary page by today's rule, or a held grid's own figure, is not); 0 told as another store's own page

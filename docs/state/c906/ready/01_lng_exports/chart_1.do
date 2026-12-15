@@ -1,5 +1,5 @@
 * Reproduces chart_1.csv from the ERW table eia_gas_trade_monthly: entity eia:N9133US2, variable export_volume.
-* Written by runs/c905/ready.py on 2026-12-14. Run from the repository's folder: do chart_1.do
+* Written by runs/c905/ready.py on 2026-12-15. Run from the repository's folder: do chart_1.do
 clear
 local path "warehouse/output/eia_gas_trade_monthly.csv"
 * the provenance header's lines begin with #: they are counted and skipped, never read as rows

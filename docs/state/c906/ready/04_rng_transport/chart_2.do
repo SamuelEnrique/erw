@@ -1,5 +1,5 @@
 * Reproduces chart_2.csv from the ERW table carb_lcfs_credit_prices: entity carb:lcfs_credit, variable credit_price_weekly_avg.
-* Written by runs/c905/ready.py on 2026-12-14. Run from the repository's folder: do chart_2.do
+* Written by runs/c905/ready.py on 2026-12-15. Run from the repository's folder: do chart_2.do
 clear
 local path "warehouse/output/carb_lcfs_credit_prices.csv"
 * the provenance header's lines begin with #: they are counted and skipped, never read as rows

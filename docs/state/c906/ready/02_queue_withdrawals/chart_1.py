@@ -1,6 +1,6 @@
 """Reproduces chart_1.csv: MW of interconnection requests withdrawn in the year, United States (Berkeley Lab's Queued Up file, by withdrawal date). From the ERW table lbnl_interconnection_queue alone (no ERW code).
 How: the capacity of the requests Berkeley Lab's Queued Up file marks withdrawn, summed by the year of their withdrawal date; a withdrawn request with no withdrawal date is counted in no year; from 2000, to the file's last request year and the last ended year, whichever is earlier.
-Written by runs/c905/ready.py on 2026-12-14. Usage: python chart_1.py [path/to/lbnl_interconnection_queue.csv] > chart_1.csv
+Written by runs/c905/ready.py on 2026-12-15. Usage: python chart_1.py [path/to/lbnl_interconnection_queue.csv] > chart_1.csv
 """
 import csv
 import sys
