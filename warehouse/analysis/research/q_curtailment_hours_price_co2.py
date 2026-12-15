@@ -85,6 +85,10 @@ CLOCK_WORDS = ("midnight", " noon ", "midday", " a m ", " p m ", " am ", " pm ",
 MEASURE_WORDS = MEASURE_WORDS + CLOCK_WORDS
 # session 23068 (ja07): the words of a grid's CO2 rate said as clean or dirty, as engine.words pads them; "clean energy" is not one
 MEASURE_WORDS = MEASURE_WORDS + (" how clean ", " how dirty ", " cleaner than ", " dirtier than ", " cleanest ", " dirtiest ")
+# chain 910 (session 23077, the ninth thirty's kc05): "how much cheaper was CAISO's day-ahead power in the hours it curtailed solar than in
+# the other hours" names no price, cost or CO2 word and met no answer; cheaper and dearer are words of the price
+PRICE_GAP_WORDS = (" cheaper ", " dearer ", " more expensive ", " less expensive ", " costlier ")
+MEASURE_WORDS = MEASURE_WORDS + PRICE_GAP_WORDS
 MATCH = [("curtail",), ("caiso", "california", "spp", "southwest power pool", "ercot", "texas"),      # SPP, ERCOT and Texas are taken and refused by name
          ("hour", " when ", " while ", "during", "whenever", " times ") + CLOCK_WORDS, MEASURE_WORDS, ("curtail",)]
 # a count of hours is the curtailment-hours answer's question (with a price beside it, that answer refuses it by name, as before this one existed);
@@ -148,7 +152,7 @@ HELD_WORDS = ("curtailment is held for CAISO by hour (caiso_curtailment_interval
 BY_HOUR = ("hour of the day", "hours of the day", "hour of day", "hours of day", "time of day", "times of day", "which hour", "what hour")
 CLOCK_HOUR = re.compile(r"\b\d{1,2}\s*(?:a\.?\s?m\.?|p\.?\s?m\.?)(?![a-z])|\bnoon\b|\bmidnight\b|\bmidday\b|\bhour (?:starting|beginning|ending)\b|\b\d{1,2}:\d\d\b|"
                         r"o'?clock")
-USD_WORDS = ("paid", " pay", "cost", "dollar", " bill", "spend", "price", " usd ")
+USD_WORDS = ("paid", " pay", "cost", "dollar", " bill", "spend", "price", " usd ") + PRICE_GAP_WORDS      # session 23077: cheaper, dearer
 # session 23068 (the eighth thirty's ja07): "how clean was the grid in those hours" asks for the CO2 rate
 CO2_WORDS = (" tons", "tonnes", "co2", "carbon", "emission", " how clean ", " how dirty ", " cleaner than ", " dirtier than ", " cleanest ",
              " dirtiest ")
@@ -344,6 +348,8 @@ def read_question(question):
     return {"fuels": fuels, "threshold": threshold, "period": ("year", years[0]) if years else ("last12", None), "mw": mw,
             "asked": asked or ([] if by_hour else ["price", "co2"]), "by_hour": by_hour, "marginal": marginal,
             "hub": hubs[0] if hubs else None, "below_zero": below_zero,
+            "gap": any(x in padded for x in PRICE_GAP_WORDS),      # session 23077: "how much cheaper" asks the gap between the two prices
+
             "market": "rt" if rt else "da"}      # session 23053: the price read, CAISO's real-time price when the question says real-time
 
 
@@ -647,6 +653,7 @@ def compute(in_dir=None, question=None):
     return rows, {"tables": lines, "asks": asks, "what": what, "label": label, "said": said, "thr": thr, "asked": rq["asked"],
                   "by_hour": rq["by_hour"], "floor_used": floor_used, "basis": sorted({b_ for r in crows for b_ in str(r["basis"]).split("+")}),
                   "price_tables": ptables, "hub": rq["hub"], "hub_words": hub_words, "below_zero": rq["below_zero"],
+                  "gap": rq.get("gap", False),      # session 23077: the gap between the two prices said when cheaper or dearer is asked
                   "market": rq["market"],      # session 23053: "rt" when the price is CAISO's real-time price, else "da"
                   "first": joint[0], "last": joint[-1]}      # session 23047: the first and last hour compared, for the caution on CAISO's rate
 
@@ -801,8 +808,13 @@ def card(rows, meta, n):
     else:
         parts = []
         if has_usd:
+            # the gap of the two means as the card shows them, so that a reader who subtracts gets the same figure
+            gap = round(round(n["price_other_usd_mwh"], 2) - round(n["price_curtailment_usd_mwh"], 2), 2)
             parts.append(f"the {pw} price{at_hub} averaged USD {fmt(n['price_curtailment_usd_mwh'], 2)} per MWh, against USD "
-                         f"{fmt(n['price_other_usd_mwh'], 2)} in the other hours")
+                         f"{fmt(n['price_other_usd_mwh'], 2)} in the other hours"
+                         # session 23077 (kc05): "how much cheaper" is answered in the same sentence, the gap of the two means
+                         + (f": USD {fmt(abs(gap), 2)} per MWh {'cheaper' if gap > 0 else 'dearer' if gap < 0 else 'no different'} in the curtailment hours"
+                            if meta.get("gap") else ""))
         if has_t:
             parts.append(f"the grid's average CO2 rate {'was ' if not has_usd else ''}{fmt(n['rate_curtailment_kg_mwh'], 1)} kg per MWh, against "
                          f"{fmt(n['rate_other_kg_mwh'], 1)}" + ("" if has_usd else " in the other hours")
