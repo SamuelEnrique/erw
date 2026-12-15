@@ -1,0 +1,34 @@
+slug,filed,doc_url,figure,why
+aep,2026-07-30,dev:aep_batchzero.out,75 MW,"a threshold, not load"
+aep,2026-10-28,dev:aep_batchzero.out,75 MW,"a threshold, not load"
+aep,2026-10-28,dev:aep_batchzero.out,25 MW,"a threshold, not load"
+aep,2026-10-28,dev:aep_gw_read.out,25 MW,"a threshold, not load"
+aep,2026-10-28,dev:aep_ohtco_read.out,3.2 GWs,not load: transmission capacity
+exelon,2026-02-12,dev:exelon_gw.out,6.5+ GW,not load: Solar
+exelon,2026-05-06,dev:exelon_gw.out,6.5+ GW,not load: Solar
+exelon,2026-07-30,dev:exelon_gw.out,17 GW,no load word beside the figure
+exelon,2026-10-30,dev:exelon_gw.out,14 GW,no load word beside the figure
+firstenergy,2025-07-30,dev:fe_gw.out,"11,130 MW",no load word beside the figure
+firstenergy,2025-07-30,dev:fe_gw.out,"11,130 MW",no load word beside the figure
+firstenergy,2026-04-28,dev:fe_gw.out,500 MWs,"a threshold, not load"
+firstenergy,2026-07-28,dev:fe_gw.out,500 MWs,"a threshold, not load"
+firstenergy,2026-10-27,dev:fe_gw.out,500 MWs,"a threshold, not load"
+idacorp,2026-07-30,dev:idacorp_periodic_mw.out,20 MW,"a threshold, not load"
+idacorp,2026-10-29,dev:idacorp_periodic_mw.out,20 MW,"a threshold, not load"
+pinnacle,2026-11-03,dev:pnw_gw.out,9.2GW,not load: Peak
+pinnacle,2026-11-03,dev:pnw_gw.out,9.2GW,not load: Peak
+pinnacle,2026-11-03,dev:pnw_gw.out,9.2GW,not load: Peak
+pinnacle,2026-11-03,dev:pnw_gw.out,9.2GW,not load: Peak
+ppl,2026-05-08,dev:ppl_read.out,"1,900 megawatts",not load: natural gas
+ppl,2026-05-08,dev:ppl_read.out,645 MW,not load: combined-cycle
+ppl,2026-05-08,dev:ppl_read.out,240 MW,not load: solar
+ppl,2026-05-08,dev:ppl_read.out,120 MW,not load: battery
+ppl,2026-08-07,dev:ppl_read2.out,8 GW,no load word beside the figure
+ppl,2026-08-07,dev:ppl_read2.out,14 GW,not load: generation
+ppl,2026-08-07,dev:ppl_read2.out,5 GW,not load: generation
+ppl,2026-08-07,dev:ppl_read2.out,5 GW,not load: combined-cycle
+ppl,2026-08-07,dev:ppl_read2.out,2.3 GW,not load: generation
+ppl,2026-11-06,dev:ppl_read2.out,2 gigawatts,not load: generation
+ppl,2026-11-06,dev:ppl_read2.out,2 GW,not load: generation
+ppl,2026-11-06,dev:ppl_read2.out,1 GW,a change from an earlier figure
+ppl,2026-11-06,dev:ppl_read2.out,2 GW,not load: generation

@@ -1,0 +1,395 @@
+"""Chain 925, Parts B and C (session 24105): the rows of large_load_utility_filings, read by code from the sentences
+sec_fetch.py kept (runs/c925/extract/<slug>.jsonl and manifest.csv). No request, no model.
+
+One row a figure: each MW or GW figure in a kept sentence whose own words say it is load (data-center or large load,
+a request, a pipeline, demand, a campus), not generation, transmission, a peak or a threshold. For each:
+- mw: the figure as written, GW times 1,000 (the one conversion); the figure and unit as written are kept beside it.
+- stage: the filing's own words nearest the figure (in the sentence; if none, in the one or two sentences before it,
+  said so), and one of four classes by a written word list: asked, in study, under agreement, in service; or blank
+  ("not stated") when no word of the lists is there. "Under construction" is classed under agreement.
+- the date stated for service: the first phrase after the figure that names a year ("by 2030", "beginning in late
+  2027", "through 2032"), in its words, with its year; blank when none.
+- utility: the operating company the sentence (or its context) names, else the parent; state: a state the sentence
+  names, else the named company's or the parent's one state in EIA-861; grid: an ISO or RTO the sentence names, else
+  the balancing authority EIA-861 gives the company (or the parent, when it has one).
+- found again: code finds the figure as written, the stage words and the date words again in the sentence's text
+  (`x_found_again` = yes, or which one it could not).
+Nothing is summed: not across utilities, stages, filings or quarters (Samuel's ruling of 14 October). A parent whose
+documents name no data-center or large load with a figure is one row saying so. The sentences themselves are not
+written to the table (facts with a link, no quoted text); stage, measure and date words are a few words each.
+
+    python -I runs/c925/large_load_rows.py [--dir runs/c925/extract] [--csv OUT] [--audit OUT]
+"""
+import csv
+import datetime as dt
+import hashlib
+import json
+import os
+import re
+import sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.abspath(os.path.join(HERE, "..", ".."))
+sys.path.insert(0, HERE)
+import textutil  # noqa: E402
+
+FIG = textutil.FIG
+QUAL = re.compile(r"(approximately|about|around|roughly|nearly|almost|over|more than|in excess of|up to|at least|"
+                  r"exceeding|exceeded|exceeds|~|>|<|less than)\s*$", re.I)
+STAGES = [  # (class, pattern); the nearest match to the figure wins
+    ("in service", r"energi[sz]ed|placed in service|in service(?![- ]dates?)|currently served|currently serv(?:e|es|ing)|"
+                   r"now serv(?:e|es|ing)|already (?:connected|interconnected|energized)|existing (?:interconnected )?large load|"
+                   r"(?:came|come|coming|brought) online|operational"),
+    ("under agreement", r"(?:signed|executed|contracted|definitive|binding)(?: \w+){0,3} (?:agreements?|contracts?|ESAs?|LOAs?)|"
+                        r"electric service agreements?|energy (?:supply )?(?:service )?agreements?|\bE?S?S?As?\b(?=\W)|"
+                        r"letters? of agreement|\bLOAs?\b|transmission security agreements?|\bTSAs?\b|development agreements?|"
+                        r"construction agreements?|facilities extension agreements?|reimbursement agreements?|contracted|"
+                        r"under contract|\bcommitted|under construction|agreement to serve|not yet (?:served|energized|in service)"),
+    ("in study", r"stud(?:y|ies|ied)|engineering|being evaluated|evaluat\w+|analysis and design|cluster"),
+    ("asked", r"requests?|requested|requesting|seeking|inquir\w+|pipeline|interest|applications?|prospective|potential|"
+              r"letters? of intent|\bLOIs?\b|memorand\w+ of understanding|\bMOUs?\b|queue|opportunit\w+|advanced stages of planning|"
+              r"eligible|submitted"),
+]
+STAGES = [(c, re.compile(p, re.I)) for c, p in STAGES]
+STAGES[1] = ("under agreement", re.compile(STAGES[1][1].pattern.replace(r"\bE?S?S?As?\b(?=\W)|", r"\bE?SS?As?\b|"), re.I))
+LOAD = re.compile(r"\bload\b|loads\b|demand|data[- ]cent|hyperscal|customers?|requests?|pipeline|campus|facilit|requirement|"
+                  r"interest|opportunit|projects?|growth|LC&I|commercial and industrial", re.I)
+NOT_LOAD = re.compile(r"generat\w*|solar|wind|batter\w*|storage|nuclear|natural gas|gas[- ]fired|combined[- ]cycle|combustion|"
+                      r"turbine|plant|resources?|renewable|transmission capacity|transmission lines?|\bkV\b|peak|"
+                      r"nameplate|PPA|power purchase|capacity (?:of|from)|reactor|SMR|fuel cell|"
+                      r"threshold|minimum", re.I)
+THRESH_AFTER = re.compile(r"\s*(?:\(\s*(?:MW|GW)s?\s*\))?\s*(?:or|and) (?:greater|more|larger|above|higher)\b", re.I)
+THRESH_BEFORE = re.compile(r"(?:demanding|exceeding|threshold of|defined as|definition of|loads? (?:of|over|above)|(?:greater|larger) than)\b[^.]{0,15}$", re.I)
+THRESH_NOUN = re.compile(r"(?:loads?|customers?|projects?|facilit\w+|requests?|sites?)\s+(?:(?:of|over|above|at|with)\s*)?$", re.I)
+CHANGE_BEFORE = re.compile(r"(?:increase|decrease|growth|rise|reduction|addition|increased|decreased|grew|added|up|down)\s+(?:of|by)\s*"
+                           r"(?:approximately|about|over|more than|nearly|~)?\s*$", re.I)
+DATE = re.compile(r"\b(by|beginning in|beginning|starting in|starting|begin in|in|through|targeted (?:for|in)|expected (?:in|by)|"
+                  r"as early as|online (?:in|by)|in-service dates? (?:of|in)|by the end of|before)\s+"
+                  r"((?:(?:early|mid|late|the end of|year-end|fall|spring|summer|winter|the first half of|the second half of|"
+                  r"first half of|second half of)[- ]|Q[1-4] )?((?:19|20)\d\d))\b", re.I)
+YEARF = re.compile(r"\b((?:20)\d\d)F\b")
+ISO = [("PJM", r"\bPJM\b"), ("ERCOT", r"\bERCOT\b"), ("MISO", r"\bMISO\b"), ("SPP", r"\bSPP\b|Southwest Power Pool"),
+       ("CAISO", r"\bCAISO\b|California ISO"), ("NYISO", r"\bNYISO\b"), ("ISO-NE", r"ISO[- ]NE\b|ISO New England")]
+STATES = {"Alabama": "AL", "Arizona": "AZ", "Arkansas": "AR", "California": "CA", "Colorado": "CO", "Connecticut": "CT",
+          "Delaware": "DE", "Florida": "FL", "Georgia": "GA", "Hawaii": "HI", "Idaho": "ID", "Illinois": "IL", "Indiana": "IN",
+          "Iowa": "IA", "Kansas": "KS", "Kentucky": "KY", "Louisiana": "LA", "Maine": "ME", "Maryland": "MD",
+          "Massachusetts": "MA", "Michigan": "MI", "Minnesota": "MN", "Mississippi": "MS", "Missouri": "MO", "Montana": "MT",
+          "Nebraska": "NE", "Nevada": "NV", "New Hampshire": "NH", "New Jersey": "NJ", "New Mexico": "NM", "New York": "NY",
+          "North Carolina": "NC", "North Dakota": "ND", "Ohio": "OH", "Oklahoma": "OK", "Oregon": "OR", "Pennsylvania": "PA",
+          "Rhode Island": "RI", "South Carolina": "SC", "South Dakota": "SD", "Tennessee": "TN", "Texas": "TX", "Utah": "UT",
+          "Vermont": "VT", "Virginia": "VA", "West Virginia": "WV", "Wisconsin": "WI", "Wyoming": "WY"}
+# the names a filing uses for an operating company, beside EIA-861's (utility number -> words); written by hand
+ALIASES = {"4110": ["ComEd", "Commonwealth Edison"], "14940": ["PECO"], "1167": ["BGE", "Baltimore Gas and Electric"],
+           "15270": ["Pepco", "Potomac Electric Power"], "5027": ["Delmarva", "DPL"], "963": ["ACE", "Atlantic City Electric"],
+           "7140": ["Georgia Power"], "195": ["Alabama Power"], "12686": ["Mississippi Power"],
+           "14006": ["AEP Ohio", "Ohio Power", "OPCo"], "733": ["Appalachian Power", "APCo"], "9324": ["Indiana Michigan Power", "I&M"],
+           "15474": ["Public Service Company of Oklahoma", "PSO"], "17698": ["SWEPCO", "SWEPCo", "Southwestern Electric Power"],
+           "22053": ["Kentucky Power", "KPCo"], "19876": ["Dominion Energy Virginia", "Virginia Power", "Virginia Electric and Power"],
+           "17539": ["Dominion Energy South Carolina", "DESC"], "6452": ["FPL", "Florida Power & Light"],
+           "5416": ["Duke Energy Carolinas"], "3046": ["Duke Energy Progress"], "6455": ["Duke Energy Florida"],
+           "15470": ["Duke Energy Indiana"], "3542": ["Duke Energy Ohio"], "19446": ["Duke Energy Kentucky"],
+           "17609": ["SCE", "Southern California Edison"], "14328": ["Pacific Gas and Electric", "PG&E"],
+           "11241": ["Entergy Louisiana"], "814": ["Entergy Arkansas"], "55937": ["Entergy Texas"], "12685": ["Entergy Mississippi"],
+           "13478": ["Entergy New Orleans"], "14354": ["PacifiCorp", "Rocky Mountain Power", "Pacific Power"],
+           "12341": ["MidAmerican"], "13407": ["Nevada Power"], "17166": ["Sierra Pacific"],
+           "13781": ["NSP-Minnesota", "Northern States Power Company, a Minnesota"], "15466": ["PSCo", "Public Service Company of Colorado"],
+           "17718": ["SPS", "Southwestern Public Service"], "13780": ["NSP-Wisconsin"],
+           "10000": ["Evergy Metro", "Evergy Missouri Metro", "Evergy Kansas Metro"], "22500": ["Evergy Kansas Central"],
+           "12698": ["Evergy Missouri West"], "20847": ["We Energies", "Wisconsin Electric"], "20860": ["WPS", "Wisconsin Public Service"],
+           "54913": ["NSTAR Electric"], "4176": ["CL&P", "Connecticut Light and Power"], "15472": ["PSNH", "Public Service Company of New Hampshire"],
+           "13756": ["NIPSCO", "Northern Indiana Public Service"], "13511": ["NYSEG"], "16183": ["RG&E"], "3266": ["CMP", "Central Maine Power"],
+           "19497": ["United Illuminating"], "803": ["APS", "Arizona Public Service"], "56697": ["Ameren Illinois"], "19436": ["Ameren Missouri", "Union Electric"],
+           "14063": ["OG&E", "Oklahoma Gas and Electric"], "66101": ["FirstEnergy Pennsylvania", "FE PA", "Penn Power", "Met-Ed", "Penelec", "West Penn"],
+           "13998": ["Ohio Edison"], "9726": ["JCP&L", "Jersey Central"], "3755": ["CEI", "Cleveland Electric"], "12796": ["Mon Power", "Monongahela Power"],
+           "18997": ["Toledo Edison"], "15263": ["Potomac Edison"], "5109": ["DTE Electric"], "15477": ["PSE&G", "Public Service Electric and Gas"],
+           "4254": ["Consumers Energy", "Consumers"], "14715": ["PPL Electric"], "10171": ["Kentucky Utilities", "KU"], "11249": ["LG&E", "Louisville Gas and Electric"],
+           "13214": ["Rhode Island Energy", "Narragansett"], "9417": ["IPL", "Interstate Power and Light"], "20856": ["WPL", "Wisconsin Power and Light"],
+           "9191": ["Idaho Power"], "15473": ["PNM", "Public Service Company of New Mexico"], "20169": ["Avista"], "24211": ["TEP", "Tucson Electric"],
+           "3265": ["Cleco Power"], "5701": ["El Paso Electric", "EPE"], "12647": ["Minnesota Power"], "19547": ["Hawaiian Electric"],
+           "14232": ["Otter Tail Power"], "17633": ["SIGECO", "Southern Indiana Gas"], "16609": ["SDG&E", "San Diego Gas"],
+           "12199": ["Montana-Dakota"], "11479": ["MGE", "Madison Gas and Electric"], "3461": ["Cheyenne Light"], "19545": ["Black Hills Power"],
+           "18454": ["Tampa Electric"], "4922": ["AES Ohio", "Dayton Power"], "9273": ["AES Indiana", "Indianapolis Power"],
+           "15500": ["Puget Sound Energy", "PSE"], "15248": ["PGE", "Portland General"], "12825": ["NorthWestern"], "4226": ["CECONY", "Con Edison of New York"],
+           "13573": ["Niagara Mohawk"], "11804": ["Massachusetts Electric"]}
+# operating companies with no EIA-861 retail sales (Texas's wires utilities), named in their parents' filings
+TEXAS = {"centerpoint": ("CenterPoint Houston Electric", ["Houston Electric", "CenterPoint Houston"], "TX", "ERCOT"),
+         "sempra": ("Oncor Electric Delivery", ["Oncor"], "TX", "ERCOT"),
+         "aep": ("AEP Texas", ["AEP Texas"], "TX", "ERCOT"),
+         "txnm": ("Texas-New Mexico Power", ["TNMP", "Texas-New Mexico Power"], "TX", "ERCOT")}
+
+
+def read_csv(p):
+    return [r for r in csv.DictReader(ln for ln in open(p, encoding="utf-8") if not ln.startswith("#"))]
+
+
+def companies():
+    """slug -> [(name, [aliases], states, bas, utility_number)] from parents.csv and utility_list.csv / EIA-861."""
+    par = read_csv(os.path.join(HERE, "parents.csv"))
+    ul = {r["slug"]: r for r in read_csv(os.path.join(ROOT, "docs", "state", "c925", "utility_list.csv"))}
+    ops = {}
+    op_states = {r["eia_utility_number"]: ([x for x in r["states"].split(";") if x], [x for x in r["balancing_authorities"].split(";") if x])
+                 for r in read_csv(os.path.join(ROOT, "docs", "state", "c925", "operating_companies.csv"))}
+    for r in par:
+        if not r["slug"]:
+            continue
+        st, ba = op_states.get(r["eia_utility_number"], ([], []))
+        ops.setdefault(r["slug"], []).append((r["eia_name"], ALIASES.get(r["eia_utility_number"], []), st, ba, r["eia_utility_number"]))
+    for slug, (name, al, st, grid) in TEXAS.items():
+        ops.setdefault(slug, []).append((name, al, [st], [grid], ""))
+    return ops, ul, {r["slug"]: r for r in par if r["slug"]}
+
+
+def segments(s, figs, i):
+    """The text a figure owns: after it up to the next figure, and before it back to the one before (200 characters
+    at most each way)."""
+    m = figs[i]
+    after = s[m.end(): figs[i + 1].start() if i + 1 < len(figs) else len(s)][:200]
+    b0 = figs[i - 1].end() if i > 0 else 0
+    before = s[b0: m.start()][-200:]
+    return before, after
+
+
+def stage_of(before, after, s, ctx):
+    """The stage words that belong to the figure: the closer of the first after it and the last before it, both inside
+    its own segment (after it on a tie); else the nearest in the sentence; else the last in the sentences before it."""
+    aft = [(mm.start(), cls, mm.group(0)) for cls, p in STAGES for mm in p.finditer(after)]
+    bef = [(len(before) - mm.end(), cls, mm.group(0)) for cls, p in STAGES for mm in p.finditer(before)]
+    a, b = (min(aft) if aft else None), (min(bef) if bef else None)
+    if a or b:
+        h = a if (a and (not b or a[0] <= b[0])) else b
+        return h[1], h[2], "the sentence"
+    hits = [(mm.start(), cls, mm.group(0)) for cls, p in STAGES for mm in p.finditer(s)]
+    if hits:
+        h = min(hits)
+        return h[1], h[2], "the sentence"
+    hits = [(mm.end(), cls, mm.group(0)) for cls, p in STAGES for mm in p.finditer(ctx)]
+    if hits:
+        h = max(hits)
+        return h[1], h[2], "the sentence before"
+    return "not stated", "", ""
+
+
+def measure_words(before, after):
+    """A few words beside the figure that say what it measures: after it when they begin with "of", else the last words
+    before it, else the first after it."""
+    m = re.match(r"\s*(?:\(\s*(?:MW|GW)s?\s*\))?\s*of\s+((?:[\w&'-]+ ?){1,8})", after)
+    if m:
+        return m.group(1).strip(), "after"
+    bw = re.findall(r"[A-Za-z&'-]+", before)[-8:]
+    if bw:
+        return " ".join(bw), "before"
+    return " ".join(re.findall(r"[A-Za-z&'-]+", after)[:8]), "after, not of"
+
+
+def is_load(words, before, after):
+    """Is the figure load? Not when it is a threshold ("75 MW or greater", "demanding over 20 MW") or a change from an
+    earlier figure ("an increase of 1 GW"); else by the words beside it: after it when they begin with "of", else the
+    first six words after and the last twelve before; else any load word in its own segment with no other word."""
+    if (THRESH_AFTER.match(after) and THRESH_NOUN.search(before)) or THRESH_BEFORE.search(before):
+        return False, "a threshold, not load"
+    if CHANGE_BEFORE.search(before):
+        return False, "a change from an earlier figure"
+    mw, where = words
+    if where == "after":
+        nl, ld = NOT_LOAD.search(mw), LOAD.search(mw)
+        if nl and not (ld and ld.start() < nl.start()):
+            return False, "not load: " + nl.group(0)
+        if ld:
+            return True, ""
+    lead = " ".join(re.findall(r"[A-Za-z&'-]+", after)[:6])
+    nl, ld = NOT_LOAD.search(lead), LOAD.search(lead)
+    if nl and not (ld and ld.start() < nl.start()):
+        return False, "not load: " + nl.group(0)
+    if ld:
+        return True, ""
+    near_before = " ".join(re.findall(r"[A-Za-z&'-]+", before)[-12:])
+    nb, lb = list(NOT_LOAD.finditer(near_before)), list(LOAD.finditer(near_before))
+    if nb and (not lb or nb[-1].start() > lb[-1].start()):
+        return False, "not load: " + nb[-1].group(0)
+    if lb or LOAD.search(lead):
+        return True, ""
+    if LOAD.search(before + " " + after) and not NOT_LOAD.search(before + " " + after):
+        return True, ""
+    return False, "no load word beside the figure"
+
+
+def place(s, ctx, pos, slug, ops, ul):
+    """The operating company named nearest the figure (in the sentence, else the sentences before), its state and grid."""
+    best = None
+    for where, txt, p in (("s", s, pos), ("c", ctx, len(ctx))):
+        for name, al, st, ba, num in ops.get(slug, []):
+            for w in [name] + al:
+                if len(w) < 3:
+                    continue
+                for mm in re.finditer(r"(?<![\w&])" + re.escape(w) + r"(?![\w&])", txt):
+                    d = abs(mm.start() - p)
+                    if best is None or d < best[0]:
+                        best = (d, (name, w, st, ba))
+        if best:
+            break
+    named = best[1] if best else None
+    sts = [code for nm, code in STATES.items() if re.search(r"(?<!West )\b" + nm + r"\b(?! Power| Electric| Public| Energy| Gas| Utilities| Edison)", s)]
+    par = ul.get(slug, {})
+    pst = [x for x in par.get("states", "").split(";") if x]
+    if len(sts) == 1:
+        state, sb = sts[0], "named in the sentence"
+    elif named and len(named[2]) == 1:
+        state, sb = named[2][0], "the named company's one state in EIA-861"
+    elif not named and len(pst) == 1 and slug not in TEXAS:
+        state, sb = pst[0], "the parent's one state in EIA-861"
+    else:
+        state, sb = "", "not stated" if not sts else "several named: " + ";".join(sts)
+    isos = [n for n, p in ISO if re.search(p, s + " " + ctx)]
+    pba = [x for x in par.get("balancing_authorities", "").split(";") if x]
+    if len(isos) == 1:
+        grid, gb = isos[0], "named in the sentence"
+    elif named and len(named[3]) == 1:
+        grid, gb = named[3][0], "the named company's balancing authority in EIA-861"
+    elif not named and len(pba) == 1 and slug not in TEXAS:
+        grid, gb = pba[0], "the parent's one balancing authority in EIA-861"
+    else:
+        grid, gb = "", "not stated" if not isos else "several named: " + ";".join(isos)
+    return (named[0] if named else par.get("parent", slug)), ("named" if named else "the parent"), state, sb, grid, gb
+
+
+def text_kind(s):
+    """prose, or a table or slide flattened into text (cells, or more than one number in six words)."""
+    w = re.findall(r"[A-Za-z]+", s)
+    n = re.findall(r"\d[\d,.]*", s)
+    return "table or slide" if (" | " in s or len(n) * 6 > max(len(w), 1)) else "prose"
+
+
+def rows_of(rec, ops, ul, par):
+    s, ctx, slug = rec["sentence"], rec.get("context", ""), rec["slug"]
+    out, skipped = [], []
+    figs = list(FIG.finditer(s))
+    kind = text_kind(s)
+    prev_taken = False
+    for i, m in enumerate(figs):
+        a, b = m.start(), m.end()
+        before, after = segments(s, figs, i)
+        words = measure_words(before, after)
+        ok, why = is_load(words, before, after)
+        if not ok and why == "no load word beside the figure" and prev_taken:
+            ok, words = True, ("(continues the figure before it) " + words[0], words[1])  # "with a pathway to expand to 500 MW"
+        prev_taken = ok
+        if not ok:
+            skipped.append(dict(slug=slug, filed=rec["filed"], doc_url=rec["doc_url"], figure=m.group(0), why=why))
+            continue
+        val = float(m.group(1).replace(",", ""))
+        unit = m.group(3)
+        mw = val * 1000 if unit.lower().startswith("g") else val
+        q = QUAL.search(before[-25:])
+        qual = (q.group(1) + (" (+)" if m.group(2) else "")) if q else ("+" if m.group(2) else "")
+        cls, stage_words, stage_basis = stage_of(before, after, s, ctx)
+        date_words = year = ""
+        for dm in DATE.finditer(after):
+            if dm.group(0).startswith("In ") and after[dm.end():dm.end() + 1] == ",":
+                continue  # "In 2025, we ..." dates an event, not a service
+            if re.search(r"\bas of\s*$", after[max(0, dm.start() - 8):dm.start()], re.I):
+                continue
+            date_words, year = dm.group(0), dm.group(3)
+            break
+        if not date_words:
+            yf = YEARF.search(after)
+            if yf and yf.start() < 40:
+                date_words, year = yf.group(0), yf.group(1)
+        utility, ub, state, sb, grid, gb = place(s, ctx, a, slug, ops, ul)
+        miss = [n for n, w in (("figure", m.group(0)), ("stage", stage_words if stage_basis == "the sentence" else ""), ("date", date_words))
+                if w and w not in s]
+        if stage_basis == "the sentence before" and stage_words not in ctx:
+            miss.append("stage")
+        eid = hashlib.sha1("|".join([rec["doc_url"], s, str(a)]).encode()).hexdigest()[:16]
+        out.append(dict(
+            event_id=f"c925:{eid}", event_date=rec["filed"], event_type="filing", parties=utility, entity_ids="",
+            mw=f"{mw:g}", status=cls, source="sec:edgar", source_url=rec["doc_url"],
+            x_parent=par.get(slug, {}).get("parent", slug), x_parent_cik=par.get(slug, {}).get("parent_cik", ""), x_slug=slug,
+            x_utility_basis=ub, x_state=state, x_state_basis=sb, x_grid=grid, x_grid_basis=gb,
+            x_value_as_written=m.group(1), x_unit_as_written=unit, x_qualifier=qual,
+            x_measure_words=words[0][:80], x_stage_words=stage_words, x_stage_basis=stage_basis,
+            x_service_date_words=date_words, x_service_year=year, x_form=rec["form"], x_accession=rec["accession"],
+            x_period=rec.get("period", ""), x_text=kind, x_found_again="yes" if not miss else "no: " + ";".join(miss)))
+    return out, skipped
+
+
+def build(d):
+    ops, ul, par = companies()
+    rows, skipped, seen = [], [], set()
+    slugs_read = set()
+    man = os.path.join(d, "manifest.csv")
+    docs = read_csv(man) if os.path.exists(man) else []
+    for fn in sorted(os.listdir(d)):
+        if not fn.endswith(".jsonl"):
+            continue
+        for ln in open(os.path.join(d, fn), encoding="utf-8"):
+            rec = json.loads(ln)
+            k = (rec["accession"], rec["filed"], rec["sentence"])
+            if k in seen:  # a combined filing prints a sentence once for each company it covers
+                continue
+            seen.add(k)
+            slugs_read.add(rec["slug"])
+            r, sk = rows_of(rec, ops, ul, par)
+            rows += r
+            skipped += sk
+    # a parent whose documents name no data-center or large load with a figure: one row saying so
+    by_slug = {}
+    for x in docs:
+        if x.get("kind") != "index" and x.get("status") == "200":
+            by_slug.setdefault(x["slug"], []).append(x)
+    with_rows = {r["x_slug"] for r in rows}
+    for slug, xs in sorted(by_slug.items()):
+        if slug in with_rows:
+            continue
+        last = max(xs, key=lambda y: y["filed"])
+        named = sum(int(y["n_named"] or 0) for y in xs)
+        rows.append(dict(event_id=f"c925:none:{slug}", event_date=last["filed"], event_type="filing", parties=par.get(slug, {}).get("parent", slug),
+                         entity_ids="", mw="", status="none named", source="sec:edgar", source_url=last["doc_url"],
+                         x_parent=par.get(slug, {}).get("parent", slug), x_parent_cik=par.get(slug, {}).get("parent_cik", ""), x_slug=slug,
+                         x_utility_basis="the parent", x_state="", x_state_basis="", x_grid="", x_grid_basis="", x_value_as_written="",
+                         x_unit_as_written="", x_qualifier="",
+                         x_measure_words=f"no MW or GW figure of data-center or large load in {len(xs)} documents filed {min(y['filed'] for y in xs)} to {last['filed']}"
+                                         + (f" ({named} sentences name it without a figure)" if named else ""),
+                         x_stage_words="", x_stage_basis="", x_service_date_words="", x_service_year="", x_form=last["form"],
+                         x_accession=last["accession"], x_period=last["period"], x_text="", x_found_again=""))
+    rows.sort(key=lambda r: (r["x_slug"], r["event_date"], r["source_url"], r["event_id"]))
+    return rows, skipped, docs
+
+
+COLS = ["event_id", "event_date", "event_type", "parties", "entity_ids", "mw", "status", "source", "source_url", "x_parent",
+        "x_parent_cik", "x_slug", "x_utility_basis", "x_state", "x_state_basis", "x_grid", "x_grid_basis", "x_value_as_written",
+        "x_unit_as_written", "x_qualifier", "x_measure_words", "x_stage_words", "x_stage_basis", "x_service_date_words",
+        "x_service_year", "x_form", "x_accession", "x_period", "x_text", "x_found_again"]
+
+
+def main():
+    a = sys.argv[1:]
+    d = a[a.index("--dir") + 1] if "--dir" in a else os.path.join(HERE, "extract")
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    rows, skipped, docs = build(d)
+    for r in rows:
+        print(f"{r['x_slug']:<13} {r['event_date']} {r['parties'][:28]:<28} {r['x_state']:<3} {r['x_grid']:<6} {r['mw']:>8} "
+              f"{r['status']:<16} [{r['x_stage_words'][:30]}] [{r['x_service_date_words']}] <{r['x_measure_words'][:40]}> {r['x_found_again']}")
+    print(f"{len(rows)} rows; {len(skipped)} figures not taken (not load); {len(docs)} documents in the manifest")
+    if "--csv" in a:
+        p = a[a.index("--csv") + 1]
+        now = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+        with open(p, "w", newline="", encoding="utf-8") as f:
+            f.write("# Energy Research Warehouse (ERW): large_load_utility_filings, data-center and large load as investor-owned utility parents' SEC filings state it (INTERNAL: outside coverage, the live set and every release; read by no page)\n")
+            f.write("# Shape: events (docs/datastandard.md); one row a MW or GW figure of load in a filing's sentence, or one row for a parent whose filings name none. mw is the figure as written, GW times 1,000. status is asked, in study, under agreement, in service or not stated, by the word list of runs/c925/large_load_rows.py; x_stage_words are the filing's own words. Never summed across utilities, stages or filings.\n")
+            f.write(f"# Retrieved: {now} (UTC) by runs/c925/large_load_rows.py (chain 925) from the sentences runs/c925/sec_fetch.py kept ({os.path.relpath(d, ROOT)}), fetched through warehouse/connectors/sec_edgar.py's client\n")
+            f.write("# Source: sec:edgar, each row's source_url (10-Q, 10-K, 20-F, 40-F primary documents; Form 8-K Item 2.02 exhibits 99). License: public (the SEC's Website Dissemination sentence, the license record's read of the publisher).\n")
+            w = csv.DictWriter(f, fieldnames=COLS, lineterminator="\n")
+            w.writeheader()
+            w.writerows(rows)
+        print(f"{p}: {len(rows)} rows")
+    if "--audit" in a:
+        p = a[a.index("--audit") + 1]
+        with open(p, "w", newline="", encoding="utf-8") as f:
+            w = csv.DictWriter(f, fieldnames=["slug", "filed", "doc_url", "figure", "why"], lineterminator="\n")
+            w.writeheader()
+            w.writerows(skipped)
+        print(f"{p}: {len(skipped)} figures not taken")
+
+
+if __name__ == "__main__":
+    main()

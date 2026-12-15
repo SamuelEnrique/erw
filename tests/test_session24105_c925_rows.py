@@ -1,0 +1,89 @@
+"""Chain 925 (session 24105): runs/c925/large_load_rows.py read against real filing sentences chain 900 printed
+(runs/c925/dev/, built by runs/c925/dev_fixture.py from runs/c900/sec_pipe/*.out). Each case is a sentence of an SEC
+filing and the row the reader must make of it, checked by hand against the sentence. No request."""
+import importlib.util
+import os
+import sys
+import unittest
+
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
+C925 = os.path.join(ROOT, "runs", "c925")
+sys.path.insert(0, C925)
+spec = importlib.util.spec_from_file_location("c925_rows", os.path.join(C925, "large_load_rows.py"))
+R = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(R)
+OPS, UL, PAR = R.companies()
+
+
+def rows(slug, sentence, context=""):
+    rec = dict(slug=slug, form="8-K", accession="t", filed="2026-11-06", period="", doc_url="t", sentence=sentence, context=context)
+    out, skipped = R.rows_of(rec, OPS, UL, PAR)
+    return {r["x_value_as_written"]: r for r in out}, {s["figure"]: s["why"] for s in skipped}
+
+
+class TestRows(unittest.TestCase):
+    def test_ppl_three_stages_in_one_sentence(self):
+        r, _ = rows("ppl", "Pennsylvania In Pennsylvania, PPL Electric Utilities' data center pipeline grew for the 11 th consecutive quarter to "
+                           "approximately 35.3 GW in advanced stages of planning, including 11.4 GW under signed electric service agreements "
+                           "and 8.5 GW under construction.")
+        self.assertEqual((r["35.3"]["mw"], r["35.3"]["status"], r["35.3"]["x_qualifier"]), ("35300", "asked", "approximately"))
+        self.assertEqual((r["11.4"]["status"], r["11.4"]["x_stage_words"]), ("under agreement", "signed electric service agreements"))
+        self.assertEqual((r["8.5"]["status"], r["8.5"]["x_stage_words"]), ("under agreement", "under construction"))
+        self.assertEqual({x["x_state"] for x in r.values()}, {"PA"})
+        self.assertEqual({x["x_grid"] for x in r.values()}, {"PJM"})
+        self.assertTrue(all(x["x_found_again"] == "yes" for x in r.values()))
+
+    def test_avista_context_and_dates(self):
+        r, _ = rows("avista", "The developer is seeking an initial load demand of 125 MW starting in 2029, with a pathway to expand to 500 MW by 2032.",
+                    "In May 2026, we entered into a non-binding memorandum of understanding (MOU) with a data center developer seeking "
+                    "interconnection and energy supply in our Washington service territory.")
+        self.assertEqual((r["125"]["status"], r["125"]["x_service_date_words"], r["125"]["x_service_year"]), ("asked", "starting in 2029", "2029"))
+        self.assertEqual((r["500"]["mw"], r["500"]["x_service_year"]), ("500", "2032"))
+
+    def test_thresholds_and_changes_are_not_rows(self):
+        r, s = rows("aep", "The process applies primarily to large electric loads of 75 MW or greater and serves as the precursor to ERCOT's "
+                           "future recurring batch interconnection framework.")
+        self.assertEqual(r, {})
+        self.assertIn("threshold", s["75 MW"])
+        r, s = rows("ppl", "Approximately 2.3 GW of this load is now under signed reimbursement agreements, an increase of 1 GW from the prior quarter.")
+        self.assertEqual(list(r), ["2.3"])
+        self.assertIn("change", s["1 GW"])
+        r, s = rows("idacorp", "Large contract customer - Industrial customers demanding over 20 MW of load, served under individual, "
+                               "commission-approved energy service agreements")
+        self.assertEqual(r, {})
+
+    def test_generation_is_not_load(self):
+        r, s = rows("ppl", "The joint venture has secured land sites capable of supporting 8 GW to 14 GW of new generation capacity.")
+        self.assertEqual(r, {})
+
+    def test_slide_labels_after_the_figure(self):
+        r, _ = rows("pinnacle", "Committed Load Growth by Segment ~0.9 GW Currently Served ~4.9GW Not Yet Served")
+        self.assertEqual(r["0.9"]["status"], "in service")
+        self.assertEqual(r["4.9"]["status"], "under agreement")
+        self.assertEqual(r["0.9"]["x_qualifier"], "~")
+
+    def test_uncommitted_is_not_committed(self):
+        r, _ = rows("pinnacle", "System Peak ~20GW Uncommitted Load Opportunity")
+        self.assertEqual(r["20"]["status"], "asked")
+
+    def test_texas_wires_utility_named(self):
+        r, _ = rows("centerpoint", "Houston Electric estimates that approximately 14 gigawatts of its potential large-load customers are eligible to "
+                                   "be considered part of ERCOT's Batch Zero process.")
+        self.assertEqual((r["14"]["parties"], r["14"]["x_state"], r["14"]["x_grid"], r["14"]["mw"]),
+                         ("CenterPoint Houston Electric", "TX", "ERCOT", "14000"))
+
+    def test_northwestern_as_chain_900_read_it(self):
+        r, _ = rows("northwestern", "The combined energy service requirement associated with our remaining development agreements is currently "
+                                    "expected to be 75 megawatts beginning in late 2027, with growth of up to approximately 1,250 megawatts or "
+                                    "more by 2030.")
+        self.assertEqual((r["75"]["x_service_date_words"], r["1,250"]["mw"], r["1,250"]["x_service_year"]), ("beginning in late 2027", "1250", "2030"))
+        self.assertEqual(r["75"]["status"], "under agreement")
+
+    def test_nothing_is_summed(self):
+        src = open(os.path.join(C925, "large_load_rows.py"), encoding="utf-8").read()
+        self.assertNotIn(".sum(", src)
+        self.assertNotIn("sum(float", src)
+
+
+if __name__ == "__main__":
+    unittest.main()

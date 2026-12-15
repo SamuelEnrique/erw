@@ -19,6 +19,7 @@ import pandas as pd
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, "..", ".."))
 OUT = os.path.join(ROOT, "docs", "state", "c925", "utility_list.csv")
+OPS_OUT = os.path.join(ROOT, "docs", "state", "c925", "operating_companies.csv")
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
 # What chain 900 read before this chain (docs/reviews/ercot-large-load-history-2026-12-14.md and runs/c900/sec_pipe/),
@@ -57,6 +58,11 @@ def main():
     ops = s.groupby(["x_utility_number", "node"]).agg(
         mwh=("mwh", "sum"), states=("x_state", lambda x: ";".join(sorted(set(x)))),
         bas=("x_ba_code", lambda x: ";".join(sorted(set(v for v in x if v))))).reset_index()
+    with open(OPS_OUT, "w", newline="", encoding="utf-8") as f:
+        f.write("# Chain 925: each investor-owned operating company of EIA-861 (data year 2025, as held: eia861_utility_sales, Redivis draft), its states and balancing authorities as EIA-861 prints them, and its Bundled and Delivery total_sales (MWh). Read by runs/c925/large_load_rows.py for a row's state and grid.\n")
+        o = ops.rename(columns={"x_utility_number": "eia_utility_number", "node": "eia_name", "bas": "balancing_authorities"})
+        o["mwh"] = o.mwh.round(0).astype("int64")
+        o.sort_values("mwh", ascending=False).to_csv(f, index=False, lineterminator="\n")
     par = pd.read_csv(os.path.join(HERE, "parents.csv"), dtype=str, keep_default_na=False, comment="#")
     m = ops.merge(par, left_on="x_utility_number", right_on="eia_utility_number", how="left")
     m["slug"] = m.slug.fillna("")
