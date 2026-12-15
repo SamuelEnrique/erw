@@ -1,0 +1,29 @@
+30 new questions against 1840 earlier
+oa03 0.54 thirty_c910.json:l05
+   new: What did ERCOT's Regulation Up clear at on average in August 2025, against August 2024?
+   old: What did regulation up pay on average in ERCOT in 2025 against 2024, in dollars per MW per hour?
+oa04 0.50 thirty_b_c910.json:n02
+   new: In which month of 2025 did the Houston hub's daily average real-time price swing most between its highest and lowest day?
+   old: What was the highest real-time price at ERCOT's hub average in 2025, and on what day?
+oc01 0.67 thirty_c_c910.json:x02
+   new: How many MWh of battery energy storage began operating in Arizona in 2025?
+   old: How many MW of battery storage began operating in Arizona in 2025?
+oc03 0.50 sixty_c840.json:c01
+   new: What was the US average retail electricity price for commercial customers in 2025, against 2023, in cents per kWh?
+   old: What was the average residential retail electricity price in Texas in 2025, in cents per kWh?
+od01 0.50 ten_sides_c910.json:s03
+   new: In 2025, how many MWh of wind and solar did CAISO curtail between 10 a.m. and 2 p.m., against the rest of the day?
+   old: How many MWh of solar did CAISO curtail in 2025, against wind?
+oe03 0.54 thirty_c_c910.json:y02
+   new: How did the Houston hub's average day-ahead price in the third quarter of 2025 compare with the third quarter of 2024?
+   old: What was the average day-ahead price at ERCOT's hub average in 2025, against 2024?
+of01 0.58 thirty_k_c910.json:mc01
+   new: A 50 MW campus at SP15 drawing the same power every hour of 2024: what was its day-ahead energy bill, and its tons of CO2 at CAISO's average rate?
+   old: A 250 MW load drawing the same power every hour in SPP during 2025: what was its day-ahead energy bill, and its CO2 in tons at the average rate?
+of02 0.57 thirty_d_c910.json:fc01
+   new: What would a 300 MW data center in ERCOT have paid for day-ahead energy in 2024, and how many tons of CO2 would it have carried at the grid's average rate?
+   old: What would a flat 250 MW data center load have paid for day-ahead energy in ERCOT against CAISO in 2025, and how many tons of CO2 would it have carried at the average rate and at the marginal rate?
+of03 0.58 thirty_i_c910.json:kc08
+   new: In how many hours of 2025 did ERCOT's grid run below 300 kg of CO2 per MWh?
+   old: In how many hours of 2025 was ERCOT's grid cleaner than 250 kg of CO2 per MWh?
+flagged at 0.5: 9

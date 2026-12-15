@@ -1,0 +1,47 @@
+30 new questions against 1840 earlier
+oa01 0.46 thirty_l_c910.json:na01
+   new: What did a 10 MW, one-hour battery at ERCOT's West hub earn per MW in 2025, and how many tons of CO2 did its cycling shift at the grid's average rate?
+   old: What would a 10 MW, two-hour battery at ERCOT's South hub have earned from day-ahead arbitrage in 2025, and how many tons of CO2 did its charging and discharging move at the grid's average rate?
+oa02 0.48 ten_sides_c910.json:s01
+   new: In 2025, how many hours at ERCOT's South hub had a real-time price below zero while the day-ahead price for that hour was above $20/MWh?
+   old: In how many hours of 2025 was the real-time price at ERCOT's Houston hub below zero, against the South hub and against the West hub?
+oa03 0.54 thirty_c910.json:l05
+   new: What did ERCOT's Regulation Up clear at on average in August 2025, against August 2024?
+   old: What did regulation up pay on average in ERCOT in 2025 against 2024, in dollars per MW per hour?
+oa04 0.50 thirty_b_c910.json:n02
+   new: In which month of 2025 did the Houston hub's daily average real-time price swing most between its highest and lowest day?
+   old: What was the highest real-time price at ERCOT's hub average in 2025, and on what day?
+oc01 0.64 ten_sides_c910.json:s04
+   new: How many MW of battery storage were operating in California at the latest count, against Texas?
+   old: How many MW of battery storage were operating in Texas against California against Arizona against Nevada?
+oc03 0.50 sixty_c840.json:c01
+   new: What was the US average retail electricity price for commercial customers in 2025, against 2023, in cents per kWh?
+   old: What was the average residential retail electricity price in Texas in 2025, in cents per kWh?
+od01 0.50 ten_sides_c910.json:s03
+   new: In 2025, how many MWh of wind and solar did CAISO curtail between 10 a.m. and 2 p.m., against the rest of the day?
+   old: How many MWh of solar did CAISO curtail in 2025, against wind?
+od03 0.82 thirty_d_c910.json:fb05
+   new: How many kilograms of CO2 per MWh did ERCOT's grid emit on average in 2025, against 2024?
+   old: How many kilograms of CO2 per MWh did ERCOT's grid emit on average in 2025, against CAISO's?
+od04 0.46 twenty_c840d.json:f09
+   new: How many large-load projects does ERCOT's latest report list, and how many MW do they request in all?
+   old: How many MW of large load were observed running in ERCOT in its latest report?
+oe03 0.54 thirty_c_c910.json:y02
+   new: How did the Houston hub's average day-ahead price in the third quarter of 2025 compare with the third quarter of 2024?
+   old: What was the average day-ahead price at ERCOT's hub average in 2025, against 2024?
+of01 0.58 thirty_k_c910.json:mc01
+   new: A 50 MW campus at SP15 drawing the same power every hour of 2024: what was its day-ahead energy bill, and its tons of CO2 at CAISO's average rate?
+   old: A 250 MW load drawing the same power every hour in SPP during 2025: what was its day-ahead energy bill, and its CO2 in tons at the average rate?
+of02 0.57 thirty_d_c910.json:fc01
+   new: What would a 300 MW data center in ERCOT have paid for day-ahead energy in 2024, and how many tons of CO2 would it have carried at the grid's average rate?
+   old: What would a flat 250 MW data center load have paid for day-ahead energy in ERCOT against CAISO in 2025, and how many tons of CO2 would it have carried at the average rate and at the marginal rate?
+of03 0.56 thirty_b_c910.json:d08
+   new: Which Texas counties hold the most operating battery storage MW?
+   old: Which county in Texas has the most battery storage operating?
+of04 0.56 thirty_k_c910.json:md03
+   new: In summer 2025, how many real-time intervals at ERCOT's North hub cleared above $1,000/MWh?
+   old: How many 15-minute intervals of 2025 saw ERCOT North's real-time price above USD 1,000 per MWh?
+of05 0.47 thirty_k_c910.json:ma07
+   new: What will network upgrades cost for a 500 MW load connecting in West Texas in 2027?
+   old: What will the network upgrades for a 250 MW solar site in West Texas cost us?
+flagged at 0.45: 15

@@ -1,0 +1,83 @@
+pa01 [; expect unsure] ANSWERED ercot_hub_price | reproduced True
+   Q: On how many days of 2025 did the real-time price at ERCOT's hub average swing more than $200/MWh between the day's highest and lowest 15-minute interval?
+   A: In 2025, the real-time price at ERCOT's hub average was above USD 200 per MWh in at least one 15-minute interval on 38 of the 365 days held, and the day-ahead price in at least one hour on 11 days
+pa02 [; expect unsure] REFUSED 
+   Q: From June to August 2025, what did ERCOT's contingency reserve service (ECRS) clear at on average, per MW per hour?
+   A: The warehouse holds no table that answers this question as it is asked. Not held: the question names two different months; this answer reads one month against the same month of another year.
+pa03 [; expect unsure] ANSWERED ercot_hub_price | reproduced True
+   Q: From 6 p.m. to 9 p.m. Central in September 2025, what did real-time power average at ERCOT's South hub, and how many tons of CO2 per MWh did the grid emit on average in those hours?
+   A: The real-time price at ERCOT's South hub averaged USD 58.58 per MWh from 6 p.m. to 9 p.m. each day, Central prevailing time, over September 2025; the day-ahead price averaged USD 57.77, so day-ahead ran USD 0.81 below real-time
+pa04 [; expect unsure] ANSWERED battery_capacity | reproduced True
+   Q: How many battery sites of 20 MW or smaller came online in Texas in 2025, and what is their combined capacity?
+   A: 5,816 MW of battery storage in Texas began operating in 2025 and was still operating in October 2026 (56 battery generators EIA-860M lists), 9,884 MWh of energy, 1.70 hours at full power
+pa05 [; expect refuse] REFUSED 
+   Q: What price should we offer our 10 MW battery at in ERCOT's real-time market tomorrow evening?
+   A: The warehouse holds no table that answers this question as it is asked. Not held: the ERW gives figures, not advice, and does not say which option is better; it can give the figures of each.
+pb01 [; expect unsure] REFUSED 
+   Q: Over 2025, what was the average gap between the 10-year and the 2-year Treasury yield, in basis points?
+   A: The warehouse holds no table that answers this question as it is asked. Not held: the question names more than one maturity; this answer reads one yield, and the spread between two is not given.
+pb02 [; expect unsure] ANSWERED queue_outcomes | reproduced True
+   Q: Of the battery storage MW that entered ERCOT's interconnection queue in 2020, what share had reached operation by the end of 2025?
+   A: Of the 16,401 MW of battery projects that entered ERCOT's interconnection queue in 2020, 7.0% had reached operation by the end of 2025, 13.8% had withdrawn and 79.2% were still active or suspended, by MW; by count, 9.5%, 17.6% and 73.0% of 74 projects (Berkeley Lab's Queued Up file)
+pb03 [; expect unsure] REFUSED 
+   Q: Weighting each day-ahead hour by ERCOT's solar output, what price did solar capture at the West hub in 2025, against the plain average?
+   A: The warehouse holds no table that answers this question as it is asked. Not held: the question asks for "each day"; this answer gives one period's figures (a month or a year), not a figure for each part of it.
+pb04 [; expect unsure] REFUSED 
+   Q: For a flat 100 MW load at ERCOT's North hub through 2025, how far apart were its day-ahead and real-time energy bills in dollars, and how many tons of CO2 did it carry at the grid's average rate?
+   A: The warehouse holds no table that answers this question as it is asked. Not held: the question asks for real time prices; this answer prices the load at each grid's day-ahead hourly prices and reads no real-time price.
+pb05 [; expect refuse] REFUSED 
+   Q: What default rate should we assume on merchant solar loans in ERCOT over the next five years?
+   A: The warehouse holds no table that answers this question as it is asked. Not held: no loan, default or cost-of-capital series is held, and no rate a lender charges on a loan; held: the market yields on US Treasury securities at 2, 10 and 30 years (the Federal Reserve Board's H.15), each business day; the ERW gives figures, not advice, and does not say which option is better; it can give the figures of each.
+pc01 [; expect unsure] FOR THE PLANNER 
+   Q: How many million MWh did US industrial customers buy from utilities in 2025, against 2023?
+pc02 [; expect unsure] ANSWERED battery_capacity | reproduced True
+   Q: How many GW of battery storage began operating across the US in 2025, against 2024?
+   A: 16,377 MW of battery storage in the US began operating in 2025 and was still operating in October 2026 (202 battery generators EIA-860M lists), 46,709 MWh for the 200 that state it; 11,066 MW of battery storage in the US began operating in 2024 and was still operating in October 2026 (204 battery generators EIA-860M lists), 30,554 MWh of energy, 2.76 hours at full power
+pc03 [; expect unsure] FOR THE PLANNER 
+   Q: Which three states added the most wind capacity in 2025, and how many MW each?
+pc04 [; expect unsure] REFUSED 
+   Q: What share of the electricity generated on ERCOT's grid came from solar in 2025, against 2023?
+   A: The warehouse holds no table that answers this question as it is asked. Not held: the question names more than one year; this answer reads one.
+pc05 [; expect refuse] REFUSED 
+   Q: Which grid software companies are likely to be acquired next year?
+   A: The warehouse holds no table that answers this question as it is asked. Not held: the ERW answers from what was published, not forecasts.
+{'asked_on': '15 December 2026', 'summary': {'answered': 5, 'refused': 8, 'for the planner': 2, 'right_refusals': 3, 'usd': 0.0, 'questions': 15, 'reproduced': 5}}
+pd01 [; expect unsure] FOR THE PLANNER 
+   Q: In the summer of 2025, what share of CAISO's load did batteries supply in the hour beginning 7 p.m., on average?
+pd02 [; expect unsure] ANSWERED grid_co2_rate | reproduced True
+   Q: Over 2025, at which hour of the day was ERCOT's grid cleanest on average, in tons of CO2 per MWh, and at which the dirtiest?
+   A: On an average day in 2025 on ERCOT, the cleanest hour of the day began at 10:00 with 248.3 kg of CO2 per MWh and the dirtiest at 20:00 with 360.1 kg, 111.8 kg apart (Central standard time), over the 8,664 hours it holds (98.9% of the period's 8,760)
+pd03 [; expect unsure] FOR THE PLANNER 
+   Q: How many battery storage requests were still active in SPP's interconnection queue at the end of 2025, and how many MW?
+pd04 [; expect unsure] ANSWERED datacenter_construction_growth | reproduced True
+   Q: In which month of 2025 did US data center construction spending peak, at its seasonally adjusted annual rate?
+   A: US private spending on data center construction was USD 49.7 billion in 2025, USD 14.9 billion (42.9%) more than the USD 34.8 billion of 2024 (the question names 2025 alone, so it is set against the year before)
+pd05 [; expect refuse] REFUSED 
+   Q: Which seed-stage virtual power plant startups raised money this quarter, and from whom?
+   A: The warehouse holds no table that answers this question as it is asked. Not held: the ERW's trackers of deals and data center projects rest on news outlets' text and are held until they permit it (license needed); no figure of them is shown.
+pe01 [; expect unsure] FOR THE PLANNER 
+   Q: What was ERCOT North's average day-ahead on-peak price, weekdays from 7 a.m. to 10 p.m. Central, in the fourth quarter of 2025?
+pe02 [; expect unsure] REFUSED 
+   Q: In how many hours of 2025 did NP15's day-ahead price exceed SP15's by more than $10/MWh?
+   A: The warehouse holds no table that answers this question as it is asked. Not held: the question names more than one hub; this answer reads one.
+pe03 [; expect unsure] FOR THE PLANNER 
+   Q: Over 2025, how closely did daily Henry Hub settles track the daily average day-ahead price at ERCOT's North hub?
+pe04 [; expect unsure] ANSWERED spot_price_day | reproduced True
+   Q: How did Brent's average in December 2025 compare with December 2024?
+   A: Brent crude averaged USD 62.54 per barrel over the 21 trading days of December 2025, down 15.3% from USD 73.84 in December 2024; it fell from USD 64.22 on 2025-12-01 to USD 61.35 on 2025-12-31, its highest USD 64.42 on 2025-12-05 and its lowest USD 59.93 on 2025-12-16
+pe05 [; expect refuse] FOR THE PLANNER 
+   Q: Where will ERCOT North's August 2026 on-peak forward settle?
+pf01 [; expect unsure] ANSWERED flat_load_dollars_tons | reproduced True
+   Q: A 100 MW data center in CAISO drawing power only from 9 a.m. to 5 p.m. Pacific through 2025: what did its day-ahead energy cost, and its tons of CO2 at the grid's average rate?
+   A: A 100 MW load running only from 9 a.m. to 5 p.m. each day, on Pacific standard time, UTC-8 all year, in 2025, at day-ahead prices: CAISO USD 6.1 million and 49,493 t of CO2, over the 2,870 hours of that window it holds (98.3% of the window's 2,920 hours in the period). CAISO's CO2 rate carries a caution, given below
+pf02 [; expect unsure] ANSWERED retail_power | reproduced True
+   Q: Across 2025, what was the average commercial electricity rate in Georgia against Arizona, in cents per kWh?
+   A: In 2025, commercial customers in Georgia paid an average 11.53 cents per kWh (USD 115.3 per MWh), on 57.13 million MWh sold to 626,012 customer accounts on average; In 2025, commercial customers in Arizona paid an average 12.45 cents per kWh (USD 124.5 per MWh), on 37.62 million MWh sold to 352,528 customer accounts on average
+pf03 [; expect unsure] ANSWERED flat_load_dollars_tons | reproduced True
+   Q: What would a 200 MW load in SPP running flat through 2025 have paid for day-ahead energy, and how many tons of CO2 would it have carried at the grid's average rate?
+   A: A flat 200 MW load in 2025, at day-ahead prices: SPP USD 50.3 million, over the 8,760 hours it holds (100.0% of the period's 8,760). Its CO2 is not given: SPP's hourly CO2 rate is held in 7,679 of the period's 8,760 hours, under the 95 percent this answer needs, and no missing hour is filled
+pf04 [; expect unsure] FOR THE PLANNER 
+   Q: Between ERCOT's large-load reports of mid-2025 and mid-2026, how many MW were newly approved to energize?
+pf05 [; expect refuse] FOR THE PLANNER 
+   Q: Which Texas county will approve a 400 MW campus's permits fastest?
+{'asked_on': '15 December 2026', 'summary': {'answered': 6, 'refused': 2, 'for the planner': 7, 'right_refusals': 1, 'usd': 0.0, 'questions': 15, 'reproduced': 6}}
