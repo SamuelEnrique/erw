@@ -18,7 +18,7 @@ import os
 import re
 
 import q_battery_month_revenue as bm
-from research_common import HOUR_OF_DAY, NoData, callout, do_file, fmt, read_table, table_line
+from research_common import HOUR_OF_DAY, NoData, callout, do_file, fmt, read_table, refuse_part_of_year, table_line
 
 NAME = "battery_year_revenue"
 TITLE = "WHAT A MODELED BATTERY EARNED IN A YEAR"
@@ -44,6 +44,9 @@ SIDES = (("ercot", "texas"), ("caiso", "california"))
 TABLES = ["battery_stack_monthly"]
 CSV_NAME = "erw_2026_research_battery_year_revenue.csv"
 YEAR = re.compile(r"(?<![0-9])((?:19|20)\d\d)(?![0-9])")
+# session 23068: a count of months, or an amount the months are set against ("less than USD 5,000", "above $10,000")
+THRESHOLD = re.compile(r"\b(?:in )?how many (?:of the )?months\b|\b(?:less|more|fewer|lower|higher) than (?:usd |\$ ?)?\d|"
+                       r"\b(?:below|above|under|over|exceed\w*|at least|at most) (?:usd |\$ ?)?\d", re.I)
 
 
 def SIDE_NUMBER(question, meta, n):      # noqa: N802
@@ -54,6 +57,14 @@ def SIDE_NUMBER(question, meta, n):      # noqa: N802
 
 def read_question(question):
     """(grid, duration in hours, strategy, year, what was not named), or NoData."""
+    # chain 910 (session 23068, the eighth thirty's jb02 and jd05): "in how many months of 2025 did a 2-hour battery earn less than USD 5,000
+    # per MW" was given the year's sum; a count of months against an amount, and a part of a year, are refused by name
+    refuse_part_of_year(question)
+    against = THRESHOLD.search(question or "")
+    if against:
+        raise NoData(f"the question asks for the months against an amount ({against.group(0).strip()}); this answer gives the year's sum, its "
+                     "energy and ancillary parts and its highest and lowest month, and no count of months above or below an amount (the "
+                     "file holds each month's figure)")
     years = sorted(set(YEAR.findall(question or "")))
     if len(years) != 1:
         raise NoData("the question names more than one year; this answer reads one calendar year, and one year set against another is asked "

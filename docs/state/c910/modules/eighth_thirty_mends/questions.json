@@ -1,0 +1,16 @@
+[
+ {"id": "jd05", "question": "How much solar did CAISO curtail in the first quarter of 2025, against the first quarter of 2024?"},
+ {"id": "jb02", "question": "In how many months of 2025 did a 2-hour battery in ERCOT earn less than USD 5,000 per MW?"},
+ {"id": "ja07", "question": "When CAISO curtailed wind or solar in 2024, how clean was the grid in those hours compared with the rest of the year?"},
+ {"id": "n01", "question": "How much wind did the Southwest Power Pool curtail in the second half of 2024?"},
+ {"id": "n02", "question": "What did a 4-hour battery in ERCOT earn per MW in the summer of 2025?"},
+ {"id": "n03", "question": "In 2025, how dirty was CAISO's grid in the hours it curtailed solar, against the other hours?"},
+ {"id": "n04", "question": "How much clean energy did CAISO curtail in 2024?"},
+ {"id": "n05", "question": "On how many days so far this year did CAISO curtail more than 10,000 MWh of solar?"},
+ {"id": "k01", "question": "How much wind did the Southwest Power Pool curtail in 2024, against 2025?"},
+ {"id": "k02", "question": "On how many days of 2025 did CAISO curtail more than 10,000 MWh of wind and solar?"},
+ {"id": "k03", "question": "How much did a 2-hour battery's revenue per MW in ERCOT fall from 2023 to 2025?"},
+ {"id": "k04", "question": "How much solar did CAISO curtail in April 2025?"},
+ {"id": "k05", "question": "Which grid had the lowest average day-ahead price in 2025: ERCOT, CAISO or SPP?"},
+ {"id": "k06", "question": "What did a 2-hour battery in ERCOT earn per MW in 2025, and how much more than in 2024?"}
+]
