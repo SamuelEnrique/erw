@@ -1,0 +1,1 @@
+ tests/test_session15008.py tests/test_session15802.py tests/test_session15806.py tests/test_session23025_research_capacity_states.py tests/test_session23030_research_battery_dollars_tons.py tests/test_session23047_research_caiso_rate_caution.py tests/test_session23155_research_capacity_states_added.py 
