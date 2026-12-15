@@ -4,7 +4,7 @@ For Samuel. Short bullets. Kept current; the state now is first, then each part 
 
 **Nothing landed. Nothing was sent. No model API was called: USD 0. Everything is on branches** (`wip/c910-notes`, `wip/c910-research`, `wip/c910-research-land`, `wip/c910-extraction`). No page a visitor sees changed and no table was written.
 
-## Since 21:10 UTC (13:10 PST): the second sitting, kept current (last line written 00:20 UTC, 15 December)
+## Since 21:10 UTC (13:10 PST): the second sitting, kept current (last line written 00:34 UTC, 15 December)
 
 The window was not running from 17:22 to 21:10 UTC. Still nothing landed, nothing sent, USD 0.
 
@@ -87,6 +87,9 @@ The window was not running from 17:22 to 21:10 UTC. Still nothing landed, nothin
     - Sixth: 13 of 22 answered as asked, 9 refused by name; the 8 to refuse refused by name. First asking, the fair count: 9 of 22 on the branch, 5 of 22 on main.
     - **The counts after building are not rates to quote:** the answers were built for these questions after their first scoring. Eight of the new or changed answers give a CAISO figure under the caution of C910-F9 (four in the fourth thirty, two in the fifth, two in the sixth).
     - A weakness the count shows: asked "how much cheaper" or "by how much did it change", the side-by-side card's first sentence gives the two means and not their difference.
+  - **That weakness is mended** (00:29 UTC, `f6ef9baa0`): asked for the difference, the first sentence now ends with it and says which side is the larger. "How much cheaper was ERCOT's West hub than its North hub in 2025": USD 0.794 per MWh, West the larger. So West was not cheaper; the card says which is larger and does not say which to choose. No stored card changes (none of the twelve is a side-by-side question).
+  - **A load that runs part of the day, eight more wordings** ("overnight", "at night", "off-peak", "on weekends", "when the sun was up", "during the day", "12 hours a day", "the cheapest 6 hours of each day"): all refused, none given the whole year. One of them, "12 hours a day", is refused without a named reason.
+  - **The landing branch again:** `f4f2cd991`, 702 passed, 6 skipped, none failed. Row C910-19.
   - **Still not done:** EPA's marginal table is still in no archive (tried 23:43 UTC); no Stata file was run.
 - **A sixth thirty, with nothing built for it (23:18 UTC): tonight's second fair count.** 8 are to be refused, 22 are not.
   - **Main's engine: 5 of 22 as asked. 3 of its 8 answers were to another question.**
@@ -243,6 +246,7 @@ In `docs/state/landing_request_window1.md` on `wip/c910-notes`, under "Rows from
 - **C910-16, requested after C910-15:** one commit further (`87724ba06`): a new answer, a technology's capacity by state. 414 tests passed, 4 skipped; the freeze check 0. The landing branch's head.
 - **C910-17, requested after C910-16 (23:34 UTC):** `wip/c910-research-land-no8` at `9e0fce63e`, twenty commits further, gated at the head only: the second sitting's answers and mends (a grid's CO2 per MWh, the hours CAISO curtailed with price and CO2, waits by state and county, a battery's dollars and tons, the large-load waits as stated, the than-form, a hub's summer, the three thirties). 616 tests passed, 6 skipped; the freeze check 0. It carries the code for the marginal rate, checked on made-up tables only.
 - **C910-18, requested after C910-17 (00:12 UTC 15 December):** `wip/c910-research-land-no8` at `e7de4367f`, six commits further: the flat load by month and in a window, the CO2 rate by hour of the day, the caution on CAISO's rate, the ERCOT summer, two refusals, the answers' own list of part-of-day words, and the one-file mend of C910-F10 (`ddd464098`, which can be taken alone and first). 697 passed, 6 skipped; the freeze check 0; a trial merge of main: no conflict.
+- **C910-19, requested after C910-18 (00:33 UTC 15 December):** `wip/c910-research-land-no8` at `f4f2cd991`, two commits further: the difference in a side-by-side card's first sentence when it is asked for, and the outcome files of the three thirties asked again. 702 passed, 6 skipped; the freeze check 0; a trial merge of main: no conflict.
 - **A ninth find, C910-F9 (for chain 900 and you):** CAISO's hourly CO2 rate changes on 16 December 2025; the cause is not known. The first bullets of this page.
 - **A tenth find, C910-F10 (for chain 900, before its next landing):** a test fails on main by the calendar since 00:00 UTC 15 December. The first bullet of this page.
 - **C910-3, not requested:** `wip/c910-extraction`. Landing its policy patch changes `policy_actions` at the next daily run; it waits on question 4 and on a read of the changed rows.
