@@ -1,0 +1,94 @@
+{
+ "id": "homebill_bars",
+ "kind": "bars",
+ "title": "US homes paid $162 billion for electricity from January to July 2026, 59% more than in 2017",
+ "titleLines": 3,
+ "source": "Source: EIA, monthly retail sales of electricity (Form EIA-861M): residential sales times the residential average price, US, January to July of each year 2001 to 2026, via ERW (eia_retail_sales_monthly, eia_retail_electricity_prices). Dollars of each year.",
+ "rows": [
+  {
+   "label": "2001",
+   "value": 59.682,
+   "display": "$60",
+   "tone": "ink",
+   "tick": true,
+   "name": "2001"
+  },
+  {
+   "label": "2017",
+   "value": 102.148,
+   "display": "$102",
+   "tone": "ink",
+   "tick": true,
+   "name": "2017"
+  },
+  {
+   "label": "2026",
+   "value": 162.346,
+   "display": "$162",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "2026"
+  }
+ ],
+ "yMax": 170,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  }
+ ],
+ "ticker": {
+  "prefix": "$",
+  "decimals": 0,
+  "suffix": "",
+  "series": 0,
+  "words": "billion paid by US homes\nfor electricity, January to July of"
+ },
+ "notes": [
+  {
+   "i": 0,
+   "text": [
+    "it rose in",
+    "22 of the",
+    "25 years since"
+   ],
+   "dy": -110,
+   "tone": "ink"
+  },
+  {
+   "i": 1,
+   "text": [
+    "since 2017:",
+    "use +12%,",
+    "average price +42%"
+   ],
+   "dy": -110,
+   "tone": "ink"
+  }
+ ],
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.4,
+   "titleLines": 4,
+   "tickerIn": true,
+   "notes": [
+    {
+     "i": 0,
+     "text": [
+      "it rose in",
+      "22 of the",
+      "25 years since"
+     ],
+     "dy": -110,
+     "tone": "ink"
+    }
+   ]
+  }
+ },
+ "facts": {
+  "question": "q183"
+ },
+ "frames": 300
+}
