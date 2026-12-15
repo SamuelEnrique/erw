@@ -93,13 +93,17 @@ def main():
     put("q67", "states_sum_added", sum(Cm[(s, "2026-09")] - Cm[(s, "2025-09")] for s in ok))
     put("q67", "n_fell", sum(1 for s in ok if Cm[(s, "2026-09")] < Cm[(s, "2025-09")]))
     bills = {}
-    for s in [x for x in ok if all((x, m) in Pm and (x, m) in Sm and (x, m) in Cm for m in m25)] + ["US"]:
+    for s in [x for x in sts if all((x, m) in Pm and (x, m) in Sm and (x, m) in Cm for m in m25)] + ["US"]:
         bills[s] = {m: Pm[(s, m)] * Sm[(s, m)] / Cm[(s, m)] for m in m25}
     put("q70", "US_peak_usd", max(bills["US"].values())); put("q70", "US_low_usd", min(bills["US"].values()))
     put("q70", "US_peak_month", max(bills["US"], key=bills["US"].get))
-    put("q70", "n_winter_peak", sum(1 for s in bills if s != "US" and max(bills[s], key=bills[s].get)[5:7] in ("12", "01", "02")))
-    put("q70", "n_summer_peak", sum(1 for s in bills if s != "US" and max(bills[s], key=bills[s].get)[5:7] in ("06", "07", "08", "09")))
-    put("q70", "n_states", len(bills) - 1)
+    st50 = [s for s in bills if s not in ("US", "DC")]
+    pk = {s: max(bills[s], key=bills[s].get)[5:7] for s in st50}
+    put("q70", "n_winter_peak", sum(1 for s in st50 if pk[s] in ("12", "01", "02")))
+    put("q70", "n_summer_peak", sum(1 for s in st50 if pk[s] in ("06", "07", "08", "09")))
+    put("q70", "n_other_peak", sum(1 for s in st50 if pk[s] not in ("12", "01", "02", "06", "07", "08", "09")))
+    put("q70", "n_states", len(st50))
+    put("q70", "OH_peak_usd", max(bills["OH"].values())); put("q70", "OH_low_usd", min(bills["OH"].values()))
 
     # q68, q69: gas for homes
     gp = {r["ts_utc"][:7]: float(r["value"]) for r in rows("eia_gas_prices_state_monthly") if r["entity"] == "eia_gas_price:PRS:NUS" and r["value"] != ""}

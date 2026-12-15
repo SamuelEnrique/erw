@@ -34,11 +34,14 @@ q68 price25_usd_mcf: route 2 14.660759326859088  route 1 14.660759326859088  equ
 q68 price26_usd_mcf: route 2 16.27383801981419  route 1 16.27383801981419  equal
 q69 jan26: route 2 974032.0  route 1 974032.0  equal
 q69 jul26: route 2 110798.0  route 1 110798.0  equal
+q70 OH_low_usd: route 2 107.41840276363509  route 1 107.41840276363509  equal
+q70 OH_peak_usd: route 2 210.85736301319093  route 1 210.85736301319093  equal
 q70 US_low_usd: route 2 116.34701448246548  route 1 116.34701448246548  equal
 q70 US_peak_month: route 2 '2025-07'  route 1 '2025-07'  equal
 q70 US_peak_usd: route 2 202.10108478953816  route 1 202.10108478953816  equal
-q70 n_states: route 2 49  route 1 49  equal
-q70 n_summer_peak: route 2 34  route 1 34  equal
+q70 n_other_peak: route 2 1  route 1 1  equal
+q70 n_states: route 2 50  route 1 50  equal
+q70 n_summer_peak: route 2 35  route 1 35  equal
 q70 n_winter_peak: route 2 14  route 1 14  equal
 q71 gas25_pct: route 2 41.15978652459418  route 1 41.15978652459418  equal
 q71 gas26_pct: route 2 41.17997313602238  route 1 41.17997313602238  equal
@@ -101,4 +104,4 @@ q80 hours_2025_clean_covers_use: route 2 1617  route 1 1617  equal
 q80 hours_2026_clean_covers_use: route 2 1783  route 1 1783  equal
 q80 share_2025_pct: route 2 96.50641638578692  route 1 96.50641638578692  equal
 q80 share_2026_pct: route 2 97.51287522615593  route 1 97.51287522615593  equal
-103 figures recounted, 0 differ
+106 figures recounted, 0 differ

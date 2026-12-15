@@ -1,5 +1,5 @@
 {
- "built": "2026-12-15T12:38:48Z",
+ "built": "2026-12-15T12:44:11Z",
  "tables": {
   "eia930_daily_demand": [
    "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261214T170853Z-github (2026-12-14T17:08:53Z); that run's own header of the table follows",
@@ -1401,7 +1401,7 @@
    "tables": [
     "eia_retail_sales_monthly"
    ],
-   "careful": "Electricity sold to homes, January to September 2026, over the average number of household accounts in those months: MWh a home in nine months. The 50 states and DC; an account is not always one home.",
+   "careful": "Electricity sold to homes, January to September 2026, over the average number of household accounts in those months: MWh a home in nine months. The states and DC with all nine months (CO, NM lack a month of sales or accounts and are left out); an account is not always one home.",
    "note": ""
   },
   {
@@ -2846,7 +2846,7 @@
    "id": "q70",
    "question": "In which month of the year does a household's electricity bill peak, and is that the same in the North and the South?",
    "status": "answered",
-   "sentence": "The US bill peaked in July 2025 (USD 202) and was lowest in April (USD 116). 34 of 49 states peaked in summer (June to September), 14 in winter (December to February): AK, ID, MD, MT, NC, ND, NH, OR, SD, VA, VT, WA, WV, WY.",
+   "sentence": "The US bill peaked in July 2025 (USD 202) and was lowest in April (USD 116). Of the 50 states, 35 peaked in summer (June to September), 14 in winter (December to February): AK, ID, MD, MT, NC, ND, NH, OR, SD, VA, VT, WA, WV, WY; ME in March. DC peaked in July.",
    "figures": {
     "AK_peak_month": "2025-12",
     "AK_peak_usd": 195.3215229881083,
@@ -2868,6 +2868,10 @@
     "CA_peak_usd": 200.05420736574825,
     "CA_low_month": "2025-04",
     "CA_low_usd": 110.07332014864596,
+    "CO_peak_month": "2025-07",
+    "CO_peak_usd": 140.6014630522201,
+    "CO_low_month": "2025-04",
+    "CO_low_usd": 83.00320447669245,
     "CT_peak_month": "2025-07",
     "CT_peak_usd": 280.64436604284657,
     "CT_low_month": "2025-10",
@@ -2972,6 +2976,10 @@
     "NJ_peak_usd": 287.5261525182198,
     "NJ_low_month": "2025-04",
     "NJ_low_usd": 97.0590124544958,
+    "NM_peak_month": "2025-07",
+    "NM_peak_usd": 135.7999374955063,
+    "NM_low_month": "2025-04",
+    "NM_low_usd": 70.3736064390062,
     "NV_peak_month": "2025-08",
     "NV_peak_usd": 182.69170705259563,
     "NV_low_month": "2025-11",
@@ -3048,10 +3056,12 @@
     "US_peak_usd": 202.10108478953816,
     "US_low_month": "2025-04",
     "US_low_usd": 116.34701448246548,
-    "n_states": 49,
+    "n_states": 50,
     "n_winter_peak": 14,
-    "n_summer_peak": 34,
-    "winter_peak_states": "AK, ID, MD, MT, NC, ND, NH, OR, SD, VA, VT, WA, WV, WY"
+    "n_summer_peak": 35,
+    "n_other_peak": 1,
+    "winter_peak_states": "AK, ID, MD, MT, NC, ND, NH, OR, SD, VA, VT, WA, WV, WY",
+    "other_peak_states": "ME 2025-03"
    },
    "spec": [
     [
@@ -3153,6 +3163,26 @@
      "min",
      "CA_low_usd",
      "CA_bill"
+    ],
+    [
+     "argmax",
+     "CO_peak_month",
+     "CO_bill"
+    ],
+    [
+     "max",
+     "CO_peak_usd",
+     "CO_bill"
+    ],
+    [
+     "argmin",
+     "CO_low_month",
+     "CO_bill"
+    ],
+    [
+     "min",
+     "CO_low_usd",
+     "CO_bill"
     ],
     [
      "argmax",
@@ -3673,6 +3703,26 @@
      "min",
      "NJ_low_usd",
      "NJ_bill"
+    ],
+    [
+     "argmax",
+     "NM_peak_month",
+     "NM_bill"
+    ],
+    [
+     "max",
+     "NM_peak_usd",
+     "NM_bill"
+    ],
+    [
+     "argmin",
+     "NM_low_month",
+     "NM_bill"
+    ],
+    [
+     "min",
+     "NM_low_usd",
+     "NM_bill"
     ],
     [
      "argmax",

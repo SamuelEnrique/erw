@@ -150,7 +150,8 @@ def main():
             rows.append(row("eia_retail_sales_monthly", f"eia:customers:{s}:RES", "customers", t, C.loc[t, s], f"{s}_cust", s))
         spec += [["sum", f"{s}_mwh", f"{s}_mwh"], ["mean", f"{s}_cust", f"{s}_cust"], ["ratio", f"{s}_mwh_per_home", f"{s}_mwh", f"{s}_cust"]]
     f = answer("q66", "Which state's homes use the most electricity each, and which the least?", "", spec, rows, ["eia_retail_sales_monthly"],
-               "Electricity sold to homes, January to September 2026, over the average number of household accounts in those months: MWh a home in nine months. The 50 states and DC; an account is not always one home.")
+               "Electricity sold to homes, January to September 2026, over the average number of household accounts in those months: MWh a home in nine months. The states and DC with all nine months ("
+               + ", ".join(x for x in STATES if x not in ok) + " lack a month of sales or accounts and are left out); an account is not always one home.")
     per = {s: f[f"{s}_mwh_per_home"] for s in ok}
     hi = sorted(per, key=lambda s: -per[s]); A["q66"]["figures"].update({"most": hi[0], "second": hi[1], "least": hi[-1], "second_least": hi[-2], "n_states": len(ok)})
     A["q66"]["sentence"] = (f"January to September 2026, a home in {hi[0]} used {per[hi[0]]:.1f} MWh and in {hi[1]} {per[hi[1]]:.1f}; in {hi[-1]} {per[hi[-1]]:.1f} and in {hi[-2]} {per[hi[-2]]:.1f}. "
@@ -203,19 +204,24 @@ def main():
                             f"(2025: {f['jan_over_jul25']:.1f} times).")
 
     rows = []; spec = []
-    for s in [x for x in ok if all(pd.notna(P.loc[t, x]) and pd.notna(S.loc[t, x]) and pd.notna(C.loc[t, x]) for t in m25)] + ["US"]:
+    # every state and DC with all twelve months of 2025 (round Y4: the 2026 filter of q66 had left out CO and NM, whose 2025 is whole)
+    ok25 = [x for x in STATES if x in P.columns and all(t in P.index and pd.notna(P.loc[t, x]) and pd.notna(S.loc[t, x]) and pd.notna(C.loc[t, x]) for t in m25)]
+    for s in ok25 + ["US"]:
         for t in m25:
             rows.append(row("eia_retail_electricity_prices x eia_retail_sales_monthly", s, "bill (USD a home: price x sales / customers)", t, P.loc[t, s] * S.loc[t, s] / C.loc[t, s], f"{s}_bill", t[:7]))
         spec += [["argmax", f"{s}_peak_month", f"{s}_bill"], ["max", f"{s}_peak_usd", f"{s}_bill"], ["argmin", f"{s}_low_month", f"{s}_bill"], ["min", f"{s}_low_usd", f"{s}_bill"]]
     f = answer("q70", "In which month of the year does a household's electricity bill peak, and is that the same in the North and the South?", "", spec, rows,
                ["eia_retail_electricity_prices", "eia_retail_sales_monthly"],
                "2025, the last whole year: each month's average home bill, EIA's price times the electricity homes bought, over the household accounts (as in q48). A month's sales follow meter readings, which lag the weather by up to a month.")
-    sts = [k[:-11] for k in f if k.endswith("_peak_month") and not k.startswith("US")]
+    sts = [k[:-11] for k in f if k.endswith("_peak_month") and not k.startswith("US") and k[:-11] != "DC"]
     win = [s for s in sts if f[f"{s}_peak_month"][5:7] in ("12", "01", "02")]
     summ = [s for s in sts if f[f"{s}_peak_month"][5:7] in ("06", "07", "08", "09")]
-    A["q70"]["figures"].update({"n_states": len(sts), "n_winter_peak": len(win), "n_summer_peak": len(summ), "winter_peak_states": ", ".join(sorted(win))})
+    oth = [s for s in sts if s not in win and s not in summ]
+    A["q70"]["figures"].update({"n_states": len(sts), "n_winter_peak": len(win), "n_summer_peak": len(summ), "n_other_peak": len(oth), "winter_peak_states": ", ".join(sorted(win)),
+                                "other_peak_states": ", ".join(f"{x} {f[x + '_peak_month']}" for x in sorted(oth))})
     A["q70"]["sentence"] = (f"The US bill peaked in {pd.Timestamp(f['US_peak_month'] + '-01'):%B} 2025 (USD {f['US_peak_usd']:.0f}) and was lowest in {pd.Timestamp(f['US_low_month'] + '-01'):%B} (USD {f['US_low_usd']:.0f}). "
-                            f"{len(summ)} of {len(sts)} states peaked in summer (June to September), {len(win)} in winter (December to February): " + ", ".join(sorted(win)) + ".")
+                            f"Of the {len(sts)} states, {len(summ)} peaked in summer (June to September), {len(win)} in winter (December to February): " + ", ".join(sorted(win))
+                            + "; " + "; ".join(f"{x} in {pd.Timestamp(f[x + '_peak_month'] + '-01'):%B}" for x in sorted(oth)) + f". DC peaked in {pd.Timestamp(f['DC_peak_month'] + '-01'):%B}.")
 
     # ================= J. The year's power system
     T = "state_generation_mix_monthly"
