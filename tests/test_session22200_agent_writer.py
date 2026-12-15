@@ -497,6 +497,11 @@ class CallBDeals(unittest.TestCase):
         """C61, reader a of EV try 5 of chain 930: EVgo's use per stall fell, and rose 7% without automakers' programs."""
         self.assertIn("the sentence gives both, never only the one that falls or only the one that rises", self.SRC)
 
+    def test_an_expected_default_is_told_by_the_cause_its_filing_names(self):
+        """C63, reader b of RNG try 4 of chain 930: a covenant the report's own D3 price showed was not met."""
+        self.assertIn("the sentence gives the covenant or the cause the filing ", self.SRC)
+        self.assertIn("a condition the material's own figures show is not met is never written as the cause", self.SRC)
+
     def test_a_change_under_one_percent_is_little_changed(self):
         """C39, both readers of geothermal try 2 of chain 930: 9.0 MW (0.3%) written as a fall after years of rises."""
         self.assertIn("written as little changed, never as a ", self.SRC)
@@ -815,4 +820,20 @@ class AmongFound(unittest.TestCase):
     def test_rows_talk_still_goes(self):
         self.assertEqual(self.go("The largest public money in these rows is the Department of Energy's selection of up to USD 25 million."),
                          "Among the public money found is the Department of Energy's selection of up to USD 25 million.")
+
+
+class AmountsInMillions(unittest.TestCase):
+    """C64: "USD 9,381 thousand" in a Capital row."""
+
+    def test_thousands_become_millions_with_their_digits(self):
+        rows = [{"company": "OPAL Fuels", "amount": "9,381 thousand USD"}, {"company": "X", "amount": "450 thousand USD"},
+                {"company": "Y", "amount": "12,500 thousand USD"}, {"company": "Z", "amount": "up to 200 million USD"},
+                {"company": "W", "amount": "1,234.5 thousand USD"}]
+        out = R.amounts_in_millions(rows, lambda _: None)
+        self.assertEqual([x["amount"] for x in out], ["9.381 million USD", "450 thousand USD", "12.5 million USD",
+                                                       "up to 200 million USD", "1.2345 million USD"])
+
+    def test_the_assembly_calls_it(self):
+        src = open(os.path.join(ROOT, "warehouse", "thesis", "run.py"), encoding="utf-8").read()
+        self.assertIn("rounds[:] = amounts_in_millions(rounds, log)", src)
 

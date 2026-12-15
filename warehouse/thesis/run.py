@@ -2286,6 +2286,12 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         # while its 10-Q joins that price to trailing EBITDA below USD 10 million)
         "When a cited passage sets a condition of several parts (a covenant, a default, a trigger, a test), the sentence "
         "gives every part, never one alone. "
+        # chain 930 (C63, reader b of RNG try 4 of chain 930: Montauk's expected default of 31 December told by its covenant
+        # of a D3 price below USD 1.00 and trailing EBITDA below USD 10 million, while the report's own D3 price stood at
+        # USD 2.47; the same 10-Q holds its leverage, coverage and liquidity covenants)
+        "When a filing says a default or a breach is expected, the sentence gives the covenant or the cause the filing "
+        "itself names; a condition the material's own figures show is not met is never written as the cause, and when "
+        "the filing names none, the sentence says the filing does not name it. "
         # chain 930 (C31, reader b of RNG try 2 of chain 930: August 2026's D3 RINs set against August 2021's across EPA's
         # rule of 2025 that counts renewable natural gas's RINs at pipeline injection)
         "When the notes say a series' counting rule or definition changed in a year, its longer change is taken from that "
@@ -5005,6 +5011,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
     rounds.sort(key=lambda x: (x["date"] + "-00" * (2 - x["date"].count("-"))) if isinstance(x.get("date"), str) else "", reverse=True)
     rounds[:] = one_row_a_round(rounds, log)
     rounds[:], changed[:] = project_costs_apart(rounds, changed, log)
+    rounds[:] = amounts_in_millions(rounds, log)
     F = lambda x: x if x["text"] != "not confirmed" else {"text": "", "sources": x["sources"]}      # noqa: E731  a head sentence of which nothing is confirmed is not shown
     by_src = {x["id"]: x for x in r.sources.values()}
     # chain 875: a line the Risks or open questions lean on weighs as a dated sentence of a Risk does
@@ -5313,6 +5320,28 @@ def project_costs_apart(rounds, changed, log):
         log(f"    capital {company}: its {kind[:40]!r} is a project's cost, not money raised; told among the twelve months: {text[:100]!r}")
     events.sort(key=lambda e: e["date"], reverse=True)
     return keep, events
+
+
+def amounts_in_millions(rounds, log):
+    """Chain 930 (C64, reader b of RNG try 4 of chain 930: "USD 9,381 thousand", a filing's table unit copied into the
+    Capital table): an amount of a thousand thousands or more is written in millions, its digits kept (9,381 thousand is
+    9.381 million), so the figure still reads as its source gives it."""
+    out = []
+    for row in rounds:
+        amount = row.get("amount")
+        if isinstance(amount, str):
+            def to_m(m):
+                whole = m.group(1).replace(",", "")
+                if len(whole) < 4:
+                    return m.group(0)
+                head, tail = whole[:-3], (whole[-3:] + (m.group(2) or "").lstrip(".")).rstrip("0")
+                return f"{int(head):,}" + (f".{tail}" if tail else "") + " million"
+            new = re.sub(r"\b(\d{1,3}(?:,\d{3})+|\d{4,})(\.\d+)?\s+thousand\b", to_m, amount)
+            if new != amount:
+                log(f"    capital {row.get('company')}: {amount!r} written in millions: {new!r}")
+                row = dict(row, amount=new)
+        out.append(row)
+    return out
 
 
 def one_row_a_round(rounds, log):
