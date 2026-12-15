@@ -759,3 +759,29 @@ class NoSearchTalk(unittest.TestCase):
     def test_the_assembly_calls_it(self):
         src = open(os.path.join(ROOT, "warehouse", "thesis", "run.py"), encoding="utf-8").read()
         self.assertIn("report = no_search_talk(report, log)", src)
+
+
+class WholeOfAPart(unittest.TestCase):
+    """C59: the writer of uranium try 3 of chain 930 fetched EIA's totals the ERW table holds."""
+
+    BY_ID = {f"erw:eia_uranium_marketing_annual|eia_uranium:us|{v}": {} for v in
+             ("purchased_foreign_origin", "purchased_total", "enrichment_foreign_origin", "enrichment_total",
+              "purchased_from_foreign_suppliers", "price_purchased_total")}
+
+    def test_a_part_finds_its_whole(self):
+        h = "erw:eia_uranium_marketing_annual|eia_uranium:us|"
+        self.assertEqual(R.whole_of(h + "purchased_foreign_origin", self.BY_ID), h + "purchased_total")
+        self.assertEqual(R.whole_of(h + "enrichment_foreign_origin", self.BY_ID), h + "enrichment_total")
+        self.assertEqual(R.whole_of(h + "purchased_from_foreign_suppliers", self.BY_ID), h + "purchased_total")
+
+    def test_a_whole_or_an_unlisted_whole_finds_none(self):
+        h = "erw:eia_uranium_marketing_annual|eia_uranium:us|"
+        self.assertIsNone(R.whole_of(h + "purchased_total", self.BY_ID))
+        self.assertIsNone(R.whole_of(h + "price_purchased_total", self.BY_ID))
+        self.assertIsNone(R.whole_of("erw:other|x:y|imports_foreign_origin", self.BY_ID))
+        self.assertIsNone(R.whole_of("", self.BY_ID))
+
+    def test_the_writer_is_given_the_whole(self):
+        src = open(os.path.join(ROOT, "warehouse", "thesis", "run.py"), encoding="utf-8").read()
+        self.assertIn("The whole the series is a part of, from the same table", src)
+        self.assertIn("wid = whole_of(picks[n][\"id\"], by_id)", src)

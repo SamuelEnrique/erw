@@ -1700,6 +1700,25 @@ def asked_back(notes, what):
         raise RuntimeError(f"{what}: the research asked a question instead of answering ({m.group(0)!r}); no report is written from it")
 
 
+_PART_OF = re.compile(r"_(?:foreign|us|domestic|imported)_origin$|_from_[a-z_]+$")
+
+
+def whole_of(pid, by_id):
+    """Chain 930 (C59, the writer of uranium try 3 of chain 930 read all uranium and all enrichment bought from EIA's
+    pages to give the foreign-origin shares C48 asks for, while the same ERW table holds both totals and the writer was
+    given their names alone): the id of the whole a series is a part of, in the same table and for the same entity
+    (purchased_foreign_origin in purchased_total), when the catalog lists it; else None."""
+    head, sep, var = (pid or "").rpartition("|")
+    if not sep or not _PART_OF.search(var):
+        return None
+    stem = _PART_OF.sub("", var)
+    for cand in (f"{stem}_total", stem):
+        k = f"{head}|{cand}"
+        if k != pid and k in by_id:
+            return k
+    return None
+
+
 def own_subject(m1, near, named, log):
     """Chain 845 asked it in words and chain 875 found it not followed (both readers of datacenter try 7, 5 and 5: three
     charts of power plants' waits, "(power plants, not loads)" in the series' own titles, while ERCOT's large-load series
@@ -2132,6 +2151,22 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         else:
             series_ids[n] = r.source(browse_url(s), f"{s['note']}: {s['title']}", cited=sr.describe(s))
             r.sources[browse_url(s)]["retrieved"] = s["retrieved"]
+    # chain 930 (C59): the whole a drawn series is a part of, from the same table, given beside it
+    wholes = {}
+    for n, s in series.items():
+        wid = whole_of(picks[n]["id"], by_id) if s["source"] == "ERW" and n in picks else None
+        if not wid:
+            continue
+        try:
+            ws = sr.pull(by_id[wid], count, TABLE_DIR or ip.OUT_DIR, log, raw_dir)
+        except Exception as exc:
+            log(f"  trend {n}: the whole its series is a part of, {wid}, could not be pulled ({type(exc).__name__}: {str(exc)[:120]})")
+            continue
+        wholes[n] = sr.describe(ws, for_writer=True)
+        e_ = next((x for x in r.erw if x["id"] == series_ids.get(n)), None)
+        if e_ is not None:
+            e_["result"] = f"{e_['result']}\nThe whole it is a part of, {ws.get('title') or wid}: {sr.describe(ws)}"
+        log(f"  trend {n}: the whole its series is a part of is given beside it: {wid}")
     # the writing: one call on the run's model, every number from the material given
     blocks = []
     for n, t in enumerate(m1["trends"], 1):
@@ -2146,6 +2181,7 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
                              + (" | ".join(" ".join(x.split())[:400] for x in r.texts_of(e["ids"])[:3]) or "no passage") for e in peak)
         blocks.append(f"Trend {n}: {t['title']}\nClaim (cited): {t['claim']}\nCited passages: {passages or 'none'}\n"
                       f"Series: {sr.describe(series[n], for_writer=True) if n in series else 'none'}" + (f"\nWhat the series' table holds: {about}" if about else "")
+                      + (f"\nThe whole the series is a part of, from the same table (C48: the part's share of it in both years): {wholes[n]}" if n in wholes else "")
                       + (f"\nThe year's events of the month of its highest value or the month before:{peak_lines}" if peak_lines else ""))
     cap_lines = "\n".join(f"- {x['date']} {x['company']} {x['kind']} {x['amount']} {x['currency']} ({', '.join(x['sources'])})" for x in m2["capital"]["rounds"][:20])
     inc_lines = "\n".join(f"- {x['name']} ({x['kind']}): {x['value']}" for x in m2["incumbents"]["players"][:20])
