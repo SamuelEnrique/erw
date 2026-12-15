@@ -4,9 +4,15 @@ For Samuel. Short bullets. Kept current; the state now is first, then each part 
 
 **Nothing landed. Nothing was sent. No model API was called: USD 0. Everything is on branches** (`wip/c910-notes`, `wip/c910-research`, `wip/c910-research-land`, `wip/c910-extraction`). No page a visitor sees changed and no table was written.
 
-## Since 10:26 UTC 15 December (02:26 PST): the third sitting, newest first (last line written 23:34 UTC)
+## Since 10:26 UTC 15 December (02:26 PST): the third sitting, newest first (last line written 23:39 UTC)
 
 Started on your word of 02:15 PST. Still nothing landed by this window, nothing sent, USD 0.
+
+- **A sixteenth thirty, written then asked once: 9 of 24 as asked** (23:39 UTC, research branch, no model). Same six voices; none repeats an earlier question.
+  - 5 wrong: the month of the highest CO2 rate given the month of the highest price; combined cycle given all gas; one month against the same month two years before given twelve against twelve; Houston against West given West against North; Henry Hub's largest one-day move given the quarter's summary.
+  - 1 partial, 4 held but refused, 5 with no answer.
+  - Of 6 to refuse, 3 with the right reason.
+  - Next: these, then the set asked again.
 
 - **Row C910-50 written for chain 900** (23:34 UTC): `wip/c910-research-land-no8` at `9c48693d5`, the fifteenth thirty and its mends. 202 test files in eleven batches: 2,024 passed, 0 failed. The method note's five new paragraphs are held with the others for AF14 (the note stays as main has it on this branch).
 
