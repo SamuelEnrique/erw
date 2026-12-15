@@ -122,11 +122,11 @@ def main():
         spec += [["share", f"{s_}_share_{y}", f"{s_}_{y}", f"ALL_{y}"] for s_ in ("RES", "COM", "IND")]
     spec += [["pct", "RES_pct", "RES_2026", "RES_2001"], ["pct", "COM_pct", "COM_2026", "COM_2001"], ["pct", "IND_pct", "IND_2026", "IND_2001"], ["pct", "ALL_pct", "ALL_2026", "ALL_2001"]]
     f = answer("q203", "Do homes or businesses use more of the country's electricity, and has that changed?", "", spec, rows, [T1],
-               f"EIA-861M retail sales of electricity, US, MWh, January to {MON[lm - 1]} of each year 2001 to 2026, by sector: residential (homes), commercial (shops, offices, schools, hospitals, data centers and the like), industrial; "
+               f"EIA-861M retail sales of electricity, US, MWh, January to {MON[lm - 1]} of each year 2001 to 2026, by sector: residential (homes), commercial (businesses that are not factories, as EIA's sectors divide them), industrial; "
                "the shares are of all retail sales (which also hold transportation, and in early years 'other'). Power made and used on site is not a retail sale.")
     rlead = [y for y in yy if f[f"RES_share_{y}"] > f[f"COM_share_{y}"]]
     A["q203"]["figures"].update({"n_years_res_ahead_of_com": len(rlead), "years_res_ahead": rlead, "months": lm})
-    A["q203"]["sentence"] = (f"Homes, narrowly: January to {MON[lm - 1]} 2026 homes bought {f['RES_share_2026']:.1f}% of the country's retail electricity, businesses (shops, offices, data centers) {f['COM_share_2026']:.1f}%, industry {f['IND_share_2026']:.1f}%. "
+    A["q203"]["sentence"] = (f"Homes, narrowly: January to {MON[lm - 1]} 2026 homes bought {f['RES_share_2026']:.1f}% of the country's retail electricity, businesses (the commercial sector) {f['COM_share_2026']:.1f}%, industry {f['IND_share_2026']:.1f}%. "
                              f"In 2001: homes {f['RES_share_2001']:.1f}%, businesses {f['COM_share_2001']:.1f}%, industry {f['IND_share_2001']:.1f}%. Since 2001 homes' use rose {f['RES_pct']:.0f}%, businesses' {f['COM_pct']:.0f}%, industry's {f['IND_pct']:+.0f}%.")
 
     # ---------------- q204: electricity per person by state, 2025
@@ -150,7 +150,7 @@ def main():
     spec += [["sum", "us_all", "us_all"], ["sum", "us_res", "us_res"], ["sum", "us_pop", "us_pop"], ["ratio", "us_mwh_pp", "us_all", "us_pop"], ["ratio", "us_res_mwh_pp", "us_res", "us_pop"]]
     f = answer("q204", "Which state uses the most electricity for each person who lives there, and which the least?", "", spec, rows, [T1, T3],
                "EIA-861M retail sales of electricity in 2025 by state, all sectors and homes alone, MWh; Census Bureau county population estimates (vintage 2025, 1 July 2025) summed to states. "
-               "All sectors includes factories, mines, offices and data centers, so a state with heavy industry and few people stands high; homes alone shows the household's use. The US figure is the sum of the states held and DC.")
+               "All sectors includes industry and the commercial sector, so a state with heavy industry and few people stands high; homes alone shows the household's use. The US figure is the sum of the states held and DC.")
     od = sorted(have, key=lambda s_: -f[f"{s_}_mwh_pp"]); odr = sorted(have, key=lambda s_: -f[f"{s_}_res_mwh_pp"])
     A["q204"]["figures"].update({"order": od, "order_res": odr, "top": od[0], "bottom": od[-1], "top_res": odr[0], "bottom_res": odr[-1], "ca_rank": od.index("CA") + 1, "ca_rank_res": odr.index("CA") + 1,
                                  "tx_rank": od.index("TX") + 1, "states_held": len(have), "top_over_ca": f[f"{od[0]}_mwh_pp"] / f["CA_mwh_pp"], "top_over_bottom": f[f"{od[0]}_mwh_pp"] / f[f"{od[-1]}_mwh_pp"]})
@@ -571,7 +571,7 @@ def main():
         spec += [["sum", f"{s_}_c21", f"{s_}_c21"], ["sum", f"{s_}_c26", f"{s_}_c26"], ["pct", f"{s_}_cpct", f"{s_}_c26", f"{s_}_c21"],
                  ["mean", f"{s_}_p21", f"{s_}_p21"], ["mean", f"{s_}_p26", f"{s_}_p26"], ["pct", f"{s_}_ppct", f"{s_}_p26", f"{s_}_p21"]]
     f = answer("q219", "Did household electricity get dearer faster in the states where businesses' use grew most?", "", spec, rows, [T1, T8],
-               f"EIA-861M by state, January to {MON[lm - 1]} of 2021 and of 2026: retail sales to the commercial sector (where data centers are counted, with shops and offices), MWh, and the average residential price, USD per MWh (the mean of the months, before inflation). "
+               f"EIA-861M by state, January to {MON[lm - 1]} of 2021 and of 2026: retail sales to the commercial sector, MWh (the table does not single out any kind of business), and the average residential price, USD per MWh (the mean of the months, before inflation). "
                "The ten states whose business use grew most against the ten where it grew least, and the rank correlation across all states held. A correlation is not a cause: prices also follow fuel costs, storms, wires and state rules.")
     sts = [s_ for s_ in have if s_ != "US"]
     oc = sorted(sts, key=lambda s_: -f[f"{s_}_cpct"])

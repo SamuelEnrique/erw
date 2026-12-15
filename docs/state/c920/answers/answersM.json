@@ -1,5 +1,5 @@
 {
- "built": "2026-12-15T22:59:58Z",
+ "built": "2026-12-15T23:03:20Z",
  "tables": {
   "eia_retail_sales_monthly": [
    "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261128T160737Z-github (2026-11-28T16:07:37Z); that run's own header of the table follows",
@@ -1434,7 +1434,7 @@
    "id": "q203",
    "question": "Do homes or businesses use more of the country's electricity, and has that changed?",
    "status": "answered",
-   "sentence": "Homes, narrowly: January to September 2026 homes bought 37.8% of the country's retail electricity, businesses (shops, offices, data centers) 37.1%, industry 24.9%. In 2001: homes 36.1%, businesses 31.7%, industry 29.0%. Since 2001 homes' use rose 28%, businesses' 44%, industry's +5%.",
+   "sentence": "Homes, narrowly: January to September 2026 homes bought 37.8% of the country's retail electricity, businesses (the commercial sector) 37.1%, industry 24.9%. In 2001: homes 36.1%, businesses 31.7%, industry 29.0%. Since 2001 homes' use rose 28%, businesses' 44%, industry's +5%.",
    "figures": {
     "RES_2001": 939196255.4,
     "COM_2001": 825028606.77,
@@ -2670,7 +2670,7 @@
    "tables": [
     "eia_retail_sales_monthly"
    ],
-   "careful": "EIA-861M retail sales of electricity, US, MWh, January to September of each year 2001 to 2026, by sector: residential (homes), commercial (shops, offices, schools, hospitals, data centers and the like), industrial; the shares are of all retail sales (which also hold transportation, and in early years 'other'). Power made and used on site is not a retail sale.",
+   "careful": "EIA-861M retail sales of electricity, US, MWh, January to September of each year 2001 to 2026, by sector: residential (homes), commercial (businesses that are not factories, as EIA's sectors divide them), industrial; the shares are of all retail sales (which also hold transportation, and in early years 'other'). Power made and used on site is not a retail sale.",
    "note": ""
   },
   {
@@ -4466,7 +4466,7 @@
     "eia_retail_sales_monthly",
     "census_county_population"
    ],
-   "careful": "EIA-861M retail sales of electricity in 2025 by state, all sectors and homes alone, MWh; Census Bureau county population estimates (vintage 2025, 1 July 2025) summed to states. All sectors includes factories, mines, offices and data centers, so a state with heavy industry and few people stands high; homes alone shows the household's use. The US figure is the sum of the states held and DC.",
+   "careful": "EIA-861M retail sales of electricity in 2025 by state, all sectors and homes alone, MWh; Census Bureau county population estimates (vintage 2025, 1 July 2025) summed to states. All sectors includes industry and the commercial sector, so a state with heavy industry and few people stands high; homes alone shows the household's use. The US figure is the sum of the states held and DC.",
    "note": ""
   },
   {
@@ -11285,7 +11285,7 @@
     "eia_retail_sales_monthly",
     "eia_retail_electricity_prices"
    ],
-   "careful": "EIA-861M by state, January to September of 2021 and of 2026: retail sales to the commercial sector (where data centers are counted, with shops and offices), MWh, and the average residential price, USD per MWh (the mean of the months, before inflation). The ten states whose business use grew most against the ten where it grew least, and the rank correlation across all states held. A correlation is not a cause: prices also follow fuel costs, storms, wires and state rules.",
+   "careful": "EIA-861M by state, January to September of 2021 and of 2026: retail sales to the commercial sector, MWh (the table does not single out any kind of business), and the average residential price, USD per MWh (the mean of the months, before inflation). The ten states whose business use grew most against the ten where it grew least, and the rank correlation across all states held. A correlation is not a cause: prices also follow fuel costs, storms, wires and state rules.",
    "note": ""
   },
   {

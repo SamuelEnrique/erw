@@ -1,5 +1,5 @@
 # Chain 920, q208: How many dollars did American homes spend on natural gas this year?
-# Built by docs/state/c920/answers/build_m.py, 2026-12-15T22:59:58Z
+# Built by docs/state/c920/answers/build_m.py, 2026-12-15T23:03:20Z
 # Careful: Each month, January to July: EIA's US residential natural gas price (USD per thousand cubic feet) times homes' gas consumption (million cubic feet, times 1,000); set beside homes' electricity the same way (EIA-861M residential sales, MWh, times EIA's average residential price, USD per MWh). Before inflation; the price is EIA's average, so the products are estimates of the bill, taxes as EIA counts them.
 # eia_gas_prices_state_monthly: Retrieved: 20261021T201723Z (UTC) by warehouse/connectors/eia_gas_prices_state.py; 0 requests of 30
 # eia_gas_prices_state_monthly: Source: eia:natural-gas/pri/sum U.S. Energy Information Administration, Natural Gas Monthly, prices by state (API v2, route natural-gas/pri/sum), https://www.eia.gov/naturalgas/monthly/
