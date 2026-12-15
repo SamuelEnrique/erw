@@ -1,0 +1,15 @@
+
+# chain 910 (session 23131, the thirteenth thirty's od04, a data center developer's "How many large-load projects does ERCOT's latest report
+# list, and how many MW do they request in all?", given no answer: the large-load answer leaves a count of projects aside). ERCOT's Large Load
+# Interconnection Status Update shows its queue by status (the count of requests and the MW they ask for) only as a picture of a chart, and
+# the ERW reads no number off a picture (the header of ercot_large_load_status says so); what each report states in words is held, and the
+# reason names it, without figures, so that it stays true as reports are added
+NOT_HELD_RE = NOT_HELD_RE + [
+    (re.compile(r"^(?=.*\b(?:ercot|texas)\b)(?=.*\blarge[- ]loads?\b)(?:.*\b(?:how many|number of|count of)\b[a-z0-9 ,'-]{0,40}"
+                r"\b(?:projects|requests|applications|submissions|customers|sites)\b|.*\bmw (?:do|did|does) (?:they|those|these|the projects|the requests) "
+                r"(?:request|ask|seek)|.*\b(?:requested|request in all|in the queue)\b)"),
+     "ERCOT's large-load reports show their queue (the count of requests and the MW they ask for) only as a picture of a chart, and the ERW "
+     "reads no number off a picture. Held, from each monthly report's own words: the MW of large load approved to energize and the MW observed "
+     "running (ercot_large_load_status), asked as \"How many MW of large load had ERCOT approved to energize, and how many were observed "
+     "running, in its latest report held?\""),
+]
