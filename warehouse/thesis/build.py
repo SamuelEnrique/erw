@@ -608,6 +608,8 @@ TICKER = re.compile(r"(?:[A-Za-z]+\s*:\s*)?[A-Z][A-Z0-9.\-]{0,9}")
 CORP_WORDS = {"inc", "incorporated", "corp", "corporation", "co", "company", "ltd", "limited", "plc", "llc", "lp", "holdings",
               "holding", "group", "sa", "ag", "nv", "se", "the", "technologies", "technology"}
 SEC_EXCHANGES = {"NYSE", "Nasdaq", "CBOE", "TXSE"}
+PREFERRED = re.compile(r"-P[A-Z]?$")
+SEC_SUFFIX = re.compile(r"\s*/\s*(?:[A-Z]{2,3}|NEW)\s*/?\s*$")
 _SEC = {}
 
 
@@ -616,6 +618,10 @@ def corp_keys(name):
     brackets and each bracket's content ("Alphabet (Google)" gives alphabet and google; "SOLAREDGE TECHNOLOGIES, INC."
     gives solaredge)."""
     name = (name or "").replace("&", " and ")
+    # chain 930 (C23, curtailment try 1 of chain 930: Portland General Electric, POR on NYSE, stood as "Not stated"): the
+    # SEC's list writes 283 issuers on an exchange with a state or registration suffix ("PORTLAND GENERAL ELECTRIC CO /OR/",
+    # "VALERO ENERGY CORP/TX", "COSTCO WHOLESALE CORP /NEW"); the suffix is not part of the name
+    name = SEC_SUFFIX.sub("", name)
     parts = [re.sub(r"\(.*?\)", " ", name)] + re.findall(r"\((.*?)\)", name)
     keys = set()
     for p in parts:
@@ -650,9 +656,15 @@ def sec_listed():
     if files:
         with open(os.path.join(d, files[-1]), encoding="utf-8") as f:
             t = json.load(f)
-        for row in t.get("data", []):
-            rec = dict(zip(t.get("fields", []), row))
-            if rec.get("exchange") in SEC_EXCHANGES:
+        recs = [dict(zip(t.get("fields", []), row)) for row in t.get("data", [])]
+        # chain 930 (C24, geothermal try 2 of chain 930): Southern California Edison is on the SEC's list only through its
+        # preferred shares (SCE-PG ...), as are Pacific Gas and Electric Co, Entergy Texas and Consumers Energy; their
+        # common shares are their parents'. An issuer whose every security on an exchange is a preferred share is not
+        # taken as a listed company
+        common = {(rec.get("cik"), rec.get("name")) for rec in recs
+                  if rec.get("exchange") in SEC_EXCHANGES and not PREFERRED.search(str(rec.get("ticker") or ""))}
+        for rec in recs:
+            if rec.get("exchange") in SEC_EXCHANGES and (rec.get("cik"), rec.get("name")) in common:
                 for k in corp_keys(rec.get("name")):
                     out.setdefault(k, f"{rec.get('ticker')} on {rec.get('exchange')}, SEC list of tickers {files[-1][-13:-5]}")
     _SEC["map"] = out

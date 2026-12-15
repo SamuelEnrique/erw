@@ -18,7 +18,7 @@ Out of scope:
 Sub-segments:
 - Curtailment: wind and solar output a grid operator curtails, counted monthly [E1, E2]
 - Exports through a regional day-ahead market: surplus renewable energy scheduled for sale into neighbouring states' utility territories [S11]
-- Grid batteries: battery energy storage systems on the grid, standalone or paired with solar [S14, S15, S16]
+- Charging from the surplus: battery energy storage systems on the grid, standalone or paired with solar, that take up surplus output by charging [S14, S15, S16]
 - Contracted solar-plus-storage supply: solar projects paired with batteries whose output is sold under long-term power purchase agreements [S15, S18]
 Terms:
 - Curtailment: the cutting back of renewable output; on CAISO's grid it is excess renewable energy that gets curtailed [S11]
@@ -29,8 +29,8 @@ Terms:
 
 ## Trends
 
-### 1. CAISO's curtailed solar set a record in May and exceeds last year's
-Fact: The California Independent System Operator (CAISO) curtailed 192,592 MWh of solar output in November 2026, up 747% from 22,747 MWh in November 2025 and 86% below its highest month, 1,361,346 MWh in May 2026; from January to November 2026 it curtailed 5,137,255 MWh, 49% more than in the same months of 2025 [E1]. That highest month opened with the launch of the Extended Day-Ahead Market on 1 May 2026, which lets excess renewable energy that might have been curtailed in California be scheduled for export to neighbouring states [S10, S11].
+### 1. CAISO curtailed more solar this year than last, less in early autumn
+Fact: The California Independent System Operator (CAISO) curtailed 192,592 MWh of solar output in November 2026, against 22,747 MWh in November 2025, and 5,137,255 MWh from January to November 2026, 49% more than the 3,458,398 MWh of the same months of 2025, though September and October 2026, at 163,495 and 154,268 MWh, were below the 168,929 and 235,941 MWh of September and October 2025 [E1]. The Extended Day-Ahead Market opened on 1 May 2026 and lets excess renewable energy that might have been curtailed in California be scheduled for export to neighbouring states [S10, S11].
 Chart: CAISO solar output curtailed in the month (MWh), 150 values, 2014-06-01 to 2026-11-01; series id erw:iso_curtailment_monthly|caiso:ISO|curtailed_solar_mwh
 Source: CAISO, via ERW table iso_curtailment_monthly, retrieved 2 December 2026.
 Values (period: value): 2014-06-01: 1566.235; 2014-07-01: 1525.706; 2014-08-01: 1064.435; 2014-09-01: 554.494; 2014-10-01: 5810.864; 2014-11-01: 3776.845; ...: ...; 2025-12-01: 23925.213; 2026-01-01: 21446.024; 2026-02-01: 230828.318; 2026-03-01: 727191.32; 2026-04-01: 1348695.255; 2026-05-01: 1361345.63; 2026-06-01: 563500.031; 2026-07-01: 226958.218; 2026-08-01: 146935.872; 2026-09-01: 163494.642; 2026-10-01: 154267.631; 2026-11-01: 192591.958
@@ -56,7 +56,6 @@ In a decision issued on 5 March 2026, the California Public Utilities Commission
 |---|---|---|---|
 | Limits on solar and wind permits on federal land could return on appeal | Interior Secretary Doug Burgum said on 13 May 2026 that the administration will appeal the April 2026 ruling that blocks his department from enforcing the policies that stalled solar and wind permits; the number of projects affected is not disclosed | Whether an appeals court stays or reverses the ruling | S8, S12 |
 | The export outlet reaches only as far as the Extended Day-Ahead Market's members | Surplus is scheduled for export across the market's footprint, to which its first partner, PacifiCorp, brought roughly 12 GW of generation capacity | Which further utilities have dates to join the market | S11 |
-| A battery fire can take storage out for years | The final phase of cleanup after the January 2025 fire at Vistra's Moss Landing battery storage facility began on 8 September 2026, and the United States Environmental Protection Agency (EPA) projects battery removal and building demolition will finish in mid-2027 | Whether removal and demolition finish in mid-2027 | S17 |
 
 Open questions:
 - How much of California's surplus solar does the Extended Day-Ahead Market carry to neighbouring states? The market was opened so that output that might have been curtailed can be scheduled for export, but how much surplus it has carried since is not given beside CAISO's monthly curtailment [S10, S11]
@@ -70,16 +69,16 @@ The companies are California's grid and market operator; four utilities and powe
 |---|---|---|---|---|---|---|---|
 | California Independent System Operator (CAISO) |  | Not stated | Grid and market operator | Runs the grid whose renewable curtailment it reports each month, and the Extended Day-Ahead Market that schedules surplus for export | not disclosed | 2026-05-01 | S10, S11, S19 |
 | PacifiCorp |  | Not stated | Utility in the Extended Day-Ahead Market | The market's inaugural partner, bringing its generation into the market | not disclosed | 2026-05-01 | S11 |
-| Portland General Electric |  | Not stated | Utility joining the Extended Day-Ahead Market | Scheduled into the market from October 2026 | not disclosed | 2026-10-01 | S20 |
+| Portland General Electric | POR | Public | Utility joining the Extended Day-Ahead Market | Scheduled into the market from October 2026 | not applicable | 2026-10-01 | S20 |
 | Pacific Gas and Electric Company (PG&E) |  | Not stated | Utility buyer of solar and storage output | Buys solar and storage output from Avantus under 20-year agreements | not disclosed | 2026-11-17 | S18 |
 | Clean Power Alliance |  | Not stated | Community choice aggregator | Buys solar-plus-storage output from Avantus under a 20-year agreement | not disclosed | 2026-07 | S15 |
 | Avantus |  | Not stated | Solar and storage developer, owner and operator | Develops, owns and operates utility-scale solar and storage projects, selling their output to a utility and a community choice aggregator | not disclosed | 2026-11-17 | S15, S18 |
 | Arevon Energy |  | Not stated | Renewables developer-operator | Owns the Nighthawk Energy Storage Project in Poway, California | financing package, USD 920 million, March 2026 | 2026-03 | S4 |
 | MN8 Energy |  | Not stated | Independent solar and battery storage producer | Runs the tolled standalone Pome battery in Poway, California, in commercial operation since May 2026 | not disclosed | 2026-05-20 | S14 |
-| Ormat Technologies |  | Not stated | Geothermal and battery storage firm | Runs the Shirk battery energy storage system in Visalia, California, in commercial operation since 12 March 2026 | not disclosed | 2026-03-12 | S5 |
+| Ormat Technologies | ORA | Public | Geothermal and battery storage firm | Runs the Shirk battery energy storage system in Visalia, California, in commercial operation since 12 March 2026 | not applicable | 2026-03-12 | S5 |
 | Intersect Power |  | Subsidiary | Renewable energy developer | Owned by Google since March 2026; its initial focus is solar-plus-storage in California and Texas | not disclosed | 2026-03 | S6 |
 | Google |  | Not stated | Owner of a solar-plus-storage developer | Bought Intersect Power as part of its plan to power its datacenter expansions in the US | not disclosed | 2026-03 | S6 |
-| Vistra |  | Not stated | Battery storage owner | Owns the battery energy storage facility at Moss Landing, California | not disclosed | 2026-09-08 | S17 |
+| Vistra | VST | Public | Battery storage owner | Owns the battery energy storage facility at Moss Landing, California | not applicable | 2026-09-08 | S17 |
 
 ## Timing
 Stage: not clear from the sources. Exporting surplus output to neighbouring states through a day-ahead market began in May 2026 and was still adding utilities in October 2026 [S10, S20]. Batteries, a second outlet, are already built in hundreds of utility-scale systems within California [S16].

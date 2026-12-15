@@ -410,6 +410,42 @@ class PageTitles(unittest.TestCase):
         self.assertEqual(ns["title_cut"](t, 120), "The 9th U.S. liquefied natural gas export terminal, Golden Pass, ships first cargo - U.S. Energy Information ...")
         self.assertEqual(ns["title_cut"]("Short", 120), "Short")
 
+    def test_a_state_suffix_is_not_part_of_the_name(self):
+        """C23, curtailment try 1 of chain 930: Portland General Electric (POR on NYSE) stood as Not stated."""
+        src = open(os.path.join(ROOT, "warehouse", "thesis", "build.py"), encoding="utf-8").read()
+        ns = {"re": __import__("re")}
+        exec(src[src.index("CORP_WORDS = "):src.index("_SEC = {}")], ns)
+        exec(src[src.index("def corp_keys("):src.index("def sec_dir(")], ns)
+        self.assertEqual(ns["corp_keys"]("PORTLAND GENERAL ELECTRIC CO /OR/"), ns["corp_keys"]("Portland General Electric"))
+        self.assertEqual(ns["corp_keys"]("VALERO ENERGY CORP/TX"), {"valero energy"})
+        self.assertEqual(ns["corp_keys"]("COSTCO WHOLESALE CORP /NEW"), {"costco wholesale"})
+        self.assertEqual(ns["corp_keys"]("Solar/PV Partners"), {"solar pv partners"})      # inside a name, kept
+
+    def test_an_issuer_listed_only_by_preferred_shares_is_not_listed(self):
+        """C24, geothermal try 2 of chain 930: Southern California Edison is on the SEC list only as SCE-PG and others."""
+        import json
+        import tempfile
+        tb = R.tb
+        with tempfile.TemporaryDirectory() as d:
+            data = {"fields": ["cik", "name", "ticker", "exchange"],
+                    "data": [[827052, "SOUTHERN CALIFORNIA EDISON Co", "SCE-PG", "NYSE"], [827052, "SOUTHERN CALIFORNIA EDISON Co", "SCE-PL", "NYSE"],
+                             [1004980, "PG&E Corp", "PCG", "NYSE"], [1004980, "PG&E Corp", "PCG-PX", "NYSE"],
+                             [784977, "PORTLAND GENERAL ELECTRIC CO /OR/", "POR", "NYSE"]]}
+            with open(os.path.join(d, "company_tickers_exchange_20261214.json"), "w", encoding="utf-8") as f:
+                json.dump(data, f)
+            old_dir, old_cache = tb.sec_dir, dict(tb._SEC)
+            try:
+                tb.sec_dir = lambda: d
+                tb._SEC.clear()
+                sec = tb.sec_listed()
+            finally:
+                tb.sec_dir = old_dir
+                tb._SEC.clear()
+                tb._SEC.update(old_cache)
+        self.assertNotIn("southern california edison", sec)
+        self.assertTrue(sec["pg and e"].startswith("PCG on NYSE"))
+        self.assertTrue(sec["portland general electric"].startswith("POR on NYSE"))
+
     def test_a_title_of_its_own_is_kept(self):
         self.assertEqual(EV.page_title("CATURUS ANNOUNCES FINAL INVESTMENT DECISION", "", "x"), "CATURUS ANNOUNCES FINAL INVESTMENT DECISION")
 
