@@ -134,6 +134,17 @@ def day(ts):
 MONTH_NAMES = ["january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december"]
 
 
+# chain 910 (session 23085, the tenth thirty's lb05, "ERCOT North's average day-ahead price over June to August 2025", refused as naming
+# more than one month): June to August of a year named (through, and; or "June, July and August") is the summer of that year as the
+# answers that read a summer read it (June, July and August, whole). An answer that reads a summer puts the months as "the summer of
+# <year>" before it reads the question; any other answer reads them as before
+SUMMER_SPAN = re.compile(r"\bjune(?:,? july,?)? (?:to|through|thru|until|and) august(?: of)? ((?:19|20)\d\d)\b", re.IGNORECASE)
+
+
+def summer_span(question):
+    return SUMMER_SPAN.sub(r"the summer of \1", question or "")
+
+
 def named_month(question):
     """Chain 840 (D2): the month a question names with its year ("September 2026") as "YYYY-MM", or None when it names no
     month. A month named without a year, or more than one month, is NoData: the answer reads one month it can date."""

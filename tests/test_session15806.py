@@ -625,7 +625,9 @@ class FifthTwenty(unittest.TestCase):
         general.answer = lambda question, *a, **k: seen.append(question) or {"id": "research_general", "question": question}
         try:
             with tempfile.TemporaryDirectory() as d:      # the card refuses two years before it reads a row
-                c = engine.answer("How did the average real-time price at ERCOT's North hub in 2025 compare with 2024?", in_dir=d, checks=False, log=lambda *a: None)
+                # chain 910 (session 23085): "... in 2025 compare with 2024?" is now one year set against the other ("compare with" is a
+                # comparison word), so the two years are asked in a wording the engine does not split
+                c = engine.answer("How did the average real-time prices at ERCOT's North hub in 2025 and in 2024 compare?", in_dir=d, checks=False, log=lambda *a: None)
         finally:
             engine.general_on, general.answer = old_on, old_answer
         self.assertEqual(c["id"], "research_general")
