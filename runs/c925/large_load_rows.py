@@ -271,6 +271,7 @@ def is_load(words, before, after):
     return False, "no load word beside the figure"
 
 
+BULLET = re.compile("[\u25a0\u27a2\u2022\u25aa\u25e6\u25cf\u2023]|(?:^|\\s)- ")
 COMMISSION = {"NDPSC": "ND", "SDPUC": "SD", "PUCT": "TX", "IURC": "IN", "PUCO": "OH", "KCC": "KS", "NCUC": "NC", "PSCW": "WI",
               "IPUC": "ID", "WUTC": "WA", "OPUC": "OR", "CPUC": "CA", "NMPRC": "NM", "GPSC": "GA", "FPSC": "FL", "LPSC": "LA",
               "KPSC": "KY", "PAPUC": "PA", "NJBPU": "NJ", "MDPSC": "MD", "SCPSC": "SC", "NHPUC": "NH"}  # one state each
@@ -279,7 +280,15 @@ COMMISSION = {"NDPSC": "ND", "SDPUC": "SD", "PUCT": "TX", "IURC": "IN", "PUCO": 
 def place(s, ctx, pos, slug, ops, ul):
     """The operating company named nearest the figure (in the sentence, else the sentences before), its state and grid."""
     best = None
-    for where, txt, p in (("s", s, pos), ("c", ctx, len(ctx))):
+    # session 24116: a slide's text runs its bullets together; a company counts only inside the figure's own bullet
+    bl = [m.end() for m in BULLET.finditer(s)]
+    if bl:
+        lo = max([0] + [b for b in bl if b <= pos])
+        hi = min([len(s)] + [b - 1 for b in bl if b - 1 > pos])
+        places = (("s", s[lo:hi], pos - lo),)
+    else:
+        places = (("s", s, pos), ("c", ctx, len(ctx)))
+    for where, txt, p in places:
         for name, al, st, ba, num in ops.get(slug, []):
             for w in [name] + al:
                 if len(w) < 3:

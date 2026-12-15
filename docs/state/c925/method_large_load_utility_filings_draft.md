@@ -75,7 +75,7 @@ document's sha256 is kept; its text stays on the data machine.
    in late 2027", "by 2030", "through 2032", a deck's "2031F"), in its words; a phrase that dates an event ("In 2025,
    we ...", "approved by the PUCT in 2026") or a report ("as of") is not taken.
 6. **Utility, state, grid.** The operating company named nearest the figure (in the sentence, else the sentences
-   before), else the parent. The state is one the sentence names; else the named company's one state in EIA-861; else
+   before; in a slide's text, whose bullets run together, only inside the figure's own bullet), else the parent. The state is one the sentence names; else the named company's one state in EIA-861; else
    the parent's, when it has one; else blank. The grid is an ISO or RTO the sentence names; else the named company's
    balancing authority in EIA-861; else the parent's, when it has one. Each says which basis it used.
 7. **Which load.** `x_load_kind` says what the figure's own words call it: data centers; not data centers (other

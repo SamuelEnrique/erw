@@ -75,7 +75,7 @@ exelon        2026-10-30 Exelon Corp                      PJM       23000 asked 
 firstenergy   2024-07-30 FirstEnergy Corp                 PJM         500 in study         [studies] [in 2024] <focused on all FirstEnergy states Large > yes
 firstenergy   2025-04-23 FirstEnergy Corp                 PJM       80000 in study         [studies] [] <- Over large load studies since January > yes
 firstenergy   2025-04-23 FirstEnergy Corp                 PJM        2600 under agreement  [contracted] [] <active or contracted demand> yes
-firstenergy   2025-04-23 The Toledo Edison Co         OH  PJM       80000 in study         [studies] [] <- Over large load studies since January > yes
+firstenergy   2025-04-23 FirstEnergy Corp                 PJM       80000 in study         [studies] [] <- Over large load studies since January > yes
 firstenergy   2025-07-30 FirstEnergy Corp                 PJM       11000 asked            [pipeline] [] <Center demand in the pipeline continues > yes
 firstenergy   2025-07-30 FirstEnergy Corp                 PJM        2695 under agreement  [Contracted] [] <Contracted demand in F increased by sinc> yes
 firstenergy   2025-07-30 FirstEnergy Corp                 PJM       11130 asked            [pipeline] [] <pipeline demand beyond F increased by si> yes

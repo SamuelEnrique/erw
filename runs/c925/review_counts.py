@@ -80,6 +80,15 @@ def main():
     t = open(os.path.join(HERE, "test_rows.out"), encoding="utf-8").read() if os.path.exists(os.path.join(HERE, "test_rows.out")) else ""
     m = re.search(r"(\d+) passed", t)
     add("tests passed", int(m.group(1)) if m else 0, "runs/c925/test_rows.out (pytest of the two c925 test files)")
+    meta = os.path.join(ROOT, "warehouse", "metadata")
+    dk = [r for r in rows(os.path.join(meta, "sources.csv")) if r["source"].endswith(":dockets") and r["source"] != "ferc:dockets"]
+    add("state commissions with a docket source held", len(dk), "warehouse/metadata/sources.csv rows ending ':dockets', FERC's left out")
+    pz = rows(os.path.join(meta, "paused_sources.csv"))
+    add("of them paused", sum(1 for r in dk if any(r["publisher"].split(" (")[0] in p["publisher"] for p in pz)), "publisher in paused_sources.csv")
+    vd = {r["key"]: r["verdict"] for r in rows(os.path.join(meta, "license_verdicts.csv"))}
+    add("of them not paused whose verdict is 'needs written permission'",
+        sum(1 for r in dk if vd.get(r["publisher"]) == "needs written permission" and not any(r["publisher"].split(" (")[0] in p["publisher"] for p in pz)),
+        "license_verdicts.csv verdict by publisher")
     with open(os.path.join(STATE, "review_counts.csv"), "w", newline="", encoding="utf-8") as f:
         f.write("# Chain 925: every figure of docs/reviews/review-2026-12-15-large-load.md, counted again by runs/c925/review_counts.py from the files named in 'how'.\n")
         w = csv.DictWriter(f, fieldnames=["figure", "value", "how"], lineterminator="\n")

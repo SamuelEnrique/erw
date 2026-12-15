@@ -142,6 +142,12 @@ class TestRows(unittest.TestCase):
         r, _ = rows("aep", "In October 2026, KPCo entered into an amended agreement with TeraWulf Inc., for 1 GW of contracted demand.")
         self.assertEqual((r["1"]["status"], r["1"]["x_state"], r["1"]["parties"]), ("under agreement", "KY", "Kentucky Power Co"))
 
+    def test_a_company_counts_inside_its_own_bullet(self):
+        # FirstEnergy's slide of April 2025 (chain 900's read): the company named in the bullet before is not the figure's
+        r, _ = rows("firstenergy", "- our Toledo Edison territory (included in our base investment plan) - Over 100 large load studies since "
+                    "January 2024; representing 80+ GW at 3/31/25 vs. 70+ GW at 12/31/24")
+        self.assertEqual((r["80"]["parties"], r["80"]["x_state"], r["80"]["status"]), ("FirstEnergy Corp", "", "in study"))
+
     def test_another_bodys_figure_is_flagged(self):
         r, _ = rows("exelon", "PJM forecasts 32 GW of new data center load across its region by 2030.")
         self.assertTrue(r["32"]["x_whose"].startswith("another body's"))

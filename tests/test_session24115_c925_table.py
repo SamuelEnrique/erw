@@ -110,5 +110,17 @@ class TestTable(unittest.TestCase):
         self.assertIn("not on this machine", c["pge"]["chain900_reader"])
 
 
+class TestPartD(unittest.TestCase):
+    def test_states_ranked_by_one_figure_never_a_sum(self):
+        spec = importlib.util.spec_from_file_location("c925_part_d", os.path.join(HERE, "part_d_states.py"))
+        d = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(d)
+        row = lambda st, mw, **k: dict(dict(status="asked", mw=mw, x_state=st, x_whose="the company's", x_load_kind="data centers"), **k)
+        ranked = d.rank([row("AA", "600"), row("AA", "600"), row("BB", "1000"), row("CC", "5000", x_load_kind="not data centers (x)"),
+                         row("DD", "9000", x_whose="another body's, by the sentence: PJM forecasts"), row("EE", "", status="none named"),
+                         row("", "7000")])
+        self.assertEqual([(st, r["mw"]) for st, r in ranked], [("BB", "1000"), ("AA", "600")])  # 600 twice is not 1,200
+
+
 if __name__ == "__main__":
     unittest.main()

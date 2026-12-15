@@ -4,12 +4,23 @@ Portable laptop, one window, sessions 24100 on, branch `wip/c925-large-load`. In
 20 December is honoured (no page, no landing, no table written from here). Model spend USD 0. Every figure below is
 counted again by `runs/c925/review_counts.py` into `docs/state/c925/review_counts.csv`. Newest first.
 
+## 11:21 UTC: Part D made ready
+
+- When Part B's list ends, `runs/c925/part_d_states.py` picks the five states from the table. A state is ranked by the
+  largest single figure one filing states for it, never a sum (your ruling of 14 October); another body's figures and
+  load the filing calls not data centers are left out. Each pick is printed with its row's address.
+- For each state it names the docket source and license the ERW already holds (`warehouse/metadata/sources.csv`), the
+  license record's verdict and any pause. Of the ten commissions with a docket source, Virginia's is paused and the
+  verdict for Texas, Georgia and Indiana is "needs written permission".
+- In slide text, whose bullets run together, a company counts only inside the figure's own bullet (one row moved from
+  Toledo Edison to FirstEnergy). 22 tests pass.
+
 ## 11:19 UTC: PG&E's slides
 
 - PG&E's slides print each stage's MW with no unit beside the figure, so the generic reader would find nothing there.
   The table now takes chain 900's PG&E table when it is present (the data machine): the deck's stage labels as
   stage words, its total left out, both columns of each deck kept.
-- The table builder has its own tests (`tests/test_session24115_c925_table.py`); 20 tests pass.
+- The table builder has its own tests (`tests/test_session24115_c925_table.py`).
 
 ## 11:16 UTC: the reader tried on more real text
 
