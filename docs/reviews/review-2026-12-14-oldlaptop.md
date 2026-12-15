@@ -4,7 +4,7 @@ For Samuel. Short bullets. Kept current; the state now is first, then each part 
 
 **Nothing landed. Nothing was sent. No model API was called: USD 0. Everything is on branches** (`wip/c910-notes`, `wip/c910-research`, `wip/c910-research-land`, `wip/c910-extraction`). No page a visitor sees changed and no table was written.
 
-## Since 21:10 UTC (13:10 PST): the second sitting, kept current (last line written 02:42 UTC, 15 December)
+## Since 21:10 UTC (13:10 PST): the second sitting, kept current (last line written 02:59 UTC, 15 December)
 
 The window was not running from 17:22 to 21:10 UTC. Still nothing landed, nothing sent, USD 0.
 
@@ -155,6 +155,11 @@ The window was not running from 17:22 to 21:10 UTC. Still nothing landed, nothin
   - SPP's wind curtailed: 15,568,332 MWh in 2024, 13,389,378 MWh in 2025. CAISO's days above 10,000 MWh: 111 in 2024, 107 in 2025.
   - The landing branch now holds main: `cfe30367a`, 774 passed, none failed. Row C910-27; one merge brings rows 22 to 27.
   - Their method-note paragraphs are held for after 20 December, in `docs/state/c910/af14_held_c910_22_on.md`.
+- **"Getting worse" and the cheapest month of a flat load** (02:55 UTC, `42efa8764`; the seventh thirty's id03 and ic04).
+  - "Is curtailment in California getting worse year over year?" had no answer. Now: 2025 up 10.0% from 2024 (3,765,628 MWh).
+  - "Which month of 2025 was cheapest for a flat 100 MW load in CAISO?" was refused. Now: April (USD 1.42 million); dearest January (USD 3.34 million).
+  - The research branch also took chain 900's fix of `ci_caution.py` from main (test 78 failed there only for that).
+  - Landing branch `36c0ce2f2`: 777 passed, none failed. Row C910-28.
 - **A sixth thirty, with nothing built for it (23:18 UTC): tonight's second fair count.** 8 are to be refused, 22 are not.
   - **Main's engine: 5 of 22 as asked. 3 of its 8 answers were to another question.**
   - **The branch: 9 of 22 as asked. 1 of its 10 answers dropped a condition** (the hours CAISO curtailed "while the grid was dirtier than 200 kg": it gave every hour). Now refused by name. It refused 6 of the 8 by name.
