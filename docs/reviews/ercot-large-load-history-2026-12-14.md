@@ -323,6 +323,11 @@ requests with no request date are left out. Shares only where five or more are c
   DTE's, CMS's and WEC's none; NiSource names its data-center investments and its GenCo pipeline in dollars, not load;
   Alliant's says its two utilities (IPL and WPL) "have 3.4 gigawatts of contracted demand from data centers" (30 October
   2026). Not followed further.
+- **Duke, NextEra, Xcel, Southern (session 21036):** the newest earnings release of each read once (12 requests with the
+  exhibit lists). None states a load-request pipeline. Duke's names a generation build of 16 GW by 2031; Xcel's names one
+  data-center service agreement (Google, Minnesota) and leaves "investments to serve future large load customers" out of
+  its plan; Southern's has no such figure; NextEra's large-load figures are its own generation projects for large loads
+  ("three federal hub projects ... totaling approximately 16.5 GW"), not requests to a wires utility.
 ## PG&E (California): the data-center pipeline by stage, quarter by quarter (session 21018)
 
 PG&E's earnings slides, filed each quarter with the SEC in the same Form 8-K as its release (an HTML exhibit,
