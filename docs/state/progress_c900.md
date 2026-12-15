@@ -82,7 +82,38 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 - 19:53 Land3 deployed: Vercel success on b5c5ad710 at 19:52:37; after snapshot c900-after-land3 (29 pages, 0 failed); compare c900-before-land3b to c900-after-land3: 0 differences in all (expected: nothing a visitor sees changes). Next: the pre-showing walk 20:30 to 20:50 on the deployed site; land4 after 22:30; the data machine's run by hand after land4.
 - 19:54 Land4: window 910's documents (C910-2) brought to its notes head (292ee04dc; landing file: main's block kept, window 910's rows C910-6 to C910-16 taken; every row once; no em dash). Its new docs/accelerator/evidence_2026-12-14.md read: facts only, no proposal text found; its section 4's three terms questions (Halcyon's twelve requests before its terms were read, Grid Status's competitive-analysis clause, Modo's copies) pointed to on the review page.
 - 20:21 Pre-showing walk on the deployed site (runs/c900/walk_pre.out): five steps at 1440 and 1280, no sideways scroll; battery card 80.40 USD per kW a year; the four records' figures as the sheet; Grid first load 2026-12-13 04:00 UTC. Demo sheet: Ask's live answer expected to fail (the key at its limit, window 905's record), go to the stored answer; not tried (no model call).
-## To finish (if this window stops before Part C lands)
+- 20:26 Docs pushed to main (0850d15cd, 20:22: the demo sheet with Ask's fallback first, the walk, review page, progress, Part E; this window's files only, each last changed on main by this window). Vercel success 20:25:55; snapshots c900-before-docs4 and c900-after-docs4: 0 differences (expected). From 21:00 to 22:30 UTC nothing lands; land4 after 22:30.
+- 20:29 Land4 ready: merged with main (c24e46f6f), scv_freeze 0, no frozen file, reviewer.ts and release.ts untouched, no em dash added, build 0, reviewer links 599 pages 1,866 links 0 faults, research and landing-file tests 294 passed 1 skipped. The order at 22:30 written in To finish; the data machine's run after land4's after snapshot, so its loads do not show in that comparison.
+- 20:54 Quiet: main at 0850d15cd; no new push from windows 905, 910 or 915 since 17:22 UTC; C910-9 to C910-16 still on C910-8. The showing runs 21:00 to 22:30 UTC: nothing lands.
+
+## Resumed 15 December (Samuel's word: the showing is over, the freeze to 20 December stands)
+
+- 01:20 Resumed from the line above (this window was not running from about 21:00). Sessions from 21033: 21022 to 21032 are already named in this chain's documents (the large-load history review), 21033 to 21040 named nowhere on any branch. Model spend USD 0. freeze.py status 0; lock free; drive C 6.4 GB free. Order, as Samuel gives it: (1) Part C with window 910's rows from `wip/c910-research-land-no8` at its newest head (`39492021d`, C910-21; C910-8 not in it); (2) window 906's C906-1 (`wip/c906-private-ready`, the seal mended for Python 3.12); (3) window 910's documents (`wip/c910-notes`, with `docs/accelerator/evidence_2026-12-14.md`); (4) the data machine's daily run by hand. Land4 (`c24e46f6f`, which held C910-2's documents) is not pushed: landing (1) is cut again from main so the documents land third, as asked. Chain 906 runs in another session on this machine (ListAgents): its worktrees are not touched.
+- 01:26 Landing A (session 21034) built in `erw-c900c` as `task/c900-land-5` from origin/main `0850d15cd`: Part C (`wip/c900-C` `5497c5364`), then `wip/c910-research-land-no8` at `39492021d` (no conflict; 414 files, 313 of them under `docs/state/c910/`), then `docs/methods/research_typed_questions.md` put back to main's text (row AF14; the 82 held lines in `runs/c900/af14_research_note_no8.diff` on the data machine), then the waits tables' metadata (`ea70851a4` picked: `d4aa23a4e`). scv_freeze check 0; 145,219 added lines, no em dash; no model, network or `requests` call added; site files only Part C's seven. `held_public.py --only` on the changed public files, with this machine's tables: 136 files read, nothing new (exit 0).
+- 01:27 Row C910-17's read-first done: one marginal answer counted by hand on the data machine, which holds `epa_avert_marginal_co2_hourly`. The engine (RESEARCH_GENERAL=off) on "a flat 100 MW load in 2025 in ERCOT and CAISO at the average and the marginal rate": 8,520 common hours; ERCOT 268,555.918 t average, 475,222.234 t marginal; CAISO 161,521.727 t and 365,356.894 t. `runs/c900/marg_hand.py` (plain pandas, no import of the research code, 2023's month by local standard hour profile, 288 cells a region) gives the same four figures to the thousandth of a ton and the same 8,520 hours. The marginal path holds on real rows.
+- 01:31 Landing A pushed: `task/c900-land-5` at `d4aa23a4e`. Before it: local build exit 0; check-reviewer-links --port 4953, 599 pages, 1,867 links, 0 faults; tests with RESEARCH_GENERAL=off (every research test, 152, 408, 15804, 15806, 16422, 17090, the c900 tests, the landing-file tests, 378, 410, 275, 3298, 2718, 1008, 505): 802 passed, 4 skipped, exit 0 (`runs/c900/l5_tests.out`); the only test that reads the held method note (15210) passes on main's text; freeze.py status 0; before snapshot c900-before-land5 (29 pages, 0 failed). Landing B (C906-1) prepared meanwhile as `task/c900-land-6` in `erw-land3`: main fast-forwarded to `a174f504d` (61 files, no site/ or warehouse/ file), scv_freeze 0, no em dash; the nine package files on this machine's Python 3.14.7 with the branch's package first: 441 passed, 54 skipped, exit 0, window 906's own figure. Python 3.12 is the gate's first run of it.
+
+## To finish (15 December, if this window stops)
+
+From the data machine's main checkout, in this order. Each landing: before snapshot, push, watch with
+`bash runs/c900/watch_land.sh <head sha> <branch>` (gate, merge, Vercel), after snapshot at Vercel's success, compare.
+
+1. **Landing A**, `task/c900-land-5` at `d4aa23a4e` (pushed 01:31): Part C, window 910's rows from `wip/c910-research-land-no8`
+   at `39492021d`, the method note held (AF14), the waits metadata. After its deploy:
+   `node site/scripts/snapshot-live.mjs take c900-after-land5 && node site/scripts/snapshot-live.mjs compare c900-before-land5 c900-after-land5`
+   (expected 0 differences). Then, on the data machine, `RESEARCH_GENERAL=off` and
+   `.venv/Scripts/python.exe warehouse/analysis/research/run_twenty.py --questions warehouse/analysis/research/thirty_c910.json`.
+2. **Landing B**, `task/c900-land-6` in `erw-land3` (main, then `wip/c906-private-ready` at `a174f504d`, row C906-1): `git merge --no-edit origin/main`
+   after A lands, `scripts/scv_freeze.py check`, a build and `check-reviewer-links.mjs --port 4954` (it adds `/data/methods/private_data`),
+   before snapshot `c900-before-land6`, push to `task/c900-land-6`. If the gate's Linux fails a seal test again, take the row out and say so in its row.
+3. **Landing C**, window 910's documents: a branch from main with `wip/c910-notes` at its newest head merged in (`docs/accelerator/evidence_2026-12-14.md`
+   among them), the landing file's marks for Part C, C910-1 to -21 (C910-8 and C910-3 not) and C906-1, and this branch's notes since `0850d15cd`.
+   `held_public.py --only docs/state/c910,docs/reviews,docs/accelerator` with `--tables` this machine's `warehouse/output` before the push.
+4. **The data machine's daily run, by hand**, after C's after snapshot: before snapshot `c900-before-dm`,
+   `Start-ScheduledTask -TaskName 'ERW data machine daily'`, read `runs/data_machine_daily.out` and its health rows; after snapshot at its end and compare
+   (its loads move live figures: list each difference). Its archive step archives `epa_avert_*` (never archived; window 910's ask of 21:31).
+
+## To finish (written 14 December; superseded by the section above)
 
 Part C (`wip/c900-C`, head `5497c5364`, merged with main 6173ffb67 at 13:38 UTC; scv_freeze check exit 0) lands only after 22:30 UTC on 14 December (after
 the demo window of 21:00 to 22:30 UTC, and outside 14:00 to 16:15 UTC). From the data machine's main checkout:
@@ -108,6 +139,13 @@ ercot_storage_dam_awards_monthly changed.
 ### The other landings still queued (written 13:31 UTC)
 
 - **Land3 waits for GitHub's daily run (49303406502) to end, as well as for 16:15:** a landing merged while it runs makes its commit step's push fail (it checked out main at 14:00).
+- **At 22:30 UTC, in this order:** (1) `erw-c900c` at `c24e46f6f` (saved `wip/c900-land4`; merged with main 20:26,
+  scv_freeze 0, build 0, reviewer links 599 pages 0 faults, tests 294 passed 1 skipped): `git fetch` and merge
+  origin/main if it moved (rebuild and links if `site/` or `docs/methods/` changed), before snapshot
+  `c900-before-land4`, `git push origin HEAD:task/c900-land-4`; (2) at the merge's Vercel success, after snapshot and
+  compare; mark C910-1, -2, -4, -5, -6, -7 and Part C landed, C910-8 to -16 not (C910-8 left out, the rest stand on it);
+  (3) on the data machine, `RESEARCH_GENERAL=off run_twenty.py --questions warehouse/analysis/research/thirty_c910.json`
+  (expected 24 answered, 6 refused); (4) then the data machine's run, below.
 - **The data machine's daily run, by hand, after land4 (after 22:30 UTC):** today's scheduled run waited 60 min for the lock and stopped at 18:00 UTC ("not taken", task result 1); GitHub's run held the lock to 18:30. Not started before the showing, so no live figure moves between 21:00 and 22:30. Then: `Start-ScheduledTask -TaskName 'ERW data machine daily'` (it runs as the machine's own task, not under this shell), and read `runs/data_machine_daily.out` and its health rows.
 - **The waits tables' metadata moves to land4** (decided 16:03): the data machine's run holds the lock from 17:00 in the main checkout, so `build_coverage.py --only '^large_load_wait'` and the manifest rows are done after it ends, into `erw-c900c`. Neither table is in the live set, so the loader's coverage check does not read them meanwhile.
 - **(Superseded, kept:) After 16:15 UTC, first, in the main checkout:** `git pull --ff-only origin main` (GitHub's daily metadata), then

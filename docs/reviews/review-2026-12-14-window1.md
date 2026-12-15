@@ -2,6 +2,16 @@
 
 Short bullets, newest first. Times UTC. Model spend: USD 0. Progress, one line a step: `docs/state/progress_c900.md`.
 
+## Tuesday 15 December (resumed 01:20 UTC, after the showing)
+
+- **Landing A in its gate (01:31):** Part C with window 910's Research rows C910-1 to C910-21 (C910-8 stays out: it would
+  call the model). The method note's new Research section waits to 20 December (row AF14). Nothing a visitor sees
+  changes.
+- **The marginal CO2 answer checked by hand on real rows:** a flat 100 MW load in 2025 gives 475,222 t in ERCOT and
+  365,357 t in CAISO at EPA AVERT's marginal rate. A plain count gives the same figures to the thousandth of a ton.
+- **Next:** window 906's private data path (C906-1, the Python 3.12 seal fault closed), then window 910's documents, then
+  the data machine's daily run, started by hand.
+
 ## Where each part stands (14:26 UTC)
 
 - **The daily run:** the Supabase load step's fault of 11 December is mended and landed (11:29). GitHub's daily run
