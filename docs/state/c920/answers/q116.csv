@@ -1,5 +1,5 @@
 # Chain 920, q116: Does the United States make more electricity than China?
-# Built by docs/state/c920/answers/build_h.py, 2026-12-15T14:45:40Z
+# Built by docs/state/c920/answers/build_h.py, 2026-12-15T14:48:08Z
 # Careful: EIA International Energy Statistics (bulk file), net electricity generation, 2024 (the latest year held), 2010 and 2000. Units as the table gives them (billion kWh).
 # eia_world_electricity_annual: Retrieved: 20261023T075752Z (UTC) by warehouse/connectors/eia_intl_bulk.py; the file retrieved 2026-10-23T07:54:07Z, last modified 2026-10-19T19:55:35Z
 # eia_world_electricity_annual: Source: eia:international_bulk U.S. Energy Information Administration, International Energy Statistics (bulk download), https://www.eia.gov/international/data/world

@@ -336,6 +336,7 @@ def main():
     T = "doe_useer_employment"
     u = read(T, usecols=["entity", "variable", "ts_utc", "value"])
     yu = u.ts_utc.max()
+    u_st = u[(u.ts_utc == yu) & u.entity.str.startswith("useer2026:US-")]
     u = u[(u.ts_utc == yu) & u.entity.str.startswith("useer2026:US:")]
     U = "useer2026:US:"
     groups = {"solar": [U + "epg:solar:total"], "wind": [U + "epg:land_based_wind:total", U + "epg:offshore_wind:total"],
@@ -355,8 +356,33 @@ def main():
                 rows.append(row(T, r.entity, "employment", r.ts_utc, r.value, "sunwind", k))
     spec = [["sum", f"{k}_jobs", k] for k in groups] + [["sum", "fossil_jobs", "fossil"], ["sum", "sunwind_jobs", "sunwind"], ["ratio", "solar_over_coal", "solar_jobs", "coal_jobs"],
                                                          ["ratio", "sunwind_over_fossil", "sunwind_jobs", "fossil_jobs"]]
+    # solar's construction jobs (the readers asked how many are installers)
+    for r in u[u.entity == U + "epg:solar:construction"].itertuples():
+        rows.append(row(T, r.entity, "employment", r.ts_utc, r.value, "solar_constr", "construction"))
+    spec += [["sum", "solar_constr_jobs", "solar_constr"], ["share", "solar_constr_pct", "solar_constr_jobs", "solar_jobs"]]
+    # each state: solar (electric power generation) against coal (coal electricity and coal fuels); the state tables name them so
+    nocoal = []
+    for st in STATES:
+        ss = u_st[u_st.entity == f"useer2026:US-{st}:epg:solar:total"]
+        cc = u_st[u_st.entity.isin([f"useer2026:US-{st}:epg:coal_electricity:total", f"useer2026:US-{st}:fuels:coal_fuels:total"])]
+        for r in ss.itertuples():
+            rows.append(row(T, r.entity, "employment", r.ts_utc, r.value, f"{st}_solar", st))
+        for r in cc.itertuples():
+            rows.append(row(T, r.entity, "employment", r.ts_utc, r.value, f"{st}_coal", st))
+        if len(ss):
+            spec.append(["sum", f"{st}_solar", f"{st}_solar"])
+        if len(cc):
+            spec.append(["sum", f"{st}_coal", f"{st}_coal"])
+        if len(ss) and len(cc) and cc.value.sum() > 0:
+            spec.append(["ratio", f"{st}_solar_per_coal", f"{st}_solar", f"{st}_coal"])
+        elif len(ss):
+            nocoal.append(st)
+    A["q114_nocoal"] = nocoal
     f = answer("q114", "How many Americans work in clean energy, against fossil fuels?", "", spec, rows, [T],
                f"DOE's US Energy and Employment Report 2026 (USEER), {yu[:4]} employment, US. Fossil is coal, natural gas (with 'advanced' gas plants) and oil, each in fuels (onshore and offshore extraction, processing) and in electricity generation; solar and wind (land and offshore) are electricity generation only; 'other fossil fuel' is not counted in either. A worker is counted in the technology where most of their time goes. Energy efficiency is shown on its own.")
+    ratios = {st: f[f"{st}_solar_per_coal"] for st in STATES if f"{st}_solar_per_coal" in f}
+    A["q114"]["states_solar_more"] = sorted([st for st, v in ratios.items() if v > 1] + nocoal)
+    A["q114"]["states_coal_more"] = sorted(st for st, v in ratios.items() if v < 1)
     A["q114"]["sentence"] = (f"Fossil fuels still employ more than the sun and wind: in {yu[:4]} coal, gas and oil employed {f['fossil_jobs']/1e6:.2f} million Americans, against {f['sunwind_jobs']/1e3:,.0f} thousand in solar and wind power. "
                              f"Solar alone ({f['solar_jobs']/1e3:,.0f} thousand) employed {f['solar_over_coal']:.1f} times as many as coal ({f['coal_jobs']/1e3:,.0f} thousand), and energy efficiency {f['ee_jobs']/1e6:.2f} million.")
 

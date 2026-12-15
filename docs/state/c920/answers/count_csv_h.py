@@ -203,6 +203,18 @@ def main():
     gas = job["epg:nat_gas:total"] + job["epg:advanced_natural_gas:total"] + job["fuels:onshore_natural_gas:total"] + job["fuels:offshore_natural_gas:total"]
     oil = job["epg:oil_and_other_petroleum:total"] + job["fuels:onshore_petroleum:total"] + job["fuels:offshore_petroleum:total"]
     sw = job["epg:solar:total"] + job["epg:land_based_wind:total"] + job["epg:offshore_wind:total"]
+    put("q114", "solar_constr_pct", job["epg:solar:construction"] / job["epg:solar:total"] * 100)
+    sj, cj = {}, {}
+    for r in rows("doe_useer_employment"):
+        if r["ts_utc"] == yu and r["entity"].startswith("useer2026:US-"):
+            st, rest = r["entity"].split(":")[1][3:], ":".join(r["entity"].split(":")[2:])
+            if st in STATES and rest == "epg:solar:total":
+                sj[st] = sj.get(st, 0) + float(r["value"])
+            elif st in STATES and rest in ("epg:coal_electricity:total", "fuels:coal_fuels:total"):
+                cj[st] = cj.get(st, 0) + float(r["value"])
+    for st in sj:
+        if cj.get(st, 0) > 0:
+            put("q114", f"{st}_solar_per_coal", sj[st] / cj[st])
     put("q114", "fossil_jobs", coal + gas + oil); put("q114", "sunwind_jobs", sw); put("q114", "solar_jobs", job["epg:solar:total"]); put("q114", "coal_jobs", coal); put("q114", "ee_jobs", job["ee:total:total"])
 
     # q115: construction put in place, not seasonally adjusted, January to the last month
