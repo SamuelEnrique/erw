@@ -45,3 +45,31 @@ Pages that refused an automated read: emp.lbl.gov, GlobeNewswire, enverus.com, d
 | Lenders of CP2's second phase | not read tonight | Capital row says not disclosed | the event's pages hold the amount, not the lenders |
 | Owners of Golden Pass and Cameron LNG | not read tonight | Companies rows say Not stated | no page in the store names them |
 | EIA's March 2026 export record month with its utilization | the EIA page in the store (S30 of the C7 packet) gives 17.9 Bcf/d for March as second to December 2025, while the ERW series has March above December | Trend 1 ties March to the Hormuz closure instead | the page's daily-rate figure and the series' monthly volume differ by the month's length |
+
+## 03 Public EV fast charging in the US (no events store; everything below was fetched, Way 2, try 2, read 15 December 2026)
+
+| Fact | Page | Used in | Why the store lacked it |
+|---|---|---|---|
+| NEVI: USD 1.4 billion of USD 4.2 billion obligated by 31 December 2025; about 183 NEVI-funded stations open in 20 states; 80% federal share; the pause ended and guidance revised in August 2025; CFI paused at June 2026; 12 states built out | Congressional Research Service R48996 of 16 June 2026 (read through everycrsreport.com; Congress's own address asked for in the mend) | Trend 1, Timing, Policy sentence, Scope, Terms | no store; `policy_actions` holds no NEVI or CFI action |
+| Consolidated Appropriations Act, 2026: USD 503,756,000 of NEVI funds and two other sums transferred; the court's judgment of January 2026; the states' CFI suit of 16 December 2025 | same | The last twelve months | no store |
+| CFI's fiscal 2026 money with no funding notice; USD 135 million of grants reported withheld; no charger meets a 100% US-made rule; the repair grants (24, USD 148.8 million) paused | same | Risks, Open questions | no store |
+| 2024 registrations (4,503,700 battery-electric of 289,676,200) | same | Trend 3 | no store |
+| House fiscal 2027 bill: USD 900 million and USD 1 billion of NEVI balances moved; not enacted at 3 September 2026 | Congressional Research Service R49341 of 3 September 2026 | Risk 1 | no store |
+| DC fast charging defined; CCS, CHAdeMO, J3400 | https://afdc.energy.gov/fuels/electricity-stations | Definition, Terms | no store |
+| 82,021 public DC fast ports at 16,229 locations on 15 December 2026, and by network (Tesla, Electrify America, EVgo, IONNA, ChargePoint) | the AFDC station API (developer.nlr.gov) | Timing, Companies | the ERW holds yearly counts (`afdc_station_counts_annual`), not the network split or today's count |
+| FHWA's Buy America notice of 12 February 2026 | https://www.federalregister.gov/api/v1/documents/2026-02825.json | Policy, Terms, Risk 3 | not in `policy_actions` |
+| USDA's REAP final rule of 1 October 2026: chargers ineligible | https://www.federalregister.gov/api/v1/documents/2026-20178.json | Policy | not in `policy_actions` |
+| The 30C credit ends for property placed in service after 30 June 2026 | https://www.irs.gov/credits-deductions/alternative-fuel-vehicle-refueling-property-credit | Timeline, Terms | no store |
+| LS Power's offer of USD 2.00 a share for EVgo, 2 November 2026; LS Power's 56% of the votes | EVgo's 8-K exhibit 99.1 (sec.gov) | Timeline, Companies | no store |
+| EVgo's third quarter 2026 (160 stalls, 103 GWh, 283 kWh a stall a day) | EVgo's 8-K earnings exhibit (sec.gov) | Timing, Open questions | no store |
+| EVgo's USD 225 million credit agreement (SMBC agent); DOE loan drawn USD 142.6 million at 31 March 2026 | EVgo's 10-Qs (sec.gov) | Capital, Risk 4 | no store |
+| DOE's USD 1.25 billion loan guarantee to EVgo, 12 December 2024 | EVgo's 8-K exhibit (sec.gov) | Capital | no store |
+| Tesla (Nasdaq: TSLA), ChargePoint (NYSE: CHPT), Walmart (Nasdaq: WMT) listings and roles | sec.gov filings and the SEC's tickers file | Companies | no store |
+| Electrify America: Volkswagen's subsidiary, Siemens's 2022 stake, the USD 2 billion commitment through 2026, about 700 chargers a year | https://www.utilitydive.com/news/electrify-america-confirms-life-beyond-vws-10-year-funding-commitment/876707/ | Timeline, Companies, Evidence | no store |
+| IONNA's eight owners, bays energized and contracted, opening price, the Circle K deal, over 220 locations | three ionna.com news pages (17 March, 14 April, 18 November 2026) | Companies, Evidence, Timeline | no store |
+| Walmart's 100th site, 21 August 2026 | corporate.walmart.com news page | Timeline, Companies | no store |
+| NY Green Bank's loan of up to USD 60 million to Revel | greenbank.ny.gov transaction profile | Capital, Companies | no store |
+| Electric Era's Form D (USD 8,879,990 of USD 15,000,000) and what it does | sec.gov Form D (CIK 1823119); https://www.electricera.tech/ | Capital, Companies | no store |
+| Texas minute order 117164 of 30 April 2026 | https://www.txdot.gov/content/dam/docs/commission/2026/0430/7.pdf | Timeline | no store |
+
+Pages that refused: FHWA's own pages (highways.dot.gov) answered 403 or timed out.
