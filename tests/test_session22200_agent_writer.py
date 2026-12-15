@@ -630,3 +630,26 @@ class ProjectCostsApart(unittest.TestCase):
         src = open(os.path.join(ROOT, "warehouse", "thesis", "run.py"), encoding="utf-8").read()
         self.assertIn("rounds[:], changed[:] = project_costs_apart(rounds, changed, log)", src)
         self.assertIn("the capital lead never names a project's cost as money raised", src)
+
+
+class RowsTalk(unittest.TestCase):
+    """C52: capital leads that speak of the table's rows, mended by hand in RNG try 3 and geothermal try 3 of chain 930."""
+
+    def test_no_row_holds_public_money_goes_on_of_the_money(self):
+        lines = []
+        out = R.no_rows_talk({"text": "No row holds public money: the largest sums are private, Montauk's facility of up to USD 200.0 million. OPAL raised USD 180 million.",
+                              "sources": ["S1"]}, lines.append)
+        self.assertTrue(out["text"].startswith("No public money was found; the largest sums are private, Montauk's facility"))
+        self.assertIn("OPAL raised USD 180 million.", out["text"])
+        self.assertEqual(out["sources"], ["S1"])
+        self.assertTrue(any("written of the money" in x for x in lines))
+
+    def test_the_largest_in_these_rows_is_written_as_found(self):
+        out = R.found_not_largest({"text": "The largest public money in these rows is the Department of Energy's selection of up to USD 25 million.",
+                                   "sources": ["S2"]}, lambda _: None)
+        self.assertNotIn("rows", out["text"])
+        self.assertTrue(out["text"].startswith("Among the public money found"))
+
+    def test_a_sentence_on_rows_alone_is_still_not_written(self):
+        out = R.no_rows_talk({"text": "The rows hold no public money. Fervo listed in May.", "sources": ["S3"]}, lambda _: None)
+        self.assertEqual(out["text"], "Fervo listed in May.")

@@ -3754,6 +3754,14 @@ def no_rows_talk(fact, log):
     """Chain 905 (reader a of storage try 2: "The rows hold no public money" reads as a machine's): a Capital sentence
     about the table's rows rather than the money is not written; the rows are below it for a reader to see."""
     text = fact.get("text") or ""
+    # chain 930 (C52: "No row holds public money: the largest sums are private, ..." in the capital lead of RNG try 3 of
+    # chain 930): a sentence that goes on after its words on the rows says what was found, of the money
+    again = re.sub(r"\bNo (?:Capital )?rows? (?:holds?|has|have|shows?|contains?) (public|private) (money|funding)\s*[:;,]\s*",
+                   lambda m: f"No {m.group(1)} {m.group(2)} was found; ", text)
+    if again != text:
+        log(f"    capital fact: a sentence on the rows written of the money: {again[:100]!r}")
+        text = again
+        fact = dict(fact, text=text)
     kept = [s_ for s_ in sentences(text) if not re.match(r"(?:The|These|Its) (?:Capital )?rows (?:hold|have|show|contain|include) no\b|No (?:public|private) (?:money|funding|round)s? (?:appears?|is shown|is found) in the rows\b", s_)
             and not re.search(r"\b(?:not present|none|nothing|no \w+(?: \w+)?) in the rows\b|\bin the rows, which hold no\b|\bthe rows(?:, which)? hold no\b", s_)]
     if len(kept) < len(sentences(text)):
@@ -3769,7 +3777,8 @@ def found_not_largest(fact, log):
     out = []
     for sent in sentences(fact.get("text", "")):
         if re.search(r"\blargest\b", sent, re.I):
-            again = re.sub(r"^The largest ([^,.;]{3,60}?) in the rows (?:is|was|are|were) ", lambda m: f"Among the {m.group(1)} found are ", sent)
+            # chain 930 (C52, geothermal try 3 of chain 930: "The largest public money in these rows is ...")
+            again = re.sub(r"^The largest ([^,.;]{3,60}?) in (?:the|these) (?:Capital )?rows (?:is|was|are|were) ", lambda m: f"Among the {m.group(1)} found are ", sent)
             again = re.sub(r"^The largest ([^,.;]{3,60}?) (?:is|was|are|were) ", lambda m: f"Among the {m.group(1)} found are ", again)
             # chain 845: one thing found "is" among them ("Among the public money found are a conditional loan commitment")
             again = re.sub(r"^(Among the [^,.;]{3,60}? found) are (?=(?:a|an|one)\b)(?![^.]*\band (?:a|an|the|one)\b)", r"\1 is ", again)
