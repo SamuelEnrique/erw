@@ -79,19 +79,19 @@ def bill_peak():
          "legend": {"fall": "winter's bill was higher", "rise": "summer's was higher: darkest +40% and over"},
          "shapes": {"ig": dict(REELS["ig"], titleLines=4)},
          "facts": {"question": "q70", "summer": summer, "winter": winter, "other": other, "us_pct": sw["US"]}})
-    wa = bill["WA"]
+    wa = bill["MT"]   # Montana: its January ($130) starts well clear of the US line ($168), so the two names never cross a line
     put({"id": "peak_run", "kind": "run",
-         "title": f"The average US home's electricity bill was highest in July and lowest in April. In Washington State, winter's bills were the highest",
+         "title": f"The average US home's electricity bill was highest in July and lowest in April. In Montana it was highest in {MONTH[int(peak['MT'][5:7]) - 1]}",
          "titleLines": 4, "source": src, "x": [f"{MONTH[int(m[5:7]) - 1]} 2025" for m in months],
          "xTicks": [{"i": i, "label": MON[int(m[5:7]) - 1]} for i, m in enumerate(months) if i % 2 == 0],
          "runYMin": 0, "yMax": 218,
-         "yTicks": [{"v": 0, "label": "0"}, {"v": 50, "label": "$50"}, {"v": 100, "label": "$100 a month"}, {"v": 150, "label": "$150"}, {"v": 200, "label": "$200"}],
+         "yTicks": [{"v": 0, "label": "0"}, {"v": 50, "label": "$50"}, {"v": 100, "label": "$100 a month"}, {"v": 200, "label": "$200"}],
          "series": [{"name": "US average", "tone": "cardinal", "values": [round(v, 2) for v in us]},
-                    {"name": "Washington State", "tone": "mark", "values": [round(v, 2) for v in wa]}],
+                    {"name": "Montana", "tone": "mark", "values": [round(v, 2) for v in wa], "nameI": 4}],
          "ticker": {"prefix": "$", "decimals": 0, "suffix": "", "series": 0, "words": "a home's electricity bill,\nUS average, in"},
          "shapes": {"ig": dict(REELS["ig"], titleLines=5, scale=1.22)},
-         "facts": {"question": "q70", "us": us, "wa": wa, "wa_peak": peak["WA"]}})
-    same("bills: Washington's dearest month", peak["WA"], f["WA_peak_month"])
+         "facts": {"question": "q70", "us": us, "mt": wa, "mt_peak": peak["MT"]}})
+    same("bills: Montana's dearest month", peak["MT"], f["MT_peak_month"])
 
 
 # ---- the gas price homes paid (q68) ---------------------------------------------------------------------------------------
@@ -111,8 +111,7 @@ def gas_price():
     check("gas: months 2026 above 2025", above, f["months_2026_above_2025"])
     last = int(f["last_month"][5:7])
     src = ("Source: EIA, Natural Gas Monthly, via ERW (eia_gas_prices_state_monthly, eia_gas_consumption_state_monthly). US residential price, "
-           f"dollars per thousand cubic feet, delivery included, January to {MONTH[last - 1]} (the latest month in the data), weighted by the gas homes burned each month. "
-           "Dollars of each year, not adjusted for inflation.")
+           f"with delivery, January to {MONTH[last - 1]} (the latest month in the data), weighted by the gas burned each month. Not adjusted for inflation.")
     put({"id": "gasprice_run", "kind": "run",
          "title": f"US homes paid more for natural gas in each of the first {above} months of 2026 than a year before",
          "titleLines": 3, "source": src, "x": [f"{MONTH[k]} 2026" for k in range(last)],
@@ -124,10 +123,10 @@ def gas_price():
          "ticker": {"prefix": "$", "decimals": 2, "suffix": "", "series": 0, "words": "per thousand cubic feet of gas,\nwhat US homes paid in"},
          "shapes": {"ig": dict(REELS["ig"], titleLines=4)},
          "facts": {"question": "q68", "m26": m26, "m25": m25}})
-    rows_ = [{"label": str(y), "value": round(price[y], 4), "display": f"${price[y]:.2f}" if y in (2008, order[1], 2026) else "",
+    rows_ = [{"label": str(y), "value": round(price[y], 4), "display": f"${price[y]:.2f}" if y in (order[1], 2026) else "",
               "tone": "cardinal" if y == 2026 else "ink" if y == order[1] else "mark", "tick": (y % 5 == 0 and y != 2025) or y in (2001, 2026), "name": f"{y}"} for y in yrs]
     put({"id": "gasprice_bars", "kind": "bars",
-         "title": f"US homes paid ${price[2026]:.2f} for a thousand cubic feet of gas this year: more, in dollars of the day, than in any year from {yrs[0]} on",
+         "title": f"US homes paid more for natural gas this year than in any year since {yrs[0]}, before inflation",
          "titleLines": 3, "source": src, "rows": rows_, "lead": 1, "yMax": 18,
          "yTicks": [{"v": 0, "label": "0"}, {"v": 5, "label": "$5"}, {"v": 10, "label": "$10"}, {"v": 15, "label": "$15"}],
          "ticker": {"prefix": "$", "decimals": 2, "suffix": "", "series": 0, "words": f"per thousand cubic feet, what US homes\npaid for gas, January to {MONTH[last - 1]} of"},
@@ -153,14 +152,14 @@ def west_texas():
            "was below zero, counted 1 January to 13 December of each year. Hub average: ERCOT's average of its four trading hubs.")
     lab = lambda d: f"{int(d[8:10])} {MON[int(d[5:7]) - 1]}"
     put({"id": "west_run", "kind": "run",
-         "title": f"At ERCOT's West Texas hub, real-time power cost less than nothing for {cum['west_2026'][-1]:,.0f} hours this year, {pct:.0f}% more than in 2025",
+         "title": f"West Texas power cost less than nothing for {cum['west_2026'][-1]:,.0f} hours this year, {pct:.0f}% more than in 2025",
          "titleLines": 3, "source": src, "x": [lab(d) for d in days],
          "xTicks": [{"i": i, "label": MON[int(d[5:7]) - 1]} for i, d in enumerate(days) if d[8:10] == "01" and int(d[5:7]) % 2 == 1],
          "runYMin": 0, "yMax": 1150,
          "yTicks": [{"v": 0, "label": "0"}, {"v": 250, "label": "250"}, {"v": 500, "label": "500 hours"}, {"v": 750, "label": "750"}, {"v": 1000, "label": "1,000"}],
-         "series": [{"name": "West hub, 2026", "tone": "cardinal", "values": cum["west_2026"]},
-                    {"name": "West hub, 2025", "tone": "mark", "values": cum["west_2025"]}],
-         "ticker": {"prefix": "", "decimals": 0, "suffix": "", "series": 0, "words": "hours below zero at the West hub,\nso far this year, by"},
+         "series": [{"name": "West hub, 2026", "tone": "cardinal", "values": cum["west_2026"], "nameI": days.index("2026-04-01")},
+                    {"name": "West hub, 2025", "tone": "mark", "values": cum["west_2025"], "nameI": days.index("2026-07-01")}],
+         "ticker": {"prefix": "", "decimals": 0, "suffix": "", "series": 0, "words": "hours of real-time power below zero\nat ERCOT's West hub, by"},
          "shapes": {"ig": dict(REELS["ig"], titleLines=4)},
          "facts": {"question": "q64"}})
     rows_ = [{"label": "Hub average 2025", "value": cum["hubavg_2025"][-1], "display": f"{cum['hubavg_2025'][-1]:,.0f}", "tone": "mark", "tick": True, "name": "hub average, 2025"},

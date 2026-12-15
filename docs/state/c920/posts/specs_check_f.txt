@@ -60,7 +60,7 @@ ok   bills: winter peaks with winter dearer: said 14, figure 14
 ok   bills: US July: said 202.101085, figure 202.101085
 ok   bills: US April: said 116.347014, figure 116.347014
 ok   bills: Ohio July: said 210.857363, figure 210.857363
-ok   bills: Washington's dearest month: said '2025-01', figure '2025-01'
+ok   bills: Montana's dearest month: said '2025-02', figure '2025-02'
 ok   gas: 2001: said 10.272193, figure 10.272193
 ok   gas: 2002: said 7.64677, figure 7.64677
 ok   gas: 2003: said 9.366444, figure 9.366444

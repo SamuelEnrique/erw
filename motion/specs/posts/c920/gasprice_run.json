@@ -3,7 +3,7 @@
  "kind": "run",
  "title": "US homes paid more for natural gas in each of the first 7 months of 2026 than a year before",
  "titleLines": 3,
- "source": "Source: EIA, Natural Gas Monthly, via ERW (eia_gas_prices_state_monthly, eia_gas_consumption_state_monthly). US residential price, dollars per thousand cubic feet, delivery included, January to July (the latest month in the data), weighted by the gas homes burned each month. Dollars of each year, not adjusted for inflation.",
+ "source": "Source: EIA, Natural Gas Monthly, via ERW (eia_gas_prices_state_monthly, eia_gas_consumption_state_monthly). US residential price, with delivery, January to July (the latest month in the data), weighted by the gas burned each month. Not adjusted for inflation.",
  "x": [
   "January 2026",
   "February 2026",

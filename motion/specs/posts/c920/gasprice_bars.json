@@ -1,9 +1,9 @@
 {
  "id": "gasprice_bars",
  "kind": "bars",
- "title": "US homes paid $16.27 for a thousand cubic feet of gas this year: more, in dollars of the day, than in any year from 2001 on",
+ "title": "US homes paid more for natural gas this year than in any year since 2001, before inflation",
  "titleLines": 3,
- "source": "Source: EIA, Natural Gas Monthly, via ERW (eia_gas_prices_state_monthly, eia_gas_consumption_state_monthly). US residential price, dollars per thousand cubic feet, delivery included, January to July (the latest month in the data), weighted by the gas homes burned each month. Dollars of each year, not adjusted for inflation.",
+ "source": "Source: EIA, Natural Gas Monthly, via ERW (eia_gas_prices_state_monthly, eia_gas_consumption_state_monthly). US residential price, with delivery, January to July (the latest month in the data), weighted by the gas burned each month. Not adjusted for inflation.",
  "rows": [
   {
    "label": "2001",
@@ -64,7 +64,7 @@
   {
    "label": "2008",
    "value": 13.6756,
-   "display": "$13.68",
+   "display": "",
    "tone": "mark",
    "tick": false,
    "name": "2008"

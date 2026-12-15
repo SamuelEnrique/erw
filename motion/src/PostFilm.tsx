@@ -64,7 +64,7 @@ export type FilmSpec = {
   yMax?: number; yTicks?: Tick[];
   runYMin?: number;                                           // run: the value at the axis line (default 0), for a shape read near its top (chain 865)
   noBand?: boolean;                                           // run: no band between two series that cross; each line has its own light area down to the axis (chain 865)
-  series?: { name: string; tone: Tone; values: number[] }[];
+  series?: { name: string; tone: Tone; values: number[]; nameI?: number }[];   // nameI: name the series beside this point, not its first (chain 920)
   ticker?: { prefix: string; decimals: number; suffix: string; words: string; series: number; diff?: boolean; clock?: boolean };   // clock: the large figure is the x label under the head (a time of day), not a value
   ref?: { v: number; label: string };
   gapPanel?: { split: number; yMax: number; yTicks: Tick[]; words: string };   // Reels: the gap alone, under the prices
@@ -201,7 +201,7 @@ const Run: React.FC<{ spec: FilmSpec }> = ({ spec }) => {
       {spec.ref ? <Txt x={x0 + 14} y={Y(spec.ref.v) - 8} v="bottom" style={{ fontSize: 24 * g.K, color: P.ink, textShadow: HALO }}>{spec.ref.label}</Txt> : null}
       {/* each series named where it begins, from frame 0 */}
       {two ? series.map((s, k) => (
-        <Txt key={s.name} x={x0 + 84 * g.K} y={Y(s.values[0]) + (k === 0 ? -34 : 30) * g.K} anchor="left" v={k === 0 ? "bottom" : "top"}
+        <Txt key={s.name} x={s.nameI != null ? X(s.nameI) : x0 + 84 * g.K} y={Y(s.values[s.nameI ?? 0]) + (k === 0 ? -34 : 30) * g.K} anchor={s.nameI != null ? "right" : "left"} v={k === 0 ? "bottom" : "top"}
           style={{ fontSize: 27 * g.K, fontWeight: 500, color: tone(s.tone === "mark" ? "ink" : s.tone) }}>{s.name}</Txt>
       )) : null}
       {/* the points that tell the story, named when the head has passed them */}

@@ -1,7 +1,7 @@
 {
  "id": "peak_run",
  "kind": "run",
- "title": "The average US home's electricity bill was highest in July and lowest in April. In Washington State, winter's bills were the highest",
+ "title": "The average US home's electricity bill was highest in July and lowest in April. In Montana it was highest in February",
  "titleLines": 4,
  "source": "Source: EIA, monthly retail sales of electricity (Form EIA-861M), via ERW (eia_retail_electricity_prices, eia_retail_sales_monthly). Average home bill each month of 2025: price times use over household accounts. Summer June to September, winter December to February. Maine's bill was highest in March. Dollars of 2025.",
  "x": [
@@ -60,10 +60,6 @@
    "label": "$100 a month"
   },
   {
-   "v": 150,
-   "label": "$150"
-  },
-  {
    "v": 200,
    "label": "$200"
   }
@@ -88,22 +84,23 @@
    ]
   },
   {
-   "name": "Washington State",
+   "name": "Montana",
    "tone": "mark",
    "values": [
-    158.71,
-    156.23,
-    139.58,
-    112.03,
-    102.71,
-    101.5,
-    116.51,
-    114.55,
-    102.03,
-    109.44,
-    123.07,
-    156.49
-   ]
+    130.84,
+    140.75,
+    119.43,
+    91.74,
+    88.19,
+    100.48,
+    117.58,
+    117.07,
+    103.61,
+    94.58,
+    98.83,
+    126.6
+   ],
+   "nameI": 4
   }
  ],
  "ticker": {
@@ -137,21 +134,21 @@
    124.48581785014733,
    152.80759756812003
   ],
-  "wa": [
-   158.71079215239288,
-   156.23422845566841,
-   139.57847135248952,
-   112.03145254731645,
-   102.71101527071318,
-   101.50174199469214,
-   116.51407616583589,
-   114.55242789500129,
-   102.03133856546972,
-   109.43802991461698,
-   123.06930498026539,
-   156.48580473922627
+  "mt": [
+   130.8421741571636,
+   140.7509649227427,
+   119.42832407778563,
+   91.73630370285026,
+   88.19262629215275,
+   100.48450069475791,
+   117.58128884279488,
+   117.06704204445809,
+   103.6127294749681,
+   94.57886646838342,
+   98.83139935826844,
+   126.59840564629441
   ],
-  "wa_peak": "2025-01"
+  "mt_peak": "2025-02"
  },
  "frames": 300
 }
