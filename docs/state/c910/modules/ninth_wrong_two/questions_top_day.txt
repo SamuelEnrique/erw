@@ -1,0 +1,9 @@
+# session 23075: ka07 and neighbours (the largest day of curtailment)
+What was CAISO's largest single day of wind curtailment in 2024, and how many MWh?
+Which was the biggest day of solar curtailment in CAISO in 2025?
+What was the record day of wind curtailment in the Southwest Power Pool in 2024?
+On how many days of 2024 did CAISO curtail wind, and what was its largest day?
+How much wind did CAISO curtail in 2024?
+In which month of 2025 did CAISO curtail the most solar, and how many MWh?
+On which day of 2025 did the Southwest Power Pool curtail the most wind?
+What was ERCOT's largest single day of solar curtailment in 2024?
