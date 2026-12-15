@@ -261,3 +261,10 @@ Pages that refused: FHWA's own pages (highways.dot.gov) answered 403 or timed ou
 | Sage Geosystems' ARPA-E selection (3 December 2026): its own page links only to Business Wire, which refuses requests; an aggregator's copy was dropped | sagegeosystems.com | companies, timeline | no primary page with the detail |
 
 One slip of the writer, recorded: atlantica.com asks for 10 seconds between requests, and two of its pages were fetched back to back once.
+
+## Warehouse gaps the readers exposed (geothermal try 3)
+
+| Table | What it lacks | What a reader asked for |
+|---|---|---|
+| eia_capacity_factors_monthly | Built from the Electric Power Annual's tables 4.8.A and 4.8.B, it runs from 2023-01 to 2025-12 (retrieved 23 October 2026), while the Electric Power Monthly gave months of 2026 to September by 24 November 2026 | Both readers of geothermal try 3: a title on September 2026 above a chart ending December 2025; reader a: "EIA's table has 2026 data through September, so the chart could have carried it" |
+| eia_capacity_factors_annual | Its geothermal capacity factor stops at 2025 and starts at 2015; reader b read 76.0% in 2018 against 65.9% in 2025 as the fleet's longer change | Reader b of geothermal try 3 |
