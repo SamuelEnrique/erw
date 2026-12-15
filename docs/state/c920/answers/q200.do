@@ -3,22 +3,22 @@
 * The csv's first 6 lines are its provenance comment; its header is line 7.
 import delimited using "q200.csv", clear varnames(7) rowrange(8) stringcols(1 2 3 4 6 7) asdouble encoding(utf-8)
 destring value, replace force
-* f1 = d26; expected 2.832
+* f1 = d26; expected 2.875
 quietly summarize value if role == "d26"
 scalar f1 = r(mean)
 display "d26 = " %20.6f f1
-* f2 = d25; expected 4.970000000000001
+* f2 = d25; expected 5.006666666666667
 quietly summarize value if role == "d25"
 scalar f2 = r(mean)
 display "d25 = " %20.6f f2
-* f3 = pct; expected -43.01810865191148
+* f3 = pct; expected -42.57656458055925
 scalar f3 = (f1/f2-1)*100
 display "pct = " %20.6f f3
-* f4 = n26; expected 5.0
+* f4 = n26; expected 6.0
 quietly summarize value if role == "d26"
 scalar f4 = r(N)
 display "n26 = " %20.6f f4
-* f5 = n25; expected 5.0
+* f5 = n25; expected 6.0
 quietly summarize value if role == "d25"
 scalar f5 = r(N)
 display "n25 = " %20.6f f5

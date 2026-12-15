@@ -454,9 +454,11 @@ def main():
     sp = read(T15, usecols=["entity", "variable", "ts_utc", "value"])
     hh = sp[sp.entity == "eia:henry_hub"]
     last_hh = hh.ts_utc.max()[:10]
-    dd26 = hh[(hh.ts_utc >= "2026-12-01") & (hh.ts_utc <= last_hh)]
+    hh = hh.assign(d=hh.ts_utc.str[:10])
+    # route 2 found that comparing the full ts_utc with a bare date left out the newest day (8 December): compare dates
+    dd26 = hh[(hh.d >= "2026-12-01") & (hh.d <= last_hh)]
     md = sorted(dd26.ts_utc.str[5:10])
-    dd25 = hh[(hh.ts_utc >= "2025-12-01") & (hh.ts_utc <= f"2025-{md[-1]}")]
+    dd25 = hh[(hh.d >= "2025-12-01") & (hh.d <= f"2025-{md[-1]}")]
     full25 = hh[hh.ts_utc.str[:7] == "2025-12"]
     rows = [row(T15, r.entity, "spot_price", r.ts_utc, r.value, "d26", r.ts_utc[:10]) for r in dd26.itertuples()]
     rows += [row(T15, r.entity, "spot_price", r.ts_utc, r.value, "d25", r.ts_utc[:10]) for r in dd25.itertuples()]

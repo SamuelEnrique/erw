@@ -1,5 +1,5 @@
 # Chain 920, q187: Did the country burn more natural gas in one month of 2026 than in any month before?
-# Built by docs/state/c920/answers/build_l.py, 2026-12-15T21:59:37Z
+# Built by docs/state/c920/answers/build_l.py, 2026-12-15T22:01:38Z
 # Careful: EIA Monthly Energy Review, US natural gas consumption (excluding supplemental gaseous fuels), trillion Btu, every month from 1973-01 to 2026-08. Energy content, not cubic feet.
 # eia_primary_energy_monthly: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261125T160125Z-github (2026-11-25T16:01:25Z); that run's own header of the table follows
 # eia_primary_energy_monthly: Retrieved: 20261125T145028Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2

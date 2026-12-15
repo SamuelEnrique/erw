@@ -1,5 +1,5 @@
 # Chain 920, q183: Does the country spend more on electricity at home than on gasoline?
-# Built by docs/state/c920/answers/build_l.py, 2026-12-15T21:59:37Z
+# Built by docs/state/c920/answers/build_l.py, 2026-12-15T22:01:38Z
 # Careful: Homes' electricity: EIA-861M residential retail sales (MWh) times the residential average price (USD/MWh), each month. Gasoline: EIA product supplied of finished motor gasoline (thousand barrels in the month, 42 gallons a barrel) times the mean of that month's weekly US retail price of regular. January to July of 2017 and 2026: the gasoline table begins in January 2017 and ends with 2026-07. Gasoline is all gasoline the country used, cars of households and of businesses alike, priced at regular (the dearer grades are not held), so it is a floor for the money spent at the pump; electricity is homes only. Before inflation.
 # eia_retail_sales_monthly: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261128T160737Z-github (2026-11-28T16:07:37Z); that run's own header of the table follows
 # eia_retail_sales_monthly: Retrieved: 20261128T145031Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2

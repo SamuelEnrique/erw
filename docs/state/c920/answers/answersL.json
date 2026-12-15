@@ -1,5 +1,5 @@
 {
- "built": "2026-12-15T21:59:37Z",
+ "built": "2026-12-15T22:01:38Z",
  "tables": {
   "eia_retail_fuel_prices": [
    "# Rebuilt from the ERW archive by warehouse/archive/restore.py, as of run 20261210T065912Z-github (2026-12-10T06:59:12Z); that run's own header of the table follows",
@@ -4250,13 +4250,13 @@
    "id": "q200",
    "question": "Is natural gas at the main trading hub dearer this December than last?",
    "status": "answered",
-   "sentence": "No: $2.83 per million Btu on average over the 5 trading days of 1 to 7 December 2026, against $4.97 on the same days of 2025 (-43%). The dearest day so far: $3.14 (2026-12-01). December 2025 as a whole averaged $4.26.",
+   "sentence": "No: $2.88 per million Btu on average over the 6 trading days of 1 to 8 December 2026, against $5.01 on the same days of 2025 (-43%). The dearest day so far: $3.14 (2026-12-01). December 2025 as a whole averaged $4.26.",
    "figures": {
-    "d26": 2.832,
-    "d25": 4.970000000000001,
-    "pct": -43.01810865191148,
-    "n26": 5,
-    "n25": 5,
+    "d26": 2.875,
+    "d25": 5.006666666666667,
+    "pct": -42.57656458055925,
+    "n26": 6,
+    "n25": 6,
     "max26": 3.14,
     "max26_at": "2026-12-01",
     "m25": 4.263809523809524,
@@ -4313,7 +4313,7 @@
    "tables": [
     "eia_fuel_spot_prices"
    ],
-   "careful": "EIA daily Henry Hub natural gas spot price, USD per million Btu, the trading days of 1 to 7 December 2026 and of the same span of 2025 (and all of December 2025). A wholesale price at one hub in Louisiana; homes pay a delivered price that follows it months later and in part.",
+   "careful": "EIA daily Henry Hub natural gas spot price, USD per million Btu, the trading days of 1 to 8 December 2026 and of the same span of 2025 (and all of December 2025). A wholesale price at one hub in Louisiana; homes pay a delivered price that follows it months later and in part.",
    "note": ""
   }
  ]

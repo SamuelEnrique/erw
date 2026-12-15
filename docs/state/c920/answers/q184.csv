@@ -1,5 +1,5 @@
 # Chain 920, q184: In which states do businesses buy far more electricity than five years ago?
-# Built by docs/state/c920/answers/build_l.py, 2026-12-15T21:59:37Z
+# Built by docs/state/c920/answers/build_l.py, 2026-12-15T22:01:38Z
 # Careful: EIA-861M retail sales to the commercial sector (offices, shops, schools, data centers and the like), MWh, January to September of 2021 and of 2026, by state. A state's sales can move when a utility reclassifies a customer between sectors; the table does not single out data centers.
 # eia_retail_sales_monthly: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261128T160737Z-github (2026-11-28T16:07:37Z); that run's own header of the table follows
 # eia_retail_sales_monthly: Retrieved: 20261128T145031Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2
