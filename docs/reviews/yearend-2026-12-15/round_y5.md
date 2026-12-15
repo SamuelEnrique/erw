@@ -1,4 +1,4 @@
-# Round Y5: nine readers on Part G's candidates (chain 920, session 25001, 15 December 2026, 13:40 to 13:50 UTC)
+# Round Y5: nine readers on Part G's candidates (chain 920, session 25001, 15 December 2026, about 13:36 to 13:44 UTC)
 
 **Setup.** The round was registered in `preregistered_y5.md` before any reader answered, and the batch is `batch5.md`. Every answer is kept word for word in `answers/y5_d<draw>_<persona>.md`. The persona prompts and their common tail are those of rounds Y1 to Y4, word for word. Every reader was a new subagent that saw nothing of the earlier rounds.
 
