@@ -35,6 +35,28 @@ Columns: the fact; the page that gives it (address); the day read; where the rep
 
 Pages that refused an automated read: emp.lbl.gov, GlobeNewswire, enverus.com, datacenterdynamics.com, the Federal Register's HTML pages (its JSON and text files answered).
 
+### Fetched again or newly in try 3 (Way 2, read 15 December 2026)
+
+| Fact | Page | Used in |
+|---|---|---|
+| Queued Up 2026: active queue down 10%; of 2000 to 2020 capacity 13% operating, 75% withdrawn, 10% active; 549 GW with an agreement not operating; median over five years to operation for 2025's projects; gas 253 GW (+86%), solar 773 GW (-19%), wind 220 GW (-19%); what the data leave out | https://eta-publications.lbl.gov/publications/queued-2026-edition-characteristics | Trend 3, Timing, Risk 1, Open question 3, Scope |
+| Berkeley Lab's count of over 750 GW withdrawn in 2025, and its reasons; withdrawal above 40% after an agreement (Berkeley Lab's own release refused, 403) | https://www.publicpower.org/node/30574 | Trend 1, Risk 1, Open questions 1 and 4 |
+| The D.C. Circuit upheld Order No. 2023 on 31 July 2026; late fees USD 1,000 to 2,500 a business day; withdrawal fines rising by stage | https://media.cadc.uscourts.gov/opinions/docs/2026/07/23-1282-2185998.pdf | Timeline, Policy, Risk 3 |
+| FERC's order of 4 August 2026 on CAISO's tariff (ER26-2747) | https://www.caiso.com/documents/aug-4-2026-order-on-tariff-revisions-interconnection-process-enhancements-5-er26-2747.pdf | Policy, Open question 2 |
+| CAISO Cluster 15 intake scoring (541 requests, 347 GW; 145, 68 GW to studies) | https://www.caiso.com/documents/summary-of-cluster-15-intake-scoring-results.pdf | Trend 2, Terms |
+| CAISO Cluster 16 applications from 1 October 2026 | https://www.caiso.com/notices/grip-portal-now-available-for-interconnection-customers-to-apply-for-cluster-16-user-guide-updated | Timeline |
+| FERC denied Oklo's complaint against PJM, 24 September 2026; PJM's Cycle 01 withdrawal notices of 3 August 2026 (no figure) | https://www.pjm.com/-/media/DotCom/documents/ferc/orders/2026/20260924-el26-101-000.PDF | Policy, Timeline |
+| IRS Notice 2025-42: the 4 July 2026 construction deadline, 31 December 2027 in service | https://www.irs.gov/pub/irs-drop/n-25-42.pdf | Timeline, Risk 2 |
+| FERC staff's 2025 State of the Markets: 69 compliance orders on Order No. 2023 | https://www.ferc.gov/sites/default/files/2026-03/26_State-of-the-Market_0324_1430.pdf | Timing |
+| DOE's retain or modify list of 15 April 2026, GridUnity on it | https://www.latitudemedia.com/news/scoop-doe-sends-a-list-of-retained-projects-to-congress/ | Timeline |
+| GridUnity's USD 49.5 million GRIP award, October 2024 | prnewswire.com (GridUnity release) | Capital, Companies |
+| Nira Energy and Energize Capital, May 2025; Y Combinator page | prnewswire.com; ycombinator.com | Capital, Companies |
+| Piq Energy's USD 5 million seed, July 2026 (its own release refused, 403) | https://itbrief.news/story/piq-energy-raises-usd-5-million-to-speed-grid-studies | Capital, Companies |
+| Tapestry (X, Google); Pearl Street bought by Enverus (Blackstone); Siemens PSS/E; GE Vernova PSLF; PowerWorld | x.company; ece.cmu.edu; prnewswire.com; siemens.com; gevernova.com; caiso.com; powerworld.com | Companies |
+| ERCOT's Planning Guide of 29 October 2026 (inactive status, cancellation); ERCOT and CAISO as nonprofits | ercot.com; caiso.com | Terms, Timing, Companies |
+
+Pages that refused in try 3: FERC's own site (403: its orders read as CAISO and PJM host them), Berkeley Lab's release on emp.lbl.gov (403), Piq Energy's GlobeNewswire release (403).
+
 ## 01 US LNG export terminals (store `runs/c905/events/events_us-lng-export-terminals_*.json`; what the material lacked, seen in try 1 (Way 1) and in tries 9 and 10 of 14 December)
 
 | Fact | Page | Used in | Why the store lacked it |
