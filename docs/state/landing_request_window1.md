@@ -1233,3 +1233,23 @@ git push origin HEAD:wip/c925-extract
   IPALCO, DPL and Dayton Power & Light; each checked by code against the SEC's name and state of incorporation; a
   filing shared with the parent is listed once). The same command reads them; a run begun before asks only the new
   ones when started again. About 150 requests more.
+
+**C925-2, a write under the lock (internal table; waits for C925-1 and for chain 925's read of the extract).** When
+chain 925 has read `wip/c925-extract` it says so on this line, with the head of `wip/c925-large-load` to merge. Then,
+on the data machine, from the main checkout with that head merged (no push to main; nothing a page reads):
+
+```
+.venv\Scripts\python.exe warehouse/lock.py run --task "c925 large-load table" -- bash runs/c925/write_internal.sh
+```
+
+- What it does (`runs/c925/write_internal.sh`, each step's exit code read, never piped): builds the table into
+  `runs/c925/table/` (`runs/c925/build_table.py`: the generic reader over the extract and chain 900's three readers,
+  with `coverage.csv` and `not_taken.csv` beside it); finds every row of the generic reader again in the document's
+  kept text (`runs/c925/verify_rows.py`, which needs `runs/c925/raw/`, so it runs only there); validates
+  (`erw_validate.py`); and only then copies the one file to
+  `warehouse/output/analysis_internal/large_load_utility_filings.csv`. Any step that fails stops it with nothing
+  written under `warehouse/`.
+- Internal: outside coverage, the live set and every release, as chain 900's three pipeline tables are. Its method
+  note waits for 20 December (row AF-C925-1 of `docs/state/after_freeze.md`).
+- Tried here on chain 900's readers alone (no extract yet): 179 rows, the validator's PASS with 0 errors and 0
+  warnings (`runs/c925/validate_c900only.out`).
