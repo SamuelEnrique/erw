@@ -486,6 +486,27 @@ Written and committed before any was asked (`warehouse/analysis/research/thirty_
 - **Refused by name, rightly:** ERCOT batteries' months in the queue for 2024 (no ERCOT battery in Berkeley Lab's file reached operation in 2024; 37 did in 2025); NP15 from 2023 to 2025 (2023 held for 4,297 hours); CAISO's best month for a 2-hour battery in 2025 (April held for 27 of its 30 days); a battery charging in curtailment hours (not modeled; the refusal names the curtailment hours' price and CO2 rate as held).
 - **The one that met no answer before** (an offtaker's credit rating) is now refused by name.
 
+## A tenth thirty, written after the ninth's mends (07:16 UTC, 15 December)
+
+Written and committed before any was asked (`warehouse/analysis/research/thirty_j_c910.json` on `wip/c910-research`; `4508e583e`, 07:14 UTC). Ten drafts at 0.65 or more word overlap with the 560 earlier questions were replaced; three stay at 0.62 to 0.64, each naming another grid or year (`docs/state/c910/thirty_j/`). Asked once, 07:16 UTC, no model, on main's engine (`origin/main` at `09b953623`, rows C910-1 to C910-40; `docs/state/c910/thirty_j_main.txt`) and on the landing branch (`15ffff131`, rows to C910-43; `docs/state/c910/thirty_j_land_first.txt`).
+
+| Of the 24 it need not refuse, at first asking | Main's engine | The landing branch |
+|---|---:|---:|
+| Answered, the question asked | 8 | 11 |
+| Answered with another question's answer | 1 | 1 |
+| Refused by name | 9 | 8 |
+| Taken by no written answer | 6 | 4 |
+| Of the 6 it must refuse: refused by name | 5 | 5 |
+
+- **The one wrong answer, on both.** "By how much did SPP's wind curtailment change between 2023 and 2025?" was given each year against the year before it (2023 up 1.7 percent on 2022; 2025 down 14.0 percent on 2024), not 2025 against 2023.
+- **The branch's eleven as asked:** CAISO's day-ahead price in its 2,174 wind curtailment hours of 2024 (USD 20.33 against 42.41, USD 22.08 cheaper); SPP's batteries at the end of 2023 (30 MW; 29.5 by the csv module); SPP's month with the most wind curtailment in 2024 (April, 2,559,933 MWh); ERCOT West's real-time and day-ahead averages in 2025 (USD 32.88 and 33.74); a 4-hour ERCOT battery, 2023 against 2025 (USD 530,137 and 87,440 per MW); a flat 100 MW load in ERCOT in 2024 (USD 24.7 million; 489,206 t at the marginal rate); CAISO's cleanest hour of the day in 2025 (from 15:00, 158.9 kg per MWh); a 50 MW load from 10:00 to 16:00 in CAISO against around the clock; CAISO's demand from 2022 to 2025 (0.1 percent up); the United States' batteries at the end of 2022 (9,369 MW); CAISO's active solar queue (139 projects, 42.6 GW).
+- **Main answers eight of them;** the three it does not are the ninth's mends (the curtailment hours' gap, one year-end twice), not on main yet.
+- **Refused by name on the branch, rightly:** SPP wind projects' wait for 2025 (3 in the file); CAISO's 2-hour and 4-hour battery in 2025, twice (April held for 27 of its 30 days); the CO2 rate in SPP's curtailment hours (SPP's curtailment is daily, not hourly).
+- **Refused though held, four, each for naming two of a thing:** Henry Hub from 2023 to 2025 ("years not one year apart"); ERCOT North in June to August 2025 against 2024 ("more than one month"); ERCOT's CO2 rate, 2025 against 2023 ("more than one year"); the gap between ERCOT's Houston and West hubs in 2025 ("more than one hub").
+- **No answer, four:** CAISO's year with the least wind curtailment over the last five whole years; ERCOT South's lowest hour in 2025 and when; the ten-year Treasury yield's move over 2025; a 300 MW data center's tons and cost, CAISO against ERCOT, 2025.
+- **The one it must refuse that met no answer:** the interest rate banks charge on construction loans for solar farms.
+- **Nothing is mended in this count.** The wrong answer is mended first.
+
 ## Decisions made without you, each undone by leaving its commit off
 
 - **A grid is kept in the flat-load answer at 95 percent of the period's hours, not 99.** The warehouse holds the hourly CO2 rate for 98.9 percent of 2025's hours in ERCOT and 98.4 in CAISO, so a rule of 99 would refuse every grid's tons for 2025. The card gives the hours counted and their share in its first sentence, names the months under 99 percent, and says the figures are of those hours only. Under it, the dollars and tons together for the last twelve months are refused today: ERCOT and CAISO hold both in 8,279 of 8,760 hours, 94.5 percent.
