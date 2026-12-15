@@ -27,6 +27,8 @@ Energy Research Warehouse (ERW). Sessions 25000 to 25999 (25000 checked free: no
 - 12:05 to 12:18: first-5-seconds check, eleven agents (six, then five on mended films): all say what each chart measures. Mends: the diesel axis label cut at the edge, the bill in cents, the window in the bill's title, the sun and wind title kept to what the rows show, "US" named, an axis label under a series label.
 - 12:20: Part E scored and kept in `candidates.md`, film checks in `film_checks.md` (`686fc3a38`).
 - 12:23: the review page ranks both batches together: the map, diesel, Easter, the bill, gasoline, the shortest day, then five trade notes.
+- 12:22 to 12:25: the 66 tree-walking test files on 30d7a4e04: 937 pass, 32 skipped, the same 5 fail as before, none in a file this branch changes. Chain 900 had already landed C920-1 (`f471d27f7`, in main at d97b685b5); `git merge-tree` of the branch against that main: clean.
+- 12:25: row C920-2 pushed to main (`8a00dc00c`), naming 30d7a4e04. `freeze.py status` 0. Snapshots of the 29 live pages before (12:24:58) and after the deploy's `success` (12:29:00, taken 12:29:03): 0 differences (`runs/snapshots/c920-2-before`, `c920-2-after`, `runs/c920/snap2_compare.out`). Expected.
 
 ## Where things are
 
@@ -39,5 +41,4 @@ Energy Research Warehouse (ERW). Sessions 25000 to 25999 (25000 checked free: no
 
 ## Next
 
-- Row C920-2 on main names the head that carries Part E (the review page, candidates, films).
 - Then the next twenty questions (Part F), the same way, A to D.
