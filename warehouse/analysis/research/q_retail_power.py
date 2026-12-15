@@ -256,3 +256,24 @@ def SIDE_NUMBER(question, meta, n):      # noqa: N802
 # chain 910 (session 23024): this answer reads one year at a time, so a question that sets one year against another ("in 2025, against
 # 2024") is asked once a year and given one card (engine.sides_named, after the entity sides)
 YEAR_SIDES = True
+
+
+# chain 910 (session 23154, the fourteenth thirty's pc01, an analyst's "How many million MWh did US industrial customers buy from utilities in
+# 2025, against 2023?", given no answer: it names neither electricity nor power). MWh, kWh, GWh and TWh and electricity bought "from
+# utilities" are this answer's first words too; and electricity bought (buy, bought, purchased) or a count of MWh asked is the sales, where
+# it was read as the price. Two years are side by side as before (YEAR_SIDES)
+MATCH = [tuple(MATCH[0]) + (" mwh", " kwh", " gwh", " twh", "megawatt-hours", "megawatt hours", "kilowatt-hours", "kilowatt hours",
+                            "from utilities", "from their utilit", "from a utility", "from utility")] + list(MATCH[1:])
+_BOUGHT_154 = re.compile(r"\b(?:buy|buys|bought|buying|purchas\w*)\b|\bhow (?:many|much) (?:million |billion |thousand )?(?:mwh|kwh|gwh|twh|"
+                         r"megawatt[- ]hours|kilowatt[- ]hours)\b|\bhow much electricity\b")
+_PRICE_154 = re.compile(r"\b(price|cost|pay|paid|rate)")
+_read_question_154 = read_question
+
+
+def read_question(question):      # noqa: F811
+    place, sector, year, measure = _read_question_154(question)
+    q = " " + re.sub(r"\s+", " ", re.sub(r"[^a-z0-9 ]+", " ", (question or "").lower())) + " "
+    count = re.search(r" how (?:many|much) (?:million |billion |thousand )?(?:mwh|kwh|gwh|twh|megawatt hours|kilowatt hours) ", q)
+    if not _PRICE_154.search(q) and (count or (measure == "price" and _BOUGHT_154.search(q))):
+        measure = "sales"      # "how many million MWh did ... customers buy" counts MWh, not customers
+    return place, sector, year, measure

@@ -1,0 +1,4 @@
+481c481
+< thirty_n_c910.json:pe01	none (measure)	What was ERCOT North's average day-ahead on-peak price, weekdays from 7 a.m. to 10 p.m. Central, in the fourth quarter of 2025?
+---
+> thirty_n_c910.json:pe01	ercot_hub_price	What was ERCOT North's average day-ahead on-peak price, weekdays from 7 a.m. to 10 p.m. Central, in the fourth quarter of 2025?

@@ -1,8 +1,8 @@
 # Year-end findings for December posts: for Samuel's review (chain 920, 15 December 2026)
 
-Nothing here is posted, and no post text is written: the words are yours. Every figure is a row's own value, read from public tables only and recounted by a second route. Readers are subagents of this session (three personas, nine draws a round, nine rounds: Y1 and Y2 on the first forty questions, Y3 on the next twenty, Y4 on the third twenty, Y5 on the fourth twenty, Y6 on the fifth twenty, Y7 on the sixth twenty, Y8 on the seventh twenty, Y9 on the eighth twenty), not people.
+Nothing here is posted, and no post text is written: the words are yours. Every figure is a row's own value, read from public tables only and recounted by a second route. Readers are subagents of this session (three personas, nine draws a round, ten rounds: Y1 and Y2 on the first forty questions, Y3 on the next twenty, Y4 on the third twenty, Y5 on the fourth twenty, Y6 on the fifth twenty, Y7 on the sixth twenty, Y8 on the seventh twenty, Y9 on the eighth twenty, Y10 on the ninth twenty), not people.
 
-Ranked, the best first, across all eight batches of questions. Each finding has its suggested day, the one number and two chart types (square shown, a 4:5 beside it in the same folder). Nineteen have films: one from the seventh batch, the emergency oil reserve, and three from each of the first six: the map, Easter and gasoline; diesel, the bill and the shortest day; the month bills peak, the gas price homes paid and West Texas below zero; the household price since 2020, California's batteries at 7 pm and Texas above 80 GW; hours without power, oil and energy jobs; home energy as a share of income, Christmas the quietest day of winter and gasoline at Christmas. One item for the trade has films too: wind and solar farms against nuclear plants (eighth batch, item 30).
+Ranked, the best first, across all nine batches of questions. Each finding has its suggested day, the one number and two chart types (square shown, a 4:5 beside it in the same folder). Twenty have films: one from the ninth batch, homes' electricity bill; one from the seventh, the emergency oil reserve; and three from each of the first six: the map, Easter and gasoline; diesel, the bill and the shortest day; the month bills peak, the gas price homes paid and West Texas below zero; the household price since 2020, California's batteries at 7 pm and Texas above 80 GW; hours without power, oil and energy jobs; home energy as a share of income, Christmas the quietest day of winter and gasoline at Christmas. One item for the trade has films too: wind and solar farms against nuclear plants (eighth batch, item 31).
 
 ## For everyone
 
@@ -43,7 +43,7 @@ Ranked, the best first, across all eight batches of questions. Each finding has 
    - Films: `since20_map_*`, `since20_bars_*`.
 
 4. **In dollars of each year, a gallon of diesel cost more this year than in any year from 1995 on: $5.21, 42% more than in 2025 and above 2022 ($5.01).** Dearer in 45 of the 49 weeks. For 21 December, in place of the gasoline post or with it.
-   - All nine readers stopped and said what it means: with the map and the price since 2020 (item 3), one of the five posts of this chain to survive R0, with heating oil (item 18) and the emergency oil reserve (item 1). Five of nine would pass it on ("to my dad, who drives a diesel truck").
+   - All nine readers stopped and said what it means: with the map and the price since 2020 (item 3), one of the posts of this chain to survive R0, with heating oil (item 19), the emergency oil reserve (item 1) and homes' electricity bill (item 9). Five of nine would pass it on ("to my dad, who drives a diesel truck").
    - Careful: it is nominal ("in dollars of each year" first). It overlaps the gasoline post (gasoline +24%).
 
    ![diesel line](../research/motion/posts/c920/stills/diesel_run_sq.png)
@@ -95,7 +95,16 @@ Ranked, the best first, across all eight batches of questions. Each finding has 
 
    - Films: `bill_run_*` (the line from zero), `bill_bars_*` (with cents).
 
-9. **A gallon of regular cost $3.85 this year, 74 cents more than in 2025 and the most since 2022.** Dearer in 40 of the 49 weeks. For 21 December.
+9. **From January to July 2026, American homes paid $162 billion for electricity, the most in those months of any year from 2001. It is 59% more than in 2017: homes used 12% more electricity, at an average price 42% higher.** The bill rose in 22 of the 25 years after 2001. For the turn of the year.
+   - All three readers of the first draw stopped and said what it means (round Y10): it survives R0, and passes R4 in 3 of 3 draws, eight of nine readers stopping. Two would pass it on, both outsiders ("to coworkers in the break room when someone complains about their electric bill").
+   - Careful: dollars of each year, nothing adjusted for inflation; the country's total, not one home's bill (item 8 is the household's). Round Y10's post set it against the country's gasoline bill (+59% against +50% since 2017), but that race turns on the start year: from 2020 and from 2025 gasoline rose more, and it peaked in 2022. The race is not offered alone; if used, "since 2017".
+
+   ![every year from 2001](../research/motion/posts/c920/stills/homebill_run_sq.png)
+   ![2001, 2017 and 2026](../research/motion/posts/c920/stills/homebill_bars_sq.png)
+
+   - Films: `homebill_run_*`, `homebill_bars_*`. No map: the finding is the national total and its climb.
+
+10. **A gallon of regular cost $3.85 this year, 74 cents more than in 2025 and the most since 2022.** Dearer in 40 of the 49 weeks. For 21 December.
    - It passes R4 in both rounds, but only the outsider stops for it.
    - Careful: it is nominal, the year is not over (5 January to 7 December), and it repeats the pump subjects of November.
 
@@ -104,7 +113,7 @@ Ranked, the best first, across all eight batches of questions. Each finding has 
 
    - Films: `gas_run_*`, `gas_bars_*`.
 
-10. **In 2025 the home electricity bill was highest in summer in 35 of the 50 states, in winter in 14, and in Maine in March.** The US bill peaked in July ($202) and was lowest in April ($116). Ohio ran from $107 in April to $211 in July. For the first week of January, when the winter's first bills arrive.
+11. **In 2025 the home electricity bill was highest in summer in 35 of the 50 states, in winter in 14, and in Maine in March.** The US bill peaked in July ($202) and was lowest in April ($116). Ohio ran from $107 in April to $211 in July. For the first week of January, when the winter's first bills arrive.
    - It passes R4 in 3 of 3 draws (round Y4). The outsider stopped every time ("not in winter like I'd have guessed"), but no reader would pass it on.
    - Careful: monthly sales follow meter readings, which lag the weather by up to a month. Maine is in neither count. DC is not a state (its bill peaked in July). The readers' true fault, 34 plus 14 not making 49, is mended: an early filter had dropped Colorado and New Mexico.
 
@@ -114,7 +123,7 @@ Ranked, the best first, across all eight batches of questions. Each finding has 
    - The map shows each state's dearest summer month against its dearest winter month. Two more measures were proposed and not drawn: the month of the peak, which needs a fill by category, and July against April, which the line already shows.
    - Films: `peak_map_*`, `peak_run_*`.
 
-11. **From January to July 2026 US homes paid $16.27 per thousand cubic feet of natural gas, 11% more than in 2025 and the most for those months in any year from 2001, before inflation.** The next highest was 2023 ($15.53). Each of the seven months cost more than in 2025. For December, the heating season.
+12. **From January to July 2026 US homes paid $16.27 per thousand cubic feet of natural gas, 11% more than in 2025 and the most for those months in any year from 2001, before inflation.** The next highest was 2023 ($15.53). Each of the seven months cost more than in 2025. For December, the heating season.
    - It passes R4 in 3 of 3 draws, but only the outsider stops. No reader would pass it on. The record since 2001 was found after the round and was not read by the panel.
    - Careful: the price is before inflation and includes delivery, and it is weighted by the gas burned each month. **The table ends in July**: the warehouse's copy was retrieved on 21 October. It is said in the source line, and a newer pull would make it fresher (see your ruling below).
 
@@ -123,7 +132,7 @@ Ranked, the best first, across all eight batches of questions. Each finding has 
 
    - Films: `gasprice_run_*`, `gasprice_bars_*`.
 
-12. **On the shortest day: in December US solar plants made 47% of their June power, while wind farms make a third more in winter than in summer.** December 2025 still beat every June from 2001 to 2021. For 21 December.
+13. **On the shortest day: in December US solar plants made 47% of their June power, while wind farms make a third more in winter than in summer.** December 2025 still beat every June from 2001 to 2021. For 21 December.
    - It passes R4 in 2 of 3 draws, but no professional stopped ("textbook seasonality") and no reader would pass it on. The weakest of the posts filmed for everyone.
    - Careful: rooftop panels are not counted; the seasons compared come from different years; "take turns" is not said, since the wind is above the sun in most months.
 
@@ -132,7 +141,7 @@ Ranked, the best first, across all eight batches of questions. Each finding has 
 
    - Films: `sunwind_run_*`, `sunwind_bars_*`.
 
-13. **The United States produced 24% of the world's oil and other liquids from January to June 2026, 2.6 times Saudi Arabia. Crude oil alone: 13.7 million barrels a day, 1.7 times Saudi Arabia's 8.1. In 2005 the US produced less than Saudi Arabia or Russia; it passed both in 2013.** For the turn of the year.
+14. **The United States produced 24% of the world's oil and other liquids from January to June 2026, 2.6 times Saudi Arabia. Crude oil alone: 13.7 million barrels a day, 1.7 times Saudi Arabia's 8.1. In 2005 the US produced less than Saudi Arabia or Russia; it passed both in 2013.** For the turn of the year.
    - It passed R4 in 3 of 3 draws (round Y6), the outsider only ("I'd have bet on Saudi Arabia"). No professional stopped: "old news".
    - Careful: "other liquids" (gas plant liquids, biofuels, refinery gain) flatter the US against Saudi crude, as every professional said: the crude figure is now in it. The table ends in June 2026.
 
@@ -141,7 +150,7 @@ Ranked, the best first, across all eight batches of questions. Each finding has 
 
    - Films: `oil_run_*`, `oil_bars_*`.
 
-14. **In 2025 coal, gas and oil employed 1.04 million Americans; solar and wind power, 490,000. Solar alone employed 2.9 times as many as coal, and more people worked in solar than in coal in 38 states and DC; coal led in 12, Ohio among them.** For the first week of January.
+15. **In 2025 coal, gas and oil employed 1.04 million Americans; solar and wind power, 490,000. Solar alone employed 2.9 times as many as coal, and more people worked in solar than in coal in 38 states and DC; coal led in 12, Ohio among them.** For the first week of January.
    - It passed R4 in 2 of 3 draws (round Y6), the outsider only. Its sentences read as taking a side, so fossil's lead now goes first.
    - Careful: a count of jobs, not of power made; 48% of solar's jobs are in construction. A worker counts where most of their time goes.
 
@@ -150,7 +159,7 @@ Ranked, the best first, across all eight batches of questions. Each finding has 
 
    - Films: `jobs_bars_*`, `jobs_map_*`. The map's two other measures, fossil jobs per 1,000 people and solar jobs added since 2024, were not drawn: the first needs a population join not checked state by state, and the state tables hold 2025 only.
 
-15. **Last winter the lower 48 states used the least electricity on Christmas Day: 10.0 million MWh, 16% less than on the median winter day (11.9 million). The busiest day was 27 January, 14.5 million.** For 24 or 26 December.
+16. **Last winter the lower 48 states used the least electricity on Christmas Day: 10.0 million MWh, 16% less than on the median winter day (11.9 million). The busiest day was 27 January, 14.5 million.** For 24 or 26 December.
    - It passed R4 in 3 of 3 draws (round Y7), the outsider only. No professional stopped: "a holiday is quiet".
    - Careful: one winter, 1 December 2025 to 28 February 2026; each day as EIA counts it. It sits beside Easter (above): Christmas is the quietest day of winter, Easter Sunday the quietest of the year (see your ruling).
 
@@ -159,7 +168,7 @@ Ranked, the best first, across all eight batches of questions. Each finding has 
 
    - Films: `xmas_run_*`, `xmas_bars_*`.
 
-16. **In 25 of the 35 years from 1991 to 2025, a gallon of regular gasoline cost less at Christmas than in the summer before. In 2025: $2.85 against $3.14, 29 cents less.** The median gap was 6.4%. For 22 December, the drive home.
+17. **In 25 of the 35 years from 1991 to 2025, a gallon of regular gasoline cost less at Christmas than in the summer before. In 2025: $2.85 against $3.14, 29 cents less.** The median gap was 6.4%. For 22 December, the drive home.
    - It passed R4 in 3 of 3 draws (round Y7), the outsider only.
    - Careful: Christmas is the weeks dated 15 to 31 December, summer June to August; before inflation. A seasonal pattern, not a forecast: Christmas was dearer in 10 years, 2020 and 2021 among them. Christmas 2026 is not yet in the table.
 
@@ -168,7 +177,7 @@ Ranked, the best first, across all eight batches of questions. Each finding has 
 
    - Films: `gas_xmas_run_*`, `gas_xmas_bars_*`.
 
-17. **Wind made 58.5% of the electricity made in Iowa in 2025, then South Dakota (58.2%), Kansas (47%) and Oklahoma (41%). In ten states it made a quarter or more; across the US, 10.4%.** For the turn of the year. Stills only.
+18. **Wind made 58.5% of the electricity made in Iowa in 2025, then South Dakota (58.2%), Kansas (47%) and Oklahoma (41%). In ten states it made a quarter or more; across the US, 10.4%.** For the turn of the year. Stills only.
    - It passed R4 in 3 of 3 draws (round Y7), the outsider only ("huh, really?").
    - Careful: made in the state, not used there. California is left out of the words: its renewables are mostly solar, as every professional said. Grey: seven states without wind reported in every month.
 
@@ -177,7 +186,7 @@ Ranked, the best first, across all eight batches of questions. Each finding has 
 
    - The map's third proposed measure, wind's MWh for each resident, was not drawn: it needs a population join not checked state by state.
 
-18. **Heating oil cost $6.13 a gallon in the first three weeks of October 2026, 73% more than a year before and the most for those weeks in any year from 2012, before inflation. Propane cost 9% more.** The next dearest October was 2022 ($5.26). Stills only.
+19. **Heating oil cost $6.13 a gallon in the first three weeks of October 2026, 73% more than a year before and the most for those weeks in any year from 2012, before inflation. Propane cost 9% more.** The next dearest October was 2022 ($5.26). Stills only.
    - It passes R4 in 3 of 3 draws (round Y5), but no reader would pass it on: "October? It's December."
    - Careful: **the table ends on 19 October** (retrieved 22 October), so the post would be two months old (see your ruling below). Only the 21 states EIA surveys, most of them in the Northeast and Midwest, and before inflation.
 
@@ -186,12 +195,12 @@ Ranked, the best first, across all eight batches of questions. Each finding has 
 
 ## For the trade (the professionals stopped in their rounds; the outsider did not)
 
-19. **Not one US coal unit closed from January to October 2026.** 2.2 GW closed, 98% of it gas, and 47.0 GW was switched on. For 31 December. Six of six professionals would pass it on, and all six asked why: the cause is not in the warehouse.
+20. **Not one US coal unit closed from January to October 2026.** 2.2 GW closed, 98% of it gas, and 47.0 GW was switched on. For 31 December. Six of six professionals would pass it on, and all six asked why: the cause is not in the warehouse.
 
    ![coal](../research/motion/posts/c920/stills/coal_run_sq.png)
    ![coal bars](../research/motion/posts/c920/stills/coal_bars_sq.png)
 
-20. **At ERCOT's West Texas hub the real-time price was below zero for 1,054 hours this year, 70% more than in 2025 (619), while across the hub average the count fell 17% (210 to 174).** Counted 1 January to 13 December. For the last week of December. Six of six professionals would pass it on, and the outsider could not say what it means in any draw (round Y4).
+21. **At ERCOT's West Texas hub the real-time price was below zero for 1,054 hours this year, 70% more than in 2025 (619), while across the hub average the count fell 17% (210 to 174).** Counted 1 January to 13 December. For the last week of December. Six of six professionals would pass it on, and the outsider could not say what it means in any draw (round Y4).
    - Careful: real-time, not day-ahead (a true fault the readers found: now in the first sentence). No cause is in the tables.
 
    ![west run](../research/motion/posts/c920/stills/west_run_sq.png)
@@ -199,7 +208,7 @@ Ranked, the best first, across all eight batches of questions. Each finding has 
 
    - Films: `west_run_x`, `west_run_ig`, `west_bars_x`. No Reels of the bars, which stayed 27% empty after three mends, and the outsider's channel is the one that needs Reels.
 
-21. **From 7 to 8 pm, California's batteries gave more power than its gas plants on 198 of the 343 days held in 2026, against 130 of 345 in 2025.** On average over the hour: batteries 7.7 GW, gas 7.2 (2025: 6.3 and 8.0). For the last week of December. Six of six professionals would pass it on, and the outsider never stopped (round Y5).
+22. **From 7 to 8 pm, California's batteries gave more power than its gas plants on 198 of the 343 days held in 2026, against 130 of 345 in 2025.** On average over the hour: batteries 7.7 GW, gas 7.2 (2025: 6.3 and 8.0). For the last week of December. Six of six professionals would pass it on, and the outsider never stopped (round Y5).
    - Careful: CAISO's grid is most of California, not all of it, and imports are not counted as gas. Of the 347 days from 1 January to 13 December, 4 of 2026 and 2 of 2025 are missing from the table.
 
    ![batteries run](../research/motion/posts/c920/stills/cabatt_run_sq.png)
@@ -207,7 +216,7 @@ Ranked, the best first, across all eight batches of questions. Each finding has 
 
    - Films: `cabatt_run_*`, `cabatt_bars_*`.
 
-22. **Texas's grid used more than 80 GW for 636 hours of 2026, all from June to October, against 118 in 2025. Its busiest hour, 91.1 GW at 5 pm Central on 22 July, was 5.5 GW above any year's since 2019.** For 31 December. Six of six professionals would pass it on, and the outsider never stopped (round Y5).
+23. **Texas's grid used more than 80 GW for 636 hours of 2026, all from June to October, against 118 in 2025. Its busiest hour, 91.1 GW at 5 pm Central on 22 July, was 5.5 GW above any year's since 2019.** For 31 December. Six of six professionals would pass it on, and the outsider never stopped (round Y5).
    - Careful: weather. Texas's summer was 2.0 degrees F hotter than 2025's but 1.0 cooler than 2023's (NOAA, added after the readers asked). No cause is in the tables.
 
    ![texas run](../research/motion/posts/c920/stills/tx80_run_sq.png)
@@ -215,38 +224,42 @@ Ranked, the best first, across all eight batches of questions. Each finding has 
 
    - Films: `tx80_run_*`, `tx80_bars_*`.
 
-23. **Texas made 29% more electricity from the sun than from coal in January to September 2026.** That is the first nine months in which the sun led; in single months it first led in March 2025. For 29 December.
+24. **Texas made 29% more electricity from the sun than from coal in January to September 2026.** That is the first nine months in which the sun led; in single months it first led in March 2025. For 29 December.
 
    ![tx sun](../research/motion/posts/c920/stills/tx_sun_run_sq.png)
    ![tx sun bars](../research/motion/posts/c920/stills/tx_sun_bars_sq.png)
 
-24. **Texas batteries' best hour gave one seventh of the grid's power (11.9 GW, 7 pm, 2 September).** 2025's best hour gave 27% less. For 30 December. The daily line is noisy, and the bars carry it better.
+25. **Texas batteries' best hour gave one seventh of the grid's power (11.9 GW, 7 pm, 2 September).** 2025's best hour gave 27% less. For 30 December. The daily line is noisy, and the bars carry it better.
 
    ![tx batt](../research/motion/posts/c920/stills/tx_batt_run_sq.png)
    ![tx batt bars](../research/motion/posts/c920/stills/tx_batt_bars_sq.png)
 
-25. **Texas switched on 43% of the grid batteries built in the US from January to October 2026 (5.7 of 13.1 GW); Arizona was second (1.9 GW), California third (1.6 GW).** Six of six professionals would pass it on ("California in third place is the surprise"). Careful: ten months only, and power, not stored hours. No stills: it shares its subject with item 24.
+26. **Texas switched on 43% of the grid batteries built in the US from January to October 2026 (5.7 of 13.1 GW); Arizona was second (1.9 GW), California third (1.6 GW).** Six of six professionals would pass it on ("California in third place is the surprise"). Careful: ten months only, and power, not stored hours. No stills: it shares its subject with item 25.
 
-26. **ERCOT last asked Texans to save power on 16 January 2024; California's last Flex Alert was in 2022.** Days with a call: Texas 12 in 2023, 2 in 2024, none since; California 10 in 2020, 11 in 2022, none since (counted to 15 October). Four of six professionals would pass it on. Counted by day, not by notice (a true fault the readers found: 28 notices in 2020 fell on 10 days). No cause is in the tables.
+27. **ERCOT last asked Texans to save power on 16 January 2024; California's last Flex Alert was in 2022.** Days with a call: Texas 12 in 2023, 2 in 2024, none since; California 10 in 2020, 11 in 2022, none since (counted to 15 October). Four of six professionals would pass it on. Counted by day, not by notice (a true fault the readers found: 28 notices in 2020 fell on 10 days). No cause is in the tables.
 
    ![calls](../research/motion/posts/c920/stills/calls_run_sq.png)
    ![calls bars](../research/motion/posts/c920/stills/calls_bars_sq.png)
 
-27. **In 14 of 50 grid areas, last winter's busiest hour beat this summer's.** The eastern Carolinas (Duke Energy Progress East) peaked at 14.3 GW at 8 pm Eastern on 31 January, against 12.9 GW in summer. The outsider could not say what it means in any draw.
+28. **In 14 of 50 grid areas, last winter's busiest hour beat this summer's.** The eastern Carolinas (Duke Energy Progress East) peaked at 14.3 GW at 8 pm Eastern on 31 January, against 12.9 GW in summer. The outsider could not say what it means in any draw.
 
    ![winter](../research/motion/posts/c920/stills/winter_run_sq.png)
    ![winter bars](../research/motion/posts/c920/stills/winter_bars_sq.png)
-28. **From January to September 2026 Virginia's businesses, data centers among them, bought 3.7% more electricity than in 2025; businesses across the US bought 4.0% more.** Virginia's industrial sales fell 1.7%, and all its sales rose 2.8%, against 2.4% for the US. Six of six professionals stopped and all six would pass it on ("to our data-center team, as something to check, not a conclusion"); the outsider never stopped (round Y8). Careful: "data centers among them" are the editor's words, since the table does not single them out. Lead with "slower than the country", as two engineers asked. No stills.
+29. **From January to September 2026 Virginia's businesses, data centers among them, bought 3.7% more electricity than in 2025; businesses across the US bought 4.0% more.** Virginia's industrial sales fell 1.7%, and all its sales rose 2.8%, against 2.4% for the US. Six of six professionals stopped and all six would pass it on ("to our data-center team, as something to check, not a conclusion"); the outsider never stopped (round Y8). Careful: "data centers among them" are the editor's words, since the table does not single them out. Lead with "slower than the country", as two engineers asked. No stills.
 
-29. **Wholesale jet fuel on the US Gulf Coast cost $3.53 a gallon from January to 8 December 2026, 66% more than on the same days of 2025 ($2.13); diesel rose 68%.** Six of six professionals stopped and four would pass it on; the outsider never stopped ("I'm driving, not flying", round Y8). No cause is in the tables. No stills.
+30. **Wholesale jet fuel on the US Gulf Coast cost $3.53 a gallon from January to 8 December 2026, 66% more than on the same days of 2025 ($2.13); diesel rose 68%.** Six of six professionals stopped and four would pass it on; the outsider never stopped ("I'm driving, not flying", round Y8). No cause is in the tables. No stills.
 
-30. **From January to September 2026, US wind and solar farms made 655 billion kWh, and nuclear plants 596 billion: 10% more. In no other year from 2001 did they make more over those months; in 2025 they made 2% less.** In 2016 they made 192 billion, about a third of nuclear's. Six of six professionals stopped and all six would pass it on; no outsider stopped in any draw (round Y9). For the turn of the year.
+31. **From January to September 2026, US wind and solar farms made 655 billion kWh, and nuclear plants 596 billion: 10% more. In no other year from 2001 did they make more over those months; in 2025 they made 2% less.** In 2016 they made 192 billion, about a third of nuclear's. Six of six professionals stopped and all six would pass it on; no outsider stopped in any draw (round Y9). For the turn of the year.
    - Careful: **"first" holds only for farms.** With rooftop solar counted, wind and solar made 651 billion kWh in January to September 2025 against nuclear's 589, so they were already ahead. Say "farms" or "utility-scale", never "wind and solar" alone. January to September only (October to December are not yet in the table); the table holds no year before 2001.
 
    ![every year from 2001](../research/motion/posts/c920/stills/windsun_run_sq.png)
    ![2016 and 2026 against nuclear](../research/motion/posts/c920/stills/windsun_bars_sq.png)
 
    - Films: `windsun_run_*`, `windsun_bars_*`. No map: the finding is a national total, and most states have no nuclear plant.
+
+32. **From 2021 to 2026 (January to September), businesses' electricity rose 91% in Nebraska, 75% in Wyoming, 74% in Oregon, 70% in North Dakota and 54% in Virginia; the US 18%. Texas added the most, 31.4 million MWh.** Six of six professionals stopped and all six would pass it on ("to our origination team looking for where load is growing"); no outsider stopped (round Y10). Careful: "businesses" is the commercial sector alone, and data centers can be counted as commercial or industrial. With industry added: Nebraska +38%, Oregon +31%, Wyoming +16%, North Dakota +41%, Virginia +32%, the US +13%. Give both. No stills.
+
+33. **Texas's grid batteries charged most at 10 am Central in 2026 (4.3 GW on average) and gave most at 8 pm (4.7 GW).** 80% of their charging fell between 8 am and 5 pm, 19% between midnight and 7 am. Five of six professionals stopped, three would pass it on; two said the trade knows it (round Y10). Careful: hourly means of the year to 14 December; the scarcity evenings that pay the batteries are not singled out. No stills.
 
 ## Dropped, with the reason
 
@@ -296,6 +309,11 @@ Ranked, the best first, across all eight batches of questions. Each finding has 
   - Texas's wholesale price by hour in December, dearest at 5 pm: the outsider could not say what it meant.
   - 33 of the 94 nuclear units running are 50 years old or more: one reader in three draws.
   - The household kilowatt-hour rose 45% from 2016, the gallon of regular 81%: outsiders stopped, but the start year decides it (from 13 of the 25 start years from 2001 the kilowatt-hour rose more, from 12 the gallon), so it is not offered.
+- **Ninth batch, dead in round Y10:**
+  - What each kind of plant made against what it could (nuclear 93%, solar 25%), rooftops' share of solar (22%, from 35% in 2016), imported crude against refinery runs (37%, net 12%) and nuclear's share by state (New Hampshire 57%): no reader stopped.
+  - No new US nuclear reactor under construction (EIA's list): professionals only, and every one named projects the list leaves out or calls not under construction (Kemmerer's site work). The table cannot settle it.
+  - Henry Hub $2.88 in early December against $5.01: professionals only; 1 to 8 December 2025 was a cold-snap week, above that whole December ($4.26).
+- **Ninth batch, refused by name:** premium gasoline (not held), the degree days of December (the table ends on 21 October) and gasoline exports (not held).
 - **Seventh batch, refused by name:** weekly gasoline sold over Thanksgiving (the warehouse holds gasoline sold by month only) and households helped with heating bills (no table holds LIHEAP or any energy assistance).
 - **Third batch, refused by name:** California's negative prices. Its hourly prices are held only in tables whose license verdict is not yet public.
 
@@ -315,7 +333,10 @@ Ranked, the best first, across all eight batches of questions. Each finding has 
 - **The reserve's table ends on 4 December.** The warehouse's copy of EIA's weekly stocks was retrieved on 10 December. EIA's reports of 16 and 23 December add the weeks to 11 and 18 December before a post on 21 December. A fresh pull, which needs your word, would make the figures current; the claim holds only while the newest week is still the lowest.
 - **Gasoline twice.** Gasoline at Christmas against the summer (sixth batch) and the price of this year (first batch) both speak of the pump in December. Post one, or both a week apart.
 - **A status fault, found and mended.** The eighth batch first counted 96 nuclear units "running": the EIA-860M table also holds units on standby or out of service (Palisades and Crane). Running now means status OP, and the count is 94. The same fault touched one answer of the seventh batch (batteries switched on in 2021: 3,132 MW with four units not in operation, against 3,006 MW running), which was not kept, so nothing on this page changed.
-- **Wind and solar for the trade, filmed.** No finding of the eighth batch passed for everyone except the reserve's second line, which needs no film. Wind and solar against nuclear (item 30) is for the trade, and it was filmed so that you have it if you want it. Earlier trade items were not filmed.
+- **Wind and solar for the trade, filmed.** No finding of the eighth batch passed for everyone except the reserve's second line, which needs no film. Wind and solar against nuclear (item 31) is for the trade, and it was filmed so that you have it if you want it. Earlier trade items were not filmed.
+- **Two electricity bills.** The household's monthly bill (item 8, $168 a month, +7.8% on 2025) and the country's homes' bill (item 9, $162 billion January to July, the most since 2001) are one subject. Post one, or both a week apart.
+- **Gasoline's eleven weeks of falls, as a plain line.** Regular fell 11 weeks in a row to the week of 7 December, $4.48 to $3.46 a gallon. It was not sent to the readers because it is the negative control's own fact (the control words it as hype, "$1.01 a gallon", and every round's readers faulted that). Runs of 11 weeks or more have happened 15 times since 1990; the longest was 24 weeks, in 1995. Yours to use or leave.
+- **December's first two weeks used 6.8% less electricity than 2025's** (147.5 against 158.2 million MWh, 1 to 13 December). Not sent: the warehouse holds no temperature for December (the degree days end on 21 October), so a post could not say whether it is the weather.
 - Chain 880's unlanded branch also holds a state price map and an Easter film. This chain's figures are its own (January to September against the same months, not the twelve months to September), and so are its words.
 
-How it was done: `docs/state/c920/candidates.md` (all 38 answers of the first batch and all 20 of the second to fifth scored), `docs/reviews/yearend-2026-12-15/round_y1.md`, `round_y2.md`, `round_y3.md`, `round_y4.md`, `round_y5.md` `round_y6.md`, `round_y7.md`, `round_y8.md` and `round_y9.md`, and `docs/state/c920/posts/film_checks.md`.
+How it was done: `docs/state/c920/candidates.md` (all 38 answers of the first batch and all 20 of each later batch scored), `docs/reviews/yearend-2026-12-15/round_y1.md`, `round_y2.md`, `round_y3.md`, `round_y4.md`, `round_y5.md` `round_y6.md`, `round_y7.md`, `round_y8.md`, `round_y9.md` and `round_y10.md`, and `docs/state/c920/posts/film_checks.md`.

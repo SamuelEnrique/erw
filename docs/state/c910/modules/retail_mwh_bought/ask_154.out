@@ -1,0 +1,42 @@
+====================================================================================================
+pc01 | How many million MWh did US industrial customers buy from utilities in 2025, against 2023?
+log: research: retail_power picked (its words: electricity, retail) || research: side by side, 2025 against 2023: retail_power is asked once a side || research: the Python file printed 9 numbers, all matched; Stata not run here (no Stata on this machine)
+id: retail_power | answers: Side by side, 2025 against 2023: (2025) What did electricity cost industrial customers in the US, how much was sold and to how many, in 2025? (the year named); (2023) What did electricity cost industrial customers in the US, how much was sold and to how many, in 2023? (the year named)
+sentence: In 2025, 1,050.13 million MWh of electricity was sold to industrial customers in the US, 1,131,823 customer accounts on average, at an average 8.51 cents per kWh (USD 85.1 per MWh); In 2023, 1,009.26 million MWh of electricity was sold to industrial customers in the US, 1,078,242 customer accounts on average, at an average 8.04 cents per kWh (USD 80.4 per MWh)
+why: Electricity sold to industrial customers in the year: the largest, 2025 (1,050,134,034 MWh), less the smallest, 2023 (1,009,255,634 MWh), is 40,878,400 MWh. Each side is its own answer, asked alone and computed over its own rows: the sides are not cut to the same hours or rows, and only this one figure is set against the others.
+
+2025: In 2025, 1,050.13 million MWh of electricity was sold to industrial customers in the US, 1,131,823 customer accounts on average, at an average 8.51 cents per kWh (USD 85.1 per MWh). EIA's retail sales data (Form EIA-861M), industrial, the US: 12 months, 2025-01 to 2025-12 (the year named). The year's price is the monthly prices weighted by each month's sales, which is the year's revenue over its sales; customers are the monthly mean. The price is EIA's average revenue per unit sold, taxes as EIA reports them; it is not a tariff.
+
+2023: In 2023, 1,009.26 million MWh of electricity was sold to industrial customers in the US, 1,078,242 customer accounts on average, at an average 8.04 cents per kWh (USD 80.4 per MWh). EIA's retail sales data (Form EIA-861M), industrial, the US: 12 months, 2023-01 to 2023-12 (the year named). The year's price is the monthly prices weighted by each month's sales, which is the year's revenue over its sales; customers are the monthly mean. The price is EIA's average revenue per unit sold, taxes as EIA reports them; it is not a tariff.
+numbers: {"y2025_months": 12, "y2025_first_month": "2025-01", "y2025_last_month": "2025-12", "y2025_price_usd_mwh": 85.10227, "y2025_price_cents_kwh": 8.510227, "y2025_sales_mwh": 1050134033.87, "y2025_customers": 1131822.7, "y2023_months": 12, "y2023_first_month": "2023-01", "y2023_last_month": "2023-12", "y2023_price_usd_mwh": 80.424327, "y2023_price_cents_kwh": 8.042433, "y2023_sales_mwh": 1009255634.16, "y2023_customers": 1078241.9, "sides_apart": 40878399.71}
+python all matched: True | 9 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "eia_retail_electricity_prices", "publisher": "EIA", "license": "public", "read": "2026-10-22"}
+table: {"table": "eia_retail_sales_monthly", "publisher": "EIA", "license": "public", "read": "2026-10-22"}
+seconds: 3.6
+====================================================================================================
+one | How many MWh did industrial customers in Texas buy in 2025?
+log: research: retail_power picked (its words: electricity, retail) || research: the Python file printed 4 numbers, all matched; Stata not run here (no Stata on this machine)
+id: retail_power | answers: What did electricity cost industrial customers in Texas, how much was sold and to how many, in 2025? (the year named)
+sentence: In 2025, 188.11 million MWh of electricity was sold to industrial customers in Texas, 398,647 customer accounts on average, at an average 6.35 cents per kWh (USD 63.5 per MWh)
+why: EIA's retail sales data (Form EIA-861M), industrial, Texas: 12 months, 2025-01 to 2025-12 (the year named). The year's price is the monthly prices weighted by each month's sales, which is the year's revenue over its sales; customers are the monthly mean. The price is EIA's average revenue per unit sold, taxes as EIA reports them; it is not a tariff.
+numbers: {"months": 12, "first_month": "2025-01", "last_month": "2025-12", "price_usd_mwh": 63.539966, "price_cents_kwh": 6.353997, "sales_mwh": 188107900.99, "customers": 398647.1}
+python all matched: True | 4 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "eia_retail_electricity_prices", "publisher": "EIA", "license": "public", "read": "2026-10-22"}
+table: {"table": "eia_retail_sales_monthly", "publisher": "EIA", "license": "public", "read": "2026-10-22"}
+seconds: 1.7
+====================================================================================================
+price | What did US industrial customers pay for electricity in 2025?
+log: research: retail_power picked (its words: electricity, retail) || research: the Python file printed 4 numbers, all matched; Stata not run here (no Stata on this machine)
+id: retail_power | answers: What did electricity cost industrial customers in the US, how much was sold and to how many, in 2025? (the year named)
+sentence: In 2025, industrial customers in the US paid an average 8.51 cents per kWh (USD 85.1 per MWh), on 1,050.13 million MWh sold to 1,131,823 customer accounts on average
+why: EIA's retail sales data (Form EIA-861M), industrial, the US: 12 months, 2025-01 to 2025-12 (the year named). The year's price is the monthly prices weighted by each month's sales, which is the year's revenue over its sales; customers are the monthly mean. The price is EIA's average revenue per unit sold, taxes as EIA reports them; it is not a tariff.
+numbers: {"months": 12, "first_month": "2025-01", "last_month": "2025-12", "price_usd_mwh": 85.10227, "price_cents_kwh": 8.510227, "sales_mwh": 1050134033.87, "customers": 1131822.7}
+python all matched: True | 4 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "eia_retail_electricity_prices", "publisher": "EIA", "license": "public", "read": "2026-10-22"}
+table: {"table": "eia_retail_sales_monthly", "publisher": "EIA", "license": "public", "read": "2026-10-22"}
+seconds: 1.6
+====================================================================================================
+cust | How many residential customers did Texas have in 2025?
+log: research: not answered (none: [])
+REFUSED: The warehouse holds no table that answers this question as it is asked.
+seconds: 0.0

@@ -173,3 +173,94 @@ def card(rows, meta, n):      # noqa: F811
                        + (f" (the question names {b} alone, so it is set against the year before)" if meta["one_year"] else ""))
     out["why"] = out["why"].replace(f"{n['later_from']} to {n['later_to']} USD", f"the calendar year {b} ({n['later_from']} to {n['later_to']}) USD", 1)
     return out
+
+
+# chain 910 (session 23142, the fourteenth thirty's pd04, a growth investor's "In which month of 2025 did US data center construction spending
+# peak, at its seasonally adjusted annual rate?", given the year's total against the year before). Which month of one named year is read:
+# the months of that year ranked, its highest and its lowest named. At the seasonally adjusted annual rate the Census Bureau publishes
+# (value_put_in_place_saar) when the question names the rate or the adjustment; otherwise the value put in place in the month, not seasonally
+# adjusted, and the card says so. The year must be whole in the table, and the year before it, as the year's answer reads them
+WHICH_MONTH = re.compile(r"\b(?:which|what) month\b|\bthe month (?:in which|when|that)\b")
+SAAR_ASKED = re.compile(r"\bseasonally adjusted\b|\bannual(?:ized)? rate\b|\bsaar\b")
+LOW_ASKED = re.compile(r"\b(?:lowest|least|smallest|bottom|trough|weakest|slowest)\b")
+_compute_142 = compute
+_numbers_142 = numbers
+_card_142 = card
+
+
+def compute(in_dir=None, question=None):      # noqa: F811
+    ql = (question or "").lower()
+    try:
+        rows, meta = _compute_142(in_dir, question)
+    except NoData as e:
+        if WHICH_MONTH.search(ql) and "this answer sets whole years one against the other" in str(e):
+            raise NoData(str(e).replace("this answer sets whole years one against the other", "this answer ranks the months of a whole year")) from e
+        raise
+    if not (meta.get("years") and meta.get("one_year") and WHICH_MONTH.search(ql)):
+        return rows, meta
+    saar = bool(SAAR_ASKED.search(ql))
+    if saar:
+        s = read_table("census_c30_construction_monthly", in_dir,
+                       keep=lambda c: (c["entity"] == ENTITY) & (c["variable"] == "value_put_in_place_saar"))
+        held = {r["ts_utc"][:7]: float(r["value"]) for _, r in s.iterrows()}
+        y = str(meta["years"][1])
+        got = sum(1 for m in held if m[:4] == y)
+        if got < 12:
+            raise NoData(f"the table holds {got} of {y}'s twelve months at the seasonally adjusted annual rate; this answer ranks a whole year's months")
+    for r in rows:
+        r["rank_year"] = meta["years"][1] if r["window"] == "later" else None
+        r["usd_saar"] = held.get(r["month"]) if saar else None
+    meta.update({"month_rank": True, "saar": saar, "low": bool(LOW_ASKED.search(ql)),
+                 "asks": f"In which month of {meta['years'][1]} was US private spending on data center construction highest, and lowest"
+                         + (", at its seasonally adjusted annual rate?" if saar else ", as put in place in the month?")})
+    return rows, meta
+
+
+def numbers(rows):      # noqa: F811
+    out = _numbers_142(rows)
+    if not rows or "rank_year" not in rows[0]:
+        return out
+    col = "usd_saar" if any(r.get("usd_saar") is not None for r in rows) else "usd"
+    part = {r["month"]: r[col] for r in rows if r["rank_year"] is not None and r[col] is not None}
+    hi = min(part, key=lambda m: (-part[m], m))
+    lo = min(part, key=lambda m: (part[m], m))
+    out.update({"rank_months": len(part), "peak_month": hi, "peak_usd": round(part[hi], 6), "low_month": lo, "low_usd": round(part[lo], 6)})
+    return out
+
+
+def card(rows, meta, n):      # noqa: F811
+    out = _card_142(rows, meta, n)
+    if not meta.get("month_rank"):
+        return out
+    import pandas as _pd
+    name = lambda ym: _pd.Timestamp(ym + "-01").strftime("%B")      # noqa: E731
+    y = meta["years"][1]
+    def at(k, first):
+        v = f"USD {fmt(n[k + '_usd'] / 1e9, 1)} billion"
+        if not first:
+            return f"{name(n[k + '_month'])}, {v}"
+        if meta["saar"]:
+            return f"{name(n[k + '_month'])}, at a seasonally adjusted annual rate of {v}"
+        return f"{name(n[k + '_month'])}, {v} put in place in the month (not seasonally adjusted)"
+    if meta["low"]:
+        sub = f"In {y}, US private spending on data center construction was lowest in {at('low', True)}; highest in {at('peak', False)}"
+    else:
+        sub = f"In {y}, US private spending on data center construction peaked in {at('peak', True)}; its lowest month was {at('low', False)}"
+    out["subtitle"] = sub + f" ({fmt(n['rank_months'], 0)} months held). Over the whole year it was USD {fmt(n['later_usd'] / 1e9, 1)} billion"
+    lead = ("The months are ranked at the seasonally adjusted annual rate the Census Bureau publishes (what a month's pace would come to over "
+            "a year, with the seasons taken out); a month's own spending is about a twelfth of it. ") if meta["saar"] else (
+            "The months are ranked by the value put in place in each month, not seasonally adjusted, so the seasons are in it; ask for the "
+            "seasonally adjusted annual rate to take them out. ")
+    out["why"] = lead + out["why"]
+    return out
+
+
+PY = PY + '''if "rank_year" in d.columns:      # session 23142: one year's months ranked
+    col = "usd_saar" if d["usd_saar"].notna().any() else "usd"
+    p = d[d["rank_year"].notna()].dropna(subset=[col]).sort_values("month")
+    print("peak_usd=%.3f" % p[col].max())
+    print("low_usd=%.3f" % p[col].min())
+    print("peak_month=%s" % p.loc[p[col] == p[col].max(), "month"].iloc[0])
+    print("low_month=%s" % p.loc[p[col] == p[col].min(), "month"].iloc[0])
+    print("rank_months=%d" % len(p))
+'''

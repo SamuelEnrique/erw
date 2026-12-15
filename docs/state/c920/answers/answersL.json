@@ -1,0 +1,4477 @@
+{
+ "built": "2026-12-15T22:12:53Z",
+ "tables": {
+  "eia_retail_fuel_prices": [
+   "# Rebuilt from the ERW archive by warehouse/archive/restore.py, as of run 20261210T065912Z-github (2026-12-10T06:59:12Z); that run's own header of the table follows",
+   "# Retrieved: 20261210T054300Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2",
+   "# Source: eia:petroleum/pri/gnd Gasoline and Diesel Fuel Update (retail prices), https://www.eia.gov/dnav/pet/pet_pri_gnd_dcus_nus_w.htm",
+   "# File holds 5355 rows, 1990-08-20T00:00:00Z to 2026-12-07T00:00:00Z. This run wrote 5355 rows: 5355 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "eia_retail_sales_monthly": [
+   "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261128T160737Z-github (2026-11-28T16:07:37Z); that run's own header of the table follows",
+   "# Retrieved: 20261128T145031Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2",
+   "# Source: eia:electricity/retail-sales Electric Power Monthly: retail sales of electricity and number of customers by state and sector (Form EIA-861M), https://www.eia.gov/electricity/data/eia861m/",
+   "# File holds 229691 rows, 2001-01-01T00:00:00Z to 2026-09-01T00:00:00Z. This run wrote 229691 rows: 229691 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "eia_retail_electricity_prices": [
+   "# Rebuilt from the ERW archive by warehouse/archive/restore.py, as of run 20261210T065912Z-github (2026-12-10T06:59:12Z); that run's own header of the table follows",
+   "# Retrieved: 20261210T054300Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2",
+   "# Source: eia:electricity/retail-sales Electric Power Monthly: average retail price of electricity (retail-sales), https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
+   "# File holds 114946 rows, 2001-01-01T00:00:00Z to 2026-09-01T00:00:00Z. This run wrote 114946 rows: 114946 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "eia_product_supplied_monthly": [
+   "# Retrieved: 20261021T230416Z (UTC) by warehouse/connectors/eia_product_supplied.py; 0 requests of 19",
+   "# Source: eia:petroleum/cons/psup U.S. Energy Information Administration, Petroleum Supply Monthly, product supplied (API v2, route petroleum/cons/psup), https://www.eia.gov/petroleum/supply/monthly/",
+   "# File holds 71938 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "noaa_cpc_degree_days_daily": [
+   "# Retrieved: 20261023T163023Z (UTC) by warehouse/connectors/noaa_cpc_degree_days.py; the latest file retrieved 2026-10-23T15:22:04Z",
+   "# Source: noaa:cpc_degree_days NOAA Climate Prediction Center, Degree Days Statistics, https://ftp.cpc.ncep.noaa.gov/htdocs/degree_days/weighted/daily_data/",
+   "# File holds 118900 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia_petroleum_stocks_weekly": [
+   "# Rebuilt from the ERW archive by warehouse/archive/restore.py, as of run 20261210T065912Z-github (2026-12-10T06:59:12Z); that run's own header of the table follows",
+   "# Retrieved: 20261210T054300Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2",
+   "# Source: eia:petroleum/stoc/wstk Weekly Petroleum Status Report: stocks, https://www.eia.gov/petroleum/supply/weekly/",
+   "# File holds 16887 rows, 1982-08-20T00:00:00Z to 2026-12-04T00:00:00Z. This run wrote 16887 rows: 16887 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "eia_primary_energy_monthly": [
+   "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261125T160125Z-github (2026-11-25T16:01:25Z); that run's own header of the table follows",
+   "# Retrieved: 20261125T145028Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2",
+   "# Source: eia:total-energy Monthly Energy Review, tables 1.1 to 1.3 (primary energy: eia_primary_energy_monthly) and 2.3 and 2.4 (commercial and industrial energy consumption: eia_sector_energy_consumption_monthly), https://www.eia.gov/totalenergy/data/monthly/",
+   "# File holds 15204 rows, 1973-01-01T00:00:00Z to 2026-08-01T00:00:00Z. This run wrote 15204 rows: 15204 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "eia930_daily_demand": [
+   "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261214T170853Z-github (2026-12-14T17:08:53Z); that run's own header of the table follows",
+   "# Retrieved: 20261214T162116Z (UTC) by warehouse/connectors/eia930_daily_demand.py --days 5 (330 rows pulled this run and merged; the earlier days as the earlier runs wrote them)",
+   "# Source: eia930:daily_demand U.S. Energy Information Administration, Form EIA-930, daily demand by balancing authority (API route electricity/rto/daily-region-data, type D), https://www.eia.gov/electricity/gridmonitor/",
+   "# File holds 195051 rows, 2019-01-01T00:00:00Z to 2026-12-13T00:00:00Z. This run wrote 330 rows: 67 new, 263 replacing earlier rows with the same (entity, variable, ts_utc); 194721 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "eia_state_generation_monthly": [
+   "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261128T160737Z-github (2026-11-28T16:07:37Z); that run's own header of the table follows",
+   "# Retrieved: 20261128T145031Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2",
+   "# Source: eia:electricity/electric-power-operational-data Electric Power Operational Data: net generation by state, sector and energy source (Form EIA-923, Electric Power Monthly), https://www.eia.gov/electricity/data/browser/",
+   "# File holds 201776 rows, 2001-01-01T00:00:00Z to 2026-09-01T00:00:00Z. This run wrote 201776 rows: 201776 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "eia860m_operating_generators": [
+   "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261214T170853Z-github (2026-12-14T17:08:53Z); that run's own header of the table follows",
+   "# Retrieved: 20261214T153241Z (UTC) by warehouse/connectors/eia860.py",
+   "# Source: eia:860m EIA-860M Monthly Update to the Annual Electric Generator Report, sheets Operating, Operating_PR (Inventory of Operating Generators as of October 2026; Inventory of Operating Generators as of October 2026 - Puerto Rico), https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "# File holds 28780 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia860m_retired_generators": [
+   "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261214T170853Z-github (2026-12-14T17:08:53Z); that run's own header of the table follows",
+   "# Retrieved: 20261214T153241Z (UTC) by warehouse/connectors/eia860.py",
+   "# Source: eia:860m EIA-860M Monthly Update to the Annual Electric Generator Report, sheets Retired, Retired_PR (Inventory of Retired Generators as of October 2026; Inventory of Retired Generators as of October 2026 - Puerto Rico), https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "# File holds 265 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia930_region_fuel_hourly": [
+   "# Retrieved: 20261215T180856Z (UTC) by warehouse/connectors/eia930_region_fuel_hourly.py, from the copies warehouse/connectors/eia930_region_hourly.py saved (no request)",
+   "# Source: eia:gridmonitor/sixMonthFiles EIA-930 six-month files (Hourly Electric Grid Monitor), https://www.eia.gov/electricity/gridmonitor/about",
+   "# File holds 6796515 rows, 2018-07-01T04:00:00Z to 2026-12-15T07:00:00Z. Merged by this run: 842312 rows written (3080 new), 5954203 kept from earlier runs; the header's file lines name only this run's files, earlier runs' logs the rest."
+  ],
+  "eia_petroleum_supply_weekly": [
+   "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261205T162727Z-github (2026-12-05T16:27:27Z); that run's own header of the table follows",
+   "# Retrieved: 20261205T152804Z (UTC) by warehouse/connectors/eia_supply.py",
+   "# Source: eia:petroleum/stoc/wstk:supply EIA, Weekly Petroleum Status Report: stocks, https://www.eia.gov/petroleum/supply/weekly/",
+   "# Source: eia:petroleum/sum/sndw EIA, Weekly Petroleum Status Report: supply and disposition, https://www.eia.gov/petroleum/supply/weekly/",
+   "# Source: eia:petroleum/move/wkly:supply EIA, Weekly Petroleum Status Report: imports and exports, https://www.eia.gov/petroleum/supply/weekly/",
+   "# File holds 26358 rows, 2010-01-01T00:00:00Z to 2026-11-27T00:00:00Z. This run wrote 26358 rows: 26358 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "eia930_region_hourly": [
+   "# Retrieved: 20261215T180610Z (UTC) by warehouse/connectors/eia930_region_hourly.py",
+   "# Source: eia:gridmonitor/sixMonthFiles EIA-930 six-month files (Hourly Electric Grid Monitor), https://www.eia.gov/electricity/gridmonitor/about",
+   "# File holds 3091125 rows, 2018-07-01T04:00:00Z to 2026-12-16T07:00:00Z. Rebuilt whole by this run from the files above. Per row, source and x_file say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "eia860m_planned_generators": [
+   "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261214T170853Z-github (2026-12-14T17:08:53Z); that run's own header of the table follows",
+   "# Retrieved: 20261214T153241Z (UTC) by warehouse/connectors/eia860.py",
+   "# Source: eia:860m EIA-860M Monthly Update to the Annual Electric Generator Report, sheets Planned, Planned_PR (Inventory of Planned Generators as of October 2026; Inventory of Planned Generators as of October 2026 - Puerto Rico), https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "# File holds 2328 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia_fuel_spot_prices": [
+   "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261211T161326Z-github (2026-12-11T16:13:26Z); that run's own header of the table follows",
+   "# Retrieved: 20261211T145155Z (UTC) by warehouse/connectors/eia_fuels.py via the EIA API v2",
+   "# Source: eia:natural-gas/pri/fut Natural Gas Spot and Futures Prices (NYMEX), daily, https://www.eia.gov/dnav/ng/ng_pri_fut_s1_d.htm",
+   "# Source: eia:petroleum/pri/spt Spot Prices for Crude Oil and Petroleum Products, daily, https://www.eia.gov/dnav/pet/pet_pri_spt_s1_d.htm",
+   "# File holds 27869 rows, 1986-01-02T00:00:00Z to 2026-12-08T00:00:00Z. This run wrote 27869 rows: 27869 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ]
+ },
+ "answers": [
+  {
+   "id": "q181",
+   "question": "How many weeks in a row has a gallon of regular gasoline got cheaper, going into Christmas?",
+   "status": "answered",
+   "sentence": "11 weeks in a row to the week of 2026-12-07: from $4.478 in the week of 2026-09-21 to $3.464 (-101 cents, -22.6%). The longest run of falls held is 24 weeks, 1995-06-05 to 1995-11-20.",
+   "figures": {
+    "start": 4.478,
+    "now": 3.464,
+    "fall": -1.0139999999999998,
+    "fall_pct": -22.64403751674855,
+    "streak_weeks": 11,
+    "best_run_weeks": 24,
+    "weeks_falling": 11,
+    "run_from": "2026-09-21",
+    "run_to": "2026-12-07",
+    "longest_run": 24,
+    "longest_run_from": "1995-06-05",
+    "longest_run_to": "1995-11-20",
+    "runs_this_long_or_longer": 15
+   },
+   "spec": [
+    [
+     "val",
+     "start",
+     "start"
+    ],
+    [
+     "val",
+     "now",
+     "now"
+    ],
+    [
+     "diff",
+     "fall",
+     "now",
+     "start"
+    ],
+    [
+     "pct",
+     "fall_pct",
+     "now",
+     "start"
+    ],
+    [
+     "count",
+     "streak_weeks",
+     "streak"
+    ],
+    [
+     "count",
+     "best_run_weeks",
+     "best_run"
+    ]
+   ],
+   "tables": [
+    "eia_retail_fuel_prices"
+   ],
+   "careful": "EIA weekly retail price of regular gasoline, US average, dollars a gallon, every week held (1990-08-20 to 2026-12-07). A week counts when its price is strictly below the week before. The csv rows of a run hold each week that fell (role streak or best_run); the week it fell from is role start. Before inflation.",
+   "note": ""
+  },
+  {
+   "id": "q182",
+   "question": "How much more does a gallon of premium cost than a gallon of regular, and has the gap grown?",
+   "status": "refused",
+   "sentence": "Refused: no table of the warehouse holds the price of premium gasoline. eia_retail_fuel_prices holds three weekly US series only: regular (EMM_EPMR), all grades together (EMM_EPM0) and on-highway diesel (EMD_EPD2D); all grades cannot be split into premium and regular.",
+   "figures": {},
+   "spec": [],
+   "tables": [
+    "eia_retail_fuel_prices"
+   ],
+   "careful": "",
+   "note": ""
+  },
+  {
+   "id": "q183",
+   "question": "Does the country spend more on electricity at home than on gasoline?",
+   "status": "answered",
+   "sentence": "January to July 2026: homes paid $162 billion for electricity, and the country's gasoline cost about $291 billion at the price of regular. In 2017: $102 billion against $194 billion. Homes' electricity rose 59%, gasoline 50%. Homes' bill rose in 8 of the 9 years from 2018; 2026 ranks 1 of the 26 years held from 2001, and it rose in 22 of the 25 years since. Gasoline's bill peaked in 2022 ($327 billion). Since 2017 homes used 12% more electricity, at an average price 42% higher; the country used 6% less gasoline, at a price 59% higher. Electricity rose more from 7 of the 9 start years 2017 to 2025 (not from 2020 or 2025).",
+   "figures": {
+    "es17": 794725568.15,
+    "es26": 892348586.11,
+    "gq17": 1970527.0,
+    "gq26": 1858505.0,
+    "elec_usd_2017": 102147881676.66101,
+    "gas_usd_2017": 194321262531.90002,
+    "elec_usd_2026": 162345565346.538,
+    "gas_usd_2026": 290573184510.0,
+    "months": 7,
+    "kwh_2017": 794725568.15,
+    "gal_2017": 1970527.0,
+    "kwh_2018": 852667659.05,
+    "gal_2018": 1976023.0,
+    "kwh_2019": 827110919.6700001,
+    "gal_2019": 1974206.0,
+    "kwh_2020": 842906374.19,
+    "gal_2020": 1684168.0,
+    "kwh_2021": 859305120.38,
+    "gal_2021": 1839375.0,
+    "kwh_2022": 885374405.76,
+    "gal_2022": 1863347.0,
+    "kwh_2023": 831620663.7,
+    "gal_2023": 1890983.0,
+    "kwh_2024": 866066213.19,
+    "gal_2024": 1907192.0,
+    "kwh_2025": 897378698.75,
+    "gal_2025": 1891127.0,
+    "kwh_2026": 892348586.11,
+    "gal_2026": 1858505.0,
+    "elec_usd_2018": 109480877812.53702,
+    "gas_usd_2018": 227279099898.9,
+    "elec_usd_2019": 107632270201.267,
+    "gas_usd_2019": 216162108569.4,
+    "elec_usd_2020": 110099661966.251,
+    "gas_usd_2020": 155411352064.5,
+    "elec_usd_2021": 115411986051.11101,
+    "gas_usd_2021": 219008625465.0,
+    "elec_usd_2022": 129061726805.692,
+    "gas_usd_2022": 327045681648.0,
+    "elec_usd_2023": 132505477349.944,
+    "gas_usd_2023": 277959765591.9,
+    "elec_usd_2024": 141325425262.55502,
+    "gas_usd_2024": 273644788313.40002,
+    "elec_usd_2025": 151972110045.221,
+    "gas_usd_2025": 248407168369.5,
+    "elec_rose_years": 8,
+    "elec_most_year": 2026,
+    "gas_most_year": 2022,
+    "elec_faster_from": [
+     2017,
+     2018,
+     2019,
+     2021,
+     2022,
+     2023,
+     2024
+    ],
+    "n_elec_faster_from": 7,
+    "elec_first_year": 2001,
+    "elec_years_held": 26,
+    "elec_rank_2026": 1,
+    "elec_rose_years_all": 22,
+    "kwh_pct": 12.283865257695382,
+    "gal_pct": -5.684875162837145,
+    "elec_price_pct": 41.54473209794543,
+    "gas_price_pct": 58.54548017040537
+   },
+   "spec": [
+    [
+     "sum",
+     "es17",
+     "es17"
+    ],
+    [
+     "sum",
+     "es26",
+     "es26"
+    ],
+    [
+     "sum",
+     "gq17",
+     "gq17"
+    ],
+    [
+     "sum",
+     "gq26",
+     "gq26"
+    ],
+    [
+     "sum",
+     "kwh_2017",
+     "kwh_2017"
+    ],
+    [
+     "sum",
+     "gal_2017",
+     "gal_2017"
+    ],
+    [
+     "sum",
+     "kwh_2018",
+     "kwh_2018"
+    ],
+    [
+     "sum",
+     "gal_2018",
+     "gal_2018"
+    ],
+    [
+     "sum",
+     "kwh_2019",
+     "kwh_2019"
+    ],
+    [
+     "sum",
+     "gal_2019",
+     "gal_2019"
+    ],
+    [
+     "sum",
+     "kwh_2020",
+     "kwh_2020"
+    ],
+    [
+     "sum",
+     "gal_2020",
+     "gal_2020"
+    ],
+    [
+     "sum",
+     "kwh_2021",
+     "kwh_2021"
+    ],
+    [
+     "sum",
+     "gal_2021",
+     "gal_2021"
+    ],
+    [
+     "sum",
+     "kwh_2022",
+     "kwh_2022"
+    ],
+    [
+     "sum",
+     "gal_2022",
+     "gal_2022"
+    ],
+    [
+     "sum",
+     "kwh_2023",
+     "kwh_2023"
+    ],
+    [
+     "sum",
+     "gal_2023",
+     "gal_2023"
+    ],
+    [
+     "sum",
+     "kwh_2024",
+     "kwh_2024"
+    ],
+    [
+     "sum",
+     "gal_2024",
+     "gal_2024"
+    ],
+    [
+     "sum",
+     "kwh_2025",
+     "kwh_2025"
+    ],
+    [
+     "sum",
+     "gal_2025",
+     "gal_2025"
+    ],
+    [
+     "sum",
+     "kwh_2026",
+     "kwh_2026"
+    ],
+    [
+     "sum",
+     "gal_2026",
+     "gal_2026"
+    ]
+   ],
+   "tables": [
+    "eia_retail_sales_monthly",
+    "eia_retail_electricity_prices",
+    "eia_product_supplied_monthly",
+    "eia_retail_fuel_prices"
+   ],
+   "careful": "Homes' electricity: EIA-861M residential retail sales (MWh) times the residential average price (USD/MWh), each month. Gasoline: EIA product supplied of finished motor gasoline (thousand barrels in the month, 42 gallons a barrel) times the mean of that month's weekly US retail price of regular. January to July of 2017 and 2026: the gasoline table begins in January 2017 and ends with 2026-07. Gasoline is all gasoline the country used, cars of households and of businesses alike, priced at regular (the dearer grades are not held), so it is a floor for the money spent at the pump; electricity is homes only. Before inflation. Extended after round Y10: the two sums for every year from 2017, and each split into volume (MWh; thousand barrels) and the average price paid (the sum over the volume). Whether electricity or gasoline rose more depends on the start year: electricity from the years listed in elec_faster_from.",
+   "note": ""
+  },
+  {
+   "id": "q184",
+   "question": "In which states do businesses buy far more electricity than five years ago?",
+   "status": "answered",
+   "sentence": "Fastest from 2021 to 2026 (January to September): NE +91%, WY +75%, OR +74%, ND +70%, VA +54%; the US +18%. Most added: TX +31.4 million MWh, VA +23.7 million MWh, OH +15.2 million MWh, GA +11.8 million MWh, AZ +9.5 million MWh. Virginia took 13% of the country's added sales, the top five 51%. 14 states grew 20% or more.",
+   "figures": {
+    "AK_21": 1883961.1,
+    "AK_26": 1997084.13,
+    "AK_pct": 6.004531091432819,
+    "AK_add": 113123.0299999998,
+    "AL_21": 16729108.18,
+    "AL_26": 18082569.42,
+    "AL_pct": 8.090456618710217,
+    "AL_add": 1353461.240000002,
+    "AR_21": 8804748.870000001,
+    "AR_26": 9361753.74,
+    "AR_pct": 6.326186904635689,
+    "AR_add": 557004.8699999992,
+    "AZ_21": 23146759.45,
+    "AZ_26": 32637610.75,
+    "AZ_pct": 41.00293745438306,
+    "AZ_add": 9490851.3,
+    "CA_21": 80426684.0,
+    "CA_26": 85292590.87,
+    "CA_pct": 6.050114996659572,
+    "CA_add": 4865906.870000005,
+    "CO_21": 15627896.31,
+    "CO_26": 16399858.61,
+    "CO_pct": 4.939643088788825,
+    "CO_add": 771962.2999999989,
+    "CT_21": 8920369.6,
+    "CT_26": 8836859.38,
+    "CT_pct": -0.9361744383326709,
+    "CT_add": -83510.21999999881,
+    "DC_21": 5280909.53,
+    "DC_26": 5404135.37,
+    "DC_pct": 2.333420773447714,
+    "DC_add": 123225.83999999985,
+    "DE_21": 3193947.29,
+    "DE_26": 3258683.29,
+    "DE_pct": 2.0268336989368363,
+    "DE_add": 64736.0,
+    "FL_21": 71186392.85,
+    "FL_26": 78237005.34,
+    "FL_pct": 9.904438485676149,
+    "FL_add": 7050612.49000001,
+    "GA_21": 34940650.44,
+    "GA_26": 46708833.94,
+    "GA_pct": 33.68049349913591,
+    "GA_add": 11768183.5,
+    "HI_21": 2072926.47,
+    "HI_26": 2051418.91,
+    "HI_pct": -1.0375457263566146,
+    "HI_add": -21507.560000000056,
+    "IA_21": 9095529.43,
+    "IA_26": 10341144.67,
+    "IA_pct": 13.694807428048762,
+    "IA_add": 1245615.2400000002,
+    "ID_21": 4977778.1,
+    "ID_26": 5508306.9399999995,
+    "ID_pct": 10.657944756516958,
+    "ID_add": 530528.8399999999,
+    "IL_21": 35653792.72,
+    "IL_26": 35181218.19,
+    "IL_pct": -1.3254537426390267,
+    "IL_add": -472574.5300000012,
+    "IN_21": 17486427.95,
+    "IN_26": 21870876.8,
+    "IN_pct": 25.073439026751032,
+    "IN_add": 4384448.8500000015,
+    "KS_21": 11757928.56,
+    "KS_26": 13081920.66,
+    "KS_pct": 11.260419666982568,
+    "KS_add": 1323992.0999999996,
+    "KY_21": 14287916.5,
+    "KY_26": 15984906.99,
+    "KY_pct": 11.87710251526175,
+    "KY_add": 1696990.4900000002,
+    "LA_21": 17062429.79,
+    "LA_26": 18524704.08,
+    "LA_pct": 8.570140993969178,
+    "LA_add": 1462274.289999999,
+    "MA_21": 18205106.18,
+    "MA_26": 18602356.52,
+    "MA_pct": 2.1820819723447515,
+    "MA_add": 397250.33999999985,
+    "MD_21": 20867532.1,
+    "MD_26": 21222694.84,
+    "MD_pct": 1.7019872704544525,
+    "MD_add": 355162.73999999836,
+    "ME_21": 2990905.85,
+    "ME_26": 3052565.31,
+    "ME_pct": 2.061564726285181,
+    "ME_add": 61659.45999999996,
+    "MI_21": 28084276.9,
+    "MI_26": 28580360.89,
+    "MI_pct": 1.766411831667991,
+    "MI_add": 496083.9900000021,
+    "MN_21": 16682039.3,
+    "MN_26": 17990414.47,
+    "MN_pct": 7.843016950571502,
+    "MN_add": 1308375.169999998,
+    "MO_21": 22205498.14,
+    "MO_26": 24306402.88,
+    "MO_pct": 9.461191668632374,
+    "MO_add": 2100904.7399999984,
+    "MS_21": 10432518.07,
+    "MS_26": 11246692.58,
+    "MS_pct": 7.804199374849485,
+    "MS_add": 814174.5099999998,
+    "MT_21": 3707174.1799999997,
+    "MT_26": 3882494.93,
+    "MT_pct": 4.729228827332865,
+    "MT_add": 175320.75000000047,
+    "NC_21": 36488898.34,
+    "NC_26": 39748501.019999996,
+    "NC_pct": 8.933135359767054,
+    "NC_add": 3259602.6799999923,
+    "ND_21": 5046355.83,
+    "ND_26": 8557541.96,
+    "ND_pct": 69.57864740980821,
+    "ND_add": 3511186.130000001,
+    "NE_21": 6989625.5200000005,
+    "NE_26": 13326159.96,
+    "NE_pct": 90.65627939392095,
+    "NE_add": 6336534.44,
+    "NH_21": 3106402.04,
+    "NH_26": 3262315.03,
+    "NH_pct": 5.019086003433082,
+    "NH_add": 155912.98999999976,
+    "NJ_21": 27472282.25,
+    "NJ_26": 28352907.75,
+    "NJ_pct": 3.205505432662048,
+    "NJ_add": 880625.5,
+    "NM_21": 6606745.45,
+    "NM_26": 7164297.03,
+    "NM_pct": 8.439126105577444,
+    "NM_add": 557551.5800000001,
+    "NV_21": 9534372.28,
+    "NV_26": 11728965.23,
+    "NV_pct": 23.017697290922246,
+    "NV_add": 2194592.950000001,
+    "NY_21": 52925040.21,
+    "NY_26": 55100387.74,
+    "NY_pct": 4.110242564518596,
+    "NY_add": 2175347.530000001,
+    "OH_21": 34029646.47,
+    "OH_26": 49198964.7,
+    "OH_pct": 44.57677291291591,
+    "OH_add": 15169318.230000004,
+    "OK_21": 15372647.83,
+    "OK_26": 21820246.59,
+    "OK_pct": 41.94201826062387,
+    "OK_add": 6447598.76,
+    "OR_21": 12363449.83,
+    "OR_26": 21573613.06,
+    "OR_pct": 74.49509122972677,
+    "OR_add": 9210163.229999999,
+    "PA_21": 28094963.75,
+    "PA_26": 30799046.54,
+    "PA_pct": 9.624795440428358,
+    "PA_add": 2704082.789999999,
+    "RI_21": 2747616.33,
+    "RI_26": 2801277.57,
+    "RI_pct": 1.9530106665219815,
+    "RI_add": 53661.23999999976,
+    "SC_21": 16258502.540000001,
+    "SC_26": 21468272.650000002,
+    "SC_pct": 32.04335760432215,
+    "SC_add": 5209770.110000001,
+    "SD_21": 3626622.08,
+    "SD_26": 4122673.77,
+    "SD_pct": 13.678064023698887,
+    "SD_add": 496051.68999999994,
+    "TN_21": 26683122.06,
+    "TN_26": 28561826.91,
+    "TN_pct": 7.040798470941745,
+    "TN_add": 1878704.8500000015,
+    "TX_21": 111277526.3,
+    "TX_26": 142668598.49,
+    "TX_pct": 28.209714246676242,
+    "TX_add": 31391072.190000013,
+    "UT_21": 9263067.69,
+    "UT_26": 12072990.47,
+    "UT_pct": 30.334689047273944,
+    "UT_add": 2809922.780000001,
+    "VA_21": 44143245.49,
+    "VA_26": 67870712.75999999,
+    "VA_pct": 53.751071101863346,
+    "VA_add": 23727467.26999999,
+    "VT_21": 1414296.89,
+    "VT_26": 1503419.71,
+    "VT_pct": 6.301563740269556,
+    "VT_add": 89122.82000000007,
+    "WA_21": 21406595.59,
+    "WA_26": 25673192.32,
+    "WA_pct": 19.931224991203745,
+    "WA_add": 4266596.73,
+    "WI_21": 17618176.16,
+    "WI_26": 18432609.29,
+    "WI_pct": 4.622686948999144,
+    "WI_add": 814433.129999999,
+    "WV_21": 5412757.84,
+    "WV_26": 6291376.1,
+    "WV_pct": 16.232358549408143,
+    "WV_add": 878618.2599999998,
+    "WY_21": 2578210.64,
+    "WY_26": 4504605.23,
+    "WY_pct": 74.71827786731964,
+    "WY_add": 1926394.5900000003,
+    "US_21": 1006171376.97,
+    "US_26": 1184249966.17,
+    "US_pct": 17.69863397786853,
+    "US_add": 178078589.20000005,
+    "order_pct": [
+     "NE",
+     "WY",
+     "OR",
+     "ND",
+     "VA",
+     "OH",
+     "OK",
+     "AZ",
+     "GA",
+     "SC",
+     "UT",
+     "TX",
+     "IN",
+     "NV",
+     "WA",
+     "WV",
+     "IA",
+     "SD",
+     "KY",
+     "KS",
+     "ID",
+     "FL",
+     "PA",
+     "MO",
+     "NC",
+     "LA",
+     "NM",
+     "AL",
+     "MN",
+     "MS",
+     "TN",
+     "AR",
+     "VT",
+     "CA",
+     "AK",
+     "NH",
+     "CO",
+     "MT",
+     "WI",
+     "NY",
+     "NJ",
+     "DC",
+     "MA",
+     "ME",
+     "DE",
+     "RI",
+     "MI",
+     "MD",
+     "CT",
+     "HI",
+     "IL"
+    ],
+    "order_add": [
+     "TX",
+     "VA",
+     "OH",
+     "GA",
+     "AZ",
+     "OR",
+     "FL",
+     "OK",
+     "NE",
+     "SC",
+     "CA",
+     "IN",
+     "WA",
+     "ND",
+     "NC",
+     "UT",
+     "PA",
+     "NV",
+     "NY",
+     "MO",
+     "WY",
+     "TN",
+     "KY",
+     "LA",
+     "AL",
+     "KS",
+     "MN",
+     "IA",
+     "NJ",
+     "WV",
+     "WI",
+     "MS",
+     "CO",
+     "NM",
+     "AR",
+     "ID",
+     "MI",
+     "SD",
+     "MA",
+     "MD",
+     "MT",
+     "NH",
+     "DC",
+     "AK",
+     "VT",
+     "DE",
+     "ME",
+     "RI",
+     "HI",
+     "CT",
+     "IL"
+    ],
+    "states_held": 51,
+    "va_share_of_added": 13.324155013016007,
+    "top5_share_of_added": 51.4081411478298,
+    "n_over_20pct": 14
+   },
+   "spec": [
+    [
+     "sum",
+     "AK_21",
+     "AK_21"
+    ],
+    [
+     "sum",
+     "AK_26",
+     "AK_26"
+    ],
+    [
+     "pct",
+     "AK_pct",
+     "AK_26",
+     "AK_21"
+    ],
+    [
+     "diff",
+     "AK_add",
+     "AK_26",
+     "AK_21"
+    ],
+    [
+     "sum",
+     "AL_21",
+     "AL_21"
+    ],
+    [
+     "sum",
+     "AL_26",
+     "AL_26"
+    ],
+    [
+     "pct",
+     "AL_pct",
+     "AL_26",
+     "AL_21"
+    ],
+    [
+     "diff",
+     "AL_add",
+     "AL_26",
+     "AL_21"
+    ],
+    [
+     "sum",
+     "AR_21",
+     "AR_21"
+    ],
+    [
+     "sum",
+     "AR_26",
+     "AR_26"
+    ],
+    [
+     "pct",
+     "AR_pct",
+     "AR_26",
+     "AR_21"
+    ],
+    [
+     "diff",
+     "AR_add",
+     "AR_26",
+     "AR_21"
+    ],
+    [
+     "sum",
+     "AZ_21",
+     "AZ_21"
+    ],
+    [
+     "sum",
+     "AZ_26",
+     "AZ_26"
+    ],
+    [
+     "pct",
+     "AZ_pct",
+     "AZ_26",
+     "AZ_21"
+    ],
+    [
+     "diff",
+     "AZ_add",
+     "AZ_26",
+     "AZ_21"
+    ],
+    [
+     "sum",
+     "CA_21",
+     "CA_21"
+    ],
+    [
+     "sum",
+     "CA_26",
+     "CA_26"
+    ],
+    [
+     "pct",
+     "CA_pct",
+     "CA_26",
+     "CA_21"
+    ],
+    [
+     "diff",
+     "CA_add",
+     "CA_26",
+     "CA_21"
+    ],
+    [
+     "sum",
+     "CO_21",
+     "CO_21"
+    ],
+    [
+     "sum",
+     "CO_26",
+     "CO_26"
+    ],
+    [
+     "pct",
+     "CO_pct",
+     "CO_26",
+     "CO_21"
+    ],
+    [
+     "diff",
+     "CO_add",
+     "CO_26",
+     "CO_21"
+    ],
+    [
+     "sum",
+     "CT_21",
+     "CT_21"
+    ],
+    [
+     "sum",
+     "CT_26",
+     "CT_26"
+    ],
+    [
+     "pct",
+     "CT_pct",
+     "CT_26",
+     "CT_21"
+    ],
+    [
+     "diff",
+     "CT_add",
+     "CT_26",
+     "CT_21"
+    ],
+    [
+     "sum",
+     "DC_21",
+     "DC_21"
+    ],
+    [
+     "sum",
+     "DC_26",
+     "DC_26"
+    ],
+    [
+     "pct",
+     "DC_pct",
+     "DC_26",
+     "DC_21"
+    ],
+    [
+     "diff",
+     "DC_add",
+     "DC_26",
+     "DC_21"
+    ],
+    [
+     "sum",
+     "DE_21",
+     "DE_21"
+    ],
+    [
+     "sum",
+     "DE_26",
+     "DE_26"
+    ],
+    [
+     "pct",
+     "DE_pct",
+     "DE_26",
+     "DE_21"
+    ],
+    [
+     "diff",
+     "DE_add",
+     "DE_26",
+     "DE_21"
+    ],
+    [
+     "sum",
+     "FL_21",
+     "FL_21"
+    ],
+    [
+     "sum",
+     "FL_26",
+     "FL_26"
+    ],
+    [
+     "pct",
+     "FL_pct",
+     "FL_26",
+     "FL_21"
+    ],
+    [
+     "diff",
+     "FL_add",
+     "FL_26",
+     "FL_21"
+    ],
+    [
+     "sum",
+     "GA_21",
+     "GA_21"
+    ],
+    [
+     "sum",
+     "GA_26",
+     "GA_26"
+    ],
+    [
+     "pct",
+     "GA_pct",
+     "GA_26",
+     "GA_21"
+    ],
+    [
+     "diff",
+     "GA_add",
+     "GA_26",
+     "GA_21"
+    ],
+    [
+     "sum",
+     "HI_21",
+     "HI_21"
+    ],
+    [
+     "sum",
+     "HI_26",
+     "HI_26"
+    ],
+    [
+     "pct",
+     "HI_pct",
+     "HI_26",
+     "HI_21"
+    ],
+    [
+     "diff",
+     "HI_add",
+     "HI_26",
+     "HI_21"
+    ],
+    [
+     "sum",
+     "IA_21",
+     "IA_21"
+    ],
+    [
+     "sum",
+     "IA_26",
+     "IA_26"
+    ],
+    [
+     "pct",
+     "IA_pct",
+     "IA_26",
+     "IA_21"
+    ],
+    [
+     "diff",
+     "IA_add",
+     "IA_26",
+     "IA_21"
+    ],
+    [
+     "sum",
+     "ID_21",
+     "ID_21"
+    ],
+    [
+     "sum",
+     "ID_26",
+     "ID_26"
+    ],
+    [
+     "pct",
+     "ID_pct",
+     "ID_26",
+     "ID_21"
+    ],
+    [
+     "diff",
+     "ID_add",
+     "ID_26",
+     "ID_21"
+    ],
+    [
+     "sum",
+     "IL_21",
+     "IL_21"
+    ],
+    [
+     "sum",
+     "IL_26",
+     "IL_26"
+    ],
+    [
+     "pct",
+     "IL_pct",
+     "IL_26",
+     "IL_21"
+    ],
+    [
+     "diff",
+     "IL_add",
+     "IL_26",
+     "IL_21"
+    ],
+    [
+     "sum",
+     "IN_21",
+     "IN_21"
+    ],
+    [
+     "sum",
+     "IN_26",
+     "IN_26"
+    ],
+    [
+     "pct",
+     "IN_pct",
+     "IN_26",
+     "IN_21"
+    ],
+    [
+     "diff",
+     "IN_add",
+     "IN_26",
+     "IN_21"
+    ],
+    [
+     "sum",
+     "KS_21",
+     "KS_21"
+    ],
+    [
+     "sum",
+     "KS_26",
+     "KS_26"
+    ],
+    [
+     "pct",
+     "KS_pct",
+     "KS_26",
+     "KS_21"
+    ],
+    [
+     "diff",
+     "KS_add",
+     "KS_26",
+     "KS_21"
+    ],
+    [
+     "sum",
+     "KY_21",
+     "KY_21"
+    ],
+    [
+     "sum",
+     "KY_26",
+     "KY_26"
+    ],
+    [
+     "pct",
+     "KY_pct",
+     "KY_26",
+     "KY_21"
+    ],
+    [
+     "diff",
+     "KY_add",
+     "KY_26",
+     "KY_21"
+    ],
+    [
+     "sum",
+     "LA_21",
+     "LA_21"
+    ],
+    [
+     "sum",
+     "LA_26",
+     "LA_26"
+    ],
+    [
+     "pct",
+     "LA_pct",
+     "LA_26",
+     "LA_21"
+    ],
+    [
+     "diff",
+     "LA_add",
+     "LA_26",
+     "LA_21"
+    ],
+    [
+     "sum",
+     "MA_21",
+     "MA_21"
+    ],
+    [
+     "sum",
+     "MA_26",
+     "MA_26"
+    ],
+    [
+     "pct",
+     "MA_pct",
+     "MA_26",
+     "MA_21"
+    ],
+    [
+     "diff",
+     "MA_add",
+     "MA_26",
+     "MA_21"
+    ],
+    [
+     "sum",
+     "MD_21",
+     "MD_21"
+    ],
+    [
+     "sum",
+     "MD_26",
+     "MD_26"
+    ],
+    [
+     "pct",
+     "MD_pct",
+     "MD_26",
+     "MD_21"
+    ],
+    [
+     "diff",
+     "MD_add",
+     "MD_26",
+     "MD_21"
+    ],
+    [
+     "sum",
+     "ME_21",
+     "ME_21"
+    ],
+    [
+     "sum",
+     "ME_26",
+     "ME_26"
+    ],
+    [
+     "pct",
+     "ME_pct",
+     "ME_26",
+     "ME_21"
+    ],
+    [
+     "diff",
+     "ME_add",
+     "ME_26",
+     "ME_21"
+    ],
+    [
+     "sum",
+     "MI_21",
+     "MI_21"
+    ],
+    [
+     "sum",
+     "MI_26",
+     "MI_26"
+    ],
+    [
+     "pct",
+     "MI_pct",
+     "MI_26",
+     "MI_21"
+    ],
+    [
+     "diff",
+     "MI_add",
+     "MI_26",
+     "MI_21"
+    ],
+    [
+     "sum",
+     "MN_21",
+     "MN_21"
+    ],
+    [
+     "sum",
+     "MN_26",
+     "MN_26"
+    ],
+    [
+     "pct",
+     "MN_pct",
+     "MN_26",
+     "MN_21"
+    ],
+    [
+     "diff",
+     "MN_add",
+     "MN_26",
+     "MN_21"
+    ],
+    [
+     "sum",
+     "MO_21",
+     "MO_21"
+    ],
+    [
+     "sum",
+     "MO_26",
+     "MO_26"
+    ],
+    [
+     "pct",
+     "MO_pct",
+     "MO_26",
+     "MO_21"
+    ],
+    [
+     "diff",
+     "MO_add",
+     "MO_26",
+     "MO_21"
+    ],
+    [
+     "sum",
+     "MS_21",
+     "MS_21"
+    ],
+    [
+     "sum",
+     "MS_26",
+     "MS_26"
+    ],
+    [
+     "pct",
+     "MS_pct",
+     "MS_26",
+     "MS_21"
+    ],
+    [
+     "diff",
+     "MS_add",
+     "MS_26",
+     "MS_21"
+    ],
+    [
+     "sum",
+     "MT_21",
+     "MT_21"
+    ],
+    [
+     "sum",
+     "MT_26",
+     "MT_26"
+    ],
+    [
+     "pct",
+     "MT_pct",
+     "MT_26",
+     "MT_21"
+    ],
+    [
+     "diff",
+     "MT_add",
+     "MT_26",
+     "MT_21"
+    ],
+    [
+     "sum",
+     "NC_21",
+     "NC_21"
+    ],
+    [
+     "sum",
+     "NC_26",
+     "NC_26"
+    ],
+    [
+     "pct",
+     "NC_pct",
+     "NC_26",
+     "NC_21"
+    ],
+    [
+     "diff",
+     "NC_add",
+     "NC_26",
+     "NC_21"
+    ],
+    [
+     "sum",
+     "ND_21",
+     "ND_21"
+    ],
+    [
+     "sum",
+     "ND_26",
+     "ND_26"
+    ],
+    [
+     "pct",
+     "ND_pct",
+     "ND_26",
+     "ND_21"
+    ],
+    [
+     "diff",
+     "ND_add",
+     "ND_26",
+     "ND_21"
+    ],
+    [
+     "sum",
+     "NE_21",
+     "NE_21"
+    ],
+    [
+     "sum",
+     "NE_26",
+     "NE_26"
+    ],
+    [
+     "pct",
+     "NE_pct",
+     "NE_26",
+     "NE_21"
+    ],
+    [
+     "diff",
+     "NE_add",
+     "NE_26",
+     "NE_21"
+    ],
+    [
+     "sum",
+     "NH_21",
+     "NH_21"
+    ],
+    [
+     "sum",
+     "NH_26",
+     "NH_26"
+    ],
+    [
+     "pct",
+     "NH_pct",
+     "NH_26",
+     "NH_21"
+    ],
+    [
+     "diff",
+     "NH_add",
+     "NH_26",
+     "NH_21"
+    ],
+    [
+     "sum",
+     "NJ_21",
+     "NJ_21"
+    ],
+    [
+     "sum",
+     "NJ_26",
+     "NJ_26"
+    ],
+    [
+     "pct",
+     "NJ_pct",
+     "NJ_26",
+     "NJ_21"
+    ],
+    [
+     "diff",
+     "NJ_add",
+     "NJ_26",
+     "NJ_21"
+    ],
+    [
+     "sum",
+     "NM_21",
+     "NM_21"
+    ],
+    [
+     "sum",
+     "NM_26",
+     "NM_26"
+    ],
+    [
+     "pct",
+     "NM_pct",
+     "NM_26",
+     "NM_21"
+    ],
+    [
+     "diff",
+     "NM_add",
+     "NM_26",
+     "NM_21"
+    ],
+    [
+     "sum",
+     "NV_21",
+     "NV_21"
+    ],
+    [
+     "sum",
+     "NV_26",
+     "NV_26"
+    ],
+    [
+     "pct",
+     "NV_pct",
+     "NV_26",
+     "NV_21"
+    ],
+    [
+     "diff",
+     "NV_add",
+     "NV_26",
+     "NV_21"
+    ],
+    [
+     "sum",
+     "NY_21",
+     "NY_21"
+    ],
+    [
+     "sum",
+     "NY_26",
+     "NY_26"
+    ],
+    [
+     "pct",
+     "NY_pct",
+     "NY_26",
+     "NY_21"
+    ],
+    [
+     "diff",
+     "NY_add",
+     "NY_26",
+     "NY_21"
+    ],
+    [
+     "sum",
+     "OH_21",
+     "OH_21"
+    ],
+    [
+     "sum",
+     "OH_26",
+     "OH_26"
+    ],
+    [
+     "pct",
+     "OH_pct",
+     "OH_26",
+     "OH_21"
+    ],
+    [
+     "diff",
+     "OH_add",
+     "OH_26",
+     "OH_21"
+    ],
+    [
+     "sum",
+     "OK_21",
+     "OK_21"
+    ],
+    [
+     "sum",
+     "OK_26",
+     "OK_26"
+    ],
+    [
+     "pct",
+     "OK_pct",
+     "OK_26",
+     "OK_21"
+    ],
+    [
+     "diff",
+     "OK_add",
+     "OK_26",
+     "OK_21"
+    ],
+    [
+     "sum",
+     "OR_21",
+     "OR_21"
+    ],
+    [
+     "sum",
+     "OR_26",
+     "OR_26"
+    ],
+    [
+     "pct",
+     "OR_pct",
+     "OR_26",
+     "OR_21"
+    ],
+    [
+     "diff",
+     "OR_add",
+     "OR_26",
+     "OR_21"
+    ],
+    [
+     "sum",
+     "PA_21",
+     "PA_21"
+    ],
+    [
+     "sum",
+     "PA_26",
+     "PA_26"
+    ],
+    [
+     "pct",
+     "PA_pct",
+     "PA_26",
+     "PA_21"
+    ],
+    [
+     "diff",
+     "PA_add",
+     "PA_26",
+     "PA_21"
+    ],
+    [
+     "sum",
+     "RI_21",
+     "RI_21"
+    ],
+    [
+     "sum",
+     "RI_26",
+     "RI_26"
+    ],
+    [
+     "pct",
+     "RI_pct",
+     "RI_26",
+     "RI_21"
+    ],
+    [
+     "diff",
+     "RI_add",
+     "RI_26",
+     "RI_21"
+    ],
+    [
+     "sum",
+     "SC_21",
+     "SC_21"
+    ],
+    [
+     "sum",
+     "SC_26",
+     "SC_26"
+    ],
+    [
+     "pct",
+     "SC_pct",
+     "SC_26",
+     "SC_21"
+    ],
+    [
+     "diff",
+     "SC_add",
+     "SC_26",
+     "SC_21"
+    ],
+    [
+     "sum",
+     "SD_21",
+     "SD_21"
+    ],
+    [
+     "sum",
+     "SD_26",
+     "SD_26"
+    ],
+    [
+     "pct",
+     "SD_pct",
+     "SD_26",
+     "SD_21"
+    ],
+    [
+     "diff",
+     "SD_add",
+     "SD_26",
+     "SD_21"
+    ],
+    [
+     "sum",
+     "TN_21",
+     "TN_21"
+    ],
+    [
+     "sum",
+     "TN_26",
+     "TN_26"
+    ],
+    [
+     "pct",
+     "TN_pct",
+     "TN_26",
+     "TN_21"
+    ],
+    [
+     "diff",
+     "TN_add",
+     "TN_26",
+     "TN_21"
+    ],
+    [
+     "sum",
+     "TX_21",
+     "TX_21"
+    ],
+    [
+     "sum",
+     "TX_26",
+     "TX_26"
+    ],
+    [
+     "pct",
+     "TX_pct",
+     "TX_26",
+     "TX_21"
+    ],
+    [
+     "diff",
+     "TX_add",
+     "TX_26",
+     "TX_21"
+    ],
+    [
+     "sum",
+     "UT_21",
+     "UT_21"
+    ],
+    [
+     "sum",
+     "UT_26",
+     "UT_26"
+    ],
+    [
+     "pct",
+     "UT_pct",
+     "UT_26",
+     "UT_21"
+    ],
+    [
+     "diff",
+     "UT_add",
+     "UT_26",
+     "UT_21"
+    ],
+    [
+     "sum",
+     "VA_21",
+     "VA_21"
+    ],
+    [
+     "sum",
+     "VA_26",
+     "VA_26"
+    ],
+    [
+     "pct",
+     "VA_pct",
+     "VA_26",
+     "VA_21"
+    ],
+    [
+     "diff",
+     "VA_add",
+     "VA_26",
+     "VA_21"
+    ],
+    [
+     "sum",
+     "VT_21",
+     "VT_21"
+    ],
+    [
+     "sum",
+     "VT_26",
+     "VT_26"
+    ],
+    [
+     "pct",
+     "VT_pct",
+     "VT_26",
+     "VT_21"
+    ],
+    [
+     "diff",
+     "VT_add",
+     "VT_26",
+     "VT_21"
+    ],
+    [
+     "sum",
+     "WA_21",
+     "WA_21"
+    ],
+    [
+     "sum",
+     "WA_26",
+     "WA_26"
+    ],
+    [
+     "pct",
+     "WA_pct",
+     "WA_26",
+     "WA_21"
+    ],
+    [
+     "diff",
+     "WA_add",
+     "WA_26",
+     "WA_21"
+    ],
+    [
+     "sum",
+     "WI_21",
+     "WI_21"
+    ],
+    [
+     "sum",
+     "WI_26",
+     "WI_26"
+    ],
+    [
+     "pct",
+     "WI_pct",
+     "WI_26",
+     "WI_21"
+    ],
+    [
+     "diff",
+     "WI_add",
+     "WI_26",
+     "WI_21"
+    ],
+    [
+     "sum",
+     "WV_21",
+     "WV_21"
+    ],
+    [
+     "sum",
+     "WV_26",
+     "WV_26"
+    ],
+    [
+     "pct",
+     "WV_pct",
+     "WV_26",
+     "WV_21"
+    ],
+    [
+     "diff",
+     "WV_add",
+     "WV_26",
+     "WV_21"
+    ],
+    [
+     "sum",
+     "WY_21",
+     "WY_21"
+    ],
+    [
+     "sum",
+     "WY_26",
+     "WY_26"
+    ],
+    [
+     "pct",
+     "WY_pct",
+     "WY_26",
+     "WY_21"
+    ],
+    [
+     "diff",
+     "WY_add",
+     "WY_26",
+     "WY_21"
+    ],
+    [
+     "sum",
+     "US_21",
+     "US_21"
+    ],
+    [
+     "sum",
+     "US_26",
+     "US_26"
+    ],
+    [
+     "pct",
+     "US_pct",
+     "US_26",
+     "US_21"
+    ],
+    [
+     "diff",
+     "US_add",
+     "US_26",
+     "US_21"
+    ]
+   ],
+   "tables": [
+    "eia_retail_sales_monthly"
+   ],
+   "careful": "EIA-861M retail sales to the commercial sector (offices, shops, schools, data centers and the like), MWh, January to September of 2021 and of 2026, by state. A state's sales can move when a utility reclassifies a customer between sectors; the table does not single out data centers.",
+   "note": ""
+  },
+  {
+   "id": "q185",
+   "question": "Was November 2026 colder or warmer than usual, counted in heating degree days?",
+   "status": "refused",
+   "sentence": "Refused: the warehouse's degree days (noaa_cpc_degree_days_daily, NOAA's Climate Prediction Center) end on 21 October 2026 (retrieved 23 October) and begin in January 2024. No day of November 2026 is held, and two earlier Novembers are no measure of usual. A fresh pull, which needs the owner's word, would bring November.",
+   "figures": {},
+   "spec": [],
+   "tables": [
+    "noaa_cpc_degree_days_daily"
+   ],
+   "careful": "",
+   "note": ""
+  },
+  {
+   "id": "q186",
+   "question": "Does the country hold more or less propane than last year, going into winter?",
+   "status": "answered",
+   "sentence": "Less: 100.4 million barrels in the week to 2026-12-04, -1.3% on the same week of 2025 and +11% on the five years before; rank 2 of the 34 same weeks held from 1994.",
+   "figures": {
+    "now": 100439.0,
+    "y2025": 101770.0,
+    "pct_last_year": -1.3078510366512752,
+    "past_max": 101770.0,
+    "past_max_wk": "2025-12-05",
+    "past_mean": 63353.48484848485,
+    "years": 33,
+    "five_mean": 90391.2,
+    "pct_five": 11.115905088105915,
+    "rank": 2,
+    "first_year": "1994"
+   },
+   "spec": [
+    [
+     "val",
+     "now",
+     "now"
+    ],
+    [
+     "val",
+     "y2025",
+     "y2025"
+    ],
+    [
+     "pct",
+     "pct_last_year",
+     "now",
+     "y2025"
+    ],
+    [
+     "max",
+     "past_max",
+     "past"
+    ],
+    [
+     "argmax",
+     "past_max_wk",
+     "past"
+    ],
+    [
+     "mean",
+     "past_mean",
+     "past"
+    ],
+    [
+     "count",
+     "years",
+     "past"
+    ],
+    [
+     "mean",
+     "five_mean",
+     "five"
+    ],
+    [
+     "pct",
+     "pct_five",
+     "now",
+     "five_mean"
+    ]
+   ],
+   "tables": [
+    "eia_petroleum_stocks_weekly"
+   ],
+   "careful": "EIA weekly ending stocks of propane and propylene, US, thousand barrels, the week to 2026-12-04 and the week 364 days earlier in each year held (52 weeks back, the same weekday). Stocks at refineries, terminals and pipelines, and at gas plants; not the tanks in homes' yards.",
+   "note": ""
+  },
+  {
+   "id": "q187",
+   "question": "Did the country burn more natural gas in one month of 2026 than in any month before?",
+   "status": "answered",
+   "sentence": "No: 2026-01 used 3,919 trillion Btu, rank 2 of 644 months (the most: 2025-01, 4,052); the biggest January before it was 2025-01 (4,052, -3.3%). 2025's biggest month: 2025-01 (4,052).",
+   "figures": {
+    "max": 4051.564,
+    "max_m": "2025-01",
+    "months": 644,
+    "max26": 3919.467,
+    "max26_m": "2026-01",
+    "max25": 4051.564,
+    "max25_m": "2025-01",
+    "jan_before": 4051.564,
+    "jan_before_m": "2025-01",
+    "pct_on_prev_jan_record": -3.260395244898018,
+    "rank_2026_best": 2
+   },
+   "spec": [
+    [
+     "max",
+     "max",
+     "m"
+    ],
+    [
+     "argmax",
+     "max_m",
+     "m"
+    ],
+    [
+     "count",
+     "months",
+     "m"
+    ],
+    [
+     "max",
+     "max26",
+     "m2026"
+    ],
+    [
+     "argmax",
+     "max26_m",
+     "m2026"
+    ],
+    [
+     "max",
+     "max25",
+     "m2025"
+    ],
+    [
+     "argmax",
+     "max25_m",
+     "m2025"
+    ],
+    [
+     "max",
+     "jan_before",
+     "jan"
+    ],
+    [
+     "argmax",
+     "jan_before_m",
+     "jan"
+    ],
+    [
+     "pct",
+     "pct_on_prev_jan_record",
+     "max26",
+     "jan_before"
+    ]
+   ],
+   "tables": [
+    "eia_primary_energy_monthly"
+   ],
+   "careful": "EIA Monthly Energy Review, US natural gas consumption (excluding supplemental gaseous fuels), trillion Btu, every month from 1973-01 to 2026-08. Energy content, not cubic feet.",
+   "note": ""
+  },
+  {
+   "id": "q188",
+   "question": "Which day of the week does the country use the least electricity, and how much less than a weekday?",
+   "status": "answered",
+   "sentence": "Sunday: in 2025 the lower 48 used 11.24 million MWh on an average Sunday, -6.1% against the average weekday (11.97 million). Saturday -5.5%; Sunday -0.7% on Saturday. The busiest day of the week: Tuesday (12.07 million).",
+   "figures": {
+    "Mon": 11940489.5,
+    "Tue": 12070841.134615384,
+    "Wed": 12011155.20754717,
+    "Thu": 11986413.557692308,
+    "Fri": 11859494.096153846,
+    "Sat": 11320723.461538462,
+    "Sun": 11239668.653846154,
+    "Mon_n": 52,
+    "Tue_n": 52,
+    "Wed_n": 53,
+    "Thu_n": 52,
+    "Fri_n": 52,
+    "Sat_n": 52,
+    "Sun_n": 52,
+    "wkday": 11973822.287356323,
+    "sun_vs_wkday": -6.13132227864609,
+    "sat_vs_wkday": -5.454388833776969,
+    "sun_vs_sat": -0.7159861113796073,
+    "quietest": "Sunday",
+    "busiest": "Tuesday"
+   },
+   "spec": [
+    [
+     "mean",
+     "Mon",
+     "Mon"
+    ],
+    [
+     "mean",
+     "Tue",
+     "Tue"
+    ],
+    [
+     "mean",
+     "Wed",
+     "Wed"
+    ],
+    [
+     "mean",
+     "Thu",
+     "Thu"
+    ],
+    [
+     "mean",
+     "Fri",
+     "Fri"
+    ],
+    [
+     "mean",
+     "Sat",
+     "Sat"
+    ],
+    [
+     "mean",
+     "Sun",
+     "Sun"
+    ],
+    [
+     "count",
+     "Mon_n",
+     "Mon"
+    ],
+    [
+     "count",
+     "Tue_n",
+     "Tue"
+    ],
+    [
+     "count",
+     "Wed_n",
+     "Wed"
+    ],
+    [
+     "count",
+     "Thu_n",
+     "Thu"
+    ],
+    [
+     "count",
+     "Fri_n",
+     "Fri"
+    ],
+    [
+     "count",
+     "Sat_n",
+     "Sat"
+    ],
+    [
+     "count",
+     "Sun_n",
+     "Sun"
+    ],
+    [
+     "mean",
+     "wkday",
+     "wkday"
+    ],
+    [
+     "pct",
+     "sun_vs_wkday",
+     "Sun",
+     "wkday"
+    ],
+    [
+     "pct",
+     "sat_vs_wkday",
+     "Sat",
+     "wkday"
+    ],
+    [
+     "pct",
+     "sun_vs_sat",
+     "Sun",
+     "Sat"
+    ]
+   ],
+   "tables": [
+    "eia930_daily_demand"
+   ],
+   "careful": "EIA-930 daily demand of the lower 48 (US48), MWh, each day of 2025 as EIA counts it (the Eastern day), 365 days; the mean of each day of the week. Holidays are left in (Christmas fell on a Thursday, the Fourth of July on a Friday).",
+   "note": ""
+  },
+  {
+   "id": "q189",
+   "question": "Of what the country's plants could make running flat out all year, how much did each kind make?",
+   "status": "answered",
+   "sentence": "In 2025, of what they could have made running flat out all year: nuclear 93%, coal 50%, gas 41%, wind 34%, utility solar 25%. A gigawatt of nuclear made 3.7 times what a gigawatt of utility solar made, and 2.7 times a gigawatt of wind.",
+   "figures": {
+    "NUC_g": 785304392.0,
+    "WND_g": 461576632.02,
+    "SUN_g": 300302858.97,
+    "COW_g": 734928491.78,
+    "NG_g": 1811003580.1100001,
+    "NUC_cap_mwh": 848423520.0,
+    "WND_cap_mwh": 1366194074.3999999,
+    "SUN_cap_mwh": 1213471056.0000002,
+    "COW_cap_mwh": 1470935966.4,
+    "NG_cap_mwh": 4437262096.799999,
+    "NUC_cf": 92.560422181601,
+    "WND_cf": 33.78558293211113,
+    "SUN_cf": 24.747426606110988,
+    "COW_cf": 49.963323255918446,
+    "NG_cf": 40.81353637902151,
+    "NUC_no_summer_mw": 0,
+    "WND_no_summer_mw": 0,
+    "SUN_no_summer_mw": 0,
+    "COW_no_summer_mw": 1,
+    "NG_no_summer_mw": 54
+   },
+   "spec": [
+    [
+     "sum",
+     "NUC_g",
+     "NUC_g"
+    ],
+    [
+     "sum",
+     "WND_g",
+     "WND_g"
+    ],
+    [
+     "sum",
+     "SUN_g",
+     "SUN_g"
+    ],
+    [
+     "sum",
+     "COW_g",
+     "COW_g"
+    ],
+    [
+     "sum",
+     "NG_g",
+     "NG_g"
+    ]
+   ],
+   "tables": [
+    "eia_state_generation_monthly",
+    "eia860m_operating_generators",
+    "eia860m_retired_generators"
+   ],
+   "careful": "Made: EIA-923 net generation, US, all sectors, MWh, 2025 (nuclear NUC, wind WND, utility-scale solar SUN, coal COW, natural gas NG). Could make: EIA-860M of 2026-10, each generator's net summer capacity (MW) times the hours of 2025 it stood, from its first month (or January) to December, or to its retirement month for a unit retired in 2025 (both months counted whole); generators operating (OP) or on standby (SB) are counted, those out of service (OS, OA) not. Net summer capacity is below what a plant gives on a cold day, so a ratio can run a little high. The label of each capacity row gives its months and hours.",
+   "note": ""
+  },
+  {
+   "id": "q190",
+   "question": "What is the largest power plant in the US, and what does it burn?",
+   "status": "answered",
+   "sentence": "Grand Coulee (WA), Conventional Hydroelectric; Hydroelectric Pumped Storage: 6,809 MW in 33 generators. Next: Vogtle (GA, Nuclear) 4,658 MW; West County Energy Center (FL, Natural Gas Fired Combined Cycle) 4,263 MW; Palo Verde (AZ, Nuclear) 4,210 MW.",
+   "figures": {
+    "p1": 6809.0,
+    "p2": 4658.0,
+    "p3": 4263.0,
+    "p4": 4209.6,
+    "p5": 4008.4,
+    "p1_units": 33,
+    "p2_units": 4,
+    "p3_units": 12,
+    "p4_units": 3,
+    "p5_units": 9,
+    "p1_name": "Grand Coulee; WA; Conventional Hydroelectric; Hydroelectric Pumped Storage",
+    "p2_name": "Vogtle; GA; Nuclear",
+    "p3_name": "West County Energy Center; FL; Natural Gas Fired Combined Cycle",
+    "p4_name": "Palo Verde; AZ; Nuclear",
+    "p5_name": "W A Parish; TX; Conventional Steam Coal; Natural Gas Fired Combustion Turbine; Natural Gas Steam Turbine"
+   },
+   "spec": [
+    [
+     "sum",
+     "p1",
+     "p1"
+    ],
+    [
+     "sum",
+     "p2",
+     "p2"
+    ],
+    [
+     "sum",
+     "p3",
+     "p3"
+    ],
+    [
+     "sum",
+     "p4",
+     "p4"
+    ],
+    [
+     "sum",
+     "p5",
+     "p5"
+    ],
+    [
+     "count",
+     "p1_units",
+     "p1"
+    ],
+    [
+     "count",
+     "p2_units",
+     "p2"
+    ],
+    [
+     "count",
+     "p3_units",
+     "p3"
+    ],
+    [
+     "count",
+     "p4_units",
+     "p4"
+    ],
+    [
+     "count",
+     "p5_units",
+     "p5"
+    ]
+   ],
+   "tables": [
+    "eia860m_operating_generators"
+   ],
+   "careful": "EIA-860M of 2026-10, generators operating (OP), nameplate capacity (MW) summed by plant. Size is what a plant can give at once, not what it makes in a year.",
+   "note": ""
+  },
+  {
+   "id": "q191",
+   "question": "Which states get the largest share of their electricity from nuclear plants?",
+   "status": "answered",
+   "sentence": "In 2025: NH 57.1%, SC 54.5%, IL 50.9%, NJ 45.8%, MD 39.3%, TN 38.9%. 3 states made half or more of their power in nuclear plants, 8 a third or more; 28 of the 51 held (states and DC) made any. Across the US, 17.7%.",
+   "figures": {
+    "AK_a": 7537732.25,
+    "AL_a": 142994795.07,
+    "AL_n": 42672668.0,
+    "AL_s": 29.842112769986155,
+    "AR_a": 68607241.02,
+    "AR_n": 15193050.0,
+    "AR_s": 22.144965712250414,
+    "AZ_a": 116470875.97,
+    "AZ_n": 31321808.0,
+    "AZ_s": 26.892394977837824,
+    "CA_a": 205105814.24,
+    "CA_n": 17558394.0,
+    "CA_s": 8.560651517881613,
+    "CO_a": 56644901.15,
+    "CT_a": 43773266.27,
+    "CT_n": 16708717.0,
+    "CT_s": 38.17105375901847,
+    "DC_a": 198158.72,
+    "DE_a": 5461634.0200000005,
+    "FL_a": 268262996.45,
+    "FL_n": 30587612.0,
+    "FL_s": 11.402098837623715,
+    "GA_a": 145688390.72,
+    "GA_n": 51224793.0,
+    "GA_s": 35.16051810775331,
+    "HI_a": 9323134.87,
+    "IA_a": 74504731.93,
+    "ID_a": 20285349.3,
+    "IL_a": 191820799.09,
+    "IL_n": 97670262.0,
+    "IL_s": 50.91745132089367,
+    "IN_a": 106896527.33,
+    "KS_a": 61984540.02,
+    "KS_n": 9269040.0,
+    "KS_s": 14.953793312024644,
+    "KY_a": 74373406.58,
+    "LA_a": 102391851.00999999,
+    "LA_n": 15254572.0,
+    "LA_s": 14.89822856948858,
+    "MA_a": 22455567.38,
+    "MD_a": 37605845.97,
+    "MD_n": 14795150.0,
+    "MD_s": 39.3426862722429,
+    "ME_a": 14843055.42,
+    "MI_a": 128531694.39,
+    "MI_n": 27533963.0,
+    "MI_s": 21.421924865048844,
+    "MN_a": 58830394.84,
+    "MN_n": 13213321.0,
+    "MN_s": 22.460024339350497,
+    "MO_a": 71526875.37,
+    "MO_n": 7116161.0,
+    "MO_s": 9.948933129245402,
+    "MS_a": 78429347.65,
+    "MS_n": 11807221.0,
+    "MS_s": 15.054595446453389,
+    "MT_a": 26725203.009999998,
+    "NC_a": 134695641.93,
+    "NC_n": 43046739.0,
+    "NC_s": 31.958523960538354,
+    "ND_a": 42873330.01,
+    "NE_a": 39808303.87,
+    "NE_n": 6921979.0,
+    "NE_s": 17.38827914548875,
+    "NH_a": 19112245.580000002,
+    "NH_n": 10910165.0,
+    "NH_s": 57.08468402800839,
+    "NJ_a": 60963388.35,
+    "NJ_n": 27917718.0,
+    "NJ_s": 45.794236107284874,
+    "NM_a": 39439512.81,
+    "NV_a": 45192785.01,
+    "NY_a": 130936043.14,
+    "NY_n": 28407580.0,
+    "NY_s": 21.695767886941507,
+    "OH_a": 145331001.56,
+    "OH_n": 17141858.0,
+    "OH_s": 11.795045665410193,
+    "OK_a": 89894620.03,
+    "OR_a": 64282545.17,
+    "PA_a": 245720750.91,
+    "PA_n": 75049210.0,
+    "PA_s": 30.542479510608462,
+    "RI_a": 9812010.14,
+    "SC_a": 103942989.53999999,
+    "SC_n": 56670524.0,
+    "SC_s": 54.52077552396325,
+    "SD_a": 21865727.34,
+    "TN_a": 75446353.13,
+    "TN_n": 29333225.0,
+    "TN_s": 38.87957970540544,
+    "TX_a": 600981979.53,
+    "TX_n": 41840814.0,
+    "TX_s": 6.962074642025332,
+    "UT_a": 38144054.78,
+    "VA_a": 106388642.5,
+    "VA_n": 28214205.0,
+    "VA_s": 26.519940791612225,
+    "VT_a": 2033030.3699999999,
+    "WA_a": 101670382.0,
+    "WA_n": 7748114.0,
+    "WA_s": 7.620817240560776,
+    "WI_a": 66253086.199999996,
+    "WI_n": 10175529.0,
+    "WI_s": 15.35857359049336,
+    "WV_a": 53389455.5,
+    "WY_a": 45576516.81,
+    "US_a": 4425028525.98,
+    "US_n": 785304392.0,
+    "US_s": 17.74687750348639,
+    "AK_n": 0.0,
+    "AK_s": 0.0,
+    "CO_n": 0.0,
+    "CO_s": 0.0,
+    "DC_n": 0.0,
+    "DC_s": 0.0,
+    "DE_n": 0.0,
+    "DE_s": 0.0,
+    "HI_n": 0.0,
+    "HI_s": 0.0,
+    "IA_n": 0.0,
+    "IA_s": 0.0,
+    "ID_n": 0.0,
+    "ID_s": 0.0,
+    "IN_n": 0.0,
+    "IN_s": 0.0,
+    "KY_n": 0.0,
+    "KY_s": 0.0,
+    "MA_n": 0.0,
+    "MA_s": 0.0,
+    "ME_n": 0.0,
+    "ME_s": 0.0,
+    "MT_n": 0.0,
+    "MT_s": 0.0,
+    "ND_n": 0.0,
+    "ND_s": 0.0,
+    "NM_n": 0.0,
+    "NM_s": 0.0,
+    "NV_n": 0.0,
+    "NV_s": 0.0,
+    "OK_n": 0.0,
+    "OK_s": 0.0,
+    "OR_n": 0.0,
+    "OR_s": 0.0,
+    "RI_n": 0.0,
+    "RI_s": 0.0,
+    "SD_n": 0.0,
+    "SD_s": 0.0,
+    "UT_n": 0.0,
+    "UT_s": 0.0,
+    "VT_n": 0.0,
+    "VT_s": 0.0,
+    "WV_n": 0.0,
+    "WV_s": 0.0,
+    "WY_n": 0.0,
+    "WY_s": 0.0,
+    "order": [
+     "NH",
+     "SC",
+     "IL",
+     "NJ",
+     "MD",
+     "TN",
+     "CT",
+     "GA",
+     "NC",
+     "PA",
+     "AL",
+     "AZ",
+     "VA",
+     "MN",
+     "AR",
+     "NY",
+     "MI",
+     "NE",
+     "WI",
+     "MS",
+     "KS",
+     "LA",
+     "OH",
+     "FL",
+     "MO",
+     "CA",
+     "WA",
+     "TX",
+     "AK",
+     "CO",
+     "DC",
+     "DE",
+     "HI",
+     "IA",
+     "ID",
+     "IN",
+     "KY",
+     "MA",
+     "ME",
+     "MT",
+     "ND",
+     "NM",
+     "NV",
+     "OK",
+     "OR",
+     "RI",
+     "SD",
+     "UT",
+     "VT",
+     "WV",
+     "WY"
+    ],
+    "states_with_nuclear": 28,
+    "states_held": 51,
+    "n_half": 3,
+    "n_third": 8
+   },
+   "spec": [
+    [
+     "sum",
+     "AK_a",
+     "AK_a"
+    ],
+    [
+     "sum",
+     "AL_a",
+     "AL_a"
+    ],
+    [
+     "sum",
+     "AL_n",
+     "AL_n"
+    ],
+    [
+     "share",
+     "AL_s",
+     "AL_n",
+     "AL_a"
+    ],
+    [
+     "sum",
+     "AR_a",
+     "AR_a"
+    ],
+    [
+     "sum",
+     "AR_n",
+     "AR_n"
+    ],
+    [
+     "share",
+     "AR_s",
+     "AR_n",
+     "AR_a"
+    ],
+    [
+     "sum",
+     "AZ_a",
+     "AZ_a"
+    ],
+    [
+     "sum",
+     "AZ_n",
+     "AZ_n"
+    ],
+    [
+     "share",
+     "AZ_s",
+     "AZ_n",
+     "AZ_a"
+    ],
+    [
+     "sum",
+     "CA_a",
+     "CA_a"
+    ],
+    [
+     "sum",
+     "CA_n",
+     "CA_n"
+    ],
+    [
+     "share",
+     "CA_s",
+     "CA_n",
+     "CA_a"
+    ],
+    [
+     "sum",
+     "CO_a",
+     "CO_a"
+    ],
+    [
+     "sum",
+     "CT_a",
+     "CT_a"
+    ],
+    [
+     "sum",
+     "CT_n",
+     "CT_n"
+    ],
+    [
+     "share",
+     "CT_s",
+     "CT_n",
+     "CT_a"
+    ],
+    [
+     "sum",
+     "DC_a",
+     "DC_a"
+    ],
+    [
+     "sum",
+     "DE_a",
+     "DE_a"
+    ],
+    [
+     "sum",
+     "FL_a",
+     "FL_a"
+    ],
+    [
+     "sum",
+     "FL_n",
+     "FL_n"
+    ],
+    [
+     "share",
+     "FL_s",
+     "FL_n",
+     "FL_a"
+    ],
+    [
+     "sum",
+     "GA_a",
+     "GA_a"
+    ],
+    [
+     "sum",
+     "GA_n",
+     "GA_n"
+    ],
+    [
+     "share",
+     "GA_s",
+     "GA_n",
+     "GA_a"
+    ],
+    [
+     "sum",
+     "HI_a",
+     "HI_a"
+    ],
+    [
+     "sum",
+     "IA_a",
+     "IA_a"
+    ],
+    [
+     "sum",
+     "ID_a",
+     "ID_a"
+    ],
+    [
+     "sum",
+     "IL_a",
+     "IL_a"
+    ],
+    [
+     "sum",
+     "IL_n",
+     "IL_n"
+    ],
+    [
+     "share",
+     "IL_s",
+     "IL_n",
+     "IL_a"
+    ],
+    [
+     "sum",
+     "IN_a",
+     "IN_a"
+    ],
+    [
+     "sum",
+     "KS_a",
+     "KS_a"
+    ],
+    [
+     "sum",
+     "KS_n",
+     "KS_n"
+    ],
+    [
+     "share",
+     "KS_s",
+     "KS_n",
+     "KS_a"
+    ],
+    [
+     "sum",
+     "KY_a",
+     "KY_a"
+    ],
+    [
+     "sum",
+     "LA_a",
+     "LA_a"
+    ],
+    [
+     "sum",
+     "LA_n",
+     "LA_n"
+    ],
+    [
+     "share",
+     "LA_s",
+     "LA_n",
+     "LA_a"
+    ],
+    [
+     "sum",
+     "MA_a",
+     "MA_a"
+    ],
+    [
+     "sum",
+     "MD_a",
+     "MD_a"
+    ],
+    [
+     "sum",
+     "MD_n",
+     "MD_n"
+    ],
+    [
+     "share",
+     "MD_s",
+     "MD_n",
+     "MD_a"
+    ],
+    [
+     "sum",
+     "ME_a",
+     "ME_a"
+    ],
+    [
+     "sum",
+     "MI_a",
+     "MI_a"
+    ],
+    [
+     "sum",
+     "MI_n",
+     "MI_n"
+    ],
+    [
+     "share",
+     "MI_s",
+     "MI_n",
+     "MI_a"
+    ],
+    [
+     "sum",
+     "MN_a",
+     "MN_a"
+    ],
+    [
+     "sum",
+     "MN_n",
+     "MN_n"
+    ],
+    [
+     "share",
+     "MN_s",
+     "MN_n",
+     "MN_a"
+    ],
+    [
+     "sum",
+     "MO_a",
+     "MO_a"
+    ],
+    [
+     "sum",
+     "MO_n",
+     "MO_n"
+    ],
+    [
+     "share",
+     "MO_s",
+     "MO_n",
+     "MO_a"
+    ],
+    [
+     "sum",
+     "MS_a",
+     "MS_a"
+    ],
+    [
+     "sum",
+     "MS_n",
+     "MS_n"
+    ],
+    [
+     "share",
+     "MS_s",
+     "MS_n",
+     "MS_a"
+    ],
+    [
+     "sum",
+     "MT_a",
+     "MT_a"
+    ],
+    [
+     "sum",
+     "NC_a",
+     "NC_a"
+    ],
+    [
+     "sum",
+     "NC_n",
+     "NC_n"
+    ],
+    [
+     "share",
+     "NC_s",
+     "NC_n",
+     "NC_a"
+    ],
+    [
+     "sum",
+     "ND_a",
+     "ND_a"
+    ],
+    [
+     "sum",
+     "NE_a",
+     "NE_a"
+    ],
+    [
+     "sum",
+     "NE_n",
+     "NE_n"
+    ],
+    [
+     "share",
+     "NE_s",
+     "NE_n",
+     "NE_a"
+    ],
+    [
+     "sum",
+     "NH_a",
+     "NH_a"
+    ],
+    [
+     "sum",
+     "NH_n",
+     "NH_n"
+    ],
+    [
+     "share",
+     "NH_s",
+     "NH_n",
+     "NH_a"
+    ],
+    [
+     "sum",
+     "NJ_a",
+     "NJ_a"
+    ],
+    [
+     "sum",
+     "NJ_n",
+     "NJ_n"
+    ],
+    [
+     "share",
+     "NJ_s",
+     "NJ_n",
+     "NJ_a"
+    ],
+    [
+     "sum",
+     "NM_a",
+     "NM_a"
+    ],
+    [
+     "sum",
+     "NV_a",
+     "NV_a"
+    ],
+    [
+     "sum",
+     "NY_a",
+     "NY_a"
+    ],
+    [
+     "sum",
+     "NY_n",
+     "NY_n"
+    ],
+    [
+     "share",
+     "NY_s",
+     "NY_n",
+     "NY_a"
+    ],
+    [
+     "sum",
+     "OH_a",
+     "OH_a"
+    ],
+    [
+     "sum",
+     "OH_n",
+     "OH_n"
+    ],
+    [
+     "share",
+     "OH_s",
+     "OH_n",
+     "OH_a"
+    ],
+    [
+     "sum",
+     "OK_a",
+     "OK_a"
+    ],
+    [
+     "sum",
+     "OR_a",
+     "OR_a"
+    ],
+    [
+     "sum",
+     "PA_a",
+     "PA_a"
+    ],
+    [
+     "sum",
+     "PA_n",
+     "PA_n"
+    ],
+    [
+     "share",
+     "PA_s",
+     "PA_n",
+     "PA_a"
+    ],
+    [
+     "sum",
+     "RI_a",
+     "RI_a"
+    ],
+    [
+     "sum",
+     "SC_a",
+     "SC_a"
+    ],
+    [
+     "sum",
+     "SC_n",
+     "SC_n"
+    ],
+    [
+     "share",
+     "SC_s",
+     "SC_n",
+     "SC_a"
+    ],
+    [
+     "sum",
+     "SD_a",
+     "SD_a"
+    ],
+    [
+     "sum",
+     "TN_a",
+     "TN_a"
+    ],
+    [
+     "sum",
+     "TN_n",
+     "TN_n"
+    ],
+    [
+     "share",
+     "TN_s",
+     "TN_n",
+     "TN_a"
+    ],
+    [
+     "sum",
+     "TX_a",
+     "TX_a"
+    ],
+    [
+     "sum",
+     "TX_n",
+     "TX_n"
+    ],
+    [
+     "share",
+     "TX_s",
+     "TX_n",
+     "TX_a"
+    ],
+    [
+     "sum",
+     "UT_a",
+     "UT_a"
+    ],
+    [
+     "sum",
+     "VA_a",
+     "VA_a"
+    ],
+    [
+     "sum",
+     "VA_n",
+     "VA_n"
+    ],
+    [
+     "share",
+     "VA_s",
+     "VA_n",
+     "VA_a"
+    ],
+    [
+     "sum",
+     "VT_a",
+     "VT_a"
+    ],
+    [
+     "sum",
+     "WA_a",
+     "WA_a"
+    ],
+    [
+     "sum",
+     "WA_n",
+     "WA_n"
+    ],
+    [
+     "share",
+     "WA_s",
+     "WA_n",
+     "WA_a"
+    ],
+    [
+     "sum",
+     "WI_a",
+     "WI_a"
+    ],
+    [
+     "sum",
+     "WI_n",
+     "WI_n"
+    ],
+    [
+     "share",
+     "WI_s",
+     "WI_n",
+     "WI_a"
+    ],
+    [
+     "sum",
+     "WV_a",
+     "WV_a"
+    ],
+    [
+     "sum",
+     "WY_a",
+     "WY_a"
+    ],
+    [
+     "sum",
+     "US_a",
+     "US_a"
+    ],
+    [
+     "sum",
+     "US_n",
+     "US_n"
+    ],
+    [
+     "share",
+     "US_s",
+     "US_n",
+     "US_a"
+    ]
+   ],
+   "tables": [
+    "eia_state_generation_monthly"
+   ],
+   "careful": "EIA-923 net generation, all sectors, by state, 2025: nuclear (NUC) over all sources (ALL). Made in the state, not used there. A state with no nuclear row made none.",
+   "note": ""
+  },
+  {
+   "id": "q192",
+   "question": "How much of the country's solar power comes from rooftops, and has that share grown or shrunk?",
+   "status": "answered",
+   "sentence": "January to September 2026, rooftops (small-scale solar) made 22% of the country's solar power: 83 million MWh of 371 million. In 2016, 35%; the highest share held, 39% in 2014. Rooftops made 5.6 times their 2016 output, farms 10.4 times.",
+   "figures": {
+    "DPV_2014": 8709911.04,
+    "SUN_2014": 13562723.83,
+    "ALL_2014": 22272634.87,
+    "roof_2014": 39.105885275081505,
+    "DPV_2015": 11045547.52,
+    "SUN_2015": 19683767.53,
+    "ALL_2015": 30729315.05,
+    "roof_2015": 35.944659039837596,
+    "DPV_2016": 14836317.73,
+    "SUN_2016": 27672229.05,
+    "ALL_2016": 42508546.78,
+    "roof_2016": 34.901964084503575,
+    "DPV_2017": 18967388.32,
+    "SUN_2017": 42393438.5,
+    "ALL_2017": 61360826.82,
+    "roof_2017": 30.911233278587037,
+    "DPV_2018": 23467343.92,
+    "SUN_2018": 52003218.88,
+    "ALL_2018": 75470562.8,
+    "roof_2018": 31.094698448439296,
+    "DPV_2019": 27850608.15,
+    "SUN_2019": 58026287.6,
+    "ALL_2019": 85876895.75,
+    "roof_2019": 32.43085105343948,
+    "DPV_2020": 33036501.49,
+    "SUN_2020": 71255588.31,
+    "ALL_2020": 104292089.8,
+    "roof_2020": 31.676900475725244,
+    "DPV_2021": 39113984.08,
+    "SUN_2021": 92104243.54,
+    "ALL_2021": 131218227.62,
+    "roof_2021": 29.80834659135293,
+    "DPV_2022": 48526483.38,
+    "SUN_2022": 116670737.87,
+    "ALL_2022": 165197221.25,
+    "roof_2022": 29.374878713342767,
+    "DPV_2023": 57898564.44,
+    "SUN_2023": 131851018.89999999,
+    "ALL_2023": 189749583.34,
+    "roof_2023": 30.51314444061535,
+    "DPV_2024": 66804753.17,
+    "SUN_2024": 173563914.78,
+    "ALL_2024": 240368667.95,
+    "roof_2024": 27.79262111811358,
+    "DPV_2025": 74002943.62,
+    "SUN_2025": 241315773.67,
+    "ALL_2025": 315318717.29,
+    "roof_2025": 23.469251764061685,
+    "DPV_2026": 83051073.52,
+    "SUN_2026": 288377155.65999997,
+    "ALL_2026": 371428229.18,
+    "roof_2026": 22.35992501252567,
+    "first_year": "2014",
+    "highest_year": "2014"
+   },
+   "spec": [
+    [
+     "sum",
+     "DPV_2014",
+     "DPV_2014"
+    ],
+    [
+     "sum",
+     "SUN_2014",
+     "SUN_2014"
+    ],
+    [
+     "sum",
+     "ALL_2014",
+     "ALL_2014"
+    ],
+    [
+     "share",
+     "roof_2014",
+     "DPV_2014",
+     "ALL_2014"
+    ],
+    [
+     "sum",
+     "DPV_2015",
+     "DPV_2015"
+    ],
+    [
+     "sum",
+     "SUN_2015",
+     "SUN_2015"
+    ],
+    [
+     "sum",
+     "ALL_2015",
+     "ALL_2015"
+    ],
+    [
+     "share",
+     "roof_2015",
+     "DPV_2015",
+     "ALL_2015"
+    ],
+    [
+     "sum",
+     "DPV_2016",
+     "DPV_2016"
+    ],
+    [
+     "sum",
+     "SUN_2016",
+     "SUN_2016"
+    ],
+    [
+     "sum",
+     "ALL_2016",
+     "ALL_2016"
+    ],
+    [
+     "share",
+     "roof_2016",
+     "DPV_2016",
+     "ALL_2016"
+    ],
+    [
+     "sum",
+     "DPV_2017",
+     "DPV_2017"
+    ],
+    [
+     "sum",
+     "SUN_2017",
+     "SUN_2017"
+    ],
+    [
+     "sum",
+     "ALL_2017",
+     "ALL_2017"
+    ],
+    [
+     "share",
+     "roof_2017",
+     "DPV_2017",
+     "ALL_2017"
+    ],
+    [
+     "sum",
+     "DPV_2018",
+     "DPV_2018"
+    ],
+    [
+     "sum",
+     "SUN_2018",
+     "SUN_2018"
+    ],
+    [
+     "sum",
+     "ALL_2018",
+     "ALL_2018"
+    ],
+    [
+     "share",
+     "roof_2018",
+     "DPV_2018",
+     "ALL_2018"
+    ],
+    [
+     "sum",
+     "DPV_2019",
+     "DPV_2019"
+    ],
+    [
+     "sum",
+     "SUN_2019",
+     "SUN_2019"
+    ],
+    [
+     "sum",
+     "ALL_2019",
+     "ALL_2019"
+    ],
+    [
+     "share",
+     "roof_2019",
+     "DPV_2019",
+     "ALL_2019"
+    ],
+    [
+     "sum",
+     "DPV_2020",
+     "DPV_2020"
+    ],
+    [
+     "sum",
+     "SUN_2020",
+     "SUN_2020"
+    ],
+    [
+     "sum",
+     "ALL_2020",
+     "ALL_2020"
+    ],
+    [
+     "share",
+     "roof_2020",
+     "DPV_2020",
+     "ALL_2020"
+    ],
+    [
+     "sum",
+     "DPV_2021",
+     "DPV_2021"
+    ],
+    [
+     "sum",
+     "SUN_2021",
+     "SUN_2021"
+    ],
+    [
+     "sum",
+     "ALL_2021",
+     "ALL_2021"
+    ],
+    [
+     "share",
+     "roof_2021",
+     "DPV_2021",
+     "ALL_2021"
+    ],
+    [
+     "sum",
+     "DPV_2022",
+     "DPV_2022"
+    ],
+    [
+     "sum",
+     "SUN_2022",
+     "SUN_2022"
+    ],
+    [
+     "sum",
+     "ALL_2022",
+     "ALL_2022"
+    ],
+    [
+     "share",
+     "roof_2022",
+     "DPV_2022",
+     "ALL_2022"
+    ],
+    [
+     "sum",
+     "DPV_2023",
+     "DPV_2023"
+    ],
+    [
+     "sum",
+     "SUN_2023",
+     "SUN_2023"
+    ],
+    [
+     "sum",
+     "ALL_2023",
+     "ALL_2023"
+    ],
+    [
+     "share",
+     "roof_2023",
+     "DPV_2023",
+     "ALL_2023"
+    ],
+    [
+     "sum",
+     "DPV_2024",
+     "DPV_2024"
+    ],
+    [
+     "sum",
+     "SUN_2024",
+     "SUN_2024"
+    ],
+    [
+     "sum",
+     "ALL_2024",
+     "ALL_2024"
+    ],
+    [
+     "share",
+     "roof_2024",
+     "DPV_2024",
+     "ALL_2024"
+    ],
+    [
+     "sum",
+     "DPV_2025",
+     "DPV_2025"
+    ],
+    [
+     "sum",
+     "SUN_2025",
+     "SUN_2025"
+    ],
+    [
+     "sum",
+     "ALL_2025",
+     "ALL_2025"
+    ],
+    [
+     "share",
+     "roof_2025",
+     "DPV_2025",
+     "ALL_2025"
+    ],
+    [
+     "sum",
+     "DPV_2026",
+     "DPV_2026"
+    ],
+    [
+     "sum",
+     "SUN_2026",
+     "SUN_2026"
+    ],
+    [
+     "sum",
+     "ALL_2026",
+     "ALL_2026"
+    ],
+    [
+     "share",
+     "roof_2026",
+     "DPV_2026",
+     "ALL_2026"
+    ]
+   ],
+   "tables": [
+    "eia_state_generation_monthly"
+   ],
+   "careful": "EIA-923 net generation, US, MWh, January to September of each year from 2014: small-scale solar (DPV, EIA's estimate for panels under 1 MW, on roofs mostly) against utility-scale solar (SUN). Share = small-scale over the two together.",
+   "note": ""
+  },
+  {
+   "id": "q193",
+   "question": "At what hour of the day do Texas's grid batteries charge, and at what hour do they give power back?",
+   "status": "answered",
+   "sentence": "In 2026 Texas's batteries took the most power from 10:00 to 11:00 Central (4.3 GW on average) and gave the most from 20:00 to 21:00 (4.7 GW). They charged on average in the hours starting 0:00, 1:00, 2:00, 3:00, 4:00, 8:00, 9:00, 10:00, 11:00, 12:00, 13:00, 14:00, 15:00, 16:00, 23:00; from midnight to 6 am they took 764 MW on average.",
+   "figures": {
+    "m00": -693.6522988505748,
+    "m01": -1114.919770773639,
+    "m02": -1274.7723342939482,
+    "m03": -1114.7729885057472,
+    "m04": -604.6091954022988,
+    "m05": 219.3764367816092,
+    "m06": 1641.9913793103449,
+    "m07": 1409.5229885057472,
+    "m08": -1803.5459770114942,
+    "m09": -4232.675287356322,
+    "m10": -4292.091954022989,
+    "m11": -3167.2787356321837,
+    "m12": -2215.551724137931,
+    "m13": -1676.91091954023,
+    "m14": -1449.7011494252874,
+    "m15": -1119.2183908045977,
+    "m16": -338.14080459770116,
+    "m17": 1067.0086206896551,
+    "m18": 2595.080459770115,
+    "m19": 4631.252873563219,
+    "m20": 4679.4885057471265,
+    "m21": 2691.609195402299,
+    "m22": 725.3103448275862,
+    "m23": -349.82758620689657,
+    "n00": 348,
+    "most_charging_hour": 10,
+    "most_giving_hour": 20,
+    "charging_hours": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     23
+    ],
+    "night_0_6_mean": -763.8916918407664
+   },
+   "spec": [
+    [
+     "mean",
+     "m00",
+     "h00"
+    ],
+    [
+     "mean",
+     "m01",
+     "h01"
+    ],
+    [
+     "mean",
+     "m02",
+     "h02"
+    ],
+    [
+     "mean",
+     "m03",
+     "h03"
+    ],
+    [
+     "mean",
+     "m04",
+     "h04"
+    ],
+    [
+     "mean",
+     "m05",
+     "h05"
+    ],
+    [
+     "mean",
+     "m06",
+     "h06"
+    ],
+    [
+     "mean",
+     "m07",
+     "h07"
+    ],
+    [
+     "mean",
+     "m08",
+     "h08"
+    ],
+    [
+     "mean",
+     "m09",
+     "h09"
+    ],
+    [
+     "mean",
+     "m10",
+     "h10"
+    ],
+    [
+     "mean",
+     "m11",
+     "h11"
+    ],
+    [
+     "mean",
+     "m12",
+     "h12"
+    ],
+    [
+     "mean",
+     "m13",
+     "h13"
+    ],
+    [
+     "mean",
+     "m14",
+     "h14"
+    ],
+    [
+     "mean",
+     "m15",
+     "h15"
+    ],
+    [
+     "mean",
+     "m16",
+     "h16"
+    ],
+    [
+     "mean",
+     "m17",
+     "h17"
+    ],
+    [
+     "mean",
+     "m18",
+     "h18"
+    ],
+    [
+     "mean",
+     "m19",
+     "h19"
+    ],
+    [
+     "mean",
+     "m20",
+     "h20"
+    ],
+    [
+     "mean",
+     "m21",
+     "h21"
+    ],
+    [
+     "mean",
+     "m22",
+     "h22"
+    ],
+    [
+     "mean",
+     "m23",
+     "h23"
+    ],
+    [
+     "count",
+     "n00",
+     "h00"
+    ]
+   ],
+   "tables": [
+    "eia930_region_fuel_hourly"
+   ],
+   "careful": "EIA-930 hourly net generation from storage, EIA's Texas region (ERCOT), MW, 1 January to 14 December 2026 (Central time days), the mean of each hour of the day named by its start in Central time. Below zero the batteries take power (charge), above zero they give it.",
+   "note": ""
+  },
+  {
+   "id": "q194",
+   "question": "How much of the crude oil America's refineries run comes from abroad, against ten years ago?",
+   "status": "answered",
+   "sentence": "In 2026 the US imported 6.2 million barrels of crude a day, 37% of the 16.7 million its refineries ran; net of crude exports, 12%. In 2016: imports 49% of the 16.2 million run, net 46%.",
+   "figures": {
+    "imp16": 7899.207547169812,
+    "run16": 16242.66037735849,
+    "net16": 7414.132075471698,
+    "imp_share16": 48.63247376754203,
+    "net_share16": 45.64604506418574,
+    "n16": 53,
+    "imp26": 6163.104166666667,
+    "run26": 16706.979166666668,
+    "net26": 1964.2083333333333,
+    "imp_share26": 36.88939876673296,
+    "net_share26": 11.75681320805302,
+    "n26": 48
+   },
+   "spec": [
+    [
+     "mean",
+     "imp16",
+     "imp16"
+    ],
+    [
+     "mean",
+     "run16",
+     "run16"
+    ],
+    [
+     "mean",
+     "net16",
+     "net16"
+    ],
+    [
+     "share",
+     "imp_share16",
+     "imp16",
+     "run16"
+    ],
+    [
+     "share",
+     "net_share16",
+     "net16",
+     "run16"
+    ],
+    [
+     "count",
+     "n16",
+     "run16"
+    ],
+    [
+     "mean",
+     "imp26",
+     "imp26"
+    ],
+    [
+     "mean",
+     "run26",
+     "run26"
+    ],
+    [
+     "mean",
+     "net26",
+     "net26"
+    ],
+    [
+     "share",
+     "imp_share26",
+     "imp26",
+     "run26"
+    ],
+    [
+     "share",
+     "net_share26",
+     "net26",
+     "run26"
+    ],
+    [
+     "count",
+     "n26",
+     "run26"
+    ]
+   ],
+   "tables": [
+    "eia_petroleum_supply_weekly"
+   ],
+   "careful": "EIA weekly estimates, thousand barrels a day, the plain mean of the weeks dated in 2016 and in 2026 (to 2026-11-27): imports of crude oil (WCRIMUS2) and net imports (WCRNTUS2) against refiners' net input of crude oil (WCRRIUS2). A share of imports over input, not the share of each barrel run: some imported crude is stored or sent on.",
+   "note": ""
+  },
+  {
+   "id": "q195",
+   "question": "Does the US send more gasoline abroad than it buys from abroad?",
+   "status": "refused",
+   "sentence": "Refused: no table of the warehouse holds exports of gasoline. eia_petroleum_supply_weekly holds imports of finished motor gasoline (W_EPM0F_IM0_NUS-Z00_MBBLD) but exports only of all petroleum products together (WRPEXUS2), crude oil and distillate; eia_product_supplied_monthly holds use, not trade. The two sides of gasoline's trade cannot be set side by side. q137 answered the trade of all products.",
+   "figures": {},
+   "spec": [],
+   "tables": [
+    "eia_petroleum_supply_weekly",
+    "eia_product_supplied_monthly"
+   ],
+   "careful": "",
+   "note": ""
+  },
+  {
+   "id": "q196",
+   "question": "Did the US send more crude oil abroad in 2026 than in any year before?",
+   "status": "answered",
+   "sentence": "No: 4.20 million barrels a day in 2026 (to 2026-11-27), +8.6% on 2025; rank 2 of the 17 years from 2010 (the most: 2023, 4.21 million). In 2010: 33 thousand barrels a day.",
+   "figures": {
+    "y2010": 33.132075471698116,
+    "y2011": 34.71153846153846,
+    "y2012": 39.5,
+    "y2013": 50.42307692307692,
+    "y2014": 224.07692307692307,
+    "y2015": 493.65384615384613,
+    "y2016": 485.07547169811323,
+    "y2017": 977.6730769230769,
+    "y2018": 1960.1153846153845,
+    "y2019": 2971.3076923076924,
+    "y2020": 3079.25,
+    "y2021": 2907.264150943396,
+    "y2022": 3532.0384615384614,
+    "y2023": 4207.307692307692,
+    "y2024": 4090.75,
+    "y2025": 3865.3653846153848,
+    "y2026": 4198.895833333333,
+    "n2010": 53,
+    "n2011": 52,
+    "n2012": 52,
+    "n2013": 52,
+    "n2014": 52,
+    "n2015": 52,
+    "n2016": 53,
+    "n2017": 52,
+    "n2018": 52,
+    "n2019": 52,
+    "n2020": 52,
+    "n2021": 53,
+    "n2022": 52,
+    "n2023": 52,
+    "n2024": 52,
+    "n2025": 52,
+    "n2026": 48,
+    "pct25": 8.628691353356643,
+    "wk_max": 6438.0,
+    "wk_max_at": "2026-04-24",
+    "rank_2026": 2,
+    "years": 17,
+    "best_year": "2023"
+   },
+   "spec": [
+    [
+     "mean",
+     "y2010",
+     "y2010"
+    ],
+    [
+     "mean",
+     "y2011",
+     "y2011"
+    ],
+    [
+     "mean",
+     "y2012",
+     "y2012"
+    ],
+    [
+     "mean",
+     "y2013",
+     "y2013"
+    ],
+    [
+     "mean",
+     "y2014",
+     "y2014"
+    ],
+    [
+     "mean",
+     "y2015",
+     "y2015"
+    ],
+    [
+     "mean",
+     "y2016",
+     "y2016"
+    ],
+    [
+     "mean",
+     "y2017",
+     "y2017"
+    ],
+    [
+     "mean",
+     "y2018",
+     "y2018"
+    ],
+    [
+     "mean",
+     "y2019",
+     "y2019"
+    ],
+    [
+     "mean",
+     "y2020",
+     "y2020"
+    ],
+    [
+     "mean",
+     "y2021",
+     "y2021"
+    ],
+    [
+     "mean",
+     "y2022",
+     "y2022"
+    ],
+    [
+     "mean",
+     "y2023",
+     "y2023"
+    ],
+    [
+     "mean",
+     "y2024",
+     "y2024"
+    ],
+    [
+     "mean",
+     "y2025",
+     "y2025"
+    ],
+    [
+     "mean",
+     "y2026",
+     "y2026"
+    ],
+    [
+     "count",
+     "n2010",
+     "y2010"
+    ],
+    [
+     "count",
+     "n2011",
+     "y2011"
+    ],
+    [
+     "count",
+     "n2012",
+     "y2012"
+    ],
+    [
+     "count",
+     "n2013",
+     "y2013"
+    ],
+    [
+     "count",
+     "n2014",
+     "y2014"
+    ],
+    [
+     "count",
+     "n2015",
+     "y2015"
+    ],
+    [
+     "count",
+     "n2016",
+     "y2016"
+    ],
+    [
+     "count",
+     "n2017",
+     "y2017"
+    ],
+    [
+     "count",
+     "n2018",
+     "y2018"
+    ],
+    [
+     "count",
+     "n2019",
+     "y2019"
+    ],
+    [
+     "count",
+     "n2020",
+     "y2020"
+    ],
+    [
+     "count",
+     "n2021",
+     "y2021"
+    ],
+    [
+     "count",
+     "n2022",
+     "y2022"
+    ],
+    [
+     "count",
+     "n2023",
+     "y2023"
+    ],
+    [
+     "count",
+     "n2024",
+     "y2024"
+    ],
+    [
+     "count",
+     "n2025",
+     "y2025"
+    ],
+    [
+     "count",
+     "n2026",
+     "y2026"
+    ],
+    [
+     "pct",
+     "pct25",
+     "y2026",
+     "y2025"
+    ],
+    [
+     "max",
+     "wk_max",
+     "y2026"
+    ],
+    [
+     "argmax",
+     "wk_max_at",
+     "y2026"
+    ]
+   ],
+   "tables": [
+    "eia_petroleum_supply_weekly"
+   ],
+   "careful": "EIA weekly estimates of US crude oil exports (WCREXUS2), thousand barrels a day, the plain mean of the weeks dated in each year from 2010 (the table's first year) to 2026 (to 2026-11-27). Weekly figures are EIA's estimates, later revised in its monthly data.",
+   "note": ""
+  },
+  {
+   "id": "q197",
+   "question": "When the clocks went back on 1 November, did the country's evening peak come an hour earlier?",
+   "status": "answered",
+   "sentence": "No: the lower 48's evening peak came at 19:00 to 20:00 Eastern clock time in the fortnight before, at 19:00 to 20:00 in the fortnight after (475 GW before, 479 GW after). From 5 to 6 pm output rose +0.1%, from noon to 1 pm +1.9%.",
+   "figures": {
+    "B00": 408750.0,
+    "B01": 394854.45454545453,
+    "B02": 384276.0,
+    "B03": 378857.9090909091,
+    "B04": 377986.9090909091,
+    "B05": 384709.0909090909,
+    "B06": 402122.45454545453,
+    "B07": 420375.9090909091,
+    "B08": 430916.0909090909,
+    "B09": 435599.36363636365,
+    "B10": 438009.0909090909,
+    "B11": 438966.8181818182,
+    "B12": 440230.0,
+    "B13": 440897.2,
+    "B14": 444924.3,
+    "B15": 451428.8,
+    "B16": 459895.1,
+    "B17": 468224.2,
+    "B18": 474775.2,
+    "B19": 475195.1,
+    "B20": 473584.7,
+    "B21": 463759.3,
+    "B22": 446729.6,
+    "B23": 427096.5,
+    "A00": 417437.7,
+    "A01": 405461.5,
+    "A02": 396915.6,
+    "A03": 393067.2,
+    "A04": 392889.8,
+    "A05": 398741.1,
+    "A06": 414642.6,
+    "A07": 431494.7,
+    "A08": 442979.4,
+    "A09": 448456.9,
+    "A10": 448811.7,
+    "A11": 448468.5,
+    "A12": 448567.9,
+    "A13": 449099.1,
+    "A14": 450543.9,
+    "A15": 451298.8888888889,
+    "A16": 458983.3,
+    "A17": 468567.3,
+    "A18": 476924.3,
+    "A19": 478606.5,
+    "A20": 473784.3,
+    "A21": 463258.9,
+    "A22": 449183.0,
+    "A23": 433360.2,
+    "nb17": 10,
+    "na17": 10,
+    "evening_peak_before": 19,
+    "evening_peak_after": 19,
+    "peak_before_mw": 475195.1,
+    "peak_after_mw": 478606.5,
+    "h17_change_pct": 0.07327686181106685,
+    "h12_change_pct": 1.893987233945893
+   },
+   "spec": [
+    [
+     "mean",
+     "B00",
+     "b00"
+    ],
+    [
+     "mean",
+     "B01",
+     "b01"
+    ],
+    [
+     "mean",
+     "B02",
+     "b02"
+    ],
+    [
+     "mean",
+     "B03",
+     "b03"
+    ],
+    [
+     "mean",
+     "B04",
+     "b04"
+    ],
+    [
+     "mean",
+     "B05",
+     "b05"
+    ],
+    [
+     "mean",
+     "B06",
+     "b06"
+    ],
+    [
+     "mean",
+     "B07",
+     "b07"
+    ],
+    [
+     "mean",
+     "B08",
+     "b08"
+    ],
+    [
+     "mean",
+     "B09",
+     "b09"
+    ],
+    [
+     "mean",
+     "B10",
+     "b10"
+    ],
+    [
+     "mean",
+     "B11",
+     "b11"
+    ],
+    [
+     "mean",
+     "B12",
+     "b12"
+    ],
+    [
+     "mean",
+     "B13",
+     "b13"
+    ],
+    [
+     "mean",
+     "B14",
+     "b14"
+    ],
+    [
+     "mean",
+     "B15",
+     "b15"
+    ],
+    [
+     "mean",
+     "B16",
+     "b16"
+    ],
+    [
+     "mean",
+     "B17",
+     "b17"
+    ],
+    [
+     "mean",
+     "B18",
+     "b18"
+    ],
+    [
+     "mean",
+     "B19",
+     "b19"
+    ],
+    [
+     "mean",
+     "B20",
+     "b20"
+    ],
+    [
+     "mean",
+     "B21",
+     "b21"
+    ],
+    [
+     "mean",
+     "B22",
+     "b22"
+    ],
+    [
+     "mean",
+     "B23",
+     "b23"
+    ],
+    [
+     "mean",
+     "A00",
+     "a00"
+    ],
+    [
+     "mean",
+     "A01",
+     "a01"
+    ],
+    [
+     "mean",
+     "A02",
+     "a02"
+    ],
+    [
+     "mean",
+     "A03",
+     "a03"
+    ],
+    [
+     "mean",
+     "A04",
+     "a04"
+    ],
+    [
+     "mean",
+     "A05",
+     "a05"
+    ],
+    [
+     "mean",
+     "A06",
+     "a06"
+    ],
+    [
+     "mean",
+     "A07",
+     "a07"
+    ],
+    [
+     "mean",
+     "A08",
+     "a08"
+    ],
+    [
+     "mean",
+     "A09",
+     "a09"
+    ],
+    [
+     "mean",
+     "A10",
+     "a10"
+    ],
+    [
+     "mean",
+     "A11",
+     "a11"
+    ],
+    [
+     "mean",
+     "A12",
+     "a12"
+    ],
+    [
+     "mean",
+     "A13",
+     "a13"
+    ],
+    [
+     "mean",
+     "A14",
+     "a14"
+    ],
+    [
+     "mean",
+     "A15",
+     "a15"
+    ],
+    [
+     "mean",
+     "A16",
+     "a16"
+    ],
+    [
+     "mean",
+     "A17",
+     "a17"
+    ],
+    [
+     "mean",
+     "A18",
+     "a18"
+    ],
+    [
+     "mean",
+     "A19",
+     "a19"
+    ],
+    [
+     "mean",
+     "A20",
+     "a20"
+    ],
+    [
+     "mean",
+     "A21",
+     "a21"
+    ],
+    [
+     "mean",
+     "A22",
+     "a22"
+    ],
+    [
+     "mean",
+     "A23",
+     "a23"
+    ],
+    [
+     "count",
+     "nb17",
+     "b17"
+    ],
+    [
+     "count",
+     "na17",
+     "a17"
+    ]
+   ],
+   "tables": [
+    "eia930_region_hourly"
+   ],
+   "careful": "EIA-930 hourly net generation, EIA's 13 regions of the lower 48 summed, MW, only hours in which all 13 report; each hour named by its start in Eastern clock time. Net generation stands for use: the table's demand is held for 8 of the 13 regions in these weeks, and power made in the lower 48 differs from power used by its trade with Canada and Mexico. Two weeks before the change (18 to 31 October 2026, 253 hours) and two after (2 to 15 November, 239 hours); 1 November is left out. The mean of each clock hour; the evening peak is the highest mean from 3 pm on. Weather also moved between the two fortnights.",
+   "note": ""
+  },
+  {
+   "id": "q198",
+   "question": "Did the lower 48 use more electricity in the first two weeks of this December than in the same days of last December?",
+   "status": "answered",
+   "sentence": "No: 1 to 13 December 2026 the lower 48 used 147.5 million MWh, against 158.2 million on the same days of 2025 (-6.8%). The busiest day: 2026-12-08 (11.7 million MWh), against 2025-12-04 (12.6 million).",
+   "figures": {
+    "y25": 158188742.0,
+    "y26": 147479054.0,
+    "pct": -6.770196073750934,
+    "n25": 13,
+    "n26": 13,
+    "max25": 12599682.0,
+    "max26": 11736641.0,
+    "max25_at": "2025-12-04",
+    "max26_at": "2026-12-08"
+   },
+   "spec": [
+    [
+     "sum",
+     "y25",
+     "y25"
+    ],
+    [
+     "sum",
+     "y26",
+     "y26"
+    ],
+    [
+     "pct",
+     "pct",
+     "y26",
+     "y25"
+    ],
+    [
+     "count",
+     "n25",
+     "y25"
+    ],
+    [
+     "count",
+     "n26",
+     "y26"
+    ],
+    [
+     "max",
+     "max25",
+     "y25"
+    ],
+    [
+     "max",
+     "max26",
+     "y26"
+    ],
+    [
+     "argmax",
+     "max25_at",
+     "y25"
+    ],
+    [
+     "argmax",
+     "max26_at",
+     "y26"
+    ]
+   ],
+   "tables": [
+    "eia930_daily_demand"
+   ],
+   "careful": "EIA-930 daily demand of the lower 48 (US48), MWh, each day as EIA counts it (the Eastern day), 1 to 13 December of 2025 and 2026 (2026-12-13 is the newest day held). Weather made much of any difference; the table holds no temperature. 1 December 2025 was a Monday, 1 December 2026 a Tuesday.",
+   "note": ""
+  },
+  {
+   "id": "q199",
+   "question": "Is any new nuclear reactor planned to switch on in the US?",
+   "status": "answered",
+   "sentence": "Planned, none under construction: 5 units, 4,968 MW, the first Kemmerer Unit 1, WY (500 MW; EIA status L, regulatory approvals pending, not under construction), planned for 2030-12; then Project Matador Nuclear (TX), 4 units from 2031-12, status P. Not running but not retired: Palisades (MI, OA); Crane Clean Energy Center (PA, OS).",
+   "figures": {
+    "n_planned": 5,
+    "mw_planned": 4968.0,
+    "n_back": 2,
+    "mw_back": 1792.6,
+    "earliest": "2030-12",
+    "earliest_name": "Kemmerer Unit 1; WY",
+    "under_construction": 0,
+    "not_running": [
+     "Palisades; OA",
+     "Crane Clean Energy Center; OS"
+    ]
+   },
+   "spec": [
+    [
+     "count",
+     "n_planned",
+     "planned"
+    ],
+    [
+     "sum",
+     "mw_planned",
+     "planned"
+    ],
+    [
+     "count",
+     "n_back",
+     "not_running"
+    ],
+    [
+     "sum",
+     "mw_back",
+     "not_running"
+    ]
+   ],
+   "tables": [
+    "eia860m_planned_generators",
+    "eia860m_operating_generators"
+   ],
+   "careful": "EIA-860M of 2026-10, planned generators whose technology is Nuclear, with EIA's status and planned month; and the nuclear units of the operating sheet whose status is not OP. EIA's status P: planned, regulatory approvals not begun; L: approvals pending, not under construction. A planned date is the owner's, not a promise.",
+   "note": ""
+  },
+  {
+   "id": "q200",
+   "question": "Is natural gas at the main trading hub dearer this December than last?",
+   "status": "answered",
+   "sentence": "No: $2.88 per million Btu on average over the 6 trading days of 1 to 8 December 2026, against $5.01 on the same days of 2025 (-43%). The dearest day so far: $3.14 (2026-12-01). December 2025 as a whole averaged $4.26.",
+   "figures": {
+    "d26": 2.875,
+    "d25": 5.006666666666667,
+    "pct": -42.57656458055925,
+    "n26": 6,
+    "n25": 6,
+    "max26": 3.14,
+    "max26_at": "2026-12-01",
+    "m25": 4.263809523809524,
+    "max_m25": 5.19
+   },
+   "spec": [
+    [
+     "mean",
+     "d26",
+     "d26"
+    ],
+    [
+     "mean",
+     "d25",
+     "d25"
+    ],
+    [
+     "pct",
+     "pct",
+     "d26",
+     "d25"
+    ],
+    [
+     "count",
+     "n26",
+     "d26"
+    ],
+    [
+     "count",
+     "n25",
+     "d25"
+    ],
+    [
+     "max",
+     "max26",
+     "d26"
+    ],
+    [
+     "argmax",
+     "max26_at",
+     "d26"
+    ],
+    [
+     "mean",
+     "m25",
+     "m25"
+    ],
+    [
+     "max",
+     "max_m25",
+     "m25"
+    ]
+   ],
+   "tables": [
+    "eia_fuel_spot_prices"
+   ],
+   "careful": "EIA daily Henry Hub natural gas spot price, USD per million Btu, the trading days of 1 to 8 December 2026 and of the same span of 2025 (and all of December 2025). A wholesale price at one hub in Louisiana; homes pay a delivered price that follows it months later and in part.",
+   "note": ""
+  }
+ ]
+}

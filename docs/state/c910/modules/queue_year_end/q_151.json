@@ -1,0 +1,5 @@
+[{"key": "pd03", "question": "How many battery storage requests were still active in SPP's interconnection queue at the end of 2025, and how many MW?"},
+ {"key": "now", "question": "How many battery storage requests are active in SPP's interconnection queue, and how many MW?"},
+ {"key": "y2024", "question": "How many battery storage requests were active in SPP's interconnection queue at the end of 2024?"},
+ {"key": "ercot", "question": "How many battery storage requests were active in ERCOT's interconnection queue at the end of 2025?"},
+ {"key": "inyear", "question": "How many battery storage requests were active in SPP's interconnection queue in 2025?"}]

@@ -1,0 +1,44 @@
+# Chain 920, q181: How many weeks in a row has a gallon of regular gasoline got cheaper, going into Christmas?
+# Built by docs/state/c920/answers/build_l.py, 2026-12-15T22:12:53Z
+# Careful: EIA weekly retail price of regular gasoline, US average, dollars a gallon, every week held (1990-08-20 to 2026-12-07). A week counts when its price is strictly below the week before. The csv rows of a run hold each week that fell (role streak or best_run); the week it fell from is role start. Before inflation.
+# eia_retail_fuel_prices: Rebuilt from the ERW archive by warehouse/archive/restore.py, as of run 20261210T065912Z-github (2026-12-10T06:59:12Z); that run's own header of the table follows
+# eia_retail_fuel_prices: Retrieved: 20261210T054300Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2
+# eia_retail_fuel_prices: Source: eia:petroleum/pri/gnd Gasoline and Diesel Fuel Update (retail prices), https://www.eia.gov/dnav/pet/pet_pri_gnd_dcus_nus_w.htm
+table,entity,variable,ts_utc,value,role,label
+eia_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2026-09-28T00:00:00Z,4.465,streak,2026-09-28
+eia_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2026-10-05T00:00:00Z,4.354,streak,2026-10-05
+eia_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2026-10-12T00:00:00Z,4.331,streak,2026-10-12
+eia_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2026-10-19T00:00:00Z,4.284,streak,2026-10-19
+eia_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2026-10-26T00:00:00Z,4.269,streak,2026-10-26
+eia_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2026-11-02T00:00:00Z,4.153,streak,2026-11-02
+eia_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2026-11-09T00:00:00Z,3.995,streak,2026-11-09
+eia_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2026-11-16T00:00:00Z,3.805,streak,2026-11-16
+eia_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2026-11-23T00:00:00Z,3.642,streak,2026-11-23
+eia_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2026-11-30T00:00:00Z,3.505,streak,2026-11-30
+eia_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2026-12-07T00:00:00Z,3.464,streak,2026-12-07
+eia_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2026-09-21T00:00:00Z,4.478,start,2026-09-21
+eia_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2026-12-07T00:00:00Z,3.464,now,2026-12-07
+eia_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,1995-06-12T00:00:00Z,1.196,best_run,1995-06-12
+eia_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,1995-06-19T00:00:00Z,1.189,best_run,1995-06-19
+eia_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,1995-06-26T00:00:00Z,1.182,best_run,1995-06-26
+eia_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,1995-07-03T00:00:00Z,1.175,best_run,1995-07-03
+eia_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,1995-07-10T00:00:00Z,1.165,best_run,1995-07-10
+eia_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,1995-07-17T00:00:00Z,1.153,best_run,1995-07-17
+eia_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,1995-07-24T00:00:00Z,1.144,best_run,1995-07-24
+eia_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,1995-07-31T00:00:00Z,1.132,best_run,1995-07-31
+eia_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,1995-08-07T00:00:00Z,1.127,best_run,1995-08-07
+eia_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,1995-08-14T00:00:00Z,1.125,best_run,1995-08-14
+eia_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,1995-08-21T00:00:00Z,1.124,best_run,1995-08-21
+eia_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,1995-08-28T00:00:00Z,1.117,best_run,1995-08-28
+eia_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,1995-09-04T00:00:00Z,1.113,best_run,1995-09-04
+eia_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,1995-09-11T00:00:00Z,1.111,best_run,1995-09-11
+eia_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,1995-09-18T00:00:00Z,1.11,best_run,1995-09-18
+eia_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,1995-09-25T00:00:00Z,1.109,best_run,1995-09-25
+eia_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,1995-10-02T00:00:00Z,1.105,best_run,1995-10-02
+eia_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,1995-10-09T00:00:00Z,1.097,best_run,1995-10-09
+eia_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,1995-10-16T00:00:00Z,1.087,best_run,1995-10-16
+eia_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,1995-10-23T00:00:00Z,1.079,best_run,1995-10-23
+eia_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,1995-10-30T00:00:00Z,1.068,best_run,1995-10-30
+eia_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,1995-11-06T00:00:00Z,1.065,best_run,1995-11-06
+eia_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,1995-11-13T00:00:00Z,1.063,best_run,1995-11-13
+eia_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,1995-11-20T00:00:00Z,1.06,best_run,1995-11-20
