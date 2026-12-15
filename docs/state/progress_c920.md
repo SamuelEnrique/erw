@@ -29,11 +29,16 @@ Energy Research Warehouse (ERW). Sessions 25000 to 25999 (25000 checked free: no
 - 12:23: the review page ranks both batches together: the map, diesel, Easter, the bill, gasoline, the shortest day, then five trade notes.
 - 12:22 to 12:25: the 66 tree-walking test files on 30d7a4e04: 937 pass, 32 skipped, the same 5 fail as before, none in a file this branch changes. Chain 900 had already landed C920-1 (`f471d27f7`, in main at d97b685b5); `git merge-tree` of the branch against that main: clean.
 - 12:25: row C920-2 pushed to main (`8a00dc00c`), naming 30d7a4e04. `freeze.py status` 0. Snapshots of the 29 live pages before (12:24:58) and after the deploy's `success` (12:29:00, taken 12:29:03): 0 differences (`runs/snapshots/c920-2-before`, `c920-2-after`, `runs/c920/snap2_compare.out`). Expected.
+- 12:31: Part F, twenty more questions (q61 to q80), committed before any table was opened for them (`83d2cc917`, `docs/state/c920/questions_f.md`).
+- 12:37: Part F answered: 19 of 20, q65 (California's negative prices) refused by name, since its hourly prices are only in tables whose verdict is unsettled (`4d11a6e7c`).
+- 12:39: route 2 recounts 103 figures by the csv module, 0 differ, after one tie mended in route 1: at 00:00 UTC on 15 May 2026 CAISO's clean output exactly equalled use (`4faeacc92`).
+- 12:41: round Y4 registered (`b31d8d023`), nine readers running.
+- 12:46: round Y4 scored (`feafe5f77`): the month bills peak and the gas price homes paid pass R4 3/3, and no reader would pass either on; Texas's batteries and West Texas below zero are trade notes, each passed on by 6 of 6 professionals; controls hold (Thanksgiving 3, negative 0). One true fault was found and mended: q70's count of states (CO and NM had been dropped by a 2026 filter, and Maine peaks in March). Route 2 now recounts 106 figures, 0 differ.
 
 ## Where things are
 
-- Questions and answers: `docs/state/c920/questions_40.md`, `questions_20.md`, `docs/state/c920/answers/` (`build.py`, `build20.py`, `answers.json`, `answers20.json`).
-- Reader rounds: `docs/reviews/yearend-2026-12-15/` (`round_y1.md`, `round_y2.md`, `round_y3.md`, `answers/`).
+- Questions and answers: `docs/state/c920/questions_40.md`, `questions_20.md`, `questions_f.md`, `docs/state/c920/answers/` (`build.py`, `build20.py`, `build_f.py`, `answers.json`, `answers20.json`, `answersF.json`).
+- Reader rounds: `docs/reviews/yearend-2026-12-15/` (`round_y1.md` to `round_y4.md`, `answers/`).
 - Scoring and the findings kept: `docs/state/c920/candidates.md`.
 - Specs and their builder: `motion/specs/posts/c920/`, `docs/state/c920/posts/build_specs.py`, `build_specs20.py`.
 - Stills, films, frames: `docs/research/motion/posts/c920/`. Film checks: `docs/state/c920/posts/film_checks.md`.
@@ -41,4 +46,5 @@ Energy Research Warehouse (ERW). Sessions 25000 to 25999 (25000 checked free: no
 
 ## Next
 
-- Then the next twenty questions (Part F), the same way, A to D.
+- Part F, C and D: specs and stills for the bill's peak month and the gas price, and for the trade note West Texas below zero; films for the three; checks and first-5-seconds agents; `candidates.md`, `film_checks.md` and the review page; then row C920-3 with snapshots.
+- Then a further twenty questions (Part G), the same way.
