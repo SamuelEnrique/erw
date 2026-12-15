@@ -629,6 +629,15 @@ class ProjectCostsApart(unittest.TestCase):
         self.assertEqual([e["date"] for e in out], sorted([e["date"] for e in out], reverse=True))
         self.assertTrue(any("not money raised" in x for x in lines))
 
+    def test_the_event_of_its_month_takes_the_cost(self):
+        """The writer of curtailment try 3 of chain 930: Cormorant's USD 600 million was lost when the row left the table."""
+        events = [{"date": "2026-05-12", "text": {"text": "Arevon began construction of its Cormorant project in Daly City, California.", "sources": ["S9"]}}]
+        rows, out = R.project_costs_apart([self._rows()[3]], events, lambda _: None)
+        self.assertEqual(rows, [])
+        self.assertEqual(len(out), 1)
+        self.assertEqual(out[0]["text"]["text"], "Arevon began construction of its Cormorant project in Daly City, California, at a project cost of USD 600 million.")
+        self.assertEqual(out[0]["text"]["sources"], ["S9", "S7"])
+
     def test_money_raised_stays(self):
         rows, out = R.project_costs_apart([self._rows()[1]], [], lambda _: None)
         self.assertEqual(len(rows), 1)

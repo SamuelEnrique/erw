@@ -5150,10 +5150,19 @@ def project_costs_apart(rounds, changed, log):
         company, date = str(row.get("company") or ""), str(row.get("date") or "")
         key = re.split(r"[\s,(]", company.strip(), maxsplit=1)[0]
         told = [e for e in events if e["date"][:7] == date[:7] and key and re.search(rf"\b{re.escape(key)}\b", e["text"]["text"])]
-        if told:
-            log(f"    capital {company}: its {kind[:40]!r} is a project's cost, not money raised; told in the event of {told[0]['date']}, the row is left out")
-            continue
         amount = row["amount"] if isinstance(row.get("amount"), str) else ""
+        if told:
+            e = told[0]
+            # chain 930 (the writer of curtailment try 3: Cormorant's USD 600 million left the table, and the event of its
+            # month did not carry it): the event takes the cost when its own line does not state it
+            figure = re.search(r"\d[\d,.]*", amount or "")
+            if amount and figure and figure.group(0) not in e["text"]["text"]:
+                e["text"] = dict(e["text"], text=e["text"]["text"].rstrip().rstrip(".") + f", at a project cost of {amount}.",
+                                 sources=list(dict.fromkeys(list(e["text"].get("sources") or []) + list(row.get("sources") or []))))
+                log(f"    capital {company}: its {kind[:40]!r} is a project's cost, not money raised; told in the event of {e['date']}, which now states the cost")
+            else:
+                log(f"    capital {company}: its {kind[:40]!r} is a project's cost, not money raised; told in the event of {e['date']}, the row is left out")
+            continue
         investors = row["investors"] if isinstance(row.get("investors"), str) else ""
         if not (amount and date):
             log(f"    capital {company}: its {kind[:40]!r} is a project's cost, not money raised; the row is left out")
