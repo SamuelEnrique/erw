@@ -1,0 +1,12 @@
+[
+ {"id": "jd04", "question": "How fast did electricity demand grow in ERCOT from 2023 to 2025?"},
+ {"id": "d01", "question": "How much did CAISO's electricity demand grow in 2025?"},
+ {"id": "d02", "question": "How has demand in the Southwest Power Pool changed since 2019?"},
+ {"id": "d03", "question": "How much did electricity demand in the United States grow over the last five years?"},
+ {"id": "d04", "question": "Did demand grow faster in ERCOT or in CAISO from 2021 to 2025?"},
+ {"id": "d05", "question": "How much did ERCOT's peak demand grow from 2023 to 2025?"},
+ {"id": "d06", "question": "How much has ERCOT's demand grown so far this year?"},
+ {"id": "d07", "question": "How fast will electricity demand grow in ERCOT through 2030?"},
+ {"id": "d08", "question": "What was the highest hourly demand on ERCOT in 2025, and on which day?"},
+ {"id": "d09", "question": "How much did demand in PJM grow from 2023 to 2025?"}
+]
