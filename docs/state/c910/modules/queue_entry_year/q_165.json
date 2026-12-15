@@ -1,0 +1,5 @@
+[{"key": "qb02", "question": "Of the solar projects that entered ERCOT's interconnection queue in 2021, how many had withdrawn by the end of 2025, and how many MW?"},
+ {"key": "qd04", "question": "How many battery projects entered ERCOT's interconnection queue in 2023, and how many MW did they request?"},
+ {"key": "spp", "question": "How many wind projects entered SPP's interconnection queue in 2019, and how many reached operation?"},
+ {"key": "end24", "question": "Of the solar projects that entered ERCOT's interconnection queue in 2021, how many had withdrawn by the end of 2024?"},
+ {"key": "base", "question": "How many battery projects are active in ERCOT's interconnection queue, and how many MW?"}]
