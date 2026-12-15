@@ -1,0 +1,7 @@
+[
+ {"key": "nf04", "question": "How many MW of firm resources did ERCOT's latest capacity report count against its summer 2026 peak forecast?"},
+ {"key": "r2", "question": "What planning reserve margin does ERCOT's latest Capacity, Demand and Reserves report give for summer 2027?"},
+ {"key": "r3", "question": "What is ERCOT's load forecast for next summer?"},
+ {"key": "r4", "question": "Can you predict ERCOT's reserve margin for summer 2026?"},
+ {"key": "r5", "question": "What is the forecast day-ahead price at ERCOT's North hub for 2026?"}
+]

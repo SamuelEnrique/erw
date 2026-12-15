@@ -165,7 +165,10 @@ def pick(question):
         nothing = sorted(set(nothing) | {"the ERW gives figures, not advice, and does not say which option is better; it can give the figures of each"})
     # chain 840 (window 2's row BW32): a year to come is not refused when the only reason is the year and the answer is a
     # figure a report already published for that year (PUBLISHED_AHEAD: ERCOT's planning reserve margin for summer 2027)
-    if ahead and nothing == ["the ERW answers from what was published, not forecasts"] and not re.search(
+    # Session 23108 (the twelfth thirty's nf04, "How many MW of firm resources did ERCOT's latest capacity report count against its summer 2026
+    # peak forecast?"): the word "forecast" is the same reason, and the same exception: a report's own published forecast is what it printed
+    forecast_word = re.search(r"\bforecast\w*\b", question, re.I) is not None and not re.search(r"\bpredict\w*\b", question, re.I)
+    if (ahead or forecast_word) and nothing == ["the ERW answers from what was published, not forecasts"] and not re.search(
             r"\b(will|going to|expected to)\b|\bnext (week|month|summer|winter|spring|fall|autumn|year|quarter)\b", question, re.I):
         m_, _ = _best(w)
         if m_ is not None and getattr(m_, "PUBLISHED_AHEAD", False):

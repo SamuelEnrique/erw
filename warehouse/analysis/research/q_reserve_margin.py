@@ -139,3 +139,34 @@ SOURCE_PATH = os.path.abspath(__file__)
 
 # chain 910 (session 23018): a condition the engine's list (engine.CONDITION) holds since the fourth twenty, which this answer reads
 CONDITIONS_READ = (r"summers?", r"winters?", r"springs?", r"autumns?")      # the season named is the season read
+
+
+# chain 910 (session 23108, the twelfth thirty's nf04, a data center developer's "How many MW of firm resources did ERCOT's latest capacity
+# report count against its summer 2026 peak forecast?", refused as a forecast): the report's capacity and firm resources are its words too,
+# and the MW asked leads with the MW the report counts against its firm peak load. The report counts no firm resources apart: its total
+# capacity holds wind, solar and storage at the MW it credits them at that hour, and the card says so
+MATCH = [tuple(MATCH[0]) + ("capacity report", "firm resources", "firm capacity", "capacity and reserves"), MATCH[1]]
+MW_ASKED = re.compile(r"\bhow (?:many|much) (?:mw|megawatts?|gw|gigawatts?)\b|\bfirm (?:resources|capacity)\b|\bcapacity (?:did|does|was|is) .*\bcount")
+_card_margin = card
+
+
+def card(rows, meta, n):      # noqa: F811
+    out = _card_margin(rows, meta, n)
+    if meta.get("mw_asked"):
+        pl = [r for r in rows if r["hour"] == "peak_load"]
+        posted = pd.Timestamp(meta["posted"]).strftime("%d %B %Y").lstrip("0")
+        first = pl[0]["label"].split(",")[0].lower()
+        out["subtitle"] = (f"ERCOT's Capacity, Demand and Reserves report posted {posted}, the latest the warehouse holds, counts "
+                           f"{fmt(n['first_capacity_mw'], 0)} MW of capacity for {first} at the peak load hour against a firm peak load of "
+                           f"{fmt(n['first_firm_load_mw'], 0)} MW, a planning reserve margin of {fmt(n['first_margin_pct'], 1)}%; the report counts no "
+                           "firm resources apart: its total holds wind, solar and storage at the MW it credits them at that hour")
+    return out
+
+
+_compute_margin = compute
+
+
+def compute(in_dir=None, question=None):      # noqa: F811
+    rows, meta = _compute_margin(in_dir, question)
+    meta["mw_asked"] = MW_ASKED.search((question or "").lower()) is not None
+    return rows, meta
