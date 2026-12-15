@@ -119,7 +119,7 @@ Pages that refused: FHWA's own pages (highways.dot.gov) answered 403 or timed ou
 | Bechtel privately owned; tickers of LNG, CQP, VG, NEXT, SRE, KMI, WDS | bechtel.com (a 2020 report); https://www.sec.gov/files/company_tickers_exchange.json | company rows | no status pass in the store (readers: a 2020 report is weak) |
 | Seen missing by try 2's readers, not read: Qatar's trains damaged in March 2026 strikes and the years of repair; Freeport LNG's and Cove Point's owners; Kimmeridge; Woodside's 40% partner in Louisiana LNG | - | - | no event or company of them |
 
-## 04 Geothermal power in the US (no events store; Way 2, try 2, read 15 December 2026)
+## 05 Geothermal power in the US (no events store; Way 2, try 2, read 15 December 2026)
 
 | Fact | Page | Used in | Why the store lacked it |
 |---|---|---|---|
@@ -132,7 +132,7 @@ Pages that refused: FHWA's own pages (highways.dot.gov) answered 403 or timed ou
 | EIA's geothermal explainers (2.7 GW conventional; seven states; California 68.6%, Nevada 24.7%) | eia.gov todayinenergy id=67204; energyexplained geothermal | definition, Timing, trend 1 | no events store |
 | Seen missing by try 2's readers, not read: Fervo's Series E (USD 462 million, December 2025); Zanskar's NV Energy PPA (May 2026) and April 2026 financing; ARPA-E superhot selections (November and December 2026); owners of Atlantica and NV Energy; Rodatherm's Series A | - | - | no events store; no status pass |
 
-## 05 Renewable natural gas for transport (no events store; Way 2, try 2, read 15 December 2026)
+## 04 Renewable natural gas for transport (no events store; Way 2, try 2, read 15 December 2026)
 
 | Fact | Page | Used in | Why the store lacked it |
 |---|---|---|---|
@@ -154,7 +154,7 @@ Pages that refused: FHWA's own pages (highways.dot.gov) answered 403 or timed ou
 | NEVI: Washington's and North Carolina's awards; the court judgment of 23 January 2026; CRS R48996 (Public Law 119-75, the FY2027 request, Buy America, CFI) | wsdot.wa.gov; ncdot.gov; wisdoj.gov copy of the order; everycrsreport.com copy | Policy, risks, events | no events store; FHWA, congress.gov and the Federal Register refused |
 | Seen missing by try 3's readers: the end of the 30C credit (30 June 2026); Electrify America's owner (Volkswagen Group of America, Siemens a minority holder); LS Power private; makers of fast chargers; any venture round of the year | - | - | no events store; no status pass |
 
-## 06 US wood pellet production for export (no events store; Way 2, try 2, read 15 December 2026)
+## 08 US wood pellet production for export (no events store; Way 2, try 2, read 15 December 2026)
 
 | Fact | Page | Used in | Why the store lacked it |
 |---|---|---|---|
