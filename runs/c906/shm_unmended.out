@@ -1,0 +1,30 @@
+Fs                                                                       [100%]
+================================== FAILURES ===================================
+________ test_a_block_of_shared_memory_by_name_is_refused_and_put_back ________
+
+tmp_path = WindowsPath('C:/Users/Shared/AppData/Local/Temp/pytest-of-Shared/pytest-87/test_a_block_of_shared_memory_0')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x0000014E7E3AB5C0>
+
+    def test_a_block_of_shared_memory_by_name_is_refused_and_put_back(tmp_path, monkeypatch):
+        """Chain 906: _posixshmem.shm_open and shm_unlink (Linux and macOS) make and remove a block of shared memory by
+        its name, and the hook reads no event of theirs. While a seal is open each is replaced in its module by a refusal,
+        and put back when the seal closes. Here on a stand-in module, so that the replacing is seen on every system,
+        Windows (which has no _posixshmem) included."""
+        import types
+    
+        made = []
+        stand_in = types.ModuleType("_posixshmem")
+        stand_in.shm_open = lambda *args, **kwargs: made.append(("shm_open", args)) or 3
+        stand_in.shm_unlink = lambda *args, **kwargs: made.append(("shm_unlink", args))
+        own = (stand_in.shm_open, stand_in.shm_unlink)
+        monkeypatch.setitem(sys.modules, "_posixshmem", stand_in)
+        ws, _out = folders(tmp_path)
+        with sealed(ws):
+>           with pytest.raises(PrivateRunLeak):
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E           Failed: DID NOT RAISE PrivateRunLeak
+
+package\tests\test_private_seal_sweep.py:444: Failed
+=========================== short test summary info ===========================
+FAILED package\tests\test_private_seal_sweep.py::test_a_block_of_shared_memory_by_name_is_refused_and_put_back
+1 failed, 1 skipped, 220 deselected in 1.80s

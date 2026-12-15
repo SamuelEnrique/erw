@@ -1,0 +1,12 @@
+table rows from 2026-06-01: 140148, first 2026-06-01T00:00:00Z, last 2026-12-13T05:45:00Z
+HB_HUBAVG spp_rtm rows in the whole table: 418944, repeated timestamps: 0
+price rows in the meter's window: 288 (hours with four prices: 72)
+intervals: check 72 run 72 difference 0
+priced: check 72 run 72 difference 0
+energy_mwh: check 0.0907 run 0.0907 difference 0
+at_hub_usd: check 2.34665725 run 2.34665725 difference 4.44e-16
+meter_usd_per_mwh: check 25.87273705 run 25.87273705 difference 3.55e-15
+hub_mean_usd_per_mwh: check 24.576875 run 24.576875 difference 0
+spread_evenly_usd: check 2.229122563 run 2.229122563 difference 0
+at_hub_less_even_usd: check 0.1175346875 run 0.1175346875 difference 4.44e-16
+largest difference: 3.55e-15
