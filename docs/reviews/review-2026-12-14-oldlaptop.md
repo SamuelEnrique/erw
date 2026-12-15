@@ -4,9 +4,16 @@ For Samuel. Short bullets. Kept current; the state now is first, then each part 
 
 **Nothing landed. Nothing was sent. No model API was called: USD 0. Everything is on branches** (`wip/c910-notes`, `wip/c910-research`, `wip/c910-research-land`, `wip/c910-extraction`). No page a visitor sees changed and no table was written.
 
-## Since 10:26 UTC 15 December (02:26 PST): the third sitting, newest first (last line written 11:44 UTC)
+## Since 10:26 UTC 15 December (02:26 PST): the third sitting, newest first (last line written 12:04 UTC)
 
 Started on your word of 02:15 PST. Still nothing landed by this window, nothing sent, USD 0.
+
+- **The twelfth thirty's three wrong and its partial, mended** (sessions 23103 to 23106, research branch, not yet on the landing branch). Each figure equals a count with the csv module alone.
+  - "Which month of 2025 had the widest evening price premium at ERCOT's West hub?" Was: the year's change. Now: November, USD 27.20 per MWh; narrowest July, 10.30.
+  - "On an average summer 2025 day, which hour carried the highest day-ahead price at ERCOT's North hub?" Was: the summer's single highest hour. Now: the hour beginning 19:00 Central, USD 85.12 on average; lowest 09:00, 18.85.
+  - The same answer gives the West hub's day-ahead less real-time spread by hour of July 2025 (one of the nine with no answer): widest at 19:00, USD 26.16; lowest at 21:00, -1.48.
+  - "Lower 48 working gas over the last four weeks?" Was: one week. Now: 3,862 to 3,811 Bcf, a net withdrawal of 51 (23 of it in the latest week).
+  - "Large loads observed running in ERCOT, latest report against a year before?" Was: the latest only. Now: 3,900 MW against 3,489, up 411 MW in 387 days.
 
 - **A twelfth thirty in the six voices you named** (battery operator at about 10 MW in Texas, private credit lender, growth investor, early-stage venture investor, bank power trader, data center developer; five each; tons beside dollars where the rate is held; no person or firm named). Committed at 11:45 (`b8acf8146`) before it was asked; twelve drafts replaced for overlap with earlier questions.
   - **First asking (11:47 UTC, research branch): 9 of 26 as asked, 3 wrong, 1 partial, 3 held but refused, 9 with no answer; 2 of 4 refusals by name.** Every answer's Python check matched. Read whole: `docs/state/c910/thirty_l_research_first.txt`.
