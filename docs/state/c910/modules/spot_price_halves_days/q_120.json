@@ -1,0 +1,8 @@
+[{"key": "oe04", "question": "What did WTI average in the first half of 2025, against the second half?"},
+ {"key": "oe02", "question": "On how many trading days of 2025 did Henry Hub settle above $4 per MMBtu?"},
+ {"key": "h1", "question": "What did Brent average in the first half of 2025?"},
+ {"key": "q3", "question": "What was the average Henry Hub price in the third quarter of 2025, against the third quarter of 2024?"},
+ {"key": "d1", "question": "How many trading days of 2025 did WTI close below $60?"},
+ {"key": "d2", "question": "How many trading days in 2025 did Henry Hub spend at its price?"},
+ {"key": "old1", "question": "What was the mean spot price of Henry Hub natural gas over 2025?"},
+ {"key": "old2", "question": "How did Henry Hub's average price over December 2024 to February 2025 compare with the same months a year earlier?"}]
