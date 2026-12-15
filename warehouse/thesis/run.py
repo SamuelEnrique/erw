@@ -3374,6 +3374,8 @@ def window_edge(text, s, log, where):
     first = str(pts[0][0])[:4] if pts else ""
     if not first.isdigit() or re.search(rf"\b(?:begins?|starts?|since|from) (?:in )?{first}\b", text):
         return text
+    if re.search(rf"\bfrom (?:[A-Z][a-z]+ )?{first} to\b", text):      # chain 930 (C110): a span stated says where it begins
+        return text
     out, added = [], False
     for sent in sentences(text):
         out.append(sent)
@@ -3411,6 +3413,29 @@ def since_first_year(text, s, log, where):
     if out != text:
         log(f"    {where}: a rank said since {first}, the first year the series holds, is said from {first} to {last}")
     return out
+
+
+def high_inside_year(text, s, log, where):
+    """Chain 930 (C110, C86 in code; both readers of LNG try 5 of chain 930: March 2026's 573,089 MMcf, the highest month
+    the chart draws, never named as such while the title called September a high): when a monthly series' highest value
+    falls in its last twelve months and the Fact does not name that month, a sentence names it, against the span drawn."""
+    if str(s.get("freq", "")).lower() not in ("p1m", "monthly", "m"):
+        return text
+    pts = [p for p in s.get("points") or [] if p[1] is not None]
+    if len(pts) < 13:
+        return text
+    top = max(float(p[1]) for p in pts)
+    hi = next(p for p in pts if float(p[1]) == top)
+    if hi not in pts[-12:] or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(hi[0])[:10]):
+        return text
+    month = day_words(str(hi[0])[:10]).split(" ", 1)[-1]
+    if month in text:
+        return text
+    first, last = (day_words(str(p[0])[:10]).split(" ", 1)[-1] for p in (pts[0], pts[-1]))
+    val = f"{int(top):,}" if top.is_integer() else plain_num(top)
+    unit = clean(s.get("unit") or "")
+    log(f"    {where}: the series' highest month, {month}, is in the last twelve and the Fact does not name it; a sentence names it")
+    return f"{text} {month}, at {val}{' ' + unit if unit else ''}, was the highest of any month from {first} to {last}.".strip()
 
 
 def title_direction(title, s, log=None, where=""):
@@ -4385,6 +4410,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             said = relative_span(said, s, log, f"trend {n} fact")
             said = long_span_lead(said, s, log, f"trend {n} fact")
             said = since_first_year(said, s, log, f"trend {n} fact")      # chain 930 (C91)
+            said = high_inside_year(said, s, log, f"trend {n} fact")      # chain 930 (C110)
             said = window_edge(said, s, log, f"trend {n} fact")
         if s and said:
             said = f"{said} {other_figure(r, s, ids, log, f'trend {n} fact')}".strip()

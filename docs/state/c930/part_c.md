@@ -11,7 +11,7 @@ test runs with no key. Kept current as the tries go.
   rounds, capital rows, risks: C14, C15, C18, C27, C29, C33, C43, C54, C60, C65, C67, C70, C71, C89, C92, C94, C95, C96); call C's (titles and Facts:
   C16, C17, C26, C30, C31, C35, C39, C42, C47, C48, C50, C51, C58, C61, C63, C66, C68, C69, C74, C75, C77, C80, C84,
   C86, C88, C91);
-  the assembly in code (C45, C52, C53, C55, C56, C59, C62, C64, C72, C83, C90, C91's title rule, C108, C109); `fit.py` (C12, C13, C21, C32, C36, C38);
+  the assembly in code (C45, C52, C53, C55, C56, C59, C62, C64, C72, C83, C90, C91's title rule, C108, C109, C110); `fit.py` (C12, C13, C21, C32, C36, C38);
   `series.py` (C21, C25, C37, C82); `events.py` (C10, C11, C19); `build.py` (C22, C23, C24); the rest in the table below.
 - Before the run: the 30 test files that load `warehouse/thesis/` and tests 78 and 103, with `OPENBLAS_NUM_THREADS=1`
   and `RESEARCH_GENERAL=off`; then `runs/c930/packet.py` for a niche (no key: a stand-in researcher) to read the writer's
@@ -138,3 +138,4 @@ test runs with no key. Kept current as the tries go.
 | C107 | Both readers of geothermal try 5: the lease sales' line spelled out its sum | `run.py`, call A (C76 amended): the total is stated once, never with the sum's working | the same test |
 | C108 | C91 again, in code, so that the run of 1 January does not rest on the writer's following one instruction | `run.py` `since_first_year`, in the trend assembly before `window_edge`: a rank said "since" the first year of a series drawn whole is said "of any year (month) from <first> to <last>", or "<month> from <first> to <last>"; a series cut to its last values is left as written | `SinceFirstYear` (3) |
 | C109 | C95 again, in code: Delfin's "not disclosed" beside a cited title that gives USD 5 billion | `run.py` `amount_from_title`, in the Capital loop before the amount check: a row with no amount takes the one USD amount the title of a cited page naming its company gives; two amounts, or a title of another company, leave it as written | `AmountFromTitle` (2) |
+| C110 | C86 again, in code: both readers of LNG try 5, March 2026's 573,089 MMcf, the highest month drawn, never named as such | `run.py` `high_inside_year`, in the trend assembly after `since_first_year`: when a monthly series' highest value falls in its last twelve months and the Fact does not name that month, a sentence names it against the span drawn ("March 2026, at 573,089 MMcf, was the highest of any month from ... to ..."); `window_edge` reads a span so stated as saying where the series begins | `HighInsideYear` (3) |
