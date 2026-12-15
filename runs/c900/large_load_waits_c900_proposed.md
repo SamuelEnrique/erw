@@ -161,6 +161,19 @@ They are read with the connector's own functions and kept in an internal table b
 unchanged in the four overviews after ERCOT's pause of 3 August 2026. These are totals: no Texas wait is followed
 request by request.
 
+**Batch Zero's scale, and the utilities' own figures (chain 900, 15 December 2026).** The verification's report gives
+the megawatts beside the count (Table 1, page 7): 180,072 MW qualified, 72,776 MW of it as base load (208 loads) and
+107,296 MW as studied load (136 loads), and 11,237 MW disqualified. Its Table 2 (page 13) gives ERCOT's conditional
+classification of 3 September 2026: 362 loads of 194.3 GW included (204 as base load, 66.4 GW; 158 studied, 127.9 GW)
+and 373 loads of 302.2 GW excluded. The report's sentence in its section 4.1 (page 17) says 234 loads qualified where
+both copies of its table say 344; the summary takes the table's 344. Three Texas wires utilities state their own Batch
+Zero figures in their filings with the SEC: Oncor, about 44 GW expected to be eligible (6 August 2026), then ERCOT's
+conditional classification of about 24 GW as base load, 10 GW of it already energized, and 21 GW as studied load (5
+November); AEP Texas, letters of agreement for about 49 GW by 2031 and 45 GW of prospective load seeking Batch Zero (28
+October); CenterPoint Houston Electric, about 14 GW submitted, of which about 10 GW of base load and 2 GW of studied load
+remain (27 October). Each counts a different stage, so they are not added together, and no interval is made from any of
+them: against ERCOT's 9,456 MW approved to energize they show the scale a Texas wait sits in, not its length.
+
 ## ISO New England: nothing can be followed
 
 - Its terms were read first (`https://www.iso-ne.com/legal-privacy`, saved 9 October 2026 00:43:38 UTC, sha256
