@@ -484,6 +484,10 @@ class CallBDeals(unittest.TestCase):
         self.assertIn("credit facility, a loan or a grant is a capital row, never the latest round", self.SRC)
         self.assertIn("is Private unless the notes say it is listed or owned by another", self.SRC)
 
+    def test_an_outlier_base_month_is_not_the_title_s_comparison(self):
+        """C58, both readers of curtailment try 3 of chain 930: 747% from the lowest November since 2017."""
+        self.assertIn("is the lowest of that month in five years or more, the Fact also gives the change", self.SRC)
+
     def test_a_change_under_one_percent_is_little_changed(self):
         """C39, both readers of geothermal try 2 of chain 930: 9.0 MW (0.3%) written as a fall after years of rises."""
         self.assertIn("written as little changed, never as a ", self.SRC)

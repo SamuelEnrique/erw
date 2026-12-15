@@ -2194,6 +2194,11 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         # share that peaks each spring, titled as a trend, while October against October a year before was the year's change)
         "A monthly series that peaks in the same season each year (a share, a total, a price) is titled by its latest month "
         "against the same month a year before, never by a fall from or a rise to the same year's seasonal peak. "
+        # chain 930 (C58, both readers of curtailment try 3 of chain 930: "a rise of 747%" from November 2025, the lowest
+        # November since 2017, while November 2026 stood about 35% above November 2024)
+        "When the month a year before is the lowest of that month in five years or more, the Fact also gives the change "
+        "against the same month two years before and the year to date against the same months of the year before, and the "
+        "title follows the year to date. "
         # chain 930 (C26, both readers of LNG try 2 of chain 930: "the March high came after the Strait of Hormuz closed",
         # while March was 0.7% a day above December 2025, before the closure)
         "A series' value is never joined to an event by words of time (\"after\", \"following\", \"since\", \"as\") unless a "
