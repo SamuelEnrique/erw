@@ -11,3 +11,5 @@ Internal. For Samuel. Short bullets; each line says where the detail is. Updated
 
 | Try | Niche | Way | Reader a | Reader b | What blocked |
 |---|---|---|---:|---:|---|
+| Queue 1 | Projects that leave the interconnection queue | 1 | - | - | Stopped at the check, not read: no events store, so the material holds no event, company, capital row, risk or open question (check lines 1, 5, 8); trend 2 titled "have fallen" over 43 requests in 2024 and 50 in 2025 (line 3); its source line names "CAISO, ERCOT and SPP" under a series of CAISO alone (the tool's `series_line`, Part C). `docs/state/c930/reports/queue_try1.md` |
+| EV 1 | Public EV fast charging in the US | 1 | - | - | Stopped at the check, not read: no events store, so no event, company, capital row or risk (lines 1, 8); two open questions on what the tables count, not on the market (line 5); the one policy item an EPA vehicle rule, the candidate list holding no charging action (NEVI and its guidance are not in `policy_actions`). `docs/state/c930/reports/ev_try1.md` |
