@@ -103,14 +103,14 @@ PASS map_price_ig.mp4  idle 0.5 s  final hold 1.5 s  empty 16%  front load 22%
      ##.########.
      ##.##...##..
      ##########..
-PASS map_price_lines_ig.mp4  idle 0.5 s  final hold 1.5 s  empty 22%  front load 20%
-     empty is counted without the top 0% and the bottom 13% (the app's own controls); the whole frame is 28% empty
+PASS map_price_lines_ig.mp4  idle 0.5 s  final hold 1.5 s  empty 21%  front load 20%
+     empty is counted without the top 0% and the bottom 13% (the app's own controls); the whole frame is 27% empty
      ####........
      ###########.
      ############
      ###########.
      ##########..
-     ............
+     ###.........
      ............
      ....##......
      ..########..

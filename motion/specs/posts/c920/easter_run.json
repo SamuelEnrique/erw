@@ -802,13 +802,33 @@
    "i": 109,
    "series": 0,
    "text": [
+    "▲"
+   ],
+   "tone": "cardinal",
+   "anchor": "center",
+   "dy": 34
+  },
+  {
+   "i": 358,
+   "series": 0,
+   "text": [
+    "▲"
+   ],
+   "tone": "ink",
+   "anchor": "center",
+   "dy": 34
+  },
+  {
+   "i": 109,
+   "series": 0,
+   "text": [
     "Easter Sunday, 20 Apr:",
     "the quietest day of 2025"
    ],
    "tone": "cardinal",
    "anchor": "left",
    "dy": 70,
-   "dx": -10
+   "dx": 20
   },
   {
    "i": 358,
@@ -820,7 +840,7 @@
    "tone": "ink",
    "anchor": "right",
    "dy": 70,
-   "dx": 4
+   "dx": -20
   }
  ],
  "shapes": {

@@ -113,7 +113,7 @@ def map_price():
          "x": [f"{MONTH[k]} 2026" for k in range(9)],
          "xTicks": [{"i": k, "label": MON[k]} for k in range(9)],
          "runYMin": 14.0, "yMax": 20.0,
-         "yTicks": [{"v": 14, "label": "14"}, {"v": 16, "label": "16"}, {"v": 18, "label": "18 cents a kWh"}, {"v": 20, "label": ""}],
+         "yTicks": [{"v": 14, "label": "14"}, {"v": 16, "label": "16"}, {"v": 18, "label": "18"}, {"v": 20, "label": "20 cents a kWh"}],
          "series": [{"name": "2026", "tone": "cardinal", "values": [round(v, 3) for v in c["26"]]},
                     {"name": "2025", "tone": "mark", "values": [round(v, 3) for v in c["25"]]}],
          "ticker": {"prefix": "", "decimals": 2, "suffix": " ¢", "series": 0, "words": "what US households paid\nfor a kWh in"},
@@ -176,8 +176,10 @@ def easter():
          "yTicks": [{"v": 9, "label": ""}, {"v": 10, "label": "10"}, {"v": 12, "label": "12"}, {"v": 14, "label": "14 billion kWh"}],
          "series": [{"name": "2025", "tone": "cardinal", "values": [round(v, 3) for v in bn]}],
          "ticker": {"prefix": "", "decimals": 2, "suffix": "", "series": 0, "words": "billion kWh drawn from the grid,\nLower 48 states, on"},
-         "notes": [{"i": i_e, "series": 0, "text": ["Easter Sunday, 20 Apr:", "the quietest day of 2025"], "tone": "cardinal", "anchor": "left", "dy": 70, "dx": -10},
-                   {"i": i_x, "series": 0, "text": ["Christmas:", "23rd quietest"], "tone": "ink", "anchor": "right", "dy": 70, "dx": 4}],
+         "notes": [{"i": i_e, "series": 0, "text": [chr(0x25B2)], "tone": "cardinal", "anchor": "center", "dy": 34},
+                   {"i": i_x, "series": 0, "text": [chr(0x25B2)], "tone": "ink", "anchor": "center", "dy": 34},
+                   {"i": i_e, "series": 0, "text": ["Easter Sunday, 20 Apr:", "the quietest day of 2025"], "tone": "cardinal", "anchor": "left", "dy": 70, "dx": 20},
+                   {"i": i_x, "series": 0, "text": ["Christmas:", "23rd quietest"], "tone": "ink", "anchor": "right", "dy": 70, "dx": -20}],
          "shapes": {"ig": dict(REELS["ig"], titleLines=3, tickerScale=1.2)},
          "facts": {"question": "q09, q08", "easter_bn": round(bn[i_e], 3), "christmas_bn": round(bn[i_x], 3), "christmas_rank": order.index(i_x) + 1}})
     # the quietest 25 days of 2025, ranked; the quietest first
