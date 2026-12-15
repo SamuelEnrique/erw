@@ -1,0 +1,47 @@
+30 new questions against 530 earlier
+ka02 0.56 twenty_e_c910.json:e16
+   new: Which month of 2025 had the most solar curtailment in CAISO?
+   old: In which month of 2025 did CAISO curtail the most solar, and how many MWh?
+ka03 0.55 sixty_c840.json:d02
+   new: How many active battery projects are in ERCOT's interconnection queue, and how many GW do they total?
+   old: How many MW of battery storage projects are active in ERCOT's interconnection queue?
+ka07 0.90 thirty_g_c910.json:ia03
+   new: On how many days of 2025 did CAISO curtail more than 10,000 MWh of solar?
+   old: On how many days of 2025 did CAISO curtail more than 10,000 MWh of wind and solar?
+kb01 0.62 thirty_g_c910.json:ib01
+   new: What did a 4-hour battery in ERCOT earn per MW in 2025, and how much of it came from energy arbitrage?
+   old: What did a 4-hour battery in ERCOT earn per MW in 2025 from energy and ancillary services together?
+kb02 0.50 thirty_g_c910.json:ib03
+   new: On an average day of 2025, how far apart were the highest and the lowest day-ahead hours at ERCOT's North hub?
+   old: What was the spread between the highest and the lowest day-ahead hour at ERCOT's West hub on an average day in 2025?
+kb04 0.54 thirty_e_c910.json:ga06
+   new: How many hours of 2024 had a negative real-time price at ERCOT's West hub?
+   old: In how many hours of 2025 was the real-time price at ERCOT's West hub below zero?
+kb05 0.55 sixty_c840.json:i02
+   new: Which month of 2025 was best for a 2-hour battery's revenue in CAISO, and how much did it earn per MW?
+   old: What did a 2-hour battery earn per MW in ERCOT in 2025?
+kb07 0.56 twenty_c840e.json:g08
+   new: What was the highest daily Henry Hub spot price in 2025, and on which day?
+   old: What was the lowest Henry Hub spot price in 2025?
+kc01 0.62 thirty_f_c910.json:hc01
+   new: For a 200 MW data center running around the clock in CAISO in 2025, what would day-ahead energy have cost, and how many tons of CO2 at the average rate?
+   old: For a 200 MW data center running around the clock, which was cheaper for day-ahead energy in 2025, ERCOT or CAISO, and which carried less CO2?
+kc02 0.53 thirty_d_c910.json:fc02
+   new: Would a flat 100 MW load have emitted more CO2 in ERCOT or in CAISO in 2025, at the grid's average rate?
+   old: How many tons of CO2 would a flat 100 MW load have carried in 2025 in ERCOT, CAISO and SPP at the marginal rate?
+kc04 0.50 thirty_d_c910.json:fb05
+   new: What was the average CO2 intensity of ERCOT's grid in 2024, in kilograms per MWh?
+   old: How many kilograms of CO2 per MWh did ERCOT's grid emit on average in 2025, against CAISO's?
+kc05 0.50 thirty_d_c910.json:fa04
+   new: How much cheaper was CAISO's day-ahead power in the hours it curtailed solar in 2025 than in the other hours?
+   old: In the hours CAISO curtailed wind or solar in 2025, what was the average day-ahead price at SP15?
+kc07 0.61 thirty_e_c910.json:gc03
+   new: How many tons of CO2 would a 100 MW load running only from 10 a.m. to 3 p.m. in CAISO have been responsible for in 2025?
+   old: How many tons of CO2 would a 100 MW load that ran only from 10 a.m. to 4 p.m. have carried in CAISO in 2025?
+kc08 0.64 thirty_g_c910.json:id04
+   new: In how many hours of 2025 was ERCOT's grid cleaner than 250 kg of CO2 per MWh?
+   old: In how many hours of 2025 was CAISO's grid cleaner than 100 kg of CO2 per MWh?
+kd01 0.57 twenty_c840b.json:t06
+   new: How many GW of solar have withdrawn from ERCOT's interconnection queue?
+   old: How many projects have withdrawn from ERCOT's interconnection queue?
+flagged at 0.5: 15

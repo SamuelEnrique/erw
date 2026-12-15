@@ -1,0 +1,7 @@
+# session 23075: kb02 and neighbours (the highest and the lowest hour, plural)
+On an average day of 2025, how far apart were the highest and the lowest day-ahead hours at ERCOT's North hub?
+What was the spread between the highest and the lowest day-ahead hour at ERCOT's West hub on an average day in 2025?
+On an average day of 2025, how far apart were the four highest and the four lowest day-ahead hours at ERCOT's North hub?
+On an average day of 2025, what was the gap between the dearest and the cheapest day-ahead hours at ERCOT's North hub?
+What was the gap between the highest and the lowest day-ahead price at ERCOT's North hub in 2025?
+On an average day of 2025, how far apart were the lowest and highest real-time hours at ERCOT's Houston hub?

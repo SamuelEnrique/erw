@@ -4,11 +4,19 @@ For Samuel. Short bullets. Kept current; the state now is first, then each part 
 
 **Nothing landed. Nothing was sent. No model API was called: USD 0. Everything is on branches** (`wip/c910-notes`, `wip/c910-research`, `wip/c910-research-land`, `wip/c910-extraction`). No page a visitor sees changed and no table was written.
 
-## Since 21:10 UTC (13:10 PST): the second sitting, kept current (last line written 06:06 UTC, 15 December)
+## Since 21:10 UTC (13:10 PST): the second sitting, kept current (last line written 06:28 UTC, 15 December)
 
 The window was not running from 17:22 to 21:10 UTC. Still nothing landed, nothing sent, USD 0.
 
-- **Every landing is blocked since 00:00 UTC on 15 December, by the calendar, not by a change (find C910-F10, 00:04 UTC).**
+- **Landings go on: main holds rows C910-1 to C910-37** (chain 900's merge of 06:04 UTC). Rows C910-38 to C910-41 wait, each gated on `wip/c910-research-land-no8`.
+- **The ninth thirty's two wrong answers mended** (06:23 UTC, `5ca25fbc7`; landing branch `a372e5492`, 836 passed; row C910-41).
+  - "CAISO's largest single day of wind curtailment in 2024?" Now: 19 May 2024, 9,007 MWh (was: the year and its largest month).
+  - "The highest and the lowest day-ahead hours at ERCOT North, on an average day of 2025?" Now: USD 64.98 per MWh, one hour at each end (was: four against four, USD 47.54).
+  - Both equal a count with the csv module alone. Of 560 stored questions only these two moved.
+- **A ninth thirty, nothing built for it (06:09 UTC): the landing branch 14 of 24 as asked, main 12.** 2 answered another question on both.
+  - Wrong on both: CAISO's largest single day of wind curtailment (given the largest month); the highest against the lowest hour at ERCOT North (given 4 against 4).
+  - 5 of the 6 to refuse refused by name; the offtaker's credit rating met no answer. Details: `docs/reviews/research-thirty-2026-12-14.md`.
+- **Was blocked from 00:00 UTC on 15 December, by the calendar, not by a change (find C910-F10, 00:04 UTC). Its mend, written at 00:08 UTC, is on main (`ddd464098`).**
   - One test fails on main itself: `tests/test_session408.py`, "a route that shows a figure is read or exempt". Seen on the main copy at `0850d15cd`: 1 failed, 6 passed.
   - Cause: the value check reads a dated Digest for 33 days. The newest Digest is 12 November. Its 33 days ended at midnight UTC, so the check's list holds no dated Digest and the test asks for one.
   - It passed at 23:33 UTC on the same code. I did not see it on GitHub: no branch was pushed to `task/` by this chain, so whether the gate there fails the same way is expected, not seen.

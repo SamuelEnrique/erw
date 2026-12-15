@@ -1,0 +1,24 @@
+Q: On an average day of 2025, how far apart were the highest and the lowest day-ahead hours at ERCOT's North hub?
+   pick: battery_spread_hubs | ('matched', ['ercot', 'hub', 'gap', 'dearest'])
+    battery_spread_hubs | reproduced True
+    In 2025, the average daily gap between the dearest and the cheapest day-ahead hour was USD 64.98 per MWh at ERCOT's North hub; of the four trading hubs it was widest at West (USD 72.29) and narrowest at South (USD 60.11)
+Q: What was the spread between the highest and the lowest day-ahead hour at ERCOT's West hub on an average day in 2025?
+   pick: battery_spread_hubs | ('matched', ['ercot', 'hub', 'gap', 'dearest'])
+    battery_spread_hubs | reproduced True
+    In 2025, the average daily gap between the dearest and the cheapest day-ahead hour was USD 72.29 per MWh at ERCOT's West hub; of the four trading hubs it was widest at West (USD 72.29) and narrowest at South (USD 60.11)
+Q: On an average day of 2025, how far apart were the four highest and the four lowest day-ahead hours at ERCOT's North hub?
+   pick: None | ('none', [])
+    research_refusal | reproduced None
+    Not answered from the warehouse
+Q: On an average day of 2025, what was the gap between the dearest and the cheapest day-ahead hours at ERCOT's North hub?
+   pick: battery_spread_hubs | ('matched', ['ercot', 'hub', 'gap', 'dearest'])
+    battery_spread_hubs | reproduced True
+    In 2025, the average daily gap between the 4 dearest and the 4 cheapest day-ahead hours was USD 47.54 per MWh at ERCOT's North hub; of the four trading hubs it was widest at West (USD 54.46) and narrowest at Houston (USD 44.92)
+Q: What was the gap between the highest and the lowest day-ahead price at ERCOT's North hub in 2025?
+   pick: battery_spread_hubs | ('matched', ['ercot', 'hub', 'gap', 'dearest'])
+    research_refusal | reproduced None
+    Not answered from the warehouse
+Q: On an average day of 2025, how far apart were the lowest and highest real-time hours at ERCOT's Houston hub?
+   pick: battery_spread_hubs | ('matched', ['ercot', 'hub', 'gap', 'dearest'])
+    battery_spread_hubs | reproduced True
+    In 2025, the average daily gap between the dearest and the cheapest real-time hour was USD 74.29 per MWh at ERCOT's Houston hub; of the four trading hubs it was widest at West (USD 89.92) and narrowest at South (USD 73.65)

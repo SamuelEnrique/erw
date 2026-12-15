@@ -1,0 +1,8 @@
+30 new questions against 54 earlier
+ka04 0.62 questions.json:w02
+   new: In 2025, what share of CAISO's wind curtailment happened overnight, between 10 p.m. and 6 a.m.?
+   old: How much of CAISO's wind curtailment in 2025 fell between 6 p.m. and 6 a.m.?
+kb01 0.64 questions.json:n02
+   new: What did a 4-hour battery in ERCOT earn per MW in 2025, and how much of it came from energy arbitrage?
+   old: What did a 4-hour battery in ERCOT earn per MW in the summer of 2025?
+flagged at 0.5: 2
