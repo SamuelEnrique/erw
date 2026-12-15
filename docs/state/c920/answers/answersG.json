@@ -1,5 +1,5 @@
 {
- "built": "2026-12-15T13:45:34Z",
+ "built": "2026-12-15T14:38:11Z",
  "tables": {
   "eia930_daily_demand": [
    "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261214T170853Z-github (2026-12-14T17:08:53Z); that run's own header of the table follows",
@@ -3120,7 +3120,7 @@
    "id": "q89",
    "question": "Is gasoline dearer on the West Coast than in the rest of the country, and by how much this year?",
    "status": "refused",
-   "sentence": "Refused: eia_retail_fuel_prices holds only three US-wide weekly series (regular gasoline, all grades, diesel); no region or state price of gasoline is in the warehouse.",
+   "sentence": "Refused from the table read: eia_retail_fuel_prices holds only three US-wide weekly series (regular gasoline, all grades, diesel). This refusal was wrong to say no regional price is held: eia_regional_retail_fuel_prices holds weekly prices by region, state and city, and Part H answers the question from it as q106 (found 15 December 2026, 14:31 UTC).",
    "figures": {},
    "spec": [],
    "tables": [

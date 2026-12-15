@@ -1,0 +1,19 @@
+# Chain 920, q116: Does the United States make more electricity than China?
+# Built by docs/state/c920/answers/build_h.py, 2026-12-15T14:48:08Z
+# Careful: EIA International Energy Statistics (bulk file), net electricity generation, 2024 (the latest year held), 2010 and 2000. Units as the table gives them (billion kWh).
+# eia_world_electricity_annual: Retrieved: 20261023T075752Z (UTC) by warehouse/connectors/eia_intl_bulk.py; the file retrieved 2026-10-23T07:54:07Z, last modified 2026-10-19T19:55:35Z
+# eia_world_electricity_annual: Source: eia:international_bulk U.S. Energy Information Administration, International Energy Statistics (bulk download), https://www.eia.gov/international/data/world
+# eia_world_electricity_annual: File holds 332254 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_world_electricity_annual,eia_intl:USA:2,generation,2000-01-01T00:00:00Z,3802209346.436,us00,2000
+eia_world_electricity_annual,eia_intl:USA:2,generation,2010-01-01T00:00:00Z,4127339831.7,us10,2010
+eia_world_electricity_annual,eia_intl:USA:2,generation,2024-01-01T00:00:00Z,4392552346.23,us24,2024
+eia_world_electricity_annual,eia_intl:CHN:2,generation,2000-01-01T00:00:00Z,1352562000.0,cn00,2000
+eia_world_electricity_annual,eia_intl:CHN:2,generation,2010-01-01T00:00:00Z,4186849000.0,cn10,2010
+eia_world_electricity_annual,eia_intl:CHN:2,generation,2024-01-01T00:00:00Z,10161504461.0,cn24,2024
+eia_world_electricity_annual,eia_intl:IND:2,generation,2000-01-01T00:00:00Z,614072800.0,in00,2000
+eia_world_electricity_annual,eia_intl:IND:2,generation,2010-01-01T00:00:00Z,954521000.0,in10,2010
+eia_world_electricity_annual,eia_intl:IND:2,generation,2024-01-01T00:00:00Z,2051784852.148,in24,2024
+eia_world_electricity_annual,eia_intl:WORL:2,generation,2000-01-01T00:00:00Z,15113633546.436,world00,2000
+eia_world_electricity_annual,eia_intl:WORL:2,generation,2010-01-01T00:00:00Z,21110032176.7,world10,2010
+eia_world_electricity_annual,eia_intl:WORL:2,generation,2024-01-01T00:00:00Z,30664339571.261,world24,2024

@@ -213,7 +213,7 @@ def main():
 
     # ---------------- q89: refused
     refuse("q89", "Is gasoline dearer on the West Coast than in the rest of the country, and by how much this year?",
-           "Refused: eia_retail_fuel_prices holds only three US-wide weekly series (regular gasoline, all grades, diesel); no region or state price of gasoline is in the warehouse.",
+           "Refused from the table read: eia_retail_fuel_prices holds only three US-wide weekly series (regular gasoline, all grades, diesel). This refusal was wrong to say no regional price is held: eia_regional_retail_fuel_prices holds weekly prices by region, state and city, and Part H answers the question from it as q106 (found 15 December 2026, 14:31 UTC).",
            ["eia_retail_fuel_prices"])
 
     # ---------------- q90: heating oil and propane, October

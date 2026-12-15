@@ -1,0 +1,137 @@
+ok   outages: US 2025: said 4.485978, figure 4.485978
+ok   outages: WV 2025: said 16.886091, figure 16.886091
+ok   outages: VA 2025: said 12.717932, figure 12.717932
+ok   outages: MI 2025: said 10.143756, figure 10.143756
+ok   outages: OH 2025: said 3.424334, figure 3.424334
+ok   outages: DC 2025: said 0.83825, figure 0.83825
+ok   outages: AZ 2025: said 1.144625, figure 1.144625
+ok   outages without storms: WV 2025: said 8.301264, figure 8.301264
+ok   outages without storms: MS 2025: said 5.310828, figure 5.310828
+ok   outages without storms: VA 2025: said 4.159641, figure 4.159641
+ok   outages without storms: OH 2025: said 2.168572, figure 2.168572
+ok   outages: every tile held: said 51, figure 51
+ok   outages without storms: every tile held: said 51, figure 51
+ok   outages: US 2015 with storms: said 3.482946, figure 3.482946
+ok   outages: US 2015 without storms: said 1.950811, figure 1.950811
+ok   outages: US 2016 with storms: said 4.474006, figure 4.474006
+ok   outages: US 2016 without storms: said 1.996049, figure 1.996049
+ok   outages: US 2017 with storms: said 8.431173, figure 8.431173
+ok   outages: US 2017 without storms: said 1.949287, figure 1.949287
+ok   outages: US 2018 with storms: said 5.82003, figure 5.82003
+ok   outages: US 2018 without storms: said 2.022863, figure 2.022863
+ok   outages: US 2019 with storms: said 4.925669, figure 4.925669
+ok   outages: US 2019 without storms: said 2.037452, figure 2.037452
+ok   outages: US 2020 with storms: said 7.601496, figure 7.601496
+ok   outages: US 2020 without storms: said 1.932703, figure 1.932703
+ok   outages: US 2021 with storms: said 7.94045, figure 7.94045
+ok   outages: US 2021 without storms: said 2.094239, figure 2.094239
+ok   outages: US 2022 with storms: said 5.550492, figure 5.550492
+ok   outages: US 2022 without storms: said 2.184428, figure 2.184428
+ok   outages: US 2023 with storms: said 6.109187, figure 6.109187
+ok   outages: US 2023 without storms: said 2.06575, figure 2.06575
+ok   outages: US 2024 with storms: said 11.043338, figure 11.043338
+ok   outages: US 2024 without storms: said 2.193903, figure 2.193903
+ok   outages: US 2025 with storms: said 4.485978, figure 4.485978
+ok   outages: US 2025 without storms: said 2.088031, figure 2.088031
+ok   outages: 2025 with storms (yearly series) equals the map's: said 4.485978, figure 4.485978
+ok   outages: without storms, lowest of the years: said 1.93, figure 1.93
+ok   outages: without storms, highest: said 2.19, figure 2.19
+ok   outages: with storms, lowest: said 3.48, figure 3.48
+ok   outages: with storms, highest (2024): said 11.04, figure 11.04
+ok   outages: 2024 the worst year: said 2024, figure 2024
+ok   outages: US 2025 without storms: said 2.088031, figure 2.088031
+ok   oil: us 2005: said 8329.053417, figure 8329.053417
+ok   oil: us 2006: said 8313.49575, figure 8313.49575
+ok   oil: us 2007: said 8465.2955, figure 8465.2955
+ok   oil: us 2008: said 8561.615417, figure 8561.615417
+ok   oil: us 2009: said 9135.07875, figure 9135.07875
+ok   oil: us 2010: said 9698.19875, figure 9698.19875
+ok   oil: us 2011: said 10146.32775, figure 10146.32775
+ok   oil: us 2012: said 11141.908917, figure 11141.908917
+ok   oil: us 2013: said 12391.863917, figure 12391.863917
+ok   oil: us 2014: said 14151.891, figure 14151.891
+ok   oil: us 2015: said 15154.035167, figure 15154.035167
+ok   oil: us 2016: said 14849.176417, figure 14849.176417
+ok   oil: us 2017: said 15670.968083, figure 15670.968083
+ok   oil: us 2018: said 17903.4105, figure 17903.4105
+ok   oil: us 2019: said 19467.50575, figure 19467.50575
+ok   oil: us 2020: said 18614.207667, figure 18614.207667
+ok   oil: us 2021: said 19030.244167, figure 19030.244167
+ok   oil: us 2022: said 20411.705917, figure 20411.705917
+ok   oil: us 2023: said 22005.3435, figure 22005.3435
+ok   oil: us 2024: said 22876.069833, figure 22876.069833
+ok   oil: us 2025: said 23725.332667, figure 23725.332667
+ok   oil: sa 2005: said 10933.226, figure 10933.226
+ok   oil: sa 2006: said 10775.569333, figure 10775.569333
+ok   oil: sa 2007: said 10303.246667, figure 10303.246667
+ok   oil: sa 2008: said 11427.6404, figure 11427.6404
+ok   oil: sa 2009: said 10312.868033, figure 10312.868033
+ok   oil: sa 2010: said 9748.184682, figure 9748.184682
+ok   oil: sa 2011: said 11016.667307, figure 11016.667307
+ok   oil: sa 2012: said 11491.282291, figure 11491.282291
+ok   oil: sa 2013: said 11269.026169, figure 11269.026169
+ok   oil: sa 2014: said 11334.604687, figure 11334.604687
+ok   oil: sa 2015: said 11760.68382, figure 11760.68382
+ok   oil: sa 2016: said 12169.3155, figure 12169.3155
+ok   oil: sa 2017: said 12108.596367, figure 12108.596367
+ok   oil: sa 2018: said 12415.691967, figure 12415.691967
+ok   oil: sa 2019: said 11759.933467, figure 11759.933467
+ok   oil: sa 2020: said 11117.416867, figure 11117.416867
+ok   oil: sa 2021: said 10956.091505, figure 10956.091505
+ok   oil: sa 2022: said 12346.746142, figure 12346.746142
+ok   oil: sa 2023: said 11418.572773, figure 11418.572773
+ok   oil: sa 2024: said 10871.540201, figure 10871.540201
+ok   oil: sa 2025: said 11211.995985, figure 11211.995985
+ok   oil: ru 2005: said 9646.390667, figure 9646.390667
+ok   oil: ru 2006: said 9733.10125, figure 9733.10125
+ok   oil: ru 2007: said 10037.687083, figure 10037.687083
+ok   oil: ru 2008: said 9874.219333, figure 9874.219333
+ok   oil: ru 2009: said 10046.600167, figure 10046.600167
+ok   oil: ru 2010: said 10288.008433, figure 10288.008433
+ok   oil: ru 2011: said 10407.8822, figure 10407.8822
+ok   oil: ru 2012: said 10596.086467, figure 10596.086467
+ok   oil: ru 2013: said 10765.117, figure 10765.117
+ok   oil: ru 2014: said 10853.319367, figure 10853.319367
+ok   oil: ru 2015: said 11033.9029, figure 11033.9029
+ok   oil: ru 2016: said 11245.220433, figure 11245.220433
+ok   oil: ru 2017: said 11230.126537, figure 11230.126537
+ok   oil: ru 2018: said 11383.19274, figure 11383.19274
+ok   oil: ru 2019: said 11474.150193, figure 11474.150193
+ok   oil: ru 2020: said 10500.40689, figure 10500.40689
+ok   oil: ru 2021: said 10774.575388, figure 10774.575388
+ok   oil: ru 2022: said 10979.745858, figure 10979.745858
+ok   oil: ru 2023: said 10909.49037, figure 10909.49037
+ok   oil: ru 2024: said 10533.967754, figure 10533.967754
+ok   oil: ru 2025: said 10534.200985, figure 10534.200985
+ok   oil: 2005, the US below both: said 1, figure 1
+ok   oil: 2025, the US more than twice either: said 1, figure 1
+ok   oil 2026: us: said 24050.4715, figure 24050.4715
+ok   oil 2026: sa: said 9429.54464, figure 9429.54464
+ok   oil 2026: ru: said 10502.665882, figure 10502.665882
+ok   oil 2026: world: said 100159.095912, figure 100159.095912
+ok   oil 2026: us_crude: said 13711.606167, figure 13711.606167
+ok   oil 2026: sa_crude: said 8148.333333, figure 8148.333333
+ok   oil 2026: ru_crude: said 9850.837493, figure 9850.837493
+ok   oil 2026: world_crude: said 79261.807768, figure 79261.807768
+ok   oil 2026: share 24%: said 24, figure 24
+ok   oil 2026: crude share 17%: said 17, figure 17
+ok   oil 2026: crude 1.7 times Saudi: said 1.7, figure 1.7
+ok   jobs: solar: said 359372.6287, figure 359372.6287
+ok   jobs: wind: said 130286.5544, figure 130286.5544
+ok   jobs: coal: said 125384.0254, figure 125384.0254
+ok   jobs: gas: said 369592.982, figure 369592.982
+ok   jobs: oil: said 544854.6971, figure 544854.6971
+ok   jobs: fossil: said 1039831.7046, figure 1039831.7046
+ok   jobs: sunwind: said 489659.1831, figure 489659.1831
+ok   jobs: solar_constr: said 172611.5823, figure 172611.5823
+ok   jobs: fossil 1.04 million: said 1.04, figure 1.04
+ok   jobs: solar and wind 490 thousand: said 490, figure 490
+ok   jobs: solar 2.9 times coal: said 2.9, figure 2.9
+ok   jobs: solar construction 48%: said 48, figure 48
+ok   jobs map: WV: said 0.032524, figure 0.032524
+ok   jobs map: OH: said 0.978834, figure 0.978834
+ok   jobs map: CA: said 45.942946, figure 45.942946
+ok   jobs map: TX: said 2.847108, figure 2.847108
+ok   jobs map: solar more: said ['AR', 'AZ', 'CA', 'CO', 'CT', 'DC', 'DE', 'FL', 'GA', 'HI', 'ID', 'IL', 'LA', 'MA', 'MD', 'ME', 'MI', 'MN', 'MO', 'MS', 'NC', 'NE', 'NH', 'NJ', 'NM', 'NV', 'NY', 'OK', 'OR', 'RI', 'SC', 'SD', 'TN', 'TX', 'UT', 'VA', 'VT', 'WA', 'WI'], figure ['AR', 'AZ', 'CA', 'CO', 'CT', 'DC', 'DE', 'FL', 'GA', 'HI', 'ID', 'IL', 'LA', 'MA', 'MD', 'ME', 'MI', 'MN', 'MO', 'MS', 'NC', 'NE', 'NH', 'NJ', 'NM', 'NV', 'NY', 'OK', 'OR', 'RI', 'SC', 'SD', 'TN', 'TX', 'UT', 'VA', 'VT', 'WA', 'WI']
+ok   jobs map: coal more: said ['AK', 'AL', 'IA', 'IN', 'KS', 'KY', 'MT', 'ND', 'OH', 'PA', 'WV', 'WY'], figure ['AK', 'AL', 'IA', 'IN', 'KS', 'KY', 'MT', 'ND', 'OH', 'PA', 'WV', 'WY']
+ok   jobs map: every tile held: said 51, figure 51
