@@ -4,9 +4,16 @@ For Samuel. Short bullets. Kept current; the state now is first, then each part 
 
 **Nothing landed. Nothing was sent. No model API was called: USD 0. Everything is on branches** (`wip/c910-notes`, `wip/c910-research`, `wip/c910-research-land`, `wip/c910-extraction`). No page a visitor sees changed and no table was written.
 
-## Since 21:10 UTC (13:10 PST): the second sitting, kept current (last line written 23:50 UTC)
+## Since 21:10 UTC (13:10 PST): the second sitting, kept current (last line written 00:07 UTC, 15 December)
 
 The window was not running from 17:22 to 21:10 UTC. Still nothing landed, nothing sent, USD 0.
+
+- **Every landing is blocked since 00:00 UTC on 15 December, by the calendar, not by a change (find C910-F10, 00:04 UTC).**
+  - One test fails on main itself: `tests/test_session408.py`, "a route that shows a figure is read or exempt". Seen on the main copy at `0850d15cd`: 1 failed, 6 passed.
+  - Cause: the value check reads a dated Digest for 33 days. The newest Digest is 12 November. Its 33 days ended at midnight UTC, so the check's list holds no dated Digest and the test asks for one.
+  - It passed at 23:33 UTC on the same code. I did not see it on GitHub: no branch was pushed to `task/` by this chain, so whether the gate there fails the same way is expected, not seen.
+  - A ready mend, one file, on `wip/c910-research` at `873cf7aa2`: the test stops asking for a dated route while no file is within the check's own window, and asks again the day a Digest is. 8 passed with it. It is a row for chain 900 (C910-F10), to take alone before anything else.
+  - Not mine to decide: whether the better answer is a new Digest. None has been written since 12 November.
 
 - **Read this before any CAISO tons figure below: California's hourly CO2 rate has a step in it (find C910-F9, 23:46 UTC).**
   - In the table every tons answer reads (`carbon_intensity_hourly`, the rate of the electricity consumed), California's rows change level and daily shape on 16 December 2025. ERCOT's rows show no step.
