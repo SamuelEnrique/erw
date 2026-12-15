@@ -184,13 +184,29 @@ def main():
         spec += [["val", f"res_{mm:02d}", f"res_{mm:02d}"], ["val", f"pow_{mm:02d}", f"pow_{mm:02d}"], ["ratio", f"ratio_{mm:02d}", f"res_{mm:02d}", f"pow_{mm:02d}"]]
     f = answer("q205", "How many times more do homes pay for natural gas than power plants do?", "", spec, rows, [T4],
                f"EIA natural gas prices, US, USD per thousand cubic feet, by who buys: homes (residential), businesses (commercial), factories (industrial) and power plants (electric power); the mean of the monthly prices, January to {MON[lmg - 1]} 2026 and all of 2025 "
-               "(not weighted by volume: homes buy most of their gas in winter, when their price is lowest). A home's price carries the local pipes, meters and service to the door; a power plant buys in bulk off the main pipeline.")
+               "(not weighted by volume: homes buy most of their gas in winter, when their price is lowest). A home's price carries the local pipes, meters and service to the door; a power plant buys in bulk off the main pipeline. "
+               "Also, weighted by each sector's monthly consumption (EIA natural gas consumption, MMcf): homes' and power plants' average price over the months; and the city-gate price (PG1), gas delivered to local distribution, the mean of the months.")
     rr = [f[f"ratio_{mm:02d}"] for mm in range(1, lmg + 1)]
+    vv = {k: gc[gc.entity == f"eia_gas_consumption:{c}:NUS"].drop_duplicates("m").set_index("m") for k, c in (("res", "VRS"), ("pow", "VEU"))}
+    pp_ = {k: gp[gp.entity == f"eia_gas_price:{c}:NUS"].drop_duplicates("m").set_index("m") for k, c in (("res", "PRS"), ("pow", "PEU"), ("gate", "PG1"))}
+    m26_ = [f"2026-{mm:02d}" for mm in range(1, lmg + 1)]
+    for k in ("res", "pow"):
+        rows += [row(T5, vv[k].loc[m_].entity, "consumption", vv[k].loc[m_].ts_utc, vv[k].loc[m_].value, f"{k}v_{m_[5:]}", m_) for m_ in m26_]
+    rows += [row(T4, pp_["gate"].loc[m_].entity, "price_citygate", pp_["gate"].loc[m_].ts_utc, pp_["gate"].loc[m_].value, "gate26", m_) for m_ in m26_]
+    A["q205"]["tables"] = [T4, T5]
+    A["q205"]["spec"] = A["q205"]["spec"] + [["mean", "gate_2026", "gate26"]]
+    f["gate_2026"] = sum(pp_["gate"].loc[m_].value for m_ in m26_) / len(m26_)
+    for k in ("res", "pow"):
+        f[f"{k}_w_2026"] = sum(pp_[k].loc[m_].value * vv[k].loc[m_].value for m_ in m26_) / sum(vv[k].loc[m_].value for m_ in m26_)
+    A["q205"]["figures"].update({"gate_2026": f["gate_2026"], "res_w_2026": f["res_w_2026"], "pow_w_2026": f["pow_w_2026"], "res_over_pow_w_2026": f["res_w_2026"] / f["pow_w_2026"],
+                                 "res_jan_vol_share": vv["res"].loc[m26_[0]].value / sum(vv["res"].loc[m_].value for m_ in m26_) * 100,
+                                 "res_last_vol_share": vv["res"].loc[m26_[-1]].value / sum(vv["res"].loc[m_].value for m_ in m26_) * 100})
     A["q205"]["figures"].update({"ratio_min_month": min(rr), "ratio_max_month": max(rr), "ratio_min_at": MON[rr.index(min(rr))], "ratio_max_at": MON[rr.index(max(rr))]})
     g = A["q205"]["figures"]
     A["q205"]["sentence"] = (f"About {f['res_over_pow_2026']:.1f} times: January to {MON[lmg - 1]} 2026 homes paid on average ${f['res_2026']:.2f} per thousand cubic feet, power plants ${f['pow_2026']:.2f} and factories ${f['ind_2026']:.2f} "
                              f"({f['res_over_ind_2026']:.1f} times). Month by month homes paid from {g['ratio_min_month']:.1f} times the power plants' price ({g['ratio_min_at']}) to {g['ratio_max_month']:.1f} times ({g['ratio_max_at']}). "
-                             f"In 2025: {f['res_over_pow_2025']:.1f} times.")
+                             f"In 2025: {f['res_over_pow_2025']:.1f} times. Weighted by what each bought each month, January to {MON[lmg - 1]} 2026: homes ${f['res_w_2026']:.2f}, power plants ${f['pow_w_2026']:.2f} "
+                             f"({f['res_w_2026'] / f['pow_w_2026']:.1f} times); gas at the city gates, before local delivery, averaged ${f['gate_2026']:.2f}.")
 
     # ---------------- q206: where the gas goes
     VE = {"VRS": "res", "VCS": "com", "VIN": "ind", "VEU": "pow", "VC0": "tot"}
@@ -563,7 +579,13 @@ def main():
     mt = sum(f[f"{s_}_ppct"] for s_ in top10) / 10; mb = sum(f[f"{s_}_ppct"] for s_ in bot10) / 10
     rho = spearman([f[f"{s_}_cpct"] for s_ in sts], [f[f"{s_}_ppct"] for s_ in sts])
     A["q219"]["figures"].update({"order_business_growth": oc, "top10": top10, "bottom10": bot10, "top10_mean_price_pct": mt, "bottom10_mean_price_pct": mb, "spearman": rho, "states_held": len(sts),
-                                 "fastest_price": max(sts, key=lambda s_: f[f"{s_}_ppct"]), "fastest_price_pct": max(f[f"{s_}_ppct"] for s_ in sts)})
+                                 "fastest_price": max(sts, key=lambda s_: f[f"{s_}_ppct"]), "fastest_price_pct": max(f[f"{s_}_ppct"] for s_ in sts),
+                                 "mid_mean_price_pct": sum(f[f"{s_}_ppct"] for s_ in oc[10:-10]) / len(oc[10:-10]), "n_mid": len(oc[10:-10]),
+                                 "top10_mean_p21": sum(f[f"{s_}_p21"] for s_ in top10) / 10, "bottom10_mean_p21": sum(f[f"{s_}_p21"] for s_ in bot10) / 10,
+                                 "top10_mean_p26": sum(f[f"{s_}_p26"] for s_ in top10) / 10, "bottom10_mean_p26": sum(f[f"{s_}_p26"] for s_ in bot10) / 10,
+                                 "va_rank_growth": oc.index("VA") + 1,
+                                 "spearman_wo_ne_dc_hi_ak_ca": spearman([f[f"{s_}_cpct"] for s_ in sts if s_ not in ("CT", "ME", "MA", "NH", "RI", "VT", "DC", "HI", "AK", "CA")],
+                                                                        [f[f"{s_}_ppct"] for s_ in sts if s_ not in ("CT", "ME", "MA", "NH", "RI", "VT", "DC", "HI", "AK", "CA")])})
     A["q219"]["sentence"] = ((("No, the other way" if rho < -0.2 else "Not clearly") if mt < mb else ("Yes" if rho > 0.2 else "Not clearly")) + f": from 2021 to 2026 (January to {MON[lm - 1]}) the household price rose on average {mt:.0f}% in the ten states where businesses' use grew most ({', '.join(top10)}) "
                              f"and {mb:.0f}% in the ten where it grew least ({', '.join(bot10)}). Across all {len(sts) - 1} states and DC the rank correlation of the two was {rho:+.2f}: the states where business grew most saw the smaller rises. The US household price rose {f['US_ppct']:.0f}%, business use {f['US_cpct']:.0f}%.")
 

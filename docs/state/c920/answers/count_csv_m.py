@@ -140,6 +140,11 @@ def main():
     put("q205", "res_2026", res26); put("q205", "pow_2026", pow26); put("q205", "ind_2026", ind26); put("q205", "res_over_pow_2026", res26 / pow26)
     put("q205", "res_over_pow_2025", mean([gpr[("PRS", m)] for m in m25]) / mean([gpr[("PEU", m)] for m in m25]))
     rr = [gpr[("PRS", m)] / gpr[("PEU", m)] for m in m26]
+    put("q205", "gate_2026", mean([gpr[("PG1", m)] for m in m26]))
+    rw = sum(gpr[("PRS", m)] * gvol[("VRS", m)] for m in m26) / sum(gvol[("VRS", m)] for m in m26)
+    pw = sum(gpr[("PEU", m)] * gvol[("VEU", m)] for m in m26) / sum(gvol[("VEU", m)] for m in m26)
+    put("q205", "res_w_2026", rw); put("q205", "pow_w_2026", pw); put("q205", "res_over_pow_w_2026", rw / pw)
+    put("q205", "res_jan_vol_share", gvol[("VRS", m26[0])] / sum(gvol[("VRS", m)] for m in m26) * 100)
     put("q205", "ratio_min_month", min(rr)); put("q205", "ratio_max_month", max(rr))
     for tag, ms in (("01", [f"2001-{m:02d}" for m in range(1, 13)]), ("25", m25), ("26", m26)):
         tot = sum(gvol[("VC0", m)] for m in ms)
@@ -333,6 +338,11 @@ def main():
     sts = [s for s in cg if s != "US"]; oc = sorted(sts, key=lambda s: -cg[s])
     put("q219", "top10_mean_price_pct", mean([pg[s] for s in oc[:10]])); put("q219", "bottom10_mean_price_pct", mean([pg[s] for s in oc[-10:]]))
     put("q219", "spearman", rho([cg[s] for s in sts], [pg[s] for s in sts])); put("q219", "US_ppct", pg["US"]); put("q219", "US_cpct", cg["US"])
+    put("q219", "mid_mean_price_pct", mean([pg[s] for s in oc[10:-10]]))
+    p21 = {s: mean([eprice[(s, f"2021-{m:02d}")] for m in range(1, lm + 1)]) for s in sts}
+    put("q219", "top10_mean_p21", mean([p21[s] for s in oc[:10]])); put("q219", "bottom10_mean_p21", mean([p21[s] for s in oc[-10:]])); put("q219", "va_rank_growth", oc.index("VA") + 1)
+    k = [s for s in sts if s not in ("CT", "ME", "MA", "NH", "RI", "VT", "DC", "HI", "AK", "CA")]
+    put("q219", "spearman_wo_ne_dc_hi_ak_ca", rho([cg[s] for s in k], [pg[s] for s in k]))
 
     # q220
     gen = {}

@@ -1,5 +1,5 @@
 # Chain 920, q216: Which part of the grid leans most on power from its neighbours?
-# Built by docs/state/c920/answers/build_m.py, 2026-12-15T22:53:21Z
+# Built by docs/state/c920/answers/build_m.py, 2026-12-15T22:59:58Z
 # Careful: EIA-930, each of the 13 regions of the lower 48, 2026 to the newest day held: the region's total interchange (its net flow with all its neighbours, positive when it sends power out), MWh, set against its demand, MWh, over the days both are held. A negative share is power bought in, as a percentage of what the region used. Neighbours include Canada and Mexico.
 # eia930_daily_total_interchange: Retrieved: 20261215T173912Z (UTC) by warehouse/connectors/eia930_daily_total_interchange.py (2,058 rows pulled this run; earlier months from checkpoints)
 # eia930_daily_total_interchange: Source: eia930:daily_total_interchange U.S. Energy Information Administration, Form EIA-930, daily total interchange by balancing authority (API route electricity/rto/daily-region-data, type TI), https://www.eia.gov/electricity/gridmonitor/

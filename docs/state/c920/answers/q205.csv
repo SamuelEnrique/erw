@@ -1,9 +1,12 @@
 # Chain 920, q205: How many times more do homes pay for natural gas than power plants do?
-# Built by docs/state/c920/answers/build_m.py, 2026-12-15T22:53:21Z
-# Careful: EIA natural gas prices, US, USD per thousand cubic feet, by who buys: homes (residential), businesses (commercial), factories (industrial) and power plants (electric power); the mean of the monthly prices, January to July 2026 and all of 2025 (not weighted by volume: homes buy most of their gas in winter, when their price is lowest). A home's price carries the local pipes, meters and service to the door; a power plant buys in bulk off the main pipeline.
+# Built by docs/state/c920/answers/build_m.py, 2026-12-15T22:59:58Z
+# Careful: EIA natural gas prices, US, USD per thousand cubic feet, by who buys: homes (residential), businesses (commercial), factories (industrial) and power plants (electric power); the mean of the monthly prices, January to July 2026 and all of 2025 (not weighted by volume: homes buy most of their gas in winter, when their price is lowest). A home's price carries the local pipes, meters and service to the door; a power plant buys in bulk off the main pipeline. Also, weighted by each sector's monthly consumption (EIA natural gas consumption, MMcf): homes' and power plants' average price over the months; and the city-gate price (PG1), gas delivered to local distribution, the mean of the months.
 # eia_gas_prices_state_monthly: Retrieved: 20261021T201723Z (UTC) by warehouse/connectors/eia_gas_prices_state.py; 0 requests of 30
 # eia_gas_prices_state_monthly: Source: eia:natural-gas/pri/sum U.S. Energy Information Administration, Natural Gas Monthly, prices by state (API v2, route natural-gas/pri/sum), https://www.eia.gov/naturalgas/monthly/
 # eia_gas_prices_state_monthly: File holds 72550 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+# eia_gas_consumption_state_monthly: Retrieved: 20261021T202219Z (UTC) by warehouse/connectors/eia_gas_consumption_state.py; 0 requests of 30
+# eia_gas_consumption_state_monthly: Source: eia:natural-gas/cons/sum U.S. Energy Information Administration, Natural Gas Monthly, consumption by state (API v2, route natural-gas/cons/sum), https://www.eia.gov/naturalgas/monthly/
+# eia_gas_consumption_state_monthly: File holds 63420 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
 table,entity,variable,ts_utc,value,role,label
 eia_gas_prices_state_monthly,eia_gas_price:PRS:NUS,price_residential,2025-01-01T00:00:00Z,12.44,res25,2025-01
 eia_gas_prices_state_monthly,eia_gas_price:PRS:NUS,price_residential,2025-02-01T00:00:00Z,12.97,res25,2025-02
@@ -109,3 +112,24 @@ eia_gas_prices_state_monthly,eia_gas_price:PEU:NUS,price_electric_power,2026-06-
 eia_gas_prices_state_monthly,eia_gas_price:PEU:NUS,price_electric_power,2026-06-01T00:00:00Z,3.28,pow_06,2026-06
 eia_gas_prices_state_monthly,eia_gas_price:PEU:NUS,price_electric_power,2026-07-01T00:00:00Z,3.48,pow26,2026-07
 eia_gas_prices_state_monthly,eia_gas_price:PEU:NUS,price_electric_power,2026-07-01T00:00:00Z,3.48,pow_07,2026-07
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption,2026-01-01T00:00:00Z,974032.0,resv_01,2026-01
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption,2026-02-01T00:00:00Z,723153.0,resv_02,2026-02
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption,2026-03-01T00:00:00Z,481026.0,resv_03,2026-03
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption,2026-04-01T00:00:00Z,283292.0,resv_04,2026-04
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption,2026-05-01T00:00:00Z,188328.0,resv_05,2026-05
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption,2026-06-01T00:00:00Z,126292.0,resv_06,2026-06
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption,2026-07-01T00:00:00Z,110798.0,resv_07,2026-07
+eia_gas_consumption_state_monthly,eia_gas_consumption:VEU:NUS,consumption,2026-01-01T00:00:00Z,1093057.0,powv_01,2026-01
+eia_gas_consumption_state_monthly,eia_gas_consumption:VEU:NUS,consumption,2026-02-01T00:00:00Z,946656.0,powv_02,2026-02
+eia_gas_consumption_state_monthly,eia_gas_consumption:VEU:NUS,consumption,2026-03-01T00:00:00Z,917974.0,powv_03,2026-03
+eia_gas_consumption_state_monthly,eia_gas_consumption:VEU:NUS,consumption,2026-04-01T00:00:00Z,897774.0,powv_04,2026-04
+eia_gas_consumption_state_monthly,eia_gas_consumption:VEU:NUS,consumption,2026-05-01T00:00:00Z,1004412.0,powv_05,2026-05
+eia_gas_consumption_state_monthly,eia_gas_consumption:VEU:NUS,consumption,2026-06-01T00:00:00Z,1198789.0,powv_06,2026-06
+eia_gas_consumption_state_monthly,eia_gas_consumption:VEU:NUS,consumption,2026-07-01T00:00:00Z,1531221.0,powv_07,2026-07
+eia_gas_prices_state_monthly,eia_gas_price:PG1:NUS,price_citygate,2026-01-01T00:00:00Z,6.74,gate26,2026-01
+eia_gas_prices_state_monthly,eia_gas_price:PG1:NUS,price_citygate,2026-02-01T00:00:00Z,6.55,gate26,2026-02
+eia_gas_prices_state_monthly,eia_gas_price:PG1:NUS,price_citygate,2026-03-01T00:00:00Z,4.8,gate26,2026-03
+eia_gas_prices_state_monthly,eia_gas_price:PG1:NUS,price_citygate,2026-04-01T00:00:00Z,4.34,gate26,2026-04
+eia_gas_prices_state_monthly,eia_gas_price:PG1:NUS,price_citygate,2026-05-01T00:00:00Z,4.35,gate26,2026-05
+eia_gas_prices_state_monthly,eia_gas_price:PG1:NUS,price_citygate,2026-06-01T00:00:00Z,5.36,gate26,2026-06
+eia_gas_prices_state_monthly,eia_gas_price:PG1:NUS,price_citygate,2026-07-01T00:00:00Z,5.43,gate26,2026-07

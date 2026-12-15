@@ -1,5 +1,5 @@
 {
- "built": "2026-12-15T22:53:21Z",
+ "built": "2026-12-15T22:59:58Z",
  "tables": {
   "eia_retail_sales_monthly": [
    "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261128T160737Z-github (2026-11-28T16:07:37Z); that run's own header of the table follows",
@@ -4473,7 +4473,7 @@
    "id": "q205",
    "question": "How many times more do homes pay for natural gas than power plants do?",
    "status": "answered",
-   "sentence": "About 4.1 times: January to July 2026 homes paid on average $19.05 per thousand cubic feet, power plants $4.68 and factories $5.55 (3.4 times). Month by month homes paid from 1.3 times the power plants' price (January) to 7.6 times (July). In 2025: 4.6 times.",
+   "sentence": "About 4.1 times: January to July 2026 homes paid on average $19.05 per thousand cubic feet, power plants $4.68 and factories $5.55 (3.4 times). Month by month homes paid from 1.3 times the power plants' price (January) to 7.6 times (July). In 2025: 4.6 times. Weighted by what each bought each month, January to July 2026: homes $16.27, power plants $4.66 (3.5 times); gas at the city gates, before local delivery, averaged $5.37.",
    "figures": {
     "res_2026": 19.054285714285715,
     "res_2025": 18.63083333333333,
@@ -4508,6 +4508,12 @@
     "res_07": 26.45,
     "pow_07": 3.48,
     "ratio_07": 7.600574712643678,
+    "gate_2026": 5.367142857142857,
+    "res_w_2026": 16.27383801981419,
+    "pow_w_2026": 4.656504344006358,
+    "res_over_pow_w_2026": 3.4948615565582237,
+    "res_jan_vol_share": 33.73947537878591,
+    "res_last_vol_share": 3.8379297528404828,
     "ratio_min_month": 1.3295238095238096,
     "ratio_max_month": 7.600574712643678,
     "ratio_min_at": "January",
@@ -4689,12 +4695,18 @@
      "ratio_07",
      "res_07",
      "pow_07"
+    ],
+    [
+     "mean",
+     "gate_2026",
+     "gate26"
     ]
    ],
    "tables": [
-    "eia_gas_prices_state_monthly"
+    "eia_gas_prices_state_monthly",
+    "eia_gas_consumption_state_monthly"
    ],
-   "careful": "EIA natural gas prices, US, USD per thousand cubic feet, by who buys: homes (residential), businesses (commercial), factories (industrial) and power plants (electric power); the mean of the monthly prices, January to July 2026 and all of 2025 (not weighted by volume: homes buy most of their gas in winter, when their price is lowest). A home's price carries the local pipes, meters and service to the door; a power plant buys in bulk off the main pipeline.",
+   "careful": "EIA natural gas prices, US, USD per thousand cubic feet, by who buys: homes (residential), businesses (commercial), factories (industrial) and power plants (electric power); the mean of the monthly prices, January to July 2026 and all of 2025 (not weighted by volume: homes buy most of their gas in winter, when their price is lowest). A home's price carries the local pipes, meters and service to the door; a power plant buys in bulk off the main pipeline. Also, weighted by each sector's monthly consumption (EIA natural gas consumption, MMcf): homes' and power plants' average price over the months; and the city-gate price (PG1), gas delivered to local distribution, the mean of the months.",
    "note": ""
   },
   {
@@ -9593,7 +9605,15 @@
     "spearman": -0.3739366515837104,
     "states_held": 51,
     "fastest_price": "DC",
-    "fastest_price_pct": 93.15468521858628
+    "fastest_price_pct": 93.15468521858628,
+    "mid_mean_price_pct": 29.753717353789067,
+    "n_mid": 31,
+    "top10_mean_p21": 118.01222222222222,
+    "bottom10_mean_p21": 185.39777777777778,
+    "top10_mean_p26": 152.48111111111112,
+    "bottom10_mean_p26": 270.0288888888889,
+    "va_rank_growth": 5,
+    "spearman_wo_ne_dc_hi_ak_ca": -0.2696864111498258
    },
    "spec": [
     [

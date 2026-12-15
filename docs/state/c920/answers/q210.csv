@@ -1,5 +1,5 @@
 # Chain 920, q210: Did Americans burn more jet fuel this year than in 2019, before the pandemic?
-# Built by docs/state/c920/answers/build_m.py, 2026-12-15T22:53:21Z
+# Built by docs/state/c920/answers/build_m.py, 2026-12-15T22:59:58Z
 # Careful: EIA product supplied of kerosene-type jet fuel, US, thousand barrels, January to July of each year 2017 to 2026. Product supplied is fuel taken for use in the US, including fuel loaded on flights that leave the country; military and cargo flights burn it too.
 # eia_product_supplied_monthly: Retrieved: 20261021T230416Z (UTC) by warehouse/connectors/eia_product_supplied.py; 0 requests of 19
 # eia_product_supplied_monthly: Source: eia:petroleum/cons/psup U.S. Energy Information Administration, Petroleum Supply Monthly, product supplied (API v2, route petroleum/cons/psup), https://www.eia.gov/petroleum/supply/monthly/

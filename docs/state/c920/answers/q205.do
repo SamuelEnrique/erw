@@ -1,7 +1,7 @@
 * Reprint the figures of question q205 of chain 920 from q205.csv (Stata; not run here).
 * How many times more do homes pay for natural gas than power plants do?
-* The csv's first 6 lines are its provenance comment; its header is line 7.
-import delimited using "q205.csv", clear varnames(7) rowrange(8) stringcols(1 2 3 4 6 7) asdouble encoding(utf-8)
+* The csv's first 9 lines are its provenance comment; its header is line 10.
+import delimited using "q205.csv", clear varnames(10) rowrange(11) stringcols(1 2 3 4 6 7) asdouble encoding(utf-8)
 destring value, replace force
 * f1 = res_2026; expected 19.054285714285715
 quietly summarize value if role == "res26"
@@ -138,3 +138,7 @@ display "pow_07 = " %20.6f f32
 * f33 = ratio_07; expected 7.600574712643678
 scalar f33 = f31/f32
 display "ratio_07 = " %20.6f f33
+* f34 = gate_2026; expected 5.367142857142857
+quietly summarize value if role == "gate26"
+scalar f34 = r(mean)
+display "gate_2026 = " %20.6f f34
