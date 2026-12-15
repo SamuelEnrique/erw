@@ -51,6 +51,8 @@ Short bullets, newest first. Times UTC. Model spend: USD 0. Progress, one line a
   ERCOT's own count (its audit report of 10 December): 344 loads with 180 GW qualified for Batch Zero, 73 GW of it
   base load. **One thing for your read:** that report's sentence says "234" loads qualified where its table, twice,
   says 344. The waits table uses the table's 344.
+- **Part E, Montana:** NorthWestern names its three data-center requests quarter by quarter. None has a service agreement
+  after up to 23 months; one (Sabey) was terminated; the first start date moved from early 2026 to late 2027.
 - **Six of window 910's files held off main (my decision, 01:37):** its hand read of the extracted deals, facilities and
   policy rows keeps each sample row's id, and those rows are held (license needed). On main they would stop the daily
   run at its held-data check, as on 12 and 13 December. The repository is public, so three of its run files with the

@@ -588,6 +588,38 @@ Pennsylvania 2,010 + 3,400, Maryland 3,045 + 1,585, West Virginia 175 + 5,870, N
   95, 101 and 117 GW are not one series either. A study is a customer's request for one; it is not dated here, so no
   wait comes from it.
 
+## NorthWestern Energy (Montana): three data-center requests followed through twelve quarterly releases (session 21036, 15 December)
+
+NorthWestern Energy Group's earnings releases (8-K exhibit 99.1, all 12 filed from 15 February 2024 to 5 November 2026; 25
+SEC requests through `runs/c900/sec_slides.py`, the words in `runs/c900/sec_pipe/nwe_read2.out`) and its slides of 5 November
+2026 (exhibit 99.2) name each data-center counterparty and the combined requirement, quarter by quarter. Every figure below
+is the release's own sentence:
+
+| Release | Counterparties named, and the stage | Combined requirement: first year, then by 2030 |
+|---|---|---|
+| 13 Feb 2025 | two nonbinding letters of intent, announced December 2024 (not named) | 75 MW "beginning in early 2026", "up to 400 megawatts or more by 2030" |
+| 31 Jul 2025 | the two, and Quantica Infrastructure (letter of intent, July 2025: "Phase 1 need of 5 megawatts in 2026 with growth up to 500 megawatts by 2030") | the December two as before |
+| 30 Oct 2025 | the three; a development agreement with Sabey | 175 MW "beginning in late 2027, or earlier", up to 1,100 MW or more by 2030 |
+| 12 Feb 2026 | Sabey Data Centers and Atlas Power Holdings named as the December two; development agreements with both | 175 MW, late 2027 or earlier, up to 1,100 MW |
+| 30 Apr 2026 | a development agreement with Quantica, April 2026 | 150 MW "beginning in late 2027", up to "approximately 1,500 megawatts or more by 2030" |
+| 30 Jul 2026 | as before | 150 MW, late 2027, up to about 1,500 MW |
+| 5 Nov 2026 | "Our previously disclosed development agreement with Sabey Data Centers has been terminated"; Atlas and Quantica remain | 75 MW, late 2027, up to about 1,250 MW |
+
+- **No electric service agreement is signed** in any release: the last says "We are working with Atlas and Quantica to execute
+  electric service agreements." The slides of 5 November give each: Atlas, announced 19 December 2024, study load 75 MW
+  ramping to 150 MW, targeted start late 2027; Quantica, announced 30 July 2025, 25 MW ramping to 1,100 MW, early 2029.
+- **What can be said of a wait:** the first start date moved from "early 2026" (February 2025) to "late 2027" (October
+  2025). Atlas had waited at least 686 days, from its announcement (19 December 2024) to the release of 5 November 2026,
+  without an electric service agreement: a lower bound, and not to energization. One of three requests (Sabey) ended
+  without service. Three requests are too few for any median.
+- **The 2030 figure is a requirement the company states, not a sum of the named loads:** the slides' two ranges reach 150
+  and 1,100 MW, the release's combined figure about 1,250 MW.
+- **Others read the same morning (12 requests), no list of requests:** Black Hills (Wyoming) names one contracted data
+  center (Google, Cheyenne, "contracted to be served through 2.7 GW of resources", agreements signed 30 September 2026) and
+  Wyoming Electric's peak of 439 MW on 20 July 2026 against 379 MW on 20 June 2025; Portland General Electric states industrial
+  demand 9% up "driven by continued growth from high-tech and data center customers", no figure of requests; IDACORP's and
+  OGE's releases name no data-center or large-load figure.
+
 ## Ontario (Canada) by size class (session 21032)
 
 From the internal table `ieso_load_waits.csv` (written at 12:24 today; time until the IESO's list shows each stage,
