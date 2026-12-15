@@ -1,0 +1,4 @@
+382c382
+< thirty_k_c910.json:mb04	none (none)	How much higher or lower was Houston hub real-time power in ERCOT in 2025 than in 2023, in percent?
+---
+> thirty_k_c910.json:mb04	ercot_hub_price	How much higher or lower was Houston hub real-time power in ERCOT in 2025 than in 2023, in percent?

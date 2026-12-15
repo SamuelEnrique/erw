@@ -57,7 +57,11 @@ EXAMPLE = "What did a flat 300 MW load pay for day-ahead energy in ERCOT against
 # covers one grid's hub and refuses the others as places it does not cover (the thirty's b01)
 # session 23040 (the sixth thirty's hc02): "a constant 50 MW load" is not the phrase "constant load" and was taken by no answer
 FLAT_WORDS = ("flat", "baseload", "round-the-clock", "around the clock", "24/7", "constant load", " constant ",
-              " 24 hours a day ", " 24 hours per day ", " 24 hours each day ", " 24 hours every day ", " every hour of ")      # session 23052
+              " 24 hours a day ", " 24 hours per day ", " 24 hours each day ", " 24 hours every day ", " every hour of ",      # session 23052
+              # session 23101 (the eleventh thirty's mc01, "A 250 MW load drawing the same power every hour in SPP during 2025: what was its
+              # day-ahead energy bill, and its CO2 in tons at the average rate?", taken by no answer): a lender's words for a flat load
+              " same power every hour ", " same power each hour ", " same power in every hour ", " same mw every hour ", " same mw each hour ",
+              " same amount every hour ", " same amount each hour ", " steady load ", " steady draw ")
 # session 23040 (the fifth thirty's gc03): a load that "ran only from 10 a.m. to 4 p.m." is not flat and was taken by no answer. The words
 # that say a load runs part of the time, as engine.words pads them; compute refuses by name one that gives no two clock hours
 ONLY_WORDS = (" ran only ", " runs only ", " run only ", " running only ", " operated only ", " operates only ", " operating only ",
@@ -309,7 +313,7 @@ def _period(question, in_dir, grids, asked):
     return a, end, f"in the twelve months from {a.strftime('%Y-%m')} to {(end - pd.Timedelta(days=1)).strftime('%Y-%m')}"
 
 
-def compute(in_dir=None, question=None):
+def compute(in_dir=None, question=None, _co2_out=None):
     w = _words(question)
     # session 23040 (the fifth thirty's gc03): a daily window between two clock hours, read before anything else; beside a window, "each
     # day" and "daily" say how the load runs and name no span
@@ -341,6 +345,8 @@ def compute(in_dir=None, question=None):
     mw, stated = _mw(question)
     grids = _grids(question)
     asked = _asked(question)
+    if _co2_out is not None:      # session 23101: asked again for the dollars alone, the CO2 not held named on the card
+        asked = [m for m in asked if m != "co2"]
     # session 23027: the marginal rate (the twenty's n03 refused it by name until the table was read here). A grid with no AVERT region held
     # is left out by name; the table is opened before any large table, so that a machine without it refuses at once and names it
     no_marginal = []
@@ -380,6 +386,12 @@ def compute(in_dir=None, question=None):
                          "hours_held": int(len(own)), "hours_period": total})
             continue
         held[g] = (price, rate, preads, pcounts, cread, own)
+    if not held and _co2_out is None and "price" in asked and "co2" in asked and "co2m" not in asked and left and all(
+            (x["hours_price"] or 0) >= FLOOR * x["hours_period"] for x in left):
+        # chain 910 (session 23101, the eleventh thirty's mc01, a flat 250 MW load in SPP in 2025, its bill and its CO2): no grid named holds an
+        # hourly CO2 rate in 95 percent of the hours, and each holds its price. The dollars are given, and the CO2 is named as not held with
+        # its counts; no missing hour is filled, and the year's mean rate is not set on the hours that lack one
+        return compute(in_dir, question, _co2_out=left)
     if not held:
         raise NoData(f"no grid named holds {what} in at least 95 percent of {period_said}: "
                      + "; ".join(f"{x['grid']} {x['hours_held']:,} of {x['hours_period']:,} hours" for x in left))
@@ -452,6 +464,8 @@ def compute(in_dir=None, question=None):
                if by_month else "")
             + ("" if stated else " (No size was named: the figures are for 1 MW.)")
             + (f" ({DRAW_UNSAID_ASKS})" if unsaid else "")      # session 23093
+            + "".join(f" (Its CO2 is not given: {x['grid']} holds an hourly CO2 rate in {x['hours_rate']:,} of the {x['hours_period']:,} hours.)"
+                      for x in (_co2_out or []))      # session 23101
             + "".join(f" ({x['grid']} was named and is left out: it holds {what} in under 95 percent of the hours.)" for x in left)
             + "".join(f" ({g} was named and is left out: no marginal rate is held for it.)" for g in no_marginal))
     priced = [t for t in TABLES if t not in (CI_TABLE, rm.TABLE)]
@@ -460,7 +474,8 @@ def compute(in_dir=None, question=None):
                 and (t != "iso_hub_prices_history" or set(held) - {"ERCOT"}))]
     return rows, {"tables": [table_line(t, in_dir) for t in used], "asks": asks, "words": words, "first": joint[0], "last": joint[-1],
                   "hours_period": total, "left": left, "no_marginal": no_marginal, "stated": stated, "asked": asked, "what": what,
-                  "window": window, "by_month": by_month, "clock": _clocks_said(list(held)) if window else "", "draw_unsaid": unsaid}
+                  "window": window, "by_month": by_month, "clock": _clocks_said(list(held)) if window else "", "draw_unsaid": unsaid,
+                  "co2_out": list(_co2_out or [])}
 
 
 MEASURES = ("price", "co2", "co2_marginal")
@@ -569,6 +584,13 @@ def card(rows, meta, n):
                         + (f" (asked for dollars alone it is compared: {fmt(x['hours_price'], 0)} of those hours hold its price)"
                            if has_usd and has_t and (x.get("hours_price") or 0) >= FLOOR * x["hours_period"] else "") for x in meta["left"])
     out_first += "".join(f". {g} was named and is left out: no marginal rate is held for it" for g in meta.get("no_marginal", []))
+    # session 23101: the CO2 asked and not held, said in the first sentence with its counts
+    co2_out = meta.get("co2_out", [])
+    if co2_out:
+        out_first += (f". Its CO2 is not given: {co2_out[0]['grid']}'s hourly CO2 rate is held in {fmt(co2_out[0]['hours_rate'], 0)} of the "
+                      f"period's {fmt(co2_out[0]['hours_period'], 0)} hours"
+                      + "".join(f", {x['grid']}'s in {fmt(x['hours_rate'], 0)}" for x in co2_out[1:])
+                      + ", under the 95 percent this answer needs, and no missing hour is filled")
     head = f"{load} {meta['words']}" + (", at day-ahead prices" if has_usd else "")
     whole = "; ".join(f"{g} {of(g)}" for g in kept) + f", {over}"
     first = "price" if has_usd else "co2" if has_t else "co2_marginal"
@@ -642,6 +664,10 @@ def card(rows, meta, n):
                 f"{fmt(x['hours_period'], 0)} hours, under 95 percent. ")
     for g in meta.get("no_marginal", []):
         why += f"{g} was named and is not in it: {rm.not_held(g)}. "
+    for x in meta.get("co2_out", []):      # session 23101
+        why += (f"The CO2 was asked and is not given: {x['grid']}'s hourly CO2 rate (EIA-930, carbon_intensity_hourly) is held in "
+                f"{fmt(x['hours_rate'], 0)} of the period's {fmt(x['hours_period'], 0)} hours. The tons over the hours held would leave out the "
+                "others, and the year's mean rate set on the hours that lack one would be a figure the ERW does not hold, so neither is given. ")
     lacking = sorted({r["month"] for r in rows if r["measure"] == first and int(r["hours"]) < 0.99 * int(r["hours_in_month"])})
     if lacking and not by_month:      # by month they are named above, with their counts
         why += "Months with under 99 percent of their hours in the comparison: " + ", ".join(lacking) + ". "
