@@ -61,9 +61,11 @@ document's sha256 is kept; its text stays on the data machine.
    before), else the parent. The state is one the sentence names; else the named company's one state in EIA-861; else
    the parent's, when it has one; else blank. The grid is an ISO or RTO the sentence names; else the named company's
    balancing authority in EIA-861; else the parent's, when it has one. Each says which basis it used.
-7. **Found again.** Code finds the figure as written, the stage words and the date words again in the sentence's text
+7. **Whose figure.** A sentence that gives the figure as another body's (a grid operator's or an analyst's forecast,
+   "according to", "nationally") is flagged in `x_whose`; the row stays, and is not the company's own statement.
+8. **Found again.** Code finds the figure as written, the stage words and the date words again in the sentence's text
    (`x_found_again`).
-8. **One sentence once a filing.** A combined filing that prints a sentence once for each company it covers gives one
+9. **One sentence once a filing.** A combined filing that prints a sentence once for each company it covers gives one
    set of rows.
 
 Three parents' slides and releases were read first by chain 900, with patterns written for each: Exelon's slides,
