@@ -488,6 +488,15 @@ class CallBDeals(unittest.TestCase):
         """C58, both readers of curtailment try 3 of chain 930: 747% from the lowest November since 2017."""
         self.assertIn("is the lowest of that month in five years or more, the Fact also gives the change", self.SRC)
 
+    def test_a_company_s_figure_is_the_part_in_scope_in_the_niche_s_unit(self):
+        """C60, reader b of EV try 5 of chain 930: EVgo's 5,530 stalls held partner and robotaxi stalls; six units."""
+        self.assertIn("value gives the part inside the scope and names what it counts", self.SRC)
+        self.assertIn("that count first, in that unit, beside any count of the company's own", self.SRC)
+
+    def test_a_figure_given_two_ways_is_given_both_ways(self):
+        """C61, reader a of EV try 5 of chain 930: EVgo's use per stall fell, and rose 7% without automakers' programs."""
+        self.assertIn("the sentence gives both, never only the one that falls or only the one that rises", self.SRC)
+
     def test_a_change_under_one_percent_is_little_changed(self):
         """C39, both readers of geothermal try 2 of chain 930: 9.0 MW (0.3%) written as a fall after years of rises."""
         self.assertIn("written as little changed, never as a ", self.SRC)
@@ -745,8 +754,8 @@ class NoSearchTalk(unittest.TestCase):
                "capital": {"fact": {"text": "No round was found on the companies' own news pages read (IONNA, Voltera).", "sources": []}},
                "sources": [{"id": "S1", "title": "A page read today", "url": "u"}]}
         out = R.no_search_talk(rep, lines.append)
-        self.assertEqual(out["open_questions"][0]["text"], "Does it shorten the wait? No source measures either against the time to operation.")
-        self.assertEqual(out["landscape"]["companies"][0]["value"], "Superchargers worldwide; the sources give no US count")
+        self.assertEqual(out["open_questions"][0]["text"], "Does it shorten the wait? No source cited measures either against the time to operation.")
+        self.assertEqual(out["landscape"]["companies"][0]["value"], "Superchargers worldwide; the sources cited give no US count")
         self.assertEqual(out["landscape"]["companies"][0]["url"], "https://x/pages read")
         self.assertEqual(out["capital"]["fact"]["text"], "No round was found on the companies' own news pages (IONNA, Voltera).")
         self.assertEqual(out["open_questions"][0]["sources"], ["S1"])

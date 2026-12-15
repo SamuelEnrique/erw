@@ -2055,7 +2055,15 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         "latest_round is a round of equity (a seed, a Series, a growth round, a convertible note sold to investors); a "
         "credit facility, a loan or a grant is a capital row, never the latest round; a company that filed an SEC Form D "
         "is Private unless the notes say it is listed or owned by another, and the Form D's total sold is a round only "
-        "with its date. In a capital row, amount holds one figure and its scale and nothing else (2.7 billion, up to 1.9 billion); what "
+        "with its date. "
+        # chain 930 (C60, reader b of EV try 5 of chain 930: EVgo's 5,530 stalls written as its own public stalls while
+        # its release splits them into 4,020 public, 1,390 run for partners and 120 for robotaxis; the rows counted in
+        # six units, stations, stalls, chargers, locations, sites and stores, while the series' own publisher counts
+        # public ports by network)
+        "When a page splits a company's figure into parts inside and outside the niche's scope (public and fleet, owned "
+        "and run for others), value gives the part inside the scope and names what it counts. When the notes give the "
+        "niche's own measure by company from the publisher of the niche's series (ports by network), each row gives "
+        "that count first, in that unit, beside any count of the company's own. In a capital row, amount holds one figure and its scale and nothing else (2.7 billion, up to 1.9 billion); what "
         "it is for goes in kind, and a row is one award or round to one recipient. A company a state owns (Orano, Urenco's state shareholders) is "
         "State-owned, never Public; a company listed outside the United States is Public with its exchange in ticker "
         "(\"LSE: GTC\"). The round's name is the source's own (\"Series B\", \"growth equity\", \"financing\"): never a remark "
@@ -2235,6 +2243,11 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         "When the month a year before is the lowest of that month in five years or more, the Fact also gives the change "
         "against the same month two years before and the year to date against the same months of the year before, and the "
         "title follows the year to date. "
+        # chain 930 (C61, reader a of EV try 5 of chain 930: EVgo's quarter told by its use per stall falling from 295
+        # to 283 kWh a day and its revenue, while the same release gave charging revenue up 29% and use per stall up 7%
+        # without the automakers' charging programs)
+        "When a cited passage gives a company's or a market's figure two ways (in total and without one part, reported "
+        "and adjusted), the sentence gives both, never only the one that falls or only the one that rises. "
         # chain 930 (C26, both readers of LNG try 2 of chain 930: "the March high came after the Strait of Hormuz closed",
         # while March was 0.7% a day above December 2025, before the closure)
         "A series' value is never joined to an event by words of time (\"after\", \"following\", \"since\", \"as\") unless a "
@@ -3886,10 +3899,10 @@ def no_rows_talk(fact, log):
     return fact
 
 
-_SEARCH_TALK = [(re.compile(r"\bNo page (?:read|found|cited)(?: today)?\b"), "No source"),
-                (re.compile(r"\bno page (?:read|found|cited)(?: today)?\b"), "no source"),
-                (re.compile(r"\bThe pages? (?:read|found)(?: today)?\b"), "The sources"),
-                (re.compile(r"\bthe pages? (?:read|found)(?: today)?\b"), "the sources"),
+_SEARCH_TALK = [(re.compile(r"\bNo page (?:read|found|cited)(?: today)?\b"), "No source cited"),
+                (re.compile(r"\bno page (?:read|found|cited)(?: today)?\b"), "no source cited"),
+                (re.compile(r"\bThe pages? (?:read|found)(?: today)?\b"), "The sources cited"),
+                (re.compile(r"\bthe pages? (?:read|found)(?: today)?\b"), "the sources cited"),
                 (re.compile(r"\b(pages?) read(?: today)?\b"), r"\1")]
 _SEARCH_TALK_SKIP = {"url", "id", "sources", "series_id", "kind", "retrieved"}
 
@@ -3897,8 +3910,10 @@ _SEARCH_TALK_SKIP = {"url", "id", "sources", "series_id", "kind", "retrieved"}
 def no_search_talk(o, log, key=""):
     """Chain 930 (C56, both readers of time to connect try 3 of chain 930: "no page read" five times; reader b of LNG
     try 3: "No page read gives a date"; EV try 5: "the pages read give no US count"): a report speaks of its sources,
-    never of the tool's own reading. "No page read gives" is written "No source gives", "the pages read" "the sources";
-    every string of the finished report is read, its urls and ids aside."""
+    never of the tool's own reading. "No page read gives" is written "No source cited gives", "the pages read" "the
+    sources cited" (reader b of EV try 5 of chain 930: "no source gives a US count" claimed what the series' own publisher
+    disproves, so the words keep to the report's own sources); every string of the finished report is read, its urls
+    and ids aside."""
     if isinstance(o, dict):
         return {k: (v if k in _SEARCH_TALK_SKIP else no_search_talk(v, log, k)) for k, v in o.items()}
     if isinstance(o, list):
