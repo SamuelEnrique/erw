@@ -1,5 +1,5 @@
 # Chain 920, q98: Which grid area's demand grew most from 2025 to 2026, of the large ones?
-# Built by docs/state/c920/answers/build_g.py, 2026-12-15T13:45:34Z
+# Built by docs/state/c920/answers/build_g.py, 2026-12-15T14:38:10Z
 # Careful: EIA-930 balancing areas with at least 50 million MWh in the days counted of 2025; EIA's daily totals, 1 January to 13 December of each year, the same days in both years: 30 October, 5 and 6 November are missing from 2026 in the table and are left out of both. PJM covers 13 states and DC, Virginia among them; no Virginia-only figure is in EIA-930.
 # eia930_daily_demand: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261214T170853Z-github (2026-12-14T17:08:53Z); that run's own header of the table follows
 # eia930_daily_demand: Retrieved: 20261214T162116Z (UTC) by warehouse/connectors/eia930_daily_demand.py --days 5 (330 rows pulled this run and merged; the earlier days as the earlier runs wrote them)

@@ -1,5 +1,5 @@
 # Chain 920, q82: In Florida, is the busiest hour of a winter day in the morning?
-# Built by docs/state/c920/answers/build_g.py, 2026-12-15T13:45:33Z
+# Built by docs/state/c920/answers/build_g.py, 2026-12-15T14:38:10Z
 # Careful: Florida Power & Light's balancing area (most of Florida's east coast and south), EIA-930. Each day's busiest hour, by its start in Eastern time; morning means before noon. Winter: 1 December 2025 to 28 February 2026; summer: June to August 2026. Days with fewer than 23 hours held are left out.
 # eia930_ba_demand_hourly: Retrieved: 20261215T061040Z (UTC) by warehouse/connectors/eia930_region_hourly.py
 # eia930_ba_demand_hourly: Source: eia:gridmonitor/sixMonthFiles EIA-930 six-month files (Hourly Electric Grid Monitor), https://www.eia.gov/electricity/gridmonitor/about

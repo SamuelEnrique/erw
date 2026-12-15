@@ -1,6 +1,6 @@
 # Twenty more year-end questions (Part H), written before any table was opened for them (chain 920, session 25001)
 
-Energy Research Warehouse (ERW), chain 920, lab-desktop window 3, 15 December 2026. Written from 14:31 UTC. The brief says to do the next twenty questions "the same way" and to go on until the window is stopped.
+Energy Research Warehouse (ERW), chain 920, lab-desktop window 3, 15 December 2026. Written from about 14:25 UTC, committed at 14:29. The brief says to do the next twenty questions "the same way" and to go on until the window is stopped.
 
 No table of `warehouse/output` has been opened for these twenty. Some things are already known from the first hundred questions, and are listed here so they are not taken for new reading:
 

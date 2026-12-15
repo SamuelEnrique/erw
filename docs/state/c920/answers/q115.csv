@@ -1,0 +1,55 @@
+# Chain 920, q115: Is more money going into building power plants and power lines this year than last?
+# Built by docs/state/c920/answers/build_h.py, 2026-12-15T14:36:04Z
+# Careful: Census Bureau, value of construction put in place (C30), monthly, USD, not seasonally adjusted, January to 2026-08 of each year; the latest months are preliminary and are revised. Private 'electric' is power plants and lines; private 'power' adds oil and gas facilities; public 'power' is government-owned. Not adjusted for inflation.
+# census_c30_construction_monthly: Retrieved: 20261024T045602Z (UTC) by warehouse/connectors/census_c30.py; the workbooks retrieved from 2026-10-24T04:17:06Z to 2026-10-24T04:17:38Z
+# census_c30_construction_monthly: Source: census:c30_construction_spending U.S. Census Bureau, Construction Spending, monthly time series (privsatime, privtime, pubsatime, pubtime), https://www.census.gov/construction/c30/historical_data.html
+# census_c30_construction_monthly: File holds 82760 rows, one snapshot; the previous file held 88376 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+census_c30_construction_monthly,census_c30:private:electric,value_put_in_place,2025-01-01T00:00:00Z,10298000000.0,pe25,2025-01
+census_c30_construction_monthly,census_c30:private:electric,value_put_in_place,2025-02-01T00:00:00Z,10348000000.0,pe25,2025-02
+census_c30_construction_monthly,census_c30:private:electric,value_put_in_place,2025-03-01T00:00:00Z,10594000000.0,pe25,2025-03
+census_c30_construction_monthly,census_c30:private:electric,value_put_in_place,2025-04-01T00:00:00Z,10624000000.0,pe25,2025-04
+census_c30_construction_monthly,census_c30:private:electric,value_put_in_place,2025-05-01T00:00:00Z,10653000000.0,pe25,2025-05
+census_c30_construction_monthly,census_c30:private:electric,value_put_in_place,2025-06-01T00:00:00Z,10669000000.0,pe25,2025-06
+census_c30_construction_monthly,census_c30:private:electric,value_put_in_place,2025-07-01T00:00:00Z,10691000000.0,pe25,2025-07
+census_c30_construction_monthly,census_c30:private:electric,value_put_in_place,2025-08-01T00:00:00Z,10700000000.0,pe25,2025-08
+census_c30_construction_monthly,census_c30:private:electric,value_put_in_place,2026-01-01T00:00:00Z,10577000000.0,pe26,2026-01
+census_c30_construction_monthly,census_c30:private:electric,value_put_in_place,2026-02-01T00:00:00Z,10755000000.0,pe26,2026-02
+census_c30_construction_monthly,census_c30:private:electric,value_put_in_place,2026-03-01T00:00:00Z,10924000000.0,pe26,2026-03
+census_c30_construction_monthly,census_c30:private:electric,value_put_in_place,2026-04-01T00:00:00Z,10962000000.0,pe26,2026-04
+census_c30_construction_monthly,census_c30:private:electric,value_put_in_place,2026-05-01T00:00:00Z,11237000000.0,pe26,2026-05
+census_c30_construction_monthly,census_c30:private:electric,value_put_in_place,2026-06-01T00:00:00Z,11625000000.0,pe26,2026-06
+census_c30_construction_monthly,census_c30:private:electric,value_put_in_place,2026-07-01T00:00:00Z,11736000000.0,pe26,2026-07
+census_c30_construction_monthly,census_c30:private:electric,value_put_in_place,2026-08-01T00:00:00Z,11884000000.0,pe26,2026-08
+census_c30_construction_monthly,census_c30:private:power_inc_gas_and_oil,value_put_in_place,2025-01-01T00:00:00Z,12158000000.0,pp25,2025-01
+census_c30_construction_monthly,census_c30:private:power_inc_gas_and_oil,value_put_in_place,2025-02-01T00:00:00Z,12237000000.0,pp25,2025-02
+census_c30_construction_monthly,census_c30:private:power_inc_gas_and_oil,value_put_in_place,2025-03-01T00:00:00Z,12515000000.0,pp25,2025-03
+census_c30_construction_monthly,census_c30:private:power_inc_gas_and_oil,value_put_in_place,2025-04-01T00:00:00Z,12608000000.0,pp25,2025-04
+census_c30_construction_monthly,census_c30:private:power_inc_gas_and_oil,value_put_in_place,2025-05-01T00:00:00Z,12657000000.0,pp25,2025-05
+census_c30_construction_monthly,census_c30:private:power_inc_gas_and_oil,value_put_in_place,2025-06-01T00:00:00Z,12688000000.0,pp25,2025-06
+census_c30_construction_monthly,census_c30:private:power_inc_gas_and_oil,value_put_in_place,2025-07-01T00:00:00Z,12715000000.0,pp25,2025-07
+census_c30_construction_monthly,census_c30:private:power_inc_gas_and_oil,value_put_in_place,2025-08-01T00:00:00Z,12717000000.0,pp25,2025-08
+census_c30_construction_monthly,census_c30:private:power_inc_gas_and_oil,value_put_in_place,2026-01-01T00:00:00Z,12576000000.0,pp26,2026-01
+census_c30_construction_monthly,census_c30:private:power_inc_gas_and_oil,value_put_in_place,2026-02-01T00:00:00Z,12774000000.0,pp26,2026-02
+census_c30_construction_monthly,census_c30:private:power_inc_gas_and_oil,value_put_in_place,2026-03-01T00:00:00Z,12938000000.0,pp26,2026-03
+census_c30_construction_monthly,census_c30:private:power_inc_gas_and_oil,value_put_in_place,2026-04-01T00:00:00Z,12988000000.0,pp26,2026-04
+census_c30_construction_monthly,census_c30:private:power_inc_gas_and_oil,value_put_in_place,2026-05-01T00:00:00Z,13255000000.0,pp26,2026-05
+census_c30_construction_monthly,census_c30:private:power_inc_gas_and_oil,value_put_in_place,2026-06-01T00:00:00Z,13692000000.0,pp26,2026-06
+census_c30_construction_monthly,census_c30:private:power_inc_gas_and_oil,value_put_in_place,2026-07-01T00:00:00Z,13795000000.0,pp26,2026-07
+census_c30_construction_monthly,census_c30:private:power_inc_gas_and_oil,value_put_in_place,2026-08-01T00:00:00Z,13972000000.0,pp26,2026-08
+census_c30_construction_monthly,census_c30:public:power,value_put_in_place,2025-01-01T00:00:00Z,1623000000.0,pu25,2025-01
+census_c30_construction_monthly,census_c30:public:power,value_put_in_place,2025-02-01T00:00:00Z,1574000000.0,pu25,2025-02
+census_c30_construction_monthly,census_c30:public:power,value_put_in_place,2025-03-01T00:00:00Z,1553000000.0,pu25,2025-03
+census_c30_construction_monthly,census_c30:public:power,value_put_in_place,2025-04-01T00:00:00Z,1633000000.0,pu25,2025-04
+census_c30_construction_monthly,census_c30:public:power,value_put_in_place,2025-05-01T00:00:00Z,1838000000.0,pu25,2025-05
+census_c30_construction_monthly,census_c30:public:power,value_put_in_place,2025-06-01T00:00:00Z,1822000000.0,pu25,2025-06
+census_c30_construction_monthly,census_c30:public:power,value_put_in_place,2025-07-01T00:00:00Z,1772000000.0,pu25,2025-07
+census_c30_construction_monthly,census_c30:public:power,value_put_in_place,2025-08-01T00:00:00Z,1770000000.0,pu25,2025-08
+census_c30_construction_monthly,census_c30:public:power,value_put_in_place,2026-01-01T00:00:00Z,1486000000.0,pu26,2026-01
+census_c30_construction_monthly,census_c30:public:power,value_put_in_place,2026-02-01T00:00:00Z,1528000000.0,pu26,2026-02
+census_c30_construction_monthly,census_c30:public:power,value_put_in_place,2026-03-01T00:00:00Z,1515000000.0,pu26,2026-03
+census_c30_construction_monthly,census_c30:public:power,value_put_in_place,2026-04-01T00:00:00Z,1628000000.0,pu26,2026-04
+census_c30_construction_monthly,census_c30:public:power,value_put_in_place,2026-05-01T00:00:00Z,1728000000.0,pu26,2026-05
+census_c30_construction_monthly,census_c30:public:power,value_put_in_place,2026-06-01T00:00:00Z,1804000000.0,pu26,2026-06
+census_c30_construction_monthly,census_c30:public:power,value_put_in_place,2026-07-01T00:00:00Z,1709000000.0,pu26,2026-07
+census_c30_construction_monthly,census_c30:public:power,value_put_in_place,2026-08-01T00:00:00Z,1778000000.0,pu26,2026-08

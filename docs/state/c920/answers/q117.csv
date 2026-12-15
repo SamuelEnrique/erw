@@ -1,0 +1,31 @@
+# Chain 920, q117: What share of the world's oil does the United States produce?
+# Built by docs/state/c920/answers/build_h.py, 2026-12-15T14:36:04Z
+# Careful: EIA International Energy Statistics, total petroleum and other liquids (crude, condensate, natural gas liquids, biofuels and refinery gain), thousand barrels a day, monthly, January to 2026-06 2026.
+# eia_world_oil_monthly: Retrieved: 20261023T101051Z (UTC) by warehouse/connectors/eia_intl_bulk.py; the file retrieved 2026-10-23T07:54:07Z, last modified 2026-10-19T19:55:35Z
+# eia_world_oil_monthly: Source: eia:international_bulk U.S. Energy Information Administration, International Energy Statistics (bulk download), https://www.eia.gov/international/data/world
+# eia_world_oil_monthly: File holds 541215 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_world_oil_monthly,eia_intl:RUS:53,production (total petroleum and other liquids),2026-01-01T00:00:00Z,10678.642724846788,ru,2026-01
+eia_world_oil_monthly,eia_intl:RUS:53,production (total petroleum and other liquids),2026-02-01T00:00:00Z,10629.008892376787,ru,2026-02
+eia_world_oil_monthly,eia_intl:RUS:53,production (total petroleum and other liquids),2026-03-01T00:00:00Z,10628.43282240218,ru,2026-03
+eia_world_oil_monthly,eia_intl:RUS:53,production (total petroleum and other liquids),2026-04-01T00:00:00Z,10478.089597535412,ru,2026-04
+eia_world_oil_monthly,eia_intl:RUS:53,production (total petroleum and other liquids),2026-05-01T00:00:00Z,10367.976455581986,ru,2026-05
+eia_world_oil_monthly,eia_intl:RUS:53,production (total petroleum and other liquids),2026-06-01T00:00:00Z,10233.84480140856,ru,2026-06
+eia_world_oil_monthly,eia_intl:SAU:53,production (total petroleum and other liquids),2026-01-01T00:00:00Z,11929.78431311,sa,2026-01
+eia_world_oil_monthly,eia_intl:SAU:53,production (total petroleum and other liquids),2026-02-01T00:00:00Z,12600.12041138,sa,2026-02
+eia_world_oil_monthly,eia_intl:SAU:53,production (total petroleum and other liquids),2026-03-01T00:00:00Z,8519.5866496,sa,2026-03
+eia_world_oil_monthly,eia_intl:SAU:53,production (total petroleum and other liquids),2026-04-01T00:00:00Z,7519.19782081,sa,2026-04
+eia_world_oil_monthly,eia_intl:SAU:53,production (total petroleum and other liquids),2026-05-01T00:00:00Z,7599.02294303,sa,2026-05
+eia_world_oil_monthly,eia_intl:SAU:53,production (total petroleum and other liquids),2026-06-01T00:00:00Z,8409.55570001,sa,2026-06
+eia_world_oil_monthly,eia_intl:USA:53,production (total petroleum and other liquids),2026-01-01T00:00:00Z,23026.15,us,2026-01
+eia_world_oil_monthly,eia_intl:USA:53,production (total petroleum and other liquids),2026-02-01T00:00:00Z,23940.363,us,2026-02
+eia_world_oil_monthly,eia_intl:USA:53,production (total petroleum and other liquids),2026-03-01T00:00:00Z,24187.645,us,2026-03
+eia_world_oil_monthly,eia_intl:USA:53,production (total petroleum and other liquids),2026-04-01T00:00:00Z,24389.495,us,2026-04
+eia_world_oil_monthly,eia_intl:USA:53,production (total petroleum and other liquids),2026-05-01T00:00:00Z,24397.472,us,2026-05
+eia_world_oil_monthly,eia_intl:USA:53,production (total petroleum and other liquids),2026-06-01T00:00:00Z,24361.704,us,2026-06
+eia_world_oil_monthly,eia_intl:WORL:53,production (total petroleum and other liquids),2026-01-01T00:00:00Z,105976.17958100872,world,2026-01
+eia_world_oil_monthly,eia_intl:WORL:53,production (total petroleum and other liquids),2026-02-01T00:00:00Z,108720.09729760396,world,2026-02
+eia_world_oil_monthly,eia_intl:WORL:53,production (total petroleum and other liquids),2026-03-01T00:00:00Z,96798.88268757092,world,2026-03
+eia_world_oil_monthly,eia_intl:WORL:53,production (total petroleum and other liquids),2026-04-01T00:00:00Z,95438.94779378294,world,2026-04
+eia_world_oil_monthly,eia_intl:WORL:53,production (total petroleum and other liquids),2026-05-01T00:00:00Z,94537.89937684976,world,2026-05
+eia_world_oil_monthly,eia_intl:WORL:53,production (total petroleum and other liquids),2026-06-01T00:00:00Z,99482.56873768687,world,2026-06

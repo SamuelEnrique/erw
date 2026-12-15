@@ -1,0 +1,55 @@
+# Chain 920, q118: What does the government expect households to pay for electricity in 2027?
+# Built by docs/state/c920/answers/build_h.py, 2026-12-15T14:36:04Z
+# Careful: EIA's Short-Term Energy Outlook, vintage 2026-11-10: US average residential electricity price, monthly, held as USD a kWh and shown in cents (history to the latest month, forecast after); the release's own monthly rows only. A plain average of the months of each year. A forecast, not a price.
+# eia_steo_forecasts: Retrieved: 20261128T053738Z (UTC) by warehouse/connectors/eia_steo.py; 6 requests of 20
+# eia_steo_forecasts: Source: eia:steo U.S. Energy Information Administration, Short-Term Energy Outlook (API v2, route steo), https://www.eia.gov/outlooks/steo/
+# eia_steo_forecasts: File holds 10650 rows, 1990-01-01T00:00:00Z to 2027-12-01T00:00:00Z. This run wrote 5562 rows: 455 new, 5107 replacing earlier rows with the same (entity, variable, ts_utc, vintage); 5088 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+eia_steo_forecasts,eia_steo:ESRCU_US,value (history),2025-01-01T00:00:00Z,0.1592,y25,2025-01
+eia_steo_forecasts,eia_steo:ESRCU_US,value (history),2025-02-01T00:00:00Z,0.1639999999999999,y25,2025-02
+eia_steo_forecasts,eia_steo:ESRCU_US,value (history),2025-03-01T00:00:00Z,0.1703,y25,2025-03
+eia_steo_forecasts,eia_steo:ESRCU_US,value (history),2025-04-01T00:00:00Z,0.172,y25,2025-04
+eia_steo_forecasts,eia_steo:ESRCU_US,value (history),2025-05-01T00:00:00Z,0.1732999999999999,y25,2025-05
+eia_steo_forecasts,eia_steo:ESRCU_US,value (history),2025-06-01T00:00:00Z,0.1744,y25,2025-06
+eia_steo_forecasts,eia_steo:ESRCU_US,value (history),2025-07-01T00:00:00Z,0.1739,y25,2025-07
+eia_steo_forecasts,eia_steo:ESRCU_US,value (history),2025-08-01T00:00:00Z,0.1757,y25,2025-08
+eia_steo_forecasts,eia_steo:ESRCU_US,value (history),2025-09-01T00:00:00Z,0.1805,y25,2025-09
+eia_steo_forecasts,eia_steo:ESRCU_US,value (history),2025-10-01T00:00:00Z,0.1795,y25,2025-10
+eia_steo_forecasts,eia_steo:ESRCU_US,value (history),2025-11-01T00:00:00Z,0.1777,y25,2025-11
+eia_steo_forecasts,eia_steo:ESRCU_US,value (history),2025-12-01T00:00:00Z,0.1711,y25,2025-12
+eia_steo_forecasts,eia_steo:ESRCU_US,value (history),2026-01-01T00:00:00Z,0.1745,y26,2026-01
+eia_steo_forecasts,eia_steo:ESRCU_US,value (history),2026-02-01T00:00:00Z,0.1765,y26,2026-02
+eia_steo_forecasts,eia_steo:ESRCU_US,value (history),2026-03-01T00:00:00Z,0.186,y26,2026-03
+eia_steo_forecasts,eia_steo:ESRCU_US,value (history),2026-04-01T00:00:00Z,0.1886,y26,2026-04
+eia_steo_forecasts,eia_steo:ESRCU_US,value (history),2026-05-01T00:00:00Z,0.1844,y26,2026-05
+eia_steo_forecasts,eia_steo:ESRCU_US,value (history),2026-06-01T00:00:00Z,0.1835,y26,2026-06
+eia_steo_forecasts,eia_steo:ESRCU_US,value (history),2026-07-01T00:00:00Z,0.1830999999999999,y26,2026-07
+eia_steo_forecasts,eia_steo:ESRCU_US,value (history),2026-08-01T00:00:00Z,0.1816,y26,2026-08
+eia_steo_forecasts,eia_steo:ESRCU_US,value (history),2026-09-01T00:00:00Z,0.1826933,y26,2026-09
+eia_steo_forecasts,eia_steo:ESRCU_US,value (history),2026-10-01T00:00:00Z,0.1833696,y26,2026-10
+eia_steo_forecasts,eia_steo:ESRCU_US,value (forecast),2026-11-01T00:00:00Z,0.1829269,y26,2026-11
+eia_steo_forecasts,eia_steo:ESRCU_US,value (forecast),2026-12-01T00:00:00Z,0.1764277,y26,2026-12
+eia_steo_forecasts,eia_steo:ESRCU_US,value (forecast),2027-01-01T00:00:00Z,0.180813,y27,2027-01
+eia_steo_forecasts,eia_steo:ESRCU_US,value (forecast),2027-01-01T00:00:00Z,0.180813,forecast27,2027-01
+eia_steo_forecasts,eia_steo:ESRCU_US,value (forecast),2027-02-01T00:00:00Z,0.1812175999999999,y27,2027-02
+eia_steo_forecasts,eia_steo:ESRCU_US,value (forecast),2027-02-01T00:00:00Z,0.1812175999999999,forecast27,2027-02
+eia_steo_forecasts,eia_steo:ESRCU_US,value (forecast),2027-03-01T00:00:00Z,0.1898575,y27,2027-03
+eia_steo_forecasts,eia_steo:ESRCU_US,value (forecast),2027-03-01T00:00:00Z,0.1898575,forecast27,2027-03
+eia_steo_forecasts,eia_steo:ESRCU_US,value (forecast),2027-04-01T00:00:00Z,0.1944208,y27,2027-04
+eia_steo_forecasts,eia_steo:ESRCU_US,value (forecast),2027-04-01T00:00:00Z,0.1944208,forecast27,2027-04
+eia_steo_forecasts,eia_steo:ESRCU_US,value (forecast),2027-05-01T00:00:00Z,0.1894167,y27,2027-05
+eia_steo_forecasts,eia_steo:ESRCU_US,value (forecast),2027-05-01T00:00:00Z,0.1894167,forecast27,2027-05
+eia_steo_forecasts,eia_steo:ESRCU_US,value (forecast),2027-06-01T00:00:00Z,0.1876891,y27,2027-06
+eia_steo_forecasts,eia_steo:ESRCU_US,value (forecast),2027-06-01T00:00:00Z,0.1876891,forecast27,2027-06
+eia_steo_forecasts,eia_steo:ESRCU_US,value (forecast),2027-07-01T00:00:00Z,0.1879083,y27,2027-07
+eia_steo_forecasts,eia_steo:ESRCU_US,value (forecast),2027-07-01T00:00:00Z,0.1879083,forecast27,2027-07
+eia_steo_forecasts,eia_steo:ESRCU_US,value (forecast),2027-08-01T00:00:00Z,0.1863273999999999,y27,2027-08
+eia_steo_forecasts,eia_steo:ESRCU_US,value (forecast),2027-08-01T00:00:00Z,0.1863273999999999,forecast27,2027-08
+eia_steo_forecasts,eia_steo:ESRCU_US,value (forecast),2027-09-01T00:00:00Z,0.1898815,y27,2027-09
+eia_steo_forecasts,eia_steo:ESRCU_US,value (forecast),2027-09-01T00:00:00Z,0.1898815,forecast27,2027-09
+eia_steo_forecasts,eia_steo:ESRCU_US,value (forecast),2027-10-01T00:00:00Z,0.1879784,y27,2027-10
+eia_steo_forecasts,eia_steo:ESRCU_US,value (forecast),2027-10-01T00:00:00Z,0.1879784,forecast27,2027-10
+eia_steo_forecasts,eia_steo:ESRCU_US,value (forecast),2027-11-01T00:00:00Z,0.1874412999999999,y27,2027-11
+eia_steo_forecasts,eia_steo:ESRCU_US,value (forecast),2027-11-01T00:00:00Z,0.1874412999999999,forecast27,2027-11
+eia_steo_forecasts,eia_steo:ESRCU_US,value (forecast),2027-12-01T00:00:00Z,0.1811088,y27,2027-12
+eia_steo_forecasts,eia_steo:ESRCU_US,value (forecast),2027-12-01T00:00:00Z,0.1811088,forecast27,2027-12

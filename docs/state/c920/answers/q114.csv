@@ -1,0 +1,33 @@
+# Chain 920, q114: How many Americans work in clean energy, against fossil fuels?
+# Built by docs/state/c920/answers/build_h.py, 2026-12-15T14:36:04Z
+# Careful: DOE's US Energy and Employment Report 2026 (USEER), 2025 employment, US. Fossil is coal, natural gas (with 'advanced' gas plants) and oil, each in fuels (onshore and offshore extraction, processing) and in electricity generation; solar and wind (land and offshore) are electricity generation only; 'other fossil fuel' is not counted in either. A worker is counted in the technology where most of their time goes. Energy efficiency is shown on its own.
+# doe_useer_employment: Retrieved: 20261023T162241Z (UTC) by warehouse/connectors/doe_useer.py; the workbook retrieved 2026-10-23T15:04:44Z, last modified 2026-09-02T15:54:14Z
+# doe_useer_employment: Source: doe:useer_2026_public_data U.S. Department of Energy, U.S. Energy and Employment Report, https://www.energy.gov/policy/us-energy-employment-jobs-report-useer
+# doe_useer_employment: File holds 3311 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+doe_useer_employment,useer2026:US:epg:solar:total,employment,2025-01-01T00:00:00Z,359372.6286725152,solar,solar
+doe_useer_employment,useer2026:US:epg:solar:total,employment,2025-01-01T00:00:00Z,359372.6286725152,sunwind,solar
+doe_useer_employment,useer2026:US:epg:land_based_wind:total,employment,2025-01-01T00:00:00Z,129533.7142135829,wind,land_based_wind
+doe_useer_employment,useer2026:US:epg:land_based_wind:total,employment,2025-01-01T00:00:00Z,129533.7142135829,sunwind,wind
+doe_useer_employment,useer2026:US:epg:offshore_wind:total,employment,2025-01-01T00:00:00Z,752.8402069528966,wind,offshore_wind
+doe_useer_employment,useer2026:US:epg:offshore_wind:total,employment,2025-01-01T00:00:00Z,752.8402069528966,sunwind,wind
+doe_useer_employment,useer2026:US:epg:coal:total,employment,2025-01-01T00:00:00Z,63285.948148650285,coal,coal
+doe_useer_employment,useer2026:US:epg:coal:total,employment,2025-01-01T00:00:00Z,63285.948148650285,fossil,coal
+doe_useer_employment,useer2026:US:fuels:coal:total,employment,2025-01-01T00:00:00Z,62098.07729449033,coal,coal
+doe_useer_employment,useer2026:US:fuels:coal:total,employment,2025-01-01T00:00:00Z,62098.07729449033,fossil,coal
+doe_useer_employment,useer2026:US:epg:advanced_natural_gas:total,employment,2025-01-01T00:00:00Z,78409.7638956431,gas,advanced_natural_gas
+doe_useer_employment,useer2026:US:epg:advanced_natural_gas:total,employment,2025-01-01T00:00:00Z,78409.7638956431,fossil,gas
+doe_useer_employment,useer2026:US:epg:nat_gas:total,employment,2025-01-01T00:00:00Z,48318.84392498997,gas,nat_gas
+doe_useer_employment,useer2026:US:epg:nat_gas:total,employment,2025-01-01T00:00:00Z,48318.84392498997,fossil,gas
+doe_useer_employment,useer2026:US:fuels:offshore_natural_gas:total,employment,2025-01-01T00:00:00Z,21822.417832555977,gas,offshore_natural_gas
+doe_useer_employment,useer2026:US:fuels:offshore_natural_gas:total,employment,2025-01-01T00:00:00Z,21822.417832555977,fossil,gas
+doe_useer_employment,useer2026:US:fuels:onshore_natural_gas:total,employment,2025-01-01T00:00:00Z,221041.956373566,gas,onshore_natural_gas
+doe_useer_employment,useer2026:US:fuels:onshore_natural_gas:total,employment,2025-01-01T00:00:00Z,221041.956373566,fossil,gas
+doe_useer_employment,useer2026:US:epg:oil_and_other_petroleum:total,employment,2025-01-01T00:00:00Z,12724.832551372505,oil,oil_and_other_petroleum
+doe_useer_employment,useer2026:US:epg:oil_and_other_petroleum:total,employment,2025-01-01T00:00:00Z,12724.832551372505,fossil,oil
+doe_useer_employment,useer2026:US:fuels:offshore_petroleum:total,employment,2025-01-01T00:00:00Z,86742.26693738867,oil,offshore_petroleum
+doe_useer_employment,useer2026:US:fuels:offshore_petroleum:total,employment,2025-01-01T00:00:00Z,86742.26693738867,fossil,oil
+doe_useer_employment,useer2026:US:fuels:onshore_petroleum:total,employment,2025-01-01T00:00:00Z,445387.597635095,oil,onshore_petroleum
+doe_useer_employment,useer2026:US:fuels:onshore_petroleum:total,employment,2025-01-01T00:00:00Z,445387.597635095,fossil,oil
+doe_useer_employment,useer2026:US:ee:total:total,employment,2025-01-01T00:00:00Z,2360303.200493801,ee,total
+doe_useer_employment,useer2026:US:storage:battery:total,employment,2025-01-01T00:00:00Z,80926.74096297171,batt,battery
