@@ -1,0 +1,32 @@
+30 new questions against 196 earlier
+ja02 0.58 questions.json:
+   new: In 2024, how much of CAISO's solar curtailment fell between 10 a.m. and 2 p.m.?
+   old: How much solar did CAISO curtail between 10 a.m. and 2 p.m. in 2025?
+ja03 0.71 questions.json:q07
+   new: How many MW of solar and how many MW of storage are active in CAISO's interconnection queue?
+   old: How many MW are active in CAISO's interconnection queue?
+ja08 0.69 questions.json:
+   new: On how many days of 2024 did the Southwest Power Pool curtail more than 50,000 MWh of wind?
+   old: On how many days of 2024 did the Southwest Power Pool curtail at least 5,000 MWh of wind?
+jb02 0.50 questions.json:b03
+   new: In how many months of 2025 did a 2-hour battery in ERCOT earn less than USD 5,000 per MW?
+   old: What did a 2-hour battery in ERCOT earn per MW in 2024, against 2025?
+jb03 0.58 questions.json:s07
+   new: How did the average real-time price at ERCOT's West hub compare with its day-ahead price in 2024?
+   old: What was the average day-ahead price at ERCOT's West hub in 2025?
+jb08 0.60 questions.json:
+   new: What will ERCOT's day-ahead price average in 2027?
+   old: What was the average day-ahead price at ERCOT's North hub in the summer of 2027?
+jc02 0.56 questions.json:a02
+   new: At EPA's marginal emission rate, how many tons of CO2 would a flat 100 MW load in CAISO have caused in 2023?
+   old: How much CO2 did a flat 100 MW load carry in 2023 at the marginal rate, in ERCOT against CAISO?
+jc03 0.50 questions.json:w03
+   new: What would a 50 MW load running only from 9 a.m. to 5 p.m. have paid per MWh in CAISO in 2025, against running around the clock?
+   old: How much cheaper per MWh was a 50 MW load running only from 10 a.m. to 4 p.m. than a flat 50 MW load in CAISO in 2025?
+jc04 0.56 questions.json:m10
+   new: At which hour of the day was CAISO's grid cleanest on average in 2025?
+   old: What was the cleanest hour of the day on ERCOT's grid in July 2025?
+jd05 0.75 questions.json:y02
+   new: How much solar did CAISO curtail in the first quarter of 2025, against the first quarter of 2024?
+   old: How much solar did CAISO curtail in 2025, against 2024?
+flagged at 0.5: 10
