@@ -1,0 +1,67 @@
+{
+ "id": "heatoil_bars",
+ "kind": "bars",
+ "title": "Heating oil cost 73% more this October than last, propane 9% more",
+ "titleLines": 3,
+ "source": "Source: EIA, Heating Oil and Propane Update, via ERW (eia_heating_fuel_prices_weekly). Average residential price with delivery, dollars a gallon, the weeks of 1 to 21 October of each year, in the 21 states EIA surveys, most of them in the Northeast and Midwest. The latest week held is 19 October 2026. Not adjusted for inflation.",
+ "rows": [
+  {
+   "label": "Heating oil 2025",
+   "value": 3.5413,
+   "display": "$3.54",
+   "tone": "mark",
+   "tick": true,
+   "name": "heating oil, October 2025"
+  },
+  {
+   "label": "Heating oil 2026",
+   "value": 6.126,
+   "display": "$6.13",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "heating oil, October 2026"
+  },
+  {
+   "label": "Propane 2025",
+   "value": 2.425,
+   "display": "$2.42",
+   "tone": "mark",
+   "tick": true,
+   "name": "propane, October 2025"
+  },
+  {
+   "label": "Propane 2026",
+   "value": 2.636,
+   "display": "$2.64",
+   "tone": "ink",
+   "tick": true,
+   "name": "propane, October 2026"
+  }
+ ],
+ "yMax": 7.0,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  }
+ ],
+ "ticker": {
+  "prefix": "$",
+  "decimals": 2,
+  "suffix": "",
+  "series": 0,
+  "words": "a gallon, what households paid,\n1 to 21 October,"
+ },
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 4
+  }
+ },
+ "facts": {
+  "question": "q90"
+ },
+ "frames": 300
+}

@@ -1,0 +1,60 @@
+ok   since 2020: US: said 31.012186, figure 31.012186
+ok   since 2020: DC: said 73.509467, figure 73.509467
+ok   since 2020: ME: said 64.738386, figure 64.738386
+ok   since 2020: CA: said 53.323683, figure 53.323683
+ok   since 2020: IA: said 9.366634, figure 9.366634
+ok   since 2020: NE: said 11.649754, figure 11.649754
+ok   since 2020: OH: said 37.569086, figure 37.569086
+ok   since 2020: most: said 'DC', figure 'DC'
+ok   since 2020: least: said 'IA', figure 'IA'
+ok   since 2020: places: said 51, figure 51
+ok   since 2020: none fell: said 0, figure 0
+ok   since 2020: every tile held: said 51, figure 51
+ok   since 2020: bars rise left to right: said 0, figure 0
+ok   heating oil: October 2012: said 4.005, figure 4.005
+ok   propane: October 2012: said 2.199667, figure 2.199667
+ok   heating oil: October 2013: said 3.836667, figure 3.836667
+ok   propane: October 2013: said 2.357333, figure 2.357333
+ok   heating oil: October 2014: said 3.502, figure 3.502
+ok   propane: October 2014: said 2.3815, figure 2.3815
+ok   heating oil: October 2015: said 2.430333, figure 2.430333
+ok   propane: October 2015: said 1.922333, figure 1.922333
+ok   heating oil: October 2016: said 2.349, figure 2.349
+ok   propane: October 2016: said 2.018333, figure 2.018333
+ok   heating oil: October 2017: said 2.659333, figure 2.659333
+ok   propane: October 2017: said 2.299, figure 2.299
+ok   heating oil: October 2018: said 3.334667, figure 3.334667
+ok   propane: October 2018: said 2.387, figure 2.387
+ok   heating oil: October 2019: said 2.957333, figure 2.957333
+ok   propane: October 2019: said 1.842, figure 1.842
+ok   heating oil: October 2020: said 2.137333, figure 2.137333
+ok   propane: October 2020: said 1.779667, figure 1.779667
+ok   heating oil: October 2021: said 3.275, figure 3.275
+ok   propane: October 2021: said 2.646, figure 2.646
+ok   heating oil: October 2022: said 5.257333, figure 5.257333
+ok   propane: October 2022: said 2.663333, figure 2.663333
+ok   heating oil: October 2023: said 4.329, figure 4.329
+ok   propane: October 2023: said 2.386333, figure 2.386333
+ok   heating oil: October 2024: said 3.498, figure 3.498
+ok   propane: October 2024: said 2.416, figure 2.416
+ok   heating oil: October 2025: said 3.541333, figure 3.541333
+ok   propane: October 2025: said 2.425, figure 2.425
+ok   heating oil: October 2026: said 6.126, figure 6.126
+ok   propane: October 2026: said 2.636, figure 2.636
+ok   heating oil: +73%: said 73.0, figure 73.0
+ok   heating oil: 2026 the dearest October: said 1, figure 1
+ok   propane: +9%: said 8.7, figure 8.7
+ok   batteries: days won 2026: said 198, figure 198
+ok   batteries: days won 2025: said 130, figure 130
+ok   batteries: days held 2026: said 343, figure 343
+ok   batteries: days held 2025: said 345, figure 345
+ok   batteries: mean bat26: said 7.720416, figure 7.720416
+ok   batteries: mean gas26: said 7.233974, figure 7.233974
+ok   batteries: mean bat25: said 6.345541, figure 6.345541
+ok   batteries: mean gas25: said 8.033807, figure 8.033807
+ok   batteries: 2026 above gas: said 1, figure 1
+ok   texas: hours 2026: said 636, figure 636
+ok   texas: hours 2025 (whole year): said 118, figure 118
+ok   texas: no 2025 hour after 13 December: said 118, figure 118
+ok   texas: 2026 max: said 91075.0, figure 91075.0
+ok   texas: max before: said 85544.0, figure 85544.0

@@ -1,0 +1,67 @@
+{
+ "id": "cabatt_bars",
+ "kind": "bars",
+ "title": "From 7 to 8 pm, California's batteries now give more power than its gas plants on an average day",
+ "titleLines": 3,
+ "source": "Source: CAISO, Today's Outlook, supply by fuel, via ERW (caiso_fuel_supply, caiso_fuel_supply_history). The hour from 7 to 8 pm Pacific, CAISO's grid (most of California), 1 January to 13 December of each year: 343 days held in 2026, 345 in 2025. Batteries net of charging; imports not counted as gas.",
+ "rows": [
+  {
+   "label": "Gas 2025",
+   "value": 8.0338,
+   "display": "8.0",
+   "tone": "mark",
+   "tick": true,
+   "name": "gas plants, 2025"
+  },
+  {
+   "label": "Batteries 2025",
+   "value": 6.3455,
+   "display": "6.3",
+   "tone": "mark",
+   "tick": true,
+   "name": "batteries, 2025"
+  },
+  {
+   "label": "Gas 2026",
+   "value": 7.234,
+   "display": "7.2",
+   "tone": "ink",
+   "tick": true,
+   "name": "gas plants, 2026"
+  },
+  {
+   "label": "Batteries 2026",
+   "value": 7.7204,
+   "display": "7.7",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "batteries, 2026"
+  }
+ ],
+ "yMax": 9.4,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  }
+ ],
+ "ticker": {
+  "prefix": "",
+  "decimals": 1,
+  "suffix": " GW",
+  "series": 0,
+  "words": "average power from 7 to 8 pm,\n1 January to 13 December,"
+ },
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 4
+  }
+ },
+ "facts": {
+  "question": "q96"
+ },
+ "frames": 300
+}

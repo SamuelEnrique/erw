@@ -1,0 +1,110 @@
+{
+ "id": "tx80_bars",
+ "kind": "bars",
+ "title": "Texas's busiest hour this year, 91.1 GW, was 5.5 GW above any year's since 2019",
+ "titleLines": 3,
+ "source": "Source: EIA-930 hourly demand of ERCOT's balancing area, via ERW (eia930_ba_demand_hourly), Central time; the hourly record begins in July 2018. 2026 to 13 December. Texas's summer (June to August, NOAA statewide) was 2.0 degrees F hotter than 2025's and 1.0 cooler than 2023's.",
+ "rows": [
+  {
+   "label": "2019",
+   "value": 74.533,
+   "display": "74.5",
+   "tone": "mark",
+   "tick": true,
+   "name": "2019"
+  },
+  {
+   "label": "2020",
+   "value": 74.166,
+   "display": "74.2",
+   "tone": "mark",
+   "tick": true,
+   "name": "2020"
+  },
+  {
+   "label": "2021",
+   "value": 73.476,
+   "display": "73.5",
+   "tone": "mark",
+   "tick": true,
+   "name": "2021"
+  },
+  {
+   "label": "2022",
+   "value": 79.83,
+   "display": "79.8",
+   "tone": "mark",
+   "tick": true,
+   "name": "2022"
+  },
+  {
+   "label": "2023",
+   "value": 85.432,
+   "display": "85.4",
+   "tone": "mark",
+   "tick": true,
+   "name": "2023"
+  },
+  {
+   "label": "2024",
+   "value": 85.544,
+   "display": "85.5",
+   "tone": "mark",
+   "tick": true,
+   "name": "2024"
+  },
+  {
+   "label": "2025",
+   "value": 83.597,
+   "display": "83.6",
+   "tone": "mark",
+   "tick": true,
+   "name": "2025"
+  },
+  {
+   "label": "2026",
+   "value": 91.075,
+   "display": "91.1",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "2026"
+  }
+ ],
+ "yMax": 100,
+ "lead": 1,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  }
+ ],
+ "ticker": {
+  "prefix": "",
+  "decimals": 1,
+  "suffix": " GW",
+  "series": 0,
+  "words": "ERCOT's busiest hour of the year,"
+ },
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 4
+  }
+ },
+ "facts": {
+  "question": "q84",
+  "yearly_max_gw": {
+   "2019": 74.533,
+   "2020": 74.166,
+   "2021": 73.476,
+   "2022": 79.83,
+   "2023": 85.432,
+   "2024": 85.544,
+   "2025": 83.597,
+   "2026": 91.075
+  }
+ },
+ "frames": 300
+}

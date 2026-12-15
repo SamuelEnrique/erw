@@ -1,0 +1,100 @@
+{
+ "id": "since20_bars",
+ "kind": "bars",
+ "title": "Since 2020 the household price of electricity rose 9% in Iowa and 74% in Washington DC",
+ "titleLines": 3,
+ "source": "Source: EIA, monthly retail sales of electricity (Form EIA-861M), via ERW (eia_retail_electricity_prices, eia_retail_sales_monthly). Average household price a kWh, the whole of 2025 against the whole of 2020, weighted by households' use each month. Before inflation: the warehouse holds no price index.",
+ "rows": [
+  {
+   "label": "Iowa",
+   "value": 9.367,
+   "display": "+9%",
+   "tone": "mark",
+   "tick": true,
+   "name": "Iowa"
+  },
+  {
+   "label": "Nebraska",
+   "value": 11.65,
+   "display": "+12%",
+   "tone": "mark",
+   "tick": true,
+   "name": "Nebraska"
+  },
+  {
+   "label": "US",
+   "value": 31.012,
+   "display": "+31%",
+   "tone": "ink",
+   "tick": true,
+   "name": "US"
+  },
+  {
+   "label": "Ohio",
+   "value": 37.569,
+   "display": "+38%",
+   "tone": "mark",
+   "tick": true,
+   "name": "Ohio"
+  },
+  {
+   "label": "California",
+   "value": 53.324,
+   "display": "+53%",
+   "tone": "mark",
+   "tick": true,
+   "name": "California"
+  },
+  {
+   "label": "Maine",
+   "value": 64.738,
+   "display": "+65%",
+   "tone": "mark",
+   "tick": true,
+   "name": "Maine"
+  },
+  {
+   "label": "Washington DC",
+   "value": 73.509,
+   "display": "+74%",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "Washington DC"
+  }
+ ],
+ "yMax": 82,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  }
+ ],
+ "ticker": {
+  "prefix": "+",
+  "decimals": 0,
+  "suffix": "%",
+  "series": 0,
+  "words": "rise in the price a kWh households paid,\n2025 against 2020, before inflation,"
+ },
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 4
+  }
+ },
+ "facts": {
+  "question": "q88",
+  "pct": {
+   "IA": 9.366633840921622,
+   "NE": 11.649754441584026,
+   "US": 31.01218580709959,
+   "OH": 37.5690863719127,
+   "CA": 53.32368250353703,
+   "ME": 64.7383862356233,
+   "DC": 73.5094672527634
+  }
+ },
+ "frames": 300
+}
