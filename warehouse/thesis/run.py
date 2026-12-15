@@ -1033,7 +1033,7 @@ SCHEMA_M1 = obj({
                   "sub_segments": ARR(obj({"name": S, "what": S, "sources": IDS})),
                   "definitions": ARR(obj({"term": S, "meaning": S, "sources": IDS}))}),
     "trends": ARR(obj({"title": S, "claim": S, "sources": IDS, "measure": S, "series": S})),      # series: chain 805, the [W..] id of the series the trend is about
-    "timing": obj({"stage": {"type": "string", "enum": ["being installed", "deploying", "not clear from the sources"]},
+    "timing": obj({"stage": {"type": "string", "enum": ["being installed", "deploying", "its parts stand at different stages"]},
                    "evidence": ARR(obj({"text": S, "sources": IDS})),
                    # session 14500: what changed in the last twelve months, each event dated and cited
                    "changed": ARR(obj({"date": S, "what": S, "sources": IDS}))}),
@@ -1899,8 +1899,11 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         # restarts, false of uprates); both readers of try 8: "deploying at scale" beside its own flat count since 2021 and
         # no application under review): a market whose parts stand at two stages has no one stage, and its timing line
         # says where each part stands
+        # chain 930 (C90, both readers of time to connect try 5 and reader a of curtailment try 4 of chain 930: "Stage: not
+        # clear from the sources." read as a filler sentence before the line that says where each part stands): the stage
+        # names what the sources do show
         "When the niche's parts stand at different stages (one done many times before and not now, one at its first projects), "
-        "the stage is not clear from the sources, and the timing sentence says where each part stands. A sub-segment is "
+        "the stage is that its parts stand at different stages, and the timing sentence says where each part stands. A sub-segment is "
         "defined by what it is, never by one plant's or one company's history. "
         # chain 845 (both readers of nuclear try 5: "launched under Executive Order 14300", an order one page gives and a
         # programme another page gives, joined by the writer; the programme's own page names another order)
@@ -3638,6 +3641,11 @@ def capital_of_the_year(rounds, players, today, log):
     return keep
 
 
+# chain 930 (C90): the stage of a niche whose parts stand at different stages; it was "not clear from the sources",
+# which both readers of time to connect try 5 read as a filler sentence
+STAGE_APART = "its parts stand at different stages"
+
+
 def in_last_year(date, today):
     """Is a date written YYYY, YYYY-MM or YYYY-MM-DD inside the twelve months that end today? A year alone counts when
     it is today's year."""
@@ -5164,12 +5172,14 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
         if any(x["date"][:7] == d_[:7] and ids_ & set(x["text"].get("sources") or []) for d_, ids_ in leaned_lines):
             weighty.add((x["date"], x["text"]["text"]))
     stage_ = tim["stage"]
+    if stage_ == "not clear from the sources":
+        stage_ = STAGE_APART      # chain 930 (C90): a state stored before the word changed
     many = stage_ == "being installed" and many_done(trends)
     if many:
         # chain 875 (both readers of nuclear try 7: "still in pilots" beside its own trend of 172 approved uprates; both
         # readers of try 8, where this rule made it "deploying": "deploying at scale" beside a count flat since 2021)
-        log(f"    timing: the stage was 'being installed', and the report's own series counts {many}; the stage is 'not clear from the sources'")
-        stage_ = "not clear from the sources"
+        log(f"    timing: the stage was 'being installed', and the report's own series counts {many}; the stage is '{STAGE_APART}'")
+        stage_ = STAGE_APART
     timing = {"stage": stage_, "text": F(T(w.get("timing", ""), sorted({i for e in tim["evidence"] for i in e["sources"]}), "timing")),
               "evidence": kept([T(e["text"], e["sources"], "timing evidence") for e in tim["evidence"] if keep(e["sources"])
                                 and (not re.search(r"\d", e.get("text", "")) or any(tb.established((by_src.get(i) or {}).get("url")) for i in keep(e["sources"])))]),
