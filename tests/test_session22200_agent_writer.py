@@ -349,6 +349,15 @@ class CallBDeals(unittest.TestCase):
     def test_a_joint_venture_is_private_with_its_owners(self):
         self.assertIn("a joint venture that several companies own \"\n        \"together is Private, never Subsidiary", self.SRC)
 
+    def test_a_month_s_total_is_set_against_a_month_of_its_length(self):
+        """C17, LNG try 1 of chain 930 (reader a): a 30-day September set 7.1% below a 31-day March."""
+        self.assertIn("is set against the same month of another year or a month \"\n        \"of the same number of days", self.SRC)
+
+    def test_refinancing_is_not_new_money(self):
+        """C18, LNG try 1 of chain 930 (both readers): notes that repaid bank debt read as money for new capacity."""
+        self.assertIn("A bond or a loan whose cited passage says it repays, refinances or redeems earlier debt says so in kind", self.SRC)
+        self.assertIn("a row whose kind says it refinances earlier debt is named as a refinancing and not counted as new money", self.SRC)
+
     def test_titles_do_not_repeat_and_a_yearly_series_hears_of_this_year(self):
         self.assertIn("No two titles say the same thing in the same words", self.SRC)
         self.assertIn("A yearly series whose last value is for a year before this one says", self.SRC)

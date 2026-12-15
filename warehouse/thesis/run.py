@@ -1940,7 +1940,11 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         # all; "other lenders not named" for a loan whose release names BMO, RBC, ING and Investec)
         f"An offer to buy a company that works in the niche or to take it private, and a merger of two such companies, made from "
         f"{day_words(since.isoformat())} on, is a capital row too: kind says which, as its source states it, and amount is the "
-        "price or the value the source gives. The capital rows of that span come before older ones. A loan's lenders are "
+        "price or the value the source gives. The capital rows of that span come before older ones. "
+        # chain 930 (both readers of LNG try 1 of chain 930: NextDecade's USD 3.5 billion notes, which repaid Phase 1 bank
+        # borrowings, and Cheniere Partners' notes for general purposes read as new money for capacity)
+        "A bond or a loan whose cited passage says it repays, refinances or redeems earlier debt says so in kind "
+        "(\"senior notes, refinancing Phase 1 bank debt\"), and is never written as money for new capacity. A loan's lenders are "
         "named as its cited passage names them, never \"not named\" when a passage names them. "
         + ("Every loan, guarantee, award, round or project financing among the lines of \"The year's events\" that heads the "
            "notes, to one named recipient in scope, is a capital row with that line's date, amount and sources; and a company "
@@ -2115,6 +2119,11 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         "never for its first day. "
         # chain 930 (both readers of EV try 2 of chain 930: three titles saying "rose every year" over yearly series that
         # end in 2025, while the year's own news was fewer new fast ports and fewer EVs sold)
+        # chain 930 (reader a of LNG try 1 of chain 930: September 2026's total set 7.1% below March's, a month of 30 days
+        # against one of 31; per day the gap was 4.0%)
+        "A month's total (a volume, an output, a count of the month) is set against the same month of another year or a month "
+        "of the same number of days, and never ranked as the highest or lowest among months of other lengths: a total of 30 "
+        "days below one of 31 says nothing of the rate. "
         "No two titles say the same thing in the same words: each says how its own series moved (by how much in words, "
         "faster or slower than before, from when). A yearly series whose last value is for a year before this one says, in "
         "its Fact's second sentence, what a cited passage gives of this year's change in the same subject, with its date, "
@@ -2123,7 +2132,7 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         "leave it out; never as today's. Say what kind of thing a series counts (power plants, reactors, utilities' "
         "purchases), so that no reader takes a neighbouring measure for the niche's own. "
         f"Then: timing, two sentences of evidence that the market is {tim['stage']}: the stage is printed beside them, so "
-        "never write \"the market is ...\" or name the stage; give the two facts that show it; capital, two sentences on where money goes, from the rows: the first on the largest public money (loans, awards, grants of a government) when the rows hold any, and nothing of public money when they hold none (a private equity firm's commitment and a bank's loan are private money), the second on the largest private rounds when the rows hold any, each with its amount and month; incumbents, one sentence on who the "
+        "never write \"the market is ...\" or name the stage; give the two facts that show it; capital, two sentences on where money goes, from the rows: a row whose kind says it refinances earlier debt is named as a refinancing and not counted as new money; the first on the largest public money (loans, awards, grants of a government) when the rows hold any, and nothing of public money when they hold none (a private equity firm's commitment and a bank's loan are private money), the second on the largest private rounds when the rows hold any, each with its amount and month; incumbents, one sentence on who the "
         "companies are and what kinds they fall into (write \"companies\", never the word \"incumbents\").\n\n"
         + "\n\n".join(blocks) + "\n\nTiming evidence:\n" + "\n".join(f"- {e['text']}" for e in tim["evidence"][:8])
         + f"\n\nCapital rows:\n{cap_lines or 'none'}\n\nIncumbents:\n{inc_lines or 'none'}")
