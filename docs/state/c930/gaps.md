@@ -95,3 +95,78 @@ Pages that refused in try 3: FERC's own site (403: its orders read as CAISO and 
 | Texas minute order 117164 of 30 April 2026 | https://www.txdot.gov/content/dam/docs/commission/2026/0430/7.pdf | Timeline | no store |
 
 Pages that refused: FHWA's own pages (highways.dot.gov) answered 403 or timed out.
+
+## 01 US LNG export terminals, try 2 (Way 2, read 15 December 2026): every fact fetched
+
+| Fact | Page | Used in | Why the store lacked it |
+|---|---|---|---|
+| Order 5527 (1 December 2026): 251 Bcf/yr from Corpus Christi's midscale trains; non-FTA exports cleared under a categorical exclusion; 53.90 Bcf/d approved against 39.95 Bcf/d operating or under construction; Trains 8 and 9 over 55% complete; Sierra Club v. Wright (26-1036); the Ras Laffan strike of 2 March 2026; FTA share 16% | https://www.energy.gov/sites/default/files/2026-12/ord5527.pdf | Policy, Timing evidence, Sub-segments, Risks 2 and 3, Terms | the order's event holds its date and title, not what it decides (C11 now reads it) |
+| Order 3846-C (30 April 2026): Cameron's expansion limited to Train 4, Train 5 vacated, deadline 16 March 2033 | https://www.energy.gov/sites/default/files/2026-04/ord3846-C.pdf | Policy, Cameron row | the same |
+| Orders 4373-C, 5404, 5418, 5447: each holder's owner (Woodside, Kinder Morgan, Venture Global, Argent's HoldCo and Baker Hughes), volumes, places | energy.gov ord4373-C, ord5404, ord5418, ord5447 (2025-12 to 2026-07) | Policy, company rows | owners are in the orders' text, not in the events |
+| Sabine Pass Phase 1 decision (30 November 2026) and its USD 3.25 billion term loan, lenders SMBC, MUFG and Societe Generale | https://lngir.cheniere.com/news-events/press-releases/detail/354/...; https://www.sec.gov/Archives/edgar/data/1383650/000119312526482174/d175087d8k.htm | Capital row 1, event, companies | the event cites a copy (Yahoo) and no lender |
+| Cheniere Partners: fee plus 115% of Henry Hub; about 85% contracted; June 2026 notes partly redeemed 2027 notes | https://www.sec.gov/Archives/edgar/data/1383650/000138365026000005/cqp-20251231.htm; .../cqp20262ndqtrerex991.htm | Trend 3, Terms, Capital | no filing read for contracts or use of proceeds |
+| CP2 Phase 2: USD 8.6 billion project financing, USD 20.7 billion in total, BBVA, MUFG and 24 lenders | https://www.sec.gov/Archives/edgar/data/2007855/000200785526000018/cp2phase2fidpressrelease.htm | Capital, event | lenders not in the event's pages |
+| Venture Global: Plaquemines Phase 1 in commercial operation from 31 October 2026; Calcasieu arbitrations (BP's claim, Galp's cap, a third customer) | https://www.sec.gov/Archives/edgar/data/2007855/000200785526000091/vgincq32026earningsrelease.htm; .../vg-20260930.htm | event, Risk 1, open questions | no event of Plaquemines' operation; arbitrations not an event |
+| Sempra's sale of 45% of Sempra Infrastructure Partners: USD 4.56 billion cash plus promissory notes; ownership 65%, 25%, 10%; Cameron LNG 50.2% held, four owners | https://www.sec.gov/Archives/edgar/data/1032208/000103220826000057/sempra-20261112.htm; .../sre-20260930.htm | Capital, company rows | no event of the sale |
+| NextDecade: USD 3.5 billion notes repaid loans; Train 1 first LNG second quarter 2027; Train 6 filed | https://www.sec.gov/Archives/edgar/data/1612720/000161272026000062/next-20260930.htm | Capital, companies, open questions | no filing read |
+| Caturus (Commonwealth LNG) decision of 15 May 2026: offtakers, Technip Energies, Mubadala 24.1%, CPP Investments USD 1.2 billion | https://www.prnewswire.com/news-releases/caturus-announces-final-investment-decision-for-9-5-mtpa-commonwealth-lng-export-facility-in-cameron-la-302773264.html | Capital, company row, event | equity partners not in the store |
+| Delfin's USD 5 billion decision (a project cost, C27), its investors and buyers | https://www.offshore-mag.com/regional-reports/us-gulf-of-mexico/news/55381874/... | Capital, company row, event | no event of it |
+| EU Council's final approval of the ban on Russian LNG, 26 January 2026 | https://www.eeas.europa.eu/delegations/ukraine/russian-gas-imports-council-gives-final-greenlight-stepwise-ban_en | Policy, open question 1 | not a US agency's event |
+| Lake Charles LNG suspended, December 2025 | https://ogj.com/pipelines-transportation/lng/news/55339700/energy-transfer-suspends-lake-charles-lng | Timing evidence | no event of it |
+| FERC's proposed rule RM26-2-001, issued 15 October 2026; Federal Register notices (CP2 expansion scoping, Rio Grande Train 6) | federalregister.gov 2026-21443, 2026-16739, 2026-15695 | Policy, event | the event held a month, not a day |
+| Golden Pass's trains and first cargo; Corpus Christi Stage 3 | https://www.eia.gov/todayinenergy/detail.php?id=67564; id=68144 | Terms, events, company row | titles cut (C22) |
+| Agreements with Petrobras, Hanwha and ConocoPhillips from the sellers' own releases | lngir.cheniere.com .../346/...; ventureglobal.com 2026/02/27 and 2026/10/01 | events | the store cites copies |
+| Bechtel privately owned; tickers of LNG, CQP, VG, NEXT, SRE, KMI, WDS | bechtel.com (a 2020 report); https://www.sec.gov/files/company_tickers_exchange.json | company rows | no status pass in the store (readers: a 2020 report is weak) |
+| Seen missing by try 2's readers, not read: Qatar's trains damaged in March 2026 strikes and the years of repair; Freeport LNG's and Cove Point's owners; Kimmeridge; Woodside's 40% partner in Louisiana LNG | - | - | no event or company of them |
+
+## 04 Geothermal power in the US (no events store; Way 2, try 2, read 15 December 2026)
+
+| Fact | Page | Used in | Why the store lacked it |
+|---|---|---|---|
+| Fervo: IPO of 14 May 2026 (80,500,000 shares at USD 27.00, Nasdaq FRVO); Google 396 MW (1 September 2026); Cape Station on the grid 24 September, commercial operation 30 September 2026; third quarter: 1,054 MW contracted, cost targets; Granite Credit Agreement (MUFG, HSBC) | sec.gov Fervo 8-K and 10-Q filings (CIK 1853868) | capital, events, Timing, risks | no events store |
+| Ormat: NV Energy PPA for Google (17 February 2026); Coso purchase (30 November 2026); share offering (8 December 2026); convertible notes (18 March 2026); Puna outage | sec.gov Ormat filings (CIK 1296445) | capital, events, risks | no events store |
+| Quaise and Google 50 MW; Series B USD 180 million; Nabors USD 35 million | quaise.com news; sec.gov Nabors 8-K | capital, events | no events store |
+| Sage Series B over USD 97 million; Zanskar Series C USD 115 million; Mazama Series B USD 135 million | cleantechnica.com copy; utahbusiness.com copy; canarymedia.com (own releases refused) | capital | no events store; GlobeNewswire and BusinessWire refused |
+| Constellation completed its purchase of Calpine, 7 January 2026 | constellationenergy.com news | event, Calpine row | no events store |
+| DOE's 21 EGS selections (21 September 2026); BLM lease sales in Utah, New Mexico and Nevada; Interior's exploration exclusion (28 April 2026) | energy.gov/hgeo; blm.gov; doi.gov; federalregister.gov 2026-08235 | Policy, events, open question 3 | no events store |
+| EIA's geothermal explainers (2.7 GW conventional; seven states; California 68.6%, Nevada 24.7%) | eia.gov todayinenergy id=67204; energyexplained geothermal | definition, Timing, trend 1 | no events store |
+| Seen missing by try 2's readers, not read: Fervo's Series E (USD 462 million, December 2025); Zanskar's NV Energy PPA (May 2026) and April 2026 financing; ARPA-E superhot selections (November and December 2026); owners of Atlantica and NV Energy; Rodatherm's Series A | - | - | no events store; no status pass |
+
+## 05 Renewable natural gas for transport (no events store; Way 2, try 2, read 15 December 2026)
+
+| Fact | Page | Used in | Why the store lacked it |
+|---|---|---|---|
+| EPA's final rule of 1 April 2026: 2026 and 2027 cellulosic volumes, 2025 waiver, RINs at pipeline injection since 2025, 97% of California's CNG/LNG from RNG, non-transport retirements | https://www.govinfo.gov/content/pkg/FR-2026-04-01/html/2026-06275.htm; epa.gov final standards page | trend 1, Policy, risks, terms | no events store; the candidate carries no address |
+| IRS 45Z: proposed rules (3 February 2026), Notice 2026-53 (8 September 2026) | irs.gov newsroom | Policy, events | no events store |
+| CARB LCFS amendments in effect 1 July 2025 | ww2.arb.ca.gov lcfs2024 | terms, risk 4 | no events store |
+| OPAL Fuels USD 180 million preferred facility; Montauk's covenant warning; Clean Energy's credit sale; Aemetis digesters and 45Z sale; WM's RNG plant; bp's sale process for Archaea | sec.gov 8-K and earnings releases; bp.com | capital, events, companies | no events store |
+| Seen missing by try 2's readers: the D3 RIN price, which EPA publishes (no ERW table holds it); D3 by fuel (renewable CNG/LNG apart from corn-fiber ethanol: the ERW table holds D codes only); Montauk's facility of up to USD 200 million (9 March 2026); California Bioenergy's status | - | - | a warehouse gap (no RIN price table, no D3 split by fuel) and no events store |
+
+## 03 Public EV fast charging in the US, try 3 (Way 2, read 15 December 2026)
+
+| Fact | Page | Used in | Why the store lacked it |
+|---|---|---|---|
+| AFDC: 82,021 public DC fast ports on 15 December 2026 | https://afdc.energy.gov/stations/states | trend 1 | the ERW table is yearly, to the end of 2025 |
+| Cox Automotive Kelley Blue Book EV sales, third quarters 2025 and 2026, fourth quarter 2025 | coxautoinc.com market insights | trend 2, risks, events | no events store |
+| LS Power's take-private proposal (USD 2.00 per share, 2 November 2026); EVgo's facilities and third quarter | sec.gov EVgo filings (CIK 1821159) | capital, events, companies | no events store |
+| Voltera and Revel merger (26 May 2026) | ttnews.com (a Bloomberg story) | capital, events | no events store; no release found |
+| IONNA's J.D. Power ranking, size, owners; Tesla Supercharger counts; ChargePoint's reorganization | ionna.com news; sec.gov Tesla and ChargePoint filings | companies, events | no events store |
+| NEVI: Washington's and North Carolina's awards; the court judgment of 23 January 2026; CRS R48996 (Public Law 119-75, the FY2027 request, Buy America, CFI) | wsdot.wa.gov; ncdot.gov; wisdoj.gov copy of the order; everycrsreport.com copy | Policy, risks, events | no events store; FHWA, congress.gov and the Federal Register refused |
+| Seen missing by try 3's readers: the end of the 30C credit (30 June 2026); Electrify America's owner (Volkswagen Group of America, Siemens a minority holder); LS Power private; makers of fast chargers; any venture round of the year | - | - | no events store; no status pass |
+
+## 06 US wood pellet production for export (no events store; Way 2, try 2, read 15 December 2026)
+
+| Fact | Page | Used in | Why the store lacked it |
+|---|---|---|---|
+| EIA's densified biomass report of 14 December 2026: September 2026 exports 0.86 of 1.03 million tons sold, 13.2 million tons a year of capacity, 74 makers; destinations withheld | https://www.eia.gov/biofuels/biomass/ | trend Facts, terms, open question 3 | the ERW table stops at May 2026 (a warehouse lag) |
+| Enviva: plants, ports, delisting and Chapter 11 exit (6 December 2024), Lightship Capital's rights offering | envivabiomass.com; sec.gov Enviva filings (CIK 1592057) | companies, capital | no events store |
+| Drax: US plants and ports, LSE listing, its contract for difference from April 2027, 2025 results, trading updates of 2026 | drax.com | Policy, risks, events, companies | no events store |
+| Lynemouth's contract; EU Renewable Energy Directive's biomass rules; EUDR from 30 December 2026; UK biomass framework consultation; UK imports of US biomass (DUKES 6.6) | gov.uk; energy.ec.europa.eu; environment.ec.europa.eu; assets.publishing.service.gov.uk | Policy, risks, terms, Timing | no events store; none of call D's candidates names pellets |
+| Fram Renewable Fuels' size and mills | framfuels.com | companies | no events store |
+
+## Warehouse gaps the readers exposed (not the stores': tables outside warehouse/thesis/, for the data chain)
+
+- Berkeley Lab's yearly count of withdrawn requests as it publishes it: the ERW's sum by withdrawal date drops requests with no date (429,419 MW in 2025 against Berkeley Lab's "more than 750 GW"), so the queue niche has no fair series of the year's withdrawals (queue try 3, both readers).
+- EPA's D3 RIN price (RIN Trades and Price Information): not held; and D3 RINs by fuel (renewable CNG/LNG apart from cellulosic ethanol): the monthly table holds D codes only (RNG try 2, both readers).
+- EIA's densified biomass report runs to September 2026; the ERW table stops at May 2026 (pellets try 2's writer).
+- A company's status and parent (a status table): every Way 1 report wrote most companies "Not stated" (curtailment and time to connect try 1, four readers).

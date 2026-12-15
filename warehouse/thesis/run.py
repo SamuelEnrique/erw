@@ -2146,6 +2146,10 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         "A series' value is never joined to an event by words of time (\"after\", \"following\", \"since\", \"as\") unless a "
         "cited passage says the event moved that measure; when the series stood near the same level before the event, the "
         "Fact says so with that earlier value. "
+        # chain 930 (C31, reader b of RNG try 2 of chain 930: August 2026's D3 RINs set against August 2021's across EPA's
+        # rule of 2025 that counts renewable natural gas's RINs at pipeline injection)
+        "When the notes say a series' counting rule or definition changed in a year, its longer change is taken from that "
+        "year on, never across the change, and the Fact names the change with its date. "
         # chain 930 (C30, reader b of curtailment try 1 of chain 930: "the release does not say what drives the rest", where
         # it does; "which further utilities have dates to join" as not known, where two cited pages name them)
         "A risk's \"not known\" and an open question never ask what a cited passage answers: read every passage of the "

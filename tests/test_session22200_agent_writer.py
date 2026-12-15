@@ -413,6 +413,10 @@ class CallBDeals(unittest.TestCase):
         """C26, both readers of LNG try 2 of chain 930: the March export high "came after" the Strait of Hormuz closed."""
         self.assertIn("A series' value is never joined to an event by words of time", self.SRC)
 
+    def test_no_longer_change_across_a_counting_rule(self):
+        """C31, reader b of RNG try 2 of chain 930: August 2021 against August 2026 across EPA's 2025 counting rule."""
+        self.assertIn("its longer change is taken from that ", self.SRC)
+
     def test_not_known_is_never_what_a_passage_answers(self):
         """C30, reader b of curtailment try 1 of chain 930: the plan's drivers and EDAM's next members asked as unknown."""
         self.assertIn("never ask what a cited passage answers", self.SRC)
