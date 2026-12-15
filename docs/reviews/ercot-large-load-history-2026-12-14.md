@@ -522,7 +522,8 @@ connector's client. `runs/c900/sec_pipe/fe_pipeline.py` reads the deck's state t
 figures it states in words, each with its words (`runs/c900/sec_pipe/fe_pipeline.csv`, 236 rows). Every total equals
 contracted plus pipeline except two cells of the April 2026 deck (Ohio and Maryland at 2035F, each 5 MW off). The deck's
 words: "Contracted represents a contract to construct facilities and/or an electric service agreement"; the pipeline
-"includes reputable customers with reasonable level of certainty".
+"includes reputable customers with reasonable level of confidence of construction based on key factors such as
+control of property, permitting, development plans, public disclosure of project" (February 2026).
 
 | Deck filed (quarter) | Contracted by 2026F | Contracted by 2031F | Pipeline by 2031F | Contracted, last year | Pipeline, last year | Load studies over 500 MW, not in the pipeline |
 |---|---:|---:|---:|---:|---:|---:|
