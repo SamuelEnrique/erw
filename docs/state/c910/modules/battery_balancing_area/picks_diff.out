@@ -1,0 +1,8 @@
+396c396
+< thirty_k_c910.json:md02	none (place)	Which grid added more battery MW during 2025, ERCOT or CAISO?
+---
+> thirty_k_c910.json:md02	battery_capacity	Which grid added more battery MW during 2025, ERCOT or CAISO?
+619c619
+< twenty_e_c910.json:e19	none (place)	How many MW of battery storage were added in ERCOT in 2025, against CAISO?
+---
+> twenty_e_c910.json:e19	battery_capacity	How many MW of battery storage were added in ERCOT in 2025, against CAISO?

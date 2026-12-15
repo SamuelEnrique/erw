@@ -1,0 +1,6 @@
+thirty_c_c910.json:y02	ercot_hub_price	place beside the years	What was the average day-ahead price at ERCOT's hub average in 2025, against 2024?
+thirty_f_c910.json:hb02	ercot_hub_price	place beside the years	By how much did the average day-ahead price at ERCOT's North hub change from 2024 to 2025?
+thirty_j_c910.json:lb05	ercot_hub_price	place beside the years	How did ERCOT North's average day-ahead price over June to August 2025 compare with the same months of 2024?
+thirty_k_c910.json:mb04	ercot_hub_price	percent, place beside the years	How much higher or lower was Houston hub real-time power in ERCOT in 2025 than in 2023, in percent?
+twenty_c840d.json:f01	ercot_hub_price	place beside the years	How did the average real-time price at ERCOT's North hub in 2025 compare with 2024?
+questions whose side-by-side card changes: 5

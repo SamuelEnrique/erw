@@ -542,6 +542,8 @@ def sides_named(question, mod):
         named = _sides_listed(question, groups)
     if named is None and groups:
         named = _sides_between(question, groups)
+    if named is None and groups:
+        named = _sides_or(question, groups)      # session 23097
     if named is None and getattr(mod, "YEAR_SIDES", False):
         # chain 910 (session 23024): one year set against another, for an answer that reads one year at a time. Tried only when the
         # answer's own entities give no sides, so an entity card is never turned into a year card
@@ -637,6 +639,42 @@ def _sides_between(question, groups):
         return None
     words, rest = q[m.end():a1], q[b2:].rstrip(" ?.")
     return [(q[a:b], "What was the " + words + q[a:b] + rest + "?") for a, b in ((a1, b1), (a2, b2))]
+
+
+# chain 910 (session 23097, the eleventh thirty's md06, "Which curtailed more wind in 2025, SPP or CAISO, and by how many MWh?", refused as
+# naming more than one grid): two or three sides named next to each other and joined by "or" ("SPP or CAISO", "in CAISO or in ERCOT",
+# "ERCOT, CAISO or SPP") are set against each other, when the question asks which, or holds a comparative (more, less, longer, cheaper).
+# Read only when the sides are of different groups, nothing but "or", commas and small words (SIDE_FILL, "in", "at", "on") stands between
+# them, the last joint holds "or", and no other side is named. Each side's question is the question with the joined sides replaced by that
+# one side
+WHICH = re.compile(r"(?<![a-z0-9])which(?![a-z0-9])")
+PERCENT_ASKED = re.compile(r"(?<![a-z0-9])(?:percent|per cent|percentage)(?![a-z0-9])|%")      # session 23100
+OR_FILL = SIDE_FILL | {"in", "at", "on", "for"}
+
+
+def _sides_or(question, groups):
+    """[(the side as typed, the one-side question)] for "... A or B ...", or None."""
+    q = re.sub(r"\s+", " ", question or "").strip()
+    low = q.lower()
+    if len(low) != len(q) or COMPARE.search(low) or THAN.search(low) or not (WHICH.search(low) or COMPARATIVE.search(low)):
+        return None
+    phrases = sorted(((p, i) for i, g in enumerate(groups) for p in g), key=lambda x: -len(x[0]))
+    hits = []
+    for p, i in phrases:
+        for h in re.finditer(r"(?<![a-z0-9])" + re.escape(p) + r"(?![a-z0-9])", low):
+            if not any(h.start() < b and a < h.end() for a, b, _ in hits):
+                hits.append((h.start(), h.end(), i))
+    hits.sort()
+    if not 2 <= len(hits) <= MAX_SIDES or len({i for *_, i in hits}) != len(hits):
+        return None
+    joints = [low[hits[k][1]:hits[k + 1][0]] for k in range(len(hits) - 1)]
+    for j in joints:
+        if any(w not in OR_FILL for w in re.findall(r"[a-z0-9]+", j)) or not ("or" in re.findall(r"[a-z0-9]+", j) or j.strip() == ","):
+            return None
+    if "or" not in re.findall(r"[a-z0-9]+", joints[-1]):
+        return None
+    a0, z = hits[0][0], hits[-1][1]
+    return [(q[a:b], q[:a0] + q[a:b] + q[z:]) for a, b, _ in hits]
 
 
 def _sides_from(question, groups):
@@ -803,12 +841,16 @@ print("sides_apart=%.6f" % (max(values.values()) - min(values.values())))
 '''
 
 
-def sides_python(mod, labels, slugs, key):
+def sides_python(mod, labels, slugs, key, pct=False):
     """The one Python file of a side-by-side card: the answer's own PY, run once a side on that side's rows."""
     py = mod.PY
     own = "r'''" + py + "'''" if "'''" not in py and "\\" not in py and not py.endswith("'") else repr(py)
-    return (SIDES_PY.replace("@NAME@", mod.NAME).replace("@CSV@", mod.CSV_NAME).replace("@KEY@", key)
+    text = (SIDES_PY.replace("@NAME@", mod.NAME).replace("@CSV@", mod.CSV_NAME).replace("@KEY@", key)
             .replace("@SIDES@", repr(list(zip(labels, slugs)))).replace("@PY@", own))
+    if pct:      # session 23100: the percent asked, the first side against the second
+        text += ('first, second = values[SIDES[0][0]], values[SIDES[1][0]]\n'
+                 'print("sides_pct=%.6f" % ((first - second) / second * 100))      # the first side named against the second, in percent\n')
+    return text
 
 
 def sides_stata(mod, labels, slugs, key, nhead):
@@ -873,6 +915,11 @@ def side_by_side(typed, mod, named, notes, in_dir, out_dir, checks, log):
         return no(f"the question sets {against} side by side, and {exc}")
     if by_year:      # each side's label carries its own year: the same figure once the year is taken out of it
         sn = [(k, re.sub(r"(?<![0-9])" + lab + r"(?![0-9])", "the year", lab_), unit, d_) for (k, lab_, unit, d_), lab in zip(sn, labels)]
+        # chain 910 (session 23100, the eleventh thirty's mb04): the years of one place; an answer that names its place (SIDE_PLACE) has it
+        # beside the figure, so that the first sentence says where ("Mean real-time price over the year (ERCOT's Houston hub)")
+        places = {mod.SIDE_PLACE(meta) for meta in metas} if hasattr(mod, "SIDE_PLACE") else set()
+        if len(places) == 1:
+            sn = [(k, f"{lab_} ({next(iter(places))})", unit, d_) for k, lab_, unit, d_ in sn]
     if len({(k, lab_, unit) for k, lab_, unit, _ in sn}) != 1:      # the same figure over the same period, or no card
         return no(f"the question sets {against} side by side, and the sides do not give the same figure over the same period ("
                   + "; ".join(f"{lab}: {x[1]}" for lab, x in zip(labels, sn)) + ")")
@@ -888,6 +935,12 @@ def side_by_side(typed, mod, named, notes, in_dir, out_dir, checks, log):
     if len(n) != sum(len(c["numbers"]) for c in cards) or "sides_apart" in n:
         return no(f"the sides of the question ({against}) could not be told apart")
     n["sides_apart"] = apart
+    # chain 910 (session 23100, the eleventh thirty's mb04, "How much higher or lower was Houston hub real-time power in ERCOT in 2025 than in
+    # 2023, in percent?"): a percent asked of two sides is the first side named against the second, (first less second) over second, printed
+    # by the Python file too; not when the second is zero
+    pct = bool(PERCENT_ASKED.search(typed.lower())) and len(vals) == 2 and float(vals[1]) != 0
+    if pct:
+        n["sides_pct"] = round((float(vals[0]) - float(vals[1])) / float(vals[1]) * 100, 6)
     # the rows: each side's own CSV rows, as its own answer writes them, behind a first column naming the side
     body, columns, counts = [], None, []
     for lab, c in zip(labels, cards):
@@ -929,7 +982,10 @@ def side_by_side(typed, mod, named, notes, in_dir, out_dir, checks, log):
     # chain 910 (session 23050): a question that asks for the difference itself ("how much cheaper", "by how much", a change from one year
     # to another) is given it in the first sentence. Until then the first sentence gave each side's figure and only the paragraph their
     # difference (the fifth thirty's ga01 and the sixth's hb02). The figure is sides_apart, the one the Python file prints
-    if DIFFERENCE.search(typed.lower()) or CHANGE.search(typed.lower()):
+    # session 23099 (the eleventh thirty's md02, "Which grid added more battery MW during 2025, ERCOT or CAISO?"): "which" with a comparative
+    # asks which side is the larger, so the first sentence names it with the difference too
+    if (DIFFERENCE.search(typed.lower()) or CHANGE.search(typed.lower())
+            or (WHICH.search(typed.lower()) and COMPARATIVE.search(typed.lower()))):
         most, least = ("larger", "smaller") if len(cards) == 2 else ("largest", "smallest")
         diff = f"the {most} less the {least}: {_said(apart, unit, dec)} ({labels[hi]} the {most})" if apart else "the sides are level"
         short = f"{label}: " + "; ".join(f"{lab} {s}" for lab, s in zip(labels, said))
@@ -937,6 +993,10 @@ def side_by_side(typed, mod, named, notes, in_dir, out_dir, checks, log):
             sub = short + ". " + diff[0].upper() + diff[1:]
         else:
             sub += f". {label}, {diff}" if apart else f". {label}: {diff}"
+    if "sides_pct" in n:      # session 23100: the percent asked, the first side named against the second
+        p = n["sides_pct"]
+        sub += (f"; {labels[0]} was {common.fmt(abs(p), 1)}% {'above' if p > 0 else 'below'} {labels[1]}" if round(p, 1)
+                else f"; {labels[0]} was level with {labels[1]} to a tenth of a percent")
     if apart:
         first = (f"{label}: the largest, {labels[hi]} ({said[hi]}), less the smallest, {labels[lo]} ({said[lo]}), is {_said(apart, unit, dec)}"
                  + ("".join(f"; {lab} gives {s}" for i, (lab, s) in enumerate(zip(labels, said)) if i not in (hi, lo)) + "."))
@@ -951,7 +1011,7 @@ def side_by_side(typed, mod, named, notes, in_dir, out_dir, checks, log):
              "y_left_label": plain, "decimals": dec}
     each = ROWS_SHOWN // len(cards)
     rows = [{"side": lab, **r} for lab, c in zip(labels, cards) for r in c["rows"][:each]]
-    py_text, do_text = sides_python(mod, labels, slugs, key), sides_stata(mod, labels, slugs, key, len(header))
+    py_text, do_text = sides_python(mod, labels, slugs, key, pct), sides_stata(mod, labels, slugs, key, len(header))
     card = {"id": mod.NAME, "card_id": mod.NAME, "kind": "visual", "params": {"question": typed}, "inputs_words": {"question": typed},
             "numbers": n, "tables": mod.TABLES, "computed_at": computed, "method": common.METHOD_URL, "question": typed,
             "source_line": "Source: " + "; ".join(f"{x['publisher']}, ERW table {x['table']}, read {x['read']}" for x in lines) + ".",

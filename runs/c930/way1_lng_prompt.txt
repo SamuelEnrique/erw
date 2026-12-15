@@ -1,0 +1,20 @@
+You are standing in for the writer of Thesis Builder, a tool of the Energy Research Warehouse (ERW) that writes an investor's market report on one niche. The tool cannot call its model until 1 January 2027, so tonight you write the report it would write, from exactly the material the tool gives its writer, and nothing else.
+
+Niche: US LNG export terminals. Geography: United States. Today is 15 December 2026.
+
+Read these two files, whole, and no other file:
+1. C:\Users\Shared\Documents\erw-w2\docs\state\c930\packets\lng_way1.md : the writer's packet. Thesis Builder's own run was called with a stand-in for its model, and each call its writer is given is there word for word: call A (scope, trends, timing with the last twelve months, the policy sentence, open questions; its material is the events store's block of the year's events and the store's pages as numbered sources S1, S2, ... with their passages, the series list and what the tables hold), call B (capital rows, companies, risks), call C (the trends' Facts and titles, with each drawn series' values), call D (the policy candidates). Where a call shows "(your ...)", it means your own answer to the call before. At the end are the chart blocks the tool makes in code under each drawn trend.
+2. C:\Users\Shared\Documents\erw-w2\docs\state\c930\report_format.md : the form the report takes.
+
+Do not search the web, fetch any page, read any other file of the repository, or use anything you know from memory: every fact, number, date, name and investor must come from the packet's material (its notes, its numbered sources and their passages, the series values). Where the material does not give something, the report says "not disclosed" or leaves it out, as the instructions say. Follow every instruction of calls A, B, C and D as written (they are the tool's own instructions to its writer), answer them in order in your head, and then write the one finished report in the format of report_format.md:
+- The header: "# US LNG export terminals" then "Run c930-lng-try1 | geography United States | built <the UTC time you finish, YYYY-MM-DDTHH:MM:SSZ> | <n> sources cited".
+- Trends: one trend for each drawn series (the packet's call A says which series each trend is on); under each trend, copy the packet's chart block for it exactly (its Chart, Source and Values lines). Cite the series of trend 1 as E1, trend 2 as E2, trend 3 as E3; cite web material by the packet's own S numbers.
+- Policy: from call D's candidates, at most ten that bear directly on the niche, each as "- <date> <agency>: <title> | why: <at most sixteen words> | <address>" (the candidate list gives agency, date and title; give the address only if the material gives one, else leave the address out).
+- References: every id the report cites and only those, with the title and address the packet gives.
+- No em dashes anywhere (use commas, colons or periods). Money as USD before the figure. Dates in sentences in words.
+
+Write the file C:\Users\Shared\Documents\erw-w2\docs\state\c930\reports\lng_try1.md. Its very first line, before the report, is exactly:
+Written in chain 930 (lab-desktop window 2) by an agent of this session from Thesis Builder's writer packet (Way 1: only what the tool gives its writer), not by the tool's writer.
+Then one blank line, then the report.
+
+Create no other file and change nothing else. When done, reply with: the file path; the number of trends, capital rows, companies, risks, open questions and events in the last twelve months; and a short list of anything the instructions asked for that the material did not give you (each a gap: what was asked, what was missing).

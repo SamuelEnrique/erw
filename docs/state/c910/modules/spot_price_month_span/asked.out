@@ -1,0 +1,55 @@
+====================================================================================================
+mb06 | How did Henry Hub's average price over December 2024 to February 2025 compare with the same months a year earlier?
+log: research: spot_price_day picked (its words: wti, spot) || research: the Python file printed 6 numbers, all matched; Stata not run here (no Stata on this machine)
+id: spot_price_day | answers: What was the mean spot price of Henry Hub natural gas over December 2024 to February 2025, how did it move, and against December 2023 to February 2024?
+sentence: Henry Hub natural gas averaged USD 3.76 per MMBtu over the 61 trading days of December 2024 to February 2025, up 51.3% from USD 2.49 in December 2023 to February 2024; it rose from USD 3.05 on 2024-12-02 to USD 3.91 on 2025-02-28, its highest USD 9.86 on 2025-01-17 and its lowest USD 2.75 on 2024-12-04
+why: EIA's daily spot price, series RNGWHHD, USD per MMBtu, as the warehouse holds it: the plain mean of the trading days of December 2024 to February 2025, and of December 2023 to February 2024 (61 trading days). Days without a published value are not in the table and are not filled.
+numbers: {"days": 61, "mean_usd": 3.7600000000000002, "first_day": "2024-12-02", "first_usd": 3.05, "last_day": "2025-02-28", "last_usd": 3.91, "move_usd": 0.86, "high_usd": 9.86, "high_day": "2025-01-17", "low_usd": 2.75, "low_day": "2024-12-04", "days_before": 61, "mean_before_usd": 2.485081967213115, "mean_change_pct": 51.302856}
+python all matched: True | 6 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "eia_fuel_spot_prices", "publisher": "EIA", "license": "public", "read": "2026-09-29"}
+seconds: 0.8
+====================================================================================================
+w2 | What was the average WTI spot price from March through May 2025?
+log: research: spot_price_day picked (its words: wti, spot) || research: the Python file printed 6 numbers, all matched; Stata not run here (no Stata on this machine)
+id: spot_price_day | answers: What was the mean spot price of WTI crude at Cushing over March to May 2025, how did it move, and against March to May 2024?
+sentence: WTI crude at Cushing averaged USD 64.65 per barrel over the 63 trading days of March to May 2025, down 21.3% from USD 82.18 in March to May 2024; it fell from USD 68.63 on 2025-03-03 to USD 61.46 on 2025-05-30, its highest USD 72.12 on 2025-04-02 and its lowest USD 58.50 on 2025-05-05
+why: EIA's daily spot price, series RWTC, USD per barrel, as the warehouse holds it: the plain mean of the trading days of March to May 2025, and of March to May 2024 (63 trading days). Days without a published value are not in the table and are not filled.
+numbers: {"days": 63, "mean_usd": 64.64777777777778, "first_day": "2025-03-03", "first_usd": 68.63, "last_day": "2025-05-30", "last_usd": 61.46, "move_usd": -7.17, "high_usd": 72.12, "high_day": "2025-04-02", "low_usd": 58.5, "low_day": "2025-05-05", "days_before": 63, "mean_before_usd": 82.18396825396826, "mean_change_pct": -21.337727}
+python all matched: True | 6 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "eia_fuel_spot_prices", "publisher": "EIA", "license": "public", "read": "2026-09-29"}
+seconds: 0.7
+====================================================================================================
+w3 | Average Brent crude price, June-August 2024, against the same months of 2023?
+log: research: spot_price_day picked (its words: wti, spot) || research: the Python file printed 6 numbers, all matched; Stata not run here (no Stata on this machine)
+id: spot_price_day | answers: What was the mean spot price of Brent crude over June to August 2024, how did it move, and against June to August 2023?
+sentence: Brent crude averaged USD 82.67 per barrel over the 64 trading days of June to August 2024, up 2.9% from USD 80.37 in June to August 2023; it rose from USD 76.45 on 2024-06-03 to USD 80.20 on 2024-08-30, its highest USD 88.66 on 2024-07-05 and its lowest USD 75.33 on 2024-06-04
+why: EIA's daily spot price, series RBRTE, USD per barrel, as the warehouse holds it: the plain mean of the trading days of June to August 2024, and of June to August 2023 (65 trading days). Days without a published value are not in the table and are not filled.
+numbers: {"days": 64, "mean_usd": 82.6703125, "first_day": "2024-06-03", "first_usd": 76.45, "last_day": "2024-08-30", "last_usd": 80.2, "move_usd": 3.75, "high_usd": 88.66, "high_day": "2024-07-05", "low_usd": 75.33, "low_day": "2024-06-04", "days_before": 65, "mean_before_usd": 80.36892307692307, "mean_change_pct": 2.863531}
+python all matched: True | 6 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "eia_fuel_spot_prices", "publisher": "EIA", "license": "public", "read": "2026-09-29"}
+seconds: 0.7
+====================================================================================================
+w4 | What was Henry Hub's average price in January 2025?
+log: research: spot_price_day picked (its words: wti, spot) || research: the Python file printed 6 numbers, all matched; Stata not run here (no Stata on this machine)
+id: spot_price_day | answers: What was the mean spot price of Henry Hub natural gas over January 2025, how did it move, and against January 2024?
+sentence: Henry Hub natural gas averaged USD 4.13 per MMBtu over the 21 trading days of January 2025, up 29.9% from USD 3.18 in January 2024; it fell from USD 3.65 on 2025-01-02 to USD 2.93 on 2025-01-31, its highest USD 9.86 on 2025-01-17 and its lowest USD 2.93 on 2025-01-31
+why: EIA's daily spot price, series RNGWHHD, USD per MMBtu, as the warehouse holds it: the plain mean of the trading days of January 2025, and of January 2024 (21 trading days). Days without a published value are not in the table and are not filled.
+numbers: {"days": 21, "mean_usd": 4.126190476190477, "first_day": "2025-01-02", "first_usd": 3.65, "last_day": "2025-01-31", "last_usd": 2.93, "move_usd": -0.72, "high_usd": 9.86, "high_day": "2025-01-17", "low_usd": 2.93, "low_day": "2025-01-31", "days_before": 21, "mean_before_usd": 3.1761904761904765, "mean_change_pct": 29.910045}
+python all matched: True | 6 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "eia_fuel_spot_prices", "publisher": "EIA", "license": "public", "read": "2026-09-29"}
+seconds: 0.7
+====================================================================================================
+w5 | What was the average Henry Hub price over October 2025 to March 2026?
+log: research: spot_price_day picked (its words: wti, spot) || research: the Python file printed 6 numbers, all matched; Stata not run here (no Stata on this machine)
+id: spot_price_day | answers: What was the mean spot price of Henry Hub natural gas over October 2025 to March 2026, how did it move, and against October 2024 to March 2025?
+sentence: Henry Hub natural gas averaged USD 4.22 per MMBtu over the 120 trading days of October 2025 to March 2026, up 28.8% from USD 3.28 in October 2024 to March 2025; it fell from USD 3.24 on 2025-10-01 to USD 2.88 on 2026-03-31, its highest USD 30.72 on 2026-01-23 and its lowest USD 2.65 on 2025-10-17
+why: EIA's daily spot price, series RNGWHHD, USD per MMBtu, as the warehouse holds it: the plain mean of the trading days of October 2025 to March 2026, and of October 2024 to March 2025 (124 trading days). Days without a published value are not in the table and are not filled.
+numbers: {"days": 120, "mean_usd": 4.223666666666667, "first_day": "2025-10-01", "first_usd": 3.24, "last_day": "2026-03-31", "last_usd": 2.88, "move_usd": -0.36, "high_usd": 30.72, "high_day": "2026-01-23", "low_usd": 2.65, "low_day": "2025-10-17", "days_before": 124, "mean_before_usd": 3.2790322580645164, "mean_change_pct": 28.808329}
+python all matched: True | 6 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "eia_fuel_spot_prices", "publisher": "EIA", "license": "public", "read": "2026-09-29"}
+seconds: 0.8
+====================================================================================================
+w6 | What was Henry Hub's average price from January 2024 to June 2025?
+log: research: spot_price_day picked (its words: wti, spot) || research: spot_price_day not answered (the question names a span of more than twelve months; an answer that reads months reads at most a year of them)
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question names a span of more than twelve months; an answer that reads months reads at most a year of them.
+seconds: 0.1

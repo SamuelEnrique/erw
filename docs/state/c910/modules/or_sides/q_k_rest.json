@@ -1,0 +1,30 @@
+[
+ {
+  "key": "ma06",
+  "question": "Did battery projects that reached operation in 2025 wait longer to connect in CAISO or in ERCOT?"
+ },
+ {
+  "key": "mb04",
+  "question": "How much higher or lower was Houston hub real-time power in ERCOT in 2025 than in 2023, in percent?"
+ },
+ {
+  "key": "mb05",
+  "question": "What tax equity yields are investors earning on Texas solar deals this year?"
+ },
+ {
+  "key": "mb06",
+  "question": "How did Henry Hub's average price over December 2024 to February 2025 compare with the same months a year earlier?"
+ },
+ {
+  "key": "mc01",
+  "question": "A 250 MW load drawing the same power every hour in SPP during 2025: what was its day-ahead energy bill, and its CO2 in tons at the average rate?"
+ },
+ {
+  "key": "md02",
+  "question": "Which grid added more battery MW during 2025, ERCOT or CAISO?"
+ },
+ {
+  "key": "md06",
+  "question": "Which curtailed more wind in 2025, SPP or CAISO, and by how many MWh?"
+ }
+]
