@@ -619,6 +619,16 @@ is the release's own sentence:
   Wyoming Electric's peak of 439 MW on 20 July 2026 against 379 MW on 20 June 2025; Portland General Electric states industrial
   demand 9% up "driven by continued growth from high-tech and data center customers", no figure of requests; IDACORP's and
   OGE's releases name no data-center or large-load figure.
+- **Four Western utilities' 10-Qs of July to November 2026 (session 21036, 13 requests, `runs/c900/sec_pipe/<name>_periodic_*.out`):**
+  Avista (Washington and Idaho) names one request and then a pause. "In May 2026, we entered into a non-binding memorandum
+  of understanding (MOU) with a data center developer ... The developer is seeking an initial load demand of 125 MW starting
+  in 2029, with a pathway to expand to 500 MW by 2032." In June 2026 it "paused negotiations" on that MOU after
+  community concern, and "In September 2026, we paused the processing of large data center applications. The pause applies
+  to projects that require significant new transmission or generation infrastructure. The pause is expected to last at
+  least 12 months" (10-Q of 4 November 2026). Avista states no count of the applications held. IDACORP (Idaho Power)
+  defines a large contract customer as one "demanding over 20 MW" and names its new generation, no list of requests;
+  Puget Sound Energy names data centers among its risks only; Otter Tail's 10-Qs have no such passage; ALLETE filed no
+  10-Q or 10-K from July 2026.
 
 ## Ontario (Canada) by size class (session 21032)
 

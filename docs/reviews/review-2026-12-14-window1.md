@@ -54,6 +54,8 @@ Short bullets, newest first. Times UTC. Model spend: USD 0. Progress, one line a
 - **Part E, Montana:** NorthWestern names its three data-center requests quarter by quarter. None has a service agreement
   (Atlas: 686 days from its announcement to the release of 5 November); one (Sabey) was terminated; the first start date moved from early 2026 to late 2027.
 - **Six of window 910's files held off main (my decision, 01:37):** its hand read of the extracted deals, facilities and
+- **Part E, a pause outside Texas:** Avista (Washington and Idaho) "paused the processing of large data center applications"
+  in September 2026, for at least 12 months (its 10-Q of 4 November). It gives no count of the applications held.
   policy rows keeps each sample row's id, and those rows are held (license needed). On main they would stop the daily
   run at its held-data check, as on 12 and 13 December. The repository is public, so three of its run files with the
   same ids are held too. Everything else of window 910's lands. The six stay on its branch; the landing file tells it
