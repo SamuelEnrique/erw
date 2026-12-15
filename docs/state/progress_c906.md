@@ -269,6 +269,9 @@ worktree `erw-w2-c906`.
   4971 of 4971, and `runs/c906/check_block_real.py` (pandas, no `erw.private`) gives each interval's block figure
   and the nine sums again, largest difference 0 USD. No figure is written.
 - 01:56 Python 3.12: the eleven private files 466 passed; 3.14: the package's tests 571 passed; 24003 OK.
+- 02:07 The whole suite on C906-4 (`9c9535e4a`): 18 failing of 13371, the same 18 names as on C906-2's head (the
+  folder's 17 and main's own `test_session408`; `runs/c906/full_suite_e_names.txt`). Rows C906-4 and C906-5 for
+  chain 900 (`a376e5703`); the landing file's nine readers, 139 OK.
 
 ## To finish
 
@@ -278,8 +281,11 @@ For chain 900 (this window lands nothing):
    macOS have their first run there.
 2. Row C906-2, `wip/c906-large-load`: after C906-1 (it carries C906-1's commits).
 3. Row C906-3, `wip/c906-thesis-ready`: alone or after C906-2 (no file in common).
+4. Row C906-4, `wip/c906-battery-revenue`: after C906-2 (it carries C906-1's and C906-2's commits).
+5. Row C906-5, `wip/c906-large-block`: after C906-4 (it carries it). Rows C906-4 and C906-5, this file's newest
+   lines and the review page's Part E are on `wip/c906-large-block`, the newest branch of this window.
 
-For Samuel: questions 1 to 4 on `docs/reviews/review-2026-12-14-window2-private.md`.
+For Samuel: questions 1 to 6 on `docs/reviews/review-2026-12-14-window2-private.md`.
 
 When the key returns (1 January 2027), a run of a ready niche is the run of `runs/c905/run_local.sh`, one line a
 niche in `docs/state/c906/ready/run_commands.md` (on `wip/c906-thesis-ready`). That means:
