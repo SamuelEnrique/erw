@@ -73,6 +73,14 @@ MATCH = [MATCH[0] + ("how clean", "how dirty", "cleanest", "dirtiest"),
                      "per kwh", "per kilowatt hour", "per kilowatt-hour"),
          MATCH[2]]
 AVOID = AVOID + ("credit", "fuel standard", "auction", "cap-and-trade", "cap and trade", "queue", "capacity")
+# chain 910 (session 23069, the eighth thirty's jc04 and jc07): "at which hour of the day was CAISO's grid cleanest" held the first and
+# third groups and no word of the second, and "how much dirtier was ERCOT's grid at 7 p.m. than at noon" held none of the first two;
+# both were picked by no answer. The hours of the day, and a clock hour (two of them compared are read below), are words of the second
+# group; "cleaner" and "dirtier" of the first
+MATCH = [MATCH[0] + (" cleaner", " dirtier"),
+         MATCH[1] + ("hour of the day", "hours of the day", "hour of day", "time of day", "times of day", "which hour", "what hour",
+                     "average day", "typical day", " a m ", " p m ", " am ", " pm ", " noon ", " midnight "),
+         MATCH[2]]
 NOT_APPLIED = flat.PART_OF_DAY      # session 23049: a part of the day named by a word is refused at the pick whatever the engine's own list holds
 PLACES = set(flat.PLACES)
 COVERS = {"emission", "carbon intensit"}
@@ -229,6 +237,12 @@ def compute(in_dir=None, question=None):
                      "of the period, or, asked by hour of the day, the mean in each of the 24 hours of the day, and names no single hour or day")
     # session 23041 (the sixth thirty's hc05, "at night compared with the daytime"): a part of the day is looked for before the spans, so that
     # the refusal says what is read by hour (the span list holds "at night" too, and its refusal names only the year and the twelve months)
+    # session 23069 (jc07): two clock hours set against each other ("at 7 p.m. than at noon") are read as two hours of the day, from the
+    # same 24 means; a window between two clock hours ("from 10 a.m. to 4 p.m.") stays a part of the day, refused below
+    named = _two_hours(question)
+    if named:
+        by_hour = True
+        rest = re.sub(r"\b\d{1,2} ?(?:a m|p m|am|pm)\b|\bnoon\b|\bmidnight\b", " ", rest)
     parts = list(dict.fromkeys(m.group(1) for m in BY_HOUR.finditer(rest)))
     if parts:
         raise NoData(f"the question asks for part of the day or the week ({', '.join(parts)}); this answer gives the mean of every hour of the "
@@ -278,7 +292,7 @@ def compute(in_dir=None, question=None):
         raise NoData(f"the grids named hold an hourly CO2 rate together in {len(joint):,} of the {total:,} hours {words}, under 95 percent")
     joint = sorted(joint)
     if by_hour:
-        return _hours_of_day(in_dir, held, left, joint, total, words)
+        return _hours_of_day(in_dir, held, left, joint, total, words, named)
     months = pd.Series([h[:7] for h in joint], index=joint)
     rows = []
     for g, (rate, read, _own) in held.items():
@@ -315,7 +329,32 @@ def compute(in_dir=None, question=None):
                   "kwh": PER_KWH.search((question or "").lower()) is not None}
 
 
-def _hours_of_day(in_dir, held, left, joint, total, words):
+def _two_hours(question):
+    """Session 23069: (first, second), two clock hours of the day the question sets against each other ("at 7 p.m. than at noon", "at 6 a.m.
+    against 6 p.m."), as hours 0 to 23 on the grid's standard clock; None when it names fewer or more, or two joined as a window."""
+    q = (question or "").lower()
+    found = list(flat._CLOCK.finditer(q))
+    if len(found) != 2:
+        return None
+    between = q[found[0].end():found[1].start()]
+    if not re.search(r"\b(?:than|against|versus|vs|compared (?:with|to))\b", between):
+        return None
+    hours = []
+    for m in found:
+        if m.group(6):
+            hours.append(12 if m.group(6) == "noon" else 0)
+            continue
+        twelve = m.group(3) is not None
+        h, minutes = int(m.group(1) if twelve else m.group(4)), (m.group(2) if twelve else m.group(5))
+        if minutes not in (None, "00") or (twelve and not 1 <= h <= 12) or h > 24:
+            raise NoData(f"the question names a clock time this answer cannot read as a whole hour of the day ({m.group(0).strip()})")
+        hours.append((h % 12 + (12 if m.group(3).startswith("p") else 0)) if twelve else h % 24)
+    if hours[0] == hours[1]:
+        raise NoData("the question sets one hour of the day against itself")
+    return tuple(hours)
+
+
+def _hours_of_day(in_dir, held, left, joint, total, words, named=None):
     """Session 23041: (rows, meta) for the hours of the day. One row for each grid kept and each of the 24 hours of its local standard time:
     the hours of the comparison that fall in it, the sum of their rates and their plain mean; an hour of the day held on under 95 percent
     of the period's days is marked not ranked. The period is a whole number of UTC days, so every hour of the day has the same count of days."""
@@ -332,7 +371,9 @@ def _hours_of_day(in_dir, held, left, joint, total, words):
                          "hours": cnt, "days_in_period": days, "sum": s, "mean": round(s / cnt, 4) if cnt else "",
                          "ranked": int(cnt >= FLOOR * days), "hours_in_period": total,
                          "unit": "kg CO2 per MWh: the sum over the hours held in this hour of the day, and their plain mean",
-                         "table": flat.CI_TABLE, "tables": f"{flat.CI_TABLE} {flat.BA[g]} {flat.CI_VARIABLE}", "read": read})
+                         "table": flat.CI_TABLE, "tables": f"{flat.CI_TABLE} {flat.BA[g]} {flat.CI_VARIABLE}", "read": read,
+                         # session 23069: the two hours the question named, 1 and 2, on the rows of an answer that names them
+                         **({"named": 1 if k == named[0] else 2 if k == named[1] else 0} if named else {})})
     for x in left:
         rows.append({"grid": x["grid"], "measure": "left out", "hour_of_day": "", "clock": "", "zone": "", "hours": x["hours_held"],
                      "days_in_period": days, "sum": "", "mean": "", "ranked": "", "hours_in_period": x["hours_period"],
@@ -343,7 +384,7 @@ def _hours_of_day(in_dir, held, left, joint, total, words):
             f"of the day are local standard time all year ({zones}); the period is cut on the UTC clock."
             + "".join(f" ({x['grid']} was named and is left out: it holds an hourly CO2 rate in under 95 percent of the hours.)" for x in left))
     return rows, {"tables": [table_line(flat.CI_TABLE, in_dir)], "asks": asks, "words": words, "first": joint[0], "last": joint[-1],
-                  "hours_period": total, "left": left, "no_marginal": [], "by_hour": True, "days": days}
+                  "hours_period": total, "left": left, "no_marginal": [], "by_hour": True, "days": days, "named": named}
 
 
 def _numbers_hours(rows):
@@ -377,6 +418,13 @@ def _numbers_hours(rows):
         apart[g] = n[f"{k}_cleanest_dirtiest_kg_apart"] = round(means[hi] - means[lo], 4)
         if means[lo] > 0:
             n[f"{k}_dirtiest_over_cleanest"] = round(means[hi] / means[lo], 4)
+        named = {int(float(r["named"])): int(float(r["hour_of_day"])) for r in rs if str(r.get("named", "")) not in ("", "0", "0.0")}
+        if len(named) == 2:      # session 23069: the first hour named less the second, from the means as printed to four decimals
+            a, b = named[1], named[2]
+            if f"{k}_h{a:02d}_kg_mwh" not in n or f"{k}_h{b:02d}_kg_mwh" not in n:
+                raise NoData(f"{g} holds no hourly CO2 rate in one of the two hours of the day named")
+            n[f"{k}_first_named_hour"], n[f"{k}_second_named_hour"] = a, b
+            n[f"{k}_first_less_second_kg"] = round(n[f"{k}_h{a:02d}_kg_mwh"] - n[f"{k}_h{b:02d}_kg_mwh"], 4)
     if len(apart) > 1:
         n["narrowest_grid"], n["widest_grid"] = min(apart, key=apart.get), max(apart, key=apart.get)
     return n
@@ -438,6 +486,19 @@ def _card_hours(rows, meta, n):
                              f"({fmt(of(g, 'cleanest_kg_mwh'), 1)} kg in the hour from {_clock(of(g, 'cleanest_hour'))}, "
                              f"{fmt(of(g, 'dirtiest_kg_mwh'), 1)} kg from {_clock(of(g, 'dirtiest_hour'))}, {ZONE[g]})" for i, g in enumerate(kept)])
                + f", {over}")
+    if meta.get("named"):      # session 23069: the two hours named lead, and the cleanest and the dirtiest follow
+        def pair(g):
+            d = of(g, "first_less_second_kg")
+            return (f"on {g} the hour from {_clock(of(g, 'first_named_hour'))} carried {fmt(of(g, 'h%02d_kg_mwh' % of(g, 'first_named_hour')), 1)} kg "
+                    f"of CO2 per MWh and the hour from {_clock(of(g, 'second_named_hour'))} "
+                    f"{fmt(of(g, 'h%02d_kg_mwh' % of(g, 'second_named_hour')), 1)} kg, {fmt(abs(d), 1)} kg "
+                    f"{'more' if d > 0 else 'less' if d < 0 else 'apart'} ({ZONE[g]} all year)")
+        rest = sub.replace(f", {over}", "")
+        for lead in (f"On an average day {meta['words']} on {kept[0]}, ", f"On an average day {meta['words']}, "):
+            if rest.startswith(lead):      # the period is said once, in the first sentence
+                rest = rest[len(lead):]
+                break
+        sub = f"On an average day {meta['words']}, " + flat._list([pair(g) for g in kept]) + f", {over}. " + rest[0].upper() + rest[1:]
     sub += "".join(f". {x['grid']} was named and is left out: it holds an hourly CO2 rate in {fmt(x['hours_held'], 0)} of the period's "
                    f"{fmt(x['hours_period'], 0)} hours" for x in meta["left"])
     under = {g: sorted((int(r["hour_of_day"]), int(r["hours"])) for r in hod if r["grid"] == g and not int(r["ranked"])) for g in kept}
@@ -612,6 +673,13 @@ for g, x in hod.groupby("grid"):
     print("%%s_cleanest_kg_mwh=%%.4f" %% (k, means[lo]))
     print("%%s_dirtiest_hour=%%d" %% (k, hi))
     print("%%s_dirtiest_kg_mwh=%%.4f" %% (k, means[hi]))
+    if "named" in x.columns and (x["named"] > 0).sum() == 2:      # the two hours the question named, first less second
+        a, b = int(x.loc[x["named"] == 1, "hour_of_day"].iloc[0]), int(x.loc[x["named"] == 2, "hour_of_day"].iloc[0])
+        ma = round(float(x.loc[x["named"] == 1, "sum"].iloc[0]) / int(x.loc[x["named"] == 1, "hours"].iloc[0]), 4)
+        mb = round(float(x.loc[x["named"] == 2, "sum"].iloc[0]) / int(x.loc[x["named"] == 2, "hours"].iloc[0]), 4)
+        print("%%s_first_named_hour=%%d" %% (k, a))
+        print("%%s_second_named_hour=%%d" %% (k, b))
+        print("%%s_first_less_second_kg=%%.4f" %% (k, ma - mb))
     print("%%s_cleanest_dirtiest_kg_apart=%%.4f" %% (k, means[hi] - means[lo]))
     if means[lo] > 0:
         print("%%s_dirtiest_over_cleanest=%%.4f" %% (k, means[hi] / means[lo]))

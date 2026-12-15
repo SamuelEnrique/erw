@@ -1,0 +1,8 @@
+[
+ {"id": "ja03", "question": "How many MW of solar and how many MW of storage are active in CAISO's interconnection queue?"},
+ {"id": "l01", "question": "How many solar projects and how many wind projects are active in ERCOT's interconnection queue?"},
+ {"id": "l02", "question": "How many MW of battery storage and how many MW of solar are active in ERCOT's interconnection queue?"},
+ {"id": "l03", "question": "How many MW of solar and storage are active in CAISO's interconnection queue?"},
+ {"id": "l04", "question": "How many MW of solar are active in CAISO's interconnection queue?"},
+ {"id": "l05", "question": "How many MW of storage are active in CAISO's interconnection queue?"}
+]
