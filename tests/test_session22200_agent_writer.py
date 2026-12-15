@@ -1035,3 +1035,25 @@ class AmountFromTitle(unittest.TestCase):
         z = {"company": "Delfin Midstream", "amount": "200 million", "currency": "USD", "sources": ["S1"]}
         self.assertEqual(R.amount_from_title(r, z, lambda *_: None), z)
 
+
+class HighInsideYear(unittest.TestCase):
+    """Chain 930 (C110): a monthly series' highest month in its last twelve is named when the Fact leaves it out."""
+    VALS = [400000.0 + i for i in range(7)] + [573089.0] + [500000.0 + i for i in range(7)] + [540000.0]      # August 2025 to November 2026, March 2026 the high
+    S = {"freq": "P1M", "unit": "MMcf", "cut": True,
+         "points": [[f"{2025 + (i + 7) // 12}-{(i + 7) % 12 + 1:02d}-01", v] for i, v in enumerate(VALS)]}
+
+    def test_the_high_is_named_against_the_span(self):
+        got = R.high_inside_year("Exports were 540,000 MMcf in November 2026.", self.S, lambda *_: None, "t")
+        self.assertTrue(got.endswith("March 2026, at 573,089 MMcf, was the highest of any month from August 2025 to November 2026."), got)
+
+    def test_a_fact_that_names_the_month_or_an_older_high_stays(self):
+        text = "Exports peaked in March 2026."
+        self.assertEqual(R.high_inside_year(text, self.S, lambda *_: None, "t"), text)
+        old = dict(self.S, points=[[p[0], 900000.0 if i == 0 else p[1]] for i, p in enumerate(self.S["points"])])
+        self.assertEqual(R.high_inside_year("x.", old, lambda *_: None, "t"), "x.")
+        self.assertEqual(R.high_inside_year("x.", dict(self.S, freq="P1Y"), lambda *_: None, "t"), "x.")
+
+    def test_the_span_needs_no_second_word_on_where_it_begins(self):
+        got = R.high_inside_year("Exports were 540,000 MMcf in November 2026.", self.S, lambda *_: None, "t")
+        self.assertEqual(R.window_edge(got, self.S, lambda *_: None, "t"), got)
+
