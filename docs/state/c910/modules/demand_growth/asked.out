@@ -65,8 +65,8 @@ REFUSED: The warehouse holds no table that answers this question as it is asked.
 seconds: 0.0
 ====================================================================================================
 d08 | What was the highest hourly demand on ERCOT in 2025, and on which day?
-log: research: peak_demand_year picked (its words: demand, highest) || research: peak_demand_year not answered (table eia930_ba_demand_hourly is not in C:\Users\lossa\Documents\erw\runs\c910\in)
-REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: table eia930_ba_demand_hourly is not in C:\Users\lossa\Documents\erw\runs\c910\in.
+log: research: peak_demand_year picked (its words: demand, highest) || research: peak_demand_year not answered (table eia930_ba_demand_hourly is not in <repo>\runs\c910\in)
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: table eia930_ba_demand_hourly is not in <repo>\runs\c910\in.
 seconds: 0.0
 ====================================================================================================
 d09 | How much did demand in PJM grow from 2023 to 2025?
