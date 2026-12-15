@@ -1,0 +1,9 @@
+AZ 2025 all generators 9 MW 1532.300
+generators at or above 100.0 MW: 6 MW 1455.000 net summer 1455.000 plants 6
+   eia860:67474:PV1 Harquahala 2 300 300 2025 4 2026-10
+   eia860:68281:BOCA1 Box Canyon (AZ) 300 300 2025 6 2026-10
+   eia860:67291:GEN01 Sun Streams 4 300 300 2025 3 2026-10
+   eia860:67823:RRPV Roadrunner Solar and BESS 235 235 2025 12 2026-10
+   eia860:67503:GEN01 Serrano 170 170 2025 4 2026-10
+   eia860:66670:HARQ1 Harquahala Sun Solar Project 150 150 2025 4 2026-10
+plants whose 2025 generators total at or above 100.0 MW: 6 MW 1455.000
