@@ -1,0 +1,5 @@
+====================================================================================================
+of03 | How many miles of new transmission line did ERCOT energize in 2025?
+log: research: ercot_transmission_miles picked (its words: transmission,  mile, ercot) || research: ercot_transmission_miles not answered (table ercot_transmission_projects is not in C:\Users\lossa\Documents\erw\runs\c910\in)
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: table ercot_transmission_projects is not in C:\Users\lossa\Documents\erw\runs\c910\in.
+seconds: 0.1
