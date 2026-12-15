@@ -2162,6 +2162,10 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         "A series' value is never joined to an event by words of time (\"after\", \"following\", \"since\", \"as\") unless a "
         "cited passage says the event moved that measure; when the series stood near the same level before the event, the "
         "Fact says so with that earlier value. "
+        # chain 930 (C39, both readers of geothermal try 2 of chain 930: "capacity in operation fell slightly after years of
+        # rises" on a change of 9.0 MW (0.3%), "noise, read as a turn")
+        "A change of less than one percent between the two values a title compares is written as little changed, never as a "
+        "rise, a fall or a turn; the Fact gives its figure. "
         # chain 930 (C35, reader b of wood pellets try 2 of chain 930: "edged up over the year" from the table's May 2026,
         # while the cited EIA page gave September 2026's export price, 4.4% below September 2025's)
         "When a cited passage gives the same measure for a month later than the series' last value, the Fact gives that "

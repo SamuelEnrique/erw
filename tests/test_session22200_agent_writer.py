@@ -446,6 +446,13 @@ class CallBDeals(unittest.TestCase):
         self.assertIn("kind \\\"sale of tax credits\\\", never a round", self.SRC)
         self.assertIn("a grant program's award to a listed company is a fact of the last twelve months or of ", self.SRC)
 
+    def test_a_change_under_one_percent_is_little_changed(self):
+        """C39, both readers of geothermal try 2 of chain 930: 9.0 MW (0.3%) written as a fall after years of rises."""
+        self.assertIn("written as little changed, never as a ", self.SRC)
+        s = {"points": [["2024-01-01", 2695.5], ["2025-01-01", 2686.5]], "freq": "P1Y", "title": "geothermal capacity, United States"}
+        self.assertEqual(R.title_direction("Geothermal capacity in operation was little changed in 2025", s),
+                         "Geothermal capacity in operation was little changed in 2025")
+
     def test_a_later_month_on_a_cited_page_sets_the_direction(self):
         """C35, reader b of wood pellets try 2 of chain 930: May 2026 up on the year, September 2026 on EIA's page down."""
         self.assertIn("the title's direction is the one the later value shows", self.SRC)
