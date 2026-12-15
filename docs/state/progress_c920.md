@@ -59,18 +59,19 @@ Energy Research Warehouse (ERW). Sessions 25000 to 25999 (25000 checked free: no
 - 19:45: Part I, twenty more questions (q121 to q140), committed before any table was opened for them (`f5a0dfebb`).
 - About 19:53: Part I answered, 18 of 20 (the commit message `0281da2db` says 17 and 3 by mistake), q138 (PJM's energy prices: no public table) and q140 (electricity a person abroad: no population of China) refused by name. Route 2: 78 figures, 0 differ. q135 compares only the hours held whole in both years (5,691).
 - About 19:56 to 19:59: round Y7 (`88fa8e32c` registered, `b7b8cffd3` scored). Valid: Thanksgiving 3/3, negative 0, queue 0. Energy burden R4 3/3 with 6 of 9 stops and 2 pass-ons; Christmas the quietest day, gasoline at Christmas and Iowa's wind 3/3 (outsider only). No candidate survived R0. Faults checked: 23 January was a Friday (Henry Hub); 32 of 211 coal plants are factory or campus plants.
+- 20:06 to 20:31: Part I specs (`build_specs_i.py`, 161 checks equal), eighteen stills, twelve films (12 of 12 pass `check_post_film --strict` after mends: the gasoline run, three Reels bar films), first-5-second agents for films 55 to 61 (all seven said what the chart measures; the grey summer line is now named by 3 s), answers word for word in `posts/first5_i.md` (`563f0835d`, `c925570d7`).
+- About 20:35: Part I in `candidates.md` (I1 burden, I2 Christmas, I3 gasoline filmed; I4 wind a still), `film_checks.md` and the review page, ranked 6, 14, 15 and 16, with two rulings (Christmas beside Easter, gasoline twice) (`7ec99ca8b`). q130's 16.1% is all the poorest's cost over all their income; Part H's q108 18% is the plain mean of states: both right, the page says which.
 
 ## Where things are
 
 - Questions and answers: `docs/state/c920/questions_40.md`, `questions_20.md`, `questions_f.md`, `questions_g.md`, `questions_h.md`, `questions_i.md`, `docs/state/c920/answers/` (`build.py`, `build20.py`, `build_f.py`, `build_g.py`, `build_h.py`, `answers.json`, `answers20.json`, `answersF.json`, `answersG.json`, `answersH.json`, `answersI.json`).
 - Reader rounds: `docs/reviews/yearend-2026-12-15/` (`round_y1.md` to `round_y7.md`, `answers/`).
 - Scoring and the findings kept: `docs/state/c920/candidates.md`.
-- Specs and their builder: `motion/specs/posts/c920/`, `docs/state/c920/posts/build_specs.py`, `build_specs20.py`, `build_specs_f.py`, `build_specs_g.py`, `build_specs_h.py`.
+- Specs and their builder: `motion/specs/posts/c920/`, `docs/state/c920/posts/build_specs.py`, `build_specs20.py`, `build_specs_f.py`, `build_specs_g.py`, `build_specs_h.py`, `build_specs_i.py`.
 - Stills, films, frames: `docs/research/motion/posts/c920/`. Film checks: `docs/state/c920/posts/film_checks.md`.
 - Review page: `docs/reviews/review-2026-12-15-yearend-findings.md`.
 
 ## Next
 
-- Part I specs (`build_specs_i.py`): energy burden (bars, poorest against the top bracket, and a state map of the poorest's burden), Christmas the quietest day (a run of the 90 days), gasoline at Christmas against summer (each year's gap, and a run of 2025), Iowa's wind (a state map). Stills, then films for burden, Christmas and gasoline, checks, first-5-second agents from film 55.
-- Part I in `candidates.md`, `film_checks.md` and the review page; row C920-6 on this branch.
-- Then Part J (q141 to q160), the same way.
+- Row C920-6 on this branch (Part I), then tell chain 900.
+- Then Part J (q141 to q160), the same way; first-5-second films from 62.
