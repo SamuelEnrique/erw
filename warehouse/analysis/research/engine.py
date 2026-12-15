@@ -507,6 +507,8 @@ def sides_named(question, mod):
     named = _sides_from(question, groups) if groups else None
     if named is None and groups:
         named = _sides_listed(question, groups)
+    if named is None and groups:
+        named = _sides_between(question, groups)
     if named is None and getattr(mod, "YEAR_SIDES", False):
         # chain 910 (session 23024): one year set against another, for an answer that reads one year at a time. Tried only when the
         # answer's own entities give no sides, so an entity card is never turned into a year card
@@ -568,6 +570,40 @@ def _sides_listed(question, groups):
     if m.group("mid") and not (rest.lower() + " ").startswith(m.group("mid") + " "):
         return None
     return [(q[a1:b1], q[:a1] + q[a1:b1] + rest), (q[a2:b2], q[:a1] + q[a2:b2] + rest)]
+
+
+# chain 910 (session 23084, the tenth thirty's ld05, "How wide was the gap between the average day-ahead prices at ERCOT's Houston and West
+# hubs in 2025?", refused as naming more than one hub): two sides named next to each other after "the gap between" (or difference, spread)
+# are set against each other. Read only when the two are of different groups, nothing but "and" and small words (SIDE_FILL) stands
+# between them, and no other side is named. Each side's question is "What was" with the words after "between", that one side in place of
+# the two: the words of the gap go, so that an answer which reads a gap of its own (the day-ahead mean less the real-time mean) does not
+# read one; the card gives the larger less the smaller (DIFFERENCE)
+BETWEEN = re.compile(r"(?<![a-z0-9])(?:the )?(?:gap|difference|spread) between (?:the )?")
+
+
+def _sides_between(question, groups):
+    """[(the side as typed, the one-side question)] for "the gap between ... A and B ...", or None."""
+    q = re.sub(r"\s+", " ", question or "").strip()
+    low = q.lower()
+    m = BETWEEN.search(low)
+    if len(low) != len(q) or not m or COMPARE.search(low):
+        return None
+    phrases = sorted(((p, i) for i, g in enumerate(groups) for p in g), key=lambda x: -len(x[0]))
+    hits = []
+    for p, i in phrases:
+        for h in re.finditer(r"(?<![a-z0-9])" + re.escape(p) + r"(?![a-z0-9])", low):
+            if not any(h.start() < b and a < h.end() for a, b, _ in hits):
+                hits.append((h.start(), h.end(), i))
+    hits.sort()
+    if len(hits) != 2 or hits[0][2] == hits[1][2] or hits[0][0] < m.end():
+        return None
+    (a1, b1, _), (a2, b2, _) = hits
+    between = re.findall(r"[a-z0-9]+", low[b1:a2])
+    after = re.findall(r"[a-z0-9]+", low[b2:])[:1]      # "North hub and its West hub": the word after the second side may stand after the first
+    if "and" not in between or any(w not in SIDE_FILL and w not in after for w in between):
+        return None
+    words, rest = q[m.end():a1], q[b2:].rstrip(" ?.")
+    return [(q[a:b], "What was the " + words + q[a:b] + rest + "?") for a, b in ((a1, b1), (a2, b2))]
 
 
 def _sides_from(question, groups):
