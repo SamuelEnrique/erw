@@ -129,24 +129,37 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 - 05:55 Landing G grew by window 910's row C910-39 (`e4d926471`, the batteries a state's counties added in a year; documents at `28fe33f8c`): `wip/c900-land11` at `1814236e8`; every Research test with 15804, 78 and 103: 693 passed, 7 skipped. Gate F in its tests since 05:33. The data machine's run is storing its nuclear tables, each gate exit 0.
 - 06:09 **Landing F landed:** merge `64d821eff` (run 49471650230, checks passed 06:04), Vercel success 06:08; after snapshot c900-after-land10, compare with c900-before-land10: 29 pages, 0 differences (expected). Rows C910-36 and C910-37 marked landed on landing G. G holds C910-38, C910-39 and C910-40 (`90d06ee59`, a grid's average demand, one whole year against another) with window 910's documents at `6a817cabd` (none of the six held files); every Research test with 15804, 78 and 103 on its code: 698 passed, 7 skipped.
 - 06:09 The data machine's live-set step (06:04) was skipped by the loader's guard, as on every run since 7 December: Supabase's `sources` holds one row more than `sources.csv`, the IEA's name as written before session 3940 put a hyphen for its dash, and only a person prunes (`load.py --prune`). Nothing was loaded, so no live table moved. The GitHub daily run's load is held by the same row and by `news_index`.
+- 06:11 **Landing G pushed:** `task/c900-land-11` at `cef15a8c5` (rows C910-38 to C910-40, window 910's documents to `6a817cabd`, the marks of F's two rows, these notes to 06:09): 37 files, 1,292 added lines, no em dash, no model or network call, none under site/, a connector or docs/methods, none of the six held files; scv_freeze 0; freeze status 0; 47 landing rows, each once. Before snapshot c900-before-land11 (29 pages, 0 failed). The data machine's run is at its EIA-930 region rebuild, hours before its commit.
+- 06:13 Part E: Chelan County PUD (Washington) read, 3 requests (robots, its 2026 legislative priorities page, the commission's large-load framework deck of 4 June 2025; `runs/c900/probe_f/`): no list of load requests; one statement, 1,428 MW of requests in its interconnection queue against about 228 average MW of load. Recorded under leads; no table.
+- 06:17 Part E: two more utilities' pipelines from the SEC (58 requests through the connector's client: 8 to list the newest exhibits of Exelon, PPL, Ameren and Evergy, 5 to read them, 50 for twelve quarters of Exelon's slides and PPL's releases). Exelon's 12 decks: a pipeline in 11, under a measure named five ways (6+ GW of expected data-center growth in Q4 2023, 17+ GW anticipated large load, ~19 GW committed, ~11 GW high probability and ~23 GW future pipeline in Q3 2026); `runs/c900/sec_pipe/exelon_pipeline.py`, 35 rows each with its words. PPL: two quarters only (Pennsylvania 31.8 then about 35.3 GW in advanced stages; Kentucky 13.7 then about 14.7 GW). Ameren and Evergy: none. Queue stocks, no request dates, no wait; written in the Part E document.
+- 06:21 Part E: FirstEnergy's ten decks since 2024 (23 SEC requests; `runs/c900/sec_pipe/fe_pipeline.py`, 236 rows with their words): from Q4 2025 a state table of contracted and pipeline data-center demand at three horizons; contracted by 2026 flat at 2,115 to 2,205 MW across four decks while contracted by the last year rose 4,085 to 7,880 MW and the pipeline 12,900 to 19,070; load studies over 500 MW not in the pipeline 65 to 117 GW (the window changes). Pinnacle West's slides (24 requests): committed load 4.5 then 5.8 GW, about 20 GW uncommitted. TXNM (TNMP), DTE, CMS, WEC, NiSource: no load pipeline; Alliant 3.4 GW contracted (first written as about 4 GW from a cut sentence; read whole and corrected at 06:22). No wait from any.
+- 06:24 Part E: ERCOT's Batch Zero by utility from SEC filings (19 requests: CenterPoint's 12 10-Q and 10-K since 2024, TXNM's and AEP's two 10-Qs since July; Oncor's two releases from the files already saved). Oncor: about 44 GW expected eligible (6 August), then 24 GW base (10 GW energized) and 21 GW studied, conditionally (5 November). AEP Texas: about 40 then 45 GW seeking it, ERCOT's pause after the Governor's direction of August. CenterPoint: about 14 GW submitted, 10 GW base and about 2 GW studied remain. TNMP: deposits only. Next dates in the filings: audit December 2026, ramp information April 2027, transmission plan fall 2027. Section written.
+- 06:32 Landing H prepared in `erw-land3` (`wip/c900-land12` at `d2de33d14`, cut from G's head): window 910's row C910-41 (`a372e5492`, the ninth thirty's two wrong answers mended) and its documents at `026cd2d15` (H held window 910's own earlier text of each copied file; none of the six held files). Every Research test with 15804, 78 and 103: 704 passed, 7 skipped. It goes after G lands.
+- 06:45 **Landing G landed:** merge `09b953623` (run 49477197974, checks passed 06:40), Vercel success 06:44; after snapshot c900-after-land11, compare with c900-before-land11: 29 pages, 0 differences (expected). Rows C910-38 to C910-40 marked landed on landing H.
 
-## To finish (15 December, 04:43 UTC, if this window stops)
+## To finish (15 December, 06:12 UTC, if this window stops)
 
-Done: landings A (`b35346485`), B (`d4daecf48`), C (`0c0a2aa62`) and D (`d4a2956fb`), each 0 differences on the 29 live pages; AVERT's
-two tables archived. Left, in this order:
+Done: landings A (`b35346485`), B (`d4daecf48`), C (`0c0a2aa62`), D (`d4a2956fb`), E (`51ca0892b`) and F (`64d821eff`), each 0 differences
+on the 29 live pages; AVERT's two tables archived. Left, in this order:
 
-1. **The data machine's daily run**, started by hand at 03:28 (`Start-ScheduledTask -TaskName 'ERW data machine daily'`; log
-   `runs/data_machine_daily.out`, step rows in Supabase `erw_health`, workflow `local:SU-4QC3QR3`). It works in the main checkout:
-   do not pull or change that checkout until it ends. Its last step commits the page files, `git pull --rebase` (it takes landing D),
-   runs the push guard and pushes to main, which deploys. At Vercel's success for that sha: `node site/scripts/snapshot-live.mjs take
-   c900-after-dm` and `compare c900-after-land8 c900-after-dm`; list every difference (its page files may move live figures).
-   If its push is refused, its commit is on `wip/red-dm-2026-12-15`: read the failing names in `runs/suite_gate/<sha>.out`.
-2. **Landing E**, `wip/c900-land9` (in `erw-c900c`, branch `task/c900-land-9`): rows C910-31 and C910-32, main after D, the marks of D's
-   13 rows and a note for window 910. It waits for window 910's mend of two answers (C910-27's quarter sides, C910-31's months):
-   merge its newer `wip/c910-research-land-no8` head, copy its `wip/c910-notes` documents as before (never the six held files), run
-   every Research test with 78 and 103 (`RESEARCH_GENERAL=off`), `scv_freeze.py check`, the em dash count, then before snapshot
-   `c900-before-land9`, push to `task/c900-land-9`, and the watcher. Not while the data machine's run is between its commit and its push.
-3. **Part E** goes on: leads in `docs/reviews/ercot-large-load-history-2026-12-14.md` ("Leads not read, and why").
+1. **Landing G**, `task/c900-land-11` at `cef15a8c5` (in `erw-c900c`, saved `wip/c900-land11`), pushed 06:11, gate run 49477197974:
+   rows C910-38 to C910-40. Watch it with `bash runs/c900/watch_land.sh cef15a8c5773dd6b8624dc29ff09263664ec0b15 task/c900-land-11`;
+   at the merge's Vercel success, `take c900-after-land11` and `compare c900-before-land11 c900-after-land11`, then mark the three
+   rows landed (`runs/c900/mark_rows.py`) on the next landing branch.
+2. **The data machine's daily run**, started by hand at 03:28 (`Start-ScheduledTask -TaskName 'ERW data machine daily'`; log
+   `runs/data_machine_daily.out`, step rows in Supabase `erw_health`, workflow `local:SU-4QC3QR3`). At 06:10 it was at EIA-930's region
+   rebuild; the forecast step took about 3 hours on 13 December. It works in the main checkout: do not pull or change that checkout
+   until it ends. Its live-set steps were skipped by the loader's guard (Supabase's extra IEA source row; only a person prunes). Its
+   last step commits the page files, `git pull --rebase`, runs the push guard and pushes to main, which deploys. Push no landing
+   while it is between its commit and its push. At Vercel's success for its sha: `take c900-after-dm` and compare it with the last
+   landing's after snapshot; list every difference. If its push is refused, its commit is on `wip/red-dm-2026-12-15`: read the
+   failing names in `runs/suite_gate/<sha>.out`.
+3. **Window 910's next rows** as they come: merge the newer `wip/c910-research-land-no8` head into a branch cut from the last
+   landing, copy its `wip/c910-notes` documents as before (never the six held files: `docs/reviews/extraction-read-2026-12-14/`
+   deals_106, facilities_60 and policy_60 CSVs, and `runs/c910/` facilities_wordrules.out, facilities_supplement_32.csv,
+   policy_counts.out), every Research test with 15804, 78 and 103 (`RESEARCH_GENERAL=off`), `scv_freeze.py check`, the em dash
+   count, before snapshot, push, watcher, after snapshot, compare.
+4. **Part E** goes on: leads in `docs/reviews/ercot-large-load-history-2026-12-14.md` ("Leads not read, and why").
 
 ## To finish (written 14 December; superseded by the section above)
 

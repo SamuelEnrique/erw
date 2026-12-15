@@ -1,0 +1,110 @@
+[
+ {
+  "form": "10-Q",
+  "accession": "0001130310-26-000048",
+  "filed": "2026-10-27",
+  "period": "2026-09-30",
+  "doc": "cnp-20260930.htm",
+  "url": "https://www.sec.gov/Archives/edgar/data/1130310/000113031026000048/cnp-20260930.htm",
+  "file": "0001130310-26-000048_cnp-20260930.htm"
+ },
+ {
+  "form": "10-Q",
+  "accession": "0001130310-26-000041",
+  "filed": "2026-07-28",
+  "period": "2026-06-30",
+  "doc": "cnp-20260630.htm",
+  "url": "https://www.sec.gov/Archives/edgar/data/1130310/000113031026000041/cnp-20260630.htm",
+  "file": "0001130310-26-000041_cnp-20260630.htm"
+ },
+ {
+  "form": "10-Q",
+  "accession": "0001130310-26-000028",
+  "filed": "2026-04-23",
+  "period": "2026-03-31",
+  "doc": "cnp-20260331.htm",
+  "url": "https://www.sec.gov/Archives/edgar/data/1130310/000113031026000028/cnp-20260331.htm",
+  "file": "0001130310-26-000028_cnp-20260331.htm"
+ },
+ {
+  "form": "10-K",
+  "accession": "0001130310-26-000008",
+  "filed": "2026-02-19",
+  "period": "2025-12-31",
+  "doc": "cnp-20251231.htm",
+  "url": "https://www.sec.gov/Archives/edgar/data/1130310/000113031026000008/cnp-20251231.htm",
+  "file": "0001130310-26-000008_cnp-20251231.htm"
+ },
+ {
+  "form": "10-Q",
+  "accession": "0001130310-25-000137",
+  "filed": "2025-10-23",
+  "period": "2025-09-30",
+  "doc": "cnp-20250930.htm",
+  "url": "https://www.sec.gov/Archives/edgar/data/1130310/000113031025000137/cnp-20250930.htm",
+  "file": "0001130310-25-000137_cnp-20250930.htm"
+ },
+ {
+  "form": "10-Q",
+  "accession": "0001130310-25-000113",
+  "filed": "2025-07-24",
+  "period": "2025-06-30",
+  "doc": "cnp-20250630.htm",
+  "url": "https://www.sec.gov/Archives/edgar/data/1130310/000113031025000113/cnp-20250630.htm",
+  "file": "0001130310-25-000113_cnp-20250630.htm"
+ },
+ {
+  "form": "10-Q",
+  "accession": "0001130310-25-000079",
+  "filed": "2025-04-24",
+  "period": "2025-03-31",
+  "doc": "cnp-20250331.htm",
+  "url": "https://www.sec.gov/Archives/edgar/data/1130310/000113031025000079/cnp-20250331.htm",
+  "file": "0001130310-25-000079_cnp-20250331.htm"
+ },
+ {
+  "form": "10-K",
+  "accession": "0001130310-25-000040",
+  "filed": "2025-02-20",
+  "period": "2024-12-31",
+  "doc": "cnp-20241231.htm",
+  "url": "https://www.sec.gov/Archives/edgar/data/1130310/000113031025000040/cnp-20241231.htm",
+  "file": "0001130310-25-000040_cnp-20241231.htm"
+ },
+ {
+  "form": "10-Q",
+  "accession": "0001130310-24-000115",
+  "filed": "2024-10-28",
+  "period": "2024-09-30",
+  "doc": "cnp-20240930.htm",
+  "url": "https://www.sec.gov/Archives/edgar/data/1130310/000113031024000115/cnp-20240930.htm",
+  "file": "0001130310-24-000115_cnp-20240930.htm"
+ },
+ {
+  "form": "10-Q",
+  "accession": "0001130310-24-000093",
+  "filed": "2024-07-30",
+  "period": "2024-06-30",
+  "doc": "cnp-20240630.htm",
+  "url": "https://www.sec.gov/Archives/edgar/data/1130310/000113031024000093/cnp-20240630.htm",
+  "file": "0001130310-24-000093_cnp-20240630.htm"
+ },
+ {
+  "form": "10-Q",
+  "accession": "0001130310-24-000066",
+  "filed": "2024-04-30",
+  "period": "2024-03-31",
+  "doc": "cnp-20240331.htm",
+  "url": "https://www.sec.gov/Archives/edgar/data/1130310/000113031024000066/cnp-20240331.htm",
+  "file": "0001130310-24-000066_cnp-20240331.htm"
+ },
+ {
+  "form": "10-K",
+  "accession": "0001130310-24-000010",
+  "filed": "2024-02-20",
+  "period": "2023-12-31",
+  "doc": "cnp-20231231.htm",
+  "url": "https://www.sec.gov/Archives/edgar/data/1130310/000113031024000010/cnp-20231231.htm",
+  "file": "0001130310-24-000010_cnp-20231231.htm"
+ }
+]
