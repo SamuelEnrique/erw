@@ -97,6 +97,8 @@ def main():
                     kind, n_per = "periodic", n_per + 1
                 elif fm == "8-K" and "2.02" in (it or ""):  # a 6-K names no item, so a foreign issuer's is not taken
                     kind, n_ern = "earnings", n_ern + 1
+                elif fm == "8-K" and "7.01" in (it or ""):  # session 24117: Regulation FD slides (an investor day, EEI)
+                    kind, n_ern = "fd", n_ern + 1
                 if kind and p.get("registrant") and (not ok or a in have):
                     continue  # a registrant whose name or state differs adds nothing; a combined filing is listed once
                 if kind:
@@ -107,7 +109,7 @@ def main():
         checks.append((p["slug"], p["parent_cik"], p["parent"], d.get("name", "") + (" /" + d.get("stateOfIncorporation", "") if p.get("registrant") else ""),
                        "name agrees" if ok else "NAME DIFFERS", n_per, n_ern))
     for c in checks:
-        print(f"{c[0]:<14} CIK {c[1]:>8}  written: {c[2]:<50} SEC: {c[3]:<45} {c[4]:<13} periodic {c[5]:>3}  earnings 8-K {c[6]:>3}")
+        print(f"{c[0]:<14} CIK {c[1]:>8}  written: {c[2]:<50} SEC: {c[3]:<45} {c[4]:<13} periodic {c[5]:>3}  8-K (2.02 or 7.01) {c[6]:>3}")
     out.sort(key=lambda r: (r["slug"], r["filed"], r["accession"]))
     with open(os.path.join(HERE, "filings_worklist.csv"), "w", newline="", encoding="utf-8") as f:
         f.write("# Chain 925, Part A: the filings Part B reads, from data.sec.gov's submissions lists (asked "

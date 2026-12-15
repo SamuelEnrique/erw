@@ -126,6 +126,16 @@ def read_csv(p):
     return [r for r in csv.DictReader(ln for ln in open(p, encoding="utf-8") if not ln.startswith("#"))]
 
 
+_FILERS = {}
+
+
+def filers():
+    """{CIK: name} of the operating companies that file apart from their parent (runs/c925/registrants.csv)."""
+    if not _FILERS:
+        _FILERS.update({r["cik"]: r["name"] for r in read_csv(os.path.join(HERE, "registrants.csv"))})
+    return _FILERS
+
+
 def companies():
     """slug -> [(name, [aliases], states, bas, utility_number)] from parents.csv and utility_list.csv / EIA-861."""
     par = read_csv(os.path.join(HERE, "parents.csv"))
@@ -384,6 +394,16 @@ def rows_of(rec, ops, ul, par):
             if yf and yf.start() < 40:
                 date_words, year = yf.group(0), yf.group(1)
         utility, ub, state, sb, grid, gb = place(s, ctx, a, slug, ops, ul)
+        fm = re.search(r"/edgar/data/(\d+)/", rec["doc_url"])
+        if ub == "the parent" and fm and fm.group(1) in filers():
+            # session 24117: a company that files apart from its parent ("Those requests included ..." in Oncor's own release)
+            fname = filers()[fm.group(1)]
+            u2, ub2, st2, sb2, g2, gb2 = place(fname, "", 0, slug, ops, ul)
+            utility, ub = (u2 if ub2 == "named" else fname), "the filer (it files apart from its parent)"
+            if not state and st2:
+                state, sb = st2, "the filer's: " + sb2
+            if not grid and g2:
+                grid, gb = g2, "the filer's: " + gb2
         miss = [n for n, w in (("figure", m.group(0)), ("stage", stage_words if stage_basis in ("the sentence", "the figure before it") else ""), ("date", date_words))
                 if w and w not in s]
         if stage_basis == "the sentence before" and stage_words not in ctx:

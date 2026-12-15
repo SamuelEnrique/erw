@@ -3,6 +3,7 @@ aep           2025-10-29 American Electric Power Co I              190000 asked 
 aep           2025-10-29 American Electric Power Co I               65000 asked            [requests] [by 2030] <peak system demand is expected to surge > yes
 aep           2026-02-12 American Electric Power Co I               28000 under agreement  [signed agreements] [] <load since last October> yes
 aep           2026-02-12 American Electric Power Co I               56000 under agreement  [signed agreements] [by 2030] <new load by 2030> yes
+aep           2026-07-30 American Electric Power Co I               40000 asked            [prospective] [] <prospective load seeking consideration f> yes
 aep           2026-07-30 AEP Texas                    TX  ERCOT     45000 under agreement  [executed Letters of Agreement] [by 2030] <incremental load by 2030> yes
 aep           2026-07-30 AEP Texas                    TX  ERCOT     40000 asked            [prospective] [] <prospective load seeking consideration f> yes
 aep           2026-07-30 AEP Texas                    TX  ERCOT     40000 asked            [prospective] [] <prospective load seeking consideration u> yes
@@ -25,6 +26,8 @@ centerpoint   2026-10-27 CenterPoint Houston Electric TX  ERCOT      2000 asked 
 centerpoint   2026-10-27 CenterPoint Houston Electric TX  ERCOT     10000 asked            [submitted] [] <its previously submitted base load deman> yes
 centerpoint   2026-10-27 CenterPoint Houston Electric TX  ERCOT     14000 asked            [submitted] [] <demand related to its potential large-lo> yes
 centerpoint   2026-11-13 CenterPoint Houston Electric TX  ERCOT     14000 asked            [submitted] [] <demand related to its potential large-lo> yes
+centerpoint   2026-11-13 CenterPoint Houston Electric TX  ERCOT      2000 asked            [submitted] [] <its previously submitted studied load de> yes
+centerpoint   2026-11-13 CenterPoint Houston Electric TX  ERCOT     10000 asked            [submitted] [] <its previously submitted base load deman> yes
 dte           2026-11-13 DTE Electric Company         MI  MISO       1000 under agreement  [data center agreement] [] <In March DTE Electric entered into a> yes
 evergy        2026-11-13 Evergy Inc                       SWPP       2600 under agreement  [ESAs] [] <a projected peak steady state load of ap> yes
 evergy        2026-11-13 Evergy Inc                       SWPP        250 under agreement  [signed electric service agreem] [] <incremental load> yes
@@ -214,6 +217,6 @@ sempra        2026-11-13 Sempra                                    293000 asked 
 sempra        2026-11-13 Oncor Electric Delivery      TX  ERCOT     21000 in study         [studied] [] <of already energized load and> yes
 tep           2026-07-31 Tucson Electric Power Co     AZ  TEPC        300 asked            [potential] [] <service territory requiring potential po> yes
 tep           2026-11-03 Tucson Electric Power Co     AZ  TEPC        300 asked            [potential] [] <service territory requiring potential po> yes
-216 rows; 62 figures not taken (not load); 0 documents in the manifest
-runs/c925/dev_rows.csv: 216 rows
+219 rows; 62 figures not taken (not load); 0 documents in the manifest
+runs/c925/dev_rows.csv: 219 rows
 runs/c925/dev_skipped.csv: 62 figures not taken

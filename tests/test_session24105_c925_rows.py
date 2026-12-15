@@ -148,6 +148,16 @@ class TestRows(unittest.TestCase):
                     "January 2024; representing 80+ GW at 3/31/25 vs. 70+ GW at 12/31/24")
         self.assertEqual((r["80"]["parties"], r["80"]["x_state"], r["80"]["status"]), ("FirstEnergy Corp", "", "in study"))
 
+    def test_the_filer_when_no_company_is_named(self):
+        # Oncor's own release of 5 November 2026 (CIK 1193311 files apart from Sempra): the sentence names no company
+        rec = dict(slug="sempra", form="8-K", accession="t", filed="2026-11-05", period="", context="",
+                   doc_url="https://www.sec.gov/Archives/edgar/data/1193311/000119312526448721/d159004dex991.htm",
+                   sentence="Those requests included approximately 293 gigawatts from data centers and approximately 19 gigawatts of load "
+                            "from various other industrial sectors including 4 gigawatts of crypto-mining facilities.")
+        out, _ = R.rows_of(rec, OPS, UL, PAR)
+        self.assertEqual({(r["parties"], r["x_state"], r["x_grid"]) for r in out}, {("Oncor Electric Delivery", "TX", "ERCOT")})
+        self.assertTrue(all(r["x_utility_basis"].startswith("the filer") for r in out))
+
     def test_another_bodys_figure_is_flagged(self):
         r, _ = rows("exelon", "PJM forecasts 32 GW of new data center load across its region by 2030.")
         self.assertTrue(r["32"]["x_whose"].startswith("another body's"))

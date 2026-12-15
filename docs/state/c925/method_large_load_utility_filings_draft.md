@@ -30,7 +30,8 @@ name and state of incorporation, a filing shared with the parent read once (`run
 
 For each parent, every filing from 1 January 2024: each 10-Q, 10-K (20-F or 40-F for a foreign filer) as its primary
 document, and each Form 8-K with Item 2.02, every exhibit whose file name says exhibit 99, release, earnings,
-presentation or slides. Through the SEC connector's own client (`warehouse/connectors/sec_edgar.py`: its contact
+presentation or slides, and each Form 8-K with Item 7.01 (Regulation FD: investor-day and conference slides), every
+document but its cover. Through the SEC connector's own client (`warehouse/connectors/sec_edgar.py`: its contact
 string, a quarter of a second between requests, a 429 or 503 waited out), once each (`runs/c925/sec_fetch.py`). Each
 document's sha256 is kept; its text stays on the data machine.
 
@@ -75,7 +76,8 @@ document's sha256 is kept; its text stays on the data machine.
    in late 2027", "by 2030", "through 2032", a deck's "2031F"), in its words; a phrase that dates an event ("In 2025,
    we ...", "approved by the PUCT in 2026") or a report ("as of") is not taken.
 6. **Utility, state, grid.** The operating company named nearest the figure (in the sentence, else the sentences
-   before; in a slide's text, whose bullets run together, only inside the figure's own bullet), else the parent. The state is one the sentence names; else the named company's one state in EIA-861; else
+   before; in a slide's text, whose bullets run together, only inside the figure's own bullet); else, in a document an
+   operating company files apart from its parent (Oncor's own release), that company; else the parent. The state is one the sentence names; else the named company's one state in EIA-861; else
    the parent's, when it has one; else blank. The grid is an ISO or RTO the sentence names; else the named company's
    balancing authority in EIA-861; else the parent's, when it has one. Each says which basis it used.
 7. **Which load.** `x_load_kind` says what the figure's own words call it: data centers; not data centers (other

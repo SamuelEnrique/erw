@@ -99,7 +99,9 @@ def main():
             elif not from_raw:
                 ix = c.get(key)
                 names = [i["name"] for i in ix.json().get("directory", {}).get("item", [])] if ix.status_code == 200 else []
-                docs = [f"{base}/{n}" for n in names if EXHIBIT.search(n) and n.lower().endswith((".htm", ".html", ".pdf"))]
+                docs = [f"{base}/{n}" for n in names if n.lower().endswith((".htm", ".html", ".pdf")) and (
+                    EXHIBIT.search(n) if x["kind"] == "earnings" else  # an Item 7.01 filing names its slides as it likes
+                    (n != x.get("primary_doc") and not re.search(r"-index|R\d+\.htm$|FilingSummary", n, re.I)))]
                 done[key] = dict(slug=x["slug"], form=x["form"], kind="index", accession=x["accession"], filed=x["filed"], period=x["period"],
                                  doc_url=key, status=str(ix.status_code), bytes=str(len(ix.content)), sha256="", exhibits=json.dumps(docs),
                                  fetched_utc=time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), n_named="", n_with_figure="")

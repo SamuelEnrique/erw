@@ -4,6 +4,18 @@ Portable laptop, one window, sessions 24100 on, branch `wip/c925-large-load`. In
 20 December is honoured (no page, no landing, no table written from here). Model spend USD 0. Every figure below is
 counted again by `runs/c925/review_counts.py` into `docs/state/c925/review_counts.csv`. Newest first.
 
+## 11:25 UTC: an interim table for your read; investor-day slides added to the list
+
+- **For your read, interim:** `runs/c925/table_interim/` (203 rows) adds 24 rows of 10 parents to chain 900's three.
+  They come from the SEC passages the November research pass quoted, each matched then against its document; the
+  address, form and filing date are each filing's own. Stages: 11 under agreement, 8 asked, 2 in service, 1 in
+  study, 2 not stated. The coverage sheet calls those parents "rows from passages; documents not read". The fetch's
+  table replaces this when it comes; nothing of it is asked to be written.
+- **The work list holds 1,575 filings** (684 periodic, 513 earnings 8-Ks, 378 8-Ks under Item 7.01). Investor-day
+  and EEI slides are filed under Item 7.01, not 2.02: DTE's and WEC's pipelines are printed there. C925-1 says so.
+- When a sentence names no company and the document is one an operating company files apart from its parent (Oncor's
+  own release), that company is the utility.
+
 ## 11:21 UTC: Part D made ready
 
 - When Part B's list ends, `runs/c925/part_d_states.py` picks the five states from the table. A state is ranked by the
@@ -13,7 +25,7 @@ counted again by `runs/c925/review_counts.py` into `docs/state/c925/review_count
   license record's verdict and any pause. Of the ten commissions with a docket source, Virginia's is paused and the
   verdict for Texas, Georgia and Indiana is "needs written permission".
 - In slide text, whose bullets run together, a company counts only inside the figure's own bullet (one row moved from
-  Toledo Edison to FirstEnergy). 22 tests pass.
+  Toledo Edison to FirstEnergy). 24 tests pass.
 
 ## 11:19 UTC: PG&E's slides
 

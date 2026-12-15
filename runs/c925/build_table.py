@@ -179,16 +179,18 @@ def main():
     d = a[a.index("--dir") + 1] if "--dir" in a else os.path.join(HERE, "extract")
     outdir = a[a.index("--out") + 1] if "--out" in a else os.path.join(HERE, "table")
     pge_path = a[a.index("--pge") + 1] if "--pge" in a else PGE_TABLE
+    note = a[a.index("--reader-note") + 1] if "--reader-note" in a else ""  # where the sentences came from, when not the fetch
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
     ops, ul, par = R.companies()
     generic, skipped, docs = R.build(d) if os.path.isdir(d) else ([], [], [])
+    bespoke_urls = {r["source_url"] for f in BESPOKE.values() for r in read_csv(os.path.join(C900, f))}
     rows = []
     for x in generic:
-        if x["x_slug"] in BESPOKE and (x["x_form"] == "8-K" or x["status"] == "none named"):
-            continue
+        if x["x_slug"] in BESPOKE and (x["source_url"] in bespoke_urls or x["status"] == "none named"):
+            continue  # session 24117: only the documents chain 900's readers read are theirs
         if x["x_slug"] == "pge" and os.path.exists(pge_path) and re.search(r"presentation", x["source_url"], re.I):
             continue  # PG&E's slides are chain 900's table's
-        x["x_reader"] = "runs/c925/large_load_rows.py"
+        x["x_reader"] = "runs/c925/large_load_rows.py" + (" over " + note if note else "")
         rows.append(x)
     for f in (exelon_rows, fe_rows):
         rs, sk = f(par)
@@ -235,19 +237,21 @@ def main():
         rr = [x for x in rows if x["x_slug"] == s and x["status"] != "none named"]
         bespoke = BESPOKE.get(s, "") or (("runs/c900/pge_slides.py's table" + ("" if pge_held else " (not on this machine: PG&E's slides not read)"))
                                          if s == "pge" else "")
-        state = ("rows" if rr else "none named") if (ok or (bespoke and rr)) else "not read"
+        held = BESPOKE.get(s) or (s == "pge" and pge_held)  # a reader of chain 900's whose rows are here
+        state = ("rows" if rr else "none named") if (ok or (held and rr)) else ("rows from passages; documents not read" if rr else "not read")
         cov.append(dict(rank=u["rank"], slug=s, parent=u["parent"], cik=u["cik"], documents_read=len(ok), documents_failed=len(dd) - len(ok),
                         periodic_periods_read=";".join(qs), first_filed=min((x["filed"] for x in ok), default=""),
                         last_filed=max((x["filed"] for x in ok), default=""), rows=len(rr),
                         rows_by_status=";".join(f"{k} {sum(1 for x in rr if x['status'] == k)}" for k in ("asked", "in study", "under agreement", "in service", "not stated") if any(x["status"] == k for x in rr)),
                         chain900_reader=bespoke, state=state))
     with open(os.path.join(outdir, "coverage.csv"), "w", newline="", encoding="utf-8") as f:
-        f.write(f"# Chain 925: what large_load_utility_filings read for each parent of docs/state/c925/utility_list.csv (built {now}). state: rows, none named (read, no data-center or large load with a figure), or not read.\n")
+        f.write(f"# Chain 925: what large_load_utility_filings read for each parent of docs/state/c925/utility_list.csv (built {now}). state: rows, none named (read, no data-center or large load with a figure), rows from passages (sentences quoted elsewhere, the documents not read whole), or not read.\n")
         w = csv.DictWriter(f, fieldnames=list(cov[0].keys()), lineterminator="\n")
         w.writeheader()
         w.writerows(cov)
     print(f"{p}: {len(rows)} rows ({sum(1 for x in rows if x['status'] == 'none named')} 'none named'); {len(skipped)} figures not taken; "
           f"coverage: {sum(1 for c in cov if c['state'] == 'rows')} parents with rows, {sum(1 for c in cov if c['state'] == 'none named')} none named, "
+          f"{sum(1 for c in cov if c['state'].startswith('rows from passages'))} with rows from passages only, "
           f"{sum(1 for c in cov if c['state'] == 'not read')} not read")
 
 

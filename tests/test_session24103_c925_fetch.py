@@ -136,5 +136,19 @@ class TestFetch(unittest.TestCase):
         self.assertEqual(e.exception.code, 0)
 
 
+    def test_item_701_slides_named_as_the_filer_likes(self):
+        # session 24117: an Item 7.01 filing's slides may have any name ("a112026november.htm"); all but the cover is read
+        base = "https://www.sec.gov/Archives/edgar/data/1/000000000099000003"
+        self.wl = [dict(slug="testco", cik="1", sec_name="TEST CO", form="8-K", kind="fd", accession="0000000000-99-000003",
+                        filed="2099-11-10", period="2099-11-10", primary_doc="cover.htm", items="7.01,9.01", url=base + "/cover.htm")]
+        idx = json.dumps({"directory": {"item": [{"name": "cover.htm"}, {"name": "a11november.htm"}, {"name": "0000000000-99-000003-index.htm"},
+                                                 {"name": "R1.htm"}, {"name": "logo.jpg"}]}}).encode()
+        self.fc = FakeClient({base + "/index.json": idx, base + "/a11november.htm": EX99})
+        self.run_main()
+        self.assertEqual(self.fc.asked, [base + "/index.json", base + "/a11november.htm"])
+        lines = [json.loads(x) for x in open(os.path.join(self.f.EXTRACT, "testco.jsonl"), encoding="utf-8")]
+        self.assertEqual(len(lines), 2)
+
+
 if __name__ == "__main__":
     unittest.main()

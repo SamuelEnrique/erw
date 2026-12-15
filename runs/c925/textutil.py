@@ -13,7 +13,7 @@ KEY = re.compile(r"data[- ]cent(?:er|re)s?|hyperscal\w*|large[- ]loads?|high[- ]
                  r"LC&I|large commercial and industrial|"
                  # session 24114: Kentucky Power's "1 GW of contracted demand", MDU's "430 MWs of HPC load", AEP's "load additions"
                  r"\bHPC\b|high[- ]performance computing|crypto\w*|bitcoin|contracted (?:peak )?(?:demand|load)|"
-                 r"load additions?|new load|incremental load|load growth|large customers?", re.I)
+                 r"load additions?|new load|incremental load|load growth|large customers?|Batch Zero", re.I)
 WORDNUM = {w: i + 1 for i, w in enumerate("one two three four five six seven eight nine ten eleven twelve".split())}
 # session 24113: "approximately two gigawatts" (CenterPoint's 10-Q) is a figure too, a number word up to twelve
 FIG = re.compile(r"(?<![\w.$])(\d{1,3}(?:,\d{3})+|\d+(?:\.\d+)?|(?:" + "|".join(WORDNUM) + r")(?=\s))\s*(\+)?\s*"

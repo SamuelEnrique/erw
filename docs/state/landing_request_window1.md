@@ -1237,6 +1237,10 @@ git push origin HEAD:wip/c925-extract
   contracted demand, load additions, new load). A run made from an older head needs no request again: after pulling
   the branch, `..\<main checkout>\.venv\Scripts\python.exe -I runs/c925/sec_fetch.py --from-raw` rebuilds
   `runs/c925/extract/` from the kept text; then commit and push as above.
+- **Since 11:25 UTC (session 24117) the work list holds 1,575 filings**: 378 Form 8-Ks under Item 7.01 (Regulation FD:
+  investor-day and EEI slides, where DTE and WEC print their pipelines) were added; for these every document of the
+  filing but its cover is read, since their slides carry any name. About 700 requests more (one index each, then
+  its documents). The same command; a run begun before asks only what it lacks.
 
 **C925-2, a write under the lock (internal table; waits for C925-1 and for chain 925's read of the extract).** When
 chain 925 has read `wip/c925-extract` it says so on this line, with the head of `wip/c925-large-load` to merge. Then,

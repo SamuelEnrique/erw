@@ -45,6 +45,8 @@ def main():
     add("operating companies that file apart from their parent", len(reg), "rows of runs/c925/registrants.csv")
     rc = {r["cik"] for r in reg}
     add("filings of those operating companies in the work list", sum(1 for w in wl if w["cik"] in rc), "work list rows whose cik is in registrants.csv")
+    for k, v in sorted(collections.Counter(w["kind"] for w in wl).items()):
+        add(f"filings in the work list, kind {k}", v, "by kind (periodic; earnings: 8-K Item 2.02; fd: 8-K Item 7.01)")
     add("parents with no earnings 8-K since 2024", sum(1 for u in ul if not any(w["slug"] == u["slug"] and w["kind"] == "earnings" for w in wl)), "parents of the list with no earnings row in the work list")
     log = open(os.path.join(HERE, "check_ciks.out"), encoding="utf-8").read() if os.path.exists(os.path.join(HERE, "check_ciks.out")) else ""
     add("CIKs whose SEC name differed from the name written (removed)", 1, "Central Hudson's 17797 named DUKE ENERGY PROGRESS (runs/c925/check_ciks.out of the first run, commit 074773aa4)")
@@ -80,6 +82,13 @@ def main():
     t = open(os.path.join(HERE, "test_rows.out"), encoding="utf-8").read() if os.path.exists(os.path.join(HERE, "test_rows.out")) else ""
     m = re.search(r"(\d+) passed", t)
     add("tests passed", int(m.group(1)) if m else 0, "runs/c925/test_rows.out (pytest of the two c925 test files)")
+    ti = rows(os.path.join(HERE, "table_interim", "large_load_utility_filings.csv"))
+    tp = [r for r in ti if " over passages" in r["x_reader"]]
+    add("interim table rows", len(ti), "rows of runs/c925/table_interim/large_load_utility_filings.csv")
+    add("interim rows from quoted passages", len(tp), "x_reader names the passages")
+    add("interim rows from quoted passages: parents", len({r["x_slug"] for r in tp}), "their x_slug values")
+    for k, v in sorted(collections.Counter(r["status"] for r in tp).items()):
+        add(f"interim rows from quoted passages, status {k}", v, "by status")
     meta = os.path.join(ROOT, "warehouse", "metadata")
     dk = [r for r in rows(os.path.join(meta, "sources.csv")) if r["source"].endswith(":dockets") and r["source"] != "ferc:dockets"]
     add("state commissions with a docket source held", len(dk), "warehouse/metadata/sources.csv rows ending ':dockets', FERC's left out")
