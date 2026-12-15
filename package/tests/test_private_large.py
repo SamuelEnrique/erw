@@ -86,7 +86,8 @@ def marginal(day, hour):
 
 def by_hand():
     b = dict(energy_all=0.0, energy=0.0, at_hub=0.0, contracted=0.0, rest=0.0, above=0, compared=0, prices=[],
-             e_c=0.0, avg_t=0.0, mar_t=0.0, carbon=0, avg=[], mar=[])
+             e_c=0.0, avg_t=0.0, mar_t=0.0, carbon=0, avg=[], mar=[], block=0.0, on_block=0.0, bought=0.0, sold=0.0,
+             below=0)
     for day in (1, 2, 3):
         for hour in range(24):
             for q in range(4):
@@ -101,6 +102,13 @@ def by_hand():
                     b["rest"] += 0.5 * p * e
                     b["prices"].append(p)
                     b["above"] += c > p
+                    # the fixed block: contract_mw 60 MW from 1 July, 15 MWh a quarter hour at the contract's price,
+                    # the load's energy above it bought and below it sold at the hub's price
+                    b["block"] += 15.0
+                    b["on_block"] += 15.0 * c + (e - 15.0) * p
+                    b["bought"] += max(0.0, e - 15.0)
+                    b["sold"] += max(0.0, 15.0 - e)
+                    b["below"] += e < 15.0
                 a = average(day, hour)
                 if a is not None:
                     m = marginal(day, hour)
@@ -119,6 +127,9 @@ def test_the_calculation_by_hand_is_the_one_written_out():
     assert b["energy_all"] == pytest.approx(260 * 12.5 + 24 * 15.0 + 4 * 5.0)
     assert b["compared"] == 287 and b["energy"] == pytest.approx(b["energy_all"] - 12.5)
     assert b["carbon"] == 284 and b["e_c"] == pytest.approx(b["energy_all"] - 4 * 12.5)
+    # the block is 60 MW: the 24 quarter hours at 60 MW match it, and every other compared one is below it
+    assert b["block"] == 287 * 15.0 and b["bought"] == 0.0 and b["below"] == 287 - 24
+    assert b["sold"] == pytest.approx(287 * 15.0 - b["energy"])
 
 
 def test_the_large_run_against_the_calculation_by_hand(tmp_path):
@@ -137,7 +148,13 @@ def test_the_large_run_against_the_calculation_by_hand(tmp_path):
         "average_mean_kg_per_mwh": sum(b["avg"]) / len(b["avg"]), "marginal_t": b["mar_t"],
         "marginal_kg_per_mwh": b["mar_t"] * 1000.0 / b["e_c"], "marginal_mean_kg_per_mwh": sum(b["mar"]) / len(b["mar"]),
         "marginal_less_average_t": b["mar_t"] - b["avg_t"],
+        "block_energy_mwh": b["energy"], "block_contract_mwh": b["block"], "block_at_hub_usd": b["at_hub"],
+        "on_block_usd": b["on_block"], "on_block_usd_per_mwh": b["on_block"] / b["energy"],
+        "block_less_hub_usd": b["on_block"] - b["at_hub"],
+        "block_less_hub_usd_per_mwh": (b["on_block"] - b["at_hub"]) / b["energy"], "block_bought_mwh": b["bought"],
+        "block_sold_mwh": b["sold"],
     }
+    assert (s["block_compared"], s["intervals_load_below_block"]) == (287, b["below"])
     for key, value in expected.items():
         assert s[key] == pytest.approx(value), key
     assert s["intervals_contract_above_hub"] == b["above"]
@@ -160,7 +177,12 @@ def test_each_interval_takes_the_terms_in_force_at_its_start(tmp_path):
     assert x["contracted_usd"] == pytest.approx(0.5 * 12.5 * 60.0)
     assert x["rest_at_hub_usd"] == pytest.approx(0.5 * 12.5 * 39.0)
     assert x["on_contract_usd"] == pytest.approx(0.5 * 12.5 * 60.0 + 0.5 * 12.5 * 39.0)
-    assert "Not read from the terms: contract_power. The load's own intervals give its size." in r["answer"]
+    # the block: 60 MW is 15 MWh a quarter hour; the load's 12.5 MWh is 2.5 below it, sold at the hub's 39
+    assert x["contract_mw"] == 60.0 and x["block_mwh"] == 15.0
+    assert x["on_block_usd"] == pytest.approx(15.0 * 60.0 - 2.5 * 39.0)
+    assert "Not read from the terms" not in r["answer"]
+    assert "contract_mw MW 60 from 2026-07-01" in r["answer"]
+    assert "The contract as a fixed block" in r["answer"] and "in 263 of the 287 intervals" in r["answer"]
     assert "contract_price USD/MWh 40 from 2026-07-01; 60 from 2026-07-03" in r["answer"]
 
 
@@ -328,8 +350,8 @@ def test_the_replication_file_reproduces_every_figure_and_reads_only_the_files_b
 
     done = replicate()
     assert done.returncode == 0, done.stdout + done.stderr
-    # 288 intervals x 14 (13 figures and the local start), 26 figures for the month and 26 for all, and the waits
-    assert "4032 interval figures made again" in done.stdout and "4085 of 4085 figures inside the tolerance" in done.stdout
+    # 288 intervals x 17 (16 figures and the local start), 37 figures for the month and 37 for all, and the waits
+    assert "4896 interval figures made again" in done.stdout and "4971 of 4971 figures inside the tolerance" in done.stdout
     # it fails when a figure of the run is changed by hand: a sum, one interval's CO2, one wait
     def changed(name, change, said):
         path = alone / name
@@ -355,7 +377,9 @@ def test_the_replication_file_reproduces_every_figure_and_reads_only_the_files_b
             return "\n".join(lines)
         return change
 
-    changed("large_figures.csv", once("compared,287.0,count", "compared,286.0,count"), "4084 of 4085")
+    changed("large_figures.csv", once("\ncompared,287.0,count", "\ncompared,286.0,count"), "4970 of 4971")
+    changed("large_figures.csv", once("intervals_load_below_block,263.0,count",
+                                      "intervals_load_below_block,262.0,count"), "4970 of 4971")
     changed("large_intervals.csv", last_field_of("2026-07-01T05:00:00Z,"), "| marginal_t |")
     changed("large_waits.csv", once(",36.5,", ",37.5,"), "as the run wrote them: NO")
     assert replicate().returncode == 0
@@ -395,3 +419,22 @@ def test_no_figure_of_the_fixtures_answer_is_written_in_a_document(tmp_path):
         text = d.read_text(encoding="utf-8")
         found = sorted(f for f in figures if f in text)
         assert not found, f"{d.name} holds figure(s) of a fixture's answer: {found}"
+
+
+def test_terms_without_a_block_leave_the_block_empty_and_say_so(tmp_path):
+    terms = tmp_path / "terms.csv"
+    terms.write_text(MADE_UP + "term,value,unit,from\ncontract_price,40,USD/MWh,2026-07-01\n"
+                     "contract_share,50,pct,2026-07-01\n", encoding="utf-8")
+    r = run_large(site(tmp_path, terms=terms), "site")
+    assert r["sums"]["block_compared"] == 0 and r["sums"]["on_block_usd"] is None
+    assert {x["on_block_usd"] for x in r["rows"]} == {None}
+    assert "hold no contract_mw in force with a price, so the contract is not figured as a fixed block" in r["answer"]
+    assert "The contract as a fixed block" not in r["answer"]
+
+
+def test_a_block_outside_what_the_run_takes_is_refused(tmp_path):
+    terms = tmp_path / "terms.csv"
+    terms.write_text(MADE_UP + "term,value,unit,from\ncontract_price,40,USD/MWh,2026-07-01\n"
+                     "contract_share,50,pct,2026-07-01\ncontract_mw,20000,MW,2026-07-01\n", encoding="utf-8")
+    with pytest.raises(PrivateRunRefused, match="contract_power from 2026-07-01 is 20000 MW"):
+        run_large(site(tmp_path, terms=terms), "site")

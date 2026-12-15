@@ -93,14 +93,19 @@ CELLS = 288   # 12 months x 24 local standard hours: the marginal profile is use
 
 INTERVAL_COLUMNS = ["ts_utc", "local_start", "month", "energy_mwh", "mw", "hub_usd_per_mwh", "at_hub_usd",
                     "contract_usd_per_mwh", "contract_share_pct", "contracted_usd", "rest_at_hub_usd",
-                    "on_contract_usd", "average_kg_per_mwh", "average_t", "marginal_kg_per_mwh", "marginal_t"]
+                    "on_contract_usd", "average_kg_per_mwh", "average_t", "marginal_kg_per_mwh", "marginal_t",
+                    "contract_mw", "block_mwh", "on_block_usd"]
 SUM_KEYS = ["intervals", "energy_all_mwh", "peak_mw", "priced", "on_terms", "compared", "energy_mwh", "at_hub_usd",
             "load_usd_per_mwh", "hub_mean_usd_per_mwh", "contracted_usd", "rest_at_hub_usd", "on_contract_usd",
             "on_contract_usd_per_mwh", "contract_less_hub_usd", "contract_less_hub_usd_per_mwh",
             "intervals_contract_above_hub", "carbon_intervals", "energy_carbon_mwh", "average_t",
             "average_kg_per_mwh", "average_mean_kg_per_mwh", "marginal_t", "marginal_kg_per_mwh",
-            "marginal_mean_kg_per_mwh", "marginal_less_average_t"]
-COUNT_KEYS = ("intervals", "priced", "on_terms", "compared", "intervals_contract_above_hub", "carbon_intervals")
+            "marginal_mean_kg_per_mwh", "marginal_less_average_t",
+            "block_compared", "block_energy_mwh", "block_contract_mwh", "block_at_hub_usd", "on_block_usd",
+            "on_block_usd_per_mwh", "block_less_hub_usd", "block_less_hub_usd_per_mwh", "block_bought_mwh",
+            "block_sold_mwh", "intervals_load_below_block"]
+COUNT_KEYS = ("intervals", "priced", "on_terms", "compared", "intervals_contract_above_hub", "carbon_intervals",
+              "block_compared", "intervals_load_below_block")
 SUM_UNITS = {
     "intervals": "count", "energy_all_mwh": "MWh", "peak_mw": "MW", "priced": "count", "on_terms": "count",
     "compared": "count", "energy_mwh": "MWh", "at_hub_usd": "USD", "load_usd_per_mwh": "USD/MWh",
@@ -110,10 +115,17 @@ SUM_UNITS = {
     "average_t": "tCO2", "average_kg_per_mwh": "kgCO2/MWh", "average_mean_kg_per_mwh": "kgCO2/MWh",
     "marginal_t": "tCO2", "marginal_kg_per_mwh": "kgCO2/MWh", "marginal_mean_kg_per_mwh": "kgCO2/MWh",
     "marginal_less_average_t": "tCO2",
+    "block_compared": "count", "block_energy_mwh": "MWh", "block_contract_mwh": "MWh", "block_at_hub_usd": "USD",
+    "on_block_usd": "USD", "on_block_usd_per_mwh": "USD/MWh", "block_less_hub_usd": "USD",
+    "block_less_hub_usd_per_mwh": "USD/MWh", "block_bought_mwh": "MWh", "block_sold_mwh": "MWh",
+    "intervals_load_below_block": "count",
 }
 MONTH_COLUMNS = ["month"] + SUM_KEYS
 WAIT_COLUMNS = ["what", "table", "entity", "variable", "ts_utc", "value", "unit"]
 TERMS_READ = ("contract_price", "contract_share")
+# the term contract_mw, typed as contract_power in MW (intake.TERMS): read when the terms hold it, as a fixed block
+# (chain 906, session 22114). Without it the block's figures are empty and the answer says so.
+BLOCK = "contract_power"
 
 
 def _in_force(changes: List[Tuple[object, float]], ts) -> Optional[float]:
@@ -142,8 +154,10 @@ def large_rows(intervals: List[Dict], prices: Dict[str, float], minutes: int,
 
     The hub's price of an interval is meter.price_intervals': the plain mean of the price intervals inside it, only
     when every one is held. The contract: share s at the contract's price, the rest (1 - s) at the hub's price, by the
-    terms in force at the interval's start. The CO2: the interval's energy at the rate of the hour it starts in
-    (average) and at the profile's rate for its month and local standard hour (marginal), in tonnes."""
+    terms in force at the interval's start. The fixed block, when terms holds contract_power: the block's energy
+    (its MW for the interval's length) at the contract's price, and the load's energy above the block bought, or below
+    it sold, at the hub's price in the same interval. The CO2: the interval's energy at the rate of the hour it starts
+    in (average) and at the profile's rate for its month and local standard hour (marginal), in tonnes."""
     rows = price_intervals(intervals, prices, minutes)
     for r, iv in zip(rows, intervals):
         ts, energy = iv["ts"], iv["energy_mwh"]
@@ -161,6 +175,12 @@ def large_rows(intervals: List[Dict], prices: Dict[str, float], minutes: int,
             r["on_contract_usd"] = r["contracted_usd"] + r["rest_at_hub_usd"]
         else:
             r["contracted_usd"] = r["rest_at_hub_usd"] = r["on_contract_usd"] = None
+        block = _in_force(terms.get(BLOCK, []), ts)
+        held = block is not None and price is not None
+        r["contract_mw"] = block if held else None
+        r["block_mwh"] = block * iv["minutes"] / 60.0 if held else None
+        r["on_block_usd"] = (r["block_mwh"] * price + (energy - r["block_mwh"]) * r["hub_usd_per_mwh"]
+                             if held and r["hub_usd_per_mwh"] is not None else None)
         a = average.get(_hour(ts).strftime(ownfile.TS_FMT))
         local = ts + timedelta(hours=standard_utc)
         m = profile.get((local.month, local.hour))
@@ -185,6 +205,11 @@ def _sums(rows: List[Dict]) -> Dict:
     e_c = sum(r["energy_mwh"] for r in carbon)
     avg_t = sum(r["average_t"] for r in carbon) if carbon else None
     mar_t = sum(r["marginal_t"] for r in carbon) if carbon else None
+    blocked = [r for r in rows if r["on_block_usd"] is not None]
+    e_b = sum(r["energy_mwh"] for r in blocked)
+    b_hub = sum(r["at_hub_usd"] for r in blocked) if blocked else None
+    on_block = sum(r["on_block_usd"] for r in blocked) if blocked else None
+    b_less = None if on_block is None else on_block - b_hub
     return {
         "intervals": len(rows), "energy_all_mwh": sum(r["energy_mwh"] for r in rows),
         "peak_mw": max(r["mw"] for r in rows) if rows else None,
@@ -202,6 +227,14 @@ def _sums(rows: List[Dict]) -> Dict:
         "marginal_t": mar_t, "marginal_kg_per_mwh": None if not carbon or e_c <= 0 else mar_t * 1000.0 / e_c,
         "marginal_mean_kg_per_mwh": (sum(r["marginal_kg_per_mwh"] for r in carbon) / len(carbon)) if carbon else None,
         "marginal_less_average_t": None if not carbon else mar_t - avg_t,
+        "block_compared": len(blocked), "block_energy_mwh": e_b,
+        "block_contract_mwh": sum(r["block_mwh"] for r in blocked), "block_at_hub_usd": b_hub,
+        "on_block_usd": on_block, "on_block_usd_per_mwh": None if not blocked or e_b <= 0 else on_block / e_b,
+        "block_less_hub_usd": b_less,
+        "block_less_hub_usd_per_mwh": None if b_less is None or e_b <= 0 else b_less / e_b,
+        "block_bought_mwh": sum(max(0.0, r["energy_mwh"] - r["block_mwh"]) for r in blocked),
+        "block_sold_mwh": sum(max(0.0, r["block_mwh"] - r["energy_mwh"]) for r in blocked),
+        "intervals_load_below_block": sum(1 for r in blocked if r["energy_mwh"] < r["block_mwh"]),
     }
 
 
@@ -343,8 +376,10 @@ def _run_large(ws: Workspace, label: str, hub: Optional[str]) -> dict:
         raise PrivateRunRefused(f"the terms of {terms_table} hold no {' and no '.join(lacking)}. Write each in the "
                                 "terms file (contract_price in USD/MWh, contract_share in pct, each with the date it "
                                 "holds from): no term is assumed.")
-    limits = {"contract_price": LOAD_FIELDS[1], "contract_share": LOAD_FIELDS[2]}
-    for v in TERMS_READ:
+    g = terms[terms["variable"] == BLOCK].sort_values("ts_utc")
+    changes[BLOCK] = [(t, float(x)) for t, x in zip(g["ts_utc"], g["value"])]
+    limits = {"contract_price": LOAD_FIELDS[1], "contract_share": LOAD_FIELDS[2], BLOCK: LOAD_FIELDS[0]}
+    for v in TERMS_READ + (BLOCK,):
         _f, low, high, _s, unit = limits[v]
         for since, x in changes[v]:
             if x != x or x < low or x > high:
@@ -458,7 +493,8 @@ def _run_large(ws: Workspace, label: str, hub: Optional[str]) -> dict:
         "marginal": {k: mc[k] for k in ("table", "entity", "variable", "unit", "standard_utc", "what")},
         "durations": {k: dc[k] for k in ("table", "entity", "variables", "what")},
         "status": {k: sc[k] for k in ("table", "entity", "variables", "what")},
-        "terms_read": list(TERMS_READ), "meter_minutes": step, "months": [m["month"] for m in months],
+        "terms_read": list(TERMS_READ), "block_term": BLOCK,
+        "meter_minutes": step, "months": [m["month"] for m in months],
         "tables": facts,
         "method": "docs/methods/private_data.md, section 5, \"The large-load run\"",
         "sealed": True,
@@ -487,7 +523,7 @@ def _run_large(ws: Workspace, label: str, hub: Optional[str]) -> dict:
 
     year = next(w["ts_utc"][:4] for w in waits if w["what"] == "durations")
     day = next(w["ts_utc"][:10] for w in waits if w["what"] == "status")
-    unread = sorted(set(terms["variable"]) - set(TERMS_READ))
+    unread = sorted(set(terms["variable"]) - set(TERMS_READ) - {BLOCK})
     lines = [
         "ERW private run: a large load's own intervals on its own contract, beside the hub's price, the grid's two "
         "carbon rates and the waits to connect",
@@ -499,8 +535,9 @@ def _run_large(ws: Workspace, label: str, hub: Optional[str]) -> dict:
         f"(private/{meter_table}.csv), {mwh(sums['energy_all_mwh'])} MWh; its highest interval "
         f"{_money(sums['peak_mw'], 3)} MW.",
         f"- Contract (private/{terms_table}.csv): contract_price USD/MWh {said(changes['contract_price'])}; "
-        f"contract_share percent of the energy {said(changes['contract_share'])}. Each interval takes the terms in "
-        "force at its start.",
+        f"contract_share percent of the energy {said(changes['contract_share'])}"
+        + (f"; contract_mw MW {said(changes[BLOCK])}" if changes[BLOCK] else "")
+        + ". Each interval takes the terms in force at its start.",
     ]
     if unread:
         lines.append(f"- Not read from the terms: {', '.join(unread)}. The load's own intervals give its size.")
@@ -536,6 +573,27 @@ def _run_large(ws: Workspace, label: str, hub: Optional[str]) -> dict:
         f"- The contract's price was above the hub's price in {sums['intervals_contract_above_hub']} of the "
         f"{sums['compared']} intervals.",
         "",
+    ]
+    if sums["block_compared"]:
+        lines += [
+            "The contract as a fixed block, over the intervals with the block, its price and the hub's price",
+            f"- {sums['block_compared']} of {sums['intervals']} intervals. The load's energy "
+            f"{mwh(sums['block_energy_mwh'])} MWh; the block's {mwh(sums['block_contract_mwh'])} MWh (contract_mw "
+            "for each interval's length).",
+            "- On the block: the block's energy at the contract's price, and the load's energy above the block "
+            "bought, or below it sold, at the hub's price in the same interval: USD "
+            f"{_money(sums['on_block_usd'])}, USD {_money(sums['on_block_usd_per_mwh'])} per MWh of the load.",
+            f"- The block less the hub: USD {_money(sums['block_less_hub_usd'])} (USD "
+            f"{_money(sums['block_less_hub_usd_per_mwh'])} per MWh).",
+            f"- Bought at the hub above the block: {mwh(sums['block_bought_mwh'])} MWh; sold at the hub below it: "
+            f"{mwh(sums['block_sold_mwh'])} MWh, in {sums['intervals_load_below_block']} of the "
+            f"{sums['block_compared']} intervals.",
+            "",
+        ]
+    else:
+        lines += ["- The terms hold no contract_mw in force with a price, so the contract is not figured as a fixed "
+                  "block.", ""]
+    lines += [
         "CO2 over the intervals with both rates",
         f"- Energy: {mwh(sums['energy_carbon_mwh'])} MWh.",
         f"- At the hour's average rate: {tco2(sums['average_t'])} t CO2, {_money(sums['average_kg_per_mwh'], 1)} kg "
@@ -562,12 +620,13 @@ def _run_large(ws: Workspace, label: str, hub: Optional[str]) -> dict:
         "",
         f"By month, on the grid's clock ({conf['tz']})",
         "month | intervals | compared | MWh compared | at the hub USD | on the contract USD | contract less hub USD | "
-        "t CO2 average | t CO2 marginal",
+        "on the block USD | block less hub USD | t CO2 average | t CO2 marginal",
     ]
     for m in months:
         lines.append(f"{m['month']} | {m['intervals']} | {m['compared']} | {mwh(m['energy_mwh'])} | "
                      f"{_money(m['at_hub_usd'])} | {_money(m['on_contract_usd'])} | "
-                     f"{_money(m['contract_less_hub_usd'])} | {tco2(m['average_t'])} | {tco2(m['marginal_t'])}")
+                     f"{_money(m['contract_less_hub_usd'])} | {_money(m['on_block_usd'])} | "
+                     f"{_money(m['block_less_hub_usd'])} | {tco2(m['average_t'])} | {tco2(m['marginal_t'])}")
     lines += [
         "",
         "What the figures are not",
@@ -575,7 +634,10 @@ def _run_large(ws: Workspace, label: str, hub: Optional[str]) -> dict:
         "charges, no capacity charge, no retailer's margin, no taxes. They are not a bill.",
         "- They are the Datacenters page's contract arithmetic taken interval by interval: a share of each interval's "
         "energy at the typed price, the rest at the hub's price in the same interval. A real contract has a shape, a "
-        "settlement point, collateral and a term that are not here; a block of fixed megawatts is not modeled.",
+        "settlement point, collateral and a term that are not here.",
+        "- The fixed block is a volume at the contract's price settled against the hub: the same as the load bought "
+        "at the hub's price plus the block's difference between the contract's price and the hub's. A block's shape "
+        "by hour, its delivery point and a cap on the energy sold back are not here.",
         "- The price is a trading hub's, not a load zone's and not the load's own point on the grid.",
         "- The average rate is the grid's mix in the hour, not the energy the load bought. The marginal rate is 2023's "
         "fossil fleet, a short-run rate, by month and hour of the day rather than hour by hour; AVERT models fossil "
@@ -634,15 +696,18 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 TOLERANCE = 1e-6
 TS = "%Y-%m-%dT%H:%M:%SZ"
 STEP = {"PT15M": 15, "PT30M": 30, "PT1H": 60}
-COUNTS = ["intervals", "priced", "on_terms", "compared", "intervals_contract_above_hub", "carbon_intervals"]
+COUNTS = ["intervals", "priced", "on_terms", "compared", "intervals_contract_above_hub", "carbon_intervals",
+          "block_compared", "intervals_load_below_block"]
 FIGURES = ["energy_all_mwh", "peak_mw", "energy_mwh", "at_hub_usd", "load_usd_per_mwh", "hub_mean_usd_per_mwh",
            "contracted_usd", "rest_at_hub_usd", "on_contract_usd", "on_contract_usd_per_mwh", "contract_less_hub_usd",
            "contract_less_hub_usd_per_mwh", "energy_carbon_mwh", "average_t", "average_kg_per_mwh",
            "average_mean_kg_per_mwh", "marginal_t", "marginal_kg_per_mwh", "marginal_mean_kg_per_mwh",
-           "marginal_less_average_t"]
+           "marginal_less_average_t", "block_energy_mwh", "block_contract_mwh", "block_at_hub_usd", "on_block_usd",
+           "on_block_usd_per_mwh", "block_less_hub_usd", "block_less_hub_usd_per_mwh", "block_bought_mwh",
+           "block_sold_mwh"]
 EACH = ["energy_mwh", "mw", "hub_usd_per_mwh", "at_hub_usd", "contract_usd_per_mwh", "contract_share_pct",
         "contracted_usd", "rest_at_hub_usd", "on_contract_usd", "average_kg_per_mwh", "average_t",
-        "marginal_kg_per_mwh", "marginal_t"]
+        "marginal_kg_per_mwh", "marginal_t", "contract_mw", "block_mwh", "on_block_usd"]
 
 
 def rows_of(name):
@@ -695,6 +760,11 @@ def sums(rows):
     e_c = sum(r["energy_mwh"] for r in carbon)
     avg_t = sum(r["average_t"] for r in carbon) if carbon else None
     mar_t = sum(r["marginal_t"] for r in carbon) if carbon else None
+    blocked = [r for r in rows if r["on_block_usd"] is not None]
+    e_b = sum(r["energy_mwh"] for r in blocked)
+    b_hub = sum(r["at_hub_usd"] for r in blocked) if blocked else None
+    on_block = sum(r["on_block_usd"] for r in blocked) if blocked else None
+    b_less = None if on_block is None else on_block - b_hub
     return {
         "intervals": float(len(rows)), "energy_all_mwh": sum(r["energy_mwh"] for r in rows),
         "peak_mw": max(r["mw"] for r in rows) if rows else None,
@@ -713,6 +783,14 @@ def sums(rows):
         "marginal_t": mar_t, "marginal_kg_per_mwh": None if not carbon or e_c <= 0 else mar_t * 1000.0 / e_c,
         "marginal_mean_kg_per_mwh": (sum(r["marginal_kg_per_mwh"] for r in carbon) / len(carbon)) if carbon else None,
         "marginal_less_average_t": None if not carbon else mar_t - avg_t,
+        "block_compared": float(len(blocked)), "block_energy_mwh": e_b,
+        "block_contract_mwh": sum(r["block_mwh"] for r in blocked), "block_at_hub_usd": b_hub,
+        "on_block_usd": on_block, "on_block_usd_per_mwh": None if not blocked or e_b <= 0 else on_block / e_b,
+        "block_less_hub_usd": b_less,
+        "block_less_hub_usd_per_mwh": None if b_less is None or e_b <= 0 else b_less / e_b,
+        "block_bought_mwh": sum(max(0.0, r["energy_mwh"] - r["block_mwh"]) for r in blocked),
+        "block_sold_mwh": sum(max(0.0, r["block_mwh"] - r["energy_mwh"]) for r in blocked),
+        "intervals_load_below_block": float(sum(1 for r in blocked if r["energy_mwh"] < r["block_mwh"])),
     }
 
 
@@ -744,7 +822,7 @@ def main():
                 cells.setdefault((local.month, local.hour), []).append(v)
         profile = {k: sum(v) / len(v) for k, v in cells.items()}
         changes = {}
-        for name in run["terms_read"]:
+        for name in run["terms_read"] + [run["block_term"]]:
             changes[name] = sorted((datetime.strptime(r["ts_utc"], TS), float(r["value"]))
                                    for r in terms if r["variable"] == name)
     except (OSError, ValueError, KeyError, IndexError) as exc:
@@ -775,6 +853,13 @@ def main():
                 "contracted_usd": contracted, "rest_at_hub_usd": rest, "on_contract_usd": total,
                 "average_kg_per_mwh": a, "average_t": None if a is None else a * energy / 1000.0,
                 "marginal_kg_per_mwh": m, "marginal_t": None if m is None else m * energy / 1000.0}
+        # the fixed block: its MW for the interval's length at the contract's price, the rest at the hub's price
+        block = in_force(changes.get(run["block_term"], []), start)
+        held_b = block is not None and price is not None
+        mine["contract_mw"] = block if held_b else None
+        mine["block_mwh"] = block * step / 60.0 if held_b else None
+        mine["on_block_usd"] = (mine["block_mwh"] * price + (energy - mine["block_mwh"]) * hub
+                                if held_b and hub is not None else None)
         said = shown.get(r["ts_utc"])
         if said is None:
             print("%s is not in large_intervals.csv" % r["ts_utc"])
@@ -880,7 +965,7 @@ merge 1:1 start using `work', keep(using match) nogenerate
 save `work', replace
 
 * the contract's terms in force at each interval's start: the newest row of each term on or before it
-foreach term in contract_price contract_share {
+foreach term in contract_price contract_share contract_power {
     import delimited using "inputs_private_terms.csv", clear varnames(1) stringcols(_all)
     keep if variable == "`term'"
     destring value, replace
@@ -896,6 +981,11 @@ foreach term in contract_price contract_share {
     drop is_term
     save `work', replace
 }
+* terms without a block leave contract_power empty: make it a number, all missing, so the block's lines below hold
+capture confirm numeric variable my_contract_power
+if _rc {
+    destring my_contract_power, replace force
+}
 
 * the contract: the share at the contract's price, the rest at the hub's price, in each interval priced and on terms
 gen byte on_terms = !missing(my_contract_price) & !missing(my_contract_share)
@@ -903,6 +993,11 @@ gen double my_at_hub = my_hub * my_energy
 gen double my_contracted = my_contract_share / 100 * my_energy * my_contract_price if on_terms & !missing(my_hub)
 gen double my_rest = (1 - my_contract_share / 100) * my_at_hub if on_terms & !missing(my_hub)
 gen double my_on_contract = my_contracted + my_rest
+* the fixed block, when the terms hold contract_mw (typed as contract_power): its MW for the interval's length at the
+* contract's price, the load's energy above or below it at the hub's price
+gen double my_block_mwh = my_contract_power * `step' / 60 if !missing(my_contract_price)
+gen double my_on_block = my_block_mwh * my_contract_price + (my_energy - my_block_mwh) * my_hub ///
+    if !missing(my_block_mwh) & !missing(my_hub)
 
 * the hour's average rate: the hour the interval starts in
 gen double hour = floor(start / 3600000) * 3600000
@@ -951,6 +1046,8 @@ assert missing(my_average) == missing(average_kg_per_mwh)
 assert reldif(my_average_t, average_t) < 0.000001 if !missing(my_average)
 assert missing(my_marginal) == missing(marginal_kg_per_mwh)
 assert reldif(my_marginal_t, marginal_t) < 0.000001 if !missing(my_marginal)
+assert missing(my_on_block) == missing(on_block_usd)
+assert reldif(my_on_block, on_block_usd) < 0.000001 if !missing(my_on_block)
 
 * by month on the grid's clock (the month the run wrote beside each interval)
 gen byte one = 1
@@ -963,8 +1060,11 @@ gen double hub_price_compared = cond(is_compared, my_hub, .)
 gen double e_carbon = my_energy * is_carbon
 gen double avg_carbon = cond(is_carbon, my_average_t, 0)
 gen double mar_carbon = cond(is_carbon, my_marginal_t, 0)
+gen byte is_block = !missing(my_on_block)
+gen double on_block = cond(is_block, my_on_block, 0)
 collapse (sum) n = one n_compared = is_compared e_all = my_energy e_compared hub_compared on_compared ///
-    n_carbon = is_carbon e_carbon avg_carbon mar_carbon (mean) hub_mean = hub_price_compared, by(month)
+    n_carbon = is_carbon e_carbon avg_carbon mar_carbon n_block = is_block on_block ///
+    (mean) hub_mean = hub_price_compared, by(month)
 list, noobs
 tempfile months
 save `months'
@@ -982,5 +1082,7 @@ assert reldif(hub_mean, hub_mean_usd_per_mwh) < 0.000001 if compared > 0
 assert reldif(e_carbon, energy_carbon_mwh) < 0.000001
 assert reldif(avg_carbon, average_t) < 0.000001 if carbon_intervals > 0
 assert reldif(mar_carbon, marginal_t) < 0.000001 if carbon_intervals > 0
+assert block_compared == n_block
+assert reldif(on_block, on_block_usd) < 0.000001 if block_compared > 0
 display "every interval and every monthly figure of the run was made again from the rows beside it"
 '''
