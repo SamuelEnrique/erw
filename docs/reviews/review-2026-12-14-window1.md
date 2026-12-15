@@ -48,6 +48,9 @@ Short bullets, newest first. Times UTC. Model spend: USD 0. Progress, one line a
   CenterPoint: about 10 GW of base load and 2 GW studied remain of 14 GW submitted. ERCOT has approved 9,456 MW to
   energize in three years, and none since its pause of 3 August. The next dates the filings give: ERCOT's audit in
   December 2026, ramp information in April 2027, a transmission plan in fall 2027.
+  ERCOT's own count (its audit report of 10 December): 344 loads with 180 GW qualified for Batch Zero, 73 GW of it
+  base load. **One thing for your read:** that report's sentence says "234" loads qualified where its table, twice,
+  says 344. The waits table uses the table's 344.
 - **Six of window 910's files held off main (my decision, 01:37):** its hand read of the extracted deals, facilities and
   policy rows keeps each sample row's id, and those rows are held (license needed). On main they would stop the daily
   run at its held-data check, as on 12 and 13 December. The repository is public, so three of its run files with the

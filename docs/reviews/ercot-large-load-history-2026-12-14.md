@@ -89,6 +89,13 @@ twelve since 2024), and Oncor's two releases from the files already saved for it
 | CenterPoint Houston Electric (10-Q, 27 Oct 2026) | "originally submitted approximately 14 gigawatts"; "10 gigawatts of its previously submitted base load demand and approximately two gigawatts of its previously submitted studied load demand remain" |
 | TNMP (TXNM's 10-Qs, 31 Jul and 30 Oct 2026) | no gigawatts: "an increase in transmission interconnection requests"; Batch Zero deposits of USD 29.5 million (30 June), then 51.8 and 52.7 million (30 September) |
 
+- **ERCOT's own count, beside them** (its Batch Zero Eligibility Verification and Audit Report, 10 December 2026, read
+  from the copy the waits table already saved, `warehouse/raw/large_load_statements/S870/`; no request). On 3 September
+  ERCOT conditionally included 362 loads of 194.3 GW (204 as base load, 66.4 GW; 158 studied, 127.9 GW) and excluded
+  373 of 302.2 GW (Table 2, PDF page 13). On 10 December, 344 qualified with 180,072 MW (208 base loads, 72,776 MW;
+  136 studied, 107,296 MW) and 18 were disqualified with 11,237 MW (Table 1, PDF page 7). The report's own sentence in
+  section 4.1 (PDF page 17) says "234 Large Loads ... are qualified" where both copies of its table total 344; the
+  waits table takes the table's 344. Against these: 9,456 MW approved to energize in three years.
 - **Not added together:** each counts a different stage (Oncor: ERCOT's classification; AEP Texas: load seeking
   consideration under its letters; CenterPoint: what remains after its submission). At the three, it is on the order of
   45, 45 and 12 GW: several times the 9,456 MW ERCOT has approved to energize in three years.
