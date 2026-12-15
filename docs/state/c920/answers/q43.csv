@@ -1,0 +1,594 @@
+# Chain 920, question q43: Is there a part of the country where a cold day now uses more electricity than the hottest summer day?
+# Rows read by docs/state/c920/answers/build20.py from the ERW tables below (data machine's warehouse/output, read-only, 15 December 2026).
+# eia930_ba_demand_hourly: Retrieved: 20261215T061040Z (UTC) by warehouse/connectors/eia930_region_hourly.py
+# eia930_ba_demand_hourly: Source: eia:gridmonitor/sixMonthFiles EIA-930 six-month files (Hourly Electric Grid Monitor), https://www.eia.gov/electricity/gridmonitor/about
+# eia930_ba_demand_hourly: File holds 7897558 rows, 2018-07-01T04:00:00Z to 2026-12-15T07:00:00Z. Rebuilt whole by this run from the files above. Per row, source and x_file say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+eia930_ba_demand_hourly,eia930:AECI,demand_mw,2026-01-26T13:00:00Z,5538.0,AECI_w,AECI
+eia930_ba_demand_hourly,eia930:AECI,demand_mw,2026-09-02T22:00:00Z,4830.0,AECI_s,AECI
+eia930_ba_demand_hourly,eia930:AVA,demand_mw,2026-01-26T15:00:00Z,2101.0,AVA_w,AVA
+eia930_ba_demand_hourly,eia930:AVA,demand_mw,2026-07-24T00:00:00Z,2280.0,AVA_s,AVA
+eia930_ba_demand_hourly,eia930:AZPS,demand_mw,2026-02-19T13:00:00Z,5126.0,AZPS_w,AZPS
+eia930_ba_demand_hourly,eia930:AZPS,demand_mw,2026-08-03T01:00:00Z,8982.0,AZPS_s,AZPS
+eia930_ba_demand_hourly,eia930:BANC,demand_mw,2026-01-24T17:00:00Z,2689.0,BANC_w,BANC
+eia930_ba_demand_hourly,eia930:BANC,demand_mw,2026-08-04T00:00:00Z,4412.0,BANC_s,BANC
+eia930_ba_demand_hourly,eia930:BPAT,demand_mw,2026-01-25T16:00:00Z,10365.0,BPAT_w,BPAT
+eia930_ba_demand_hourly,eia930:BPAT,demand_mw,2026-07-22T00:00:00Z,9677.0,BPAT_s,BPAT
+eia930_ba_demand_hourly,eia930:CHPD,demand_mw,2026-01-25T15:00:00Z,424.0,CHPD_w,CHPD
+eia930_ba_demand_hourly,eia930:CHPD,demand_mw,2026-07-23T00:00:00Z,291.0,CHPD_s,CHPD
+eia930_ba_demand_hourly,eia930:CISO,demand_mw,2025-12-09T21:00:00Z,30792.0,CISO_w,CISO
+eia930_ba_demand_hourly,eia930:CISO,demand_mw,2026-09-10T00:00:00Z,49959.0,CISO_s,CISO
+eia930_ba_demand_hourly,eia930:CPLE,demand_mw,2026-02-01T01:00:00Z,14329.0,CPLE_w,CPLE
+eia930_ba_demand_hourly,eia930:CPLE,demand_mw,2026-08-17T21:00:00Z,12878.0,CPLE_s,CPLE
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-06-01T00:00:00Z,6535.0,CPLE_daily,2025-05-31
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-06-01T21:00:00Z,7460.0,CPLE_daily,2025-06-01
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-06-02T21:00:00Z,8243.0,CPLE_daily,2025-06-02
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-06-03T22:00:00Z,8901.0,CPLE_daily,2025-06-03
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-06-04T20:00:00Z,9153.0,CPLE_daily,2025-06-04
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-06-05T21:00:00Z,7911.0,CPLE_daily,2025-06-05
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-06-06T21:00:00Z,10503.0,CPLE_daily,2025-06-06
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-06-07T20:00:00Z,10677.0,CPLE_daily,2025-06-07
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-06-08T21:00:00Z,9375.0,CPLE_daily,2025-06-08
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-06-09T19:00:00Z,10694.0,CPLE_daily,2025-06-09
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-06-10T21:00:00Z,9156.0,CPLE_daily,2025-06-10
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-06-11T21:00:00Z,10614.0,CPLE_daily,2025-06-11
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-06-12T18:00:00Z,10635.0,CPLE_daily,2025-06-12
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-06-13T17:00:00Z,9728.0,CPLE_daily,2025-06-13
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-06-14T20:00:00Z,9689.0,CPLE_daily,2025-06-14
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-06-15T20:00:00Z,10245.0,CPLE_daily,2025-06-15
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-06-16T18:00:00Z,10517.0,CPLE_daily,2025-06-16
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-06-17T21:00:00Z,11160.0,CPLE_daily,2025-06-17
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-06-18T20:00:00Z,11461.0,CPLE_daily,2025-06-18
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-06-19T21:00:00Z,11593.0,CPLE_daily,2025-06-19
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-06-20T21:00:00Z,10531.0,CPLE_daily,2025-06-20
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-06-21T21:00:00Z,10847.0,CPLE_daily,2025-06-21
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-06-22T20:00:00Z,11390.0,CPLE_daily,2025-06-22
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-06-23T19:00:00Z,12512.0,CPLE_daily,2025-06-23
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-06-24T18:00:00Z,12805.0,CPLE_daily,2025-06-24
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-06-25T16:00:00Z,12484.0,CPLE_daily,2025-06-25
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-06-26T21:00:00Z,12405.0,CPLE_daily,2025-06-26
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-06-27T19:00:00Z,12000.0,CPLE_daily,2025-06-27
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-06-28T18:00:00Z,11135.0,CPLE_daily,2025-06-28
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-06-29T21:00:00Z,11263.0,CPLE_daily,2025-06-29
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-06-30T20:00:00Z,12022.0,CPLE_daily,2025-06-30
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-07-01T20:00:00Z,11824.0,CPLE_daily,2025-07-01
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-07-02T16:00:00Z,9464.0,CPLE_daily,2025-07-02
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-07-03T21:00:00Z,11221.0,CPLE_daily,2025-07-03
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-07-04T20:00:00Z,10818.0,CPLE_daily,2025-07-04
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-07-05T21:00:00Z,9861.0,CPLE_daily,2025-07-05
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-07-06T21:00:00Z,8613.0,CPLE_daily,2025-07-06
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-07-07T21:00:00Z,11989.0,CPLE_daily,2025-07-07
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-07-08T18:00:00Z,12096.0,CPLE_daily,2025-07-08
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-07-09T19:00:00Z,11945.0,CPLE_daily,2025-07-09
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-07-10T21:00:00Z,11106.0,CPLE_daily,2025-07-10
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-07-11T21:00:00Z,11344.0,CPLE_daily,2025-07-11
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-07-12T21:00:00Z,11691.0,CPLE_daily,2025-07-12
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-07-13T17:00:00Z,10913.0,CPLE_daily,2025-07-13
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-07-14T20:00:00Z,11925.0,CPLE_daily,2025-07-14
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-07-15T20:00:00Z,11535.0,CPLE_daily,2025-07-15
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-07-16T19:00:00Z,11180.0,CPLE_daily,2025-07-16
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-07-17T20:00:00Z,12022.0,CPLE_daily,2025-07-17
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-07-18T19:00:00Z,12283.0,CPLE_daily,2025-07-18
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-07-19T18:00:00Z,11807.0,CPLE_daily,2025-07-19
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-07-20T21:00:00Z,12077.0,CPLE_daily,2025-07-20
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-07-21T18:00:00Z,12356.0,CPLE_daily,2025-07-21
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-07-22T20:00:00Z,11267.0,CPLE_daily,2025-07-22
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-07-23T21:00:00Z,11434.0,CPLE_daily,2025-07-23
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-07-24T20:00:00Z,11725.0,CPLE_daily,2025-07-24
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-07-25T21:00:00Z,12512.0,CPLE_daily,2025-07-25
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-07-26T19:00:00Z,12358.0,CPLE_daily,2025-07-26
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-07-27T18:00:00Z,12242.0,CPLE_daily,2025-07-27
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-07-28T22:00:00Z,12450.0,CPLE_daily,2025-07-28
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-07-29T18:00:00Z,11939.0,CPLE_daily,2025-07-29
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-07-30T21:00:00Z,11896.0,CPLE_daily,2025-07-30
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-07-31T20:00:00Z,11868.0,CPLE_daily,2025-07-31
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-08-01T19:00:00Z,10488.0,CPLE_daily,2025-08-01
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-08-02T21:00:00Z,8068.0,CPLE_daily,2025-08-02
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-08-03T21:00:00Z,8272.0,CPLE_daily,2025-08-03
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-08-04T21:00:00Z,9676.0,CPLE_daily,2025-08-04
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-08-05T20:00:00Z,8443.0,CPLE_daily,2025-08-05
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-08-06T20:00:00Z,8442.0,CPLE_daily,2025-08-06
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-08-07T21:00:00Z,7975.0,CPLE_daily,2025-08-07
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-08-08T21:00:00Z,8699.0,CPLE_daily,2025-08-08
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-08-09T21:00:00Z,9323.0,CPLE_daily,2025-08-09
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-08-10T21:00:00Z,9158.0,CPLE_daily,2025-08-10
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-08-11T18:00:00Z,9764.0,CPLE_daily,2025-08-11
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-08-12T22:00:00Z,8716.0,CPLE_daily,2025-08-12
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-08-13T20:00:00Z,10251.0,CPLE_daily,2025-08-13
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-08-14T19:00:00Z,10188.0,CPLE_daily,2025-08-14
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-08-15T21:00:00Z,10997.0,CPLE_daily,2025-08-15
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-08-16T20:00:00Z,10567.0,CPLE_daily,2025-08-16
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-08-17T21:00:00Z,10907.0,CPLE_daily,2025-08-17
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-08-18T20:00:00Z,11301.0,CPLE_daily,2025-08-18
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-08-19T21:00:00Z,9938.0,CPLE_daily,2025-08-19
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-08-20T21:00:00Z,10217.0,CPLE_daily,2025-08-20
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-08-21T21:00:00Z,10484.0,CPLE_daily,2025-08-21
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-08-22T20:00:00Z,9345.0,CPLE_daily,2025-08-22
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-08-23T20:00:00Z,8687.0,CPLE_daily,2025-08-23
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-08-24T21:00:00Z,10100.0,CPLE_daily,2025-08-24
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-08-25T21:00:00Z,10971.0,CPLE_daily,2025-08-25
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-08-26T21:00:00Z,9105.0,CPLE_daily,2025-08-26
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-08-27T21:00:00Z,8636.0,CPLE_daily,2025-08-27
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-08-28T21:00:00Z,8627.0,CPLE_daily,2025-08-28
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-08-29T21:00:00Z,9446.0,CPLE_daily,2025-08-29
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-08-30T20:00:00Z,8670.0,CPLE_daily,2025-08-30
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-08-31T21:00:00Z,7943.0,CPLE_daily,2025-08-31
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-09-01T21:00:00Z,8068.0,CPLE_daily,2025-09-01
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-09-02T21:00:00Z,8456.0,CPLE_daily,2025-09-02
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-09-03T21:00:00Z,9002.0,CPLE_daily,2025-09-03
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-09-04T21:00:00Z,9624.0,CPLE_daily,2025-09-04
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-09-05T20:00:00Z,10571.0,CPLE_daily,2025-09-05
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-09-06T19:00:00Z,10523.0,CPLE_daily,2025-09-06
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-09-07T17:00:00Z,8031.0,CPLE_daily,2025-09-07
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-09-08T22:00:00Z,7956.0,CPLE_daily,2025-09-08
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-09-09T23:00:00Z,7497.0,CPLE_daily,2025-09-09
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-09-10T23:00:00Z,7623.0,CPLE_daily,2025-09-10
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-09-11T21:00:00Z,7978.0,CPLE_daily,2025-09-11
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-09-12T20:00:00Z,8319.0,CPLE_daily,2025-09-12
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-09-13T21:00:00Z,7717.0,CPLE_daily,2025-09-13
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-09-14T21:00:00Z,7246.0,CPLE_daily,2025-09-14
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-09-15T21:00:00Z,7985.0,CPLE_daily,2025-09-15
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-09-16T23:00:00Z,7175.0,CPLE_daily,2025-09-16
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-09-17T21:00:00Z,7923.0,CPLE_daily,2025-09-17
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-09-18T21:00:00Z,9300.0,CPLE_daily,2025-09-18
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-09-19T20:00:00Z,10049.0,CPLE_daily,2025-09-19
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-09-20T19:00:00Z,9379.0,CPLE_daily,2025-09-20
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-09-21T21:00:00Z,9043.0,CPLE_daily,2025-09-21
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-09-22T21:00:00Z,9096.0,CPLE_daily,2025-09-22
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-09-23T21:00:00Z,10238.0,CPLE_daily,2025-09-23
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-09-24T20:00:00Z,10678.0,CPLE_daily,2025-09-24
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-09-25T20:00:00Z,10872.0,CPLE_daily,2025-09-25
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-09-26T20:00:00Z,10491.0,CPLE_daily,2025-09-26
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-09-27T21:00:00Z,8338.0,CPLE_daily,2025-09-27
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-09-28T21:00:00Z,7885.0,CPLE_daily,2025-09-28
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-09-29T23:00:00Z,7628.0,CPLE_daily,2025-09-29
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-09-30T23:00:00Z,7368.0,CPLE_daily,2025-09-30
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-10-01T21:00:00Z,7358.0,CPLE_daily,2025-10-01
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-10-02T23:00:00Z,6943.0,CPLE_daily,2025-10-02
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-10-03T21:00:00Z,7120.0,CPLE_daily,2025-10-03
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-10-04T21:00:00Z,7541.0,CPLE_daily,2025-10-04
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-10-05T21:00:00Z,7945.0,CPLE_daily,2025-10-05
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-10-06T20:00:00Z,8242.0,CPLE_daily,2025-10-06
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-10-07T19:00:00Z,8360.0,CPLE_daily,2025-10-07
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-10-08T20:00:00Z,8191.0,CPLE_daily,2025-10-08
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-10-09T23:00:00Z,6764.0,CPLE_daily,2025-10-09
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-10-10T23:00:00Z,6263.0,CPLE_daily,2025-10-10
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-10-11T23:00:00Z,6188.0,CPLE_daily,2025-10-11
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-10-12T23:00:00Z,6476.0,CPLE_daily,2025-10-12
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-10-13T23:00:00Z,6821.0,CPLE_daily,2025-10-13
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-10-14T23:00:00Z,6846.0,CPLE_daily,2025-10-14
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-10-15T23:00:00Z,6843.0,CPLE_daily,2025-10-15
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-10-16T23:00:00Z,6422.0,CPLE_daily,2025-10-16
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-10-17T11:00:00Z,6254.0,CPLE_daily,2025-10-17
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-10-18T22:00:00Z,6381.0,CPLE_daily,2025-10-18
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-10-19T23:00:00Z,6957.0,CPLE_daily,2025-10-19
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-10-20T23:00:00Z,6699.0,CPLE_daily,2025-10-20
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-10-21T23:00:00Z,6797.0,CPLE_daily,2025-10-21
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-10-22T23:00:00Z,6726.0,CPLE_daily,2025-10-22
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-10-23T23:00:00Z,6545.0,CPLE_daily,2025-10-23
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-10-24T11:00:00Z,6436.0,CPLE_daily,2025-10-24
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-10-25T12:00:00Z,6283.0,CPLE_daily,2025-10-25
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-10-26T23:00:00Z,6330.0,CPLE_daily,2025-10-26
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-10-27T23:00:00Z,7060.0,CPLE_daily,2025-10-27
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-10-28T23:00:00Z,7300.0,CPLE_daily,2025-10-28
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-10-29T22:00:00Z,6943.0,CPLE_daily,2025-10-29
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-10-30T23:00:00Z,6586.0,CPLE_daily,2025-10-30
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-10-31T11:00:00Z,6978.0,CPLE_daily,2025-10-31
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-11-01T12:00:00Z,6871.0,CPLE_daily,2025-11-01
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-11-02T12:00:00Z,6871.0,CPLE_daily,2025-11-02
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-11-03T23:00:00Z,6860.0,CPLE_daily,2025-11-03
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-11-04T12:00:00Z,7164.0,CPLE_daily,2025-11-04
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-11-05T12:00:00Z,7546.0,CPLE_daily,2025-11-05
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-11-06T23:00:00Z,6652.0,CPLE_daily,2025-11-06
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-11-07T12:00:00Z,7098.0,CPLE_daily,2025-11-07
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-11-08T22:00:00Z,6341.0,CPLE_daily,2025-11-08
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-11-09T23:00:00Z,6854.0,CPLE_daily,2025-11-09
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-11-11T00:00:00Z,7895.0,CPLE_daily,2025-11-10
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-11-11T12:00:00Z,8921.0,CPLE_daily,2025-11-11
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-11-12T11:00:00Z,8729.0,CPLE_daily,2025-11-12
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-11-13T12:00:00Z,7723.0,CPLE_daily,2025-11-13
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-11-14T12:00:00Z,8796.0,CPLE_daily,2025-11-14
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-11-15T12:00:00Z,6547.0,CPLE_daily,2025-11-15
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-11-16T23:00:00Z,6433.0,CPLE_daily,2025-11-16
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-11-17T12:00:00Z,7666.0,CPLE_daily,2025-11-17
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-11-18T12:00:00Z,8711.0,CPLE_daily,2025-11-18
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-11-19T12:00:00Z,6749.0,CPLE_daily,2025-11-19
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-11-20T23:00:00Z,6866.0,CPLE_daily,2025-11-20
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-11-21T22:00:00Z,6583.0,CPLE_daily,2025-11-21
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-11-22T22:00:00Z,6494.0,CPLE_daily,2025-11-22
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-11-23T23:00:00Z,6429.0,CPLE_daily,2025-11-23
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-11-24T12:00:00Z,7330.0,CPLE_daily,2025-11-24
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-11-25T12:00:00Z,7084.0,CPLE_daily,2025-11-25
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-11-26T22:00:00Z,6702.0,CPLE_daily,2025-11-26
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-11-28T03:00:00Z,6939.0,CPLE_daily,2025-11-27
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-11-28T12:00:00Z,8960.0,CPLE_daily,2025-11-28
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-11-29T12:00:00Z,9832.0,CPLE_daily,2025-11-29
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-11-30T13:00:00Z,7910.0,CPLE_daily,2025-11-30
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-12-02T00:00:00Z,8570.0,CPLE_daily,2025-12-01
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-12-02T23:00:00Z,8313.0,CPLE_daily,2025-12-02
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-12-03T12:00:00Z,9844.0,CPLE_daily,2025-12-03
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-12-04T12:00:00Z,10502.0,CPLE_daily,2025-12-04
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-12-05T22:00:00Z,9141.0,CPLE_daily,2025-12-05
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-12-06T14:00:00Z,8809.0,CPLE_daily,2025-12-06
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-12-08T01:00:00Z,8852.0,CPLE_daily,2025-12-07
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-12-09T00:00:00Z,10417.0,CPLE_daily,2025-12-08
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-12-09T12:00:00Z,10815.0,CPLE_daily,2025-12-09
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-12-10T12:00:00Z,11661.0,CPLE_daily,2025-12-10
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-12-12T02:00:00Z,9616.0,CPLE_daily,2025-12-11
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-12-12T12:00:00Z,9951.0,CPLE_daily,2025-12-12
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-12-13T12:00:00Z,10689.0,CPLE_daily,2025-12-13
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-12-15T03:00:00Z,11610.0,CPLE_daily,2025-12-14
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-12-15T12:00:00Z,13924.0,CPLE_daily,2025-12-15
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-12-16T11:00:00Z,12532.0,CPLE_daily,2025-12-16
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-12-17T12:00:00Z,11394.0,CPLE_daily,2025-12-17
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-12-18T12:00:00Z,8584.0,CPLE_daily,2025-12-18
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-12-20T02:00:00Z,6986.0,CPLE_daily,2025-12-19
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-12-20T12:00:00Z,8926.0,CPLE_daily,2025-12-20
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-12-21T12:00:00Z,8913.0,CPLE_daily,2025-12-21
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-12-22T12:00:00Z,9749.0,CPLE_daily,2025-12-22
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-12-23T13:00:00Z,8618.0,CPLE_daily,2025-12-23
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-12-24T12:00:00Z,6610.0,CPLE_daily,2025-12-24
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-12-25T13:00:00Z,6460.0,CPLE_daily,2025-12-25
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-12-26T23:00:00Z,7168.0,CPLE_daily,2025-12-26
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-12-27T13:00:00Z,6598.0,CPLE_daily,2025-12-27
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-12-28T13:00:00Z,7579.0,CPLE_daily,2025-12-28
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-12-30T01:00:00Z,7461.0,CPLE_daily,2025-12-29
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-12-30T12:00:00Z,10172.0,CPLE_daily,2025-12-30
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2025-12-31T12:00:00Z,11279.0,CPLE_daily,2025-12-31
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-01-01T12:00:00Z,8380.0,CPLE_daily,2026-01-01
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-01-02T12:00:00Z,9471.0,CPLE_daily,2026-01-02
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-01-03T23:00:00Z,8437.0,CPLE_daily,2026-01-03
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-01-04T12:00:00Z,10027.0,CPLE_daily,2026-01-04
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-01-05T12:00:00Z,10230.0,CPLE_daily,2026-01-05
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-01-06T12:00:00Z,8442.0,CPLE_daily,2026-01-06
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-01-07T12:00:00Z,6957.0,CPLE_daily,2026-01-07
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-01-08T12:00:00Z,7806.0,CPLE_daily,2026-01-08
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-01-09T12:00:00Z,7401.0,CPLE_daily,2026-01-09
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-01-10T23:00:00Z,6453.0,CPLE_daily,2026-01-10
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-01-12T01:00:00Z,7874.0,CPLE_daily,2026-01-11
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-01-12T12:00:00Z,10777.0,CPLE_daily,2026-01-12
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-01-13T12:00:00Z,11308.0,CPLE_daily,2026-01-13
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-01-14T12:00:00Z,9002.0,CPLE_daily,2026-01-14
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-01-16T01:00:00Z,10646.0,CPLE_daily,2026-01-15
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-01-16T12:00:00Z,12182.0,CPLE_daily,2026-01-16
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-01-17T12:00:00Z,9579.0,CPLE_daily,2026-01-17
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-01-19T00:00:00Z,9135.0,CPLE_daily,2026-01-18
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-01-19T12:00:00Z,11578.0,CPLE_daily,2026-01-19
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-01-20T12:00:00Z,12085.0,CPLE_daily,2026-01-20
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-01-21T12:00:00Z,12682.0,CPLE_daily,2026-01-21
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-01-22T12:00:00Z,8560.0,CPLE_daily,2026-01-22
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-01-24T01:00:00Z,8267.0,CPLE_daily,2026-01-23
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-01-24T23:00:00Z,12110.0,CPLE_daily,2026-01-24
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-01-25T14:00:00Z,12335.0,CPLE_daily,2026-01-25
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-01-27T02:00:00Z,11260.0,CPLE_daily,2026-01-26
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-01-27T12:00:00Z,13920.0,CPLE_daily,2026-01-27
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-01-28T12:00:00Z,12427.0,CPLE_daily,2026-01-28
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-01-29T12:00:00Z,12768.0,CPLE_daily,2026-01-29
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-01-30T12:00:00Z,13360.0,CPLE_daily,2026-01-30
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-02-01T01:00:00Z,14329.0,CPLE_daily,2026-01-31
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-02-01T05:00:00Z,13998.0,CPLE_daily,2026-02-01
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-02-02T12:00:00Z,13987.0,CPLE_daily,2026-02-02
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-02-03T12:00:00Z,12754.0,CPLE_daily,2026-02-03
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-02-05T00:00:00Z,9524.0,CPLE_daily,2026-02-04
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-02-05T13:00:00Z,11302.0,CPLE_daily,2026-02-05
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-02-06T12:00:00Z,13239.0,CPLE_daily,2026-02-06
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-02-08T02:00:00Z,10812.0,CPLE_daily,2026-02-07
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-02-08T12:00:00Z,12337.0,CPLE_daily,2026-02-08
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-02-09T12:00:00Z,13463.0,CPLE_daily,2026-02-09
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-02-10T12:00:00Z,11623.0,CPLE_daily,2026-02-10
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-02-12T01:00:00Z,7308.0,CPLE_daily,2026-02-11
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-02-12T12:00:00Z,9804.0,CPLE_daily,2026-02-12
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-02-13T12:00:00Z,10785.0,CPLE_daily,2026-02-13
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-02-14T12:00:00Z,11291.0,CPLE_daily,2026-02-14
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-02-15T23:00:00Z,7530.0,CPLE_daily,2026-02-15
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-02-17T01:00:00Z,8052.0,CPLE_daily,2026-02-16
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-02-17T12:00:00Z,9932.0,CPLE_daily,2026-02-17
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-02-18T12:00:00Z,7119.0,CPLE_daily,2026-02-18
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-02-20T00:00:00Z,6685.0,CPLE_daily,2026-02-19
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-02-20T23:00:00Z,6426.0,CPLE_daily,2026-02-20
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-02-21T23:00:00Z,6456.0,CPLE_daily,2026-02-21
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-02-23T01:00:00Z,9068.0,CPLE_daily,2026-02-22
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-02-23T12:00:00Z,10915.0,CPLE_daily,2026-02-23
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-02-24T12:00:00Z,11507.0,CPLE_daily,2026-02-24
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-02-25T12:00:00Z,8905.0,CPLE_daily,2026-02-25
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-02-26T23:00:00Z,7203.0,CPLE_daily,2026-02-26
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-02-27T23:00:00Z,7457.0,CPLE_daily,2026-02-27
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-02-28T13:00:00Z,7078.0,CPLE_daily,2026-02-28
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-03-01T12:00:00Z,6948.0,CPLE_daily,2026-03-01
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-03-02T23:00:00Z,7745.0,CPLE_daily,2026-03-02
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-03-03T13:00:00Z,7660.0,CPLE_daily,2026-03-03
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-03-04T12:00:00Z,6977.0,CPLE_daily,2026-03-04
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-03-06T00:00:00Z,6859.0,CPLE_daily,2026-03-05
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-03-06T22:00:00Z,7091.0,CPLE_daily,2026-03-06
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-03-07T22:00:00Z,6902.0,CPLE_daily,2026-03-07
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-03-08T23:00:00Z,6808.0,CPLE_daily,2026-03-08
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-03-09T23:00:00Z,7207.0,CPLE_daily,2026-03-09
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-03-10T22:00:00Z,7626.0,CPLE_daily,2026-03-10
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-03-11T21:00:00Z,8065.0,CPLE_daily,2026-03-11
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-03-13T00:00:00Z,6988.0,CPLE_daily,2026-03-12
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-03-13T11:00:00Z,9039.0,CPLE_daily,2026-03-13
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-03-14T12:00:00Z,6277.0,CPLE_daily,2026-03-14
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-03-16T00:00:00Z,6270.0,CPLE_daily,2026-03-15
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-03-16T23:00:00Z,6477.0,CPLE_daily,2026-03-16
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-03-17T11:00:00Z,8583.0,CPLE_daily,2026-03-17
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-03-18T11:00:00Z,9741.0,CPLE_daily,2026-03-18
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-03-19T11:00:00Z,9324.0,CPLE_daily,2026-03-19
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-03-20T11:00:00Z,8564.0,CPLE_daily,2026-03-20
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-03-21T22:00:00Z,6247.0,CPLE_daily,2026-03-21
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-03-22T22:00:00Z,7638.0,CPLE_daily,2026-03-22
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-03-23T21:00:00Z,7896.0,CPLE_daily,2026-03-23
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-03-25T00:00:00Z,7200.0,CPLE_daily,2026-03-24
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-03-25T11:00:00Z,8465.0,CPLE_daily,2026-03-25
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-03-27T00:00:00Z,7013.0,CPLE_daily,2026-03-26
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-03-27T21:00:00Z,8021.0,CPLE_daily,2026-03-27
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-03-29T00:00:00Z,6293.0,CPLE_daily,2026-03-28
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-03-29T11:00:00Z,7729.0,CPLE_daily,2026-03-29
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-03-30T11:00:00Z,6705.0,CPLE_daily,2026-03-30
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-03-31T22:00:00Z,7208.0,CPLE_daily,2026-03-31
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-04-01T21:00:00Z,7822.0,CPLE_daily,2026-04-01
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-04-02T19:00:00Z,7610.0,CPLE_daily,2026-04-02
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-04-03T21:00:00Z,7378.0,CPLE_daily,2026-04-03
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-04-04T21:00:00Z,7635.0,CPLE_daily,2026-04-04
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-04-05T18:00:00Z,6674.0,CPLE_daily,2026-04-05
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-04-07T00:00:00Z,6205.0,CPLE_daily,2026-04-06
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-04-08T00:00:00Z,6331.0,CPLE_daily,2026-04-07
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-04-09T00:00:00Z,6631.0,CPLE_daily,2026-04-08
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-04-09T11:00:00Z,7450.0,CPLE_daily,2026-04-09
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-04-10T11:00:00Z,6489.0,CPLE_daily,2026-04-10
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-04-11T22:00:00Z,6972.0,CPLE_daily,2026-04-11
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-04-12T22:00:00Z,7371.0,CPLE_daily,2026-04-12
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-04-13T21:00:00Z,7828.0,CPLE_daily,2026-04-13
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-04-14T21:00:00Z,8337.0,CPLE_daily,2026-04-14
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-04-15T21:00:00Z,8976.0,CPLE_daily,2026-04-15
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-04-16T21:00:00Z,9048.0,CPLE_daily,2026-04-16
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-04-17T19:00:00Z,8763.0,CPLE_daily,2026-04-17
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-04-18T21:00:00Z,8929.0,CPLE_daily,2026-04-18
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-04-20T00:00:00Z,6014.0,CPLE_daily,2026-04-19
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-04-21T00:00:00Z,6352.0,CPLE_daily,2026-04-20
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-04-22T00:00:00Z,6393.0,CPLE_daily,2026-04-21
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-04-22T22:00:00Z,7230.0,CPLE_daily,2026-04-22
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-04-23T22:00:00Z,8469.0,CPLE_daily,2026-04-23
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-04-24T21:00:00Z,8658.0,CPLE_daily,2026-04-24
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-04-25T20:00:00Z,8454.0,CPLE_daily,2026-04-25
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-04-27T00:00:00Z,6122.0,CPLE_daily,2026-04-26
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-04-28T00:00:00Z,6502.0,CPLE_daily,2026-04-27
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-04-29T00:00:00Z,6575.0,CPLE_daily,2026-04-28
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-04-30T00:00:00Z,7119.0,CPLE_daily,2026-04-29
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-05-01T00:00:00Z,6610.0,CPLE_daily,2026-04-30
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-05-02T00:00:00Z,5992.0,CPLE_daily,2026-05-01
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-05-03T00:00:00Z,5954.0,CPLE_daily,2026-05-02
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-05-04T00:00:00Z,6084.0,CPLE_daily,2026-05-03
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-05-05T00:00:00Z,6928.0,CPLE_daily,2026-05-04
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-05-05T21:00:00Z,7468.0,CPLE_daily,2026-05-05
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-05-06T23:00:00Z,7656.0,CPLE_daily,2026-05-06
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-05-07T15:00:00Z,6635.0,CPLE_daily,2026-05-07
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-05-08T21:00:00Z,6275.0,CPLE_daily,2026-05-08
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-05-10T00:00:00Z,6367.0,CPLE_daily,2026-05-09
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-05-10T22:00:00Z,8086.0,CPLE_daily,2026-05-10
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-05-11T16:00:00Z,6609.0,CPLE_daily,2026-05-11
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-05-13T00:00:00Z,6485.0,CPLE_daily,2026-05-12
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-05-13T22:00:00Z,7402.0,CPLE_daily,2026-05-13
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-05-14T21:00:00Z,6877.0,CPLE_daily,2026-05-14
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-05-15T22:00:00Z,6650.0,CPLE_daily,2026-05-15
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-05-16T22:00:00Z,7873.0,CPLE_daily,2026-05-16
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-05-17T21:00:00Z,9731.0,CPLE_daily,2026-05-17
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-05-18T21:00:00Z,10753.0,CPLE_daily,2026-05-18
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-05-19T21:00:00Z,10654.0,CPLE_daily,2026-05-19
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-05-20T21:00:00Z,10584.0,CPLE_daily,2026-05-20
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-05-21T21:00:00Z,10576.0,CPLE_daily,2026-05-21
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-05-22T21:00:00Z,7561.0,CPLE_daily,2026-05-22
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-05-23T21:00:00Z,7104.0,CPLE_daily,2026-05-23
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-05-24T21:00:00Z,8072.0,CPLE_daily,2026-05-24
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-05-25T21:00:00Z,8214.0,CPLE_daily,2026-05-25
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-05-26T20:00:00Z,10215.0,CPLE_daily,2026-05-26
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-05-27T21:00:00Z,10146.0,CPLE_daily,2026-05-27
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-05-28T21:00:00Z,10312.0,CPLE_daily,2026-05-28
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-05-29T21:00:00Z,9426.0,CPLE_daily,2026-05-29
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-05-30T21:00:00Z,9064.0,CPLE_daily,2026-05-30
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-05-31T21:00:00Z,7753.0,CPLE_daily,2026-05-31
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-06-01T20:00:00Z,8970.0,CPLE_daily,2026-06-01
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-06-02T22:00:00Z,7285.0,CPLE_daily,2026-06-02
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-06-03T22:00:00Z,7960.0,CPLE_daily,2026-06-03
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-06-04T21:00:00Z,9319.0,CPLE_daily,2026-06-04
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-06-05T21:00:00Z,10414.0,CPLE_daily,2026-06-05
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-06-06T21:00:00Z,10039.0,CPLE_daily,2026-06-06
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-06-07T21:00:00Z,10694.0,CPLE_daily,2026-06-07
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-06-08T19:00:00Z,11304.0,CPLE_daily,2026-06-08
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-06-09T21:00:00Z,10418.0,CPLE_daily,2026-06-09
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-06-10T21:00:00Z,11269.0,CPLE_daily,2026-06-10
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-06-11T20:00:00Z,12111.0,CPLE_daily,2026-06-11
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-06-12T20:00:00Z,12686.0,CPLE_daily,2026-06-12
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-06-13T19:00:00Z,11723.0,CPLE_daily,2026-06-13
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-06-14T20:00:00Z,11722.0,CPLE_daily,2026-06-14
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-06-15T21:00:00Z,10891.0,CPLE_daily,2026-06-15
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-06-16T20:00:00Z,9272.0,CPLE_daily,2026-06-16
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-06-17T21:00:00Z,10927.0,CPLE_daily,2026-06-17
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-06-18T19:00:00Z,12055.0,CPLE_daily,2026-06-18
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-06-19T21:00:00Z,10348.0,CPLE_daily,2026-06-19
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-06-20T21:00:00Z,9714.0,CPLE_daily,2026-06-20
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-06-21T21:00:00Z,10916.0,CPLE_daily,2026-06-21
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-06-22T21:00:00Z,12349.0,CPLE_daily,2026-06-22
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-06-23T21:00:00Z,10241.0,CPLE_daily,2026-06-23
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-06-24T21:00:00Z,9795.0,CPLE_daily,2026-06-24
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-06-25T22:00:00Z,10640.0,CPLE_daily,2026-06-25
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-06-26T18:00:00Z,10750.0,CPLE_daily,2026-06-26
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-06-27T18:00:00Z,10569.0,CPLE_daily,2026-06-27
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-06-28T20:00:00Z,10870.0,CPLE_daily,2026-06-28
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-06-29T22:00:00Z,10863.0,CPLE_daily,2026-06-29
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-06-30T21:00:00Z,11369.0,CPLE_daily,2026-06-30
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-07-01T21:00:00Z,11973.0,CPLE_daily,2026-07-01
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-07-02T21:00:00Z,12203.0,CPLE_daily,2026-07-02
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-07-03T21:00:00Z,12472.0,CPLE_daily,2026-07-03
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-07-04T21:00:00Z,12219.0,CPLE_daily,2026-07-04
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-07-05T19:00:00Z,11818.0,CPLE_daily,2026-07-05
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-07-06T19:00:00Z,11933.0,CPLE_daily,2026-07-06
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-07-07T19:00:00Z,11753.0,CPLE_daily,2026-07-07
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-07-08T20:00:00Z,12190.0,CPLE_daily,2026-07-08
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-07-09T21:00:00Z,12427.0,CPLE_daily,2026-07-09
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-07-10T19:00:00Z,12349.0,CPLE_daily,2026-07-10
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-07-11T20:00:00Z,11516.0,CPLE_daily,2026-07-11
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-07-12T20:00:00Z,11024.0,CPLE_daily,2026-07-12
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-07-13T20:00:00Z,9535.0,CPLE_daily,2026-07-13
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-07-14T21:00:00Z,10825.0,CPLE_daily,2026-07-14
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-07-15T21:00:00Z,11879.0,CPLE_daily,2026-07-15
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-07-16T21:00:00Z,12410.0,CPLE_daily,2026-07-16
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-07-17T19:00:00Z,12688.0,CPLE_daily,2026-07-17
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-07-18T21:00:00Z,12398.0,CPLE_daily,2026-07-18
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-07-19T20:00:00Z,11913.0,CPLE_daily,2026-07-19
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-07-20T18:00:00Z,11693.0,CPLE_daily,2026-07-20
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-07-21T21:00:00Z,11898.0,CPLE_daily,2026-07-21
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-07-22T20:00:00Z,12173.0,CPLE_daily,2026-07-22
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-07-23T17:00:00Z,8599.0,CPLE_daily,2026-07-23
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-07-24T19:00:00Z,8129.0,CPLE_daily,2026-07-24
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-07-25T22:00:00Z,7360.0,CPLE_daily,2026-07-25
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-07-26T22:00:00Z,9471.0,CPLE_daily,2026-07-26
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-07-27T20:00:00Z,10972.0,CPLE_daily,2026-07-27
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-07-28T21:00:00Z,11197.0,CPLE_daily,2026-07-28
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-07-29T21:00:00Z,11441.0,CPLE_daily,2026-07-29
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-07-30T21:00:00Z,10643.0,CPLE_daily,2026-07-30
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-07-31T21:00:00Z,10953.0,CPLE_daily,2026-07-31
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-08-01T21:00:00Z,10713.0,CPLE_daily,2026-08-01
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-08-02T21:00:00Z,10308.0,CPLE_daily,2026-08-02
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-08-03T21:00:00Z,10951.0,CPLE_daily,2026-08-03
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-08-04T22:00:00Z,9708.0,CPLE_daily,2026-08-04
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-08-05T21:00:00Z,11269.0,CPLE_daily,2026-08-05
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-08-06T19:00:00Z,11602.0,CPLE_daily,2026-08-06
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-08-07T19:00:00Z,11481.0,CPLE_daily,2026-08-07
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-08-08T20:00:00Z,11269.0,CPLE_daily,2026-08-08
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-08-09T21:00:00Z,11976.0,CPLE_daily,2026-08-09
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-08-10T18:00:00Z,11681.0,CPLE_daily,2026-08-10
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-08-11T20:00:00Z,12235.0,CPLE_daily,2026-08-11
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-08-12T21:00:00Z,11663.0,CPLE_daily,2026-08-12
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-08-13T21:00:00Z,12134.0,CPLE_daily,2026-08-13
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-08-14T20:00:00Z,12659.0,CPLE_daily,2026-08-14
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-08-15T21:00:00Z,11697.0,CPLE_daily,2026-08-15
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-08-16T19:00:00Z,11231.0,CPLE_daily,2026-08-16
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-08-17T21:00:00Z,12878.0,CPLE_daily,2026-08-17
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-08-18T20:00:00Z,12754.0,CPLE_daily,2026-08-18
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-08-19T21:00:00Z,12604.0,CPLE_daily,2026-08-19
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-08-20T17:00:00Z,12025.0,CPLE_daily,2026-08-20
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-08-21T17:00:00Z,10080.0,CPLE_daily,2026-08-21
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-08-22T21:00:00Z,9773.0,CPLE_daily,2026-08-22
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-08-23T21:00:00Z,10716.0,CPLE_daily,2026-08-23
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-08-24T20:00:00Z,10812.0,CPLE_daily,2026-08-24
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-08-25T21:00:00Z,10581.0,CPLE_daily,2026-08-25
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-08-26T21:00:00Z,11021.0,CPLE_daily,2026-08-26
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-08-27T19:00:00Z,10554.0,CPLE_daily,2026-08-27
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-08-28T19:00:00Z,10374.0,CPLE_daily,2026-08-28
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-08-29T20:00:00Z,8785.0,CPLE_daily,2026-08-29
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-08-30T21:00:00Z,10008.0,CPLE_daily,2026-08-30
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-08-31T21:00:00Z,11905.0,CPLE_daily,2026-08-31
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-09-01T21:00:00Z,12511.0,CPLE_daily,2026-09-01
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-09-02T20:00:00Z,12621.0,CPLE_daily,2026-09-02
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-09-03T20:00:00Z,12568.0,CPLE_daily,2026-09-03
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-09-04T19:00:00Z,12554.0,CPLE_daily,2026-09-04
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-09-05T18:00:00Z,11976.0,CPLE_daily,2026-09-05
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-09-06T18:00:00Z,9161.0,CPLE_daily,2026-09-06
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-09-07T21:00:00Z,9640.0,CPLE_daily,2026-09-07
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-09-08T21:00:00Z,9980.0,CPLE_daily,2026-09-08
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-09-09T21:00:00Z,10433.0,CPLE_daily,2026-09-09
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-09-10T20:00:00Z,11570.0,CPLE_daily,2026-09-10
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-09-11T19:00:00Z,11966.0,CPLE_daily,2026-09-11
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-09-12T20:00:00Z,10347.0,CPLE_daily,2026-09-12
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-09-13T21:00:00Z,11219.0,CPLE_daily,2026-09-13
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-09-14T20:00:00Z,11891.0,CPLE_daily,2026-09-14
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-09-15T21:00:00Z,9803.0,CPLE_daily,2026-09-15
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-09-16T21:00:00Z,10030.0,CPLE_daily,2026-09-16
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-09-17T21:00:00Z,10810.0,CPLE_daily,2026-09-17
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-09-18T19:00:00Z,11422.0,CPLE_daily,2026-09-18
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-09-19T21:00:00Z,10019.0,CPLE_daily,2026-09-19
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-09-20T21:00:00Z,10273.0,CPLE_daily,2026-09-20
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-09-21T20:00:00Z,11497.0,CPLE_daily,2026-09-21
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-09-22T20:00:00Z,9454.0,CPLE_daily,2026-09-22
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-09-23T23:00:00Z,7022.0,CPLE_daily,2026-09-23
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-09-24T23:00:00Z,6540.0,CPLE_daily,2026-09-24
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-09-25T23:00:00Z,6434.0,CPLE_daily,2026-09-25
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-09-26T22:00:00Z,6630.0,CPLE_daily,2026-09-26
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-09-27T21:00:00Z,7288.0,CPLE_daily,2026-09-27
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-09-28T21:00:00Z,8184.0,CPLE_daily,2026-09-28
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-09-29T21:00:00Z,8635.0,CPLE_daily,2026-09-29
+eia930_ba_demand_hourly,eia930:CPLE,"demand_mw (the day's busiest hour, Eastern day)",2026-09-30T21:00:00Z,9350.0,CPLE_daily,2026-09-30
+eia930_ba_demand_hourly,eia930:CPLW,demand_mw,2026-02-02T13:00:00Z,1261.0,CPLW_w,CPLW
+eia930_ba_demand_hourly,eia930:CPLW,demand_mw,2026-07-02T21:00:00Z,884.0,CPLW_s,CPLW
+eia930_ba_demand_hourly,eia930:DOPD,demand_mw,2026-01-26T15:00:00Z,432.0,DOPD_w,DOPD
+eia930_ba_demand_hourly,eia930:DOPD,demand_mw,2026-07-22T23:00:00Z,384.0,DOPD_s,DOPD
+eia930_ba_demand_hourly,eia930:DUK,demand_mw,2026-01-27T13:00:00Z,22186.0,DUK_w,DUK
+eia930_ba_demand_hourly,eia930:DUK,demand_mw,2026-08-17T20:00:00Z,22348.0,DUK_s,DUK
+eia930_ba_demand_hourly,eia930:EPE,demand_mw,2026-01-27T02:00:00Z,1165.0,EPE_w,EPE
+eia930_ba_demand_hourly,eia930:EPE,demand_mw,2026-07-31T22:00:00Z,2541.0,EPE_s,EPE
+eia930_ba_demand_hourly,eia930:ERCO,demand_mw,2026-01-26T14:00:00Z,75599.0,ERCO_w,ERCO
+eia930_ba_demand_hourly,eia930:ERCO,demand_mw,2026-07-22T22:00:00Z,91075.0,ERCO_s,ERCO
+eia930_ba_demand_hourly,eia930:FMPP,demand_mw,2026-02-02T12:00:00Z,3723.0,FMPP_w,FMPP
+eia930_ba_demand_hourly,eia930:FMPP,demand_mw,2026-07-08T19:00:00Z,3742.0,FMPP_s,FMPP
+eia930_ba_demand_hourly,eia930:FPC,demand_mw,2026-02-01T13:00:00Z,13012.0,FPC_w,FPC
+eia930_ba_demand_hourly,eia930:FPC,demand_mw,2026-07-09T21:00:00Z,12586.0,FPC_s,FPC
+eia930_ba_demand_hourly,eia930:FPL,demand_mw,2026-02-02T12:00:00Z,26647.0,FPL_w,FPL
+eia930_ba_demand_hourly,eia930:FPL,demand_mw,2026-08-17T20:00:00Z,29959.0,FPL_s,FPL
+eia930_ba_demand_hourly,eia930:GCPD,demand_mw,2026-02-20T14:00:00Z,884.0,GCPD_w,GCPD
+eia930_ba_demand_hourly,eia930:GCPD,demand_mw,2026-07-15T22:00:00Z,1020.0,GCPD_s,GCPD
+eia930_ba_demand_hourly,eia930:GVL,demand_mw,2026-02-02T12:00:00Z,443.0,GVL_w,GVL
+eia930_ba_demand_hourly,eia930:GVL,demand_mw,2026-08-18T20:00:00Z,486.0,GVL_s,GVL
+eia930_ba_demand_hourly,eia930:HST,demand_mw,2026-02-28T20:00:00Z,98.0,HST_w,HST
+eia930_ba_demand_hourly,eia930:HST,demand_mw,2026-08-18T22:00:00Z,137.0,HST_s,HST
+eia930_ba_demand_hourly,eia930:IID,demand_mw,2026-02-27T23:00:00Z,601.0,IID_w,IID
+eia930_ba_demand_hourly,eia930:IID,demand_mw,2026-07-25T00:00:00Z,1126.0,IID_s,IID
+eia930_ba_demand_hourly,eia930:IPCO,demand_mw,2026-01-26T14:00:00Z,2699.0,IPCO_w,IPCO
+eia930_ba_demand_hourly,eia930:IPCO,demand_mw,2026-07-20T23:00:00Z,4121.0,IPCO_s,IPCO
+eia930_ba_demand_hourly,eia930:ISNE,demand_mw,2026-01-25T18:00:00Z,20279.0,ISNE_w,ISNE
+eia930_ba_demand_hourly,eia930:ISNE,demand_mw,2026-07-02T22:00:00Z,25289.0,ISNE_s,ISNE
+eia930_ba_demand_hourly,eia930:JEA,demand_mw,2026-02-01T13:00:00Z,3079.0,JEA_w,JEA
+eia930_ba_demand_hourly,eia930:JEA,demand_mw,2026-08-19T20:00:00Z,2861.0,JEA_s,JEA
+eia930_ba_demand_hourly,eia930:LDWP,demand_mw,2026-02-28T00:00:00Z,3984.0,LDWP_w,LDWP
+eia930_ba_demand_hourly,eia930:LDWP,demand_mw,2026-09-10T00:00:00Z,6331.0,LDWP_s,LDWP
+eia930_ba_demand_hourly,eia930:LGEE,demand_mw,2026-01-27T13:00:00Z,7211.0,LGEE_w,LGEE
+eia930_ba_demand_hourly,eia930:LGEE,demand_mw,2026-09-03T19:00:00Z,7581.0,LGEE_s,LGEE
+eia930_ba_demand_hourly,eia930:MISO,demand_mw,2026-01-27T13:00:00Z,101013.0,MISO_w,MISO
+eia930_ba_demand_hourly,eia930:MISO,demand_mw,2026-06-30T21:00:00Z,121514.0,MISO_s,MISO
+eia930_ba_demand_hourly,eia930:NEVP,demand_mw,2026-01-09T02:00:00Z,4941.0,NEVP_w,NEVP
+eia930_ba_demand_hourly,eia930:NEVP,demand_mw,2026-08-08T23:00:00Z,9806.0,NEVP_s,NEVP
+eia930_ba_demand_hourly,eia930:NWMT,demand_mw,2026-01-23T14:00:00Z,1907.0,NWMT_w,NWMT
+eia930_ba_demand_hourly,eia930:NWMT,demand_mw,2026-07-24T22:00:00Z,2106.0,NWMT_s,NWMT
+eia930_ba_demand_hourly,eia930:NYIS,demand_mw,2026-02-07T23:00:00Z,24317.0,NYIS_w,NYIS
+eia930_ba_demand_hourly,eia930:NYIS,demand_mw,2026-07-02T22:00:00Z,31097.0,NYIS_s,NYIS
+eia930_ba_demand_hourly,eia930:PACE,demand_mw,2025-12-30T15:00:00Z,7270.0,PACE_w,PACE
+eia930_ba_demand_hourly,eia930:PACE,demand_mw,2026-07-20T22:00:00Z,10173.0,PACE_s,PACE
+eia930_ba_demand_hourly,eia930:PACW,demand_mw,2026-01-22T15:00:00Z,3540.0,PACW_w,PACW
+eia930_ba_demand_hourly,eia930:PACW,demand_mw,2026-08-07T00:00:00Z,3746.0,PACW_s,PACW
+eia930_ba_demand_hourly,eia930:PGE,demand_mw,2026-01-22T15:00:00Z,3673.0,PGE_w,PGE
+eia930_ba_demand_hourly,eia930:PGE,demand_mw,2026-07-22T01:00:00Z,4412.0,PGE_s,PGE
+eia930_ba_demand_hourly,eia930:PJM,demand_mw,2026-01-29T12:00:00Z,139410.0,PJM_w,PJM
+eia930_ba_demand_hourly,eia930:PJM,demand_mw,2026-07-02T21:00:00Z,162648.0,PJM_s,PJM
+eia930_ba_demand_hourly,eia930:PNM,demand_mw,2026-01-27T03:00:00Z,2095.0,PNM_w,PNM
+eia930_ba_demand_hourly,eia930:PNM,demand_mw,2026-07-27T21:00:00Z,2951.0,PNM_s,PNM
+eia930_ba_demand_hourly,eia930:PSCO,demand_mw,2026-01-26T14:00:00Z,7156.0,PSCO_w,PSCO
+eia930_ba_demand_hourly,eia930:PSCO,demand_mw,2026-07-21T22:00:00Z,10201.0,PSCO_s,PSCO
+eia930_ba_demand_hourly,eia930:PSEI,demand_mw,2026-01-26T16:00:00Z,4435.0,PSEI_w,PSEI
+eia930_ba_demand_hourly,eia930:PSEI,demand_mw,2026-07-23T00:00:00Z,4120.0,PSEI_s,PSEI
+eia930_ba_demand_hourly,eia930:SC,demand_mw,2026-02-01T13:00:00Z,5578.0,SC_w,SC
+eia930_ba_demand_hourly,eia930:SC,demand_mw,2026-08-17T22:00:00Z,5256.0,SC_s,SC
+eia930_ba_demand_hourly,eia930:SCEG,demand_mw,2026-01-27T12:00:00Z,4810.0,SCEG_w,SCEG
+eia930_ba_demand_hourly,eia930:SCEG,demand_mw,2026-08-17T21:00:00Z,5096.0,SCEG_s,SCEG
+eia930_ba_demand_hourly,eia930:SCL,demand_mw,2026-01-26T16:00:00Z,1703.0,SCL_w,SCL
+eia930_ba_demand_hourly,eia930:SCL,demand_mw,2026-07-22T23:00:00Z,1402.0,SCL_s,SCL
+eia930_ba_demand_hourly,eia930:SEC,demand_mw,2026-01-16T12:00:00Z,607.0,SEC_w,SEC
+eia930_ba_demand_hourly,eia930:SEC,demand_mw,2026-07-28T20:00:00Z,498.0,SEC_s,SEC
+eia930_ba_demand_hourly,eia930:SOCO,demand_mw,2026-01-27T12:00:00Z,47809.0,SOCO_w,SOCO
+eia930_ba_demand_hourly,eia930:SOCO,demand_mw,2026-08-17T20:00:00Z,47656.0,SOCO_s,SOCO
+eia930_ba_demand_hourly,eia930:SRP,demand_mw,2026-02-28T23:00:00Z,4476.0,SRP_w,SRP
+eia930_ba_demand_hourly,eia930:SRP,demand_mw,2026-07-25T01:00:00Z,8987.0,SRP_s,SRP
+eia930_ba_demand_hourly,eia930:SWPP,demand_mw,2026-01-20T13:00:00Z,49924.0,SWPP_w,SWPP
+eia930_ba_demand_hourly,eia930:SWPP,demand_mw,2026-07-27T21:00:00Z,57964.0,SWPP_s,SWPP
+eia930_ba_demand_hourly,eia930:TAL,demand_mw,2026-02-01T13:00:00Z,620.0,TAL_w,TAL
+eia930_ba_demand_hourly,eia930:TAL,demand_mw,2026-08-18T19:00:00Z,629.0,TAL_s,TAL
+eia930_ba_demand_hourly,eia930:TEC,demand_mw,2026-02-02T12:00:00Z,4384.0,TEC_w,TEC
+eia930_ba_demand_hourly,eia930:TEC,demand_mw,2026-07-09T20:00:00Z,4605.0,TEC_s,TEC
+eia930_ba_demand_hourly,eia930:TEPC,demand_mw,2026-01-26T14:00:00Z,1892.0,TEPC_w,TEPC
+eia930_ba_demand_hourly,eia930:TEPC,demand_mw,2026-07-25T00:00:00Z,3416.0,TEPC_s,TEPC
+eia930_ba_demand_hourly,eia930:TIDC,demand_mw,2025-12-16T01:00:00Z,367.0,TIDC_w,TIDC
+eia930_ba_demand_hourly,eia930:TIDC,demand_mw,2026-08-04T01:00:00Z,675.0,TIDC_s,TIDC
+eia930_ba_demand_hourly,eia930:TPWR,demand_mw,2026-01-26T16:00:00Z,843.0,TPWR_w,TPWR
+eia930_ba_demand_hourly,eia930:TPWR,demand_mw,2026-07-22T22:00:00Z,702.0,TPWR_s,TPWR
+eia930_ba_demand_hourly,eia930:TVA,demand_mw,2026-01-27T12:00:00Z,32685.0,TVA_w,TVA
+eia930_ba_demand_hourly,eia930:TVA,demand_mw,2026-09-03T20:00:00Z,33092.0,TVA_s,TVA
+eia930_ba_demand_hourly,eia930:WALC,demand_mw,2026-01-20T14:00:00Z,1196.0,WALC_w,WALC
+eia930_ba_demand_hourly,eia930:WALC,demand_mw,2026-07-25T01:00:00Z,1865.0,WALC_s,WALC

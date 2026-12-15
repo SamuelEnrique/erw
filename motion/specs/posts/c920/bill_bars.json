@@ -1,0 +1,80 @@
+{
+ "id": "bill_bars",
+ "kind": "bars",
+ "title": "An Ohio household's electricity bill rose 13% this year; the US average 7.8%",
+ "titleLines": 3,
+ "source": "Source: EIA, monthly retail sales of electricity (Form EIA-861M), via ERW (eia_retail_electricity_prices, eia_retail_sales_monthly). Average home bill: price times use over household accounts, January to September. Dollars of each year.",
+ "rows": [
+  {
+   "label": "US 2025",
+   "value": 155.47,
+   "display": "$155.47",
+   "tone": "mark",
+   "tick": true,
+   "name": "US, 2025"
+  },
+  {
+   "label": "US 2026",
+   "value": 167.61,
+   "display": "$167.61",
+   "tone": "ink",
+   "tick": true,
+   "name": "US, 2026"
+  },
+  {
+   "label": "Ohio 2025",
+   "value": 150.24,
+   "display": "$150.24",
+   "tone": "mark",
+   "tick": true,
+   "name": "Ohio, 2025"
+  },
+  {
+   "label": "Ohio 2026",
+   "value": 169.7,
+   "display": "$169.70",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "Ohio, 2026"
+  }
+ ],
+ "yMax": 200,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 50,
+   "label": "$50"
+  },
+  {
+   "v": 100,
+   "label": "$100"
+  },
+  {
+   "v": 150,
+   "label": "$150"
+  }
+ ],
+ "ticker": {
+  "prefix": "$",
+  "decimals": 2,
+  "suffix": "",
+  "series": 0,
+  "words": "a month, the average household's bill,\nJanuary to September,"
+ },
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 3,
+   "tickerIn": true
+  }
+ },
+ "facts": {
+  "question": "q48"
+ },
+ "frames": 300
+}

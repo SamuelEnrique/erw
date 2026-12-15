@@ -137,3 +137,92 @@ The brief allows at most eight. Six are kept: the three that passed the reader p
 ### The top three, with films
 
 The map, Easter and gasoline: the three findings for everyone, each with two chart types, square and Reels, with thumbnails. The checks are in `docs/state/c920/posts/film_checks.md`.
+
+---
+
+# Part E: the next twenty (q41 to q60), scored and kept (session 25001, 15 December 2026)
+
+Questions: `questions_20.md` (written before any table was opened). Answers: `answers/build20.py`, `answers20.json`, each `qNN.csv`, `.py` and `.do`; 18 answered, 2 refused by name. Route 2 (`answers/count_csv20.py`, the csv module alone) recounts 91 figures, 0 differ. Reader round Y3: `docs/reviews/yearend-2026-12-15/round_y3.md` (nine readers, twelve posts, three of them controls; valid: Thanksgiving 3 of 3, the negative control 0 of 3).
+
+## The 20 answers
+
+| Q | Finding, short | Q | C | B | P | O | T | To panel? | Panel (Y3) |
+|---|---|---|---|---|---|---|---|---|---|
+| q41 | no winter peak yet: busiest day since 1 November 7% below last December's | y | n | part | n | y | y | no: "not yet" is a non-event | |
+| q42 | winter peaks at 8 am Eastern on 35 of 85 days; summer at 5 or 6 pm every day | y | n | y | part | part | y | yes | T9: dead (0 of 9 stopped) |
+| q43 | 14 of 50 grid areas peaked higher last winter than this summer | part | n | y | n | y | y | yes | T11: trade (6 of 6 professionals, outsider 0) |
+| q44 | gas in storage 2.0% below 2025, 2.3% above the five-year average | n | n | n | n | y | y | no: a weekly trade figure | |
+| q45 | Henry Hub in December 43% below last year | part | n | part | n | y | y | no: the price drop reaches no bill yet | |
+| q46 | December's sun 47% of June's | y | part | y | n | y | y | yes, with q47 | T6: R4 2 of 3 |
+| q47 | wind a third higher in winter than summer | y | part | y | n | y | y | yes, with q46 | T6 |
+| q48 | the household bill $168 a month, +$12 (+7.8%) | y | y | part | y | y | y | yes | T7: R4 3 of 3 |
+| q49 | North Dakota 12.6 cents, Hawaii 46.6 | y | y | n | y | y | n | no: no reason to say it now; the map holds it | |
+| q50 | diesel $5.21, the most of any year from 1995 in dollars of the day | y | y | y | y | y | y | yes | T3: R0 survives, 9 of 9; R4 3 of 3 |
+| q51 | WTI +32%, Brent +38% | part | n | part | n | y | y | no: q50 holds the same story at the pump | |
+| q52 | 542,976 EV ports in 2025 (+18%) | y | n | n | n | y | n | no: no 2026 count is held | |
+| q53 | about 8 of 95 reactors off on an average day | part | n | part | n | y | n | no | |
+| q54 | LNG exports a record, +21% | n | n | part | n | y | y | yes | T12: dead |
+| q55 | crude output a record, 13.76 M b/d | part | n | n | n | y | n | yes | T10: dead (data end in July) |
+| q56 | the national best solar hour | | | | | | | refused: the region fuel table lacks all 13 regions for much of 2026 | |
+| q57 | no call to save power in Texas since January 2024, in California since 2022 | y | part | y | y | y | y | yes | T4: trade (6 of 6 professionals, outsider 0) |
+| q58 | outages of 2026 | | | | | | | refused: the OE-417 table ends 30 December 2025 | |
+| q59 | hydro +4.1% | n | n | n | n | y | n | no | |
+| q60 | 16 of 50 states over half carbon-free | y | n | part | n | y | n | yes (a map) | T1: dead (R4 1 of 3) |
+
+## The findings kept from Part E: three, and two trade notes
+
+With Part C's six, eleven findings are now kept. The brief's limit of eight is for each batch; Samuel ranks across both on the review page.
+
+### E1. Diesel (q50), for 21 December or in place of the gasoline post
+
+- **Finding:** In dollars of each year, a gallon of diesel cost more this year (5 January to 7 December) than in any year from 1995 on: $5.21, 42% more than the same weeks of 2025 ($3.67) and above 2022 ($5.01). It cost more in 45 of the 49 weeks.
+- **The one number:** $5.21.
+- **Why now:** the trucks that carry the holiday freight run on it; the price was $5.29 in the week of 7 December.
+- **Source line:** "Source: EIA, weekly retail diesel prices, via ERW (eia_retail_fuel_prices). US on-highway diesel, dollars a gallon of each year, the first 49 weeks of each year (2026: 5 January to 7 December), 1995 to 2026. Not adjusted for inflation."
+- **Be careful about:** "in dollars of each year" comes first (the round's fault, checked: the warehouse holds no price index read by this chain, so a real-terms ranking is neither made nor denied). It overlaps the gasoline post (gasoline +24%): post one of the two, or both as one.
+- **Readers:** the second post of this chain, after the map, to survive R0: all nine stopped, all nine said what it means, five would pass it on.
+- **Stills and films:** `diesel_run`, `diesel_bars`.
+
+### E2. The household bill, with Ohio (q48), for the turn of the year
+
+- **Finding:** From January to September the average US household paid $167.61 a month for electricity, $12.14 (7.8%) more than in the same months of 2025. The price a unit rose 6.1% and use per home 1.6%. In Ohio the bill rose 13.0%, from $150.24 to $169.70.
+- **The one number:** $12 a month.
+- **Why now:** the year's bills are in, and the winter's are coming.
+- **Source line:** "Source: EIA, monthly retail sales of electricity (Form EIA-861M), via ERW (eia_retail_electricity_prices, eia_retail_sales_monthly). Average home bill: price times use over household accounts, January to September. Dollars of each year."
+- **Be careful about:** "January to September" stands next to the figure (the round's fault: the window leans on the summer months). Taxes and fees outside the price are not counted. The weather's part in the higher use is not stated and not claimed. Ohio is added because the outsider asked for it in two draws.
+- **Readers:** R4 3 of 3; the outsider stopped every time and would pass it on every time.
+- **Stills and films:** `bill_run` (the line from zero), `bill_bars` (US and Ohio, with cents).
+
+### E3. The shortest day: the sun and the wind (q46, q47), for 21 December
+
+- **Finding:** In December 2025 US solar plants made 15.3 million MWh, 47% of what they made in June 2025, but still more than in every June from 2001 to 2021 (the answer reads Junes from 2001). Wind farms make most in winter and spring: 43.5 million MWh in an average month of December to February, a third more than in July and August (32.6). The windiest month was March 2026 (52.4).
+- **The one number:** 47%.
+- **Why now:** 21 December is the shortest day of the year.
+- **Source line:** "Source: EIA, monthly net generation by state and source, via ERW (state_generation_mix_monthly). US solar plants (rooftop panels not counted) and wind farms, January 2025 to September 2026, the newest month held."
+- **Be careful about:** rooftop panels are not counted. Capacity added between June and December raises December, so the comparison understates the seasonal fall (the round's fault, checked: false in direction). The seasons compared come from different years. "Take turns" is not said: the wind is above the sun in most months.
+- **Readers:** R4 2 of 3, no professional stopped ("textbook seasonality"), no reader would pass it on. The weakest of the three.
+- **Stills and films:** `sunwind_run`, `sunwind_bars`.
+
+### E4 and E5. Trade notes (both professionals stopped in every draw; the outsider did not)
+
+**E4. No call to save power (q57).**
+- **Finding:** ERCOT last asked Texans to save power on 16 January 2024; CAISO last called a Flex Alert in 2022. Days with a call: Texas 1 (2019), 4 (2021), 3 (2022), 12 (2023), 2 (2024), 0 since; California 1 (2019), 10 (2020), 8 (2021), 11 (2022), 0 since.
+- **Number:** 0 days in 2025 and 2026.
+- **Source:** the grids' own notices, via ERW (`grid_all_alerts`), counted to 15 October 2026.
+- **Be careful about:** counted by day, not by notice (the round's true fault: 28 notices in 2020 fell on 10 days). The count ends 15 October. Each grid's own call is named. No cause is in the tables.
+- **Stills:** `calls_run`, `calls_bars`.
+
+**E5. Winter peaks (q43).**
+- **Finding:** In 14 of the 50 balancing areas held whole in both seasons (of 55), last winter's busiest hour was higher than this summer's. Duke Energy Progress East (the eastern Carolinas) peaked at 14.3 GW at 8 pm Eastern on 31 January 2026, against 12.9 GW in the summer (+11%).
+- **Number:** 14 of 50.
+- **Source:** EIA-930 hourly demand by balancing authority (`eia930_ba_demand_hourly`).
+- **Be careful about:** a lone hour 20% above both neighbours is left out as a reporting fault (PSCO, 13 February 2026). One winter against one summer is mostly weather. The two largest rises are small areas (CHPD +46%, CPLW +43%).
+- **Stills:** `winter_run` (the eastern Carolinas day by day), `winter_bars` (the 14 areas).
+
+### Dead in Part E
+
+- q60, the map of carbon-free power by state (T1): stopped one reader in nine draws.
+- q42, the 8 am winter peak (T9).
+- q55, oil output (T10): its data end in July.
+- q54, LNG (T12).
+- Refused by name: q56 (the national best solar hour) and q58 (outages of 2026).
