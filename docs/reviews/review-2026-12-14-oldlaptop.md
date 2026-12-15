@@ -14,6 +14,10 @@ The window was not running from 17:22 to 21:10 UTC. Still nothing landed, nothin
   - "How much cheaper was CAISO's day-ahead power in its solar curtailment hours of 2025?" Now: USD 24.46 against 44.64 per MWh, USD 20.18 cheaper.
   - "Which year since 2021 saw the most wind curtailment in SPP?" Now: 2024, 15,568,332 MWh (a new answer, `q_curtailment_years`).
   - Each equals a count with the csv module alone. Of 560 stored questions only these three moved.
+- **Four more of the ninth thirty** (07:01 to 07:08 UTC; landing branch `15ffff131`, 863 passed; row C910-43).
+  - "How much of a 4-hour ERCOT battery's 2025 revenue came from energy arbitrage?" Was refused. Now: USD 87,440 per MW, USD 57,389 from energy (said as set together with ancillary services), USD 30,051 from ancillary services. "Arbitrage alone" stays refused.
+  - "MW of batteries in CAISO's balancing area at the end of 2024?" Now 11,746 MW. The US at the end of 2025 (an older question, refused though held) now 43,683 MW.
+  - An offtaker's credit rating, and a battery charging in curtailment hours: now refused by name, each saying what is held.
 - **The ninth thirty's two wrong answers mended** (06:23 UTC, `5ca25fbc7`; landing branch `a372e5492`, 836 passed; row C910-41).
   - "CAISO's largest single day of wind curtailment in 2024?" Now: 19 May 2024, 9,007 MWh (was: the year and its largest month).
   - "The highest and the lowest day-ahead hours at ERCOT North, on an average day of 2025?" Now: USD 64.98 per MWh, one hour at each end (was: four against four, USD 47.54).
