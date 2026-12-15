@@ -423,6 +423,11 @@ class CallBDeals(unittest.TestCase):
         """C26, both readers of LNG try 2 of chain 930: the March export high "came after" the Strait of Hormuz closed."""
         self.assertIn("A series' value is never joined to an event by words of time", self.SRC)
 
+    def test_a_sale_of_tax_credits_is_not_a_round(self):
+        """C33, RNG try 2 (Aemetis's 45Z sale as a round) and EV try 3 (two small grants to Tesla as capital rows)."""
+        self.assertIn("kind \\\"sale of tax credits\\\", never a round", self.SRC)
+        self.assertIn("a grant program's award to a listed company is a fact of the last twelve months or of ", self.SRC)
+
     def test_no_longer_change_across_a_counting_rule(self):
         """C31, reader b of RNG try 2 of chain 930: August 2021 against August 2026 across EPA's 2025 counting rule."""
         self.assertIn("its longer change is taken from that ", self.SRC)

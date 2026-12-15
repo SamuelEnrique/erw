@@ -1952,6 +1952,12 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         "alone when the passage gives more; a project's cost at its final investment decision is kind \"final investment "
         "decision (project cost)\", never a round or a financing, and the financing of it is a row of its own when a passage "
         "gives one. "
+        # chain 930 (C33, both readers of RNG try 2 of chain 930: Aemetis's USD 22.4 million sale of 45Z credits filed as a
+        # round, while Clean Energy's larger sale of credits stood only in the timeline; both readers of EV try 3: two state
+        # grants of under USD 1 million each to Tesla, a listed company, as two of six capital rows)
+        "A sale or transfer of tax credits is kind \"sale of tax credits\", never a round, and every such sale the notes give "
+        "for the span is a row, not some; a grant program's award to a listed company is a fact of the last twelve months or of "
+        "policy, not a capital row. "
         # chain 930 (both readers of LNG try 1 of chain 930: NextDecade's USD 3.5 billion notes, which repaid Phase 1 bank
         # borrowings, and Cheniere Partners' notes for general purposes read as new money for capacity)
         "A bond or a loan whose cited passage says it repays, refinances or redeems earlier debt says so in kind "
