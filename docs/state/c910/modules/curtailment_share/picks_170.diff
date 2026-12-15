@@ -1,0 +1,8 @@
+506c506
+< thirty_o_c910.json:qd01	none (none: )	What share of CAISO's solar output was curtailed from March to May 2025?
+---
+> thirty_o_c910.json:qd01	curtailment_share	What share of CAISO's solar output was curtailed from March to May 2025?
+710c710
+< twenty_d_c910.json:p10	none (none: )	What share of its wind and solar generation did CAISO curtail in 2025?
+---
+> twenty_d_c910.json:p10	curtailment_share	What share of its wind and solar generation did CAISO curtail in 2025?

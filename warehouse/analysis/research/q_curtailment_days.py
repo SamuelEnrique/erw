@@ -268,3 +268,57 @@ YEAR_SIDES = True      # session 23059: one year against another, asked once a y
 def SIDE_NUMBER(question, meta, n):      # noqa: N802
     cond = f" {meta['thr']['words']} of" if meta["thr"] else ""
     return ("days", f"Days of {meta['label']} with{cond} {meta['what']} curtailed", "days", 0)
+
+
+# chain 910 (session 23163, the fifteenth thirty's qd02, an early-stage investor's "Which day of 2025 saw CAISO's largest curtailment of
+# renewables, and how did it compare with that month's daily average?", given the day without the comparison). When the question sets the
+# day against its month's (or the period's) daily average, the mean MWh a day of the top day's month is given (that month's days in the
+# period, each held), and how many times it the top day was; the period's own daily mean beside it
+VS_MONTH_163 = re.compile(r"\b(?:that|its|the) month'?s?\b[a-z ,'-]{0,30}\b(?:average|mean|typical)\b|\b(?:average|mean|typical) day of (?:that|its|the) "
+                          r"month\b|\bmonthly (?:daily )?(?:average|mean)\b|\bdaily (?:average|mean)\b", re.IGNORECASE)
+_compute_163 = compute
+_numbers_163 = numbers
+_card_163 = card
+
+
+def compute(in_dir=None, question=None):      # noqa: F811
+    rows, meta = _compute_163(in_dir, question)
+    if VS_MONTH_163.search(question or ""):
+        rows = [dict(r, vs_month=1) for r in rows]
+        meta["vs_month"] = True
+    return rows, meta
+
+
+def numbers(rows):      # noqa: F811
+    out = _numbers_163(rows)
+    if rows and rows[0].get("vs_month"):
+        m = out["top_day"][:7]
+        md = [r["mwh"] for r in rows if r["day"][:7] == m]
+        out.update({"top_month": m, "top_month_days": len(md), "top_month_mwh": round(sum(md), 6),
+                    "top_month_daily_mean_mwh": round(sum(md) / len(md), 6), "period_daily_mean_mwh": round(out["mwh_period"] / len(rows), 6)})
+        out["top_day_vs_month_mean"] = round(out["top_day_mwh"] / out["top_month_daily_mean_mwh"], 6) if out["top_month_daily_mean_mwh"] else None
+    return out
+
+
+def card(rows, meta, n):      # noqa: F811
+    out = _card_163(rows, meta, n)
+    if not meta.get("vs_month") or n["top_day_mwh"] <= 0:
+        return out
+    month = f"{MONTHS[int(n['top_month'][5:7]) - 1].title()} {n['top_month'][:4]}"
+    some = f" (the {fmt(n['top_month_days'], 0)} of its days in the period)" if n["top_month_days"] < pd.Period(n["top_month"], "M").days_in_month else ""
+    out["subtitle"] += (f". That was {fmt(n['top_day_vs_month_mean'], 1)} times {month}'s daily average of {fmt(n['top_month_daily_mean_mwh'], 0)} MWh"
+                        f"{some}; over all of {meta['label']} the daily average was {fmt(n['period_daily_mean_mwh'], 0)} MWh")
+    out["why"] += (f" A month's daily average is its curtailed MWh over its days, every day counted, those with none too ({month}: "
+                   f"{fmt(n['top_month_mwh'], 0)} MWh over {fmt(n['top_month_days'], 0)} days).")
+    return out
+
+
+PY = PY + '''if "vs_month" in d.columns:      # session 23163: the top day against its month's daily average
+    top = d.loc[d["mwh"].idxmax()]
+    md = d[d["day"].str[:7] == top["day"][:7]]["mwh"]
+    print("top_month_days=%d" % len(md))
+    print("top_month_mwh=%.3f" % md.sum())
+    print("top_month_daily_mean_mwh=%.6f" % md.mean())
+    print("period_daily_mean_mwh=%.6f" % d["mwh"].mean())
+    print("top_day_vs_month_mean=%.6f" % (top["mwh"] / md.mean()))
+'''

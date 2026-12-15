@@ -256,3 +256,40 @@ def stata(nhead):
 
 
 SOURCE_PATH = os.path.abspath(__file__)
+
+
+# chain 910 (session 23167, the fifteenth thirty's qc03, a gas buyer's "How much working gas was in storage in the Lower 48 at the end of October
+# 2025, against a year earlier?", refused as a month, not a week). The end (or close) of a month named with its year is read as the month's
+# last report week (EIA dates each week by its last day), the start (or beginning) of one as its first; the end of a year alone as the last
+# report week of its December. The card says which week was read. The year before and the five-year average are of that week, as before
+_MON_167 = "|".join(MONTHS)
+EDGE_167 = re.compile(rf"\b(?:the\s+)?(end|close|start|beginning|outset)\s+of\s+(?:(?:the\s+)?month\s+of\s+)?({_MON_167})[\s,]+((?:19|20)\d\d)\b"
+                      rf"|\b(?:the\s+)?(end|close)\s+of\s+(?:the\s+year\s+)?((?:19|20)\d\d)\b", re.IGNORECASE)
+_compute_167 = compute
+_card_167 = card
+
+
+def compute(in_dir=None, question=None):      # noqa: F811
+    m = EDGE_167.search(question or "")
+    if not m:
+        return _compute_167(in_dir, question)
+    if m.group(1):
+        which = "last" if m.group(1).lower() in ("end", "close") else "first"
+        month, year = m.group(2).lower(), m.group(3)
+    else:
+        which, month, year = "last", "december", m.group(5)
+    said = m.group(0).strip()
+    rows, meta = _compute_167(in_dir, question[:m.start()] + f" the {which} week of {month} {year} " + question[m.end():])
+    meta["edge"] = (said, which, f"{month.title()} {year}")
+    return rows, meta
+
+
+def card(rows, meta, n):      # noqa: F811
+    out = _card_167(rows, meta, n)
+    if meta.get("edge"):
+        said, which, month = meta["edge"]
+        out["why"] += (f" \"{said[0].upper() + said[1:]}\" is read as the {which} report week dated in {month}, the week ending {n['latest_week']}; "
+                       "EIA reports working gas by the week, not on a given day of the month.")
+        if n.get("year_before_bcf") is not None and out["subtitle"].startswith("Working gas in"):
+            out["subtitle"] = out["subtitle"].replace(" a year before and ", f" a year before ({fmt(n['year_before_bcf'], 0)} Bcf in the week of {n['year_before_week']}) and ", 1)
+    return out

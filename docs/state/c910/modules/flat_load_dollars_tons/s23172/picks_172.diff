@@ -1,0 +1,4 @@
+516c516
+< thirty_o_c910.json:qf01	none (none: )	A 75 MW load in ERCOT drawing only from 8 p.m. to 6 a.m. Central through 2025: what did its real-time energy cost at the North hub, and its tons of CO2 at the grid's average rate?
+---
+> thirty_o_c910.json:qf01	flat_load_dollars_tons	A 75 MW load in ERCOT drawing only from 8 p.m. to 6 a.m. Central through 2025: what did its real-time energy cost at the North hub, and its tons of CO2 at the grid's average rate?

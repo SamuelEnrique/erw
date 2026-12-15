@@ -1,0 +1,33 @@
+ERCOT rows 3752
+status
+active       1794
+withdrawn    1155
+operating     613
+suspended     190
+q_status
+active         1794
+withdrawn      1155
+operational     613
+suspended       190
+q_year missing 711
+2021.0 290 {'active': 158, 'withdrawn': 67, 'operating': 42, 'suspended': 23}
+2023.0 339 {'active': 234, 'withdrawn': 60, 'suspended': 26, 'operating': 19}
+withdrawn with wd_date 562 of 1155 max wd_date 2025-12-23
+q_date vs q_year mismatch 711 of 3603
+type_clean
+Solar            839
+Battery          706
+Wind             648
+Solar+Battery    370
+Gas              268
+Other            248
+Coal              37
+Wind+Battery      20
+Nuclear            6
+Other Storage      5
+Oil                4
+Offshore Wind      3
+vintage
+2026 edition (through 2025)    38047
+q_date held but no q_year 562 ['2021-12-20', '2025-02-25', '2015-10-04', '2022-11-15', '2025-03-24'] {'active': 440, 'withdrawn': 86, 'operational': 31, 'suspended': 5}
+q_year differs from q_date's year 0 []

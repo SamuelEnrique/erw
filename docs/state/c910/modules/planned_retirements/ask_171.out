@@ -1,0 +1,50 @@
+====================================================================================================
+qc01 | How many MW of coal generating capacity does EIA's latest monthly inventory list as planned to retire in 2026, and in which states?
+log: research: planned_retirements picked (its words: retire, planned) || research: the Python file printed 6 numbers, all matched; Stata not run here (no Stata on this machine)
+id: planned_retirements | answers: How many MW of coal generating capacity does EIA-860M for October 2026 list as planned to retire in 2026, and in which states?
+sentence: EIA-860M for October 2026 lists 9 operating coal generators at 6 plants, 4,119.2 MW of nameplate capacity (3,584.5 MW net summer), with a planned retirement in 2026, in 4 states: Michigan 1,560.8 MW (3 units); Indiana 950.7 MW (3 units); Colorado 842.4 MW (2 units); Minnesota 765.3 MW (1 unit)
+why: EIA's Preliminary Monthly Electric Generator Inventory (Form EIA-860M) for October 2026, its operating generators (eia860m_operating_generators): those whose planned retirement month is in 2026 and whose technology names coal, by planned month: November 1,560.8 MW, December 2,558.4 MW. A planned date is what the operator reported to EIA and can move; a generator already retired is not in this table. Nameplate MW is the generator's rating as EIA lists it; net summer MW is what it can deliver at the summer peak.
+numbers: {"units": 9, "plants": 6, "nameplate_mw": 4119.2, "net_summer_mw": 3584.5, "units_no_summer": 0, "states": 4, "past_due": 0, "state1": "MI", "state1_mw": 1560.8, "state1_units": 3, "state2": "IN", "state2_mw": 950.7, "state2_units": 3, "state3": "CO", "state3_mw": 842.4, "state3_units": 2, "state4": "MN", "state4_mw": 765.3, "state4_units": 1}
+python all matched: True | 6 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "eia860m_operating_generators", "publisher": "EIA", "license": "public", "read": "2026-11-25"}
+seconds: 0.8
+====================================================================================================
+gas27 | How much natural gas capacity is scheduled to retire in 2027, by state?
+log: research: planned_retirements picked (its words: retire, planned) || research: the Python file printed 6 numbers, all matched; Stata not run here (no Stata on this machine)
+id: planned_retirements | answers: How many MW of natural gas generating capacity does EIA-860M for October 2026 list as planned to retire in 2027, and in which states?
+sentence: EIA-860M for October 2026 lists 18 operating natural gas generators at 14 plants, 3,581.0 MW of nameplate capacity (3,287.9 MW net summer), with a planned retirement in 2027, in 9 states: California 1,612.0 MW (2 units); Texas 831.6 MW (4 units); Arkansas 552.5 MW (1 unit); New Mexico 240.4 MW (2 units); New Jersey 212.2 MW (2 units); South Dakota 100.0 MW (4 units); New York 21.3 MW (1 unit); Connecticut 6.2 MW (1 unit); Mississippi 4.8 MW (1 unit)
+why: EIA's Preliminary Monthly Electric Generator Inventory (Form EIA-860M) for October 2026, its operating generators (eia860m_operating_generators): those whose planned retirement month is in 2027 and whose technology names natural gas, by planned month: January 1,612.0 MW, March 446.0 MW, April 21.3 MW, June 212.2 MW, September 104.8 MW, December 1,184.7 MW. A planned date is what the operator reported to EIA and can move; a generator already retired is not in this table. Nameplate MW is the generator's rating as EIA lists it; net summer MW is what it can deliver at the summer peak.
+numbers: {"units": 18, "plants": 14, "nameplate_mw": 3581.0, "net_summer_mw": 3287.9, "units_no_summer": 0, "states": 9, "past_due": 0, "state1": "CA", "state1_mw": 1612.0, "state1_units": 2, "state2": "TX", "state2_mw": 831.6, "state2_units": 4, "state3": "AR", "state3_mw": 552.5, "state3_units": 1, "state4": "NM", "state4_mw": 240.4, "state4_units": 2, "state5": "NJ", "state5_mw": 212.2, "state5_units": 2, "state6": "SD", "state6_mw": 100.0, "state6_units": 4, "state7": "NY", "state7_mw": 21.3, "state7_units": 1, "state8": "CT", "state8_mw": 6.2, "state8_units": 1, "state9": "MS", "state9_mw": 4.8, "state9_units": 1}
+python all matched: True | 6 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "eia860m_operating_generators", "publisher": "EIA", "license": "public", "read": "2026-11-25"}
+seconds: 0.7
+====================================================================================================
+all28 | How many MW of generators are planned to retire in 2028?
+log: research: planned_retirements picked (its words: retire, planned) || research: the Python file printed 6 numbers, all matched; Stata not run here (no Stata on this machine)
+id: planned_retirements | answers: How many MW of generating capacity does EIA-860M for October 2026 list as planned to retire in 2028, and in which states?
+sentence: EIA-860M for October 2026 lists 69 operating generators at 40 plants, 15,884.6 MW of nameplate capacity (14,736.1 MW net summer), with a planned retirement in 2028, in 19 states: Indiana 3,140.0 MW (3 units); Michigan 3,034.8 MW (4 units); Tennessee 1,980.0 MW (11 units); Texas 1,910.6 MW (7 units); Colorado 1,203.9 MW (7 units); Missouri 1,099.4 MW (2 units); North Carolina 697.0 MW (2 units); Ohio 650.0 MW (1 unit); Minnesota 599.0 MW (2 units); Louisiana 445.5 MW (1 unit), and 9 more
+why: EIA's Preliminary Monthly Electric Generator Inventory (Form EIA-860M) for October 2026, its operating generators (eia860m_operating_generators): those whose planned retirement month is in 2028, by planned month: January 15.1 MW, May 887.6 MW, June 540.9 MW, September 682.4 MW, November 0.8 MW, December 13,757.8 MW. A planned date is what the operator reported to EIA and can move; a generator already retired is not in this table. Nameplate MW is the generator's rating as EIA lists it; net summer MW is what it can deliver at the summer peak.
+numbers: {"units": 69, "plants": 40, "nameplate_mw": 15884.6, "net_summer_mw": 14736.1, "units_no_summer": 0, "states": 19, "past_due": 0, "state1": "IN", "state1_mw": 3140.0, "state1_units": 3, "state2": "MI", "state2_mw": 3034.8, "state2_units": 4, "state3": "TN", "state3_mw": 1980.0, "state3_units": 11, "state4": "TX", "state4_mw": 1910.6, "state4_units": 7, "state5": "CO", "state5_mw": 1203.9, "state5_units": 7, "state6": "MO", "state6_mw": 1099.4, "state6_units": 2, "state7": "NC", "state7_mw": 697.0, "state7_units": 2, "state8": "OH", "state8_mw": 650.0, "state8_units": 1, "state9": "MN", "state9_mw": 599.0, "state9_units": 2, "state10": "LA", "state10_mw": 445.5, "state10_units": 1}
+python all matched: True | 6 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "eia860m_operating_generators", "publisher": "EIA", "license": "public", "read": "2026-11-25"}
+seconds: 0.7
+====================================================================================================
+tx | How much coal capacity in Texas is planned to retire in 2027?
+log: research: planned_retirements picked (its words: retire, planned) || research: planned_retirements not answered (EIA-860M for October 2026 lists no operating coal generator in Texas with a planned retirement in 2027)
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: EIA-860M for October 2026 lists no operating coal generator in Texas with a planned retirement in 2027.
+seconds: 0.3
+====================================================================================================
+noyear | How much coal capacity is planned to retire?
+log: research: planned_retirements picked (its words: retire, planned) || research: planned_retirements not answered (the question names no year; this answer reads the generators EIA-860M lists as planned to retire in one year named)
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question names no year; this answer reads the generators EIA-860M lists as planned to retire in one year named.
+seconds: 0.0
+====================================================================================================
+base | Which states added the most wind capacity in 2025?
+log: research: capacity_states picked (its words: solar, which state, mw) || research: the Python file printed 20 numbers, all matched; Stata not run here (no Stata on this machine)
+id: capacity_states | answers: Which 5 states added the most wind generating capacity in 2025 (the generators EIA-860M lists as operating in October 2026 whose operating year is 2025)?
+sentence: Of the wind generating capacity that began operating in 2025, the most was added in Texas, 1,667 MW in 8 generators; then Wyoming (980 MW), Oklahoma (818 MW), Kansas (594 MW), Illinois (558 MW); the country added 6,272 MW in 14 states, 74% of it in these 5 (EIA-860M, October 2026)
+why: EIA's Preliminary Monthly Electric Generator Inventory (EIA-860M) of October 2026, its operating generators of EIA's technologies Onshore Wind Turbine, Offshore Wind Turbine whose operating year is 2025 (31 generators): nameplate MW summed by the state EIA lists for each, the largest first. It is read from the latest inventory, so a generator that began operating in the year and retired before it is not counted, and each generator's MW is as EIA lists it now. Generators under 1 MW are not in EIA-860M.
+numbers: {"month": "2026-10", "us_mw": 6272.2, "us_generators": 31, "states": 14, "top_n": 5, "top_1_state": "TX", "top_1_mw": 1667.1, "top_1_generators": 8, "top_2_state": "WY", "top_2_mw": 980.4, "top_2_generators": 3, "top_3_state": "OK", "top_3_mw": 818.4, "top_3_generators": 2, "top_4_state": "KS", "top_4_mw": 594.2, "top_4_generators": 3, "top_5_state": "IL", "top_5_mw": 558.4, "top_5_generators": 3, "top_share_pct": 73.63445}
+python all matched: True | 20 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "eia860m_operating_generators", "publisher": "EIA", "license": "public", "read": "2026-11-25"}
+seconds: 0.8

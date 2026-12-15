@@ -1,0 +1,45 @@
+====================================================================================================
+qc02 | Which five states have the most battery storage capacity operating in EIA's latest monthly inventory?
+log: research: battery_states picked (its words: batter, which state) || research: the Python file printed 17 numbers, all matched; Stata not run here (no Stata on this machine)
+id: battery_states | answers: Which states had the most battery storage operating in October 2026 (EIA-860M's latest month held)?
+sentence: Of the 56,772 MW of batteries operating in October 2026, the 5 states with the most are Texas 19,805 MW; California 16,508 MW; Arizona 6,888 MW; Nevada 2,104 MW; New Mexico 1,510 MW, 82% of the whole between them
+why: EIA-860M, the file's own month: every battery generator it lists, summed by its state, nameplate MW. 43 states and 1,168 batteries in all.
+numbers: {"states": 43, "batteries": 1168, "total_mw": 56772.2, "state1": "TX", "state1_mw": 19804.9, "state2": "CA", "state2_mw": 16507.6, "state3": "AZ", "state3_mw": 6887.8, "total_mwh": 156494.1, "mwh_state1": "CA", "mwh_state1_mwh": 56502.9, "mwh_state2": "TX", "mwh_state2_mwh": 33220.6, "mwh_state3": "AZ", "mwh_state3_mwh": 25019.6, "state4": "NV", "state4_mw": 2104.0, "state5": "NM", "state5_mw": 1510.2, "mwh_state4": "NV", "mwh_state4_mwh": 6366.0, "mwh_state5": "NM", "mwh_state5_mwh": 5779.0, "top_n": 5, "named": 5, "top_share_pct": 82.460253}
+python all matched: True | 17 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "eia860m_operating_generators", "publisher": "EIA", "license": "public", "read": "2026-11-25"}
+seconds: 0.8
+====================================================================================================
+mwh | Which four states have the most battery energy capacity in MWh operating?
+log: research: battery_states picked (its words: batter, which state) || research: the Python file printed 15 numbers, all matched; Stata not run here (no Stata on this machine)
+id: battery_states | answers: Which states had the most battery storage operating in October 2026 (EIA-860M's latest month held)?
+sentence: Of the 156,494 MWh of battery energy capacity operating in October 2026, the 4 states with the most are California 56,503 MWh; Texas 33,221 MWh; Arizona 25,020 MWh; Nevada 6,366 MWh
+why: EIA-860M, the file's own month: every battery generator it lists, summed by its state, nameplate MW and the energy capacity EIA lists for each (a row without one counts none). 43 states and 1,168 batteries in all.
+numbers: {"states": 43, "batteries": 1168, "total_mw": 56772.2, "state1": "TX", "state1_mw": 19804.9, "state2": "CA", "state2_mw": 16507.6, "state3": "AZ", "state3_mw": 6887.8, "total_mwh": 156494.1, "mwh_state1": "CA", "mwh_state1_mwh": 56502.9, "mwh_state2": "TX", "mwh_state2_mwh": 33220.6, "mwh_state3": "AZ", "mwh_state3_mwh": 25019.6, "state4": "NV", "state4_mw": 2104.0, "mwh_state4": "NV", "mwh_state4_mwh": 6366.0, "top_n": 4, "named": 4, "top_share_pct": 79.800149}
+python all matched: True | 15 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "eia860m_operating_generators", "publisher": "EIA", "license": "public", "read": "2026-11-25"}
+seconds: 0.7
+====================================================================================================
+added | Which six states added the most battery storage in 2025?
+log: research: battery_states picked (its words: batter, which state) || research: the Python file printed 19 numbers, all matched; Stata not run here (no Stata on this machine)
+id: battery_states | answers: Which states added the most battery storage in 2025 (batteries still operating in October 2026, EIA-860M)?
+sentence: Of the 16,377 MW of batteries that began operating in 2025 and still operate in October 2026, the 6 states with the most are Texas 5,816 MW; California 3,406 MW; Arizona 2,830 MW; Florida 606 MW; Nevada 579 MW; Oklahoma 422 MW, 83% of the whole between them
+why: EIA-860M, the file's own month: every battery generator it lists, summed by its state, nameplate MW. A battery that began operating in the year and has retired since is not in the file, so the year's additions can read low. 24 states and 202 batteries in all.
+numbers: {"states": 24, "batteries": 202, "total_mw": 16377.4, "state1": "TX", "state1_mw": 5815.5, "state2": "CA", "state2_mw": 3406.5, "state3": "AZ", "state3_mw": 2829.8, "total_mwh": 46709.2, "mwh_state1": "AZ", "mwh_state1_mwh": 10974.8, "mwh_state2": "CA", "mwh_state2_mwh": 10798.0, "mwh_state3": "TX", "mwh_state3_mwh": 9884.2, "state4": "FL", "state4_mw": 606.5, "state5": "NV", "state5_mw": 579.0, "state6": "OK", "state6_mw": 422.0, "mwh_state4": "NV", "mwh_state4_mwh": 2316.0, "mwh_state5": "FL", "mwh_state5_mwh": 1752.5, "mwh_state6": "ID", "mwh_state6_mwh": 1672.0, "top_n": 6, "named": 6, "top_share_pct": 83.403349}
+python all matched: True | 19 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "eia860m_operating_generators", "publisher": "EIA", "license": "public", "read": "2026-11-25"}
+seconds: 0.8
+====================================================================================================
+plain | Which states have the most battery storage operating?
+log: research: battery_states picked (its words: batter, which state) || research: the Python file printed 10 numbers, all matched; Stata not run here (no Stata on this machine)
+id: battery_states | answers: Which states had the most battery storage operating in October 2026 (EIA-860M's latest month held)?
+sentence: Of the 56,772 MW of batteries operating in October 2026, the most are in Texas 19,805 MW; California 16,508 MW; Arizona 6,888 MW, 76% of the whole between them
+why: EIA-860M, the file's own month: every battery generator it lists, summed by its state, nameplate MW. 43 states and 1,168 batteries in all.
+numbers: {"states": 43, "batteries": 1168, "total_mw": 56772.2, "state1": "TX", "state1_mw": 19804.9, "state2": "CA", "state2_mw": 16507.6, "state3": "AZ", "state3_mw": 6887.8, "total_mwh": 156494.1, "mwh_state1": "CA", "mwh_state1_mwh": 56502.9, "mwh_state2": "TX", "mwh_state2_mwh": 33220.6, "mwh_state3": "AZ", "mwh_state3_mwh": 25019.6}
+python all matched: True | 10 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "eia860m_operating_generators", "publisher": "EIA", "license": "public", "read": "2026-11-25"}
+seconds: 0.8
+====================================================================================================
+twenty | Which twenty states have the most battery storage operating?
+log: research: battery_states picked (its words: batter, which state) || research: battery_states not answered (the question asks for twenty states; this answer names two to ten)
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question asks for twenty states; this answer names two to ten.
+seconds: 0.0

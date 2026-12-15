@@ -1,0 +1,4 @@
+517c517
+< thirty_o_c910.json:qf02	none (none: )	Which state had the lowest average industrial electricity price in 2025, and what was it in cents per kWh?
+---
+> thirty_o_c910.json:qf02	retail_price_states	Which state had the lowest average industrial electricity price in 2025, and what was it in cents per kWh?
