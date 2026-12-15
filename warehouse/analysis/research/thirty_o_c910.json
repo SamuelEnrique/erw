@@ -1,0 +1,215 @@
+{
+ "_about": "Chain 910 (session 23158, written 21:55 UTC 15 December 2026): a fifteenth thirty of decision questions for Research, in the words of the same six people who decide (the owner's word of 15 December): a battery operator with sites of about 10 MW in Texas (qa), a private credit lender (qb), a growth investor (qc), an early-stage venture investor (qd), a power trader at a bank (qe) and a data center developer (qf), five each. Where a question asks dollars on a grid whose CO2 rate the warehouse holds, it asks the tons beside them (qb04, qf01); qa04 and qf03 ask the CO2 rate itself. No person or firm is named. Nothing is built for it: no answer was written, mended or planned from these questions, and none will be before its first asking is read and scored. Written after the fourteenth thirty's mends (sessions 23140 to 23157). Checked against the 1,900 earlier questions of every stored set (warehouse/analysis/research/*.json and docs/state/c910/*.json on wip/c910-notes) by word overlap before it was committed (docs/state/c910/thirty_o/): qa01 (0.67), qb05 (0.64), qd01 (0.60), qd02 (0.86), qe01 (0.62), qf01 (0.67) and qf02 (0.90) were replaced, and qb03 and qc01 because each asked an earlier question with a year added; qd02's replacement was at 0.67 and was replaced again. None is at 0.60 or more; thirteen are between 0.50 and 0.57, each on another grid, period or measure than its neighbour. qf01 names its load's hours and qb04 says flat. expect: answer (a written answer should give the figure asked), refuse (no table held answers it, or it asks for a forecast, advice, or a held publisher's rows), unsure (the writer did not know).",
+ "questions": [
+  {
+   "id": "qa01",
+   "persona": "battery operator",
+   "subject": "price spikes",
+   "expect": "unsure",
+   "question": "What was the highest 15-minute real-time price at ERCOT's Houston hub in August 2025, and on which day and at what time did it come?"
+  },
+  {
+   "id": "qa02",
+   "persona": "battery operator",
+   "subject": "ancillary services",
+   "expect": "unsure",
+   "question": "What did ERCOT's Non-Spinning Reserve clear at on average in the day-ahead market over all of 2025, per MW per hour?"
+  },
+  {
+   "id": "qa03",
+   "persona": "battery operator",
+   "subject": "battery revenue",
+   "expect": "unsure",
+   "question": "How much did a 2-hour battery at ERCOT's hub average earn per MW in July 2025 from energy arbitrage alone?"
+  },
+  {
+   "id": "qa04",
+   "persona": "battery operator",
+   "subject": "hour of day and emissions",
+   "expect": "unsure",
+   "question": "Across 2025, at which hour of the day was the West hub's day-ahead price lowest on average, and what was ERCOT's grid CO2 rate in tons per MWh in that hour?"
+  },
+  {
+   "id": "qa05",
+   "persona": "battery operator",
+   "subject": "forecast",
+   "expect": "refuse",
+   "question": "Will ERCOT raise its system-wide offer cap before next summer?"
+  },
+  {
+   "id": "qb01",
+   "persona": "private credit lender",
+   "subject": "rates",
+   "expect": "unsure",
+   "question": "What did the 30-year Treasury yield average in the first half of 2025, against the second half?"
+  },
+  {
+   "id": "qb02",
+   "persona": "private credit lender",
+   "subject": "queue outcomes",
+   "expect": "unsure",
+   "question": "Of the solar projects that entered ERCOT's interconnection queue in 2021, how many had withdrawn by the end of 2025, and how many MW?"
+  },
+  {
+   "id": "qb03",
+   "persona": "private credit lender",
+   "subject": "retail prices",
+   "expect": "unsure",
+   "question": "How did the average commercial electricity price in California change from 2023 to 2025, in cents per kWh?"
+  },
+  {
+   "id": "qb04",
+   "persona": "private credit lender",
+   "subject": "load cost and emissions",
+   "expect": "unsure",
+   "question": "For a flat 50 MW load at CAISO's SP15 hub over 2024, what was the day-ahead energy bill, and how many tons of CO2 did it carry at the grid's average rate?"
+  },
+  {
+   "id": "qb05",
+   "persona": "private credit lender",
+   "subject": "forecast",
+   "expect": "refuse",
+   "question": "How much tax equity will flow into Texas storage projects next year?"
+  },
+  {
+   "id": "qc01",
+   "persona": "growth investor",
+   "subject": "retirements",
+   "expect": "unsure",
+   "question": "How many MW of coal generating capacity does EIA's latest monthly inventory list as planned to retire in 2026, and in which states?"
+  },
+  {
+   "id": "qc02",
+   "persona": "growth investor",
+   "subject": "storage",
+   "expect": "unsure",
+   "question": "Which five states have the most battery storage capacity operating in EIA's latest monthly inventory?"
+  },
+  {
+   "id": "qc03",
+   "persona": "growth investor",
+   "subject": "gas storage",
+   "expect": "unsure",
+   "question": "How much working gas was in storage in the Lower 48 at the end of October 2025, against a year earlier?"
+  },
+  {
+   "id": "qc04",
+   "persona": "growth investor",
+   "subject": "retail prices",
+   "expect": "unsure",
+   "question": "What was the average price US industrial customers paid for electricity in 2025, against 2020?"
+  },
+  {
+   "id": "qc05",
+   "persona": "growth investor",
+   "subject": "advice",
+   "expect": "refuse",
+   "question": "Which battery storage developers are the best acquisition targets right now?"
+  },
+  {
+   "id": "qd01",
+   "persona": "early-stage venture investor",
+   "subject": "curtailment",
+   "expect": "unsure",
+   "question": "What share of CAISO's solar output was curtailed from March to May 2025?"
+  },
+  {
+   "id": "qd02",
+   "persona": "early-stage venture investor",
+   "subject": "curtailment",
+   "expect": "unsure",
+   "question": "Which day of 2025 saw CAISO's largest curtailment of renewables, and how did it compare with that month's daily average?"
+  },
+  {
+   "id": "qd03",
+   "persona": "early-stage venture investor",
+   "subject": "ancillary services",
+   "expect": "unsure",
+   "question": "What did ERCOT's Regulation Down service clear at on average in 2025, per MW per hour?"
+  },
+  {
+   "id": "qd04",
+   "persona": "early-stage venture investor",
+   "subject": "queue",
+   "expect": "unsure",
+   "question": "How many battery projects entered ERCOT's interconnection queue in 2023, and how many MW did they request?"
+  },
+  {
+   "id": "qd05",
+   "persona": "early-stage venture investor",
+   "subject": "advice",
+   "expect": "refuse",
+   "question": "Which seed-stage grid startups have the strongest founding teams?"
+  },
+  {
+   "id": "qe01",
+   "persona": "power trader",
+   "subject": "hub spread",
+   "expect": "unsure",
+   "question": "In 2025, in how many hours did the day-ahead price at ERCOT's Houston hub exceed the West hub's by more than $20/MWh?"
+  },
+  {
+   "id": "qe02",
+   "persona": "power trader",
+   "subject": "spreads",
+   "expect": "unsure",
+   "question": "In 2025, in how many hours did SP15's real-time price settle above its day-ahead price for the same hour?"
+  },
+  {
+   "id": "qe03",
+   "persona": "power trader",
+   "subject": "gas prices",
+   "expect": "unsure",
+   "question": "What was Henry Hub's average spot price in the first quarter of 2025, against the first quarter of 2024?"
+  },
+  {
+   "id": "qe04",
+   "persona": "power trader",
+   "subject": "oil prices",
+   "expect": "unsure",
+   "question": "What did WTI crude average in November 2025, and on which day was it highest?"
+  },
+  {
+   "id": "qe05",
+   "persona": "power trader",
+   "subject": "forecast",
+   "expect": "refuse",
+   "question": "What will NP15's day-ahead price average next July?"
+  },
+  {
+   "id": "qf01",
+   "persona": "data center developer",
+   "subject": "load cost and emissions",
+   "expect": "unsure",
+   "question": "A 75 MW load in ERCOT drawing only from 8 p.m. to 6 a.m. Central through 2025: what did its real-time energy cost at the North hub, and its tons of CO2 at the grid's average rate?"
+  },
+  {
+   "id": "qf02",
+   "persona": "data center developer",
+   "subject": "retail rates",
+   "expect": "unsure",
+   "question": "Which state had the lowest average industrial electricity price in 2025, and what was it in cents per kWh?"
+  },
+  {
+   "id": "qf03",
+   "persona": "data center developer",
+   "subject": "emissions",
+   "expect": "unsure",
+   "question": "In how many hours of 2025 did ERCOT's grid emit less than 0.2 tons of CO2 per MWh?"
+  },
+  {
+   "id": "qf04",
+   "persona": "data center developer",
+   "subject": "night prices",
+   "expect": "unsure",
+   "question": "Over 2025, what did the day-ahead price at ERCOT's North hub average from midnight to 6 a.m. Central?"
+  },
+  {
+   "id": "qf05",
+   "persona": "data center developer",
+   "subject": "forecast",
+   "expect": "refuse",
+   "question": "How long will it take the local utility to connect a 500 MW data center near Dallas?"
+  }
+ ]
+}
