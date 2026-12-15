@@ -2068,8 +2068,11 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         "and run for others), value gives the part inside the scope and names what it counts. When the notes give the "
         "niche's own measure by company from the publisher of the niche's series (ports by network), each row gives "
         "that count first, in that unit, beside any count of the company's own. In a capital row, amount holds one figure and its scale and nothing else (2.7 billion, up to 1.9 billion); what "
-        "it is for goes in kind, and a row is one award or round to one recipient. A company a state owns (Orano, Urenco's state shareholders) is "
-        "State-owned, never Public; a company listed outside the United States is Public with its exchange in ticker "
+        "it is for goes in kind, and a row is one award or round to one recipient. A company one state owns in majority (Orano) is "
+        "State-owned, never Public; a company that states and companies own together with no state holding half "
+        # chain 930 (C67, both readers of uranium try 3 of chain 930, 7 and 7: Urenco written State-owned, "privately held:
+        # one third each by the UK government, the Dutch government, and E.ON and RWE")
+        "(Urenco) is Private, its owners and their shares in value; a company listed outside the United States is Public with its exchange in ticker "
         "(\"LSE: GTC\"). The round's name is the source's own (\"Series B\", \"growth equity\", \"financing\"): never a remark "
         "of yours about it. value says what the company makes or does in the niche, never that a page names or lists it; "
         "a company of which the notes say nothing more than its name is left out. as_of is the date of the newest fact in the row. "
@@ -2282,6 +2285,14 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         "kind), the Fact gives the part's share of the whole in both years beside its amount, and the title follows the "
         "share when the whole moved too: a part that fell only as the whole fell is never titled as a fall; when the notes "
         "give a named part (one country, one fuel) whose share moved the other way, the Fact says so with both shares. "
+        # chain 930 (C48 amended, reader a of uranium try 3 of chain 930, 7: "the title is about the foreign-origin share,
+        # but the chart draws pounds bought")
+        "Such a title names what the chart draws first and its share after it (\"Foreign-origin uranium bought fell with "
+        "all purchases, its share near 93%\"), never the share alone. "
+        # chain 930 (C68, both readers of uranium try 3 of chain 930, 7 and 7: EIA's third-quarter output, down 78%, used
+        # as evidence while EIA says the report is under review for inconsistencies)
+        "When a cited page says its own figure is under review, preliminary and to be revised, or inconsistent, the "
+        "sentence gives that with the figure, or the figure is not used. "
         # chain 930 (C50, both readers of RNG try 3 of chain 930: "USD 162.71 in the week of 11 April 2022, the highest of
         # the 240 weeks drawn", the first week of the window, while the table runs from 2015 with higher weeks before it)
         "When the highest or lowest of the values drawn is the first value drawn, the Fact never names it as a high or a "

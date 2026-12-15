@@ -507,6 +507,13 @@ class CallBDeals(unittest.TestCase):
         self.assertIn("a company's larger raise is never left out while a smaller one stands", self.SRC)
         self.assertIn("Nor does an open question ask what the material's own figures answer", self.SRC)
 
+    def test_a_title_draws_first_a_figure_under_review_and_a_shared_owner(self):
+        """C48 amended, C67 and C68, the readers of uranium try 3 of chain 930 (7 and 7)."""
+        self.assertIn("Such a title names what the chart draws first and its share after it", self.SRC)
+        self.assertIn("is under review, preliminary and to be revised, or inconsistent", self.SRC)
+        self.assertIn("(Urenco) is Private, its owners and their shares in value", self.SRC)
+        self.assertNotIn("Urenco's state shareholders", self.SRC)
+
     def test_a_change_under_one_percent_is_little_changed(self):
         """C39, both readers of geothermal try 2 of chain 930: 9.0 MW (0.3%) written as a fall after years of rises."""
         self.assertIn("written as little changed, never as a ", self.SRC)
