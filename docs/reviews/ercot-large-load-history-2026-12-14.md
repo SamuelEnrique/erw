@@ -190,8 +190,8 @@ requests with no request date are left out. Shares only where five or more are c
 - **Bonneville's 2023 requests are the one year with a share of note:** 9 of 40 certain and 5 possible (22.5 to 35.0
   percent), all of the nine under 20 MW. Its 2024 requests: none certain, 7 possible of 41.
 - **At 36 months the picture holds** (the requests to 2023): Bonneville's 300 MW and over, none certain of 34.
-- **What it is not:** the three publishers' own words for a stage (an Alberta "Stage 6" or a Bonneville "in service"
-  read as energized by the connector's rules, `docs/methods/large_load_waits.md`); megawatts as last written, which
+- **What it is not:** energized is the publishers' own word as the lists print it (Alberta "Recently Energized",
+  Bonneville "ENERGIZED", NYISO "In Service Commercial"), not a meter reading; megawatts as last written, which
   can change; a request that left the lists with no withdrawal row is still waiting at its last copy. A wait in Texas,
   PJM or the Southeast is not here: no public list of requests there is held.
 - **For the method note** (after the freeze, with row AF10): this table, and the rule that a share is read only on
