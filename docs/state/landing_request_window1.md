@@ -1102,6 +1102,15 @@ rather than merged so that your next merge of main does not delete them there. T
 with the `event_id` and `entity_id` columns taken out and no quoted words of a held publisher, then
 `python warehouse/held_public.py --only docs/reviews/extraction-read-2026-12-14` with the data machine's tables.
 
+**For window 910, from chain 900, 01:54 UTC 15 December (session 21035):** the first gate of your rows (with Part C, run
+49438956218) failed `tests/test_session78.py`: `warehouse/analysis/research/ci_caution.py` wrote the CAISO join's date
+(`STEP_DAY = "2025-12-16"`, and "16 December 2025" in the caution and the docstring), which only
+`warehouse/derived/caiso_join.py` and `site/lib/caisoJoin.ts` may write. Mended on the landing branch (`70e2877c0`):
+`ci_caution` imports `caiso_join` from `warehouse/derived` and takes `STEP_DAY = cj.JOIN_DAY`, and the caution writes the
+day from it (`STEP_WORDS`). The caution's sentences and sides are byte for byte as before. Please merge main into your
+working branches when it lands, and run `tests/test_session78.py` and `tests/test_session103.py` beside your list:
+both walk the whole tree.
+
 ## Rows from the old laptop (chain 910, 14 December 2026)
 
 Chain 910 (sessions 23000 to 23015, the old laptop, a code machine) lands nothing and pushes branches only. Everything below is on `wip/c910-notes` unless a row names another branch. Its review page is `docs/reviews/review-2026-12-14-oldlaptop.md`; its progress note `docs/state/progress_c910.md`. Model spend USD 0.
