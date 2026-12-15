@@ -1609,6 +1609,30 @@ def money_event(e):
     return bool(_MONEY_KIND.search(str(e.get("kind") or "")) or money_forms(str(e.get("what") or "")))
 
 
+# Chain 930 (LNG try 2 of chain 930, the agent writer's references: "UNITED STATES OF AMERICA DEPARTMENT OF ENERGY" for
+# six orders of DOE, "RECEIVED" for Golden Pass's report, "555 Eleventh Street, N.W., Suite 1000 ..." for Delfin's): a
+# page's first line taken as its title is a letterhead, a stamp or an address. Such a title is written as the order the
+# page heads ("Department of Energy, Order No. 5404"), else as the event the page is cited for.
+_LETTERHEAD = re.compile(r"^\s*(?:UNITED STATES OF AMERICA\b|RECEIVED\s*$|FILED\s*$|\d+ [A-Z][A-Za-z]* (?:Street|Avenue|Road|Boulevard)\b)")
+
+
+def page_title(title, text, what=""):
+    """Chain 930: the title a store page is listed under: its own when it is one, else the order its page heads in
+    capitals in its first 3,000 characters ("ORDER NO. 3846-C"), with the agency its letterhead names, else the event's
+    sentence cut at a word."""
+    title = re.sub(r"\s+", " ", str(title or "")).strip()
+    if title and not _LETTERHEAD.search(title):
+        return title
+    m = re.search(r"\bORDER NO\. ?(\d{3,5}(?:-[A-Z]{1,2})?)\b", (text or "")[:3000])
+    if m:
+        agency = "Department of Energy, " if re.search(r"DEPARTMENT OF ENERGY", title + " " + (text or "")[:600]) else ""
+        return f"{agency}Order No. {m.group(1)}"
+    words = re.sub(r"\s+", " ", str(what or "")).strip()
+    if len(words) > 100:
+        words = words[:100].rsplit(" ", 1)[0] + " ..."
+    return words or title
+
+
 def register(r, store, today=None, pages=None):
     """The store's events as this run's sources: each page is a source of the run with its passages (a blocked host as
     the list stands today is not carried, and an event left with no primary page is not offered). Returns the events
@@ -1648,8 +1672,9 @@ def register(r, store, today=None, pages=None):
             else:
                 said = dateline_passage((pages or {}).get(s["url"], ""), e["date"])
                 passages = (s.get("passages") or [None]) + ([said] if said else [])
+            title_ = page_title(s.get("title", ""), (pages or {}).get(s["url"], ""), what)      # chain 930
             for passage in passages:
-                sid = r.source(s["url"], s.get("title", ""), s.get("page_age", ""), passage)
+                sid = r.source(s["url"], title_, s.get("page_age", ""), passage)
             if sid:
                 r.sources[s["url"]]["retrieved"] = s.get("retrieved") or r.sources[s["url"]]["retrieved"]
                 ids.append(sid)
@@ -1664,7 +1689,7 @@ def register(r, store, today=None, pages=None):
                 if str(e.get("kind") or "").startswith("order or decision"):
                     rule_ = decision_passage((pages or {}).get(s["url"], ""))
                     if rule_:
-                        r.source(s["url"], s.get("title", ""), s.get("page_age", ""), rule_)
+                        r.source(s["url"], title_, s.get("page_age", ""), rule_)
                         cited = r.sources[s["url"]]["cited"]
                         cited.remove(rule_)
                         cited.insert(0, rule_)

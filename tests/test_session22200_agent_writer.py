@@ -363,5 +363,24 @@ class CallBDeals(unittest.TestCase):
         self.assertIn("A yearly series whose last value is for a year before this one says", self.SRC)
 
 
+
+class PageTitles(unittest.TestCase):
+    """C19, LNG try 2 of chain 930: references titled "UNITED STATES OF AMERICA DEPARTMENT OF ENERGY", "RECEIVED" and
+    "555 Eleventh Street, N.W., Suite 1000"."""
+
+    def test_an_order_is_titled_by_its_number(self):
+        text = "UNITED STATES OF AMERICA DEPARTMENT OF ENERGY OFFICE OF FOSSIL ENERGY CAMERON LNG, LLC ORDER NO. 3846-C APRIL 30, 2026"
+        self.assertEqual(EV.page_title("UNITED STATES OF AMERICA DEPARTMENT OF ENERGY", text, "x"), "Department of Energy, Order No. 3846-C")
+
+    def test_a_stamp_or_an_address_gives_the_event(self):
+        self.assertEqual(EV.page_title("RECEIVED", "RECEIVED By DOE/FECM ... under Order No. 3147", "Golden Pass LNG began commissioning."),
+                         "Golden Pass LNG began commissioning.")
+        self.assertTrue(EV.page_title("555 Eleventh Street, N.W., Suite 1000 Washington, D.C. 20004-1304", "", "Delfin's pipeline ruptured "
+                                      "about 650 feet north of the shoreline during testing, causing a fire and a release of gas.").endswith(" ..."))
+
+    def test_a_title_of_its_own_is_kept(self):
+        self.assertEqual(EV.page_title("CATURUS ANNOUNCES FINAL INVESTMENT DECISION", "", "x"), "CATURUS ANNOUNCES FINAL INVESTMENT DECISION")
+
+
 if __name__ == "__main__":
     unittest.main()
