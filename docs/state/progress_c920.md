@@ -20,17 +20,24 @@ Energy Research Warehouse (ERW). Sessions 25000 to 25999 (25000 checked free: no
 - 11:24: Part E, twenty more questions, committed before any table was opened for them (`00a20e8fe`, `docs/state/c920/questions_20.md`).
 - 11:36: Part E answered: 18 of 20, 2 refused by name (q56, q58); route 2 recounts 80 figures by the csv module, 0 differ (`f9e126fc9`). A lone faulty hour (Public Service Company of Colorado, 13 February 2026) was found and is now left out by a stated rule.
 - 11:40: round Y3 registered (`a666dcd35`), nine readers running.
+- 11:41: round Y3 answered and scored (`01a0ee68c`): diesel survives R0 (9 of 9) and passes R4 3/3; the bill R4 3/3; the shortest day R4 2/3; calls to save power and winter peaks are trade notes; controls hold (Thanksgiving 3, negative 0). One true fault: Flex Alerts were counted by notice, not day.
+- 11:43: the mends' figures (`357aad9fb`): Ohio's bill +13.0%, the calls counted by day; route 2 now 91 figures, 0 differ.
+- 11:47: Part E stills, ten specs, twenty stills (`4a69c60d1`).
+- 11:53 to 12:03: Part E films, diesel, the bill, sun and wind, both chart types, square and Reels; all twelve pass `check_post_film --strict` after four mends of empty space (`148026761`).
+- 12:05 to 12:18: first-5-seconds check, eleven agents (six, then five on mended films): all say what each chart measures. Mends: the diesel axis label cut at the edge, the bill in cents, the window in the bill's title, the sun and wind title kept to what the rows show, "US" named, an axis label under a series label.
+- 12:20: Part E scored and kept in `candidates.md`, film checks in `film_checks.md` (`686fc3a38`).
+- 12:23: the review page ranks both batches together: the map, diesel, Easter, the bill, gasoline, the shortest day, then five trade notes.
 
 ## Where things are
 
-- Questions and answers: `docs/state/c920/questions_40.md`, `docs/state/c920/answers/`.
-- Reader rounds: `docs/reviews/yearend-2026-12-15/` (`round_y1.md`, `round_y2.md`, `answers/`).
+- Questions and answers: `docs/state/c920/questions_40.md`, `questions_20.md`, `docs/state/c920/answers/` (`build.py`, `build20.py`, `answers.json`, `answers20.json`).
+- Reader rounds: `docs/reviews/yearend-2026-12-15/` (`round_y1.md`, `round_y2.md`, `round_y3.md`, `answers/`).
 - Scoring and the findings kept: `docs/state/c920/candidates.md`.
-- Specs and their builder: `motion/specs/posts/c920/`, `docs/state/c920/posts/build_specs.py`.
+- Specs and their builder: `motion/specs/posts/c920/`, `docs/state/c920/posts/build_specs.py`, `build_specs20.py`.
 - Stills, films, frames: `docs/research/motion/posts/c920/`. Film checks: `docs/state/c920/posts/film_checks.md`.
 - Review page: `docs/reviews/review-2026-12-15-yearend-findings.md`.
 
 ## Next
 
-- Round Y3 scored; Part E's kept findings into `candidates.md` and the review page, with stills for those kept (and films only if one outranks the top three).
-- Row C920-1 names head 45f1797d7; a second row will name the head that carries Part E.
+- Row C920-2 on main names the head that carries Part E (the review page, candidates, films).
+- Then the next twenty questions (Part F), the same way, A to D.
