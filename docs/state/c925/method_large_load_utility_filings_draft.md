@@ -42,22 +42,32 @@ document's sha256 is kept; its text stays on the data machine.
    paragraph names it.
 2. **Load, not something else.** A figure is a row only if the words beside it say it is load: a request, a pipeline,
    demand, a campus, customers. It is not a row when those words say generation, solar, wind, storage, a plant,
-   transmission capacity, a peak or a threshold ("loads of 75 MW or greater", "demanding over 20 MW"), or when it is a
-   change from an earlier figure ("an increase of 1 GW"). A figure with no word of its own that follows a taken figure
-   in the same sentence ("with a pathway to expand to 500 MW by 2032") is taken with it. Every figure not taken is
+   transmission capacity, a peak or a threshold ("loads of 75 MW or greater", "demanding over 20 MW", "demand of 25
+   MW or higher"), when it is a change from an earlier figure ("an increase of 1 GW", "up 4 GW since July 2025"), or
+   when it is the filing's own total of two stages ("Total (pipeline + contracted) data center demand of 24.8 GW").
+   A figure with no word of its own that follows a taken figure in the same sentence ("with a pathway to expand to
+   500 MW by 2032") is taken with it. Every figure not taken is
    listed with the reason (`not_taken.csv`).
-3. **The figure.** `mw` is the figure as written, GW times 1,000; the figure and unit as written are kept, and words
+3. **The figure.** `mw` is the figure as written (in digits, or a number word up to twelve: "two gigawatts"), GW
+   times 1,000; the figure and unit as written are kept, and words
    such as "approximately", "over", "up to" and "~" in `x_qualifier`.
 4. **The stage, in the filing's own words.** The stage words that belong to the figure are the closer of the first
-   after it and the last before it, inside its own part of the sentence (up to the next figure); if none, the nearest
-   in the sentence; if none, the last in the sentences before it (said so). They are kept as written in
-   `x_stage_words`, and classed by a fixed list: **asked** (request, seeking, pipeline, potential, interest,
-   application, queue, letter of intent, memorandum of understanding, eligible, submitted), **in study** (study,
-   engineering, evaluation, cluster), **under agreement** (signed or executed agreements, electric or energy service
-   agreements, letters of agreement, transmission security agreements, development, construction or reimbursement
-   agreements, contracted, committed, under construction, not yet served), **in service** (energized, in service,
-   currently served, online, operational), else **not stated**. Stage words the sentence denies are not the stage
-   ("requests without signed agreements" is not under agreement).
+   after it and the last before it, inside its own part of the sentence (up to the next figure). Words between two
+   figures are the earlier one's up to the last comma, "and", "including" or "with" between them, and the later one's
+   after it ("11.4 GW under signed electric service agreements and 8.5 GW under construction"; "10 GW of already
+   energized load, and 21 GW has been classified as studied load"). A figure with none of its own takes the stage of
+   the figure before it in the sentence ("175 megawatts beginning in late 2027 ... with growth of up to 1,100
+   megawatts"); if none, the nearest in the sentence that is not nearer another figure taken; if none, the last in the
+   sentences before it (said so). Stage words the sentence denies are not the stage ("requests without signed
+   agreements"), nor are words of service in the future ("scheduled to come online"). They are kept as written in
+   `x_stage_words`, and classed by a fixed list: **asked** (request, submitted, seeking, pipeline, potential, interest,
+   application, queue, letter of intent, memorandum of understanding, eligible), **in study** (study, studied,
+   engineering, being evaluated, cluster), **under agreement** (signed or executed agreements, electric or energy
+   service agreements, data center agreements, letters of agreement, transmission security agreements, development,
+   construction or reimbursement agreements, contracted, committed, under construction, not yet served), **in
+   service** (energized, in service, currently served, currently online, came online, operational), else **not
+   stated**. Where chain 900's NorthWestern reader kept only part of a sentence and its stage column names the stage,
+   that column is used and the row says so.
 5. **The date stated for service.** The first phrase after the figure, inside its part, that names a year ("beginning
    in late 2027", "by 2030", "through 2032", a deck's "2031F"), in its words; a phrase that dates an event ("In 2025,
    we ...") or a report ("as of") is not taken.

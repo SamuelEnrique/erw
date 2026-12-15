@@ -4,6 +4,8 @@ aep,2026-10-28,dev:aep_batchzero.out,75 MW,"a threshold, not load"
 aep,2026-10-28,dev:aep_batchzero.out,25 MW,"a threshold, not load"
 aep,2026-10-28,dev:aep_gw_read.out,25 MW,"a threshold, not load"
 aep,2026-10-28,dev:aep_ohtco_read.out,3.2 GWs,not load: transmission capacity
+aep,2025-10-29,dev:aep_read.out,4 GW,a change from an earlier figure
+dominion,2026-11-13,dev:research:dominion-02,25 MW,"a threshold, not load"
 exelon,2026-02-12,dev:exelon_gw.out,6.5+ GW,not load: Solar
 exelon,2026-05-06,dev:exelon_gw.out,6.5+ GW,not load: Solar
 exelon,2026-07-30,dev:exelon_gw.out,17 GW,no load word beside the figure
@@ -12,6 +14,8 @@ firstenergy,2025-07-30,dev:fe_gw.out,"11,130 MW",no load word beside the figure
 firstenergy,2025-07-30,dev:fe_gw.out,"11,130 MW",no load word beside the figure
 firstenergy,2026-04-28,dev:fe_gw.out,500 MWs,"a threshold, not load"
 firstenergy,2026-07-28,dev:fe_gw.out,500 MWs,"a threshold, not load"
+firstenergy,2026-07-28,dev:fe_gw.out,24.8 GW,a total of two stages (the filing's)
+firstenergy,2026-07-28,dev:fe_gw.out,24.8 GW,a total of two stages (the filing's)
 firstenergy,2026-10-27,dev:fe_gw.out,500 MWs,"a threshold, not load"
 idacorp,2026-07-30,dev:idacorp_periodic_mw.out,20 MW,"a threshold, not load"
 idacorp,2026-10-29,dev:idacorp_periodic_mw.out,20 MW,"a threshold, not load"

@@ -17,9 +17,9 @@ filings of those operating companies in the work list,126,work list rows whose c
 parents with no earnings 8-K since 2024,11,parents of the list with no earnings row in the work list
 CIKs whose SEC name differed from the name written (removed),1,"Central Hudson's 17797 named DUKE ENERGY PROGRESS (runs/c925/check_ciks.out of the first run, commit 074773aa4)"
 table rows,179,rows of runs\c925\table_c900only/large_load_utility_filings.csv
-"table rows, status asked",67,by status
-"table rows, status in study",14,by status
-"table rows, status not stated",14,by status
+"table rows, status asked",71,by status
+"table rows, status in study",12,by status
+"table rows, status not stated",12,by status
 "table rows, status under agreement",84,by status
 "table rows, reader runs/c900/sec_pipe/exelon_pipeline.py",29,by x_reader's first word
 "table rows, reader runs/c900/sec_pipe/fe_pipeline.py",134,by x_reader's first word
@@ -31,5 +31,5 @@ table rows found again: no,0,x_found_again starts with no
 figures not taken,78,rows of not_taken.csv
 figures not taken: a total of two stages (the deck's),72,"by reason, the words before the colon"
 figures not taken: not MW (chain 900's reader),6,"by reason, the words before the colon"
-development sentences (chain 900's printed passages),116,lines of runs/c925/dev/*.jsonl
-development parents,11,slugs in runs/c925/dev/
+development sentences (chain 900's printed passages),132,lines of runs/c925/dev/*.jsonl
+development parents,18,slugs in runs/c925/dev/

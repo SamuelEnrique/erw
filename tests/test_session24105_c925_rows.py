@@ -96,6 +96,33 @@ class TestRows(unittest.TestCase):
         r, _ = rows("ppl", "with non-data center customers representing 18 GW of that LC&I interconnection queue.")
         self.assertTrue(r["18"]["x_load_kind"].startswith("not data centers"))
 
+    def test_research_quotes_of_ten_qs(self):
+        # passages docs/research/large_load/utilities_2026-11-26.csv quotes from 10-Qs and releases (session 24113)
+        r, sk = rows("sempra", "approximately 24 GW of large load has been classified as base load including 10 GW of already energized load, "
+                     "and 21 GW has been classified as studied load where Oncor is the transmission service provider.")
+        self.assertEqual([r[k]["status"] for k in ("24", "10", "21")], ["not stated", "in service", "in study"])
+        r, sk = rows("dominion", "Represents customers in Virginia, including certain data centers, with actual or anticipated forecast demand of "
+                     "25 MW or higher and annual load factor of 75% or higher.")
+        self.assertEqual((r, sk.get("25 MW")), ({}, "a threshold, not load"))
+        r, _ = rows("evergy", "In 2026, the Evergy Companies signed electric service agreements (ESAs) with multiple large load customers to "
+                    "serve data centers with a projected peak steady state load of approximately 2,600 MWs.")
+        self.assertEqual((r["2,600"]["mw"], r["2,600"]["status"]), ("2600", "under agreement"))
+        r, _ = rows("mdu", "A total of 280 MW of Applied Digital's data center load is currently online.")
+        self.assertEqual(r["280"]["status"], "in service")
+        r, _ = rows("mdu", "The electric service agreement supports 430 MWs of HPC load and is currently scheduled to come online in the third "
+                    "quarter of 2027, pending various approvals, including NDPSC approval of the electric service agreement.")
+        self.assertEqual((r["430"]["status"], r["430"]["x_service_year"], r["430"]["x_state"]), ("under agreement", "2027", "ND"))
+        r, _ = rows("dte", "In March 2026, DTE Electric entered into a 1.0 gigawatt data center agreement.")
+        self.assertEqual((r["1.0"]["mw"], r["1.0"]["status"]), ("1000", "under agreement"))
+        r, sk = rows("aep", "The confidence in the 28 gigawatts (GW) of load additions by 2030, up 4 GW since July 2025, is backed by Electric "
+                     "Service Agreements or Letters of Agreement and is supported by an additional 190 GW of load requests at various stages of development.")
+        self.assertEqual((r["28"]["status"], r["190"]["status"], sk.get("4 GW")), ("under agreement", "asked", "a change from an earlier figure"))
+        r, sk = rows("centerpoint", "Houston Electric estimates that 10 gigawatts of its previously submitted base load demand and approximately "
+                     "two gigawatts of its previously submitted studied load demand remain as part of ERCOT's Batch Zero process.")
+        self.assertEqual((r["two"]["mw"], r["two"]["x_state"], r["two"]["x_grid"]), ("2000", "TX", "ERCOT"))
+        r, sk = rows("firstenergy", "Total (pipeline + contracted) data center demand of 24.8 GW, ~30% increase since 1Q26")
+        self.assertEqual((r, sk.get("24.8 GW")), ({}, "a total of two stages (the filing's)"))
+
     def test_another_bodys_figure_is_flagged(self):
         r, _ = rows("exelon", "PJM forecasts 32 GW of new data center load across its region by 2030.")
         self.assertTrue(r["32"]["x_whose"].startswith("another body's"))

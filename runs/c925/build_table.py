@@ -116,7 +116,9 @@ def nwe_rows(par, ops, ul):
     """NorthWestern's releases: chain 900's reader kept each figure's whole sentence; the generic reader reads those
     sentences, so the stage and date words are found the same way as every other parent's."""
     out, skipped, seen = [], [], set()
-    for r in read_csv(os.path.join(C900, BESPOKE["northwestern"])):
+    src = read_csv(os.path.join(C900, BESPOKE["northwestern"]))
+    st900 = {(r["release_filed"], r["x_words"], r["value"].replace(",", "")): r["stages"] for r in src}
+    for r in src:
         if not r["x_words"] or (r["release_filed"], r["x_words"]) in seen:
             continue
         seen.add((r["release_filed"], r["x_words"]))
@@ -125,6 +127,11 @@ def nwe_rows(par, ops, ul):
         rs, sk = R.rows_of(rec, ops, ul, par)
         for x in rs:
             x["x_reader"] = "runs/c900/sec_pipe/nwe_requests.py's sentences, read by runs/c925/large_load_rows.py"
+            k = (r["release_filed"], r["x_words"], x["x_value_as_written"].replace(",", ""))
+            if x["status"] == "not stated" and st900.get(k):
+                # chain 900 kept part of the sentence ("Quantica Infrastructure to evaluate ..."); its stage column read the whole
+                x["status"], x["x_stage_words"] = stage_from(st900[k])
+                x["x_stage_basis"] = "chain 900's reader, its stage column (the words are outside the part of the sentence it kept)"
         out += rs
         skipped += sk
     return out, skipped

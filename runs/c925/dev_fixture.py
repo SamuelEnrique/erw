@@ -50,6 +50,26 @@ def main():
             for f in figs:
                 out.setdefault(slug, []).append(dict(slug=slug, form=form, accession="dev", filed=filed, period="",
                                                      doc_url=f"dev:{name}", **f))
+    # session 24113: the SEC passages docs/research/large_load/utilities_2026-11-26.csv quotes (checked against their
+    # documents by that pass's verify_quotes.py), each passage's parent from the CIK in its address
+    import csv
+    csv.field_size_limit(10 ** 8)
+    cik = {}
+    for f, k in (("parents.csv", "parent_cik"), ("registrants.csv", "cik")):
+        for r in csv.DictReader(ln for ln in open(os.path.join(HERE, f), encoding="utf-8") if not ln.startswith("#")):
+            if r[k] and r["slug"]:
+                cik.setdefault(str(int(r[k])), r["slug"])
+    rp = os.path.join(HERE, "..", "..", "docs", "research", "large_load", "utilities_2026-11-26.csv")
+    for r in csv.DictReader(ln for ln in open(rp, encoding="utf-8") if not ln.startswith("#")):
+        for k, v in r.items():
+            for part in (v or "").split(" | "):
+                m = re.match(r"\s*https://www\.sec\.gov/Archives/edgar/data/(\d+)/(\d+)/\S+.*?: \"(.{20,900})\"\s*$", part)
+                if not m or m.group(1) not in cik:
+                    continue
+                text = textutil.text_of(m.group(3))
+                for f in textutil.large_load_sentences(text)[0]:
+                    out.setdefault(cik[m.group(1)], []).append(dict(slug=cik[m.group(1)], form="", accession=m.group(2), filed=r["date_read"],
+                                                                     period="", doc_url="dev:research:" + r["row_id"], **f))
     os.makedirs(os.path.join(HERE, "dev"), exist_ok=True)
     n = 0
     for slug, rows in out.items():

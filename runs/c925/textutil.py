@@ -11,7 +11,10 @@ _TAG = re.compile(r"<[^>]+>")
 KEY = re.compile(r"data[- ]cent(?:er|re)s?|hyperscal\w*|large[- ]loads?|high[- ]density loads?|load requests?|"
                  r"load interconnection|(?:electric|energy) service agreements?|\bESAs?\b|load (?:growth )?pipeline|"
                  r"LC&I|large commercial and industrial", re.I)
-FIG = re.compile(r"(?<![\w.$])(\d{1,3}(?:,\d{3})+|\d+(?:\.\d+)?)\s*(\+)?\s*(MWs?|GWs?|megawatts?|gigawatts?)\b", re.I)
+WORDNUM = {w: i + 1 for i, w in enumerate("one two three four five six seven eight nine ten eleven twelve".split())}
+# session 24113: "approximately two gigawatts" (CenterPoint's 10-Q) is a figure too, a number word up to twelve
+FIG = re.compile(r"(?<![\w.$])(\d{1,3}(?:,\d{3})+|\d+(?:\.\d+)?|(?:" + "|".join(WORDNUM) + r")(?=\s))\s*(\+)?\s*"
+                 r"(MWs?|GWs?|megawatts?|gigawatts?)\b", re.I)
 
 
 def text_of(raw):
