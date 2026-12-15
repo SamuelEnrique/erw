@@ -1,0 +1,100 @@
+{
+ "id": "coal_bars",
+ "kind": "bars",
+ "title": "US power plants switched on and closed, January to October 2026",
+ "titleLines": 2,
+ "source": "Source: EIA-860M, monthly inventory of generators (October 2026), via ERW (eia860m_operating_generators, eia860m_retired_generators). Nameplate capacity of units that began or ended operation, January to October 2026.",
+ "rows": [
+  {
+   "label": "Solar",
+   "value": 20.539,
+   "display": "20.5",
+   "tone": "mark",
+   "tick": true,
+   "name": "Solar, switched on"
+  },
+  {
+   "label": "Batteries",
+   "value": 13.099,
+   "display": "13.1",
+   "tone": "mark",
+   "tick": true,
+   "name": "Batteries, switched on"
+  },
+  {
+   "label": "Wind",
+   "value": 8.276,
+   "display": "8.3",
+   "tone": "mark",
+   "tick": true,
+   "name": "Wind, switched on"
+  },
+  {
+   "label": "Gas",
+   "value": 5.036,
+   "display": "5.0",
+   "tone": "mark",
+   "tick": true,
+   "name": "Gas, switched on"
+  },
+  {
+   "label": "Other",
+   "value": 0.084,
+   "display": "0.1",
+   "tone": "mark",
+   "tick": true,
+   "name": "Other, switched on"
+  },
+  {
+   "label": "Closed",
+   "value": 2.234,
+   "display": "2.2",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "All closed"
+  },
+  {
+   "label": "Coal closed",
+   "value": 0.0,
+   "display": "0",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "Coal, closed"
+  }
+ ],
+ "yMax": 25.0,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 10,
+   "label": "10"
+  },
+  {
+   "v": 20,
+   "label": "20 GW"
+  }
+ ],
+ "ticker": {
+  "prefix": "",
+  "decimals": 1,
+  "suffix": "",
+  "series": 0,
+  "words": "GW of nameplate capacity,\nJanuary to October 2026"
+ },
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 3,
+   "tickerIn": true
+  }
+ },
+ "facts": {
+  "question": "q28"
+ },
+ "frames": 300
+}

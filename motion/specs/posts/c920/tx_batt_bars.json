@@ -1,0 +1,68 @@
+{
+ "id": "tx_batt_bars",
+ "kind": "bars",
+ "title": "Batteries' best moment: Texas 2026 against 2025, and California 2026",
+ "titleLines": 2,
+ "source": "Source: EIA-930 hourly generation by fuel, Texas region (ERCOT), via ERW (caiso_battery_storage, eia930_region_fuel_hourly, eia930_region_hourly). Batteries' output in each day's highest hour, 2026 against the same day of 2025, days in UTC, to 13 December. California: CAISO's five-minute figure.",
+ "rows": [
+  {
+   "label": "California 2026",
+   "value": 13.441,
+   "display": "13.4",
+   "tone": "mark",
+   "tick": true,
+   "name": "California, 19 Aug 2026"
+  },
+  {
+   "label": "Texas 2025",
+   "value": 8.664,
+   "display": "8.7",
+   "tone": "mark",
+   "tick": true,
+   "name": "Texas, best hour of 2025"
+  },
+  {
+   "label": "Texas 2026",
+   "value": 11.928,
+   "display": "11.9",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "Texas, 7 pm, 2 Sep 2026"
+  }
+ ],
+ "yMax": 15.0,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 5,
+   "label": "5"
+  },
+  {
+   "v": 10,
+   "label": "10 GW"
+  }
+ ],
+ "ticker": {
+  "prefix": "",
+  "decimals": 1,
+  "suffix": "",
+  "series": 0,
+  "words": "GW from batteries\nat their best moment"
+ },
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 3,
+   "tickerIn": true
+  }
+ },
+ "facts": {
+  "question": "q33"
+ },
+ "frames": 300
+}

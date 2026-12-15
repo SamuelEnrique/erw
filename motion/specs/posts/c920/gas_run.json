@@ -1,0 +1,243 @@
+{
+ "id": "gas_run",
+ "kind": "run",
+ "title": "A gallon of regular cost more in 40 of the 49 weeks of 2026 so far than in the same week of 2025",
+ "titleLines": 3,
+ "source": "Source: EIA, weekly retail gasoline prices, via ERW (eia_retail_fuel_prices). US regular, all formulations, dollars a gallon, the first 49 weeks of each year (2026: 5 January to 7 December). Not adjusted for inflation.",
+ "x": [
+  "week of 5 Jan 2026",
+  "week of 12 Jan 2026",
+  "week of 19 Jan 2026",
+  "week of 26 Jan 2026",
+  "week of 2 Feb 2026",
+  "week of 9 Feb 2026",
+  "week of 16 Feb 2026",
+  "week of 23 Feb 2026",
+  "week of 2 Mar 2026",
+  "week of 9 Mar 2026",
+  "week of 16 Mar 2026",
+  "week of 23 Mar 2026",
+  "week of 30 Mar 2026",
+  "week of 6 Apr 2026",
+  "week of 13 Apr 2026",
+  "week of 20 Apr 2026",
+  "week of 27 Apr 2026",
+  "week of 4 May 2026",
+  "week of 11 May 2026",
+  "week of 18 May 2026",
+  "week of 25 May 2026",
+  "week of 1 Jun 2026",
+  "week of 8 Jun 2026",
+  "week of 15 Jun 2026",
+  "week of 22 Jun 2026",
+  "week of 29 Jun 2026",
+  "week of 6 Jul 2026",
+  "week of 13 Jul 2026",
+  "week of 20 Jul 2026",
+  "week of 27 Jul 2026",
+  "week of 3 Aug 2026",
+  "week of 10 Aug 2026",
+  "week of 17 Aug 2026",
+  "week of 24 Aug 2026",
+  "week of 31 Aug 2026",
+  "week of 7 Sep 2026",
+  "week of 14 Sep 2026",
+  "week of 21 Sep 2026",
+  "week of 28 Sep 2026",
+  "week of 5 Oct 2026",
+  "week of 12 Oct 2026",
+  "week of 19 Oct 2026",
+  "week of 26 Oct 2026",
+  "week of 2 Nov 2026",
+  "week of 9 Nov 2026",
+  "week of 16 Nov 2026",
+  "week of 23 Nov 2026",
+  "week of 30 Nov 2026",
+  "week of 7 Dec 2026"
+ ],
+ "xTicks": [
+  {
+   "i": 0,
+   "label": "Jan"
+  },
+  {
+   "i": 8,
+   "label": "Mar"
+  },
+  {
+   "i": 17,
+   "label": "May"
+  },
+  {
+   "i": 26,
+   "label": "Jul"
+  },
+  {
+   "i": 35,
+   "label": "Sep"
+  },
+  {
+   "i": 43,
+   "label": "Nov"
+  }
+ ],
+ "runYMin": 2.5,
+ "yMax": 4.5,
+ "yTicks": [
+  {
+   "v": 2.5,
+   "label": "$2.50"
+  },
+  {
+   "v": 3.0,
+   "label": "$3.00"
+  },
+  {
+   "v": 3.5,
+   "label": "$3.50"
+  },
+  {
+   "v": 4.0,
+   "label": "$4.00 a gallon"
+  },
+  {
+   "v": 4.5,
+   "label": ""
+  }
+ ],
+ "series": [
+  {
+   "name": "2026",
+   "tone": "cardinal",
+   "values": [
+    2.796,
+    2.779,
+    2.806,
+    2.853,
+    2.867,
+    2.902,
+    2.924,
+    2.937,
+    3.015,
+    3.502,
+    3.72,
+    3.961,
+    3.99,
+    4.12,
+    4.123,
+    4.044,
+    4.123,
+    4.452,
+    4.5,
+    4.49,
+    4.475,
+    4.305,
+    4.146,
+    4.052,
+    3.914,
+    3.831,
+    3.777,
+    3.855,
+    4.001,
+    4.096,
+    4.079,
+    4.006,
+    4.049,
+    4.085,
+    4.071,
+    4.157,
+    4.319,
+    4.478,
+    4.465,
+    4.354,
+    4.331,
+    4.284,
+    4.269,
+    4.153,
+    3.995,
+    3.805,
+    3.642,
+    3.505,
+    3.464
+   ]
+  },
+  {
+   "name": "2025",
+   "tone": "mark",
+   "values": [
+    3.047,
+    3.043,
+    3.109,
+    3.103,
+    3.082,
+    3.128,
+    3.148,
+    3.125,
+    3.078,
+    3.069,
+    3.058,
+    3.115,
+    3.162,
+    3.243,
+    3.168,
+    3.141,
+    3.133,
+    3.147,
+    3.12,
+    3.173,
+    3.16,
+    3.127,
+    3.108,
+    3.139,
+    3.213,
+    3.164,
+    3.125,
+    3.13,
+    3.121,
+    3.123,
+    3.14,
+    3.118,
+    3.125,
+    3.147,
+    3.177,
+    3.192,
+    3.168,
+    3.173,
+    3.118,
+    3.124,
+    3.061,
+    3.019,
+    3.035,
+    3.019,
+    3.056,
+    3.062,
+    3.061,
+    2.985,
+    2.94
+   ]
+  }
+ ],
+ "ticker": {
+  "prefix": "$",
+  "decimals": 2,
+  "suffix": "",
+  "series": 0,
+  "words": "a gallon of regular, US average,"
+ },
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 4
+  }
+ },
+ "facts": {
+  "question": "q29",
+  "weeks": 49,
+  "weeks_dearer": 40,
+  "first": "2026-01-05",
+  "last": "2026-12-07"
+ },
+ "frames": 300
+}

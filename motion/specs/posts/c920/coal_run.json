@@ -1,0 +1,169 @@
+{
+ "id": "coal_run",
+ "kind": "run",
+ "title": "Not one US coal unit closed from January to October 2026",
+ "titleLines": 2,
+ "source": "Source: EIA-860M, monthly inventory of generators (October 2026), via ERW (eia860m_operating_generators, eia860m_retired_generators). Nameplate capacity of units that began or ended operation, January to October 2026.",
+ "x": [
+  "end of January 2026",
+  "end of February 2026",
+  "end of March 2026",
+  "end of April 2026",
+  "end of May 2026",
+  "end of June 2026",
+  "end of July 2026",
+  "end of August 2026",
+  "end of September 2026",
+  "end of October 2026"
+ ],
+ "xTicks": [
+  {
+   "i": 0,
+   "label": "Jan"
+  },
+  {
+   "i": 1,
+   "label": "Feb"
+  },
+  {
+   "i": 2,
+   "label": "Mar"
+  },
+  {
+   "i": 3,
+   "label": "Apr"
+  },
+  {
+   "i": 4,
+   "label": "May"
+  },
+  {
+   "i": 5,
+   "label": "Jun"
+  },
+  {
+   "i": 6,
+   "label": "Jul"
+  },
+  {
+   "i": 7,
+   "label": "Aug"
+  },
+  {
+   "i": 8,
+   "label": "Sep"
+  },
+  {
+   "i": 9,
+   "label": "Oct"
+  }
+ ],
+ "yMax": 50.0,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 10,
+   "label": "10"
+  },
+  {
+   "v": 20,
+   "label": "20"
+  },
+  {
+   "v": 30,
+   "label": "30"
+  },
+  {
+   "v": 40,
+   "label": "40 GW"
+  },
+  {
+   "v": 50,
+   "label": ""
+  }
+ ],
+ "series": [
+  {
+   "name": "switched on",
+   "tone": "cardinal",
+   "values": [
+    3.961,
+    5.785,
+    9.105,
+    16.817,
+    23.57,
+    29.868,
+    32.859,
+    35.946,
+    41.453,
+    47.033
+   ]
+  },
+  {
+   "name": "closed",
+   "tone": "mark",
+   "values": [
+    0.009,
+    0.02,
+    0.025,
+    0.025,
+    0.414,
+    0.872,
+    0.876,
+    0.92,
+    0.929,
+    2.234
+   ]
+  }
+ ],
+ "ticker": {
+  "prefix": "",
+  "decimals": 1,
+  "suffix": " GW",
+  "series": 0,
+  "words": "of power plants switched on since\n1 January, to the"
+ },
+ "endWords": [
+  "closed: 2.2 GW,",
+  "98% of it gas; coal: none"
+ ],
+ "endAt": {
+  "px": 0.98,
+  "py": 0.72
+ },
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 3
+  }
+ },
+ "facts": {
+  "question": "q28",
+  "on": {
+   "petroleum": 31.799999999999997,
+   "natural_gas": 5035.500000000002,
+   "storage": 13098.999999999993,
+   "wind": 8276.0,
+   "solar": 20538.70000000001,
+   "geothermal": 43.0,
+   "biomass": 4.8,
+   "hydro": 4.4
+  },
+  "off": {
+   "biomass": 24.10000000000001,
+   "wind": 1.5000000000000004,
+   "natural_gas": 2178.0,
+   "petroleum": 5.7,
+   "hydro": 5.0,
+   "solar": 3.2,
+   "storage": 10.0,
+   "other": 6.3
+  }
+ },
+ "frames": 300
+}

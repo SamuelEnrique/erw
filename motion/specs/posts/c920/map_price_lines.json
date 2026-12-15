@@ -1,0 +1,139 @@
+{
+ "id": "map_price_lines",
+ "kind": "run",
+ "title": "US households paid 6.1% more for each unit of electricity than a year before",
+ "titleLines": 3,
+ "source": "Source: EIA, monthly retail sales of electricity, via ERW (eia_retail_electricity_prices, eia_retail_sales_monthly). Average residential price, United States, each month. Not adjusted for inflation.",
+ "x": [
+  "January 2026",
+  "February 2026",
+  "March 2026",
+  "April 2026",
+  "May 2026",
+  "June 2026",
+  "July 2026",
+  "August 2026",
+  "September 2026"
+ ],
+ "xTicks": [
+  {
+   "i": 0,
+   "label": "Jan"
+  },
+  {
+   "i": 1,
+   "label": "Feb"
+  },
+  {
+   "i": 2,
+   "label": "Mar"
+  },
+  {
+   "i": 3,
+   "label": "Apr"
+  },
+  {
+   "i": 4,
+   "label": "May"
+  },
+  {
+   "i": 5,
+   "label": "Jun"
+  },
+  {
+   "i": 6,
+   "label": "Jul"
+  },
+  {
+   "i": 7,
+   "label": "Aug"
+  },
+  {
+   "i": 8,
+   "label": "Sep"
+  }
+ ],
+ "runYMin": 14.0,
+ "yMax": 20.0,
+ "yTicks": [
+  {
+   "v": 14,
+   "label": "14"
+  },
+  {
+   "v": 16,
+   "label": "16"
+  },
+  {
+   "v": 18,
+   "label": "18 cents a kWh"
+  },
+  {
+   "v": 20,
+   "label": ""
+  }
+ ],
+ "series": [
+  {
+   "name": "2026",
+   "tone": "cardinal",
+   "values": [
+    17.45,
+    17.65,
+    18.6,
+    18.86,
+    18.44,
+    18.35,
+    18.31,
+    18.16,
+    18.17
+   ]
+  },
+  {
+   "name": "2025",
+   "tone": "mark",
+   "values": [
+    15.92,
+    16.4,
+    17.03,
+    17.2,
+    17.33,
+    17.44,
+    17.39,
+    17.57,
+    18.05
+   ]
+  }
+ ],
+ "ticker": {
+  "prefix": "",
+  "decimals": 2,
+  "suffix": " ¢",
+  "series": 0,
+  "words": "what US households paid\nfor a kWh in"
+ },
+ "endWords": [
+  "January to September:",
+  "18.19 cents in 2026",
+  "17.14 cents in 2025"
+ ],
+ "endAt": {
+  "px": 0.98,
+  "py": 0.62
+ },
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 3
+  }
+ },
+ "facts": {
+  "question": "q14",
+  "c26": 18.185691282153638,
+  "c25": 17.138668362669968,
+  "pct": 6.109126434607992
+ },
+ "frames": 300
+}
