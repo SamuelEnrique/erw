@@ -21,7 +21,10 @@ operating companies (`docs/state/c925/utility_list.csv`). The parent of each ope
 gives (one written from memory named another company and was removed). The other 25 operating companies have no
 SEC-filing parent known to the ERW (Duquesne Light, Green Mountain Power, Versant Power and 22 smaller ones, 27.2
 million MWh together). Texas's wires utilities (Oncor, CenterPoint Houston, AEP Texas, TNMP) report no retail sales to
-EIA-861, so their parents rank by their other companies; their statements are read all the same.
+EIA-861, so their parents rank by their other companies; their statements are read all the same. Twelve operating
+companies file their own 10-Q and 10-K apart from their parent's (Oncor under Sempra; Xcel's four; WEC's two; IPALCO,
+DPL and Dayton Power & Light under AES): their filings are read under their parent, each CIK checked against the SEC's
+name and state of incorporation, a filing shared with the parent read once (`runs/c925/registrants.csv`).
 
 ## What is read
 

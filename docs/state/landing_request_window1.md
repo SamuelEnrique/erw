@@ -1228,7 +1228,7 @@ git push origin HEAD:wip/c925-extract
   `<slug>.jsonl` a parent (each sentence that names data-center or large load beside a MW or GW figure, with its
   filing). Tested with a client that serves fixed bytes (`tests/test_session24103_c925_fetch.py`, 5 tests).
 - Chain 925 reads `wip/c925-extract` from this laptop and writes the rows; the table itself is a later row here.
-- **Since 11:25 UTC (session 24110) the work list holds 1,197 filings**: 126 of 12 operating companies that file their
+- **Since 11:05 UTC (session 24110) the work list holds 1,197 filings**: 126 of 12 operating companies that file their
   own 10-Q and 10-K apart from their parent were added (`runs/c925/registrants.csv`: Oncor, Xcel's four, WEC's two,
   IPALCO, DPL and Dayton Power & Light; each checked by code against the SEC's name and state of incorporation; a
   filing shared with the parent is listed once). The same command reads them; a run begun before asks only the new
