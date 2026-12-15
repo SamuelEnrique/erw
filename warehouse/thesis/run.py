@@ -3695,6 +3695,37 @@ def lead_sources_of_rows(fact, rounds, log):
     return fact
 
 
+_PUBLIC_OFFERING = re.compile(r"(?i)\b(?:initial )?public offering\b|\boffering of (?:its )?(?:class [a-z] )?common stock\b|\bat-the-market\b|\blisting\b")
+_PRIVATE_WORDS = [(re.compile(r"\s+from private investors\b"), ""), (re.compile(r"\bprivate (financings?|rounds?|capital|money|funding)\b"), r"\1"),
+                  (re.compile(r"\b(financings?|money|funding) from private (?:sources|markets)\b"), r"\1")]
+
+
+def public_offering_not_private(fact, rounds, log):
+    """Chain 930 (C53, reader b of uranium try 2 of chain 930: Centrus's USD 500 million public offering called "the
+    largest private financing"; reader b of geothermal try 3: Fervo's listing and Ormat's offering of shares called
+    "financings from private investors"): money raised on a public market is not private. A sentence of the capital
+    lead that names a company whose Capital row is a public offering of its shares, and calls the money private, is
+    written without the word."""
+    text = fact.get("text") if isinstance(fact, dict) else ""
+    if not text:
+        return fact
+    public = [str(x.get("company") or "") for x in rounds if _PUBLIC_OFFERING.search(str(x.get("kind") or ""))]
+    keys = [re.split(r"[\s,(]", c.strip(), maxsplit=1)[0] for c in public if c.strip()]
+    if not keys:
+        return fact
+    out = []
+    for sent in sentences(text):
+        if any(re.search(rf"\b{re.escape(k)}\b", sent) for k in keys) and re.search(r"\bprivate\b", sent):
+            again = sent
+            for rx, to in _PRIVATE_WORDS:
+                again = rx.sub(to, again)
+            if again != sent:
+                log(f"    capital fact: a public offering is not private money; written: {again[:120]!r}")
+                sent = again
+        out.append(sent)
+    return dict(fact, text=" ".join(out))
+
+
 def financings_word(fact, rounds, log):
     """Chain 905 (both readers of curtailment try 1: "Among the private rounds found are IPX Power's committed project
     financing"): when every row is a financing (debt, a loan, a credit facility, project finance) and none a round of
@@ -4944,7 +4975,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
     report = {"version": REPORT_VERSION, "niche": niche, "stage": stage, "geography": geography, "built": ip.utc_iso(dt.datetime.now(dt.timezone.utc)),
               "sources": [], "scope": scope, "trends": trends,
               "landscape": {"fact": {"text": "", "sources": []}, "rule": "", "companies": []}, "funnel": {"stages": [], "companies": []}, "pipeline": {"companies": []},
-              "capital": {"fact": financings_word(lead_sources_of_rows(capital_lead(gone_named(no_rows_talk(found_not_largest(largest_checked(F(T(w.get("capital", "") or cap["fact"], cap_ids or cap["fact_sources"], "capital fact")), rounds, changed, log), log), log), log, rounds), rounds, log), rounds, log), rounds, log), "rounds": rounds},
+              "capital": {"fact": public_offering_not_private(financings_word(lead_sources_of_rows(capital_lead(gone_named(no_rows_talk(found_not_largest(largest_checked(F(T(w.get("capital", "") or cap["fact"], cap_ids or cap["fact_sources"], "capital fact")), rounds, changed, log), log), log), log, rounds), rounds, log), rounds, log), rounds, log), rounds, log), "rounds": rounds},
               "incumbents": {"fact": gone_from_lead(named_have_rows(F(T(w.get("incumbents", "") or m2["incumbents"]["fact"], inc_ids or m2["incumbents"]["fact_sources"], "incumbents fact")), players, log), players, log), "players": players},
               "risks": risks, "policy": policy, "timing": timing, "open_questions": questions,
               "connector_tabs": {"note": CONNECTOR_NOTE, "columns": CONNECTOR_TABS}}

@@ -653,3 +653,27 @@ class RowsTalk(unittest.TestCase):
     def test_a_sentence_on_rows_alone_is_still_not_written(self):
         out = R.no_rows_talk({"text": "The rows hold no public money. Fervo listed in May.", "sources": ["S3"]}, lambda _: None)
         self.assertEqual(out["text"], "Fervo listed in May.")
+
+
+class PublicOfferingNotPrivate(unittest.TestCase):
+    """C53: reader b of uranium try 2 and reader b of geothermal try 3 of chain 930."""
+
+    ROUNDS = [{"company": "Fervo Energy", "kind": "Initial public offering, 80,500,000 shares of Class A common stock at USD 27.00"},
+              {"company": "Ormat Technologies", "kind": "Upsized public offering of common stock, 7,117,438 shares"},
+              {"company": "Zanskar", "kind": "Series C"}]
+
+    def test_a_listing_is_not_money_from_private_investors(self):
+        lines = []
+        out = R.public_offering_not_private({"text": "The largest financings from private investors were Fervo Energy's listing of USD 2.174 billion and Ormat's offering. Zanskar raised a private round of USD 115 million.",
+                                             "sources": ["S1"]}, self.ROUNDS, lines.append)
+        self.assertEqual(out["text"], "The largest financings were Fervo Energy's listing of USD 2.174 billion and Ormat's offering. Zanskar raised a private round of USD 115 million.")
+        self.assertTrue(any("not private money" in x for x in lines))
+
+    def test_a_public_offering_is_not_the_largest_private_financing(self):
+        out = R.public_offering_not_private({"text": "The largest private financing was Centrus Energy's USD 500 million offering.", "sources": []},
+                                            [{"company": "Centrus Energy", "kind": "underwritten public offering of Class A common stock and warrants"}], lambda _: None)
+        self.assertEqual(out["text"], "The largest financing was Centrus Energy's USD 500 million offering.")
+
+    def test_the_assembly_calls_it(self):
+        src = open(os.path.join(ROOT, "warehouse", "thesis", "run.py"), encoding="utf-8").read()
+        self.assertIn('"capital": {"fact": public_offering_not_private(financings_word(', src)
