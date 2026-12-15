@@ -296,3 +296,15 @@ One slip of the writer, recorded: atlantica.com asks for 10 seconds between requ
 | Arevon's Nighthawk financing of 11 March 2026 (USD 482 million debt, USD 169 million preferred equity, USD 268 million tax credit transfer), its start of operation (12 August 2026), Cormorant's start of construction (24 March 2026) | arevonenergy.com releases | Capital, twelve months | no rounds pass |
 | CAISO's definitions of curtailment and its kinds; the CPUC's report on curtailment terms in contracts; what the CEC's 21,112 MW covers | caiso.com; cpuc.ca.gov 2026 Padilla report; the CEC page (S16) | definition, terms, risk 2, twelve months | the store held them in part |
 | Equity rounds of the year for companies tied to surplus midday power: none found | Arevon's release lists; rondo.com/news | Capital lead | no rounds pass |
+
+## 03 Public EV fast charging in the US, try 5 (no events store; Way 2, read 15 December 2026)
+
+| Fact | Page | Used in | Why the store lacked it |
+|---|---|---|---|
+| 82,021 public DC fast ports on 15 December 2026 (the running count against the ERW's yearly series, C47) | https://afdc.energy.gov/stations/states | trend 1 | the ERW table is yearly and ends with 2025 |
+| The CRS reports on NEVI and CFI: USD 4.2 billion proposed for cancellation in the fiscal year 2027 request (3 April 2026), obligations, the paused CFI money, the court's judgment of 23 January 2026, the US-made rule | congress.gov crs_external_products R48996 and R49341 | Risks, Policy, scope | no events store |
+| Public Law 119-75 (3 February 2026); EPA's rescission of the endangerment finding (18 February 2026); FHWA's notice on the US-made share (12 February 2026); the 30C credit's end (30 June 2026) | govinfo.gov; federalregister.gov API; irs.gov | Policy, risks, twelve months | no events store |
+| EVgo's third quarter (throughput per stall 295 to 283 kWh a day), LS Power's offer of USD 2.00 a share, EVgo's DOE-guaranteed loan and bank facility | sec.gov EVgo exhibits | twelve months, Capital, EVgo row | no rounds or filings pass (C34) |
+| Voltera and Revel's combination (26 May 2026; Revel part of Voltera from 30 June 2026; EQT majority, GIP minority) and Voltera's sites | volterapower.com; gorevel.com | twelve months, rows (C46) | no merger pass |
+| Tesla's Supercharger count (worldwide only; tesla.com refused), ChargePoint, Rivian, Walmart (its 100th site, 21 August 2026; Nasdaq: WMT), Electrify America (Volkswagen's commitment ended), IONNA (over 220 locations), bp pulse, Alpitronic (Bolzano parent), BTC Power | sec.gov filings; the companies' pages; utilitydive.com; esgdive.com | companies, timing | no status pass in the store |
+| Equity rounds of the twelve months for public fast-charging companies: none found (IONNA, Voltera, Electric Era, Francis Energy) | the companies' news pages | Capital lead | no rounds pass |
