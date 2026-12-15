@@ -387,3 +387,58 @@ def test_a_stop_is_not_an_error_that_a_careful_library_swallows(tmp_path, ear):
     time.sleep(0.25)
     assert reached_the_end == [] and ear.heard == []
     assert not (tmp_path.parent / "outside_made_up.txt").exists()
+
+
+def test_a_path_that_names_another_machine_is_read_from_its_text(monkeypatch):
+    """Chain 906: on Windows a path of another machine is reached over the network when it is opened or listed, even
+    to read it, and resolving it reaches it too. The seal reads such a path from its text alone. Seen on every system
+    by setting the seal's own mark of Windows."""
+    from pathlib import PureWindowsPath
+
+    from erw.private import seal as seal_module
+
+    another = [r"\\host\share\x.txt", "//host/share/x.txt", r"\\?\UNC\host\share\x.txt", r"\\.\UNC\host\share",
+               r"\\?\GLOBALROOT\Device\Mup\host\share\x.txt", b"\\\\host\\share\\x.txt",
+               PureWindowsPath(r"\\host\share\x.txt"), r"\\127.0.0.1\c$\x.txt"]
+    this_one = [r"C:\Users\x.txt", r"\\?\C:\Users\x.txt", r"\\.\pipe\erw_made_up", r"\\?\Volume{0}\x.txt",
+                r"relative\x.txt", "/usr/x.txt", "", 3, None, "rb"]
+    monkeypatch.setattr(seal_module, "_WINDOWS", True)
+    for arg in another:
+        assert seal_module._names_another_machine(arg), arg
+    for arg in this_one:
+        assert not seal_module._names_another_machine(arg), arg
+    monkeypatch.setattr(seal_module, "_WINDOWS", False)
+    assert not any(seal_module._names_another_machine(arg) for arg in another)
+
+
+@pytest.mark.skipif(sys.platform != "win32", reason="a path that names a machine is Windows'")
+def test_inside_a_seal_no_path_of_another_machine_is_opened_listed_or_resolved(tmp_path, monkeypatch):
+    """Chain 906: a read and a listing of \\\\127.0.0.1\\... went through a seal to this machine's own file sharing, and
+    judging a write to one resolved it first. The host here is 127.0.0.1, so nothing leaves the machine even if the
+    seal let it through. Each is now refused before the path is resolved; a file of the workspace named through
+    Windows' own namespace (\\\\?\\C:\\...) is still read."""
+    from erw.private import seal as seal_module
+
+    resolved = []
+    real = seal_module._real
+    monkeypatch.setattr(seal_module, "_real", lambda path: resolved.append(os.fspath(path)) or real(path))
+    (tmp_path / "made_up.txt").write_text("made up\n", encoding="utf-8")
+    unc = r"\\127.0.0.1\erw_made_up_share"
+    tries = {
+        "open to read": lambda: open(unc + r"\x.txt", "rb"),
+        "open to write": lambda: open(unc + r"\x.txt", "wb"),
+        "open with forward slashes": lambda: open("//127.0.0.1/erw_made_up_share/x.txt", "rb"),
+        "open by UNC namespace": lambda: open(r"\\?\UNC\127.0.0.1\erw_made_up_share\x.txt", "rb"),
+        "os.listdir": lambda: os.listdir(unc),
+        "os.scandir": lambda: list(os.scandir(unc)),
+        "Path.read_text": lambda: Path(unc, "x.txt").read_text(),
+        "pandas.read_csv": lambda: pd.read_csv(unc + r"\x.csv"),
+    }
+    with sealed(tmp_path) as root:
+        for name, call in tries.items():
+            resolved.clear()
+            with pytest.raises(PrivateRunLeak, match="another machine"):
+                call()
+            assert resolved == [], f"{name}: the seal resolved {resolved} before refusing"
+        with open("\\\\?\\" + str(Path(root) / "made_up.txt"), encoding="utf-8") as f:
+            assert f.read() == "made up\n"
