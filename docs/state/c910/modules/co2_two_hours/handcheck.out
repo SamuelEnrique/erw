@@ -1,0 +1,4 @@
+ERCOT (alone, 8664 hours): hour 19 359.8704 (361), hour 12 252.9322 (361), first less second 106.9382
+CAISO (alone, 8614 hours): hour 12 178.0648 (359), hour 20 192.3354 (359), first less second -14.2707
+ERCOT (together, 8518 hours): hour 06 353.2660 (355), hour 18 351.5554 (355), first less second 1.7107
+CAISO (together, 8518 hours): hour 06 178.7877 (355), hour 18 174.0495 (355), first less second 4.7383

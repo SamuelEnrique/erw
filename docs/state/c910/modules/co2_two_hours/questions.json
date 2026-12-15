@@ -1,0 +1,10 @@
+[
+ {"id": "jc04", "question": "At which hour of the day was CAISO's grid cleanest on average in 2025?"},
+ {"id": "jc07", "question": "How much dirtier was ERCOT's grid at 7 p.m. than at noon on average in 2025?"},
+ {"id": "h01", "question": "How much cleaner was CAISO's grid at noon than at 8 p.m. in 2025?"},
+ {"id": "h02", "question": "Which hour of the day had the dirtiest grid in ERCOT in 2024?"},
+ {"id": "h03", "question": "What was ERCOT's carbon intensity from 10 a.m. to 4 p.m. in 2025?"},
+ {"id": "h04", "question": "How dirty was ERCOT's grid at 7 p.m. on 4 July 2025?"},
+ {"id": "h05", "question": "On an average day in CAISO in 2025, how many kilograms of CO2 per MWh separated the cleanest hour of the day from the dirtiest?"},
+ {"id": "h06", "question": "Was the grid in ERCOT and CAISO dirtier at 6 a.m. than at 6 p.m. in 2025?"}
+]
