@@ -17,8 +17,12 @@ Short bullets, newest first. Times UTC. Model spend: USD 0. Progress, one line a
   (`docs/accelerator/evidence_2026-12-14.md`), less the six held files. 0 differences on the live pages.
 - **The data machine's daily run started by hand at 03:28.** AVERT's two tables are now in the archive, so a code
   machine can restore them (window 910's ask).
-- **Next:** window 910's newer Research rows (C910-22 to C910-27, checked: the whole suite adds no failure) after the
-  run; then window 906's C906-2 and C906-3.
+- **Next, landing D, after its tests:** window 910's Research rows C910-22 to C910-30 (their method-note lines wait to
+  20 December, row AF14) and window 906's C906-2 to C906-5 (the large-load run, Thesis Builder's nine ready niches, the
+  battery revenue run, the fixed block). Window 906's questions 2, 3, 5 and 6 default to yes only after 24 hours; I
+  land them on your word of this morning, "the other windows' rows as they come". The private-data note's new
+  sections name no battery or storage word; its battery note stays shut to reviewers. The data machine's run takes hours and pushes last; D touches none of its files, so it lands before.
+- **Part E, one more lead:** Douglas County PUD (Washington), 5 requests: no list of load requests, so no wait.
 - **Six of window 910's files held off main (my decision, 01:37):** its hand read of the extracted deals, facilities and
   policy rows keeps each sample row's id, and those rows are held (license needed). On main they would stop the daily
   run at its held-data check, as on 12 and 13 December. The repository is public, so three of its run files with the
