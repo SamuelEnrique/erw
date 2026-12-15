@@ -11,9 +11,6 @@ Review page for Samuel: `docs/reviews/review-2026-12-15-large-load.md`.
 
 ## State, newest first
 
-- 10:45 UTC (session 24100): start. main at `9587fa216`; the shared checkout's two untracked files
-  (`docs/reviews/scv-2026-12-04/first-visit.md` and its folder) are another window's and were left as they are.
-  Read the hand-off whole (`docs/reviews/ercot-large-load-history-2026-12-14.md`) and `runs/c900/sec_pipe/`.
 - 11:10 UTC (sessions 24101 to 24107): Part A done (`docs/state/c925/utility_list.csv`, 52 parents; work list
   `runs/c925/filings_worklist.csv`, 1,071 filings). The fetch for the data machine (`runs/c925/sec_fetch.py`), the
   reader (`runs/c925/large_load_rows.py`), the table builder (`runs/c925/build_table.py`), the method note draft
@@ -27,3 +24,6 @@ Review page for Samuel: `docs/reviews/review-2026-12-15-large-load.md`.
   generic client name and no address: www.sec.gov's robots file answered 403 (the SEC's page for an undeclared
   automated tool), data.sec.gov's submissions list for one company answered 200. Nothing more of www.sec.gov is asked
   from this laptop. See "Decisions" in the review page.
+- 10:27 UTC (session 24100): start. main at `9587fa216`; the shared checkout's two untracked files
+  (`docs/reviews/scv-2026-12-04/first-visit.md` and its folder) are another window's and were left as they are.
+  Read the hand-off whole (`docs/reviews/ercot-large-load-history-2026-12-14.md`) and `runs/c900/sec_pipe/`.
