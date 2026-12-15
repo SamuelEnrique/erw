@@ -248,7 +248,8 @@ SIZE_AFTER = re.compile(r"\b" + _NOUN_135 + r"\b[^?.]{0,30}?\b(?:" + _OP_BEFORE 
 SIZE_BEFORE = re.compile(r"\b(?:" + _OP_BEFORE + r"\s+)?" + _NUM_135 + r"(?:\s+" + _OP_AFTER + r")?\s+(?:[a-z-]+\s+){0,2}" + _NOUN_135 + r"\b", re.I)
 SIZE_WORDS = (" or more", " or larger", "at least ", "larger than", "bigger than", "greater than", "smaller than", "less than")
 AVOID = tuple(a for a in AVOID if a not in SIZE_WORDS)
-CONDITIONS_READ = tuple(CONDITIONS_READ) + (r"\d[\d,]* (?:mw|megawatts?|gw|gigawatts?) or (?:more|larger)", r"at least \d[\d,]*",
+# session 23138: CONDITIONS_READ is defined above only where session 23018 (C910-8) is held; the landing branch has no C910-8
+CONDITIONS_READ = tuple(globals().get("CONDITIONS_READ", ())) + (r"\d[\d,]* (?:mw|megawatts?|gw|gigawatts?) or (?:more|larger)", r"at least \d[\d,]*",
                                             r"(?:larger|bigger|greater|smaller) than")
 _GE = {"at least", "no less than", "not less than", "or more", "or larger", "or bigger", "or greater", "or above", "and above", "and up", "and over", "and larger"}
 _GT = {"over", "above", "more than", "larger than", "bigger than", "greater than"}
