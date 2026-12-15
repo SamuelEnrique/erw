@@ -1146,9 +1146,11 @@ MARKET_RESEARCH_2 = (
     "date it closed; a company merged or bought is written as part of its new owner from that date. "
     # chain 930 (C99, both readers of curtailment try 5 and of geothermal try 5 of chain 930: Avantus's latest round
     # "not disclosed" while it closed a USD 1.05 billion corporate credit facility in August 2026; XGS Energy's Series A
-    # of May 2024 given as its latest while a USD 13 million round followed in March 2025)
-    "A private company's latest round is its latest announced financing of any kind and of any year (equity, a bridge, "
-    "a convertible note, a corporate credit facility), read on its own news page, the newest first, with its date. "
+    # of May 2024 given as its latest while a USD 13 million round followed in March 2025); with C54, the latest round
+    # stays a round of equity and a credit facility a capital row
+    "Read each private company's own news page, the newest first, for every financing it announced, with its date: its "
+    "latest round of equity of any year (a seed, a Series, a bridge of shares or convertible notes), and its credit "
+    "facilities and loans of the twelve months. "
     # chain 930 (C102, both readers of geothermal try 5 of chain 930: Fervo Energy shown through its listing of May
     # 2026, while a short seller's report of 6 October 2026 sent its shares 46% below the offering price and a
     # securities class action followed on 19 November)

@@ -560,7 +560,8 @@ class CallBDeals(unittest.TestCase):
         for line in (
                 '"For each sub-segment of the niche, search by the sub-segment\'s own words for the rounds of the twelve months of "',
                 '"a sentence that no round was found names the companies whose pages were read, never a whole kind of company; ")',
-                '"A private company\'s latest round is its latest announced financing of any kind and of any year (equity, a bridge, "',
+                '"Read each private company\'s own news page, the newest first, for every financing it announced, with its date: its "',
+                '"latest round of equity of any year (a seed, a Series, a bridge of shares or convertible notes), and its credit "',
                 '"A company\'s planned construction start is never read as a law\'s test (beginning of construction, placed in "',
                 '"A Fact on a monthly series always gives the change from the same month a year earlier; when that month stands "',
                 '"For a company that listed its shares in the twelve months, find its share price of today against its offering "',
