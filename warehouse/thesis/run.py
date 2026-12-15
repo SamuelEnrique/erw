@@ -2212,6 +2212,14 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         "kind), the Fact gives the part's share of the whole in both years beside its amount, and the title follows the "
         "share when the whole moved too: a part that fell only as the whole fell is never titled as a fall; when the notes "
         "give a named part (one country, one fuel) whose share moved the other way, the Fact says so with both shares. "
+        # chain 930 (C50, both readers of RNG try 3 of chain 930: "USD 162.71 in the week of 11 April 2022, the highest of
+        # the 240 weeks drawn", the first week of the window, while the table runs from 2015 with higher weeks before it)
+        "When the highest or lowest of the values drawn is the first value drawn, the Fact never names it as a high or a "
+        "low: the series runs before the window. "
+        # chain 930 (C51, both readers of RNG try 3 of chain 930: Montauk's default written as a D3 price below USD 1.00,
+        # while its 10-Q joins that price to trailing EBITDA below USD 10 million)
+        "When a cited passage sets a condition of several parts (a covenant, a default, a trigger, a test), the sentence "
+        "gives every part, never one alone. "
         # chain 930 (C31, reader b of RNG try 2 of chain 930: August 2026's D3 RINs set against August 2021's across EPA's
         # rule of 2025 that counts renewable natural gas's RINs at pipeline injection)
         "When the notes say a series' counting rule or definition changed in a year, its longer change is taken from that "

@@ -472,6 +472,12 @@ class CallBDeals(unittest.TestCase):
         self.assertIn("whose share moved the other way, the Fact says so with both shares", self.SRC)
         self.assertIn("news releases of the last sixty days", R.MARKET_RESEARCH_2)
 
+    def test_the_first_value_drawn_is_no_high_and_a_condition_is_whole(self):
+        """C50 and C51, both readers of RNG try 3 of chain 930: the window's first week as its high; one part of a
+        two-part covenant."""
+        self.assertIn("is the first value drawn, the Fact never names it as a high or a", self.SRC)
+        self.assertIn("gives every part, never one alone", self.SRC)
+
     def test_a_change_under_one_percent_is_little_changed(self):
         """C39, both readers of geothermal try 2 of chain 930: 9.0 MW (0.3%) written as a fall after years of rises."""
         self.assertIn("written as little changed, never as a ", self.SRC)
