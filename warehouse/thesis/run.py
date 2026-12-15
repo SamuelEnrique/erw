@@ -5321,6 +5321,10 @@ def series_line(s):
         # entity names that publisher
         ent = str(s.get("id", "")).split("|")[1].split(":")[0] if str(s.get("id", "")).count("|") >= 2 else ""
         mine = [w for w in who if ent and w.lower() == ent.lower()]
+        # chain 930 (queue try 1: "CAISO, ERCOT and SPP" under requests withdrawn from CAISO's queue, entity
+        # iso_queue:caiso): a publisher named by any part of the entity after the table's own prefix
+        parts = [p for p in re.split(r"[:_]", str(s.get("id", "")).split("|")[1])[1:] if p] if str(s.get("id", "")).count("|") >= 2 else []
+        mine = mine or [w for w in who if any(w.lower() == p.lower() for p in parts)]
         who = mine or who
         by = (who[0] if len(who) == 1 else ", ".join(who[:-1]) + " and " + who[-1]) + ", via " if who else ""
         # chain 875: a series computed from an events table says how (the NRC's megawatts, its list's rows summed)
