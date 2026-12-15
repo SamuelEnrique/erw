@@ -256,7 +256,9 @@ class FitPicks(unittest.TestCase):
     def test_pellets_draw_the_plants_before_the_domestic_price(self):
         """C20, wood pellets try 1 of chain 930 (the agent writer): the plants operating not drawn."""
         entry = FIT.match("US wood pellet production for export")
-        self.assertEqual([r["variable"] for r in entry["own"]], ["export_price", "facilities", "domestic_price"])
+        # C38 (both readers of wood pellets try 2): the plants and the price at home are near; the export price alone is drawn
+        self.assertEqual([r["variable"] for r in entry["own"]], ["export_price"])
+        self.assertEqual([r["variable"] for r in entry["near"]], ["facilities", "domestic_price"])
 
     def test_the_queue_does_not_lead_with_a_dated_sum(self):
         """C32, both readers of queue try 3 of chain 930: 429,419 MW by withdrawal date against Berkeley Lab's >750 GW."""
