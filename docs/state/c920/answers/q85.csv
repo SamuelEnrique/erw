@@ -1,0 +1,14 @@
+# Chain 920, q85: What was the largest share of Texas's power the sun supplied in a single hour this year, and when?
+# Built by docs/state/c920/answers/build_g.py, 2026-12-15T13:32:01Z
+# Careful: ERCOT's balancing area in EIA-930: solar generation over all net generation in the same hour, Central time; 2026 to 13 December. Generation, not demand: power sent to or from neighbours is left out.
+# eia930_ba_wind_solar_hourly: Retrieved: 20261215T061447Z (UTC) by warehouse/connectors/eia930_ba_wind_solar_hourly.py, from the saved six-month files:
+# eia930_ba_wind_solar_hourly: Source: eia:gridmonitor/sixMonthFiles EIA-930 six-month files (Hourly Electric Grid Monitor), https://www.eia.gov/electricity/gridmonitor/about
+# eia930_ba_wind_solar_hourly: File holds 5092403 rows, one snapshot; the previous file held 5090771 rows. Per row, source, source_url and retrieved_at say where it came from.
+# eia930_ba_supply_hourly: Retrieved: 20261215T061040Z (UTC) by warehouse/connectors/eia930_region_hourly.py
+# eia930_ba_supply_hourly: Source: eia:gridmonitor/sixMonthFiles EIA-930 six-month files (Hourly Electric Grid Monitor), https://www.eia.gov/electricity/gridmonitor/about
+# eia930_ba_supply_hourly: File holds 9213575 rows, 2018-07-01T04:00:00Z to 2026-12-14T07:00:00Z. Rebuilt whole by this run from the files above. Per row, source and x_file say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+eia930_ba_wind_solar_hourly,eia930:ERCO,net_generation_solar_mw,2025-11-02T15:00:00Z,25757.0,sol25,2025-11-02 09:00
+eia930_ba_supply_hourly,eia930:ERCO,net_generation_mw,2025-11-02T15:00:00Z,44311.0,gen25,2025-11-02 09:00
+eia930_ba_wind_solar_hourly,eia930:ERCO,net_generation_solar_mw,2026-05-02T16:00:00Z,33645.0,sol26,2026-05-02 11:00
+eia930_ba_supply_hourly,eia930:ERCO,net_generation_mw,2026-05-02T16:00:00Z,47315.0,gen26,2026-05-02 11:00

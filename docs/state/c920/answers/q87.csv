@@ -1,0 +1,118 @@
+# Chain 920, q87: And factories?
+# Built by docs/state/c920/answers/build_g.py, 2026-12-15T13:32:01Z
+# Careful: US average price by sector (the table holds USD/MWh; a tenth of it is cents a kWh), January to September of each year, each month weighted by the sector's sales that month; dollars of each year, not adjusted for inflation. Commercial: shops, offices, schools; industrial: factories and mines.
+# eia_retail_electricity_prices: Rebuilt from the ERW archive by warehouse/archive/restore.py, as of run 20261210T065912Z-github (2026-12-10T06:59:12Z); that run's own header of the table follows
+# eia_retail_electricity_prices: Retrieved: 20261210T054300Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2
+# eia_retail_electricity_prices: Source: eia:electricity/retail-sales Electric Power Monthly: average retail price of electricity (retail-sales), https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a
+# eia_retail_sales_monthly: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261128T160737Z-github (2026-11-28T16:07:37Z); that run's own header of the table follows
+# eia_retail_sales_monthly: Retrieved: 20261128T145031Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2
+# eia_retail_sales_monthly: Source: eia:electricity/retail-sales Electric Power Monthly: retail sales of electricity and number of customers by state and sector (Form EIA-861M), https://www.eia.gov/electricity/data/eia861m/
+table,entity,variable,ts_utc,value,role,label
+eia_retail_electricity_prices,eia:retail_price:US:IND,retail_price x sales,2025-01-01T00:00:00Z,7005448774.499999,US_IND_pq25,US
+eia_retail_sales_monthly,eia:retail_sales:US:IND,retail_sales,2025-01-01T00:00:00Z,84914530.6,US_IND_q25,US
+eia_retail_electricity_prices,eia:retail_price:US:IND,retail_price x sales,2025-02-01T00:00:00Z,6470937752.577001,US_IND_pq25,US
+eia_retail_sales_monthly,eia:retail_sales:US:IND,retail_sales,2025-02-01T00:00:00Z,79593330.29,US_IND_q25,US
+eia_retail_electricity_prices,eia:retail_price:US:IND,retail_price x sales,2025-03-01T00:00:00Z,6809896418.424,US_IND_pq25,US
+eia_retail_sales_monthly,eia:retail_sales:US:IND,retail_sales,2025-03-01T00:00:00Z,83659661.16,US_IND_q25,US
+eia_retail_electricity_prices,eia:retail_price:US:IND,retail_price x sales,2025-04-01T00:00:00Z,6888446083.44,US_IND_pq25,US
+eia_retail_sales_monthly,eia:retail_sales:US:IND,retail_sales,2025-04-01T00:00:00Z,85042544.24,US_IND_q25,US
+eia_retail_electricity_prices,eia:retail_price:US:IND,retail_price x sales,2025-05-01T00:00:00Z,7184304301.356,US_IND_pq25,US
+eia_retail_sales_monthly,eia:retail_sales:US:IND,retail_sales,2025-05-01T00:00:00Z,87720443.24,US_IND_q25,US
+eia_retail_electricity_prices,eia:retail_price:US:IND,retail_price x sales,2025-06-01T00:00:00Z,7950982140.3810005,US_IND_pq25,US
+eia_retail_sales_monthly,eia:retail_sales:US:IND,retail_sales,2025-06-01T00:00:00Z,90454859.39,US_IND_q25,US
+eia_retail_electricity_prices,eia:retail_price:US:IND,retail_price x sales,2025-07-01T00:00:00Z,8773941782.636,US_IND_pq25,US
+eia_retail_sales_monthly,eia:retail_sales:US:IND,retail_sales,2025-07-01T00:00:00Z,95162058.38,US_IND_q25,US
+eia_retail_electricity_prices,eia:retail_price:US:IND,retail_price x sales,2025-08-01T00:00:00Z,8538985580.842,US_IND_pq25,US
+eia_retail_sales_monthly,eia:retail_sales:US:IND,retail_sales,2025-08-01T00:00:00Z,95088926.29,US_IND_q25,US
+eia_retail_electricity_prices,eia:retail_price:US:IND,retail_price x sales,2025-09-01T00:00:00Z,7987581233.75,US_IND_pq25,US
+eia_retail_sales_monthly,eia:retail_sales:US:IND,retail_sales,2025-09-01T00:00:00Z,89748103.75,US_IND_q25,US
+eia_retail_electricity_prices,eia:retail_price:US:IND,retail_price x sales,2026-01-01T00:00:00Z,7870783499.107,US_IND_pq26,US
+eia_retail_sales_monthly,eia:retail_sales:US:IND,retail_sales,2026-01-01T00:00:00Z,84723180.83,US_IND_q26,US
+eia_retail_electricity_prices,eia:retail_price:US:IND,retail_price x sales,2026-02-01T00:00:00Z,7056691018.494001,US_IND_pq26,US
+eia_retail_sales_monthly,eia:retail_sales:US:IND,retail_sales,2026-02-01T00:00:00Z,78933904.01,US_IND_q26,US
+eia_retail_electricity_prices,eia:retail_price:US:IND,retail_price x sales,2026-03-01T00:00:00Z,7359602636.136,US_IND_pq26,US
+eia_retail_sales_monthly,eia:retail_sales:US:IND,retail_sales,2026-03-01T00:00:00Z,85976666.31,US_IND_q26,US
+eia_retail_electricity_prices,eia:retail_price:US:IND,retail_price x sales,2026-04-01T00:00:00Z,7388245264.759999,US_IND_pq26,US
+eia_retail_sales_monthly,eia:retail_sales:US:IND,retail_sales,2026-04-01T00:00:00Z,85909828.66,US_IND_q26,US
+eia_retail_electricity_prices,eia:retail_price:US:IND,retail_price x sales,2026-05-01T00:00:00Z,7710949113.504,US_IND_pq26,US
+eia_retail_sales_monthly,eia:retail_sales:US:IND,retail_sales,2026-05-01T00:00:00Z,88835819.28,US_IND_q26,US
+eia_retail_electricity_prices,eia:retail_price:US:IND,retail_price x sales,2026-06-01T00:00:00Z,8376151014.971999,US_IND_pq26,US
+eia_retail_sales_monthly,eia:retail_sales:US:IND,retail_sales,2026-06-01T00:00:00Z,91442696.67,US_IND_q26,US
+eia_retail_electricity_prices,eia:retail_price:US:IND,retail_price x sales,2026-07-01T00:00:00Z,9222489885.854,US_IND_pq26,US
+eia_retail_sales_monthly,eia:retail_sales:US:IND,retail_sales,2026-07-01T00:00:00Z,94396007.02,US_IND_q26,US
+eia_retail_electricity_prices,eia:retail_price:US:IND,retail_price x sales,2026-08-01T00:00:00Z,9033378851.800001,US_IND_pq26,US
+eia_retail_sales_monthly,eia:retail_sales:US:IND,retail_sales,2026-08-01T00:00:00Z,93707249.5,US_IND_q26,US
+eia_retail_electricity_prices,eia:retail_price:US:IND,retail_price x sales,2026-09-01T00:00:00Z,8635027353.568,US_IND_pq26,US
+eia_retail_sales_monthly,eia:retail_sales:US:IND,retail_sales,2026-09-01T00:00:00Z,90704068.84,US_IND_q26,US
+eia_retail_electricity_prices,eia:retail_price:US:COM,retail_price x sales,2025-01-01T00:00:00Z,15987041271.07,US_COM_pq25,US
+eia_retail_sales_monthly,eia:retail_sales:US:COM,retail_sales,2025-01-01T00:00:00Z,125192179.1,US_COM_q25,US
+eia_retail_electricity_prices,eia:retail_price:US:COM,retail_price x sales,2025-02-01T00:00:00Z,14718293067.713999,US_COM_pq25,US
+eia_retail_sales_monthly,eia:retail_sales:US:COM,retail_sales,2025-02-01T00:00:00Z,112697496.69,US_COM_q25,US
+eia_retail_electricity_prices,eia:retail_price:US:COM,retail_price x sales,2025-03-01T00:00:00Z,15110636805.855999,US_COM_pq25,US
+eia_retail_sales_monthly,eia:retail_sales:US:COM,retail_sales,2025-03-01T00:00:00Z,115172536.63,US_COM_q25,US
+eia_retail_electricity_prices,eia:retail_price:US:COM,retail_price x sales,2025-04-01T00:00:00Z,14545785241.835001,US_COM_pq25,US
+eia_retail_sales_monthly,eia:retail_sales:US:COM,retail_sales,2025-04-01T00:00:00Z,113196772.31,US_COM_q25,US
+eia_retail_electricity_prices,eia:retail_price:US:COM,retail_price x sales,2025-05-01T00:00:00Z,15575176410.816,US_COM_pq25,US
+eia_retail_sales_monthly,eia:retail_sales:US:COM,retail_sales,2025-05-01T00:00:00Z,120831469.44,US_COM_q25,US
+eia_retail_electricity_prices,eia:retail_price:US:COM,retail_price x sales,2025-06-01T00:00:00Z,17753974027.322998,US_COM_pq25,US
+eia_retail_sales_monthly,eia:retail_sales:US:COM,retail_sales,2025-06-01T00:00:00Z,131803816.09,US_COM_q25,US
+eia_retail_electricity_prices,eia:retail_price:US:COM,retail_price x sales,2025-07-01T00:00:00Z,20344146151.0,US_COM_pq25,US
+eia_retail_sales_monthly,eia:retail_sales:US:COM,retail_sales,2025-07-01T00:00:00Z,145315329.65,US_COM_q25,US
+eia_retail_electricity_prices,eia:retail_price:US:COM,retail_price x sales,2025-08-01T00:00:00Z,19873979241.759,US_COM_pq25,US
+eia_retail_sales_monthly,eia:retail_sales:US:COM,retail_sales,2025-08-01T00:00:00Z,143287521.57,US_COM_q25,US
+eia_retail_electricity_prices,eia:retail_price:US:COM,retail_price x sales,2025-09-01T00:00:00Z,18199201550.64,US_COM_pq25,US
+eia_retail_sales_monthly,eia:retail_sales:US:COM,retail_sales,2025-09-01T00:00:00Z,130741390.45,US_COM_q25,US
+eia_retail_electricity_prices,eia:retail_price:US:COM,retail_price x sales,2026-01-01T00:00:00Z,17225703248.106,US_COM_pq26,US
+eia_retail_sales_monthly,eia:retail_sales:US:COM,retail_sales,2026-01-01T00:00:00Z,126473592.13,US_COM_q26,US
+eia_retail_electricity_prices,eia:retail_price:US:COM,retail_price x sales,2026-02-01T00:00:00Z,16640631875.258997,US_COM_pq26,US
+eia_retail_sales_monthly,eia:retail_sales:US:COM,retail_sales,2026-02-01T00:00:00Z,115801196.07,US_COM_q26,US
+eia_retail_electricity_prices,eia:retail_price:US:COM,retail_price x sales,2026-03-01T00:00:00Z,16701580815.814001,US_COM_pq26,US
+eia_retail_sales_monthly,eia:retail_sales:US:COM,retail_sales,2026-03-01T00:00:00Z,119810479.31,US_COM_q26,US
+eia_retail_electricity_prices,eia:retail_price:US:COM,retail_price x sales,2026-04-01T00:00:00Z,15989417149.05,US_COM_pq26,US
+eia_retail_sales_monthly,eia:retail_sales:US:COM,retail_sales,2026-04-01T00:00:00Z,118440127.03,US_COM_q26,US
+eia_retail_electricity_prices,eia:retail_price:US:COM,retail_price x sales,2026-05-01T00:00:00Z,16801852344.159998,US_COM_pq26,US
+eia_retail_sales_monthly,eia:retail_sales:US:COM,retail_sales,2026-05-01T00:00:00Z,124274055.8,US_COM_q26,US
+eia_retail_electricity_prices,eia:retail_price:US:COM,retail_price x sales,2026-06-01T00:00:00Z,19162937244.488003,US_COM_pq26,US
+eia_retail_sales_monthly,eia:retail_sales:US:COM,retail_sales,2026-06-01T00:00:00Z,135140601.16,US_COM_q26,US
+eia_retail_electricity_prices,eia:retail_price:US:COM,retail_price x sales,2026-07-01T00:00:00Z,21877384069.823,US_COM_pq26,US
+eia_retail_sales_monthly,eia:retail_sales:US:COM,retail_sales,2026-07-01T00:00:00Z,150566992.91,US_COM_q26,US
+eia_retail_electricity_prices,eia:retail_price:US:COM,retail_price x sales,2026-08-01T00:00:00Z,21791398190.817997,US_COM_pq26,US
+eia_retail_sales_monthly,eia:retail_sales:US:COM,retail_sales,2026-08-01T00:00:00Z,150597084.94,US_COM_q26,US
+eia_retail_electricity_prices,eia:retail_price:US:COM,retail_price x sales,2026-09-01T00:00:00Z,20426910914.213997,US_COM_pq26,US
+eia_retail_sales_monthly,eia:retail_sales:US:COM,retail_sales,2026-09-01T00:00:00Z,143145836.82,US_COM_q26,US
+eia_retail_electricity_prices,eia:retail_price:US:RES,retail_price x sales,2025-01-01T00:00:00Z,24289576875.943996,US_RES_pq25,US
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales,2025-01-01T00:00:00Z,152572719.07,US_RES_q25,US
+eia_retail_electricity_prices,eia:retail_price:US:RES,retail_price x sales,2025-02-01T00:00:00Z,20949217423.32,US_RES_pq25,US
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales,2025-02-01T00:00:00Z,127739130.63,US_RES_q25,US
+eia_retail_electricity_prices,eia:retail_price:US:RES,retail_price x sales,2025-03-01T00:00:00Z,18625164861.524002,US_RES_pq25,US
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales,2025-03-01T00:00:00Z,109366793.08,US_RES_q25,US
+eia_retail_electricity_prices,eia:retail_price:US:RES,retail_price x sales,2025-04-01T00:00:00Z,16813121605.720001,US_RES_pq25,US
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales,2025-04-01T00:00:00Z,97750707.01,US_RES_q25,US
+eia_retail_electricity_prices,eia:retail_price:US:RES,retail_price x sales,2025-05-01T00:00:00Z,18255542150.623,US_RES_pq25,US
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales,2025-05-01T00:00:00Z,105340693.31,US_RES_q25,US
+eia_retail_electricity_prices,eia:retail_price:US:RES,retail_price x sales,2025-06-01T00:00:00Z,23733018401.584003,US_RES_pq25,US
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales,2025-06-01T00:00:00Z,136083821.11,US_RES_q25,US
+eia_retail_electricity_prices,eia:retail_price:US:RES,retail_price x sales,2025-07-01T00:00:00Z,29306468726.506,US_RES_pq25,US
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales,2025-07-01T00:00:00Z,168524834.54,US_RES_q25,US
+eia_retail_electricity_prices,eia:retail_price:US:RES,retail_price x sales,2025-08-01T00:00:00Z,27306878762.918995,US_RES_pq25,US
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales,2025-08-01T00:00:00Z,155417636.67,US_RES_q25,US
+eia_retail_electricity_prices,eia:retail_price:US:RES,retail_price x sales,2025-09-01T00:00:00Z,22901564147.265,US_RES_pq25,US
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales,2025-09-01T00:00:00Z,126878471.73,US_RES_q25,US
+eia_retail_electricity_prices,eia:retail_price:US:RES,retail_price x sales,2026-01-01T00:00:00Z,25324814519.05,US_RES_pq26,US
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales,2026-01-01T00:00:00Z,145127876.9,US_RES_q26,US
+eia_retail_electricity_prices,eia:retail_price:US:RES,retail_price x sales,2026-02-01T00:00:00Z,22599300117.66,US_RES_pq26,US
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales,2026-02-01T00:00:00Z,128041360.44,US_RES_q26,US
+eia_retail_electricity_prices,eia:retail_price:US:RES,retail_price x sales,2026-03-01T00:00:00Z,20276252370.719997,US_RES_pq26,US
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales,2026-03-01T00:00:00Z,109012109.52,US_RES_q26,US
+eia_retail_electricity_prices,eia:retail_price:US:RES,retail_price x sales,2026-04-01T00:00:00Z,18541353302.940002,US_RES_pq26,US
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales,2026-04-01T00:00:00Z,98310462.9,US_RES_q26,US
+eia_retail_electricity_prices,eia:retail_price:US:RES,retail_price x sales,2026-05-01T00:00:00Z,19665489781.484,US_RES_pq26,US
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales,2026-05-01T00:00:00Z,106645823.11,US_RES_q26,US
+eia_retail_electricity_prices,eia:retail_price:US:RES,retail_price x sales,2026-06-01T00:00:00Z,24877882416.85,US_RES_pq26,US
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales,2026-06-01T00:00:00Z,135574291.1,US_RES_q26,US
+eia_retail_electricity_prices,eia:retail_price:US:RES,retail_price x sales,2026-07-01T00:00:00Z,31060472837.833996,US_RES_pq26,US
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales,2026-07-01T00:00:00Z,169636662.14,US_RES_q26,US
+eia_retail_electricity_prices,eia:retail_price:US:RES,retail_price x sales,2026-08-01T00:00:00Z,30447070558.871998,US_RES_pq26,US
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales,2026-08-01T00:00:00Z,167660080.17,US_RES_q26,US
+eia_retail_electricity_prices,eia:retail_price:US:RES,retail_price x sales,2026-09-01T00:00:00Z,26323262517.823997,US_RES_pq26,US
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales,2026-09-01T00:00:00Z,144872110.72,US_RES_q26,US
