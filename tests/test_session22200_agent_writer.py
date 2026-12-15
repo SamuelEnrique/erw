@@ -278,5 +278,38 @@ class WhoOwns(unittest.TestCase):
         self.assertIn("Who owns, in its page's words: \"Golden Pass LNG was developed by a joint venture of QatarEnergy", EV.notes_block(offered, store))
 
 
+class WhatAnOrderDecides(unittest.TestCase):
+    """C11, LNG try 1 of chain 930 (both readers): "Trains 4 and 5, authorized at 515 Bcf/yr" for DOE's order of 30 April
+    2026, which vacated Train 5 and cut the volume to 350 Bcf/yr; the passages shown were the order's opening."""
+
+    ORDER = ("ORDER ........................................ 17 I. INTRODUCTION AND BACKGROUND On May 29, 2025, Cameron LNG filed a request. "
+             "Cameron LNG asks DOE to amend Order No. 3846 as follows: (1) To extend Cameron LNG's existing deadline to commence non-FTA "
+             "exports from May 5, 2026, to March 16, 2033; (2) To vacate 165 Bcf/yr of the 515 Bcf/yr authorized export volume, so that "
+             "Cameron LNG is authorized to export LNG in a volume equivalent to 350 Bcf/yr of natural gas. Previously the Expansion "
+             "Project was authorized for Trains 4 and 5 at 515 Bcf/yr.")
+
+    def test_the_order_s_parts_are_read(self):
+        got = EV.decision_passage(self.ORDER)
+        self.assertIn("as follows: (1) To extend Cameron LNG's existing deadline", got)
+        self.assertNotIn("ORDER ....", got)      # the table of contents is not read
+        self.assertIn("(2) To vacate 165 Bcf/yr", got)
+
+    def test_an_agency_s_grant_is_read_and_a_page_with_none_gives_none(self):
+        self.assertIn("DOE grants the requested FTA authorization",
+                      EV.decision_passage("Plaquemines Expansion seeks the FTA authorization for 20 years. The FTA portion falls within "
+                                          "section 3(c), and therefore, DOE grants the requested FTA authorization without modification or delay."))
+        self.assertEqual(EV.decision_passage("Golden Pass LNG shipped its first cargo on 22 April 2026, the ninth US terminal to do so."), "")
+
+    def test_register_reads_the_decision_first(self):
+        url = "https://www.energy.gov/sites/default/files/2026-04/ord3846-C.pdf"
+        store = {"events": [{"date": "2026-04-30", "rank": 2, "kind": "order or decision of a regulator, a commission, a governor or a court",
+                             "parties": "Cameron LNG", "what": "The Department of Energy granted Cameron LNG an extension of its export commencement deadline.",
+                             "sources": [{"url": url, "title": "Order 3846-C", "passages": ["Previously the Expansion Project was authorized for Trains 4 and 5."]}]}]}
+        import datetime as dt
+        r = Stand()
+        EV.register(r, store, dt.date(2026, 12, 15), pages={url: self.ORDER})
+        self.assertIn("(2) To vacate 165 Bcf/yr", r.sources[url]["cited"][0])
+
+
 if __name__ == "__main__":
     unittest.main()

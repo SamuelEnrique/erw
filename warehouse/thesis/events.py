@@ -1575,6 +1575,34 @@ def owner_passage(text, names, limit=600):
     return ""
 
 
+# Chain 930 (both readers of LNG try 1 of chain 930: "Trains 4 and 5, authorized at 515 Bcf/yr" for an order of 30 April
+# 2026 that vacated Train 5 and cut the volume to 350 Bcf/yr; the store's line said only "an extension of its export
+# commencement deadline", and the two passages shown were the order's opening, which quotes the old terms). For an
+# order or decision, the line of its page that says what it grants, denies, vacates or authorizes, with a figure or its
+# enumerated parts, is carried first among its passages.
+_DECIDES = re.compile(r"\b(?:DOE|FERC|the Commission|the Department|the Court|the Board|NRC|EPA|it|this Order) (?:is (?:hereby )?(?:granting|denying|approving|authorizing|vacating)|"
+                      r"(?:hereby )?(?:grants|denies|approves|authorizes|vacates|rescinds|grants in part))\b|\(\s*1\s*\) To [a-z]+ .{10,}?\(\s*2\s*\) To [a-z]+", re.I)
+
+
+def decision_passage(text, limit=700):
+    """Chain 930: the words of an order's page around the first place the agency says what it decides (DOE is granting,
+    FERC approves, ... ) or lists the order's numbered parts ("(1) To extend ...; (2) To vacate ..."): from the start of
+    that sentence (at most 200 characters back) to at most `limit` characters, cut at a word, whitespace folded; a table
+    of contents is not read; "" when none. A page's text from a PDF has no line ends to split on, so the words are taken
+    around the match."""
+    flat = re.sub(r"\s+", " ", (text or "").replace("**", ""))
+    for m in _DECIDES.finditer(flat):
+        if "....." in flat[max(0, m.start() - 120):m.end() + 120]:
+            continue      # a table of contents
+        stop = flat.rfind(". ", max(0, m.start() - 200), m.start())
+        start = stop + 2 if stop >= 0 else max(0, flat.rfind(" ", 0, max(0, m.start() - 200)) + 1)
+        words = flat[start:start + limit]
+        if len(flat) > start + limit:
+            words = words.rsplit(" ", 1)[0]
+        return words.strip()
+    return ""
+
+
 def money_event(e):
     """Chain 930: an event about money paid to a named recipient (a round, a financing, a loan, an award), by its kind or
     by an amount in its sentence."""
@@ -1632,6 +1660,14 @@ def register(r, store, today=None, pages=None):
                     if who in cited:
                         cited.remove(who)
                     cited.insert(0, who)
+                # chain 930: what an order decides, in its page's words, read first among the order's passages
+                if str(e.get("kind") or "").startswith("order or decision"):
+                    rule_ = decision_passage((pages or {}).get(s["url"], ""))
+                    if rule_:
+                        r.source(s["url"], s.get("title", ""), s.get("page_age", ""), rule_)
+                        cited = r.sources[s["url"]]["cited"]
+                        cited.remove(rule_)
+                        cited.insert(0, rule_)
                 # chain 930: the line of its page that names who owns a party, read after who pays
                 owns = "" if owners else owner_passage("\n".join(list(s.get("passages") or []) + [(pages or {}).get(s["url"], "")]), names_)
                 if owns:

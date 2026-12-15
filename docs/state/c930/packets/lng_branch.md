@@ -1,6 +1,6 @@
 # The writer's packet: US LNG export terminals (United States), Way 1, chain 930
 
-Built 2026-12-15T11:13:01Z by `runs/c930/packet.py` with no model call: Thesis Builder's own run (`warehouse/thesis/run.py`, execute_market) was called with a stand-in for the model, and each call its writer is given is below, word for word as the run built it. The run's paid research passes were not made (research: the market; research: companies, the last twelve months, open questions), so the notes hold only the events store's block (`runs/c905/events/events_us-lng-export-terminals-united-states.json`) and its pages as numbered sources. The small call for the series' words was not made (the run goes on with the niche's own words, as when it fails). Calls B and C are built on placeholders of the answers before them, written "(your ...)": the writer fills them with its own answers to the calls before.
+Built 2026-12-15T11:22:12Z by `runs/c930/packet.py` with no model call: Thesis Builder's own run (`warehouse/thesis/run.py`, execute_market) was called with a stand-in for the model, and each call its writer is given is below, word for word as the run built it. The run's paid research passes were not made (research: the market; research: companies, the last twelve months, open questions), so the notes hold only the events store's block (`runs/c905/events/events_us-lng-export-terminals-united-states.json`) and its pages as numbered sources. The small call for the series' words was not made (the run goes on with the niche's own words, as when it fails). Calls B and C are built on placeholders of the answers before them, written "(your ...)": the writer fills them with its own answers to the calls before.
 
 ## Call A: structure (scope, trends, timing)
 
@@ -124,17 +124,13 @@ S3 | Venture Global Greenlights $8.6 Billion US LNG Export Expansion - Bloomberg
 March 13, 2026 at 2:28 PM UTC
 
 Venture Global Inc. will move forward with an $8.6 bi...
-S4 | UNITED STATES OF AMERICA DEPARTMENT OF ENERGY | https://www.energy.gov/sites/default/files/2026-04/ord5404.pdf | cited: A. Description of Applicant SLNG is a Delaware limited liability company with its principal place of business in Birmingham, Alabama.117 SLNG states that it is a wholly owned indirect subsidiary of Kinder Morgan, Inc.118 B. Project Updates SLNG states that it is making modifications to the existing  | 5404
+S4 | UNITED STATES OF AMERICA DEPARTMENT OF ENERGY | https://www.energy.gov/sites/default/files/2026-04/ord5404.pdf | cited: A. Description of Applicant SLNG is a Delaware limited liability company with its principal place of business in Birmingham, Alabama.117 SLNG states that it is a wholly owned indirect subsidiary of Kinder Morgan, Inc.118 B. Project Updates SLNG states that it is making modifications to the existing  | 8 associated transportation by marine vessel.33 This Order grants, without further review, the Application, as amended by the Amendment Application and Supplement, on the basis of this Categorical Exclusion. In sum, DOE grants the Application, as amended by the Amendment Application and Supplement,  | 5404
 
 APRIL 2, 2026
 
 (LNG) in a volume equivalent to 28.25 billion cubic feet (Bcf) per year (Bcf/yr) of natural gas
 
-(approximately 0.08 Bcf per day ... | ”^18 SLNG states that, through these
-
-modifications, the maximum liquefaction capacity at the Elba Island Terminal will increase from
-
-130 Bcf/yr to 1...
+(approximately 0.08 Bcf per day ...
 S5 | Plaquemines Expansion October 2026 DOE Progress ... | https://www.energy.gov/sites/default/files/2026-10/Plaquemines%20Expansion%20October%202026%20DOE%20Progress%20Report.pdf | cited: • Plaquemines Expansion and its affiliate, Venture Global Plaquemines LNG, LLC (“Plaquemines LNG”), jointly submitted to the Federal Energy Regulatory Commission (“FERC”) their application for the siting, construction, and operation of the Project on November 17, 2025 (“FERC Application”) | On May 6, 2026, DOE/HGEO issued Order No. **5418, authorizing Plaquemines Expansion**
 
 October 1, 2026
@@ -142,14 +138,14 @@ October 1, 2026
 Attention: Plaquemines Expansion, LLC
 
 Docket ... | 5418 – Semi-annual Status Report Dear Staff of the Hydrocarbons and Geothermal Energy Office: 5418 issued in Docket No. 5418, DOE/HGEO granted long-term, multi-contract authorization to export liquefied natural gas (“LNG”) to countries with which the United States currently has, or in the future wil
-S6 | UNITED STATES OF AMERICA DEPARTMENT OF ENERGY HYDROCARBONS AND GEOTHERMAL ENERGY OFFICE ________________________________ | https://www.energy.gov/sites/default/files/2026-05/ord5418.pdf | cited: ”^32
+S6 | UNITED STATES OF AMERICA DEPARTMENT OF ENERGY HYDROCARBONS AND GEOTHERMAL ENERGY OFFICE ________________________________ | https://www.energy.gov/sites/default/files/2026-05/ord5418.pdf | cited: The FTA portion of Plaquemines Expansion’s Application falls within section 3(c), as amended, and therefore, DOE grants the requested FTA authorization without modification or delay.40 (2) In light of DOE’s statutory obligation to grant the FTA portion of this Application without modification or del | ”^32
 
 Plaquemines Expansion would start “construction of the new facilities for the Expansion
 
 Project soon after the receipt of FERC authorization an... | The volume authorized in this Order is equivalent to 1,624.25 Bcf/yr of natural gas for a 20-year
 
-term to commence on the date of first commercial ex... | DESCRIPTION OF REQUEST On November 17, 2025, Plaquemines Expansion, LLC (Plaquemines Expansion) filed an application (Application)1 with the Department of Energy's (DOE) Office of Fossil Energy and Carbon Management (FECM) (now known as the Hydrocarbons and Geothermal Energy Office)2 under section 3
-S7 | UNITED STATES OF AMERICA DEPARTMENT OF ENERGY | https://www.energy.gov/sites/default/files/2026-07/ord5447.pdf | cited: Order is equivalent to **1,293.75** Bcf/yr of natural gas for a 20-year term to commence on the date
+term to commence on the date of first commercial ex...
+S7 | UNITED STATES OF AMERICA DEPARTMENT OF ENERGY | https://www.energy.gov/sites/default/files/2026-07/ord5447.pdf | cited: The FTA portion of Argent LNG’s Application falls within section 3(c), as amended, and therefore, DOE grants the requested FTA authorization without modification or delay.36 (2) In light of DOE’s statutory obligation to grant the FTA portion of this Application without modification or delay, there i | Order is equivalent to **1,293.75** Bcf/yr of natural gas for a 20-year term to commence on the date
 
 )
 
@@ -157,7 +153,7 @@ ARGENT LNG, LLC ) DOCKET NO.  | The volume authorized in this
 
 Order is equivalent to 1,293.75 Bcf/yr of natural gas for a 20-year term to commence on the date
 
-of first commercial e... | DESCRIPTION OF REQUEST On March 10, 2026, Argent LNG, LLC (Argent LNG) filed an application (Application)1 with the Department of Energy’s (DOE) Hydrocarbons and Geothermal Energy Office (HGEO)2 under section 3 of the Natural Gas Act (NGA)3 and Part 590 of DOE’s regulations.4 Argent LNG requests lon
+of first commercial e...
 S8 | DC Circuit upholds FERC approval of Louisiana LNG terminal - E&E News by POLITICO | https://www.eenews.net/articles/dc-circuit-upholds-ferc-approval-of-louisiana-lng-terminal/ | cited: A federal appeals court has roundly rejected environmental groups’ challenge to the federal government’s approval of a massive liquefied natural gas e... | Circuit Court of Appeals found that the Federal Energy Regulatory Commission complied with federal law when it authorized construction of Venture Glob... | The court tossed out a lawsuit from green groups and commercial fishermen against the CP2 project. The court tossed out a lawsuit from green groups and commercial fishermen against the CP2 project. DC Circuit upholds FERC approval of Louisiana LNG terminal The court tossed out a lawsuit from green g
 S9 | FERC Takes Historic Action Launching First LNG Authorization Program | https://www.ferc.gov/news-events/news/ferc-takes-historic-action-launching-first-lng-authorization-program | cited: In a historic, unanimous vote, the Federal Energy Regulatory Commission (FERC) **proposed accelerating liquefied natural gas (LNG) infrastructure deve... | ** **RM26-2-001** **|** **Presentation**
 
@@ -199,16 +195,16 @@ S24 | 555 Eleventh Street, N.W., Suite 1000 Washington, D.C. 20004-1304 | https:
 **April 1, 2026**
 
 On February 3, 2026, Delfin was cond... | For that purpose, Delfin was running a cleaning pig with an in-line inspection tool through the pipeline, when there was a pipeline rupture approximately 650 feet north of the shoreline, with a resulting fire and a release of approximately 56 MMcf of natural gas. | April 1, 2026 Page 2 recognizing that it will be the first offshore LNG export project.1 On June 15, 2025, Delfin submitted its executed DWPA license to MARAD, and the license is now fully effective. April 1, 2026 Page 3 On February 3, 2026, Delfin was conducting testing of the integrity and status 
-S25 | UNITED STATES OF AMERICA DEPARTMENT OF ENERGY | https://www.energy.gov/sites/default/files/2026-04/ord3846-C.pdf | cited: 3846 (as previously amended), in part, as follows:
+S25 | UNITED STATES OF AMERICA DEPARTMENT OF ENERGY | https://www.energy.gov/sites/default/files/2026-04/ord3846-C.pdf | cited: 3846, as amended,10 Cameron LNG asks DOE to amend the Order as follows: (1) To extend Cameron LNG’s existing deadline to commence non-FTA exports from May 5, 2026, to March 16, 2033;11 (2) To vacate 165 Bcf/yr of the 515 Bcf/yr authorized export volume, so that Cameron LNG is authorized to export LN | 3846 (as previously amended), in part, as follows:
 
 (i) DOE is granting the requested extension of Cameron LNG’s export
 
 commencement deadline of May ... | Cameron Terminal, and . . . extend[ing] through December 31, 2050.”6 Further, Cameron LNG “must commence commercial export operations . . . no later than May 5, 2026.”7 On October 23, 2025, Cameron LNG filed a consolidated “Application for Commencement Extension, Term Extension, and Partial Vacatur”
-S26 | UNITED STATES OF AMERICA DEPARTMENT OF ENERGY | https://www.energy.gov/documents/ord3846-cpdf | cited: 3846-C **APRIL 30, 2026** · (i) DOE is granting the requested extension of Cameron LNG’s export commencement deadline of May 5, 2026, established in O... | 3846 (as previously amended), in part, as follows:
+S26 | UNITED STATES OF AMERICA DEPARTMENT OF ENERGY | https://www.energy.gov/documents/ord3846-cpdf | cited: 3846, as amended,10 Cameron LNG asks DOE to amend the Order as follows: (1) To extend Cameron LNG’s existing deadline to commence non-FTA exports from May 5, 2026, to March 16, 2033;11 (2) To vacate 165 Bcf/yr of the 515 Bcf/yr authorized export volume, so that Cameron LNG is authorized to export LN | 3846-C **APRIL 30, 2026** · (i) DOE is granting the requested extension of Cameron LNG’s export commencement deadline of May 5, 2026, established in O... | 3846 (as previously amended), in part, as follows:
 
 (i) DOE is granting the requested extension of Cameron LNG’s export
 
-commencement deadline of May ... | 3846, Cameron LNG is authorized to export domestically produced liquefied natural gas (LNG) in a volume equivalent to 515 billion cubic feet (Bcf) per year (Bcf/yr) of natural gas from the proposed Trains 4 and 5 (Expansion Project) at the Cameron LNG Terminal,4 located in Cameron and Calcasieu Pari
+commencement deadline of May ...
 S27 | UNITED STATES OF AMERICA DEPARTMENT OF ENERGY | https://www.energy.gov/sites/default/files/2025-12/ord4373-C.pdf | cited: I. INTRODUCTION AND BACKGROUND On May 29, 2025, Louisiana LNG Infrastructure LLC (Louisiana LNG) filed with the Department of Energy’s (DOE) Office of Fossil Energy and Carbon Management (FECM)1 a “Request for Extension of Export Commencement Deadline” (Request)2 under section 3 of the Natural Gas A | specifically, to **extend the deadline to commence exports from May 2, 2026, to December 31**, · commencement deadline set forth in its non-FTA **auth... | 4373 is
 
 amended to state as follows:
@@ -482,17 +478,13 @@ S3 | Venture Global Greenlights $8.6 Billion US LNG Export Expansion - Bloomberg
 March 13, 2026 at 2:28 PM UTC
 
 Venture Global Inc. will move forward with an $8.6 bi...
-S4 | UNITED STATES OF AMERICA DEPARTMENT OF ENERGY | https://www.energy.gov/sites/default/files/2026-04/ord5404.pdf | cited: A. Description of Applicant SLNG is a Delaware limited liability company with its principal place of business in Birmingham, Alabama.117 SLNG states that it is a wholly owned indirect subsidiary of Kinder Morgan, Inc.118 B. Project Updates SLNG states that it is making modifications to the existing  | 5404
+S4 | UNITED STATES OF AMERICA DEPARTMENT OF ENERGY | https://www.energy.gov/sites/default/files/2026-04/ord5404.pdf | cited: A. Description of Applicant SLNG is a Delaware limited liability company with its principal place of business in Birmingham, Alabama.117 SLNG states that it is a wholly owned indirect subsidiary of Kinder Morgan, Inc.118 B. Project Updates SLNG states that it is making modifications to the existing  | 8 associated transportation by marine vessel.33 This Order grants, without further review, the Application, as amended by the Amendment Application and Supplement, on the basis of this Categorical Exclusion. In sum, DOE grants the Application, as amended by the Amendment Application and Supplement,  | 5404
 
 APRIL 2, 2026
 
 (LNG) in a volume equivalent to 28.25 billion cubic feet (Bcf) per year (Bcf/yr) of natural gas
 
-(approximately 0.08 Bcf per day ... | ”^18 SLNG states that, through these
-
-modifications, the maximum liquefaction capacity at the Elba Island Terminal will increase from
-
-130 Bcf/yr to 1...
+(approximately 0.08 Bcf per day ...
 S5 | Plaquemines Expansion October 2026 DOE Progress ... | https://www.energy.gov/sites/default/files/2026-10/Plaquemines%20Expansion%20October%202026%20DOE%20Progress%20Report.pdf | cited: • Plaquemines Expansion and its affiliate, Venture Global Plaquemines LNG, LLC (“Plaquemines LNG”), jointly submitted to the Federal Energy Regulatory Commission (“FERC”) their application for the siting, construction, and operation of the Project on November 17, 2025 (“FERC Application”) | On May 6, 2026, DOE/HGEO issued Order No. **5418, authorizing Plaquemines Expansion**
 
 October 1, 2026
@@ -500,14 +492,14 @@ October 1, 2026
 Attention: Plaquemines Expansion, LLC
 
 Docket ... | 5418 – Semi-annual Status Report Dear Staff of the Hydrocarbons and Geothermal Energy Office: 5418 issued in Docket No. 5418, DOE/HGEO granted long-term, multi-contract authorization to export liquefied natural gas (“LNG”) to countries with which the United States currently has, or in the future wil
-S6 | UNITED STATES OF AMERICA DEPARTMENT OF ENERGY HYDROCARBONS AND GEOTHERMAL ENERGY OFFICE ________________________________ | https://www.energy.gov/sites/default/files/2026-05/ord5418.pdf | cited: ”^32
+S6 | UNITED STATES OF AMERICA DEPARTMENT OF ENERGY HYDROCARBONS AND GEOTHERMAL ENERGY OFFICE ________________________________ | https://www.energy.gov/sites/default/files/2026-05/ord5418.pdf | cited: The FTA portion of Plaquemines Expansion’s Application falls within section 3(c), as amended, and therefore, DOE grants the requested FTA authorization without modification or delay.40 (2) In light of DOE’s statutory obligation to grant the FTA portion of this Application without modification or del | ”^32
 
 Plaquemines Expansion would start “construction of the new facilities for the Expansion
 
 Project soon after the receipt of FERC authorization an... | The volume authorized in this Order is equivalent to 1,624.25 Bcf/yr of natural gas for a 20-year
 
-term to commence on the date of first commercial ex... | DESCRIPTION OF REQUEST On November 17, 2025, Plaquemines Expansion, LLC (Plaquemines Expansion) filed an application (Application)1 with the Department of Energy's (DOE) Office of Fossil Energy and Carbon Management (FECM) (now known as the Hydrocarbons and Geothermal Energy Office)2 under section 3
-S7 | UNITED STATES OF AMERICA DEPARTMENT OF ENERGY | https://www.energy.gov/sites/default/files/2026-07/ord5447.pdf | cited: Order is equivalent to **1,293.75** Bcf/yr of natural gas for a 20-year term to commence on the date
+term to commence on the date of first commercial ex...
+S7 | UNITED STATES OF AMERICA DEPARTMENT OF ENERGY | https://www.energy.gov/sites/default/files/2026-07/ord5447.pdf | cited: The FTA portion of Argent LNG’s Application falls within section 3(c), as amended, and therefore, DOE grants the requested FTA authorization without modification or delay.36 (2) In light of DOE’s statutory obligation to grant the FTA portion of this Application without modification or delay, there i | Order is equivalent to **1,293.75** Bcf/yr of natural gas for a 20-year term to commence on the date
 
 )
 
@@ -515,7 +507,7 @@ ARGENT LNG, LLC ) DOCKET NO.  | The volume authorized in this
 
 Order is equivalent to 1,293.75 Bcf/yr of natural gas for a 20-year term to commence on the date
 
-of first commercial e... | DESCRIPTION OF REQUEST On March 10, 2026, Argent LNG, LLC (Argent LNG) filed an application (Application)1 with the Department of Energy’s (DOE) Hydrocarbons and Geothermal Energy Office (HGEO)2 under section 3 of the Natural Gas Act (NGA)3 and Part 590 of DOE’s regulations.4 Argent LNG requests lon
+of first commercial e...
 S8 | DC Circuit upholds FERC approval of Louisiana LNG terminal - E&E News by POLITICO | https://www.eenews.net/articles/dc-circuit-upholds-ferc-approval-of-louisiana-lng-terminal/ | cited: A federal appeals court has roundly rejected environmental groups’ challenge to the federal government’s approval of a massive liquefied natural gas e... | Circuit Court of Appeals found that the Federal Energy Regulatory Commission complied with federal law when it authorized construction of Venture Glob... | The court tossed out a lawsuit from green groups and commercial fishermen against the CP2 project. The court tossed out a lawsuit from green groups and commercial fishermen against the CP2 project. DC Circuit upholds FERC approval of Louisiana LNG terminal The court tossed out a lawsuit from green g
 S9 | FERC Takes Historic Action Launching First LNG Authorization Program | https://www.ferc.gov/news-events/news/ferc-takes-historic-action-launching-first-lng-authorization-program | cited: In a historic, unanimous vote, the Federal Energy Regulatory Commission (FERC) **proposed accelerating liquefied natural gas (LNG) infrastructure deve... | ** **RM26-2-001** **|** **Presentation**
 
@@ -557,16 +549,16 @@ S24 | 555 Eleventh Street, N.W., Suite 1000 Washington, D.C. 20004-1304 | https:
 **April 1, 2026**
 
 On February 3, 2026, Delfin was cond... | For that purpose, Delfin was running a cleaning pig with an in-line inspection tool through the pipeline, when there was a pipeline rupture approximately 650 feet north of the shoreline, with a resulting fire and a release of approximately 56 MMcf of natural gas. | April 1, 2026 Page 2 recognizing that it will be the first offshore LNG export project.1 On June 15, 2025, Delfin submitted its executed DWPA license to MARAD, and the license is now fully effective. April 1, 2026 Page 3 On February 3, 2026, Delfin was conducting testing of the integrity and status 
-S25 | UNITED STATES OF AMERICA DEPARTMENT OF ENERGY | https://www.energy.gov/sites/default/files/2026-04/ord3846-C.pdf | cited: 3846 (as previously amended), in part, as follows:
+S25 | UNITED STATES OF AMERICA DEPARTMENT OF ENERGY | https://www.energy.gov/sites/default/files/2026-04/ord3846-C.pdf | cited: 3846, as amended,10 Cameron LNG asks DOE to amend the Order as follows: (1) To extend Cameron LNG’s existing deadline to commence non-FTA exports from May 5, 2026, to March 16, 2033;11 (2) To vacate 165 Bcf/yr of the 515 Bcf/yr authorized export volume, so that Cameron LNG is authorized to export LN | 3846 (as previously amended), in part, as follows:
 
 (i) DOE is granting the requested extension of Cameron LNG’s export
 
 commencement deadline of May ... | Cameron Terminal, and . . . extend[ing] through December 31, 2050.”6 Further, Cameron LNG “must commence commercial export operations . . . no later than May 5, 2026.”7 On October 23, 2025, Cameron LNG filed a consolidated “Application for Commencement Extension, Term Extension, and Partial Vacatur”
-S26 | UNITED STATES OF AMERICA DEPARTMENT OF ENERGY | https://www.energy.gov/documents/ord3846-cpdf | cited: 3846-C **APRIL 30, 2026** · (i) DOE is granting the requested extension of Cameron LNG’s export commencement deadline of May 5, 2026, established in O... | 3846 (as previously amended), in part, as follows:
+S26 | UNITED STATES OF AMERICA DEPARTMENT OF ENERGY | https://www.energy.gov/documents/ord3846-cpdf | cited: 3846, as amended,10 Cameron LNG asks DOE to amend the Order as follows: (1) To extend Cameron LNG’s existing deadline to commence non-FTA exports from May 5, 2026, to March 16, 2033;11 (2) To vacate 165 Bcf/yr of the 515 Bcf/yr authorized export volume, so that Cameron LNG is authorized to export LN | 3846-C **APRIL 30, 2026** · (i) DOE is granting the requested extension of Cameron LNG’s export commencement deadline of May 5, 2026, established in O... | 3846 (as previously amended), in part, as follows:
 
 (i) DOE is granting the requested extension of Cameron LNG’s export
 
-commencement deadline of May ... | 3846, Cameron LNG is authorized to export domestically produced liquefied natural gas (LNG) in a volume equivalent to 515 billion cubic feet (Bcf) per year (Bcf/yr) of natural gas from the proposed Trains 4 and 5 (Expansion Project) at the Cameron LNG Terminal,4 located in Cameron and Calcasieu Pari
+commencement deadline of May ...
 S27 | UNITED STATES OF AMERICA DEPARTMENT OF ENERGY | https://www.energy.gov/sites/default/files/2025-12/ord4373-C.pdf | cited: I. INTRODUCTION AND BACKGROUND On May 29, 2025, Louisiana LNG Infrastructure LLC (Louisiana LNG) filed with the Department of Energy’s (DOE) Office of Fossil Energy and Carbon Management (FECM)1 a “Request for Extension of Export Commencement Deadline” (Request)2 under section 3 of the Natural Gas A | specifically, to **extend the deadline to commence exports from May 2, 2026, to December 31**, · commencement deadline set forth in its non-FTA **auth... | 4373 is
 
 amended to state as follows:
