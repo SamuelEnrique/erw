@@ -1127,6 +1127,10 @@ MARKET_RESEARCH_2 = (
     "For a listed company, read its own filings of the twelve months (a current report, a quarterly report) for its credit "
     "facilities, notes, preferred stock and sales of tax credits, each with its size, its lender or buyer and its date as "
     "the filing gives them. "
+    # chain 930 (C46, both readers of EV try 4 of chain 930: Revel written as independent "as of" February 2025, while it
+    # had agreed on 26 May 2026 to combine with Voltera and was part of Voltera from 30 June 2026)
+    "For a private company, read its own news of the twelve months for a merger, an acquisition or a new owner, with the "
+    "date it closed; a company merged or bought is written as part of its new owner from that date. "
     # chain 825 (the verdicts on run 1a6cba: "32 uprates expected through 2026" was the regulator's 32 applications expected
     # through 2032; the uprate suppliers, where venture money enters, were absent)
     "Where the niche's projects pass through a regulator or an agency with its own published list or count (applications "
@@ -1976,7 +1980,8 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         "decision (project cost)\", and its cost at the start of construction kind \"start of construction (project cost)\" "
         # chain 930 (C43, both readers of curtailment try 2 of chain 930: Arevon's USD 600 million Cormorant start of
         # construction written as a round)
-        "(chain 930), never a round or a financing, and the financing of it is a row of its own when a passage "
+        "(chain 930), never a round or a financing (the report tells such a row among the twelve months' events, not in the "
+        "Capital table, and the capital lead never names a project's cost as money raised), and the financing of it is a row of its own when a passage "
         "gives one. "
         # chain 930 (C33, both readers of RNG try 2 of chain 930: Aemetis's USD 22.4 million sale of 45Z credits filed as a
         # round, while Clean Energy's larger sale of credits stood only in the timeline; both readers of EV try 3: two state
@@ -2190,6 +2195,11 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         # while the cited EIA page gave September 2026's export price, 4.4% below September 2025's)
         "When a cited passage gives the same measure for a month later than the series' last value, the Fact gives that "
         "month's value with its date beside the series' own, and the title's direction is the one the later value shows. "
+        # chain 930 (C47, both readers of EV try 4 of chain 930: "rose most in the latest year" for fast ports, while the
+        # cited count to 15 December 2026 gave 13,422 ports added in 2026 against 17,206 in 2025)
+        "When a cited page gives a running count for the current year (a stock or a total to a day), the Fact sets the "
+        "year's gain so far against the whole gain of the year before, and a title never says the latest year rose most "
+        "when the gain so far is smaller. "
         # chain 930 (C31, reader b of RNG try 2 of chain 930: August 2026's D3 RINs set against August 2021's across EPA's
         # rule of 2025 that counts renewable natural gas's RINs at pipeline injection)
         "When the notes say a series' counting rule or definition changed in a year, its longer change is taken from that "
@@ -4786,6 +4796,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
     # Capital rows are read newest first, a month alone after the days of that month
     rounds.sort(key=lambda x: (x["date"] + "-00" * (2 - x["date"].count("-"))) if isinstance(x.get("date"), str) else "", reverse=True)
     rounds[:] = one_row_a_round(rounds, log)
+    rounds[:], changed[:] = project_costs_apart(rounds, changed, log)
     F = lambda x: x if x["text"] != "not confirmed" else {"text": "", "sources": x["sources"]}      # noqa: E731  a head sentence of which nothing is confirmed is not shown
     by_src = {x["id"]: x for x in r.sources.values()}
     # chain 875: a line the Risks or open questions lean on weighs as a dated sentence of a Risk does
@@ -5047,6 +5058,40 @@ def figure_floor(risks, questions, trends, by_src, log):
 
 
 _ROUND_NAME = re.compile(r"\b(?:pre-)?(?:series [a-k]\d?|seed)\b", re.I)
+
+
+_PROJECT_COST = re.compile(r"\(project cost\)|^\s*(?:final investment decision|start of construction)\b", re.I)
+
+
+def project_costs_apart(rounds, changed, log):
+    """Chain 930 (C45, both readers of LNG try 3 of chain 930: "The capital table puts project costs among the money
+    raised", Caturus's USD 13 billion and Delfin's USD 5 billion beside the term loans, Commonwealth three times): a
+    project's cost at its final investment decision or at its start of construction is not money raised. Its row leaves
+    the Capital table; when no event of the twelve months in the same month names its company, it is told there, with
+    its amount, its investors and its sources. Returns the rows and the events."""
+    keep, events = [], list(changed)
+    for row in rounds:
+        kind = row["kind"] if isinstance(row.get("kind"), str) else ""
+        if not _PROJECT_COST.search(kind):
+            keep.append(row)
+            continue
+        company, date = str(row.get("company") or ""), str(row.get("date") or "")
+        key = re.split(r"[\s,(]", company.strip(), maxsplit=1)[0]
+        told = [e for e in events if e["date"][:7] == date[:7] and key and re.search(rf"\b{re.escape(key)}\b", e["text"]["text"])]
+        if told:
+            log(f"    capital {company}: its {kind[:40]!r} is a project's cost, not money raised; told in the event of {told[0]['date']}, the row is left out")
+            continue
+        amount = row["amount"] if isinstance(row.get("amount"), str) else ""
+        investors = row["investors"] if isinstance(row.get("investors"), str) else ""
+        if not (amount and date):
+            log(f"    capital {company}: its {kind[:40]!r} is a project's cost, not money raised; the row is left out")
+            continue
+        what = "started construction" if re.search(r"start of construction", kind, re.I) else "took its final investment decision"
+        text = f"{company} {what}, at a project cost of {amount}" + (f"; investors: {investors}" if investors and investors not in ("not disclosed", "not stated") else "") + "."
+        events.append({"date": date, "text": {"text": text, "sources": list(row.get("sources") or [])}})
+        log(f"    capital {company}: its {kind[:40]!r} is a project's cost, not money raised; told among the twelve months: {text[:100]!r}")
+    events.sort(key=lambda e: e["date"], reverse=True)
+    return keep, events
 
 
 def one_row_a_round(rounds, log):

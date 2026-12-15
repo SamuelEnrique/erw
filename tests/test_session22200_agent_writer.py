@@ -458,6 +458,13 @@ class CallBDeals(unittest.TestCase):
         self.assertIn("start of construction (project cost)", self.SRC)
         self.assertIn("gives how many there are and names them as the passage does", self.SRC)
 
+    def test_a_merger_in_the_year_and_the_pace_so_far(self):
+        """C46 and C47, both readers of EV try 4 of chain 930: Revel's merger into Voltera missed; 2026's ports added so far
+        not set against 2025's."""
+        self.assertIn("a company merged or bought is written as part of its new owner from that date", self.SRC)
+        self.assertIn("year's gain so far against the whole gain of the year before", self.SRC)
+        self.assertIn("a company merged or bought", R.MARKET_RESEARCH_2)
+
     def test_a_change_under_one_percent_is_little_changed(self):
         """C39, both readers of geothermal try 2 of chain 930: 9.0 MW (0.3%) written as a fall after years of rises."""
         self.assertIn("written as little changed, never as a ", self.SRC)
@@ -568,3 +575,45 @@ class PageTitles(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class ProjectCostsApart(unittest.TestCase):
+    """C45, both readers of LNG try 3 of chain 930: project costs among the money raised in the Capital table."""
+
+    def _rows(self):
+        return [
+            {"date": "2026-10-14", "company": "Woodside Louisiana LNG", "kind": "final investment decision (project cost)",
+             "amount": "USD 13 billion", "investors": "Williams", "sources": ["S5"]},
+            {"date": "2026-09-30", "company": "Cheniere Energy Partners", "kind": "term loan", "amount": "USD 3.25 billion",
+             "investors": "MUFG Bank (agent)", "sources": ["S9"]},
+            {"date": "2026-07-02", "company": "Commonwealth LNG", "kind": "final investment decision (project cost)",
+             "amount": "USD 21.25 billion", "investors": "not disclosed", "sources": ["S3"]},
+            {"date": "2026-05-12", "company": "Arevon", "kind": "start of construction (project cost)",
+             "amount": "USD 600 million", "investors": "", "sources": ["S7"]},
+        ]
+
+    def test_a_project_cost_leaves_the_capital_table(self):
+        events = [{"date": "2026-07-02", "text": {"text": "Commonwealth LNG took its final investment decision on its Cameron Parish terminal.", "sources": ["S3"]}}]
+        lines = []
+        rows, out = R.project_costs_apart(self._rows(), events, lines.append)
+        self.assertEqual([x["company"] for x in rows], ["Cheniere Energy Partners"])
+        # Commonwealth's decision was already an event of its month: not told twice
+        self.assertEqual(sum("Commonwealth" in e["text"]["text"] for e in out), 1)
+        woodside = [e for e in out if e["text"]["text"].startswith("Woodside")]
+        self.assertEqual(woodside[0]["text"]["text"],
+                         "Woodside Louisiana LNG took its final investment decision, at a project cost of USD 13 billion; investors: Williams.")
+        self.assertEqual(woodside[0]["text"]["sources"], ["S5"])
+        arevon = [e for e in out if e["text"]["text"].startswith("Arevon")]
+        self.assertEqual(arevon[0]["text"]["text"], "Arevon started construction, at a project cost of USD 600 million.")
+        self.assertEqual([e["date"] for e in out], sorted([e["date"] for e in out], reverse=True))
+        self.assertTrue(any("not money raised" in x for x in lines))
+
+    def test_money_raised_stays(self):
+        rows, out = R.project_costs_apart([self._rows()[1]], [], lambda _: None)
+        self.assertEqual(len(rows), 1)
+        self.assertEqual(out, [])
+
+    def test_the_assembly_calls_it_and_the_writer_is_told(self):
+        src = open(os.path.join(ROOT, "warehouse", "thesis", "run.py"), encoding="utf-8").read()
+        self.assertIn("rounds[:], changed[:] = project_costs_apart(rounds, changed, log)", src)
+        self.assertIn("the capital lead never names a project's cost as money raised", src)
