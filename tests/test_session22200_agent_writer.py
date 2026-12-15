@@ -541,6 +541,11 @@ class CallBDeals(unittest.TestCase):
         self.assertIn('"An event that runs on (a closure, a force majeure, an outage, a suspension) is told to its latest state a dated "', self.SRC)
         self.assertIn('"so has the owner of every asset a cited passage names as under construction or decided on in the twelve months; "', self.SRC)
 
+    def test_a_rank_is_said_against_its_span(self):
+        # C91: both readers of time to connect try 5 ("the highest since 2004", the first year drawn)
+        self.assertIn('"A high or a low is named against the span it is drawn from (\\"the highest of any year from 2004 to 2025\\"), "', self.SRC)
+        self.assertIn("of any year from {str(pts[0][0])[:4]} to {year}", self.SRC)
+
     def test_a_fund_s_portfolio_company_is_private(self):
         # C71: BerQ RNG, a portfolio company of Lotus Infrastructure Partners, stood "Not stated" (RNG try 4)
         self.assertIn('"a company that investment funds own (a portfolio company of a private equity or infrastructure firm, a company "', self.SRC)

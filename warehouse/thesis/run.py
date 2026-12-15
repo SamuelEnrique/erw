@@ -2366,6 +2366,10 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         # the 240 weeks drawn", the first week of the window, while the table runs from 2015 with higher weeks before it)
         "When the highest or lowest of the values drawn is the first value drawn, the Fact never names it as a high or a "
         "low: the series runs before the window. "
+        # chain 930 (C91, both readers of time to connect try 5 of chain 930: "the highest since 2004" of a series whose
+        # first year is 2004, read as if 2004 stood higher)
+        "A high or a low is named against the span it is drawn from (\"the highest of any year from 2004 to 2025\"), "
+        "never as \"since\" the first year or month drawn, which reads as if that one stood higher. "
         # chain 930 (C51, both readers of RNG try 3 of chain 930: Montauk's default written as a D3 price below USD 1.00,
         # while its 10-Q joins that price to trailing EBITDA below USD 10 million)
         "When a cited passage sets a condition of several parts (a covenant, a default, a trigger, a test), the sentence "
@@ -3440,7 +3444,9 @@ def title_direction(title, s, log=None, where=""):
         if yoy_ and what:
             new = f"{what[:1].upper() + what[1:]} {yoy_} {year}"
         if high_claim and what and annual:
-            new += f", {'its lowest' if low_rank == 0 else 'its second lowest'} value since {str(pts[0][0])[:4]}"
+            # chain 930 (C91, both readers of time to connect try 5 of chain 930: "the highest since 2004", the first year
+            # drawn, read as if 2004 stood higher): a rank is said against the years it is drawn from
+            new += f", {'its lowest' if low_rank == 0 else 'its second lowest'} of any year from {str(pts[0][0])[:4]} to {year}"
     if vague and not reach and not high_claim:
         # the writer's own subject stays; what it did and when is said in place of "is tracked"
         subject = re.sub(r"\s+(?:(?:is|are) (?:tracked|measured|recorded|counted|reported|monitored)\b.*|year by year|varied\b.*|(?:rose|fell|grew|declined|increased|decreased|climbed|dropped)\b.*)$", "", title).strip(" ,")
