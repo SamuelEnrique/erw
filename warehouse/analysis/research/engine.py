@@ -493,6 +493,8 @@ def sides_named(question, mod):
     if not groups or getattr(mod, "SIDE_NUMBER", None) is None:
         return None
     named = _sides_from(question, groups)
+    if named is None:
+        named = _sides_listed(question, groups)
     if named is None and getattr(mod, "YEAR_SIDES", False):
         # chain 910 (session 23024): one year set against another, for an answer that reads one year at a time. Tried only when the
         # answer's own entities give no sides, so an entity card is never turned into a year card
@@ -520,6 +522,40 @@ def _year_change(question):
     if len(low) != len(q) or not m or m.group(1) == m.group(2) or not CHANGE.search(low) or COMPARE.search(low) or THAN.search(low):
         return None
     return [(y, q[:m.start()] + "in " + y + q[m.end():]) for y in (m.group(1), m.group(2))]
+
+
+# chain 910 (session 23070, the eighth thirty's ja03, "How many MW of solar and how many MW of storage are active in CAISO's interconnection
+# queue?", refused as naming more than one fuel): the question asked again for a second side, its words repeated after "and". Read only
+# when the words after "and" are the last words before the first side, begin with a question word, and nothing else in the question is a
+# side; words between the first side and "and" ("how many solar projects and how many wind projects") must follow the second side too.
+# Each side's question is the first with that side in it
+LISTED_REPEAT = re.compile(r"^(?P<mid>(?: [a-z0-9]+)*?),? and (?P<again>(?:how many|how much|what)(?: [a-z0-9]+)*?) $")
+
+
+def _sides_listed(question, groups):
+    """[(the side as typed, the one-side question)] for "how many MW of A and how many MW of B ...", or None."""
+    q = re.sub(r"\s+", " ", question or "").strip()
+    low = q.lower()
+    if len(low) != len(q):
+        return None
+    phrases = sorted(((p, i) for i, g in enumerate(groups) for p in g), key=lambda x: -len(x[0]))
+    hits = []
+    for p, i in phrases:
+        for m in re.finditer(r"(?<![a-z0-9])" + re.escape(p) + r"(?![a-z0-9])", low):
+            if not any(m.start() < b and a < m.end() for a, b, _ in hits):
+                hits.append((m.start(), m.end(), i))
+    hits.sort()
+    if len(hits) != 2 or hits[0][2] == hits[1][2]:
+        return None
+    (a1, b1, _), (a2, b2, _) = hits
+    m = LISTED_REPEAT.match(low[b1:a2])
+    head = low[:a1]
+    if not m or not (head.endswith(" " + m.group("again") + " ") or head == m.group("again") + " "):
+        return None
+    rest = q[b2:]
+    if m.group("mid") and not (rest.lower() + " ").startswith(m.group("mid") + " "):
+        return None
+    return [(q[a1:b1], q[:a1] + q[a1:b1] + rest), (q[a2:b2], q[:a1] + q[a2:b2] + rest)]
 
 
 def _sides_from(question, groups):

@@ -60,7 +60,10 @@ def read_question(question):
     if other:      # chain 840 (window 2's row BW62): a fuel the card does not read is not answered with every fuel's projects
         raise NoData(f"the question names {other[0].strip()}; this answer reads battery, solar, wind, gas and nuclear projects, or all")
     if len(fuels) > 1:
-        raise NoData("the question names more than one fuel; this answer reads one, or all")
+        # chain 910 (session 23070): two fuels each asked in their own words ("how many MW of solar and how many MW of storage") are split
+        # into two questions before this answer is asked (engine._sides_listed); "solar and storage" in one breath may be hybrids, and stays
+        raise NoData(f"the question names more than one fuel ({', '.join(fuels)}); this answer reads one, or all, and gives two side by side "
+                     "when each is asked in its own words (\"how many MW of solar and how many MW of storage\")")
     # chain 910 (session 23013; found by the side-by-side build): "what share of the MW in ERCOT's queue is battery storage" was
     # given the projects and the MW, not a share. A share is refused by name; the answer does not divide one figure by another
     part = re.search(r"\b(share|percent|percentage|proportion|fraction|ratio)\b", q)
@@ -159,8 +162,9 @@ def numbers(rows):
 
 
 def card(rows, meta, n):
-    what = f"{meta['fuel']} projects" if meta["fuel"] else "projects"
-    verb = {"active": "were active in", "withdrawn": "had withdrawn from", "completed": "had completed"}[meta["status"]]
+    one = n["projects"] == 1      # session 23070: "1 battery project ... was active", not "1 battery projects ... were"
+    what = (f"{meta['fuel']} " if meta["fuel"] else "") + ("project" if one else "projects")
+    verb = {"active": "was active in" if one else "were active in", "withdrawn": "had withdrawn from", "completed": "had completed"}[meta["status"]]
     sub = (f"{fmt(n['projects'], 0)} {what}, {fmt(n['mw'] / 1000, 1)} GW in all, {verb} {poss(meta['words'])} interconnection queue"
            + (" by the end of 2025, as Berkeley Lab's data file gives it" if meta["lbnl"] else f", in {meta['grid']}'s queue report read on {rows[0]['report']}"))
     if meta["status"] == "completed" and not meta["lbnl"]:

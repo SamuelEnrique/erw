@@ -1,0 +1,67 @@
+====================================================================================================
+ja03 | How many MW of solar and how many MW of storage are active in CAISO's interconnection queue?
+log: research: queue_mw picked (its words: queue, interconnection, mw) || research: side by side, solar against storage: queue_mw is asked once a side || research: the Python file printed 9 numbers, all matched; Stata not run here (no Stata on this machine)
+id: queue_mw | answers: Side by side, solar against storage: (solar) How many solar projects, and how many MW, are active in CAISO's interconnection queue (CAISO's own queue report, the latest read)?; (storage) How many battery projects, and how many MW, are active in CAISO's interconnection queue (CAISO's own queue report, the latest read)?
+sentence: 139 solar projects, 42.6 GW in all, were active in CAISO's interconnection queue, in CAISO's queue report read on 2026-12-07; 238 battery projects, 70.1 GW in all, were active in CAISO's interconnection queue, in CAISO's queue report read on 2026-12-07
+why: MW active in CAISO's interconnection queue (CAISO's own queue report, the latest read): the largest, storage (70,096 MW), less the smallest, solar (42,592 MW), is 27,504 MW. Each side is its own answer, asked alone and computed over its own rows: the sides are not cut to the same hours or rows, and only this one figure is set against the others.
+
+solar: 139 solar projects, 42.6 GW in all, were active in CAISO's interconnection queue, in CAISO's queue report read on 2026-12-07. CAISO's own queue report, the latest read: the requests listed as active whose technology names solar, their capacity summed as the report gives it. 134 of them are hybrids, whose MW is the whole project's, as the report gives it; the 5 single-technology projects hold 0.8 GW. A request in the queue is not a plant: many withdraw before they are built.
+
+storage: 238 battery projects, 70.1 GW in all, were active in CAISO's interconnection queue, in CAISO's queue report read on 2026-12-07. CAISO's own queue report, the latest read: the requests listed as active whose technology names battery, their capacity summed as the report gives it. 153 of them are hybrids, whose MW is the whole project's, as the report gives it; the 85 single-technology projects hold 23.3 GW. A request in the queue is not a plant: many withdraw before they are built.
+numbers: {"solar_projects": 139, "solar_mw": 42592.38, "solar_hybrids": 134, "solar_unsplit": 0, "solar_mw_unsplit": 0, "solar_mw_single": 784.5, "solar_largest_mw": 3200.0, "battery_storage_projects": 238, "battery_storage_mw": 70096.463, "battery_storage_hybrids": 153, "battery_storage_unsplit": 0, "battery_storage_mw_unsplit": 0, "battery_storage_mw_single": 23271.513, "battery_storage_largest_mw": 3200.0, "sides_apart": 27504.083}
+python all matched: True | 9 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "caiso_interconnection_queue", "publisher": "CAISO", "license": "public", "read": "2026-12-07"}
+seconds: 1.2
+====================================================================================================
+l01 | How many solar projects and how many wind projects are active in ERCOT's interconnection queue?
+log: research: queue_mw picked (its words: queue, interconnection, mw) || research: side by side, solar against wind: queue_mw is asked once a side || research: the Python file printed 9 numbers, all matched; Stata not run here (no Stata on this machine)
+id: queue_mw | answers: Side by side, solar against wind: (solar) How many solar projects, and how many MW, are active in ERCOT's interconnection queue (ERCOT's own queue report, the latest read)?; (wind) How many wind projects, and how many MW, are active in ERCOT's interconnection queue (ERCOT's own queue report, the latest read)?
+sentence: 555 solar projects, 140.9 GW in all, were active in ERCOT's interconnection queue, in ERCOT's queue report read on 2026-12-07; 121 wind projects, 44.4 GW in all, were active in ERCOT's interconnection queue, in ERCOT's queue report read on 2026-12-07
+why: Projects active in ERCOT's interconnection queue (ERCOT's own queue report, the latest read): the largest, solar (555 projects), less the smallest, wind (121 projects), is 434 projects. Each side is its own answer, asked alone and computed over its own rows: the sides are not cut to the same hours or rows, and only this one figure is set against the others.
+
+solar: 555 solar projects, 140.9 GW in all, were active in ERCOT's interconnection queue, in ERCOT's queue report read on 2026-12-07. ERCOT's own queue report, the latest read: the requests listed as active whose technology names solar, their capacity summed as the report gives it. A request in the queue is not a plant: many withdraw before they are built.
+
+wind: 121 wind projects, 44.4 GW in all, were active in ERCOT's interconnection queue, in ERCOT's queue report read on 2026-12-07. ERCOT's own queue report, the latest read: the requests listed as active whose technology names wind, their capacity summed as the report gives it. A request in the queue is not a plant: many withdraw before they are built.
+numbers: {"solar_projects": 555, "solar_mw": 140923.05, "solar_hybrids": 0, "solar_unsplit": 0, "solar_mw_unsplit": 0, "solar_mw_single": 140923.05, "solar_largest_mw": 1200.0, "wind_projects": 121, "wind_mw": 44442.39, "wind_hybrids": 0, "wind_unsplit": 0, "wind_mw_unsplit": 0, "wind_mw_single": 44442.39, "wind_largest_mw": 1542.0, "sides_apart": 434}
+python all matched: True | 9 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "ercot_interconnection_queue", "publisher": "ERCOT", "license": "public", "read": "2026-12-07"}
+seconds: 1.3
+====================================================================================================
+l02 | How many MW of battery storage and how many MW of solar are active in ERCOT's interconnection queue?
+log: research: queue_mw picked (its words: queue, interconnection, mw) || research: side by side, battery storage against solar: queue_mw is asked once a side || research: the Python file printed 9 numbers, all matched; Stata not run here (no Stata on this machine)
+id: queue_mw | answers: Side by side, battery storage against solar: (battery storage) How many battery projects, and how many MW, are active in ERCOT's interconnection queue (ERCOT's own queue report, the latest read)?; (solar) How many solar projects, and how many MW, are active in ERCOT's interconnection queue (ERCOT's own queue report, the latest read)?
+sentence: 815 battery projects, 152.4 GW in all, were active in ERCOT's interconnection queue, in ERCOT's queue report read on 2026-12-07; 555 solar projects, 140.9 GW in all, were active in ERCOT's interconnection queue, in ERCOT's queue report read on 2026-12-07
+why: MW active in ERCOT's interconnection queue (ERCOT's own queue report, the latest read): the largest, battery storage (152,389 MW), less the smallest, solar (140,923 MW), is 11,466 MW. Each side is its own answer, asked alone and computed over its own rows: the sides are not cut to the same hours or rows, and only this one figure is set against the others.
+
+battery storage: 815 battery projects, 152.4 GW in all, were active in ERCOT's interconnection queue, in ERCOT's queue report read on 2026-12-07. ERCOT's own queue report, the latest read: the requests listed as active whose technology names battery, their capacity summed as the report gives it. A request in the queue is not a plant: many withdraw before they are built.
+
+solar: 555 solar projects, 140.9 GW in all, were active in ERCOT's interconnection queue, in ERCOT's queue report read on 2026-12-07. ERCOT's own queue report, the latest read: the requests listed as active whose technology names solar, their capacity summed as the report gives it. A request in the queue is not a plant: many withdraw before they are built.
+numbers: {"battery_storage_projects": 815, "battery_storage_mw": 152388.89, "battery_storage_hybrids": 0, "battery_storage_unsplit": 0, "battery_storage_mw_unsplit": 0, "battery_storage_mw_single": 152388.89, "battery_storage_largest_mw": 1043.08, "solar_projects": 555, "solar_mw": 140923.05, "solar_hybrids": 0, "solar_unsplit": 0, "solar_mw_unsplit": 0, "solar_mw_single": 140923.05, "solar_largest_mw": 1200.0, "sides_apart": 11465.84}
+python all matched: True | 9 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "ercot_interconnection_queue", "publisher": "ERCOT", "license": "public", "read": "2026-12-07"}
+seconds: 1.3
+====================================================================================================
+l03 | How many MW of solar and storage are active in CAISO's interconnection queue?
+log: research: queue_mw picked (its words: queue, interconnection, mw) || research: queue_mw not answered (the question names more than one fuel; this answer reads one, or all)
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question names more than one fuel; this answer reads one, or all.
+seconds: 0.0
+====================================================================================================
+l04 | How many MW of solar are active in CAISO's interconnection queue?
+log: research: queue_mw picked (its words: queue, interconnection, mw) || research: the Python file printed 4 numbers, all matched; Stata not run here (no Stata on this machine)
+id: queue_mw | answers: How many solar projects, and how many MW, are active in CAISO's interconnection queue (CAISO's own queue report, the latest read)?
+sentence: 139 solar projects, 42.6 GW in all, were active in CAISO's interconnection queue, in CAISO's queue report read on 2026-12-07
+why: CAISO's own queue report, the latest read: the requests listed as active whose technology names solar, their capacity summed as the report gives it. 134 of them are hybrids, whose MW is the whole project's, as the report gives it; the 5 single-technology projects hold 0.8 GW. A request in the queue is not a plant: many withdraw before they are built.
+numbers: {"projects": 139, "mw": 42592.38, "hybrids": 134, "unsplit": 0, "mw_unsplit": 0, "mw_single": 784.5, "largest_mw": 3200.0}
+python all matched: True | 4 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "caiso_interconnection_queue", "publisher": "CAISO", "license": "public", "read": "2026-12-07"}
+seconds: 0.6
+====================================================================================================
+l05 | How many MW of storage are active in CAISO's interconnection queue?
+log: research: queue_mw picked (its words: queue, interconnection, mw) || research: the Python file printed 4 numbers, all matched; Stata not run here (no Stata on this machine)
+id: queue_mw | answers: How many battery projects, and how many MW, are active in CAISO's interconnection queue (CAISO's own queue report, the latest read)?
+sentence: 238 battery projects, 70.1 GW in all, were active in CAISO's interconnection queue, in CAISO's queue report read on 2026-12-07
+why: CAISO's own queue report, the latest read: the requests listed as active whose technology names battery, their capacity summed as the report gives it. 153 of them are hybrids, whose MW is the whole project's, as the report gives it; the 85 single-technology projects hold 23.3 GW. A request in the queue is not a plant: many withdraw before they are built.
+numbers: {"projects": 238, "mw": 70096.463, "hybrids": 153, "unsplit": 0, "mw_unsplit": 0, "mw_single": 23271.513, "largest_mw": 3200.0}
+python all matched: True | 4 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "caiso_interconnection_queue", "publisher": "CAISO", "license": "public", "read": "2026-12-07"}
+seconds: 0.5
