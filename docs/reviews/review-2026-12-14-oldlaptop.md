@@ -4,7 +4,7 @@ For Samuel. Short bullets. Kept current; the state now is first, then each part 
 
 **Nothing landed. Nothing was sent. No model API was called: USD 0. Everything is on branches** (`wip/c910-notes`, `wip/c910-research`, `wip/c910-research-land`, `wip/c910-extraction`). No page a visitor sees changed and no table was written.
 
-## Since 21:10 UTC (13:10 PST): the second sitting, kept current (last line written 02:59 UTC, 15 December)
+## Since 21:10 UTC (13:10 PST): the second sitting, kept current (last line written 03:30 UTC, 15 December)
 
 The window was not running from 17:22 to 21:10 UTC. Still nothing landed, nothing sent, USD 0.
 
@@ -160,6 +160,11 @@ The window was not running from 17:22 to 21:10 UTC. Still nothing landed, nothin
   - "Which month of 2025 was cheapest for a flat 100 MW load in CAISO?" was refused. Now: April (USD 1.42 million); dearest January (USD 3.34 million).
   - The research branch also took chain 900's fix of `ci_caution.py` from main (test 78 failed there only for that).
   - Landing branch `36c0ce2f2`: 777 passed, none failed. Row C910-28.
+- **Which grid was cheapest over a whole year** (03:18 UTC, `55a202620`; the seventh thirty's id06, refused before).
+  - 2025, all 8,760 hours: SPP USD 28.72 per MWh, ERCOT 33.50, CAISO 35.23. A csv-only count gives the same.
+  - 2024 is refused by name: the five hubs share only 2,923 of its 8,784 hours (SPP North is short).
+  - Landing branch `0fbc2586a` holds main again (chain 906's landing merged, no conflict): 782 passed, none failed. Row C910-29.
+- **The AVERT marginal CO2 table is on this laptop now** (03:30 UTC). The data machine archived it at 02:32; restored from the bucket into `runs/c910/in`, 17,520 rows (each hour of 2023, Texas and California). Next: the marginal-rate answers asked on it.
 - **A sixth thirty, with nothing built for it (23:18 UTC): tonight's second fair count.** 8 are to be refused, 22 are not.
   - **Main's engine: 5 of 22 as asked. 3 of its 8 answers were to another question.**
   - **The branch: 9 of 22 as asked. 1 of its 10 answers dropped a condition** (the hours CAISO curtailed "while the grid was dirtier than 200 kg": it gave every hour). Now refused by name. It refused 6 of the 8 by name.
