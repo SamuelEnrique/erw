@@ -4,7 +4,7 @@ Short bullets, newest first. Times UTC. Model spend: USD 0. Progress, one line a
 
 ## Where each part stands (Tuesday 15 December, 08:00 UTC)
 
-- **Landed today:** nine landings, A to I, each with 0 differences on the 29 live pages: Part C; window 910's Research
+- **Landed today:** ten landings, A to J, each with 0 differences on the 29 live pages: Part C; window 910's Research
   rows C910-1 to C910-43 (without C910-8, which would call the model) and its documents (less six held files); window
   906's C906-1 to C906-5; these notes. Next: landing J, when window 910 writes its next row.
 - **The data machine's daily run** (started by hand at 03:28): every step so far ok, or skipped for a reason already
@@ -50,6 +50,7 @@ Short bullets, newest first. Times UTC. Model spend: USD 0. Progress, one line a
 - **Landed 06:04, deployed 06:08 (0 differences), landing F:** window 910's rows C910-36 and C910-37. **Landing G** (C910-38
   to C910-40) landed 06:40, deployed 06:44 (0 differences). **Landing H** (C910-41, the ninth thirty's two mends) landed 07:17, deployed 07:20 (0 differences).
   **Landing I** (C910-42 and C910-43) landed 07:56, deployed 07:59 (0 differences).
+  **Landing J** (window 910's documents and these notes) landed 09:00, deployed 09:03 (0 differences).
 - **Part E, three more utilities, none with a list of requests:** Chelan County PUD (Washington) states 1,428 MW of
   requests in its queue against about 228 average MW of load. Exelon's slides state a pipeline in 11 of 12 quarters,
   but name it five ways (6+ GW of expected data-center growth at the end of 2023; ~11 GW of "high probability" load
