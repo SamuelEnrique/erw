@@ -215,10 +215,13 @@ def main():
             s = rn.sr.pull(cat[sid], rn.sr.Count(None), rn.TABLE_DIR, lambda *x, **y: None)
             rows = [[p, rn.plain_num(v)] for p, v in s["points"]]
             shown = rows if len(rows) <= 30 else _shown(rows)
+            # a yearly series (every point on 1 January) is shown by its years, not their first days (reader b of EV try 4)
+            yearly = all(str(p)[4:10] in ("", "-01-01") for p, _ in rows)
+            per = (lambda p: str(p)[:4]) if yearly else (lambda p: str(p)[:10])
             out.append(f"Trend {n}:")
-            out.append(f"Chart: {rn.clean(s['title'])} ({rn.clean(s['unit'])}), {len(rows)} values, {rows[0][0][:10]} to {rows[-1][0][:10]}; series id {sid}")
+            out.append(f"Chart: {rn.clean(s['title'])} ({rn.clean(s['unit'])}), {len(rows)} values, {per(rows[0][0])} to {per(rows[-1][0])}; series id {sid}")
             out.append(rn.series_line(s))
-            out.append("Values (period: value): " + "; ".join(f"{x[0][:10]}: {x[1]}" for x in shown))
+            out.append("Values (period: value): " + "; ".join(f"{per(x[0]) if x[0] != '...' else x[0]}: {x[1]}" for x in shown))
             out.append("")
     os.makedirs(os.path.dirname(os.path.abspath(a.out)), exist_ok=True)
     with open(a.out, "w", encoding="utf-8", newline="\n") as f:
