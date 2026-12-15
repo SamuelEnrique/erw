@@ -591,7 +591,8 @@ Pennsylvania 2,010 + 3,400, Maryland 3,045 + 1,585, West Virginia 175 + 5,870, N
 ## NorthWestern Energy (Montana): three data-center requests followed through twelve quarterly releases (session 21036, 15 December)
 
 NorthWestern Energy Group's earnings releases (8-K exhibit 99.1, all 12 filed from 15 February 2024 to 5 November 2026; 25
-SEC requests through `runs/c900/sec_slides.py`, the words in `runs/c900/sec_pipe/nwe_read2.out`) and its slides of 5 November
+SEC requests through `runs/c900/sec_slides.py`, the words in `runs/c900/sec_pipe/nwe_read2.out`; read by code into
+`runs/c900/sec_pipe/nwe_requests.csv`, 21 rows, each figure with its whole sentence, by `nwe_requests.py`) and its slides of 5 November
 2026 (exhibit 99.2) name each data-center counterparty and the combined requirement, quarter by quarter. Every figure below
 is the release's own sentence:
 
