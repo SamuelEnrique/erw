@@ -85,7 +85,15 @@ def compute(in_dir=None, question=None):
         hybrids = {str(k): int(v) for k, v in mixed["fuel"].value_counts().sort_index().items()}
         g = g[g["fuel"] == fuel]
     if len(g) < 5:
-        raise NoData(f"fewer than five {fuel.lower() + ' ' if fuel else ''}projects in {grid} reached operation in {span[0]}" + (f" to {span[1]}" if span[0] != span[1] else ""))
+        # chain 910 (session 23076, the ninth thirty's ka01): the refusal says how many it found and the years that hold five or more, so
+        # that the reader can ask again ("battery projects that came online in ERCOT in 2024": none in the file; 37 in 2025)
+        a = d[(d["grid"] == grid) & ((d["fuel"] == fuel) if fuel else True)]
+        five = a["operation_year"].astype(int).value_counts()
+        five = sorted((int(y), int(n)) for y, n in five.items() if n >= 5)
+        raise NoData(f"fewer than five {fuel.lower() + ' ' if fuel else ''}projects in {grid} reached operation in {span[0]}" + (f" to {span[1]}" if span[0] != span[1] else "")
+                     + f" ({len(g)} in the file)"
+                     + ("; the years of operation with five or more: " + ", ".join(f"{y} ({n})" for y, n in five) if five else
+                        f"; no year of operation holds five or more {fuel.lower() + ' ' if fuel else ''}projects in {grid}"))
     rows = [{"entity": r["entity_id"], "name": r["name"], "grid": grid, "fuel": r["fuel"], "mw": float(r["capacity_mw"]) if str(r["capacity_mw"]).strip() else None,
              "request_date": r["request_date"], "operation_date": r["operation_date"], "operation_year": int(r["operation_year"]),
              "months": float(r["months_to_operation"]), "table": TABLES[0], "read": r["retrieved_at"]} for _, r in g.iterrows()]

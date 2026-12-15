@@ -1,0 +1,5 @@
+311c311
+< thirty_i_c910.json:ka01	none (measure)	For battery projects that came online in ERCOT in 2024, how many months did they spend in the queue, at the median?
+---
+> thirty_i_c910.json:ka01	interconnection_time	For battery projects that came online in ERCOT in 2024, how many months did they spend in the queue, at the median?
+questions read: 560
