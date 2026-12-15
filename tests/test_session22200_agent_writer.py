@@ -446,6 +446,11 @@ class CallBDeals(unittest.TestCase):
         self.assertIn("kind \\\"sale of tax credits\\\", never a round", self.SRC)
         self.assertIn("a grant program's award to a listed company is a fact of the last twelve months or of ", self.SRC)
 
+    def test_a_law_is_given_by_every_section_that_bears_on_the_niche(self):
+        """C40 and C41, both readers of time to connect try 2 of chain 930: one section of four; six orders as PJM's."""
+        self.assertIn("event names each of them in a clause, not the first alone", self.SRC)
+        self.assertIn("the event says so and names how many, never one party's order alone", self.SRC)
+
     def test_a_change_under_one_percent_is_little_changed(self):
         """C39, both readers of geothermal try 2 of chain 930: 9.0 MW (0.3%) written as a fall after years of rises."""
         self.assertIn("written as little changed, never as a ", self.SRC)

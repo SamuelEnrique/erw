@@ -1877,6 +1877,15 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         "offtake agreement with a named buyer (the buyer, the MW and the plant), spread across the whole span, not the latest "
         "months alone (chain 825: the verdicts on run 1a6cba missed agreements of January and September); when the notes "
         "hold more than ten, the larger and the later stand. "
+        # chain 930 (C40, both readers of time to connect try 2 of chain 930: a law of 3 December 2026 given by one section,
+        # on AI in interconnection studies, while its cited page set out three more that bear on the niche: a single decision
+        # point with withdrawal penalties, dynamic line ratings, grid data for studies)
+        "When a cited passage sets out several sections or provisions of one law, rule or order that bear on the niche, the "
+        "event names each of them in a clause, not the first alone. "
+        # chain 930 (C41, both readers of time to connect try 2 of chain 930: FERC's six show-cause orders of 18 June 2026,
+        # one to each grid operator it regulates, written as one to PJM)
+        "When an agency acts on one day toward several parties in the same matter (an order to each grid operator, a grant "
+        "to each state), the event says so and names how many, never one party's order alone as if it were the whole act. "
         # chain 845: the stage before the writer found the year's events on primary pages and ranked them
         + ("The notes open with \"The year's events\": take timing's changed from that list first, every line of rank 1, then "
            "the lines of rank 2, each as the line's own sentence with its date and its sources as the list gives them, before "
