@@ -1,0 +1,9 @@
+# Chain 920, question q17: How many big batteries were added to the grid this year, against last year?
+# Rows read by docs/state/c920/answers/build.py from the ERW tables below (data machine's warehouse/output, read-only, 15 December 2026).
+# storage_buildout_monthly: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261125T160125Z-github (2026-11-25T16:01:25Z); that run's own header of the table follows
+# storage_buildout_monthly: Retrieved: 20261125T150739Z (UTC) by warehouse/derived/storage_buildout.py
+# storage_buildout_monthly: Source: erw:storage_buildout ERW derived table, storage build-out method (docs/methods/storage_buildout.md), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/storage_buildout.md
+table,entity,variable,ts_utc,value,role,label
+storage_buildout_monthly,us:total,battery_operating_mw,2026-10-01T00:00:00Z,56772.2,t0,2026-10-01
+storage_buildout_monthly,us:total,battery_operating_mw,2025-10-01T00:00:00Z,39484.8,t1,2025-10-01
+storage_buildout_monthly,us:total,battery_operating_mw,2024-10-01T00:00:00Z,24561.5,t2,2024-10-01
