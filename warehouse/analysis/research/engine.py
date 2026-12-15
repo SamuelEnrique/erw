@@ -66,7 +66,7 @@ MODULES = [m for m in ("q_premium_batteries", "q_battery_half_revenue", "q_curta
                                    # session 23063 (the seventh thirty's ib01 and ib02): a modeled battery's revenue in one calendar year
                                    "q_battery_year_revenue",
                                    # session 23065 (the seventh thirty's ic03): a load in a daily window against the same load in every hour
-                                   "q_window_against_flat")
+                                   "q_window_against_flat", "q_curtailment_window", "q_demand_growth")
            if os.path.exists(os.path.join(HERE, m + ".py"))]
 import engine_places as ep  # noqa: E402
 # grids whose prices or queues the ERW holds only under a license it does not have (license_status: NYISO, ISO-NE, MISO),
