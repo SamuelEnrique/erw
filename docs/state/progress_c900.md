@@ -145,18 +145,28 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 - 06:56 Row AF15's paragraph added to the waits note's after-freeze draft (`runs/c900/large_load_waits_c900_proposed.md`, after the held-documents paragraph; no internal path in it): the tests that read the note pass on the draft (test 147 and the twelve naming large_load_waits, without 705: 237 passed, 21 skipped; tried in erw-c900c, main's note restored). Window 910 wrote row C910-42 (`6c5e3b025`, three held questions) and its notes to `d54baaab7`: landing I is cut from H's head in erw-c900c (`task/c900-land-13`).
 - 07:00 **Landing I prepared:** `task/c900-land-13` in erw-c900c (saved `wip/c900-land13` at `ccacf7f1d`), cut from H's `bcfc1aaa3`: C910-42 merged (`6c5e3b025`, its three commits on C910-41's `a372e5492`; 30 files, 1,001 lines), window 910's three changed documents copied from `d54baaab7` (each equal to its `e0eac298d` copy here first; none of the six held files) and the landing file's delta applied cleanly (49 rows, last C910-42, each once, no marker). Research tests with 15804, 78 and 103: 720 passed, 7 skipped. Waits for H to land: then mark C910-41, merge main and these notes, checks, snapshot, push.
 - 07:21 **Landing H landed:** merge `14b58e9c8` (run 49482217528, checks passed, merged 07:17), Vercel success 07:20; after snapshot c900-after-land12, compare with c900-before-land12: 29 pages, 0 differences (expected). Row C910-41 marked landed on landing I. Landing I since: row C910-43 merged (`15ffff131`, sessions 23079 and 23080), window 910's notes copied to `b7ee8c3b2` (the tenth thirty's files); tests again 731 passed, 7 skipped.
+- 07:22 **Landing I pushed:** `task/c900-land-13` at `482f5a086` (rows C910-42 and C910-43, window 910's notes to `b7ee8c3b2`, main at `14b58e9c8`, these notes to 07:22): 107 files, 2,842 added lines, no em dash, no model call, none under site/, a connector or docs/methods, none of the six held files; held_public on docs/state/c910 and runs/c900/sec_pipe: nothing new; scv_freeze 0; freeze status 0; 50 landing rows, each once. Before snapshot c900-before-land13 (29 pages, 0 failed).
+- 07:23 Part E: NorthWestern's figures read by code (`runs/c900/sec_pipe/nwe_requests.py`, no request) into `nwe_requests.csv`: 21 rows from 12 releases, each value found in its own sentence (checked), names and stages from the data-center paragraph; the release of 30 April 2025 names no data center. Like the Exelon and FirstEnergy CSVs, it waits under runs/ for an internal table after the data machine's run.
+- 07:24 Part E: AEP's two saved 10-Qs read again (no request): one load named with its dates, a proposed 10.4 GW data-center campus at Piketon, Ohio (agreements August 2026; three 765 kV lines, in-service goals end of 2028, 2029, 2030; the first 800 MW on existing capacity). Added under AEP's lead. Landing J begun in erw-land3 (`task/c900-land-14`, saved `wip/c900-land14` at `40edf525a`, cut from I's head, window 910's progress to `07fa0c970`).
+- 07:25 Part E: CenterPoint's twelve saved 10-Qs and 10-Ks read again (no request): no load queue or peak-load figure beyond Batch Zero. Next ERCOT document to look for: its Monthly Operational Overview for November 2026, expected about the middle of December (the October one was filed 17 November); not looked for yet.
+- 07:25 Window 910's notes (`21572e70d`): its full list was stopped for low memory at 07:23 and not restarted. My Research test run of landing I (07:15 to 07:19, 731 tests) may have overlapped it; at 07:25 6.4 GB were free, the data machine's run the largest python (about 300 MB). From here a landing's tests run only once each, not while window 910's list is known to run. Its notes copied to landing J (`9e3d5e7e1`).
+- 07:32 The data machine's run is in its forecast step (`dm_predict`, `warehouse/predict/run.py`, started 06:52:40; about 3 hours on 13 December), so its commit and push come after about 10:00. Landing J holds window 910's notes to `ff7d0c63a` (`84b97f68a`).
+- 07:33 `runs/c900/sec_pipe/write_internal.sh` written: the Exelon, FirstEnergy and NorthWestern tables to `warehouse/output/analysis_internal/` (exelon_large_load_pipeline, firstenergy_data_center_pipeline, northwestern_data_center_requests; internal, beside oncor_lci_queue and pge_data_center_pipeline), only through the data lock after the data machine's run. Dry run to a temporary folder: all three exit 0.
+- 08:00 **Landing I landed:** merge `a525e5422` (run 49487435751, checks passed 07:56), Vercel success 07:59; after snapshot c900-after-land13, compare with c900-before-land13: 29 pages, 0 differences (expected). Rows C910-42 and C910-43 marked landed on landing J (erw-land3, `task/c900-land-14`, saved `wip/c900-land14`), which holds window 910's notes to `aed24a487` and no new row yet.
+- 08:02 Waiting: the data machine's forecast step (since 06:52; its log `runs/daily_dm_predict.out` stays empty until it ends) and window 910's next landing row (its sessions 23082 to 23087 are pushed to `wip/c910-research`, not yet on its landing branch). Landing J holds window 910's notes to `696cbf9b6` (`2149d1247`). The review page's "Where each part stands" written for 15 December.
+- 08:19 Window 910's notes to `bb0166008` copied to landing J (`cffa37a1b`): nine of its tenth thirty mended on `wip/c910-research` (07:24 to 08:15), none on its landing branch yet, so no row to land. The data machine's forecast step still runs.
 
-## To finish (15 December, 07:21 UTC, if this window stops)
+## To finish (15 December, 08:00 UTC, if this window stops)
 
-Done: landings A (`b35346485`), B (`d4daecf48`), C (`0c0a2aa62`), D (`d4a2956fb`), E (`51ca0892b`), F (`64d821eff`), G (`09b953623`) and H (`14b58e9c8`),
+Done: landings A (`b35346485`), B (`d4daecf48`), C (`0c0a2aa62`), D (`d4a2956fb`), E (`51ca0892b`), F (`64d821eff`), G (`09b953623`), H (`14b58e9c8`) and I (`a525e5422`),
 each 0 differences on the 29 live pages; AVERT's two tables archived. Left, in this order:
 
-1. **Landing I**, `task/c900-land-13` in `erw-c900c` (saved `wip/c900-land13`): rows C910-42 and C910-43 and window 910's notes
-   to `b7ee8c3b2`, tests passed (731). Merge origin/main and these notes, `scv_freeze.py check`, `freeze.py status`, the em dash
-   count, before snapshot `c900-before-land13`, push, watch, after snapshot, compare, then mark C910-42 and C910-43.
+1. **Landing J**, `task/c900-land-14` in `erw-land3` (saved `wip/c900-land14`), cut from I's head: the marks of C910-42 and C910-43,
+   window 910's notes to `aed24a487`. Push it when window 910 writes its next row (C910-44), or with these notes alone: merge
+   origin/main and `wip/c900-notes2`, the checks as before, before snapshot `c900-before-land14`, push, watch, after, compare.
 2. **The data machine's daily run**, started by hand at 03:28 (`Start-ScheduledTask -TaskName 'ERW data machine daily'`; log
    `runs/data_machine_daily.out`, step rows in Supabase `erw_health`, workflow `local:SU-4QC3QR3`). At 06:10 it was at EIA-930's region
-   rebuild; the forecast step took about 3 hours on 13 December. It works in the main checkout: do not pull or change that checkout
+   rebuild; its forecast step began at 06:52:40 (about 3 hours on 13 December). It works in the main checkout: do not pull or change that checkout
    until it ends. Its live-set steps were skipped by the loader's guard (Supabase's extra IEA source row; only a person prunes). Its
    last step commits the page files, `git pull --rebase`, runs the push guard and pushes to main, which deploys. Push no landing
    while it is between its commit and its push. At Vercel's success for its sha: `take c900-after-dm` and compare it with the last
@@ -167,7 +177,10 @@ each 0 differences on the 29 live pages; AVERT's two tables archived. Left, in t
    deals_106, facilities_60 and policy_60 CSVs, and `runs/c910/` facilities_wordrules.out, facilities_supplement_32.csv,
    policy_counts.out), every Research test with 15804, 78 and 103 (`RESEARCH_GENERAL=off`), `scv_freeze.py check`, the em dash
    count, before snapshot, push, watcher, after snapshot, compare.
-4. **Part E** goes on: leads in `docs/reviews/ercot-large-load-history-2026-12-14.md` ("Leads not read, and why").
+4. **The three internal tables**, after the data machine's run has released the lock, from the main checkout:
+   `.venv/Scripts/python.exe warehouse/lock.py run --task "c900 utility pipelines" -- bash runs/c900/sec_pipe/write_internal.sh`
+   (copy the script and the three readers in from `wip/c900-notes2` first if main lacks them).
+5. **Part E** goes on: leads in `docs/reviews/ercot-large-load-history-2026-12-14.md` ("Leads not read, and why").
 
 ## To finish (written 14 December; superseded by the section above)
 
