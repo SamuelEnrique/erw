@@ -632,7 +632,16 @@ def title_of(table, entity, variable):
     where = str(entity).split(":", 1)[1] if ":" in str(entity) else str(entity)
     where = where.replace(":", ", ").replace("_", " ")
     where = {"us": "United States", "US": "United States", "us, all": "United States, all technologies", "nus": "United States"}.get(where, where)
+    # chain 930 (C37, the time to connect packet of chain 930: "... that began operating in the year (Berkeley Lab), ercot"):
+    # a grid's code is written as the grid writes its name
+    head, _, rest = where.partition(", ")
+    head = GRID_NAMES.get(head.lower(), head)
+    where = f"{head}, {rest}" if rest else head
     return f"{what}, {where}"
+
+
+GRID_NAMES = {"ercot": "ERCOT", "caiso": "CAISO", "pjm": "PJM", "miso": "MISO", "nyiso": "NYISO", "nyis": "NYISO",
+              "isone": "ISO-NE", "iso-ne": "ISO-NE", "isne": "ISO-NE", "spp": "SPP"}
 
 
 def part_months(df, table, entity):

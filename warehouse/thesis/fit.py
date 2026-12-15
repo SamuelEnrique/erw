@@ -149,7 +149,11 @@ NICHES = [
      # months stood beside the nation's 61 unnamed); and not Berkeley Lab's withdrawals by withdrawal date, which count
      # only the requests that carry one (429 GW in 2025, where Berkeley Lab's report says more than 750)
      "own": [own("interconnection_durations_summary", r"lbnl_durations:us", r"median_months", "median months to operation", "median months from interconnection request to operation, US, by the year projects began operating (Berkeley Lab)"),
-             own("interconnection_queue_summary", r"queue:us:all", r"mw_entered", "MW entering the queue", "MW of requests entering US interconnection queues in the year")],
+             own("interconnection_queue_summary", r"queue:us:all", r"mw_entered", "MW entering the queue", "MW of requests entering US interconnection queues in the year"),
+             # chain 930 (C36, both readers of time to connect try 1 of chain 930: "the wait by region, ERCOT and CAISO at
+             # least", "ERCOT and CAISO durations against the national median"): ERCOT's own median, named as ERCOT's, after
+             # the nation's (ERCOT's figures may be shown; the grids held for a license are never drawn)
+             own("interconnection_durations_summary", r"lbnl_durations:ercot", r"median_months", "ERCOT median months to operation", "median months from interconnection request to operation, ERCOT, by the year projects began operating (Berkeley Lab)")],
      # chain 905 (both readers of time to connect try 2: "875 MW in 2015" of agreements for the whole country): the
      # agreements by year count the requests whose agreement date Berkeley Lab's file records, few in the early years;
      # not the nation's agreements, and not drawn as such

@@ -268,6 +268,16 @@ class FitPicks(unittest.TestCase):
         self.assertIn("withdrawn_mw", near_vars)
         self.assertEqual(own_vars, ["mw_entered"])
 
+    def test_time_to_connect_draws_ercot_s_wait_named_as_ercot_s(self):
+        """C36 and C37, both readers of time to connect try 1 of chain 930: the wait in ERCOT against the nation's."""
+        e = FIT.match("Time to connect new power plants to the grid")
+        self.assertIn(("interconnection_durations_summary", "lbnl_durations:ercot", "median_months"),
+                      [(r["table"], r["entity"], r["variable"]) for r in e["own"]])
+        S = R.sr
+        t = S.title_of("interconnection_durations_summary", "lbnl_durations:ercot", "median_months")
+        self.assertTrue(t.endswith(", ERCOT"), t)
+        self.assertTrue(S.title_of("interconnection_queue_summary", "queue:ercot:all", "mw_entered").endswith("ERCOT, all"))
+
     def test_uranium_draws_three_charts_from_its_one_table(self):
         """C21, uranium try 1 of chain 930 (the agent writer): enrichment never drawn, two charts a table."""
         self.assertEqual(FIT.match("Uranium and enrichment for US reactors").get("per_table"), 3)
