@@ -189,7 +189,15 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 - 19:25 Gate M running (run 49626674681). Landing N prepared in `erw-land3` (`task/c900-land-18`, saved `wip/c900-land18`), cut from M's head: C910-47 (`51fd05056`, 146 files, no file under `site/` or `docs/methods/`, no em dash, no model or network call), window 910's documents (26 files, none of the six held), its row. `held_public`: nothing new. Its full list waits for the 17:00 run's `dm_predict` (started 18:44 UTC) to end.
 - 19:50 **Landing M landed:** merge `190f8c3d1` (run 49626674681, checks passed 19:46), Vercel success 19:50:48; after snapshot c900-after-land17, compare with c900-before-land17: 29 pages, 0 differences (expected). Rows C920-3, C920-4 and C930-3 marked landed on landing N. N now holds C910-47, C930-4 and C930-5 (chain 930 amended C930-5's head to `a737cd1f5` in place; it agreed to add a new row for each new head from now on; branch head `e2b54f464`), C920-5 (`d97abea4a`, head `02a144b49`, about 110 MB against main, mostly films). Thesis tests with 78 and 103: 956 passed, 12 skipped; `held_public` on its documents: nothing new; no em dash. Its full list waits for `dm_predict` (from 18:44).
 
-## To finish (15 December, 12:20 UTC, if this window stops)
+## To finish (15 December, 19:55 UTC, if this window stops)
+
+Done today: landings K (`d97b685b5`), L (`d2af46e6c`) and M (`190f8c3d1`), each 0 differences. Left, in this order:
+
+1. **Landing N**, `task/c900-land-18` in `erw-land3` (saved `wip/c900-land18`), cut from M's head: C910-47 (`51fd05056`), C930-4 and C930-5 (`a737cd1f5`, branch head `e2b54f464`), C920-5 (`02a144b49`), window 910's documents, M's marks. Before its push: window 910's full list (`pytest tests -k research`, RESEARCH_GENERAL=off, OPENBLAS_NUM_THREADS=1) once the 17:00 data machine run's `dm_predict` has ended (it began 18:44; status `runs/data_machine_status.txt` shows `dm_predict ok`), the 66 tree-walking files (five fail on main here: 161, 8410 twice, 8430 twice), merge origin/main and these notes, scv_freeze, em dashes, freeze status, snapshots. Rows: new heads come as new rows on `wip/c910-notes`, `wip/c920-yearend`, `wip/c930-thesis`, `wip/c925-large-load` (three-dot diff of the landing file against main).
+2. **GitHub's daily run**: it did not refresh today (it took the lock at 15:57 and skipped). When the 17:00 data machine run releases the lock (its forecast steps take about 7 hours, so after midnight UTC), start it by hand: `workflow_dispatch` of the daily prices workflow with GH_TOKEN. Do not land between its checkout and its push.
+3. **The data machine's push** stays red (5 tests, `wip/red-dm-2026-12-15`, no page files on main since 29 November): for Samuel; the 17:00 run will likely end the same way. After its end, if it pushed to main, take `c900-after-dm3` at Vercel success and compare with the newest after snapshot.
+
+## To finish (15 December, 12:20 UTC; superseded by the section above)
 
 Done since 09:04: landing K (`d97b685b5`: C910-44, C910-45, C930-1, C920-1), 0 differences; the three Part E internal tables written. Left, in this order:
 
