@@ -1,0 +1,62 @@
+chart,series_id,title,unit,period,value
+1,eia:generation:GEO,"US net generation, geothermal, all sectors",thousand MWh,2001,13740.501
+1,eia:generation:GEO,"US net generation, geothermal, all sectors",thousand MWh,2002,14491.31
+1,eia:generation:GEO,"US net generation, geothermal, all sectors",thousand MWh,2003,14424.231
+1,eia:generation:GEO,"US net generation, geothermal, all sectors",thousand MWh,2004,14810.97454
+1,eia:generation:GEO,"US net generation, geothermal, all sectors",thousand MWh,2005,14691.7452
+1,eia:generation:GEO,"US net generation, geothermal, all sectors",thousand MWh,2006,14568.029
+1,eia:generation:GEO,"US net generation, geothermal, all sectors",thousand MWh,2007,14637.21299
+1,eia:generation:GEO,"US net generation, geothermal, all sectors",thousand MWh,2008,14839.97656
+1,eia:generation:GEO,"US net generation, geothermal, all sectors",thousand MWh,2009,15008.658
+1,eia:generation:GEO,"US net generation, geothermal, all sectors",thousand MWh,2010,15219.21312
+1,eia:generation:GEO,"US net generation, geothermal, all sectors",thousand MWh,2011,15316.068
+1,eia:generation:GEO,"US net generation, geothermal, all sectors",thousand MWh,2012,15562.42563
+1,eia:generation:GEO,"US net generation, geothermal, all sectors",thousand MWh,2013,15774.67408
+1,eia:generation:GEO,"US net generation, geothermal, all sectors",thousand MWh,2014,15876.941
+1,eia:generation:GEO,"US net generation, geothermal, all sectors",thousand MWh,2015,15917.575
+1,eia:generation:GEO,"US net generation, geothermal, all sectors",thousand MWh,2016,15825.807
+1,eia:generation:GEO,"US net generation, geothermal, all sectors",thousand MWh,2017,15926.77423
+1,eia:generation:GEO,"US net generation, geothermal, all sectors",thousand MWh,2018,15967.134
+1,eia:generation:GEO,"US net generation, geothermal, all sectors",thousand MWh,2019,15472.717
+1,eia:generation:GEO,"US net generation, geothermal, all sectors",thousand MWh,2020,15889.697
+1,eia:generation:GEO,"US net generation, geothermal, all sectors",thousand MWh,2021,15975.127
+1,eia:generation:GEO,"US net generation, geothermal, all sectors",thousand MWh,2022,16086.929
+1,eia:generation:GEO,"US net generation, geothermal, all sectors",thousand MWh,2023,16367.398
+1,eia:generation:GEO,"US net generation, geothermal, all sectors",thousand MWh,2024,15407.14
+1,eia:generation:GEO,"US net generation, geothermal, all sectors",thousand MWh,2025,15627.502
+2,erw:eia_capacity_factors_monthly|eia_epa_cf:geothermal:all|capacity_factor,US geothermal capacity factor in the month (EIA),ratio,2023-01-01,71.2
+2,erw:eia_capacity_factors_monthly|eia_epa_cf:geothermal:all|capacity_factor,US geothermal capacity factor in the month (EIA),ratio,2023-02-01,72.4
+2,erw:eia_capacity_factors_monthly|eia_epa_cf:geothermal:all|capacity_factor,US geothermal capacity factor in the month (EIA),ratio,2023-03-01,73.2
+2,erw:eia_capacity_factors_monthly|eia_epa_cf:geothermal:all|capacity_factor,US geothermal capacity factor in the month (EIA),ratio,2023-04-01,70.6
+2,erw:eia_capacity_factors_monthly|eia_epa_cf:geothermal:all|capacity_factor,US geothermal capacity factor in the month (EIA),ratio,2023-05-01,66.9
+2,erw:eia_capacity_factors_monthly|eia_epa_cf:geothermal:all|capacity_factor,US geothermal capacity factor in the month (EIA),ratio,2023-06-01,66.5
+2,erw:eia_capacity_factors_monthly|eia_epa_cf:geothermal:all|capacity_factor,US geothermal capacity factor in the month (EIA),ratio,2023-07-01,64.6
+2,erw:eia_capacity_factors_monthly|eia_epa_cf:geothermal:all|capacity_factor,US geothermal capacity factor in the month (EIA),ratio,2023-08-01,63.1
+2,erw:eia_capacity_factors_monthly|eia_epa_cf:geothermal:all|capacity_factor,US geothermal capacity factor in the month (EIA),ratio,2023-09-01,67.4
+2,erw:eia_capacity_factors_monthly|eia_epa_cf:geothermal:all|capacity_factor,US geothermal capacity factor in the month (EIA),ratio,2023-10-01,70.4
+2,erw:eia_capacity_factors_monthly|eia_epa_cf:geothermal:all|capacity_factor,US geothermal capacity factor in the month (EIA),ratio,2023-11-01,73.7
+2,erw:eia_capacity_factors_monthly|eia_epa_cf:geothermal:all|capacity_factor,US geothermal capacity factor in the month (EIA),ratio,2023-12-01,72.9
+2,erw:eia_capacity_factors_monthly|eia_epa_cf:geothermal:all|capacity_factor,US geothermal capacity factor in the month (EIA),ratio,2024-01-01,69.3
+2,erw:eia_capacity_factors_monthly|eia_epa_cf:geothermal:all|capacity_factor,US geothermal capacity factor in the month (EIA),ratio,2024-02-01,69
+2,erw:eia_capacity_factors_monthly|eia_epa_cf:geothermal:all|capacity_factor,US geothermal capacity factor in the month (EIA),ratio,2024-03-01,67.4
+2,erw:eia_capacity_factors_monthly|eia_epa_cf:geothermal:all|capacity_factor,US geothermal capacity factor in the month (EIA),ratio,2024-04-01,65.5
+2,erw:eia_capacity_factors_monthly|eia_epa_cf:geothermal:all|capacity_factor,US geothermal capacity factor in the month (EIA),ratio,2024-05-01,61.9
+2,erw:eia_capacity_factors_monthly|eia_epa_cf:geothermal:all|capacity_factor,US geothermal capacity factor in the month (EIA),ratio,2024-06-01,61.5
+2,erw:eia_capacity_factors_monthly|eia_epa_cf:geothermal:all|capacity_factor,US geothermal capacity factor in the month (EIA),ratio,2024-07-01,60.4
+2,erw:eia_capacity_factors_monthly|eia_epa_cf:geothermal:all|capacity_factor,US geothermal capacity factor in the month (EIA),ratio,2024-08-01,60.8
+2,erw:eia_capacity_factors_monthly|eia_epa_cf:geothermal:all|capacity_factor,US geothermal capacity factor in the month (EIA),ratio,2024-09-01,61.5
+2,erw:eia_capacity_factors_monthly|eia_epa_cf:geothermal:all|capacity_factor,US geothermal capacity factor in the month (EIA),ratio,2024-10-01,62.4
+2,erw:eia_capacity_factors_monthly|eia_epa_cf:geothermal:all|capacity_factor,US geothermal capacity factor in the month (EIA),ratio,2024-11-01,67.3
+2,erw:eia_capacity_factors_monthly|eia_epa_cf:geothermal:all|capacity_factor,US geothermal capacity factor in the month (EIA),ratio,2024-12-01,68.8
+2,erw:eia_capacity_factors_monthly|eia_epa_cf:geothermal:all|capacity_factor,US geothermal capacity factor in the month (EIA),ratio,2025-01-01,69.9
+2,erw:eia_capacity_factors_monthly|eia_epa_cf:geothermal:all|capacity_factor,US geothermal capacity factor in the month (EIA),ratio,2025-02-01,67.8
+2,erw:eia_capacity_factors_monthly|eia_epa_cf:geothermal:all|capacity_factor,US geothermal capacity factor in the month (EIA),ratio,2025-03-01,64.5
+2,erw:eia_capacity_factors_monthly|eia_epa_cf:geothermal:all|capacity_factor,US geothermal capacity factor in the month (EIA),ratio,2025-04-01,68.1
+2,erw:eia_capacity_factors_monthly|eia_epa_cf:geothermal:all|capacity_factor,US geothermal capacity factor in the month (EIA),ratio,2025-05-01,63.8
+2,erw:eia_capacity_factors_monthly|eia_epa_cf:geothermal:all|capacity_factor,US geothermal capacity factor in the month (EIA),ratio,2025-06-01,65.1
+2,erw:eia_capacity_factors_monthly|eia_epa_cf:geothermal:all|capacity_factor,US geothermal capacity factor in the month (EIA),ratio,2025-07-01,63.5
+2,erw:eia_capacity_factors_monthly|eia_epa_cf:geothermal:all|capacity_factor,US geothermal capacity factor in the month (EIA),ratio,2025-08-01,63.3
+2,erw:eia_capacity_factors_monthly|eia_epa_cf:geothermal:all|capacity_factor,US geothermal capacity factor in the month (EIA),ratio,2025-09-01,63.9
+2,erw:eia_capacity_factors_monthly|eia_epa_cf:geothermal:all|capacity_factor,US geothermal capacity factor in the month (EIA),ratio,2025-10-01,66.1
+2,erw:eia_capacity_factors_monthly|eia_epa_cf:geothermal:all|capacity_factor,US geothermal capacity factor in the month (EIA),ratio,2025-11-01,66.7
+2,erw:eia_capacity_factors_monthly|eia_epa_cf:geothermal:all|capacity_factor,US geothermal capacity factor in the month (EIA),ratio,2025-12-01,68.7

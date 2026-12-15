@@ -1,0 +1,10 @@
+generator_time_to_connect: erw:interconnection_durations_summary|lbnl_durations:us|median_months
+  corrected copy: 22 values, 2004-01-01 to 2025-01-01; the warehouse's own: 26 values, 2000-01-01 to 2025-01-01
+  2018-01-01: corrected 41.87, warehouse 42.95
+  2019-01-01: corrected 46.48, warehouse 46.3
+  2020-01-01: corrected 46.06, warehouse 44.85
+  2021-01-01: corrected 49.97, warehouse 50.0
+  2022-01-01: corrected 55.16, warehouse 57.95
+  2023-01-01: corrected 55.75, warehouse 56.2
+  2024-01-01: corrected 62.71, warehouse 61.4
+  2025-01-01: corrected 60.82, warehouse 65.3

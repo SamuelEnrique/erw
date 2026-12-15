@@ -1,0 +1,9 @@
+01_lng_exports: store 28, in the year 28, offered 28, sources 30, leave by 2027-01-01 1
+02_queue_withdrawals: no events store
+03_ev_fast_charging: no events store
+04_rng_transport: no events store
+05_geothermal_power: no events store
+06_generator_time_to_connect: store 28, in the year 28, offered 20, sources 22, leave by 2027-01-01 1
+07_curtailment_surplus: store 18, in the year 18, offered 18, sources 20, leave by 2027-01-01 0
+08_wood_pellets: no events store
+09_uranium_fuel: no events store

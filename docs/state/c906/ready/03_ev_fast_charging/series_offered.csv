@@ -1,0 +1,82 @@
+w,series_id,title,table_or_source,unit,span_or_freq,own_series,measure,trend_told,values_held
+W1,erw:afdc_station_counts_annual|afdc_st:US|ev_ports_dc_fast,public DC fast charging ports in the United States near the end of December,afdc_station_counts_annual,count,2014-01-01 to 2025-01-01,yes,US DC fast ports,1,12
+W2,erw:afdc_station_counts_annual|afdc_st:US|ev_locations,public electric vehicle charging locations in the United States near the end of December,afdc_station_counts_annual,count,2007-01-01 to 2025-01-01,yes,US charging locations,2,16
+W3,erw:afdc_vehicle_registrations_annual|afdc_reg:US|registrations_ev,"light-duty electric vehicles (EV, not plug-in hybrids) registered in the United States (DOE AFDC)",afdc_vehicle_registrations_annual,count,2016-01-01 to 2025-01-01,yes,US EV registrations,3,10
+W4,erw:afdc_station_counts_annual|afdc_st:US|ev_ports_level2,public Level 2 charging ports in the United States near the end of December,afdc_station_counts_annual,count,2014-01-01 to 2025-01-01,,,,12
+W5,erw:caiso_curtailment_profile|caiso:ISO|battery_charging_mwh,energy CAISO's batteries charged in the month,caiso_curtailment_profile,MWh,2025-09-01 to 2026-11-01,,,,15
+W6,erw:afdc_station_counts_annual|afdc_st:AK|ev_ports_dc_fast,"ev ports dc fast, AK",afdc_station_counts_annual,count,2014-01-01 to 2025-01-01,,,,12
+W7,erw:afdc_station_counts_annual|afdc_st:AL|ev_ports_dc_fast,"ev ports dc fast, AL",afdc_station_counts_annual,count,2014-01-01 to 2025-01-01,,,,12
+W8,erw:afdc_station_counts_annual|afdc_st:AR|ev_ports_dc_fast,"ev ports dc fast, AR",afdc_station_counts_annual,count,2014-01-01 to 2025-01-01,,,,12
+W9,erw:afdc_station_counts_annual|afdc_st:AZ|ev_ports_dc_fast,"ev ports dc fast, AZ",afdc_station_counts_annual,count,2014-01-01 to 2025-01-01,,,,12
+W10,erw:afdc_station_counts_annual|afdc_st:CA|ev_ports_dc_fast,"ev ports dc fast, CA",afdc_station_counts_annual,count,2014-01-01 to 2025-01-01,,,,12
+W11,erw:afdc_station_counts_annual|afdc_st:CO|ev_ports_dc_fast,"ev ports dc fast, CO",afdc_station_counts_annual,count,2014-01-01 to 2025-01-01,,,,12
+W12,erw:afdc_station_counts_annual|afdc_st:CT|ev_ports_dc_fast,"ev ports dc fast, CT",afdc_station_counts_annual,count,2014-01-01 to 2025-01-01,,,,12
+W13,erw:afdc_station_counts_annual|afdc_st:DC|ev_ports_dc_fast,"ev ports dc fast, DC",afdc_station_counts_annual,count,2014-01-01 to 2025-01-01,,,,12
+W14,erw:afdc_station_counts_annual|afdc_st:DE|ev_ports_dc_fast,"ev ports dc fast, DE",afdc_station_counts_annual,count,2014-01-01 to 2025-01-01,,,,12
+W15,erw:afdc_station_counts_annual|afdc_st:FL|ev_ports_dc_fast,"ev ports dc fast, FL",afdc_station_counts_annual,count,2014-01-01 to 2025-01-01,,,,12
+W16,erw:afdc_station_counts_annual|afdc_st:GA|ev_ports_dc_fast,"ev ports dc fast, GA",afdc_station_counts_annual,count,2014-01-01 to 2025-01-01,,,,12
+W17,erw:afdc_station_counts_annual|afdc_st:HI|ev_ports_dc_fast,"ev ports dc fast, HI",afdc_station_counts_annual,count,2014-01-01 to 2025-01-01,,,,12
+W18,erw:afdc_station_counts_annual|afdc_st:IA|ev_ports_dc_fast,"ev ports dc fast, IA",afdc_station_counts_annual,count,2014-01-01 to 2025-01-01,,,,12
+W19,erw:afdc_station_counts_annual|afdc_st:ID|ev_ports_dc_fast,"ev ports dc fast, ID",afdc_station_counts_annual,count,2014-01-01 to 2025-01-01,,,,12
+W20,erw:afdc_station_counts_annual|afdc_st:IL|ev_ports_dc_fast,"ev ports dc fast, IL",afdc_station_counts_annual,count,2014-01-01 to 2025-01-01,,,,12
+W21,erw:afdc_station_counts_annual|afdc_st:IN|ev_ports_dc_fast,"ev ports dc fast, IN",afdc_station_counts_annual,count,2014-01-01 to 2025-01-01,,,,12
+W22,erw:afdc_station_counts_annual|afdc_st:KS|ev_ports_dc_fast,"ev ports dc fast, KS",afdc_station_counts_annual,count,2014-01-01 to 2025-01-01,,,,12
+W23,erw:afdc_station_counts_annual|afdc_st:KY|ev_ports_dc_fast,"ev ports dc fast, KY",afdc_station_counts_annual,count,2014-01-01 to 2025-01-01,,,,12
+W24,erw:afdc_station_counts_annual|afdc_st:LA|ev_ports_dc_fast,"ev ports dc fast, LA",afdc_station_counts_annual,count,2014-01-01 to 2025-01-01,,,,12
+W25,erw:afdc_station_counts_annual|afdc_st:MA|ev_ports_dc_fast,"ev ports dc fast, MA",afdc_station_counts_annual,count,2014-01-01 to 2025-01-01,,,,12
+W26,erw:afdc_station_counts_annual|afdc_st:MD|ev_ports_dc_fast,"ev ports dc fast, MD",afdc_station_counts_annual,count,2014-01-01 to 2025-01-01,,,,12
+W27,erw:afdc_station_counts_annual|afdc_st:ME|ev_ports_dc_fast,"ev ports dc fast, ME",afdc_station_counts_annual,count,2014-01-01 to 2025-01-01,,,,12
+W28,erw:afdc_station_counts_annual|afdc_st:MI|ev_ports_dc_fast,"ev ports dc fast, MI",afdc_station_counts_annual,count,2014-01-01 to 2025-01-01,,,,12
+W29,erw:afdc_station_counts_annual|afdc_st:MN|ev_ports_dc_fast,"ev ports dc fast, MN",afdc_station_counts_annual,count,2014-01-01 to 2025-01-01,,,,12
+W30,erw:afdc_station_counts_annual|afdc_st:MO|ev_ports_dc_fast,"ev ports dc fast, MO",afdc_station_counts_annual,count,2014-01-01 to 2025-01-01,,,,12
+W31,erw:afdc_station_counts_annual|afdc_st:MS|ev_ports_dc_fast,"ev ports dc fast, MS",afdc_station_counts_annual,count,2014-01-01 to 2025-01-01,,,,12
+W32,erw:afdc_station_counts_annual|afdc_st:MT|ev_ports_dc_fast,"ev ports dc fast, MT",afdc_station_counts_annual,count,2014-01-01 to 2025-01-01,,,,12
+W33,erw:afdc_station_counts_annual|afdc_st:NC|ev_ports_dc_fast,"ev ports dc fast, NC",afdc_station_counts_annual,count,2014-01-01 to 2025-01-01,,,,12
+W34,erw:afdc_station_counts_annual|afdc_st:ND|ev_ports_dc_fast,"ev ports dc fast, ND",afdc_station_counts_annual,count,2014-01-01 to 2025-01-01,,,,12
+W35,erw:afdc_station_counts_annual|afdc_st:NE|ev_ports_dc_fast,"ev ports dc fast, NE",afdc_station_counts_annual,count,2014-01-01 to 2025-01-01,,,,12
+W36,erw:afdc_station_counts_annual|afdc_st:NH|ev_ports_dc_fast,"ev ports dc fast, NH",afdc_station_counts_annual,count,2014-01-01 to 2025-01-01,,,,12
+W37,erw:afdc_station_counts_annual|afdc_st:NJ|ev_ports_dc_fast,"ev ports dc fast, NJ",afdc_station_counts_annual,count,2014-01-01 to 2025-01-01,,,,12
+W38,erw:afdc_station_counts_annual|afdc_st:NM|ev_ports_dc_fast,"ev ports dc fast, NM",afdc_station_counts_annual,count,2014-01-01 to 2025-01-01,,,,12
+W39,erw:afdc_station_counts_annual|afdc_st:NV|ev_ports_dc_fast,"ev ports dc fast, NV",afdc_station_counts_annual,count,2014-01-01 to 2025-01-01,,,,12
+W40,erw:afdc_station_counts_annual|afdc_st:NY|ev_ports_dc_fast,"ev ports dc fast, NY",afdc_station_counts_annual,count,2014-01-01 to 2025-01-01,,,,12
+W41,erw:afdc_station_counts_annual|afdc_st:OH|ev_ports_dc_fast,"ev ports dc fast, OH",afdc_station_counts_annual,count,2014-01-01 to 2025-01-01,,,,12
+W42,erw:afdc_station_counts_annual|afdc_st:OK|ev_ports_dc_fast,"ev ports dc fast, OK",afdc_station_counts_annual,count,2014-01-01 to 2025-01-01,,,,12
+W43,erw:afdc_station_counts_annual|afdc_st:OR|ev_ports_dc_fast,"ev ports dc fast, OR",afdc_station_counts_annual,count,2014-01-01 to 2025-01-01,,,,12
+W44,erw:afdc_station_counts_annual|afdc_st:PA|ev_ports_dc_fast,"ev ports dc fast, PA",afdc_station_counts_annual,count,2014-01-01 to 2025-01-01,,,,12
+W45,erw:afdc_station_counts_annual|afdc_st:RI|ev_ports_dc_fast,"ev ports dc fast, RI",afdc_station_counts_annual,count,2014-01-01 to 2025-01-01,,,,12
+W46,erw:afdc_station_counts_annual|afdc_st:SC|ev_ports_dc_fast,"ev ports dc fast, SC",afdc_station_counts_annual,count,2014-01-01 to 2025-01-01,,,,12
+W47,erw:afdc_station_counts_annual|afdc_st:SD|ev_ports_dc_fast,"ev ports dc fast, SD",afdc_station_counts_annual,count,2014-01-01 to 2025-01-01,,,,12
+W48,erw:afdc_station_counts_annual|afdc_st:TN|ev_ports_dc_fast,"ev ports dc fast, TN",afdc_station_counts_annual,count,2014-01-01 to 2025-01-01,,,,12
+W49,erw:afdc_station_counts_annual|afdc_st:TX|ev_ports_dc_fast,"ev ports dc fast, TX",afdc_station_counts_annual,count,2014-01-01 to 2025-01-01,,,,12
+W50,erw:afdc_station_counts_annual|afdc_st:UT|ev_ports_dc_fast,"ev ports dc fast, UT",afdc_station_counts_annual,count,2014-01-01 to 2025-01-01,,,,12
+W51,erw:afdc_station_counts_annual|afdc_st:VA|ev_ports_dc_fast,"ev ports dc fast, VA",afdc_station_counts_annual,count,2014-01-01 to 2025-01-01,,,,12
+W52,erw:afdc_station_counts_annual|afdc_st:VT|ev_ports_dc_fast,"ev ports dc fast, VT",afdc_station_counts_annual,count,2014-01-01 to 2025-01-01,,,,12
+W53,erw:afdc_station_counts_annual|afdc_st:WA|ev_ports_dc_fast,"ev ports dc fast, WA",afdc_station_counts_annual,count,2014-01-01 to 2025-01-01,,,,12
+W54,erw:afdc_station_counts_annual|afdc_st:WI|ev_ports_dc_fast,"ev ports dc fast, WI",afdc_station_counts_annual,count,2014-01-01 to 2025-01-01,,,,12
+W55,erw:afdc_station_counts_annual|afdc_st:WV|ev_ports_dc_fast,"ev ports dc fast, WV",afdc_station_counts_annual,count,2014-01-01 to 2025-01-01,,,,12
+W56,erw:afdc_station_counts_annual|afdc_st:WY|ev_ports_dc_fast,"ev ports dc fast, WY",afdc_station_counts_annual,count,2014-01-01 to 2025-01-01,,,,12
+W57,erw:dosm_malaysia_electricity_monthly|dosm:MY|supply_local_public,"supply local public, MY",dosm_malaysia_electricity_monthly,MWh,2018-01-01 to 2026-06-01,,,,102
+W58,erw:ree_spain_balance_monthly|ree:ES|battery_charging,"battery charging, ES",ree_spain_balance_monthly,MWh,2023-01-01 to 2026-09-01,,,,45
+W59,erw:asub_aland_electricity_sales_annual|asub:ax:aland:public_sector|sales,"sales, ax, aland, public sector",asub_aland_electricity_sales_annual,MWh,1980-01-01 to 2025-01-01,,,,35
+W60,erw:asub_aland_electricity_sales_annual|asub:ax:alands_elandelslag:public_sector|sales,"sales, ax, alands elandelslag, public sector",asub_aland_electricity_sales_annual,MWh,1980-01-01 to 2025-01-01,,,,35
+W61,erw:asub_aland_electricity_sales_annual|asub:ax:mariehamns_energi:public_sector|sales,"sales, ax, mariehamns energi, public sector",asub_aland_electricity_sales_annual,MWh,1980-01-01 to 2025-01-01,,,,35
+W62,eia:generation:GEO,"US net generation, geothermal, all sectors",EIA,thousand MWh,annual,,,,
+W63,eia:generation:SUN,"US net generation, solar, all sectors",EIA,thousand MWh,annual,,,,
+W64,eia:generation:WND,"US net generation, wind, all sectors",EIA,thousand MWh,annual,,,,
+W65,eia:generation:NUC,"US net generation, nuclear, all sectors",EIA,thousand MWh,annual,,,,
+W66,eia:generation:NG,"US net generation, natural gas, all sectors",EIA,thousand MWh,annual,,,,
+W67,eia:generation:COL,"US net generation, coal, all sectors",EIA,thousand MWh,annual,,,,
+W68,eia:generation:HYC,"US net generation, conventional hydroelectric, all sectors",EIA,thousand MWh,annual,,,,
+W69,eia:generation:ALL,"US net generation, all fuels, all sectors",EIA,thousand MWh,annual,,,,
+W70,eia:N9010US2,US natural gas gross withdrawals,EIA,million cubic feet,annual,,,,
+W71,eia:N9040US2,US natural gas vented and flared,EIA,million cubic feet,annual,,,,
+W72,eia:N9050US2,US natural gas marketed production,EIA,million cubic feet,annual,,,,
+W73,eia:MCRFPUS2,US field production of crude oil,EIA,thousand barrels per day,annual,,,,
+W74,eia:N9140US2,US natural gas total consumption,EIA,million cubic feet,annual,,,,
+W75,eia:mer:GETCBUS,"Geothermal energy consumption, US",EIA,trillion Btu,annual,,,,
+W76,eia:mer:SOTCBUS,"Solar energy consumption, US",EIA,trillion Btu,annual,,,,
+W77,eia:mer:WYTCBUS,"Wind energy consumption, US",EIA,trillion Btu,annual,,,,
+W78,eia:mer:REPRBUS,"Total renewable energy production, US",EIA,trillion Btu,annual,,,,
+W79,eia:mer:TETCBUS,"Total primary energy consumption, US",EIA,trillion Btu,annual,,,,
+W80,eia:retail-price:IND,"US average retail price of electricity, industrial",EIA,cents per kWh,annual,,,,
+W81,eia:retail-sales:COM,"US retail sales of electricity, commercial sector",EIA,million kWh,annual,,,,

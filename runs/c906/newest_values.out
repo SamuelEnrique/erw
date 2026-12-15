@@ -1,0 +1,22 @@
+01_lng_exports/chart_1.csv                 newest 2026-09-01       532,547.00  over the one before   1.03  over a year earlier   1.18
+01_lng_exports/chart_2.csv                 newest 2026-09-01       123,156.00  over the one before   1.04  over a year earlier   1.06
+01_lng_exports/chart_3.csv                 newest 2026-09-01             6.95  over the one before   1.04  over a year earlier   1.10
+02_queue_withdrawals/chart_1.csv           newest 2025-01-01       429,419.00  over the one before   1.27  over a year earlier   1.27
+02_queue_withdrawals/chart_2.csv           newest 2025-01-01            50.00  over the one before   1.16  over a year earlier   1.16
+02_queue_withdrawals/chart_3.csv           newest 2025-01-01            16.00  over the one before   1.07  over a year earlier   1.07
+03_ev_fast_charging/chart_1.csv            newest 2025-01-01        68,599.00  over the one before   1.33  over a year earlier   1.33
+03_ev_fast_charging/chart_2.csv            newest 2025-01-01        85,692.00  over the one before   1.07  over a year earlier   1.07
+03_ev_fast_charging/chart_3.csv            newest 2025-01-01     5,689,100.00  over the one before   1.26  over a year earlier   1.26
+04_rng_transport/chart_1.csv               newest 2026-09-01    16,423,338.00  over the one before   0.12  over a year earlier   0.14  MARKED
+04_rng_transport/chart_2.csv               newest 2026-11-09            87.27  over the one before   1.06  over a year earlier    n/a
+05_geothermal_power/chart_1.csv            newest 2025        15,627.50  over the one before   1.01  over a year earlier   1.01
+05_geothermal_power/chart_2.csv            newest 2025-12-01            68.70  over the one before   1.03  over a year earlier   1.00
+06_generator_time_to_connect/chart_1.csv   newest 2025-01-01            60.82  over the one before   0.97  over a year earlier   0.97
+06_generator_time_to_connect/chart_2.csv   newest 2025-01-01       549,988.10  over the one before   1.02  over a year earlier   1.02
+07_curtailment_surplus/chart_1.csv         newest 2026-11-01       192,591.96  over the one before   1.25  over a year earlier   8.47
+07_curtailment_surplus/chart_2.csv         newest 2026-10-01             2.73  over the one before   1.33  over a year earlier   0.68
+08_wood_pellets/chart_1.csv                newest 2026-05-01           205.71  over the one before   0.99  over a year earlier   1.01
+08_wood_pellets/chart_2.csv                newest 2026-05-01           262.61  over the one before   1.10  over a year earlier   1.10
+09_uranium_fuel/chart_1.csv                newest 2025-01-01    43,500,000.00  over the one before   0.84  over a year earlier   0.84
+09_uranium_fuel/chart_2.csv                newest 2025-01-01            58.46  over the one before   1.11  over a year earlier   1.11
+1 marked

@@ -1,0 +1,44 @@
+chart,series_id,title,unit,period,value
+1,erw:eia_uranium_marketing_annual|eia_uranium:us|purchased_foreign_origin,foreign-origin uranium bought by US reactor owners and operators in the year (EIA),lb,2003-01-01,46352000
+1,erw:eia_uranium_marketing_annual|eia_uranium:us|purchased_foreign_origin,foreign-origin uranium bought by US reactor owners and operators in the year (EIA),lb,2004-01-01,51760000
+1,erw:eia_uranium_marketing_annual|eia_uranium:us|purchased_foreign_origin,foreign-origin uranium bought by US reactor owners and operators in the year (EIA),lb,2005-01-01,54742000
+1,erw:eia_uranium_marketing_annual|eia_uranium:us|purchased_foreign_origin,foreign-origin uranium bought by US reactor owners and operators in the year (EIA),lb,2006-01-01,55732000
+1,erw:eia_uranium_marketing_annual|eia_uranium:us|purchased_foreign_origin,foreign-origin uranium bought by US reactor owners and operators in the year (EIA),lb,2007-01-01,47011000
+1,erw:eia_uranium_marketing_annual|eia_uranium:us|purchased_foreign_origin,foreign-origin uranium bought by US reactor owners and operators in the year (EIA),lb,2008-01-01,45633000
+1,erw:eia_uranium_marketing_annual|eia_uranium:us|purchased_foreign_origin,foreign-origin uranium bought by US reactor owners and operators in the year (EIA),lb,2009-01-01,42777000
+1,erw:eia_uranium_marketing_annual|eia_uranium:us|purchased_foreign_origin,foreign-origin uranium bought by US reactor owners and operators in the year (EIA),lb,2010-01-01,42895000
+1,erw:eia_uranium_marketing_annual|eia_uranium:us|purchased_foreign_origin,foreign-origin uranium bought by US reactor owners and operators in the year (EIA),lb,2011-01-01,49626000
+1,erw:eia_uranium_marketing_annual|eia_uranium:us|purchased_foreign_origin,foreign-origin uranium bought by US reactor owners and operators in the year (EIA),lb,2012-01-01,47713000
+1,erw:eia_uranium_marketing_annual|eia_uranium:us|purchased_foreign_origin,foreign-origin uranium bought by US reactor owners and operators in the year (EIA),lb,2013-01-01,47919000
+1,erw:eia_uranium_marketing_annual|eia_uranium:us|purchased_foreign_origin,foreign-origin uranium bought by US reactor owners and operators in the year (EIA),lb,2014-01-01,50033000
+1,erw:eia_uranium_marketing_annual|eia_uranium:us|purchased_foreign_origin,foreign-origin uranium bought by US reactor owners and operators in the year (EIA),lb,2015-01-01,53100000
+1,erw:eia_uranium_marketing_annual|eia_uranium:us|purchased_foreign_origin,foreign-origin uranium bought by US reactor owners and operators in the year (EIA),lb,2016-01-01,45200000
+1,erw:eia_uranium_marketing_annual|eia_uranium:us|purchased_foreign_origin,foreign-origin uranium bought by US reactor owners and operators in the year (EIA),lb,2017-01-01,40100000
+1,erw:eia_uranium_marketing_annual|eia_uranium:us|purchased_foreign_origin,foreign-origin uranium bought by US reactor owners and operators in the year (EIA),lb,2018-01-01,36400000
+1,erw:eia_uranium_marketing_annual|eia_uranium:us|purchased_foreign_origin,foreign-origin uranium bought by US reactor owners and operators in the year (EIA),lb,2021-01-01,44300000
+1,erw:eia_uranium_marketing_annual|eia_uranium:us|purchased_foreign_origin,foreign-origin uranium bought by US reactor owners and operators in the year (EIA),lb,2023-01-01,49200000
+1,erw:eia_uranium_marketing_annual|eia_uranium:us|purchased_foreign_origin,foreign-origin uranium bought by US reactor owners and operators in the year (EIA),lb,2024-01-01,51600000
+1,erw:eia_uranium_marketing_annual|eia_uranium:us|purchased_foreign_origin,foreign-origin uranium bought by US reactor owners and operators in the year (EIA),lb,2025-01-01,43500000
+2,erw:eia_uranium_marketing_annual|eia_uranium:us|price_purchased_total,weighted-average price of the uranium US reactor owners and operators bought in the year (EIA),USD/lb,2003-01-01,10.81
+2,erw:eia_uranium_marketing_annual|eia_uranium:us|price_purchased_total,weighted-average price of the uranium US reactor owners and operators bought in the year (EIA),USD/lb,2004-01-01,12.61
+2,erw:eia_uranium_marketing_annual|eia_uranium:us|price_purchased_total,weighted-average price of the uranium US reactor owners and operators bought in the year (EIA),USD/lb,2005-01-01,14.36
+2,erw:eia_uranium_marketing_annual|eia_uranium:us|price_purchased_total,weighted-average price of the uranium US reactor owners and operators bought in the year (EIA),USD/lb,2006-01-01,18.61
+2,erw:eia_uranium_marketing_annual|eia_uranium:us|price_purchased_total,weighted-average price of the uranium US reactor owners and operators bought in the year (EIA),USD/lb,2007-01-01,32.78
+2,erw:eia_uranium_marketing_annual|eia_uranium:us|price_purchased_total,weighted-average price of the uranium US reactor owners and operators bought in the year (EIA),USD/lb,2008-01-01,45.88
+2,erw:eia_uranium_marketing_annual|eia_uranium:us|price_purchased_total,weighted-average price of the uranium US reactor owners and operators bought in the year (EIA),USD/lb,2009-01-01,45.86
+2,erw:eia_uranium_marketing_annual|eia_uranium:us|price_purchased_total,weighted-average price of the uranium US reactor owners and operators bought in the year (EIA),USD/lb,2010-01-01,49.29
+2,erw:eia_uranium_marketing_annual|eia_uranium:us|price_purchased_total,weighted-average price of the uranium US reactor owners and operators bought in the year (EIA),USD/lb,2011-01-01,55.64
+2,erw:eia_uranium_marketing_annual|eia_uranium:us|price_purchased_total,weighted-average price of the uranium US reactor owners and operators bought in the year (EIA),USD/lb,2012-01-01,54.99
+2,erw:eia_uranium_marketing_annual|eia_uranium:us|price_purchased_total,weighted-average price of the uranium US reactor owners and operators bought in the year (EIA),USD/lb,2013-01-01,51.99
+2,erw:eia_uranium_marketing_annual|eia_uranium:us|price_purchased_total,weighted-average price of the uranium US reactor owners and operators bought in the year (EIA),USD/lb,2014-01-01,46.16
+2,erw:eia_uranium_marketing_annual|eia_uranium:us|price_purchased_total,weighted-average price of the uranium US reactor owners and operators bought in the year (EIA),USD/lb,2015-01-01,44.13
+2,erw:eia_uranium_marketing_annual|eia_uranium:us|price_purchased_total,weighted-average price of the uranium US reactor owners and operators bought in the year (EIA),USD/lb,2016-01-01,42.43
+2,erw:eia_uranium_marketing_annual|eia_uranium:us|price_purchased_total,weighted-average price of the uranium US reactor owners and operators bought in the year (EIA),USD/lb,2017-01-01,38.8
+2,erw:eia_uranium_marketing_annual|eia_uranium:us|price_purchased_total,weighted-average price of the uranium US reactor owners and operators bought in the year (EIA),USD/lb,2018-01-01,38.81
+2,erw:eia_uranium_marketing_annual|eia_uranium:us|price_purchased_total,weighted-average price of the uranium US reactor owners and operators bought in the year (EIA),USD/lb,2019-01-01,35.59
+2,erw:eia_uranium_marketing_annual|eia_uranium:us|price_purchased_total,weighted-average price of the uranium US reactor owners and operators bought in the year (EIA),USD/lb,2020-01-01,33.27
+2,erw:eia_uranium_marketing_annual|eia_uranium:us|price_purchased_total,weighted-average price of the uranium US reactor owners and operators bought in the year (EIA),USD/lb,2021-01-01,33.91
+2,erw:eia_uranium_marketing_annual|eia_uranium:us|price_purchased_total,weighted-average price of the uranium US reactor owners and operators bought in the year (EIA),USD/lb,2022-01-01,39.08
+2,erw:eia_uranium_marketing_annual|eia_uranium:us|price_purchased_total,weighted-average price of the uranium US reactor owners and operators bought in the year (EIA),USD/lb,2023-01-01,43.8
+2,erw:eia_uranium_marketing_annual|eia_uranium:us|price_purchased_total,weighted-average price of the uranium US reactor owners and operators bought in the year (EIA),USD/lb,2024-01-01,52.71
+2,erw:eia_uranium_marketing_annual|eia_uranium:us|price_purchased_total,weighted-average price of the uranium US reactor owners and operators bought in the year (EIA),USD/lb,2025-01-01,58.46

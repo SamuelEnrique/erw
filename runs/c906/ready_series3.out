@@ -1,0 +1,10 @@
+01 lng_exports: 3 charts, 80 offered, trends told [1, 2, 3], store yes
+02 queue_withdrawals: 3 charts, 82 offered, trends told [1, 2, 3], store no
+03 ev_fast_charging: 3 charts, 81 offered, trends told [1, 2, 3], store no
+04 rng_transport: 2 charts, 82 offered, trends told [1, 2], store no
+05 geothermal_power: 2 charts, 80 offered, trends told [1, 2], store no
+06 generator_time_to_connect: 2 charts, 81 offered, trends told [1, 2], store yes
+07 curtailment_surplus: 2 charts, 80 offered, trends told [1, 2], store yes
+08 wood_pellets: 2 charts, 80 offered, trends told [1, 2], store no
+09 uranium_fuel: 2 charts, 80 offered, trends told [1, 2], store no
+9 niches fit; 5 refused
