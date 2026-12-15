@@ -1,0 +1,248 @@
+"""Session 22200 (chain 930, lab-desktop window 2): what the session's agent writer did that Thesis Builder's writer does
+not, as changes of the writer's instructions and the assembly (docs/state/c930/part_c.md).
+
+Energy Research Warehouse (ERW). No model call, no network: run.py is loaded by its path and only its functions that
+need no model are called, or its source is read.
+"""
+
+import importlib.util
+import os
+import unittest
+
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
+os.environ.setdefault("ERW_LOCK_EXEMPT", "1")
+
+
+def _run():
+    spec = importlib.util.spec_from_file_location("thesis_run_22200", os.path.join(ROOT, "warehouse", "thesis", "run.py"))
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)      # by its path: `import run` in one process with the whole suite returns another run.py
+    return mod
+
+
+R = _run()
+
+
+class SourceLine(unittest.TestCase):
+    def test_a_series_of_one_grid_names_that_grid(self):
+        """C1, queue try 1: "CAISO, ERCOT and SPP" stood under requests withdrawn from CAISO's queue."""
+        line = R.series_line({"source": "ERW", "url": "erw:iso_queue_snapshot_summary", "retrieved": "2026-11-06",
+                              "id": "erw:iso_queue_snapshot_summary|iso_queue:caiso|withdrawn_count"})
+        self.assertEqual(line, "Source: CAISO, via ERW table iso_queue_snapshot_summary, retrieved 6 November 2026.")
+        line = R.series_line({"source": "ERW", "url": "erw:iso_queue_snapshot_summary", "retrieved": "2026-11-06",
+                              "id": "erw:iso_queue_snapshot_summary|iso_queue:ercot|completed_count"})
+        self.assertEqual(line, "Source: ERCOT, via ERW table iso_queue_snapshot_summary, retrieved 6 November 2026.")
+
+    def test_a_series_of_no_one_publisher_keeps_the_table_s_publishers(self):
+        line = R.series_line({"source": "ERW", "url": "erw:interconnection_durations_summary", "retrieved": "2026-12-04"})
+        self.assertEqual(line, "Source: Berkeley Lab, via ERW table interconnection_durations_summary, retrieved 4 December 2026.")
+
+
+def _events():
+    import sys
+    spec = importlib.util.spec_from_file_location("thesis_events_22200", os.path.join(ROOT, "warehouse", "thesis", "events.py"))
+    mod = importlib.util.module_from_spec(spec)
+    sys.modules["thesis_events_22200"] = mod
+    spec.loader.exec_module(mod)
+    return mod
+
+
+EV = _events()
+
+LENDERS = ("Commonwealth LNG successfully secured sufficient commitments for project finance-style debt.\n"
+           "The lending group includes: Abu Dhabi Commercial Bank PJSC; Banco Santander, S.A., New York Branch; Bank of America, N.A.; "
+           "Barclays Bank PLC; and Wells Fargo Bank, N.A.\nKirkland & Ellis LLP served as legal counsel to Caturus.")
+
+
+class Stand:
+    """The part of the researcher register() writes to: its numbered sources."""
+
+    def __init__(self):
+        self.sources = {}
+
+    def source(self, url, title="", page_age="", cited=None):
+        s = self.sources.setdefault(url, {"id": f"S{len(self.sources) + 1}", "url": url, "title": title, "cited": [], "retrieved": ""})
+        if cited and cited not in s["cited"]:
+            s["cited"].append(cited)
+        return s["id"]
+
+
+class WhoPays(unittest.TestCase):
+    """C7, LNG tries 9 and 10 (and curtailment, storage): investors and lenders "not disclosed" where the event's pages
+    name them; the page of Commonwealth LNG's twenty banks was dropped as a source for not repeating the amount."""
+
+    def test_the_line_that_names_who_pays(self):
+        self.assertTrue(EV.payer_passage(LENDERS).startswith("The lending group includes: Abu Dhabi Commercial Bank PJSC;"))
+        got = EV.payer_passage("Delfin said a group of investors led by BlackRock's Global Infrastructure Partners, which includes Mitsui, "
+                               "Vitol and **Diameter Capital Partners agreed to invest")
+        self.assertIn("led by BlackRock's Global Infrastructure Partners", got)
+        self.assertNotIn("**", got)
+        self.assertEqual(EV.payer_passage("The project reached a final investment decision. Lenders were pleased."), "")
+        self.assertEqual(EV.payer_passage(""), "")
+
+    def test_money_events_only(self):
+        self.assertTrue(EV.money_event({"kind": "private round or project finance", "what": "x"}))
+        self.assertTrue(EV.money_event({"kind": "other", "what": "It closed USD 9.75 billion in project financing."}))
+        self.assertFalse(EV.money_event({"kind": "construction, first operation or restart step", "what": "Golden Pass shipped its first cargo."}))
+
+    def test_a_page_that_names_the_lenders_is_a_source_and_its_words_reach_the_notes(self):
+        release = "https://www.prnewswire.com/news-releases/caturus-announces-final-investment-decision-302773264.html"
+        banks = "https://www.prnewswire.com/news-releases/commonwealth-lng-syndicate-of-leading-banks-302795906.html"
+        store = {"events": [{"date": "2026-05-15", "rank": 1, "kind": "private round or project finance", "parties": "Caturus",
+                             "what": "Caturus announced a final investment decision for Commonwealth LNG with closing of USD 9.75 billion in project financing.",
+                             "sources": [{"url": release, "title": "Caturus announces FID", "passages": ["closing of $9.75 billion in project financing"]},
+                                         {"url": banks, "title": "Commonwealth LNG attracts global syndicate of leading banks", "passages": []}]}]}
+        r = Stand()
+        import datetime as dt
+        offered = EV.register(r, store, dt.date(2026, 12, 15), pages={banks: LENDERS})
+        self.assertEqual(len(offered), 1)
+        self.assertIn(banks, r.sources)      # kept for the names of who pays, though it does not repeat the amount
+        self.assertTrue(r.sources[banks]["cited"][0].startswith("The lending group includes:"))
+        self.assertTrue(offered[0]["payers"].startswith("The lending group includes:"))
+        block = EV.notes_block(offered, store)
+        self.assertIn("Who pays, in its page's words: \"The lending group includes: Abu Dhabi Commercial Bank PJSC;", block)
+
+    def test_an_event_not_of_money_carries_no_payers(self):
+        store = {"events": [{"date": "2026-04-22", "rank": 1, "kind": "construction, first operation or restart step", "parties": "Golden Pass",
+                             "what": "Golden Pass LNG shipped its first cargo.",
+                             "sources": [{"url": "https://www.eia.gov/todayinenergy/detail.php?id=67564", "title": "Golden Pass ships first cargo",
+                                          "passages": ["Golden Pass, led by QatarEnergy, with ExxonMobil, shipped its first cargo"]}]}]}
+        import datetime as dt
+        offered = EV.register(Stand(), store, dt.date(2026, 12, 15))
+        self.assertEqual(offered[0]["payers"], "")
+        self.assertNotIn("Who pays", EV.notes_block(offered, store))
+
+
+if __name__ == "__main__":
+    unittest.main()
+
+
+class PeakEvents(unittest.TestCase):
+    """C3, LNG try 9 (review of 14 December): the Strait of Hormuz closure set the March 2026 export peak the first trend
+    draws and the report never named it; the year's events of the peak month or the month before now reach its block."""
+
+    EVENTS = [{"date": "2026-03-04", "rank": 1, "what": "QatarEnergy declared force majeure", "ids": ["S31"]},
+              {"date": "2026-02-27", "rank": 2, "what": "A sales and purchase agreement", "ids": ["S19"]},
+              {"date": "2026-03-20", "rank": 3, "what": "A notice of a scoping period", "ids": ["S8"]},
+              {"date": "2026-06-03", "rank": 1, "what": "A final investment decision", "ids": ["S1"]}]
+
+    def test_a_monthly_series_names_the_events_of_its_highest_month_and_the_month_before(self):
+        s = {"freq": "monthly", "points": [("2025-12-01", 569267.0), ("2026-02-01", 500000.0), ("2026-03-01", 573089.0),
+                                           ("2026-09-01", 532547.0)]}
+        got = R.peak_events(s, self.EVENTS)
+        self.assertEqual([e["ids"] for e in got], [["S31"], ["S19"]])      # rank 1 first; rank 3 and June left out
+
+    def test_a_yearly_series_names_none(self):
+        s = {"freq": "annual", "points": [("2025-01-01", 429419.0), ("2026-01-01", 100.0)]}
+        self.assertEqual(R.peak_events(s, [{"date": "2026-01-10", "rank": 1, "what": "x", "ids": ["S1"]}]), [])
+        s = {"points": [("2024-01-01", 1.0), ("2025-01-01", 3.0)]}      # no freq: points on 1 January are years
+        self.assertEqual(R.peak_events(s, [{"date": "2025-01-10", "rank": 1, "what": "x", "ids": ["S1"]}]), [])
+
+    def test_january_s_month_before_is_december(self):
+        s = {"freq": "monthly", "points": [("2025-06-01", 1.0), ("2026-01-01", 9.0)]}
+        got = R.peak_events(s, [{"date": "2025-12-30", "rank": 1, "what": "x", "ids": ["S2"]}])
+        self.assertEqual([e["ids"] for e in got], [["S2"]])
+
+    def test_no_events_or_no_values_name_none(self):
+        self.assertEqual(R.peak_events({"freq": "monthly", "points": [("2026-03-01", 1.0)]}, []), [])
+        self.assertEqual(R.peak_events({"freq": "monthly", "points": []}, self.EVENTS), [])
+
+
+class MarketQuestions(unittest.TestCase):
+    """C4, LNG try 10: the open questions were a FERC rule's final form and one arbitration's damages."""
+
+    def test_a_procedure_or_one_dispute_is_not_a_question_of_the_market(self):
+        for q in ("What form will FERC's LNG blanket authorization program take when it is final?",
+                  "What damages will the arbitration award Galp?",
+                  "When will the comment period on the proposed rule close?"):
+            self.assertTrue(R.procedural_question(q), q)
+
+    def test_questions_of_the_market_stand(self):
+        for q in ("How long will the closure of the Strait of Hormuz last, and what will the price of LNG exported from US terminals do when it ends?",
+                  "Which buyers will take the export capacity decided in 2026?",
+                  "Will monthly US LNG exports pass their March 2026 high before the trains decided in 2026 start?",
+                  "Does the final rule change how many requests withdraw from the queue?"):
+            self.assertFalse(R.procedural_question(q), q)
+
+
+class WriterWords(unittest.TestCase):
+    def test_the_instructions_carry_the_agent_writer_s_rules(self):
+        with open(os.path.join(ROOT, "warehouse", "thesis", "run.py"), encoding="utf-8") as f:
+            text = f.read()
+        for words in ("keeps the decimals its series gives",      # C2: LNG try 1 of chain 930 wrote USD 7.0 for 6.95
+                      "The year's events of the month of its highest value or the month before",      # C3
+                      "never a regulator's next procedural step"):      # C4
+            self.assertIn(words, text, words)
+
+
+class SizedRisks(unittest.TestCase):
+    """C5, LNG try 10: a Galp arbitration risk whose Not known was "The size of damages" while the 8-K caps them."""
+
+    def test_one_dispute_with_no_size_is_left_out(self):
+        row = {"risk": "Arbitration awards against Venture Global over late declaration of commercial operations.",
+               "how": "On 7 October 2026 the ICC International Court of Arbitration issued a partial final award finding Venture Global "
+                      "Calcasieu Pass breached its obligation to declare commercial operations date in a timely manner.",
+               "not_known": "The size of damages, to be set at a hearing anticipated in 2027 or 2028."}
+        self.assertTrue(R.unsized_dispute(row))
+
+    def test_a_sized_dispute_or_a_risk_of_the_market_stands(self):
+        sized = {"risk": "Arbitration over late commercial operations", "how": "Damages are capped at USD 170 million under the agreement.",
+                 "not_known": "The size of damages within the cap."}
+        self.assertFalse(R.unsized_dispute(sized))
+        court = {"risk": "Court challenges to federal approvals", "how": "Environmental groups challenged FERC's authorization of CP2.",
+                 "not_known": "The outcome of the appeal that Delfin's progress report records"}
+        self.assertFalse(R.unsized_dispute(court))
+
+
+def _fit():
+    spec = importlib.util.spec_from_file_location("thesis_fit_22200", os.path.join(ROOT, "warehouse", "thesis", "fit.py"))
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
+
+
+FIT = _fit()
+
+
+class FitPicks(unittest.TestCase):
+    """C6 and C8: the series a niche's run draws."""
+
+    def test_the_terminal_that_grew_most_comes_first(self):
+        """C6, LNG try 1 of chain 930: Sabine Pass twice, flat, while Plaquemines grew."""
+        months = [f"{2025 + (m // 12)}-{m % 12 + 1:02d}-01" for m in range(21)]
+        flat = {"id": "sabine", "pts": [[d, 120000.0] for d in months]}
+        rose = {"id": "plaquemines", "pts": [[d, 70000.0 + 2000 * i] for i, d in enumerate(months)]}
+        short = {"id": "golden", "pts": [[d, 5000.0] for d in months[-5:]]}
+        got = FIT.grew_most([flat, short, rose], lambda e: e["pts"])
+        self.assertEqual([e["id"] for e in got], ["plaquemines", "sabine", "golden"])
+
+    def test_lng_draws_no_two_trends_on_one_terminal(self):
+        entry = FIT.match("US LNG export terminals")
+        rules = entry["own"]
+        self.assertEqual(rules[1].get("order"), "grew_most")
+        self.assertTrue(FIT.rule_matches(rules[1], {"source": "ERW", "table": "eia_lng_exports_monthly", "entity": "eia:NGM_EPG0_ENG_YPLAQ-Z00_MMCF", "variable": "export_volume"}))
+
+    def test_the_queue_draws_the_nation_s_flows_not_caiso_s_counts(self):
+        """C8, queue try 2 of chain 930 (all four readers): CAISO's withdrawn count fell while its screening cut requests."""
+        entry = FIT.match("Projects that leave the interconnection queue")
+        tables = [r["table"] for r in entry["own"]]
+        self.assertNotIn("iso_queue_snapshot_summary", tables)
+        self.assertEqual([r["measure"] for r in entry["own"]],
+                         ["US requests withdrawn", "US requests withdrawn", "US MW entering", "US projects reaching operation"])
+
+
+class PolicyPick(unittest.TestCase):
+    """C9, LNG try 1 of chain 930 (both readers): titles cut mid-word; applications and notices listed, decisions left out."""
+
+    def test_a_title_is_cut_at_a_word(self):
+        title = ("Venture Global CP2 LNG, LLC, Venture Global CP Express, LLC; Notice of Scoping Period Requesting Comments on "
+                 "Environmental Issues for the Proposed CP2 LNG Expansion Project, and Notice of Public Scoping Sessions")
+        got = R.cut_words(title, 200)
+        self.assertTrue(got.endswith("and Notice of Public ..."), got)
+        self.assertLessEqual(len(got), 204)
+        self.assertEqual(R.cut_words("A short title", 200), "A short title")
+
+    def test_the_pick_puts_decisions_before_notices(self):
+        with open(os.path.join(ROOT, "warehouse", "thesis", "run.py"), encoding="utf-8") as f:
+            text = f.read()
+        self.assertIn("is picked before an application, a notice", text)

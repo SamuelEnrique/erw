@@ -923,7 +923,7 @@ def execute(r, run_id, niche, stage, geography, log, searches=8, landscape_from=
         keys.append("policy")
         extra += (" For the policy sheet, pick from these candidate policy actions (the ERW table policy_actions) only those "
                   "that bear on the niche, by event_id.\n\nCandidate policy actions:\n" +
-                  "\n".join(f"{x['event_id']} | {x['agency']} {x['action_type']} {x['event_date']} | {x['title'][:200]} | significance {x['significance']}" for x in pol.to_dict("records")))
+                  "\n".join(f"{x['event_id']} | {x['agency']} {x['action_type']} {x['event_date']} | {cut_words(x['title'], 200)} | significance {x['significance']}" for x in pol.to_dict("records")))
     if landscape_only:
         rest = {}          # the landscape's run: capital, incumbents, risks and policy are not researched
     elif landscape_from:
@@ -1873,6 +1873,11 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         + "An out-of-scope line names a neighbouring subject and why it is left "
         "out, never the geography again. In open_questions, name the three to six questions about this market that the sources leave open (what is not yet "
         "known, decided or proven), each as a question, with one sentence on why it is open and the sources that raise it. "
+        # chain 930 (both readers of LNG try 10: a FERC rule's final form and one arbitration's damages; the session's agent
+        # writer asked how long the Hormuz closure lasts, who buys the capacity decided in 2026, and whether exports pass their high)
+        "Each question is about the market as a whole: its supply, demand, prices, capacity, costs, or who buys and who pays, "
+        "or what the year's largest event leaves open for them; never a regulator's next procedural step (a comment period, "
+        "a final rule's wording, a hearing's date), the damages of one dispute, or one project's next decision. "
         # chain 845 (both readers of storage try 4: "Will deployments fall in 2026?" rested on a forecast of 2025 while
         # the notes held nine months of 2026 counted; "now face USD 55 per kW" was a quotation a year old)
         "A question the notes themselves answer with a later count, decision or filing is not open: ask what that later "
@@ -2053,8 +2058,15 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         passages = " | ".join(x[:400] for x in r.texts_of(t["sources"])[:6])
         # session 14500: what the series' table holds, in the table's own words, so that the Fact says what is counted
         about = table_about(series[n]["url"][4:], full=True) if n in series and series[n]["source"] == "ERW" else ""
+        # chain 930 (both readers of LNG try 9: the Strait of Hormuz closed from 28 February 2026, which set the March
+        # export peak the first trend draws, and the report never said so): the year's events of the month of a drawn
+        # series' highest value, or of the month before it, are named in its block with their passages
+        peak = peak_events(series[n], getattr(r, "year_events", None) or []) if n in series else []
+        peak_lines = "".join(f"\n- {e['date']} | rank {e['rank']} | {e['what']} [{', '.join(e['ids'])}]: "
+                             + (" | ".join(" ".join(x.split())[:400] for x in r.texts_of(e["ids"])[:3]) or "no passage") for e in peak)
         blocks.append(f"Trend {n}: {t['title']}\nClaim (cited): {t['claim']}\nCited passages: {passages or 'none'}\n"
-                      f"Series: {sr.describe(series[n], for_writer=True) if n in series else 'none'}" + (f"\nWhat the series' table holds: {about}" if about else ""))
+                      f"Series: {sr.describe(series[n], for_writer=True) if n in series else 'none'}" + (f"\nWhat the series' table holds: {about}" if about else "")
+                      + (f"\nThe year's events of the month of its highest value or the month before:{peak_lines}" if peak_lines else ""))
     cap_lines = "\n".join(f"- {x['date']} {x['company']} {x['kind']} {x['amount']} {x['currency']} ({', '.join(x['sources'])})" for x in m2["capital"]["rounds"][:20])
     inc_lines = "\n".join(f"- {x['name']} ({x['kind']}): {x['value']}" for x in m2["incumbents"]["players"][:20])
     tim = m1["timing"]
@@ -2069,14 +2081,18 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         "years when the series' lines give it, else since its highest value, never from a first year decades back; each as the "
         "series' own lines give it; a monthly or weekly value is compared with the same "
         "period a year earlier, never with the period just before it), else from the cited passages. The "
-        "second, only when the cited passages support it, says what they report this means for the niche, with their number. "
+        "second, only when the cited passages support it, says what they report this means for the niche, with their number; "
+        "when a trend's block names the year's events of the month of its highest value, the second sentence names the event "
+        "that bears on it (what happened, its date) as its line and passages give it, with their sources, and never sets a "
+        "passage's other figure for the series' own measure beside the series' value. "
         "State each figure plainly, as a publisher would (what is counted, its value and unit, the period), and say exactly what "
         "the series counts, in the words of its table's description when one is given, never as something broader; never "
         "write the words \"the series\", \"the passages\", \"the cited passages\" or \"the sources report\", and write a date "
         "in words (19 June 2026), never as 2026-06-19. "
         "Take every number from the series or the cited passages only, never from the claim alone: a number that is not "
         "in them is not written. Write a series' values rounded to whole numbers with thousands separators (1,503,310), or to "
-        "one decimal below 100, in the series' own unit; compare its latest value with an earlier year it holds that is not zero. "
+        "one decimal below 100, in the series' own unit; a price or a rate per unit (USD per Mcf, USD per MWh, cents per kWh) "
+        "keeps the decimals its series gives (USD 6.95 per Mcf, never 7.0); compare its latest value with an earlier year it holds that is not zero. "
         "When a passage gives a figure for the same thing as the series in another unit or scope, write the series' figure and say "
         "what the series counts; never set two figures that disagree side by side. When a series is given, every value of "
         "its own measure in the Fact (each year's level, each change) is the series' value for that year; a passage's other "
@@ -2126,7 +2142,12 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         # listed 22, seven of them notices of one docket, each with a line of judgment words)
         chosen = ask_json(r, "classify: policy actions", "You pick, from a list of policy actions, those that bear directly on a niche, by event_id. "
                           "Pick at most ten, the ones that bear on it most directly, and never two notices of the same docket or project "
-                          "(keep the newest). why_it_matters is at most sixteen words that say what the action does and to whom (the plant, the company or the rule it names), taken from its title, and never the title's own words in the same order: "
+                          "(keep the newest). "
+                          # chain 930 (both readers of LNG try 1 of chain 930: the Policy section listed applications and notices
+                          # of comment, left out the decisions, and its why lines restated the titles)
+                          "An order, a final rule, an authorization or a court's decision is picked before an application, a notice "
+                          "of intent or a request for comments on the same subject; a notice is picked only when nothing decided bears on it. "
+                          "why_it_matters is at most sixteen words that say what the action does and to whom (the plant, the company or the rule it names), taken from its title, and never the title's own words in the same order: "
                           "a plain statement, with no word of judgment (signals, demonstrates, momentum, validates, major). Leave fact empty. "
                           "An action bears directly only when it names the niche's own subject: its technology, its product or the rule "
                           "that governs it. An action about a neighbouring technology, another fuel, a single project elsewhere or the "
@@ -2135,7 +2156,7 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
                           "An action that keeps things as they are (a licence renewed, ownership transferred in a merger, a plant's "
                           "continued operation) is not picked unless the niche itself names renewals, ownership or that plant's restart. " + NEUTRAL,
                           f"Niche: {niche}\n\nCandidate policy actions (the ERW table policy_actions):\n" + "\n".join(
-                              f"{x['event_id']} | {x['agency']} {x['action_type']} {x['event_date']} | {x['title'][:200]}" for x in pol.to_dict("records")),
+                              f"{x['event_id']} | {x['agency']} {x['action_type']} {x['event_date']} | {cut_words(x['title'], 200)}" for x in pol.to_dict("records")),
                           SCHEMA_POLICY, max_tokens=2000)      # session 14500: on the run's model (the small one picked reactor permits for a datacenter niche)
     report = market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts, w, chosen, pol, log)
     key = secrets.token_urlsafe(32)
@@ -2446,6 +2467,70 @@ def ends_before(s, today):
     last = next((q for q in reversed(s["points"]) if q[1] is not None), None)
     year = int(str(last[0])[:4]) if last and str(last[0])[:4].isdigit() else None
     return year if year is not None and year <= today.year - STALE_YEARS else None
+
+
+def peak_events(s, offered, ranks=(1, 2)):
+    """Chain 930 (both readers of LNG try 9: the Strait of Hormuz closure, from 28 February 2026, set the March export
+    peak the first trend draws, and the report never named it; the session's agent writer named it from the store's own
+    line once shown the month): the year's events (run.year_events, as events.register offers them) dated in the month
+    of a monthly series' highest value or in the month before it, of rank 1 or 2, rank first. A yearly series, a series
+    whose highest value is not in the events' months, or no events: []."""
+    pts = [q for q in s.get("points") or [] if q[1] is not None]
+    if not pts or not offered:
+        return []
+    top = max(pts, key=lambda q: q[1])
+    m = re.fullmatch(r"(\d{4})-(\d{2})-\d{2}", str(top[0])[:10])
+    if not m or str(s.get("freq") or "").upper() in ("P1Y", "A", "ANNUAL", "YEARLY") or all(str(q[0])[4:10] == "-01-01" for q in pts):
+        return []      # a yearly series: its highest year is no month
+    y, mo = int(m.group(1)), int(m.group(2))
+    prev = f"{y - (mo == 1):04d}-{12 if mo == 1 else mo - 1:02d}"
+    months = {f"{y:04d}-{mo:02d}", prev}
+    hit = [e for e in offered if str(e.get("date", ""))[:7] in months and int(e.get("rank") or 3) in ranks]
+    return sorted(hit, key=lambda e: (int(e.get("rank") or 3), str(e.get("date", ""))))[:3]
+
+
+# Chain 930 (both readers of LNG try 10: the two open questions were the final form of a FERC rule and the damages of one
+# arbitration; the agent writer's three questions on the Hormuz closure's length, buyers for the capacity decided in
+# 2026 and the export high were the market's): a question about a procedure's next step, one dispute or one project's
+# next decision, and about no measure of the market, is not an open question of the market
+PROCEDURE_Q = re.compile(r"\b(?:final rule|proposed rule|rulemaking|comment period|comments? (?:are )?(?:due|close)|docket|hearing|damages|"
+                         r"arbitrat\w*|compliance filing|scoping|environmental (?:assessment|impact statement)|"
+                         r"(?:take|reach|make) (?:a|its|their) final investment decision|what form will|adopt(?:ed)? the|"
+                         r"be (?:adopted|finalized|issued|approved)|authoriz\w*|edition|data (?:file|set)|petition)\b", re.I)
+MARKET_Q = re.compile(r"\b(?:prices?|costs?|demand|supply|supplies|capacity|buyers?|offtake|contracts?|contracted|volumes?|exports?|"
+                      r"imports?|utiliz\w*|share|withdraw\w*|invest\w*|financ\w*|margins?|spread|glut|oversuppl\w*|shortages?|"
+                      r"waits?|queues?|deployments?|sales|growth|output|generation|production|consumption|customers?|revenues?)\b", re.I)
+
+
+# Chain 930 (both readers of LNG try 10: "Arbitration awards against Venture Global", its Not known "The size of damages",
+# while the 8-K it cites caps them at USD 170 million, a figure the cited passage cut; the agent writer, whose material
+# gave no size, left the risk out): a risk about one dispute (an arbitration, a lawsuit, its damages) whose size its
+# sources do not give, and whose Not known asks that size, says nothing a reader can weigh
+_DISPUTE = re.compile(r"\b(?:arbitrat\w*|damages|lawsuits?|litigation|suits? (?:filed|brought)|claims? (?:for|of) (?:breach|damages))\b", re.I)
+
+
+def unsized_dispute(risk):
+    """Chain 930: True for a risk row about one dispute with no amount in its How and a Not known that asks its size."""
+    text = f"{risk.get('risk', '')} {risk.get('how', '')}"
+    if not _DISPUTE.search(text) or re.search(r"(?:USD|US\$|\$|EUR|GBP)\s?\d", risk.get("how") or ""):
+        return False
+    return bool(re.search(r"\b(?:size|amount|how much|scale|value) of\b|\bhow (?:much|large)\b|\bdamages\b", risk.get("not_known") or "", re.I))
+
+
+def cut_words(text, n):
+    """Chain 930 (both readers of LNG try 1 of chain 930: Policy titles "Notice of Public Scopi", "Non-Free Trade Agre"):
+    text up to n characters, cut at the last whole word with an ellipsis when longer."""
+    text = str(text or "")
+    if len(text) <= n:
+        return text
+    cut = text[:n].rsplit(" ", 1)[0].rstrip(" ,;:")
+    return cut + " ..."
+
+
+def procedural_question(q):
+    """Chain 930: True for an open question about a procedure, a dispute or one project's next step that names no
+    measure of the market (supply, demand, price, capacity, buyers, money)."""
+    return bool(PROCEDURE_Q.search(q or "")) and not MARKET_Q.search(q or "")
 
 
 def table_about(table, full=False):
@@ -4217,7 +4302,11 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             if not_known and (len(not_known.split()) < 5 or re.fullmatch(r"(?:which|what|how many|whether)\b[^.?]{0,30}\b(?:companies|firms|players|projects)\b[^.?]{0,30}\b(?:fail|succeed|survive|win|lose)\w*[.?]?", not_known.strip(), re.I)):
                 log(f"    risk {clean(x['risk'])[:60]!r}: its Not known names nothing a reader could look for; not written: {not_known!r}")
                 not_known = ""
-            risks.append({"risk": clean(x["risk"]), "how": how, "not_known": not_known, "sources": ids})
+            row_ = {"risk": clean(x["risk"]), "how": how, "not_known": not_known, "sources": ids}
+            if unsized_dispute(row_):
+                log(f"    risk {row_['risk'][:60]!r}: one dispute whose size its sources do not give; left out")
+                continue
+            risks.append(row_)
     for x in risks + players:
         used.update(x["sources"])
     # session 14500: the open questions the sources leave open, each named as a question
@@ -4241,6 +4330,14 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             log(f"    open question: its explanation was cut whole; left out: {ask_[:100]!r}")
             continue
         questions.append({"question": ask_, "why": why})
+    # chain 930: a question about a procedure, one dispute or one project's next step is left out while two of the
+    # market stand (procedural_question)
+    of_market = [q for q in questions if not procedural_question(q["question"])]
+    if len(of_market) >= 2:
+        for q in questions:
+            if procedural_question(q["question"]):
+                log(f"    open question: about a procedure, not the market; left out: {q['question'][:100]!r}")
+        questions = of_market
     # chain 905 (reader b of time to connect try 1: "Open questions:" stood empty, every reason cut by the checks): with
     # fewer than two left, a risk's Not known that is already a question (How, What, Which, When, Will ...) is one, its
     # reason the risk's own checked line, on the risk's sources
@@ -4256,6 +4353,8 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
         if any(len(scope_words(nk) & scope_words(q["question"])) >= 4 for q in questions):
             continue      # the same subject as a question already standing
         if not re.match(r"(?:How|What|Which|When|Who|Will|Would|Does|Do|Is|Are|Can)\b", nk) or any(nk.rstrip(".?") in q["question"] for q in questions):
+            continue
+        if procedural_question(nk):      # chain 930: LNG try 10's "What form will ... take when it is final?" came this way
             continue
         ask_ = nk.rstrip(". ") + ("" if nk.endswith("?") else "?")
         questions.append({"question": ask_, "why": {"text": x["how"], "sources": x["sources"]}})
@@ -5321,6 +5420,10 @@ def series_line(s):
         # entity names that publisher
         ent = str(s.get("id", "")).split("|")[1].split(":")[0] if str(s.get("id", "")).count("|") >= 2 else ""
         mine = [w for w in who if ent and w.lower() == ent.lower()]
+        # chain 930 (queue try 1: "CAISO, ERCOT and SPP" under requests withdrawn from CAISO's queue, entity
+        # iso_queue:caiso): a publisher named by any part of the entity after the table's own prefix
+        parts = [p for p in re.split(r"[:_]", str(s.get("id", "")).split("|")[1])[1:] if p] if str(s.get("id", "")).count("|") >= 2 else []
+        mine = mine or [w for w in who if any(w.lower() == p.lower() for p in parts)]
         who = mine or who
         by = (who[0] if len(who) == 1 else ", ".join(who[:-1]) + " and " + who[-1]) + ", via " if who else ""
         # chain 875: a series computed from an events table says how (the NRC's megawatts, its list's rows summed)
