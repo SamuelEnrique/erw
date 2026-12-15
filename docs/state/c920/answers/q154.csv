@@ -1,0 +1,14 @@
+# Chain 920, q154: What was the largest power plant switched on in 2026, and what did it burn?
+# Built by docs/state/c920/answers/build_j.py, 2026-12-15T20:39:06Z
+# Careful: EIA-860M of 2026-10, operating generators, nameplate MW of the units whose first operating year is 2026 (and 2025), summed by plant; a plant's older units are not counted. Months to October 2026 only. A plant is EIA's plant id.
+# eia860m_operating_generators: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261214T170853Z-github (2026-12-14T17:08:53Z); that run's own header of the table follows
+# eia860m_operating_generators: Retrieved: 20261214T153241Z (UTC) by warehouse/connectors/eia860.py
+# eia860m_operating_generators: Source: eia:860m EIA-860M Monthly Update to the Annual Electric Generator Report, sheets Operating, Operating_PR (Inventory of Operating Generators as of October 2026; Inventory of Operating Generators as of October 2026 - Puerto Rico), https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx
+table,entity,variable,ts_utc,value,role,label
+eia860m_operating_generators,eia860:66923:SZW-S,nameplate_mw,2026-10,2561.2,p2026_0,SunZia Wind South; NM; Onshore Wind Turbine; 2026-05
+eia860m_operating_generators,eia860:66621:1A,nameplate_mw,2026-10,453.0,p2026_1,Orange County Advanced Power Station; TX; Natural Gas Fired Combined Cycle; 2026-10
+eia860m_operating_generators,eia860:66621:1C,nameplate_mw,2026-10,400.0,p2026_1,Orange County Advanced Power Station; TX; Natural Gas Fired Combined Cycle; 2026-10
+eia860m_operating_generators,eia860:66621:1B,nameplate_mw,2026-10,453.0,p2026_1,Orange County Advanced Power Station; TX; Natural Gas Fired Combined Cycle; 2026-10
+eia860m_operating_generators,eia860:66924:SZW-N,nameplate_mw,2026-10,1089.0,p2026_2,SunZia Wind North; NM; Onshore Wind Turbine; 2026-05
+eia860m_operating_generators,eia860:6481:4,nameplate_mw,2026-10,546.6,p2025_0,Intermountain Power Project; UT; Natural Gas Fired Combined Cycle; 2025-12
+eia860m_operating_generators,eia860:6481:3,nameplate_mw,2026-10,546.6,p2025_0,Intermountain Power Project; UT; Natural Gas Fired Combined Cycle; 2025-10
