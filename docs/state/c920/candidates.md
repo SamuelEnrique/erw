@@ -588,3 +588,61 @@ The questions are in `questions_j.md`, committed before any table was opened for
 - **For the trade:** q151 and q146 are offered on the review page. Every professional stopped for both in every draw.
 - **Refused by name:** q147 and q160.
 - **Not sent to the panel:** the other answers, for the reasons in the table.
+
+## Part K: the 20 answers (q161 to q180)
+
+The questions are in `questions_k.md`, committed before any table was opened for them. Route 1 is `answers/build_k.py`. Route 2 is `count_csv_k.py`, which recounted 88 figures with the csv module: 0 differ. All twenty were answered; none was refused. The nine for the panel were chosen before the round (`batch9.md`, registered in `preregistered_y9.md`). The answers were read in round Y9 (`docs/reviews/yearend-2026-12-15/round_y9.md`).
+
+| Q | Finding, short | Q | C | B | P | O | T | To panel? | Panel (Y9) |
+|---|---|---|---|---|---|---|---|---|---|
+| q161 | regular gasoline in 2026: $2.78 (week of 12 January) to $4.50 (week of 11 May), 62% apart; in 2025, 15% | y | y | part | y | y | n | no: q129 and Part I hold the gallon | |
+| q162 | diesel last cheaper than regular in the week of 24 August 2015; in 322 of 1,708 weeks since 1994; in the week of 7 December 2026, $5.29 against $3.46 | y | part | y | part | y | part | yes | T8: dead (professionals only, the engineer) |
+| q163 | gasoline stocks about 25 days of use, as in the same week of 2019 | part | part | n | n | y | n | no: nothing moved | |
+| q164 | from 2016 to 2026 (January to September) the household kWh +45%, the gallon of regular +81% | y | y | y | y | y | n | yes | T10: dead (outsiders only); the start year decides it: from 2001 to 2025, the gallon rose more from 12, the kilowatt-hour from 13 |
+| q165 | in 22 of 51 a home used more in winter than in summer; ND +70%; the US -11% | y | part | y | y | part | y | yes | T6: dead (the engineer only) |
+| q166 | in 39 of 51 a home used less in 2025 than in 2015; the US -3.0% (10,491 against 10,816 kWh) | y | part | y | y | y | n | yes | T7: dead, no reader stopped |
+| q167 | the emergency oil reserve about 13 days of total use; 136 days of the crude oil the US imports net (the US a net exporter in all 48 weeks of 2026) | y | y | y | n | y | y | yes | T3: **R0 survives**, R4 3 of 3, 9 of 9 stops; "days of total use" faulted by every professional, mended |
+| q168 | 23 states set a record month of electricity made in 2026 | part | n | part | n | part | part | no: a list | |
+| q169 | made over sold, 2025: WY 2.6 times, DC 0.02; the US 1.08 | part | part | part | n | part | n | no: no reason now | |
+| q170 | gas and coal 52% of the lower 48's power at noon against 58% at 7 pm Central, December 2025 | part | n | part | n | part | part | no: a trade figure | |
+| q171 | 33 of the 94 nuclear units running first ran in 1976 or before; oldest Nine Mile Point (1969), newest Vogtle (2024) | y | part | part | n | y | n | yes (asked as 96, mended to 94) | T11: dead |
+| q172 | 20% of the 1,401 GW running first ran in 1976 or before | part | n | part | n | y | n | no: q171 holds the age | |
+| q173 | the oldest generator running: Whiting, Wisconsin, water power, 1891; not water, Wakefield, Nebraska, 1915 | y | n | part | n | y | n | no: a curiosity, no reason now | |
+| q174 | dry gas produced January to August 2026 a record of 54 years, +4.7% on 2025 | part | n | part | n | y | part | yes | T12: dead, no reader stopped |
+| q175 | nuclear 596 against coal 523 million MWh, January to September 2026 (+14%) | y | n | part | n | y | part | no: q176 holds the year's turn | |
+| q176 | wind and utility solar 655 against nuclear 596 billion kWh, January to September 2026 (+10%): the first such year since 2001 | y | part | y | n | y | y | yes | T1: dead for the public (no outsider stopped); **every professional stopped in every draw, six pass-ons: for the trade** |
+| q177 | ERCOT day-ahead by Central hour, December 2025: cheapest 14:00 ($18), dearest 17:00 ($51) | part | part | part | n | part | y | yes | T4: dead ("Cannot say for sure", O d1) |
+| q178 | Texas's wind farms 16.0 GW at night against 10.5 GW by day (+52%) in 2026 | y | n | y | n | y | n | no: no reason now | |
+| q179 | oil made 74.9% of Hawaii's power; 7 states over 1%; Hawaii 36% of the country's oil power | y | n | part | n | y | n | no: no reason now | |
+| q180 | water power: WA 63.6% the only state at half or more; the US 5.5% | y | n | part | n | y | n | no: no reason now | |
+
+## The findings kept from Part K: one for the trade, filmed, and J1's second line
+
+**K1 (for the trade). Wind and solar farms out-made nuclear plants (q176).**
+- **Finding:** From January to September 2026, US wind farms and utility-scale solar farms made 655 billion kWh, and nuclear plants 596 billion: 10% more. In no other year from 2001 did they make more over those months; in 2025 they made 2% less. In 2016 they made 192 billion, about a third of nuclear's.
+- **The one number:** 655 billion kWh (against 596).
+- **Why now:** the year's end; the first nine months of 2026 are the newest EIA gives by state, and the turn is this year's.
+- **Source line:** "Source: EIA, electricity data (EIA-923), net generation, US, all sectors: wind and utility-scale solar (rooftop solar not counted) against nuclear, January to September of each year 2001 to 2026, via ERW (eia_state_generation_monthly)."
+- **Be careful about:**
+  - "First" holds only for farms. With rooftop solar counted, wind and solar made 651 billion in January to September 2025 against nuclear's 589, so they were already ahead then. The title and the films say "farms" for that reason; a post must not say "wind and solar" alone.
+  - "Since at least 2001": the table holds no year before 2001.
+  - January to September only: October to December are not yet in the table, and nuclear's autumn refuelling and solar's short days both fall then. The post says nothing of the whole year.
+  - Net generation, all sectors: the EIA-923 state totals, not capacity.
+- **Readers:** dead for the public in round Y9 (no outsider stopped in any draw). Every professional (investor and engineer) stopped in every draw, with six pass-ons. Offered for the trade, as Part I's and Part J's trade items were.
+- **Stills and films:**
+  - `windsun_run`: every year from 2001, wind and solar farms against nuclear, with "2026: 10% more than nuclear" where the lines cross.
+  - `windsun_bars`: three bars, nuclear 2026, wind and solar farms 2016 and 2026, with "in 2016, about a third of nuclear's".
+- **The map: none.** Measures proposed:
+  1. each state's wind and solar farms against its nuclear plants, January to September 2026;
+  2. the change in each state's wind and solar share since 2016;
+  3. the states with no nuclear plant.
+  None is drawn. The finding is a national total, and a state map would say something else: most states have no nuclear plant, so measure 1 is empty or infinite in most tiles.
+
+**J1's second line (q167, from round Y9's T3).** The reserve's 267 million barrels hold about 13 days of all the oil the US uses. Every professional faulted "days of total use": the US exported more oil than it imported in all 48 weeks of 2026 (4.0 million barrels a day net). What the reserve stands against is lost imports. Of crude oil alone the US imported a net 2.0 million barrels a day, and 267 million barrels hold about 136 days of that. The second line for J1 is "about 136 days of the crude oil the US imports, net of what it exports"; the 13 days are not offered. It has no films of its own: J1's films carry the level.
+
+**Dead in Part K.**
+- **Failed the panel:**
+  - q166 (homes use less) and q174 (gas record): no reader stopped.
+  - q165 (winter homes), q162 (diesel), q171 (nuclear units) and q177 (Texas by hour): one reader, or professionals only.
+  - q164 (the gallon against the kWh): outsiders stopped, but whether the gallon or the kilowatt-hour rose more depends on the start year (from 2001 to 2025, the gallon rose more from 12 start years, the kilowatt-hour from 13), so it is not offered.
+- **Not sent to the panel:** the other answers, for the reasons in the table.

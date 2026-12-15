@@ -63,7 +63,8 @@ def windsun():
          "titleLines": 3, "source": src, "x": yrs,
          "xTicks": [{"i": i, "label": y} for i, y in enumerate(yrs) if int(y) % 5 == 0],
          "runYMin": 0, "yMax": 800,
-         "yTicks": [{"v": 0, "label": "0"}, {"v": 200, "label": "200"}, {"v": 400, "label": "400"}, {"v": 600, "label": "600 billion kWh"}],
+         # film 64's reader: the "600 billion kWh" tick label sat on the nuclear line (about 600 every year); the unit moves to 400
+         "yTicks": [{"v": 0, "label": "0"}, {"v": 200, "label": "200"}, {"v": 400, "label": "400 billion kWh"}],
          "series": [{"name": "", "tone": "cardinal", "values": [round(x, 3) for x in W]},
                     {"name": "", "tone": "mark", "values": [round(x, 3) for x in N]}],
          "notes": [{"i": yrs.index("2012"), "series": 0, "text": ["wind and solar farms"], "dy": -75, "tone": "cardinal"},

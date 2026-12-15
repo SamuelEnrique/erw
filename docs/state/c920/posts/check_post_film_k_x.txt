@@ -1,10 +1,10 @@
-PASS windsun_run_x.mp4  idle 0.5 s  final hold 1.5 s  empty 13%  front load 22%
+PASS windsun_run_x.mp4  idle 0.5 s  final hold 1.5 s  empty 15%  front load 21%
      ####........
      ###########.
      ###########.
      #########...
      ########....
-     #########..#
+     ..#######..#
      ############
      ############
      ############

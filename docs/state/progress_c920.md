@@ -70,17 +70,19 @@ Energy Research Warehouse (ERW). Sessions 25000 to 25999 (25000 checked free: no
 - 20:58: Part K, twenty more questions (q161 to q180), committed before any table was opened for them (`734cb6418`).
 - About 21:08 to 21:10: Part K answered, all twenty (`7f0585d26`, `e153f902f`). Route 2: 85 figures, 0 differ. q176 now compares every year from 2001: 2026 is the only year in which wind and utility solar made more than nuclear from January to September (1.100; 2025 0.978). Nuclear made more than coal in 2020 and every year from 2023, so q175 is not new.
 - 21:11: round Y9 registered before any reader (`3e3d2f68c`): nine Part K candidates, controls word for word; nine readers launched.
+- About 21:16: round Y9 scored (`efde8cdca`). Valid: Thanksgiving 3/3, negative 0, queue 1. The reserve in days of use survived R0 (9 of 9 stops), the sixth candidate to do so, but every professional faulted "days of total use": the US was a net exporter in all 48 weeks of 2026. q167 extended with net imports: 136 days of net crude imports, J1's second line. Wind and solar farms against nuclear stopped every professional (six pass-ons), no outsider: for the trade. q171 to q173 now count status OP only (94 nuclear units, not 96).
+- 21:16 to 22:00: Part K specs (`build_specs_k.py`, 65 checks equal), four stills, four films for the trade item (4 of 4 pass `check_post_film --strict`; the Reels bars film took seventeen renders, overlaps found on the sheets), first-5-second agents for films 64 and 65 (both said what the chart measures; film 64's tick label on the nuclear line mended), answers word for word in `posts/first5_k.md` (`dc6455e79` and the next commit). Part K in `candidates.md`, `film_checks.md` and the review page: J1's second line, item 30 for the trade, the eighth batch's dead, the status fault and one ruling.
 
 ## Where things are
 
 - Questions and answers: `docs/state/c920/questions_40.md`, `questions_20.md`, `questions_f.md`, `questions_g.md`, `questions_h.md`, `questions_i.md`, `questions_j.md`, `questions_k.md`, `docs/state/c920/answers/` (`build.py`, `build20.py`, `build_f.py`, `build_g.py`, `build_h.py`, `answers.json`, `answers20.json`, `answersF.json`, `answersG.json`, `answersH.json`, `answersI.json`, `answersJ.json`, `answersK.json`).
-- Reader rounds: `docs/reviews/yearend-2026-12-15/` (`round_y1.md` to `round_y8.md`, `answers/`; round Y9 under way).
+- Reader rounds: `docs/reviews/yearend-2026-12-15/` (`round_y1.md` to `round_y9.md`, `answers/`).
 - Scoring and the findings kept: `docs/state/c920/candidates.md`.
-- Specs and their builder: `motion/specs/posts/c920/`, `docs/state/c920/posts/build_specs.py`, `build_specs20.py`, `build_specs_f.py`, `build_specs_g.py`, `build_specs_h.py`, `build_specs_i.py`, `build_specs_j.py`.
+- Specs and their builder: `motion/specs/posts/c920/`, `docs/state/c920/posts/build_specs.py`, `build_specs20.py`, `build_specs_f.py`, `build_specs_g.py`, `build_specs_h.py`, `build_specs_i.py`, `build_specs_j.py`, `build_specs_k.py`.
 - Stills, films, frames: `docs/research/motion/posts/c920/`. Film checks: `docs/state/c920/posts/film_checks.md`.
 - Review page: `docs/reviews/review-2026-12-15-yearend-findings.md`.
 
 ## Next
 
-- Score round Y9 (`round_y9.md`), then Part K's specs, stills and films; first-5-second films from 64.
-- Then row C920-8, and Part L (q181 to q200).
+- Row C920-8 on this branch (tree-walking tests first).
+- Then Part L (q181 to q200): questions before any table, both routes, round Y10, films from 66.
