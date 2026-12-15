@@ -396,6 +396,8 @@ TITLE_WORDS.update({
         "average price of the enrichment services US reactor owners and operators bought in the year (EIA)",
     ("eia_capacity_factors_monthly", "eia_epa_cf:geothermal:all", "capacity_factor"): "US geothermal capacity factor in the month (EIA)",
     ("eia_capacity_factors_monthly", "eia_epa_cf:geothermal:all", "time_adjusted_capacity"): "US geothermal capacity in operation in the month (EIA)",
+    # chain 930 (C12): drawn when the monthly capacity stands level
+    ("eia_capacity_factors_annual", "eia_epa_cf:geothermal:all", "time_adjusted_capacity"): "US geothermal capacity in operation (the year's monthly average, EIA)",
 })
 # chain 825 (both verdicts on nuclear try 2, 6 and 6 of 10: "none of the charts measures the niche ... such as the NRC's
 # approved uprates by year"): series computed from an events table of the warehouse, each from its rows as they stand.

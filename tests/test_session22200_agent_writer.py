@@ -230,6 +230,23 @@ class FitPicks(unittest.TestCase):
         self.assertEqual([r["measure"] for r in entry["own"]],
                          ["US requests withdrawn", "US requests withdrawn", "US MW entering", "US projects reaching operation"])
 
+    def test_geothermal_draws_the_yearly_capacity_when_the_monthly_stands_level(self):
+        """C12, geothermal try 1 of chain 930 (the agent writer): two trends, the capacity in operation listed with no values."""
+        cat = [{"id": "erw:eia_capacity_factors_monthly|eia_epa_cf:geothermal:all|time_adjusted_capacity", "source": "ERW",
+                "table": "eia_capacity_factors_monthly", "entity": "eia_epa_cf:geothermal:all", "variable": "time_adjusted_capacity", "freq": "P1M"},
+               {"id": "erw:eia_capacity_factors_annual|eia_epa_cf:geothermal:all|time_adjusted_capacity", "source": "ERW",
+                "table": "eia_capacity_factors_annual", "entity": "eia_epa_cf:geothermal:all", "variable": "time_adjusted_capacity", "freq": "P1Y"}]
+        months = [f"{2024 + (m // 12)}-{m % 12 + 1:02d}-01" for m in range(24)]
+        pts = {"eia_capacity_factors_monthly": [[d, 2695.5 if i < 16 else 2683.9] for i, d in enumerate(months)],
+               "eia_capacity_factors_annual": [[f"{y}-01-01", v] for y, v in zip(range(2015, 2026),
+                                               [2523.0, 2516.6, 2460.4, 2391.5, 2535.2, 2561.5, 2588.5, 2616.0, 2670.6, 2690.2, 2681.2])]}
+        import datetime as dt
+        from unittest import mock
+        with mock.patch.object(FIT, "_points", lambda e, table_dir: pts[e["table"]]):
+            got = FIT.check("Geothermal power in the US", cat, dt.date(2026, 12, 15), "tables")
+        self.assertEqual([d["table"] for d in got["drawable"]], ["eia_capacity_factors_annual"])
+        self.assertIn("level since", [u for u in got["unfit"] if u.get("table") == "eia_capacity_factors_monthly"][0]["why"])
+
 
 class PolicyPick(unittest.TestCase):
     """C9, LNG try 1 of chain 930 (both readers): titles cut mid-word; applications and notices listed, decisions left out."""

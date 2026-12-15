@@ -224,6 +224,12 @@ NICHES = [
      "question": "How much geothermal power does the US generate and have in operation, and is it growing?",
      "own": [outside("eia:generation:GEO", "US geothermal generation", "US net generation from geothermal, all sectors (EIA)"),
              own("eia_capacity_factors_monthly", r"eia_epa_cf:geothermal:all", r"time_adjusted_capacity", "US geothermal capacity", "US geothermal capacity in operation, monthly (EIA)"),
+             # chain 930 (geothermal try 1 of chain 930, the agent writer: "call A asks for three trends where the list allows;
+             # the list holds the capacity in operation, but the packet gives no values for it"): the monthly capacity stands
+             # level from May to December 2025 (2,683.9 MW) and is not drawn, while EIA's yearly figure of the same measure
+             # moves (2,523.0 MW in 2015, 2,681.2 MW in 2025); one measure counts once, so the yearly series is drawn only
+             # when the monthly one is not
+             own("eia_capacity_factors_annual", r"eia_epa_cf:geothermal:all", r"time_adjusted_capacity", "US geothermal capacity", "US geothermal capacity in operation, yearly (EIA)"),
              own("eia_capacity_factors_monthly", r"eia_epa_cf:geothermal:all", r"capacity_factor", "US geothermal capacity factor", "US geothermal capacity factor, monthly (EIA)")],
      "near": []},
 ]
