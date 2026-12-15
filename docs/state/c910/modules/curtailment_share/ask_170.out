@@ -1,0 +1,55 @@
+====================================================================================================
+qd01 | What share of CAISO's solar output was curtailed from March to May 2025?
+log: research: curtailment_share picked (its words: curtail, caiso, share) || research: the Python file printed 5 numbers, all matched; Stata not run here (no Stata on this machine)
+id: curtailment_share | answers: What share of CAISO's available solar output (curtailed plus produced) was curtailed over March to May 2025? (the period named)
+sentence: CAISO curtailed 11.1% of its available solar output over March to May 2025: 1.93 million MWh curtailed against 15.44 million MWh produced. The highest month was March 2025, at 17.8%
+why: The ERW's monthly curtailment table (iso_curtailment_monthly, docs/methods/curtailment.md): CAISO's own figures on both sides. The share is curtailed MWh over curtailed plus produced MWh, the method's own definition: the output that could have been produced. Over the produced MWh alone it would be 12.5%. The period's share is its months' curtailed MWh over their curtailed plus produced MWh, not their shares averaged, and every month of the period holds both figures; none is filled. Curtailment here is every reason together (local and system). The solar output is CAISO's Production sheet, five-minute, summed by month; CAISO does not count curtailed energy in it.
+numbers: {"months": 3, "curtailed_mwh": 1926726.615, "output_mwh": 15441259.41, "share_pct": 11.093552, "share_of_output_pct": 12.477782, "top_month": "2025-03", "top_month_share_pct": 17.818}
+python all matched: True | 5 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "iso_curtailment_monthly", "publisher": "CAISO; ERCOT; SPP", "license": "public", "read": "2026-09-29"}
+seconds: 0.7
+====================================================================================================
+both | What percent of CAISO's wind and solar was curtailed in 2025?
+log: research: curtailment_share picked (its words: curtail, caiso, share) || research: the Python file printed 5 numbers, all matched; Stata not run here (no Stata on this machine)
+id: curtailment_share | answers: What share of CAISO's available wind and solar output (curtailed plus produced) was curtailed over 2025? (the period named)
+sentence: CAISO curtailed 4.5% of its available wind and solar output over 2025: 3.77 million MWh curtailed against 79.32 million MWh produced. The highest month was March 2025, at 12.9%
+why: The ERW's monthly curtailment table (iso_curtailment_monthly, docs/methods/curtailment.md): CAISO's own figures on both sides. The share is curtailed MWh over curtailed plus produced MWh, the method's own definition: the output that could have been produced. Over the produced MWh alone it would be 4.7%. The period's share is its months' curtailed MWh over their curtailed plus produced MWh, not their shares averaged, and every month of the period holds both figures; none is filled. Curtailment here is every reason together (local and system).
+numbers: {"months": 12, "curtailed_mwh": 3765627.878, "output_mwh": 79321347.508, "share_pct": 4.532152, "share_of_output_pct": 4.747307, "top_month": "2025-03", "top_month_share_pct": 12.880721}
+python all matched: True | 5 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "iso_curtailment_monthly", "publisher": "CAISO; ERCOT; SPP", "license": "public", "read": "2026-10-07"}
+seconds: 0.6
+====================================================================================================
+spp | What share of SPP's wind and solar output was curtailed in the first half of 2024?
+log: research: curtailment_share picked (its words: curtail, caiso, share) || research: the Python file printed 5 numbers, all matched; Stata not run here (no Stata on this machine)
+id: curtailment_share | answers: What share of the Southwest Power Pool's available wind and solar output (curtailed plus produced) was curtailed over the first half of 2024? (the period named)
+sentence: The Southwest Power Pool curtailed 13.2% of its available wind and solar output over the first half of 2024: 8.98 million MWh curtailed against 59.24 million MWh produced. The highest month was April 2024, at 18.8%
+why: The ERW's monthly curtailment table (iso_curtailment_monthly, docs/methods/curtailment.md): SPP's curtailment over EIA-930's hourly wind and solar net generation for SPP in the same hours. The share is curtailed MWh over curtailed plus produced MWh, the method's own definition: the output that could have been produced. Over the produced MWh alone it would be 15.2%. The period's share is its months' curtailed MWh over their curtailed plus produced MWh, not their shares averaged, and every month of the period holds both figures; none is filled. Curtailment here is every reason together (local and system).
+numbers: {"months": 6, "curtailed_mwh": 8978113.413, "output_mwh": 59244786.0, "share_pct": 13.15997, "share_of_output_pct": 15.154268, "top_month": "2024-04", "top_month_share_pct": 18.820397}
+python all matched: True | 5 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "iso_curtailment_monthly", "publisher": "CAISO; ERCOT; SPP", "license": "public", "read": "2026-10-07"}
+seconds: 0.6
+====================================================================================================
+spp_wind | What share of SPP's wind output was curtailed in 2024?
+log: research: curtailment_share picked (its words: curtail, caiso, share) || research: curtailment_share not answered (the Southwest Power Pool's share is held for wind and solar together (its output is EIA-930's), not for wind alone)
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the Southwest Power Pool's share is held for wind and solar together (its output is EIA-930's), not for wind alone.
+seconds: 0.0
+====================================================================================================
+ercot | What share of ERCOT's solar output was curtailed in 2025?
+log: research: curtailment_share picked (its words: curtail, caiso, share) || research: curtailment_share not answered (ERCOT's curtailment is not held as CAISO's and the Southwest Power Pool's are: the ERW holds an estimate of ERCOT's output below its resources' limits, not a curtailment figure of ERCOT's, and gives no share of it here)
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: ERCOT's curtailment is not held as CAISO's and the Southwest Power Pool's are: the ERW holds an estimate of ERCOT's output below its resources' limits, not a curtailment figure of ERCOT's, and gives no share of it here.
+seconds: 0.0
+====================================================================================================
+caiso26 | What share of CAISO's solar output was curtailed in March 2026?
+log: research: curtailment_share picked (its words: curtail, caiso, share) || research: curtailment_share not answered (CAISO's curtailed and produced solar MWh are not both held for March 2026; CAISO's own output by fuel is held to December 2025, and wind and solar together after it)
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: CAISO's curtailed and produced solar MWh are not both held for March 2026; CAISO's own output by fuel is held to December 2025, and wind and solar together after it.
+seconds: 0.0
+====================================================================================================
+base | How much wind and solar did CAISO curtail in 2025, in MWh, against the year before?
+log: research: curtailment_year picked (its words: curtail, caiso, how much) || research: the Python file printed 5 numbers, all matched; Stata not run here (no Stata on this machine)
+id: curtailment_year | answers: How much solar and wind did CAISO curtail in 2025, in MWh, against 2024? (the year named)
+sentence: In 2025, CAISO curtailed 3,765,628 MWh of solar and wind (solar 3,482 GWh, wind 283 GWh), up 10.0% from 3,423,377 MWh in 2024; the most in a month was 919,020 MWh, in 2025-03
+why: The ERW's monthly curtailment table, built from CAISO's own daily records by the curtailment method: the twelve months of 2025 summed (the year named). A month is in that table only when every one of its days is held, so nothing is scaled up or filled.
+numbers: {"mwh": 3765627.878, "months": 12, "mwh_year_before": 3423376.593, "solar_mwh": 3482322.883, "wind_mwh": 283304.995, "change_pct": 9.997477, "top_month": "2025-03", "top_month_mwh": 919019.539, "low_month": "2025-11", "low_month_mwh": 27190.414}
+python all matched: True | 5 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "iso_curtailment_monthly", "publisher": "CAISO; ERCOT; SPP", "license": "public", "read": "2026-09-29"}
+seconds: 0.6
