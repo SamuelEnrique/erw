@@ -46,7 +46,7 @@ counted again by `runs/c925/review_counts.py` into `docs/state/c925/review_count
   filing's own totals (a slide's "Total Demand"), and earlier values it compares with (in brackets after "since").
 - Stage words between two figures go by the clause; denied ones ("requests without signed agreements") and future
   ones ("scheduled to come online") are not taken.
-- The work list gained 12 operating companies that file apart from their parent (126 filings): Oncor, Xcel's four,
+- The work list gained 12 operating companies that file apart from their parent: Oncor, Xcel's four,
   WEC's two, IPALCO, DPL, Dayton Power & Light.
 - The tests pass.
 
@@ -72,13 +72,14 @@ counted again by `runs/c925/review_counts.py` into `docs/state/c925/review_count
 - 33 parents were read in part by chain 900 (marked in the list); most only their newest release.
 - Each parent's SEC number checked by code against the SEC's own name: one written from memory (Central Hudson's)
   named another company and was removed.
-- Work list: 1,197 filings from 1 January 2024 (509 10-Q, 169 10-K, 513 earnings 8-K, 3 20-F, 3 40-F).
-- 126 of them are from 12 operating companies that file apart from their parent (Oncor, Xcel's four, WEC's two,
+- Work list: 1,575 filings from 1 January 2024 (509 10-Q, 169 10-K, 513 earnings 8-Ks, 378 8-Ks under Item 7.01,
+  3 20-F, 3 40-F).
+- 134 of them are from 12 operating companies that file apart from their parent (Oncor, Xcel's four, WEC's two,
   IPALCO, DPL, Dayton Power & Light), each checked by code against the SEC's name and state of incorporation. Added
   at 11:05 UTC: without them Oncor's queue, the largest chain 900 read, was outside the list.
-- 11 parents have no earnings 8-K in the work list: seven privately held filers (Berkshire Hathaway Energy, Puget,
-  Tampa Electric, Tucson Electric, Cleco, ALLETE, El Paso Electric), two foreign filers (National Grid, Algonquin),
-  Unitil (no 8-K with Item 2.02) and Central Hudson (its SEC number is not known here).
+- 11 parents have no earnings 8-K (Item 2.02) in the work list: Berkshire Hathaway Energy, Puget, Tampa Electric,
+  Tucson Electric, Cleco, ALLETE, El Paso Electric, National Grid and Algonquin (foreign filers), Unitil, and Central
+  Hudson (its SEC number is not known here).
 - Two have nothing in the work list: El Paso Electric (no 10-Q or 10-K since 2024) and Central Hudson.
 
 ## Part C so far: the table from chain 900's three readers

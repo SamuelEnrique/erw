@@ -17,6 +17,7 @@ filings of those operating companies in the work list,134,work list rows whose c
 "filings in the work list, kind earnings",513,by kind (periodic; earnings: 8-K Item 2.02; fd: 8-K Item 7.01)
 "filings in the work list, kind fd",378,by kind (periodic; earnings: 8-K Item 2.02; fd: 8-K Item 7.01)
 "filings in the work list, kind periodic",684,by kind (periodic; earnings: 8-K Item 2.02; fd: 8-K Item 7.01)
+parents with nothing in the work list,2,parents of the list with no row in the work list
 parents with no earnings 8-K since 2024,11,parents of the list with no earnings row in the work list
 CIKs whose SEC name differed from the name written (removed),1,"Central Hudson's 17797 named DUKE ENERGY PROGRESS (runs/c925/check_ciks.out of the first run, commit 074773aa4)"
 table rows,179,rows of runs\c925\table_c900only/large_load_utility_filings.csv
