@@ -18,6 +18,6 @@ none (none)                  | no table of interconnection or network-upgrade co
 none (none)                  |                                                                        | How many projects are waiting to connect in SPP?
 flat_load_dollars_tons       | paid                                                                   | What would a 100 MW load that ran 12 hours a day have paid for day-ahead energy in ERCOT in 202
 flat_load_dollars_tons       | paid                                                                   | What would a 100 MW load running 24 hours a day have paid for day-ahead energy in ERCOT in 2025
-none (measure)               | 8 hour                                                                 | What would a 100 MW load that ran 8 hours a day from 9 a.m. to 5 p.m. have paid for day-ahead e
+flat_load_dollars_tons       | paid                                                                   | What would a 100 MW load that ran 8 hours a day from 9 a.m. to 5 p.m. have paid for day-ahead e
 flat_load_dollars_tons       | paid                                                                   | What would a 100 MW load running half of each day cost in ERCOT in 2025?
 flat_load_dollars_tons       | paid                                                                   | What would a 50 MW data center that operates 16 hours per day have paid for day-ahead energy in
