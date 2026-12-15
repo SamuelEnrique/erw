@@ -1,0 +1,49 @@
+# Chain 920, q91: How much new wind was switched on in 2026, against 2025?
+# Built by docs/state/c920/answers/build_g.py, 2026-12-15T13:45:34Z
+# Careful: EIA-860M (2026-10 edition), wind generators that began operating January to October of each year, nameplate MW. A unit switched on and retired since is not counted. A wind farm is often listed as one or a few generators.
+# eia860m_operating_generators: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261214T170853Z-github (2026-12-14T17:08:53Z); that run's own header of the table follows
+# eia860m_operating_generators: Retrieved: 20261214T153241Z (UTC) by warehouse/connectors/eia860.py
+# eia860m_operating_generators: Source: eia:860m EIA-860M Monthly Update to the Annual Electric Generator Report, sheets Operating, Operating_PR (Inventory of Operating Generators as of October 2026; Inventory of Operating Generators as of October 2026 - Puerto Rico), https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx
+table,entity,variable,ts_utc,value,role,label
+eia860m_operating_generators,eia860:63093:VW01,capacity_mw (nameplate),2026-04-01T00:00:00Z,800.0,w26,MA Vineyard Wind 1
+eia860m_operating_generators,eia860:66923:SZW-S,capacity_mw (nameplate),2026-05-01T00:00:00Z,2561.2,w26,NM SunZia Wind South
+eia860m_operating_generators,eia860:68319:NIM,capacity_mw (nameplate),2026-10-01T00:00:00Z,183.0,w26,AR Nimbus Wind Farm
+eia860m_operating_generators,eia860:69478:LZBDE,capacity_mw (nameplate),2026-08-01T00:00:00Z,265.0,w26,TX Lazbuddie Wind Energy LLC
+eia860m_operating_generators,eia860:64342:5555,capacity_mw (nameplate),2026-01-01T00:00:00Z,250.0,w26,"ND Badger Wind, LLC"
+eia860m_operating_generators,eia860:69893:5937,capacity_mw (nameplate),2026-06-01T00:00:00Z,502.0,w26,CO Dusty Rose Wind
+eia860m_operating_generators,eia860:66924:SZW-N,capacity_mw (nameplate),2026-05-01T00:00:00Z,1089.0,w26,NM SunZia Wind North
+eia860m_operating_generators,eia860:68192:LOTUS,capacity_mw (nameplate),2026-03-01T00:00:00Z,200.0,w26,IL Lotus Wind
+eia860m_operating_generators,eia860:65500:REVWD,capacity_mw (nameplate),2026-10-01T00:00:00Z,715.0,w26,RI Revolution Wind
+eia860m_operating_generators,eia860:67224:20101,capacity_mw (nameplate),2026-01-01T00:00:00Z,147.5,w26,OK Pontotoc Wind
+eia860m_operating_generators,eia860:66359:GHW,capacity_mw (nameplate),2026-05-01T00:00:00Z,140.3,w26,"OH Grover Hill Wind, LLC"
+eia860m_operating_generators,eia860:68197:ROCKY,capacity_mw (nameplate),2026-09-01T00:00:00Z,78.0,w26,VA Rocky Forge Wind
+eia860m_operating_generators,eia860:68981:GRWF1,capacity_mw (nameplate),2026-09-01T00:00:00Z,40.3,w26,CA Gonzaga Ridge Wind Farm
+eia860m_operating_generators,eia860:69451:WCAMP,capacity_mw (nameplate),2026-04-01T00:00:00Z,500.0,w26,AZ West Camp Wind Farm
+eia860m_operating_generators,eia860:69010:5111,capacity_mw (nameplate),2026-08-01T00:00:00Z,304.5,w26,TX Hubbard Wind II
+eia860m_operating_generators,eia860:65513:BRNW2,capacity_mw (nameplate),2026-05-01T00:00:00Z,113.2,w26,NY Baron Winds II
+eia860m_operating_generators,eia860:68981:GRWF2,capacity_mw (nameplate),2026-09-01T00:00:00Z,34.6,w26,CA Gonzaga Ridge Wind Farm
+eia860m_operating_generators,eia860:68981:GRWF3,capacity_mw (nameplate),2026-09-01T00:00:00Z,57.9,w26,CA Gonzaga Ridge Wind Farm
+eia860m_operating_generators,eia860:67348:ROGUE,capacity_mw (nameplate),2026-06-01T00:00:00Z,114.0,w26,"PA CPV Rogue's Wind, LLC"
+eia860m_operating_generators,eia860:69579:HMWT,capacity_mw (nameplate),2026-10-01T00:00:00Z,180.5,w26,"TX Honey Mesquite Wind, LLC"
+eia860m_operating_generators,eia860:66560:WREW,capacity_mw (nameplate),2025-06-01T00:00:00Z,200.0,w25,OR Wheatridge East Wind
+eia860m_operating_generators,eia860:68222:OP,capacity_mw (nameplate),2025-06-01T00:00:00Z,134.0,w25,KS Flat Ridge 4
+eia860m_operating_generators,eia860:63907:WTGE,capacity_mw (nameplate),2025-02-01T00:00:00Z,54.4,w25,IL Panther Creek Wind Project
+eia860m_operating_generators,eia860:67722:WPWP,capacity_mw (nameplate),2025-02-01T00:00:00Z,307.2,w25,KS WPWP
+eia860m_operating_generators,eia860:67962:DMTN,capacity_mw (nameplate),2025-05-01T00:00:00Z,54.9,w25,MD Dans Mountain
+eia860m_operating_generators,eia860:67095:MR1,capacity_mw (nameplate),2025-01-01T00:00:00Z,202.5,w25,"TX Montgomery Ranch Wind Farm, LLC"
+eia860m_operating_generators,eia860:65019:BCW1,capacity_mw (nameplate),2025-08-01T00:00:00Z,248.0,w25,MT Beaver Creek Wind Facility
+eia860m_operating_generators,eia860:68193:PROSP,capacity_mw (nameplate),2025-01-01T00:00:00Z,300.0,w25,IL Prosperity Wind
+eia860m_operating_generators,eia860:67875:GEN1,capacity_mw (nameplate),2025-10-01T00:00:00Z,238.5,w25,TX Monte Cristo 1
+eia860m_operating_generators,eia860:67959:CWCP,capacity_mw (nameplate),2025-06-01T00:00:00Z,144.0,w25,AR Crossover Wind
+eia860m_operating_generators,eia860:65760:ELSAU,capacity_mw (nameplate),2025-01-01T00:00:00Z,301.0,w25,"TX El Sauz Ranch Wind, LLC"
+eia860m_operating_generators,eia860:67847:703,capacity_mw (nameplate),2025-06-01T00:00:00Z,58.8,w25,ME Moscow
+eia860m_operating_generators,eia860:54909:PLAN,capacity_mw (nameplate),2025-07-01T00:00:00Z,11.2,w25,CA Tehachapi Wind Resource II
+eia860m_operating_generators,eia860:66167:63235,capacity_mw (nameplate),2025-03-01T00:00:00Z,27.0,w25,CA AM Wind Repower
+eia860m_operating_generators,eia860:67289:CS4,capacity_mw (nameplate),2025-01-01T00:00:00Z,390.4,w25,WY Cedar Springs Wind IV
+eia860m_operating_generators,eia860:68590:FLATV,capacity_mw (nameplate),2025-08-01T00:00:00Z,153.0,w25,KS Flat Ridge 5
+eia860m_operating_generators,eia860:67700:WT2,capacity_mw (nameplate),2025-04-01T00:00:00Z,243.0,w25,TX Peyton Creek Wind Farm II
+eia860m_operating_generators,eia860:68185:DOWNW,capacity_mw (nameplate),2025-01-01T00:00:00Z,126.0,w25,ME Downeast Wind
+eia860m_operating_generators,eia860:66123:PSW1,capacity_mw (nameplate),2025-05-01T00:00:00Z,163.2,w25,TX Prairie Switch Wind LLC
+eia860m_operating_generators,eia860:67443:LCW1,capacity_mw (nameplate),2025-10-01T00:00:00Z,202.5,w25,TX Lane City Wind
+eia860m_operating_generators,eia860:67763:5932,capacity_mw (nameplate),2025-07-01T00:00:00Z,166.4,w25,TX Hart Wind
+eia860m_operating_generators,eia860:67769:I,capacity_mw (nameplate),2025-09-01T00:00:00Z,190.0,w25,WY Rock Creek Wind

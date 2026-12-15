@@ -1,0 +1,43 @@
+# Chain 920, question q80: What was the cleanest hour on California's grid in 2026, and how close did it come to all its power from sources that give off no CO2?
+# Rows read by docs/state/c920/answers/build_f.py from the ERW tables below (data machine's warehouse/output, read-only, 15 December 2026).
+# caiso_fuel_supply_history: Retrieved: 20261006T091710Z (UTC) by warehouse/connectors/caiso_fuel_supply_history.py
+# caiso_fuel_supply_history: Source: caiso:todays_outlook_fuelsource_history California ISO, Today's Outlook, supply by fuel source history files (https://www.caiso.com/outlook/history/YYYYMMDD/fuelsource.csv)
+# caiso_fuel_supply_history: File holds 782808 rows, 2018-06-01T07:00:00Z to 2025-06-01T06:00:00Z. This run wrote 782808 rows: 782808 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+# caiso_fuel_supply: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261214T170853Z-github (2026-12-14T17:08:53Z); that run's own header of the table follows
+# caiso_fuel_supply: Retrieved: 20261214T151114Z (UTC) by warehouse/connectors/caiso_fuel_supply.py
+# caiso_fuel_supply: Source: caiso:todays_outlook_fuelsource California ISO, Today's Outlook, supply by fuel source history files (https://www.caiso.com/outlook/history/YYYYMMDD/fuelsource.csv)
+table,entity,variable,ts_utc,value,role,label
+caiso_fuel_supply_history,caiso:ISO,biogas_mw,2025-05-04T17:00:00Z,145.9167,gen_2025,2025-05-04 10:00 Pacific
+caiso_fuel_supply_history,caiso:ISO,biomass_mw,2025-05-04T17:00:00Z,251.9167,gen_2025,2025-05-04 10:00 Pacific
+caiso_fuel_supply_history,caiso:ISO,coal_mw,2025-05-04T17:00:00Z,0.0,gen_2025,2025-05-04 10:00 Pacific
+caiso_fuel_supply_history,caiso:ISO,geothermal_mw,2025-05-04T17:00:00Z,768.4167,gen_2025,2025-05-04 10:00 Pacific
+caiso_fuel_supply_history,caiso:ISO,geothermal_mw,2025-05-04T17:00:00Z,768.4167,clean_2025,2025-05-04 10:00 Pacific
+caiso_fuel_supply_history,caiso:ISO,large_hydro_mw,2025-05-04T17:00:00Z,1856.6667,gen_2025,2025-05-04 10:00 Pacific
+caiso_fuel_supply_history,caiso:ISO,large_hydro_mw,2025-05-04T17:00:00Z,1856.6667,clean_2025,2025-05-04 10:00 Pacific
+caiso_fuel_supply_history,caiso:ISO,natural_gas_mw,2025-05-04T17:00:00Z,525.25,gen_2025,2025-05-04 10:00 Pacific
+caiso_fuel_supply_history,caiso:ISO,nuclear_mw,2025-05-04T17:00:00Z,1135.0833,gen_2025,2025-05-04 10:00 Pacific
+caiso_fuel_supply_history,caiso:ISO,nuclear_mw,2025-05-04T17:00:00Z,1135.0833,clean_2025,2025-05-04 10:00 Pacific
+caiso_fuel_supply_history,caiso:ISO,other_mw,2025-05-04T17:00:00Z,0.0,gen_2025,2025-05-04 10:00 Pacific
+caiso_fuel_supply_history,caiso:ISO,small_hydro_mw,2025-05-04T17:00:00Z,222.1667,gen_2025,2025-05-04 10:00 Pacific
+caiso_fuel_supply_history,caiso:ISO,small_hydro_mw,2025-05-04T17:00:00Z,222.1667,clean_2025,2025-05-04 10:00 Pacific
+caiso_fuel_supply_history,caiso:ISO,solar_mw,2025-05-04T17:00:00Z,16423.5,gen_2025,2025-05-04 10:00 Pacific
+caiso_fuel_supply_history,caiso:ISO,solar_mw,2025-05-04T17:00:00Z,16423.5,clean_2025,2025-05-04 10:00 Pacific
+caiso_fuel_supply_history,caiso:ISO,wind_mw,2025-05-04T17:00:00Z,5093.3333,gen_2025,2025-05-04 10:00 Pacific
+caiso_fuel_supply_history,caiso:ISO,wind_mw,2025-05-04T17:00:00Z,5093.3333,clean_2025,2025-05-04 10:00 Pacific
+caiso_fuel_supply,caiso:ISO,biogas_mw,2026-05-07T22:00:00Z,160.4167,gen_2026,2026-05-07 15:00 Pacific
+caiso_fuel_supply,caiso:ISO,biomass_mw,2026-05-07T22:00:00Z,183.5833,gen_2026,2026-05-07 15:00 Pacific
+caiso_fuel_supply,caiso:ISO,coal_mw,2026-05-07T22:00:00Z,0.0,gen_2026,2026-05-07 15:00 Pacific
+caiso_fuel_supply,caiso:ISO,geothermal_mw,2026-05-07T22:00:00Z,607.5,gen_2026,2026-05-07 15:00 Pacific
+caiso_fuel_supply,caiso:ISO,geothermal_mw,2026-05-07T22:00:00Z,607.5,clean_2026,2026-05-07 15:00 Pacific
+caiso_fuel_supply,caiso:ISO,large_hydro_mw,2026-05-07T22:00:00Z,274.5,gen_2026,2026-05-07 15:00 Pacific
+caiso_fuel_supply,caiso:ISO,large_hydro_mw,2026-05-07T22:00:00Z,274.5,clean_2026,2026-05-07 15:00 Pacific
+caiso_fuel_supply,caiso:ISO,natural_gas_mw,2026-05-07T22:00:00Z,311.1667,gen_2026,2026-05-07 15:00 Pacific
+caiso_fuel_supply,caiso:ISO,nuclear_mw,2026-05-07T22:00:00Z,2277.0,gen_2026,2026-05-07 15:00 Pacific
+caiso_fuel_supply,caiso:ISO,nuclear_mw,2026-05-07T22:00:00Z,2277.0,clean_2026,2026-05-07 15:00 Pacific
+caiso_fuel_supply,caiso:ISO,other_mw,2026-05-07T22:00:00Z,0.0,gen_2026,2026-05-07 15:00 Pacific
+caiso_fuel_supply,caiso:ISO,small_hydro_mw,2026-05-07T22:00:00Z,260.8333,gen_2026,2026-05-07 15:00 Pacific
+caiso_fuel_supply,caiso:ISO,small_hydro_mw,2026-05-07T22:00:00Z,260.8333,clean_2026,2026-05-07 15:00 Pacific
+caiso_fuel_supply,caiso:ISO,solar_mw,2026-05-07T22:00:00Z,18750.4167,gen_2026,2026-05-07 15:00 Pacific
+caiso_fuel_supply,caiso:ISO,solar_mw,2026-05-07T22:00:00Z,18750.4167,clean_2026,2026-05-07 15:00 Pacific
+caiso_fuel_supply,caiso:ISO,wind_mw,2026-05-07T22:00:00Z,3516.9167,gen_2026,2026-05-07 15:00 Pacific
+caiso_fuel_supply,caiso:ISO,wind_mw,2026-05-07T22:00:00Z,3516.9167,clean_2026,2026-05-07 15:00 Pacific

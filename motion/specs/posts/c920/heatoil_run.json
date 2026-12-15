@@ -1,0 +1,175 @@
+{
+ "id": "heatoil_run",
+ "kind": "run",
+ "title": "Heating oil cost more this October than in any October since 2012: $6.13 a gallon, 73% more than a year before",
+ "titleLines": 4,
+ "source": "Source: EIA, Heating Oil and Propane Update, via ERW (eia_heating_fuel_prices_weekly). Average residential price with delivery, dollars a gallon, the weeks of 1 to 21 October of each year, in the 21 states EIA surveys, most of them in the Northeast and Midwest. The latest week held is 19 October 2026. Not adjusted for inflation.",
+ "x": [
+  "October 2012",
+  "October 2013",
+  "October 2014",
+  "October 2015",
+  "October 2016",
+  "October 2017",
+  "October 2018",
+  "October 2019",
+  "October 2020",
+  "October 2021",
+  "October 2022",
+  "October 2023",
+  "October 2024",
+  "October 2025",
+  "October 2026"
+ ],
+ "xTicks": [
+  {
+   "i": 0,
+   "label": "2012"
+  },
+  {
+   "i": 2,
+   "label": "2014"
+  },
+  {
+   "i": 4,
+   "label": "2016"
+  },
+  {
+   "i": 6,
+   "label": "2018"
+  },
+  {
+   "i": 8,
+   "label": "2020"
+  },
+  {
+   "i": 10,
+   "label": "2022"
+  },
+  {
+   "i": 12,
+   "label": "2024"
+  },
+  {
+   "i": 14,
+   "label": "2026"
+  }
+ ],
+ "runYMin": 0,
+ "yMax": 7.2,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 2,
+   "label": "$2"
+  },
+  {
+   "v": 4,
+   "label": "$4"
+  },
+  {
+   "v": 6,
+   "label": "$6 a gallon"
+  }
+ ],
+ "series": [
+  {
+   "name": "heating oil",
+   "tone": "cardinal",
+   "values": [
+    4.005,
+    3.8367,
+    3.502,
+    2.4303,
+    2.349,
+    2.6593,
+    3.3347,
+    2.9573,
+    2.1373,
+    3.275,
+    5.2573,
+    4.329,
+    3.498,
+    3.5413,
+    6.126
+   ]
+  },
+  {
+   "name": "propane",
+   "tone": "mark",
+   "values": [
+    2.1997,
+    2.3573,
+    2.3815,
+    1.9223,
+    2.0183,
+    2.299,
+    2.387,
+    1.842,
+    1.7797,
+    2.646,
+    2.6633,
+    2.3863,
+    2.416,
+    2.425,
+    2.636
+   ]
+  }
+ ],
+ "ticker": {
+  "prefix": "$",
+  "decimals": 2,
+  "suffix": "",
+  "series": 0,
+  "words": "a gallon of heating oil, what\nhouseholds paid in early"
+ },
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 5
+  }
+ },
+ "facts": {
+  "question": "q90",
+  "oil": [
+   4.005,
+   3.8366666666666664,
+   3.502,
+   2.4303333333333335,
+   2.349,
+   2.659333333333333,
+   3.3346666666666667,
+   2.957333333333333,
+   2.1373333333333333,
+   3.275,
+   5.257333333333333,
+   4.329,
+   3.4979999999999998,
+   3.5413333333333337,
+   6.126
+  ],
+  "propane": [
+   2.199666666666667,
+   2.3573333333333335,
+   2.3815,
+   1.9223333333333332,
+   2.018333333333333,
+   2.299,
+   2.387,
+   1.8419999999999999,
+   1.7796666666666667,
+   2.646,
+   2.6633333333333336,
+   2.3863333333333334,
+   2.416,
+   2.425,
+   2.6359999999999997
+  ]
+ },
+ "frames": 300
+}

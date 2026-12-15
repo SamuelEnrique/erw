@@ -1,0 +1,285 @@
+{
+ "id": "gasprice_bars",
+ "kind": "bars",
+ "title": "US homes paid more for natural gas this year than in any year since 2001, before inflation",
+ "titleLines": 3,
+ "source": "Source: EIA, Natural Gas Monthly, via ERW (eia_gas_prices_state_monthly, eia_gas_consumption_state_monthly). US residential price, with delivery, January to July (the latest month in the data), weighted by the gas burned each month. Not adjusted for inflation.",
+ "rows": [
+  {
+   "label": "2001",
+   "value": 10.2722,
+   "display": "",
+   "tone": "mark",
+   "tick": true,
+   "name": "2001"
+  },
+  {
+   "label": "2002",
+   "value": 7.6468,
+   "display": "",
+   "tone": "mark",
+   "tick": false,
+   "name": "2002"
+  },
+  {
+   "label": "2003",
+   "value": 9.3664,
+   "display": "",
+   "tone": "mark",
+   "tick": false,
+   "name": "2003"
+  },
+  {
+   "label": "2004",
+   "value": 10.3211,
+   "display": "",
+   "tone": "mark",
+   "tick": false,
+   "name": "2004"
+  },
+  {
+   "label": "2005",
+   "value": 11.423,
+   "display": "",
+   "tone": "mark",
+   "tick": true,
+   "name": "2005"
+  },
+  {
+   "label": "2006",
+   "value": 14.1039,
+   "display": "",
+   "tone": "mark",
+   "tick": false,
+   "name": "2006"
+  },
+  {
+   "label": "2007",
+   "value": 12.9409,
+   "display": "",
+   "tone": "mark",
+   "tick": false,
+   "name": "2007"
+  },
+  {
+   "label": "2008",
+   "value": 13.6756,
+   "display": "",
+   "tone": "mark",
+   "tick": false,
+   "name": "2008"
+  },
+  {
+   "label": "2009",
+   "value": 12.4449,
+   "display": "",
+   "tone": "mark",
+   "tick": false,
+   "name": "2009"
+  },
+  {
+   "label": "2010",
+   "value": 11.3779,
+   "display": "",
+   "tone": "mark",
+   "tick": true,
+   "name": "2010"
+  },
+  {
+   "label": "2011",
+   "value": 10.8117,
+   "display": "",
+   "tone": "mark",
+   "tick": false,
+   "name": "2011"
+  },
+  {
+   "label": "2012",
+   "value": 10.5006,
+   "display": "",
+   "tone": "mark",
+   "tick": false,
+   "name": "2012"
+  },
+  {
+   "label": "2013",
+   "value": 10.0829,
+   "display": "",
+   "tone": "mark",
+   "tick": false,
+   "name": "2013"
+  },
+  {
+   "label": "2014",
+   "value": 10.7293,
+   "display": "",
+   "tone": "mark",
+   "tick": false,
+   "name": "2014"
+  },
+  {
+   "label": "2015",
+   "value": 10.0548,
+   "display": "",
+   "tone": "mark",
+   "tick": true,
+   "name": "2015"
+  },
+  {
+   "label": "2016",
+   "value": 9.4338,
+   "display": "",
+   "tone": "mark",
+   "tick": false,
+   "name": "2016"
+  },
+  {
+   "label": "2017",
+   "value": 10.7325,
+   "display": "",
+   "tone": "mark",
+   "tick": false,
+   "name": "2017"
+  },
+  {
+   "label": "2018",
+   "value": 10.2297,
+   "display": "",
+   "tone": "mark",
+   "tick": false,
+   "name": "2018"
+  },
+  {
+   "label": "2019",
+   "value": 10.2966,
+   "display": "",
+   "tone": "mark",
+   "tick": false,
+   "name": "2019"
+  },
+  {
+   "label": "2020",
+   "value": 10.3449,
+   "display": "",
+   "tone": "mark",
+   "tick": true,
+   "name": "2020"
+  },
+  {
+   "label": "2021",
+   "value": 10.9762,
+   "display": "",
+   "tone": "mark",
+   "tick": false,
+   "name": "2021"
+  },
+  {
+   "label": "2022",
+   "value": 13.6745,
+   "display": "",
+   "tone": "mark",
+   "tick": false,
+   "name": "2022"
+  },
+  {
+   "label": "2023",
+   "value": 15.5323,
+   "display": "$15.53",
+   "tone": "ink",
+   "tick": false,
+   "name": "2023"
+  },
+  {
+   "label": "2024",
+   "value": 13.933,
+   "display": "",
+   "tone": "mark",
+   "tick": false,
+   "name": "2024"
+  },
+  {
+   "label": "2025",
+   "value": 14.6608,
+   "display": "",
+   "tone": "mark",
+   "tick": false,
+   "name": "2025"
+  },
+  {
+   "label": "2026",
+   "value": 16.2738,
+   "display": "$16.27",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "2026"
+  }
+ ],
+ "lead": 1,
+ "yMax": 18,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 5,
+   "label": "$5"
+  },
+  {
+   "v": 10,
+   "label": "$10"
+  },
+  {
+   "v": 15,
+   "label": "$15"
+  }
+ ],
+ "ticker": {
+  "prefix": "$",
+  "decimals": 2,
+  "suffix": "",
+  "series": 0,
+  "words": "per thousand cubic feet, what US homes\npaid for gas, January to July of"
+ },
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 4,
+   "tickerIn": true
+  }
+ },
+ "facts": {
+  "question": "q68",
+  "prices": {
+   "2001": 10.272193377015837,
+   "2002": 7.646770306475814,
+   "2003": 9.366444281917937,
+   "2004": 10.321071230306686,
+   "2005": 11.422965785602136,
+   "2006": 14.103865814405804,
+   "2007": 12.940889989753805,
+   "2008": 13.675553717533742,
+   "2009": 12.44493898974792,
+   "2010": 11.37786792248297,
+   "2011": 10.811716447374314,
+   "2012": 10.50055005663869,
+   "2013": 10.082941031865332,
+   "2014": 10.72928534744736,
+   "2015": 10.05475377519922,
+   "2016": 9.433775683725187,
+   "2017": 10.732525165964638,
+   "2018": 10.229670038454236,
+   "2019": 10.29656885321952,
+   "2020": 10.344875826795827,
+   "2021": 10.976172510052427,
+   "2022": 13.674500243087063,
+   "2023": 15.532272038810392,
+   "2024": 13.933035306503013,
+   "2025": 14.660759326859088,
+   "2026": 16.27383801981419
+  }
+ },
+ "frames": 300
+}

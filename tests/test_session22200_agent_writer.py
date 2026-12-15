@@ -478,6 +478,47 @@ class CallBDeals(unittest.TestCase):
         self.assertIn("is the first value drawn, the Fact never names it as a high or a", self.SRC)
         self.assertIn("gives every part, never one alone", self.SRC)
 
+    def test_the_latest_round_is_equity_and_a_form_d_is_private(self):
+        """C54, both readers of geothermal try 3 of chain 930: Zanskar's credit facility as its latest round; Sage "Not
+        stated" beside its Form D filings."""
+        self.assertIn("credit facility, a loan or a grant is a capital row, never the latest round", self.SRC)
+        self.assertIn("is Private unless the notes say it is listed or owned by another", self.SRC)
+
+    def test_an_outlier_base_month_is_not_the_title_s_comparison(self):
+        """C58, both readers of curtailment try 3 of chain 930: 747% from the lowest November since 2017."""
+        self.assertIn("is the lowest of that month in five years or more, the Fact also gives the change", self.SRC)
+
+    def test_a_company_s_figure_is_the_part_in_scope_in_the_niche_s_unit(self):
+        """C60, reader b of EV try 5 of chain 930: EVgo's 5,530 stalls held partner and robotaxi stalls; six units."""
+        self.assertIn("value gives the part inside the scope and names what it counts", self.SRC)
+        self.assertIn("that count first, in that unit, beside any count of the company's own", self.SRC)
+
+    def test_a_figure_given_two_ways_is_given_both_ways(self):
+        """C61, reader a of EV try 5 of chain 930: EVgo's use per stall fell, and rose 7% without automakers' programs."""
+        self.assertIn("the sentence gives both, never only the one that falls or only the one that rises", self.SRC)
+
+    def test_an_expected_default_is_told_by_the_cause_its_filing_names(self):
+        """C63, reader b of RNG try 4 of chain 930: a covenant the report's own D3 price showed was not met."""
+        self.assertIn("the sentence gives the covenant or the cause the filing ", self.SRC)
+        self.assertIn("a condition the material's own figures show is not met is never written as the cause", self.SRC)
+
+    def test_every_financing_is_a_row_and_no_question_its_figures_answer(self):
+        """C65 and C66, reader a of RNG try 4 of chain 930."""
+        self.assertIn("a company's larger raise is never left out while a smaller one stands", self.SRC)
+        self.assertIn("Nor does an open question ask what the material's own figures answer", self.SRC)
+
+    def test_a_title_draws_first_a_figure_under_review_and_a_shared_owner(self):
+        """C48 amended, C67 and C68, the readers of uranium try 3 of chain 930 (7 and 7)."""
+        self.assertIn("Such a title names what the chart draws first and its share after it", self.SRC)
+        self.assertIn("is under review, preliminary and to be revised, or inconsistent", self.SRC)
+        self.assertIn("(Urenco) is Private, its owners and their shares in value", self.SRC)
+        self.assertNotIn("Urenco's state shareholders", self.SRC)
+
+    def test_a_start_up_is_no_trend_and_an_agent_no_investor(self):
+        """C69 and C70, the readers of LNG try 4 of chain 930."""
+        self.assertIn("from a year before measures the start-up: the Fact says so", self.SRC)
+        self.assertIn("An agent, a trustee or an arranger of a loan is named as such, never as its investor or lender", self.SRC)
+
     def test_a_change_under_one_percent_is_little_changed(self):
         """C39, both readers of geothermal try 2 of chain 930: 9.0 MW (0.3%) written as a fall after years of rises."""
         self.assertIn("written as little changed, never as a ", self.SRC)
@@ -487,7 +528,9 @@ class CallBDeals(unittest.TestCase):
 
     def test_a_later_month_on_a_cited_page_sets_the_direction(self):
         """C35, reader b of wood pellets try 2 of chain 930: May 2026 up on the year, September 2026 on EIA's page down."""
-        self.assertIn("the title's direction is the one the later value shows", self.SRC)
+        # amended by both readers of geothermal try 3 of chain 930: a title of a month past the chart's end
+        self.assertIn("The title is of the chart's own values; when the later value runs the other way", self.SRC)
+        self.assertNotIn("the title's direction is the one the later value shows", self.SRC)
 
     def test_no_longer_change_across_a_counting_rule(self):
         """C31, reader b of RNG try 2 of chain 930: August 2021 against August 2026 across EPA's 2025 counting rule."""
@@ -621,6 +664,15 @@ class ProjectCostsApart(unittest.TestCase):
         self.assertEqual([e["date"] for e in out], sorted([e["date"] for e in out], reverse=True))
         self.assertTrue(any("not money raised" in x for x in lines))
 
+    def test_the_event_of_its_month_takes_the_cost(self):
+        """The writer of curtailment try 3 of chain 930: Cormorant's USD 600 million was lost when the row left the table."""
+        events = [{"date": "2026-05-12", "text": {"text": "Arevon began construction of its Cormorant project in Daly City, California.", "sources": ["S9"]}}]
+        rows, out = R.project_costs_apart([self._rows()[3]], events, lambda _: None)
+        self.assertEqual(rows, [])
+        self.assertEqual(len(out), 1)
+        self.assertEqual(out[0]["text"]["text"], "Arevon began construction of its Cormorant project in Daly City, California, at a project cost of USD 600 million.")
+        self.assertEqual(out[0]["text"]["sources"], ["S9", "S7"])
+
     def test_money_raised_stays(self):
         rows, out = R.project_costs_apart([self._rows()[1]], [], lambda _: None)
         self.assertEqual(len(rows), 1)
@@ -630,3 +682,180 @@ class ProjectCostsApart(unittest.TestCase):
         src = open(os.path.join(ROOT, "warehouse", "thesis", "run.py"), encoding="utf-8").read()
         self.assertIn("rounds[:], changed[:] = project_costs_apart(rounds, changed, log)", src)
         self.assertIn("the capital lead never names a project's cost as money raised", src)
+
+
+class RowsTalk(unittest.TestCase):
+    """C52: capital leads that speak of the table's rows, mended by hand in RNG try 3 and geothermal try 3 of chain 930."""
+
+    def test_no_row_holds_public_money_goes_on_of_the_money(self):
+        lines = []
+        out = R.no_rows_talk({"text": "No row holds public money: the largest sums are private, Montauk's facility of up to USD 200.0 million. OPAL raised USD 180 million.",
+                              "sources": ["S1"]}, lines.append)
+        self.assertTrue(out["text"].startswith("No public money was found; the largest sums are private, Montauk's facility"))
+        self.assertIn("OPAL raised USD 180 million.", out["text"])
+        self.assertEqual(out["sources"], ["S1"])
+        self.assertTrue(any("written of the money" in x for x in lines))
+
+    def test_the_largest_in_these_rows_is_written_as_found(self):
+        out = R.found_not_largest({"text": "The largest public money in these rows is the Department of Energy's selection of up to USD 25 million.",
+                                   "sources": ["S2"]}, lambda _: None)
+        self.assertNotIn("rows", out["text"])
+        self.assertTrue(out["text"].startswith("Among the public money found"))
+
+    def test_a_sentence_on_rows_alone_is_still_not_written(self):
+        out = R.no_rows_talk({"text": "The rows hold no public money. Fervo listed in May.", "sources": ["S3"]}, lambda _: None)
+        self.assertEqual(out["text"], "Fervo listed in May.")
+
+
+class PublicOfferingNotPrivate(unittest.TestCase):
+    """C53: reader b of uranium try 2 and reader b of geothermal try 3 of chain 930."""
+
+    ROUNDS = [{"company": "Fervo Energy", "kind": "Initial public offering, 80,500,000 shares of Class A common stock at USD 27.00"},
+              {"company": "Ormat Technologies", "kind": "Upsized public offering of common stock, 7,117,438 shares"},
+              {"company": "Zanskar", "kind": "Series C"}]
+
+    def test_a_listing_is_not_money_from_private_investors(self):
+        lines = []
+        out = R.public_offering_not_private({"text": "The largest financings from private investors were Fervo Energy's listing of USD 2.174 billion and Ormat's offering. Zanskar raised a private round of USD 115 million.",
+                                             "sources": ["S1"]}, self.ROUNDS, lines.append)
+        self.assertEqual(out["text"], "The largest financings were Fervo Energy's listing of USD 2.174 billion and Ormat's offering. Zanskar raised a private round of USD 115 million.")
+        self.assertTrue(any("not private money" in x for x in lines))
+
+    def test_a_public_offering_is_not_the_largest_private_financing(self):
+        out = R.public_offering_not_private({"text": "The largest private financing was Centrus Energy's USD 500 million offering.", "sources": []},
+                                            [{"company": "Centrus Energy", "kind": "underwritten public offering of Class A common stock and warrants"}], lambda _: None)
+        self.assertEqual(out["text"], "The largest financing was Centrus Energy's USD 500 million offering.")
+
+    def test_the_assembly_calls_it(self):
+        src = open(os.path.join(ROOT, "warehouse", "thesis", "run.py"), encoding="utf-8").read()
+        self.assertIn('"capital": {"fact": public_offering_not_private(financings_word(', src)
+
+
+class HeldFigureOutOfTitle(unittest.TestCase):
+    """C55, reader a of time to connect try 3 of chain 930: PJM's counts in two reference titles."""
+
+    def test_a_held_grid_s_count_leaves_the_title(self):
+        lines = []
+        t = R.held_figure_out_of_title("Over 800 New Generation Projects Seek to Connect Under PJM's Reformed Process",
+                                       "https://www.pjm.com/-/media/DotCom/about-pjm/newsroom/2026-releases/20260429-over-800.pdf", lines.append)
+        self.assertEqual(t, "New Generation Projects Seek to Connect Under PJM's Reformed Process")
+        self.assertTrue(lines)
+
+    def test_on_a_held_host_without_the_grid_s_name(self):
+        t = R.held_figure_out_of_title("Over 700 New Generation Projects Accepted into First Cycle of Reformed Interconnection Process",
+                                       "https://www.pjm.com/x.pdf", lambda _: None)
+        self.assertEqual(t, "New Generation Projects Accepted into First Cycle of Reformed Interconnection Process")
+
+    def test_a_number_that_names_a_thing_stays(self):
+        t = R.held_figure_out_of_title("PJM Cycle 1 under Order No. 2023: the 2026 window", "https://www.pjm.com/a", lambda _: None)
+        self.assertEqual(t, "PJM Cycle 1 under Order No. 2023: the 2026 window")
+
+    def test_other_grids_and_hosts_are_untouched(self):
+        t = R.held_figure_out_of_title("ERCOT says 226 GW of large loads seek to connect", "https://www.ercot.com/a", lambda _: None)
+        self.assertEqual(t, "ERCOT says 226 GW of large loads seek to connect")
+        t = R.held_figure_out_of_title("FERC orders 6 grid operators to act", "https://www.ferc.gov/a", lambda _: None)
+        self.assertEqual(t, "FERC orders 6 grid operators to act")
+
+    def test_a_sentence_with_a_held_grid_s_count_is_measured(self):
+        self.assertTrue(R.HELD_GRID.search("PJM accepted over 700 new generation projects in August") and
+                        R.MEASURED.search("PJM accepted over 700 new generation projects in August"))
+
+    def test_the_assembly_calls_it(self):
+        src = open(os.path.join(ROOT, "warehouse", "thesis", "run.py"), encoding="utf-8").read()
+        self.assertIn('held_figure_out_of_title(page_title(clean(s["title"])[:200], s["url"]), s["url"], log)', src)
+        self.assertIn('a_["title"] = held_figure_out_of_title(a_["title"], a_.get("url") or "", log)', src)
+
+
+class NoSearchTalk(unittest.TestCase):
+    """C56: both readers of time to connect try 3 of chain 930, "no page read" five times."""
+
+    def test_the_report_speaks_of_its_sources(self):
+        lines = []
+        rep = {"open_questions": [{"text": "Does it shorten the wait? No page read measures either against the time to operation.", "sources": ["S1"]}],
+               "landscape": {"companies": [{"value": "Superchargers worldwide; the pages read give no US count", "url": "https://x/pages read"}]},
+               "capital": {"fact": {"text": "No round was found on the companies' own news pages read (IONNA, Voltera).", "sources": []}},
+               "sources": [{"id": "S1", "title": "A page read today", "url": "u"}]}
+        out = R.no_search_talk(rep, lines.append)
+        self.assertEqual(out["open_questions"][0]["text"], "Does it shorten the wait? No source cited measures either against the time to operation.")
+        self.assertEqual(out["landscape"]["companies"][0]["value"], "Superchargers worldwide; the sources cited give no US count")
+        self.assertEqual(out["landscape"]["companies"][0]["url"], "https://x/pages read")
+        self.assertEqual(out["capital"]["fact"]["text"], "No round was found on the companies' own news pages (IONNA, Voltera).")
+        self.assertEqual(out["open_questions"][0]["sources"], ["S1"])
+        self.assertTrue(lines)
+
+    def test_other_words_are_untouched(self):
+        rep = {"text": "The reader read the page; 1,054 MW are contracted.", "n": 3}
+        self.assertEqual(R.no_search_talk(rep, lambda _: None), rep)
+
+    def test_the_assembly_calls_it(self):
+        src = open(os.path.join(ROOT, "warehouse", "thesis", "run.py"), encoding="utf-8").read()
+        self.assertIn("report = no_search_talk(report, log)", src)
+
+
+class WholeOfAPart(unittest.TestCase):
+    """C59: the writer of uranium try 3 of chain 930 fetched EIA's totals the ERW table holds."""
+
+    BY_ID = {f"erw:eia_uranium_marketing_annual|eia_uranium:us|{v}": {} for v in
+             ("purchased_foreign_origin", "purchased_total", "enrichment_foreign_origin", "enrichment_total",
+              "purchased_from_foreign_suppliers", "price_purchased_total")}
+
+    def test_a_part_finds_its_whole(self):
+        h = "erw:eia_uranium_marketing_annual|eia_uranium:us|"
+        self.assertEqual(R.whole_of(h + "purchased_foreign_origin", self.BY_ID), h + "purchased_total")
+        self.assertEqual(R.whole_of(h + "enrichment_foreign_origin", self.BY_ID), h + "enrichment_total")
+        self.assertEqual(R.whole_of(h + "purchased_from_foreign_suppliers", self.BY_ID), h + "purchased_total")
+
+    def test_a_whole_or_an_unlisted_whole_finds_none(self):
+        h = "erw:eia_uranium_marketing_annual|eia_uranium:us|"
+        self.assertIsNone(R.whole_of(h + "purchased_total", self.BY_ID))
+        self.assertIsNone(R.whole_of(h + "price_purchased_total", self.BY_ID))
+        self.assertIsNone(R.whole_of("erw:other|x:y|imports_foreign_origin", self.BY_ID))
+        self.assertIsNone(R.whole_of("", self.BY_ID))
+
+    def test_the_writer_is_given_the_whole(self):
+        src = open(os.path.join(ROOT, "warehouse", "thesis", "run.py"), encoding="utf-8").read()
+        self.assertIn("The whole the series is a part of, from the same table", src)
+        self.assertIn("wid = whole_of(picks[n][\"id\"], by_id)", src)
+
+
+class AmongFound(unittest.TestCase):
+    """C62: "Among the sum of the last twelve months found are", "Among the public money found are"."""
+
+    def go(self, t):
+        return R.found_not_largest({"text": t, "sources": []}, lambda _: None)["text"]
+
+    def test_the_verb_agrees_and_the_noun_is_plural(self):
+        self.assertEqual(self.go("The largest sum of the last twelve months is Montauk's facility of up to USD 200 million."),
+                         "Among the sums found in the last twelve months is Montauk's facility of up to USD 200 million.")
+        self.assertEqual(self.go("The largest public money was DOE's USD 2.7 billion of task orders."),
+                         "Among the public money found is DOE's USD 2.7 billion of task orders.")
+        self.assertEqual(self.go("The largest private financing is EVgo's USD 225 million facility."),
+                         "Among the private financings found is EVgo's USD 225 million facility.")
+        self.assertEqual(self.go("The largest financings of the year were the USD 9.75 billion financing of Commonwealth LNG and the USD 8.6 billion of CP2."),
+                         "Among the financings found in the year are the USD 9.75 billion financing of Commonwealth LNG and the USD 8.6 billion of CP2.")
+
+    def test_among_the_rows_goes_too(self):
+        """Geothermal try 4 of chain 930: "The largest public money among the rows is"."""
+        self.assertEqual(self.go("The largest public money among the rows is the Department of Energy's USD 99 million."),
+                         "Among the public money found is the Department of Energy's USD 99 million.")
+
+    def test_rows_talk_still_goes(self):
+        self.assertEqual(self.go("The largest public money in these rows is the Department of Energy's selection of up to USD 25 million."),
+                         "Among the public money found is the Department of Energy's selection of up to USD 25 million.")
+
+
+class AmountsInMillions(unittest.TestCase):
+    """C64: "USD 9,381 thousand" in a Capital row."""
+
+    def test_thousands_become_millions_with_their_digits(self):
+        rows = [{"company": "OPAL Fuels", "amount": "9,381 thousand USD"}, {"company": "X", "amount": "450 thousand USD"},
+                {"company": "Y", "amount": "12,500 thousand USD"}, {"company": "Z", "amount": "up to 200 million USD"},
+                {"company": "W", "amount": "1,234.5 thousand USD"}]
+        out = R.amounts_in_millions(rows, lambda _: None)
+        self.assertEqual([x["amount"] for x in out], ["9.381 million USD", "450 thousand USD", "12.5 million USD",
+                                                       "up to 200 million USD", "1.2345 million USD"])
+
+    def test_the_assembly_calls_it(self):
+        src = open(os.path.join(ROOT, "warehouse", "thesis", "run.py"), encoding="utf-8").read()
+        self.assertIn("rounds[:] = amounts_in_millions(rounds, log)", src)
+

@@ -82,3 +82,57 @@ The top three of Part E, each in two chart types, square (LinkedIn and X) and Re
 
    **Left for the owner, of the film grammar, not of these films:** in the bar films the big figure shows a bar's value as that bar starts to grow, so for a moment the figure leads the bar (three agents named it); in the line films the month named runs a little ahead of the dot. Both come from `PostFilm.tsx` as on `wip/c880-research` and hold for Part D's films too.
 4. **Every figure in words is a row's own value.** `build_specs20.py` reads only the answer CSVs and checks each figure it says against `answers20.json`: 39 checks, all equal.
+
+## Part F: the month bills peak, the gas price homes paid, West Texas below zero (session 25001, 15 December 2026, 12:50 to 13:25 UTC)
+
+Two findings passed round Y4 (the month bills peak, the gas price homes paid). The third film is a trade note, West Texas below zero: in Y4 both professionals stopped for it in every draw and six of six would pass it on, but the outsider never stopped. It was filmed for LinkedIn and X. Each finding has two chart types, square and Reels, each with a thumbnail from its last frame: `peak_map`, `peak_run`, `gasprice_run`, `gasprice_bars`, `west_run`, `west_bars` in `docs/research/motion/posts/c920/films/`. The specs are built by `build_specs_f.py`, with 99 figure checks, all equal (`specs_check_f.txt`). Films and stills were rendered under `scripts/buildlock.py` (lock names `c920-stills-f` and `c920-films-f`). Nothing was posted anywhere.
+
+1. **Motion from the first frame, spread over the 10 seconds, no idle stretch.** `scripts/check_post_film.py --strict --grid` passes eleven films (`check_post_film_f_x.txt`, `check_post_film_f_ig.txt`, Reels with `--safe-bottom 0.13`).
+   - **West Texas bars, Reels, is not offered.** After three mends it was still 27% empty: tighter top, larger type, title on four lines. The bare space above the two short hub-average bars is the finding's own shape, and only the outsider's channel needs Reels. The failed render is kept out of the films folder.
+   - **Stills mended before the films:**
+     - The gas source ran to a fourth line and was cut.
+     - The gas bars' title ran to four lines, into the figure, and the "$13.68" label marked 2008 as if it were the earlier high (2006 was higher). The label was dropped.
+     - The series names in the bill run crossed their own lines: Washington State was swapped for Montana, whose January starts clear of the US line.
+     - The West run's names sat at the lines' starting values, near zero.
+2. **The header and title stand from frame one.** In twelve frames of each square film, 0 to 9.95 s (`frames/sheet_<film>.png`), "ERW Research" and the title are on screen from 0.00 s in all six films. The map's tiles light up one at a time to about 7 s, lines draw to about 7 s, and bars rise one after another to about 7 s. The source arrives at about 8 s.
+3. **An agent shown only the first 5 seconds can say what the chart measures.** Fifteen fresh agents (films 18 to 32), each shown six frames of one square film and nothing else: six on the first render, then nine on mended films. All fifteen said correctly what the chart measures.
+
+   | Film | "measures" (shortened) | Pass | Fault named, and what was done |
+   |---|---|---|---|
+   | peak_map | each state's average home bill, dearest summer month against dearest winter month, 2025, in % | yes | **true:** "35 plus 14 is 49 of 50" (film 18): the title now names Maine ("and in Maine in March"). The longer title then sat under the figure (film 24): **mended**, title on four lines and the figure's words on one. **True:** no winter state lit up within five seconds (films 18, 24, 28): **mended**, tiles light up by size of the difference, either sign (film 32: Montana turns blue within five seconds). Left for the owner: Maine's tile is blue (its dearest summer month 12% below its dearest winter month) while the title says its bill peaked in March; the source says so, and a reader of five seconds could not tell how March was counted |
+   | peak_run | the average US home's monthly bill, dollars a month, 2025, with Montana | yes | "$100 a month" sat on the lines (film 19): **mended**, the unit moved to $200. Then "no $150, uneven gaps" (film 25): **mended**, ticks at $100 steps. Left: the big figure follows only the US line (film 29) |
+   | gasprice_run | what US homes paid for natural gas each month, January to July, 2026 against 2025, dollars per thousand cubic feet | yes | the dot runs ahead of its month (film 20): film grammar, left for the owner as in Part E |
+   | gasprice_bars | the price homes paid for gas, January to July of each year 2001 to 2026, dollars per thousand cubic feet, not adjusted for inflation | yes | the figure leads its bar (film 21): film grammar, left. "Whether each bar is also January to July": the figure's words say "January to July of" before each year |
+   | west_run | cumulative hours the real-time price at ERCOT's West hub was below zero, 2026 against 2025 | yes | **true:** the names floated over the lines' path (film 22), then the lines crossed the 2025 name (film 26): **mended**, the names stand as a legend at top left, above where either line reaches (film 30). "Power below zero" did not say price: **mended**, "the real-time price" |
+   | west_bars | hours the real-time price was below zero, 1 January to 13 December, hub average and West hub, 2025 and 2026 | yes | **true:** the figure covered the "1,000" tick (film 23), then 619 rose past the top tick (film 27): **mended**, no ticks but zero, since every bar carries its value. The figure leads its bar: film grammar, left. The near-black bar is the comparison year, as in Part E's bars |
+
+4. **Every figure in words is a row's own value.** `build_specs_f.py` reads only the answer CSVs and checks each figure it says against `answersF.json`: 99 checks, all equal, among them all 26 years of the gas price, all 50 states' summer-against-winter bill, and the 35, 14 and Maine counts.
+
+## Part G: the household price since 2020, California's batteries at 7 pm, Texas above 80 GW (session 25001, 15 December 2026, 13:48 to 14:30 UTC)
+
+**What was filmed.** One finding passed round Y5 with readers who would pass it on: the household price since 2020. Two trade notes were filmed for LinkedIn and X: California's batteries at 7 pm and Texas above 80 GW. In each, six of six professionals stopped and would pass it on, and the outsider never stopped. Heating oil passed R4 but has stills only, since its data end in October.
+
+**The files.**
+- Each finding has two chart types, square and Reels, each with a thumbnail from its last frame. They are in `docs/research/motion/posts/c920/films/`: `since20_map`, `since20_bars`, `cabatt_run`, `cabatt_bars`, `tx80_run`, `tx80_bars`.
+- The specs are built by `build_specs_g.py`, with 67 figure checks, all equal (`specs_check_g.txt`).
+- Films and stills were rendered under `scripts/buildlock.py`, lock names `c920-stills-g` and `c920-films-g`. From 14:22 UTC every render goes through `runs/c920/render_locked.sh`, which deletes the Temp folders that render made (chain 900's request, after drive C filled at 14:12).
+- Nothing was posted anywhere.
+
+1. **Motion from the first frame, spread over the 10 seconds, no idle stretch.** `scripts/check_post_film.py --strict --grid` passes all twelve films (`check_post_film_g_x.txt`, `check_post_film_g_ig.txt`, Reels with `--safe-bottom 0.13`). Mended to get there:
+   - **The price bars.** Bars of seven places' % rise left an empty wedge over the short bars (37% empty in Reels). They became cents a kWh in 2020 and 2025 for Iowa, the US and DC, which also shows that all three started near 12.5 to 13 cents.
+   - **The Texas run.** It ran flat from January to June for half the film. It is now drawn from 1 June, since no 2026 hour above 80 GW falls outside June to October (checked). 2025's one February hour starts its line at 1.
+   - **The two runs in Reels.** Each carries a table figure in its empty corner: batteries 7.7 GW against gas 7.2, and Texas's busiest hour, 91.1 GW on 22 July. Each figure is checked.
+   - **Three renders failed when drive C filled** at 14:12 UTC. They were rendered again at 14:15 and checked whole.
+2. **The header and title stand from frame one.** Twelve frames of each film, 0 to 9.95 s, are in `frames/sheet_<film>_<shape>.png`. "ERW Research" and the title are on screen from 0.00 s in all twelve.
+3. **An agent shown only the first 5 seconds can say what the chart measures.** Twelve fresh agents (films 33 to 44), each shown six frames of one square film and nothing else: six on the first render, then six on mended films. All twelve said correctly what the chart measures.
+
+   | Film | "measures" (shortened) | Pass | Fault named, and what was done |
+   |---|---|---|---|
+   | since20_map | each state's % rise in the household price a kWh, 2025 against 2020, before inflation | yes | **"Before inflation" made me stop** (film 33). It stays: it is the true condition. Tiles still blank at 5 s: they light up by size of rise, to about 7 s |
+   | since20_bars | cents a kWh households paid, Iowa, the US and DC, 2020 and 2025 | yes | **True:** the 74% could not be checked in 5 s (film 34). **Mended:** both DC bars rise first (film 39). Left: Iowa 2025 is black and DC 2025 red, which marks the point, not a category |
+   | cabatt_run | running count of days batteries gave more power than gas from 7 to 8 pm, 2026 against 2025 | yes | **True:** the year names floated away from their lines, and "beat" was unclear (film 35). **Mended:** each year is named beside its own line, and the words are "gave more power than" (film 40) |
+   | cabatt_bars | average GW from 7 to 8 pm, gas and batteries, 2025 and 2026 | yes | **True:** the 2026 battery bar, then the 2026 gas bar, were not up within 5 s (films 36 and 41). **Mended:** both 2026 bars rise first (film 44: both read by 2 s). Left: the figure leads its bar (film grammar, as in Parts E and F) |
+   | tx80_run | running count of hours ERCOT's demand was above 80 GW, June to October, 2026 against 2025 | yes | **True:** the year names floated (film 37). **Mended:** each named beside its line (film 42). Left: 2025's name stands before its grey line is drawn |
+   | tx80_bars | ERCOT's demand in its busiest hour of each year, 2019 to 2026, GW | yes | **True:** "demand" was not said (film 38). **Mended:** "ERCOT's demand in the busiest hour of the year" (film 43). Left: the earlier record (2024, 85.5 GW) rises after 5 s |
+
+4. **Every figure in words is a row's own value.** `build_specs_g.py` reads only the answer CSVs and checks each figure it says against `answersG.json`: 67 checks, all equal. They include every state's rise, each October's heating oil and propane price from 2012, each year's busiest Texas hour, and the days and means of the battery hour.

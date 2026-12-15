@@ -27,17 +27,39 @@ Energy Research Warehouse (ERW). Sessions 25000 to 25999 (25000 checked free: no
 - 12:05 to 12:18: first-5-seconds check, eleven agents (six, then five on mended films): all say what each chart measures. Mends: the diesel axis label cut at the edge, the bill in cents, the window in the bill's title, the sun and wind title kept to what the rows show, "US" named, an axis label under a series label.
 - 12:20: Part E scored and kept in `candidates.md`, film checks in `film_checks.md` (`686fc3a38`).
 - 12:23: the review page ranks both batches together: the map, diesel, Easter, the bill, gasoline, the shortest day, then five trade notes.
+- 12:22 to 12:25: the 66 tree-walking test files on 30d7a4e04: 937 pass, 32 skipped, the same 5 fail as before, none in a file this branch changes. Chain 900 had already landed C920-1 (`f471d27f7`, in main at d97b685b5); `git merge-tree` of the branch against that main: clean.
+- 12:25: row C920-2 pushed to main (`8a00dc00c`), naming 30d7a4e04. `freeze.py status` 0. Snapshots of the 29 live pages before (12:24:58) and after the deploy's `success` (12:29:00, taken 12:29:03): 0 differences (`runs/snapshots/c920-2-before`, `c920-2-after`, `runs/c920/snap2_compare.out`). Expected.
+- 12:31: Part F, twenty more questions (q61 to q80), committed before any table was opened for them (`83d2cc917`, `docs/state/c920/questions_f.md`).
+- 12:37: Part F answered: 19 of 20, q65 (California's negative prices) refused by name, since its hourly prices are only in tables whose verdict is unsettled (`4d11a6e7c`).
+- 12:39: route 2 recounts 103 figures by the csv module, 0 differ, after one tie mended in route 1: at 00:00 UTC on 15 May 2026 CAISO's clean output exactly equalled use (`4faeacc92`).
+- 12:41: round Y4 registered (`b31d8d023`), nine readers running.
+- 12:46: round Y4 scored (`feafe5f77`): the month bills peak and the gas price homes paid pass R4 3/3, and no reader would pass either on; Texas's batteries and West Texas below zero are trade notes, each passed on by 6 of 6 professionals; controls hold (Thanksgiving 3, negative 0). One true fault was found and mended: q70's count of states (CO and NM had been dropped by a 2026 filter, and Maine peaks in March). Route 2 now recounts 106 figures, 0 differ.
+- 12:48: q68 reads every year from 2001 (2026 the dearest January to July, in dollars of each year), q70 summer and winter peaks for every state; route 2 now 185 figures, 0 differ (`386ff8c33`).
+- 12:50 to 12:52: Part F specs (`build_specs_f.py`, 99 figure checks, all equal) and twelve stills (`3ad73670c`, `99714f549`). PostFilm gains `nameI` and `nameV`: a series named beside a chosen point, or at a chosen height.
+- 13:04: Part F films, both chart types, square and Reels: 11 pass `check_post_film --strict` (`2869e7fd5`). West Texas bars in Reels is not offered: still 27% empty after three mends.
+- 13:00 to 13:18: first-5-seconds check, fifteen agents (films 18 to 32): all say what each chart measures. Two rounds of mends (`3a272da95`, `6f706fce7`, `fb17e68cc`). The map names Maine and lights winter states within five seconds; the West names stand as a legend clear of the lines; the West bars carry their values without ticks the bars pass; the ticker says "the real-time price".
+- 13:19: Part F scored and kept in `candidates.md` (`d95729df2`). 13:20: the review page ranks Part F in, at 6, 7, 10 and 13; for the ruling, the gas table ends in July (retrieved 21 October) and Maine's tile (`154ae17f2`).
+- Chain 900's request of 15 December: from C920-3 on, landing rows go on this branch (`docs/state/landing_request_window1.md` here, not on main), and this window takes no snapshots. Chain 900 reads them by `git diff origin/main...origin/wip/c920-yearend`.
+
+- About 13:25: row C920-3 on this branch (`1988abcb2`), head 232646be0 with origin/main merged; tree-walking tests 937 pass, 5 fail as on main. Chain 900 prepared it as landing M.
+- 13:27: Part G, twenty more questions (q81 to q100), committed before any table was opened for them (`9f28d271b`).
+- About 13:33: Part G answered, 19 of 20, q89 (gasoline on the West Coast) refused by name (`11b5805b7`). Route 2 by the csv module: 85 figures, 0 differ (`f9f1ae94d`); after q90 gained every October from 2012, 113 figures, 0 differ (`702f64381`).
+- About 13:36 to 13:44: round Y5 (`8131acb6f` registered, `a396d0b03` scored). The household price since 2020 survives R0 and passes R4 3/3 (6 of 9 would pass it on); heating oil R0 and R4 3/3 (0 would pass it on: October is stale); trade notes, California's 7 pm batteries and Texas above 80 GW. Thanksgiving 3, negative 0, queue 0.
+- 13:48: Part G specs (`build_specs_g.py`) and eighteen stills (`128b15dd0`).
+- 13:50 to 14:21: Part G films, square and Reels, for the price since 2020, the batteries and Texas: 12 of 12 pass `check_post_film --strict` after mends (`4eb131123`, `8658a2a9c`). Twelve first-5-second agents (films 33 to 44) all said what each chart measures; mends after them: year names beside their lines, "gave more power than", "demand" said, the point's bars first.
+- 14:12 to 14:15: drive C filled (0 MB free). Three renders failed and were redone. This window deleted nothing of others'; chain 900 freed 6.6 GB and asked that each render delete its own Temp folders. Since 14:22 every render runs through `runs/c920/render_locked.sh`, and my 32 earlier folders (812 MB) were removed.
+- 14:23 to 14:24: Part G scored and kept in `candidates.md`, `film_checks.md` Part G (`5d6b79aea`); the review page ranks Part G in at 2, 10, 13 and 14 (`bf5765744`).
 
 ## Where things are
 
-- Questions and answers: `docs/state/c920/questions_40.md`, `questions_20.md`, `docs/state/c920/answers/` (`build.py`, `build20.py`, `answers.json`, `answers20.json`).
-- Reader rounds: `docs/reviews/yearend-2026-12-15/` (`round_y1.md`, `round_y2.md`, `round_y3.md`, `answers/`).
+- Questions and answers: `docs/state/c920/questions_40.md`, `questions_20.md`, `questions_f.md`, `questions_g.md`, `docs/state/c920/answers/` (`build.py`, `build20.py`, `build_f.py`, `build_g.py`, `answers.json`, `answers20.json`, `answersF.json`, `answersG.json`).
+- Reader rounds: `docs/reviews/yearend-2026-12-15/` (`round_y1.md` to `round_y5.md`, `answers/`).
 - Scoring and the findings kept: `docs/state/c920/candidates.md`.
-- Specs and their builder: `motion/specs/posts/c920/`, `docs/state/c920/posts/build_specs.py`, `build_specs20.py`.
+- Specs and their builder: `motion/specs/posts/c920/`, `docs/state/c920/posts/build_specs.py`, `build_specs20.py`, `build_specs_f.py`, `build_specs_g.py`.
 - Stills, films, frames: `docs/research/motion/posts/c920/`. Film checks: `docs/state/c920/posts/film_checks.md`.
 - Review page: `docs/reviews/review-2026-12-15-yearend-findings.md`.
 
 ## Next
 
-- Row C920-2 on main names the head that carries Part E (the review page, candidates, films).
-- Then the next twenty questions (Part F), the same way, A to D.
+- Row C920-4 on this branch, after the tree-walking tests and a merge-tree check against origin/main.
+- Then a further twenty questions (Part H, q101 to q120), the same way: questions committed first, two routes, round Y6, stills, films, checks.
