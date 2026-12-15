@@ -3,7 +3,7 @@
  "kind": "run",
  "title": "West Texas power cost less than nothing for 1,054 hours this year, 70% more than in 2025",
  "titleLines": 3,
- "source": "Source: ERCOT, real-time settlement point prices, via ERW (ercot_hub_prices_daily). Hours each day when the real-time price at the hub was below zero, counted 1 January to 13 December of each year. Hub average: ERCOT's average of its four trading hubs.",
+ "source": "Source: ERCOT, real-time settlement point prices, via ERW (ercot_hub_prices_daily). Hours each day when the real-time price at the hub was below zero, counted 1 January to 13 December of each year. Average: ERCOT's hub average, of its four trading hubs.",
  "x": [
   "1 Jan",
   "2 Jan",
@@ -756,7 +756,7 @@
     1054.25,
     1054.25
    ],
-   "nameI": 90
+   "nameV": 330
   },
   {
    "name": "West hub, 2025",
@@ -1110,7 +1110,7 @@
     618.75,
     618.75
    ],
-   "nameI": 181
+   "nameV": 300
   }
  ],
  "ticker": {
@@ -1118,7 +1118,7 @@
   "decimals": 0,
   "suffix": "",
   "series": 0,
-  "words": "hours of real-time power below zero\nat ERCOT's West hub, by"
+  "words": "hours the real-time price was below zero\nat ERCOT's West hub, by"
  },
  "shapes": {
   "ig": {

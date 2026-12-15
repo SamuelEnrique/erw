@@ -45,12 +45,12 @@
    "label": "0"
   },
   {
-   "v": 500,
-   "label": "500"
+   "v": 250,
+   "label": "250"
   },
   {
-   "v": 1000,
-   "label": "1,000"
+   "v": 500,
+   "label": "500"
   }
  ],
  "ticker": {
@@ -58,7 +58,7 @@
   "decimals": 0,
   "suffix": "",
   "series": 0,
-  "words": "hours of real-time power below zero,\n1 January to 13 December,"
+  "words": "hours the real-time price was below\nzero, 1 January to 13 December,"
  },
  "tickerIn": true,
  "shapes": {
