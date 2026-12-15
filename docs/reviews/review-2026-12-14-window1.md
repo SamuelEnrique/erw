@@ -38,6 +38,11 @@ Short bullets, newest first. Times UTC. Model spend: USD 0. Progress, one line a
   but name it five ways (6+ GW of expected data-center growth at the end of 2023; ~11 GW of "high probability" load
   and ~23 GW of future pipeline now), so they are not one series. PPL states Pennsylvania's (about 35.3 GW in advanced
   stages, 11.4 GW under signed service agreements) only in its last two releases. No wait comes from any of them.
+- **Part E, the clearest of the utilities' figures: FirstEnergy's.** Its last four decks print contracted and pipeline
+  data-center demand by state. The demand contracted to arrive by 2026 stays at about 2.2 GW in all four, while contracted
+  demand by 2031 rose from 4.1 to 6.7 GW and by 2036 to 7.9 GW: the new contracts are for later years. Its large-load
+  studies of over 500 MW not yet in the pipeline: 117 GW in the last twelve months. APS (Arizona): committed load 4.5
+  then 5.8 GW, about 0.9 GW of it served. TNMP's owner, the one ERCOT utility left to read, states none.
 - **Six of window 910's files held off main (my decision, 01:37):** its hand read of the extracted deals, facilities and
   policy rows keeps each sample row's id, and those rows are held (license needed). On main they would stop the daily
   run at its held-data check, as on 12 and 13 December. The repository is public, so three of its run files with the
