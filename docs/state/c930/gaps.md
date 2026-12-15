@@ -361,3 +361,14 @@ One slip of the writer, recorded: atlantica.com asks for 10 seconds between requ
 | Montauk: the late-filing notice (10 November 2026), its facility of up to USD 200 million and the default test, its third quarter, realized RIN prices; OPAL's quarter and Fortistar's 83.4%; Clean Energy's and Aemetis's credit sales; WM's eighteenth plant; Republic's joint venture | sec.gov filings and exhibits | Capital, companies, risks, Timing | no rounds or filings pass (C34) |
 | Archaea under bp and its sale process (August 2026); UGI; TotalEnergies' joint venture; CalBioGas Hilmar and CDFA's grant; Sagepoint (Ares); BerQ's bonds; Novilla's USD 45 million | bp.com; ugies.com; totalenergies; cdfa.ca.gov; wastedive.com; americanbiogascouncil.org; qcintel.com | companies, Capital | no status pass |
 | The D3 RIN price: EPA draws it only as a chart (no figure); the cellulosic waiver credit price for 2026 is not on EPA's table | epa.gov RIN trades page | risks (Not known) | a warehouse gap (see 04, try 2): no ERW table holds a D3 price |
+
+## 09 Uranium and enrichment for US reactors, try 3, its mends (read 15 December 2026)
+
+| Fact | Page | Used in | Why the store lacked it |
+|---|---|---|---|
+| Orano SA's shareholders (the French Republic 90.33%, JNFL and MHI 4.83% each), from its 2025 annual activity report (no web page gives them); Orano Federal Services a business unit of Orano USA | cdn.orano.group annual activity report 2025; orano.group federal services page | Orano row | no status pass |
+| Urenco's shareholders (the UK and Dutch governments a third each, Uranit UK, held by E.ON and RWE, a third) | urenco.com/investors/our-governance | Urenco row | no status pass |
+| Solstice Advanced Materials spun off from Honeywell (30 October 2025), Nasdaq: SOLS | solstice.com history page and third-quarter 2026 release | Solstice row | no status pass |
+| General Matter incubated within Founders Fund, investors Founders Fund and IQT; no SEC filer of the name | generalmatter.com news and careers pages; EDGAR | General Matter row | no status pass |
+| FluxPoint Energy's seed round (10 November 2026, no amount or investors) | prnewswire.com release | FluxPoint row, Capital lead | no rounds pass |
+| Kentucky's incentive package for GLE, preliminary approval of up to USD 98.9 million (26 March 2026) | gle-us.com release PDF | Capital | no events store |
