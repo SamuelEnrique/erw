@@ -1516,6 +1516,37 @@ def dateline_passage(text, date):
 
 _NAME_NUMBER = re.compile(r"\b(?:Cycle|Unit|Phase|Cluster|Batch|Window|Part|Section|Order No\.|Order|Docket No\.|Transition Cycle) \d+\b")
 
+# Chain 930 (the readers of LNG tries 9 and 10, curtailment tries 1 and 2, storage tries 2 and 3: investors and lenders
+# written "not disclosed" where the event's own pages name them). The store of LNG held Caturus's page of 10 June 2026
+# naming the twenty banks of Commonwealth LNG's financing ("The lending group includes: ..."), and register() dropped it
+# as a source because it does not repeat the amount; Delfin's investor group stood in a passage. The agent writer of
+# chain 930 named them from those words. For an event of money, the line of its pages that names who pays is now
+# carried with the event into the notes, and a page that names them is a source of it even when it does not hold the
+# amount.
+_PAYER = re.compile(r"\b(?:lending group|lenders\b|lender group|syndicate of|(?:initial |joint )?(?:coordinating )?lead arrangers?|"
+                    r"bookrunners?|group of investors|investors? (?:led by|including|includes?)|led by|co-led by|"
+                    r"equity (?:investors?|partners?|commitments? from)|backed by|investment from)", re.I)
+_MONEY_KIND = re.compile(r"\b(?:round|financ\w*|loan|award|grant|guarantee|notes|bonds?|equity|investment)\b", re.I)
+
+
+def payer_passage(text, limit=900):
+    """Chain 930: the first line of a page or passage that names who pays (a lending group, a lead investor, an investor
+    group) with at least two names (a list) or a lead, whitespace folded, at most `limit` characters; "" when none."""
+    for line in re.split(r"\n+|(?<=[a-z0-9)])\.\s+(?=[A-Z])", text or ""):
+        line = re.sub(r"\s+", " ", line.replace("**", "")).strip()
+        if len(line) < 40 or not _PAYER.search(line):
+            continue
+        if line.count(";") + line.count(",") < 2 and not re.search(r"\b(?:co-)?led by\b", line, re.I):
+            continue
+        return line[:limit]
+    return ""
+
+
+def money_event(e):
+    """Chain 930: an event about money paid to a named recipient (a round, a financing, a loan, an award), by its kind or
+    by an amount in its sentence."""
+    return bool(_MONEY_KIND.search(str(e.get("kind") or "")) or money_forms(str(e.get("what") or "")))
+
 
 def register(r, store, today=None, pages=None):
     """The store's events as this run's sources: each page is a source of the run with its passages (a blocked host as
@@ -1538,23 +1569,38 @@ def register(r, store, today=None, pages=None):
         ids = []
         money = money_forms(what)
         holds = [s for s in e["sources"] if any(f in " ".join([s.get("title") or ""] + list(s.get("passages") or [])).lower() for f in money)]
+        payers, payer_ids = "", []
         for s in e["sources"]:
             if not primary_kind(s["url"], e.get("parties", "")):      # primary by the rule as it stands today
                 continue
-            if holds and s not in holds:      # a page that does not hold the event's amount is not its source
+            # chain 930: the words of an event of money that name who pays, from its passages or its page
+            who = payer_passage("\n".join(list(s.get("passages") or []) + [(pages or {}).get(s["url"], "")])) if money_event(e) else ""
+            if holds and s not in holds and not who:      # a page that does not hold the event's amount is not its source
                 continue
             if _HELD_HOST.search(host_of(s["url"])) and re.search(r"\d{3}", s["url"].split("/", 3)[-1] + " " + (s.get("title") or "")):
                 continue      # a held grid's own page whose address or title carries a figure is not made a reference
             sid = None
-            said = dateline_passage((pages or {}).get(s["url"], ""), e["date"])
-            for passage in (s.get("passages") or [None]) + ([said] if said else []):
+            if holds and s not in holds:      # chain 930: a page kept for the names of who pays alone
+                passages = [who]
+            else:
+                said = dateline_passage((pages or {}).get(s["url"], ""), e["date"])
+                passages = (s.get("passages") or [None]) + ([said] if said else [])
+            for passage in passages:
                 sid = r.source(s["url"], s.get("title", ""), s.get("page_age", ""), passage)
             if sid:
                 r.sources[s["url"]]["retrieved"] = s.get("retrieved") or r.sources[s["url"]]["retrieved"]
                 ids.append(sid)
+                if who and not payers:
+                    payers, payer_ids = who, [sid]
+                    # the passage that names who pays is read first: a source shows three passages to the writer
+                    cited = r.sources[s["url"]]["cited"]
+                    if who in cited:
+                        cited.remove(who)
+                    cited.insert(0, who)
         if ids:
             out.append({"date": e["date"], "what": what, "kind": e["kind"], "rank": int(e.get("rank") or 3),
-                        "ids": list(dict.fromkeys(ids)), "actor": actor_of(what, e.get("parties", ""))})
+                        "ids": list(dict.fromkeys(ids)), "actor": actor_of(what, e.get("parties", "")),
+                        "payers": payers, "payer_ids": payer_ids})
     return out
 
 
@@ -1564,7 +1610,11 @@ def notes_block(offered, store):
         return ""
     days = sorted({p["day"] for p in store.get("passes") or [] if p.get("day")})
     order = sorted(offered, key=lambda e: (e["rank"], [-ord(c) for c in e["date"]]))
-    lines = "\n".join(f"- {e['date']} | rank {e['rank']} | {e['kind']} | {e['what']} [{', '.join(e['ids'])}]" for e in order)
+    # chain 930: an event of money carries the words of its page that name who pays, so that its capital row and its
+    # company's latest round name them where the page does
+    lines = "\n".join(f"- {e['date']} | rank {e['rank']} | {e['kind']} | {e['what']} [{', '.join(e['ids'])}]"
+                      + (f" Who pays, in its page's words: \"{e['payers']}\" [{', '.join(e.get('payer_ids') or [])}]" if e.get("payers") else "")
+                      for e in order)
     return (f"The year's events ({len(offered)}, found by the events stage" + (f" on {', '.join(days)}" if days else "") + "). Each line was read on the "
             "primary page it cites: a company's own release, an agency's, a regulator's or a grid operator's own page, an SEC filing or the established "
             "press. Rank 1 is what a principal opens the report for. Where a line and a later passage differ on one fact, the line stands:\n" + lines)

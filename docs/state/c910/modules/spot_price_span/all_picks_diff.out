@@ -1,0 +1,5 @@
+352c352
+< thirty_j_c910.json:lb04	spot_price_day	By what percent did Henry Hub gas prices rise or fall from 2023 to 2025?
+---
+> thirty_j_c910.json:lb04	spot_price_years	By what percent did Henry Hub gas prices rise or fall from 2023 to 2025?
+questions read: 590

@@ -65,10 +65,26 @@ HELD = re.compile(r"(?:^|[:_|/\s,(])(?:pjm|miso|nyiso|nyis|isone|isne|iso-ne|iso
 BATTERY = re.compile(r"\b(?:batter(?:y|ies)(?![ -]electric)|(?<!gas )(?<!natural gas )(?<!underground )storage)\b", re.I)      # not a battery electric vehicle, not gas in storage
 
 
-def own(table, entity, variable, measure, what):
+def own(table, entity, variable, measure, what, order=None):
     """A series that answers a niche's question: the table, regular expressions for the entity and the variable (whole
-    match), the measure it gives (two rules of one measure count once) and what it is, in words."""
-    return {"table": table, "entity": entity, "variable": variable, "measure": measure, "what": what}
+    match), the measure it gives (two rules of one measure count once) and what it is, in words. order "grew_most"
+    (chain 930): of the series the rule matches, the one whose value rose most over its last twelve values comes first."""
+    rule = {"table": table, "entity": entity, "variable": variable, "measure": measure, "what": what}
+    if order:
+        rule["order"] = order
+    return rule
+
+
+def grew_most(hits, points_of):
+    """Chain 930 (both readers of LNG try 1 of chain 930: two of three trends on Sabine Pass, flat, while the year's
+    growth was at Plaquemines and Corpus Christi): the hits ordered by the rise of their latest value over the value
+    twelve points before it (monthly: the same month a year before), largest first; a series with fewer than thirteen
+    values, or none read, last, in the catalog's order."""
+    def rise(e):
+        pts = [q for q in (points_of(e) or []) if q[1] is not None]
+        return pts[-1][1] - pts[-13][1] if len(pts) >= 13 else None
+    scored = [(rise(e), i, e) for i, e in enumerate(hits)]
+    return [e for r_, i, e in sorted(scored, key=lambda x: (x[0] is None, -(x[0] or 0), x[1]))]
 
 
 def outside(sid, measure, what):
@@ -110,11 +126,15 @@ NICHES = [
      "question": "How many interconnection requests withdraw from the queues each year, and how many reach operation instead?",
      # chain 905: the requests and their MW are one count of one set of requests (as a fleet's MW and MWh), one measure;
      # the MW first, the size a reader compares with Berkeley Lab's own figure
+     # chain 930 (all four readers of queue try 2 of chain 930: CAISO's withdrawn count fell while its Cluster 15 scoring
+     # cut 541 requests to 177 before they reached the queue report the series counts, and its completions stood flat):
+     # the nation's flows of one publisher, Berkeley Lab: MW withdrawn, MW entering, and the projects that reached operation
+     # (its own sample's count; the durations' MW is not offered, series.DERIVED_OK)
      "own": [own("lbnl_interconnection_queue", r"lbnl_withdrawn:US", r"withdrawn_mw", "US requests withdrawn", "MW withdrawn from US queues in the year (Berkeley Lab, by withdrawal date; requests with no date in no year)"),
              own("lbnl_interconnection_queue", r"lbnl_withdrawn:US", r"withdrawn_count", "US requests withdrawn", "requests withdrawn from US queues in the year (Berkeley Lab, by withdrawal date)"),
-             own("iso_queue_snapshot_summary", r"iso_queue:caiso", r"withdrawn_count", "CAISO requests withdrawn", "requests withdrawn from CAISO's queue in the year, by its own dates"),
-             own("iso_queue_snapshot_summary", r"iso_queue:(caiso|ercot)", r"completed_count", "requests reaching operation", "requests in CAISO's or ERCOT's queue that reached operation in the year")],
-     "near": [own("interconnection_queue_summary", r"queue:us:all", r"mw_entered", "US MW entering", "MW entering US queues in the year"),
+             own("interconnection_queue_summary", r"queue:us:all", r"mw_entered", "US MW entering", "MW of requests entering US queues in the year (Berkeley Lab)"),
+             own("interconnection_durations_summary", r"lbnl_durations:us", r"projects", "US projects reaching operation", "projects that began operating in the year in Berkeley Lab's sample, US")],
+     "near": [own("iso_queue_snapshot_summary", r"iso_queue:caiso", r"withdrawn_count", "CAISO requests withdrawn", "requests withdrawn from CAISO's queue in the year, by its own dates"),
               own("interconnection_durations_summary", r"lbnl_durations:us", r"median_months", "median months to operation", "median months from request to operation, US")]},
     {"key": "generator_time_to_connect", "name": "Time to connect new power plants to the grid",
      "names": ["time to connect new power plants", "time to connect new power plants to the grid", "generator interconnection delays",
@@ -170,7 +190,11 @@ NICHES = [
              # chain 905 (both readers of LNG try 1: two trends on "Cameron, LA", a terminal whose owner the report never
              # named, picked as the catalog's first): the terminal series are Sabine Pass's, the first US export terminal
              # and Cheniere's, a company every LNG report names
-             own("eia_lng_exports_monthly", r"eia:NGM_EPG0_ENG_YSPL-Z00_MMCF", r"export_volume", "LNG exports by terminal", "LNG exports from Sabine Pass, LA (Cheniere's terminal) in the month (EIA)"),
+             # chain 930 (both readers of LNG try 1 of chain 930: Sabine Pass twice, flat, and the year's growth at Plaquemines
+             # and Corpus Christi not drawn): the terminal whose exports rose most over the year, and the price still Sabine
+             # Pass's, the longest price series, so that no two trends are on one terminal
+             own("eia_lng_exports_monthly", r"eia:NGM_EPG0_ENG_Y[A-Z]+-Z00_MMCF", r"export_volume", "LNG exports by terminal",
+                 "LNG exports from the terminal whose exports rose most over the last twelve months (EIA, point of exit)", order="grew_most"),
              own("eia_lng_exports_monthly", r"eia:NGM_EPG0_PNG_YSPL-Z00_DMCF", r"export_price", "LNG export price", "the price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA)")],
      "near": []},
     {"key": "ev_fast_charging", "name": "Public EV fast charging in the US",
@@ -305,6 +329,8 @@ def check(niche, cat, today=None, table_dir=None):
     if entry is not None:
         for rule in entry["own"]:
             hits = [e for e in cat if rule_matches(rule, e)]
+            if rule.get("order") == "grew_most" and table_dir:      # chain 930
+                hits = grew_most(hits, lambda e: _points(e, table_dir))
             if not hits:
                 unfit.append({"rule": rule.get("id") or f"{rule['table']}|{rule['entity']}|{rule['variable']}", "measure": rule["measure"],
                               "why": "not in the catalog on this machine (the table is not held, not public, or too short)"})
