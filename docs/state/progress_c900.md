@@ -85,6 +85,11 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 - 20:26 Docs pushed to main (0850d15cd, 20:22: the demo sheet with Ask's fallback first, the walk, review page, progress, Part E; this window's files only, each last changed on main by this window). Vercel success 20:25:55; snapshots c900-before-docs4 and c900-after-docs4: 0 differences (expected). From 21:00 to 22:30 UTC nothing lands; land4 after 22:30.
 - 20:29 Land4 ready: merged with main (c24e46f6f), scv_freeze 0, no frozen file, reviewer.ts and release.ts untouched, no em dash added, build 0, reviewer links 599 pages 1,866 links 0 faults, research and landing-file tests 294 passed 1 skipped. The order at 22:30 written in To finish; the data machine's run after land4's after snapshot, so its loads do not show in that comparison.
 - 20:54 Quiet: main at 0850d15cd; no new push from windows 905, 910 or 915 since 17:22 UTC; C910-9 to C910-16 still on C910-8. The showing runs 21:00 to 22:30 UTC: nothing lands.
+
+## Resumed 15 December (Samuel's word: the showing is over, the freeze to 20 December stands)
+
+- 01:20 Resumed from the line above (this window was not running from about 21:00). Sessions from 21033: 21022 to 21032 are already named in this chain's documents (the large-load history review), 21033 to 21040 named nowhere on any branch. Model spend USD 0. freeze.py status 0; lock free; drive C 6.4 GB free. Order, as Samuel gives it: (1) Part C with window 910's rows from `wip/c910-research-land-no8` at its newest head (`39492021d`, C910-21; C910-8 not in it); (2) window 906's C906-1 (`wip/c906-private-ready`, the seal mended for Python 3.12); (3) window 910's documents (`wip/c910-notes`, with `docs/accelerator/evidence_2026-12-14.md`); (4) the data machine's daily run by hand. Land4 (`c24e46f6f`, which held C910-2's documents) is not pushed: landing (1) is cut again from main so the documents land third, as asked. Chain 906 runs in another session on this machine (ListAgents): its worktrees are not touched.
+
 ## To finish (if this window stops before Part C lands)
 
 Part C (`wip/c900-C`, head `5497c5364`, merged with main 6173ffb67 at 13:38 UTC; scv_freeze check exit 0) lands only after 22:30 UTC on 14 December (after
