@@ -1,0 +1,156 @@
+coverage columns: ['table', 'iso', 'market', 'n_nodes', 'interval', 'ts_min', 'ts_max', 'n_rows', 'source_report', 'last_run', 'validator_status', 'license', 'sector', 'derived', 'tier']
+
+1. the tables the document names
+   energy_deals | license=public | tier=model_extracted | n_rows=590 | last_run=2026-11-13T15:10:15Z | ts_max=2026-11-13T12:37:09Z | interval=event | iso=none | validator_status=pass
+   datacenter_projects | license=public | tier=model_extracted | n_rows=195 | last_run=2026-11-13T15:10:48Z | ts_max=2026-11-13T15:10:50Z | interval=snapshot | iso=none | validator_status=pass
+   policy_actions | license=public | tier=model_extracted | n_rows=2219 | last_run=2026-12-11T15:12:26Z | ts_max=2026-12-11T00:00:00Z | interval=event | iso=none | validator_status=pass
+   datacenter_facilities | license=public | tier=model_extracted | n_rows=462 | last_run=2026-12-11T15:14:26Z | ts_max=2026-12-11T15:14:27Z | interval=snapshot | iso=none | validator_status=pass
+   ercot_node_prices_hourly | license=internal | tier=derived | n_rows=492768 | last_run=2026-12-12T17:55:16Z | ts_max=2026-12-12T05:00:00Z | interval=PT1H | iso=ERCOT | validator_status=pass
+   ercot_rtm_node_prices | license=public | tier=source | n_rows=2260128 | last_run=2026-12-12T17:47:54Z | ts_max=2026-12-12T17:30:00Z | interval=PT15M | iso=ERCOT | validator_status=pass
+   generation_outages_hourly | license=public | tier=source | n_rows=1192980 | last_run=2026-12-13T01:10:46Z | ts_max=2026-12-13T05:00:00Z | interval=PT1H | iso=generation | validator_status=pass
+   census_county_population | license=public | tier=source | n_rows=28293 | last_run=2026-11-18T01:26:49Z | ts_max=2025-07-01T00:00:00Z | interval=;P1Y | iso=none | validator_status=pass
+   census_metro_population | license=public | tier=source | n_rows=1650 | last_run=2026-10-06T00:40:24Z | ts_max=2025-07-01T00:00:00Z | interval= | iso=none | validator_status=pass, 1 warnings
+   generator_pipeline_by_grid | license=public | tier=derived | n_rows=5147 | last_run=2026-11-06T08:20:13Z | ts_max=2026-09-01T00:00:00Z | interval=P1M | iso=generator | validator_status=pass, 1 warnings
+   iso_queue_snapshot_summary | license=public | tier=derived | n_rows=570 | last_run=2026-11-06T08:35:33Z | ts_max=2026-10-26T00:00:00Z | interval=;P1Y | iso=iso | validator_status=pass, 1 warnings
+   deal_counterparties | license=public | tier=model_extracted | n_rows=532 | last_run=2026-12-11T15:14:23Z | ts_max=2026-12-11T15:14:24Z | interval=snapshot | iso=deal | validator_status=pass
+   large_load_waits | license=internal | tier=derived | n_rows=2745 | last_run=2026-11-16T10:27:58Z | ts_max=2026-11-15T00:00:00Z | interval=event | iso=none | validator_status=pass
+   policy_actions source_report: 5 outlets
+
+2. model_extracted tables
+   attention_index_weekly public 1783 2026-11-30
+   attention_story_links public 8120 2026-11-30
+   company_aliases public 25990 2026-11-26
+   company_directory public 14017 2026-11-26
+   company_links public 97346 2026-11-26
+   datacenter_announced internal 93 2026-12-13
+   datacenter_facilities public 462 2026-12-11
+   datacenter_projects public 195 2026-11-13
+   datacenter_projects_evidence internal 220 2026-11-13
+   datacenter_tracker_rollups internal 603 2026-12-11
+   deal_counterparties public 532 2026-12-11
+   energy_companies public 568 2026-12-11
+   energy_deals public 590 2026-11-13
+   energy_deals_evidence internal 660 2026-11-13
+   friction_index_weekly public 4610 2026-11-30
+   large_load_public public 341 2026-10-14
+   large_load_rule_reads public 87 2026-10-08
+   large_load_rules public 44 2026-10-08
+   large_load_rules_internal internal 76 2026-10-08
+   large_load_statements internal 798 2026-10-19
+   news_index public 20852 2026-12-11
+   news_scores_shadow internal 4748 2026-10-04
+   news_stories internal 34801 2026-12-11
+   policy_action_tags public 38 2026-10-08
+   policy_actions public 2219 2026-12-11
+   policy_reads public 412 2026-11-12
+   policy_reads_evidence internal 3592 2026-11-12
+   state_large_load_laws public 27 2026-11-28
+   texas_delivery_charges internal 73 2026-10-07
+   texas_transmission_matrix internal 855 2026-11-16
+   utility_large_load_queue_totals public 35 2026-11-28
+   utility_large_load_rule_changes public 94 2026-11-28
+   utility_large_load_rules public 101 2026-11-28
+
+3. tables whose name holds 'node' or 'nodal'
+   ercot_node_places | license=public | tier=source | n_rows=569 | last_run=2026-10-23T06:46:35Z | ts_max=2026-10-23T06:46:36Z
+   ercot_node_planned_generation | license=public | tier=source | n_rows=569 | last_run=2026-10-23T10:20:32Z | ts_max=2026-10-23T10:20:32Z
+   ercot_node_prices_hourly | license=internal | tier=derived | n_rows=492768 | last_run=2026-12-12T17:55:16Z | ts_max=2026-12-12T05:00:00Z
+   ercot_node_transmission | license=public | tier=source | n_rows=569 | last_run=2026-11-06T05:23:43Z | ts_max=2026-11-06T05:23:43Z
+   ercot_node_wires_utilities | license=public | tier=source | n_rows=569 | last_run=2026-10-23T11:28:45Z | ts_max=2026-10-23T11:28:45Z
+   ercot_peak_premium_node_monthly | license=public | tier=derived | n_rows=17472 | last_run=2026-11-16T19:56:45Z | ts_max=2026-11-01T00:00:00Z
+   ercot_rtm_node_prices | license=public | tier=source | n_rows=2260128 | last_run=2026-12-12T17:47:54Z | ts_max=2026-12-12T17:30:00Z
+   ercot_storage_node_basis | license=public | tier=derived | n_rows=2064 | last_run=2026-11-16T19:53:00Z | ts_max=2026-09-28T00:00:00Z
+   grid_network_nodes | license=public | tier=derived | n_rows=84 | last_run=2026-12-11T14:51:25Z | ts_max=2026-12-09T23:00:00Z
+   node_basis_daily | license=public | tier=derived | n_rows=1096110 | last_run=2026-12-12T17:55:16Z | ts_max=2026-12-11T00:00:00Z
+   node_basis_summary | license=public | tier=derived | n_rows=1428 | last_run=2026-12-12T17:55:16Z | ts_max=2026-12-01T00:00:00Z
+
+4. public tables by grid named in the iso column
+   license_status rows 50 | of them flagged public in coverage: 50 | internal: 0 | not in coverage: 0
+   public tables naming PJM : 59 | of them in license_status (held): 3 | not held: 56
+   public tables naming NYISO : 77 | of them in license_status (held): 21 | not held: 56
+   public tables naming ISO-NE : 74 | of them in license_status (held): 16 | not held: 58
+   public tables naming MISO : 73 | of them in license_status (held): 15 | not held: 58
+   public tables naming ERCOT : 113 | of them in license_status (held): 13 | not held: 100
+   public tables naming CAISO : 91 | of them in license_status (held): 15 | not held: 76
+   public tables naming SPP : 82 | of them in license_status (held): 16 | not held: 66
+   public tables whose iso is all seven: 50 | held: 1
+   by tier: {'derived': 18, 'source': 32}
+       ai_power_regions | held | derived | erw:ai_power_regions
+       ba_boundaries | not held | derived | hifld:control_areas
+       ba_supply_monthly | not held | derived | erw:ba_supply
+       ba_trade_partners | not held | derived | erw:interchange_pairs
+       eia930_all_history | not held | source | eia:gridmonitor/sixMonthFiles
+       eia930_all_interchange | not held | source | eia:electricity/rto/interchange-data
+       eia930_ba_demand_hourly | not held | source | eia:gridmonitor/sixMonthFiles
+       eia930_ba_interchange_hourly_2018 | not held | source | eia:gridmonitor/sixMonthFiles
+       eia930_ba_interchange_hourly_2019 | not held | source | eia:gridmonitor/sixMonthFiles
+       eia930_ba_interchange_hourly_2020 | not held | source | eia:gridmonitor/sixMonthFiles
+       eia930_ba_interchange_hourly_2021 | not held | source | eia:gridmonitor/sixMonthFiles
+       eia930_ba_interchange_hourly_2022 | not held | source | eia:gridmonitor/sixMonthFiles
+       eia930_ba_interchange_hourly_2023 | not held | source | eia:gridmonitor/sixMonthFiles
+       eia930_ba_interchange_hourly_2024 | not held | source | eia:gridmonitor/sixMonthFiles
+       eia930_ba_interchange_hourly_2025 | not held | source | eia:gridmonitor/sixMonthFiles
+       eia930_ba_interchange_hourly_2026 | not held | source | eia:gridmonitor/sixMonthFiles
+       eia930_ba_supply_hourly | not held | source | eia:gridmonitor/sixMonthFiles
+       eia930_daily_demand | not held | source | eia930:daily_demand
+       eia930_daily_interchange | not held | source | eia930:daily_interchange
+       eia930_daily_total_interchange | not held | source | eia930:daily_total_interchange;eia:gridmonitor/sixMonthFiles
+       eia930_demand_weather | not held | derived | erw:demand_weather
+       eia930_event_hourly_interchange | not held | source | eia:electricity/rto/interchange-data;eia:electricity/rto/region-data
+       eia930_region_fuel_hourly | not held | derived | eia:gridmonitor/sixMonthFiles
+       eia930_region_hourly | not held | derived | eia:gridmonitor/sixMonthFiles
+       eia930_region_pair_hourly | not held | derived | erw:eia930_ba_interchange_hourly
+       eia_county_region | not held | derived | erw:eia_county_region
+       grid_network_links | not held | derived | erw:grid_network
+       grid_network_nodes | not held | derived | erw:grid_network
+       interchange_event_pairs | not held | derived | erw:interchange_pairs
+       interchange_pair_daily | not held | derived | erw:interchange_pairs
+       interchange_pair_monthly | not held | derived | erw:interchange_pairs
+       lbnl_interconnection_queue | not held | source | lbnl:queued_up
+       noaa_grid_weather_daily | not held | source | noaa:isd_lite;noaa:lcd_v2
+       noaa_grid_weather_hourly | not held | source | noaa:isd_lite;noaa:lcd_v2
+       noaa_grid_weather_stations | not held | source | noaa:isd_lite
+       noaa_isd_hourly | not held | source | noaa:isd_global_hourly
+       noaa_region_station_hourly_2018 | not held | source | noaa:isd_lite
+       noaa_region_station_hourly_2019 | not held | source | noaa:isd_lite
+       noaa_region_station_hourly_2020 | not held | source | noaa:isd_lite
+       noaa_region_station_hourly_2021 | not held | source | noaa:isd_lite
+       noaa_region_station_hourly_2022 | not held | source | noaa:isd_lite
+       noaa_region_station_hourly_2023 | not held | source | noaa:isd_lite
+       noaa_region_station_hourly_2024 | not held | source | noaa:isd_lite
+       noaa_region_station_hourly_2025 | not held | source | noaa:isd_lite;noaa:lcd_v2
+       noaa_region_station_hourly_2026 | not held | source | noaa:lcd_v2
+       noaa_region_stations | not held | derived | erw:noaa_region_stations
+       noaa_station_weather_hourly | not held | source | noaa:isd_lite;noaa:lcd_v2
+       region_weather_hourly | not held | derived | erw:region_weather_hourly
+       storage_buildout_monthly | not held | derived | erw:storage_buildout
+       storage_owners_monthly | not held | derived | erw:storage_owners
+   all tables naming PJM: 61 {'public': 59, 'internal': 2}
+   tables with pjm in the name: 1 {'internal': 1}
+
+5. C2 again: the tables ahead of the day counted to, and those within 2 days
+   daily or finer public: 159 | ahead of 14 December: 4
+       ercot_wind_solar_forecast 2026-12-19T16:00:00Z 
+       spp_mtlf_hourly 2026-12-19T14:00:00Z 
+       weather_forecast_hourly 2026-12-18T01:00:00Z 
+       weather_forecast_issued_hourly 2026-12-18T01:00:00Z 
+   within 7 days: 70 | of them held (license needed): 14 | by tier: {'source': 48, 'derived': 22}
+   within 2 days: 30 | of them held: 8 | ahead: 4
+   daily or finer public tables in license_status (held): 22
+
+6. license_reads.csv
+   columns: ['n', 'publisher', 'url', 'final_url', 'read_at', 'http_status', 'bytes', 'sha256', 'content_type', 'outcome']
+   rows 2062 | distinct publisher : 2062
+   by outcome : [('read', 1598), ('not read', 202), ('HTTP 404', 87), ('no robots file', 31), ('answered HTTP 404', 26), ('refused', 16)]
+
+7. sources.csv
+   columns: ['source', 'publisher', 'report', 'report_url', 'document_list', 'license', 'tables', 'first_seen', 'last_seen']
+   names policy_actions: {'source': 'cpuc:news', 'publisher': 'California Public Utilities Commission (CPUC)', 'report': 'CPUC news', 'report_url': 'https://www.cpuc.ca.gov/news-and-updates/all-news', 'document_list': 'https://www.cpuc.ca.gov/news-and-updates/all-news', 'license': 'public'}
+   names policy_actions: {'source': 'doe:news', 'publisher': 'U.S. Department of Energy (DOE)', 'report': 'DOE newsroom (RSS)', 'report_url': 'https://www.energy.gov/newsroom', 'document_list': 'https://www.energy.gov/rss/newsroom.xml', 'license': 'public'}
+   names policy_actions: {'source': 'federalregister:api', 'publisher': 'Office of the Federal Register (NARA)', 'report': 'Federal Register documents API', 'report_url': 'https://www.federalregister.gov/developers/documentation/api', 'document_list': 'https://www.federalregister.gov/api/v1/documents.json', 'license': 'public'}
+   names policy_actions: {'source': 'nrc:news', 'publisher': 'U.S. Nuclear Regulatory Commission (NRC)', 'report': 'NRC news releases (RSS)', 'report_url': 'https://www.nrc.gov/reading-rm/doc-collections/news/', 'document_list': 'https://www.nrc.gov/public-involve/rss?feed=news', 'license': 'public'}
+   names policy_actions: {'source': 'puct:news', 'publisher': 'Public Utility Commission of Texas (PUCT)', 'report': 'PUCT news releases', 'report_url': 'https://www.puc.texas.gov/agency/resources/pubs/news/', 'document_list': 'https://www.puc.texas.gov/agency/resources/pubs/news/', 'license': 'public'}
+
+8. public rows of tables in license_status, and of the 542
+   rows of the 50 license-needed tables: 5091563
+   public-flag rows: 177000924 | less the license-needed tables: 171909361

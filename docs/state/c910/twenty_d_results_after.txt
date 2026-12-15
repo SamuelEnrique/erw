@@ -1,0 +1,81 @@
+asked on 14 December 2026 | {"answered": 6, "refused": 0, "for the planner": 14, "right_refusals": 0, "usd": 0.0, "questions": 20, "reproduced": 6}
+
+p01 [prices; expect refuse] FOR THE PLANNER | 0.0 s
+  Q: What was the average day-ahead price at CAISO's SP15 hub in 2025 during the solar hours?
+  A: 
+
+p02 [prices; expect refuse] FOR THE PLANNER | 0.0 s
+  Q: What was the median real-time price at ERCOT's North hub in 2025?
+  A: 
+
+p03 [prices; expect refuse] FOR THE PLANNER | 0.0 s
+  Q: What was the average day-ahead price at ERCOT's West hub in the summer of 2025?
+  A: 
+
+p04 [storage; expect refuse] FOR THE PLANNER | 0.0 s
+  Q: How many MW of battery storage are planned in Texas?
+  A: 
+
+p05 [storage; expect refuse] FOR THE PLANNER | 0.0 s
+  Q: How many MW of battery storage with a duration of four hours or more were operating in California in the latest month?
+  A: 
+
+p06 [storage; expect refuse] FOR THE PLANNER | 0.0 s
+  Q: Which state added the most battery storage in 2025 per capita?
+  A: 
+
+p07 [transmission; expect refuse] FOR THE PLANNER | 0.0 s
+  Q: How long did the slowest tenth of solar projects take from interconnection request to commercial operation in ERCOT?
+  A: 
+
+p08 [power; expect unsure] ANSWERED by ercot_reserve_margin | reproduced True | 0.8 s
+  Q: What planning reserve margin does ERCOT's latest Capacity, Demand and Reserves report give for the winter?
+  A: ERCOT's Capacity, Demand and Reserves report posted 19 December 2025, the latest the warehouse holds, gives a planning reserve margin of 22.1% for winter 2026/2027 at the peak load hour (95,388 MW counted against a firm peak load of 78,124 MW), and -21.4% for winter 2030/2031; at the peak net load hour, 28.7% and -18.6%
+
+p09 [power; expect refuse] FOR THE PLANNER | 0.0 s
+  Q: For how many hours was ERCOT under an Energy Emergency Alert in 2025?
+  A: 
+
+p10 [power; expect refuse] FOR THE PLANNER | 0.0 s
+  Q: What share of its wind and solar generation did CAISO curtail in 2025?
+  A: 
+
+p11 [gas; expect unsure] ANSWERED by lng_exports_month | reproduced True | 0.6 s
+  Q: How much liquefied natural gas did the United States export in 2025?
+  A: In 2025 the United States exported 5,509 billion cubic feet of LNG, 15.09 Bcf a day, up 26.1% on 2024 (4,367 billion cubic feet, 11.93 Bcf a day)
+
+p12 [power; expect unsure] ANSWERED by generation_mix | reproduced True | 1.0 s
+  Q: How much electricity did Texas generate from solar in 2025, against wind?
+  A: In 2025, Texas generated 601.0 TWh of electricity (net, all sectors); wind 130.1 TWh (21.7%) and utility-scale solar 66.1 TWh (11.0%), together 196.2 TWh, 32.6% of it. The largest source was natural gas
+
+p13 [prices; expect answer] ANSWERED by ercot_hub_price | reproduced True | 10.0 s
+  Q: What was the gap between the mean day-ahead and the mean real-time price at ERCOT's Houston hub in August 2025?
+  A: Over August 2025, the day-ahead price at ERCOT's Houston hub averaged USD 39.57 per MWh and the real-time price USD 35.72, so day-ahead ran USD 3.86 above real-time
+
+p14 [prices; expect refuse] FOR THE PLANNER | 0.0 s
+  Q: On how many days of 2025 was the day-ahead price at the Southwest Power Pool's North hub above 100 dollars per MWh in any hour?
+  A: 
+
+p15 [prices; expect refuse] FOR THE PLANNER | 0.0 s
+  Q: What did the largest industrial customers pay per kWh for electricity in Texas in 2025?
+  A: 
+
+p16 [transmission; expect refuse] FOR THE PLANNER | 0.0 s
+  Q: How many MW of gas projects active in ERCOT's interconnection queue have posted financial security?
+  A: 
+
+p17 [datacenters; expect unsure] FOR THE PLANNER | 0.0 s
+  Q: How fast did US private spending on data center construction grow in each of the last three years?
+  A: 
+
+p18 [power; expect refuse] FOR THE PLANNER | 0.0 s
+  Q: How much of the large load ERCOT has approved to energize is data centers?
+  A: 
+
+p19 [gas; expect refuse] ANSWERED by gas_storage_week | reproduced True | 0.9 s
+  Q: How much working gas was in storage in the South Central region in the latest week, against the five-year average?
+  A: Working gas in storage in EIA's South Central region was 1,269 billion cubic feet in the week of 2026-12-04, 1.6% below a year before and 3.7% above the five-year average
+
+p20 [prices; expect refuse] ANSWERED by premium_years | reproduced True | 0.8 s
+  Q: How far did the evening price premium at ERCOT's West hub move from 2021 to 2025?
+  A: The Texas evening premium at ERCOT's West hub rose from USD 4.88 per MWh in 2021 to USD 18.64 in 2025, USD 13.77 more (+282.5%)

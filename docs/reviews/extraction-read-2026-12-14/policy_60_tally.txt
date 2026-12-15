@@ -1,0 +1,98 @@
+rows 60; scored (a model's significance, sector and why filled) 50; text seen: {'row': 32, 'row and printed text': 17, 'title only': 11}
+by publisher: {'federalregister:api': 49, 'nrc:news': 5, 'doe:news': 2, 'cpuc:news': 2, 'puct:news': 2}
+by agency: {'FERC': 31, 'NRC': 17, 'DOE': 5, 'CPUC': 2, 'EPA': 2, 'PUCT': 2, 'BLM': 1}
+
+GRADES BY FIELD (who fills it: rule = warehouse/policy/fields.py, model = warehouse/policy/score.py, connector = warehouse/connectors/policy_sources.py)
+field                filled by   ok wrong missed unsupp high low  na
+body                 rule        59     0      1      0    0   0   0
+instrument           rule        47    12      1      0    0   0   0
+action_status        rule        48    11      1      0    0   0   0
+dates                rule        31     2      6      0    0   0  21
+dates_evidence       rule        36     0      0      0    0   0  24
+next_step            rule        35     0      2      0    0   0  23
+next_step_date       rule        34     1      2      0    0   0  23
+next_step_evidence   rule        35     0      0      0    0   0  25
+figure_value         rule        14     0      4      0    0   0  42
+figure_unit          rule        14     0      4      0    0   0  42
+figure_evidence      rule        14     0      0      0    0   0  46
+docket_ids           rule        43     4      0      0    0   0  13
+scope                rule        58     0      2      0    0   0   0
+significance         model       48     0      0      0    2   0  10
+sector               model       46     4      0      0    0   0  10
+why                  model       48     0      0      2    0   0  10
+sector_tags          connector   55     0      0      2    0   0   3
+states               connector   37     1      4      1    0   0  17
+place_words          connector    4     0      2      0    0   0  54
+span_form            rule       ok 34, na 16, cut 5, joined 3, rule_line 2
+
+FAULT CLASSES (a row counts once a class)
+1 a stated date (dates wrong or missed): 8 of 60; of the 39 rows that state or hold a dated step: 8
+     rows: P001 P017 P021 P042 P045 P049 P053 P055
+2 the status (action_status wrong or missed): 12 of 60
+     rows: P004 P010 P014 P028 P030 P032 P035 P037 P046 P049 P057 P059
+3 a stated figure (figure_value wrong, missed or unsupported): 4 of 60; of the 18 rows that state or hold an own figure: 4
+     rows: P041 P045 P047 P048
+4 the sector (a model's; wrong): 4 of 60; of the 50 scored rows: 4
+     rows: P029 P057 P059 P060
+5 the instrument (wrong or missed): 13 of 60
+     rows: P004 P010 P013 P028 P029 P030 P032 P037 P040 P042 P049 P057 P059
+6 the place (states wrong, missed or unsupported): 6 of 60
+     rows: P004 P022 P028 P038 P048 P050
+8 the body (wrong or missed): 1 of 60
+     rows: P004
+9 out of scope, not marked (scope missed): 2 of 60
+     rows: P014 P058
+10 significance above its band (a model's; too_high): 2 of 60; of the 50 scored rows: 2
+     rows: P045 P054
+10b significance below its band (too_low): 0 of 60; of the 50 scored rows: 0
+11 NEW a docket id's form (docket_ids wrong): 4 of 60; of the 47 rows with a docket id: 4
+     rows: P002 P005 P019 P029
+12 NEW an evidence span's form (cut, joined, rule line): 10 of 60; of the 44 rows with an evidence span: 10
+     rows: P011 P025 P026 P035 P036 P037 P042 P051 P053 P054
+13 NEW a word the row's text does not hold (why or sector_tags unsupported): 3 of 60
+     rows: P013 P033 P040
+14 NEW a row never derived (body and instrument missed): 1 of 60
+     rows: P004
+
+CLASS 2 SPLIT: status faults that follow a wrong instrument, and those of their own
+  with the instrument also faulted: 9 (P004 P010 P028 P030 P032 P037 P049 P057 P059); the status alone: 3 (P014 P035 P046)
+
+CLASSES 1 AND 3 BY WHAT THE READER COULD SEE (a date or figure past the first paragraph can be judged missed only where the printed text is held)
+  1 a stated date | row and printed text: 5 faulted of 16 rows that state or hold one (17 rows)
+  1 a stated date | row or title only: 3 faulted of 23 rows that state or hold one (43 rows)
+  3 a stated figure | row and printed text: 4 faulted of 8 rows that state or hold one (17 rows)
+  3 a stated figure | row or title only: 0 faulted of 10 rows that state or hold one (43 rows)
+
+CLEAN ROWS: clean on every field 25 of 60; clean on every field and every span's form 20 of 60
+  clean on the rule fields (fields.py): 31 of 60
+  clean on the model fields (score.py), scored rows only: 42 of 50
+  clean on the connector fields: 52 of 60
+  clean on every field, scored rows: 20 of 50; unscored rows: 5 of 10
+
+CLASSES BY PUBLISHER (source) AND BY AGENCY (faulted rows of rows)
+  source cpuc:news (2 rows; clean 1): 2 the status: 1
+  source doe:news (2 rows; clean 0): 2 the status: 1; 5 the instrument: 2; 6 the place: 1; 13 a word the row's text does not hold: 1
+  source federalregister:api (49 rows; clean 23): 1 a stated date: 8; 2 the status: 7; 3 a stated figure: 4; 4 the sector: 1; 5 the instrument: 7; 6 the place: 5; 8 the body: 1; 9 out of scope, not marked: 1; 10 significance above its band: 2; 11 a docket id's form: 4; 12 an evidence span's form: 10; 13 a word the row's text does not hold: 1; 14 a row never derived: 1
+  source nrc:news (5 rows; clean 1): 2 the status: 3; 4 the sector: 2; 5 the instrument: 3; 9 out of scope, not marked: 1
+  source puct:news (2 rows; clean 0): 4 the sector: 1; 5 the instrument: 1; 13 a word the row's text does not hold: 1
+  agency BLM (1 rows; clean 0): 2 the status: 1; 5 the instrument: 1; 6 the place: 1; 8 the body: 1; 14 a row never derived: 1
+  agency CPUC (2 rows; clean 1): 2 the status: 1
+  agency DOE (5 rows; clean 0): 1 a stated date: 1; 2 the status: 2; 5 the instrument: 2; 6 the place: 1; 9 out of scope, not marked: 1; 11 a docket id's form: 1; 13 a word the row's text does not hold: 1
+  agency EPA (2 rows; clean 0): 6 the place: 1; 13 a word the row's text does not hold: 1
+  agency FERC (31 rows; clean 17): 1 a stated date: 5; 2 the status: 4; 3 a stated figure: 4; 5 the instrument: 3; 6 the place: 3; 10 significance above its band: 2; 12 an evidence span's form: 9
+  agency NRC (17 rows; clean 7): 1 a stated date: 2; 2 the status: 4; 4 the sector: 3; 5 the instrument: 6; 9 out of scope, not marked: 1; 11 a docket id's form: 3; 12 an evidence span's form: 1
+  agency PUCT (2 rows; clean 0): 4 the sector: 1; 5 the instrument: 1; 13 a word the row's text does not hold: 1
+
+ROWS WITH THE MOST FAULTED FIELDS
+  P004 federalregister:2026-25260 BLM faults 4: body=missed, instrument=missed, action_status=missed, states=missed
+  P045 federalregister:2026-19907 FERC faults 4: dates=missed, figure_value=missed, figure_unit=missed, significance=too_high
+  P048 federalregister:2026-19582 FERC faults 4: figure_value=missed, figure_unit=missed, states=missed, place_words=missed
+  P049 federalregister:2026-19446 FERC faults 4: instrument=wrong, action_status=wrong, dates=missed, next_step_date=wrong
+  P013 doe:3071d3c77ffb DOE faults 3: instrument=wrong, why=unsupported, sector_tags=unsupported
+  P017 federalregister:2026-22723 FERC faults 3: dates=missed, next_step=missed, next_step_date=missed
+  P028 doe:24e5dd11b236 DOE faults 3: instrument=wrong, action_status=wrong, states=unsupported
+  P029 federalregister:2026-21587 NRC faults 3: instrument=wrong, docket_ids=wrong, sector=wrong
+  P037 federalregister:2026-20577 FERC faults 3: instrument=wrong, action_status=wrong, span_form=rule_line
+  P042 federalregister:2026-20345 NRC faults 3: instrument=wrong, dates=missed, span_form=cut
+  P055 federalregister:2026-18640 FERC faults 3: dates=missed, next_step=missed, next_step_date=missed
+  P057 nrc:c45a59f98aa1 NRC faults 3: instrument=wrong, action_status=wrong, sector=wrong

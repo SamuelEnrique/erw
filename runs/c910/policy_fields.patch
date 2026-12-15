@@ -1,0 +1,132 @@
+--- a/warehouse/policy/fields.py
++++ b/warehouse/policy/fields.py
+@@ -97,7 +97,8 @@
+             continue
+         break
+     b = j + m.end() if m else min(len(text), j + 400)
+-    return re.sub(r"\s+", " ", text[a:b]).strip()
++    # chain 910: a footnote's rule line, and the marks before it, are no part of the sentence
++    return re.sub(r"(?:\s*\\\d+\\)*\s*-{5,}\s*$", "", re.sub(r"\s+", " ", text[a:b]).strip()).strip()
+ 
+ 
+ def iso(m):
+@@ -131,24 +132,32 @@
+     # a release that it extends, renews, grants or issues a licence is an order's, that it approves or expands an
+     # authority an approval's (the release title is read; `^` is the title's start)
+     ("meeting", re.compile(r"^(?:media advisory: )?(?:[a-z.&']+ ){1,3}(?:to|will) (?:brief|discuss|hold|host)\b")),
+-    ("order", re.compile(r"^(?:media advisory: )?(?:[a-z.&']+ ){1,3}(?:extends|renews|grants\b|issues\b.{0,50}\b(?:licen[cs]es?|permits?|approvals?|orders?|authorizations?))")),
++    # chain 910: "NRC Schedules Public Outreach to Discuss ..." (four words stand before "to discuss")
++    ("meeting", re.compile(r"^(?:media advisory: )?(?:[a-z.&']+ ){1,3}schedules\b.{0,60}\b(?:meetings?|outreach|open house|hearings?|webinars?|workshops?)\b")),
++    ("order", re.compile(r"^(?:media advisory: )?(?:[a-z.&']+ ){1,3}(?:extends|renews|grants\b|licenses\b|authorizes\b|issues\b.{0,50}\b(?:licen[cs]es?|permits?|approvals?|orders?|authorizations?))")),
+     ("approval", re.compile(r"^(?:media advisory: )?(?:[a-z.&']+ ){1,3}(?:approves|expands)\b")),
+     ("lease_sale", re.compile(r"\blease sale\b|\bnotice of sale\b")),
+     ("guidance", re.compile(r"\bpolicy statement\b|\bguidance\b|\bregulatory guide\b|\bdraft guide\b|\btrial guide\b|\bstaff guidance\b")),
+     # session 3140 (the fresh audit): an agency's order on a petition is an order, not the petition
+     ("order", re.compile(r"\bemergency orders?\b|\bauthorization for continued project operation\b|;\s*exemption\s*$|\bexemption\b.*\bissuance\b|\border no\.|\border on petition\b|;\s*order\b(?! imposing procedures)")),
++    # chain 910: "Issuance of Multiple Exemptions", "...; Exemptions" with "Notice; issuance.", and a construction permit
++    # issued ("...; Construction Permit and Record of Decision", "Notice; issuance.") are orders too
++    ("order", re.compile(r"\bissuance of (?:multiple )?exemptions\b|;\s*exemptions\s*;\s*notice; issuance\b"
++                         r"|\bconstruction permit(?: and record of decision)?\s*;\s*notice; issuance\b")),
+     # an application the Commission has accepted or that was tendered is an application, whatever else its title says
+     ("application", re.compile(r"\bapplication (?:accepted|tendered)\b|\bnotice of (?:intent to file )?(?:license )?application\b")),
+     # session 3153: after an accepted or tendered application, which a procedural schedule may accompany
+-    ("notice", re.compile(r"\bform \d+\b|\binformation collection\b|\binterrogatories\b|\bprocedural schedule\b")),
++    ("notice", re.compile(r"\bform \d+\b|\binformation collection\b|\binterrogatories\b|\bprocedural schedule\b"
++                          # chain 910: a certifying agency's deadline and a licensee's failure to file are notices
++                          r"|\breasonable period of time\b|\bfailure to file\b")),
+     # session 3140: a scoping period is a review step even where its notice also names its sessions
+     ("environmental_review", re.compile(r"\bscoping period\b")),
+     # session 3140: a hearing's notice, a technical conference, an open house and meetings (plural) are meetings
+-    ("meeting", re.compile(r"\bscoping sessions?\b|\bpublic (?:meeting|forum|hearing)s?\b|\bmeetings?\b|\bto hold\b.*\bhearing\b|\bnotice of hearing\b|\bconference\b|\bopen house\b")),
++    ("meeting", re.compile(r"\bscoping (?:comment )?sessions?\b|\bsite review\b|\bpublic (?:meeting|forum|hearing)s?\b|\bmeetings?\b|\bto hold\b.*\bhearing\b|\bnotice of hearing\b|\bconference\b|\bopen house\b")),
+     ("environmental_review", re.compile(r"\benvironmental (?:assessment|impact statement|review)\b|\bscoping period\b|\bfinding of no significant impact\b|\benvironmental issues\b")),
+     # session 3140: an agency proposing or issuing a general permit (EPA's NPDES permits) grants an approval
+     ("approval", re.compile(r"\bgeneral permit\b|\bpermit (?:issuance|reissuance)\b|\breissuance of\b[^;]{0,60}\bpermit\b")),
+-    ("application", re.compile(r"\bapplications?\b|\brequest (?:under|for)\b|\bnotice of request\b|\bnotice; receipt\b|\bamendment request\b|\bpetition for\b")),
++    ("application", re.compile(r"\bapplications?\b|\brequest (?:under|for)\b(?! comments?\b)|\bnotice of request\b|\bnotice; receipt\b|\bamendment request\b|\bpetition for\b")),
+     ("approval", re.compile(r"\bapproval\b|\bapproving\b|\bapproves?\b|\bclean data determination\b")),
+     ("decision", re.compile(r"\bdecisions? on\b")),
+     ("award", re.compile(r"\bfunding\b|\bgrants?\b|\bawards?\b|\bselects?\b|\bselected\b|\binvestments?\b")),
+@@ -187,7 +196,11 @@
+     # session 3060, on the whole table: a reinstatement of a terminated lease, a land order's "withdrawal" of land from
+     # entry, a meeting on a termination plan and a request ("motion to vacate", "partial vacatur" asked for) are not
+     # an action withdrawn or vacated; a termination still proposed is proposed
+-    if re.search(r"\bproposed termination\b", hay):
++    # chain 910: a meeting or session called off is withdrawn; a termination the Commission has opened for comment
++    # ("Notice of Termination of License ... by Implied Surrender and Soliciting Comments") is still proposed
++    if re.search(r"\bcancell?ation\b|\bcancell?ed\b", hay):
++        return "withdrawn"
++    if re.search(r"\bproposed termination\b|\btermination of license\b.*\bsoliciting\b", hay):
+         return "proposed"
+     if inst != "meeting" and not re.search(r"\breinstatement\b|\bpublic land order\b|\barea withdrawal\b", hay) and re.search(
+             r"\bwithdraw(?:al|n|s)?\b|\bterminat(?:ion|ed|es|e)\b", hay):
+@@ -231,7 +244,14 @@
+ # start (or the date before it in the same sentence) and the date.
+ CLAUSE_RULES = [
+     # session 3141: a schedule may write its dates after two hyphens ("Issuance of EA--August 21, 2026")
+-    ("review_due", re.compile(r"issuance of (?:the )?(?:ea|eis|final eis|environmental assessment)[\s:-]*$|notice of availability of the (?:final )?eis[\s:-]*$", re.I)),
++    ("review_due", re.compile(r"issuance of (?:the )?(?:ea|eis|final eis|environmental assessment)[\s:-]*$|notice of availability of the (?:final )?eis[\s:-]*$"
++                              # chain 910: a schedule's line "Issuance of Notice of Availability of the draft supplemental EIS"
++                              r"|issuance of (?:the )?notice of availability (?:of|for) the (?:draft |final )?(?:supplemental )?eis[\s:-]*$", re.I)),
++    # chain 910: "Commission staff plans to issue an EA by December 15, 2026" (not the date a revised schedule replaces:
++    # "a Notice of Intent that informed the public that Commission staff plans to issue an ... (EA) by")
++    ("review_due", re.compile(r"^(?!.*\binformed the public\b).*\bissue an? (?:ea|eis|environmental assessment)\b[^.]{0,40}\bby\s*$", re.I)),
++    # chain 910: a schedule's "Issuance of Final Order--June 17, 2027", "Issuance of the License Order--October 21, 2027"
++    ("decision_due", re.compile(r"issuance of (?:the )?(?:final|license) order[\s:-]*$", re.I)),
+     ("decision_due", re.compile(r"decision deadline\W*(?:\\\d+\\)?[\s:-]*$", re.I)),
+     # session 3141: a court petition's deadline ("A petition for review ... shall be filed ... no later than")
+     ("review_petition_due", re.compile(r"\bpetitions? for (?:judicial )?review\b.{0,200}(?:no later than|by|before)\s*$", re.I)),
+@@ -347,6 +367,13 @@
+             if ("effective", d) not in seen:
+                 seen.add(("effective", d))
+                 out.append(("effective", d, _sentence_at(text, m.start(), m.end())))
++    # chain 910: a permit "immediately effective ... was issued on September 28, 2026"
++    m = re.search(rf"\bimmediately\s+effective\b[^.]{{0,80}}\bissued\s+on\s+((?:{MONTHS})\s+\d{{1,2}},\s+20\d\d)", text)
++    if m:
++        d = iso(DATE.search(m.group(1)))
++        if ("effective", d) not in seen:
++            seen.add(("effective", d))
++            out.append(("effective", d, _sentence_at(text, m.start(), m.end())))
+     for field, kind in (("effective_on", "effective"), ("comments_close_on", "comments_due")):
+         d = (record or {}).get(field)
+         if d and (kind, d) not in seen:
+@@ -373,9 +400,10 @@
+     # session 3126: "$100 million," keeps its scale (the guard against a cut number stood after the scale as well)
+     r"\$\s?(?P<usd>\d[\d,]*(?:\.\d+)?)(?:\s*(?P<scale>thousand|million|billion)\b|(?![\d,]))"
+     r"|(?P<num>\d[\d,]*(?:\.\d+)?)[\s-]?(?P<unit>megawatts?|MW|gigawatts?|GW|kilowatts?|kW|MWh|megawatt-hours|kilovolts?|kV|"
+-    r"dekatherms per day|Dth/d|Bcf/d|billion cubic feet per day|MMcf/d|million cubic feet per day)\b", re.I)
++    r"dekatherms/day|Dth/day|dekatherms per day|Dth/d|Bcf/d|billion cubic feet per day|MMcf/d|million cubic feet per day)\b", re.I)
+ UNIT_OF = {"megawatt": "MW", "mw": "MW", "gigawatt": "GW", "gw": "GW", "kilowatt": "kW", "kw": "kW", "mwh": "MWh",
+            "megawatt-hours": "MWh", "kilovolt": "kV", "kv": "kV", "dekatherms per day": "Dth/d", "dth/d": "Dth/d",
++           "dekatherms/day": "Dth/d", "dth/day": "Dth/d",   # chain 910: "536,903 dekatherms/day (Dth/day)"
+            "bcf/d": "Bcf/d", "billion cubic feet per day": "Bcf/d", "mmcf/d": "MMcf/d", "million cubic feet per day": "MMcf/d"}
+ 
+ 
+@@ -465,7 +493,9 @@
+ UNIT_RANK = {"MW": 0, "GW": 0, "kW": 0, "MWh": 0, "Dth/d": 0, "Bcf/d": 0, "MMcf/d": 0, "kV": 1, "USD": 2}
+ 
+ 
+-DOCKET_HEAD = re.compile(r"\b(?:Docket\s+(?:ID\s+)?Nos?\.|Project\s+Nos?\.|SATS\s+No\.|Docket\s+ID|Docket)\s*", re.I)
++# chain 910: "OE Docket No. EA-243-E" and "ASLBP No. 27-998-01-SP-BD01" kept their labels
++DOCKET_HEAD = re.compile(r"\b(?:(?:OE\s+)?Docket\s+(?:ID\s+)?Nos?\.|Project\s+Nos?\.|SATS\s+No\.|ASLBP\s+No\.|(?:OE\s+)?Docket\s+ID|"
++                         r"(?:OE\s+)?Docket)\s*", re.I)
+ 
+ 
+ def docket_ids(docket):
+@@ -473,12 +503,16 @@
+     "Docket Nos. 50-616 and 50-617" are both "50-616;50-617"."""
+     out = []
+     for part in (docket or "").split(";"):
++        if re.match(r"\s*CEQ ID\b", part, re.I):
++            continue   # chain 910: the identifier of an environmental review, not a docket
+         part = DOCKET_HEAD.sub("", part.strip())
+         for x in re.split(r"\s*(?:,|&|\band\b)\s*", part):
+             x = x.strip().strip(".").upper()
+             if not x or not re.search(r"\d", x):
+                 continue
+             x = re.sub(r"^0+(\d{2,3}-\d)", r"\1", x)
++            if re.fullmatch(r"\d{1,3}", x) and out and re.match(r"\d{2,3}-\d", out[-1]):
++                x = out[-1].split("-")[0] + "-" + x   # chain 910: "50-445 and 446"
+             if x not in out:
+                 out.append(x)
+     return ";".join(out)

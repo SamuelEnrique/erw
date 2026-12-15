@@ -1,0 +1,81 @@
+asked on 14 December 2026 | {"answered": 4, "refused": 6, "for the planner": 10, "right_refusals": 5, "usd": 0.0, "questions": 20, "reproduced": 4}
+
+e01 [power; expect refuse] FOR THE PLANNER | 0.1 s
+  Q: How many MW of solar have begun operating in Texas since 2023?
+  A: 
+
+e02 [power; expect refuse] FOR THE PLANNER | 0.0 s
+  Q: How many MW of natural gas generators began operating in Texas in 2025, against the MW that retired?
+  A: 
+
+e03 [power; expect refuse] REFUSED | 0.0 s
+  Q: How many MW of wind began operating in the United States in 2025, against 2024?
+  A: The warehouse holds no table that answers this question as it is asked. Not held: the question names more than one year; this answer reads the generators that began operating in one.
+
+e04 [power; expect unsure] FOR THE PLANNER | 0.0 s
+  Q: How many solar generators began operating in California in 2025, and how large was the largest?
+  A: 
+
+e05 [prices; expect refuse] REFUSED | 9.9 s
+  Q: What was the highest real-time price at ERCOT's Houston hub in each month of 2025?
+  A: The warehouse holds no table that answers this question as it is asked. Not held: the question asks for "each month"; this answer gives one period's figures (a month or a year), not a figure for each part of it.
+
+e06 [prices; expect refuse] REFUSED | 10.0 s
+  Q: What was the second-highest real-time price at ERCOT's hub average in 2025?
+  A: The warehouse holds no table that answers this question as it is asked. Not held: the question asks for "second-highest"; this answer holds a period's highest price and its time, and no other rank.
+
+e07 [prices; expect refuse] FOR THE PLANNER | 0.0 s
+  Q: How many times did the real-time price at ERCOT's hub average reach the price cap in 2025?
+  A: 
+
+e08 [prices; expect refuse] FOR THE PLANNER | 0.0 s
+  Q: What was the highest day-ahead price at the Southwest Power Pool's South hub in 2025, against CAISO's SP15 hub?
+  A: 
+
+e09 [storage; expect refuse] REFUSED | 0.0 s
+  Q: In how many of the last twelve months did a 4-hour battery in ERCOT earn more than a 2-hour battery?
+  A: The warehouse holds no table that answers this question as it is asked. Not held: the question names more than one duration; this answer reads one battery, of 2, 4 or 8 hours.
+
+e10 [storage; expect refuse] FOR THE PLANNER | 0.0 s
+  Q: In how many of the last twelve months did a 2-hour battery in ERCOT earn less than 3,000 dollars per MW from energy alone?
+  A: 
+
+e11 [storage; expect answer] REFUSED | 0.1 s
+  Q: In how many of the last 24 months did a 2-hour battery in CAISO earn at least 4,000 dollars per MW?
+  A: The warehouse holds no table that answers this question as it is asked. Not held: the 24 months ending with October 2026, the latest whole month held, are not all whole: April 2025 is held for 27 of its 30 days; a month's revenue is the sum over its held days and is not scaled up.
+
+e12 [transmission; expect answer] ANSWERED by queue_outcomes | reproduced True | 1.3 s
+  Q: What share of the battery projects that entered ERCOT's interconnection queue in 2021 are still active?
+  A: Of the 159 battery projects that entered ERCOT's interconnection queue in 2021, 9.4% had reached operation by the end of 2025, 10.7% had withdrawn and 79.9% were still active or suspended (Berkeley Lab's Queued Up file)
+
+e13 [transmission; expect unsure] ANSWERED by queue_outcomes | reproduced True | 1.1 s
+  Q: What share of the MW that entered CAISO's interconnection queue in 2020 has reached operation?
+  A: Of the 64,099 MW of projects that entered CAISO's interconnection queue in 2020, 0.2% had reached operation by the end of 2025, 72.8% had withdrawn and 27.0% were still active or suspended, by MW; by count, 2.6%, 69.9% and 27.5% of 153 projects (Berkeley Lab's Queued Up file)
+
+e14 [transmission; expect refuse] FOR THE PLANNER | 0.0 s
+  Q: How long did the solar projects that entered CAISO's interconnection queue in 2019 and withdrew stay in the queue?
+  A: 
+
+e15 [power; expect unsure] ANSWERED by curtailment_year | reproduced True | 1.4 s
+  Q: How many MWh of wind did the Southwest Power Pool curtail in each month of 2025, against CAISO?
+  A: In each month of 2025, the Southwest Power Pool curtailed wind: from 279,149 MWh in 2025-08 to 2,381,248 MWh in 2025-03, 13,389,378 MWh over the year; In each month of 2025, CAISO curtailed wind: from 4,443 MWh in 2025-11 to 68,841 MWh in 2025-05, 283,305 MWh over the year
+
+e16 [power; expect unsure] ANSWERED by curtailment_year | reproduced True | 0.6 s
+  Q: In which month of 2025 did CAISO curtail the most solar, and how many MWh?
+  A: In 2025, CAISO curtailed 3,482,323 MWh of solar, up 9.1% from 3,192,600 MWh in 2024; the most in a month was 857,177 MWh, in 2025-03
+
+e17 [prices; expect refuse] REFUSED | 0.0 s
+  Q: What was the average day-ahead price at CAISO's SP15 hub in 2025, against 2024?
+  A: The warehouse holds no table that answers this question as it is asked. Not held: the question names more than one year; this answer reads one.
+
+e18 [prices; expect refuse] FOR THE PLANNER | 0.0 s
+  Q: What was the average real-time price at CAISO's NP15 hub in 2025?
+  A: 
+
+e19 [storage; expect unsure] FOR THE PLANNER | 0.0 s
+  Q: How many MW of battery storage were added in ERCOT in 2025, against CAISO?
+  A: 
+
+e20 [storage; expect refuse] FOR THE PLANNER | 0.0 s
+  Q: How many MW of battery storage were operating in Harris County, Texas, in the latest month?
+  A: 

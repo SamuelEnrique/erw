@@ -1,0 +1,13 @@
+ok    queue_mw | How many projects, and how many MW, are active in ERCOT's interconnection queue?
+      1,639 projects, 430.2 GW in all, were active in ERCOT's interconnection queue, in ERCOT's queue report read on 2026-12-07
+ok    retail_power | What did residential customers pay per kWh for electricity in Texas in 2025?
+      In 2025, residential customers in Texas paid an average 15.40 cents per kWh (USD 154.0 per MWh), on 170.46 million MWh sold to 12,794,150 customer accounts on average
+ok    capacity_by_technology | How many MW of solar generators were operating in Texas in the latest month EIA-860M lists?
+      In October 2026, 35,079 MW of solar generating capacity (nameplate) was operating in Texas, 266 generators EIA-860M lists; 35,091 MW net in summer
+ok    premium_years_count | In how many of the last five whole years was the Texas evening premium above 10 dollars per MWh?
+      The Texas evening premium at ERCOT's bus average was above USD 10.00 per MWh in 2 of the 5 whole years from 2021 to 2025: 2022, 2025
+ok    spot_price_years | What did Henry Hub average in each of the last five whole years, and what was the largest change from one year to the next?
+      Henry Hub natural gas averaged USD 3.52 per MMBtu in 2025, the latest of the whole years 2021 to 2025; the largest change from one year to the next was a fall of USD 3.91 (60.7%) from 2022 to 2023
+ok    queue_outcomes | Of the projects that have left ERCOT's interconnection queue, what share reached operation and what share withdrew?
+      Of the 1,771 projects that had left ERCOT's interconnection queue by the end of 2025, 34.6% had reached operation and 65.4% had withdrawn (Berkeley Lab's Queued Up file)
+faults: 0
