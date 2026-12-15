@@ -4,7 +4,7 @@ For Samuel. Short bullets. Kept current; the state now is first, then each part 
 
 **Nothing landed. Nothing was sent. No model API was called: USD 0. Everything is on branches** (`wip/c910-notes`, `wip/c910-research`, `wip/c910-research-land`, `wip/c910-extraction`). No page a visitor sees changed and no table was written.
 
-## Since 10:26 UTC 15 December (02:26 PST): the third sitting, newest first (last line written 14:44 UTC)
+## Since 10:26 UTC 15 December (02:26 PST): the third sitting, newest first (last line written 20:05 UTC)
 
 Started on your word of 02:15 PST. Still nothing landed by this window, nothing sent, USD 0.
 
@@ -18,9 +18,10 @@ Started on your word of 02:15 PST. Still nothing landed by this window, nothing 
   - 7 with no answer.
   - Of 6 to refuse, 4 by name.
   - Next: these, then the set asked again.
-- **Row C910-48 is not written yet.** Its 21 picks are ready on this machine but not pushed.
-  - The first test run on the landing branch caught a fault only that branch can show. The new size answer leaned on a C910-8 name; it is mended on both branches, and no figure changed.
-  - The second run was stopped at 75% by Claude Code because the laptop was low on memory. It had no failure so far. I did not restart it unattended; it waits for a fresh window or your word.
+- **Row C910-48 written for chain 900** (20:05 UTC, a fresh window): `wip/c910-research-land-no8` at `af125c3d6`, the thirteenth thirty and its mends.
+  - Its 127 test files run in seven batches of about 20, nothing else running: 954 passed, 0 failed.
+  - The first run on the landing branch had caught a fault only that branch can show (the size answer leaned on a C910-8 name); mended on both branches, no figure changed.
+  - Freeze check 0, no em dash, trial merge with main clean.
 
 - **The thirteenth thirty asked again: 20 of 24 as asked, 6 of 6 refusals by name** (14:34 UTC, research branch, no model). At its first asking (13:13 UTC) it was 5 as asked, 5 wrong and 12 with no answer, and 4 refusals by name. The 4 others are refused by name as not held:
   - the battery model at ERCOT's West hub;
