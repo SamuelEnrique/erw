@@ -1,0 +1,4 @@
+iso:caiso 2025-12: battery_operating_mw 15777.3000 | 5 duration buckets sum to 15777.3000 | match
+months held for iso:caiso: 2015-01 to 2026-10
+iso:ercot 2025-12: battery_operating_mw 13909.3000 | 5 duration buckets sum to 13909.3000 | match
+months held for iso:ercot: 2015-01 to 2026-10

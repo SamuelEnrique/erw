@@ -1,0 +1,7 @@
+# session 23084: ld05 and neighbours (the gap between two sides named next to each other)
+How wide was the gap between the average day-ahead prices at ERCOT's Houston and West hubs in 2025?
+What was the difference between the average real-time prices at ERCOT's North and South hubs in 2024?
+What was the gap between day-ahead and real-time prices at ERCOT's North hub in 2025?
+What was the difference between CAISO and ERCOT battery capacity at the end of 2025?
+What was the spread between the average day-ahead prices at ERCOT's North hub and its West hub in 2025?
+How wide was the gap between the average day-ahead prices at ERCOT's Houston hub in 2025?
