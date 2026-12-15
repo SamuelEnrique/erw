@@ -1,0 +1,5 @@
+355c355
+< thirty_j_c910.json:lb07	none (none)	How far did the ten-year Treasury yield move over 2025?
+---
+> thirty_j_c910.json:lb07	treasury_yield_year	How far did the ten-year Treasury yield move over 2025?
+questions read: 590
