@@ -646,3 +646,63 @@ The questions are in `questions_k.md`, committed before any table was opened for
   - q165 (winter homes), q162 (diesel), q171 (nuclear units) and q177 (Texas by hour): one reader, or professionals only.
   - q164 (the gallon against the kWh): outsiders stopped, but whether the gallon or the kilowatt-hour rose more depends on the start year (from 2001 to 2025, the gallon rose more from 12 start years, the kilowatt-hour from 13), so it is not offered.
 - **Not sent to the panel:** the other answers, for the reasons in the table.
+
+## Part L: the 20 answers (q181 to q200)
+
+The questions are in `questions_l.md`, committed before any table was opened for them. Route 1 is `answers/build_l.py`. Route 2 is `count_csv_l.py`, which recounted 89 figures with the csv module before the round (0 differ) and 137 after q183 was extended (0 differ). Route 2 found one route 1 fault before the round: q200 compared a full timestamp with a bare date and left out 8 December; mended. Seventeen were answered and three refused by name: q182 (premium gasoline is not held), q185 (the degree days end on 21 October) and q195 (gasoline exports are not held). The nine for the panel were chosen before the round (`batch10.md`, registered in `preregistered_y10.md`). The answers were read in round Y10 (`docs/reviews/yearend-2026-12-15/round_y10.md`).
+
+| Q | Finding, short | Q | C | B | P | O | T | To panel? | Panel (Y10) |
+|---|---|---|---|---|---|---|---|---|---|
+| q181 | regular gasoline fell 11 weeks in a row to the week of 7 December, $4.48 to $3.46 (101 cents, 22.6%); the longest run 24 weeks (1995); runs of 11 or more: 15 since 1990 | y | y | part | y | y | y | no: it is the negative control's own fact (T5) | |
+| q182 | refused: premium gasoline is not held | | | | | | | | |
+| q183 | homes paid $162 billion for electricity January to July 2026, the most of the 26 years held from 2001; +59% on 2017, gasoline +50%; the race turns on the start year | y | y | y | y | y | part | yes | T8: **R0 survives**, R4 3 of 3, 8 of 9 stops; mended to the bill's level and climb |
+| q184 | businesses' electricity, 2021 to 2026 (January to September): NE +91%, WY +75%, OR +74%, ND +70%, VA +54%; the US +18%; TX added most | part | n | part | n | part | part | yes | T10: dead for the public (no outsider stopped); **every professional stopped in every draw, six pass-ons: for the trade** |
+| q185 | refused: the degree days end on 21 October | | | | | | | | |
+| q186 | propane stocks 100.4 million barrels (week to 4 December), 2nd of 34 years | part | n | n | n | y | y | no: a stock level, nothing moved | |
+| q187 | the US used no record of natural gas in 2026: January's 3,919 TBtu ranks 2 of 644 months | part | n | n | n | y | n | no: the answer is no | |
+| q188 | Sunday the quietest day of 2025 (-6.1% on the average weekday), Tuesday the busiest | y | y | part | y | y | n | no: no reason now | |
+| q189 | 2025 capacity factors: nuclear 93%, coal 50%, gas 41%, wind 34%, utility solar 25% | part | part | y | n | part | n | yes | T4: dead, no reader stopped |
+| q190 | the biggest plant: Grand Coulee (WA) 6,809 MW, then Vogtle 4,658 | y | n | part | n | y | n | no: a curiosity | |
+| q191 | nuclear's share of each state's power, 2025: NH 57%, SC 55%, IL 51%; 23 of 51 none; the US 17.7% | y | n | part | n | y | n | yes | T12: dead, no reader stopped |
+| q192 | rooftops 22% of US solar power January to September 2026, from 35% in 2016 | y | n | y | n | y | n | yes | T7: dead, no reader stopped |
+| q193 | Texas's grid batteries charge most at 10:00 Central (-4.3 GW) and give most at 20:00 (4.7 GW) | part | n | y | n | y | part | yes | T1: dead for the public; five of six professionals stopped, three pass-ons: for the trade, weaker |
+| q194 | imported crude 37% of what US refineries ran in 2026 (net of exports 12%); in 2016 49% and 46% | y | n | y | n | part | n | yes | T11: dead, no reader stopped |
+| q195 | refused: gasoline exports are not held | | | | | | | | |
+| q196 | crude exports 4.20 million barrels a day in 2026, 2nd of 17 years (2023 4.21) | part | n | n | n | y | n | no: not a record | |
+| q197 | the clocks' change did not move the evening peak: 19:00 Eastern before and after | y | part | n | y | y | n | no: a null result | |
+| q198 | 1 to 13 December 2026 used 6.8% less electricity than in 2025 | y | part | part | y | y | y | no: the table holds no temperature, so it cannot say why | |
+| q199 | no new nuclear reactor under construction (EIA's list): five planned, 4,968 MW, the first Kemmerer in 2030 | y | n | y | n | y | part | yes | T6: dead (professionals only; every one faulted what the list leaves out) |
+| q200 | Henry Hub $2.88 on 1 to 8 December 2026 against $5.01 (-43%) | part | n | part | n | y | y | yes | T3: dead (professionals only; the window is a cold-snap week) |
+
+## The findings kept from Part L: one, filmed, and two for the trade
+
+**L1. Homes' electricity bill, the most since at least 2001 (q183, mended).**
+- **Finding:** From January to July 2026, American homes paid $162 billion for electricity, the most in those months of any of the 26 years held, from 2001. The bill rose in 22 of the 25 years since 2001. It is 59% more than in 2017: homes used 12% more electricity, at an average price 42% higher.
+- **The one number:** $162 billion.
+- **Why now:** the year's end; January to July 2026 are the newest months for which both the gasoline table and the electricity tables are whole, and the bills are this year's.
+- **Source line:** "Source: EIA, monthly retail sales of electricity (Form EIA-861M): residential sales times the residential average price, US, January to July of each year 2001 to 2026, via ERW (eia_retail_sales_monthly, eia_retail_electricity_prices). Dollars of each year."
+- **Be careful about:**
+  - Dollars of each year: no price index is held, so nothing is adjusted for inflation. The post must not call it a "real" rise.
+  - A national total, not one home's bill. Two outsiders read "59%" as their own bill (O d1, O d2). Part E's household bill (q48) is the per-home figure; this is the country's.
+  - **The race with gasoline is not offered alone.** From 2017 homes' electricity rose 59% and the country's gasoline bill 50%, but from 2020 and from 2025 gasoline rose more: electricity rose more from 7 of the 9 start years 2017 to 2025. If Samuel uses it, it is "since 2017", with gasoline's peak in 2022 ($327 billion) beside it.
+  - The gasoline figure is the whole country's (homes and businesses) at the price of regular, a floor.
+  - January to July only: the gasoline table ends in July 2026. The electricity tables run to September, but the bill is given for the same months as round Y10's post.
+- **Readers:** round Y10, T8 survives R0 (all three draw-1 readers stopped and said what it means), R4 3 of 3, 8 of 9 stops, two pass-ons (both outsiders: "to coworkers in the break room when someone complains about their electric bill", O d2).
+- **Stills and films:**
+  - `homebill_run`: every year from 2001, the bill climbing to $162 billion, with 2001 and 2017 marked.
+  - `homebill_bars`: 2001, 2017 and 2026, with "it rose in 22 of the 25 years after 2001" and "since 2017: use +12%, average price +42%".
+- **The map: none.** Measures proposed:
+  1. each state's homes' bill, January to July 2026, against 2017;
+  2. each state's average residential price, 2026 against 2017;
+  3. each state's homes' electricity use, 2026 against 2017.
+  None is drawn. The finding is the national total and its climb; a state map would split the one number into 51 and is not what the readers stopped for. Measures 2 and 3 together would show where the price, not the use, drove the bill: a candidate for a later part.
+
+**L2 (for the trade). Businesses' electricity by state (q184).** From 2021 to 2026, January to September, commercial-sector sales rose 91% in Nebraska, 75% in Wyoming, 74% in Oregon, 70% in North Dakota and 54% in Virginia; the US 18%. Texas added the most (31.4 million MWh). Every professional stopped in every draw, with six pass-ons. **Be careful about:** "businesses" was the commercial sector alone, and data centres can be counted under either sector. With industry added the rises are smaller: Nebraska +38%, Oregon +31%, Wyoming +16%, North Dakota +41%, Virginia +32%, the US +13% (`runs/c920/faults_y10.out`). Virginia's industrial sales fell 32% as its commercial rose 54%. If used, both figures go side by side. No films.
+
+**L3 (for the trade, weaker). Texas's grid batteries by hour (q193).** In 2026 to 14 December, ERCOT's batteries charged most at 10:00 Central (4.3 GW on average) and gave most at 20:00 (4.7 GW). Of the charging, 80% fell in the hours 8 am to 5 pm and 46% from 9 am to noon; 19% from midnight to 7 am. Five of six professionals stopped, three pass-ons. "Mostly in the late morning" stretched one hour: if used, "mostly by day, most of all from 9 am to noon". No films.
+
+**Dead in Part L.**
+- **Failed the panel:**
+  - q189 (capacity factors), q192 (rooftops), q194 (imported crude) and q191 (nuclear by state): no reader stopped.
+  - q199 (no reactor being built) and q200 (Henry Hub): professionals only, and each with a fault the tables bear out or cannot settle.
+- **Not sent to the panel:** q181 (the negative control's own fact; plainly worded it would read "Regular gasoline has fallen 11 weeks in a row, from $4.48 to $3.46 a gallon": offered to Samuel as a line, not filmed, since a run of 11 weeks or more has happened 15 times since 1990), q198 (no temperature held), and the others for the reasons in the table.

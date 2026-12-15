@@ -1,0 +1,176 @@
+{
+ "id": "homebill_run",
+ "kind": "run",
+ "title": "US homes paid $162 billion for electricity from January to July, the most since at least 2001",
+ "titleLines": 3,
+ "source": "Source: EIA, monthly retail sales of electricity (Form EIA-861M): residential sales times the residential average price, US, January to July of each year 2001 to 2026, via ERW (eia_retail_sales_monthly, eia_retail_electricity_prices). Dollars of each year.",
+ "x": [
+  "2001",
+  "2002",
+  "2003",
+  "2004",
+  "2005",
+  "2006",
+  "2007",
+  "2008",
+  "2009",
+  "2010",
+  "2011",
+  "2012",
+  "2013",
+  "2014",
+  "2015",
+  "2016",
+  "2017",
+  "2018",
+  "2019",
+  "2020",
+  "2021",
+  "2022",
+  "2023",
+  "2024",
+  "2025",
+  "2026"
+ ],
+ "xTicks": [
+  {
+   "i": 4,
+   "label": "2005"
+  },
+  {
+   "i": 9,
+   "label": "2010"
+  },
+  {
+   "i": 14,
+   "label": "2015"
+  },
+  {
+   "i": 19,
+   "label": "2020"
+  },
+  {
+   "i": 24,
+   "label": "2025"
+  }
+ ],
+ "runYMin": 0,
+ "yMax": 170,
+ "notes": [
+  {
+   "i": 0,
+   "series": 0,
+   "text": [
+    "2001: $60 billion"
+   ],
+   "anchor": "left",
+   "dx": 0,
+   "dy": 50,
+   "tone": "ink"
+  },
+  {
+   "i": 16,
+   "series": 0,
+   "text": [
+    "2017: $102 billion"
+   ],
+   "dy": 55,
+   "tone": "ink"
+  }
+ ],
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 100,
+   "label": "$100 billion"
+  },
+  {
+   "v": 150,
+   "label": "$150"
+  }
+ ],
+ "series": [
+  {
+   "name": "",
+   "tone": "cardinal",
+   "values": [
+    59.682,
+    60.972,
+    63.81,
+    66.753,
+    71.134,
+    80.338,
+    83.861,
+    88.924,
+    91.303,
+    96.685,
+    97.516,
+    94.337,
+    97.466,
+    103.335,
+    104.463,
+    100.905,
+    102.148,
+    109.481,
+    107.632,
+    110.1,
+    115.412,
+    129.062,
+    132.505,
+    141.325,
+    151.972,
+    162.346
+   ]
+  }
+ ],
+ "ticker": {
+  "prefix": "$",
+  "decimals": 0,
+  "suffix": "",
+  "series": 0,
+  "words": "billion paid by US homes\nfor electricity, January to July"
+ },
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.3,
+   "titleLines": 4
+  }
+ },
+ "facts": {
+  "question": "q183",
+  "bill_bn": [
+   59.682,
+   60.972,
+   63.81,
+   66.753,
+   71.134,
+   80.338,
+   83.861,
+   88.924,
+   91.303,
+   96.685,
+   97.516,
+   94.337,
+   97.466,
+   103.335,
+   104.463,
+   100.905,
+   102.148,
+   109.481,
+   107.632,
+   110.1,
+   115.412,
+   129.062,
+   132.505,
+   141.325,
+   151.972,
+   162.346
+  ]
+ },
+ "frames": 300
+}
