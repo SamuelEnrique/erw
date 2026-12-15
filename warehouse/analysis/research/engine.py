@@ -972,7 +972,10 @@ def side_by_side(typed, mod, named, notes, in_dir, out_dir, checks, log):
     # chain 910 (session 23050): a question that asks for the difference itself ("how much cheaper", "by how much", a change from one year
     # to another) is given it in the first sentence. Until then the first sentence gave each side's figure and only the paragraph their
     # difference (the fifth thirty's ga01 and the sixth's hb02). The figure is sides_apart, the one the Python file prints
-    if DIFFERENCE.search(typed.lower()) or CHANGE.search(typed.lower()):
+    # session 23099 (the eleventh thirty's md02, "Which grid added more battery MW during 2025, ERCOT or CAISO?"): "which" with a comparative
+    # asks which side is the larger, so the first sentence names it with the difference too
+    if (DIFFERENCE.search(typed.lower()) or CHANGE.search(typed.lower())
+            or (WHICH.search(typed.lower()) and COMPARATIVE.search(typed.lower()))):
         most, least = ("larger", "smaller") if len(cards) == 2 else ("largest", "smallest")
         diff = f"the {most} less the {least}: {_said(apart, unit, dec)} ({labels[hi]} the {most})" if apart else "the sides are level"
         short = f"{label}: " + "; ".join(f"{lab} {s}" for lab, s in zip(labels, said))
