@@ -47,9 +47,18 @@ def compute(in_dir=None, question=None):
                      "document": v["approved_to_energize_mw"][2], "read": v["approved_to_energize_mw"][1]})
     q = (question or "").lower()
     mw_asked = ((any(w in q for w in RUNNING) or re.search(r"how (many|much) (mw|megawatts?)\b", q) is not None)
-                and not any(w in q for w in ("share", "percent", "%", "proportion", "fraction")))
-    meta = {"tables": [table_line(t, in_dir) for t in TABLES], "mw_asked": mw_asked}
-    if mw_asked:
+                and not any(w in q for w in ("share", "percent", "%", "proportion", "fraction",
+                                             "how much of")))      # session 23096: the card's own EXAMPLE asks a share in these words
+    # chain 910 (session 23096, the eleventh thirty's mc05, "How much did the MW of large loads ERCOT had cleared to energize grow over the
+    # year to its latest report?", given the share drawn at the peak): a growth asked leads with the approved MW, the latest report against
+    # the report about a year before (the same pair the card already reads), and the change in MW and percent
+    growth = re.search(r"\b(?:grow|grew|grown|growing|growth|increase[sd]?|increasing|rise|rose|risen|rising|change[sd]?|expand(?:ed)?|"
+                       r"added|add|climb(?:ed)?|jump(?:ed)?|fall|fell|fallen|decline[sd]?|shr[ai]nk|shrunk)\b", q) is not None
+    meta = {"tables": [table_line(t, in_dir) for t in TABLES], "mw_asked": mw_asked and not growth, "growth_asked": growth}
+    if growth:
+        meta["asks"] = ("How much did the MW of large load ERCOT had approved to energize change between its latest report held and the report about "
+                        "a year before it?")
+    elif mw_asked:
         meta["asks"] = "How many MW of large load had ERCOT approved to energize, and how many were observed running, in its latest report held?"
     return rows, meta
 
@@ -63,6 +72,11 @@ def numbers(rows):
             "share_latest_pct": round(last["simultaneous_share_pct"], 6), "earlier_report": before["report_day"],
             "approved_earlier_mw": before["approved_to_energize_mw"], "peak_earlier_mw": before["simultaneous_peak_mw"],
             "share_earlier_pct": round(before["simultaneous_share_pct"], 6), "reports": len(rows),
+            # session 23096: the approved MW's change between the two reports, and the days between them
+            "approved_change_mw": round(last["approved_to_energize_mw"] - before["approved_to_energize_mw"], 6),
+            "approved_change_pct": (round((last["approved_to_energize_mw"] - before["approved_to_energize_mw"]) / before["approved_to_energize_mw"] * 100, 6)
+                                    if before["approved_to_energize_mw"] else None),
+            "days_between": (dt.date.fromisoformat(last["report_day"]) - dt.date.fromisoformat(before["report_day"])).days,
             **({"nonsimultaneous_latest_mw": last["nonsimultaneous_peak_mw"]} if last.get("nonsimultaneous_peak_mw") is not None else {})}
 
 
@@ -75,6 +89,12 @@ def card(rows, meta, n):
         sub = (f"In ERCOT's report of {n['latest_report']}, the newest the ERW holds, {fmt(n['approved_latest_mw'], 0)} MW of large load was approved to energize "
                f"and {fmt(n['nonsimultaneous_latest_mw'], 0)} MW was observed running (each load's own highest hour, summed); together, at their highest hour, "
                f"{fmt(n['peak_latest_mw'], 0)} MW")
+    if meta.get("growth_asked"):      # session 23096: the approved MW, one report against the one about a year before
+        way = "up" if n["approved_change_mw"] > 0 else "down" if n["approved_change_mw"] < 0 else "unchanged"
+        pct = (f" ({fmt(abs(n['approved_change_pct']), 1)}%)" if n["approved_change_pct"] is not None and way != "unchanged" else "")
+        sub = (f"In ERCOT's report of {n['latest_report']}, the newest the ERW holds, {fmt(n['approved_latest_mw'], 0)} MW of large load was approved "
+               f"to energize, {way}" + (f" {fmt(abs(n['approved_change_mw']), 0)} MW{pct}" if way != "unchanged" else "")
+               + f" from {fmt(n['approved_earlier_mw'], 0)} MW in the report of {n['earlier_report']}, {n['days_between']} days before")
     why = (f"ERCOT counted {fmt(n['approved_latest_mw'], 0)} MW of large loads with its approval to energize in the report of {n['latest_report']}; "
            f"their highest hour drawing together was {fmt(n['peak_latest_mw'], 0)} MW. In the report of {n['earlier_report']} the figures were "
            f"{fmt(n['approved_earlier_mw'], 0)} MW and {fmt(n['peak_earlier_mw'], 0)} MW. The warehouse holds {n['reports']} reports with both figures; "
@@ -106,6 +126,9 @@ print("peak_latest_mw=%%.1f" %% last["simultaneous_peak_mw"])
 print("share_latest_pct=%%.6f" %% (last["simultaneous_peak_mw"] / last["approved_to_energize_mw"] * 100))
 print("share_earlier_pct=%%.6f" %% (before["simultaneous_peak_mw"] / before["approved_to_energize_mw"] * 100))
 print("reports=%%d" %% len(d))
+print("approved_change_mw=%%.6f" %% (last["approved_to_energize_mw"] - before["approved_to_energize_mw"]))
+print("approved_change_pct=%%.6f" %% ((last["approved_to_energize_mw"] - before["approved_to_energize_mw"]) / before["approved_to_energize_mw"] * 100))
+print("days_between=%%d" %% (pd.Timestamp(last["report_day"]) - pd.Timestamp(before["report_day"])).days)
 if pd.notna(last.get("nonsimultaneous_peak_mw")):
     print("nonsimultaneous_latest_mw=%%.1f" %% last["nonsimultaneous_peak_mw"])
 ''' % CSV_NAME
