@@ -4,7 +4,7 @@ For Samuel. Short bullets. Kept current; the state now is first, then each part 
 
 **Nothing landed. Nothing was sent. No model API was called: USD 0. Everything is on branches** (`wip/c910-notes`, `wip/c910-research`, `wip/c910-research-land`, `wip/c910-extraction`). No page a visitor sees changed and no table was written.
 
-## Since 21:10 UTC (13:10 PST): the second sitting, kept current (last line written 01:57 UTC, 15 December)
+## Since 21:10 UTC (13:10 PST): the second sitting, kept current (last line written 02:10 UTC, 15 December)
 
 The window was not running from 17:22 to 21:10 UTC. Still nothing landed, nothing sent, USD 0.
 
@@ -135,6 +135,13 @@ The window was not running from 17:22 to 21:10 UTC. Still nothing landed, nothin
   - "The cleanest hour of the day on ERCOT's grid" got no answer either; it does now. July 2025: cleanest at 10:00, dirtiest at 05:00, Central standard time.
   - A month without its year, two years, or a month not held is refused by name. SPP holds no rate for January or February 2026, and the card says 0 of 744 hours.
   - On the landing branch: `3e57ff1cf`, 732 passed, 6 skipped, none failed. Row C910-24.
+- **Hours cleaner than a CO2 rate, now counted** (02:06 UTC, `5b54d2c31`; the seventh thirty's id04, refused before with a reason that did not fit).
+  - CAISO, 2025: below 100 kg of CO2 per MWh in 171 of the 8,614 hours held, 2.0 percent. CAISO's 2025 rows carry the F9 caution, and the card gives it.
+  - ERCOT, 2025: below 300 kg in 3,711 of 8,664 hours, 42.8 percent.
+  - Both, over the 8,518 hours both hold: below 250 kg in 7,463 hours on CAISO and 1,942 on ERCOT.
+  - "Below" counts a rate under the one named; "at or below" counts one equal to it too. Grams per kWh is read as the same number.
+  - Refused by name: no rate, tons, two rates, the marginal rate, and "which hours of the day" with a rate.
+  - A count by hand gives the same. On the landing branch: `affb7ac8f`, 739 passed, none failed. Row C910-25.
 - **A sixth thirty, with nothing built for it (23:18 UTC): tonight's second fair count.** 8 are to be refused, 22 are not.
   - **Main's engine: 5 of 22 as asked. 3 of its 8 answers were to another question.**
   - **The branch: 9 of 22 as asked. 1 of its 10 answers dropped a condition** (the hours CAISO curtailed "while the grid was dirtier than 200 kg": it gave every hour). Now refused by name. It refused 6 of the 8 by name.
