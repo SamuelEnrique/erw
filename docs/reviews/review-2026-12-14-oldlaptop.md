@@ -4,11 +4,13 @@ For Samuel. Short bullets. Kept current; the state now is first, then each part 
 
 **Nothing landed. Nothing was sent. No model API was called: USD 0. Everything is on branches** (`wip/c910-notes`, `wip/c910-research`, `wip/c910-research-land`, `wip/c910-extraction`). No page a visitor sees changed and no table was written.
 
-## Since 21:10 UTC (13:10 PST): the second sitting, kept current (last line written 06:28 UTC, 15 December)
+## Since 21:10 UTC (13:10 PST): the second sitting, kept current (last line written 07:24 UTC, 15 December)
 
 The window was not running from 17:22 to 21:10 UTC. Still nothing landed, nothing sent, USD 0.
 
-- **Landings go on: main holds rows C910-1 to C910-40** (chain 900's merge of 06:40 UTC). Rows C910-41 and C910-42 wait, each gated on `wip/c910-research-land-no8`.
+- **For your word: the full test list was stopped for low memory at 07:23 UTC** (session 23082's, in the research tree; 1,991 MB of 7,488 free). Not run again unattended. Session 23082 (`d5adb105f`) is pushed with its 13 neighbouring tests passed, and is not on the landing branch: the landing gate is that list. To go on: say "run the list again", or close other programs first.
+- **Landings go on: main holds rows C910-1 to C910-40** (chain 900's merge of 06:40 UTC). Rows C910-41 to C910-43 wait, each gated on `wip/c910-research-land-no8` (now `15ffff131`).
+- **Ninth thirty after its mends: 20 of 24 as asked, 0 wrong, 6 of 6 refusals.** Tenth thirty, first asking: 12 of 24 as asked on the branch (9 on main), 0 wrong; 4 held but refused for naming two years, months or hubs; 4 with no answer.
 - **Three more of the ninth thirty answered or refused by name** (06:34 to 06:47 UTC; landing branch `6c5e3b025`, 852 passed; row C910-42).
   - "How many months did ERCOT batteries that came online in 2024 spend in the queue?" Was: no answer ("spend" read as money). Now refused by name: the file holds none for 2024, 37 for 2025.
   - "How much cheaper was CAISO's day-ahead power in its solar curtailment hours of 2025?" Now: USD 24.46 against 44.64 per MWh, USD 20.18 cheaper.
