@@ -61,8 +61,8 @@ def compute(in_dir=None, question=None):
     if sum(r["ranked"] == "yes" for r in rows) < 2:
         raise NoData(f"fewer than two months of {year} are held for every one of their 15-minute intervals")
     lead = "min" if LOW_WORDS.search((question or "").lower()) else "max"
-    from q_premium_years import _place
-    where = _place(hub) if hub_named else "the bus average (HB_BUSAVG)"
+    from q_premium_years_count import HUBS      # session 23103 mend: the hub's name read here, not through q_premium_years._place (C910-8 only)
+    where = HUBS[hub][0] if hub_named else "the bus average (HB_BUSAVG)"
     return rows, {"tables": [table_line(t, in_dir) for t in TABLES], "year": year, "where": where, "lead": lead,
                   "asks": f"Which month of {year} had the widest and the narrowest evening price premium at {where}?"}
 
