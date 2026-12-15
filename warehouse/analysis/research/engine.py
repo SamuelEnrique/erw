@@ -74,7 +74,9 @@ MODULES = [m for m in ("q_premium_batteries", "q_battery_half_revenue", "q_curta
                                    # session 23094 (the eleventh thirty's ma02): the hour of the day when CAISO curtailed most
                                    "q_curtailment_peak_hour",
                                    # session 23103 (the twelfth thirty's na04): the month of a year with the widest Texas evening premium
-                                   "q_premium_month")
+                                   "q_premium_month",
+                                   # session 23104 (the twelfth thirty's ne03 and ne01): an ERCOT hub's prices by hour of the day
+                                   "q_ercot_hub_hour")
            if os.path.exists(os.path.join(HERE, m + ".py"))]
 import engine_places as ep  # noqa: E402
 # grids whose prices or queues the ERW holds only under a license it does not have (license_status: NYISO, ISO-NE, MISO),

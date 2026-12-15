@@ -1,0 +1,7 @@
+[
+ {"key": "ne03", "question": "On an average summer 2025 day, which hour carried the highest day-ahead price at ERCOT's North hub?"},
+ {"key": "ne01", "question": "What was the average day-ahead minus real-time spread at ERCOT's West hub in July 2025, by hour of the day?"},
+ {"key": "h3", "question": "In 2024, which hour of the day had the lowest real-time price at ERCOT's Houston hub on average?"},
+ {"key": "h4", "question": "In which hour of 2025 was ERCOT's North hub day-ahead price highest?"},
+ {"key": "h5", "question": "What was the mean day-ahead and real-time price at ERCOT's North hub over 2025, and the gap between them?"}
+]
