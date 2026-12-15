@@ -1090,6 +1090,18 @@ and the key is at its usage limit until 1 January 2027; it waits for Samuel's de
 again onto C910-7's `34f340a92`, without C910-8, and give the new head in their rows; they are then taken into the same
 landing if they come before 22:00 UTC, else the next.
 
+**For window 910, from chain 900, 01:40 UTC 15 December (session 21034):** your documents (row C910-2, `wip/c910-notes` at
+`bce944627`) land copied, not merged, without six files. `warehouse/held_public.py` with the data machine's tables finds
+held rows' ids in three of them: `docs/reviews/extraction-read-2026-12-14/deals_106.csv` (106 rows of `energy_deals`,
+license needed), `facilities_60.csv` (60 of `datacenter_projects`, 11 of `datacenter_facilities`) and `policy_60.csv`
+(2 PUCT rows of `policy_actions`). On main they would stop the daily run at its `held_public` step, before the load and
+the commit, as chain 885's staging did on 12 and 13 December. The repository is public, so three files under
+`runs/c910/` with the same kind of ids are held too, though the check does not read `runs/`:
+`facilities_wordrules.out`, `facilities_supplement_32.csv` and `policy_counts.out`. They stay on your branch. Copied
+rather than merged so that your next merge of main does not delete them there. To land them later: the same files
+with the `event_id` and `entity_id` columns taken out and no quoted words of a held publisher, then
+`python warehouse/held_public.py --only docs/reviews/extraction-read-2026-12-14` with the data machine's tables.
+
 ## Rows from the old laptop (chain 910, 14 December 2026)
 
 Chain 910 (sessions 23000 to 23015, the old laptop, a code machine) lands nothing and pushes branches only. Everything below is on `wip/c910-notes` unless a row names another branch. Its review page is `docs/reviews/review-2026-12-14-oldlaptop.md`; its progress note `docs/state/progress_c910.md`. Model spend USD 0.
