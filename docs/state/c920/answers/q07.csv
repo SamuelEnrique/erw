@@ -1,0 +1,32 @@
+# Chain 920, question q07: Does anything show on the grid at midnight on New Year's Eve?
+# Rows read by docs/state/c920/answers/build.py from the ERW tables below (data machine's warehouse/output, read-only, 15 December 2026).
+# eia930_ba_demand_hourly: Retrieved: 20261215T061040Z (UTC) by warehouse/connectors/eia930_region_hourly.py
+# eia930_ba_demand_hourly: Source: eia:gridmonitor/sixMonthFiles EIA-930 six-month files (Hourly Electric Grid Monitor), https://www.eia.gov/electricity/gridmonitor/about
+# eia930_ba_demand_hourly: File holds 7897558 rows, 2018-07-01T04:00:00Z to 2026-12-15T07:00:00Z. Rebuilt whole by this run from the files above. Per row, source and x_file say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+eia930_ba_demand_hourly,sum of 53 balancing authorities,demand_mw,2026-01-01T04:00:00Z,486342.0,nye_h23,2025-12-31 23:00 ET
+eia930_ba_demand_hourly,sum of 53 balancing authorities,demand_mw,2026-01-01T05:00:00Z,478235.0,nye_h00,2026-01-01 00:00 ET
+eia930_ba_demand_hourly,sum of 53 balancing authorities,demand_mw,2025-12-18T04:00:00Z,482763.0,ord_h23,2025-12-17 23:00 ET
+eia930_ba_demand_hourly,sum of 53 balancing authorities,demand_mw,2025-12-18T05:00:00Z,466601.0,ord_h00,2025-12-18 00:00 ET
+eia930_ba_demand_hourly,sum of 53 balancing authorities,demand_mw,2025-12-19T04:00:00Z,474298.0,ord_h23,2025-12-18 23:00 ET
+eia930_ba_demand_hourly,sum of 53 balancing authorities,demand_mw,2025-12-19T05:00:00Z,457839.0,ord_h00,2025-12-19 00:00 ET
+eia930_ba_demand_hourly,sum of 53 balancing authorities,demand_mw,2025-12-20T04:00:00Z,498887.0,ord_h23,2025-12-19 23:00 ET
+eia930_ba_demand_hourly,sum of 53 balancing authorities,demand_mw,2025-12-20T05:00:00Z,486161.0,ord_h00,2025-12-20 00:00 ET
+eia930_ba_demand_hourly,sum of 53 balancing authorities,demand_mw,2025-12-21T04:00:00Z,474378.0,ord_h23,2025-12-20 23:00 ET
+eia930_ba_demand_hourly,sum of 53 balancing authorities,demand_mw,2025-12-21T05:00:00Z,463543.0,ord_h00,2025-12-21 00:00 ET
+eia930_ba_demand_hourly,sum of 53 balancing authorities,demand_mw,2025-12-22T04:00:00Z,481038.0,ord_h23,2025-12-21 23:00 ET
+eia930_ba_demand_hourly,sum of 53 balancing authorities,demand_mw,2025-12-22T05:00:00Z,467117.0,ord_h00,2025-12-22 00:00 ET
+eia930_ba_demand_hourly,sum of 53 balancing authorities,demand_mw,2025-12-23T04:00:00Z,473546.0,ord_h23,2025-12-22 23:00 ET
+eia930_ba_demand_hourly,sum of 53 balancing authorities,demand_mw,2025-12-23T05:00:00Z,454689.0,ord_h00,2025-12-23 00:00 ET
+eia930_ba_demand_hourly,sum of 53 balancing authorities,demand_mw,2025-12-24T04:00:00Z,453160.0,ord_h23,2025-12-23 23:00 ET
+eia930_ba_demand_hourly,sum of 53 balancing authorities,demand_mw,2025-12-24T05:00:00Z,434769.0,ord_h00,2025-12-24 00:00 ET
+eia930_ba_demand_hourly,sum of 53 balancing authorities,demand_mw,2025-12-27T04:00:00Z,443034.0,ord_h23,2025-12-26 23:00 ET
+eia930_ba_demand_hourly,sum of 53 balancing authorities,demand_mw,2025-12-27T05:00:00Z,426366.0,ord_h00,2025-12-27 00:00 ET
+eia930_ba_demand_hourly,sum of 53 balancing authorities,demand_mw,2025-12-28T04:00:00Z,445655.0,ord_h23,2025-12-27 23:00 ET
+eia930_ba_demand_hourly,sum of 53 balancing authorities,demand_mw,2025-12-28T05:00:00Z,429287.0,ord_h00,2025-12-28 00:00 ET
+eia930_ba_demand_hourly,sum of 53 balancing authorities,demand_mw,2025-12-29T04:00:00Z,455015.0,ord_h23,2025-12-28 23:00 ET
+eia930_ba_demand_hourly,sum of 53 balancing authorities,demand_mw,2025-12-29T05:00:00Z,439992.0,ord_h00,2025-12-29 00:00 ET
+eia930_ba_demand_hourly,sum of 53 balancing authorities,demand_mw,2025-12-30T04:00:00Z,521594.0,ord_h23,2025-12-29 23:00 ET
+eia930_ba_demand_hourly,sum of 53 balancing authorities,demand_mw,2025-12-30T05:00:00Z,507823.0,ord_h00,2025-12-30 00:00 ET
+eia930_ba_demand_hourly,sum of 53 balancing authorities,demand_mw,2025-12-31T04:00:00Z,529584.0,ord_h23,2025-12-30 23:00 ET
+eia930_ba_demand_hourly,sum of 53 balancing authorities,demand_mw,2025-12-31T05:00:00Z,515701.0,ord_h00,2025-12-31 00:00 ET

@@ -1,0 +1,15 @@
+ok   q38 peak_2023_hour: route 1 2023-07-27T21:00:00Z | route 2 2023-07-27T21:00:00Z
+ok   q38 peak_2024: route 1 745020.0 | route 2 745020.0
+ok   q38 peak_2024_hour: route 1 2024-07-15T21:00:00Z | route 2 2024-07-15T21:00:00Z
+ok   q38 peak_2025: route 1 760649.0 | route 2 760649.0
+ok   q38 peak_2025_hour: route 1 2025-07-29T21:00:00Z | route 2 2025-07-29T21:00:00Z
+ok   q38 peak_2026: route 1 753630.0 | route 2 753630.0
+ok   q38 peak_2026_hour: route 1 2026-07-02T21:00:00Z | route 2 2026-07-02T21:00:00Z
+ok   q39 sum_2026: route 1 45226000000.0 | route 2 45226000000.0
+ok   q39 2026_vs_2025_pct: route 1 41.68546365914787 | route 2 41.68546365914787
+ok   q40 solar_added: route 1 47061381.98999998 | route 2 47061381.99000001
+ok   q40 natural_gas_added: route 1 40683795.48999977 | route 2 40683795.49000001
+ok   q40 wind_added: route 1 31590792.52999997 | route 2 31590792.52999997
+ok   q40 coal_added: route 1 -37436657.64999992 | route 2 -37436657.650000036
+ok   q40 nuclear_added: route 1 6313299.0 | route 2 6313299.0
+180 figures recounted by the csv module alone, 0 differ

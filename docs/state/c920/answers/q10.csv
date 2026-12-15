@@ -1,0 +1,58 @@
+# Chain 920, question q10: Which part of the country slows down most on Christmas?
+# Rows read by docs/state/c920/answers/build.py from the ERW tables below (data machine's warehouse/output, read-only, 15 December 2026).
+# eia930_daily_demand: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261214T170853Z-github (2026-12-14T17:08:53Z); that run's own header of the table follows
+# eia930_daily_demand: Retrieved: 20261214T162116Z (UTC) by warehouse/connectors/eia930_daily_demand.py --days 5 (330 rows pulled this run and merged; the earlier days as the earlier runs wrote them)
+# eia930_daily_demand: Source: eia930:daily_demand U.S. Energy Information Administration, Form EIA-930, daily demand by balancing authority (API route electricity/rto/daily-region-data, type D), https://www.eia.gov/electricity/gridmonitor/
+table,entity,variable,ts_utc,value,role,label
+eia930_daily_demand,eia930:CAL,demand_mwh,2025-12-25T00:00:00Z,648620.0,CAL_xmas,2025-12-25
+eia930_daily_demand,eia930:CAL,demand_mwh,2025-12-04T00:00:00Z,745406.0,CAL_thu,2025-12-04
+eia930_daily_demand,eia930:CAL,demand_mwh,2025-12-11T00:00:00Z,775978.0,CAL_thu,2025-12-11
+eia930_daily_demand,eia930:CAL,demand_mwh,2025-12-18T00:00:00Z,738534.0,CAL_thu,2025-12-18
+eia930_daily_demand,eia930:CAR,demand_mwh,2025-12-25T00:00:00Z,426757.0,CAR_xmas,2025-12-25
+eia930_daily_demand,eia930:CAR,demand_mwh,2025-12-04T00:00:00Z,653907.0,CAR_thu,2025-12-04
+eia930_daily_demand,eia930:CAR,demand_mwh,2025-12-11T00:00:00Z,692239.0,CAR_thu,2025-12-11
+eia930_daily_demand,eia930:CAR,demand_mwh,2025-12-18T00:00:00Z,630158.0,CAR_thu,2025-12-18
+eia930_daily_demand,eia930:CENT,demand_mwh,2025-12-25T00:00:00Z,704951.0,CENT_xmas,2025-12-25
+eia930_daily_demand,eia930:CENT,demand_mwh,2025-12-04T00:00:00Z,916204.0,CENT_thu,2025-12-04
+eia930_daily_demand,eia930:CENT,demand_mwh,2025-12-11T00:00:00Z,832186.0,CENT_thu,2025-12-11
+eia930_daily_demand,eia930:CENT,demand_mwh,2025-12-18T00:00:00Z,899503.0,CENT_thu,2025-12-18
+eia930_daily_demand,eia930:FLA,demand_mwh,2025-12-25T00:00:00Z,564735.0,FLA_xmas,2025-12-25
+eia930_daily_demand,eia930:FLA,demand_mwh,2025-12-04T00:00:00Z,615008.0,FLA_thu,2025-12-04
+eia930_daily_demand,eia930:FLA,demand_mwh,2025-12-11T00:00:00Z,592090.0,FLA_thu,2025-12-11
+eia930_daily_demand,eia930:FLA,demand_mwh,2025-12-18T00:00:00Z,626701.0,FLA_thu,2025-12-18
+eia930_daily_demand,eia930:MIDA,demand_mwh,2025-12-25T00:00:00Z,2054680.0,MIDA_xmas,2025-12-25
+eia930_daily_demand,eia930:MIDA,demand_mwh,2025-12-04T00:00:00Z,2628393.0,MIDA_thu,2025-12-04
+eia930_daily_demand,eia930:MIDA,demand_mwh,2025-12-11T00:00:00Z,2631795.0,MIDA_thu,2025-12-11
+eia930_daily_demand,eia930:MIDA,demand_mwh,2025-12-18T00:00:00Z,2444548.0,MIDA_thu,2025-12-18
+eia930_daily_demand,eia930:MIDW,demand_mwh,2025-12-25T00:00:00Z,1671384.0,MIDW_xmas,2025-12-25
+eia930_daily_demand,eia930:MIDW,demand_mwh,2025-12-04T00:00:00Z,2274744.0,MIDW_thu,2025-12-04
+eia930_daily_demand,eia930:MIDW,demand_mwh,2025-12-11T00:00:00Z,2139976.0,MIDW_thu,2025-12-11
+eia930_daily_demand,eia930:MIDW,demand_mwh,2025-12-18T00:00:00Z,1974425.0,MIDW_thu,2025-12-18
+eia930_daily_demand,eia930:NE,demand_mwh,2025-12-25T00:00:00Z,345401.0,NE_xmas,2025-12-25
+eia930_daily_demand,eia930:NE,demand_mwh,2025-12-04T00:00:00Z,364916.0,NE_thu,2025-12-04
+eia930_daily_demand,eia930:NE,demand_mwh,2025-12-11T00:00:00Z,358980.0,NE_thu,2025-12-11
+eia930_daily_demand,eia930:NE,demand_mwh,2025-12-18T00:00:00Z,339858.0,NE_thu,2025-12-18
+eia930_daily_demand,eia930:NW,demand_mwh,2025-12-25T00:00:00Z,952204.0,NW_xmas,2025-12-25
+eia930_daily_demand,eia930:NW,demand_mwh,2025-12-04T00:00:00Z,1082508.0,NW_thu,2025-12-04
+eia930_daily_demand,eia930:NW,demand_mwh,2025-12-11T00:00:00Z,1004130.0,NW_thu,2025-12-11
+eia930_daily_demand,eia930:NW,demand_mwh,2025-12-18T00:00:00Z,1079679.0,NW_thu,2025-12-18
+eia930_daily_demand,eia930:NY,demand_mwh,2025-12-25T00:00:00Z,403690.0,NY_xmas,2025-12-25
+eia930_daily_demand,eia930:NY,demand_mwh,2025-12-04T00:00:00Z,449323.0,NY_thu,2025-12-04
+eia930_daily_demand,eia930:NY,demand_mwh,2025-12-11T00:00:00Z,462692.0,NY_thu,2025-12-11
+eia930_daily_demand,eia930:NY,demand_mwh,2025-12-18T00:00:00Z,429403.0,NY_thu,2025-12-18
+eia930_daily_demand,eia930:SE,demand_mwh,2025-12-25T00:00:00Z,486400.0,SE_xmas,2025-12-25
+eia930_daily_demand,eia930:SE,demand_mwh,2025-12-04T00:00:00Z,724243.0,SE_thu,2025-12-04
+eia930_daily_demand,eia930:SE,demand_mwh,2025-12-11T00:00:00Z,674853.0,SE_thu,2025-12-11
+eia930_daily_demand,eia930:SE,demand_mwh,2025-12-18T00:00:00Z,622001.0,SE_thu,2025-12-18
+eia930_daily_demand,eia930:SW,demand_mwh,2025-12-25T00:00:00Z,266642.0,SW_xmas,2025-12-25
+eia930_daily_demand,eia930:SW,demand_mwh,2025-12-04T00:00:00Z,295219.0,SW_thu,2025-12-04
+eia930_daily_demand,eia930:SW,demand_mwh,2025-12-11T00:00:00Z,291944.0,SW_thu,2025-12-11
+eia930_daily_demand,eia930:SW,demand_mwh,2025-12-18T00:00:00Z,297647.0,SW_thu,2025-12-18
+eia930_daily_demand,eia930:TEN,demand_mwh,2025-12-25T00:00:00Z,335647.0,TEN_xmas,2025-12-25
+eia930_daily_demand,eia930:TEN,demand_mwh,2025-12-04T00:00:00Z,557124.0,TEN_thu,2025-12-04
+eia930_daily_demand,eia930:TEN,demand_mwh,2025-12-11T00:00:00Z,518776.0,TEN_thu,2025-12-11
+eia930_daily_demand,eia930:TEN,demand_mwh,2025-12-18T00:00:00Z,448662.0,TEN_thu,2025-12-18
+eia930_daily_demand,eia930:TEX,demand_mwh,2025-12-25T00:00:00Z,1131463.0,TEX_xmas,2025-12-25
+eia930_daily_demand,eia930:TEX,demand_mwh,2025-12-04T00:00:00Z,1292687.0,TEX_thu,2025-12-04
+eia930_daily_demand,eia930:TEX,demand_mwh,2025-12-11T00:00:00Z,1185252.0,TEX_thu,2025-12-11
+eia930_daily_demand,eia930:TEX,demand_mwh,2025-12-18T00:00:00Z,1167514.0,TEX_thu,2025-12-18

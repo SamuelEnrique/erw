@@ -1,0 +1,154 @@
+{
+ "id": "gas_bars",
+ "kind": "bars",
+ "title": "Gasoline cost $3.85 a gallon this year, the most since 2022",
+ "titleLines": 2,
+ "source": "Source: EIA, weekly retail gasoline prices, via ERW (eia_retail_fuel_prices). US regular, all formulations, dollars a gallon, the first 49 weeks of each year (2026: 5 January to 7 December). Not adjusted for inflation.",
+ "rows": [
+  {
+   "label": "2016",
+   "value": 2.1355,
+   "display": "$2.14",
+   "tone": "mark",
+   "tick": true,
+   "name": "2016"
+  },
+  {
+   "label": "2017",
+   "value": 2.4113,
+   "display": "$2.41",
+   "tone": "mark",
+   "tick": true,
+   "name": "2017"
+  },
+  {
+   "label": "2018",
+   "value": 2.7491,
+   "display": "$2.75",
+   "tone": "mark",
+   "tick": true,
+   "name": "2018"
+  },
+  {
+   "label": "2019",
+   "value": 2.6084,
+   "display": "$2.61",
+   "tone": "mark",
+   "tick": true,
+   "name": "2019"
+  },
+  {
+   "label": "2020",
+   "value": 2.165,
+   "display": "$2.17",
+   "tone": "mark",
+   "tick": true,
+   "name": "2020"
+  },
+  {
+   "label": "2021",
+   "value": 2.9901,
+   "display": "$2.99",
+   "tone": "mark",
+   "tick": true,
+   "name": "2021"
+  },
+  {
+   "label": "2022",
+   "value": 4.0003,
+   "display": "$4.00",
+   "tone": "ink",
+   "tick": true,
+   "name": "2022"
+  },
+  {
+   "label": "2023",
+   "value": 3.5442,
+   "display": "$3.54",
+   "tone": "mark",
+   "tick": true,
+   "name": "2023"
+  },
+  {
+   "label": "2024",
+   "value": 3.3276,
+   "display": "$3.33",
+   "tone": "mark",
+   "tick": true,
+   "name": "2024"
+  },
+  {
+   "label": "2025",
+   "value": 3.1127,
+   "display": "$3.11",
+   "tone": "mark",
+   "tick": true,
+   "name": "2025"
+  },
+  {
+   "label": "2026",
+   "value": 3.8544,
+   "display": "$3.85",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "2026"
+  }
+ ],
+ "lead": 1,
+ "yMax": 4.5,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 1,
+   "label": "$1"
+  },
+  {
+   "v": 2,
+   "label": "$2"
+  },
+  {
+   "v": 3,
+   "label": "$3"
+  },
+  {
+   "v": 4,
+   "label": "$4"
+  }
+ ],
+ "ticker": {
+  "prefix": "$",
+  "decimals": 2,
+  "suffix": "",
+  "series": 0,
+  "words": "a gallon of regular, US average,\n5 January to early December of"
+ },
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 3,
+   "tickerIn": true
+  }
+ },
+ "facts": {
+  "question": "q29",
+  "means": {
+   "2016": 2.1355102040816325,
+   "2017": 2.4112857142857145,
+   "2018": 2.7491020408163265,
+   "2019": 2.6083958333333332,
+   "2020": 2.165020408163265,
+   "2021": 2.990142857142857,
+   "2022": 4.000326530612245,
+   "2023": 3.544163265306122,
+   "2024": 3.3275510204081633,
+   "2025": 3.1126938775510204,
+   "2026": 3.854428571428571
+  }
+ },
+ "frames": 300
+}
