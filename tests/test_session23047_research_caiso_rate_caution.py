@@ -140,7 +140,13 @@ class EveryAnswerThatReadsTheRate(unittest.TestCase):
             if "cc.caution(" in text:
                 calls.add(name)
         self.assertEqual(calls, {"q_battery_dollars_tons.py", "q_curtailment_hours_price_co2.py", "q_flat_load_dollars_tons.py", "q_grid_co2_rate.py"})
-        self.assertEqual(reads - calls, set(), "an answer reads the average CO2 rate and does not say the caution on CAISO's")
+        # session 23143: the ERCOT hub answer reads ERCOT's rate alone (CAISO's caution is of CAISO's hours), and reads no other grid's
+        ercot_only = {"q_ercot_hub_price.py"}
+        with open(os.path.join(RESEARCH, "q_ercot_hub_price.py"), encoding="utf-8") as f:
+            hub = f.read()
+        self.assertGreater(hub.count('_rate_rows_143("ERCOT"'), 0)
+        self.assertEqual(hub.count("_rate_rows_143("), hub.count('_rate_rows_143("ERCOT"'))      # every read of the rate is ERCOT's
+        self.assertEqual(reads - calls - ercot_only, set(), "an answer reads the average CO2 rate and does not say the caution on CAISO's")
 
 
 if __name__ == "__main__":

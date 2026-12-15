@@ -1,0 +1,39 @@
+====================================================================================================
+pb04 | For a flat 100 MW load at ERCOT's North hub through 2025, how far apart were its day-ahead and real-time energy bills in dollars, and how many tons of CO2 did it carry at the grid's average rate?
+log: research: flat_load_dollars_tons picked (its words: flat,  load,  mw , paid) || research: flat_load_dollars_tons not answered (the question asks for real time prices; this answer prices the load at each grid's day-ahead hourly prices and reads no real-time price)
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question asks for real time prices; this answer prices the load at each grid's day-ahead hourly prices and reads no real-time price.
+seconds: 0.1
+====================================================================================================
+dam | For a flat 100 MW load at ERCOT's North hub through 2025, what was its day-ahead energy bill, and how many tons of CO2 did it carry at the grid's average rate?
+log: research: flat_load_dollars_tons picked (its words: flat,  load,  mw , paid) || research: the Python file printed 6 numbers, all matched; Stata not run here (no Stata on this machine)
+id: flat_load_dollars_tons | answers: What did a flat 100 MW load pay for day-ahead energy, and how much CO2 did it carry at each grid's average hourly rate, in 2025, on ERCOT?
+sentence: A flat 100 MW load in 2025, at day-ahead prices: ERCOT USD 28.9 million and 272,597 t of CO2, over the 8,664 hours it holds (98.9% of the period's 8,760)
+why: A flat load takes 100 MW in every hour: 866,400 MWh over those hours. Per MWh, day-ahead energy and CO2 at the grid's average rate in each hour: ERCOT USD 33.36 and 314.6 kg of CO2. Months with under 99 percent of their hours in the comparison: 2025-12. The price is the day-ahead hourly price at each grid's main hubs (ERCOT's hub average; the plain mean of CAISO's SP15 and NP15; of SPP's North and South hubs). Energy only: no transmission, capacity, delivery or ancillary charge. The rate is EIA-930's CO2 of the electricity consumed over demand, by balancing authority (carbon_intensity_hourly, intensity_demand). An average rate is not the marginal plant's: these tons are what the grid's average MWh carried in those hours, not what adding the load would add. The figures are of the hours counted, not of the whole period; no missing hour is filled. NYISO, ISO-NE and MISO are held under a license the ERW does not have; PJM's prices are not in the warehouse.
+numbers: {"mw": 100.0, "grids": 1, "hours": 8664, "hours_period": 8760, "ercot_usd": 28901227.0, "ercot_usd_mwh": 33.3578, "ercot_t": 272597.014, "ercot_kg_mwh": 314.6318, "mwh": 866400.0}
+python all matched: True | 6 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "ercot_all_hub_prices_history", "publisher": "ERCOT", "license": "public", "read": "2026-09-26"}
+table: {"table": "iso_dam_hub_prices", "publisher": "CAISO; ERCOT; SPP", "license": "public for the rows read (CAISO, ERCOT, SPP); the table also holds MISO under a license the ERW does not have, not read here", "read": "2026-12-13"}
+table: {"table": "carbon_intensity_hourly", "publisher": "EIA", "license": "public", "read": "2026-09-30"}
+seconds: 7.6
+====================================================================================================
+avg | What would a flat 100 MW load in ERCOT have paid for real-time energy in 2024?
+log: research: flat_load_dollars_tons picked (its words: flat,  load,  mw , paid) || research: flat_load_dollars_tons not answered (the question asks for real time prices; this answer prices the load at each grid's day-ahead hourly prices and reads no real-time price)
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question asks for real time prices; this answer prices the load at each grid's day-ahead hourly prices and reads no real-time price.
+seconds: 0.0
+====================================================================================================
+caiso | What would a flat 100 MW load in CAISO have paid for real-time energy in 2024?
+log: research: flat_load_dollars_tons picked (its words: flat,  load,  mw , paid) || research: flat_load_dollars_tons not answered (the question asks for real time prices; this answer prices the load at each grid's day-ahead hourly prices and reads no real-time price)
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question asks for real time prices; this answer prices the load at each grid's day-ahead hourly prices and reads no real-time price.
+seconds: 0.0
+====================================================================================================
+plain | What would a flat 100 MW load in ERCOT have paid for day-ahead energy in 2025, and how many tons of CO2?
+log: research: flat_load_dollars_tons picked (its words: flat,  load,  mw , paid) || research: the Python file printed 6 numbers, all matched; Stata not run here (no Stata on this machine)
+id: flat_load_dollars_tons | answers: What did a flat 100 MW load pay for day-ahead energy, and how much CO2 did it carry at each grid's average hourly rate, in 2025, on ERCOT?
+sentence: A flat 100 MW load in 2025, at day-ahead prices: ERCOT USD 28.9 million and 272,597 t of CO2, over the 8,664 hours it holds (98.9% of the period's 8,760)
+why: A flat load takes 100 MW in every hour: 866,400 MWh over those hours. Per MWh, day-ahead energy and CO2 at the grid's average rate in each hour: ERCOT USD 33.36 and 314.6 kg of CO2. Months with under 99 percent of their hours in the comparison: 2025-12. The price is the day-ahead hourly price at each grid's main hubs (ERCOT's hub average; the plain mean of CAISO's SP15 and NP15; of SPP's North and South hubs). Energy only: no transmission, capacity, delivery or ancillary charge. The rate is EIA-930's CO2 of the electricity consumed over demand, by balancing authority (carbon_intensity_hourly, intensity_demand). An average rate is not the marginal plant's: these tons are what the grid's average MWh carried in those hours, not what adding the load would add. The figures are of the hours counted, not of the whole period; no missing hour is filled. NYISO, ISO-NE and MISO are held under a license the ERW does not have; PJM's prices are not in the warehouse.
+numbers: {"mw": 100.0, "grids": 1, "hours": 8664, "hours_period": 8760, "ercot_usd": 28901227.0, "ercot_usd_mwh": 33.3578, "ercot_t": 272597.014, "ercot_kg_mwh": 314.6318, "mwh": 866400.0}
+python all matched: True | 6 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "ercot_all_hub_prices_history", "publisher": "ERCOT", "license": "public", "read": "2026-09-26"}
+table: {"table": "iso_dam_hub_prices", "publisher": "CAISO; ERCOT; SPP", "license": "public for the rows read (CAISO, ERCOT, SPP); the table also holds MISO under a license the ERW does not have, not read here", "read": "2026-12-13"}
+table: {"table": "carbon_intensity_hourly", "publisher": "EIA", "license": "public", "read": "2026-09-30"}
+seconds: 7.7
