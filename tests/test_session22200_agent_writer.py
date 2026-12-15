@@ -729,3 +729,29 @@ class HeldFigureOutOfTitle(unittest.TestCase):
         src = open(os.path.join(ROOT, "warehouse", "thesis", "run.py"), encoding="utf-8").read()
         self.assertIn('held_figure_out_of_title(page_title(clean(s["title"])[:200], s["url"]), s["url"], log)', src)
         self.assertIn('a_["title"] = held_figure_out_of_title(a_["title"], a_.get("url") or "", log)', src)
+
+
+class NoSearchTalk(unittest.TestCase):
+    """C56: both readers of time to connect try 3 of chain 930, "no page read" five times."""
+
+    def test_the_report_speaks_of_its_sources(self):
+        lines = []
+        rep = {"open_questions": [{"text": "Does it shorten the wait? No page read measures either against the time to operation.", "sources": ["S1"]}],
+               "landscape": {"companies": [{"value": "Superchargers worldwide; the pages read give no US count", "url": "https://x/pages read"}]},
+               "capital": {"fact": {"text": "No round was found on the companies' own news pages read (IONNA, Voltera).", "sources": []}},
+               "sources": [{"id": "S1", "title": "A page read today", "url": "u"}]}
+        out = R.no_search_talk(rep, lines.append)
+        self.assertEqual(out["open_questions"][0]["text"], "Does it shorten the wait? No source measures either against the time to operation.")
+        self.assertEqual(out["landscape"]["companies"][0]["value"], "Superchargers worldwide; the sources give no US count")
+        self.assertEqual(out["landscape"]["companies"][0]["url"], "https://x/pages read")
+        self.assertEqual(out["capital"]["fact"]["text"], "No round was found on the companies' own news pages (IONNA, Voltera).")
+        self.assertEqual(out["open_questions"][0]["sources"], ["S1"])
+        self.assertTrue(lines)
+
+    def test_other_words_are_untouched(self):
+        rep = {"text": "The reader read the page; 1,054 MW are contracted.", "n": 3}
+        self.assertEqual(R.no_search_talk(rep, lambda _: None), rep)
+
+    def test_the_assembly_calls_it(self):
+        src = open(os.path.join(ROOT, "warehouse", "thesis", "run.py"), encoding="utf-8").read()
+        self.assertIn("report = no_search_talk(report, log)", src)

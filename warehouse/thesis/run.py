@@ -3845,6 +3845,33 @@ def no_rows_talk(fact, log):
     return fact
 
 
+_SEARCH_TALK = [(re.compile(r"\bNo page (?:read|found|cited)(?: today)?\b"), "No source"),
+                (re.compile(r"\bno page (?:read|found|cited)(?: today)?\b"), "no source"),
+                (re.compile(r"\bThe pages? (?:read|found)(?: today)?\b"), "The sources"),
+                (re.compile(r"\bthe pages? (?:read|found)(?: today)?\b"), "the sources"),
+                (re.compile(r"\b(pages?) read(?: today)?\b"), r"\1")]
+_SEARCH_TALK_SKIP = {"url", "id", "sources", "series_id", "kind", "retrieved"}
+
+
+def no_search_talk(o, log, key=""):
+    """Chain 930 (C56, both readers of time to connect try 3 of chain 930: "no page read" five times; reader b of LNG
+    try 3: "No page read gives a date"; EV try 5: "the pages read give no US count"): a report speaks of its sources,
+    never of the tool's own reading. "No page read gives" is written "No source gives", "the pages read" "the sources";
+    every string of the finished report is read, its urls and ids aside."""
+    if isinstance(o, dict):
+        return {k: (v if k in _SEARCH_TALK_SKIP else no_search_talk(v, log, k)) for k, v in o.items()}
+    if isinstance(o, list):
+        return [no_search_talk(v, log, key) for v in o]
+    if isinstance(o, str) and re.search(r"\bpages? (?:read|found|cited)\b", o, re.I):
+        out = o
+        for rx, to in _SEARCH_TALK:
+            out = rx.sub(to, out)
+        if out != o:
+            log(f"    {key or 'text'}: the tool's own reading is not written: {o[:80]!r} -> {out[:80]!r}")
+        return out
+    return o
+
+
 def found_not_largest(fact, log):
     """Chain 825 (both readers of datacenter try 2: "the largest private rounds are Emerald AI's USD 150 million" while
     VoltaGrid raised USD 1 billion in May): the Capital rows are what the run found, not the whole market. "The largest X
@@ -5041,6 +5068,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             report["sources"].append({"id": i, "kind": "web", "title": held_figure_out_of_title(page_title(clean(s["title"])[:200], s["url"]), s["url"], log), "url": s["url"], "retrieved": s.get("retrieved", "")})
         elif i in erw:
             report["sources"].append({"id": i, "kind": "erw", "title": f"ERW table {erw[i]['args'].get('table') or 'query'}", "url": "", "retrieved": dt.date.today().isoformat()})
+    report = no_search_talk(report, log)      # chain 930 (C56)
     return report
 
 
