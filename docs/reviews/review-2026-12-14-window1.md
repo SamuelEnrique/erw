@@ -43,6 +43,11 @@ Short bullets, newest first. Times UTC. Model spend: USD 0. Progress, one line a
   demand by 2031 rose from 4.1 to 6.7 GW and by 2036 to 7.9 GW: the new contracts are for later years. Its large-load
   studies of over 500 MW not yet in the pipeline: 117 GW in the last twelve months. APS (Arizona): committed load 4.5
   then 5.8 GW, about 0.9 GW of it served. TNMP's owner, the one ERCOT utility left to read, states none.
+- **Part E, Texas: ERCOT's Batch Zero in the utilities' own filings.** Oncor: about 24 GW classified as base load (10 GW
+  of it already energized) and 21 GW as studied, conditionally (5 November). AEP Texas: about 45 GW seeking it.
+  CenterPoint: about 10 GW of base load and 2 GW studied remain of 14 GW submitted. ERCOT has approved 9,456 MW to
+  energize in three years, and none since its pause of 3 August. The next dates the filings give: ERCOT's audit in
+  December 2026, ramp information in April 2027, a transmission plan in fall 2027.
 - **Six of window 910's files held off main (my decision, 01:37):** its hand read of the extracted deals, facilities and
   policy rows keeps each sample row's id, and those rows are held (license needed). On main they would stop the daily
   run at its held-data check, as on 12 and 13 December. The repository is public, so three of its run files with the
