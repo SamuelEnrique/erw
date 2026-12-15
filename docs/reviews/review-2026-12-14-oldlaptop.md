@@ -4,7 +4,7 @@ For Samuel. Short bullets. Kept current; the state now is first, then each part 
 
 **Nothing landed. Nothing was sent. No model API was called: USD 0. Everything is on branches** (`wip/c910-notes`, `wip/c910-research`, `wip/c910-research-land`, `wip/c910-extraction`). No page a visitor sees changed and no table was written.
 
-## Since 21:10 UTC (13:10 PST): the second sitting, kept current (last line written 06:04 UTC, 15 December)
+## Since 21:10 UTC (13:10 PST): the second sitting, kept current (last line written 06:06 UTC, 15 December)
 
 The window was not running from 17:22 to 21:10 UTC. Still nothing landed, nothing sent, USD 0.
 
@@ -231,6 +231,10 @@ The window was not running from 17:22 to 21:10 UTC. Still nothing landed, nothin
   - It names your Windows user folder. 21 of them are chain 910's evidence files from earlier tonight.
   - One more slipped into a pushed commit at 05:58; it was written as `<repo>` at 05:59, and the landing branch never held it.
   - Nothing was rewritten or removed. Stripping them all would be one commit on main; whether to do it is yours.
+- **The eighth thirty asked again after all its mends** (06:05 UTC, landing branch `90d06ee59`). Not a fair count: mended for these questions.
+  - Of the 24 it need not refuse: 20 answered as asked, none wrong, 4 refused by name. At first asking: 13 as asked, 3 wrong.
+  - 2 of the 4 rightly (Arizona's solar wait, too few projects; states at the end of 2025, latest month only). 2 the tables could give.
+  - Of the 6 it must refuse: 6 by name. Full list: `docs/reviews/research-thirty-2026-12-14.md`.
 - **A sixth thirty, with nothing built for it (23:18 UTC): tonight's second fair count.** 8 are to be refused, 22 are not.
   - **Main's engine: 5 of 22 as asked. 3 of its 8 answers were to another question.**
   - **The branch: 9 of 22 as asked. 1 of its 10 answers dropped a condition** (the hours CAISO curtailed "while the grid was dirtier than 200 kg": it gave every hour). Now refused by name. It refused 6 of the 8 by name.
