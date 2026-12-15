@@ -173,3 +173,22 @@ class WriterWords(unittest.TestCase):
                       "The year's events of the month of its highest value or the month before",      # C3
                       "never a regulator's next procedural step"):      # C4
             self.assertIn(words, text, words)
+
+
+class SizedRisks(unittest.TestCase):
+    """C5, LNG try 10: a Galp arbitration risk whose Not known was "The size of damages" while the 8-K caps them."""
+
+    def test_one_dispute_with_no_size_is_left_out(self):
+        row = {"risk": "Arbitration awards against Venture Global over late declaration of commercial operations.",
+               "how": "On 7 October 2026 the ICC International Court of Arbitration issued a partial final award finding Venture Global "
+                      "Calcasieu Pass breached its obligation to declare commercial operations date in a timely manner.",
+               "not_known": "The size of damages, to be set at a hearing anticipated in 2027 or 2028."}
+        self.assertTrue(R.unsized_dispute(row))
+
+    def test_a_sized_dispute_or_a_risk_of_the_market_stands(self):
+        sized = {"risk": "Arbitration over late commercial operations", "how": "Damages are capped at USD 170 million under the agreement.",
+                 "not_known": "The size of damages within the cap."}
+        self.assertFalse(R.unsized_dispute(sized))
+        court = {"risk": "Court challenges to federal approvals", "how": "Environmental groups challenged FERC's authorization of CP2.",
+                 "not_known": "The outcome of the appeal that Delfin's progress report records"}
+        self.assertFalse(R.unsized_dispute(court))

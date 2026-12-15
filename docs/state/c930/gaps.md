@@ -34,3 +34,14 @@ Columns: the fact; the page that gives it (address); the day read; where the rep
 | Clearway Energy Group owned by Global Infrastructure Partners and TotalEnergies | https://www.clearwayenergygroup.com/about/ | Companies | no store |
 
 Pages that refused an automated read: emp.lbl.gov, GlobeNewswire, enverus.com, datacenterdynamics.com, the Federal Register's HTML pages (its JSON and text files answered).
+
+## 01 US LNG export terminals (store `runs/c905/events/events_us-lng-export-terminals_*.json`; what the material lacked, seen in try 1 (Way 1) and in tries 9 and 10 of 14 December)
+
+| Fact | Page | Used in | Why the store lacked it |
+|---|---|---|---|
+| The damages cap of Venture Global Calcasieu Pass's arbitration with Galp (USD 170 million, as the reader of try 10 read it) | https://www.sec.gov/Archives/edgar/data/2007855/000200785526000072/vg-20261007.htm | not used (the risk was left out, C5) | the stage's pages file holds no text of this 8-K; its two passages stop before the cap |
+| Plaquemines LNG Phase 1's commercial operation date | not read tonight | not used | no event of it in the store |
+| Equity partners of Caturus (Commonwealth LNG) | not read tonight | not used | no event of it; only the lenders' page (now carried, C7) |
+| Lenders of CP2's second phase | not read tonight | Capital row says not disclosed | the event's pages hold the amount, not the lenders |
+| Owners of Golden Pass and Cameron LNG | not read tonight | Companies rows say Not stated | no page in the store names them |
+| EIA's March 2026 export record month with its utilization | the EIA page in the store (S30 of the C7 packet) gives 17.9 Bcf/d for March as second to December 2025, while the ERW series has March above December | Trend 1 ties March to the Hormuz closure instead | the page's daily-rate figure and the series' monthly volume differ by the month's length |

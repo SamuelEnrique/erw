@@ -2497,6 +2497,21 @@ MARKET_Q = re.compile(r"\b(?:prices?|costs?|demand|supply|supplies|capacity|buye
                       r"waits?|queues?|deployments?|sales|growth|output|generation|production|consumption|customers?|revenues?)\b", re.I)
 
 
+# Chain 930 (both readers of LNG try 10: "Arbitration awards against Venture Global", its Not known "The size of damages",
+# while the 8-K it cites caps them at USD 170 million, a figure the cited passage cut; the agent writer, whose material
+# gave no size, left the risk out): a risk about one dispute (an arbitration, a lawsuit, its damages) whose size its
+# sources do not give, and whose Not known asks that size, says nothing a reader can weigh
+_DISPUTE = re.compile(r"\b(?:arbitrat\w*|damages|lawsuits?|litigation|suits? (?:filed|brought)|claims? (?:for|of) (?:breach|damages))\b", re.I)
+
+
+def unsized_dispute(risk):
+    """Chain 930: True for a risk row about one dispute with no amount in its How and a Not known that asks its size."""
+    text = f"{risk.get('risk', '')} {risk.get('how', '')}"
+    if not _DISPUTE.search(text) or re.search(r"(?:USD|US\$|\$|EUR|GBP)\s?\d", risk.get("how") or ""):
+        return False
+    return bool(re.search(r"\b(?:size|amount|how much|scale|value) of\b|\bhow (?:much|large)\b|\bdamages\b", risk.get("not_known") or "", re.I))
+
+
 def procedural_question(q):
     """Chain 930: True for an open question about a procedure, a dispute or one project's next step that names no
     measure of the market (supply, demand, price, capacity, buyers, money)."""
@@ -4272,7 +4287,11 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             if not_known and (len(not_known.split()) < 5 or re.fullmatch(r"(?:which|what|how many|whether)\b[^.?]{0,30}\b(?:companies|firms|players|projects)\b[^.?]{0,30}\b(?:fail|succeed|survive|win|lose)\w*[.?]?", not_known.strip(), re.I)):
                 log(f"    risk {clean(x['risk'])[:60]!r}: its Not known names nothing a reader could look for; not written: {not_known!r}")
                 not_known = ""
-            risks.append({"risk": clean(x["risk"]), "how": how, "not_known": not_known, "sources": ids})
+            row_ = {"risk": clean(x["risk"]), "how": how, "not_known": not_known, "sources": ids}
+            if unsized_dispute(row_):
+                log(f"    risk {row_['risk'][:60]!r}: one dispute whose size its sources do not give; left out")
+                continue
+            risks.append(row_)
     for x in risks + players:
         used.update(x["sources"])
     # session 14500: the open questions the sources leave open, each named as a question
