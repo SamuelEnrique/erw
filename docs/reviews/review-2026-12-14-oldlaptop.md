@@ -4,7 +4,7 @@ For Samuel. Short bullets. Kept current; the state now is first, then each part 
 
 **Nothing landed. Nothing was sent. No model API was called: USD 0. Everything is on branches** (`wip/c910-notes`, `wip/c910-research`, `wip/c910-research-land`, `wip/c910-extraction`). No page a visitor sees changed and no table was written.
 
-## Since 21:10 UTC (13:10 PST): the second sitting, kept current (last line written 00:07 UTC, 15 December)
+## Since 21:10 UTC (13:10 PST): the second sitting, kept current (last line written 00:12 UTC, 15 December)
 
 The window was not running from 17:22 to 21:10 UTC. Still nothing landed, nothing sent, USD 0.
 
@@ -71,6 +71,17 @@ The window was not running from 17:22 to 21:10 UTC. Still nothing landed, nothin
   - On its own tree: 616 tests passed, 6 skipped, none failed; the freeze check 0; a trial merge of main: no conflict.
   - **The row says first what you should know:** with it, three answers give tons at EPA AVERT's marginal rate on a machine that holds the table. This chain never ran them on the real table. Chain 900 is asked to count one by hand before it lands, or to hold those questions.
 - **The hours with a price below zero that were curtailment hours** (23:30 UTC, `a7e820629`). At SP15 in 2025 the day-ahead price was below zero in 951 of the 8,614 hours compared, and CAISO was curtailing solar in every one of them. 23.7 percent of the hours with curtailment had a price below zero. The card shows no cause between the two.
+- **Since midnight UTC, in the order done** (each pushed; `wip/c910-research` is at `77490784a`):
+  - **A flat load by month** (builder, `2bc1b3871`). For your read: on ERCOT a flat 100 MW load cost the most in August 2025, USD 3.03 million over 744 hours, and the least in February 2025, USD 2.21 million over 672 hours. The year: USD 29.3 million.
+  - **A load in a daily window of hours** (same commit). A 100 MW load running 10 a.m. to 4 p.m. Pacific standard time in CAISO in 2025 carried 37,049 t of CO2 over 2,152 of the window's 2,190 hours. **CAISO's rate: see C910-F9, the first bullets.**
+  - **A 200 MW load, ERCOT against CAISO, 2025** (the sixth thirty's hc01): USD 56.8 million and 537,008 t on ERCOT; USD 59.8 million and 322,911 t on CAISO, over the same 8,518 hours. The card gives no advice. **CAISO's rate: see C910-F9.**
+  - **CO2 per MWh by hour of the day** (builder, same commit). ERCOT 2025: cleanest hour from 10:00 Central standard time at 248.3 kg, dirtiest from 20:00 at 360.1 kg. CAISO 2025: cleanest from 15:00 Pacific standard time at 158.9 kg, dirtiest from 02:00 at 226.8 kg. **The CAISO shape is what led to find C910-F9; do not quote it.**
+  - **The summer of a year at an ERCOT hub** (`1ec5f12a9`). North hub day-ahead: USD 35.40 per MWh over the summer of 2025, USD 28.62 over the summer of 2024, each over all 2,208 hours. Counted again by hand, equal.
+  - **A battery's earnings from energy arbitrage alone are refused by name** (`839426948`): the model co-optimizes energy and ancillary services and no table holds arbitrage apart.
+  - **Every card with a CAISO figure at the average CO2 rate now says the caution** (`2bc1b3871`): in the paragraph, with the side of 16 December 2025 its hours lie on, and at the end of the first sentence. Four answers. No figure changed.
+  - **The landing branch failed its own gate at 00:03 UTC and was mended before it was pushed.** Two of the builders' tests needed a list the landing branch does not hold (row C910-8's): there "a load that ran only in solar hours" was given the whole year. The two answers now name those words themselves (`77490784a`). Pushed at `e7de4367f`: 697 passed, 6 skipped, none failed. Row C910-18.
+  - **One thing a builder left for your eye:** "a 300 MW load running only from 9 am to 5 pm" was written on 14 December as a question to refuse. It is now answered as a daily window (USD 22.6 million over 2,920 hours). I did not change the stored expectation.
+  - **Still not done:** the thirties are not asked again on the new head; EPA's marginal table is still in no archive (tried 23:43 UTC); no Stata file was run.
 - **A sixth thirty, with nothing built for it (23:18 UTC): tonight's second fair count.** 8 are to be refused, 22 are not.
   - **Main's engine: 5 of 22 as asked. 3 of its 8 answers were to another question.**
   - **The branch: 9 of 22 as asked. 1 of its 10 answers dropped a condition** (the hours CAISO curtailed "while the grid was dirtier than 200 kg": it gave every hour). Now refused by name. It refused 6 of the 8 by name.
@@ -225,12 +236,21 @@ In `docs/state/landing_request_window1.md` on `wip/c910-notes`, under "Rows from
 - **C910-15, requested after C910-14:** one commit further (`242218a04`): one year against another ("in 2025, against 2024"), for six answers that read one year. 407 tests passed, 4 skipped; the freeze check 0.
 - **C910-16, requested after C910-15:** one commit further (`87724ba06`): a new answer, a technology's capacity by state. 414 tests passed, 4 skipped; the freeze check 0. The landing branch's head.
 - **C910-17, requested after C910-16 (23:34 UTC):** `wip/c910-research-land-no8` at `9e0fce63e`, twenty commits further, gated at the head only: the second sitting's answers and mends (a grid's CO2 per MWh, the hours CAISO curtailed with price and CO2, waits by state and county, a battery's dollars and tons, the large-load waits as stated, the than-form, a hub's summer, the three thirties). 616 tests passed, 6 skipped; the freeze check 0. It carries the code for the marginal rate, checked on made-up tables only.
+- **C910-18, requested after C910-17 (00:12 UTC 15 December):** `wip/c910-research-land-no8` at `e7de4367f`, six commits further: the flat load by month and in a window, the CO2 rate by hour of the day, the caution on CAISO's rate, the ERCOT summer, two refusals, the answers' own list of part-of-day words, and the one-file mend of C910-F10 (`ddd464098`, which can be taken alone and first). 697 passed, 6 skipped; the freeze check 0; a trial merge of main: no conflict.
+- **A ninth find, C910-F9 (for chain 900 and you):** CAISO's hourly CO2 rate changes on 16 December 2025; the cause is not known. The first bullets of this page.
+- **A tenth find, C910-F10 (for chain 900, before its next landing):** a test fails on main by the calendar since 00:00 UTC 15 December. The first bullet of this page.
 - **C910-3, not requested:** `wip/c910-extraction`. Landing its policy patch changes `policy_actions` at the next daily run; it waits on question 4 and on a read of the changed rows.
 - **An eighth find, C910-F8:** the written answers on main give a whole-period figure to a question that carries a condition (the fourth twenty, above). Mended on the branch, not on main.
 - **Seven finds for window 1** (C910-F1 to F7), none mended here: the daily PJM request against the letter; 24 policy rows never derived; the stated country lost in `datacenter_facilities`; "three worked records" in three places where the files hold four; `docs/platform-tools.md` behind the tools; the stored Research answers rebuilt by no schedule; `docs/licenses.md` calling 2,062 labelled requests "publishers".
 
 ## Decisions made without you, each undone by one commit or one constant
 
+- **A caution is said on every card that gives a CAISO figure at the average CO2 rate** (session 23047), before anyone ruled on find C910-F9. It changes no figure. Taken out by removing one call in each of four answers.
+- **The route test stops asking for a dated Digest page while no Digest is within 33 days** (session 23048, on the branch only). The other answer is a new Digest; that is yours and chain 900's.
+- **"The summer" at an ERCOT hub is June, July and August in Central prevailing time** (session 23046), as at a CAISO hub in Pacific time.
+- **A battery's earnings from arbitrage alone are refused,** not given as the co-optimized total (session 23045).
+- **An hour of the day is on the grid's standard time all year** (Central UTC-6, Pacific UTC-8), for the load's window and for the CO2 rate by hour (the builders, sessions 23040 and 23041).
+- **A month under 99 percent of its hours is named and not ranked** (session 23040).
 - **The flat-load answer keeps a grid at 95 percent of the period's hours, not 99.** At 99 every grid's tons for 2025 would be refused (the hourly rate is held for 98.9 percent of 2025 in ERCOT, 98.4 in CAISO). The card's first sentence gives the hours counted and their share. Undo: `FLOOR` in `q_flat_load_dollars_tons.py`.
 - **"The last five years" is five whole years;** the year in progress is shown beside them, not counted.
 - **A state's median wait needs ten finished projects, a county's five** (the second sitting). At five for a state, solar would rank five states where ten ranks three, and Arizona alone (7 projects, 73.9 months) would be answered. Undo: `STATE_FLOOR` in `q_interconnection_time_states.py`.
