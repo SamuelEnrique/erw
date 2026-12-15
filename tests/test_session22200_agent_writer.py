@@ -674,6 +674,26 @@ class RowAlreadyListed(unittest.TestCase):
         self.assertFalse(self.R.row_already_listed(row, [self.ev("2026-03", "A loan of USD 1,200 million closed for an Iowa plant.")]))
 
 
+class YearToDateOfFlows(unittest.TestCase):
+    """C82: a monthly flow of any unit is summed for the year to date; a price, share or level is not."""
+
+    def vals(self):
+        return [(f"{y}-{m:02d}-01", 10.0 * m + (y - 2024)) for y in (2024, 2025) for m in range(1, 13)] + [(f"2026-{m:02d}-01", 12.0 * m) for m in range(1, 9)]
+
+    def test_a_count_generated_in_the_month_is_summed(self):
+        got = R.sr.year_to_date(self.vals(), "count", str, "cellulosic biofuel (D3) RINs generated in the month, United States (EPA)")
+        self.assertEqual(len(got), 1)
+        self.assertIn("sum of January to August 2026: 432.0", got[0])
+        self.assertIn("sum of January to August 2025: 368.0", got[0])
+
+    def test_a_volume_is_summed(self):
+        self.assertEqual(len(R.sr.year_to_date(self.vals(), "MMcf")), 1)
+
+    def test_a_price_a_share_a_level_and_a_running_count_are_not(self):
+        for unit, title in (("USD/MMBtu", "price in the month"), ("pct", "share curtailed in the month"), ("MW", ""), ("count", "public DC fast ports open")):
+            self.assertEqual(R.sr.year_to_date(self.vals(), unit, str, title), [], unit)
+
+
 if __name__ == "__main__":
     unittest.main()
 
