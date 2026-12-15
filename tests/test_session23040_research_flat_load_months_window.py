@@ -157,10 +157,12 @@ class ThePick(General):
             self.assertEqual(self.picked(question), NAME, question)
 
     def test_a_data_center_comes_here_only_with_a_word_that_says_it_runs_flat(self):
+        # session 23093 (the owner's ruling of 15 December 2026): a data center of a size named, asked in dollars or tons, with no word for
+        # when it draws, now comes here and is read as flat (test_session23093); one with no size, planned, still does not
         for question in ("What did a 200 MW data center pay for day-ahead energy in ERCOT in 2025?",
-                         "How many tons of CO2 did a 200 MW data center carry in CAISO in 2025?",
-                         "How many MW of data center load are planned in Texas, and what will it cost?"):
-            self.assertNotEqual(self.picked(question), NAME, question)
+                         "How many tons of CO2 did a 200 MW data center carry in CAISO in 2025?"):
+            self.assertEqual(self.picked(question), NAME, question)
+        self.assertNotEqual(self.picked("How many MW of data center load are planned in Texas, and what will it cost?"), NAME)
 
     def test_a_part_of_the_day_or_week_that_is_not_two_clock_hours_is_not_answered(self):
         for question, kind in (("What would a 100 MW load that ran only on weekdays have paid for day-ahead energy in ERCOT in 2025?", "none (measure)"),

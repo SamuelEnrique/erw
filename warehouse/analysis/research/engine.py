@@ -114,9 +114,7 @@ CONDITION = re.compile(r"\b(excluding|exclusive of|except|other than|apart from|
 SIZED_DATA_CENTER = re.compile(r" \d[\d,.]* ?(?:mw|megawatts?)(?: [a-z]+){0,3}? (?:data ?cent(?:er|re)s?|datacent(?:er|re)s?) ")
 MONEY_OR_TONS = re.compile(r" (?:paid|pay|pays|paying|cost|costs|costing|tons?|tonnes?|co2|carbon|emit\w*|emission\w*|dollars?|bill|spend|spent) ")
 CONNECTION_ASKED = re.compile(r" (?:connect\w*|interconnect\w*|queues?|wait\w*|planned|proposed|approved|energiz\w*) ")
-DRAW_UNSAID = ("the question does not say when the data center draws its power: the warehouse answers for a load that draws the same MW in "
-               "every hour (say flat, or around the clock) or only in a window of clock hours (say from 9 a.m. to 5 p.m.), in ERCOT, CAISO or SPP, "
-               "in dollars at the day-ahead price and in tons of CO2 at the grid's average rate, and at EPA AVERT's marginal rate where it is held")
+# session 23093: the refusal of session 23090 (DRAW_UNSAID) is gone; such a question is answered as flat, and the card says so
 
 
 # chain 910 (session 23076): "spend" (or "spent", "spending") followed within three words by a queue or a unit of time is time spent
@@ -174,16 +172,19 @@ def pick(question):
     # comes there only then). When the question does not say, it is refused by name, with the words that would bring it there
     # Only a question the flat-load answer could take once the draw is said: none of its AVOID words ("delivered", "retail"), no place it
     # does not cover (the sixth thirty's g07, "a 100 MW data center ... delivered power in Phoenix", is not given this reason)
+    # Session 23093 (the owner's ruling of 15 December 2026): such a question is no longer refused. It is read as a load that draws the same
+    # MW in every hour, as if it said "flat", and the flat-load card says so in its first sentence with how to ask for another draw
+    # (q_flat_load_dollars_tons.draw_unsaid). The word is added for the flat-load answer's own match alone; no other answer reads it
     flat = load("q_flat_load_dollars_tons")
-    if (SIZED_DATA_CENTER.search(w) and MONEY_OR_TONS.search(w) and not CONNECTION_ASKED.search(w)
-            and not any(k in w for k in flat.MATCH[0]) and not any(k in w for k in flat.AVOID)
-            and not {p for p in ep.PLACES_NAMED if f" {p} " in w} - set(flat.PLACES)):
-        return None, ("none", [DRAW_UNSAID])
+    draw_flat = bool(SIZED_DATA_CENTER.search(w) and MONEY_OR_TONS.search(w) and not CONNECTION_ASKED.search(w)
+                     and not any(k in w for k in flat.MATCH[0]) and not any(k in w for k in flat.AVOID)
+                     and not {p for p in ep.PLACES_NAMED if f" {p} " in w} - set(flat.PLACES))
     best, best_n = None, 0
     for name in MODULES:
         m = load(name)
+        wq = w + "flat " if (draw_flat and m is flat) else w      # session 23093: w ends with a space, as engine.words pads it
         # chain 840 (part D2): a module's AVOID words keep it from a question it would misread ("nuclear generation outages")
-        if all(any(k in w for k in grp) for grp in m.MATCH) and len(m.MATCH) > best_n and not any(k in w for k in getattr(m, "AVOID", ())):
+        if all(any(k in wq for k in grp) for grp in m.MATCH) and len(m.MATCH) > best_n and not any(k in w for k in getattr(m, "AVOID", ())):
             best, best_n = m, len(m.MATCH)
     if best is None:
         return None, ("none", [])

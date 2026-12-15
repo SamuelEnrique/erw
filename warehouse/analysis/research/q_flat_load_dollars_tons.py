@@ -66,6 +66,21 @@ ONLY_WORDS = (" ran only ", " runs only ", " run only ", " running only ", " ope
               # answer and refused with no name); with two clock hours beside it the window is read, with none compute refuses by name
               " hours a day ", " hours per day ", " hours each day ", " hours every day ", " hours daily ", " half of each day ", " half of the day ",
               " half the day ", " part of the day ", " part of each day ")
+# session 23093 (the owner's ruling of 15 December 2026, replacing session 23090's refusal): a data center whose question does not say
+# when it draws its power is read as flat, the same MW in every hour; the card's first sentence says so and how to ask for another draw
+DATA_CENTER_WORDS = (" data center", " data centre", " datacenter", " datacentre")
+DRAW_ANOTHER = 'for another draw, name its hours, as "only from 9 a.m. to 5 p.m."'
+DRAW_UNSAID_ASKS = f"The question does not say when the data center draws its power: it is read as flat, the same MW in every hour; {DRAW_ANOTHER}."
+
+
+def draw_unsaid(question):
+    """Session 23093: True when the question names a data center and no word of how it draws (flat, around the clock, only, a count of
+    hours a day) and no two clock hours."""
+    w = " " + re.sub(r"[^a-z0-9%-]+", " ", (question or "").lower()) + " "      # the words as engine.pick matched them
+    return (any(k in w for k in DATA_CENTER_WORDS) and not any(k in w for k in FLAT_WORDS + ONLY_WORDS)
+            and _window(question) is None)
+
+
 # session 23040 (the sixth thirty's hc01): "a 200 MW data center running around the clock" is a load, and no answer took it. A data
 # center comes here only with a word of the first group beside it (flat, around the clock, constant, or a window's "only")
 MATCH = [FLAT_WORDS + ONLY_WORDS, (" load", " data center ", " datacenter "), (" mw ", "megawatt"),
@@ -316,6 +331,7 @@ def compute(in_dir=None, question=None):
     if window is None and any(k in as_engine for k in ONLY_WORDS) and not any(k in as_engine for k in FLAT_WORDS):
         raise NoData(f"the question asks for a load that runs only part of the time, and names no two clock hours; {WINDOW_READS}, and a load "
                      "in every hour")
+    unsaid = window is None and draw_unsaid(question)      # session 23093: a data center that does not say when it draws, read as flat
     by_month = BY_MONTH.search(w) is not None      # session 23040 (gc02): the months of the period, each grid's ranked on its own
     # chain 910 (session 23017, the third twenty's k10): "real-time energy" was given day-ahead dollars
     rt = re.search(r" (real time|realtime|rtm|rt|spot|15 minute|five minute|5 minute) ", " " + re.sub(r"[^a-z0-9]+", " ", (question or "").lower()) + " ")
@@ -435,6 +451,7 @@ def compute(in_dir=None, question=None):
             + (" (By month: on each grid the month with the highest and the month with the lowest figure are named, and the file holds every month.)"
                if by_month else "")
             + ("" if stated else " (No size was named: the figures are for 1 MW.)")
+            + (f" ({DRAW_UNSAID_ASKS})" if unsaid else "")      # session 23093
             + "".join(f" ({x['grid']} was named and is left out: it holds {what} in under 95 percent of the hours.)" for x in left)
             + "".join(f" ({g} was named and is left out: no marginal rate is held for it.)" for g in no_marginal))
     priced = [t for t in TABLES if t not in (CI_TABLE, rm.TABLE)]
@@ -443,7 +460,7 @@ def compute(in_dir=None, question=None):
                 and (t != "iso_hub_prices_history" or set(held) - {"ERCOT"}))]
     return rows, {"tables": [table_line(t, in_dir) for t in used], "asks": asks, "words": words, "first": joint[0], "last": joint[-1],
                   "hours_period": total, "left": left, "no_marginal": no_marginal, "stated": stated, "asked": asked, "what": what,
-                  "window": window, "by_month": by_month, "clock": _clocks_said(list(held)) if window else ""}
+                  "window": window, "by_month": by_month, "clock": _clocks_said(list(held)) if window else "", "draw_unsaid": unsaid}
 
 
 MEASURES = ("price", "co2", "co2_marginal")
@@ -533,6 +550,9 @@ def card(rows, meta, n):
         over = (f"over the {'same ' if len(kept) > 1 else ''}{fmt(n['hours'], 0)} hours {'every grid compared' if len(kept) > 1 else 'it'} holds "
                 f"({fmt(share, 1)}% of the period's {fmt(meta['hours_period'], 0)})") if limited else f"over the period's {fmt(n['hours'], 0)} hours"
         load = f"A flat {fmt(mw, 0)} MW load"
+        if meta.get("draw_unsaid"):      # session 23093: said in the first sentence, before any figure, with how to ask for another draw
+            load = (f"The question does not say when the data center draws its power, so it is read as flat, the same {fmt(mw, 0)} MW in every "
+                    f"hour ({DRAW_ANOTHER}). A flat {fmt(mw, 0)} MW load")
     avg = " at the average rate" if has_m else ""
 
     def of(g, per=False):
@@ -601,6 +621,9 @@ def card(rows, meta, n):
                 "period's days and months are on that standard clock too, and the share of hours held is of the window's own hours. ")
     else:
         why += f"A flat load takes {fmt(mw, 0)} MW in every hour: {fmt(n['mwh'], 0)} MWh over those hours. "
+        if meta.get("draw_unsaid"):      # session 23093
+            why += ("The question names a data center and not when it draws its power, so the ERW reads it as flat; a data center that draws "
+                    "more in some hours than others pays and carries what its own hours do, which a window of clock hours asks for. ")
     why += f"Per MWh, {per_words}: " + "; ".join(f"{g} {of(g, True)}" for g in kept) + ". "
     if len(kept) > 1 and has_usd:
         why += f"The lowest cost was on {n['lowest_cost_grid']} and the highest on {n['highest_cost_grid']}, USD {fmt(n['usd_apart'] / 1e6, 2)} million apart. "

@@ -7,6 +7,10 @@ data center comes to the flat-load answer only when the question says it runs fl
 stays. The question is now told what is missing. Only a question the flat-load answer could then take is told so: a delivered price, a place
 it does not cover, or a connection or a wait goes on as before.
 
+Session 23093 (the owner's ruling of 15 December 2026) replaces the refusal: such a question is answered by the flat-load answer, read as
+flat, and its card says so in the first sentence (test_session23093). The first test below is changed to pin that pick; the other two are
+as they were.
+
 No table, no network and no model.
 """
 import os
@@ -29,14 +33,10 @@ def pick(question):
 
 
 class TheDrawUnsaid(unittest.TestCase):
-    def test_refused_by_name_with_the_words_that_bring_it(self):
+    def test_answered_as_flat_since_session_23093(self):
         for q in (LC02, "What did a 200 MW data center pay for day-ahead energy in ERCOT in 2025?",
                   "How many tons of CO2 did a 200 MW data center carry in CAISO in 2025?"):
-            name, why = pick(q)
-            self.assertIsNone(name, q)
-            self.assertEqual(why[0], "none", q)
-            self.assertIn("does not say when the data center draws its power", why[1][0], q)
-            self.assertIn("say flat, or around the clock", why[1][0], q)
+            self.assertEqual(pick(q)[0], "flat_load_dollars_tons", q)
 
     def test_said_it_is_the_flat_load_answer(self):
         for q in (LC02.replace("a 300 MW", "a flat 300 MW"),
