@@ -873,3 +873,106 @@ PY = PY + '''if "day_local" in d.columns:      # session 23134: the months ranke
         print("%s_month_mean_max_usd=%.6f" % (tag, mm.max()))
         print("%s_month_mean_min_usd=%.6f" % (tag, mm.min()))
 '''
+
+
+# chain 910 (session 23141, the fourteenth thirty's pa01, a battery operator's "On how many days of 2025 did the real-time price at ERCOT's hub
+# average swing more than $200/MWh between the day's highest and lowest 15-minute interval?", given the days with an interval above $200).
+# A count of days whose swing within the day passed a level in dollars is read: each day's highest price less its lowest, over ERCOT's
+# operating day on Central prevailing time (real-time 15-minute intervals, day-ahead hours), on the days with 99 percent of their intervals
+# held; the widest day is named. The market asked leads. A swing within the day asked with no level is refused by name
+DAY_SWING = re.compile(r"\b(?:swing\w*|swung|spread|range|gap|difference)\b")
+INTRADAY = re.compile(r"\b(?:the|each|a|that) day'?s (?:highest|dearest|top|maximum|max|peak)\b|\bwithin (?:the|a|each|one) day\b|\bintra-?day\b|"
+                      r"\b(?:highest|dearest|top) and (?:lowest|cheapest|bottom) (?:15-minute |five-minute )?(?:intervals?|hours?|prices?) "
+                      r"(?:of|in) (?:the|each|a|that) day\b")
+_compute_141 = compute
+_numbers_141 = numbers
+_card_141 = card
+
+
+def compute(in_dir=None, question=None):      # noqa: F811
+    ql = (question or "").lower()
+    try:
+        rows, meta = _compute_141(in_dir, question)
+    except NoData as e:
+        if "names no level in USD per MWh" in str(e) and DAY_SWING.search(ql) and INTRADAY.search(ql):
+            raise NoData("the question counts the days whose price swung within the day and names no swing in USD per MWh; this answer counts "
+                         "the days whose highest price less their lowest passed a level named in dollars") from e
+        raise
+    if meta.get("days") and DAY_SWING.search(ql) and INTRADAY.search(ql):
+        if meta.get("above") is None:
+            raise NoData("the question counts the days whose price swung within the day and names no swing in USD per MWh; this answer counts "
+                         "the days whose highest price less their lowest passed a level named in dollars")
+        for r in rows:
+            r["day_swing"] = True
+        meta["day_swing"] = True
+    return rows, meta
+
+
+def numbers(rows):      # noqa: F811
+    out = _numbers_141(rows)
+    if not rows or "day_swing" not in rows[0]:
+        return out
+    x = rows[0]["threshold_usd"]
+    for mk, tag, per in (("day-ahead", "dam", 1), ("real-time", "rtm", 4)):
+        by = {}
+        for r in rows:
+            if r["market"] == mk:
+                by.setdefault(r["day_central"], []).append(r["usd_mwh"])
+        held = {d: max(v) - min(v) for d, v in by.items() if len(v) >= 0.99 * _hours_134(d) / pd.Timedelta(hours=1) * per}
+        if not held:
+            continue
+        w = min(held, key=lambda d: (-round(held[d], 6), d))
+        out.update({f"{tag}_swing_days_held": len(held), f"{tag}_swing_days_past": sum(1 for v in held.values() if v > x),
+                    f"{tag}_swing_widest_day": w, f"{tag}_swing_widest_usd": round(held[w], 6),
+                    f"{tag}_swing_mean_usd": round(sum(held.values()) / len(held), 6)})
+    return out
+
+
+def card(rows, meta, n):      # noqa: F811
+    out = _card_141(rows, meta, n)
+    if not meta.get("day_swing"):
+        return out
+    lvl = f"more than USD {fmt(meta['above'], 0 if float(meta['above']).is_integer() else 2)} per MWh"
+    unit = {"rtm": "15-minute interval", "dam": "hour"}
+    names = {"rtm": "real-time", "dam": "day-ahead"}
+    first = ["rtm", "dam"] if meta.get("lead") == "rtm" else ["dam", "rtm"]
+    parts = []
+    for i, tag in enumerate(first):
+        if f"{tag}_swing_days_held" not in n:
+            parts.append(f"no day of the {names[tag]} price is held whole")
+            continue
+        wd = pd.Timestamp(n[f"{tag}_swing_widest_day"]).strftime("%d %B").lstrip("0")
+        if i == 0:
+            parts.append(f"In {meta['label']}, the {names[tag]} price at {meta['words']} swung {lvl} between the day's highest and lowest "
+                         f"{unit[tag]} on {fmt(n[f'{tag}_swing_days_past'], 0)} of the {fmt(n[f'{tag}_swing_days_held'], 0)} days held (widest "
+                         f"{wd}, USD {fmt(n[f'{tag}_swing_widest_usd'], 2)}; USD {fmt(n[f'{tag}_swing_mean_usd'], 2)} on an average day)")
+        else:
+            k = n[f"{tag}_swing_days_past"]
+            parts.append(f"the {names[tag]} price, between its highest and lowest {unit[tag]}, on {fmt(k, 0)} day{'' if k == 1 else 's'} "
+                         f"(widest {wd}, USD {fmt(n[f'{tag}_swing_widest_usd'], 2)})")
+    out["subtitle"] = "; ".join(parts)
+    out["why"] = ("A day's swing is its highest price less its lowest, over ERCOT's operating day on Central prevailing time (real-time "
+                  "15-minute intervals, day-ahead hours), on the days with 99 percent of their intervals held; a day is counted when its swing "
+                  "is above the level. " + out["why"].replace("A day is ERCOT's operating day on Central prevailing time; it is counted when "
+                                                                    "it holds at least one price past the level. ", ""))
+    return out
+
+
+PY = PY + '''if "day_swing" in d.columns:      # session 23141: the days whose swing within the day passed the level
+    x = float(d["threshold_usd"].dropna().iloc[0])
+    for mk, tag, per in (("day-ahead", "dam", 1), ("real-time", "rtm", 4)):
+        p = d[d["market"] == mk]
+        g = p.groupby("day_central")["usd_mwh"].agg(["max", "min", "count"])
+        need = pd.Series([((pd.Timestamp(i) + pd.Timedelta(days=1)).tz_localize("America/Chicago") - pd.Timestamp(i).tz_localize("America/Chicago"))
+                          / pd.Timedelta(hours=1) * per for i in g.index], index=g.index)
+        g = g[g["count"] >= 0.99 * need]
+        if not len(g):
+            continue
+        s = (g["max"] - g["min"]).round(6)
+        print("%s_swing_days_held=%d" % (tag, len(s)))
+        print("%s_swing_days_past=%d" % (tag, (s > x).sum()))
+        w = s[s == s.max()].index.min()
+        print("%s_swing_widest_day=%s" % (tag, w))
+        print("%s_swing_widest_usd=%.4f" % (tag, s.max()))
+        print("%s_swing_mean_usd=%.4f" % (tag, s.mean()))
+'''
