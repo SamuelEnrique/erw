@@ -1,0 +1,5 @@
+318c318
+< thirty_i_c910.json:ka08	none (period)	Which year since 2021 saw the most wind curtailment in the Southwest Power Pool?
+---
+> thirty_i_c910.json:ka08	curtailment_years	Which year since 2021 saw the most wind curtailment in the Southwest Power Pool?
+questions read: 560

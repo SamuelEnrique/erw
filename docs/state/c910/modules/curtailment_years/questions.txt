@@ -1,0 +1,10 @@
+# session 23078: ka08 and neighbours (the year of a span with the most curtailment)
+Which year since 2021 saw the most wind curtailment in the Southwest Power Pool?
+In which year did CAISO curtail the most solar, over the last five years?
+How much wind did the Southwest Power Pool curtail each year from 2021 to 2025?
+Which year since 2020 had the least solar curtailment in CAISO?
+Which year saw the most wind curtailment in the Southwest Power Pool?
+Which year since 2016 saw the most wind curtailment in the Southwest Power Pool?
+Which year saw the most curtailment in ERCOT?
+How much wind did the Southwest Power Pool curtail in 2024?
+Where did curtailment of wind and solar rise fastest in the last two years, among the grids held?

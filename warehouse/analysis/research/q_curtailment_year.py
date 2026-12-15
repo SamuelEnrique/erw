@@ -35,6 +35,10 @@ AVOID = AVOID + (" how clean ", " how dirty ", " cleaner than ", " dirtier than 
 # chain 910 (session 23075, the ninth thirty's ka07): the largest single day is the daily answer's (q_curtailment_days), not a year's
 AVOID = AVOID + ("single day", "largest day", "biggest day", "worst day", "record day", "highest day", "heaviest day", "peak day",
                  "most in a day", "most in one day", "day with the most", "day of the most")
+# session 23078 (the ninth thirty's ka08): the year of a span with the most, or each year of a span, is the years answer's (q_curtailment_years)
+AVOID = AVOID + ("which year", "what year", "which of the years", "year with the most", "year with the least", "year of the most", "worst year",
+                 "record year", "peak year", "biggest year", "largest year", "highest year", "lowest year", "each year", "every year",
+                 "year by year", "each of the years", "each whole year")
 PLACES = {"caiso", "california", "spp", "southwest power pool"}
 COVERS = set()
 TAKES_QUESTION = True
