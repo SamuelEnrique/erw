@@ -1,0 +1,7 @@
+[
+ {"id": "c03", "question": "How many hours of 2025 was ERCOT's grid cleaner than 250 kg of CO2 per MWh, against CAISO's?"},
+ {"id": "c08", "question": "In how many hours of 2025 was CAISO's grid cleaner than 100 g of CO2 per kWh?"},
+ {"id": "c08b", "question": "In how many hours of 2025 was CAISO's grid cleaner than 0.1 kg of CO2 per kWh?"},
+ {"id": "c13", "question": "How many grams of CO2 per kWh did CAISO's grid emit on average in 2025?"},
+ {"id": "c14", "question": "In how many hours of 2025 was ERCOT's grid cleaner than 1,000 kg of CO2 per MWh?"}
+]
