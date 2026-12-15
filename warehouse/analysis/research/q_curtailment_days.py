@@ -252,6 +252,7 @@ SOURCE_PATH = os.path.abspath(__file__)
 
 # side by side (engine.side_by_side): the two grids, each by either of its names; the one number compared is the days counted
 SIDES = (("spp", "southwest power pool"), ("caiso", "california"))
+YEAR_SIDES = True      # session 23059: one year against another, asked once a year (engine.sides_named)
 
 
 def SIDE_NUMBER(question, meta, n):      # noqa: N802
