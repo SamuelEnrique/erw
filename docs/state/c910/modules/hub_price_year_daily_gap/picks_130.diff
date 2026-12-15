@@ -1,0 +1,8 @@
+447c447
+< thirty_m_c910.json:od02	none (none)	Across 2025, what was the average gap between the dearest and the cheapest day-ahead hour of each day at SP15?
+---
+> thirty_m_c910.json:od02	hub_price_year	Across 2025, what was the average gap between the dearest and the cheapest day-ahead hour of each day at SP15?
+633c633
+< twenty_c_c910.json:k13	none (none)	Over the last twelve months, what was the average daily gap between the four dearest and the four cheapest day-ahead hours at CAISO's SP15 hub?
+---
+> twenty_c_c910.json:k13	hub_price_year	Over the last twelve months, what was the average daily gap between the four dearest and the four cheapest day-ahead hours at CAISO's SP15 hub?
